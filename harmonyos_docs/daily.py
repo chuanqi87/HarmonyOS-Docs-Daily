@@ -5,6 +5,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
+from .catalog.renames import resolve_missing
 from .catalog.service import build_catalog
 from .clock import now_shanghai
 from .export import export_docs
@@ -25,13 +26,26 @@ def collect(batch: Workspace) -> None:
         )
     targets = targets_from_catalog(batch.catalog)
     print(f"Collecting {len(targets)} documents", flush=True)
+    failed = []
+
+    def record(target, status):
+        if status == "error":
+            failed.append(target)
+            print("Fetch failed:", target.source_key, target.object_id, flush=True)
+
     with DocumentFetcher(
         out_dir=batch.corpus, state_db=batch.state_db, concurrency=8, qps=5
     ) as fetcher:
-        result = fetcher.run(targets)
+        result = fetcher.run(targets, progress=record)
     print(result, flush=True)
-    if result["error"] or result["stopped_reason"] or result["unprocessed"]:
+    if (
+        result["error"] != len(failed)
+        or result["stopped_reason"]
+        or result["unprocessed"]
+    ):
         raise RuntimeError("Incomplete fetch. Keeping previous snapshot.")
+    if failed:
+        resolve_missing(batch, failed)
     verify_snapshot(batch)
 
 
