@@ -14,3 +14,6 @@
 !/docs/
 !/docs/doccenter-*/
 !/docs/doccenter-*/*.md
+!/.github/
+!/.github/workflows/
+!/.github/workflows/daily.yml

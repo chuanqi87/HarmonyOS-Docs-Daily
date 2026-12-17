@@ -1,0 +1,47 @@
+name: 鸿蒙文档每日同步
+on:
+  schedule:
+    - cron: '15 0,5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-harmonyos-docs
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: 检查今日是否已发布
+        id: today
+        run: |
+          day=$(TZ=Asia/Shanghai date +%F)
+          if [ "$(jq -r .date index.json)" = "$day" ] && [ -s "changes/$day.md" ]; then
+            echo 'done=true' >> "$GITHUB_OUTPUT"
+            echo "已发布 $day，跳过重复采集" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: 运行离线测试并检查推送权限
+        if: steps.today.outputs.done != 'true'
+        run: |
+          python3 -B -m unittest discover -s tests -t .
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git push --dry-run origin HEAD:main
+      - name: 获取官网目录并试读三篇正文
+        if: steps.today.outputs.done != 'true'
+        run: |
+          python3 -B -m harmonyos_docs --root .local/staging catalog --without-sitemap
+          python3 -B -m harmonyos_docs --root .local/staging fetch --limit 3 --qps 2
+      - name: 全量采集、校验并提交 docs 及变更报告
+        if: steps.today.outputs.done != 'true'
+        run: |
+          python3 -Bu -m harmonyos_docs.daily
+          git log -1 --format=%s >> "$GITHUB_STEP_SUMMARY"
