@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-kit)
+
+[]()[]()  
+# 输入法开发（IME）
+ 
+
+ 
+ 
+ 
+- [光标跟随相关接口](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-1)
+ 
+ 
+- [通过外接键盘无法输入数字](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-2)
+ 
+ 
+- [自定义键盘如何实现搜索等功能键](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-3)
+ 
+ 
+- [实现小艺输入法的输入效果](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-4)
+ 
+ 
+- [如何关闭安全键盘](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-5)
+ 
+ 
+- [如何实现悬浮键盘的拖动效果](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-6)
+ 
+ 
+- [输入法预上屏如何实现](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ime-7)

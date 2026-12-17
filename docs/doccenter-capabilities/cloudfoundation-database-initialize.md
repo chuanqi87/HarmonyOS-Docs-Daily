@@ -1,0 +1,87 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-database-initialize)
+
+[]()[]()   
+# 初始化数据库访问
+   
+    
+     []()[]()     
+#### 约束与限制
+     
+支持Phone、Tablet设备。并且从5.1.0(18)版本开始，新增支持Wearable设备；从5.1.1(19)版本开始，新增支持TV设备；从6.1.0(23)版本开始，新增支持PC/2in1设备。
+    
+    
+     []()[]()     
+#### 前提条件
+     
+已[引入对象类型文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-database-add-file)。
+    
+    
+     []()[]()     
+#### 操作步骤
+     
+      
+-        
+设置云数据库配置项。
+       
+在“entry/src/main/module.json5”文件中添加网络权限。
+       
+```typescript
+"requestPermissions": [
+  {
+    "name": "ohos.permission.INTERNET"
+  }
+]
+```
+      
+      
+-        
+（可选）如果存在需要登录应用才能操作数据库的场景（如新增或删除数据），您需要执行如下操作：
+       
+        
+- [通过AuthProvider获取用户凭据](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cloudfoundation-cloudcommon#authprovider)。
+        
+- 调用[init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cloudfoundation-cloudcommon#init)方法进行初始化时，传入获取的凭据。
+       
+      
+      
+-        
+导入相关模块。
+       
+```TypeScript
+import { cloudDatabase } from '@kit.CloudFoundationKit';
+import { BookInfo } from '../model/BookInfo';
+```
+      
+      
+-        
+在业务代码中，使用AGC开发平台上创建的存储区“QuickStartDemo”初始化DatabaseZone。
+       
+```TypeScript
+let databaseZone = cloudDatabase.zone('QuickStartDemo');
+```
+       
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Wf09IMjxTWmuLs0sPxnqaA/note_3.0-zh-cn.png)         
+         
+          
+-            
+后续“databaseZone”都需要在每个查询中独立使用，可以参考此章节创建，下文代码中不再重复创建的操作。
+          
+          
+-            
+cloudDatabase.zone方法接收的入参为“存储区名称”，即cloudDBZoneName，请参见[新增存储区](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-database-add-zone)章节。
+          
+          
+-            
+存储区最多创建4个，超过4个会导致云数据库访问失败。
+          
+         
+        
+       
+      
+      
+-        
+如果需要使用数据库查询方法，可以使用类（此处以BookInfo为例）初始化DatabaseQuery。
+       
+```TypeScript
+let condition = new cloudDatabase.DatabaseQuery(BookInfo);
+```

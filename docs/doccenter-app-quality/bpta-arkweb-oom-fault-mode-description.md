@@ -1,0 +1,15 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkweb-oom-fault-mode-description)
+
+[]()[]()  
+# ArkWeb OOM故障模式说明
+ 
+
+
+ 
+ 
+ 
+ 
+- [ArkWeb V8 OOM故障模式概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkweb-oom-fault-modes)
+ 
+ 
+- [JS对象长期被JS持有导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkweb-oom-js-object-held-by-js-object)

@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-monitoring/agc-help-apms-appfreeze-0000002577580392)
+
+[]()[]()  
+# 应用冻屏
+ 
+
+ 
+ 
+ 
+- [指标详情](https://developer.huawei.com/consumer/cn/doc/doccenter-monitoring/agc-help-apms-appfreeze-indicator-details-0000002577660372)
+ 
+ 
+- [故障分析](https://developer.huawei.com/consumer/cn/doc/doccenter-monitoring/agc-help-apms-appfreeze-fault-analysis-0000002608180245)
+ 
+ 
+- [AI辅助分析](https://developer.huawei.com/consumer/cn/doc/doccenter-monitoring/agc-help-apms-appfreeze-aiassisted-analysis-0000002608020347)

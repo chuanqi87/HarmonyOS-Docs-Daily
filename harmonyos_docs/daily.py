@@ -7,6 +7,7 @@ from pathlib import Path
 
 from .catalog.service import build_catalog
 from .clock import now_shanghai
+from .export import export_docs
 from .fetching.service import DocumentFetcher
 from .fetching.targets import targets_from_catalog
 from .files import atomic_write_text, dump_json, load_json
@@ -82,7 +83,8 @@ def git(*args: str) -> str:
 
 def publish(day: str) -> None:
     report = Path("changes") / f"{day}.md"
-    paths = ["index.json", str(report)]
+    export_docs(Path("current"), Path("docs"), load_json(Path("index.json")))
+    paths = ["index.json", str(report), ":(glob)docs/doccenter-*/*.md"]
     git("add", "--", *paths)
     if git("diff", "--cached", "--name-only", "--", *paths):
         summary = report.read_text(encoding="utf-8").splitlines()[2]

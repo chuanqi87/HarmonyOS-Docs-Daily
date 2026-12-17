@@ -1,0 +1,20 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-waterflowsectionoption)
+
+[]()[]()  
+# ArkUI_WaterFlowSectionOption
+ 
+
+```c
+typedef struct ArkUI_WaterFlowSectionOption ArkUI_WaterFlowSectionOption
+```
+  
+[]()[]()
+#### 概述
+
+定义FlowItem分组配置信息。
+ 
+起始版本： 12
+ 
+相关模块： [ArkUI_NativeModule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule)
+ 
+所在头文件： [water_flow.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-water-flow-h)

@@ -1,0 +1,34 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ads-publisher-service-dev)
+
+[]()[]()  
+# 流量变现服务开发
+ 
+
+ 
+ 
+ 
+- [流量变现服务开发概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ads-publisher-service-dev-overview)
+ 
+ 
+- [横幅广告](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ads-publisher-service-banner)
+ 
+ 
+- [原生广告](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ads-publisher-service-native)
+ 
+ 
+- [激励广告](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ads-publisher-service-reward)
+ 
+ 
+- [插屏广告](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ads-publisher-service-interstitial)
+ 
+ 
+- [开屏广告](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ads-publisher-service-splash)
+ 
+ 
+- [贴片广告](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ads-publisher-service-roll)
+ 
+ 
+- [实时竞价](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ads-real-time-bidding)
+ 
+ 
+- [流量变现服务常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ads-publisher-service-faq)

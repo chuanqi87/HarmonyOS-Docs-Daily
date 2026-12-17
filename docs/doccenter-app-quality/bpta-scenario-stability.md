@@ -1,0 +1,19 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability)
+
+[]()[]()  
+# 稳定性案例
+ 
+
+ 
+ 
+ 
+- [地址越界类问题案例](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-address-sanitizer)
+ 
+ 
+- [资源泄漏类问题案例](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-leak)
+ 
+ 
+- [应用冻屏类问题案例](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-app-freeze)
+ 
+ 
+- [应用异常退出类问题案例](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-exception-exit)

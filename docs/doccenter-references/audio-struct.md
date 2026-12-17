@@ -1,0 +1,145 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/audio-struct)
+
+[]()[]()  
+# 结构体
+ 
+
+ 
+ 
+ 
+- [OH_AudioManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiomanager)
+ 
+ 
+- [OH_AudioRoutingManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audioroutingmanager)
+ 
+ 
+- [OH_AudioSession_Strategy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiosession-strategy)
+ 
+ 
+- [OH_AudioSession_DeactivatedEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiosession-deactivatedevent)
+ 
+ 
+- [OH_AudioSession_StateChangedEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiosession-statechangedevent)
+ 
+ 
+- [OH_AudioSessionManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiosessionmanager)
+ 
+ 
+- [OH_AudioStreamManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiostreammanager)
+ 
+ 
+- [OH_AudioVolumeManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiovolumemanager)
+ 
+ 
+- [OH_AudioDeviceDescriptorArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiodevicedescriptorarray)
+ 
+ 
+- [OH_AudioDeviceDescriptor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiodevicedescriptor)
+ 
+ 
+- [OH_AudioDebuggingManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiodebuggingmanager)
+ 
+ 
+- [OH_AudioDeviceEnhanceManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiodeviceenhancemanager)
+ 
+ 
+- [OH_AudioResourceManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audioresourcemanager)
+ 
+ 
+- [OH_AudioWorkgroup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audioworkgroup)
+ 
+ 
+- [OH_AudioAccessoryManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audioaccessorymanager)
+ 
+ 
+- [OH_AudioAccessory](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audioaccessory)
+ 
+ 
+- [OH_AudioAccessoryInputStream](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audioaccessoryinputstream)
+ 
+ 
+- [OH_AudioAccessoryInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audioaccessoryinfo)
+ 
+ 
+- [OH_AudioAccessoryNoiseReductionCapability](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audioaccessorynoisereductioncapability)
+ 
+ 
+- [OH_AudioAccessoryCapabilities](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audioaccessorycapabilities)
+ 
+ 
+- [OH_AudioStreamInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiostreaminfo)
+ 
+ 
+- [OH_AudioRenderer_Callbacks_Struct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiorenderer-callbacks-struct)
+ 
+ 
+- [OH_AudioCapturer_Callbacks_Struct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiocapturer-callbacks-struct)
+ 
+ 
+- [OH_AudioStreamBuilderStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiostreambuilderstruct)
+ 
+ 
+- [OH_AudioRendererStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiorendererstruct)
+ 
+ 
+- [OH_AudioCapturerStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiocapturerstruct)
+ 
+ 
+- [OH_AudioFormat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-audioformat)
+ 
+ 
+- [OH_AudioDataArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-audiodataarray)
+ 
+ 
+- [OH_EqualizerFrequencyBandGains](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-equalizerfrequencybandgains)
+ 
+ 
+- [OH_AudioSuiteEngineStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-audiosuiteenginestruct)
+ 
+ 
+- [OH_AudioSuitePipelineStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-audiosuitepipelinestruct)
+ 
+ 
+- [OH_AudioNodeStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-audionodestruct)
+ 
+ 
+- [OH_AudioNodeBuilderStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-audionodebuilderstruct)
+ 
+ 
+- [OH_AudioSuite_SpaceRenderPositionParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-audiosuite-spacerenderpositionparams)
+ 
+ 
+- [OH_AudioSuite_PureVoiceChangeOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-audiosuite-purevoicechangeoption)
+ 
+ 
+- [OH_AudioSuite_SpaceRenderExtensionParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-audiosuite-spacerenderextensionparams)
+ 
+ 
+- [OH_AudioSuite_SpaceRenderRotationParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite-oh-audiosuite-spacerenderrotationparams)
+ 
+ 
+- [OH_AudioConverter_Format](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-audioconverter-oh-audioconverter-format)
+ 
+ 
+- [OH_AudioConverterStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-audioconverter-oh-audioconverterstruct)
+ 
+ 
+- [OH_MIDIEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohmidi-oh-midievent)
+ 
+ 
+- [OH_MIDIDeviceInformation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohmidi-oh-midideviceinformation)
+ 
+ 
+- [OH_MIDIPortInformation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohmidi-oh-midiportinformation)
+ 
+ 
+- [OH_MIDIPortDescriptor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohmidi-oh-midiportdescriptor)
+ 
+ 
+- [OH_MIDICallbacks](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohmidi-oh-midicallbacks)
+ 
+ 
+- [OH_MIDIClientStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohmidi-oh-midiclientstruct)
+ 
+ 
+- [OH_MIDIDeviceStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohmidi-oh-mididevicestruct)

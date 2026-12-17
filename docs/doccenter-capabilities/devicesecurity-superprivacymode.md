@@ -1,0 +1,19 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-superprivacymode)
+
+[]()[]()  
+# 超级隐私模式
+ 
+
+ 
+ 
+ 
+- [查询超级隐私模式状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-getsuperprivacymode)
+ 
+ 
+- [查询超级隐私模式管控策略](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-getsuperprivacypolicies)
+ 
+ 
+- [订阅超级隐私模式状态改变事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-subscribe-superprivacymode)
+ 
+ 
+- [订阅超级隐私模式管控策略改变事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-subscribe-superprivacypolicy)

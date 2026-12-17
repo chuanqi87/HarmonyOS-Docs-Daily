@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wear-engine-kit-guide)
+
+[]()[]()  
+# Wear Engine Kit（穿戴服务）
+ 
+
+ 
+ 
+ 
+- [Wear Engine Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_introduction)
+ 
+ 
+- [手机侧应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_phonedev)
+ 
+ 
+- [穿戴侧应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_watchdev)
+ 
+ 
+- [调测验证](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_verification)
+ 
+ 
+- [Wear Engine常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_faq)
+ 
+ 
+- [个人数据处理说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_personal_data)
+ 
+ 
+- [Wear Engine Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine-kit-glossary)

@@ -1,0 +1,34 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer)
+
+[]()[]()  
+# 应用与元服务体检
+ 
+
+ 
+ 
+ 
+- [体检概述](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-overview)
+ 
+ 
+- [场景化体检](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-scenes)
+ 
+ 
+- [规则体检](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-rules)
+ 
+ 
+- [上架前体检](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-before-appgallery)
+ 
+ 
+- [上架合规体检](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-ag-policy)
+ 
+ 
+- [导入DevEco Testing的检测报告进行诊断](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-testing)
+ 
+ 
+- [导入上架检测报告进行诊断](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-release-check-report)
+ 
+ 
+- [管理体检报告](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-history-reports)
+ 
+ 
+- [附录](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-appendix)

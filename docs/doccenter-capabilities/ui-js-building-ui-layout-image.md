@@ -1,0 +1,32 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-js-building-ui-layout-image)
+
+[]()[]()   
+# 添加图片区域
+   
+    
+添加图片区域通常用[image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-basic-image)组件来实现，使用的方法和[text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-basic-text)组件类似。
+    
+图片资源建议放在js\default\common目录下，common目录需自行创建，详细的目录结构见[目录结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-file#目录结构)。代码示例如下：
+    
+```html
+<!-- xxx.hml -->
+<image class="img" src="{{middleImage}}"></image>
+```
+    
+```css
+/* xxx.css */
+.img {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  height: 385px;
+}
+```
+    
+```js
+// xxx.js
+export default {
+  data: {
+    middleImage: '/common/ice.png',
+  },
+}
+```

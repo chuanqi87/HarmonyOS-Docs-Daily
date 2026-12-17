@@ -1,0 +1,33 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-tui)
+
+[]()[]()  
+# DevEco Code TUI
+ 
+
+
+ 
+ 
+ 
+ 
+- [版本说明](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-releasenote)
+ 
+ 
+- [下载与安装](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-install)
+ 
+ 
+- [Agent模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-agent)
+ 
+ 
+- [配置Models](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-model)
+ 
+ 
+- [常用配置](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-common-configure)
+ 
+ 
+- [记忆](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-memory)
+ 
+ 
+- [斜杠命令](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-options)
+ 
+ 
+- [常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-faq)

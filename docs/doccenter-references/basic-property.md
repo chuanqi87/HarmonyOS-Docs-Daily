@@ -1,0 +1,31 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/basic-property)
+
+[]()[]()  
+# 基础属性
+ 
+
+ 
+ 
+ 
+- [组件标识](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id)
+ 
+ 
+- [分布式迁移标识](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-restoreid)
+ 
+ 
+- [显隐控制](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-visibility)
+ 
+ 
+- [背景设置](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background)
+ 
+ 
+- [浮层](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-overlay)
+ 
+ 
+- [Z序控制](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-z-order)
+ 
+ 
+- [隐私遮罩](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-obscured)
+ 
+ 
+- [禁用反色能力](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-allow-force-dark)

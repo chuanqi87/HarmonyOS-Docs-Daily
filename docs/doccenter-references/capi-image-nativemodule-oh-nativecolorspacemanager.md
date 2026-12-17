@@ -1,0 +1,20 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-nativemodule-oh-nativecolorspacemanager)
+
+[]()[]()  
+# OH_NativeColorSpaceManager
+ 
+
+```c
+typedef struct OH_NativeColorSpaceManager OH_NativeColorSpaceManager
+```
+  
+[]()[]()
+#### 概述
+
+NativeColorSpaceManager结构体类型，用于执行NativeColorSpaceManager相关操作。
+ 
+起始版本： 13
+ 
+相关模块： [Image_NativeModule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-nativemodule)
+ 
+所在头文件： [pixelmap_native.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h)

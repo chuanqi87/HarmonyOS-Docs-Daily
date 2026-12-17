@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-0000002306743690)
+
+[]()[]()  
+# 小游戏
+ 
+
+ 
+ 
+ 
+- [快游戏](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-0000002365996956)
+ 
+ 
+- [Server](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-server-0000002366156968)

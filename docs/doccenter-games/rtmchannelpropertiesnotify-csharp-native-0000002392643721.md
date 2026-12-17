@@ -1,0 +1,47 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/rtmchannelpropertiesnotify-csharp-native-0000002392643721)
+
+[]()[]()  
+# RtmChannelPropertiesNotify
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+public class RtmChannelPropertiesNotify
+ 
+RTM频道自定义属性变更通知。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+ChannelId
+   | 
+string
+   | 
+频道ID。
+  
+ 
+ | 
+ChannelProperties
+   | 
+Dictionary<string, string>
+   | 
+频道属性。

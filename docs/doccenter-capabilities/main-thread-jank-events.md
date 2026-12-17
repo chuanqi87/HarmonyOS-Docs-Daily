@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/main-thread-jank-events)
+
+[]()[]()  
+# 主线程超时事件
+ 
+
+ 
+ 
+ 
+- [主线程超时事件介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-mainthreadjank-events)
+ 
+ 
+- [订阅主线程超时事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-mainthreadjank-events-arkts)
+ 
+ 
+- [订阅主线程超时事件（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-mainthreadjank-events-ndk)

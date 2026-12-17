@@ -1,0 +1,18 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-releasenote)
+
+[]()[]()  
+# 版本说明
+ 
+
+以下为Windows/macOS版DevEco Code插件的版本说明，鸿蒙电脑版的版本说明请点击[此链接](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/deveco-studio-hmos-new-features-2600)查看。
+ 
+[]()[]()
+#### DevEco Code Plugin 6.1.1 Release
+
+Windows/macOS版DevEco Code Plugin 6.1.1版本首次发布！
+ 
+ 
+[]()[]()
+#### DevEco Code Plugin 26.0.1 Beta1
+
+Windows/macOS版DevEco Code Plugin 26.0.1版本首次发布！

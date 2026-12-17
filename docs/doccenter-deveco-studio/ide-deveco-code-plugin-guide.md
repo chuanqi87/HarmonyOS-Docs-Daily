@@ -1,0 +1,24 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-guide)
+
+[]()[]()  
+# 操作指南
+ 
+
+
+ 
+ 
+ 
+ 
+- [自然语言生成代码](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-generate-code)
+ 
+ 
+- [UX设计稿生成代码](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-ux)
+ 
+ 
+- [修复编译报错](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-smart-fix)
+ 
+ 
+- [配置Skill](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-skill)
+ 
+ 
+- [配置Models](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-models)

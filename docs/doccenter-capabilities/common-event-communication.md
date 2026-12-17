@@ -1,0 +1,31 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/common-event-communication)
+
+[]()[]()  
+# 使用公共事件进行进程间通信
+ 
+
+ 
+ 
+ 
+- [公共事件简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/common-event-overview)
+ 
+ 
+- [动态订阅公共事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/common-event-subscription)
+ 
+ 
+- [取消动态订阅公共事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/common-event-unsubscription)
+ 
+ 
+- [发布公共事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/common-event-publish)
+ 
+ 
+- [订阅公共事件（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-common-event-subscription)
+ 
+ 
+- [取消订阅公共事件（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-common-event-unsubscription)
+ 
+ 
+- [发布公共事件（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-common-event-publish)
+ 
+ 
+- [Common Event Service术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/common-event-glossary)

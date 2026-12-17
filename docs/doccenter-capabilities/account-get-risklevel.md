@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-get-risklevel)
+
+[]()[]()  
+# 获取风险等级
+ 
+
+ 
+ 
+ 
+- [概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-get-risklevel-introduction)
+ 
+ 
+- [通过华为账号一键登录获取用户风险等级](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-get-risklevel-byquicklogin)
+ 
+ 
+- [华为账号其他方式登录获取用户风险等级](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-get-risklevel-on-demand-acquisition)

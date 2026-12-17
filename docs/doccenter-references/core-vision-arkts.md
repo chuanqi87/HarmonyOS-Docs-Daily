@@ -1,0 +1,34 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-arkts)
+
+[]()[]()  
+# ArkTS API
+ 
+
+ 
+ 
+ 
+- [textRecognition（文字识别）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-text-recognition-api)
+ 
+ 
+- [faceDetector（人脸检测）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-face-detector-api)
+ 
+ 
+- [faceComparator（人脸比对）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-facecomparator-api)
+ 
+ 
+- [subjectSegmentation（主体分割）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-subjectsegmentation-api)
+ 
+ 
+- [visionBase（Core Vision Kit基类）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-vision-base-api)
+ 
+ 
+- [objectDetection（多目标识别）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-object-detection-api)
+ 
+ 
+- [skeletonDetection（骨骼点检测）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-skeleton-detection-api)
+ 
+ 
+- [imageSuperResolution（图像超分）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-image-super-resolution-api)
+ 
+ 
+- [textSearchImage（通过文本搜索图片）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/core-vision-text-search-image-api)

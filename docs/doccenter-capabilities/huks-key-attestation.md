@@ -1,0 +1,19 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-key-attestation)
+
+[]()[]()  
+# 密钥证明
+ 
+
+ 
+ 
+ 
+- [密钥证明介绍及算法规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-key-attestation-overview)
+ 
+ 
+- [匿名密钥证明(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-key-anon-attestation-arkts)
+ 
+ 
+- [匿名密钥证明(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-key-anon-attestation-ndk)
+ 
+ 
+- [离线匿名密钥证明(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-offline-anon-attestation-arkts)

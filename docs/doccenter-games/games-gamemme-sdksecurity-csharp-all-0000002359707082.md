@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-gamemme-sdksecurity-csharp-all-0000002359707082)
+
+[]()[]()  
+# C#
+ 
+
+ 
+ 
+ 
+- [C#（Native）](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-gamemme-sdksecurity-csharp-native-0000002393267041)
+ 
+ 
+- [C#（小游戏）](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-gamemme-sdksecurity-csharp-minigame-0000002359547182)

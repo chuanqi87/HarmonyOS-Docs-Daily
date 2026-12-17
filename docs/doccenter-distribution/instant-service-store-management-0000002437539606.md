@@ -1,0 +1,25 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-management-0000002437539606)
+
+[]()[]()  
+# 门店管理
+ 
+
+ 
+ 
+ 
+- [门店管理流程说明](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-process-0000002471154561)
+ 
+ 
+- [创建门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-create-0000002471173277)
+ 
+ 
+- [查询门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-query-0000002471213409)
+ 
+ 
+- [更新门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-update-0000002438839686)
+ 
+ 
+- [删除门店](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-delete-0000002438999590)
+ 
+ 
+- [查询门店列表](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/instant-service-store-list-0000002472319617)

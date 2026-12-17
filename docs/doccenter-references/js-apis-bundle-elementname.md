@@ -1,0 +1,42 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bundle-elementname)
+
+[]()[]()  
+# ElementName
+ 
+
+ElementName信息，通过接口[Context.getElementName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-app-context#contextgetelementname7)获取。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/SRu_LXP4RbuQgnQgc88WhA/note_3.0-zh-cn.png) 
+ 
+本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+  
+从API version 9开始，该模块不再维护，建议使用[bundleManager-ElementName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bundlemanager-elementname)替代。
+  
+
+  
+[]()[]()
+#### ElementName(deprecated)
+
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/gdoT0n_NQauWCGpjWFvGgg/note_3.0-zh-cn.png) 
+ 
+从API version 7开始支持，从API version 9开始废弃，建议使用[bundleManager-ElementName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bundlemanager-elementname#elementname-1)替代。
+  
+
+ 
+ElementName信息，标识Ability的基本信息，通过接口[Context.getElementName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-app-context#contextgetelementname7)获取。
+ 
+系统能力： SystemCapability.BundleManager.BundleFramework
+  
+
+
+ | 名称  | 类型  | 只读  | 可选  | 说明 
+  
+ | deviceId  | string  | 否  | 是  | 设备id值。 
+ 
+ | bundleName  | string  | 否  | 否  | 应用Bundle的名称。 
+ 
+ | abilityName  | string  | 否  | 否  | Ability的名称。 
+ 
+ | uri  | string  | 否  | 是  | 资源标识符。 
+ 
+ | shortName  | string  | 否  | 是  | Ability的短名称。

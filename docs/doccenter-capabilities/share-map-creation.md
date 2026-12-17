@@ -1,0 +1,22 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-map-creation)
+
+[]()[]()  
+# 宿主应用发起分享
+ 
+
+ 
+ 
+ 
+- [宿主应用接入模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-access-mode)
+ 
+ 
+- [通过分享面板发起分享](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-mobilephone-app-share)
+ 
+ 
+- [配置目标应用名单（仅对企业应用开放）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-sharing-mode)
+ 
+ 
+- [自定义配置操作区](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-actions)
+ 
+ 
+- [获取分享结果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-share-completed)

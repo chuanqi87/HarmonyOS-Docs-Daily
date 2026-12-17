@@ -1,0 +1,38 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-getprovider-0000002399796693)
+
+[]()[]()  
+# 获取厂商标识
+ 
+
+[]()[]()
+#### 接口定义
+ 
+
+
+ | 
+接口
+   | 
+描述
+  
+  
+ | 
+[qg.getProvider()](#section13167104913411)
+   | 
+获取厂商标识。
+  
+  
+ 
+ 
+ 
+[]()[]()
+#### [h2]qg.getProvider()（1078+）
+
+
+- 描述
+[]()[]()获取厂商标识。
+ 
+
+ 
+
+- 返回值
+[]()[]()字符串，服务提供商的代号，如厂商的英文品牌名称。

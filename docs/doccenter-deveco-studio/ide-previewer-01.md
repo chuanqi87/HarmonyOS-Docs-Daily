@@ -1,0 +1,37 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-01)
+
+[]()[]()  
+# 界面预览
+ 
+
+ 
+ 
+ 
+- [概述](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-overview)
+ 
+ 
+- [PreviewChecker检测规则](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-previewchecker)
+ 
+ 
+- [查看ArkTS/JS预览效果](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-arkts-js)
+ 
+ 
+- [查看ArkUI预览效果](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-arkui)
+ 
+ 
+- [Profile Manager](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-profile-manager)
+ 
+ 
+- [查看多端设备预览效果](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-multi-profile)
+ 
+ 
+- [Inspector双向预览](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-inspector)
+ 
+ 
+- [预览数据模拟](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-mock)
+ 
+ 
+- [使用预览器调试应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-debug)
+ 
+ 
+- [支持使用预览器的API清单](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-api-list)

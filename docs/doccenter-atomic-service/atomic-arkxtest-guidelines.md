@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-arkxtest-guidelines)
+
+[]()[]()  
+# 自动化测试
+ 
+
+元服务使用自动化测试框架的开发方式与传统应用的开发方式相同，详见[自动化测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/arkxtest-guidelines)。

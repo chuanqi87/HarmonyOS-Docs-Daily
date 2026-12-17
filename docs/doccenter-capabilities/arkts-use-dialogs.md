@@ -1,0 +1,34 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-use-dialogs)
+
+[]()[]()  
+# 弹出框 (Dialog)
+ 
+
+ 
+ 
+ 
+- [弹出框概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-base-dialog-overview)
+ 
+ 
+- [不依赖UI组件的全局自定义弹出框 (openCustomDialog)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-uicontext-custom-dialog)
+ 
+ 
+- [基础自定义弹出框 (CustomDialog)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-custom-dialog)
+ 
+ 
+- [固定样式弹出框](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-fixes-style-dialog)
+ 
+ 
+- [页面级弹出框](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-embedded-dialog)
+ 
+ 
+- [弹出框层级管理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-dialog-levelorder)
+ 
+ 
+- [弹出框控制器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-dialog-controller)
+ 
+ 
+- [弹出框焦点策略](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-dialog-focusable)
+ 
+ 
+- [弹出框蒙层控制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-dialog-mask)

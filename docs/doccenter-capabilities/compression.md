@@ -1,0 +1,19 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/compression)
+
+[]()[]()  
+# 文件压缩解压缩
+ 
+
+ 
+ 
+ 
+- [压缩解压缩概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/archive-overview)
+ 
+ 
+- [文件归档类压缩解压缩(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/archive-file-compression-guidelines)
+ 
+ 
+- [流式压缩解压缩(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/archive-stream-compression-guidelines)
+ 
+ 
+- [缓冲区压缩解压缩(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/archive-buffer-compression-guidelines)

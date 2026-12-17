@@ -1,0 +1,37 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/card-comp-basic-comp)
+
+[]()[]()  
+# 基础组件
+ 
+
+ 
+ 
+ 
+- [button](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-service-widget-basic-button)
+ 
+ 
+- [calendar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-service-widget-basic-calendar)
+ 
+ 
+- [chart](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-service-widget-basic-chart)
+ 
+ 
+- [clock](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-service-widget-basic-clock)
+ 
+ 
+- [divider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-service-widget-basic-divider)
+ 
+ 
+- [image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-service-widget-basic-image)
+ 
+ 
+- [input](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-service-widget-basic-input)
+ 
+ 
+- [progress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-service-widget-basic-progress)
+ 
+ 
+- [span](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-service-widget-basic-span)
+ 
+ 
+- [text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-service-widget-basic-text)

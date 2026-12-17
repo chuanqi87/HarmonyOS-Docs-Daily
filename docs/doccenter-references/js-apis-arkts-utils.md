@@ -1,0 +1,22 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkts-utils)
+
+[]()[]()  
+# @arkts.utils (ArkTS工具库)
+ 
+
+ 
+ 
+ 
+- [模块描述](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-utils)
+ 
+ 
+- [Functions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-utils-f)
+ 
+ 
+- [namespace (locks)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-utils-locks)
+ 
+ 
+- [namespace (ASON)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-utils-ason)
+ 
+ 
+- [Class (SendableLruCache)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-utils-sendablelrucache)

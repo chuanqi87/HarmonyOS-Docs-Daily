@@ -1,0 +1,19 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/component-change)
+
+[]()[]()  
+# 组件变化事件
+ 
+
+ 
+ 
+ 
+- [挂载卸载事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide)
+ 
+ 
+- [组件区域变化事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-area-change-event)
+ 
+ 
+- [组件尺寸变化事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-size-change-event)
+ 
+ 
+- [组件可见区域变化事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-visible-area-change-event)

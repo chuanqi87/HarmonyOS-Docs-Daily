@@ -1,0 +1,20 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-scsiperipheralddk-scsiperipheral-device)
+
+[]()[]()  
+# ScsiPeripheral_Device
+ 
+
+```c
+typedef struct ScsiPeripheral_Device ScsiPeripheral_Device
+```
+  
+[]()[]()
+#### 概述
+
+不透明的SCSI设备结构体，用于表示与SCSI外设交互的设备句柄。
+ 
+起始版本： 18
+ 
+相关模块： [ScsiPeripheralDDK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-scsiperipheralddk)
+ 
+所在头文件： [scsi_peripheral_types.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-scsi-peripheral-types-h)

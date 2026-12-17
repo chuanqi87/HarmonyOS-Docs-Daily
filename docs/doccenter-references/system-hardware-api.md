@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/system-hardware-api)
+
+[]()[]()  
+# 硬件
+ 
+
+ 
+ 
+ 
+- [Driver Development Kit（驱动开发服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/driver-development-api)
+ 
+ 
+- [Multimodal Awareness Kit（多模态融合感知服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/multimodal-awareness-api)
+ 
+ 
+- [Pen Kit（手写笔服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-api)
+ 
+ 
+- [Sensor Service Kit（传感器服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/sensor-service-api)
+ 
+ 
+- [Mechanic Kit（机械设备管理服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/mechanic-kit-api)
+ 
+ 
+- [Wear Engine Kit（穿戴服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wear-engine-api)
+ 
+ 
+- [AOD Navigation Kit（熄屏导航服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/aod-navigation-api)

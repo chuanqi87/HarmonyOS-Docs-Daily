@@ -1,0 +1,89 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gamemme-gameaudioengine-harmonyos-0000002359123380)
+
+[]()[]()  
+# GameAudioEngine
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+export class GameAudioEngine
+ 
+游戏多媒体语音消息类。
+  
+  
+ 
+ 
+[]()[]()
+#### Method Summary
+ 
+
+
+ | 
+Qualifier and Type
+   | 
+Method Name and Description
+  
+  
+ | 
+static number
+   | 
+[init](#section366172114616)()
+ 
+初始化语音消息特性。
+  
+  
+ 
+ 
+ 
+[]()[]()
+#### Methods
+
+ 
+[]()[]()
+#### [h2]init
+ 
+
+
+ | 
+Method
+  
+  
+ | 
+static init(): number
+ 
+初始化语音消息特性。
+  
+  
+ 
+ 
+Return 
+
+
+ | 
+Type
+   | 
+Description
+  
+  
+ | 
+number
+   | 
+初始化结果，具体请参见[返回码](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gamemme-hwpgmeerror-harmonyos-0000002359123484#section7001115218)。
+  
+  
+ 
+ 
+ 
+Sample Code
+```screen
+let audioEngineCode = GameAudioEngine.init();
+    if (audioEngineCode != HWPGMEError.SUCCESS) {
+      console.log(`init GameAudioEngine error, code = ` + audioEngineCode);
+      return;
+    }
+```

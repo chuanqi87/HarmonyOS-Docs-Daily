@@ -1,0 +1,37 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/neural-network-runtime-struct)
+
+[]()[]()  
+# 结构体
+ 
+
+ 
+ 
+ 
+- [OH_NN_UInt32Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-oh-nn-uint32array)
+ 
+ 
+- [OH_NN_QuantParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-oh-nn-quantparam)
+ 
+ 
+- [OH_NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-oh-nn-tensor)
+ 
+ 
+- [OH_NN_Memory](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-oh-nn-memory)
+ 
+ 
+- [OH_NNModel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-oh-nnmodel)
+ 
+ 
+- [OH_NNCompilation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-oh-nncompilation)
+ 
+ 
+- [OH_NNExecutor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-oh-nnexecutor)
+ 
+ 
+- [NN_QuantParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-quantparam)
+ 
+ 
+- [NN_TensorDesc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensordesc)
+ 
+ 
+- [NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)

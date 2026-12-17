@@ -1,0 +1,43 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-fileshare-fileshare-policyinfo)
+
+[]()[]()  
+# FileShare_PolicyInfo
+ 
+
+```c
+typedef struct FileShare_PolicyInfo {...} FileShare_PolicyInfo
+```
+  
+[]()[]()
+#### 概述
+
+需要授予或激活URI访问权限的策略信息，用于描述跨应用文件共享场景中的目标URI和访问模式。
+ 
+起始版本： 12
+ 
+相关模块： [fileShare](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-fileshare)
+ 
+所在头文件： [oh_file_share.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-file-share-h)
+ 
+  
+[]()[]()
+#### 汇总
+
+  
+[]()[]()
+#### [h2]成员变量
+ 
+
+
+ | 名称  | 描述 
+  
+ | char *uri  | 需要授予或激活访问权限的URI，需符合系统URI格式规范。 
+ 
+ | unsigned int length  | uri指向字符串的字节长度，不包含字符串结束符'\0'。 
+ 
+ | unsigned int operationMode  | 
+授予或激活权限的URI访问模式。READ_MODE表示读取权限，WRITE_MODE表示写入权限。
+ 
+ 示例：FileShare_OperationMode.READ_MODE
+ 
+ 或者 FileShare_OperationMode.READ_MODE|FileShare_OperationMode.WRITE_MODE。

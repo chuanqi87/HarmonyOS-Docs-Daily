@@ -1,0 +1,22 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-arkts-errcode)
+
+[]()[]()  
+# 错误码
+ 
+
+ 
+ 
+ 
+- [语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-utils)
+ 
+ 
+- [TSC错误码介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-tsc)
+ 
+ 
+- [编译工具链错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-ets-loader)
+ 
+ 
+- [es2abc编译器错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-es2abc)
+ 
+ 
+- [源码混淆错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-source-obfuscation)

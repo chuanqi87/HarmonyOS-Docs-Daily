@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-group-key)
+
+[]()[]()  
+# 群组密钥
+ 
+
+ 
+ 
+ 
+- [群组密钥介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-group-key-overview)
+ 
+ 
+- [群组密钥(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-group-key-arkts)
+ 
+ 
+- [群组密钥(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-group-key-ndk)

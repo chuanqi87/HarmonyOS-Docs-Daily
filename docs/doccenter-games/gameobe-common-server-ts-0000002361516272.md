@@ -1,0 +1,61 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-common-server-ts-0000002361516272)
+
+[]()[]()  
+# 对象定义
+ 
+
+ 
+ 
+ 
+- [gobeDeveloperCode](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-gobedevelopercode-server-ts-0000002395196201)
+ 
+ 
+- [ActionArgs](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-actionargs-server-ts-0000002361676148)
+ 
+ 
+- [RoomInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-roominfo-server-ts-0000002395356105)
+ 
+ 
+- [RouterInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-routerinfo-server-ts-0000002361516280)
+ 
+ 
+- [UpdateRoomInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-updateroominfo-server-ts-0000002395196209)
+ 
+ 
+- [CacheValue](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-cachevalue-server-ts-0000002361676156)
+ 
+ 
+- [PlayerInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-playerinfo-server-ts-0000002395356113)
+ 
+ 
+- [RecvFromClientInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-recvfromclientinfo-server-ts-0000002361516288)
+ 
+ 
+- [RecvFrameMessage](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-recvframemessage-server-ts-0000002395196213)
+ 
+ 
+- [FrameInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-frameinfo-server-ts-0000002361676160)
+ 
+ 
+- [FrameExtInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-frameextinfo-server-ts-0000002395356117)
+ 
+ 
+- [PlayerStatusInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-frameplayerstatusinfo-server-ts-0000002361516292)
+ 
+ 
+- [FramePlayerPropInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-frameplayerpropinfo-server-ts-0000002395196217)
+ 
+ 
+- [FramePlayerInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-frameplayerinfo-server-ts-0000002361676164)
+ 
+ 
+- [FrameRoomInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-frameroominfo-server-ts-0000002395356121)
+ 
+ 
+- [BaseResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-baseresponse-server-ts-0000002361516296)
+ 
+ 
+- [AuthResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-authresponse-server-ts-0000002395196221)
+ 
+ 
+- [AvailableRoomsResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-availableroomsresponse-server-ts-0000002361676168)

@@ -1,0 +1,24 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/remoteconfig-hos-arkts12-api-0000002665043396)
+
+[]()[]()  
+# 远程配置API
+ 
+
+
+ 
+ 
+ 
+ 
+- [Overview](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/remoteconfig-hos-arkts12-api-overview-0000002694843255)
+ 
+ 
+- [RemoteConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/remoteconfig-hos-arkts12-api-remoteconfig-0000002664883514)
+ 
+ 
+- [ConfigValues](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/remoteconfig-hos-arkts12-api-configvalues-0000002665043408)
+ 
+ 
+- [RemoteConfigOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/remoteconfig-hos-arkts12-api-remoteconfigoptions-0000002683496098)
+ 
+ 
+- [RemoteConfigErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/remoteconfig-hos-arkts12-api-remoteconfigerrorcode-0000002694923363)

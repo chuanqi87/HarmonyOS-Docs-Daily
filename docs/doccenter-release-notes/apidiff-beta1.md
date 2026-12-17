@@ -1,0 +1,27 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/apidiff-beta1)
+
+[]()[]()  
+# API变更清单
+ 
+
+
+ 
+ 
+ 
+ 
+- [HarmonyOS NEXT Beta引入的API](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/apidiff-from-next-beta)
+ 
+ 
+- [HarmonyOS NEXT Developer Beta6引入的API](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/apidiff-from-next-db6)
+ 
+ 
+- [HarmonyOS NEXT Developer Beta5引入的API](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/apidiff-from-next-db5)
+ 
+ 
+- [HarmonyOS NEXT Developer Beta3引入的API](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/apidiff-from-next-db3)
+ 
+ 
+- [HarmonyOS NEXT Developer Beta2引入的API](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/apidiff-from-next-db2)
+ 
+ 
+- [HarmonyOS NEXT Developer Beta1引入的API](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/apidiff-from-next-db1)

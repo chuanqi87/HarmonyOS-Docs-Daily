@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-partner-combined-query-order)
+
+[]()[]()  
+# 查询合单支付订单
+ 
+
+ 
+ 
+ 
+- [通过combinedSysTransOrderNo查询订单信息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-partner-combined-sys-query-order)
+ 
+ 
+- [通过combinedMercOrderNo查询订单信息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-partner-combined-merc-query-order)

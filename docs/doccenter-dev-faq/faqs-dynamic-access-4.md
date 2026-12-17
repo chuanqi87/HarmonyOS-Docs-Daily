@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-dynamic-access-4)
+
+[]()[]()  
+# 没有正式上架的元服务，怎么进行服务动态能力测试？
+ 
+
+没有上架的元服务，接口调用会出现82600003报错提示。如需进行测试，请通过邮件（atomicservice@huawei.com）联系华为运营人员。

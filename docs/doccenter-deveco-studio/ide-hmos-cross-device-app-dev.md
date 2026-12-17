@@ -1,0 +1,34 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-cross-device-app-dev)
+
+[]()[]()  
+# 一次开发多端部署规则@cross-device-app-dev
+ 
+
+ 
+ 
+ 
+- [@cross-device-app-dev/color-contrast](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-color-contrast)
+ 
+ 
+- [@cross-device-app-dev/color-value](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-color-value)
+ 
+ 
+- [@cross-device-app-dev/font-size-unit](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-font-size-unit)
+ 
+ 
+- [@cross-device-app-dev/font-size](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-font-size)
+ 
+ 
+- [@cross-device-app-dev/grid-columns-span](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-grid-columns-span)
+ 
+ 
+- [@cross-device-app-dev/grid-span-value](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-grid-span-value)
+ 
+ 
+- [@cross-device-app-dev/sidebar-navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-sidebar-navigation)
+ 
+ 
+- [@cross-device-app-dev/size-unit](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-size-unit)
+ 
+ 
+- [@cross-device-app-dev/touch-target-size](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-touch-target-size)

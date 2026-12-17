@@ -1,0 +1,34 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-preparations)
+
+[]()[]()  
+# 开发准备
+ 
+
+ 
+ 
+ 
+- [商户入网和获取商户号](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-merc-regist-apply)
+ 
+ 
+- [（可选）特定场景配置操作](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-product-configuration)
+ 
+ 
+- [开通支付服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-config-agc)
+ 
+ 
+- [商户号绑定AppID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-binding-appid-to-merc)
+ 
+ 
+- [准备证书](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-certificates-config)
+ 
+ 
+- [端侧应用配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-config-app-identity-info)
+ 
+ 
+- [云侧服务准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-server-connect)
+ 
+ 
+- [（可选）数字人民币接入准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-digital-cny-pay-preparations)
+ 
+ 
+- [（可选）用户身份验证服务接入准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-real-name-preparations)

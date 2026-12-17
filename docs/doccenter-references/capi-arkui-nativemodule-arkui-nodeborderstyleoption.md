@@ -1,0 +1,20 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nodeborderstyleoption)
+
+[]()[]()  
+# ArkUI_NodeBorderStyle
+ 
+
+```c
+typedef struct ArkUI_NodeBorderStyle ArkUI_NodeBorderStyleOption
+```
+  
+[]()[]()
+#### 概述
+
+定义边框样式配置项，用于设置节点边框的样式类型，支持实线、虚线、点线等多种样式。
+ 
+起始版本： 20
+ 
+相关模块： [ArkUI_RenderNodeUtils](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-rendernodeutils)
+ 
+所在头文件： [native_render.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-render-h)

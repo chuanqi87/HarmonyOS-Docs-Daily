@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-log-system-0000002377468518)
+
+[]()[]()  
+# 日志系统适配
+ 
+
+HarmonyOS日志系统分别提供了ArkTS接口和C/C++接口，并提供不同的日志级别及对应的隐私标识。更多内容请参见[日志打印](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hilog-dev)。

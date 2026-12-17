@@ -1,0 +1,24 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-600)
+
+[]()[]()  
+# OS平台行为变更说明
+ 
+
+
+ 
+ 
+ 
+ 
+- [总览](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-overview-600)
+ 
+ 
+- [6.0.0(20) Beta5引入的行为变更](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-from-600-beta5)
+ 
+ 
+- [6.0.0(20) Beta3引入的行为变更](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-from-600-beta3)
+ 
+ 
+- [6.0.0(20) Beta2引入的行为变更](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-from-600-beta2)
+ 
+ 
+- [6.0.0(20) Beta1引入的行为变更](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-from-600-beta1)

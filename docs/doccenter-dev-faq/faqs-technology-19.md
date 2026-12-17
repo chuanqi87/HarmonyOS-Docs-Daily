@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-technology-19)
+
+[]()[]()  
+# CDN无法配置如何处理？
+ 
+
+建议开发者将静态资源放自己的服务器上，或针对CDN进行域名转发。

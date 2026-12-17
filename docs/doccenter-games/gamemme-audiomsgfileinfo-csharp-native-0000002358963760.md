@@ -1,0 +1,47 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gamemme-audiomsgfileinfo-csharp-native-0000002358963760)
+
+[]()[]()  
+# AudioMsgFileInfo
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+public class AudioMsgFileInfo
+ 
+语音消息文件信息。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+MilliSeconds
+   | 
+long
+   | 
+语音消息时长，单位：毫秒。
+  
+ 
+ | 
+Bytes
+   | 
+long
+   | 
+语音消息文件大小，单位：字节。

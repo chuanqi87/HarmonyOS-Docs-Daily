@@ -1,0 +1,41 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-overview-of-engineering-operator)
+
+[]()[]()  
+# AscendC算子工程开发概述
+ 
+
+工程化算子开发是指基于自定义算子工程完成算子实现、编译部署、单算子调用代码自动生成等一系列流程。
+ 
+该开发流程是标准的开发流程，建议开发者按照该流程进行算子开发。该方式下，算子开发的代码会更规范、统一、易于维护；同时该方式考虑了单算子API调用、算子入图、AI框架调用等功能的集成，使得开发者易于借助DDK框架实现上述功能。
+ 
+工程化算子开发流程如下图所示：
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/XDfhu7juSNCPTxku0nHAyg/zh-cn_image_0000002821838321.png)
+ 
+
+- 
+环境准备。
+  
+
+- CANN软件包安装请参考[环境准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-environment-preparation)。
+
+- [创建算子工程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-creating-an-operator-project)。基于鸿蒙CANN社区recipe仓的工程模板创建算子开发工程。
+
+  
+
+- 
+算子实现。
+  
+
+- [算子原型定义实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-operator-prototype-definition)。通过原型定义来描述算子输入输出、属性等信息以及算子在AI处理器上相关实现信息，并关联tiling实现等函数。
+
+- Kernel侧算子实现和host侧tiling实现请参考[算子实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-operator-implementation-overview)；工程化算子开发，支持开发者调用Tiling API基于DDK提供的编程框架进行tiling开发，kernel侧也提供对应的接口方便开发者获取tiling参数，具体内容请参考[Kernel侧算子实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-operator-implementation-on-the)和[Host侧Tiling实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-tiling-implementation-on-the-host)，由此而带来的额外约束也在上述章节说明。
+
+  
+
+- 
+[编译部署](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-operator-project-compilation)。通过工程编译脚本完成算子的编译部署。
+  
+
+- 
+算子调用。调用单算子API接口，基于C语言的API执行算子。

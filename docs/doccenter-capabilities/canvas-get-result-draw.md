@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/canvas-get-result-draw)
+
+[]()[]()  
+# 画布的获取与绘制结果的显示
+ 
+
+ 
+ 
+ 
+- [画布的获取与绘制结果的显示（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/canvas-get-result-draw-arkts)
+ 
+ 
+- [画布的获取与绘制结果的显示（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/canvas-get-result-draw-c)

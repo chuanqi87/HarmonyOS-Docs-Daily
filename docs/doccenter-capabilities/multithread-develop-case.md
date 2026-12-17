@@ -1,0 +1,46 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multithread-develop-case)
+
+[]()[]()  
+# 应用多线程开发实践案例
+ 
+
+ 
+ 
+ 
+- [批量数据写数据库场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/batch-database-operations-guide)
+ 
+ 
+- [业务模块并发加载场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/concurrent-loading-modules-guide)
+ 
+ 
+- [全局配置项功能场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/global-configuration-guide)
+ 
+ 
+- [ArkUI数据更新场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/makeobserved-sendable)
+ 
+ 
+- [C++线程间数据共享场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-interthread-shared)
+ 
+ 
+- [TaskPool指定任务并发度场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/taskpool-async-task-guide)
+ 
+ 
+- [ArkUI瀑布流渲染场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/taskpool-waterflow)
+ 
+ 
+- [获取最近访问列表场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/sendablelrucache-recent-list)
+ 
+ 
+- [多线程取消TaskPool任务场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-thread-cancel-task)
+ 
+ 
+- [自定义Native Transferable对象的多线程操作场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-coerce-to-native-binding-object)
+ 
+ 
+- [自定义Native Sendable对象的多线程操作场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-define-sendable-object)
+ 
+ 
+- [Worker常驻线程通过TaskPool进行多任务并发处理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-and-taskpool)
+ 
+ 
+- [Sendable对象改造实践](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/sendable-trans-guide)

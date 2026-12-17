@@ -1,0 +1,37 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-works-0000002290527401)
+
+[]()[]()  
+# 游戏核心模块适配
+ 
+
+ 
+ 
+ 
+- [生命周期适配](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-uiability-lifecycle-0000002333176745)
+ 
+ 
+- [线程模型及线程间通信](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-interthead-communication-0000002299257040)
+ 
+ 
+- [音视频适配](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-video-0000002630264564)
+ 
+ 
+- [Node-API跨语言调用](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-using-napi-interaction-0000002411166425)
+ 
+ 
+- [渲染及窗口开发](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-napi-xcomponent-0000002299097400)
+ 
+ 
+- [Native一多适配](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-native-multi-adapt-0000002360976674)
+ 
+ 
+- [触摸及手势事件绑定](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-gesture-events-binding-0000002333256573)
+ 
+ 
+- [文件系统适配](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-file-system-0000002333176749)
+ 
+ 
+- [系统能力适配](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-capability-0000002631326096)
+ 
+ 
+- [日志系统适配](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-log-system-0000002377468518)

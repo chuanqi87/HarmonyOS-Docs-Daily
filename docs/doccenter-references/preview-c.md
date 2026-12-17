@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/preview-c)
+
+[]()[]()  
+# C API
+ 
+
+ 
+ 
+ 
+- [模块](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/openfileboost-index)
+ 
+ 
+- [头文件和结构体](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/openfileboost-total)

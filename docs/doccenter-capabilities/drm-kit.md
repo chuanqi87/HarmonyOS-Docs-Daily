@@ -1,0 +1,22 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-kit)
+
+[]()[]()  
+# DRM Kit（数字版权保护服务）
+ 
+
+ 
+ 
+ 
+- [DRM Kit 简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-overview)
+ 
+ 
+- [数字版权保护(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-arkts-dev-guide)
+ 
+ 
+- [数字版权保护(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-c-dev-guide)
+ 
+ 
+- [基于AVPlayer播放DRM节目(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-avplayer-arkts-integration)
+ 
+ 
+- [基于AVCodec播放DRM节目(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-avcodec-integration)

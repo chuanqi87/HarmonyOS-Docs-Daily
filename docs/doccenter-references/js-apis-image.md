@@ -1,0 +1,82 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-image)
+
+[]()[]()  
+# @ohos.multimedia.image (图片处理)
+ 
+
+ 
+ 
+ 
+- [模块描述](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image)
+ 
+ 
+- [Functions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-f)
+ 
+ 
+- [Interface (AuxiliaryPicture)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-auxiliarypicture)
+ 
+ 
+- [Interface (Image)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-image)
+ 
+ 
+- [Interface (ImageCreator)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagecreator)
+ 
+ 
+- [Interface (ImagePacker)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagepacker)
+ 
+ 
+- [Interface (ImageReceiver)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagereceiver)
+ 
+ 
+- [Interface (ImageSource)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource)
+ 
+ 
+- [Interface (Metadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-metadata)
+ 
+ 
+- [Class (ExifMetadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-exifmetadata)
+ 
+ 
+- [Class (MakerNoteHuaweiMetadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-makernotehuaweimetadata)
+ 
+ 
+- [Class (HeifsMetadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-heifsmetadata)
+ 
+ 
+- [Class (WebPMetadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-webpmetadata)
+ 
+ 
+- [Class (GifMetadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-gifmetadata)
+ 
+ 
+- [Class (JfifMetadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-jfifmetadata)
+ 
+ 
+- [Class (TiffMetadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-tiffmetadata)
+ 
+ 
+- [Class (PngMetadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pngmetadata)
+ 
+ 
+- [Class (XMPMetadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-xmpmetadata)
+ 
+ 
+- [Class (AvisMetadata)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-avismetadata)
+ 
+ 
+- [Interface (Picture)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-picture)
+ 
+ 
+- [Interface (PixelMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)
+ 
+ 
+- [Interfaces (其他)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-i)
+ 
+ 
+- [Enums](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-e)
+ 
+ 
+- [Types](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-t)
+ 
+ 
+- [Constants](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-c)

@@ -1,0 +1,61 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/rtmchannelmemberinfo-harmonyos-0000002358963576)
+
+[]()[]()  
+# RtmChannelMemberInfo
+ 
+ 
+
+
+ | 
+Interface Info
+  
+  
+ | 
+export interface RtmChannelMemberInfo
+ 
+RTM频道内成员信息。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+openId
+   | 
+string
+   | 
+玩家ID。
+  
+ 
+ | 
+status
+   | 
+number
+   | 
+RTM连接状态。
+ 
+
+- 0：未连接
+
+- 1：已连接
+
+  
+ 
+ | 
+playerProperties
+   | 
+{[k: string]: string}
+   | 
+玩家自定义属性。

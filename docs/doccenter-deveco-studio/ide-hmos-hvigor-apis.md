@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-apis)
+
+[]()[]()  
+# 扩展构建API
+ 
+
+ 
+ 
+ 
+- [基础构建能力](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-api)
+ 
+ 
+- [插件上下文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-build-expanding-context)
+ 
+ 
+- [API使用示例](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-build-expanding-sample)

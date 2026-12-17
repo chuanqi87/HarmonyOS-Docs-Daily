@@ -1,0 +1,45 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-dismissgroupconfig-csharp-0000002361676024)
+
+[]()[]()  
+# DismissGroupConfig
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+namespace Com.Huawei.Game.Gobes
+ 
+public class DismissGroupConfig
+ 
+解散小队参数。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Mandatory/Optional
+   | 
+Description
+  
+  
+ | 
+GroupId
+   | 
+string
+   | 
+Mandatory
+   | 
+小队ID。

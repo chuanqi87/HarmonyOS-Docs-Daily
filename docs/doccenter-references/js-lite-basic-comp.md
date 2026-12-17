@@ -1,0 +1,40 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-basic-comp)
+
+[]()[]()  
+# 基础组件
+ 
+
+ 
+ 
+ 
+- [chart](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-chart)
+ 
+ 
+- [image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-image)
+ 
+ 
+- [image-animator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-image-animator)
+ 
+ 
+- [input](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-input)
+ 
+ 
+- [marquee](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-marquee)
+ 
+ 
+- [picker-view](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-picker-view)
+ 
+ 
+- [progress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-progress)
+ 
+ 
+- [qrcode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-qrcode)
+ 
+ 
+- [slider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-slider)
+ 
+ 
+- [switch](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-switch)
+ 
+ 
+- [text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-lite-components-basic-text)

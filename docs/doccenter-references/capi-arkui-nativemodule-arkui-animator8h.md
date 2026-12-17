@@ -1,0 +1,20 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-animator8h)
+
+[]()[]()  
+# ArkUI_Animator*
+ 
+
+```c
+typedef struct ArkUI_Animator* ArkUI_AnimatorHandle
+```
+  
+[]()[]()
+#### 概述
+
+定义animator动画对象指针，用于对ArkUI（方舟UI框架）动画对象进行操作和控制。
+ 
+起始版本： 12
+ 
+相关模块： [ArkUI_NativeModule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule)
+ 
+所在头文件： [native_animate.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-animate-h)

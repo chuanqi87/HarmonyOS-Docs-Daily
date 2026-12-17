@@ -1,0 +1,48 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/apidiff-505-beta1)
+
+[]()[]()  
+# API变更清单
+ 
+
+
+ 
+ 
+ 
+ 
+- [Ability Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-abilitykit-5051)
+ 
+ 
+- [ArkData](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-arkdata-5051)
+ 
+ 
+- [ArkUI](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-arkui-5051)
+ 
+ 
+- [AVSession Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-avsessionkit-5051)
+ 
+ 
+- [Background Tasks Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-backgroundtaskskit-5051)
+ 
+ 
+- [Connectivity Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-connectivitykit-5051)
+ 
+ 
+- [File Manager Service Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-filemanagerservicekit-5051)
+ 
+ 
+- [IAP Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-iapkit-5051)
+ 
+ 
+- [IME Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-imekit-5051)
+ 
+ 
+- [Media Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-mediakit-5051)
+ 
+ 
+- [Payment Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-paymentkit-5051)
+ 
+ 
+- [PDF Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-pdfkit-5051)
+ 
+ 
+- [Preview Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-previewkit-5051)

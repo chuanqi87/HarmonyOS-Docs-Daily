@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-arkweb-77)
+
+[]()[]()  
+# Web组件的滚动条能否设置隐藏
+ 
+
+Web组件可以设置[horizontalScrollBarAccess](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#horizontalscrollbaraccess9)(false)属性和[verticalScrollBarAccess](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#verticalscrollbaraccess9)(false)属性分别设置横向和纵向滚动条的可见性。

@@ -1,0 +1,11 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-arkui-167)
+
+[]()[]()  
+# 如何实现一个组件不停地旋转
+ 
+
+可以通过属性动画的方式实现。
+ 
+参考链接
+ 
+[属性动画 (animation)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-animatorproperty)

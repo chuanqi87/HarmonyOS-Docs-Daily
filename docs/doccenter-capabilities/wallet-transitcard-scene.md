@@ -1,0 +1,19 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wallet-transitcard-scene)
+
+[]()[]()  
+# 开发场景
+ 
+
+ 
+ 
+ 
+- [开通交通卡](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wallet-transitcard-scene-open)
+ 
+ 
+- [充值交通卡](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wallet-transitcard-scene-recharge)
+ 
+ 
+- [更新交通卡](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wallet-transitcard-scene-update)
+ 
+ 
+- [删除交通卡](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wallet-transitcard-scene-delete)

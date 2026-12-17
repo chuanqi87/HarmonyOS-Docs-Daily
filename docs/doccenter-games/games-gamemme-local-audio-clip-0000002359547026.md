@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-gamemme-local-audio-clip-0000002359547026)
+
+[]()[]()  
+# 效果音播放
+ 
+
+ 
+ 
+ 
+- [概述](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-gamemme-local-audio-clip-overview-0000002360650104)
+ 
+ 
+- [HarmonyOS 5.0及以上](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-gamemme-playlocalaudioclip-harmonyos-0000002304472624)
+ 
+ 
+- [C#（Native）](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-gamemme-playlocalaudioclip-csharp-native-0000002359547166)

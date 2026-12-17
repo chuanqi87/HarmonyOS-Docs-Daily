@@ -11,3 +11,6 @@
 !/index.json
 !/scripts/
 !/scripts/*.sh
+!/docs/
+!/docs/doccenter-*/
+!/docs/doccenter-*/*.md

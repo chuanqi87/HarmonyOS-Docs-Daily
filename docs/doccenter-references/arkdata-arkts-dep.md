@@ -1,0 +1,22 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkdata-arkts-dep)
+
+[]()[]()  
+# 已停止维护的接口
+ 
+
+ 
+ 
+ 
+- [@ohos.data.distributedData (分布式数据管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributed-data)
+ 
+ 
+- [@ohos.data.rdb (关系型数据库)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-rdb)
+ 
+ 
+- [@ohos.data.storage (轻量级存储)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-storage)
+ 
+ 
+- [@system.storage (数据存储)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-system-storage)
+ 
+ 
+- [data/rdb](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/data-rdb)

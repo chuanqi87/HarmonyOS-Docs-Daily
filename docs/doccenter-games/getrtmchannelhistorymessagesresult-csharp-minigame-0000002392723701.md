@@ -1,0 +1,63 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/getrtmchannelhistorymessagesresult-csharp-minigame-0000002392723701)
+
+[]()[]()  
+# GetRtmChannelHistoryMessagesResult
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+public class GetRtmChannelHistoryMessagesResult : [ErrorResult](https://developer.huawei.com/consumer/cn/doc/doccenter-games/errorresult-csharp-minigame-0000002392643857)
+ 
+查询RTM频道历史消息结果。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+ChannelId
+   | 
+string
+   | 
+频道ID。
+  
+ 
+ | 
+ChannelMessages
+   | 
+List<[RtmChannelHistoryMessageNotify](https://developer.huawei.com/consumer/cn/doc/doccenter-games/rtmchannelhistorymessage-csharp-minigame-0000002358963824)>
+   | 
+历史消息。
+  
+ 
+ | 
+Code
+   | 
+int
+   | 
+返回码。
+  
+ 
+ | 
+Msg
+   | 
+string
+   | 
+描述信息。

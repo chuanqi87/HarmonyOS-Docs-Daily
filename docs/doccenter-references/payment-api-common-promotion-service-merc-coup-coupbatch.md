@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch)
+
+[]()[]()  
+# 券批次
+ 
+
+ 
+ 
+ 
+- [创建券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)
+ 
+ 
+- [修改券批次信息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-update)
+ 
+ 
+- [查询券批次详情](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-query)
+ 
+ 
+- [上传券预存Code](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upload)
+ 
+ 
+- [修改券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)
+ 
+ 
+- [设置回调通知地址](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-callbackurl-update)
+ 
+ 
+- [查询回调通知地址](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-callbackurl-select)

@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-unionid-login)
+
+[]()[]()  
+# 华为账号登录（获取UnionID/OpenID）
+ 
+
+ 
+ 
+ 
+- [使用“华为账号登录”按钮登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-unionid-login-button)
+ 
+ 
+- [使用自定义按钮登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-unionid-login-api)

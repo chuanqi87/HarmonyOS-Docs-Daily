@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/faqs-ide-app-release)
+
+[]()[]()  
+# 应用发布
+ 
+
+ 
+ 
+ 
+- [上传软件包时，提示”No app with the specified package name is found under the team.”](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/faqs-ide-app-release-1)
+ 
+ 
+- [直接用DevEco Studio上传软件包报错](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/faqs-ide-app-release-2)

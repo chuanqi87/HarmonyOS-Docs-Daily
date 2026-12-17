@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-devicesecurity-trustedauth)
+
+[]()[]()  
+# 数字盾服务
+ 
+
+元服务的数字盾服务的开发方式与传统应用数字盾服务的开发方式相同，详见[数字盾服务开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-trustedauth-service)。

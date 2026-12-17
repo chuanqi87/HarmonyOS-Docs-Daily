@@ -1,0 +1,20 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-embeddedcomponentoption)
+
+[]()[]()  
+# ArkUI_EmbeddedComponentOption
+ 
+
+```c
+typedef struct ArkUI_EmbeddedComponentOption ArkUI_EmbeddedComponentOption
+```
+  
+[]()[]()
+#### 概述
+
+为EmbeddedComponent定义配置参数ArkUI_EmbeddedComponentOption，用于在创建或配置EmbeddedComponent时设置该组件的配置选项，适用于需要在页面中嵌入并管理其他组件的嵌入式UI开发场景。
+ 
+起始版本： 20
+ 
+相关模块： [ArkUI_NativeModule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule)
+ 
+所在头文件： [embedded_component.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-embedded-component-h)

@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_watchdev)
+
+[]()[]()  
+# 穿戴侧应用开发
+ 
+
+ 
+ 
+ 
+- [已连接对端设备查询](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/watch_query_connected_devices)
+ 
+ 
+- [应用间消息通信](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/watch_p2p_communication)

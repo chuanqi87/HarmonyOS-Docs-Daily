@@ -1,0 +1,47 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/getrtmchannelplayerpropertiesreq-csharp-native-0000002392643705)
+
+[]()[]()  
+# GetRtmChannelPlayerPropertiesReq
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+public class GetRtmChannelPlayerPropertiesReq
+ 
+查询RTM频道内玩家自定义属性请求。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+ChannelId
+   | 
+string
+   | 
+频道ID，仅支持数字(0-9)和字母 (A-Z,a-z)。
+  
+ 
+ | 
+OpenIds
+   | 
+List<string>
+   | 
+玩家ID集合。最多支持100人。

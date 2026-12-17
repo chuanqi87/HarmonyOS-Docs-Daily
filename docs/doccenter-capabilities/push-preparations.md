@@ -1,0 +1,19 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-preparations)
+
+[]()[]()  
+# 开发准备
+ 
+
+ 
+ 
+ 
+- [学习Push Kit接入规范](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-specification)
+ 
+ 
+- [开通推送服务与接入准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-config-setting)
+ 
+ 
+- [申请推送场景化消息权益](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-apply-right)
+ 
+ 
+- [获取Push Token](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-get-token)

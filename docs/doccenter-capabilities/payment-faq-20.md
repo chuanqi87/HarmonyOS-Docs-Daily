@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-faq-20)
+
+[]()[]()  
+# 请求头PayMercAuth中的callerId和请求体中的mercNo或者combineMercNo是什么关系？
+ 
+
+callerId和mercNo或者combineMercNo都是请求发起方商户号。

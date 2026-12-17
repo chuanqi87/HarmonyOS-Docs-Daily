@@ -1,0 +1,81 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-metadatabinding)
+
+[]()[]()   
+# 元数据绑定错误码
+   
+    
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/6XBTcUpjTyyGhfHWOMj1nA/note_3.0-zh-cn.png)      
+      
+以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)说明文档。
+     
+    
+    
+     []()[]()     
+#### 32100001 文件创建失败
+     
+错误信息
+     
+Internal handling failed.
+     
+错误描述
+     
+当调用元数据绑定模块接口时，若文件创建失败，会报此错误码。
+     
+可能原因
+     
+服务状态异常。
+     
+处理步骤
+     
+      
+- 定时重试操作，如间隔1s或者按照指数增长间隔重试。
+      
+- 连续重试3次不可用则停止尝试，返回原始图片文件。
+     
+    
+    
+     []()[]()     
+#### 32100004 订阅失败
+     
+错误信息
+     
+Subscription Failed. Possible causes: 1. Abnormal system capability. 2. IPC communication abnormality. 3. Algorithm loading exception.
+     
+错误描述
+     
+当调用metadataBinding模块on接口时，若订阅失败，会报此错误码。
+     
+可能原因
+     
+订阅异常。
+     
+处理步骤
+     
+      
+- 定时重试操作，如间隔1s或者按照指数增长间隔重试。
+      
+- 连续重试3次不可用则停止尝试。
+     
+    
+    
+     []()[]()     
+#### 32100005 取消订阅失败
+     
+错误信息
+     
+Unsubscription Failed. Possible causes: 1. Abnormal system capability. 2. IPC communication abnormality.
+     
+错误描述
+     
+当调用metadataBinding模块off接口时，若取消订阅失败，会报此错误码。
+     
+可能原因
+     
+取消订阅异常。
+     
+处理步骤
+     
+      
+- 定时重试操作，如间隔1s或者按照指数增长间隔重试。
+      
+- 连续重试3次不可用则停止尝试。

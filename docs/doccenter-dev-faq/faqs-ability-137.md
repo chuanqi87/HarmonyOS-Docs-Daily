@@ -1,0 +1,44 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ability-137)
+
+[]()[]()  
+# 应用和元服务列表中无图标显示
+ 
+
+[]()[]()
+#### 问题现象
+
+在系统的“设置->应用和元服务”中，列表中无图标显示。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/CpTNX__RTvWdZ3KFwDH9_A/zh-cn_image_0000002628789134.png)
+ 
+ 
+[]()[]()
+#### 背景知识
+
+
+- [应用图标](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/application-icon-0000001953444009)设计的核心是简洁、高效和品牌识别度。一个好的图标可以准确传达应用相关信息，也可以帮助用户快速定位你的应用。应用图标分为[分层图标](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-layered-process)和[单层图标](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-normal-process)，分层图标包括前景图和背景图两层。
+
+- [应用图标和名称配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-component-configuration-stage#应用图标和名称配置)通常一起配置，对应app.json5配置文件和module.json5配置文件中的icon和label。
+
+ 
+ 
+[]()[]()
+#### 问题定位
+
+查看工程代码的app.json5文件，app->icon配置项是否配置错误，配置的图片资源是否仅仅是白色背景。
+ 
+ 
+[]()[]()
+#### 分析结论
+
+工程代码的app.json5文件，配置项app->icon配置错误，配置的图片资源仅仅是白色背景，不是带有前景图和背景图的分层图标。
+ 
+ 
+[]()[]()
+#### 修改建议
+
+参考[分层图标-开发步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-layered-process#开发步骤)，在工程代码的app.json5文件，正确配置app->icon配置项为带有前景图和背景图的资源变量。
+ 
+工程AppScope路径文件结构如下：
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ZIa5mZEMR7ue6Y5-zwgEGw/zh-cn_image_0000002658988445.png)

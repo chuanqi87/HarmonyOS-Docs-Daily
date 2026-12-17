@@ -1,0 +1,46 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-data-agreementbaseinfo-user-0000002236201290)
+
+[]()[]()  
+# AgreementBaseInfo（用户协议）
+ 
+ 
+
+
+ | 
+参数名称
+   | 
+必选(M)/可选(O)
+   | 
+类型
+   | 
+参数说明
+  
+  
+ | 
+name
+   | 
+M
+   | 
+String(100)
+   | 
+用户协议名称。
+  
+ 
+ | 
+agreementTitle
+   | 
+O
+   | 
+String(100)
+   | 
+用户协议标题。
+  
+ 
+ | 
+userAgreementUrl
+   | 
+O
+   | 
+String(512)
+   | 
+用户协议URL。

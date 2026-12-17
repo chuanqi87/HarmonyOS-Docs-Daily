@@ -1,0 +1,38 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-arkts-142)
+
+[]()[]()  
+# 如何在调用处实现接口中的方法
+ 
+
+示例代码如下：
+ 
+```screen
+// The custom interface is as follows:
+export interface OnTrustListener {
+  OnSuccess: (data: string) => void;
+  OnError: (error: string) => void;
+}
+
+@Component
+export struct InterfaceUse {
+  private listener: OnTrustListener = {
+    OnSuccess: (data: string) => {
+      console.info('data is:' + data);
+    },
+    OnError: (error: string) => {
+      console.info('error is:' + error);
+    }
+  };
+
+  build() {
+    Column() {
+      Button('click me')
+        .onClick((event: ClickEvent) => {
+          this.listener.OnSuccess('success');
+        })
+    }
+    .width('100%')
+    .height('100%')
+  }
+}
+```

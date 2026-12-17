@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/get-body)
+
+[]()[]()  
+# 人体骨骼点识别与跟踪
+ 
+
+ 
+ 
+ 
+- [人体骨骼点识别与跟踪介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-body-conversion)
+ 
+ 
+- [人体跟踪与骨骼关键点识别（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-body)
+ 
+ 
+- [人体跟踪与骨骼关键点识别（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-c-body)

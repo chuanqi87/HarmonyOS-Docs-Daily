@@ -1,0 +1,27 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-gamemme-getrtmsubscribedchannel-harmonyos-0000002338703697)
+
+[]()[]()   
+# 查询已订阅频道列表
+   
+    
+当订阅若干频道后，可通过查询已订阅的频道列表信息，查看频道的订阅情况。
+    
+     []()[]()     
+#### 前提条件
+     
+      
+- 您已[集成游戏多媒体SDK](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-gamemme-integratingsdk-harmonyos-0000002304632332)。
+      
+- 您已[创建游戏多媒体实例](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-gamemme-engine-harmonyos-0000002304472616#section1093713161034)。
+     
+    
+    
+     []()[]()     
+#### 开发步骤
+     
+      如需查询已订阅的频道列表，调用[GameMediaEngine.getRtmSubscribedChannelInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gamemme-gamemediaengine-harmonyos-0000002392643485#section78665154216)方法，即可获取当前已订阅的所有频道列表。      
+```screen
+gameMediaEngine.getRtmSubscribedChannelInfo().then((result) => {
+        // 可根据需求将数据进行处理
+});
+```

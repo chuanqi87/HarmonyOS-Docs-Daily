@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-cryptoframework-guidelines)
+
+[]()[]()  
+# 使用加解密算法库
+ 
+
+元服务使用加解密算法库的开发方式与传统应用使用加解密算法库的开发方式相同，详见[加解密算法库开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-architecture-kit-intro)。

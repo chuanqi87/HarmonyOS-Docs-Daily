@@ -1,0 +1,73 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/agc-help-card-design-example-0000002349021736)
+
+[]()[]()  
+# 模板卡片设计说明和示例
+ 
+
+当前模板卡片类型支持图文版、双按钮版、单按钮版三种，卡片样式仅支持2*2尺寸规格。在卡片设计过程中，您可参照本章节设计不同业务类型的模板卡片。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Q30JQyeqTqmw1TIAuzRnjg/caution_3.0-zh-cn.png) 
+
+
+- 图文版主题图顶部和底部不建议放置重要内容，以防被蒙层或其他输入信息遮挡。重要内容建议放在中间。
+
+- 双按钮和单按钮背景图建议不要太抢眼，以免妨碍卡片阅读。
+
+ 
+
+ 
+[]()[]()
+#### 图文版
+ 
+
+
+ | 
+卡片布局
+   | 
+卡片示例
+  
+  
+ | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/FCAK7XTtTcC7cAPUU_Yu_Q/zh-cn_image_0000002718930334.png)
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Tz_Y19AbRvijkKZ4GX5s5A/zh-cn_image_0000002748610233.png)
+  
+  
+ 
+ 
+ 
+[]()[]()
+#### 双按钮版
+ 
+
+
+ | 
+卡片布局
+   | 
+卡片示例
+  
+  
+ | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/kk2xOyTLTZWOa6tJf7jDGw/zh-cn_image_0000002719090260.png)
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/-FqndswnRD2cdV-2bkGenw/zh-cn_image_0000002718930340.png)
+  
+  
+ 
+ 
+ 
+[]()[]()
+#### 单按钮版
+ 
+
+
+ | 
+卡片布局
+   | 
+卡片示例
+  
+  
+ | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/TNmslDvKSTyMNJdxDfJcNg/zh-cn_image_0000002719090254.png)
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/pJJJ7Bo5QVWdGZYnUchiGg/zh-cn_image_0000002748530161.png)

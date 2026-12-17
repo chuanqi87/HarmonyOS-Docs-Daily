@@ -1,0 +1,42 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/quickgame-filing-pc-terminate-0000001761919188)
+
+[]()[]()  
+# 注销核准（备案）
+ 
+
+[]()[]()
+#### 注销主体
+
+注销主体将在工信部删除主体及主体下的网站/APP/快应用/快游戏的核准（备案）信息，届时互联网信息服务将不可使用。操作步骤如下：
+ 
+
+- 登录[华为云核准（备案）系统](https://beian.huaweicloud.com/?utm_source=HUAWEI%2BDeveloper&utm_adplace=AdPlace099034)，左侧菜单栏点击“我的备案”，右侧页面点击“注销主体”。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/GiCE_mBkTLuQrmpO6xeUaw/zh-cn_image_0000001962726141.png)
+ 
+
+- 在“注销主体”页面填写负责人的手机/邮箱，且选择注销原因后点击“下一步，提交审核”，在弹出的“确认要注销主体”窗口点击“确认”。
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/IFXJ1oRqQqq3DgUgIl67PA/zh-cn_image_0000001935806998.png)
+ 
+
+- 提交申请后，华为平台将自动审核您的申请。您需前往工信部网站核验短信验证码，详情请参见[工信部核验核准（备案）短信](https://developer.huawei.com/consumer/cn/doc/doccenter-games/quickgame-filing-sms-verify-0000001818117885)。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/lIu6jwWJSDiH2znvgnlJAw/zh-cn_image_0000001836454109.png)
+ 
+
+ 
+ 
+[]()[]()
+#### 注销互联网信息
+
+注销互联网信息将在工信部删除主体下快游戏的核准（备案）信息，届时该互联网信息服务将不可使用。操作步骤如下：
+ 
+
+- 使用华为云账号登录[华为云核准（备案）系统](https://beian.huaweicloud.com/?utm_source=HUAWEI%2BDeveloper&utm_adplace=AdPlace099034)，左侧菜单栏选择“我的备案”，右侧页面选择“更多 > 注销互联网信息”。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/uJcydvuzR7qsznIPmGsE-Q/zh-cn_image_0000001935647982.png)
+ 
+
+- 在“注销互联网信息”页面填写负责人的手机/邮箱，选择注销原因后点击“下一步，提交审核”，在弹出的“确认要注销互联网信息”窗口点击“确认”。
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/R2H8x-MuTxmvR9xO-XiahQ/zh-cn_image_0000001935648010.png)
+ 
+
+- 提交申请后，华为平台将自动审核您的申请。您需前往工信部网站核验短信验证码，详情请参见[工信部核验核准（备案）短信](https://developer.huawei.com/consumer/cn/doc/doccenter-games/quickgame-filing-sms-verify-0000001818117885)。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/PpMWNSASQ82tBHH5C78erw/zh-cn_image_0000001789734864.png)

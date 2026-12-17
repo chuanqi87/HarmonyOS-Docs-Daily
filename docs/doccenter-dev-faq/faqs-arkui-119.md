@@ -1,0 +1,11 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-arkui-119)
+
+[]()[]()  
+# 弹窗弹出时，输入框如何用代码设置全选
+ 
+
+TextInput组件的setTextSelection属性可用于设置文本选择区域。
+ 
+参考链接
+ 
+[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)

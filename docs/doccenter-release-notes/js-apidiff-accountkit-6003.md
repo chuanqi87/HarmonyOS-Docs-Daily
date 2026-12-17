@@ -1,0 +1,79 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-accountkit-6003)
+
+[]()[]()  
+# Account Kit
+ 
+ 
+
+
+ | 操作  | 旧版本  | 新版本  | d.ts文件 
+  
+ | API从不支持元服务到支持元服务  | 
+类名：AuthorizationWithHuaweiIDCredential；
+ 
+API声明：readonly avatarUri?: string;
+ 
+差异内容：NA
+   | 
+类名：AuthorizationWithHuaweiIDCredential；
+ 
+API声明：readonly avatarUri?: string;
+ 
+差异内容：atomicservice
+   | api/@hms.core.authentication.d.ts 
+ 
+ | API从不支持元服务到支持元服务  | 
+类名：AuthorizationWithHuaweiIDCredential；
+ 
+API声明：readonly nickName?: string;
+ 
+差异内容：NA
+   | 
+类名：AuthorizationWithHuaweiIDCredential；
+ 
+API声明：readonly nickName?: string;
+ 
+差异内容：atomicservice
+   | api/@hms.core.authentication.d.ts 
+ 
+ | 接口新增可选属性  | 
+类名：global；
+ 
+API声明：
+ 
+差异内容：NA
+   | 
+类名：LoginPanelParams；
+ 
+API声明：securityVerification?: boolean;
+ 
+差异内容：securityVerification?: boolean;
+   | api/@hms.core.account.LoginComponent.d.ets 
+ 
+ | 接口新增可选属性  | 
+类名：global；
+ 
+API声明：
+ 
+差异内容：NA
+   | 
+类名：HuaweiIDCredential；
+ 
+API声明：readonly enableSecurityVerification?: boolean;
+ 
+差异内容：readonly enableSecurityVerification?: boolean;
+   | api/@hms.core.account.LoginComponent.d.ets 
+ 
+ | 接口新增可选属性  | 
+类名：global；
+ 
+API声明：
+ 
+差异内容：NA
+   | 
+类名：LoginWithHuaweiIDButtonParams；
+ 
+API声明：securityVerification?: boolean;
+ 
+差异内容：securityVerification?: boolean;
+   | api/@hms.core.account.LoginComponent.d.ets

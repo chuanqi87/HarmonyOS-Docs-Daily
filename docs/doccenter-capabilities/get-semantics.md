@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/get-semantics)
+
+[]()[]()  
+# 平面语义
+ 
+
+ 
+ 
+ 
+- [平面语义介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-get-semantics-conversion)
+ 
+ 
+- [识别平面语义（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-get-semantics)
+ 
+ 
+- [识别平面语义（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-c-get-semantics)

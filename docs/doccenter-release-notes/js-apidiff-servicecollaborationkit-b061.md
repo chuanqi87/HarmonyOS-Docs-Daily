@@ -1,0 +1,21 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-servicecollaborationkit-b061)
+
+[]()[]()  
+# Service Collaboration Kit
+ 
+ 
+
+
+ | 操作  | 旧版本  | 新版本  | d.ts文件 
+  
+ | 新增API  | NA  | 
+类名：global；
+ 
+API声明：@Builder
+ 
+declare function createCollaborationServiceMenuItems(businessFilter: Array<CollaborationServiceFilter>, canReceiveNumber: number): void;
+ 
+差异内容：@Builder
+ 
+declare function createCollaborationServiceMenuItems(businessFilter: Array<CollaborationServiceFilter>, canReceiveNumber: number): void;
+   | api/@hms.collaboration.service.d.ets

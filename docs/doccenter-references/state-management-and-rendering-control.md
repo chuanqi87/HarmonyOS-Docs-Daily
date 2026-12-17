@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/state-management-and-rendering-control)
+
+[]()[]()  
+# 状态管理与渲染控制
+ 
+
+ 
+ 
+ 
+- [应用级变量的状态管理](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-state-management)
+ 
+ 
+- [内置环境变量说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-state-management-environment-variables)
+ 
+ 
+- [ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-foreach)
+ 
+ 
+- [LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)
+ 
+ 
+- [Repeat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-repeat)
+ 
+ 
+- [状态管理V1装饰器](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/v1-state-management-decorator)
+ 
+ 
+- [状态管理V2装饰器](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/v2-state-management-decorator)

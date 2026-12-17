@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/enterprisethreatprotection-virusremediation-content)
+
+[]()[]()  
+# 病毒检测与处置
+ 
+
+ 
+ 
+ 
+- [启动应用目录文件扫描任务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/enterprisethreatprotection-virusremediation-scan)
+ 
+ 
+- [打开文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/enterprisethreatprotection-virusremediation-open)
+ 
+ 
+- [文件隔离](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/enterprisethreatprotection-virusremediation-isolate)
+ 
+ 
+- [文件隔离恢复](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/enterprisethreatprotection-virusremediation-restore)
+ 
+ 
+- [文件隔离删除](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/enterprisethreatprotection-virusremediation-remove)
+ 
+ 
+- [隔离查询](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/enterprisethreatprotection-virusremediation-query)
+ 
+ 
+- [威胁进程终止](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/enterprisethreatprotection-virusremediation-terminate)

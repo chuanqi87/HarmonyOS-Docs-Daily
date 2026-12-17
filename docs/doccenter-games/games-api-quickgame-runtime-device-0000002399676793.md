@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-device-0000002399676793)
+
+[]()[]()  
+# 设备
+ 
+
+ 
+ 
+ 
+- [加速计](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-acceler-0000002366156868)
+ 
+ 
+- [电量](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-battery-0000002399796669)
+ 
+ 
+- [剪贴板](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-clipboard-0000002365996972)
+ 
+ 
+- [罗盘](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-compass-0000002399676797)
+ 
+ 
+- [网络](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-network-0000002366156872)
+ 
+ 
+- [屏幕](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-screen-0000002399796673)
+ 
+ 
+- [震动](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-vibrator-0000002365996976)

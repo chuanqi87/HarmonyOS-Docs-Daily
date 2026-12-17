@@ -1,0 +1,43 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/basic-services-headerfile)
+
+[]()[]()  
+# 头文件
+ 
+
+ 
+ 
+ 
+- [deviceinfo.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-deviceinfo-h)
+ 
+ 
+- [ohbattery_info.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohbattery-info-h)
+ 
+ 
+- [oh_commonevent.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-commonevent-h)
+ 
+ 
+- [oh_commonevent_support.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-commonevent-support-h)
+ 
+ 
+- [oh_pasteboard.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-h)
+ 
+ 
+- [oh_pasteboard_err_code.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-err-code-h)
+ 
+ 
+- [os_account.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-os-account-h)
+ 
+ 
+- [os_account_common.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-os-account-common-h)
+ 
+ 
+- [ohprint.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohprint-h)
+ 
+ 
+- [ohscan.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohscan-h)
+ 
+ 
+- [time_service.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-time-service-h)
+ 
+ 
+- [ohusb_manager.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohusb-manager-h)

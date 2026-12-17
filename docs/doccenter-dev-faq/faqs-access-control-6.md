@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-access-control-6)
+
+[]()[]()  
+# user_grant权限预授权，可以使用吗
+ 
+
+当前权限预授权功能尚未开放。

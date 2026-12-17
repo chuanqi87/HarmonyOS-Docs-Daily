@@ -1,0 +1,10 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-accessibility-kit)
+
+[]()[]()  
+# 无障碍开发（Accessibility）
+ 
+
+ 
+ 
+ 
+- [聚焦输入框，拉起小艺键盘输入时会重复朗读，比如输入“1”，会读“1 1”](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-accessibility-1)

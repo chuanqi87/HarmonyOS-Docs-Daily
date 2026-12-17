@@ -1,0 +1,15 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/pgd-sharedcomponent-definition-0000002498341246)
+
+[]()[]()  
+# 定义SharedComponent
+ 
+
+通过实现IShared接口，定义SharedComponent
+ 
+```screen
+// 定义共享组件
+public struct SharedComponent1 : IShared
+{
+    public int value;
+}
+```

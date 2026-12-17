@@ -1,0 +1,25 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/distributed-service-arkts)
+
+[]()[]()  
+# ArkTS API
+ 
+
+ 
+ 
+ 
+- [@ohos.distributedDeviceManager (设备管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributeddevicemanager)
+ 
+ 
+- [@ohos.distributedsched.abilityConnectionManager (应用多端协同管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributed-abilityconnectionmanager)
+ 
+ 
+- [@ohos.application.DistributedExtensionAbility (协同Extension)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributedextensionability)
+ 
+ 
+- [@ohos.application.DistributedExtensionContext (协同Extension上下文)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributedextensioncontext)
+ 
+ 
+- [@ohos.distributedsched.linkEnhance (增强连接)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-link-enhance)
+ 
+ 
+- [@ohos.distributedsched.proxyChannelManager (代理通道管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-proxychannelmanager)

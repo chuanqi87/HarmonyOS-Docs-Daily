@@ -1,0 +1,60 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/apidiff-6112)
+
+[]()[]()  
+# 6.1.1(24) Release引入的API
+ 
+
+
+ 
+ 
+ 
+ 
+- [Ability Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-abilitykit-6112)
+ 
+ 
+- [ArkGraphics 2D](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-arkgraphics2d-6112)
+ 
+ 
+- [ArkTS](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-arkts-6112)
+ 
+ 
+- [ArkUI](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-arkui-6112)
+ 
+ 
+- [ArkWeb](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-arkweb-6112)
+ 
+ 
+- [Audio Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-audiokit-6112)
+ 
+ 
+- [Background Tasks Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-backgroundtaskskit-6112)
+ 
+ 
+- [Call Service Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-callservicekit-6112)
+ 
+ 
+- [Camera Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-camerakit-6112)
+ 
+ 
+- [Contacts Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-contactskit-6112)
+ 
+ 
+- [Core File Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-corefilekit-6112)
+ 
+ 
+- [Distributed Service Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-distributedservicekit-6112)
+ 
+ 
+- [Enterprise Threat Protection Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-enterprisethreatprotectionkit-6112)
+ 
+ 
+- [MDM Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-mdmkit-6112)
+ 
+ 
+- [Media Library Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-medialibrarykit-6112)
+ 
+ 
+- [Performance Analysis Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-performanceanalysiskit-6112)
+ 
+ 
+- [Wear Engine](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-wearengine-6112)

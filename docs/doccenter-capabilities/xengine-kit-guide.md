@@ -1,0 +1,46 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-guide)
+
+[]()[]()  
+# XEngine Kit（GPU加速引擎服务）
+ 
+
+ 
+ 
+ 
+- [XEngine Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-introduction)
+ 
+ 
+- [空域GPU超分](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-gpu-spatial-upscaling)
+ 
+ 
+- [时域AI超分](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-ai-temporal-upscaling)
+ 
+ 
+- [空域AI超分](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-ai-spatial-upscaling)
+ 
+ 
+- [自适应VRS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-adaptive-vrs)
+ 
+ 
+- [Subpass Shading](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-subpass-shading)
+ 
+ 
+- [光线追踪反射](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-rt-reflection)
+ 
+ 
+- [光线追踪阴影和环境光遮蔽](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-rt-shadow-and-ao)
+ 
+ 
+- [光线追踪全局光照](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-rt-global-illumination)
+ 
+ 
+- [控显分离](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-control-display-separation)
+ 
+ 
+- [Maleoon API](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-maleoon-api)
+ 
+ 
+- [XEngine Kit常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-faq)
+ 
+ 
+- [XEngine Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-glossary)

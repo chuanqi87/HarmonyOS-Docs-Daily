@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-debug-0000002351933789)
+
+[]()[]()  
+# 调试与分析
+ 
+
+ 
+ 
+ 
+- [快游戏调试](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-debug-quickgame-0000002544859545)
+ 
+ 
+- [性能分析](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-tool-performance-analysis-0000002513339582)

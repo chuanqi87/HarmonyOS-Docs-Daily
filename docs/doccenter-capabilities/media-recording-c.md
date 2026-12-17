@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-recording-c)
+
+[]()[]()  
+# 录制
+ 
+
+ 
+ 
+ 
+- [使用AVRecorder录制音频(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ndk-avrecorder-for-audio-recording)
+ 
+ 
+- [使用AVRecorder录制视频(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ndk-avrecorder-for-video-recording)
+ 
+ 
+- [使用AVScreenCapture录屏取码流(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avscreencapture-for-buffer)
+ 
+ 
+- [使用AVScreenCapture录屏写文件(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avscreencapture-for-file)
+ 
+ 
+- [使用AVScreenCapture实现窗口级录屏(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avscreencapture-for-file-with-window)
+ 
+ 
+- [基于AVScreenCapture实现屏幕录制（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avscreencapture-screen-recording-c)
+ 
+ 
+- [屏幕录制支持矩形区域录制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-supports-rectangular-area-recording)

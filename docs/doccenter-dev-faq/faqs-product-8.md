@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-product-8)
+
+[]()[]()  
+# 元服务能使用的API，应用也都可以使用吗？
+ 
+
+元服务代码可以复用到应用，将应用代码中的API全部替换为元服务API集中的API后可复用。

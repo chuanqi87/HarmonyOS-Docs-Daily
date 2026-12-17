@@ -1,0 +1,15 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-from-600-beta2)
+
+[]()[]()  
+# 6.0.0(20) Beta2引入的行为变更
+ 
+
+
+ 
+ 
+ 
+ 
+- [OS平台API行为的变更](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-for-all-apps-6002)
+ 
+ 
+- [UX样式或效果的变更](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-ux-6002)

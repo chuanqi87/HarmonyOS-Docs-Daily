@@ -1,0 +1,43 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-app)
+
+[]()[]()  
+# 应用调试
+ 
+
+ 
+ 
+ 
+- [调试概述](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-device)
+ 
+ 
+- [自定义运行/调试配置](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-debug-configurations)
+ 
+ 
+- [代码调试](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-debugging)
+ 
+ 
+- [开发者模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-developer-options)
+ 
+ 
+- [布局分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-arkui-inspector)
+ 
+ 
+- [访问设备文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-device-file-explorer)
+ 
+ 
+- [位置模拟](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-mock-location)
+ 
+ 
+- [数据库调试](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-database-inspector)
+ 
+ 
+- [截屏](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-screenshot)
+ 
+ 
+- [录屏](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-screen-recording)
+ 
+ 
+- [设备投屏](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-screen-mirroring)
+ 
+ 
+- [调试错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-debug-errorcode)

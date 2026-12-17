@@ -1,0 +1,40 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-module-management)
+
+[]()[]()  
+# 模块管理
+ 
+
+ 
+ 
+ 
+- [添加和删除模块](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-add-new-module)
+ 
+ 
+- [导入和引用模块](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-import-module)
+ 
+ 
+- [卸载和加载模块](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-load-unload-modules)
+ 
+ 
+- [开发发布和管理共享包](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-creating-har-api9)
+ 
+ 
+- [ohpm-repo私仓搭建工具](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo)
+ 
+ 
+- [添加Ability](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-add-new-ability)
+ 
+ 
+- [添加Page](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-add-page)
+ 
+ 
+- [生成单层图标](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-apply-generated-icon)
+ 
+ 
+- [创建服务卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-service-widget)
+ 
+ 
+- [创建意图框架](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-intent)
+ 
+ 
+- [端云一体化开发](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/agc-harmonyos-clouddevguide)

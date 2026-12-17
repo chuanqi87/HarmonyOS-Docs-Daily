@@ -1,0 +1,49 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/user-authentication-kit)
+
+[]()[]()  
+# User Authentication Kit（用户认证服务）
+ 
+
+ 
+ 
+ 
+- [User Authentication Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/user-authentication-overview)
+ 
+ 
+- [开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/prerequisites)
+ 
+ 
+- [查询支持的认证能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/obtain-supported-authentication-capabilities)
+ 
+ 
+- [发起认证](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/start-authentication)
+ 
+ 
+- [认证过程中取消认证](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cancel-authentication)
+ 
+ 
+- [感知和调整认证过程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/perceive-adjust-authentication-process)
+ 
+ 
+- [切换自定义认证](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/apply-custom-authentication)
+ 
+ 
+- [查询用户注册凭据的状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/obtain-enrolled-state-capabilities)
+ 
+ 
+- [使用嵌入式用户身份认证控件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/user-auth-icon)
+ 
+ 
+- [查询指定认证类型的认证冻结状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/obtain-auth-lock-state-capabilities)
+ 
+ 
+- [查询和订阅用户识别结果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/obtain-user-recognition-result)
+ 
+ 
+- [伴随设备认证](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/compaion-device-authentication)
+ 
+ 
+- [User Authentication Kit常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/faqs-userauthenticationkit)
+ 
+ 
+- [User Authentication Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/user-authentication-glossary)

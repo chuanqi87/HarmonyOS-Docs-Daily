@@ -1,0 +1,51 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/js-apidiff-arkgraphics3d-5111)
+
+[]()[]()  
+# ArkGraphics 3D
+ 
+ 
+
+
+ | 操作  | 旧版本  | 新版本  | d.ts文件 
+  
+ | 起始版本有变化  | 
+类名：global；
+ 
+API声明：export interface RenderParameters
+ 
+差异内容：18
+   | 
+类名：global；
+ 
+API声明：export interface RenderParameters
+ 
+差异内容：15
+   | api/graphics3d/Scene.d.ts 
+ 
+ | 起始版本有变化  | 
+类名：RenderParameters；
+ 
+API声明：alwaysRender?: boolean;
+ 
+差异内容：18
+   | 
+类名：RenderParameters；
+ 
+API声明：alwaysRender?: boolean;
+ 
+差异内容：15
+   | api/graphics3d/Scene.d.ts 
+ 
+ | 起始版本有变化  | 
+类名：Scene；
+ 
+API声明：renderFrame(params?: RenderParameters): boolean;
+ 
+差异内容：18
+   | 
+类名：Scene；
+ 
+API声明：renderFrame(params?: RenderParameters): boolean;
+ 
+差异内容：15
+   | api/graphics3d/Scene.d.ts

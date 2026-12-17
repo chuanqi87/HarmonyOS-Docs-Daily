@@ -1,0 +1,45 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-matchteaminfoparam-csharp-0000002395355989)
+
+[]()[]()  
+# MatchTeamInfoParam
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+namespace Com.Huawei.Game.Gobes
+ 
+public class MatchTeamInfoParam
+ 
+包含匹配规则的队伍信息。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+MatchParams
+   | 
+Dictionary<string, string>
+   | 
+自定义匹配参数，JSON结构。
+ 
+ 说明： 
+
+用于非对称匹配场景下存放队伍编号值。

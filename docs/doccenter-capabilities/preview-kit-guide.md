@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-kit-guide)
+
+[]()[]()  
+# Preview Kit（文件预览服务）
+ 
+
+ 
+ 
+ 
+- [Preview Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-introduction)
+ 
+ 
+- [文件预览](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-filepreview)
+ 
+ 
+- [文件打开加速（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-openfileboost)
+ 
+ 
+- [文件打开加速状态感知（已废弃）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-openfileboost-stateawareness)
+ 
+ 
+- [通用文件缓存加速（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-filecacheboost)
+ 
+ 
+- [Preview Kit常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-faq)
+ 
+ 
+- [Preview Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/preview-kit-glossary)

@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-paradigm-basic-syntax)
+
+[]()[]()  
+# 学习UI范式基本语法
+ 
+
+ 
+ 
+ 
+- [基本语法概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-basic-syntax-overview)
+ 
+ 
+- [UI装饰器总览](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-decorator-overview)
+ 
+ 
+- [声明式UI描述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-declarative-ui-description)
+ 
+ 
+- [自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-custom-components)
+ 
+ 
+- [组件封装](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-component-encapsulation)
+ 
+ 
+- [组件扩展](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-extend-components)
+ 
+ 
+- [@Require装饰器：校验构造传参](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-require)

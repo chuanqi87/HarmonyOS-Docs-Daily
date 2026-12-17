@@ -1,0 +1,7 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-technology-8)
+
+[]()[]()  
+# HSP共享包可以降低元服务的包大小吗？
+ 
+
+HSP可以有效降低元服务包大小，HSP可以在应用内多个包之间共享，不会重复打包。另外页面路由也可以触发HSP的动态下载。

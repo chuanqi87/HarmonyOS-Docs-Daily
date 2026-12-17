@@ -1,0 +1,22 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-basic-preparation)
+
+[]()[]()  
+# 基本准备工作
+ 
+
+ 
+ 
+ 
+- [开通商户服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-enable-merchant-service)
+ 
+ 
+- [创建项目和应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-create-project-and-application)
+ 
+ 
+- [开启和激活应用内购买服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-enable-in-app-purchases)
+ 
+ 
+- [（可选）申请嵌入式收银台开放能力权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-apply-for-open-capabilities)
+ 
+ 
+- [（可选）配置应用内购买服务参数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-set-necessary-parameters)

@@ -1,0 +1,57 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-recvfromclientinfo-csharp-0000002395196093)
+
+[]()[]()  
+# RecvFromClientInfo
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+namespace Com.Huawei.Game.Gobes
+ 
+public class RecvFromClientInfo
+ 
+房间消息广播回调参数。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+roomId
+   | 
+string
+   | 
+房间ID。
+  
+ 
+ | 
+sendPlayerId
+   | 
+string
+   | 
+发送者的联机对战账号ID。
+  
+ 
+ | 
+msg
+   | 
+string
+   | 
+消息内容。

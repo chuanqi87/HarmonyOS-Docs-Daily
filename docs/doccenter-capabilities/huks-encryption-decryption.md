@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-encryption-decryption)
+
+[]()[]()  
+# 加密/解密
+ 
+
+ 
+ 
+ 
+- [加密/解密介绍及算法规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-encryption-decryption-overview)
+ 
+ 
+- [加解密(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-encryption-decryption-arkts)
+ 
+ 
+- [加解密(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-encryption-decryption-ndk)

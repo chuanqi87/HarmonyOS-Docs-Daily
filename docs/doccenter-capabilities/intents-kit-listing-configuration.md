@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-kit-listing-configuration)
+
+[]()[]()  
+# 意图框架上架配置指导
+ 
+
+ 
+ 
+ 
+- [意图标准协议上架指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-kit-listing-standard-protocol)
+ 
+ 
+- [MCP协议上架指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-kit-listing-mcp-protocol)

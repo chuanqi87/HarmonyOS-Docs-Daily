@@ -1,0 +1,25 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-drm)
+
+[]()[]()  
+# @ohos.multimedia.drm (数字版权保护)
+ 
+
+ 
+ 
+ 
+- [模块描述](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-drm)
+ 
+ 
+- [Functions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-drm-f)
+ 
+ 
+- [Interface (MediaKeySession)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-drm-mediakeysession)
+ 
+ 
+- [Interface (MediaKeySystem)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-drm-mediakeysystem)
+ 
+ 
+- [Interfaces (其他)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-drm-i)
+ 
+ 
+- [Enums](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-drm-e)

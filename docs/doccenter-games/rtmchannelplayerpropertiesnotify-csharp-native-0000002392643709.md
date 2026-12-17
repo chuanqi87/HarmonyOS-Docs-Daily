@@ -1,0 +1,47 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/rtmchannelplayerpropertiesnotify-csharp-native-0000002392643709)
+
+[]()[]()  
+# RtmChannelPlayerPropertiesNotify
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+public class RtmChannelPlayerPropertiesNotify
+ 
+RTM频道内玩家自定义属性变更通知。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+ChannelId
+   | 
+string
+   | 
+频道ID。
+  
+ 
+ | 
+PlayerInfo
+   | 
+[RtmChannelMemberInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-games/rtmchannelmemberinfo-csharp-native-0000002359123656)
+   | 
+频道内玩家信息。

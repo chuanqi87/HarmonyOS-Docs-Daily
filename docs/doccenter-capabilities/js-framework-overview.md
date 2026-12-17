@@ -1,0 +1,28 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-overview)
+
+[]()[]()  
+# 框架说明
+ 
+
+ 
+ 
+ 
+- [文件组织](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-file)
+ 
+ 
+- [js标签配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-js-tag)
+ 
+ 
+- [app.js](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-js-file)
+ 
+ 
+- [语法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-syntax)
+ 
+ 
+- [生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-lifecycle)
+ 
+ 
+- [资源限定与访问](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-resource-restriction)
+ 
+ 
+- [多语言支持](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-multiple-languages)

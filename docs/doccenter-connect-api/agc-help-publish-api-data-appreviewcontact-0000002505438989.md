@@ -1,0 +1,26 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-publish-api-data-appreviewcontact-0000002505438989)
+
+[]()[]()  
+# AppReviewContact
+ 
+ 
+
+
+ | 
+参数名称
+   | 
+必选(M)/可选(O)
+   | 
+类型
+   | 
+参数说明
+  
+  
+ | 
+account
+   | 
+O
+   | 
+String(500)
+   | 
+应用负责人的手机号码或者邮箱账号。

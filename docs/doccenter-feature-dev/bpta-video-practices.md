@@ -1,0 +1,15 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-video-practices)
+
+[]()[]()  
+# 基于Video播放视频系列开发实践
+ 
+
+
+ 
+ 
+ 
+ 
+- [基于Video组件播放长视频](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-video-component-long-video)
+ 
+ 
+- [基于Video组件播放短视频](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-video-component-short-video)

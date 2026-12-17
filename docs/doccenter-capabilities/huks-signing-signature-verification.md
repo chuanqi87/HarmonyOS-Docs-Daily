@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-signing-signature-verification)
+
+[]()[]()  
+# 签名/验签
+ 
+
+ 
+ 
+ 
+- [签名/验签介绍及算法规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-signing-signature-verification-overview)
+ 
+ 
+- [签名/验签(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-signing-signature-verification-arkts)
+ 
+ 
+- [签名/验签(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-signing-signature-verification-ndk)

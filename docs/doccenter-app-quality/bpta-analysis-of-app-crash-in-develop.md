@@ -1,0 +1,24 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-analysis-of-app-crash-in-develop)
+
+[]()[]()  
+# 应用崩溃类问题分析
+ 
+
+
+ 
+ 
+ 
+ 
+- [CppCrash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way)
+ 
+ 
+- [JS Crash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-js-way)
+ 
+ 
+- [应用被查杀类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-killed-way)
+ 
+ 
+- [地址越界类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-illegal-way)
+ 
+ 
+- [开发态快速定位应用崩溃](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-locate-application-crashes)

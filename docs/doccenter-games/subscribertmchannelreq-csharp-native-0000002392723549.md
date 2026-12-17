@@ -1,0 +1,47 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/subscribertmchannelreq-csharp-native-0000002392723549)
+
+[]()[]()  
+# SubscribeRtmChannelReq
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+public class SubscribeRtmChannelReq
+ 
+订阅RTM频道请求。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+ChannelId
+   | 
+string
+   | 
+频道ID，仅支持数字(0-9)和字母 (A-Z,a-z)。
+  
+ 
+ | 
+PlayerProperties
+   | 
+Dictionary<string, string>
+   | 
+玩家属性。

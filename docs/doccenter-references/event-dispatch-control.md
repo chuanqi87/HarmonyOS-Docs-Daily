@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/event-dispatch-control)
+
+[]()[]()  
+# 交互事件分发控制
+ 
+
+ 
+ 
+ 
+- [自定义事件拦截](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-on-touch-intercept)
+ 
+ 
+- [自定义事件分发](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-on-child-touch-test)
+ 
+ 
+- [全局基础输入事件监听](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-inputeventmonitor)

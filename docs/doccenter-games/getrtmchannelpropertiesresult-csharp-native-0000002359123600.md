@@ -1,0 +1,63 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/getrtmchannelpropertiesresult-csharp-native-0000002359123600)
+
+[]()[]()  
+# GetRtmChannelPropertiesResult
+ 
+ 
+
+
+ | 
+Class Info
+  
+  
+ | 
+public class GetRtmChannelPropertiesResult : [ErrorResult](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gamemme-errorresult-csharp-native-0000002392723637)
+ 
+查询RTM频道自定义属性回调结果。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+ChannelId
+   | 
+string
+   | 
+频道ID。
+  
+ 
+ | 
+ChannelProperties
+   | 
+Dictionary<string, string>
+   | 
+RTM频道属性信息。
+  
+ 
+ | 
+Code
+   | 
+int
+   | 
+返回码。
+  
+ 
+ | 
+Msg
+   | 
+string
+   | 
+描述信息。

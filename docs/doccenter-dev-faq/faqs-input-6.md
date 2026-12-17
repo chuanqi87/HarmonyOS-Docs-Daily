@@ -1,0 +1,23 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-input-6)
+
+[]()[]()  
+# 模拟鼠标滚轮事件相关疑问
+ 
+
+[]()[]()
+#### 问题现象
+
+
+- 应用侧已申请[ohos.permission.INPUT_MONITORING](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissioninput_monitoring)权限，已实现鼠标移动、键盘按键的模拟，但是鼠标滚轮事件不生效。
+
+- 如何模拟鼠标双击事件？
+
+ 
+ 
+[]()[]()
+#### 解决方案
+
+
+- 需要调用[OH_Input_SetMouseEventAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-input-manager-h#oh_input_setmouseeventaction)接口，分别处理[Input_MouseEventAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-input-manager-h#input_mouseeventaction)中的MOUSE_ACTION_AXIS_UPDATE和MOUSE_ACTION_AXIS_END事件。
+
+- 模拟连续单击事件，时间间隔小于0.3s。

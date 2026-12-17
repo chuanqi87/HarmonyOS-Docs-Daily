@@ -1,0 +1,16 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-render-0000002366156856)
+
+[]()[]()  
+# 渲染
+ 
+
+ 
+ 
+ 
+- [图片](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-image-0000002365996960)
+ 
+ 
+- [字体](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-font-0000002399676785)
+ 
+ 
+- [帧率](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-api-quickgame-runtime-frame-0000002366156860)

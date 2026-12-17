@@ -1,0 +1,19 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-habit-rec)
+
+[]()[]()  
+# 习惯推荐方案
+ 
+
+ 
+ 
+ 
+- [概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-habit-rec-introduction)
+ 
+ 
+- [场景体验](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-habit-rec-scene-experience)
+ 
+ 
+- [接入方案](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-habit-rec-access-programme)
+ 
+ 
+- [开发者测试](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/intents-habit-rec-dp-self-validation)

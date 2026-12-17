@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-faq-1)
+
+[]()[]()   
+# 创建特性实例失败如何处理
+   
+    
+     
+-       
+请使用查询接口[HMS_XEG_GetString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/xengine-kit-xengine#hms_xeg_getstring)或[HMS_XEG_EnumerateDeviceExtensionProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/xengine-kit-xengine#hms_xeg_enumeratedeviceextensionproperties)确认XEngine是否支持该扩展。
+     
+     
+-       
+如果查询支持该扩展，请[联系我们](https://developer.huawei.com/consumer/cn/support/feedback/#/)。

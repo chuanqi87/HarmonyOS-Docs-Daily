@@ -1,0 +1,53 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/faqs-runtime-login-error)
+
+[]()[]()  
+# has.login接口运行报错
+ 
+
+问题现象：
+ 
+has.login接口运行报错，报错信息主要为：
+ 
+```text
+errMsg：login error, message: Failed to check the fingerprint of the app bundle.Fingerprint verification error.
+
+errCode：11000101
+```
+ 
+可能原因：
+ 
+
+- 
+[]()[]()华为帐号登录认证不支持自动签名，当前签名为自动签名。
+  
+
+- 
+[]()[]()client_id未配置或配置的值不正确。
+  
+
+- 
+[]()[]()应用的指纹证书未配置或配置错误。
+  
+
+- 
+[]()[]()debug安装包和release安装包的签名存在差异。
+  
+
+ 
+解决措施：
+ 
+
+- 
+[]()[]()使用手动签名。
+  
+
+- 
+[]()[]()检查module type为entry的模块下module.json5中的client_id是否配置或配置的值是否正确，请参考[配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-client-id)。
+  
+
+- 
+[]()[]()检查HarmonyOS 开发者中心上应用的指纹证书，详情请见[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933#section7398154810570)。
+  
+
+- 
+[]()[]()更新app.json5中的versionCode使本地缓存失效后再进行重试。

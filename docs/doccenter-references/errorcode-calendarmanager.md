@@ -1,0 +1,140 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-calendarmanager)
+
+[]()[]()   
+# 日历服务错误码
+   
+    
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/7qeeCLXQRemhndqr6yP5GA/note_3.0-zh-cn.png)      
+      
+以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
+     
+    
+    
+     []()[]()     
+#### 23900001 参数值错误
+     
+错误信息
+     
+Parameter value error.
+     
+错误描述
+     
+参数值错误。
+     
+可能原因
+     
+      
+-        
+参数为字符串时，长度超范围。
+      
+      
+-        
+参数值超范围。
+      
+      
+-        
+传入的id不存在。
+      
+      
+-        
+权限有限制。
+      
+     
+     
+处理步骤
+     
+      
+-        
+检查参数字符串长度是否超范围。
+      
+      
+-        
+检查参数值是否超范围。
+      
+      
+-        
+通过getEvents接口获取id对应的日程，检查传入的id是否存在。
+      
+      
+-        
+检查权限是否有限制。
+      
+     
+    
+    
+     []()[]()     
+#### 23900003 未找到指定的账户
+     
+错误信息
+     
+The specified account was not found.
+     
+错误描述
+     
+未找到指定的账户。
+     
+可能原因
+     
+输入账号与创建的账户不一致，导致查询的账户不存在。
+     
+处理步骤
+     
+确保使用已创建的账户，不要使用未创建的账户。
+    
+    
+     []()[]()     
+#### 23900004 内部程序错误
+     
+错误信息
+     
+Internal program errors.
+     
+错误描述
+     
+内部程序错误。
+     
+可能原因
+     
+      
+-        
+dataShare数据库执行错误。
+      
+      
+-        
+空指针错误。
+      
+      
+-        
+数据解析错误。
+      
+     
+     
+处理步骤
+     
+内部异常，请稍后重试。
+    
+    
+     []()[]()     
+#### 23900005 该日程不支持编辑
+     
+错误信息
+     
+This event cannot be edited.
+     
+错误描述
+     
+该日程不支持编辑。
+     
+可能原因
+     
+id对应的日程不支持编辑。
+     
+处理步骤
+     
+      
+-        
+检查日程所在账户类型，仅本地账户支持查看和编辑。
+      
+      
+-        
+检查日程类型，重要日程不支持查看和编辑。

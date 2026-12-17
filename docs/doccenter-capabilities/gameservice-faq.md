@@ -1,0 +1,13 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gameservice-faq)
+
+[]()[]()  
+# Game Service Kit常见问题
+ 
+
+ 
+ 
+ 
+- [基础游戏服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gameservice-faq-unlogin)
+ 
+ 
+- [游戏场景感知](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gameservice-faq-performance)

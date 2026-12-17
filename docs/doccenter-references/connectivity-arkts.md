@@ -1,0 +1,106 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/connectivity-arkts)
+
+[]()[]()  
+# ArkTS API
+ 
+
+ 
+ 
+ 
+- [@ohos.bluetooth.a2dp (蓝牙a2dp模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-a2dp)
+ 
+ 
+- [@ohos.bluetooth.access (蓝牙access模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-access)
+ 
+ 
+- [@ohos.bluetooth.baseProfile (蓝牙baseProfile模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-baseprofile)
+ 
+ 
+- [@ohos.bluetooth.ble (蓝牙ble模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-ble)
+ 
+ 
+- [@ohos.bluetooth.connection (蓝牙connection模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-connection)
+ 
+ 
+- [@ohos.bluetooth.constant (蓝牙constant模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-constant)
+ 
+ 
+- [@ohos.bluetooth.common (蓝牙common模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-common)
+ 
+ 
+- [@ohos.bluetooth.hfp (蓝牙hfp模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-hfp)
+ 
+ 
+- [@ohos.bluetooth.hid (蓝牙hid模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-hid)
+ 
+ 
+- [@ohos.bluetooth.pan (蓝牙pan模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-pan)
+ 
+ 
+- [@ohos.bluetooth.socket (蓝牙socket模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-socket)
+ 
+ 
+- [@ohos.bluetooth.pbap (蓝牙pbap模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-pbap)
+ 
+ 
+- [@ohos.bluetooth.map (蓝牙map模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-map)
+ 
+ 
+- [@ohos.connectedTag (有源标签)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-connectedtag)
+ 
+ 
+- [@ohos.nfc.cardEmulation (标准NFC-cardEmulation)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cardemulation)
+ 
+ 
+- [@ohos.nfc.controller (标准NFC)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nfccontroller)
+ 
+ 
+- [@ohos.nfc.tag (标准NFC-Tag)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nfctag)
+ 
+ 
+- [@ohos.secureElement (安全单元的通道管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-secureelement)
+ 
+ 
+- [@ohos.wifiManager (WLAN)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-wifimanager)
+ 
+ 
+- [@ohos.wifiManagerExt (WLAN扩展接口)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-wifimanagerext)
+ 
+ 
+- [@ohos.FusionConnectivity.partnerAgent（设备状态通知模块）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-fusionconnectivity-partneragent)
+ 
+ 
+- [@ohos.FusionConnectivity.PartnerAgentExtensionContext (设备状态通知能力上下文)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-fusionconnectivity-partneragentextensioncontext)
+ 
+ 
+- [@ohos.FusionConnectivity.PartnerAgentExtensionAbility (支持设备状态通知的ExtensionAbility组件)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-fusionconnectivity-partneragentextensionability)
+ 
+ 
+- [@ohos.FusionConnectivity.ranging (融合测距模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-fusionconnectivity-ranging)
+ 
+ 
+- [@ohos.nearlink.manager (星闪基础管理能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-manager)
+ 
+ 
+- [@ohos.nearlink.remoteDevice (星闪远端设备连接能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-remote-device)
+ 
+ 
+- [@ohos.nearlink.advertising (星闪广播能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-advertising)
+ 
+ 
+- [@ohos.nearlink.scan (星闪扫描能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-scan)
+ 
+ 
+- [@ohos.nearlink.ssap (星闪SSAP连接能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-ssap)
+ 
+ 
+- [@ohos.nearlink.dataTransfer (星闪数据传输能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-data-transfer-api)
+ 
+ 
+- [@ohos.nearlink.cdsm (星闪合作设备集合管理能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-cdsm)
+ 
+ 
+- [@ohos.nearlink.constant (星闪公共常量定义)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-constant)
+ 
+ 
+- [tag](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/connectivity-nfc-tag-arkts)

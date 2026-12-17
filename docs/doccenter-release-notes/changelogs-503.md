@@ -1,0 +1,21 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-503)
+
+[]()[]()  
+# OS平台行为变更说明
+ 
+
+
+ 
+ 
+ 
+ 
+- [总览](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-overview-503)
+ 
+ 
+- [HarmonyOS 5.0.3(15) Release引入的行为变更](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-from-503-release)
+ 
+ 
+- [HarmonyOS 5.0.3(15) Beta2引入的行为变更](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-from-503-beta2)
+ 
+ 
+- [HarmonyOS 5.0.3(15) Beta1引入的行为变更](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/changelogs-from-503-beta1)

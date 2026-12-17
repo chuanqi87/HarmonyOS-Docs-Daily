@@ -1,0 +1,18 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-associate-android-app-0000002385678957)
+
+[]()[]()  
+# 关联Android应用
+ 
+
+
+ 
+ 
+ 
+ 
+- [概述](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-associate-android-app-overview-0000002351878886)
+ 
+ 
+- [发布时关联](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-associate-in-release-0000002385759281)
+ 
+ 
+- [管理应用系列进行关联](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-manage-app-series-0000002352038686)

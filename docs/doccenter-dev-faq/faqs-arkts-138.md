@@ -1,0 +1,31 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-arkts-138)
+
+[]()[]()  
+# ArkTS如何定义callback函数
+ 
+
+定义一个callback函数的样例，参考代码如下：
+ 
+
+- 定义回调函数
+
+
+```ts
+// Define 2 parameters on the page, return empty callback function
+myCallback: (a: number,b: string) => void = () => {}
+```
+ 
+
+
+
+- 在使用时进行初始化赋值
+
+
+```ts
+aboutToAppear() {
+  // Initialization of callback function
+  this.myCallback = (a,b) => {
+    console.info(`handle myCallback a=${a},b=${b}`)
+  }
+}
+```

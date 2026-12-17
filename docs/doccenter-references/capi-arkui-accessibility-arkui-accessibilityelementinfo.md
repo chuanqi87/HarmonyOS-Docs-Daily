@@ -1,0 +1,20 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)
+
+[]()[]()  
+# ArkUI_AccessibilityElementInfo
+ 
+
+```c
+typedef struct ArkUI_AccessibilityElementInfo ArkUI_AccessibilityElementInfo
+```
+  
+[]()[]()
+#### 概述
+
+无障碍元素信息，用于向无障碍服务、辅助应用（屏幕朗读等）传递元素的属性、操作、位置、文本等信息，适用于无障碍服务获取和操作界面元素的辅助场景。
+ 
+起始版本： 13
+ 
+相关模块： [ArkUI_Accessibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility)
+ 
+所在头文件： [native_interface_accessibility.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-interface-accessibility-h)

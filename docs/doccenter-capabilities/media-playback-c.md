@@ -1,0 +1,19 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-playback-c)
+
+[]()[]()  
+# 播放
+ 
+
+ 
+ 
+ 
+- [使用AVPlayer播放音频(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ndk-avplayer-for-playback)
+ 
+ 
+- [使用AVPlayer播放视频(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ndk-avplayer-for-video-playback)
+ 
+ 
+- [使用AVPlayer播放流媒体(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ndk-avplayer-for-streaming)
+ 
+ 
+- [使用LPP播放器播放视频 (C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ndk-lpp-for-playback)

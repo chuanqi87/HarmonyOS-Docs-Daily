@@ -1,0 +1,25 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-scenarios)
+
+[]()[]()  
+# JSVM-API典型使用场景指导
+ 
+
+ 
+ 
+ 
+- [JSVM-API调试&定位](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-debugger-cpuprofiler-heapsnapshot)
+ 
+ 
+- [使用JSVM-API接口进行Trace相关开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-trace)
+ 
+ 
+- [JSVM-API 申请JIT权限指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-apply-jit-profile)
+ 
+ 
+- [JSVM-API 坚盾守护模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-secure-shield-mode)
+ 
+ 
+- [JSVM 定位内存泄漏问题指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-locate-memory-leak)
+ 
+ 
+- [JSVM-API调优&高性能使用示例](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-usage-examples)

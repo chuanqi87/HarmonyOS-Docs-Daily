@@ -1,0 +1,34 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-pdfservice-implements)
+
+[]()[]()  
+# pdfService能力
+ 
+
+ 
+ 
+ 
+- [打开和保存PDF文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-open-document)
+ 
+ 
+- [添加、删除PDF页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-add-delete-page)
+ 
+ 
+- [PDF页面文本、图片和批注](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-add-txt-img-annot)
+ 
+ 
+- [转换PDF文档为图片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-doc-to-imgs)
+ 
+ 
+- [判断PDF文档是否加密及删除加密](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-isencrypt-removesecurity)
+ 
+ 
+- [添加、删除书签](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-add-bookmark)
+ 
+ 
+- [添加、删除页眉页脚](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-add-headerfooter)
+ 
+ 
+- [添加、删除水印](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-add-watermark)
+ 
+ 
+- [添加、删除背景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pdf-add-background)

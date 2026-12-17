@@ -1,0 +1,53 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/deletertmchannelpropertiesreq-harmonyos-0000002392643557)
+
+[]()[]()  
+# DeleteRtmChannelPropertiesReq
+ 
+ 
+
+
+ | 
+Interface Info
+  
+  
+ | 
+export interface DeleteRtmChannelPropertiesReq
+ 
+删除RTM频道自定义属性请求对象。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Mandatory/Optional
+   | 
+Description
+  
+  
+ | 
+channelId
+   | 
+string
+   | 
+Mandatory
+   | 
+频道ID，仅支持数字(0-9)和字母 (A-Z,a-z)。
+  
+ 
+ | 
+keys
+   | 
+Array<string>
+   | 
+Mandatory
+   | 
+频道自定义属性key集合，最多5条。

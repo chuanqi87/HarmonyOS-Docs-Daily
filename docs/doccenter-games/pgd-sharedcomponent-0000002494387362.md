@@ -1,0 +1,19 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/pgd-sharedcomponent-0000002494387362)
+
+[]()[]()  
+# SharedComponent
+ 
+
+ 
+ 
+ 
+- [SharedComponent概述](https://developer.huawei.com/consumer/cn/doc/doccenter-games/pgd-sharedcomponent-overview-0000002498501222)
+ 
+ 
+- [定义SharedComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-games/pgd-sharedcomponent-definition-0000002498341246)
+ 
+ 
+- [SharedComponent基础操作](https://developer.huawei.com/consumer/cn/doc/doccenter-games/pgd-sharedcomponent-foundation-0000002530101211)
+ 
+ 
+- [SharedComponent查询](https://developer.huawei.com/consumer/cn/doc/doccenter-games/pgd-sharedcomponent-query-0000002530261177)

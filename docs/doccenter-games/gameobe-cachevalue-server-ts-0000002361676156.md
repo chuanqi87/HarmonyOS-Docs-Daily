@@ -1,0 +1,39 @@
+[官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-games/gameobe-cachevalue-server-ts-0000002361676156)
+
+[]()[]()  
+# CacheValue
+ 
+ 
+
+
+ | 
+Interface Info
+  
+  
+ | 
+export interface CacheValue
+ 
+缓存对象。
+  
+  
+ 
+ 
+[]()[]()
+#### Property Summary
+ 
+
+
+ | 
+Name
+   | 
+Type
+   | 
+Description
+  
+  
+ | 
+value
+   | 
+string
+   | 
+缓存的值。
