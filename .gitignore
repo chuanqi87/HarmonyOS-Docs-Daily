@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/harmonyos_docs/
+!/harmonyos_docs/**/
+!/harmonyos_docs/**/*.py
+!/tests/
+!/tests/**/*.py
+!/changes/
+!/changes/*.md
+!/index.json
+!/scripts/
+!/scripts/*.sh
