@@ -9,31 +9,18 @@
 - 范围取官网 [llms 索引](https://developer.huawei.com/config/llms.txt) 与文档中心目录树的并集。用文档 ID 匹配相邻两次成功采集，改 ID 会表现为移出和新增。移出不代表官网删除了页面。
 - 正文比较使用 Markdown 的 SHA-256，排除采集头信息和部分 CDN 临时路径。示例、链接、排版或图片文件名变化也可能计入，图片文件内容未单独比较。若正文和标题同时变化，仅计入正文变化。
 - 日期按北京时间的采集开始日记录，不能据此判断官网实际编辑时间。无变化也生成当日报告。漏采后会对比上次成功版本。
-- [公开索引](index.json)仅含日期、文档 ID、标题、官网链接和指纹。Git 历史可查哪些页面发生变化。从 2026 年 11 月 30 日起，Markdown 全文按栏目保存在 [docs/](docs/)。打开单篇文件的 History 可查看历次正文差异。全文保留官网链接，去掉采集头信息和临时下载签名。图片及附件引用外部地址，部分链接可能失效。原始 HTML、元数据和采集状态仅保存在本地。
+- [公开索引](index.json)仅含日期、文档 ID、标题、官网链接和指纹。Git 历史可查哪些页面发生变化。从 2026 年 11 月 30 日起，Markdown 全文按栏目保存在 [docs/](docs/)。打开单篇文件的 History 可查看历次正文差异。全文保留官网链接，去掉采集头信息和临时下载签名。图片及附件引用外部地址，部分链接可能失效。原始 HTML、元数据和采集状态仅在运行器的工作目录中处理。
 
-## 在 macOS 上运行
+## 云端自动同步
 
-需要 Python 3.11+、Git 和具有目标仓库写权限的 Git 凭据。先确认 `origin` 指向自己的仓库，当前分支为 `main`。建议使用专用工作目录，避免混入未推送的个人提交。
+[查看运行记录或手动触发](https://github.com/chuanqi87/HarmonyOS-Docs-Daily/actions/workflows/daily.yml) · [只看 docs 的提交历史](https://github.com/chuanqi87/HarmonyOS-Docs-Daily/commits/main/docs/)
 
-```sh
-python3 -B -m unittest discover -s tests -t .
-bash scripts/install.sh
-```
+GitHub Actions 按北京时间每天 08:15 启动，13:15 检查是否需要补跑，排队可能延后实际启动时间。同一天已发布报告时跳过采集。需要临时补跑时，在 Actions 中选择“鸿蒙文档每日同步”，点击 Run workflow 并选择 main。请避免同时运行本地发布任务。
 
-安装脚本会立即启动一次，并在用户登录时由 launchd 按 Mac 本地时间每天 08:15 和 13:15 调用。第二次调用用于失败重试，已成功时跳过抓取并检查推送。请保持网络可用。全量采集约需 70 分钟或更久，运行期间阻止空闲休眠。手动运行和查看日志可用以下命令。
+云端先运行离线测试、检查推送权限，再下载目录并试读三篇正文。全量采集使用 8 个线程，全局每秒最多 5 个正文请求，通常至少需要 70 分钟。采集失败、校验不通过或上次文档 ID 超过 5% 消失时停止发布。每次补跑使用新环境，重新采集全量数据。
 
-```sh
-python3 -B -m harmonyos_docs.daily
-tail -f ~/Library/Logs/HarmonyOS-Docs-Daily/sync.log
-```
+校验通过后按原路径更新 docs，移出目录的文件从当前版本删除，历史版本仍可以从 Git 找回。工作流通过仓库自带的令牌推送至 main。当天没有正文变化时，仍保留日期报告，docs 的提交历史不增加空记录。
 
-采集使用 8 个线程，全局每秒最多 5 个正文请求。连续收到限流或拒绝响应会停止。同日重试复用已校验的文件。校验目录和正文完整性后才替换 `current/`。如上次文档 ID 超过 5% 消失，暂停发布并保留旧版，需核查官网目录。每日任务暂存 Markdown 全文、索引和当日报告，正常推送至 origin/main，不强制覆盖远端。
-
-停止和卸载定时任务可运行
-
-```sh
-launchctl bootout "gui/$(id -u)/local.harmonyos-docs-daily"
-rm "$HOME/Library/LaunchAgents/local.harmonyos-docs-daily.plist"
-```
+本地查看最新版本可在干净的 main 分支运行 `git pull --ff-only`。本地离线测试使用 Python 3.11 及以上版本，执行 `python3 -B -m unittest discover -s tests -t .`。
 
 此项目为非官方观察记录，文档及示例权利归原权利人。使用采集工具前请确认适用的网站条款与授权范围。
