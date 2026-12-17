@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: daily-harmonyos-docs
@@ -20,13 +21,21 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           ref: main
-      - name: 检查今日是否已发布
+      - name: 检查今日同步是否已成功
         id: today
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           day=$(TZ=Asia/Shanghai date +%F)
-          if [ "$(jq -r .date index.json)" = "$day" ] && [ -s "changes/$day.md" ]; then
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            since=$(date -u -d "$day 00:00:00 +0800" +%FT%TZ)
+            count=$(gh run list --workflow daily.yml --branch main --status success --created ">=$since" --limit 1 --json databaseId --jq length)
+          else
+            count=0
+          fi
+          if [ "$count" -gt 0 ] || { [ "$(jq -r .date index.json)" = "$day" ] && [ -s "changes/$day.md" ]; }; then
             echo 'done=true' >> "$GITHUB_OUTPUT"
-            echo "已发布 $day，跳过重复采集" >> "$GITHUB_STEP_SUMMARY"
+            echo "已完成 $day 同步，跳过重复采集" >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: 运行离线测试并检查推送权限
         if: steps.today.outputs.done != 'true'
@@ -43,5 +52,10 @@ jobs:
       - name: 全量采集、校验并提交 docs 及变更报告
         if: steps.today.outputs.done != 'true'
         run: |
+          before=$(git rev-parse HEAD)
           python3 -Bu -m harmonyos_docs.daily
-          git log -1 --format=%s >> "$GITHUB_STEP_SUMMARY"
+          if [ "$before" = "$(git rev-parse HEAD)" ]; then
+            echo "docs 无变化，未提交或推送" >> "$GITHUB_STEP_SUMMARY"
+          else
+            git log -1 --format=%s >> "$GITHUB_STEP_SUMMARY"
+          fi

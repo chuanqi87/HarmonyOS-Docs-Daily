@@ -59,6 +59,11 @@ class DailyTests(unittest.TestCase):
             )
             with (
                 patch("harmonyos_docs.daily.collect") as collect,
+                patch("harmonyos_docs.daily.export_docs"),
+                patch(
+                    "harmonyos_docs.daily.git",
+                    return_value=" M docs/doccenter-test/a.md",
+                ),
                 patch("harmonyos_docs.daily.make_index", return_value=after),
             ):
                 refresh(root, batch)

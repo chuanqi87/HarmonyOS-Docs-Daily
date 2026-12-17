@@ -15,6 +15,8 @@ from .report import make_index, render
 from .snapshot import verify_snapshot
 from .workspace import Workspace
 
+DOCS = ":(glob)docs/doccenter-*/*.md"
+
 
 def collect(batch: Workspace) -> None:
     if not batch.catalog.exists():
@@ -33,7 +35,7 @@ def collect(batch: Workspace) -> None:
     verify_snapshot(batch)
 
 
-def install(root: Path, source: Path, latest: dict, report: str) -> None:
+def install(root: Path, source: Path) -> None:
     current = root / "current"
     backup = root / ".local/previous"
     if source != current:
@@ -47,11 +49,9 @@ def install(root: Path, source: Path, latest: dict, report: str) -> None:
             if backup.exists():
                 backup.rename(current)
             raise
-    atomic_write_text(root / "changes" / f"{latest['date']}.md", report)
-    dump_json(root / "index.json", latest)
 
 
-def refresh(root: Path, batch: Workspace) -> None:
+def refresh(root: Path, batch: Workspace) -> bool:
     previous = load_json(root / "index.json")
     day = batch.day.isoformat()
     current = root / "current"
@@ -63,7 +63,7 @@ def refresh(root: Path, batch: Workspace) -> None:
     if previous["date"] > day:
         raise ValueError("Clock precedes the published snapshot")
     if ready and previous["date"] == day:
-        return
+        return False
     if not ready:
         collect(batch)
     source = current if ready else batch.snapshot
@@ -74,7 +74,15 @@ def refresh(root: Path, batch: Workspace) -> None:
         report = (root / "changes" / f"{day}.md").read_text(encoding="utf-8")
     else:
         report = render(previous, latest)
-    install(root, source, latest, report)
+    install(root, source)
+    export_docs(current, root / "docs", latest)
+    if not git(
+        "-C", str(root), "status", "--porcelain", "--untracked-files=all", "--", DOCS
+    ):
+        return False
+    atomic_write_text(root / "changes" / f"{day}.md", report)
+    dump_json(root / "index.json", latest)
+    return True
 
 
 def git(*args: str) -> str:
@@ -83,12 +91,12 @@ def git(*args: str) -> str:
 
 def publish(day: str) -> None:
     report = Path("changes") / f"{day}.md"
-    export_docs(Path("current"), Path("docs"), load_json(Path("index.json")))
-    paths = ["index.json", str(report), ":(glob)docs/doccenter-*/*.md"]
+    paths = ["index.json", str(report), DOCS]
     git("add", "--", *paths)
-    if git("diff", "--cached", "--name-only", "--", *paths):
-        summary = report.read_text(encoding="utf-8").splitlines()[2]
-        git("commit", "--only", "-m", f"{day} {summary}", "--", *paths)
+    if not git("diff", "--cached", "--name-only", "--", DOCS):
+        raise RuntimeError("Refusing to publish without a docs change")
+    summary = report.read_text(encoding="utf-8").splitlines()[2]
+    git("commit", "--only", "-m", f"{day} {summary}", "--", *paths)
     git("push", "origin", "HEAD:main")
 
 
@@ -102,7 +110,9 @@ def main() -> None:
             raise RuntimeError("Run on main")
         day = now_shanghai().date()
         print(now_shanghai(), flush=True)
-        refresh(root, Workspace(local / "staging", day))
+        if not refresh(root, Workspace(local / "staging", day)):
+            print("No docs changes. Skipping commit and push.")
+            return
         publish(day.isoformat())
         print("Published", day, flush=True)
 
