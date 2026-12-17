@@ -21,7 +21,7 @@ FFRT图依赖并发范式支持任务依赖和数据依赖两种方式构建任�
 []()[]()
 #### [h2]任务依赖
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/3fX2fBaWRgCqq-OlDJIO_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/KtwT0_AxTSSxQp4Zy8WNbQ/note_3.0-zh-cn.png) 
  
 当任务句柄出现在一个任务的in_deps中时，任务句柄对应的任务是该任务的前置任务；当任务句柄出现在一个任务的out_deps中时，任务句柄对应的任务是该任务的后继任务。
   
@@ -41,7 +41,7 @@ FFRT图依赖并发范式支持任务依赖和数据依赖两种方式构建任�
 []()[]()
 #### [h2]数据依赖
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/a3ztDX74TGmn1isMILj4ow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/C1kF4blUTlOygtXiI_R7yg/note_3.0-zh-cn.png) 
  
 当数据对象的签名出现在一个任务的in_deps中时，该任务称为数据对象的消费者任务，消费者任务执行不改变其输入数据对象的内容；
  
@@ -87,7 +87,7 @@ task4(OUT A);
 task5(OUT A);
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/_G2egoLcQgiYAj6Z8ML1bQ/zh-cn_image_0000002793037448.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/MjSVypomTl65au7h2hxeDA/zh-cn_image_0000002834385547.png)
  
 为表述方便，本文中的数据流图均以圆圈表示Task，方块表示数据。
  
@@ -107,7 +107,7 @@ task5(OUT A);
 
 用户上传视频到流媒体平台，处理步骤包含：视频解析A、视频转码B、视频缩略图生成C、视频水印添加D和视频发布E，其中步骤B和步骤C可以并行执行。任务流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/_qJe6qUbSES0Ac1V3VSfyA/zh-cn_image_0000002792877478.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/uACVbpziSxmhITL-DKRstg/zh-cn_image_0000002805985858.png)
  
 借助FFRT提供的图依赖并发范式，可以描述任务依赖关系，同时并行化上述视频处理流程，代码如下所示：
  
@@ -203,7 +203,7 @@ Fibonacci(5) is 5
  
 各个任务在FFRT内部形成了一棵调用树：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/5ZTsq7i5TgeyjuD7qFS3LQ/zh-cn_image_0000002821837385.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/v2K8owdSQ92mpQk6aw_S_Q/zh-cn_image_0000002834465541.png)
  
   
 []()[]()
@@ -223,7 +223,7 @@ Fibonacci(5) is 5
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Auy8RalcQVa3q4b0ujHofg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/qIBTyx0ARMuSC1xvVM7MLA/note_3.0-zh-cn.png) 
  
 
 - 如何使用FFRT C++ API详见：[FFRT C++接口三方库使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-development-guideline#使用ffrt-c-api-1)。

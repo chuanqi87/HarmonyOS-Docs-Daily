@@ -43,7 +43,7 @@ Core File Kit（文件基础服务）为开发者提供一套访问和管理应�
      
 图1 文件分类模型示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/gM137uPuQquYm5s5AZZTRQ/zh-cn_image_0000002792877200.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/jXF6UhwaR9qZKYgikoISpA/zh-cn_image_0000002834385269.png)
      
 在Core File Kit套件中提供高性能的[压缩解压缩能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/archive-overview)，按照使用场景的不同分为以下类型：
      
@@ -173,7 +173,7 @@ Core File Kit常见的使用场景：
      
 图2 用户文件访问框架示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/-blZ8yV1QV-ipdWk0EE5aA/zh-cn_image_0000002821837107.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4k-FyPHVRWaXLZxHOmNJGw/zh-cn_image_0000002805985580.png)
      
       
 -        

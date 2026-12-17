@@ -7,6 +7,7 @@
 Q：HarmonyOS是否有组件可以实现跑马灯效果？
  
 A：跑马灯效果可以通过以下几种场景实现：
+ 
 
 - 场景一：使用Marquee组件实现文字跑马灯效果，示例代码如下：
 ```ts
@@ -15,7 +16,7 @@ A：跑马灯效果可以通过以下几种场景实现：
 struct MarqueeExample {
   @State start: boolean = false;
   @State fontSizeNum: number = 32;
-  @State marqueeText: string =  '我是一串超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级长的文本';
+  @State marqueeText: string =  '我是一串超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级超级长的文本';
   private fromStart: boolean = true;
   @State step: number = 10;
 
@@ -323,7 +324,6 @@ struct MarqueeExample5 {
  
 
  
- 
 Q：同样设置loop=-1，为什么Marquee在卡片场景动效只执行一次，在普通场景可无限循环？
  
 A：根据[MarqueeOptions说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-marquee#marqueeoptions18对象说明)，ArkTS卡片上Marquee的loop参数设置任意值都仅在可见时滚动一次。
@@ -408,5 +408,43 @@ struct Faq2 {
       .textOverflow({ overflow: TextOverflow.MARQUEE })
     }
   }
+}
+```
+ 
+Q：使用Text组件设置marqueeOptions的fadeout为true实现文字超长时的渐隐跑马灯效果，在冷启动或下拉刷新等存在多个接口同步、数据存储、信息同步等耗时操作的场景下，跑马灯滚动出现卡顿，如何解决？
+ 
+A：从API Version 18起，Text组件新增了[marqueeOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-marquee#marqueeoptions18对象说明)属性，允许开发者精细控制跑马灯的滚动步长、循环次数、延迟时间、渐隐效果。但Text组件跑马灯模式是帧动画，无法控制其帧率。如果应用业务存在耗时长帧，vsync信号不均匀，Text跑马灯就会有顿感。建议封装[Marquee](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-marquee)组件实现渐隐效果，即使用Stack布局在Marquee上方覆盖左右两侧的渐变遮罩层，示例代码如下：
+ 
+```ts
+@Builder
+marqueeComponent() {
+  // 使用Stack布局，在Marquee上方覆盖一个渐变层
+  Stack() {
+    Marquee({
+      start: true,
+      step: 10, // 滚动速度
+      loop: -1, // 无限循环
+      fromStart: true,
+      src: `使用Stack布局，在Marquee上方覆盖一个渐变层使用Stack布局，在Marquee上方覆盖一个渐变层使用Stack布局，在Marquee上方覆盖一个渐变层`
+    })
+      .width('100%')
+      .height(40)
+      .fontSize(16)
+    // 左侧渐隐遮罩
+    Row()
+      .width(30)
+      .height(40)
+      .linearGradient({ direction: GradientDirection.Left, colors: [['#00FFFFFF', 0], ['#FFFFFF', 1]] })
+      .position({ x: 0 })
+    // 右侧渐隐遮罩
+    Row()
+      .width(30)
+      .height(40)
+      .linearGradient({ direction: GradientDirection.Right, colors: [['#00FFFFFF', 0], ['#FFFFFF', 1]] })
+      .position({ right: 0 })
+  }
+  .width('100%')
+  .height(40)
+  .clip(true) // 裁剪超出部分
 }
 ```

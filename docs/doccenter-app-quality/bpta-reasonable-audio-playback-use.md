@@ -1,21 +1,21 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-audio-playback-use)
 
 []()[]()  
-# 后台音频播放合理使用 
+# 后台音频播放合理使用
  
 
 申请音频播放长时任务的应用退到后台后，禁止不写入数据或写入静音数据等恶意行为。
- 
+  
 []()[]()
 #### 约束
 
 系统检测到应用后台行为时，将挂起或清理应用。
  
- 
+  
 []()[]()
 #### 示例
 
-```screen
+```TypeScript
 import { fileIo } from '@kit.CoreFileKit';
 // ...
 

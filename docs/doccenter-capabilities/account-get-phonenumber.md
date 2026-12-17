@@ -9,7 +9,7 @@
      
 当应用需要获取用户手机号时，可使用Account Kit提供的手机号授权能力，向用户发起手机号授权申请，经用户同意授权后，获取到手机号并为用户提供相应服务。以下对Account Kit提供的手机号授权能力进行介绍，获取手机号功能还可使用场景化控件[快速验证手机号Button](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-button-getphonenumber)进行实现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/VLuQXohcTyuHA7DYx4poRQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/f5W6d_0jSxikTlifoRlGQQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -25,11 +25,11 @@
      
 图1 手机端获取手机号（请以实际效果为准）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/O8y51OedSSGogxWvNulkRA/zh-cn_image_0000002793037828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/VI6cIDXxQoS_yKdpbvU06w/zh-cn_image_0000002805986254.png)
      
 图2 Wearable设备获取手机号（请以实际效果为准）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/kH4tZEe3SQmaWM0ZEccUiQ/zh-cn_image_0000002792877858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/wUbIvxeQQaWUr4ry78XumQ/zh-cn_image_0000002834465937.png)
     
     
      []()[]()     
@@ -57,7 +57,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/kkM0x-mrSB-NaV_Dcy5cog/zh-cn_image_0000002821837765.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/uLqkwOMeSw6R053l2I_9_w/zh-cn_image_0000002806146184.png)
      
 流程说明：
      
@@ -93,7 +93,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Pq2MoPwoRC2ZsRty2euScQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/zWUkgVAERpK6899jCYReVA/caution_3.0-zh-cn.png)       
        
 上述接口需在页面或自定义组件生命周期内调用。
       
@@ -244,7 +244,7 @@ Access Token过期处理
        
 由于Access Token的有效期仅为60分钟，当Access Token失效或者即将失效时（可通过[REST API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-user-info-get-nickname-and-avatar#错误码)判断），可以使用Refresh Token（有效期180天）通过[刷新用户级凭证接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-refresh-token#接口原型)向华为账号服务器请求获取新的Access Token。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/yoWB6hiGQYGdYqg7-2srjw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/orgkPMKYSXuZxujR9yW4fw/note_3.0-zh-cn.png)         
          
           
 -            

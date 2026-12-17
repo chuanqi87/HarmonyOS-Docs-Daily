@@ -31,7 +31,7 @@
      
 订阅是指用户在购买自动续期订阅商品后，可以在一段时间访问应用的增值功能或内容，并且会在订阅周期结束后自动续期购买下一期服务的能力。如果期间用户取消订阅，则订阅在当期结束后将不再自动续期。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/QlRF0KwlQBige7g4Lwcsjw/zh-cn_image_0000002821837781.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/_v1cRZ9tSC-7_6P1lMqzXw/zh-cn_image_0000002806146202.png)
     
     
      []()[]()     
@@ -69,7 +69,7 @@
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/vMRWvw-XSOOwRlOzMcrFVg/zh-cn_image_0000002821757783.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_6ezLeC6QXG2p2SquwcFuw/zh-cn_image_0000002834385961.png)
      
 用户在成功购买自动续期订阅商品后，订阅会变为续期状态。当发生如下操作时，订阅的状态会随之改变：
      
@@ -111,7 +111,7 @@
      
 数字商品服务为接入订阅型商品购买能力的应用提供[跳转到订阅页或订阅详情页](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapshowmanagedsubscriptions)的能力，让用户管理订阅，包括查看订阅、取消订阅、切换订阅、恢复订阅等。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Ld7cvuNPT2qFB7ylKfkEBQ/zh-cn_image_0000002793037846.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/cFV0VygBS6Cc2xfvbTJf9g/zh-cn_image_0000002805986272.png)
     
     
      []()[]()     
@@ -121,7 +121,7 @@
      
 在订阅周期结束前24小时，数字商品服务器会尝试向用户发起扣款以完成自动续期订阅商品的续期。若扣费失败，数字商品服务器会在一定期限内重新尝试扣费，从而恢复订阅。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/43gW0f7UTmyhMdy_TgLJrA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/xySulzEITNKahRCUvZy_RA/note_3.0-zh-cn.png)       
        
 因扣费失败而失效的订阅，系统将进入为期60天的自动扣费重试。
       

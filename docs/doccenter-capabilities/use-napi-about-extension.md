@@ -72,7 +72,7 @@ cpp部分代码
 // 模块加载
 static napi_value Add(napi_env env, napi_callback_info info)
 {
-    // 接受传入两个参数
+    // 接收传入两个参数
     size_t requireArgc = 2;
     size_t argc = 2;
     napi_value args[2] = {nullptr};
@@ -278,7 +278,7 @@ napi_run_script_path
  
 在Node-API模块中运行abc文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vpV2_LCURJSLQsOloUz1tg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/2UPFE-S_THqbDJm_70TWKA/caution_3.0-zh-cn.png) 
  
 在信号函数中调用不安全，直接调用可能导致栈溢出。
   
@@ -696,7 +696,7 @@ test01();
  
 对ArkTS对象A调用napi_coerce_to_native_binding_object将开发者实现的detach/attach回调和native对象信息加到A上，再将A跨线程传递。跨线程传递需要对A进行序列化和反序列化。此处的序列化与反序列化是人为控制的，需要调用后文介绍的napi_serialize、napi_deserialize接口。过程如下图所示：在当前线程thread1序列化A得到数据data，序列化阶段执行detach回调。然后将data传给目标线程thread2，在thread2中反序列化data，执行attach回调，最终得到ArkTS对象A。此处的detach/attach是告知开发者序列化与反序列化执行完毕的回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/qYe-dlehQIWW9vQMlw8FbA/zh-cn_image_0000002821758427.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/J9_jYY10TAGoOQ8iWlBPpA/zh-cn_image_0000002806146848.png)
  
   
 []()[]()
@@ -1404,6 +1404,7 @@ napi_wrap_enhance
 cpp部分代码
  
 ```cpp
+#include <cstring>
 #include "napi/native_api.h"
 
 static napi_value TestNapiWrapEnhance(napi_env env, napi_callback_info info)

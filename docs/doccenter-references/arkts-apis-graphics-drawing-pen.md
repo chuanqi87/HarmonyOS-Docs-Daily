@@ -6,7 +6,7 @@
     
 画笔对象，用于描述所绘制图形形状的轮廓信息，支持设置颜色、线宽、抗锯齿、透明度、混合模式、转角样式、线帽样式，以及颜色滤波器、蒙版滤波器、路径效果、着色器、阴影层等绘制效果。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/lS6CEhIXQV6EOcprE5RmFw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Xs_Q41d3TMyBWEYGMXxTDA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -296,13 +296,13 @@ setColor(alpha: number, red: number, green: number, blue: number): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | alpha          | number          | 是          | ARGB格式颜色的透明度通道值，该参数取值范围是[0, 255]，传入范围内的浮点数会向下取整，超出范围的值会被截断到0或255。        
+          | alpha          | number          | 是          | ARGB格式颜色的透明度通道值，该参数取值范围是[0, 255]，传入浮点数会向下取整。        
         
-          | red          | number          | 是          | ARGB格式颜色的红色通道值，该参数取值范围是[0, 255]，传入范围内的浮点数会向下取整，超出范围的值会被截断到0或255。        
+          | red          | number          | 是          | ARGB格式颜色的红色通道值，该参数取值范围是[0, 255]，传入浮点数会向下取整。        
         
-          | green          | number          | 是          | ARGB格式颜色的绿色通道值，该参数取值范围是[0, 255]，传入范围内的浮点数会向下取整，超出范围的值会被截断到0或255。        
+          | green          | number          | 是          | ARGB格式颜色的绿色通道值，该参数取值范围是[0, 255]，传入浮点数会向下取整。        
         
-          | blue          | number          | 是          | ARGB格式颜色的蓝色通道值，该参数取值范围是[0, 255]，传入范围内的浮点数会向下取整，超出范围的值会被截断到0或255。        
+          | blue          | number          | 是          | ARGB格式颜色的蓝色通道值，该参数取值范围是[0, 255]，传入浮点数会向下取整。        
              
      
      

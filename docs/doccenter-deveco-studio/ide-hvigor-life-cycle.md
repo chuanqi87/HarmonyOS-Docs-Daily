@@ -11,7 +11,7 @@
 
 Hvigor将工程解析为一个树形结构，项目为树的根节点，项目中的每个模块为树的叶子节点，树最多为两层，模块中不能包含其他模块，在Hvigor的定义中统称项目或模块为一个node(节点)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/P3TUDMbTT1q5IixJ7bcJjg/zh-cn_image_0000002779406830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/el63tRjlQxeFnW3WEMTtIA/zh-cn_image_0000002792862900.png)
  
 在构建最开始的[初始化阶段](#section19246144681710)，会通过[hvigorconfig.ts文件](#section810245135914)以及工程级build-profile.json5文件中的配置来构造出一个树形结构存储项目的工程结构，工程级build-profile.json5文件和hvigorconfig.ts文件均可以[配置多模块](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-multi-module#section99251918477)。
  
@@ -35,7 +35,7 @@ Hvigor是基于任务对您的项目进行自动化构建的，任务（Task）�
  
 需要注意的一点是，任务是存在依赖关系的，Hvigor在执行任何任务之前会构建任务依赖图，所有任务会形成一个有向无环图（DAG），如下示例图，任务之间的依赖关系用箭头进行表示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/PSC02sKBQGelM3T-BORY5Q/zh-cn_image_0000002779406834.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/q3OmsdhqQsiPA8u6BVvrxA/zh-cn_image_0000002821822811.png)
  
 hvigor插件（hvigor-ohos-plugin）和hvigorfile.ts文件中的构建脚本都将通过任务依赖机制对任务依赖图做出影响。
  
@@ -55,7 +55,7 @@ Hvigor和hvigor-ohos-plugin的关系可以通过下图来说明，Hvigor接受�
  
 在Hvigor执行构建的过程中，hvigor-ohos-plugin会向Hvigor进行任务的注册，Hvigor会根据构建的[任务依赖图](#section194191858161220)依次调用对应的插件来执行相应任务，在完成编译、打包、签名等一系列任务后，Hvigor也就正式完成了构建。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/rhlQyrOrQY6Vzb9EhUMpwQ/zh-cn_image_0000002779566808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Es8k6NMcT52RQpjdUw2IHQ/zh-cn_image_0000002793022864.png)
  
  
 []()[]()
@@ -67,7 +67,7 @@ Hvigor和hvigor-ohos-plugin的关系可以通过下图来说明，Hvigor接受�
 []()[]()
 #### [h2]初始化
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/KVoSjrdxR-Smeic7iMzcuw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nuUTOLK2S7CWEyFaFbBKVA/note_3.0-zh-cn.png) 
 
 此阶段主要目的为初始化项目的编译参数，构造出项目结构的树形数据模型，每个node为一个[HvigorNode](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-api#section14832104719474)对象。
  
@@ -93,7 +93,7 @@ Hvigor和hvigor-ohos-plugin的关系可以通过下图来说明，Hvigor接受�
 []()[]()
 #### [h2]配置
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/xTyfoAUGSCWNx_LxI3X59A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/hNcc1KhzS9ioSsDlKJXudg/note_3.0-zh-cn.png) 
 
 此阶段开始时，所有的node都已经加载完毕，但每个node中还没有加载插件（plugin）、任务（task）和DAG图，此阶段的主要目的就是加载出这些内容。
  
@@ -125,4 +125,4 @@ Hvigor和hvigor-ohos-plugin的关系可以通过下图来说明，Hvigor接受�
  
 在下图中所有绿色标记的线框为可以使用的hook点。每个hook点的使用方式请参考[基础构建能力](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-api)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/h9sqt_NlRJqfupAaqcowlg/zh-cn_image_0000002808886473.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/uSBUCngKT-y1GKKfrneSxw/zh-cn_image_0000002821742803.png)

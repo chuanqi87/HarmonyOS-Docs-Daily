@@ -211,33 +211,33 @@ struct Index {
 
 选中har模块后点击以下按钮。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/RtwNIeD6R_S4C5uY7hK9qg/zh-cn_image_0000002779567306.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nO-htDu8Shqc7cNQ08NPUg/zh-cn_image_0000002792863622.png)
  
  
 default模式下初始化的message为defaultMessage。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/6wTe4QtwSW68NbXCsHZ5wg/zh-cn_image_0000002779407330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ipWF3o4NSx-x99YD7uLphg/zh-cn_image_0000002821743531.png)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/johZ6UddTWelZAOzxBRjyw/zh-cn_image_0000002808886973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/tmyaLG70T9yd-DDPdWnuDA/zh-cn_image_0000002821743529.png)
  
 通过切换不同的product，可以使用不同的自定义参数来初始化message。
  
 切换product为mirror。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/vH3uWZBoQL2AawJro4uAwA/zh-cn_image_0000002808766887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/cXLah8b_RluJYqrNlpO05A/zh-cn_image_0000002821823527.png)
  
 可以观察到初始化参数为mirrorMessage：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Rs3M418gRpCQ7Jg6FL6NFA/zh-cn_image_0000002808766891.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/c5aNeS_RQVeBQndklLWeEA/zh-cn_image_0000002821823539.png)
  
 点击不同的Button，message会变为对应的自定义参数：
  
 图1 点击Button1
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/5x4kIk8FQg6xEvud_XN1hA/zh-cn_image_0000002808886969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/ZtNdVk3gSpqPBZhcGlLJYA/zh-cn_image_0000002793023594.png)
  
 
  
 图2 点击Button2
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/6CS9aDXlTLmvjoNiCpHZCQ/zh-cn_image_0000002808766893.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/XWC6Q5FRS7S7_F6Jt0w_Zg/zh-cn_image_0000002792863618.png)

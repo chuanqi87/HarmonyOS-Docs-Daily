@@ -37,7 +37,7 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
 
 点击Run > Edit Configurations > Diagnostics，勾选Undefined Behavior Sanitizer开启检测。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qDqc2OJ4RhW3eVGIBAJjwg/zh-cn_image_0000002808886697.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/vCq1SAXDQYGPFe5pGurMjw/zh-cn_image_0000002793023242.png)
  
  
 []()[]()
@@ -49,7 +49,7 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/rwO6Mlu9SbqbIkedexC5jQ/zh-cn_image_0000002808766617.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/YIIPyigHSPu4tQnIoWpxlQ/zh-cn_image_0000002793023240.png)
  
  
 []()[]()
@@ -59,7 +59,7 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
 - 运行或调试当前应用。
 
 - 当检测出未定义行为时，弹出UBSan log信息，点击信息中的链接即可跳转到未定义行为的代码处。日志中的异常检测类型请参考[UBSan异常检测类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ubsan-detection#section124211321406)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/YnWpVuklRkChVlrsZ2jFaw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/3cFJqcMaTE6Eo33TD7kXug/note_3.0-zh-cn.png) 
 
 无论[编译模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-compilation-options-customizing-guide#section192461528194916)是debug或release，均有链接可直接跳转至源码。
  
@@ -67,4 +67,4 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/GYih3_EwT525mMCemKRpyQ/zh-cn_image_0000002779567036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/uxwCr5gBQle19V35VRDxyg/zh-cn_image_0000002821823189.png)

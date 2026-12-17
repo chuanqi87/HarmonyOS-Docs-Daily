@@ -7,11 +7,11 @@
      []()[]()     
 #### 接口介绍
      
-从版本26.0.0开始，系统提供异步接口[batchRemove](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetbatchremove)以便开发者批量删除关键资产。
+从版本26.0.0开始，系统提供异步接口[batchRemove()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetbatchremove)以便开发者批量删除关键资产。
      
 在批量删除关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ZwTrrOcZQYewLBEjjZkBOg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0wTHQQnlSL63D6ftPKogNQ/caution_3.0-zh-cn.png)       
        
 下表中“ALIAS”和名称包含“DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
       
@@ -41,7 +41,7 @@
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/R8PJ2BRLTpCaA-dXnCcrwA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/veTXotleQx2AgX1DgvJl-A/note_3.0-zh-cn.png)       
        
 以下为批量删除接口的使用示例。
        

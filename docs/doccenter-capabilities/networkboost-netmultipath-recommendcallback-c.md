@@ -65,7 +65,8 @@ void onMultiPathRecommendationCallback(NetworkBoost_MultiPathRecommendation* rec
 int32_t RegisterMultiPathRecommendation()
 {
     // 注册回调，获取回调Id，该Id由系统返回并用于后续取消注册操作
-    int32_t ret = HMS_NetworkBoost_RegisterMultiPathRecommendationCallback(onMultiPathRecommendationCallback, &callbackId);
+    int32_t ret = HMS_NetworkBoost_RegisterMultiPathRecommendationCallback(
+        onMultiPathRecommendationCallback, &callbackId);
     printf("注册多网建议监听回调结果: %d, Id：%d\n", ret, callbackId);
     return ret;
 }
@@ -73,7 +74,7 @@ int32_t RegisterMultiPathRecommendation()
       
       
 -        
-当应用业务流程结束，取消注册多网建议变化回调。
+当应用业务流程结束，取消注册系统多网建议变化事件回调。
        
 ```cpp
 int32_t UnregisterMultiPathRecommendation() {

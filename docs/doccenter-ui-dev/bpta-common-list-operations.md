@@ -66,7 +66,7 @@ this.scroller.scrollEdge(Edge.Bottom);
  
 滚动到指定索引：通过[scrollToIndex()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolltoindex)接口滚动到列表数组的指定索引Index。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/GqICWHu5QJWcWHgTJQ12og/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/uFaf44tBTSSx5PVl1vD1TQ/note_3.0-zh-cn.png) 
 
 在使用scrollToIndex()等场景时，若滚动过程中ListItem大小动态变化，将会导致获取到的currentOffset不准确，无法准确的跳转到指定位置。可以使用[childrenMainSize()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#childrenmainsize12)给ListItem固定高度，该属性通过向List组件提供所有子组件在主轴方向的大小信息，确保List组件能够维护其滚动位置准确性。
  
@@ -84,7 +84,7 @@ Button('scroll 200')
   })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/rcRl0zXQTXu1FVCUn3LsIQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/_gvaRGljQqajpWuXR2EYug/note_3.0-zh-cn.png) 
 
 需要注意的是，这里的偏移量是相对于组件最顶端的偏移量，并非相对于当前显示Item的偏移量。
  
@@ -107,7 +107,7 @@ Button('scroll 200')
 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/qySIHiWdRcSNoiUjmRcf6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/twKR7QgzQ0e2don6CJpepQ/note_3.0-zh-cn.png) 
 
 scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并非相对于当前显示Item的偏移量。如果想要获取此次滚动偏移量，可以通过onWillScroll()或者onDidScroll()接口的回调参数获取。onwillscroll()中回调的偏移量为计算得到的将要滚动的偏移量值，并非最终实际滚动偏移。可以通过该回调返回值指定Scroll将要滚动的偏移。具体可参考：[示例1（设置scroller控制器）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#示例1设置scroller控制器)。
  
@@ -119,7 +119,7 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 
 嵌套滚动是指多个滚动容器相互嵌套，并能协同工作的滚动机制。例如：在移动端应用中，一个页面整体可以垂直滚动，而其中某个子组件（如Tab内容、评论区、图片列表）也支持独立滚动。根据滚动对象的不同，嵌套滚动主要分为Scroll组件嵌套List组件、Web组件嵌套List组件、List组件嵌套List组件等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/aIFg0_fiQaSlpBMcm5B4Bw/zh-cn_image_0000002361711474.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/oy8p_t2mQO2TOAw3QE199g/zh-cn_image_0000002806947282.gif)
  
 
 - List组件与Scroll组件的嵌套滚动：[示例2（嵌套滚动实现方式一）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#示例2嵌套滚动实现方式一)
@@ -129,7 +129,7 @@ scroller.currentOffset()偏移量是相对于组件最顶端的偏移量，并�
 - List组件与List组件嵌套滚动：[双层嵌套List中LazyForEach如何正常生效](#section19211347152113)
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Ox_RIC2wR4aQ0zSoQz6u-g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/lZlfgpMbSv2VLn6He8owSQ/note_3.0-zh-cn.png) 
 
 若通过[onScrollFrameBegin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#onscrollframebegin9)事件和[scrollBy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrollby9)方法实现容器嵌套滚动，需设置子滚动节点的[EdgeEffect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#edgeeffect11)为None。如Scroll嵌套List滚动时，List组件的edgeEffect属性需设置为EdgeEffect.None。
  
@@ -174,7 +174,7 @@ List({ space: 20, initialIndex: 0, scroller: this.scroller }) {
  
 当List组件内容大小小于组件自身时，默认不开启滚动效果，可以设置[edgeEffect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#edgeeffect11)(EdgeEffect.Spring, { alwaysEnabled: true })开启滚动效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/iso7YHygRZqf8kjcR0as5A/zh-cn_image_0000002395231413.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/D1kswF9hTF6HkLqwQgs5Mg/zh-cn_image_0000002806947278.gif)
  
 滚动过程中禁用滚动：可以通过enabled(false)关闭滚动使能，但是如果是惯性滚动触发的，List仍然能依靠惯性滚动一段距离。如果想要实现禁用滚动及惯性滚动，可使用以下2种方式：
  
@@ -208,7 +208,7 @@ List({ space: 20, initialIndex: 0, scroller: this.scroller }) {
 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/MlT7ffTAQriemHcUqA-WHg/zh-cn_image_0000002361871362.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/8IqYAmQiS62DeufhShCrsQ/zh-cn_image_0000002806947276.gif)
  
  
 []()[]()
@@ -261,7 +261,7 @@ build() {
     .overlay(this.overlayBuilder())
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/27XiwqzbRtCncXFg0M6YaA/zh-cn_image_0000002395391277.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/mxtQPIY_S2q19tkTHHcrlw/zh-cn_image_0000002806947286.png)
  
 折叠展开：列表项的折叠与展开用途广泛，常用于信息清单的展示、填写等应用场景。通过改变ListItem的状态，来控制每个列表项是否展开，并通过animation和animateTo来实现展开与折叠过程中的动效效果。具体请参见：[折叠与展开](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-list#折叠与展开)
  
@@ -371,7 +371,7 @@ Column() {
 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/I6cuCy3dQhOQb_S73xoQtg/zh-cn_image_0000002361711486.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/yB6Rcf-YSLGwWDcEJxcHMg/zh-cn_image_0000002835546919.gif)
  
 局部数据刷新：通过直接修改单一ListItem的数据源即可实现。
  
@@ -428,7 +428,7 @@ List({ space: 3 }) {
 .maintainVisibleContentPosition(true)
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/3_vvmU6JQHOQGKoeHM7UcQ/zh-cn_image_0000002395231433.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/9X5BlppJRmiN0qTD2swSWw/zh-cn_image_0000002807107196.gif)
  
 方案二：可以给List添加scroller控制器，将列表跳回至原先所在位置this.scroller.scrollToIndex，示例代码如下：
  
@@ -512,13 +512,13 @@ build() {
 - 实时新增并展示最新聊天内容
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/oxguPLZoTtGWndgTAouCXA/zh-cn_image_0000002361871382.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/gECZtReoQlujBqTImKDtVA/zh-cn_image_0000002835386939.gif)
  
 消息气泡
  
 在ListItem中使用[Badge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-badge)组件可实现给列表项添加标记功能。Badge是可以附加在单个组件上用于信息标记的容器组件。例如，在消息列表中，若希望在联系人头像右上角添加标记，可在实现消息列表项ListItem的联系人头像时，将头像Image组件作为Badge的子组件。在Badge组件中，count和position参数用于设置需要展示的消息数量和提示点显示位置，还可以通过style参数灵活设置标记的样式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/RS-VehawQh23UoFUPBCB5w/zh-cn_image_0000002395391281.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/R-wuHE5PQ-uG7-qwcdOm4A/zh-cn_image_0000002807107188.png)
  
 实现方案
  
@@ -547,7 +547,7 @@ if (item.isNewMessage) {
  
 左滑删除/置顶
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/N0gn1IYbS2SYIl-YHPcTpQ/zh-cn_image_0000002361711502.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/u5JxF-TDTomQik4YjorqFQ/zh-cn_image_0000002806947274.gif)
  
 实现方案
  
@@ -605,7 +605,7 @@ itemEnd(item: Item, index: number) {
  
 滚动后跳转到指定位置
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/LhnmPrCzTBSN-XqGqZ7FpQ/zh-cn_image_0000002395231445.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/eVLIefveS2ajrO07SMFrPw/zh-cn_image_0000002806947284.gif)
  
 实现方案
  
@@ -638,7 +638,7 @@ if (this.isFlag) {
  
 消息列表拖拽排序
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/iZD0VHiYRae0MmTz3pWJ7g/zh-cn_image_0000002361871390.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/7QChiw1eR1eVHOxOWfJ9Yg/zh-cn_image_0000002835386933.gif)
  
 实现方案
  
@@ -749,7 +749,7 @@ dragFloatView(item: Item) {
  
 初始化显示到底部
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/VMr0U6hwR8-Vv_Xy3zqnLw/zh-cn_image_0000002395391293.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ny_9sLaqSjGizk9DZm1dmw/zh-cn_image_0000002835386943.gif)
  
 实现方案
  
@@ -815,7 +815,7 @@ List({ space: 10, scroller: this.scroller, initialIndex: this.itemInfo.message.l
  
 下拉加载更多聊天记录
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/odT_B6pTR9yU-b3k0HP90A/zh-cn_image_0000002361711514.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/KuojltpmSqqlOzROmGSK4A/zh-cn_image_0000002835386945.gif)
  
 实现方案
  
@@ -897,7 +897,7 @@ Refresh({ refreshing: $$this.isRefreshing }) {
  
 新增聊天记录
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/wWYOTO3pRfy-hlh53AJ8xg/zh-cn_image_0000002395231449.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/M39PcaDsT76P4ERjfpB0pA/zh-cn_image_0000002807107202.gif)
  
 实现方案
  

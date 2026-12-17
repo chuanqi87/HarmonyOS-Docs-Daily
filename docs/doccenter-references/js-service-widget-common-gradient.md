@@ -6,7 +6,7 @@
 
 组件普遍支持在style或css中设置渐变样式，可以平稳过渡两个或多个指定的颜色。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/SOaXEc4ISnqAQLreWdQfPA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/zno_gvhPT0aUWdJxnGurMg/note_3.0-zh-cn.png) 
  
 从API version 8开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -75,7 +75,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/owUIN4-ATI6MOZwtbfkDdw/zh-cn_image_0000002821839635.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ZL0haO93T8SYFMA0eQD91A/zh-cn_image_0000002834467793.png)
   
 
 - 
@@ -86,7 +86,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
 background: linear-gradient(45deg, rgb(255, 0, 0),rgb(0, 255, 0));
 ```
   
-   ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/dabDSwrvT1erlqVvhPFEQQ/zh-cn_image_0000002821759637.png)
+   ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/8nLNaE-EQ_KbF86YNmmweQ/zh-cn_image_0000002806148040.png)
   
 
 - 
@@ -97,7 +97,7 @@ background: linear-gradient(45deg, rgb(255, 0, 0),rgb(0, 255, 0));
 background: linear-gradient(to right, rgb(255, 0, 0) 90px, rgb(0, 255, 0) 60%);
 ```
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/msON8c7YR22_QmVhgZ3_uA/zh-cn_image_0000002793039704.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/JQXG-otzTl66RjtUMYLV-Q/zh-cn_image_0000002834387795.png)
   
 
 - 
@@ -108,4 +108,4 @@ background: linear-gradient(to right, rgb(255, 0, 0) 90px, rgb(0, 255, 0) 60%);
 background: repeating-linear-gradient(to right, rgba(255, 255, 0, 1) 30vp,rgba(0, 0, 255, .5) 60vp);
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/k88ko42cTKyD367BifjNHQ/zh-cn_image_0000002792879732.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/-6Op_WbVStC4kZs1TlMq0A/zh-cn_image_0000002805988104.png)

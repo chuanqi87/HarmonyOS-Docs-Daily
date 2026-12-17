@@ -350,7 +350,7 @@ off(type: 'progress', callback?: Callback<DownloadProgressInfo[]>): void
                       
           | type          | string          | 是          | 取消事件回调类型，固定为'progress'，表示资源包下载进度。        
         
-          | callback          | Callback<[DownloadProgressInfo[]](#downloadprogressinfo)>          | 否          | 回调函数。返回任务进度信息。需要取消监听的回调函数，需与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。        
+          | callback          | Callback<[DownloadProgressInfo[]](#downloadprogressinfo)>          | 否          | 回调函数。返回任务进度信息。待取消监听的回调函数，需要与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。        
              
      
      
@@ -460,7 +460,7 @@ off(type: 'pause', callback?: Callback<AssetDownloadTask>): void
                       
           | type          | string          | 是          | 取消事件回调类型，固定为'pause'，表示资源暂停事件。        
         
-          | callback          | Callback<[AssetDownloadTask](#assetdownloadtask)>          | 否          | 回调函数。返回任务进度信息。需要取消监听的回调函数，需与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。        
+          | callback          | Callback<[AssetDownloadTask](#assetdownloadtask)>          | 否          | 回调函数。返回任务信息。待取消监听的回调函数，需要与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。        
              
      
      
@@ -570,7 +570,7 @@ off(type: 'complete', callback?: Callback<DownloadCompletedInfo>): void
                       
           | type          | string          | 是          | 取消事件回调类型，固定为'complete'，表示资源包下载成功事件。        
         
-          | callback          | Callback<[DownloadCompletedInfo](#downloadcompletedinfo)>          | 否          | 回调函数。返回任务进度信息。需要取消监听的回调函数，需与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。        
+          | callback          | Callback<[DownloadCompletedInfo](#downloadcompletedinfo)>          | 否          | 回调函数。返回任务完成信息。待取消监听的回调函数，需要与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。        
              
      
      
@@ -680,7 +680,7 @@ off(type: 'fail', callback?: Callback<DownloadFailedInfo>): void
                       
           | type          | string          | 是          | 取消事件回调类型，固定为'fail'，表示资源包下载失败事件。        
         
-          | callback          | Callback<[DownloadFailedInfo](#downloadfailedinfo)>          | 否          | 回调函数。返回任务进度信息。需要取消监听的回调函数，需与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。        
+          | callback          | Callback<[DownloadFailedInfo](#downloadfailedinfo)>          | 否          | 回调函数。返回任务失败信息。待取消监听的回调函数，需要与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。        
              
      
      

@@ -11,17 +11,17 @@
 
 示例一：智能识别剪贴板内容，一键复制，一键填充。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/_qX6Cuv1TcOJQj_Cj8zBTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/AAaYBsRkQDuDcekAQjf4bQ/note_3.0-zh-cn.png) 
  
 剪贴板数据源推荐场景目前仅支持中文姓名和中文地址。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/tm2yTc1dTLqc1x9mOw96Cg/zh-cn_image_0000002821758195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-NGx6VBEQLql54ZVdt8v6w/zh-cn_image_0000002834386375.png)
  
 示例二：根据用户输入，智能关联设备上历史表单输入、华为账号等信息提供输入建议，一键填充。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ADOofNo1QtWefQF16BS0MQ/zh-cn_image_0000002793038258.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/eGoIqF2pRYq_vJIFKJXXkg/zh-cn_image_0000002805986686.png)
  
   
 []()[]()
@@ -29,17 +29,17 @@
 
 示例一：智能识别剪贴板内容，一键复制，一键填充。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/NcN5wwjPSZeLTliaVzzNIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/fPSV50jWTyeNNxogL391bw/note_3.0-zh-cn.png) 
  
 剪贴板数据源推荐场景目前仅支持中文姓名和中文地址。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/ZsmamrPoTHq0763xIk5A5g/zh-cn_image_0000002792878288.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/SnXwu0d7RhC17d_aMLqTUQ/zh-cn_image_0000002834466369.png)
  
 示例二：根据用户输入，智能关联设备上历史表单输入、华为账号等信息提供输入建议，一键填充。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/7bx65RRkR1KtRgeas8uAGg/zh-cn_image_0000002821838195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ErOUqtntQxuFJPxqCZus7A/zh-cn_image_0000002806146616.png)
  
   
 []()[]()
@@ -120,7 +120,7 @@ struct SmartFill {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/PxFEgY25Qmax4xmWW1aFUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/DJXl32mxSBOclrLBJicTSw/note_3.0-zh-cn.png) 
  
 
 - 

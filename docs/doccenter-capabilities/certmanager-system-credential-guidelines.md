@@ -6,11 +6,11 @@
 
 系统证书凭据用于系统服务（如WLAN、VPN服务）连接服务器时，服务器对接入设备进行身份认证。系统证书凭据功能提供了系统级别的证书凭据（包含证书链和私钥）的安全存储和签名能力。系统证书凭据的公私钥对存储在[Universal Keystore Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-overview)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/53-LfDO6Suu5maUfc6ZZdw/zh-cn_image_0000002792877370.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Vol8QbwIScO_ILQFBunGoQ/zh-cn_image_0000002834385439.png)
  
 系统证书凭据可以由设备的用户进行安装和管理，也可以由应用通过API拉起证书管理服务的对话框，引导用户完成安装。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/pQRuRbzQTUqmJqxU8IV9BA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/hAiNgmCgRm-uI4URbSSIRg/note_3.0-zh-cn.png) 
  
 本开发指导需使用API版本23及以上版本SDK。
   
@@ -55,7 +55,7 @@ import { util } from '@kit.ArkTS';
   
 调用openInstallCertificateDialog接口可拉起系统证书凭据安装的对话框（certType参数设置为CREDENTIAL_SYSTEM），安装页面需要用户输入正确的密钥库文件密码。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Puv0-Tw6QSGxvjWLy-v0sQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/MNFUjfQbTWWaRBry3C51MA/note_3.0-zh-cn.png) 
   
 系统证书凭据功能当前仅支持RSA、ECC及SM2算法类型的证书和私钥。
   

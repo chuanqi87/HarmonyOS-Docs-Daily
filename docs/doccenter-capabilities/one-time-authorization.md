@@ -10,7 +10,7 @@
     
 授权弹窗如下图所示：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/tVNvxzMSQXyQhB20AsYf1Q/zh-cn_image_0000002792877340.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/3zJw3v-XTpKzv95ATK-ypg/zh-cn_image_0000002834385409.png)
     
 同时，用户可以在“设置”中修改授权。修改路径：设置 > 隐私 > 权限管理 > 应用 > 目标应用 > 位置信息。
     
@@ -51,7 +51,7 @@
          
 如下图样例所示，小艺建议处于卡片可见状态：
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Mqk-XxyfRDS7zWVHkpFm0A/zh-cn_image_0000002821837247.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/QPxZizRwSCuREsw0dTKDQg/zh-cn_image_0000002805985720.png)
         
        
       

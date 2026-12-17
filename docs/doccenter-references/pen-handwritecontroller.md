@@ -152,6 +152,10 @@ onLoad(callback: AsyncCallback<string>): void
           | 1010400001          | load failed.        
              
      
+     
+示例：
+     
+具体代码示例见[示例](#示例)。
     
     
      []()[]()     
@@ -176,6 +180,10 @@ getContentRange(): Rect
           | [Rect](#rect)          | Rect信息参数，表示内容涵盖的矩形区域。        
              
      
+     
+示例：
+     
+具体代码示例见[示例](#示例)。
     
     
      []()[]()     
@@ -210,6 +218,10 @@ getThumbnail(rect: Rect): Promise<PixelMap>
           | Promise<[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)>          | Promise对象，返回缩略图的数据。        
              
      
+     
+示例：
+     
+具体代码示例见[示例](#示例)。
     
     
      []()[]()     
@@ -369,7 +381,7 @@ struct HandWriteDemoComp {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/1adq7OinTxW8GID9KJ60eA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/eZuUAgRsTZO1U6Vo4cTPNQ/note_3.0-zh-cn.png)       
        
 HandwriteController中的方法需要放在上述示例的画布控件初始化的回调中运行或自定义的方法中运行。
        

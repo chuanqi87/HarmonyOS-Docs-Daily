@@ -6,7 +6,7 @@
 
 在填写地址表单场景时，当应用使用了所在地区的省市区选择器，需要开发者对表单中的地址字段进行开发。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/nG7OU8YxTr20rQZvieAqkw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/8YswCp1jSdKbK_XaRp7p9A/note_3.0-zh-cn.png) 
  
 
 - 
@@ -29,7 +29,7 @@
 
 地址表单中的所在地区能根据详细地址内容自动补全，当补全内容不符合预期时，可通过地址选择器进行修改。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/EDp-kz3PS5Gxy0fac_4NWQ/zh-cn_image_0000002793038260.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/I-7rSNWgQdmSIa2fR3MmdQ/zh-cn_image_0000002805986688.png)
  
   
 []()[]()
@@ -360,6 +360,6 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/7vj87hwmSQOS3yTCzR28jg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/2l3h1qekQqCZ_nfegOIdJQ/note_3.0-zh-cn.png) 
  
 该示例中，使用了场景化Input作为所在地区的地址选择器，智能填充支持对该地址选择器进行填充。

@@ -27,7 +27,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/NkxJdpxqQU6sr4A2l0RAbA/zh-cn_image_0000002821757301.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/UyHqP4bcRguN4t4pi6NQNw/zh-cn_image_0000002806145706.png)
      
 流程说明：
      
@@ -61,7 +61,7 @@ Device Security Kit接口同步返回应用进程信息给开发者应用，开�
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Czp1vW0eSb-4CnvZTA-GWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/D424R4EQTKug3hOxhvsByA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -97,7 +97,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so ${dsm-lib})
 -        
 开发者根据实际场景，获取单个或所有应用进程信息。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/7cStB5P5SC-NfdCD4-bWpw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/bws2jYxpSO2AKXejMNPauw/note_3.0-zh-cn.png)         
          
 开发者应用根据应用进程信息进行业务处理后，需要释放查询接口出入参的内存。
         

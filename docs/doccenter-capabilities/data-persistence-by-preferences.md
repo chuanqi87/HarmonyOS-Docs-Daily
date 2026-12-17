@@ -19,7 +19,7 @@
      
 图1 用户首选项运作机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/efchAyyOQ-qnQm7680VGmw/zh-cn_image_0000002821836057.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/N8R2KCx6RZeWL_Kha_RRmw/zh-cn_image_0000002805984530.jpg)
     
     
      []()[]()     
@@ -212,7 +212,7 @@ class EntryAbility extends UIAbility {
        
 针对GSKV存储模式，在写入数据后，数据会实时持久化到文件中。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/VopUOvFTQx6ZH62-edZFIw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/0w_PRRFeSC6yU4AiLbACpQ/note_3.0-zh-cn.png)         
          
 当对应的键已经存在时，putSync()方法会覆盖其值。可以使用hasSync()方法检查是否存在对应键值对。
         
@@ -336,7 +336,7 @@ dataPreferences.put('startup', 'manual', (err: BusinessError) => {
        
 使用deletePreferences()方法从内存中移除指定文件对应的Preferences实例及其数据。若该Preferences存在对应的持久化文件，则一并删除，包括指定文件及其备份文件、损坏文件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/nNJEd1x2QaKSojOrAzOYxw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/kBt6WTHSQVqGhwV_b2Tgig/note_3.0-zh-cn.png)         
          
           
 -            

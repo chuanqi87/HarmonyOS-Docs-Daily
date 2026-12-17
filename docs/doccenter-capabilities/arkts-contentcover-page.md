@@ -252,4 +252,4 @@ struct BindContentCoverDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/TQ7oCFihQ1mSuwnJoPH_ZQ/zh-cn_image_0000002793036756.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/m7ElqjwKS7iAd6guAg6vSQ/zh-cn_image_0000002806145102.gif)

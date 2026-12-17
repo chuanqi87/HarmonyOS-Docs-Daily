@@ -5,13 +5,13 @@
  
 
 本文按照[地址越界类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-illegal-way)的流程展开，以实际案例的形式指导开发者如何从CppCrash日志出发，分析、定位，修复地址越界问题。开发者可阅读[地址越界类问题检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ram-detection)了解系统检测地址越界问题的原理和机制。
- 
+  
 []()[]()
 #### 问题现象
 
 地址越界问题在应用的故障现象通常为应用崩溃，且仅通过CppCrash的调用栈难以定位到问题现场。
  
- 
+  
 []()[]()
 #### 分析过程
 
@@ -35,7 +35,7 @@ Pid:3820
 Uid:20020031
 Process name:com.ohos.sceneboard
 Process life time:6729s
-Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x0045fadb69fb3553 
+Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x0045fadb69fb3553
 Fault thread info:
 Tid:3820, Name:ohos.sceneboard
 #00 pc 0000000000a5f83c /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::RefPtr<OHOS::Ace::NG::AccessibilityProperty> OHOS::Ace::AceType::DynamicCast<OHOS::Ace::NG::AccessibilityProperty, OHOS::Ace::NG::AccessibilityProperty>(OHOS::Ace::RefPtr<OHOS::Ace::NG::AccessibilityProperty> const&)+40)(f9b03bc71db8776fed1a1bedec5c4048)
@@ -59,9 +59,9 @@ x28:0000005af31cb228 x29:0000007fba087470
 lr:0000005af25e9480 sp:0000007fba087420 pc:0000005af07df83c
 ```
  
-首先从日志可以看到这是一个SIGSEGV(SEGV_MAPERR)的问题，这表示进程试图访问一个不存在的内存地址，或者试图访问一个没有映射到进程地址空间的内存地址。这种情况通常是由于程序中的指针错误或内存泄漏引起。接下来就要解栈初步定位出问题的代码行，根据llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行反编译#00号栈，可以看到该栈对应下图中黄色高亮代码行，该代码行在对裸指针做类型转换。
+首先从日志可以看到这是一个SIGSEGV(SEGV_MAPERR)的问题，这表示进程试图访问一个不存在的内存地址，或者试图访问一个没有映射到进程地址空间的内存地址。这种情况通常是由于程序中的指针错误或内存泄漏引起。接下来就要解栈初步定位出问题的代码行，根据llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）反编译#00号栈，可以看到该栈对应下图中黄色高亮代码行，该代码行在对裸指针做类型转换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Gtl9lh6oTv290yql0rxC_Q/zh-cn_image_0000002404125237.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/hGplSXcYTl-1CEZo_od1wg/zh-cn_image_0000002835662927.png)
  
 用llvm-objdump工具解该栈的地址，发现出问题的是x8寄存器，从当前指针里面取其中的第一个成员（虚表地址）取到了一个异常地址，从中偏移-80取内容的时候挂了。
  
@@ -72,25 +72,25 @@ lr:0000005af25e9480 sp:0000007fba087420 pc:0000005af07df83c
   a5f81c: a90657f6     	stp	x22, x21, [sp, #96]
   a5f820: a9074ff4     	stp	x20, x19, [sp, #112]
   a5f824: 910143fd     	add	x29, sp, #80
-  a5f828: f9400009     ldr	x9, [x0] // 从Take out the actual object pointer from RefPtr
-  a5f82c: b4000fc9      cbz x9, ... // Extract the object's vtable pointer
+  a5f828: f9400009     	ldr	x9, [x0] // Take out the actual object pointer from RefPtr
+  a5f82c: b4000fc9      cbz x9, ... // Extract the object's virtual table pointer
   a5f830: aa0803f3     	mov	x19, x8
-  a5f834: f9400128     ldr	x8, [x9] // 取Extract the object's vtable pointer
+  a5f834: f9400128     	ldr	x8, [x9] // Extract the object's virtual table pointer
   a5f838: b00141b5     	adrp	x21, 0x3294000 <OHOS::Ace::NG::SvgGraphic::OnDraw(OHOS::Rosen::Drawing::Canvas&, OHOS::Ace::Size const&, std::__h::optional<OHOS::Ace::Color> const&)+0x257c>
-  a5f83c: f85b0108      ldurx8, [x8, #-80] // 尝Trying to access the position at offset -80 in the virtual table
+  a5f83c: f85b0108      ldur	x8, [x8, #-80] // Trying to access the position at offset -80 in the virtual table
 ```
  
 前方的代码如下，从fnode指针中获取其成员时出现故障，通过汇编和代码初步定位可能是地址中的内存被覆盖。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/E7pv7SEfQyag-SJx4lx8CQ/zh-cn_image_0000002370405692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/vUe978_qQn6RN66qFBSzbg/zh-cn_image_0000002835942929.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/kRUlqpzSSiC_WcxZ2TLxHw/zh-cn_image_0000002404045421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/G82nOhkEQmmpQMl5DPFJoA/zh-cn_image_0000002807502936.png)
  
 第二步：场景分析
  
 通过走读代码，发现可疑点，几个地址越界问题的流水日志都有一个共同点，存在设置声音的操作。最终决定增加设置声音的测试用例进行压测。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/J_eDolnIQKSqSMZtZh6VMg/zh-cn_image_0000002370565604.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/2ifvDtRmQVSaL9ndgBNmwA/zh-cn_image_0000002807782928.png)
  
 第三步：内存特征分析
  
@@ -121,17 +121,17 @@ lr:0000005af25e9480 sp:0000007fba087420 pc:0000005af07df83c
  
 从指令add x0, x0, #864可以看出，在执行bl跳转之前，x0寄存器的值被偏移了864字节，目的是定位到类中的某个成员变量。为确定该偏移对应的具体成员，可通过gdb的ptype /o命令查看类的内存布局。如图所示，864字节的偏移恰好对应NG::FrameNode结构体中的成员变量accessibilityProperty_的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/_b_-jkm_Qf69zFNgnu00BQ/zh-cn_image_0000002552638491.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/aKWul6W3TXSKZ2zuWcrApA/zh-cn_image_0000002835662929.png)
  
 因此可判断，此时的x0指向的就是accessibilityProperty_成员的地址。紧随其后的bl指令跳转至0xa5f814（DynamicCast），该函数会以x0为实参，对其执行虚表查找，并尝试进行向下类型转换。看x0的内存布局，和FrameNode结构体内存大小也能对上。说明FrameNode是正常的，但是里面的这个成员的指针指向的内容异常了，如下图所示5c3eb6ad68地址的值异常，可能是accessibilityProperty_这个指针本身被踩，也可能是这个对象的内容被踩。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/9rgM834TTYGC2bKQYVfEcg/zh-cn_image_0000002370405696.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/zBfxQetKQa6DOZ1PdoPeHg/zh-cn_image_0000002835942931.png)
  
 第四步：用例部署
  
-用例：基于第二步的场景分析结果，构建定向测试用例，优先覆盖声音播放路径，以提升问题复现的概率。
+用例： 基于第二步的场景分析结果，构建定向测试用例，优先覆盖声音播放路径，以提升问题复现的概率。
  
-规模：该问题的出现概率为0.36次/千小时，意味着平均每运行约2700小时才可能出现一次。以此推算，若不具备高概率复现的测试手段，需部署约100台设备并持续运行24小时，才可能复现一次问题。
+规模： 该问题的出现概率为0.36次/千小时，意味着平均每运行约2700小时才可能出现一次。以此推算，若不具备高概率复现的测试手段，需部署约100台设备并持续运行24小时，才可能复现一次问题。
  
 第五步：应用天网部署
  
@@ -142,7 +142,7 @@ lr:0000005af25e9480 sp:0000007fba087420 pc:0000005af07df83c
 最终的日志如下：
  
 ```screen
-Reason:Signal:SIGTRAP(TRAP_BRKPT)@0x0000005993e64380 
+Reason:Signal:SIGTRAP(TRAP_BRKPT)@0x0000005993e64380
 Fault thread info:
 Tid:3609, Name:ohos.sceneboard
 #00 pc 000000000002431c /system/asan/lib64/libclang_rt.hwasan.so(__hwasan_memcpy+104)(923568647ab45629f49bfc2f49994f3ad1ed78d7)
@@ -166,7 +166,7 @@ Tid:3609, Name:ohos.sceneboard
    242c4: aa0803e1     	mov	x1, x8
    242c8: 1400952e     	b	0x49780 <memcpy@plt>
    242cc: f000012a     	adrp	x10, 0x4b000 <__hwasan_memcpy+0xb4>
-   242d0: 9240dd2b     andx11, x9, #0xffffffffffffff // xx11 = get tag from dest address
+   242d0: 9240dd2b     and	x11, x9, #0xffffffffffffff // x11 = get tag from dest address
    242d4: 8b02016e     	add	x14, x11, x2
    242d8: f941c94a     ldrx10, [x10, #912]
    242dc: f940014d     ldr	x13, [x10] // base_addr = *(shadow_table)
@@ -175,8 +175,8 @@ Tid:3609, Name:ohos.sceneboard
    242e8: eb0b019f     	cmp	x12, x11
    242ec: 54000202     	b.hs	0x2432c <__hwasan_memcpy+0x78>
    242f0: cb0c016d     	sub	x13, x11, x12
-   242f4: d378fd2e     lsr      x14, x9, #56 //  After shifting 56 bits, get the top 8-bit pointer tag, x14 = tag(x9)
-   242f8: 3940018f     ldrbw15, [x12] // Find the tag in shadow memory
+   242f4: d378fd2e     lsr      x14, x9, #56 // >> After shifting 56 bits, get the top 8-bit pointer tag, x14 = tag(x9)
+   242f8: 3940018f     ldrb	w15, [x12] // Find the tag in shadow memory
    242fc: 6b0e01ff     cmp      w15, w14 // Compare if the tags match
    24300: 540000a1     b.ne     0x24314 <__hwasan_memcpy+0x60> // inconsistent → Error
    24304: 9100058c     	add	x12, x12, #1
@@ -185,25 +185,25 @@ Tid:3609, Name:ohos.sceneboard
    24310: 14000007     	b	0x2432c <__hwasan_memcpy+0x78>
    24314: aa0903e0     mov      x0, x9 // x0 = dest (wrong address)
    24318: aa0203e1     mov	x1, x2 // x1 = size
-   2431c: d42127e0     brk#0x93f // HWASan detected a problem, tag mismatch
+   2431c: d42127e0     brk#0x93f // HWASan detected a problem，tag mismatch
    24320: 9100058c     	add	x12, x12, #1
    24324: f10005ad     subs	x13, x13, #1
 ```
  
 看汇编hwasan抓到tag不对了，从汇编看就是x0寄存器不对，也就是dest的指针有问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/CW2gcOfIQjmwO65ceLG9ww/zh-cn_image_0000002404045425.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jRGNQdppQGq4CrR7_YMTGQ/zh-cn_image_0000002807502938.png)
  
 向前回栈看：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/KHu4YPQdQGCyrZ28t-eXig/zh-cn_image_0000002370565608.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/GwbCgwSUTvmju4GQU5yApQ/zh-cn_image_0000002807782930.png)
  
 结合反编译第一个参数，是音频audiorenderer传过来找soundpool要数据填充的目的地址，看是否提前释放导致野指针了。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/e4NwvvNyRiaNhdlGC4-XdA/zh-cn_image_0000002370405700.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/kKEjVVg3RXeH16J5YULk2A/zh-cn_image_0000002835662931.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/1iCR-kKgS4Ksc4wQjcr7ew/zh-cn_image_0000002404045429.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/IX_WQgINRFC7F7wUX93FUA/zh-cn_image_0000002835942933.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/gYx8Wq7UThGPfI9WwQs6JQ/zh-cn_image_0000002370565612.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/7bN_WBkBR7OAdGhjbmBBZQ/zh-cn_image_0000002807502940.png)
  
 问题已明确是Use-After-Free问题，GetBufferDesc函数将cbBuffer_的裸指针返回出去，另一个线程将RendererInClientInner销毁了，生命周期不一致导致了Use-After-Free问题。

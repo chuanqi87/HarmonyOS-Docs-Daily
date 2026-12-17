@@ -19,7 +19,7 @@ USB服务系统包含USB API、USB Service、USB HAL。
  
 图1 USB服务运作机制
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/NO39p1cAR22ewowDAq5rFw/zh-cn_image_0000002793037436.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/aofQ844rQWWPHdGD92H74A/zh-cn_image_0000002834385535.png)
  
 
 - 

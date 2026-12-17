@@ -13,7 +13,7 @@
 - [DevEco Profiler术语](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-glossary)
  
  
-- [常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-faq)
+- [优化应用性能常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-faq)
  
  
 - [错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-errorcode)

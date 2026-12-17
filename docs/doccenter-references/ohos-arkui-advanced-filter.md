@@ -6,7 +6,7 @@
 
 多条件筛选，帮助用户在大量信息中找到所需内容，应结合具体场景选择合适筛选方式。多条件筛选控件由筛选器与悬浮条构成，悬浮条可下拉展示悬浮筛选器。筛选器样式可分为多行可折叠类型与多行列表类型，并可以在筛选器最后一行附加快捷筛选器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/c1oilBiqTxOjbyTz737xVg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/nKDTIwLWTGKTEZ1ccLApsw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -238,4 +238,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/-JzBcrJqQV2S5QQJR6mucg/zh-cn_image_0000002793039368.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/6gKNnzrJQCKsqnQqYhlBQA/zh-cn_image_0000002834387467.png)

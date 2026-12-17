@@ -35,7 +35,7 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Nm4_BUq6RN2CJahRyLxFgQ/zh-cn_image_0000002821837373.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Sc0mKbCaQTOVqef6I1bQkA/zh-cn_image_0000002834465529.png)
      
       
 -        
@@ -129,7 +129,7 @@ ArkTS数据类型对应剪贴板类型，详见[ohos.pasteboard](https://develop
         
           | [getData(): Promise<PasteData>](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getdata9-1)          | 读取系统剪贴板内容，使用Promise异步回调。        
         
-          | [getDataSync(): PasteData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getdatasync11)          | 读取系统剪贴板内容，此接口为同步接口，不能与SetData同线程调用。        
+          | [getDataSync(): PasteData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getdatasync11)          | 读取系统剪贴板内容，此接口为同步接口，不能与setData同线程调用。        
              
      
     

@@ -90,21 +90,29 @@ struct Index {
  
 富文本组件使用流程如下：
  
-1.在富文本区域右键。
+
+- 在富文本区域右键。
+
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/CGIWZshlS0G0Clo9UggbXA/zh-cn_image_0000002821837361.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/XevWqRRSQH213jdL0rpdzw/zh-cn_image_0000002834465517.png)
  
-2.选择想要使用的能力。
+
+- 选择想要使用的能力。
+
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/4uqF_npQQY6cf2lKBn1cDQ/zh-cn_image_0000002821757363.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/NDwSGs6lQBCYXqUYQNY6Mg/zh-cn_image_0000002806145768.png)
  
-3.等待对端设备拍照回传。
+
+- 等待对端设备拍照回传。
+
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ktUBembiTlePapsnYPl2HQ/zh-cn_image_0000002793037426.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/dsO7hQs6TZe7mNU58uITNA/zh-cn_image_0000002834385525.png)
  
-4.图片回传后，在光标后面已嵌入一张图片。
+
+- 图片回传后，在光标后面已嵌入一张图片。
+
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/jlI1mCZFTDmoztFMqPfWCQ/zh-cn_image_0000002792877456.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/JnERJ89UR_qBSBDONlp7zA/zh-cn_image_0000002805985836.png)
  
   
 []()[]()

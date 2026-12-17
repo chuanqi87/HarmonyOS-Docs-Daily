@@ -54,13 +54,13 @@ import { BookInfo } from '../model/BookInfo';
       
       
 -        
-在业务代码中，使用AGC开发平台上创建的存储区“QuickStartDemo”初始化DatabaseZone。
+在业务代码中，使用HarmonyOS 开发者中心创建的存储区“QuickStartDemo”初始化DatabaseZone。
        
 ```TypeScript
 let databaseZone = cloudDatabase.zone('QuickStartDemo');
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Wf09IMjxTWmuLs0sPxnqaA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/iRZg6Cf-R7Kor4GmtwjYAQ/note_3.0-zh-cn.png)         
          
           
 -            

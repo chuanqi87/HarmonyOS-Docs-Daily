@@ -11,7 +11,7 @@
 - 从[下载中心](https://developer.huawei.com/consumer/cn/download/ohpm-repo)上获取最新ohpm-repo工具包。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/BOshuPUXSSuzpU2lABXg6g/zh-cn_image_0000002808764949.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/NHWu1bWpSQagqsdqTTfqAQ/zh-cn_image_0000002793023554.png)
  
 
 - ohpm-repo升级指导：在升级之前请务必进行数据的备份，具体的升级指导文档见：[ohpm-repo版本升级](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-upgrade)。
@@ -63,7 +63,7 @@ ohpm-repo部署目录：<deploy_root>，ohpm-repo运行时产生数据的存储�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/PsIorWUwSdOCwnonLR2JdA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/3VeLpt3kSsOIT5Rs_18kKg/caution_3.0-zh-cn.png) 
 
 ohpm-repo部署目录默认路径如下：
  
@@ -95,13 +95,13 @@ ohpm-repo账户有两种类型：用户类型和管理员类型。ohpm-repo初�
  
 
 - 通过ohpm-repo管理界面的注册按钮新增用户类型：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/0e5qFIvUQVShB2bXddvIvA/zh-cn_image_0000002779565378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/H4nQTDVhTIKJx0fDSmg_RA/zh-cn_image_0000002821823519.png)
  
 
  
 
 - 登录任一管理员账户，能够在ohpm-repo的用户管理界面新增用户并管理其他用户（编辑用户信息，删除用户，变更用户类型，重置密码）：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/WC0PphC7RZCu7RePksPFMA/zh-cn_image_0000002779565366.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/wonVmLY8QBWOOF9iW9rwOA/zh-cn_image_0000002821743493.png)
  
 
  
@@ -149,19 +149,19 @@ ohpm-repo账户有两种类型：用户类型和管理员类型。ohpm-repo初�
 - 组织创建与组织权限的编辑
 
 - 组织的新增和删除：登录系统管理员账户，在组织管理界面，通过新增按钮创建组织，当前系统管理员默认成为该组织的管理员；通过删除按钮删除组织。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Pz81dORmR7ukru0z0zM9-w/zh-cn_image_0000002779405386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/mm-SWFO8RdukYmAfPlrKaw/zh-cn_image_0000002792863578.png)
  
 
  
 
 - 组织普通成员的添加和删除：登录组织管理员的账户，在组织管理界面，选中需要添加用户的组织的详情按钮，然后在成员界面通过新增按钮添加组织成员，通过删除按钮删除组织成员。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/NLMoh3yXQWqb4DYHICmsIg/zh-cn_image_0000002808764937.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/16fbTZalTiWg3QZ1zx3zPg/zh-cn_image_0000002792863572.png)
  
 
  
 
 - 组织管理员的添加和删除：登录系统管理员账户，在组织管理界面，选中需要添加用户的组织的编辑组织管理员按钮，然后在编辑组织管理员界面通过新增组织管理员按钮添加组织管理员，通过删除按钮删除组织管理员。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Jzv3RPLxShyuAhboKtOTjg/zh-cn_image_0000002808764943.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/GnrX9wLfR-KwrsIPxP5iug/zh-cn_image_0000002792863582.png)
  
 
  
@@ -231,7 +231,7 @@ ohpm-repo的数据包括两部分：
 - 三方包数据：可以存放在本地文件（file storage）,sftp服务器（sftp storage）和自定义插件存储（custom storage，包括各种云存储）。
 元数据和三方包数据的存储方法不能够随意搭配，匹配规则和支持的ohpm-repo版本信息见下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/sww08nLoQbinNaQ8V1wJ3Q/zh-cn_image_0000002779565364.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/GCeK1KYqSE274RsFhkxiGQ/zh-cn_image_0000002821823491.png)
  
 存储方式的变更：如果元数据和包数据的存储位置需要改变，可以通过数据迁移指导进行完成。
  
@@ -281,7 +281,7 @@ ohpm在执行publish，unpublish和dist-tags等需要修改ohpm-repo数据库内
 
 
 - 现象：在git-bash终端下运行ohpm publish命令出现 “The content of private key in the key_path error”错误，报错截图为：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3MNIT8ONTeyyj8vcO9PpEg/zh-cn_image_0000002808885017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/APTbxrq1SEOP8xY68XoidA/zh-cn_image_0000002793023526.png)
  
 
 - 原因分析：使用ohpm publish命令上传包时，此时如果使用ssh证书密码认证，程序需要通过TTY流读取用户输入的密码，git安装的版本过低其携带的git-bash会导致TTY流丢失，从而出现该错误。
@@ -360,7 +360,7 @@ tar -czvf libhsp.tgz libhsp.har libhsp.hsp
 []()[]()
 #### [h2]在执行ohpm-repo install或者ohpm-repo start的时候报错：server install failed: YAMLException: bad indentation of a mapping entry
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/NxGcqZqqRJWBoGOpnAQh3Q/zh-cn_image_0000002779565348.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/IRenFKYVSgqOYai6z_PFCg/zh-cn_image_0000002792863558.png)
  
 
  
@@ -394,7 +394,7 @@ ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错
 
 
 - 现象：报错信息如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/MHYMcLTcTXiE_0QLO2KeWg/zh-cn_image_0000002779405390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/oR0sNLHhTyyngEER8U7Exg/zh-cn_image_0000002821823505.png)
  
 
 - 原因分析：部署ohpm-repo的机器没有配置server，使用的是默认的server，host为localhost，在其他机器中不能访问。
@@ -409,7 +409,7 @@ ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错
  
 
 - 现象：报错信息如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/jcr3JSXuRdepKYFLGHcY_Q/zh-cn_image_0000002808885007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/AmWtVWHVS_as6MAeyjo5Ng/zh-cn_image_0000002821823479.png)
  
 
 - 原因分析：在ohpm-repo私仓部署根目录deploy_root中，加密组件meta文件受到损坏，处于失效状态。ohpm-repo私仓中，uplink的代理地址信息和证书认证的公钥信息均通过meta加密组件进行加密存储。
@@ -502,7 +502,7 @@ HttpCode 400 You are not a developer of the group!
  
 
 - 解决方法：有一些三方包包含组织名，只有发布包的用户在该组织下才具有发包的能力。报错信息表明已经有管理员账户添加了该包组织，但是当前账户没有在该组织的成员里面。在ohpm中包的命名格式为@<group>/<package_name>，其中<group>为组织名，找到创建<group>组织的负责人账户，然后负责人账户登录ohpm-repo管理界面，进入组织的详情里，添加需要发包的账户为组织的成员，成员即可发布具有对应组织名的包。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/iBt40qarSQ6stsb3gdwkrw/zh-cn_image_0000002779565354.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/t8Il8NNrRX-QqhFph_D1ag/zh-cn_image_0000002821743469.png)
  
 
  
@@ -534,7 +534,7 @@ publish_registry = http://localhost:8089/repos/ohpm
 
 
 - 现象：ohpm执行publish命令，命令行报错信息为：Same ohpm package is exists!
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/XOWEtUgwQPmkW9LFpyhz-g/zh-cn_image_0000002779405380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/BVPdofsPRUOXE5GPNiUJ3Q/zh-cn_image_0000002792863568.png)
  
 
 - 原因分析：对没有组织三方库进行升级时，只能由原来发包用户升级，不能变更其他用户升级。
@@ -582,13 +582,13 @@ publish_registry = http://localhost:8089/repos/ohpm
 
 
 - 当添加了uplink的时候，首先确认是否在管理仓库的地方，选用了新增的uplink，下图表示新增的uplink没有被选中，uplink处为空：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/_DcpxQs2Q1-gILQ_gyj7dQ/zh-cn_image_0000002808885023.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/KVwX1kEeSHKahISQaICXIg/zh-cn_image_0000002821823487.png)
  
 
  
 
 - 如果新增的uplink中存在所需的三方包，但是下载不下来，可能是需要配置uplink的代理信息，配置位置如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/bjP7dWOxQxSqkzMAaSu8eA/zh-cn_image_0000002808764929.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/781cOR-jRH-jnzPuECKWpQ/zh-cn_image_0000002821743461.png)
  
 
  
@@ -604,7 +604,7 @@ publish_registry = http://localhost:8089/repos/ohpm
 
 
 - 现象：访问ohpm-repo私仓管理界面的页面功能，报错“非法请求”。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/d_DOg3QVQei_cw-iSv9J3w/zh-cn_image_0000002808885021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/5ISz-thzRcC1voLSR6TVHA/zh-cn_image_0000002821823481.png)
  
 
  
@@ -622,11 +622,11 @@ publish_registry = http://localhost:8089/repos/ohpm
 
 
 - 现象：打开ohpm-repo私仓管理界面，访问仓库管理页面中uplink代理配置页面，或访问认证管理页面中证书认证配置页面，报错“加密组件无效”，且已经配置的信息被清空。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/bK7SwMpRRwW_mBmiSj790w/zh-cn_image_0000002779405372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/EPPO62guTS2t0ycha_BxWQ/zh-cn_image_0000002821823467.png)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/vvKPwTtvS1OMuE3Kvx80MA/zh-cn_image_0000002808764955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/O-RNBlBvRrybANYktaOveg/zh-cn_image_0000002821743509.png)
  
 
  
@@ -661,9 +661,9 @@ publish_registry = http://localhost:8089/repos/ohpm
  
 
 - 现象：访问ohpm-repo私仓管理界面，在ohpm-repo管理界面报错“非法请求”，在ohpm-repo运行日志报错：“verify reverse proxy usage: set "use_reverse_proxy" to false in config.yaml if not used, or refresh "x-forwarded-for" in Nginx if it is.”。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/JvohkcktSbi8lf3IYXjwSw/zh-cn_image_0000002808764923.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/GcDuVmUARpCOzOnFA5Z8zg/zh-cn_image_0000002821743491.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pipuYtYtSNuAW2wwZJeZew/zh-cn_image_0000002808885011.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/aIHSrOMbQ8Gf9tzBMS-yvw/zh-cn_image_0000002792863574.png)
  
 
  

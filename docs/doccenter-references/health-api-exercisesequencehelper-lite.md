@@ -15,7 +15,7 @@
 import healthStore from '@hms.health.store';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/2jj53O19QSOdSgppEBIyMQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/H4FQout4QxCiaB9So62IXw/note_3.0-zh-cn.png) 
  
 此模块为healthStore子模块，需通过healthStore.exerciseSequenceHelper方式使用。
   
@@ -613,7 +613,7 @@ type SummaryFields = healthFields.OutdoorSkiingSummary
 []()[]()
 #### [h2]DetailFields
 
-type DetailFields = healthFields.OutdoorSnowboardDetail
+type DetailFields = healthFields.OutdoorSkiingDetail
  
 户外双板滑雪详情数据字段列表。
  

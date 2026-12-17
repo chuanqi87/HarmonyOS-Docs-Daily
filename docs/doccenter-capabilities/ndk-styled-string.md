@@ -6,7 +6,7 @@
     
 部分框架或应用具备自研的文字排版能力，在移植时，其文字排版能力会被对接到[方舟2D图形服务的文本引擎](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/complex-text-c)。为了避免开发者重复开发文本组件，Text组件可以通过[ArkUI_NodeAttributeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#arkui_nodeattributetype)中的NODE_TEXT_CONTENT_WITH_STYLED_STRING属性，使用格式化字符串对象设置文本内容属性，直接渲染方舟文本引擎生成的文本。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qmB6OQx6S_ekJjf8LxQccg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/uC36ixF5S4-THy9KW54I5Q/note_3.0-zh-cn.png)      
       
        
 - 本篇示例仅提供核心接口的调用方法，完整的示例工程请参考[StyledStringSample](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/ArkUISample/StyledStringSample)。
@@ -18,7 +18,7 @@
     
 下图展示了 NODE_TEXT_CONTENT_WITH_STYLED_STRING 接口的主要使用流程。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/cqjjDXmARSa0d8wnqqJioQ/zh-cn_image_0000002821756891.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/WMXNOOHyRLe8rcVInw9LrQ/zh-cn_image_0000002834465045.png)
     
      []()[]()     
 #### 创建StyledString对象
@@ -42,7 +42,7 @@ StyledString支持为文本中的不同部分设置不同的样式，包括段�
      
 通过如下接口可以设置StyledString的段落样式属性，包括最大行数、对齐方式等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Oubt6OS5QhehPgfSgj_U-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/f-n5TilNTKS0586UB-4AaQ/note_3.0-zh-cn.png)       
        
 StyledString需要依赖OH_Drawing_前缀的方舟字体引擎接口进行字体以及段落样式的设置，参考[简单文本绘制与显示（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/simple-text-c)、[复杂文本绘制与显示（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/complex-text-c)。涉及字体引擎的接口，需在CMakeLists.txt中添加target_link_libraries(entry PUBLIC libnative_drawing.so)，否则链接阶段会报错。
       
@@ -124,7 +124,7 @@ OH_ArkUI_StyledString_AddText(styledString, "World!");
 OH_ArkUI_StyledString_PopTextStyle(styledString);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/NvEwgz6ITVC8ENnPlPAzuA/zh-cn_image_0000002793036954.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/IkuLByz1ShOG3S9cUgRvSA/zh-cn_image_0000002806145296.png)
     
     
      []()[]()     

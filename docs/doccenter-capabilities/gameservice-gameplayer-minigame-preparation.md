@@ -19,7 +19,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/lqZ_wT9JQ66TLBpAqgUI1w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/2nL5wrmtSx2l2FsEi5SQow/note_3.0-zh-cn.png) 
  
 用于正式上架的游戏包名建议不要包含test、dev等信息。
   
@@ -65,7 +65,7 @@
 
 AppGallery Connect会自动生成证书对应的公钥信息，并计算出对应的SHA256指纹。开发者前往AppGallery Connect获取并配置SHA256指纹，且每个游戏至多添加4个签名证书指纹，配置签名证书指纹的具体操作请参见[配置公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Tt6HkohzRp2dFylPla8TOg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/fbUCZWRbTjWvyPkLBz_xtw/note_3.0-zh-cn.png) 
  
 请在调试阶段添加调试证书对应的指纹，在发布阶段添加发布证书对应的指纹。
   
@@ -79,39 +79,49 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的小游戏，获取“应用”下的APP ID和Client ID。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/KeVVvAd_Q5ilO-MmcfXlgQ/zh-cn_image_0000002792878004.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/gqiP_Ce7QvGutrYhsryUZA/zh-cn_image_0000002834466083.png)
   
 
 - 
 在工程的entry模块module.json5文件中，新增metadata并配置client_id和app_id，同时新增requestPermissions以配置ACL权限和开放能力。如下所示：
-  
-```typescript
-"module": {
-  "name": "entry",
-  "type": "xxx",
-  "description": "xxxx",
-  "mainElement": "xxxx",
-  "deviceTypes": [],
-  "pages": "xxxx",
-  "abilities": [],
-  "metadata": [ // 配置如下信息
-    {
-      "name": "client_id",
-      "value": "xxxxxx" // 配置为前面步骤中获取的Client ID
-    },
-    {
-      "name": "app_id",
-      "value": "xxxxxx" // 配置为前面步骤中获取的APP ID
-    }
-  ],
-  "requestPermissions": [ // 配置JSVM权限和存储空间管理开放能力
-    {
-      "name": "ohos.permission.kernel.ALLOW_EXECUTABLE_FORT_MEMORY"
-    },
-    {
-      "name": "ohos.permission.atomicService.MANAGE_STORAGE"
-    }
-  ]
+       
+```JSON5
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "EntryAbility",
+    "deviceTypes": [
+      // ...
+    ],
+    // ...
+    "pages": "$profile:main_pages",
+    "abilities": [
+      // ...
+    ],
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.INTERNET" // 配置网络权限
+      },
+      {
+        "name": "ohos.permission.kernel.ALLOW_EXECUTABLE_FORT_MEMORY"
+      },
+      {
+        "name": "ohos.permission.atomicService.MANAGE_STORAGE"
+      }
+    ],
+    "metadata": [ // 配置如下信息
+      {
+        "name": "client_id",
+        "value": "xxx" // 配置为前面步骤中获取的Client ID
+      },
+      {
+        "name": "app_id",
+        "value": "xxx" // 配置为前面步骤中获取的APP ID
+      }
+    ]
+  }
 }
 ```
   
@@ -125,19 +135,19 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的小游戏，左侧菜单选择“构建 > 游戏服务”，在右侧点击“新增配置”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/7WWvjMmqTp2iwhu_xs8elQ/zh-cn_image_0000002821837911.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Z2ByyLgrQIqtQXrnI5rZew/zh-cn_image_0000002806146332.png)
   
 
 - 
 在弹出的“新增配置信息”窗口中填写信息，完成后点击“下一步”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/uQwHrzKDQjuzPLHP2-KaBQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/aNWCnjJ5SMeBPErmHweltQ/note_3.0-zh-cn.png) 
  
 请正确配置HAP小游戏与RPK快游戏的映射关系。若开发者配置错误类型的游戏，将会提示重新选择游戏。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Eg4VhNVMRkSmCCKNh0Ydyw/zh-cn_image_0000002821757913.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/zTZc9GtKTw-CBnnJfBoi0A/zh-cn_image_0000002834386091.png)
    
 
 
@@ -153,20 +163,20 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 - 
 （可选）填写开发者服务器的回调地址，完成后点击“确定”提交APP ID映射关系的审批申请。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Gobar6rXT-ywqA62mORCYQ/zh-cn_image_0000002793037976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/aVR_GOfYSaWmsaSTQJR2hQ/zh-cn_image_0000002805986404.png)
   
 
 - 
 若出现异常情况（例如在架状态不符合要求），将在提示框以红字提醒，建议点击“取消”并重新配置映射关系。若忽略异常情况点击“确定”继续提交申请，可能会造成映射关系审批不通过。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/POGNKKKySOGG7fDvHCz1og/zh-cn_image_0000002792878006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/s2YpjtmLS9KJNDepRE2j6A/zh-cn_image_0000002834466085.png)
   
 
 - 
 提交申请后，华为工作人员完成审核需要1-3个工作日，请耐心等待。APP ID映射关系生效后如需重新配置，请先提交映射关系的删除申请。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/lCfez4krT-6QIRbS3SLNbA/zh-cn_image_0000002821837913.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/onUJ82YBRq60HYEAFchs3w/zh-cn_image_0000002806146334.png)
   
 配置/删除APP ID映射关系的审核结果将通过互动中心或邮件进行通知。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/RnI1Ia7kSvy89or1CLTh1g/zh-cn_image_0000002821757915.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/N-cfysEjT727kErKs0z9BQ/zh-cn_image_0000002834386093.png)

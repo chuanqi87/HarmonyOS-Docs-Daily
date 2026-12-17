@@ -749,6 +749,22 @@ OH_AVMediaSourceLoader *OH_AVMediaSourceLoader_Create(void)
  
 起始版本： 23
  
+返回：
+  
+
+
+ | 类型  | 说明 
+  
+ | [OH_AVMediaSourceLoader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avmedia-source-oh-avmediasourceloader)  | 
+函数执行结果。
+ 
+ 成功时返回OH_AVMediaSourceLoader指针。 
+ 
+ 失败时返回空指针。
+  
+  
+ 
+ 
   
 []()[]()
 #### [h2]OH_AVMediaSourceLoader_Destroy()

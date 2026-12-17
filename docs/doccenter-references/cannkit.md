@@ -15,7 +15,7 @@
  
 起始版本： 4.1.0(11)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/iC8BtDHATruAUkqdtNG6IA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/1IlgEXbeS-mHucjsDOdFeA/note_3.0-zh-cn.png) 
  
 CANN Kit的模型编译、加载、推理等基础功能接口已抽取放在[neural_network_core.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h)中，此处重点描述高阶功能。
   
@@ -1285,7 +1285,7 @@ enum HiAI_SingleOpPadMode
 
  | 枚举值  | 描述 
   
- | HIAI_SINGLEOP_PAD_MODE_SPECIFIC  | 如果填充算法未设置，将根据参数pads采用显示填充。 
+ | HIAI_SINGLEOP_PAD_MODE_SPECIFIC  | 如果填充算法未设置，将根据参数pads采用显式填充。 
  
  | HIAI_SINGLEOP_PAD_MODE_SAME  | 对输入进行填充使输出维度与输入维度相同。输出维度由ceil(输入维度 / 步长)确定。 
  
@@ -2573,7 +2573,7 @@ OH_NN_ReturnCode HMS_HiAIAippParam_SetResizeConfig (HiAI_AippParam * aippParam, 
  
  | batchIndex  | 对于多batch单crop场景，对应输入的图像索引；对于单batch多crop场景，对应crop出来的图像索引。 
  
- | resizedW  | 缩放后图像宽度，单位为px，取值范围[16, 448]，图像宽度缩放倍数的范围[1/16, 16]。 
+ | resizedW  | 缩放后图像宽度，单位为px，取值范围[16, 1792]，图像宽度缩放倍数的范围[1/16, 16]。 
  
  | resizedH  | 缩放后图像高度，单位为px，取值范围[16, 4096]，图像高度缩放倍数的范围[1/16, 16]。 
   
@@ -4761,7 +4761,7 @@ AIPP参数设置给NN_Tensor后，其内存在tensor使用完成后，调用[HMS
 
  | 名称  | 描述 
   
- | tensor  | [NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)指针实例，非空，否则返回空指针。 
+ | tensor  | [NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)指针实例，非空，否则返回错误码。 
  
  | aippParams[]  | AIPP参数数组。 
  

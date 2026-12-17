@@ -16,9 +16,9 @@ hdc包含三部分：
     
 如图所示：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/XKxdgZM_S32M8kL-o4j1eQ/zh-cn_image_0000002792877530.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/r2Q_S0f2TYaP0XKm2Uxj_Q/zh-cn_image_0000002805985920.png)
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/1KRyOg8sT1We7Mu6FXNaxw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/QTF3DUcTRyChRRPaVSWxWA/note_3.0-zh-cn.png)      
       
 客户端进程在启动时，默认会判断服务器进程是否正在运行。如果没有运行则会启动一个新的hdc进程作为服务器进程，运行在后台。
       
@@ -159,7 +159,7 @@ source ~/.zshrc
      
 配置系统环境变量可修改服务器进程的监听端口、日志打印级别或特性开关等。详细介绍请查看[可选配置项](#可选配置项)章节。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/rRT7WpWqQViD_j8ZnY_1Tw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/0vZGhctLR2y2IllcWGFFUA/note_3.0-zh-cn.png)       
        
 环境变量配置完成后，重启命令行窗口或其他使用到HarmonyOS SDK的软件，以生效新配置的环境变量。
       
@@ -396,7 +396,7 @@ OpenHarmony device connector(hdc) ...
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/OghKRhJrQiawi_7rGfcXyg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/rWs6B7gtSECDD0cRuXU6nA/caution_3.0-zh-cn.png)       
        
 使用hdc时如出现异常，可尝试通过hdc kill -r命令终止异常进程并重启hdc服务。
        
@@ -482,7 +482,7 @@ hdc -t [connect-key] [command]
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/S0KHo3R1QoavDZ2skmQJaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/h-8fljR-Q-297TRqZtTg-w/note_3.0-zh-cn.png)       
        
 connect-key为每个设备唯一的标识符。通过USB连接，标识符为设备序列号；通过网络无线连接设备，标识符格式为IP:port。
       
@@ -506,7 +506,7 @@ connect-key为每个设备唯一的标识符。通过USB连接，标识符为设
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/pK5bavKySN6dVLj_EAuS5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/fYU8ieVSQpSmq3YXyPfMWQ/note_3.0-zh-cn.png)       
        
 命令返回的错误信息仅供开发者参考，后续可能会优化调整。请勿将此类信息用于自动化脚本或程序的逻辑判断，实际程序交互建议使用系统异常提供的标准错误码，具体详情可参考[hdc错误码](#hdc错误码)。
       
@@ -620,7 +620,7 @@ hdc shell
      []()[]()     
 #### [h2]TCP连接场景
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/TIReXSyJQqysKAwrflK_sg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Qv93VDEdSCmvtPkDm6r5nw/caution_3.0-zh-cn.png)       
        
 TCP调试功能尚未稳定，建议仅在测试环境中使用。
       
@@ -660,7 +660,7 @@ hdc tconn IP:port
        
 命令执行返回“Connect OK”表示连接成功。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/NsH9eikuSryDgRFCFNQr9Q/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/gazCyN4XTlmVd2DtFa41Pw/caution_3.0-zh-cn.png)         
          
 最多支持16个连接，若超过16个连接会导致连接阻塞，需等待已有连接释放之后再连接新的设备。
         
@@ -676,7 +676,7 @@ hdc list targets
        
 返回信息为IP:port格式。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/JSaw4gxtS06emhCOg8jhAA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/vYRDhs4YRbeYvte-YkkVAw/note_3.0-zh-cn.png)         
          
 如果需要关闭TCP连接模式，可在设备中关闭无线调试开关或断开网络连接。
         
@@ -690,7 +690,7 @@ hdc list targets
      
 远程连接场景指客户端（通常是开发者使用的本地电脑）通过网络与服务器（通常是连接了调试设备的服务器或开发机）建立连接，实现客户端对目标设备的远程调试，控制和管理。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/WzY_HdSIQAKoMHoYGTdCmg/zh-cn_image_0000002821837437.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/1dG-nHeOTWaC7Z8zwjdYQg/zh-cn_image_0000002834465603.png)
      
 远程连接使用-s参数来指定服务器的网络参数，包括地址和端口号，该设置只在当前命令执行期间有效，命令格式如下：
      
@@ -769,7 +769,7 @@ $ hdc -s IP:8710 [command] # 其中IP为服务器IP，8710为第一步服务器�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/4F_8KBiuQEWFPoJPZ2HkPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/pBVTkaouRMKdh7eGp867SA/note_3.0-zh-cn.png)       
        
 当命令行中明确使用 -s 参数指定服务器进程端口时，系统将忽略OHOS_HDC_SERVER_PORT环境变量中定义的端口设置。使用 -s 参数指定服务器地址时，如果监听地址不是本地回环地址（如127.0.0.1），需注意访问安全问题。
       
@@ -795,7 +795,7 @@ $ hdc -s IP:8710 [command] # 其中IP为服务器IP，8710为第一步服务器�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/NYULjK3KR62OFHqNLLmPcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/L03cw16ZSGuCBooKm9P_4g/note_3.0-zh-cn.png)       
        
 推荐通过设备端的USB调试开关和无线调试开关来控制连接通道。
       
@@ -842,7 +842,7 @@ $ hdc tmode port 65512
 Set device run mode successful.
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/lG6B75SkT72qF-1C-hBeIA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/rgZM5DkYQNiK-wM_TFpHmg/caution_3.0-zh-cn.png)       
        
 切换前，请确保条件满足：远端设备与近端电脑处于同一网络，可通过ping命令检查：
        
@@ -888,7 +888,7 @@ hdc tmode port close
 hdc tmode port close
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/4hMOTzF_QuCi4GsRfUnzag/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/fA9_x8ddQ6yjMkoWDW_1UQ/note_3.0-zh-cn.png)       
        
 执行完毕后，远端设备上的守护程序将退出并重启，需要重新连接。
       
@@ -974,7 +974,7 @@ API版本15新增参数。指定可调试应用包名。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/x3SID5aBT62UJTGD_7Jkag/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/zQWCSGyzRTe2NbJFLUDzAg/note_3.0-zh-cn.png)       
        
 使用参数[-b bundlename]指定包名，该包名对应的已安装应用必须满足以下条件：使用调试证书签名，并且已在设备上启动。有关如何申请调试证书及签名可参考：[申请调试证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-add-debugcert-0000001914263178)。
        
@@ -1106,7 +1106,7 @@ AppMod finish.
      
 使用方法：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/lGo_AnZUSE6rf5iG7n2zGg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/PbBR23g7RPm6TthqfVkFhw/caution_3.0-zh-cn.png)       
        
 执行install命令使用bm模块命令参数，对-w和-u参数需参数值组合使用的情况，需将参数变量和参数值放在引号内使用，如"-w 180"，"-u 100"，防止参数解析异常导致命令执行失败。
       
@@ -1424,7 +1424,7 @@ $ hdc file recv /mnt/data/100/media_fuse/Photo/相机 # 导出相机目录及里
 FileTransfer finish, Size:xxx, File...
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/f-95e2gNQuOWbyom8juU5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/XXFMAl-YTMeiXe8uUHJeaQ/note_3.0-zh-cn.png)       
        
 使用参数[-b bundlename]指定包名，应满足条件：指定包名的已安装应用为“使用调试证书签名的应用”且在设备上已启动，如何申请调试证书及签名可参考：[申请调试证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-add-debugcert-0000001914263178)。
        
@@ -1450,7 +1450,7 @@ FileTransfer finish, Size:xxx, File...
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ojHBzUJKSyakfi8UDcde5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/gQNsbIncQ_amvmHB2fyRNg/note_3.0-zh-cn.png)       
        
 电脑端支持的端口转发类型：tcp。
        
@@ -1525,7 +1525,7 @@ $ hdc fport tcp:1234 tcp:1080
 Forwardport result:OK
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/VZT-N0j3QxuX-fweutLl_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/z2J5RMTcQ3Khl4Q-bDkyGg/note_3.0-zh-cn.png)       
        
 创建正向端口转发任务时，电脑端使用TCP协议类型且指定端口为port，默认监听127.0.0.1:port。如果在启动服务进程时使用-e参数指定了监听主机IP地址，则电脑端会监听-e指定的IP:port。
       
@@ -1576,7 +1576,7 @@ Forwardport result:OK
 hdc fport rm taskstr
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/jSIMJGPMRiidCTFTGeeiag/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/1umvyMiCQSOkXcKh4Gq2Gw/note_3.0-zh-cn.png)       
        
 taskstr参数为具体的正向端口转发任务或反向端口转发任务，建议优先通过hdc fport ls命令查询后删除。
       
@@ -1669,7 +1669,7 @@ hdc start [-r]
 hdc start -r # 服务进程启动状态下，触发服务进程重新启动。
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/1_C5TZFiTOylDNRFDKJW8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZTP-iUCiTQ-6-ExTvV6IAA/note_3.0-zh-cn.png)       
        
 当启动hdc服务进程且系统未检测到运行的服务进程时，日志等级的设置优先级如下：若在同一命令中指定了-l参数和配置了OHOS_HDC_LOG_LEVEL环境变量，环境变量优先级高于-l参数；如果仅指定了-l参数，则采用该参数配置的日志等级；若两者均未指定，则服务进程将以默认日志等级LOG_INFO启动。
       
@@ -1796,7 +1796,7 @@ connect-key2
 ...
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/t6gfuGTBQROqHMUMC9S8rA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/1Kfagyh6Ss-dRgwJCC4r2g/note_3.0-zh-cn.png)       
        
 在未指定-p参数的情况下直接执行command命令时，客户端将首先检查本地是否已有运行的服务进程。如果系统未检测到运行的服务进程，客户端将自动启动服务进程，并建立连接以传递命令；如果系统检测到运行的服务进程，客户端将直接与该后台服务建立连接并下发相应的命令。
       
@@ -1839,7 +1839,7 @@ $ hdc -e 0.0.0.0 -m # 指定端口转发本地监听IP地址为0.0.0.0并启动�
 ...
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/l2l8k3SqQHmOTuz2yMYbJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/3trrPYGKSmivDKVxvJwtRw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2266,7 +2266,7 @@ hdc -l [level] [command]
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/dLOfujhXSY2WFlu3firUaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/1KDMwOQjQXSmz-pb6v203w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2311,7 +2311,7 @@ Kill server finish
 ...
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/zA5So5mrSRyMdhBvrSY3pg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/x2NF0rVKQtqSozocoizKQQ/note_3.0-zh-cn.png)       
        
 使用-m参数可以以前台启动服务进程，从而直接观察前台日志输出。如果需要退出进程，可按下Ctrl+C。
        
@@ -2395,7 +2395,7 @@ hdc file recv /data/log/hilog {local_path}            # 获取hilog已落盘日�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/EwvOo5r0S-25Q_qEnqYclA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/AnhxbEajTKmQC-3kXiZ-zw/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，支持此功能。
       
@@ -2569,7 +2569,7 @@ Kill subservers finish
      
 从API版本20开始，支持该参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Lf2vBxQBSP60FUXUl6xCuw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/JeMT0259TC-uKpWnc3w4YA/note_3.0-zh-cn.png)       
        
 服务器进程运行时默认监听电脑端的8710端口，可通过设置系统环境变量OHOS_HDC_SERVER_PORT自定义监听的端口号。
       
@@ -2587,7 +2587,7 @@ Kill subservers finish
      
 从API版本26.0.0开始，支持该参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/4FOZGS7VQv66g5Wjyf3MPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ulatds8bTKq4lnoarBgfMQ/note_3.0-zh-cn.png)       
        
 由于日志文件的创建和老化存在时序关系，实际日志数量可能比配置数量多一个。
       
@@ -2637,7 +2637,7 @@ Kill subservers finish
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/HMYJv4z7TX-6kpU794fQFA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/CWsbgffYQVCMHRDWPugr-Q/caution_3.0-zh-cn.png)       
        
 如果开发者当前运行的hdc版本较低，某些功能存在兼容性问题，需要根据功能特性提升版本时，可参考对应API版本说明下载最新版本。
       
@@ -2915,7 +2915,7 @@ sudo udevadm control --reload
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/ixjHocjqTAiKcWJP-KZ3Ow/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qics-Z-WRVyHrQu-J3qI3A/caution_3.0-zh-cn.png)       
        
 开启非管理员角色的USB设备操作权限可以解决在Linux环境在非管理员权限下使用hdc因权限不足无法找到设备的情况。但权限最大化可能存在潜在安全问题，请开发者根据使用场景自行评估是否开启此权限。
       
@@ -2955,7 +2955,7 @@ Windows运行环境：建议使用Windows10或Windows11 64位版本，如低版�
      
 hdc文件传输命令执行出现乱码，如使用file recv从设备端发送带有中文名称的文件到本地，报错提示[Fail]Error opening file: no such file or directory, path:XXXXX，其中path显示中文乱码。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-diR2cI5QLyENNuzAMUTYA/zh-cn_image_0000002821757439.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4zbCCaceQXqTxJozvlREaQ/zh-cn_image_0000002806145854.png)
      
 可能原因&解决方法
      
@@ -2971,7 +2971,7 @@ API版本12开始，文件传输命令支持参数路径中包含中文，版本
      
 使用hdc list targets命令查询已连接设备，连接设备标识后显示Unauthorized。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/kTR5I6njQ8mSOQmyVIO9GA/zh-cn_image_0000002793037502.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/5csf5x57Qf--L_u8Nloqyw/zh-cn_image_0000002834385613.png)
      
 可能原因&解决方法
      
@@ -3123,7 +3123,7 @@ Unix：使用ps -ef | grep hdc查询hdc后台服务器进程，核对进程启�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/OPJ-CnALT7ahpGzp3GBx7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/SSIutDqIQZSqfB_zdsbP5g/note_3.0-zh-cn.png)       
        
 更多常见问题处理可见[FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-performance-analysis-kit)。
       

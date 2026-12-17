@@ -4,9 +4,9 @@
 # SM2签名数据格式转换(ArkTS)
    
     
-当前支持DER格式与（r、s）格式互转的能力。
+从API版本20开始，支持SM2签名数据格式转换，即DER格式与（r、s）格式之间的互转。SM2签名数据通常以（r、s）形式表示，其中r和s均为大整数；DER格式则是采用ASN.1 DER编码的签名数据。
     
-开发者可指定SM2签名数据，将其转换成DER格式签名数据。反之，也可以从DER格式签名数据中取出具体的SM2签名数据。
+开发者可将（r、s）格式的SM2签名数据转换为DER格式签名数据，反之，也可从DER格式签名数据中解析出（r、s）格式的签名数据。
     
 指定签名参数，转换为DER格式
     
@@ -16,7 +16,7 @@
      
      
 -       
-调用[genEccSignature](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#geneccsignature20)，将EccSignatureSpec对象传入，转换为DER格式的SM2签名数据。
+调用[genEccSignature()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#geneccsignature20)，将EccSignatureSpec对象传入，转换为DER格式的SM2签名数据。
      
     
     
@@ -37,6 +37,7 @@ function testSm2SignDataRsToDer() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`ecc failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -49,7 +50,7 @@ function testSm2SignDataRsToDer() {
      
      
 -       
-调用[genEccSignatureSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#geneccsignaturespec20)，将DER格式数据传入，转换为（r、s）格式的SM2签名数据。
+调用[genEccSignatureSpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#geneccsignaturespec20)，将DER格式数据传入，转换为（r、s）格式的SM2签名数据。
      
     
     
@@ -68,6 +69,7 @@ function testSm2SignDataDerToRs() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`ecc failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

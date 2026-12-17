@@ -207,7 +207,7 @@ struct CustomControls {
 
  | 图1 设备空闲状态效果图  | 图2 设备成功状态效果图 
   
- | 下图中my phone处于空闲状态，点击该设备后会触发deviceSelected事件![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/CGGD4QcOR3KVuJv0zkPVmQ/zh-cn_image_0000002821759757.png)  | 下图中my phone处于成功状态，点击该设备后会触发deviceUnselected事件![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/udEM5ZU9ST-QrB5lEQ62XA/zh-cn_image_0000002793039824.png) 
+ | 下图中my phone处于空闲状态，点击该设备后会触发deviceSelected事件![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-tmkPG3xTl-TtUGQNHhFCw/zh-cn_image_0000002806148158.png)  | 下图中my phone处于成功状态，点击该设备后会触发deviceUnselected事件![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/8ogofi0wQ9qFLR3YdxrXvw/zh-cn_image_0000002834387915.png) 
   
  
  
@@ -370,7 +370,7 @@ struct CustomControls {
 
  | 图3 设备流转过程效果图  | 图4 设备流转成功效果图  | 图5 设备流转失败效果图  | 图6 应用描述信息效果图 
   
- | 下图中my phone处于流转中，设备名称右侧会有流转过程动画![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/d0SKBLlRSvitJV20KMVUaA/zh-cn_image_0000002792879852.png)  | 下图中my phone流转成功![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/AF_JYU7PRw2PBLtNf3nIaw/zh-cn_image_0000002821839757.png)  | 下图中my phone流转失败，失败原因是对端设备忙![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/mkzV2J8hTDWx1YUCaVX5tA/zh-cn_image_0000002821759759.png)  | 在设备选择面板的最上方显示应用的相关信息，包括应用图标、应用名称、应用描述信息![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/XdaBPyp0TWa2HSG-vOFRkA/zh-cn_image_0000002793039826.png) 
+ | 下图中my phone处于流转中，设备名称右侧会有流转过程动画![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Q88Cois0SKenwPyDWiaw-A/zh-cn_image_0000002805988222.png)  | 下图中my phone流转成功![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/k8W_M9n6SiqLUeeS5DwG9A/zh-cn_image_0000002834467917.png)  | 下图中my phone流转失败，失败原因是对端设备忙![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/CEvlI4GMRkiOC7A76Kyz-A/zh-cn_image_0000002806148160.png)  | 在设备选择面板的最上方显示应用的相关信息，包括应用图标、应用名称、应用描述信息![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/ncNrSin6Qu2Ax9yTbf94Pw/zh-cn_image_0000002834387917.png) 
   
  
  

@@ -6,7 +6,7 @@
 
 config.yaml是ohpm-repo的重要文件，可以在其中修改默认参数配置，启动插件和扩展功能。ohpm-repo私仓解压目录中的conf目录下带有一个默认配置文件config.yaml，ohpm-repo执行install命令时默认读取该文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/1569wLzgTDKcKaBbPjN_zg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/EPaOR_cPTTm8IlMsR9gaWQ/note_3.0-zh-cn.png) 
 
 ohpm-repo成功启动后修改配置文件方法：
  
@@ -39,18 +39,18 @@ https_cert: ''                # https 服务使用的 crt 的路径  (不配置�
 deploy_root: ''                # 安装根目录，只支持绝对路径，且目录必须存在
 
 ##### server numeric limit section #####
-max_package_size: 500          # 上传包大小限制，单位是MB (0, 500]，不配置或配置为0默认为 500
-max_extract_size: 800          # 压缩包解压后大小限制，单位是MB ，不配置或配置为0默认为 800
-max_extract_file_num: 30000    # 压缩包解压后文件个数限制，不配置或配置为0默认为30000个
-max_batch_package_num: 200     # 批量上传时zip包根目录中包含的.har和.tgz包的数量限制，单位为个，取值范围为(0,1000]，默认为200。不配置或配置为0时，取默认值
-user_rate_limit: 100           # 用户访问频率控制，单位是次/小时 (0, 10000]，不配置或配置为0默认为 100
-fetch_timeout: 60              # 请求/响应的超时时间，单位是秒 (0, 3600]，不配置或配置为0默认为 60
-keep_alive_timeout: 60         # TCP 保持连接的超时时间，单位是秒 (0, 3600]，不配置或配置为0默认为 60
-api_timeout: 60                # api超时时间，单位是秒(0, 3600]，不配置或配置为0默认为 60
-upload_api_timeout: 300        # 上传三方包api超时时间，单位是秒(0, 3600]，不配置或配置为0默认为 300
-upload_lock_hour: 24           # 下架某一三方包所有版本后，限时禁止同名三方包上传，单位是小时 (0, 168]，不配置或配置为0默认为 24
-upload_max_times: 100          # 单用户24小时内上传次数限制 (0, 100000]，不配置或配置为0默认为 100
-operation_log_retention: 100   # 数据库中操作日志保留时间，单位是天，不配置或配置为0默认为 100
+max_package_size: 500          # 上传包大小限制，单位是MB (0, 500]，不配置或配置为0时默认为500
+max_extract_size: 800          # 压缩包解压后大小限制，单位是MB ，不配置或配置为0时默认为800
+max_extract_file_num: 30000    # 压缩包解压后文件个数限制，不配置或配置为0时默认为30000个
+max_batch_package_num: 200     # 批量上传时zip包根目录中包含的.har和.tgz包的数量限制，单位为个，取值范围为(0,1000]，不配置或配置为0时默认为200
+user_rate_limit: 100           # 用户访问频率控制，单位是次/小时，取值范围为(0,10000]，不配置或配置为0时默认为100
+fetch_timeout: 60              # 请求/响应的超时时间，单位是秒，取值范围为(0,3600]，不配置或配置为0时默认为60
+keep_alive_timeout: 60         # TCP 保持连接的超时时间，单位是秒，取值范围为(0,3600]，不配置或配置为0时默认为60
+api_timeout: 60                # api超时时间，单位是秒，取值范围为(0,3600]，不配置或配置为0时默认为60
+upload_api_timeout: 300        # 上传三方包api超时时间，单位是秒，取值范围为(0,3600]，不配置或配置为0时默认为300
+upload_lock_hour: 24           # 下架某一三方包所有版本后，限时禁止同名三方包上传，单位是小时，取值范围为(0,168]，不配置或配置为0时默认为24
+upload_max_times: 100          # 单用户24小时内上传次数限制，取值范围为(0,100000]，不配置或配置为0时默认为100
+operation_log_retention: 100   # 数据库中操作日志保留时间，单位是天，不配置或配置为0时默认为100
 
 ##### metadata storage section #####
 ## 数据存储类型 filedb 和 mysql 二选一，不可都配置
@@ -206,7 +206,7 @@ listen: 0.0.0.0:8088
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/hvg4S2u7Q8K_2vky_bIViA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/efcrxHtSQr6NuNxPuN2lTg/caution_3.0-zh-cn.png) 
 
 listen值建议监听具体的地址。proto支持http和https协议，支持缺省，缺省时默认为http。为了确保ohpm-repo链接的安全，建议选择使用https协议，如果配置为https协议，则需要完善[https](#zh-cn_topic_0000001745376470_https)相关配置。
  
@@ -230,7 +230,7 @@ https_key: ./ssl/server.key
 https_cert: ./ssl/server.crt
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Wx0-rxlaSz6vszreuY5SSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/8H4XmKn2RGansIo7Hlz9qA/note_3.0-zh-cn.png) 
 
 生产环境必须使用受信任CA颁发的证书，避免因使用自签名证书导致浏览器安全警告。
  
@@ -314,7 +314,7 @@ operation_log_retention: 100
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/ZnsM4jPuSFymYlg2EoaZFA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/HRBInDO7STKZR0nq0HT1xg/caution_3.0-zh-cn.png) 
 
 db是元数据存储的配置项，store是文件存储的配置项。db支持fileDB本地存储和mysql数据库存储；store支持file storage存储，sftp存储和custom storage 自定义插件存储。db和store不能随意搭配，需要符合表1的匹配规范：
  
@@ -357,12 +357,12 @@ ohpm-repo运行过程产生的用户信息，运行状态等元数据存储配�
 
 - config: 插件配置，具体为：
 
-- path: 数据库文件存储地址，默认值为./db，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy_root](#zh-cn_topic_0000001745376470_关于-deploy_root)为根目录。
+- path: 数据库文件存储地址，默认值为./db，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy_root](#zh-cn_topic_0000001745376470_deploy_root)为根目录。
 
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/wxpRWvcjQZOCeDc2l9nPLQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/5XySiUGdT7-JGsealhUEFw/note_3.0-zh-cn.png) 
 
 如果想修改数据库文件存储路径同时保留旧的数据，则需要把旧路径下的数据文件迁移至新路径。
  
@@ -412,7 +412,7 @@ db:
     database: "repo"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/dCoLMaAGQq2Sd60dnKmR6w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/AZ8SZ_J5SxqbCErCjvt8mQ/caution_3.0-zh-cn.png) 
 
 为了避免潜在的安全风险，建议使用非最高权限的数据库账户进行连接。
  
@@ -433,7 +433,7 @@ db:
 
 - config: 插件配置，具体为：
 
-- path: 存储根目录路径，默认为./storage，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy_root](#zh-cn_topic_0000001745376470_关于-deploy_root)为根目录。
+- path: 存储根目录路径，默认为./storage，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy_root](#zh-cn_topic_0000001745376470_deploy_root)为根目录。
 
 - []()[]()server: 仓库内容的下载地址，当[listen](#zh-cn_topic_0000001745376470_listen)的host为0.0.0.0且本机存在多个网络接口时，必须配置。
 
@@ -450,7 +450,7 @@ db:
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/AaeUbQhQTlq_D9KIjCvsCg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/2d1wFSRJRq6Kx5ebi3tMrA/caution_3.0-zh-cn.png) 
 
 上传资源后如若要修改存储路径，则需要把旧路径下的数据迁移至新路径中。
  
@@ -594,7 +594,7 @@ store:
 use_reverse_proxy: false
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/m8FZqCinR1Ca0YgzePC8RA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0pkNeBNoSROEwwrABUUhwQ/caution_3.0-zh-cn.png) 
 
 当use_reverse_proxy配置为true时，必须在反向代理配置时刷新x-forwarded-for值（如果存在多级代理，只需要在最外层代理配置刷新），如果不刷新将存在x-forwarded-for数据被篡改风险，反向代理配置刷新x-forwarded-for命令如下：
  
@@ -608,7 +608,7 @@ proxy_set_header x-forwarded-for $remote_addr
 #### [h2]uplink
 
 
-- uplink_cache_path：远程包缓存路径，默认路径为./uplink，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy_root](#zh-cn_topic_0000001745376470_关于-deploy_root)为基准目录。
+- uplink_cache_path：远程包缓存路径，默认路径为./uplink，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy_root](#zh-cn_topic_0000001745376470_deploy_root)为基准目录。
 
 - uplink_cache_time：远程包metadata缓存时间，单位为小时，默认168小时，取值范围为(0, 8760]。
 
@@ -628,7 +628,7 @@ uplink_ca_files: ''
 #### [h2]logs
 
 
-- logs_path: 日志存储，默认路径为./logs，支持相对路径和绝对路径配置，当配置为相对路径时，以[deploy_root](#zh-cn_topic_0000001745376470_关于-deploy_root)为基准目录。
+- logs_path: 日志存储，默认路径为./logs，支持相对路径和绝对路径配置，当配置为相对路径时，以[deploy_root](#zh-cn_topic_0000001745376470_deploy_root)为基准目录。
 
  
 参考配置如下：
@@ -651,7 +651,7 @@ loglevel自定义配置，具体配置为：
 - loglevel_access：access日志文件的存储级别，默认级别为info，输出的日志信息级别高于设定的日志级别才会存储到access日志文件中。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/WHfngXl2S5ye5RDj5cx88g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/JD6XgTWWSV2Sr81DaqiXFg/note_3.0-zh-cn.png) 
 
 
 - 日志级别由低到高分别是all、trace、debug、info、warn、error、fatal、mark 和 off。
@@ -754,7 +754,7 @@ ohpm-repo从5.1.3版本开始支持自定义元数据规则校验，可以对oh-
  
 ohpm-repo从5.2.0版本开始支持三方库字节码文件的OHMUrl版本一致性校验，可以对字节码har文件中module.abc文件中的OHMUrl的版本号与har文件中实际的版本号进行一致性校验，阻止不一致包的上传，以防止运行时崩溃。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/PzHNG8S5QfSRJOabJPPrPg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/91NdCuKQS5KVvLRPqg9txQ/caution_3.0-zh-cn.png) 
 
 一致性检查将用到ark_disasm工具及系统自带的tar解压工具。ark_disasm工具位于命令行工具中，用于反编译module.abc文件，请先下载[命令行工具](https://developer.huawei.com/consumer/cn/download/command-line-tools-for-hmos)，并将ark_disasm工具所在路径（默认路径为command-line-tools/sdk/default/openharmony/toolchains）及tar解压工具的所在路径添加到系统环境变量中（对于Linux/macOS系统，请将bsdtar解压工具所在路径添加到系统环境变量中）。如在上传三方库过程中发现ark_disasm导致报错，请联系管理员，确保您使用的DevEco Studio与ark_disasm工具配套。
  

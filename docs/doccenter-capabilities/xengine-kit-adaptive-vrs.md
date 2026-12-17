@@ -67,7 +67,7 @@ XEngine Kit提供自适应VRS特性，利用实时图像分析结果动态识别
 -        
 下面是基于OpenGL ES图形API平台集成自适应VRS的主要业务流程
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/zjf4Nxz1SwOYtmSnGc7xKg/zh-cn_image_0000002821837745.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Iyd4nsWDTTuRXqkESpmUdw/zh-cn_image_0000002834465917.jpg)
       
      
      
@@ -91,7 +91,7 @@ XEngine Kit提供自适应VRS特性，利用实时图像分析结果动态识别
 -        
 下面是基于Vulkan图形API平台集成自适应VRS的主要业务流程
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ZoZWMq6UTHyrz5mbLewpAA/zh-cn_image_0000002821757747.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/PT9Oi6vRTkWtInrbG8lZdQ/zh-cn_image_0000002806146164.jpg)
       
      
      

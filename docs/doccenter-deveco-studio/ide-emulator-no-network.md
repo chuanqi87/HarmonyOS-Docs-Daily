@@ -12,7 +12,7 @@
  
 例如在Windows电脑下载手机镜像，并指定镜像下载路径为D:\Sdk，实际完整的镜像路径是D:\Sdk\system-image\HarmonyOS-xxx\phone_all_x86。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/4Y0oBqtwSheBuw33N6ljIA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/YnGOqb9GQXeYaniMNtLcIA/note_3.0-zh-cn.png) 
 
 如未指定镜像下载路径，默认路径请参考[创建模拟器](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-create)。
  
@@ -26,4 +26,4 @@
  
 
 - 在无网络电脑上创建模拟器，注意创建时将镜像路径更改为上一步骤的路径，如D:\No-network\Sdk，具体可参考[创建模拟器](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-emulator-create)，创建成功后即可使用模拟器。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/_wVPqzc7S8WuY8zyYThUPg/zh-cn_image_0000002808764605.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/hFY764qPRlaeqZNQN1AcUQ/zh-cn_image_0000002821741951.png)

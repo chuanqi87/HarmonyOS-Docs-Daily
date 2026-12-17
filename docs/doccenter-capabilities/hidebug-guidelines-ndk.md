@@ -274,7 +274,7 @@ import testNapi from 'libentry.so';
 ```
   
 定义测试方法：
-    
+     
 ```TypeScript
 function testBackTraceJsFrame(i : number) : void {
   if (i > 0) {
@@ -283,7 +283,7 @@ function testBackTraceJsFrame(i : number) : void {
   return testNapi.testBackTrace();
 }
 
-function testBackTrace() : void {
+function testHiDebugBackTrace() : void {
   testBackTraceJsFrame(3);
 }
 
@@ -297,7 +297,7 @@ function testAsyncContext() : void {
 ```
   
 添加按钮以触发接口调用：
-    
+     
 ```TypeScript
 Button('testGetThreadCpuUsage')
   .type(ButtonType.Capsule)
@@ -319,7 +319,7 @@ Button('testHiDebugBackTrace')
   .width('60%')
   .height('5%')
   // 添加点击事件
-  .onClick(testBackTrace);
+  .onClick(testHiDebugBackTrace);
 
 Button('testAsyncContext')
   .type(ButtonType.Capsule)
@@ -382,9 +382,9 @@ Button('testAsyncContext')
 
 从API版本26.0.0开始提供管理异步上下文功能。下文展示如何在应用内使用HiDebug C/C++异步上下文管理接口，构造A->B单层异步调用链，在异步任务提交和完成时分别压入和弹出异步上下文，建立和解除异步调用链关系。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/7Czux3_zQ-aX6WiHYabjZQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/lD68byRQSy6oJ2Sa6orssw/caution_3.0-zh-cn.png) 
  
-该功能仅支持ARM64架构，且仅可在debug版本应用中使用，需配合[hiprofiler](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiprofiler#async_type参数介绍)调优组件追踪完整的异步调用栈。
+该功能仅支持ARM64架构，且仅可在debug版本应用中使用，需配合[hiprofiler](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiprofiler#async_type参数介绍)调优组件并参考[步骤二运行工程](#步骤二运行工程)中使能配置参数才能追踪完整的异步调用栈。
   
 
  
@@ -560,7 +560,7 @@ export const testAsyncContext: () => void;
 
 - 
 编辑“Index.ets”文件，定义测试方法：
-    
+     
 ```TypeScript
 function testBackTraceJsFrame(i : number) : void {
   if (i > 0) {
@@ -569,7 +569,7 @@ function testBackTraceJsFrame(i : number) : void {
   return testNapi.testBackTrace();
 }
 
-function testBackTrace() : void {
+function testHiDebugBackTrace() : void {
   testBackTraceJsFrame(3);
 }
 
@@ -585,7 +585,7 @@ function testAsyncContext() : void {
 
 - 
 编辑“Index.ets”文件，添加按钮以触发接口调用：
-    
+     
 ```TypeScript
 Button('testGetThreadCpuUsage')
   .type(ButtonType.Capsule)
@@ -607,7 +607,7 @@ Button('testHiDebugBackTrace')
   .width('60%')
   .height('5%')
   // 添加点击事件
-  .onClick(testBackTrace);
+  .onClick(testHiDebugBackTrace);
 
 Button('testAsyncContext')
   .type(ButtonType.Capsule)
@@ -627,6 +627,14 @@ Button('testAsyncContext')
 []()[]()
 #### [h2]步骤二：运行工程
 
+
+- 
+使能配置参数
+  
+```shell
+hdc shell param set hilog.debug.async_stack.enable_developer_stack true
+```
+  
 
 - 
 启动hiprofiler采集任务，使能异步上下文追踪。

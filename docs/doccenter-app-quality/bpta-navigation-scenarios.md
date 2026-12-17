@@ -62,7 +62,7 @@ hilog | grep usage
  
 
 - 执行效果如下图：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/KiIjkGBeQ-msLi3EpxGw3w/zh-cn_image_0000002229450993.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/c8Wk7OsZQYKhBtJqfd15tQ/zh-cn_image_0000002807107934.png)
  
 
  
@@ -72,7 +72,7 @@ hilog | grep usage
  
 
 - 优化前：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ZH52sG_BTGGNyRs8-R43Gw/zh-cn_image_0000002193851136.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/ZCyVhIeTQeSu7hEJ8BUK3A/zh-cn_image_0000002806948022.png)
  
 
  
@@ -80,4 +80,4 @@ hilog | grep usage
  
 
 - 优化后，图中字段证明系统低功耗方案使能成功（根据实验室测试功耗，功耗负载降低约43.89%。）：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/WBNEz0OHT9GG6N4rTsfVLQ/zh-cn_image_0000002194010716.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9kseFxEBTGOnLC23dhHhpQ/zh-cn_image_0000002807107940.png)

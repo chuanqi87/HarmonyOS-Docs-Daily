@@ -11,7 +11,7 @@
  
 瀑布流适用于展示图片资讯、购物商品、直播视频等多种数据。当瀑布流上下滑动时，无限加载特性使其能展示大量数据；不同大小的子元素会带来测量和绘制的性能消耗。本文通过跨页面复用、加速首屏渲染、无限滑动、下拉刷新、上拉加载等场景，介绍ScrollComponents库创建高流畅滑动的瀑布流页面。
  
-ScrollComponents作为高性能滑动解决方案，主要解决组件复用的问题，支持通过少量的代码实现高性能滑动，同时开发者无需关注复用池管理和其他性能优化方案的交互细节。可以参考[快速开始](https://gitcode.com/openharmony-sig/scroll_components/blob/master/README_zh.md#快速开始)进行安装配置与快速上手。ScrollComponents框架提供了下列功能特性：
+ScrollComponents作为高性能滑动解决方案，主要解决组件复用的问题，支持通过少量的代码实现高性能滑动，同时开发者无需关注复用池管理和其他性能优化方案的交互细节。可以参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)快速开始章节进行安装配置与快速上手。ScrollComponents框架提供了下列功能特性：
  
 
 - 支持WaterFlow页面的流畅滑动
@@ -43,7 +43,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 如图1是RecyclerView整体流程图，当节点从可视区移除时，NodeAdapter会通知视图管理器将组件回收，经NodeFactory回收处理之后，组件最终被存入到组件复用池。当节点需要创建时，NodeAdapter通知视图管理器开始创建，NodeFactory会向复用池请求复用节点，获取到节点之后经过一系列更新组件、组件拼接之后返回，最后由NodeAdapter将节点添加到可视区。
  
 图1 RecyclerView整体流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/JIET04TzRU6NdwFfmZXm1A/zh-cn_image_0000002358395533.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/J2pvh90WSfiUmHYkKuikMA/zh-cn_image_0000002807107358.png)
  
 []()[]()
 #### [h2]开发流程
@@ -75,9 +75,9 @@ struct StandardWaterFlowPage {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Le93y-adThu_yaI5FJTPcg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/JqnXz2XlRsCoNLH2Iqt74g/note_3.0-zh-cn.png) 
 
-如果开发者想通过ScrollComponents快速创建瀑布流，方便使用懒加载、预创建等提升滑动效率的能力，而不考虑组件复用，则直接使用ScrollComponents库提供的WaterFlowManager创建瀑布流视图管理器即可。具体可参考[快速开始](https://gitcode.com/openharmony-sig/scroll_components/blob/master/README_zh.md#快速开始)。
+如果开发者想通过ScrollComponents快速创建瀑布流，方便使用懒加载、预创建等提升滑动效率的能力，而不考虑组件复用，则直接使用ScrollComponents库提供的WaterFlowManager创建瀑布流视图管理器即可。具体可参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)快速开始章节。
  
 
  
@@ -103,7 +103,7 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
 
 - 设置数据源渲染组件
 
-- 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供了基于懒加载的数据增删改查能力，开发者无需关心LazyForEach的使用限制，无需定义DataSource，引入即用。懒加载接口可参考：基于[LazyNodeAdapter](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)为视图管理器提供懒加载能力。
+- 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供了基于懒加载的数据增删改查能力，开发者无需关心LazyForEach的使用限制，无需定义DataSource，引入即用。懒加载接口可参考：基于[LazyNodeAdapter 类](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)为视图管理器提供懒加载能力。
 
 - 通过视图管理器的registerNodeItem方法注册item子节点模板，需要传入模板名称和子节点@Builder构造函数。
 
@@ -166,7 +166,7 @@ function standardGridImageContainerBuilder($$: Params): void {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/zLF76Le7SM-xqcb6ZSHnFA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/J36fd8CRQZK-iDR4Zk-_VQ/note_3.0-zh-cn.png) 
 
 1. 注册子节点模板registerNodeItem()方法中使用的@Builder函数目前仅支持全局定义。
  
@@ -226,19 +226,19 @@ function standardGridImageContainerBuilder($$: Params): void {
  
 
 - 列表项内子组件可拆分组合
-如果复用的FlowItem组件结构基本相同，存在部分差异，比如头部和尾部组件展示相同，中间内容有渲染Text组件或者Image组件，通常需要定义两个不同的@Builder函数与之对应实现复用。在这个场景下，ScrollComponents提供了PartReuse来保证命中组件复用，只需要定义一个@Builder函数。具体可参考[列表项内子组件可拆分](https://gitcode.com/openharmony-sig/scroll_components/blob/master/README_zh.md#列表项内子组件可拆分)。
+如果复用的FlowItem组件结构基本相同，存在部分差异，比如头部和尾部组件展示相同，中间内容有渲染Text组件或者Image组件，通常需要定义两个不同的@Builder函数与之对应实现复用。在这个场景下，ScrollComponents提供了PartReuse来保证命中组件复用，只需要定义一个@Builder函数。具体可参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)列表项内子组件可拆分章节。
  
 当组件将要被销毁时，会移出视图容器并进入到item复用池。当组件将要被创建时，会向item复用池获取item节点，当item节点和目标节点类型存在差异时，会先将差异部分即PartReuse中的组件回收到对应的组件复用池，然后将目标组件所需要的差异组件从对应组件复用池中取出，并和item节点拼接，成为目标组件，并进入到视图容器中。
  
 图2 可拆分组件复用创建流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ITZ-XXt_SJ2RlawwYit94A/zh-cn_image_0000002324516902.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/X3hpc8IDQbuPqS66k5Uc9A/zh-cn_image_0000002835387105.png)
  
 开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
  
 图3 日志效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/_9GWC-5lTHynDhaqgowq-g/zh-cn_image_0000002358435669.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/iYSfUt5eQU6b33hjTrR32g/zh-cn_image_0000002807107368.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/iu8EGhPMS2aORXrGgXiS8A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/mVToYA4HTbW67SYWmnmMOg/note_3.0-zh-cn.png) 
 
 日志默认不开启，开启日志需要在WaterFlowManager的初始化方法中设置Config参数，将debug设置为true。
  
@@ -390,7 +390,7 @@ function textContainerBuilder($$: Params) {
 开发者可能存在多个页面间复用WaterFlow，比如Tab栏切换。ScrollComponents提供了全局复用能力。
  
 图4 效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/QPJ8SC0rSeCidj2EN74o1Q/zh-cn_image_0000002324357106.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/XUg-jD7fT8uW1vDAxGNkwQ/zh-cn_image_0000002835387115.gif)
  
  
 []()[]()
@@ -465,7 +465,7 @@ export struct SharedPoolSecondPage {
 冷启动后首次打开瀑布流页面，由于页面的图片或者视频等媒体资源过多，出现白屏或者白块，等好几秒才慢慢刷出内容。ScrollComponents库支持组件预创建，能打开页面后瞬间看到文字、图片骨架，减少卡顿。
  
 图5 效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/rryGV5YHSBWV_N56nVZpkQ/zh-cn_image_0000002358395541.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/f8EWeDz7RHuJ9q5fFk0FLQ/zh-cn_image_0000002807107352.gif)
  
  
 []()[]()
@@ -498,12 +498,12 @@ public aboutToAppear(): void {
 @Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长。
  
 图6 @Reusable测试结果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/TlUskN3oSIe4GnLzfnOfHA/zh-cn_image_0000002324516906.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/GpP7Ti4xRTCt8tn4h253fQ/zh-cn_image_0000002807107364.png)
  
 ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
  
 图7 ScrollComponents测试结果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/c4HNb53FQL-rmeC22of7pg/zh-cn_image_0000002358435673.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/V8A1lUNJQ6SNV1CIWW_NHw/zh-cn_image_0000002806947448.png)
   
 
 表1 首屏组件创建时间对比表
@@ -551,7 +551,7 @@ ScrollComponents
 为了减少快速滑动过程中网络不好产生的白块，ScrollComponents内置了内容预取能力Prefetcher，支持动态自适应网络状态。通过提前下载图片或资源，确保资源在需要时立即显示，减少白块出现。动态预加载适用于数据请求耗时较长的场景，如滑动列表中包含大量图片资源。
  
 图8 效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/d_7ZVc4HSTqDMQIGpsGC3g/zh-cn_image_0000002324357110.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/gH_9USf9TraBWB__M2eJdw/zh-cn_image_0000002835387101.gif)
  
  
 []()[]()
@@ -748,7 +748,7 @@ prefetch
 下拉刷新是提升用户体验的关键功能，既要保证数据无缝加载，又要维持流畅的交互效果。推荐使用懒加载刷新数据避免媒体资源加载造成UI渲染阻塞。实现逻辑可参考[示例6（实现下拉刷新上拉加载更多）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-refresh#示例6实现下拉刷新上拉加载更多)。
  
 图9 效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/LxZUHKJHRTWsHuPAcH4LSQ/zh-cn_image_0000002324708832.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/lKT6AL51SMKEYd6tcU8hQA/zh-cn_image_0000002835387107.gif)
  
  
 []()[]()
@@ -763,6 +763,8 @@ generateRandomBlogData().then((data: BlogData[]) => {
   this.isRefreshing = false;
   this.data = data;
   this.waterFlowView.setDataSource(data);
+}).catch((error: BusinessError) => {
+  Logger.error(`Failed to load blog data. Cause: code = ${error.code}, message = ${error.message}`);
 });
 ```
  
@@ -788,6 +790,8 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
         generateRandomBlogData().then((data: ESObject) => {
           this.waterFlowView.nodeAdapter.pushData(data);
           this.isLoadMore = false;
+        }).catch((error: BusinessError) => {
+          Logger.error(`Failed to load blog data. Cause: code = ${error.code}, message = ${error.message}`);
         });
       }, 100);
     }
@@ -803,7 +807,7 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
 当开发瀑布流页面涉及大量数据，需要进行分页请求时，结合ScrollComponents提供的懒加载能力实现上拉分页加载的效果。
  
 图10 效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/wWU_lj-sSUyOG-jCWbJuzw/zh-cn_image_0000002358827425.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/WryKfEY6Tx6DIt5qgmkOiA/zh-cn_image_0000002835547081.gif)
  
 核心代码参考如下：
  
@@ -827,13 +831,15 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
         generateRandomBlogData().then((data: ESObject) => {
           this.waterFlowView.nodeAdapter.pushData(data);
           this.isLoadMore = false;
+        }).catch((error: BusinessError) => {
+          Logger.error(`Failed to load blog data. Cause: code = ${error.code}, message = ${error.message}`);
         });
       }, 100);
     }
   });
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/G_SqgNOjTWuO9Vrmwtw5bw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/qbt7ULBdTCWS4rTXHIhHXA/note_3.0-zh-cn.png) 
 
 FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow#waterflowoptions对象说明)。
  
@@ -846,7 +852,7 @@ FrameNode创建WaterFlow目前暂不支持设置[footer和footerContent](https:/
 长按时显示删除按钮，点击按钮可以删除对应item。
  
 图11 效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/UsXCjtS5QvmNn6tWc6jHGw/zh-cn_image_0000002358435681.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/qeJjksaDRzKRcP8ynf6v-A/zh-cn_image_0000002806947442.gif)
  
 
 - 绑定长按手势。
@@ -908,7 +914,7 @@ popUpBuilder(): void {
 分组混排瀑布流中，不同区域展示不同的item效果，例如前三个每行一个item，中间每行两个item，每个item保持高度一致，后面的每行两个item，每个item高度不一致。瀑布流分组功能参考：[分组混合布局](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-waterflow#分组混合布局)。
  
 图12 效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/bC_awMQqR6GK0sB54dA9kw/zh-cn_image_0000002324357118.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/32A4_eMXS7-Q-JKGwJtwBQ/zh-cn_image_0000002806947454.png)
  
  
 []()[]()
@@ -1017,7 +1023,7 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller, sections: this.sectio
 向上滑动瀑布流，当横向列表组件滑动到顶部，达到吸顶效果时，其下方的瀑布流列表可以继续滑动。
  
 图13 效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/oNdxPTbLTIKe8q3DNJuN0A/zh-cn_image_0000002358395549.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/qpICINjeRxGwgCznN4srag/zh-cn_image_0000002835547087.gif)
  
  
 []()[]()

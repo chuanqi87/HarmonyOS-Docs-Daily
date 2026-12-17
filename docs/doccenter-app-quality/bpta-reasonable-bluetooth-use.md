@@ -1,21 +1,21 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-bluetooth-use)
 
 []()[]()  
-# 蓝牙资源合理使用 
+# 蓝牙资源合理使用
  
 
 无长时任务的应用退到后台时，不允许进行蓝牙扫描。
- 
+  
 []()[]()
 #### 约束
 
 应用退到后台时，系统会强制停止扫描；回到前台后，系统将恢复扫描。
  
- 
+  
 []()[]()
 #### 示例
 
-```screen
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { ble } from '@kit.ConnectivityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';

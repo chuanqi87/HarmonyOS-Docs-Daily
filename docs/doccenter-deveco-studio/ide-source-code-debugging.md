@@ -15,7 +15,7 @@ HAR包分为字节码HAR和源码HAR，同时满足以下两个条件的是字�
 - 查看HAR包的ets目录下存在.abc文件。
 
 - 查看HAR包的oh-package.json5文件，存在byteCodeHar字段并且值为true。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/KOX-b4_2Q_aTeXlo-l72-A/zh-cn_image_0000002808886335.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/m4LjJ79KRbaNhk8N3UCXnQ/zh-cn_image_0000002821742671.png)
  
 
  
@@ -31,13 +31,13 @@ HAR包分为字节码HAR和源码HAR，同时满足以下两个条件的是字�
  
 
 - 点击Run > Edit Configurations > Debugger > Symbol Directories页签，点击+，添加带调试信息的so文件，so文件在{ProjectPath}/{ModuleName}/build/{product}/intermediates/libs/default/arm64-v8a路径下。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/o58aNV-iTlevZs1J-FOXfQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/AymJMn93QGWQAN3Hsc4Dvg/note_3.0-zh-cn.png) 
 
 在工程级或模块级build-profile.json5中添加strip字段并设置为false，可以生成带调试信息的so文件，具体请参考[配置CPP](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp#section2182144382320)。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/-9uhlo3eSMud6dFvtVnfWg/zh-cn_image_0000002808766255.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/uxyw1pcISPOOUw10WknkBg/zh-cn_image_0000002792862764.png)
  
 
 - DevEco Studio调试应用时会优先加载配置的so文件，本地so文件包含调试信息时，可以正常调试源码。由于so的源码文件信息为编译时的文件路径，若与本地的源码文件路径不一致时，需要关联源码文件，有两种方式：
@@ -53,11 +53,11 @@ settings set -- target.source-map {old-path} {new-path}
 - new-path：本地的源码文件路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/VLhTO2ECReut4_5q9bpp4w/zh-cn_image_0000002779566680.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/80VwPDqoR5WW8sQAluO0Og/zh-cn_image_0000002792862770.png)
  
 
 - 方式二：当Step Into进入汇编代码后，会弹出源码关联的提示，请点击Select file，选择本地对应C++源码进行关联。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/BgKHZfwuRt2S4dUmCKNn_g/zh-cn_image_0000002779566666.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/651twpdQQGS0hPtbWyCloQ/zh-cn_image_0000002821822679.png)
  
 
  
@@ -69,7 +69,7 @@ settings set -- target.source-map {old-path} {new-path}
 
 假如在工程A（HAR包工程）中以debug模式编译得到字节码HAR包，工程B（主工程）中引用该字节码HAR包，并且本地有HAR包的源码，要调试该字节码HAR，有两种方式：在主工程中调试或在HAR包工程中调试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-SZU88zSR1aDsNLBGJnX_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/sKq6p8CQQJK3AL9mo1qc2A/note_3.0-zh-cn.png) 
 
 release模式编译的字节码HAR不支持调试。
  
@@ -79,7 +79,7 @@ release模式编译的字节码HAR不支持调试。
 - []()[]()方式一：在主工程中调试。
 
 - 在主工程中导入字节码HAR对应的模块，确保模块的层级目录与HAR包工程的保持一致，例如HAR模块都在工程根目录下。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/oed6s8CPSiGWsY6ZF-NHQw/zh-cn_image_0000002779406694.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/oUbnFosHTCi5bM7QuDv-mA/zh-cn_image_0000002793022738.png)
  
 
 - 导入成功后，由于debug模式编译的字节码HAR中包含[sourceMap](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle)，调试时默认会关联当前工程的源码，此时可以在HAR模块上直接添加断点。
@@ -98,7 +98,7 @@ release模式编译的字节码HAR不支持调试。
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/zbfe-WEnSiOIp3Sy1KMmZw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/UeOSSXmeQbqXxAv_efDJHg/note_3.0-zh-cn.png) 
 
 如果在demo主模块的oh-package.json5中，配置对字节码HAR模块的依赖，如file:../test_stage_ets_library，调试时可能导致断点无效。
  
@@ -108,11 +108,11 @@ release模式编译的字节码HAR不支持调试。
 - 在HAR包工程主模块中调用HAR模块的接口，确保编译后主模块的sourceMap文件中包含HAR模块的相关信息。
 
 - 构建HAR包工程，打开主模块的sourceMap，根据HAR的oh-package.json5中的name进行查找，将Index文件的前缀路径记录为localUrl，例如以下的demo|test_stage_ets_library|1.0.0。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/kHNTBllhRlGJGSE1PO9yhg/zh-cn_image_0000002779406688.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/_IcZa5sLQi6ekLEg6gpXyg/zh-cn_image_0000002821822671.png)
  
 
 - 主工程应用在设备上运行起来后，在HAR包工程中通过attach方式对该应用进行调试，在Debug窗口获取程序加载时的前缀，记录为remoteUrl，例如以下的entry|@ohos/test_stage_ets_library|1.0.0。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/6PMiha34QQubarV2dWAEeg/zh-cn_image_0000002779566670.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/mOdVOkNeT5KA3Kx1K0X7SQ/zh-cn_image_0000002821742677.png)
  
 
 - 点击Run > Edit Configurations > Debugger > ArkTS Source Pairs，点击+，填写前两个步骤获取到的remoteUrl和localUrl。
@@ -122,15 +122,15 @@ release模式编译的字节码HAR不支持调试。
 - localUrl：本地生成sourceMap中HAR的前缀路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ZlzdMwHjRamd4Oapm493QQ/zh-cn_image_0000002808766259.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/QplgcbPkTG2AQXgSfgPo5w/zh-cn_image_0000002821822667.png)
  
 
 - 在HAR包工程中重新通过attach方式对主工程应用进行调试，此时可以在HAR模块上添加断点进行调试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/5fUZcIOzQKqFCg5EpCO7tQ/zh-cn_image_0000002779406692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/mGjCYp6hTKmC21BGRs_ZkQ/zh-cn_image_0000002821742675.png)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/q4V2HXynS72tg6x5_JS-2w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/mzKrv0QsSICfGK-XeBmMnA/note_3.0-zh-cn.png) 
 
 如果在HAR包工程中同时配置[Symbol Directories](#section177418333199)和ArkTS Source Pairs，可同时attach调试ArkTS和C++断点。
  
@@ -156,7 +156,7 @@ release模式编译的字节码HAR不支持调试。
  
 
 - 如果HAR包在本地没有对应源码，此时应用构建打包时引用的源码来源是工程级oh_modules目录下的源码，只能针对oh_modules下的源码进行调试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/kivDf1B1SWe8EAvthkHkhQ/zh-cn_image_0000002808766253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/QQS9cdsWTgmFRNSFZphzTg/zh-cn_image_0000002821822675.png)
  
 
 - 如果HAR包在本地有对应源码，调试时可关联本地源码以实现对源码的调试，有两种方式。
@@ -164,7 +164,7 @@ release模式编译的字节码HAR不支持调试。
 - 方式一：参考[字节码HAR调试](#section1035165781918)。
 
 - 方式二：当Step Into进入oh_modules中的ets代码后，会弹出源码关联的提示时，请点击Choose Sources，选择本地对应ets源码进行关联。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/h2NzFOnJSIi-g58Ys6RhEQ/zh-cn_image_0000002808886339.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Fue7cMz0RaGbgn7-sGsWOQ/zh-cn_image_0000002793022734.png)
  
 
  

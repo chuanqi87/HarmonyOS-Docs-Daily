@@ -20,14 +20,14 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/gjVSTpecQjKkwDdlonTEMA/zh-cn_image_0000002593676861.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/006MGk4RQx2Q9dF19yLV2w/zh-cn_image_0000002806948050.gif)
  
 []()[]()
 #### 运作机制
 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-UxOO5BjT-C1FfDwjFZHOw/zh-cn_image_0000002563037188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fGaOfxnpQW2Y0zJhghLcCA/zh-cn_image_0000002807107962.png)
  
 
 - 用户使用鼠标点击组件，触发拖拽事件。

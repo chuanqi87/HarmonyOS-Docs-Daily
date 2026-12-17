@@ -3,14 +3,13 @@
 []()[]()  
 # 地址越界类问题优化建议
  
-
+ 
 []()[]()
 #### 优化建议1：增加返回值校验
 
- 
 在正常情况下，napi_get_value_string_utf8接口会在字符串末尾添加\0结束符；但若发生异常（如参数非法或类型不符），该接口会提前返回，导致缓冲区未被写入任何内容，也不会添加结束符。这可能导致申请的内存与实际使用不一致，从而引发越界错误。
  
-```screen
+```cpp
 static std::string GetStringParam1(napi_env env, napi_value arg)
 {
     size_t size;
@@ -26,7 +25,7 @@ static std::string GetStringParam1(napi_env env, napi_value arg)
  
 建议：增加返回值校验。
  
-```screen
+```cpp
 static std::string GetStringParam2(napi_env env, napi_value arg)
 {
     size_t size;
@@ -47,19 +46,19 @@ static std::string GetStringParam2(napi_env env, napi_value arg)
 }
 ```
  
+  
 []()[]()
 #### 优化建议2：异步任务传递this引用
 
- 
 当一个lambda表达式不止在局部作用域中使用，而是被传递到外部函数或另一个线程中时，禁止按引用（&）捕获局部变量（包括 this）。lambda按引用捕获就是把局部对象的引用存储起来，如果lambda的生命周期会超过局部变量生命周期，则可能导致内存不安全。
  
-```screen
+```cpp
 class Task1 {
 public:
     void Start() {
         std::thread([this]() {
             std::this_thread::sleep_for(std::chrono::milliseconds(100));
-            DoWork(); //  If the Task has been destructed, this is a dangling call
+            DoWork(); // If the Task has been destructed, this is a dangling call
         }).detach();
     }
 
@@ -83,27 +82,37 @@ void Run() {
 建议：
  
 
-- 异步或跨线程场景中禁止使用[&]捕获局部变量或this
+- 
+异步或跨线程场景中禁止使用[&]捕获局部变量或this
+  
 
-- 采用智能指针管理对象生命周期结合weak_from_this获取弱指针，保证对象在访问时仍然有效。
+- 
+采用智能指针管理对象生命周期结合weak_from_this获取弱指针，保证对象在访问时仍然有效。
+  
 
  
 实现步骤：
  
 
-- 对象要从std::enable_shared_from_this继承。
+- 
+对象要从std::enable_shared_from_this继承。
+    
 ```cpp
 class Task2 : public std::enable_shared_from_this<Task2> {
 ```
- 
+  
 
-- 采用智能指针初始化对象。
+- 
+采用智能指针初始化对象。
+    
 ```cpp
 auto task = std::make_shared<Task2>();
 ```
- 
+  
 
-- lambda表达式中调用weak_from_this捕获this。
+- 
+lambda表达式中调用weak_from_this捕获this。
+    
 ```cpp
 void Start(std::shared_ptr<Task2> task)
 {
@@ -118,31 +127,36 @@ void Start(std::shared_ptr<Task2> task)
    }).detach();
 }
 ```
- 
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/wt-glZYhRb2ub6f7KwZrOA/caution_3.0-zh-cn.png) 
-
-
-- weak_from_this在C++17开始支持，且对象必须由智能指针管理，否则调用weak.lock()会为空，导致回调不执行。
-
-- 如果无法使用weak_from_this，可用C++11支持的shared_from_this方式。
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/S9HvPKgxTNGJMFx4M7q8QA/caution_3.0-zh-cn.png) 
  
 
+- 
+weak_from_this在C++17开始支持，且对象必须由智能指针管理，否则调用weak.lock()会为空，导致回调不执行。
+  
+
+- 
+如果无法使用weak_from_this，可用C++11支持的shared_from_this方式。
+  
+
+  
+
  
+  
 []()[]()
 #### 优化建议3：指针操作前都增加判空处理，优先使用智能指针代替裸指针
 
 主线程将指针销毁后，子线程依然对此指针变量进行操作导致的崩溃。
  
-```screen
+```cpp
 int* g_ptr1 = nullptr;
 
 void WorkerThread1()
 {
     std::this_thread::sleep_for(std::chrono::milliseconds(100));
-    *g_ptr1 = 24; // 24：A child thread accessed a released object, a UAF issue
+    *g_ptr1 = 24; // A child thread accessed a released object, a UAF issue
 }
 
 int Demo3()
@@ -158,12 +172,18 @@ int Demo3()
 建议：
  
 
-- 在指针销毁时，对指针置空。
+- 
+在指针销毁时，对指针置空。
+  
 
-- 在子线程对主线程的指针进行操作时，都增加判空处理，以此来避免子线程在主线程销毁时依旧执行后续操作。
+- 
+在子线程对主线程的指针进行操作时，都增加判空处理，以此来避免子线程在主线程销毁时依旧执行后续操作。
+  
 
-- 建议使用智能指针代替裸指针。
-```screen
+- 
+建议使用智能指针代替裸指针。
+    
+```cpp
 int* g_ptr2 = nullptr;
 
 void WorkerThread2()

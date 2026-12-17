@@ -15,7 +15,7 @@
 
 目前HarmonyOS 6.0.0 Beta1及以上版本的手机和电脑支持两种触碰形式：手机碰手机和手机碰电脑。由于设备形态和操作系统的限制，这两种形式具有不同的特性和体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/2oB8na_-TF2N4J-P1TEYLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/8-iYB7iZR3SEHVYdErrMyA/note_3.0-zh-cn.png) 
 
 
 - 手机与电脑碰一碰需登录同一华为账号方可进行分享。
@@ -38,7 +38,7 @@
    | 
 通过手机顶部的相碰触发，文件被设备接收，接收端将媒体文件存储到图库中，非媒体文件存储到文件管理器中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/VjzVotveTd6d5LbSw77TXQ/zh-cn_image_0000002633201480.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/j_qb8P6ZQKqZHcfBiUgcxA/zh-cn_image_0000002835387047.gif)
  
 
    | 
@@ -46,7 +46,7 @@
  
 通过手机顶部与电脑窗口的相碰触发，使用约束详见手机与电脑碰一碰分享[概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/knock-share-pc-phones-overview)使用约束章节，文件应被窗口所属的应用接收，统一存储入沙箱文件中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/cyv55bG9S5iOarJclgWv6g/zh-cn_image_0000002663640559.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/lpw_R1XOSu-a5Amja248Qw/zh-cn_image_0000002806947394.gif)
  
 碰一碰精准分享：
  
@@ -56,7 +56,7 @@
  
 若触发点位置无任何图片或视频元素，接收文件默认追加到文件列表末尾。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/RPTgFvc5TZSGWteLzJIJ3Q/zh-cn_image_0000002725405372.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/3y4Kc1bxR6-WZvnl8656Hg/zh-cn_image_0000002806947388.gif)
  
 
   
@@ -68,7 +68,7 @@
  
 通过手机顶部与电脑窗口的相碰触发，使用约束详见手机与电脑碰一碰分享[概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/knock-share-pc-phones-overview)使用约束章节，文件被手机设备接收，接收端将媒体文件存储到图库中，非媒体文件存储到文件管理器中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Vwt1IBKUSLCWRdQx8AI90w/zh-cn_image_0000002633361384.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/bYkFxn76QyOcqLw3L6vMKA/zh-cn_image_0000002835387053.gif)
  
 碰一碰精准分享：
  
@@ -78,7 +78,7 @@
  
 若触发点位置无任何图片或视频元素，则不发送任何文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Hnx0yR3sT2GjYfkJYnUXWw/zh-cn_image_0000002725382648.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/3MfZyCi4T-SHrjTkHnF5pQ/zh-cn_image_0000002807107304.gif)
  
 
   
@@ -89,11 +89,11 @@
 []()[]()
 #### 实现原理
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/B-Fl4JQWSAChzBwVezk6PA/zh-cn_image_0000002447912893.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2tD-BssYR4qmCRSVHwY_EQ/zh-cn_image_0000002835547021.png)
  
 碰一碰文件分享基于华为分享服务，通过手机与手机碰一碰或手机与PC/2in1屏幕碰一碰实现文件的跨端传输。应用需实现监听方法[on('knockShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#onknockshare)，用户触发碰一碰后即可分享文件至对方设备。文件接收则由分享服务按照[目标设备接收分享数据一步直达体验](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-access-one-step)处理，存储于图库或文件管理中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/qiJLoiYFS_arhUv7j4iC3w/zh-cn_image_0000002414273862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/3WEMHiF1R_6nWHXplxFAYg/zh-cn_image_0000002807107298.png)
  
 PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应用还可以注册监听文件接收接口[on('dataReceive')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#ondatareceive)方法，手机分享的文件将存储于应用沙箱目录下。详情可参考[手机与手机碰一碰分享](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/knock-share-between-phones)、[手机与PC/2in1碰一碰分享](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/knock-share-pc-phones)。
  
@@ -109,7 +109,7 @@ PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应�
 - 分享数据构建
 在分享数据时，分享发起方需要构建[SharedRecord](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#sharedrecord)。在文件分享的场景中，发起方在构造此参数时，必须传入uri和utd这两个属性。其中，uri属性仅在文件分享场景中为必填项，而在内容分享场景下content属性则为必填项，uri属性不需要传值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/_9XZckEjQPabq2zp-i-LiA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VmgOF54wSw2u10KOVvW3Jg/note_3.0-zh-cn.png) 
 
 
 - uri是指要分享的文件URI，而非文件路径，例如沙箱路径content.fileDir，应通过[fileUri.getUriFromPath()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fileuri#fileurigeturifrompath)获取其URI。

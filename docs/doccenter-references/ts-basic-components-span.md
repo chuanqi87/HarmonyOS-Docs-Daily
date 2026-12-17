@@ -6,7 +6,7 @@
     
 作为[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)、[ContainerSpan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-containerspan)组件的子组件，用于显示行内文本，支持对文本的字体、颜色、大小等样式进行细粒度设置。适用于在同一行文本中混合显示不同样式的场景，如不同字体颜色的文本、添加装饰线或阴影效果等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/xQWqr5ZcS-GgobyKkuZLxA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/p0RzQ2zvRGuT8VwU9IhiNQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -95,7 +95,7 @@ style参数不支持卡片能力。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Vcvv1KU_QRO5qHTwCnahTA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/qmmMR2FcQMqYzWOGAaikgA/note_3.0-zh-cn.png)       
        
 当文字的下边缘轮廓与装饰线位置相交时，会触发下划线避让规则，下划线将在这些字符处避让文字。常见“gjyqp”等英文字符。
        
@@ -241,7 +241,7 @@ fontWeight(value: number | FontWeight | ResourceStr)
      
 设置文本的字体粗细，设置过大可能会在不同字体下有截断。未通过该接口设置时，默认字体粗细为FontWeight.Normal（正常粗细，对应数值400）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/IC_GhtUhRI-sddFzVyjWGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/2DDrOebQRnOtSJcz6SvC4g/note_3.0-zh-cn.png)       
        
 当同时设置[fontVariations属性](#fontvariations)时，fontVariations属性的优先级更高。
       
@@ -277,7 +277,7 @@ fontWeight(weight: number | FontWeight | ResourceStr, fontWeightConfigs?: FontWe
      
 设置文本的字体粗细。未通过该接口设置时，默认字体粗细为FontWeight.Normal（正常粗细，对应数值400）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/vFUPXmdAR0mSC5Lk8IcNAg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/VcHCKh-PRN6bg23wOoEYQA/note_3.0-zh-cn.png)       
        
 当同时设置fontVariations属性时，fontVariations属性的优先级更高。
       
@@ -337,7 +337,7 @@ fontFamily(value: string | Resource)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/723GYrnRSTermRJG1PKPpQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/sUFgaT_OQ6-DbOuOlLPqHw/note_3.0-zh-cn.png)       
        
 可以使用[loadFontSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-text#loadfontsync)注册自定义字体。
       
@@ -379,7 +379,7 @@ font(value: Font)
      
 设置文本样式。包括字体大小、字体粗细、字体族和字体风格。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/lPjU-SK-Royk1pZz2rbh2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/fPP2ERLAQ8KGz2lEH4fU-Q/note_3.0-zh-cn.png)       
        
 fontWeight设置过大可能会在不同字体下有截断。
       
@@ -485,7 +485,7 @@ fontVariations(fontVariations: Array<FontVariation>)
      
 通用事件支持[点击事件onClick](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click#onclick)、[悬浮事件onHover](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-hover#onhover)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/80VXHC4qTTaoAHXfeMHNvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/cnVZRNHLSNGZPPk5rDrIRg/note_3.0-zh-cn.png)       
        
 由于Span组件无尺寸信息，因此点击事件返回的ClickEvent对象的target属性无效。
       
@@ -774,7 +774,7 @@ struct SpanExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/BnkeZB-MS8quSKhi9eYwPw/zh-cn_image_0000002821758979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ptMq6BtdQS6L5o2rXcLMmQ/zh-cn_image_0000002806147400.png)
     
     
      []()[]()     
@@ -830,7 +830,7 @@ struct SpanExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/MrqA0STuQFKlLySG8m4j-Q/zh-cn_image_0000002793039050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Jx6cyvlCRtalDhMfiNpIHg/zh-cn_image_0000002834387157.png)
     
     
      []()[]()     
@@ -856,7 +856,7 @@ struct SpanExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Ljm07VUGRvSUn1Hx8d9iDA/zh-cn_image_0000002792879074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/l2sC-PYITqGTQgY-wC6ptA/zh-cn_image_0000002805987468.png)
     
     
      []()[]()     
@@ -895,7 +895,7 @@ struct SpanExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ZcKrPjNnR_W-EoYdBPrTQA/zh-cn_image_0000002821838985.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/AJyBE4l8Qlmm3OEruzrABg/zh-cn_image_0000002834467157.png)
     
     
      []()[]()     
@@ -930,4 +930,4 @@ struct SpanExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/6ukjJK5wRFmVc8NU6rlxng/zh-cn_image_0000002792878998.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/E665Qz-pQYiGzfMJ8I2aKA/zh-cn_image_0000002805987392.gif)

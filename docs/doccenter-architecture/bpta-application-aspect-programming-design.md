@@ -40,7 +40,7 @@ HarmonyOS主要通过插桩机制来实现切面编程，并提供了[Aspect](ht
 addBefore()、addAfter()、replace()接口的原理基于class的ECMAScript语义，即类的静态方法是类的属性，类的实例方法是类的原型对象(prototype)的属性。
  
 图1 class的ECMAScript语义示意
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/AESDPi8JSxepMgP1pgbX3g/zh-cn_image_0000002380185801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/jkCykR9ATZqmCiuVsZ6trg/zh-cn_image_0000002835387291.png)
  
  
 []()[]()
@@ -49,17 +49,17 @@ addBefore()、addAfter()、replace()接口的原理基于class的ECMAScript语�
 类的实例有一个属性__proto__（称为原型），它是指向类的prototype的引用，如图2所示。实例调用方法时，会通过__proto__找到类的prototype，再在prototype中找到方法并执行。类的原型对象prototype被所有实例共享，因此修改原型对象中的方法会影响所有实例。
  
 图2 类的实例化示意
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/FSFdR8n-Q2mVrUab2V1nfw/zh-cn_image_0000002346386188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/dIq3cZQLSM6hUGpM9GM39g/zh-cn_image_0000002806947632.png)
  
 原型对象也有原型_proto_。类的继承通过原型实现。实例方法调用时，会在原型链上查找方法，找到后执行调用。具体如图3所示。
  
 图3 类的原型与继承
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/UO9eiX-vQxyXwFMTwiNDWg/zh-cn_image_0000002346386564.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/3b9hFVGxQ7CYnqyUM5aJyw/zh-cn_image_0000002835547257.png)
  
 插桩和替换的操作是将回调参数与原方法组合成新函数，再用新函数替换原方法。具体如图4所示。
  
 图4 插桩和替换原理示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/j1ygpSK5TPG8kmuayjDrew/zh-cn_image_0000002346546400.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/FmmOI7BESmuw_BZ-lQHKlw/zh-cn_image_0000002835547253.png)
  
  
 []()[]()
@@ -310,7 +310,7 @@ Test1.test()
 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/NXXbwPkdQ8u4TtFIXrqbMw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/5bCB6wSsQCa6PAf8mofEwg/note_3.0-zh-cn.png) 
 
 不推荐使用该方式统计多个线程执行的函数，以免造成方法次数变量或执行时间变量的写冲突。
  
@@ -328,7 +328,7 @@ Test1.test()
 
 在addAfter的回调参数中，第二个参数为原方法的返回值，可校验该返回值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ni4ZvOMdS--kzN5qm20lfw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/4dQ0Vuh-Qa6v_ncUNtev8w/note_3.0-zh-cn.png) 
 
 addAfter回调返回值会代替原方法的返回值。
  
@@ -603,7 +603,7 @@ new Child().getCurrentLocation()
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ht1Au4X-SUuPQxGo_ZoQrA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/C6T2ZsgdQv2C4_ZtpU9Qpg/note_3.0-zh-cn.png) 
 
 访问设备的位置信息，必须申请以下权限，并且获得用户授权：
  
@@ -796,7 +796,7 @@ NameSpaceAspect.addBefore(window, 'createWindow', () => {
 });
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Mi_1MKH_Qk6-UaqbYhNxvg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/17ldPptHR8KocE6rP5Kjww/note_3.0-zh-cn.png) 
 
 如使用Aspect接口报以下错误信息：
  
@@ -902,7 +902,7 @@ util.Aspect.addAfter(Test1, 'foo', false, (instance: Test, ret: string) => {
 
 
 - 接口不限制对系统提供的类方法进行插桩。只要类和方法在运行时是实际存在的对象，并且方法的属性描述符的writable字段为true，就可以使用对应接口进行插桩和替换。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/m8yjyl0WTg-Meoe6uYoOzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/6AiIZ6SuTBCKncfapl7mvw/note_3.0-zh-cn.png) 
 
 如果类方法的属性描述符的writable字段为false，比如冻结(freeze) 的场景， 则不能调用接口操作这个类方法。
  

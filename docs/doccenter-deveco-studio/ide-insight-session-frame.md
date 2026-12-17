@@ -23,7 +23,7 @@ Frame模板支持的泳道包括：Anomaly、User Events、Frame、ArkUI Compone
 - CPU Core、Process泳道的介绍请参考[CPU活动分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-cpu)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/lqTMqPBASnCAB1Pxubmc5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/EOAdAoXgR2Wvz3Y5v30O8A/note_3.0-zh-cn.png) 
 
 卡顿丢帧分析前，需创建Frame分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)，或在[会话区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-session)选择Open File，导入历史数据。
  
@@ -37,7 +37,7 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
  
 在带有RS Frame和App Frame标签的子泳道中，正常完成渲染的帧显示为绿色，出现卡顿的帧显示为红色。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/phiJ_4d7QmOGUSJv1jHWTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FmYmY4TeSdeJ1nOpyQqn9A/note_3.0-zh-cn.png) 
 
 
 - 一帧的绘制，一般需要由App侧提交渲染到Render Service侧，然后Render Service侧再提交给硬件进行合成渲染，因此App侧的帧和Render Service侧的帧存在关联的情况。并且可能多个APP侧的帧/同一APP侧的多个帧提交到同一个Render Service侧帧上，出现帧之间的一对多的关联情况。
@@ -47,7 +47,7 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/x6W6czYsSbiOKy7-paDCVA/zh-cn_image_0000002808766475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/XrZ8Ky2aSB-lPiUEcDYBrw/zh-cn_image_0000002821822911.png)
  
  
 []()[]()
@@ -59,7 +59,7 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 - 框选Frame主泳道。窗口下方的Statistics区域以进程维度展示了选定时间段内的Frame相关信息，包括卡顿率、卡顿次数、最大连续卡顿次数、最大卡顿耗时、平均卡顿耗时以及平均正常耗时等。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/-FjKLnmpQmqMriJ5JlP2_g/zh-cn_image_0000002808886547.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Qw4IZeoVSbCHkJhosrz8vg/zh-cn_image_0000002821742915.png)
  
 
 
@@ -67,12 +67,12 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 - 点击Statistics列表中任一进程的跳转按钮会跳转至Frame List，该区域展现该进程各帧的起始时间、总耗时、GPU耗时以及卡顿丢帧类型。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/4tkZ7DjlRiagnutRBGBDlQ/zh-cn_image_0000002779566890.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/D49fvTeFQKCiQRrlT2301w/zh-cn_image_0000002821822901.png)
  
 
 
 
-- 点击Frame List中任意一帧，在右侧的More区域中会显示该帧更多关键信息。在获取该帧的预期起始时间、预期持续时间之外，您可以单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/aJQSyScBRTmCkC-OAjN3pg/zh-cn_image_0000002808766485.png)跳转至关联的切片。
+- 点击Frame List中任意一帧，在右侧的More区域中会显示该帧更多关键信息。在获取该帧的预期起始时间、预期持续时间之外，您可以单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/uVvV6LVeR_y582h3Nn5djA/zh-cn_image_0000002793022960.png)跳转至关联的切片。
 
  
  
@@ -87,12 +87,12 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 
 窗口下方的Details区域中会显示选定时间段内的RS帧统计信息列表，体现各帧的起始时间、总耗时、GPU耗时以及卡顿丢帧类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/AxSerb0JSkmdDdiIYxcpYw/zh-cn_image_0000002779406920.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/_JM4-rjORP6UxikveSaDHA/zh-cn_image_0000002821742909.png)
  
 
 
 
-- 单击列表中任意一帧，右侧的More区域中会显示该帧更多关键信息。在获取该帧的预期起始时间、预期持续时间之外，您可以单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/6ufTi4XfR3yMcurg2C99mw/zh-cn_image_0000002779566888.png)跳转至关联的切片。
+- 单击列表中任意一帧，右侧的More区域中会显示该帧更多关键信息。在获取该帧的预期起始时间、预期持续时间之外，您可以单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/RXP45SPNSOOkkLKNsxYqnw/zh-cn_image_0000002792862976.png)跳转至关联的切片。
 
  
  
@@ -101,10 +101,10 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 
 展开Frame主泳道，选择带App Frame或带RS Frame标签的子泳道，该[泳道图区域](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-data)上方是耗时最长的非UI函数，下方是UI主线程泳道。将鼠标悬浮在任意帧上，会冒泡显示该帧的Jank信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/rkSETstZSt6cRM2zsgKzrQ/zh-cn_image_0000002808886567.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ZH-24a7STYWFmL98BSQM3g/zh-cn_image_0000002792862986.png)
  
 窗口下方的Frame区域中会显示选定帧的关键信息，如VSync编号、开始时间、App应用侧持续时间、App应用侧业务逻辑耗时、Render Service侧持续时间、GPU持续时间、总持续时间、卡顿丢帧类型以及可能出现卡顿的原因等。在带App Frame标签的子泳道中，Non UI区域中会显示非UI耗时最大的函数，如开始时间、结束时间、持续时间，函数名等。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/XfnuZ53_SuyFQ9fsKPfrrA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/QS-eFq8BTMan2ZrXnjndYQ/note_3.0-zh-cn.png) 
 
 
 - 在选定观察对象后，DevEco Profiler会自动关联与其相关的切片，用箭头连接。
@@ -117,7 +117,7 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/KxZGi7P2S5W2krjM8JQSiA/zh-cn_image_0000002779566884.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/VvU8LbQaSkiDx9a56zcQPA/zh-cn_image_0000002793022952.png)
  
  
 []()[]()
@@ -125,7 +125,7 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 
 从DevEco Studio 5.1.0 Release版本开始，支持查看最新录制的Session中指定的Frame页面布局信息。
  
-从DevEco Studio 6.1.0 Beta1版本开始，![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/AokMQig-Sn2uuhSJNItY1g/zh-cn_image_0000002779566894.png)按钮中新增Frame Layout开关，开发者可自行设置开关状态。开关关闭时，不支持查看最新录制的Session中指定的Frame页面布局信息，默认关闭。
+从DevEco Studio 6.1.0 Beta1版本开始，![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/cZpzLv0aRNOL6lc7jXDSCQ/zh-cn_image_0000002821742879.png)按钮中新增Frame Layout开关，开发者可自行设置开关状态。开关关闭时，不支持查看最新录制的Session中指定的Frame页面布局信息，默认关闭。
  
 暂不支持在Wearable设备上查看指定Frame页面布局信息。
  
@@ -134,13 +134,13 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 - 展开Frame主泳道，单击带App Frame或带RS Frame标签的子泳道中任意一帧，Details区域会展示该帧具体信息。点击Open Layout按钮，将在ArkUI Inspector中直接打开相应arkli文件；点击Download Layout将arkli文件下载到指定目录，之后可手动导入[ArkUI Inspector](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-arkui-inspector)查看页面布局信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/w2LKbXuXQviGX9gIdfpkDA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/J96-v3ciTvmsr56LkJXNFQ/note_3.0-zh-cn.png) 
 
 单击Download Layout或 Open Layout前，应用进程需置于前台，才能正确回放全量渲染数据，获取arkli文件。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/LIFvJjmPS_--4SUJzIq7OA/zh-cn_image_0000002779406910.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/zT7P5iyjSeC0va6Ou3JyTg/zh-cn_image_0000002821822925.png)
  
 
 
@@ -156,7 +156,7 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 - nodeGroupReuseCache： 0表示在生成缓存或无需缓存，1表示在重用缓存。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ormrD3d1RW2U4kDKQe1mPA/zh-cn_image_0000002779566900.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/WyAbDu8xQ0iW43YX85nIrA/zh-cn_image_0000002821742891.png)
  
 
 
@@ -171,7 +171,7 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 - 带App Frame和RS Frame标签的子泳道会出现FPS标记，展示当前框选范围内的帧率统计信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/1EL_6-qQTIKPNT-oLAq9PA/zh-cn_image_0000002808886565.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/5lWNYeLiTfaYzaeKMXscsg/zh-cn_image_0000002793022946.png)
  
 
 
@@ -179,7 +179,7 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 - 在带RS Frame标签的子泳道中打开Only ArkWeb data开关，筛选过滤出包含ArkWeb帧的数据。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/tGQf3Nr3SreEC70Miot4EQ/zh-cn_image_0000002808886573.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/LI67KS8uQoaEEkBXIydSjg/zh-cn_image_0000002821822903.png)
  
 
 
@@ -203,13 +203,13 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
 - 期望帧率：当前系统运行满帧帧率，如60HZ、90HZ、120HZ。智能刷新率模式下，不展示期望帧率。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/whNUG03TQu-g44BfKUhMlA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/UeyTmqqGTCyfW4mSp3038w/note_3.0-zh-cn.png) 
 
 在[Launch模板](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-launch)中，点击Frame泳道，Details区展示启动动效的详情信息，More区域展示动效帧的Animation Data List信息。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/o_d6luh0SaWKINV5szaVXw/zh-cn_image_0000002808886569.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/fihvIEa9Qiya2n1Xqk5ZqQ/zh-cn_image_0000002821742881.png)
  
  
 []()[]()
@@ -219,7 +219,7 @@ Frame泳道显示当前设备的GPU的使用率，将其展开，子泳道显示
  
 在Details区域，可以查看每个动画的详细信息，包括起止时间、帧率、动画曲线类型以及影响的组件属性等。单击列表中任意一动画，右侧的More区域中会显示该动画所影响的组件属性的具体变化过程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/JolKPPJkSXqc3Pe2AtdpkQ/zh-cn_image_0000002808766487.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/xgSjPbLaQFGr0ot3nogjjQ/zh-cn_image_0000002792863002.png)
  
  
 []()[]()
@@ -237,7 +237,7 @@ Frame泳道下新增Lost Frames和Hitch Time子泳道，用于识别和优化卡
 - 创建Frame模板并录制会话，如存在卡顿和丢帧现象，会在Lost Frames和Hitch Time子泳道对应时间显示矩形图。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/L5eC9bxATnqym871AeRbJw/zh-cn_image_0000002808886559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/zX4cxSLGS5yw7KAZFDecGw/zh-cn_image_0000002821742899.png)
  
 
 
@@ -245,7 +245,7 @@ Frame泳道下新增Lost Frames和Hitch Time子泳道，用于识别和优化卡
 - 鼠标悬浮到泳道图区域某一时间点，提示信息会显示该点所属时间段内的丢帧数以及卡顿时间。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/NJkGANnaQ6mnCaqOOD_q7A/zh-cn_image_0000002779566886.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/nAGVk1iSR7GMIMUvgZX6NA/zh-cn_image_0000002821742877.png)
  
 
 
@@ -262,7 +262,7 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync_cb(ti
 - DisplaySync_cb(tid)子泳道：该泳道显示对应组件的帧率，如DisplaySync、XComponent两类接口组件动画对应的帧率。调测时，不同场景下由于帧率可变，系统实际表现是否符合预期，需要有实际的检测手段。尤其是由于DisplaySync的渲染均在UI主线程执行，当存在多个需要渲染的组件需要同时执行时，只能在UI主线程排队，此时任何一个组件的延迟都会对其他组件的渲染产生影响，导致UI卡顿。
 如下图所示，vsync2和vsync4中，vsync周期内的组件由于渲染耗时长，导致以下两个vsync周期挤掉下一个vsync周期的渲染时间，导致掉帧的情况产生。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/mP1FdPq9Smi7MB_ghwFozQ/zh-cn_image_0000002808886545.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/CyyHqLgYSIG7-dMMV7elCw/zh-cn_image_0000002792862978.png)
  
 
  
@@ -273,7 +273,7 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync_cb(ti
 - 详情区显示当前时间段的屏幕刷新率，当前帧最大持续时间、最小持续时间、平均持续时间以及该时间段内平均帧数。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/KNmEjtxmTF60pl3wJJmHdA/zh-cn_image_0000002808766481.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/-XdxkIsrRrmhXSq9rcQ3vQ/zh-cn_image_0000002793022974.png)
  
 
 
@@ -281,7 +281,7 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync_cb(ti
 - 选择Display Vsync子泳道，可以查看当前帧的耗时和帧率。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/4cMs5PspRM-23nuEZWQxjQ/zh-cn_image_0000002808766465.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ONR79xb-TQ2bF2R8X9FSag/zh-cn_image_0000002792863014.png)
  
 
 
@@ -289,7 +289,7 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync_cb(ti
 - 框选DisplaySync_cb(tid)子泳道，可以查看应用侧对应组件的帧率，渲染时间等信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/PNUduPQjTIKbtta6I5dUEQ/zh-cn_image_0000002779406914.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/cwRF_Bq-Sz2VvygbDisaAw/zh-cn_image_0000002821742913.png)
  
 
 
@@ -297,7 +297,7 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync_cb(ti
 - 同时如果组件有可能的掉帧情况，DisplaySync_cb子泳道显示对应的掉帧情况并标红展示。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/J0fw5OZ0TiO9xrbt1_yUfQ/zh-cn_image_0000002808766491.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/3iNDfJ5gQ8KouTK8-_hTAw/zh-cn_image_0000002821742885.png)
  
 
 
@@ -317,7 +317,7 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync_cb(ti
 - 详情区给出录制时段内解码过度耗时的统计情况，包括类型，图片名，计数，总耗时，最小耗时、平均耗时、最大耗时，耗时标准差、 图源尺寸大小，目标尺寸大小等。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/wDqa9W8uQnWDIquJ43FfBQ/zh-cn_image_0000002779566882.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/K25CY5WPRM2FrzyV-6-mfA/zh-cn_image_0000002792862994.png)
  
 
 
@@ -327,9 +327,9 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync_cb(ti
 - 详情区给出录制时段内序列化、反序列化耗时情况统计信息，包括类型、计数、总耗时、最小耗时、平均耗时、最大耗时、耗时标准差等。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/eoalZ9UoS0mzr9KaoTZEOw/zh-cn_image_0000002779406912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/05d7bY4ITeWtptBE6me4Ng/zh-cn_image_0000002792862974.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/mg0JaeO7TxaIV4MttZ8Seg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/4cHqDi-ZRDWDEaxLIj2cmA/note_3.0-zh-cn.png) 
 
 由于隐私安全政策，已上架应用市场的应用不支持录制Anomaly泳道。
  
@@ -351,7 +351,7 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync_cb(ti
 - 详情区列表给出录制时间段内用户事件详情，包括用户事件ID、事件开始时间Input Time、应用开始处理时间Processing Start、应用处理耗时Duration和事件类型User Event Type。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/yBA-Z8XkT5-3h3iu5vZvBw/zh-cn_image_0000002779406908.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/gfYHt1o4QymzWsvJaiz1og/zh-cn_image_0000002792862982.png)
  
 
 
@@ -359,4 +359,4 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync_cb(ti
 - 点选User Events泳道中的条块，Slice Detail区域展示该事件的详情信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/HPRjVYcYTgKsXquQYdwU6Q/zh-cn_image_0000002808886571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/PXF8pWbyS0SPfK8wfu6Ekw/zh-cn_image_0000002821742923.png)

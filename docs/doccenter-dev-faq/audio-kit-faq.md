@@ -9,13 +9,13 @@
  
  
  
-- [音频设备路由与扬声器听筒切换常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0001)
+- [音频播放与通话场景投播及路由常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0001)
  
  
-- [音频播放功能实现常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0002)
+- [音视频后台播放会话及长时任务问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0002)
  
  
-- [音频录制功能实现与状态检测常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0003)
+- [音频录制配置、权限设备与数据流问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0003)
  
  
 - [AudioRenderer播放控制与跳转帧接口常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/audio-kit-faq-0004)

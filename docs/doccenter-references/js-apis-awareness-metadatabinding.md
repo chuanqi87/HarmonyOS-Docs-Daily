@@ -6,7 +6,7 @@
 
 本模块提供元数据绑定能力调用，包括编码内容传递、订阅事件和取消订阅事件。元数据绑定允许系统应用获取第三方应用的编码内容，支持实时事件监听和回调机制，适用于系统应用请求（如截图）并获取应用链接数据的场景，通过跨应用数据传递提升用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/dj7Pwge_TdeuhA3h6eA3cw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/B0H-uCeAT6iCJy0g1jwH9Q/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 18开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -72,7 +72,7 @@ try {
 []()[]()
 #### metadataBinding.on('operationSubmitMetadata')
 
-on(type: 'operationSubmitMetadata', bundleName: string, callback: Callback<number>): void
+on(type: 'operationSubmitMetadata', bundleName: string, callback: Callback<int>): void
  
 订阅系统应用请求获取编码内容的事件。当系统应用（如截图）请求获取应用的编码内容时触发该事件，应用注册回调后，事件发生时通过回调通知应用。调用on()方法订阅事件后，必须在不再需要监听事件时调用off()方法取消订阅，释放监听资源。
  
@@ -131,7 +131,7 @@ try {
 []()[]()
 #### metadataBinding.off('operationSubmitMetadata')
 
-off(type: 'operationSubmitMetadata', bundleName: string, callback?: Callback<number>): void
+off(type: 'operationSubmitMetadata', bundleName: string, callback?: Callback<int>): void
  
 取消订阅系统获取编码内容的事件。需先调用on('operationSubmitMetadata')方法订阅事件，未订阅时调用不产生效果。取消订阅后，应用将不再接收编码内容传递事件。
  

@@ -23,9 +23,9 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
      
 在DevEco Studio中，选择创建Application或Atomic Service工程，这两种都支持创建卡片。工程创建指导具体请参考[创建一个新的工程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-create-new-project)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/EwJJtLUDStuJKhFzWjN2dw/zh-cn_image_0000002821757141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/A_RgHWm4QpiyscXmGXk6vA/zh-cn_image_0000002834465295.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/f_JK_9xURA-GSSdKj15gsQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/1ux4EvV3QRmxV09fvVcfEA/note_3.0-zh-cn.png)       
        
 基于不同版本的DevEco Studio，请以实际界面为准。
       
@@ -39,23 +39,23 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
 -        
 选中entry目录单击右键选择【New】->【Service Widget】->【Dynamic Widget】。在API 10及以上 Stage模型的工程中，开发者可通过Service Widget菜单直接选择创建动态卡片（Dynamic Widget）或静态卡片（Static Widget）。创建卡片后，也可在卡片的[form_config.json配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#配置文件字段说明)中，通过isDynamic参数修改卡片类型：isDynamic置空或赋值为“true”，则该卡片为[动态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#动态卡片)；isDynamic赋值为"false"，则该卡片为[静态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#静态卡片)。静态卡片和动态卡片切换之后用户交互实现也需要修改，具体参考ArkTS卡片概述中的[动态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#动态卡片)和[静态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#静态卡片)。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/8nNzsuB0TrKSpwv1Gl9hYg/zh-cn_image_0000002793037204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/4Kk51-YtTC-zEW_P4B1I4g/zh-cn_image_0000002806145546.png)
       
       
 -        
 选择模板后，点击【Next】。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Uc42Ly6PQ0iFdOYnRWd8Nw/zh-cn_image_0000002792877234.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Jxy4OAzAQw-bbVE_EeT1Hg/zh-cn_image_0000002834385303.png)
       
       
 -        
 在选择卡片的开发语言类型（Language）时，选择ArkTS选项。选择卡片支持的外观规格（Support dimension）时，选择期望的卡片尺寸，然后选择默认的外观规格（Default dimension），最后点击“Finish”，即可完成ArkTS卡片创建。详细的卡片外观规格可参考[form_config.json](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#配置文件字段说明)配置文件，后续也可以在form_config.json配置文件中修改卡片规格。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Dq6GOAtpSLSz5TMnS92AZw/zh-cn_image_0000002821837141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/l6NnuFsNSJKUClZjRE1xWg/zh-cn_image_0000002805985614.png)
        
 建议根据实际使用场景命名卡片名称，ArkTS卡片创建完成后，工程中会新增如下卡片相关文件：卡片生命周期管理文件（EntryFormAbility.ets）、卡片页面文件（WidgetCard.ets）和卡片配置文件（form_config.json）。填写卡片配置之后点击【Finish】。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/rwx_WXU9RwKAYo9MCiHpWQ/zh-cn_image_0000002821757143.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/VUKRvVW2QKWF1nF-0hizCQ/zh-cn_image_0000002834465297.png)
       
      
     
@@ -65,7 +65,7 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
      
 图1 ArkTS卡片工程目录、相关模块
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/A6yXrqvLSmuv60f9T1Ui9A/zh-cn_image_0000002793037206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Z1ibHz9YSVKS0Hqd3np5xg/zh-cn_image_0000002806145548.png)
      
       
 -        
@@ -121,9 +121,9 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
      
 在DevEco Studio中，选择创建Application或Atomic Service工程，这两种都支持创建卡片。工程创建指导具体请参考[创建一个新的工程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-create-new-project)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/5pIy3Qe-TxWrCO2ksWAyeA/zh-cn_image_0000002821757141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/MAcB8BE7TPetEqd9C9jfyQ/zh-cn_image_0000002834465295.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/bTaMs1sZSXqKKSItPuke8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/w4QXXRnXRNuhardpHzQ3Cw/note_3.0-zh-cn.png)       
        
 基于不同版本的DevEco Studio，请以实际界面为准。
       
@@ -135,19 +135,19 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
 -        
 选中entry目录单击右键选择【New】->【Service Widget】->【Dynamic Widget(Standalone)】。在Service Widget菜单可直接选择创建独立包的动态卡片（Dynamic Widget(standalone)）或静态卡片（Static Widget(standalone)）。创建服务卡片后，也可以在卡片的[form_config.json配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#配置文件字段说明)中，通过isDynamic参数修改卡片类型：isDynamic置空或赋值为“true”，则该卡片为[动态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#动态卡片)；isDynamic赋值为"false"，则该卡片为[静态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#静态卡片)。静态卡片和动态卡片切换之后用户交互实现也需要修改，具体参考ArkTS卡片概述中的[动态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#动态卡片)和[静态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#静态卡片)。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Rdkp7m9DTNeKBkj2ACcZzQ/zh-cn_image_0000002792877236.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/SRGV6Ov2T_GIddGLjzKkSA/zh-cn_image_0000002834385305.png)
       
       
 -        
 选择模板后，点击【Next】。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/pgjrtgvKRoK9yRNkpgr9jg/zh-cn_image_0000002792877234.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/t1-XWKbZTNibhXStQDj7jQ/zh-cn_image_0000002834385303.png)
       
       
 -        
 填写卡片配置之后点击【Finish】。卡片创建成功后，entry包中包含应用和卡片后端能力；library包中包含卡片UI侧能力。entry模块下的module.json5配置文件中的formWidgetModule字段需关联library模块，library模块下的module.json5配置文件中的formExtensionModule字段需关联entry模块，以实现卡片包和应用包相互关联。创建完成后，会自动生成配置文件并配置，后续也可以按照[卡片配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration)修改配置。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/3Oq7QEoNTgaYiUj3dkeM5w/zh-cn_image_0000002821837143.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/cXYs6rm4QraPe45YS7Ua0A/zh-cn_image_0000002805985616.png)
       
      
     
@@ -159,8 +159,8 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
      
 图2 独立卡片包工程目录。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/4i2ZgyBGSPqFcv5jyW5SMg/zh-cn_image_0000002821757145.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/UJMiBMvuT1G4-2VGxtRg0A/zh-cn_image_0000002834465299.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/nLnVAC-nQGaxQEayzEtwfw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/PtJmDDtrRBagvZLGBjyhdA/note_3.0-zh-cn.png)       
        
 独立卡片包中应用包和卡片包为2个独立模块，因此需要关注同时安装的应用包和卡片包版本号一致。

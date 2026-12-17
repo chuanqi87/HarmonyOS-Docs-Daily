@@ -53,9 +53,9 @@
 target_link_libraries(sample PUBLIC libnative_drm.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/F6x2BzA0SQerKrEg-ZkARg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/FmDLGu2fR3aWIE1tqjouNQ/note_3.0-zh-cn.png)       
        
-上述'sample'字样仅为示例，此处由调用者根据实际工程目录自定义。
+上述“sample”字样仅为示例，此处由调用者根据实际工程目录自定义。
       
      
     

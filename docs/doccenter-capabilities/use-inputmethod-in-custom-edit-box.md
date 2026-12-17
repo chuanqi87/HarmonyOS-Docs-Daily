@@ -62,7 +62,7 @@ export struct CustomInput {
 -        
 在控件中获取InputMethodController实例，先在文本点击时调用controller实例的attach方法绑定和拉起软键盘，再注册监听输入法插入文本、删除等方法。本示例仅展示插入、删除。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/PFWiP2ICSjOp0Jv3JzN7Og/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/hv76Rx2jS0-4wn1a1AVMwA/note_3.0-zh-cn.png)         
          
 在PC/2in1、Tablet类型设备上，自绘编辑框通过监听输入法的insertText事件插入文本，但物理数字键的事件无法被消费，数字无法插入。开发者可配置自绘编辑框接收数字物理键盘输入能力，使自绘编辑框正常接收数字物理键盘输入。配置方式见[自绘编辑框接收数字物理键盘输入配置](#自绘编辑框接收数字物理键盘输入配置)。
         
@@ -145,7 +145,7 @@ CustomInput()
      
 从API版本26.0.1开始，针对CustomInput（自绘编辑框）场景，应用在PC/2in1、Tablet类型设备上使用物理键盘输入数字时（如验证码输入界面），物理数字键事件无法消费，数字无法插入。输入法框架提供了自绘编辑框接收数字物理键盘输入能力，使自绘编辑框可以通过物理键盘完成输入。开发者可以通过配置文件自行控制是否启用该能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Nhhhdp19QQeesPenr2XTpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/AnN8McrXSVOFuGBaiZ4QXw/note_3.0-zh-cn.png)       
        
 此配置仅在PC/2in1、Tablet类型设备上生效。
       
@@ -161,7 +161,7 @@ CustomInput()
        
 在应用的entry/src/main/resources/base/profile目录下创建配置文件easy_go.json（示例文件名，可自行命名）。在[module.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)配置文件中添加easyGo字段，并指向引用的easy_go.json配置文件。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/p51RfnmfQw-BK9OziEM5DQ/zh-cn_image_0000002793037268.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/GtQR2dOZQkCeymNKyFaXVw/zh-cn_image_0000002806145610.png)
       
       
 -        
@@ -224,7 +224,7 @@ easy_go.json是一个标准的Object类型JSON文件，整体结构分为两层�
 -        
 配置示例
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/fCYUsOv-SqOBexqrb4MH2g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/to1Ed57pR5m-2k0F3WWLKw/note_3.0-zh-cn.png)         
          
 autoConsumeNumKeysAndInsert为必选项，配置numKeyOptions时必须指定该字段。
         
@@ -262,4 +262,4 @@ autoConsumeNumKeysAndInsert为必选项，配置numKeyOptions时必须指定该�
      []()[]()     
 #### 示例效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/a7xJMisYQDaIQz3muvP2Sw/zh-cn_image_0000002792877298.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/YSqKf_GqR6S55oqF65BKDg/zh-cn_image_0000002834385367.png)

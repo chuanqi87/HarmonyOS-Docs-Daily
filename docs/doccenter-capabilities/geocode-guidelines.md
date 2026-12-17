@@ -43,7 +43,7 @@
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/usKPvUgaTN29kTglYqKawQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/8zKRZ9kjRNKYc0rccXCuTA/note_3.0-zh-cn.png)       
        
 正地理编码与逆地理编码功能需要访问后端服务，请确保设备联网，以进行信息获取。
       
@@ -53,8 +53,18 @@
 -        
 导入geoLocationManager模块，所有与正地理编码和逆地理编码能力相关的功能API，都是通过该模块提供的。
        
-```ts
+```TypeScript
 import { geoLocationManager } from '@kit.LocationKit';
+```
+      
+      
+-        
+定义地理编码参数。
+       
+```TypeScript
+let latitude: number = 31.12;
+let longitude: number = 121.11;
+let description: string = '上海市浦东新区张江路';
 ```
       
       
@@ -65,15 +75,16 @@ import { geoLocationManager } from '@kit.LocationKit';
 -          
 调用isGeocoderAvailable查询正地理编码与逆地理编码服务是否可用，如果服务可用再继续进行步骤3。如果服务不可用，说明该设备不具备地理编码与逆地理编码能力，请勿使用相关接口。
          
-```ts
-import { geoLocationManager } from '@kit.LocationKit';
+```TypeScript
 try {
-    let isAvailable = geoLocationManager.isGeocoderAvailable();
-    if (!isAvailable) {
-        console.error("current device do not support geocoder");
-    }
+  let isAvailable = geoLocationManager.isGeocoderAvailable();
+  if (!isAvailable) {
+      console.error('current device do not support geocoder');
+  }
+  // ...
 } catch (err) {
-    console.error("errCode:" + err.code + ", message:"  + err.message);
+  console.error('errCode:' + err.code + ', message:'  + err.message);
+  // ...
 }
 ```
         
@@ -85,22 +96,24 @@ try {
        
         
 -          
-调用getAddressesFromLocation，把经纬度坐标转化为地理编码（即位置信息）。应用可以获得与此坐标匹配的[GeoAddress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager#geoaddress)（地理编码地址信息）列表，应用可以根据实际使用需求，读取相应的参数数据。
+调用getAddressesFromLocation，把经纬度坐标转化为与此坐标匹配的[GeoAddress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager#geoaddress)（地理编码地址信息）列表。
          
-```ts
-let reverseGeocodeRequest:geoLocationManager.ReverseGeoCodeRequest = {"latitude": 31.12, "longitude": 121.11, "maxItems": 1};
+```TypeScript
+let reverseGeocodeRequest: geoLocationManager.ReverseGeoCodeRequest = {'latitude': latitude, 'longitude': longitude, 'maxItems': 1};
 try {
-    if (geoLocationManager.isGeocoderAvailable()) {
-      geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, (err,data) => {
-        if (err) {
-          console.error("getAddressesFromLocation errCode:" + err.code + ", message:"  + err.message);
-        } else {
-          console.info('getAddressesFromLocation data: ' + JSON.stringify(data));
-        }
-      });
-    }
+  if (geoLocationManager.isGeocoderAvailable()) {
+    geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, (err,data) => {
+      if (err) {
+        console.error('getAddressesFromLocation errCode:' + err.code + ', message:'  + err.message);
+      } else {
+        console.info('getAddressesFromLocation data: ' + JSON.stringify(data));
+      }
+      // ...
+    });
+  }
 } catch (err) {
-    console.error("errCode:" + err.code + ", message:"  + err.message);
+  console.error('errCode:' + err.code + ', message:'  + err.message);
+  // ...
 }
 ```
         
@@ -108,20 +121,22 @@ try {
 -          
 调用getAddressesFromLocationName把地理编码（即位置信息）转化为经纬度坐标。
          
-```ts
-let geocodeRequest:geoLocationManager.GeoCodeRequest = {"description": "上海市浦东新区张江路", "maxItems": 1};
+```TypeScript
+let geocodeRequest: geoLocationManager.GeoCodeRequest = {'description': description, 'maxItems': 1};
 try {
-    if (geoLocationManager.isGeocoderAvailable()) {
-      geoLocationManager.getAddressesFromLocationName(geocodeRequest, (err, data) => {
-        if (err) {
-          console.error("getAddressesFromLocationName errCode:" + err.code + ", message:"  + err.message);
-        } else {
-          console.info('getAddressesFromLocationName data: ' + JSON.stringify(data));
-        }
-      });
-    }
+  if (geoLocationManager.isGeocoderAvailable()) {
+    geoLocationManager.getAddressesFromLocationName(geocodeRequest, (err, data) => {
+      if (err) {
+        console.error('getAddressesFromLocationName errCode:' + err.code + ', message:'  + err.message);
+      } else {
+        console.info('getAddressesFromLocationName data: ' + JSON.stringify(data));
+      }
+      // ...
+    });
+  }
 } catch (err) {
-    console.error("errCode:" + err.code + ", message:"  + err.message);
+    console.error('errCode:' + err.code + ', message:'  + err.message);
+    // ...
 }
 ```
          

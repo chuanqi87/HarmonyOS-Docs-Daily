@@ -25,11 +25,11 @@
      
 快捷栏指的是PC/2in1设备的屏幕底部的图标区域，具体如下图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/GOM4094HTJ6qs0wWtrhe1A/zh-cn_image_0000002792877468.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/iRiAFBvfRjOmuBto0s-plw/zh-cn_image_0000002805985848.png)
      
 应用接入快捷栏之后，快捷栏的应用图标菜单会显示应用自定义的菜单项，应用可以添加、删除、更新、查询菜单项，具体效果如下图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/qGq9iDrNR8eDyECin4DsEQ/zh-cn_image_0000002821837375.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/zityeXoKSZa5ehKnmnHKkQ/zh-cn_image_0000002834465531.png)
     
     
      []()[]()     
@@ -37,7 +37,7 @@
      
 以下列出应用接入快捷栏菜单的相关API，具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/desktop-quickbar-extension-manager)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/WxzKYIiPSzyiB2t3F8AnJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Gql--X-kTl2zGOo49xrhIg/note_3.0-zh-cn.png)       
        
 Desktop Extension Kit相关API仅在PC/2in1设备上生效。
       

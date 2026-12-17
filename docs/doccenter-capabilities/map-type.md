@@ -35,23 +35,23 @@ HYBRID：混合地图，在显示卫星照片的同时也显示路网信息。�
      
 图1 标准地图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/1KN7W98dTdyowoSI0zmSyg/zh-cn_image_0000002793038094.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/x0QH3ql0RVGqPpi5IwW7Fg/zh-cn_image_0000002805986522.jpg)
      
 图2 空地图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/17djQj6US1SACxVHkGz6Cg/zh-cn_image_0000002792878124.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/CL6kJTmNS3WedOTF-SMmIA/zh-cn_image_0000002834466205.jpg)
      
 图3 地形图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ql2Mgd9cQ9K3-U-SlxnNrg/zh-cn_image_0000002821838031.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/e-yA4TStRpCDu-Z6FkFMgg/zh-cn_image_0000002806146452.jpg)
      
 图4 卫星图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/8Su0yroARwiX9ACZCC9l2w/zh-cn_image_0000002821758033.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/727xI8coTXy5vWWHXfWihA/zh-cn_image_0000002834386211.jpg)
      
 图5 混合地图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/v6_nyhFoQUmJ7R1ouc6_cw/zh-cn_image_0000002793038096.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/z_riks8ETg-ZCg4PqSQnww/zh-cn_image_0000002805986524.jpg)
     
     
      []()[]()     
@@ -114,7 +114,7 @@ this.mapOptions = {
        
 显示效果如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/44U7N8R_RcmeH0CdCxcmXQ/zh-cn_image_0000002792878126.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Tgnx8qiDTdKTiOyTFTW0OQ/zh-cn_image_0000002834466207.jpg)
        
 方式二：地图创建后，调用[setMapType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#setmaptype)方法设置地图类型为地形图。设置为地形图时，为了获得最佳显示效果，推荐将地图缩放层级保持在5至14之间。
        
@@ -124,4 +124,4 @@ this.mapController.setMapType(mapCommon.MapType.TERRAIN);
        
 显示效果如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/xM3GwxfoREGy-6B0IobuwA/zh-cn_image_0000002821838033.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/c0OtaPJHSY6hLlI3rYjJJw/zh-cn_image_0000002806146454.jpg)

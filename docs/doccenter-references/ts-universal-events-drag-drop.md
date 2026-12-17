@@ -6,7 +6,7 @@
     
 拖拽事件是指在用户界面中，当用户拖动某个对象（如文件、控件或元素）时触发的一系列事件。这些事件允许开发者自定义拖拽行为，实现诸如拖放、调整位置等功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/hmqSEOd0SeC4h7mHm34BNA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Ze96-NviSESRxcEqwaVNBA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -36,7 +36,7 @@ ArkUI框架对以下组件实现了默认的拖拽能力，支持对数据的拖
     
 Text、TextInput、TextArea、Hyperlink、Image、RichEditor和Web组件的draggable属性默认为true，默认支持拖出能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/6graoCz0RfajQVpsb3t5-g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/FBHZute9QyGKgiccUAcGcA/note_3.0-zh-cn.png)      
       
 Text组件需配合[copyOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#copyoption9)一起使用，设置copyOption为CopyOptions.InApp或者CopyOptions.LocalDevice。
      
@@ -59,7 +59,7 @@ onDragStart(event: (event: DragEvent, extraParams?: string) => CustomBuilder | D
      
 文本类组件[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)、[Search](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-search)、[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)、[TextArea](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textarea)、[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)对选中的文本内容进行拖拽时，不支持自定义预览图。当onDragStart与菜单预览一起使用或使用了默认支持拖拽能力的组件时，预览及菜单项上的自定义内容不支持拖拽。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/FI8rYmypTUqbp9tDL9qC_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Ba8URwI3STyQKE6kTBCQOQ/note_3.0-zh-cn.png)       
        
 从API version 13开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -347,7 +347,7 @@ onPreDrag(callback: Callback<PreDragStatus>): T
      
 绑定此事件的组件，当处于手势拖拽发起前的不同阶段时，触发回调。拖拽发起前的各阶段可参考[PreDragStatus](#predragstatus12枚举说明)。此接口不支持在鼠标拖拽中触发。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/GCUxobnsTgK5gvtZMfH44w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/7UHCxgUNTDijaGFXmAUgYg/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1127,7 +1127,7 @@ getX(): number
      
 当前拖拽点相对于窗口左上角的x轴坐标，单位为vp。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/n6OIjg5GQ5O7nITkfM_aAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/YThgSZ6VS5SlCGzPQwMiRA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 10开始废弃，建议使用[getWindowX](#getwindowx10)替代。
       
@@ -1157,7 +1157,7 @@ getY(): number
      
 当前拖拽点相对于窗口左上角的y轴坐标，单位为vp。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/JviZUhEeSaqW1Lf82Z5kzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/O-x64_zBT3CNnmwcczeS-A/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 10开始废弃，建议使用[getWindowY](#getwindowy10)替代。
       
@@ -1755,7 +1755,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/EKcOz3c8QGigg3Z5mKzVpQ/zh-cn_image_0000002792878672.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fDWSmXohSmSslgVq06R7cQ/zh-cn_image_0000002805987074.png)
     
     
      []()[]()     
@@ -1842,7 +1842,7 @@ struct DropAnimationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/esdOtV76TgSwrLgB5dwYUg/zh-cn_image_0000002821838579.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/-wx3f3kGTMGlgtgAx9Wrzg/zh-cn_image_0000002834466759.gif)
     
     
      []()[]()     
@@ -2147,7 +2147,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/DhEjoYXMSBWXnsaXd2ysKA/zh-cn_image_0000002821758581.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/QZb4Cs91TIG18voqT_cdXA/zh-cn_image_0000002806147006.png)
     
     
      []()[]()     
@@ -2232,7 +2232,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ZCEbt_voRN66fRk8qf2t9A/zh-cn_image_0000002793038644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/jmCYMaKhSCSf8khGs8D9Ug/zh-cn_image_0000002834386767.png)
     
     
      []()[]()     
@@ -2318,7 +2318,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/OJlu4kUYRvyKMAz4V1Gd_A/zh-cn_image_0000002792878674.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/hmBzhTC3TU2S7KZWCXUSMA/zh-cn_image_0000002805987076.gif)
     
     
      []()[]()     
@@ -2475,7 +2475,7 @@ struct VideoExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/PgVc642vTLufbMgJKZvmyQ/zh-cn_image_0000002821838581.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/NCaBpKIfRdmDH-6KFkdIog/zh-cn_image_0000002834466761.gif)
     
     
      []()[]()     
@@ -2603,4 +2603,4 @@ struct DragEventAutoHideSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/QTqnVJn1RimxDXun2Ecjvg/zh-cn_image_0000002821758583.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/aGQKVlOhQhShi00FXwC4sw/zh-cn_image_0000002806147008.gif)

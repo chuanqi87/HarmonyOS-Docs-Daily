@@ -12,7 +12,7 @@
     
 开发者应在授权有效期内调用媒体库接口获取文件句柄，并完成创建媒体资源等需要临时授权的操作。授权到期后，已通过授权获取的文件句柄仍可继续进行读写操作，不受授权时间限制。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/u2t_7snJQomGH6l4wOtPdQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/sBRxYZH7TKKgFQRXJEUAMg/note_3.0-zh-cn.png)      
       
 该组件从API version 10开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -113,7 +113,7 @@ SaveButton(options: SaveButtonOptions)
      
 用于设置保存控件的图标、文本、按钮类型等属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gEhworYaTimuteaVP6iQfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/NfTCt_w5Q2CjIKxpYap8Kw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -461,7 +461,7 @@ iconSize(size: Dimension | SizeOptions)
      
 设置保存控件的图标尺寸。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/cjQ49mcDQWaoujcQJlk2Nw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/gdjh53C0SUe8uWvvtWQD4g/note_3.0-zh-cn.png)       
        
 在API版本10时，开发者可通过安全控件通用属性[iconSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-securitycomponent-attributes#iconsize)设置图标尺寸，此时size类型仅支持Dimension。
        
@@ -727,7 +727,7 @@ symbolRenderingStrategy(strategy: SymbolRenderingStrategy)
      
 不同渲染策略效果可参考以下示意图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/SoVtbwfVS2-0FjZ1DhvZOg/zh-cn_image_0000002792879084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/z3hB8n8XRZSDB1PcYxtWCg/zh-cn_image_0000002805987476.png)
     
     
      []()[]()     
@@ -838,7 +838,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/E1v1mwkpRZGK63hB2yMARg/zh-cn_image_0000002792879346.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/Pa464imbTcS-r_BvLh_ogw/zh-cn_image_0000002805987728.png)
     
     
      []()[]()     
@@ -915,7 +915,7 @@ struct SetIcon {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/GT5N69zuSxCvbkGUtlp_hQ/zh-cn_image_0000002821839251.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/MsaNsaOyTxuncZMhNvhE9Q/zh-cn_image_0000002834467417.png)
     
     
      []()[]()     
@@ -981,4 +981,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Zx9DfrvjSDK2ynKxn3_esQ/zh-cn_image_0000002821759251.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/JEXAzlC-SGCo2R9GB9sbFQ/zh-cn_image_0000002806147662.jpeg)

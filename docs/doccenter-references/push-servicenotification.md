@@ -229,11 +229,11 @@ requestSubscribeNotification(context: Context, entityIds: Array<string>, type?: 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ZslDbI3_QdO84g-3cIlHPw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/gZ_8n_20Q2SZ5AYZKpR5vA/note_3.0-zh-cn.png) 
  
 错误码1000900030仅当接口在元服务中使用时才涉及。
   
-错误码1000900011可能是推送服务无网被禁网，请到设置 移动网络 -> 流量管理 -> 应用联网，检查推送服务是否被禁网。
+错误码1000900011可能是推送服务无网被禁网，请在设备上选择“设置 -> 移动网络 -> 流量管理 -> 应用联网”，检查推送服务是否被禁网。
   
 
  
@@ -510,7 +510,7 @@ export default class EntryAbility extends UIAbility {
 
  | 名称  | 类型  | 只读  | 可选  | 说明 
   
- | entityId  | string  | 否  | 否  | 模板ID。 
+ | entityId  | string  | 否  | 否  | [公共模板编号](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/push-as-service-noti#section880418143379)。 
  
  | entityName  | string  | 否  | 否  | 模板名称。 
  

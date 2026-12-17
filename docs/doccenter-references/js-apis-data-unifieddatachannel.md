@@ -10,7 +10,7 @@
     
 UDMF处理数据时，不会解析用户数据的内容，存储路径安全性较低，不建议传输个人敏感数据和隐私数据。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Denwp7a0SMWhwqrBcJiFrg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/j5kLlfmNReCccJi6HPHvmw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -144,7 +144,7 @@ type ValueType = number | string | boolean | image.PixelMap | Want | ArrayBuffer
      
 拖拽场景下的URI授权策略。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/lsRVGzVYTpWFFH8XH9WDsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/kRUKoD6vQmGEbI9T3hVi0A/note_3.0-zh-cn.png)       
        
 此授权策略仅在拖拽场景下生效，其他场景不生效。
       
@@ -666,18 +666,18 @@ let types = unifiedData.getTypes();
 function parseSummary(summary: unifiedDataChannel.Summary) {
   let summaryRecord = summary.summary as Record<string, number>;
   if (summaryRecord) {
-    for (let item of Object.entries(summaryRecord)) {
+    Object.entries(summaryRecord).forEach((item) => {
       if (item && item.length <= 1) {
-        continue;
+        return;
       }
       let summaryStr: string = String(item[1]);
       let info: string[] = summaryStr.split(",");
       if (info.length <= 1) {
-        continue;
+        return;
       }
       let key: string = info[0];
       let value: string = info[1];
-    }
+    });
   }
   let overviewRecord = summary.overview as Record<string, number>;
   let totalSize = summary.totalSize;
@@ -1013,19 +1013,18 @@ record.addEntry(uniformTypeDescriptor.UniformDataType.FILE_URI, fileUri);
 unifiedData.addRecord(record);
 
 let records = unifiedData.getRecords();
-for (let i = 0; i < records.length; i++) {
-  let unifiedDataRecord = records[i] as unifiedDataChannel.UnifiedRecord;
+records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
   let fileUriRead: uniformDataStruct.FileUri =
-    unifiedDataRecord.getEntry(uniformTypeDescriptor.UniformDataType.FILE_URI) as uniformDataStruct.FileUri;
+    record.getEntry(uniformTypeDescriptor.UniformDataType.FILE_URI) as uniformDataStruct.FileUri;
   if (fileUriRead != undefined) {
     console.info(`oriUri: ${fileUriRead.oriUri}`);
   }
   let formRead =
-    unifiedDataRecord.getEntry(uniformTypeDescriptor.UniformDataType.OPENHARMONY_FORM) as uniformDataStruct.Form;
+    record.getEntry(uniformTypeDescriptor.UniformDataType.OPENHARMONY_FORM) as uniformDataStruct.Form;
   if (formRead != undefined) {
     console.info(`formName: ${formRead.formName}`);
   }
-}
+});
 ```
     
     
@@ -1085,9 +1084,8 @@ record.addEntry(uniformTypeDescriptor.UniformDataType.FILE_URI, fileUri);
 unifiedData.addRecord(record);
 
 let records = unifiedData.getRecords();
-for (let i = 0; i < records.length; i++) {
-  let unifiedDataRecord = records[i] as unifiedDataChannel.UnifiedRecord;
-  let entries : Record<string, unifiedDataChannel.ValueType> = unifiedDataRecord.getEntries();
+records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
+  let entries : Record<string, unifiedDataChannel.ValueType> = record.getEntries();
   let formRead : uniformDataStruct.Form = entries[uniformTypeDescriptor.UniformDataType.OPENHARMONY_FORM] as uniformDataStruct.Form;
   if (formRead != undefined) {
     console.info(`formName: ${formRead.formName}`);
@@ -1096,7 +1094,7 @@ for (let i = 0; i < records.length; i++) {
   if (fileUriRead != undefined) {
     console.info(`oriUri: ${fileUriRead.oriUri}`);
   }
-}
+});
 ```
     
     
@@ -1156,13 +1154,12 @@ record.addEntry(uniformTypeDescriptor.UniformDataType.FILE_URI, fileUri);
 unifiedData.addRecord(record);
 
 let records = unifiedData.getRecords();
-for (let i = 0; i < records.length; i++) {
-  let unifiedDataRecord = records[i] as unifiedDataChannel.UnifiedRecord;
-  let types: Array<string> = unifiedDataRecord.getTypes();
+records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
+  let types: Array<string> = record.getTypes();
   if (types.includes(uniformTypeDescriptor.UniformDataType.OPENHARMONY_FORM)) {
     console.info(`Types include: ${uniformTypeDescriptor.UniformDataType.OPENHARMONY_FORM}`);
   }
-};
+});
 ```
     
     
@@ -1696,9 +1693,9 @@ image.createPixelMap(color, opts, (error, pixelMap) => {
 
     // 从unifiedData中读取pixelMap类型的record
     let records = unifiedData.getRecords();
-    for (let i = 0; i < records.length; i++) {
-      if (records[i].getType() === uniformTypeDescriptor.UniformDataType.OPENHARMONY_PIXEL_MAP) {
-        let pixelMapRecord = records[i] as unifiedDataChannel.SystemDefinedPixelMap;
+    records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
+      if (record.getType() === uniformTypeDescriptor.UniformDataType.OPENHARMONY_PIXEL_MAP) {
+        let pixelMapRecord = record as unifiedDataChannel.SystemDefinedPixelMap;
         let newArrayBuf = pixelMapRecord.rawData.buffer;
         pixelMap.writeBufferToPixels(newArrayBuf).then(() => {
           console.info('Succeeded in writing data from buffer to a pixelMap');
@@ -1706,7 +1703,7 @@ image.createPixelMap(color, opts, (error, pixelMap) => {
           console.error(`Failed to write data from a buffer to a PixelMap. code is ${error.code}, message is ${error.message}`);
         })
       }
-    }
+    });
   }
 })
 ```
@@ -2528,16 +2525,16 @@ try {
   unifiedDataChannel.queryData(options, (err, data) => {
     if (err === undefined) {
       console.info(`Succeeded in querying data. size = ${data.length}`);
-      for (let i = 0; i < data.length; i++) {
-        let records = data[i].getRecords();
-        for (let j = 0; j < records.length; j++) {
-          if (records[j].getTypes().includes(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT)) {
+      data.forEach((dataItem: unifiedDataChannel.UnifiedData, index: number) => {
+        let records = dataItem.getRecords();
+        records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
+          if (record.getTypes().includes(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT)) {
             let text =
-              records[j].getEntry(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) as uniformDataStruct.PlainText;
-            console.info(`${i + 1}.${text.textContent}`);
+              record.getEntry(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) as uniformDataStruct.PlainText;
+            console.info(`${index + 1}.${text.textContent}`);
           }
-        }
-      }
+        });
+      });
     } else {
       console.error(`Failed to query data. code is ${err.code}, message is ${err.message}`);
     }
@@ -2613,16 +2610,16 @@ let options: unifiedDataChannel.Options = {
 try {
   unifiedDataChannel.queryData(options).then((data) => {
     console.info(`Succeeded in querying data. size = ${data.length}`);
-    for (let i = 0; i < data.length; i++) {
-      let records = data[i].getRecords();
-      for (let j = 0; j < records.length; j++) {
-        if (records[j].getTypes().includes(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT)) {
+    data.forEach((dataItem: unifiedDataChannel.UnifiedData, index: number) => {
+      let records = dataItem.getRecords();
+      records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
+        if (record.getTypes().includes(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT)) {
           let text =
-            records[j].getEntry(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) as uniformDataStruct.PlainText;
-          console.info(`${i + 1}.${text.textContent}`);
+            record.getEntry(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) as uniformDataStruct.PlainText;
+          console.info(`${index + 1}.${text.textContent}`);
         }
-      }
-    }
+      });
+    });
   }).catch((err: BusinessError) => {
     console.error(`Failed to query data. code is ${err.code}, message is ${err.message}`);
   });
@@ -2690,16 +2687,16 @@ try {
   unifiedDataChannel.deleteData(options, (err, data) => {
     if (err === undefined) {
       console.info(`Succeeded in deleting data. size = ${data.length}`);
-      for (let i = 0; i < data.length; i++) {
-        let records = data[i].getRecords();
-        for (let j = 0; j < records.length; j++) {
-          if (records[j].getTypes().includes(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT)) {
+      data.forEach((dataItem: unifiedDataChannel.UnifiedData, index: number) => {
+        let records = dataItem.getRecords();
+        records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
+          if (record.getTypes().includes(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT)) {
             let text =
-              records[j].getEntry(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) as uniformDataStruct.PlainText;
-            console.info(`${i + 1}.${text.textContent}`);
+              record.getEntry(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) as uniformDataStruct.PlainText;
+            console.info(`${index + 1}.${text.textContent}`);
           }
-        }
-      }
+        });
+      });
     } else {
       console.error(`Failed to delete data. code is ${err.code}, message is ${err.message}`);
     }
@@ -2775,16 +2772,16 @@ let options: unifiedDataChannel.Options = {
 try {
   unifiedDataChannel.deleteData(options).then((data) => {
     console.info(`Succeeded in deleting data. size = ${data.length}`);
-    for (let i = 0; i < data.length; i++) {
-      let records = data[i].getRecords();
-      for (let j = 0; j < records.length; j++) {
-        if (records[j].getTypes().includes(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT)) {
+    data.forEach((dataItem: unifiedDataChannel.UnifiedData, index: number) => {
+      let records = dataItem.getRecords();
+      records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
+        if (record.getTypes().includes(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT)) {
           let text =
-            records[j].getEntry(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) as uniformDataStruct.PlainText;
-          console.info(`${i + 1}.${text.textContent}`);
+            record.getEntry(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) as uniformDataStruct.PlainText;
+          console.info(`${index + 1}.${text.textContent}`);
         }
-      }
-    }
+      });
+    });
   }).catch((err: BusinessError) => {
     console.error(`Failed to delete data. code is ${err.code}, message is ${err.message}`);
   });

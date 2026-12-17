@@ -10,7 +10,7 @@ sensor 模块是传感器数据访问的统一接口，定义了设备上各类�
     
 当应用需要感知设备运动状态（如摇一摇、翻转）、检测环境条件（如自动调节屏幕亮度、测量气压估算海拔）、获取设备方向（如指南针导航）、监测健康数据（如心率计步）时，应使用本模块订阅对应传感器数据。当需要进行传感器数据相关的数学变换和计算时，应使用传感器算法接口。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/LvZNilXbSIK1qisJZCP5RQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/W2pajMXqTDCv5zygDMjbeg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。订阅前可使用[getSingleSensor](#sensorgetsinglesensor9)接口获取该传感器的信息，获取该传感器信息成功时可正常订阅传感器，异常情况详见[getSingleSensor](#sensorgetsinglesensor9)错误码说明，具体使用方法可参考[指南开发步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/sensor-guidelines#开发步骤)；订阅传感器数据时确保on订阅和off取消订阅成对出现。
      
@@ -1014,7 +1014,7 @@ on(type: SensorId.ORIENTATION, callback: Callback<OrientationResponse>, options?
      
 订阅方向传感器数据。使用callback异步回调。方向传感器用于测量设备绕Z轴旋转的角度(alpha)、绕X轴旋转的角度(beta)和绕Y轴旋转的角度(gamma)，适用于屏幕旋转、指南针、姿态感知等场景。调用后，系统会按设定频率通过callback持续上报方向数据。调用本接口的应用或服务可以通过提示用户使用8字校准法来提高应用获取的方向传感器的精度，此传感器理论误差正负5度，具体的精度根据不同的驱动及算法实现可能存在差异。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/cCFd_XPNSUOvTp5CkB1P6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Jn9pHtI3SsGPa4bZ0c1CLg/note_3.0-zh-cn.png)       
        
 调用本接口的应用或服务可以通过提示用户使用8字校准法来提高应用获取的方向传感器的精度，此传感器理论误差正负5度，具体的精度根据不同的驱动及算法实现可能存在差异。
       
@@ -1084,7 +1084,7 @@ on(type: SensorId.PEDOMETER, callback: Callback<PedometerResponse>, options?: Op
      
 订阅计步器传感器数据。使用callback异步回调。计步器传感器用于统计用户的步行步数，适用于运动追踪、健康管理等场景。计步传感器数据上报有一定延迟，延迟时间由具体的实现产品决定。调用后，系统会按设定频率通过callback持续上报步数数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/GnlciN-LRwSmiVAGB7R5eQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/F1GAbg4qRFCq0Dpo_-OLHQ/note_3.0-zh-cn.png)       
        
 计步器传感器数据仅在设备重启时清零，不会每天清零，重启前上报的步数数据为累加值。
       
@@ -2355,7 +2355,7 @@ once(type: SensorId.PEDOMETER, callback: Callback<PedometerResponse>): void
      
 获取一次计步器传感器数据。计步传感器数据上报有一定延迟，延迟时间由具体的实现产品决定。适用于仅需一次性获取当前步数的场景。调用后，callback仅触发一次，自动取消订阅。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/uYcurKtYTamBubXta5YzQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/b14Gt7yETsaneWbO8soGzA/note_3.0-zh-cn.png)       
        
 计步器传感器数据仅在设备重启时清零，不会每天清零，重启前上报的步数数据为累加值。
       
@@ -7715,7 +7715,7 @@ try {
   }
 } catch(error) {
     let e: BusinessError = error as BusinessError;
-    console.error(`Failed to get singleSensor . Code: ${e.code}, message: ${e.message}`);
+    console.error(`Failed to get list of sensors. Code: ${e.code}, message: ${e.message}`);
 }
 ```
     
@@ -7753,7 +7753,11 @@ getSingleSensor(type: SensorId, callback: AsyncCallback<Sensor>): void
         
           | 14500101          | Service exception.Possible causes:1. Sensor hdf service exception;2. Sensor service ipc exception;3. Sensor data channel exception.        
         
-          | 14500102          | The sensor is not supported by the device. [since 12]        
+          | 14500102          |           
+The sensor is not supported by the device.
+          
+适用版本：12+
+                 
              
      
      
@@ -7828,7 +7832,11 @@ getSingleSensor(type: SensorId): Promise<Sensor>
         
           | 14500101          | Service exception.Possible causes:1. Sensor hdf service exception;2. Sensor service ipc exception;3. Sensor data channel exception.        
         
-          | 14500102          | The sensor is not supported by the device. [since 12]        
+          | 14500102          |           
+The sensor is not supported by the device.
+          
+适用版本：12+
+                 
              
      
      
@@ -8679,7 +8687,7 @@ on(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback: Callback<Acceleromet
      
 监听加速度传感器的数据变化。使用callback异步回调。适用于需要感知设备运动状态、实现屏幕旋转或游戏操控的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/li5vSn7gQpmHr1-0W0FYwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/tNnVD3APRj2bonh1mJMJCA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.ACCELEROMETER](#sensoronsensoridaccelerometer9)替代。
       
@@ -8725,7 +8733,7 @@ on(type: SensorType.SENSOR_TYPE_ID_LINEAR_ACCELERATION,callback:Callback<LinearA
      
 监听线性加速度传感器的数据变化。使用callback异步回调。适用于需要获取排除重力影响的线性加速度数据的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/uCXNeKlDR0-SHi97Cmso_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/gk1TnjSSQKe4yFH6cpnnpw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.LINEAR_ACCELEROMETER](#sensoronsensoridlinear_accelerometer9)替代。
       
@@ -8757,7 +8765,7 @@ on(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER_UNCALIBRATED,callback: Callback
      
 监听未校准加速度传感器的数据变化。使用callback异步回调。适用于需要获取包含偏差校准数据的加速度原始数据的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/TGSn7KlOQVqOlpmuF9LNDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/8JVfYlWkRSCILMITBOiAMw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.ACCELEROMETER_UNCALIBRATED](#sensoronsensoridaccelerometer_uncalibrated9)替代。
       
@@ -8806,7 +8814,7 @@ on(type: SensorType.SENSOR_TYPE_ID_GRAVITY, callback: Callback<GravityResponse>,
      
 监听重力传感器的数据变化。使用callback异步回调。适用于需要感知设备重力方向的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/zEAGjrLMSYupzp88vrH_wg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/7uZT0bwtQNyMiu2xzThBzA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.GRAVITY](#sensoronsensoridgravity9)替代。
       
@@ -8850,7 +8858,7 @@ on(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback: Callback<GyroscopeRespon
      
 监听陀螺仪传感器的数据变化。使用callback异步回调。适用于需要感知设备旋转角速度的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/swAH08HiTgCEIXbo20V5Rw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/TWS0VeNoQYO5mkt669e0Gw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.GYROSCOPE](#sensoronsensoridgyroscope9)替代。
       
@@ -8896,7 +8904,7 @@ on(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE_UNCALIBRATED,callback:Callback<Gyro
      
 监听未校准陀螺仪传感器的数据变化。使用callback异步回调。适用于需要获取包含偏差校准数据的陀螺仪原始数据的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/qc52461SQpKypHXrjAxOGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/sy94i44gTT-UYfgL8563kw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.GYROSCOPE_UNCALIBRATED](#sensoronsensoridgyroscope_uncalibrated9)替代。
       
@@ -8945,7 +8953,7 @@ on(type: SensorType.SENSOR_TYPE_ID_SIGNIFICANT_MOTION, callback: Callback<Signif
      
 监听有效运动传感器数据变化。使用callback异步回调。适用于需要检测设备是否有显著运动的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/cHACA5zAT6qmT9hTiKQHMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/oPdMIQOgTlatuXkelV_b8A/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.SIGNIFICANT_MOTION](#sensoronsensoridsignificant_motion9)替代。
       
@@ -8987,7 +8995,7 @@ on(type: SensorType.SENSOR_TYPE_ID_PEDOMETER_DETECTION, callback: Callback<Pedom
      
 监听计步检测传感器的数据变化。使用callback异步回调。适用于需要检测用户是否在行走的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/7u9BH1zyQTuofJk9wSmFow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/txCPwhDATgyNpHmo3QO-EA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.PEDOMETER_DETECTION](#sensoronsensoridpedometer_detection9)替代。
       
@@ -9031,7 +9039,7 @@ on(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback: Callback<PedometerRespon
      
 监听计步传感器的数据变化。使用callback异步回调。适用于需要获取用户步数数据的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/i1wNDhsYRuSt3hVt7OV6fw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/LD4rKO-bT8CGLEeGt2j9Vg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.PEDOMETER](#sensoronsensoridpedometer9)替代。
       
@@ -9075,7 +9083,7 @@ on(type: SensorType.SENSOR_TYPE_ID_AMBIENT_TEMPERATURE, callback:Callback<Ambien
      
 监听环境温度传感器的数据变化。使用callback异步回调。适用于需要感知环境温度的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/aOx-aeA_SF2gdtfyOqj77w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/r6rGd3b0RoCC_WTX3o40YA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.AMBIENT_TEMPERATURE](#sensoronsensoridambient_temperature9)替代。
       
@@ -9117,7 +9125,7 @@ on(type: SensorType.SENSOR_TYPE_ID_MAGNETIC_FIELD, callback: Callback<MagneticFi
      
 监听磁场传感器的数据变化。使用callback异步回调。适用于需要感知设备周围磁场强度与方向的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/1cLDbcuJT7Our7VBtS6c3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ZEPt8o3JTCihq3qY1oS9qg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.MAGNETIC_FIELD](#sensoronsensoridmagnetic_field9)替代。
       
@@ -9161,7 +9169,7 @@ on(type: SensorType.SENSOR_TYPE_ID_MAGNETIC_FIELD_UNCALIBRATED, callback: Callba
      
 监听未校准磁场传感器的数据变化。使用callback异步回调。适用于需要获取包含偏差校准数据的磁场原始数据的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/I5ZBPy3pRpukXVpvEjxmyQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/pCk_t8RETDewScRRJn45lg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.MAGNETIC_FIELD_UNCALIBRATED](#sensoronsensoridmagnetic_field_uncalibrated9)替代。
       
@@ -9208,7 +9216,7 @@ on(type: SensorType.SENSOR_TYPE_ID_PROXIMITY, callback: Callback<ProximityRespon
      
 监听接近光传感器的数据变化。使用callback异步回调。适用于需要感知设备前方是否有物体靠近的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/DPGp1rZiRNeBkfbCJktiJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/I9_kLJeERsej1VcSwTFyvg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.PROXIMITY](#sensoronsensoridproximity9)替代。
       
@@ -9250,7 +9258,7 @@ on(type: SensorType.SENSOR_TYPE_ID_HUMIDITY, callback: Callback<HumidityResponse
      
 监听湿度传感器的数据变化。使用callback异步回调。适用于需要感知环境湿度的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/u13jbZuLR7exSBWfycTOgQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/D6JCG7SWRC2-nv0zUgk7Vw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.HUMIDITY](#sensoronsensoridhumidity9)替代。
       
@@ -9292,7 +9300,7 @@ on(type: SensorType.SENSOR_TYPE_ID_BAROMETER, callback: Callback<BarometerRespon
      
 监听气压计传感器的数据变化。使用callback异步回调。适用于需要感知环境气压的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/xusyV_CJTRKROQS5uFFcdw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/G-DJj78ES0GEF4wzpAEFmQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.BAROMETER](#sensoronsensoridbarometer9)替代。
       
@@ -9334,7 +9342,7 @@ on(type: SensorType.SENSOR_TYPE_ID_HALL, callback: Callback<HallResponse>, optio
      
 监听霍尔传感器的数据变化。使用callback异步回调。适用于需要检测设备翻盖或磁铁状态的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/EsmOOpckRcGI02LS6U8Nkg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/U8DgvHcvR3mOAyJ8a9Xz3w/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.HALL](#sensoronsensoridhall9)替代。
       
@@ -9376,7 +9384,7 @@ on(type: SensorType.SENSOR_TYPE_ID_AMBIENT_LIGHT, callback: Callback<LightRespon
      
 监听环境光传感器的数据变化。使用callback异步回调。适用于需要感知环境光照强度的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/zEbYptm8QF-DKZCmTIn-aQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Qq6HPUxORIqeIqY5BZFxCA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.AMBIENT_LIGHT](#sensoronsensoridambient_light9)替代。
       
@@ -9418,7 +9426,7 @@ on(type: SensorType.SENSOR_TYPE_ID_ORIENTATION, callback: Callback<OrientationRe
      
 监听方向传感器的数据变化。使用callback异步回调。适用于需要感知设备姿态方向的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/gxxVtdaNRaCc8v1Jmem8ow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/QAIqK53GTUmMXVcjAIjOdA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.ORIENTATION](#sensoronsensoridorientation9)替代。
       
@@ -9462,7 +9470,7 @@ on(type: SensorType.SENSOR_TYPE_ID_HEART_RATE, callback: Callback<HeartRateRespo
      
 监听心率传感器的数据变化。使用callback异步回调。适用于需要获取用户心率数据的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/fvgKTM_IRWGKP_eNGWy_uQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/fZXZpetqTdKCqvNLWQn_tA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.HEART_RATE](#sensoronsensoridheart_rate9)替代。
       
@@ -9494,7 +9502,7 @@ on(type: SensorType.SENSOR_TYPE_ID_ROTATION_VECTOR, callback: Callback<RotationV
      
 监听旋转矢量传感器的数据变化。使用callback异步回调。适用于需要感知设备三维空间旋转状态的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/iIBoXdNKSdORt6KRI58BoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nWgV5NzfRQyv7QgU8u0weA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.ROTATION_VECTOR](#sensoronsensoridrotation_vector9)替代。
       
@@ -9539,7 +9547,7 @@ on(type: SensorType.SENSOR_TYPE_ID_WEAR_DETECTION, callback: Callback<WearDetect
      
 监听所佩戴的检测传感器的数据变化。使用callback异步回调。适用于需要检测设备是否被佩戴的场景。如果多次调用该接口，仅最后一次调用生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GrG1RmmIT5iEnXKluRiQFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/MJyDoXYQSXetHEtWWeyG2Q/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.on.WEAR_DETECTION](#sensoronsensoridwear_detection9)替代。
       
@@ -9581,7 +9589,7 @@ once(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback: Callback<Accelerom
      
 监听加速度传感器的数据变化一次。适用于仅需一次性获取当前加速度数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/6qHuuPsNTcuUHlFSyaTj8g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/nB-QEpgIT0OkY2dRxO6-7g/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.ACCELEROMETER](#sensoroncesensoridaccelerometer9)替代。
       
@@ -9623,7 +9631,7 @@ once(type: SensorType.SENSOR_TYPE_ID_LINEAR_ACCELERATION, callback:Callback<Line
      
 监听线性加速度传感器数据变化一次。适用于仅需一次性获取当前线性加速度数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/XeXC8-q_SZWOFg5P7Dvzcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/zFpSCGgMT9mJA-UCS6AF2Q/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.LINEAR_ACCELEROMETER](#sensoroncesensoridlinear_accelerometer9)替代。
       
@@ -9653,7 +9661,7 @@ once(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER_UNCALIBRATED,callback: Callba
      
 监听未校准加速度传感器的数据变化一次。适用于仅需一次性获取当前未校准加速度数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/D-5NP57CTaakuJ2ozJNQqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/eqW3jYaSQ5WSVqxEXvae4A/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.ACCELEROMETER_UNCALIBRATED](#sensoroncesensoridaccelerometer_uncalibrated9)替代。
       
@@ -9698,7 +9706,7 @@ once(type: SensorType.SENSOR_TYPE_ID_GRAVITY, callback: Callback<GravityResponse
      
 监听重力传感器的数据变化一次。适用于仅需一次性获取当前重力数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/WaJbMuaISlO00iP6VNx-iA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/XAInZbXDS3KjNvwvz9J1xQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.GRAVITY](#sensoroncesensoridgravity9)替代。
       
@@ -9738,7 +9746,7 @@ once(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback: Callback<GyroscopeResp
      
 监听陀螺仪传感器的数据变化一次。适用于仅需一次性获取当前陀螺仪数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/1nqV5SsQTpOYlNhda8xAVA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/gEizYq6DSuiU3b9Nrd4a4A/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.GYROSCOPE](#sensoroncesensoridgyroscope9)替代。
       
@@ -9780,7 +9788,7 @@ once(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE_UNCALIBRATED,callback: Callback<G
      
 监听未校准陀螺仪传感器的数据变化一次。适用于仅需一次性获取当前未校准陀螺仪数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/5GG5tuAiT66Px1nzR6lbVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/Dem87Tp6TNySmt7or6XB5g/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.GYROSCOPE_UNCALIBRATED](#sensoroncesensoridgyroscope_uncalibrated9)替代。
       
@@ -9825,7 +9833,7 @@ once(type: SensorType.SENSOR_TYPE_ID_SIGNIFICANT_MOTION, callback: Callback<Sign
      
 监听有效运动传感器的数据变化一次。适用于仅需一次性获取当前有效运动数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/sChat44RQYG95i9SPloQuw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ZrjxZ8L6QLGSrfMncBfDbA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.SIGNIFICANT_MOTION](#sensoroncesensoridsignificant_motion9)替代。
       
@@ -9863,7 +9871,7 @@ once(type: SensorType.SENSOR_TYPE_ID_PEDOMETER_DETECTION, callback: Callback<Ped
      
 监听计步检测传感器数据变化一次。适用于仅需一次性获取当前计步检测数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/eWfu-qE0S5-jVt5diLLk4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/itQHZ5qgSqGT6N33XCXmpQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.PEDOMETER_DETECTION](#sensoroncesensoridpedometer_detection9)替代。
       
@@ -9903,7 +9911,7 @@ once(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback: Callback<PedometerResp
      
 监听计步器传感器数据变化一次。适用于仅需一次性获取当前计步数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/mRQodZNfRiKCSNopcLO1MQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/7FSIHxmgSXCygB7DQpw5Kw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.PEDOMETER](#sensoroncesensoridpedometer9)替代。
       
@@ -9943,7 +9951,7 @@ once(type: SensorType.SENSOR_TYPE_ID_AMBIENT_TEMPERATURE, callback: Callback<Amb
      
 监听环境温度传感器数据变化一次。适用于仅需一次性获取当前环境温度数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/KrYorKJFRsSotFuLIY8GPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/YG15mbnzTy2gXJ0fCMH-Ig/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.AMBIENT_TEMPERATURE](#sensoroncesensoridambient_temperature9)替代。
       
@@ -9981,7 +9989,7 @@ once(type: SensorType.SENSOR_TYPE_ID_MAGNETIC_FIELD, callback: Callback<Magnetic
      
 监听磁场传感器数据变化一次。适用于仅需一次性获取当前磁场数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SrMq5VYdQFCCAGt98kdGRA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/l12mhy8VTtGkuv3yQVn1Kw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.MAGNETIC_FIELD](#sensoroncesensoridmagnetic_field9)替代。
       
@@ -10021,7 +10029,7 @@ once(type: SensorType.SENSOR_TYPE_ID_MAGNETIC_FIELD_UNCALIBRATED, callback: Call
      
 监听未校准磁场传感器数据变化一次。适用于仅需一次性获取当前未校准磁场数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ziCqF8SCSqiFRYtOjl56IA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ub7Z1gfjTUuQvcjTOna62A/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.MAGNETIC_FIELD_UNCALIBRATED](#sensoroncesensoridmagnetic_field_uncalibrated9)替代。
       
@@ -10064,7 +10072,7 @@ once(type: SensorType.SENSOR_TYPE_ID_PROXIMITY, callback: Callback<ProximityResp
      
 监听接近光传感器数据变化一次。适用于仅需一次性获取当前接近光数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/CEFC_DZ7Qh-D-c2BCNr07g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/K0kmjVHdTASkNfpT7mfvow/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.PROXIMITY](#sensoroncesensoridproximity9)替代。
       
@@ -10103,7 +10111,7 @@ once(type: SensorType.SENSOR_TYPE_ID_HUMIDITY, callback: Callback<HumidityRespon
      
 监听湿度传感器数据变化一次。适用于仅需一次性获取当前湿度数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/JlFZ6qiXTDadOlYhkRzN5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/tEW_EZBSTVKkujhBkJ67Wg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.HUMIDITY](#sensoroncesensoridhumidity9)替代。
       
@@ -10141,7 +10149,7 @@ once(type: SensorType.SENSOR_TYPE_ID_BAROMETER, callback: Callback<BarometerResp
      
 监听气压计传感器数据变化一次。适用于仅需一次性获取当前气压数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/NBDV-rRGQtGtr3CJ9XePTA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/8eac6fiTSnarD1N810PhWQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.BAROMETER](#sensoroncesensoridbarometer9)替代。
       
@@ -10179,7 +10187,7 @@ once(type: SensorType.SENSOR_TYPE_ID_HALL, callback: Callback<HallResponse>): vo
      
 监听霍尔传感器数据变化一次。适用于仅需一次性获取当前霍尔数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/3V_t72QOQRqmc5bw2qhEfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/kOv9LsPISYmBgaMOq3_IeA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.HALL](#sensoroncesensoridhall9)替代。
       
@@ -10217,7 +10225,7 @@ once(type: SensorType.SENSOR_TYPE_ID_AMBIENT_LIGHT, callback: Callback<LightResp
      
 监听环境光传感器数据变化一次。适用于仅需一次性获取当前环境光数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/DXOumAiUS5-rDrEnTXqxzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/rm9BwXX3RruuObbm1f07OA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.AMBIENT_LIGHT](#sensoroncesensoridambient_light9)替代。
       
@@ -10255,7 +10263,7 @@ once(type: SensorType.SENSOR_TYPE_ID_ORIENTATION, callback: Callback<Orientation
      
 监听方向传感器数据变化一次。适用于仅需一次性获取当前方向数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/sZzdhRhWQLO7pOHcuAbL-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/mH1htUAYTgOYDBxgX20nxA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.ORIENTATION](#sensoroncesensoridorientation9)替代。
       
@@ -10295,7 +10303,7 @@ once(type: SensorType.SENSOR_TYPE_ID_ROTATION_VECTOR, callback: Callback<Rotatio
      
 监听旋转矢量传感器数据变化一次。适用于仅需一次性获取当前旋转矢量数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Vb82-e8yTrOQzmme21gU5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/HvqNOxcbTSqvqWTXgOOG1g/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.ROTATION_VECTOR](#sensoroncesensoridrotation_vector9)替代。
       
@@ -10336,7 +10344,7 @@ once(type: SensorType.SENSOR_TYPE_ID_HEART_RATE, callback: Callback<HeartRateRes
      
 监听心率传感器数据变化一次。适用于仅需一次性获取当前心率数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/IBOHHBa2TZmgdI9YR0KmBg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/IJuw1SN3SDOfWHflMDZuVQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.HEART_RATE](#sensoroncesensoridheart_rate9)替代。
       
@@ -10376,7 +10384,7 @@ once(type: SensorType.SENSOR_TYPE_ID_WEAR_DETECTION, callback: Callback<WearDete
      
 监听所佩戴的检测传感器的数据变化一次。适用于仅需一次性获取当前佩戴检测数据的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/fgMgHXFLRYKT82M2C-B0Zw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/SwvMalx-QlqZBsx5v_IOKw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.once.WEAR_DETECTION](#sensoroncesensoridwear_detection9)替代。
       
@@ -10414,7 +10422,7 @@ off(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER, callback?: Callback<Accelerom
      
 取消订阅加速度传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/_SIlSc5TTkWjh4NL1eyIZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/kKeHH396RUOITcRvCwpXQA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.ACCELEROMETER](#sensoroffsensoridaccelerometer9)替代。
       
@@ -10458,7 +10466,7 @@ off(type: SensorType.SENSOR_TYPE_ID_ACCELEROMETER_UNCALIBRATED, callback?: Callb
      
 取消订阅未校准加速度传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/VDo9FduGSmOyvGQYs8k10A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Sx9Zn1pcTeKU78_hq8XPWw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.ACCELEROMETER_UNCALIBRATED](#sensoroffsensoridaccelerometer_uncalibrated9)替代。
       
@@ -10505,7 +10513,7 @@ off(type: SensorType.SENSOR_TYPE_ID_AMBIENT_LIGHT, callback?: Callback<LightResp
      
 取消订阅环境光传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/lOcIEHprQvWCUiwiAqZ8fQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/fcS4CXMiQdOnr7tZYNHTlA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.AMBIENT_LIGHT](#sensoroffsensoridambient_light9)替代。
       
@@ -10545,7 +10553,7 @@ off(type: SensorType.SENSOR_TYPE_ID_AMBIENT_TEMPERATURE, callback?: Callback<Amb
      
 取消订阅环境温度传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/1VODf14MSf2mekliSFKYkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/NwfcsxLcTc2Uvz2J4Dx3Sg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.AMBIENT_TEMPERATURE](#sensoroffsensoridambient_temperature9)替代。
       
@@ -10585,7 +10593,7 @@ off(type: SensorType.SENSOR_TYPE_ID_BAROMETER, callback?: Callback<BarometerResp
      
 取消订阅气压计传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/JqrTTQB9R8mQ9BMhxuqFAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/YRTsj8ICTDmTKevwQ8e6Bg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.BAROMETER](#sensoroffsensoridbarometer9)替代。
       
@@ -10625,7 +10633,7 @@ off(type: SensorType.SENSOR_TYPE_ID_GRAVITY, callback?: Callback<GravityResponse
      
 取消订阅重力传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/VBrjdhBSQXiP4DzzdU-eKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/adWSJNy7RdOH3DJXzX8VjA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.GRAVITY](#sensoroffsensoridgravity9)替代。
       
@@ -10667,7 +10675,7 @@ off(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE, callback?: Callback<GyroscopeResp
      
 取消订阅陀螺仪传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/bopJjsC-SLiNW7Q96RY_gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/vELlBU3NSh6VNujc0tWkNA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.GYROSCOPE](#sensoroffsensoridgyroscope9)替代。
       
@@ -10711,7 +10719,7 @@ off(type: SensorType.SENSOR_TYPE_ID_GYROSCOPE_UNCALIBRATED, callback?: Callback<
      
 取消订阅未校准陀螺仪传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/G1nejIAVTzSGMsMx5zk1Bg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/fJuV1BsqSIWWLfwF8y8qnw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.GYROSCOPE_UNCALIBRATED](#sensoroffsensoridgyroscope_uncalibrated9)替代。
       
@@ -10755,7 +10763,7 @@ off(type: SensorType.SENSOR_TYPE_ID_HALL, callback?: Callback<HallResponse>): vo
      
 取消订阅霍尔传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/N1SktUsdRXuxKrVR5AWlDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/CD_cZEoGTPe5vdWJGKgQ5A/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.HALL](#sensoroffsensoridhall9)替代。
       
@@ -10795,7 +10803,7 @@ off(type: SensorType.SENSOR_TYPE_ID_HEART_RATE, callback?: Callback<HeartRateRes
      
 取消订阅心率传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/EJCf-_OTSz6a1x3vG4UMqA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/0VvhhZUQTIex12Imx6RFGQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.HEART_RATE](#sensoroffsensoridheart_rate9)替代。
       
@@ -10837,7 +10845,7 @@ off(type: SensorType.SENSOR_TYPE_ID_HUMIDITY, callback?: Callback<HumidityRespon
      
 取消订阅湿度传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/9uSah6GfRgqCbRDoQHo4iw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/OhIXq4AnRGaGwU20T8h8qA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.HUMIDITY](#sensoroffsensoridhumidity9)替代。
       
@@ -10877,7 +10885,7 @@ off(type: SensorType.SENSOR_TYPE_ID_LINEAR_ACCELERATION, callback?: Callback<Lin
      
 取消订阅线性加速度传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/onLQ9Xa9SmaoPqP_UuMazA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/HuNTZxGHQ4S1Rt6Am-vKRg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.LINEAR_ACCELEROMETER](#sensoroffsensoridlinear_accelerometer9)替代。
       
@@ -10921,7 +10929,7 @@ off(type: SensorType.SENSOR_TYPE_ID_MAGNETIC_FIELD, callback?: Callback<Magnetic
      
 取消订阅磁场传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/0c4TqogfQUCPKEQnrIJ9_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ybp5a_NQRDGkcHkc3MdzxA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.MAGNETIC_FIELD](#sensoroffsensoridmagnetic_field9)替代。
       
@@ -10963,7 +10971,7 @@ off(type: SensorType.SENSOR_TYPE_ID_MAGNETIC_FIELD_UNCALIBRATED, callback?: Call
      
 取消订阅未校准磁场传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/TxLOPi8QTW-NUHXuGoS2MA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/kkMq0-UeRcCr0SZFGg6rzQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.MAGNETIC_FIELD_UNCALIBRATED](#sensoroffsensoridmagnetic_field_uncalibrated9)替代。
       
@@ -11008,7 +11016,7 @@ off(type: SensorType.SENSOR_TYPE_ID_ORIENTATION, callback?: Callback<Orientation
      
 取消订阅方向传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/xbiRYvO0Q7yMSikPWhzTmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/CRSeDYK2RnOHVjxbcYFb1w/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.ORIENTATION](#sensoroffsensoridorientation9)替代。
       
@@ -11050,7 +11058,7 @@ off(type: SensorType.SENSOR_TYPE_ID_PEDOMETER, callback?: Callback<PedometerResp
      
 取消订阅计步传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/8YWBz64ERAKVWiXgteTsBA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/pp1wd2V7RdyVoFHAVr3_rA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.PEDOMETER](#sensoroffsensoridpedometer9)替代。
       
@@ -11092,7 +11100,7 @@ off(type: SensorType.SENSOR_TYPE_ID_PEDOMETER_DETECTION, callback?: Callback<Ped
      
 取消订阅计步检测传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/IRmuGpIEQ5SZF1NwFwSKhA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/tq-bE6YqQpqWHXqnpR5THw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.PEDOMETER_DETECTION](#sensoroffsensoridpedometer_detection9)替代。
       
@@ -11134,7 +11142,7 @@ off(type: SensorType.SENSOR_TYPE_ID_PROXIMITY, callback?: Callback<ProximityResp
      
 取消订阅接近光传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Zz7bRTMBR4SEAONtDsQ-Ug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/Sw-ZU7-7Qbycj6TZQ1tCCQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.PROXIMITY](#sensoroffsensoridproximity9)替代。
       
@@ -11174,7 +11182,7 @@ off(type: SensorType.SENSOR_TYPE_ID_ROTATION_VECTOR, callback?: Callback<Rotatio
      
 取消订阅旋转矢量传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/8P6BiVJXTbSfm0YKRCqSwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/dklcWvIZTwWiBdrw5sCmOA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.ROTATION_VECTOR](#sensoroffsensoridrotation_vector9)替代。
       
@@ -11217,7 +11225,7 @@ off(type: SensorType.SENSOR_TYPE_ID_SIGNIFICANT_MOTION, callback?: Callback<Sign
      
 取消订阅有效运动传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/DxUnyIowTQyCVY5Fy82f_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/WysdVBWyR9qp9GIw8kihjg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.SIGNIFICANT_MOTION](#sensoroffsensoridsignificant_motion9)替代。
       
@@ -11257,7 +11265,7 @@ off(type: SensorType.SENSOR_TYPE_ID_WEAR_DETECTION, callback?: Callback<WearDete
      
 取消订阅佩戴检测传感器数据。off取消订阅必须与on订阅成对出现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/b1lpHKuHS-ul3PZTSJ8HiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/S_8QXQHkTBmhSYQ0o3UAeg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.off.WEAR_DETECTION](#sensoroffsensoridwear_detection9)替代。
       
@@ -11297,7 +11305,7 @@ transformCoordinateSystem(inRotationVector: Array<number>, coordinates: Coordina
      
 旋转提供的旋转矩阵，使其可以以不同的方式表示坐标系。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ntKFOfSOSSiDjYERNvn_gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/hhA4BIo5RheP58ynv0AwZA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.transformRotationMatrix](#sensortransformrotationmatrix9)替代。
       
@@ -11346,7 +11354,7 @@ transformCoordinateSystem(inRotationVector: Array<number>, coordinates: Coordina
      
 旋转提供的旋转矩阵，使其可以以不同的方式表示坐标系。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/EJyR5InHRX-Gpu9pJHJoAg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Ue57mOd4SLCZ26NN5wUhZg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.transformRotationMatrix](#sensortransformrotationmatrix9-1)替代。
       
@@ -11401,7 +11409,7 @@ getGeomagneticField(locationOptions: LocationOptions, timeMillis: number, callba
      
 获取地球上特定位置的地磁场。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/RWU6McpKTZS4K13vyTPWSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/KuO3ptFYSZCidij_2diK7A/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getGeomagneticInfo](#sensorgetgeomagneticinfo9)替代。
       
@@ -11449,7 +11457,7 @@ getGeomagneticField(locationOptions: LocationOptions, timeMillis: number): Promi
      
 获取地球上特定位置的地磁场。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/uBv_2PwxSFGmdgAhmJiqxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/VIrtV9ORSCmOlGu6CcypFA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getGeomagneticInfo](#sensorgetgeomagneticinfo9-1)替代。
       
@@ -11503,7 +11511,7 @@ getAltitude(seaPressure: number, currentPressure: number, callback: AsyncCallbac
      
 根据气压值获取设备所在的海拔高度。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NPjo3rVKQMOLrDP4n2uqmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/qSHQwsc_Qsi0o_PDwUfaKw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getDeviceAltitude](#sensorgetdevicealtitude9)替代。
       
@@ -11548,7 +11556,7 @@ getAltitude(seaPressure: number, currentPressure: number): Promise<number>
      
 根据气压值获取设备所在的海拔高度。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/GmNGkxcORH2YsKI78rHf5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/_H9N-7jkScGh3Hf3hwkCIQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getDeviceAltitude](#sensorgetdevicealtitude9-1)替代。
       
@@ -11600,7 +11608,7 @@ getGeomagneticDip(inclinationMatrix: Array<number>, callback: AsyncCallback<numb
      
 根据倾斜矩阵计算地磁倾斜角。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Q6ZkCsm5TsW9LeAMNz-few/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/XfwR-usVQquqLW8ce3nqvQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getInclination](#sensorgetinclination9)替代。
       
@@ -11643,7 +11651,7 @@ getGeomagneticDip(inclinationMatrix: Array<number>): Promise<number>
      
 根据倾斜矩阵计算地磁倾斜角。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/fDRbIPdyTgW_MP8bLSzwBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/c34FQoPiRr-QATjKkf46fw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getInclination](#sensorgetinclination9-1)替代。
       
@@ -11693,7 +11701,7 @@ getAngleModify(currentRotationMatrix: Array<number>, preRotationMatrix: Array<nu
      
 获取两个旋转矩阵之间的角度变化。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/jYkAiMX3QAiCRD_e6tPEng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/mDLi3uijQ5GjzVDHzWkd4Q/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getAngleVariation](#sensorgetanglevariation9)替代。
       
@@ -11741,7 +11749,7 @@ getAngleModify(currentRotationMatrix: Array<number>, preRotationMatrix: Array<nu
      
 获取两个旋转矩阵之间的角度变化。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/7ZKymZ7KQXif8czhshTDoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/506M4oDNQH2Z7udtJ9UIzA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getAngleVariation](#sensorgetanglevariation9-1)替代。
       
@@ -11797,7 +11805,7 @@ createRotationMatrix(rotationVector: Array<number>, callback: AsyncCallback<Arra
      
 将旋转矢量转换为旋转矩阵。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/QOANDPdmS8-2UDfPXTgsIw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/3ns92TXqQ66PMmjaRAW2dQ/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getRotationMatrix](#sensorgetrotationmatrix9)替代。
       
@@ -11843,7 +11851,7 @@ createRotationMatrix(rotationVector: Array<number>): Promise<Array<number>>
      
 将旋转矢量转换为旋转矩阵。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/aw5DJD-nThK7vAvOcFyU_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/2WgIBI5NRQqbvJRet6yO-Q/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getRotationMatrix](#sensorgetrotationmatrix9-1)替代。
       
@@ -11896,7 +11904,7 @@ createQuaternion(rotationVector: Array<number>, callback: AsyncCallback<Array<nu
      
 将旋转矢量转换为四元数。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/1-tWF_KvTUeDHnPqSo2Hmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/yhcKXNqbSpy17RiOD_PuKA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getQuaternion](#sensorgetquaternion9)替代。
       
@@ -11942,7 +11950,7 @@ createQuaternion(rotationVector: Array<number>): Promise<Array<number>>
      
 将旋转矢量转换为四元数。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Xw6ZEJFQR--i0XjCj8Uedg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/PFujEjJnRNifa56H8X6fTw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getQuaternion](#sensorgetquaternion9-1)替代。
       
@@ -11995,7 +12003,7 @@ getDirection(rotationMatrix: Array<number>, callback: AsyncCallback<Array<number
      
 根据旋转矩阵计算设备的方向。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/KXW_Z7OCRkOKnS36sr0HkQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Xcvhp6j4SVedkftwKLUMbg/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getOrientation](#sensorgetorientation9)替代。
       
@@ -12041,7 +12049,7 @@ getDirection(rotationMatrix: Array<number>): Promise<Array<number>>
      
 根据旋转矩阵计算设备的方向。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ZzWpVN67TgybZjLv-fkA3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/UHFXqZJFTpOLNy-SQgJZXA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getOrientation](#sensorgetorientation9-1)替代。
       
@@ -12094,7 +12102,7 @@ createRotationMatrix(gravity: Array<number>, geomagnetic: Array<number>, callbac
      
 根据重力矢量和地磁矢量计算旋转矩阵。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/NCYHJZTrTHiHVSleMfdvyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/eh4NTRa3TvifdPuQVVcc9g/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getRotationMatrix](#sensorgetrotationmatrix9-2)替代。
       
@@ -12140,7 +12148,7 @@ createRotationMatrix(gravity: Array<number>, geomagnetic: Array<number>): Promis
      
 根据重力矢量和地磁矢量计算旋转矩阵。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/a2Vy822RR6GuQ_Xq9YSb3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/XBP33-kRSJWV31I77nIyxA/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.getRotationMatrix](#sensorgetrotationmatrix9-3)替代。
       
@@ -12190,7 +12198,7 @@ promise.then((data: sensor.RotationMatrixResponse) => {
      
 表示要订阅或取消订阅的传感器类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/hgbDEoO0ReibMJXbHAoFjg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/HNG_j3HqTEiOvgPDjXDmKw/note_3.0-zh-cn.png)       
        
 从API version 8 开始支持，从API version 9 开始废弃，建议使用[sensor.SensorId](#sensorid9)替代。
       

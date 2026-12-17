@@ -21,7 +21,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/9lSWOm5KT1yF8efDxnzu4A/zh-cn_image_0000002797058336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/o7BSF8u2RgqolkZBGStsJw/zh-cn_image_0000002834468337.png)
      
 流程说明：
      
@@ -41,7 +41,7 @@
 -        
 []()[]()应用服务器发送DeviceVerify Rest请求到Device Security服务器，对该设备的标记状态（如是否已领取优惠券）进行查询（getDeviceStatus接口）和更新（setDeviceStatus接口）等操作。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/oeUfPD60SRe5JCqebD3G_Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/00N4oTdtSVaD7GOk7PZL_g/note_3.0-zh-cn.png)         
          
 Device Security服务器为每个设备的每个应用提供了2个bit的状态存储和查询能力，这2个bit的具体含义由应用自行定义。
          
@@ -95,7 +95,7 @@ Device Security服务器为每个设备的每个应用提供了2个bit的状态�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/JVxJLsudQLOuTOoMun1WNg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_BF1Wna0RieRraHj8nxz5Q/caution_3.0-zh-cn.png)       
        
 当getDeviceToken接口由于网络不稳定或其他原因无法获取到DeviceToken时，应用需要考虑异常处理方案，避免出现应用依赖DeviceToken的基本功能不可用。例如应用重新调用getDeviceToken接口或采用其他风控因子进行判断。
       
@@ -109,7 +109,7 @@ Device Security服务器为每个设备的每个应用提供了2个bit的状态�
      []()[]()     
 #### [h2]客户端开发
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/bmBSF6NLSVeJed_3NU0fEw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/bH5hnbrYRjisCQHlOneK_g/note_3.0-zh-cn.png)       
        
 请确保已打开[“应用设备状态检测”开关](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-activateservice)并[申请调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)。
       
@@ -146,7 +146,7 @@ try {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/e7bhQR57Sy2qGJxRoyZiOw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/OzEehfW6TWuvfrDrWxBDBA/note_3.0-zh-cn.png)         
          
 deviceToken由Device Security Kit加密生成，每次调用生成Token均不一样，有效期1小时。
         
@@ -316,7 +316,7 @@ public class DeviceTokenServer {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/wzn2DsAkS4GRH6cHAFwRnw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/_GIk6u4mScmGJHZ2wbnZuQ/note_3.0-zh-cn.png)       
        
         
 -          

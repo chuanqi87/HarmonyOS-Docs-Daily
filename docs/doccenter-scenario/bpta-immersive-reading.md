@@ -180,25 +180,25 @@ Slider、Text
  | 
 顶部导航栏、底部页签栏沉浸光感
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/qjLpal3iRT-uKOLayNdt5g/zh-cn_image_0000002794335942.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/AzkDGEgISUaVjQHCdCz_IQ/zh-cn_image_0000002807107576.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/bqxQ3YigQcmkmPaKpSW-XA/zh-cn_image_0000002823495947.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/iuhk7DIbRx-aQhWtUofehA/zh-cn_image_0000002835547343.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/j9lSnAlHSsyU2Epke8UdHg/zh-cn_image_0000002823495949.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/EcL69XYyRXSzTMtG_2sYiw/zh-cn_image_0000002807107640.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Zm3qJVC0TB-n5UuCYF3kvw/zh-cn_image_0000002823255929.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/7tWnnEtVT86v5-6aP626Eg/zh-cn_image_0000002835387389.png)
   
  
  | 
 底部页签栏滑动隐藏
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Efc7CDnMQg2PnQGJVMuklg/zh-cn_image_0000002795015954.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/RPZfp4tPTBuNiGttVtW0GQ/zh-cn_image_0000002835387349.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/etu3c2NkT_yQtrvN7qsnyA/zh-cn_image_0000002794335944.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/0azL9XxiRi-b1H2a_452Sg/zh-cn_image_0000002835387345.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/TKe_r1NBTdySuagMpQkH5w/zh-cn_image_0000002823495951.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/6hil8SLCT565CeLW4hqcwg/zh-cn_image_0000002835547287.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/eNPDutO3SfS90AE9Ai48FQ/zh-cn_image_0000002823255931.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Viv0maIgSquKkDio42_gkw/zh-cn_image_0000002835387319.gif)
   
  
  | 
@@ -206,16 +206,16 @@ Slider、Text
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/CqUQKJvXTA6eZeOXxlD7yA/zh-cn_image_0000002795015956.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/kTL9F-SnTtyoUAmE1z4-6A/zh-cn_image_0000002806947698.gif)
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/8_XhvzHmSC2UwKL-EU8Lfw/zh-cn_image_0000002794335946.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/rGkLxfOcSqexv6vAAa19sA/zh-cn_image_0000002835387359.gif)
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/B75sPY34Qoe8mdb5fW0Yww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/8bPt4xPKRRWTr2rm-cwImA/note_3.0-zh-cn.png) 
 
 阔折叠展开态、三折叠全展开态、平板横屏态三种形态表现一致，合并为一列；表中“/”说明不推荐在该机型上做此功能。新闻详情页、小说阅读页场景适配矩阵规则一致。
  
@@ -231,13 +231,13 @@ Slider、Text
  
 标题栏内部容器经[属性修改器 (AttributeModifier)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-extension-attributemodifier)挂systemMaterial，取超厚（ULTRA_THICK）档并关闭阴影，提升标题文字在复杂背景上的可读性；页签栏悬浮样式内传入systemMaterial，取超薄（ULTRA_THIN）档并开启交互与点光源反馈。标题栏同时开启滚动渐变模糊特效，滚动56vp内标题栏背景由透明渐变到全模糊。底层列表从浮层下方透出，系统材质有助于保持文字可读。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/o1d0liFAQPmMy1XZBJcWgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/de9Z1FVkQQiEywSSZQAyfg/note_3.0-zh-cn.png) 
 
 悬浮需三个条件同时满足：[barOverlap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#baroverlap10)为true、[vertical](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#vertical)取默认false、[barPosition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#barposition9)取BarPosition.End。不传材质时只保留悬浮布局。API 23至API 25改用UIDesignKit的[HdsNavigation (导航根视图容器)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation)与HdsTabs，材质经systemMaterialEffect取自适应类型与自适应等级，并支持渐变模糊滚动特效。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/c0w8T2h2S_OFHQP-e9pnaQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/DSCnKVs-REOyx91vKC6x3A/caution_3.0-zh-cn.png) 
 
 沉浸光感材质（参见[沉浸光感简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense-overview)）自API 26起提供，材质实例集中保存到主题常量，按sdkApiVersion判断后创建，构造失败时置空、调用方判空再挂载，避免低版本设备启动崩溃。开启沉浸光感需确保应用的targetSdkVersion不低于26.0.0。entry模块的module.json5中，ohos.arkui.UIMaterial.state为default或enable时开启，为disable时全局禁用；全局disable时，应用级与组件级开启均不生效。
  
@@ -249,13 +249,13 @@ Slider、Text
  
 状态切换经UIContext的[显式动画 (animateTo)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-explicit-animation)完成。页签栏里的Tabs随hidden状态切换translate位移、opacity透明度与hitTestBehavior触摸测试，收起时下移淡出并退出触摸测试。切换到“我的”页签时经@Monitor重置隐藏状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/aHy_V5coRX6B8djDm67fXQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ZB_pMr3USfeX9oOgwheMtg/note_3.0-zh-cn.png) 
 
 动画时长250ms，曲线取摩擦曲线（Curve.Friction）。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/3aVa8hUeQd2O6H851fMCsg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/7zJ5a1XMSaelz_aAUFBMSQ/caution_3.0-zh-cn.png) 
 
 滚动回调里只更新目标状态，动画负责过渡，不要逐帧修改位置。
  
@@ -265,7 +265,7 @@ Slider、Text
  
 使用Tabs悬浮样式内置的智感握姿能力。把barFloatingStyle的adaptToHandedness设为true，页签栏随交互手自动切换左右位置，单手握持时镜像到握持一侧。无需监听姿态，也无需申请权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/r-9bif74TByT2eep-a98eQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/RGpCxf-NRIyGM0A1q3ZIXA/note_3.0-zh-cn.png) 
 
 API 23至API 25的HdsTabs分支同样在悬浮样式里开启该开关。
  
@@ -399,7 +399,7 @@ private hdsTitleBarOptions(): HdsNavigationTitleBarOptions {
   }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Hde5xFwmQNuHX18OWjKGqQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/CQOrqkCvQLy3kjBpYadDOQ/note_3.0-zh-cn.png) 
 
 GRADUAL_BLUR与GRADIENT_BLUR是同一类滚动渐变模糊特效在两套API中的不同枚举名，类型不同、不能互换。前者属于ArkUI的ScrollEffectType，配API 26及以上的Navigation；后者属于UIDesignKit的HdsScrollEffectType，配API 23至API 25的HdsNavigation，Hds前缀即UIDesignKit标识。
  
@@ -853,25 +853,25 @@ private barFloatingOptions(): FloatingTabBarStyle {
  | 
 新闻详情页沉浸光感
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/QRyT49whRDSUcsBrjZXpyg/zh-cn_image_0000002823495953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Wf1PdbY4TIS-DLKy30-oKQ/zh-cn_image_0000002835547305.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/691qe0RjTPWZ93Fx33NIDA/zh-cn_image_0000002823255933.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/M2dSZKwEQMyk4Ve8J6lvEw/zh-cn_image_0000002835387337.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/zJEjgtmASQ69UP040Mp66g/zh-cn_image_0000002795015958.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/OhOrpbp_SEWUT_Xf6oT8bQ/zh-cn_image_0000002835547353.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/0XCo3wWNStiXdfa7-CAppA/zh-cn_image_0000002794335948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/DQnUNLZKTzSZATGeBTpo0w/zh-cn_image_0000002806947712.png)
   
  
  | 
 新闻详情页滑动隐藏
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/pT2KcK16R7CfujTpCN3wzw/zh-cn_image_0000002823495955.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/r6_9Eq_GQtuUHAB02mZRGg/zh-cn_image_0000002806947692.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/K0uaRZeMRXaaX17wQgQfjg/zh-cn_image_0000002823255935.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/BaJADhspRwao9maKdZ2R9Q/zh-cn_image_0000002835387353.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/7klsrUv-SiesJc4eRPKMMg/zh-cn_image_0000002795015960.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/4wYhrn9QRauA737muMJIlg/zh-cn_image_0000002806947652.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ZxE-N4wtSWKxyHrzS7JJng/zh-cn_image_0000002794335950.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/eeubg4PfSHqgTMk6L6kkOw/zh-cn_image_0000002807107560.gif)
   
  
  | 
@@ -879,35 +879,35 @@ private barFloatingOptions(): FloatingTabBarStyle {
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Fluy9y_OQZ25r0af_b9FWQ/zh-cn_image_0000002823495957.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/WZGk1PWyQQqufhqBE3ieVQ/zh-cn_image_0000002835547345.gif)
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/27Jq7HHOSGOgvSHMBUug9Q/zh-cn_image_0000002823255937.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/YXAQh_4OTkSiipbC-rsRgA/zh-cn_image_0000002835547337.gif)
   
  
  | 
 新闻详情系统分享
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/S8OfJ-L_SQ-fGQs-7LDiqw/zh-cn_image_0000002795015962.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/sdNRXWZuSVeqSYwgUvTMQQ/zh-cn_image_0000002835547297.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Ubk-qJlbRBOgyg3H2SELxQ/zh-cn_image_0000002794335952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/LkwLfZmmSkW2sMuJjgvUWQ/zh-cn_image_0000002835547293.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/13kTNJAMRi2VxUhwDVyPAg/zh-cn_image_0000002823495959.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/VVklrgvzQS2LJ6j1VP_VyA/zh-cn_image_0000002806947726.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ZtvUznQyTj-l_otgNRws9g/zh-cn_image_0000002823255939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/qitz88afQxCAdXzsnmjvcQ/zh-cn_image_0000002806947722.png)
   
  
  | 
 新闻详情划线分享
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/IY2VwvqoToK8UXpOJGwIvQ/zh-cn_image_0000002795015964.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/mJgQJHV7QfSD-ljXIpX7eQ/zh-cn_image_0000002807107598.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/uKki8wWMROy95SnB1KSDDg/zh-cn_image_0000002794335954.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/NxH4nRWhQkGyhhUvEXoGAQ/zh-cn_image_0000002806947682.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/TzOjXIbXSxWjJrwDjZB7KA/zh-cn_image_0000002823495961.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/PfmFzVvLQSKUdr4rZJMzZg/zh-cn_image_0000002835387325.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/CRcvihIFRTOFBvaQXg7ZXQ/zh-cn_image_0000002823255941.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/uWc2GXQrR7GSLs8JvY8VkA/zh-cn_image_0000002807107568.gif)
   
  
  | 
@@ -915,11 +915,11 @@ private barFloatingOptions(): FloatingTabBarStyle {
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ZJcyqViLRO6dqZX-hZt5cw/zh-cn_image_0000002795015966.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Bf9mKlqMSeybpoMscvD2xw/zh-cn_image_0000002835387365.gif)
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/qrmuJ4YXTG2PDDyndPL72Q/zh-cn_image_0000002794335956.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/tcG47trOSdC2fy7vrBhjtQ/zh-cn_image_0000002806947696.gif)
   
   
  
@@ -932,7 +932,7 @@ private barFloatingOptions(): FloatingTabBarStyle {
  
 页面骨架用Navigation组件搭建，标题栏取STACK样式。正文用List承载段落与评论，外层Stack贴底对齐放置底部工具栏。工具栏用Tabs悬浮栏承载：barPosition取End、barOverlap为true，悬浮样式barFloatingStyle经AttributeModifier挂载并传入systemMaterial，材质从主题常量取实例。工具栏不参与正文滚动。正文向上滚动后，状态栏区域渐显一条模糊条：模糊条用backgroundEffect实现，下边缘经DST_IN线性渐变遮罩淡出，整体离屏合成，触摸穿透。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/D6_0JaDxTEOHUVSRr3I8HQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/-MjtDc-IRBe-A6iNdW8b5A/note_3.0-zh-cn.png) 
 
 悬浮三条件与材质预创建见开发场景1。
  
@@ -942,13 +942,13 @@ private barFloatingOptions(): FloatingTabBarStyle {
  
 正文列表的onDidScroll滚动回调携带每帧增量，累积判断方向。累积超过阈值切换工具栏显隐。收起与恢复经UIContext的animateTo显式动画完成。顶部导航栏随同一显隐状态联动收起与恢复。正文列表底部需预留占位，高度随显隐状态切换并叠加底部安全区。同一滚动回调同步推进状态栏模糊条的模糊半径。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/wkc1pH97TkO-iY_O338qkw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/YhLByhOiRx2cMO3ygelJcA/note_3.0-zh-cn.png) 
 
 阈值与动画参数同开发场景1。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/XPbltgKBQaihFp1PwEV-0w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/VvX4RNoVT0S1a8D_lbAFaA/caution_3.0-zh-cn.png) 
 
 工具栏显隐只更新目标状态，不逐帧修改工具栏位置。
  
@@ -958,7 +958,7 @@ private barFloatingOptions(): FloatingTabBarStyle {
  
 使用Tabs悬浮样式内置的智感握姿能力。工具栏声明智感握姿开关参数，透传到悬浮样式的adaptToHandedness。全宽单栏与分栏模式均传true，悬浮栏随交互手自动切换左右位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/9kVUEMEmTcuJgQVl6DFStg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/11hC5L6uQ4-AsC9Z6ociig/note_3.0-zh-cn.png) 
 
 组件内置该能力，无需监听姿态，也无需申请权限。
  
@@ -968,7 +968,7 @@ private barFloatingOptions(): FloatingTabBarStyle {
  
 引入Share Kit系统能力。[Share Kit（分享服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-kit-guide)负责构建分享面板并把内容分发到目标应用，应用只需构造分享数据并拉起面板。整篇文章用Hyperlink（UTD数据类型HYPERLINK）承载标题、链接与摘要（构建系统分享时data.selectedText填入文章首段文字，即摘要）。统一SharePanel组件负责注册面板关闭监听。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/WOzwjuj_RGq69KzCSMhq2A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Cp-_l82HQSWuToNlJLfjyw/note_3.0-zh-cn.png) 
 
 context经AppContext.getUIAbilityContext()获取并判空。
  
@@ -978,7 +978,7 @@ context经AppContext.getUIAbilityContext()获取并判空。
  
 使用Share Kit的阅读分享拓展数据记录能力。在正文选中菜单里追加分享项，取选中文字与前后文、来源与链接构成阅读分享拓展数据记录（[ReadingExtendedShareRecordData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#readingextendedsharerecorddata)），附加在文本分享记录上，系统据此生成海报卡片。分享面板以详情预览模式（[SharePreviewMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#sharepreviewmode).DETAIL）拉起，展示系统生成的海报卡片大卡，文本记录的文本卡片同时保留在面板中。阅读分享拓展数据记录构建失败时不生成海报卡片，仅保留文本卡片，内容为选中文字加链接行。分享链接以hl参数携带段落索引与高亮起止字符偏移，接收方可通过卡片解析定位参数，实现原文划线片段的精准跳转。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/A0JczUaUQbmNFP0sB5J6nQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/D0rfR0iJQjOGky5NFYikSw/note_3.0-zh-cn.png) 
 
 按SDK约定先在缓存目录创建空PNG文件并转成文件URI填入generatedImageUri，系统把生成的卡片图写入该文件。module.json5的skills声明immnews与immreader自定义URL协议，系统海报卡片的appLink使用https webLink；webLink为空时构造失败，不生成海报卡片，仅保留文本卡片。
  
@@ -988,7 +988,7 @@ context经AppContext.getUIAbilityContext()获取并判空。
  
 窗口宽度达到md断点（≥600vp）且分栏开关开启时，正文与评论按3:2分为双列，中间以0.5vp细分界线分隔，两栏各自持有Scroller独立滚动、共用同一显隐状态，顶部右上角分栏按钮负责切换页面单栏与分栏状态。评论输入框与收藏、点赞、分享共用底部工具栏：点击评论输入框后，工具栏区域从Tabs悬浮栏切换为评论输入框。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/vpMgQt2qTa6B0jb51qN_4Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/yNi2OkbCSZu2hB-stf9PJw/note_3.0-zh-cn.png) 
 
 分栏时工具栏保持智感握姿开启，随交互手悬浮于双列之上。评论输入框显隐状态由宿主页面统一持有，工具栏只负责触发状态变更。点击正文或返回时统一收起评论输入框。
  
@@ -1414,7 +1414,7 @@ private showSharePanel(record: systemShare.SharedRecord, options?: SharePanelOpt
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/kbERDkYyS3WZU9FLoW4lTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/2Fvnv_iQQlGTo0s-MsxQBQ/note_3.0-zh-cn.png) 
 
 统一面板组件SharePanel（独立分享模块）承载SharedData构造、ShareController与关闭监听。锚点与预览模式由调用方经options指定，新闻与阅读共用。
  
@@ -1694,7 +1694,7 @@ private invokeHighlightShare(paragraphIndex: number, start: number, end: number,
  
 步骤6：支持链接拉起应用。module.json5声明可响应的技能。入口Ability在冷/热启动路径下捕获并解析链接参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/UExZt4kvQouE2boo6atP1A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/0Z0-SxuURaCfKcqU2BdVwg/note_3.0-zh-cn.png) 
 
 链接格式为immnews://article/{articleId}?hl={paragraph},{start},{end}：articleId标识文章，hl携带划线定位参数（段落索引与高亮起止字符偏移）。回访按栈顶状态分流：栈顶为同一篇文章详情页时，经emitter事件通知携带定位参数，直接滚动到划线段落，不重复压栈；栈顶为其他文章详情页时replaceUrl替换；不在详情页时push新页面；UIContext未就绪时暂存uri延后处理。详情页监听目标段落，段落锚点（paragraph_{index}）测量就绪后滚动定位；锚点未挂载时按次数上限轮询等待，超时兜底直接滚动。
  
@@ -1798,7 +1798,7 @@ private invokeHighlightShare(paragraphIndex: number, start: number, end: number,
 ]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/X6zUm1LWT7KV8U4Tr9gZkQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/hGYc8v_1Q1uKTK2Vv-xbEQ/caution_3.0-zh-cn.png) 
 
 上述skills仅声明应用可响应的链接类型，不代表已完成App Linking配置。若启用https App Linking，应将https单独放在一个skill对象中，并在该对象与uris同级设置"domainVerify": true，而不是写入uris数组项；同时还需开通App Linking服务，在AGC中关联实际域名，在域名服务器配置/.well-known/applinking.json并完成调试。news.example.com为示例域名，实际项目需替换；immnews和immreader为自定义协议深链，不依赖App Linking域名校验。
  
@@ -2027,7 +2027,7 @@ private dispatchDeepLink(uri: string): void {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/w4Oc9mjHSGij4RfciV7Bvw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/EetN4qJ_QhKPJHCr1MCmtw/note_3.0-zh-cn.png) 
 
 launchParam为框架传入的默认参数，示例未在onCreate()使用该参数，故省略。
  
@@ -2255,13 +2255,13 @@ Column() {
  | 
 小说阅读页沉浸光感
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/NxVE0d4qQeeCRmoAS5tZHw/zh-cn_image_0000002823495963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/nA_uNannQyijNhbrnyX_Tw/zh-cn_image_0000002835387343.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/T6OVeKFTQYug-4eEjgQJTw/zh-cn_image_0000002823255943.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/cENYzJeAQgervQJ1Q2CTxw/zh-cn_image_0000002807107586.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/1TY3a_-7SlqNPxD23NBe0g/zh-cn_image_0000002795015968.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Ltb9jrgmSGOD5BJgsAo8jw/zh-cn_image_0000002835387385.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Tc7bsW_rRGOCTGGki0FQXA/zh-cn_image_0000002794335958.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/c-b0PXKYSqm7v4MNmZprXA/zh-cn_image_0000002807107630.png)
   
  
  | 
@@ -2269,11 +2269,11 @@ Column() {
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/B8OzLxHjRhC76rD6Q3SAxQ/zh-cn_image_0000002823495965.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Jyi_S4RbRXafLfzkAGIyeg/zh-cn_image_0000002835387357.gif)
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/9TcE8AuMQqWMh9kEyAu7-A/zh-cn_image_0000002823255945.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/XxTPaBN-QlG3VApaIVYKZg/zh-cn_image_0000002806947690.gif)
   
  
  | 
@@ -2285,79 +2285,79 @@ Column() {
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ukgPaZERQ0qd1W3M52bIXQ/zh-cn_image_0000002795015970.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/KlzWYWuXSEO4nwOAVUeQmA/zh-cn_image_0000002835547281.png)
   
  
  | 
 翻页设计-覆盖翻页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/6qRNKygOT-K3Tlweb-adTA/zh-cn_image_0000002794335960.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/ZtFYLSYwQnOiXtA6EOf73g/zh-cn_image_0000002806947650.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/5hjfxbRuRr2LJfNSWR-c5A/zh-cn_image_0000002823495967.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/m8agC0udRi-TUaPB6BgUOA/zh-cn_image_0000002835387375.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/wbYqkDRvSla0LGUGqmQhqA/zh-cn_image_0000002823255947.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/h7DIsKz3SJuluDwuKXDTyQ/zh-cn_image_0000002835387369.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/mR_ejx1cTPaAHw1gHEqfMA/zh-cn_image_0000002795015972.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/g97jfhk7S3GpOEY-F4jaqQ/zh-cn_image_0000002807107582.gif)
   
  
  | 
 翻页设计-仿真翻页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/L83cgTqdSz6KCZ4ElKMjUQ/zh-cn_image_0000002794335962.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/QXWWEY2PT1m4XE17VMdK9Q/zh-cn_image_0000002835387331.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Zn4wSTzbShGwnpGi1Su6HQ/zh-cn_image_0000002823495969.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/DpzOoLg-SYGzScdb--rKAw/zh-cn_image_0000002835547363.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/2irUtBGGTL-2xusnU7qdbA/zh-cn_image_0000002823255949.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/maf90t2VQUyoBIGxxwQNrw/zh-cn_image_0000002835547359.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/RiHeMkerRTS6R79rghpnpw/zh-cn_image_0000002795015974.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/EiHjYRQyQz6_kGd5DjMYuQ/zh-cn_image_0000002835547315.gif)
   
  
  | 
 翻页设计-上下翻页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qrD78wakQDWNQqAMWCzp0A/zh-cn_image_0000002794335964.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Vqzc2rSaTnCqujPzTTpQnw/zh-cn_image_0000002835547311.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/6_xFKlevT7mGqIt1AsHazA/zh-cn_image_0000002823495971.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/IvbNiXGoQ4Ck5s-bAslxHg/zh-cn_image_0000002807107574.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/RYWVxsLnSbCPSGXngIOUUw/zh-cn_image_0000002823255951.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/JK9yCXfkTRC4Ht43sIo1gA/zh-cn_image_0000002806947658.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/993AMeisTSexL0zKhFISlg/zh-cn_image_0000002795015976.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/xZVv93ncQfOmxsv9NUViRg/zh-cn_image_0000002807107616.gif)
   
  
  | 
 小说阅读系统分享
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/q4gGmPduRlCaptLKNvDe0g/zh-cn_image_0000002794335966.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/-aEcYfLiToG6xSw_NtF_ww/zh-cn_image_0000002835387363.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/4Yr-RnVRRW2C58IamAmNhg/zh-cn_image_0000002823495973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Kt_uYpfXQMex9pE0Dxxgaw/zh-cn_image_0000002806947680.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/s5C-7BCwSKuymQ2Pcuyj0A/zh-cn_image_0000002823255953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/XYpmacgkTMugAflABJpmLA/zh-cn_image_0000002806947676.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/F6834vRxQG6wi5nkpIRKUw/zh-cn_image_0000002795015978.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/mWHpcbynSEeF-GA3XkV82A/zh-cn_image_0000002807107636.png)
   
  
  | 
 小说阅读划线分享
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/j2xOLas9RoWx0iZVWRAKQg/zh-cn_image_0000002794335968.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/tLe1gY_XR-WcRA2dUpRDTw/zh-cn_image_0000002835547351.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/WMFal6BkQ52p6dG1vXmnvQ/zh-cn_image_0000002823495975.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/rd71pFruT9qEDULaiT6dkA/zh-cn_image_0000002806947694.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/9Tx4sP3OTTugubz1VeV0oA/zh-cn_image_0000002823255955.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/MLL2zgTOTACpTBvgfQBp7A/zh-cn_image_0000002835387355.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Maq-93DJRmmZtNHZtnhfuQ/zh-cn_image_0000002795015980.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/kK4dnkTdSIO8eILGApBV5A/zh-cn_image_0000002806947654.gif)
   
  
  | 
 听书页面多设备适配
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/292s5a5lS0upxawNIFi7wA/zh-cn_image_0000002794335970.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/NC6maIfZRDuYIRaJebN5-Q/zh-cn_image_0000002835387315.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/KrCLUTzSQGa7BoZCXQGvIw/zh-cn_image_0000002823495977.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pwhHx95-SU6IAD-vmXXyQQ/zh-cn_image_0000002835547347.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/flKx2n7nSBG5IBetYwJM8w/zh-cn_image_0000002823255957.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/BuEODSv2SZ-ycNhvglL2Qg/zh-cn_image_0000002807107620.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/wezUoJfiTwaDEfrQLe6v6A/zh-cn_image_0000002795015982.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/nKjWAzoLTvekgLpzJBwD0Q/zh-cn_image_0000002835547299.gif)
   
   
  
@@ -2376,7 +2376,7 @@ Column() {
  
 触摸事件[TouchObject](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch#touchobject)携带交互手枚举[InteractionHand](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-appendix-enums#interactionhand15)（NONE、LEFT、RIGHT），该能力从API 15起支持。交互手类型判定需要接触时长，本示例只在抬起事件采样。全工程触摸冒泡至根容器，根容器统一采样，无需在各子组件重复监听。菜单唤醒时取最近一次采样的交互手做一次确认：左手把菜单态控件镜像到另一侧同边距，中心对称；右手或未识别保持默认。镜像用定位容器的justifyContent与padding直接计算水平位置，只改边距方向，不做位移动画。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/-wJDcIWiSEO6E_bm7x0Paw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/dbSh_iDJTL6idoW_GAJC-g/caution_3.0-zh-cn.png) 
 
 仅折叠屏展开态、平板横屏态推荐使用智感握姿，直板机与折叠屏折叠态恒用默认布局。交互手为NONE或形态切换时保持默认布局，新形态菜单唤醒时重新确认。
  
@@ -2392,7 +2392,7 @@ Column() {
  
 覆盖翻页：使用[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)堆叠容器构建由上一页、当前页和下一页组成的三页栈，借助[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate)控制页面位置，通过[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)记录滑动方向与距离；手势结束后通过[显式动画 (animateTo)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-explicit-animation)完成翻页或回弹，并重建三页窗口。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/kY_5sXMZRVK_fI1vKTL_6g/zh-cn_image_0000002794335972.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/n9rFRJxxSiyKI4HwBa5g1Q/zh-cn_image_0000002807107580.jpg)
  
 仿真翻页：仿真翻页基于覆盖翻页的页面布局，使用系统接口将当前页或上一页截图保存为PixelMap，传递至ArkGraphics 2D的[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-drawing)的相关绘制接口实现当前页、背页、阴影等区域的绘制。页面绘制通过滑动手势事件PanGesture触发，获取手指在屏幕上的位置，通过该位置信息计算仿真翻页曲线所依赖的相关点位。手势结束时使用定时器模拟滑动触摸的点位并触发页面绘制，判断结束条件终止绘制。
  
@@ -2402,7 +2402,7 @@ Column() {
 - 仿真翻页控制点。仿真翻页可以看作下图三个区域的组合。要绘制出其中曲线及直线，需要计算出一组特定的坐标点。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/5_aPRjBZQzCOzV_YAzg69g/zh-cn_image_0000002823495979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ZTttI7ObTxyoC_DdaJc8TQ/zh-cn_image_0000002835387395.png)
  
 
 - 
@@ -2430,7 +2430,7 @@ Column() {
  
 听书页用[bindContentCover](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-modal-transition#bindcontentcover)全屏模态承载，由听书可见状态驱动显隐。窄屏顶部横排放置封面与书籍信息，中部为听书文本视图，底部为进度与播控；宽屏左侧放封面、信息和播控，右侧放等高的听书文本视图。播放状态由独立状态对象统一维护：播放时使用单一定时器按秒推进，拖动时暂停写入进度，拖动结束后统一提交。章节正文切分为听书文本行，按播放进度计算活跃行、字号颜色与纵向位移。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Nd7V76WDTsywn6sabBPyRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/fbg82zaPRhqEDR-x2HZUyQ/note_3.0-zh-cn.png) 
 
 退出模态页只关闭模态，不重置播放状态。封面背景经[@ohos.effectKit (图像效果)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit)一次性预模糊。
  
@@ -2844,7 +2844,7 @@ Toggle({ type: ToggleType.Button, isOn: $$this.barCarrierOn }) {
  
 步骤3：用修饰器做版本兼容。版本判断内联在applyNormalAttribute()内：先按sdkApiVersion与最小版本常量比较并短路，再以apiAvailable('26.0.0')二次校验。API 26及以上挂系统材质，API 23至API 25降级为不透明实底加轻阴影。档位、点光源与交互形变经构造参数注入。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/WPFx-5GJRRSdnL0yoaQ-NQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ePp1ilh4TS2dEdjZDM_n4w/caution_3.0-zh-cn.png) 
 
 此修饰器为通用基础接口，建议全工程仅实现一份并放入公共模块统一维护，各页面通过构造参数复用，勿在业务代码中重复实现版本判断。
  

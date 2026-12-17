@@ -19,7 +19,7 @@
 - 执行hidumper --cpuusage <进程pid>命令，获取总的CPU使用率。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/gC9GbKNHQfiz63eYqIWaBA/zh-cn_image_0000002808766567.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/xBoA9ox7TCKyHH027pVTyA/zh-cn_image_0000002793023214.png)
  
  
 []()[]()

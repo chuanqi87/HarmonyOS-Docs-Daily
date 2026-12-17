@@ -209,7 +209,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/X0PHclLdSH2PjBAyaR54YQ/zh-cn_image_0000002821836299.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Azkw503-RG-oSWKohMhIHw/zh-cn_image_0000002805984772.gif)
     
     
      []()[]()     
@@ -292,7 +292,7 @@ export struct CardViewV2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/HAya4VPRSEqoC3R4UD6oEg/zh-cn_image_0000002821756299.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/V912ih8dRPuPCzXk1z99zw/zh-cn_image_0000002834464459.gif)
     
     
      []()[]()     
@@ -401,7 +401,7 @@ export struct OneMoment {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/1vmvAcTsSimWqpPzmIWdMQ/zh-cn_image_0000002793036364.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/w_uK4b53TxGuXioGHkGYfA/zh-cn_image_0000002806144708.gif)
     
     
      []()[]()     
@@ -474,7 +474,7 @@ struct ListItemView {
 
   // 首次创建时回调
   aboutToAppear(): void {
-    // 点击update，首次进入，上下滑动，由于Repeat全量加载属性，无法复用
+    // 点击update，首次进入，上下滑动，由于Repeat全量加载模式，无法复用
     console.info('=====aboutToAppear=====ListItemView==创建了==');
   }
 
@@ -524,7 +524,7 @@ class ListItemObject {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/_1Ll1225R42AYeKQpSR6nQ/zh-cn_image_0000002792876396.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/yR2G5afuS2mTFpfhcX1jxw/zh-cn_image_0000002834384467.gif)
     
     
      []()[]()     
@@ -596,7 +596,7 @@ struct ReusableV2ChildComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/8o9qE8XnQ8GlEOtxI61i7w/zh-cn_image_0000002821836301.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/iqa449HWQo6S5uAMcWnilA/zh-cn_image_0000002805984774.png)
     
     
      []()[]()     
@@ -703,7 +703,7 @@ struct ReusableWaterFlowScene {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/kPmJWGZZRGGpYy6AvEQIkQ/zh-cn_image_0000002821756301.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/AB4pj1wYRpuftL-19ko4sg/zh-cn_image_0000002834464461.gif)
     
     
      []()[]()     
@@ -811,7 +811,7 @@ struct QuestionSwiperItem {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/FO0wIlrfSxePYyjgiD6XAw/zh-cn_image_0000002793036366.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/RANPlVNjRCa6P1VeO4RtvQ/zh-cn_image_0000002806144710.gif)
     
     
      []()[]()     
@@ -843,7 +843,7 @@ struct ListItemGroupAndReusable {
     for (let i = 0; i < 10000; i++) { // 循环10000次
       let data = new DataSrc();
       for (let j = 0; j < 12; j++) { // 每组12条数据
-        data.dataScr1.push(`测试条目数据: ${i} - ${j}`);
+        data.dataSrc1.push(`测试条目数据: ${i} - ${j}`);
       }
       this.dataSource.push(data);
     }
@@ -858,7 +858,7 @@ struct ListItemGroupAndReusable {
           .each((ri) => {
             ListItemGroup({ header: this.itemHead(ri.index.toString()) }) {
               // 内层Repeat遍历每组中的子项数据
-              Repeat(ri.item.dataScr1)
+              Repeat(ri.item.dataSrc1)
                 .virtualScroll()
                 .each((ri) => {
                   ListItem() {
@@ -890,11 +890,11 @@ struct Inner {
 // 分组数据模型
 @ObservedV2
 class DataSrc {
-  @Trace public dataScr1: string[] = [];
+  @Trace public dataSrc1: string[] = [];
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/waqscfccS_K0XJ0OV0P8pw/zh-cn_image_0000002792876398.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/nMvGZwERRmCVfvKoRV8wrA/zh-cn_image_0000002834384469.gif)
     
     
      []()[]()     
@@ -982,7 +982,7 @@ struct ReusableV2Component {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/YDy7QAAdR8236Lwr1dMQjA/zh-cn_image_0000002821836303.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/UePRzyaKSPG0qPMCARccqg/zh-cn_image_0000002805984776.png)
      
 组合型
      
@@ -1158,4 +1158,4 @@ struct ChildComponentD {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/x8BiXYuUS4OKoeDR9lVTMg/zh-cn_image_0000002821756303.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/3BD-fVLeQgqOVkMgX1iNdA/zh-cn_image_0000002834464463.png)

@@ -65,18 +65,8 @@ E_PERMISSION = 201
  
 
 
- | 名称  | 函数 
+ | 名称  | 描述 
   
  | int32_t [HMS_HandWrite_GetPredictPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-handwrite-c#hms_handwrite_getpredictpoint)(const [HandWrite_HistoricalPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-handwrite-struct-historicalpoint) *event, int32_t size, float *predictPointX, float *predictPointY)  | 此接口用于获取预测点。 
-  
  
- 
-  
-[]()[]()
-#### [h2]函数
- 
-
-
- | 名称  | 函数 
-  
- | int32_t [HMS_HandWrite_SetRefreshDelayOff](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-handwrite-c#hms_handwrite_setrefreshdelayoff)(const char* xcomponentId, const bool enable)  | 此接口用于笔记类应用提升手写笔书写时延。
+ | int32_t [HMS_HandWrite_SetRefreshDelayOff](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-handwrite-c#hms_handwrite_setrefreshdelayoff)(const char* xcomponentId, const bool enable)  | 此接口用于笔记类应用降低手写笔书写时延。

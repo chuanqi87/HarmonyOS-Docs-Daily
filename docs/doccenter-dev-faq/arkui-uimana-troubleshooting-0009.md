@@ -60,11 +60,7 @@ export struct PageOne {
 }
 ```
  
-
- 
 上述实现方式，在打开应用时导航页总是会显示一瞬间，如何实现子页代替导航页成为首页的功能，并避免这种跳转异常？
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_L_xCG3URTGINuERKdU_0Q/zh-cn_image_0000002768133986.png)
  
 
  
@@ -157,11 +153,9 @@ struct NavigationExample {
     });
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/oZYvgHQKRz-s_Lvmj3eOhA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/E64qL5EqQUizILotjpyRww/note_3.0-zh-cn.png) 
 
 请参考[系统路由表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-cross-package#系统路由表)的配置方法，两种方案运行还需在模块的module.json5文件中添加路由表配置"routerMap": "$profile:route_map"，并在工程resources/base/profile中创建route_map.json文件。添加如下配置信息：
- 
-
  
 ```json
 {
@@ -175,6 +169,8 @@ struct NavigationExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/1g3rgu6MSxCQxcqLJovboA/note_3.0-zh-cn.png) 
+
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/5gTpVujrTTqonmjCE6aLOw/note_3.0-zh-cn.png) 
 
 上述两种方案，不可使用[clear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#clear10)方式清空路由栈，即使清空后也必须立即推送主页。

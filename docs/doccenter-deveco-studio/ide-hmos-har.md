@@ -8,7 +8,7 @@ HAR（Harmony Archive）是静态共享包，可以包含代码、C++库、资�
  
 接下来，将简单介绍库模块的工程结构，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/oVIMyYBBSlG8jadhRBakiQ/zh-cn_image_0000002792000854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/p_lqTLI3R5mEHUB9Emt7rw/zh-cn_image_0000002827191241.png)
  
 相关字段的描述如下，其余字段与Entry或Feature模块相关字段相同，可参考[C++工程目录结构](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-project-structure#section181711599584)。
  
@@ -37,7 +37,7 @@ HAR（Harmony Archive）是静态共享包，可以包含代码、C++库、资�
 - 点击菜单栏选择新建 > 模块，在工程中添加模块。
 
 - 在新建模块界面中，选择Static Library。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/pONq5ZF8TguFNZ481_UrbQ/zh-cn_image_0000002820685199.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/0UGgzntsSvKwodDyRRgv9w/zh-cn_image_0000002827031289.png)
  
 
 - 在模块信息界面中，设置新添加的模块信息，设置完成后，单击确认完成创建。
@@ -49,11 +49,11 @@ HAR（Harmony Archive）是静态共享包，可以包含代码、C++库、资�
 - Enable Native：是否创建一个用于调用C++代码的模块，勾选表示创建，未勾选表示不创建。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/9HDnvjurROe1r1XLKD_mQQ/zh-cn_image_0000002792005298.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/38BKAQvISC2N3RqCd-adhw/zh-cn_image_0000002798751312.png)
  
 创建完成后，会在工程目录中生成库模块及相关文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/xUXqYdzSQeWp2aTnJonKWw/zh-cn_image_0000002792000856.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/EiIAZnU3R5KyHT14OSPvRw/zh-cn_image_0000002827191239.png)
  
 
  
@@ -65,11 +65,11 @@ HAR（Harmony Archive）是静态共享包，可以包含代码、C++库、资�
  
 HAR可用于工程其它模块的引用，或将HAR上传至ohpm仓库，供其他开发者下载使用。若部分源码文件不需要打包至HAR中，可通过[创建.ohpmignore文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-build-profile#section1744183710558)，配置打包时要忽略的文件/文件夹。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/u5EHaV2PT5KaIM28kdfCNw/zh-cn_image_0000002792000858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/kdoqmfN4SGKMYotmVD9ZRw/zh-cn_image_0000002798591396.png)
  
 编译构建的HAR可在模块下的build目录下获取，包格式为*.har。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Ktxhv2iWScK-JahY3wSkTg/zh-cn_image_0000002820720827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/SxAUEgCHRiiOB44RPvWuYw/zh-cn_image_0000002827031291.png)
  
 在编译构建HAR时，请注意以下事项：
  

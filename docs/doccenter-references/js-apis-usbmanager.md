@@ -6,7 +6,7 @@
     
 本模块主要提供管理USB设备的相关功能，包括主机端的查询USB设备列表、批量数据传输、控制命令传输、权限控制等；设备端的端口管理、功能切换及查询等。适用于需要与USB设备进行数据交互、管理USB设备权限、动态切换USB设备模式等场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ueYRD7K8Qju3fcQ3XvF-rw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/5u8sVpkyQGuz2Df3lFWdrQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -47,7 +47,7 @@ import { usbManager } from '@kit.BasicServicesKit';
      
 图1 usbManager接口使用流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/e30p1tVGRa-SUKybaqxikA/zh-cn_image_0000002792879854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/v_RzJBtUTp-seD3Zsoi5Ow/zh-cn_image_0000002805988224.png)
     
     
      []()[]()     
@@ -57,7 +57,7 @@ getDevices(): Array<Readonly<USBDevice>>
      
 获取接入主机的USB设备列表。调用成功后返回已连接设备的详细信息列表，包括设备名称、厂商产品信息等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/i93GeNrYTOqQv_jPN4hGoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/zlytJZtSSLqzu9IS4Si9OQ/note_3.0-zh-cn.png)       
        
 三方应用无法通过getDevices()接口直接获取serial字段的设备序列号信息（该字段对三方应用不可用）。如需获取序列号，需要在申请设备访问权限后，自行发起控制传输获取。
        
@@ -457,7 +457,7 @@ claimInterface(pipe: USBDevicePipe, iface: USBInterface, force?: boolean): numbe
      
 声明对USB设备某个接口的控制权。UsbManager获得独占权，可以通过UsbManager提供的接口进行数据传输等操作。如需声明独占接口，并感知其它应用声明冲突，请使用[claimInterfaceExclusive](#usbmanagerclaiminterfaceexclusive)。使用完后需调用[releaseInterface](#usbmanagerreleaseinterface)释放该接口的控制权。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Zo7Xf43pSq2RIDYRQWjpRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/9x8awr_6REqBWHYfW_QnfQ/note_3.0-zh-cn.png)       
        
 在USB编程中，claim interface是一个常见操作，指的是应用请求操作系统将某个USB接口从内核驱动中释放并交由用户空间程序控制。
        
@@ -683,7 +683,7 @@ releaseInterface(pipe: USBDevicePipe, iface: USBInterface): number
      
 释放claim过的通信接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/pmjAbCiwT2CMZjAa684-0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/CUicLaBdRMihyNnbFb_cAg/note_3.0-zh-cn.png)       
        
 在调用该接口前需要通过[usbManager.claimInterface](#usbmanagerclaiminterface) claim通信接口。
       
@@ -783,7 +783,7 @@ setConfiguration(pipe: USBDevicePipe, config: USBConfiguration): number
      
 设置设备配置。适用于多功能USB设备需要切换工作模式的场景，如打印机+扫描仪组合设备切换为打印模式或扫描模式、设备从低功耗配置切换到高功耗配置以启用全部功能等。调用成功后系统会将设备配置切换为指定的配置，后续的数据传输和设备操作将基于新配置进行。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/dvXMgvL3Q6CZr1xwsdZd9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/agJ2LnFXROiX65rl42r8Vg/note_3.0-zh-cn.png)       
        
 在调用该接口前需要通过[usbManager.claimInterface](#usbmanagerclaiminterface) claim通信接口。
       
@@ -887,7 +887,7 @@ setInterface(pipe: USBDevicePipe, iface: USBInterface): number
      
 设置设备接口。调用成功后系统会将接口切换到指定的替代设置，端点配置将随之改变以匹配传输类型要求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/3EVha7E8SxywDogANvyqAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/qtW79s5mRV6YoTSwDdP2Dg/note_3.0-zh-cn.png)       
        
 一个USB接口可能存在多重选择模式（alternateSetting），支持动态切换。使用的场景：数据传输时，通过该接口可重新设置端点，使端点与传输类型匹配；在调用该接口前需要通过[usbManager.claimInterface](#usbmanagerclaiminterface) claim通信接口。
       
@@ -1252,7 +1252,7 @@ bulkTransfer(pipe: USBDevicePipe, endpoint: USBEndpoint, buffer: Uint8Array, tim
      
 批量传输。调用成功后完成批量数据传输，返回实际传输或接收到的数据块大小。使用Promise异步回调。与usbSubmitTransfer相比，bulkTransfer适合简单的批量传输场景，通过独立参数直接传递数据和端点，使用Promise异步返回结果。usbSubmitTransfer适合需要更灵活控制的场景，通过UsbDataTransferParams对象封装参数，支持异步回调，并可通过usbCancelTransfer取消传输请求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/DPFVbreMQPGmtI-mhfHnxA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/3-2g0v8QRZSREAUY7xtX5A/note_3.0-zh-cn.png)       
        
 单次批量传输的传输数据总量（包括pipe、endpoint、buffer、timeout）请控制在200KB以下，数据总量过大会导致传输失败返回-1；在调用接口前需要通过[usbManager.claimInterface](#usbmanagerclaiminterface) claim通信接口。
       
@@ -1310,7 +1310,7 @@ Capability not supported.
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ttNSqR7lSyKeLCEpEPxL3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/hmhrLtWGR5-i-COJzoKjxw/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用bulkTransfer接口的必要流程。实际调用时，设备开发者需要遵循目标USB设备的协议规范进行调用。具体协议要求请参考设备的技术文档，确保数据的正确传输和设备的兼容性。
       
@@ -1367,7 +1367,7 @@ usbSubmitTransfer(transfer: UsbDataTransferParams): void
      
 提交异步传输请求，调用后立即返回，实际读写操作的结果以回调的方式返回。可通过调用[usbCancelTransfer](#usbmanagerusbcanceltransfer18)接口取消异步传输请求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/PypNwHfzRGeIY6oYF4esiQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/0pX6VaquQ4-6FVzRl7sBEw/note_3.0-zh-cn.png)       
        
 本接口为异步接口，调用后立刻返回，实际读写操作的结果以回调的方式返回；在调用该接口前需要通过[usbManager.claimInterface](#usbmanagerclaiminterface) claim通信接口。
       
@@ -1409,7 +1409,7 @@ usbSubmitTransfer(transfer: UsbDataTransferParams): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/7cZT6eDHQaC1K6aF_0vDzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/h9UfUWxcQj6fIBaOzGVseQ/note_3.0-zh-cn.png)       
        
 以下示例代码需要放入具体的方法中执行，只是调用usbSubmitTransfer接口的必要流程，实际调用时，设备开发者需要遵循目标USB设备的协议规范进行调用，具体协议要求请参考设备的技术文档，确保数据的正确传输和设备的兼容性。
       
@@ -1491,7 +1491,7 @@ usbCancelTransfer(transfer: UsbDataTransferParams): void
      
 取消异步传输请求。适用于需要主动终止未完成USB数据传输的场景，如用户手动取消进行中的数据传输、传输超时后的错误恢复、应用切换时中止当前传输等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/8QLdK8P7Rb-mKcME0AyDBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/tDXV0FXXSraG_2egfM8oNA/note_3.0-zh-cn.png)       
        
 主动取消尚未完成的USB数据传输请求（如usbSubmitTransfer提交的传输）。
        
@@ -1537,7 +1537,7 @@ Other USB error. Possible causes:
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/xCvobW96RYGiJ-3wi0YcXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/2aYApW35TaysfpxWJRBytQ/note_3.0-zh-cn.png)       
        
 以下示例代码需要放入具体的方法中执行，只是调用usbCancelTransfer接口的必要流程。实际调用时，设备开发者需要遵循目标USB设备的协议规范进行调用。具体协议要求请参考设备的技术文档，确保数据的正确传输和设备的兼容性。
       
@@ -2111,7 +2111,7 @@ resetUsbDevice(pipe: USBDevicePipe): boolean
      
 重置USB设备。适用于USB设备出现通信异常需要恢复的场景，如设备固件升级后需要重新初始化、设备状态异常需要恢复、调试过程中需要重置设备状态等。调用成功后系统会将设备重置为初始状态，并清除此前设置的配置和接口设置，设备需要重新初始化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/HeV4l0fFTTiHlwuPIN0CAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/nOSgH1UsQPWcq5-PwJdhog/note_3.0-zh-cn.png)       
        
 本接口调用后会重置此前设置的配置和接口设置，请在调用之前确认相关业务已结束。
       
@@ -2220,7 +2220,7 @@ controlTransfer(pipe: USBDevicePipe, controlparam: USBControlParams, timeout?: n
      
 控制传输。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/3HlyAgXcS3WsxHlOmO4nhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/MdU3aCuFTWaJu56sUvOQNA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。建议使用[usbControlTransfer](#usbmanagerusbcontroltransfer12)替代。
       
@@ -2315,7 +2315,7 @@ async function controlTransfer() {
      
 USB端点，用于主机与设备之间数据传输的通信端点。通过[USBInterface](#usbinterface)获取。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Kpw6lceEQzmSYK-iuu6bXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/PJriGQgLRIWBw7Xp0KYXeQ/note_3.0-zh-cn.png)       
        
 主机控制器按照端点类型调度，不同类型的端点采用不同的调度策略：批量端点(bulk)采用带宽共享调度适合大量数据非实时传输；中断端点(interrupt)采用固定轮询调度适合小数据量实时传输；实时端点(isochronous)采用带宽预留调度，适合音视频等实时数据流。
        
@@ -2325,7 +2325,7 @@ type字段决定协议层打包数据时所采用的传输特性，包括数据�
      
 图2 USB端点示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ORM42B26QLCVlt7UP-YexQ/zh-cn_image_0000002821839759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/mHdVgLD4RCeVLsJSF3y1Ng/zh-cn_image_0000002834467919.png)
      
 系统能力： SystemCapability.USB.USBManager
      
@@ -2385,7 +2385,7 @@ type字段决定协议层打包数据时所采用的传输特性，包括数据�
      
 描述当已独占声明的USB接口被其他进程以非独占方式声明时的冲突信息，通过调用[usbManager.claimInterfaceExclusive](#usbmanagerclaiminterfaceexclusive)独占声明接口后使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/n2wy8dfJTXCSuHP4HSmRNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hMZ6T3WmSmaP3Wzt1_PvWA/note_3.0-zh-cn.png)       
        
 此回调在其他进程调用非独占的[usbManager.claimInterface](#usbmanagerclaiminterface)接口声明同一USB接口时触发。独占持有方可通过此回调获知潜在的访问冲突。
       
@@ -2771,7 +2771,7 @@ USB异步传输回调。
      
 控制传输参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/9h8TUz_yTn-XMBzfqmujmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/0BLeGJALTE6q8XmRiijD9w/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 18开始废弃。建议使用[USBDeviceRequestParams](#usbdevicerequestparams12)替代。
       

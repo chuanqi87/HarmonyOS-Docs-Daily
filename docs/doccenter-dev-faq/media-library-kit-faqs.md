@@ -18,4 +18,4 @@
 - [PhotoPicker组件大图预览模式常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-library-kit-faqs-0003)
  
  
-- [图库图片选择与上传常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-library-kit-faqs-0004)
+- [图库媒体选择上传与访问常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/media-library-kit-faqs-0004)

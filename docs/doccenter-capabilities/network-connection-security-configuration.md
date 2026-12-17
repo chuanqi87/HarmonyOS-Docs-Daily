@@ -13,7 +13,7 @@
  
 本文介绍如何配置CA证书以进行合法性校验，避免应用或云侧服务器的安全风险。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/XavuftouQKyMRQTDuyrkOw/zh-cn_image_0000002821837351.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/kXr3Cl_SSKe-pnwOscStlQ/zh-cn_image_0000002834465507.png)
  
   
 []()[]()
@@ -65,7 +65,7 @@
 
 面向互联网用户提供服务的应用，通常只需信任系统预置的CA证书。[Network Kit（网络服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/network-kit)和[Remote Communication Kit（远场通信服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/remote-communication-kit-guide)的HTTPS连接已默认信任系统预置的CA证书。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/tovX1stIRXSHTjr6IjwQMA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/6YwY7y7oQXSo1fMma252lg/note_3.0-zh-cn.png) 
  
 系统Network Kit和Remote Communication Kit的HTTPS连接默认信任系统预置的CA证书和用户安装的CA证书，可[配置不信任用户安装的CA证书](#配置不信任用户安装的ca证书)提升安全性。
   
@@ -166,7 +166,7 @@ const sessionWithSecurityConfig = rcp.createSession({ requestConfiguration: { se
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/f5Bf5E_STRKEHSsYlyVBTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/LEqm35PVSYaxJe0kady10w/note_3.0-zh-cn.png) 
  
 系统Network Kit和Remote Communication Kit在完成上述配置后，HTTPS连接仍信任系统预置的CA证书和用户安装的CA证书。如需提升安全性，可[配置不信任用户安装的CA证书](#配置不信任用户安装的ca证书)。
   
@@ -192,7 +192,7 @@ curl_easy_setopt(curl, CURLOPT_CATH, "/data/storage/el1/bundle/entry/resources/r
 - 
 应用开发和调测过程中需要进行网络抓包以定位问题和测试。用户通过系统的设置界面安装的CA证书，保存在目录：/data/certificates/user\_cacerts/\{userid\}，其中userid从100开始。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/M-wuiCXISAa5UW5AiW6dkA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/hgVNtAAiQT2R605re2gL4g/caution_3.0-zh-cn.png) 
  
 正式发布的应用版本应默认不信任用户安装的CA证书。
   
@@ -212,7 +212,7 @@ curl_easy_setopt(curl, CURLOPT_CATH, "/data/storage/el1/bundle/entry/resources/r
  
 配置SSL Pinning支持两种方式。如果服务器域名固定，建议采用静态SSL Pinning。否则，采用动态SSL Pinning。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/w4ggrWq7T9OV7mzv5fAsFg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/O-46rvtRTzGENApbd4dhYA/note_3.0-zh-cn.png) 
  
 SSL Pinning要求应用云侧服务器证书的公钥不能变化。如果公钥发生变化，需要修改应用内配置的证书公钥，否则应用的网络连接将失败。因此，建议SSL Pinning配置始终包含至少一个备用公钥。
  

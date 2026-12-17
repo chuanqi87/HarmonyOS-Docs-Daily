@@ -8,7 +8,7 @@
     
 在阅读本文前，建议提前阅读：[@Reusable装饰器：V1组件复用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-reusable)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/egwfJFF3RL2t87r1MsQKTg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/t2WH2nuYSUioobvFGdlnig/note_3.0-zh-cn.png)      
       
 从API version 18开始，可以使用@ReusableV2装饰@ComponentV2装饰的自定义组件。
       
@@ -328,7 +328,7 @@ struct ReusableV2Component {
      
 倘若该复用组件下有子组件时，会在回收和复用时递归调用子组件的aboutToRecycle和aboutToReuse（与子组件是否被标记复用无关），直到遍历完所有的孩子组件。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/shddU6fxS2KQ7rPBr0R0lw/zh-cn_image_0000002792876208.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Fy8uqmV6QU6Zpqq7Ly53Fg/zh-cn_image_0000002834384277.gif)
     
     
      []()[]()     
@@ -421,7 +421,7 @@ struct ReusableV2Component {
 - 点击Reuse/Recycle按钮，此时调用aboutToReuse回调并输出aboutToReuse的日志，@Monitor触发并输出日志info.age change且onRender方法回调输出info.age onRender，UI发生变化。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/1H19Q8dqSUCJ9FlDu-uL-w/zh-cn_image_0000002821836113.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/CSdXxDN5Q72tjJeTiny-nQ/zh-cn_image_0000002805984586.gif)
      
 如果去掉aboutToReuse方法中的自增操作，则上述第四步不会触发@Monitor回调。
      
@@ -624,7 +624,7 @@ struct ReusableV2Component {
      
 开发者可以尝试点击各个变量，并点击Recycle/Reuse按钮查看复用后的重置情况。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/RMSOZsXIRe6e5ay_DlTefA/zh-cn_image_0000002821756113.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/btnVzY-ZTuaJBjX3W4JQ6w/zh-cn_image_0000002834464273.gif)
      
 需要注意的是，上面的例子中noDecoInfo未被重置，如果存在监听noDecoInfo.age的@Monitor，因为noDecoInfo本身未产生变化，所以该@Monitor也不会被重置，因此在后续第一次更改noDecoInfo.age时，IMonitorValue的before值将不会被重置，仍是复用前的值。
      
@@ -706,7 +706,7 @@ struct ReusableV2Component {
 - 点击noDecoInfo.age: 35，UI刷新为noDecoInfo.age: 36，@Monitor触发并输出日志age change from 35 to 36。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/z4xSb0_KQXaXdL3bAAtCAg/zh-cn_image_0000002793036178.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/pyuuN4kRRIu6gC4fniB4Ww/zh-cn_image_0000002806144520.gif)
      
 由于冻结机制的存在，在aboutToRecycle中赋值不会被@Monitor观察到。而在经历完变量重置后，变量又会被赋予新的值，因此对于组件内状态变量来说，在aboutToRecycle中赋值不会有明显的效果；而常量（例如上面的noDecoInfo）由于冻结机制的存在，在aboutToRecycle中更改age也不会被观察到，并且因为不会被重置，所以相关的@Monitor也不会被重置，即这里的age值本身未被重置，也就不会重置与之绑定的@Monitor。最终表现出来的现象即：第二步回调的@Monitor中，monitor.value()?.before得到的值为31，而非age的初始值30。
      
@@ -769,7 +769,7 @@ struct ReusableV2Component {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/V_AQTZQzQvCsrcinS6MoWw/zh-cn_image_0000002792876210.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/YK73yZZCTxOiDrN0dPzmdQ/zh-cn_image_0000002834384279.gif)
     
     
      []()[]()     
@@ -853,7 +853,7 @@ struct ReusableV2Component {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/-IKWRjWeRciqsfoSHiFaTA/zh-cn_image_0000002821836115.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Hjys5WqlTbyC3QF6IFKXVw/zh-cn_image_0000002805984588.gif)
     
     
      []()[]()     
@@ -939,13 +939,13 @@ struct ReusableV2Component {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/zAFko78WQqGBbCGgoNFwWg/zh-cn_image_0000002821756115.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/7dQrAKi3TKur3s-yeKXS-Q/zh-cn_image_0000002834464275.gif)
     
     
      []()[]()     
 #### [h2]在ForEach组件中使用
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/RwICjy8TROivhLGXL7pJWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/7P5PRYv4T4So-t3wze8f7g/note_3.0-zh-cn.png)       
        
 推荐开发者使用Repeat组件的非懒加载场景代替[ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-foreach)组件。
       
@@ -1006,13 +1006,13 @@ struct ReusableV2Component {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/rO_n2_W7SYS6HpctGhWzcg/zh-cn_image_0000002793036180.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/A9QGn3UeTtufIqjCEFKj0A/zh-cn_image_0000002806144522.gif)
     
     
      []()[]()     
 #### [h2]在LazyForEach组件中使用
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/yj1yK70OSdKSKjpok6ULLg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Efli6tuWTaiXIRwTbUTSIg/note_3.0-zh-cn.png)       
        
 推荐开发者使用Repeat组件的懒加载场景代替[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)组件。
       
@@ -1178,4 +1178,4 @@ struct ChildComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/AXEjcb1JRIKLY3NWG1j9mQ/zh-cn_image_0000002792876212.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/YCKMX8yyRF-WSALvPcHI4A/zh-cn_image_0000002834384281.gif)

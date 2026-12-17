@@ -8,7 +8,7 @@
     
 推荐您在提交数字商品审核前、即商品处于草稿/待提交状态下，使用沙盒测试进行调测。您可以通过设置沙盒测试账户，来模拟真实环境下数字商品的交易过程，在测试期间发现问题可以及时进行修复，这样确保了在商品上架生效以后可以提供给用户稳定流畅的商品购买体验。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/JwTPq4UiR0Gdi1K13qYk9w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/k0DPVCagQLeMqdAkGY4Bcw/note_3.0-zh-cn.png)      
       
 沙盒订单并非真实订单，无法在[HarmonyOS 开发者中心]->[开发者管理]->[财务结算]->[收入]->[收益结算]->[支付报表]中查询。
      
@@ -31,17 +31,17 @@
 -          
 选择“沙盒测试账号”，点击“新增”。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/fMbtmkDRSwqd471Sc_us7w/zh-cn_image_0000002793038014.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/3m8gdkDFQyKjcylZRc9YCw/zh-cn_image_0000002805986442.png)
         
         
 -          
 填写测试账号信息后，点击“确认”。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/hQji0OIhSdekyzApNJKcAQ/zh-cn_image_0000002792878044.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/JhjNW5E2QjiGMFsXsEC1Cw/zh-cn_image_0000002834466125.png)
         
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/iZG_N2vuTIyWR91iS93UjA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/l-fWLJRoTkyS7oxpdGhbpg/note_3.0-zh-cn.png)         
          
 此配置需要5~10min才能生效。
         
@@ -107,13 +107,13 @@ IAP购买成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/euXjql08Tr-ILttMvsy0jA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/CPbAyGZyQnCNwY0BRQuzHA/note_3.0-zh-cn.png)       
        
 如果未显示截图的提示页面，表示本次交易未进入沙盒测试环境，继续测试会实际扣费，请参照[沙盒测试能力未生效自检](#沙盒测试能力未生效自检)。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/JlDOlWFuQiO-SvjsO_ERrw/zh-cn_image_0000002821837951.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Z_Q5hZgFSqqsSg92tFBlNg/zh-cn_image_0000002821757953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/34LkF77SRuKI8qs35H6aow/zh-cn_image_0000002806146372.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/tEEPOhYUSSuAkLWAJJR7yw/zh-cn_image_0000002834386131.png)
     
     
      []()[]()     
@@ -143,7 +143,7 @@ IAP扣费成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/QDx2hvCVTROufGOsPSQohg/zh-cn_image_0000002793038016.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/qziI7ysgRcm7M25aruZQrA/zh-cn_image_0000002792878046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/pBQA0TCOT6SjTziWVAN2QA/zh-cn_image_0000002805986444.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/rSyZj6ZBTdiyNhhHnstCFg/zh-cn_image_0000002834466127.png)
     
     
      []()[]()     
@@ -165,7 +165,7 @@ IAP购买成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/tVOB62GhRVyCi6xqYfS-iw/zh-cn_image_0000002821837953.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/2iylxprhRaiMeaqDijJ5hA/zh-cn_image_0000002821757955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/QRtdnbN2QFeCRisy-kibqw/zh-cn_image_0000002806146374.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/nS90x383TH6lZzOvXGE4YA/zh-cn_image_0000002834386133.png)
     
     
      []()[]()     
@@ -183,13 +183,13 @@ IAP购买成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
 -        
 点击待测试退款请求的沙盒订单，跳转至详情页面，点击“对订单有疑问”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/AyxMiqf3TSuM4C3pi-ADtQ/zh-cn_image_0000002793038018.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/t2lFZJemT6OBOCVS0eoXmg/zh-cn_image_0000002805986446.png)
       
       
 -        
 在“对订单有疑问”页面，点击“申请退款”，选择任意的退款原因和填写任意必填资料后，提交退款申请。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/5zcJECUJSOCLso2pYceUDA/zh-cn_image_0000002792878048.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/q0fbkqcmQQmv88TjXQ65aw/zh-cn_image_0000002821837955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/3YDTfxIiQmqN8WCLs643Hg/zh-cn_image_0000002834466129.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/1rLg6J0RSauzUVJgE2T5MA/zh-cn_image_0000002806146376.png)
       
       
 -        
@@ -213,19 +213,19 @@ IAP购买成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
 -        
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站，选择“开发者管理 > 用户与访问”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/hJgSssphRx2SA_GI_yxH2Q/zh-cn_image_0000002821757957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Eor_7jcOQk6DvBHCrYSddQ/zh-cn_image_0000002834386135.png)
       
       
 -        
 左侧导航栏选择“沙盒测试账号”，勾选对应的测试账号，点击右上角的“清除购买历史记录”按钮。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/tej6awmwRJ24GH7pDBs75w/zh-cn_image_0000002793038020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/rCualX-SQBS8VuGD7laodw/zh-cn_image_0000002805986448.png)
       
       
 -        
 在出现的提示弹窗中，点击“确认”按钮，随后该账号在沙盒环境中产生的购买历史记录将被清除，此操作无法被撤销。如果该沙盒账号的购买次数较多，则清除其购买历史记录可能需要更长时间。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/dp1tUkFwQGy9ub5DiIeZcQ/zh-cn_image_0000002792878050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/xB5cVmXtTfKa1NxpqgUycQ/zh-cn_image_0000002834466131.png)
       
      
     
@@ -239,7 +239,7 @@ IAP购买成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
 -        
 开发者登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入“开发者管理 > 用户与访问 > 沙盒测试账号”，配置“[中断此测试账号的购买流程](https://developer.huawei.com/consumer/cn/doc/app/agc-help-testaccount-0000001146438651#section9546175114555)”。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/w0lsU3TwRCmWk6kCYzdzYQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/RqhPWOvlQPq8Ir1iKfbrvg/note_3.0-zh-cn.png)         
          
 当开发者在HarmonyOS 开发者中心中更改了“中断此测试账号的购买流程”配置，需要等待3~5分钟后可尝试进行商品购买以触发数据刷新。
         
@@ -253,7 +253,7 @@ IAP购买成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
 -        
 当用户确认购买后将会收到“服务暂不可用，请稍后重试”的错误提示，而开发者应用将会收到“[1001860056 用户交易被拒绝](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-iap#section1001860056-用户交易被拒绝)”的错误。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/_Moyn_8qQ2C5_pqn9yuAcA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/thfr5XkQTbydt3QM6WBslA/note_3.0-zh-cn.png)         
          
 若购买结果与预期不一致，可尝试等待1分钟后继续购买。
         
@@ -277,7 +277,7 @@ IAP购买成功后的收据信息[PurchaseOrderPayload](https://developer.huawei
 -        
 开发者登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入“开发者管理 > 用户与访问 > 沙盒测试账号”，点击账号，在编辑页面勾选“[中断此测试账号的购买流程](https://developer.huawei.com/consumer/cn/doc/app/agc-help-testaccount-0000001146438651#section9546175114555)”，点击“确认”。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/WACVhSyPQTeRdY3BlMQ5_Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NqHELJ5nRzW4BDiYt6LVmg/note_3.0-zh-cn.png)         
          
 当开发者在HarmonyOS 开发者中心中更改了“中断此测试账号的购买流程”配置，需要等待3~5分钟后可尝试进行商品购买以触发数据刷新。
         

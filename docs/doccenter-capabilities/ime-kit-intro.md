@@ -4,7 +4,7 @@
 # IME Kit简介
    
     
-IME Kit 负责建立编辑框所在应用与输入法应用之间的通信通道，确保两者可以共同协作提供文本输入功能，也为系统应用提供管理输入法应用的能力。
+IME Kit负责建立编辑框所在应用与输入法应用之间的通信通道，确保两者可以共同协作提供文本输入功能，也为系统应用提供管理输入法应用的能力。
     
      []()[]()     
 #### 使用场景
@@ -15,7 +15,7 @@ IME Kit提供输入法框架和输入法服务两类API。用于实现输入法�
      []()[]()     
 #### 框架原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/6i39wNeiROSL2dndTDnEzA/zh-cn_image_0000002792877296.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/HsPzr6iPRhepnW9VLScUjw/zh-cn_image_0000002834385365.png)
     
     
      []()[]()     
@@ -57,7 +57,7 @@ IME Kit提供输入法框架和输入法服务两类API。用于实现输入法�
      []()[]()     
 #### 与相关Kit的关系
      
-ArkUI: IME Kit在输入法软键盘和自绘编辑框时使用ArkUI提供的部分组件、事件、动效、状态管理等能力，例如Text、Button组件，onClick点击事件。
+ArkUI:IME Kit在输入法软键盘和自绘编辑框时使用ArkUI提供的部分组件、事件、动效、状态管理等能力，例如Text、Button组件，onClick点击事件。
     
     
      []()[]()     
@@ -75,7 +75,7 @@ ArkUI: IME Kit在输入法软键盘和自绘编辑框时使用ArkUI提供的部�
     
     
      []()[]()     
-#### IME Kit API参考
+#### API参考
      
       
 -        

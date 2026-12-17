@@ -6,7 +6,7 @@
     
 本模块提供USB管理能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/_mlc4aXHRDCHTbf1hBP_9g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Sp_kO1-rQF-pPgjKJm8x0g/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -53,11 +53,9 @@ addAllowedUsbDevices(admin: Want, usbDeviceIds: Array<UsbDeviceId>): void
 - 已经通过[addDisallowedUsbDevices](#usbmanageradddisallowedusbdevices14)接口添加了禁止使用的USB设备类型。
       
 - 已经通过[addDisallowedPermissiveUsbDevices](#usbmanageradddisallowedpermissiveusbdevices)接口添加了禁止使用的USB设备类型。
-      
-- 已经通过[setExternalStorageInterceptEnable](#usbmanagersetexternalstorageinterceptenable)接口启用了外置存储设备挂载拦截。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/o6wp77HARo2jc4NYfRhE5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/bNYz8gauQ3WK9728DUlI8A/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -144,7 +142,7 @@ removeAllowedUsbDevices(admin: Want, usbDeviceIds: Array<UsbDeviceId>): void
 - 当USB设备不再需要或存在安全风险时，从允许名单中移除
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/CMYYnyIJQAy70H3Xr4lYZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Oqt11QDLSSqDQ338fR1Odw/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -362,11 +360,13 @@ setUsbStorageDeviceAccessPolicy(admin: Want, usbPolicy: UsbPolicy): void
      
 设置USB存储设备（baseClass = 0x08）访问策略。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/eXBVd7NdQNKyC2rc52YL_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QJE5laElTB-VUEXf1IZOPw/note_3.0-zh-cn.png)       
        
 在调用接口前，确保已暂停USB存储设备的读写操作，保证操作的稳定性和数据的完整性，否则可能出现不可预期的异常。
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则。严格优先级：禁用 > 只读 > 可读可写。
+       
+通过本接口设置USB存储设备访问策略为只读或可读可写后，若后续通过[setExternalStorageInterceptEnable](#usbmanagersetexternalstorageinterceptenable)接口启用外置存储设备挂载拦截，并通过[setExternalStorageDeviceMountPolicy](#usbmanagersetexternalstoragedevicemountpolicy)接口设置挂载策略，最终生效的为挂载策略。
       
      
      
@@ -621,7 +621,7 @@ addDisallowedUsbDevices(admin: Want, usbDevices: Array<UsbDeviceType>): void
      
 添加禁止使用的USB设备类型。一般使用场景：企业安全管理场景，需要禁用特定类型的USB设备；防止数据泄露：禁用USB存储设备类型；设备管理员需要根据安全策略，禁止使用某些类型的USB设备；配合[removeDisallowedUsbDevices](#usbmanagerremovedisallowedusbdevices14)接口实现USB设备类型的动态管理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/BL7oSdzYRwu8RPNSDmGaeg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/AUeBkV7wSPOSR85Cd_POdA/note_3.0-zh-cn.png)       
        
 推荐使用[addDisallowedPermissiveUsbDevices](#usbmanageradddisallowedpermissiveusbdevices)接口。
        
@@ -639,8 +639,6 @@ addDisallowedUsbDevices(admin: Want, usbDevices: Array<UsbDeviceType>): void
 - 已经通过[setDisallowedPolicyForAccount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionssetdisallowedpolicyforaccountdeprecated)接口禁用了某用户USB存储设备写入能力。
       
 - 已经通过[addDisallowedPermissiveUsbDevices](#usbmanageradddisallowedpermissiveusbdevices)接口添加了禁止使用的USB设备类型。
-      
-- 已经通过[setExternalStorageInterceptEnable](#usbmanagersetexternalstorageinterceptenable)接口启用了外置存储设备挂载拦截。
      
      
 需要权限： ohos.permission.ENTERPRISE_MANAGE_USB
@@ -724,7 +722,7 @@ removeDisallowedUsbDevices(admin: Want, usbDevices: Array<UsbDeviceType>): void
 - 当某些USB设备类型不再存在安全风险时，从禁用名单中移除
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/CPmBfBifTbe_RqiQ6n3IhA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/mckNnW7PTFO1HZuUiay1zA/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -954,13 +952,11 @@ addDisallowedPermissiveUsbDevices(admin: Want, usbDevices: Array<PermissiveUsbDe
 - 已经通过[addAllowedUsbDevices](#usbmanageraddallowedusbdevices)接口添加了USB设备可用名单。
       
 - 已经通过[setDisallowedPolicyForAccount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionssetdisallowedpolicyforaccountdeprecated)接口禁用了某用户USB存储设备写入能力。
-      
-- 已经通过[setExternalStorageInterceptEnable](#usbmanagersetexternalstorageinterceptenable)接口启用了外置存储设备挂载拦截。
      
      
 起始版本： 26.0.0
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Wmek4eH_QGq70HhAhjyntQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3VKJVKPPQ2-Gf_PBiQWqMw/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -1055,7 +1051,7 @@ removeDisallowedPermissiveUsbDevices(admin: Want, usbDevices: Array<PermissiveUs
      
 起始版本： 26.0.0
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/gyksAHkHS0S1EhM-uPAoXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/fn8qGao7RiSLhR-vEL5Npw/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -1520,9 +1516,9 @@ usbManager.getAllowedOpticalDiscDriveBurnUsbDevices(common.QueryPolicy.SELF).the
      
 setExternalStorageInterceptEnable(enable: boolean): void
      
-设置外置存储设备挂载拦截的启用状态。调用此接口前，此设备必须通过[HEM商用部署](https://developer.huawei.com/business/cn/doc/HEM/hem_user-guide_add-reseller_management-resellerr-0000002469112100)。设置拦截使能成功后，不会影响已经挂载的外置存储设备；新插入的外置存储设备将不再自动挂载，需调用[usbManager.setExternalStorageDeviceMountPolicy](#usbmanagersetexternalstoragedevicemountpolicy)接口对其进行挂载。取消拦截使能后，未挂载的外置存储设备需重新插拔才能挂载成功。拦截的外置存储设备仅支持[common.DiskType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-common#disktype)对应类型。
+设置外置存储设备挂载拦截的启用状态。调用此接口前，此设备必须通过[HEM商用部署](https://developer.huawei.com/business/cn/doc/HEM/hem_user-guide_add-reseller_management-resellerr-0000002469112100)。设置拦截使能成功后，不会影响已经挂载的外置存储设备；新插入的外置存储设备将不再自动挂载，系统会通过[onUnmountExternalStorageDevice](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterpriseadminextensionability#onunmountexternalstoragedevice)回调函数（该回调函数无需注册即可触发）上报插入的外置存储设备信息，再通过[usbManager.setExternalStorageDeviceMountPolicy](#usbmanagersetexternalstoragedevicemountpolicy)接口对其进行挂载。取消拦截使能后，未挂载的外置存储设备需重新插拔才能挂载成功。拦截的外置存储设备仅支持[common.DiskType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-common#disktype)对应类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/id7I0ugVQVqngjMzCByhuQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/-fdjE7o-TSa9GvP933roag/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则。只要任一MDM应用设置拦截使能，系统即保持拦截使能。
       
@@ -1531,15 +1527,7 @@ setExternalStorageInterceptEnable(enable: boolean): void
 以下情况下，启用外置存储设备挂载拦截（enable为true）会报策略冲突：
      
       
-- 已经通过[addDisallowedPermissiveUsbDevices](#usbmanageradddisallowedpermissiveusbdevices)接口添加了禁止使用的USB设备类型。
-      
-- 已经通过[addDisallowedUsbDevices](#usbmanageradddisallowedusbdevices14)接口添加了禁止使用的USB设备类型。
-      
-- 已经通过[setDisallowedPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionssetdisallowedpolicydeprecated)接口禁用了设备USB能力。
-      
-- 已经通过[addAllowedUsbDevices](#usbmanageraddallowedusbdevices)接口添加了USB设备可用名单。
-      
-- 已经通过[setDisallowedPolicyForAccount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionssetdisallowedpolicyforaccountdeprecated)接口禁用了某用户USB存储设备写入能力。
+- 已经通过[setDisallowedPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionssetdisallowedpolicy24)接口禁用了设备USB能力。
       
 - 已经通过[setUsbStorageDeviceAccessPolicy](#usbmanagersetusbstoragedeviceaccesspolicy)接口设置了USB存储设备访问策略为禁用。
      

@@ -87,7 +87,7 @@ export default class EntryBackupAbility extends BackupExtensionAbility {
  
 为解决该问题，系统提供数据迁移公共目录文件继承方案，支持应用将记录的HarmonyOS公共媒体库文件URI或者路径转换为对应的HarmonyOS NEXT公共媒体库文件URI或者路径，并且返回对应文件类型。当应用需要在HarmonyOS NEXT中访问公共媒体库中的文件时，可以使用转换后的HarmonyOS NEXT公共媒体库文件URI或者路径，通过HarmonyOS NEXT提供的公共媒体库API进行授权访问。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/WfiF-MtgQ8iqvrER1_Mr1Q/zh-cn_image_0000002821757127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4Ybbo0YKQyS81SR1qPifrQ/zh-cn_image_0000002834465281.png)
  
   
 []()[]()
@@ -95,6 +95,6 @@ export default class EntryBackupAbility extends BackupExtensionAbility {
 
 应用可以调用Scenario Fusion Kit的接口[convertFileUris()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scenario-fusion-fileuriresult#convertfileuris)，将记录的HarmonyOS公共媒体库文件URI或者路径转换为HarmonyOS NEXT可访问的URI或者路径，并获取到对应文件类型。其中媒体文件类型请参考[继承媒体文件访问权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/medialibrary-request-photouris-permission)，其他类型文件可通过[基础文件接口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-file-access)进行操作。convertFileUris()接口详细使用指导请参考：[基于融合场景服务实现文件路径转换参考指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-api-path-conversion)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/OKYBzKZ8ReafA4RiXJsA6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/suiZN3K6SraB6MpAhb5L7Q/note_3.0-zh-cn.png) 
  
 开发者可以在数据迁移的过程中，通过该接口将HarmonyOS公共媒体库文件URI或者路径转换为对应的HarmonyOS NEXT公共媒体库文件URI或者路径，并重新保存，便于后续使用。

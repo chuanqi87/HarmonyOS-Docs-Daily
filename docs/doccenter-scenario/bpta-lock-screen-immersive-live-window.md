@@ -11,7 +11,7 @@
  
 图1 用户获取实时信息界面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/WmGMViL3TXWH_uZU1HGvtQ/zh-cn_image_0000002484414413.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/NnXoXCenQV21OYKLwvEPtw/zh-cn_image_0000002807108294.png)
  
 当用户退出主界面操作后，可通过下拉通知栏或点击胶囊态实况窗快速获取导航概要；当设备进入锁屏状态时，将进一步展示沉浸式锁屏实况窗界面。这种设计可实现实时获取当前信息，既保证了核心业务流的持续可视化，又实现了用户注意力资源的智能分配。
  
@@ -23,7 +23,7 @@
 
 图2 在锁屏页面点击实况窗打开锁屏沉浸实况窗
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/XhLp72g4QlyZmrfdofrOMg/zh-cn_image_0000002484415005.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/OzjVfH4lQ8yhEHMf3j2Aow/zh-cn_image_0000002807108296.gif)
  
 锁屏沉浸实况窗的创建依赖于实况窗功能，用户需要点击实况窗展开完整锁屏沉浸实况窗卡片。因此创建锁屏沉浸实况窗的应用需要申请实况窗权限和锁屏沉浸实况窗权限，详情请参考Live View Kit（实况窗服务）的[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-preparations)。
  
@@ -35,7 +35,7 @@
  
 图3 车道级导航锁屏沉浸实况窗
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/kTvawXMZQoqBqSW3RnwkRw/zh-cn_image_0000002484291273.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/xkJ8nuuHSX6HBl8dKce-xw/zh-cn_image_0000002835548023.gif)
  
 由于锁屏状态的特殊性，锁屏沉浸实况窗通常为被动更新，因此需要有合理的更新策略。以车道级导航为例，当用户的车辆所在车道发生变化时，应更新车道信息，并定期更新导航信息，以保持锁屏沉浸实况窗内容的新鲜感和实时性，确保用户能够持续获取信息并合理分配注意力资源。
  
@@ -46,7 +46,7 @@
  
 图4 锁屏沉浸实况窗架构图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/DPVbamPRTqaRdGWObl8Tyg/zh-cn_image_0000002309310946.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/9SCXFzOxQz-J-OyVYAhm-w/zh-cn_image_0000002835548027.png)
  
 锁屏沉浸实况窗的创建和更新依赖于[Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/live-view-kit-guide)，具体流程如下：
  
@@ -161,7 +161,7 @@ onSessionCreate(_want: Want, session: UIExtensionContentSession): void {
  
 图5 锁屏沉浸实况窗实时更新
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ZB1T6CkdSnCqu5W79WHsHQ/zh-cn_image_0000002484410785.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/-uod9KLYSHW-nMJrdkMqnQ/zh-cn_image_0000002835548025.gif)
  
  
 []()[]()
@@ -201,7 +201,7 @@ onSessionCreate(_want: Want, session: UIExtensionContentSession): void {
  
 图6 锁屏沉浸实况窗实时更新时序图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/IdAznuxuR-6yQOSm4YPIEw/zh-cn_image_0000002343349997.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/SuDr7vz6RxiGnpU6gsJeeA/zh-cn_image_0000002807108298.png)
  
 
 - 申请后台长时任务，确保在后台能够发布公共事件以传递更新数据。
@@ -419,7 +419,7 @@ try {
 
 图7 手机折叠态和展开态锁屏沉浸实况窗对比图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/ZF2evjFbSk-kE-U_9EuhuQ/zh-cn_image_0000002451295374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Jy2B3jhfTn2OTx5gba-Llw/zh-cn_image_0000002835388047.png)
  
 为了适配不同尺寸的实况卡片和多样化的设备形态，沉浸式实况展示应采用自适应的多断点布局方案，以确保在各种产品上能够实现自适应布局。可以参考[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)。
  

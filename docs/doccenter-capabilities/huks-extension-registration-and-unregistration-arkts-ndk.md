@@ -52,7 +52,7 @@ ArkTS接口
       
       
 -        
-调用[registerProvider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)接口，需捕获BusinessError处理失败。
+调用[registerProvider()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)接口，需捕获BusinessError处理失败。
       
      
      
@@ -72,7 +72,7 @@ target_link_libraries(entry PUBLIC libhuks_ndk.z.so libhuks_external_crypto.z.so
       
       
 -        
-调用注册接口[OH_Huks_RegisterProvider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_registerprovider)。
+调用注册接口[OH_Huks_RegisterProvider()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_registerprovider)。
       
      
     
@@ -295,7 +295,7 @@ static napi_value registerProvider(napi_env env, napi_callback_info info)
       
       
 -        
-调用[registerProvider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)接口，需捕获BusinessError处理失败。
+调用[registerProvider()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)接口，需捕获BusinessError处理失败。
       
      
     
@@ -430,11 +430,11 @@ ArkTS接口
      
       
 -        
-构造注销参数，注销单个ability需要传入[HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)参数。批量注销不需要传入[HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)参数。
+构造注销参数，注销单个Ability需要传入[HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)参数。批量注销不需要传入[HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)参数。
       
       
 -        
-调用注销接口[unregisterProvider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptounregisterprovider)。
+调用注销接口[unregisterProvider()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptounregisterprovider)。
       
      
      
@@ -450,11 +450,11 @@ target_link_libraries(entry PUBLIC libhuks_ndk.z.so libhuks_external_crypto.z.so
       
       
 -        
-构造注销参数，注销单个ability需要传入[OH_HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-type-h#oh_huks_externalcryptotag)。批量注销不需要传入[OH_HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-type-h#oh_huks_externalcryptotag)。
+构造注销参数，注销单个Ability需要传入[OH_HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-type-h#oh_huks_externalcryptotag)。批量注销不需要传入[OH_HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-type-h#oh_huks_externalcryptotag)。
       
       
 -        
-调用注销接口[OH_Huks_UnregisterProvider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_unregisterprovider)。
+调用注销接口[OH_Huks_UnregisterProvider()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_unregisterprovider)。
       
      
     
@@ -464,7 +464,7 @@ target_link_libraries(entry PUBLIC libhuks_ndk.z.so libhuks_external_crypto.z.so
      
 ArkTS接口
      
-注销单个ability
+注销单个Ability
      
 ```TypeScript
 import { huksExternalCrypto } from '@kit.UniversalKeystoreKit';
@@ -575,7 +575,7 @@ struct OH_Huks_Blob StringToBlob(const std::string &str)
 }
 ```
      
-注销单个ability：
+注销单个Ability：
      
 ```
 static napi_value unregisterSingleProvider(napi_env env, napi_callback_info info)

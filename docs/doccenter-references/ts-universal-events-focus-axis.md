@@ -6,7 +6,7 @@
     
 焦点轴事件是指在与游戏手柄交互时，通过十字按键或者操纵杆上报的轴事件，此轴事件通过获得焦点的组件分发并回调给应用。若组件默认可获焦，如Button，则不需要额外设置属性。若组件在默认情况下不可获焦，如Text和Image，可以通过将[focusable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-focus#focusable)属性设置为true来启用焦点轴事件。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/77GtUo_bRReAb_7HQE1KwA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/xMUfqYFmS5G1dA2yhtLP3w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -121,4 +121,4 @@ struct FocusAxisEventExample {
      
 游戏手柄操纵杆移动时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/IeZFdrmpTi2E9eQT-w1VAQ/zh-cn_image_0000002821758579.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/I4Y2CNCZRdC7mD4uhlSrkQ/zh-cn_image_0000002806147004.png)

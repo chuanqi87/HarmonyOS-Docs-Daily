@@ -6,7 +6,7 @@
     
 本模块提供了后台子进程管控接口。开发者可以通过本模块接口对子进程进行压制、解压制，避免子进程过多占用系统资源，导致系统使用卡顿。本模块接口仅对通过[OH_Ability_StartNativeChildProcess](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-child-process-h#oh_ability_startnativechildprocess)接口创建的子进程生效。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/oWcwXIarTqighgPj2TpO8w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/nseP1fxXR9uqMi_qe1OW0Q/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 17开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -140,7 +140,7 @@ setPowerSaveMode(pid: number, powerSaveMode: PowerSaveMode): Promise<void>
 - 应用需要执行压缩、解压缩、编译等耗时较长的计算任务，不希望这些任务受到显著的CPU资源限制（即被迫进入能效模式）。
      
      
-设备行为差异：该接口在PC/2in1中可正常调用，在其他设备类型中返回801错误码。
+设备行为差异： 该接口在PC/2in1中可正常调用，在其他设备类型中返回801错误码。
      
 需要权限： ohos.permission.BACKGROUND_MANAGER_POWER_SAVE_MODE
      
@@ -224,7 +224,7 @@ isPowerSaveMode(pid: number): Promise<boolean>
      
 查询进程是否处于能效模式，使用Promise异步回调。
      
-设备行为差异：该接口在PC/2in1中可正常调用，在其他设备类型中返回801错误码。
+设备行为差异： 该接口在PC/2in1中可正常调用，在其他设备类型中返回801错误码。
      
 需要权限： ohos.permission.BACKGROUND_MANAGER_POWER_SAVE_MODE
      

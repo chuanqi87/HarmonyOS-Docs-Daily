@@ -33,11 +33,11 @@ ArkTS卡片白屏问题定位请参考[服务卡片显示问题定位指导](htt
      
 导入particleAbility、audio、camera、media、backgroundTaskManager后应用崩溃，FaultLog指向相关调用行。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/VTito48PTSqp0TRGivGwOA/zh-cn_image_0000002793037264.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/_8SvUUJZSOyWOv-EqKPTww/zh-cn_image_0000002806145606.png)
      
 报错对应的代码行如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/3D91qNiGRCie3iUTI48bbg/zh-cn_image_0000002792877294.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/4qbldOW7QPyCrPslJZV0vA/zh-cn_image_0000002834385363.png)
     
     
      []()[]()     

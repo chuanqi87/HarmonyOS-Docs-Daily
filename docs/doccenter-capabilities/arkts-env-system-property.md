@@ -6,7 +6,7 @@
     
 在多设备开发的场景中，开发者可以使用[@Env](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-env-system-property)装饰器监听系统环境变量的改变，并根据系统环境变量来进行相应的场景判断，以减少不同设备间的适配逻辑和重复开发。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/uQGRsqfhQ2WD08v5t3MpLQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/V3Zn8_TPS9KnjtUEIf7ptA/note_3.0-zh-cn.png)      
       
 从API version 22开始，@Env支持在[@Component](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#component)和[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)中使用。
       
@@ -311,11 +311,11 @@ struct CompInvalid {
      
 流程图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/z9XQUnoDQoG5QLjJCIUaYA/zh-cn_image_0000002821836357.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/b5ino4w9Q9-15h9wgnJ56w/zh-cn_image_0000002805984830.png)
      
 基于上面流程，下面的示例中以@Env使用SystemProperties.BREAK_POINT为例，各个组件中的初始化如下图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/UYR12sl9RAGG_xo_nf4Bxw/zh-cn_image_0000002821756357.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/uURN8kHXRYSYrohPrLDWsQ/zh-cn_image_0000002834464517.png)
      
       
 - Child1初始化@Env(SystemProperties.BREAK_POINT)：       
@@ -864,7 +864,7 @@ struct SubWindow {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Jc7yVBHGTaerHWyv9Fj1Lg/zh-cn_image_0000002793036422.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/BwMOvs9FRF2tNgkH6ohm3g/zh-cn_image_0000002806144766.gif)
      
 可以使用lambda闭包函数将ComponentUnderBuilderNode中的@Env向下传递。通过这种方式ComponentUnderBuilderNode中的@Env可以收集到子组件Comp内组件的依赖，在切换窗口实例的时候触发Comp内组件的刷新。
      
@@ -904,7 +904,7 @@ struct Comp {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/NVPKAqZmQgSs1WjTLEyUBg/zh-cn_image_0000002792876454.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/k2Yp18pBQEmnkiCAVcx9qA/zh-cn_image_0000002834384525.gif)
     
     
      []()[]()     
@@ -957,7 +957,7 @@ struct ChildV1 {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/WC2GaKlOSKaZNAr3TEv4WQ/zh-cn_image_0000002821836359.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/deyy-s6mS4WVOyWu8-AvsQ/zh-cn_image_0000002805984832.png)
      
 在@ComponentV2中，可通过@Monitor监听@Env装饰变量的变化。需要注意的是，仅当@Env装饰的变量被整体赋值时才会触发@Monitor监听回调，其内部属性的变化不会触发回调。
      
@@ -1011,4 +1011,4 @@ struct Child {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/CwazBtvPTWGf9s8DdswcFQ/zh-cn_image_0000002821756359.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/pLzIOUAISH2YcmyC0mw1OA/zh-cn_image_0000002834464519.png)

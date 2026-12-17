@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0011)
 
 []()[]()  
-# ArkUI-List组件滚动与滑动常见问题
+# List组件滑动与功能实现常见问题
  
 
 Q：如何实现列表既可以左右滑、又可以上下滑动？
@@ -485,7 +485,7 @@ struct ListVisibleByH {
  
 效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/N--rzSGMTJupIkpsjj4iOA/zh-cn_image_0000002795262643.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/jPzetgCsRta4olHxP37-LA/zh-cn_image_0000002795262643.png)
  
 
  
@@ -518,7 +518,7 @@ A：List组件控制滑动幅度和范围的方法如下：
  
 控制offsetRemain，滑动速度很缓慢，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/rsTh35rGRD62k9V1I5cwIA/zh-cn_image_0000002766024018.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/806ASPPuTuuVh2LbgZ9IWQ/zh-cn_image_0000002766024018.png)
  
 
 - onScrollIndex的入参firstIndex超过预期值时，表示已经滑动出了预期范围，用this.scroller.scrollToIndex()把滑动强制拉回到预期值。核心代码如下：
@@ -532,7 +532,7 @@ A：List组件控制滑动幅度和范围的方法如下：
  
 下滑超过10之后继续滑动，会强制跳回10，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/UQ4bWGvdTWWOnR8J8o7UKA/zh-cn_image_0000002795262887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/aziTbMY2TD2I4En6usFyBg/zh-cn_image_0000002795262887.png)
  
 全量代码如下：
  
@@ -673,7 +673,7 @@ struct ListChat {
  
 
 - 效果图：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/8--O2s1-QDObGpQqQ3lH8Q/zh-cn_image_0000002795423231.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/F0un30zAQcmNwIgffwtFIg/zh-cn_image_0000002795423231.png)
  
 
  
@@ -681,7 +681,7 @@ struct ListChat {
 场景二：消息列表从底部开始加载，点击按钮回到最新位置。
 
 - 实现原理：将List组件的[stackFromEnd](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#stackfromend19)属性设置为true可以实现列表从底部开始布局加载，给[scrollEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolledge)绑定List底部边界，实现跳转回到最新位置。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ovPgNXCOTsGR9ctt5dCfnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/RrHDmVNOS46i1ihwOmvAfQ/note_3.0-zh-cn.png) 
 
 属性stackFromEnd从API version 19开始支持使用。
  
@@ -747,7 +747,7 @@ struct ListBottom {
  
 
 - 效果图：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/_6uF-dh8R4OKwXv4fnvCww/zh-cn_image_0000002765865230.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/RvkE4MarQX-JtC-bGg8Jcw/zh-cn_image_0000002765865230.png)
  
 
  
@@ -845,7 +845,7 @@ struct ImageChatPage {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/GdXDyVMbTfWLlIiCG3CJ8A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/xCjFOfjBQHi5A3CE4icq_Q/note_3.0-zh-cn.png) 
 
 [scrollEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolledge)不能在aboutToAppear中调用（此时组件未完成渲染），应在onAppear回调或数据变化后的延迟回调中调用。
  
@@ -985,4 +985,204 @@ struct BindSheetTwoPage {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/WRSy3rV-SKW7YJTimr83Pg/zh-cn_image_0000002795424595.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/MTl8gb8pSwqWJtjYEX8VJg/zh-cn_image_0000002795424595.png)
+ 
+Q：如何通过List组件实现多标签页切换功能的界面？
+ 
+所有的ListItem按标签分为三类，该界面的具体效果诉求如下：
+ 
+
+- 响应滚动位置；例如，在资讯列表滚动时，如果滚动到第二个分类，则顶部分类标签栏也需要更新到对应的位置；
+
+- 控制滚动位置；例如，点击标签，自动跳转到该标签对应分类中的第一个元素；
+
+- 滑动后每个分类的末尾元素需要靠后对齐；例如，下图中的hotPage5是靠后对齐。
+
+ 
+A：实现方式如下：
+ 
+
+- 使用List组件的[onScrollIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#onscrollindex)获取到当前界面的子组件的标号（currentListIndex），根据子组件标号操作对应标签颜色变化，实现标签响应列表滚动位置的效果；
+
+- 使用[onClick](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click#onclick12)为组件添加点击事件，该事件发生后调用[scrollToIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolltoindex)滑动到指定Index，实现List组件跳转；
+
+- 使用通用事件[onTouch](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch#ontouch)识别抬手时，当前界面的子组件的标号（currentListIndex）是末尾元素时，调用[scrollToIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolltoindex)方法实现靠后对齐效果。
+使用[onClick](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click#onclick12)为组件添加点击事件，该事件发生后调用[scrollToIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolltoindex)滑动到指定Index，实现List组件跳转;
+ 
+使用通用事件[onTouch](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch#ontouch)识别抬手时，当前界面的子组件的标号（currentListIndex）是末尾元素时，调用[scrollToIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolltoindex)方法实现靠后对齐效果；
+ 
+```ts
+@Entry
+@Component
+struct TabsExample {
+  private arr: number[] = [];
+  private arrTitleBar: string[] = ['g1', 'g2', 'g3'];
+  private arrTitleBarEx: string[] = ['c0-5', 'c6-10', 'c11-14'];
+  private arrContent: string[] = ['content1: XXXXXXXXXXXXX', 'content2: XXXXXXXXXXXXX', 'content3: XXXXXXXXXXXXX'];
+  private scrollerForList: Scroller = new Scroller();
+  @State currentListIndex: number = 0;
+
+  aboutToAppear() {
+    for (let i = 0; i < 15; i++) {
+      this.arr.push(i);
+    }
+  };
+
+  // 自定义的构建标签栏内容的方法，接收标签标题和目标索引作为参数
+  @Builder
+  tabBuilder(title: string, targetIndex: number) {
+    Column() {
+      Button(title).fontColor(0 === targetIndex ? Color.White : Color.Black).backgroundColor('rgba(0, 0, 0, 0.05)');
+    }.width('100%')
+    .height(30);
+
+  };
+
+  // 自定义的构建标签栏内容的方法，接收标签标题和目标索引作为参数
+  @Builder
+  newsBuilder(targetIndex: number) {
+    Column() {
+      // 三元表达式判别标签内容及颜色
+      Text(this.calcNewsGroup(this.currentListIndex) === targetIndex ? this.arrTitleBarEx[targetIndex] :
+        this.arrTitleBar[targetIndex])
+        .margin({
+          top: 8,
+          bottom: 8,
+          left: 8,
+          right: 8
+        })
+        .onClick(() => {
+          // 实现点击标签list组件可以自动跳转到该标签对应listitem分类的首个item
+          this.scrollerForList.scrollToIndex(this.clickToNewsGroup(targetIndex), true);
+        })
+        .fontColor(this.calcNewsGroup(this.currentListIndex) === targetIndex ? Color.Black : Color.Gray);
+    }
+    .height(33)
+    .width(70)
+    .margin({ right: 20 })
+    .backgroundColor(this.calcNewsGroup(this.currentListIndex) === targetIndex ? 'rgba(255, 255, 255, 1)' :
+      'rgba(242, 243, 245, 1)')
+    .borderRadius(16)
+    .margin({
+      left: 10,
+      right: 10,
+      top: 40,
+      bottom: 40
+    });
+  };
+
+  calcNewsGroup(index: number): number {
+    if (index <= 5) {
+      return 0;
+    } else if (index <= 10 && index > 5) {
+      return 1;
+    } else {
+      return 2;
+    }
+  };
+
+  clickToNewsGroup(index: number): number {
+    if (index === 0) {
+      return 0;
+    } else if (index === 1) {
+      return 6;
+    } else {
+      return 11;
+    }
+  };
+
+  calcScrollAlign(index: number): ScrollAlign {
+    if (index === 5 || index === 10) {
+      return ScrollAlign.END;
+    } else if (index === 6 || index === 11) {
+      return ScrollAlign.START;
+    } else {
+      return ScrollAlign.AUTO;
+    }
+  };
+
+  // 组件的构建方法，用于定义组件的整体UI结构和布局
+  build() {
+    Column() {
+      // 画面顶部的标签
+      Column() {
+        Column() {
+          Row() {
+            this.newsBuilder(0);
+            this.newsBuilder(1);
+            this.newsBuilder(2);
+          }
+          .height(20);
+        }
+        .width('90%') // 设置宽度
+        .height(40) // 设置高度
+        .backgroundColor('rgba(242, 243, 245, 1)') // 背景色（可自定义）
+        .borderRadius(20) // 半径为高度的一半（60 / 2 = 30），形成胶囊形
+        .margin({ left: 18, right: 18 })
+        .justifyContent(FlexAlign.Center)
+        .alignItems(HorizontalAlign.Center);
+
+
+        // 画面中部的List组件，用于创建水平滚动的列表，设置了列表项间距、初始索引和滚动条
+        Row() {
+          List({ space: 20, initialIndex: 0, scroller: this.scrollerForList }) {
+            ForEach(this.arr, (item: number) => {
+              ListItem() {
+                Column() {
+                  Text('hotPage' + item)
+                    .width('100%')
+                    .fontSize(16)
+                    .fontColor(Color.Black)
+                    .backgroundColor('rgba(241, 243, 245, 1)')
+                    .borderRadius(16)
+                    .margin({ top: 20, bottom: 20 })
+                    .textAlign(TextAlign.Center)
+                    .align(Alignment.Top);
+                  Text('Content ' + this.arrContent[item % 3])
+                  // .textAlign(TextAlign.Center)
+                    .align(Alignment.Top);
+                }
+                .height('100%')
+                .justifyContent(FlexAlign.Start)
+                .alignItems(HorizontalAlign.Center);
+
+              }
+              .backgroundColor('rgba(242, 243, 245, 1)')
+              .borderRadius(16)
+              .width('100%')
+              .height('100%');
+            }, (item: number) => JSON.stringify(item));
+          }
+          .onScrollIndex((firstIndex: number, lastIndex: number, centerIndex: number) => {
+            this.currentListIndex = centerIndex; // 获取到当前界面居中的子组件listitem
+          })
+          .chainAnimation(true)
+          .edgeEffect(EdgeEffect.Spring)
+          .listDirection(Axis.Horizontal)
+          .height('100%')
+          .width('100%')
+          // 识别抬手时，listitem为每个分类的末尾item既调用scrollToIndex并靠后对齐
+          .onTouch((event?: TouchEvent) => {
+            if (event) {
+              if (event.type === TouchType.Up) {
+                this.scrollerForList.scrollToIndex(this.currentListIndex, true,
+                  (this.currentListIndex === 5 || this.currentListIndex === 10) ? ScrollAlign.END :
+                    ScrollAlign.START);
+              }
+            }
+          });
+        }
+        .alignItems(VerticalAlign.Top)
+        .width('100%')
+        .height('100%')
+        .padding({ top: 10 });
+      }
+      .width('90%')
+      .height('100%')
+      .justifyContent(FlexAlign.SpaceBetween)
+      .alignItems(HorizontalAlign.Start);
+    }
+    .width('100%');
+  };
+}
+```

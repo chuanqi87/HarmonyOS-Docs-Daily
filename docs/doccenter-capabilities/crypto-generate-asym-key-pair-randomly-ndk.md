@@ -23,15 +23,15 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoAsymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)，指定字符串参数'RSA1024|PRIMES_2'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（OH_CryptoAsymKeyGenerator）。
+调用[OH_CryptoAsymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)，指定字符串参数'RSA1024|PRIMES_2'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（OH_CryptoAsymKeyGenerator）。
       
       
 -        
-调用[OH_CryptoAsymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，随机生成非对称密钥对象（OH_CryptoKeyPair）。
+调用[OH_CryptoAsymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，随机生成非对称密钥对对象（OH_CryptoKeyPair）。
       
       
 -        
-调用[OH_CryptoPubKey_Encode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptopubkey_encode)获取公钥对象的二进制数据。
+调用[OH_CryptoPubKey_Encode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptopubkey_encode)获取公钥对象的二进制数据。
       
      
      
@@ -40,7 +40,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 #include "CryptoArchitectureKit/crypto_asym_key.h"
 #include "file.h"
 
-OH_Crypto_ErrCode generateRSAKey()
+OH_Crypto_ErrCode GenerateRSAKey()
 {
     OH_CryptoAsymKeyGenerator *ctx = nullptr;
     OH_CryptoKeyPair *keyPair = nullptr;
@@ -84,15 +84,15 @@ OH_Crypto_ErrCode generateRSAKey()
      
       
 -        
-调用[OH_CryptoAsymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)，指定字符串参数'SM2_256'，创建密钥算法为SM2、密钥长度为256位的非对称密钥生成器（OH_CryptoAsymKeyGenerator）。
+调用[OH_CryptoAsymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)，指定字符串参数'SM2_256'，创建密钥算法为SM2、密钥长度为256位的非对称密钥生成器（OH_CryptoAsymKeyGenerator）。
       
       
 -        
-调用[OH_CryptoAsymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，随机生成非对称密钥对象（OH_CryptoKeyPair）。
+调用[OH_CryptoAsymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，随机生成非对称密钥对对象（OH_CryptoKeyPair）。
       
       
 -        
-调用[OH_CryptoPubKey_Encode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptopubkey_encode)获取公钥对象的二进制数据。
+调用[OH_CryptoPubKey_Encode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptopubkey_encode)获取公钥对象的二进制数据。
       
      
      
@@ -101,7 +101,7 @@ OH_Crypto_ErrCode generateRSAKey()
 #include "CryptoArchitectureKit/crypto_asym_key.h"
 #include "file.h"
 
-OH_Crypto_ErrCode generateSM2Key()
+OH_Crypto_ErrCode GenerateSM2Key()
 {
     OH_CryptoAsymKeyGenerator *ctx = nullptr;
     OH_CryptoKeyPair *dupKeyPair = nullptr;

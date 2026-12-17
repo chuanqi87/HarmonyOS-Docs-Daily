@@ -4,7 +4,7 @@
 # ArkTS API错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/lTdykFf_QO-xm5_QpBCdrg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/75nEAHQITHihBX7k3lIunQ/note_3.0-zh-cn.png) 
  
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)说明文档。
   
@@ -23,17 +23,31 @@ Capability is not configured.
  
 可能原因
  
-1、未开通天气服务。
- 
-2、应用签名配置不正确。
+
+- 
+未开通天气服务。
+  
+
+- 
+应用签名配置不正确。
+  
+
  
 处理步骤
  
-1、确认用户已开通天气服务。
- 
-2、参考[配置签名信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview#配置签名信息)的流程，确认应用签名配置正确。
- 
-3、通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+
+- 
+确认用户已开通天气服务。
+  
+
+- 
+参考[配置签名信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview#配置签名信息)的流程，确认应用签名配置正确。
+  
+
+- 
+通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+  
+
  
   
 []()[]()
@@ -53,9 +67,15 @@ The requested longitude and latitude grid point lacks data.
  
 处理步骤
  
-1、可以利用搜索引擎检查经纬度数据是否是陆地区域。
- 
-2、通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+
+- 
+可以利用搜索引擎检查经纬度数据是否是陆地区域。
+  
+
+- 
+通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+  
+
  
   
 []()[]()
@@ -75,9 +95,15 @@ Network error.
  
 处理步骤
  
-1、检查网络配置。
- 
-2、通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+
+- 
+检查网络配置。
+  
+
+- 
+通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+  
+
  
   
 []()[]()
@@ -93,12 +119,22 @@ System error.
  
 可能原因
  
-1、使用[weatherService.getWeather(request)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/weather-service-weatherservice#weatherservicegetweather)接口获取天气信息时，无法自动获取到Context信息。
- 
-2、连接服务失败或其他内部错误。
+
+- 
+使用[weatherService.getWeather()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/weather-service-weatherservice#weatherservicegetweather)接口获取天气信息时，无法自动获取到Context信息。
+  
+
+- 
+连接服务失败或其他内部错误。
+  
+
  
 处理步骤
  
-1、使用[weatherService.getWeatherWithContext(context, request)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/weather-service-weatherservice#weatherservicegetweatherwithcontext)接口替换[weatherService.getWeather(request)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/weather-service-weatherservice#weatherservicegetweather)接口，主动传入Context信息。
- 
-2、通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+
+- 
+使用[weatherService.getWeatherWithContext()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/weather-service-weatherservice#weatherservicegetweatherwithcontext)接口替换[weatherService.getWeather()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/weather-service-weatherservice#weatherservicegetweather)接口，主动传入Context信息。
+  
+
+- 
+通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。

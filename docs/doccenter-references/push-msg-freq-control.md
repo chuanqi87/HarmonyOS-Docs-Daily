@@ -6,7 +6,7 @@
     
 Push Kit消息频控包括场景化消息频控、设备消息频控、测试消息频控和消息推送速率管控，当超过了某个频控规则限制会返回对应的[回执状态码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-msg-receipt#回执状态码)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/1k1_39TIR8mReb1HIl-VbQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/cznZgpH3SSqHUVtY9w_sUA/note_3.0-zh-cn.png)      
       
 消息频控的数量是指应用发起消息推送请求的数量，无论设备是否成功展示消息都会增加计数，如果消息未按预期展示，建议不要频繁发起消息推送请求，请先进行[问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-faq-2)。
      
@@ -65,8 +65,8 @@ Push Kit消息频控包括场景化消息频控、设备消息频控、测试消
      
 消息推送速率是指应用QPS（每秒推送的设备个数），当应用QPS超过阈值时请求会返回[HTTP响应码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-response#http响应码) 503。应用QPS与应用类型相关，并且随着应用在华为终端上的月活跃用户人数增加而增长，您可以登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)查询到应用QPS阈值，查询路径：“开发与服务 > 推送服务 > 配置 > 选择应用”，选择需要查看的应用，下方即可查到对应的QPS阈值。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/wSd4QU1LRbOcEZ3tJXPfyQ/zh-cn_image_0000002821839857.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/uuW0bD8fQ5qH-BRN48dYHA/zh-cn_image_0000002834388303.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/f9kvA0P-T1-K_TvGzVDvWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/MwuccNj-ROuJxXWgDJM85g/note_3.0-zh-cn.png)       
        
 全网流量较高时，会出现系统级流控，请求也会返回[HTTP响应码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-response#http响应码) 503。

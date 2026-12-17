@@ -33,7 +33,7 @@ Stage模型包含两种Ability组件类型：
 - 设置Ability名称，选择是否在设备主屏幕上显示该功能的启动图标，单击Finish完成Ability创建。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/7NfGyqC1QLeYCRLvWQLiwQ/zh-cn_image_0000002779567354.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/gwz-I3LaQauFCYMelZJT0Q/zh-cn_image_0000002792864004.png)
  
 
 
@@ -81,7 +81,7 @@ Stage模型包含两种Ability组件类型：
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/CwfT5JRzSJaV7nohe-hyow/zh-cn_image_0000002779567356.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/hsReTijATiWD15sc1csAmA/zh-cn_image_0000002793023964.png)
  
 
 
@@ -89,7 +89,7 @@ Stage模型包含两种Ability组件类型：
 - 设置Ability名称，单击Finish完成Extension Ability创建。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/PLEKOW55So2AJbo9o5ODRQ/zh-cn_image_0000002779567352.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/wHN2wSwMRFGr8iTmuFBOsA/zh-cn_image_0000002821743907.png)
  
 
 
@@ -109,7 +109,7 @@ Stage模型包含两种Ability组件类型：
 - 选中对应的模块，单击鼠标右键，选择New > Ability ，然后选择对应的Data Ability/Service Ability模板。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Qscdx_KHQ0K7tuDT_PRdfg/zh-cn_image_0000002779407374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/iIDf0GkmT5uOwjrlsX2YwA/zh-cn_image_0000002821823911.png)
  
 
 
@@ -137,7 +137,7 @@ Stage模型包含两种Ability组件类型：
 - 选中对应的模块，单击鼠标右键，选择New > Ability ，然后选择对应的Page Ability模板。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/z333QNLUT7qZrS17D2NP2Q/zh-cn_image_0000002779407376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/JzmB7nICRu2240LDAFG2Fg/zh-cn_image_0000002821823909.png)
  
 
 

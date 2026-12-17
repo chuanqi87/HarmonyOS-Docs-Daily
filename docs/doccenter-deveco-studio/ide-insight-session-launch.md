@@ -22,7 +22,7 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 - CPU Core、Process泳道的介绍请参考[CPU活动分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-cpu)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/prvJgaNZTpe8BXxjK7yu-g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Pw1leroKRTmBAWHQWUAf6Q/note_3.0-zh-cn.png) 
 
 
 - 任务分析前，需创建Launch分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)；或在[会话区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-session)选择Open File，导入历史数据。
@@ -45,7 +45,7 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 []()[]()
 #### 启动模式介绍
 
-录制前应用的启动模式分为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/CpFdz5pmT0KU2Qdjl2RmLQ/zh-cn_image_0000002808766361.png)自动启动和![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ar2P7QFDQiuysdrRQjGUmw/zh-cn_image_0000002808886445.png)手动启动，可点击图标切换两种不同模式：
+录制前应用的启动模式分为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/OArXv7b3R3GaMdGU6HmIXw/zh-cn_image_0000002792862870.png)自动启动和![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/6RinT0I7R1e0lg3gMxWo_Q/zh-cn_image_0000002793022840.png)手动启动，可点击图标切换两种不同模式：
  
 
 - 若选择自动启动模式，当用户使用Launch模板并开始录制时，将自动重启所选应用。
@@ -63,7 +63,7 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 
 展开各阶段的统计信息折叠表，可以看到各个任务的具体耗时信息，单击跳转按钮，可直接跳转至相关线程打点任务中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/juNpXdfPSfatjXhzdWySmw/zh-cn_image_0000002779566784.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/EhEHUgTvTAq3rHoaB_lLUw/zh-cn_image_0000002793022830.png)
  
 
 
@@ -85,7 +85,7 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 - Path：该.ets文件构建产物的路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/hl2QzeKRRW-bMw6JJBgosw/zh-cn_image_0000002808766367.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ZqtpzHbzT--gb9TQetOsnw/zh-cn_image_0000002792862866.png)
  
 
 
@@ -93,13 +93,13 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 - 切换到TOP Redundant区域，可查看冷启动过程中TOP 100冗余ETS加载文件信息。若File Name字段显示为蓝色，双击可快速跳转至对应工程源文件。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Juh-9woGQ9KqLXEWpDhN8A/zh-cn_image_0000002808766363.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/OfKDcH7STeGfqXVUZZQggA/zh-cn_image_0000002793022832.png)
  
 
 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/WNuEaahKS7aMb6C8XyRBOg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/lmQiuFHjTv6ML1E6vcPS4g/note_3.0-zh-cn.png) 
 
 已上架应用市场的应用，不支持使用Load ETS Files或TOP Redundant页签查看冷启动过程中.ets文件的加载情况。
  
@@ -117,7 +117,7 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 
 针对耗时超过预期的加载任务，可单击跳转按钮，跳转至相关线程打点任务中进行深度分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/SYd2D0-GSZmsj6rb0HvalA/zh-cn_image_0000002808886449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/znZI7ruCQBK17blVhn5oJQ/zh-cn_image_0000002793022836.png)
  
 
 
@@ -133,7 +133,7 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 - 单击单个进程色块或框选多个进程色块，下方的Details区域展示所选对象的运行情况统计信息，单击CPU的跳转按钮，可跳转到CPU Core泳道查看详细的调度信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/JzyFS6dVTyuS5i1MaSF1Xg/zh-cn_image_0000002779566780.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/_KhooCSnQvSdHCxHgigP0Q/zh-cn_image_0000002792862874.png)
  
 
 
@@ -161,4 +161,4 @@ Launch模板支持的泳道包括：Launch、Frame、ArkTS Callstack、Callstack
 - Load Statistics区域展示所选对象的中载和重载信息。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/69RsG9zyRxiJKa0Hvataqg/zh-cn_image_0000002779566782.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Krv-8DpxTKShR7nX_JRfag/zh-cn_image_0000002821822777.png)

@@ -21,7 +21,7 @@
 
 请自行构造APK应用沙箱数据，并将构造好的APK应用沙箱数据按指定格式打包成“{APK包名}.zip”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/yjrSgF_dT2mMZxchno0Qkg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/K9fwHe8ISsqaIkkGp3WEVA/note_3.0-zh-cn.png) 
  
 在打包‘{APK包名}.zip’文件时，必须使用UTF-8编码格式进行压缩，否则压缩中文命名的文件时，文件名会出现乱码。
   
@@ -56,7 +56,7 @@
 - 
 将打包好的“{APK包名}.zip”推送到外部存储设备（U盘或者移动硬盘），连接终端设备和外部存储设备。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/nPcnSFVsQfm7lwEJc8uZgw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/JNZt5T4wQjiMTHMlTqp8FQ/note_3.0-zh-cn.png) 
  
 当前终端设备支持识别NTFS格式的外部存储设备，请使用NTFS格式的外部存储设备连接终端设备。
   
@@ -66,15 +66,15 @@
 - 
 在终端设备中，打开“文件管理”应用，长按选中外部存储设备中的“{APK包名}.zip”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/xdGiiMixR-miRQMa5saDaA/zh-cn_image_0000002821837115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/bkOaRCQNRJqcvuy2zgE2ig/zh-cn_image_0000002805985588.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/EdNvBxfgSvKaE0SrSqQhTA/zh-cn_image_0000002821757117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/mZLj0qCLROOjwGGRQULkwQ/zh-cn_image_0000002834465271.png)
   
 
 - 
 单击“复制”按钮，将数据复制到文件管理器的“下载”目录下，作为后续自验证的测试数据源。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/0jRWbrE2SueUbzSncCcIQw/zh-cn_image_0000002793037180.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Nea9Yzs2T-6eueIyINaG-A/zh-cn_image_0000002792877210.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/9MHqO-WERAaRvH3GjV65_A/zh-cn_image_0000002806145522.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/EHETnYxgSTKEFXOhg25WJA/zh-cn_image_0000002834385279.png)
   
 
  
@@ -88,7 +88,7 @@
 - 
 安装目标HarmonyOS应用到终端设备。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/JC1L4H_uSSyAoO5QXxIqPg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/C645-y7zReevSAtDj1e0-A/caution_3.0-zh-cn.png) 
  
 “迁移调试”工具“205.0.0.110”之前的版本，仅支持调试release签名的应用。
   
@@ -102,45 +102,45 @@
 - 
 打开迁移调试工具。迁移调试工具图标如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/x0hgD8fHSCCtiyLc2szcuw/zh-cn_image_0000002821837117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/8YlQhYTZRt-sOKJEwpnySw/zh-cn_image_0000002805985590.png)
   
 
 - 
 在“迁移工具”应用的首页，开发者通过单击“选择”按钮进入设备文件管理界面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/aKzamS-oSC67co-JX3zDFA/zh-cn_image_0000002821757119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/R-3kWEhyQBe-QbLf6KZlwQ/zh-cn_image_0000002834465273.png)
   
 
 - 
 在设备文件管理界面，单击“浏览”按钮，进入浏览手机内部存储界面。单击“我的手机”，根据之前导入数据的路径，进入手机存储的相应路径，选择需要导入的APK应用数据zip包。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/SHOUhU-UTw2HW7gyikRMSA/zh-cn_image_0000002793037182.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/cEO0WDjlT7uIAllA-1qVGg/zh-cn_image_0000002792877212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/PQ0F8JOURJyOdgUa3I5rlw/zh-cn_image_0000002806145524.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/0zQSseZpReWTOXVU1eeYgg/zh-cn_image_0000002834385281.png)
   
 
 - 
 单击需要导入的APK应用数据zip包后，会返回“迁移调试”工具首页，已选择的需要导入的APK应用数据会显示在第一栏中。选择好需要导入的APK应用数据后，单击“请输入应用包名”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/0_gi4svTT02s_NfOZlWwvw/zh-cn_image_0000002821837119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/FoM8qihHQxS2wP8uE95DfA/zh-cn_image_0000002805985592.png)
   
 
 - 
 输入需要验证的目标HarmonyOS应用包名，目标HarmonyOS应用会显示在“迁移调试”工具首页的第二栏中。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Wo01V2TSQlqd3uZBOjnY_g/zh-cn_image_0000002821757121.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rURx2Q-uQ2Olr8T9B6EpKw/zh-cn_image_0000002834465275.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/8BfVZN7oT-OBGfflVJahjA/zh-cn_image_0000002793037184.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gxepqSsGRYmfEzNtJNUY2Q/zh-cn_image_0000002806145526.png)
   
 
 - 
 选择需要导入的APK数据和目标HarmonyOS应用后，单击“启动迁移”按钮，开始模拟数据迁移，页面切换为数据优化界面，应用数据迁移的进度在数据迁移进度条中显示。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/YgkrwX01Sn2djI1XPqe0hw/zh-cn_image_0000002821757121.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ZdolLjc8Tpy4C1JXEvkAkQ/zh-cn_image_0000002792877214.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/T2S8D8hoQ_2IkWT4dLKjgQ/zh-cn_image_0000002834465275.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/TDwGUhzMQj6rGXiEiSCX7A/zh-cn_image_0000002834385283.png)
   
 
 - 
 应用数据迁移完成之后，数据迁移进度条上方显示“已优化完成”，进度更新为100%。数据迁移成功的情况下，界面中无异常提示。单击“完成”按钮，切换回“迁移调试”工具首页，在下方的“迁移日志”版块中显示详细迁移信息。result字段表示数据迁移结果，costTime字段表示数据迁移时长（单位ms）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/q2YNf176QwyzI-X_3bMXDA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/7cFuNjCGTSSohHRHOQoJ9w/caution_3.0-zh-cn.png) 
  
 1、此处的数据迁移成功，仅表示“备份恢复框架”接入成功，APK应用的数据成功迁移到“备份恢复框架”需要的指定目录。开发者需要通过从应用的沙箱中获取数据并解析，判断应用适配“备份恢复框架”的结果。
   
@@ -148,10 +148,10 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/VEPkix3FR0O1Bs1Z_zBpsg/zh-cn_image_0000002821837121.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/panOHGsMQ2WHKVP_IsPDHg/zh-cn_image_0000002821757123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/h02r1R5bQQqgx-YbeArJGA/zh-cn_image_0000002805985594.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/5ZuaokGSQw6bisje7I-Dng/zh-cn_image_0000002834465277.png)
   
 
 - 
 数据迁移失败的情况下，应用图标上方的状态显示“优化失败”。单击“完成”按钮，切换回“迁移工具”应用首页，在下方的“迁移日志”版块中显示详细迁移信息。result字段表示数据迁移结果，costTime字段表示数据迁移时长（单位ms）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/_bS-llV2Tz2jXSxjnWuY-w/zh-cn_image_0000002793037186.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/Zvq20ZbcTPi4PhZXc1KV0A/zh-cn_image_0000002792877216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/rDdWzfYERCa6AoYalgGqZA/zh-cn_image_0000002806145528.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/CiXZh6JbS4ysscl_2akpPQ/zh-cn_image_0000002834385285.png)

@@ -6,7 +6,7 @@
     
 本模块提供了蓝牙公共接口和参数类型。首批接口包括在调用[connection.pairDevice](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-connection#connectionpairdevice21)时用于指定目标设备的MAC地址与地址类型的相关参数。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/t7OvTKPARWGn4byBSJ3JwA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/vXe2etELSSGqZGzKerMczQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 21开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -31,7 +31,7 @@ import { common } from '@kit.ConnectivityKit';
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | address          | string          | 否          | 否          | 表示蓝牙设备的地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | address          | string          | 否          | 否          | 表示蓝牙设备的地址，例如："11:22:33:44:55:66"。        
         
           | addressType          | [BluetoothAddressType](#bluetoothaddresstype)          | 否          | 否          | 表示地址类型为蓝牙设备的实际MAC地址或虚拟MAC地址。        
         

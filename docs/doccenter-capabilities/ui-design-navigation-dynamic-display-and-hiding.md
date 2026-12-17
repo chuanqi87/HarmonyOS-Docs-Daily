@@ -11,7 +11,7 @@
      
 用于实现标题栏在特定条件下自动显示或隐藏的效果，适用于需要节省屏幕空间的应用界面。当应用开发者需要动态隐藏标题栏时，可通过使用[dynamicHideTitleBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#dynamichidetitlebar)属性实现该功能。在设置动态隐藏标题栏的前提下，才可进一步设置隐藏状态栏。隐藏状态栏表现为状态栏内容区颜色为透明，状态栏区域无模糊。仅在隐藏标题栏区域后，执行隐藏状态栏。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/HxACoZVYSDmceKzjYU1Uyw/zh-cn_image_0000002792877320.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/bEuPZndjT7yL5PO6-3u7Dw/zh-cn_image_0000002834385389.gif)
     
     
      []()[]()     

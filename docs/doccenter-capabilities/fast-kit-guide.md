@@ -10,34 +10,22 @@
 - [FAST Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-introduction)
  
  
-- [使用SegmentMap查询维护区间信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-segment-map)
+- [高阶数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-ads)
  
  
-- [使用RectPartition求解矩形划分](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-rect-partition)
+- [规划求解](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-solver)
  
  
-- [使用PolyRoot求解多项式根](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-polynomial-root)
+- [数字信号处理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-dsp)
  
  
-- [使用ConcurrentHashmap在多线程下完成键值信息的查找维护](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-concurrent-hashmap)
+- [高性能容器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-collections)
  
  
-- [使用DSP进行向量计算](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-dsp-vector-calculation)
+- [高性能算法工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-utils)
  
  
-- [使用DSP进行二阶IIR滤波](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-dsp-iir-filter)
- 
- 
-- [使用DSP进行FFT变换](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-dsp-transform)
- 
- 
-- [使用Hashmap完成键值数据的维护](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-hashmap)
- 
- 
-- [使用Sort进行通用和自然语言排序](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-algorithm)
- 
- 
-- [使用mathPrediction进行数理预测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-math-prediction)
+- [数理预测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-math-predict)
  
  
 - [perfHint系统性能优化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization)

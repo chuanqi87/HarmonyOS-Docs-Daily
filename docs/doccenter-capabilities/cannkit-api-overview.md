@@ -8,17 +8,17 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
  
 
 - 
-基础API： 实现对硬件能力的抽象，开放芯片的能力，保证完备性和兼容性。标注为ISASI（Instruction Set Architecture Special Interface，硬件体系结构相关的接口）类别的API，不能保证跨硬件版本兼容。
+基础API：实现对硬件能力的抽象，开放芯片的能力，保证完备性和兼容性。标注为ISASI（Instruction Set Architecture Special Interface，硬件体系结构相关的接口）类别的API，不能保证跨硬件版本兼容。
   
 
 - 
-高阶API： 实现一些常用的计算算法，用于提高编程开发效率，通常会调用多种基础API实现。高阶API包括数学库、Matmul、Softmax等API。高阶API可以保证兼容性。
+高阶API：实现一些常用的计算算法，用于提高编程开发效率，通常会调用多种基础API实现。高阶API包括数学库、Matmul、Softmax等API。高阶API可以保证兼容性。
   
 
  
 图1 AscendC编程类库API示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/a5iOEX2hQ5GCJFxFUDZ3WQ/zh-cn_image_0000002793038376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/9iDwYjZqQzCFliHOcmf1Cg/zh-cn_image_0000002834386495.png)
  
 对于基础API，主要分为以下几类：
  
@@ -40,11 +40,11 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
   
 
 - 
-ISASI(Instruction Set Architecture Special API)， 硬件体系结构相关的API，该类接口不能保证跨硬件版本兼容。
+ISASI(Instruction Set Architecture Special API)，硬件体系结构相关的API，该类接口不能保证跨硬件版本兼容。
   
 
  
-对于基础API中的计算API， 根据对数据操作方法的不同，分为以下几种计算方式：
+对于基础API中的计算API，根据对数据操作方法的不同，分为以下两种计算方式：
  
 
 - 
@@ -64,4 +64,4 @@ Add(dst, src1, src2, n);
  
 图2 计算API几种计算方式的特点
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/HY6n44vaTgycdEO6ETfj2A/zh-cn_image_0000002792878406.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/jXyfoeLrTayATGIqQfCBIQ/zh-cn_image_0000002805986804.png)

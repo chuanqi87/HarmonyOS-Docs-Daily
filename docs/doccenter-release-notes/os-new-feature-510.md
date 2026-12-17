@@ -275,12 +275,6 @@ TypedArray：toString、toLocaleString、lastIndexOf、reduceRight
  
  
 []()[]()
-#### [h2]Car Kit
-
-导航信息服务支持向地图类应用发起兴趣点（POI）搜索。（[API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/car-navigationinfomgr#commandtype)）
- 
- 
-[]()[]()
 #### [h2]Cloud Foundation Kit
 
 云函数、云数据库、云存储服务支持Wearable设备。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-introduction#支持的设备)）
@@ -455,7 +449,7 @@ MultipartForm新增boundary分隔符字段，支持开发者在上传多表单�
 []()[]()
 #### [h2]Scan Kit
 
-新增setAutoZoomEnabled接口，支持设置自动变焦。（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#setautozoomenabled)）
+新增setAutoZoomEnabled接口，支持设置自动变焦。（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#customscansetautozoomenabled)）
  
  
 []()[]()

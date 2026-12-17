@@ -53,7 +53,7 @@ Library类型的Module： 用于实现代码和资源的共享。同一个Librar
 - Shared Library：动态共享库。编译后生成一个以.hsp为后缀的文件，即动态共享包HSP（Harmony Shared Package）。
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/MV4iFA5zQ72-hraVEZwaQQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/FVm5NBlYRVavJLD2FKjcEA/note_3.0-zh-cn.png)         
          
 实际上，Shared Library编译后除了会生成一个.hsp文件，还会生成一个.har文件。这个.har文件中包含了HSP对外导出的接口，应用中的其他模块需要通过.har文件来引用HSP的功能。为了表述方便，通常认为编译Shared Library后会生成HSP。
         
@@ -83,7 +83,7 @@ HSP一般随应用进行打包，当前支持应用内和[集成态HSP](https://
        
 图1 HAR和HSP在APP包中的形态示意图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/_JK3ixLrR-qS6IOLZI6Vjw/zh-cn_image_0000002793036048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/60822ooxR0ihRbC7rbAjsA/zh-cn_image_0000002834384147.png)
       
      
     
@@ -145,7 +145,7 @@ HAP、HSP、HAR支持的规格对比如下，其中“√”表示是，“×”
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/h-es9jDBRh-XWAFmp7iVZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/hMI6y32dRBmVIr_00aRJGA/note_3.0-zh-cn.png)       
        
         
 - 如果HAR支持声明pages页面，那么当HAR被打包到HAP或HSP中时，其内部声明的pages页面可能会与HAP/HSP中的pages页面存在相对路径上的重复，这将导致无法根据相对路径识别特定的路由页面。因此，HAR不支持在配置文件中声明pages页面，但可以包含pages页面，并通过[Navigation跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-jump#路由操作)的方式进行跳转。

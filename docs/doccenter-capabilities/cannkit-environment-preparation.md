@@ -22,13 +22,13 @@
 - 
 开发环境与运行环境分设场景：开发环境和运行环境不在同一台机器上，开发者使用连接上Kirin AI处理器的机器作为运行环境；使用其他独立机器进行代码开发与编译，作为开发环境。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/rHBUN_ygT2GIQzAcBvoc2A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/atVBiT6aRTqlPhwazpRtUA/note_3.0-zh-cn.png) 
  
 开发运行环境需要满足以下要求：
   
 
 - 
-ubuntu版本不低于22.04，ubuntu架构为x86_64， python版本不低于3.7，gcc/g++版本不低于7.3.0。
+ubuntu版本不低于22.04，ubuntu架构为x86_64，python版本不低于3.7，gcc/g++版本不低于7.3.0。
   
 
 - 

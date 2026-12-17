@@ -9,7 +9,7 @@ Reader Kit的交互能力已经集成了手指点击和触摸滑动翻页，如�
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/nThkY5Y6QHuRjSTugwBqfg/zh-cn_image_0000002821758183.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/1qLhWb4hT8C5lMdvoFiWpw/zh-cn_image_0000002834386363.png)
     
     
      []()[]()     

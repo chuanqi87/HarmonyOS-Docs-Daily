@@ -361,7 +361,7 @@ pkgName没有在项目中定义，或者定义的位置不正确。
  
 处理步骤
  
-确保module.json5文件中routerMap下的PageSourceFile字段以"src/"开头，并指向正确的相对路径。
+确保module.json5文件中routerMap下的pageSourceFile字段以src/开头，并指向正确的相对路径。
  
  
 []()[]()
@@ -709,7 +709,7 @@ XXX is not exist, Failed to pack the tgz package.
  
 错误描述
  
-找不到名为XXX的文件或目录，无法成功打包.tgz 文件。
+找不到名为XXX的文件或目录，无法成功打包.tgz文件。
  
 可能原因
  
@@ -1156,11 +1156,11 @@ Remote package not found. At file: XXX.
 可能原因
  
 
-- hvigorfile.ts或hvigorconfig.ts中，在[taskGraphResolved](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)之前的阶段调用了getOhpmDependencyInfo或getOhpmRemoteHspDependencyInfo。
+- hvigorfile.ts或hvigorconfig.ts中，在[taskGraphResolved](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)之前的阶段调用了getOhpmDependencyInfo()或getOhpmRemoteHspDependencyInfo()。
 
-- hvigorfile.ts或hvigorconfig.ts中，直接或间接依赖的插件在[taskGraphResolved](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)之前的阶段调用了getOhpmDependencyInfo或getOhpmRemoteHspDependencyInfo。
+- hvigorfile.ts或hvigorconfig.ts中，直接或间接依赖的插件在[taskGraphResolved](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)之前的阶段调用了getOhpmDependencyInfo()或getOhpmRemoteHspDependencyInfo()。
 
  
 处理步骤
  
-使用[getOhpmDependencyInfoV2](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-expanding-context#section1897251184819)、[getOhpmRemoteHspDependencyInfoV2](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-expanding-context#section1697717782918)替换getOhpmDependencyInfo、getOhpmRemoteHspDependencyInfo。
+使用[getOhpmDependencyInfoV2()](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-expanding-context#section1897251184819)、[getOhpmRemoteHspDependencyInfoV2()](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-expanding-context#section1697717782918)替换getOhpmDependencyInfo()、getOhpmRemoteHspDependencyInfo()。

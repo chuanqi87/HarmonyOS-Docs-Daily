@@ -6,7 +6,7 @@
     
 本模块提供鼠标光标和光标类型外设的管理功能，用于查询和设置鼠标光标和光标类型外设的相关属性。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/SOzTwEgyS7SSFfUNxR4uPg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/EsHJSlL8Rb6Z-whm6hZ-ZQ/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -679,6 +679,8 @@ setPointerStyle(windowId: number, pointerStyle: PointerStyle, callback: AsyncCal
                
           | 错误码ID          | 错误信息        
                       
+          | 202          | Permission verification failed. A non-system application calls a system API.        
+        
           | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
              
      
@@ -771,6 +773,8 @@ setPointerStyle(windowId: number, pointerStyle: PointerStyle): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
+          | 202          | Permission verification failed. A non-system application calls a system API.        
+        
           | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
              
      
@@ -855,6 +859,8 @@ setPointerStyleSync(windowId: number, pointerStyle: PointerStyle): void
                
           | 错误码ID          | 错误信息        
                       
+          | 202          | Permission verification failed. A non-system application calls a system API.        
+        
           | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
              
      
@@ -952,129 +958,129 @@ struct Index {
                
           | 名称          | 值          | 说明          | 图示        
                       
-          | DEFAULT          | 0          | 默认          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/qXgoJdoWR_GyewaU431BzQ/zh-cn_image_0000002792879860.png)        
+          | DEFAULT          | 0          | 默认          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/kRYZAikZSq-TEBOQpfHK0w/zh-cn_image_0000002805988230.png)        
         
-          | EAST          | 1          | 向东箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/03SKYDNiQaC5UfGqo3MRPg/zh-cn_image_0000002821839765.png)        
+          | EAST          | 1          | 向东箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/dFHBwOq0Quudl5Yqfh2JeQ/zh-cn_image_0000002834467925.png)        
         
-          | WEST          | 2          | 向西箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/f7asozp8RISjg6Miyh94UA/zh-cn_image_0000002821759767.png)        
+          | WEST          | 2          | 向西箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Fvq086aiSUyNYt7bnRoOWw/zh-cn_image_0000002806148168.png)        
         
-          | SOUTH          | 3          | 向南箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/rWIdumynQg267i996Ut3MQ/zh-cn_image_0000002793039834.png)        
+          | SOUTH          | 3          | 向南箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/AOaJbO0SRtahDK5Hk4m5Kg/zh-cn_image_0000002834387925.png)        
         
-          | NORTH          | 4          | 向北箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Pb9iEKAITZ2s6nDabO_LRw/zh-cn_image_0000002792879862.png)        
+          | NORTH          | 4          | 向北箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/v8BChjckRIGFRxrN14mUQQ/zh-cn_image_0000002805988232.png)        
         
-          | WEST_EAST          | 5          | 向西东箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/3glQ89XGQq6HIjIRvuRLag/zh-cn_image_0000002821839767.png)        
+          | WEST_EAST          | 5          | 向西东箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/1AgEyTAJSayw8mMWu4dlCQ/zh-cn_image_0000002834467927.png)        
         
-          | NORTH_SOUTH          | 6          | 向北南箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Fm7t5S6dTliH5VG6y9dwZg/zh-cn_image_0000002821759769.png)        
+          | NORTH_SOUTH          | 6          | 向北南箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/PgQQ6TntSL-wl0c6XPtpbA/zh-cn_image_0000002806148170.png)        
         
-          | NORTH_EAST          | 7          | 向东北箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/oGM2XjpASPO2AG5cSVOdfQ/zh-cn_image_0000002793039836.png)        
+          | NORTH_EAST          | 7          | 向东北箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/YJTjqpV9SjqJNcwZGxfQsw/zh-cn_image_0000002834387927.png)        
         
-          | NORTH_WEST          | 8          | 向西北箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/UXp1U3jySnyOlFUV50IaXw/zh-cn_image_0000002792879864.png)        
+          | NORTH_WEST          | 8          | 向西北箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/AsxBRYuIQj2Kqw0MqPNmtQ/zh-cn_image_0000002805988234.png)        
         
-          | SOUTH_EAST          | 9          | 向东南箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/hSgzBzB4Tt6NGFibPCdWsw/zh-cn_image_0000002821839769.png)        
+          | SOUTH_EAST          | 9          | 向东南箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/M-kxYdxCRS6R8GowtrKxtw/zh-cn_image_0000002834467929.png)        
         
-          | SOUTH_WEST          | 10          | 向西南箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/0MeME_WkSxyS5I_NHs5axg/zh-cn_image_0000002821759771.png)        
+          | SOUTH_WEST          | 10          | 向西南箭头          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/mDIxKkyLSHy88yRlPRXC5Q/zh-cn_image_0000002806148172.png)        
         
-          | NORTH_EAST_SOUTH_WEST          | 11          | 东北西南调整          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/qMFNSRNRTMy33OQpw40VgA/zh-cn_image_0000002793039838.png)        
+          | NORTH_EAST_SOUTH_WEST          | 11          | 东北西南调整          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/c5AmQOwdTkeIYdzFzcnhlw/zh-cn_image_0000002834387929.png)        
         
-          | NORTH_WEST_SOUTH_EAST          | 12          | 西北东南调整          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ZHRPEVZRR2uD4n57TtD9IA/zh-cn_image_0000002792879866.png)        
+          | NORTH_WEST_SOUTH_EAST          | 12          | 西北东南调整          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/rlawy7QgRfmH7vGE5x7DLw/zh-cn_image_0000002805988236.png)        
         
-          | CROSS          | 13          | 准确选择          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/mHSCdHyGSUGtVRuncYS93g/zh-cn_image_0000002821839771.png)        
+          | CROSS          | 13          | 准确选择          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/muCZRWi4TESTWX_ZJ3fw7g/zh-cn_image_0000002834467931.png)        
         
-          | CURSOR_COPY          | 14          | 复制          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/RF8YSOp2QOidNn2B7qzIyQ/zh-cn_image_0000002821759773.png)        
+          | CURSOR_COPY          | 14          | 复制          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/MX0PmjJYRX2rZ9iv8-6DJA/zh-cn_image_0000002806148174.png)        
         
-          | CURSOR_FORBID          | 15          | 不可用          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/_UiGKXwsRJ2vqZ5gvdlW2w/zh-cn_image_0000002793039840.png)        
+          | CURSOR_FORBID          | 15          | 不可用          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/p0DG7Qm3QNCgpCioDetQ2A/zh-cn_image_0000002834387931.png)        
         
-          | COLOR_SUCKER          | 16          | 取色器          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/y0_3AemZS_yb5sDVlmz6bQ/zh-cn_image_0000002792879868.png)        
+          | COLOR_SUCKER          | 16          | 取色器          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/QXFwnsbyRe2-P1uKiM1jtg/zh-cn_image_0000002805988238.png)        
         
-          | HAND_GRABBING          | 17          | 并拢的手          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/p4sf0D9OQ4GyMqN6ZaJZ7g/zh-cn_image_0000002821839773.png)        
+          | HAND_GRABBING          | 17          | 并拢的手          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Qjt_1KO3Qn2hGJ88rt2ppQ/zh-cn_image_0000002834467933.png)        
         
-          | HAND_OPEN          | 18          | 张开的手          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/6vY7AlUGQ9iq8PHihRyPOw/zh-cn_image_0000002821759775.png)        
+          | HAND_OPEN          | 18          | 张开的手          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/iffuig3ZRUa7tP51IT_YLQ/zh-cn_image_0000002806148176.png)        
         
-          | HAND_POINTING          | 19          | 手形指针          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/c5AuqIFQR-6Vot2d3t7Feg/zh-cn_image_0000002793039842.png)        
+          | HAND_POINTING          | 19          | 手形指针          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/lueA0uHvRhuBUC8xvgVMUg/zh-cn_image_0000002834387933.png)        
         
-          | HELP          | 20          | 帮助选择          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/_atiZ7yAQ4u0SyrbrbtnCg/zh-cn_image_0000002792879870.png)        
+          | HELP          | 20          | 帮助选择          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/hyPa5nbsS0GYWdB4x7dJ3Q/zh-cn_image_0000002805988240.png)        
         
-          | MOVE          | 21          | 移动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/OivIag5sQaCezB1HXNkrgw/zh-cn_image_0000002821839775.png)        
+          | MOVE          | 21          | 移动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/m9wGaUtnRuex_T7IHtN5nw/zh-cn_image_0000002834467935.png)        
         
-          | RESIZE_LEFT_RIGHT          | 22          | 内部左右调整          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/BYMCTuf3QoGpf27uIoTWpQ/zh-cn_image_0000002821759777.png)        
+          | RESIZE_LEFT_RIGHT          | 22          | 内部左右调整          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/2xIdfgAYTQ2Z0CNVI8aswA/zh-cn_image_0000002806148178.png)        
         
-          | RESIZE_UP_DOWN          | 23          | 内部上下调整          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/FJBIppCHQLKXEuzgNPnEpg/zh-cn_image_0000002793039844.png)        
+          | RESIZE_UP_DOWN          | 23          | 内部上下调整          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Qsf1RMz3TECUdj1IVA5NdA/zh-cn_image_0000002834387935.png)        
         
-          | SCREENSHOT_CHOOSE          | 24          | 截图十字准星          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/_JgTAFBOTja_9ISP0TWoQg/zh-cn_image_0000002792879872.png)        
+          | SCREENSHOT_CHOOSE          | 24          | 截图十字准星          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/IDjEAHMHQYK9L6WDl1kl5g/zh-cn_image_0000002805988242.png)        
         
-          | SCREENSHOT_CURSOR          | 25          | 截图          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/w3zs6sQrQ9a83dgQEuCfew/zh-cn_image_0000002821839777.png)        
+          | SCREENSHOT_CURSOR          | 25          | 截图          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/zZG23ibYS4mEG0BeQRxHgA/zh-cn_image_0000002834467937.png)        
         
-          | TEXT_CURSOR          | 26          | 文本选择          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/xvqAkRtBRDmSmbZwCWbvIw/zh-cn_image_0000002821759779.png)        
+          | TEXT_CURSOR          | 26          | 文本选择          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/EvKfd5QNRmqjSWs4xTLNTA/zh-cn_image_0000002806148180.png)        
         
-          | ZOOM_IN          | 27          | 放大          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/K1YvgCriQJKsYTENAYum-w/zh-cn_image_0000002793039846.png)        
+          | ZOOM_IN          | 27          | 放大          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/NpVfDai6QiaK77KIg2xy9Q/zh-cn_image_0000002834387939.png)        
         
-          | ZOOM_OUT          | 28          | 缩小          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/nkv7lxJhRaizpbpYWaAmig/zh-cn_image_0000002792879874.png)        
+          | ZOOM_OUT          | 28          | 缩小          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/N2M0fQ26S4OavvIGO3I5QQ/zh-cn_image_0000002805988246.png)        
         
-          | MIDDLE_BTN_EAST          | 29          | 向东滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/SfbKOoElTum48Hx1o1OD5Q/zh-cn_image_0000002821839779.png)        
+          | MIDDLE_BTN_EAST          | 29          | 向东滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/YJhGcuPMSy-XKwF5siCzcw/zh-cn_image_0000002834467939.png)        
         
-          | MIDDLE_BTN_WEST          | 30          | 向西滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/y9tTQmV0QRCWjL-hHjcQgA/zh-cn_image_0000002821759781.png)        
+          | MIDDLE_BTN_WEST          | 30          | 向西滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/WMs5RqXQSvi9WLSI3L1X0w/zh-cn_image_0000002806148182.png)        
         
-          | MIDDLE_BTN_SOUTH          | 31          | 向南滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/jyOIuMVuRaiJuZF9wWEF1w/zh-cn_image_0000002793039848.png)        
+          | MIDDLE_BTN_SOUTH          | 31          | 向南滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/s_VFHe7zRUyF5rHLPxhiFA/zh-cn_image_0000002834387941.png)        
         
-          | MIDDLE_BTN_NORTH          | 32          | 向北滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/P03dQDBlT4SxV1WUzCj1pg/zh-cn_image_0000002792879876.png)        
+          | MIDDLE_BTN_NORTH          | 32          | 向北滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/2DMpmc9ERAi1VvmBuvLLxA/zh-cn_image_0000002805988248.png)        
         
-          | MIDDLE_BTN_NORTH_SOUTH          | 33          | 向南北滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Ty9SGXOERVe0nhHeOkWr6A/zh-cn_image_0000002821839781.png)        
+          | MIDDLE_BTN_NORTH_SOUTH          | 33          | 向南北滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/In3iWJRrT0yTM9IcW8DSbw/zh-cn_image_0000002834467941.png)        
         
-          | MIDDLE_BTN_NORTH_EAST          | 34          | 向东北滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/BX65CVk0Tbito88Yka86mg/zh-cn_image_0000002821759783.png)        
+          | MIDDLE_BTN_NORTH_EAST          | 34          | 向东北滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/aMBJOW2JRSG5IuwnNdxvUA/zh-cn_image_0000002806148186.png)        
         
-          | MIDDLE_BTN_NORTH_WEST          | 35          | 向西北滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/73MsjoWRSdGXWYtzW56S4g/zh-cn_image_0000002793039850.png)        
+          | MIDDLE_BTN_NORTH_WEST          | 35          | 向西北滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/vlQFZlHoTPmICYZ38uiMXA/zh-cn_image_0000002834387943.png)        
         
-          | MIDDLE_BTN_SOUTH_EAST          | 36          | 向东南滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/q_mL9UiHQp6DvLZ2n-1e6w/zh-cn_image_0000002792879878.png)        
+          | MIDDLE_BTN_SOUTH_EAST          | 36          | 向东南滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/2L8-b5exRNm5oqCvVG14Cg/zh-cn_image_0000002805988250.png)        
         
-          | MIDDLE_BTN_SOUTH_WEST          | 37          | 向西南滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Da14RI4BRIOAZGN9wMpjPg/zh-cn_image_0000002821839783.png)        
+          | MIDDLE_BTN_SOUTH_WEST          | 37          | 向西南滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/MkHv6TjOTTOcfCEo_TfZJQ/zh-cn_image_0000002834467943.png)        
         
-          | MIDDLE_BTN_NORTH_SOUTH_WEST_EAST          | 38          | 四向锥形移动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8n4nfGNhSnKWxzu2jv_0tw/zh-cn_image_0000002821759785.png)        
+          | MIDDLE_BTN_NORTH_SOUTH_WEST_EAST          | 38          | 四向锥形移动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Hi-4tnH2TXit6VdT8OAKvQ/zh-cn_image_0000002806148188.png)        
         
-          | HORIZONTAL_TEXT_CURSOR10+          | 39          | 水平文本选择          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/0X5yXOntT-SLnjdqytXjlg/zh-cn_image_0000002793039852.png)        
+          | HORIZONTAL_TEXT_CURSOR10+          | 39          | 水平文本选择          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/JtNWACU6RMqhLN-913rIOA/zh-cn_image_0000002834387945.png)        
         
-          | CURSOR_CROSS10+          | 40          | 十字光标          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/WM4LBuGeQfSQ4RRrdYguZQ/zh-cn_image_0000002792879880.png)        
+          | CURSOR_CROSS10+          | 40          | 十字光标          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/fGyyolvlS6SlyU8pDBxYGg/zh-cn_image_0000002805988252.png)        
         
-          | CURSOR_CIRCLE10+          | 41          | 圆形光标          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/-eOu43PeTfWniTSYk-seIg/zh-cn_image_0000002821839785.png)        
+          | CURSOR_CIRCLE10+          | 41          | 圆形光标          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/_rvbP1LpRLylVDQ5Ei6Jog/zh-cn_image_0000002834467945.png)        
         
           | LOADING10+          | 42          |           
 正在载入动画光标
           
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/af_zTFO1QR2KV8VTitasKw/zh-cn_image_0000002821759787.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/HTQbrh9FQbOhep869Noovg/zh-cn_image_0000002806148190.png)        
         
           | RUNNING10+          | 43          |           
 后台运行中动画光标
           
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/XNk1vvrFQTeHALJawA-lWw/zh-cn_image_0000002793039854.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/tOLuMbezRDidElLOQdCkTg/zh-cn_image_0000002834387947.png)        
         
-          | MIDDLE_BTN_EAST_WEST18+          | 44          | 向东西滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/1vKCOivjT9qB8xo4neAlnw/zh-cn_image_0000002792879882.png)        
+          | MIDDLE_BTN_EAST_WEST18+          | 44          | 向东西滚动          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/IhQOvglfS4-X6r5Jwac5Dg/zh-cn_image_0000002805988254.png)        
         
-          | RUNNING_LEFT22+          | 45          | 后台运行中动画光标（拓展1）          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/FQeJGHeKQB2TnJYCDHcFaQ/zh-cn_image_0000002821839787.png)        
+          | RUNNING_LEFT22+          | 45          | 后台运行中动画光标（拓展1）          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/V6BD1tHRTW-0JrF6uEwTJA/zh-cn_image_0000002834467947.png)        
         
-          | RUNNING_RIGHT22+          | 46          | 后台运行中动画光标（拓展2）          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/sf3T8tqZRiOO0jalkzvSmA/zh-cn_image_0000002821759789.png)        
+          | RUNNING_RIGHT22+          | 46          | 后台运行中动画光标（拓展2）          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/-O_vbrr5RretLdAwNqHdiw/zh-cn_image_0000002806148192.png)        
         
-          | AECH_DEVELOPER_DEFINED_ICON22+          | 47          | 圆形自定义光标          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/c_ByVZ6hRqeIRM7vEvTyVg/zh-cn_image_0000002793039858.png)        
+          | AECH_DEVELOPER_DEFINED_ICON22+          | 47          | 圆形自定义光标          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/IkVPpsv-SYagCgxt9-tZbQ/zh-cn_image_0000002834387949.png)        
         
-          | SCREENRECORDER_CURSOR20+          | 48          | 录屏光标          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/pCZ0dvEbTSWgX5cCSwpn-w/zh-cn_image_0000002792879884.png)        
+          | SCREENRECORDER_CURSOR20+          | 48          | 录屏光标          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/LtKh0kU6SJmahvXWvreUFA/zh-cn_image_0000002805988256.png)        
         
           | LASER_CURSOR22+          | 49          |           
 悬浮光标。手写笔进入空鼠模式时使用该光标，无法直接设置。
           
 空鼠模式支持通过手写笔在空中转动来控制屏幕上虚拟光标的移动，并借助笔身按键实现上下翻页功能，用于演示PPT、隔空操作等场景。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ISD97gSPRvCo5f5xAbPE_g/zh-cn_image_0000002821839789.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/5Fi90TVLQM-qITXLhlQZ-A/zh-cn_image_0000002834467949.png)        
         
           | LASER_CURSOR_DOT22+          | 50          |           
 点击光标。手写笔进入空鼠模式时使用该光标，无法直接设置。
           
 空鼠模式支持通过手写笔在空中转动来控制屏幕上虚拟光标的移动，并借助笔身按键实现上下翻页功能，用于演示PPT、隔空操作等场景。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/IbIKbHR1R8qeoPmIYdagWw/zh-cn_image_0000002821759791.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/oWkodSHLTWGbfQ_p_hE5gw/zh-cn_image_0000002806148194.png)        
         
           | LASER_CURSOR_DOT_RED22+          | 51          |           
 激光笔光标。手写笔进入空鼠模式时使用该光标，无法直接设置。
           
 空鼠模式支持通过手写笔在空中转动来控制屏幕上虚拟光标的移动，并借助笔身按键实现上下翻页功能，用于演示PPT、隔空操作等场景。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/jK6vckLBR_uqr7W3uxbf3A/zh-cn_image_0000002793039860.png)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/07Z_uSdCTrqrSrwLXv50_A/zh-cn_image_0000002834387951.png)        
         
           | DEVELOPER_DEFINED_ICON22+          | -100          | 自定义光标，开发者可使用[setCustomCursor](#pointersetcustomcursor15)设置自定义光标，不支持使用[setPointerStyle](#pointersetpointerstyle-1)直接设置。          | 自定义光标样式，通过接口设置。该参数用于getPointerStyle在特定场景（在设置自定义光标样式的窗口上获取样式）下返回数据，不能作为setCustomCursor、setPointerStyle接口入参使用。        
              

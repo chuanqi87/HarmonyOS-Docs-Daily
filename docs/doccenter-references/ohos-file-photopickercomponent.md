@@ -10,7 +10,7 @@ PhotoPickerComponent是图片选择器组件，应用可以在布局中嵌入图
     
 应用嵌入组件后，用户可直接在图片选择器组件中选择图片或视频文件。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xtghT9udSqu1Nc8A2YwGmQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/UHEIqcFRSWqU2K17ubKqag/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -48,7 +48,7 @@ PhotoPickerComponent({ pickerOptions?: PickerOptions, onSelect?: (uri: string) =
      
 应用可以在布局中嵌入图片选择器组件，通过此组件，应用无需申请权限，即可访问公共目录中的图片或视频文件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/cixUBlQ4QH2XVfcBvKAUDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/uwLuIb_pQNGZJyT9CgFXiw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -255,9 +255,9 @@ onItemClicked与onItemClickedNotify的关系：
           
 模型约束： 此接口仅可在Stage模型下使用。
           
-元服务API： 从API版本26.1.0开始，该接口支持在元服务中使用。
+元服务API： 从API版本26.0.1开始，该接口支持在元服务中使用。
           
-起始版本： 26.1.0
+起始版本： 26.0.1
                  
              
      
@@ -378,6 +378,8 @@ picker宫格页面背景色。
 是否支持滑动多选，true表示支持，false表示不支持。当不设置该参数时，默认值为false。重复选择场景不支持滑动多选。
           
 元服务API： 从API version 13开始，该接口支持在元服务中使用。
+          
+设备行为差异： 从API版本26.0.1开始，select方法支持Car设备，但isSlidingSelectionSupported属性不支持Car设备，所以在Car设备上配置本属性不会生效。
                  
         
           | photoBrowserCheckboxPosition13+          | [number, number]          | 否          | 是          |           
@@ -938,7 +940,7 @@ type UnselectableItemClickedCallback = (unselectableItemInfo: UnselectableItemIn
      
 应用可通过PickerController向picker组件发送数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/G_MxsTGUQ2-S85qex3d_Yw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ePq2XidyRFKoDuyzuSqT_A/note_3.0-zh-cn.png)       
        
 调用本接口前需确保onPickerControllerReady回调已触发，否则接口调用不生效。
       
@@ -1052,7 +1054,7 @@ setPhotoBrowserItem(uri: string, photoBrowserRange?: PhotoBrowserRange): void
      
 应用可通过该接口，切换图片选择器组件至大图浏览模式浏览图片；当已处于大图浏览模式时，切换浏览的图片。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Kk4ZdXpVRIucWtBgxZROZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/L0WMmRHvRiSc-7YNLrfLNA/note_3.0-zh-cn.png)       
        
 当PickerOptions.singleLineConfig配置为单行模式时，本接口调用将无效。
       
@@ -1082,7 +1084,7 @@ exitPhotoBrowser(): void
      
 应用可通过该接口，向picker发送退出大图的通知。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/4ebEsTFwRlm697mIoI4I1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/T9jUUkVGTvOIFRwjIZY_UA/note_3.0-zh-cn.png)       
        
 当PickerOptions.singleLineConfig配置为单行模式时，本接口调用将无效。
       
@@ -1100,7 +1102,7 @@ setPhotoBrowserUIElementVisibility(elements: Array<PhotoBrowserUIElement>, isVis
      
 应用可通过该接口，设置大图页除预览组件外的其他UI元素是否可见。不设置则默认可见。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/vyT3_YnaSaOj5AlFD4fTsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/qebtXJJFRDOp2P--cNnAFg/note_3.0-zh-cn.png)       
        
 当PickerOptions.singleLineConfig配置为单行模式时，本接口调用将无效。
       
@@ -1230,7 +1232,7 @@ saveTrustedPhotoAssetsEx(trustedUris: Array<string>,settings?: Array<photoAccess
      
 应用可通过该接口保存对应URI列表中的文件。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/riQ1zXkcTf6CnbdX5uhCKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/ZRU5JZXCQyu0ctpey6QqnA/note_3.0-zh-cn.png)       
        
 此接口通常与[replacePhotoPickerPreview](#replacephotopickerpreview15)接口结合使用，以保存替换显示成功后的应用沙箱图片或视频newUris到图库。
       
@@ -1731,7 +1733,7 @@ true表示支持，false表示不支持。当不设置该参数时，默认为fa
           
 示例：'#FFFFFFFF'表示白色不透明背景。
           
-元服务API： 从API version 12开始，该接口支持在元服务中使用。
+元服务API： 从API version 22开始，该接口支持在元服务中使用。
                  
         
           | checkboxTextColor          | string          | 否          | 是          |           
@@ -1877,30 +1879,6 @@ Picker上次退出时现场的信息。
           | contextRecoveryInfo          | [photoAccessHelper.ContextRecoveryInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-class#contextrecoveryinfo21)          | 否          | 否          | 图片选择器组件退出状态的上下文信息。        
         
           | movingPhotoBadgeStates          | Array<[photoAccessHelper.MovingPhotoBadgeStateType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-e#movingphotobadgestatetype22)>          | 否          | 否          | 已选择媒体文件的动态照片状态。当isMovingPhotoBadgeShown为true时，movingPhotoBadgeStates包含动态照片状态；否则为空。        
-             
-     
-    
-    
-     []()[]()     
-#### UnselectableItemInfo
-     
-被点击的不可选中的图片详情。
-     
-起始版本： 26.0.1
-     
-模型约束： 此接口仅可在Stage模型下使用。
-     
-元服务API： 从API版本26.0.1开始，该接口支持在元服务中使用。
-     
-系统能力： SystemCapability.FileManagement.PhotoAccessHelper.Core
-     
-      
-               
-          | 名称          | 类型          | 只读          | 可选          | 说明        
-                      
-          | mimeType          | string          | 否          | 是          | 媒体文件类型。        
-        
-          | photoSubType          | [photoAccessHelper.PhotoSubtype](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-e#photosubtype12)          | 否          | 是          | 图片资源的子类型。        
              
      
     

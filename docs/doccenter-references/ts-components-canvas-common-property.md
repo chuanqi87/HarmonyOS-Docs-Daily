@@ -6,7 +6,7 @@
     
 画布绘制组件[CanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-canvasrenderingcontext2d)和[OffscreenCanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-offscreencanvasrenderingcontext2d)的通用属性。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/FUSFZVcITZWKiLmpSAz4IQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/zeW3tTz1Spamxh0uKRu-sA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -42,7 +42,7 @@ fillStyle、shadowColor与strokeStyle中string类型格式为'rgb(255, 255, 255)
           
 - 类型为CanvasGradient时，表示渐变对象，使用[createLinearGradient](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#createlineargradient)方法创建。
           
-- 类型为CanvasPattern时，使用[createPattern](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#createpattern)方法创建。
+- 类型为CanvasPattern时，表示图案对象，使用[createPattern](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#createpattern)方法创建。
           
 默认值：'#000000'（黑色）
           
@@ -113,7 +113,7 @@ struct FillStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/jtfcLCV0TvOJCJIHj8AhvQ/zh-cn_image_0000002792879230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/7agYaMfJRn2_Q4711PMn0A/zh-cn_image_0000002805987616.png)
     
     
      []()[]()     
@@ -134,7 +134,7 @@ struct FillStyleExample {
           | lineWidth          | number          | 否          | 否          |           
 绘制线条的宽度。
           
-默认值：1（px）
+默认值：1（vp）
           
 默认单位：vp
           
@@ -175,7 +175,7 @@ struct LineWidthExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/k_rhscaUQHGJvfKRnvOXAw/zh-cn_image_0000002821839137.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/t5vW4pfqSI6akwWulKGpkg/zh-cn_image_0000002834467305.png)
     
     
      []()[]()     
@@ -200,7 +200,7 @@ struct LineWidthExample {
           
 - 类型为CanvasGradient时，表示渐变对象，使用[createLinearGradient](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#createlineargradient)方法创建。
           
-- 类型为CanvasPattern时，使用[createPattern](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#createpattern)方法创建。
+- 类型为CanvasPattern时，表示图案对象，使用[createPattern](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#createpattern)方法创建。
           
 默认值：'#000000'（黑色）
           
@@ -273,13 +273,13 @@ struct StrokeStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/uYl2ijr5QlaGk3xVy72JyA/zh-cn_image_0000002821759135.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/yixAgcSPQVSzBI_UKzdDiw/zh-cn_image_0000002806147550.png)
     
     
      []()[]()     
 #### lineCap
      
-指定线端点的样式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
+指定线段端点的样式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
      
 卡片能力： 从API版本9开始，该接口支持在ArkTS卡片中使用。
      
@@ -292,7 +292,7 @@ struct StrokeStyleExample {
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
           | lineCap          | [CanvasLineCap](#canvaslinecap)          | 否          | 否          |           
-线端点的样式。
+线段端点的样式。
           
 默认值：'butt'
                  
@@ -335,7 +335,7 @@ struct LineCapExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/-56Rw3hyReeCaxF2RcCB6A/zh-cn_image_0000002793039202.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/eoZXMqWCSQKPSTu2xqCT4Q/zh-cn_image_0000002834387307.png)
     
     
      []()[]()     
@@ -398,7 +398,7 @@ struct LineJoinExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9y_RjckxQX-QeAsZfTUCVw/zh-cn_image_0000002792879232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ATOGcuD_R1G5vS-h0MrmrQ/zh-cn_image_0000002805987618.png)
     
     
      []()[]()     
@@ -465,7 +465,7 @@ struct MiterLimit {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/i2SyuVF7Rm6KFBNgKYo1EA/zh-cn_image_0000002821839139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/TZXxVjnGT5y5ZHl4yiID-Q/zh-cn_image_0000002834467307.png)
     
     
      []()[]()     
@@ -545,7 +545,7 @@ struct FontDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FduxvBbURfaovyr-I_YhWg/zh-cn_image_0000002821759137.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/bbsnRI1ZS1u2ZzLfrQV8VA/zh-cn_image_0000002806147552.jpeg)
     
     
      []()[]()     
@@ -624,7 +624,7 @@ struct CanvasExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Kh5i2Y9oQJ-VPt_2_Uy8Rw/zh-cn_image_0000002793039204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DSpGSnDFT02h35jxGKqO6g/zh-cn_image_0000002834387309.png)
     
     
      []()[]()     
@@ -701,7 +701,7 @@ struct TextBaseline {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/tkWfVG-GQ2u9Iq_65_hz_g/zh-cn_image_0000002792879234.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/HAVsa6qJQtqdTEqKXQst3w/zh-cn_image_0000002805987620.jpg)
     
     
      []()[]()     
@@ -766,7 +766,7 @@ struct GlobalAlpha {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/bTwRknn3TOegiAO_oN7tEg/zh-cn_image_0000002821839141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/07IUqCZUTWuTfjDTOctaIQ/zh-cn_image_0000002834467309.png)
     
     
      []()[]()     
@@ -830,7 +830,7 @@ struct LineDashOffset {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/omIeWU5fTimwXhgKy_p3Og/zh-cn_image_0000002821759139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/6J_l8WtoT6WZHyxEsyoy6A/zh-cn_image_0000002806147554.png)
     
     
      []()[]()     
@@ -1050,7 +1050,7 @@ struct GlobalCompositeOperation {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Q8okd-6bQSe1BiuwvWSk2g/zh-cn_image_0000002793039206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/MEF9wKGHQe-G7FBO-lc9ug/zh-cn_image_0000002834387311.png)
     
     
      []()[]()     
@@ -1114,7 +1114,7 @@ struct ShadowBlur {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/k5AjwV84Qsm2JyNvua1poA/zh-cn_image_0000002792879236.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/qEPtFvehSMatWy5x6Hk2fQ/zh-cn_image_0000002805987622.jpg)
     
     
      []()[]()     
@@ -1174,7 +1174,7 @@ struct ShadowColor {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/9z5ATlAwT0SqARBHK7fnrQ/zh-cn_image_0000002821839143.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/JCaUj2JsS1mBCPuZA02H2A/zh-cn_image_0000002834467311.jpg)
     
     
      []()[]()     
@@ -1239,7 +1239,7 @@ struct ShadowOffsetX {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/5EokCEnbQRS3aLAipeSxGg/zh-cn_image_0000002821759141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/RcwgZoNXSze6xFVngkpoDA/zh-cn_image_0000002806147556.png)
     
     
      []()[]()     
@@ -1304,7 +1304,7 @@ struct ShadowOffsetY {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/H3V6KQz9S0aNUNxGnLNHuw/zh-cn_image_0000002793039208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/A7Kq8I5EToq45EfhB9eW7w/zh-cn_image_0000002834387313.png)
     
     
      []()[]()     
@@ -1336,7 +1336,7 @@ false：绘制图片时不启用图像平滑度调整。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9RhHU74QSnatk-lOy3Ctyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/m8ALEaORTl6ZemSGtAJFsA/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -1374,7 +1374,7 @@ struct ImageSmoothingEnabled {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/sdlJeG_eTKi9CxPbcMVYag/zh-cn_image_0000002792879238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Wn50rqA-QB2FYUw3HyL-zQ/zh-cn_image_0000002805987624.png)
     
     
      []()[]()     
@@ -1402,7 +1402,7 @@ imageSmoothingEnabled为true时，用于设置图像平滑度，此属性为只�
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ujhmlUNzQ66j4nxqKkzlcw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/whfuGxR1RnmdJwnL8i5SUA/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -1414,15 +1414,13 @@ imageSmoothingEnabled为true时，用于设置图像平滑度，此属性为只�
   @Component
   struct ImageSmoothingQualityDemoOff {
     private settings: RenderingContextSettings = new RenderingContextSettings(true);
-    private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.
-settings);
+    private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
     private offCanvas: OffscreenCanvas = new OffscreenCanvas(600, 600);
     // "common/images/example.jpg"需要替换为开发者所需的图像资源文件
     private img:ImageBitmap = new ImageBitmap("common/images/example.jpg");
 
     build() {
-      Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center,
-justifyContent: FlexAlign.Center }) {
+      Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center, justifyContent: FlexAlign.Center }) {
         Canvas(this.context)
           .width('100%')
           .height('100%')
@@ -1445,13 +1443,13 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/pBeeamtXToiYGaA7Hi1MgQ/zh-cn_image_0000002821839145.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/3AztHQ56Qb6v8hhATKS6HQ/zh-cn_image_0000002834467313.jpeg)
     
     
      []()[]()     
 #### direction
      
-用于设置绘制文字时使用的文字方向，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
+用于设置绘制文本时使用的文本方向，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
      
 卡片能力： 从API版本9开始，该接口支持在ArkTS卡片中使用。
      
@@ -1464,7 +1462,7 @@ justifyContent: FlexAlign.Center }) {
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
           | direction          | [CanvasDirection](#canvasdirection)          | 否          | 否          |           
-绘制文字时使用的文字方向。
+绘制文本时使用的文本方向。
           
 默认值："inherit"
                  
@@ -1479,13 +1477,11 @@ justifyContent: FlexAlign.Center }) {
   @Component
   struct DirectionDemoOff {
     private settings: RenderingContextSettings = new RenderingContextSettings(true);
-    private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.
-settings);
+    private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
     private offCanvas: OffscreenCanvas = new OffscreenCanvas(600, 600);
 
     build() {
-      Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center,
-justifyContent: FlexAlign.Center }) {
+      Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center, justifyContent: FlexAlign.Center }) {
         Canvas(this.context)
           .width('100%')
           .height('100%')
@@ -1511,7 +1507,7 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/UOnOz3ByTWGBNxksd5axWg/zh-cn_image_0000002821759145.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/IGJFYAXvSqC1SLvbONsrcQ/zh-cn_image_0000002806147558.jpeg)
     
     
      []()[]()     
@@ -1559,7 +1555,7 @@ justifyContent: FlexAlign.Center }) {
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/CgQA5jsBTIG5f1v2B5m9cA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/pVgBokR5TL22NYHtoV2CoA/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -1628,7 +1624,7 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/8Q8s5gzzSjCTtKmES_ajpQ/zh-cn_image_0000002793039210.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7vfyIaD3TxCadndHHo47rw/zh-cn_image_0000002834387315.jpeg)
     
     
      []()[]()     
@@ -1714,7 +1710,7 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/XaHMk_k-RsG77a81xFFWlQ/zh-cn_image_0000002792879240.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KwgZAioISc-p1BJM1fpN7w/zh-cn_image_0000002805987626.jpeg)
     
     
      []()[]()     
@@ -1794,7 +1790,7 @@ struct AntialiasDemoOff {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Cvw3Z0mPQh2wnKCDguTgag/zh-cn_image_0000002821839147.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/35at6f6lRvKcN5M26fW4bQ/zh-cn_image_0000002834467315.jpeg)
     
     
      []()[]()     
@@ -1814,7 +1810,7 @@ type CanvasDirection = "inherit" | "ltr" | "rtl"
                
           | 类型          | 说明        
                       
-          | "inherit"          | 继承canvas组件通用属性已设定的文本方向，若canvas组件未设置direction属性，则跟随系统文字方向。        
+          | "inherit"          | 继承canvas组件通用属性已设定的文本方向，若canvas组件未设置direction属性，则跟随系统文本方向。        
         
           | "ltr"          | 从左往右。        
         
@@ -1870,7 +1866,7 @@ type CanvasLineJoin = "bevel" | "miter" | "round"
         
           | "miter"          | 在相连部分的外边缘处进行延伸，使其相交于一点，形成一个菱形区域，该属性可以通过设置miterLimit属性展现效果。        
         
-          | "round"          | 在线段相连处绘制一个扇形，扇形的圆角半径是线段的宽度。        
+          | "round"          | 在线段相连处绘制一个扇形，扇形的圆角半径是线段宽度的一半。        
              
      
     
@@ -1928,7 +1924,7 @@ type CanvasTextBaseline = "alphabetic" | "bottom" | "hanging" | "ideographic" | 
         
           | "hanging"          | 文本基线是悬挂基线。        
         
-          | "ideographic"          | 文字基线是表意字基线；如果字符本身超出了alphabetic基线，那么ideographic基线位置在字符本身的底部。        
+          | "ideographic"          | 文本基线是表意字基线；如果字符本身超出了alphabetic基线，那么ideographic基线位置在字符本身的底部。        
         
           | "middle"          | 文本基线在文本块的中间。        
         
@@ -1942,7 +1938,7 @@ type CanvasTextBaseline = "alphabetic" | "bottom" | "hanging" | "ideographic" | 
      
 type ImageSmoothingQuality = "high" | "low" | "medium"
      
-定义图片平滑度类型。取值类型为下表类型中的并集。
+定义图像平滑度类型。取值类型为下表类型中的并集。
      
 卡片能力： 从API版本9开始，该接口支持在ArkTS卡片中使用。
      

@@ -1,204 +1,121 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization)
 
 []()[]()  
-# Web加载性能优化 
+# Web加载性能优化
  
-
+ 
 []()[]()
 #### 概述
 
 ArkWeb是一个Web组件平台，旨在为应用程序提供展示Web页面内容的功能，并为开发者提供丰富的能力，如页面加载、页面交互和页面调试。在当前的数字化时代，页面加载速度直接影响应用的流畅性，进而影响用户对应用的印象和体验。迅速加载并展示页面，可以吸引用户留在应用上，减少等待时间，从而提升用户满意度。
  
-Web页面显示过程包含DNS解析、建立连接等阶段，其速度受网络延迟、资源大小等因素影响。为提升Web页面显示速度，开发者可从页面加载、资源下载和渲染等方面进行优化，提高性能和用户体验。
+Web页面显示过程包含DNS解析、建立连接等阶段，其速度受网络延迟、资源大小等因素影响。为提升Web页面显示速度，开发者可以从页面加载、资源下载和页面渲染等方面进行优化，提高性能和用户体验。
  
 本文将介绍以下常见的优化方式。
  
 
-- Web页面加载优化：提高页面加载速度能直接提升应用的流畅性。
+- 
+Web页面加载优化：提高页面加载速度能直接提升应用的流畅性。
+  
 
-- JSBridge：通过JSBridge通信，可以解决ArkTS环境的冗余切换，避免造成UI阻塞。
+- 
+JSBridge：通过JSBridge通信，可以解决ArkTS环境的冗余切换，避免造成UI阻塞。
+  
 
-- 同层渲染：将页面元素分层渲染，减少页面重绘和重排次数，提升页面渲染效率。
+- 
+同层渲染：将页面元素分层渲染，减少页面重绘和重排次数，提升页面渲染效率。
+  
 
- 
  
 ArkWeb（方舟Web）为开发者提供了优化页面显示速度的方法。采取这些优化方式可以改善应用性能和用户体验，提升用户满意度和留存率。
  
+  
 []()[]()
 #### Web页面加载性能优化指导
 
- 
+  
 []()[]()
 #### [h2]Web页面加载流程
 
 Web页面加载流程包括网络连接、资源下载（包括等待网络资源下载）、DOM解析、JavaScript代码编译执行、渲染等。页面加载中，比较关键的节点有网络连接、资源下载和完整的页面渲染，本文将主要对以下关键节点的耗时进行优化。
  
 
-- 预启动Web渲染进程：是指在业务需要的Web页面启动前，加载一个空白Web组件。当至少一个Web组件存活时，Web渲染进程将一直存在，从而节省后续启动Web组件时拉起渲染进程的时间，加快页面加载速度。
+- 
+预启动Web渲染进程：是指在业务需要的Web页面启动前，加载一个空白Web组件。当至少一个Web组件存活时，Web渲染进程将一直存在，从而节省后续启动Web组件时拉起渲染进程的时间，加快页面加载速度。
+  
 
-- 预解析：是指预先对DNS进行解析，以节省解析时间，优化Web加载速度。
+- 
+预解析：是指预先对DNS进行解析，以节省解析时间，优化Web加载速度。
+  
 
- 
+- 
+预连接：包含预解析步骤，可在用户请求页面前完成DNS解析和socket连接建立。这样，用户真正请求页面时，服务器与浏览器之间已建立连接，可直接传输数据，减少网络延迟，提升页面加载速度。
+  
 
-- 预连接：包含预解析步骤，可在用户请求页面前完成DNS解析和socket连接建立。这样，用户真正请求页面时，服务器与浏览器之间已建立连接，可直接传输数据，减少网络延迟，提升页面加载速度。
+- 
+预下载：是指在页面加载之前提前下载所需的资源，以避免资源下载导致的阻塞和延迟。通过预下载，浏览器可以在加载页面时提前获取所需的资源，如图片、CSS文件和JavaScript文件。提前下载这些资源可以避免页面渲染因资源未加载完成而延迟的情况。合理使用预下载技术，可以加快页面加载速度，提升用户体验。
+  
 
-- 预下载：是指在页面加载之前提前下载所需的资源，以避免资源下载导致的阻塞和延迟。通过预下载，浏览器可以在加载页面时提前获取所需的资源，如图片、CSS文件和JavaScript文件。提前下载这些资源可以避免页面渲染因资源未加载完成而延迟的情况。合理使用预下载技术，可以加快页面加载速度，提升用户体验。
+- 
+预渲染：在后台提前渲染即将加载的页面，完成整个页面加载流程。当访问该页面时，可直接切换至前台展示，实现页面“秒开”。预渲染需在DOM解析、JavaScript执行和页面渲染前完成所需资源的下载，否则可能导致页面内容不完整或渲染错误。预渲染可显著减少页面加载时间，尤其适用于资源密集型或交互复杂的页面。
+  
 
-- 预渲染：在后台提前渲染即将加载的页面，完成整个页面加载流程。当访问该页面时，可直接切换至前台展示，实现页面“秒开”。预渲染需在DOM解析、JavaScript执行和页面渲染前完成所需资源的下载，否则可能导致页面内容不完整或渲染错误。预渲染可显著减少页面加载时间，尤其适用于资源密集型或交互复杂的页面。
+- 
+预取POST：当即将加载的Web页面中存在POST请求且该请求耗时较长时，可以预先获取POST请求的数据，从而消除等待POST请求数据下载完成的耗时。当用户实际发起POST请求时，系统将拦截并替换预取的数据，从而加快页面加载速度，提升用户体验。
+  
 
-- 预取POST：当即将加载的Web页面中存在POST请求且该请求耗时较长时，可以预先获取POST请求的数据，从而消除等待POST请求数据下载完成的耗时。当用户实际发起POST请求时，系统将拦截并替换预取的数据，从而加快页面加载速度，提升用户体验。
+- 
+预编译JavaScript文件生成字节码缓存：是指将JavaScript文件编译成字节码并缓存到本地，首次加载页面时可节省编译时间。
+  
 
-- 预编译JavaScript文件生成字节码缓存：是指将JavaScript文件编译成字节码并缓存到本地，首次加载页面时可节省编译时间。
+- 
+资源拦截替换时，JavaScript生成字节码缓存（Code Cache）：是指将JavaScript文件编译成字节码并缓存到本地，以节省页面非首次加载时的编译时间。
+  
 
-- 资源拦截替换时，JavaScript生成字节码缓存（Code Cache）是指将JavaScript文件编译成字节码并缓存到本地，以节省页面非首次加载时的编译时间。
+- 
+离线资源免拦截注入：在页面加载前，将所需的图片、样式表和脚本资源注入内存缓存，以减少首次加载时的网络请求时间。
+  
 
-- 离线资源免拦截注入：在页面加载前，将所需的图片、样式表和脚本资源注入内存缓存，以减少首次加载时的网络请求时间。
-
-- 资源拦截替换加速：支持ArrayBuffer格式的入参，开发者可直接使用ArrayBuffer格式的数据进行拦截替换，无需在应用侧进行格式转换。
+- 
+资源拦截替换加速：支持ArrayBuffer格式的入参，开发者可直接使用ArrayBuffer格式的数据进行拦截替换，无需在应用侧进行格式转换。
+  
 
  
 图1 Web页面加载流程
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/668rM-8RQ0Cv3X6SDYMCwA/zh-cn_image_0000002229451093.png)
  
-由于所有的关键点都是建立在预处理的思路上，因此如果用户实际并未打开预处理的Web页面，将会造成额外的资源消耗。下表列出了各优化方法的具体效果、代价和适用场景对比。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/QPtLnANHQjakdfVZSdEkpQ/zh-cn_image_0000002804870550.png)
+ 
+**由于所有的关键点都是建立在预处理的思路上，因此如果用户实际并未打开预处理的Web页面，将会造成额外的资源消耗。**下表列出了各优化方法的具体效果、代价和适用场景对比。
+ 
+表1 优化方法对比表格
   
 
-表1 优化方法对比表格
- | 
-优化方法
-   | 
-效果（优化数据仅供参考）
-   | 
-适配难度
-   | 
-影响
-   | 
-适用场景
+
+ | 优化方法  | 效果（优化数据仅供参考）  | 适配难度  | 影响  | 适用场景 
   
-  
- | 
-预启动Web渲染进程
-   | 
-消除拉起Web渲染进程的耗时，约140ms。
-   | 
-低
-   | 
-额外的内存、算力。
-   | 
-高概率被使用的Web页面。
-  
+ | 预启动Web渲染进程  | 消除拉起Web渲染进程的耗时，约140ms。  | 低  | 额外的内存、算力。  | 高概率被使用的Web页面。 
  
- | 
-预解析
-   | 
-消除用户真正启动的Web网页域名解析的耗时，约66ms。
-   | 
-低
-   | 
-可能存在提前解析了用户未启动的Web网页域名的情况。
-   | 
-中高概率被使用的Web页面。
-  
+ | 预解析  | 消除用户真正启动的Web网页域名解析的耗时，约66ms。  | 低  | 可能存在提前解析了用户未启动的Web网页域名的情况。  | 中高概率被使用的Web页面。 
  
- | 
-预连接
-   | 
-消除用户真正启动的Web网页域名解析、网络连接耗时，约80ms。
-   | 
-低
-   | 
-可能存在提前连接了用户未启动的Web网页资源。
-   | 
-中高概率被使用的Web页面。
-  
+ | 预连接  | 消除用户真正启动的Web网页域名解析、网络连接耗时，约80ms。  | 低  | 可能存在提前连接了用户未启动的Web网页资源。  | 中高概率被使用的Web页面。 
  
- | 
-预下载
-   | 
-消除网络GET请求下载带来的耗时及阻塞DOM解析、JavaScript执行的耗时，约641ms。
-   | 
-低
-   | 
-额外的网络连接、下载、存储资源。
-   | 
-高概率被使用的Web页面。
-  
+ | 预下载  | 消除网络GET请求下载带来的耗时及阻塞DOM解析、JavaScript执行的耗时，约641ms。  | 低  | 额外的网络连接、下载、存储资源。  | 高概率被使用的Web页面。 
  
- | 
-预渲染
-   | 
-能实现页面“秒开”效果，将页面加载时延降到最低，约486ms。
-   | 
-中
-   | 
-额外的网络连接、下载、存储和渲染消耗。
-   | 
-超高概率被使用的Web页面。
-  
+ | 预渲染  | 能实现页面“秒开”效果，将页面加载时延降到最低，约486ms。  | 中  | 额外的网络连接、下载、存储和渲染消耗。  | 超高概率被使用的Web页面。 
  
- | 
-预取POST
-   | 
-消除网络POST请求下载带来的耗时及阻塞DOM解析、JavaScript执行的耗时，约313ms。
-   | 
-中
-   | 
-额外的网络连接、下载、存储资源。
-   | 
-高概率被使用的Web页面。
-  
+ | 预取POST  | 消除网络POST请求下载带来的耗时及阻塞DOM解析、JavaScript执行的耗时，约100ms。  | 中  | 额外的网络连接、下载、存储资源。  | 高概率被使用的Web页面。 
  
- | 
-预编译JavaScript生成字节码缓存
-   | 
-消除JavaScript编译的耗时，优化数据根据JS资源大小而定，5.76MB资源预编译时约有2915ms收益。
-   | 
-中
-   | 
-额外的存储资源。
-   | 
-加载HTTP/HTTPS协议JavaScript的Web页面，在前两次加载时优化加载性能。
-  
+ | 预编译JavaScript生成字节码缓存  | 消除JavaScript编译的耗时，优化数据根据JS资源大小而定，5.76MB资源预编译时约有2915ms收益。  | 中  | 额外的存储资源。  | 加载HTTP/HTTPS协议JavaScript的Web页面，在前两次加载时优化加载性能。 
  
- | 
-资源拦截替换的JavaScript生成字节码缓存
-   | 
-消除JavaScript编译的耗时，优化数据根据JS资源大小而定，2.4MB资源拦截替换时约有67ms收益。
-   | 
-高
-   | 
-额外的存储资源。
-   | 
-加载自定义协议JavaScript的Web页面，从第三次加载开始优化加载性能。
-  
+ | 资源拦截替换的JavaScript生成字节码缓存  | 消除JavaScript编译的耗时，优化数据根据JS资源大小而定，2.4MB资源拦截替换时约有67ms收益。  | 高  | 额外的存储资源。  | 加载自定义协议JavaScript的Web页面，从第三次加载开始优化加载性能。 
  
- | 
-离线资源免拦截注入
-   | 
-消除资源加载到内存的耗时，优化数据根据资源大小而定，25MB资源注入时约有1240ms收益。
-   | 
-中
-   | 
-额外的存储资源。
-   | 
-高概率被使用的资源。
-  
+ | 离线资源免拦截注入  | 消除资源加载到内存的耗时，优化数据根据资源大小而定，25MB资源注入时约有1240ms收益。  | 中  | 额外的存储资源。  | 高概率被使用的资源。 
  
- | 
-资源拦截替换加速
-   | 
-节省了转换时间，同时对ArrayBuffer格式的数据传输方式进行了优化，优化数据根据资源大小而定，10Kb资源拦截替换时约有20ms收益。
-   | 
-低
-   | 
--
-   | 
-ArrayBuffer格式的数据传输。
-  
+ | 资源拦截替换加速  | 节省了转换时间，同时对ArrayBuffer格式的数据传输方式进行了优化，优化数据根据资源大小而定，10Kb资源拦截替换时约有20ms收益。  | 低  | -  | ArrayBuffer格式的数据传输。 
   
  
  
- 
+  
 []()[]()
 #### [h2]预启动Web渲染进程
 
@@ -209,17 +126,21 @@ ArrayBuffer格式的数据传输。
 建议在Web页面启动前执行预启动Web渲染进程，例如在应用冷启动阶段或广告展示阶段。如果无法在冷启动期间预启动Web渲染进程，建议在系统空闲时间进行预启动。
  
 图2 预启动Web渲染流程
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/cZ-W3iT-RUuNuiXWMv4cgQ/zh-cn_image_0000002229451109.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Wa5eqMSgSJ-dhHYskscSbQ/zh-cn_image_0000002804710616.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/CF5KOsEEQm2uQ0_ypAg2Mg/note_3.0-zh-cn.png) 
-
-
-- 该方案通过创建一个空白的ArkWeb组件来预启动Web渲染进程。额外创建ArkWeb组件会消耗内存和算力，预创建一个空白的Web组件大约消耗200MB内存。因此，建议后续页面加载复用预创建的Web组件。
-
-- 应用全局共享一个Web渲染进程，仅在所有Web组件销毁时，该进程才会终止。因此，建议应用确保至少有一个Web组件处于活动状态。
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/5Wnl8weDQ4OyTuuZzzt5qQ/note_3.0-zh-cn.png) 
  
+
+- 
+该方案通过创建一个空白的ArkWeb组件来预启动Web渲染进程。额外创建ArkWeb组件会消耗内存和算力，预创建一个空白的Web组件大约消耗200MB内存。因此，建议后续页面加载复用预创建的Web组件。
+  
+
+- 
+应用全局共享一个Web渲染进程，仅在所有Web组件销毁时，该进程才会终止。因此，建议应用确保至少有一个Web组件处于活动状态。
+  
+
+  
 
  
 实践案例
@@ -228,13 +149,13 @@ ArrayBuffer格式的数据传输。
  
 点击跳转到下一页，直接加载Web页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/lT33OEmKR2CrCg1sPVASRg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/bb75Zd1jT7W45zAclt4ZMA/note_3.0-zh-cn.png) 
+ 
 该示例涉及网络地址访问，需配置网络权限。
- 
+  
 
  
-```screen
+```typescript
 // Index.ets
 @Entry
 @Component
@@ -258,7 +179,7 @@ struct Index {
 }
 ```
  
-```screen
+```typescript
 // Second.ets
 import { webview } from '@kit.ArkWeb'
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -303,19 +224,19 @@ export struct Second {
  
 点击“加载测试页面”按钮，页面加载完成耗时82ms，具体如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/0TunkUxXQjy2_jbnZDUumA/zh-cn_image_0000002229336649.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/6DISg8BNRzq4MtRJFC2ZMg/zh-cn_image_0000002833150361.png)
  
 【推荐用法】
  
 在后台创建一个ArkWeb组件来预先启动用于渲染的Web渲染进程。
  
 
-- 创建Node和对应的NodeController。在后台创建ArkWeb组件。
-```screen
+- 
+创建Node和对应的NodeController。在后台创建ArkWeb组件。
+     
+```typescript
 // Create NodeController
-// common.ets
+// CreateNodeController.ets
 import { UIContext } from '@kit.ArkUI';
 import { webview } from '@kit.ArkWeb';
 import { NodeController, BuilderNode, Size, FrameNode }  from '@kit.ArkUI';
@@ -347,6 +268,7 @@ function WebBuilder(data:Data) {
       })
       .onPageEnd(() => {
         hilog.info(DOMAIN, TAG, `load page end time: ${Date.now()}`);
+
       })
       .onFirstMeaningfulPaint(() =>{
         if (!shouldInactive) {
@@ -366,7 +288,7 @@ export class MyNodeController extends NodeController {
   private root: FrameNode | null = null;
 
   // The method that must be overridden is used to build the number of nodes and return the nodes to be mounted in the corresponding NodeContainer.
-  // //Called when the corresponding NodeContainer is created, or refreshed by calling the rebuild method.
+  // Called when the corresponding NodeContainer is created, or refreshed by calling the rebuild method.
   makeNode(uiContext: UIContext): FrameNode | null {
     hilog.info(DOMAIN, TAG, ' uicontext is undefined : '+ (uiContext === undefined));
     if (this.rootNode != null) {
@@ -436,15 +358,17 @@ export const getNWeb = (url : string) : MyNodeController | undefined => {
   return NodeMap.get(url);
 }
 ```
- 
+  
 
-- 创建载体，并创建ArkWeb组件，加载一个blank页面。
-```screen
+- 
+创建载体，并创建ArkWeb组件，加载一个blank页面。
+     
+```typescript
 // Carrier Ability
 import { UIAbility } from '@kit.AbilityKit';
 import { window } from '@kit.ArkUI';
 import { createNWeb } from '../pages/common';
-
+  
 export default class EntryAbility extends UIAbility {
   onWindowStageCreate(windowStage: window.WindowStage): void {
     windowStage.loadContent('pages/Index', (err) => {
@@ -454,12 +378,14 @@ export default class EntryAbility extends UIAbility {
   }
 }
 ```
- 
+  
 
-- 创建需要加载的ArkWeb组件。
-首页：
- 
-```screen
+- 
+创建需要加载的ArkWeb组件。
+  
+ 首页：
+     
+```typescript
 // Index.ets
 @Entry
 @Component
@@ -482,9 +408,10 @@ struct Index {
   }
 }
 ```
- 
-跳转测试页面：
-```screen
+  
+ 跳转测试页面：
+     
+```typescript
 // Second.ets
 import { webview } from '@kit.ArkWeb';
 import { getNWeb } from './common';
@@ -521,90 +448,82 @@ export struct Second {
   }
 }
 ```
- 
- 
+  
 
  
 点击“加载测试页面”按钮，页面加载完成耗时44ms，具体如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/5x-zuHR8SIGf6nt3Y57ieA/zh-cn_image_0000002229336617.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/-DCz8UFqSAiUbYo7ZeP2Vg/zh-cn_image_0000002833190347.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/bljjlQuYS0-H1YzXcttxPA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Mg_XZOu5TF-rKlz4RB_2SA/note_3.0-zh-cn.png) 
+ 
 开发者可以在后续页面操作中选择是否复用ArkWeb组件。
- 
-
- 
+  
 
  
 总结
   
 
 
- | 
-下一页加载方式
-   | 
-耗时(局限不同设备和场景，数据仅供参考)
-   | 
-说明
+ | 下一页加载方式  | 耗时（局限不同设备和场景，数据仅供参考）  | 说明 
   
-  
- | 
-直接加载Web页面
-   | 
-82ms
-   | 
-页面加载时拉起渲染进程，增加加载时间
-  
+ | 直接加载Web页面  | 82ms  | 页面加载时拉起渲染进程，增加加载时间 
  
- | 
-使用预启动Web渲染进程方案
-   | 
-44ms
-   | 
-在闲时提前拉起渲染进程，优化启动时间
-  
+ | 使用预启动Web渲染进程方案  | 44ms  | 在闲时提前拉起渲染进程，优化启动时间 
   
  
  
+  
 []()[]()
 #### [h2]预解析和预连接优化
 
 原理介绍
  
-应用启动及UIAbility的onCreate生命周期完成后，Web组件才能初始化和运行。ArkWeb组件运行阶段包括onAppear()、load()、onPageBegin()、onPageEnd()步骤。预解析、预连接优化适用于Web页面启动和跳转场景，例如应用启动时加载Web首页。创建ArkWeb组件实例后，开发者可以选择不同时机设置URL并进行预解析、预连接。
+应用启动及UIAbility的onCreate()生命周期完成后，Web组件才能初始化和运行。ArkWeb组件运行阶段包括onAppear()、load()、onPageBegin()、onPageEnd()步骤。预解析、预连接优化适用于Web页面启动和跳转场景，例如应用启动时加载Web首页。创建ArkWeb组件实例后，开发者可以选择不同时机设置URL并进行预解析、预连接。
  
 
-- 如下图中a节点所示，如果是应用首页，推荐在ArkWeb组件初始化后设置首页URL，进行预解析和预连接。
+- 
+如下图中a节点所示，如果是应用首页，推荐在ArkWeb组件初始化后设置首页URL，进行预解析和预连接。
+  
 
-- 如下图中b节点所示，对于应用内页面，推荐在ArkWeb组件的onAppear()阶段设置当前页面的URL，进行预解析和预连接。
+- 
+如下图中b节点所示，对于应用内页面，推荐在ArkWeb组件的onAppear()阶段设置当前页面的URL，进行预解析和预连接。
+  
 
-- 如下图中c节点所示，页面加载完成后，设置用户下一步可能点击页面的URL，进行预解析和预连接，推荐在onPageEnd()及后续时机执行。
+- 
+如下图中c节点所示，页面加载完成后，设置用户下一步可能点击页面的URL，进行预解析和预连接，推荐在onPageEnd()及后续时机执行。
+  
 
  
 图3 预连接优化原理图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ypRJ-GGpRQmQeXtJuyb--w/zh-cn_image_0000002194010808.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/wgmN-quXQH6lHDPtM4Muqg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/aq0xz2YqQJ-f7__hZWC0ew/zh-cn_image_0000002804870552.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/RHIl-0QDTXGUdaXMA1xMig/note_3.0-zh-cn.png) 
+ 
 在设置预解析和预连接进行优化时，需要注意：
- 
+  
 
-- 预连接存在时效性，建议在5分钟内复用已建立的连接，超时后连接将被关闭。
+- 
+预连接存在时效性，建议在5分钟内复用已建立的连接，超时后连接将被关闭。
+  
 
-- 预连接存在耗时，建议预加载时间比页面实际时间提前150ms以上。
+- 
+预连接存在耗时，建议预加载时间比页面实际时间提前150ms以上。
+  
 
-- 当前页面加载完成后，即onPageEnd()回调后，可复用当前ArkWeb组件预连接新的页面或预下载资源。
+- 
+当前页面加载完成后，即onPageEnd()回调后，可复用当前ArkWeb组件预连接新的页面或预下载资源。
+  
 
- 
+  
 
- 
  
 实践案例
  
 案例一：如果需要提前对应用的首页进行操作，可以调用initializeWebEngine()初始化ArkWeb组件的内核，然后调用prepareForPageLoad()预连接即将加载的页面。在prepareForPageLoad()中，将第二个参数设为true以进行预连接，设为false时仅进行DNS预解析。具体代码如下所示。
  
-```screen
+```typescript
 import { AbilityConstant, UIAbility, Want } from '@kit.AbilityKit';
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -626,15 +545,15 @@ export default class EntryAbility extends UIAbility {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/dDye9s62TFOSRm2SAIAj4A/note_3.0-zh-cn.png) 
-
-prepareForPageLoad()预解析和预连接只和host相关，URL带参数的情况下也能进行预解析和预连接。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/JsKR_23nRjeFfGVihFubLw/note_3.0-zh-cn.png) 
  
+prepareForPageLoad()预解析和预连接只和host相关，URL带参数的情况下也能进行预解析和预连接。
+  
 
  
 案例二：如果需要提前连接当前页面的Web页面，可以在Web组件的onAppear()方法中预连接要加载的页面。具体代码如下所示：
  
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -682,6 +601,7 @@ struct WebComponent {
 }
 ```
  
+  
 []()[]()
 #### [h2]预下载优化
 
@@ -690,83 +610,105 @@ struct WebComponent {
 如下图所示，ArkWeb组件运行包含onAppear()、load()、onPageBegin()、onPageEnd()。开发者可以在onPageEnd()设置下一步访问的URL，提前下载所需资源。这种方式适用于Web页面启动和跳转场景，例如，在引导流程完成后，预下载需要跳转的页面。创建ArkWeb组件实例后，可以在当前页面加载完成后，设置URL并进行预下载。本方案可以消除资源下载耗时及资源下载导致的页面DOM解析、JS代码编译执行的阻塞耗时，预估收益在数百毫秒（具体时间依赖当前网络环境）。
  
 图4 预下载优化原理图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/t9J4HgTGSl2uWtQasbSL7g/zh-cn_image_0000002194010844.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/pB5p36RDSk6fPNb_NJ_Jmg/note_3.0-zh-cn.png) 
-
-
-- 预下载行为包括连接和资源下载，耗时可能超过700毫秒（取决于当前网络环境），建议开发者为预下载预留充足的时间。
-
-- 预下载行为会消耗额外的流量和内存，建议针对高频页面使用。
-
-- 预下载完成后，当前ArkWeb组件的连接将被关闭。如果要进行下一个页面的预连接，需要显式调用预连接接口。
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/0cdB1IcpQTat34SkoQgqQQ/zh-cn_image_0000002804710618.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/O6TvbdSbS_upbnT9PUipFw/note_3.0-zh-cn.png) 
  
 
- 
+- 
+预下载行为包括连接和资源下载，耗时可能超过700毫秒（取决于当前网络环境），建议开发者为预下载预留充足的时间。
+  
+
+- 
+预下载行为会消耗额外的流量和内存，建议针对高频页面使用。
+  
+
+- 
+预下载完成后，当前ArkWeb组件的连接将被关闭。如果要进行下一个页面的预连接，需要显式调用预连接接口。
+  
+
+  
+
  
 实践案例
  
 如下示例所示，在onPageEnd()阶段，调用[prefetchPage()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#prefetchpage10)方法，即可提前下载页面所需的资源，包括主资源子资源，但不会执行网页JavaScript代码或呈现网页，以加快加载速度。
  
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
+import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 @Entry
 @Component
 struct WebComponent {
   webviewController: webview.WebviewController = new webview.WebviewController();
+
   build() {
     Column() {
-      Web({ src: 'https://www.example.com/', controller: this.webviewController})
+      Web({ src: 'https://www.example.com/', controller: this.webviewController })
         .onPageEnd(() => {
-          // Pre-connected https://www.iana.org/help/example-domains
-          this.webviewController.prefetchPage('https://www.iana.org/help/example-domains');
+          // Pre-downloaded https://www.example.com
+          try {
+            this.webviewController.prefetchPage('https://www.example.com');
+          } catch (err) {
+            let error: BusinessError = err as BusinessError;
+            hilog.error(0x0000, 'WebComponent', `prefetchPage failed, code=${error.code}, message=${error.message}`);
+          }
         })
     }
   }
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/d0n7shz5RniThih7vnheyg/note_3.0-zh-cn.png) 
-
-prefetchPage会缓存下载的资源，缓存时效为5分钟。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/tIfl6KUtSC-u679YvaMrZw/note_3.0-zh-cn.png) 
  
+prefetchPage()会缓存下载的资源，缓存时效为5分钟。
+  
 
  
+  
 []()[]()
 #### [h2]预渲染优化
 
 原理介绍
  
-预渲染优化适用于Web页面启动和跳转场景，例如首页跳转到子页。与预连接、预下载不同，预渲染需创建新的ArkWeb组件并进行后台预渲染，此时组件不会挂载到组件树上（状态为Hidden和InActive）。开发者可在后续按需动态挂载。
+预渲染优化适用于Web页面启动和跳转场景，例如首页跳转到子页。与预连接、预下载不同，预渲染需创建新的ArkWeb组件并进行后台预渲染，此时组件不会挂载到组件树上（状态为Hidden和Inactive）。开发者可在后续按需动态挂载。
  
 具体原理如下图所示。首先，需要定义一个自定义组件封装ArkWeb组件，该组件被离线创建，并包含在一个无状态的节点NodeContainer中，与相应的NodeController绑定。ArkWeb组件在后台完成预渲染后，需要展示时，再通过NodeController将其挂载到ViewTree的NodeContainer中，即通过NodeController绑定到对应的NodeContainer组件。预渲染通用实现的步骤如下：
  
 
-- 创建自定义ArkWeb组件：根据实际场景创建封装，组件被离线创建。
+- 
+创建自定义ArkWeb组件：根据实际场景创建封装，组件被离线创建。
+  
 
-- 创建并绑定[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)：实现NodeController接口，管理节点的创建、显示、更新等操作。将NodeController对象放入容器中，等待调用。
+- 
+创建并绑定[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)：实现NodeController接口，管理节点的创建、显示、更新等操作。将NodeController对象放入容器中，等待调用。
+  
 
-- 绑定[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)组件：与NodeController绑定，实现动态页面显示。
+- 
+绑定[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)组件：与NodeController绑定，实现动态页面显示。
+  
 
  
 图5 预渲染优化原理图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/JcRV1SbxQmKEvn_iCl_bSw/zh-cn_image_0000002194010800.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/IzjfV_0bRbmGVCLpsUhbgQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/MLFLHylCRlanI_AeYbZG5Q/zh-cn_image_0000002833150363.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/XzLaPUyrRnuuB-5sVqAZGw/note_3.0-zh-cn.png) 
+ 
 预渲染相比预下载和预连接方案，会消耗更多内存和算力，建议仅用于高频页面。单个应用后台创建的ArkWeb组件数量应少于200个。
- 
+  
 
  
- 
-另外，为了方便实现Web组件预渲染，开发者可以引用三方库[nodepool](https://ohpm.openharmony.cn/#/cn/detail/@hadss%2Fnodepool/v/1.0.2-rc.0)。nodepool提供了全局自定义组件复用的能力，能够更高效、更简单的实现Web组件预渲染。
+另外，为了方便实现Web组件预渲染，开发者可以引用三方库[@hadss/nodepool(V1.0.2-rc.0)](https://ohpm.openharmony.cn/#/cn/detail/@hadss%2Fnodepool/v/1.0.2-rc.0)。nodepool提供了全局自定义组件复用的能力，能够更高效、更简单的实现Web组件预渲染。
  
 实践案例
  
 创建载体，并创建ArkWeb组件。
-```screen
+ 
+```typescript
 import { UIAbility } from '@kit.AbilityKit';
 import { window } from '@kit.ArkUI';
 // Carrier Ability
@@ -785,11 +727,11 @@ export default class EntryAbility extends UIAbility {
 }
 ```
  
- 
 创建NodeContainer和对应的NodeController，渲染后台ArkWeb组件。
-```screen
+ 
+```typescript
 // Create NodeController
-// common.ets
+// CreateNodeController.ets
 import { UIContext } from '@kit.ArkUI';
 import { webview } from '@kit.ArkWeb';
 import { NodeController, BuilderNode, Size, FrameNode }  from '@kit.ArkUI';
@@ -840,7 +782,7 @@ export class MyNodeController extends NodeController {
   private root: FrameNode | null = null;
 
   // The method that must be overridden is used to build the number of nodes and return the nodes to be mounted in the corresponding NodeContainer.
-  // //Called when the corresponding NodeContainer is created, or refreshed by calling the rebuild method.
+  // Called when the corresponding NodeContainer is created, or refreshed by calling the rebuild method.
   makeNode(uiContext: UIContext): FrameNode | null {
     hilog.info(DOMAIN, TAG, ' uicontext is undefined : '+ (uiContext === undefined));
     if (this.rootNode != null) {
@@ -911,10 +853,10 @@ export const getNWeb = (url : string) : MyNodeController | undefined => {
 }
 ```
  
- 
 通过NodeContainer使用已经预渲染的页面。
-```screen
-// Use the Page page of NodeController.
+ 
+```typescript
+// Use the page of NodeController.
 // Index.ets
 import {getNWeb} from './common';
 
@@ -925,7 +867,7 @@ struct Index {
     Row() {
       Column() {
         // NodeContainer is used to bind with NodeController node, and rebuild will trigger makeNode.
-        // Page page is bound to NodeController through NodeContainer interface to realize dynamic component page display.
+        // Page is bound to NodeController through NodeContainer interface to realize dynamic component page display.
         NodeContainer(getNWeb('https://www.example.com'))
           .height('90%')
           .width('100%')
@@ -937,56 +879,69 @@ struct Index {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]预取POST请求优化
 
 原理介绍
  
- 
 预取POST请求适用于Web页面启动和跳转场景。当即将加载的Web页面中存在耗时较长的POST请求时，可以选择在不同时机进行预取，以消除等待POST请求数据下载完成的耗时。具体有以下两种场景可供参考：
  
 
-- 如果是应用首页，推荐在ArkWeb组件创建后或提前初始化Web内核后，对首页的POST请求进行预取，例如在XComponent.onCreate()或自定义组件的生命周期函数aboutToAppear()中。
+- 
+如果是应用首页，推荐在ArkWeb组件创建后或提前初始化Web内核后，对首页的POST请求进行预取，例如在XComponent.onCreate()或自定义组件的生命周期函数aboutToAppear()中。
+  
 
-- 当前页面加载完成后，可以对用户下一步可能点击的页面的POST请求进行预取，推荐在Web组件的生命周期函数onPageEnd()及后续时机进行。
-
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Ifm-VKelRGqCYr1jY9njtQ/note_3.0-zh-cn.png) 
-
-
-- 本方案能消除POST请求下载的耗时，预计收益在100毫秒左右，具体取决于POST请求的数据内容和当前网络环境。
-
-- 预取POST请求行为包括连接和资源下载。连接和资源加载耗时可能达到数百毫秒，具体取决于POST请求的数据内容和当前网络环境。建议为预下载留出足够的时间。
-
-- 预取POST请求会消耗额外的流量和内存，建议仅用于高频页面。
-
-- POST请求具有即时性，预取POST请求需指定有效期。
-
-- 目前仅支持预取Content-Type为application/x-www-form-urlencoded的POST请求，最多预取6个。预取第7个时，会自动清除最早预取的POST缓存。也可以通过clearPrefetchedResource()主动清除不再使用的预取资源缓存。
-
-- 如果要使用预获取的资源缓存，开发者需要在正式发起的POST请求的请求头中添加“ArkWebPostCacheKey”，其值为对应缓存的cacheKey。
+- 
+当前页面加载完成后，可以对用户下一步可能点击的页面的POST请求进行预取，推荐在Web组件的生命周期函数onPageEnd()及后续时机进行。
+  
 
  
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/S0SCsZ1nQQyPVusiCaAVfg/note_3.0-zh-cn.png) 
  
+
+- 
+本方案能消除POST请求下载的耗时，预计收益在100毫秒左右，具体取决于POST请求的数据内容和当前网络环境。
+  
+
+- 
+预取POST请求行为包括连接和资源下载。连接和资源加载耗时可能达到数百毫秒，具体取决于POST请求的数据内容和当前网络环境。建议为预取POST留出足够的时间。
+  
+
+- 
+预取POST请求会消耗额外的流量和内存，建议仅用于高频页面。
+  
+
+- 
+POST请求具有即时性，预取POST请求需指定有效期。
+  
+
+- 
+目前仅支持预取Content-Type为application/x-www-form-urlencoded的POST请求，最多预取6个。预取第7个时，会自动清除最早预取的POST缓存。也可以通过clearPrefetchedResource()主动清除不再使用的预取资源缓存。
+  
+
+- 
+如果要使用预获取的资源缓存，开发者需要在正式发起的POST请求的请求头中添加“ArkWebPostCacheKey”，其值为对应缓存的cacheKey。
+  
+
+  
 
  
 实践案例
  
 案例一：加载包含POST请求的首页。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/x_ZftggmQEmNcNK_5DjjvQ/note_3.0-zh-cn.png) 
-
-预取POST不会影响首页加载时间。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/fGXkJrB1SqGozQecvUXbTw/note_3.0-zh-cn.png) 
  
+预取POST不会影响首页加载时间。
+  
 
  
 【不推荐用法】
  
 当首页包含POST请求，并且该请求耗时较长时，不建议直接加载Web页面。
  
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -1007,10 +962,10 @@ struct WebComponent {
 预取POST请求以加载首页，具体步骤如下：
  
 
-- 通过initializeWebEngine()来提前初始化Web组件的内核，然后在初始化内核后调用prefetchResource()预获取将要加载页面中的POST请求。
-
-
-```screen
+- 
+通过initializeWebEngine()来提前初始化Web组件的内核，然后在初始化内核后调用prefetchResource()预获取将要加载页面中的POST请求。
+     
+```typescript
 import { AbilityConstant, UIAbility, Want } from '@kit.AbilityKit';
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -1042,13 +997,11 @@ export default class EntryAbility extends UIAbility {
   // ...
 }
 ```
- 
+  
 
-
-
-- 通过Web组件加载包含POST请求的页面。
-
-
+- 
+通过Web组件加载包含POST请求的页面。
+     
 ```typescript
 import { webview } from '@kit.ArkWeb';
 
@@ -1068,13 +1021,11 @@ struct WebComponent {
   }
 }
 ```
- 
+  
 
-
-
-- 在页面加载的JavaScript文件中，发起POST请求，并将请求响应头ArkWebPostCacheKey设置为预取时的cachekey值'KeyX'。
-
-
+- 
+在页面加载的JavaScript文件中，发起POST请求，并将请求头ArkWebPostCacheKey设置为预取时的cachekey值'KeyX'。
+     
 ```typescript
 const xhr = new XMLHttpRequest();
 xhr.open('POST', 'https://www.example.com/POST?e=f&g=h', true);
@@ -1092,11 +1043,7 @@ formData.append('a', 'x');
 formData.append('b', 'y');
 xhr.send(formData);
 ```
- 
-
-
-
- 
+  
 
  
 案例二：加载包含POST请求的下一页。
@@ -1105,7 +1052,7 @@ xhr.send(formData);
  
 当即将加载的Web页面中包含POST请求，并且POST请求耗时较长时，不建议直接加载Web页面。
  
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -1130,57 +1077,55 @@ struct WebComponent {
 通过预取POST加载包含POST请求的下一个跳转页面。
  
 
-- 当前页面显示完成后，使用onPageEnd()预获取即将加载页面中的POST请求。
-
-
+- 
+当前页面显示完成后，使用onPageEnd()预获取即将加载页面中的POST请求。
+     
 ```typescript
-import { hiTraceMeter } from '@kit.PerformanceAnalysisKit';
-import { webview } from '@kit.ArkWeb';
-
-@Entry
-@Component
-struct WebComponent {
-  controller: webview.WebviewController = new webview.WebviewController();
-  webviewController: webview.WebviewController = new webview.WebviewController();
-
-  build() {
-    Column() {
-      // Load the business Web component at an appropriate time. This example takes the Button click trigger as an example.
-      Button('加载页面')
-        .onClick(() => {
-          // Performance dot
-          hiTraceMeter.startTrace('getMessageData', 1);
-          // Please replace the URL with the real address.
-          this.controller.loadUrl('https://www.example1.com/');
-        })
-      Web({ src: 'https://www.example.com/', controller: this.webviewController })
-        .onPageEnd(() => {
-          // When pre-acquiring, 'https://www.example1.com/POST? E=f&g=h' is replaced by the actual website address to be visited.
-          webview.WebviewController.prefetchResource(
-            {
-              url: 'https://www.example1.com/POST?e=f&g=h',
-              method: 'POST',
-              formData: 'a=x&b=y'
-            },
-            [{
-              headerKey: 'c',
-              headerValue: 'z'
-            }],
-            'KeyX', 500
-          );
-        })
+  import { hiTraceMeter } from '@kit.PerformanceAnalysisKit';
+  import { webview } from '@kit.ArkWeb';
+  
+  @Entry
+  @Component
+  struct WebComponent {
+    controller: webview.WebviewController = new webview.WebviewController();
+    webviewController: webview.WebviewController = new webview.WebviewController();
+  
+    build() {
+      Column() {
+        // Load the business Web component at an appropriate time. This example takes the Button click trigger as an example.
+        Button('加载页面')
+          .onClick(() => {
+            // Performance dot
+            hiTraceMeter.startTrace('getMessageData', 1);
+            // Please replace the URL with the real address.
+            this.controller.loadUrl('https://www.example1.com/');
+          })
+        Web({ src: 'https://www.example.com/', controller: this.webviewController })
+          .onPageEnd(() => {
+            // When pre-acquiring, 'https://www.example1.com/POST? E=f&g=h' is replaced by the actual website address to be visited.
+            webview.WebviewController.prefetchResource(
+              {
+                url: 'https://www.example1.com/POST?e=f&g=h',
+                method: 'POST',
+                formData: 'a=x&b=y'
+              },
+              [{
+                headerKey: 'c',
+                headerValue: 'z'
+              }],
+              'KeyX', 500
+            );
+          })
+      }
     }
   }
-}
 ```
- 
+  
 
-
-
-- 在将要加载的页面中，JavaScript发起POST请求，并将请求响应头ArkWebPostCacheKey设置为预取时设置的cachekey值'KeyX'。
-
-
-```screen
+- 
+在将要加载的页面中，JavaScript发起POST请求，并将请求头ArkWebPostCacheKey设置为预取时设置的cachekey值'KeyX'。
+     
+```typescript
 const xhr = new XMLHttpRequest();
 xhr.open('POST', 'https://www.example.com/POST?e=f&g=h', true);
 xhr.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
@@ -1197,11 +1142,10 @@ formData.append('a', 'x');
 formData.append('b', 'y');
 xhr.send(formData);
 ```
- 
-
-
+  
 
  
+  
 []()[]()
 #### [h2]预编译JavaScript生成字节码缓存（Code Cache）
 
@@ -1211,28 +1155,35 @@ xhr.send(formData);
  
 创建一个无需渲染的离线Web组件，用于预编译。预编译结束后，使用其他Web组件加载业务网页。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/l0NkwsVyQ4inL2WRbvoABQ/note_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/cSdIGxM9Q5C7LKpnV0h8aw/note_3.0-zh-cn.png) 
+建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/js-code-cache-by-precompile-check](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-js-code-cache-by-precompile-check)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+  
 
-建议开发者优先使用[Code Linter扫描工具](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/js-code-cache-by-precompile-check](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-js-code-cache-by-precompile-check)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
- 
+- 
+仅HTTP或HTTPS协议请求的JavaScript文件可以预编译。
+  
 
-- 仅HTTP或HTTPS协议请求的JavaScript文件可以预编译。
+- 
+不支持ES6 Module语法的JavaScript文件生成预编译字节码缓存。
+  
 
-- 不支持ES6 Module语法的JavaScript文件生成预编译字节码缓存。
+- 
+通过配置响应头中的E-Tag和Last-Modified值来标记JavaScript缓存版本，当这些值发生变化时，更新字节码缓存。
+  
 
-- 通过配置响应头中的E-Tag和Last-Modified值来标记JavaScript缓存版本，当这些值发生变化时，更新字节码缓存。
+- 
+不支持本地JavaScript文件预编译缓存。
+  
 
-- 不支持本地JavaScript文件预编译缓存。
-
- 
+  
 
  
 实践案例
  
 案例一：在未使用预编译JavaScript前提下，启动加载Web页面。
  
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { hilog, hiTraceMeter } from '@kit.PerformanceAnalysisKit';
 
@@ -1269,25 +1220,23 @@ struct Index {
 }
 ```
  
-通过[HiTraceMeter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter)在Web页面加载前后添加性能打点，点击“加载页面”按钮，[查询自定义打点信息](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-time#section1977218292919)获取的Trace数据如下，getMessageData进程中的Duration为加载页面开始到结束的耗时：
+通过[@ohos.hiTraceMeter (性能打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter)在Web页面加载前后添加性能打点，点击“加载页面”按钮，[查询自定义打点信息](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-time#section1977218292919)获取的Trace性能打点数据如下，getMessageData进程中的Duration为加载页面开始到结束的耗时：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/hCRotFQDQE22T8Q8c62Rrg/zh-cn_image_0000002193851232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/N3yu7vIXTIes8XTJcu_rLQ/zh-cn_image_0000002833190349.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/hh_VhFFJT8exi_9w6lJEAg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/vSLuZUzsTb-MBA4dIhXgQg/note_3.0-zh-cn.png) 
+ 
 JavaScript的编译时间受文件大小和逻辑复杂度的影响。
- 
-
- 
+  
 
  
 案例二：使用预编译JavaScript生成字节码缓存，具体步骤如下：
  
 
-- 配置预编译的JavaScript文件信息。
-
-
-```screen
+- 
+配置预编译的JavaScript文件信息。
+     
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -1321,80 +1270,59 @@ struct Index {
   // ...
 }
 ```
- 
+  
 
-
-
-- 读取配置，进行预编译。
-
-
-```screen
-Web({ src: 'https://www.example.com/a.html', controller: this.controller })
-  .onControllerAttached(async () => {
-    // Read the configuration and precompile.
-    for (const config of this.configs) {
-      this.getUIContext()
-        .getHostContext()?.resourceManager.getRawFileContent(config.localPath)
-        .then((content: Uint8Array) => {
-          this.controller.precompileJavaScript(config.url, content, config.options)
-            .then(() => {
-              hilog.info(DOMAIN, TAG, 'precompile successfully!');
-            }).catch((errCode: number) => {
-            hilog.error(DOMAIN, TAG, 'precompile failed.' + errCode);
-          })
-        }).catch(() => {
-        hilog.error(DOMAIN, TAG, 'precompile failed!.');
-      })
-    }
-  })
+- 
+读取配置，进行预编译。
+     
+```typescript
+  Web({ src: 'https://www.example.com/a.html', controller: this.controller })
+    .onControllerAttached(async () => {
+      // Read the configuration and precompile.
+      for (const config of this.configs) {
+        this.getUIContext()
+          .getHostContext()?.resourceManager.getRawFileContent(config.localPath)
+          .then((content: Uint8Array) => {
+            this.controller.precompileJavaScript(config.url, content, config.options)
+              .then(() => {
+                hilog.info(DOMAIN, TAG, 'precompile successfully!');
+              }).catch((errCode: number) => {
+              hilog.error(DOMAIN, TAG, 'precompile failed.' + errCode);
+            })
+          }).catch(() => {
+          hilog.error(DOMAIN, TAG, 'precompile failed!.');
+        })
+      }
+    })
 ```
+  
+
  
 点击“加载页面”按钮，性能打点数据如下：getMessageData进程中的Duration表示加载页面从开始到结束的耗时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/_72XuRErSa-42eYGvgPOhg/zh-cn_image_0000002229336625.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/xfME3RN_RcmQ5hMB24cfUA/zh-cn_image_0000002804870554.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/g5EEwGW9TZ6bFK9qBxLXXg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/XPKsvpaiQ_mQcy7W9DYk3g/note_3.0-zh-cn.png) 
+ 
 当需要更新本地已生成的编译字节码时，修改cacheOptions参数中responseHeaders的E-Tag或Last-Modified响应头对应的值，再次调用接口即可。
- 
-
- 
-
-
-
- 
+  
 
  
 总结
+ 
+表2
   
 
-表2 
- | 
-页面加载方式
-   | 
-耗时(局限不同设备和场景，数据仅供参考)
-   | 
-说明
+
+ | 页面加载方式  | 耗时（局限不同设备和场景，数据仅供参考）  | 说明 
   
-  
- | 
-直接加载Web页面
-   | 
-3183ms
-   | 
-页面加载时才进行JavaScript编译，从而增加了加载时间
-  
+ | 直接加载Web页面  | 3183ms  | 页面加载时才进行JavaScript编译，从而增加了加载时间 
  
- | 
-预编译JavaScript生成字节码缓存
-   | 
-268ms
-   | 
-在加载页面前完成JavaScript预编译，从而节省了首次加载的编译时间
-  
+ | 预编译JavaScript生成字节码缓存  | 268ms  | 在加载页面前完成JavaScript预编译，从而节省了首次加载的编译时间 
   
  
  
+  
 []()[]()
 #### [h2]资源拦截替换的JavaScript生成字节码缓存（Code Cache）
 
@@ -1402,35 +1330,36 @@ Web({ src: 'https://www.example.com/a.html', controller: this.controller })
  
 资源拦截替换的JavaScript生成字节码缓存适用于页面加载时需要加载网络JavaScript文件并进行拦截替换的场景。此功能支持将字节码缓存到本地，从而在页面非首次加载时节省编译时间。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/GcQJgJi_QZes5REjEXPH5w/note_3.0-zh-cn.png) 
-
-建议开发者优先使用[Code Linter扫描工具](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/js-code-cache-by-interception-check](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-js-code-cache-by-interception-check)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/7O8LFeoTTGGzoaEavLo4_Q/note_3.0-zh-cn.png) 
  
+建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/js-code-cache-by-interception-check](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-js-code-cache-by-interception-check)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+  
 
  
 图6 JS资源编译执行流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/UGWXUmA6R_2MT9aVjIwHKA/zh-cn_image_0000002193851224.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/j_5M_YHST8iMWnr0jAoIgw/zh-cn_image_0000002804710620.png)
  
 图7 资源拦截替换后JS资源编译执行流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/phcqrnQ5Q4iNDZxDIN4gSA/zh-cn_image_0000002194010828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/RnhKDCrPTG2SC6BtDRn6uA/zh-cn_image_0000002833150365.png)
  
 Web组件默认支持HTTP协议和自定义协议的JavaScript生成字节码缓存。具体步骤如下：
  
 
-- 开发者需要在Web组件运行前注册自定义协议。
+- 
+开发者需要在Web组件运行前注册自定义协议。
+  
 
-- 拦截自定义协议的JavaScript，设置ResponseData和ResponseDataID。
+- 
+拦截自定义协议的JavaScript，设置ResponseData和ResponseDataID。
+  
 
  
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ItqwnHpeTzqAnIBGUol39g/note_3.0-zh-cn.png) 
  
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/jxbOswKbQsCBIKqcAKofSw/note_3.0-zh-cn.png) 
-
 ResponseData为JavaScript内容，ResponseDataID用于区分内容是否变更。内容变更时，ResponseDataID也需要变更。
- 
+  
 
  
 实践案例
@@ -1442,9 +1371,9 @@ ResponseData为JavaScript内容，ResponseDataID用于区分内容是否变更�
 不设置ResponseDataID，直接加载Web界面。
  
 
-- 构造前端H5界面。
-
-
+- 
+构造前端H5界面。
+     
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -1471,14 +1400,12 @@ ResponseData为JavaScript内容，ResponseDataID用于区分内容是否变更�
 <script src="https://www.example.com/test.js"></script>
 </html>
 ```
- 
+  
 
-
-
-- 不设置ResponseDataID，进行界面请求拦截替换。
-
-
-```screen
+- 
+不设置ResponseDataID，进行界面请求拦截替换。
+    
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { hiTraceMeter } from '@kit.PerformanceAnalysisKit';
 
@@ -1517,20 +1444,18 @@ struct Index {
   }
 }
 ```
- 
-
-
+  
 
  
 打开应用后关闭，重复两次，然后查看第三次页面加载的耗时。性能打点数据如下：getMessageData进程中的Duration表示页面加载从开始到结束的耗时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/IIrbQyxrSVaihZabFcTn1Q/zh-cn_image_0000002229451101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/3fnk8LxeTWKjvelVgRU7sA/zh-cn_image_0000002833190351.png)
  
 【推荐用法】
  
-在进行资源拦截替换时，设置请求头中的ResponseData和ResponseDataID。
+在进行资源拦截替换时，设置响应头中的ResponseData和ResponseDataID。
  
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { hiTraceMeter } from '@kit.PerformanceAnalysisKit';
 
@@ -1577,33 +1502,29 @@ struct Index {
  
 打开应用后关闭，重复两次，然后查看第三次页面加载的耗时。性能打点数据如下：getMessageData进程中的Duration表示页面加载从开始到结束的耗时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Ibn-sQlZScyKrRF7LAd1eg/zh-cn_image_0000002193851248.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/mAXz_co_QHCOfjWup3Z9Kg/zh-cn_image_0000002804870556.png)
  
 案例二：调用ArkTS接口customizeSchemes()，在注册自定义协议的情况下，实现JavaScript生成字节码缓存，具体步骤如下：
  
 
-- 将scheme对象的isCodeCacheSupported属性设置为true，支持自定义协议的JavaScript生成字节码缓存。
-
-
-```screen
+- 
+将scheme对象的isCodeCacheSupported属性设置为true，支持自定义协议的JavaScript生成字节码缓存。
+    
+```typescript
 scheme1: webview.WebCustomScheme = { schemeName: "scheme1", isSupportCORS: true, isSupportFetch: true, isCodeCacheSupported: true }
 ```
- 
+  
 
-
-
-- 在Web组件运行前，向Web组件注册自定义协议。
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/a5lMZtAeQU-RIm9EzXoJwQ/note_3.0-zh-cn.png) 
-
+- 
+在Web组件运行前，向Web组件注册自定义协议。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/itaXIQZCTma59Rk7_pcZnw/note_3.0-zh-cn.png) 
+  
 请确保自定义协议不与Web内核内置协议相同。
- 
+  
 
- 
-```screen
+    
+```typescript
 aboutToAppear(): void {
   try {
     webview.WebviewController.customizeSchemes([this.scheme1])
@@ -1613,20 +1534,18 @@ aboutToAppear(): void {
   }
 }
 ```
- 
+  
 
-
-
-- 拦截自定义协议的JavaScript，设置ResponseData和ResponseDataID。ResponseData包含JavaScript内容，ResponseDataID用于标识JavaScript内容是否发生变化。
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/C_S2YR16Qu6jE_PF9Eoljg/note_3.0-zh-cn.png) 
-
+- 
+拦截自定义协议的JavaScript，设置ResponseData和ResponseDataID。ResponseData包含JavaScript内容，ResponseDataID用于标识JavaScript内容是否发生变化。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/EGSgytAYTDOBCwbA2ccgnw/note_3.0-zh-cn.png) 
+  
 若JavaScript内容变更，ResponseDataID需要一起变更。
- 
+  
 
- 
-```screen
+    
+```typescript
 Web({
   src: $rawfile('index.html'),
   controller: this.webController
@@ -1641,14 +1560,13 @@ Web({
   })
   .onInterceptRequest((event) => {
     let responseResource = new WebResourceResponse()
-    // Intercept page requests
-    if (event?.request.getRequestUrl() == 'https://www.intercept.com/test-cc.js') {
+    if (event?.request.getRequestUrl() == 'https://www.example.com/test-cc.js') {
       // Construct response data
       responseResource.setResponseHeader([
         {
+          // Format: No more than 13 digits. Js ID, this field must be updated when Js is updated.
           headerKey: 'ResponseDataID',
           headerValue: '0000000000002'
-          // Format: No more than 13 digits. Js ID, this field must be updated when Js is updated.
         }]);
       responseResource.setResponseData(this.jsData);
       responseResource.setResponseEncoding('utf-8');
@@ -1656,16 +1574,14 @@ Web({
       responseResource.setResponseCode(200);
       responseResource.setReasonMessage('OK');
       return responseResource;
-
-
     }
-    if (event?.request.getRequestUrl() == 'scheme1://www.intercept.com/test-cc2.js') {
+    if (event?.request.getRequestUrl() == 'scheme1://www.example.com/test-cc2.js') {
       // Construct response data
       responseResource.setResponseHeader([
         {
+          // Format: No more than 13 digits. Js ID, this field must be updated when Js is updated.
           headerKey: 'ResponseDataID',
           headerValue: '0000000000001'
-          // Format: No more than 13 digits. Js ID, this field must be updated when Js is updated.
         }]);
       responseResource.setResponseData(this.jsData2);
       responseResource.setResponseEncoding('utf-8');
@@ -1677,102 +1593,210 @@ Web({
     return null;
   })
 ```
- 
-
-
+  
 
  
-
- 
-案例三：调用Native接口`int32_t OH_ArkWeb_RegisterCustomSchemes(const char *scheme, int32_t option)`，实现自定义协议的JavaScript生成字节码缓存。通过网络拦截接口拦截Web组件发出的请求。示例代码请参考[拦截Web组件发起的网络请求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-scheme-handler)。具体步骤如下：
+案例三：调用Native接口`int32_t OH_ArkWeb_RegisterCustomSchemes(const char *scheme, int32_t option)`，实现自定义协议的JavaScript生成字节码缓存。通过网络拦截接口拦截Web组件发出的请求，缓存对网页加载效果的提升，可以通过运行代码所在工程进行验证。具体步骤如下：
  
 
-- 注册三方协议配置时，传入`ARKWEB_SCHEME_OPTION_CODE_CACHE_ENABLED`参数。
+- 
+注册自定义协议
+  
+ 在Native侧调用OH_ArkWeb_RegisterCustomSchemes()注册两个自定义协议，分别为custom5协议、custom6协议。通过是否传入ARKWEB_SCHEME_OPTION_CODE_CACHE_ENABLED标志位来对比CodeCache的开启与关闭效果。custom5协议开启CodeCache，custom6协议不开启。
+    
+```
+// Register two custom schemes for comparison:
+// - "custom5": with ARKWEB_SCHEME_OPTION_CODE_CACHE_ENABLED to enable JS code cache
+// - "custom6": without code cache option, serving as the baseline
+static napi_value RegisterCustomSchemes(napi_env env, napi_callback_info info)
+{
+    // Register "custom5" scheme with code cache enabled
+    OH_ArkWeb_RegisterCustomSchemes("custom5",
+        ARKWEB_SCHEME_OPTION_STANDARD |
+        ARKWEB_SCHEME_OPTION_CORS_ENABLED |
+        ARKWEB_SCHEME_OPTION_FETCH_ENABLED |
+        ARKWEB_SCHEME_OPTION_CODE_CACHE_ENABLED);
 
+    // Register "custom6" scheme without code cache (baseline for comparison)
+    OH_ArkWeb_RegisterCustomSchemes("custom6",
+        ARKWEB_SCHEME_OPTION_STANDARD |
+        ARKWEB_SCHEME_OPTION_CORS_ENABLED |
+        ARKWEB_SCHEME_OPTION_FETCH_ENABLED);
 
-```screen
-// register Custom Schemes before web initialized
-static napi_value RegisterCustomSchemes(napi_env env, napi_callback_info info) {
-    OH_LOG_INFO(LOG_APP, "register custom schemes");
-    OH_ArkWeb_RegisterCustomSchemes("custom", ARKWEB_SCHEME_OPTION_STANDARD | ARKWEB_SCHEME_OPTION_CORS_ENABLED | ARKWEB_SCHEME_OPTION_CODE_CACHE_ENABLED);
-    return nullptr;
+    napi_value result = nullptr;
+    napi_get_undefined(env, &result);
+    return result;
 }
 ```
- 
+  
 
+- 
+Native侧实现请求拦截与响应构建
+  
+ 通过ArkWeb_SchemeHandler的OnRequestStart()回调拦截Web组件发出的资源请求。SendJsResponse()是共用的响应构建函数，负责生成重型JS数据并通过ArkWeb_ResourceHandler将响应数据返回给Web内核。
+    
+```
+// Build and send a JavaScript response through the resource handler.
+// responseDataId: if non-null, set as the "ResponseDataID" header to enable code cache identification.
+//                 If null, no ResponseDataID is set, meaning code cache will not be generated.
+static void SendJsResponse(const ArkWeb_ResourceHandler *resourceHandler, const char *responseDataId)
+{
+    BuildJsData();
 
-
-- 设置ResponseDataID。
-
-
-```screen
-// Read Rawfile Data On Worker Thread
-void RawfileRequest::ReadRawfileDataOnWorkerThread() {
-    OH_LOG_INFO(LOG_APP, "read rawfile in worker thread.");
-    const struct UrlInfo {
-        std::string resource;
-        std::string mimeType;
-    } urlInfos[] = {{"local.html", "text/html"},
-                    {"local_script.js", "text/javascript"},
-                    {"test-cc.js", "text/javascript"}
-                    };
-
-
-    if (!resourceManager()) {
-        OH_LOG_ERROR(LOG_APP, "read rawfile error, resource manager is nullptr.");
-        return;
+    // Create a response object and set status, charset, MIME type
+    ArkWeb_Response *response = nullptr;
+    OH_ArkWeb_CreateResponse(&response);
+    OH_ArkWebResponse_SetStatus(response, 200);
+    OH_ArkWebResponse_SetStatusText(response, "OK");
+    OH_ArkWebResponse_SetCharset(response, "UTF-8");
+    OH_ArkWebResponse_SetMimeType(response, "application/javascript");
+    // Set ResponseDataID header only when responseDataId is provided (enables code cache)
+    if (responseDataId) {
+        OH_ArkWebResponse_SetHeaderByName(response, "ResponseDataID", responseDataId, false);
     }
 
+    std::string contentLen = std::to_string(g_jsData.size());
+    OH_ArkWebResponse_SetHeaderByName(response, "content-length", contentLen.c_str(), false);
 
-    RawFile *rawfile = OH_ResourceManager_OpenRawFile(resourceManager(), rawfilePath().c_str());
-    if (!rawfile) {
-        OH_ArkWebResponse_SetStatus(response(), 404);
+    // Deliver the response: first the response object, then the body data, then signal completion
+    OH_ArkWebResourceHandler_DidReceiveResponse(resourceHandler, response);
+    OH_ArkWebResourceHandler_DidReceiveData(resourceHandler,
+        (const uint8_t *)g_jsData.data(), (int64_t)g_jsData.size());
+    OH_ArkWebResourceHandler_DidFinish(resourceHandler);
+
+    OH_ArkWeb_DestroyResponse(response);
+}
+```
+  
+ 两个拦截器的区别在于是否传入ResponseDataID：custom5协议拦截器传入"0000000000005"触发CodeCache生成；custom6协议拦截器传入nullptr不生成CodeCache。
+     
+```
+// Intercept custom scheme "custom5://" requests for test.js.
+// Responds with JS data and ResponseDataID "0000000000005" to enable code cache.
+static void OnCustomURLRequestStart(const ArkWeb_SchemeHandler *schemeHandler,
+                                    ArkWeb_ResourceRequest *resourceRequest,
+                                    const ArkWeb_ResourceHandler *resourceHandler,
+                                    bool *intercept)
+{
+    char *url = nullptr;
+    OH_ArkWebResourceRequest_GetUrl(resourceRequest, &url);
+
+    if (url && std::string(url) == "custom5://www.example5.com/test.js") {
+
+        *intercept = true;
+        SendJsResponse(resourceHandler, "0000000000005");
     } else {
-        OH_ArkWebResponse_SetStatus(response(), 200);
+        *intercept = false;
     }
 
-
-    for (auto &urlInfo : urlInfos) {
-        if (urlInfo.resource == rawfilePath()) {
-            OH_ArkWebResponse_SetMimeType(response(), urlInfo.mimeType.c_str());
-            break;
-        }
+    if (url) {
+        OH_ArkWeb_ReleaseString(url);
     }
-
-
-    if ("test-cc.js" == rawfilePath()) {
-        OH_LOG_ERROR(LOG_APP, "OH_ArkWebResponse_SetHeaderByName ResponseDataID");
-        OH_ArkWebResponse_SetHeaderByName(response(), "ResponseDataID", "0000000000001", true);
-    }
-    OH_ArkWebResponse_SetCharset(response(), "UTF-8");
 }
 ```
- 
+     
+```
+// Intercept custom scheme "custom6://" requests for test.js.
+// Responds with JS data but no ResponseDataID (code cache disabled, for comparison).
+static void OnCustom6URLRequestStart(const ArkWeb_SchemeHandler *schemeHandler,
+                                    ArkWeb_ResourceRequest *resourceRequest,
+                                    const ArkWeb_ResourceHandler *resourceHandler,
+                                    bool *intercept)
+{
+    char *url = nullptr;
+    OH_ArkWebResourceRequest_GetUrl(resourceRequest, &url);
 
+    if (url && std::string(url) == "custom6://www.example6.com/test.js") {
+        *intercept = true;
+        SendJsResponse(resourceHandler, nullptr);
+    } else {
+        *intercept = false;
+    }
 
-
-- 注册三方协议并设置SchemeHandler。
-
-
-```screen
-// EntryAbility.ets
-onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
-  // register CustomSchemes
-  testNapi.registerCustomSchemes();
-  // initializeWebEngine
-  webview.WebviewController.initializeWebEngine();
-  // set SchemeHandler。
-  testNapi.setSchemeHandler();
+    if (url) {
+        OH_ArkWeb_ReleaseString(url);
+    }
 }
 ```
- 
-性能打点数据如下，getMessageData进程中的Avg Wall Duration为两次加载页面开始到结束的平均耗时：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Cjg5VxcrSni-e2SU434Uyg/zh-cn_image_0000002193851216.png)
- 
+  
+
+- 
+ArkTS侧Web组件关联webTag
+  
+ 示例代码工程中为每个案例的WebviewController构造函数传入webTag字符串，作为Native侧OH_ArkWeb_SetSchemeHandler()关联SchemeHandler的依据。示例五（自定义custom5协议，开启CodeCache）标记为'case5'，示例六（自定义custom6协议，不开启CodeCache）标记为'case6'。
+    
+```TypeScript
+private controller: webview.WebviewController = new webview.WebviewController('case5');
+```
+  
+
+- 
+Native侧注册SchemeHandler，按协议与webTag关联
+  
+ 调用OH_ArkWeb_CreateSchemeHandler()创建SchemeHandler实例，通过OH_ArkWebSchemeHandler_SetOnRequestStart()设置请求拦截回调，再通过OH_ArkWeb_SetSchemeHandler(协议名, webTag, handler)将SchemeHandler注册到指定协议和webTag的组合上。custom5协议关联到webTag case5，custom6协议关联到webTag case6。
+    
+```
+// Create SchemeHandler instances and register them for each scheme + webTag combination.
+// Each Web component is identified by its webTag, allowing different interception logic per page.
+static napi_value SetSchemeHandler(napi_env env, napi_callback_info info)
+{
+    // ...
+
+    // Custom5 scheme handler for case5 (code cache enabled via ResponseDataID)
+    ArkWeb_SchemeHandler *customHandler = nullptr;
+    OH_ArkWeb_CreateSchemeHandler(&customHandler);
+    OH_ArkWebSchemeHandler_SetOnRequestStart(customHandler, OnCustomURLRequestStart);
+    OH_ArkWebSchemeHandler_SetOnRequestStop(customHandler, OnURLRequestStop);
+    OH_ArkWeb_SetSchemeHandler("custom5", "case5", customHandler);
+
+    // Custom6 scheme handler for case6 (no code cache, baseline for comparison)
+    ArkWeb_SchemeHandler *custom6Handler = nullptr;
+    OH_ArkWeb_CreateSchemeHandler(&custom6Handler);
+    OH_ArkWebSchemeHandler_SetOnRequestStart(custom6Handler, OnCustom6URLRequestStart);
+    OH_ArkWebSchemeHandler_SetOnRequestStop(custom6Handler, OnURLRequestStop);
+    OH_ArkWeb_SetSchemeHandler("custom6", "case6", custom6Handler);
+
+    napi_value result = nullptr;
+    napi_get_undefined(env, &result);
+    return result;
+}
+```
+  
+
+- 
+ArkTS侧调用NAPI接口完成注册
+  
+ 在EntryAbility.onCreate()中，先调用testNapi.registerCustomSchemes()注册自定义协议，再初始化Web引擎，最后调用testNapi.setSchemeHandler()完成所有SchemeHandler的注册（custom5、custom6协议的拦截器）。
+     
+```TypeScript
+onCreate(_want: Want, _launchParam: AbilityConstant.LaunchParam): void {
+  // ...
+
+  try {
+    // ...
+
+    testNapi.registerCustomSchemes();
+    logger.info('NDK custom(cache) + custom6(no-cache) registered');
+
+    webview.WebviewController.initializeWebEngine();
+    logger.info('Web engine initialized');
+
+    testNapi.setSchemeHandler();
 
 
+    // ...
+  } catch (error) {
+    let err: BusinessError = error as BusinessError;
+    logger.error(`set schemes failed. code: ${err.code}, message: ${err.message}`);
+  }
+}
+```
+  
 
+ 
+ 运行后数据如下：
+ 
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/vDGBY_srQ9mPsjkT4MXvng/zh-cn_image_0000002804710622.png)
  
 总结（以拦截替换HTTP协议的JavaScript生成字节码缓存场景性能数据举例）
  
@@ -1780,71 +1804,73 @@ onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
   
 
 
- | 
-资源拦截替换方式
-   | 
-耗时（数据基于特定设备和场景，仅供参考）
-   | 
-说明
+ | 资源拦截替换方式  | 耗时（数据基于特定设备和场景，仅供参考）  | 说明 
   
-  
- | 
-在资源拦截替换中不设置ResponseDataID
-   | 
-1469.7ms
-   | 
-每次页面加载时，编译并缓存JavaScript资源，会增加加载时间。
-  
+ | 在资源拦截替换中不设置ResponseDataID  | 1469.7ms  | 每次页面加载时，编译并缓存JavaScript资源，会增加加载时间。 
  
- | 
-在资源拦截替换中设置ResponseDataID
-   | 
-1402.9ms
-   | 
-在页面加载时，将字节码缓存至本地并设置ResponseDataID，避免后续重复缓存，节省非首次加载时间。
-  
+ | 在资源拦截替换中设置ResponseDataID  | 1402.9ms  | 在页面加载时，将字节码缓存至本地并设置ResponseDataID，避免后续重复缓存，节省非首次加载时间。 
   
  
  
+  
 []()[]()
 #### [h2]离线资源免拦截注入
 
 原理介绍
  
-
- 
 页面加载前，离线资源免拦截注入会将图片、样式表和脚本资源注入内存缓存，节省首次加载的网络请求时间。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/lsNLwUZ7RTG3M_L7HcgHCw/note_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/n_7q6QJOTDaGF1N8s8XuRQ/note_3.0-zh-cn.png) 
 
+- 
+开发者需创建一个离线Web组件，用于将资源注入内存缓存，以便其他Web组件加载对应的业务网页。
+  
 
-- 开发者需创建一个离线Web组件，用于将资源注入内存缓存，以便其他Web组件加载对应的业务网页。
+- 
+仅使用HTTP或HTTPS协议请求的资源可被注入进内存缓存。
+  
 
-- 仅使用HTTP或HTTPS协议请求的资源可被注入进内存缓存。
+- 
+内存缓存中的资源由内核自动管理。当注入的资源数量过多导致内存压力增大时，内核会自动释放未使用的资源。应避免注入过多资源到内存缓存中。
+  
 
-- 内存缓存中的资源由内核自动管理。当注入的资源数量过多导致内存压力增大时，内核会自动释放未使用的资源。应避免注入过多资源到内存缓存中。
+- 
+正常情况下，资源的有效期由提供的Cache-Control或Expires响应头控制。默认的有效期为86400秒，即1天。
+  
 
-- 正常情况下，资源的有效期由提供的Cache-Control或Expires响应头控制。默认的有效期为86400秒，即1天。
+- 
+资源的MIMEType通过提供的参数中的Content-Type响应头配置，Content-Type需符合标准，否则无法正常使用，MODULE_JS必须提供有效的MIMEType，其他类型可不提供。
+  
 
-- 资源的MIMEType通过提供的参数中的Content-Type响应头配置，Content-Type需符合标准，否则无法正常使用，MODULE_JS必须提供有效的MIMEType，其他类型可不提供。
+- 
+仅支持通过HTML标签加载。
+  
 
-- 仅支持通过HTML标签加载。
+- 
+如果业务网页中的script标签使用了crossorigin属性，需在接口的responseHeaders参数中设置Cross-Origin响应头的值为anonymous或use-credentials。
+  
 
-- 如果业务网页中的script标签使用了crossorigin属性，需在接口的responseHeaders参数中设置Cross-Origin响应头的值为anonymous或use-credentials。
+- 
+仅同源资源可免拦截注入，要求Web组件的src参数、使用injectOfflineResources()接口加载config的urlList参数以及HTML中资源引用的url保持一致，否则页面不会请求这个url，离线缓存没有匹配机会。
+  
 
-- 当调用`webview.WebviewController.SetRenderProcessMode(web_webview.RenderProcessMode.MULTIPLE)`接口后，应用会启动多渲染进程模式，此方案在该场景下无效。
+- 
+当调用webview.WebviewController.setRenderProcessMode(webview.RenderProcessMode.MULTIPLE)接口后，应用会启动多渲染进程模式，此方案在该场景下无效。
+  
 
-- 单次调用最大支持注入30个资源，单个资源最大支持10MB。
+- 
+单次调用最大支持注入30个资源，单个资源最大支持10MB。
+  
 
- 
+  
 
  
 实践案例
  
 案例一：直接加载Web页面。
  
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { hiTraceMeter } from '@kit.PerformanceAnalysisKit';
 
@@ -1876,15 +1902,15 @@ struct Index {
  
 性能打点数据如下，getMessageData进程中的Duration为加载页面开始到结束的耗时：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/XeYohXk6T2iw6Njrfkh0Zw/zh-cn_image_0000002229336641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/XvcB8BJfQOCYwaub-zn2ww/zh-cn_image_0000002833150367.png)
  
 案例二：使用资源免拦截注入加载Web页面，请参考以下步骤：
  
 
-- 创建资源配置。
-
-
-```screen
+- 
+创建资源配置。
+    
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -1970,70 +1996,50 @@ export const basicResources: Array<ResourceConfig> = [
     ],
     type: webview.OfflineResourceType.CSS,
     responseHeaders: [
-      {headerKey: "resource-Type", headerValue: "text/css" },
+      {headerKey: "Content-Type", headerValue: "text/css" },
       {headerKey: "Cache-Control", headerValue: "max-age=100000" },
     ]
   },
 ];
 ```
- 
+  
 
-
-
-- 读取配置并注入资源。
-
-
-```screen
+- 
+读取配置并注入资源。
+    
+```typescript
 // Call the offline resource injection cache interface
-export async function injectOfflineResource(controller: WebviewController, resourceMapArr: Array<webview.OfflineResourceMap>): Promise<void> {
+export async function injectOfflineResource(controller: WebviewController,
+  resourceMapArr: Array<webview.OfflineResourceMap>): Promise<void> {
   try {
     controller.injectOfflineResources(resourceMapArr);
   } catch (err) {
-    hilog.error(DOMAIN, TAG, 'qqq injectOfflineResource error: ' + err.code + ' ' + err.message);
+    hilog.error(DOMAIN, TAG, 'injectOfflineResource error: ' + err.code + ' ' + err.message);
   }
 }
 ```
- 
-性能打点数据如下：getMessageData进程中的Duration表示加载页面的总耗时。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/vSDBtpwmTGKT47IPFlAlfg/zh-cn_image_0000002229451121.png)
- 
-
-
+  
 
  
-
+ 性能打点数据如下：getMessageData进程中的Duration表示加载页面的总耗时。
+ 
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/5Yc-67LzRC-oRnoqzbM1Gg/zh-cn_image_0000002833190353.png)
  
 总结
+ 
+表3
   
 
-表3 
- | 
-页面加载方式
-   | 
-耗时（数据仅供参考）
-   | 
-说明
+
+ | 页面加载方式  | 耗时（数据仅供参考）  | 说明 
   
-  
- | 
-直接加载Web页面
-   | 
-1312ms
-   | 
-在触发页面加载时才发起资源请求，这会延长页面加载时间。
-  
+ | 直接加载Web页面  | 1312ms  | 在触发页面加载时才发起资源请求，这会延长页面加载时间。 
  
- | 
-使用离线资源免拦截注入加载Web页面
-   | 
-74ms
-   | 
-将资源预置在内存中，节省网络请求时间。
-  
+ | 使用离线资源免拦截注入加载Web页面  | 74ms  | 将资源预置在内存中，节省网络请求时间。 
   
  
  
+  
 []()[]()
 #### [h2]资源拦截替换加速
 
@@ -2041,20 +2047,17 @@ export async function injectOfflineResource(controller: WebviewController, resou
  
 资源拦截替换加速在资源拦截替换接口基础上新增支持了ArrayBuffer格式的入参，开发者可直接使用ArrayBuffer数据进行拦截替换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/nqf8OFfqQz6xcGjCg8conA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/toHhLyGDTsGxocz9Ra58Qg/note_3.0-zh-cn.png) 
+ 
 本方案与原有接口使用相同，开发者只需在调用WebResourceResponse.setResponseData()时传入ArrayBuffer格式的数据。
- 
-
- 
- 
+  
 
  
 实践案例
  
 案例一：使用字符串格式的数据做拦截替换。
  
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -2114,11 +2117,11 @@ struct Index {
  
 资源替换耗时如图所示。getMessageData和someFunction的执行时间表示页面加载资源的耗时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ocT8zYfUTmmsPHKO6KwOSg/zh-cn_image_0000002194010852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_HZIUqi7R5Sci0ky08nnGQ/zh-cn_image_0000002804870558.png)
  
 案例二：使用ArrayBuffer格式的数据做拦截替换。
  
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -2129,10 +2132,10 @@ const TAG = 'Sample';
 @Component
 struct WebComponent {
   controller: webview.WebviewController = new webview.WebviewController()
-  scheme1: webview.WebCustomScheme = { schemeName: "imeituan", isSupportCORS: true, isSupportFetch: true }
+  scheme1: webview.WebCustomScheme = { schemeName: 'imeituan', isSupportCORS: true, isSupportFetch: true }
   responseResource: WebResourceResponse = new WebResourceResponse()
   // Developer Custom Response Data
-  data: string = "";
+  data: string = '';
   buffer: ArrayBuffer = new ArrayBuffer(this.data.length);
   usingLen: number = 1;
 
@@ -2154,8 +2157,8 @@ struct WebComponent {
 
   }
 
-  initStringData(size: Number): void {
-    switch (size){
+  initStringData(size: number): void {
+    switch (size) {
       case 1:
         this.usingLen = 10; //10k
         break;
@@ -2169,10 +2172,10 @@ struct WebComponent {
         this.usingLen = 1;
     }
 
-    let str: string = "";
-    let str_1k: string = "";
-    for (let i = 0 ; i < 1024; i++) {
-      str_1k = str_1k.concat("x");
+    let str: string = '';
+    let str_1k: string = '';
+    for (let i = 0; i < 1024; i++) {
+      str_1k = str_1k.concat('x');
     }
     for (let j = 0; j < this.usingLen; j++) {
       str = str.concat(str_1k);
@@ -2186,9 +2189,9 @@ struct WebComponent {
   }
 
   // size - 1:10k, 2:1M, 3:10M
-  initArrayBufferData(size:Number): void {
+  initArrayBufferData(size: number): void {
     this.initStringData(size);
-    hilog.error(DOMAIN, TAG, 'target string: ' + this.data);
+    hilog.info(DOMAIN, TAG, 'target string: ' + this.data);
     this.buffer = new ArrayBuffer(this.data.length);
     const uint8Array: Uint8Array = new Uint8Array(this.buffer);
     for (let i = 0; i < this.data.length; i++) {
@@ -2201,26 +2204,26 @@ struct WebComponent {
       Button('set to 10K')
         .onClick(() => {
           this.initArrayBufferData(1);
-          hilog.info(DOMAIN, TAG, 'datalen set to length '+ this.buffer.byteLength);
+          hilog.info(DOMAIN, TAG, 'datalen set to length ' + this.buffer.byteLength);
         })
       Button('set to 1M')
         .onClick(() => {
           this.initArrayBufferData(2);
-          hilog.info(DOMAIN, TAG, 'datalen set to length '+ this.buffer.byteLength);
+          hilog.info(DOMAIN, TAG, 'datalen set to length ' + this.buffer.byteLength);
         })
       Button('set to 10M')
         .onClick(() => {
           this.initArrayBufferData(3);
-          hilog.info(DOMAIN, TAG, 'datalen set to length '+ this.buffer.byteLength);
+          hilog.info(DOMAIN, TAG, 'datalen set to length ' + this.buffer.byteLength);
         })
-      Web({ src: $rawfile("intercept.html"), controller: this.controller })
+      Web({ src: $rawfile('intercept.html'), controller: this.controller })
         .onConsole((event) => {
-          hilog.error(DOMAIN, TAG, `getMessageData ${event?.message?.getMessage()}`);
+          hilog.info(DOMAIN, TAG, `getMessageData ${event?.message?.getMessage()}`);
           return true;
         })
         .onInterceptRequest((event) => {
           if (event) {
-            hilog.error(DOMAIN, TAG, 'url:' + event.request.getRequestUrl());
+            hilog.info(DOMAIN, TAG, 'url:' + event.request.getRequestUrl());
             // Block Page Request
             if (!event.request.getRequestUrl().startsWith('http://bridge')) {
               return null;
@@ -2228,7 +2231,7 @@ struct WebComponent {
           }
           // Construct response data
           // const str: string = buffer.from(this.buffer).toString();
-          hilog.error(DOMAIN, TAG, 'response data length: ' + this.data.length);
+          hilog.info(DOMAIN, TAG, 'response data length: ' + this.data.length);
           this.responseResource.setResponseData(this.buffer);
           this.responseResource.setResponseEncoding('utf-8');
           this.responseResource.setResponseMimeType('text/json');
@@ -2243,44 +2246,29 @@ struct WebComponent {
 }
 ```
  
-资源替换耗时如图所示。getMessageData和william someFunction的执行时间表示页面加载资源的耗时。
+资源替换耗时如图所示。getMessageData和someFunction的执行时间表示页面加载资源的耗时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ZhIt3ZgXS7O3rYyJ2k7_7Q/zh-cn_image_0000002229451125.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/jDJHOwKDRCGo8mBXKxXJQw/zh-cn_image_0000002804710624.png)
  
 总结
+ 
+表4
   
 
-表4 
- | 
-页面加载方式
-   | 
-耗时(局限不同设备和场景，数据仅供参考)
-   | 
-说明
+
+ | 页面加载方式  | 耗时（局限不同设备和场景，数据仅供参考）  | 说明 
   
-  
- | 
-使用String格式的数据做拦截替换
-   | 
-15ms
-   | 
-Web组件内部数据传输需要转换为ArrayBuffer，这会增加数据处理步骤和启动耗时
-  
+ | 使用String格式的数据做拦截替换  | 15ms  | Web组件内部数据传输需要转换为ArrayBuffer，这会增加数据处理步骤和启动耗时 
  
- | 
-使用ArrayBuffer格式的数据做拦截替换
-   | 
-6ms
-   | 
-接口支持ArrayBuffer格式，优化了数据传输方式，减少转换和传输时间
-  
+ | 使用ArrayBuffer格式的数据做拦截替换  | 6ms  | 接口支持ArrayBuffer格式，优化了数据传输方式，减少转换和传输时间 
   
  
  
+  
 []()[]()
 #### JSBridge
 
- 
+  
 []()[]()
 #### [h2]JSBridge优化解决方案
 
@@ -2288,13 +2276,11 @@ Web组件内部数据传输需要转换为ArrayBuffer，这会增加数据处理
  
 应用使用ArkTS或C++语言混合开发，或应用架构接近小程序架构，自带C++环境，推荐使用ArkWeb在Native侧提供的ArkWeb_ControllerAPI和ArkWeb_ComponentAPI实现JSBridge功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Sw2Fx-ziRuS9hD6LxSiUTg/zh-cn_image_0000002458691281.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/XLe_xipZTQeIIMY2ZObRQQ/zh-cn_image_0000002833150369.png)
  
 上图展示了小程序的一般架构，逻辑层使用自带的JavaScript运行时，现有C++环境通过Native接口直接与视图层（ArkWeb渲染器）通信，无需返回ArkTS环境调用JSBridge接口。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2AWBPRoOTxemHI49ZpwwuQ/zh-cn_image_0000002229451137.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/gloIkLTVRb-qSwxwqoVb-Q/zh-cn_image_0000002833190355.png)
  
 Native JSBridge方案解决ArkTS环境的冗余切换，允许回调在非UI线程上报，避免UI阻塞。
  
@@ -2304,9 +2290,10 @@ Native JSBridge方案解决ArkTS环境的冗余切换，允许回调在非UI线�
  
 应用侧代码：
  
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 const DOMAIN = 0x0000;
 const TAG = 'Sample';
@@ -2325,14 +2312,20 @@ struct WebComponent {
     Column() {
       Button('runJavaScript')
         .onClick(() => {
-          hilog.info(DOMAIN, TAG, '现在时间是:' + new Date().getTime());
+          hilog.info(DOMAIN, TAG, 'current time: ' + new Date().getTime());
           // When the front-end page function has no parameters, delete the param.
-          this.webviewController.runJavaScript('htmlTest(param)');
+          this.webviewController.runJavaScript('htmlTest(param)').catch((error: BusinessError) => {
+            hilog.error(DOMAIN, TAG, `runJavaScript error: code=${error.code}, msg=${error.message}`);
+          });
         })
       Button('runJavaScriptCodePassed')
         .onClick(() => {
           // Pass runJavaScript side code method
-          this.webviewController.runJavaScript(`function changeColor(){document.getElementById('text').style.color = 'red'}`);
+          this.webviewController.runJavaScript(
+            `function changeColor(){document.getElementById('text').style.color = 'red'}`)
+            .catch((error: BusinessError) => {
+              hilog.error(DOMAIN, TAG, `runJavaScript error: code=${error.code}, msg=${error.message}`);
+            });
         })
       Web({ src: $rawfile('index.html'), controller: this.webviewController })
     }
@@ -2369,19 +2362,15 @@ struct WebComponent {
  
 点击runJavaScript按钮后，触发h5页面的htmlTest()方法，页面内容将变更为当前时间戳。如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/N_mo1C6UTLqENB99TsdHpg/zh-cn_image_0000002420463960.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/IuWrkOfLTKK-0cmdmO45Nw/zh-cn_image_0000002804870562.png)
  
 经过多轮测试，从点击ArkTS侧的Button到触发H5侧的htmlTest()方法，耗时7到9毫秒。
- 
-
  
 案例二：使用NDK接口实现JSBridge通信。
  
 应用侧代码：
  
-```screen
+```typescript
 import testNapi from 'libentry.so';
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -2389,7 +2378,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 const DOMAIN = 0x0000;
 const TAG = 'Sample';
 
-class testObj {
+class TestObj {
   constructor() {
   }
 
@@ -2408,7 +2397,7 @@ class testObj {
 struct Index {
   webTag: string = 'ArkWeb1';
   controller: webview.WebviewController = new webview.WebviewController(this.webTag);
-  @State testObjtest: testObj = new testObj();
+  @State testObjtest: TestObj = new TestObj();
 
   aboutToAppear(): void {
     hilog.info(DOMAIN, TAG, 'aboutToAppear');
@@ -2422,8 +2411,8 @@ struct Index {
         Button('runJS hello')
           .fontSize(12)
           .onClick(() => {
-            hilog.info(DOMAIN, TAG, 'start:---->'+new Date().getTime());
-            testNapi.runJavaScript(this.webTag, "runJSRetStr(\"" + "hello" + "\")");
+            hilog.info(DOMAIN, TAG, 'start:---->' + new Date().getTime());
+            testNapi.runJavaScript(this.webTag, 'runJSRetStr("hello")');
           })
       }.height('20%')
 
@@ -2432,7 +2421,11 @@ struct Index {
           .javaScriptAccess(true)
           .fileAccess(true)
           .onControllerAttached(() => {
-            hilog.error(DOMAIN, TAG, 'ndk onControllerAttached webId: ' + this.controller.getWebId());
+            try {
+              hilog.info(DOMAIN, TAG, 'ndk onControllerAttached webId: ' + this.controller.getWebId());
+            } catch (error) {
+              hilog.error(DOMAIN, TAG, `getWebId error: code=${error.code}, msg=${error.message}`);
+            }
           })
       }.height('80%')
     }
@@ -2442,7 +2435,7 @@ struct Index {
  
 hello.cpp作为应用C++侧业务逻辑代码：
  
-```screen
+```cpp
 // Registration objects and methods, sending scripts to callbacks after H5 execution, parsing instances passed from the side of the storage application and other code logics are not displayed here, and developers realize them by themselves according to their own business scenarios.
 // Send the JS script to the H5 side for execution
 #include "napi/native_api.h"
@@ -2762,57 +2755,41 @@ runJS.html作为应用前端页面：
  
 点击“runJS hello”按钮后，触发H5页面的runJSRetStr()方法，页面内容更新为当前时间戳。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/O6zWxHrsTYKS-N3ydYtcug/zh-cn_image_0000002229336597.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/sa05lrXHTdOf3DNk9XRH4w/zh-cn_image_0000002804710626.png)
  
 经过多轮测试，从点击ArkTS侧的Button到触发H5侧的runJSRetStr()方法，耗时2到6毫秒。
- 
-
  
 总结
   
 
 
- | 
-通信方式
-   | 
-耗时(局限不同设备和场景，数据仅供参考)
-   | 
-说明
+ | 通信方式  | 耗时（局限不同设备和场景，数据仅供参考）  | 说明 
   
-  
- | 
-ArkWeb实现与前端页面通信
-   | 
-7ms~9ms
-   | 
-ArkTS环境冗余切换,耗时较长
-  
+ | ArkWeb实现与前端页面通信  | 7ms~9ms  | ArkTS环境冗余切换，耗时较长 
  
- | 
-ArkWeb、C++实现与前端页面通信
-   | 
-2ms~6ms
-   | 
-避免ArkTS环境冗余切换，耗时短
-  
+ | ArkWeb、C++实现与前端页面通信  | 2ms~6ms  | 避免ArkTS环境冗余切换，耗时短 
   
  
  
 JSBridge优化方案适用于ArkWeb应用与前端网页通信，开发者可根据应用架构选择合适的通信机制。
  
 
-- 应用使用ArkTS语言开发，推荐使用ArkWeb的runJavaScriptExt()接口实现应用侧与前端页面的通信，并使用registerJavaScriptProxy()接口实现前端页面与应用侧的通信。
+- 
+应用使用ArkTS语言开发，推荐使用ArkWeb的runJavaScriptExt()实现应用侧与前端页面的通信，并使用registerJavaScriptProxy()实现前端页面与应用侧的通信。
+  
 
-- 应用使用ArkTS和C++混合开发，或应用结构类似小程序架构（自带C++环境）时，推荐使用ArkWeb在NDK侧提供的OH_NativeArkWeb_RunJavaScript()和OH_NativeArkWeb_RegisterJavaScriptProxy()接口实现JSBridge功能。
+- 
+应用使用ArkTS和C++混合开发，或应用结构类似小程序架构（自带C++环境）时，推荐使用ArkWeb在NDK侧提供的OH_NativeArkWeb_RunJavaScript()和OH_NativeArkWeb_RegisterJavaScriptProxy()实现JSBridge功能。
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/LZYvbbkBQQuT05lDBkRo5A/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/DG1nJR-UR9aQHAGdENsJ8Q/note_3.0-zh-cn.png) 
+ 
 开发者需根据当前业务区分是否存在C++侧环境（较为显著标志点为当前应用是否使用了Node API技术进行开发，若是则该应用具备C++侧环境）。具备C++侧环境的应用开发，可使用ArkWeb提供的NDK侧JSBridge接口。不具备C++侧环境的应用开发，可使用ArkWeb侧JSBridge接口。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]异步JSBridge调用
 
@@ -2820,18 +2797,15 @@ JSBridge优化方案适用于ArkWeb应用与前端网页通信，开发者可根
  
 异步JSBridge调用适用于H5侧调用ArkTS侧或C++侧注册的JSBridge函数。调用后不等待执行结果，避免在ArkUI主线程负载重时JSBridge同步调用导致Web线程等待IPC时间过长，从而造成阻塞。
  
-
- 
 实践案例
- 
  
 案例一：使用ArkTS接口实现JSBridge通信，具体步骤如下：
  
 
-- 只注册同步函数。
-
-
-```screen
+- 
+只注册同步函数。
+    
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -2948,13 +2922,11 @@ struct Index {
   }
 }
 ```
- 
+  
 
-
-
-- H5侧调用JSBridge函数。
-
-
+- 
+H5侧调用JSBridge函数。
+     
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -2998,16 +2970,12 @@ struct Index {
 </script>
 </html>
 ```
- 
-
-
-
- 
+  
 
  
 案例二：使用registerJavaScriptProxy()或javaScriptProxy()注册异步函数或异步同步共存函数。H5侧调用JSBridge函数时，建议避免使用不推荐的用法。
  
-```screen
+```typescript
 Button('refresh')
   .onClick(()=>{
     try{
@@ -3041,61 +3009,49 @@ Web({src: $rawfile('index.html'), controller: this.controller})
   })
 ```
  
-
- 
 总结
  
 数据运行结果如下表所示。
   
 
 
- | 
-注册方法类型
-   | 
-耗时(局限不同设备和场景，数据仅供参考)
-   | 
-说明
+ | 注册方法类型  | 耗时（局限不同设备和场景，数据仅供参考）  | 说明 
   
-  
- | 
-同步方法
-   | 
-1398ms，2707ms，2705ms
-   | 
-同步函数调用会阻塞JavaScript线程
-  
+ | 同步方法  | 1398ms，2707ms，2705ms  | 同步函数调用会阻塞JavaScript线程 
  
- | 
-异步方法
-   | 
-2ms，2ms，4ms
-   | 
-异步函数调用不阻塞JavaScript线程
-  
+ | 异步方法  | 2ms，2ms，4ms  | 异步函数调用不阻塞JavaScript线程 
   
  
  
 运行数据显示，async异步方法在JavaScript单线程任务队列中不会长时间占用，因为它们不需要等待结果。而同步方法则需要等待ArkTS侧主线程同步执行后才能返回结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/jO_qIBraQlKL_QOpRvu-Xw/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/I4rRzcgRRgiJe79KLrd4IQ/note_3.0-zh-cn.png) 
+ 
 JSBridge接口在注册时，即会根据注册调用的接口决定其调用方式（同步/异步）。开发者需根据当前业务区分，是否将其注册为异步函数。
- 
+  
 
-- 同步函数调用会阻塞JavaScript执行，等待JSBridge函数执行结束，适用于需要返回值或存在时序问题的场景。
+- 
+同步函数调用会阻塞JavaScript执行，等待JSBridge函数执行结束，适用于需要返回值或存在时序问题的场景。
+  
 
-- 异步函数调用时不会等待JSBridge函数执行结束，后续JavaScript可在特定时间后继续执行。JSBridge函数无法直接返回值。
+- 
+异步函数调用时不会等待JSBridge函数执行结束，后续JavaScript可在特定时间后继续执行。JSBridge函数无法直接返回值。
+  
 
-- 注册在ETS侧的JSBridge函数调用时需要在主线程上执行；NDK侧注册的函数将在其他线程中执行。
+- 
+注册在ETS侧的JSBridge函数调用时需要在主线程上执行；NDK侧注册的函数将在其他线程中执行。
+  
 
-- 异步JSBridge接口与同步接口在JavaScript侧的调用方式一致，仅注册方式不同，本部分调用方式仅作简要示范。
+- 
+异步JSBridge接口与同步接口在JavaScript侧的调用方式一致，仅注册方式不同，本部分调用方式仅作简要示范。
+  
 
- 
+  
 
  
 附NDK接口实现JSBridge通信（C++侧注册异步函数）：
  
-```screen
+```cpp
 // Define the JSBridge function
 static void ProxyMethod1(const char* webTag, void* userData) {
     OH_LOG_Print(LOG_APP, LOG_INFO, LOG_PRINT_DOMAIN, "ArkWeb", "Method1 webTag :%{public}s",webTag);
@@ -3152,12 +3108,13 @@ void RegisterCallback(const char *webTag) {
 }
 ```
  
+  
 []()[]()
 #### 同层渲染
 
+同层渲染是一种优化技术，它用于提高Web页面的渲染性能。同层渲染会将位于同一个图层的元素一起渲染，以减少重绘和重排的次数，从而提高页面的渲染效率。关于同层渲染的内容，可以参考[使用同层渲染](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/same-layer-rendering-native-component#使用同层渲染)在Web组件上渲染原生组件。
  
-同层渲染是一种优化技术，它用于提高Web页面的渲染性能。同层渲染会将位于同一个图层的元素一起渲染，以减少重绘和重排的次数，从而提高页面的渲染效率。关于同层渲染的内容，可以参考[使用同层渲染在Web组件上渲染原生组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/same-layer-rendering-native-component#使用同层渲染)。
- 
+  
 []()[]()
 #### 总结
 

@@ -6,7 +6,7 @@
     
 设置组件对齐方式、布局方向及显示位置。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/rGI5mKpaTMGVHyWY13mRtA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/bXX2Iim1Rwa8CHzpRX8quw/note_3.0-zh-cn.png)      
       
        
 - 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -163,7 +163,7 @@ position(value: Position | Edges | LocalizedEdges): T
      
 绝对定位，确定子组件相对父组件内容区的位置，支持[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置属性方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/3_oAenjgQxyCVOSFDm_IoQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/LgJFRtEuSuejC4PCSx5YwQ/note_3.0-zh-cn.png)       
        
         
 - position对位置的影响作用在组件的尺寸测量完成之后。
@@ -493,7 +493,7 @@ API version 23之前，入参类型为{ anchor: string, align: [VerticalAlign](h
      
 定义在相对布局组件中子组件在水平方向上的对齐规则。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/zmgSzkSGQFO3gpUoQSlecQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/yEkFvHz_RzyondVpM7mN9g/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，从API version 23开始，修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -535,7 +535,7 @@ API version 23之前，入参类型为{ anchor: string, align: [VerticalAlign](h
      
 定义在相对布局组件中子组件在垂直方向上的对齐规则。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/8pOWS4uvTPeRQqg41YMx3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/2icKT7iASZKsSGSxJWhRRw/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，从API version 23开始，修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -703,7 +703,7 @@ chainMode(direction: Axis, style: ChainStyle): T
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/XdSLv-0HRe-yGvRB2p_cMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/cQtc0-DmRl-Gg_MdNN7sng/note_3.0-zh-cn.png)       
        
 使用链时，RelativeContainer会为链中的相互依赖的组件定义一个大小计算顺序，大小计算完成后再确定使用ChainStyle的位置。因此使用SPREAD或PACKED风格时，只以链头组件为锚点进行布局的非链组件A和链中其他节点有相同布局优先级，当组件A的id的字典排序靠前时，此时组件A的alignRules先于链的ChainStyle生效。
       
@@ -717,7 +717,7 @@ chainWeight(chainWeight: ChainWeightOptions): T
      
 对形成链的组件进行重新布局。仅当父组件为[RelativeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-relativecontainer)时生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Rh3rTlzHT3mIiNoob2ejVA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ZwZU-NbrTK-bjpxxksf3HQ/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置属性方法。
       
@@ -809,7 +809,7 @@ struct PositionExample1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/p77JaeZ6TQSko987wXP_Fg/zh-cn_image_0000002821758607.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/DdaY4n2cSJmwWhrlZRWvOA/zh-cn_image_0000002806147032.png)
     
     
      []()[]()     
@@ -900,7 +900,7 @@ struct PositionExample2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/xcTsoWRCRQabhhT8UGV2Sw/zh-cn_image_0000002793038670.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/eHvcb0wzTgmjaENEeotKcA/zh-cn_image_0000002834386793.png)
     
     
      []()[]()     
@@ -982,7 +982,7 @@ struct Example3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/pXDRJuS-QT2J-by2kf1uaw/zh-cn_image_0000002792878700.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/prsqtOz5TbOcqP6XtE8gvw/zh-cn_image_0000002805987102.jpeg)
     
     
      []()[]()     
@@ -1086,11 +1086,11 @@ struct Example4 {
      
 镜像前效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/NvEtTvq4QA-6_sodRh4QpQ/zh-cn_image_0000002821838607.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ucmGyHiaQuG2WtjJ6RSQyg/zh-cn_image_0000002834466787.png)
      
 镜像后效果如下，镜像生效条件请参考[使用镜像能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-internationalization#使用镜像能力)：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/-3oshv-NQ3qH4Av8RVd08A/zh-cn_image_0000002821758609.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Tz2gIUeEQc-AcxBMqWN_eA/zh-cn_image_0000002806147034.png)
     
     
      []()[]()     
@@ -1161,7 +1161,7 @@ struct buttonTestDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/P_ax0WNPTrCBdZiPa1sm5w/zh-cn_image_0000002793038672.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/KiHoG1ZjQDKZeSwZaZbXIg/zh-cn_image_0000002834386795.gif)
     
     
      []()[]()     
@@ -1225,4 +1225,4 @@ struct Index5 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/DRUATToxSXu6ScyGgURSuQ/zh-cn_image_0000002792878702.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/EuqMks2KTl6Cn8McoPBAiQ/zh-cn_image_0000002805987104.gif)

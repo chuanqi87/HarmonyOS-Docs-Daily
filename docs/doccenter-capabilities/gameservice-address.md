@@ -24,4 +24,4 @@
 -       
 左侧菜单选择“构建 > 游戏服务”，在“账号方案接入回调地址配置”配置开发者服务器地址，回调地址要求支持HTTPS协议，且具有合法商用证书，用于华为游戏服务器在发生关键事件时向该地址发送事件通知。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/xExEI72XSbe0Co-6Z9wvrw/zh-cn_image_0000002792878018.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/sq3vOFAOT5m9oGAYOG6iSw/zh-cn_image_0000002834466097.png)

@@ -21,7 +21,7 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 - Created & Released：详情区域展示当前框选时间段内分配已释放的内存。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/HC17BrixT7y52DD1fpfCTw/zh-cn_image_0000002820680911.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/fPgNzs69S_y59sK4l3urnQ/zh-cn_image_0000002827031257.png)
  
  
 []()[]()
@@ -35,15 +35,15 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 - Native Library：详情区域按照对象的so库进行展示。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/4Qm2Di8LRGmfyS_X6oZVIA/zh-cn_image_0000002820680907.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/88nW6gczRGyc7XNGC8FQLg/zh-cn_image_0000002798591364.png)
  
  
 []()[]()
 #### 通过搜索筛选
 
-在Native Allocation泳道的页签中， 根据界面提示信息输入需要搜索的项目，可定位到相关内容位置，使用搜索框的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/1wWzdzy9Rm2hFxaXCfIQxw/zh-cn_image_0000002820720913.png)按钮可依次显示搜索结果的详细内容。
+在Native Allocation泳道的页签中， 根据界面提示信息输入需要搜索的项目，可定位到相关内容位置，使用搜索框的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/tNh687i4QAqaqB_azdmiZw/zh-cn_image_0000002798751284.png)按钮可依次显示搜索结果的详细内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/eDpkH_W4RBON8fBngzx8TQ/zh-cn_image_0000002792000948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/YofiwdPaQfqMWBfd313VWg/zh-cn_image_0000002827191209.png)
  
  
 []()[]()
@@ -59,7 +59,7 @@ Call Trees选择框包含两种过滤条件：
 - 隐藏系统堆栈：隐藏内存分配栈中的系统堆栈。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/MVu31ucAS2-4g_AW8uQ8RA/zh-cn_image_0000002792000944.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/hION9aMOQWury5_zjTf14w/zh-cn_image_0000002827031261.png)
  
 约束条件选择框也包含了两种过滤条件：
  
@@ -69,12 +69,12 @@ Call Trees选择框包含两种过滤条件：
 - Bytes：根据指定的内存申请大小过滤内存分配栈信息。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/zfDGFysoTziu6BRBmjXRYg/zh-cn_image_0000002791840972.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/1gn-rmLbSd2xZfX9v17zrA/zh-cn_image_0000002798751282.png)
  
 在Call Trees页签的More区域，单击Heaviest Stack旁的隐藏按钮可以单独控制是否显示More区域最大内存分配栈中的系统堆栈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/cCVuZLuITSaBdcbNYvP2Lg/zh-cn_image_0000002820720911.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/C7XdNfGQT4mXb_s7O5dxxA/zh-cn_image_0000002798591366.png)
  
 在Call Trees页签，可以通过右上角的火焰图切换到火焰图视图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/_D7NcMuBRFK_pXsvcOxPfg/zh-cn_image_0000002791840976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/7-dssdunQwqA6p_wvrGF9A/zh-cn_image_0000002798591368.png)

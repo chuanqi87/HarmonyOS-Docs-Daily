@@ -40,7 +40,7 @@
 - 根据逻辑需要，显示目标异形窗口。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/BVDqIvC2SImUG2xJ7I1OmQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/1zNdUml2R0y7lxLwWR7lzA/note_3.0-zh-cn.png) 
 
 掩码windowMask二维数组的大小需要与窗口初始宽、高一致，且每项值只能是0或1，否则设置的形状不会生效。
  
@@ -229,10 +229,10 @@ subWindow.showWindow();
 
  
 图1 圆形子窗口效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/bqBfIq3vQkOOyFvoTnUxLg/zh-cn_image_0000002229337273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ZKSRq6Z-QsCWF8vrp-vFyA/zh-cn_image_0000002807108160.png)
  
 图2 三角形子窗口效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/VrUdd8TvQC-wZ6ZJAOWQ1g/zh-cn_image_0000002194011476.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/eUwNIKCNTkmmWz_SxyGPaA/zh-cn_image_0000002835387911.png)
  
 []()[]()
 #### 不规则形状窗口
@@ -245,7 +245,7 @@ subWindow.showWindow();
 待开发的异形窗口，呈现出不规则的形状。这种情况通常先由设计人员提供图形文件，开发人员以文件为输入，基于ArkUI提供的图片处理能力，转化为相应的形状掩码，最后实现不规则的窗口形状。
  
 图3 不规则示例图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/DpTrSqezTmGBh_BET-wn8w/zh-cn_image_0000002229451765.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/eXHccWi1RJOobcxmt64fmw/zh-cn_image_0000002807108162.png)
  
 本节以上图为例说明不规则形状窗口的实现过程。
  
@@ -378,7 +378,7 @@ subWindow.showWindow();
 
  
 图4 不规则形状子窗口效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Q9NUBzflRKGYKgh_PrzkDw/zh-cn_image_0000002193851884.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/CdEpJSqXS_qTbwy9wEuuyA/zh-cn_image_0000002835547889.png)
  
 []()[]()
 #### 示例代码

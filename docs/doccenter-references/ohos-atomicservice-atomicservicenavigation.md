@@ -6,7 +6,7 @@
 
 作为Page页面的根容器使用，其内部默认包含了标题栏、内容区。其中，内容区在首页默认显示导航内容，在非首页显示[NavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination)的子组件，首页和非首页通过路由进行切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/3wmS0AoIRMmiW3erdlBnZQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/9epKg_iRQvyNrf7MEv1k2w/note_3.0-zh-cn.png) 
  
 该组件从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -517,7 +517,7 @@ export struct PageTwo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/mweKMqwTSZunBPpKY7TZtA/zh-cn_image_0000002821759255.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/YgpbQ5fsTK2d8NnO8KER2Q/zh-cn_image_0000002806147664.jpg)
  
   
 []()[]()
@@ -658,7 +658,7 @@ export struct PageTwo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/uoUXUyjwQAe77Ripsxiwxw/zh-cn_image_0000002793039320.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/DxX9ayZjQ3ubaxGjacFlbA/zh-cn_image_0000002834387421.png)
  
   
 []()[]()
@@ -800,4 +800,4 @@ export struct PageTwo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/DuNnfbJaQCWtUnFvcSK3HQ/zh-cn_image_0000002792879350.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/7lie33MjQg27I-Y_86FFug/zh-cn_image_0000002805987732.png)

@@ -39,7 +39,7 @@ XComponent持有一个Surface，开发者能通过调用[NativeWindow](https://d
      
 经过上述流程，应用自绘制的内容就可以显示在XComponent持有的Surface区域，而XComponent则负责将此Surface整合进UI界面，其中展示的内容正是开发者发送的自绘制内容。Surface的默认位置与大小与XComponent组件一致，开发者可利用[setXComponentSurfaceRect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#setxcomponentsurfacerect12)接口自定义调整Surface的位置和大小。XComponent组件负责创建Surface，并通过回调将Surface的相关信息告知应用。应用可以通过一系列接口设定Surface的属性。该组件本身不对所绘制的内容进行感知，亦不提供渲染绘制的接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/zP3AmZqHTCCFuMVMY8zLPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Dh15cFFOSaK0fjHBm0sy8A/note_3.0-zh-cn.png)       
        
 主体流程中提到需要应用进行的RequestBuffer和FlushBuffer操作，在具体场景下一般已经被相关API（如相机模块、播放器模块、OpenGL相关接口等）封装，应用的实际开发者只需按要求调用这些API即可，不需要直接操作BufferQueue。
       
@@ -77,7 +77,7 @@ onSurfaceCreated回调
        
 ArkTS侧onSurfaceCreated的时序如下图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/YfWO7eSeTL6mLBK3EKuTXg/zh-cn_image_0000002821756657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/KU0DjNLfTdaF2KW54FzJmg/zh-cn_image_0000002834464815.png)
       
       
 -        
@@ -87,7 +87,7 @@ onSurfaceChanged回调
        
 ArkTS侧onSurfaceChanged的时序如下图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/uP9L85MVRd-naOtZlMPceQ/zh-cn_image_0000002793036720.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/XqctYpOBRNewwi55jDNmJQ/zh-cn_image_0000002806145066.png)
       
       
 -        
@@ -97,7 +97,7 @@ onSurfaceDestroyed回调
        
 ArkTS侧onSurfaceDestroyed的时序图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/sIE8JSTkQKCNp1Qc2e4XcA/zh-cn_image_0000002792876752.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Nez7w_x_TMKfou7pymqQMQ/zh-cn_image_0000002834384823.png)
       
      
      
@@ -117,7 +117,7 @@ OnSurfaceCreated()回调
        
 Native侧OnSurfaceCreated的时序如下图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/RsgncYvQSvSD0ZMqdm3bEw/zh-cn_image_0000002821836657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/r9NY2QSHQGiUmrIOW6af2A/zh-cn_image_0000002805985130.png)
       
       
 -        
@@ -127,7 +127,7 @@ OnSurfaceChanged()回调
        
 Native侧OnSurfaceChanged的时序如下图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/-lZJeBOLS26rdtejhwQAlQ/zh-cn_image_0000002821756659.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/5qZITROjSRu3AyliYUyPPA/zh-cn_image_0000002834464817.png)
       
       
 -        
@@ -137,7 +137,7 @@ OnSurfaceDestroyed()回调
        
 Native侧OnSurfaceDestroyed的时序图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/6GBrVZrSRsWf8OOsKw6Nfw/zh-cn_image_0000002793036722.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/z2zTutPGRc--IchJ4ilLsg/zh-cn_image_0000002806145068.png)
       
      
     
@@ -1794,7 +1794,7 @@ target_link_libraries(nativerender PUBLIC
        
 上述用例具体实现可参考[NativeXComponent](https://gitcode.com/openharmony/applications_app_samples/tree/master/code/DocsSample/ArkUISample/NativeXComponentSample)。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/hSP0nyLOQWiaQ3euZGIesA/zh-cn_image_0000002792876754.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/bD4lVgu2Tumpi6sWkp7_wQ/zh-cn_image_0000002834384825.jpeg)
       
      
     
@@ -1812,7 +1812,7 @@ target_link_libraries(nativerender PUBLIC
 - 使用surfaceId初始化AVPlayer，并为其设置必要信息，实现视频的播放。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/yZRi0O8zSDW0wY9eU1P8gQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/S9k0IugMR5i4SCsyxJ7hwg/note_3.0-zh-cn.png)       
        
 更多AVPlayer用法请参考[AVPlayer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)。
       

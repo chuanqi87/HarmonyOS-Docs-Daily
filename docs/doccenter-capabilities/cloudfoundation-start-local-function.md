@@ -16,7 +16,7 @@
   
 调试函数过程中，如果下方通知栏的“cloudfunctions”窗口显示“Cloud Functions loaded successfully”，则表示本地云函数启动成功，将生成本地函数的Function URI。请记录下该Function URI的域名和端口信息，例如下图中的http://localhost:18090，后续[调用本地云函数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-call-local-function)时需要使用这些信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/FgQXUAeISfGjRpcvo8OD2A/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/pqyTy5TNR-ymJ4Q07HrI_w/caution_3.0-zh-cn.png) 
  
 由于本地云函数和部署至云端的函数获取请求体的方式不同，开发本地云函数时必须按照如下示例获取请求体，否则将无法成功获取请求体：
   
@@ -26,4 +26,4 @@ let body = event.body ? JSON.parse(event.body) : event;
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/rMCXOhQBTqyay2YWGZsVSg/zh-cn_image_0000002793037938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/JvE5oLRvTha0mnKZeSSi-g/zh-cn_image_0000002834466047.png)

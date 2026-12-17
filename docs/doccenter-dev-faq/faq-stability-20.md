@@ -64,10 +64,10 @@ Tid:29310, Name:com.hx.example
 ```
  
 
-- 使用HiSmartPerf工具抓取该过程的Trace信息，从Duration可以看出preload任务执行时间达到9s。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/PZ9O7cDCTUOP0roPkRb7eA/zh-cn_image_0000002628316280.png)
+- 使用HiSmartPerf工具抓取该过程的Trace信息，从Duration可以看出preload任务执行时间达到9s。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eKWulqAESSy8LWvSIXsqcA/zh-cn_image_0000002628316280.png)
 
 - 框选主线程29310中preload任务所在的泳道，其中绝大部分时间都在执行MeasureListItem节点布局任务。过滤MeasureListItem任务，节点布局任务执行总时长达到6.8s，任务数量达到823个。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/QhsbbM5TSrqrN1HEuK6YbA/zh-cn_image_0000002658675509.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yB92R3j5TkquOY8wNc8Kqg/zh-cn_image_0000002658675509.png)
  
 
 - 部分节点布局复杂，布局时间达到525ms，且节点数量过多，结合ListItem的使用场景可知应用在加载列表项时没有采用懒加载的方式。
@@ -83,7 +83,7 @@ Tid:29310, Name:com.hx.example
 []()[]()
 #### 修改建议
 
-使用懒加载优化长列表加载速度，参考文档[长列表加载](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-lazyforeach-optimization#section1847219719551)。
+使用懒加载优化长列表加载速度，参考文档[长列表加载](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-lazyforeach-optimization#长列表加载)。
  
 ```screen
 interface DataChangeListener {

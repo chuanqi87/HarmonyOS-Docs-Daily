@@ -318,7 +318,7 @@ want：目标意图，指定结果的接收方。
 -        
 在支持EmbeddedUIExtensionAbility的设备上启动应用；
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/YbgmvFTvTxmxDPi_yrqGrQ/zh-cn_image_0000002821836879.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/323vy8n8SOik5rJ2E6MdLg/zh-cn_image_0000002805985350.jpg)
       
       
 -        

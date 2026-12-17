@@ -8,7 +8,7 @@ SwipeRefresherV2组件用于内容加载，内容加载指获取内容并加载�
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以通过该组件更灵活地控制内容加载的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/-hXkLwNgR-SmAE7VOjm81Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/l6p7BGQzQVWbFhi9xP7Zew/note_3.0-zh-cn.png)      
       
        
 -         
@@ -114,4 +114,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bJPfElbDS_a_vC-LZ6eM7A/zh-cn_image_0000002821839339.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/NK9Fx3RHRmu6OhkVdAIV5A/zh-cn_image_0000002834467501.gif)

@@ -43,11 +43,11 @@
      
 认证控件的样式如图所示，通过[WidgetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#widgetparam10)配置对应参数。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Eul-AqZaQl6blgM-zDx3yw/zh-cn_image_0000002821837323.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/p9FHMT7nRj-poTreZC0_Yg/zh-cn_image_0000002834465479.png)
      
       
 -        
-标注1：用户认证界面的标题（WidgetParam.title），不支持传空字串，最大长度为500字符。应用可在此配置符合场景的字符串，建议传入认证目的，例如用于支付、登录应用等。
+标注1：用户认证界面的标题（WidgetParam.title），不支持传空字符串，最大长度为500字符。应用可在此配置符合场景的字符串，建议传入认证目的，例如用于支付、登录应用等。
       
       
 -        
@@ -94,6 +94,10 @@
       
 -        
 从API版本18开始，支持人脸+指纹+自定义导航按键的认证类型。
+      
+      
+-        
+从API版本26.0.0开始，支持伴随设备认证类型。
       
      
     
@@ -277,7 +281,7 @@ initiatingUserAuthentication3() {
      
 以模应用弹窗方式拉起身份认证控件对用户进行身份认证：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/jsqon9-IRYS6q-5X1u8tNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/hi-iKpkQSK6nxcZ3dM_00g/note_3.0-zh-cn.png)       
        
 在PC/2in1设备上，应用如果使用模应用弹窗方式发起认证（即配置用户界面参数[widgetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#widgetparam10)时传入了有效的uiContext），收到认证结果后，若需弹出其他窗口，应先获取控件弹窗释放的标志消息，通过[on('authTip')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#onauthtip20)接口订阅控件释放消息（authTipInfo.tipCode = UserAuthTipCode.WIDGET_RELEASED）。
       

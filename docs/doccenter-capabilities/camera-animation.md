@@ -12,7 +12,7 @@
       
 图片为从录像模式切换为拍照模式的效果。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/wxNtt7kFRgKpuOBnF3T_3g/zh-cn_image_0000002793037598.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/d7JK73DaQt2dQLI8L_xtyw/zh-cn_image_0000002834385709.gif)
      
      
 -       
@@ -20,7 +20,7 @@
       
 图片为从前置相机切换为后置相机的效果。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/NpWL1KbLT7u-6d8y_taDXg/zh-cn_image_0000002792877628.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/kRFJ7kUsQtuIJdikiRRDig/zh-cn_image_0000002805986020.gif)
      
      
 -       
@@ -28,7 +28,7 @@
       
 图片为点击完成拍摄的效果。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/JE_xvkYuSQWSHgeVo7616A/zh-cn_image_0000002821837535.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/WeImxNWnSxS4lzU8xv_1HQ/zh-cn_image_0000002834465703.gif)
      
     
     
@@ -238,7 +238,7 @@ if (this.isShowBlur) {
        
 模糊出现动效：用户点击或触控事件触发预览流截图，显示截图组件，截图清晰到模糊，覆盖旧预览流。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/RiB8AgJOQL6l4wDqQRPLGg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/_IWllWOOQ32INmNCRpqwJQ/caution_3.0-zh-cn.png)         
          
 由于图形提供的[image.createPixelMapFromSurface](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-f#imagecreatepixelmapfromsurface11)接口是通过截取surface内容获取[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)，其内容和[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)组件绘制逻辑不同，需要根据前后置镜头做不同的图片内容旋转补偿和组件旋转补偿。
         

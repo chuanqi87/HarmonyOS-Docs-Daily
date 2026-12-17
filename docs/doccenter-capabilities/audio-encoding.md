@@ -26,7 +26,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/gZnNivSETvePNmtwoH-JUA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/gbqrB1EdRdKhOCtrZAT4bQ/note_3.0-zh-cn.png)      
       
        
 - AAC编码器默认采用的VBR可变码率模式，与配置的预期参数可能存在偏差。
@@ -59,7 +59,7 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/8a4riRHcQX6_S2SU6eWYvA/zh-cn_image_0000002821757481.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/jFNBLZQQRzedfKsAz7aYCQ/zh-cn_image_0000002806145896.png)
     
     
      []()[]()     
@@ -71,7 +71,7 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
 target_link_libraries(sample PUBLIC libnative_media_acodec.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ZfCmdUkfTIa7r63FDofmvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/rICVyaeITdGIKgn34du4xg/note_3.0-zh-cn.png)       
        
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
       
@@ -153,7 +153,7 @@ int32_t AudioEncoder::CreateByName(const std::string &codecMime)
        
 示例中的CodecUserData为应用自定义的透传数据结构，用于在回调线程与消费线程之间传递buffer队列。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/W40TsSp3S0uFHM-hkTslkg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/-tFzXVPPSoW5blilVsN8uA/caution_3.0-zh-cn.png)         
          
 请勿在回调中调用编码器的相关接口或进行耗时操作。
         
@@ -222,7 +222,7 @@ void SampleCallback::OnNewOutputBuffer(OH_AVCodec *codec, uint32_t index, OH_AVB
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/BIHaIbxORFiki7ZUxpyCbA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/TPW4gDnPSECLm9Zjq8AevA/note_3.0-zh-cn.png)         
          
 isDecFirstFrame分支内部调用OH_VideoDecoder_GetOutputDescription()，该接口声明于native_avcodec_videodecoder.h，属于视频解码库。示例中isDecFirstFrame分支与时域层级信息的获取（GetTemporalLayerID()）为视频场景的扩展逻辑，音频编码场景不会生效，可忽略。
         
@@ -251,11 +251,11 @@ int32_t AudioEncoder::SetCallback(CodecUserData *codecUserData)
        
 配置选项key值说明：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/QbVR5XGjQGaA-pZlfTkjWg/zh-cn_image_0000002793037544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/rCVQkIkxRb-vsYzh4G7CLQ/zh-cn_image_0000002834385655.png)
        
 各音频编码类型参数范围说明：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/7AfrEth-QiO_KG1nor_W_g/zh-cn_image_0000002792877574.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/1Zg2pNjARxmL96noMRTnRw/zh-cn_image_0000002805985964.png)
        
 例如对一个44100Hz采样率、2声道立体声、SAMPLE_S16LE采样格式的PCM音频，以32000bps的码率进行AAC编码的调用流程如下：
        
@@ -451,7 +451,7 @@ flac比较特殊，需要根据如下表格进行设置。
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/RfNA52WhSLar5aiHRtSwBQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/3dBE8gk6QDqxPkpqK-kqzA/note_3.0-zh-cn.png)         
          
 单次编码输入的数据量（单位：字节）为：采样点数（SAMPLES_PER_FRAME） * 声道数 * 单个采样点的占用字节。
          
@@ -676,7 +676,7 @@ int32_t AudioEncoder::Stop()
 -        
 调用OH_AudioCodec_Destroy()销毁编码器实例，释放资源。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/B2XyAL0NRLOnoK9OaU5orA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Hd5n7r0gRb2O5y-hCLQGIQ/note_3.0-zh-cn.png)         
          
 禁止重复销毁编码器。
         

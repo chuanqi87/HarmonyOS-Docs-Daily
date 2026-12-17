@@ -4,7 +4,7 @@
 # 消息认证码计算CMAC(C/C++)
    
     
-CMAC通过使用分组密码（如AES）和一个密钥来生成认证码，确保消息在传输过程中未被篡改。
+从API版本20开始，支持CMAC算法。该算法基于分组密码（如AES）和密钥生成认证码，有效确保消息在传输过程中未被篡改。
     
      []()[]()     
 #### 在CMake脚本中链接相关动态库
@@ -27,31 +27,31 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoSymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)、[OH_CryptoSymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)生成密钥算法为AES128的对称密钥（symKey）。
+调用[OH_CryptoSymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)、[OH_CryptoSymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)生成密钥算法为AES128的对称密钥（symKey）。
       
       
 -        
-调用[OH_CryptoMac_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_create)，指定字符串参数'CMAC'，创建MAC算法为CMAC的MAC生成器。
+调用[OH_CryptoMac_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_create)，指定字符串参数'CMAC'，创建MAC算法为CMAC的MAC生成器。
       
       
 -        
-调用[OH_CryptoMac_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_setparam)，指定参数CRYPTO_MAC_CIPHER_NAME_STR，设置分组密码算法名称。
+调用[OH_CryptoMac_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_setparam)，指定参数CRYPTO_MAC_CIPHER_NAME_STR，设置分组密码算法名称。
       
       
 -        
-调用[OH_CryptoMac_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_init)，指定共享对称密钥（symKey），初始化MAC对象。
+调用[OH_CryptoMac_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_init)，指定共享对称密钥（symKey），初始化MAC对象。
       
       
 -        
-调用[OH_CryptoMac_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_update)，传入自定义消息，进行消息认证码计算。
+调用[OH_CryptoMac_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_update)，传入自定义消息，进行消息认证码计算。
       
       
 -        
-调用[OH_CryptoMac_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_final)，获取MAC计算结果。
+调用[OH_CryptoMac_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_final)，获取MAC计算结果。
       
       
 -        
-调用[OH_CryptoMac_GetLength](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_getlength)，获取MAC消息认证码的长度，单位为字节。
+调用[OH_CryptoMac_GetLength()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_getlength)，获取MAC消息认证码的长度，单位为字节。
       
      
      
@@ -139,7 +139,7 @@ static OH_Crypto_ErrCode FinalizeCmac(OH_CryptoMac *ctx, Crypto_DataBlob *out, u
     return CRYPTO_SUCCESS;
 }
 
-OH_Crypto_ErrCode doTestCmacOnce()
+OH_Crypto_ErrCode DoTestCmacOnce()
 {
     OH_CryptoSymKey *keyCtx = nullptr;
     OH_CryptoMac *ctx = nullptr;
@@ -187,7 +187,7 @@ cleanup:
      []()[]()     
 #### [h2]CMAC（分段传入）
      
-与一次性传入的步骤基本相同，区别在于多次调用[OH_CryptoMac_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_update)来处理分段数据。
+与一次性传入的步骤基本相同，区别在于多次调用[OH_CryptoMac_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_update)来处理分段数据。
      
 ```
 #include "CryptoArchitectureKit/crypto_architecture_kit.h"
@@ -279,7 +279,7 @@ static OH_Crypto_ErrCode FinalizeCmac(OH_CryptoMac *ctx, Crypto_DataBlob *out, u
     return CRYPTO_SUCCESS;
 }
 
-OH_Crypto_ErrCode doTestCmacBySegments()
+OH_Crypto_ErrCode DoTestCmacBySegments()
 {
     OH_CryptoSymKey *keyCtx = nullptr;
     OH_CryptoMac *ctx = nullptr;

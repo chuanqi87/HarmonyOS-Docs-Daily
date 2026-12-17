@@ -4,7 +4,7 @@
 # ArkTS API错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/oTkrPEcvTk61IXtjujxvxA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/RMgLk6nfTKay6slJQ5HEXw/note_3.0-zh-cn.png) 
  
 本模块错误码请参考以下链接。
   
@@ -33,15 +33,27 @@ Invalid service account id.
  
 可能原因
  
-1.传入的服务号ID不正确或已失效。
- 
-2.服务号状态为已冻结。
+
+- 
+传入的服务号ID不正确或已失效。
+  
+
+- 
+服务号状态为已冻结。
+  
+
  
 处理步骤
  
-1.确认传入的服务号ID是否正确。
- 
-2.确认服务号是否为生效状态，可在[我的华为服务号](https://developer.huawei.com/consumer/cn/console/service/FastService/service/1063)查看。
+
+- 
+确认传入的服务号ID是否正确。
+  
+
+- 
+确认服务号是否为生效状态，可在[我的华为服务号](https://developer.huawei.com/consumer/cn/console/service/FastService/service/1063)查看服务号状态，根据异常原因和操作指引，恢复正常服务。
+  
+
  
   
 []()[]()
@@ -77,15 +89,27 @@ Request server failed.
  
 可能原因
  
-1.传入非法参数。
- 
-2.服务号云系统出现问题。
+
+- 
+传入非法参数。
+  
+
+- 
+服务号云系统出现问题。
+  
+
  
 处理步骤
  
-1.确认传入的[FollowComponentParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scenario-fusion-atomicservice#followcomponentparams)参数是否合法。
- 
-2.尝试重试操作或请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
+
+- 
+确认传入的[FollowComponentParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scenario-fusion-atomicservice#followcomponentparams)参数是否合法。
+  
+
+- 
+尝试重试操作或请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
+  
+
  
   
 []()[]()

@@ -13,4 +13,4 @@
 - [运动周期数据可视化图表绘制](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/period_chart-0000002280744357)
  
  
-- [运动场景实时定位与轨迹绘制](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/motion_trajectory-0000002351150394)
+- [运动场景实时定位绘制运动轨迹](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/motion_trajectory-0000002351150394)

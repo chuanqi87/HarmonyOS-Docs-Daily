@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-realnameservice)
 
 []()[]()  
-# realNameService(身份验证服务)
+# realNameService (身份验证服务)
  
 
 本模块提供身份验证服务，包括“实名信息验证”、“实名信息授权”和“人脸核身实人验证”三种功能。

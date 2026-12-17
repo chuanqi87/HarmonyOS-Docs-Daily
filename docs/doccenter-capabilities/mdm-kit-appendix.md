@@ -311,7 +311,7 @@
         
           | [setEthernetConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-networkmanager#networkmanagersetethernetconfig23)          | {"networkInterface":"eth0"}        
         
-          | [setPasswordPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-securitymanager#securitymanagersetpasswordpolicy)          | {"policy":{"complexityRegex":"^(?=.*[a-zA-Z])(?=.*\\d).{8},$","validityPeriod":1808309786000,"additionalDescription":"至少8个字符，且包含数字和字母。"}}        
+          | [setPasswordPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-securitymanager#securitymanagersetpasswordpolicy)          | {"policy":{"complexityRegex":"^(?=.*[a-zA-Z])(?=.*\\d).{8,}$","validityPeriod":1808309786000,"additionalDescription":"至少8个字符，且包含数字和字母。"}}        
         
           | [uninstallEnterpriseReSignatureCertificate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-securitymanager#securitymanageruninstallenterpriseresignaturecertificate24)          | {"certificateAlias":"test.cer","accountId":100}        
         

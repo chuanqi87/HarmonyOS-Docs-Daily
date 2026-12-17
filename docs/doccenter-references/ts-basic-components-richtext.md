@@ -30,7 +30,7 @@ RichText组件消耗较多内存资源，在List下循环重复使用RichText组
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/hDl951zhSdO4x8KOUyKfOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/-MXML2NTSlakiK-x14fiaw/note_3.0-zh-cn.png) 
  
 
 - 该组件从API version 8开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -205,7 +205,7 @@ struct RichTextExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/fOcbh9b9QaShHoC4EopSbg/zh-cn_image_0000002821758993.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/FN0qqKyhTfGzt0q0uaSkGQ/zh-cn_image_0000002806147414.png)
  
 加载本地资源文件。
  

@@ -3,50 +3,49 @@
 []()[]()  
 # 使用UBSan检测未定义行为
  
-
+ 
 []()[]()
 #### 原理概述
 
- 
 代码中出现未定义行为最初可能不会引发问题，但随着代码复杂度增加，未定义行为可能导致程序崩溃或错误，检测根源也会变得更加困难。UBSan（Undefined Behavior Sanitizer）可以检测代码中的未定义行为，帮助开发者清除由未定义行为引起的运行时错误。
  
-常见的未定义UBSan异常检测类型包括：存储到未对齐地址、访问未对齐地址的成员、不是类型“bool”的有效值、除以零等。具体类型详见[UBSan异常检测类型](#section124211321406)。
+常见的未定义UBSan异常检测类型包括：存储到未对齐地址、访问未对齐地址的成员、不是类型“bool”的有效值、除以零等。具体类型详见[UBSan异常检测类型](#ubsan异常检测类型)。
  
+  
 []()[]()
 #### 使用约束
 
+ASan、TSan、UBSan和HWASan不能同时开启，只能启用其中一个。
  
-ASan、TSan、UBSan 和 HWASan 不能同时开启，只能启用其中一个。
- 
+  
 []()[]()
 #### UBSan使能
 
 可以通过以下两种方式启用UBSan。每种方式都包括DevEco Studio场景和流水线场景。
  
- 
+  
 []()[]()
 #### [h2]方式一
 
 DevEco Studio场景
  
- 
 点击Run > Edit Configurations > Diagnostics，勾选UndefinedBehaviorSanitizer开启检测。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/SaHh_I_pRBioTfaG4J_uNA/zh-cn_image_0000002193851168.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ieU5aayYSPGAdKC_Uksetg/zh-cn_image_0000002835662991.png)
  
 流水线场景
  
-在hvigorw命令后加上ohos-enable-ubsan=true的选项，执行hvigorw命令，更多options参考[命令行构建工具（hvigorw）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-commandline)
+在hvigorw命令后加上ohos-enable-ubsan=true的选项，执行hvigorw命令，更多options参考[命令行构建工具（hvigorw）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-commandline)。
  
 ```screen
 hvigorw [taskNames...] ohos-enable-ubsan=true  <options> 
 ```
  
+  
 []()[]()
 #### [h2]方式二
 
 DevEco Studio场景
- 
  
 在需要启用UBSan的模块中，通过添加构建参数来开启UBSan检测。在对应模块的build-profile.json5文件中添加命令参数：
  
@@ -54,40 +53,40 @@ DevEco Studio场景
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/_p1V4djMT4-k7L6MrT4d9g/zh-cn_image_0000002193851164.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/hiGN6QGuSjavtzsfV7gmwA/zh-cn_image_0000002835942993.png)
  
 流水线场景
  
-在AppScope/app.json5和模块build-profile.json5配置对应UBSan项后，可直接执行hvigorw命令，更多options参考[命令行构建工具（hvigorw）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-commandline)
+在AppScope/app.json5和模块build-profile.json5配置对应UBSan项后，可直接执行hvigorw命令，更多options参考[命令行构建工具（hvigorw）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-commandline)。
  
 ```screen
 hvigorw [taskNames...]  <options> 
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/NvjJqPICTWq496nToORJMA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/c25u4B-ARL62lRKG9T0e_A/note_3.0-zh-cn.png) 
+ 
 方式一的勾选操作会覆盖app.json5中的配置项，因此即使设置为false，UBSan仍会生效。
- 
+  
 
  
+  
 []()[]()
 #### UBSan异常检测类型
 
- 
+  
 []()[]()
 #### [h2]store to misaligned address
 
- 
 背景
  
 变量使用了不对齐的指针，或未对齐的引用地址。
  
 错误代码实例
  
-```screen
+```CPP
 int8_t *buffer = static_cast<int8_t*> (malloc(64));
 int32_t *pointer = (int32_t *)(buffer + 1);
-*pointer = 42; 
+*pointer = 42;
 ```
  
 影响
@@ -105,16 +104,16 @@ Reason:UBSAN
 E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:8:5: runtime error: store to misaligned address 0x005acba55c01 for type 'int32_t' (aka 'int'), which requires 4 byte alignment
 0x005acba55c01: note: pointer points here
  00 00 00  00 00 00 00 00 00 00 00  1f dd b2 e1 57 0f 44 58  08 6e 61 6d 65 00 00 00  a0 86 01 00 00
-              ^ 
+              ^
     #0 0x5bd3f020e8  (/data/storage/el1/bundle/libs/arm64/libentry.so+0x20e8) (BuildId: cb738bedadc1fbdf663f3584c3546b3a16cf896d)
     #1 0x5ab8a7d908  (/system/lib64/platformsdk/libace_napi.z.so+0x3d908) (BuildId: fbb88ca45aa4ffefe148b9838dfd0db7)
     #2 0x5acfc6ca98  (/system/lib64/module/arkcompiler/stub.an+0x42ca98)
     #3 0x5acf84be54  (/system/lib64/module/arkcompiler/stub.an+0xbe54)
 
-SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:8:5 in 
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:8:5 in
 ==com.example.mycppubsan==25467==Process memory map follows:
-	0x001a60000000-0x001a90000000	[anon:ArkTS MemPoolCache]
-	0x002890000000-0x002890080000	[anon:ArkTS Heap25467non movable space]
+    0x001a60000000-0x001a90000000	[anon:ArkTS MemPoolCache]
+    0x002890000000-0x002890080000	[anon:ArkTS Heap25467non movable space]
 ```
  
 修改方法
@@ -125,17 +124,17 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/
  
 避免用地址加偏移量赋值，确保指针字节对齐。
  
+  
 []()[]()
 #### [h2]member access within misaligned address
 
- 
 背景
  
 成员（如struct）使用了不对齐的指针，或未对齐的引用地址。
  
 错误代码实例
  
-```screen
+```CPP
 struct A {
     int32_t i32;
     int64_t i64;
@@ -161,15 +160,15 @@ Reason:UBSAN
 E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:14:14: runtime error: member access within misaligned address 0x005be8bbb061 for type 'struct A', which requires 8 byte alignment
 0x005be8bbb061: note: pointer points here
  00 00 00  00 00 00 00 00 00 00 00  6e 6e 65 63 74 69 6f 6e  00 00 00 00 00 00 00 00  00 00 00 00 00
-              ^ 
+              ^
     #0 0x5cf0b42128  (/data/storage/el1/bundle/libs/arm64/libentry.so+0x2128) (BuildId: d6de121f4d1e5fef552a5ff31b02d78637bd108f)
     #1 0x5bdc73d908  (/system/lib64/platformsdk/libace_napi.z.so+0x3d908) (BuildId: fbb88ca45aa4ffefe148b9838dfd0db7)
     #2 0x5bec62ca98  (/system/lib64/module/arkcompiler/stub.an+0x42ca98)
     #3 0x5bec20be54  (/system/lib64/module/arkcompiler/stub.an+0xbe54)
 
-SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:14:14 in 
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:14:14 in
 ==com.example.mycppubsan==34776==Process memory map follows:
-	0x001d00000000-0x001d30000000	[anon:ArkTS MemPoolCache]
+    0x001d00000000-0x001d30000000	[anon:ArkTS MemPoolCache]
 ```
  
 修改方法
@@ -180,10 +179,10 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/
  
 避免用地址加偏移量赋值，确保指针字节对齐。
  
+  
 []()[]()
 #### [h2]not a valid value for type 'bool'
 
- 
 背景
  
 使用既不是true也不是false的bool值。通常是由不恰当的类型转换导致的，例如将整数或指针用作bool值。
@@ -216,30 +215,30 @@ E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:14:9: runtime error: load of valu
     #2 0x5af332ca98  (/system/lib64/module/arkcompiler/stub.an+0x42ca98)
     #3 0x5af2f0be54  (/system/lib64/module/arkcompiler/stub.an+0xbe54)
 
-SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:14:9 in 
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:14:9 in
 ==com.example.mycppubsan==61094==Process memory map follows:
 0x001bb0000000-0x001be0000000	[anon:ArkTS MemPoolCache]
 ```
  
 修改方法
  
-使用恰当的类型转换
+使用恰当的类型转换。
  
 推荐建议
  
-不要使用不恰当的类型转换
+不要使用不恰当的类型转换。
  
+  
 []()[]()
 #### [h2]index xxx out of bounds for type xxx
 
- 
 背景
  
-固定长度的数组越界
+固定长度的数组越界。
  
 错误代码实例
  
-```screen
+```CPP
 int array[5];
 for (int i = 0; i <= 5; ++i) {
     array[i] += 1; // Error: out-of-bounds access on the last iteration
@@ -264,9 +263,9 @@ E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:14:9: runtime error: index 5 out 
     #2 0x5b2a46ca98  (/system/lib64/module/arkcompiler/stub.an+0x42ca98)
     #3 0x5b2a04be54  (/system/lib64/module/arkcompiler/stub.an+0xbe54)
 
-SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:14:9 in 
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:14:9 in
 ==com.example.mycppubsan==555==Process memory map follows:
-	0x001c60000000-0x001c90000000	[anon:ArkTS MemPoolCache]
+    0x001c60000000-0x001c90000000	[anon:ArkTS MemPoolCache]
 ```
  
 修改方法
@@ -277,17 +276,17 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/
  
 在访问数组前校验访问位置和数组长度。
  
+  
 []()[]()
 #### [h2]xxx is outside the range of representable values of type 'int'
 
- 
 背景
  
-浮点数转换引起的溢出
+浮点数转换引起的溢出。
  
 错误代码实例
  
-```screen
+```CPP
 double n = 10e50;
 int m = (int)n;
 ```
@@ -310,33 +309,33 @@ E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:13:18: runtime error: 1e+51 is ou
     #2 0x5ace06ca98  (/system/lib64/module/arkcompiler/stub.an+0x42ca98)
     #3 0x5acdc4be54  (/system/lib64/module/arkcompiler/stub.an+0xbe54)
 
-SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:13:18 in 
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:13:18 in
 ==com.example.mycppubsan==9054==Process memory map follows:
-	0x001ab0000000-0x001ae0000000	[anon:ArkTS MemPoolCache]
+    0x001ab0000000-0x001ae0000000	[anon:ArkTS MemPoolCache]
 ```
  
 修改方法
  
-使用更大范围的数据类型
+使用更大范围的数据类型。
  
 推荐建议
  
-强转之前检查值，确保不会溢出
+强转之前检查值，确保不会溢出。
  
+  
 []()[]()
 #### [h2]division by zero
 
- 
 背景
  
-除以零操作
+除以零操作。
  
 错误代码实例
  
-```screen
+```CPP
 int sum = 10;
 for (int i = 0; i < 64; ++i) {
-    sum /= i; 
+    sum /= i;
 }
 ```
  
@@ -358,15 +357,15 @@ E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:12:14: runtime error: division by
     #2 0x5aa366ca98  (/system/lib64/module/arkcompiler/stub.an+0x42ca98)
     #3 0x5aa324be54  (/system/lib64/module/arkcompiler/stub.an+0xbe54)
 
-SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:12:14 in 
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior E:/MyCppUbsan/entry/src/main/cpp/napi_init.cpp:12:14 in
 ==com.example.mycppubsan==24346==Process memory map follows:
-	0x001170000000-0x0011a0000000	[anon:ArkTS MemPoolCache]
+    0x001170000000-0x0011a0000000	[anon:ArkTS MemPoolCache]
 ```
  
 修改方法
  
-确保除数不为0
+确保除数不为0。
  
 推荐建议
  
-增加对除数的非零判断
+增加对除数的非零判断。

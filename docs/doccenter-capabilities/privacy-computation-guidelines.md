@@ -20,11 +20,11 @@
 一次完整的隐私计算包含三个步骤：
      
       
-- 发起端调用[genPrivacyTarget](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-privacycomputation#privacycomputationgenprivacytarget)生成隐私目标（目标元素的加密表示）。
+- 发起端调用[genPrivacyTarget()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-privacycomputation#privacycomputationgenprivacytarget)生成隐私目标（目标元素的加密表示）。
       
-- 响应端调用[privacySearch](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-privacycomputation#privacycomputationprivacysearch)，根据隐私目标在数据集上执行隐私搜索，返回结果密文。
+- 响应端调用[privacySearch()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-privacycomputation#privacycomputationprivacysearch)，根据隐私目标在数据集上执行隐私搜索，返回结果密文。
       
-- 发起端调用[getSearchResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-privacycomputation#privacycomputationgetsearchresult)解密结果密文，得到是否命中及匹配项的附加值。
+- 发起端调用[getSearchResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-privacycomputation#privacycomputationgetsearchresult)解密结果密文，得到是否命中及匹配项的附加值。
      
      
 具体的协议开发步骤，参见[使用PSI协议进行隐私集合求交](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/privacy-computation-psi)和[使用PIR协议进行隐私信息检索](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/privacy-computation-pir)。
@@ -70,4 +70,4 @@
       
 - 设备：HarmonyOS API版本26.0.1及其以上的设备。
       
-- 系统能力：设备需支持SystemCapability.Security.Asset，可使用[canIUse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-syscap#caniuse)判断该SysCap是否可调用。
+- 系统能力：设备需支持SystemCapability.Security.Asset，可使用[canIUse()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-syscap#caniuse)判断该SysCap是否可调用。

@@ -11,7 +11,7 @@
  
 应用可以将关键信息以闪控球模式呈现。切换为闪控球模式后，用户可以进行其他界面操作，提升使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NMNjaYfNR5qFt6CYJl_cWA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/kkQwhLlPSYuslglRUJqSkQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -129,55 +129,55 @@
   
 
  
-目前闪控球的规格为：整体尺寸宽为70vp-98vp之间，高为40vp，标题和内容不支持自定义字体大小。
+不同设备闪控球的具体规格可见[视觉规格](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/floatview-0000002624640357#section15525191591019)，其中标题和内容不支持自定义字体大小。
  
 不同闪控球模板与样式布局示意如下，不同语言或内容以实际显示效果为准：
  
 图1 静态布局
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/XEs2uNzJQKuuDy8hrZNWJg/zh-cn_image_0000002792877092.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/QqalY8m3QeGXhYOb7-wQZg/zh-cn_image_0000002834385161.png)
  
 图2 静态布局-超长文本标题
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/9wXy8wSXRiebK30t1Yho0w/zh-cn_image_0000002821836999.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/zDQgmPZLQaasWIHnek2IPQ/zh-cn_image_0000002805985470.png)
  
 图3 普通文本布局
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ZZULDPo_TlyRLTQ-xhnGeQ/zh-cn_image_0000002821757001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/ANAU2bPxT7ahl6LqTeG5hQ/zh-cn_image_0000002834465155.png)
  
 图4 普通文本布局-超长文本内容
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/1IXJrJYQQ3OThZhohdXPiA/zh-cn_image_0000002793037064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VDf37e58TtyYdeVBaiF5_g/zh-cn_image_0000002806145406.png)
  
 图5 强调文本布局
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/x7xKQgtnTQaUCz71ub6JDw/zh-cn_image_0000002792877094.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/17Fr-ToSSWmHEHAkl5FU9A/zh-cn_image_0000002834385163.png)
  
 图6 强调文本布局-超长文本内容
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/sAyZvuqhSf24koZ0_wMxbg/zh-cn_image_0000002821837001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/NEfnmUbMSuKO-63gYUbzwA/zh-cn_image_0000002805985472.png)
  
 图7 强调文本布局-图标
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/iIBN98ROQoiUFsase2aqGA/zh-cn_image_0000002821757003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/X4fVzB87RyKgoG-I6exo_w/zh-cn_image_0000002834465157.png)
  
 图8 强调文本布局-图标和超长文本内容
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/Oh7SK-ajTkSMTPMgwK9JZQ/zh-cn_image_0000002793037066.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/fqrqn3DsR0uYtG1Qnb9dwg/zh-cn_image_0000002806145408.png)
  
 图9 纯文本布局
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/LVtkpuFKQ3ulBKetFGvdzA/zh-cn_image_0000002792877096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/hsREOTi6RXGsQHMZ24vFwg/zh-cn_image_0000002834385165.png)
  
 图10 纯文本布局-超长文本标题
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/7GFP2QigS3eeNzoyTKvEgQ/zh-cn_image_0000002821837003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/CO5rxP6aTd-W7OYCIsqoCQ/zh-cn_image_0000002805985474.png)
  
 当有两个应用启动了闪控球后，闪控球将合并展示，如下图所示。整体高度为76vp。
  
 图11 闪控球上下合并展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/jKsRVCymSEqFrXiAgGFQig/zh-cn_image_0000002821757005.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/WT6PIZhcSZiuzpeJ7smxBw/zh-cn_image_0000002834465159.png)
  
   
 []()[]()

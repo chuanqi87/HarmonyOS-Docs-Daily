@@ -27,7 +27,7 @@
 - 断开连接阶段：服务端在连接状态回调中处理断开事件，可以停止广播并清理资源；客户端主动断开连接，关闭GATT客户端，注销监听器，重置连接状态，可选择将设备ID持久化以便后续自动重连。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/qB_sMAMQRj-oYtlUqOywOA/zh-cn_image_0000002492448638.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/O4U79jBCRfSIozaSkauQFA/zh-cn_image_0000002807106880.jpg)
  
  
 []()[]()
@@ -121,7 +121,7 @@
  
 这种协同工作机制大幅提升了BLE连接效率。服务端的精准广播与客户端的智能过滤形成互补，避免了传统全量扫描带来的资源浪费。当用户在应用中看到设备列表时，背后已完成多层筛选：硬件层过滤掉非BLE设备，协议层过滤掉不匹配服务的设备，应用层进一步通过制造商数据确认目标设备身份。这种分层过滤策略不仅加速了设备发现过程，也显著降低了系统功耗，为后续的连接与数据传输奠定了高效基础。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/QexHrymOTiusmSIX-chusA/zh-cn_image_0000002524568343.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/pJifSKi1QiuGeZ2Zb-LKHQ/zh-cn_image_0000002835546591.jpg)
  
 关键技术
  
@@ -384,7 +384,7 @@ private createCustomScanFilter(): ble.ScanFilter {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/MPja3n6nTkSeav0v9gMBbg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/9xVN2RkTTfGAjUo0-xCnZA/note_3.0-zh-cn.png) 
 
 在发起BLE扫描并构建[ScanFilter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-ble#scanfilter)扫描过滤器时，建议根据具体业务需求设定过滤条件，以精准捕获符合特定条件的广播数据包。典型过滤维度包括但不限于：
  
@@ -497,7 +497,7 @@ stopBLEScan(): StopBLEScanResult {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/woCoafevQY6iIHNat-oDwg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/A-ra6R8ZSnyAsoW4pb6zvA/caution_3.0-zh-cn.png) 
 
 为优化资源利用并降低功耗，应及时停止BLE扫描/广播，其合理时机包括但不限于：
  
@@ -1091,7 +1091,7 @@ private onBLECharacteristicChange() {
  
 由于应用通过蓝牙扫描获取到的未配对或未固化（参考如下说明）的设备MAC地址为虚拟随机地址，若需该虚拟随机地址不发生改变，可调用[access.addPersistentDeviceId()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-access#accessaddpersistentdeviceid16)接口持久化存储虚拟随机地址。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/sZScMPDAR1-vMvNWCPpLOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zNkrj-roQ7u526tZd1qtng/note_3.0-zh-cn.png) 
 
 
 - 使用蓝牙虚拟MAC地址固化API需申请[ohos.permission.PERSISTENT_BLUETOOTH_PEERS_MAC](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionpersistent_bluetooth_peers_mac)权限，并在[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138)审核通过后方可使用。

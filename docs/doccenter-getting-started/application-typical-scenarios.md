@@ -41,3 +41,6 @@
  
  
 - [开发与使用应用插件（PC/2in1）](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/plugin-package)
+ 
+ 
+- [本地安装应用开发指导（PC/2in1）](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)

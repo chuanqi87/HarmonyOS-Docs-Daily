@@ -6,9 +6,9 @@
     
 在前文的示例中，可以使用[@Styles](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-style)复用样式，在@Styles的基础上，我们提供了[@Extend](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-decorator-extend#extend)，用于扩展组件样式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Mfum9ThGSbq024S1u3J55Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ASYXlGpDTMWuMasRV1_fVg/note_3.0-zh-cn.png)      
       
-从API version 9开始支持。
+从API version 7开始支持。
       
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
       
@@ -70,7 +70,7 @@ function superFancyText(size: number) {
       
       
 -        
-和@Styles不同，@Extend装饰的方法支持传入参数，调用遵循TS方法传值调用。
+和@Styles不同，@Extend装饰的方法支持传入参数，调用遵循TS方法传值调用规则。
        
 ```TypeScript
 // xxx.ets
@@ -156,7 +156,7 @@ struct FancyUse {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/JY_i6aCsTpKdOMzXTawqsQ/zh-cn_image_0000002793036230.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Z-2Vt-KsTZe-fleUwRwiWA/zh-cn_image_0000002806144574.gif)
       
      
     
@@ -168,7 +168,7 @@ struct FancyUse {
 -        
 和@Styles不同，@Extend仅支持在全局定义，不支持在组件内部定义。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/9VB7varBS4ifMVshX1Gg8A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Lj460garTtmcsXSjo0opOw/note_3.0-zh-cn.png)         
          
 仅限在当前文件内使用，不支持导出。
          
@@ -339,7 +339,7 @@ struct FancyUse {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/6GD7h6JZR_66LNxsN8vd8g/zh-cn_image_0000002792876262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/K1esNGyEQBGulV62WNTZjw/zh-cn_image_0000002834384331.png)
      
 使用@Extend将样式组合复用，示例如下。
      

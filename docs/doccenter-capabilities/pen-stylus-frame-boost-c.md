@@ -4,12 +4,12 @@
 # 接入手写笔跟手性加速
    
     
-从API版本26.0.0开始，新增手写笔跟手性加速接口，支持笔记类应用提升手写笔书写时延。
+从API版本26.0.0开始，新增手写笔跟手性加速接口，支持笔记类应用降低手写笔书写时延。
     
      []()[]()     
 #### 场景介绍
      
-在应用使用书写绘制功能时，获取到界面的触摸事件的类型，通过调用手写笔跟手性加速的接口，可以提升手写笔书写时延。
+当应用启用书写绘制功能时，通过获取界面触摸事件类型，并调用手写笔跟手性优化接口，可以有效降低书写时延。
     
     
      []()[]()     
@@ -31,7 +31,7 @@
                
           | 名称          | 描述        
                       
-          | int32_t [HMS_HandWrite_SetRefreshDelayOff](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-handwrite-c#hms_handwrite_setrefreshdelayoff)(const char* xcomponentId, const bool enable)          | 提升手写笔书写时延。        
+          | int32_t [HMS_HandWrite_SetRefreshDelayOff](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-handwrite-c#hms_handwrite_setrefreshdelayoff)(const char* xcomponentId, const bool enable)          | 降低手写笔书写时延。        
              
      
     
@@ -65,7 +65,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libhandwri
      []()[]()     
 #### [h2]示例代码
      
-HMS_HandWrite_SetRefreshDelayOff()接口提升手写笔书写时延。
+HMS_HandWrite_SetRefreshDelayOff()接口降低手写笔书写时延。
      
 ```
 void DispatchStylusFrameTouchEvent(OH_NativeXComponent *xcomponent, void *window)

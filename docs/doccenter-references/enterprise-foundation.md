@@ -31,11 +31,11 @@ import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
 
  | 名称  | 类型  | 只读  | 可选  | 说明 
   
- | bundleName  | string  | 否  | 否  | 应用包名。 
+ | bundleName  | string  | 否  | 否  | 应用包的名称，对应[app.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)中配置的bundleName字段。 
  
  | versionCode  | number  | 否  | 否  | 应用包的版本号，对应[app.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)中配置的versionCode字段。 
  
- | versionName  | string  | 否  | 否  | 应用包的版本文本描述信息。 
+ | versionName  | string  | 否  | 否  | 应用包的版本文本描述信息，对应[app.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)中配置的versionName字段。 
   
  
  
@@ -55,7 +55,7 @@ import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
 
  | 名称  | 类型  | 只读  | 可选  | 说明 
   
- | progress  | number  | 否  | 否  | 备份或还原的进度。 
+ | progress  | number  | 否  | 否  | 备份或还原的进度，取值范围：[0,100]。 
   
  
  
@@ -378,7 +378,7 @@ getAllowedBackupAndRestoreBundleList():Promise<BundleInfo[]>
 
  | 类型  | 说明 
   
- | Promise<BundleInfo[]>  | Promise对象，返回可备份或还原的应用信息列表。 
+ | Promise<[BundleInfo](#bundleinfo)[]>  | Promise对象，返回可备份或还原的应用信息列表。 
   
  
  

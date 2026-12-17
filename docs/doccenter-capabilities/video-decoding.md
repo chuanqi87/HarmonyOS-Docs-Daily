@@ -101,7 +101,7 @@ AVCodec支持的视频解码格式请参考[视频解码](https://developer.huaw
      
 图1 状态机调用关系示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/zqomFAART5m5CL2tgvVDiQ/zh-cn_image_0000002792877576.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/NXdAtsYjS56LTIev-uS06A/zh-cn_image_0000002805985966.png)
     
     
      []()[]()     
@@ -123,7 +123,7 @@ AVCodec支持的视频解码格式请参考[视频解码](https://developer.huaw
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/xpQVkmd0SrSweCgyhWK9pQ/zh-cn_image_0000002792877584.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/DW6RL067RcuFHHPkwdth3w/zh-cn_image_0000002805985974.png)
     
     
      []()[]()     
@@ -135,7 +135,7 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
 target_link_libraries(sample PUBLIC libnative_media_vdec.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/wjCaKftRRVeoB8Lykkd6ng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/a2FqQyBMQKiD1jrM6yJNuw/note_3.0-zh-cn.png)       
        
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
       
@@ -373,7 +373,7 @@ if (ret != AV_ERR_OK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/0dBhFFOxST6e0yGevNRS6g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/aapfo7BXQD6KF5-aoThIyQ/note_3.0-zh-cn.png)         
          
           
 - 在回调函数中，对数据队列进行操作时，需要注意多线程同步的问题。
@@ -551,7 +551,7 @@ if (ret != AV_ERR_OK) {
 OH_NativeWindow_NativeWindowSetScalingModeV2(nativeWindow, OH_SCALING_MODE_SCALE_CROP_V2);
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/FyEBJbhFRmmgtnAqonkL6w/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/_y9WrAcUR4SkRfhZjeqe7g/caution_3.0-zh-cn.png)         
          
 若应用对1号和2号解码器均通过调用OH_VideoDecoder_SetSurface接口绑定至同一个NativeWindow。在2号解码器处于Running状态时，1号解码器调用OH_VideoDecoder_Destroy接口后，会导致2号解码器的视频播放画面卡住。
          
@@ -791,7 +791,7 @@ if (ret != AV_ERR_OK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/OR_TuxH5R_Kzv2RH3nkGvQ/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Io6XHl2MSwuEoPJjQQif0A/caution_3.0-zh-cn.png)         
          
           
 - 如果要获取buffer的属性，如pixel_format、stride等可通过调用[OH_NativeWindow_NativeWindowHandleOpt](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-external-window-h#oh_nativewindow_nativewindowhandleopt)接口获取。
@@ -914,7 +914,7 @@ outQueue.Flush();
 -        
 调用OH_VideoDecoder_Destroy()销毁解码器实例，释放资源。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/edDzGgNFTO-Pn43GFO-D0Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/57wd8mBNSGOG66ZaAp02Iw/note_3.0-zh-cn.png)         
          
           
 - 不能在回调函数中调用；
@@ -1088,7 +1088,7 @@ if (ret != AV_ERR_OK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/3fKg00BiTU-C3fJ5ZOnLJw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/PoQeLujOT5Wc4-YgIsb9TA/note_3.0-zh-cn.png)         
          
 在回调函数中，对数据队列进行操作时，需要注意多线程同步的问题。
         
@@ -1369,7 +1369,7 @@ NV12/NV21图像如果需要依次将Y、U、V三个分量拷贝至另一块buffe
 - OH_MD_KEY_VIDEO_SLICE_HEIGHT表示hStride。
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/42q5isUVRD6chirdlev4KQ/zh-cn_image_0000002821837491.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/cEvoxe8RQlWVB0nYNj6_Yg/zh-cn_image_0000002834465657.png)
        
 添加头文件。
        

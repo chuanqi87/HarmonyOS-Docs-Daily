@@ -10,8 +10,8 @@
  
 时间轴（MM/dd）如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/nClJ8LtlTBuv9_VbKC8cBQ/zh-cn_image_0000002792878060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/CIlT8KgaROKQO5_kzH39LQ/zh-cn_image_0000002834466141.png)
  
 对于沙盒环境，按照生产1天 = 沙盒10s换算，等效时间轴（hh:mm:ss）如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Wed4xreRSaaZvaU5TvoRYw/zh-cn_image_0000002821837967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/zvLM_QinTCqTwRNfbzGJjw/zh-cn_image_0000002806146388.png)

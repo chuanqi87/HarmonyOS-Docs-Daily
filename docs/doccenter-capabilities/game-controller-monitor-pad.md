@@ -4,7 +4,7 @@
 # 监听游戏手柄的轴和按键事件（C/C++）
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/2VuExThzRcCteLUoRdzfcw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3oVFv-ClTga8jBMUzH4I4w/note_3.0-zh-cn.png)      
       
 须先完成[监听设备上下线](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/game-controller-monitor-device)功能的开发后，才能进行游戏手柄轴事件和按键事件的监听注册。
      
@@ -13,7 +13,7 @@
      []()[]()     
 #### 功能介绍
      
-Game Controller Kit提供游戏手柄轴事件和按键事件的监听能力。通过轴事件和按键事件的监听注册，在玩家操作手柄按键和摇杆时可获得对应回调通知。
+从API版本6.0.1(21)开始，Game Controller Kit提供游戏手柄轴事件和按键事件的监听能力。通过轴事件和按键事件的监听注册，在玩家操作手柄按键和摇杆时可获得对应回调通知。
     
     
      []()[]()     
@@ -21,7 +21,7 @@ Game Controller Kit提供游戏手柄轴事件和按键事件的监听能力。�
      
 Game Controller Kit支持的手柄键位参考图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/FNYV_cDJTXOrOTiym0kk1A/zh-cn_image_0000002821837899.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3wHri8G8RSqlUBuh5f90lw/zh-cn_image_0000002806146320.png)
     
     
      []()[]()     
@@ -261,7 +261,7 @@ void GamePad::OnButtonEvent(const struct GamePad_ButtonEvent *buttonEvent, const
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/roJYLieRTOyyaSvZJSGzbw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/uaxvna0pRI6MlLpkaKVnHQ/note_3.0-zh-cn.png)       
        
 非标准按键的按键值请参见[KeyCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-keycode#keycode)。
       

@@ -22,7 +22,9 @@ hmos-design-to-arkts内置完整工作流与精简工作流两种模式：完整
 #### 操作步骤
 
 
-- 添加Pixso MCP。
+- 
+添加Pixso MCP。
+ 
 UX设计稿生成代码依赖[Pixso MCP](https://pixso.cn/pixso-mcp/)获取设计稿数据，使用前需确保该MCP服务已连接可用。当前需通过修改配置文件的方式添加MCP，以及仅支持用户级配置，配置文件路径如下，修改后保存并重启DevEco Studio即可生效。
  
 
@@ -54,9 +56,9 @@ Pixso MCP支持多种配置方式，具体可参考[Pixso MCP开发者文档](ht
  
 
 - 
-在对话框中输入Pixso设计稿链接和生成代码需求描述后，按Enter键或者点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/BZ-YgVUaTm-t15iEIwz9wA/zh-cn_image_0000002779406572.png)发送。例如：
+在对话框中输入Pixso设计稿链接和生成代码需求描述后，按Enter键或者点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/QA1eaZgHTkCJa0AJVQZ69g/zh-cn_image_0000002793022654.png)发送。例如：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/TCkrVTMzSr62YOylr1ZLAQ/zh-cn_image_0000002779566550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/W9mYRL-MTYSeS2rr3vLKZQ/zh-cn_image_0000002821742597.png)
  
 
 - 等待Agent自动完成设计稿解析、工程理解、方案设计、页面实现等流程。

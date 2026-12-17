@@ -79,7 +79,7 @@ ohpm-repo deploy <file_path> [options]
  
 可以在deploy命令后面配置--uplinkCachePath <string>参数，指定远程包缓存路径，优先级高于config.yaml中的配置，支持相对和绝对路径配置，当配置为相对路径时，以当前命令行工作路径为根目录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5CzwhT_XQ4ewBCPY0rEfQg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-gR8YfQdTveHcd8X_GWXTQ/note_3.0-zh-cn.png) 
 
 部署实例成功后，命令行所配置的deploy_root，logs和uplinkCachePath会写入到运行时配置文件中，可从<deploy_root>/conf目录中的配置文件config.yaml中查看。
  
@@ -99,7 +99,7 @@ ohpm-repo deploy <file_path> [options]
  
 在deploy命令后面配置-s或者--skip-db，指定是否跳过对mysql数据库中数据表的初始化；默认会读取ohpm-repo解压目录中的schema.sql文件，对mysql数据库中的表进行初始化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/IsvYVPSDRd-TWW9Z4QNSfA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/LgOqeno3QSK29ixuQZBdaA/note_3.0-zh-cn.png) 
 
 1. 在ohpm-repo配置文件config.yaml中，配置项db.type只有为mysql时，此参数才生效。
  
@@ -119,4 +119,4 @@ ohpm-repo deploy D:\ohpm-repo\bin\pack_1695805599689.zip --deploy_root D:\new-oh
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/EDc_N1IASuqnNF2stzOl-w/zh-cn_image_0000002808884841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/l6cZEKnYSQmxU3AoLE7wwA/zh-cn_image_0000002793023514.png)

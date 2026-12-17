@@ -2671,7 +2671,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_Init (GamePerformance_InitParamete
  
 初始化游戏场景感知。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/O-xiv3yWTfqSH55fqC7OCw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/RVDm-ezTTeu74QhUiPssvA/note_3.0-zh-cn.png) 
  
 调用HMS_GamePerformance_Init前，必须已调用[HMS_GamePerformance_InitParameters_SetBundleName](#hms_gameperformance_initparameters_setbundlename)接口和[HMS_GamePerformance_InitParameters_SetAppVersion](#hms_gameperformance_initparameters_setappversion)接口，分别设置bundleName和appVersion。
   
@@ -3247,7 +3247,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_PlayerInfo_SetGamePlayerId (GamePe
  
 为[GamePerformance_PlayerInfo](#gameperformance_playerinfo)实例设置游戏玩家ID。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/tAPzxmqhS3azfBEt6DRN1A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/1AQwFZVTSNOIrk79kVfXKQ/note_3.0-zh-cn.png) 
  
 调用[HMS_GamePerformance_PlayerInfo_SetGamePlayerId](#hms_gameperformance_playerinfo_setgameplayerid)设置的gamePlayerId、[HMS_GamePerformance_PlayerInfo_SetTeamPlayerId](#hms_gameperformance_playerinfo_setteamplayerid)设置的teamPlayerId和[HMS_GamePerformance_PlayerInfo_SetThirdOpenId](#hms_gameperformance_playerinfo_setthirdopenid)设置的thirdOpenId不能同时为空。
   
@@ -3293,7 +3293,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_PlayerInfo_SetTeamPlayerId (GamePe
  
 为[GamePerformance_PlayerInfo](#gameperformance_playerinfo)实例设置团队玩家ID。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/jKPGKrYLQUmqJznEyGCG3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/bpw5iTanTTm0ITZJDne5Zw/note_3.0-zh-cn.png) 
  
 调用[HMS_GamePerformance_PlayerInfo_SetGamePlayerId](#hms_gameperformance_playerinfo_setgameplayerid)设置的gamePlayerId、[HMS_GamePerformance_PlayerInfo_SetTeamPlayerId](#hms_gameperformance_playerinfo_setteamplayerid)设置的teamPlayerId和[HMS_GamePerformance_PlayerInfo_SetThirdOpenId](#hms_gameperformance_playerinfo_setthirdopenid)设置的thirdOpenId不能同时为空。
   
@@ -3339,7 +3339,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_PlayerInfo_SetThirdOpenId (GamePer
  
 为[GamePerformance_PlayerInfo](#gameperformance_playerinfo)实例设置游戏官方账号。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/GoNKWINSTRGCKoh__mRkmg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/LmgF5Cs6R0699YaKfkUp3g/note_3.0-zh-cn.png) 
  
 调用[HMS_GamePerformance_PlayerInfo_SetGamePlayerId](#hms_gameperformance_playerinfo_setgameplayerid)设置的gamePlayerId、[HMS_GamePerformance_PlayerInfo_SetTeamPlayerId](#hms_gameperformance_playerinfo_setteamplayerid)设置的teamPlayerId和[HMS_GamePerformance_PlayerInfo_SetThirdOpenId](#hms_gameperformance_playerinfo_setthirdopenid)设置的thirdOpenId不能同时为空。
   
@@ -3427,7 +3427,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_QueryGpuInfo (GamePerformance_GpuI
  
 查询GPU性能信息。当[GamePerformance_GpuInfo](#gameperformance_gpuinfo)实例不再使用，必须调用[HMS_GamePerformance_DestroyGpuInfo](#hms_gameperformance_destroygpuinfo)销毁该实例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/dT0q5oaIRGmtoknpUXQtPA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/GeK7R9LpR-O9YzFIxVONRw/note_3.0-zh-cn.png) 
  
 Mali系列GPU不支持采集GPU性能信息，无法获取设备GPU性能信息。
   
@@ -3521,7 +3521,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_RegisterThermalLevelChangedCallbac
  
 当温度等级改变并且温度等级小于3档时，该函数将被调用一次。当温度等级大于或等于3档时，该函数将每10秒调用一次。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/2My30eb5QC2Li5OEWoMpUQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/DwoBPp3_SmmZdSCqx4KxRg/note_3.0-zh-cn.png) 
  
 Mali系列GPU不支持采集GPU性能信息，无法获取设备GPU性能信息。
   
@@ -4783,7 +4783,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_ThermalInfoQueryParameters_SetTarg
   
  | parameters  | 指针指向[GamePerformance_ThermalInfoQueryParameters](#gameperformance_thermalinfoqueryparameters)实例。该值不可以为空，否则将返回错误码401。 
  
- | targetThermalLevel  | 预测温升趋势的目标温度等级。如果needsPrediction为true，即需要预测温升趋势，将根据该目标温度等级计算返回温度时间裕量和温度趋势。取值请参见[温度等级](#hms_gameperformance_thermalinfo_getthermallevel)。 
+ | targetThermalLevel  | 预测温升趋势的目标温度等级。如果needsPrediction为true，即需要预测温升趋势，将根据该目标温度等级计算返回温度时间裕量和温度趋势。取值请参见[HMS_GamePerformance_ThermalInfo_GetThermalLevel](#hms_gameperformance_thermalinfo_getthermallevel)。 
   
  
  
@@ -4927,7 +4927,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_UpdateNetInfo (GamePerformance_Net
  
 更新游戏网络信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/feM3-tGPR2-YZulkVkh35w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/M1jJJCy7RdWDSD3uMFynrQ/note_3.0-zh-cn.png) 
  
 调用HMS_GamePerformance_UpdateNetInfo前，必须已调用[HMS_GamePerformance_NetInfo_SetTotalLatency](#hms_gameperformance_netinfo_settotallatency)设置totalLatency。
   
@@ -4975,7 +4975,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_UpdatePackageInfo (GamePerformance
  
 更新游戏包信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/uX9WllNlSqeKSvzhBlW1Sg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/eecEYVdtSg6ReQf0BuEQUw/note_3.0-zh-cn.png) 
  
 调用HMS_GamePerformance_UpdatePackageInfo前，必须已调用[HMS_GamePerformance_InitParameters_SetBundleName](#hms_gameperformance_initparameters_setbundlename)接口和[HMS_GamePerformance_InitParameters_SetAppVersion](#hms_gameperformance_initparameters_setappversion)接口，分别设置bundleName和appVersion。
   
@@ -5065,7 +5065,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_UpdateSceneInfo (GamePerformance_S
  
 更新游戏场景信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/o3civyeUQxK22tMjZPraOg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/8mB-Mz_ARZa6ZNbnzVQqrw/note_3.0-zh-cn.png) 
  
 调用HMS_GamePerformance_UpdateSceneInfo前，必须已调用[HMS_GamePerformance_SceneInfo_SetSceneID](#hms_gameperformance_sceneinfo_setsceneid)接口和[HMS_GamePerformance_SceneInfo_SetImportanceLevel](#hms_gameperformance_sceneinfo_setimportancelevel)接口，分别设置sceneID和importanceLevel。
   

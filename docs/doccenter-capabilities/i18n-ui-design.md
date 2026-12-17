@@ -57,20 +57,20 @@ UI元素镜像。带有方向性的UI元素控件和图标，遵循镜像规则�
  
 图1 一般布局示例（英文）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/DpHygpCmSHecDR82AFekuA/zh-cn_image_0000002821757211.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Mj-18l-4TTiekTmAdg4duQ/zh-cn_image_0000002834465365.png)
  
 图2 镜像布局示例（阿拉伯文）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/eVOeQ8sHTWSObYFAU4rzXQ/zh-cn_image_0000002793037274.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/J0DHQ-2KQ1WidAg_VT2LvA/zh-cn_image_0000002806145616.png)
  
 图3 一般图标资源
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Zey3upm9R2aQQXquRHq4MQ/zh-cn_image_0000002792877304.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/vZtTwqF7Q6utGU5x-3uKaQ/zh-cn_image_0000002834385373.png)
  
 图4 RTL语言系统下提供的图标资源
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/tFWkYRiASFmCVYDKvauWLg/zh-cn_image_0000002821837211.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/k2YnyQNLT0uOjXt9wI6LpA/zh-cn_image_0000002805985684.png)
  
 图5 RTL语言下提供的镜像控件
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/FKGbcz9aR9uLKY4EalXT3g/zh-cn_image_0000002821757213.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/x-9UMptpTxuZytxML9ADxA/zh-cn_image_0000002834465367.png)

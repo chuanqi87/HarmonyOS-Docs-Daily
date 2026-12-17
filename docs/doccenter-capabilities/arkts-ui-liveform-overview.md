@@ -15,11 +15,11 @@
 []()[]()
 #### [h2]趣味交互类型
 
-趣味交互类型互动卡片，提供卡片小游戏功能，当用户点击卡片时，开始体验对应卡片小游戏。当前仅支持基于[快游戏](https://developer.huawei.com/consumer/cn/doc/quickApp-Guides/quickgame-interact-card-0000002045917828)开发。详细请参考[趣味交互类型互动卡片开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-funinteraction-development)。
+趣味交互类型互动卡片，提供卡片小游戏功能，当用户点击卡片时，开始体验对应卡片小游戏。当前仅支持基于[创新互动卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-quickgame-interact-card-0000002317894952)开发。详细请参考[趣味交互类型互动卡片开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-funinteraction-development)。
  
 图1 趣味交互类型互动卡片样例
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/BV9Q9OqZR3qy6-TPBxvf9w/zh-cn_image_0000002792877260.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/cPNg0KQZRdCVSXbzsDazng/zh-cn_image_0000002834385329.gif)
  
   
 []()[]()

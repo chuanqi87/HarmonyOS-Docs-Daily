@@ -15,7 +15,7 @@
      
 通用收银台纯外部支付页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/jSNf2bXyRTG_IwYcKgjKIw/zh-cn_image_0000002821838123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/RwTnG7XSSL23pJ6sWNFHvg/zh-cn_image_0000002806146544.png)
     
     
      []()[]()     
@@ -45,7 +45,7 @@
      
 纯外部支付模式下，收银台仅支持第三方平台支付，用户无法使用华为支付。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/avjWbkfpTFeq7jqRHnmYEw/zh-cn_image_0000002821758125.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/FuoPid_qQFyB-0hmh0YdBg/zh-cn_image_0000002834386305.png)
      
       
 -        
@@ -173,7 +173,7 @@ Payment Kit客户端通过[ThirdPayClient.handlePayCallback](https://developer.h
      []()[]()     
 #### 接口说明
      
-拉起通用收银台接口通过Promise返回结果。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
+拉起通用收银台接口通过Promise返回结果。具体API说明详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
      
       
                

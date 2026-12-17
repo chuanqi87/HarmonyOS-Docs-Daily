@@ -3,35 +3,49 @@
 []()[]()  
 # 应用主线程阻塞故障模式说明
  
-
+ 
 []()[]()
 #### 概述
 
 本文旨在指导HarmonyOS应用开发者如何定位主线程阻塞类型的应用冻屏（AppFreeze）问题。通过分析应用冻屏故障日志中的主线程堆栈，将主线程阻塞类型的应用冻屏问题分为以下故障根因：
  
 
-- [等锁](#section138261239153915)
+- 
+[等锁](#等锁)
+  
 
-- [同步Binder接口调用阻塞](#section715018255107)
+- 
+[同步Binder接口调用阻塞](#同步binder接口调用阻塞)
+  
 
-- [对端Binder线程满](#section46121838121717)
+- 
+[对端Binder线程满](#对端binder线程满)
+  
 
-- [同步耗时I/O操作](#section128357941815)
+- 
+[同步耗时I/O操作](#同步耗时io操作)
+  
 
-- [触发长时间GC](#section192572721819)
+- 
+[触发长时间GC](#触发长时间gc)
+  
 
-- [触发长时间抓取内存快照](#section763875871819)
+- 
+[触发长时间抓取内存快照](#触发长时间抓取内存快照)
+  
 
-- [执行耗时操作](#section1137920772012)
+- 
+[执行耗时操作](#执行耗时操作)
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/dTVAntkJTt6oFKcIr3bz1Q/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/J4yniZ7PTk6GeU-KttPbOA/note_3.0-zh-cn.png) 
+ 
 开发者可通过阅读[AppFreeze（应用冻屏）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines)了解关于应用冻屏（AppFreeze）问题的检测原理和日志说明。
- 
+  
 
  
- 
+  
 []()[]()
 #### 确认问题类型
 
@@ -43,10 +57,10 @@
  
 对比告警和卡死两次事件的主线程堆栈是否一致。两次事件包括：THREAD_BLOCK_3S和THREAD_BLOCK_6S、THREAD_BLOCK_3S和APP_INPUT_BLOCK、LIFECYCLE_HALF_TIMEOUT和LIFECYCLE_TIMEOUT。若堆栈一致，通常情况下表明是主线程阻塞类型，建议结合增强日志进行更准确的判定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/JZiXL8kuRUm4yoyHR9DgIQ/note_3.0-zh-cn.png) 
-
-若AppFreeze日志中仅有APP_INPUT_BLOCK事件的单次主线程堆栈，则无法判定为主线程阻塞类型。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/VvO-sXvoQmmhK1up2Z3rvA/note_3.0-zh-cn.png) 
  
+若AppFreeze日志中仅有APP_INPUT_BLOCK事件的单次主线程堆栈，则无法判定为主线程阻塞类型。
+  
 
  
 
@@ -57,11 +71,11 @@
  
 此外可以参考[堆栈信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines#堆栈信息)章节中线程状态的介绍来判断线程在冻屏发生过程中是否在运行。
  
- 
+  
 []()[]()
 #### 根因分类
 
- 
+  
 []()[]()
 #### [h2]等锁
 
@@ -69,26 +83,30 @@
  
 应用的主线程业务等锁导致阻塞。
  
-
- 
 问题分析思路
  
 
-- 根据堆栈找到持锁的业务共享库，通过符号或者使用llvm-addr2line（详见[通过SDK llvm-addr2line工具定位行号](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-crash-cpp-way#li186453444512)）解析共享库定位到代码行，确认等待的锁资源，记为锁A；
+- 
+根据堆栈找到持锁的业务共享库，通过符号或者使用llvm-addr2line（详见[通过SDK llvm-addr2line工具定位行号](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way#li186453444512)）解析共享库定位到代码行，确认等待的锁资源，记为锁A；
+  
 
-- 在故障应用的进程堆栈中搜索等待锁A的业务共享库，找到包含该业务共享库的线程的堆栈，然后结合代码找出其中持有锁A的线程堆栈；
+- 
+在故障应用的进程堆栈中搜索等待锁A的业务共享库，找到包含该业务共享库的线程的堆栈，然后结合代码找出其中持有锁A的线程堆栈；
+  
 
-- 若持有锁A的线程堆栈的根因不是等锁，则按对应的根因继续分析；
+- 
+若持有锁A的线程堆栈的根因不是等锁，则按对应的根因继续分析；
+  
 
-- 若持有锁A的线程堆栈的根因也是等锁，记为锁B，则按本章节分析思路重新分析。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Q8MuBtX0RdyjtaXC_rgH_A/note_3.0-zh-cn.png) 
-
+- 
+若持有锁A的线程堆栈的根因也是等锁，记为锁B，则按本章节分析思路重新分析。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/EZEf2HJvTBi42dWStbXeFg/note_3.0-zh-cn.png) 
+ 
 若持有锁A的线程即主线程，或者持有锁A的线程等待的锁B被主线程或者其他等待锁A的线程持有，则该问题类型为死锁。
- 
+  
 
- 
-
- 
+  
 
  
 关键字
@@ -102,11 +120,13 @@ ld-musl-aarch64.so.1
 符号：
  
 
-- __timedwait_cp
+- 
+__timedwait_cp
+  
 
-- pthread_join
-
- 
+- 
+pthread_join
+  
 
  
 案例分析
@@ -120,12 +140,12 @@ ld-musl-aarch64.so.1
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
-
-
-证据1：主线程堆栈关键栈帧
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
  
-```screen
+证据1：主线程堆栈关键栈帧
+  
+```log
 Tid:18728, Name:pfreezeanalysis
 state=S, utime=55, stime=15, priority=-54, nice=-10, clk=100
 #00 pc 00000000001de3f0 /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+156)(ede7850a729ebc7f50c03216608d9277)
@@ -135,37 +155,29 @@ state=S, utime=55, stime=15, priority=-54, nice=-10, clk=100
 #04 pc 0000000000e8ad70 /system/lib64/module/arkcompiler/stub.an(RTStub_AsmInterpreterEntry+484)
 #05 pc 0000000000e8abc8 /system/lib64/module/arkcompiler/stub.an(RTStub_AsmInterpreterEntry+60)
 ```
- 
+  
 #02栈帧表明等锁的业务方是libentry.so，结合代码继续分析。
+  
+
+- 
+开发调试场景下可直接在DevEco Studio中单击libentry.so所在的栈帧跳转到对应代码行；运维场景下使用llvm-addr2line解析找到对应代码行。
  
-
-
-
-- 开发调试场景下可直接在DevEco Studio中单击libentry.so所在的栈帧跳转到对应代码行；运维场景下使用llvm-addr2line解析找到对应代码行。
-
-
 证据2：故障栈帧所在的代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/xPQTSxnTQti6ukiOKohW7A/zh-cn_image_0000002673575729.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/-ARZx3RrTmucHphrNVAEZQ/zh-cn_image_0000002807502848.png)
+  
 代码行指向pthread_mutex_lock(&g_deadlockMutexSecond)，即等待锁g_deadlockMutexSecond。继续分析g_deadlockMutexSecond的持锁情况。
+  
+
+- 
+在代码中查找g_deadlockMutexSecond，确认除TriggerDeadlockSync外，仅在DeadlockOtherThread中有使用。
  
-
-
-
-- 在代码中查找g_deadlockMutexSecond，确认除TriggerDeadlockSync外，仅在DeadlockOtherThread中有使用。
-
-
 证据3：DeadlockOtherThread的实现代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/7l1A6NQJT9GQmor79usu1Q/zh-cn_image_0000002673735601.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/RbX-ckBZTAWqSHI1_LBQqg/zh-cn_image_0000002807782840.png)
+  
 DeadlockOtherThread是在主线程创建的子线程中调用的。子线程进入后先获取锁g_deadlockMutexSecond，然后等待1s再获取锁g_deadlockMutexFirst。创建子线程前主线程就已经获取g_deadlockMutexFirst，创建子线程后主线程又去获取g_deadlockMutexSecond。主线程和子线程发生死锁，主线程一直等锁阻塞。
- 
-
-
-
- 
+  
 
  
 案例二：两个子线程死锁，主线程无法等到子线程结束导致阻塞
@@ -177,12 +189,12 @@ DeadlockOtherThread是在主线程创建的子线程中调用的。子线程进�
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
-
-
-证据1：主线程堆栈关键栈帧
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
  
-```screen
+证据1：主线程堆栈关键栈帧
+  
+```log
 Tid:30591, Name:pfreezeanalysis
 state=S, utime=21, stime=14, priority=-54, nice=-10, clk=100
 #00 pc 00000000001e3578 /system/lib/ld-musl-aarch64.so.1(pthread_join+136)(ede7850a729ebc7f50c03216608d9277)
@@ -191,46 +203,36 @@ state=S, utime=21, stime=14, priority=-54, nice=-10, clk=100
 #03 pc 0000000000e8ad70 /system/lib64/module/arkcompiler/stub.an(RTStub_AsmInterpreterEntry+484)
 #04 pc 0000000000e8abc8 /system/lib64/module/arkcompiler/stub.an(RTStub_AsmInterpreterEntry+60)
 ```
- 
+  
 #01栈帧表明等锁的业务方是libentry.so，结合代码继续分析。
+  
+
+- 
+开发调试场景下可直接在DevEco Studio中单击libentry.so所在的栈帧跳转到对应代码行；运维场景下使用llvm-addr2line解析找到对应代码行。
  
-
-
-
-- 开发调试场景下可直接在DevEco Studio中单击libentry.so所在的栈帧跳转到对应代码行；运维场景下使用llvm-addr2line解析找到对应代码行。
-
-
 证据2：故障栈帧所在的代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/A_GagMCTRBC85NL8GikGZA/zh-cn_image_0000002643575818.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zwFSNglKTFSTb6cXRTxKpQ/zh-cn_image_0000002835662841.png)
+  
 代码行指向pthread_join(t1, nullptr)，即等待子线程结束。继续分析子线程的实现。
+  
+
+- 
+查看t1和t2两个子线程的实现代码。
  
-
-
-
-- 查看t1和t2两个子线程的实现代码。
-
-
 证据3：两个子线程的实现代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/4MkGjYg1Tvmz-DL4ao_SFg/zh-cn_image_0000002643415864.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Nm8fb9TMRHG_9UzBtU38qA/zh-cn_image_0000002835942843.png)
+  
 线程A进入后先获取锁g_deadlockMutexFirst，然后等待1ms再获取锁g_deadlockMutexSecond。线程B则反过来，先获取锁g_deadlockMutexSecond再等待1ms获取锁g_deadlockMutexFirst。这样两个子线程进入后都获取到了对方想要获取的锁，从而造成死锁。两个子线程都无法结束，导致主线程等待阻塞。
- 
-
-
-
- 
+  
 
  
 预防建议
  
 优化锁的使用策略，减少锁竞争，建议使用无锁数据结构。
  
-
- 
- 
+  
 []()[]()
 #### [h2]同步Binder接口调用阻塞
 
@@ -238,20 +240,24 @@ state=S, utime=21, stime=14, priority=-54, nice=-10, clk=100
  
 应用主线程业务向系统服务或其他进程发起调用同步Binder接口，对端长时间未返回，导致阻塞。
  
-
- 
 问题分析思路
  
 
-- 根据堆栈找到发起IPC的应用侧业务和服务接口；
+- 
+根据堆栈找到发起IPC的应用侧业务和服务接口；
+  
 
-- 根据主线程ID在Binder信息中找到对端服务进程的进程号和IPC线程号；
+- 
+根据主线程ID在Binder信息中找到对端服务进程的进程号和IPC线程号；
+  
 
-- 根据对端服务进程号找到对端服务进程堆栈，再找到对应的IPC线程堆栈；
+- 
+根据对端服务进程号找到对端服务进程堆栈，再找到对应的IPC线程堆栈；
+  
 
-- 确认IPC线程阻塞的根因，再按对应根因的分析思路继续分析。
-
- 
+- 
+确认IPC线程阻塞的根因，再按对应根因的分析思路继续分析。
+  
 
  
 关键字
@@ -266,8 +272,6 @@ libipc_common.z.so
  
 WriteBinder
  
-
- 
 案例分析
  
 案例：系统音频服务未及时响应导致主线程阻塞
@@ -279,12 +283,12 @@ WriteBinder
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
-
-
-证据1：主线程堆栈关键栈帧
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
  
-```screen
+证据1：主线程堆栈关键栈帧
+  
+```log
 Tid:41777, Name:pfreezeanalysis
 state=S, utime=118, stime=49, priority=-14, nice=-10, clk=100
 #00 pc 0000000000197768 /system/lib/ld-musl-aarch64.so.1(ioctl+172)(8c2ca4e308a1de9ed1e6b4ccc14c7443)
@@ -302,32 +306,28 @@ state=S, utime=118, stime=49, priority=-14, nice=-10, clk=100
 #12 pc 000000000046b900 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+392)
 #13 at triggerBinderInterfaceBlockSync (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:147:43)
 ```
- 
+  
 堆栈的#13栈帧表明应用侧业务函数是triggerBinderInterfaceBlockSync()，#09栈帧表明业务调用的接口是系统音频服务提供的GetAudioSceneSync()接口。由于系统音频服务未及时响应返回，主线程阻塞在同步Binder通信上。由于对端进程是系统音频服务，不属于故障应用的业务，建议反馈给系统侧优化。若对端进程是故障应用的业务，可以按照下述步骤继续分析。
+  
+
+- 
+查看日志中的BinderCatcher信息，根据to server_pid:server_tid确认对端进程的进程号和IPC线程号。
  
-
-
-
-- 查看日志中的BinderCatcher信息，根据to server_pid:server_tid确认对端进程的进程号和IPC线程号。
-
-
 证据2：BinderCatcher信息
- 
-```screen
+  
+```log
 41777:41777 to 784:801 code 1b wait:6.446522656 s frz_state:1,  ns:-1:-1 to -1:-1, debug:41777:41777 to 784:801, active_code:0, active_thread=0, pending_async_proc=0
 ```
- 
+  
 BinderCatcher信息表明主线程等待对端进程响应的时间已超过6s，对端进程的进程号是784，IPC线程号是801。
+  
+
+- 
+根据进程号找到对端进程信息，再根据IPC线程号找到IPC线程的堆栈。
  
-
-
-
-- 根据进程号找到对端进程信息，再根据IPC线程号找到IPC线程的堆栈。
-
-
 证据3：对端进程IPC线程的堆栈关键栈帧
- 
-```screen
+  
+```log
 Tid:801, Name:OS_IPC_0_801
 state=S, utime=14, stime=9, priority=20, nice=0, clk=100
 #00 pc 0000000000197768 /system/lib/ld-musl-aarch64.so.1(ioctl+172)(8c2ca4e308a1de9ed1e6b4ccc14c7443)
@@ -339,22 +339,16 @@ state=S, utime=14, stime=9, priority=20, nice=0, clk=100
 #06 pc 00000000001de740 /system/lib/ld-musl-aarch64.so.1(8c2ca4e308a1de9ed1e6b4ccc14c7443)
 #07 pc 00000000000b59ec /system/lib/ld-musl-aarch64.so.1(8c2ca4e308a1de9ed1e6b4ccc14c7443)
 ```
- 
+  
 IPC线程的堆栈表明服务未响应的根因也是同步Binder接口调用阻塞，则按本章节的分析思路继续分析。
- 
-
-
-
- 
+  
 
  
 预防建议
  
 将同步Binder调用移至子线程，或使用异步接口。
  
-
- 
- 
+  
 []()[]()
 #### [h2]对端Binder线程满
 
@@ -362,20 +356,24 @@ IPC线程的堆栈表明服务未响应的根因也是同步Binder接口调用�
  
 应用主线程业务向系统服务或其他进程发起调用同步Binder接口，对端Binder线程耗尽，导致调用长时间未返回并处于阻塞状态。
  
-
- 
 问题分析思路
  
 
-- 根据堆栈找到发起IPC的应用侧业务和服务接口；
+- 
+根据堆栈找到发起IPC的应用侧业务和服务接口；
+  
 
-- 根据主线程ID在Binder信息中找到对端服务进程的进程号和IPC线程号；
+- 
+根据主线程ID在Binder信息中找到对端服务进程的进程号和IPC线程号；
+  
 
-- 根据对端服务进程号找到对端服务进程堆栈，再找到对应的IPC线程堆栈；
+- 
+根据对端服务进程号找到对端服务进程堆栈，再找到对应的IPC线程堆栈；
+  
 
-- 按照故障模式根因的分析思路重新分析该IPC线程。
-
- 
+- 
+按照故障模式根因的分析思路重新分析该IPC线程。
+  
 
  
 关键字
@@ -390,8 +388,6 @@ libipc_common.z.so
  
 WriteBinder
  
-
- 
 案例分析
  
 案例：系统音频服务Binder线程耗尽未及时响应导致主线程阻塞
@@ -403,12 +399,12 @@ WriteBinder
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
-
-
-证据1：主线程堆栈关键栈帧
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
  
-```screen
+证据1：主线程堆栈关键栈帧
+  
+```log
 Tid:17052, Name:pfreezeanalysis
 state=S, utime=203, stime=76, priority=-14, nice=-10, clk=100
 #00 pc 000000000019514c /system/lib/ld-musl-aarch64.so.1(ioctl+188)(9dcef83da65dee0250e2b6dbef45e66a)
@@ -426,42 +422,40 @@ state=S, utime=203, stime=76, priority=-14, nice=-10, clk=100
 #12 pc 0000000000466904 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+392)
 #13 at triggerBinderInterfaceBlockSync (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:216:43)
 ```
- 
+  
 堆栈的#13栈帧表明应用侧业务函数是triggerBinderInterfaceBlockSync()，#09栈帧表明业务调用的接口是系统音频服务提供的GetAudioSceneSync()接口。由于系统音频服务未及时响应返回，主线程阻塞在同步Binder通信上。由于对端进程是系统音频服务，不属于故障应用的业务，建议反馈给系统侧优化。若对端进程是故障应用的业务，可以按照下述步骤继续分析。
+  
+
+- 
+查看日志中的BinderCatcher信息，根据to server_pid:server_tid确认对端进程的进程号和IPC线程号。
  
-
-
-
-- 查看日志中的BinderCatcher信息，根据to server_pid:server_tid确认对端进程的进程号和IPC线程号。
-
-
 证据2：BinderCatcher信息
- 
-```screen
+  
+```log
 17052:17052 to 772:0 code 1b wait:6.74904063 s frz_state:1,  ns:-1:-1 to -1:-1, debug:17052:17052 to 772:0, active_code:0, active_thread=0, pending_async_proc=0
 ```
- 
+  
 BinderCatcher信息表明主线程等待对端进程响应的时间已超过6s，对端进程的进程号是772，IPC线程号是0，表明对端进程Binder线程耗尽，无法分配出IPC线程。
- 
+  
 
-
-
-- 根据进程号找到对端进程信息，找出对端进程所有的IPC线程的堆栈，相同堆栈聚合后确定到对应的根因，最后按对应根因的分析思路继续分析。
-
- 
+- 
+根据进程号找到对端进程信息，找出对端进程所有的IPC线程的堆栈，相同堆栈聚合后确定到对应的根因，最后按对应根因的分析思路继续分析。
+  
 
  
 预防建议
  
 
-- 将同步Binder调用移至子线程，或使用异步接口。
+- 
+将同步Binder调用移至子线程，或使用异步接口。
+  
 
-- 对端是故障应用的进程，建议增加Binder线程池大小，以及优化对端应用响应速度。
+- 
+对端是故障应用的进程，建议增加Binder线程池大小，以及优化对端应用响应速度。
+  
 
  
-
- 
- 
+  
 []()[]()
 #### [h2]同步耗时I/O操作
 
@@ -469,18 +463,20 @@ BinderCatcher信息表明主线程等待对端进程响应的时间已超过6s�
  
 应用主线程在进行同步耗时I/O操作时被阻塞。
  
-
- 
 问题分析思路
  
 
-- 根据堆栈找到进行I/O操作的应用侧业务；
+- 
+根据堆栈找到进行I/O操作的应用侧业务；
+  
 
-- 若应用侧业务栈帧与栈顶之间存在系统侧业务，则可进一步识别出具体的I/O操作（如数据库读写）；
+- 
+若应用侧业务栈帧与栈顶之间存在系统侧业务，则可进一步识别出具体的I/O操作（如数据库读写）；
+  
 
-- 分析hilog日志打印频率，若超过1000行每秒，建议优化日志。
-
- 
+- 
+分析hilog日志打印频率，若超过1000行每秒，建议优化日志。
+  
 
  
 关键字
@@ -494,21 +490,33 @@ ld-musl-aarch64.so.1
 符号：
  
 
-- __stdio_readx
+- 
+__stdio_readx
+  
 
-- __stdio_write
+- 
+__stdio_write
+  
 
-- pread
+- 
+pread
+  
 
-- writev
+- 
+writev
+  
 
-- pread64
+- 
+pread64
+  
 
-- pwrite64
+- 
+pwrite64
+  
 
-- dlopen_impl
-
- 
+- 
+dlopen_impl
+  
 
  
 案例分析
@@ -522,12 +530,12 @@ ld-musl-aarch64.so.1
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
-
-
-证据：主线程堆栈关键栈帧
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
  
-```screen
+证据：主线程堆栈关键栈帧
+  
+```log
 Tid:19502, Name:pfreezeanalysis
 state=R, utime=189, stime=635, priority=-14, nice=-10, clk=100
 #00 pc 00000000001ead94 /system/lib/ld-musl-aarch64.so.1(pread+76)(8c2ca4e308a1de9ed1e6b4ccc14c7443)
@@ -542,24 +550,20 @@ state=R, utime=189, stime=635, priority=-14, nice=-10, clk=100
 #09 at write (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock_io.ts:182:31)
 #10 at anonymous (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock_io.ts:155:26)
 ```
- 
+  
 栈顶表明主线程阻塞在读取操作上，#09栈帧表明I/O操作的业务在write函数中。
- 
+  
 
-
-
-- 分析write函数中操作的具体文件及其大小，通常是文件过大导致主线程读写时阻塞。
-
- 
+- 
+分析write函数中操作的具体文件及其大小，通常是文件过大导致主线程读写时阻塞。
+  
 
  
 预防建议
  
 将耗时I/O操作移至子线程执行，避免主线程被阻塞。
  
-
- 
- 
+  
 []()[]()
 #### [h2]触发长时间GC
 
@@ -567,16 +571,16 @@ state=R, utime=189, stime=635, priority=-14, nice=-10, clk=100
  
 应用主线程业务触发长时间GC操作阻塞。
  
-
- 
 问题分析思路
  
 
-- 根据堆栈找到GC前的应用侧业务；
+- 
+根据堆栈找到GC前的应用侧业务；
+  
 
-- 结合代码分析业务中内存使用情况。
-
- 
+- 
+结合代码分析业务中内存使用情况。
+  
 
  
 关键字
@@ -591,8 +595,6 @@ libark_jsruntime.so
  
 FullGC
  
-
- 
 案例分析
  
 案例：FullGC耗时导致主线程阻塞
@@ -604,12 +606,12 @@ FullGC
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
-
-
-证据：主线程堆栈关键栈帧
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
  
-```screen
+证据：主线程堆栈关键栈帧
+  
+```log
 Tid:22887, Name:pfreezeanalysis
 state=R, utime=628, stime=55, priority=-14, nice=-10, clk=100
 #00 pc 0000000000015890 /system/lib/libprocess.so(trap_handler+1232)
@@ -633,24 +635,20 @@ state=R, utime=628, stime=55, priority=-14, nice=-10, clk=100
 #18 pc 000000000046bce4 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis1Imm8V8V8StwCopy+528)
 #19 at generateMemoryPressure (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:1865:56)
 ```
- 
+  
 关键字FullGC表明主线程阻塞在GC上，#19栈帧表明GC前的业务是generateMemoryPressure。
- 
+  
 
-
-
-- 分析generateMemoryPressure业务中的内存使用情况，通常是频繁创建大数组或复杂对象，导致内存压力升高后触发GC导致主线程阻塞。
-
- 
+- 
+分析generateMemoryPressure业务中的内存使用情况，通常是频繁创建大数组或复杂对象，导致内存压力升高后触发GC导致主线程阻塞。
+  
 
  
 预防建议
  
 减少内存分配，优化数据结构，避免频繁GC。
  
-
- 
- 
+  
 []()[]()
 #### [h2]触发长时间抓取内存快照
 
@@ -658,16 +656,16 @@ state=R, utime=628, stime=55, priority=-14, nice=-10, clk=100
  
 应用主线程OOM触发长时间抓取内存快照导致阻塞。
  
-
- 
 问题分析思路
  
 
-- 查找本次应用冻屏问题对应的OOM日志；
+- 
+查找本次应用冻屏问题对应的OOM日志；
+  
 
-- 分析并解决OOM问题。
-
- 
+- 
+分析并解决OOM问题。
+  
 
  
 关键字
@@ -682,8 +680,6 @@ libark_jsruntime.so
  
 DumpHeapSnapshot
  
-
- 
 案例分析
  
 案例：OOM抓取内存快照耗时导致主线程阻塞
@@ -695,12 +691,12 @@ DumpHeapSnapshot
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
-
-
-证据：主线程堆栈关键栈帧
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
  
-```screen
+证据：主线程堆栈关键栈帧
+  
+```log
 Tid:12892, Name:pfreezeanalysis
 state=R, utime=648, stime=86, priority=-14, nice=-10, clk=100
 #00 pc 0000000000a45b30 /system/lib64/platformsdk/libark_jsruntime.so(4025597d50430dc8ac5e5f0b44678df8)
@@ -720,24 +716,20 @@ state=R, utime=648, stime=86, priority=-14, nice=-10, clk=100
 #14 pc 0000000000e179f4 /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+40)
 #15 pc 000000000046bc74 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis1Imm8V8V8StwCopy+416)
 ```
- 
+  
 堆栈中DumpHeapSnapshot关键字表明应用正在生成堆快照，快照生成耗时导致主线程阻塞。
- 
+  
 
-
-
-- 此类应用冻屏问题是由于发生OOM问题后抓取内存快照耗时导致，需要分析对应的OOM问题。
-
- 
+- 
+此类应用冻屏问题是由于发生OOM问题后抓取内存快照耗时导致，需要分析对应的OOM问题。
+  
 
  
 预防建议
  
 优化内存使用和管理，避免内存超限发生OOM。
  
-
- 
- 
+  
 []()[]()
 #### [h2]执行耗时操作
 
@@ -745,16 +737,16 @@ state=R, utime=648, stime=86, priority=-14, nice=-10, clk=100
  
 应用主线程执行耗时操作导致阻塞。
  
-
- 
 问题分析思路
  
 
-- 根据主线程堆栈找到应用侧的耗时业务；
+- 
+根据主线程堆栈找到应用侧的耗时业务；
+  
 
-- 结合代码分析业务耗时原因。
-
- 
+- 
+结合代码分析业务耗时原因。
+  
 
  
 关键字
@@ -762,19 +754,21 @@ state=R, utime=648, stime=86, priority=-14, nice=-10, clk=100
 关注主线程堆栈中的应用侧业务栈帧：
  
 
-- at开头的栈帧，如下所示：
-```screen
+- 
+at开头的栈帧，如下所示：
+  
+```log
 #13 at triggerBinderInterfaceBlockSync (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:147:43)
 ```
- 
+  
 
-- /data/storage目录下的共享库的栈帧，如下所示：
-```screen
+- 
+/data/storage目录下的共享库的栈帧，如下所示：
+  
+```log
 #01 pc 000000000007a638 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerLongTimeOp(napi_env__*, napi_callback_info__*)+44)(f9377ecb68078186ec50cb9740a6a4c259058746)
 ```
- 
-
- 
+  
 
  
 案例分析
@@ -788,12 +782,12 @@ state=R, utime=648, stime=86, priority=-14, nice=-10, clk=100
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
-
-
-证据1：主线程堆栈关键栈帧
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈。确认一致后，分析堆栈内容。
  
-```screen
+证据1：主线程堆栈关键栈帧
+  
+```log
 Tid:23173, Name:pfreezeanalysis
 state=S, utime=61, stime=45, priority=-14, nice=-10, clk=100
 #00 pc 00000000001ebb00 /system/lib/ld-musl-aarch64.so.1(sleep+64)(8c2ca4e308a1de9ed1e6b4ccc14c7443)
@@ -802,25 +796,19 @@ state=S, utime=61, stime=45, priority=-14, nice=-10, clk=100
 #03 pc 0000000000e179f4 /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+40)
 #04 pc 000000000046b900 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+392)
 ```
- 
+  
 #01栈帧表明存在耗时操作的业务方是libentry.so(TriggerLongTimeOp)，结合代码继续分析。
+  
+
+- 
+开发调试场景下可直接在DevEco Studio中单击libentry.so所在的栈帧跳转到对应代码行；运维场景下使用llvm-addr2line解析找到对应代码行。
  
-
-
-
-- 开发调试场景下可直接在DevEco Studio中单击libentry.so所在的栈帧跳转到对应代码行；运维场景下使用llvm-addr2line解析找到对应代码行。
-
-
 证据2：故障栈帧所在的代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/_i4sL5yZSGuaTAqbn5NwWA/zh-cn_image_0000002673575731.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ZAnDx8h2R-KRhryMpVUnhA/zh-cn_image_0000002807502850.png)
+  
 TriggerLongTimeOp方法中的while循环耗时导致主线程阻塞。
- 
-
-
-
- 
+  
 
  
 预防建议
@@ -828,9 +816,13 @@ TriggerLongTimeOp方法中的while循环耗时导致主线程阻塞。
 应用侧可以优化的方向：
  
 
-- 降低主线程负载，移动部分业务到异步线程；
+- 
+降低主线程负载，移动部分业务到异步线程；
+  
 
-- 降低UI复杂度，使用懒加载方式加载UI，并在用户不可见后释放资源。
+- 
+降低UI复杂度，使用懒加载方式加载UI，并在用户不可见后释放资源。
+  
 
  
 如果应用在后台，可能由于系统资源供给不足导致，可以忽略本次应用冻屏故障。

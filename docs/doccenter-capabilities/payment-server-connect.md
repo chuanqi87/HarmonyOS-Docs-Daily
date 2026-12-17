@@ -10,7 +10,7 @@ Payment Kit服务提供了支付系统相关的一系列API接口。为减少API
     
 可下载[示例代码-服务端](https://gitcode.com/HarmonyOS_Samples/paymentkit-sample-code-serverdemo-java)用以快速完成商户服务器接入。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Lq4ejKTsTbeXDHIovVTOpw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/PnAt3BUXR72JOC2GHvvQnQ/note_3.0-zh-cn.png)      
       
 因业务发展需要，API接口响应、通知回调请求字段可能会发生变动，如开发者自行实现验签逻辑，一定要使用原始的字符串转为Map对象进行验签处理后再转换成自定义的业务对象去使用，以确保验签正常通过。
      
@@ -151,7 +151,7 @@ public class MercPetalPayClient extends PetalPayClient {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/1qO4igQIT76-eBlMahNBNA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/uiP86H79TcSTg_aXBws1Xg/note_3.0-zh-cn.png)         
          
           
 -            
@@ -288,9 +288,15 @@ public CallBackBaseResponse transactionResultNotify(@RequestBody Object callback
      
 处理逻辑：
      
-1、开发者生成SM4对称密钥，用于加密敏感数据内容并作为入参传递给华为支付。
+      
+-        
+开发者生成SM4对称密钥，用于加密敏感数据内容并作为入参传递给华为支付。
+      
+      
+-        
+开发者使用华为支付提供的SM2密钥加密生成的SM4对称密钥并通过[PayMercAuth](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#paymercauth).sessionKey字段传递给华为支付用于解密敏感信息。
+      
      
-2、开发者使用华为支付提供的SM2密钥加密生成的SM4对称密钥并通过[PayMercAuth](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#paymercauth).sessionKey字段传递给华为支付用于解密敏感信息。
      
 本质为SM4对称密钥加密，示例代码如下：
      

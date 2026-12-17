@@ -14,7 +14,7 @@ ohpm update [options] [[<@group>/]<pkg>] ...
 alias: up
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/PI1NxAk5QXq3XazzHpywMw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/LQhX19bbTlq69ctf6wX_7A/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -41,7 +41,7 @@ alias: up
 
 - 默认值：true
 
-- 类型：Boolean
+- 类型：boolean
 
 - 别名：all
 
@@ -69,7 +69,7 @@ alias: up
 
 - 默认值：60000
 
-- 类型：Number
+- 类型：number
 
 - 别名：ft
 
@@ -83,7 +83,7 @@ alias: up
 
 - 默认值：50
 
-- 类型：Number
+- 类型：number
 
 - 别名：mc
 
@@ -97,7 +97,7 @@ alias: up
 
 - 默认值：1
 
-- 类型：Number
+- 类型：number
 
 - 别名：rt
 
@@ -111,7 +111,7 @@ alias: up
 
 - 默认值：1000
 
-- 类型：Number
+- 类型：number
 
 - 别名：ri
 
@@ -125,7 +125,7 @@ alias: up
 
 - 默认值：true
 
-- 类型：Boolean
+- 类型：boolean
 
  
 可以在update命令后面不配置参数、配置--strict_ssl或--strict_ssl true参数时，开启校验HTTPS证书。
@@ -151,7 +151,7 @@ alias: up
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 可以在 update 命令后面配置 --all-modules 参数，表示同步更新所有模块的依赖关系。
@@ -175,7 +175,7 @@ alias: up
 
 - 默认值：true
 
-- 类型：Boolean
+- 类型：boolean
 
  
 可以在 update 命令后面配置 --experimental-concurrently-safe 参数，并发安全地安装依赖。这是一个实验性选项。如无需并发地安装依赖时，配置--no-experimental-concurrently-safe 参数。
@@ -187,7 +187,7 @@ alias: up
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.0.2.636版本开始，可以在 update 命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -199,7 +199,7 @@ alias: up
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -211,7 +211,7 @@ alias: up
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在 update 命令后面配置 --lockfile_stable_order 参数，当oh-package.json5文件未变更时，当前已生成的oh-package-lock.json5各字段内容不变。
@@ -223,7 +223,7 @@ alias: up
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在 update 命令后面配置 --odm_r2_project_root 参数，当存在overrideDependencyMap配置且其配置项对应的配置文件内存在相对路径的依赖配置时，ohpm会基于工程根路径解析来查找这些相对路径，详情参见[odm_r2_project_root](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc#section136621053184912)。
@@ -235,7 +235,7 @@ alias: up
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在 update 命令后面配置 --resolve_conflict_strict 参数，ohpm会按照严格模式处理依赖版本冲突，详情参见[resolve_conflict_strict](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc#section1942983310492)。
@@ -247,7 +247,7 @@ alias: up
 
 - 默认值：true
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在update命令后面配置--resolve_conflict参数，ohpm会自动处理依赖版本冲突，详情参见[resolve_conflict](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc#section368717475562)。

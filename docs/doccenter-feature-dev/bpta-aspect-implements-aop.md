@@ -7,9 +7,9 @@
 []()[]()
 #### 概述
 
-[Aspect](https://gitcode.com/OpenHarmony-ApplicationTPC/aspect)是面向HarmonyOS应用工程的AOP（面向切面编程）插件库，允许开发者在不修改业务核心代码的情况下，对代码进行增强。在实际开发中，开发者可以使用Aspect来模块化实现生命周期函数插桩、事件监听、API调用替换等通用功能。本文主要以实际开发中的各项场景为例，介绍Aspect插件的最佳实践。如需了解如何安装配置与快速上手，可参考Aspect[快速开始](https://gitcode.com/CPF-ApplicationTPC/aspect/blob/master/README_zh.md#快速开始)。
+[Aspect](https://gitcode.com/OpenHarmony-ApplicationTPC/aspect)是面向HarmonyOS应用工程的AOP（面向切面编程）插件库，允许开发者在不修改业务核心代码的情况下，对代码进行增强。在实际开发中，开发者可以使用Aspect来模块化实现生命周期函数插桩、事件监听、API调用替换等通用功能。本文主要以实际开发中的各项场景为例，介绍Aspect插件的最佳实践。如需了解如何安装配置与快速上手，可参考[Aspect](https://gitcode.com/CPF-ApplicationTPC/aspect)快速开始章节。
  
-Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_runtime_core/blob/master/libabckit/README_zh.md)方舟字节码工具库进行了封装，帮助开发者减少对字节码查找和修改细节内容的关注，提高插桩开发效率。其主要功能特性包括：
+Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_runtime_core/tree/master/libabckit)方舟字节码工具库进行了封装，帮助开发者减少对字节码查找和修改细节内容的关注，提高插桩开发效率。其主要功能特性包括：
 
 - 装饰器标记：使用装饰器标记自定义切面类和切面方法，配置插桩任务，实现字节码插桩。
 
@@ -51,7 +51,7 @@ Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_run
 
 开发者要使用Aspect插件对HarmonyOS工程进行插桩，需要进行编写切面类和注册切面类两个步骤。其中切面类的编写会因场景不同而略有差异，本文将在[不同应用场景的切面类开发](#section7558828115214)中详细介绍。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/T5sZ46DHStegOTa20ARtWw/zh-cn_image_0000002583560435.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_mB2SQNnRZOu62w6zOpqVg/zh-cn_image_0000002806948122.png)
  
  
 []()[]()
@@ -200,7 +200,7 @@ struct CompA {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/XS17G-9MRFWB-j7bx1Hwfg/zh-cn_image_0000002553040468.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/-V1U5sYRS9GEA43BlnbUIA/zh-cn_image_0000002807108038.png)
  
 
 - 定义类MyDefinitionAspect，添加装饰器@Aspect将其标记为切面类。
@@ -282,7 +282,7 @@ getLocation(): void {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ZnF9mI79QlGp2bQ0wabUEQ/zh-cn_image_0000002583640531.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/vWgtstClRDuO74LGutZgcA/zh-cn_image_0000002835387787.png)
  
 
 - 定义类MyCallAspect，添加装饰器@Aspect将其标记为切面类。
@@ -368,7 +368,7 @@ getLocationAddress(): void {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/vmYu5QPlRmanJctFLVb6cQ/zh-cn_image_0000002552880850.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/0w2kh1I-ReixPNV_uG6jnA/zh-cn_image_0000002806948120.png)
  
 
 - 定义类MyCallAspect，添加装饰器@Aspect将其标记为切面类。
@@ -376,7 +376,7 @@ getLocationAddress(): void {
 - 在切面类MyCallAspect中定义方法replaceGetLocation()，使用@Replace将其标记为替换插桩切面方法。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/yDs8zTydRvGksWvpE3uQJA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/gbwFNGarR-SL6n0h4mbd2w/caution_3.0-zh-cn.png) 
 
 切面方法的参数和返回类型需要与目标方法保持一致。
  
@@ -400,7 +400,7 @@ getLocationAddress(): void {
  
 代码如下：
  
-```typescript
+```screen
 @Replace({
   insertType: InsertType.CALL,
   scan: {
@@ -417,7 +417,7 @@ static async replaceGetLocation(request?: geoLocationManager.CurrentLocationRequ
   | geoLocationManager.SingleLocationRequest): Promise<geoLocationManager.Location> {
   let logList: string[] = AppStorage.get<Array<string>>('logList') ?? [];
   logList.push(ResourceUtil.getFormatStringWithoutContext($r('app.string.card_location_replace'),
-    TimeUtil.getNowWithHMS(), 31.2304, 121.4737));
+    TimeUtil.getNowWithHMS(), MOCK_LATITUDE, MOCK_LONGITUDE));
   // Return sample data
   return Promise.resolve({
     longitude: 121.4737,
@@ -464,7 +464,7 @@ getLocation(): void {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/O3UE6vDfSgeiadJ6ZVWJ1A/zh-cn_image_0000002583560605.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/46H_hergQ8ed_YQUjtLqew/zh-cn_image_0000002835387789.png)
  
 
 - 定义类MyCallbackAspect，添加装饰器@Aspect将其标记为切面类。
@@ -472,7 +472,7 @@ getLocation(): void {
 - 在切面类MyCallbackAspect中定义方法getAddress()，使用@Replace将其标记为替换插桩切面方法。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/QRhj3gUrTSGsb1VzBYqVSw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/rl_th315SBipKY_v65odAQ/caution_3.0-zh-cn.png) 
 
 切面方法的参数和返回类型需要与目标方法保持一致。
  
@@ -565,7 +565,7 @@ Button($r('app.string.event_onclick'))
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/9zCy4wSgTPGqc1gI5DzMJA/zh-cn_image_0000002552881028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/HFslLtK6Qae1GQH592cZAw/zh-cn_image_0000002806948124.png)
  
 
 - 定义类MyEventCallbackAspect，添加装饰器@Aspect将其标记为切面类。

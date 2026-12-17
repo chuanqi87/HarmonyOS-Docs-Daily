@@ -13,7 +13,7 @@
  
 图 1 新建Napi模块
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/LVhQJcckQmmcVMfVWZkjRA/zh-cn_image_0000002821838461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/nGXkuKUVQ-GZWX7bbGgnow/zh-cn_image_0000002834466637.png)
  
   
 []()[]()
@@ -185,7 +185,7 @@ static napi_value Init(napi_env env, napi_value exports) {
  
 实现效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/_L-9PihpTlq74QMhjrDapA/zh-cn_image_0000002821758463.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/8a9hzgrSRnmp7B52KhBU6A/zh-cn_image_0000002806146884.png)
  
   
 []()[]()
@@ -304,7 +304,7 @@ napi_create_object_with_named_properties()：负责构造需要返回的object�
  
 实现效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/cAe8zDPWRkexy7t3ru-Q6w/zh-cn_image_0000002793038526.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/2b10Ggt8TEqnwtwrSBxr1w/zh-cn_image_0000002834386645.png)
  
   
 []()[]()
@@ -417,7 +417,7 @@ static std::string Value2String(napi_env env, napi_value value) {
   
 napi_get_value_string_utf8()：负责将napi_value数据解析为string。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/GwfV90-TT5uCrRLJsyPc2w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/niyt6I5eQR24Kfuh5ihdQA/note_3.0-zh-cn.png) 
  
 此处stringSize需要+1，这是因为napi_value是一个C的结构体指针，C语言的字符串实际上是使用空字符 \0 结尾的一维字符数组。而napi_get_value_string_utf8返回的stringSize，其长度不含结尾的\0。为了保证写入valueString的内容包含结尾的\0，所以需要+1。
   
@@ -466,7 +466,7 @@ napi_create_string_utf8()：负责将string类型数据转换为napi_value类型
 
 - 
 将C++侧返回的string重新反序列化为hashMap。
-    
+     
 ```ts
 // entry/src/main/ets/pages/HashMapPage.ets
 let receiveObj: object = JSON.parse(receiveStr);
@@ -482,7 +482,7 @@ JSON.parse()：此函数只能将string反序列化为object，因此还需额�
  
 实现效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Emi93hEjTe6uUH1ydE8SNg/zh-cn_image_0000002792878556.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/OOm2iPkNQ1eqCDrwx0GWcw/zh-cn_image_0000002805986956.png)
  
   
 []()[]()
@@ -492,7 +492,7 @@ JSON.parse()：此函数只能将string反序列化为object，因此还需额�
  
 除本文介绍的方法外，也可通过readPixelsToBuffer将其转换为Uint8Array类型，进行处理。此方案可以参考[arrayBuffer类型数据交互](#arraybuffer类型数据交互)，本文不作介绍。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/zqueyIAPRHWIPvbmyLUiEw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/uGUW9r9ZQdab3HUOPMk0vA/note_3.0-zh-cn.png) 
  
 在进行应用开发之前，开发者需要打开native工程的src/main/cpp/CMakeLists.txt，在target_link_libraries依赖中添加image的libpixelmap_ndk.z.so
   
@@ -576,7 +576,7 @@ OH_PixelMap_SetOpacity()：负责修改NativePixelMap中的不透明度。
   
 其他诸如旋转、缩放等操作可以参考[位图操作（使用Image处理PixelMap数据）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-pixelmap-operation-native)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/qzOKWDUbQrqygs7942JTDg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/NdWGlhlZQQq_2NmgI4pjNQ/note_3.0-zh-cn.png) 
  
 输入的TSPixelMap与生成的NativePixelMap共享内存空间，因此直接调用相关方法修改NativePixelMap对象，即可同步影响TSPixelMap对象。所以此处无需回传数据。
   
@@ -620,7 +620,7 @@ if (this.pixelMap) {
  
 实现效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/W1MprF5vR5Cz9AVYoDP2VQ/zh-cn_image_0000002821838463.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/l3ml0zhFRXOZGaJfDdDHyQ/zh-cn_image_0000002834466639.png)
  
   
 []()[]()
@@ -732,7 +732,7 @@ value2String、string2value()：负责napi_value与string类型之间的相互�
  
 实现效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/63sRe-ZyS-CO7vEXPFD9Kw/zh-cn_image_0000002821758465.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/ENbIhkTdTUq3aQKb0tQE0w/zh-cn_image_0000002806146886.png)
  
   
 []()[]()
@@ -763,7 +763,7 @@ export class SampleClassNapi2Ts {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/TKRXYRKBSeqskaz4eS3Mag/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/DimiLrSKQyWUhQpazp-xoA/note_3.0-zh-cn.png) 
  
 此处需要使用get和set关键字定义访问器，不能直接引用、修改属性。
   
@@ -836,7 +836,7 @@ string2value()：负责将obj->hintStr转换为napi_value，作为输出。此�
   
 ArkTS侧调用hintStr的值的时候，需要调用此函数，从而获得C++侧的hintStr的值。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/CWdofUH0Se2XpIigOBlofw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/2H3xsLe7Sz6o2NEb4Ev57Q/note_3.0-zh-cn.png) 
  
 初始化阶段的访问器，napi_unwrap后获得的c_class_obj可能为空指针，所以必须验空。下同。
   
@@ -975,7 +975,7 @@ EXTERN_C_END
  
 实现效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/2DYbYnb_TSS-KMoMrUU6eQ/zh-cn_image_0000002793038528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/R9sZW1SLRI-BeXfMS0rd_g/zh-cn_image_0000002834386647.png)
  
   
 []()[]()

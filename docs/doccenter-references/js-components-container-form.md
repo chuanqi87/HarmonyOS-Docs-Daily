@@ -4,7 +4,7 @@
 # form
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/rwn-_Oy6RD2gVyt2A7ViTA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/R1V-OEaRTv-MTJ07AGfabw/note_3.0-zh-cn.png) 
  
 从API version 6开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -102,4 +102,4 @@ export default{
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/iRc5je6VQmyNVEtUCCbdzA/zh-cn_image_0000002821839389.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/JTyTQ03pQdKE1KRR4r6vwQ/zh-cn_image_0000002834467551.gif)

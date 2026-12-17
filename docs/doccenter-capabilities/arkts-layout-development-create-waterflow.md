@@ -8,7 +8,7 @@
     
 ArkUI提供了WaterFlow容器组件，用于构建瀑布流布局。WaterFlow组件支持条件渲染、循环渲染和懒加载等方式生成子组件。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/FkSlNGSkRxK5RtnL7QXlnQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/VaqZQy0mRhy_Oa6ALtIvow/note_3.0-zh-cn.png)      
       
 本文仅展示关键代码片段，可运行的完整代码请参考[WaterFlow示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow#示例)。
      
@@ -21,11 +21,11 @@ ArkUI提供了WaterFlow容器组件，用于构建瀑布流布局。WaterFlow组
      
 在瀑布流的纵向布局中，第一行的子节点按从左到右顺序排列，从第二行开始，每个子节点将放置在当前总高度最小的列。如果多个列的总高度相同，则按照从左到右的顺序填充。如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Bc8zhKOySomyltvowUROjg/zh-cn_image_0000002793036542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/UtEs5WpFRaiOGG-7bX9GOw/zh-cn_image_0000002806144888.png)
      
 在瀑布流的横向布局中，每个子节点都会放置在当前总宽度最小的行。若多行总宽度相同，则按照从上到下的顺序进行填充。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/G8y5S9rjTKiEtA-Of6e_-g/zh-cn_image_0000002792876602.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/7m5j92EjR9S0WDjSDNp7kA/zh-cn_image_0000002834384673.png)
     
     
      []()[]()     
@@ -91,7 +91,7 @@ build() {
      
 由于在瀑布流布局中，各子节点的高度不一致，下面的节点位置依赖于上面的节点，所以重新加载所有数据会触发整个瀑布流重新计算布局，可能会导致卡顿。在数据末尾增加数据后，应使用[onDataAdd](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach#ondataadd8)通知，以使瀑布流能够识别新增数据并继续加载，同时避免对已有数据进行重复处理。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/GPRw0YojT1uPChUXwAoAwA/zh-cn_image_0000002821836507.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/zrkM3iGXQZmflgHVjDOyXQ/zh-cn_image_0000002805984980.gif)
     
     
      []()[]()     
@@ -138,7 +138,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/d26u2kjRSMGzhA8dVyuT-w/zh-cn_image_0000002821756509.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/AJx2xigwQsCFxL0kPCiM6A/zh-cn_image_0000002834464667.gif)
     
     
      []()[]()     
@@ -226,7 +226,7 @@ export struct WaterFlowDynamicSwitchover {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/lHnDr53LQNmr-NlQ4pI4lw/zh-cn_image_0000002793036572.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/U_tWFiJ7Qkm0m7nn_0uHVA/zh-cn_image_0000002806144918.gif)
     
     
      []()[]()     
@@ -234,7 +234,7 @@ export struct WaterFlowDynamicSwitchover {
      
 许多应用界面在瀑布流上方包含其他内容，这类场景可通过在Scroll或List内部嵌套WaterFlow来实现。类似下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/gaCYH3QlSkecS44Hhp0Qxw/zh-cn_image_0000002792876604.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/rrAkMH_HRDCI3MUUIRptBA/zh-cn_image_0000002834384675.png)
      
 如果能够将不同部分的子节点整合到一个数据源中，那么通过设置[WaterFlowSections](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow#waterflowsections12)，可以在一个 WaterFlow 容器内实现混合布局。与嵌套滚动相比，这种方法可以简化滚动事件处理等应用逻辑。
      
@@ -347,7 +347,7 @@ export struct WaterFlowGroupingMixing {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/oFz69SLXSue-vI2sVpjLeA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/gCpFuc1NQLq92TuP1pHnIg/note_3.0-zh-cn.png)       
        
 使用分组混合布局时不支持单独设置footer，可以使用最后一个分组作为尾部组件。
        

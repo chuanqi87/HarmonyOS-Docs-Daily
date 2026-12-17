@@ -297,7 +297,7 @@ struct Index {
      
 requestPayment(context: common.UIAbilityContext, orderStr: string, callback: AsyncCallback<void>): void
      
-该方法提供基础支付、支付并签约等功能，调用该方法前请确保网络已连接，调用该方法后会拉起Payment Kit收银台，支付完成后使用callback异步回调。
+该方法提供基础支付、支付并签约等功能，调用该方法前请确保网络已连接，调用该方法后会拉起Payment Kit收银台，支付完成后使用AsyncCallback异步回调。
      
 模型约束： 此接口仅可在Stage模型下使用。
      
@@ -496,7 +496,7 @@ struct Index {
      
 requestContract(context: common.UIAbilityContext, contractStr: string, callback: AsyncCallback<void>): void
      
-该方法提供签约功能，调用该方法前请确保网络已连接，调用该方法后会拉起Payment Kit签约收银台，签约完成后使用callback异步回调。
+该方法提供签约功能，调用该方法前请确保网络已连接，调用该方法后会拉起Payment Kit签约收银台，签约完成后使用AsyncCallback异步回调。
      
 模型约束： 此接口仅可在Stage模型下使用。
      

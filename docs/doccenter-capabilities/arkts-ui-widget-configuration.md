@@ -6,7 +6,7 @@
     
 卡片相关的配置文件包括[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability)配置和卡片配置。如果是[独立卡片包](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-creation#方式二独立包方式创建卡片)，还会包含[独立卡片包配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#独立卡片包配置)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/VKpc7w39Te6R3oL65AQjnA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/5jwn0EkNRTGR5b6cB-z1Mg/note_3.0-zh-cn.png)      
       
        
 - 卡片五元组是确认卡片唯一的要素信息。五元组分别为bundleName、moduleName、abilityName、formName、formDimension。其中bundleName是[app.json5配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)中bundleName配置项、moduleName是[module.json5配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#配置文件标签)中的name配置项、abilityName是[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)中的name配置项、formName是[配置文件字段说明](#配置文件字段说明)中的name配置项、formDimension对应的是[配置文件字段说明](#配置文件字段说明)中的supportDimensions配置项。
@@ -106,7 +106,7 @@
         
           | displayName          | 表示卡片的展示名称。主要在卡片管理页面显示，对应卡片预览下[卡片管理页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/formkit-overview#卡片使用场景)中的"cardName"，用于展示卡片信息，建议能够体现卡片的核心功能或用途。支持字符串或字符串资源索引，建议使用字符串资源索引方式声明，以支持完整多语言能力。字符串最小长度为1字节，最大长度为30字节。          | 字符串          | 否        
         
-          | description          | 表示卡片的描述。用于在卡片管理页面展示卡片功能描述，对应卡片预览下[卡片管理页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/formkit-overview#卡片使用场景)中的"This is a service widget."。支持字符串或字符串资源索引，建议使用字符串资源索引方式声明，以支持完整多语言能力。字符串最大长度为255字节。          | 字符串          | 可缺省，缺省时显示宿主应用的label值。        
+          | description          | 表示卡片的描述。用于在卡片管理页面展示卡片功能描述，对应卡片预览下[卡片管理页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/formkit-overview#卡片使用场景)中的"This is a service widget."。支持字符串或字符串资源索引，建议使用字符串资源索引方式声明，以支持完整多语言能力。字符串最大长度为255字节。          | 字符串          | 可缺省，缺省时description值为空，在卡片管理页上显示宿主应用的label值。        
         
           | src          | 表示卡片对应的UI代码的完整路径。当为ArkTS卡片时，完整路径需要包含卡片文件的后缀，如："./ets/widget/pages/WidgetCard.ets"。当为JS卡片时，完整路径无需包含卡片文件的后缀，如："./js/widget/pages/WidgetCard"。          | 字符串          | 否        
         

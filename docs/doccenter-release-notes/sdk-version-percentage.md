@@ -4,9 +4,9 @@
 # 存量设备API版本使用数量参考
  
 
-截止2026年11月15日，HarmonyOS设备各API版本使用量占比如下，开发者可根据占比来为应用合理定义需要兼容的API版本。
+截止2026年12月1日，HarmonyOS设备各API版本使用量占比如下，开发者可根据占比来为应用合理定义需要兼容的API版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/tfl7OFsZQDWnGC7aTHE9pg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-Vm48xdDSi2JNyBgykD__Q/note_3.0-zh-cn.png) 
 
 本数据约15天进行一次更新。
  
@@ -27,7 +27,7 @@ API版本
    | 
 26.0.0
    | 
-82.21%
+89.20%
   
  
  | 
@@ -35,7 +35,7 @@ API版本
    | 
 6.1.1(24)
    | 
-12.87%
+6.30%
   
  
  | 
@@ -43,7 +43,7 @@ API版本
    | 
 6.1.0(23)
    | 
-3.36%
+3.05%
   
  
  | 
@@ -51,7 +51,7 @@ API版本
    | 
 6.0.2(22)
    | 
-1.04%
+0.96%
   
  
  | 
@@ -59,7 +59,7 @@ API版本
    | 
 6.0.1(21)
    | 
-0.28%
+0.29%
   
  
  | 
@@ -75,7 +75,7 @@ API版本
    | 
 5.1.1(19)
    | 
-0.05%
+0.04%
   
  
  | 
@@ -83,7 +83,7 @@ API版本
    | 
 5.1.0(18)
    | 
-0.04%
+0.02%
   
  
  | 
@@ -91,7 +91,7 @@ API版本
    | 
 5.0.5(17)
    | 
-0.13%
+0.12%
   
  
  | 

@@ -25,7 +25,7 @@
 - [开启“高对比度文字”时应用文字显示模糊](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0006)
  
  
-- [ArkUI-List组件滑动与展示问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0007)
+- [ArkUI列表滚动展示与滑动故障排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0007)
  
  
 - [router参数传递和接收示例](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0008)

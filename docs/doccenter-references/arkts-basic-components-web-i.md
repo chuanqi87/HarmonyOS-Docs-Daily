@@ -4,7 +4,7 @@
 # Interfaces（其他）
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/_eofVhlwTjqHpYmzzhBlow/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/UFKGaj4XSOeIGLYgCyIBSQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -45,6 +45,8 @@ src不能通过状态变量（例如：@State）动态更改地址，如需更�
 默认值：false。
           
 传入undefined或null时为false。
+          
+注：在可穿戴设备上，该参数不生效。即便显式传入true，系统实际创建的仍为非隐私模式的webview。
                  
         
           | sharedRenderProcessToken12+          | string          | 否          | 是          |           
@@ -118,11 +120,11 @@ true表示应用内多个Web实例的音频独占，false表示不独占。
           
 3.如果模糊匹配网址，可以使用“ * ”通配符替代，如"https://*.example.com"。不允许使用"x. * .y.com"、" * foobar.com"等。
           
-4.如果来源是ip地址，则使用规则2。
+4.如果来源是IP地址，则使用规则2。
           
 5.对于http/https以外的协议（自定义协议），不支持使用精确匹配和模糊匹配，且必须以://结尾，例如"resource://"。
           
-6.一组scriptRule中，如果其中一条不满足以上规则，则整组scriptRule都不生效。
+6.一组scriptRules中，如果其中一条不满足以上规则，则整组scriptRules都不生效。
                  
         
           | urlRegexRules23+          | Array<[UrlRegexRule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-i#urlregexrule23)>          | 否          | 是          |           
@@ -227,7 +229,7 @@ true表示改变视频图层的层级，覆盖网页内容。false表示保持�
      
 自定义菜单扩展项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/aGdBg4RaRqeOvwvMVYzFxA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/3WK3x9oiRI2XHQDgHroJWQ/note_3.0-zh-cn.png)       
        
 从API version 12开始支持，从API version 20开始废弃。建议使用[editMenuOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#editmenuoptions12)替代。
       
@@ -251,7 +253,7 @@ true表示改变视频图层的层级，覆盖网页内容。false表示保持�
      []()[]()     
 #### AdsBlockedDetails12+
      
-发生广告拦截时，广告资源信息。
+发生广告过滤时，广告资源信息。
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -757,7 +759,7 @@ true表示当次页内查找操作结束，false表示未结束。
      []()[]()     
 #### OnSslErrorEventReceiveEvent12+
      
-定义网页收到SSL错误时触发的回调信息，包括错误码和证书链。适用于需要处理SSL错误的场景，提升安全异常的监控和处理能力。
+定义网页收到SSL错误时触发的回调信息，包括错误原因和证书链。适用于需要处理SSL错误的场景，提升安全异常的监控和处理能力。
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -767,7 +769,7 @@ true表示当次页内查找操作结束，false表示未结束。
                       
           | handler          | [SslErrorHandler](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-sslerrorhandler)          | 否          | 否          | 通知Web组件用户操作行为。        
         
-          | error          | [SslError](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-e#sslerror9)          | 否          | 否          | 错误码。        
+          | error          | [SslError](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-e#sslerror9)          | 否          | 否          | 错误原因。        
         
           | certChainData15+          | Array<Uint8Array>          | 否          | 是          | 证书链数据。        
              
@@ -787,7 +789,7 @@ true表示当次页内查找操作结束，false表示未结束。
                       
           | handler          | [SslErrorHandler](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-sslerrorhandler)          | 否          | 否          | 通知Web组件用户操作行为。        
         
-          | error          | [SslError](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-e#sslerror9)          | 否          | 否          | 错误码。        
+          | error          | [SslError](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-e#sslerror9)          | 否          | 否          | 错误原因。        
         
           | url          | string          | 否          | 否          | url地址。        
         
@@ -802,9 +804,9 @@ true表示致命错误，false表示非致命错误。
                  
         
           | isMainFrame          | boolean          | 否          | 否          |           
-是否是主资源。
+是否是主frame。
           
-true表示主资源，false表示非主资源。
+true表示主frame，false表示非主frame。
                  
         
           | certChainData20+          | Array<Uint8Array>          | 否          | 是          | 证书链数据。        
@@ -1255,7 +1257,7 @@ true表示可见，false表示不可见。
      []()[]()     
 #### LoadCommittedDetails11+
      
-提供已提交跳转的网页详细信息，包括是否主文档、导航类型等。适用于需要监控页面导航行为的场景，提升导航状态管理的准确性和用户体验。
+提供已提交跳转的网页详细信息，包括是否主frame、导航类型等。适用于需要监控页面导航行为的场景，提升导航状态管理的准确性和用户体验。
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -1264,9 +1266,9 @@ true表示可见，false表示不可见。
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
           | isMainFrame          | boolean          | 否          | 否          |           
-是否是主文档。
+是否是主frame。
           
-true表示主文档，false表示非主文档。
+true表示主frame，false表示非主frame。
                  
         
           | isSameDocument          | boolean          | 否          | 否          |           

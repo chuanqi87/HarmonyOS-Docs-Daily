@@ -30,7 +30,7 @@
 },
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/0zgFCAyHQ8-LqV_lnWhX5g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/26waF-hsS5ux2wkRoJvK1w/note_3.0-zh-cn.png) 
 
 当配置项"hvigor.pool.maxSize"和"ohos.arkCompile.maxSize"的值改小，"hvigor.enableMemoryCache"改为false后，可能会导致编译时长增加，请耐心等待。
  
@@ -42,7 +42,7 @@
 - 如果以上修改没有取得明显的效果，可以使用非并行的模式来执行编译。
 
 - 在菜单栏点击“File > Settings（macOS为DevEco Studio > Preferences/Settings） > Build, Execution, Deployment > Build Tools > Hvigor”，取消勾选“Execute tasks in parallel mode (may require larger heap size)”。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/oohoANeUSju_rpOo5fns5w/zh-cn_image_0000002808766841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/P9y9dxNaRDS7eITKIo20lQ/zh-cn_image_0000002821823605.png)
  
 
 - 流水线场景中，在命令行最后增加  --no-parallel，示例：
@@ -54,7 +54,7 @@ hvigorw assembleHap --no-parallel
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/749cNB8IThOE3AUle29nQA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ZMdAZEyqRy6wSpvLX19I3Q/note_3.0-zh-cn.png) 
 
 使用非并行模式编译，内存占用会减少，但可能会导致编译时长增加，请耐心等待。
  
@@ -95,7 +95,7 @@ export default {
 - 确保XXX是当前的HvigorNode里存在的任务。
 假设是entry模块的hvigorfile.ts中的代码导致的问题，XXX的有效值就是下图中的“default@SignHap”、“default@CollectDebugSymbol”、“assembleHap”等值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/EC7WKPKsQp6K3v7eLxQkvA/zh-cn_image_0000002808766873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Kp1RqBkbQBm0JTydmIr84A/zh-cn_image_0000002793023654.png)
  
 
 - 确保getTaskByName的使用位置是在[Hvigor的配置阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)及之后的生命周期里，包括beforeNodeEvaluate、afterNodeEvaluate、nodesEvaluated、taskGraphResolved、buildFinished。
@@ -239,7 +239,7 @@ class w {
  
 确认堆栈内容是否如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/yoyrsk3UT2eKOB1dKlFGwg/zh-cn_image_0000002808886935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/GgmATNsOT327VwsNEEATOA/zh-cn_image_0000002821743559.png)
  
 处理措施
  
@@ -273,7 +273,7 @@ class w {
  
 问题原因是构建时存在不同版本的同名so文件。比如将har模块产物里的so文件拷贝到entry模块的libs目录下，这时har模块里有一个libhar.so，entry模块里也有一个libhar.so，再配置entry依赖har，构建entry就会出现报错。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/tGsMYe_xQ8mtk1TrigUJBA/zh-cn_image_0000002779567282.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/gV1tcecwRHGc1Dg3PbWg5g/zh-cn_image_0000002793023650.png)
  
 解决措施
  
@@ -283,7 +283,7 @@ class w {
  
 基于上面的例子，可以在entry的build-profile.json5中添加配置select选中har模块中的so文件，package选中包名为“har”的模块, include选中“libhar.so”文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/R0LJKfuoQzyYrhq1eASaxg/zh-cn_image_0000002779407286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Fg3ppN3lQ-W78XUtxyFGPg/zh-cn_image_0000002821823555.png)
  
  
 []()[]()
@@ -364,13 +364,13 @@ Stage模板工程编译引用native文件（.so）提示“Cannot find module XX
  
 
 - 在对应cpp目录下新建types/libxxx目录，并在该目录下新增index.d.ts用于声明native的类型符号；新增oh-package.json5配置文件用于校验工具的模块查询。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/R9CVfFk-SqeYcEORndkh0w/zh-cn_image_0000002779567288.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/mI36kGEJSW2C8KrtnlL68A/zh-cn_image_0000002821823595.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/vDNwJPvFSc-KfN1Gn4DtUA/zh-cn_image_0000002808766859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/vFjg-E4kQ3mg1sngKmPbHA/zh-cn_image_0000002821743557.png)
  
 
 - 在native引用的模块内的oh-package.json5中添加native模块的本地依赖，并根据提示点击Sync Now同步工程，下图以entry模块引用native模块为例。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/COniZNHHT4aYHN2sjhCIfQ/zh-cn_image_0000002779407268.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/HgXninEHRqecDK1M-63RAQ/zh-cn_image_0000002792863688.png)
  
 
  
@@ -382,7 +382,7 @@ Stage模板工程编译引用native文件（.so）提示“Cannot find module XX
  
 引用三方包，构建失败，提示“Cannot find module 'xxx' or its corresponding type declarations”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/pb96Nwh5QFexYtyGgdmeAw/zh-cn_image_0000002779567284.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/SuLCp1h0TReQXcC_6BrYYA/zh-cn_image_0000002792863664.png)
  
 处理措施
  
@@ -396,17 +396,17 @@ Stage模板工程编译引用native文件（.so）提示“Cannot find module XX
  
 例如：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/qm1KgqI1RV-dlq-J05BBnQ/zh-cn_image_0000002808886937.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Gyws6BHrTKyyvzBDHl-z2g/zh-cn_image_0000002792863654.png)
  
 代码中这样引用会找不到模块，导致报错。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/dum29PkIRh-e0p-OvgVKVw/zh-cn_image_0000002779407298.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/NMDFvnNdT8C9j2YI26x-CQ/zh-cn_image_0000002793023640.png)
  
 处理措施
  
 修改引用方式，改为推荐的引用方式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/blDRRmCcSqOyi9bUQB3UWQ/zh-cn_image_0000002808766829.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/Qom9OlcOT1-xbfhPnHa_nQ/zh-cn_image_0000002792863680.png)
  
 
 - 场景四：
@@ -414,13 +414,13 @@ Stage模板工程编译引用native文件（.so）提示“Cannot find module XX
  
 被引用模块oh_package.json5配置有误，执行了ohpm install 并且成功地安装了依赖，但是还报错模块找不到。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/NSkMOIIrSLOwIRSpQU-JyQ/zh-cn_image_0000002808886919.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/0iNnv1aXTQuJGo5g7v-CPw/zh-cn_image_0000002821823611.png)
  
 被引用模块的oh_package.json5中配置了错误的types字段。
  
 该字段优先于main字段。如果types字段配置的不存在，就会报错模块找不到。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/7NJY4yy1SZSgQ70q_qef2A/zh-cn_image_0000002808886947.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/UbeVC1a-Tg-3E5-X2qe9DQ/zh-cn_image_0000002792863656.png)
  
 
  
@@ -462,7 +462,7 @@ oh_package.json5中dependencies中引入模块的名称和实际使用时import�
  
 Stage模板工程编译构建失败，提示“Cannot find module '@bundle:rollup_plugin_ignore_empty_module_placeholder' or its corresponding type declarations”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Y24czxh4SiuGWtGa0_kcQA/zh-cn_image_0000002808766867.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/zBP3PC9ZTQ-WF485dF5kRw/zh-cn_image_0000002821823609.png)
  
 解决措施
  
@@ -470,11 +470,11 @@ Stage模板工程编译构建失败，提示“Cannot find module '@bundle:rollu
  
 
 - 通过在build目录中搜索'rollup_plugin_ignore_empty_module_placeholder'，找到报错的中间文件，并根据中间文件找到对应工程文件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/j2Y3TtsFSDSeF7fo_B0ewA/zh-cn_image_0000002779567256.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/WFdzMuirS4iKtu1n9z09AQ/zh-cn_image_0000002793023636.png)
  
 在输入栏中输入rollup_plugin_ignore_empty_module_placeholder，找到问题模块的中间文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ZgkQ2LBKRHWKFmaU0sql4g/zh-cn_image_0000002808886953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/WdiRRbv6Qbagylnl7Digzw/zh-cn_image_0000002821823587.png)
  
 
 
@@ -484,13 +484,13 @@ Stage模板工程编译构建失败，提示“Cannot find module '@bundle:rollu
 export type {T} from './type';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/zGSC54kLRrCTb3dBws0Zhg/zh-cn_image_0000002779567286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/R9SUizt4QYqWwxTVMI3h1Q/zh-cn_image_0000002793023662.png)
  
 
 
 
 - 同时排查是否从d.ts/d.ets中引用值类型符号，禁止在声明文件中声明值变量。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/JJZP6shISBaOPR3JMSh8EQ/zh-cn_image_0000002808886921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/LuF_1OnQQZ-TmeaakS2aKA/zh-cn_image_0000002821823597.png)
  
 
  
@@ -506,16 +506,16 @@ export type {T} from './type';
  
 三方包在配置依赖时，配置到devDependencies，源码中又有引用依赖中的API时，编译失败。如以下示例：三方包@hms-security/ucs-appauth将依赖@network/gr配置在devDependencies中，源码中使用了@network/grs的API时，编译失败，提示“ERROR: ArkTS:ERROR Failed to get a resolved OhmUrl by filepath xxx”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/syG_4RoWShCUCGIs4njR4g/zh-cn_image_0000002808886925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/7y8ZHaQFROSp4aCwPvD0hQ/zh-cn_image_0000002793023668.png)
  
 问题确认
 
 - 进入上面报黄色的源码文件中，可以看到依赖有红色告警信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/mtinUfg8T0C4nS1N50tT1w/zh-cn_image_0000002779567262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ii4sMLSgSNOMjFoDKiuGJw/zh-cn_image_0000002821823601.png)
  
 
 - 进入包下的oh-package.json5文件，查看依赖配置为devDependencies。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/t31MOTNIS8CCSgYCCdXI8Q/zh-cn_image_0000002779407308.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/TxFkJaOwQhyht_0j04CxAw/zh-cn_image_0000002821823591.png)
  
 
  
@@ -536,7 +536,7 @@ export type {T} from './type';
  
 DevEco Studio编译失败，提示“ERROR: ArkTS:ERROR Failed to get a resolved OhmUrl by filepath xxx”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/WIm68HvqT3KuAlkOFHZvwA/zh-cn_image_0000002808766835.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/peuepAE-RruV-Hqa3_zkfg/zh-cn_image_0000002821743573.png)
  
 问题确认
  
@@ -552,9 +552,9 @@ DevEco Studio编译失败，提示“ERROR: ArkTS:ERROR Failed to get a resolved
  
 工程A以相对路径引用了工程B的模块，这种引用会导致报错。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ofUGiOPrTG6PZ_hd5xLh3Q/zh-cn_image_0000002808766839.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/CzW8KuIeT6Sm5eZZ25BJ2w/zh-cn_image_0000002821743569.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/2pCw8Jh1TKGUaAMtfyk0vg/zh-cn_image_0000002808886913.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/qBl-l7gwR8iIzzE00q2-YA/zh-cn_image_0000002808886951.png)处理措施
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/aEzmVTkqS_SjtAAciY06kw/zh-cn_image_0000002821823583.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/cd0VgZ1aR5OaHezdqC-dtQ/zh-cn_image_0000002793023634.png)处理措施
  
 
 - 把工程B这种的har转至工程A里，作为A的一个模块引用。
@@ -580,7 +580,7 @@ DevEco Studio编译失败，提示“Error Message: Failed to get a resolved Ohm
  
 DevEco Studio编译失败，提示“Failed to get a resolved OhmUrl for 'xxx' imported by 'yyy'”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Ugz0SKGlQbOHTdNbWUdZog/zh-cn_image_0000002779567250.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/_monCr9FTdCoHWYapj1ESQ/zh-cn_image_0000002793023658.png)
  
 问题确认
  
@@ -594,7 +594,7 @@ DevEco Studio编译失败，提示“Failed to get a resolved OhmUrl for 'xxx' i
  
 
 - 将xxx依赖配置到yyy模块oh_package.json5的dependencies中。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/TXGulCjPT2-_7NnD65qOBQ/zh-cn_image_0000002808766871.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/86CwuHmZQE-75aa2Pt51qA/zh-cn_image_0000002821743599.png)
  
 
 - 将yyy模块改为非字节码har，在模块级build-profile.json5文件中添加byteCodeHar字段并设置为false。
@@ -612,7 +612,7 @@ DevEco Studio编译失败，提示“Failed to get a resolved OhmUrl for 'xxx' i
 - 场景六：
 请确认当前使用的DevEco Studio和SDK版本是配套的，点击菜单栏Help > About DevEco Studio，Help > About HarmonyOS SDK分别查看配套的DevEco Studio和SDK版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/V4qID7Z4RWaaYBH81QWvew/zh-cn_image_0000002779567266.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/UUHtM3MYRre_2t_qVqTt5Q/zh-cn_image_0000002821823615.png)
  
 
  
@@ -626,7 +626,7 @@ DevEco Studio编译失败，提示“Failed to get a resolved OhmUrl for 'xxx' i
  
 使用了自定义参数BuildProfile，编译态无异常但编译构建失败，提示“Property xxx does not exist on type 'typeof BuildProfile'.”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/YlBjoXnET7mzvGJWJSxNfA/zh-cn_image_0000002808766861.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/5GIeXXiGQ9ObkWlT8FoWIQ/zh-cn_image_0000002821743589.png)
  
 
  
@@ -704,7 +704,7 @@ DevEco Studio编译失败，提示“Failed to get a resolved OhmUrl for 'xxx' i
  
 使用了自定义参数BuildProfile并且编译器标红且构建失败，提示“Property xxx does not exist on type 'typeof BuildProfile'.”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/TEyXUViGT-ayDFF3gkr7og/zh-cn_image_0000002808886931.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/kgWFqqdVQ7ORix-U1jEuUA/zh-cn_image_0000002821743563.png)
  
 处理措施
  
@@ -712,21 +712,21 @@ DevEco Studio编译失败，提示“Failed to get a resolved OhmUrl for 'xxx' i
  
  
 []()[]()
-#### CPP编译报错"A 'undefined symbol' error has occurred"
+#### CPP编译报错“A 'undefined symbol' error has occurred”
 
 问题现象
  
-在编译HarmonyOS C++ 项目时，报错提示"A 'undefined symbol' error has occurred"。
+在编译HarmonyOS C++项目时，报错提示“A 'undefined symbol' error has occurred”。
  
 解决措施
  
-"undefined symbol"错误通常表示链接器找不到特定符号的定义。这通常是因为源文件没有正确编译或链接，或者因为缺少必要的库文件。以下是如何定位和解决这个问题的步骤：
+“undefined symbol”错误通常表示链接器找不到特定符号的定义。这通常是因为源文件没有正确编译或链接，或者因为缺少必要的库文件。以下是如何定位和解决这个问题的步骤：
  
-1. 确保所有源文件都已包含在 CMake 构建中。
+
+- 确保所有源文件都已包含在CMake构建中。
+首先，检查您的CMakeLists.txt文件，确保所有相关的源文件都已包含在项目中。
  
-首先，检查您的 CMakeLists.txt 文件，确保所有相关的源文件都已包含在项目中。
- 
-示例 CMakeLists.txt
+示例CMakeLists.txt
 ```txt
 cmake_minimum_required(VERSION 3.10) 
 project(MyProject)  
@@ -738,9 +738,9 @@ add_library(myProgram SHARED main.cpp myLibrary.cpp)
 ```
  
  
-2. 确认源文件的符号定义。
- 
-确保在所有相关的源文件中正确定义了符号。例如，检查 myLibrary.cpp 是否包含 myFunction 的定义：
+
+- 确认源文件的符号定义。
+确保在所有相关的源文件中正确定义了符号。例如，检查myLibrary.cpp是否包含myFunction的定义：
  
 myLibrary.cpp
  
@@ -760,12 +760,12 @@ void myFunction();
 #endif 
 ```
  
-3. 检查编译和链接顺序。
+
+- 检查编译和链接顺序。
+确保所有源文件和库文件按照正确的顺序进行编译和链接。CMake和Ninja通常会处理这个问题，但在手动编译时可能会出现问题。
  
-确保所有源文件和库文件按照正确的顺序进行编译和链接。CMake 和 Ninja 通常会处理这个问题，但在手动编译时可能会出现问题。
- 
-4. 清理和重新生成构建文件。
- 
+
+- 清理和重新生成构建文件。
 有时，构建文件可能会损坏或丢失符号定义。尝试清理构建目录并重新生成构建文件：
  
 ```bash
@@ -774,9 +774,9 @@ hvigorw clean 1
  
 或手动删除模块下.cxx目录。
  
-5. 检查库路径和链接器标志。
- 
-如果使用三方库，确保 CMakeLists.txt 中正确配置了库路径和链接器标志。例如：
+
+- 检查库路径和链接器标志。
+如果使用三方库，确保CMakeLists.txt中正确配置了库路径和链接器标志。例如：
  
 ```txt
 cmake_minimum_required(VERSION 3.10) 
@@ -791,17 +791,17 @@ add_library(myProgram SHARED main.cpp myLibrary.cpp)
 target_link_libraries(myProgram PUBLIC /path/to/external/library) 
 ```
  
-6. 启用详细编译和链接输出。
- 
-为了解详细的编译和链接过程，可以启用更详细的输出。在 CMakeLists.txt 中添加以下内容：
+
+- 启用详细编译和链接输出。
+为了解详细的编译和链接过程，可以启用更详细的输出。在CMakeLists.txt中添加以下内容：
  
 ```txt
 set(CMAKE_VERBOSE_MAKEFILE ON)
 ```
  
-7. 检查 Ninja 输出日志。
- 
-Ninja 默认生成 .ninja_log 文件，其中包含构建过程的详细信息。您可以检查这个日志文件以了解构建过程中的问题。
+
+- 检查Ninja输出日志。
+Ninja默认生成.ninja_log文件，其中包含构建过程的详细信息。您可以检查这个日志文件以了解构建过程中的问题。
  
 ```bash
 cat {module}/.cxx/default/default/arm64-v8a/.ninja_log 
@@ -809,9 +809,9 @@ cat {module}/.cxx/default/default/arm64-v8a/.ninja_log
  
 检查编译日志中是否存在符号所在的源文件或头文件。
  
-8. 使用 nm 工具检查符号。
- 
-使用 nm 工具检查目标文件和库文件中的符号，确保符号定义存在。
+
+- 使用nm工具检查符号。
+使用nm工具检查目标文件和库文件中的符号，确保符号定义存在。
  
 可使用sdk中内置的nm工具：sdk/default/openharmony/native/llvm/bin/llvm-nm。
  
@@ -827,21 +827,23 @@ nm myLibrary.o | grep myFunction
 nm /path/to/external/library | grep myFunction
 ```
  
+
+ 
 结论
  
-通过上述步骤，您可以定位和解决 error: undefined symbol 问题。在使用 CMake、Ninja 和 LLVM 编译 C++ 项目时，确保所有源文件和库文件正确包含在项目中，并正确配置编译和链接选项是关键。如果问题依旧存在，详细的编译和链接输出日志通常能提供更多线索，帮助您找到具体的原因。
+通过上述步骤，您可以定位和解决error: undefined symbol问题。在使用CMake、Ninja和LLVM编译C++项目时，确保所有源文件和库文件正确包含在项目中，并正确配置编译和链接选项是关键。如果问题依旧存在，详细的编译和链接输出日志通常能提供更多线索，帮助您找到具体的原因。
  
  
 []()[]()
-#### CPP编译报错"A 'unknown type name' error has occurred"
+#### CPP编译报错“A 'unknown type name' error has occurred”
 
 问题现象
  
-在编译HarmonyOS C++ 项目时，报错提示"A 'unknown type name' error has occurred"。
+在编译HarmonyOS C++项目时，报错提示“A 'unknown type name' error has occurred”。
  
 解决措施
  
-在编译HarmonyOS C++ 项目时，遇到"unknown type name"错误通常表示编译器无法识别某个类型。这可能是因为类型未定义、未包含相关的头文件，或者包含的头文件路径不正确。以下是定位和解决这个问题的步骤：
+在编译HarmonyOS C++项目时，遇到“unknown type name”错误通常表示编译器无法识别某个类型。这可能是因为类型未定义、未包含相关的头文件，或者包含的头文件路径不正确。以下是定位和解决这个问题的步骤：
  
 
 - 检查是否包含头文件。
@@ -871,9 +873,9 @@ public:
  
 
 - 检查头文件路径。
-确保 CMakeLists.txt 中正确设置了头文件的搜索路径。可以通过 include_directories 添加头文件目录。
+确保CMakeLists.txt中正确设置了头文件的搜索路径。可以通过include_directories添加头文件目录。
  
-示例 CMakeLists.txt：
+示例CMakeLists.txt：
  
 ```txt
 cmake_minimum_required(VERSION 3.10) 
@@ -897,7 +899,7 @@ hvigorw clean
  
 
 - 启用详细编译输出。
-为了解详细的编译过程，可以启用更详细的输出。在 CMakeLists.txt 中添加以下内容：
+为了解详细的编译过程，可以启用更详细的输出。在CMakeLists.txt中添加以下内容：
  
 ```txt
 set(CMAKE_VERBOSE_MAKEFILE ON) 
@@ -905,15 +907,15 @@ set(CMAKE_VERBOSE_MAKEFILE ON)
  
 
 - 检查编译输出日志。
-Ninja 默认生成 .ninja_log 文件，其中包含构建过程的详细信息。你可以检查这个日志文件以了解构建过程中的问题。
+Ninja默认生成.ninja_log文件，其中包含构建过程的详细信息。你可以检查这个日志文件以了解构建过程中的问题。
  
 ```bash
 cat .cxx/default/default/arm64-v8a/.ninja_log
 ```
  
 
-- 使用 CMake 的 message 函数调试。
-可以在 CMakeLists.txt 文件中添加 message 函数来打印一些调试信息，以确保路径和变量正确设置。
+- 使用CMake的message函数调试。
+可以在CMakeLists.txt文件中添加message函数来打印一些调试信息，以确保路径和变量正确设置。
  
 示例：
  
@@ -928,7 +930,7 @@ message(STATUS "Include directories: ${CMAKE_INCLUDE_PATH}")
  
 结论
  
-通过上述步骤，您可以定位和解决 unknown type name 问题。在使用 CMake、Ninja 和 LLVM 编译 C++ 项目时，确保所有头文件正确包含并设置正确的头文件路径是关键。如果问题依旧存在，详细的编译输出日志通常能提供更多线索，帮助您找到具体的原因。
+通过上述步骤，您可以定位和解决unknown type name问题。在使用CMake、Ninja和LLVM编译C++项目时，确保所有头文件正确包含并设置正确的头文件路径是关键。如果问题依旧存在，详细的编译输出日志通常能提供更多线索，帮助您找到具体的原因。
  
  
 []()[]()
@@ -1022,7 +1024,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
  
 打包APP时，提示“input module releaseType is different”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/hRNdMUd1RVSgBKswZJag_g/zh-cn_image_0000002780681220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/BVr2XtbQRoGVHqnkW4YvFw/zh-cn_image_0000002821743593.png)
  
 解决措施
  
@@ -1030,7 +1032,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
  
 该apiReleaseType字段由编译构建工具自动生成，保存在HAP/HSP包的module.json文件中。如下图所示，首先确认各模块间该字段是否一致，如果存在不一致的情况，需要将应用的各个模块，使用相同版本的SDK重新打包，然后打包APP。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/OILQ3yBrSqi_ritI65Nrlw/zh-cn_image_0000002810120827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/mXMTv-EjREW_QwrY_ND6vg/zh-cn_image_0000002792863666.png)
  
  
 []()[]()
@@ -1040,7 +1042,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
  
 打包APP时，提示“debug is different”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/yoxSzhEiRemYqLUBoU3VKg/zh-cn_image_0000002810040731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/tCMzxSUFTw2cEdznVLF8fw/zh-cn_image_0000002792863684.png)
  
 解决措施
  
@@ -1048,17 +1050,17 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
  
 
 - 该debug字段由编译构建工具自动生成，保存在HAP/HSP包的module.json文件中，如下图所示，首先确认各模块间该字段是否一致。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/8esIAgUuQyieb_NuxUdG3w/zh-cn_image_0000002780841182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/XyRRaUDTRSCNlT_s9Jvx4g/zh-cn_image_0000002792863692.png)
  
 
 - 编译工具根据设置的Build Mode选项生成debug标识，如图所示，可以通过此处进行设置。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/9llASVSaRzaYP6BKk6FhGQ/zh-cn_image_0000002780681232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/TcUxYqF_T1SwDlVzc_LBtA/zh-cn_image_0000002792863646.png)
  
 
  
  
 []()[]()
-#### 编译报错 “Unknown resource name”
+#### 编译报错“Unknown resource name”
 
 
 - 场景一
@@ -1066,9 +1068,9 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
  
 问题现象
  
-工程中模块A引用了模块B，编译模块A时出现错误，提示 "Unknown resource name 'xxxx'"，找不到模块B的资源。
+工程中模块A引用了模块B，编译模块A时出现错误，提示“Unknown resource name 'xxxx'”，找不到模块B的资源。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/1MO-MtjQT_2iC2iwzzicMw/zh-cn_image_0000002810120863.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/E3DvAOIaQJuPjqoSsHAT9g/zh-cn_image_0000002793023664.png)
  
 解决措施
  
@@ -1090,7 +1092,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
  
 引用模块的方式不对，如果引用的是一个其他模块的代码，也会报资源找不到。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/zbUV-eIcQ7-qNKItqsZq6g/zh-cn_image_0000002810040785.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/zwsTN7MoT8mXcl4zePmZUQ/zh-cn_image_0000002780841240.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/WSvzI_02RXuhvX4d1L8gMA/zh-cn_image_0000002821743615.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/DTLx4G35S0OvRVsRUOSvXg/zh-cn_image_0000002793023646.png)
  
 解决措施
  
@@ -1098,7 +1100,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
  
 如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/91PA4cmzSq2aFiAQw8jcZA/zh-cn_image_0000002780681286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/BvtUzW4RS4i4q5pRkjkEbg/zh-cn_image_0000002793023614.png)
  
 
 - 场景三
@@ -1106,7 +1108,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
  
 问题现象
  
-HSP A 申请了某个权限，这个权限进行了资源的引用，在所有依赖A的组件进行构建时，报错 A 引用的资源找不到。
+HSP A申请了某个权限，这个权限进行了资源的引用，在所有依赖A的组件进行构建时，报错A引用的资源找不到。
  
 解决措施
  
@@ -1120,7 +1122,7 @@ HSP A 申请了某个权限，这个权限进行了资源的引用，在所有�
  
 编译报错“Error: cJSON_Parse failed, please check the JSON file”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/a0UGiN2sQGqz_6SasgJ9Dg/zh-cn_image_0000002810120895.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Ov1Ai0UJQJ2--oUhtSyRmw/zh-cn_image_0000002793023642.png)
  
 报错原因
  
@@ -1129,14 +1131,14 @@ module.json文件格式不正确。
 常见场景
  
 
-- json文件内末尾多了逗号。
+- json文件末尾有多余的逗号。
 
 - 根标签不是大括号{}。
 
  
 解决措施
  
-检查报错指向的json文件格式，比如是否末尾多了逗号，根标签是否为大括号{}。
+检查报错指向的json文件格式，比如末尾是否有多余的逗号，根标签是否为大括号{}。
  
  
 []()[]()
@@ -1148,7 +1150,7 @@ module.json文件格式不正确。
  
 解决措施
  
-[useNormalizedOHMUrl](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section13181758123312) 为true的时候ohmurl使用的是新的拼接和解析方式，不能和旧的ohmurl混用，会导致运行时无法识别。
+[useNormalizedOHMUrl](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section13181758123312)为true的时候ohmurl使用的是新的拼接和解析方式，不能和旧的ohmurl混用，会导致运行时无法识别。
  
 可采用以下两种方式解决该问题：
  
@@ -1207,11 +1209,11 @@ module.json文件格式不正确。
 
 问题现象
  
-新建项目报错 Error: The hvigor depends on the npmrc file. Configure the npmrc file first。
+新建项目报错Error: The hvigor depends on the npmrc file. Configure the npmrc file first。
  
 问题原因
  
-在用户目录下没有 .npmrc 文件。
+在用户目录下没有.npmrc文件。
  
 解决措施
  
@@ -1230,7 +1232,7 @@ registry=https://repo.huaweicloud.com/repository/npm/
  
 编译报错“Error: the name 'XXX' can only contain [a-zA-Z0-9_]”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/fZ6KEpHlQ4mvrfM6WsFFDw/zh-cn_image_0000002810040795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/pOkDwe32RBG5Nirbqxefow/zh-cn_image_0000002821823581.png)
  
 解决措施
  
@@ -1246,7 +1248,7 @@ registry=https://repo.huaweicloud.com/repository/npm/
  
 问题原因
  
-被编译文件中某函数内部有大量object literal, array literal和string，导致item的数量超过了上限（65536）。
+被编译文件中某函数内部有大量object literal、array literal和string，导致item的数量超过了上限（65536）。
  
 解决措施
  
@@ -1260,7 +1262,7 @@ registry=https://repo.huaweicloud.com/repository/npm/
  
 编译卡死，提示“The modules directory at "xxx/workspace/node_modules" will be removed and reinstalled from scratch. Proceed? (Y/n) > true”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/XVOEUG7nS76JH3qBQQCMQA/zh-cn_image_0000002779407274.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/GztcxDQvSxycqbvBQQ5LXw/zh-cn_image_0000002821743595.png)
  
 问题原因
  
@@ -1272,3 +1274,60 @@ registry=https://repo.huaweicloud.com/repository/npm/
 - 使用DevEco Studio 26.0.0及以上版本。
 
 - 如果还是使用当前DevEco Studio版本，删除报错中的路径（例如以上是删除“C:\Users\xxxx\.hvigor\project_caches\8e4ab2ae81c130fec666aeb0b81bd299”目录）和“C:\Users\xxxx\.hvigor\wrapper”目录。
+
+ 
+ 
+[]()[]()
+#### 如何解决编译报错“Indexed access is not supported for fields(arkts-no-props-by-index)”的问题
+
+问题现象
+ 
+动态调用类或接口的字段会导致编译报错：Indexed access is not supported for fields (arkts-no-props-by-index)。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Z7BNk6CbR66NFHr8k1qKzw/zh-cn_image_0000002821823569.png)
+ 
+解决措施
+ 
+修改代码：
+ 
+```screen
+getValue(breakpoint: string): T {
+  return Reflect.get(this.options, breakpoint) as T;
+}
+```
+ 
+ 
+[]()[]()
+#### 如何解决编译报错“Declaration merging is not supported(arkts-no-decl-merging)” 或 “Cannot redeclare block-scoped variable 'xxx'”的问题
+
+问题现象
+ 
+在不同的文件中声明相同变量、interface、enum等类型，DevEco Studio不报错，但编译时会报错。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/f1P-b6UZSRSwc749DTg1-A/zh-cn_image_0000002821743575.png)
+ 
+解决措施
+ 
+如果文件中不包含export关键字，该文件将视作全局命名空间的一部分，相当于两个文件实质为同一个文件。
+ 
+请添加export关键字使其成为独立命名空间，或者将声明的内容添加到自定义的命名空间中。
+ 
+ 
+[]()[]()
+#### 如何解决编译报错“ERROR: ArkTS Compiler Error ERROR: /bin/sh: "xxxx/es2abc": Operation not permitted”的问题
+
+问题现象
+ 
+编译报错“ERROR: ArkTS Compiler Error ERROR: /bin/sh: "xxxx/es2abc": Operation not permitted”。
+ 
+问题原因
+ 
+获取SDK后，Mac的安全设置会为可执行文件添加“来源于网络”的标识（com.apple.quarantine），导致文件无法执行。
+ 
+解决方案
+ 
+删除可执行文件的com.apple.quarantine标识。
+ 
+```screen
+xattr -d com.apple.quarantine /path/to/es2abc
+```

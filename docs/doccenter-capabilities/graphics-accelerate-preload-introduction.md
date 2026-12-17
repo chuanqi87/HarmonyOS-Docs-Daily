@@ -23,10 +23,10 @@
 - 
 游戏预启动
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/i-8uXoNxSZOsM126PQuRIA/zh-cn_image_0000002821757737.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/pDMG5dd6TYyw4CVixPotpQ/zh-cn_image_0000002806146154.gif)
   
 
 - 
 游戏未预启动
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/LhANXgCdTS-YTtlHtBVrUQ/zh-cn_image_0000002793037800.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/JpWNfleDTWad2O43WeEG5g/zh-cn_image_0000002834385913.gif)

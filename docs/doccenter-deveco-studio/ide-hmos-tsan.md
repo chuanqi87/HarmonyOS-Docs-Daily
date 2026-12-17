@@ -26,16 +26,16 @@ TSan（ThreadSanitizer）是一个检测数据竞争的工具。它包含一个�
 #### [h2]方式一
 
 
-- 点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/hv-pZc7XRrGsiIOiR6nyFw/zh-cn_image_0000002820680899.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/jkG5r_waStywIt4DOc8uYg/zh-cn_image_0000002820680895.png)按钮打开配置界面。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/MZozo8A0SXqEZTSheoOopw/zh-cn_image_0000002820680897.png)
+- 点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/4b5cxYujTquqTbaMa3OgkA/zh-cn_image_0000002798591294.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/w5GNo51-QjKnZQ1KKmbbjw/zh-cn_image_0000002827191139.png)按钮打开配置界面。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/q3sAr05CQR2q8hNwClIZOQ/zh-cn_image_0000002798751212.png)
  
 
 - 在配置界面点击故障分析，勾选数据竞争检测。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/QSyTacgASNijbSDRB4bkWw/zh-cn_image_0000002791840964.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/r72WB0B_S2i-QsU0-_NEPA/zh-cn_image_0000002798591296.png)
  
 
 - 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS_ENABLE_TSAN=ON”，表示以TSan模式编译so文件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/H2bAHb5LTlaFaen2QpUBbQ/zh-cn_image_0000002791840968.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/qS74mIWmSiqEQP5Lz8ZC5Q/zh-cn_image_0000002827031181.png)
  
 
  
@@ -49,7 +49,7 @@ TSan（ThreadSanitizer）是一个检测数据竞争的工具。它包含一个�
  "tsanEnabled": true
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gGMkzRq1RWeAenMfrJ8hHg/zh-cn_image_0000002791840962.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/gMbxAVMrS3ay5vtUz9OGNQ/zh-cn_image_0000002798751210.png)
  
 
 - 设置模块级构建TSan插桩。
@@ -59,7 +59,7 @@ TSan（ThreadSanitizer）是一个检测数据竞争的工具。它包含一个�
 "arguments": "-DOHOS_ENABLE_TSAN=ON"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/qFdQ1C8ESvmD9xjIW3w_dQ/zh-cn_image_0000002791840960.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/-5va80JcSt278IEGeQDa3g/zh-cn_image_0000002827031183.png)
  
 
  
@@ -71,4 +71,4 @@ TSan（ThreadSanitizer）是一个检测数据竞争的工具。它包含一个�
 - 运行或调试当前应用。
 
 - 当程序出现线程错误时，弹出TSan log信息，点击信息中的链接即可跳转至引起线程错误的代码处。日志中的异常检测类型请参考[TSan异常检测类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-tsan-detection#section1180812915516)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Tec9lsafRPeiqRy6ZKS7Iw/zh-cn_image_0000002820680891.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/NON1-3IxRr6JLrFkWrhPmQ/zh-cn_image_0000002827031185.png)

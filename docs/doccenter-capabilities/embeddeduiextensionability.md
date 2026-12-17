@@ -15,7 +15,7 @@ EmbeddedUIExtensionAbility需要和[EmbeddedComponent](https://developer.huawei.
      
 图1 EmbeddedUIExtensionAbility示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/xsO9ECFCTiynVNZnGWA-zQ/zh-cn_image_0000002793036074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/jkkYqpJkRDCFKVmjjYVpUQ/zh-cn_image_0000002806144416.png)
     
     
      []()[]()     
@@ -43,7 +43,7 @@ EmbeddedUIExtensionAbility需要和[EmbeddedComponent](https://developer.huawei.
 - onDestroy：当EmbeddedUIExtensionAbility销毁时回调，可以执行资源清理等操作。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/6lTa_MSOQe2ySp07HxYJ1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/FeUhROKEQEmk3mu9OEKHJQ/note_3.0-zh-cn.png)       
        
 EmbeddedComponent只能在UIAbility中使用，且被拉起的EmbeddedUIExtensionAbility需与UIAbility属于同一应用；从API版本26.0.0开始，如果EmbeddedComponent所属应用申请了ohos.permission.SUPPORT_CROSS_APP_EMBED_FOR_OA权限（该权限仅企业普通应用可申请），且该应用的[appIdentifier](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/common-problem-of-application#什么是appidentifier)在EmbeddedUIExtensionAbility支持的应用清单（即[extensionAbilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#extensionabilities标签)的appIdentifierAllowList属性）中，则允许EmbeddedComponent跨应用拉起EmbeddedUIExtensionAbility。
        

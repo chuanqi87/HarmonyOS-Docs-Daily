@@ -116,7 +116,6 @@ Request Body
 #### 请求示例
      
 ```json
-Content-Type: application/json
 {
     "ad_tech_id":"12345678",
     "campaign_id":"50",
@@ -161,8 +160,6 @@ Response Body
 #### 响应示例
      
 ```json
-HTTP/1.1 200 OK
-Content-Type: application/json; charset=UTF-8
 {
   "resultCode": "0",
   "resultDesc": "Success."
@@ -254,7 +251,7 @@ public class PostbackResultVerifyUtil {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/J9sAPwvdTnmCzkOnDcvEDQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/_74hS1LKRlujElEwuZTqMg/note_3.0-zh-cn.png)         
          
 回传结果验签调用方法verify(String content,String signature)中：
          

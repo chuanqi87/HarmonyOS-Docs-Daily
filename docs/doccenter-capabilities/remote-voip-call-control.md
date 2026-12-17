@@ -7,7 +7,7 @@
      []()[]()     
 #### 场景介绍
      
-从API26.0.1版本开始，新增外设VoIP通话控制。
+从API版本26.0.1开始，新增外设VoIP通话控制。
      
 用户在远端设备（如第三方穿戴设备）上控制本设备的VoIP通话，称为外设VoIP通话控制场景。在该场景中，运行在远端设备上的应用可以接听、拒接当前来电，或者挂断当前通话。由系统选择待控制的VoIP通话，优先选择第一路通话，无需应用指定callId。
      
@@ -51,7 +51,7 @@
      []()[]()     
 #### 接口说明
      
-外设VoIP通话控制场景的接口，由[voipCallControl](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/call-voipcallcontrol)提供。更多接口信息详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/call-voipcallcontrol)。
+外设VoIP通话控制场景的接口，由[voipCallControl](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/call-voipcallcontrol)提供。更多接口信息详见[voipCallControl (VoIP通话控制)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/call-voipcallcontrol)。
      
       
                

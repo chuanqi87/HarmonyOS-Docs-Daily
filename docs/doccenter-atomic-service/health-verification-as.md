@@ -21,15 +21,15 @@
 - 
 []()[]()进入"项目设置" > "开放能力管理"页面，点击"运动健康服务"对应的"管理"。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/cEpKiKWuSzCx4Rd5Bbhv8w/zh-cn_image_0000002825418341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/G9je1EJxQdOA8ngvo4HrNg/zh-cn_image_0000002834388325.png)
   
 
 - 
 []()[]()单击“申请验证”按钮，选择验证的权限，提交审核材料由专家组进行评审，审批周期约为15个工作日，请耐心等待。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/y0FF5tpbSLKn5Ch2hKCeqA/zh-cn_image_0000002797058326.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/NrTogx4WSP22CgCnCND_4A/zh-cn_image_0000002834468327.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Np_Haq5ySx29LrGIxhk-NQ/zh-cn_image_0000002796898388.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/N2DXfmLnSrCMfxmDXfduBw/zh-cn_image_0000002806148570.png)
   
 审核结果会出现以下两种类型，将以短信和邮件的形式通知您。
   
@@ -39,7 +39,7 @@
 - “验证驳回”，我们会以邮件的形式告知驳回原因（也可在开发者联盟中运动健康服务卡片上查看您应用的状态信息），请在我们的指引下调整并再次提交“申请验证”。重新提交的审核周期约为15个工作日，如有其他疑问，请通过[智能客服](https://developer.huawei.com/consumer/cn/customerService/#/bot-dev-top/faq-top/faq-talk-top)反馈。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/9dfprOcnT8Ox7R8VRoHFfQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/919KftUJQJSkMFjN-wONPA/note_3.0-zh-cn.png) 
  
 申请验证审核通过后，您申请的权限将于24小时后生效。
   
@@ -53,7 +53,7 @@
 
 以下为申请验证被驳回的高频问题，请您在申请前阅读以下内容，避免在您的申请材料中出现下述问题影响您审核通过的进度。若您已提交申请并被驳回，也可参考以下解决方案修改申请材料并重新提交。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/8ybvHSk5TOGtqt2hOXGNKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/HhDGhwiQSvaF7QZ_2RBvMg/note_3.0-zh-cn.png) 
  
 
 - 

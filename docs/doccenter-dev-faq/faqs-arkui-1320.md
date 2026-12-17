@@ -13,7 +13,7 @@
 []()[]()
 #### 背景知识
 
-[触屏手势](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-smooth-application-design#section68201922191211)：用户在触摸屏幕上进行的特定动作，用于与设备交互。
+[触屏手势](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-smooth-application-design#触屏手势)：用户在触摸屏幕上进行的特定动作，用于与设备交互。
  
  
 []()[]()
@@ -21,7 +21,7 @@
 
 复现问题场景发现点击图标左上角无反应，点击图标左下角正常，利用DevEcoTesting的UIViewer定位发现点击事件的触发范围与图标显示范围没有完全重叠。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/0G7vxRTZSOmGH1XxxWOqRA/zh-cn_image_0000002658958851.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/9wZpTN0aQAWmD0XyUka8_Q/zh-cn_image_0000002658958851.png)
  
  
 []()[]()

@@ -75,19 +75,19 @@ Vulkan是跨编程语言和跨平台的应用编程接口，便于应用的开�
 - 
 启动解码器、解码输入子线程、解码输出子线程。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/HeTxvBT6RUi6uBkhwQOJLQ/zh-cn_image_0000002793037562.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/cmq_aVoqRLKUD3kQSqc2BA/zh-cn_image_0000002834385673.jpg)
   
 
 - 
 通过OnNeedInputBuffer获取可用的AVBuffer（参考：[native_avbuffer.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avbuffer-h)）后，在解码输入子线程中，将解封装器读取视频数据填充到AVBuffer中，并提交给解码器进行解码。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/BF7G_8HJTnGTbJgeTaetgg/zh-cn_image_0000002792877592.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/SovCPmKzRy-UHAKoMcevDw/zh-cn_image_0000002805985982.jpg)
   
 
 - 
 通过OnNewOutputBuffer获取解码的视频数据后，在解码输出子线程中，将解码后的视频数据提交给输出Surface（即XComponent的NativeWindow）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/naEZfZwPQTy0LG6AT0Qq8g/zh-cn_image_0000002821837499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/keBzYPgiRlqcRAE993vWJQ/zh-cn_image_0000002834465665.png)
   
 
  
@@ -494,13 +494,13 @@ OpenGL(Open Graphics Library)是一种跨语言、跨平台的应用程序编程
 - 
 获取XComponent的NativeWindow对象，并根据XComponent的NativeWindow对象创建EGLSurface。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/9lokAYlpQX-LllUd3iYO4Q/zh-cn_image_0000002821757501.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/d8EfUBUkSAO1xZ175pJN0Q/zh-cn_image_0000002806145916.jpg)
   
 
 - 
 初始化视频解码的环境，包括初始化解封装器、初始化配置解码器。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/NzhB-cyVQAiAqjxMBrHNng/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Wa2pItFJR22QHlpgMnLJ8w/note_3.0-zh-cn.png) 
  
 在初始化配置解码器时，与直接使用XComponent渲染的方案不同，解码器设置Surface的入参是NativeImage的NativeWindow对象，而不是XComponent的NativeWindow对象。
   
@@ -510,7 +510,7 @@ OpenGL(Open Graphics Library)是一种跨语言、跨平台的应用程序编程
 - 
 启动解码器、解码输入子线程、解码输出子线程。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/3SzQvK7HR1-JUf1THB4bbg/zh-cn_image_0000002793037564.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/q5QZV_5hS7iiIBSwd4mMeQ/zh-cn_image_0000002834385675.jpg)
   
 
 - 
@@ -520,7 +520,7 @@ OpenGL(Open Graphics Library)是一种跨语言、跨平台的应用程序编程
 - 
 通过OnNewOutputBuffer获取解码的视频数据后，在解码输出子线程中，将解码后的视频数据提交给输出Surface（当前Surface为NativeImage的NativeWindow对象）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/H7WfvCAdQ_OffrwH54C9Wg/zh-cn_image_0000002792877594.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/jDw-WQhISgGR5xWNspU1iw/zh-cn_image_0000002805985984.png)
   
 
 - 
@@ -530,7 +530,7 @@ OpenGL(Open Graphics Library)是一种跨语言、跨平台的应用程序编程
 - 
 通过eglSwapBuffers交换前后缓冲区的内容，并将渲染结果显示在屏幕。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/UHw2DZ-9RdiNdjl123J9CA/zh-cn_image_0000002821837501.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/6gWhxvdfSlaw2x69B9mQqQ/zh-cn_image_0000002834465667.jpg)
   
 
  
@@ -916,13 +916,13 @@ NativeImage是提供Surface关联OpenGL外部纹理的模块，表示图形队�
 - 
 获取XComponent的NativeWindow对象，并根据XComponent的NativeWindow对象创建Vulkan的Surface用于显示。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/DGTrofj-QQevjT6Tnxsr-w/zh-cn_image_0000002821757503.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/mhyTG7mnTFSPKOZi7Stqag/zh-cn_image_0000002806145918.jpg)
   
 
 - 
 初始化视频解码的环境，包括初始化解封装器、初始化解码器。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/TR7bdNOvQcCwp0DJeFsm0w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/KKF66sGRT4amXDDITf22XA/note_3.0-zh-cn.png) 
  
 在初始化配置解码器时，与直接使用XComponent渲染的方案不同，解码器设置Surface的入参是NativeImage的NativeWindow对象，而不是XComponent的NativeWindow对象。
   
@@ -948,7 +948,7 @@ NativeImage是提供Surface关联OpenGL外部纹理的模块，表示图形队�
 - 
 Vulkan根据NativeBuffer创建对应的ImageView用于采样，同时，创建对应格式的采样器，通过采样器将YUV格式的图像转化成rgba的图像，最后，通过渲染管道进行显示。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/4dkw1rbZRRa-ITQmyqmvQA/zh-cn_image_0000002793037566.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/dSD0ljRERZeBCy1SIgC7ow/zh-cn_image_0000002834385677.jpg)
   
 
  

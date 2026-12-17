@@ -149,7 +149,7 @@ arkweb_scheme_handler.h是ArkWeb中用于拦截和自定义网络请求的完整
  
  | [bool OH_ArkWebResourceRequest_IsRedirect(const ArkWeb_ResourceRequest* resourceRequest)](#oh_arkwebresourcerequest_isredirect)  | -  | 判断这是否是一个重定向请求。 
  
- | [bool OH_ArkWebResourceRequest_IsMainFrame(const ArkWeb_ResourceRequest* resourceRequest)](#oh_arkwebresourcerequest_ismainframe)  | -  | 判断这是否是主框架文档资源的请求。 
+ | [bool OH_ArkWebResourceRequest_IsMainFrame(const ArkWeb_ResourceRequest* resourceRequest)](#oh_arkwebresourcerequest_ismainframe)  | -  | 判断这是否是主frame文档资源的请求。 
  
  | [bool OH_ArkWebResourceRequest_HasGesture(const ArkWeb_ResourceRequest* resourceRequest)](#oh_arkwebresourcerequest_hasgesture)  | -  | 判断这是否是一个由用户手势触发的请求。 
  
@@ -381,7 +381,7 @@ typedef void (*ArkWeb_OnRequestStart)(const ArkWeb_SchemeHandler* schemeHandler,
  
 请求开始的回调，这将在IO线程上被调用。用于在请求开始时拦截和处理指定scheme的网络请求，开发者可通过此回调实现自定义协议处理、本地资源替换、数据加密传输等功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/RHoIQRqRSpKMZ1uw34A6rA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/rnaWxubcTdaXgvMcFJx2kw/note_3.0-zh-cn.png) 
  
 
 - 重定向后的URL无法单独拦截。如需拦截，必须同时对原始请求URL进行拦截。
@@ -613,7 +613,7 @@ void OH_ArkWebRequestHeaderList_GetHeader(const ArkWeb_RequestHeaderList* reques
   
  | const ArkWeb_RequestHeaderList* requestHeaderList  | 请求头列表。 
  
- | int32_t index  | 请求头的索引。取值范围为[0, size-1]，其中size是请求头列表的大小。 
+ | int32_t index  | 请求头的索引。取值范围为[0, size-1]，其中size是请求头列表的大小。超出范围时行为未定义。 
  
  | char** key  | 请求头的键（key）。调用者必须使用OH_ArkWeb_ReleaseString函数来释放这个字符串。 
  
@@ -1439,7 +1439,7 @@ bool OH_ArkWebResourceRequest_IsMainFrame(const ArkWeb_ResourceRequest* resource
  
 描述：
  
-判断这是否是主框架文档资源的请求。
+判断这是否是主frame文档资源的请求。
  
 系统能力： SystemCapability.Web.Webview.Core
  
@@ -1461,7 +1461,7 @@ bool OH_ArkWebResourceRequest_IsMainFrame(const ArkWeb_ResourceRequest* resource
 
  | 类型  | 说明 
   
- | bool  | 如果这是来自主框架，则返回true；如果不是来自主框架，则返回false。 
+ | bool  | 如果这是来自主frame，则返回true；如果不是来自主frame，则返回false。 
   
  
  
@@ -1553,7 +1553,7 @@ bool OH_ArkWebServiceWorker_SetSchemeHandler(const char* scheme, ArkWeb_SchemeHa
  
 可以使用WebviewController.initializeWebEngine来初始化BrowserContext而无需创建ArkWeb。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hLO_14PmR6S2laLzbmJH_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/_1T8AT_kTf6IuyFEtgrSbg/note_3.0-zh-cn.png) 
  
 
 - 重定向后的URL无法单独拦截。如需拦截，必须同时对原始请求URL进行拦截。
@@ -1601,7 +1601,7 @@ bool OH_ArkWeb_SetSchemeHandler(const char* scheme, const char* webTag, ArkWeb_S
  
 可以使用WebviewController.initializeWebEngine来初始化BrowserContext而无需创建ArkWeb。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/5OHvsHyAQEaoDsQX6WBkoQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/gMyJ8-QIR-ug2QgdubSWHw/note_3.0-zh-cn.png) 
  
 
 - 重定向后的URL无法单独拦截。如需拦截，必须同时对原始请求URL进行拦截。
@@ -1619,7 +1619,7 @@ bool OH_ArkWeb_SetSchemeHandler(const char* scheme, const char* webTag, ArkWeb_S
 
  | 参数项  | 描述 
   
- | const char* scheme  | 需要被拦截的scheme。 
+ | const char* scheme  | 需要被拦截的scheme，需符合RFC 3986规范。 
  
  | const char* webTag  | Web组件的标签名称，用于标识某个唯一组件，由开发者来保证名称唯一性。建议长度不超过256字符。 
  

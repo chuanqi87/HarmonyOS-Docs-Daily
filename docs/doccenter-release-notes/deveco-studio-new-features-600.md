@@ -1224,7 +1224,7 @@ modelVersion
 
 - ohpm config新增encrypt命令，用于使用加密组件加密标准输入的数据，并输出密文到标准输出。具体请参考[ohpm config](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-config)。
 
-- ohpmrc支持配置enable_boost_extraction_speed字段用于ohpm安装解压提速。具体请参考[默认配置项](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc#zh-cn_topic_0000001792216397_默认配置项)。
+- ohpmrc支持配置enable_boost_extraction_speed字段用于ohpm安装解压提速。具体请参考[默认配置项](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc#section44263447172)。
 
  
  
@@ -1566,7 +1566,7 @@ modelVersion
 
 - ohpm支持使用@module通过模块名指向模块目录的方式引入依赖。具体请参考[依赖配置说明](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5#section2016910347161)。
 
-- ohpm命令行工具支持list --recursive选项展示所有模块的依赖树。具体请参考[recursive](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-list#section1585593414216)。
+- ohpm命令行工具支持list --recursive选项展示所有模块的依赖树。具体请参考[recursive](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-list#section752045518196)。
 
 - hvigor-config.json5文件的execution下新增optimizationStrategy字段，用于指定构建模式。同时命令行参数支持--optimization-strategy=performance/memory。具体请参考[hvigor-config.json5文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-set-options)和[hvigorw](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-commandline)。
 

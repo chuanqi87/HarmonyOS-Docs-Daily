@@ -175,7 +175,7 @@ function PostMsgToEts(data) {
     
     
      []()[]()     
-#### [h2]为什么H5向应用侧发送消息接收不到？
+#### [h2]H5向应用侧发送消息接收不到
      
 检查传递的数据类型是否正确，WebMessage支持的数据类型有string和ArrayBuffer。
      
@@ -194,6 +194,6 @@ function PostMsgToEts(data) {
     
     
      []()[]()     
-#### [h2]onControllerAttached与javaScriptOnDocumentStart的执行顺序是什么？
+#### [h2]onControllerAttached与javaScriptOnDocumentStart的执行顺序
      
 [javaScriptOnDocumentStart](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#javascriptondocumentstart11)在[onControllerAttached](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#oncontrollerattached10)之后执行。

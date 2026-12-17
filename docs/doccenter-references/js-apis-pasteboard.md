@@ -6,7 +6,7 @@
     
 本模块提供管理系统剪贴板的能力，支持系统复制、粘贴功能。系统剪贴板支持对文本、HTML、URI、Want、PixelMap等内容的操作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/vmQi6iq9TYS1867FvPn8sw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/_xwoB-4fSUaDBxTzCfq9Ng/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -161,7 +161,7 @@ createData(data: Record<string, ValueType>): PasteData
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | data          | [Record](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/introduction-to-arkts#对象字面量)<string, [ValueType](#valuetype9)>          | 是          |           
+          | data          | [Record](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide-collection-types#recordk-v-类型)<string, [ValueType](#valuetype9)>          | 是          |           
 Record的key为剪贴板数据对应的MIME类型。可以是[常量](#常量)中已定义的类型，包括HTML类型，Want类型，纯文本类型，URI类型，PixelMap类型。也可以是自定义的MIME类型，可自定义此参数值，mimeType长度不能超过1024字节。
           
 Record的value为key中指定MIME类型对应的数据。
@@ -351,7 +351,7 @@ createHtmlData(htmlText: string): PasteData
      
 构建一个HTML剪贴板内容对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/2pGSlaDITBec7i8UMslgjg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/9FXsqWeGSV2lIK56uK_X7Q/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](#pasteboardcreatedata9)替代。
       
@@ -394,7 +394,7 @@ createWantData(want: Want): PasteData
      
 构建一个Want剪贴板内容对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/UXn_tJNKRhiZ8gkeHykflw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/CqaiLA5QTZ60zLW-ji5r6A/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](#pasteboardcreatedata9)替代。
       
@@ -442,7 +442,7 @@ createPlainTextData(text: string): PasteData
      
 构建一个纯文本剪贴板内容对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/W8gQDd5gTXqNrg5eZzHrog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/m-asx18jRbuNqunWn56Cmw/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](#pasteboardcreatedata9)替代。
       
@@ -484,7 +484,7 @@ createUriData(uri: string): PasteData
      
 构建一个URI剪贴板内容对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/1c8edGFXRxG60OKrd35nfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/2ie6jmuEQZ624HAiDNRT_g/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](#pasteboardcreatedata9)替代。
       
@@ -526,7 +526,7 @@ createHtmlTextRecord(htmlText: string): PasteDataRecord
      
 创建一条HTML内容的条目。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/QLLS0a0qR_yfwFraTkUVyQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/43qcG7QoQ7mIbmPiAYYz8g/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](#pasteboardcreaterecord9)替代。
       
@@ -569,7 +569,7 @@ createWantRecord(want: Want): PasteDataRecord
      
 创建一条Want内容条目。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/iBRZDuY4Tzuj7lrxvnsEAg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/ByvonkS4QDmK8tI2vVMsJg/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](#pasteboardcreaterecord9)替代。
       
@@ -617,7 +617,7 @@ createPlainTextRecord(text: string): PasteDataRecord
      
 创建一条纯文本内容条目。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ejwxUlINSzySMZh9eIwXgQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/A7EehZfBRluDMW9ZI4uqcQ/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](#pasteboardcreaterecord9)替代。
       
@@ -659,7 +659,7 @@ createUriRecord(uri: string): PasteDataRecord
      
 创建一条URI内容的条目。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/HdYT2NcHR4CfLpEMLCFi5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/cAJ6cBN5S9S5noFvZtI2vw/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](#pasteboardcreaterecord9)替代。
       
@@ -1137,7 +1137,7 @@ convertToText(callback: AsyncCallback<string>): void
      
 将一个PasteData中的内容强制转换为文本内容，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/xuzJVYtxReqOD8oUzytYGQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/5MYHl5E7Qleba3eWntbUKg/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[toPlainText](#toplaintext9)替代。
       
@@ -1190,7 +1190,7 @@ convertToText(): Promise<string>
      
 将一个PasteData中的内容强制转换为文本内容，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/cj5O4Lr_Qmeho3yvDVMcYg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/8028y33cSzeSvCodUcbkig/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[toPlainText](#toplaintext9)替代。
       
@@ -1765,7 +1765,7 @@ let count: number = pasteData.getRecordCount();
      
 getTag(): string
      
-获取剪贴板内容中用户自定义的标签内容，如果没有设置用户自定义的标签内容将返回空。
+获取剪贴板内容中用户自定义的标签内容，如果没有设置用户自定义的标签内容将返回空字符串。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
@@ -1777,7 +1777,7 @@ getTag(): string
                
           | 类型          | 说明        
                       
-          | string          | 返回用户自定义的标签内容，如果没有设置用户自定义的标签内容，将返回空。        
+          | string          | 返回用户自定义的标签内容，如果没有设置用户自定义的标签内容，将返回空字符串。        
              
      
      
@@ -1871,7 +1871,7 @@ removeRecord(index: number): void
                       
           | 12900001          | The index is out of range.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.        
+          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
              
      
      
@@ -1916,7 +1916,7 @@ replaceRecord(index: number, record: PasteDataRecord): void
                       
           | 12900001          | The index is out of range.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.        
+          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
              
      
      
@@ -2010,7 +2010,7 @@ addHtmlRecord(htmlText: string): void
      
 向当前剪贴板内容中添加一条HTML内容条目，并将MIMETYPE_TEXT_HTML添加到[PasteDataProperty](#pastedataproperty7)的mimeTypes中。入参均不能为空，否则添加失败。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DkwdCisgR4qIDfMiaYQQtw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/DXwR6GqcQb2blVOY2JmmXw/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](#addrecord9)替代。
       
@@ -2044,7 +2044,7 @@ addWantRecord(want: Want): void
      
 向当前剪贴板内容中添加一条Want条目，并将MIMETYPE_TEXT_WANT添加到[PasteDataProperty](#pastedataproperty7)的mimeTypes中。入参均不能为空，否则添加失败。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VARXBFZeQWKXW7SYIAoTcA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/8B4hayWkTO6kS0SgYEWWWg/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](#addrecord9)替代。
       
@@ -2083,7 +2083,7 @@ addTextRecord(text: string): void
      
 向当前剪贴板内容中添加一条纯文本条目，并将MIMETYPE_TEXT_PLAIN添加到[PasteDataProperty](#pastedataproperty7)的mimeTypes中。入参均不能为空，否则添加失败。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/vjfX8-m5S5mLXzh_T0TWkQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/PJeetOUYSd6KDajjTGsd5g/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](#addrecord9)替代。
       
@@ -2116,7 +2116,7 @@ addUriRecord(uri: string): void
      
 向当前剪贴板内容中添加一条URI条目，并将MIMETYPE_TEXT_URI添加到[PasteDataProperty](#pastedataproperty7)的mimeTypes中。入参均不能为空，否则添加失败。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/uZ5g_VLWQhuD-JD82O7pyw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/7Xe8pvi2T_OlXXxrSSxpVw/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](#addrecord9)替代。
       
@@ -2149,7 +2149,7 @@ getRecordAt(index: number): PasteDataRecord
      
 获取剪贴板内容中指定下标的条目。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/IOfjj-OORry2R0He2jWavg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/gGwTiwWcSayjnt2i4kp2pA/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[getRecord](#getrecord9)替代。
       
@@ -2204,7 +2204,7 @@ hasMimeType(mimeType: string): boolean
      
 检查剪贴板内容中是否有指定的数据类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/kOZ9I8gyScCWLy147Q9FYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/kFWn-fNsSAyZdsafdxqe4g/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasType](#hastype9)替代。
       
@@ -2259,7 +2259,7 @@ removeRecordAt(index: number): boolean
      
 移除剪贴板内容中指定下标的条目。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/JeN8dzO-TZ-CVKW2sX4myQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/tMtpiB7PQ-mvGr68530meg/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[removeRecord](#removerecord9)替代。
       
@@ -2314,7 +2314,7 @@ replaceRecordAt(index: number, record: PasteDataRecord): boolean
      
 替换剪贴板内容中指定下标的条目。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/1vVP5_FeRxaxXZpkoal0nQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/638NhoYCSI-JT2QiUx5NNA/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[replaceRecord](#replacerecord9)替代。
       
@@ -2750,7 +2750,7 @@ systemPasteboard.getData((err: BusinessError, pasteData: pasteboard.PasteData) =
      
 getData(): Promise<PasteData>
      
-读取系统剪贴板内容，将剪贴板数据封装为PasteData对象返回，使用Promise异步回调。适用于需要异步读取剪贴板内容的场景，如UI响应优先、避免阻塞主线程。适用于应用需要使用标准化数据结构[UnifiedData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-unifieddatachannel#unifieddata)读取剪贴板数据的场景。
+读取系统剪贴板内容，将剪贴板数据封装为PasteData对象返回，使用Promise异步回调。适用于需要异步读取剪贴板内容的场景，如UI响应优先、避免阻塞主线程。
      
 应用使用自定义控件访问剪贴板内容需[申请访问剪贴板权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/get-pastedata-permission-guidelines)。应用[使用粘贴控件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pastebutton)访问剪贴板内容，无需申请权限。
      
@@ -2927,7 +2927,7 @@ clear(callback: AsyncCallback<void>): void
      
 清空系统剪贴板内容，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/vI4zJCzaS-OaftZiakAc1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/QAV1JOFeQMuy0JwY9qhA7A/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.clearData](#cleardata9)替代。
       
@@ -2978,7 +2978,7 @@ clear(): Promise<void>
      
 清空系统剪贴板内容，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/o2QNWu9lRZemvUTczq70cQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/2CRrpdNbQBO0G3e0wpm6_Q/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.clearData](#cleardata9-1)替代。
       
@@ -3017,7 +3017,7 @@ getPasteData(callback: AsyncCallback<PasteData>): void
      
 读取系统剪贴板内容，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/z2NQQMMwRXOarB92335w4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/7VFY1vexQ3Srn7S1OWFqzQ/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[getData](#getdata9)替代。
       
@@ -3073,7 +3073,7 @@ getPasteData(): Promise<PasteData>
      
 读取系统剪贴板内容，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/AQKlz3ITSq-RrfZE56bKXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/aRkwUVW2R422lfwCQyXCmg/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[getData](#getdata9-1)替代。
       
@@ -3115,7 +3115,7 @@ hasPasteData(callback: AsyncCallback<boolean>): void
      
 判断系统剪贴板中是否有内容，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/tAb-8DlLTdmXm-9n2S-OgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/D10889ACTeeGvgmxAqwAVA/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasData](#hasdata9)替代。
       
@@ -3168,7 +3168,7 @@ hasPasteData(): Promise<boolean>
      
 判断系统剪贴板中是否有内容，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/wJuS0fQzT7Scja7ud7hfXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/J7sdc0qOSNOk99cdbl_ksA/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasData](#hasdata9-1)替代。
       
@@ -3207,7 +3207,7 @@ setPasteData(data: PasteData, callback: AsyncCallback<void>): void
      
 将数据写入系统剪贴板，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ka-exxiaRlS_RGiw8k543Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/EjQGUlAGQEGzAcLCrEMzgw/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[setData](#setdata9)替代。
       
@@ -3261,7 +3261,7 @@ setPasteData(data: PasteData): Promise<void>
      
 将数据写入系统剪贴板，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/tPLcgRWgRLye2UhMryKUlQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/CbxYHXHUSeiYrPAes5BFdQ/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[setData](#setdata9-1)替代。
       
@@ -3907,8 +3907,6 @@ setAppShareOptions(shareOptions: ShareOption): void
 - 与removeAppShareOptions()方法（删除应用全局的可粘贴的范围）配合使用。
       
 - 需要删除已设置的分享范围时，调用removeAppShareOptions()。
-      
-- 在何处设置就在何处删除，确保分享范围设置和删除的一致性。
      
      
 需要权限： ohos.permission.MANAGE_PASTEBOARD_APP_SHARE_OPTION
@@ -3921,7 +3919,7 @@ setAppShareOptions(shareOptions: ShareOption): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | shareOptions          | [ShareOption](#shareoption9)          | 是          | 可粘贴的范围，参数只允许pasteboard.ShareOption.INAPP。传入其他值时返回错误码401。        
+          | shareOptions          | [ShareOption](#shareoption9)          | 是          | 可粘贴的范围，参数只允许pasteboard.ShareOption中定义的枚举值。传入其他值时返回错误码401。        
              
      
      
@@ -4067,7 +4065,7 @@ detectPatterns(patterns: Array<Pattern>): Promise<Array<Pattern>>
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types. 3. Parameter verification failed.        
+          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
              
      
      
@@ -4279,7 +4277,7 @@ try {
      
 type UpdateCallback = () => void
      
-表示剪贴板内容变更的回调
+表示剪贴板内容变更的回调。
      
 系统能力： SystemCapability.MiscServices.Pasteboard
     

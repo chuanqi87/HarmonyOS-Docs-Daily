@@ -1300,7 +1300,7 @@ tag为SECIMAGE_TAG_CROP_REGION，其值为[CropRegion](#cropregion)类型。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/szaycgOfTxOFlw6koVN4Lw/zh-cn_image_0000002793039818.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Ue2bxIVUSY6BpWGWERp54Q/zh-cn_image_0000002834387907.jpg)
  
   
 []()[]()
@@ -1498,7 +1498,7 @@ hasImageSignature(data: ImageAuthData): Promise<boolean>
  
 错误码：
  
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[可信服务错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-taas)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-taas)。
   
 
 
@@ -1578,7 +1578,7 @@ verifyImageSignature(data: ImageAuthData): Promise<Uint8Array>
  
 错误码：
  
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[可信服务错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-taas)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-taas)。
   
 
 
@@ -1666,7 +1666,7 @@ parseImageMetadata(manifests: Uint8Array): Promise<string>
  
 错误码：
  
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[可信服务错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-taas)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-taas)。
   
 
 

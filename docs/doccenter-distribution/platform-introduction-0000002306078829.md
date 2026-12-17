@@ -29,17 +29,25 @@
  
  
 []()[]()
-#### 企业认证
+#### 实名认证
 
-在使用应用推广引擎相关服务之前，您需要先完成企业服务认证。
+在使用应用推广引擎相关服务之前，您需要先完成实名认证。
  
 实名认证链接：
  
 [https://developer.huawei.com/consumer/cn/verified/enrollment](https://developer.huawei.com/consumer/cn/verified/enrollment)
  
-进一步了解应用推广引擎企业认证流程链接：
+关于实名认证相关的说明可以参考以下链接：
  
-[https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-edrna-process-0000002752798603](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-edrna-process-0000002752798603)
+
+- [企业开发者实名认证](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-edrna-process-0000002752798603)
+
+- [个人开发者实名认证](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-idrna-0000002723008098)
+
+ 
+请根据您的实际情况，进行对应的实名认证后，方可正常使用应用推广引擎的相关服务。
+ 
+
  
  
 []()[]()
@@ -57,7 +65,7 @@
 
 账户持有人或账户持有人授权管理用户可进入账号管理页面进行协作者管理，包括邀请协作者/编辑已有协作者/删除已有协作者，您最多可以授权10个协作者账号。账户持有人可通过“协作者管理”列表页面管理和查看团队内所有用户，管理员仅可管理和查看自己添加的用户。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/lHEoxvqVRwuMUZ0zWLWsxA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/nwdf8up6S5iwm7zfYR_pJQ/caution_3.0-zh-cn.png) 
 
 账户持有人可授权协作者其名下所有应用和全部服务的权限，管理员仅可授权自己权限内的应用范围以及账户持有人的全部服务。
  

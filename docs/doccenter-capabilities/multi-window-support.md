@@ -11,13 +11,13 @@
 
 开发者可以通过在module.json5配置文件中[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)下的supportWindowMode属性增加“floating”字段或使用缺省值以声明应用支持悬浮窗。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/izdZOrrqSfG0eB4aLwEqcg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/WLUksXWiT7CN4W8JGxdZ1w/note_3.0-zh-cn.png) 
  
 supportWindowMode缺省值为["fullscreen", "split", "floating"]。
   
 
  
-supportWindowMode属性主要标识当前UIAbility所支持的窗口模式，支持的字段及含义如下表所示。
+supportWindowMode属性主要标识当前[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability)所支持的窗口模式，支持的字段及含义如下表所示。
   
 
 
@@ -129,7 +129,7 @@ preferMultiWindowOrientation属性主要标识当前UIAbility组件多窗布局�
 
 开发者可以通过在module.json5配置文件中[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)下的supportWindowMode属性增加“split”字段或使用缺省值以声明应用支持分屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/32hc3ludRxmOMefvVNxrHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/3uoKjhPNSBePhQLSW2UD6A/note_3.0-zh-cn.png) 
  
 supportWindowMode缺省值为["fullscreen", "split", "floating"]。
   
@@ -153,7 +153,7 @@ supportWindowMode属性主要标识当前UIAbility所支持的窗口模式，支
 []()[]()
 #### 应用内分屏
 
-应用内分屏功能允许[声明支持分屏](#声明支持分屏)的应用在全屏显示模式下，通过调用startAbility方法启动UIAbility并形成分屏。该功能能够增强应用的多任务处理能力，提升用户的操作体验。
+应用内分屏功能允许[声明支持分屏](#声明支持分屏)的应用在全屏显示模式下，通过调用[startAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#startability-1)方法启动[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability)并形成分屏。该功能能够增强应用的多任务处理能力，提升用户的操作体验。
  
 仅在Tablet设备、PC/2in1设备，以及支持横屏桌面且处于展开状态的折叠屏设备上生效。
  
@@ -161,7 +161,7 @@ supportWindowMode属性主要标识当前UIAbility所支持的窗口模式，支
  
 
 - 
-在应用中获取UIAbilityContext 对象，这是启动分屏所必需的上下文对象，用于后续调用startAbility接口。
+在应用中获取[UIAbilityContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext)对象，这是启动分屏所必需的上下文对象，用于后续调用startAbility()接口。
   
 ```ts
 this.hostContext = this.getUIContext()?.getHostContext() as common.UIAbilityContext;
@@ -169,7 +169,7 @@ this.hostContext = this.getUIContext()?.getHostContext() as common.UIAbilityCont
   
 
 - 
-调用startAbility接口启动UIAbility，形成分屏。调用startAbility接口时，设置StartOptions对象，需要指定窗口模式[windowMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-startoptions#startoptions)，需设置为WINDOW_MODE_SPLIT_PRIMARY或者WINDOW_MODE_SPLIT_SECONDARY。并可根据需要设置其他StartOptions属性或startAbility参数，如Want对象。
+调用startAbility()接口启动UIAbility，形成分屏。调用startAbility()接口时，设置[StartOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-startoptions)对象，需要指定窗口模式[windowMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-startoptions#startoptions)，需设置为WINDOW_MODE_SPLIT_PRIMARY或者WINDOW_MODE_SPLIT_SECONDARY。并可根据需要设置其他StartOptions属性或startAbility()参数，如[Want](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want)对象。
   
 从API版本26.0.0开始，支持使用分屏比例字段[splitRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-startoptions#startoptions)（需设置为EQUAL、PRIMARY_DOMINANT或者SECONDARY_DOMINANT，默认为EQUAL）设置应用内分屏比例。
   
@@ -177,7 +177,11 @@ this.hostContext = this.getUIContext()?.getHostContext() as common.UIAbilityCont
 // 创建StartOptions并设置为主窗口模式，以主窗口占较大比例，副窗口占较小比例的布局启动分屏。
 let option: StartOptions = { windowMode: AbilityConstant.WindowMode.WINDOW_MODE_SPLIT_PRIMARY, splitRatio: window.SplitRatioPreference.PRIMARY_DOMINANT };
 let want: Want = { bundleName: 'com.example.startsplitdemo', abilityName: 'EntryAbility1', moduleName: '' };
-this.hostContext?.startAbility(want, option);
+this.hostContext?.startAbility(want, option).then(() => {
+  hilog.info(DOMAIN, TAG, '启动成功');
+}).catch((err: BusinessError) => {
+  hilog.error(DOMAIN, TAG, `Code: ${err.code}, message: ${err.message}`);
+});
 ```
   
 从API版本26.0.0开始，支持指定窗口模式[windowMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-startoptions#startoptions)为WINDOW_MODE_SPLIT，可从全屏窗口拉起应用内分屏，形成二分屏。在支持三分屏的设备上，从二分屏拉起应用内分屏，形成三分屏。
@@ -186,7 +190,11 @@ this.hostContext?.startAbility(want, option);
 // 创建StartOptions并设置窗口模式为分屏模式WINDOW_MODE_SPLIT，右侧分屏
 let option: StartOptions = { windowMode: AbilityConstant.WindowMode.WINDOW_MODE_SPLIT };
 let want: Want = { bundleName: 'com.example.startsplitdemo', abilityName: 'EntryAbility1', moduleName: '' };
-this.hostContext?.startAbility(want, option);
+this.hostContext?.startAbility(want, option).then(() => {
+  hilog.info(DOMAIN, TAG, '启动成功');
+}).catch((err: BusinessError) => {
+  hilog.error(DOMAIN, TAG, `Code: ${err.code}, message: ${err.message}`);
+});
 ```
   
 
@@ -367,23 +375,23 @@ struct Index {
  
 图1 启动左侧分屏
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/M2NopzevSXKpUS3r1eQMpQ/zh-cn_image_0000002793037084.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/iW8SU61rQF6aWfJ8pqRTAw/zh-cn_image_0000002806145426.gif)
  
 图2 启动右侧分屏
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Zh5RTsfdSpu39aIkeelewg/zh-cn_image_0000002792877114.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/HWMeHmk_T8CoNDIAgWeB4w/zh-cn_image_0000002834385183.gif)
  
 图3 以左分屏占较大比例启动
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/SmGeeHBRRjKYq725WsQErA/zh-cn_image_0000002821837021.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/MKloWEhDRouUgQXdcR_xZQ/zh-cn_image_0000002805985492.gif)
  
 图4 以右分屏占较大比例启动
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/lQtdfd17SV6-BhHwRBz49Q/zh-cn_image_0000002821757023.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/X7loMvw8QB-YygMnwG02HQ/zh-cn_image_0000002834465177.gif)
  
 图5 从二分屏拉起应用内分屏，形成三分屏
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/JPCIEPgQT4GsLJk0DYyvyw/zh-cn_image_0000002793037086.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/yrTsTO_pRBSb5nRlcowIdg/zh-cn_image_0000002806145428.gif)
  
   
 []()[]()

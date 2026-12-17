@@ -21,7 +21,7 @@ MetadataBinding（元数据绑定）指由第三方应用提供[鸿蒙App Linkin
      []()[]()     
 #### 演示示例
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/nRYhh8pkTDKOP9AjmnlUwA/zh-cn_image_0000002821757401.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/s3X0M-GPTAO9iPAprE46Zw/zh-cn_image_0000002805985882.gif)
     
     
      []()[]()     

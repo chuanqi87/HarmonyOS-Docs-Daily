@@ -6,7 +6,7 @@
 
 提供分割线组件，分割不同内容块/内容元素。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/5pRRIwxGRzqgGFo0qnkl1Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7ASAkaLuS9GWgcjSPdpn7g/note_3.0-zh-cn.png) 
  
  该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -111,7 +111,7 @@ strokeWidth(value: number | string)
  
 设置分割线的宽度，支持[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置属性方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Rhem5glRSXKuRL8LRqRpqg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/_4NYkeNrQJm6i7SlnpCFQw/note_3.0-zh-cn.png) 
  
 
 - 分割线的宽度不支持百分比设置。
@@ -265,7 +265,7 @@ struct DividerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/NC9ELKIUSzi1qsQRcwwrGQ/zh-cn_image_0000002793039176.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/fL4eT1dbS3yVNIhANcc_PQ/zh-cn_image_0000002834387281.png)
  
   
 []()[]()
@@ -306,4 +306,4 @@ struct DividerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/kl4Ole1CSHG9l0LTEMSApg/zh-cn_image_0000002792879206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Wffnwq10RAqq7WLjG5uGqQ/zh-cn_image_0000002805987592.png)

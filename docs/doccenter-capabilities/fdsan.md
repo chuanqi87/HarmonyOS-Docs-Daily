@@ -23,7 +23,7 @@ value用于标识实际的owner tag。
      
 tag构成图示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/4cLUYh3LRKyiP9HPAr-SQw/zh-cn_image_0000002792878516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rv7VHeRWQaOvO8LROydaEw/zh-cn_image_0000002805986916.png)
     
     
      []()[]()     
@@ -95,7 +95,7 @@ uint64_t fdsan_create_owner_tag(enum fdsan_owner_type type, uint64_t tag);
         
           | FDSAN_OWNER_TYPE_UNIQUE_FD          | 默认unique_fd对应的type值，保留暂未使用。        
         
-          | FDSAN_OWNER_TYPE_ZIPARCHIVE          | 默认zip压缩文件对应的type值，保留暂未使用。        
+          | FDSAN_OWNER_TYPE_ZIP_ARCHIVE          | 默认zip压缩文件对应的type值，保留暂未使用。        
              
      
      
@@ -281,7 +281,7 @@ int main()
      
 上述代码中的good_write函数会打开一个文件并写入一些字符串，而bad_close函数中也会打开一个文件同时包含double-close问题，这两个线程同时运行执行情况如下图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/N7WhDfI0Tb-EiZPKR4dRSA/zh-cn_image_0000002821838423.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/W3c1ggbPSZSHq-x1PTp2RA/zh-cn_image_0000002834466599.png)
      
 由于每次open返回的文件描述符（fd）是顺序分配的，进入主函数后第一个可用的fd是43。在bad_close 函数中，第一次open返回的fd也是43。关闭之后，43变成可用的fd。在good_write函数中，open返回了第一个可用的fd，即43。然而，由于bad_close函数中存在重复关闭问题，错误地关闭了另一个线程中打开的文件，导致写入失败。
      
@@ -396,7 +396,7 @@ Tid:39450, Name:xample.dfx_test
              
      
      
-OpenFiles列出所有打开的文件
+OpenFiles列出所有打开的文件。
      
 字段说明：
      
@@ -593,7 +593,7 @@ void good_write()
      
 fd快速回收导致报错指向错误属主： 当线程A关闭一个fd后，该fd可能立即被线程B回收并绑定新的tag。此时如果线程A（或系统中其他模块）对该fd执行了非法close或double close，fdsan报错信息中显示的owner将是线程B的tag，而非原始属主的信息。这并不意味着线程B的tag设置有误，而是当前进程内其他业务逻辑存在非法close或double close的问题。
      
-检测与执行的竞态窗口： fdsan_close_with_tag内部在"校验tag"与"执行close"之间存在极小的时间窗口。在多线程并发场景下，fd可能在该窗口内被回收并重新分配给其他线程，导致校验结果指向的属主并非当前fd的实际使用者。
+检测与执行的竞态窗口： fdsan_close_with_tag内部在“校验tag”与“执行close”之间存在极小的时间窗口。在多线程并发场景下，fd可能在该窗口内被回收并重新分配给其他线程，导致校验结果指向的属主并非当前fd的实际使用者。
      
 排查建议： 当看到fdsan报错时，不应直接认定日志中显示的owner就是问题的直接责任方。建议结合fd的生命周期、调用栈信息以及系统中其他模块对fd的使用情况进行综合排查，确认是否存在其他模块的非法close或double close行为。
     

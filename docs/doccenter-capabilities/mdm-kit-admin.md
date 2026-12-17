@@ -7,7 +7,7 @@
      []()[]()     
 #### 概述
      
-企业设备管理扩展能力组件，是设备管理应用必备组件。当开发者为企业开发设备管理应用时，需继承EnterpriseAdminExtensionAbility，在EnterpriseAdminExtensionAbility实例中实现MDM业务逻辑，EnterpriseAdminExtensionAbility实现了系统管理状态变化通知功能，并定义了管理应用激活、去激活、应用安装、卸载事件等回调接口。
+企业设备管理扩展能力组件，是设备管理应用必备组件。当开发者为企业开发设备管理应用时，需继承EnterpriseAdminExtensionAbility，在EnterpriseAdminExtensionAbility实例中实现MDM业务逻辑，EnterpriseAdminExtensionAbility实现了系统管理状态变化通知功能，并定义了管理应用激活、解除激活、应用安装、卸载事件等回调接口。
     
     
      []()[]()     
@@ -39,11 +39,11 @@
      
 新建一个工程后，结构如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/7TETyM4ETiCb7tQgtM06bQ/zh-cn_image_0000002793037454.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/GH1Lwqd5R_WMQy5wlZwYfQ/zh-cn_image_0000002834385553.png)
      
 首先，创建一个EnterpriseAdmin类型的ExtensionAbility（也就是EnterpriseAdminExtensionAbility）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/FGrr-H-ERuyonAUSzCXePg/zh-cn_image_0000002792877484.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/df6Q-kYdT-e9e9iRNbWuqw/zh-cn_image_0000002805985864.png)
      
 其次，打开新建的EnterpriseAdminAbility文件，导入EnterpriseAdminExtensionAbility模块，使其继承EnterpriseAdminExtensionAbility并加上需要的应用通知回调方法，如onAdminEnabled()、onAdminDisabled()等回调方法。当设备管理应用激活或者解除激活时，可以在对应回调方法中接收系统发送通知。
      
@@ -60,7 +60,7 @@ export default class EnterpriseAdminAbility extends EnterpriseAdminExtensionAbil
     // ...
   }
 
-  // 设备管理器应用去激活回调方法，应用可在此回调函数中通知企业管理员设备已脱管。
+  // 设备管理器应用解除激活回调方法，应用可在此回调函数中通知企业管理员设备已脱管。
   onAdminDisabled() {
     console.info('onAdminDisabled');
     // ...

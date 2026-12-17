@@ -13,7 +13,7 @@
      
 使用AttributeModifier对组件进行[动态属性设置](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier)，设置某些属性后出现[JS Crash](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jscrash-guidelines)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/f12T_q-BTmCiAyNo-cMfCw/zh-cn_image_0000002793037060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/X1KL23piTnGjHabRTGfqJQ/zh-cn_image_0000002806145402.png)
      
 解决措施
      
@@ -52,4 +52,4 @@ struct AttributeDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/w7usw3AiQIWBcvx5XYKwMQ/zh-cn_image_0000002792877090.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/2hKc526yTGed2ScON_Pghg/zh-cn_image_0000002834385159.gif)

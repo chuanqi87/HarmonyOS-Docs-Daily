@@ -6,7 +6,7 @@
 
 NDK通过CMake和Ninja编译应用的C/C++代码，编译过程如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/SgEO9abrTD6n6-aE3D0MYg/zh-cn_image_0000002793038470.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/K5wnp6PaQfy4GrEhfqvaxg/zh-cn_image_0000002834386589.png)
  
 核心编译过程如下：
  
@@ -42,12 +42,12 @@ include_directories(${NATIVERENDER_ROOT_PATH}
 # 声明一个产物libentry.so，SHARED表示产物为动态库，hello.cpp为产物的源代码
 add_library(entry SHARED hello.cpp)
 
-# 声明产物entry链接时需要的三方库libace_napi.z.so
-# 这里直接写三方库的名称是因为它是在ndk中，已在链接寻址路径中，无需额外声明
+# 声明产物entry链接时需要的系统库libace_napi.z.so
+# 这里直接写系统库的名称是因为它是在ndk中，已在链接寻址路径中，无需额外声明
 target_link_libraries(entry PUBLIC libace_napi.z.so)
 ```
  
-默认的CMakeLists.txt脚本中添加了编译所需的源代码、头文件以及三方库，开发者可根据实际工程添加自定义编译参数、函数声明、简单的逻辑控制等。
+默认的CMakeLists.txt脚本中添加了编译所需的源代码、头文件以及系统库，开发者可根据实际工程添加自定义编译参数、函数声明、简单的逻辑控制等。
  
   
 []()[]()

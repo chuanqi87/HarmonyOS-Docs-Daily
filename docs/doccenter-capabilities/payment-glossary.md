@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-glossary)
 
 []()[]()  
-# Payment Kit术语表
+# Payment Kit术语
  
  
 []()[]()
@@ -67,10 +67,10 @@ Third-Party Payment；三方支付
 []()[]()
 #### U
 
-User Identity Verification；用户身份验证服务
- 
-用户身份验证服务是鸿蒙支付服务针对元服务和应用开发提供的开放能力，包括[实名信息验证/授权场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-real-name-verification)和[人脸核身实人验证场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-real-name-face-verification)。
- 
 Unified Checkout；通用收银台
  
 通用收银台为鸿蒙生态下的应用和元服务提供收款能力的收银台。
+ 
+User Identity Verification；用户身份验证服务
+ 
+用户身份验证服务是Payment Kit针对元服务和应用开发提供的开放能力，包括[实名信息验证/授权场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-real-name-verification)和[人脸核身实人验证场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-real-name-face-verification)。

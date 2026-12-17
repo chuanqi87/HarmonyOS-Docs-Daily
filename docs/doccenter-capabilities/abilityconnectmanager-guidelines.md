@@ -53,7 +53,7 @@ UIAbility
      
 图1 应用跨设备连接运行机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ZjnOhdOHQSyaczf-RtRUkw/zh-cn_image_0000002821837333.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/xt65TXJXR3WOcAVZ7-tX3A/zh-cn_image_0000002834465489.png)
     
     
      []()[]()     
@@ -218,42 +218,42 @@ function getRemoteDeviceId(): string | undefined {
 ```
      
 ```TypeScript
-  createSession(): void {
-    // 定义peer信息
-    const peerInfo: abilityConnectionManager.PeerInfo = {
-      deviceId: getRemoteDeviceId()!,
-      bundleName: 'com.example.myapplication',
-      moduleName: 'entry',
-      abilityName: 'EntryAbility',
-    };
-    const myRecord: Record<string, string> = {
-      'newKey1': 'value1',
-    };
+createSession(): void {
+  // 定义peer信息
+  const peerInfo: abilityConnectionManager.PeerInfo = {
+    deviceId: getRemoteDeviceId()!,
+    bundleName: 'com.example.myapplication',
+    moduleName: 'entry',
+    abilityName: 'EntryAbility',
+  };
+  const myRecord: Record<string, string> = {
+    'newKey1': 'value1',
+  };
 
-    // 定义连接选项
-    const connectOption: abilityConnectionManager.ConnectOptions = {
-      needSendData: true,
-      startOptions: abilityConnectionManager.StartOptionParams.START_IN_FOREGROUND,
-      parameters: myRecord
-    };
-    console.info(TAG + JSON.stringify(peerInfo))
-    console.info(TAG + JSON.stringify(connectOption))
-    let context = this.getUIContext().getHostContext();
-    try {
-      this.sessionId = abilityConnectionManager.createAbilityConnectionSession('collabTest', context, peerInfo, connectOption);
-      hilog.info(0x0000, 'testTag', 'createSession sessionId is', this.sessionId);
-      abilityConnectionManager.connect(this.sessionId).then((connectResult) => {
-        if (!connectResult.isConnected) {
-          hilog.info(0x0000, 'testTag', 'connect failed');
-          return;
-        }
-      }).catch(() => {
+  // 定义连接选项
+  const connectOption: abilityConnectionManager.ConnectOptions = {
+    needSendData: true,
+    startOptions: abilityConnectionManager.StartOptionParams.START_IN_FOREGROUND,
+    parameters: myRecord
+  };
+  console.info(TAG + JSON.stringify(peerInfo))
+  console.info(TAG + JSON.stringify(connectOption))
+  let context = this.getUIContext().getHostContext();
+  try {
+    this.sessionId = abilityConnectionManager.createAbilityConnectionSession('collabTest', context, peerInfo, connectOption);
+    hilog.info(0x0000, 'testTag', 'createSession sessionId is', this.sessionId);
+    abilityConnectionManager.connect(this.sessionId).then((connectResult) => {
+      if (!connectResult.isConnected) {
         hilog.error(0x0000, 'testTag', 'connect failed');
-      })
-    } catch (error) {
-      hilog.error(0x0000, 'testTag', error);
-    }
+        return;
+      }
+    }).catch(() => {
+      hilog.error(0x0000, 'testTag', 'connect failed');
+    })
+  } catch (error) {
+    hilog.error(0x0000, 'testTag', error);
   }
+}
 ```
      
 2.设备B
@@ -303,30 +303,52 @@ createSessionFromWant(collabParam: Record<string, Object>): number {
      
 在应用创建会话成功并获得sessionId后，开发者可调用on()方法进行对应事件的监听，通过触发回调函数的方式通知监听者，以便执行对应业务。
      
-```ts
-import { abilityConnectionManager } from '@kit.DistributedServiceKit';
-import { hilog } from '@kit.PerformanceAnalysisKit';
-
-abilityConnectionManager.on("connect", this.sessionId,(callbackInfo) => {
-  hilog.info(0x0000, 'testTag', 'session connect, sessionId is', callbackInfo.sessionId);
-});
-abilityConnectionManager.on("disconnect", this.sessionId,(callbackInfo) => {
-  hilog.info(0x0000, 'testTag', 'session disconnect, sessionId is', callbackInfo.sessionId);
-});
-abilityConnectionManager.on("receiveMessage", this.sessionId,(callbackInfo) => {
-  hilog.info(0x0000, 'testTag', 'session receiveMessage, sessionId is', callbackInfo.sessionId);
-});
+```TypeScript
+registerSessionEvent(sessionId: number) {
+  abilityConnectionManager.on('connect',sessionId,(callbackInfo) => {
+    try {
+      AppStorage.setOrCreate<boolean>('isConnected', true);
+      AppStorage.setOrCreate<string>('receiveMessage', 'connect success');
+    } catch (err) {
+      console.error(TAG + 'Failed to update AppStorage in connect callback. Error: ' + JSON.stringify(err) ?? '');
+    }
+  });
+  abilityConnectionManager.on('disconnect',sessionId,(callbackInfo) => {
+    try {
+      abilityConnectionManager.destroyAbilityConnectionSession(sessionId)
+      AppStorage.setOrCreate<boolean>('isConnected', false);
+      AppStorage.setOrCreate<string>('receiveMessage', 'session disconnect');
+    } catch (err) {
+      console.error(TAG + 'Failed to handle disconnect. Error: ' + JSON.stringify(err) ?? '');
+    }
+  })
+  abilityConnectionManager.on('receiveMessage',sessionId,(callbackInfo) => {
+    try {
+      AppStorage.setOrCreate<string>('receiveMessage', callbackInfo.msg);
+      if (callbackInfo.msg == 'startStream') {
+        hilog.info(0x0000, 'testTag', 'startStream');
+      }
+    } catch (err) {
+      console.error(TAG + 'Failed to handle receiveMessage. Error: ' + JSON.stringify(err) ?? '');
+    }
+  })
+  abilityConnectionManager.on('receiveData',sessionId,(callbackInfo) => {
+    try {
+      let decoder = util.TextDecoder.create('utf-8');
+      let str = decoder.decodeToString(new Uint8Array(callbackInfo.data));
+      AppStorage.setOrCreate<string>('receiveMessage', str);
+    } catch (err) {
+      console.error(TAG + 'Failed to handle receiveData. Error: ' + JSON.stringify(err) ?? '');
+    }
+  })
+}
 ```
      
 发送消息
      
 应用连接成功后，开发者可在设备A或者设备B上调用sendMessage()方法给对端应用发送文本信息。
      
-```ts
-import { abilityConnectionManager } from '@kit.DistributedServiceKit';
-import { hilog } from '@kit.PerformanceAnalysisKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
+```TypeScript
 abilityConnectionManager.sendMessage(this.sessionId, 'message send success').then(() => {
   hilog.info(0x0000, 'testTag', 'sendMessage success');
 }).catch((error: BusinessError) => {
@@ -338,14 +360,7 @@ abilityConnectionManager.sendMessage(this.sessionId, 'message send success').the
      
 应用连接成功后，开发者可在设备A或者设备B上调用sendData()方法给对端应用发送字节数据。
      
-```ts
-import { abilityConnectionManager } from '@kit.DistributedServiceKit';
-import { hilog } from '@kit.PerformanceAnalysisKit';
-import { util } from '@kit.ArkTS';
-
-let textEncoder = util.TextEncoder.create("utf-8");
-const arrayBuffer  = textEncoder.encodeInto("data send success");
-
+```TypeScript
 abilityConnectionManager.sendData(this.sessionId, arrayBuffer.buffer).then(() => {
   hilog.info(0x0000, 'testTag', 'sendData success');
 }).catch(() => {
@@ -357,19 +372,18 @@ abilityConnectionManager.sendData(this.sessionId, arrayBuffer.buffer).then(() =>
      
 业务协同完毕后需及时结束协同状态。若是后续短期内还有协同需要，可调用disconnect()方法断开应用间的连接，保留sessionId，以便下次继续使用该sessionId进行连接。若是短期无需使用协同业务，可直接调用destroyAbilityConnectionSession()接口销毁会话，此时会自动断开连接。
      
-```ts
-import { abilityConnectionManager } from '@kit.DistributedServiceKit';
-import { hilog } from '@kit.PerformanceAnalysisKit';
+```TypeScript
+disconnectRemoteAbility(): void {
+  hilog.info(0x0000, 'testTag', 'disconnectRemoteAbility begin');
+  if (this.sessionId == -1) {
+    hilog.error(0x0000, 'testTag', 'Invalid session ID.');
+    return;
+  }
+  abilityConnectionManager.disconnect(this.sessionId);
 
-hilog.info(0x0000, 'testTag', 'disconnectRemoteAbility begin');
-if (this.sessionId == -1) {
-  hilog.info(0x0000, 'testTag', 'Invalid session ID.');
-return;
+  hilog.info(0x0000, 'testTag', 'destroyAbilityConnectionSession called');
+  abilityConnectionManager.destroyAbilityConnectionSession(this.sessionId);
 }
-abilityConnectionManager.disconnect(this.sessionId);
-
-hilog.info(0x0000, 'testTag', 'destroyAbilityConnectionSession called');
-abilityConnectionManager.destroyAbilityConnectionSession(this.sessionId);
 ```
     
     
@@ -385,7 +399,7 @@ abilityConnectionManager.destroyAbilityConnectionSession(this.sessionId);
       
 - 点击设备A应用的“sendData”按钮，此时设备B上的应用会触发on()方法的回调，接收该字节流。
       
-- 点击设备A或设备B应用的“disconnect”按钮，此时双端会断开连接，触发connect()接口的回调，将断连信息上报给双端应用。
+- 点击设备A或设备B应用的“disconnect”按钮，此时双端会断开连接，触发disconnect()接口的回调，将断连信息上报给双端应用。
      
     
     

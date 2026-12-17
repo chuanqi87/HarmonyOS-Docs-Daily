@@ -13,19 +13,19 @@
 []()[]()
 #### [h2]HAP基础任务流程图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Jz556R9WSLG8WHcxSHpr6g/zh-cn_image_0000002792001002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4tRgvmacTIy__VeP1sK8KQ/zh-cn_image_0000002827190991.png)
  
  
 []()[]()
 #### [h2]HSP基础任务流程图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/VXhfhkkQRX6-xfHZYtPo_g/zh-cn_image_0000002820720971.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/cvtNtmaESVudtvawQsdK_g/zh-cn_image_0000002827031037.png)
  
  
 []()[]()
 #### [h2]HAR基础任务流程图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Zu19qJzbSGufS5TgZvsocw/zh-cn_image_0000002820720973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/01B-k_IrRImqXfCxL2PPQg/zh-cn_image_0000002798591148.png)
  
  
 []()[]()
@@ -39,7 +39,7 @@ hvigorw taskTree
  
 获取任务树时会根据工程中的模块，将模块中注册的任务以下图形式输出：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/eLQwtuLKSEi3rMPE29dWOg/zh-cn_image_0000002792001006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/fLm6hSPEQ76COhC4gUf3UQ/zh-cn_image_0000002798591150.png)
  
 执行顺序举例说明：如图所示，assembleHap依赖SignHap，SignHap依赖于PackageHap；则任务执行顺序则为PackageHap->SignHap->assembleHap。
  

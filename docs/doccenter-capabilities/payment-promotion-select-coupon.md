@@ -17,7 +17,7 @@
      
 选券场景效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/bE-AOPDtQSui9V4Gwhl0Fw/zh-cn_image_0000002792878224.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/1gijiVRcTJK2ZKVyPkqFCA/zh-cn_image_0000002834466305.png)
     
     
      []()[]()     
@@ -39,7 +39,7 @@
      
 关于选券场景的业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/FeQ9FtdjT_uBfTibcOaRWw/zh-cn_image_0000002821838131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/xeuxtCKhT12-OXg1NEgFuA/zh-cn_image_0000002806146552.png)
      
       
 -        
@@ -119,7 +119,7 @@ Payment Kit客户端给商户客户端返回券信息。
      []()[]()     
 #### 接口说明
      
-查询用户可用券场景和选券场景涉及接口如下，更详细信息详见[API接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-promotionservice#startpromotionentrydialog)。
+查询用户可用券场景和选券场景涉及接口如下，更详细信息详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-promotionservice#startpromotionentrydialog)。
      
       
                
@@ -139,7 +139,7 @@ Payment Kit客户端给商户客户端返回券信息。
      []()[]()     
 #### [h2]查询用户可用券
      
-6.1.1(24)版本前，在拉起选券组件前，商户根据[查询用户可用券](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-inquiry)接口查询用户可用券，如果用户无可用券可不拉起选券组件。业务接口请求示例代码可参考[业务接口请求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-server-connect#业务接口请求)。
+6.1.1(24)版本前，在拉起选券组件前，商户根据[查询用户可用平台券](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-inquiry)接口查询用户可用券，如果用户无可用券可不拉起选券组件。业务接口请求示例代码可参考[业务接口请求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-server-connect#业务接口请求)。
      
 从6.1.1(24)版本开始，客户端可调[getOrderAvailableCoupons](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-promotionservice#getorderavailablecoupons)接口查询用户可用券。示例代码如下：
      

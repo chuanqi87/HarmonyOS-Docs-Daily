@@ -8,7 +8,7 @@
     
 在阅读本文档前，建议提前阅读：[@Builder](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-builder)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/gErztPOPQ-KYhJWoRjsb9w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Nz8gOp7TScCAy0t_d_Ha-g/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。
       
@@ -93,7 +93,7 @@ struct Parent {
      
 示例效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/1Hza2o2mRGCY5OGtOE5KIw/zh-cn_image_0000002821756157.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-RkFLFeHQdyFL2wvWnG4nQ/zh-cn_image_0000002834464317.png)
      
       
 -        
@@ -157,7 +157,7 @@ struct Parent {
      
 示例效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/XJqIHGQbRe6zdaCBAQUBzg/zh-cn_image_0000002793036222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/GJqr0sVQTjSdLoIbq6YUIA/zh-cn_image_0000002806144564.png)
     
     
      []()[]()     
@@ -242,7 +242,7 @@ struct Parent {
      
 示例效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/QZoA2DL3Sc2wEdFCqPyBtw/zh-cn_image_0000002792876254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/qFQHUL0sSgW29KjuvV_qjA/zh-cn_image_0000002834384323.png)
     
     
      []()[]()     
@@ -250,7 +250,7 @@ struct Parent {
      
 在自定义组件中，使用@BuilderParam装饰的属性可通过尾随闭包进行初始化。初始化时，组件后需紧跟一个大括号“{}”形成尾随闭包场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/8yLmtuFzSi6BQS6e51pYgQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/gpbQ_m5RTKybSFS_Z38kxQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -323,7 +323,7 @@ struct CustomContainerUser {
      
 示例效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/fvx72pcNRKKk8SXHzlwfeA/zh-cn_image_0000002821836159.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/PKxW-mTqRtS0U_O6nPXk6g/zh-cn_image_0000002805984632.gif)
      
 可以使用全局或局部@Builder通过尾随闭包的形式对[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)装饰的自定义组件中的@BuilderParam装饰的方法进行初始化。
      
@@ -399,7 +399,7 @@ struct ParentPage {
      
 示例效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/oFaJM1yuR4mLt3eKV9Fu4A/zh-cn_image_0000002821756159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/l400zQ9aQ3CCGmz2GZIqEg/zh-cn_image_0000002834464319.png)
     
     
      []()[]()     
@@ -407,7 +407,7 @@ struct ParentPage {
      
 当@Builder封装的系统组件包含跳转逻辑时，所有调用该@Builder的自定义组件将具备该跳转功能。如果需要禁用特定组件的跳转功能，可使用@BuilderParam来隔离跳转逻辑。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/vmMCITAsTlGyqp4LI038zA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/x7gdiFs2RXCudTdZt8Z1YA/note_3.0-zh-cn.png)       
        
 当前示例代码中使用了Navigation组件导航，具体实现逻辑可以查询[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-architecture)指南。
       
@@ -522,7 +522,7 @@ struct HelloWorldPage {
      
 示例效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/UoGVfC_qTDqyjM9QHtSo2g/zh-cn_image_0000002793036224.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Sm21l_d9Qryo7bELEX9Bzg/zh-cn_image_0000002806144568.gif)
     
     
      []()[]()     
@@ -610,7 +610,7 @@ struct ParentPage {
      
 示例效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/33PsKSygSbmgsi3XeYI_aA/zh-cn_image_0000002792876256.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/vWdnFDZgShiyrnPEEVGpeg/zh-cn_image_0000002834384325.png)
     
     
      []()[]()     
@@ -698,7 +698,7 @@ struct ParentPage {
      
 示例效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Lz7GSdcdSmy6_2nCiRUbVQ/zh-cn_image_0000002821836161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/iVcKJQePRIeTWT_ptEp8qw/zh-cn_image_0000002805984634.png)
     
     
      []()[]()     
@@ -832,7 +832,7 @@ function globalBuilder() {
 struct CustomBuilderDemo {
   build() {
     Column() {
-      // 由于未对@Require装饰的变量ChildBuilder进行赋值，会出现编译和编辑报错。
+      // 由于未对@Require装饰的变量childBuilder进行赋值，会出现编译和编辑报错。
       ChildPage()
     }
   }
@@ -840,11 +840,11 @@ struct CustomBuilderDemo {
 
 @Component
 struct ChildPage {
-  @Require @BuilderParam ChildBuilder: () => void = globalBuilder;
+  @Require @BuilderParam childBuilder: () => void = globalBuilder;
 
   build() {
     Column() {
-      this.ChildBuilder()
+      this.childBuilder()
     }
   }
 }

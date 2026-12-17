@@ -3,11 +3,10 @@
 []()[]()  
 # 应用冻屏类问题优化建议
  
-
+ 
 []()[]()
 #### 优化建议1：多线程操作锁时，需要合理使用lock_guard这类自动控制持锁和释放锁的管理方式
 
- 
 以下代码为没有考虑到多线程操作时锁的时序问题，从而导致死锁。
  
 ```cpp
@@ -38,20 +37,20 @@ int AppFreezeAdvisePositive() {
 }
 ```
  
+  
 []()[]()
 #### 优化建议2：不要在主线程中提交大量重复或耗时操作
 
- 
 应用发生冻屏，但是主线程中却没有识别到耗时函数调用。
  
-```screen
+```typescript
 function getForeachKey(item : ItemType) : string {
     // ...
     return `${item.xxx2}${item.xxx2}...${item.themeStyle}`;
-} // Frequent timeFrequent time-consuming logic accumulates into app-freezing durations
+} // If this logic is time-consuming and executed frequently, the total duration becomes the time-consuming operation that causes app freeze
 ```
  
-```screen
+```typescript
 function xxxFunction1(fileUris : string[]): void {
     // ...
     for (const fileuri of fileUris) {
@@ -65,9 +64,13 @@ function xxxFunction1(fileUris : string[]): void {
 优化建议：
  
 
-- 不要在主线程中提交大量重复或耗时操作，需要合理控制页面刷新的范围，考虑大量组件、频繁刷新等场景。
+- 
+不要在主线程中提交大量重复或耗时操作，需要合理控制页面刷新的范围，考虑大量组件、频繁刷新等场景。
+  
 
-- 请求云测数据需进行无网/弱网等边界场景测试，避免在生命周期函数中执行耗时操作。
+- 
+请求云测数据需进行无网/弱网等边界场景测试，避免在生命周期函数中执行耗时操作。
+  
 
  
 ```screen

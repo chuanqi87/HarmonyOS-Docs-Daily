@@ -177,8 +177,8 @@ struct Index {
  
 静止状态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/lyrJO_zBRYK1nILhzUEA9Q/zh-cn_image_0000002821759863.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/6w26PCk4RCaeZ1YSYNH57g/zh-cn_image_0000002805988614.png)
  
 播放状态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ZO0aR-CuQJe6SslTvLBdtw/zh-cn_image_0000002793039934.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/b-gL9nu9Qieu_hVaZcM4Ig/zh-cn_image_0000002834468305.png)

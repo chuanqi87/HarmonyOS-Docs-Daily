@@ -6,7 +6,7 @@
     
 提供静态卡片交互组件，用于静态卡片内部和卡片提供方应用间的交互，当前支持router、message和call三种类型的事件。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/yARtAM1SQoyTdQXFOSsYpg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/POB3WEbARPOO7xy440nedg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -198,7 +198,7 @@ struct FormLinkDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/R6H0SXziQ220p_XXRDZA-Q/zh-cn_image_0000002821759247.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/c8W9QzBET6aJLsY8VtsO2A/zh-cn_image_0000002806147658.png)
      
 待跳转应用 [module.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#skills标签) uris 配置示例：
      

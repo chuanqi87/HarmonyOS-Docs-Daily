@@ -165,7 +165,7 @@ collectAllLibs
 
 - true：不限制后缀，即收集所有文件（包括无后缀文件）。
 
-- false（缺省默认值）：限制后缀为.so，即只收集后缀为.so的文件。
+- false（默认值）：限制后缀为.so，即只收集后缀为.so的文件。
 
   
  
@@ -179,7 +179,7 @@ excludeFromHar
 构建HAR时，是否排除依赖HAR模块中的.so文件，排除时，依赖HAR模块的.so文件不会被打包到产物中。
  
 
-- true（缺省默认值）：排除。
+- true（默认值）：排除。
 
 - false：不排除。
 
@@ -203,7 +203,7 @@ excludeSoFromInterfaceHar
 
 - true：排除。HAR产物不包含.so文件，HSP产物包含.so文件。
 
-- false（缺省默认值）：不排除。HAR产物和HSP产物都包含.so文件。
+- false（默认值）：不排除。HAR产物和HSP产物都包含.so文件。
 
  
  说明： 
@@ -239,7 +239,7 @@ ets文件中是否能够加载libs/{ABI}/子目录下的.so文件，其中{ABI}�
 
 - true：能够加载libs/{ABI}根目录及子目录下的.so文件。
 
-- false（缺省默认值）：只能加载libs/{ABI}根目录下的.so文件。
+- false（默认值）：只能加载libs/{ABI}根目录下的.so文件。
 
  
  说明： 
@@ -315,7 +315,7 @@ enableOverride
 
 - true：允许。
 
-- false（缺省默认值）：不允许。
+- false（默认值）：不允许。
 
   
  
@@ -343,7 +343,7 @@ select的优先级高于excludes、pickFirsts等配置项。
 - 三方包（包括远程三方包及本地har包）的优先级高于本地依赖模块的优先级。
 
 - 按照广度优先的遍历方式来收集依赖，如下图，优先级顺序为current > library0 > library1 > library5 > library2 > library3 > library4。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/MiPMiEPjTPCrdghShGx1Xg/zh-cn_image_0000002820721251.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2aTdZEG9QvKnLfpjSXwKbQ/zh-cn_image_0000002798750992.png)
  
 
  
@@ -427,7 +427,7 @@ exclude
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/gbgOm3IbSVOwzk3vHHpuOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Ag8fVWqhQH6QSwUJfOO7pA/note_3.0-zh-cn.png) 
 
 includePattern/excludePattern字段和include/exclude字段不能同时配置。
  
@@ -541,7 +541,7 @@ strip
 是否移除.so文件中的符号表、调试信息。
  
 
-- true（缺省默认值）：移除。
+- true（默认值）：移除。
 
 - false：不移除。
 

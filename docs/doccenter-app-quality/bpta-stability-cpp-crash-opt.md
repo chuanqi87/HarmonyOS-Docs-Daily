@@ -3,7 +3,7 @@
 []()[]()  
 # CppCrash类问题优化建议
  
-
+ 
 []()[]()
 #### 优化建议1：使用map\vector\list\set等STL库时，要避免数据竞争
 
@@ -23,20 +23,20 @@ void EraseMapItem1(int key)
 ```cpp
 void EraseMapItem2(int key)
 {
-    // 加锁
+    // lock
     std::lock_guard<std::mutex> lock(mutex_);
     appRunningRecordMap_.erase(key);
 }
 
 void FindMapItem(int key)
 {
-    // 加锁
+    // lock
     std::lock_guard<std::mutex> lock(mutex_);
     appRunningRecordMap_.find(key);
 }
 ```
  
- 
+  
 []()[]()
 #### 优化建议2：多线程访问全局变量/静态变量/类成员变量，如果涉及修改删除操作，对其所有操作都要加锁保护
 
@@ -51,7 +51,7 @@ void MainFunc()
     g_list.push_back(xxx);
 }
 
-// 线程1
+// Thread1
 void Thread1Func()
 {
     for (auto &ptr : g_list) {
@@ -59,17 +59,17 @@ void Thread1Func()
     }
 }
 
-// 线程2
+// Thread2
 void Thread2Func()
 {
-    g_list.clear(); // 此处清空list，可能会造成线程1使用g_list时发生崩溃
+    g_list.clear(); // Clearing the list here may cause thread 1 to crash when using g_list
 }
 ```
  
 正确示例：
  
 ```cpp
-// 线程1
+// Thread1
 void Thread1FuncEx()
 {
     std::lock_guard<std::mutex> lock(mutexEx_);
@@ -78,7 +78,7 @@ void Thread1FuncEx()
     }
 }
 
-// 线程2
+// Thread2
 void Thread2FuncEx()
 {
     std::lock_guard<std::mutex> lock(mutexEx_);
@@ -86,7 +86,7 @@ void Thread2FuncEx()
 }
 ```
  
- 
+  
 []()[]()
 #### 优化建议3：谨慎在异步场景lambda表达式中使用引用捕获，注意变量生命周期
 
@@ -102,7 +102,7 @@ void Checker::Detection(std::string& url)
             }
         }
     );
-    // 这里url变量即将析构
+    // The URL variable here is about to be constructed
 }
 
 bool Checker::DoCheck(const std::string& url)
@@ -124,11 +124,11 @@ void Checker::Detection2(std::string& url)
             }
         }
     );
-    // 这里url变量即将析构，但lambda已经有自己的拷贝
+    // The URL variable here is about to be parsed, but lambda already has its own copy
 }
 ```
  
- 
+  
 []()[]()
 #### 优化建议4：智能指针和裸指针使用前，都要进行判空
 
@@ -148,7 +148,7 @@ if (smartPointer != nullptr) {
 }
 ```
  
- 
+  
 []()[]()
 #### 优化建议5：不要使用多个智能指针管理同一个裸指针
 
@@ -156,8 +156,8 @@ if (smartPointer != nullptr) {
  
 ```cpp
 Object* xxx = new Object();
-std::shared_ptr<Object> xxx1(xxx); // xxx1引用计数减为0时析构一次xxx
-std::shared_ptr<Object> xxx2(xxx); // xxx2引用计数减为0时析构一次xxx
+std::shared_ptr<Object> xxx1(xxx); // Construct xxx once when the reference count of xxx1 decreases to 0
+std::shared_ptr<Object> xxx2(xxx); // Construct xxx once when the reference count of xxx2 decreases to 0
 ```
  
 正确示例：
@@ -166,16 +166,17 @@ std::shared_ptr<Object> xxx2(xxx); // xxx2引用计数减为0时析构一次xxx
 std::shared_ptr<Object> xxx = std::make_shared<Object>();
 ```
  
- 
+  
 []()[]()
 #### 优化建议6：不要从智能指针中取出裸指针继续使用
 
 错误示例：
  
 ```cpp
-auto smartPointer = std::make_shared<Object>(); // smartPointer引用计数减为0时析构
+// When the reference count of smartPointer decreases to 0, it decomposes
+auto smartPointer = std::make_shared<Object>();
 auto pointer = smartPointer.get();
-pointer->method(); // 当smartPinter析构后继续使用pointer可能发生crash
+pointer->method(); // Continuing to use the pointer after smartInterp analysis may result in crashes
 ```
  
 正确示例：
@@ -185,7 +186,7 @@ auto smartPointer = std::make_shared<Object>();
 smartPointer->method();
 ```
  
- 
+  
 []()[]()
 #### 优化建议7：禁止将裸指针构造为智能指针后，继续使用或主动释放裸指针
 
@@ -193,9 +194,10 @@ smartPointer->method();
  
 ```cpp
 Object* pointer = new Object();
-std::shared_ptr<Object> smartPointer(pointer); // smartPointer引用计数减为0时析构
-pointer->method(); // 当smartPointer析构后继续使用pointer可能发生crash
-delete pointer; // 主动释放裸指针发生crash
+// When the reference count of smartPointer decreases to 0, it decomposes
+std::shared_ptr<Object> smartPointer(pointer);
+pointer->method(); // Continuing to use the smartPointer after analysis may result in a crash
+delete pointer; // Proactively releasing the bare pointer causes a crash
 ```
  
 正确示例：
@@ -205,42 +207,52 @@ auto smartPointer = std::make_shared<Object>();
 smartPointer->method();
 ```
  
- 
+  
 []()[]()
 #### 优化建议8：禁止在信号处理流程中调用非异步安全函数和使用map\vector\list\set等STL库
 
 错误示例：
  
 ```cpp
-static void SignalHandler(int signo, siginfo_t* si, void* context) // 信号处理函数
+static void SignalHandler(int signo, siginfo_t* si, void* context) // Signal processing function
 {
-    char *c = (char*)malloc(10); // 禁止使用malloc，malloc是非异步安全函数
+    // Prohibit the use of malloc, malloc is a non asynchronous secure function
+    char *c = (char*)malloc(10);
+    if (c == nullptr) {
+        return;
+    }
 }
 ```
  
 正确示例：
  
 ```cpp
-static void SignalHandlerEx(int signo, siginfo_t* si, void* context) // 信号处理函数
+static void SignalHandlerEx(int signo, siginfo_t* si, void* context) // Signal processing function
 {
     char c[10] = {0};
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ZIHj7PuVTiWCEJZ5zWT5rQ/caution_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/k32O8VWYQcia1NNTaYvR9w/caution_3.0-zh-cn.png) 
+ 
 信号处理函数直接或间接调用的对象或函数需确保异步安全。
- 
+  
 malloc是非异步安全函数，因此在信号处理函数中，
- 
+  
 
-- 禁止在堆上申请内存
+- 
+禁止在堆上申请内存
+  
 
-- 禁止使用STL类对象，比如在堆动态分配内存的string、vector、list、set、map...
+- 
+禁止使用STL类对象，比如在堆动态分配内存的string、vector、list、set、map...
+  
 
-- 调用的外部函数，需确保该函数异步安全，典型非异步安全的getproctid、fgets、fopen...
+- 
+调用的外部函数，需确保该函数异步安全，典型非异步安全的getproctid、fgets、fopen...
+  
 
- 
+  
 
  
 异步安全函数列表
@@ -249,357 +261,81 @@ malloc是非异步安全函数，因此在信号处理函数中，
   
 
 
- | 
-_Exit()
-   | 
-fexecve()
-   | 
-posix_trace_event()
-   | 
-sigprocmask()
+ | 异步安全函数  |    |    |   
   
+ | _Exit()  | fexecve()  | posix_trace_event()  | sigprocmask() 
  
- | 
-_exit()
-   | 
-fork()
-   | 
-pselect()
-   | 
-sigqueue()
-  
+ | _exit()  | fork()  | pselect()  | sigqueue() 
  
- | 
-abort()
-   | 
-fstat()
-   | 
-pthread_kill()
-   | 
-sigset()
-  
+ | abort()  | fstat()  | pthread_kill()  | sigset() 
  
- | 
-accept()
-   | 
-fstatat()
-   | 
-pthread_self()
-   | 
-sigsuspend()
-  
+ | accept()  | fstatat()  | pthread_self()  | sigsuspend() 
  
- | 
-access()
-   | 
-fsync()
-   | 
-pthread_sigmask()
-   | 
-sleep()
-  
+ | access()  | fsync()  | pthread_sigmask()  | sleep() 
  
- | 
-aio_error()
-   | 
-ftruncate()
-   | 
-raise()
-   | 
-sockatmark()
-  
+ | aio_error()  | ftruncate()  | raise()  | sockatmark() 
  
- | 
-aio_return()
-   | 
-futimens()
-   | 
-read()
-   | 
-socket()
-  
+ | aio_return()  | futimens()  | read()  | socket() 
  
- | 
-aio_suspend()
-   | 
-getegid()
-   | 
-readlink()
-   | 
-socketpair()
-  
+ | aio_suspend()  | getegid()  | readlink()  | socketpair() 
  
- | 
-alarm()
-   | 
-geteuid()
-   | 
-readlinkat()
-   | 
-stat()
-  
+ | alarm()  | geteuid()  | readlinkat()  | stat() 
  
- | 
-bind()
-   | 
-getgid()
-   | 
-recv()
-   | 
-symlink()
-  
+ | bind()  | getgid()  | recv()  | symlink() 
  
- | 
-cfgetispeed()
-   | 
-getgroups()
-   | 
-recvfrom()
-   | 
-symlinkat()
-  
+ | cfgetispeed()  | getgroups()  | recvfrom()  | symlinkat() 
  
- | 
-cfgetospeed()
-   | 
-getpeername()
-   | 
-recvmsg()
-   | 
-tcdrain()
-  
+ | cfgetospeed()  | getpeername()  | recvmsg()  | tcdrain() 
  
- | 
-cfsetispeed()
-   | 
-getpgrp()
-   | 
-rename()
-   | 
-tcflow()
-  
+ | cfsetispeed()  | getpgrp()  | rename()  | tcflow() 
  
- | 
-cfsetospeed()
-   | 
-getpid()
-   | 
-renameat()
-   | 
-tcflush()
-  
+ | cfsetospeed()  | getpid()  | renameat()  | tcflush() 
  
- | 
-chdir()
-   | 
-getppid()
-   | 
-rmdir()
-   | 
-tcgetattr()
-  
+ | chdir()  | getppid()  | rmdir()  | tcgetattr() 
  
- | 
-chmod()
-   | 
-getsockname()
-   | 
-select()
-   | 
-tcgetpgrp()
-  
+ | chmod()  | getsockname()  | select()  | tcgetpgrp() 
  
- | 
-chown()
-   | 
-getsockopt()
-   | 
-sem_post()
-   | 
-tcsendbreak()
-  
+ | chown()  | getsockopt()  | sem_post()  | tcsendbreak() 
  
- | 
-clock_gettime()
-   | 
-getuid()
-   | 
-send()
-   | 
-tcsetattr()
-  
+ | clock_gettime()  | getuid()  | send()  | tcsetattr() 
  
- | 
-close()
-   | 
-kill()
-   | 
-sendmsg()
-   | 
-tcsetpgrp()
-  
+ | close()  | kill()  | sendmsg()  | tcsetpgrp() 
  
- | 
-connect()
-   | 
-link()
-   | 
-sendto()
-   | 
-time()
-  
+ | connect()  | link()  | sendto()  | time() 
  
- | 
-creat()
-   | 
-linkat()
-   | 
-setgid()
-   | 
-timer_getoverrun()
-  
+ | creat()  | linkat()  | setgid()  | timer_getoverrun() 
  
- | 
-dup()
-   | 
-listen()
-   | 
-setpgid()
-   | 
-timer_gettime()
-  
+ | dup()  | listen()  | setpgid()  | timer_gettime() 
  
- | 
-dup2()
-   | 
-lseek()
-   | 
-setsid()
-   | 
-timer_settime()
-  
+ | dup2()  | lseek()  | setsid()  | timer_settime() 
  
- | 
-execl()
-   | 
-lstat()
-   | 
-setsockopt()
-   | 
-times()
-  
+ | execl()  | lstat()  | setsockopt()  | times() 
  
- | 
-execle()
-   | 
-mkdir()
-   | 
-setuid()
-   | 
-umask()
-  
+ | execle()  | mkdir()  | setuid()  | umask() 
  
- | 
-execv()
-   | 
-mkdirat()
-   | 
-shutdown()
-   | 
-uname()
-  
+ | execv()  | mkdirat()  | shutdown()  | uname() 
  
- | 
-execve()
-   | 
-mkfifo()
-   | 
-sigaction()
-   | 
-unlink()
-  
+ | execve()  | mkfifo()  | sigaction()  | unlink() 
  
- | 
-faccessat()
-   | 
-mkfifoat()
-   | 
-sigaddset()
-   | 
-unlinkat()
-  
+ | faccessat()  | mkfifoat()  | sigaddset()  | unlinkat() 
  
- | 
-fchdir()
-   | 
-mknod()
-   | 
-sigdelset()
-   | 
-utime()
-  
+ | fchdir()  | mknod()  | sigdelset()  | utime() 
  
- | 
-fchmod()
-   | 
-mknodat()
-   | 
-sigemptyset()
-   | 
-utimensat()
-  
+ | fchmod()  | mknodat()  | sigemptyset()  | utimensat() 
  
- | 
-fchmodat()
-   | 
-open()
-   | 
-sigfillset()
-   | 
-utimes()
-  
+ | fchmodat()  | open()  | sigfillset()  | utimes() 
  
- | 
-fchown()
-   | 
-openat()
-   | 
-sigismember()
-   | 
-wait()
-  
+ | fchown()  | openat()  | sigismember()  | wait() 
  
- | 
-fchownat()
-   | 
-pause()
-   | 
-signal()
-   | 
-waitpid()
-  
+ | fchownat()  | pause()  | signal()  | waitpid() 
  
- | 
-fcntl()
-   | 
-pipe()
-   | 
-sigpause()
-   | 
-write()
-  
+ | fcntl()  | pipe()  | sigpause()  | write() 
  
- | 
-fdatasync()
-   | 
-poll()
-   | 
-sigpending()
-   |    
+ | fdatasync()  | poll()  | sigpending()  |   
   
  
  
- 
+  
 []()[]()
 #### 优化建议9：不要传递this指针到其他模块或者线程
 
@@ -610,20 +346,20 @@ sigpending()
 ```cpp
 void Object1::Run()
 {
-    startThread_ = std::shared_ptr<std::thread>(new std::thread([this] { // 将this指针传递给其他线程
+    startThread_ = std::make_shared<std::thread>([this] { // Pass this pointer to other threads
         if (this == nullptr) {
             return;
         }
         this->GetInfo();
         // ...
-    }));
+    });
     // ...
 }
 ```
  
 正确示例：
  
-```screen
+```cpp
 class Object2 : public std::enable_shared_from_this<Object2> {
 public:
     void Run();
@@ -637,26 +373,27 @@ private:
 
 void Object2::Run()
 {
-    std::weak_ptr<Object2> weakPtr = shared_from_this(); // 调用shared_from_this捕获this(c++17开始可使用weak_from_this)
-    startThread_ = std::shared_ptr<std::thread>(new std::thread([weakPtr] { // weakPtr传递给其他线程
+    // Call shared_from_this to capture this (starting from c++17, weak_from_this can be used)
+    std::weak_ptr<Object2> weakPtr = shared_from_this();
+    startThread_ = std::make_shared<std::thread>([weakPtr] { // WeakPtr passed to other threads
         auto ptr = weakPtr.lock();
         if (ptr == nullptr) {
             return;
         }
         ptr->GetInfo();
         // ...
-    }));
+    });
     // ...
 }
 
 void MainFuncEx()
 {
-    auto object = std::make_shared<Object2>(); // 必须使用智能指针初始化Object对象
+    auto object = std::make_shared<Object2>(); // Intelligent pointers must be used to initialize Object objects
     object->Run();
 }
 ```
  
- 
+  
 []()[]()
 #### 优化建议10：禁止接口返回局部变量的引用
 
@@ -666,16 +403,16 @@ void MainFuncEx()
 std::string& GetString()
 {
     std::string result = "this is string";
-    return result; // 禁止返回局部变量result的引用
+    return result; // Prohibit returning references to local variable 'result'
 }
 ```
  
 正确示例：
  
-```screen
+```cpp
 std::string GetStringEx()
 {
     std::string result = "this is string";
-    return result; // 返回局部变量的值
+    return result; // Return the value of a local variable
 }
 ```

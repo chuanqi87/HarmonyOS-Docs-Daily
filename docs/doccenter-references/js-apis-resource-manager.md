@@ -18,7 +18,7 @@ Configuration配置包括语言-文字-国家地区、横竖屏、颜色模式�
 - 动态资源配置：根据设备状态（横竖屏、颜色模式等）获取对应配置的资源。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/lfaavAuwQAO8x5z90FJJ2w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/0k-iWftiTpGmP2XNhXInZA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -537,7 +537,7 @@ type Resource = _Resource
      
 提供访问应用资源和系统资源的能力，可访问的资源范围为当前Context对应的HAP/HSP模块中的资源以及所有的系统资源。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/3J3LMEE7Qa2U7Gwp5mb8fQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Fu8WPN6USEiRg3PnZFT-uQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1753,7 +1753,7 @@ getIntPluralStringValueSync(resId: number, num: number, ...args: Array<string | 
      
 获取指定资源ID对应的[单复数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/l10n-singular-plural)字符串，并使用args参数依次替换字符串中的格式化占位符，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/_8DcnZlfT_K7SXpajRFKiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/cqG9mrMcSZSVUx58jiyVCA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1874,7 +1874,7 @@ getIntPluralStringByNameSync(resName: string, num: number, ...args: Array<string
      
 获取指定资源名称对应的[单复数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/l10n-singular-plural)字符串，并使用args参数依次替换字符串中的格式化占位符，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/fYY0RbwURHObjiP0zOiKlQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/6yZbZMmzTLKqmsp1cqlYfg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1995,7 +1995,7 @@ getDoublePluralStringValueSync(resId: number, num: number, ...args: Array<string
      
 获取指定资源ID对应的[单复数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/l10n-singular-plural)字符串，并使用args参数依次替换字符串中的格式化占位符，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/FPeIDcWeTpyHgu5TuqHN4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ogJUlN-NQdG5peZNXQvZqQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2116,7 +2116,7 @@ getDoublePluralStringByNameSync(resName: string, num: number, ...args: Array<str
      
 获取指定资源名称对应的[单复数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/l10n-singular-plural)字符串，并使用args参数依次替换字符串中的格式化占位符，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/P5lFJSEfSOGAmsXyQxNcIw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/Xm47jTMmQH2KLBT-8FQqew/note_3.0-zh-cn.png)       
        
         
 -          
@@ -4948,7 +4948,7 @@ getRawFileListSync(path: string): Array<string>
      
 获取resources/rawfile下指定子目录中的文件夹及文件列表，使用同步形式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/xwXfTf6iRuGrtE8_Fb6aww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/os217If0RamR5y4hI6f0kg/note_3.0-zh-cn.png)       
        
 若文件夹中无文件，则抛出异常；若文件夹中有文件，则返回文件夹及文件列表。
       
@@ -5027,7 +5027,7 @@ getRawFileList(path: string, callback: _AsyncCallback<Array<string>>): void
      
 获取resources/rawfile下指定子目录中的文件夹及文件列表。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/pW1yYcRBRM6WASqW-zMcpg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4fT4RcLmTFyyP9XfSLoVjg/note_3.0-zh-cn.png)       
        
 若文件夹中无文件，则抛出异常；若文件夹中有文件，则返回文件夹及文件列表。
       
@@ -5097,7 +5097,7 @@ getRawFileList(path: string): Promise<Array<string>>
      
 获取resources/rawfile下指定子目录中的文件夹及文件列表。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/YQOqecnTTf6SzILUvtrx0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/x391cnHkTDm_TUgv-k5g6A/note_3.0-zh-cn.png)       
        
 若文件夹中无文件，则抛出异常；若文件夹中有文件，则返回文件夹及文件列表。
       
@@ -5175,7 +5175,7 @@ getRawFdSync(path: string): RawFileDescriptor
      
 获取resources/rawfile目录下rawfile文件所在HAP的文件描述符（fd），使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ZraCRwUSScmucLjX755nmg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/YJnbDsznTASNzN-BcxYGOg/note_3.0-zh-cn.png)       
        
 文件描述符（fd）使用完毕后需调用[closeRawFdSync](#closerawfdsync10)或[closeRawFd](#closerawfd9)关闭fd，避免资源泄漏。
       
@@ -5247,7 +5247,7 @@ getRawFd(path: string, callback: _AsyncCallback<RawFileDescriptor>): void
      
 获取resources/rawfile目录下对应rawfile文件所在HAP的文件描述符（fd）。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/FWjFsLANQMGiHs44UBbocQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/cjzN1vecRlCugXNyUWC0wQ/note_3.0-zh-cn.png)       
        
 文件描述符（fd）使用完毕后需调用[closeRawFdSync](#closerawfdsync10)或[closeRawFd](#closerawfd9)关闭fd，避免资源泄漏。
       
@@ -5320,7 +5320,7 @@ getRawFd(path: string): Promise<RawFileDescriptor>
      
 获取resources/rawfile目录下rawfile文件所在HAP的文件描述符（fd）。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/pMn1bRnfRmiQaZSEwe4ktQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/y-0bgm4JRYW20Y7Jt1QjFQ/note_3.0-zh-cn.png)       
        
 文件描述符（fd）使用完毕后需调用[closeRawFdSync](#closerawfdsync10)或[closeRawFd](#closerawfd9)关闭fd，避免资源泄漏。
       
@@ -5858,7 +5858,7 @@ addResource(path: string): void
      
 应用运行时加载指定的overlay资源，实现主题切换或资源覆盖。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/BFuyuzmRRdeNdgJRkYk1IQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/HBQ_ysfcRgOecUgLZohjLQ/note_3.0-zh-cn.png)       
        
 rawfile和resfile目录不支持资源覆盖。
       
@@ -5921,7 +5921,7 @@ removeResource(path: string): void
      
 应用运行时移除指定的overlay资源，还原被覆盖前的资源。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/aoNvF_0BSmukE3AuIGUj4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/37pnTk3WT2iVDjaGxorRFw/note_3.0-zh-cn.png)       
        
 rawfile和resfile目录不支持资源覆盖。
       
@@ -6560,7 +6560,7 @@ release()
      
 释放创建的resourceManager。此接口暂不支持，调用后无实际作用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mX_UTP_mTbCzSG8MiD5RSA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/jeOx7bEvR5Wg4KGG34dSRA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃。
       
@@ -6588,7 +6588,7 @@ getString(resId: number, callback: AsyncCallback<string>): void
      
 获取指定资源ID对应的字符串。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/X-I6ZCaeRgS2rGo4TPr0FA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/1oFUw9-fSsWnFIDNivgIog/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getStringValue](#getstringvalue9)替代。
       
@@ -6630,7 +6630,7 @@ getString(resId: number): Promise<string>
      
 获取指定资源ID对应的字符串。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/IFQzJXSOTBi9y2ytYHUxIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/pPAucVPZS6udHCT5hbOWuw/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getStringValue](#getstringvalue9-1)替代。
       
@@ -6680,7 +6680,7 @@ getStringSync(resource: Resource): string
      
 获取指定resource对象对应的字符串，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/wLVobAeDT8qNMQmC5MpcKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Qp1511-sTLugD5MPCehexw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getStringSync](#getstringsync9)替代。
       
@@ -6772,7 +6772,7 @@ getStringSync(resource: Resource, ...args: Array<string | number>): string
      
 获取指定resource对象对应的字符串，并使用args参数依次替换字符串中的格式化占位符，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/W8yjKuMJTFeMh-glypn45Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/qh5bDpANQ7CF7mbRO1jWNA/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getStringSync](#getstringsync10)替代。
       
@@ -6876,7 +6876,7 @@ getStringValue(resource: Resource, callback: _AsyncCallback<string>): void
      
 获取指定resource对象对应的字符串。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/NOGcMv0zSUSUusQavLXDfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/qeOgo2IuTnChOeq3Fu-AzQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getStringValue](#getstringvalue9)替代。
       
@@ -6959,7 +6959,7 @@ getStringValue(resource: Resource): Promise<string>
      
 获取指定resource对象对应的字符串。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/PwpWRZkJQhKbrxMowjyabA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/E8ZfBZy5R9GPeV-ZMU-voQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getStringValue](#getstringvalue9-1)替代。
       
@@ -7038,7 +7038,7 @@ getStringArray(resId: number, callback: AsyncCallback<Array<string>>): void
      
 获取指定资源ID对应的字符串数组。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/BNUYzNWqTS-wXCevqn0KAg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/RvU0KphhQfGXG__Pem18Bg/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getStringArrayValue](#getstringarrayvalue9)替代。
       
@@ -7080,7 +7080,7 @@ getStringArray(resId: number): Promise<Array<string>>
      
 获取指定资源ID对应的字符串数组。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/94i4oRD-RCeLiXTWIN-Mow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/nHYm3sb1Ru6XlLkunJ4f_Q/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getStringArrayValue](#getstringarrayvalue9-1)替代。
       
@@ -7130,7 +7130,7 @@ getStringArrayValueSync(resource: Resource): Array<string>
      
 获取指定resource对象对应的字符串数组，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/NxUZMrf0SVuxy_J7eb3I_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/yae2zwkkQYa3W7z8aCQNvg/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getStringArrayValueSync](#getstringarrayvaluesync10)替代。
       
@@ -7226,7 +7226,7 @@ getStringArrayValue(resource: Resource, callback: _AsyncCallback<Array<string>>)
      
 获取指定resource对象对应的字符串数组。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/wq3cjcwZQVScs2U40jPR1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/YZo9XYOAQXCgmu4sKueC5g/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getStringArrayValue](#getstringarrayvalue9)替代。
       
@@ -7313,7 +7313,7 @@ getStringArrayValue(resource: Resource): Promise<Array<string>>
      
 获取指定resource对象对应的字符串数组。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/9o0tOaUzS9WBwmaWfCBO_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/pW-aVK1jTVS6fAj1zCBm0w/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getStringArrayValue](#getstringarrayvalue9-1)替代。
       
@@ -7408,7 +7408,7 @@ getMedia(resId: number, callback: AsyncCallback<Uint8Array>): void
      
 获取指定资源ID对应的媒体文件内容。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Pn1G7S8hSYW-7F8oltH7NA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ALfIS1wYR7CZSkuPMSt4ag/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getMediaContent](#getmediacontent9)替代。
       
@@ -7450,7 +7450,7 @@ getMedia(resId: number): Promise<Uint8Array>
      
 获取指定资源ID对应的媒体文件内容。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/VdUQ5ifeSCSO2w1Os5-5AQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/aIm8QxSBR-iiP-2MI7xA9Q/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getMediaContent](#getmediacontent9-1)替代。
       
@@ -7500,7 +7500,7 @@ getMediaContentSync(resource: Resource, density?: number): Uint8Array
      
 获取指定resource对象对应的默认或指定的屏幕密度媒体文件内容，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/0zbj0w9JR0C9DTOderISTg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/_Xb7VdzUTUu3Y7vor8gDmA/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getMediaContentSync](#getmediacontentsync10)替代。
       
@@ -7586,7 +7586,7 @@ getMediaContent(resource: Resource, callback: _AsyncCallback<Uint8Array>): void
      
 获取指定resource对象对应的媒体文件内容。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/jLfFvb1SSZanNmDNBa-97Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/EtzgNcFKQ4yw48eemeRxbQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getMediaContent](#getmediacontent9)替代。
       
@@ -7660,7 +7660,7 @@ getMediaContent(resource: Resource, density: number, callback: _AsyncCallback<Ui
      
 获取指定resource对象对应的指定屏幕密度媒体文件内容。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/mN_MddfXRWKa_o_dFtl84Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/WDrjToKSR5ad577bboleVw/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getMediaContent](#getmediacontent10)替代。
       
@@ -7736,7 +7736,7 @@ getMediaContent(resource: Resource): Promise<Uint8Array>
      
 获取指定resource对象对应的媒体文件内容。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/m9PicgcCSdyvsyAInNB77Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/vfiH_V4PS2GKSE7j9KTukQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getMediaContent](#getmediacontent9-1)替代。
       
@@ -7816,7 +7816,7 @@ getMediaContent(resource: Resource, density: number): Promise<Uint8Array>
      
 获取指定resource对象对应的指定屏幕密度媒体文件内容。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/592tn1CLRXSZnj2hAzC1nQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/FoB29_LAQsislt-yMXuCNQ/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getMediaContent](#getmediacontent10-1)替代。
       
@@ -7898,7 +7898,7 @@ getMediaBase64(resId: number, callback: AsyncCallback<string>): void
      
 获取指定资源ID对应的图片资源Base64编码。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/numZih43SjihSHEUbQeP0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/AtQCl18UQYK4TvazQci8UQ/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getMediaContentBase64](#getmediacontentbase649)替代。
       
@@ -7940,7 +7940,7 @@ getMediaBase64(resId: number): Promise<string>
      
 获取指定资源ID对应的图片资源Base64编码。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qbqnaEEfSs2P4nfTJf1ixA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/d-76FhdASNOwEZVMdbxwxw/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getMediaContentBase64](#getmediacontentbase649-1)替代。
       
@@ -7990,7 +7990,7 @@ getMediaContentBase64Sync(resource: Resource, density?: number): string
      
 获取指定resource对象对应的默认或指定的屏幕密度图片资源Base64编码，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/NrT_wM_sQoSNDIXDre501Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ZgFAxIT4TVS026d4VkCsUQ/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getMediaContentBase64Sync](#getmediacontentbase64sync10)替代。
       
@@ -8076,7 +8076,7 @@ getMediaContentBase64(resource: Resource, callback: _AsyncCallback<string>): voi
      
 获取指定resource对象对应的图片资源Base64编码。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/UScF1jlWTVW_3lmagX_RLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/_HxyqxdFS9qDvjCvlAzzEw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getMediaContentBase64](#getmediacontentbase649)替代。
       
@@ -8150,7 +8150,7 @@ getMediaContentBase64(resource: Resource, density: number, callback: _AsyncCallb
      
 获取指定resource对象对应的指定屏幕密度图片资源Base64编码。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/4iEnG29vQR2M5pFi95uDuQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/gotr7TrSTWOP7KQYwAsxzQ/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getMediaContentBase64](#getmediacontentbase6410)替代。
       
@@ -8226,7 +8226,7 @@ getMediaContentBase64(resource: Resource): Promise<string>
      
 获取指定resource对象对应的图片资源Base64编码。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/diAxeG_MRKG394mCxvRqpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/OFLxwx_bRpiy3LQs0JlGFg/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getMediaContentBase64](#getmediacontentbase649-1)替代。
       
@@ -8306,7 +8306,7 @@ getMediaContentBase64(resource: Resource, density: number): Promise<string>
      
 获取指定resource对象对应的指定屏幕密度图片资源Base64编码。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/5FJNi0H-TH2JtCCHJNG9aQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/__gKO16HQgaxFeudai9c5w/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getMediaContentBase64](#getmediacontentbase6410-1)替代。
       
@@ -8388,7 +8388,7 @@ getDrawableDescriptor(resource: Resource, density?: number, type?: number): Draw
      
 获取指定resource对应的DrawableDescriptor对象，用于图标的显示，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/20TnMwCGTJOCZfQFralmMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/j1sTYZDiSv69yrnJkF1WZQ/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getDrawableDescriptor](#getdrawabledescriptor10)替代。
       
@@ -8489,7 +8489,7 @@ getIntPluralStringValueSync(resource: Resource, num: number, ...args: Array<stri
      
 获取指定resource对象对应的[单复数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/l10n-singular-plural)字符串，并使用args参数依次替换字符串中的格式化占位符，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/b6C-42MvRY6o-k4-5sF7gg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/w8emRiVkSh-C2bkGMNj0GQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -8613,7 +8613,7 @@ getDoublePluralStringValueSync(resource: Resource, num: number, ...args: Array<s
      
 获取指定resource对象对应的[单复数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/l10n-singular-plural)字符串，并使用args参数依次替换字符串中的格式化占位符，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/WL-Hs5y8RM2pIE3zr19NxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/j8IgvCMVR8KcD5HoCa_3ig/note_3.0-zh-cn.png)       
        
         
 -          
@@ -8737,7 +8737,7 @@ getPluralStringValueSync(resId: number, num: number): string
      
 获取指定资源ID，指定资源数量的单复数字符串，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/JmLac5FPSlGyyLO9bgJOuQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/O0zuyTbpQP6b3YSbLHUHxA/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -8836,7 +8836,7 @@ getPluralStringValueSync(resource: Resource, num: number): string
      
 获取指定资源信息，指定资源数量的单复数字符串，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/8t2h2gsWSAiW6AXos7ixHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/jPKYSHxyRgyMwiIN0SA0MA/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -8943,7 +8943,7 @@ getPluralStringByNameSync(resName: string, num: number): string
      
 获取指定资源名称，指定资源数量的单复数字符串，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/qg4VOmgzTUGH8v_RHUn9FQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-A7W1UBRSMmYQ2VfIvsrig/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -9042,7 +9042,7 @@ getPluralStringValue(resId: number, num: number, callback: _AsyncCallback<string
      
 获取指定资源ID，指定资源数量的单复数字符串。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/e-PrPnBpS4-OPEqnk3jqkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/p3XTtGv9Rlydbtr9eJuR1Q/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -9133,7 +9133,7 @@ getPluralStringValue(resId: number, num: number): Promise<string>
      
 获取指定资源ID，指定资源数量的单复数字符串。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/E0H3nkyRRDy7RMMJUNryeg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/aZsx3b1NRy-8bae4lzSyyQ/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -9231,7 +9231,7 @@ getPluralStringValue(resource: Resource, num: number, callback: _AsyncCallback<s
      
 获取指定资源信息，指定资源数量的单复数字符串。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/EQOSXC3KQO-QmxI83CYE2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/xjnULiSpQuCcJ2UhDGvmxg/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -9330,7 +9330,7 @@ getPluralStringValue(resource: Resource, num: number): Promise<string>
      
 获取指定资源信息，指定资源数量的单复数字符串。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Woa0F6dEQ52kfRKUUQX2WA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/yTm1ZZztS7OmuC12o9IfxA/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -9436,7 +9436,7 @@ getPluralStringByName(resName: string, num: number, callback: _AsyncCallback<str
      
 获取指定资源名称，指定资源数量的单复数字符串。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/9OAhR_LITgS-z3fNy32RLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/HqPUINC1TxqqwE8rqaZrTw/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -9526,7 +9526,7 @@ getPluralStringByName(resName: string, num: number): Promise<string>
      
 获取指定资源名称，指定资源数量的单复数字符串。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/mjj7XyBVTA-QBiHwdR3RHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/UDTExcC3QymXYJkt772IpA/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -9624,7 +9624,7 @@ getPluralString(resId: number, num: number): Promise<string>
      
 获取指定资源ID，指定资源数量的单复数字符串。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/oa72J6aZS_Sritz-UIj4cw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Xj8nyom6QxSiYp0BXsZ3cA/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -9678,7 +9678,7 @@ getPluralString(resId: number, num: number, callback: AsyncCallback<string>): vo
      
 获取指定资源ID，指定资源数量的单复数字符串。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/zO7mZOnDRUeHQg_V8YP9SA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/lUGNU_hVR9mXx31GvpBuRQ/note_3.0-zh-cn.png)       
        
 中文环境下，字符串不区分单复数；其他语言环境下，字符串区分单复数，具体规则参考[语言单复数规则](https://www.unicode.org/cldr/charts/45/supplemental/language_plural_rules.html)。
        
@@ -9726,7 +9726,7 @@ getBoolean(resource: Resource): boolean
      
 获取指定resource对象对应的布尔值，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/an-olg2JT42zj1f_9Hr1jw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/HaIt9thlTTyKCiAjMP9GFQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getBoolean](#getboolean9)替代。
       
@@ -9818,7 +9818,7 @@ getNumber(resource: Resource): number
      
 获取指定resource对象对应的integer数值或者float数值，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ThKEjr6NSV6yGbKa7mhEww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/4qDgWqcdRwWjUPXnRqzkLQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 20开始废弃，建议使用[getNumber](#getnumber9)替代。
       
@@ -9846,13 +9846,7 @@ getNumber(resource: Resource): number
                
           | 类型          | 说明        
                       
-          | number          |           
-resource对象对应的数值。
-          
-integer类型资源返回资源文件中定义的原始数值。
-          
-float类型资源不带单位时返回资源文件中定义的原始数值，带"vp"或"fp"单位时返回转换后的像素(px)值。转换公式：像素值 = 原始数值 × densityPixels。
-                 
+          | number          | resource对象对应的数值。integer类型或者float类型均返回资源文件中定义的原始数值。        
              
      
      
@@ -9917,7 +9911,7 @@ getColorSync(resource: Resource): number
      
 获取指定resource对象对应的颜色值，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/-VtzoVJ4RaCZT4WaYEt9aA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/yhG8su18Qzit3z7P2bbPKw/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getColorSync](#getcolorsync10)替代。
       
@@ -10009,7 +10003,7 @@ getColor(resource: Resource, callback: _AsyncCallback<number>): void
      
 获取指定resource对象对应的颜色值。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FL8nS9TkTECJvn-CxbSm_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/qYNK50B4SJ-k9weZvn1K_Q/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getColor](#getcolor10)替代。
       
@@ -10092,7 +10086,7 @@ getColor(resource: Resource): Promise<number>
      
 获取指定resource对象对应的颜色值。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/FStuYKSdQDGXd5J4jpHiEw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/BSebts4GTs6AK7OFUzgSGw/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 20开始废弃，建议使用[getColor](#getcolor10-1)替代。
       
@@ -10183,7 +10177,7 @@ getSymbol(resource: Resource): number
      
 获取指定resource对象对应的[Symbol字符](https://developer.huawei.com/consumer/cn/design/harmonyos-symbol)Unicode码，使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/jCeGvq-5RoqGOv1kHcqLyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ztmiKHYHQeGbuuiroOvUCQ/note_3.0-zh-cn.png)       
        
 从API version 11开始支持，从API version 20开始废弃，建议使用[getSymbol](#getsymbol11)替代。
       
@@ -10263,7 +10257,7 @@ getRawFile(path: string, callback: AsyncCallback<Uint8Array>): void
      
 获取resources/rawfile目录下对应的rawfile文件内容。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Ob8nS0bWTSmSm4uaMyJ7Dw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/QvxC6H00Tc-hLDImc8_NmA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getRawFileContent](#getrawfilecontent9)替代。
       
@@ -10307,7 +10301,7 @@ getRawFile(path: string): Promise<Uint8Array>
      
 获取resources/rawfile目录下对应的rawfile文件内容。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/1vanZ0elQjyLTEFNmWQtGA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Hjk3YDggT76loE9hftrjXg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getRawFileContent](#getrawfilecontent9-1)替代。
       
@@ -10357,7 +10351,7 @@ getRawFileDescriptor(path: string, callback: AsyncCallback<RawFileDescriptor>): 
      
 获取resources/rawfile目录下对应rawfile文件的文件描述符（fd）。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/BM-H1VhjQeGM-B6uf1zz8g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/0j2u_GUmTDyCed_ujR74vw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getRawFd](#getrawfd9)替代。
       
@@ -10403,7 +10397,7 @@ getRawFileDescriptor(path: string): Promise<RawFileDescriptor>
      
 获取resources/rawfile目录下对应rawfile文件的文件描述符（fd）。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Uob60lPiTni08kP7g--S5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/oZjWIpGASWqq9qj2w7tw5g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getRawFd](#getrawfd9-1)替代。
       
@@ -10455,7 +10449,7 @@ closeRawFileDescriptor(path: string, callback: AsyncCallback<void>): void
      
 关闭resources/rawfile目录下rawfile文件的文件描述符（fd）。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/ywzeinjkQEqi1kHjFenrxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/7lM1l8HGSWC3eedCLQYl4Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[closeRawFd](#closerawfd9)替代。
       
@@ -10497,7 +10491,7 @@ closeRawFileDescriptor(path: string): Promise<void>
      
 关闭resources/rawfile目录下rawfile文件的文件描述符（fd）。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/9Ers-sQFSlyunuTC_z_Kcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/MfpDqQ9BS2y1QfQpu100QA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[closeRawFd](#closerawfd9-1)替代。
       
@@ -10543,7 +10537,7 @@ getSystemResourceManager(): ResourceManager
      
 获取系统资源管理对象，用于访问系统预置的资源。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/JCoKZikpQ9aiGr7Ty_vydw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/9OHOKidLQ6-qns8w0NSyvA/note_3.0-zh-cn.png)       
        
 该接口获取到的系统资源管理ResourceManager对象中的Configuration为默认值。默认值如下：{"locale": "", "direction": -1, "deviceType": -1, "screenDensity": 0, "colorMode": 1, "mcc": 0, "mnc": 0}。
        
@@ -10601,7 +10595,7 @@ try {
      []()[]()     
 #### AsyncCallback(deprecated)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/fd9IoAfrSBa9t6rjeXS8Zg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/oMHXUUfURD-RsSSS-2BlZQ/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[AsyncCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-base#asynccallback)替代。
       
@@ -10615,7 +10609,7 @@ try {
      
 异步回调函数，携带错误参数和异步返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/F4w2ujvPQcSMYPeUVjj8vg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/n4O_ad29RYC2Q7DTWS61TA/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[AsyncCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-base#asynccallback)替代。
       

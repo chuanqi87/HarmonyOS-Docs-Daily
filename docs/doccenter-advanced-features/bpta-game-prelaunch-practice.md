@@ -12,7 +12,7 @@
 本文将结合游戏启动示例，详细介绍游戏预启动功能的实现原理与开发步骤，帮助开发者快速集成该能力。
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/fG7gzepYRfeORKI2N73uyw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/fqRZAmoFSFemPR0c1AESIQ/note_3.0-zh-cn.png) 
 
 阅读本文前，建议开发者先了解[游戏预启动](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphics-accelerate-prelaunch)相关知识。
  
@@ -23,11 +23,11 @@
 
 冷启动效果如图所示。用户点击图标后，需依次经过Logo展示、健康游戏公告展示和资源加载等流程才能进入登录界面，启动时间约12s。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/dwTDKEdUTuuxt30oGquofw/zh-cn_image_0000002594529170.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/HhjXltAsQbyiqD3DonNZLg/zh-cn_image_0000002835387793.gif)
  
 预启动效果如图所示。用户点击游戏后，展示健康游戏公告后直接进入登录界面，并提示“启动加速中”，启动时间约3s。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/1zm0Sn-jRHSX2npZPcPQdg/zh-cn_image_0000002624889501.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/67p1mC00RcS_mB8sHr2nBg/zh-cn_image_0000002807108042.gif)
  
  
 []()[]()
@@ -72,7 +72,7 @@ onCreate(want: Want, _launchParam: AbilityConstant.LaunchParam): void {
 }
 ```
  
-2. 游戏启动完成状态及启动过程中的业务检测通常由引擎侧负责处理。游戏可根据不同的运行状态，主动向图形加速服务通知预启动流程的执行结果：预启动正常完成时，触发完成通知；检测到需要中断的情况（如资源更新等）时，触发终止通知。在引擎识别到对应状态后，需回调至 ArkTS 侧，调用相应的启动加速接口完成状态同步。
+2. 游戏启动完成状态及启动过程中的业务检测通常由引擎侧负责处理。游戏可根据不同的运行状态，主动向图形加速服务通知预启动流程的执行结果：预启动正常完成时，触发完成通知；检测到需要中断的情况（如资源更新等）时，触发终止通知。在引擎识别到对应状态后，需回调至ArkTS侧，调用相应的启动加速接口完成状态同步。
  
 ```typescript
 static async completeLaunch(context: Context) {

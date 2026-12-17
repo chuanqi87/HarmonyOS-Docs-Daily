@@ -55,13 +55,13 @@
         
           | File.fd          | 获取文件描述符          | 属性          | -          | -        
         
-          | OpenMode          | 设置文件打开标签          | 属性          | -          | -        
+          | OpenMode          | 设置文件打开标签          | 枚举          | -          | -        
         
           | Filter          | 设置文件过滤配置项          | 类型          | -          | -        
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/_q2D2-GqR2mP_d6u-RULkg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/eZ5bxOv-T4mhfuwG2MLJUQ/caution_3.0-zh-cn.png)       
        
 使用基础文件操作接口时，耗时较长的操作，例如：read、write等，建议使用异步接口，避免应用崩溃。
       
@@ -173,7 +173,7 @@ function readWriteFile(context: common.UIAbilityContext): void {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/rZthVXmyR7mLnvs0X0_v_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/EGEBsFesQX6ruNirs2Imvg/note_3.0-zh-cn.png)       
        
 使用读写接口时，需注意可选项参数offset的设置。对于已存在且读写过的文件，文件偏移指针默认在上次读写操作的终止位置。
       
@@ -231,7 +231,7 @@ async function readWriteFileWithStream(context: common.UIAbilityContext): Promis
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/5LTAMcY4RPGaMXVa0Ui8OA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/SQPZR-ARRSeb9ktHkIHepA/note_3.0-zh-cn.png)       
        
 使用流接口时，需注意流的及时关闭。同时流的异步接口应严格遵循异步接口使用规范，避免同步、异步接口混用。流接口不支持并发读写。
       

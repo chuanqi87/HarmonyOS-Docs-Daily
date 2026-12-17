@@ -9,7 +9,7 @@
 []()[]()
 #### 系统架构
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/AKxEukbtSCikh_C6g3K0Aw/zh-cn_image_0000002793038320.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/IbvpLbcjSiqRrj32J6XLXA/zh-cn_image_0000002805986748.png)
   
 
 
@@ -37,17 +37,17 @@
 []()[]()
 #### [h2]出行凭证开通
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/W0BNoqkGTz2-Xbn7NUW-gg/zh-cn_image_0000002821758271.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/FDdKPjv0S9m_j3Jn_pU7LQ/zh-cn_image_0000002834386451.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/CEaSJSbuQaeys9Uj0nZrKA/zh-cn_image_0000002793038334.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/jNewNTzRSrKdKDBgnGeIRA/zh-cn_image_0000002805986762.png)
  
   
 []()[]()
 #### [h2]出行凭证展示
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/EiRy0Xt7QdaS1rxsno6sWg/zh-cn_image_0000002792878364.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/eNDTwQdiTzWVTMNFFQF6zQ/zh-cn_image_0000002834466445.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/v5FPE-S2R1OWwqihl0xULA/zh-cn_image_0000002821838271.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/k6dYaVdSQLen75lknkYlWw/zh-cn_image_0000002806146692.png)
  
   
 []()[]()

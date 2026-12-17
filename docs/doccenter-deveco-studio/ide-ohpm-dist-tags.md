@@ -14,7 +14,7 @@ ohpm dist-tags [subcommand] [<@group>/]<pkg>[@<version>] <tag>
 alias: dist-tags
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/CBHp-9a-SSqt1k-QuHLPjQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/7nn41SFuQSCAzs-Ri5Q8Hw/note_3.0-zh-cn.png) 
 
 
 - subcommand: 包含list、add、update、remove四个子命令。
@@ -36,7 +36,7 @@ alias: dist-tags
 
 操作tag。分为查看三方库的所有tag，给三方库的某个版本添加tag，修改tag到三方库的另一个版本，删除三方库的某个tag。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/hTkGcGBJS0OxgCCfdCLQVg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/gch4gZoxS3e2jEry6sMwbw/note_3.0-zh-cn.png) 
 
 "latest"是一个预设的标签，不允许直接通过dist-tags命令来进行修改。该标签自动指向最高的正式版本；若无正式版本，则默认指向最高的先行版本。
  
@@ -102,7 +102,7 @@ alias: rm
 
 - 默认值：""
 
-- 类型：String
+- 类型：string
 
  
 可以在 dist-tags 命令后面配置 --publish_id <id> 参数，指定发布码。
@@ -114,7 +114,7 @@ alias: rm
 
 - 默认值：""
 
-- 类型：String
+- 类型：string
 
  
 可以在 dist-tags 命令后面配置 --key_path <p> 参数，指定ssh私钥路径。
@@ -150,7 +150,7 @@ alias: rm
 
 - 默认值：60000
 
-- 类型： Number
+- 类型： number
 
 - 别名：ft
 
@@ -164,7 +164,7 @@ alias: rm
 
 - 默认值：true
 
-- 类型： Boolean
+- 类型： boolean
 
  
 可以在dist-tags命令后面不配置参数、配置--strict_ssl或--strict_ssl true参数时，开启校验HTTPS证书。
@@ -178,7 +178,7 @@ alias: rm
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.0.2.636版本开始，可以在 dist-tags 命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level。
@@ -190,7 +190,7 @@ alias: rm
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level。

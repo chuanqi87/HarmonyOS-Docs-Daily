@@ -10,7 +10,7 @@
     
 更多关于懒加载布局的使用场景和完整示例，可参考[创建懒加载布局](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-lazy-layout)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/lda_K1sdT8OjIxxsimKbVQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/isauIEt8TQ2J7DGcP_hdIg/note_3.0-zh-cn.png)      
       
        
 - LazyColumnLayout组件高度默认自适应内容，不建议设置会固定或约束组件垂直方向尺寸的属性，设置后会导致显示异常或无法正常滚动。涉及的属性包括[height](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#height)、[size](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#size)中的height、[constraintSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#constraintsize)中的minHeight/maxHeight、[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)、[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)，以及[height](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#height15)取[LayoutPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutpolicy15)值的场景。
@@ -137,7 +137,7 @@ header(builder: CustomBuilder | undefined)
      
 设置当前LazyColumnLayout的头部组件。未通过该接口设置时，默认不设置头部组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/lXxS5_pdT4uCRqH0EIM1JA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/DFi_f0k8SKakbe0gAZwF1A/note_3.0-zh-cn.png)       
        
 头部组件位于容器顶部区域，通常用于展示标题、分组说明或其他固定在内容前方的元素。
        
@@ -175,7 +175,7 @@ footer(builder: CustomBuilder | undefined)
      
 设置当前LazyColumnLayout的尾部组件。未通过该接口设置时，默认不设置尾部组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mPYv9vcFQ2mkHuQE2geV8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9AvzTDnpSZS_Pu3rw4Y9uw/note_3.0-zh-cn.png)       
        
 尾部组件位于容器底部区域，通常用于展示补充信息、加载状态或其他固定在内容后方的元素。
        
@@ -215,7 +215,7 @@ sticky(sticky: StickyStyle | undefined)
      
 当本组件随滚动容器滚动至可视区域内，且通过sticky设置header吸顶或footer吸底时，header会吸附在滚动容器可视区域顶部，footer会吸附在滚动容器可视区域底部。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/NObnaNXPTxaTU0vg9ESoZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/TiwEDZzBQfSPQmfe0nFV0g/note_3.0-zh-cn.png)       
        
 由于浮点数计算精度，设置sticky后，在滚动过程中小概率产生缝隙，可以通过[pixelRound](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-pixelroundforcomponent#pixelround)指定当前组件向下像素取整解决该问题。
       
@@ -259,7 +259,7 @@ onVisibleIndexesChange(callback: OnVisibleIndexesChangeCallback | undefined)
      
 设置onVisibleIndexesChange回调函数。当LazyColumnLayout在可视区域内的子组件的索引值发生变化时触发回调，返回可视区域内子组件的起始索引值和结束索引值。未通过该接口设置时，默认不监听可视区域索引变化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/5HzpwcOLRJqu96Z9sStrvw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/rf7idW2aThuiyLpn56eFZQ/note_3.0-zh-cn.png)       
        
 当父组件设置主轴方向尺寸且懒加载功能生效时，LazyColumnLayout按照父组件可视区域进行懒加载。此时onVisibleIndexesChange回调中start返回当前可视区域起始位置子组件的索引值，end返回当前可视区域结束位置子组件的索引值。
        
@@ -435,7 +435,7 @@ struct LazyColumnLayoutSample1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QGHAXtF5T1GicgBTeu4www/zh-cn_image_0000002821838791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/kjYUQcraTESaTsev3mAiyQ/zh-cn_image_0000002834466971.png)
     
     
      []()[]()     
@@ -608,4 +608,4 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/kI57h1S0Tp24wuq211bLJQ/zh-cn_image_0000002821758791.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/whP0y1N-RWCtg_7LcGeDmA/zh-cn_image_0000002806147218.gif)

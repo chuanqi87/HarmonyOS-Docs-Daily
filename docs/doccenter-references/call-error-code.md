@@ -4,7 +4,7 @@
 # ArkTS API错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/hyqMSaOZQR24KGtMlXJy-A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/w3FjfjPoQn6V-L1RFBvZpQ/note_3.0-zh-cn.png) 
  
 以下仅介绍本模块特有错误码，通用错误码请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
   
@@ -23,21 +23,39 @@ Invalid parameter value.
  
 可能原因
  
-1、参数数量错误，例如必填参数未传递等。
- 
-2、通话状态错误，最常见的是上报去电，如果状态不是VOIP_CALL_STATE_DIALING，则上报失败。
- 
-3、通话类型错误，目前通话类型只支持语音通话VOIP_CALL_VOICE和视频通话VOIP_CALL_VIDEO两种。
- 
-4、callId不匹配，例如，上报通话状态改变、上报音频状态改变时，如果传入的callId在已有的通话中查不到，则上报失败。
- 
-5、重复上报，例如，同一路通话，如果上报了两次去电，则上报失败。
+
+- 
+参数数量错误，例如必填参数未传递等。
+  
+
+- 
+通话状态错误，最常见的是上报去电，如果状态不是VOIP_CALL_STATE_DIALING，则上报失败。
+  
+
+- 
+通话类型错误，目前通话类型只支持语音通话VOIP_CALL_VOICE和视频通话VOIP_CALL_VIDEO两种。
+  
+
+- 
+callId不匹配，例如，上报通话状态改变、上报音频状态改变时，如果传入的callId在已有的通话中查不到，则上报失败。
+  
+
+- 
+重复上报，例如，同一路通话，如果上报了两次去电，则上报失败。
+  
+
  
 处理步骤
  
-1、请确认上述参数传递正确。
- 
-2、也可以通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+
+- 
+请确认上述参数传递正确。
+  
+
+- 
+如果不能解决，可通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+  
+
  
   
 []()[]()
@@ -73,9 +91,15 @@ Call Service Kit内部错误。
  
 可能原因
  
-1、通话数量超限，来电最多允许3路，去电只能有1路，超过会上报失败。
- 
-2、与运营商通话冲突，例如有运营商通话存在时，不能发起应用内通话去电。
+
+- 
+通话数量超限，来电最多允许3路，去电只能有1路，超过会上报失败。
+  
+
+- 
+与运营商通话冲突，例如有运营商通话存在时，不能发起应用内通话去电。
+  
+
  
 处理步骤
  
@@ -99,9 +123,15 @@ No VoIP call is available for control.
  
 处理步骤
  
-1、请确认当前存在可控制的VoIP通话后再调用接口。
- 
-2、若问题还未解决，可通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+
+- 
+请确认当前存在可控制的VoIP通话后再调用接口。
+  
+
+- 
+若问题还未解决，可通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+  
+
  
   
 []()[]()

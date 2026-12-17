@@ -43,7 +43,7 @@
 settings append target.exec-search-paths "<符号文件所在文件夹路径>"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/IzLlHp6wTte6bsfg5oOiKg/zh-cn_image_0000002808766233.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Or5iVSWXT_2KpjSuxwgXbA/zh-cn_image_0000002821822571.png)
  
  
 []()[]()
@@ -63,7 +63,7 @@ settings set target.source-map "<编译时路径>" "<本地源码路径>"
 - 本地源码路径：本地对应源码文件的实际路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/y-M5lm5zR2Oh-kF1nTmTxg/zh-cn_image_0000002808766239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Nt2ls04LQ4yI1nvZHjfV8g/zh-cn_image_0000002792862658.png)
  
 调试过程中如果找不到源码文件，DevEco Studio也会在反汇编窗口顶部弹出通知，点击后可直接选择本地文件完成映射。
  
@@ -73,11 +73,11 @@ settings set target.source-map "<编译时路径>" "<本地源码路径>"
 
 通过attach方式对Native子进程进行调试，在attach窗口中直接选择子进程进行调试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/hd-_ldNDRjWXgh9Wa5Vy-g/zh-cn_image_0000002808886317.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/W7OPFfhjQyy0hYXjjuRo9g/zh-cn_image_0000002821742571.png)
  
-或者先attach调试主进程，再点击调试面板的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/A4E6gs0FSE6LLXcakpMnbQ/zh-cn_image_0000002808886313.png)，打开attach窗口选择子进程进行调试。
+或者先attach调试主进程，再点击调试面板的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/z5QHRhe3RCOZPwczPhhS0Q/zh-cn_image_0000002821742567.png)，打开attach窗口选择子进程进行调试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NwXoay6CScmhwq-sfI9YYg/zh-cn_image_0000002779406670.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/HH3muhc_Q_WMc2LCiQIYvA/zh-cn_image_0000002821742569.png)
  
  
 []()[]()

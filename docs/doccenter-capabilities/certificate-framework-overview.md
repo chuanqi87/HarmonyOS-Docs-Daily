@@ -8,7 +8,7 @@
     
 开发者通过调用证书算法库框架接口，忽略底层不同三方算法库的差异，实现快速开发。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/z0-lW01yQGmSPnuRshIFGg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/-eh3tdxCQ8WErxtYZ348rA/note_3.0-zh-cn.png)      
       
 本框架具备处理已有证书及证书吊销列表数据后处理的能力，并不具备生成或签发证书及证书吊销列表的能力，签发证书及证书吊销列表的能力由证书颁发机构（CA）来完成，不由单个应用签发。
      
@@ -17,7 +17,7 @@
      []()[]()     
 #### 基本概念
      
-证书算法库框架提供X.509证书的解析、序列化、X.509证书签名验证、X.509证书吊销列表、证书链校验器等相关的功能。
+证书算法库框架提供X.509证书的解析、序列化、X.509证书签名验签、X.509证书吊销列表、证书链校验器等相关的功能。
      
 在开发具体的功能前，开发者需要先了解证书领域的一些基本概念。包括但不限于：
      
@@ -45,21 +45,21 @@
      []()[]()     
 #### [h2]X.509证书的基本结构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/X_cGig4zTW-UMcmKj1WgAA/zh-cn_image_0000002821837271.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/erDO9bObSHyfNQ_pZCMXgQ/zh-cn_image_0000002805985744.png)
      
 样例证书文件：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/nj1uQn6TQTSTq6Hb-tQiLg/zh-cn_image_0000002821757273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/-EgmKzlWTAmlRu9-MpR1FA/zh-cn_image_0000002834465427.png)
     
     
      []()[]()     
 #### [h2]X.509证书吊销列表（CRL）基本结构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ooW66wppTUS_udqau5PQOg/zh-cn_image_0000002793037336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ixieU0-XQiepj9AlHDK2bg/zh-cn_image_0000002806145678.png)
      
 样例CRL文件：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/DCCsGqQYRt-CF7YC5OwAlw/zh-cn_image_0000002792877366.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/z8COh6fOQY-8MX84U3pkuA/zh-cn_image_0000002834385435.png)
     
     
      []()[]()     

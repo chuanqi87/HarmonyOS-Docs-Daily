@@ -19,7 +19,7 @@ Web组件支持手势缩放、鼠标滚轮、键盘缩放，以方便用户调�
      
 仅当zoomAccess和viewport标签都设置为允许缩放时，才允许手势缩放。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/kzRLPeOVRMuRvtEp5AMO7A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/oFrGYjYBR-mhaxUK3dKIRQ/note_3.0-zh-cn.png)       
        
 在PC/2in1设备上，viewport标签不生效，仅能通过设置zoomAccess为false来禁用手势缩放。
        
@@ -141,7 +141,7 @@ struct WebComponent {
      
 应用可以通过[zoom](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#zoom)、[zoomIn](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#zoomin)、[zoomOut](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#zoomout)接口控制页面缩放。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/j0-HpmPTQ16Tn6fHG4HYQA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/n2TulO5CS1iKV5F12F5WfQ/note_3.0-zh-cn.png)       
        
 使用以上接口控制页面缩放时，必须设置属性zoomAccess为true。zoomAccess为false时，zoom类接口会抛出异常17100004。
       
@@ -224,7 +224,7 @@ struct WebComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/PuFWYrwXQRqjwwHl2q3HSQ/zh-cn_image_0000002793037120.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/y2w4sIuJQZa4F_bJcOiZlQ/zh-cn_image_0000002806145462.gif)
     
     
      []()[]()     
@@ -277,4 +277,4 @@ struct WebComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/yWLZrTjkSjeCwet0Y4QYUw/zh-cn_image_0000002792877150.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/tcnaT2sEQE2qLfTzkIbUgQ/zh-cn_image_0000002834385219.gif)

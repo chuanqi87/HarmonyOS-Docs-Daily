@@ -7,11 +7,11 @@
      []()[]()     
 #### 接口介绍
      
-开发者可以查阅API文档，获取关键资产新增接口的详细说明：异步接口[add(attributes: AssetMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetadd)、同步接口[addSync(attributes: AssetMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetaddsync12)。
+开发者可以查阅API文档，获取关键资产新增接口的详细说明：异步接口[add()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetadd)、同步接口[addSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetaddsync12)。
      
 在新增关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/uDuxOP4bQBWpMl8ctYjWwg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/gx-xRjcbSxeuwye2am0xpw/caution_3.0-zh-cn.png)       
        
 下表中“ALIAS”和名称包含“DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
       
@@ -129,7 +129,7 @@ ASSET对以“DATA_LABEL_CRITICAL”开头的属性提供完整性保护，写�
      []()[]()     
 #### 代码示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/rETuRRPOTbCWZS5zm4E_vQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/W90atsbjS-moxVKFknAesw/note_3.0-zh-cn.png)       
        
 本模块提供了异步和同步两套接口，以下为异步接口的使用示例，同步接口详见[@ohos.security.asset (关键资产存储服务)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset)API文档。
        

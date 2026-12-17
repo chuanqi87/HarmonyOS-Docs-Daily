@@ -29,7 +29,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/RKG4ChgOQMapLYXoRLnPkg/zh-cn_image_0000002825418357.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Ls5PniTlRoGEbg86R9W8vg/zh-cn_image_0000002834388341.png)
      
 流程说明：
      
@@ -39,7 +39,7 @@
        
 在调用[checkSysIntegrity](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-safetydetectenhanced-api#safetydetectchecksysintegrity)接口时，您必须传入一个随机生成的nonce值。在检测结果中会包含这个nonce值，您可以通过校验这个nonce值来确定返回结果能够对应您的请求，并且没有被重放攻击。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/SpNsaQ7NRmK9isGK1ikrWQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/pLJh5NugT0uXOqtT3H7HEQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -65,7 +65,7 @@ Device Security Kit收到请求后，首先采集系统完整性检测数据，�
        
 当系统完整性检测结果为false时，请进一步判断detail中的具体风险分类，您可以根据风险分类以及自身功能对安全的要求决定是否提醒用户。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/f6o8wxKwTnyufjNxBAa2bQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/MkjXgSR9SICT75plYHaobw/note_3.0-zh-cn.png)         
          
           
 -            
@@ -105,7 +105,7 @@ Device Security Kit收到请求后，首先采集系统完整性检测数据，�
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/tfSqbA8IRbiCUpnTAIzjiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/3HeIWgyGRkq7sy4k1BXTyA/note_3.0-zh-cn.png)       
        
 请确保已打开“[安全检测服务](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-devicesecurity-deviceverify-activateservice)”开关并[申请Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-profile-0000002270709473)。
       
@@ -125,7 +125,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 -        
 []()[]()调用[checkSysIntegrity](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-safetydetectenhanced-api#safetydetectchecksysintegrity)接口获取系统完整性检测结果。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/KhLDznS7RUOwZmeQjG5NoA/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/2UkJmglXSoC-CpLAfItqXg/caution_3.0-zh-cn.png)         
          
 该接口涉及端云协同，需要联网等耗时操作，因此不要在UI线程中执行，避免阻塞UI线程。
         
@@ -183,7 +183,7 @@ JWS的Header字段如下：
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/988jFCUMTQmUxpRbe5lPWQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/r-NFEmMUTVeCPwxagHo8-A/note_3.0-zh-cn.png)         
          
 "alg"：签名算法名称，ES256表示使用ECDSA进行签名。
          
@@ -211,7 +211,7 @@ JWS的Payload字段如下：
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/LYJLiyWDQayG2EKUwu9nQA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/HjK5pfOlQOenpCSzVCvszA/note_3.0-zh-cn.png)         
          
 nonce：调用[checkSysIntegrity](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-safetydetectenhanced-api#safetydetectchecksysintegrity)接口时传入的nonce字符串。
          
@@ -259,6 +259,6 @@ detail：可选字段，当basicIntegrity结果为false时，该字段将提供�
        
 我们提供了系统完整性检测结果签名验证的[java示例代码](https://gitcode.com/HarmonyOS_Samples/device-security-kit-samplecode-safetydetect-serverdemo-java)，仅供应用服务器参考。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/s2sGctBcRBW0XxXSzhZjWg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Aa1hPfy_RoutPmCMhyolpg/caution_3.0-zh-cn.png)         
          
 请按照上述步骤校验证书与签名，确保检测结果的完整性，防止检测结果被篡改。

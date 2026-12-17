@@ -46,13 +46,13 @@ client_id配置错误（例如：错配成项目的Client ID）。
 - 
 检查module type为entry的模块下的module.json5配置文件中的Client ID是否正确，请参考[配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-client-id)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ZhS8tegiRU2vV7f-zyt5Sg/zh-cn_image_0000002792877868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/BixasYK_TG2olgWl09cBxA/zh-cn_image_0000002834465947.png)
   
 
 - 
-检查AppGallery Connect上是否正确配置应用的指纹证书，详情请见[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933#section7398154810570)。
+检查HarmonyOS 开发者中心上是否正确配置应用的指纹证书，详情请见[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933#section7398154810570)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/lbaI14J0QGC0tvJTbvAFfA/zh-cn_image_0000002821757755.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/1F8wHO9UQ9aZZ81HDiKAKA/zh-cn_image_0000002834385931.png)
   
 
 - 
@@ -60,19 +60,19 @@ client_id配置错误（例如：错配成项目的Client ID）。
   
 
 - 
-配置公钥指纹10分钟后，您可通过修改应用工程 > app.json5中的versionCode触发公钥指纹生效。具体修改方法见下图所示。
+配置公钥指纹10分钟后，您可通过修改应用工程app.json5中的versionCode触发公钥指纹生效。具体修改方法见下图所示。
   
 
 - 
-调试证书切换为发布证书或发布证书切换为调试证书，需要升级应用的版本号（修改应用工程 > app.json5中的versionCode），具体修改方法见下图所示。
+调试证书切换为发布证书或发布证书切换为调试证书，需要升级应用的版本号（修改应用工程app.json5中的versionCode），具体修改方法见下图所示。
  
 图1 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/cB1PCj9KQSmjONasBZatQQ/zh-cn_image_0000002821757753.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/gXCE8CHESbyyzOuz6F8RZw/zh-cn_image_0000002806146170.png)
   
 图2 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/p6PvGjJNQXCFOGEQR9XEJw/zh-cn_image_0000002793037816.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/N3dVNslMRmuW77A_bx9LcQ/zh-cn_image_0000002834385929.png)
   
 
 - 

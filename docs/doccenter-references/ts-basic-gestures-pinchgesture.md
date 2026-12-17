@@ -6,7 +6,7 @@
 
 用于触发捏合手势，常用于实现图片、页面内容等对象的缩放交互。最少需要2指，最多5指，最小识别距离为5vp。在支持鼠标和键盘输入的设备上，通过“Ctrl+鼠标滚轮”也可以触发捏合手势。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/6CUeQASETiGbJM9Tun9rgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/8rrDarrTT1-nxXDUOkJznA/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -85,7 +85,7 @@ PinchGesture(options?: PinchGestureHandlerOptions)
 []()[]()
 #### 事件
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/tfENemLhStucdcoFYVZUVQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/gmVjzN8jRXurUTv6hXKNOw/note_3.0-zh-cn.png) 
  
  在[GestureEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-gesture-common#gestureevent对象说明)的fingerList元素中，手指索引编号与位置相对应，即fingerList[index]的id为index。对于先按下但未参与当前手势触发的手指，fingerList中对应的位置为undefined。建议开发者优先使用fingerInfos。
   
@@ -260,7 +260,7 @@ struct PinchGestureExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Gc-Bj2v4T52BwusD6hnllw/zh-cn_image_0000002821838709.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/W_l2kD8DS2Cb9guoAVdQUw/zh-cn_image_0000002834466891.png)
  
   
 []()[]()
@@ -360,4 +360,4 @@ struct PinchGestureExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aKKLpuARQfeh9pf-iFx8Tw/zh-cn_image_0000002821758713.gif)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/LVkubbtqRxGQ5kbxCyizBA/zh-cn_image_0000002806147136.gif)

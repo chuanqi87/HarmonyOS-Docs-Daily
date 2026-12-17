@@ -11,7 +11,7 @@
 定义一个Sendable类，在类属性中存储任务ID。
       
 ```TypeScript
-// sendable.ets
+// Sendable.ets
 @Sendable
 export class SendableTest {
   // 存储任务ID

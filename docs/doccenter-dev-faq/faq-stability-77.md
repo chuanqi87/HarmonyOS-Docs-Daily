@@ -56,7 +56,7 @@ Kill Reason:ResourceLeak:Gpu_rs Leak
    | 
 应用在Render Service进程内的GPU内存占用超标
    | 
-排查是否使用高分辨率图片，是否[使用autoResize对Image组件进行降采样](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-texture-compression-improve-performance#section14375239203519)减少内存占用，使用[createPixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#createpixelmap7)或[createPixelMapUsingAllocator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#createpixelmapusingallocator15)接口时是否在[DecodingOptions（解码参数）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-i#decodingoptions7)中设置desiredSize进行下采样解码。
+排查是否使用高分辨率图片，是否[使用autoResize对Image组件进行降采样](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-texture-compression-improve-performance#使用autoresize对image组件进行降采样)减少内存占用，使用[createPixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#createpixelmap7)或[createPixelMapUsingAllocator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#createpixelmapusingallocator15)接口时是否在[DecodingOptions（解码参数）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-i#decodingoptions7)中设置desiredSize进行下采样解码。
   
  
  | 

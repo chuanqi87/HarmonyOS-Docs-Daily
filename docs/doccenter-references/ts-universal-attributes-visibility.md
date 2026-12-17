@@ -6,7 +6,7 @@
     
 控制组件是否可见，适用于根据业务状态动态调整组件显示效果和页面布局的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/7tIHcWRZQ0C1uSf83k1bIw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/kKGkl_4EQdy2xZjsaiNlpQ/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -76,4 +76,4 @@ struct VisibilityExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/kae0Ucn5TZep-xADM3BCkw/zh-cn_image_0000002793038654.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/77fXAjz-SZC2_6y_YygAKg/zh-cn_image_0000002834386777.png)

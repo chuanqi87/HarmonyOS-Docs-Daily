@@ -7,7 +7,7 @@
      []()[]()     
 #### 开发模式选择
      
-当前针对双向SSL认证场景，通常有以下两种开发模式。
+从API版本22开始，支持浏览器双向SSL登录场景。当前针对双向SSL认证场景，通常有以下两种开发模式。
     
     
      []()[]()     
@@ -46,12 +46,12 @@ Web组件通过证书管理获取对应证书的数据，并且通过[keyUri](ht
         
 - 如果未认证，需要让端侧应用拉起PIN认证，此时端侧应用收到认证请求并处理事件，调用证书管理能力拉起PIN认证弹窗，获得认证结果后返回给Web组件，接着执行已认证的流程。
         
-- 如果已认证，Web组件可以直接调用HUKS的三段式接口[initSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksinitsession9)/[updateSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksupdatesession9)/[finishSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksfinishsession9)进行签名。
+- 如果已认证，Web组件可以直接调用HUKS的三段式接口[initSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksinitsession9)/[updateSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksupdatesession9)/[finishSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksfinishsession9)进行签名。
        
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/vCNX47l6SN-DBFLXdSKVgQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/EpDO9qluRNiVhgjupbqy5w/caution_3.0-zh-cn.png)       
        
 如果要调用底层Extension的三段式能力，需要确保传入参数包含[OH_HUKS_TAG_KEY_CLASS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-type-h#oh_huks_tag)，且值为[OH_HUKS_KEY_CLASS_EXTENSION](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-type-h#oh_huks_keyclasstype)。
       
@@ -65,7 +65,7 @@ Web组件通过证书管理获取对应证书的数据，并且通过[keyUri](ht
      
       
 -        
-端侧应用调用证书管理的能力，拉起证书选择弹框[certificateManagerDialog.openAuthorizeDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenauthorizedialog22)，等待用户选择证书。
+端侧应用调用证书管理的能力，拉起证书选择弹框[certificateManagerDialog.openAuthorizeDialog()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenauthorizedialog22)，等待用户选择证书。
        
 ```TypeScript
 import { certificateManagerDialog, certificateManager } from '@kit.DeviceCertificateKit';
@@ -118,13 +118,13 @@ struct AuthorizeDialogPage {
       
       
 -        
-Web组件解析证书，调用HUKS打开资源，并查询PIN认证状态。
+ArkWeb组件解析证书，调用HUKS打开资源，并查询PIN认证状态。
        
-首先调用证书管理的NDK接口解析用户选择的证书[OH_CertManager_GetUkeyCertificate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cm-native-api-h#oh_certmanager_getukeycertificate)，获取对应的证书数据。
+首先调用证书管理的NDK接口解析用户选择的证书[OH_CertManager_GetUkeyCertificate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cm-native-api-h#oh_certmanager_getukeycertificate)，获取对应的证书数据。
        
-其次，根据用户选中的keyUri作为resourceId调用HUKS的NDK接口打开资源[OH_Huks_OpenResource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_openresource)。
+其次，根据用户选中的keyUri作为resourceId调用HUKS的NDK接口打开资源[OH_Huks_OpenResource()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_openresource)。
        
-最后，调用HUKS的NDK接口查询PIN认证状态[OH_Huks_GetUkeyPinAuthState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_getukeypinauthstate)。
+最后，调用HUKS的NDK接口查询PIN认证状态[OH_Huks_GetUkeyPinAuthState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_getukeypinauthstate)。
        
 ```
 /* 1. 调用证书管理接口解析用户选择的证书，获取对应的证书数据 */
@@ -337,7 +337,7 @@ struct Index {
 -        
 根据认证结果进行处理。
        
-如果未认证，需让端侧应用拉起PIN认证，此时端侧应用收到认证请求，处理事件，调用证书管理能力拉起PIN认证弹窗[certificateManagerDialog.openUkeyAuthDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenukeyauthdialog22)，获得认证结果之后返回给Web组件，接着执行已认证的流程。
+如果未认证，需让端侧应用拉起PIN认证，此时端侧应用收到认证请求，处理事件，调用证书管理能力拉起PIN认证弹窗[certificateManagerDialog.openUkeyAuthDialog()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenukeyauthdialog22)，获得认证结果之后返回给ArkWeb组件，接着执行已认证的流程。
        
 ```TypeScript
 import { certificateManagerDialog } from '@kit.DeviceCertificateKit';
@@ -379,7 +379,7 @@ struct UkeyAuthDialogPage {
 }
 ```
        
-如果已认证，Web组件可以直接调用HUKS的三段式接口进行签名。
+如果已认证，ArkWeb组件可以直接调用HUKS的三段式接口进行签名。
        
 ```
 /* 调用huks三段式接口获取签名后的数据 */

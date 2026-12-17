@@ -55,3 +55,15 @@ A：支持。如Watch FIT 5支持[低功耗蓝牙](https://developer.huawei.com/
 Q：华为Watch和GT系列是否支持第三方应用上架？个人开发者开发的应用能否通过审核在GT系列使用？
  
 A：华为Watch和GT系列均支持第三方应用上架。个人开发者完成实名认证后开发的应用可以通过审核在GT系列上架使用。
+ 
+Q：WATCH ULTIMATE手表是否支持HarmonyOS应用真机调试？
+ 
+A：HUAWEI WATCH ULTIMATE属于轻量级智能穿戴设备，需要通过在其他平台手机上安装调测助手进行应用安装调试，具体调试方法参考[轻量级智能穿戴调试指导](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/lite-wearable-bpta-guide)。
+ 
+Q：哪些手表属于智能穿戴设备，哪些属于轻量级智能穿戴设备？
+ 
+A：WATCH 5、WATCH 6、WATCH 7、HUAWEI WATCH ULTIMATE 2、超新星儿童表都属于智能穿戴设备，系统是HarmonyOS 5.0及以上版本（具体支持版本与设备型号有关），开发语言是ArkTS。WATCH 3系列、WATCH 4系列手表也属于智能穿戴设备，但是系统是HarmonyOS 4.X及以下版本，开发语言是JS和Java。手环、Fit、GT、WATCH D都属于轻量级智能穿戴设备，开发语言目前会一直保持使用JS。智能穿戴设备可以通过WiFi与电脑连接到同一个网络后直接调试，轻量级智能穿戴设备的调试方法参考[轻量级智能穿戴调试指导](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/lite-wearable-bpta-guide)。
+ 
+Q：WATCH FIT 3上@system.sensor.subscribeCompass接口不存在（typeof为undefined），与文档中“Lite Wearable12+”的版本标注不一致，是什么原因？
+ 
+A：@system.sensor.subscribeCompass接口在规范层面自API 12起定义，“Lite Wearable12+”标注为接口规范层面的起始版本声明。轻量级智能穿戴设备中该能力自API 23开始支持，即WATCH FIT 5及之后产品才能使用，因此WATCH FIT 3上该接口不存在。所有接口均需硬件支持，仅支持真机调试，实际可用性以设备硬件实现为准。各产品系列支持的API版本可参考[轻量级智能穿戴产品系列支持API表](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/lite-wearable-bpta-guide)。

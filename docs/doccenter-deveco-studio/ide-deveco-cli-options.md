@@ -430,7 +430,7 @@ devecocli build --modules library@phone
 devecocli build --product oversea --modules entry --build-mode release
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/2Hd2MSdzTcKFToM4xKfSWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/NperymVET0WlgV9asOa_BA/note_3.0-zh-cn.png)       
        
         
 - 选定模块的依赖会被自动解析和构建。
@@ -1081,7 +1081,7 @@ devecocli emulator start Phone
 devecocli emulator start Phone1 Phone2
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/6R8jYGOVSaW03JKcmecKWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/otb4v49vQRy-wCzhybWjHw/note_3.0-zh-cn.png)       
        
 emulator start命令仅支持启动release版本的模拟器。
       
@@ -1365,7 +1365,7 @@ devecocli emulator image download --device-type phone --os-version "HarmonyOS 6.
 devecocli emulator image download --device-type phone --os-version "HarmonyOS 6.1.1(24)" --force
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/75Ayc8eSTeSA-JSjIZQl8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LJ64PmPSQZuVc7SJZWZJnw/note_3.0-zh-cn.png)       
        
 emulator image download命令仅支持下载release版本的模拟器镜像。
       
@@ -1789,7 +1789,7 @@ devecocli emulator geolocation --longitude <value> --latitude <value> --altitude
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/-C8BEd5oSLuQ9v0cQeVL7A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/MVMHYkYqTQqhJYVbE85e-g/note_3.0-zh-cn.png)       
        
 当前仅支持设置经度、纬度、海拔高度、方向角中的一种。
       
@@ -1916,7 +1916,7 @@ devecocli emulator sensor --light-intensity <value> --humidity <value> --tempera
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/lLq6pHMBTZqaRyzedac66A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/2a_-Uv1lSqeGyPm9CFvUyw/note_3.0-zh-cn.png)       
        
 当前仅支持设置一种传感器。
       
@@ -2269,7 +2269,7 @@ devecocli skills remove --skill skillname --agent agentname  # skillname需替�
      
 从1.3.0版本开始，支持以字符树的形式查看应用的界面布局，包括控件类型、控件ID、控件坐标边界（[left,top,right,bottom]） 、控件文本和交互标志（clickable、longClickable、scrollable、checkable）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/vb_qCiQrQbyHy5HCTWkQKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/tWE4dL7vRQ-z-rR5dv338A/note_3.0-zh-cn.png)       
        
 设备系统要求：API 20及以上版本。
       
@@ -2501,7 +2501,7 @@ devecocli ui screenshot --device <name|serial> --display <--displayId> --path <p
            
 - 传入已存在的文件夹时，会在目录下自动生成截图文件，命名格式为：screenshot-时间戳.png。
            
-- 传入完整的PNG文件路径时，若路径下存在同名的.png和.jpeg文件时，会报错，截图不会覆盖现有文件，以及若传入.jpeg或.pngd等非PNG文件路径，也会报错。
+- 传入完整的PNG文件路径时，若路径下存在同名的.png和.jpeg文件时，会报错，截图不会覆盖现有文件，以及若传入.jpeg或.png等非PNG文件路径，也会报错。
           
                  
              
@@ -3125,7 +3125,7 @@ ArkTS、C/C++仅支持调用方
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/8vc_tM2WTE65W-qniogCFw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mDMq2okVQaeESyISXJVejg/note_3.0-zh-cn.png)       
        
         
 - 环境要求：DevEco Studio 26.0.0 Release及以上版本，DevEco CLI 1.3.0及以上版本。
@@ -3138,6 +3138,32 @@ ArkTS、C/C++仅支持调用方
           
 - C/C++：.c、.cc、.cpp、.cxx、.c++、.h 、.hh、.hpp、.hxx、.h++、.ipp、.ixx、.inl、.inc、.tpp。
          
+
+       
+      
+     
+     
+多实例共享（socket模式）
+     
+MCP服务基于DevEco Studio自带的ArkTS语言服务完成语法分析与语言特性查询。当语言服务支持socket传输时（启动时自动探测，无需配置），语言服务以共享模式运行：首个启动的实例在本地端口监听，并将端口记录到工程 .idea/.deveco/arkts/.cache/ 目录下的端口文件中；多个智能体或多个 devecocli serve mcp 实例打开同一工程时，自动复用该语言服务，不再重复启动进程和索引工程，从而降低内存占用、提升启动速度。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/rXWn8l2ASHSd2jZPgNZzQw/note_3.0-zh-cn.png)       
+       
+        
+- 共享按工程路径（PROJECT_PATH）区分：仅同一工程的实例共享同一语言服务，不同工程各自独立。
+        
+- 共享全程自动，无需人工干预：端口文件缺失或连接失败时，当前实例自动回退为自行拉起语言服务；语言服务不支持socket传输时，自动回退为stdio模式（每实例独立进程），功能不受影响。
+        
+-          
+共享语言服务的生命周期不由单个客户端控制：单个MCP实例退出不会终止共享语言服务，全部客户端断开后其自行退出。
+        
+        
+- 共享范围默认仅限多个MCP实例之间，与编辑器（如DevEco Studio）正在使用的语言服务进程相互独立、互不影响；如需MCP服务与编辑器客户端共享同一语言服务，需先修改编辑器的语言服务配置为socket模式。         
+idea.properties文件中新增字段 arkts.server.instance.scope
+         
+当arkts.server.instance.scope=single场景或不配置时：单独使用IDE体验和之前保持一致；
+         
+当arkts.server.instance.scope=multi 场景时：开启多实例共享，当Agent接入并使能语言服务时，对IDE性能有部分影响，但是会节省系统资源。
 
        
       

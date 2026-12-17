@@ -29,7 +29,7 @@ IAP Kit（应用内支付服务）为开发者提供便捷的应用内支付体�
      []()[]()     
 #### [h2]支持的设备
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/9KVGt4QPQZiCsM0QynvN7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/LwXmVdg0SgCjuR_Xe83RaQ/note_3.0-zh-cn.png)       
        
 [华为IAP范围覆盖](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-appendix-coverage)中的国家/地区（不包括中国境内（香港特别行政区、澳门特别行政区、中国台湾除外））仅支持Wearable设备。
       
@@ -63,7 +63,7 @@ IAP Kit（应用内支付服务）为开发者提供便捷的应用内支付体�
      
 在TV设备拉起支付收银台页面为扫码支付页，参考示例如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ulOC3k2eSqOH53JBwJa-0Q/zh-cn_image_0000002821837939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/T3X3-IxySSWvWW4T3xsx4g/zh-cn_image_0000002806146360.png)
     
     
      []()[]()     

@@ -5,30 +5,30 @@
  
 
 当未处理的JS异常导致应用意外退出时，应用会在抛出未处理的异常时崩溃并且会生成对应的JS Crash崩溃日志文件。开发者可通过错误日志查看引起崩溃的代码位置及分析应用崩溃的原因，可参看[日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jscrash-guidelines#日志规格)。
- 
+  
 []()[]()
 #### 问题定位思路
 
- 
+  
 []()[]()
 #### [h2]获取日志
 
 进程崩溃日志是一种故障日志，具体可参考[日志获取](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jscrash-guidelines#日志获取)。
  
- 
+  
 []()[]()
 #### [h2]根因分析
 
+分析JS Crash问题通过异常场景，结合错误信息和调用栈定位源码，从而得出基本的分析结论。调用栈的分析有以下几种情况：
  
-分析JS Crash问题通过异常场景，结合错误信息和调用栈定位源码，从而得出基本的分析结论。
- 
-StackTrace场景分类
+StackTrace 场景分类
  
 JS Crash故障日志中的StackTrace字段存放了JS Crash异常的调用栈信息，StackTrace的显示分为以下几种场景。
  
 
-- JS调用栈可直接通过超链接跳转到对应错误代码行，栈顶即为问题第一现场，如下样例所示。
-
+- 
+JS调用栈可直接通过超链接跳转到对应错误代码行，栈顶即为问题第一现场，如下样例所示。
+  
 ```screen
 Device info:xxx
 Build info:xxx-xxx x.x.x.xxx(xxxx)
@@ -51,10 +51,11 @@ Error message:JSERROR
 Stacktrace:
     at anonymous entry (entry/src/main/ets/pages/Index.ets:18:11) //在DevEco Studio可直接点跳转到对应源码
 ```
- 
- 
+  
 
-- 异常代码调用栈包含Cannot get SourceMap info, dump raw stack，表示SourceMap转换失败，仅展示ets栈对应编译产物的代码行号，需要通过SourceMap还原对应错误代码行。如下样例所示。
+- 
+异常代码调用栈包含Cannot get SourceMap info, dump raw stack，表示SourceMap转换失败，仅展示ets栈对应编译产物的代码行号，需要通过SourceMap还原对应错误代码行。如下样例所示。
+  
 ```screen
 Device info:xxx
 Build info:xxx-xxx x.x.x.xxx(xxxx)
@@ -73,9 +74,11 @@ Stacktrace:
 Cannot get SourceMap info, dump raw stack:
     at anonymous (entry/src/main/ets/pages/Index.ts:49:49)
 ```
- 
+  
 
-- 异常代码调用栈包含SourceMap is not initialized yet，表示SourceMap没初始化完成就有异常产生的情况，一般是由于在系统侧进行SourceMap初始化和转换非常耗时导致的。ets栈对应编译产物的代码行号，需要通过SourceMap还原对应错误代码行。如下样例所示。
+- 
+异常代码调用栈包含SourceMap is not initialized yet，表示SourceMap没初始化完成就有异常产生的情况，一般是由于在系统侧进行SourceMap初始化和转换非常耗时导致的。ets栈对应编译产物的代码行号，需要通过SourceMap还原对应错误代码行。如下样例所示。
+  
 ```screen
 Device info:xxx
 Build info:xxx-xxx x.x.x.xxx(xxxx)
@@ -94,9 +97,11 @@ Stacktrace:
 SourceMap is not initialized yet
 at anonymous (entry/src/main/ets/pages/Index.ts:49:49)
 ```
- 
+  
 
-- 异常代码调用栈栈顶libark_jsruntime.so动态库的场景一般是业务调用NAPI函数后出现了异常。因为JS异常都是由虚拟机抛出，因此基于调用栈从上往下找，libace_napi.z.so的下一帧一般是抛出异常的现场。在ARM64架构下，如果debug版本应用开启异步线程栈跟踪维测，当异步线程发生崩溃，故障日志不仅会包含当前调用栈，还会附带异步线程调用栈。这两个调用栈通过SubmitterStacktrace字符串分隔，SubmitterStacktrace下方即为异步线程调用栈。以下是一份具体的崩溃日志示例。
+- 
+异常代码调用栈栈顶libark_jsruntime.so动态库的场景一般是业务调用NAPI函数后出现了异常。因为JS异常都是由虚拟机抛出，因此基于调用栈从上往下找，libace_napi.z.so的下一帧一般是抛出异常的现场。在ARM64架构下，如果debug版本应用开启异步线程栈跟踪维测，当异步线程发生崩溃，故障日志不仅会包含当前调用栈，还会附带异步线程调用栈。这两个调用栈通过SubmitterStacktrace字符串分隔，SubmitterStacktrace下方即为异步线程调用栈。以下是一份具体的崩溃日志示例。
+  
 ```screen
 Device info:xxx
 Build info:xxx-xxx x.x.x.xxx(xxxx)
@@ -142,7 +147,7 @@ Stacktrace:
 #14 pc 0000000000f435a8 /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::TextPattern::ActTextOnClick(OHOS::Ace::GestureEvent&)+164)(cdb4712f9d1d7fda83faae9d393a244e)
 #15 pc 0000000002751134 /system/lib64/platformsdk/libace_compatible.z.so(cdb4712f9d1d7fda83faae9d393a244e)
 ```
- 
+  
 
  
 调用栈分析
@@ -150,9 +155,13 @@ Stacktrace:
 调用栈分析会有如下两种情况：
  
 
-- 情况一：可跳转至引起错误的代码行
-如果FaultLog的堆栈信息中的链接或偏移地址指向的是当前工程中的某行代码，该段信息将被转换为超链接形式，在DevEco Studio中点击后跳转至对应代码行。
+- 
+情况一：可跳转至引起错误的代码行
  
+如果FaultLog的堆栈信息中的链接或偏移地址指向的是当前工程中的某行代码，该段信息将被转换为超链接形式，在DevEco Studio中点击后跳转至对应代码行。
+  
 
-- 情况二：不可跳转至引起错误的代码行或者跳转代码位置不存在
+- 
+情况二：不可跳转至引起错误的代码行或者跳转代码位置不存在
+ 
 如出现Cannot get Source Map info, dump raw stack信息代表js栈转换ets行列号失败，在DevEco Studio中点击链接会跳转到不正确的代码位置或不存在的代码行位置。可参考：[堆栈轨迹分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-release-app-stack-analysis)。

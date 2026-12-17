@@ -33,7 +33,7 @@ DRM节目解密：支持的媒体协议：HLS、DASH；封装格式：MP4、TS�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/kdJvf2rLSdiNZMQYP6ZJbQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WNchIDrSTlCBkRTKLlScdg/caution_3.0-zh-cn.png) 
  
 DRM证书管理、DRM许可证管理、DRM节目授权、DRM节目解密依赖对应的DRM解决方案的实现。应用开发者可以自行扩展支持的媒体协议、封装格式、视音频编码格式。
   
@@ -133,7 +133,7 @@ DRM插件管理功能一般由DRM解决方案集成方实现。
  
 应用集成DRM Kit工作流程如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/xwpHFjR-StCs7sEjjpCRzA/zh-cn_image_0000002792877646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/sMH0bb5DQwi17sstY9UqEA/zh-cn_image_0000002805986038.png)
  
 工作流程主要包括：
  

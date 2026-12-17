@@ -73,7 +73,7 @@ A2A协议支持智能体之间的高效通信，其核心业务功能包括：
      []()[]()     
 #### 接口说明
      
-本模块提供A2A协议的服务端API，具体接口说明请参见[A2A Server模块API文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/hmaf-a2a-protocol)。
+本模块提供A2A协议的服务端API，具体接口说明请参见[A2A (A2A协议)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/hmaf-a2a-protocol)。
      
 主要接口包括：
      
@@ -369,7 +369,7 @@ export default class MyAgentExtensionAbility extends AgentExtensionAbility {
      
 AgentChips请求用于小艺应用感知用户当前所在App，向Agent请求推荐内容。本小节提供了一个App端回复小艺AgentChips请求的示例。
      
-参考[小艺AgentChips交互流程](https://developer.huawei.com/consumer/cn/doc/service/agent2agent-chips-0000002660585431)，小艺会向AgentExtensionAbility所在的App发送一个PerceptionSuggest类型的请求。
+参考[小艺AgentChips交互流程](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/agent2agent-chips-0000002735604998)，小艺会向AgentExtensionAbility所在的App发送一个PerceptionSuggest类型的请求。
      
 通过定义OnDataCallback中method为'PerceptionSuggest'的处理流程，Agent即可按照小艺AgentChips交互流程的示例报文格式进行回复。
      

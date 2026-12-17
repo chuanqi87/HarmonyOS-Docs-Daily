@@ -15,47 +15,47 @@
                
           |           
 多窗口类别
-          |           
+                   |           
 定位
-          |           
+                   |           
 体验价值
-          |           
+                   |           
 适用场景
-        
+                 
                       
           |           
 悬浮窗
-          |           
+                   |           
 临时处理某个任务或短时间多任务并行使用
-          |           
+                   |           
 减少跳转
-          |           
+                   |           
 多应用多任务
           
 单应用多任务
-        
+                 
         
           |           
 分屏
-          |           
+                   |           
 两个应用/任务长时间并行处理
-          |           
+                   |           
 多任务并行
-          |           
+                   |           
 多应用多任务
           
 单应用多任务
-        
+                 
         
           |           
 画中画
-          |           
+                   |           
 特定场景下的任务与当前应用或者其他应用并行使用
-          |           
+                   |           
 特定场景多任务并行
-          |           
+                   |           
 视频播放、直播、视频会议、视频通话、座舱驾驶影像等
-        
+                 
              
      
     
@@ -113,39 +113,39 @@
                
           |           
 窗口互换
-          |           
+                   |           
 交互方式
-        
+                 
                       
           |           
 悬浮窗到分屏
-          |           
+                   |           
 点击悬浮窗的顶部横条，拖拽到屏幕左/右边缘区域停留
-        
+                 
         
           |           
 分屏到悬浮窗
-          |           
+                   |           
 点击分屏的顶部横条，拖拽到屏幕中间区域
-        
+                 
         
           |           
 分屏左右互换
-          |           
+                   |           
 点击分屏的顶部横条，拖拽到另一侧分屏区域
-        
+                 
         
           |           
 PIP&悬浮窗互换
-          |           
+                   |           
 不支持
-        
+                 
         
           |           
 PIP&分屏互换
-          |           
+                   |           
 不支持
-        
+                 
              
      
     
@@ -169,47 +169,45 @@ PIP&分屏互换
                
           |           
 设备
-          |           
+                   |           
 竖向悬浮窗
-          |           
+                   |           
 横向悬浮窗
-        
+                 
                       
           |           
 直板机/折叠屏折叠状态
-          |           
+                   |           
 3:4.575
-          |           
+                   |           
 16:9
-        
+                 
         
           |           
 折叠屏展开状态
-          |           
+                   |           
 9:16
-          |           
+                   |           
 16:9
-        
+                 
         
           |           
 11 寸以下平板
-          |           
-9:16，3:4
-          |           
-3:2
-        
+                   |           
+9:16，3:4，3:2
+                   |           
+16:9
+                 
         
           |           
 11 寸以上平板
-          |           
-9:18，3:4
-          |           
-3:2
-        
+                   |           
+9:18，3:4，3:2
+                   |           
+16:9
+                 
              
      
-     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/V2rBKeD_TeuCPRzTDoab6g/zh-cn_image_0000001748633032.png)
      
 
      
@@ -228,7 +226,7 @@ PIP&分屏互换
       
 - 应用全屏显示时有侧边导航的，3:2 的横向悬浮窗也保持侧边导航。切换至竖向悬浮窗时，导航在悬浮窗内的底部显示。
       
-- 应用全屏显示时是底部导航的，3:2 的横向悬浮窗也保持底部导航。        
+- 应用全屏显示时是底部导航的，3:2 的横向悬浮窗也保持底部导航。       
 []()[]()
 
      
@@ -237,36 +235,36 @@ PIP&分屏互换
      
              
          |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/PliI-yuMQ-SjUp-Gr00urg/zh-cn_image_0000001749117800.png)
-       
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/A5_XthBuSLGC5sEsQC687A/zh-cn_image_0000001749117800.png)
+               
        
          |          
 3:2 的横向悬浮窗保持侧边导航的示例
-       
+               
            
     
     
      
              
          |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/_HXsSyqFQy66ePBD6UUS9w/zh-cn_image_0000001796077517.png)
-       
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/jmOcIuobQr2KzqtXj-OkiQ/zh-cn_image_0000001796077517.png)
+               
        
          |          
 竖向悬浮窗底部导航的示例
-       
+               
            
     
     
      
              
          |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ETTWIIPYS4WX9PJ5Z26owA/zh-cn_image_0000001749276684.png)
-       
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/526MqiA5RSilVMggcOBOqQ/zh-cn_image_0000001749276684.png)
+               
        
          |          
 应用全屏显示时是底部导航的，在 3:2 的横向悬浮窗保持底部导航的示例
-       
+               
            
     
     
@@ -277,24 +275,24 @@ PIP&分屏互换
      
              
          |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nPJchcxwQt23HLwsnTJJpQ/zh-cn_image_0000001749276088.png)
-       
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/FeA5GGlWQ7il2-EIVhl3jg/zh-cn_image_0000001749276088.png)
+               
        
          |          
 应用全屏显示时是分栏布局的，在 3:2 的横向悬浮窗保持分栏布局的示例
-       
+               
            
     
     
      
              
          |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Wv6Va3TdSwS90pZ62Kh4BA/zh-cn_image_0000001796195965.png)
-       
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rFBcG3YmT9ay8HxPG03YyA/zh-cn_image_0000001796195965.png)
+               
        
          |          
 竖向悬浮窗不再分栏显示的示例
-       
+               
            
     
     
@@ -312,14 +310,14 @@ PIP&分屏互换
       
                
           |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/_nlBEsfASwOH0RoLpo5hig/zh-cn_image_0000001748474148.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/AZ-yNxWNSZSasI3WsGtD7g/zh-cn_image_0000001748474148.png)
           
 应用悬浮窗
-          |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/mEJTSumJShyBfwUqYvNLCQ/zh-cn_image_0000001795513885.png)
+                   |           
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/NWpqOo3HRrqpMPt6hDvIAA/zh-cn_image_0000001795513885.png)
           
 任务悬浮窗
-        
+                 
              
      
     
@@ -345,11 +343,11 @@ PIP&分屏互换
      
 例如，全屏播放视频时，遇到需要支付或购买 VIP 的情况，点击支付按钮，调出支付界面悬浮窗，通过该悬浮窗快速完成支付过程，避免全屏的页面跳转，让视频播放的过程更顺畅。除支付外，临时查看附件、拨打电话、查看地图、IM 对话、登录等场景，都非常适合使用应用内悬浮窗。
      
-      
+
      
 应用内触发支付悬浮窗，不跳转页面完成支付的示例
      
-      
+
      
 应用内触发地图悬浮窗，不跳转页面完成导航的示例
      
@@ -361,7 +359,7 @@ PIP&分屏互换
      
 打开悬浮窗后，从某个窗口内拖拽内容到另一个窗口，即为跨窗口拖拽。
      
-      
+
      
 跨窗口拖拽图片的示例
     
@@ -386,14 +384,14 @@ PIP&分屏互换
       
                
           |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/_n5yrv6rRcuLbnV48oXPmg/zh-cn_image_0000001795513889.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/astUSHOwR2WhPFOP9Kv3tA/zh-cn_image_0000001795513889.png)
           
 左右分屏
-          |           
-           
+                   |           
+
           
 上下分屏
-        
+                 
              
      
      
@@ -405,7 +403,7 @@ PIP&分屏互换
      
 支持直板机横屏的应用，需要按照横屏布局进行适配显示。以下为参考示例。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/rrZft2MBQhm9wxBnxhc6hQ/zh-cn_image_0000001795392953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/tIXSiiKQTNqjnW0F8Mn_zw/zh-cn_image_0000001795392953.png)
      
 图库的上下分屏适配示例
     
@@ -424,16 +422,16 @@ PIP&分屏互换
       
                
           |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/YmWcPfwISBGRf4GumV-HDg/zh-cn_image_0000001748474160.png)
-          |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/TxSmtx6vSviB15ZqZDzk_w/zh-cn_image_0000001795513893.png)
-        
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/mxOrmpBLSrKfnEhQdMDYKg/zh-cn_image_0000001748474160.png)
+                   |           
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ySpc9XV5QouLWB8CJQLwNg/zh-cn_image_0000001795513893.png)
+                 
         
           |           
 应用分屏
-          |           
+                   |           
 任务分屏
-        
+                 
              
      
     
@@ -453,7 +451,7 @@ PIP&分屏互换
 - 应用内 Dock 触发
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/KSmQk7z3Q-66DHKsqw088w/zh-cn_image_0000001748633048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/hP9qEJf_Qc-XepX3g_s_xQ/zh-cn_image_0000001748633048.png)
      
 通过分屏进行两个应用任务并行的示例
      
@@ -474,60 +472,60 @@ PIP&分屏互换
       
                
           |           
-           
-        
+
+                 
         
           |           
 通过应用内分屏按钮触发任务分屏的示例
-        
+                 
              
      
      
       
                
           |           
-           
-        
+
+                 
         
           |           
 通过应用内全屏按钮退出任务分屏的示例
-        
+                 
              
      
      
       
                
           |           
-           
-        
+
+                 
         
           |           
 通过应用内分屏按钮触发任务分屏的示例
-        
+                 
              
      
      
       
                
           |           
-           
-        
+
+                 
         
           |           
 通过关闭按钮退出任务分屏的示例
-        
+                 
              
      
      
       
                
           |           
-           
-        
+
+                 
         
           |           
 直接点击小程序链接触发任务分屏的示例
-        
+                 
              
      
      
@@ -540,8 +538,8 @@ PIP&分屏互换
       
                
           |           
-           
-        
+
+                 
         
           |           
 跨窗口拖拽图片的示例

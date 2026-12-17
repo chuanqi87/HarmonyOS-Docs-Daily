@@ -10,7 +10,7 @@
 - [gamePlayer（基础游戏服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer)
  
  
-- [gamePerformance（游戏场景感知）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance)
+- [gamePerformance (游戏场景感知)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance)
  
  
 - [gameNearbyTransfer（游戏近场快传）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-nearbytransfer)

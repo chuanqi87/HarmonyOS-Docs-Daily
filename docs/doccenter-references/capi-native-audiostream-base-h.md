@@ -113,7 +113,7 @@
         
           | [OH_AudioStream_DeviceChangeReason](#oh_audiostream_devicechangereason)          | OH_AudioStream_DeviceChangeReason          | 流设备变更原因。        
         
-          | [OH_AudioStream_PrivacyType](#oh_audiostream_privacytype)          | OH_AudioStream_PrivacyType          | 用于标识对应播放音频流是否支持被其他应用录制。        
+          | [OH_AudioStream_PrivacyType](#oh_audiostream_privacytype)          | OH_AudioStream_PrivacyType          | 用于标识对应播放音频流是否允许被其他应用录制，以及是否允许通过屏幕投射。        
         
           | [OH_AudioData_Callback_Result](#oh_audiodata_callback_result)          | OH_AudioData_Callback_Result          | 定义音频数据回调结果。        
         
@@ -765,7 +765,7 @@ enum OH_AudioStream_PrivacyType
      
 描述
      
-用于标识对应播放音频流是否支持被其他应用录制。
+用于标识播放音频流是否允许被其他应用录制、是否允许通过屏幕投射。
      
 起始版本： 12
      
@@ -773,17 +773,11 @@ enum OH_AudioStream_PrivacyType
                
           | 枚举项          | 描述        
                       
-          | AUDIO_STREAM_PRIVACY_TYPE_PUBLIC = 0          | 表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流。        
+          | AUDIO_STREAM_PRIVACY_TYPE_PUBLIC = 0          | 表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流，为默认值。媒体类音频（如[AUDIOSTREAM_USAGE_MUSIC](#oh_audiostream_usage)、[AUDIOSTREAM_USAGE_MOVIE](#oh_audiostream_usage)、[AUDIOSTREAM_USAGE_GAME](#oh_audiostream_usage)、[AUDIOSTREAM_USAGE_AUDIOBOOK](#oh_audiostream_usage)）可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如[AUDIOSTREAM_USAGE_VOICE_COMMUNICATION](#oh_audiostream_usage)、[AUDIOSTREAM_USAGE_VIDEO_COMMUNICATION](#oh_audiostream_usage)），这些VoIP类音频流也不会被屏幕投射。        
         
           | AUDIO_STREAM_PRIVACY_TYPE_PRIVATE = 1          | 表示音频流不可以被其他应用录制或屏幕投射。        
         
-          | AUDIO_STREAM_PRIVACY_TYPE_SHARED = 2          |           
-表示音频流可以被屏幕投射，包含隐私类型的流。
-          
-例如，在PRIVACY_TYPE_PUBLIC策略下，[AUDIOSTREAM_USAGE_VOICE_COMMUNICATION](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostream-base-h#oh_audiostream_usage)类型音频流不会被屏幕投射。然而，在PRIVACY_TYPE_SHARED策略下，这些音频流将会允许被屏幕投射。
-          
-起始版本： 21
-                 
+          | AUDIO_STREAM_PRIVACY_TYPE_SHARED21+ = 2          | 表示音频流可以被屏幕投射，包含隐私类型的流。仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频（如[AUDIOSTREAM_USAGE_VOICE_COMMUNICATION](#oh_audiostream_usage)、[AUDIOSTREAM_USAGE_VIDEO_COMMUNICATION](#oh_audiostream_usage)）可以被屏幕投射，但不可以被其他应用录制。        
              
      
     
@@ -862,13 +856,13 @@ enum OH_AudioStream_PlaybackCaptureMode
                  
         
           | AUDIOSTREAM_PLAYBACKCAPTURE_MODE_MEDIA = 0x1          |           
-媒体模式。获取媒体、语音消息和未知流等。
+媒体模式。录制媒体、语音消息和未知类型的音频流。
           
 起始版本： 23
                  
         
           | AUDIOSTREAM_PLAYBACKCAPTURE_MODE_EXCLUDING_SELF = 0x8000          |           
-排除自身模式。获取除应用自身播放的音频以外的流。
+排除自身模式。不录制发起内录的进程播放的音频。
           
 起始版本： 23
                  

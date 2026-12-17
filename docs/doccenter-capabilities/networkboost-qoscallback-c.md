@@ -72,18 +72,17 @@ void onNetworkQoSChanged(NetworkBoost_NetworkQosArray *msg)
 
 int32_t RegisterNetQualityCallback()
 {
-    HMS_NetworkBoost_NetQosChange callback;
-    callback = onNetworkQoSChanged;
+    HMS_NetworkBoost_NetQosChange callback = onNetworkQoSChanged;
     // 注册回调，获取回调Id，该Id由系统返回并用于后续取消注册操作
     int32_t ret = HMS_NetworkBoost_RegisterNetQosCallback(callback, &callbackId);
-    printf("注册网络质量结果: %d, Id：%d\n", ret, callbackId);
+    printf("注册网络质量结果: %d, Id: %d\n", ret, callbackId);
     return ret;
 }
 ```
       
       
 -        
-当应用业务流程结束，通过取消注册的方式取消监听网络质量评估信息。
+当应用业务流程结束，取消注册网络质量评估信息状态变化回调。
        
 ```cpp
 int32_t UnregisterNetQualityCallback()

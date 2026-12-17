@@ -6,7 +6,7 @@
 
 数据面板组件，用于将多个数据占比情况使用占比图进行展示，支持环形和线性两种展示类型，可自定义颜色、阴影、底板等视觉效果，适用于存储容量、任务进度、资源占比等数据可视化场景，帮助用户直观了解数据分布情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/5zoNHijQQKaDkv6K5X3LTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ravtOt9oQYi-b_VlSMgf3w/note_3.0-zh-cn.png) 
  
 
 - 
@@ -483,7 +483,7 @@ struct DataPanelExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/OkEJnSFxQDq2nkx89XCTjQ/zh-cn_image_0000002821759083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/5FVBvinUSmWadLtczvre0Q/zh-cn_image_0000002806147502.png)
  
   
 []()[]()
@@ -544,7 +544,7 @@ struct LinearGradientDataPanelExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/zDJXkejIQ_udon8PI4ppKg/zh-cn_image_0000002793039154.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/dc_5-Cc9QyOEi9i-rNAAGg/zh-cn_image_0000002834387259.png)
  
   
 []()[]()
@@ -587,7 +587,7 @@ struct LinearGradientDataPanelExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/pNQAIu5YQIq3JUrU-5J7Pg/zh-cn_image_0000002792879184.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/X89u1YW8STmp4NOK9QTHzw/zh-cn_image_0000002805987570.png)
  
   
 []()[]()
@@ -675,4 +675,4 @@ struct ChildItem {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NItDQMtaTGuSVxuAhL5weg/zh-cn_image_0000002821839087.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/gU7XizJeRPecQGjNsM2_6A/zh-cn_image_0000002834467259.jpg)

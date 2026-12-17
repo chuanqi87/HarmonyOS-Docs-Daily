@@ -11,7 +11,7 @@
      
 当用户需要关闭应用的未成年人模式时，应用可调用系统家长身份验证接口[verifyMinorsProtectionCredential](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-minorsprotection#verifyminorsprotectioncredential)，验证通过后可关闭应用的未成年人模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/QR02uRusQYmEOo-p4krjhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/sEeTPPB6RcuX5uvLXfMfnA/note_3.0-zh-cn.png)       
        
 当前场景为关闭未成年人模式的推荐方案，相较于关闭系统的未成年人模式，单独关闭应用的未成年人模式更为灵活，且较符合用户体验预期。当前场景需要开发者在应用侧记录单独关闭状态（示例：userTurnOffFlag，记录用户是否主动关闭了应用的未成年人模式），便于后续与系统重新联动。如应用重新启动时：
        
@@ -33,7 +33,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qET0cl2hShmBCMfziH5NFA/zh-cn_image_0000002821837771.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1fsQExV_TqebkLGlOvMYQQ/zh-cn_image_0000002806146192.png)
      
 流程说明：
      
@@ -65,7 +65,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/qvdlb-0cQAq3djCbN1H5OQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/FgaR11dBRPCBfBWIo2EWdg/caution_3.0-zh-cn.png)       
        
         
 -          

@@ -14,9 +14,9 @@
 - 
 []()[]()点击运动健康服务对应的管理。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/2j20j0pKRimBPgl4RjAjZA/zh-cn_image_0000002825418341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/GbDFhwOCRSa3yt4FNNBLQw/zh-cn_image_0000002834388325.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/cqjn30BCQwSSoJHnYYU4Sw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/4zXgOG2jSZqiZ9Xx0LRzyA/note_3.0-zh-cn.png) 
  
 暂不支持团队账号下的成员账号独立使用运动健康开发服务，详情请参见[团队账号](https://developer.huawei.com/consumer/cn/doc/start/team-account-guides-0000001053785552)。
   
@@ -26,13 +26,13 @@
 - 
 []()[]()单击申请Health Service Kit服务，同意协议后，进入数据权限申请页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/0UZ79wXFTLO0xZ1B6cXwiA/zh-cn_image_0000002825338319.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/fPR6WXM9TDupNbXUsrF95Q/zh-cn_image_0000002805988632.png)
   
 
 - 
 []()[]()产品类型选择HarmonyOS应用，并填写申请信息，勾选产品必需申请的数据权限。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/fgiMVNyiQLKz3gLbhmNnaQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/giPkoASIRiaZNMzgK3H17g/note_3.0-zh-cn.png) 
  
 
 - 
@@ -50,21 +50,21 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ZRhXVBubSyiT0QAs0Hj3jw/zh-cn_image_0000002797058320.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/zH3t0ufAS8-G7beCJ1gqCQ/zh-cn_image_0000002834468323.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/-nQXPEJcSYmo0BQxqf-_pg/zh-cn_image_0000002796898384.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/5Tklb43mTjCtACD6GYDamw/zh-cn_image_0000002806148566.png)
   
 
 - 
 []()[]()为保障用户隐私和数据安全，运动健康服务需要开发者反馈相关材料和信息，以确保应用向用户请求数据权限是合理的。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/u3PZkmjVSdO5yi6fHrZt2g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SBuCW1EbTYO34hW7ZYc93A/note_3.0-zh-cn.png) 
  
 请在提交材料前先阅读[申请被驳回的常见问题](#申请被驳回的常见问题)，以避免在您的申请材料中出现同类问题。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/woELxvWWT82eTq7oe8scjg/zh-cn_image_0000002825418343.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/HeAYxnoqSSeiT97mY__y0Q/zh-cn_image_0000002834388327.png)
   
 
 - 
@@ -80,7 +80,7 @@
 - 
 []()[]()如果审批通过，即可进入“已开通测试权限”阶段，应用可调用相应的接口获取运动健康服务数据进行测试开发。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/gNGPuA1GRvCndrVXXjtUiA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/YBpnjAd6RO60SnWsqJLyGA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -98,9 +98,9 @@
   
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/6NcPzY7vQHS2a60_n7nrRQ/zh-cn_image_0000002825338321.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/aoULcauEToqkBfAEh4ZeKg/zh-cn_image_0000002805988634.png)
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/CQvGPISWTXeAJss7gTEseg/zh-cn_image_0000002797058322.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/YtKe9nsNSd2piEmpT-gGNA/zh-cn_image_0000002834468325.png)
   
 
   
@@ -112,7 +112,7 @@
  
  若您的业务范围发生变动，需要修改相应的数据权限，您可以单击“管理”更新权限再次提交申请。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/K-pNPuAHQaOv-0RMaafE5Q/zh-cn_image_0000002796898386.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/v_qlU3xJQnibMcH_AatT7g/zh-cn_image_0000002806148568.png)
   
 []()[]()
 #### 申请被驳回的常见问题
@@ -127,7 +127,7 @@
  
 解决办法：您提交的申请材料页签1和页签2中说明的权限少于所申请的权限，请检查填写的权限与所申请的权限是否一一对应，在页签1和页签2中补齐所申请的每一项权限的使用说明。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/g8M8v1RyTYebrY3i-jsPPg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ryZZU6FeR3O_HPc8BMP5vQ/note_3.0-zh-cn.png) 
  
 如您申请的数据读/写权限的使用场景在应用开发过程中发生变化，请在申请验证前更新申请材料清单。
   
@@ -169,7 +169,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/VGB_PtRtTbu7qzA3Jqs9mA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/nfTlTWvJQ3CwiVeXZlO1pg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -209,7 +209,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/U9CSUNc4Rfe_nN7jzZ62bQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/odWbGxslRXmqamJYMqc21Q/note_3.0-zh-cn.png) 
  
 《担保函》、《股东（大）会决议》文件中的“保证最高限额”，保留一个选项。
   

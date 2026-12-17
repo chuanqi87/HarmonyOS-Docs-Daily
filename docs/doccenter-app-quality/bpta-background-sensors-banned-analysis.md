@@ -3,7 +3,7 @@
 []()[]()  
 # 应用退后台禁止使用传感器问题分析
  
-
+ 
 []()[]()
 #### 应用退后台禁止使用传感器介绍
 
@@ -11,61 +11,71 @@
  
 当应用在前台运行时，用户可以直接与之交互，此时应用需要实时获取传感器数据以提供准确的服务。然而，当应用切换到后台时，用户不再直接与之交互，此时继续持有传感器资源可能会导致不必要的资源浪费。因此，在后台非保活场景下，应避免应用持有不必要的传感器资源。
  
- 
+  
 []()[]()
 #### 问题定位流程
 
- 
+  
 []()[]()
 #### [h2]应用开发调试阶段自检
 
 
-- 环境准备：本地配置好日志抓取和日志解析工具
+- 
+环境准备：本地配置好日志抓取和日志解析工具
+  
 
-- hilogtool：https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog-tool
+- hilogtool：[https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog-tool](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hilog-tool)
 
-- hilog：https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog
+- hilog：[https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hilog)
 
- 
+  
 
-- 判断应用内所有界面退后台后，是否存在传感器没有关闭的行为
+- 
+判断应用内所有界面退后台后，是否存在传感器没有关闭的行为
+  
 
 - 方法一：通过DevEco软件日志栏中实时过滤(搜索栏支持正则匹配搜索)：(bundleName).*open the sensor|(bundleName).*close the sensor
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/H9lD3koJSyWF_OifzzdaNQ/zh-cn_image_0000002555614824.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/IdklPETnT1OdxjI9Mi0Wjw/zh-cn_image_0000002807782564.png)
+  
 
-- 方法二：本地使用命令行控制台实时过滤日志：hdc shell hilog | grep -i "(bundleName).*open the sensor\|(bundleName).*close the sensor"
+- 方法二：本地使用命令行控制台实时过滤日志：hdc shell hilog | grep -i "(bundleName).*open the sensor|(bundleName).*close the sensor"
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/525CI7MNSDGF4M9Qig8OpA/zh-cn_image_0000002586174413.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/WOpID1j4Q-W7AjKXWNK0kQ/zh-cn_image_0000002835662565.png)
+  
 
-- 判断应用在后台是否存在长时任务
+- 
+判断应用在后台是否存在长时任务
+  
 
-- 过滤关键词：suspend_manager.*(bundleName)
+- 
+过滤关键词：suspend_manager.*(bundleName)
+  
 
 - 应用后台不存在长时任务
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Euo4j7hkStGlD2DqJSpPLQ/zh-cn_image_0000002586294373.png)
- 
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/V9jQKUqVQb2s_5RMSOMVYg/zh-cn_image_0000002835942567.png)
+  
 
 - 应用后台存在长时任务
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7_i_gsJMRJeMslFUa9Msxg/zh-cn_image_0000002555774456.png)
- 
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/dhe3irfsTL69A4yCmKrhCw/zh-cn_image_0000002807502574.png)
+  
 
- 
+  
 
-- 如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源
+- 
+如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源。
+  
 
 - 优化建议：在应用退后台后主动调用sensor.off关闭传感器
 
- 
-```typescript
+  
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { sensor } from '@kit.SensorServiceKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -95,16 +105,17 @@ export default class EntryAbility extends UIAbility {
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]应用上架问题分析
 
- 
 
-- 先通过hilog日志判断退后台的时间点。
+- 
+先通过hilog日志判断退后台的时间点。
+  
 
 - 过滤日志关键词：suspend_msg.*(bundleName).*state
 
@@ -112,24 +123,28 @@ export default class EntryAbility extends UIAbility {
 
 - state 4 表示应用处于后台
 
- 
+  
 
- 
+  
 
- 
-
-- 通过所有日志查看哪些传感器在退后台后没有关闭。
+- 
+通过所有日志查看哪些传感器在退后台后没有关闭。
+  
 
 - 过滤日志关键词：(bundleName).*open the sensor|(bundleName).*close the sensor
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Yx2Ah2bwTj29TYQyVg7WCA/zh-cn_image_0000002555614826.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/B9xGp5nbT06clhSYjHU5Qg/zh-cn_image_0000002807782566.png)
+  
 
-- 如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源。
+- 
+如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源。
+  
 
 - 优化建议：在应用退后台后主动调用sensor.off关闭传感器
-```typescript
+
+  
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { sensor } from '@kit.SensorServiceKit';
 import { BusinessError } from '@kit.BasicServicesKit';

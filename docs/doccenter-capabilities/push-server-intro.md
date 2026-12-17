@@ -21,7 +21,7 @@
 []()[]()
 #### 业务流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/q8KS4rISRHuXWe6XDpiwYQ/zh-cn_image_0000002821758163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/CfFtqyPETYOXhJocbDIN8w/zh-cn_image_0000002834386343.png)
  
 Push Kit云侧主要业务流程如下：
  

@@ -10,7 +10,7 @@
     
 开发者在设置组合键的同时可以设置自定义事件，组合键按下时，触发该自定义事件，若没有设置自定义事件，则组合键行为与click行为一致。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/JlCpLgINQnm66grwTH6lVg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/s6lzX9FAQKmbkC5JYAS60g/note_3.0-zh-cn.png)      
       
        
 -         
@@ -227,7 +227,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/8zkP9bKTQS-_2r9D-s0Oiw/zh-cn_image_0000002793038648.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/F4gB4Qn5T-GB6nrAzaNWxw/zh-cn_image_0000002834386771.gif)
     
     
      []()[]()     
@@ -269,4 +269,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/P7Z7n3IQTQa_N6OGD5tKSQ/zh-cn_image_0000002792878678.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/F00Kgr-bQ6SdT16epQUmtw/zh-cn_image_0000002805987080.gif)

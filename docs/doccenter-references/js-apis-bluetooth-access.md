@@ -6,7 +6,7 @@
     
 本模块提供了打开和关闭蓝牙、获取蓝牙开关状态以及其他相关方法。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/SrNbDw2wTV2HUR7oPLMRPQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Aqa0LdjTQSKH6T8so9Za4w/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -499,7 +499,7 @@ addPersistentDeviceId(deviceId: string): Promise<void>
           | 参数名          | 类型          | 必填          | 说明        
                       
           | deviceId          | string          | 是          |           
-对端设备的虚拟MAC地址，例如："XX:XX:XX:XX:XX:XX"。
+对端设备的虚拟MAC地址，例如："11:22:33:44:55:66"。
           
 该地址一般来源于蓝牙扫描结果，如：可通过调用[startScan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-ble#startscan15)或[connection.startBluetoothDiscovery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-connection#connectionstartbluetoothdiscovery)扫描得到。
                  
@@ -576,7 +576,7 @@ deletePersistentDeviceId(deviceId: string): Promise<void>
           | 参数名          | 类型          | 必填          | 说明        
                       
           | deviceId          | string          | 是          |           
-对端设备的虚拟MAC地址，例如："XX:XX:XX:XX:XX:XX"，
+对端设备的虚拟MAC地址，例如："11:22:33:44:55:66"，
           
 该地址一般来源于蓝牙扫描结果，如：通过调用[startScan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-ble#startscan15)或[connection.startBluetoothDiscovery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-connection#connectionstartbluetoothdiscovery)扫描得到。
                  
@@ -704,7 +704,7 @@ isValidRandomDeviceId(deviceId: string): boolean;
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 对端设备的虚拟MAC地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 对端设备的虚拟MAC地址，例如："11:22:33:44:55:66"。        
              
      
      

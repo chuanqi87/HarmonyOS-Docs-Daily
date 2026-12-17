@@ -10,11 +10,21 @@
 #### 约束与限制
 
  
-[]()[]()
-#### [h2]支持的国家/地区
 
-该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+- 该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+
  
+
+- CodeScanner在执行CPP代码检查规则时，不支持检查以下场景：
+
+- 不支持资源或变量的流转路径超出可追踪范围时的检查，如被传入全局变量、静态变量、容器、第三方API，跨线程传播，或作为参数传入其他函数、通过return返回。
+
+- 不支持分支条件的取值无法静态确定时的检查，如依赖计算结果、外部传入数据、第三方函数返回值或多态等行为。
+
+- 不支持引用计数类资源的检查。
+
+ 
+
  
 []()[]()
 #### 操作步骤
@@ -26,14 +36,14 @@
 点击扫描规则名称可在右侧查看规则功能描述和Code Example（包括正例和反例），可根据其中的建议修改工程代码，在Severity处可设置规则的告警级别（error，warn，fatal），默认为error。
  
 勾选和设置完成后，点击OK保存规则配置，或点击Save and Run保存规则配置并开始代码扫描。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/XgCR1-q5RiGBbnUZ5E5mmw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/mHWTValNRe6MJSesIyUS6Q/note_3.0-zh-cn.png) 
 
 对于ArkTS工程，需勾选ARKTS下的扫描规则；对于C++工程，需勾选CPP下的扫描规则。
  
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/oXt-A2uxSC2CTWY3rNEKbQ/zh-cn_image_0000002808886199.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/LkZjJd0uQfaaFrDZtHRd-g/zh-cn_image_0000002792862674.png)
  
 
 
@@ -45,4 +55,4 @@
 
 Severity统计了所有告警数量，点击All、Fatal、Error、Warn可分别查看对应告警级别的具体信息。点击Filter by scene下拉菜单，可以筛选不同规则的检查结果。单击告警文件可以查看告警信息和对应配置的规则。双击某条告警结果，可以跳转到对应代码缺陷位置；选中告警结果时，可以在右侧Execution Trace窗口查看告警原因和问题的来源到问题的发生点的可能的执行流。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/-1Fe6vHPSFG0zW3PkVWyWg/zh-cn_image_0000002808766119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/wtl95vIESf64lWlxjGuj2g/zh-cn_image_0000002821742583.png)

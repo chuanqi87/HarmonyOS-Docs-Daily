@@ -6,7 +6,7 @@
     
 从API version 20开始，在应用发起身份认证时，可通过接口调整认证过程，以及感知认证过程。
     
-调整认证过程：应用发起认证时通过[AuthParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#authparam10)参数的skipLockedBiometricAuth属性控制是否跳过已禁用的生物认证。
+调整认证过程：应用发起认证时通过[AuthParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#authparam10)参数的skipLockedBiometricAuth属性控制是否跳过已冻结的生物认证。
     
 感知认证过程：通过[on('authTip')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#onauthtip20)接口注册回调来获取认证过程中控件的拉起和退出提示，以及认证过程中用户的每一次认证失败结果。正确的顺序为先通过on注册回调，再通过[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#start10)发起认证，start成功发起认证后on注册的回调才会收到信息。
     
@@ -22,7 +22,7 @@
           | AuthParam          |           
 用户认证相关参数，包括挑战值、认证类型列表、认证等级等。
           
-可通过skipLockedBiometricAuth参数控制是否跳过禁用的生物认证。
+可通过skipLockedBiometricAuth参数控制是否跳过已冻结的生物认证。
           
 true表示生物认证冻结时自动跳过倒计时界面直接切换到其他方式的认证。
           
@@ -61,7 +61,7 @@ false表示不跳过；默认为false。
       
      
      
-以跳过禁用的生物认证，订阅认证信息为例：
+以跳过已冻结的生物认证，订阅认证信息为例：
      
 ```TypeScript
 perceiveAndAdjustAuthentication() {

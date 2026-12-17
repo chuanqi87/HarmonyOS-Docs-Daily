@@ -12,10 +12,10 @@
 
 - 连接真机设备。
 
-- 点击鸿蒙电脑DevEco Studio底部![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Yoqhj8kmSdKTH2EO6hEb_Q/zh-cn_image_0000002792000896.png)图标打开日志面板，选择HiLog。
+- 点击鸿蒙电脑DevEco Studio底部![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/rU7zaPVJRXaQ8IAO2QFrCA/zh-cn_image_0000002798591418.png)图标打开日志面板，选择HiLog。
 
-- 点击左侧工具栏中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/IU_ORX2-T7GbqOm0eUzujw/zh-cn_image_0000002791840930.png)，选择保存路径后即可截取屏幕截图。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/kd6G0joFSFSBdbVkH2dXvw/zh-cn_image_0000002820720865.png)
+- 点击左侧工具栏中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/eT8-Ar5gTseMemwpcUx1-Q/zh-cn_image_0000002827031311.png)，选择保存路径后即可截取屏幕截图。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Mb5kj1zCTayw6dT0OnchBg/zh-cn_image_0000002798751336.png)
  
 
  

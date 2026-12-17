@@ -6,7 +6,7 @@
 
 沿路径绘制文本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/BHVQRoM4RK6UIYe8SlXHVw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/pK2jh-DlTyGZbEY3jisBfg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -156,7 +156,7 @@ textPath属性示例，textpath文本内容沿着属性path中的路径绘制文
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pdMqqYkkQ_iPrpz6ia7oxQ/zh-cn_image_0000002793039528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/oloXjJO4QwSO4p3_DT_HLA/zh-cn_image_0000002834387619.png)
  
 textpath与tspan组合示例与效果图
  
@@ -176,7 +176,7 @@ textpath与tspan组合示例与效果图
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/vS4AM6b_R46DRC-cLArgAg/zh-cn_image_0000002792879554.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/u9UeQ6CwTzabPFzb_36ROg/zh-cn_image_0000002805987930.png)
  
 ```html
 <!-- xxx.hml -->
@@ -196,7 +196,7 @@ textpath与tspan组合示例与效果图
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/bcBm7d1OSUm-gbuQq35lyA/zh-cn_image_0000002821839461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/qCxdM1XRQnO-ntj4Yr-5Sw/zh-cn_image_0000002834467619.png)
  
 ```html
 <!-- xxx.hml -->
@@ -217,7 +217,7 @@ textpath与tspan组合示例与效果图
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/mLtuKSonSkyHrG-UX4ZVZw/zh-cn_image_0000002821759459.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/PL79R9lySGmwusW98Qk_ow/zh-cn_image_0000002806147868.png)
  
 startOffset属性动画，文本绘制时起点偏移从10%运动到40%，不绘制超出path长度范围的文本。
  
@@ -249,7 +249,7 @@ startOffset属性动画，文本绘制时起点偏移从10%运动到40%，不绘
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/tlwN1KZWTBim-cUIqm7s-g/zh-cn_image_0000002793039530.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/hLQ4pP6_TiuntPGdcuv1cA/zh-cn_image_0000002834387621.gif)
  
 textpath与tspan组合属性动画与效果图
  
@@ -280,7 +280,7 @@ textpath与tspan组合属性动画与效果图
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/BjTVpSfXT4aqMENJ91ZY4Q/zh-cn_image_0000002792879556.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/OLNQMVP_Rge-DZgflDgTDQ/zh-cn_image_0000002805987932.gif)
  
 (1) "tspan attribute x|rotate" 文本绘制起点偏移从50px运动到100px，顺时针旋转0度到360度。
  
@@ -316,7 +316,7 @@ textpath与tspan组合属性动画与效果图
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/AMlMPQ7uR4-U8kPUqAbsHg/zh-cn_image_0000002821839463.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/3t4WM-z9RXWEfwkwloKshA/zh-cn_image_0000002834467621.gif)
  
 (1) "This is TextPath." 在path上无偏移绘制第一段文本内容，大小30px，颜色"#D2691E"。
  
@@ -353,7 +353,7 @@ textpath与tspan组合属性动画与效果图
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/dnw1rfKGQ8OP8UnA28jlVg/zh-cn_image_0000002821759461.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/WsBM1o_7SbKiI_sQt-ldAw/zh-cn_image_0000002806147870.gif)
  
 (1) "tspan attribute stroke" 轮廓颜色从红色逐渐转变成绿色。
  

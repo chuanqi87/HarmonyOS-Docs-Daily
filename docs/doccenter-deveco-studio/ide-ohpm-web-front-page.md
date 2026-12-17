@@ -8,7 +8,7 @@
  
 例如，将ohpm-repo部署在IP为192.168.10.10的服务器上（如不清楚部署ohpm-repo服务器的IP，可在Linux/macOS上运行ifconfig 命令，Windows上运行ipconfig命令查看），同时ohpm-repo配置文件的listen选项配置为0.0.0.0:8088，此时访问ohpm-repo页面的URL就是http://192.168.10.10:8088。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/OTcpJnHGSD6sz_CKRXc4NA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/2ntxJXcSQHS747n8sC6K2Q/note_3.0-zh-cn.png) 
 
 
 - ohpm-repo会自动创建默认管理员账号，账号名称：admin，账号密码：12345Qq!。为保证ohpm-repo账号安全，该账号在首次登录时，强制修改该密码，请设置新密码后重新登录。
@@ -24,7 +24,7 @@
  
 首页主要展示当前ohpm-repo私仓存储的包信息，同时提供搜索功能，页面效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/TTg8CxmPShKHymcBJA-mUA/zh-cn_image_0000002779565124.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4rgoe-fOQe-exLI-11FSPA/zh-cn_image_0000002792863586.png)
  
 
  
@@ -33,7 +33,7 @@
 
 - 区域2：登录注册区域，注册和登录后可通过此区域进入后台管理页面。
 
-- 区域3：包列表区域，全量展示符合查询条件的所有包。点击列表中包的摘要信息可进入包的详情页，查看更多关于该包的信息。若包名前显示![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/KKvir1ewQuuj72L-o-AWjQ/zh-cn_image_0000002779405148.png)锁图标，表示您暂无该包的访问权限。
+- 区域3：包列表区域，全量展示符合查询条件的所有包。点击列表中包的摘要信息可进入包的详情页，查看更多关于该包的信息。若包名前显示![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/n5vXl7oVToKi7uMG9lG0Uw/zh-cn_image_0000002821823495.png)锁图标，表示您暂无该包的访问权限。
 
  
 []()[]()
@@ -42,7 +42,7 @@
  
 包详情页主要展示当前包的详细信息，这些信息主要来源于包的内部文件，同时记录了包的版本信息和下载量数据，页面效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/5o7yiKDCSdKPvldITSiaXQ/zh-cn_image_0000002779565120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/F8RCDHEwRwuknMZfDW9Fng/zh-cn_image_0000002793023544.png)
  
 
  

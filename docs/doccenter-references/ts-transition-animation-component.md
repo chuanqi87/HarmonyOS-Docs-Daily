@@ -6,7 +6,7 @@
     
 组件内转场主要通过transition属性配置转场参数，在容器组件的子组件插入和删除时显示过渡动效，以提升用户体验。组件内转场详细的使用方法请参考[转场动画开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-enter-exit-transition)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/V_CjhsFNTWC9fI5JkNKvJA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/tG3hlFr9Q5qIOggtQD8fbQ/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
       
@@ -67,7 +67,7 @@ transition(effect: TransitionEffect, onFinish: Optional<TransitionFinishCallback
      
 组件插入显示和删除隐藏的过渡效果。同[transition](#transition)相比，增加了转场动画结束的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Tc90__nETk-nh_qwp1juDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Q2M_EjR8QPivJwb1Mo9tEQ/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -163,7 +163,7 @@ TransitionEffect以函数的形式指定转场效果。提供了以下接口：
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/IUjLJldiSCa6TArEdBgFNw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/86_dvVBXSUKn6qiGw1d3bQ/note_3.0-zh-cn.png)       
        
         
 - TransitionEffect可通过combine函数实现多个转场效果的组合，可以为每个效果分别指定animation参数，且前一效果的animation的参数也可适用于后一效果。例如，TransitionEffect.OPACITY.animation({duration: 1000}).combine(TransitionEffect.translate({x: 100}))，则时长为1000ms的动画参数对OPACITY和translate均生效。
@@ -597,7 +597,7 @@ true表示出现动画结束回调，false表示消失动画结束回调。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Vp-hQhR-QFGZ7SHPfDewKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Wf2g8sSDSg2GbOs1T2RUUg/note_3.0-zh-cn.png)       
        
         
 - 当通过触发一棵子树的上下树，进而递归地触发出现消失转场时，只能保证根组件的消失动画结束回调能被调用。如果子组件的消失动画结束回调时间晚于根组件的消失动画结束回调，由于整棵子树已被销毁，子组件的结束回调不会被调用。
@@ -613,7 +613,7 @@ true表示出现动画结束回调，false表示消失动画结束回调。
      
 TransitionOptions通过指定结构体内的参数来指定转场效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/fmxI0M9bT9urnv1hAW_lzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/xjOVCvekRZeyYf0WeRH5sw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 10开始废弃，建议使用[TransitionEffect](#transitioneffect10对象说明)替代。
       
@@ -691,7 +691,7 @@ TransitionOptions通过指定结构体内的参数来指定转场效果。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/INyessHkRbuCPlqmfPhycw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/sBseBNBfSni37ySBzdN1LA/note_3.0-zh-cn.png)       
        
         
 - 当使用TransitionOptions类型的入参指定转场效果时，必须配合[animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)使用才有动画效果，动效时长、曲线、延迟跟随animateTo中的配置。
@@ -748,7 +748,7 @@ struct TransitionEffectExample1 {
      
 示意图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/OcQaKGoQTYakIIPn2D0itQ/zh-cn_image_0000002821839193.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/DimTV4ZFRH-rWdgo93xRNA/zh-cn_image_0000002834467361.gif)
     
     
      []()[]()     
@@ -813,7 +813,7 @@ struct TransitionEffectExample2 {
      
 示意图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/KZPlvzQeTeK3xTTNEjKt5w/zh-cn_image_0000002821759195.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/ZMrPSps5SY6ozM0hXuA5TQ/zh-cn_image_0000002806147606.gif)
     
     
      []()[]()     
@@ -876,7 +876,7 @@ struct TransitionEffectExample3 {
      
 示意图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/UW0o-cRHREKcE9tkVX_hBA/zh-cn_image_0000002793039260.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/0B41yseQSYKVlxMhZCEwkQ/zh-cn_image_0000002834387363.gif)
     
     
      []()[]()     
@@ -917,4 +917,4 @@ struct TransitionVisibilityExample {
      
 示意图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/LtmZeKdERn6gaQ6FAzPYWg/zh-cn_image_0000002792879290.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/PW4NysOVScuC0IKgY8BVNA/zh-cn_image_0000002805987674.gif)

@@ -65,7 +65,7 @@ Status ParseParamByOpFunc(const ge::Operator& op_src, ge::Operator& op_dest)
   
 开发者需要在回调函数中实现属性的解析和映射，具体实现方式如下：
   
-ONNX原始模型中，属性为repeated message类型，对于repeated message类型的参数，可使用GetAttr(const char *name, ge::AscendString &attr_value) 接口获取其属性值，然后将AscendString类型的属性值转换为String类型，再将其转换为json格式进行属性字段的解析。
+ONNX原始模型中，属性为repeated message类型，对于repeated message类型的参数，可使用**GetAttr(const char *name, ge::AscendString &attr_value)**接口获取其属性值，然后将AscendString类型的属性值转换为String类型，再将其转换为json格式进行属性字段的解析。
   
 实现如下所示：
   
@@ -98,7 +98,7 @@ namespace domi {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/EcbOrfi5TJC11KEj1cjVow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/mZbHWWwsQtypcIkr9UU1fw/note_3.0-zh-cn.png) 
   
 
 - 
@@ -110,7 +110,7 @@ namespace domi {
   
 
 - 
-对于float32的非常量输入，如果算子注册只支持float16,  框架会自动插入cast算子将float32的输入转成float16的输入，计算完成后通过cast算子将输出转回float32的输出。对于float32的常量输入，框架不会自动转换，需要开发者自行修改权重格式、类型，以匹配算子的输入。
+对于float32的非常量输入，如果算子注册只支持float16，框架会自动插入cast算子将float32的输入转成float16的输入，计算完成后通过cast算子将输出转回float32的输出。对于float32的常量输入，框架不会自动转换，需要开发者自行修改权重格式、类型，以匹配算子的输入。
   
 
   
@@ -126,7 +126,7 @@ namespace domi {
  
 在完成如下步骤之前，开发者需要先参考上文内容完成自定义AddCustom算子kernel侧和host侧的开发、ONNX适配插件的开发，并完成算子的编译部署。
  
-完整样例请参考[AddCustom算子实现](https://gitcode.com/HarmonyOS_Samples/cannkit_samplecode_add_custom_cpp)和[ONNX框架调用示例](https://gitcode.com/HarmonyOS_Samples/cannkit_samplecode_add_custom_cpp/blob/master/FrameworkLaunch/Onnx/create_addcustom_onnx.py) 。
+完整样例请参考[AddCustom算子实现](https://gitcode.com/HarmonyOS_Samples/cannkit_samplecode_add_custom_cpp)和[ONNX框架调用示例](https://gitcode.com/HarmonyOS_Samples/cannkit_samplecode_add_custom_cpp/blob/master/FrameworkLaunch/Onnx/create_addcustom_onnx.py)。
  
 
 - 
@@ -191,7 +191,7 @@ atc --model=./add_custom.onnx --framework=5 --output=out/custom_graph --target=o
 - --target：转换后的模型类型，自定义算子场景仅支持omc。
 
 - --soc_version：omc模型为硬件相关模型，指定omc模型运行的芯片平台。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/fM16dlqmRcKqRV1kg3JAeQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/X6fm0QBwRUG-tWENw9Q1Yg/note_3.0-zh-cn.png) 
   
 模型转换命令相关参数参考[离线模型转换](https://developer.huawei.com/consumer/cn/doc/hiai-Guides/offline-model-conversion-0000001053807006)。
   

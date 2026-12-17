@@ -95,33 +95,33 @@ SkiaOutputSurfaceImplOnGpu::SwapBuffers
 
 
 - 使用ArkUI Inspector获取应用启动时隐私政策页面组件布局，可知隐私政策内容为Web页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/vyPutPHxR0ynL86k6aOBWg/zh-cn_image_0000002658914385.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/afaZDtx5R6-6fMjox3U3YA/zh-cn_image_0000002658914385.png)
  
 
 - 通过DevTools工具获取隐私政策页面url。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Br_wAL-BRryGMquSSGz5VQ/zh-cn_image_0000002658794427.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/48DHBN_BR86Hkhrr4rrZlw/zh-cn_image_0000002658794427.png)
  
 
 - 使用DevEco Profiler Launch分析，抓取应用启动过程Trace。
 
 - 搜索关键字H:NWebImpl | CreateNWeb找到Web组件创建的时间点4.874s。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/5lAi6jBcS1-VtEurWbOIQQ/zh-cn_image_0000002628555066.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/OYFOm9gUQ7ydT3nOID1eCA/zh-cn_image_0000002628555066.png)
  
 
 - 搜索关键字H:NavigationControllerImpl::LoadURLWithParams | url=www.***.com找到应用开始加载url的时间点4.900s。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/KFpEYIbDRxWft8zyFThXBg/zh-cn_image_0000002628395160.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Z0CCfkIpQ6iwJkHMbXQhuA/zh-cn_image_0000002628395160.png)
  
 
 - 搜索关键字H:NavigationBodyLoader::StartLoadingBody | url=www.***.com找到应用开始加载网页的时间点6.232s。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/_mDo9WK0TDGWDE3N98J_SQ/zh-cn_image_0000002658914389.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/RuHpXnOpQ_CM3BboNu3qxw/zh-cn_image_0000002658914389.png)
  
 
 - 搜索关键字H:RenderFrameImpl::didStopLoading找到网页加载完成的时间点6.380s。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/rWn_vRXTQ7OTwze88P86xw/zh-cn_image_0000002658794431.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/05N1AvmeRbyx-ppQ9cVcNw/zh-cn_image_0000002658794431.png)
  
 
 - 搜索关键字：网页加载完成后的第一个SkiaOutputSurfaceImplOnGpu::SwapBuffers找到开始显示网页的时间点6.409s。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/ueGLZkR8SCOmeIFYIHryJg/zh-cn_image_0000002628555068.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/-2F5ev_pQkCu-v7ebvVl1g/zh-cn_image_0000002628555068.png)
  
 
  
@@ -135,7 +135,7 @@ SkiaOutputSurfaceImplOnGpu::SwapBuffers
 - html解析、子资源下载到页面加载完成耗时：
 []()[]()H:NavigationBodyLoader::StartLoadingBody到H:RenderFrameImpl::didStopLoading耗时，与网页有关，可使用DevTools分析网页侧性能。可以看到性能选项中的网络部分存在一个长时间网络请求，点击请求，在下方摘要中显示内容下载耗时477ms，导致页面显示延迟。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/2LDbZFepSqKlOCJBHOgDtg/zh-cn_image_0000002628395162.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/GwioMl5VTkOxFdkGtorPsA/zh-cn_image_0000002628395162.png)
  
 
  
@@ -156,6 +156,6 @@ SkiaOutputSurfaceImplOnGpu::SwapBuffers
 #### 修改建议
 
 
-- 针对页面路由导航耗时，可以使用[预解析和预连接优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#section29621418112311)。
+- 针对页面路由导航耗时，可以使用[预解析和预连接优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预解析和预连接优化)。
 
-- 针对html解析、子资源下载到页面完成加载耗时，可以通过[预下载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#section11708113212514)提前下载页面所需的资源。
+- 针对html解析、子资源下载到页面完成加载耗时，可以通过[预下载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预下载优化)提前下载页面所需的资源。

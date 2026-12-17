@@ -16,28 +16,28 @@
 
 - 点击菜单栏Tools > AppAnalyzer，打开AppAnalyzer页面。
 
-- 在编辑窗口右侧的工具栏，点击AppAnalyzer或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3CNcTR0GQOunBbJOlXesag/zh-cn_image_0000002808886563.png)，打开AppAnalyzer页面。
+- 在编辑窗口右侧的工具栏，点击AppAnalyzer或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/CxXe3wMVSWecYOWOw4Wy7A/zh-cn_image_0000002821823033.png)，打开AppAnalyzer页面。
 
  
 
-- 点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/kmtHV9phS66-JMJyA_iykQ/zh-cn_image_0000002808766477.png)图标选择Product、Target和构建模式，点击Apply后，在AppAnalyzer的首页中可查看对应的编译产物和构建模式。关于Product、Target、构建模式的介绍请参考[配置多目标产物](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-customized-multi-targets-and-products-guides)和[指定构建模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-compilation-options-customizing-guide#section192461528194916)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/XgelJWpBS-Oirt--8lvlIA/zh-cn_image_0000002779406916.png)
+- 点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/QUsTa_aAQ-eOul5fNvyQnw/zh-cn_image_0000002793023086.png)图标选择Product、Target和构建模式，点击Apply后，在AppAnalyzer的首页中可查看对应的编译产物和构建模式。关于Product、Target、构建模式的介绍请参考[配置多目标产物](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-customized-multi-targets-and-products-guides)和[指定构建模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-compilation-options-customizing-guide#section192461528194916)。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/YMXyeoyyRgmD8-JBIlYEPg/zh-cn_image_0000002792863120.png)
  
 
 - 在AppAnalyzer页面，选择上架合规体检，选择预置的体检卡片，或根据需要自定义卡片。
 
-- 点击预置的体检卡片开始体检，如需查看卡片包含的体检规则，请点击卡片右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Mif6aBGMRN-oWQBymNCERA/zh-cn_image_0000002808886555.png)按钮，规则详情请参考[体检规则](#section63875091019)。
+- 点击预置的体检卡片开始体检，如需查看卡片包含的体检规则，请点击卡片右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/2QkxQg9tRi2v8oJN6503lA/zh-cn_image_0000002821823035.png)按钮，规则详情请参考[体检规则](#section63875091019)。
 
 - 如果需要自定义体检规则，点击+，选择体检规则。
 
  
 
-- 开始体检后，请等待AppAnalyzer完成构建、签名、安装等操作，并根据界面提示，登录应用账号后点击继续按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/03Dsa93nQ9aFW0hpz8rHzw/zh-cn_image_0000002779406924.png)，继续测试；或者无需登录账号，直接点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/3w9b0bCVSVaS1-kfdIdSyQ/zh-cn_image_0000002808766479.png)按钮继续测试。在测试过程中，请保持连接的设备为解锁亮屏状态。
+- 开始体检后，请等待AppAnalyzer完成构建、签名、安装等操作，并根据界面提示，登录应用账号后点击继续按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/U8QK5muVQ5KlK6MrYK7wDg/zh-cn_image_0000002821743029.png)，继续测试；或者无需登录账号，直接点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/qL2xFf6DSn6ZsHdqwFSgqQ/zh-cn_image_0000002792863126.png)按钮继续测试。在测试过程中，请保持连接的设备为解锁亮屏状态。
 
 - 测试完成后，查看测试报告，针对测试不通过的规则，AppAnalyzer会给出应该做和不应该做的事项，以及对应的优化建议。
 如果在体检中遇到问题，可点击报告右上角的User Feedback向我们反馈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jCQp0UkFTkiKEDG1jPP73g/zh-cn_image_0000002779566898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/h2reJ7GOTp-wdYaGG3y-vw/zh-cn_image_0000002792863118.png)
  
 
  

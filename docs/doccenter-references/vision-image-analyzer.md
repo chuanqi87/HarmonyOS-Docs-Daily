@@ -347,7 +347,7 @@ struct ImageDemo {
  
 示例图如下，AIButton离底部300vp
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/cNihy60uTgy_67gsTrAo9A/zh-cn_image_0000002821839863.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/G_qIenjuSgC6agNumphf3g/zh-cn_image_0000002834388309.png)
  
   
 []()[]()
@@ -408,7 +408,7 @@ struct ImageDemo {
  
 AIButton可见时如下图所示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/6m3yx_X9St63vOIYx8c_BQ/zh-cn_image_0000002821759865.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/86NCLeneSWqSbP25sv4ycA/zh-cn_image_0000002805988616.jpg)
  
   
 []()[]()
@@ -477,7 +477,7 @@ struct ImageDemo {
  
 示例如下图所示，菜单右侧增加自定义菜单项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/dceKH2YoTGO_Jsobnqdd6Q/zh-cn_image_0000002793039936.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/TPxHy2j9S-Wl3-sxnGrlRA/zh-cn_image_0000002834468307.jpg)
  
   
 []()[]()
@@ -485,7 +485,7 @@ struct ImageDemo {
 
 startSubjectAnalyzer(): void
  
-开启主体识别，前提需确保当前设备支持主体识别功能。可通过监听 “subjectAnalysis” 事件回调获取主体，注意在等待返回主体时增加超时处理，避免因未识别到主体而一直处于等待状态。
+开启主体识别。识别前需通过调用[getImageAnalyzerSupportTypes](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-image-common#getimageanalyzersupporttypes12)进行判断，确保当前设备支持主体识别功能。可通过监听 “subjectAnalysis” 事件回调获取主体，注意在等待返回主体时增加超时处理，避免因未识别到主体而一直处于等待状态。
  
 系统能力： SystemCapability.AI.VisionImageAnalyzer
  
@@ -881,9 +881,9 @@ struct ImageDemo {
     this.visionImageAnalyzerController.setAIButtonVisibility(true);
     this.visionImageAnalyzerController.on('objectSearchPanelVisibilityChange', (objectSearchPanelVisibility: visionImageAnalyzer.ObjectSearchPanelVisibility) => {
       this.visionImageAnalyzerController.getImageAnalyzerUIStatus().then((status: visionImageAnalyzer.ImageAnalyzerUIStatus) => {
-        console.info('Image data obtained successfully: ', status);
+        console.info('DEMO_TAG', 'Image analyzer ui status obtained successfully: ', status);
       }).catch((error: BusinessError) => {
-        console.error('DEMO_TAG', `Failed to obtain image data. Code: ${error.code}, message: ${error.message}`);
+        console.error('DEMO_TAG', `Failed to obtain image analyzer ui status. Code: ${error.code}, message: ${error.message}`);
       })
     });
   }
@@ -899,19 +899,18 @@ struct ImageDemo {
         .objectFit(ImageFit.Contain)
 
       Button('获取当前图片分析UI状态', { stateEffect: true, type: ButtonType.Capsule })
-        .width('80%')
+        .id('getImageAnalyzerUIStatus')
+        .width('40%')
         .height(40)
         .onClick(() => {
           this.visionImageAnalyzerController.getImageAnalyzerUIStatus()
             .then((status: visionImageAnalyzer.ImageAnalyzerUIStatus) => {
-              console.info('DEMO_TAG', 'Image data obtained successfully: ', status);
+              console.info('DEMO_TAG', 'Image analyzer ui status obtained successfully: ', status);
             })
             .catch((error: BusinessError) => {
-              console.error('DEMO_TAG', `Failed to obtain image data. Code: ${error.code}, message: ${error.message}`);
+              console.error('DEMO_TAG', `Failed to obtain image analyzer ui status. Code: ${error.code}, message: ${error.message}`);
             })
         })
-        .id('getImageAnalyzerUIStatus')
-        .width('40%')
     }.width('100%').height('100%')
   }
 }

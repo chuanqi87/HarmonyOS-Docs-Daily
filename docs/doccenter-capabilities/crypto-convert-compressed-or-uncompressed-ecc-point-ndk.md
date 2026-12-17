@@ -4,7 +4,7 @@
 # 使用ECC压缩/非压缩点格式转换(C/C++)
    
     
-支持将压缩/非压缩的点数据，转换为Point对象，用于密钥对象生成；也支持将Point对象转换为压缩/非压缩的点数据。
+从API版本20开始，支持将压缩/非压缩的点数据，转换为Point对象，用于密钥对象生成；也支持将Point对象转换为压缩/非压缩的点数据。
     
 ECC的算法规格请查看[非对称密钥生成和转换规格：ECC](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#ecc)。
     
@@ -22,15 +22,15 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 #### 指定非压缩点数据转换为压缩点数据
      
       
-- 指定uint8_t类型的ECC非压缩点数据，调用[OH_CryptoEcPoint_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_create)，构造[OH_CryptoEcPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptoasymkeyapi-oh-cryptoecpoint)对象，用于生成点数据。
+- 指定uint8_t类型的ECC非压缩点数据，调用[OH_CryptoEcPoint_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_create)，构造[OH_CryptoEcPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptoasymkeyapi-oh-cryptoecpoint)对象，用于生成点数据。
       
-- 调用[OH_CryptoEcPoint_Encode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_encode)，获取压缩点数据。
+- 调用[OH_CryptoEcPoint_Encode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_encode)，获取压缩点数据。
      
      
 ```
 #include "CryptoArchitectureKit/crypto_architecture_kit.h"
 
-OH_Crypto_ErrCode doTestEccPointUncompressedToCompressed()
+OH_Crypto_ErrCode DoTestEccPointUncompressedToCompressed()
 {
     uint8_t pk[] = {
         4, 143, 39, 57, 249, 145, 50, 63, 222, 35, 70, 178, 121, 202, 154, 21, 146, 129, 75, 76, 63, 8, 195, 157, 111,
@@ -60,15 +60,15 @@ OH_Crypto_ErrCode doTestEccPointUncompressedToCompressed()
 #### 指定压缩点数据获取密钥对象
      
       
-- 指定uint8_t类型的ECC压缩点数据，调用[OH_CryptoEcPoint_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_create)，构造[OH_CryptoEcPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptoasymkeyapi-oh-cryptoecpoint)对象，用于生成点数据。
+- 指定uint8_t类型的ECC压缩点数据，调用[OH_CryptoEcPoint_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_create)，构造[OH_CryptoEcPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptoasymkeyapi-oh-cryptoecpoint)对象，用于生成点数据。
       
-- 调用[OH_CryptoEcPoint_Encode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_encode)，获取非压缩点数据。
+- 调用[OH_CryptoEcPoint_Encode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_encode)，获取非压缩点数据。
      
      
 ```
 #include "CryptoArchitectureKit/crypto_architecture_kit.h"
 
-OH_Crypto_ErrCode doTestEccPointCompressedToPoint()
+OH_Crypto_ErrCode DoTestEccPointCompressedToPoint()
 {
     uint8_t pk[] = {
         2, 143, 39, 57, 249, 145, 50, 63, 222, 35, 70, 178, 121, 202, 154, 21, 146, 129, 75, 76, 63, 8, 195, 157, 111,

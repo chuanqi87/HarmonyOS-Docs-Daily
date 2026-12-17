@@ -150,7 +150,7 @@ API版本26.0.0之前，数组中每个元素为应用的[appIdentifier](https:/
         {
             "uri": "datashareproxy://com.example.example/key2",
             "value": "SHARED_CONFIG_DEMO2",
-            "allowList": ["6917573298752100864", "6917573298752100864"]
+            "allowList": ["6917573298752100864"]
         },
         {
             "uri": "datashareproxy://com.example.example/key3",

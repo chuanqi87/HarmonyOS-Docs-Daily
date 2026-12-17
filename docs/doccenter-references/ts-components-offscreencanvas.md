@@ -8,7 +8,7 @@ OffscreenCanvas组件用于绘制自定义图形。
     
 使用[Canvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-canvas)组件或[CanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-canvasrenderingcontext2d)对象时，渲染、动画和用户交互通常发生在应用程序的主线程上，与画布动画和渲染相关的计算可能会影响应用程序性能。OffscreenCanvas提供了一个可以在屏幕外渲染的画布，这样可以在单独的线程中运行一些任务，从而避免影响应用程序主线程性能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/jylRsmxQQB-r2xmJNL52WA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/yzpw7IGeQHyTnC4-ZodZIg/note_3.0-zh-cn.png)      
       
 该组件从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -179,7 +179,7 @@ struct OffscreenCanvasPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/aZQieaDzQEKvuFYmPD0eVw/zh-cn_image_0000002821759125.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/gVL0PffYRwaSdU9yAbZcEg/zh-cn_image_0000002806147540.png)
     
     
      []()[]()     
@@ -219,7 +219,7 @@ struct OffscreenCanvasPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Hj4hZ5gUSDillmi53j56bg/zh-cn_image_0000002793039192.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/EMWM6AAZTf6uF21L88XTGw/zh-cn_image_0000002834387297.png)
     
     
      []()[]()     
@@ -233,7 +233,7 @@ transferToImageBitmap(): ImageBitmap
      
 从OffscreenCanvas组件当前内容创建一个ImageBitmap对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/w9XR_V_uSQ68QaBM3D6onw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/PjfCCEomSD6rH1SutIpzZg/note_3.0-zh-cn.png)       
        
 OffscreenCanvas对象已通过postMessage传递到Worker线程后，原线程（发送方）不允许再使用该对象的transferToImageBitmap方法，否则会抛出异常。
       
@@ -291,7 +291,7 @@ struct OffscreenCanvasPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/MHZgW7JIQJykrGavrNu1hQ/zh-cn_image_0000002792879222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Hwsn8j4fRuy3Ecw4f8UzYg/zh-cn_image_0000002805987608.png)
     
     
      []()[]()     
@@ -301,7 +301,7 @@ getContext(contextType: "2d", options?: RenderingContextSettings): OffscreenCanv
      
 返回OffscreenCanvas组件的绘图上下文。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ZFGZb11ZQGithfhPMWdvdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/xkeMO09ISLOPrvljlIqd9w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -404,7 +404,7 @@ struct OffscreenCanvasExamplePage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/wsuoRx8ATdKbvwqiM5gKWg/zh-cn_image_0000002821839129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/yVxv8A4VQumzvjr6L9pTmA/zh-cn_image_0000002834467297.png)
     
     
      []()[]()     
@@ -412,7 +412,7 @@ struct OffscreenCanvasExamplePage {
      
 从API version 11开始，当应用创建[Worker线程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-introduction)，支持使用postMessage将OffscreenCanvas实例传到Worker中进行绘制，并使用onmessage接收Worker线程发送的ImageBitmap对象进行显示。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7jD2-A4QQw-KuRfx0dIF-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/6SS7KnAsTc6X6yK5BiaSmw/note_3.0-zh-cn.png)       
        
 OffscreenCanvas对象使用getContext获取绘图上下文后，不允许通过postMessage传该对象给任何其他线程，否则会抛出异常。
        
@@ -521,4 +521,4 @@ workerPort.onmessage = (e: MessageEvents) => {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/8DQbkSLhS3y4HYNFzs555Q/zh-cn_image_0000002821759127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/zw_stSssRd-1hvRpWMV7kA/zh-cn_image_0000002806147542.png)

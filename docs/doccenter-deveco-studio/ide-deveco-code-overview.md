@@ -16,4 +16,9 @@ DevEco Code提供终端用户界面（Terminal User Interface，TUI）和DevEco 
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/v2RiqznZQaqcdqoT5ppJpg/zh-cn_image_0000002808766557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/KJuS8i9tSXa1-4OLnlkMuw/zh-cn_image_0000002792863112.png)
+ 
+[]()[]()
+#### 约束与限制
+
+该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。

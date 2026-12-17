@@ -12,7 +12,7 @@
  
 图1 shape与datatype推导示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/chFHxjyIRu--bkZ137Je_A/zh-cn_image_0000002793038388.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/fZ5gy06rTqKJXXcIrvl3Cw/zh-cn_image_0000002834386507.png)
  
 除了tiling实现外，算子入图时需要额外提供的实现代码有以下几种：
  
@@ -187,7 +187,7 @@ if (shape_tensor->GetDataType() == ge::DT_INT32) {
  
 [InferShapeContext](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/api_list.md) public继承自[ExtendedKernelContext](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/api_list.md)，因此ExtendedKernelContext中提供的方法如获取算子type、name、属性等接口均可以在[InferShapeContext](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/api_list.md)实例中调用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/p2UY9N2gRWmpp6HDIGIGlw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/5tp6l53nQim5qleNXvdZmQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -278,7 +278,7 @@ OP_ADD(Reshape);
  
 具体实现请参见[shape推导](#shape推导)章节中的InferShapeForReshape示例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/5tDBiCRmTwOftr4W2D_yJA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/AnOiLbVwSjOu1T-gBNDwxQ/note_3.0-zh-cn.png) 
  
 
 - 

@@ -5,6 +5,7 @@
    
     
 ```c
+struct OH_AuxiliaryPictureInfo
 typedef struct OH_AuxiliaryPictureInfo OH_AuxiliaryPictureInfo
 ```
     

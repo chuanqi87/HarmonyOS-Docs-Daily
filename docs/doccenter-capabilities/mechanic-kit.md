@@ -13,4 +13,4 @@
 - [目标拍摄跟踪开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-tracking-guide)
  
  
-- [术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mechanic-glossary)
+- [Mechanic Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mechanic-glossary)

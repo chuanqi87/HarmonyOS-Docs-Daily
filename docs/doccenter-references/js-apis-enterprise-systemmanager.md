@@ -6,7 +6,7 @@
     
 本模块提供系统管理能力，包括NTP时间服务器设置、OTA升级策略管理、系统更新管理、按键事件处理策略、日志收集、设备激活锁管理等功能。适用于企业设备管理场景，帮助企业管理员统一管控设备系统配置、升级策略和安全策略，提升企业设备管理效率和安全性。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/U8DJJ2gfSTCNcFcjehER-A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/AAtKtL6aTC2pt6EhOGtBjg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -31,7 +31,7 @@ setNTPServer(admin: Want, server: string): void
      
 设置NTP(Network Time Protocol)时间服务器。设置成功后，系统将使用指定的NTP服务器进行时间同步，校准系统时间。适用于企业设备需要统一时间同步的场景，确保企业设备时间与标准时间保持一致，避免因时间不准确导致的业务问题，如日志时间戳不一致、证书验证失败等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Xows-9dQRDKk8X-qGQrTNA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/O8EKqHLwRGGsFFKDOHF7gQ/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则。
       
@@ -173,7 +173,7 @@ setOtaUpdatePolicy(admin: Want, policy: OtaUpdatePolicy): void
      
 设置升级策略。设置成功后，系统将按照指定的策略类型进行OTA升级处理，不同策略类型对应不同的升级行为。内网升级场景下，需要先调用[systemManager.notifyUpdatePackages](#systemmanagernotifyupdatepackages)接口通知系统更新包，再调用该接口设置升级策略。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/9EXEwQnHTt6pIktnIAEHdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/3KfLgDcaTLCVGJN7tolNcg/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[独占](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则2独占)规则。
       
@@ -378,7 +378,7 @@ notifyUpdatePackages(admin: Want, packageInfo: UpdatePackageInfo): Promise<void>
      
 通知系统更新包信息。内网升级场景下，需要先调用该接口通知系统更新包，再调用[systemManager.setOtaUpdatePolicy](#systemmanagersetotaupdatepolicy)设置升级策略。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Gmg73gJoR8q7F0hLF-BgJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/nrq6ECV_T4qaAFEEsGTDEA/note_3.0-zh-cn.png)       
        
 该接口比较耗时，当调用此接口后，后续如果在应用主线程调用其他同步接口时需要等待该接口异步返回。
       
@@ -651,7 +651,7 @@ setOtaUpdateNonceEnable(admin: Want, isEnable: boolean): void
      
 设置OTA更新时Nonce的启用状态（默认为启用状态）。启用后，系统将在OTA更新过程中校验Nonce的有效性，从而防止重放攻击，提升系统安全性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/dyG_fekVQq6xUvFvuRpUJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/zDGK2k0eSOyMI7dV0QA4CA/note_3.0-zh-cn.png)       
        
 为保障系统安全，若非内网升级等特殊业务需求，不建议禁用Nonce校验。
        
@@ -732,7 +732,7 @@ isOtaUpdateNonceEnable(admin: Want): boolean
      
 起始版本： 26.0.0
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ezbhYj95QuqjIxGjw1b22g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/XhGHerbpQve2tmJhYVX-4g/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则。
       
@@ -807,7 +807,7 @@ try {
      
 setLocalHotaDomain(domain: string): void
      
-设置设备本机HOTA（Huawei Over-the-Air）域名。设置成功后，系统将使用指定的HOTA域名进行升级。适用于企业内网升级场景，帮助企业管理员指定设备本机HOTA域名，使设备能够从企业指定的升级服务器获取升级包，避免通过公网升级，提升升级的安全性和可控性。调用本接口前，可通过[common.isFeatureSupported](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-common#commonisfeaturesupported)接口（入参为common.ManagedFeature.LOCAL_HOTA_DOMAIN）查询设备是否支持本机HOTA域名特性。
+设置设备本机HOTA（Huawei Over-the-Air）域名。设置成功后，系统将使用指定的HOTA域名进行升级。适用于企业内网升级场景，帮助企业管理员指定设备本机HOTA域名，使设备能够从企业指定的升级服务器获取升级包，避免通过公网升级，提升升级的安全性和可控性。部分产品版本不支持，调用本接口前，可通过[common.isFeatureSupported](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-common#commonisfeaturesupported)接口（入参为common.ManagedFeature.LOCAL_HOTA_DOMAIN）查询设备是否支持本机HOTA域名特性。
      
 HOTA域名使用流程：
      
@@ -831,7 +831,7 @@ HOTA域名使用流程：
 - 升级服务器故障切换：企业升级服务器发生故障时，管理员可切换至备用升级服务器域名，保障升级业务连续性。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/0N1vg9oPRO2aoiRsy_Od8g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/G1DVNgchTsKQ3Sdm7txBew/note_3.0-zh-cn.png)       
        
 当通过[systemManager.setOtaUpdatePolicy](#systemmanagersetotaupdatepolicy)接口将升级策略设置为禁止升级时，设备将禁止OTA升级，此场景下设置的本机HOTA域名无法生效。
        
@@ -936,7 +936,7 @@ getLocalHotaDomain(): string
      
 起始版本： 26.0.1
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/V4UhrMq9T5iRtyPoOUfioQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/WeW3C4nATg-bVbZ-gvYTTQ/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则。
       
@@ -1001,7 +1001,7 @@ addDisallowedNearLinkProtocols(admin: Want, protocols: Array<NearLinkProtocol>, 
      
 为指定用户添加禁用的星闪协议名单。NearLink Kit（星闪服务）提供一种低功耗、高速率的短距离通信服务，支持星闪设备之间的连接、数据交互。具体请参考[NearLink Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/nearlink-introduction)。本接口对键盘、手写笔等系统服务和系统应用不生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/IMbjm1TcRj-gAa1hH4XcUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/3H9rKvzBR9C8WaqM-vVmnw/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -1088,7 +1088,7 @@ removeDisallowedNearLinkProtocols(admin: Want, protocols: Array<NearLinkProtocol
      
 为指定用户移除禁用的星闪协议名单。移除成功后，指定用户可以重新使用移除列表中的星闪协议进行通信，恢复相应的协议连接能力。使用场景：在企业设备管理场景下，管理员可通过此接口移除之前设置的星闪协议禁用策略，允许用户恢复使用星闪协议进行设备间通信。适用于需要恢复特定用户星闪通信能力的场景，帮助企业管理员灵活调整用户设备的星闪协议访问权限，满足不同业务场景的通信需求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/z_UzdqyjSXOuYzKQEpDzlA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/bum0h5BhQBucXFcApY062g/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -1257,7 +1257,7 @@ setInstallLocalEnterpriseAppEnabled(admin: Want, isEnable: boolean): void
      
 设置是否支持本地安装企业应用。设置为支持安装后，具备本地安装能力的PC/2in1企业设备可本地双击应用安装包，安装签名证书分发类型为enterprise_normal的企业应用。调用此接口前，此设备必须通过[HEM商用部署](https://developer.huawei.com/business/cn/doc/HEM/hem_user-guide_add-reseller_management-resellerr-0000002469112100)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/cS7eQAkmTMyuqzilSt4A1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/C_Znj1N_SCKtDHabAVMVnA/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则。任意一个MDM应用设置支持本地安装企业应用，则综合策略即为支持本地安装企业应用。
       
@@ -1407,7 +1407,7 @@ setAutoUnlockAfterReboot(admin: Want, isAllowed: boolean): void
      
 设置设备重启自动解锁，仅针对无锁屏密码设备生效。适用于企业无人值守设备或需要快速重启恢复服务的场景，避免因手动解锁导致的设备停机时间，提升设备运维效率和业务连续性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/SWuWBnvwQXGXGQNCI53CdA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/MwFmW5qwSTG1u-IU6yZyQA/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则，任意一个MDM应用设置设备重启自动解锁，则综合策略即为设备重启自动解锁。
       
@@ -1942,7 +1942,7 @@ startCollectLog(admin: Want): Promise<void>
 - 应用取走日志后，建议调用[systemManager.finishLogCollected](#systemmanagerfinishlogcollected23)删除已收集到的日志。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/nPSP3pH4QReT01FVtirbqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UM6qutImSDiKt8D9f8g1IQ/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，允许多个MDM应用调用，不同MDM应用在不同用户下收集的日志分开保存，互不影响。同一时间只允许一个MDM应用启动日志收集任务，在任务执行完成前调用本接口会返回错误码9201009，任务执行完成后，允许其他MDM应用调用。
       
@@ -2024,7 +2024,7 @@ finishLogCollected(admin: Want): void
      
 删除本MDM应用在当前用户下收集到的设备日志。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Gz5UnQX9SdiJ1lpij8ve7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/_ObDNIUAR0y4Or2C_-HIDA/note_3.0-zh-cn.png)       
        
 在应用调用[startCollectLog](#systemmanagerstartcollectlog23)开始收集日志后，收到[EnterpriseAdminExtensionAbility.onLogCollected](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterpriseadminextensionability#onlogcollected23)回调时，建议立即拷贝或者处理日志，并调用此接口删除收集到的日志。
        
@@ -2096,7 +2096,7 @@ setActivationLockDisabled(admin: Want, isDisabled: boolean, credential?: string)
      
 禁用/启用设备激活锁。使用Promise异步回调。设备激活锁被禁用后，将无法使用查找设备功能。该功能只适用于特定设备（只支持PC/2in1企业设备）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/QgTixfcjSWaWeI8LuN2A5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/UAbq54OAR0WfC9l6VPIUfQ/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则。
       
@@ -2268,7 +2268,7 @@ setInstallLocalEnterpriseAppEnabledForAccount(admin: Want, isEnable: boolean, ac
      
 仅支持enterprise_normal或enterprise_mdm签名类型的企业应用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/BDOsUxPTTDuNI482du_lUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/gI3xIeeUTruFZPW4IN0wpA/note_3.0-zh-cn.png)       
        
 满足以下任意条件，PC/2in1企业设备在当前用户下即支持本地安装企业应用：
        
@@ -2461,7 +2461,7 @@ addAllowedPrinterIPAddressesForDevice(ipAddresses: Array<string>): void
 - 为设备添加白名单后，可通过[removeAllowedPrinterIPAddressesForDevice](#systemmanagerremoveallowedprinteripaddressesfordevice)移除白名单；白名单为空时，所有网络打印机均不受本策略管控。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/BYDtJNmgRhmpVgLLpW8NbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/um4WpQ1ZTQ-gjMMOxqnKKQ/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -2536,7 +2536,7 @@ removeAllowedPrinterIPAddressesForDevice(ipAddresses: Array<string>): void
      
 为当前设备移除基于IP管控的网络打印机白名单。移除成功后，当白名单为空时，所有网络打印机均不受本策略管控；当白名单不为空时，已从白名单中移除IP的网络打印机将无法打印。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/JEvY63aARKSj_FXLE-4SKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/vMB6aRYASweYbrmsos8zQA/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -2686,7 +2686,7 @@ addAllowedPrinterIPAddressesForAccount(ipAddresses: Array<string>): void
 - 如果需要为当前设备添加基于IP的网络打印机白名单策略，请参考[addAllowedPrinterIPAddressesForDevice](#systemmanageraddallowedprinteripaddressesfordevice)接口。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/puR286OsSLqNqR2ls6XRBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/pE53WiDJT1-H7-Xu1jqd9A/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -2762,7 +2762,7 @@ removeAllowedPrinterIPAddressesForAccount(ipAddresses: Array<string>): void
      
 为当前用户移除基于IP管控的网络打印机白名单。移除成功后，当白名单为空时，所有网络打印机均不受本策略管控；当白名单不为空时，已从白名单中移除IP的网络打印机将无法打印。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/CybaJ0eDS32HnxZ2IqKOLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/2UXnL-snSz2_6N7CMM3ntw/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)规则。
       
@@ -2902,7 +2902,7 @@ createExactTimer(config: ExactTimerConfig): Promise<number>
      
 创建精确定时器。适用于企业设备需要精确定时执行任务的场景，例如定时巡检、定时数据上报、定时策略下发等，帮助企业管理员实现设备任务的自动化定时执行。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/-iR3UzD1QlKtmbJS8wCVMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/gSHOBgdNRyy7VA18lEzxvQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2910,7 +2910,7 @@ createExactTimer(config: ExactTimerConfig): Promise<number>
         
         
 -          
-当设备管理应用被取消激活或进程终止时，EDM服务会自动销毁该设备管理应用创建的所有定时器。
+当设备管理应用被解除激活或进程终止时，EDM服务会自动销毁该设备管理应用创建的所有定时器。
         
         
 -          

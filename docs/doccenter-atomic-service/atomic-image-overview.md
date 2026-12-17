@@ -32,7 +32,7 @@
   
 图1 图片开发流程示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/-69o3EXuTMuRn5uMOrivDw/zh-cn_image_0000002796898374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/0epF2QdsSbyW4jZYRypGDg/zh-cn_image_0000002806148558.png)
   
 
  

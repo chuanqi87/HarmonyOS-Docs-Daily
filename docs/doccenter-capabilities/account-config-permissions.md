@@ -6,20 +6,20 @@
 
 请参考“[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)”章节，创建应用、使用DevEco Studio创建应用工程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/lwvmK1z6Q2qpaJCG7S0ifw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/mJqf-2YtTPqNy75T8cB3iQ/note_3.0-zh-cn.png) 
  
-如需申请华为账号一键登录、获取您的手机号、获取收货地址、获取您的年龄段、获取亲密圈关系列表权限，则需按照以下步骤完成权限申请，否则可跳过本章节。
+如需申请华为账号一键登录、获取您的手机号、获取收货地址、获取您的年龄段、获取亲密圈关系列表、获取用户风险等级权限，则需按照以下步骤完成权限申请，否则可跳过本章节。
   
 
   
 []()[]()
 #### 申请前自检
 
-申请权限前请参考表1，了解账号权限支持的能力和使用条件，并根据表2、表3、表4、表5、表6完成自检，确认您的应用类型、设备类型、开发者类型等是否符合申请条件，不符合条件的申请将被驳回。
+申请权限前请参考表1，了解账号权限支持的能力和使用条件，并根据表2、表3、表4、表5、表6、表7完成自检，确认您的应用类型、设备类型、开发者类型等是否符合申请条件，不符合条件的申请将被驳回。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/8P2Gjiz0Ty-SAiIcFeuzHA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/ligNMm_rTKOmU0Npr6bOKA/note_3.0-zh-cn.png) 
  
-华为账号一键登录、获取您的手机号、获取收货地址、获取您的年龄段、获取亲密圈关系列表权限，仅支持企业开发者申请，不支持个人开发者申请。个人开发者可使用[华为账号登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-unionid-login-button)或[静默登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-silent-login)实现登录，无需申请权限。
+华为账号一键登录、获取您的手机号、获取收货地址、获取您的年龄段、获取亲密圈关系列表、获取用户风险等级权限，仅支持企业开发者申请，不支持个人开发者申请。个人开发者可使用[华为账号登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-unionid-login-button)或[静默登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-silent-login)实现登录，无需申请权限。
   
 
  
@@ -38,6 +38,8 @@
  | 获取您的年龄段  | 支持应用获取用户的实名年龄段信息。  | 游戏类应用  | 企业开发者  | Phone、Tablet、PC/2in1、Wearable、TV、Car 
  
  | 获取亲密圈关系列表  | 支持应用获取用户亲密圈关系列表。  | 无限制  | 企业开发者  | Phone、Tablet 
+ 
+ | 获取用户风险等级  | 支持应用获取用户风险等级，风控恶意账号，提升自身安全等级。  | 购物类、游戏类应用  | 企业开发者  | Phone、Tablet、PC/2in1、Wearable、TV 、Car 
   
  
  
@@ -129,21 +131,39 @@
   
  
  
+表7 获取用户风险等级权限申请自检表
+  
+
+
+ | 序号  | 自检项内容 
+  
+ | 1  | 开发者必须为企业开发者。 
+ 
+ | 2  | 仅支持购物类、游戏类应用申请，其他类型应用暂不开放。 
+ 
+ | 3  | 应用是否上架应用市场，若不上架需要说明原因。 
+ 
+ | 4  | 若应用近期存在违规记录，则不予审批或有权收回权限。 
+ 
+ | 5  | 若用户举报或发现开发者不合理的使用，华为有权收回权限。 
+  
+ 
+ 
   
 []()[]()
 #### 申请步骤
 
 
 - 
-在 AppGallery Connect（简称AGC）的[开发与服务](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/myProject)中，选择相应的项目，然后选择需要申请对应权限的HarmonyOS应用。
+在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择需要申请对应权限的 HarmonyOS 应用。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Q4c6kDiaShuG4bmDVkH_Cw/zh-cn_image_0000002793037814.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/kVE16JydSaiwjSZyEENWAA/zh-cn_image_0000002834385927.png)
   
 
 - 
 在“开放能力管理”中，选择想要申请的账号权限，并点击“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ob142CSKSfKy9Yy6eC3tQQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/MBgJ5pZsTuWXeF3jQvoGFw/note_3.0-zh-cn.png) 
  
 权限申请入口目前仅对企业开发者开放，个人开发者不可见。个人开发者可使用[华为账号登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-unionid-login-button)或[静默登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-silent-login)实现登录，无需申请权限。
   
@@ -151,15 +171,15 @@
   
 图示仅为示例，不同应用类型展示不同权限，请以实际页面显示为准。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/Ji0aZEIvRfWL35mOVVPJyQ/zh-cn_image_0000002792877844.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/rV_UNaeQQI-qC0j_0FJ5bw/zh-cn_image_0000002805986240.png)
   
 
 - 
 点击申请后，请根据应用实际情况填写“申请原因”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/NWElMiMnQ6SM7pwwanza8A/zh-cn_image_0000002821837751.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/itSQQSy3TTO4riRjh9ToOA/zh-cn_image_0000002834465923.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/uAYVT_2YSi2hFe-Aij9qEw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/B0HOVUNbThKRCFGYomsxfA/note_3.0-zh-cn.png) 
  
 申请原因填写模板：
   
@@ -169,7 +189,7 @@
   
 
 - 
-使用场景：说明权限使用场景，例如在XXX场景下，需要使用XX能力。使用场景参见表5 使用场景类型，若为其他场景，请按实际类型填写。
+使用场景：说明权限使用场景，例如在XXX场景下，需要使用XX能力。使用场景参见表8 使用场景类型，若为其他场景，请按实际类型填写。
   
 
 - 
@@ -179,7 +199,7 @@
   
 
   
-表7 使用场景类型
+表8 使用场景类型
    
 
 
@@ -243,7 +263,7 @@
 - 
 提交申请成功后，自动跳转到互动中心，提示等待审核。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/iHCklFCHT4qWbLtJbPtD4w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/oouaiefhT22mJjVsQy-efA/note_3.0-zh-cn.png) 
  
 3个工作日内审核结果会通过站内消息的形式发送到[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)，请注意查收。
   
@@ -257,8 +277,14 @@
   
 图1 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/HVMpKipNS1C2Ck2uocWORg/zh-cn_image_0000002821757753.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/HojG9OcbRQybqhs5PrsnGA/zh-cn_image_0000002806146170.png)
   
 图2 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/vrGSoUn9Rja9K-AsIvE05A/zh-cn_image_0000002793037816.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/AGBO7xLGQE6d_ASSf15Htg/zh-cn_image_0000002834385929.png)
+  
+
+- 
+权限申请结果及失败原因请在HarmonyOS 开发者中心的[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage/application)中查看。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/X3Kz4-pQTNmfTX1fagoakw/zh-cn_image_0000002805986242.png)

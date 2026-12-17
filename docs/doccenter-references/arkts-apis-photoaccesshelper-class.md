@@ -4,7 +4,7 @@
 # Classes (其他)
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-ecaZKINT2urObovy9Zq6A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/1LsA-DNHTAaVOKpRMxtEGg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -77,12 +77,16 @@
 是否支持搜索，true表示支持，false表示不支持，默认为true。
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
+          
+设备行为差异： 从API版本26.0.1开始，select方法支持Car设备，但isSearchSupported属性不支持Car设备，所以在Car设备上配置本属性不会生效。
                  
         
           | recommendationOptions11+          | [RecommendationOptions](#recommendationoptions11)          | 否          | 是          |           
 图片推荐相关配置参数。若需要根据图片数据分析结果推荐相应图片，则配置此参数；若不配置，则不会显示推荐图片。
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
+          
+设备行为差异： 从API版本26.0.1开始，select方法支持Car设备，但recommendationOptions属性不支持Car设备，所以在Car设备上配置本属性不会生效。
                  
         
           | preselectedUris11+          | Array<string>          | 否          | 是          |           
@@ -267,6 +271,8 @@
 是否支持编辑照片，true表示支持，false表示不支持，默认为true。
           
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
+          
+设备行为差异： 从API版本26.0.1开始，select方法支持Car设备，但isEditSupported属性不支持Car设备，所以在Car设备上配置本属性不会生效。
                  
         
           | isOriginalSupported12+          | boolean          | 否          | 是          |           

@@ -33,7 +33,7 @@
  
  | [Uint8Buff](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_uint8_buff) [userHandle](#userhandle)  | 用户句柄（用户ID）。默认值为空。长度限制0到4096。可选。 
  
- | [Uint8Buff](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_uint8_buff) [clientDataJson](#clientdatajson)  | 获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。 
+ | [Uint8Buff](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_uint8_buff) [clientDataJson](#clientdatajson)  | 获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。其中，origin为ohos:app-id:应用签名公钥的base64编码。 
   
  
  
@@ -63,7 +63,7 @@ Uint8Buff FIDO2_AuthenticatorResponse::clientDataJson
  
 描述
  
-获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。
+获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。其中，origin为ohos:app-id:应用签名公钥的base64编码。
  
   
 []()[]()

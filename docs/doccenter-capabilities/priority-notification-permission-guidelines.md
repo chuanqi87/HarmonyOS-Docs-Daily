@@ -21,42 +21,42 @@
      
       
 -        
-登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择“开发与服务”。
+登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)，选择“应用管理”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/xPgDghZHQNGTwrXDmOCI8w/zh-cn_image_0000002821758093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/m9wO7QUBTOycHkyhApdJgg/zh-cn_image_0000002834386271.png)
       
       
 -        
-在项目列表中找到您的项目，在项目下的应用列表中选择需要申请优先通知权益的应用。
+切换至正确的项目，在项目下的应用列表中选择需要申请优先通知权益的应用。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/8nSNET9FQZaLPJOJDRJ7lw/zh-cn_image_0000002793038156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Fyt8Ki3YT5iQjAr12vwBYQ/zh-cn_image_0000002805986584.png)
       
       
 -        
-进入“项目设置 > 开放能力管理”页面，点击“优先通知”的“申请”。
+进入“开放能力管理”页面，点击“优先通知”的“申请”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/FCwktIrJTlypVHRhSGmTGw/zh-cn_image_0000002792878186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/4KXwfg59SZ2YviZflSmUsg/zh-cn_image_0000002834466267.png)
       
       
 -        
-开发者可参考“申请原因”中的模板，提供申请必须的相关信息，包括应用介绍、使用场景、申请用途、附件、承诺信息，然后点击“提交”按钮。
+在应用类型和业务场景满足后，开发者可参考“申请规则”中的要求，提供申请必须的相关功能示意图，完成声明确认勾选，然后点击“提交”按钮。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/MGB7apZARTeD9XbABQ1jsA/zh-cn_image_0000002821838093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/pjsnzZkrRPCzOp8qjRUong/zh-cn_image_0000002806146514.png)
+       
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/N1x-1q0xRyerlSDDOzsFXA/zh-cn_image_0000002834386273.png)
       
       
 -        
-开发者可通过互动中心的“服务开通申请”消息获取优先通知权益申请结果。
+开发者可通过互动中心的“服务申请”消息获取优先通知权益申请结果。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/4d1RZlPJRYSp3GtGCcDyYA/zh-cn_image_0000002821758095.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/8Qzc5WdRQ76Zefx9_8TnFQ/zh-cn_image_0000002805986586.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/On9P6vLCR0aGUxvW_nHSXA/zh-cn_image_0000002793038158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/QiuhMP0NQWiwCP-XIMj84Q/zh-cn_image_0000002834466269.png)
       
       
 -        
-优先通知权益申请通过后，须在“证书、APP ID和Profile”页面下左侧树形菜单的“Profile”页签，点击“添加”重新生成Profile文件，并下载Profile文件到本地，然后在“[发布应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app)”时，须将该Profile打包到应用包中。
+通知优先通知权益申请通过后，须在“开发者管理”页签下左侧树形菜单的“ID、证书和Profile"->“Profile”菜单，点击“添加”重新生成Profile文件，并下载Profile文件到本地，然后在“[发布应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app)”时，须将该Profile打包到应用包中。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/AaPZwS5xRW6y_Rs6dQlZZw/zh-cn_image_0000002792878188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/wMkOVn-ATtyvcuyuCsXZsA/zh-cn_image_0000002806146516.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/X1qtUD4IQt6DwAwQOuiBlQ/zh-cn_image_0000002821838095.png)
-       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/eTVwjLwhTfW-CGVSpX5ETQ/zh-cn_image_0000002821758097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/LwmC5qS2Qu-cTOC6c0_HNg/zh-cn_image_0000002834386275.png)

@@ -941,7 +941,7 @@ CanvasRenderingContext2D.getTransform(): Object
  
 返回一个DOMMatrix对象。变换矩阵的描述如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/15joo57BS5Sc7wceE1Z57w/zh-cn_image_0000002796999636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/g4P7micfSJiJ4otGadp6KQ/zh-cn_image_0000002835422959.png)
  
 示例：
  
@@ -1480,7 +1480,7 @@ CanvasRenderingContext2D.setTransform(number a, number b, number c, number d, nu
  
 使用矩阵重新设置（覆盖）当前变换。变换矩阵的描述如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/OHT_Ai7BQQ-GGRoSfVWaIQ/zh-cn_image_0000002796999636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/2kNBb2ynQra2tnhlIFF_IA/zh-cn_image_0000002835422959.png)
  
 起始版本： 2.0.2
  
@@ -1638,7 +1638,7 @@ CanvasRenderingContext2D.transform(number scaleX, number skewX, number skewY, nu
  
 叠加变换矩阵。变换矩阵的描述如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/MzFQa6IyRu6A40aDoURyag/zh-cn_image_0000002825599543.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/vmukZkTiR1OK1dGd3Thz2A/zh-cn_image_0000002835582941.jpg)
  
 起始版本： 2.0.2
  

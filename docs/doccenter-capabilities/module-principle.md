@@ -17,7 +17,7 @@ ArkTS模块化运行根据ECMAScript模块规范实现，以后序遍历的方�
      
 以下图为例，每个父节点加载对应子节点，并按import顺序执行同级。模块图文件执行顺序为：D->F->G->E->B->I->H->C->A。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ZQMksQmpQsaNIVX4CYie-w/zh-cn_image_0000002821836081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/GJS4xwyGTa2U4I5NGYDMew/zh-cn_image_0000002805984554.png)
      
 A文件称为入口文件，即执行起点。一些内置的加载接口，如[windowStage.loadContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#loadcontent9)和[路由跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-architecture)等页面拉起接口（即不是通过import写法拉起的文件），入参文件都会作为入口文件执行。
      
@@ -35,7 +35,7 @@ A文件称为入口文件，即执行起点。一些内置的加载接口，如[
      
 ECMAScript模块（ECMAScript Modules，后文称ES Module）是JavaScript自ECMAScript6.0之后，从标准层面（ECMAScript® 2025 Language Specification (tc39.es)）实现的模块功能。其模块功能由两个命令组成：export和import。
      
-ArkTS中export和import用法详见[ArkTS语言介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/introduction-to-arkts#模块)。
+ArkTS中export和import用法详见[模块系统](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide-module-system)。
     
     
      []()[]()     
@@ -61,7 +61,7 @@ ohos.fun();
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/FefGMFmQQkyDRt2gxs6tiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/D1rgZ8YtTsCaWvqBG-65rQ/note_3.0-zh-cn.png)       
        
 CommonJS模块仅适用于第三方包的导出，不支持在工程中创建和使用。
       
@@ -111,7 +111,7 @@ import data from './ImportJson.json';
      
 Native模块（so）的导入导出与加载ets/ts/js语法规格一致。详情请参考：[静态方式加载native模块](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-import-native-module)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/jTeme9ntT36xUjLtkM190A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/AsIUWkjlTcWBlc3ePiAbag/note_3.0-zh-cn.png)       
        
 Native模块不支持在CommonJS模块中导入。
       

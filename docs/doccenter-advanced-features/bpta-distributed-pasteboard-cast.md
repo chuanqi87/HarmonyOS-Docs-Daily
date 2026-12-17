@@ -14,14 +14,14 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/NCum4oZrQ82S6XWjQCzSug/zh-cn_image_0000002757092113.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/8bpCgsSFRrm2D97qKQ0czQ/zh-cn_image_0000002835386749.gif)
  
 []()[]()
 #### 运作机制
 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/dy86-8pgQfeV0HQzMsrwPQ/zh-cn_image_0000002563685436.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Fc81DisiSsau4SV0DpZuqQ/zh-cn_image_0000002807107010.png)
  
 1. 用户在设备A复制数据。
  
@@ -121,7 +121,7 @@ getPrimaryText(): string
 []()[]()
 #### 开发示例
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ouCO5NBBRhyzjfDuy6x_Rg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Uo7t1fGQQ5yfZz6BUM1Kzg/note_3.0-zh-cn.png) 
 
 跨设备复制的数据两分钟内有效。
  

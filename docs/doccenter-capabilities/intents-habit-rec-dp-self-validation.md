@@ -55,31 +55,31 @@ Intents Kit向开发者提供真机测试能力，即开发者可连接设备进
 -        
 点击桌面的小艺建议卡片。此时卡片显示的是“欢迎使用小艺建议”，点击卡片打开小艺的隐私页面，并选择“同意”。如果此前已经同意过小艺的隐私协议，此步骤可以跳过。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/v9AsqvjHSseK-HmyQ-KZJw/zh-cn_image_0000002793038416.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/96b_9GpYSZ2jLsdwxH5wBQ/zh-cn_image_0000002834386535.png)
       
       
 -        
 打开开发者调试模式：进入设置 > 机型 > 关于手机，连续点击软件版本7次，弹出“开启“开发者模式””，点击“确认开启”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/nYstxB9XR86qzz9MdD2Wlg/zh-cn_image_0000002792878446.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/loVjpJi6TlumdrlcuL64sg/zh-cn_image_0000002805986844.png)
       
       
 -        
 长按电源键唤醒小艺，将半屏态小艺向上拉升至全屏态，点击左上角返回上层，返回后点击右上角的头像，进入“设置”，找到并进入应用网络设置，打开“WLAN下自动更新”开关。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/oXRJXnlPTCeHVxlF7Zecgw/zh-cn_image_0000002821838353.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/1XfxC5fSTDmy7au5VKEQhg/zh-cn_image_0000002834466527.png)
       
       
 -        
 在上一步页面中下滑，点击“个性化推荐”，进入后打开“个性化推荐”的开关。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/6nQ_Q27cQGS_DV83Pa75yw/zh-cn_image_0000002821758355.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Za3U_EpVTZeQwYvER4nGKw/zh-cn_image_0000002806146776.png)
       
       
 -        
 进入设置 > 系统 > 开发者选项 > 意图框架调试，打开意图框架调试开关，如果下方显示已切换至真机模式并且测试应用包名在“本设备支持测试应用”下，则代表真机模式切换成功。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/JWcS2mL8QEOyT_LaU0BnVg/zh-cn_image_0000002793038418.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Ra0RopLcRbCbhBX_EJyOPQ/zh-cn_image_0000002834386537.png)
        
 【提示】如果出现意图框架调试打开后，设备长时间无法出现“已切换至真机模式”或者出现“已切换至真机模式”但没有包名的时候，可以尝试以下操作：
        

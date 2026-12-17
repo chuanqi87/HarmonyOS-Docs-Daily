@@ -17,7 +17,7 @@ ASCF框架支持复用小程序代码资产，支持通过转换工具转换为�
 
 通过小程序转换成ASCF元服务的流程如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/1BQsK6sPRiKZvo6QBrCWAg/zh-cn_image_0000002825519555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/nZBoKjitQky74rqUsg8Ilg/zh-cn_image_0000002807143274.png)
  
 从小程序转换到ASCF元服务后，需要对转换后的工程文件进行处理：
  
@@ -45,7 +45,7 @@ ASCF转换器会自动将文件和支持的接口替换为ASCF框架适配的文
  
 图1 转换报告位置
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3k6Am7ZdQ8mVTx7QkVS_BA/zh-cn_image_0000002797159556.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/gMsMJ7UwQj2yoBqf_K__pA/zh-cn_image_0000002807303208.png)
  
 具体框架、组件和接口请参考ASCF的[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ascf-references)使用。处理完transform.log文件中的提示信息后，还需要作如下调整：
  
@@ -89,7 +89,7 @@ ASCF转换器会自动将文件和支持的接口替换为ASCF框架适配的文
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/URojCQzKTsu_fRdqpGsvaA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/-Rd-YDwPTKeu-dTiYJ6k1g/note_3.0-zh-cn.png) 
  
 
 - 
@@ -111,7 +111,7 @@ ASCF工具链提供了帮助开发者拷贝转换的方法，详见：[使用npm
 
 三方平台通过框架适配转换为元服务的流程如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/4rzRhPU9TSCiSVyhDuJX6A/zh-cn_image_0000002796999616.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/qPQyzYRgTNObJM5WmDSo-Q/zh-cn_image_0000002835422939.png)
  
 三方平台代码导出ASCF框架源码，由三方平台自行处理。
  

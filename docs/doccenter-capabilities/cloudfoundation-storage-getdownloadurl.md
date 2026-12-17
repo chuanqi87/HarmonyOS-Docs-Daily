@@ -47,7 +47,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 ```TypeScript
 let bucket: cloudStorage.StorageBucket = cloudStorage.bucket();
 bucket.getDownloadURL(UI.uploadFileName).then((downloadURL: string) => {
-  hilog.info(0x0000, 'Storage', `Succeeded in getting dwonLoadURL: ${downloadURL}`);
+  hilog.info(0x0000, 'Storage', `Succeeded in getting downLoadURL: ${downloadURL}`);
 }).catch((err: BusinessError) => {
   hilog.info(0x0000, 'Storage', `Failed to get DownloadURL code: ${err.code}, message: ${err.message}`);
 });

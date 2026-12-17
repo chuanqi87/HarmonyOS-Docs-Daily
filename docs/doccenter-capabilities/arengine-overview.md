@@ -87,7 +87,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
      
 图1 重力对齐世界坐标系示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/8lYd0fmvSIiEyO6bGz1qkA/zh-cn_image_0000002792877696.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/N3bna66OT1KK3_5NpmSsbg/zh-cn_image_0000002805986090.png)
     
     
      []()[]()     
@@ -117,7 +117,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
      
 图2 重力对齐北向坐标系示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/HF-l06c-Tcm5JYdxMVSk5w/zh-cn_image_0000002821837603.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/7rHt_a4yRomx3StuZgTajA/zh-cn_image_0000002834465771.png)
     
     
      []()[]()     
@@ -143,7 +143,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
      
 图3 AGP世界坐标系示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/88CWJmqvTiqfM0nM0Wc4Jw/zh-cn_image_0000002821757605.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/76hAzyM9QZijdWyQQvFEKg/zh-cn_image_0000002806146020.png)
     
     
      []()[]()     

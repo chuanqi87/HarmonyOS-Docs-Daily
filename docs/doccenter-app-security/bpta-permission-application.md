@@ -1,27 +1,37 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application)
 
 []()[]()  
-# 应用权限申请 
+# 应用权限申请
  
-
+ 
 []()[]()
 #### 概述
 
-在HarmonyOS开发中，应用访问如相机、麦克风、位置、图库等系统资源或系统能力时，需通过[使用系统Picker](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-picker)、[安全控件概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/security-component-overview)、[应用权限管控概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-permission-mgmt-overview)等方式来访问，以确保用户隐私安全。在申请权限授权过程中需严格遵循HarmonyOS[应用安全隐私体验建议](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/security-privacy-experience-standards)，同时符合UX体验设计，以提供合理且用户友好的交互体验。本文将从以下五个方面，介绍应用申请权限时的注意事项：
+在HarmonyOS开发中，应用访问如相机、麦克风、位置、图库等系统资源或系统能力时，需参考[使用系统Picker](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-picker)、[安全控件概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/security-component-overview)、[应用权限管控概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-permission-mgmt-overview)等来申请访问，以确保用户隐私安全。在申请权限授权过程中需严格遵循HarmonyOS[应用安全隐私体验建议](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/security-privacy-experience-standards)，同时符合UX体验设计，以提供合理且用户友好的交互体验。本文将从以下五个方面，介绍应用申请权限时的注意事项：
  
 
-- 优先使用系统Picker或者安全控件
+- 
+优先使用系统Picker或者安全控件
+  
 
-- 权限申请时机
+- 
+权限申请时机
+  
 
-- 明确申请原因
+- 
+明确申请原因
+  
 
-- 向用户申请授权
+- 
+向用户申请授权
+  
 
-- 功能被禁用处理方式
+- 
+功能被禁用处理方式
+  
 
  
- 
+  
 []()[]()
 #### 优先使用系统Picker或者安全控件
 
@@ -44,24 +54,28 @@
 以下场景优先使用系统Picker或安全控件：
  
 
-- 读写媒体库中的图片或视频：
+- 
+读写媒体库中的图片或视频：
+  
 
 - 推荐方案（无需申请权限）：[使用Picker选择媒体库资源](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/photoaccesshelper-photoviewpicker)读取媒体库的图片与视频；使用安全控件中的保存控件[保存媒体库资源](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/photoaccesshelper-savebutton)。
 
 - 申请权限方案：申请受限权限[ohos.permission.READ_IMAGEVIDEO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionread_imagevideo)或[ohos.permission.WRITE_IMAGEVIDEO](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionwrite_imagevideo)读取媒体库的图片与视频。
 
- 
+  
 
-- 拉起系统相机进行拍照和录制：
+- 
+拉起系统相机进行拍照和录制：
+  
 
 - 推荐方案（无需申请权限）：仅是需要拉起系统相机拍摄一张照片、录制一段视频，可直接使用[@ohos.multimedia.cameraPicker (相机选择器)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-camerapicker)，无需申请相机权限。
 
 - 申请权限方案：开发一个相机应用（或是在应用内开发相机模块）时，需按[申请相机开发的权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-preparation)在开发前做好申请权限的准备。
 
- 
+  
 
  
- 
+  
 []()[]()
 #### 权限申请时机
 
@@ -70,22 +84,30 @@
 按需请求权限
  
 
-- 核心原则：应用应遵循最小权限原则，仅申请实际需要的权限。
+- 
+核心原则：应用应遵循最小权限原则，仅申请实际需要的权限。
+  
 
-- 实施策略：将权限请求与应用内的具体功能场景紧密结合。避免在应用首次启动时请求大量权限。应在用户实际使用某项功能，且该功能依赖于特定权限时，再请求相应权限。例如，当用户点击“获取当前位置”按钮时，触发查看位置信息的场景，此时弹出请求位置权限的弹框。
+- 
+实施策略：将权限请求与应用内的具体功能场景紧密结合。避免在应用首次启动时请求大量权限。应在用户实际使用某项功能，且该功能依赖于特定权限时，再请求相应权限。例如，当用户点击“获取当前位置”按钮时，触发查看位置信息的场景，此时弹出请求位置权限的弹框。
+  
 
  
 尊重用户选择，避免强制请求
  
 
-- 核心原则：尊重用户选择权，不应强制授予权限。
+- 
+核心原则：尊重用户选择权，不应强制授予权限。
+  
 
-- 实施策略：如果用户拒绝了某项权限申请，应用不应再次弹窗请求该权限。应在页面的适当位置添加明确的提示，指导用户开启权限或退出当前需要该权限的场景，直到用户重新触发时再引导其完成授权。例如，权限申请被拒绝后，按钮上方显示提示文字，具体效果见下图：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/hMTGf4PMSKWsRm7N3Ky6kw/zh-cn_image_0000002194010136.png)
+- 
+实施策略：如果用户拒绝了某项权限申请，应用不应再次弹窗请求该权限。应在页面的适当位置添加明确的提示，指导用户开启权限或退出当前需要该权限的场景，直到用户重新触发时再引导其完成授权。例如，权限申请被拒绝后，按钮上方显示提示文字，具体效果见下图：
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/bszgkBR7SK6qBApm5_GsfA/zh-cn_image_0000002807328738.png)
+  
 
  
- 
+  
 []()[]()
 #### 明确声明原因
 
@@ -93,102 +115,121 @@
  
 在应用开发过程中，首先需要在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)的requestPermissions标签中[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。其中权限使用理由必须按照规范来填写，具体规范可参考官方声明权限中[权限使用理由的文案内容规范](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions#权限使用理由的文案内容规范)章节。
  
- 
 填写权限声明原因时，应遵循以下原则与规范，以增强用户的理解度、提升信任感、降低权限拒绝率并优化整体用户体验：
  
 
-- 明确性与具体性：清晰具体地阐述每个权限请求的实际用途及场景，避免模糊语言。多个场景需申请同一权限时，首次申请时展示所有相关场景。
+- 
+明确性与具体性：清晰具体地阐述每个权限请求的实际用途及场景，避免模糊语言。多个场景需申请同一权限时，首次申请时展示所有相关场景。
+  
 
-- 透明性：确保声明信息真实可信，不夸大或隐瞒权限用途。
+- 
+透明性：确保声明信息真实可信，不夸大或隐瞒权限用途。
+  
 
-- 简洁性：语言简洁明了，避免冗长复杂描述。
+- 
+简洁性：语言简洁明了，避免冗长复杂描述。
+  
 
-- 尊重用户：强调信息保密性和安全性，体现应用诚信和责任感。
+- 
+尊重用户：强调信息保密性和安全性，体现应用诚信和责任感。
+  
 
  
-以下是一些正反例来说明如何按照规范填写权限声明原因了，详细内容可参考指南[reason字段的内容写作规范及建议](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions#reason字段的内容写作规范及建议)。
+以下是一些正反例来说明如何按照规范填写权限声明原因，详细内容可参考指南[reason字段的内容写作规范及建议](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions#reason字段的内容写作规范及建议)。
  
 正例
  
 
-- 正例1（以示例代码为例，效果图如下）
+- 
+正例1（以示例代码为例，效果图如下）
+ 
 权限：位置信息
- 
+  
 权限声明原因：“为了向您展示您的当前位置信息，且该信息仅用于本应用的展示，并严格保密。”
- 
+  
 解释：此示例清晰地说明了应用为何需要位置信息（展示您的当前位置信息），并承诺了信息的使用范围及用途（仅用于本应用的展示），确保了信息的保密性，符合规范且易于用户理解。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/McbDF0-RRAONfhj600Bn4g/zh-cn_image_0000002193850544.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/YppkjuqLTWG6QxwpwdsmOA/zh-cn_image_0000002807168806.png)
+  
 
+- 
+正例2
  
-
-- 正例2
 权限：相机
- 
+  
 规范填写示例：“我们需要访问您的相机权限，用于拍摄照片、录制视频以及进行人脸识别等功能。”
- 
+  
 解释：此示例明确指出了相机权限的用途（拍摄照片、录制视频、人脸识别），并强调了这些功能对提升应用体验的重要性，符合规范。
- 
+  
 
  
 反例
  
 
-- 反例1
+- 
+反例1
+ 
 权限：位置信息
- 
+  
 不规范填写示例：“我们需要您的位置信息。”
- 
+  
 解释：此示例虽然简短，但并未明确说明位置信息的具体用途，用户可能不清楚为何需要此权限，缺乏明确性与透明度，不符合规范。
- 
+  
 
-- 反例2
+- 
+反例2
+ 
 权限：相机
- 
+  
 不规范填写示例：“为了应用功能，请允许访问相机。”
- 
+  
 解释：此示例同样过于笼统，没有具体说明相机权限将用于哪些功能，用户难以判断权限请求的合理性，也不符合规范。
- 
+  
 
  
+  
 []()[]()
 #### 向用户申请授权
 
 在配置文件中声明user_grant类型权限后，还需向用户请求授权。只有经过用户允许，才能获得该权限。在此过程中，应确保符合UX体验设计，为用户提供良好的体验，避免出现二次弹框或要求用户手动到设置中开启权限。
  
- 
 当用户触发需要使用权限的场景时，首先需要判断当前是否已经授权，如果已经授权，则可以直接访问目标操作，否则需要向用户申请授权。调用[requestPermissionsFromUser()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#requestpermissionsfromuser9)方法可以向用户申请授权，通过判断返回结果authResults字段为0则表示用户已经授权，则可以继续访问目标操作，authResults字段为-1则表示用户没有授权，这时需要判断返回结果的dialogShownResults，当结果为true表示有弹框表明已经向用户展示请求授权的弹窗但是用户拒绝了授权，那应用需要在页面内合适的位置添加提示语引导用户开启权限或者退出该场景，dialogShownResults结果为false表示当前应用没有被授权且没有向用户展示请求授权的弹框，那应用可以调用[requestPermissionOnSetting()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#requestpermissiononsetting12)方法直接拉起权限设置弹框，引导用户授予权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/hQc1iWs4TO6YWVEmRrTt3g/notice_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/3Lipp-RqSMCeONpBa9wMVw/notice_3.0-zh-cn.png) 
+ 
 在调用requestPermissionOnSetting()方法前，需先调用requestPermissionsFromUser()方法。
- 
+  
 若用户点击了“本次使用允许”，下次申请权限应调用requestPermissionsFromUser()方法，而不是直接调用requestPermissionOnSetting()方法。
- 
+  
 
  
 系统弹框一般有三种操作，如下图所示。
  
 
-- 仅使用期间允许：点击后应用直接获取该权限，且再次调用requestPermissionsFromUser()方法无法拉起该权限设置弹框；
+- 
+仅使用期间允许：点击后应用直接获取该权限，且再次调用requestPermissionsFromUser()方法无法拉起该权限设置弹框；
+  
 
-- 本次使用允许：点击后将会对应用授予临时的权限，详情请参考[向用户申请单次授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/one-time-authorization)，若临时权限被取消，再次调用requestPermissionsFromUser()方法将会拉起该权限设置弹框；
+- 
+本次使用允许：点击后将会对应用授予临时的权限，详情请参考[向用户申请单次授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/one-time-authorization)，若临时权限被取消，再次调用requestPermissionsFromUser()方法将会拉起该权限设置弹框；
+  
 
-- 不允许：点击后应用无法获取该权限，且再次调用requestPermissionsFromUser()方法无法拉起该权限设置弹框。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/gU3GG3-0SRCGDeELwxhOhA/zh-cn_image_0000002194010128.png)
+- 
+不允许：点击后应用无法获取该权限，且再次调用requestPermissionsFromUser()方法无法拉起该权限设置弹框。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/aIT4bHzzThaFFK7853tDVA/zh-cn_image_0000002807168806.png)
+  
 
  
 具体流程图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/io6l8ifzRB6rShB5Kbf8Nw/zh-cn_image_0000002267532549.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/HUOpXgAIS1yVFbtjrO-eNw/zh-cn_image_0000002835608443.jpg)
  
 示例代码
  
 判断当前应用是否已经被授权。
  
-```typescript
+```TypeScript
 // Verify if the application has been granted permission.
 checkPermissionGrant(): void {
   let hasPermission = false;
@@ -224,7 +265,7 @@ checkPermissionGrant(): void {
  
 向用户申请授权。
  
-```typescript
+```TypeScript
 // Requests location permissions from the user.
 requestPermissions(): void {
   let atManager = abilityAccessCtrl.createAtManager();
@@ -261,7 +302,7 @@ requestPermissions(): void {
  
 引导用户授权。
  
-```typescript
+```TypeScript
 // The permission setting dialog box is displayed.
 private openPermissionsSetting(): void {
   let atManager = abilityAccessCtrl.createAtManager();
@@ -284,13 +325,13 @@ private openPermissionsSetting(): void {
 }
 ```
  
+  
 []()[]()
 #### 功能被禁用处理方式
 
 用户可以在系统设置中，打开超级隐私模式或者关闭相机、麦克风、位置的全局开关，此时，即使应用已经被授权相关权限，也不能完成访问目标的操作。应用需要检测到这种状态，并通过适当的方式（如拉起全局开关的弹窗或一段描述性文字引导用户开启全局开关等）来提醒用户并辅助开启对应的全局开关。所以需要在调用接口前判断全局开关是否被关闭，如果全局开关被关闭，则需要调用[requestGlobalSwitch()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#requestglobalswitch12)方法来打开它，之后才能继续调用所需的接口，具体流程图如下：
  
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/_nGzr4qpR1SI5eWTvERiHQ/zh-cn_image_0000002267612717.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ia3XYNG2Q-iJV574M8bCbg/zh-cn_image_0000002835448455.jpg)
  
 以下为判断各全局开关是否打开的方法：
  
@@ -304,7 +345,7 @@ private openPermissionsSetting(): void {
  
 以位置权限为例，功能被禁用的处理方式代码如下：
  
-```typescript
+```TypeScript
 // Obtain current location switch status and pull up the global switch to set the pop-up box.
 isLocationToggle(): void {
   let atManager = abilityAccessCtrl.createAtManager();
@@ -362,6 +403,7 @@ getLocation(): void {
 }
 ```
  
+  
 []()[]()
 #### 示例代码
 

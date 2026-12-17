@@ -210,7 +210,7 @@
 
 - HarmonyOS Ask智能体可读取和修改工程代码，以及在问答区编译验证。
 
-- 删除对话框中用于上下文定位的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/hBfSW8D5SFeU73EQy4aXRA/zh-cn_image_0000002779567592.png)图标，可直接对选中的代码段或代码文件分析。
+- 删除对话框中用于上下文定位的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/riKZd6pqTS6yqcGNDHmJAg/zh-cn_image_0000002793023854.png)图标，可直接对选中的代码段或代码文件分析。
 
 - 智能问答和代码生成能力增强，更加高效理解用户意图。
 

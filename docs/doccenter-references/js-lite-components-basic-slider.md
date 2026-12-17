@@ -6,7 +6,7 @@
 
 滑动条组件，用来快速调节设置值，如音量、亮度等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/pJ14f0Q9SHG6-I9Z3jbkNA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/DRtQohzMSgCbpoYQweLcOQ/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -210,4 +210,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/zjUAVlvNS_SeWLgpYVMTfQ/zh-cn_image_0000002821759627.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/j34a-Rs6TGyNhbNRZ-gPjg/zh-cn_image_0000002806148030.png)

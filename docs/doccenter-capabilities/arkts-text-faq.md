@@ -19,7 +19,7 @@
      
 在Text组件上未设置宽度，当内容过长时，省略号与组件边缘之间会留有较大空白，且内容更新时省略号的位置会发生变化。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/HnU55NjWTb-yEzehTXFFdg/zh-cn_image_0000002821756993.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/5HITFJTyRsWGmwV2oZZv1w/zh-cn_image_0000002834465147.gif)
      
 原因分析
      
@@ -66,7 +66,7 @@ struct WordBreakExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/aqrWzfZiSJesPYMR5PdqRA/zh-cn_image_0000002793037056.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/mDq6v17mSvS7NMgnw1jqmQ/zh-cn_image_0000002806145398.gif)
     
     
      []()[]()     
@@ -133,7 +133,7 @@ struct HeightAdaptivePolicy {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/5ihQC4sBQTWdRnLvHxd0UA/zh-cn_image_0000002792877086.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/cqYDAoBlSZWuczTS2tJjcQ/zh-cn_image_0000002834385155.gif)
     
     
      []()[]()     
@@ -280,7 +280,7 @@ struct LengthMetric {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/PqCA5uZtQ-ar4Lwj8BnCyg/zh-cn_image_0000002821836993.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/IxyZ326yS3KlDWyXLiTpqQ/zh-cn_image_0000002805985464.png)
     
     
      []()[]()     
@@ -395,7 +395,7 @@ struct DisplayedTogether {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/7-i9X-0oQLC5Z5ohhXq4hw/zh-cn_image_0000002821756995.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/n3dte_tDTKOOCp34V102RQ/zh-cn_image_0000002834465149.png)
     
     
      []()[]()     
@@ -441,7 +441,7 @@ struct TextLong {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/zSzQYXgkRkOSyssDAZRTag/zh-cn_image_0000002793037058.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/lEbUyG9_S9-HZkszM3RH6w/zh-cn_image_0000002806145400.png)
      
 解决措施二
      
@@ -478,7 +478,7 @@ struct TextLongTwo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/02AmJlvdS_qL8uWEtu8YrA/zh-cn_image_0000002792877088.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/wbbP00reQFOhpw70nLc3hQ/zh-cn_image_0000002834385157.gif)
     
     
      []()[]()     
@@ -552,7 +552,7 @@ export struct HowToSetCustomSelectionMenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/DSmelgWoQgidG3DGoKBFKw/zh-cn_image_0000002821836995.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/O94ATmAsRZmvVhuw7c-dxw/zh-cn_image_0000002805985466.gif)
     
     
      []()[]()     
@@ -700,4 +700,4 @@ export struct CursorPersistsWhenTextInputIsCoveredExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/-KUaXAUYToiP7f6xKcKaRw/zh-cn_image_0000002821756997.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/k78Eh-9ATp-vQ8ImiaQe7g/zh-cn_image_0000002834465151.gif)

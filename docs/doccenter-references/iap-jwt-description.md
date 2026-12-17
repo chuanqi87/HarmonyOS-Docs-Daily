@@ -62,7 +62,7 @@ JWT的有效期由exp（到期时间）与iat（签发时间）的差值决定�
           | aid          | 是          | String          | APP ID，获取方式参见[配置应用身份信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-config-app-identity-info)。        
         
           | digest          | 是          | String          |           
-Request Body（json字符串）的hash值，用于验证Request Body的完整性，算法为SHA-256。
+Request Body（JSON字符串）的hash值，用于验证Request Body的完整性，算法为SHA-256。
           
 说明： 如果Request Body为空，则传空字符串""的hash值。
                  
@@ -79,7 +79,7 @@ Request Body（json字符串）的hash值，用于验证Request Body的完整性
      []()[]()     
 #### [h2]代码示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/faB0jxSqQBmWDEto4_xojA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/d1bauH9iQPyyHMcs8nueNA/note_3.0-zh-cn.png)       
        
 以下示例代码仅以Java语言为例，Python、PHP、JS、Golang语言示例代码可通过在[IAP Kit-Sample-ServerDemo](https://gitcode.com/HarmonyOS_Samples/iapkit-sample-serverdemo)中切换代码分支查看。
       

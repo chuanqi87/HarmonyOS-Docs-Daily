@@ -9,7 +9,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Qbq-nKHHRSOgWvTsGDvvoQ/zh-cn_image_0000002821837921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/mTEgdvo4Qui3Rwn3BzqHkw/zh-cn_image_0000002806146342.png)
      
       
 -        
@@ -87,7 +87,8 @@ try {
      
 初始化成功后，可以通过调用[updateGameInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance#gameperformanceupdategameinfo)接口上报游戏场景信息。当游戏切换至后台时，游戏场景感知服务将根据上报的场景ID展示对应ID下配置的实况窗内容，实况窗配置内容请参考[实况窗配置模板](#实况窗配置模板)。
      
-```typescript
+```TypeScript
+// 以更新游戏场景信息为例
 let gameSceneInfo: gamePerformance.GameSceneInfo = {
   messageType: 2,
   sceneID: 7,
@@ -117,7 +118,7 @@ try {
 hdc shell hidumper -s 66006 -a "<命令参数>"
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/kvQ1k4SfTaSXOBpAKv4D0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/v2PI-KXdRuaxs0bOL2NZ4A/note_3.0-zh-cn.png)       
        
 “-a”后的命令参数需要用引号包裹。
       
@@ -227,7 +228,7 @@ hdc shell hidumper -s 66006 -a "-se keepLiveTemplate com.game.test -f config.jso
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/cTDyHD35RzCO4Qu3qRI7-Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/xlMPxRJKQNWyoIQv88p6xw/note_3.0-zh-cn.png)         
          
           
 -            
@@ -321,7 +322,7 @@ hdc shell hidumper -s 66006 -a "-sr keepLiveTemplate com.game.test"
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/0faexP9XSiCefOIv84Pkbw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/5dSQf_FBSVe9LP32BgdQsA/note_3.0-zh-cn.png)         
          
           
 -            

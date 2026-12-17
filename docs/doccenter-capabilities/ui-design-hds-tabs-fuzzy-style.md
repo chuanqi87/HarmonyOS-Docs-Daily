@@ -15,13 +15,13 @@
 -        
 直接模糊
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/5-X_Pb4mRDm196rKORpRog/zh-cn_image_0000002821837233.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/5fa15c9rSUqKZHvTqpMg4w/zh-cn_image_0000002805985706.png)
       
       
 -        
 渐变模糊
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/VB4icmOeTBqkJWKSlGmQ7A/zh-cn_image_0000002821757235.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rnLRrLG_TAum03m715PHpg/zh-cn_image_0000002834465389.jpg)
       
      
     
@@ -60,7 +60,7 @@ import { HdsTabs, HdsTabsAttribute, HdsTabsController } from '@kit.UIDesignKit';
 -        
 创建Hds一级容器组件，设置HdsTabs组件的barBackgroundStyle样式，可以自定义模糊的颜色和高度，实现渐变模糊。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/xRgbj4SRR8CEtFz-j0rhgQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/quB4mVKRT2mzjEDyqygMqw/note_3.0-zh-cn.png)         
          
           
 - 当开发者通过Tabs组件属性barBackgroundBlurStyle设置模糊时，HdsTabs的默认模糊效果失效。

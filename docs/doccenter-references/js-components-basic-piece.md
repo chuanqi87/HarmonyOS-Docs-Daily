@@ -6,7 +6,7 @@
 
  一种块状的入口，可包含图片和文本，常用于展示收件人。例如，邮件收件人或信息收件人。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/bU-FrqUdSjmZLiuH0Dgkqg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/h7Mt26GsRTyNuMEshRosew/note_3.0-zh-cn.png) 
  
  从API version 5开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -45,7 +45,7 @@ true表示显示删除图标，false表示不显示删除图标。默认为false
 
 支持[通用样式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-common-styles)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/WgJ7NxQ3S2-GwIFGD55J0Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/3UatL5mASDanTr7inyZ5vg/note_3.0-zh-cn.png) 
  
  文本和图片默认在整个piece组件中居中。
   
@@ -106,4 +106,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/PwgE_I_ARu-LocWfFa-Rxg/zh-cn_image_0000002792879500.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/pLQYVRLfRhGHqbrlxDO2hA/zh-cn_image_0000002805987878.gif)

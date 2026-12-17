@@ -24,7 +24,7 @@
      
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/uI3CBn58R5G0mJStAcb4_w/zh-cn_image_0000002355145613.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/azYrdVHRQEa3FCkIIzlFSw/zh-cn_image_0000002835546745.png)
     
      []()[]()     
 #### [h2]实现窗口模式
@@ -58,12 +58,12 @@ split
           |           
 floating
                    |           
-手机/折叠屏表示窗口支持悬浮窗显示，平板设备中表示窗口支持悬浮窗和自由多窗显示，pc设备中表示支持自由多窗显示。
+直板机/折叠屏表示窗口支持悬浮窗显示，平板设备中表示窗口支持悬浮窗和自由多窗显示，pc设备中表示支持自由多窗显示。
                  
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/aIDkCw-KQmqd1yeuypK6xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/iXOrw4A7TrGsbb1NGDPHpA/note_3.0-zh-cn.png)       
        
         
 - 如果当前窗口处于自由多窗模式，应用可通过调用 [setSupportedWindowModes()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#setsupportedwindowmodes15)方法来动态修改其支持的窗口模式，仅在2in1和tablet上可正常调用。
@@ -118,7 +118,7 @@ updateWindowInfo(): void {
                  
                       
           |           
-手机
+直板机
                    |           
 支持（默认）
                    |           
@@ -191,7 +191,7 @@ updateWindowInfo(): void {
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/8hJY-VXxRZik-d8piBZVWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/hM4f5RkdQXOr31tMM1zXUQ/note_3.0-zh-cn.png)       
        
 同时支持自由多窗和悬浮窗的设备，开启自由多窗模式，FLOATING代表自由多窗模式；关闭自由多窗模式，FLOATING代表悬浮窗模式。
       
@@ -270,7 +270,7 @@ updateWindowInfo(): void {
 }
 ```
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/StjSL6-2SqKoanP5km595A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-n3fEQ68TOms_XpwrohphQ/note_3.0-zh-cn.png)      
       
 在窗口模式变化时，系统内窗口尺寸还未刷新，如果开发者需要获取新窗口尺寸，应该在[on('windowSizeChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowsizechange7)事件回调中获取。
      
@@ -293,7 +293,7 @@ let windowSize: window.Size = {
 this.mainWindowInfo.windowSize = windowSize;
 ```
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/gS3LC1CSR4mnPMAplXBK8g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/xd8Y9NGcQqqK-WP2MLTI1w/note_3.0-zh-cn.png)      
       
        
 - 页面生命周期[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)阶段，不代表此时窗口可见，仅代表当前组件已创建，此时获取到的窗口尺寸信息（windowRect）可能有误。建议在页面生命周期[onPageShow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#onpageshow)阶段获取，该阶段会在窗口可见后调用，此时可以拿到窗口正确的宽高信息。
@@ -328,7 +328,7 @@ updateWindowInfo(): void {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/KcSj81weSRWp90x8Gwu3sw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/446WmZ59SdO-a4BTV0kdVw/note_3.0-zh-cn.png)       
        
 需要注意的是，在window侧如果窗口大小没发生变化，此监听不会被触发。如直接旋转180度的情况下，窗口大小并没有改变，此时不会通知回调。在这种情况下，应用可以通过监听[display.on('add' | 'remove' | 'change')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displayonadd--remove--change)事件，感知屏幕显示方向变化。
       
@@ -346,12 +346,12 @@ updateWindowInfo(): void {
      []()[]()     
 #### [h2]定制窗口模式支持策略
      
-如果开发者希望在不同的设备上支持不同的窗口模式，可通过[多HAP工程](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-modular-design#section1260019161216)实现。
+如果开发者希望在不同的设备上支持不同的窗口模式，可通过[多HAP工程](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-modular-design#多hap工程)实现。
      
 在单HAP工程下，开发者只能在module.json5中定制一种窗口支持策略。在不同的HAP工程下，开发者可以通过在module.json5配置文件[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)下添加supportWindowMode字段，为每个HAP定制一种窗口支持策略。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/vzZn5XvHSyusIBMoTFXNqw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/6us9PI0yQ3OtQfOsrB42Uw/note_3.0-zh-cn.png)      
       
 建立多HAP工程示例代码，可参考[实现多Hap构建功能](https://gitcode.com/harmonyos_samples/multi-hap)。
      
@@ -406,9 +406,9 @@ window.on('displayIdChange')
      
 
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/1O3ibF_6QNWT3NYfJJNw_g/zh-cn_image_0000002463652522.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/eOzNN446TTCUZZBjJXI3bQ/zh-cn_image_0000002835386767.jpg)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/UeTZzCntSE-itVgNjN4olg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/qHKmxTV_RhWFva72vNmJaw/note_3.0-zh-cn.png)       
        
         
 - 折叠开合过程中，窗口尺寸和断点的刷新，建议只监听window.on('windowSizeChange')。
@@ -432,7 +432,7 @@ window.on('displayIdChange')
      
 目前支持两种分屏样式：“上下分屏”和“左右分屏”。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/dqVAFdW3T7Oe8-lZDF6Wqw/zh-cn_image_0000002355265437.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/v15LjggDQzmr8_tnUB3nsw/zh-cn_image_0000002807107042.png)
      
 分屏比例指的是分屏下两应用间尺寸的比例，调整分屏比例会调整应用窗口的大小。
      
@@ -449,7 +449,7 @@ window.on('displayIdChange')
                  
                       
           |           
-手机、平板、Pura X展开态、三折叠单屏态
+直板机、平板、Pura X展开态、三折叠单屏态
                    |           
 1:1
                    |           
@@ -486,7 +486,7 @@ window.on('displayIdChange')
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/pixknP9VT9ucwzTRQFlBGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/MeeF8YgjQamPtM4E-y9gZA/note_3.0-zh-cn.png)       
        
         
 - 手机上下分屏开发实践，开发者可参考链接：[小方形屏](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-layout#section1395830175918)。
@@ -544,7 +544,7 @@ cancelSplitScreen(): void {
 - 应用内分屏只支持左右分屏，双折叠折叠态以及直板机由于只支持上下分屏，所以不进入分屏，双折叠展开态等大屏下会进入分屏。开发者可参考[应用声明支持智慧多窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-window-support)。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/oVM8-GHDS-GV-AH-hSrJwg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/vozpdqxhRUexs2p7KDFEYQ/note_3.0-zh-cn.png)      
       
 应用分屏完整代码，开发者请参考[应用内分屏](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-window-support#应用内分屏)。
      
@@ -555,7 +555,7 @@ cancelSplitScreen(): void {
      
 自由多窗是一种多窗口显示模式，它允许用户在同一屏幕上同时运行多个应用窗口。自由窗口是默认居中启动并向右下方层叠排布，支持无极缩放的窗口。启动后，窗口的大小和位置可自由调整。同一个屏幕上可同时显示多个自由窗口，这些自由窗口按照打开或者获取焦点的顺序在Z轴排布。当自由窗口被点击或触摸时，将导致其Z轴高度提升，并获取焦点。自由窗口下默认显示标题栏，标题栏左侧显示应用图标，右侧显示三键：放大、缩小和关闭，长按或鼠标hover可显示切换至分屏菜单。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/9ZK7TIBOTyC-6vz7R9GUaQ/zh-cn_image_0000002321306750.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/RsWaPywmRk6lxSyhN5PmDA/zh-cn_image_0000002835546737.png)
      
       
 - 在电脑设备上，应用启动时默认应为自由窗口模式，而非全屏模式。在适配电脑设备时，存在拖动自由窗口导致尺寸过小而引起页面布局异常的问题，开发者可参考[如何限制自由窗窗口尺寸](#section6754152523715)，确保页面正常显示。
@@ -677,9 +677,9 @@ setWindowLimits(maxWidth: number, maxHeight: number, minWidth: number, minHeight
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/bbPV6ma3T7G0qOG5i5V2pw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/vG1u5k1BTqyA9UJWidV9og/note_3.0-zh-cn.png)      
       
-如果开发者希望针对不同设备类型配置不同的最小值，可通过[多HAP工程](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-modular-design#section1260019161216)实现。
+如果开发者希望针对不同设备类型配置不同的最小值，可通过[多HAP工程](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-modular-design#多hap工程)实现。
      
     
     
@@ -702,7 +702,7 @@ setWindowLimits(maxWidth: number, maxHeight: number, minWidth: number, minHeight
 - [setResizeByDragEnabled()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setresizebydragenabled14)禁止/使能通过拖拽方式缩放主窗口或启用装饰的子窗口的功能。
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/pXKT08pWQ5WqXh1qoPc2lQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/hpPQuY7SRA2dWw91HezLGg/note_3.0-zh-cn.png)         
          
 主窗口和带标题栏的子窗口默认可以通过热区拖拽进行窗口大小缩放，不带标题栏的子窗口和悬浮窗不可以通过热区拖拽进行窗口大小缩放。
         
@@ -737,7 +737,7 @@ resize(width: number, height: number): void {
     
 应用窗口拖动是在电脑和平板设备上使用自由多窗时常见的操作，指鼠标点击或手指触控应用窗口在屏幕区域内拖动，应用窗口跟随鼠标或手指位置移动的现象，如下图所示。对于使用默认标题栏的窗口，系统提供了高性能的应用窗口拖动能力。而对于没有标题栏或需要自定义标题栏的窗口，需要开发者调用系统提供的拖动能力来实现。本章节将重点探讨这一类窗口拖动场景的高性能开发方法。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/_mY-149fTA2nFHQhIwL9Lg/zh-cn_image_0000002355145629.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/fBHFRkobTIOTaMmwsSV63g/zh-cn_image_0000002806947140.gif)
     
 实现方案
     
@@ -958,7 +958,7 @@ try {
 }
 ```
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/6XpoC4YoTZu-dAM4LKMO2g/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/LyIBk6llRNeh0zshxIZkvg/note_3.0-zh-cn.png)           
            
 在UIAbility启动模式为specified模式时，设置StartOptions选项中的supportWindowModes参数不生效。
           
@@ -1014,7 +1014,7 @@ try {
        
 也可以在metadata标签中配置窗口启动时的大小和位置，具体属性字段和使用方式可参考[窗口元数据配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-config-m)。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Dx3MaB-1SaGjN_gvSex5Vg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/rkFhuC1bQEmT-MlAvqeilQ/note_3.0-zh-cn.png)         
          
 主窗最大化显示需满足supportWindowMode字段配置中必须包含fullscreen和floating选项。
          
@@ -1091,7 +1091,7 @@ try {
 #### [h2]界面被截断，无法上下滑动，应用分屏后内容显示不全，无法通过上下滑动展示未显示的内容
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/fxB9UyAyRzmhV-uqkWZYQw/zh-cn_image_0000002321146966.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/LO512rXlT_GE1ZHJU25Y4Q/zh-cn_image_0000002807107036.gif)
     
 原因
     
@@ -1159,13 +1159,13 @@ export struct Question1Correct {
     
 优化后效果如下图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/b8lOpRCsReSp7YYHx3hmyQ/zh-cn_image_0000002355265493.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/mD7JySCLQ_mXD5ohL1A2gQ/zh-cn_image_0000002835386773.gif)
     
      []()[]()     
 #### [h2]XComponent视频画面在分屏页面显示不全，视频播放界面分屏后，视频被截断显示不全
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/fVEdV0YJS7qMzHCmxcMWrw/zh-cn_image_0000002321306822.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/X74d4ZhZQeyg9VHWCy0PAg/zh-cn_image_0000002807107026.gif)
     
 原因
     
@@ -1224,13 +1224,13 @@ export struct Question2Correct {
     
 优化后效果如下图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Um55ygPMREK4hDY-XhDVdA/zh-cn_image_0000002355145693.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Nu2uPwnBQwCysLvrxwq_QA/zh-cn_image_0000002835386769.gif)
     
      []()[]()     
 #### [h2]Video组件在分屏状态下截断，Video组件在分屏状态下，视频播放界面被截断显示不全
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/TYWoOlupSSyeqx6ToGA3YA/zh-cn_image_0000002321146986.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/8fWfTG5cQci2j3UGbiyfkw/zh-cn_image_0000002807107038.gif)
     
 原因
     
@@ -1280,13 +1280,13 @@ export struct Question3Correct {
     
 优化后效果如下图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/LMOnZxNUQsWZgNdABuB5Eg/zh-cn_image_0000002355265517.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/AbG7hDtQRHuEj4jpxttziw/zh-cn_image_0000002806947132.gif)
     
      []()[]()     
 #### [h2]子组件超出父组件的范围，子组件显示超出了父组件范围，无法通过上下滑动显示完全
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ucAZboX-Q_SR-j9e8elRUw/zh-cn_image_0000002321306858.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/SZkVoWLtQhOB4Dh1jGMjrQ/zh-cn_image_0000002806947134.gif)
     
 原因
     
@@ -1351,13 +1351,13 @@ customDialogComp() {
     
 优化后效果如下图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/LEzfrTrWSUCqBS42QgyfaQ/zh-cn_image_0000002355145773.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/gE382tQaQiKnAF5V5_myOA/zh-cn_image_0000002807107030.gif)
     
      []()[]()     
 #### [h2]Image组件在分屏状态下显示异常，应用进入分屏后，随着窗口变小，Image组件显示不全，页面布局显示异常
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ehnXluQQRCuhl12_X_wPmw/zh-cn_image_0000002321147090.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/wogvpcJ4R9ywJR5UHd7uTA/zh-cn_image_0000002806947108.gif)
     
 原因
     
@@ -1441,13 +1441,13 @@ export struct Question5Correct {
     
 优化后效果如下图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/pnv5TT5NQdGOxqmK9xFrkA/zh-cn_image_0000002355265609.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/QNSVxENrQhCHgIKcfX9o1A/zh-cn_image_0000002807107054.gif)
     
      []()[]()     
 #### [h2]弹窗布局错乱，进入分屏后弹窗页面内容显示错乱，底部按钮挡住弹窗内容
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/8pD5ykjaTwe0j7bRXvwXaw/zh-cn_image_0000002321306938.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/HTWdVdboSOSlsgnDgfd5-A/zh-cn_image_0000002835386791.gif)
     
 原因
     
@@ -1533,14 +1533,14 @@ struct CustomDialogComp {
     
 优化后效果如下图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/njHkrZlxSiG6gikJXrZrvg/zh-cn_image_0000002355145833.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/h-_t1rmTTrCNVUrs8dPIpw/zh-cn_image_0000002806947120.gif)
     
      []()[]()     
 #### [h2]沉浸模式下顶部窗口控制条避让问题
      
 沉浸式应用在悬浮窗场景下，顶部操作栏无法操作，应用分屏后，视图和悬浮窗顶部重合的区域无法响应操作。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Gxv6cz7tQhW7oX7uTo8sAw/zh-cn_image_0000002321147162.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/EjVG29-8QaCjq8X9eMUhYA/zh-cn_image_0000002806947114.gif)
      
 原因
      
@@ -1652,13 +1652,13 @@ export struct Question7Correct {
      
 优化后效果如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/TZMiQv3jRuqLM_S0grKwCA/zh-cn_image_0000002355265705.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pitZG6xRQlq0PLNbWr8e1g/zh-cn_image_0000002807107034.gif)
     
     
      []()[]()     
 #### [h2]视频或游戏类应用在横屏模式下开启悬浮窗，若应用未适配横屏悬浮窗，可能会导致内容显示不全，影响用户体验
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/_Ji_VInERTiiBOmPQgDhJA/zh-cn_image_0000002321307050.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/In3s7hEORZuI9uwbpGFrAQ/zh-cn_image_0000002835386763.gif)
      
 原因
      
@@ -1741,4 +1741,4 @@ export struct Question8Correct {
      
 优化后效果如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Xa-MCkZkTpenfaSTq1ATPA/zh-cn_image_0000002355145941.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/xu0Q-OxWR7y_JDJwPYwSPA/zh-cn_image_0000002807107024.gif)

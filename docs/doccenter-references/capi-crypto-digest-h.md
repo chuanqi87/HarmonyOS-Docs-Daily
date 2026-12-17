@@ -46,7 +46,7 @@
  | [OH_Crypto_ErrCode OH_CryptoDigest_Create(const char *algoName, OH_CryptoDigest **ctx)](#oh_cryptodigest_create)  | 
 根据给定的算法名称创建摘要上下文。
  
- 注意：创建的资源必须通过[OH_DigestCrypto_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-digest-h#oh_digestcrypto_destroy)销毁。
+ 注意：创建的资源必须通过[OH_DigestCrypto_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-digest-h#oh_digestcrypto_destroy)销毁。
   
  
  | [OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest *ctx, Crypto_DataBlob *in)](#oh_cryptodigest_update)  | 更新摘要数据。 
@@ -54,7 +54,7 @@
  | [OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest *ctx, Crypto_DataBlob *out)](#oh_cryptodigest_final)  | 
 完成摘要操作，输出摘要结果。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
   
  
  | [uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest *ctx)](#oh_cryptodigest_getlength)  | 获取摘要结果的长度。 
@@ -81,7 +81,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Create(const char *algoName, OH_CryptoDigest *
  
 根据给定的算法名称创建摘要上下文。
  
-注意：创建的资源必须通过[OH_DigestCrypto_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-digest-h#oh_digestcrypto_destroy)销毁。
+注意：创建的资源必须通过[OH_DigestCrypto_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-digest-h#oh_digestcrypto_destroy)销毁。
  
 起始版本： 12
  
@@ -94,9 +94,9 @@ OH_Crypto_ErrCode OH_CryptoDigest_Create(const char *algoName, OH_CryptoDigest *
  | const char *algoName  | 
 [in] 摘要算法名称，不能为NULL。取值如下：
  
-- 从API version 12开始支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"MD5"、"SM3"。
+- 从API版本12开始支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"MD5"、"SM3"。
  
-- 从API version 22开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。
+- 从API版本22开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。
   
  
  | [OH_CryptoDigest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptodigestapi-oh-cryptodigest) **ctx  | [out] 指向摘要上下文指针的指针。ctx不能为NULL，*ctx必须为NULL。 
@@ -125,7 +125,7 @@ CRYPTO_OPERTION_ERROR：摘要操作失败。
  
 参考：
  
-[OH_CryptoDigest_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-digest-h#oh_cryptodigest_update) 更新摘要数据。
+[OH_CryptoDigest_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-digest-h#oh_cryptodigest_update) 更新摘要数据。
  
   
 []()[]()
@@ -175,7 +175,7 @@ CRYPTO_OPERTION_ERROR：摘要更新失败。
  
 参考：
  
-[OH_CryptoDigest_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-digest-h#oh_cryptodigest_final) 完成摘要操作，输出摘要结果。
+[OH_CryptoDigest_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-digest-h#oh_cryptodigest_final) 完成摘要操作，输出摘要结果。
  
   
 []()[]()
@@ -189,7 +189,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest *ctx, Crypto_DataBlob *o
  
 完成摘要操作，输出摘要结果。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
  
 起始版本： 12
  

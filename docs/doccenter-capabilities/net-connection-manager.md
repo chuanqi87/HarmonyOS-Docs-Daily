@@ -9,7 +9,7 @@
      
 网络连接管理提供管理网络的一些基础能力，包括Wi-Fi/蜂窝/Ethernet等多网络连接优先级管理、网络质量评估、订阅默认/指定网络连接状态变化、查询网络连接信息、DNS解析等功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/JRQbUIcrRcu7qNthT0x1IA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/B0wkjkU1QBSgRrCAd0BiRg/note_3.0-zh-cn.png)       
        
 为了保证应用的运行效率，大部分API调用都是异步的，对于异步调用的API，均提供了callback和Promise两种方式，以下示例均采用promise函数，更多方式可以查阅[@ohos.net.connection (网络连接管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection)。
       
@@ -90,7 +90,13 @@ let netSpecifier: connection.NetSpecifier = {
 let TIMEOUT = 10 * NETWORK_CONNECTION_TIMEOUT;
 
 // 创建NetConnection对象
-let conn = connection.createNetConnection(netSpecifier, TIMEOUT);
+let conn: connection.NetConnection | undefined = undefined;
+try {
+  conn = connection.createNetConnection(netSpecifier, TIMEOUT);
+} catch (err) {
+  let error = err as BusinessError;
+  hilog.error(0x0000, 'testTag', `createNetConnection failed, code: ${error.code}, message: ${error.message}`);
+}
 ```
       
       
@@ -196,11 +202,16 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 #### [h2]监控默认网络变化
      
 ```TypeScript
-const netConnection = connection.createNetConnection();
-/* 监听默认网络改变 */
-netConnection.on('netAvailable', (data: connection.NetHandle) => {
+try {
+  const netConnection = connection.createNetConnection();
+  /* 监听默认网络改变 */
+  netConnection.on('netAvailable', (data: connection.NetHandle) => {
   hilog.info(0x0000, 'testTag', JSON.stringify(data));
-});
+  });
+  } catch (err) {
+  let error = err as BusinessError;
+  hilog.error(0x0000, 'testTag', `createNetConnection failed, code: ${error.code}, message: ${error.message}`);
+  }
 ```
     
     
@@ -229,7 +240,7 @@ function useSocket() {
   sock.connect(tcpConnectOptions, (err: BusinessError) => {
     if (err) {
       hilog.error(0x0000, 'testTag', 'connect fail: '+JSON.stringify(err));
-    // ···
+      // ...
       return;
     }
     hilog.info(0x0000, 'testTag', 'connect success');
@@ -246,33 +257,39 @@ function useSocket() {
 function socketSend(tcpSendOptions: socket.TCPSendOptions) {
   sock.send(tcpSendOptions).then(() => {
     hilog.info(0x0000, 'testTag', 'send success');
-    // ···
+    // ...
   }).catch((err: BusinessError) => {
     hilog.error(0x0000, 'testTag', 'send fail');
-    // ···
+    // ...
   });
 }
 
 function socketTest() {
-  const netConnection = connection.createNetConnection();
+  let netConnection: connection.NetConnection | undefined = undefined;
+try {
+  netConnection = connection.createNetConnection();
+} catch (err) {
+  let error = err as BusinessError;
+  hilog.error(0x0000, 'testTag', `createNetConnection failed, code: ${error.code}, message: ${error.message}`);
+}
   // 网络切换会导致网络发生中断，原socket失效，故需重新建立socket。
-  netConnection.on('netAvailable', (netHandle: connection.NetHandle) => {
+  netConnection?.on('netAvailable', (netHandle: connection.NetHandle) => {
     hilog.info(0x0000, 'testTag', 'default network changed: ' + JSON.stringify(netHandle));
     sock.close();
     sock = socket.constructTCPSocketInstance();
     // 通过socket发送数据。
     useSocket();
   });
-// ···
+  // ...
     // 订阅指定网络状态变化的通知。
-    netConnection.register((error: BusinessError) => {
+    netConnection?.register((error: BusinessError) => {
       if (error) {
         hilog.error(0x0000, 'testTag', 'register fail: ' + JSON.stringify(error));
       } else {
         hilog.info(0x0000, 'testTag', 'register success');
       }
     });
-    // ···
+    // ...
 }
 ```
      
@@ -298,6 +315,7 @@ function socketTest() {
 // 从@kit.NetworkKit中导入connection命名空间。
 import { connection } from '@kit.NetworkKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 // ...
     // 调用getAllNets,获取所有处于连接状态的网络列表(Array<NetHandle>)
     connection.getAllNets().then((data: connection.NetHandle[]) => {
@@ -307,6 +325,8 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
         GlobalContext.getContext().netList = data;
         // ...
       }
+    }).catch((error: BusinessError) => {
+      hilog.error(0x0000, 'testTag', 'getAllNets error: ' + JSON.stringify(error));
     });
 ```
       
@@ -332,13 +352,14 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 // 从@kit.NetworkKit中导入connection命名空间。
 import { connection } from '@kit.NetworkKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 // ...
     let netHandleInfo:connection.NetHandle|null = null;
     // 调用getDefaultNet方法，获取默认的数据网络(NetHandle)
     connection.getDefaultNet().then((data: connection.NetHandle) => {
       if (data.netId == 0) {
         hilog.error(0x0000, 'testTag', `don't have defaultNet`);
-        // 当前无默认网络时，获取的netHandler的netid为0,属于异常情况，需要额外处理
+        // 当前无默认网络时，获取的NetHandle的netid为0,属于异常情况，需要额外处理
         return;
       }
       if (data) {
@@ -386,12 +407,16 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
                 hilog.info(0x0000, 'testTag', JSON.stringify('NET_CAPABILITY_VALIDATED'));
               }
             }
+          }).catch((error: BusinessError) => {
+            hilog.error(0x0000, 'testTag', 'getNetCapabilities error: ' + JSON.stringify(error));
           });
         // 获取netHandle对应的网络的连接信息。需在获取到有效netHandle后调用。
         connection.getConnectionProperties(netHandleInfo).then((data: connection.ConnectionProperties) => {
           hilog.info(0x0000, 'testTag', 'getConnectionProperties get data: ' + JSON.stringify(data));
         })
       }
+    }).catch((error: BusinessError) => {
+      hilog.error(0x0000, 'testTag', 'getDefaultNet error: ' + JSON.stringify(error));
     });
   // ...
 ```

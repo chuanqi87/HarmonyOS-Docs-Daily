@@ -8,6 +8,6 @@ CodeGenie具备开发知识问答能力，在对话框内输入问题，工具�
  
 
  
-选择HarmonyOS Ask智能体，在对话区域输入“ArkTS如何实现多线程？”，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/NHl3cweORJS6fnhCgfmCVQ/zh-cn_image_0000002808886699.png)发送后等待回复：
+选择HarmonyOS Ask智能体，在对话区域输入“ArkTS如何实现多线程？”，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/i-Ui4ZUxQES72Ww-QRJGgw/zh-cn_image_0000002821823223.png)发送后等待回复：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/V58g_YXlQW2fjZvQ2qV3rg/zh-cn_image_0000002779407058.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/2HWhvMeySniGcuQKNIZW5g/zh-cn_image_0000002792863314.gif)

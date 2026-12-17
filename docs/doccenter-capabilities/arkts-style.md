@@ -8,9 +8,9 @@
     
 @Styles装饰器可以将多条样式设置提炼成一个方法，直接在组件声明的位置调用。通过@Styles装饰器可以快速定义并复用自定义样式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/_iCtBqncTxaSfeNt0hf4xg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/R82L2nZBT3aObl0GDPEJOg/note_3.0-zh-cn.png)      
       
-从API version 9开始支持。
+从API version 8开始支持。
       
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
       
@@ -35,7 +35,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/z4pRFzikSAW9dGTu0oSNLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/t34al7hJTzCZE4UUjaFQ6g/note_3.0-zh-cn.png)       
        
 只能在当前文件内使用@Styles，不支持export。
        
@@ -72,7 +72,7 @@ struct FancyUse {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/4-Us473FR_ObIl9z5qcHaw/zh-cn_image_0000002821836165.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/gVSvnMS1TKuduGxDAkaWWw/zh-cn_image_0000002805984638.gif)
     
     
      []()[]()     
@@ -169,4 +169,4 @@ struct GlobalFancy {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/dWRoBFANQ-mjLQ5aJYVNAw/zh-cn_image_0000002821756165.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/SHnUGFBrT4iR5ADG8GIsPA/zh-cn_image_0000002834464325.gif)

@@ -616,9 +616,9 @@ $ hdc shell aa start -a EntryAbility -b com.samples.mindsporelitecdemo
      
 在设备上，点击photo按钮，选择相册中的一张图片，点击确定。在图片下方显示此图片占比前4的分类信息。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Huijmt3gSmSaoCPSWldlgg/zh-cn_image_0000002793038462.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/wq8mLfa4S_qpFXAvdoHLwA/zh-cn_image_0000002792878490.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/-h6AJb-TTTWFzGFAQvm6AQ/zh-cn_image_0000002834386581.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/t22eaqUxS4WOXvs6tstLeQ/zh-cn_image_0000002805986890.png)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/St-4GIv3Qpyh--X-o2FnpA/zh-cn_image_0000002821838397.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/3Rc6oX4dRrOBwEplv1oeGA/zh-cn_image_0000002792878492.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/g50pUuUZS0CoZ3rbIahesA/zh-cn_image_0000002834466573.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/6I6gXhvARsmCLofqCHNgPQ/zh-cn_image_0000002805986892.png)
     
     
      []()[]()     

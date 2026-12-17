@@ -6,7 +6,7 @@
     
 本模块提供ArkGraphics 3D中常用的基本资源类型，包括着色器、材质、网格、动画、环境或图片等用于构建3D场景的各类资源。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/kBamgRlIRu2oZYa28yV-pA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Ice1LXyLRVWWYmH7IQjZUA/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 12开始支持，后续版本的新增接口，采用上角标标记接口的起始版本。
@@ -268,7 +268,7 @@ function setinputs(): void {
                       
           | renderSortLayer          | number          | 否          | 是          | 渲染图层id，数值越小，渲染顺序越靠前。取值范围[0, 63]，默认图层id为32。        
         
-          | renderSortLayerOrder          | number          | 否          | 是          | 同一渲染图层内，不同物体的渲染顺序，数值越小，越先渲染。取值范围[0, 255]，默认值为0。        
+          | renderSortLayerOrder          | number          | 否          | 是          | 同一渲染图层内，不同物体的渲染顺序，数值越小，越先渲染。取值范围[0, 255]，默认值为0。超出取值范围的值在存储时会按256取模。        
              
      
     

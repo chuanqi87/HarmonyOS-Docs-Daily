@@ -150,4 +150,4 @@ export struct SpringCurve {
 }
 ```
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/vSLINVyrS6Wo-TSzyi_H_w/zh-cn_image_0000002792876884.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/r-cd7zXgT36WaBTmsFOfhQ/zh-cn_image_0000002834384953.gif)

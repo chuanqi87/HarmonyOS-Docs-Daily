@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-short-video-base-adaptivevideo)
 
 []()[]()  
-# 全屏短视频自适应缩放和沉浸
+# 全屏短视频缩放和沉浸
  
 
 []()[]()
@@ -12,18 +12,18 @@
 对此，[多设备场景库](https://gitcode.com/HarmonyOS_Samples/MultiDeviceLibrary)提供了完整的适配方案，能够使短视频页面在遵循当前主流沉浸和旋转规则的同时，达到多端一致的观感体验，简化短视频页面开发。下文将介绍多设备场景库支持的短视频页面开发适配场景，主要内容如下：
  
 
-- [短视频自适应沉浸](#section2355143519245)：介绍短视频布局场景层、视频自适应层的规则逻辑。
+- [短视频沉浸](#section2355143519245)：介绍短视频布局场景层、视频填充层的规则逻辑。
 
-- [短视频自适应旋转](#section1689619568351)：介绍用户改变设备的持握方向时，短视频常规播放及横屏视频全屏播放两种场景的旋转策略。
+- [短视频旋转](#section1689619568351)：介绍用户改变设备的持握方向时，短视频常规播放及横屏视频全屏播放两种场景的旋转策略。
 
-- [开发步骤](#section921165310471)：介绍开发者如何使用多设备场景库，实现短视频的多端自适应缩放和沉浸模式展示。
+- [开发步骤](#section921165310471)：介绍开发者如何使用多设备场景库，实现短视频的多端缩放和沉浸模式展示。
 
 - [示例代码](#section1629315813517)：提供多设备场景库供开发者下载使用，可结合本文内容配合使用。
 
  
  
 []()[]()
-#### 短视频自适应沉浸
+#### 短视频沉浸
 
  
 []()[]()
@@ -44,9 +44,9 @@
  | 
 实现效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/018ARWE5QlWbp_4na4g65w/zh-cn_image_0000002724382495.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/E4lqGmoBTPivcC9qhReAdQ/zh-cn_image_0000002835387799.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/f2MK8Dh3SU2l7zpcjcLhnw/zh-cn_image_0000002724502421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/OJnG84KtQreKslkunh1O7A/zh-cn_image_0000002835547763.png)
   
  
  | 
@@ -60,9 +60,9 @@
  | 
 实现效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/DMv7d4jtS4yOCAphuTbfEA/zh-cn_image_0000002795846206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/em52wWuxRVaUukRCyXejVg/zh-cn_image_0000002807108050.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/wVHXVWJXSAep8iiopPpxJA/zh-cn_image_0000002824206071.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/YYRMhQwOQsCcB7jy7V26ig/zh-cn_image_0000002835387791.png)
   
  
  | 
@@ -76,9 +76,9 @@
  | 
 实现效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/LQzVBJ-1RzmAqKGoBKjcTA/zh-cn_image_0000002694742988.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/FOoiNixLSpGvUPyNvqJejA/zh-cn_image_0000002806948146.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Jdjo_muSSPKt8FcOcwTZQQ/zh-cn_image_0000002694583102.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/882J2039THW987cMNUVBfQ/zh-cn_image_0000002806948126.png)
   
   
  
@@ -87,17 +87,17 @@
 []()[]()
 #### [h2]设计原则
 
-典型的短视频应用界面由视频区域、顶部状态栏、底部Tab栏、右侧操作栏等元素组成，视频内容通常为9:16竖屏格式。当前沉浸规则适用于所有宽高比的视频，特别对9:16区间（9:16.1 ~ 9:15.9）的视频进行了特殊的自适应与裁剪处理。
+典型的短视频应用界面由视频区域、顶部状态栏、底部Tab栏、右侧操作栏等元素组成，视频内容通常为9:16竖屏格式。当前沉浸规则适用于所有宽高比的视频，特别对9:16区间（9:16.1 ~ 9:15.9）的视频进行了特殊的裁剪处理。
  
 短视频沉浸式布局遵循以下两个原则：
  
 
 - 9:16竖向视频优先上下沉浸：对于标准9:16竖屏视频，尽可能让其上下方向延伸到屏幕边缘沉浸显示，最大化利用屏幕空间，避免上下留黑浪费显示区域。
 
-- 视频裁剪率控制在13%以下：在自适应填充过程中，保证画面裁切率不高于13%，保留视频主体内容，防止因过度裁切影响观看体验。
+- 视频裁剪率控制在13%以下：在填充过程中，保证画面裁切率不高于13%，保留视频主体内容，防止因过度裁切影响观看体验。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/99z2UNy0QbmXLlAKFvEWeA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/-D-DdbvLSsWotHJ3mDpZNA/note_3.0-zh-cn.png) 
 
 规则中判断视频是否为9:16竖屏视频时，采用的并非严格的9:16单一比值，而是一个宽容区间[9:16.1, 9:15.9]。
  
@@ -110,7 +110,7 @@
 
 - 短视频布局场景层（AdaptiveShortVideoScene）：处理顶部状态栏、底部Tab栏的沉浸决策和视频区域计算。短视频场景下，页面通常包含顶部状态栏、底部Tab栏等UI元素，需要根据设备屏幕尺寸动态决定视频区域是否延伸到这些区域。
 
-- 视频自适应层（AdaptiveVideoSurface）：在视频渲染中，如何将一个任意宽高比的视频，适配到一个指定尺寸的显示区域内，是一个通用基础问题。无论是短视频、长视频还是视频通话，都需根据视频宽高比与区域宽高比的差异，决策缩放与裁剪策略。该问题不依赖于具体业务场景，因此可提炼为独立复用模块，供各视频场景统一调用。
+- 视频填充层（AdaptiveVideoSurface）：在视频渲染中，如何将一个任意宽高比的视频，适配到一个指定尺寸的显示区域内，是一个通用基础问题。无论是短视频、长视频还是视频通话，都需根据视频宽高比与区域宽高比的差异，决策缩放与裁剪策略。该问题不依赖于具体业务场景，因此可提炼为独立复用模块，供各视频场景统一调用。
 
  
 下文将分别介绍两层计算的具体规则。
@@ -189,13 +189,13 @@ SAFE_AREA（顶部底部均不沉浸）
  
 按照上述沉浸规则进行适配后，视频的沉浸效果图如下（红色部分为视频可用区域）：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Xv-5CEgCR6WyBzmKC10zaA/zh-cn_image_0000002724382497.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/rNYar9pPRbS7GDyM85TkqQ/zh-cn_image_0000002806948138.png)
  
  
 []()[]()
-#### [h2]视频自适应层
+#### [h2]视频填充层
 
-布局场景层解决的是“视频区域应该多大”的问题，视频自适应层解决的是“在该区域内视频应该如何显示”的问题。当前视频自适应层支持以下几种填充模式：
+布局场景层解决的是“视频区域应该多大”的问题，视频填充层解决的是“在该区域内视频应该如何显示”的问题。当前视频填充层支持以下几种填充模式：
   
 
 
@@ -220,7 +220,7 @@ COVER
    | 
 铺满裁切
    | 
-保持宽高比进行缩小或者放大，使得视频两边都大于或等于显示边界，超出部分自适应裁剪。
+保持宽高比进行缩小或者放大，使得视频两边都大于或等于显示边界，对超出部分进行裁剪。
   
  
  | 
@@ -228,12 +228,12 @@ OVERSCAN
    | 
 微溢裁切
    | 
-等比例缩放视频至视频可视区域宽高比为9:17.8，并居中显示在剩余区域，左右超出部分自适应裁剪。
+等比例缩放视频至视频可视区域宽高比为9:17.8，并居中显示在剩余区域，对左右超出部分进行裁剪。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/9z7oqERRSV6yHPLOzurjBQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/qzVIqVszR9iAAHJII1NvwQ/note_3.0-zh-cn.png) 
 
 OVERSCAN模式中采用了固定的宽度放大系数，使得视频在水平方向做有限放大，整体裁剪率控制在可接受范围（13%）以内。
  
@@ -297,25 +297,25 @@ CONTAIN（等比留黑）
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/xv96KJQITHOIvNOP3tEA0Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/rGFr8LEZRdCuJFjPufERuQ/note_3.0-zh-cn.png) 
 
-非9:16区间的视频，在自适应层不考虑可用区域宽高比，统一使用CONTAIN，优先保证视频内容完整。
+非9:16区间的视频，在填充层不考虑可用区域宽高比，统一使用CONTAIN，优先保证视频内容完整。
  
 
  
 视频宽高比处于9:16区间的短视频在不同可用宽高比区域的显示效果图如下（红色部分为视频显示区域，但超出可用区域即灰色区域时，会发生裁剪）：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/vrljpyoMQmWMKZ1ngM8vuw/zh-cn_image_0000002724502423.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ZPI6gQqjRVimfCqEsuQKtw/zh-cn_image_0000002806948130.png)
  
  
 []()[]()
-#### 短视频自适应旋转
+#### 短视频旋转
 
  
 []()[]()
 #### [h2]场景描述
 
-短视频自适应旋转是指当用户改变设备的持握方向时，视频内容和页面布局能自动适应方向变化，实现画面无缝连续旋转播放。短视频在各类设备上的旋转效果如下表所示：
+短视频旋转是指当用户改变设备的持握方向时，视频内容和页面布局能自动适应方向变化，实现画面无缝连续旋转播放。短视频在各类设备上的旋转效果如下表所示：
   
 
 
@@ -330,13 +330,13 @@ CONTAIN（等比留黑）
  | 
 直板机
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/xQC-n0i7QhuLe97GmoF4Fw/zh-cn_image_0000002694742990.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Vdeat6zpQwy5KUazVui74w/zh-cn_image_0000002807108028.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/tX-dQFWJSk6XIXSIzYJf3w/zh-cn_image_0000002694583104.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/puoZHGuOSyONsIdWPCAhng/zh-cn_image_0000002806948132.png)
  
 非全屏播放
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/e4KlRF0BT0eRGUM0EZ_3nw/zh-cn_image_0000002724382499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/3z0SAKlUT0WUJ7OYAjdYzg/zh-cn_image_0000002835387813.png)
  
 全屏播放
   
@@ -344,13 +344,13 @@ CONTAIN（等比留黑）
  | 
 阔直板
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Z6I3Ez8CSs63YWgzd40MAg/zh-cn_image_0000002824248317.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Xx5RbKM6TH-LQBk4Q66pIg/zh-cn_image_0000002835387807.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/al18WutbR0Sc5T_D--Bdmg/zh-cn_image_0000002824252207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/VdEO1A-pRvOvP11bpBS5Gg/zh-cn_image_0000002807108056.png)
  
 非全屏播放
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/nJP9idYjSzmLqlwt-LaFAg/zh-cn_image_0000002824252647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/PNC1nFtmQaGhO3HeoUVWQw/zh-cn_image_0000002806948144.png)
  
 全屏播放
   
@@ -358,13 +358,13 @@ CONTAIN（等比留黑）
  | 
 大阔折折叠态
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/NuKzfPE2TT-d2fod0rMQtw/zh-cn_image_0000002824208711.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/QjG9Q8sJTOWY4G2UKLjONw/zh-cn_image_0000002835547771.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/jd2pE9adQs27Lv_QQ3ja9g/zh-cn_image_0000002795692902.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/3emm7Q-rTRCzWa-46KJw1A/zh-cn_image_0000002835387795.png)
  
 非全屏播放
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/kDWZ4qI7SuWG-Mu8uLwPqg/zh-cn_image_0000002824253097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/XcpZpRzISF6gcPtUqhhbAQ/zh-cn_image_0000002835387811.png)
  
 全屏播放
   
@@ -372,17 +372,17 @@ CONTAIN（等比留黑）
  | 
 双折叠展开态
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/QKjJlm1JT9WPpI5moD7pYw/zh-cn_image_0000002724502425.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/sWuYh_cFQQaunq6WIlP43g/zh-cn_image_0000002807108048.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/LLpSBUn5S3-jD7VQN8skyw/zh-cn_image_0000002694742992.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/-JTGh8upQz2lQs6cmvsFYA/zh-cn_image_0000002835547773.png)
   
  
  | 
 平板
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/zV7-4uS5R3OuUY3Om-hkUA/zh-cn_image_0000002694583106.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/TuLsrDe8Rzql9Rrp1ZVu3Q/zh-cn_image_0000002835547781.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/XhkrV3EhTT64ahBHA1wRiQ/zh-cn_image_0000002724382501.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/PQrg2muFQya0wj7NTrVgSQ/zh-cn_image_0000002806948116.png)
   
  
  | 
@@ -390,7 +390,7 @@ CONTAIN（等比留黑）
    | 
 无竖屏效果
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/7GjOupwfRV6DdJ_UYv-L0Q/zh-cn_image_0000002724502427.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/_btDKFeHQUW40kCSRdQ8Aw/zh-cn_image_0000002835547785.png)
   
   
  
@@ -445,7 +445,7 @@ AUTO_ROTATION_UNSPECIFIED
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/898x_hMqTPqKUNGI_6h8OA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/_cgc55jTTb2Zu1FMVcfLcw/note_3.0-zh-cn.png) 
 
 displayLongEdgeVp：设备屏幕长边（固定为尺寸更大的边）尺寸，单位vp，数值不随设备旋转变化。
  
@@ -491,7 +491,7 @@ NavDestination() {
  
 
 - 引入布局场景层组件：使用AdaptiveShortVideoScene包裹短视频内容区域，传入顶部状态栏和底部Tab的占位高度。
-[]()[]()AdaptiveShortVideoScene是短视频场景层组件，负责场景生命周期管理和沉浸规则配置。组件内部会自动推送SHORT_VIDEO（短视频预设场景）并安装沉浸解析器，开发者只需提供两个占位高度即可。
+AdaptiveShortVideoScene是短视频场景层组件，负责场景生命周期管理和沉浸规则配置。组件内部会自动推送SHORT_VIDEO（短视频预设场景）并安装沉浸解析器，开发者只需提供两个占位高度即可。
  
 ```typescript
 AdaptiveShortVideoScene({
@@ -503,8 +503,8 @@ AdaptiveShortVideoScene({
 ```
  
 
-- 接入自适应视频容器：AdaptiveVideoSurface。
-[]()[]()将视频播放器作为AdaptiveVideoSurface的子内容进行渲染，并传入视频原始宽高。
+- 接入视频容器：AdaptiveVideoSurface。
+将视频播放器作为AdaptiveVideoSurface的子内容进行渲染，并传入视频原始宽高。
  
 ```typescript
 AdaptiveVideoSurface({

@@ -91,11 +91,11 @@ export struct FocusActiveExample {
      
 按下Tab键，焦点激活态显示。点击鼠标退出焦点激活态。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/jvuj5JanQhWdkRA9MuWXIg/zh-cn_image_0000002793036820.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/Y2l_3kuhQCuoc09XPaFFIw/zh-cn_image_0000002806145164.gif)
      
 调用[activate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-focuscontroller#activate14)接口进入和退出焦点激活态。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Kbr_tbOtSKqThjqcojrEig/zh-cn_image_0000002792876850.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/dYCBEPxUTe6Pp03WDFP1WQ/zh-cn_image_0000002834384921.gif)
      
 示例操作步骤：
      
@@ -119,7 +119,7 @@ export struct FocusActiveExample {
      
 在一个应用程序中，任何时候都至少存在一个层级页面组件，并且该组件会持有当前焦点。当该层级页面关闭或不再可见时，焦点会自动转移到下一个可用的层级页面组件上，确保用户交互的连贯性和一致性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/56E6NIFBSaOEuA_t-Erv7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Bg8x0bQgQlyNhY_pcSC8Gw/note_3.0-zh-cn.png)       
        
 Popup组件在focusable属性（组件属性，非通用属性）为false的时候，不会有第2条特性。
        
@@ -236,7 +236,7 @@ export struct FocusTransferExample {
      
 运行后点击Button1，请求焦点给Row组件，Row组件的第一个可获焦子节点Button2获焦。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/H2y20eEWTRCADqgbO_reIA/zh-cn_image_0000002821836755.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/fdKSKhTKR2y1D1WQiYcSeg/zh-cn_image_0000002805985228.gif)
     
     
      []()[]()     
@@ -381,15 +381,15 @@ export struct FocusLinerExample {
      
 Tab键走焦：按照子节点的挂载顺序循环走焦。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/QAKVLTDSTMClXqGPImzFzA/zh-cn_image_0000002821756757.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/PB-tqg5fSNKH6JwcFUaHtw/zh-cn_image_0000002834464915.gif)
      
 方向键上下走焦：纵向的Column容器中，可以使用上下键走焦，无法使用左右键走焦。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Nls89VViSSWSo9l6V5JpSg/zh-cn_image_0000002793036822.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/VSY-Zx50QtKsq326y1vBwg/zh-cn_image_0000002806145166.gif)
      
 横向的Row容器中，可以使用左右键走焦，无法使用上下键走焦。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ntPtaEIpSYeggxHOFtt0_w/zh-cn_image_0000002792876852.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/oMZDdCkNRBOg-1Ee5q4HZg/zh-cn_image_0000002834384923.gif)
      
 投影走焦算法
      
@@ -430,7 +430,7 @@ export struct ProjectAreaFocusExample {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/1gLpprGTTrCResysKr4EPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/MEsOnatBS7yrQT_1zYpTRQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -446,7 +446,7 @@ export struct ProjectAreaFocusExample {
      
 Flex多行组件布局，组件大小一致，走焦正常。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/CVLMhfzKTpOMVE-STP3cvQ/zh-cn_image_0000002821836757.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/8Y2iyT6KQQOlUGwq8nVHhQ/zh-cn_image_0000002805985230.gif)
      
 ```TypeScript
 @Entry
@@ -477,7 +477,7 @@ export struct ProjectAreaFocusFlexExample {
      
 Flex多行组件布局，组件大小不一且有纵向的交叠关系，无法Tab键走焦至下方4、5按钮组件。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/20hpPqPUQxaPPP4h8IOiqQ/zh-cn_image_0000002821756759.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/3klQif5MTDSLPDfNt1-vGw/zh-cn_image_0000002834464917.gif)
      
 自定义走焦算法
      
@@ -561,7 +561,7 @@ export struct OnFocusBlur {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/9ROdOHSTQju2jMzMaKevHg/zh-cn_image_0000002793036824.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Kh44ZOLLQIGNpshHexhc5w/zh-cn_image_0000002806145168.gif)
      
 上述示例包含以下3步：
      
@@ -705,7 +705,7 @@ focusOnTouch(value: boolean)
      
 设置当前组件是否支持点击获焦能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-81-HEQURbyT4h8_fZnvvw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/edOwU-0-SsCPavv844s34Q/note_3.0-zh-cn.png)       
        
 当某组件处于获焦状态时，将其的focusable属性或enabled属性设置为false，会自动使该组件失焦，然后焦点按照[走焦规范](#走焦规范)将焦点转移给其他组件。
       
@@ -808,7 +808,7 @@ export struct FocusableExample {
      
 运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/jAzrJuFFQHKwsNY4Yphp2w/zh-cn_image_0000002792876854.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/Jyp4GahaQ1C5CIxP0D_Meg/zh-cn_image_0000002834384925.gif)
      
 上述示例包含以下3步：
      
@@ -826,7 +826,7 @@ export struct FocusableExample {
      
 虽然容器组件本身可以获焦，但是无法绘制焦点框。可以为其配置onClick或是单指单击的Tap手势，在容器上绘制焦点框。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/CqxvpR8lS46D5wFqODbDCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/-U-oHC5QRHWLohbDg9uhYg/note_3.0-zh-cn.png)       
        
 容器绘制焦点框前提：
        
@@ -886,7 +886,7 @@ export struct ScopeFocusExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/7X7RmOnvTiCahhP0IoSwBA/zh-cn_image_0000002821836759.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/muzmbpxbSCeA7lB-Fy-AWg/zh-cn_image_0000002805985232.gif)
      
 上述示例包含以下2步：
      
@@ -934,7 +934,7 @@ export struct TabStopExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Hi7Wc72gTDaK6mXrKBOwOg/zh-cn_image_0000002821756763.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Z15C32uGRuSRPfx9CPkfBw/zh-cn_image_0000002834464919.gif)
      
 上述示例包含以下2步：
      
@@ -1020,7 +1020,7 @@ export struct DefaultFocus {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Zxm9qenwTNaSyVZnLL8ruA/zh-cn_image_0000002793036826.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/t14JB4FUThqGWWsnPVF9jg/zh-cn_image_0000002806145170.gif)
      
 上述示例包含以下2步：
      
@@ -1116,7 +1116,7 @@ export struct FocusScopePriorityPrevious {
      []()[]()     
 #### 焦点样式
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/nfYbOqZ_THCSR3giqTHWTg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/V2I9o__YS167fgfyptjc4A/note_3.0-zh-cn.png)       
        
 最终绘制焦点激活态的组件的[zIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-z-order#zindex)默认会被抬升至INT_MAX，如果该组件已经配置了zIndex，则不做zIndex调整。该组件不再绘制焦点激活态时，例如组件失焦或是退出走焦态，zIndex恢复为默认层级。
       
@@ -1157,7 +1157,7 @@ export struct RequestFocusExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/C7pzhpS1SMOuW-OCtlySGw/zh-cn_image_0000002792876856.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/oU-jWs4vR6GiT044Lc30SQ/zh-cn_image_0000002834384927.gif)
      
 上述示例包含以下2步：
      
@@ -1290,7 +1290,7 @@ export struct FocusControl {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/dp8BkhxURUG6z6s0eH9P3Q/zh-cn_image_0000002821836761.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/a51op2SuSj-j67gq05Jvbg/zh-cn_image_0000002805985234.gif)
      
 上述示例包含以下3步：
      
@@ -1316,7 +1316,7 @@ nextFocus(nextStep: Optional<FocusMovement>): T
      
 若存在配置了nextFocus的组件，则走焦只会按照设置的nextFocus走焦顺序走焦，没有设置自定义走焦或者设置自定义走焦的组件或容器不存在时，仍进行默认走焦规则。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7xl2TXR9Sr6UJDJRBy_4Cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/bAE8GLB4TpyQrOZx3lUigA/note_3.0-zh-cn.png)       
        
         
 - 该能力从API version 18开始支持。
@@ -1370,11 +1370,11 @@ export struct NextFocusExample {
      
 Tab键走焦：未配置nextFocus时，Tab键走焦顺序为A->B->C->D->E->F。配置nextFocus之后，Tab键走焦顺序为A->F->B->C->D->E->A。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/v9r12rAFTou769LfhkvUZg/zh-cn_image_0000002821756765.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/7sHvLlqwToGUmyKbzDcLgQ/zh-cn_image_0000002834464921.gif)
      
 方向键走焦（以方向下键为例）：未配置nextFocus时，按下Tab键激活焦点态之后，按方向下键走焦顺序为A->D->E->F。配置nextFocus之后，按下Tab键激活焦点态之后，按方向下键走焦顺序为A->B->C->D->E->F->A。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/bu8Ib2rkQ5Su2xOhNGHqNQ/zh-cn_image_0000002793036828.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/NvJKoZ2qS-SyP5yxIZ6sSQ/zh-cn_image_0000002806145172.gif)
     
     
      []()[]()     
@@ -1388,7 +1388,7 @@ tabIndex自定义组件Tab键走焦顺序。
      
 若存在配置了tabIndex大于0的组件，则Tab键走焦只会在tabIndex大于0的组件内，按照tabIndex的值从小到大并循环依次走焦。若没有配置tabIndex大于0的组件，则tabIndex等于0的组件按照组件预设的走焦规则走焦。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/KIAbRv9xTaO_buuQ9UKCWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/5PCy1s1jR5WBrTArzdeKow/note_3.0-zh-cn.png)       
        
 不能同时设置tabIndex与focusScopeId属性。
        
@@ -1430,7 +1430,7 @@ export struct TabIndexExample {
      
 Tab键走焦：只在配置TabIndex的节点间循环走焦。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qqmn1DrORie8Lt0oZh7O9w/zh-cn_image_0000002792876858.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/NnatqXNBSou7whe_UGMdXg/zh-cn_image_0000002834384929.gif)
      
 tabIndex配置在容器上时，如果容器中的所有组件都没有获焦过，则走到第一个可获焦组件上，否则会走到上次获焦的节点。
      
@@ -1464,7 +1464,7 @@ export struct TabIndexFocusExample {
      
 Tab键走焦：tabIndex配置在容器上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/z4X3Y796Q2Wnn6npafyZDw/zh-cn_image_0000002821836763.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/jcoP3jOFR8y3rPSPcXnZrg/zh-cn_image_0000002805985236.gif)
      
 上述示例包含以下3步：
      
@@ -1624,7 +1624,7 @@ export struct FocusScopePriority {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/MZOHPyjNQ6WaXr9BQmkCRw/zh-cn_image_0000002821756767.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/VmPJUuywQTmVhnPZ4BtyEg/zh-cn_image_0000002834464923.gif)
      
 上述示例包含以下2步：
      
@@ -1698,7 +1698,7 @@ export struct FocusScopeIdExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/JTakq9rmRK-kdnlNacnJ4g/zh-cn_image_0000002793036830.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ZeY7EGG5TvSePszbM5Fv9w/zh-cn_image_0000002806145174.gif)
      
 上述示例包含以下3步：
      
@@ -1710,7 +1710,7 @@ export struct FocusScopeIdExample {
 - Group2设置焦点组时，不允许使用方向键走焦出当前焦点组。在Group2方框内走焦时，使用方向键无法走焦至input输入框。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/s2buLEiTSYqIKNYnU1mXFw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/nNTSQ7TuSl2zrkITXmZV-w/note_3.0-zh-cn.png)       
        
 TextInput组件本身对方向键存在独有处理，因此无法使用方向键直接走出TextInput组件。
       
@@ -1722,7 +1722,7 @@ TextInput组件本身对方向键存在独有处理，因此无法使用方向�
      
 当组件获焦且存在点击事件（onClick）或单指单击事件（TapGesture）时，回车和空格会触发对应的事件回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/eGOxtO7ZRU2JYsvcjDBWNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Ae7MVuIlRxmK1HztCejTIA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1771,7 +1771,7 @@ export struct FocusOnclickExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/n0m8U4vXSFmRq81dUO5WVw/zh-cn_image_0000002792876860.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/6fncTb_3SbicczC8eINa_A/zh-cn_image_0000002834384931.gif)
     
     
      []()[]()     

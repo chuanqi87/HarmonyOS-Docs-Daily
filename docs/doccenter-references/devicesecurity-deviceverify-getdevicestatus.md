@@ -57,7 +57,7 @@ Request Header
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/5ay8Kkt3S4KRcYlyNbe3xQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/HOAPG2mWT62SGErQqCsxwQ/note_3.0-zh-cn.png)       
        
 Authorization格式：Bearer后面拼接空格，再拼接获取的鉴权信息。令牌生成[示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-token#示例代码)。
       
@@ -89,7 +89,7 @@ Request Body
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/wmjz3NXNQy2iS9ctjSdt9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/UQy2qauPT1aX6NqpoW0xOw/note_3.0-zh-cn.png)       
        
 开发者在构造消息体时，消息体需要在外层包一层data结构，详情参考如下调用示例。
       
@@ -99,7 +99,7 @@ Request Body
      []()[]()     
 #### 请求示例
      
-```json
+```text
 POST /api/rms/v1/deviceVerify/getDeviceStatus HTTP/1.1
 Host: xxx
 Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---****
@@ -135,7 +135,7 @@ Response Body
      []()[]()     
 #### 响应示例
      
-```json
+```text
 HTTP/1.1 200 OK
 Content-Type: application/json;charset=utf-8
 

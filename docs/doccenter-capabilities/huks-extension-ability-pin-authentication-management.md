@@ -4,21 +4,21 @@
 # PIN码访问控制
    
     
-PIN（Personal Identification Number）码是密钥管理扩展服务中的安全访问凭证，服务实现方可以采用“凭证+PIN码”的双因子认证模式：用户必须同时拥有有效的凭证（如物理设备、虚拟服务会话等）和正确的PIN码，才能访问服务内的密钥材料。
+PIN（Personal Identification Number）码是密钥管理扩展中的安全访问凭证，服务实现方可以采用“凭证+PIN码”的双因子认证模式：用户必须同时拥有有效的凭证（如物理设备、虚拟服务会话等）和正确的PIN码，才能访问服务内的密钥材料。
     
 PIN码作用如下：
     
      
 -       
-防暴力破解：连续错误输入达到一定次数（与密钥管理扩展服务实现相关）后自动锁定，通过[onAuthUkeyPin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onauthukeypin)返回值中的retryCount字段查询剩余重试次数。
+防暴力破解：连续错误输入达到一定次数（与密钥管理扩展实现相关）后自动锁定，通过[onAuthUkeyPin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onauthukeypin)返回值中的retryCount字段查询剩余重试次数。
      
      
 -       
-硬件级安全：PIN码验证在密钥管理扩展服务内完成，敏感信息不离开服务。
+硬件级安全：PIN码验证在密钥管理扩展内完成，敏感信息不离开服务。
      
     
     
-密钥管理扩展服务使用resourceId标识资源，生态应用打开资源之后，如需要操作resourceId对应的私钥执行签名操作，则需要先验证PIN码。
+密钥管理扩展使用resourceId标识资源，生态应用打开资源之后，如需要操作resourceId对应的私钥执行签名操作，则需要先验证PIN码。
     
      []()[]()     
 #### PIN码认证状态管理
@@ -27,17 +27,17 @@ HUKS提供以下PIN码认证状态管理能力：
      
       
 -        
-查询认证状态：从API版本22开始，可通过[getUkeyPinAuthState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetukeypinauthstate)查询当前PIN码认证状态。
+查询认证状态：从API版本22开始，可通过[getUkeyPinAuthState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetukeypinauthstate)查询当前PIN码认证状态。
       
       
 -        
-清除认证状态：从API版本26.0.0开始，可通过[clearUkeyPinAuthState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoclearukeypinauthstate)清除指定资源的PIN码认证状态。
+清除认证状态：从API版本26.0.0开始，可通过[clearUkeyPinAuthState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoclearukeypinauthstate)清除指定资源的PIN码认证状态。
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/FGRfXgUqSDOkVfxqSZ1eaQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/C3DLcmmxT4mLNTSm1UpHKg/note_3.0-zh-cn.png)       
        
-HUKS提供PIN码认证能力和认证状态查询能力。应用PIN码认证之前，可以先查询认证状态。如果需要PIN码认证，则需要拉起[证书管理应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/certmanager-overview)，完成PIN码认证。
+HUKS提供PIN码认证能力和认证状态查询能力。应用PIN码认证之前，可以先查询认证状态。如果需要PIN码认证，则需要拉起[证书管理能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/certmanager-overview)，完成PIN码认证。
       
      
     
@@ -45,7 +45,7 @@ HUKS提供PIN码认证能力和认证状态查询能力。应用PIN码认证之�
      []()[]()     
 #### 查询认证状态
      
-应用可以通过对应接口查询PIN码是否认证通过。
+从API版本22开始，应用可以通过对应接口查询PIN码是否认证通过。
     
     
      []()[]()     
@@ -59,7 +59,7 @@ ArkTS接口
       
       
 -        
-调用查询认证状态接口[getUkeyPinAuthState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetukeypinauthstate)验证PIN码。
+调用查询认证状态接口[getUkeyPinAuthState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetukeypinauthstate)查询PIN码认证状态。
       
       
 -        
@@ -83,11 +83,15 @@ target_link_libraries(entry PUBLIC libhuks_ndk.z.so libhuks_external_crypto.z.so
       
       
 -        
-调用[OH_Huks_InitExternalCryptoParamSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_initexternalcryptoparamset)指定参数配置。
+初始化参数集：通过[OH_Huks_InitExternalCryptoParamSet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_initexternalcryptoparamset)、[OH_Huks_AddExternalCryptoParams()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_addexternalcryptoparams)、[OH_Huks_BuildExternalCryptoParamSet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_buildexternalcryptoparamset)构造参数集paramSet。
       
       
 -        
-调用[OH_Huks_GetUkeyPinAuthState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_getukeypinauthstate)获取PIN码认证状态。
+调用[OH_Huks_GetUkeyPinAuthState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_getukeypinauthstate)获取PIN码认证状态。
+      
+      
+-        
+调用[OH_Huks_FreeExternalCryptoParamSet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_freeexternalcryptoparamset)释放参数集资源。
       
       
 -        
@@ -187,7 +191,7 @@ static napi_value GetUkeyPinAuthState(napi_env env, napi_callback_info info)
      []()[]()     
 #### 清除认证状态
      
-应用在密钥操作完成后或需要重置认证状态时，可以调用对应接口清除指定资源的PIN码认证状态。
+从API版本26.0.0开始，应用在密钥操作完成后或需要重置认证状态时，可以调用对应接口清除指定资源的PIN码认证状态。
     
     
      []()[]()     
@@ -213,7 +217,7 @@ static napi_value GetUkeyPinAuthState(napi_env env, napi_callback_info info)
       
       
 -        
-调用[clearUkeyPinAuthState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoclearukeypinauthstate)清除PIN码认证状态。
+调用[clearUkeyPinAuthState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoclearukeypinauthstate)清除PIN码认证状态。
       
       
 -        

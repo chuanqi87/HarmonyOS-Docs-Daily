@@ -23,15 +23,15 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoSymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)，指定字符串参数'AES256'，创建密钥算法为AES、密钥长度为256位的对称密钥生成器（OH_CryptoSymKeyGenerator）。
+调用[OH_CryptoSymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)，指定字符串参数'AES256'，创建密钥算法为AES、密钥长度为256位的对称密钥生成器（OH_CryptoSymKeyGenerator）。
       
       
 -        
-调用[OH_CryptoSymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)，随机生成对称密钥对象（OH_CryptoSymKey）。
+调用[OH_CryptoSymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)，随机生成对称密钥对象（OH_CryptoSymKey）。
       
       
 -        
-调用[OH_CryptoSymKey_GetKeyData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_getkeydata)，获取密钥对象的二进制数据。
+调用[OH_CryptoSymKey_GetKeyData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_getkeydata)，获取密钥对象的二进制数据。
       
      
      
@@ -40,7 +40,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 #include "CryptoArchitectureKit/crypto_sym_key.h"
 #include "file.h"
 
-OH_Crypto_ErrCode testGenerateSymKey()
+OH_Crypto_ErrCode TestGenerateSymKey()
 {
     OH_CryptoSymKeyGenerator *ctx = nullptr;
     OH_CryptoSymKey *keyCtx = nullptr;
@@ -73,15 +73,15 @@ OH_Crypto_ErrCode testGenerateSymKey()
      
       
 -        
-调用[OH_CryptoSymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)，指定字符串参数'SM4_128'，创建密钥算法为SM4、密钥长度为128位的对称密钥生成器（OH_CryptoSymKeyGenerator）。
+调用[OH_CryptoSymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)，指定字符串参数'SM4_128'，创建密钥算法为SM4、密钥长度为128位的对称密钥生成器（OH_CryptoSymKeyGenerator）。
       
       
 -        
-调用[OH_CryptoSymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)，随机生成对称密钥对象（OH_CryptoSymKey）。
+调用[OH_CryptoSymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)，随机生成对称密钥对象（OH_CryptoSymKey）。
       
       
 -        
-调用[OH_CryptoSymKey_GetKeyData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_getkeydata)，获取密钥对象的二进制数据。
+调用[OH_CryptoSymKey_GetKeyData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_getkeydata)，获取密钥对象的二进制数据。
       
      
      
@@ -90,7 +90,7 @@ OH_Crypto_ErrCode testGenerateSymKey()
 #include "CryptoArchitectureKit/crypto_sym_key.h"
 #include "file.h"
 
-OH_Crypto_ErrCode testGenerateSM4Key()
+OH_Crypto_ErrCode TestGenerateSM4Key()
 {
     OH_CryptoSymKeyGenerator *ctx = nullptr;
     OH_CryptoSymKey *keyCtx = nullptr;

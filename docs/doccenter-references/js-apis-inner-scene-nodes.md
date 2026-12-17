@@ -6,7 +6,7 @@
 
 本模块提供ArkGraphics 3D中场景资源节点的类型及操作方法。SceneNode是3D场景的基础构建单元，它允许开发者通过层级结构管理场景中的对象，实现高效的场景组织与交互控制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_j3DyDQkTnuAURCqsAxXkw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Lzp5K6_nSm6GTV3KH4gLsA/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 12开始支持，后续版本的新增接口，采用上角标标记接口的起始版本。
   
@@ -158,7 +158,7 @@ function layerMask(): void {
 
 append(item: T): void
  
-追加一个对象到容器。如果追加的对象已存在于容器中，容器会先移除该对象再插入，因此数量不会增加。
+追加一个对象到容器。如果待追加的对象已存在于当前容器中，容器中对象数量与位置保持不变。如果待追加的对象已存在于同一场景中的其他父节点中，则会先从原父节点中移除，再插入到当前容器。待追加的对象与容器必须属于同一场景，否则该操作无效。
  
 系统能力： SystemCapability.ArkUi.Graphics3D
  
@@ -200,7 +200,7 @@ function append(): void {
 
 insertAfter(item: T, sibling: T | null): void
  
-在兄弟节点后面插入对象。如果插入的对象已存在于容器中，容器会先移除该对象再插入，因此数量不会增加。
+在兄弟节点后面插入对象。如果待插入的对象已存在于当前容器中，容器中对象数量与位置保持不变。如果待插入的对象已存在于同一场景中的其他父节点中，则会先从原父节点中移除，再插入到当前容器。待插入的对象与容器必须属于同一场景，否则该操作无效。
  
 系统能力： SystemCapability.ArkUi.Graphics3D
  
@@ -588,17 +588,11 @@ function printNodeTreeInRelativePath(node: Node | null): void {
 
  | 名称  | 类型  | 只读  | 可选  | 说明 
   
- | innerAngle23+  | number  | 否  | 是  | 从聚光灯中心到开始衰减的角度，对应圆锥的半顶角，在这个圆锥体内光强不随角度衰减。单位为弧度（rad），默认值为0。设置的值必须大于等于0，小于等于outerAngle。 
+ | innerAngle23+  | number  | 否  | 是  | 从聚光灯中心到开始衰减的角度，对应圆锥的半顶角，在这个圆锥体内光强不随角度衰减。单位为弧度（rad），默认值为0。有效取值范围为[0, outerAngle]。当设置值小于0时，生效值为0；当设置值大于outerAngle时，生效值为outerAngle。 
  
- | outerAngle23+  | number  | 否  | 是  | 从聚光灯中心到衰减结束的角度，对应圆锥的半顶角，在这个圆锥体外不再有光强度。单位为弧度（rad），默认值为PI/4。设置的值必须大于等于innerAngle，小于等于PI/2。 
+ | outerAngle23+  | number  | 否  | 是  | 从聚光灯中心到衰减结束的角度，对应圆锥的半顶角，在这个圆锥体外不再有光强度。单位为弧度（rad），默认值为PI/4。有效取值范围为[innerAngle, PI/2]。当设置值大于PI/2时，生效值为PI/2；当设置值小于innerAngle时，生效值为innerAngle。 
   
  
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/x0TdWcooSaCie6KrbSlJOw/caution_3.0-zh-cn.png) 
- 
-用户需要保证设置的innerAngle与outerAngle值是合理的。当outerAngle设置的值大于PI/2时，内部会强制其等于PI/2。当outerAngle设置的值小于innerAngle时，内部会强制其等于innerAngle。
-  
-
  
   
 []()[]()

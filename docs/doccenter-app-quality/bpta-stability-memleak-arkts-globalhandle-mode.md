@@ -3,13 +3,13 @@
 []()[]()  
 # GlobalHandle类型内存泄漏故障模式说明
  
-
+ 
 []()[]()
 #### 概述
 
 本文旨在指导HarmonyOS应用开发者定位GlobalHandle类型的ArkTS内存泄漏问题。若泄漏对象的根节点为GlobalHandleRoot类型，即可确认为此类泄漏问题。
  
- 
+  
 []()[]()
 #### 根因描述
 
@@ -25,7 +25,7 @@ GlobalHandle的核心作用是延长ArkTS对象的生命周期，确保GC在主�
 - 封装与上下文传递：通过napi_wrap()将ArkTS对象与本地资源（如文件句柄、网络连接）绑定，使Native代码能通过该引用反向操作对应的ArkTS对象。
 
  
- 
+  
 []()[]()
 #### 典型泄漏场景
 
@@ -39,15 +39,14 @@ GlobalHandle内存泄漏通常发生在创建了GlobalHandle但未能适时释�
 - 封装对象未被正确析构：使用napi_wrap()关联ArkTS对象与本地资源后，当GC回收ArkTS对象时，会触发析构回调。若在此回调中未使用napi_remove_wrap()释放对应的全局句柄，将造成泄漏。
 
  
- 
+  
 []()[]()
 #### GlobalHandle问题分析思路
 
- 
+  
 []()[]()
 #### [h2]分析步骤
 
- 
 当应用触发ArkTS OOM故障导致崩溃，或其他内存泄漏问题时，开发者可按以下步骤分析：
  
 
@@ -60,10 +59,10 @@ GlobalHandle内存泄漏通常发生在创建了GlobalHandle但未能适时释�
 - 追溯业务代码：根据工具检测结果，结合代码确认全局句柄创建未释放的位置，并使用对应的释放接口修复。
 
  
+  
 []()[]()
 #### [h2]常见场景
 
- 
 常见接口错误使用GlobalHandle的场景：
  
 
@@ -78,20 +77,20 @@ GlobalHandle内存泄漏通常发生在创建了GlobalHandle但未能适时释�
 - [setInterval()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-timer#setinterval)创建的定时器持有了ArkTS对象，但未调用[clearInterval()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-timer#clearinterval)删除定时器，且底层全局句柄持有该定时器。
 
  
+  
 []()[]()
 #### [h2]关键字
 
 GlobalHandleRoot：C++代码为了长期保留ArkTS对象引用创建了持久化句柄GlobalHandle。在Heap Snapshot快照中，该类句柄持有的根节点归入GlobalHandleRoot，开发者可据此确认泄漏对象问题类型。
  
- 
+  
 []()[]()
 #### 开发态故障案例分析思路
 
- 
+  
 []()[]()
 #### [h2]GlobalHandle持有ArkTS对象泄漏案例
 
- 
 问题现象
  
 开发者单击应用“GlobalHandle memory leak”按钮四次，第四次单击按钮时剩余内存不足申请内存失败，触发应用进程OOM闪退，系统生成jscrash日志和rawheap二进制快照文件。
@@ -100,9 +99,9 @@ GlobalHandleRoot：C++代码为了长期保留ArkTS对象引用创建了持久�
  
 代码中GlobalHandle()函数申请100MB的数组对象，箭头函数使用该数组对象，并传入自定义Native接口create_but_no_delreference()。箭头函数传入Native接口后，napi_create_reference()创建的GlobalHandle持有传入的函数对象未释放，该函数对象即为GlobalHandleRoot。示例如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/PiYp5ZgrQ2-Lo44Hx3dE4w/zh-cn_image_0000002729464441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/lyT2J-kWS-a2eFkqlev9Lg/zh-cn_image_0000002835662863.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-DeYjQc2Sz6QexFiInKbXg/zh-cn_image_0000002699865070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Bu8jBIwiTSull6imSNFwXQ/zh-cn_image_0000002835942865.png)
  
 问题分析思路
  
@@ -112,11 +111,11 @@ GlobalHandleRoot：C++代码为了长期保留ArkTS对象引用创建了持久�
  
 3. 参考[运维态内存泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkts-memory-leaks-overview#section1289738624)，发现内存快照中有三个内存占用100MB的array对象，在内存快照中占用了最多的内存。查看array对象的根节点为匿名函数，根节点类型为GlobalHandleRoot，说明是GlobalHandle持有导致泄漏。内存快照如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MJxsM6-2RWC3DA9Q43lhoQ/zh-cn_image_0000002729584401.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/0ncLNqrCRBmU9MacV6-7Pw/zh-cn_image_0000002807502872.png)
  
 4. 使用[Handle泄漏检测工具使用方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkts-memory-leaks-overview#section1943877608)进行进一步分析，找到对应创建GlobalHandle引用的调用栈。检测工具获取的调用栈如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/j_rgxRCrS7i5TfPl6POZrg/zh-cn_image_0000002699705182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ciYNpb95QnWvjkrt8WGD7A/zh-cn_image_0000002807782864.png)
  
 5. 分析调用栈可知泄漏对象创建路径，结合业务代码分析是否存在内存泄漏场景。查看该调用栈，发现开发者没有调用napi_delete_reference()合理管控napi_ref的生命周期导致内存泄漏。
  
@@ -128,6 +127,6 @@ napi_create_reference()创建的引用关联，没有调用napi_delete_reference
  
 开发者使用napi_create_reference()创建对ArkTS对象的引用后，应及时使用napi_delete_reference()删除相关引用，避免内存泄漏。本次泄漏示例中，开发者可在Native接口create_but_no_delreference()结束前使用napi_delete_reference()释放strongRef来解决本次泄漏问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/3-aMtsYXSn6TGQdTPdzlJQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/lzjOnDNkQVarQ8dUkn_eAg/note_3.0-zh-cn.png) 
+ 
 使用GlobalHandle的关键在于成对管理和明确的生命周期。每一次napi_create_reference()都必须对应一个明确的napi_delete_reference()调用点，通常放置在相关的销毁、取消或结束逻辑中。

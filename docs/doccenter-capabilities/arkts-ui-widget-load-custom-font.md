@@ -58,7 +58,7 @@ struct loadFontSyncCard {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/KrLSSTDcRPir0XOIr6fRkg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/oGTHMngwTRyURUOWd3QenQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -76,4 +76,4 @@ struct loadFontSyncCard {
      []()[]()     
 #### [h2]运行结果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/fg7638vkRsiN0ylVhiDgHg/zh-cn_image_0000002821837147.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/qyyyX0dUTAWK6D-a7iImzw/zh-cn_image_0000002805985620.gif)

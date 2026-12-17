@@ -23,13 +23,13 @@ DevEco Studio的Profiler工具中已集成智慧调优能力，支持通过自�
 - 首次使用请先根据界面提示完成CodeGenie授权登录。当前支持如下两种开启方式：
 
 
-方式一：若Launch、Frame、Allocation、Snapshot模板已录制完成，点击Session窗口中该条会话上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/nHTDzKqUQ4mdBXDPKds9Og/zh-cn_image_0000002779566690.png)图标，即可开始智慧调优分析。录制方法具体请参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)。
+方式一：若Launch、Frame、Allocation、Snapshot模板已录制完成，点击Session窗口中该条会话上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/PDc2Z928RROnFmI1eSKfmA/zh-cn_image_0000002821742665.png)图标，即可开始智慧调优分析。录制方法具体请参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zmKNJT3AQHWp-1o8f4uz6w/zh-cn_image_0000002808766273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/u7sTOPGCSraMjGna1_tyIg/zh-cn_image_0000002821742661.png)
  
 方式二：切换至Assistant窗口，点击Create Session开始录制调优任务；或点击Open File按钮导入已有的调优数据文件，当前支持导入的文件类型包括.insight、.heapsnapshot、.rawheap。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/MxKOi3-1Sjydbh_OmFS0Lg/zh-cn_image_0000002808766279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Wxbv5d3xRAKmzCi6373HWQ/zh-cn_image_0000002792862756.png)
  
 
 
@@ -37,11 +37,11 @@ DevEco Studio的Profiler工具中已集成智慧调优能力，支持通过自�
 - 对于方式二，在Assistant页面，点击Create Session按钮，从Launch、Frame、Snapshot、Allocation中选择一个分析模板。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/aEZvIxS9TcWmhIYEH3qGSA/zh-cn_image_0000002779566696.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/xNNLlzR3Q3aMf_r6LrQ7fA/zh-cn_image_0000002793022728.png)
  
 使用Snapshot模板对堆快照问题进行分析时，支持在对话框中选择单个Snapshot分析，或选择两个Snapshot进行对比分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ZMzqF3n-SZGr_mfU8bIS0A/zh-cn_image_0000002779566694.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/mg4mvM21Q2Op5IF0li1zjQ/zh-cn_image_0000002792862760.png)
  
 
 
@@ -49,7 +49,7 @@ DevEco Studio的Profiler工具中已集成智慧调优能力，支持通过自�
 - 以Allocation为例，录制新的调优任务或导入本地已有的调优数据模板文件。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ER-Ow9NnSLS1cFUjuf5lbg/zh-cn_image_0000002779406714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/K5qaAycxRrWqsako3U9Jfg/zh-cn_image_0000002792862766.png)
  
 
 
@@ -57,7 +57,7 @@ DevEco Studio的Profiler工具中已集成智慧调优能力，支持通过自�
 - 等待AI完成初步分析。左键点击高亮的泳道名称，点击Analyze进一步分析该阶段的具体内存信息，点击View Lane在右侧查看具体的泳道信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/L4wwH6MtQGuZx9NsQg636A/zh-cn_image_0000002779406718.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/3IK8sH0tQRqtsTHdTwkc_w/zh-cn_image_0000002792862754.png)
  
 
 
@@ -65,4 +65,4 @@ DevEco Studio的Profiler工具中已集成智慧调优能力，支持通过自�
 - 点击Analyze后，逐步深入挖掘当前异常场景，找到影响性能的可能原因。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/-BiR4GAbQVCvtF0PRfu9RQ/zh-cn_image_0000002779406722.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/EGpbSNZGT6u_BG5a4OibGQ/zh-cn_image_0000002793022730.png)

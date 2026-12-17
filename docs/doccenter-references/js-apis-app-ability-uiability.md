@@ -6,7 +6,7 @@
     
 UIAbility是包含UI界面的应用组件，继承自[Ability](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-ability)，提供UIAbility组件创建、销毁、前后台切换等[生命周期](#uiability生命周期状态)回调，同时也具备[后台通信能力](#后台通信能力)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rzOlAqiPTMmFjNiru1OO_A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/yXiNmwz-R2GKtYICIkNA3Q/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9 开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -21,7 +21,7 @@ UIAbility是包含UI界面的应用组件，继承自[Ability](https://developer
      
 图1 UIAbility生命周期状态
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/iUMJDBzaTSCslKsL4uqEkQ/zh-cn_image_0000002793038542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/P3G_okUxQSOHFuSaQGsXdg/zh-cn_image_0000002834386661.png)
      
       
 - Create：表示UIAbility实例已创建。系统会在该状态下触发其[onCreate](#oncreate)回调函数，开发者可以在[onCreate](#oncreate)中执行初始化操作。
@@ -41,7 +41,7 @@ UIAbility是包含UI界面的应用组件，继承自[Ability](https://developer
      
 图2 Call调用示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/po2xku47Sk-eXNtjAlQOiw/zh-cn_image_0000002792876104.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/A3bYN1K7Rj-BauJwm8019A/zh-cn_image_0000002834384173.png)
      
       
 -        
@@ -267,7 +267,7 @@ onWindowStageRestore(windowStage: window.WindowStage): void
      
 当UIAbility跨端迁移时，目标端UIAbility恢复页面栈时回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/q3AJ-YTIS1e-cIqLFop5Iw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/XnTRya4gSZGz8wh6wXTXSQ/note_3.0-zh-cn.png)       
        
 在应用迁移启动时，无论是[冷启动](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-intra-device-interaction#目标uiability冷启动)还是[热启动](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-intra-device-interaction#目标uiability热启动)，都会在执行完[onCreate()](#oncreate)/[onNewWant()](#onnewwant)后，触发onWindowStageRestore()生命周期函数，不执行onWindowStageCreate()生命周期函数。
       
@@ -311,7 +311,7 @@ onDestroy(): void | Promise<void>
      
 使用同步回调或Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Rv0Yz28hQtWngWO5kVGung/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/LxUMO1WSSA-zQQM15PYB5g/note_3.0-zh-cn.png)       
        
         
 - 在执行完onDestroy生命周期回调后，应用可能会退出，从而导致其中的异步函数（比如异步写入数据库）未能正确执行。在此情况下，推荐使用Promise异步回调。
@@ -630,7 +630,7 @@ onContinue(wantParam: Record<string, Object>): AbilityConstant.OnContinueResult 
      
 当UIAbility准备跨端迁移时触发，可以保存待迁移的业务数据。支持同步返回和使用Promise异步调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/A8AkkJvNSaeaFE6gYwDbcA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/L5JjzgUsQhyT_Yk641NnnA/note_3.0-zh-cn.png)       
        
 对于API version 18之前的版本，仅支持同步调用；API version 18及后续版本，支持Promise异步调用。
       
@@ -807,7 +807,7 @@ onSaveState(reason: AbilityConstant.StateType, wantParam: Record<string, Object>
      
 该接口需要与[appRecovery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-apprecovery)配合使用。如果应用已使能故障恢复功能（即[enableAppRecovery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-apprecovery#apprecoveryenableapprecovery)接口中的saveOccasion参数设置为SAVE_WHEN_ERROR），当应用出现故障时，系统将触发该回调来保存UIAbility的数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/FORi55MrQ22i7iDNPgQV4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/brUsdidvRGm8IoDZ3B0B0Q/note_3.0-zh-cn.png)       
        
 从API version 20开始，当[onSaveStateAsync](#onsavestateasync20)实现时，本回调函数将不执行。
       
@@ -946,7 +946,7 @@ onPrepareToTerminate(): boolean
      
 在UIAbility即将关闭前（例如用户通过点击应用窗口右上角的关闭按钮、或者通过Dock栏/托盘右键退出应用时），系统会触发该回调，用于在UIAbility正式关闭前执行其他操作。开发者可以在该回调中返回true阻拦此次关闭，然后在合适时机主动调用[terminateSelf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)接口关闭。例如，询问用户是否确认关闭UIAbility，再主动销毁UIAbility。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/1h2Fxry4R9S2sSHqc_2YVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/jRxmDr3XTmeiC8QWb6gqHw/note_3.0-zh-cn.png)       
        
         
 - 从API version 15开始，当[UIAbility.onPrepareToTerminateAsync](#onpreparetoterminateasync15)实现时，本回调函数将不执行。当[AbilityStage.onPrepareTerminationAsync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitystage#onprepareterminationasync15)或[AbilityStage.onPrepareTermination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitystage#onpreparetermination15)实现时，在dock栏或系统托盘处右键点击关闭，本回调函数将不执行。
@@ -1017,7 +1017,7 @@ onPrepareToTerminateAsync(): Promise<boolean>
      
 开发者可以在该回调中返回true阻拦此次关闭，然后在合适时机主动调用[terminateSelf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)接口关闭。例如，询问用户是否确认关闭UIAbility，再主动销毁UIAbility。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/FZMbD_tkT8-fIsFGOYOp4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/2KInji72RJWdRUau4hjePA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1122,7 +1122,7 @@ onCollaborate(wantParam: Record<string, Object>): AbilityConstant.CollaborateRes
      
 UIAbility生命周期回调，在多设备协同场景下，协同方应用在被拉起的过程中返回是否接受协同。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/lafka9DBTV2Ltey2ugRg1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/3wNVxMtFSCSISdhalWFfSQ/note_3.0-zh-cn.png)       
        
         
 - 该生命周期回调不支持[specified启动模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-launch-type#specified启动模式)。

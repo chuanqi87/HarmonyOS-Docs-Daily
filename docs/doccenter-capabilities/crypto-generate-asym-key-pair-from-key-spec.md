@@ -29,15 +29,15 @@ RSAPubKeySpec是AsyKeySpec的子类。通过参数algName指定算法'RSA'；指
       
       
 -        
-调用[cryptoFramework.createAsyKeyGeneratorBySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygeneratorbyspec10)，将RSAPubKeySpec对象传入，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
+调用[cryptoFramework.createAsyKeyGeneratorBySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygeneratorbyspec10)，将RSAPubKeySpec对象传入，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
       
       
 -        
-调用[AsyKeyGeneratorBySpec.generatePubKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatepubkey10)，获得指定的公钥（PubKey）。
+调用[AsyKeyGeneratorBySpec.generatePubKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatepubkey10)，获得指定的公钥（PubKey）。
       
       
 -        
-调用[PubKey.getAsyKeySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getasykeyspec10)，获取模数n和公钥pk（即公钥指数e）。
+调用[PubKey.getAsyKeySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getasykeyspec10)，获取模数n和公钥pk（即公钥指数e）。
       
      
      
@@ -47,6 +47,7 @@ RSAPubKeySpec是AsyKeySpec的子类。通过参数algName指定算法'RSA'；指
        
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 // RSA公钥密钥参数生成函数
 function genRsaPubKeySpec(nIn: bigint, eIn: bigint): cryptoFramework.RSAPubKeySpec {
@@ -97,31 +98,38 @@ function compareRsaPubKeyBySpec(rsaKeySpec: cryptoFramework.RSAPubKeySpec, n: bi
 }
 
 // 根据RSA公钥规格生成RSA公钥，获取密钥规格，并与预期值进行比较
-function rsaUsePubKeySpecGetCallback() {
-  let rsaPubKeySpec = genRsa2048PubKeySpec();
-  let rsaGeneratorSpec = cryptoFramework.createAsyKeyGeneratorBySpec(rsaPubKeySpec);
-  rsaGeneratorSpec.generatePubKey((error, key) => {
-    if (error) {
-      console.error('generate pubKey failed, ' + 'error code: ' + error.code + 'error message' + error.message);
-    }
-    let pubKey = key;
-    let nBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_N_BN);
-    let eBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_PK_BN);
-    if (compareRsaPubKeyBySpec(rsaPubKeySpec, nBN, eBN) != true) {
-      console.error('error pub key big number');
-    } else {
-      console.info('n, e in the pubKey are same as the spec.');
-    }
+function rsaUsePubKeySpecGetCallback(): Promise<void> {
+  return new Promise<void>((resolve, reject) => {
+    let rsaPubKeySpec = genRsa2048PubKeySpec();
+    let rsaGeneratorSpec = cryptoFramework.createAsyKeyGeneratorBySpec(rsaPubKeySpec);
+    rsaGeneratorSpec.generatePubKey((error, key) => {
+      if (error) {
+        let e: BusinessError = error as BusinessError;
+        console.error(`generate pubKey failed: errCode: ${e.code}, message: ${e.message}`);
+        // ...
+        return;
+      }
+      let pubKey = key;
+      let nBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_N_BN);
+      let eBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_PK_BN);
+      if (compareRsaPubKeyBySpec(rsaPubKeySpec, nBN, eBN) != true) {
+        console.error('error pub key big number');
+      } else {
+        console.info('n, e in the pubKey are same as the spec.');
+      }
+      resolve();
+    });
   });
 }
 ```
       
       
 -        
-同步返回结果（调用方法[generatePubKeySync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatepubkeysync12)）：
+同步返回结果（调用方法[generatePubKeySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatepubkeysync12)）：
        
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 // RSA公钥密钥参数生成函数
 function genRsaPubKeySpec(nIn: bigint, eIn: bigint): cryptoFramework.RSAPubKeySpec {
@@ -173,23 +181,28 @@ function compareRsaPubKeyBySpec(rsaKeySpec: cryptoFramework.RSAPubKeySpec, n: bi
 
 // 根据RSA公钥规格生成RSA公钥，获取密钥规格，并与预期值进行比较
 function rsaUsePubKeySpecGetSync() {
-  let rsaPubKeySpec = genRsa2048PubKeySpec();
-  let rsaGeneratorSpec = cryptoFramework.createAsyKeyGeneratorBySpec(rsaPubKeySpec);
+
   try {
+    let rsaPubKeySpec = genRsa2048PubKeySpec();
+    let rsaGeneratorSpec = cryptoFramework.createAsyKeyGeneratorBySpec(rsaPubKeySpec);
     let pubKey = rsaGeneratorSpec.generatePubKeySync();
     if (pubKey != null) {
       let nBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_N_BN);
       let eBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_PK_BN);
       if (compareRsaPubKeyBySpec(rsaPubKeySpec, nBN, eBN) != true) {
         console.error('error pub key big number');
+        // ...
       } else {
         console.info('n, e in the pubKey are same as the spec.');
       }
     } else {
       console.error('get pub key result: fail!');
+      // ...
     }
-  } catch (e) {
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
     console.error(`get pub key result failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -212,15 +225,15 @@ ECCCommonParamsSpec是AsyKeySpec的子类。需要通过参数algName指定算�
       
       
 -        
-调用[cryptoFramework.createAsyKeyGeneratorBySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygeneratorbyspec10)，将ECCCommonParamsSpec对象传入，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
+调用[cryptoFramework.createAsyKeyGeneratorBySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygeneratorbyspec10)，将ECCCommonParamsSpec对象传入，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
       
       
 -        
-调用[AsyKeyGeneratorBySpec.generateKeyPair](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair10)，得到随机生成的密钥对（KeyPair）。
+调用[AsyKeyGeneratorBySpec.generateKeyPair()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair10)，得到随机生成的密钥对（KeyPair）。
       
       
 -        
-分别传入密钥对中的私钥和公钥，调用[PriKey.getAsyKeySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getasykeyspec10-1)、[PubKey.getAsyKeySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getasykeyspec10)，获取ECC算法中私钥和公钥的各种密钥参数。
+分别传入密钥对中的私钥和公钥，调用[PriKey.getAsyKeySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getasykeyspec10-1)、[PubKey.getAsyKeySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getasykeyspec10)，获取ECC算法中私钥和公钥的各种密钥参数。
       
      
      
@@ -311,32 +324,29 @@ function showEccSpecDetailInfo(key: cryptoFramework.PubKey | cryptoFramework.Pri
 }
 
 // 根据EccCommonSpec实例生成ECC密钥对，获取密钥规格
-function testEccUseCommKeySpecGet() {
+async function testEccUseCommKeySpecGet() {
   try {
     let commKeySpec = genEccCommonSpec(); // 使用参数属性，构造ECC公私钥公共密钥参数对象
     let generatorBySpec = cryptoFramework.createAsyKeyGeneratorBySpec(commKeySpec); // 使用密钥参数对象创建生成器
-    let keyPairPromise = generatorBySpec.generateKeyPair(); // 生成ECC密钥对。
-    keyPairPromise.then(keyPair => { // 使用生成器创建ECC密钥对
-      showEccSpecDetailInfo(keyPair.priKey, 'priKey'); // 对私钥获取相关密钥参数属性
-      showEccSpecDetailInfo(keyPair.pubKey, 'pubKey'); // 对公钥获取相关密钥参数属性
-    }).catch((error: BusinessError) => {
-      // 逻辑错误等异步异常在此捕获
-      console.error(`generateComm failed: errCode: ${error.code}, message: ${error.message}`);
-    })
-  } catch (error) {
-    // 参数错误等同步异常在此捕获
-    let e: BusinessError = error as BusinessError;
+    let keyPair = await generatorBySpec.generateKeyPair(); // 生成ECC密钥对。
+    showEccSpecDetailInfo(keyPair.priKey, 'priKey'); // 对私钥获取相关密钥参数属性
+    showEccSpecDetailInfo(keyPair.pubKey, 'pubKey'); // 对公钥获取相关密钥参数属性
+  } catch (err) {
+    // 参数错误等同步异常、逻辑错误等异步异常均在此捕获
+    let e: BusinessError = err as BusinessError;
     console.error(`ecc comm spec failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
       
       
 -        
-同步返回结果（调用方法[generateKeyPairSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypairsync12)）：
+同步返回结果（调用方法[generateKeyPairSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypairsync12)）：
        
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 function showBigIntInfo(bnName: string, bnValue: bigint | string | number) {
   if (typeof bnValue === 'string') {
@@ -409,7 +419,8 @@ function showEccSpecDetailInfo(key: cryptoFramework.PubKey | cryptoFramework.Pri
       let pkY = key.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.ECC_PK_Y_BN);
       showBigIntInfo('--- pkY', pkY);
     }
-  } catch (e) {
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
     console.error(`getAsyKeySpec failed: errCode: ${e.code}, message: ${e.message}`);
   }
 }
@@ -425,10 +436,13 @@ function testEccUseCommKeySpecGetSync() {
       showEccSpecDetailInfo(keyPair.pubKey, 'pubKey'); // 对公钥获取相关密钥参数属性
     } else {
       console.error('get key pair result: fail!');
+      // ...
     }
-  } catch (e) {
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
     // 逻辑错误等异常在此捕获
     console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -443,7 +457,7 @@ function testEccUseCommKeySpecGetSync() {
      
       
 -        
-构造[ECCCommonParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#ecccommonparamsspec10)对象，用于指定非对称公共密钥参数。根据[genECCCommonParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#genecccommonparamsspec11)接口传入相应的NID字符串名称生成相应的非对称公共密钥参数。
+构造[ECCCommonParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#ecccommonparamsspec10)对象，用于指定非对称公共密钥参数。根据[genECCCommonParamsSpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#genecccommonparamsspec11)接口传入相应的NID字符串名称生成相应的非对称公共密钥参数。
        
 使用密钥参数生成密钥时，bigint类型参数需采用大端字节序输入，且值应为正数以满足数学运算要求。
       
@@ -453,15 +467,15 @@ function testEccUseCommKeySpecGetSync() {
       
       
 -        
-调用[cryptoFramework.createAsyKeyGeneratorBySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygeneratorbyspec10)，将ECCKeyPairSpec对象传入，创建非对称密钥生成器。
+调用[cryptoFramework.createAsyKeyGeneratorBySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygeneratorbyspec10)，将ECCKeyPairSpec对象传入，创建非对称密钥生成器。
       
       
 -        
-调用[AsyKeyGeneratorBySpec.generateKeyPair](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair10)，得到各项数据与密钥参数一致的密钥对（KeyPair）。
+调用[AsyKeyGeneratorBySpec.generateKeyPair()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair10)，得到各项数据与密钥参数一致的密钥对（KeyPair）。
       
       
 -        
-调用[PriKey.getAsyKeySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getasykeyspec10-1)，获取SM2算法中椭圆曲线参数。
+调用[PriKey.getAsyKeySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getasykeyspec10-1)，获取SM2算法中椭圆曲线参数。
       
      
      
@@ -498,16 +512,18 @@ async function sm2Test() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
       
       
 -        
-同步返回结果（调用方法[generateKeyPairSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypairsync12)）：
+同步返回结果（调用方法[generateKeyPairSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypairsync12)）：
        
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 function genSM2KeyPairSpec() {
   let sm2CommonParamsSpec = cryptoFramework.ECCKeyUtil.genECCCommonParamsSpec('NID_sm2');
@@ -534,9 +550,12 @@ function sm2TestSync() {
       console.info('ECC_CURVE_NAME_STR: ' + sm2CurveName); // NID_sm2
     } else {
       console.error('get key pair result: fail!');
+      // ...
     }
-  } catch (e) {
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
     console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

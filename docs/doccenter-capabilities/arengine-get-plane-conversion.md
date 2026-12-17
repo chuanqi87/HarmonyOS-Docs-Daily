@@ -8,8 +8,8 @@ AR Engine可以检测环境中的水平和竖直平面（如地面、墙面等�
  
 图1 平面检测示意图（左图为水平平面，右图为竖直平面）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/m8XlzU05Sa2m10-abrsh-w/zh-cn_image_0000002821757609.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/6jnqvg1OQoiJle-X-zJH6Q/zh-cn_image_0000002806146024.jpg)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/hr6NiwbgTWSXKlrdfKSgaw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/4hsXaXKtSTGGM255Zc2ODA/note_3.0-zh-cn.png) 
  
 初始化之后需要缓慢移动相机来寻找平面。

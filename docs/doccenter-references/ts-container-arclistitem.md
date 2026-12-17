@@ -6,7 +6,7 @@
     
 用于展示弧形列表的子组件，必须配合[ArcList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-arclist)使用。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Td0ygCp2Sxq0Vg8nphM6IQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/AGReQKlITdWDvDUZ3QHtxw/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 18开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -23,7 +23,7 @@
      []()[]()     
 #### 导入模块
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/v55O2CB2S7-6_-T58mQaZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/9_45pqPqRQKFY31lAalzLA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -181,4 +181,4 @@ struct ArcListItemExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/rqkeEkwAQyOXMXlfCzm3sA/zh-cn_image_0000002793038822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/CF1-fQhwRdeu24SxedejEg/zh-cn_image_0000002834386937.png)

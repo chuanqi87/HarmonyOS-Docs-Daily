@@ -8,7 +8,7 @@ MindSpore Lite是一个轻量化、高性能的端侧AI引擎，提供了标准�
  
 本模块主要介绍MindSpore Lite AI引擎支持模型端侧推理/训练的相关能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/b1cfZaTTR_WiopnNt_Pm3g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/GAPStQZpSdiYP2w2-psdQg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -1891,7 +1891,7 @@ globalContext.getApplicationContext()
 
  | 名称  | 值  | 说明 
   
- | DEFAULT_FORMAT  | -1  | 未知数据排布方式。 
+ | DEFAULT_FORMAT  | -1  | 默认数据排布方式。 
  
  | NCHW  | 0  | 数据排布方式为NCHW。 
  

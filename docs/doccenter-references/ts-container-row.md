@@ -6,7 +6,7 @@
 
 沿水平方向布局的容器，支持设置子组件间距、对齐方式，适用于需要横向排列多个子组件的场景，如工具栏、标签栏、按钮组等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/yUEZf8PbTbSz3UkFIuOUAA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/_53R7wZQQi-fi5zietK0MQ/note_3.0-zh-cn.png) 
  
  该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -31,7 +31,7 @@ Row(options?: RowOptions)
  
 创建横向线性布局容器，可设置子组件间距。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/PW-sDtbZTeOe4HsSWjb__w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/pR95yIAZQkuJnZbaF18Ypg/note_3.0-zh-cn.png) 
  
  在复杂界面中使用多组件嵌套时，若布局组件的嵌套层数过深或嵌套的组件数量过多，将会产生额外开销。建议通过移除冗余节点、利用布局边界减少布局计算、合理采用渲染控制语法及布局组件方法来优化性能。最佳实践请参考[布局优化指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-optimization-guidance)。
   
@@ -67,7 +67,7 @@ Row(options?: RowOptions | RowOptionsV2)
  
 创建横向线性布局容器，可设置子组件间距。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/X5zVfUdTTXSORbdayiKG4w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/J8OggNVVT3mak2ZgCzq2Gw/note_3.0-zh-cn.png) 
  
  在复杂界面中使用多组件嵌套时，若布局组件的嵌套层数过深或嵌套的组件数量过多，将会产生额外开销。建议通过移除冗余节点、利用布局边界减少布局计算、合理采用渲染控制语法及布局组件方法来优化性能。最佳实践请参考[布局优化指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-optimization-guidance)。
   
@@ -101,7 +101,7 @@ Row(options?: RowOptions | RowOptionsV2)
 
 设置Row组件的子组件间距属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ocTiypduQ0KQWZKSs7kR6Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/9XFI6hDYQH2-0MMAMz_wMA/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -243,7 +243,7 @@ justifyContent(value: FlexAlign)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/7NLtDcj6Q2KvrJemdu8mgw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/z7GEQzKkQOyzwPlA7WPviA/note_3.0-zh-cn.png) 
  
  Row布局时若子组件不设置[flexShrink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-flex-layout#flexshrink)则默认不会压缩子组件，即所有子组件主轴大小累加可超过容器主轴，此时FlexAlign.Center和FlexAlign.End的对齐行为会发生变化，子组件起始位置将与FlexAlign.Start一致。
   
@@ -279,7 +279,7 @@ reverse(isReversed: Optional<boolean>)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/-sVIG2KQT_6GBcT-rshwdg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/qy9zCnAdR_KZU-HpNas7Vg/note_3.0-zh-cn.png) 
  
  若未设置reverse属性，主轴方向不反转；若设置了reverse属性，且参数值为undefined，则视为默认值true，主轴方向反转；若参数值为false，主轴方向不反转。
  
@@ -371,7 +371,7 @@ struct RowExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/IcFroCTfSlOhNJMB26Y3lQ/zh-cn_image_0000002821758725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/VoDFMhynQ9qQ5P6ZVn5m3w/zh-cn_image_0000002806147148.png)
  
   
 []()[]()
@@ -403,4 +403,4 @@ struct RowReverseSample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/g8dfjZayS1OaEgOG1wD-HQ/zh-cn_image_0000002793038792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ujIYOcz7TTSep5Cly8aGxg/zh-cn_image_0000002834386909.png)

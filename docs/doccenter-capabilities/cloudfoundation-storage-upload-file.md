@@ -4,9 +4,9 @@
 # 上传指定文件至云侧
    
     
-开发者可以快速将本地设备上的文件上传至云侧，上传完后，可以前往AppGallery Connect的“云存储”页面，查看上传的文档内容。
+开发者可以快速将本地设备上的文件上传至云侧，上传完后，可以前往HarmonyOS 开发者中心的“云存储”页面，查看上传的文档内容。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/4xn6Q5d5SOOvIiELkjg9Aw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/dTW1Do6oQSG-5zCpfDykYQ/note_3.0-zh-cn.png)      
       
 上传的单个文件大小不得超过1GB。
      
@@ -54,7 +54,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 -          
 将待上传的文件复制到[context.cacheDir](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-context#属性)目录下。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/oNtM5FdyTZWR6auBwu-2IA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/0Ucl_hjzSgKk08ZGo7xbIQ/note_3.0-zh-cn.png)           
            
 由于StorageBucket.uploadFile接口传入参数localPath只能设置为context.cacheDir目录下的文件路径，所以上传前需要先将文件复制到context.cacheDir目录下。
           
@@ -137,6 +137,6 @@ photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessH
 })
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/lZHy0S3LQme5eHH-ii2pmw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/jEI97WuDT3iYAQoK7Y0PsA/note_3.0-zh-cn.png)         
          
-上传完成，可以登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择项目，进入“云存储”界面查看文件列表。
+上传完成，可以登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，选择项目，进入“云存储”界面查看文件列表。

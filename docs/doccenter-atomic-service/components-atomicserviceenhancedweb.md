@@ -6,7 +6,7 @@
 
 为开发者提供满足定制化诉求的Web高阶组件，屏蔽ArkWeb组件中无需关注的接口，并提供JS扩展能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/tR58pmOCSkqaTAIlkDxCCw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/CAZsYBmVTnyzuM93iXW1Lw/note_3.0-zh-cn.png) 
  
 示例效果请以真机运行为准，当前DevEco Studio预览器不支持。
   
@@ -153,7 +153,7 @@ AtomicServiceEnhancedWeb({
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/clvzSOGLTPqMvR5kTWZ2JA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yo7ta5MVROSOkTxKM9yc-w/caution_3.0-zh-cn.png) 
  
 expandSafeAreaTypes、expandSafeAreaEdges这两个参数需要组合使用，单个参数使用无法生效。
   
@@ -245,7 +245,7 @@ setCustomUserAgent(userAgent: string): void
  
 不建议将User-Agent设置在onLoadIntercept回调事件中，会概率性出现设置失败。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/8s6hnI13Sg-yTyH1h-vtxg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ngMFhcJ7TlC-cFbuP5gLmg/note_3.0-zh-cn.png) 
  
 当Web组件src设置了url，且未在onControllerAttached回调事件中设置User-Agent。再调用setCustomUserAgent方法时，可能会出现加载的页面与实际设置User-Agent不符的异常现象。
   
@@ -887,7 +887,7 @@ back(options: object): void
  
 参数：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/8tt53lI5Qh2qoyvJNiWYOw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/wZXKsLPJQ8i342Q1D7aCRA/note_3.0-zh-cn.png) 
  
 url、index、delta三个参数只有一个参数生效，优先级为：url > index > delta，都不传则返回上一页面。
   
@@ -1073,7 +1073,7 @@ pop(options: object): void
  
 参数：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/I60PvqgDShG-ylPRBxBlCg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ux3nFDNhRjW5P3LeRIFndQ/note_3.0-zh-cn.png) 
  
 name、index、delta三个参数只有一个参数生效，优先级为：name > index > delta，都不传则返回上一页面。
   
@@ -1901,7 +1901,7 @@ has.authorize(Object object): void
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/UYmeBGo1TiywApYQgSr-CQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/686D4gn-RbakCLu9_uFY9Q/caution_3.0-zh-cn.png) 
  
 在申请权限时，需要在项目的配置文件中，逐个声明需要的权限，否则将无法获取授权。配置方式请参见[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
   
@@ -3116,7 +3116,7 @@ has.getPhoneNumber({
  
 体验示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/NeJlUuXoRlO_n_J1HSfH6w/zh-cn_image_0000002796898376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/vlKf-0Y3QYKet1NmjSedpw/zh-cn_image_0000002806148560.png)
  
   
 []()[]()
@@ -3172,7 +3172,7 @@ has.getAvatarInfo({
  
 体验示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/KvQVrMSwS2On6qPyLMnWeg/zh-cn_image_0000002825418337.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/mQ4A9vPMQGmEpdCNYpsTAQ/zh-cn_image_0000002834388321.png)
  
   
 []()[]()
@@ -3240,7 +3240,7 @@ has.getInvoiceTitle({
  
 体验示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/9K0U2rlPR8qNB9mJLVcVLA/zh-cn_image_0000002825338315.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/_elkFwAxS6uIKioHb6SRLA/zh-cn_image_0000002805988628.png)
  
   
 []()[]()
@@ -3312,7 +3312,7 @@ has.getDeliveryAddress({
  
 体验示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/lnH-0zNvRYCgMqVURxwqbA/zh-cn_image_0000002797058316.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/kwNpey4vT5SLvVyet42hvA/zh-cn_image_0000002834468319.png)
  
   
 []()[]()
@@ -3371,7 +3371,7 @@ has.getServiceSubscription({
  
 体验示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/_4hqmFqsSFWY6SjNFNiHYg/zh-cn_image_0000002796898380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Zkq18qjrSJSPAKuWZeNSNw/zh-cn_image_0000002806148562.png)
  
   
 []()[]()

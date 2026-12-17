@@ -9,7 +9,7 @@
      
 OpenGTX是GPU Turbo X的开放式入口，根据游戏开发者主动提供的游戏过程中的关键信息，使能LTPO（动态帧率/刷新率）等游戏加速方案，助力游戏开发者打造高画质、高流畅、低功耗极致体验。LTPO通过动态感知游戏渲染状态、游戏场景、设备状态等关键信息，动态调整游戏的帧率/刷新率以及设备的SOC/DDR频率。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/qY7lfwnYRAS3_g6h8d_9AA/zh-cn_image_0000002792877812.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ucixO52VR2CgujLFSza6SQ/zh-cn_image_0000002805986206.png)
     
     
      []()[]()     
@@ -17,7 +17,7 @@ OpenGTX是GPU Turbo X的开放式入口，根据游戏开发者主动提供的�
      
 LTPO的主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/2xlHqqH_Rnq2A-PcxmWcOQ/zh-cn_image_0000002821837719.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/vjQPregmTtCALj65WOFWYQ/zh-cn_image_0000002834465889.png)
      
       
 -        

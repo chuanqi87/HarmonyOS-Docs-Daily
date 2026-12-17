@@ -25,7 +25,7 @@ hmdfs在分布式软总线动态组网的基础上，为网络上各个设备节
      []()[]()     
 #### 分布式文件系统架构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/wyRef7KXTfOT9rm0kZND7Q/zh-cn_image_0000002792877220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Gp0CjG6UTzyhhgSCFuWY6w/zh-cn_image_0000002834385289.png)
      
       
 -        
@@ -35,7 +35,7 @@ distributedfile_daemon：主要负责设备上线监听、通过软总线建立�
 -        
 hmdfs：实现在内核的网络文件系统，包括缓存管理、文件访问、元数据管理和冲突管理等。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/SoG0WPxCSFKYcq7Opjt3lA/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/dOAU36nMR-6OlD7mbPnFRw/caution_3.0-zh-cn.png)         
          
 [/data/storage/el2/distributedfiles/](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-sandbox-directory#应用沙箱路径和真实物理路径的对应关系) 目录下面的文件不能随意删除，详细注意事项请参考[跨设备文件共享和访问](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/file-access-across-devices)。
         
@@ -59,7 +59,7 @@ hmdfs：实现在内核的网络文件系统，包括缓存管理、文件访问
 - 如果文件在本地，则堆叠访问本地文件系统。
           
 - 如果文件在其他设备，则同步网络访问远端设备文件。           
-            ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/o-yYr1iSR1STZ_YvH8AxlQ/note_3.0-zh-cn.png)             
+            ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/uH_HiJwKQP2j0DZ8gumHdw/note_3.0-zh-cn.png)             
              
 symlink：不支持。
             

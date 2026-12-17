@@ -7,6 +7,18 @@
 以下为Windows/macOS版DevEco Code的版本说明，鸿蒙电脑版的版本说明请点击[此链接](https://gitcode.com/openharmony-sig/deveco-code/releases)查看。
  
 []()[]()
+#### 0.3.1（2026年11月）
+
+ 
+[]()[]()
+#### [h2]新增特性
+
+
+- Agent模式中新增Ask模式。
+
+ 
+ 
+[]()[]()
 #### 0.3.0（2026年10月）
 
  

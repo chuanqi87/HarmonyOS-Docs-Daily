@@ -73,7 +73,7 @@ HDF扩展驱动框架为扩展外设驱动开发，提供稳定统一的外设�
      
 图1 扩展外设驱动原理图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/JuRAVrlfTKS0iaxYWRhMrg/zh-cn_image_0000002821837395.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ori3rwPKRomRInvtyhrleA/zh-cn_image_0000002834385567.png)
     
     
      []()[]()     
@@ -83,13 +83,13 @@ HDF扩展驱动框架为扩展外设驱动开发，提供稳定统一的外设�
      
 图2 非标外设与对应扩展外设驱动应用匹配的时序图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pekxSxWhQ_mHXe7aCoNzfw/zh-cn_image_0000002821757397.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/zulHaX22QPicpQM7pKkg6A/zh-cn_image_0000002805985878.png)
      
 用户使用扩展外设驱动客户端时，扩展外设驱动客户端与扩展外设驱动的绑定流程如图3所示。
      
 图3 扩展外设驱动客户端与扩展外设驱动绑定的时序图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/DRDRDreoRq2AmcCg-pY7Dw/zh-cn_image_0000002793037460.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EcCjagyIRAWf5jgtK0bS7A/zh-cn_image_0000002834465561.png)
     
     
      []()[]()     

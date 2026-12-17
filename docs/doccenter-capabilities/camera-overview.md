@@ -37,7 +37,7 @@
      
 图1 相机工作流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/GvM349hlQPCXuDF5cDGzzw/zh-cn_image_0000002792877616.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/0saCzgdBT0K8hbUyb69_Og/zh-cn_image_0000002805986006.png)
      
 为便于开发者更好地开发相机应用，建议先了解相机开发工作流程，再了解相机的开发模型（如图2所示）。
      
@@ -47,7 +47,7 @@
      
 图2 相机开发模型
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/SuFuDLJiQiCwQ2XtGC9Wjg/zh-cn_image_0000002821837523.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/BEskxLRaTLK9BuWtu3nVdw/zh-cn_image_0000002834465689.png)
     
     
      []()[]()     

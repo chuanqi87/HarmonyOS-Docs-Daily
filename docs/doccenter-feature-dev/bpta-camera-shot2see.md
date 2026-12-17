@@ -20,7 +20,7 @@
 分段式与单段式拍照的全质量图输出质量一致，但输出低质量图场景下单段式更优。如果开发者不需要获取全质量图并且也不考虑Shot2See的完成时延，建议使用单段式拍照，否则的话，建议使用分段式拍照。本篇文章主要以相机Shot2See场景为例，来展示分段式拍照Shot2See的完成时延要低于单段式拍照。
  
 图1 分段式拍照流程示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/BBEyZ01cQMWTKPJgTdEheA/zh-cn_image_0000002229450197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UiMzbMypQais7LvQ-HUSQQ/zh-cn_image_0000002835546489.png)
  
  
 []()[]()
@@ -28,11 +28,11 @@
 
 图2 单段式拍照效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/VSLLE_W1R4GnQIYi_Mlnvw/zh-cn_image_0000002193850332.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pPZKYN_wSbeqAGWgxM433Q/zh-cn_image_0000002807106778.gif)
  
 图3 分段式拍照效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/W_uCyvOrRjy8peJXUoCUQA/zh-cn_image_0000002229450193.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/e03sZOFnT_CeWCAZoGBi9A/zh-cn_image_0000002835386519.gif)
  
 从上述效果图中可以看出，分段式拍照从用户点击拍照控件到在缩略图显示区域显示缩略图的耗时比单段式拍照要短。
  
@@ -46,10 +46,10 @@
  
 图4 单段式拍照性能数据图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/xfigzjodS8C6C5aUzng9Aw/zh-cn_image_0000002229450189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GcwEG6D0RCmIJvSxFXTB4w/zh-cn_image_0000002835386517.png)
  
 图5 分段式拍照耗时数据图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Vvucebx2QZudfSVQIZ-Ilg/zh-cn_image_0000002229450205.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/f8tSSBiaSRmts2L5t3AcLQ/zh-cn_image_0000002835546491.png)
  
 性能对比分析表
   
@@ -58,7 +58,7 @@
  | 
 拍照实现方式
    | 
-耗时(局限不同设备和场景，数据仅供参考)
+耗时（局限不同设备和场景，数据仅供参考）
   
   
  | 

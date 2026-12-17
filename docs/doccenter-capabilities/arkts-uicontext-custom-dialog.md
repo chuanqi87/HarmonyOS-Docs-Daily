@@ -6,7 +6,7 @@
     
 在广告、中奖、警告、软件更新等与用户交互响应操作的场景下，可以使用UIContext中获取到的PromptAction对象提供的[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialog12)接口来实现自定义弹出框。相较于[CustomDialogController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box#customdialogcontroller)优势点在于页面解耦，支持动态刷新[update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-componentcontent#update)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/HIRcX1qmQI6AjaDm7Z-a_Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/6mf0rUHATAClDvXth972og/note_3.0-zh-cn.png)      
       
 弹出框（openCustomDialog）存在两种入参方式创建自定义弹出框：
       
@@ -47,7 +47,7 @@
      []()[]()     
 #### 自定义弹出框的打开与关闭
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/iX5L4KT7QiGgqbjQ3rEwww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/5dxLlsEvThK_gg0hICXuvw/note_3.0-zh-cn.png)       
        
 详细变量定义请参考[完整示例](#完整示例)。
       
@@ -143,7 +143,7 @@ PromptActionClassNew.ctx.getPromptAction().updateCustomDialog(PromptActionClassN
      
 当弹出框出现时，内容与蒙层显示动效一致。若开发者希望为弹出框内容及蒙层设定不同动画效果，从API version 19开始，可通过[BaseDialogOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-promptaction#basedialogoptions11)中dialogTransition和maskTransition属性单独配置弹窗内容与蒙层的动画。具体的动画效果请参考[组件内转场 (transition)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-transition-animation-component)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/Zp1MfDdBQFCjwBcsNO1CDQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/1za_8lqySQaoUe5pnyBnUA/note_3.0-zh-cn.png)       
        
 当isModal为true时，蒙层将显示，此时可以设置蒙层的动画效果；否则，maskTransition将不生效。
       
@@ -218,7 +218,7 @@ export struct CustomDialogComponentWithTransition {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/HLRf-GbCQ92-z2RynCUBvg/zh-cn_image_0000002821756667.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nRaaI4AWTPu_i_iWPdv4Ww/zh-cn_image_0000002834464825.gif)
     
     
      []()[]()     
@@ -277,7 +277,7 @@ export struct CustomDialogWithKeyboardAvoidDistance {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/wx5NMgDuTkOeTDFRVrkU4w/zh-cn_image_0000002793036730.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/uEwsjXIJQ1W_FxMzHbV-mA/zh-cn_image_0000002806145076.gif)
     
     
      []()[]()     
@@ -431,4 +431,4 @@ export struct OpenDialogAndUpdate {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/o7wWoFcoSVGwb8ItkOGHfA/zh-cn_image_0000002792876762.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/re0IL-mHTJSLBXcY22dHpw/zh-cn_image_0000002834384833.gif)

@@ -1,28 +1,30 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-lazyforeach-optimization)
 
 []()[]()  
-# 懒加载优化性能 
+# 懒加载优化性能
  
-
+ 
 []()[]()
 #### 概述
 
 懒加载LazyForEach是一种延迟加载的技术，它是在需要的时候才加载数据或资源，并在每次迭代过程中创建相应的组件，而不是一次性将所有内容都加载出来。懒加载通常应用于长列表、网格、瀑布流等数据量较大、子组件可重复使用的场景，当用户滚动页面到相应位置时，才会触发资源的加载，以减少组件的加载时间，提高应用性能，提升用户体验。
  
- 
+  
 []()[]()
 #### 懒加载原理介绍
 
- 
+  
 []()[]()
 #### [h2]渲染过程
 
 在声明式描述语句中，有两种方式控制列表、网格等容器类组件的渲染，分别为[ForEach：循环渲染](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)和[LazyForEach：数据懒加载](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)。
  
 
-- 循环渲染
-ForEach循环渲染的过程如下：
+- 
+循环渲染
  
+ForEach循环渲染的过程如下：
+  
 
 - 从列表数据源一次性加载全量数据。
 
@@ -30,18 +32,21 @@ ForEach循环渲染的过程如下：
 
 - 列表内容显示时，只渲染屏幕可视区内的ListItem组件，可视区外的ListItem组件滑动进入屏幕内时，因为已经完成了数据加载和组件创建挂载，直接渲染即可。
 
- 
+  
 其数据加载、组件树挂载、页面渲染的示意图如下所示：
- 
+  
 图1 ForEach渲染过程示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IboBinyJQDWo1IJvYRqxSw/zh-cn_image_0000002194010368.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/SGeSod4sQfmc6dEHb6rsWA/zh-cn_image_0000002807782498.png)
+  
 如果列表数据较少，数据一次性全量加载不是性能瓶颈时，可以直接使用ForEach；但是当数据量大、组件结构复杂的情况下ForEach会出现性能瓶颈。这是因为要一次性加载所有的列表数据，创建所有组件节点并完成组件树的构建，在数据量大时会非常耗时，从而导致页面启动时间过长。另外，屏幕可视区外的组件虽然不会显示在屏幕上，但是仍然会占用内存。在系统处于高负载的情况下，更容易出现性能问题，极限情况下甚至会导致应用异常退出。
- 
+  
 
-- 数据懒加载
-LazyForEach懒加载的原理和渲染过程如下：
+- 
+数据懒加载
  
+LazyForEach懒加载的原理和渲染过程如下：
+  
 
 - LazyForEach会根据屏幕可视区能够容纳显示的组件数量，按需加载数据。
 
@@ -49,42 +54,42 @@ LazyForEach懒加载的原理和渲染过程如下：
 
 - 屏幕可视区只展示部分组件。当可视区外的组件需要在屏幕内显示时，需要从头完成数据加载、组件创建、挂载组件树这一过程，直至渲染到屏幕上。
 
- 
+  
 其数据加载、组件树挂载、页面渲染的示意图如下所示：
- 
+  
 图2 LazyForEach渲染过程示意图
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OoreaSBLQDyS1zkmTRov4g/zh-cn_image_0000002229450649.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/PLfVL-UaR8WS6e2RxP7mvA/zh-cn_image_0000002835662499.png)
+  
 
  
 LazyForEach实现了按需加载，针对列表数据量大、列表组件复杂的场景，减少了页面首次启动时一次性加载数据的时间消耗，减少了内存峰值。不过在长列表滑动的过程中，因为需要根据用户的滑动行为不断地加载新的内容，这需要进行额外的数据请求和处理，会增加滑动时的计算量，从而对性能产生一定的影响。然而，合理使用LazyForEach的按需加载能力，通过在滑动停止或达到某个阈值时才进行加载，可以减少不必要的计算和请求，从而提高性能，给用户带来更好的体验。总之，在实现按需加载的场景中，需要综合考虑性能和用户体验的平衡，合理地优化加载逻辑和渲染方式，以提升整体的性能表现。
  
- 
+  
 []()[]()
 #### [h2]键值生成规则和组件创建规则
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/fK9JxiNFSlSG3xIfXYsGTg/note_3.0-zh-cn.png) 
-
-建议开发者优先使用[Code Linter代码检查](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-arkui-no-stringify-in-lazyforeach-key-generator](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-no-stringify-lazyforeach-key)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/GNUeBfS9QveG6Dz4yp5ytw/note_3.0-zh-cn.png) 
  
+建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-arkui-no-stringify-in-lazyforeach-key-generator](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-no-stringify-lazyforeach-key)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+  
 
  
 在使用LazyForEach时，我们需要分别实现数据源dataSource、键值生成函数keyGenerator、子组件生成函数itemGenerator。其中，数据源为[IDataSource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach#idatasource)类型，需要开发者实现该接口。keyGenerator是一个函数，用于为每个item生成一个唯一且持久的键值以标识对应的组件，开发者可以通过它自定义键值的生成规则，关于键值生成规则，详情可参考[键值生成规则](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach#键值生成规则)。LazyForEach的itemGenerator函数会根据键值生成规则为数据源的每个数组项创建组件，组件的创建分为首次渲染和非首次渲染两种情况，详情可参考[组件创建规则](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach#组件创建规则)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/jeUuFl5CTV6h_2J440gumw/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/AU8soIZBRSeIvfMWvk6vmA/note_3.0-zh-cn.png) 
+ 
 在使用LazyForEach进行组件复用时，键值生成函数keyGenerator中不推荐使用stringify。在复杂的业务场景中，使用stringify会对item对象进行序列化，最终把item转换成字符串，这过程需要消耗大量的时间和计算资源，从而导致页面性能降低。
- 
+  
 
  
- 
+  
 []()[]()
 #### 常见使用场景
 
 LazyForEach作为常见的渲染控制的方式之一，常用的使用场景有长列表加载、无限瀑布流等。
  
- 
+  
 []()[]()
 #### [h2]长列表加载
 
@@ -95,14 +100,14 @@ LazyForEach作为常见的渲染控制的方式之一，常用的使用场景有
 cachedCount可与以下数据渲染方式配合使用：
  
 
-- LazyForEach：cachedCount控制可视区域外预加载的列表项数量，只在LazyForEach中生效。
+- LazyForEach: cachedCount控制可视区域外预加载的列表项数量，只在LazyForEach中生效。
 
-- Repeat：cachedCount同样生效，且存在两层含义——容器级cachedCount控制可视区域外预加载数量，模板级cachedCount（在.template()的TemplateOptions中设置）控制模板节点复用缓存池大小。
+- Repeat: cachedCount同样生效，且存在两层含义——容器级cachedCount控制可视区域外预加载数量，模板级cachedCount（在.template()的TemplateOptions中设置）控制模板节点复用缓存池大小。
 
  
 cachedCount的使用方法如下所示。
  
-```screen
+```typescript
 // Used in conjunction with LazyForEach
 List() {
   LazyForEach(this.data, (item: string) => {
@@ -140,13 +145,13 @@ List() {
  
 此外，HarmonyOS应用框架提供了组件复用能力，可以结合LazyForEach一起使用，进一步优化长列表的性能。组件复用会把组件树上将要移除的组件进行回收，回收的组件会进入到一个回收缓存区。后续创建新组件节点时，会复用缓存区中的节点，节约组件重新创建的时间。关于组件复用的详细原理可以参考[自定义组件复用开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-component_reuse)。针对长列表加载的性能优化，可以参考[长列表加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list)。
  
- 
+  
 []()[]()
 #### [h2]无限瀑布流
 
-瀑布流的内容呈现方式类似瀑布流一样，从上往下依次排列，每一列的高度不一定相同，整体呈现出瀑布流的视觉效果。在瀑布流中，经常使用LazyForEach实现数据按需加载，同时，结合onReachEnd、onScrollIndex方法实现无限瀑布流，关于瀑布流的优化详情可以参考[优化瀑布流加载慢丢帧问题](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-waterflow-performance-optimization)。
+瀑布流的内容呈现方式类似瀑布流一样，从上往下依次排列，每一列的高度不一定相同，整体呈现出瀑布流的视觉效果。在瀑布流中，经常使用LazyForEach实现数据按需加载，同时，结合onReachEnd、onScrollIndex方法实现无限瀑布流，关于瀑布流的优化详情可以参考[瀑布流加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-waterflow-performance-optimization)。
  
- 
+  
 []()[]()
 #### [h2]混合布局列表
 
@@ -158,35 +163,45 @@ List() {
  
 3.针对白块问题，通过预加载机制，LazyForEach结合cachedCount属性一起使用，在渲染线程空闲时段提前构建和缓存即将进入视口的复杂嵌套组件实例，从而有效避免高速滚动场景下因组件创建耗时导致的视觉空白问题。
  
- 
+  
 []()[]()
 #### 常见失效场景
 
- 
+  
 []()[]()
 #### [h2]使用限制
 
 在LazyForEach的使用上，有一些限制条件和限制场景，详细的限制条件请参考[使用限制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach#使用限制)，常见的限制场景总结如下：
  
 
-- 键值相同导致渲染错乱
+- 
+键值相同导致渲染错乱
+  
 
-- ListItem过于复杂导致丢帧
+- 
+ListItem过于复杂导致丢帧
+  
 
-- Scroll嵌套List导致按需加载失效
+- 
+Scroll嵌套List导致按需加载失效
+  
 
-- GridItem未设置高度导致按需加载失效
+- 
+GridItem未设置高度导致按需加载失效
+  
 
  
- 
+  
 []()[]()
 #### [h2]检查失效方法
 
 当LazyForEach失效时，可能出现渲染错误、卡顿等现象，开发者可以使用日志、Profiler调优工具等方法来定位具体的问题。常见检查LazyForEach的失效方法有如下几种方式：
  
 
-- 通过日志观察键值、子组件创建的情况，参考如下所示。开发者需要留意日志中是否出现相同的键值、子组件出现的次数与实际不符等情况。
-```screen
+- 
+通过日志观察键值、子组件创建的情况，参考如下所示。开发者需要留意日志中是否出现相同的键值、子组件出现的次数与实际不符等情况。
+       
+```typescript
 LazyForEach(this.data, (lazyForEachItem: string) => {
   ListItem() {
     Row() {
@@ -202,16 +217,20 @@ LazyForEach(this.data, (lazyForEachItem: string) => {
   return item;
 })
 ```
- 
+  
 
-- 通过Profiler调优工具抓取Trace，可以判断子组件创建的次数。如下图所示，在该帧中出现大量的BuildLazyItem切片，每一次BuildLazyItem对应一次子组件的创建，对比数量可知LazyForEach按需加载失效。关于调优的内容可参考[性能分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-tool-practice)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/h8YP_G8HQQ2Mp7f_DkVhLw/zh-cn_image_0000002194010376.png)
+- 
+通过Profiler调优工具抓取Trace，可以判断子组件创建的次数。如下图所示，在该帧中出现大量的BuildLazyItem切片，每一次BuildLazyItem对应一次子组件的创建，对比数量可知LazyForEach按需加载失效。关于调优的内容可参考[性能分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-tool-practice)。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/GMvb-lHHSFOuPB74M2o4qQ/zh-cn_image_0000002835942501.png)
+  
 
-- 通过HiDumper查看组件信息，判断组件的渲染情况。关于HiDumper的内容可参考[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper)。
+- 
+通过HiDumper查看组件信息，判断组件的渲染情况。关于HiDumper的内容可参考[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper)。
+  
 
  
- 
+  
 []()[]()
 #### [h2]混合布局中懒加载失效场景
 
@@ -229,13 +248,13 @@ LazyForEach(this.data, (lazyForEachItem: string) => {
  
 使用[LazyVGridLayout](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-lazyvgridlayout)作为[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)或[FlowItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flowitem)的子组件，通过[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-lazyvgridlayout#columnstemplate)和[rowsGap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-lazyvgridlayout#rowsgap)、[columnsGap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-lazyvgridlayout#columnsgap)等属性，来实现复杂嵌套布局，避免懒加载失效。
  
- 
+  
 []()[]()
 #### [h2]键值相同导致渲染错乱
 
 在LazyForEach的键值生成规则中，每个item对应着一个唯一且持久的键值，用于标识对应的组件。当不同的数据项有相同的键值时，框架可能找不到正确的数据项，导致子组件渲染错误。关于键值错误导致渲染错乱的案例，详情可以参考[首次渲染](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach#首次渲染)中的示例。
  
- 
+  
 []()[]()
 #### [h2]ListItem过于复杂导致丢帧
 
@@ -276,13 +295,13 @@ struct Index {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]Scroll嵌套List导致按需加载失效
 
-当Scroll容器嵌套List组件加载长列表时，若不指定List的宽高尺寸，则默认加载全部ListItem，导致按需加载失效，甚至会导致应用卡顿、崩溃，详细案例可参考[布局优化指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-optimization-guidance)。
+当Scroll容器嵌套List组件加载长列表时，若不指定List的宽高尺寸，则默认加载全部ListItem，导致按需加载失效，甚至会导致应用卡顿、崩溃，详细案例可参考[Scroll嵌套List场景下，给定List组件宽高](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-optimization-guidance#scroll嵌套list场景下给定list组件宽高)。
  
- 
+  
 []()[]()
 #### [h2]GridItem未设置高度导致按需加载失效
 
@@ -329,7 +348,7 @@ struct Index {
 }
 ```
  
- 
+  
 []()[]()
 #### 示例代码
 

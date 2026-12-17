@@ -6,7 +6,7 @@
     
 通过bindContentCover属性为组件绑定全屏模态页面，在模态页面显示和隐藏时可通过设置转场参数（ModalTransition或TransitionEffect）显示过渡动效。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/WYq7zeuOReKzc1IJv5twOA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/augz2wJwQx2tPcDD4xIlLg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -35,7 +35,7 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, type?: ModalTransition
      
 给组件绑定全屏模态页面，通过isShow参数控制模态页面的显示与隐藏。模态页面内容自定义，显示方式可设置无动画转场、上下切换转场以及透明度渐变转场。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/_ebWjLjvSJi8-qwaNs6T0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/gN1jrhcFTg2FpdITggSaqw/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -64,7 +64,7 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, type?: ModalTransition
                  
         
           | builder          | [CustomBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#custombuilder8)          | 是          |           
-配置全屏模态页面内容。builder中的根节点需唯一。
+配置全屏模态页面内容。
           
 说明：在搭载HarmonyOS 7.0.0及以上版本，不管Builder是否有唯一根节点，都可以拉起全模态页面。针对低于该版本的设备，Builder需要有唯一的容器类根节点，如Column，才能拉起全模态页面。
                  
@@ -101,7 +101,7 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, options?: ContentCover
      
 给组件绑定全屏模态页面，通过isShow参数控制模态页面的显示与隐藏。模态页面内容与转场方式均可自定义设置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/wXBMxDcATHurBfKDkGN1Hg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/2PzukNG9SXakw972v-wlfA/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -129,7 +129,11 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, options?: ContentCover
 从API version 18开始，该参数支持[!!](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-binding#系统组件参数双向绑定)双向绑定变量。
                  
         
-          | builder          | [CustomBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#custombuilder8)          | 是          | 配置全屏模态页面内容。        
+          | builder          | [CustomBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#custombuilder8)          | 是          |           
+配置全屏模态页面内容。
+          
+说明：在搭载HarmonyOS 7.0.0及以上版本，不管Builder是否有唯一根节点，都可以拉起全模态页面。针对低于该版本的设备，Builder需要有唯一的容器类根节点，如Column，才能拉起全模态页面。
+                 
         
           | options          | [ContentCoverOptions](#contentcoveroptions)          | 否          | 配置全屏模态页面的可选属性。不传入此参数时，各可选属性使用各自默认值。        
              
@@ -321,7 +325,7 @@ struct ModalTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gxsTL1-dR4O8zWTou5jcPA/zh-cn_image_0000002792878782.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/TEqQlZNHQ0aJIEVO0V-sbQ/zh-cn_image_0000002805987182.gif)
     
     
      []()[]()     
@@ -437,7 +441,7 @@ struct ModalTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Hd9ohFsdRaq1z8m79tu8hw/zh-cn_image_0000002821838687.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/8-eA41r1TjWNUzvcZbqLAw/zh-cn_image_0000002834466869.gif)
     
     
      []()[]()     
@@ -537,7 +541,7 @@ struct ModalTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4DVBz2nuTPSWno6_7opIug/zh-cn_image_0000002821758691.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/OeY7JvWkT_eMwJmoIXWHUQ/zh-cn_image_0000002806147114.gif)
     
     
      []()[]()     
@@ -638,7 +642,7 @@ struct ModalTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/iwWyhtLTTh-y-L8DSEc7Pg/zh-cn_image_0000002793038756.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/kCkjc0ZWTQWtfvbdrciDEg/zh-cn_image_0000002834386875.gif)
     
     
      []()[]()     
@@ -758,7 +762,7 @@ struct ModalTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/LV5GOKSlQKa14xlKX_p-Cw/zh-cn_image_0000002792878784.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/WjWdua-hRNmrk2J-IVmH7w/zh-cn_image_0000002805987184.gif)
     
     
      []()[]()     
@@ -823,4 +827,4 @@ struct SafeAreaController {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9P9X_LC4Ts-FeJoU-wYOdQ/zh-cn_image_0000002821838689.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/oRzl2MyNRUG3i9xLM33mKw/zh-cn_image_0000002834466871.png)

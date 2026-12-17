@@ -6,7 +6,7 @@
     
 根据指定的日期范围创建日期滑动选择器并展示在弹窗上。该组件适用于需要用户快速选择日期的应用场景，如日程安排、活动安排、生日设置等。使用该组件可以简化开发流程，提供统一的日期选择用户体验，并支持多种自定义选项以满足不同需求。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/KxK3wDktS1aFVc_1qwec_Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/XYeSx0-1RsqhTVnV5d3ADg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -39,7 +39,7 @@ static show(options?: DatePickerDialogOptions)
      
 定义日期滑动选择器弹窗并弹出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/OgTLocxvTT20wFqWqYeBOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/VrjXhA9uQBKjR_jqgDByUw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 18开始废弃，建议使用[showDatePickerDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#showdatepickerdialog)替代。showDatePickerDialog需先获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例后再进行调用。
        
@@ -609,7 +609,7 @@ minute: 默认为"2-digit"，设置minute是否按照2位数字显示，如果�
      []()[]()     
 #### 示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ZACanzJnS5uJhCbjUktO8w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/mMLe-56cR3OX48Mr8AP1nw/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[showDatePickerDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#showdatepickerdialog)来明确UI的执行上下文。
       
@@ -670,7 +670,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/asqwHl_SQr66jVRR7CvPpQ/zh-cn_image_0000002821839225.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/cRg1EBZ5Rouru_R6xRN8nw/zh-cn_image_0000002834467391.gif)
     
     
      []()[]()     
@@ -751,9 +751,9 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/wuzLoY0FRwOOq0WrLlH5YA/zh-cn_image_0000002821759225.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/e4UH-GuxRvOQQqmcTCqWtw/zh-cn_image_0000002806147636.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/VBtoTFoxSOCaTd9u817a_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/NdOkfz6SSb6TbHpA0rJPUg/note_3.0-zh-cn.png)       
        
 如需完全自定义实现日期滑动选择器弹窗，可以通过先使用[自定义弹窗 (CustomDialog)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box)，然后使用[DatePicker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-datepicker)组件来实现。
       
@@ -817,7 +817,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/c8kTjp-QQQqPa_pca9WZLg/zh-cn_image_0000002793039290.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/HsTxkAzzTr-Sl34w6w_tZg/zh-cn_image_0000002834387393.gif)
     
     
      []()[]()     
@@ -855,7 +855,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/b_5av89bSmGowiWcngOCWw/zh-cn_image_0000002792879322.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/GZOWoDguRGSQXcksvTqTkw/zh-cn_image_0000002805987704.png)
     
     
      []()[]()     
@@ -897,7 +897,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/Vr91U_nZRPuFk8t2zrpyRg/zh-cn_image_0000002821839227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/2geGStj4Tv-DmgLYAUTaMw/zh-cn_image_0000002834467393.png)
     
     
      []()[]()     
@@ -936,7 +936,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/TVL9QfKPQVS6SJBqJ-DuNg/zh-cn_image_0000002821759227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/3hz3-viTS1aYOwgtbzrSpA/zh-cn_image_0000002806147638.png)
     
     
      []()[]()     
@@ -989,7 +989,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/DdNJAOUsTW-tPbjDKYC_RQ/zh-cn_image_0000002793039292.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/9_Sd3LePS0O4VR64qyQOww/zh-cn_image_0000002834387395.gif)
     
     
      []()[]()     
@@ -1026,7 +1026,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Yfm8dfQtRKCxRTexv7LuZA/zh-cn_image_0000002792879324.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Ht_mdnjDS1OBUlhkGtJdUQ/zh-cn_image_0000002805987706.gif)
     
     
      []()[]()     
@@ -1072,7 +1072,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/tx_FVB2kQsS0l0Zp-pEk-w/zh-cn_image_0000002821839229.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qSh12rNkSEiSNkMtmrkK8g/zh-cn_image_0000002834467395.gif)
     
     
      []()[]()     
@@ -1114,7 +1114,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/_8nxVUAZRhOpKegC4ir8yQ/zh-cn_image_0000002821759229.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/MLNwxQ5eSX-W7F7QgfGqAA/zh-cn_image_0000002806147640.png)
     
     
      []()[]()     
@@ -1157,7 +1157,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/22RWt9PjQ0KNikS2OOEcUQ/zh-cn_image_0000002793039296.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Vke0X2ZtRyuZpD3t0hohKA/zh-cn_image_0000002834387397.png)
     
     
      []()[]()     
@@ -1197,4 +1197,4 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/w7E4CoTBTmu8BkIl16_0MQ/zh-cn_image_0000002792879326.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/t-yzrd0mQNO69SMBQVQ-rQ/zh-cn_image_0000002805987708.gif)

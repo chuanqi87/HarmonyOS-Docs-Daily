@@ -9,4 +9,4 @@
  
  
  
-- [App Linking跳转失败问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/linking-kit-faq-0001)
+- [App Linking常见问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/linking-kit-faq-0001)

@@ -28,7 +28,7 @@ DevEco Studio 26.0.0.221携带的工具列表、支持的API范围及开发态�
  | 
 HarmonyOS SDK
    | 
-HarmonyOS 26.0.0 Release SDK
+HarmonyOS SDK 26.0.0 Release
    | 
 -
   
@@ -130,7 +130,7 @@ OpenHarmony三方库的包管理工具。
  | 
 sdk
    | 
-HarmonyOS 26.0.0 Release SDK
+HarmonyOS SDK 26.0.0 Release
    | 
 -
   
@@ -200,7 +200,7 @@ DevEco Studio 26.0.0.220携带的工具列表、支持的API范围及开发态�
  | 
 HarmonyOS SDK
    | 
-HarmonyOS 26.0.0 Release SDK
+HarmonyOS SDK 26.0.0 Release
    | 
 -
   
@@ -302,7 +302,7 @@ OpenHarmony三方库的包管理工具。
  | 
 sdk
    | 
-HarmonyOS 26.0.0 Release SDK
+HarmonyOS SDK 26.0.0 Release
    | 
 -
   
@@ -374,7 +374,7 @@ DevEco Studio 26.0.0.201携带的工具列表、支持的API范围及开发态�
  | 
 HarmonyOS SDK
    | 
-HarmonyOS 26.0.0 Release SDK
+HarmonyOS SDK 26.0.0 Release
    | 
 -
   
@@ -476,7 +476,7 @@ OpenHarmony三方库的包管理工具。
  | 
 sdk
    | 
-HarmonyOS 26.0.0 Release SDK
+HarmonyOS SDK 26.0.0 Release
    | 
 -
   

@@ -6,7 +6,7 @@
 
 共享元素转场（sharedTransition）用于在页面跳转时实现共享元素位置、大小等的平滑过渡动画，使同一元素在不同页面间保持视觉连续性，提升用户体验和转场流畅度。可以通过设置组件的sharedTransition属性将该元素标记为共享元素并设置对应的共享元素转场动效。sharedTransition仅发生在[@ohos.router (页面路由)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-router)跳转时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/FG5MSGmhQpCbU2EnVnnWeQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/sKeKJG8tT7eeiRqx6m1sKQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -19,7 +19,7 @@ sharedTransition(id: string, options?: sharedTransitionOptions): T
  
 设置共享元素转场动效。该转场仅发生在@ohos.router页面路由跳转时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/ySIINPoGSTqHWvJuz4pIfw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/gz41g-CwRuy1mNqp5mwV4w/note_3.0-zh-cn.png) 
  
 
 - sharedTransition需与[PageTransitionEnter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-page-transition-animation#pagetransitionenter)和[PageTransitionExit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-page-transition-animation#pagetransitionexit)配合使用，共同控制页面转场动画效果。
@@ -63,7 +63,7 @@ sharedTransition(id: string, options?: sharedTransitionOptions): T
 
 共享元素转场动效参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/vkGliyYJSvummHOZL38KTQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/vmo_1wYlTzSwDmeXX03Wng/note_3.0-zh-cn.png) 
  
 type为SharedTransitionEffectType.Exchange时motionPath才会生效。
   
@@ -179,4 +179,4 @@ struct PageBExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/uMKE1pPvTUuDmmHIMoQlJg/zh-cn_image_0000002821839195.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/hYakblIuS82z3gwrfKUPeg/zh-cn_image_0000002834467363.gif)

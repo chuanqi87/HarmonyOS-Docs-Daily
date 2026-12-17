@@ -6,7 +6,7 @@
 
 ohpm-repo从5.3.0版本开始支持配置包级别的权限管理。系统支持对单个三方包配置精细的权限控制，包含包的所有者、包的维护者和包的查看者。
  
-系统管理员在仓库管理页的[包的可见性配置](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-depot-management#li183931814142614)，能够把包设置为授权可读，并通过[白名单配置](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-depot-management#li174331117117)，添加包的查看者。当用户在执行下载、上传、下架和编辑Tag标签时，需要同时具有[仓库的对应权限](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-depot-management#section8501304122)和包的对应权限，缺一不可。
+系统管理员在仓库管理页的[包的可见性配置](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-depot-management#li183931814142614)，能够把包设置为授权可读，并通过[白名单配置](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-depot-management#li174331117117)，添加包的查看者。当用户在执行下载、上传、下架和编辑Tag标签时，需要同时具有[管理仓库](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-depot-management#section8501304122)和包的对应权限，缺一不可。
   
 
 
@@ -79,31 +79,31 @@ ohpm-repo从5.3.0版本开始支持配置包级别的权限管理。系统支持
 - 转移所有者。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/8m4Z1mxETZ6IT8F0XgScYA/zh-cn_image_0000002808764917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/hv16LfleSoWCsXk6a-EUag/zh-cn_image_0000002821743561.png)
  
 
 - 区域1：筛选，点击列表标题旁的漏斗图标，可以进行包数据的筛选，支持针对包名和仓库名进行模糊搜索。例如筛选出包名含有group3，仓库名为ohpma的包，数据筛选效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/MjoZ-jfhSFiO1tCaaQWTTQ/zh-cn_image_0000002808885029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/stSFt0QMSoqKV2EMWmngGg/zh-cn_image_0000002821743567.png)
  
 
  
 
 - 区域2：查看包所有版本列表，点击版本数量中的值，能够查看当前包具有多少个版本。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/63ebbLV4QgyNoldy9aYX7A/zh-cn_image_0000002808885015.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_r2esV15TOK9cpDVpih8SA/zh-cn_image_0000002821743549.png)
  
 
 - 区域3：管理所有者，包的所有者具有包的下载、上传、下架和编辑包Tag权限，支持对包所有者进行新增和删除。
 当包仅剩唯一一个所有者用户时，禁止删除。当一个用户已经是包的维护者时，禁止被添加为包的所有者。禁止删除当前用户的所有者权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/QFRaHGd7THmw2a84p3Od-Q/zh-cn_image_0000002779565360.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/k-s8pcq9TgGZs8i4xz8Ngg/zh-cn_image_0000002792863644.png)
  
 
 - 区域4：管理维护者，包的维护者具有包的下载，上传和编辑Tag权限，支持对包维护者进行新增和删除。当一个用户已经是包的所有者时，禁止被添加为包的维护者。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/B2azV4x8QBmBhPupVG4S_w/zh-cn_image_0000002779405376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/bqoZ84UjTM-CYmg9bkhxeg/zh-cn_image_0000002821823573.png)
  
 
 - 区域5：转移所有者，支持当前用户将包的所有者转移给其他非包所有者或维护者。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/dcHZt7FpScqTiF7zYHwgJg/zh-cn_image_0000002808885031.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/z_zvksGTSmCsmKTdmWVTXw/zh-cn_image_0000002792863668.png)
  
 
  
@@ -125,13 +125,13 @@ ohpm-repo从5.3.0版本开始支持配置包级别的权限管理。系统支持
 - 查看包的维护者用户列表。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/xHdtBIxYT76XftkA2HJTXw/zh-cn_image_0000002779565342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/tmQzcAJrQpWfLGqCED4oPA/zh-cn_image_0000002793023632.png)
  
 
  
 
 - 区域1：筛选，点击列表标题旁的漏斗图标，可以进行包数据的筛选，支持针对包名和仓库名进行模糊搜索。例如筛选出包名含有a1，仓库名为ohpm的包，数据筛选效果如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/tubEcEmXTHK3ZnGX5AJsEg/zh-cn_image_0000002779565346.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Gp_3N43ATkuoK1uvAPD30A/zh-cn_image_0000002792863652.png)
  
 
  
@@ -139,8 +139,8 @@ ohpm-repo从5.3.0版本开始支持配置包级别的权限管理。系统支持
 - 区域2：查看包所有版本列表，点击版本数量中的值，能够查看当前包具有多少个版本。
 
 - 区域3：查看包的所有者用户列表。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/KA0w8pT2Sy-u8ojQHXZTfQ/zh-cn_image_0000002808764935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/zoZuRD0kQzWyNYrw7c83ug/zh-cn_image_0000002821743555.png)
  
 
 - 区域4：查看包的维护者用户列表。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/9GXRDh24SZ2-HIzH88kybw/zh-cn_image_0000002779565334.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/-B5oXbwCTN2Bhximner35A/zh-cn_image_0000002793023618.png)

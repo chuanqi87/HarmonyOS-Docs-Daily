@@ -7,6 +7,7 @@
 Q：在应用程序开发中，应当如何设置以检测并响应设备屏幕旋转的事件？
  
 A：可以通过以下方案实现：
+ 
 
 - 方案一：监听屏幕旋转的能力可以通过[display.on('change')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displayonadd--remove--change)监听屏幕状态改变实现，并通过[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetdefaultdisplaysync9)获取屏幕实例对象，其中rotation属性用于显示设备的屏幕顺时针旋转角度。实现示例如下：
 ```ts
@@ -238,9 +239,6 @@ struct Scene3 {
 ```
  
 
-- 方案四：使用媒体查询接口监听屏幕旋转，设置媒体查询的查询条件为屏幕的方向，可选值为orientation:portrait（设备竖屏）和orientation: landscape（设备横屏）。有关具体实现方式，请参考：[媒体查询 (@ohos.mediaquery)场景示例](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-media-query#场景示例)。
-
- 
  
 Q：通过window.setPreferredOrientation(window.Orientation.LANDSCAPE)设置方向后，调用display.getDefaultDisplaySync().orientation获取到的是LANDSCAPE_INVERTED，与预期相反。
  
@@ -257,6 +255,7 @@ A：录屏文件保存在 /storage/media/100/local/files/Photo/1（或其他数�
 Q：如何获取设备横竖屏的状态变化通知？
  
 A：可以通过以下方式实现订阅系统环境变量的变化：
+ 
 
 - 使用ApplicationContext订阅回调。
 
@@ -266,7 +265,6 @@ A：可以通过以下方式实现订阅系统环境变量的变化：
 
 - 在ExtensionAbility组件中订阅回调。
 
- 
  
 在onConfigurationUpdate回调方法中订阅或监听系统环境变量的变化，包括语言、颜色模式和屏幕方向。
  

@@ -39,7 +39,7 @@ UI上下文： UI上下文是指UI实例运行环境的抽象概念，UI功能�
      
 图1 调用作用域原理图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/rApvh2niSmuHuSIkIqhvPw/zh-cn_image_0000002821836873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Wuh2XaxFSFWMLdzVhiI1Og/zh-cn_image_0000002805985344.png)
     
     
      []()[]()     
@@ -57,7 +57,7 @@ UI上下文不明确是指调用ArkUI全局接口时，调用点无法明确识�
      
 图2 多实例关系图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/E5u8h90XSjSvjgjB60rS5Q/zh-cn_image_0000002821756877.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ihcnlL5hSDi_7GoEHov-wg/zh-cn_image_0000002834465031.png)
     
     
      []()[]()     
@@ -133,7 +133,7 @@ UI上下文不明确是指调用ArkUI全局接口时，调用点无法明确识�
      
 当全局接口在[自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-js-custom-components)的成员方法或组件生命周期方法等其他作用域中，且this指向自定义组件时，可以通过调用自定义组件的成员方法[getUIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-api#getuicontext)来获取UIContext对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/fpPeQzbuRs6zpzcj6ieMgw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/wd5VxoJARxGeh9kQK505yg/note_3.0-zh-cn.png)       
        
         
 - 在异步调用的回调方法中使用getUIContext，或者该接口的起始调用不在当前页面时，可能会在自定义组件销毁后调用接口，从而导致返回undefined。
@@ -211,7 +211,7 @@ struct Index {
      
 开发者可以通过窗口对象的[getUIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#getuicontext10)方法获取UIContext对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/4vcGlwL6QoingNhRxjHr0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/F4FMfHRPQY2NHosghPl5yQ/note_3.0-zh-cn.png)       
        
         
 - 必须在UI实例创建完成后，才可以通过窗口对象的getUIContext方法获取UIContext。建议在loadContent的成功回调中调用，以确保UI实例准备就绪。
@@ -326,7 +326,7 @@ export default class EntryAbility extends UIAbility {
      
 从API version 22开始，开发者可以通过UIContext类静态方法如[resolveUIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#resolveuicontext22)获取UIContext对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/pm6qn09uQRij5is3p_evhA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/FhL75aBQRdG4i895yuF55Q/note_3.0-zh-cn.png)       
        
         
 - 优先通过自定义组件或者窗口对象获取UIContext，通过这两种方式获取不受调用作用域的影响，且获取到的是可预期的UIContext实例。
@@ -538,7 +538,7 @@ export function GetUIContextByAtomicInterface(): UIContext {
      
 开发者通常在封装的接口中使用全局接口。对于这类场景，应优先考虑增加UIContext类型的入参。如果应用只有一个窗口，可以使用全局存储对象来保存UIContext。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/xf4Qbhy0Sc-kc1Q1AjK7ng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/HrkEonMyQFCuSxj5whxvEg/note_3.0-zh-cn.png)       
        
         
 - 创建UI实例是异步过程，需要在回调中调用窗口对象的getUIContext来获取UIContext对象。
@@ -723,7 +723,7 @@ hilog.info(DOMAIN, 'testTag', `20vp equals to ${pxValue}px`);
      
 当应用有多个窗口且无法直接获取UIContext时，可通过最近获得焦点的窗口获取其UIContext。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/A7YZGjebTpCz6Cq0kf9ltQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/94NElTRERk66FoQG2osRbQ/note_3.0-zh-cn.png)       
        
         
 - 该方案将跟踪最近一个获得焦点的窗口，在调用具体功能时，该窗口可能处于失焦状态。

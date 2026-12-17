@@ -19,7 +19,7 @@ ArkUI模板支持的泳道包括：APP Frame、ArkUI Component、ArkUI State、A
 - CPU Core、Process泳道的介绍请参考[CPU活动分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-cpu)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/995ygZF9TY-YlhCChgzmsQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/w8XyiRtiQ5uhL4B44dFY2g/note_3.0-zh-cn.png) 
 
 任务分析前，需创建ArkUI分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)，或在[会话区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-session)选择Open File，导入历史数据。
  
@@ -37,7 +37,7 @@ ArkUI模板支持的泳道包括：APP Frame、ArkUI Component、ArkUI State、A
 - Summary区域展示录制时段内自定义组件以及系统组件的绘制统计情况，包括绘制次数、总耗时、最小耗时、平均耗时、最大耗时、耗时标准差。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Iv26qZbGR-uHquOKQo5QNg/zh-cn_image_0000002808766123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/m83DzMioTuOWuzygFg28BA/zh-cn_image_0000002821742519.png)
  
 
 
@@ -45,7 +45,7 @@ ArkUI模板支持的泳道包括：APP Frame、ArkUI Component、ArkUI State、A
 - Details详情区域可以查看按照时间线排序的组件详情，同时More区域展示以该组件为根节点的组件树信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/hjMOzGktSIqWNKdeKyZLhg/zh-cn_image_0000002808766115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/LVWtv70OT_CNZCS6jRrkqQ/zh-cn_image_0000002792862602.png)
  
 
 
@@ -53,9 +53,9 @@ ArkUI模板支持的泳道包括：APP Frame、ArkUI Component、ArkUI State、A
 - 点选ArkUI Component泳道中的条块，会打开Slice Detail区域，点击Slice Detail中的Name支持跳转至对应Process子泳道并选中trace信息，More区域展示以该组件为根节点的组件树信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/NY7VtnJVTJKgmB4QW_jdxA/zh-cn_image_0000002779406558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/4mBfYRbBRjCU-Fd1CG5JKQ/zh-cn_image_0000002792862604.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/2dLlEXgPRhOSG91AlqidBQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/oPDyD30ZQ-CAsZfasA9GQg/note_3.0-zh-cn.png) 
 
 由于隐私安全政策，已上架应用市场的应用不支持录制ArkUI Component泳道。
  
@@ -75,11 +75,11 @@ ArkUI模板支持的泳道包括：APP Frame、ArkUI Component、ArkUI State、A
 
 
 - Summary区域可查看状态变量名称、变化次数、状态变量类型、所属组件和所属类。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/BMhCcki3Sh-vEFPkpVwfdQ/zh-cn_image_0000002808886203.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/GHtI4zjASw6ioLyZpbeqEQ/zh-cn_image_0000002793022574.png)
  
 
 - Current Value区域以时间顺序展示状态变量变化，Current Values列展示变化后的值。选择Current Value中某一个数据，泳道区域将以虚线展示其时间位置，右侧More区域展示该状态变量影响的组件关联关系。打开页面下方的Delivery Chain开关，该状态变量影响的组件关联关系将以图形展示。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Jxre0TOpQEeEKtQoiuiIZw/zh-cn_image_0000002779406562.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/hAJU5ijXTFewvL7Kp7vDoQ/zh-cn_image_0000002793022580.png)
  
 
  
@@ -89,14 +89,14 @@ ArkUI模板支持的泳道包括：APP Frame、ArkUI Component、ArkUI State、A
 - 定位到可能造成卡顿的状态变量变化时间点，框选对应时间段，选择ArkUI Component泳道查看对应组件刷新时间。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/nTgBpnboQO-jQ5sjJwDiPA/zh-cn_image_0000002779566538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/xzHgvFdHTgSvTAaXb1Rw1w/zh-cn_image_0000002821822515.png)
  
 
 
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hzWULakGT4Wl9iqs1q7o3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/74hABXifTJuZtlBIzbnQHg/note_3.0-zh-cn.png) 
 
 
 - 由于隐私安全政策，已上架应用市场的应用不支持录制ArkUI State泳道。

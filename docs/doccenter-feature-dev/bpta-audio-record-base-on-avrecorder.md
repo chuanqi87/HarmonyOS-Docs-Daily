@@ -11,7 +11,7 @@
  
 基于[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)录制格式化音频（C++）实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/-LrI5ziWQa6Dh7of5WUZjg/zh-cn_image_0000002524221070.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/HPcuwsPMTYW5Apgkk1x5UQ/zh-cn_image_0000002835547899.gif)
  
 本文的主要内容如下：
  
@@ -28,7 +28,7 @@
 除了ArkTS语言版本外，HarmonyOS还提供了C/C++语言版本的[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)录制器，用于在C/C++侧进行音频数据采集、音频编码以及音频文件封装等端到端一体化音频录制。C/C++侧[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)的功能和开发流程与ArkTS侧基本一致。
  
 图1 录制状态变化示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WoIZblsOQ5KeU1x368mL8w/zh-cn_image_0000002555340939.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/8QdKxywvR4imx0CPS9RZVg/zh-cn_image_0000002835547901.jpg)
  
  
  

@@ -843,6 +843,6 @@ Q：在某些场景，需要在地图上同时标记大量相同属性、目的�
 A：处理方式如下：
  
 
-- 方案一：如果添加的Marker图标相同，通过[addMassPointOverlay](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/api/map-map-mapcomponentcontroller#addmasspointoverlay)接口一次性添加海量点图层。
+- 方案一：如果添加的Marker图标相同，通过[addMassPointOverlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#addmasspointoverlay)接口一次性添加海量点图层。
 
 - 方案二：如果添加的Marker图标不同，可以采用Promise.all并发执行[addMarker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#addmarker)。但此种方法，在同步执行较多添加Marker操作时，可能导致性能压力较大。建议将待添加的Marker点分批，每批Marker点采用Promise.all并发执行添加操作。

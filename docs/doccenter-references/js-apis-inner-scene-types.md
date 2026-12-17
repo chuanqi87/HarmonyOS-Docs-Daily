@@ -6,7 +6,7 @@
 
 本模块提供ArkGraphics 3D中常用的数据类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/KTZWFpsSRISPgyqe0K8HEA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/keOibDRVTr2jGwa4E-FU-Q/note_3.0-zh-cn.png) 
  
 
 - 本模块首批接口从API version 12开始支持，后续版本的新增接口，采用上角标标记接口的起始版本。
@@ -357,7 +357,7 @@ import { Vec2, Vec3, Vec4, Quaternion, Aabb, Color, Rect, RenderingPipelineType,
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/8pFnmzp2SCyCwhSvWsqrWQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/UMjyrJ5XQhCyjofOhjeQqA/note_3.0-zh-cn.png) 
  
 开发者需保证上述三个参数设置正确，否则无法创建圆柱体并可能引发不可预期的行为。
   
@@ -365,7 +365,7 @@ import { Vec2, Vec3, Vec4, Quaternion, Aabb, Color, Rect, RenderingPipelineType,
  
 以radius=0.5，height=1，segmentCount=20为例，生成圆柱体的网格以及UV布局如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/elsp5rXeRTKXLeJPEwXoow/zh-cn_image_0000002821839835.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cptB8jI2Rxm92re-mA23JA/zh-cn_image_0000002834388281.png)
  
   
 []()[]()

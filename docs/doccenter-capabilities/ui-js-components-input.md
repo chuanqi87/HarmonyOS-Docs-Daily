@@ -32,7 +32,7 @@ input是交互式组件，用于接收用户数据。其类型可设置为日期
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/_qAaK1HvSUKM5BtGLzOI1w/zh-cn_image_0000002792877020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/sh-b43m7R0Gg0I7uD-0m_Q/zh-cn_image_0000002834385089.png)
     
     
      []()[]()     
@@ -103,9 +103,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/IbSLSJQSQj-urj5xFe5hMA/zh-cn_image_0000002821836927.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/n0hHgIbaQ9CyBKm8WwhVkQ/zh-cn_image_0000002805985396.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/GS6JO-yRRl6HJh7hj-NmSg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/2ilW3kGFRFSBHgQraBEDZA/note_3.0-zh-cn.png)       
        
 仅当input类型为checkbox或radio时，当前组件选中的属性是checked才生效，默认值为false。
       
@@ -163,7 +163,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/4ujH0AU7T96t-HyQ0bC84A/zh-cn_image_0000002821756929.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/7CQijejdQumH88VdbQckjw/zh-cn_image_0000002834465083.gif)
     
     
      []()[]()     
@@ -232,9 +232,9 @@ import promptAction from '@ohos.promptAction'
  }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/qqubSO5qSKm_k2tFgCC3tA/zh-cn_image_0000002793036992.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/q377FbKURAiNmc3ncrOn-g/zh-cn_image_0000002806145334.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/wTzQ9So7QfK7CHKe4KskAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/YFvMEl55TImgEjzpatY4-g/note_3.0-zh-cn.png)       
        
 showError方法仅在input类型为text、email、date、time、number和password时生效。
       
@@ -318,4 +318,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/G7ufvqmBRtm9_rAzo5PAiw/zh-cn_image_0000002792877022.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/qQiRu9aeTCG75-zCMsJg1g/zh-cn_image_0000002834385091.gif)

@@ -6,7 +6,7 @@
     
 属性字符串是一种将文本样式与文本内容关联管理的对象，样式通过start和length指定文本区间，多种样式可叠加应用于同一区间。属性字符串是一种用于创建富文本的对象，支持设置字体样式、装饰线、阴影、行高、段落样式等多种样式类型，还支持插入图片和自定义绘制内容。可通过[TextController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#textcontroller11)中的[setStyledString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#setstyledstring12)方法与Text组件绑定，也可通过[RichEditorStyledStringController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditorstyledstringcontroller12)中的[setStyledString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#setstyledstring12)方法与[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)组件绑定。适用于富文本编辑、聊天消息显示、文档标注等需要灵活设置文本样式的场景，可动态修改样式内容，支持样式叠加和冲突处理。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/438UmRY5Tpid16YtwfQLug/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/JglGTrclQ7GRCwcj6LIC5w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -521,7 +521,7 @@ static toHtml(styledString: StyledString): string
      
 继承于[StyledString](#styledstring)类。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/wc-y3wlNTauadgNQ58Vt7A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/vKrfdbpdSP2UN3lltETYNg/note_3.0-zh-cn.png)       
        
 当start和length越界或者必填传入undefined时，会抛出异常；
        
@@ -723,7 +723,7 @@ setStyle(spanStyle: SpanStyle): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/FZOQNBjuTqaC801Kq12Prw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/0BZPHqgTQFyTSGEaEuctwQ/note_3.0-zh-cn.png)       
        
 样式的最小颗粒度是StyledStringValue，如果设置了多个相同的StyledStringValue，只有最后一次设置会生效。如设置两个属性不同的TextStyle，则只有第二次设置的TextStyle生效。
       
@@ -1573,7 +1573,7 @@ constructor(value: DecorationStyleInterface, options?: DecorationOptions)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/201BwSjjQhC34kxu8Kl4Eg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/jg2BJTevQcSqUveyBCRPKg/note_3.0-zh-cn.png)       
        
 当文字的下边缘轮廓与装饰线位置相交时，会触发下划线避让规则，下划线将在这些字符处避让文字。常见“gjyqp”等英文字符。
        
@@ -1751,7 +1751,7 @@ constructor(lineHeight: LengthMetrics, lineHeightMultiple?: number)
      
 文本行高及倍数的构造函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/lG1qrSQDRKWDwhuIf9rFHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/w5gcDHlnTJaGocRgVk1lmw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2605,7 +2605,7 @@ invalidate(): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/lloxCdwxTbargiXkZUD43A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/rogkk9OrSYqXG84MNpXOgQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3298,7 +3298,7 @@ struct StyledStringProcessDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/zaO_TTZNQmKiwwhrvioM8A/zh-cn_image_0000002793039064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/xhvNSP1mQHWy4bX88G5MLA/zh-cn_image_0000002834387171.png)
     
     
      []()[]()     
@@ -3390,7 +3390,7 @@ struct StyledStringBindEventsDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/hRWif03QRJic3zORzh3ikw/zh-cn_image_0000002792879090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/FBS5UaMDTxO0aBaQmW2uHg/zh-cn_image_0000002805987482.png)
     
     
      []()[]()     
@@ -3582,7 +3582,7 @@ struct StyledStringSetTextStyleDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/4GGRnPl_S9yhBy6SPO__Bw/zh-cn_image_0000002821838999.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/-ji5LtWVTjODfBjnpK9Bhw/zh-cn_image_0000002834467171.png)
     
     
      []()[]()     
@@ -3719,7 +3719,7 @@ struct StyledStringSetImageDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/FFjeDvohRLSEHOLXfqe69A/zh-cn_image_0000002821758995.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/qCGFnB06RAO1fPoE_bZoIA/zh-cn_image_0000002806147416.gif)
     
     
      []()[]()     
@@ -3881,7 +3881,7 @@ struct StyledStringSetLineheightParagraphstyleDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/RhPef-qnQEGRup4d9IAxJg/zh-cn_image_0000002793039066.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ASuuvBgGRCKZYW2wyfgcog/zh-cn_image_0000002834387173.png)
     
     
      []()[]()     
@@ -4045,7 +4045,7 @@ struct StyledStringSetCustomspanDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/CJTGF9VrS4yFyt-tE4tk7A/zh-cn_image_0000002792879092.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/RqvBjf9sRom0FbE_6scLeA/zh-cn_image_0000002805987484.gif)
     
     
      []()[]()     
@@ -4098,7 +4098,7 @@ struct StyledStringSetUserdataspanDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/NVnEq-KFTEOvo3K9btmyXA/zh-cn_image_0000002821839001.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/YPC2XJ0pT2yOmqcBqljlVA/zh-cn_image_0000002834467173.gif)
     
     
      []()[]()     
@@ -4134,7 +4134,7 @@ struct StyledStringSetUrlstyleDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/XNFt5L2yRxCfeB6HOSQBYQ/zh-cn_image_0000002821758997.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/YNvFnZgbSdqfygNJw5pPhg/zh-cn_image_0000002806147418.gif)
     
     
      []()[]()     
@@ -4207,7 +4207,7 @@ struct StyledStringSetImageColorfilterDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/xQ5xSCk4RlWrgghxvDhh-Q/zh-cn_image_0000002793039068.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/4QUgQM1ZTB2Mzicbztd72Q/zh-cn_image_0000002834387175.gif)
     
     
      []()[]()     
@@ -4285,7 +4285,7 @@ struct StyledStringModifyDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-8Ox1YrzRRWb6YR8d6v55g/zh-cn_image_0000002792879094.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/StoewfAgRmy09bnFeG3aqg/zh-cn_image_0000002805987486.gif)
     
     
      []()[]()     
@@ -4362,7 +4362,7 @@ struct StyledStringStrokewidthStrokecolorDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Coj89xKNQ76pvXRaO13AjQ/zh-cn_image_0000002821839003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/xRUp4BSZQfy9LmjqQBYCaw/zh-cn_image_0000002834467175.png)
     
     
      []()[]()     
@@ -4434,7 +4434,7 @@ struct StyledStringHtmlConvertDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/O3a53nQiQP-0jXhg6eCdTg/zh-cn_image_0000002821758999.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/G_vI3KH7R2yVZNZKlSJPJA/zh-cn_image_0000002806147420.gif)
     
     
      []()[]()     
@@ -4507,7 +4507,7 @@ struct StyledStringSetDecorationstyleDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Qz6OSvBER_SQCg7iCw2Yug/zh-cn_image_0000002793039070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/wMcVsG8mTsmSUfYWj7AsQA/zh-cn_image_0000002834387177.png)
     
     
      []()[]()     
@@ -4608,7 +4608,7 @@ struct StyledStringImageAttachmentInterfaceDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/7duUboBgQA-xkE2TA9k_Lg/zh-cn_image_0000002792879096.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/p2IpyiD0R9CEsEEdONegFQ/zh-cn_image_0000002805987488.gif)
     
     
      []()[]()     
@@ -4729,7 +4729,7 @@ struct leadingMarginSpanDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/h7qCvs10R5S9Fy4aQMxjuw/zh-cn_image_0000002821839005.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/tmSk2MAnSvCwsBUCrkHCKQ/zh-cn_image_0000002834467177.gif)
     
     
      []()[]()     
@@ -4801,7 +4801,7 @@ struct StyledStringProcessDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Ijdv1hjLSwi0B_vaGnLHmg/zh-cn_image_0000002792879080.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/8-G7mtiSSEihzPg0XRw0kw/zh-cn_image_0000002805987472.png)
     
     
      []()[]()     
@@ -4911,7 +4911,7 @@ struct StyledStringFontConfigsDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/-zZclKXMR8GgOuN6WUMemA/zh-cn_image_0000002821759001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Ii7wQDdTTq6yl-uIOdPqYg/zh-cn_image_0000002806147422.png)
     
     
      []()[]()     
@@ -4948,7 +4948,7 @@ struct html_convert_demo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/LCqwrd0jR6yaSg2QJwXV6w/zh-cn_image_0000002793039072.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/UsUMKujpRY6GqA_8ofyVFw/zh-cn_image_0000002834387179.png)
     
     
      []()[]()     
@@ -5001,7 +5001,7 @@ struct StyledStringExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/jkzxCogJSTO8JPxRsA4n8A/zh-cn_image_0000002792878998.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/rQvQdu37SByTrmm_44sBaA/zh-cn_image_0000002805987392.gif)
     
     
      []()[]()     
@@ -5133,7 +5133,7 @@ struct ShaderColorStyle {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/a13wyuQUSrezcQ8NDkt2KQ/zh-cn_image_0000002792879098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/tSU-Qv8dRjiMeOO6f_M0Ag/zh-cn_image_0000002805987490.png)
     
     
      []()[]()     
@@ -5234,7 +5234,7 @@ struct TailIndentsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/sR2U7rpVRbe68jy5vgFw7w/zh-cn_image_0000002821839007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/9iEI4GG8Sm-u-8J05Swm9w/zh-cn_image_0000002834467179.png)
     
     
      []()[]()     
@@ -5308,4 +5308,4 @@ struct StyledStringResizablePage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/td-bDQXhQ66qeaBGE2By2w/zh-cn_image_0000002821759003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Pj42ZeYfTe2T19fj21Lo8w/zh-cn_image_0000002806147424.png)

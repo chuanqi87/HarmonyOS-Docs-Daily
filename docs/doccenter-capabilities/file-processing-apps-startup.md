@@ -13,7 +13,7 @@
      
 图1 效果示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/vChSAiG6TQKAjQN4vPyaZA/zh-cn_image_0000002792876130.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/JdtLSHpkTvCQc1M--LTo_g/zh-cn_image_0000002834384199.jpeg)
     
     
      []()[]()     

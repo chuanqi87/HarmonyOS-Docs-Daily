@@ -6,7 +6,7 @@
 
 提供智慧手势使能、监听、选中态控制，以及动态决策智慧手势行为的能力，适用于应用接入智慧手势、监听系统默认手势处理意图并自定义手势响应行为的场景，可帮助应用灵活控制智慧手势交互流程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/VHnbAt_DRdSYL1OPE7Apcw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Hfmt6HzaR_yRYR4D96ETyA/note_3.0-zh-cn.png) 
  
 以下API需先使用UIContext中的[getSmartGestureController()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getsmartgesturecontroller)方法获取SmartGestureController实例，再通过该实例调用对应方法。
   
@@ -21,7 +21,7 @@ enableSmartTapAndSlideGestures(enabled: boolean): void
  
 设置是否启用智慧手势的敲一敲和划一划操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ujYJe7vQSn6xVvR5qtu-kg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Iajq0lztTNq-r-QdV03MjA/note_3.0-zh-cn.png) 
  
 
 - 该接口仅影响智慧手势的敲一敲和划一划手势，不影响翻腕手势。
@@ -90,7 +90,7 @@ struct SmartGestureControllerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Em06rtpsTbKV9N9ILW9NnA/zh-cn_image_0000002792878596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ipZc1BDqSjiVYiTxE0AoAQ/zh-cn_image_0000002805986998.png)
  
   
 []()[]()
@@ -100,7 +100,7 @@ registerMonitor(monitorCallback: Callback<BaseGestureHandlingProposal, GestureHa
  
 注册智慧手势监听回调。在系统处理当前智慧手势前，应用可接收当前手势的默认动作处理并进行自定义干预。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/oj3JdgdDRmyURaNWOFoYHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/EWWSGNR8SI2eKIFHQyDqGA/note_3.0-zh-cn.png) 
  
 
 - 该接口使应用能够在系统处理当前智慧手势事件前接收其处理意图，并进行自定义干预。
@@ -187,7 +187,7 @@ struct SmartGestureControllerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/exosGr0KTYKYQOJ5dMZjDw/zh-cn_image_0000002792878596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/j_hj02s-RDK420_glli-CA/zh-cn_image_0000002805986998.png)
  
   
 []()[]()
@@ -267,7 +267,7 @@ struct SmartGestureControllerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Pys6I5juSGyyNFMNhkVJpg/zh-cn_image_0000002792878596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/34c46yQYRZ2B4mKQOS4ZpA/zh-cn_image_0000002805986998.png)
  
   
 []()[]()
@@ -337,7 +337,7 @@ struct SmartGestureControllerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/t6A9FQnOQwiWC-BMj2b72w/zh-cn_image_0000002792878596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/rvyraWYkQ1icGP5QUtHW4A/zh-cn_image_0000002805986998.png)
  
   
 []()[]()
@@ -347,7 +347,7 @@ requestSelected(id: string): void
  
 请求将指定组件设置为当前智慧手势选中节点。成功选中后会显示选中提示框，选中框样式根据设备有所不同。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/1PaFJeWURru_R15kpK9ZYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/EdkDmebYSnSX0jiC_k8I5g/note_3.0-zh-cn.png) 
  
 
 - 仅当目标组件满足以下全部条件时，请求才会生效：组件可以响应智慧手势，组件在屏幕内可见，且组件绑定了[onClick](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click#onclick)或绑定了单击手势[TapGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-tapgesture#接口)。
@@ -425,7 +425,7 @@ struct SmartGestureControllerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ofeaP64ERambsAdi2nwq7w/zh-cn_image_0000002821838503.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Lq2AZKF8RT-MKYzN5EeZaA/zh-cn_image_0000002834466681.png)
  
   
 []()[]()
@@ -493,7 +493,7 @@ struct SmartGestureControllerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/wkeXQw-HQN6nhRKYFVLVbQ/zh-cn_image_0000002821838503.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/l09mCnJ2T0KVipwYb0fzew/zh-cn_image_0000002834466681.png)
  
   
 []()[]()
@@ -660,4 +660,4 @@ struct SmartGestureControllerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/e0yPfkwVS_60_C2Wqujdng/zh-cn_image_0000002821758505.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/HQeoBRnhR5yyZtkVa8Ay-w/zh-cn_image_0000002806146926.png)

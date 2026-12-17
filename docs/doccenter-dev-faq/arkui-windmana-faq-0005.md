@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0005)
 
 []()[]()  
-# 自定义弹窗和子窗口间的层级关系
+# 自定义弹窗和窗口间的层级关系
  
 
 Q：自定义弹窗和子窗口间的层级关系是怎样的，是否按照唤起顺序叠放？
@@ -10,21 +10,15 @@ A：本文内容分别针对CustomDialogController类实现的基础自定义弹
  
 
 - 场景一：在主窗口界面先打开子窗口，然后在主窗口界面打开自定义弹窗。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/XucVgXi-QhiUoq19lEfhIw/zh-cn_image_0000002797216541.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/dOw-O460R2aaRyutj_f9BA/zh-cn_image_0000002797336521.png)
- 
-此时，两种自定义弹窗的层级都在主窗口之上，子窗口之下，且弹出位置在主窗口中间。
+[]()[]()此时，两种自定义弹窗的层级都在主窗口之上，子窗口之下，且弹出位置在主窗口中间。
  
 
 - 场景二：在主窗口界面先打开子窗口，然后在子窗口界面打开自定义弹窗：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/WUrUo5RTTku9bICnsUZkbQ/zh-cn_image_0000002797336523.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/MOuwRNyER7CJgwFTyTeN_Q/zh-cn_image_0000002767936596.png)
- 
-此时，两种自定义弹窗的层级都在子窗口之上，且弹出位置在子窗口中间。
+[]()[]()此时，两种自定义弹窗的层级都在子窗口之上，且弹出位置在子窗口中间。
  
 
 - 场景三：在主窗口界面通过一次点击操作，先打开子窗口，然后在一个setTimeout的延时后打开自定义弹窗。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/dVX8-17CRbSJgZERUTW4zA/zh-cn_image_0000002797336543.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/RQJ3hXvzRAWV0IBU-r0A4g/zh-cn_image_0000002768056596.png)
- 
-此时，基础自定义弹窗的层级在主窗口之上，子窗口之下，且弹出位置在主窗口中间；全局自定义弹窗的层级在子窗口之上，且弹出位置在子窗口中间。
+[]()[]()此时，基础自定义弹窗的层级在主窗口之上，子窗口之下，且弹出位置在主窗口中间；全局自定义弹窗的层级在子窗口之上，且弹出位置在子窗口中间。
  
 
  
@@ -620,3 +614,16 @@ struct Index {
  
 
 - 主窗口页面中有一个预约某节目的按钮，节目开始后弹出提示弹窗。如果用户此时在子窗口中进行操作，则焦点在子窗口上，弹窗也会出现在子窗口中，但由于该提示弹窗重要程度较低，我们不希望它弹在子窗口上打断用户的操作。则可以在打开弹窗前先将焦点转移到主窗口上，使其在主窗口上弹出。
+
+ 
+Q：UIExtensionComponent和UIExtensionSurface是什么组件？
+ 
+A：UIExtensionComponent是ArkUI提供的容器组件，用于在使用方（宿主）应用的页面中嵌入一个来自其他进程的UI界面，它声明式地定义在页面布局中，像一个“窗口占位符”。UIExtensionSurface是UIExtensionComponent的底层渲染表面，负责承载跨进程渲染的图形内容。
+ 
+Q：弹窗是否有优先级关系，例如UIExtensionComponent与CustomDialog的优先级？
+ 
+A：弹窗按优先级从高到低分为三类：第一优先级为系统安全类窗口，例如通知授权弹窗、权限申请弹窗、密码保险箱、系统分享面板；第二优先级为SubWindow子窗口弹窗；第三优先级为应用内弹窗。UIExtensionComponent承载的系统安全类窗口属于第一优先级，CustomDialog等应用内弹窗属于第三优先级。
+ 
+Q：CustomDialog没有弹出时为什么不报错？
+ 
+A：系统对安全类窗口的限制采用静默拦截策略。当系统安全窗口存在时，ArkUI框架会直接丢弃应用弹窗（如[CustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-custom-dialog)）的弹出请求。这不是异常情况，而是正常的安全策略执行，框架不会将其视为错误，因此不会抛出异常或返回错误码。

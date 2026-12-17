@@ -23,7 +23,7 @@
        
 当应用的首个进程创建时，意味着应用的启动；当应用的所有进程结束时，则意味着应用退出（具体关联见下图）。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/zSkugDnJSTmWfUD87f4rbw/zh-cn_image_0000002821756017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/RlSMp-LVRWOJul983G8zzw/zh-cn_image_0000002834464177.png)
       
       
 -        
@@ -31,7 +31,7 @@
        
 应用进程的生命周期直接制约并影响着UIAbility组件的生命周期（具体关联见下图）。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/H3PZRCZjRcuvPwQ8LHWomg/zh-cn_image_0000002793036082.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/EkMzGHKxRYeYP3PLtXi6WQ/zh-cn_image_0000002806144424.png)
        
 [UIAbility组件生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-lifecycle)的前后台回调与进程的前后台状态密切相关，但二者并非完全等同：
        
@@ -107,7 +107,7 @@ UIAbility状态和进程状态的对应关系如下（假设进程内有两个UI
 
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Z3oe8ibGQ5q3MV1K_XPR0A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/SguG8L0iSfCswyMmwzSMIw/note_3.0-zh-cn.png)       
        
 上述应用进程前后台的切换时机不包含2in1应用，2in1应用仅在启动时被系统切换到前台状态，退出时被系统切换到后台状态。
       
@@ -131,7 +131,7 @@ UIAbility状态和进程状态的对应关系如下（假设进程内有两个UI
      
 以[UIAbilityContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext)中的使用为例进行说明。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/4sStFKjjR6uhirbcW-96QQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/6Hf8_-_MQOSEmoBDtwVIBw/note_3.0-zh-cn.png)       
        
 上述的回调事件均为异步回调，无严格的时序关系。
       

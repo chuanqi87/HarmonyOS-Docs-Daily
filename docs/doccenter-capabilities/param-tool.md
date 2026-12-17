@@ -65,11 +65,11 @@ param ls [-r] [name]
   
 示例
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/QDRoQrL5Q-mxMDuYndtuAw/zh-cn_image_0000002792877542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/yXISe3CuRYKdIL3NXoyKVw/zh-cn_image_0000002805985932.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/w7aIudORS_2RgWzAojIGgA/zh-cn_image_0000002821837449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/N4xoHwnjSQG-JE6aJHW8rg/zh-cn_image_0000002834465615.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/KlVtYDYORnWnoVv4EieSRA/zh-cn_image_0000002821757451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/4y44UuwXTLWRRlr3Veaqew/zh-cn_image_0000002806145866.png)
   
 
  
@@ -87,7 +87,7 @@ param get [name]
   
 示例
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/HCM38LCVQbuDVNG5n6ScTw/zh-cn_image_0000002793037514.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/EkZRr5NpQW6fZwbAzdj3qg/zh-cn_image_0000002834385625.png)
   
 
  
@@ -105,7 +105,7 @@ param set name value
   
 示例
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/bC9pM_3PQ1ux3lPDDs8N0A/zh-cn_image_0000002792877544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/L9FoYEd3QaabdNAl1LhpUQ/zh-cn_image_0000002805985934.png)
   
 
  
@@ -123,7 +123,7 @@ param wait name [value] [timeout]
   
 示例
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/i9o7SX9oSsS2o5QFUrfVcg/zh-cn_image_0000002821837451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/t70Aa4q1SVeKxCgtXL-Vbw/zh-cn_image_0000002834465617.png)
   
 
  
@@ -141,7 +141,7 @@ param save
   
 示例
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/uJjjkhkYSmKh8vetNzySjw/zh-cn_image_0000002821757453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/7DgCsBqwRX6Av-gJbKO7WA/zh-cn_image_0000002806145868.png)
   
 
  

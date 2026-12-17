@@ -206,7 +206,7 @@ ArkTS代码示例
 // index.ets
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import testNapi from 'libentry.so';
-import { MessageEvents, taskpool, worker} from '@kit.ArkTS'
+import { MessageEvents, taskpool, worker } from '@kit.ArkTS';
 
 const DOMAIN = 0x0000;
 

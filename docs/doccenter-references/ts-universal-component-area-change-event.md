@@ -6,7 +6,7 @@
 
 组件区域变化事件指组件显示的尺寸、位置等发生变化时触发的事件，适用于需要监听组件布局变化并获取变化前后区域信息的场景，帮助开发者根据组件尺寸或位置变化及时更新页面内容或执行相关业务逻辑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/DseTU5cqT2ueX_Ygc-cF2g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/iGLS0K-URWWkFW54kfRBKA/note_3.0-zh-cn.png) 
  
  从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -23,7 +23,7 @@ onAreaChange(event: (oldValue: Area, newValue: Area) => void): T
  
 由绘制变化所导致的渲染属性变化不会响应回调，如[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate)、[offset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#offset)、[markAnchor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#markanchor)、[scale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#scale)、[transform](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#transform)。若组件自身位置由绘制变化决定也不会响应回调，如[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/BCVwpxOkTL6cfCdmXJUk9g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/l6nWA9WyQcy0oTsd6pLgrA/note_3.0-zh-cn.png) 
  
 当组件同时绑定onAreaChange事件和[position](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#position)属性时，onAreaChange事件响应设置[Position](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#position)类型的position属性变化，不响应设置[Edges](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#edges12)和[LocalizedEdges](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#localizededges12)类型的position属性变化。
   
@@ -61,7 +61,7 @@ onAreaChange(event: AreaChangeCallback, options?: AreaChangeOptions): T
  
 组件区域变化时触发该回调，可通过[AreaChangeOptions](#areachangeoptions)中的expectedUpdateInterval设置触发回调的间隔。仅会响应由布局变化所导致的组件大小、位置发生变化时的回调。由绘制变化所导致的渲染属性变化不会响应回调，如[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate)、[offset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#offset)、[markAnchor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#markanchor)、[scale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#scale)、[transform](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#transform)。若组件自身位置由绘制变化决定也不会响应回调，如[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/hjzCaZHgSy-IFvyj0zV0VA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/BL1O07wPS9CwEyoudpyd0Q/note_3.0-zh-cn.png) 
  
 当组件同时绑定onAreaChange事件和[position](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#position)属性时，onAreaChange事件响应设置[Position](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#position)类型的position属性变化，不响应设置[Edges](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#edges12)和[LocalizedEdges](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#localizededges12)类型的position属性变化。
   
@@ -191,7 +191,7 @@ struct AreaExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/2NkcIgo_T3-C0vcYTBzdAQ/zh-cn_image_0000002821758589.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/gWXrpxIpSg6rJ8MjBSTKnw/zh-cn_image_0000002806147014.gif)
  
   
 []()[]()
@@ -230,4 +230,4 @@ struct AreaExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/_Jk5OZ01QNulDRpWEPJjtA/zh-cn_image_0000002793038652.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/N_EaIdCyRCKyL1_degcCPA/zh-cn_image_0000002834386775.gif)

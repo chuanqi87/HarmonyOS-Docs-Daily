@@ -112,7 +112,7 @@ struct Index {
        
 效果示例图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/WsDtNcPqS1K1ln6myzxvWw/zh-cn_image_0000002821836033.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/T0-oovTyQeS0-uqTBvvY0g/zh-cn_image_0000002805984506.png)
       
      
     

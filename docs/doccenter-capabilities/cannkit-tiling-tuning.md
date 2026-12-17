@@ -11,7 +11,7 @@ Tiling是算子开发中独立且关键的部分，描述了Kirin AI处理器SoC
  
 对单算子执行Tiling调测时，根据Tiling so文件执行Tiling运算，生成Tiling结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/-NIiJZNWRm-3-rmTD4_yiA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/3HwpAD0FTGSrxuNekk2uEQ/note_3.0-zh-cn.png) 
  
 目前仅标准自定义算子工程场景、ops_adv算子工程场景、built-in工程场景、内源框架工程场景需要进行Tiling调测，其余场景不涉及。
   
@@ -30,11 +30,13 @@ Tiling是算子开发中独立且关键的部分，描述了Kirin AI处理器SoC
 当前Tiling调测通过mskl调测工具的mskl.tiling_func接口完成。开发者可在Python脚本中轻量化调用Tiling函数，无需依赖ACLNN框架。
  
 mskl调测工具的完整用法，请参考[Simulator仿真功能—使用方法-mskl调测工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-simulator-performance-simulation#使用方法-mskl调测工具)
-  
-说明：
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/zyxaWSc0RESdnXuwP1GT7g/note_3.0-zh-cn.png) 
  
 当前Kirin芯片仅支持simulator（仿真）模式。
   
+
+ 
   
 []()[]()
 #### [h2]mskl.tiling_func 接口说明
@@ -57,7 +59,7 @@ Tiling函数的执行结果包含：
 []()[]()
 #### [h2]操作步骤
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/00l6rvkySMOqm9jey_GjNQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/JYFY7GL_TEyWSI6YC3c1DA/note_3.0-zh-cn.png) 
  
 以下步骤假设您已完成 CANN 环境安装、算子工程准备与部署。若尚未完成，请先参考[Simulator仿真功能—使用方法-mskl调测工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-simulator-performance-simulation#使用方法-mskl调测工具)中的"前提条件"与"操作步骤"。
   
@@ -128,11 +130,13 @@ find $ASCEND_HOME_PATH -path */customize/* -name liboptiling.so
 
 - 
 执行脚本。
-   
-注意：
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/mmZMNXbNROy3jaiOPLi7bw/note_3.0-zh-cn.png) 
+  
 请在成功部署算子到CANN后再调用，否则会报错。
-   
+  
+
+  
 ```shell
 sh run_mskl.sh
 ```
@@ -169,6 +173,6 @@ mskl.tiling_func的返回值是一个包含以下字段的对象：
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/cUKpTP2yR3iP7Mo_M2FmoQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/dtBuyfysRgq3SzjEcCCEvg/note_3.0-zh-cn.png) 
  
 该返回结果也可作为后续Kernel调用的必要输入，完整的算子仿真调用流程请参考[Simulator仿真功能—使用方法-mskl调测工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-simulator-performance-simulation#使用方法-mskl调测工具)。

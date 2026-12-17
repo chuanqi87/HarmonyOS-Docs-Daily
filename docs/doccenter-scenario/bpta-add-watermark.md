@@ -37,7 +37,7 @@
 
 某个页面背景上添加水印文字，实现效果图如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/vgWksR2ET8SsFmpnYzMRTQ/zh-cn_image_0000002229451785.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Hs3M_I8_TmK10aNlOW7OSg/zh-cn_image_0000002835547629.png)
  
  
 []()[]()
@@ -83,11 +83,11 @@ export struct Watermark {
 - 实现绘制水印draw()方法。绘制的起点默认为坐标轴的原点（画布的左上角），通过坐标轴的平移及旋转，实现在画布的不同位置、不同角度绘制水印。如果水印有一定旋转角度，想保证第一个水印能完整显示，需要对绘制的起点做平移，平移距离通过旋转角度及水印宽高计算。
 
 - 旋转角度大于0，由下图可知，水印沿x轴方向平移距离positionX = tan(θ) * 水印高度，即绘制起点为(positionX, 0)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/aV7PeQptQBKIvkKDmjWoEA/zh-cn_image_0000002229337289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6jk_YZMXRFaqlpk7ZZ0CZg/zh-cn_image_0000002807107906.png)
  
 
 - 旋转角度小于0，由下图可知，水印沿y轴方向平移距离positionY = tan(θ) * 水印宽度，即绘制起点为(0, positionY)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/jD7MnYoDS_OT93LbJ08jNw/zh-cn_image_0000002229337285.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NcuvNprQSZaC2mzrzl2Tcw/zh-cn_image_0000002807107904.png)
  
 
  
@@ -169,7 +169,7 @@ build() {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/OOVUew5tSVCB94IR1RjtTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EUpFaLA_RWy9UJ-e8fn_fA/note_3.0-zh-cn.png) 
 
 如果需要多个页面或应用全局添加水印，可将上述方式二中的watermarkBuilder封装到一个单独的文件，export出一个全局的watermarkBuilder。在需要添加水印页面的根节点上添加.overlay绑定watermarkBuilder即可。
  
@@ -185,7 +185,7 @@ build() {
 
 保存的图片、拍照生成的图片等场景，需要添加水印。实现效果图如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/G30n94TFSQOc63gkXUNJAQ/zh-cn_image_0000002229451781.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/C7Ez29EJSImte-bQaHrD3A/zh-cn_image_0000002806947988.png)
  
  
 []()[]()
@@ -217,7 +217,7 @@ build() {
 - 解析图片得到pixelMap数据。
 
 - 使用[resourceManager.getMediaContent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-resource-manager#getmediacontent9-1)方法获取图片内容，得到ArrayBuffer数据。使用[image.createImageSource(buf: ArrayBuffer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-f#imagecreateimagesource9-2)方法创建图片源实例。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/JJNnAgS-SSuJGqf-uRiO6Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/agMGtC1YT9Ct-DhPYFXyUA/note_3.0-zh-cn.png) 
 
 ImagePixelMap为自定义类型：{ pixelMap: image.PixelMap, width: number, height: number }。
  
@@ -347,7 +347,7 @@ export async function saveToFile(pixelMap: image.PixelMap, context: Context): Pr
 
 在PDF预览页面点击添加水印按钮，生成带水印的PDF文档，并显示在预览页面中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/x-bghrbKTNmyXaUblzei_w/zh-cn_image_0000002229337293.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/eFQXUMzHStK2X5Mdpyf3Cw/zh-cn_image_0000002835387651.png)
  
  
 []()[]()

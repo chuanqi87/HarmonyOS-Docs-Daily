@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-cli-faq)
 
 []()[]()  
-# 常见问题
+# DevEco CLI常见问题
  
 
 []()[]()
@@ -11,7 +11,7 @@
  
 DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/r53gg4TBT6q9MvthspvfCg/zh-cn_image_0000002779566638.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QWABNNx4R9qOeUKGshLlLQ/zh-cn_image_0000002821822649.png)
  
 可能原因
  
@@ -29,7 +29,7 @@ DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
  
 执行安装命令或检验环境搭建等命令时，提示没有node权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/BG3E4mRiST2tn78ID7PsOg/zh-cn_image_0000002808886303.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/qDk769FcTGWnzZvt8SkqbA/zh-cn_image_0000002793022708.png)
  
 可能原因
  
@@ -51,7 +51,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
  
 在鸿蒙电脑上执行npm install -g @deveco/deveco-cli@stable命令安装DevEco CLI时，有报错提示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/acDFcytbRT21AkhhBrNNWA/zh-cn_image_0000002808766217.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/PYJHXCtUSo6bfmcjMiDjug/zh-cn_image_0000002793022710.png)
  
 可能原因
  

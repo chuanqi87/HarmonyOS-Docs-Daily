@@ -1,13 +1,13 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/serial-guidelines)
 
 []()[]()   
-# 串口通信开发指导
+# 串口通信服务开发指导
    
     
      []()[]()     
 #### 场景介绍
      
-串口通信模块（@ohos.busManager.serial）提供面向对象的串口管理能力，支持获取设备可用串口列表、打开/关闭串口、数据读写、硬件信号控制（RTS/CTS、DTR/DSR）、断开事件监听以及流控配置等功能。该模块适用于工业自动化、物联网设备互联、嵌入式设备调试、GPS模块通信等需要通过串口进行数据交换的场景。
+串口通信模块（@ohos.busManager.serial）提供面向对象的串口管理能力，从 API version 19开始支持，支持获取设备可用串口列表、打开/关闭串口、数据读写、硬件信号控制（RTS/CTS、DTR/DSR）、断开事件监听以及流控配置等功能。该模块适用于工业自动化、物联网设备互联、嵌入式设备调试、GPS模块通信等需要通过串口进行数据交换的场景。
     
     
      []()[]()     
@@ -205,7 +205,7 @@ SDK版本配置：
      []()[]()     
 #### [h2]开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Gho2g9WXSLG_fGP8iAFYfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Bf8X6oJXSH-jIlr7yIireg/note_3.0-zh-cn.png)       
        
 以下示例代码只是串口通信的必要流程，需要放入具体的方法中执行。
       

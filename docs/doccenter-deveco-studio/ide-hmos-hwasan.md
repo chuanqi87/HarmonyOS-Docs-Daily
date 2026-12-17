@@ -26,12 +26,12 @@ HWASan（Hardware-Assisted Address Sanitizer）是一款类似于[ASan](https://
 #### [h2]方式一
 
 
-- 点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/VxGyDt_zTq6miKgVRU_g6Q/zh-cn_image_0000002791841126.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/yjBf1nkZS9yszefm6rzaMQ/zh-cn_image_0000002792001098.png)按钮打开配置界面。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/qegoS2mvQGGPryAA-Mvqkg/zh-cn_image_0000002791841124.png)
+- 点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/t6sj7-GPSDiZrxKF8WLnVg/zh-cn_image_0000002798591370.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/R4Zs07TdRk-Lvd5-cIOfYg/zh-cn_image_0000002827031263.png)按钮打开配置界面。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/j3az37A-R_Kr_zWICq_ITw/zh-cn_image_0000002827191215.png)
  
 
 - 在配置界面点击故障分析，勾选硬件辅助地址检测。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/4X40QnY8T7u8BKwW0594aw/zh-cn_image_0000002791841128.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/kB2YSksdQX-3t_c_8Z1_Mw/zh-cn_image_0000002798751288.png)
  
 
  
@@ -65,4 +65,4 @@ HWASan（Hardware-Assisted Address Sanitizer）是一款类似于[ASan](https://
 - 运行或调试当前应用。
 
 - 当程序出现内存错误时，弹出HWASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。日志中各字段的说明请参考[HWASan日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/address-sanitizer-guidelines#hwasan日志规格)，异常检测类型请参考[HWASan异常检测类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-hwasan-detection#section207321025115510)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/zBqbYZvLQYyYl4_HdM41PQ/zh-cn_image_0000002820681057.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/nS6NYoEpRVK3JgOlflsFSQ/zh-cn_image_0000002827191211.png)

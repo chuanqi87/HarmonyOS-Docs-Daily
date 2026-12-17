@@ -4,7 +4,7 @@
 # panel
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/5XGJd3FPT32IWc_YSTPqYg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/riNDlHPhS26NHAgCVP-18w/note_3.0-zh-cn.png) 
  
  从API version 5开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -57,7 +57,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/EVixBptDSrK6DNNRjE-9UQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/mHVHIFIxRnWj9YMfLnj3vw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -340,4 +340,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/FJRbuYy5SH-XBGFb7lFUEA/zh-cn_image_0000002792879486.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/z27GiVDuT6OYx6X9qLeT9w/zh-cn_image_0000002805987864.gif)

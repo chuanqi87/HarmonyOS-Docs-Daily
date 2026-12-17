@@ -6,7 +6,7 @@
 
 文本，用于呈现一段信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/gWAP_6Q-SG-ID9lDDuOfrQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/WYU0Y-TZRzKhCfriGr0ZtA/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -121,7 +121,7 @@ sans-serif
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/kTeK9oDWSvio54atMUahRA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/x8Ohn5E7R7O3mqrCwjuMvA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -208,4 +208,4 @@ text组件说明：不支持text内同时存在文本内容和span子组件。�
  
 4*4卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/NNPm5mWCT_2UZpOUvT4JEw/zh-cn_image_0000002821759647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/D_5w9wuRRSmGpavN3W_A0A/zh-cn_image_0000002806148050.png)

@@ -181,7 +181,7 @@ int OH_PreferencesOption_SetFileName(OH_PreferencesOption *option, const char *f
  
 参考：
  
-OH_Preferences_ErrCode
+[OH_Preferences_ErrCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-preferences-err-code-h#oh_preferences_errcode)
  
   
 []()[]()

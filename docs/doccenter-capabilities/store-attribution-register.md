@@ -37,7 +37,7 @@
 
 可参考HarmonyOS[提供的API](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesign)生成用于签名/验签的密钥对，或者自行选取方法生成（推荐[使用JavaScript的库线下生成](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-certificates-config#生成商户证书)）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Mtn4uXo_RR69-FEjR8duYA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/LSi6b_0XR32uNrmymd25CA/caution_3.0-zh-cn.png) 
  
 请使用签名算法SHA256withRSA/PSS，生成密钥位数大于3072的密钥对。
   
@@ -65,7 +65,7 @@
 - 
 点击右上角“去注册”，进入“归因注册”信息填写页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qp-aAwMJS7eIya_msXp8Pw/zh-cn_image_0000002793037858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/lAABpC1CT5SHksG4uOFzzQ/zh-cn_image_0000002805986286.png)
   
 参数填写说明如下：
    
@@ -87,9 +87,9 @@
 - 
 注册信息填写完毕后，点击“提交”，生成一条状态是“新建待审核”的注册信息，后台运营人员进行审核，审核生效后，完成注册。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/av1xucDoSiGJaCK1dpk7Pg/zh-cn_image_0000002792877888.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/UQ28ie8FQdS4SmI3S2a5Jg/zh-cn_image_0000002834465967.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/-pbfAl9DTWKXyP_N_c7BQA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/VXJO0WO8RpidCBpdvA_r0A/note_3.0-zh-cn.png) 
  
 状态为新建待审核，表示未完成注册。不能编辑、删除该条注册信息。
   
@@ -103,4 +103,4 @@
 - 
 注册成功后，平台生成合作伙伴唯一标识（归因角色ID，用于归因过程中，标识相应的归因角色），在注册列表页展示已注册的信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/I5JoJ8yfSzSBy2BpxKUXZw/zh-cn_image_0000002821837795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Pe7u2Rz-TEGVvK4w35ictA/zh-cn_image_0000002806146216.png)

@@ -11,7 +11,7 @@
  
 音频渲染流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/5VLxoqw6SC2p1WDTRKF6tg/zh-cn_image_0000002703506142.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/hpmzMv2NRVOQX7Bz2wWYkA/zh-cn_image_0000002835386867.png)
  
 
 - 应用（Application）：用户或上层软件发起音频播放请求的起点。
@@ -276,7 +276,7 @@ schedule_service/TASK_DETECTION: [audio_detect.cpp (UpdateAudioRecord:76)] Get A
  
 
 - 针对数据读取异常的情况，可通过可视化PCM dump数据来进行佐证，发现应用给过来的数据有问题。如下图所示PCM音频数据中确实有一段无声：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/j8c2RDrUSEqY4epsesyj_Q/zh-cn_image_0000002733345335.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/5rVGBr2PSEGB_W681RE2Vg/zh-cn_image_0000002806947212.png)
  
 
  
@@ -307,7 +307,7 @@ schedule_service/TASK_DETECTION: [audio_detect.cpp (UpdateAudioRecord:76)] Get A
  
 
 - 同时，可以通过trace日志进一步佐证AudioRenderer实例异常释放（可选操作）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/mOQPdxmuTQiOCrzh5xlDsQ/zh-cn_image_0000002703666060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Mg5ul6JsS6KeoRoOhXYRXg/zh-cn_image_0000002806947210.png)
  
 
  

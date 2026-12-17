@@ -34,12 +34,12 @@ ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个�
 #### [h2]方式一
 
 
-- 点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/9dUdEaZlQ22xKbQVzEUWkg/zh-cn_image_0000002791841252.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/X4GS9YzcSYqsRWVwkRqrcA/zh-cn_image_0000002820721197.png)按钮打开配置界面。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/L-e3CHPXRmO31SDjnXMXQQ/zh-cn_image_0000002820681185.png)
+- 点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/rm1TOBZWRHGBR3rfWicBbA/zh-cn_image_0000002798751214.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/6MGVtuz0RIeqWnFnFGriZw/zh-cn_image_0000002827031187.png)按钮打开配置界面。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/t-DxbF45Qi6kkDCHrCOyAw/zh-cn_image_0000002827191143.png)
  
 
 - 在配置界面点击故障分析，勾选未定义行为检测。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/EOATreqvSjuxoD-CtkCwCg/zh-cn_image_0000002792001222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/7XwQ3G9zTROtCO-rtIz5IQ/zh-cn_image_0000002827191141.png)
  
 
  
@@ -55,7 +55,7 @@ ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个�
  "ubsanEnabled": true
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/WMclUBRgQxqUhDPLgRj2cw/zh-cn_image_0000002792001226.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Pfvg-YNISyW-DrxGDkD-KQ/zh-cn_image_0000002798591298.png)
  
 
 - 在需要开启UBSan的模块中，通过添加构建参数开启UBSan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
@@ -63,7 +63,7 @@ ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个�
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/UPXcbunSTx2HTgf0C-XfMg/zh-cn_image_0000002791841248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/NwYZAOCHRGmlyH91cGwsYA/zh-cn_image_0000002798751216.png)
  
 
  
@@ -75,4 +75,4 @@ ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个�
 - 运行或调试当前应用。
 
 - 当检测出未定义行为时，弹出UBSan log信息，点击信息中的链接即可跳转到未定义行为的代码处。日志中的异常检测类型请参考[UBSan异常检测类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ubsan-detection#section124211321406)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/8qKaYSA6RV23suNQDcTXPg/zh-cn_image_0000002791841246.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/pcOjqgptRUuEsj1lyAP1Tg/zh-cn_image_0000002827191145.png)

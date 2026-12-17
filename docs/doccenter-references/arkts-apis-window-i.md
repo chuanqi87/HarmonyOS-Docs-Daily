@@ -4,7 +4,7 @@
 # Interfaces (其他)
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/XyK_x1W5RFqjsZv8f2Cjag/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/273sy-gwTtifC_z0A5Wn9Q/note_3.0-zh-cn.png)      
       
        
 -         
@@ -221,7 +221,7 @@ HarmonyOS各设备不支持此能力。
      
 窗口矩形区域。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/V5D-l-AKReeQWVJsMZmxAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/z1JaFo70RieT8HkP85fy6g/note_3.0-zh-cn.png)       
        
 与[RectInVP](#rectinvp23)相比，Rect使用像素（px）作为单位，适用于需要精确控制像素的场景；RectInVP使用虚拟像素作为单位，能够自动适配不同屏幕密度，更推荐在大多数UI场景中使用。
       
@@ -299,11 +299,11 @@ HarmonyOS各设备不支持此能力。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/eMNls7HsSASXr5f6bypl4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/b9MV9nYQQFeqZHvvlXzt3Q/note_3.0-zh-cn.png)       
        
 示意图展示了leftRect、topRect、rightRect、bottomRect的含义。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/9T_a7wcRTZGKxaRJxYEEjw/zh-cn_image_0000002821838571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/z81-kSOEQe6t_A4FuYXjqg/zh-cn_image_0000002834466751.png)
       
      
     
@@ -725,7 +725,7 @@ HarmonyOS各设备不支持此能力。
      
 系统能力： SystemCapability.Window.SessionManager
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/C0N7dSt0RvCcA093qPV4Cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/z4ILYn0mRJ-IStqYfctrsg/note_3.0-zh-cn.png)       
        
 针对maxWidth、maxHeight、minWidth、minHeight属性：
        
@@ -1042,7 +1042,7 @@ HarmonyOS各设备不支持此能力。
           | duration          | number          | 否          | 是          |           
 动画播放的时长，单位毫秒（ms）。
           
-取值范围为[0, 3000]。默认值为0，表示不播放动画。
+取值范围为[0, 3000]，超出取值范围时会返回错误码1300016。默认值为0，表示不播放动画。
           
 根据动画曲线类型决定是否必填。
                  
@@ -1157,7 +1157,11 @@ HarmonyOS各设备不支持此能力。
                       
           | config          | [WindowAnimationConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-i#windowanimationconfig20)          | 否          | 否          | 本次转场动画配置。        
         
-          | opacity          | number          | 否          | 是          | 不透明度，转场动画作用的窗口属性，值为0时窗口完全透明，默认值为1.0。当动画类型为WindowTransitionType.DESTROY时，代表动画终点的不透明度。取值范围0~1.0，在动画结束时恢复为1.0。        
+          | opacity          | number          | 否          | 是          |           
+不透明度，转场动画作用的窗口属性，值为0时窗口完全透明，默认值为1.0。当动画类型为WindowTransitionType.DESTROY时，代表动画终点的不透明度。取值范围为[0, 1.0]，超出取值范围时会返回错误码1300016。在动画结束时恢复为1.0。
+          
+该参数以float32精度存储，通过[getWindowTransitionAnimation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#getwindowtransitionanimation20)获取的值可能因系统内的double与float转换导致精度截断而与传入值存在细微差异。
+                 
              
      
     

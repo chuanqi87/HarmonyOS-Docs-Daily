@@ -14,12 +14,12 @@
 #### 解决方案
 
 
-- 配置元服务链接：作为目标方提供App Linking跳转能力时，您的账号需要是[企业开发者](https://developer.huawei.com/consumer/cn/doc/start/edrna-0000001062678489)账号，且已开通了[App Linking服务](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-applinking-enable-0000001058870473)。具体配置步骤参考[创建元服务链接](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-applinking#section48651523147)。
+- 配置元服务链接：作为目标方提供App Linking跳转能力时，您的账号需要是[企业开发者](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-edrna-0000002752527889)账号，且已开通了[App Linking服务](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-applinking-enable-0000001058870473)。具体配置步骤参考[创建元服务链接](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-applinking#section48651523147)。
 
 - 将配置的元服务链接点击发布，使其处于“已生效”状态。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/pSjXAi8mRmWMZP8e6U7IHA/zh-cn_image_0000002628398484.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/jDzUkLRBSr6WkCiKtbKiBw/zh-cn_image_0000002628398484.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/8YLEiTyeT1SYX970_DlVpw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/dHFaBT4CRL-WY2bMz9nLnA/note_3.0-zh-cn.png) 
 
 App Linking链接状态处于“已生效”时，暂不支持删除。
  

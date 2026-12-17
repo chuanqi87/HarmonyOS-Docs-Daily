@@ -7,11 +7,11 @@
      []()[]()     
 #### 接口介绍
      
-开发者可以查阅API文档，获取关键资产更新接口的详细说明：异步接口[update(query: AssetMap, attributesToUpdate: AssetMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetupdate)、同步接口[updateSync(query: AssetMap, attributesToUpdate: AssetMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetupdatesync12)。
+开发者可以查阅API文档，获取关键资产更新接口的详细说明：异步接口[update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetupdate)、同步接口[updateSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetupdatesync12)。
      
 在更新关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/RE0p8quESUqpPb1D01WEiw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/esliAm_oQuqNOIBW7A2Azg/caution_3.0-zh-cn.png)       
        
 下表中“ALIAS”和名称包含“DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
       
@@ -149,7 +149,7 @@ attributesToUpdate的参数列表：
      []()[]()     
 #### 代码示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/cNIbke-vQy6R7o5F2j2h0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/bC6hS4VYTmKf9CVlqA9Bow/note_3.0-zh-cn.png)       
        
 本模块提供了异步和同步两套接口，以下为异步接口的使用示例，同步接口详见[@ohos.security.asset (关键资产存储服务)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset)。
        

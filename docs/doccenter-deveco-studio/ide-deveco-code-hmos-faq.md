@@ -11,7 +11,7 @@
  
 执行安装命令或检验环境搭建等命令时，提示没有node权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/tBFXwKKbTX-b0zfJyZMkxA/zh-cn_image_0000002808886377.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Sfd3mb-7QF2Hs31-Hz3gmQ/zh-cn_image_0000002821822629.png)
  
 可能原因
  
@@ -31,7 +31,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 问题现象
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/l5TxLmftRiSJV9t_i_6WVg/zh-cn_image_0000002808766297.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/sYSlDhlqQvOlNPiLR-FgyQ/zh-cn_image_0000002821822625.png)
  
 可能原因
  
@@ -69,7 +69,7 @@ export XDG_CONFIG_HOME=~/.config    # ~/.config用户可自定义为其它路径
  
 在鸿蒙电脑上执行npm install -g @deveco/deveco-code@stable命令安装DevEco Code时，有报错提示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/rkUY9DwrRiWfW2_UovYdfA/zh-cn_image_0000002808766301.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Gu2J319ASkWDCjKGZVhBMw/zh-cn_image_0000002821742627.png)
  
 可能原因
  
@@ -87,7 +87,7 @@ export XDG_CONFIG_HOME=~/.config    # ~/.config用户可自定义为其它路径
  
 在鸿蒙电脑DevEco Studio中安装DevEco Code时，弹窗提示“无法运行来自非应用市场的扩展程序”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/wXy_DSM1SKqgcEbhZeL5Ow/zh-cn_image_0000002808766293.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/1yT1dauYTlq-u3fgzB2aHg/zh-cn_image_0000002793022688.png)
  
 可能原因
  
@@ -97,7 +97,7 @@ export XDG_CONFIG_HOME=~/.config    # ~/.config用户可自定义为其它路径
  
 点击弹窗中的去设置 > 隐私和安全，开启运行来自非应用市场的扩展程序后，重新安装DevEco Code。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/1NdE282pQZiVRoW7DCkq1w/zh-cn_image_0000002808886379.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/idmz_t2nQtCAroRLHqezvw/zh-cn_image_0000002821742631.png)
  
  
 []()[]()
@@ -107,7 +107,7 @@ export XDG_CONFIG_HOME=~/.config    # ~/.config用户可自定义为其它路径
  
 在鸿蒙电脑DevEco Studio中安装DevEco Code时，报安装失败。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/mh4wmKu9Q8q0ST8imZPWwA/zh-cn_image_0000002808886381.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/nYsQ3DShR4GtKZITu3Dr4w/zh-cn_image_0000002792862714.png)
  
 可能原因
  
@@ -142,11 +142,11 @@ npm install -g @deveco/deveco-code
  
 
 - 升级：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/I2vLnh6OTY20MC8FY09-Kg/zh-cn_image_0000002808886383.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/2xCZV9wyRi6VhpZpQKV8eg/zh-cn_image_0000002793022684.png)
  
 
 - 卸载：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/IQO0I2hITjKZ_J2pjl6Ang/zh-cn_image_0000002808766295.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/eTUNOMw6TC6HJFXs5o4xPA/zh-cn_image_0000002792862718.png)
  
 
  
@@ -157,3 +157,23 @@ npm install -g @deveco/deveco-code
 解决措施
  
 重新配置环境变量，具体请参考[搭建环境（鸿蒙电脑）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-install#section193914295163)。
+ 
+ 
+[]()[]()
+#### 在鸿蒙电脑DevEco Code中，实名后依然无法通过实名制验证
+
+问题现象
+ 
+在鸿蒙电脑DevEco Code中，实名后依然无法通过实名制验证,  登录已经实名的账号后，界面依然进入到实名制界面。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ZXvHNFRuT2ivGyZp0r5j4Q/zh-cn_image_0000002792862720.png)
+ 
+可能原因
+ 
+本地缓存的认证信息已经过期，需要重置刷新。
+ 
+解决措施
+ 
+在终端中输入deveco auth reset重置认证信息后，重新登录。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/pr1K6vgRTSSm_vzvoOg0JQ/zh-cn_image_0000002793022690.png)

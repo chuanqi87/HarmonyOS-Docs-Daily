@@ -85,7 +85,7 @@ Socket发起网络传输任务。
      []()[]()     
 #### [h2]开发步骤
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ALKEV4oLRraKl38a3NRhXQ/zh-cn_image_0000002793037418.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/5zW_FJp_SAay4teAvgE-Fg/zh-cn_image_0000002834385517.png)
     
     
      []()[]()     
@@ -97,7 +97,7 @@ Socket发起网络传输任务。
        
 根据当前网络传输任务通过[netBoost.setSceneDesc()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/networkboost-netboost#netboostsetscenedesc)设置多网场景，帮助系统进行多网并发管控和业务时长分析，当前对于文件分片上传任务选择'upload'场景。
        
-```ts
+```TypeScript
 /**
  * Enter or exit 'upload' scene.
  * @param enter true enter,false exit.
@@ -120,7 +120,7 @@ export function setUploadSceneDesc(enter: boolean): boolean {
        
 通过[netHandover.getMultiPathQuotaStats()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/networkboost-nethandover#nethandovergetmultipathquotastats)获取当前多网配额，包括次数和时长等，应用可按需添加业务逻辑如提示用户剩余配额等。
        
-```ts
+```TypeScript
 /**
  * Obtain multi-network quota information.
  * @returns multi-network quota.
@@ -139,7 +139,7 @@ export function getMultiPathQuota(): netHandover.MultiPathQuota | undefined {
        
 通过[netHandover.requestMultiPath()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/networkboost-nethandover#nethandoverrequestmultipath)请求开启多网，支持Wi-Fi和蜂窝并发以及主卡和副卡并发，不支持开发者指定并发组合，并发组合由系统决定。
        
-```ts
+```TypeScript
 /**
  * Request a multi-network path.
  * @returns Returns true on success, otherwise false.
@@ -165,7 +165,7 @@ export function requestMultiPath(): Promise<boolean> {
        
 多网请求成功后还需要使用[netHandover.on('multiPathStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/networkboost-nethandover#nethandoveronmultipathstatechange)监听多网状态，确认多网络通路的使能与可用情况，记录可用的NetHandle信息。
        
-```ts
+```TypeScript
 /**
  * Enable multi-network listening.
  * @param netHandleChange The callback when the netHandle changes.
@@ -195,7 +195,7 @@ export function setOnMultiPathStateChange(netHandleChange: NetHandleChange) {
        
 封装网络查询函数，通过[connection.getAllNetsSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetallnetssync10)获取当前所有网络信息。由于网络传输任务一般放在子线程实现，而当前无法跨线程传递Socket对象和NetHandle对象，为了在子线程实现网络与Socket绑定需要获取所有网络信息，再通过之前请求多网后记录的NetHandle对象的ID找到指定网络在执行绑定操作；如果应用业务不涉及多线程问题可直接绑定上一步多网状态监听中获取到的NetHandle。
        
-```ts
+```TypeScript
 /**
  * Get all netHandles.
  * @returns Returns all netHandles on success,otherwise returns undefined
@@ -221,7 +221,7 @@ export function getAllNetHandles(): connection.NetHandle[] | undefined {
        
 遍历获取到的所有网络，将多网状态监听中记录的可用网络通过bindSocket()绑定到Socket上，后续的TCP Socket进行网络传输任务时将会使用绑定的网络。
        
-```ts
+```TypeScript
 /**
  * Binds the socket to the specified network path.
  * @param socketInstance  socket client.
@@ -265,22 +265,22 @@ export async function bindSpecifiedNet(socketInstance: socket.TCPSocket, netId: 
        
 封装文件处理类，设置分片文件数据结构，包括当前文件片段数量、开始位置、分片大小、片段重试次数等信息。
        
-```ts
+```TypeScript
 /**
  * File upload chunk info.
  * */
 export class FileUpChunk {
-  chunkNumber: number = 1;
-  startPosition: number = 0;
-  chunkSize: number = 0;
-  buffer: ArrayBuffer = new ArrayBuffer(0);
-  retryTimes: number = 0;
+  public chunkNumber: number = 1;
+  public startPosition: number = 0;
+  public chunkSize: number = 0;
+  public buffer: ArrayBuffer = new ArrayBuffer(0);
+  public retryTimes: number = 0;
 }
 ```
        
 提供方法根据文件大小计算分片规格，开发者可根据业务需要自行实现分片策略。
        
-```ts
+```TypeScript
 function getChunkSize(fileSize: number): number {
   const MB = CommonConst.MIN_SLICE_FILE_SIZE;
   const fullMBs = Math.floor(fileSize / MB);
@@ -292,7 +292,7 @@ function getChunkSize(fileSize: number): number {
        
 通过[fileIo.statSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileiostatsync)获取待上传文件的大小等信息，按照计算出的分片规格对文件进行分片处理。
        
-```ts
+```TypeScript
 /**
  * Splits the file into segments.
  * @param file An opened file
@@ -317,7 +317,7 @@ export function splitFile(file: fileIo.File): FileUpChunk[] {
     return chunks;
   } catch (error) {
     const err: BusinessError = error as BusinessError;
-    hilog.error(DOMAIN, TAG, `[splitFile] errror:${err.code},${err.name}`);
+    hilog.error(DOMAIN, TAG, `[splitFile] error:${err.code},${err.name}`);
     return [];
   }
 }
@@ -329,7 +329,7 @@ export function splitFile(file: fileIo.File): FileUpChunk[] {
        
 封装分片文件上传类，提供初始化分片上传接口，通知服务端待上传文件片段对应的存储路径。此处代码片段仅供参考，开发者可以根据自己业务的实际实现方式调整通信格式、请求参数等。
        
-```ts
+```TypeScript
 /**
  * Initializes the upload.
  * @param host Server host.
@@ -398,7 +398,7 @@ async function initMultiPartUpload(host: string, port: number,
        
 封装网络上传接口，包括创建TCP Socket实例并绑定到指定网络NetHandle、设置网络请求头等配置、通过[TCPSocket.send()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#send-2)方法发送请求至服务端并通过[TCPSocket.on('message')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#onmessage-1)监听响应。
        
-```ts
+```TypeScript
 /**
  * Upload file segment.
  * @param host Server host.
@@ -450,13 +450,13 @@ async function uploadSegment(host: string, port: number, initResult: InitiateMul
         } as UploadPartResult);
       } else {
         hilog.error(0x0000, 'FilePartsUploadManager',
-          `[uploadPart] onMessage--> fileChunkId:${fileChunk.chunkNumber} upload Faild`);
+          `[uploadSegment] onMessage--> fileChunkId:${fileChunk.chunkNumber} upload Failed`);
         return undefined;
       }
     } catch (error) {
       const err: BusinessError = error as BusinessError;
       hilog.error(0x0000, 'FilePartsUploadManager',
-        `[uploadPart] buffer.from error:${err.code},${err.name},fileChunkId:${fileChunk.chunkNumber}`);
+        `[uploadSegment] buffer.from error:${err.code},${err.name},fileChunkId:${fileChunk.chunkNumber}`);
       return undefined;
     }
   } else {
@@ -467,7 +467,7 @@ async function uploadSegment(host: string, port: number, initResult: InitiateMul
        
 通过网络上传接口封装文件片段传输方法，包括读取当前文件片段、为当前NetHandle创建子线程发起上传任务、根据文件分片信息更新上传进度、以及失败重试等逻辑。在当前片段传输完毕后循环调用此方法上传剩余片段，直至无片段剩余。
        
-```ts
+```TypeScript
 /**
  * Upload file segment using assigned net.
  */
@@ -513,7 +513,7 @@ private async uploadFileChunkWithNet(netHandle: connection.NetHandle) {
        
 遍历NetHandle调用上传文件片段方法，为每个网络通路分配网络传输任务，实现多网络通路并发传输文件片段的效果。
        
-```ts
+```TypeScript
 /**
  * Start upload file.
  */
@@ -540,7 +540,7 @@ public startUpload() {
        
 全部文件片段上传完毕后，通知服务端文件片段顺序，进行文件整合。
        
-```ts
+```TypeScript
 /**
  *  Merge all file segments.
  * */
@@ -571,7 +571,7 @@ private async mergeSegmentsOnServer() {
        
 通过[netHandover.releaseMultiPath()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/networkboost-nethandover#nethandoverreleasemultipath)释放多网，注销相关的监听方法。
        
-```ts
+```TypeScript
 /**
  * Stop multi net path.
  * */
@@ -616,7 +616,7 @@ export function setOffMultiPathStateChange() {
      []()[]()     
 #### [h2]开发步骤
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/T5Nw8Y3hTtaZxGrl6igPag/zh-cn_image_0000002792877448.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/IXS86m44RG6GirD0MeMAtA/zh-cn_image_0000002805985828.png)
     
     
      []()[]()     
@@ -626,7 +626,8 @@ export function setOffMultiPathStateChange() {
      
 封装文件下载类，提供下载文件方法，根据下载对象链接与网络netId新建线程，发起文件下载任务。
      
-```ts
+```TypeScript
+// ...
 /**
  * Start download file.
  * */
@@ -656,7 +657,7 @@ public async startDownload() {
       } else {
         // download failed,retry again
         this.retryDownload();
-        hilog.error(DOMAIN, TAG, `[startDownload] upload failed`);
+        hilog.error(DOMAIN, TAG, `[startDownload] download failed`);
       }
     } catch (error) {
       // download failed,retry again
@@ -674,7 +675,8 @@ public async startDownload() {
      
 使用默认网络下载第一个文件，刷新对应的下载进度。
      
-```ts
+```TypeScript
+// ...
 /**
  * Downloads the first file using the specified netHandle.
  * @param netHandle The specified netHandle to access the server.
@@ -721,7 +723,7 @@ private startDownFirstFile(netHandle: connection.NetHandle) {
      
 如果多网请求成功，在监听多网状态变更的回调中获取新的可用网络NetHandle，使用新网络NetHandle发起第二个文件的下载任务，达到并发下载的效果。
      
-```ts
+```TypeScript
 private netHandleChange: NetHandleChange = {
   onMultiNetSuccess: async (netHandle: connection.NetHandle): Promise<void> => {
     this.multiNetHandle = netHandle;

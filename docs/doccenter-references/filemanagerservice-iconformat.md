@@ -3,12 +3,20 @@
 []()[]()  
 # 图标格式说明
  
+
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Ka3pNk9oSTuXkCh8ESrqdA/note_3.0-zh-cn.png) 
  
+从API版本26.0.1开始，新增支持.app文件后缀。
+  
+
+  
 
 
  | 文件后缀  | UTD-ID 
   
  | .hap  | openharmony.hap 
+ 
+ | .app  | openharmony.app 
  
  | .dot  | com.microsoft.word.dot 
  

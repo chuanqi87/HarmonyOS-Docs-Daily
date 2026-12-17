@@ -31,7 +31,7 @@
 - 具备默认浏览器权限的应用才可以被设置为默认浏览器。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/KazLqPDeTaiP9FekRNBCZA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Zd9XnM0FRXu8J8EaciFSPg/note_3.0-zh-cn.png) 
 
 默认浏览器权限管控将于HarmonyOS下一个正式发布版本生效。请有需要的开发者尽快申请该权限，以免影响功能。
  
@@ -79,7 +79,7 @@ RequestContext参数类型中，RequestContext.getClientSessionId()方法仅在C
  
 此变更涉及应用适配。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/vGYFarQWSaqkIcJ2klXCEQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/TFum2zfvQ1ODPjKrmiT-eg/note_3.0-zh-cn.png) 
 
 此变更涉及的接口为26.0.0 Beta版本新增接口，因此仅在26.0.0 Beta版本上新建应用或已将应用升级至26.0.0 Beta版本的开发者需予以关注。
  
@@ -235,7 +235,7 @@ let agentOnData = (method: string, context: RequestContext) => {
 
 变更原因
  
-图片解码后的宽×高像素乘积超过5000万时，按原图尺寸解码会占用大量内存，内存压力大甚至存在稳定性问题。为控制内存占用，该场景下[autoResize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#autoresize)属性默认值变更为true，即图片解码过程中开启降采样解码。该判断仅与图片像素尺寸相关，与图片文件大小及图片格式无关。
+图片解码后的宽×高像素乘积超过5000万时，按原图尺寸解码会占用大量内存，内存压力大甚至存在稳定性问题。为控制内存占用，该场景下对[autoResize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#autoresize)属性的行为进行了优化。该判断仅与图片像素尺寸相关，与图片文件大小及图片格式无关。
  
 变更影响
  
@@ -243,12 +243,14 @@ let agentOnData = (method: string, context: RequestContext) => {
  
 
 - 
-变更前：未设置[autoResize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#autoresize)时，Image组件的autoResize属性默认为false，即图片解码过程中不自动缩放，按原图尺寸解码。
+API版本26.0.0之前：未设置[autoResize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#autoresize)时，Image组件的autoResize属性默认为false，即图片解码过程中不自动缩放，按原图尺寸解码。
  
 
 - 
-变更后：未设置autoResize时，如果图片解码后的宽×高像素乘积超过5000万，Image组件的autoResize默认设置为true，此时图片解码过程中会自动缩放，根据显示区域尺寸降采样解码。
+API版本26.0.0：未设置autoResize时，如果图片解码后的宽×高像素乘积超过5000万，Image组件的autoResize默认值变更为true，此时图片解码过程中会自动缩放，根据显示区域尺寸降采样解码。
  
+
+- API版本26.0.1及之后：未设置autoResize时，如果解码前的原图宽×高像素乘积超过5000万，系统会自动开启降采样解码，在保持宽高比的前提下等比缩小，使解码后的像素总数不超过5000万。
 
  
 起始 API Level
@@ -282,7 +284,7 @@ Image($r('app.media.large_image'))
  
 此变更涉及应用适配。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/yHn1Y3uxRXm_DVYqK-t9NA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/sAMowqn-RR6roWBFDqa82w/note_3.0-zh-cn.png) 
 
 此变更涉及的接口为26.0.0 Beta版本新增接口，因此仅在26.0.0 Beta版本上新建应用或已将应用升级至26.0.0 Beta版本的开发者需予以关注。
  
@@ -351,11 +353,11 @@ struct MaterialScopeExample {
  
 变更前，Column组件通过systemMaterial设置了沉浸光感，沉浸光感效果生效。示例图片如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/wiJwj7t3ShalPXGjWxFDqA/zh-cn_image_0000002744123695.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/WFnIJnozQJebdkQ6pUZydg/zh-cn_image_0000002744123695.jpg)
  
 变更后，Column组件通过systemMaterial设置了沉浸光感，由于不处于生效范围内，沉浸光感效果不生效。示例图片如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/dFNB4dONSMCM3oWFcXKntw/zh-cn_image_0000002714364828.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/lwFU4VkPRGu3Fv0XdVKxUQ/zh-cn_image_0000002714364828.jpg)
  
 起始 API Level
  
@@ -458,11 +460,11 @@ struct MaterialScopeAdaptExample {
  
 在自定义组件中，为Column组件设置了沉浸光感，处于生效范围外，沉浸光感效果不生效。示例图片如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/iErj1mPWRIqSCKBmpjdxdw/zh-cn_image_0000002743963725.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gGY_EfgVTD-YV_AOteMSxA/zh-cn_image_0000002743963725.jpg)
  
 在Navigation标题栏中，为Column组件设置了沉浸光感，处于生效范围内，沉浸光感效果生效。示例图片如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Iu3l8eYCQYerFKxtEH0jdw/zh-cn_image_0000002714524792.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/CeQDYlK1QcevP8dqGU9ZGQ/zh-cn_image_0000002714524792.jpg)
  
 
 - 
@@ -563,11 +565,11 @@ struct TabsCustomTabBarExample {
  
 在自定义组件中，为Column组件设置了沉浸光感，处于生效范围外，沉浸光感效果不生效。示例图片如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/3cbUxKXpQ5emVL4Sx-tUtA/zh-cn_image_0000002744123697.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/bSgG3lquQReUN_mcMvvDSw/zh-cn_image_0000002744123697.jpg)
  
 在底部TabBar中，为Column组件设置了沉浸光感，处于生效范围内，沉浸光感效果生效。示例图片如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/2g65_43NQcKBVxKV6IrnHg/zh-cn_image_0000002714364830.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Pcc6L_tEQNa9wunBP0T4xw/zh-cn_image_0000002714364830.jpg)
  
 
 - 
@@ -650,7 +652,7 @@ struct CustomDialogUser {
  
 使用CustomDialog的systemMaterial属性开启弹窗的沉浸光感效果，示例图片如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/4VsZEYfjRIKVZtaTgzhqtg/zh-cn_image_0000002743963727.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mLulpbpIRYCly1ZAqHkVDg/zh-cn_image_0000002743963727.jpg)
  
 
  
@@ -670,7 +672,7 @@ struct CustomDialogUser {
  
 此变更涉及应用适配。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/mDOwugInRqaASq8Jxhr89g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/02kdFy2ZS4KN0RMDMiVE9A/note_3.0-zh-cn.png) 
 
 此变更已做版本隔离，变更仅在应用的targetSdkVersion设置为大于等于26.0.0时生效。
  
@@ -740,7 +742,7 @@ musl/unistd.h中access、faccessat等接口。
  
 此变更涉及应用适配。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/myBS4zbVQJOflJYx6A_kyA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Na7KTWa7T9-AqjRXsXbJWg/note_3.0-zh-cn.png) 
 
 此变更涉及的接口为26.0.0 Beta版本新增接口，因此仅在26.0.0 Beta版本上新建应用或已将应用升级至26.0.0 Beta版本的开发者需予以关注。
  
@@ -812,7 +814,7 @@ musl/unistd.h中access、faccessat等接口。
  
 此变更涉及应用适配。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/lvtdJtztTe-elow946RxNg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Kr74MJSfTEuOxNtNDyak0A/note_3.0-zh-cn.png) 
 
 此变更涉及的接口为26.0.0 Beta版本新增接口，因此仅在26.0.0 Beta版本上新建应用或已将应用升级至26.0.0 Beta版本的开发者需予以关注。
  

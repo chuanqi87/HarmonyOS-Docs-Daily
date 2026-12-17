@@ -13,7 +13,7 @@
 ohpm cache clean  [<@group>/]<pkg> [options]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/RtDHKoZLRrqOINhb4R6yxQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/e_gkhlg0TOqopluqVDo-VQ/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。ohpm 26.0.0.410版本新增。
@@ -40,7 +40,7 @@ ohpm cache clean  [<@group>/]<pkg> [options]
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -52,7 +52,7 @@ ohpm cache clean  [<@group>/]<pkg> [options]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -64,7 +64,7 @@ ohpm cache clean  [<@group>/]<pkg> [options]
 
 - 默认值：all
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 26.0.0.410版本开始，可以在ohpm cache clean [<@group>/]<pkg> 命令后配置--v <string>参数，用于清除包下指定版本的元数据缓存文件。若未配置--v，则清除指定包全部的元数据缓存文件；若未设置具体版本，则清除指定包的all.json元数据缓存文件。
@@ -83,7 +83,7 @@ ohpm cache clean
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/kODe3YnZRXmfmyrMzD1kpQ/zh-cn_image_0000002808886825.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/vtjFO-wjTf-wz-Xxi-sxig/zh-cn_image_0000002821743325.png)
  
 示例2
  

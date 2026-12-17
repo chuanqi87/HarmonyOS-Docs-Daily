@@ -34,13 +34,13 @@ ASCF对比小程序有一些已知的不支持的接口，调用后运行会导�
 - 
 []()[]()点击DevEco Studio底部的Log。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/RHk7D4cfSLS4x7NxFGc8Gw/zh-cn_image_0000002825599535.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/PmQPFBIGQMG8RRcs1X6lvg/zh-cn_image_0000002835582933.png)
   
 
 - 
 []()[]()在搜索栏搜索JSVM，根据报错排查代码，比如根据Cannot read properties of undefined (reading 'height')排查height。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ovUFT8iQQEqBEEqPLwoemg/zh-cn_image_0000002825519569.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/uNZ2GpYvSeuOxBV1PUiynQ/zh-cn_image_0000002807143288.png)
   
 
   

@@ -12,13 +12,13 @@
 本文基于常见应用的页签导航效果，给出对应的实现方案。不同页签导航效果如下图所示。
  
 图1 底部导航效果示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/nxKQ71E9SDGMQiA8YzkSJQ/zh-cn_image_0000002229451797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jV6PhRefQlWmupP-_NhQJg/zh-cn_image_0000002835387643.png)
  
 图2 顶部导航效果示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/_Vn1AhKyRWm_s0GtlU2UXg/zh-cn_image_0000002229337321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/RYt_zFu-QeagKRQBeQLG8g/zh-cn_image_0000002807107886.png)
  
 图3 侧边导航效果示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/WDzBYeijTjqnNXJF_a_ifg/zh-cn_image_0000002229337301.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/er5akaXYTJO8hfxOztZYww/zh-cn_image_0000002835387633.png)
  
  
 []()[]()
@@ -30,7 +30,7 @@
 
 基础底部导航属于常规导航，一般以图标加文字的形式展示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/wNzg26nTTVO8xQAtXcN8nA/zh-cn_image_0000002229337297.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZhYJ1IevSbyqCwk8I2amJA/zh-cn_image_0000002835547619.png)
  
 
 - 使用Tabs组件，设置barPosition为BarPosition.End控制导航条底部展示。Tabs组件嵌套tabContentBuilder自定义组件。
@@ -139,7 +139,7 @@ tabBuilder(title: Resource, index: number, selectedImg: Resource, normalImg: Res
 
 舵式导航是基础底部导航的一种扩展，中间按钮一般为核心功能，并且在设计效果上中心图标可以超出导航条的高度，两侧为普通操作按钮。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/rHIf_vv8Tfa5FQgxpxASHg/zh-cn_image_0000002193851932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ximMui3DQPqqE5KwXkv6LA/zh-cn_image_0000002806947974.png)
  
 
 - 使用Tabs组件，设置barPosition为BarPosition.End控制导航条底部展示。Tabs组件嵌套TabContent组件实现内容区。
@@ -234,7 +234,7 @@ Tab(selectImage: Resource, defaultImage: Resource, title: string | Resource, mid
 
 居左对齐导航属于常规导航，由于Tabs组件导航只能居中展示，无法通过tabBar属性设置导航条。为实现居左对齐样式，可使用自定义布局替代tabBar控制按钮对齐方向。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/trXzRiGaQjO9HN4pjEk0AA/zh-cn_image_0000002194011508.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/XsXN3JPeS8Cv8G_drFTuhQ/zh-cn_image_0000002807107896.png)
  
 
 - Stack组件中嵌套Row组件和Column组件，实现导航条文字和下划线两部分。
@@ -375,7 +375,7 @@ private getCurrentIndicatorInfo(index: number, event: TabsAnimationEvent): Recor
 
 可滑动导航样式在居左对齐基础上增加滑动功能，适合页签数较多场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/VJW0YH10RyKhTQ48csuckQ/zh-cn_image_0000002194011516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/x1Tr_KKyS4-FFR8hJG00pA/zh-cn_image_0000002806947978.png)
  
 实现方式与居左对齐样式相同，唯一区别在于导航布局中嵌套List组件实现可滑动效果。
  
@@ -410,7 +410,7 @@ Row() {
 
 下划线导航样式属于常规导航，以文字加下划线的形式展示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/rvg6vqPpSp-pykVsAV7vqg/zh-cn_image_0000002193851928.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/a494PqN-TvKItj86vTdKtg/zh-cn_image_0000002835547621.gif)
  
 
 - 使用Tabs组件，设置barPosition为BarPosition.Start控制导航条顶部展示。通过tabBar属性和Builder装饰器实现导航。
@@ -460,7 +460,7 @@ tabBuilder(index: number, name: string | Resource) {
 
 背景高亮导航样式属于常规导航，通过背景色突出选中页签。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Dvp17rtsSDmu0Lpwqi375w/zh-cn_image_0000002229451809.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/aolSDDDcStuqLzfK3tboug/zh-cn_image_0000002807107900.png)
  
 
 - 使用Tabs组件，设置barPosition为BarPosition.Start控制导航条顶部展示。通过自定义布局实现导航背景高亮样式。
@@ -526,7 +526,7 @@ tabBuilder(tabName: string | Resource, tabIndex: number) {
 
 文字缩放式导航样式属于常规导航，通过字体加粗放大突出选中页签。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/4cwj_m0DSWS_lEOTsmedhA/zh-cn_image_0000002229451789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/-Q2w9A_rSmO_DYYvQwTIMw/zh-cn_image_0000002835547623.png)
  
 
 - 使用Tabs组件，设置barPosition为BarPosition.Start。通过tabBar属性和Builder装饰器实现导航。
@@ -569,7 +569,7 @@ tabBuilder(index: number, name: string | Resource) {
 
 双层嵌套样式拥有两层导航，外层嵌套内层，与单层导航相比可以容纳更多页签。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/PvQX2Z02STKQJN7_IZ_0jw/zh-cn_image_0000002229451793.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/_9CJ62d9QSW7pPtpW4cX_Q/zh-cn_image_0000002807107890.png)
  
 外层导航通过在TabContent组件设置tabBar属性，其中TabContent中嵌套List和子级Tabs。List组件嵌套subTabBuilder自定义组件实现内层导航。子级Tabs组件嵌套TabContent组件实现内容区。
  
@@ -641,7 +641,7 @@ subTabBuilder(tabName: string | Resource, tabIndex: number) {
 
 属于侧边导航类，通过List去实现左侧导航条区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/eCPpOHeuTlKM6lW5CLdOVA/zh-cn_image_0000002194011512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/CJmqunk8TTODcFLmbWXzxg/zh-cn_image_0000002835547615.png)
  
 基础侧边导航使用左右布局：左侧通过List组件与ListItem组件实现导航布局，右侧实现导航内容区。
  
@@ -682,7 +682,7 @@ Column() {
 
 抽屉式导航属于侧边导航类，核心思路是“隐藏”，点击入口或侧滑可以像“抽屉”一样拉出菜单。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/H3qo-6M5RaSFSKBeBHmFQA/zh-cn_image_0000002424305076.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/htmRRuU5SJG52jIa2fOySw/zh-cn_image_0000002807107892.png)
  
 
 - 使用[SideBarContainer组件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer#示例)实现侧边导航，并且通过设置该组件的showSideBar控制显示隐藏。在SideBarContainer实现左侧导航样式和右侧内容区。controlButton属性控制侧边导航按钮位置。

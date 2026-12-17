@@ -9,7 +9,7 @@
 
 以HAP为例，release模式的构建产物一般包含以下文件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/wViu8jfiT_iKvXsxdoQMGQ/zh-cn_image_0000002779406710.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/mOzvyliOSSuoLyoVU_eYiQ/zh-cn_image_0000002793022662.png)
  
 
 - resources：构建产物中的资源文件目录，如图片、媒体资源、配置文件等。
@@ -25,7 +25,7 @@
 - pkgContextInfo.json：构建产物中的语境信息表文件，用于运行时查找依赖库信息。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/DEwskjkXQtuKxDYwMgWXpQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/TzW-TQWDQnWMdRVi-6f5IQ/caution_3.0-zh-cn.png) 
 
 
 - resources.index文件中可以看到明文信息，为防止泄露，请勿将敏感信息直接明文配置在如string.json等资源文件中。
@@ -34,7 +34,7 @@
 
 - 以debug模式构建的HAP/HSP包中的ets目录下存在sourceMaps.map文件，此文件包含源码映射等信息。sourceMaps.map文件格式及解析流程请参考[ArkTS堆栈解析原理](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section5924954297)。
 
-- LiteWearable设备使用标准JS运行时，因此对应的应用开发在release模式下的构建产物中包含JS源码，请注意代码资产保护。
+- Lite Wearable设备使用标准JS运行时，因此对应的应用开发在release模式下的构建产物中包含JS源码，请注意代码资产保护。
 
  
 
@@ -51,7 +51,7 @@
 
 APP构建产物如下，其中包名取决于个人项目中的模块名，与下图可能不同：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/v0YHc0NuRmO4SFx_VvcsHg/zh-cn_image_0000002808886351.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/I0uS37CARr-mHGXYa4HGVg/zh-cn_image_0000002821742601.png)
  
 
 - entry-default.hap：由字节码、资源、三方库、配置文件等打包生成的entry类型的hap包，是App应用安装和运行的基本单元，application-default.hap是feature类型的hap包。

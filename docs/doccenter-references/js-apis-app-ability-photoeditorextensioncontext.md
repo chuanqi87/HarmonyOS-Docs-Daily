@@ -6,7 +6,7 @@
     
 PhotoEditorExtensionContext是PhotoEditorExtensionAbility的上下文，继承自ExtensionContext，提供PhotoEditorExtensionAbility的相关配置信息以及保存图片接口。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/oa8mfBy-RWekRok9t6IjuA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Goja5E7eTNOC33pVczc4FA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -133,7 +133,7 @@ struct Index {
      []()[]()     
 #### PhotoEditorExtensionContext.saveEditedContentWithImage
      
-saveEditedContentWithImage(pixeMap: image.PixelMap, option: image.PackingOption): Promise<AbilityResult>
+saveEditedContentWithImage(pixelMap: image.PixelMap, option: image.PackingOption): Promise<AbilityResult>
      
 传入编辑过的图片的PixelMap对象并保存。使用Promise异步回调。
      
@@ -147,7 +147,7 @@ saveEditedContentWithImage(pixeMap: image.PixelMap, option: image.PackingOption)
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | pixeMap          | [image.PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)          | 是          | 编辑过的图片image.PixelMap。        
+          | pixelMap          | [image.PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)          | 是          | 编辑过的图片image.PixelMap。        
         
           | option          | [image.PackingOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-i#packingoption)          | 是          | 设置打包参数。        
              

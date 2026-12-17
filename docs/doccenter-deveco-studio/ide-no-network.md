@@ -23,11 +23,11 @@
  
 [配置环境变量并打开命令行工具](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-commandline-get#section17776863449)，执行ohpm install命令，会生成oh_modules文件夹和oh-package-lock.json5文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/pDqjs3CuTO2HQFtdbSzyaQ/zh-cn_image_0000002779407304.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/EvfBsRuBS5CZ8AMjEVPxvQ/zh-cn_image_0000002821743869.png)
  
 将oh_modules文件夹和oh-package-lock.json5文件拷贝到无网络电脑的工程根目录下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/fsL_4Xg_S8uKRuaHqr6qGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2k0nSAYYSPyaGByXskGYrg/note_3.0-zh-cn.png) 
 
 有网环境和无网环境下使用的ohpm版本需保持一致，否则可能导致oh-package-lock.json5文件不生效。
  
@@ -53,11 +53,11 @@
  
 打开命令行工具，执行ohpm install命令，会生成oh_modules文件夹和oh-package-lock.json5文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/CKVNaqUnQFSHQqXobG58IQ/zh-cn_image_0000002779407306.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/ego9nGqIS-mhMC3eaHUgiw/zh-cn_image_0000002821823875.png)
  
 将oh_modules文件夹和oh-package-lock.json5文件拷贝到无网络电脑的工程根目录下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/gkty03sETuiyW9Bmomo54w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/L8fazUuhRyu98WpIEZaKQA/caution_3.0-zh-cn.png) 
 
 使用方法二时，需要确保可访问网络的电脑与无网络电脑中ohpm版本是一致的，以避免因oh-package-lock.json5文件版本不匹配而导致oh-package-lock.json5文件失效的问题。
  

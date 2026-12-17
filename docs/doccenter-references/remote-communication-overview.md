@@ -1988,7 +1988,7 @@ typedef void(* Rcp_ResponseCallback) (void *usrCtx, Rcp_Response *response, uint
  
  [1007900059](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900059-无法使用指定的密码)：无法使用指定的SSL密钥。
  
- [1007900060](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900060-远程服务器ssl证书或ssh秘钥不正确)：SSL对等证书或SSH远程密钥不正常。
+ [1007900060](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900060-远程服务器ssl证书或ssh密钥不正确)：SSL对等证书或SSH远程密钥不正常。
  
  [1007900061](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900061-无法识别或错误的http编码格式)：无法识别或错误的HTTP内容或传输编码。
  
@@ -4106,7 +4106,7 @@ Rcp_Response* HMS_Rcp_FetchSync (Rcp_Session * session, Rcp_Request * request, u
  
  [1007900059](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900059-无法使用指定的密码)：无法使用指定的SSL密钥。
  
- [1007900060](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900060-远程服务器ssl证书或ssh秘钥不正确)：SSL对等证书或SSH远程密钥不正常。
+ [1007900060](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900060-远程服务器ssl证书或ssh密钥不正确)：SSL对等证书或SSH远程密钥不正常。
  
  [1007900061](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900061-无法识别或错误的http编码格式)：无法识别或错误的HTTP内容或传输编码。
  

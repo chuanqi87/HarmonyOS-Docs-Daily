@@ -19,7 +19,7 @@
 
 启动耗时事件统计时间起点为用户点击屏幕，默认结束点为启动动效完成，使用者可调用[reportDrawCompleted](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#reportdrawncompleted10)接口根据实际情况传入定制结束时间。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/O1M4u4EvQFqnpfEv5yHLsw/zh-cn_image_0000002792877524.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/tgscP1pEQuirrY-A4HJlPg/zh-cn_image_0000002805985914.png)
  
 icon_input_time：用户点击屏幕时间点。
  
@@ -75,7 +75,7 @@ extend_time：开发者定制的启动耗时，该时间为手指离开屏幕到
   
 最大单帧耗时超过50ms则为滑动丢帧，具体规则为max_render_frametime或max_app_frametime超过50ms时会触发该事件上报。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/7mGUvfebR4yGlnsC2vWSHA/zh-cn_image_0000002821837431.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/QireXCU2T86DgYc0YaYNkQ/zh-cn_image_0000002834465597.png)
   
 
  
@@ -133,7 +133,7 @@ extend_time：开发者定制的启动耗时，该时间为手指离开屏幕到
  
 抓栈结果部分示例如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/PJv_BxNjSFa51TdyRVqnHQ/zh-cn_image_0000002821757433.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/3zTQN9-gQk-TTIgLIvduew/zh-cn_image_0000002806145848.png)
  
 此采样栈包含在滑动出现超过50ms卡顿时应用主线程调用信息，由于一般滑动卡顿过程较短，因此在出现问题时采集了一次调用栈。可根据同一场景卡顿上报的采样栈数据进行聚类，以判断该场景下滑动卡顿的具体根因。采样栈具体解析方法详见[主线程超时调用栈日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/apptask-timeout-guidelines#日志规格)。
  

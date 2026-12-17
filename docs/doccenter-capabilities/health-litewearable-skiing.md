@@ -197,27 +197,27 @@
      
       
 -        
-户外单板字段定义：[exerciseSequenceHelper.outdoorSnowboard.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#summaryfields-6)
+户外单板字段定义：[exerciseSequenceHelper.outdoorSnowboard.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#detailfields-6)
       
       
 -        
-户外双板字段定义：[exerciseSequenceHelper.outdoorSkiing.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#summaryfields-7)
+户外双板字段定义：[exerciseSequenceHelper.outdoorSkiing.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#detailfields-7)
       
       
 -        
-室内单板字段定义：[exerciseSequenceHelper.indoorSnowboard.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#summaryfields-8)
+室内单板字段定义：[exerciseSequenceHelper.indoorSnowboard.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#detailfields-8)
       
       
 -        
-室内双板字段定义：[exerciseSequenceHelper.indoorSkiing.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#summaryfields-9)
+室内双板字段定义：[exerciseSequenceHelper.indoorSkiing.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#detailfields-9)
       
       
 -        
-越野滑雪字段定义：[exerciseSequenceHelper.crossCountrySkiing.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#summaryfields-10)
+越野滑雪字段定义：[exerciseSequenceHelper.crossCountrySkiing.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#detailfields-10)
       
       
 -        
-滑雪登山字段定义：[exerciseSequenceHelper.skiMountaineering.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#summaryfields-11)
+滑雪登山字段定义：[exerciseSequenceHelper.skiMountaineering.DetailFields](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-exercisesequencehelper-lite#detailfields-11)
        
         
                    

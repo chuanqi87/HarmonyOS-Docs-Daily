@@ -4,9 +4,9 @@
 # 构建第一个HarmonyOS应用（ArkTS）
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/PPMTSS97SV-0KxW6ubUmhA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/kPerJGmQQ12_cFim7AQ-ZA/note_3.0-zh-cn.png) 
  
-为确保运行效果，本文以使用[DevEco Studio 26.0.0 Release版本](https://developer.huawei.com/consumer/cn/download/)为例。
+为确保运行效果，本文以使用[DevEco Studio 26.0.1 Release版本](https://developer.huawei.com/consumer/cn/download/)为例。
   
 
   
@@ -23,13 +23,13 @@
   
 若开发者需要进行Native相关工程的开发，请选择Native C++ 模板，更多模板的使用和说明请见[工程模板介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-template)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/vQgeYESHQSKYf1P7QE3myw/zh-cn_image_0000002821835981.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/4yHNO-VcSN23nHo62qlfmQ/zh-cn_image_0000002834464137.png)
   
 
 - 
-进入配置工程界面，Compatible SDK表示兼容的最低API Version，此处以选择26.0.0 为例，其他参数保持默认设置即可。
+进入配置工程界面，Compatible SDK表示兼容的最低API Version，此处以选择26.0.1 为例，其他参数保持默认设置即可。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/0p-cGzwGS6OAqpLSGa1P8Q/zh-cn_image_0000002821755981.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/G26GHXRlQiW7Z0xtIXLuUQ/zh-cn_image_0000002806144384.png)
   
 
 - 
@@ -41,7 +41,7 @@
 []()[]()
 #### ArkTS工程目录结构（Stage模型）
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Yt6-km0VT9SQz8XFs2MhiA/zh-cn_image_0000002793036044.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/CuZ5mKg1Squnrx3HHAxGBA/zh-cn_image_0000002834384143.png)
  
 
 - 
@@ -190,7 +190,7 @@ struct Index {
 - 
 在编辑窗口右上角的侧边工具栏，单击Previewer，打开预览器。第一个页面效果如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/9NubjzqOTLaDF3ojCnIjkg/zh-cn_image_0000002792876078.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/LAliv22yQ4SG2iF-4J4Jow/zh-cn_image_0000002805984452.png)
   
 
  
@@ -206,9 +206,9 @@ struct Index {
 - 
 新建第二个页面文件。在Project窗口，打开entry > src > main > ets，右键单击pages文件夹，选择New > ArkTS File，命名为Second，单击回车键。可以看到文件目录结构如下：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/f0fKT93yTti5bB-cYo-Tpw/zh-cn_image_0000002821835983.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/LU61A0r_Rx6WAQvCMMfckw/zh-cn_image_0000002834464139.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/o6FesOhCRD2fytI6ZzSniQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/l7gU0nG2TSqfzluw-Ki4HA/note_3.0-zh-cn.png) 
   
 开发者也可以在右键单击pages文件夹时，选择New > Page  > Empty Page，命名为Second，单击Finish完成第二个页面的创建。使用此种方式则无需再进行下文中第二个页面路由的手动配置。
   
@@ -393,9 +393,9 @@ struct Second {
   
 
 - 
-打开Index.ets文件，单击预览器中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/EFGVDUNtRGGJ3UUpr2IKjg/zh-cn_image_0000002821755983.png)按钮进行刷新。效果如下图所示：
+打开Index.ets文件，单击预览器中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/345Ril9UQgeJ4DFVryIvSA/zh-cn_image_0000002806144386.png)按钮进行刷新。效果如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/jlN_K1fcSQW7LhqvZaVvMw/zh-cn_image_0000002793036046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/swMKNtPdQ_y8tG3GuOZV0g/zh-cn_image_0000002834384145.png)
   
 
  
@@ -411,13 +411,13 @@ struct Second {
 - 
 进入File > Project Structure... > Project > Signing Configs界面，勾选“Automatically generate signature”，即可完成签名。如果未登录，请先单击Sign In进行登录，然后自动完成签名。具体请见[配置调试签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto#section1172562862811)。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/32S87Q0mQMSvAMOVVtklSw/zh-cn_image_0000002792876080.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/A-yTZ3twSWSiE3Qnl38aIg/zh-cn_image_0000002805984454.png)
   
 
 - 
-在编辑窗口右上角的工具栏，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/XN_3qC4yR3GqSDPIe2LUZg/zh-cn_image_0000002821835985.png)按钮运行。效果如下图所示：
+在编辑窗口右上角的工具栏，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/MV4DOEMnTKu5e887Ui_iYg/zh-cn_image_0000002834464141.png)按钮运行。效果如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/dauKMuR1SPi76qytEayUWQ/zh-cn_image_0000002821755985.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/WKWQEZzyTgyuEAlUrbq9tA/zh-cn_image_0000002806144388.png)
   
 
  

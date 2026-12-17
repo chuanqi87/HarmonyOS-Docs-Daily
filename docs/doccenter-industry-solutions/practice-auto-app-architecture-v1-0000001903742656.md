@@ -21,7 +21,7 @@
 []()[]()
 #### 应用布局
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/SjmZhCiXQAeEjtxR2nFYWQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/nvkzcHdpR2eCLxNA0Rk-9A/note_3.0-zh-cn.png) 
 
 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
  
@@ -33,16 +33,16 @@
 
 - 应用首页采用各类APP常见页面导航布局。
 
-- 首页底部导航包含“探索”，“购车”，“商城”，“服务”，“我的”五个功能入口，分别对应五个功能模块（模块划分详见本实践软件视图）。
+- 首页底部导航包含“首页”，“商城”，“选车”，“服务”，“我的”五个功能入口，分别对应五个功能模块（模块划分详见本实践软件视图）。
 
-- 探索页面上部是热门汽车介绍Banner轮播图，中间是汽车资讯列表瀑布流。
+- 首页探索页面上部是热门汽车介绍Banner轮播图，中间是汽车资讯列表瀑布流。
 
-- 购车页面提供车辆详细信息以及预约试驾等能力。
+- 选车页面提供车辆详细信息以及预约试驾等能力。
 
 - 首页->服务->最优站点，基于位置提供最佳充电位置服务。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ANYOUmW-SLS8zodMyecrMg/zh-cn_image_0000002780096428.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/1lRdU7k1SJ6OcMeACznEGg/zh-cn_image_0000002780096428.png)
   
   
  
@@ -72,15 +72,15 @@
   
  
  | 
-购车
-   | 
-产品详情，购车指南
-  
- 
- | 
 商城
    | 
 商品搜索，商品详情，商品购买
+  
+ 
+ | 
+选车
+   | 
+产品详情，购车指南
   
  
  | 
@@ -92,7 +92,7 @@
  | 
 我的
    | 
-我的车辆，我的订单，我的积分，我的家充
+我的卡券，我的订单，购物车，我的地址
   
  
  | 
@@ -112,12 +112,12 @@
  
 产品定制层：本实践只涉及手机端，设计为一个HAP，包含页面框架、导航、手机独有资源等。
  
-基础特性层：“探索”、“购车”等功能模块设计为HAR包，被上层引用。
+基础特性层：“探索”、“选车”等功能模块设计为HAR包，被上层引用。
  
 公共能力层：本实践将“应用路由”、“基础工具”、“DFX”等基础公共模块打包为HAR包被上层业务组件引用，其中路由管理划分到公共组件。
  
 图1 软件视图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/6scsA59CR7inOg6d_1_bgw/zh-cn_image_0000002809456067.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/lUZRbqQnRV-frA2I34dj_Q/zh-cn_image_0000002809456067.png)
  
  
 []()[]()
@@ -126,7 +126,7 @@
 根据本应用功能的模块以及依赖，分解对基础服务以及三方的依赖，逻辑视图如下：
  
 图2 逻辑视图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/YgRw8LcTSbyX4C4lW8Kb0w/zh-cn_image_0000002780136410.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/-mcLHBmIQtCG2a8MtI5lrA/zh-cn_image_0000002780136410.png)
  
  
 []()[]()
@@ -146,10 +146,10 @@
  
 扫码充电是汽车类行业的基础能力。应用充电服务，提供最优站点列表以及路径规划。常见页面路径：首页->服务->扫码充电，功能入口如下图所示：
 图3 扫码充电功能入口
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/JoZfyg6LQdWnGjq0eGbKYQ/zh-cn_image_0000002809335963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/jiIFUrZ5Su-nG_N2aFx-YQ/zh-cn_image_0000002809335963.png)
  
  
-设计
+方案设计
  
 使用[Scan Kit（统一扫码服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scan-kit-guide)实现扫码能力，本示例代码使用默认界面扫码能力。
   
@@ -188,7 +188,7 @@ customScan (自定义界面扫码)
 提供最优站点列表以及路径规划。常见页面路径：首页→服务→最优站点，功能页面如下图所示：
  
 图4 最优充电站点功能页面
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/xlmK4hvdQUONlDC-ZgP-kg/zh-cn_image_0000002780096422.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/cRMwWKZiRyKVr3l3oP8_lA/zh-cn_image_0000002780096422.png)
  
 方案设计
  
@@ -209,7 +209,7 @@ customScan (自定义界面扫码)
 #### 行业创新设计
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/B_i7a0iTRcquX5Hd3qdnyQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/JbMrmxriRJCiL2d4yLpDIg/note_3.0-zh-cn.png) 
 
 结合HarmonyOS生态，针对行业的创新场景设计，开发者可以参考行业创新设计方案，实现创新场景代码。
  
@@ -228,12 +228,12 @@ customScan (自定义界面扫码)
 利用元服务免安装能力，导航元服务（相应元服务已上架）内嵌展示在应用内。在用户没有安装导航应用情况下，也能正常打开地图导航功能，实现导航能力。
  
 图5 元服务内嵌效果示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/h4KTi8I7TaKDZWIl7dzngA/zh-cn_image_0000002809335957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6m5BsDC6RHiLlbS5naSaew/zh-cn_image_0000002809335957.png)
  
 []()[]()
 #### 应用框架代码
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/QGJjPh7PRHSxwBWC2IgwhQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/aAHNETw_TPqy03lKSDkTnw/note_3.0-zh-cn.png) 
 
 本篇代码非应用的全量代码，只包括应用的部分框架代码。
  
@@ -269,7 +269,7 @@ customScan (自定义界面扫码)
  
 历史工程迁移
  
-开发者使用HarmonyOS NEXT Developer Beta1（5.0.3.300）以上版本导入代码，使用一体化的[历史工程迁移能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V14/ide-integrated-project-migration-V14)，帮助开发者快速完成工程转换。
+开发者使用HarmonyOS NEXT Developer Beta1（5.0.3.300）以上版本导入代码，使用一体化的[历史工程迁移能力](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/agc-harmonyos-project-migration)，帮助开发者快速完成工程转换。
  
  
 []()[]()
@@ -280,94 +280,94 @@ customScan (自定义界面扫码)
 整个框架代码结构分为5个HAR包，所有的HAR在同一个IDE工程中维护开发。
  
 图6 Entry集成的HAR列表
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/bIg2EPfnSWqctSukx1z00A/zh-cn_image_0000002780136412.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/brk2DEsqSY-I3E-jx-GYMg/zh-cn_image_0000002780136412.png)
  
 5个HAR分别为buyingCar，explore，mine，service，shoppingMall。
  
 ```ts
-├── common/src/main/ets                              // 公共模块 
+├── common/src/main/ets                             // 公共模块 
 │   ├── components
-│   │   ├── NavItem.ets                              // nav组件
-│   │   ├── PageHeaderComp.ets                       // 二级页面头部组件
-│   │   └── ShopItem.ets                             // shop组件
+│   │   ├── NavItem.ets                             // nav组件
+│   │   ├── PageHeaderComp.ets                      // 二级页面头部组件
+│   │   └── ShopItem.ets                            // shop组件
 │   ├── constants
-│   │   ├── CommonConstants.ets                      // 公共样式
-│   │   ├── NavConstants.ets                         // nav样式
-│   │   └── TabConstants.ets                         // tab样式
+│   │   ├── CommonConstants.ets                     // 公共样式常量
+│   │   ├── NavConstants.ets                        // nav样式常量
+│   │   └── TabConstants.ets                        // tab样式常量
 │   ├── model
-│   │   ├── BuyingCarModel.ets                       // 购车数据模型
-│   │   ├── CommodityModel.ets                       // 商城数据模型
-│   │   ├── ExploreModel.ets                         // 探索数据模型
-│   │   ├── LazyDataSource.ets                       // 懒加载数据
-│   │   ├── NavModel.ets                             // nav数据模型
-│   │   └── ShopModel.ets                            // shop数据模型
+│   │   ├── BuyingCarModel.ets                      // 购车数据模型
+│   │   ├── CommodityModel.ets                      // 商城数据模型
+│   │   ├── ExploreModel.ets                        // 探索数据模型
+│   │   ├── LazyDataSource.ets                      // 懒加载数据
+│   │   ├── NavModel.ets                            // nav数据模型
+│   │   └── ShopModel.ets                           // shop数据模型
 │   └── utils
 │       ├── LoggerUtil.ets
-│       ├── PermissionsUtil.ets                      // 权限管理工具类
-│       └── PreferencesUtil.ets                      // 数据存储工具类
-├── entry/src/main/ets                               // 主页面
+│       ├── PermissionsUtil.ets                     // 权限管理工具类
+│       └── PreferencesUtil.ets                     // 数据存储工具类
+├── entry/src/main/ets                              // 主页面
 │   ├── constants
-│   │   └── TabConstants.ets                         // tab样式
+│   │   └── TabConstants.ets                        // tab样式常量
 │   ├── entryability
-│   │   └── EntryAbility.ets                         // 程序入口
+│   │   └── EntryAbility.ets                        // 程序入口
 │   └── pages
-│       ├── LoginPage.ets                            // 登录页
-│       ├── NavigationPage.ets                       // Navigation根页面
-│       ├── PrivacyPolicyPage.ets                    // 隐私政策页面
-│       ├── SplashScreenPage.ets                     // 闪屏页
-│       ├── SplashScreenPage2.ets                    // 闪屏页2
-│       └── TabPage.ets                              // tab页
+│       ├── LoginPage.ets                           // 登录页
+│       ├── NavigationPage.ets                      // Navigation根页面
+│       ├── PrivacyPolicyPage.ets                   // 隐私政策页面
+│       ├── SplashScreenPage.ets                    // 闪屏页
+│       ├── SplashScreenPage2.ets                   // 闪屏页2
+│       └── TabPage.ets                             // tab页
 ├── features
-│   ├── buyingcar/src/main/ets                       // 购车
+│   ├── buyingcar/src/main/ets                      // 购车
 │   │   ├── components 
-│   │   │   ├── LearnMoreItemComp.ets                // 了解更多item组件
-│   │   │   ├── MarqueeImageComp.ets                 // 走马灯图片
-│   │   │   ├── SwiperItemComp.ets                   // 购车swiperItem组件
-│   │   │   └── VehicleModelActivities.ets           // 车型item组件
+│   │   │   ├── LearnMoreItemComp.ets               // 了解更多item组件
+│   │   │   ├── MarqueeImageComp.ets                // 走马灯图片
+│   │   │   ├── SwiperItemComp.ets                  // 购车swiperItem组件
+│   │   │   └── VehicleModelActivities.ets          // 车型item组件
 │   │   └── pages 
 │   │       ├── BuyingCarDetailPage.ets 
-│   │       └── BuyingCarPage.ets                    // 购车tab页
-│   ├── explore/src/main/ets                         // 探索
+│   │       └── BuyingCarPage.ets                   // 购车tab页
+│   ├── explore/src/main/ets                        // 探索（首页）
 │   │   ├── components 
-│   │   │   ├── ActivityComp.ets                     // 活动swiper页
-│   │   │   ├── ActivityItemComp.ets                 // 活动item组件
-│   │   │   ├── RealTimeInfoComp.ets                 // 咨询swiper页
-│   │   │   └── RecommendationComp.ets               // 推荐swiper页
+│   │   │   ├── ActivityComp.ets                    // 活动swiper页
+│   │   │   ├── ActivityItemComp.ets                // 活动item组件
+│   │   │   ├── RealTimeInfoComp.ets                // 咨询swiper页
+│   │   │   └── RecommendationComp.ets              // 推荐swiper页
 │   │   ├── constants 
-│   │   │   └── RecommendationConstants.ets          // 探索tab页
+│   │   │   └── RecommendationConstants.ets         // 推荐页面常量
 │   │   └── pages 
-│   │       └── ExplorePage.ets 
-│   ├── mine/src/main/ets                            // 我的
+│   │       └── ExplorePage.ets                     // 首页探索tab页
+│   ├── mine/src/main/ets                           // 我的
 │   │   ├── components 
-│   │   │   └── MajorList.ets                        // 单个组件
+│   │   │   └── MajorList.ets                       // 单个组件
 │   │   ├── constants 
-│   │   │   ├── HeaderConstants.ets                  // 头部样式
-│   │   │   └── MajorConstants.ets                   // major样式
+│   │   │   ├── HeaderConstants.ets                 // 头部样式常量
+│   │   │   └── MajorConstants.ets                  // major样式常量
 │   │   ├── model
-│   │   │   └── MajorModel.ets                       // major模型
+│   │   │   └── MajorModel.ets                      // major模型
 │   │   └── pages 
-│   │       ├── MinePage.ets                         // 我的tab页
-│   │       └── SettingsPage.ets                     // 设置页面
-│   ├── service/src/main/ets                         // 服务
+│   │       ├── MinePage.ets                        // 我的tab页
+│   │       └── SettingsPage.ets                    // 设置页面
+│   ├── service/src/main/ets                        // 服务
 │   │   ├── components 
-│   │   │   └── SheetTransition.ets                  // sheet模态框
+│   │   │   └── SheetTransition.ets                 // sheet模态框
 │   │   ├── constants 
-│   │   │   └── ServiceConstants.ets                 // 服务样式
+│   │   │   └── ServiceConstants.ets                // 服务样式常量
 │   │   ├── model
-│   │   │   └── StationModel.ets                     // station模型
+│   │   │   └── StationModel.ets                    // station模型
 │   │   ├── pages 
-│   │   │   ├── MyCharge.ets                         // 我的充电页
-│   │   │   ├── OptimalStation.ets                   // 最优站点页
-│   │   │   └── ServicePage.ets                      // 服务tab页
-│   └── shoppingMall/src/main/ets                    // 商城
+│   │   │   ├── MyCharge.ets                        // 我的充电页
+│   │   │   ├── OptimalStation.ets                  // 最优站点页
+│   │   │   └── ServicePage.ets                     // 服务tab页
+│   └── shoppingMall/src/main/ets                   // 商城
 │       ├── components 
-│       │   └── CommodityItemComp.ets                // 商城列表item组件
+│       │   └── CommodityItemComp.ets               // 商城列表item组件
 │       ├── constants 
-│       │   └── ShoppingMallConstants.ets            // 商城样式
+│       │   └── ShoppingMallConstants.ets           // 商城样式常量
 │       └── pages 
-│           ├── CommodityDetailPage.ets              // 商城详情
-│           └── ShoppingMallPage.ets                 // 商城tab页
-└── entry/src/main/resources                         // 资源文件目录
+│           ├── CommodityDetailPage.ets             // 商城详情
+│           └── ShoppingMallPage.ets                // 商城tab页
+└── entry/src/main/resources                        // 资源文件目录
 ```
  
  

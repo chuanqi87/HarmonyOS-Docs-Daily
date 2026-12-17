@@ -19,7 +19,7 @@
  | 
 CTRL+鼠标滚轮
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/damTbmgXSxe6OklKVYUDug/zh-cn_image_0000002808766821.png)+鼠标滚轮
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/V_bduCZfRgSmrFsZdHl8dQ/zh-cn_image_0000002792863626.png)+鼠标滚轮
    | 
 放大/缩小泳道区时间窗
    | 
@@ -29,7 +29,7 @@ CTRL+鼠标滚轮
  | 
 SHIFT+鼠标滚轮
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ddNCyUoZRJGMGr_5yp3GZw/zh-cn_image_0000002808766817.png)+鼠标滚轮
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/jfuV6TnZQMu0jVg7vxQaZA/zh-cn_image_0000002821823533.png)+鼠标滚轮
    | 
 左/右横向移动泳道区时间窗
    | 
@@ -39,7 +39,7 @@ SHIFT+鼠标滚轮
  | 
 ALT+鼠标左键框选
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/3pPDcefYTiKAQFDaeiFZAQ/zh-cn_image_0000002808886903.png)+鼠标左键框选
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/KNeB75NSRceW9cKgf0nV_A/zh-cn_image_0000002821743541.png)+鼠标左键框选
    | 
 将被框选区直接放大充满整条泳道
    | 
@@ -99,7 +99,7 @@ M
  | 
 SHIFT+M
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/hD8fFNu4QACxYZJQGWio4A/zh-cn_image_0000002779407258.png)+M
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/RYZKk3aNS5KBj3UQgNOwKQ/zh-cn_image_0000002793023602.png)+M
    | 
 添加时间段的标记
    | 
@@ -109,7 +109,7 @@ SHIFT+M
  | 
 CTRL+,
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/-5zuLuM9SxSWYztXBV2hDQ/zh-cn_image_0000002779567238.png)+,
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/gesBujyNR4aRXoG3pyWzCQ/zh-cn_image_0000002821743537.png)+,
    | 
 向前选中单个时间标记
    | 
@@ -119,7 +119,7 @@ CTRL+,
  | 
 CTRL+.
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/L1d4QUMHTu-vyXGqsTtHMg/zh-cn_image_0000002779407264.png)+.
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/w53R3Om2QrCk2tv19Hd6JQ/zh-cn_image_0000002821823545.png)+.
    | 
 向后选中单个时间标记
    | 
@@ -129,7 +129,7 @@ CTRL+.
  | 
 CTRL+[
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/_QL_w4vWSVmj_hW5O5MrvA/zh-cn_image_0000002779407256.png)+[
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/xwDBlpDMSgSKkGn1JPOrrA/zh-cn_image_0000002821743525.png)+[
    | 
 向前选中时间段的标记
    | 
@@ -139,7 +139,7 @@ CTRL+[
  | 
 CTRL+]
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/NgLE26c9RJm-wlHpKyOdKQ/zh-cn_image_0000002808886895.png)+]
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/VU31ox0iR9e4O_GSBYfMxw/zh-cn_image_0000002821823537.png)+]
    | 
 向后选中时间段的标记
    | 
@@ -149,7 +149,7 @@ CTRL+]
  | 
 F1
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/FNHvkr1jSouq6ZTABitaIA/zh-cn_image_0000002808766823.png)+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/VllqcXnkQOK7Jdv3rYlrMQ/zh-cn_image_0000002808886901.png)+F1
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/T71Df98dRxyQE5nYR1pshw/zh-cn_image_0000002792863632.png)+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/k4ZoHWEjQU-RGid-AYt-xg/zh-cn_image_0000002792863630.png)+F1
    | 
 打开工具文档
    | 
@@ -159,7 +159,7 @@ F1
  | 
 ALT+鼠标左键
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/vAblC4oOSnaSW0zW7mGBgA/zh-cn_image_0000002779567236.png)+鼠标左键
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/BcG5gVMvS9SFgl9agED8Zg/zh-cn_image_0000002793023584.png)+鼠标左键
    | 
 火焰图条块置底
    | 

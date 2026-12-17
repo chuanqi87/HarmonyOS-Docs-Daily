@@ -10,11 +10,11 @@ FAST Kit（算法加速服务）以理论计算机为基础、面向开发者提
  
 
 - 
-高阶数据结构（Advanced Data Structure）加速功能域旨在融合理论计算机科学中具有理论保证的高级数据结构与现代硬件特性，当前提供[线段表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-segment-map)，[并发哈希表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-concurrent-hashmap)。
+高阶数据结构（Advanced Data Structure）加速功能域旨在融合理论计算机科学中具有理论保证的高级数据结构与现代硬件特性，当前提供[线段表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-ads-segment-map)，[并发哈希表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-ads-concurrent-hashmap)。
   
 
 - 
-规划求解（Solver）加速功能域旨在将理论计算机科学与运筹学中的优化求解能力运用到鸿蒙生态中的各类场景，当前提供[矩形划分求解器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-rect-partition)、[多项式零点求解器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-polynomial-root)。
+规划求解（Solver）加速功能域旨在将理论计算机科学与运筹学中的优化求解能力运用到鸿蒙生态中的各类场景，当前提供[矩形划分求解器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-solver-rect-partition)、[多项式零点求解器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-solver-polynomial)。
   
 
 - 
@@ -22,11 +22,11 @@ FAST Kit（算法加速服务）以理论计算机为基础、面向开发者提
   
 
 - 
-容器（Collections）加速功能域旨在提供高性能的容器数据结构，当前提供[哈希表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-hashmap)。
+容器（Collections）加速功能域旨在提供高性能的容器数据结构，当前提供[哈希表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-collections-hashmap)。
   
 
 - 
-算法（Algorithm）加速功能域旨在提供高性能的通用算法，当前提供[通用排序算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-algorithm)，支持任意数据类型的完整排序、部分排序以及自然语言字符串排序。
+算法（Algorithm）加速功能域旨在提供高性能的通用算法，当前提供[通用排序算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-utils-algorithm)，支持任意数据类型的完整排序、部分排序以及自然语言字符串排序。
   
 
 - 
@@ -34,7 +34,7 @@ FAST Kit（算法加速服务）以理论计算机为基础、面向开发者提
   
 
 - 
-系统性能优化（Scheduling Optimization）加速功能域旨在允许应用程序向系统提供性能场景信息，系统据此在API生效范围内尽可能优化应用性能，以提升用户体验，当前提供[系统性能优化接口（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization_arkts)和[系统性能优化接口（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization_c)。
+系统性能优化（Scheduling Optimization）加速功能域旨在允许应用程序向系统提供性能场景信息，系统据此在API生效范围内尽可能优化应用性能，以提升用户体验，当前提供[系统性能优化接口（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization-arkts)和[系统性能优化接口（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization-c)。
   
 
   
@@ -191,25 +191,19 @@ FAST Kit基于理论计算机科学，通过理论算法优化，为应用的性
 
   
 []()[]()
-#### [h2]支持的国家和地区
-
-当前仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
- 
-  
-[]()[]()
 #### [h2]支持的设备
  
 
 
  | FAST Kit提供的能力  | 支持的设备类型 
   
- | [线段表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-segment-map)  | Phone、Tablet、PC/2in1 
+ | [线段表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-ads-segment-map)  | Phone、Tablet、PC/2in1 
  
- | [并发哈希表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-concurrent-hashmap)  | Phone、Tablet、PC/2in1 
+ | [并发哈希表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-ads-concurrent-hashmap)  | Phone、Tablet、PC/2in1 
  
- | [矩形划分求解器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-rect-partition)  | Phone、Tablet、PC/2in1 
+ | [矩形划分求解器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-solver-rect-partition)  | Phone、Tablet、PC/2in1 
  
- | [多项式零点求解器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-polynomial-root)  | Phone、Tablet、PC/2in1 
+ | [多项式零点求解器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-solver-polynomial)  | Phone、Tablet、PC/2in1 
  
  | [向量运算](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-dsp-vector-calculation)  | Phone、Tablet、PC/2in1 
  
@@ -217,19 +211,19 @@ FAST Kit基于理论计算机科学，通过理论算法优化，为应用的性
  
  | [二阶IIR滤波](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-dsp-iir-filter)  | Phone、Tablet、PC/2in1 
  
- | [哈希表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-hashmap)  | Phone、Tablet、PC/2in1 
+ | [哈希表数据结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-collections-hashmap)  | Phone、Tablet、PC/2in1 
  
- | [通用排序算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-algorithm)  | Phone、Tablet、PC/2in1 
+ | [通用排序算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-utils-algorithm)  | Phone、Tablet、PC/2in1 
  
  | [智能序列预测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-math-prediction)  | Phone、Tablet、PC/2in1 
  
- | [系统性能优化（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization_arkts)  | 
+ | [系统性能优化（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization-arkts)  | 
 Phone、Tablet、PC/2in1、Wearable、TV
  
 从API版本26.0.1开始，新增支持Car设备
   
  
- | [系统性能优化（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization_c)  | 
+ | [系统性能优化（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization-c)  | 
 Phone、Tablet、PC/2in1、Wearable、TV
  
 从API版本26.0.1开始，新增支持Car设备

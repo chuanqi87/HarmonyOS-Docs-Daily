@@ -9,7 +9,7 @@
      
 基于OpenGL ES图形API平台，超帧内插模式的主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/7iwOLM9BR7Ogb56WHxyXEw/zh-cn_image_0000002793037776.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/dbSNzd6hQAGTglJQ2bz-1w/zh-cn_image_0000002834385889.png)
      
       
 -        

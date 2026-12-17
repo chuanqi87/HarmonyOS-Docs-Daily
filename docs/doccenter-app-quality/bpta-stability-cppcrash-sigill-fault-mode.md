@@ -3,17 +3,17 @@
 []()[]()  
 # SIGILL非法指令故障模式说明
  
-
+ 
 []()[]()
 #### ILL_ILLOPC非法操作码异常
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 ILL_ILLOPC是一种非法操作码异常，属于SIGILL信号类型。当CPU尝试执行一个无效或未定义的机器指令时，会触发此异常。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
@@ -39,61 +39,13 @@ napi_value TriggerUD2Instruction(napi_env env, napi_callback_info info)
   
 
 
- | 
-信号
-   | 
-si_code
-   | 
-触发场景和机制
-   | 
-典型架构/实现
-   | 
-底层指令/异常
-   | 
-关键特征
+ | 信号  | si_code  | 触发场景和机制  | 典型架构/实现  | 底层指令/异常  | 关键特征 
   
+ | SIGTRAP  | TRAP_BRKPT  | 软件CFI校验失败。  | ARM64（LLVM -fsanitize=cfi配置）  | brk #0  | 编译器插入，内核按照断点信号处理。 
  
- | 
-SIGTRAP
-   | 
-TRAP_BRKPT
-   | 
-软件CFI校验失败
-   | 
-ARM64(LLVM -fsanitize=cfi配置)
-   | 
-brk #0
-   | 
-编译器插入，内核按照断点信号处理
-  
+ | SIGILL  | ILL_ILLOPC  | 软件CFI校验失败。  | x86_64/ARM64（udf配置）  | ud2/udf #0  | CPU视为非法操作码。 
  
- | 
-SIGILL
-   | 
-ILL_ILLOPC
-   | 
-软件CFI校验失败
-   | 
-x86_64/ARM64(udf配置)
-   | 
-ud2/udf #0
-   | 
-CPU视为非法操作码
-  
- 
- | 
-SIGILL
-   | 
-ILL_ILLPACCFI
-   | 
-硬件CFI后向校验失败
-   | 
-ARM64 v8.3+
-   | 
-RETAA/RETAB
-   | 
-高版本内核专门扩展的si_code
-  
+ | SIGILL  | ILL_ILLPACCFI  | 硬件CFI后向校验失败。  | ARM64 v8.3+  | RETAA/RETAB  | 高版本内核专门扩展的si_code。 
   
  
  
@@ -115,33 +67,43 @@ napi_value TriggerUndefinedInstruction(napi_env env, napi_callback_info info)
  
 备注：存在部分旧款CPU硬件不支持第三方图形库使用FP16指令（半精度浮点数）。
  
-
- 
 问题分析的步骤如下：
  
 
-- 确认类型：查看CppCrash故障日志中的Reason字段，确认信号为SIGILL(ILL_ILLOPC)。
+- 
+确认类型： 查看CppCrash故障日志中的Reason字段，确认信号为SIGILL(ILL_ILLOPC)。
+  
 
-- 分析PC地址值：关注崩溃地址（PC值）是否在代码段地址范围。
+- 
+分析PC地址值： 关注崩溃地址（PC值）是否在代码段地址范围。
+  
 
-- 地址是否4字节对齐：关注PC对应地址是否4字节对齐。
+- 
+地址是否4字节对齐： 关注PC对应地址是否4字节对齐。
+  
 
-- 指令有效性排查：是否为当前CPU架构支持指令，是否为有效指令。
+- 
+指令有效性排查： 是否为当前CPU架构支持指令，是否为有效指令。
+  
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 关注CppCrash故障日志中是否有如下关键字。
  
 
-- SIGILL
+- 
+SIGILL
+  
 
-- ILL_ILLOPC
+- 
+ILL_ILLOPC
+  
 
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
@@ -154,17 +116,17 @@ napi_value TriggerUndefinedInstruction(napi_env env, napi_callback_info info)
 问题分析
  
 
-- 查看崩溃文件内容。
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/GMeiPhlRSvO3UV_YJfIbTw/note_3.0-zh-cn.png) 
-
+- 
+查看崩溃文件内容。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/aiFRzwBKRIyiHeUYlP_E-A/note_3.0-zh-cn.png) 
+  
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
- 
+  
 
- 
+  
 证据1：信号类型为SIGILL(ILL_ILLOPC)。
- 
+  
 ```screen
 Pid:40168
 Uid:20020206
@@ -173,7 +135,7 @@ App running unique id:1975637108740622813
 Process life time:9s
 Process Memory(kB): 113418(Rss)
 Device Memory(kB): Total 11699072, Free 283332, Available 5270528
-Reason:Signal:SIGILL(ILL_ILLOPC)@000000000000000000 
+Reason:Signal:SIGILL(ILL_ILLOPC)@000000000000000000
 Fault thread info:
 Tid:40168, Name:ppcrashanalysis
 #00 pc 00000000000286b0 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerUD2Instruction(napi_env__*, napi_callback_info__*)+12)(4687a4d714038f89c2e644d7b764097814597256)
@@ -181,15 +143,13 @@ Tid:40168, Name:ppcrashanalysis
 #02 pc 0000000000e871e8 /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+40)
 #03 pc 00000000005976cc /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0withnameImm8Id16V8StwCopy+400)
 ```
- 
+  
 
-
-
-- 确认PC地址是否在代码段地址范围。
-
-
+- 
+确认PC地址是否在代码段地址范围。
+  
 证据2：地址范围处于libentry.so的可执行代码段范围。
- 
+  
 ```screen
 Registers:
 x0:0000005a16258000 x1:0000007ea9ccb4c0 x2:0000005a0b69d9e4 x3:0001000000000000
@@ -202,36 +162,32 @@ x24:0000000000000136 x25:0000005a0b6e6be0 x26:0000007ea9ccb2b0 x27:00000059fbcee
 x28:0000000000000000 x29:0000007ea9ccb440
 lr:0000005a0b69dad4 sp:0000007ea9ccb200 pc:0000005a2e7e86b0
 pstate:0000000080001000 esr:0000000000000000
-... 
+...
 maps：
 5a2e7c0000-5a2e7d7000 r--p 00000000 /data/storage/el1/bundle/libs/arm64/libentry.so
 5a2e7d7000-5a2e804000 r-xp 00016000 /data/storage/el1/bundle/libs/arm64/libentry.so
 5a2e804000-5a2e806000 r--p 00042000 /data/storage/el1/bundle/libs/arm64/libentry.so
 5a2e806000-5a2e807000 rw-p 00043000 /data/storage/el1/bundle/libs/arm64/libentry.so
 ```
- 
+  
 
-
-
-- 确认地址值是否4字节对齐。
-
-
+- 
+确认地址值是否4字节对齐。
+  
 证据3：0000005a2e7e86b0是4字节对齐地址。
- 
+  
 
-
-
-- 反编译libentry.so分析汇编代码指令有效性。
-
-
-证据4：对应指令DCD 0x3C00B0F，0F是双字节操作码，0B是扩展操作码，组合表示UD2（Undefined Operation）指令，属于无效指令。
- 
+- 
+反编译libentry.so分析汇编代码指令有效性。
+  
+证据4：对应指令DCD 0x3C00B0F，0F是双字节操作码，0B是扩展操作码，组合表示UD2(Undefined Operation)指令，属于无效指令。
+  
 ```screen
 .text:0000000000092AEC      DCD 0x3C00B0F
 ```
- 
+  
 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具定位到对应代码位置。
- 
+    
 ```cpp
 napi_value TriggerUD2Instruction(napi_env env, napi_callback_info info)
 {
@@ -243,9 +199,7 @@ napi_value TriggerUD2Instruction(napi_env env, napi_callback_info info)
     return {};
 }
 ```
- 
-
-
+  
 
  
 问题结论与总结
@@ -256,8 +210,6 @@ napi_value TriggerUD2Instruction(napi_env env, napi_callback_info info)
  
 清理无效汇编指令代码。
  
-
- 
 案例二：未分配编码指令触发故障
  
 问题现象
@@ -267,17 +219,17 @@ napi_value TriggerUD2Instruction(napi_env env, napi_callback_info info)
 问题分析
  
 
-- 查看崩溃文件内容。
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/PFpI85mZToSKh6nruglU7w/note_3.0-zh-cn.png) 
-
+- 
+查看崩溃文件内容。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/HAzKOBNFTyGbT76ELKF0vg/note_3.0-zh-cn.png) 
+  
 DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
- 
+  
 
- 
+  
 证据1：信号类型为SIGILL(ILL_ILLOPC)。
- 
+  
 ```screen
 Pid:40645
 Uid:20020206
@@ -286,7 +238,7 @@ App running unique id:16554467495764280840
 Process life time:27s
 Process Memory(kB): 80236(Rss)
 Device Memory(kB): Total 11699072, Free 464960, Available 5491712
-Reason:Signal:SIGILL(ILL_ILLOPC)@000000000000000000 
+Reason:Signal:SIGILL(ILL_ILLOPC)@000000000000000000
 Fault thread info:
 Tid:40645, Name:ppcrashanalysis
 #00 pc 00000000000286cc /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerUndefinedInstruction(napi_env__*, napi_callback_info__*)+12)(4687a4d714038f89c2e644d7b764097814597256)
@@ -294,15 +246,13 @@ Tid:40645, Name:ppcrashanalysis
 #02 pc 0000000000e871e8 /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+40)
 #03 pc 00000000005976cc /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0withnameImm8Id16V8StwCopy+400)
 ```
- 
+  
 
-
-
-- 确认PC地址是否在代码段地址范围。
-
-
+- 
+确认PC地址是否在代码段地址范围。
+  
 证据2：地址范围处于libentry.so的可执行代码段范围。
- 
+  
 ```screen
 Registers:
 x0:0000005a16258000 x1:0000007ea9ccb4c0 x2:0000005a0b69d9e4 x3:0001000000000000
@@ -322,29 +272,25 @@ maps：
 5a2e584000-5a2e586000 r--p 00042000 /data/storage/el1/bundle/libs/arm64/libentry.so
 5a2e586000-5a2e587000 rw-p 00043000 /data/storage/el1/bundle/libs/arm64/libentry.so
 ```
- 
+  
 
-
-
-- 确认地址值是否4字节对齐。
-
-
+- 
+确认地址值是否4字节对齐。
+  
 证据3：0000005a2e5686cc是4字节对齐地址。
- 
+  
 
-
-
-- 反编译libentry.so分析汇编代码指令有效性。
-
-
+- 
+反编译libentry.so分析汇编代码指令有效性。
+  
 证据4：对应指令DCD 0，未分配编码的无效指令。
- 
+  
 ```screen
 .text:0000000000092AEC      DCD 0
 ```
- 
+  
 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具找到对应代码位置。
- 
+    
 ```cpp
 napi_value TriggerUndefinedInstruction(napi_env env, napi_callback_info info)
 {
@@ -356,9 +302,7 @@ napi_value TriggerUndefinedInstruction(napi_env env, napi_callback_info info)
     return {};
 }
 ```
- 
-
-
+  
 
  
 问题结论与总结
@@ -369,11 +313,14 @@ napi_value TriggerUndefinedInstruction(napi_env env, napi_callback_info info)
  
 清理无效汇编指令代码。
  
- 
+  
 []()[]()
 #### [h2]常见易错代码预防建议
 
 
-- 通过编译选项锁定硬件架构与编译，拦截指令集架构不匹配问题。编译选项配置如：“CMAKE_C_FLAGS="-march=armv8-a"”。
+- 
+通过编译选项锁定硬件架构与编译，拦截指令集架构不匹配问题。编译选项配置如：“CMAKE_C_FLAGS="-march=armv8-a"”。
+  
 
-- 代码静态分析，禁用内联汇编，使用NDK API，避免嵌入无效指令。
+- 
+代码静态分析，禁用内联汇编，使用NDK API，避免嵌入无效指令。

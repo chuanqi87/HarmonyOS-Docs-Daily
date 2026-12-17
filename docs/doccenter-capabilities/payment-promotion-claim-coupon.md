@@ -19,7 +19,7 @@
      
 领券场景展示效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/NfVmWQgZSn6-Jp81UxMJGQ/zh-cn_image_0000002821758131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Q0UrMODBTYGCpUq10nPCKA/zh-cn_image_0000002834386311.png)
     
     
      []()[]()     
@@ -41,7 +41,7 @@
      
 关于领券场景的业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/I4MtcKHiRQexyltYbrOu5g/zh-cn_image_0000002793038194.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Twm_SNAVSJ6fbTBcJiAfVQ/zh-cn_image_0000002805986622.png)
      
       
 -        
@@ -113,7 +113,7 @@ Payment Kit客户端根据发券结果刷新领券组件。
      []()[]()     
 #### 接口说明
      
-领券场景需要拉起活动入口组件，涉及接口如下，更详细信息详见[API接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-promotionservice#startpromotionentrydialog)。
+领券场景需要拉起活动入口组件，涉及接口如下，更详细信息详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-promotionservice#startpromotionentrydialog)。
      
       
                

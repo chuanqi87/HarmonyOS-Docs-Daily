@@ -41,7 +41,7 @@
  
 当动态模块为HSP时，基础功能Entry包的oh-package.json5中需要[添加依赖项](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-dependencies)。添加HSP模块的动态依赖方式可参考[如何配置oh-package.json5动态依赖](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-compiling-and-building-48)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Mk758gVQQkCpbDjI4H0AEQ/zh-cn_image_0000002648285864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-sIoaBkxTwKDoVCtwm1kSA/zh-cn_image_0000002648285864.png)
  
 步骤二：按需加载下载安装扩展功能包。
  
@@ -61,9 +61,9 @@
 - 对于动态模块为Feature类型的HAP，可以通过UIAbility中的[startAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#startability)方法拉起动态模块HAP包中的页面。
 
 - 当动态模块为HSP时，可通过基础功能Entry包HAP[动态import](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-dynamic-import) HSP模块名或动态import HSP模块名文件路径的方式调用HSP中的方法或组件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ABPFtMOmRDau2KE4VpTqlw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/uppO1-aHSuiaJNEHwIX9Dg/note_3.0-zh-cn.png) 
 
-完整按需加载动态HSP可参考：[产品特性按需分发(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall_arkts)。
+完整按需加载动态HSP可参考：[产品特性按需分发(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall-arkts)。
  
 
  
@@ -73,17 +73,17 @@
 []()[]()
 #### 常见FAQ
 
-Q：按需加载[接入调试功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall_arkts#接入调试功能)，如何在沙箱中导入动态模块。
+Q：按需加载[接入调试功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall-arkts#接入调试功能)，如何在沙箱中导入动态模块。
  
 A：Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-sandbox-directory)、一般暂存区目录、日志目录、设备公共目录、媒体库目录。
  
 
 - 按下图点击切换Device File Browser沙箱视图。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/DHdYWhBWRkaWWXeJ3X2MjA/zh-cn_image_0000002648286216.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/gPy2m2VGQnujdEnbBXxMEg/zh-cn_image_0000002648286216.png)
  
 
 - 在//data/app/el2/base/cache/moduleinstall/下添加对应的动态模块。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/l_9oC_aTTlC-Jd-hHhpeSg/zh-cn_image_0000002648126326.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/U0U82d1MT--Dvfuab0BYjg/zh-cn_image_0000002648126326.png)
  
 
  

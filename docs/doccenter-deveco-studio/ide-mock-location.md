@@ -35,24 +35,24 @@
 
 
 - 点击菜单栏View > Tool Windows > Device File Browser，打开Device File Browser。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ZFqZrOXERhmts82EJ_DbOw/zh-cn_image_0000002808886757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/exPwOyaGT2e5eD8ZbC0cMg/zh-cn_image_0000002792863358.png)
  
 
 - 点击图示按钮，打开位置模拟窗口。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/4e35Q76_Tbi_RDBzSMY0KQ/zh-cn_image_0000002808766673.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/oK7f1p8ITzix1dQ-z5YJMQ/zh-cn_image_0000002792863356.png)
  
 
 - 设置位置信息，提供两种模式。
 
 - Manual：适用于模拟静态位置。手动输入此时所处位置的经度、纬度、海拔以及方位角。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/pNxLGTU7QmO-fr3L4bU89A/zh-cn_image_0000002808886755.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/bjxhBZcCQAWKjNvh-VcFpQ/zh-cn_image_0000002821823263.png)
  
 
 - Replay：适用于模拟移动轨迹或连续位置变化。点击Open导入本地的GPX文件，设置时间间隔后，点击Apply即可按设定的时间间隔上报GPX文件中的轨迹信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/pwJZi0q2QmO0kZ5pIlcdUw/zh-cn_image_0000002779567092.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/HHQ-nBKXRgKS_ZozPGWDpA/zh-cn_image_0000002821743263.png)
  
 
  
 
 - 如需取消位置模拟能力，将Virtual location去勾选，即可恢复使用设备的真实地理位置。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/p3GcHBdgSSmUj_i1DEg0GA/zh-cn_image_0000002808766675.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/NxjS4AVZSL2j0ImzuoaIxA/zh-cn_image_0000002793023318.png)

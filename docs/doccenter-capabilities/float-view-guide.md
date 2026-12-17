@@ -13,7 +13,7 @@
      
 闪控窗可与闪控球联合使用，在闪控窗与闪控球互相绑定后，用户点击可触发闪控窗与闪控球互相切换。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/aZLsk1VCT2-12S_3Q2blkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/psy698EUT0-6HVEhg-E1iw/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，支持使用闪控窗能力。
       
@@ -101,12 +101,6 @@
     
     
      []()[]()     
-#### 前提条件
-     
-使用闪控窗需要申请ohos.permission.FLOAT_VIEW，此权限为user_grant权限，需要[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)并[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)。
-    
-    
-     []()[]()     
 #### 开发场景
     
     
@@ -115,7 +109,7 @@
      
       
 -        
-使用闪控窗前请先参考[前提条件](#前提条件)申请ohos.permission.FLOAT_VIEW权限。
+使用闪控窗前需要申请[ohos.permission.FLOAT_VIEW](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionfloat_view)权限，需要[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)并[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)。
        
 ```TypeScript
 // 应用初始化创建，确认用户授权状态
@@ -126,6 +120,9 @@ aboutToAppear(): void {
   atManager.checkAccessToken(bundleInfo.appInfo.accessTokenId, 'ohos.permission.FLOAT_VIEW').then(data => {
     console.info('Permission check: ' + JSON.stringify(data));
     this.result = data === abilityAccessCtrl.GrantStatus.PERMISSION_GRANTED ? '权限已授权' : '权限未授权';
+  }).catch((err: BusinessError) => {
+    console.error(TAG + `checkAccessToken failed, ${err?.code}, ${err?.message}.`);
+    this.result = '权限检查错误';
   });
 
   let enable: boolean = floatView.isFloatViewEnabled();
@@ -149,6 +146,12 @@ requestPermission(): void {
       
 -        
 导入模块、声明闪控窗控制器并声明页面视图组件。
+       
+```TypeScript
+import { BusinessError } from '@kit.BasicServicesKit';
+import { floatView, window } from '@kit.ArkUI';
+import { abilityAccessCtrl, bundleManager, common, Permissions } from '@kit.AbilityKit';
+```
        
 ```TypeScript
 // 声明闪控窗控制器
@@ -271,7 +274,7 @@ deleteAll(): void {
       
 - 绑定成功后，调用任一控制器的启动接口均会同时创建闪控窗窗口和闪控球窗口，同一时刻仅展示其中一个窗口。
       
-- 绑定成功后，闪控窗窗口与闪控球窗口支持用户点击触发的互相切换, 点击闪控球不会触发click回调。
+- 绑定成功后，闪控窗窗口与闪控球窗口支持用户点击触发的互相切换，点击闪控球不会触发click回调。
       
 - 绑定成功后，调用任一控制器的停止接口会同时销毁闪控窗窗口和闪控球窗口。
      
@@ -280,7 +283,11 @@ deleteAll(): void {
      
       
 -        
-使用闪控窗和闪控球前请先参考[前提条件](#前提条件)申请ohos.permission.FLOAT_VIEW和ohos.permission.USE_FLOAT_BALL权限。
+使用闪控球前需要申请[ohos.permission.USE_FLOAT_BALL](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionuse_float_ball)权限，具体可见[申请受限权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)。
+      
+      
+-        
+使用闪控窗前需要申请[ohos.permission.FLOAT_VIEW](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionfloat_view)权限，需要[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)并[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)。
        
 ```TypeScript
 // 应用初始化创建，申请用户授权
@@ -291,6 +298,9 @@ aboutToAppear(): void {
   atManager.checkAccessToken(bundleInfo.appInfo.accessTokenId, 'ohos.permission.FLOAT_VIEW').then(data => {
     console.info('Permission check: ' + JSON.stringify(data));
     this.result = data === abilityAccessCtrl.GrantStatus.PERMISSION_GRANTED ? '权限已授权' : '权限未授权';
+  }).catch((err: BusinessError) => {
+    console.error(TAG + `checkAccessToken failed, ${err?.code}, ${err?.message}.`);
+    this.result = '权限检查错误';
   });
 
   let enable: boolean = floatView.isFloatViewEnabled();
@@ -314,6 +324,12 @@ requestPermission(): void {
       
 -        
 导入模块并声明闪控窗控制器和闪控球控制器，声明页面视图组件。
+       
+```TypeScript
+import { BusinessError } from '@kit.BasicServicesKit';
+import { floatingBall, window, floatView } from '@kit.ArkUI';
+import { abilityAccessCtrl, bundleManager, common, Permissions } from '@kit.AbilityKit';
+```
        
 ```TypeScript
 // 声明闪控窗控制器
@@ -369,7 +385,7 @@ async createWindowAdvanced(): Promise<void> {
   this.registerLimitsChangeCallback();
   await this.bindControllersAndStart();
 }
-// Bind状态创建复杂场景悬浮窗，否则创建plain悬浮窗
+// Bind状态创建复杂场景闪控窗，否则创建plain闪控窗
 async bindFloatViewAndBall(): Promise<void> {
   this.bindState = BindState.BIND;
   this.statusText = '当前状态: 绑定';
@@ -494,25 +510,19 @@ unbindFloatViewAndBall(): void {
      
 防窥保护基于SystemCapability.Security.DlpAntiPeep能力实现。识别逻辑为：系统将长期通过人脸解锁的用户标记为机主。当传感器检测到非机主与机主同时注视屏幕时，会通过回调向应用发送被窥视状态通知（HIDE），应用据此触发隐私保护动作。
      
-前提条件
-     
       
-- 本场景需要申请以下权限：       
-        
-- ohos.permission.FLOAT_VIEW
-        
-- ohos.permission.DLP_GET_HIDE_STATUS
-       
-
+-        
+使用闪控窗前需要申请[ohos.permission.FLOAT_VIEW](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionfloat_view)权限，需要[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)并[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)。
       
-- 还需要在系统设置 > 隐私与安全 > 防窥保护中打开对应应用开关。可通过canIUse('SystemCapability.Security.DlpAntiPeep')判断当前设备是否支持防窥保护。
-     
-     
+      
+-        
+使用防窥保护前需要申请[ohos.permission.DLP_GET_HIDE_STATUS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissiondlp_get_hide_status)权限，具体可见[申请受限权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)。还需在系统设置 > 隐私与安全 > 防窥保护中打开对应应用开关。可通过canIUse('SystemCapability.Security.DlpAntiPeep')判断当前设备是否支持防窥保护。
+      
       
 -        
 封装防窥保护工具类，核心能力为：检测设备是否支持防窥功能、查询系统开关状态、获取当前窥视状态，并在必要时调用系统蒙层接口进行隐私遮挡。
        
-```typescript
+```TypeScript
 // 判断是否支持防窥保护
 export function canUseAntiPeep(): boolean {
   return canIUse('SystemCapability.Security.DlpAntiPeep');
@@ -537,7 +547,7 @@ export function getAntiPeepInfo(): dlpAntiPeep.DlpAntiPeepStatus {
     console.info(TAG + `getDlpHideInfo success. ${JSON.stringify(dlpAntiPeepStatus)}`);
     return dlpAntiPeepStatus;
   } catch (err) {
-    console.info(TAG + `getDlpHideInfo failed. ${JSON.stringify(err)}`);
+    console.error(TAG + `getDlpHideInfo failed. ${JSON.stringify(err)}`);
     return -1;
   }
 }
@@ -572,7 +582,7 @@ export function showSystemMaskLayer(windowId: number): Promise<boolean> {
        
 调用[dlpAntiPeep.on('dlpAntiPeep')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-dlpantipeep-api#ondlpantipeep)接口注册防窥保护状态监听。其中PASS表示当前设备屏幕无人窥视，HIDE表示有除机主以外的人在窥视设备屏幕。
        
-```typescript
+```TypeScript
 export interface AntiPeepCallback {
   onStatusChanged: (status: dlpAntiPeep.DlpAntiPeepStatus) => Promise<void>;
 }
@@ -598,13 +608,13 @@ export function listenOnAntiPeepStatus(antiPeepCB: AntiPeepCallback): boolean {
       
       
 -        
-初始化防窥状态并注册回调，申请闪控窗权限。
+初始化防窥状态并注册回调。
        
 初始化时依次检查设备支持情况、开关状态与当前状态。
        
 声明及初始化防窥回调处理函数，回调处理逻辑为：当状态为HIDE时，获取应用主窗并调用[setAntiPeepMaskLayer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-dlpantipeep-api#setantipeepmasklayer)拉起系统蒙层。
        
-```typescript
+```TypeScript
 isListenOn: boolean = false;
 isPeep: boolean = false;
 isGranted: boolean = false;
@@ -687,7 +697,7 @@ private requestPermission(): void {
     });
 }
 
-// 应用初始化创建，申请用户授权
+// 应用初始化
 aboutToAppear(): void {
   this.initAntiPeepStatus();
   this.requestPermission();
@@ -702,7 +712,7 @@ aboutToAppear(): void {
        
 使用[floatView.create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewcreate)创建控制器，通过[setUIContext()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#setuicontext)、[getFloatViewLimits()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#floatviewgetfloatviewlimits)、[setWindowSize()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#setwindowsize)、[start()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#start)完成页面内容设置与启动，并通过[onStateChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#onstatechange)、[onRectChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#onrectchange)、[onLimitsChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#onlimitschange)注册状态与尺寸限制变化回调。
        
-```typescript
+```TypeScript
 // 启动闪控窗
 async createWindowAntiPeep(): Promise<void> {
   if (!this.floatViewController) {
@@ -758,7 +768,7 @@ public registerStateChangeCallback(): void {
 -        
 通过[stop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-floatview#stop)停止闪控窗。
        
-```typescript
+```TypeScript
 // 停止闪控窗
 deleteAll(): void {
   console.info(TAG + 'Deleting all');

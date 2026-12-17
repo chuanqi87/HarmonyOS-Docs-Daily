@@ -35,7 +35,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/JVJJpqsiR56xGP7fTW7AQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/UEzVZN4CTvGAEOczLbqUTA/note_3.0-zh-cn.png)       
        
 在开发元服务时，您需要考虑同一用户在非元服务和元服务的用户数据是否互通。如果您之前使用OpenID来关联用户数据，我们建议将用户数据关系切换成UnionID，以确保您的用户使用元服务后可以继承老版本的用户数据。具体切换指导您可以参考：[通过OpenID获取UnionID](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-unionid)。
       
@@ -45,7 +45,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/sm8XsxgOSgO_41jCGw_IwA/zh-cn_image_0000002797058346.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/C5UUpjmpRSi1cAnDnC7dUw/zh-cn_image_0000002806148590.png)
      
 流程说明：
      
@@ -213,7 +213,7 @@ Access Token过期处理
        
 由于Access Token的有效期仅为60分钟，当Access Token失效或者即将失效时（可通过[REST API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-token-info#错误码)判断），可以使用Refresh Token（有效期180天）通过[刷新用户级凭证接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-refresh-token#接口原型)向华为账号服务器请求获取新的Access Token。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/zKhpybtTQPSxrvGkX2c0bQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/UVvWSYntTIKf4s_J8adRxg/note_3.0-zh-cn.png)         
          
           
 -            

@@ -4,6 +4,8 @@
 # 使用ECDSA密钥对签名验签(C/C++)
    
     
+从API版本20开始，支持ECDSA密钥对签名验签。
+    
 对应的算法规格请查看[签名验签算法规格：ECDSA](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-sign-sig-verify-overview#ecdsa)。
     
      []()[]()     
@@ -19,23 +21,23 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoSign_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_create)，指定字符串参数'ECC256|SHA256'，创建非对称密钥类型为ECC256、摘要算法为SHA256的Sign实例，用于完成签名操作。
+调用[OH_CryptoSign_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_create)，指定字符串参数'ECC256|SHA256'，创建非对称密钥类型为ECC256、摘要算法为SHA256的Sign实例，用于完成签名操作。
       
       
 -        
-调用[OH_CryptoSign_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_init)，使用私钥[OH_CryptoPrivKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptoasymkeyapi-oh-cryptoprivkey)初始化Sign实例。
+调用[OH_CryptoSign_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_init)，使用私钥[OH_CryptoPrivKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptoasymkeyapi-oh-cryptoprivkey)初始化Sign实例。
       
       
 -        
-调用[OH_CryptoSign_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH_CryptoSign_Final接口一次性传入。
+调用[OH_CryptoSign_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH_CryptoSign_Final接口一次性传入。
       
       
 -        
-调用[OH_CryptoSign_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_final)，对数据进行签名。
+调用[OH_CryptoSign_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_final)，对数据进行签名。
       
       
 -        
-调用[OH_CryptoSign_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_destroy)释放内存。
+调用[OH_CryptoSign_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_destroy)释放内存。
       
      
      
@@ -117,19 +119,19 @@ bool DoTestEcdsaSign()
      
       
 -        
-调用[OH_CryptoVerify_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_create)，指定字符串参数'ECC256|SHA256'，创建非对称密钥类型为ECC256、摘要算法为SHA256的Verify实例，用于完成验签操作。
+调用[OH_CryptoVerify_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_create)，指定字符串参数'ECC256|SHA256'，创建非对称密钥类型为ECC256、摘要算法为SHA256的Verify实例，用于完成验签操作。
       
       
 -        
-调用[OH_CryptoVerify_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_init)，使用公钥（OH_CryptoPubKey）初始化Verify实例。
+调用[OH_CryptoVerify_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_init)，使用公钥（OH_CryptoPubKey）初始化Verify实例。
       
       
 -        
-调用[OH_CryptoVerify_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH_CryptoVerify_Final接口一次性传入。
+调用[OH_CryptoVerify_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH_CryptoVerify_Final接口一次性传入。
       
       
 -        
-调用[OH_CryptoVerify_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_final)，对数据进行验签。
+调用[OH_CryptoVerify_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_final)，对数据进行验签。
       
      
      

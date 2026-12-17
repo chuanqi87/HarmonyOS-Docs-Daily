@@ -45,7 +45,7 @@
 - 通知中心的实况卡片会默认显示在顶部，需避免滥用对用户造成打扰。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/tkVd4--9QPa4Tpqw2eqhhQ/zh-cn_image_0000002319444096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3GD2vFxqR82F8M1bmZtTdg/zh-cn_image_0000002319444096.png)
  
 
  
@@ -103,13 +103,13 @@
 []()[]()
 #### 基础交互
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/WcaVAdUWT7ikLcbNGEFdzQ/zh-cn_image_0000002353268329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/TNSrlZAjSYKnzET_sj23UQ/zh-cn_image_0000002353268329.png)
  
 点击单个胶囊，呼出悬浮卡片，胶囊消失；点击卡片空白处，进入对应详情页。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/aosf783uRlGTk8LYUWpkZA/zh-cn_image_0000002062017414.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Z9OBx_zWSwSYu80gnJDCBw/zh-cn_image_0000002062017414.png)
  
 进入沉浸态：锁屏后默认进入；点击锁屏卡片态头图；点击锁屏胶囊态。
  
@@ -137,7 +137,7 @@
 
 卡片支持固定区、辅助区、扩展区三个板块，其中固定区为必选，辅助区和扩展区为可选。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/af_m8MuJSkCaP4wa0FWKHw/zh-cn_image_0000001955186865.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/5tbjYGB9RMu_aEyUJ_oA8g/zh-cn_image_0000001955186865.png)
   
 
 
@@ -154,7 +154,7 @@
 - 主副文本超长会截断显示，不支持跑马灯，合理控制字数
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Ge3B3xPEQSSsTPL-8YdFJw/zh-cn_image_0000001928187338.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/hL2lVhUDSjWtsZRYEy3t5A/zh-cn_image_0000001928187338.png)
   
  
  | 
@@ -174,7 +174,7 @@
 - 若选择辅助区，则会挤占固定区宽度，可根据需求自选。请注意确保深浅模式效果。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Lh1Liu2DSjq1noDJeXC54Q/zh-cn_image_0000001928027974.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/IcjLVYH5RiuFZg3yuBr6lA/zh-cn_image_0000001928027974.png)
   
  
  | 
@@ -182,7 +182,7 @@
  
 支持进度可视化、强调文本、左右文本、赛事比分样式，具体根据业务类型和诉求进行详细设计。
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/IjsochukSoKi3XixXAG8dQ/zh-cn_image_0000001956928701.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Gy9cmmzwSgSv2lEQy7Rajg/zh-cn_image_0000001956928701.png)
   
   
  
@@ -208,7 +208,7 @@
 - 使用1*4时，请注意在辅助区提供必要的功能操作和引导。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/TjFwwE75TDeQmlib2DCikA/zh-cn_image_0000001929839544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/W4PPXMF3RomU7HS62mRPZQ/zh-cn_image_0000001929839544.png)
    |    
  
  | 
@@ -226,7 +226,7 @@
 - 扩展区：支持进度和节点的可视化显示，节点数支持 2-5 个，进度条支持 3 个样式可选，并组合不同的图片展示样式。进度条可定义高亮色，建议与文本强调色、胶囊底色等保持一致。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/fw7Xvc_mT1iQbeS3kU3a1A/zh-cn_image_0000001929769428.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/IQ-T8H5TSUi92DNbNC4c7w/zh-cn_image_0000001929769428.png)
    |    
   
  
@@ -259,7 +259,7 @@
  
 2、自定义覆盖类：系统限制长宽区域，最大高度56vp，应用根据设计所需诉求提供对应资源。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/W-rD4pyeSBORhFH4pUqO1A/zh-cn_image_0000001928027986.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/DYqBQJ0KQDaSb3g2USvPpw/zh-cn_image_0000002836920167.png)
   
 
 
@@ -286,7 +286,9 @@ b. pic 区域内：可提供通知相关的图片或矢量插画等，应用可�
  
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Ke-xNTMzTBKfXJfs6Oh8wA/zh-cn_image_0000001929610056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/OeG4HWV0TuqSD9a3xo8lpg/zh-cn_image_0000002808925530.png)
+ 
+
    |    
  
  | 
@@ -316,13 +318,13 @@ c. 请注意图形区域有最大高度限制，且需验证在深浅模式的�
  
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/01A6BQhVRPOzH0uHvdU_sA/zh-cn_image_0000001956928705.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/aAjm3jQdTkqeSyBeZJL7zQ/zh-cn_image_0000002836885509.png)
  
 强调型
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/bbJsHF67Qx2Z1hKnCpDO7Q/zh-cn_image_0000002522733695.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/3We23IczTy-RlWQRUjC-Ug/zh-cn_image_0000002522733695.png)
  
 均衡型
    |    
@@ -344,7 +346,9 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
  
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/VWi6J91GRcGs7d0WJLDA_g/zh-cn_image_0000001956768901.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/vAdL9F2iTCiLqUsBWFUxlQ/zh-cn_image_0000002836925509.png)
+ 
+
  
 
    |    
@@ -362,9 +366,9 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
 - 为确保系统深浅模式显示效果，系统将对资源做赋色能力。1）提供车道信息资源时尽量使用png、svg格式，若上传jpg等其他格式则保留原样显示不支持赋色。2）资源输出时: 主要路径与次要路径的需使用同色不同透明度，不支持双色，否则易造成图标资源信息丢失等问题。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/eiwL3U5qRASAIROu_cb_tQ/zh-cn_image_0000001929769432.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/b_PZMt6USsSNxUnzVWUsoQ/zh-cn_image_0000002808765540.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/23oXgczdTB-YAg5wZh8ung/zh-cn_image_0000002356192842.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8bQh-_HYSn2qK70XxmZG4w/zh-cn_image_0000002356192842.png)
    |    
   
  
@@ -391,7 +395,7 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
  
 示例二：将信息整合，在同一卡片内刷新替换
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/iGTirCRFRbmIHr4TOWjfJA/zh-cn_image_0000001955306697.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/oCufNn8wS_mykf48yqECWw/zh-cn_image_0000001955306697.png)
  
 
  
@@ -403,7 +407,7 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
  
 胶囊内需显示最精简、最重要的内容，保证用户一瞥即得。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/dQw8QpEbRBWplkuzsY6gUQ/zh-cn_image_0000002354672629.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/a_gzyeyNRFGpdfDaY_SKug/zh-cn_image_0000002354672629.png)
  
 
  
@@ -413,7 +417,7 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/lCxJBymFQ8mxx13Yq7aoqg/zh-cn_image_0000002319297918.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/69EeTVcfQHWJgw9MNNwYzg/zh-cn_image_0000002319297918.png)
  
 
  
@@ -425,13 +429,13 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
  
 3、文本：支持传入1-2段文本内容，尽量精简避免冗余和超长跑马灯；颜色为#FFFFFF，不支持定制
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/5yMMABA7RXC5T7Ih_gdImw/zh-cn_image_0000002353197093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/eOpgYV7qQnyAgsnCFa4B0Q/zh-cn_image_0000002353197093.png)
  
 4、辅助图标区：提供右侧圆形槽位（系统裁切），支持例如红绿灯倒计时等其他可视化次要信息。
  
 * 需注意挤占关系：副文本会被右侧槽位挤压，可用空间不足时文本则渐隐展示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Xu_0BpDDQTOKyZHYKXJhcw/zh-cn_image_0000002413963729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/NbArRyPJR8iXallVquHYWw/zh-cn_image_0000002413963729.png)
  
 
  
@@ -445,7 +449,7 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
  
 2、默认将传入的品牌色生成圆形底板置于图标下方，如有其他色彩展示诉求，需导出在图标资源中
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/dPJfGpPBRSCRRuJQRxUH0g/zh-cn_image_0000002319391626.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/t_PHVfXzRgiIyp8P4bAp3Q/zh-cn_image_0000002319391626.png)
  
 
  
@@ -461,7 +465,7 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
  
 2、建议将单段超长文本拆解为双文本
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/SkXZ7NtITfyGr-4S7C514w/zh-cn_image_0000002319501196.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/YPKc3I1qRimivIJGuAxJhg/zh-cn_image_0000002319501196.png)
  
 
  
@@ -473,7 +477,7 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
  
 2、如传入超长文本，在不同设备可用空间上，用渐隐效果展示，支持跑马灯
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/QcG2KwsqQZSuQD9EP0PXSA/zh-cn_image_0000002353323425.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/s5EukIhtQZKqzaamuNK6tw/zh-cn_image_0000002353323425.png)
  
 
  
@@ -485,7 +489,7 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
  
 综上所述：推荐主文本精简 + 副文本较长的字符组合方式，注意避免文本超长
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/KuzmyH4jTImtZwJB6wmAJg/zh-cn_image_0000002353327405.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/lLUcO0rRRVa2G97wBeSvzQ/zh-cn_image_0000002353327405.png)
  
 
  
@@ -506,7 +510,7 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
  
 显示固定区和辅助区内容，与实况窗卡片态的固定区和辅助区内容保持一致。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/bjq6Bch0Rken-oGi5GXKpw/zh-cn_image_0000001956933341.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/9xoLLntoRlaLX3dotNf-5w/zh-cn_image_0000001956933341.jpg)
   
 
 
@@ -523,7 +527,7 @@ c.队伍名称可采用简写等方式，长度不可超出限制区域，超过
 - 主副文本超长渐隐截断显示，支持跑马灯
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ZgCUIJ7lRT-T56O5Q5ICyg/zh-cn_image_0000001956773541.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/VM85rD0OTj-teVkoBG-f1w/zh-cn_image_0000001956773541.jpg)
   
  
  | 
@@ -547,7 +551,7 @@ b. 也可自定义背景颜色和透明度，请确保深浅壁纸模式效果
  
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Y_K49SyITey-TpJBXfbxwA/zh-cn_image_0000001929774074.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/8MaSmkXpTM6_tZ28x1HtjQ/zh-cn_image_0000001929774074.jpg)
   
   
  
@@ -565,11 +569,11 @@ b. 也可自定义背景颜色和透明度，请确保深浅壁纸模式效果
  
 支持在锁屏实时更新进程。若不展示扩展区，可视化区域比例增大。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/OXh9sj3OR3GU95qj36ZiXA/zh-cn_image_0000001955306705.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/H74v21vgRnCsFquwFFEVJQ/zh-cn_image_0000001955306705.jpg)
  
 目前支持接入地图和静态图。地图类可视化区域支持地图拖动、缩放等交互操作，适用于导航、打车、外卖等场景；静态图类支持图片展示和刷新，适用于音乐、赛事等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/kYnJZNhHTEyZNuCX_CohPg/zh-cn_image_0000001955186905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/GEOcPD-0RKeqvWb-bLvNGA/zh-cn_image_0000001955186905.png)
  
 
  
@@ -597,7 +601,7 @@ b. 也可自定义背景颜色和透明度，请确保深浅壁纸模式效果
  
 有辅助区：主文本最多显示 18 个英文字符，或 13 个中文字。副文本最多显示 22 个英文字符，或 15 个中文字。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/TU3-D3M9SviFNBPuOT4NqA/zh-cn_image_0000001928187390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/c03d_3wVRj-OW4SOQTYkDQ/zh-cn_image_0000001928187390.png)
  
 
  
@@ -611,7 +615,7 @@ b. 也可自定义背景颜色和透明度，请确保深浅壁纸模式效果
  
 赛事比分模板：辅助文本最多显示 8 个英文字符，或 5 个中文字。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mHvqqsPpS5iqb-F7pd-_WA/zh-cn_image_0000001928028026.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/DEmS_dJQS8aI2eCJw8WTOg/zh-cn_image_0000001928028026.png)
  
 
  
@@ -625,7 +629,7 @@ b. 也可自定义背景颜色和透明度，请确保深浅壁纸模式效果
  
 有辅助区：主文本最多显示11个英文字符，或8个中文字，辅助文本最多显示14个英文字符，或9个中文字；支持跑马灯，超过后渐隐截断。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/5rVuzvduT-6Eowe5NYZH4A/zh-cn_image_0000001955306721.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/A-zUGtgsTaKlEIGuTsB6CQ/zh-cn_image_0000001955306721.png)
  
 锁屏沉浸态
  
@@ -635,7 +639,7 @@ b. 也可自定义背景颜色和透明度，请确保深浅壁纸模式效果
  
 有辅助区：主文本最多显示 15 个英文字符，或 11 个中文字。副文本最多显示 21 个英文字符，或 14 个中文字。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Bfp8mqYUR5mnJhtWXWqdFw/zh-cn_image_0000001955186925.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Z2u7K09xQ7G5sst-Ew1TMA/zh-cn_image_0000001955186925.jpg)
  
 2）卡片扩展区
  
@@ -645,7 +649,7 @@ b. 也可自定义背景颜色和透明度，请确保深浅壁纸模式效果
  
 赛事比分模板：辅助文本最多显示 8 个英文字符，或 5 个中文字。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/88Gtq_ooQh6a8L56OQN-Ug/zh-cn_image_0000001928187406.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/v9NXOqHNQtqlu09r__247Q/zh-cn_image_0000001928187406.png)
  
 
  
@@ -655,4 +659,4 @@ b. 也可自定义背景颜色和透明度，请确保深浅壁纸模式效果
 
 应用可以基于实况窗通知样式模版自行更改符合应用自身场景的相关内容。
  
-[HarmonyOS+实况通知样式模板.zip](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20260526095257.62012034758537981391449287211949:50001231000000:2800:A12D5883BD347E694B49CE9E77F4FE3CB53F8BCA92E924A601A18BB4C7D3D1D9.zip?needInitFileName=true)（.sketch）
+[HarmonyOS+实况通知样式模板.zip](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261216195317.29143408117087255498010589401729:50001231000000:2800:B89AD85CA8531481D3FD840800470C5255C10F527AAF5AC8248D611B340422DB.zip?needInitFileName=true)（.sketch）

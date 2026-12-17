@@ -11,7 +11,7 @@
      
 流程示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/N4YiXdDGRj-TfUOqbv73pw/zh-cn_image_0000002793036098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/KAJoOPt_QWindcOLPvHs4A/zh-cn_image_0000002806144440.png)
      
 例如：用户在图库App中选择编辑图片时，图库App可以通过startAbilityByType拉起图片编辑类应用扩展面板。用户可以从已实现PhotoEditorExtensionAbility应用中选择一款，并进行图片编辑。
     
@@ -27,7 +27,7 @@
                       
           | onStartContentEditing(uri: string, want:Want, session: UIExtensionContentSession):void          | 可以执行读取原始图片、加载页面等操作。        
         
-          | saveEditedContentWithImage(pixeMap: image.PixelMap, option: image.PackingOption): Promise<AbilityResult>          | 传入编辑过的图片的PixelMap对象并保存。        
+          | saveEditedContentWithImage(pixelMap: image.PixelMap, option: image.PackingOption): Promise<AbilityResult>          | 传入编辑过的图片的PixelMap对象并保存。        
              
      
     

@@ -13,7 +13,7 @@
  
 当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和手表。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/yBakNZ3LTPi_Kd-PDBZrUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ZPbFo5-HS7-ZLPGHWWg-NA/note_3.0-zh-cn.png) 
 
 在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -35,7 +35,7 @@
 
 短视频应用的UX设计可参考影音娱乐类多设备响应式设计指南的[短视频](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples1-0000001957369849#section286164710457)章节，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/YgfWbIm-TM-4e6vMy1mC3g/zh-cn_image_0000002622296745.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Quc4QfaZSOugAsY-v1ZDIg/zh-cn_image_0000002835386553.png)
  
  
 []()[]()
@@ -216,7 +216,7 @@
  
 
 - 窗口沉浸式
-根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
+根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避让以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
  
 
  
@@ -244,13 +244,13 @@ lg
  | 
 首页-推荐页Tab
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/iDnpPsCcSv2DWaHa-SJcEw/zh-cn_image_0000002622336865.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/uJ0h6Zh8SLeAEZbp3klD8g/zh-cn_image_0000002806946904.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/8MQU4dKBTpWCtKQ_q2TP8Q/zh-cn_image_0000002591817286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/bAOpHOjPRcaKkyBwd96UeQ/zh-cn_image_0000002806946908.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/o0cnd7eGS5a_C8QdtcV8nw/zh-cn_image_0000002591977206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/g0iXbSqXT6Kluoht__Y21Q/zh-cn_image_0000002835386563.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/jWpsJebaR7uVFpIuxuKegw/zh-cn_image_0000002622296749.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/iJmMHRbIRAm_yk8d9NUr0w/zh-cn_image_0000002835386571.png)
   
   
  
@@ -333,13 +333,13 @@ lg
  | 
 评论页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/gUNobOOOT4ayC0F-qYaGTw/zh-cn_image_0000002622336867.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/cxVwRliRSHK9_lfaVivWCQ/zh-cn_image_0000002835546539.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Mf1fx5JxSTi_exN-ijsvPA/zh-cn_image_0000002591817290.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/nTCdrgWuRD6dQ0CksJIdyw/zh-cn_image_0000002806946892.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/MPvhZHnZQxyK3yH-uxjEfg/zh-cn_image_0000002591977208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/sqG8jfqdQliXfaHo4bx3cw/zh-cn_image_0000002806946918.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/rS8EOZT8TrOeG4HnrT2YiQ/zh-cn_image_0000002622296753.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ZOT0PIPeQICMfKYNZ07orA/zh-cn_image_0000002835546523.png)
   
   
  
@@ -407,21 +407,21 @@ lg
  | 
 个人作品页-切换页签进入
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/K73EUaKAQmqp153qaGVTuA/zh-cn_image_0000002622336869.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/a7Xa4mCLTaqkEz9L097Rlg/zh-cn_image_0000002835546545.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/RVFty85fRteJNQDGfy4_Pw/zh-cn_image_0000002591817296.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/zK6bt0LtTyiH0Vpkn8T0Nw/zh-cn_image_0000002807106820.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/tRlL1f7xTvWmwswY9Pe0UA/zh-cn_image_0000002591977210.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/yxghouRJRYOE4Fea3fPuPA/zh-cn_image_0000002835386545.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/c5VL13nCS8iR8S9AIgTgVQ/zh-cn_image_0000002622296755.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/0t3OkCq1SvSYF0z1UdKOww/zh-cn_image_0000002807106814.png)
   
  
  | 
 个人作品页-点击头像进入
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/V_g6TiPqRc6hsO4797XyFw/zh-cn_image_0000002622336871.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/5qjWxIsYSSOYhzvnjnEfPw/zh-cn_image_0000002806946896.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/_z1xRoTWQKmv4g34IUYwDQ/zh-cn_image_0000002591817298.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/h7ZvcrIxSQGSLEm0WsO8JA/zh-cn_image_0000002835386569.png)
   
   
  
@@ -467,7 +467,7 @@ lg
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/hgGceqQ9RK-Ccl1l86mgtQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/0yAv1Mz0T6ynvsx7pe2bfQ/note_3.0-zh-cn.png) 
 
 在md/lg断点下，点击头像从侧边面板分栏展示个人作品，并且不展示区域2的作者简介。
  
@@ -485,7 +485,7 @@ lg
 短视频应用首页主要为推荐精品短视频。根据功能设计，将应用首页相关内容划分为5个区域，效果图如下：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/FwZjt14wTzWr-G-pFUb4yw/zh-cn_image_0000002591977212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IGz5wg6VSOqWy6oiZkmv8w/zh-cn_image_0000002807106810.png)
  
 
  
@@ -547,7 +547,7 @@ lg
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Yn9GC2EkRGKJiKq5nKnRvw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Lda2QtQARLK5Ey0wN8TFBw/note_3.0-zh-cn.png) 
 
 电脑端页面因导航采用侧边页签设计，需进行单独适配。评论页及个人作品页均引用features目录下的核心模块HAR包，实现多端共用相同的核心模块代码。
  
@@ -565,7 +565,7 @@ lg
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/DFZlJBXISaWJJxt5huQI-w/zh-cn_image_0000002622296757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/v6mzjyudSzup2iJT83QhDg/zh-cn_image_0000002806946914.png)
  
 界面开发
  
@@ -615,7 +615,7 @@ lg
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/1vLagHeuRPWjhin0UtxrMg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/3bEm0cs1REGWc_bclJr04A/note_3.0-zh-cn.png) 
 
 智慧屏页面仅需一级页签并悬浮于屏幕上方，因此需进行单独适配。评论页及个人作品页均引用features目录下的核心模块HAR包，以实现多端共用相同的核心模块代码。
  
@@ -633,7 +633,7 @@ lg
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/G3Tmr1npSKKdhvahR0woqA/zh-cn_image_0000002622336875.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Eg_73MPJRKK4wzhtyHjCVg/zh-cn_image_0000002835386559.png)
  
 界面开发
  

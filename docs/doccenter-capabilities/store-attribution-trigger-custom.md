@@ -17,23 +17,23 @@
 - 
 在左侧点击转化事件管理菜单栏，进入自定义转化事件页面。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/vzSaypqRSnW-wgyCuRwxiA/zh-cn_image_0000002792877890.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/HU26hqznTq2mpASdQ6LEkg/zh-cn_image_0000002834465969.png)
   
 
 - 
 点击右上角“新增”按钮，进入新增自定义转化事件页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/fKu_ywKZTUC4hHn3Z7yq9w/zh-cn_image_0000002821837797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/goaOJbAtRwCRrqcH6ujFYQ/zh-cn_image_0000002806146218.png)
   
 
 - 
 填写“转化事件名称”、“转化事件编码”、“含义说明”信息，点击“确认”按钮后会生成一条状态是“新建待审核”的自定义转化事件。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/M_LKCUqiRZaKRzwCm3qTPw/zh-cn_image_0000002821757799.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/BvwtQUzgSLyTrwnm8E_Rjg/zh-cn_image_0000002834385977.png)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/clJgAb8pR9CmJm94jQ7c2A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/0fZYdVrfTbm50kdaxpO1hw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -55,25 +55,25 @@
 - 
 点击处于已生效或者驳回状态的自定义转化事件列表右侧“编辑”按钮：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/7sd_v7rqSGq2vCk5NS-Srg/zh-cn_image_0000002793037862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/wc02g8vQSFGPUnmLmRv1_g/zh-cn_image_0000002805986290.png)
   
 
 - 
 进入编辑页面，修改“转化事件名称”、“转化事件编码”、“含义说明”信息后点击“确认”按钮。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/8eT0Cm7zQmKGqgNavELLvA/zh-cn_image_0000002792877892.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/KT3_zMcTQpWQR0tGCMqmMA/zh-cn_image_0000002834465971.png)
   
 
 - 
 修改后的数据状态为“修改待审核”或者“新建待审核”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/NBXlnB0xSryHo5jAKUz0rg/zh-cn_image_0000002821837799.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7jSveDp7SmKCOk4wrlCPaA/zh-cn_image_0000002806146220.png)
   
 
  
 “修改待审核”状态的自定义转化事件被审核通过后才能生效，如果被驳回，则维持修改之前的转化事件名称和转化事件编码值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/p46XSz84T2SSK0TRYAcSxg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/TOScOY7yQhqs_bzzUla-Zw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -99,7 +99,7 @@
  
 删除待审核的自定义转化事件需要审核人员审核通过后，才会被删除。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/8xWi6BklSQekgoieqTqLuA/zh-cn_image_0000002821757801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/y2cnfCEORbGAwqh7UxUBnA/zh-cn_image_0000002834385979.png)
  
   
 []()[]()
@@ -107,4 +107,4 @@
 
 点击左侧转化事件管理菜单栏，进入自定义转化事件页面查看自定义转化事件信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/NaKDzuCYQXa7eJuEpPofzg/zh-cn_image_0000002793037864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/qalEMEgTR02a4ZbiTwsRWg/zh-cn_image_0000002805986292.png)

@@ -4,17 +4,19 @@
 # 使用RSA私钥进行编码解码(ArkTS)
    
     
+从API版本18开始，支持RSA私钥编码解码。
+    
 编码
     
      
 -       
-调用[cryptoFramework.createAsyKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair-1)，生成RSA密钥类型为RSA1024、素数个数为2的非对称密钥对（KeyPair）。KeyPair对象中包括公钥PubKey、私钥PriKey。
+调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair-1)，生成RSA密钥类型为RSA1024、素数个数为2的非对称密钥对（KeyPair）。KeyPair对象中包括公钥PubKey、私钥PriKey。
       
 如何生成RSA非对称密钥对，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#rsa)和[随机生成非对称密钥对](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-asym-key-pair-randomly)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
      
      
 -       
-传入参数[KeyEncodingConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#keyencodingconfig18)，参数PKCS1/PKCS8，调用[prikey.getEncodedPem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencodedpem18)生成编码后的私钥字符串。
+传入参数[KeyEncodingConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#keyencodingconfig18)，参数PKCS1/PKCS8，调用[prikey.getEncodedPem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencodedpem18)生成编码后的私钥字符串。
      
     
     
@@ -22,11 +24,11 @@
     
      
 -       
-调用[cryptoFramework.createAsyKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)生成RSA非对称密钥生成器asyKeyGenerator。
+调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)生成RSA非对称密钥生成器asyKeyGenerator。
       
 如何生成RSA非对称密钥对，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#rsa)。
       
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/bOFpGI7DTq-9FRg1tO_kvQ/caution_3.0-zh-cn.png)        
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ueWIN2nKTgu0jyRfz0MCXA/caution_3.0-zh-cn.png)        
         
 解码应该与编码传入的算法一致。
        
@@ -34,7 +36,7 @@
      
      
 -       
-调用异步[asyKeyGenerator.convertPemKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpemkey18)或者同步方法[asyKeyGenerator.convertPemKeySync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpemkeysync18)，传入编码后的私钥字符串与编码口令。最后返回密钥对对象（KeyPair），其中包含解码后的私钥。
+调用异步[asyKeyGenerator.convertPemKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpemkey18)或者同步方法[asyKeyGenerator.convertPemKeySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpemkeysync18)，传入编码后的私钥字符串与编码口令。最后返回密钥对对象（KeyPair），其中包含解码后的私钥。
      
     
     
@@ -46,11 +48,11 @@
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-function prikeyEncoding() {
+async function prikeyEncoding() {
   try {
     let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
-    let keyPair = rsaGenerator.generateKeyPairSync();
-    let options : cryptoFramework.KeyEncodingConfig = {
+    let keyPair = await rsaGenerator.generateKeyPair();
+    let options: cryptoFramework.KeyEncodingConfig = {
         password: '123456',
         cipherName: 'AES-128-CBC'
     }
@@ -60,6 +62,7 @@ function prikeyEncoding() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`prikeyEncoding failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -92,15 +95,17 @@ let priKeyPkcs1EncodingStr : string =
   '-----END RSA PRIVATE KEY-----';
 
 async function prikeyDecoding() {
-  let asyKeyGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
-  asyKeyGenerator.convertPemKey(null, priKeyPkcs1EncodingStr, '123456')
-    .then(keyPair => {
-      let priKey = keyPair.priKey;
-      if (priKey) {
-        console.info('convertPemKey result: success.');
-      }
-    }).catch((error: BusinessError) => {
-    console.error(`convertPemKey failed: errCode: ${error.code}, message: ${error.message}`);
-  });
+  try {
+    let asyKeyGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
+    let keyPair = await asyKeyGenerator.convertPemKey(null, priKeyPkcs1EncodingStr, '123456');
+    let priKey = keyPair.priKey;
+    if (priKey) {
+      console.info('convertPemKey result: success.');
+    }
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
+    console.error(`convertPemKey failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
+  }
 }
 ```

@@ -114,7 +114,7 @@ try {
      
 图1 打开地图应用首页
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/HMGaC0LrQpijyI-Ko4M5ow/zh-cn_image_0000002821758079.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/-yLroen0QWSydPDGc5unfw/zh-cn_image_0000002834386257.jpg)
     
     
      []()[]()     
@@ -135,7 +135,7 @@ try {
      
 图2 打开地图应用进行地点搜索
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/clHIbdHZR52YxDjK85xK8Q/zh-cn_image_0000002793038142.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/KMsVHadnQtWRN8BsgtDOSg/zh-cn_image_0000002805986570.jpg)
     
     
      []()[]()     
@@ -164,7 +164,7 @@ try {
      
 图3 打开地图应用查看地点详情
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/L-F-LvjtROiAZv2G4dF_ig/zh-cn_image_0000002792878172.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/54LnsSASSU6NFhwApJ6KjA/zh-cn_image_0000002834466253.jpg)
     
     
      []()[]()     
@@ -188,7 +188,7 @@ try {
      
 图4 打开地图应用规划路线
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/FDzsSG2uRliHL6uNG8GexA/zh-cn_image_0000002821838079.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/vOKRSDpJQmam9h6AnSgRZg/zh-cn_image_0000002806146500.jpg)
     
     
      []()[]()     
@@ -212,7 +212,7 @@ try {
      
 图5 打开地图应用进行导航
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/8lwCCvqGTQuVAcMGE_IOMQ/zh-cn_image_0000002821758081.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/UmiFL_OJSom5mRi5tddGLg/zh-cn_image_0000002834386259.jpg)
     
     
      []()[]()     
@@ -236,7 +236,7 @@ try {
      
 图6 打开地图应用进行打车
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/JCoBnkZhTUKn6j0jjfZ9eg/zh-cn_image_0000002793038144.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/gz4v7Sr3RX2otDwSg45Lsw/zh-cn_image_0000002805986572.png)
     
     
      []()[]()     
@@ -282,12 +282,12 @@ try {
      
 图7 打开地图应用手表离线地图管理页面
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/XPK9mQRtSDSNOlVi1-XY8Q/zh-cn_image_0000002792878174.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/yHTY5N1TSfij_r9K1S_uKg/zh-cn_image_0000002834466255.jpg)
      
 图8 打开地图应用地图资源（手机离线地图）管理页面
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/YQ-CsmtuSyqH2Q6ejE6Xlg/zh-cn_image_0000002821838081.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/2tAui6OTToGPhRyqtyRjdg/zh-cn_image_0000002806146502.jpg)
      
 图9 打开地图应用导航语音管理页面
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/sjSwy5kUSuanr_MSJmn_Zw/zh-cn_image_0000002821758083.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/RLYBd6MNQ2mkULooe-JTYA/zh-cn_image_0000002834386261.jpg)

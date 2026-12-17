@@ -6,7 +6,7 @@
 
 手势识别组合，即两种及以上手势组合为复合手势，支持顺序识别、并发识别和互斥识别，适用于需要在同一组件上组合多个基础手势并控制其识别顺序、并行关系或互斥关系的场景，可帮助开发者实现更复杂的手势交互逻辑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/DZb6ODNqRvWGyw4knkGOaw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/VQ5V8CefTKiurNQ0zEY8vg/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -161,8 +161,8 @@ struct GestureGroupExample {
  
 按顺序首先触发长按事件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/5GRNR6uRSGWx1j8F63Oi6w/zh-cn_image_0000002821838711.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/vEbCL9xeRIOXUMdE4Chn6w/zh-cn_image_0000002834466893.png)
  
 按顺序首先触发长按事件，长按事件识别结束之后，触发拖动事件，向右下方拖动：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/NEet5x78TXqIbSLEGcJHoA/zh-cn_image_0000002821758715.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/KK_J5-64QKSisE6AQppElQ/zh-cn_image_0000002806147138.png)

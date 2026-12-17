@@ -73,7 +73,7 @@ AudioRoutingManager
 
 在K歌时，单击首页中的原唱和伴奏按钮，可以实时选择播放带人声的原版音乐或者播放纯伴奏音乐。单击首页面底部的音量按钮，弹出音量设置面板，通过设置伴奏音量可以调整播放器的音量。伴奏音量设置如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Wsyqh6TBR6a_MQFCbysusA/zh-cn_image_0000002654119836.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/1uZgAeyHQC-Na3x-UkqA2w/zh-cn_image_0000002835547679.png)
  
  
 []()[]()
@@ -189,7 +189,7 @@ g_position = position;
 
 K歌过程中需要录制麦克风采集的音频数据，用于后续人声和伴奏的混音合成、耳返以及K歌文件的保存。单击首页面底部的录制按钮，开始录音采集。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/7D6deaTyRKKsF77zbIpnEA/zh-cn_image_0000002653959926.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/m613PESnRX2DlOAPvwigww/zh-cn_image_0000002835547675.png)
  
  
 []()[]()
@@ -306,7 +306,7 @@ await this.audioCapturer.start();
 
 录音后将人声和伴奏混音并合成一个文件，文件可以直接预览、导出或发布。单击首页面底部的音量按钮，弹出音量设置面板，打开混录模式，可以启用混音合成功能。混录模式设置如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/4jF7qiL1TaSJSSDB6idxRg/zh-cn_image_0000002684119549.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/PHE_lnlgQCyX7dF9AGWPYA/zh-cn_image_0000002835387707.png)
  
  
 []()[]()
@@ -314,7 +314,7 @@ await this.audioCapturer.start();
 
 提取[K歌录音采集](#section5737811161413)保存的人声PCM数据，然后与伴奏的PCM数据进行混合。混合时保持人声不变，按照伴奏的音量调整伴奏PCM数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/lWv4541KStSJcpcJFaKm-w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/f4yHYfRMQj2CBpr-avNhsA/note_3.0-zh-cn.png) 
 
 混合公式为：PCM混音数据 = 人声PCM数据 + 伴奏PCM数据 x 伴奏音量。
  
@@ -428,7 +428,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 耳返是指通过耳机系统将音频实时传输到耳机中，让使用者能够听到自己的声音、伴奏或其它需要的信息。在K歌类应用中，将录制的人声和背景音乐实时传输到耳机中，使用户通过反馈即时调整，获得更好的使用体验。单击首页面底部的音量按钮，弹出音量设置面板，可以在耳返模式中设置硬件耳返、软件耳返，可以调节耳返音量。耳返设置如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/1XDScTDKQqq88Daet1qGsA/zh-cn_image_0000002684279371.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/r_q6h-q_R4KXb5TFtZi-dA/zh-cn_image_0000002835547673.png)
  
  
 []()[]()
@@ -587,7 +587,7 @@ try {
 
 混响是K歌核心音频美化功能，通过模拟不同的环境效果，让声音更饱满通透。单击首页面底部的音效按钮，弹出音效设置面板，可以选择不同的混响音效。音效设置面板如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/duG6qvp8TU6D-f6M8WfQfQ/zh-cn_image_0000002654119838.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/iOqw081HSRWkqMAkosAj1g/zh-cn_image_0000002835547681.png)
  
  
 []()[]()
@@ -649,7 +649,7 @@ AudioLoopbackReverbPreset.CONCERT
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ZAkSc-FzTBOac1nLmYqlIQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Tsr-q0PLTl-u7b1DrxYvyw/note_3.0-zh-cn.png) 
 
 混响音效只在硬耳返开启时生效，软耳返不支持。
  
@@ -714,7 +714,7 @@ setReverbEffect(preset: audio.AudioLoopbackReverbPreset): void {
  
 单击首页面底部的设备按钮，弹出设备面板，用于显示设备连接状态。设备面板如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/_py9zrZeQy69jzWvpisCUg/zh-cn_image_0000002653959928.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/uyBhQZ_OTvup0cLWj5ZVgw/zh-cn_image_0000002807107956.png)
  
  
 []()[]()

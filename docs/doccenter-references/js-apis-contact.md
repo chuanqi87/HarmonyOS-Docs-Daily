@@ -6,7 +6,7 @@
     
 本模块提供联系人管理能力，包括添加联系人、删除联系人、更新联系人等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/zaP1iQyCQliI1uaiIegMfg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/rWDIirXrQ1-SHxifJYuASw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -63,7 +63,7 @@ addContact(context: Context, contact: Contact, callback: AsyncCallback<number>):
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/1nTalMZ4RSybxg4ICS66Aw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/pzSN4I1MQaW67A9lDihj5A/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -100,7 +100,7 @@ addContact(contact: Contact, callback: AsyncCallback<number>): void
      
 添加联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9t9Cgsf9QpulRts8fDnJpQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/IMYJjWJnTFam7e3z4WHWIQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[addContact](#contactaddcontact10)替代。
       
@@ -199,7 +199,7 @@ addContact(context: Context, contact: Contact): Promise<number>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/8KLD-lHPQu6HABitw_9IrA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/6RUNGVBfRT2lYi03cIueMw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -232,7 +232,7 @@ addContact(contact: Contact): Promise<number>
      
 添加联系人。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/UZ4rx4KEQiGuKowW48mjzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/lI6bxIqqRRGDtRGLn6RhLw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[addContact](#contactaddcontact10-1)替代。
       
@@ -322,7 +322,7 @@ deleteContact(context: Context, key: string, callback: AsyncCallback<void>): voi
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/zuJ6yN0NRdi1at9iRCnVWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/kNjTOX8vRP6Ha_aXBnenig/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -356,7 +356,7 @@ deleteContact(key: string, callback: AsyncCallback<void>): void
      
 删除联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/GsrvjKbXTDGZWTkfdJ0Z7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/dri52MgdTPuy_h1v4SihSw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[deleteContact](#contactdeletecontact10)替代。
       
@@ -447,7 +447,7 @@ deleteContact(context: Context, key: string): Promise<void>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/U-or8IMQTLKwYwqjRutOHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/HIyfIBhSSXSXA3eIuxvVqg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -477,7 +477,7 @@ deleteContact(key: string): Promise<void>
      
 删除联系人。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/-Kyi4CNmQCCJ_XZdJ31gYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/rxKHR4nDSE643V4L4vAEFw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[deleteContact](#contactdeletecontact10-1)替代。
       
@@ -564,7 +564,7 @@ updateContact(context: Context, contact: Contact, callback: AsyncCallback<void>)
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/klZY5dQZTIqWuN9YWmYe_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/zofRgxeRQiq2FV_-XuprNg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -606,7 +606,7 @@ updateContact(contact: Contact, callback: AsyncCallback<void>): void
      
 更新联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/w0qSLi3fSZqv42l8Pn8ZVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/GLGzfCtmTfum6NT08GNlzw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[updateContact](#contactupdatecontact10)替代。
       
@@ -698,7 +698,7 @@ updateContact(context: Context, contact: Contact, attrs: ContactAttributes, call
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/zQW6B_5DQbGrEN002V8isA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/hSYRbVuxS1awZeahyBZaBg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -741,7 +741,7 @@ updateContact(contact: Contact, attrs: ContactAttributes, callback: AsyncCallbac
      
 更新联系人，支持传入联系人的属性列表。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/JwrqNbhgSGa57UlhBi9zPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/YDyWitZNRrC7vNLM-2B4FQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[updateContact](#contactupdatecontact10-1)替代。
       
@@ -846,7 +846,7 @@ updateContact(context: Context, contact: Contact, attrs?: ContactAttributes): Pr
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/QbCW6-CnTseUBCEfViZwyQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/_nDTdOG1RJ6vKyEVqbTKmQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -885,7 +885,7 @@ updateContact(contact: Contact, attrs?: ContactAttributes): Promise<void>
      
 更新联系人，支持传入联系人的属性列表。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Q-HMgReeREK5IyYndw_9WA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/OTKIDrqtTy2G0jiNK7R_pw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[updateContact](#contactupdatecontact10-2)替代。
       
@@ -983,7 +983,7 @@ isLocalContact(context: Context, id: number, callback: AsyncCallback<boolean>): 
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/se87URdJSO2gwWLdhrPjdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/NumQUxxdTbSv-QqGPVxx6w/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -1013,7 +1013,7 @@ isLocalContact(id: number, callback: AsyncCallback<boolean>): void
      
 判断当前联系人id是否在电话簿中。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/M2NoDoLNT9yZJsxXF5RFdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/s7Rfpp_YSM2hfgXrQWXUIg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[isLocalContact](#contactislocalcontact10)替代。
       
@@ -1101,7 +1101,7 @@ isLocalContact(context: Context, id: number): Promise<boolean>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/eplH_F1-QbGUAUVX3Gog6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/P7oXkVrcQLilELi9r2B7kw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -1127,7 +1127,7 @@ isLocalContact(id: number): Promise<boolean>
      
 判断当前联系人id是否在电话簿中。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/_j1OUrbFR5OTg4xDTlSMkQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/z2U_ZIapQBylaOLoGbLUjQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[isLocalContact](#contactislocalcontact10-1)替代。
       
@@ -1211,7 +1211,7 @@ isMyCard(context: Context, id: number, callback: AsyncCallback<boolean>): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/7bEokQ6dSoGAKT9dv5SLPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/RfRGwXiXQse-GBU6FoHc2w/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -1241,7 +1241,7 @@ isMyCard(id: number, callback: AsyncCallback<boolean>): void
      
 判断是否为“我的名片”。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/4SW2SacISLWQQafhoSvD6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/bcy1xDrBTkK4ZYZW3LThvw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[isMyCard](#contactismycard10)替代。
       
@@ -1329,7 +1329,7 @@ isMyCard(context: Context, id: number): Promise<boolean>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/IoC5yTTmQaCLYr01dxGRyQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/uu4wfdPRSnOrdhGLDFGJxQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -1355,7 +1355,7 @@ isMyCard(id: number): Promise<boolean>
      
 判断是否为“我的名片”。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/ew5Dm_c3Qo6-vsoFMwCk7A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/tP9u6RJpRTuoK79ANrozhA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[isMyCard](#contactismycard10-1)替代。
       
@@ -1437,7 +1437,7 @@ queryMyCard(context: Context, callback: AsyncCallback<Contact>): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/E1hAeZVmSqys-JQC0UMo-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/zmZSlJh3QpGp8MkN6EP1OA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -1467,7 +1467,7 @@ queryMyCard(callback: AsyncCallback<Contact>): void
      
 查询“我的名片”。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/DTlLtNSBQEWXshCjj7dmnQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/tNDwx44XS72Y93wjWHrpqQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryMyCard](#contactquerymycard10)替代。
       
@@ -1545,7 +1545,7 @@ queryMyCard(context: Context, attrs: ContactAttributes, callback: AsyncCallback<
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/JXnismCoQn6dF9yaVjF5kQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/BHhu4G7sS26tYEUgkHRfTg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -1577,7 +1577,7 @@ queryMyCard(attrs: ContactAttributes, callback: AsyncCallback<Contact>): void
      
 查询“我的名片”（支持传入联系人的属性列表）。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/EYRrAgL5TXOKvDmbKno7Zg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Ac9cPlqeTTmUB_l6TutoqA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryMyCard](#contactquerymycard10-1)替代。
       
@@ -1667,7 +1667,7 @@ queryMyCard(context: Context, attrs?: ContactAttributes): Promise<Contact>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/_uT6C1_RSHmM_54L1dEEjg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/-Z_HFfK-Rka1bIu29XF4qw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -1695,7 +1695,7 @@ queryMyCard(attrs?: ContactAttributes): Promise<Contact>
      
 查询“我的名片”（支持传入联系人的属性列表）。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/LsRg2Iu1QVS0DuRXgv8fbg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/UrgQ2GTMTz2wilA8eeSy7w/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryMyCard](#contactquerymycard10-2)替代。
       
@@ -1747,7 +1747,7 @@ selectContact(callback: AsyncCallback<Array<Contact>>): void
      
 调用选择联系人接口，打开选择联系人UI界面。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/TewahbSYTuqFzMjY-PZbxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/cFfTq2VUTNCKluSnE3noog/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[selectContacts](#contactselectcontacts10)替代。
       
@@ -1789,7 +1789,7 @@ selectContact(): Promise<Array<Contact>>
      
 调用选择联系人接口，打开选择联系人UI界面。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/oTxtQhHWQrSGpR151_c9NA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2fz_7pXhSrmPqm7bnSSTxg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[selectContacts](#contactselectcontacts10-1)替代。
       
@@ -2055,7 +2055,7 @@ queryContact(context: Context, key: string, callback: AsyncCallback<Contact>): v
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/7NHIBbtsSM28LlCwFxwIFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/53t_9gAcQ12338LHGxTjtw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -2085,7 +2085,7 @@ queryContact(key: string, callback: AsyncCallback<Contact>): void
      
 根据联系人唯一标识符key查询联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/CIkFiVlsRoi--sxIG4d_fw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/vzgh5U5OSieYppj22yNkEA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContact](#contactquerycontact10)替代。
       
@@ -2167,7 +2167,7 @@ queryContact(context: Context, key: string, holder: Holder, callback: AsyncCallb
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/2mOdpaRuTZSxoYfdXWWLNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/3VHafPO0RDeXJKb3JVSEgw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -2201,7 +2201,7 @@ queryContact(key: string, holder: Holder, callback: AsyncCallback<Contact>): voi
      
 根据key和holder查询联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Ydp40kR2Rl-lFvVnuia_wA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/-Epv068eS0SEEiQQ86waXw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContact](#contactquerycontact10-1)替代。
       
@@ -2289,7 +2289,7 @@ queryContact(context: Context, key: string, attrs: ContactAttributes, callback: 
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/INbSHH80Qm2PFpmFMSLRzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/600JIoFUSDmZM3UPdT4CWg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -2321,7 +2321,7 @@ queryContact(key: string, attrs: ContactAttributes, callback: AsyncCallback<Cont
      
 根据key和指定属性(attrs)查询联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/K78KK0yqSIC7p-ALs0NrAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/vzx0pYmsTSizC6B8dqwT0Q/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContact](#contactquerycontact10-2)替代。
       
@@ -2409,7 +2409,7 @@ queryContact(context: Context, key: string, holder: Holder, attrs: ContactAttrib
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/l5FFPm5xRKqJRdx3xDlkFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/9U_JnBM9RF2aPbq06fkKVA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -2445,7 +2445,7 @@ queryContact(key: string, holder: Holder, attrs: ContactAttributes, callback: As
      
 根据key、holder和attrs查询联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/PW696LLoT2uGf8rQYi0w7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/P_EEv_t5S4-fbQcRcl90zA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContact](#contactquerycontact10-3)替代。
       
@@ -2547,7 +2547,7 @@ queryContact(context: Context, key: string, holder?: Holder, attrs?: ContactAttr
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4WaeQUYcTvOd9PY_icw0OQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/gS689aQ4TVSesvJUxYU_AA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -2579,7 +2579,7 @@ queryContact(key: string, holder?: Holder, attrs?: ContactAttributes): Promise<C
      
 根据key、holder和attrs查询联系人。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Vjv5anSmTU2rh4TT9RDfVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/yesAi9TrQQS7QK98jWmOEg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContact](#contactquerycontact10-4)替代。
       
@@ -2671,7 +2671,7 @@ queryContacts(context: Context, callback: AsyncCallback<Array<Contact>>): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/aIbP1uH5QOCjN3CYMLfTfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/8-BkaHsURT2fIEofDABymQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -2701,7 +2701,7 @@ queryContacts(callback: AsyncCallback<Array<Contact>>): void
      
 查询所有联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/tO7rSDtrRUGMgHWFrrMUIQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/JJ2skvcFROSdHxufAeV7Wg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContacts](#contactquerycontacts10)替代。
       
@@ -2779,7 +2779,7 @@ queryContacts(context: Context, holder: Holder, callback: AsyncCallback<Array<Co
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/VrZqw2hVQya7fHEuZ9GMGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/WkF5m03mROi-jqEKqVvnUg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -2813,7 +2813,7 @@ queryContacts(holder: Holder, callback: AsyncCallback<Array<Contact>>): void
      
 根据holder查询所有联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/8sEFIIrnStCJGB2emYaBYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/rKbt1QSdS7KJk_o0oj5grg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContacts](#contactquerycontacts10-1)替代。
       
@@ -2897,7 +2897,7 @@ queryContacts(context: Context, attrs: ContactAttributes, callback: AsyncCallbac
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/JL_EcxkvQF-wVanlpurtPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/bo_iZtNWTX-K7zb8FDIFyg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -2929,7 +2929,7 @@ queryContacts(attrs: ContactAttributes, callback: AsyncCallback<Array<Contact>>)
      
 根据attrs查询所有联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/XqHONnNTTo6ssRuv2LDILw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/jVZhwSJrScO-xpHqviecqA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContacts](#contactquerycontacts10-2)替代。
       
@@ -3013,7 +3013,7 @@ queryContacts(context: Context, holder: Holder, attrs: ContactAttributes, callba
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/1bWu4ccqQfeXyiJQXXyrPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/BrzQpl5oQaqymwWLRh8fyQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -3049,7 +3049,7 @@ queryContacts(holder: Holder, attrs: ContactAttributes, callback: AsyncCallback<
      
 根据holder和attrs查询所有联系人。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/WB5Qt0d6QSClHjQC8oEKVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/qsB9eHIbQFiootWtBCvrfw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContacts](#contactquerycontacts10-3)替代。
       
@@ -3147,7 +3147,7 @@ queryContacts(context: Context, holder?: Holder, attrs?: ContactAttributes): Pro
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/mTQDzR2_SN-4nAbjyevkag/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5DcZTuFjSAiijeGjOJFnlw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -3179,7 +3179,7 @@ queryContacts(holder?: Holder, attrs?: ContactAttributes): Promise<Array<Contact
      
 根据holder和attrs查询所有联系人。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/kEicB7sLR3CCJybqHuxNhw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/tBACpZj7SqCuKknt-GJ_yQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContacts](#contactquerycontacts10-4)替代。
       
@@ -3271,7 +3271,7 @@ queryContactsByPhoneNumber(context: Context, phoneNumber: string, callback: Asyn
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/jY1-1dPxSE-z-4W9BX6FFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/0avJ4HfFSJiBwK5NVP-FTA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -3301,7 +3301,7 @@ queryContactsByPhoneNumber(phoneNumber: string, callback: AsyncCallback<Array<Co
      
 根据电话号码查询联系人。使用callback异步回调。该接口仅返回联系人信息中的id、key、phoneNumbers属性。如果要查询联系人的所有信息，建议使用[queryContact](#contactquerycontact10-3)接口，根据该接口返回的属性key查询。应用在后台调用此接口获取联系人信息时，必须申请对应的长时任务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Axa0V-jTTpC0MT7-j0RAWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/o2lC-AWQR1iAuOQfTYN9sg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContactsByPhoneNumber](#contactquerycontactsbyphonenumber10)替代。
       
@@ -3383,7 +3383,7 @@ queryContactsByPhoneNumber(context: Context, phoneNumber: string, holder: Holder
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/CKaVmPieRDu36oyh3WtJVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/UrErM0MxRZWFrVwZlgrk3w/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -3417,7 +3417,7 @@ queryContactsByPhoneNumber(phoneNumber: string, holder: Holder, callback: AsyncC
      
 根据电话号码和holder查询联系人，使用callback异步回调。该接口返回的列表仅包含联系人信息中的id、key、phoneNumbers属性。如果要查询联系人的所有信息，建议使用[queryContact](#contactquerycontact10-3)接口，根据该接口返回的属性key查询。应用在后台调用此接口获取联系人信息时，必须申请对应的长时任务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/dzh1VrAwQ1uKdGE_kSg98A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/trcSktrnSQ-yAhEZhaJu1A/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContactsByPhoneNumber](#contactquerycontactsbyphonenumber10-1)替代。
       
@@ -3505,7 +3505,7 @@ queryContactsByPhoneNumber(context: Context, phoneNumber: string, attrs: Contact
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/g6acQ7gjS22G3DwjS2pNaQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/sT7FelLDS-iLEI26svAYdg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -3537,7 +3537,7 @@ queryContactsByPhoneNumber(phoneNumber: string, attrs: ContactAttributes, callba
      
 根据电话号码和attrs查询联系人。使用callback异步回调。该接口返回的列表仅包含联系人信息中的id、key、phoneNumbers属性。如果要查询联系人的所有信息，建议使用[queryContact](#contactquerycontact10-3)接口，根据该接口返回的属性key查询。应用在后台调用此接口获取联系人信息时，必须申请对应的长时任务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/UO1pFHAxTtmXGly8SQO5BQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/9ilIbitaSSOpvJQ2hJfcyQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContactsByPhoneNumber](#contactquerycontactsbyphonenumber10-2)替代。
       
@@ -3624,7 +3624,7 @@ queryContactsByPhoneNumber(context: Context, phoneNumber: string, holder: Holder
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/LDgqdb07RAi7m5s2kKmLjQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/jPaoT1P6RY-G43cifpfc7g/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -3660,7 +3660,7 @@ queryContactsByPhoneNumber(phoneNumber: string, holder: Holder, attrs: ContactAt
      
 根据电话号码、holder和attrs查询联系人。使用callback异步回调。该接口返回的列表仅包含联系人信息中的id、key、phoneNumbers属性。如果要查询联系人的所有信息，建议使用[queryContact](#contactquerycontact10-3)接口，根据该接口返回的属性key查询。应用在后台调用此接口获取联系人信息时，必须申请对应的长时任务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/QMDJcyObS8mVxvjOfX2zvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/EjdR0NvhTimMFmv_xNkK_A/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContactsByPhoneNumber](#contactquerycontactsbyphonenumber10-3)替代。
       
@@ -3761,7 +3761,7 @@ queryContactsByPhoneNumber(context: Context, phoneNumber: string, holder?: Holde
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KwwbnGozQ7WQntBDyyXUQQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/2jabmTkFTJCQF97SxhkcNw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -3793,7 +3793,7 @@ queryContactsByPhoneNumber(phoneNumber: string, holder?: Holder, attrs?: Contact
      
 根据电话号码、holder和attrs查询联系人。使用Promise异步回调。该接口返回的列表仅包含联系人信息中的id、key、phoneNumbers属性。如果要查询联系人的所有信息，建议使用[queryContact](#contactquerycontact10-3)接口，根据该接口返回的属性key查询。应用在后台调用此接口获取联系人信息时，必须申请对应的长时任务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/NHYurSCpSbGa7MRl4LpFRQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/7LeDGX_CQFykT-mkw1Sdeg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContactsByPhoneNumber](#contactquerycontactsbyphonenumber10-4)替代。
       
@@ -3886,7 +3886,7 @@ queryContactsByEmail(context: Context, email: string, callback: AsyncCallback<Ar
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Q5JR1s5cRdKIdDM31Ofucg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/9GN8J6GvS0yWLLZDOmPKIA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -3916,7 +3916,7 @@ queryContactsByEmail(email: string, callback: AsyncCallback<Array<Contact>>): vo
      
 根据email查询联系人。使用callback异步回调。该接口返回的列表仅包含联系人信息中的id、key、Emails属性。如果要查询联系人的所有信息，建议使用[queryContact](#contactquerycontact10-3)接口，根据该接口返回的属性key查询。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/wCsMH7hIRLKCqKieYZ05eg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/vuNuGApqQX2zMxVnGFiMvg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContactsByEmail](#contactquerycontactsbyemail10)替代。
       
@@ -3997,7 +3997,7 @@ queryContactsByEmail(context: Context, email: string, holder: Holder, callback: 
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/7Y9kU6stQ5iDH2SYtde2Bg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/64eHz_nwQhmKc32V1Tk3XQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4031,7 +4031,7 @@ queryContactsByEmail(email: string, holder: Holder, callback: AsyncCallback<Arra
      
 根据email和holder查询联系人。使用callback异步回调。该接口返回的列表仅包含联系人信息中的id、key、Emails属性。如果要查询联系人的所有信息，建议使用[queryContact](#contactquerycontact10-3)接口，根据该接口返回的属性key查询。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Lco2oFCdQP6iFDkHpQ6hZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/twnEFsITQ3qp0dSxwaTjrA/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContactsByEmail](#contactquerycontactsbyemail10-1)替代。
       
@@ -4118,7 +4118,7 @@ queryContactsByEmail(context: Context, email: string, attrs: ContactAttributes, 
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Sxfu_G86Q6enyGVDKWwDpg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/X6Dcl4TKRFifzuIHbFRrAw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4150,7 +4150,7 @@ queryContactsByEmail(email: string, attrs: ContactAttributes, callback: AsyncCal
      
 根据email和attrs查询联系人。使用callback异步回调。该接口返回的列表仅包含联系人信息中的id、key、Emails属性。如果要查询联系人的所有信息，建议使用[queryContact](#contactquerycontact10-3)接口，根据该接口返回的属性key查询。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/5PzRed1uTD2n_rBp3itXNw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/_MoxFUOwTI2pJjNYQABB2g/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContactsByEmail](#contactquerycontactsbyemail10-2)替代。
       
@@ -4237,7 +4237,7 @@ queryContactsByEmail(context: Context, email: string, holder: Holder, attrs: Con
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/YdqdlZ9XR8SNvKpQeEwERA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/6w7veU7PSfScfsFW8cqggw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4273,7 +4273,7 @@ queryContactsByEmail(email: string, holder: Holder, attrs: ContactAttributes, ca
      
 根据email、holder和attrs查询联系人。使用callback异步回调。该接口返回的列表仅包含联系人信息中的id、key、Emails属性。如果要查询联系人的所有信息，建议使用[queryContact](#contactquerycontact10-3)接口，根据该接口返回的属性key查询。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/LjJtef1kTEm3Ev7tY2Em4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/o0doE4zHTfC3I7Ud7lnFow/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContactsByEmail](#contactquerycontactsbyemail10-3)替代。
       
@@ -4374,7 +4374,7 @@ queryContactsByEmail(context: Context, email: string, holder?: Holder, attrs?: C
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ue0ReWsdSZ2x_ltfMbx7Wg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/73Bx9BJFR4ut9FA_ea8j_g/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4405,7 +4405,7 @@ queryContactsByEmail(email: string, holder?: Holder, attrs?: ContactAttributes):
      
 根据email、holder和attrs查询联系人。使用Promise异步回调。该接口返回的列表仅包含联系人信息中的id、key、Emails属性。如果要查询联系人的所有信息，建议使用[queryContact](#contactquerycontact10-3)接口，根据该接口返回的属性key查询。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/p0ZvEi44QwGFKAwquaCVKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/4RSZnXPATJa05KE5ISHW4g/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryContactsByEmail](#contactquerycontactsbyemail10-4)替代。
       
@@ -4494,7 +4494,7 @@ queryGroups(context: Context, callback: AsyncCallback<Array<Group>>): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/kZLlI_CMRiWzvhNFrSf5Eg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/-bJOR-DYQsGNA-y90m3lTA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4524,7 +4524,7 @@ queryGroups(callback: AsyncCallback<Array<Group>>): void
      
 查询联系人的所有群组。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/3NrYaIMXRN-SbeTpyVT_2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/zavYavkQRx2S3rb8K2bEEg/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryGroups](#contactquerygroups10)替代。
       
@@ -4601,7 +4601,7 @@ queryGroups(context: Context, holder: Holder, callback: AsyncCallback<Array<Grou
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/DDWid69VRmCMu4o0Bxamvg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/idwPEXBVSRqxwdvn_H-Z7w/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4635,7 +4635,7 @@ queryGroups(holder: Holder, callback: AsyncCallback<Array<Group>>): void
      
 根据holder查询联系人的所有群组。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/9_riEh6vT6GzuPhu_Gj1qw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DcCg7GK8SaKxsOSgQUlXZw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryGroups](#contactquerygroups10-1)替代。
       
@@ -4726,7 +4726,7 @@ queryGroups(context: Context, holder?: Holder): Promise<Array<Group>>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/HtRB7ZZnQMKXfuExE0IgKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/tFce8ShxQAufW1vvOV-3Aw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4756,7 +4756,7 @@ queryGroups(holder?: Holder): Promise<Array<Group>>
      
 根据holder查询联系人的所有群组。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/vLnH2UHyTwe4I08cGkfPbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/t2ee4wxsRDO58Ak4Kd1Hag/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryGroups](#contactquerygroups10-2)替代。
       
@@ -4841,7 +4841,7 @@ queryHolders(context: Context, callback: AsyncCallback<Array<Holder>>): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/uKXZBH4fSemGODtMntFjlg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/e9AzwiC3Tky3D8UL_nmpog/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4871,7 +4871,7 @@ queryHolders(callback: AsyncCallback<Array<Holder>>): void
      
 查询所有创建联系人的应用信息类。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/RxiKCGpfQBir_SHmnQ8rew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Swsuyng-ROy94B42MBdXiw/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryHolders](#contactqueryholders10)替代。
       
@@ -4954,7 +4954,7 @@ queryHolders(context: Context): Promise<Array<Holder>>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/z2aMX0KJTJaiHFcsHtHa0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/G30Ga-8pSImwN3nJYT1VUQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -4980,7 +4980,7 @@ queryHolders(): Promise<Array<Holder>>
      
 查询所有创建联系人的应用信息类。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/D8RcIRZaR_67xg9hRAfyzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/dQ3w-9hARruoMTMWDevaVQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryHolders](#contactqueryholders10-1)替代。
       
@@ -5053,7 +5053,7 @@ queryKey(context: Context, id: number, callback: AsyncCallback<string>): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/CMlGZ_o0SFaepJH89sRYOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/H-xjdiaOTAOrkJz1beVGGA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5083,7 +5083,7 @@ queryKey(id: number, callback: AsyncCallback<string>): void
      
 根据联系人的id查询联系人的key。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Jw75v98dTnuOWIFhL8-idw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/WA4HwmzOTZSqt4s6jmDmeQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryKey](#contactquerykey10)替代。
       
@@ -5164,7 +5164,7 @@ queryKey(context: Context, id: number, holder: Holder, callback: AsyncCallback<s
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/9_fklbT-RzCO46Vi7ZiT_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/n3gxPN5vSROdQLIS2fNh6A/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5198,7 +5198,7 @@ queryKey(id: number, holder: Holder, callback: AsyncCallback<string>): void
      
 根据联系人的id和holder查询联系人的key。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/7OdhPIQwT-mXhqR8mxBp9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/6xAXEM0qT4eYs1aL4D9Iag/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryKey](#contactquerykey10-1)替代。
       
@@ -5293,7 +5293,7 @@ queryKey(context: Context, id: number, holder?: Holder): Promise<string>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/pO20NPYyR2ehGx3WBEoNAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/AscrUMzCTN6U2XCpiCA9Eg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5323,7 +5323,7 @@ queryKey(id: number, holder?: Holder): Promise<string>
      
 根据联系人的id和holder查询联系人的key。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ETcxWly8SWCp3Tprd7Y8QQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/tvj0e8jSQpCOwqjbtqnbLQ/note_3.0-zh-cn.png)       
        
 从API version 7 开始支持，从API version 10 开始废弃，建议使用[queryKey](#contactquerykey10-2)替代。
       
@@ -5420,7 +5420,7 @@ queryContactsCount(context: Context): Promise<number>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/r7g7zY_SQXqMbWx6IDvoCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/tIdlaTF4R0e61BLP3oU6lw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5494,7 +5494,7 @@ addContactViaUI(context: Context, contact: Contact): Promise<number>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/SUpsm69_QrWoqhrab8fkFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/zKX3Q_Q7SyGzo9X29Q4bmw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5578,7 +5578,7 @@ saveToExistingContactViaUI(context: Context, contact: Contact): Promise<number>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/7xbugAQZSYmi5lKn26mr2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/rAypBzHMT42mypzLAApVsg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5659,7 +5659,7 @@ addContacts(context: Context, contacts: Array<Contact>): Promise<Array<number>>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/K5q23VyERAiRwrQyQF374w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/5aC7h8hYRNan82AKeQOsxw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5744,7 +5744,7 @@ hasMatchedCallLog(context: Context, phoneNumber: string, minDuration: number, wi
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/vChae_s8RTmMF4EVMtwpOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/V3aMKqWbSDilTeeX1QQ5JA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5825,7 +5825,7 @@ hasMatchedCallLog(context: Context, phoneNumber: string, minDuration: number): P
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/6wxPl7VXSPK2jcFcEmf3Xg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/wtck13SlRlOZ_Hi85FFr6g/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -5914,7 +5914,7 @@ syncContacts(context: Context, mode: ContactSyncMode, progress: ContactSyncProgr
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hwh2BunnR5yPCOjDYDIO1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/fY7qETkfRoCnKJ3Lc6DF5A/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6021,7 +6021,7 @@ queryContactSyncInfo(context: Context): Promise<Array<ContactSyncInfo>>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/GH1wp7BIQQ6vXlT86U6ivA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Gtl3PI1zSJaHrNMsT41pnQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6097,7 +6097,7 @@ importContactsViaUI(context: Context, contacts: Array<Contact>): Promise<Array<n
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/VQqQS7zmRjiUbMykrOdOcw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2X9dJnVNSKWCTBSaWQLMGg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6385,7 +6385,15 @@ promise.then((data) => {
         
           | emails          | [Email](#email)[]          | 否          | 是          | 联系人的邮箱地址列表。        
         
-          | events          | [Event](#event)[]          | 否          | 是          | 联系人的生日、周年纪念等重要日期列表。        
+          | events(deprecated)          | [Event](#eventdeprecated)[]          | 否          | 是          |           
+联系人的生日、周年纪念等重要日期列表。
+          
+起始版本： 7
+          
+废弃版本： 26.0.1
+          
+替代接口： significantDates
+                 
         
           | groups          | [Group](#group)[]          | 否          | 是          |           
 联系人的群组列表。
@@ -6414,6 +6422,16 @@ promise.then((data) => {
           | note          | [Note](#note)          | 否          | 是          | 联系人的备注。        
         
           | organization          | [Organization](#organization)          | 否          | 是          | 联系人的组织信息。        
+        
+          | significantDates          | [SignificantDate](#significantdate)[]          | 否          | 是          |           
+联系人的生日、周年纪念等重要日期列表。
+          
+起始版本： 26.0.1
+          
+元服务API：从API版本26.0.1开始，该接口支持在元服务中使用。
+          
+模型约束：此接口仅可在Stage模型下使用。
+                 
              
      
      
@@ -6612,9 +6630,15 @@ let holder: contact.Holder = {
     
     
      []()[]()     
-#### Event
+#### Event(deprecated)
      
 联系人事件类。
+     
+起始版本：7
+     
+废弃版本：26.0.1
+     
+替代接口：[SignificantDate](#significantdate)
      
 元服务API：从API version 11 开始，该接口支持在元服务中使用。
      
@@ -6982,7 +7006,7 @@ phoneNumber.phoneNumber = '138xxxxxxxx';
      
 联系人的头像类。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/4nWMdr-2T0-cFgPqeIoU3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/j7PF258QQVar497YwKnbwg/note_3.0-zh-cn.png)       
        
 从API version 22开始，支持通过uri和[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)格式设置联系人头像资源(暂不支持通过[addContactViaUI](#contactaddcontactviaui15)、[saveToExistingContactViaUI](#contactsavetoexistingcontactviaui15)接口设置)。
        
@@ -7331,4 +7355,79 @@ let website: contact.Website = {
         
           | totalBatches          | number          | 否          | 否          | 表示要同步的联系人批次总数。        
         
-          | lastSyncTime          | number          | 否          | 否          | 表示联系人同步的最新时间戳，单位为毫秒(ms)。
+          | lastSyncTime          | number          | 否          | 否          | 表示联系人同步的最新时间戳，单位为毫秒(ms)。        
+             
+     
+    
+    
+     []()[]()     
+#### SignificantDateType
+     
+联系人重要日期类型枚举。
+     
+起始版本：26.0.1
+     
+元服务API：从API版本26.0.1开始，该接口支持在元服务中使用。
+     
+模型约束：此接口仅可在Stage模型下使用。
+     
+系统能力：SystemCapability.Applications.ContactsData
+     
+      
+               
+          | 名称          | 值          | 说明        
+                      
+          | DATE_TYPE_OTHER          | 0          | 其他日期类型。        
+        
+          | DATE_TYPE_BIRTHDAY          | 1          | 生日日期类型。        
+        
+          | DATE_TYPE_LUNAR_BIRTHDAY          | 2          | 农历生日日期类型。        
+        
+          | DATE_TYPE_ANNIVERSARY          | 3          | 周年纪念日期类型。        
+             
+     
+    
+    
+     []()[]()     
+#### SignificantDate
+     
+联系人重要日期类。
+     
+起始版本：26.0.1
+     
+元服务API：从API版本26.0.1开始，该接口支持在元服务中使用。
+     
+模型约束：此接口仅可在Stage模型下使用。
+     
+系统能力：SystemCapability.Applications.ContactsData
+     
+      
+               
+          | 名称          | 类型          | 只读          | 可选          | 说明        
+                      
+          | dateType          | [SignificantDateType](#significantdatetype)          | 否          | 否          | 重要日期类型。        
+        
+          | dateValue          | string          | 否          | 否          | 重要日期取值。        
+        
+          | dateName          | string          | 否          | 是          | 重要日期类型名称。        
+             
+     
+     
+示例：
+     
+使用JSON格式创建数据。
+     
+```js
+let significantDate: contact.SignificantDate = {
+    dateValue: '2000-01-01',
+    dateType: contact.SignificantDateType.DATE_TYPE_BIRTHDAY
+};
+```
+     
+或使用new一个SignificantDate对象的方式创建数据。
+     
+```js
+let significantDate = new contact.SignificantDate();
+significantDate.dateValue = '2000-01-01';
+significantDate.dateType = contact.SignificantDateType.DATE_TYPE_BIRTHDAY;
+```

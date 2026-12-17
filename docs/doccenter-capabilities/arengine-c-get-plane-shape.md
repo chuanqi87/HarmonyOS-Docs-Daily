@@ -113,7 +113,7 @@ if (AREngine_ARTrackingState::ARENGINE_TRACKING_STATE_TRACKING != outTrackingSta
 -        
 获取该实例目标形状，识别结果存放在label中。
        
-参考[HMS_AREngine_ARTarget_GetShapeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_artarget_getshapetype)。[AREngine_ARTargetShapeLabel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_artargetshapelabel)为枚举类型，描述了目标物体形状。
+参考[HMS_AREngine_ARTarget_GetShapeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_artarget_getshapetype)函数。该函数返回[AREngine_ARTargetShapeLabel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_artargetshapelabel)类型的枚举值，用于描述目标物体的形状。
       
      
     

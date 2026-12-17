@@ -27,7 +27,7 @@
      []()[]()     
 #### [h2]Challenge；挑战值
      
-[preQuery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetprequery)接口返回的用于用户认证的随机值。
+[preQuery()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetprequery)接口返回的用于用户认证的随机值。
     
     
      []()[]()     

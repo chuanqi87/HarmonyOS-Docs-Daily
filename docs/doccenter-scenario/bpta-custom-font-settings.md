@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-custom-font-settings)
 
 []()[]()  
-# 自定义字体设置 
+# 自定义字体设置
  
 
 []()[]()
@@ -14,35 +14,51 @@ ArkUI提供了全面的字体控制能力，如自定义设置字体大小和字
 本文将介绍以下字体设置场景的实现：
  
 
-- [使用自定义字体显示文本](#section148766114477)
+- 
+[使用自定义字体显示文本](#使用自定义字体显示文本)
+ 
 
-- [从自定义字体恢复为系统字体](#section994084874710)
+- 
+[从自定义字体恢复为系统字体](#从自定义字体恢复为系统字体)
+ 
 
-- [使字体大小跟随系统设置](#section1635772719497)
+- 
+[使字体大小跟随系统设置](#使字体大小跟随系统设置)
+ 
 
-- [使字体大小不跟随系统设置](#section161251820115015)
+- 
+[使字体大小不跟随系统设置](#使字体大小不跟随系统设置)
+ 
 
  
  
 []()[]()
 #### 使用自定义字体显示文本
 
-场景描述
  
+[]()[]()
+#### [h2]场景描述
+
 在字体设置中，点击选择字体列表中的某个字体后，页面的字体样式会发生变化。在退出应用重新进入后，默认显示退出前选择的字体样式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/WFSCNE56SaOsfBX729aPGw/zh-cn_image_0000002361481894.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/q7YeWk3jSU6dKEX2Djnreg/zh-cn_image_0000002806948254.gif)
  
-实现原理
  
+[]()[]()
+#### [h2]实现原理
+
 registerFont()方法可以在字体管理器中注册自定义字体，支持注册TTF格式和OTF格式的字体文件。
  
 [@ohos.data.preferences (用户首选项)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-preferences)则为应用提供了处理Key-Value键值型数据的能力，支持应用持久化轻量级数据，以及数据的修改和查询。
  
-开发步骤
  
+[]()[]()
+#### [h2]开发步骤
 
-- []()[]()创建首选项工具类PreferenceUtils，在类中定义如下方法：
+
+- 
+创建首选项工具类PreferenceUtils，在类中定义如下方法：
+ 
 
 - getTextFontPreference()方法：在其中通过[preferences.getPreferencesSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-preferences#preferencesgetpreferencessync10)方法获取首选项实例。
 
@@ -51,38 +67,34 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 - getFont()方法：在其中通过[getSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-preferences#getsync10)方法从首选项实例中获取存储的数据。
 
  
-```typescript
+```screen
 export class PreferenceUtils {
-  preference?: preferences.Preferences;
+  private preference?: preferences.Preferences;
 
   // Get Preferences instance
-  getTextFontPreference(context: Context) {
+  getTextFontPreference(context: Context): void {
     try {
       this.preference = preferences.getPreferencesSync(context, { name: 'TextFontPreference' });
-      hilog.info(0x0000, TAG, 'create preference success');
+      Logger.info(TAG, 'create preference success');
     } catch (err) {
-      let error = err as BusinessError;
-      hilog.error(0x0000, TAG, `create preference failed. code: ${error.code}, message:${err.message}`);
+      Logger.error(TAG, `create preference failed. code: ${err.code}, message: ${err.message}`);
     }
   }
-
   // ...
 
   // Save Font
-  saveModifyFont(textFont: string) {
+  saveModifyFont(textFont: string): void {
     try {
       this.preference?.putSync(TEXT_FONT, textFont);
-      this.preference?.flush((err: BusinessError) => {
+      this.preference?.flush((err) => {
         if (err) {
-          hilog.error(0x0000, TAG, `Failed to flush. code:${err.code}, message:${err.message}`);
+          Logger.error(TAG, `Failed to flush. code: ${err.code}, message: ${err.message}`);
           return;
         }
-        hilog.info(0x0000, TAG, 'Succeeded in flushing.');
-      })
+        Logger.info(TAG, 'Succeeded in flushing.');
+      });
     } catch (err) {
-      let error = err as BusinessError;
-      hilog.error(0x0000, TAG,
-        `putSync or flush font preference data failed. code: ${error.code}, message:${err.message}`);
+      Logger.error(TAG, `putSync or flush font preference data failed. code: ${err.code}, message: ${err.message}`);
     }
   }
 
@@ -92,8 +104,7 @@ export class PreferenceUtils {
     try {
       textFont = this.preference?.getSync(TEXT_FONT, '') as string;
     } catch (err) {
-      let error = err as BusinessError;
-      hilog.error(0x0000, TAG, `getSync font preference data failed. code: ${error.code}, message:${err.message}`);
+      Logger.error(TAG, `getSync font preference data failed. code: ${err.code}, message: ${err.message}`);
     }
     return textFont;
   }
@@ -103,12 +114,14 @@ export default new PreferenceUtils();
 ```
  
 
-- 在EntryAbility的onCreate()生命周期中，调用getTextFontPreference()方法获取首选项实例。
-```typescript
+- 
+在EntryAbility的onCreate()生命周期中，调用getTextFontPreference()方法获取首选项实例。
+ 
+```screen
 export default class EntryAbility extends UIAbility {
   onCreate(_want: Want, _launchParam: AbilityConstant.LaunchParam): void {
     // Get preference instance
-    PreferenceUtils.getTextFontPreference(this.context);
+    preferenceUtils.getTextFontPreference(this.context);
     // ...
   }
 
@@ -117,61 +130,68 @@ export default class EntryAbility extends UIAbility {
 ```
  
 
-- 定义registerMyFont()方法注册自定义字体。
+- 
+定义registerMyFont()方法注册自定义字体。
+ 
 在使用时，需要通过UIContext中的[getFont()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getfont)方法获取当前UI上下文关联的Font对象，再通过该对象调用registerFont()方法注册字体。
  
-```typescript
+```screen
 // Register font
-export function registerMyFont(uiContext: UIContext) {
+export function registerMyFont(uiContext: UIContext): void {
   try {
     // Register HarmonyOS Italic font through registrant Font
     uiContext.getFont().registerFont({
-      familyName: $r('app.string.HarmonyOS_Italic'),
+      familyName: FontFamily.HARMONYOS_ITALIC,
       familySrc: $rawfile('HarmonyOS_SansItalic.ttf')
     });
     // Register HarmonyOS Condensed font through registrant Font
     uiContext.getFont().registerFont({
-      familyName: $r('app.string.HarmonyOS_Condensed'),
+      familyName: FontFamily.HARMONYOS_CONDENSED,
       familySrc: $rawfile('HarmonyOS_Condensed.ttf')
     });
   } catch (err) {
-    let error = err as BusinessError;
-    hilog.error(0x0000, TAG, `registerFont failed. code: ${error.code}, message:${err.message}`);
+    Logger.error(TAG, `registerFont failed. code: ${err.code}, message: ${err.message}`);
   }
 }
 ```
  
 
-- 通过@StorageLink装饰变量fontOffset，标识当前选择的字体。在页面aboutToAppear()生命周期中，调用registerMyFont()方法并传入UIContext，注册自定义字体，并通过PreferenceUtils类调用getFont()方法，获取首选项中存储的数据，赋值给fontOffset，实现退出重新进入应用后显示退出前选择的字体。
-```typescript
-@StorageLink('fontOffset') fontOffset: string = '';
+- 
+通过@StorageLink装饰变量fontOffset，标识当前选择的字体。在页面aboutToAppear()生命周期中，调用registerMyFont()方法并传入UIContext，注册自定义字体，并通过PreferenceUtils类调用getFont()方法，获取首选项中存储的数据，赋值给fontOffset，实现退出应用再重新进入应用后显示退出前选择的字体。
+ 
+```screen
+@StorageLink(StorageKey.FONT_OFFSET) fontOffset: string = '';
 // ...
 
-aboutToAppear() {
+aboutToAppear(): void {
   // ...
   // Get font data from preferences
-  this.fontOffset = PreferenceUtils.getFont();
+  this.fontOffset = preferenceUtils.getFont();
   // Register font
   registerMyFont(this.getUIContext());
 }
 ```
  
 
-- 在MenuItem的onChange()事件中修改fontOffset的值，并通过saveModifyFont()方法，将选择的字体数据写入首选项并持久化存储。
-```typescript
+- 
+在MenuItem的onChange()事件中修改fontOffset的值，并通过saveModifyFont()方法，将选择的字体数据写入首选项并持久化存储。
+ 
+```screen
 MenuItem({
   content: item === '' ? $r('app.string.system_default') : item,
   endIcon: this.fontOffset === item ? $r('app.media.checkmark') : ''
 })
   .onChange(() => {
     this.fontOffset = item;
-    PreferenceUtils.saveModifyFont(item);
+    preferenceUtils.saveModifyFont(item);
   })
 ```
  
 
-- 通过fontFamily属性传入变量fontOffset，使用注册的自定义字体改变字体样式。
-```typescript
+- 
+通过fontFamily属性传入变量fontOffset，使用注册的自定义字体改变字体样式。
+ 
+```screen
 // Example Text Content
 Column() {
   Text($r('app.string.preview_text'))
@@ -179,10 +199,7 @@ Column() {
     .fontFamily(this.fontOffset)
 }
 .width('100%')
-.padding(12)
-.margin({ top: 35 })
-.backgroundColor('#FFF')
-.borderRadius(16)
+// ...
 ```
  
 
@@ -191,23 +208,33 @@ Column() {
 []()[]()
 #### 从自定义字体恢复为系统字体
 
-场景描述
  
-在应用设置页面的字体设置中，点击选择系统默认字体，首页和设置页顶部的字体样式变为系统默认。退出并重新进入应用后，仍会显示系统默认字体。
+[]()[]()
+#### [h2]场景描述
+
+在应用设置页面的字体设置中，点击选择系统默认字体，首页和设置页顶部的字体样式变为系统默认。退出应用并重新进入应用后，仍会显示系统默认字体。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/0Tf7vAx8ScO9b6N9S1WkDA/zh-cn_image_0000002395161853.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/0m2Qp_XmTnK0jCZrAfF4WQ/zh-cn_image_0000002806948256.gif)
  
-实现原理
  
-系统默认字体为无衬线字体HarmonyOS Sans，当fontFamily属性被显式设置为空字符串时，实际生效字体与不设置fontFamily时的效果一致，会回退到默认字体，字体样式、字重等其它属性可正常应用。
+[]()[]()
+#### [h2]实现原理
+
+当显式设置fontFamily属性为空字符串时，实际生效字体与不设置fontFamily时的效果一致，会回退到系统设置的字体，字体样式、字重等其它属性可正常应用。
  
-开发步骤
+ 
+[]()[]()
+#### [h2]开发步骤
+
+
+- 
+方法定义参考：使用自定义字体显示文本[开发步骤](#开发步骤)。
  
 
-- 方法定义参考：[使用自定义字体显示文本](#li1099532613615)。
-
-- 在MenuItem的onChange()事件中修改fontOffset的值，并调用saveModifyFont()方法修改首选项的值。
-```typescript
+- 
+在MenuItem的onChange()事件中修改fontOffset的值，并调用saveModifyFont()方法修改首选项的值。
+ 
+```screen
 Menu() {
   ForEach(this.menuItemArr, (item: string) => {
     MenuItem({
@@ -216,7 +243,7 @@ Menu() {
     })
       .onChange(() => {
         this.fontOffset = item;
-        PreferenceUtils.saveModifyFont(item);
+        preferenceUtils.saveModifyFont(item);
       })
   }, (item: string) => item)
 }
@@ -224,8 +251,10 @@ Menu() {
 ```
  
 
-- 通过fontFamily属性传入变量fontOffset，使用注册的自定义字体改变字体样式。
-```typescript
+- 
+通过fontFamily属性传入变量fontOffset，使用注册的自定义字体改变字体样式。
+ 
+```screen
 Text($r('app.string.preview_text'))
   // ...
   .fontFamily(this.fontOffset)
@@ -237,20 +266,28 @@ Text($r('app.string.preview_text'))
 []()[]()
 #### 使字体大小跟随系统设置
 
-场景描述
  
-在设置页面中，点击打开Toggle按钮，使页面字体大小跟随系统设置发生变化。此时，自定义字体大小和字重的Slider将被禁用，无法滑动或点击。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/vbIYDrNTRsWJUosOnihZWA/zh-cn_image_0000002361641798.gif)
- 
-实现原理
- 
-在应用的[app.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)中，configuration标签是用于标识应用字体大小跟随系统变更的配置文件。当configuration的fontSizeScale属性取值为followSystem，且字体大小fontSize属性使用fp为像素单位时，在改变系统设置中的字体大小缩放比例后，应用中的字体也会相应变化。
- 
-开发步骤
- 
+[]()[]()
+#### [h2]场景描述
 
-- 在AppScope/resources/base/profile下面定义配置文件xxx.json。
+在设置页面中，点击打开跟随系统按钮，使页面字体大小跟随系统设置发生变化。此时，自定义字体大小和字重的Slider将被禁用，无法滑动或点击。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/jD6p88a9Tryb9_nQZfxVJw/zh-cn_image_0000002835547891.gif)
+ 
+ 
+[]()[]()
+#### [h2]实现原理
+
+在应用的[app.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)中，configuration标签是用于标识应用字体大小跟随系统变更的配置文件。当configuration的fontSizeScale属性取值为followSystem，且字体大小fontSize属性使用fp为字体像素单位时，在系统设置中调整字体大小，应用中的字体大小也会相应变化。
+ 
+ 
+[]()[]()
+#### [h2]开发步骤
+
+
+- 
+在AppScope/resources/base/profile下面定义配置文件xxx.json。
+ 
 fontSizeScale属性取值（默认为nonFollowSystem不跟随系统）：
  
 
@@ -259,20 +296,22 @@ fontSizeScale属性取值（默认为nonFollowSystem不跟随系统）：
 - nonFollowSystem：不跟随系统。
 
  
-fontSizeMaxScale属性：用于设置应用字体大小在选择跟随系统后，相比系统字体的最大比例。
-```screen
+fontSizeMaxScale属性：用于设置应用字体大小在选择跟随系统后，相比系统字体大小的最大放大倍数。
+ 
+```json
 {
   "configuration": {
     "fontSizeScale": "followSystem",
-    "fontSizeMaxScale": "2"
+    "fontSizeMaxScale": "3.2"
   }
 }
 ```
  
- 
 
-- 在app.json5配置文件中通过configuration字段，标识当前应用字体大小是否跟随系统配置。
-```json
+- 
+在app.json5配置文件中通过configuration标签，标识当前应用字体大小是否跟随系统配置。
+ 
+```screen
 {
   "app": {
     "bundleName": "com.example.textdisplayfont",
@@ -287,10 +326,14 @@ fontSizeMaxScale属性：用于设置应用字体大小在选择跟随系统后�
 ```
  
 
-- 配置完成后应用字体大小和字重即可随系统设置发生变化。
+- 
+配置完成后应用字体大小即可随系统设置发生变化。
+ 
 
-- 在Toggle组件的onChange()方法中，修改变量toggleState的值。
-```typescript
+- 
+在Toggle组件的onChange()方法中，修改变量toggleState的值。
+ 
+```screen
 Toggle({ type: ToggleType.Switch, isOn: this.toggleState })
   .onChange((isOn: boolean) => {
     this.toggleState = isOn;
@@ -298,18 +341,20 @@ Toggle({ type: ToggleType.Switch, isOn: this.toggleState })
 ```
  
 
-- 根据toggleState的值，控制Slider组件是否可交互。
+- 
+根据toggleState的值，控制Slider组件是否可交互。
+ 
 当toggleState为true时，表示跟随系统，Slider不可点击或滑动；为false时，表示不跟随系统，Slider可以点击或滑动。
  
-```typescript
+```screen
 Slider({
-  min: -4,
-  max: 4,
+  min: CommonConstants.FONT_SIZE_RANGE_MIN,
+  max: CommonConstants.FONT_SIZE_RANGE_MAX,
   value: this.fontSizeOffset,
   style: SliderStyle.InSet
 })
-  .width('90%')
-  .margin({ top: 12 })
+  .layoutWeight(1)
+  .margin({ left: 8, right: 8 })
   .enabled(!this.toggleState)
 ```
  
@@ -319,21 +364,29 @@ Slider({
 []()[]()
 #### 使字体大小不跟随系统设置
 
-场景描述
  
-在设置页中点击关闭Toggle按钮，通过Slider组件可以调整页面字体大小。在系统设置中调整字体大小，页面字体不会发生变化。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/0S2apdvkTNqM__P5qJ-Ruw/zh-cn_image_0000002395321741.gif)
- 
-实现原理
- 
-在应用的[app.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)中，通过configuration标签标识了应用字体跟随系统设置，当字体大小fontSize属性使用屏幕物理像素单位px时，页面字体大小将不再受系统设置的影响。
- 
-开发步骤
- 
+[]()[]()
+#### [h2]场景描述
 
-- 使用[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetdefaultdisplaysync9)方法获取display屏幕实例对象，然后通过该display对象获取设备的物理像素密度densityDPI（参考[Display](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#display)）。将字体大小fp为单位的数值传入fp2pxUtil()方法，将其转换为对应的px数值。
-```typescript
+在设置页中点击关闭跟随系统按钮，通过Slider组件可以调整页面字体大小。在系统设置中调整字体大小，页面字体大小不会发生变化。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/eEZiKqVKSV6sq5JJzDM4_Q/zh-cn_image_0000002807108164.gif)
+ 
+ 
+[]()[]()
+#### [h2]实现原理
+
+在应用的[app.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)中，通过configuration标签标识了应用字体大小跟随系统设置，当字体大小fontSize属性使用屏幕物理像素单位px时，页面字体大小将不再受系统设置的影响。
+ 
+ 
+[]()[]()
+#### [h2]开发步骤
+
+
+- 
+使用[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetdefaultdisplaysync9)方法获取display屏幕实例对象，然后通过该display对象获取设备的物理像素密度[属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性)densityDPI。将以fp为单位的字体大小数值传入fp2pxUtil()方法，将其转换为对应的px数值。
+ 
+```screen
 // Convert fp to px
 export function fp2pxUtil(fp: number): string {
   const pxStr: string = 'px';
@@ -341,28 +394,27 @@ export function fp2pxUtil(fp: number): string {
   let displayClass: display.Display | null = null;
   try {
     displayClass = display.getDefaultDisplaySync();
-    pxVal = fp * (displayClass.densityDPI / 160);
+    pxVal = fp * (displayClass.densityDPI / CommonConstants.STANDARD_DENSITY_DPI);
   } catch (err) {
-    let error = err as BusinessError;
-    hilog.error(0x0000, TAG, `get densityDPI failed. code: ${error.code}, message:${err.message}`);
+    Logger.error(TAG, `get densityDPI failed. code: ${err.code}, message: ${err.message}`);
   }
   return pxVal + pxStr;
 }
 ```
  
 
-- 在页面中通过判断toggleState变量的值，控制字体单位的切换，实现页面字体是否跟随系统设置。
+- 
+在页面中通过判断toggleState变量的值，控制字体单位的切换，实现页面字体大小是否跟随系统设置功能。
+ 
 
-- 当toggleState为true时：使用number类型的值，以fp为像素单位，页面字体跟随系统设置。
+- 当toggleState为true时：使用number类型的值，以fp为像素单位，页面字体大小跟随系统设置。
 
-- 当toggleState为false时：调用fp2pxUtil()方法，传入具体数值转为以px为单位的值，使页面字体不跟随系统设置。
+- 当toggleState为false时：调用fp2pxUtil()方法，传入具体数值转为以px为单位的值，使页面字体大小不跟随系统设置。
 
  
-```typescript
-Text($r('app.string.setting'))
-  .width('100%')
-  .fontWeight(700)
-  .fontSize(this.toggleState ? 26 : fp2pxUtil(26))
+```screen
+Text($r('app.string.font'))
+  .fontSize(this.toggleState ? 16 : fp2pxUtil(16))
 ```
  
 
@@ -376,27 +428,33 @@ Text($r('app.string.setting'))
 #### [h2]如何获取系统缩放比例系数来修改应用内字体大小
 
 
-- 在app.json5中不配置configuration标签，或者在configuration标签指定的文件中，将fontSizeScale属性取值为nonFollowSystem不跟随系统，使应用字体大小不随系统设置发生变化。
+- 
+在app.json5中不配置configuration标签，或者在configuration标签指定的文件中，将fontSizeScale属性取值为nonFollowSystem不跟随系统，使应用字体大小不随系统设置发生变化。
+ 
 
-- 通过[onConfigurationUpdated()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-environmentcallback#onconfigurationupdated)获取系统设置中字体大小缩放比例fontSizeScale、字体粗细缩放比例fontWeightScale等变化的信息，再通过ApplicationContext.on('environment')对系统环境变化进行监听，可参考如下示例：
-```typescript
+- 
+通过[onConfigurationUpdated()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-environmentcallback#onconfigurationupdated)获取系统设置中字体大小缩放比例fontSizeScale、字体粗细缩放比例fontWeightScale等变化的信息，再通过ApplicationContext.on('environment')对系统环境变化进行监听，可参考如下示例：
+ 
+```screen
 // System environment change information
-let envCallback: EnvironmentCallback = {
+const envCallback: EnvironmentCallback = {
   onConfigurationUpdated(config) {
     envFont.fontSizeScale = config.fontSizeScale; // Font size scaling ratio
     envFont.fontWeightScale = config.fontWeightScale; // Font thickness scaling ratio
   },
   onMemoryLevel(level) {
-    hilog.info(DOMAIN, TAG, `onMemoryLevel level: ${level}`);
+    Logger.info(TAG, `onMemoryLevel level: ${level}`);
   }
-}
-let appContext = this.context.getApplicationContext();
+};
+const appContext = this.context.getApplicationContext();
 // Register to monitor changes in the system environment
 callbackId = appContext.on('environment', envCallback);
 ```
  
 
-- 在需要修改字体大小的位置，将基础字体大小 * 字体大小缩放系数的值，传入fontSize()属性即可。
+- 
+在需要修改字体大小的位置，将基础字体大小 * 字体大小缩放系数的值，传入fontSize()属性即可。
+ 
 
  
  
@@ -404,4 +462,4 @@ callbackId = appContext.on('environment', envCallback);
 #### 示例代码
 
 
-- [实现字体设置功能](https://gitcode.com/harmonyos_samples/text-display-font)
+- [实现字体设置功能](https://gitcode.com/HarmonyOS_Samples/text-display-font)

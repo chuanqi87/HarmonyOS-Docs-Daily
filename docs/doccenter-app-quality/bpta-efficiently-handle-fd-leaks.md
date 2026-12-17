@@ -3,39 +3,49 @@
 []()[]()  
 # 运维态高效处理FD资源泄漏
  
-
+ 
 []()[]()
 #### 概述
 
 FD（全称：File Descriptor，文件描述符）资源泄漏是一种比较常见的泄漏类型，也是应用稳定性优化的重要问题。本文档主要介绍在运维态下如何通过应用质量管理（APMS）平台（[业务介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-monitoring/agc-help-apms-introduction-0000002236333914)）进行FD资源泄漏的监控、分析、定位与修复整套处理方法。
  
- 
+  
 []()[]()
 #### 运维态FD资源泄漏分析流程
 
- 
+  
 []()[]()
 #### [h2]标准化排查流程
 
 整体流程图
  
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/atmy-raxQsmNwVB_50uDzA/zh-cn_image_0000002671650762.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/yVFe50IHSya-e9ptxkshBw/zh-cn_image_0000002807782748.png)
  
 排查步骤
  
 
-- 故障预警配置：在APMS平台配置FD泄漏监控告警规则，设置监控时段、频率和触发条件。
+- 
+故障预警配置： 在APMS平台配置FD泄漏监控告警规则，设置监控时段、频率和触发条件。
+  
 
-- 问题发现与筛选：通过故障预警或主动分析页面，筛选FD_LEAK类型的泄漏问题。
+- 
+问题发现与筛选： 通过故障预警或主动分析页面，筛选FD_LEAK类型的泄漏问题。
+  
 
-- 关键信息提取：分析故障模块、发生次数、影响设备数等关键信息，定位高优问题。
+- 
+关键信息提取： 分析故障模块、发生次数、影响设备数等关键信息，定位高优问题。
+  
 
-- 根因定位：通过证据链、持有链分布和现场数据，深入分析泄漏原因。
+- 
+根因定位： 通过证据链、持有链分布和现场数据，深入分析泄漏原因。
+  
 
-- 修复与验证：根据修复建议优化代码，并验证修复效果，形成闭环。
+- 
+修复与验证： 根据修复建议优化代码，并验证修复效果，形成闭环。
+  
 
  
+  
 []()[]()
 #### [h2]指标监控与关键信息提取
 
@@ -45,7 +55,7 @@ FD（全称：File Descriptor，文件描述符）资源泄漏是一种比较常
  
 如下图所示，页面入口：故障分析->资源泄漏->资源泄漏信息详情。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/_lOW6ruyTfqldSRp67h7PA/zh-cn_image_0000002701370585.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/CUu9InFKTcGyFuiX8IvqOw/zh-cn_image_0000002835662749.png)
  
 关键指标说明
  
@@ -61,59 +71,55 @@ FD（全称：File Descriptor，文件描述符）资源泄漏是一种比较常
 - 最大泄漏数：单次泄漏的最大句柄数。
 
  
-
- 
 故障详情页面介绍
  
 通过点击查看按钮，进入到故障详情页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/fuJuZnAPS3aG02CvT1oquw/zh-cn_image_0000002701250493.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/H-1ae4mYSE6fp5kS7vIfcg/zh-cn_image_0000002835942751.png)
  
 故障详情页面可以通过证据链、现场数据、句柄栈信息进一步深入分析泄漏的原因。
- 
-
  
 证据链
  
 证据链列表根据泄漏数量的大小排序，优先查看泄漏数量最大的句柄名称。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/0oJYYvCpT8ijhCpmHHRpug/zh-cn_image_0000002671490912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/cOJkgBwqQLaKX95ES1jUkQ/zh-cn_image_0000002807502758.png)
  
 现场数据
  
 现场数据展示了当前FD泄漏的Top10的句柄名称，可结合代码、日志分析对应的FD泄漏对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/2NkPC9s3TKa7IQu6T8kEnA/zh-cn_image_0000002671650764.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/ZyEbEPxRTFeaLljS8Z3pYw/zh-cn_image_0000002807782750.png)
  
 句柄栈信息
  
 句柄栈信息中可查看对应的堆栈信息，以及疑似泄漏点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/nGtUmd3mQ3KYJwz76H8f6A/zh-cn_image_0000002701370587.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/4QNUEdwzTUCnnnW2HAsQWg/zh-cn_image_0000002835662751.png)
  
- 
+  
 []()[]()
 #### APMS平台FD泄漏分析案例
 
- 
+  
 []()[]()
 #### [h2]灰度任务创建
 
 应用灰度特性是一种运维态功能，用于精准采集故障日志。开发者在端侧集成应用灰度采集功能（可参考：[应用灰度采集介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiretrieval-intro)）后，该应用可参与应用灰度活动。通过云端平台进行[灰度采集](https://developer.huawei.com/consumer/cn/doc/doccenter-monitoring/agc-help-apms-gray-scale-collect-0000002619401669)，可圈选部分设备开启故障日志精准采集，帮助开发者快速定位故障。
  
- 
+  
 []()[]()
 #### [h2]APMS故障预警
 
 在故障预警平台的告警规则页面新建FD泄漏告警。根据实际的业务情况，选择合适监控时段、监控频率、告警触发条件以及其他告警指标，其中FD泄漏对应的指标类型为FD_LEAK。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/evC1QV16QnGI1BqtbxDIOA/zh-cn_image_0000002701250495.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/QGQOGAycSDKpky0AWfPQXg/zh-cn_image_0000002835942753.png)
  
 创建告警之后，后台会开始收集数据。当达到设置的告警阈值后，会触发故障预警。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/p3xAQsLXRT6EpM__AN1b4g/zh-cn_image_0000002671490914.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/FOBKhj8ZQ66w02TOXlKMsQ/zh-cn_image_0000002807502760.png)
  
- 
+  
 []()[]()
 #### [h2]问题查看与聚类
 
@@ -129,11 +135,9 @@ FD资源泄漏聚类规则请参考[句柄泄漏聚类规则](https://developer.
  
 通过故障告警的指引，在故障分析页面筛选出FD_LEAK的泄漏类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/zO_nEOQfRja2FQ4cgk8EsA/zh-cn_image_0000002671650774.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/dH5N1gXzToqXhB3ELo8hWA/zh-cn_image_0000002807782752.png)
  
 点击查看按钮，即可跳转到Top问题查看页签下的FD资源泄漏问题列表。
- 
-
  
 
 - 资源泄漏信息详情Top问题
@@ -141,45 +145,45 @@ FD资源泄漏聚类规则请参考[句柄泄漏聚类规则](https://developer.
  
 在左侧页面APMS菜单下的故障分析菜单中，在资源泄漏页签下选择泄漏类型为FD_LEAK，点击查询按钮，过滤出此应用的FD资源泄漏问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/C1qxWM7qRD2WBYTvtrUt_A/zh-cn_image_0000002701370625.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/C52Xhg0kQ6OyfoFZSoOqJg/zh-cn_image_0000002835662753.png)
  
 在资源泄漏信息详情中，可查看当前应用的FD资源泄漏情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/C5mlJl7tSoW82mITF8H3Kw/zh-cn_image_0000002701250559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/kfheV51eQv-0YYAN9RFL0A/zh-cn_image_0000002835942755.png)
  
- 
+  
 []()[]()
 #### [h2]根因定位与分析
 
 过滤出FD资源泄漏故障列表后，点击查看按钮，进入到问题个例分析详情页，可查看当前故障的分析报告，包含故障发生时间、泄漏句柄、故障模块、版本信息以及修复建议等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/JjsdpsgTQ564-0nbqzjalw/zh-cn_image_0000002671490976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/DAH9BOQNT9-_110D5YQ_aA/zh-cn_image_0000002807502758.png)
  
 证据链分析
  
 证据链列表中按照泄漏数量倒序排序，将FD泄漏的句柄名称展示出来，开发者可根据泄漏数量较大的句柄名称，结合代码分析FD泄漏根因。同时提供了日志下载功能，便于进一步分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/5TqVWmHrR8KMLFsCJU_Mpw/zh-cn_image_0000002671650846.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/-OEGNkU1RjKCLfMj2pTmBQ/zh-cn_image_0000002807502758.png)
  
 现场数据分析
  
 现场数据页中，将展示Top10的泄漏句柄名称，开发者根据泄漏数量较大的句柄名称，并结合代码分析FD泄漏根因。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/uoL6tssJSBuQJ8NraJKoZw/zh-cn_image_0000002701370681.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/m9q56c5FRW2g7pHHKxSW3Q/zh-cn_image_0000002807782750.png)
  
 句柄栈信息分析
  
 句柄栈信息是发生FD泄漏故障并达到一定条件后，系统从堆栈中抓取的堆栈信息，存在一定的滞后性。开发者可参考堆栈中的疑似泄漏点，进行堆栈还原后，结合代码分析具体的FD泄漏根因，并进行修复。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0PLkEORlQs27G1YARl7jsw/zh-cn_image_0000002701250593.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/STI8uCE5QjyaNCgrI0arLw/zh-cn_image_0000002807502762.png)
  
 下钻分析
  
 下钻分析的核心逻辑是从一个汇总的指标或表象问题出发，将其拆分成多个组成部分，然后挑出最关键的线索继续向下拆分，不断重复这个过程，直到定位到具体的根因。平台会根据故障特征ID进行聚类并筛选Top应用版本，系统版本以及设备型号。开发者可根据此重点关注问题高发的版本及设备，更精确的定位问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/h_lf_1XGTAOkMId_IdKcLA/zh-cn_image_0000002671491006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/hVmnkwfoSi6VB6iFlw7_OA/zh-cn_image_0000002807782754.png)
  
- 
+  
 []()[]()
 #### [h2]修复建议验证与闭环
 
@@ -189,7 +193,7 @@ FD资源泄漏聚类规则请参考[句柄泄漏聚类规则](https://developer.
  
 一般来说，开发者需要根据引用链尝试定位并断开应用侧的引用链路，释放对应的可疑泄漏对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/mK2rPe3YQUWmKTQAvptCjA/zh-cn_image_0000002671650858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/jFRgkjFeSaGbamxZDDSQ3g/zh-cn_image_0000002835662755.png)
  
 问题修复与闭环
  
@@ -211,21 +215,21 @@ FD资源泄漏聚类规则请参考[句柄泄漏聚类规则](https://developer.
  
 应用发布之后，更新平台告警规则，并持续关注新版本的FD资源泄漏数据。对比修复前后的问题发生率，确认修复是否有效。
  
- 
+  
 []()[]()
 #### 基于Operation Analyzer平台分析
 
- 
 Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件，通过该插件查看到应用对应的故障数据，数据和APMS平台上一致，开发者使用该插件以相同的方式分析运维态的泄漏问题。
  
+  
 []()[]()
 #### [h2]Operation Analyzer平台入口
 
- 
 打开DevEco Studio后，在Tool Windows栏的Operation Analyzer进入平台，点击后根据包名选择应用，再点击资源泄漏（Resource Leak）即可查看该类故障相关数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/Rjp45FNFQtG6uV5coT441A/zh-cn_image_0000002701370683.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/VntXG7DVS_G3YzKd30IdGg/zh-cn_image_0000002835942757.png)
  
+  
 []()[]()
 #### [h2]问题分析
 
@@ -233,16 +237,16 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件，通过�
  
 证据链列表中按照泄漏数量排序，将FD泄漏的句柄名称展示出来，开发者可根据泄漏数量较大的句柄名称，结合代码分析FD泄漏根因。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/nkFJhfq5QUKuqxyfzu31Wg/zh-cn_image_0000002701250595.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/75RJ8sZWR7-5WiOIu4X_ug/zh-cn_image_0000002807502764.png)
  
 现场数据分析
  
 现场数据页面将展示Top10的泄漏句柄名称，开发者根据泄漏数量较大的句柄名称，并结合代码分析FD泄漏根因。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Ko88k7n7QXaXPSWg6Jpbnw/zh-cn_image_0000002671491008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/2IDXHCpnQrynZc6Za7qxpQ/zh-cn_image_0000002807782756.png)
  
 句柄栈信息分析
  
 句柄栈信息中将抓取的堆栈信息中疑似泄漏点进行展示，开发者进行堆栈还原后，结合代码分析具体的FD泄漏根因，并进行修复。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/FBepHSM7Tuy2YOOuv35Cjw/zh-cn_image_0000002671650860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/zItkpGgORGi1-ng0Ml88-Q/zh-cn_image_0000002835662757.png)

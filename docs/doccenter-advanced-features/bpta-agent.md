@@ -39,7 +39,7 @@
  
 准备条件：真机调试及端插件开发需在HarmonyOS 5.1.0 Release及以上版本的设备上进行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/JWKuW0CxTjSGZzGmcObSNg/zh-cn_image_0000002358083477.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/xmqgEuuRSia7jFnAr0hr3A/zh-cn_image_0000002806948002.png)
  
  
 []()[]()
@@ -99,7 +99,7 @@ A2A模式
  
 不同编排模式的智能体，能力拓展部分的功能点也会有所区别。各编排模式的区别可参考开发者指导文档[快速开始](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/quickstart-0000002762985731)，开发者可根据不同模式的区别，考虑使用场景应该适配何种编排模式的智能体，选择对应的编排模式，并设定智能体相关信息，便可创建对应模式的智能体。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/tqVk5pAGR7WpEGzoW4Bt2g/zh-cn_image_0000002490331108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/ahUYjcINRGiP89YDOyVv3A/zh-cn_image_0000002806948006.png)
  
 
  
@@ -111,9 +111,9 @@ A2A模式
  
 以下为LLM模式和工作流模式的编排页面：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Jp4oAqm9S2uzOKaDxeg2vw/zh-cn_image_0000002522373909.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/HR5MV-10RViObqiqew8FmA/zh-cn_image_0000002806948012.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/2RMaAo69T_WMi7oGi8dN5A/zh-cn_image_0000002490496464.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/kuSFIrxTQuKVCea6ks9nCw/zh-cn_image_0000002835547631.png)
  
 
  
@@ -209,7 +209,7 @@ LLM模式智能体创建
  
 
 - 调试测试：调试与预览界面可以进行交互测试，预览实际交互场景，也可点击右上角调试按钮，进入调试详情页，查看详细的调测信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/3OhDwYKbR8Wio13Wv0xafA/zh-cn_image_0000002358083481.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/e21zj_4DT3OBLQGzlUfzkQ/zh-cn_image_0000002806947992.png)
  
 
 - 真机测试：点击调试与预览页面右上角的真机测试，可发布真机测试。真机测试前需配置白名单，开发者（团队账户需管理员权限）可通过新增组来管理真机调试用户，每个团队最多可创建100个用户组，每个用户组最多可添加100个用户。 开发者在服务发布至真机调试后，处于真机调试用户白名单中的用户可以访问到该开发测试服务，详见开发者指导文档[真机测试](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/debug-and-preview-0000002762838261#section2389456174816)。
@@ -294,11 +294,11 @@ LLM 模式
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xbqGtadrSXWyrSWPEm3cQA/zh-cn_image_0000002324164820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/eoW4wL6PRoiH7zbK22lqpw/zh-cn_image_0000002835547625.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/IR5HzG1TQBu_KwSEHaW5BQ/zh-cn_image_0000002358003573.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/D6nlK_mlQEGbnTAHLdpL0w/zh-cn_image_0000002806947996.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/D19rnOGhRBe7VZFbCdNGnA/zh-cn_image_0000002324005008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/cZ98mxu9RQWH3ZKNslyk5w/zh-cn_image_0000002806948004.png)
   
   
  
@@ -615,22 +615,22 @@ export default class AudioPlayHandler {
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/wDJTSndgS8WXWdavyXV9uQ/zh-cn_image_0000002358083485.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/AqNHAgLjQbK2jt_aBDTuvg/zh-cn_image_0000002806947998.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/-HfxXxI0T_6FsfMnXllAJg/zh-cn_image_0000002324164824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/-25WpZwvRDG5KVNbK3MiDA/zh-cn_image_0000002835387655.png)
   
   
  
  
 
 - 按照任务执行顺序连接对应节点
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/E1x_q3D8QemBtYMho3w-0Q/zh-cn_image_0000002358003581.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/RtBaYwZcRD-O2CCFAutabQ/zh-cn_image_0000002807107902.png)
  
 
  
 
 - 测试上架：点击【试运行】后，进入调试页面，可自行测试整体流程（无法在小艺开放平台调试端插件适配情况，只能测试工作流整体流程）。测试无误后，点击【上架】，进入上架审核阶段，待审核通过，即可在智能体中添加插件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/j46CU0eeQ_qfQekONVm-og/zh-cn_image_0000002324005016.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/k55LmdR-REebKLWylESoqA/zh-cn_image_0000002806948000.png)
  
 
  
@@ -657,9 +657,9 @@ export default class AudioPlayHandler {
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/R5eUikrCSO2-GRc2nETNhQ/zh-cn_image_0000002358083489.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/3vbmTGoaSyinYfqF5b9hpQ/zh-cn_image_0000002835387671.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/l8_NtXcoTuq_I4fsuoWZMA/zh-cn_image_0000002324164832.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/GZH29wPqTfy0yo7xCoOxiw/zh-cn_image_0000002835387653.png)
   
   
  
@@ -672,7 +672,7 @@ export default class AudioPlayHandler {
  
 功能测试完成后，点击【保存】【上架】即可将智能体提交到上架审核阶段，具体流程可参考开发者指导文档[入门指南](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/harmonyos-service-0000001238266717)。上架完成后，可在端侧小艺的智能体页面搜索查询到创建的智能体并使用。效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/J8DelIV2SEmDg2kiwMsdYQ/zh-cn_image_0000002358003589.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/EbmbUjTOSmmIiciXboftWg/zh-cn_image_0000002807107922.png)
  
  
 []()[]()

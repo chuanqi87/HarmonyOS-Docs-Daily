@@ -9,7 +9,7 @@
 
 横幅广告又名Banner广告，是在应用程序顶部、中部或底部占据一个位置的矩形图片，广告内容每隔一段时间会自动刷新。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Irkv9pYASsmYvLdJijYf4w/zh-cn_image_0000002821757777.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Qdz66CeATOiVrKKC8dEJjg/zh-cn_image_0000002834385955.png)
  
   
 []()[]()
@@ -17,7 +17,7 @@
 
 支持Phone、Tablet、PC/2in1设备。
  
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
  
   
 []()[]()
@@ -53,7 +53,7 @@ import { abilityAccessCtrl, common, PermissionRequestResult } from '@kit.Ability
   
 如何获取OAID参考[获取OAID信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/oaid-service)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/dz-Lx9KpQCisdQZD-X5Ixw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/TNsERODYRJScopx-SOG-xw/note_3.0-zh-cn.png) 
   
 使用以下示例中提供的测试广告位时，必须先获取OAID信息。
   

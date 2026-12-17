@@ -16,7 +16,7 @@ Build Analyzer会在每次构建应用时默认生成一份报告，并在Build 
 
 - 点击菜单栏Build > Build Analyzer进行查看。
 
-- 在Build窗口中的Build Output页签，点击左侧边栏![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/A4BB1EooQOiOsoFlr1I2QQ/zh-cn_image_0000002779406476.png)，打开Build Analyzer页签。
+- 在Build窗口中的Build Output页签，点击左侧边栏![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/rqIPMiyWQPqbVd6nddM75Q/zh-cn_image_0000002821822459.png)，打开Build Analyzer页签。
 
 - 构建成功且使用构建分析能力时，在Build窗口Build Output页签下的日志下方点击链接，跳转至Build Analyzer页签。
 
@@ -27,13 +27,13 @@ Build Analyzer会在每次构建应用时默认生成一份报告，并在Build 
 
 Build Analyzer左侧的Build History窗口中按时间顺序显示构建历史记录，包括本工程的构建历史数据和[导入的日志数据](#section26761217305)。点击构建历史记录可以显示对应概览和可视化图谱界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/fsxkYd58SAKze3YBc6sPqQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/B-XWuTXgRmGbUT1gA9sCvA/note_3.0-zh-cn.png) 
 
 本工程的构建历史数据保存在.hvigor/report目录下，超过10条记录后，最早的历史数据将会被自动清理。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/cwU4KLA_QrWXImatxHJDzw/zh-cn_image_0000002779566450.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Mo-CYxikTT-7hQWWIxG7EQ/zh-cn_image_0000002792862556.png)
  
  
 []()[]()
@@ -41,11 +41,11 @@ Build Analyzer左侧的Build History窗口中按时间顺序显示构建历史�
 
 完成构建后首次打开Build Analyzer 时，窗口会显示构建分析概览，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/rKlVvuqHT724KFRYI7HDhQ/zh-cn_image_0000002779566462.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Px7oO9-WQWSBa8Gb464bTA/zh-cn_image_0000002792862550.png)
  
 如需查看构建任务时间图谱，请从下拉菜单中点击Tasks，默认进入时间图谱界面。该界面会分块显示构建历史记录、构建任务时长图谱、构建日志以及对应的日志详情信息，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/4Mq9mO3QSeO4Mnp1oBYqPQ/zh-cn_image_0000002808886123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/DPchnnHmTnK_h7vznZ-bKA/zh-cn_image_0000002821742465.png)
  
 图谱中的构建任务展示按照各个任务总时长占比，以相对长度进行展示。可以对时间块进行缩小放大，查看具体的任务名称及耗时信息。
  
@@ -53,7 +53,7 @@ Build Analyzer左侧的Build History窗口中按时间顺序显示构建历史�
  
 图谱与日志信息是联动的，可点击图谱中的任务信息，即可联动对应的日志以及日志详情；相同的，点击日志时，也可联动对应的上方图谱信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/lu3ZNE5dTLWBq-TSuoqbWg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/XYayUZOVQ4aiB4Uadi1reg/note_3.0-zh-cn.png) 
 
 Build Analyzer不会全部显示构建操作中的所有任务，而是重点显示决定构建总时长的任务。
  
@@ -64,16 +64,16 @@ Build Analyzer不会全部显示构建操作中的所有任务，而是重点显
  
 点击日志，可与上方图谱和右侧Details模块，进行联动显示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/TabbWMKTQI-Lficz9eAxeA/zh-cn_image_0000002808766039.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/baZWGiA1T8qIHJEr7L4fvA/zh-cn_image_0000002821742469.png)
  
 []()[]()
 #### 查看构建任务占比图谱
 
 如需查看决定构建时长的任务的占比细分数据，请点击概览页面上的Common views into this build下方链接 ，您也可以从下拉菜单中选择Tasks并确认您要的任务分组类别。任务以模块、业务类别、Target以及同一模块下的Target、同一模块下的业务类别和同一Target下的业务类别进行分组。图表中任务按照时间占比从大到小排列，点击子任务可详细了解其执行情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ytXpZJKCQumg20avqEX6tg/zh-cn_image_0000002808886117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/DrqfFn4tRIqEJkk5j3qpEw/zh-cn_image_0000002792862560.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Vhi6lPKRQw6e_22gzh2pYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/2z5FI_uaRcKIcqRVd7xRGw/note_3.0-zh-cn.png) 
 
 1. 由于并行线程的存在，分类任务计算时间可能会比实际总时间长；
  
@@ -89,7 +89,7 @@ Build Analyzer不会全部显示构建操作中的所有任务，而是重点显
  
 点击概览页面上Common views into this build下方的链接Memory Usage During Build，也可以从下拉菜单中选择Tasks和Memory Usage分组，查看内存消耗曲线图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/a_bJEXkZRnO9oWT8dihr8w/zh-cn_image_0000002779566466.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jdCSf03ER1K0Z8kAthNwWg/zh-cn_image_0000002792862552.png)
  
  
 []()[]()
@@ -97,7 +97,7 @@ Build Analyzer不会全部显示构建操作中的所有任务，而是重点显
 
 如需查看本次构建日志，您可以点击导出按钮进行日志导出。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/InBF6vPSTMKCz8A80LE3Lg/zh-cn_image_0000002808766043.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/OIaOqZKaSWu4ggzb9Qo90w/zh-cn_image_0000002821822463.png)
  
 导出内容有：
  
@@ -117,9 +117,9 @@ Build Analyzer不会全部显示构建操作中的所有任务，而是重点显
 []()[]()
 #### 导入日志
 
-如需查看历史或其他工程的构建日志，您可以点击导入按钮导入report.json文件，导入的文件保存在工程./hvigor/report/upload目录下，导入后可在Build Analyzer左侧的Build History窗口中查看。upload目录下最多保存10条记录，超过10条记录后，最久的历史数据将会被自动清理。
+如需查看历史或其他工程的构建日志，您可以点击导入按钮导入report.json文件，导入的文件保存在工程.hvigor/report/upload目录下，导入后可在Build Analyzer左侧的Build History窗口中查看。upload目录下最多保存10条记录，超过10条记录后，最久的历史数据将会被自动清理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/nMtA-TKoQfyORr094CJP3w/zh-cn_image_0000002808766033.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/u8y5R0xtSvejdWyKv02QJg/zh-cn_image_0000002793022528.png)
  
  
 []()[]()
@@ -141,7 +141,7 @@ Build Analyzer不会全部显示构建操作中的所有任务，而是重点显
 - 取消勾选，即为不记录该次构建数据，不进行分析。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/QzHvlfVOQYGLgljhx__bxg/zh-cn_image_0000002808766047.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/idTWDjQlS0aMyYyA_fajwQ/zh-cn_image_0000002793022522.png)
  
  
 []()[]()

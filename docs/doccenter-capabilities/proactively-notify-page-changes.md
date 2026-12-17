@@ -75,7 +75,7 @@ export struct Rule_2_1_16 {
             });
             // 发送主动通知页面变化的事件。
             accessibility.sendAccessibilityEvent(eventInfo).then(() => {
-              console.info(`pageActive event send Successed, customId=Layer_${this.topLayer}.`); // 发送成功日志。
+              console.info(`pageActive event send Successful, customId=Layer_${this.topLayer}.`); // 发送成功日志。
             }).catch((error: BusinessError) => {
               // 捕获事件发送失败（rejected）的异常。
               console.error(`Failed to send pageActive event, code: ${error.code}, message: ${error.message}.`);

@@ -9,11 +9,11 @@
 
 在手机设备中，分享框通过模态弹窗方式被拉起，效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/fIbTWxz-RwCh0lIszBLTaQ/zh-cn_image_0000002821758217.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/a1I9KrU4SPuBqwC3y9pGnQ/zh-cn_image_0000002834386397.png)
  
 在2in1设备上分享框通过Popup形式展示，效果如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/f4f4cOWeTB6oubwfLWrZYg/zh-cn_image_0000002793038280.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/JKeoRBcpT9-jdwHmQNU3NQ/zh-cn_image_0000002805986708.png)
  
 
 - 
@@ -29,17 +29,27 @@
 []()[]()
 #### 业务流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/FDMf2njaTsGaH5oJ1fjbcA/zh-cn_image_0000002792878310.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KAcAw7LARvGkulQU43V_EQ/zh-cn_image_0000002834466391.png)
  
 流程说明：
  
-1、宿主应用构造分享数据、构造ShareController以及注册分享面板状态监听（可选）。
- 
-2、宿主应用拉起系统分享面板。
- 
-3、用户可选择目标设备或者应用。
- 
-4、目标应用处理分享数据，并关闭系统分享面板。
+
+- 
+宿主应用构造分享数据、构造ShareController以及注册分享面板状态监听（可选）。
+  
+
+- 
+宿主应用拉起系统分享面板。
+  
+
+- 
+用户可选择目标设备或者应用。
+  
+
+- 
+目标应用处理分享数据，并关闭系统分享面板。
+  
+
  
   
 []()[]()

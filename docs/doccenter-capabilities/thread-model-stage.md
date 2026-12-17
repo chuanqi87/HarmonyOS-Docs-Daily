@@ -41,13 +41,13 @@
          
 TaskPool与Worker的运作机制、通信手段和使用方法可以参考[TaskPool和Worker的对比](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/taskpool-vs-worker)。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/yZe3kf0PTiOrl2KR9J78sw/zh-cn_image_0000002821836017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/H0e_Ru_pQ16KmWp0qdBHfg/zh-cn_image_0000002805984490.png)
         
        
 
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/FyfpOwOuR_qhOMwC-Vrc7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/0SSRj0qaSoOifG4_fiR17w/note_3.0-zh-cn.png)       
        
         
 - TaskPool自行管理线程数量，其生命周期由TaskPool统一管理。[Worker](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-introduction)线程的生命周期由开发者自行维护。

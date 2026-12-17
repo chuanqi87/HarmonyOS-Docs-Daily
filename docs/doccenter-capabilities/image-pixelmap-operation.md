@@ -10,7 +10,7 @@
     
 图1 位图操作示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/-jMCIUruRoaIpibUFDD-KA/zh-cn_image_0000002793037622.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/42uNNJi8QBCRQJ6nkHh5dg/zh-cn_image_0000002834385735.png)
     
      []()[]()     
 #### 开发步骤
@@ -41,7 +41,7 @@ Logger.info('Density: ', density.toString());
 -        
 读取并修改目标区域像素数据，写回原图。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/HHzvCc_6RyS1dYZ7THknWA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/XJmXNB7kRzeGbTLTXBWoJw/note_3.0-zh-cn.png)         
          
 建议readPixelsToBuffer和writeBufferToPixels成对使用，readPixels和writePixels成对使用，避免因图像像素格式不一致，造成PixelMap图像出现异常。
         
@@ -107,7 +107,7 @@ await this.pixelMap.writePixels(area).then(() => {
      []()[]()     
 #### [h2]复制（深拷贝）位图并改变像素格式
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/iNRhtAFbQLuZk7V7cq41Cw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/JPhP2ZKBQparepnYx1aaOw/note_3.0-zh-cn.png)       
        
         
 - 该方法仅可实现PixelMap基本内容的复制，不支持复制色域和HDR元数据。如果不需要改变新PixelMap的像素格式，请使用[clone](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#clone18)或[cloneSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#clonesync18)。
@@ -163,7 +163,7 @@ async function clonePixelMap(pixelMap: PixelMap, desiredPixelFormat?: image.Pixe
      []()[]()     
 #### [h2]将两张宽度相同的位图纵向拼接成一张长图
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/pQz_Qyb7Rn61R3u2kKP1_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Dk9YlZHdT0qwyBRph4L_Wg/note_3.0-zh-cn.png)       
        
 该方法仅支持以下像素格式的PixelMap：RGBA_8888、BGRA_8888、RGBA_F16。
       

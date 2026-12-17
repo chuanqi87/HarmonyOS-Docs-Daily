@@ -9,7 +9,7 @@
 []()[]()
 #### 备份deploy_root部署根目录
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/cciuQpN-TK-WZUGPsX60iQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/EVcXHd2mQcawuGVmG5i_cw/note_3.0-zh-cn.png) 
 
 <deploy_root>：ohpm-repo部署根目录，默认的路径为：
  
@@ -25,7 +25,7 @@ ohpm-repo在版本1.1.0之前不支持配置<deploy_root>，都采用默认值�
  
 如果配置文件中db，storage，logs和uplink的存储路径可配置，且存储位置不在ohpm-repo部署根目录<deploy_root>中，请找到对应目录进行数据备份。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/vph8sRohT5aJB7uMQdL_Lg/zh-cn_image_0000002808764973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/3XB82aE1RbaoaNukTqLFdg/zh-cn_image_0000002821823517.png)
  
 
  
@@ -33,7 +33,7 @@ ohpm-repo在版本1.1.0之前不支持配置<deploy_root>，都采用默认值�
 []()[]()
 #### 备份<包存储目录>和<mysql>
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/JZj9HVSITZCRFqoNsnSIxA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/qR3wYwx1Ryut7Z0PUoy4CQ/note_3.0-zh-cn.png) 
 
 如果您使用的是本地存储（配置文件中db为filedb本地存储，store为fs本地存储），在备份<deploy_root>时已经完成db和store的备份，请忽略该步骤。
  
@@ -43,7 +43,7 @@ ohpm-repo在版本1.1.0之前不支持配置<deploy_root>，都采用默认值�
 - 如果您的配置项db使用了mysql存储，请根据配置的数据库名，备份结构和数据。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/xGCWWIdCTkyf_FjJ4s97mA/zh-cn_image_0000002808885055.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/bkGCEpabSnK3UeLpKmxKKA/zh-cn_image_0000002821823513.png)
  
 
  
@@ -53,4 +53,4 @@ ohpm-repo在版本1.1.0之前不支持配置<deploy_root>，都采用默认值�
 - 如果您的配置项store使用了Sftp存储或自定义存储插件存储，请根据配置的存储目录，进行备份（图片以sftp存储举例）
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/4-DzlIYWSHWWbJEopqICrA/zh-cn_image_0000002808764967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ylYC6kLhTy-NFO1N4WXH7w/zh-cn_image_0000002792863596.png)

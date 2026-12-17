@@ -324,7 +324,7 @@ deviceID表示所选设备。如果为0，则默认使用当前设备列表中�
  
 您不应销毁返回的[NN_TensorDesc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensordesc)实例，因为它指向了[NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)的内部实例，否则一旦调用[OH_NNTensor_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_destroy)将会发生双重释放的内存崩溃。
  
-如果Tensor是空指针，则该接口将会返回空指针。
+如果tensor是空指针，则该接口将会返回空指针。
   
  
  | [void *OH_NNTensor_GetDataBuffer(const NN_Tensor *tensor)](#oh_nntensor_getdatabuffer)  | 
@@ -334,7 +334,7 @@ deviceID表示所选设备。如果为0，则默认使用当前设备列表中�
  
 张量数据仅能使用对应共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH_NNTensor_GetOffset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH_NNTensor_GetSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getsize)获取。 
  
-如果Tensor是空指针，则该接口将会返回空指针。
+如果tensor是空指针，则该接口将会返回空指针。
   
  
  | [OH_NN_ReturnCode OH_NNTensor_GetFd(const NN_Tensor *tensor, int *fd)](#oh_nntensor_getfd)  | 
@@ -1745,7 +1745,7 @@ NN_TensorDesc *OH_NNTensor_GetTensorDesc(const NN_Tensor *tensor)
  
 您不应销毁返回的[NN_TensorDesc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensordesc)实例，因为它指向了[NN_Tensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neuralnetworkruntime-nn-tensor)的内部实例，否则一旦调用[OH_NNTensor_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_destroy)将会发生双重释放的内存崩溃。
  
-如果Tensor是空指针，则该接口将会返回空指针。
+如果tensor是空指针，则该接口将会返回空指针。
  
 起始版本： 11
  
@@ -1785,7 +1785,7 @@ void *OH_NNTensor_GetDataBuffer(const NN_Tensor *tensor)
  
 张量数据仅能使用对应共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH_NNTensor_GetOffset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH_NNTensor_GetSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_getsize)获取。
  
-如果Tensor是空指针，则该接口将会返回空指针。
+如果tensor是空指针，则该接口将会返回空指针。
  
 起始版本： 11
  

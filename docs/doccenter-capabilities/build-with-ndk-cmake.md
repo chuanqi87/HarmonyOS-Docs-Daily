@@ -63,13 +63,13 @@ source ~/.bash_profile
 - 
 配置 windows 下的环境变量
   
- 右键点击我的电脑，在下拉框中选择【属性】，然后点击【高级系统设置】，进入【环境变量】，找到【Path】并点击【编辑】，接着点击【新建】添加路径，保存后退出。最后打开cmd（若下一步不能够实现，请重启电脑尝试）。
+ 右键点击我的电脑，在下拉框中选择【属性】，然后点击【高级系统设置】，进入【环境变量】，找到【Path】并点击【编辑】，接着点击【新建】添加路径，保存后退出。其中添加的路径为SDK目录下的 native\build-tools\cmake\bin。最后打开cmd（若下一步不能够实现，请重启电脑尝试）。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/QkKJSYLFTR6eukvsprIhqg/zh-cn_image_0000002792878500.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/KeM5TypbShaAAeVZjsxrsg/zh-cn_image_0000002805986900.png)
   
  打开命令框，输入cmake.exe -version，命令行正确回显cmake的版本号，说明环境变量配置完成。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/sHZ3kSffTfqcUz5S9xhACg/zh-cn_image_0000002821838407.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/wb0O-DcBTBa-aX44wKxuGQ/zh-cn_image_0000002834466583.png)
   
 
   
@@ -84,7 +84,7 @@ linux 和 mac 系统环境下
 ```shell
 #在命令行输入which命令查询当前CMake所在路径
 which cmake
-#结果路径与.bashrc中设置一致
+#结果路径与前面配置的环境变量一致
 ~/ohos-sdk/ohos-sdk/linux/native/build-tools/cmake/bin/cmake
 ```
   
@@ -108,7 +108,7 @@ windows 系统环境下，cmake 安装路径为自己所配置的环境变量路
 []()[]()
 #### [h2]demo工程内容
 
-下面是一个CMake的demo工程内容，此工程包含两个目录，include目录包含此库的头文件，src目录包含全部源码；src目录包含两个文件，sum.cpp的算法文件，以及hello.cpp的调用算法的主入口文件，目标是编译成一个可执行程序，以及一个算法动态库。
+下面是一个CMake的demo工程，包含include和src两个目录。include目录存放库的头文件；src目录存放全部源码，其中sum.cpp实现算法，hello.cpp是调用算法的主入口文件。该工程的目标是编译出一个可执行程序和一个算法动态库。
  
 demo目录图
  
@@ -228,7 +228,7 @@ CMAKE_TOOLCHAIN_FILE指定了toolchain文件，在此文件中默认给clang++�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/DDs4orEmQaCYga-mQq7Drw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/X3Xnv56lTcWFxmgxClucsg/caution_3.0-zh-cn.png) 
  
 动态链接在运行时加载库文件，能有效节省磁盘空间和内存，但也增加运行时加载开销，略微影响启动性能。静态链接则将库代码直接嵌入可执行文件，启动快，但生成的文件体积更大，适合对启动性能敏感或运行环境受限的场景，不适用于对磁盘空间敏感的应用或设备。
   
@@ -238,36 +238,40 @@ windows系统环境下
  
 在windows下使用cmake进行编译，与linux下不同的是，使用cmake要加入参数 -G 选择使用的生成器，直接回车会列出下面的生成器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/El6ai0UBS92qpQgyC3NVrQ/zh-cn_image_0000002821758409.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/dJxsn6zQQEKLSRwzWVsqNg/zh-cn_image_0000002806146830.png)
  
 这里使用的是cmake .. -G "Ninja" 引号里面跟的参数就是上图查看的环境所支持的生成器，这里ndk中自带的生成器是Ninja。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/DGHZprMuQ2yG1DbE7lWN6w/zh-cn_image_0000002793038472.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ERH7j0QpRUOOAaCS3wUg3A/zh-cn_image_0000002834386591.png)
  
-Step 1. 同样在工程目录的模块目录下创建 build 文件夹，进入build目录并执行以下指令：
- 
+
+- 
+同样在工程目录的模块目录下创建 build 文件夹，进入build目录并执行以下指令：
+  
 ```shell
  F:\windows\native\build-tools\cmake\bin\cmake.exe -G "Ninja" -D OHOS_STL=c++_shared -D OHOS_ARCH=arm64-v8a -D OHOS_PLATFORM=OHOS -D CMAKE_TOOLCHAIN_FILE=F:\windows\native\build\cmake\ohos.toolchain.cmake ..
 ```
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LE7ctomfTxuWS_6lVxPVBQ/caution_3.0-zh-cn.png) 
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ntBdKs9sSaGdTAQ3SwhgIg/caution_3.0-zh-cn.png) 
+  
 如需debug调试，增加参数 -D CMAKE_BUILD_TYPE=Debug；cmake路径和编译工具链ohos.toolchain.cmake路径都是下载好的ndk路径。
- 
-执行结果如下图：
   
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/P_exZV4GTjquQH1NHoDSHg/zh-cn_image_0000002792878502.png)
- 
+  
+执行结果如下图：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/NJ-1qm-NSUqZYx3Ew5qipg/zh-cn_image_0000002805986902.png)
+  
 这里生成的build.ninja文件就是我们需要的。
- 
-Step 2. 让我们用ninja指令来编译生成目标文件，其位置如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/6G75_33PRMWqupm0-F909g/zh-cn_image_0000002821838409.png)
- 
-ninja -f build.ninja 或者用 cmake --build . 执行结果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/qlNU_5bHRZG7jD_coYmVPA/zh-cn_image_0000002821758411.png)
- 
+  
+
+- 
+执行ninja命令编译生成目标文件，产物位置如下图所示：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/J-Qw6U3-QXunUGqhawLQcw/zh-cn_image_0000002834466585.png)
+  
+ninja -f build.ninja 或者用 cmake --build .   执行结果如下：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/5KE3oH69SXOhuGWPXLCg3w/zh-cn_image_0000002806146832.png)
+  
 编译生成的可执行文件位于创建的build目录下的src目录中。

@@ -58,7 +58,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
      
 图1：基础离线编辑示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/59zKGUKpRh66US0Suej1dA/zh-cn_image_0000002821757475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/7CIwSUP2QjioBCkPipKjEQ/zh-cn_image_0000002806145890.png)
      
       
 -        
@@ -243,7 +243,7 @@ OH_AudioSuiteEngine_Destroy(audioSuiteEngine);
      
 图2：音源分离编辑示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/lTCmw1RSSJGX-ONojPxB0A/zh-cn_image_0000002793037538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/QVgo_k_kSqaZQpuKfHeEoQ/zh-cn_image_0000002834385649.png)
      
 示例代码如下：
      
@@ -448,7 +448,7 @@ OH_AudioSuiteEngine_Destroy(audioSuiteEngine);
      
 图3：级联编辑示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/7XX0K9g0RDKVj_QUx8mbFA/zh-cn_image_0000002792877568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Z7Q5o6HfS02umvtTFdY6-w/zh-cn_image_0000002805985958.png)
      
 示例代码如下：
      

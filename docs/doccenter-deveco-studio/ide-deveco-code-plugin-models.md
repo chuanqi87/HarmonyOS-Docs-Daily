@@ -16,19 +16,19 @@ DevEco Code支持通过服务提供商添加和手动添加第三方模型，为
 
 - 点击菜单栏File > Settings > AI > Models（鸿蒙电脑版DevEco Code为File > Settings > Extensions > AI > Deveco Code Setting > Models）。
 
-- 点击DevEco Code界面的Menu中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/BPb8ftXFQcSQsPiAipuqBA/zh-cn_image_0000002808766641.png)Models卡片。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/JKQwf7ftQBe0_NyK-gKUAw/zh-cn_image_0000002808766643.png)
+- 点击DevEco Code界面的Menu中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/pWXiAIMrSsi9V7agNzgYnw/zh-cn_image_0000002793023270.png)Models卡片。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/q5wp3CReQPuPXzVzR4HjgQ/zh-cn_image_0000002821823215.png)
  
 
 - 在输入框的模型下拉框中点击Add model。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/qFvJ2rlvRhGvdFu1XKvMow/zh-cn_image_0000002808766645.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/xmx2pK45Q-GXzw4qEWtZTw/zh-cn_image_0000002792863308.png)
  
 
  
 
 
 
-- 进入配置页面后，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/hUYJf9ynT6u1cF0GO288Jg/zh-cn_image_0000002808886721.png)添加模型，支持通过服务提供商添加和手动添加。
+- 进入配置页面后，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/4ir0u9WiToKxOMeug79X4A/zh-cn_image_0000002821823217.png)/Add Model添加模型，支持通过服务提供商添加和手动添加。
 
 
 
@@ -39,7 +39,7 @@ DevEco Code支持通过服务提供商添加和手动添加第三方模型，为
 - API Key：必填，模型的访问密钥，在服务提供商网站申请。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/4rnkQZ84SR-pFyponQx3Dw/zh-cn_image_0000002808886725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/mCg5DA4OSzWnjUB5yYLWQg/zh-cn_image_0000002821823213.png)
  
 
  
@@ -59,7 +59,7 @@ DevEco Code支持通过服务提供商添加和手动添加第三方模型，为
 - model-name：选填，模型名称。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/OpiFTmFtQdCUmaBPYDSz6Q/zh-cn_image_0000002808886729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/bVRNcyU6Sl2fYbTwTIZ_xg/zh-cn_image_0000002793023266.png)
  
 
  
@@ -69,7 +69,7 @@ DevEco Code支持通过服务提供商添加和手动添加第三方模型，为
 - 在模型设置页展示添加成功的所有服务提供商和模型，服务提供商名称为DevEco Code的模型列表是内置模型，当前内置模型为GLM-5.1和GLM-5.3。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/61A6sj1kQKGt-5ECMoxLrQ/zh-cn_image_0000002808766647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/__iK8OsoTESFuPEJG5UYaw/zh-cn_image_0000002793023268.png)
  
 
 
@@ -79,15 +79,15 @@ DevEco Code支持通过服务提供商添加和手动添加第三方模型，为
 
 
 - 对于通过服务商添加的模型，将鼠标悬浮或者点击服务提供商时，会显示删除按钮。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/4iUqKk-SQPC2kMXvfOCw3Q/zh-cn_image_0000002808886723.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/YtT2n2s0Q8CaEey9qlLFtQ/zh-cn_image_0000002792863296.png)
  
 同时，点击Add model进入配置界面后，支持通过Reset重置API Key，方便开发者管理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/uFDUoRBnTfC1UzglF6ZVNA/zh-cn_image_0000002808886727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/iUvOUZQyT16T4EyIv6HYVQ/zh-cn_image_0000002793023264.png)
  
 
 - 对于手动添加的模型，将鼠标悬浮或者点击服务提供商和模型时，会显示编辑、删除操作按钮，支持编辑或删除服务提供商和模型，方便开发者管理。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Dd2cZe42R7Oz-bn3OWnNzg/zh-cn_image_0000002779567058.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/EG9_IO9iSci_AKmcesiHOw/zh-cn_image_0000002792863298.png)
  
 
  
@@ -97,4 +97,4 @@ DevEco Code支持通过服务提供商添加和手动添加第三方模型，为
 - 添加完成后返回DevEco Code，在输入框的模型下拉框中选择已配置的模型，进行问答。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/OEJDOZdxTwOvotH8JBxVaw/zh-cn_image_0000002808766649.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/fq0svJ2sQha1DAr0sylzNA/zh-cn_image_0000002821823211.png)

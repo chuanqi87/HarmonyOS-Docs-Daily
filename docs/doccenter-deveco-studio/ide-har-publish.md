@@ -10,7 +10,7 @@
  
 发布打包的HAR，可供其他开发者安装和引用。接下来将介绍如何发布HAR共享包。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/wjOPYuuPQg-pX6iejvTWBQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/MkWMJzwIRtyZKdrhYTVEsQ/note_3.0-zh-cn.png) 
 
 OpenHarmony三方库中心仓仅支持HAR共享包发布，不支持HSP共享包发布。如需在应用内共享HSP，可将HSP共享包发布至私仓使用，请参考[ohpm私仓搭建工具](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-overview)。
  
@@ -34,7 +34,7 @@ OpenHarmony三方库中心仓仅支持HAR共享包发布，不支持HSP共享包
 - 重新[编译HAR模块](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-har#section7892044183814)，生成*.har文件。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/wCiN_DnyT9-hnkwqqAvVRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/InTRmwk-S2aZ99ehUCp42Q/note_3.0-zh-cn.png) 
 
 若修改了HAR包模块级oh-package.json5文件中version字段信息，请先执行Build > Clean Project指令，再重新进行Build全量构建。
  
@@ -50,7 +50,7 @@ OpenHarmony三方库中心仓仅支持HAR共享包发布，不支持HSP共享包
 ssh-keygen -m PEM -t RSA -b 4096 -f ~/.ssh_ohpm/mykey 
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/hlFPxqhZRPOzjR8T6yB07g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/TmFlOiaxTSqAPel3D-lJZQ/note_3.0-zh-cn.png) 
 
 
 - ~/.ssh_ohpm/mykey 为私钥文件 mykey 的文件路径，按照实际情况指定。指定的私钥存储目录必须存在。
@@ -68,7 +68,7 @@ ssh-keygen -m PEM -t RSA -b 4096 -f ~/.ssh_ohpm/mykey
 - 登录[OpenHarmony三方库中心仓](https://ohpm.openharmony.cn/#/cn/home)官网，单击主页右上角的个人中心，新增OHPM公钥，将公钥文件（mykey.pub）的内容粘贴到公钥输入框中。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/3dAGtvaVRvGeP7ZKP9QeWw/zh-cn_image_0000002779406494.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/0Ys0TjJESea-lJjwuR0nNw/zh-cn_image_0000002821742451.png)
  
 
 
@@ -110,10 +110,10 @@ ohpm publish <HAR路径>
 如需在应用内共享HSP，需编译生成*.tgz包后，将HSP共享包上传至私仓。
  
 
-- 点击工具栏![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/vgM7ezU1Tmed4DuQvsZflA/zh-cn_image_0000002808766049.png)图标将编译模式切换成release模式。
+- 点击工具栏![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/t95Q7mfTR2iM7yTcC8oW7A/zh-cn_image_0000002792862542.png)图标将编译模式切换成release模式。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/mA0ADWncRcK5AY17gRHSJQ/zh-cn_image_0000002779566470.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/3UxmDn56RL2xdh72fAs4aQ/zh-cn_image_0000002821822441.png)
  
 
 
@@ -121,11 +121,11 @@ ohpm publish <HAR路径>
 - 选中HSP模块的根目录，点击Build > Make Module ${libraryName}启动构建。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/l_Ei0Y6fRyiCbW461OUdPw/zh-cn_image_0000002779566464.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/jabf0038S1-6yEopCas42g/zh-cn_image_0000002793022506.png)
  
 构建完成后，build目录下生成HSP包产物，其中.tgz用来上传至私仓。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/wacIk4KLQn-Bl9BlvJX4qQ/zh-cn_image_0000002808886129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/yqvhvgXWT2iuELiMuOML7w/zh-cn_image_0000002821742453.png)
  
 
 

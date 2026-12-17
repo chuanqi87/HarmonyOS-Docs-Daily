@@ -15,7 +15,7 @@
      
 华为支付支付并签约页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MSnfv7b7RWOw4STtH9fwtQ/zh-cn_image_0000002792878212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/WMjo5ER9TVycuvMN4brazQ/zh-cn_image_0000002834466293.png)
     
     
      []()[]()     
@@ -23,7 +23,7 @@
      
 开发者通过接入Payment Kit 提供的支付并签约能力，可以让用户在支付完成后快速与商户建立签约代扣的关系。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Xft4BxcPQcWYl49ao1fsnQ/zh-cn_image_0000002821838119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/KfQF7MhsSxqTQXGtkeD3Uw/zh-cn_image_0000002806146540.png)
      
       
 -        
@@ -59,7 +59,7 @@ Payment Kit服务端处理支付并同步返回支付受理成功结果给Paymen
       
       
 -        
-Payment Kit异步处理支付完成并回调支付结果给商户服务端（支付失败场景不会有支付结果回调通知）。商户服务端需要使用[SM2验签方式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)对支付结果进行验签。
+Payment Kit异步处理支付完成并回调支付结果给商户服务端（支付失败场景不会有支付结果回调通知）。商户服务端需要使用[SM2验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)方式对支付结果进行验签。
       
       
 -        
@@ -67,7 +67,7 @@ Payment Kit服务端处理签约并同步返回签约受理成功结果给Paymen
       
       
 -        
-Payment Kit服务端异步处理签约完成后回调签约结果给商户服务端（取消签约和签约失败场景不会有回调结果通知）。商户服务端需要使用[SM2验签方式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)对签约结果进行验签。
+Payment Kit服务端异步处理签约完成后回调签约结果给商户服务端（取消签约和签约失败场景不会有回调结果通知）。商户服务端需要使用[SM2验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)方式对签约结果进行验签。
       
       
 -        
@@ -87,7 +87,7 @@ Payment Kit客户端展示结果页。
      []()[]()     
 #### 接口说明
      
-接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
+接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
      
       
                
@@ -133,7 +133,7 @@ Payment Kit客户端展示结果页。
      
 商户在构建[直连商户预下单](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-pas-prepay)或[服务商预下单](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-partner-pas-prepay)请求参数时，传入一个callbackUrl。在完成支付并签约后，华为支付服务器将以POST方式调用callbackUrl，将支付并签约的结果返回给商户服务器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/9hZt16nlSdKfsP6wcQpAkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/7Qd6rQJZRSuOJIiFRWrZ1A/note_3.0-zh-cn.png)       
        
         
 -          

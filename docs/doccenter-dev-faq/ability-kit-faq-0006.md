@@ -94,7 +94,7 @@ A：
 }
 ```
  
-注意：如需要监听系统缩放比例系数来修改应用内字体大小，参考：[如何获取系统缩放比例系数来修改应用内字体大小](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-custom-font-settings#section1079883442818)。
+注意：如需要监听系统缩放比例系数来修改应用内字体大小，参考：[如何获取系统缩放比例系数来修改应用内字体大小](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-custom-font-settings#如何获取系统缩放比例系数来修改应用内字体大小)。
  
 
  

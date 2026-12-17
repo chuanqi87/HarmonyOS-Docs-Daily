@@ -15,7 +15,7 @@
      
 华为支付收银台展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/wQhxnJb5S5uxZTlBf2CdiA/zh-cn_image_0000002792878210.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/oWl4r_ZmSCOs9fO3Ags-rA/zh-cn_image_0000002834466291.png)
     
     
      []()[]()     
@@ -23,7 +23,7 @@
      
 开发者通过接入Payment Kit基础支付，可以简便快捷的实现应用的支付能力。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/T_4oSZByScyEvwTOvrJgQg/zh-cn_image_0000002821838117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ySLmhwLpRhaSKsjS4Jdmgw/zh-cn_image_0000002806146538.png)
      
       
 -        
@@ -75,7 +75,7 @@ Payment Kit客户端展示支付结果页。
       
       
 -        
-商户服务端收到支付结果回调响应后，使用[SM2验签方式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)对支付结果进行验签。
+商户服务端收到支付结果回调响应后，使用[SM2验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)方式对支付结果进行验签。
       
      
     
@@ -83,7 +83,7 @@ Payment Kit客户端展示支付结果页。
      []()[]()     
 #### 接口说明
      
-接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
+接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
      
       
                
@@ -115,7 +115,7 @@ Payment Kit客户端展示支付结果页。
        
 商户服务器需要将客户端支付接口入参orderStr签名后返回给客户端。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/yIIccY-sQ3e9-61hdyJHDA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/BYuTEnesQzaSYjp79FfxLQ/note_3.0-zh-cn.png)         
          
 [orderStr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#orderstr)中sign字段签名规则是将除sign外的参数都做排序拼接后再签名（参见[签名规则](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#签名规则)），签名值赋值给sign字段。
         
@@ -225,7 +225,7 @@ struct Index {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/U2ywv6cyS-WeXm4ogryIYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/F40siCsCQIGG1KsQHTgwnA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -245,7 +245,7 @@ struct Index {
      
 支付成功后华为支付服务器会调用开发者提供的回调接口，将支付信息返回给开发者的服务器，回调详细信息按商户模式请参见[直连商户支付结果回调通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-pay-notify)或[平台类商户/服务商支付结果回调通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-agent-pay-notify)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/u_nz90mAS2CH-0sMlgmiRQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/IzSM8ctDRkqKzKp2tp9bew/note_3.0-zh-cn.png)       
        
 回调接口是开发者调用预下单时的入参字段callbackUrl。
       

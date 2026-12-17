@@ -22,7 +22,7 @@ Video组件：封装了视频播放的基础能力，需要设置数据源及基
     
 图1 播放状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/7m577IFHS32gieEig5Kcmw/zh-cn_image_0000002793037628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Er1WbMSdR1iyFY8k-LmbzQ/zh-cn_image_0000002834385741.png)
     
 状态的详细说明请参考[AVPlayerState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-t#avplayerstate9)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统较多的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源释放。
     
@@ -168,7 +168,7 @@ this.avPlayer.on('stateChange', async (state, reason) => {
     case 'idle': // 成功调用reset接口后触发该状态机上报。
       console.info(`${this.tag}: setAVPlayerCallback AVPlayer state idle called.`);
       break;
-    case 'initialized': // avplayer 设置播放源后触发该状态上报。
+    case 'initialized': // avplayer设置播放源后触发该状态上报。
       console.info(`${this.tag}: setAVPlayerCallback AVPlayer state initialized called.`);
       if (this.surfaceId) {
         this.avPlayer.surfaceId = this.surfaceId; // 设置显示画面，当播放的资源为纯音频时无需设置。
@@ -269,7 +269,7 @@ this.avPlayer.on('timeUpdate', (time: number) => {
 -        
 设置资源：设置属性url，AVPlayer进入initialized状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/IUS3HHyORMGOgDCDQH93ag/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/dELj29neTom7ujfffKpHsQ/note_3.0-zh-cn.png)         
          
 下面代码示例中的url仅作示意使用，开发者需根据实际情况，确认资源有效性并设置：
          
@@ -294,7 +294,7 @@ this.avPlayer.on('timeUpdate', (time: number) => {
        
        
 ```TypeScript
-// 更换url。
+// 更换URL。
 let url = '';
 if (this.avPlayer == null) {
     return;
@@ -396,7 +396,7 @@ if (this.avPlayer) {
 ```
        
 ```TypeScript
-// 更换url。
+// 更换URL。
 let url = '';
 if (this.avPlayer == null) {
     return;

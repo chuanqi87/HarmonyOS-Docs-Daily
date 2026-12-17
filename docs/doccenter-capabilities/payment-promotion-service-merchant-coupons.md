@@ -15,7 +15,7 @@
      
 用户在华为钱包卡包可见的商家券样式（参考下图，商家自定义）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/nERThRw9QuSegvz56p4D7A/zh-cn_image_0000002821758129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/g816QXUBSTCBdI76KlaXmA/zh-cn_image_0000002834386309.png)
     
     
      []()[]()     
@@ -129,13 +129,13 @@
      
 如果系统对商家券Code无特殊要求，则使用随机Code模式（HWPAY_MODE），华为在代发商家券时，随机生成券码给用户发券，发券成功后会回调通知本次发券所使用的券码。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/L2QOSzSMTy6D80kD7RIRbg/zh-cn_image_0000002793038192.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Z8LrZ70fQX-JmkFd-K4IEg/zh-cn_image_0000002805986620.png)
      
 券批次管理
      
       
 -        
-商户服务端调Payment Kit服务端[创建商家券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建批次。
+商户服务端调Payment Kit服务端[创建券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建批次。
       
       
 -        
@@ -143,7 +143,7 @@
       
       
 -        
-如果商户服务端没有记录批次信息，需要调用[查询商家券批次详情](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-query)接口获取批次库存信息，用于构造修改批次预算接口请求体。
+如果商户服务端没有记录批次信息，需要调用[查询券批次详情](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-query)接口获取批次库存信息，用于构造修改批次预算接口请求体。
       
       
 -        
@@ -151,7 +151,7 @@ Payment Kit服务端给商户返回批次详情信息。
       
       
 -        
-商户服务端调Payment Kit服务端[修改商家券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
+商户服务端调Payment Kit服务端[修改券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
       
       
 -        
@@ -267,13 +267,13 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
      
 如果华为商家券系统中对商家券Code有特殊要求，希望华为流量场景代发券时使用自有券码，则在创建券批次时选用MERCHANT_UPLOAD模式，并把自有券码通过[上传券预存Code](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upload)接口同步到华为商家券系统。华为商家券系统在代发商家券时，随机选取已上传的券码给用户发券，发券成功后会回调通知本次发放所使用的券码。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/8WT1AIWiRWSNO20bWCRrAg/zh-cn_image_0000002792878222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-UDlNZeoSuCVaVdZHxKq8Q/zh-cn_image_0000002834466303.png)
      
 券批次管理
      
       
 -        
-商户服务端调Payment Kit服务端[创建商家券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建批次。
+商户服务端调Payment Kit服务端[创建券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建批次。
       
       
 -        
@@ -289,7 +289,7 @@ Payment Kit服务端返回预存Code结果。
       
       
 -        
-如果商户服务端没有记录批次信息，需要调用[查询商家券批次详情](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-query)接口获取批次库存信息，用于构造修改批次预算接口请求体。
+如果商户服务端没有记录批次信息，需要调用[查询券批次详情](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-query)接口获取批次库存信息，用于构造修改批次预算接口请求体。
       
       
 -        
@@ -297,7 +297,7 @@ Payment Kit服务端给商户返回批次详情信息。
       
       
 -        
-商户服务端调Payment Kit服务端[修改商家券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
+商户服务端调Payment Kit服务端[修改券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
       
       
 -        
@@ -317,7 +317,7 @@ Payment Kit服务端返回批次预算修改结果。
       
       
 -        
-Payment Kit服务端通过[创建商家券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口设置的回调地址给商户服务端发送[发券事件回调通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-ucoup-callback-distribute)。
+Payment Kit服务端通过[创建券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口设置的回调地址给商户服务端发送[发券事件回调通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-ucoup-callback-distribute)。
       
       
 -        
@@ -355,13 +355,13 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
      
 如果系统对商家券Code有特殊要求，仅希望在华为流量场景中展示用户在自有应用中领取到的券，则使用商户平台发券和指定券Code（MERCHANT_API）模式，在调用“发放优惠券”接口时，把券码同步到华为商家券系统。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/YAMMl-WPS0SiOG5CSqZklw/zh-cn_image_0000002821838129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/WTEcct9OTBe8PVoOlj2piw/zh-cn_image_0000002806146550.png)
      
 券批次管理
      
       
 -        
-商户服务端调Payment Kit服务端[创建商家券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建批次。
+商户服务端调Payment Kit服务端[创建券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建批次。
       
       
 -        
@@ -369,7 +369,7 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
       
       
 -        
-如果商户服务端没有记录批次信息，需要调用[查询商家券批次详情](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-query)接口获取批次库存信息，用于构造修改批次预算接口请求体。
+如果商户服务端没有记录批次信息，需要调用[查询券批次详情](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-query)接口获取批次库存信息，用于构造修改批次预算接口请求体。
       
       
 -        
@@ -377,7 +377,7 @@ Payment Kit服务端给商户返回批次详情信息。
       
       
 -        
-商户服务端调Payment Kit服务端[修改商家券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
+商户服务端调Payment Kit服务端[修改券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
       
       
 -        
@@ -433,7 +433,7 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/IpoX40y7SyeEy6Q21i5n2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Cssn3RrASHaKJugXeZDqUg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -441,7 +441,7 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
         
         
 -          
-[发券事件回调通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-ucoup-callback-distribute)回调地址是开发者调用[创建商家券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口时通过notifyConfig字段设置的回调地址，接收到回调通知后商户服务端可先对返回的支付信息进行[SM2验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)处理。
+[发券事件回调通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-ucoup-callback-distribute)回调地址是开发者调用[创建券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口时通过notifyConfig字段设置的回调地址，接收到回调通知后商户服务端可先对返回的支付信息进行[SM2验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)处理。
         
        
       
@@ -453,7 +453,7 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
      
 券批次管理（服务端开发）
      
-开发者调用[创建商家券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建券批次。成功后调用[修改商家券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
+开发者调用[创建券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建券批次。成功后调用[修改券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
      
 券管理（服务端开发）
      
@@ -473,7 +473,7 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
      
 券批次管理（服务端开发）
      
-开发者调用[创建商家券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建券批次。创建券批次成功后调用[上传券预存Code](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upload)接口上传Code，券code上传成功后调用[修改商家券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
+开发者调用[创建券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建券批次。创建券批次成功后调用[上传券预存Code](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upload)接口上传Code，券code上传成功后调用[修改券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
      
 券管理（服务端开发）
      
@@ -493,7 +493,7 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
      
 券批次管理（服务端开发）
      
-开发者调用[创建商家券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建券批次，成功后调用[修改商家券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
+开发者调用[创建券批次](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-create)接口创建券批次，成功后调用[修改券批次预算](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upbudge)接口修改批次预算。
      
 券管理（服务端开发）
      
@@ -531,4 +531,4 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
      
 当开发者完成上述能力之后，可以调用以下API接口完成其他相关操作。
      
-[修改商家券批次基本信息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-update)、[使券失效](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-ucoup-deactivate)、[查询用户单张优惠券详情](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-ucoup-query-one)、[设置回调通知地址](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-callbackurl-update)、[查询回调通知地址](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-callbackurl-select)
+[修改券批次信息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-update)、[使券失效](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-ucoup-deactivate)、[查询用户单张优惠券详情](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-ucoup-query-one)、[设置回调通知地址](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-callbackurl-update)、[查询回调通知地址](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-callbackurl-select)

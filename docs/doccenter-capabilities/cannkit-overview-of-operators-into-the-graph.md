@@ -8,7 +8,7 @@
  
 算子入图的开发流程如下图所示，算子工程创建完成后，基于工程代码框架完成算子原型定义、Kernel侧算子实现、Host侧Tiling实现并完成算子入图开发，通过工程编译脚本完成算子的编译部署，之后即可基于图IR执行算子，比如单算子模型执行或者IR构图的方式调用自定义算子。该开发流程以[工程化算子开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-overview-of-engineering-operator)为基础，除了需要提供[算子实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-operator-prototype-definition)中的算子实现文件外，还需要额外交付算子入图的代码文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Je5Jb8t3TqOm1_DrzD_O0w/zh-cn_image_0000002821758325.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/lGpb6KU7TLmfc6Y5cbTQUA/zh-cn_image_0000002806146744.png)
  
 
 - 
@@ -42,6 +42,6 @@
 - 
 算子执行。基于图IR执行算子，比如单算子模型执行或者IR构图的方式调用自定义算子。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/0kvBdzHGTRGdLN8TTLVA4Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/4vLO6Wx1R5KCiLUsWcbLWA/note_3.0-zh-cn.png) 
  
 HarmonyOS Next暂不支持图编译与图执行，仅支持通过[AI框架算子适配](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-overview-of-ai-framework-operator)方式集成算子。

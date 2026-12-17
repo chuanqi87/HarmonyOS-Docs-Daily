@@ -6,7 +6,7 @@
 
 图表组件，用于呈现线形图、柱状图界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/dliBORITTYebfjukZ1eTXQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/68fkT8u1SCGNPYhjl0eYnw/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -407,7 +407,7 @@ export default {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/WZ6451PfRBmvKpYpc6ehqg/zh-cn_image_0000002793039688.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/UD3vvFSsRiG9gf2rdSIYUw/zh-cn_image_0000002834387779.png)
   
 
 - 
@@ -471,4 +471,4 @@ export default {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/4fY0XQSUTOeGscu2araRaA/zh-cn_image_0000002792879716.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/PWiTLz6PQPmzN39MAKzq9w/zh-cn_image_0000002805988088.png)

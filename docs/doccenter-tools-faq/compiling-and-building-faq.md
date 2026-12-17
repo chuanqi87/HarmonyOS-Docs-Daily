@@ -91,9 +91,6 @@
 - [编译内存不足报错排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0028)
  
  
-- [流水线搭建sdkmgr下载报错问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0029)
- 
- 
 - [项目工程Native版本配置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/compiling-and-building-faq-0030)
  
  

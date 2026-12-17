@@ -24,7 +24,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/sC05xTjiTnW8uqKjj17AVA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/OWxulMdSRZelblyGTz1s4w/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 20开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -268,7 +268,7 @@ struct Index {
      
 sendData(channelId: number, data: ArrayBuffer): Promise<void>
      
-向对端发送数据，使用Promise异步回调。适用于手机侧应用通过代理通道向穿戴设备侧应用发送指令或数据的场景，例如发送配置更新、通知消息等。必须在[openProxyChannel](#proxychannelmanageropenproxychannel)成功打开代理通道后才能调用此方法发送数据。当代理通道处于不可用状态（如[ChannelState](#channelstate).CHANNEL_WAIT_RESUME、CHANNEL_EXCEPTION_SOFTWARE_FAILED、CHANNEL_BR_NO_PAIRED）时，调用此方法将失败，建议订阅[on('channelStateChange')](#proxychannelmanageronchannelstatechange)事件监测通道状态，在通道不可用时暂停数据发送，通道恢复后继续发送。数据通过已建立的代理通道经蓝牙BR链路传输至对端设备，数据长度最大为4096字节，超出将返回错误码32390103。
+向对端发送数据，使用Promise异步回调。适用于手机侧应用通过代理通道向穿戴设备侧应用发送指令或数据的场景，例如发送配置更新、通知消息等。必须在[openProxyChannel](#proxychannelmanageropenproxychannel)成功打开代理通道后才能调用此方法发送数据。当代理通道处于不可用状态（如[ChannelState](#channelstate).CHANNEL_WAIT_RESUME、CHANNEL_EXCEPTION_SOFTWARE_FAILED、CHANNEL_BR_NO_PAIRED）时，调用此方法将失败，建议订阅[on('channelStateChange')](#proxychannelmanageronchannelstatechange)事件监测通道状态，在通道不可用时暂停数据发送，通道恢复后继续发送。数据通过已建立的代理通道经蓝牙BR链路传输至对端设备，数据长度最大为4194304字节，超出将返回错误码32390103。
      
 需要权限：ohos.permission.ACCESS_BLUETOOTH
      
@@ -286,7 +286,7 @@ sendData(channelId: number, data: ArrayBuffer): Promise<void>
                       
           | channelId          | number          | 是          | 打开代理通道时获取的channelId，取值范围为1~2147483647。使用无效或已关闭的channelId将返回错误码32390004，超出取值范围时返回错误码32390006。channelId仅在代理通道可用时生效，通道关闭或断连后将不可用。        
         
-          | data          | ArrayBuffer          | 是          | 向对端发送的二进制数据，数据格式由应用层自定义，最大长度为4096字节。超出长度限制时返回错误码32390103。        
+          | data          | ArrayBuffer          | 是          | 向对端发送的二进制数据，数据格式由应用层自定义，最大长度为4194304字节。超出长度限制时返回错误码32390103。        
              
      
      
@@ -689,7 +689,7 @@ struct Index {
                       
           | channelId          | number          | 否          | 否          | 代理通道的channelId，取值范围为1~2147483647。        
         
-          | data          | ArrayBuffer          | 否          | 否          | 接收到的字节数据，长度最大为4096字节。        
+          | data          | ArrayBuffer          | 否          | 否          | 接收到的字节数据，长度最大为4194304字节。        
              
      
     

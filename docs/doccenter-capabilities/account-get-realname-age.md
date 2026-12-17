@@ -9,7 +9,7 @@
      
 当应用需要获取用户实名年龄段信息时，可使用Account Kit的年龄段授权能力。用户授权后，应用可快速获取实名年龄段信息。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/HkktuwXZQ3KvLK8s4xM3Aw/zh-cn_image_0000002792877862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Xn7cO6X6TTa3wK3IfCBzWw/zh-cn_image_0000002834465941.png)
     
     
      []()[]()     
@@ -21,7 +21,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Rox5uCSqQ1aFh9WvGctkgQ/zh-cn_image_0000002821837769.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/NdhRVf0aRN2Eo4ahnDft6g/zh-cn_image_0000002806146190.png)
      
 流程说明：
      
@@ -53,7 +53,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/F93Gy5bNSw28BWNe6cjqbQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/9qSDyc24T-e7Bkw5K8xF-g/caution_3.0-zh-cn.png)       
        
 上述接口需在页面或自定义组件生命周期内调用。
       
@@ -196,7 +196,7 @@ Access Token过期处理
        
 由于Access Token的有效期仅为60分钟，当Access Token失效或者即将失效时（可通过[REST API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-user-info-get-nickname-and-avatar#错误码)判断），可以使用Refresh Token（有效期180天）通过[刷新用户级凭证接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-refresh-token#接口原型)向华为账号服务器请求获取新的Access Token。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/4hlfrHnyTGSbruZdryeScA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/EzbOiLSiQtWXkLR9-VJzww/note_3.0-zh-cn.png)         
          
           
 -            

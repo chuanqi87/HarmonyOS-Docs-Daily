@@ -7,11 +7,11 @@
      []()[]()     
 #### 接口介绍
      
-开发者可以查阅API文档，获取关键资产删除接口的详细说明：异步接口[remove(query: AssetMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetremove)、同步接口[removeSync(query: AssetMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetremovesync12)。
+开发者可以查阅API文档，获取关键资产删除接口的详细说明：异步接口[remove()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetremove)、同步接口[removeSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetremovesync12)。
      
 在删除关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/XueutX01ST6WGMD_QjbY0w/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Hk5tXUDgQpOFb3pFvXFUhw/caution_3.0-zh-cn.png)       
        
 下表中“ALIAS”和名称包含“DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
       
@@ -99,7 +99,7 @@
      []()[]()     
 #### 代码示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/KJSzGHVPQkitH3xtgQK3mQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/IGISrWyjTja8oTs-eNFnhg/note_3.0-zh-cn.png)       
        
 本模块提供了异步和同步两套接口，以下为异步接口的使用示例，同步接口详见[@ohos.security.asset (关键资产存储服务)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset)。
        

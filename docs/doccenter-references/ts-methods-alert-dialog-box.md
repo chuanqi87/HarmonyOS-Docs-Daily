@@ -6,7 +6,7 @@
     
 显示警告弹窗组件，可设置文本内容与响应回调。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/bR-Gzn0WSD6RmHkbt38_Pw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/z8QY_8IATXOdTJhqTKQWYA/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
       
@@ -627,7 +627,7 @@ confirm参数优先级：fontColor、backgroundColor > style > defaultFocus
      
 警告弹窗中按钮的样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/h-6WOo3_Tuq3-M7wbsosiw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/12DY3TRSRWi7Zo0POvBTuQ/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -791,7 +791,7 @@ Rectangle是各种Dialog中maskRect参数的类型。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/C_M0neD_Sp62Bg1VgEF9Rg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/VVn0JAFVRf6Z2R4WyfhikA/note_3.0-zh-cn.png)       
        
 x和y可以设置正负值百分比。当x设置为'100%'时表示遮罩层区域往右偏移窗口本身宽度大小，当x设置为'-100%'时表示遮罩层区域往左偏移窗口本身宽度大小。当y设置为'100%'时表示遮罩层区域往下偏移窗口本身高度大小，当y设置为'-100%'时表示遮罩层区域往上偏移窗口本身高度大小。
        
@@ -863,7 +863,7 @@ static show(value: AlertDialogParamWithConfirm | AlertDialogParamWithButtons | A
      
 定义警告弹窗并弹出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/LYt1-hFFRqW4NcdUfe6pdw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/qUISrEFsS4OfCEgPL7G6ZA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 18开始废弃，建议使用[showAlertDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#showalertdialog)替代。showAlertDialog需先获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例后再进行调用。
        
@@ -889,7 +889,7 @@ static show(value: AlertDialogParamWithConfirm | AlertDialogParamWithButtons | A
      []()[]()     
 #### 示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8RuoalvvQT2SQ03PsRXaXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/EEqBTB08T_20J3BXWdPVlw/note_3.0-zh-cn.png)       
        
 直接使用AlertDialog可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[showAlertDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#showalertdialog)调用绑定实例的AlertDialog.show()。
       
@@ -1039,7 +1039,7 @@ struct AlertDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/XESktIAXTeKiBz5-V1YIhA/zh-cn_image_0000002821759203.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/vaO4jE0UT_6d4g5J7gIzXw/zh-cn_image_0000002806147614.gif)
     
     
      []()[]()     
@@ -1111,7 +1111,7 @@ struct AlertDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/5b4hSd6DQ0OT-2zJFUoC2g/zh-cn_image_0000002793039268.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/hLZOdoWEQ16du3nMHxDvcQ/zh-cn_image_0000002834387371.jpg)
     
     
      []()[]()     
@@ -1160,7 +1160,7 @@ struct AlertDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/0nKpCncpRMWxGDvmYahAQQ/zh-cn_image_0000002792879298.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/6BEfKjirR9GsETLLdglhOw/zh-cn_image_0000002805987682.gif)
     
     
      []()[]()     
@@ -1227,7 +1227,7 @@ struct AlertDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/6TDvEByKSc2ZAj40jDbcQg/zh-cn_image_0000002821839205.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/7Sy_dYiET8afIXdAE6gm0w/zh-cn_image_0000002834467371.gif)
     
     
      []()[]()     
@@ -1281,7 +1281,7 @@ struct AlertDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/t7g1Ki9UQ-q2fXq0GqzlZg/zh-cn_image_0000002821759205.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/b6VY1aT0R9uoBvRZKPgW7A/zh-cn_image_0000002806147616.gif)
     
     
      []()[]()     
@@ -1339,7 +1339,7 @@ struct AlertDialogLifecycleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/uwdNti8uRe-AN5FanDxemw/zh-cn_image_0000002793039270.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/1rSJPgUuQ8-sEvYo9VJ3Sg/zh-cn_image_0000002834387373.gif)
     
     
      []()[]()     
@@ -1392,7 +1392,7 @@ struct AlertDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/AJKIXsd6SZi3DhpPYfjNhQ/zh-cn_image_0000002792879300.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/6eKyK8jeTCaDHY9kRK86mg/zh-cn_image_0000002805987684.png)
     
     
      []()[]()     
@@ -1446,7 +1446,7 @@ struct AlertDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/cLxgeqlTSqa3DC38omCcRw/zh-cn_image_0000002821839207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/gpI_Tq9_T6iuqu9q2gXhqg/zh-cn_image_0000002834467373.png)
     
     
      []()[]()     
@@ -1501,8 +1501,8 @@ struct AlertDialogExample {
      
 未设置系统材质时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/EN22EhlfTAioYueBwIuazA/zh-cn_image_0000002821759207.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/uiBadpreTdaNBoeIFAHBZA/zh-cn_image_0000002806147618.gif)
      
 设置系统材质后：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/qttaV9tSToiTWREHwNruwA/zh-cn_image_0000002793039272.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Flkpfnf5TjSVne7mVz4ZHw/zh-cn_image_0000002834387375.gif)

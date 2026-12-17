@@ -31,7 +31,7 @@
 -        
 导入Network Boost Kit模块。
        
-```typescript
+```TypeScript
 import { netHandover } from '@kit.NetworkBoostKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -40,7 +40,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 获取多网配额。
        
-```typescript
+```TypeScript
 try {
   let multiquota : netHandover.MultiPathQuota = netHandover.getMultiPathQuotaStats();
   // 已使用配额次数
@@ -51,7 +51,9 @@ try {
   console.info('getMultiPathQuotaStats multiPathQuota.remaining.count is:' + multiquota.remaining.count)
   // 剩余配额时间，单位为秒
   console.info('getMultiPathQuotaStats multiPathQuota.remaining.duration is:' + multiquota.remaining.duration)
+  // ...
 } catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```

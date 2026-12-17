@@ -15,7 +15,7 @@
      
 扫码授权登录的整体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/vX1JbHGrRNaIv80DXh54tw/zh-cn_image_0000002793037826.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/4Q-VhtDLSXicEP6Nt4zPmQ/zh-cn_image_0000002805986252.png)
     
     
      []()[]()     
@@ -128,7 +128,7 @@ https://oauth-login1.cloud.huawei.com/oauth2/v3/device?user_code=<user_code>
      
 应用可以通过[QRCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-qrcode)来生成二维码并在应用内展示，等待用户扫码。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/CgXEpx1LQnW-_pnnh36uBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/8rbeoL82RlKwD4g2tgTjnQ/note_3.0-zh-cn.png)       
        
 [获取二维码信息接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-authorize-qrcode-info#接口原型)返回的user_code存在有效期（以接口响应结果中的scan_expire_in字段实际值为准），如果用户未在此时间内扫码，需要重新调用[获取二维码信息接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-authorize-qrcode-info#接口原型)生成新的二维码。
       
@@ -186,7 +186,7 @@ Content-Type: application/json;charset=utf-8
      
 请求参数、响应参数及错误码等信息详见[扫码授权登录-获取用户级凭证接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-user-token-for-qrcode#接口原型)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/NY_RFVvxRAOnmMZ55ZB03Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gegkL5yoQ3SvArXpYIhUhg/note_3.0-zh-cn.png)       
        
 [获取二维码信息接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-authorize-qrcode-info#接口原型)返回的device_code存在有效期（以接口响应结果中的expire_in字段实际值为准），超时后需要重新调用[获取二维码信息接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-authorize-qrcode-info#接口原型)生成新的二维码。
        
@@ -208,6 +208,6 @@ Content-Type: application/json;charset=utf-8
 - 应用对用户标识UnionID/OpenID、业务登录凭证SessionId信息进行安全认证后完成扫码授权登录。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/fqpINCBdQH6qiscki0YMWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/SBj05gQeQYWb3D3rkDyAUw/note_3.0-zh-cn.png)       
        
 若Access Token过期，可以使用Refresh Token调用[刷新用户级凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-refresh-token)获取新的Access Token。

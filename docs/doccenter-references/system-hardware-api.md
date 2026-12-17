@@ -7,6 +7,9 @@
  
  
  
+- [Car Kit（车服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/car-api)
+ 
+ 
 - [Driver Development Kit（驱动开发服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/driver-development-api)
  
  

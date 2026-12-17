@@ -1,9 +1,9 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-latency-optimization-cases)
 
 []()[]()  
-# 应用时延优化 
+# 应用时延优化
  
-
+ 
 []()[]()
 #### 应用时延概述
 
@@ -12,16 +12,18 @@
 在一定时延水平以上，时延越短越好，当时延小于一定水平后，用户的流畅体验不再继续提升。建议应用或元服务内点击操作响应时延应≤100ms，应用或元服务内点击操作完成时延≤900ms，更多体验建议，请参考指南[应用性能体验建议](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/performance-experience-suggestions)。本文将给出时延问题常见优化方案。
  
 图1 点击完成起止点示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/SUoll0SOStWPKnvCzXayNQ/zh-cn_image_0000002229337521.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/6RlTze0IS1qQFygPlkpXyw/zh-cn_image_0000002835942465.png)
  
 图2 页面转场过程解析
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/X-dm1YSjQWmLDvAeTs0Raw/zh-cn_image_0000002229452017.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/TE6yVrqXQDGzn9cZglvtYw/zh-cn_image_0000002807502472.png)
  
+  
 []()[]()
 #### 常见时延问题优化方案
 
- 
+  
 []()[]()
 #### [h2]UI优化
 
@@ -33,114 +35,81 @@
  
 图3 留言箱列表界面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ywSlPXanR4yY99CgRrbHaA/zh-cn_image_0000002229337533.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/FDvuyoxiT3W3Az2tiH8aeQ/zh-cn_image_0000002807782464.png)
  
 分解关系结构后，单个子项界面由6个构成元素组成，元素排列以线性风格为主，使用的组件包括Image、Badge和Text。
  
 图4 单个ListItem界面示意
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/SVZvngQJRr2kMTVQKwv0ig/zh-cn_image_0000002193852136.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/3R_9f1lpTVyWDzaf7wNHQg/zh-cn_image_0000002835662465.png)
  
 具体实现
  
 
-- 熟悉弹性布局的开发者，得到需求后会第一时间使用Flex容器实现。界面主体呈线性结构，使用Flex作为包裹父容器，依次将横向纵向的元素添加进去，并设置其样式属性。通过DevEco Studio内置ArkUI Inspector工具，得到布局代码对应的视图树。实现结果从根节点到元素叶子节点最深处有6层，组件数目为15。这种实现方式，由于Flex容器默认情况下存在shrink等行为，绘制时会二次布局，造成页面渲染上的性能劣化。
+- 
+熟悉弹性布局的开发者，得到需求后会第一时间使用Flex容器实现。界面主体呈线性结构，使用Flex作为包裹父容器，依次将横向纵向的元素添加进去，并设置其样式属性。通过DevEco Studio内置ArkUI Inspector工具，得到布局代码对应的视图树。实现结果从根节点到元素叶子节点最深处有6层，组件数目为15。这种实现方式，由于Flex容器默认情况下存在shrink等行为，绘制时会二次布局，造成页面渲染上的性能劣化。
+  
 
-- 接下来采用相对布局优化实现。先将左侧头像添加到容器中，然后锚定其位置，逐一在右侧添加其他元素。实现结果使用工具观察，发现层级相对减少，最终实现的层级是3层。同时，借助相对布局，子元素结构扁平化，容器也相对减少，进一步优化了页面的构建渲染时间。
+- 
+接下来采用相对布局优化实现。先将左侧头像添加到容器中，然后锚定其位置，逐一在右侧添加其他元素。实现结果使用工具观察，发现层级相对减少，最终实现的层级是3层。同时，借助相对布局，子元素结构扁平化，容器也相对减少，进一步优化了页面的构建渲染时间。
+  
 
  
 图5 Flex布局下的界面层级关系
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/mSZ02K2oRpudnmvivNt3sQ/zh-cn_image_0000002229452013.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/NscgijQgQn2iaQHxZTMutA/zh-cn_image_0000002835942467.png)
  
 图6 相对布局下的界面层级关系
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/t__TQBQvTEaaR3m1dqc9Ig/zh-cn_image_0000002229452029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/DPmX7IRbTtanGagCwUCRdw/zh-cn_image_0000002807502474.png)
  
 统计分析
  
 在不同布局下，相同界面效果所需的组件数和嵌套层数不同。对本案例场景下的留言箱进行拆分，可以得到以下数目对比：
+ 
+表1 不同布局下的数目对比
   
 
-表1 不同布局下的数目对比
- |     | 
-组件数目
-   | 
-嵌套数目
+
+ |    | 组件数目  | 嵌套数目 
   
-  
- | 
-Flex实现方式
-   | 
-15
-   | 
-6
-  
+ | Flex实现方式  | 15  | 6 
  
- | 
-相对布局实现方式
-   | 
-9
-   | 
-3
-  
+ | 相对布局实现方式  | 9  | 3 
   
  
  
 使用相同数据测试，记录从上一页面点击启动到留言箱列表渲染的响应时延，对比结果如下表：
+ 
+表2 不同布局下的列表界面响应时长
   
 
-表2 不同布局下的列表界面响应时长
- |     | 
-256条数据
-   | 
-512条数据
-   | 
-1024条数据
+
+ |    | 256条数据  | 512条数据  | 1024条数据 
   
-  
- | 
-Flex实现方式
-   | 
-308ms
-   | 
-570ms
-   | 
-1096ms
-  
+ | Flex实现方式  | 308ms  | 570ms  | 1096ms 
  
- | 
-相对布局实现方式
-   | 
-249ms
-   | 
-499ms
-   | 
-986ms
-  
+ | 相对布局实现方式  | 249ms  | 499ms  | 986ms 
  
- | 
-优化百分比
-   | 
-19.2%
-   | 
-12.5%
-   | 
-10.0%
-  
+ | 优化百分比  | 19.2%  | 12.5%  | 10.0% 
   
  
  
 从最后统计的数据来看：
  
 
-- 形态单一的案例中，响应时长降低50ms以上，优化比提升10%以上。减少组件渲染数目和布局嵌套层级，有助于提升应用UI的绘制性能，减少响应时延。
+- 
+形态单一的案例中，响应时长降低50ms以上，优化比提升10%以上。减少组件渲染数目和布局嵌套层级，有助于提升应用UI的绘制性能，减少响应时延。
+  
 
-- 随着加载数据量的提升，优化时长占比下降。列表在加载大量数据时，存在其他性能瓶颈，需要结合更多优化方法提升性能表现。
+- 
+随着加载数据量的提升，优化时长占比下降。列表在加载大量数据时，存在其他性能瓶颈，需要结合更多优化方法提升性能表现。
+  
 
  
 在实际开发中，简化布局结构和精简相关元素（包括绘制的子元素及其父容器）可以提升UI的响应速度。
  
- 
+  
 []()[]()
 #### [h2]并发优化
 
@@ -156,13 +125,11 @@ Flex实现方式
  
 地区数据的加载和排序都会消耗性能，可以使用并发机制来优化。
  
-
- 
 代码实现
  
 在目标页面的aboutToAppear()中，使用TaskPool启动子线程加载城市数据，实现并发：
  
-```screen
+```typescript
 @Concurrent
 function computeTask(): string[] {
   let array: string[] = []
@@ -204,42 +171,16 @@ struct CityList {
 统计分析
  
 使用Profiler Time工具，分别测试不同数量级别下的响应时长，得到结果如下：
+ 
+表3 不同数据量的响应时长
   
 
-表3 不同数据量的响应时长
- |     | 
-500条数据
-   | 
-1000条数据
-   | 
-2000条数据
-   | 
-4000条数据
+
+ |    | 500条数据  | 1000条数据  | 2000条数据  | 4000条数据 
   
-  
- | 
-串行
-   | 
-49ms
-   | 
-94ms
-   | 
-296ms
-   | 
-780ms
-  
+ | 串行  | 49ms  | 94ms  | 296ms  | 780ms 
  
- | 
-并发
-   | 
-48ms
-   | 
-86ms
-   | 
-140ms
-   | 
-172ms
-  
+ | 并发  | 48ms  | 86ms  | 140ms  | 172ms 
   
  
  
@@ -247,7 +188,7 @@ struct CityList {
  
 采用并发异步加载的优势在于，UI主线程可以快速拉起目标列表页面，同时触发异步加载和排序的逻辑线程。待结果返回后，再刷新列表，从而提升整体响应速度。
  
- 
+  
 []()[]()
 #### [h2]减少调用数据库API次数
 
@@ -257,7 +198,7 @@ struct CityList {
  
 修改前代码：
  
-```screen
+```typescript
 for (let i = 0; i < count; i++) {
   let tmp: AccountData = {
     id: 0,
@@ -278,7 +219,7 @@ for (let i = 0; i < count; i++) {
  
 修改后代码：
  
-```screen
+```typescript
 const idIndex = resultSet.getColumnIndex("id");
 const accountTypeIndex = resultSet.getColumnIndex("accountType");
 const typeTextIndex = resultSet.getColumnIndex("typeText");
@@ -302,36 +243,16 @@ for (let i = 0; i < count; i++) {
 统计分析
  
 使用Profiler Time工具，分别测试不同数量下的响应时长，得到结果如下：
+ 
+表4 不同数据量的响应时长
   
 
-表4 不同数据量的响应时长
- |     | 
-50条数据
-   | 
-500条数据
-   | 
-5000条数据
+
+ |    | 50条数据  | 500条数据  | 5000条数据 
   
-  
- | 
-修改前
-   | 
-72ms
-   | 
-97ms
-   | 
-157ms
-  
+ | 修改前  | 72ms  | 97ms  | 157ms 
  
- | 
-修改后
-   | 
-72ms
-   | 
-92ms
-   | 
-110ms
-  
+ | 修改后  | 72ms  | 92ms  | 110ms 
   
  
  
@@ -339,7 +260,7 @@ for (let i = 0; i < count; i++) {
  
 在数据条目数量较少时，API调用对应用响应的影响很小。随着使用时间的增加，数据量逐渐增大，API的高频调用将直接影响程序的性能。
  
- 
+  
 []()[]()
 #### [h2]延迟执行资源释放操作
 
@@ -379,7 +300,7 @@ let previewOutput: camera.PhotoOutput;
  
 启动setTimeout异步延迟操作，在200毫秒后调用release释放并关闭相机。通过“停止拍摄进程>并发执行：暂停并释放相机会话>关闭和释放预览及拍照的输入输出对象>清空相机管理对象”的过程，确保应用程序在不再使用相机时能够有效管理并回收所有相机资源。移除await关键字应用于相机资源释放操作，允许异步并发执行，减少主线程阻塞，提升应用性能和响应速度。
  
-```screen
+```typescript
 let cameraOutput: camera.PreviewOutput;
 let cameraInput: camera.CameraInput;
 let captureSession: camera.PhotoSession;
@@ -410,39 +331,23 @@ let previewOutput: camera.PhotoOutput;
   }
 ```
  
- 
 性能比对
+ 
+表5 不同释放逻辑下的耗时
   
 
-表5 不同释放逻辑下的耗时
- | 
-操作逻辑
-   | 
-trace图识别耗时
-   | 
-备注
+
+ | 操作逻辑  | trace图识别耗时  | 备注 
   
-  
- | 
-直接关闭与释放（修改前）
-   | 
-457.5ms
-   | 
-在onPageHide中直接执行相机关闭与释放操作
-  
+ | 直接关闭与释放（修改前）  | 457.5ms  | 在onPageHide中直接执行相机关闭与释放操作 
  
- | 
-延时关闭与释放（修改后）
-   | 
-85.6ms
-   | 
-在onPageHide中使用setTimeout延迟200ms后执行关闭与释放操作
-  
+ | 延时关闭与释放（修改后）  | 85.6ms  | 在onPageHide中使用setTimeout延迟200ms后执行关闭与释放操作 
   
  
  
 两组数据显示，合理运用延时策略能够显著提高函数执行效率，是优化相机资源管理和关闭操作性能的有效方法，有助于提升整体用户体验。
  
+  
 []()[]()
 #### [h2]减小拖动识别距离
 
@@ -501,14 +406,13 @@ struct PanGestureExample {
 }
 ```
  
- 
 利用Profiler工具分析得到的trace图，重点关注两个trace标签：DispatchTouchEvent表示点击事件，PanGesture表示事件响应。追踪流程从应用侧的DispatchTouchEvent（type=0，表示手指接触屏幕）标签开始，到PanGesture（事件响应）的变化，整个过程耗时145.1毫秒。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/pG_TjHw2QyqL3M_GjxwVzA/zh-cn_image_0000002229337529.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4BLPGa-wRsywO9zo6WFCEg/zh-cn_image_0000002807782466.png)
  
 日志关注从应用接收TouchDown事件到pan识别的耗时，该过程耗时127ms。注：日志信息和trace图非同一时间获取，性能数据存在差异，提供的数值仅供参考。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/gGZNGDCRSUOsh9t_izp1qA/zh-cn_image_0000002229452021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/FwIBhberTyCEeE42OPaJ7w/zh-cn_image_0000002835662467.png)
  
 针对该组件，其拖动手势识别距离可以调整到更合适的数值，这里优化后，指定触发拖动手势事件的最小拖动距离为4vp，代码如下：
  
@@ -521,50 +425,29 @@ Button('修改PanGesture触发条件')
  
 同样采用Profiler工具分析trace图，得到对应耗时38.4ms
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/a_OHIwDySoKFPKpW9YU8LQ/zh-cn_image_0000002194011720.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/-VsblC6_TgyTP_R0lKaqoQ/zh-cn_image_0000002835942469.png)
  
 对应日志过程耗时42ms。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/U5YL3RPYQXS7IW787Ho1UQ/zh-cn_image_0000002229452025.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/71ODtAYiSjqI7mDZ-IOYBw/zh-cn_image_0000002807502476.png)
  
 性能比对
+ 
+表6 不同拖动识别距离下的耗时
   
 
-表6 不同拖动识别距离下的耗时
- | 
-拖动距离设置
-   | 
-trace图识别耗时
-   | 
-日志识别耗时
-   | 
-备注
+
+ | 拖动距离设置  | trace图识别耗时  | 日志识别耗时  | 备注 
   
-  
- | 
-最小拖动距离100vp（修改前）
-   | 
-145.1ms
-   | 
-127ms
-   | 
-最小拖动距离过大可能导致滑动脱手和响应时延慢等问题，从而导致性能劣化
-  
+ | 最小拖动距离100vp（修改前）  | 145.1ms  | 127ms  | 最小拖动距离过大可能导致滑动脱手和响应时延慢等问题，从而导致性能劣化 
  
- | 
-最小拖动距离4vp（修改后）
-   | 
-38.4ms
-   | 
-42ms
-   | 
-设置合理的拖动距离可以优化性能
-  
+ | 最小拖动距离4vp（修改后）  | 38.4ms  | 42ms  | 设置合理的拖动距离可以优化性能 
   
  
  
 两组数据对比显示，适当减小拖动距离可显著提升执行效率，有效优化响应时延，从而显著改善整体用户体验。本案例通过设置较大和较小的拖动距离进行对比得出结论。设置过小的拖动距离容易导致误触等问题，建议开发者根据具体应用场景进行合理设置。
  
+  
 []()[]()
 #### [h2]转场动画场景案例
 
@@ -573,29 +456,39 @@ trace图识别耗时
 该示例场景：从留言箱的列表项点击后，执行切换进入个人页。在这一过程中，使用了三个动画组成其完整过程：
  
 
-- 在整体界面的切换过程，使用系统平台的转场动画，两个界面通过横向滑动完成切换。
+- 
+在整体界面的切换过程，使用系统平台的转场动画，两个界面通过横向滑动完成切换。
+  
 
-- 转场动画中添加头像移动缩放的共享元素动画，体现响应元素的切换。
+- 
+转场动画中添加头像移动缩放的共享元素动画，体现响应元素的切换。
+  
 
-- 在个人页列表加载前，添加了列表轮廓的骨架图闪烁动画，让用户感知新页面的加载动态。
+- 
+在个人页列表加载前，添加了列表轮廓的骨架图闪烁动画，让用户感知新页面的加载动态。
+  
 
  
 图7 场景实例图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/gRJZo_OGRnSczgQPMppP7g/zh-cn_image_0000002193852132.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/YsU2DabqTvG8c4itgC6FTQ/zh-cn_image_0000002807782468.png)
  
 具体实现
  
 用router+sharedTransition+animateTo()的组合实现，具体操作思路如下：
  
 
-- 在两个页面中设置pageTransition()转场动画参数，然后在列表页头像的点击事件中添加router跳转，实现列表页到个人页的转场动画效果。
+- 
+在两个页面中设置pageTransition()转场动画参数，然后在列表页头像的点击事件中添加router跳转，实现列表页到个人页的转场动画效果。
+  
 
-- 在两个页面的头像组件Image中添加属性sharedTransition，并赋予相同的id以进行唯一匹配。同时，添加共享元素动画的时间等相关参数，实现头像从列表页向个人页移动的动画效果。
+- 
+在两个页面的头像组件Image中添加属性sharedTransition，并赋予相同的id以进行唯一匹配。同时，添加共享元素动画的时间等相关参数，实现头像从列表页向个人页移动的动画效果。
+  
 
-- 根据个人页内容的版面样式，实现一个骨架图组件，并使用animateTo()添加反复渐显渐隐的动画行为。在个人页组件onAppear()时呈现该动画，具体内容刷新后隐藏动画元素。
+- 
+根据个人页内容的版面样式，实现一个骨架图组件，并使用animateTo()添加反复渐显渐隐的动画行为。在个人页组件onAppear()时呈现该动画，具体内容刷新后隐藏动画元素。
+  
 
  
 关键代码
@@ -622,7 +515,6 @@ Image(this.itemData.avatar)
   .borderRadius(8)
   .sharedTransition('sharedImage' + this.itemData.id, { duration: 500, curve: Curve.FastOutSlowIn, delay: 0 })
 ```
- 
  
 个人页中共享元素动画设置：
  
@@ -679,6 +571,7 @@ build() {
 }
 ```
  
+  
 []()[]()
 #### [h2]动画时延场景案例
 
@@ -687,11 +580,17 @@ build() {
 常见的页面转场动画时长参数有：
  
 
-- [Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)组件设置TabContent切换动画时长，即[animationDuration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#animationduration)属性。
+- 
+[Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)组件设置TabContent切换动画时长，即[animationDuration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#animationduration)属性。
+  
 
-- [Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)组件设置子组件切换动画时长，即[duration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#duration)属性。
+- 
+[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)组件设置子组件切换动画时长，即[duration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#duration)属性。
+  
 
-- 页面间转场（[pageTransition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-page-transition-animation)）设置转场动画时长，即[PageTransitionOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-page-transition-animation#pagetransitionoptions对象说明)对象中的duration字段。
+- 
+（[页面间转场 (pageTransition)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-page-transition-animation)）设置转场动画时长，即[PageTransitionOptions对象说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-page-transition-animation#pagetransitionoptions对象说明)对象中的duration字段。
+  
 
  
 使用Tabs组件进行页面切换时，当不设置BottomTabBarStyle时默认[animationDuration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#animationduration)属性有300ms的动画时长，当该属性值设置过长时会导致完成时延变大。接下来将该属性值分别设置为100ms与1000ms来探究animationDuration属性对完成时延的影响。
@@ -761,9 +660,10 @@ struct TabsPositiveExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/azgabT9MReigSjQXnxPyzQ/zh-cn_image_0000002229337537.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Lu9XSlyYQc2X1B0sRETnCg/zh-cn_image_0000002835662469.png)
  
 实验二：设置animationDuration为1000ms
+ 
 ```typescript
 @Entry
 @Component
@@ -791,44 +691,27 @@ struct TabsNegativeExample {
 }
 ```
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Anz666k7R6e1aw153wXXTQ/zh-cn_image_0000002835942471.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/w7j41ZX6QjqcDhy66wELGw/zh-cn_image_0000002229337525.png)
-  
-
 表7 运行效果图
- | 
-设置animationDuration为100ms
-   | 
-设置animationDuration为1000ms
-  
-  
- | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/_tieyBOsSR2NZwq4pBSvbw/zh-cn_image_0000002229452033.gif)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/JKZqxkxqS82QXHK7O2Ijqw/zh-cn_image_0000002194011716.gif)
-  
-  
- 
   
 
-表8 animationDuration属性值对比
- | 
-animationDuration属性值
-   | 
-完成时延
+
+ | 设置animationDuration为100ms  | 设置animationDuration为1000ms 
   
-  
- | 
-100ms
-   | 
-99ms39μs
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/4FyQbIP7QR-bj8iag8vkhQ/zh-cn_image_0000002807502478.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/jj0_r-g1TiugLtYaI_AqwA/zh-cn_image_0000002807782470.gif) 
   
  
- | 
-1000ms
-   | 
-1s7ms693μs
+ 
+表8 animationDuration属性值对比
   
+
+
+ | animationDuration属性值  | 完成时延 
+  
+ | 100ms  | 99ms39μs 
+ 
+ | 1000ms  | 1s7ms693μs 
   
  
  

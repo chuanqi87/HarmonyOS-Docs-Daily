@@ -30,7 +30,7 @@
 - 
 申请对应权限，请见[申请账号权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-config-permissions)章节。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/IJqXJiJvQuqtzmp-DgY89g/zh-cn_image_0000002792877844.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/sw-XE0cGQ_Wy6FeJMXwzLQ/zh-cn_image_0000002805986240.png)
   
 
 - 
@@ -38,11 +38,11 @@
  
 图1 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/kxmaFEkQQAOO5ZdvUv1Trg/zh-cn_image_0000002821757753.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/l6VE664tROifVqEOnCqvUQ/zh-cn_image_0000002806146170.png)
   
 图2 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/orH2M2M5QXOf1dY-j0JmQg/zh-cn_image_0000002793037816.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/t1_MnW8pQ7CY3v2PjRcw3g/zh-cn_image_0000002834385929.png)
   
 
 - 

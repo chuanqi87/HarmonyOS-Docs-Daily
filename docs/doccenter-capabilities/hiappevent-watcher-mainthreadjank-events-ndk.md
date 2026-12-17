@@ -67,10 +67,7 @@ entry:
 -        
 编辑工程中的“entry > src > main > cpp > CMakeLists.txt”文件，添加源文件及动态库。
        
-```cmake
-add_library(entry SHARED napi_init.cpp)
-# 新增动态库依赖libhiappevent_ndk.z.so和libhilog_ndk.z.so(日志输出)
-target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libhiappevent_ndk.z.so)
+```Text
 set(GZ_FILE "${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/jsoncpp/src/jsoncpp-1.9.6.tar.gz")
 set(DEST_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../../../build")
 # 检查是否存在entry/build目录
@@ -79,6 +76,9 @@ execute_process(COMMAND ${CMAKE_COMMAND} -E make_directory ${DEST_DIR})
 execute_process(COMMAND tar -xzf ${GZ_FILE} -C ${DEST_DIR}
     WORKING_DIRECTORY ${DEST_DIR})
 
+add_library(entry SHARED napi_init.cpp)
+# 新增动态库依赖libhiappevent_ndk.z.so和libhilog_ndk.z.so(日志输出)
+target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libhiappevent_ndk.z.so)
 # 新增三方库依赖libjsoncpp.so(解析订阅事件中的json字符串)
 target_link_libraries(entry PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/jsoncpp/${OHOS_ARCH}/lib/libjsoncpp.so)
 target_include_directories(entry PRIVATE ${DEST_DIR}/jsoncpp-1.9.6/include/json)
@@ -181,8 +181,17 @@ static napi_value RegisterMainThreadJankWatcher(napi_env env, napi_callback_info
 编辑工程中的“entry > src > main > cpp > napi_init.cpp”文件，将RegisterMainThreadJankWatcher注册为ArkTS接口：
        
 ```
-{ "RegisterMainThreadJankWatcher", nullptr, RegisterMainThreadJankWatcher, nullptr, nullptr, nullptr,
-    napi_default, nullptr },
+static napi_value Init(napi_env env, napi_value exports)
+{
+    napi_property_descriptor desc[] = {
+        // ...
+        { "RegisterMainThreadJankWatcher", nullptr, RegisterMainThreadJankWatcher, nullptr, nullptr, nullptr,
+            napi_default, nullptr },
+        // ...
+    };
+    napi_define_properties(env, exports, sizeof(desc) / sizeof(desc[0]), desc);
+    return exports;
+}
 ```
        
 编辑工程中的“entry > src > main > cpp > types > libentry > Index.d.ts”文件，定义ArkTS接口：
@@ -256,7 +265,7 @@ Button('timeOut350')
   HiAppEvent eventInfo.params.log_over_limit=0
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/9IBJLzgNToiD1RNJurlyMg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/n7sd6d-9S6S9c7npdb1yFg/note_3.0-zh-cn.png)         
          
 主线程超时事件具体规格可参考：[主线程超时事件默认时间规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/apptask-timeout-guidelines#检测原理) 和 [主线程超时事件日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/apptask-timeout-guidelines#日志规格)。
         

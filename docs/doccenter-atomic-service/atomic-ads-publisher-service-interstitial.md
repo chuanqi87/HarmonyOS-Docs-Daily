@@ -9,7 +9,7 @@
 
 插屏广告是一种在应用开启、暂停或退出时以全屏或半屏的形式弹出的广告形式，展示时机巧妙避开用户对应用的正常体验，尺寸大，曝光效果好。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/VESPnbJHSUCVU-ktbx9oOg/zh-cn_image_0000002797058364.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/O4P7TFNNTQW5EGhxfTkHWw/zh-cn_image_0000002806148608.png)
  
   
 []()[]()
@@ -17,7 +17,7 @@
 
 支持Phone、Tablet、PC/2in1设备。
  
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
  
   
 []()[]()

@@ -6,7 +6,7 @@
 
 在开通Device Security服务前，请先参考“[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)”完成基本准备工作，再继续进行以下开发活动。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/9OxqD-EXQc-iwJdeFIe6bQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/DlVVQ5EWQ0C-k87kwjkRYg/note_3.0-zh-cn.png) 
  
 Device Security包括应用设备状态检测、安全检测、可信应用服务、业务风险检测、数字盾服务，开发者请根据实际使用场景，选择开启某个或者多个能力开关。
   
@@ -16,13 +16,13 @@ Device Security包括应用设备状态检测、安全检测、可信应用服�
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择开发与服务。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/r9egkcRxS-eGFRrx9Ha3vA/zh-cn_image_0000002821757279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/PfKGDflZRMq-k9udKt7hwQ/zh-cn_image_0000002834465433.png)
   
 
 - 
 在项目列表中找到需要开通Device Security服务的项目。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/tcom35PdRfanHkQgV31aDg/zh-cn_image_0000002793037342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/8UlT79FtTsC8w9VuCor7SA/zh-cn_image_0000002806145684.png)
   
 
 - 
@@ -32,25 +32,31 @@ Device Security包括应用设备状态检测、安全检测、可信应用服�
 - 
 应用设备状态检测：勾选“应用设备状态检测”并点击“保存”，接入“应用设备状态检测”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/yn10FOVaRKS6_YobRChHOw/zh-cn_image_0000002792877372.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/VmDHPqldR0KXoINiSJdLOA/zh-cn_image_0000002834385441.png)
   
 
 - 
 安全检测：勾选“安全检测服务”并点击“保存”，接入“安全检测服务”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/BRInbsoiT96YOXMTa1FY_g/zh-cn_image_0000002821837279.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ehRV-KhkQIyTZTXfRJDK9A/zh-cn_image_0000002805985752.png)
   
 
 - 
-可信应用服务：勾选“可信应用服务”并点击“保存”，接入“可信应用服务”。
+可信应用服务：点击“可信应用服务”右侧申请按钮，接入“可信应用服务”，审核通过后勾选对应服务并点击“保存”该服务配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/y4y8dqu4SkuAeINyrTCZxQ/note_3.0-zh-cn.png) 
+ ① 点击“可信应用服务”右侧申请按钮，接入“可信应用服务”。
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/jpxB0zhMTYiHd1KnHRMGEQ/zh-cn_image_0000002834465435.png)
+  
+ ② 参考“申请原因”中的模板，提供申请必需的相关信息，包含申请使用的服务、使用该服务的场景，然后点击“提交”按钮。
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/QRYEQj3mRJyB7HOyMnpNmw/zh-cn_image_0000002806145686.png)
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/13tlP33rQei4UCPDeCdT1w/note_3.0-zh-cn.png) 
  
-开通“可信应用服务”需要先申请进入允许清单，请将Developer ID、公司名称、应用名称、申请使用的服务和使用该服务的场景，发送到agconnect@huawei.com。AGC运营将审核相关材料，通过后将为您配置受限开放服务使用的名单，审核周期为1-3个工作日，请耐心等待。
+提交申请后，AGC运营将审核相关材料，通过后则可保存对应的服务配置，审核周期为1-3个工作日，请耐心等待。该能力暂不支持In-house应用。
   
 
-  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/BOhmEI7xRsuvhJIaL6SyMw/zh-cn_image_0000002821757281.png)
   
 
 - 
@@ -60,13 +66,13 @@ Device Security包括应用设备状态检测、安全检测、可信应用服�
   
  ② 点击“涉诈剧本检测”右侧申请按钮，接入“涉诈剧本检测”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/H-YDFqQjRd2uYlOlZ9NcIQ/zh-cn_image_0000002793037344.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/19AfmlPRQ-OnCBb9Nf6Jtg/zh-cn_image_0000002834385443.png)
   
  ③ 参考“申请原因”中的模板，提供申请必需的相关信息，包含Developer ID、公司名称、应用名称、申请使用的服务、使用该服务的场景，然后点击“提交”按钮。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/sGpuJIckQqSHQijvzBOuqw/zh-cn_image_0000002792877374.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/eNWL18vAROSelwIKGBX69A/zh-cn_image_0000002805985754.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/8Zp99bKCSYuXRwEN-k6kdw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/rlHtTgZFSmaqKTNY-WDtQg/note_3.0-zh-cn.png) 
  
 提交申请后，AGC运营将审核相关材料，通过后则可保存对应的服务配置，审核周期为1-3个工作日，请耐心等待。该能力暂不支持In-house应用。
   
@@ -78,9 +84,9 @@ Device Security包括应用设备状态检测、安全检测、可信应用服�
   
  ① 点击“数字盾服务”右侧申请按钮，接入“数字盾服务”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/ct-4FmiNTd-wQqGrdKV7Yg/zh-cn_image_0000002821837281.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/IUrX3hqcSoe4o-z3sa7bjQ/zh-cn_image_0000002834465437.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/HuZxJS5LSESq6IjWbuhz3g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/5BISBD90RgGVR5COnjf7uw/note_3.0-zh-cn.png) 
  
 请您在申请框填写“数字盾服务”申请原因和应用场景。AGC运营将审核相关材料，通过后则可保存对应的服务配置，审核周期为1-3个工作日，请耐心等待。
   
@@ -94,13 +100,13 @@ Device Security包括应用设备状态检测、安全检测、可信应用服�
   
  ① 点击“星盾机密风控引擎”右侧申请按钮，接入“星盾机密风控引擎”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/RdDy7DF6QSa-1PxVGRmSHA/zh-cn_image_0000002821757283.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/qPjk_wJBRbO8QNMS0QAA8w/zh-cn_image_0000002806145688.png)
   
  ② 参考“申请原因”中的模板，提供申请必需的相关信息，包含公司名称、应用用户规模、使用场景及用途，然后点击“提交”按钮。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/X9OHR9ONSiWb9WoHrQ0_VQ/zh-cn_image_0000002793037346.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/HfanMxQ_SJ60zevuPTiR5w/zh-cn_image_0000002834385445.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/zhKjrGQHQZyzOx6bHrKxKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/JE8yY71ySj-XkGNxISVJSA/note_3.0-zh-cn.png) 
  
 提交申请后，AGC运营将审核相关材料，通过后则可保存对应的服务配置，审核周期为1-3个工作日，请耐心等待。该能力暂不支持In-house应用。
   
@@ -112,6 +118,6 @@ Device Security包括应用设备状态检测、安全检测、可信应用服�
 - 
 申请Profile（.p7b）文件，具体操作请参见[申请调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/OVfk5C8LRCGfRq1FEMaHRw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/381Uk7cmR1KZ0MqFY54Iiw/note_3.0-zh-cn.png) 
  
 在开通服务后，需要重新申请Profile（.p7b）文件。

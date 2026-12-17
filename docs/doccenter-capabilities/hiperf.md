@@ -295,13 +295,13 @@ Supported events for hardware:
      
 采集指定进程或指定应用的性能数据，包括CPU周期、指令数、函数调用等信息，并且将采样数据保存到指定的文件中（默认路径以设备上运行 hiperf record -h/--help 时显示的 -o 参数说明为准）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_tcVCA76TyqfjwZ8BcOATg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ZGBFwdQPRxidfIL8qc9WYg/caution_3.0-zh-cn.png)       
        
 命令采集的进程应为[使用debug证书签名的应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiperf#hiperf采集没有debug证书签名的应用失败)。
        
-从API version 24开始，PC设备通过终端命令行应用可以采集在[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)中开启了profileable属性的应用。
+从API version 24开始，PC通过终端HiShell命令行应用可以采集在[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)中开启了profileable属性的应用。
        
-从API版本26.0.0开始，可以采集在[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)中开启了profileable属性的应用。
+从API版本26.0.0开始，所有设备都可以采集在[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)中开启了profileable属性的应用。
       
      
      
@@ -431,13 +431,13 @@ $ hiperf record -p 267 -d 10 -s dwarf
      
 监听用户指定的目标程序，周期性打印性能计数器的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/L6wofZu7RWqGpy0MZLR1ZA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/B98y_iOQS9u9hQQU-RcLvQ/caution_3.0-zh-cn.png)       
        
 命令采集的进程应为[使用debug证书签名的应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiperf#hiperf采集没有debug证书签名的应用失败)。
        
-从API version 24开始，PC设备通过终端命令行应用可以采集在[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)中开启了profileable属性的应用。
+从API version 24开始，PC通过终端HiShell命令行应用可以采集在[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)中开启了profileable属性的应用。
        
-从API版本26.0.0开始，可以采集在[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)中开启了profileable属性的应用。
+从API版本26.0.0开始，所有设备都可以采集在[配置文件标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file#配置文件标签)中开启了profileable属性的应用。
       
      
      
@@ -506,7 +506,7 @@ hiperf stat [options] [command [command-args]]
 使用stat命令监听进程号为2349的进程在CPU 0上运行3秒的性能数据。
      
 ```shell
-$ hiperf stat -p 1745 -d 3 -c 0
+$ hiperf stat -p 2349 -d 3 -c 0
 ```
     
     
@@ -657,7 +657,7 @@ hdc shell "bm dump -n com.example.myapplication | grep appProvisionType"
 hdc shell "bm dump -n bundlename | grep profileable"
 ```
      
-如包名对应的应用是开启profileable标签属性的可调试应用，预期返回信息如下：
+如包名对应的应用是开启profileable标签属性的release证书签名的应用，预期返回信息如下：
      
 ```shell
 "profileable": true

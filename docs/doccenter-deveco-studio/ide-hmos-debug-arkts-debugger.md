@@ -17,7 +17,7 @@
 - 右侧区域是变量：显示当前运行位置上下文变量，开发者可以在此窗口添加需要监控的变量或表达式。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Xf2k-R99QJGKSnA4N2-yGQ/zh-cn_image_0000002820681207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/kJNyxU5dQrO35wHEKJiFaQ/zh-cn_image_0000002827031059.png)
  
 调试器窗格有多个按钮：
   
@@ -34,7 +34,7 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/gi_qJnUtQyiQpcEEKh47fA/zh-cn_image_0000002791841268.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/pe07WFIAQVSQU6n9C9z3gA/zh-cn_image_0000002827031063.png)
    | 
 继续
    | 
@@ -44,7 +44,7 @@ F9
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/AjHiLgzMSRmmsHlhLQsyIQ/zh-cn_image_0000002792001242.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/EI64zpfKTBun_qcUbpPgVA/zh-cn_image_0000002827031061.png)
    | 
 单步跳过
    | 
@@ -54,7 +54,7 @@ F8
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/PEI7mklUTjieWDB-V6Darg/zh-cn_image_0000002820681213.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/7f8PUsGiRs-mp4GZRWuwuA/zh-cn_image_0000002827031065.png)
    | 
 单步执行
    | 
@@ -64,7 +64,7 @@ F7
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/-o_BpFfQRsm1SCk4gwrPvw/zh-cn_image_0000002820721209.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/qoIQZFvTRrK7mreOHPiHZA/zh-cn_image_0000002798591166.png)
    | 
 单步停止
    | 
@@ -74,7 +74,7 @@ Shift+F8
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/BHoa7ocKTJacZhV-qjmUwA/zh-cn_image_0000002820681203.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/bWp-4C_ySSiUNXSfx5bT_w/zh-cn_image_0000002798751080.png)
    | 
 停止
    | 
@@ -84,7 +84,7 @@ Ctrl+F2
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/X2EzyEpnRviuoaIBm7dyWg/zh-cn_image_0000002792001248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/VjF-3_riTwGHI7jKmahkNA/zh-cn_image_0000002798591174.png)
    | 
 运行到光标处
    | 
@@ -94,7 +94,7 @@ Alt+F6
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/B3J_bgKjSTuBs2t5PqBD5w/zh-cn_image_0000002792001246.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Lr_Ba8tCQ5WxrYVeKoT3Wg/zh-cn_image_0000002827031057.png)
    | 
 重启调试
    | 
@@ -109,47 +109,47 @@ Ctrl+F5
 []()[]()
 #### [h2]继续
 
-点击继续图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/_vk6excATM23xEHUzEIk0A/zh-cn_image_0000002820681219.png)，如果命中下一个断点，展示对应的堆栈和变量信息；如果未命中断点，设备上的应用正常运行，变量信息会消失。
+点击继续图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/z2oIl5TjT2SO7HiBdqJWtQ/zh-cn_image_0000002798591176.png)，如果命中下一个断点，展示对应的堆栈和变量信息；如果未命中断点，设备上的应用正常运行，变量信息会消失。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/GoJ7Zm4qRbG2k0fCX34SLg/zh-cn_image_0000002791841274.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/vxNhP_XuSFm3gNsotBMJmQ/zh-cn_image_0000002798751088.png)
  
  
 []()[]()
 #### [h2]单步跳过
 
-点击单步跳过![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/CbhgyANRR2iQ45S4OqgKOw/zh-cn_image_0000002792001258.png)，当前代码执行到下一行代码。
+点击单步跳过![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/gP3j0LheTbiS5IfSBsVRqA/zh-cn_image_0000002798591162.png)，当前代码执行到下一行代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/QAnboIiZQtSExfNUsOOKfw/zh-cn_image_0000002820721213.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/3RiQXTuMSXGhRPKBHZkqUQ/zh-cn_image_0000002798591178.png)
  
  
 []()[]()
 #### [h2]单步执行
 
-点击单步执行![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/5yjOuG8XSoadWLsUU7Syiw/zh-cn_image_0000002791841266.png)，当前调试断点进入到方法内部。
+点击单步执行![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ZBYRziJRQzmbskZm2JmSJQ/zh-cn_image_0000002798591170.png)，当前调试断点进入到方法内部。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/mQhf_mRWQiyThmYBI1liuQ/zh-cn_image_0000002820721223.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Z_jTP_VKR5iotkdNku9pCw/zh-cn_image_0000002827031055.png)
  
  
 []()[]()
 #### [h2]单步停止
 
-点击单步停止![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/O6C7DIEhRJKoM33ash2n4Q/zh-cn_image_0000002791841278.png)，调试节点会从方法内部回到调用处。
+点击单步停止![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ofjwpgV-TtWMv6TJuEesKg/zh-cn_image_0000002827191007.png)，调试节点会从方法内部回到调用处。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/9rN7SoUBSxeDuoYsh7_SGA/zh-cn_image_0000002792001244.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/sJLKgFrqSjKeZLjsW9IY_g/zh-cn_image_0000002798591168.png)
  
  
 []()[]()
 #### [h2]运行到光标处
 
-点击运行到光标处![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/SIgw3MWsSK6zldKXv2Su2w/zh-cn_image_0000002820681205.png)，代码停留在光标停留处。
+点击运行到光标处![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/kUC912b8S7SfvH2mVPLGcQ/zh-cn_image_0000002827031053.png)，代码停留在光标停留处。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/ypRysIyLRpq-qogeyttjzA/zh-cn_image_0000002791841272.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/tXNevHK2Speyge3z86w9TQ/zh-cn_image_0000002798751082.png)
  
  
 []()[]()
 #### [h2]重启调试
 
-点击重启调试![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/RlU6hdu2Qs-6Mu8IDk4IJg/zh-cn_image_0000002792001252.png)，重新启动代码调试。
+点击重启调试![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Pfz0-MK-R4GxDCueDufdfw/zh-cn_image_0000002827191005.png)，重新启动代码调试。
  
  
 []()[]()
@@ -157,4 +157,4 @@ Ctrl+F5
 
 用于展示已加载的ets/js。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/X3-dWr1GRke-7JV9Hm4yVg/zh-cn_image_0000002791841270.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/vBLt8dcfQv6F_97HL3YKJQ/zh-cn_image_0000002827031051.png)

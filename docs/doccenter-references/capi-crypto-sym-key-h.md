@@ -48,19 +48,19 @@
  | [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char *algoName, OH_CryptoSymKeyGenerator **ctx)](#oh_cryptosymkeygenerator_create)  | 
 根据给定的算法名称创建对称密钥生成器。例如AES256。
  
- 注意：创建的资源必须通过[OH_CryptoSymKeyGenerator_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)销毁。
+ 注意：创建的资源必须通过[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)销毁。
   
  
  | [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator *ctx, OH_CryptoSymKey **keyCtx)](#oh_cryptosymkeygenerator_generate)  | 
 随机生成对称密钥。
  
- 注意：使用完成后必须通过[OH_CryptoSymKey_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)销毁keyCtx内存。
+ 注意：使用完成后必须通过[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)销毁keyCtx内存。
   
  
  | [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx, const Crypto_DataBlob *keyData, OH_CryptoSymKey **keyCtx)](#oh_cryptosymkeygenerator_convert)  | 
 将对称密钥数据转换为对称密钥。
  
- 注意：使用完成后必须通过[OH_CryptoSymKey_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)销毁keyCtx内存。
+ 注意：使用完成后必须通过[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)销毁keyCtx内存。
   
  
  | [const char *OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator *ctx)](#oh_cryptosymkeygenerator_getalgoname)  | 获取对称密钥生成器的算法名称。 
@@ -72,7 +72,7 @@
  | [OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_DataBlob *out)](#oh_cryptosymkey_getkeydata)  | 
 从对称密钥中获取对称密钥数据。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
   
  
  | [void OH_CryptoSymKey_Destroy(OH_CryptoSymKey *keyCtx)](#oh_cryptosymkey_destroy)  | 销毁对称密钥。 
@@ -95,7 +95,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char *algoName, OH_Crypt
  
 根据给定的算法名称创建对称密钥生成器。例如AES256。
  
-注意：创建的资源必须通过[OH_CryptoSymKeyGenerator_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)销毁。
+注意：创建的资源必须通过[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)销毁。
  
 起始版本： 12
  
@@ -108,15 +108,15 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char *algoName, OH_Crypt
  | const char *algoName  | 
 [in] 对称密钥算法名称，不能为NULL。取值如下：
  
-- 从API version 12开始支持"AES128"、"AES192"、"AES256"、"3DES192"、"HMAC|SHA1"、"HMAC|SHA224"、"HMAC|SHA256"、"HMAC|SHA384"、"HMAC|SHA512"、"HMAC|SM3"、"HMAC|MD5"。从API version 26.0.0开始支持"HMAC|SHA3-256"、"HMAC|SHA3-384"、"HMAC|SHA3-512"。
+- 从API版本12开始支持"AES128"、"AES192"、"AES256"、"3DES192"、"HMAC|SHA1"、"HMAC|SHA224"、"HMAC|SHA256"、"HMAC|SHA384"、"HMAC|SHA512"、"HMAC|SM3"、"HMAC|MD5"。从API版本26.0.0开始支持"HMAC|SHA3-256"、"HMAC|SHA3-384"、"HMAC|SHA3-512"。
  
-- 从API version 12开始支持"SM4_128"。
+- 从API版本12开始支持"SM4_128"。
  
-- 从API version 20开始支持"DES64"。
+- 从API版本20开始支持"DES64"。
  
-- 从API version 22开始支持"ChaCha20"。
+- 从API版本22开始支持"ChaCha20"。
  
-- 从API version 26.0.0开始支持"RC2"、"RC4"、"Blowfish"、"CAST"。注意仅支持将对称密钥数据转换为对称密钥，不支持随机生成。
+- 从API版本26.0.0开始支持"RC2"、"RC4"、"Blowfish"、"CAST"。注意仅支持将对称密钥数据转换为对称密钥，不支持随机生成。
   
  
  | [OH_CryptoSymKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptosymkeyapi-oh-cryptosymkeygenerator) **ctx  | [out] 指向对称密钥生成器指针的指针。ctx不能为NULL，*ctx必须为NULL。 
@@ -145,9 +145,9 @@ CRYPTO_OPERTION_ERROR：密码操作失败。
  
 参考：
  
-[OH_CryptoSymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate) 随机生成对称密钥。
+[OH_CryptoSymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate) 随机生成对称密钥。
  
-[OH_CryptoSymKeyGenerator_Convert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_convert) 将对称密钥数据转换为对称密钥。
+[OH_CryptoSymKeyGenerator_Convert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_convert) 将对称密钥数据转换为对称密钥。
  
   
 []()[]()
@@ -161,7 +161,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator *ct
  
 随机生成对称密钥。
  
-注意：使用完成后必须通过[OH_CryptoSymKey_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)销毁keyCtx内存。
+注意：使用完成后必须通过[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)销毁keyCtx内存。
  
 起始版本： 12
  
@@ -211,7 +211,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx
  
 将对称密钥数据转换为对称密钥。
  
-注意：使用完成后必须通过[OH_CryptoSymKey_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)销毁keyCtx内存。
+注意：使用完成后必须通过[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)销毁keyCtx内存。
  
 起始版本： 12
  
@@ -353,7 +353,7 @@ OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_Dat
  
 从对称密钥中获取对称密钥数据。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
  
 起始版本： 12
  

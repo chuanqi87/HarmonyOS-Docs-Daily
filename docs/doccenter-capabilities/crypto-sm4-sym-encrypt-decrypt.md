@@ -13,23 +13,23 @@
      
       
 -        
-调用[cryptoFramework.createSymKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为SM4、密钥长度为128位的对称密钥（SymKey）。
+调用[cryptoFramework.createSymKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为SM4、密钥长度为128位的对称密钥（SymKey）。
        
 如何生成SM4对称密钥，开发者可参考下文示例，并结合[对称密钥生成和转换规格：SM4](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#sm4)和[随机生成对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-sym-key-randomly)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
       
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|ECB|PKCS7'，创建对称密钥类型为SM4_128、分组模式为ECB、填充模式为PKCS7的Cipher实例，用于完成加密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|ECB|PKCS7'，创建对称密钥类型为SM4_128、分组模式为ECB、填充模式为PKCS7的Cipher实例，用于完成加密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey），初始化加密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey），初始化加密Cipher实例。
        
 ECB模式无加密参数，直接传入null。
       
       
 -        
-调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
+调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
        
         
 - 当数据量较小时，可以在init完成后直接调用doFinal。
@@ -39,7 +39,7 @@ ECB模式无加密参数，直接传入null。
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
        
         
 - 由于已使用update传入数据，此处data传入null。
@@ -53,19 +53,19 @@ ECB模式无加密参数，直接传入null。
      
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|ECB|PKCS7'，创建对称密钥类型为SM4_128、分组模式为ECB、填充模式为PKCS7的Cipher实例，用于完成解密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|ECB|PKCS7'，创建对称密钥类型为SM4_128、分组模式为ECB、填充模式为PKCS7的Cipher实例，用于完成解密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（SymKey）初始化解密Cipher实例。ECB模式无加密参数，直接传入null。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（SymKey）初始化解密Cipher实例。ECB模式无加密参数，直接传入null。
       
       
 -        
-调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
+调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
       
      
      
@@ -78,6 +78,7 @@ SM4（ECB模式）解密失败返回错误码17630001可参考[使用SM4-ECB/CBC
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 // 加密消息
 async function encryptMessagePromise(symKey: cryptoFramework.SymKey, plainText: cryptoFramework.DataBlob) {
@@ -104,17 +105,24 @@ async function genSymKeyByData(symKeyData: Uint8Array) {
 }
 
 async function main() {
-  let keyData = new Uint8Array([7, 154, 52, 176, 4, 236, 150, 43, 237, 9, 145, 166, 141, 174, 224, 131]);
-  let symKey = await genSymKeyByData(keyData);
-  let message = 'This is a test';
-  let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
-  let encryptText = await encryptMessagePromise(symKey, plainText);
-  let decryptText = await decryptMessagePromise(symKey, encryptText);
-  if (plainText.data.toString() === decryptText.data.toString()) {
-    console.info('decrypt ok.');
-    console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
-  } else {
-    console.error('decrypt failed.');
+  try {
+    let keyData = new Uint8Array([7, 154, 52, 176, 4, 236, 150, 43, 237, 9, 145, 166, 141, 174, 224, 131]);
+    let symKey = await genSymKeyByData(keyData);
+    let message = 'This is a test';
+    let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
+    let encryptText = await encryptMessagePromise(symKey, plainText);
+    let decryptText = await decryptMessagePromise(symKey, encryptText);
+    if (plainText.data.toString() === decryptText.data.toString()) {
+      console.info('decrypt ok.');
+      console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
+    } else {
+      console.error('decrypt failed.');
+      // ...
+    }
+  } catch (error) {
+    let e: BusinessError = error as BusinessError;
+    console.error(`SM4 failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -126,6 +134,7 @@ async function main() {
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 // 加密消息
 function encryptMessage(symKey: cryptoFramework.SymKey, plainText: cryptoFramework.DataBlob) {
@@ -152,17 +161,24 @@ function genSymKeyByData(symKeyData: Uint8Array) {
 }
 
 function main() {
-  let keyData = new Uint8Array([7, 154, 52, 176, 4, 236, 150, 43, 237, 9, 145, 166, 141, 174, 224, 131]);
-  let symKey = genSymKeyByData(keyData);
-  let message = 'This is a test';
-  let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
-  let encryptText = encryptMessage(symKey, plainText);
-  let decryptText = decryptMessage(symKey, encryptText);
-  if (plainText.data.toString() === decryptText.data.toString()) {
-    console.info('decrypt ok.');
-    console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
-  } else {
-    console.error('decrypt failed.');
+  try {
+    let keyData = new Uint8Array([7, 154, 52, 176, 4, 236, 150, 43, 237, 9, 145, 166, 141, 174, 224, 131]);
+    let symKey = genSymKeyByData(keyData);
+    let message = 'This is a test';
+    let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
+    let encryptText = encryptMessage(symKey, plainText);
+    let decryptText = decryptMessage(symKey, encryptText);
+    if (plainText.data.toString() === decryptText.data.toString()) {
+      console.info('decrypt ok.');
+      console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
+    } else {
+      console.error('decrypt failed.');
+      // ...
+    }
+  } catch (error) {
+    let e: BusinessError = error as BusinessError;
+    console.error(`SM4 failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -177,21 +193,21 @@ function main() {
      
       
 -        
-调用[cryptoFramework.createSymKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为SM4、密钥长度为128位的对称密钥（SymKey）。
+调用[cryptoFramework.createSymKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为SM4、密钥长度为128位的对称密钥（SymKey）。
        
 如何生成SM4对称密钥，开发者可参考下文示例，并结合[对称密钥生成和转换规格：SM4](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#sm4)和[随机生成对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-sym-key-randomly)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
       
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|CBC|PKCS7'，创建对称密钥类型为SM4_128、分组模式为CBC、填充模式为PKCS7的Cipher实例，用于完成加密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|CBC|PKCS7'，创建对称密钥类型为SM4_128、分组模式为CBC、填充模式为PKCS7的Cipher实例，用于完成加密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey）和CBC模式对应的加密参数（IvParamsSpec），初始化加密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey）和CBC模式对应的加密参数（IvParamsSpec），初始化加密Cipher实例。
       
       
 -        
-调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
+调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
        
         
 - 当数据量较小时，可以在init完成后直接调用doFinal。
@@ -201,7 +217,7 @@ function main() {
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
        
         
 - 由于已使用update传入数据，此处data传入null。
@@ -215,19 +231,19 @@ function main() {
      
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|CBC|PKCS7'，创建对称密钥类型为SM4_128、分组模式为CBC、填充模式为PKCS7的Cipher实例，用于完成解密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|CBC|PKCS7'，创建对称密钥类型为SM4_128、分组模式为CBC、填充模式为PKCS7的Cipher实例，用于完成解密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（SymKey）和CBC模式对应的解密参数（IvParamsSpec），初始化解密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（SymKey）和CBC模式对应的解密参数（IvParamsSpec），初始化解密Cipher实例。
       
       
 -        
-调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
+调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
       
      
      
@@ -240,6 +256,7 @@ SM4（CBC模式）解密失败返回错误码17630001可参考[使用SM4-ECB/CBC
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 function generateRandom(len: number) {
   let rand = cryptoFramework.createRandom();
@@ -295,9 +312,12 @@ async function main() {
       console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
     } else {
       console.error('decrypt failed.');
+      // ...
     }
   } catch (error) {
-    console.error(`SM4 failed: errCode: ${error.code}, message: ${error.message}`);
+    let e: BusinessError = error as BusinessError;
+    console.error(`SM4 failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -309,6 +329,7 @@ async function main() {
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 function generateRandom(len: number) {
   let rand = cryptoFramework.createRandom();
@@ -364,9 +385,12 @@ function main() {
       console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
     } else {
       console.error('decrypt failed.');
+      // ...
     }
   } catch (error) {
-    console.error(`SM4 failed: errCode: ${error.code}, message: ${error.message}`);
+    let e: BusinessError = error as BusinessError;
+    console.error(`SM4 failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -381,21 +405,21 @@ function main() {
      
       
 -        
-调用[cryptoFramework.createSymKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为SM4、密钥长度为128位的对称密钥（SymKey）。
+调用[cryptoFramework.createSymKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为SM4、密钥长度为128位的对称密钥（SymKey）。
        
 如何生成SM4对称密钥，开发者可参考下文示例，并结合[对称密钥生成和转换规格：SM4](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#sm4)和[随机生成对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-sym-key-randomly)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
       
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|GCM'，创建对称密钥类型为SM4_128、分组模式为GCM的Cipher实例，用于完成加密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|GCM'，创建对称密钥类型为SM4_128、分组模式为GCM的Cipher实例，用于完成加密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey）和GCM模式对应的加密参数（GcmParamsSpec），初始化加密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey）和GCM模式对应的加密参数（GcmParamsSpec），初始化加密Cipher实例。
       
       
 -        
-调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
+调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
        
 当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。
        
@@ -407,7 +431,7 @@ function main() {
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
        
         
 - 由于已使用update传入数据，此处data传入null。
@@ -427,19 +451,19 @@ function main() {
      
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|GCM'，创建对称密钥类型为SM4_128、分组模式为GCM的Cipher实例，用于完成解密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|GCM'，创建对称密钥类型为SM4_128、分组模式为GCM的Cipher实例，用于完成解密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（SymKey）和GCM模式对应的解密参数（GcmParamsSpec），初始化解密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（SymKey）和GCM模式对应的解密参数（GcmParamsSpec），初始化解密Cipher实例。
       
       
 -        
-调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
+调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
       
      
      
@@ -452,6 +476,7 @@ SM4（GCM模式）解密失败返回错误码17630001可参考[使用SM4-GCM算�
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 function generateRandom(len: number) {
   let rand = cryptoFramework.createRandom();
@@ -513,17 +538,24 @@ async function genSymKeyByData(symKeyData: Uint8Array) {
 }
 
 async function main() {
-  let keyData = new Uint8Array([83, 217, 231, 76, 28, 113, 23, 219, 250, 71, 209, 210, 205, 97, 32, 159]);
-  let symKey = await genSymKeyByData(keyData);
-  let message = 'This is a test';
-  let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
-  let encryptText = await encryptMessagePromise(symKey, plainText);
-  let decryptText = await decryptMessagePromise(symKey, encryptText);
-  if (plainText.data.toString() === decryptText.data.toString()) {
-    console.info('decrypt ok.');
-    console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
-  } else {
-    console.error('decrypt failed.');
+  try {
+    let keyData = new Uint8Array([83, 217, 231, 76, 28, 113, 23, 219, 250, 71, 209, 210, 205, 97, 32, 159]);
+    let symKey = await genSymKeyByData(keyData);
+    let message = 'This is a test';
+    let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
+    let encryptText = await encryptMessagePromise(symKey, plainText);
+    let decryptText = await decryptMessagePromise(symKey, encryptText);
+    if (plainText.data.toString() === decryptText.data.toString()) {
+      console.info('decrypt ok.');
+      console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
+    } else {
+      console.error('decrypt failed.');
+      // ...
+    }
+  } catch (error) {
+    let e: BusinessError = error as BusinessError;
+    console.error(`SM4 failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -535,6 +567,7 @@ async function main() {
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 function generateRandom(len: number) {
   let rand = cryptoFramework.createRandom();
@@ -596,17 +629,24 @@ function genSymKeyByData(symKeyData: Uint8Array) {
 }
 
 function main() {
-  let keyData = new Uint8Array([83, 217, 231, 76, 28, 113, 23, 219, 250, 71, 209, 210, 205, 97, 32, 159]);
-  let symKey = genSymKeyByData(keyData);
-  let message = 'This is a test';
-  let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
-  let encryptText = encryptMessage(symKey, plainText);
-  let decryptText = decryptMessage(symKey, encryptText);
-  if (plainText.data.toString() === decryptText.data.toString()) {
-    console.info('decrypt ok.');
-    console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
-  } else {
-    console.error('decrypt failed.');
+  try {
+    let keyData = new Uint8Array([83, 217, 231, 76, 28, 113, 23, 219, 250, 71, 209, 210, 205, 97, 32, 159]);
+    let symKey = genSymKeyByData(keyData);
+    let message = 'This is a test';
+    let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
+    let encryptText = encryptMessage(symKey, plainText);
+    let decryptText = decryptMessage(symKey, encryptText);
+    if (plainText.data.toString() === decryptText.data.toString()) {
+      console.info('decrypt ok.');
+      console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
+    } else {
+      console.error('decrypt failed.');
+      // ...
+    }
+  } catch (error) {
+    let e: BusinessError = error as BusinessError;
+    console.error(`SM4 failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -621,21 +661,21 @@ function main() {
      
       
 -        
-调用[cryptoFramework.createSymKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为SM4、密钥长度为128位的对称密钥（SymKey）。
+调用[cryptoFramework.createSymKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为SM4、密钥长度为128位的对称密钥（SymKey）。
        
 如何生成SM4对称密钥，开发者可参考下文示例，并结合[对称密钥生成和转换规格：SM4](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#sm4)和[随机生成对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-sym-key-randomly)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
       
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|GCM'，创建对称密钥类型为SM4_128、分组模式为GCM的Cipher实例，用于完成加密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|GCM'，创建对称密钥类型为SM4_128、分组模式为GCM的Cipher实例，用于完成加密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey）和GCM模式对应的加密参数（GcmParamsSpec），初始化加密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey）和GCM模式对应的加密参数（GcmParamsSpec），初始化加密Cipher实例。
       
       
 -        
-将一次传入数据量设置为20字节，多次调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
+将一次传入数据量设置为20字节，多次调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
        
         
 -          
@@ -653,7 +693,7 @@ function main() {
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
        
         
 - 由于已使用update传入数据，此处data传入null。
@@ -673,19 +713,19 @@ function main() {
      
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|GCM'，创建对称密钥类型为SM4_128、分组模式为GCM的Cipher实例，用于完成解密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM4_128|GCM'，创建对称密钥类型为SM4_128、分组模式为GCM的Cipher实例，用于完成解密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（SymKey）和GCM模式对应的解密参数（GcmParamsSpec），初始化解密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（SymKey）和GCM模式对应的解密参数（GcmParamsSpec），初始化解密Cipher实例。
       
       
 -        
-将一次传入数据量设置为20字节，多次调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
+将一次传入数据量设置为20字节，多次调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
       
      
      
@@ -698,6 +738,7 @@ SM4（GCM模式）解密失败返回错误码17630001可参考[使用SM4-GCM算�
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 function generateRandom(len: number) {
   let rand = cryptoFramework.createRandom();
@@ -783,17 +824,24 @@ async function genSymKeyByData(symKeyData: Uint8Array) {
 }
 
 async function sm4() {
-  let keyData = new Uint8Array([83, 217, 231, 76, 28, 113, 23, 219, 250, 71, 209, 210, 205, 97, 32, 159]);
-  let symKey = await genSymKeyByData(keyData);
-  let message = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee'; // 假设信息总共43字节，根据utf-8解码后，也是43字节
-  let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
-  let encryptText = await encryptMessageUpdateBySegment(symKey, plainText);
-  let decryptText = await decryptMessagePromise(symKey, encryptText);
-  if (plainText.data.toString() === decryptText.data.toString()) {
-    console.info('decrypt ok.');
-    console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
-  } else {
-    console.error('decrypt failed.');
+  try {
+    let keyData = new Uint8Array([83, 217, 231, 76, 28, 113, 23, 219, 250, 71, 209, 210, 205, 97, 32, 159]);
+    let symKey = await genSymKeyByData(keyData);
+    let message = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee'; // 假设信息总共43字节，根据utf-8编码后，也是43字节
+    let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
+    let encryptText = await encryptMessageUpdateBySegment(symKey, plainText);
+    let decryptText = await decryptMessagePromise(symKey, encryptText);
+    if (plainText.data.toString() === decryptText.data.toString()) {
+      console.info('decrypt ok.');
+      console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
+    } else {
+      console.error('decrypt failed.');
+      // ...
+    }
+  } catch (error) {
+    let e: BusinessError = error as BusinessError;
+    console.error(`SM4 failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -805,6 +853,7 @@ async function sm4() {
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 function generateRandom(len: number) {
   let rand = cryptoFramework.createRandom();
@@ -890,17 +939,24 @@ function genSymKeyByData(symKeyData: Uint8Array) {
 }
 
 function main() {
-  let keyData = new Uint8Array([83, 217, 231, 76, 28, 113, 23, 219, 250, 71, 209, 210, 205, 97, 32, 159]);
-  let symKey = genSymKeyByData(keyData);
-  let message = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee'; // 假设信息总共43字节，根据utf-8解码后，也是43字节
-  let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
-  let encryptText = encryptMessageUpdateBySegment(symKey, plainText);
-  let decryptText = decryptMessage(symKey, encryptText);
-  if (plainText.data.toString() === decryptText.data.toString()) {
-    console.info('decrypt ok.');
-    console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
-  } else {
-    console.error('decrypt failed.');
+  try {
+    let keyData = new Uint8Array([83, 217, 231, 76, 28, 113, 23, 219, 250, 71, 209, 210, 205, 97, 32, 159]);
+    let symKey = genSymKeyByData(keyData);
+    let message = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee'; // 假设信息总共43字节，根据utf-8编码后，也是43字节
+    let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
+    let encryptText = encryptMessageUpdateBySegment(symKey, plainText);
+    let decryptText = decryptMessage(symKey, encryptText);
+    if (plainText.data.toString() === decryptText.data.toString()) {
+      console.info('decrypt ok.');
+      console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
+    } else {
+      console.error('decrypt failed.');
+      // ...
+    }
+  } catch (error) {
+    let e: BusinessError = error as BusinessError;
+    console.error(`SM4 failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

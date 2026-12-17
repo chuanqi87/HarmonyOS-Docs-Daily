@@ -9,7 +9,7 @@
      
 从5.1.1 (19)版本开始，新增支持资源注册。
      
-适用于需要快速定制应用内[Symbol图标](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-symbolregister)，不想强依赖于系统版本中预制的系统Symbol图标资源。
+适用于需要快速定制应用内Symbol图标，不想强依赖于系统版本中预制的系统Symbol图标资源。注册流程详见[symbolRegister (symbol注册)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-symbolregister)。
     
     
      []()[]()     
@@ -25,13 +25,13 @@
 -        
 将Symbol图标资源（TTF文件，设计规范参见[图标设计文档](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/system-icons-0000001929854962#section26702397263)）与动效参数资源（JSON文件）放入entry/src/main/resources/rawfile目录下，可在此目录下新建子目录。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/YNx8VFwfRKCeLRqKbOCzpg/zh-cn_image_0000002792877334.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/RRzp64pdSPaJHMleMSe8aA/zh-cn_image_0000002834385403.png)
       
       
 -        
 多语言场景，在entry/src/main/resources目录中对应语言目录下的string.json文件中配置对应的Symbol图标Unicode值。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/NoT-XnJrRJWdMe4VUTCeCQ/zh-cn_image_0000002821837241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/3DYDBiqZSxq6dC7gzx3RHQ/zh-cn_image_0000002805985714.png)
        
 ```json
 {
@@ -82,4 +82,4 @@ struct Index {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/1KIIeqnwQKqd9iTuIzxqug/zh-cn_image_0000002821757243.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/rlZai9uqTNO89bZrJfaxsA/zh-cn_image_0000002834465397.png)

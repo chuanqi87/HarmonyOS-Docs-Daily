@@ -6,7 +6,7 @@
 
 滑动容器，提供切换子组件显示的能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/zE8JRDOzQ-iwQvJ9bkpPZw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/RZcBfwPgQlKBwIm1thU1Vg/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -214,4 +214,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1nV5ByIQQFq2cudyjoNlTQ/zh-cn_image_0000002821759621.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/HVSoJ7P2R4KQJrIyPxG_1Q/zh-cn_image_0000002806148024.gif)

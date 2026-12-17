@@ -9,7 +9,7 @@
 
 本文以当前流行的垂类市场中的股票类应用为典型案例，详细介绍“一多”在实际开发中的应用，主要涵盖自选股和个股详情两个典型页面，展示其在直板机、双折叠、三折叠、阔折叠、平板和电脑六种产品形态上的“一次开发，多端部署”。下文将从UX设计、工程管理、页面开发（移动端页面、电脑端页面）三个角度，介绍“一多”股票类应用在开发过程中的最佳实践。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/98VYzbELQw6fyRDNGOeq5w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/blx3_AIKTzCT1PR79-PtWQ/note_3.0-zh-cn.png) 
 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -45,7 +45,7 @@
  
 股票类应用的UX设计可参考金融理财类多设备响应式设计指南的[自选股](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples6-0000001793536905#section0732192812391)章节，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/m72DZvKxRzSuOxz_ihxnIQ/zh-cn_image_0000002579631774.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Ii1v8ztEQO2Dh90FGEMQlQ/zh-cn_image_0000002835547075.png)
  
  
 []()[]()
@@ -155,13 +155,13 @@ lg
  | 
 自选股页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/oWA84gfrQ3ywjfA5Fr0w0Q/zh-cn_image_0000002610151657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/i2kkbTbvRb2LqK1cqY14WQ/zh-cn_image_0000002835547083.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/hryurl7NQoWtjML3ICAotg/zh-cn_image_0000002579791670.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/gG2j0VW3RAyKeIKJVQqjqQ/zh-cn_image_0000002807107350.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/WMCxE3c-Q1yYCwIw_702IQ/zh-cn_image_0000002610071553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/i-mM8aFlR1ufjmt0TQPwKw/zh-cn_image_0000002807107354.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/GPM1mHlBSDqJIabmBn31HA/zh-cn_image_0000002579631776.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/C80fQLkgR-G3IM6wVxT1XA/zh-cn_image_0000002807107360.png)
   
   
  
@@ -241,13 +241,13 @@ lg、xl
  | 
 个股详情页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/jD2EBKG9SK2Ex1EfFBphaA/zh-cn_image_0000002610151659.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/4yzbMSzQRz6s0xvGjZ3uFg/zh-cn_image_0000002807107366.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/Tf921CNORPah08nin4rkoQ/zh-cn_image_0000002579791672.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/wYdY-_qUR8yyC5bRiQdVXA/zh-cn_image_0000002835547073.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/xnfe_pu6RwOCgBWhrv1kew/zh-cn_image_0000002610071555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Vp2pT_o6TriEQRsUVhs-og/zh-cn_image_0000002835387109.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/kEnd0JTLQIG059NKW7FGRg/zh-cn_image_0000002579631778.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GGw6MUp5Ra6VQ5Zd8mLbjA/zh-cn_image_0000002835387117.png)
   
   
  
@@ -336,9 +336,9 @@ lg、xl
  | 
 个股详情页-多股比价
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/3kcNsx8CSm6YgAYFFcrcDQ/zh-cn_image_0000002610151661.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/lV5xh19VTw2R_OXAI5d0oQ/zh-cn_image_0000002806947440.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/qH5UJIYgSV6VItdKpoxm2Q/zh-cn_image_0000002579791674.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sa7__CONRReFdYq8_M1TVg/zh-cn_image_0000002835547077.png)
   
   
  
@@ -357,7 +357,7 @@ lg、xl
  
 对于不支持的设备型态，该组件不可交互，不响应点击事件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/cZKZGm5-TwiiMTyKLb626A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ApRXh2gVSA6W8i4EwvgNiw/note_3.0-zh-cn.png) 
 
 建议开发者在分屏副窗口左上角设置关闭按钮以直接关闭副窗口，本案例使用返回按钮，是股票比价场景需返回上级页面的特定需求。
  
@@ -656,7 +656,7 @@ Row() {
  
 
 - 将电脑端自选股页划分为四个部分，效果图如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/02KnEWgeQHq9dEFeZPES2Q/zh-cn_image_0000002610071557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/6SkrSQLHQy2E7rnfnf05Kw/zh-cn_image_0000002806947450.png)
  
 
  
@@ -712,7 +712,7 @@ Row() {
 - 将电脑端股票详情页划分为五个部分，效果图如下：
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/8feFEdEuSiSspfopJnv1ig/zh-cn_image_0000002579631780.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/XeCTLTz0TESi8MqwNC_4uw/zh-cn_image_0000002835547069.png)
  
 
 - 对各区域使用的能力进行分析，实现方案如表所示： 

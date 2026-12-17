@@ -32,7 +32,7 @@ ohpm init [options]
 
 - 默认值：null
 
-- 类型：null 或 Boolean
+- 类型：null或boolean
 
 - 别名：y
 
@@ -53,7 +53,7 @@ ohpm init [options]
   }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/LW0N0UHKQpqar646dmd-Dg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/k5ZAcCEpSOqYyLKGxC2cZg/note_3.0-zh-cn.png) 
 
 若当前工作目录下不存在 oh-package.json5 文件，则文件中 name 字段默认为当前工作目录名称；若当前工作目录下已存在 oh-package.json5 文件，则新文件中 name 字段复用已存在文件中的 name 字段，并且最后覆盖原有oh-package.json5文件。
  
@@ -66,7 +66,7 @@ ohpm init [options]
 
 - 默认值：当前项目的命名空间 或 ""
 
-- 类型：String
+- 类型：string
 
 - 别名：g
 
@@ -92,7 +92,7 @@ ohpm init [options]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。

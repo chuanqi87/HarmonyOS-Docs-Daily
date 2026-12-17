@@ -23,7 +23,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/W_6jBAkFRd-o6m86djn0Ng/zh-cn_image_0000002793037366.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/6-xLc0dNT_G1IJMKrJfICQ/zh-cn_image_0000002834385465.png)
      
 流程说明：
      
@@ -113,7 +113,7 @@ function  simulatedClickRiskDetectPromise(): Promise<String> {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/cIkkRrS2Qku2H2N-ANJHYQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/VYfQsxjCSomBq9FImxpbuw/note_3.0-zh-cn.png)         
          
           
 -            

@@ -13,7 +13,7 @@
      
 - 可验证凭证VC（Verifiable Credentials，可验证凭证）导入、查询及删除：应用为用户颁发数字身份凭证（即VC）时，支持应用导入VC到设备TEE环境中安全存储，保障用户隐私，并支持查询、删除VC。
      
-- 可验证声明VP（Verifiable Presentation，可验证声明）出示：应用需要请求用户的数字身份凭证VP时，数字身份服务在获取用户同意后，会在TEE中将VC中需要披露的属性组装成VP返回给应用。支持用户生物认证授权出示凭证、凭证的部分披露，保障用户身份凭证的安全与隐私。
+- 可验证表达VP（Verifiable Presentation，可验证表达）出示：应用需要请求用户的数字身份凭证VP时，数字身份服务在获取用户同意后，会在TEE中将VC中需要披露的属性组装成VP返回给应用。支持用户生物认证授权出示凭证、凭证的部分披露，保障用户身份凭证的安全与隐私。
     
     
      []()[]()     
@@ -65,7 +65,7 @@ try {
      
 应用需要为用户创建数字身份时，可以使用数字身份服务创建及使用与用户DID关联的密钥、导入用户DID文档等信息至设备。创建数字身份后，应用可基于用户DID标识为用户颁发凭证，并使用用户DID密钥对数据签名授权。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Fsc2KXppRZ6pbgk7IHeGIA/zh-cn_image_0000002821837313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/DkHDzvMBR0aSEIJnSKJ80g/zh-cn_image_0000002834465469.png)
      
 流程说明：
      
@@ -87,7 +87,7 @@ try {
      
 应用为用户颁发数字身份凭证（例如教师凭证等），可以使用数字身份服务将数字身份凭证导入至设备安全存储，用于后续便携出示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/cr3-ofEiTpqdkchN4TvhlQ/zh-cn_image_0000002821757315.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/32Pnmy-KQR2x6crzZOLegA/zh-cn_image_0000002806145720.png)
      
 流程说明：
      
@@ -105,7 +105,7 @@ try {
      
 应用作为验证方，需要请求用户的数字身份凭证用于验证用户身份或者发放相应权益时，可以使用数字身份服务请求获取用户凭证，用户确认出示的凭证及披露的属性字段后，数字身份服务会将凭证出示到验证方应用。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/EWmgQfnAT52VbecG8y2SdA/zh-cn_image_0000002793037378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/b41kNabCSA2D65LX5wJuhg/zh-cn_image_0000002834385477.png)
      
 流程说明：
      

@@ -13,13 +13,13 @@
      []()[]()     
 #### 业务流程
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/P0hx3FHnRa6t8c9yWtSGIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/B0G1lZPiQgeVNLBG2RkmQA/note_3.0-zh-cn.png)       
        
 如下业务流程对于单机应用同样适用。在单机应用中，应用服务器和应用客户端的交互放在应用客户端完成，应用服务器和IAP服务器交互的部分可不处理。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/WDuAae-PRRWvitpR4Lxqmg/zh-cn_image_0000002821837947.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/bme16L0XTDyDIbWUuNfhVA/zh-cn_image_0000002806146368.png)
      
 展示商品
      
@@ -76,7 +76,7 @@
         
 - 应用客户端向应用服务器上报[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchasedata)数据。
         
-- 应用服务器对[PurchaseData.jwsSubscriptionStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchasedata)进行[解码验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-verifying-signature#jws解码和验签)，成功后可得到[SubGroupStatusPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#subgroupstatuspayload)的JSON字符串。
+- 应用服务器对[PurchaseData.jwsSubscriptionStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchasedata)进行[解码和验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-verifying-signature#jws解码和验签)，成功后可得到[SubGroupStatusPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#subgroupstatuspayload)的JSON字符串。
        
        
 （建议）方式二：通过服务器接收购买结果
@@ -95,13 +95,13 @@ IAP服务器返回订阅组相关订阅状态数据[jwsSubGroupStatus](https://d
         
         
 -          
-应用服务器对[jwsSubGroupStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-query-subscription-status#response-body)进行[解码验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-verifying-signature#jws解码和验签)，成功后可得到[SubGroupStatusPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#subgroupstatuspayload)的JSON字符串。
+应用服务器对[jwsSubGroupStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-query-subscription-status#response-body)进行[解码和验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-verifying-signature#jws解码和验签)，成功后可得到[SubGroupStatusPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#subgroupstatuspayload)的JSON字符串。
         
        
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ZIXQBLy0Qi2qr2wRqHhE0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/osvWxNwQRbWq2N0YssZI4w/note_3.0-zh-cn.png)       
        
 如果购买失败，请参见[确保权益发放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-delivering-subscriptions#确保权益发放)处理，及时发放权益。
       
@@ -113,7 +113,7 @@ IAP服务器返回订阅组相关订阅状态数据[jwsSubGroupStatus](https://d
 -        
 确认购买成功后，需要处理权益发放。检查[SubGroupStatusPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#subgroupstatuspayload).lastSubscriptionStatus.lastPurchaseOrder是否已发放权益，未发放则需发放相关权益，并记录对应的订单信息（[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload)），用于后续检查权益发放状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/wE0WZYTGTg-a_74VooLaBg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Ry6uCaHGSO6XL0JJ5BzOFw/note_3.0-zh-cn.png)         
          
 建议单机应用将用户权益和订阅状态关联。如果订阅处于生效状态，始终为用户发放权益。
         
@@ -133,7 +133,7 @@ IAP服务器返回订阅组相关订阅状态数据[jwsSubGroupStatus](https://d
        
 此步骤也可放到应用服务器处理。应用服务器可通过请求服务端[订阅确认发货](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-confirm-purchase-for-sub)接口来确认发货，完成购买流程。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/iaQFKrUETCCcGpMAR0EZ-Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/vgt6a7qdRTCfZlBrZG-N8g/note_3.0-zh-cn.png)         
          
 对于自动续期订阅商品，如果不执行此步骤，会导致后续自动续期无法扣费，以及同一个订阅组不同自动续期订阅商品无法切换等问题。
         
@@ -155,7 +155,7 @@ IAP服务器返回订阅组相关订阅状态数据[jwsSubGroupStatus](https://d
        
 在使用应用内支付之前，应用客户端需要向IAP Kit发送[queryEnvironmentStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapqueryenvironmentstatus)请求，以此判断用户当前登录的华为账号所在的服务地是否在IAP Kit支持结算的国家/地区中。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/GVcL_j8kRq21-3OxITyxJQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rU8p1iwsTTWbTdCVnlP5tw/note_3.0-zh-cn.png)         
          
 当前IAP Kit支持结算的国家/地区仅有中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
         
@@ -201,7 +201,7 @@ import Logger from '../common/Logger';
        
 当接口请求成功时，IAP Kit将返回商品信息[Product](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#product)的列表。 应用可以使用[Product](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#product)包含的商品价格、名称和描述等信息，向用户展示可供购买的商品列表。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QbDQpn2jQUaKEfiSh4QyIA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/CZfm1abvTkOH-LQoc6Dp_g/note_3.0-zh-cn.png)         
          
 [queryProducts](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapqueryproducts)每次只能查询一种商品类型的商品，每次最多查询200个商品，否则请求将报错。
         
@@ -259,7 +259,7 @@ import Logger from '../common/Logger';
      
 用户发起购买时，应用可通过向IAP Kit发送[createPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapcreatepurchase)请求来拉起IAP Kit收银台或通过[IAP嵌入式收银台组件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-cashier-component)发起购买请求（只支持TV）。发起请求时，应用需在请求参数[PurchaseParameter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#purchaseparameter)中携带此前已在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站上配置并生效的自动续期订阅的商品ID，并指定其productType为[iap.ProductType.AUTORENEWABLE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#producttype)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/F943F7KNSHeDIPGOYCYNLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_aoKhdiPTG-6ojZi0l9qbg/note_3.0-zh-cn.png)       
        
 开发过程中易出现频繁调用接口的现象，建议控制接口调用频度，具体可参见[1001860004 接口访问过频](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-iap#section1001860004-接口访问过频)。
       
@@ -308,11 +308,11 @@ import Logger from '../common/Logger';
      
 【结果1：购买成功】
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/l40ICy18SP-a0ybFgKcRLw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/qRKIPI0lTpm5V0dAyMbjLg/note_3.0-zh-cn.png)       
        
         
 -          
-为了提高安全性，建议应用服务器接入[服务端关键事件通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-key-event-notifications)以接收购买成功结果并通过应用服务器来处理[解码验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-verifying-signature#jws解码和验签)、完成购买等操作。
+为了提高安全性，建议应用服务器接入[服务端关键事件通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-key-event-notifications)以接收购买成功结果并通过应用服务器来处理[解码和验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-verifying-signature#jws解码和验签)、完成购买等操作。
         
         
 -          
@@ -330,7 +330,7 @@ import Logger from '../common/Logger';
       
       
 -        
-对[purchaseData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchasedata).jwsSubscriptionStatus进行[解码验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-verifying-signature#jws解码和验签)，验证成功可得到[SubGroupStatusPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#subgroupstatuspayload)的JSON字符串。建议应用客户端将[purchaseData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchasedata)发送至应用服务器，在应用服务器执行此操作。
+对[purchaseData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchasedata).jwsSubscriptionStatus进行[解码和验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-verifying-signature#jws解码和验签)，验证成功可得到[SubGroupStatusPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#subgroupstatuspayload)的JSON字符串。建议应用客户端将[purchaseData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchasedata)发送至应用服务器，在应用服务器执行此操作。
       
       
 -        
@@ -344,7 +344,7 @@ import Logger from '../common/Logger';
        
 发放权益后，应用需发送[finishPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapfinishpurchase)请求确认发货，以此通知IAP服务器更新商品的发货状态，完成购买流程。发送[finishPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapfinishpurchase)请求时，需在请求参数[FinishPurchaseParameter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#finishpurchaseparameter)中携带[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload)中的productType、purchaseToken、purchaseOrderId，其中[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload)为[SubGroupStatusPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#subgroupstatuspayload).lastSubscriptionStatus.lastPurchaseOrder。请求成功后，IAP服务器会将相应商品标记为已发货。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ar85oBgqQwGzZmwcfxrpIQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/SFIF72NERqCn1OGqpe1ihw/note_3.0-zh-cn.png)         
          
 JWSUtil为自定义类，可参见[示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-dev-guide#示例代码)。
         

@@ -7,9 +7,7 @@
 []()[]()
 #### 问题现象
 
-在页面中的自定义弹窗中点击按钮进行页面跳转，跳转完成后，自定义弹窗不关闭，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/st50Nw2VRrW24v5P9g5JsQ/zh-cn_image_0000002797211317.png)
+在页面中的自定义弹窗中点击按钮进行页面跳转，跳转完成后，自定义弹窗不关闭。
  
 主页代码如下所示：
  
@@ -150,10 +148,6 @@ struct PageNavigationOne {
   }
 }
 ```
- 
-修改后的效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/JyTVOdSbRLeyK3Jufw5nqg/zh-cn_image_0000002768051332.png)
  
 
 - 在页面的生命周期回调函数[onPageHide](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#onpagehide)中添加关闭弹框逻辑可以实现弹窗自动关闭。
@@ -332,10 +326,6 @@ struct Page {
 }
 ```
  
-效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/WPohsZrcTdquX2mPq-zeGg/zh-cn_image_0000002768051342.png)
- 
 
  
 方案二：使用页面级弹出框。在弹出框的options入参中设置levelMode属性，值为LevelMode.EMBEDDED表示开启页面级弹出框能力，该方法仅支持API15及以上版本。目标跳转页面同方案一，主页面示例代码为：
@@ -401,10 +391,6 @@ struct PageNavigationFour {
   }
 }
 ```
- 
-效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/r01EfIftTJS_yxcrXtIOoA/zh-cn_image_0000002797331343.png)
  
 补充说明，使用Navigation跳转页面时，通过CustomDialogController配置LevelMode.EMBEDDED后，弹窗会挂载在Page根节点下，层级高于Navigation内所有NavDestination页面，路由跳转后弹窗仍然显示在最上层。此时需要通过[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-uicontext-custom-dialog)接口打开弹窗，并配置LevelMode.EMBEDDED和levelUniqueId属性，将弹窗节点挂载到NavDestination下，实现页面级弹窗。
  

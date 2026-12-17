@@ -50,7 +50,7 @@ struct WebComponent {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/nMC-iDSgSIyJJleR3QHSQw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/9EhGfVKLSXSCzseUASBweQ/note_3.0-zh-cn.png)         
          
 代码中使用的8888端口仅作为示例展示，开发者使用过程中，应保证端口号可以被应用使用。如果因为端口被占用或者应用无权限使用等因素导致端口无法被应用使用，会导致接口抛出异常或者ArkWeb无法开启调试模式。
         
@@ -88,7 +88,7 @@ struct WebComponent {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/4F5ZPBrwRzKzvr4f0C_S_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/eQFcxGLqRym1s3EvdvrBtg/note_3.0-zh-cn.png)       
        
 调试工具和被调试设备要在同一局域网下，并且能够相互访问。如果被调试设备有多个IP地址，要使用与调试工具同一个网段的IP地址。
       
@@ -100,13 +100,13 @@ struct WebComponent {
      
 如果前面的步骤执行成功，Chrome的调试页面将显示待调试的网页。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/cN89JqDaSZ-GyEQMI6gCvA/zh-cn_image_0000002792877186.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/N_hZU4fFSaOQkUoXeJKPSA/zh-cn_image_0000002834385255.jpg)
     
     
      []()[]()     
 #### [h2]开始网页调试
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/V9Ks1UTGQz-y9q3IsUI0LQ/zh-cn_image_0000002821837093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/disSJA9ZTUO72cONwQsLOg/zh-cn_image_0000002805985566.png)
     
     
      []()[]()     
@@ -187,13 +187,13 @@ hdc list targets
 -          
 如果命令返回设备的ID，表示hdc已连接上设备。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/PDb1wwjTQDm_OwTI1xWa5g/zh-cn_image_0000002821757095.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/5NLNsFxpRK23hZd6KU-pyQ/zh-cn_image_0000002834465249.png)
         
         
 -          
 如果命令返回 [Empty]，则说明hdc还没有发现设备。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/n8zPialxR4uQDIH6iApEpA/zh-cn_image_0000002793037158.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Sw0kQnWaShORfnfFriJ_kg/zh-cn_image_0000002806145500.jpg)
         
        
       
@@ -233,7 +233,7 @@ cat /proc/net/unix | grep devtools
 -          
 如果前几步操作无误，该命令的执行结果将显示用于查询的domain socket端口。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/ZITIyqsjSJq9XXehs1TNng/zh-cn_image_0000002792877188.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Uj7HPkecShekJfHMaba29w/zh-cn_image_0000002834385257.jpg)
         
         
 -          
@@ -261,7 +261,7 @@ exit
 hdc fport tcp:9222 localabstract:webview_devtools_remote_38532
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/3sNg8u1xQRuTOizvKY5Uxw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/jpdACuYYS6C7mXMV9y8qww/note_3.0-zh-cn.png)         
          
 "webview_devtools_remote_" 后面的数字，代表ArkWeb所在应用的进程号， 该数字不是固定的。请将”webview_devtools_remote_“后面的数字改为自己查询到的值。
          
@@ -271,7 +271,7 @@ hdc fport tcp:9222 localabstract:webview_devtools_remote_38532
        
 命令执行成功示意图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/jD0Qhy-nR3S8Z0R-akNseg/zh-cn_image_0000002821837095.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/a5I4_7lERwmXkRE2qeEpHg/zh-cn_image_0000002805985568.jpg)
       
       
 -        
@@ -285,13 +285,13 @@ hdc fport ls
 -          
 如果有返回端口转发的任务，则说明端口转发成功。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/zhP-1lLMQ9S9qXloiSrYLQ/zh-cn_image_0000002821757097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/IqMatnwxR3qPpxZVDD6ItQ/zh-cn_image_0000002834465251.png)
         
         
 -          
 如果返回 [Empty]， 则说明端口转发失败。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/PoNMrD-zRqK9hHhsCZzPkg/zh-cn_image_0000002793037160.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/qkSvFmaiQ8OT9hg-1-esMQ/zh-cn_image_0000002806145502.jpg)
         
        
       
@@ -464,13 +464,13 @@ hdc fport ls
        
 (2) 在 "Target discovery settings" 中添加要监听的本地端口localhost:9222。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/-EKdjgwuQhCJ_azGmqZiZA/zh-cn_image_0000002792877190.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/8LFzHF10RzmAptieSm64bA/zh-cn_image_0000002834385259.jpg)
       
       
 -        
 为了同时调试多个应用，请在Chrome浏览器的调试工具网页内，于“Devices”选项中的“configure”部分添加多个端口号。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Ir87Ut_ARGWygolVkIuSdQ/zh-cn_image_0000002821837097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rg4iS2fdRWeeNevsFpaMsw/zh-cn_image_0000002805985570.png)
       
      
     
@@ -480,13 +480,13 @@ hdc fport ls
      
 如果前面的步骤执行成功，Chrome的调试页面将显示待调试的网页。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Y0E1ZHbRQGajl6t0427q9A/zh-cn_image_0000002792877186.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/1BkY2PRmSQi3RE1bI4HKFg/zh-cn_image_0000002834385255.jpg)
     
     
      []()[]()     
 #### [h2]开始网页调试
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/cYkb5WhxQO6vsNEZb_8aSw/zh-cn_image_0000002821837093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/drSYrTFiR7CFL6buCBpmZw/zh-cn_image_0000002805985566.png)
     
     
      []()[]()     
@@ -494,7 +494,7 @@ hdc fport ls
     
     
      []()[]()     
-#### [h2]可以调试系统浏览器打开的网页吗？
+#### [h2]可以调试系统浏览器打开的网页吗
      
 能否调试系统浏览器打开的网页，取决于系统浏览器是否开启Web调试开关。
      
@@ -656,13 +656,13 @@ hdc fport ls
 -          
 如果网页有内容， 说明端口转发成功，请在Chrome的调试页面[等待被调试页面的出现](#等待发现被调试页面)。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/xzUxmV56SRSGpzaqjMC7RQ/zh-cn_image_0000002821757099.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/9qegD9zpQg29ZOk2kNreLw/zh-cn_image_0000002834465253.jpg)
         
         
 -          
 如果展示的是错误网页， 说明端口转发失败， 请参阅[端口转发不成功](#端口转发不成功)中的解决方法。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/59muSkRSR_2wloNghtUsSA/zh-cn_image_0000002793037162.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/2OAZq2ilQKOSB-QUta8eJw/zh-cn_image_0000002806145504.jpg)
         
        
       

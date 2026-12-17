@@ -8,7 +8,7 @@
     
 接下来将说明系统目前支持的算法及其对应的规格。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/QlqmU_tfTRG1Zkk3rFZwhQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/a1EEFnwgSt2aYAwM-I5i9g/note_3.0-zh-cn.png)      
       
 当前使用C/C++的方式从API版本12开始支持验签，从API版本20开始支持签名。
      
@@ -51,7 +51,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/vWyTfvmSQL2hFPaB5hMvdA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/c2xP-wO-TUKCx9mIYG6KtQ/caution_3.0-zh-cn.png)       
        
 使用同步接口生成RSA2048、RSA3072、RSA4096、RSA8192非对称密钥或者明文长度超过2048会导致耗时增加。
        
@@ -67,7 +67,7 @@
      
 如表所示，各取值范围（即[]中的内容）中，只能选取一项完成字符串拼接。举例说明，当需要非对称密钥类型为RSA512、填充模式为PKCS1、摘要算法为MD5的密钥时，其字符串参数为"RSA512|PKCS1|MD5"。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/hsprXP_qTUGE19U3azDXGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/gAPf8kdRT3eJWfjqS88Hwg/note_3.0-zh-cn.png)       
        
 RSA签名验签时，摘要算法输出的长度，需要小于RSA的密钥长度。如RSA密钥为512位时，不支持SHA512。
       
@@ -199,7 +199,7 @@ RSA签名验签时，摘要算法输出的长度，需要小于RSA的密钥长�
      []()[]()     
 #### [h2]获取/设置PSS填充模式的参数
      
-当前支持RSA使用PSS填充模式时，获取、设置相关参数，“√”表示支持对获取或设置该参数。
+当前支持RSA使用PSS填充模式时，获取、设置相关参数，“√”表示支持获取或设置该参数。
      
       
                
@@ -227,7 +227,7 @@ RSA签名验签时，摘要算法输出的长度，需要小于RSA的密钥长�
      
 如表所示，各取值范围（即[]中的内容）中，只能选取一项完成字符串拼接。举例说明，当需要非对称密钥类型为RSA2048、填充模式为PKCS1、摘要算法为SHA256、签名模式为OnlySign的密钥时，其字符串参数为"RSA2048|PKCS1|SHA256|OnlySign"，验签模式为OnlyVerify的密钥时，其字符串参数为"RSA2048|PKCS1|SHA256|OnlyVerify"。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/FXAmAMmsRS-CQQp9UC41aQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/jHZywpP6QByZY8PIjiPqsA/note_3.0-zh-cn.png)       
        
 RSA仅签名时，对待签名数据有长度要求：
        
@@ -238,12 +238,6 @@ RSA仅签名时，对待签名数据有长度要求：
         
 - NoPadding不设置填充模式，NoHash不设置摘要算法，待签名的数据长度需要等于RSA密钥字节长度，且其数值小于RSA模数。
        
-      
-     
-     
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/JEAHITmKSoKC4YcgNRPgTg/note_3.0-zh-cn.png)       
-       
-从API版本26.0.0开始，支持OnlyVerify模式。
       
      
      
@@ -272,12 +266,18 @@ RSA仅签名时，对待签名数据有长度要求：
      
      
 如表中最后一行所示，为兼容由密钥参数生成的密钥，RSA签名/验签在输入密钥类型时可不指定位数（即使用RSA）。此时算法规格是否支持，以签名/验签初始化时传入密钥的实际位数为准。例如，使用RSA|PKCS1|SHA384时，若初始化传入的是RSA512密钥，则因不满足长度约束，不支持该规格。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/x9nt4wp0TzuTKCpxT9H5gA/note_3.0-zh-cn.png)       
+       
+从API版本26.0.0开始，支持OnlyVerify模式。
+      
+     
     
     
      []()[]()     
 #### [h2]PSS模式下的OnlySign/OnlyVerify
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/7cyaw0ULTgeIBMm4XPrMXQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/4QzLYkRzQjqvgeyvNyYdNw/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，支持PSS模式的OnlySign/OnlyVerify。
        
@@ -339,7 +339,7 @@ ECDSA（Elliptic Curve Digital Signature Algorithm，椭圆曲线数字签名算
      
 如表所示，各取值范围（即[]中的内容）中，只能选取一项完成字符串拼接。举例说明，当需要非对称密钥类型为ECC224、摘要算法为SHA256的密钥时，其字符串参数为"ECC224|SHA256"，OnlySign和OnlyVerify模式下的签名验签，其字符串参数为"ECC224|SHA256|OnlySign"和"ECC224|SHA256|OnlyVerify"。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/2U_bPBTeQhmtaYnTXNCAHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/cbbMOHJSR0eMgKs-Q-59tA/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，支持ECC的OnlySign/OnlyVerify。
        
@@ -423,7 +423,7 @@ DSA（Digital Signature Algorithm，数字签名算法）的安全性基于整�
      
 如表中最后一行所示，为了兼容由密钥参数生成的密钥，DSA签名验签参数输入密钥类型时支持不带长度，签名验签运算取决于实际输入的密钥长度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/yDLknDd_S0y0NBwqUMT4_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/8o2FWSXiRSKXKiFDYmykzg/note_3.0-zh-cn.png)       
        
 当使用DSA算法并设置摘要算法为NoHash时，则不支持分段签名或分段验签。
       

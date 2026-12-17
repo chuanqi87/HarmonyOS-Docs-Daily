@@ -16,4 +16,7 @@
 - [媒体开发指导(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-dev--c)
  
  
+- [Media Kit常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-frequently-asked-questions)
+ 
+ 
 - [Media Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-glossary)

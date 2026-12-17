@@ -136,9 +136,9 @@ ModuleImportStack:
   
 若不一致，则为应用版本号降级导致更新失败，应用需要更新版本号。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/RTdiVg-gRleM0fBH4YDX9Q/zh-cn_image_0000002821756087.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/zik1CF40TzyeB2n6pr5L4g/zh-cn_image_0000002834464247.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/np8lacQ6Q_ifqhYecQm0aA/zh-cn_image_0000002793036152.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/dJAfKuSnSFCMMEq9uL3yaw/zh-cn_image_0000002806144494.png)
   
 
 - 
@@ -146,7 +146,7 @@ ModuleImportStack:
   
 查看反编译后的abc文件为normalized ohmurl格式。可以在文件内搜索@normalized：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/dfEm7AVJRS2BAqvWqinitQ/zh-cn_image_0000002792876184.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/X4cFcGACS4WQkWUzi0Q79A/zh-cn_image_0000002834384253.png)
   
 
 - 
@@ -194,13 +194,13 @@ ModuleImportStack:
   
 情况一：搜索不到完整的文件名，但可以搜索到相似的名字。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/vIS2YvONQ6aVabgvTSdM1Q/zh-cn_image_0000002821836089.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/9o34nrVKQySEsKEbwowl3Q/zh-cn_image_0000002805984562.png)
   
  解决办法：每行的第一个和第二个分号之间会有完整的名字，报错中的文件名和编译产物中的文件名需要修改为一致。
   
 情况二：filesInfo.txt搜索不到这个文件，在编译产物区域也找不到对应产物的文件生成。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/cazFsFGbSi6-cfcX78-bOA/zh-cn_image_0000002821756089.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/hHfe5WtkS36T6s3MhoIt8A/zh-cn_image_0000002834464249.png)
   
  解决方法：每个被打入abc的文件都会在编译产物中生成，如entry包、har包。开发者如果在对应路径没有查到该文件，则排查是否为动态加载文件。
   

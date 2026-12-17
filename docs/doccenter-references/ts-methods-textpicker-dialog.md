@@ -6,7 +6,7 @@
     
 根据指定的选择范围创建文本滑动选择器，展示在弹窗上。该组件适用于设置页面、表单录入、数据筛选等需要用户从预设选项中选择文本的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/HpOSmkQIQomltPHwRqFJDQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/mwHdFLzmSDOGyM7dtkJ47Q/note_3.0-zh-cn.png)      
       
        
 -         
@@ -39,7 +39,7 @@ static show(options?: TextPickerDialogOptions)
      
 定义文本滑动选择器弹窗并弹出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/rt0u0oNHTUKlqg5Ac3Ow8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/TmD2pkCCSfGbPwo-eJXLLg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 18开始废弃，建议使用[showTextPickerDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#showtextpickerdialog)替代。showTextPickerDialog需先获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例后再进行调用。
        
@@ -929,7 +929,7 @@ value值必须在range参数定义的选项范围内，不支持包含转义字�
      []()[]()     
 #### 示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/f9MCNXPhTvamN8qF-ZtllQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/iIiFK3dHRi2tIqBnPVPDAw/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[showTextPickerDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#showtextpickerdialog)来明确UI的执行上下文。
       
@@ -998,7 +998,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/6p-7NsdaSqWeKmZ-gAZPyA/zh-cn_image_0000002821839237.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/b_oB_DijTMGqiVwwXAfmJg/zh-cn_image_0000002834467403.gif)
     
     
      []()[]()     
@@ -1088,7 +1088,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/8s2G1kJLQayHgRv_jXFADg/zh-cn_image_0000002821759237.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Ykc1PoBETiupvTFSaF14WQ/zh-cn_image_0000002806147648.png)
     
     
      []()[]()     
@@ -1155,7 +1155,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Zwu5tl6wRmeHbIj_XV7yyQ/zh-cn_image_0000002793039304.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/20y8dLjITmKgr9k7X_BQBA/zh-cn_image_0000002834387405.gif)
     
     
      []()[]()     
@@ -1199,7 +1199,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/3CKvWmGuTpCc4BfPc3hf2Q/zh-cn_image_0000002792879334.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/QGERGpIORvy2pwfNjNwgRw/zh-cn_image_0000002805987716.png)
     
     
      []()[]()     
@@ -1247,7 +1247,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/TEZvxqxGTTCNY3NM_UjgYg/zh-cn_image_0000002821839239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Kwb9adMZSZ6K1mUmO8NzhA/zh-cn_image_0000002834467405.png)
     
     
      []()[]()     
@@ -1292,7 +1292,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/bxHBDlbdSVSrlATOujRS5A/zh-cn_image_0000002821759239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/njH6GDCcSSuWpqYeKbKv0A/zh-cn_image_0000002806147650.png)
     
     
      []()[]()     
@@ -1336,7 +1336,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/gqS8fuUPRs6EDJ3B6QzNiQ/zh-cn_image_0000002793039306.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/CjbyduQgT-megtFK4kmZUA/zh-cn_image_0000002834387407.gif)
     
     
      []()[]()     
@@ -1377,7 +1377,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/7rG-FJUSRFSvlFmjFgCVyQ/zh-cn_image_0000002792879336.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/buxYTbgFQN6Wmb-xZ9933Q/zh-cn_image_0000002805987718.gif)
     
     
      []()[]()     
@@ -1417,7 +1417,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/dT6GbfbWTa-WJ9hA3JkaHA/zh-cn_image_0000002821839241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/DfQND_6xSXy4_JW7PymmSw/zh-cn_image_0000002834467407.png)
     
     
      []()[]()     
@@ -1458,7 +1458,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-MKdBEQ2SKS58zhJyi5VPg/zh-cn_image_0000002821759241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/f9D4mOBQRM2O4rTfDsttrQ/zh-cn_image_0000002806147652.png)
     
     
      []()[]()     
@@ -1499,4 +1499,4 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/h4b1wpZ5The3VRlQ-gimyQ/zh-cn_image_0000002793039308.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/9WVeFTfERui53KVgKjs2LA/zh-cn_image_0000002834387409.gif)

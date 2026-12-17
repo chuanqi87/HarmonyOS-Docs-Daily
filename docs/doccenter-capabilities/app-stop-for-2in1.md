@@ -15,25 +15,25 @@ PC/2in1设备上常见的应用退出场景主要包括：
 -        
 关闭按钮退出：用户点击主窗口三键区中的关闭按钮，关闭当前应用窗口。这是最常见的窗口退出方式。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/xEcwzNcYSLujJqjeGQNahw/zh-cn_image_0000002821836025.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Jc2lpjpnTxuBYEJNL7SgYA/zh-cn_image_0000002805984498.png)
       
       
 -        
 快捷栏退出：用户在快捷栏右键点击应用图标，并选择“退出”或“关闭所有窗口”，触发应用级别的关闭流程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/GLrNgtHKRO-yAS2A7X6-2A/zh-cn_image_0000002821756025.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/S3afuf0oR_CNg1qo_xzniA/zh-cn_image_0000002834464185.png)
       
       
 -        
 托盘退出：用户在系统托盘区域右键点击应用图标，并选择“退出”，触发应用级别的关闭流程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/vjX_mZdFRr2aBRnIvM5Pcg/zh-cn_image_0000002793036090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/O_6BPr2nR1WvclR8DH7WeQ/zh-cn_image_0000002806144432.png)
       
       
 -        
 关机退出：用户执行系统关机、重启等操作时，系统会依次关闭所有应用，并触发应用退出流程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/q9DB4TETTJagEvUExlI-cw/zh-cn_image_0000002792876122.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/-A1FXc14TFKKL1ZABFM1-A/zh-cn_image_0000002834384191.png)
       
      
      
@@ -63,7 +63,7 @@ PC/2in1设备上常见的应用退出场景主要包括：
 - 最后，系统销毁UIAbility实例，依次回调onWindowStageWillDestroy()、onWindowStageDestroy()、onDestroy()。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/-deeSRxbTcmd9v53j54zCA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/DItb6BImT52PHnhmvDpazQ/note_3.0-zh-cn.png)       
        
 在PC/2in1设备上，当应用窗口由可见变为不可见（如点击最小化按钮）时，系统并不会驱动UIAbility进入后台状态。这一生命周期行为与Phone设备存在本质差异，详见[不同设备UIAbility生命周期的差异化行为](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-lifecycle#不同设备uiability生命周期的差异化行为)。
       
@@ -151,7 +151,7 @@ export default class EntryAbility extends UIAbility {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/DEWt4igNRuCDcnFCwHE96w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/pOIYrGPTR7uNv1nY-rLE-Q/note_3.0-zh-cn.png)       
        
         
 - on('windowStageEvent')接口无法保证生命周期状态切换间的顺序，对于关注状态间切换顺序的场景，建议从API版本20开始使用[on('windowStageLifecycleEvent')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#onwindowstagelifecycleevent20)接口。
@@ -213,7 +213,7 @@ export default class EntryAbility extends UIAbility {
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/LNfpbXrpTXORHfro2LjB_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Q4WueKRUS2KGt8xc7Y8EvA/note_3.0-zh-cn.png)       
        
 onPrepareToTerminate、onPrepareToTerminateAsync、onPrepareTermination、onPrepareTerminationAsync需要申请ohos.permission.PREPARE_APP_TERMINATE权限。
       
@@ -355,7 +355,7 @@ export default class EntryAbility extends UIAbility {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gzXbhvEUSnmrFhoh5YlE_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/kLpNC0FYQyqgACx_r4FaXg/note_3.0-zh-cn.png)       
        
 当用户通过关闭按钮关闭单个窗口时，应用可以监听窗口退出或UIAbility预关闭来拦截管理流程。系统回调遵循以下优先级：优先回调窗口的on('windowWillClose')，如果应用未注册该回调，则回调窗口的on('windowStageClose')；若以上两者应用都未注册，系统将回调UIAbility的onPrepareToTerminateAsync或onPrepareToTerminate，其中异步回调会优先执行。
       
@@ -418,7 +418,7 @@ export default class MyAbilityStage extends AbilityStage {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/t-7NXkHYSCqTLjrScRfKaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/VUU7rsF2TxeL9aX2x6FxYg/note_3.0-zh-cn.png)       
        
         
 - 应用级预关闭时，预关闭回调遵循以下优先级：优先回调AbilityStage.onPrepareTerminationAsync，若未实现则回调AbilityStage.onPrepareTermination。若两者均未实现，则逐一回调该AbilityStage下各个正在运行的UIAbility的onPrepareToTerminate。

@@ -6,22 +6,16 @@
     
 容器断点组件[ContainerReader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader)是ArkUI提供的一种响应式布局解决方案，从API版本26.0.0开始，允许开发者基于容器尺寸而非窗口尺寸实现自适应布局。与传统的窗口断点相比，容器断点提供了更细粒度的布局控制能力，使得组件能够在不同的容器尺寸下呈现不同的布局效果。
     
-ContainerReader在实际开发中常用于[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)、[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)或[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)容器内部、[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)以及[自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components)内部场景，提供实时尺寸获取、断点值获取和自定义断点阈值核心功能。
+ContainerReader在实际开发中常用于[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)、[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)或[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)容器内部、[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)以及[自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components)内部场景，提供以下关键能力：
     
-     []()[]()     
-#### 能力范围
      
-ContainerReader提供以下关键能力。
-     
-      
 - 容器级尺寸感知：基于组件自身实际尺寸确定断点值，而非窗口尺寸。适用于组件级响应式布局、嵌套布局场景和可复用组件开发。
-      
-- 双向绑定实时获取：通过状态变量实时获取容器尺寸和断点信息。
-      
-- 宽度/高度双模式：同时支持宽度断点和高度断点，满足不同维度的自适应需求。
-      
-- 自定义断点阈值：通过[breakpointConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader#breakpointconfig)属性灵活配置不同尺寸区间对应的布局策略。
      
+- 双向绑定实时获取：通过状态变量实时获取容器尺寸和断点信息。
+     
+- 宽度/高度双模式：同时支持宽度断点和高度断点，满足不同维度的自适应需求。
+     
+- 自定义断点阈值：通过[breakpointConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader#breakpointconfig)属性灵活配置不同尺寸区间对应的布局策略。
     
     
      []()[]()     
@@ -29,10 +23,10 @@ ContainerReader提供以下关键能力。
      
 从API版本26.0.0开始，[ContainerReader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader)组件在不同父容器类型下的布局规格如下。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/X1uAFqtoT9WzpEb7V6s1Fw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/t1xqm29jQuS8TPrBez_YAQ/note_3.0-zh-cn.png)       
        
         
-- 当父容器为Flex组件、Row组件或Column组件时，ContainerReader会占满父容器剩余空间，Flex的弹性特性生效优先级不变。
+- 当父容器为Flex组件、Row组件或Column组件时，ContainerReader会撑满父容器剩余空间，Flex的弹性特性生效优先级不变。
         
 - 当父容器为其他容器类型时，ContainerReader会撑满父容器。
         
@@ -47,7 +41,7 @@ ContainerReader提供以下关键能力。
                       
           | Flex、Row、Column          | 撑满父容器。          | 撑满父容器剩余空间。        
         
-          | 其他类型组件          | 撑满父组件。          | 撑满父组件。        
+          | 其他类型组件          | 撑满父容器。          | 撑满父容器。        
              
      
      
@@ -82,7 +76,7 @@ struct Example {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/bi9HEAr7R2KA2U21gr_ipA/zh-cn_image_0000002793036510.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Z0B01Uk9R22Nw76q9_oKLQ/zh-cn_image_0000002806144856.png)
      
 [ContainerReader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader)作为Flex、Row或Column的子组件使用时，会优先为非ContainerReader类型的子组件测算尺寸，再结合父容器剩余空间与开发者设置为ContainerReader组件分配空间。这在固定内容与自适应内容并存的场景中较为适用。
      
@@ -124,9 +118,9 @@ struct Example {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/atTyoOWRRkCfIQIM3LY1lg/zh-cn_image_0000002792876542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/vgrrGcMTTaepIQXCdl3NKw/zh-cn_image_0000002834384613.png)
      
-当Flex、Row或Column容器中有多个[ContainerReader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader)子组件时，按开发者书写顺序第一个ContainerReader会占满剩余空间，此时其余ContainerReader组件的主轴大小为0。但开发者可以通过layoutWeight属性使多个ContainerReader平分剩余空间。
+当Flex、Row或Column容器中有多个[ContainerReader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader)子组件时，按开发者书写顺序第一个ContainerReader会撑满剩余空间，此时其余ContainerReader组件的主轴大小为0。但开发者可以通过layoutWeight属性使多个ContainerReader平分剩余空间。
      
 ```TypeScript
 import {ContainerReader,  Size} from '@kit.ArkUI';
@@ -188,7 +182,7 @@ struct Example {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/JDSyT6pTTMmq2jf-gEEI-A/zh-cn_image_0000002821836447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/VVk5Z2VCTm2_8nyOxd9FrQ/zh-cn_image_0000002805984920.png)
     
     
      []()[]()     
@@ -225,7 +219,7 @@ ContainerReader({
      
 尺寸计算时机
      
-[ContainerReader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader)的尺寸由父容器和自身布局确定，不受子组件影响。在ContainerReader组件尺寸测算时，先根据父组件和自身设置确认自身尺寸，然后再做子组件的展开尺寸测算。为防止在节点未尺寸测算前的生命周期中使用ContainerReader组件双向绑定的size状态变量，需要给双向绑定状态变量一个初始值。
+[ContainerReader](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-containerreader)的尺寸由父容器和自身布局确定，不受子组件影响。在ContainerReader组件尺寸测算时，先根据父容器和自身设置确认自身尺寸，然后再做子组件的展开尺寸测算。为防止在节点未尺寸测算前的生命周期中使用ContainerReader组件双向绑定的size状态变量，需要给双向绑定状态变量一个初始值。
      
 因此请确保，父容器有明确尺寸，含有ContainerReader组件的父容器不应依赖子节点确认自身大小，ContainerReader组件不依赖自身子节点大小确认尺寸。
     
@@ -233,7 +227,7 @@ ContainerReader({
      []()[]()     
 #### 获取ContainerReader容器尺寸
      
-ContainerReader的主要接口包括ContainerReader和breakpointConfig。
+ContainerReader的主要接口和属性包括ContainerReader和breakpointConfig。
      
       
 -        
@@ -265,7 +259,7 @@ breakpointConfig属性
        
 ```TypeScript
 // 示例1：数组超过最大长度[320, 600, 840, 1440, 2000, 3000]
-// 超过部分被忽略，使用系统默认：[320, 600, 840, 1440]
+// 数组超过最大长度，使用系统默认断点：[320, 600, 840, 1440]
 .breakpointConfig({ width: [320, 600, 840, 1440, 2000, 3000] })
 
 // 示例2：数组非递增[100, 50, 300, 400]
@@ -320,12 +314,12 @@ ContainerReader({
         
 - 撑满父容器：当ContainerReader是父容器的唯一子组件时，自动撑满父容器。
         
-- 撑满剩余空间：当父容器Flex、Row或Column有非ContainerReader类型的子组件时，ContainerReader占满剩余空间。
+- 撑满剩余空间：当父容器Flex、Row或Column有非ContainerReader类型的子组件时，ContainerReader撑满剩余空间。
         
 - 按比例分配剩余空间：当父容器Flex、Row或Column有多个ContainerReader子组件时，ContainerReader通过layoutWeight分配剩余空间。
        
        
-情况二：可以为ContainerReader设置布局约束等尺寸属性来约束其尺寸。当Flex、Row或Column容器中有多个ContainerReader子组件时，一般情况下按开发者书写顺序第一个ContainerReader会占满剩余空间，此时其余ContainerReader组件的主轴大小为0。当开发者给书写顺序靠前的ContainerReader设置了尺寸约束时，会按尺寸约束分配给ContainerReader空间，再将剩余空间分配给开发者写的下一个ContainerReader。
+情况二：可以为ContainerReader设置布局约束等尺寸属性来约束其尺寸。当Flex、Row或Column容器中有多个ContainerReader子组件时，一般情况下按开发者书写顺序第一个ContainerReader会撑满剩余空间，此时其余ContainerReader组件的主轴大小为0。当开发者给书写顺序靠前的ContainerReader设置了尺寸约束时，会按尺寸约束分配给ContainerReader空间，再将剩余空间分配给开发者写的下一个ContainerReader。
        
 以情况一的撑满父容器为例，Flex给子组件ContainerReader分配与Flex等大的空间。
        
@@ -358,7 +352,7 @@ struct Example {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/DBI1QbmkRZapIZDTUEQ5mg/zh-cn_image_0000002793036510.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ZQfeywhHSY-GjcA3lJ0R0g/zh-cn_image_0000002806144856.png)
       
      
     
@@ -425,13 +419,13 @@ struct MultiContainerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/s6e-tTHuSvqjpdWQEPKy_g/zh-cn_image_0000002821756449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/8M01b9qsSxi7WufLsCrgXw/zh-cn_image_0000002834464607.png)
     
     
      []()[]()     
 #### 网格组件根据自身容器断点设置列数
      
-在多设备开发中，网格组件（如[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)）可以根据自身容器尺寸设置不同的列数，实现自适应的列表布局。
+在多设备开发中，网格组件（如[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)）可以根据自身容器尺寸设置不同的列数，实现自适应的网格布局。
      
 ```TypeScript
 import {ContainerReader,  Size} from '@kit.ArkUI';
@@ -504,7 +498,7 @@ struct GridBreakpointExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/SfK7z91fR6eap0HGMFdEDg/zh-cn_image_0000002793036512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/rV4LqsHpQemwdFPX6XTpcQ/zh-cn_image_0000002806144858.png)
     
     
      []()[]()     
@@ -577,7 +571,7 @@ struct AdaptiveCardExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Ey8Ch91IRNqK88D4PAh5-A/zh-cn_image_0000002792876544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/eHCqI3ZtSr6MIdlYOXrQKg/zh-cn_image_0000002834384615.png)
     
     
      []()[]()     
@@ -696,8 +690,8 @@ struct SplitLayoutExample {
      
 窄屏时上下排列。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/32lkA_RpSXiGj61Ish9a6Q/zh-cn_image_0000002821836449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/cS6R9PL9QKW42dI2au-Neg/zh-cn_image_0000002805984922.png)
      
 宽屏时左右排列。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/9V-7D7O9RG-aXdcY333yeg/zh-cn_image_0000002821756451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/bTB3vYjuRlSTZv8fsDZieg/zh-cn_image_0000002834464609.png)

@@ -236,7 +236,7 @@ daemon
 是否启用守护进程编译。
  
 
-- true（缺省默认值）：启用。
+- true（默认值）：启用。
 
 - false：不启用。
 
@@ -252,7 +252,7 @@ incremental
 是否启用增量编译。
  
 
-- true（缺省默认值）：启用。
+- true（默认值）：启用。
 
 - false：不启用。
 
@@ -268,7 +268,7 @@ parallel
 是否启用并行编译。
  
 
-- true（缺省默认值）：启用。
+- true（默认值）：启用。
 
 - false：不启用。
 
@@ -286,7 +286,7 @@ typeCheck
 
 - true：启用。
 
-- false（缺省默认值）：不启用。
+- false（默认值）：不启用。
 
   
  
@@ -302,7 +302,7 @@ optimizationStrategy
 
 - performance：性能优先模式，可加快构建速度，但会占用更多内存。
 
-- memory（缺省默认值）：内存优先模式，可以减少编译内存占用。
+- memory（默认值）：内存优先模式，可以减少编译内存占用。
 
  
  说明： 
@@ -359,7 +359,7 @@ level
 
 - debug：调测日志。
 
-- info（缺省默认值）：基本信息日志。
+- info（默认值）：基本信息日志。
 
 - warn：告警日志。
 
@@ -409,7 +409,7 @@ stacktrace
 
 - true：启用。
 
-- false（缺省默认值）：不启用。
+- false（默认值）：不启用。
 
   
   
@@ -473,7 +473,7 @@ exposeGC
 是否启用GC（Garbage Collection，内存回收），启用后会优化编译过程的峰值内存。
  
 
-- true（缺省默认值）：启用。
+- true（默认值）：启用。
 
 - false：不启用。
 
@@ -593,7 +593,7 @@ enableSignTask
 是否启用HAP或HSP签名任务。
  
 
-- true（缺省默认值）：启用。
+- true（默认值）：启用。
 
 - false：不启用。
 
@@ -639,7 +639,7 @@ ohos.pack.compressLevel
 设置打包hap（压缩so）或app（压缩hap）时的压缩率等级。压缩率越高，压缩速度越慢。
  
 
-- fast（缺省默认值）：最低等级的压缩率，压缩速度最快。
+- fast（默认值）：最低等级的压缩率，压缩速度最快。
 
 - standard：适中等级的压缩率，压缩速度适中。
 
@@ -659,7 +659,7 @@ hvigor.analyzeHtml
 
 - true：生成构建可视化html文件。生成的html文件存放在工程的.hvigor/report目录下，该文件可直接在浏览器中打开。
 
-- false（缺省默认值）：不生成构建可视化html文件。
+- false（默认值）：不生成构建可视化html文件。
 
   
  
@@ -677,7 +677,7 @@ hvigor.dependency.useNpm
 
 - true：对于任意Node版本，都使用npm下载依赖。
 
-- false（缺省默认值）：Node.js版本 ≥ 16时，使用pnpm下载依赖；Node.js版本 ＜ 16时，使用npm下载依赖。
+- false（默认值）：Node.js版本 ≥ 16时，使用pnpm下载依赖；Node.js版本 ＜ 16时，使用npm下载依赖。
 
   
  
@@ -693,7 +693,7 @@ ohos.compile.lib.entryfile
 
 - true：表示从模块的入口文件开始编译，将编译入口文件及被引用的文件，没被引用的文件不会参与编译流程。
 
-- false（缺省默认值）：表示将src/main/ets下的ets和ts文件进行全量编译，涉及到以下场景：
+- false（默认值）：表示将src/main/ets下的ets和ts文件进行全量编译，涉及到以下场景：
 
 - 构建HSP时，存在于src/main/ets下的ets和ts文件都会被编译到产物中。
 
@@ -773,7 +773,7 @@ hvigor.enableMemoryCache
 是否开启缓存，开启缓存会加快增量编译速度，关闭缓存能够节省内存占用，但是会增加增量编译时间。
  
 
-- true（缺省默认值）：开启。
+- true（默认值）：开启。
 
 - false：不开启。
 
@@ -809,7 +809,7 @@ ohos.nativeResolver
 ArkTS编译过程中是否使用高性能插件进行依赖寻址，使用高性能插件可以降低编译过程的峰值内存，加快编译速度。
  
 
-- true（缺省默认值）：使用。
+- true（默认值）：使用。
 
 - false：不使用。
 
@@ -825,7 +825,7 @@ ohos.arkCompile.noEmitJs
 ArkTS编译过程中是否生成js中间产物，不生成中间产物可以减少编译时间和内存占用。
  
 
-- true（缺省默认值）：不生成。
+- true（默认值）：不生成。
 
 - false：生成。
 
@@ -853,7 +853,7 @@ ohos.arkCompile.singleFileEmit
 是否开启单文件解析完成后写入磁盘的能力，开启后可以降低编译过程的峰值内存。
  
 
-- true（缺省默认值）：开启。
+- true（默认值）：开启。
 
 - false：不开启。
 
@@ -881,7 +881,7 @@ hvigor.keepDependency
 是否保持hsp中的所有依赖。如果保持则不对依赖进行处理，如果不保持，则只会保留hsp模块中的hsp相关依赖。
  
 
-- true（缺省默认值）：保持。
+- true（默认值）：保持。
 
 - false：不保持。
 
@@ -899,7 +899,7 @@ ArkTS编译转换后的产物，bundleName字段是否为空值。
 
 - true：bundleName字段的值是空值。
 
-- false（缺省默认值）：bundleName字段是应用实际的包名。
+- false（默认值）：bundleName字段是应用实际的包名。
 
  
  说明： 
@@ -921,7 +921,7 @@ ohos.uiTransform.Optimization
 
 - true：开启，bundleName字段的值是变量。
 
-- false（缺省默认值）：不开启，bundleName字段是应用实际的包名。
+- false（默认值）：不开启，bundleName字段是应用实际的包名。
 
  
  说明： 
@@ -943,7 +943,7 @@ ohos.har.excludeHspDependencies
 
 - true：排除。
 
-- false（缺省默认值）：不排除。
+- false（默认值）：不排除。
 
   
  
@@ -959,7 +959,7 @@ ohos.processLib.optimization
 
 - true：启用。
 
-- false（缺省默认值）：不启用。
+- false（默认值）：不启用。
 
   
  
@@ -975,7 +975,7 @@ release模式开启混淆时，是否优化三方依赖中混淆配置文件的�
 
 - true：优化。
 
-- false（缺省默认值）：不优化。
+- false（默认值）：不优化。
 
   
  
@@ -989,7 +989,7 @@ hvigor.incremental.optimization
 是否开启任务增量判断优化，开启后可以减少编译时间。
  
 
-- true（缺省默认值）：开启，执行增量任务时，会缓存输入输出方法的结果，后续再次调用时会直接读取缓存结果，减少多次调用的开销。
+- true（默认值）：开启，执行增量任务时，会缓存输入输出方法的结果，后续再次调用时会直接读取缓存结果，减少多次调用的开销。
 
 - false：不开启，执行增量任务时，需要多次调用任务的输入输出方法。
 
@@ -1007,7 +1007,7 @@ hvigor.task.schedule.optimization
 是否开启任务调度优化，开启后可以减少编译时间。
  
 
-- true（缺省默认值）：开启，通过优先执行CompileArkTs及其依赖的任务，能够尽早启动编译任务CompileArkTs，从而减少构建时间。
+- true（默认值）：开启，通过优先执行CompileArkTs及其依赖的任务，能够尽早启动编译任务CompileArkTs，从而减少构建时间。
 
 - false：不开启，任务调度时，待执行队列中的任务依次执行，增量构建的执行时间受到CompileArkTs任务开始执行时间的影响，CompileArkTs任务越晚执行，构建时间可能越长。
 
@@ -1025,7 +1025,7 @@ ohos.byteCodeHar.integratedOptimization
 
 - true：开启。
 
-- false（缺省默认值）：不开启。
+- false（默认值）：不开启。
 
   
  
@@ -1041,7 +1041,7 @@ ohos.rollupCache.usePathPlaceholder
 
 - true：是，即缓存中是占位符。
 
-- false（缺省默认值）：否，即缓存中是绝对路径。
+- false（默认值）：否，即缓存中是绝对路径。
 
   
  
@@ -1055,7 +1055,7 @@ ohos.rollupCache.useSourceHash
 是否将build目录下rollup缓存中的源码替换为对应的hash内容，减少缓存大小。该功能是实验特性，可以提升缓存对比和读写性能。
  
 
-- true（缺省默认值）：是，即缓存源码hash。
+- true（默认值）：是，即缓存源码hash。
 
 - false：否，即缓存源码内容。
 
@@ -1071,7 +1071,7 @@ ohos.arkCompile.writeRollupCache
 build目录下是否写入rollup缓存。
  
 
-- true（缺省默认值）：写缓存。
+- true（默认值）：写缓存。
 
 - false：不写缓存。
 
@@ -1105,7 +1105,7 @@ ohos.dependencies.types.enable
 
 - true：收集。
 
-- false（缺省默认值）：不收集。
+- false（默认值）：不收集。
 
   
  
@@ -1121,7 +1121,7 @@ ohos.defaults.release.cmakebuildtype
 
 - Debug：不优化代码，附加调试信息。
 
-- Release（缺省默认值）：最大化优化代码，但不包含调试信息。
+- Release（默认值）：最大化优化代码，但不包含调试信息。
 
 - RelWithDebInfo：近似于Release模式，既进行了代码优化，同时保留部分调试信息。
 
@@ -1149,7 +1149,7 @@ ohos.defaults.autoLazyImport
 
 - true：添加。
 
-- false（缺省默认值）：不添加。
+- false（默认值）：不添加。
 
  
  说明： 
@@ -1187,7 +1187,7 @@ ohos.rollup.transform.useUnifiedAst
 是否开启ArkTS编译转换过程中的AST（抽象语法树）合一优化。
  
 
-- true（缺省默认值）：开启，编译过程中将多个AST合并为统一AST，可有效降低编译峰值内存、缩短全量编译时间。
+- true（默认值）：开启，编译过程中将多个AST合并为统一AST，可有效降低编译峰值内存、缩短全量编译时间。
 
 - false：不开启，编译过程中各阶段独立维护各自的AST。
 

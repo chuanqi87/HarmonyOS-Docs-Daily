@@ -4,7 +4,7 @@
 # Enums
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/VEoeBDsSRdqv4uJx4gnHGw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/SB9OjCtNRWacLhCd5si8BQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -959,7 +959,7 @@ VoIP视频通话（该流类型起播时，会触发开启3A算法）。
      []()[]()     
 #### AudioPrivacyType10+
      
-表示对应播放音频流是否支持被其他应用录制的枚举。
+播放音频流的隐私类型枚举，用于表示音频流是否允许被其他应用录制、是否允许通过屏幕投射。
      
 系统能力： SystemCapability.Multimedia.Audio.PlaybackCapture
      
@@ -967,17 +967,11 @@ VoIP视频通话（该流类型起播时，会触发开启3A算法）。
                
           | 名称          | 值          | 说明        
                       
-          | PRIVACY_TYPE_PUBLIC          | 0          | 表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流。        
+          | PRIVACY_TYPE_PUBLIC          | 0          | 表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流，为默认值。媒体类音频（如[STREAM_USAGE_MUSIC](#streamusage)、[STREAM_USAGE_MOVIE](#streamusage)、[STREAM_USAGE_GAME](#streamusage)、[STREAM_USAGE_AUDIOBOOK](#streamusage)）可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如[STREAM_USAGE_VOICE_COMMUNICATION](#streamusage)、[STREAM_USAGE_VIDEO_COMMUNICATION](#streamusage)），这些VoIP类音频流也不会被屏幕投射。        
         
           | PRIVACY_TYPE_PRIVATE          | 1          | 表示音频流不可以被其他应用录制或屏幕投射。        
         
-          | PRIVACY_TYPE_SHARED21+          | 2          |           
-表示音频流可以被屏幕投射，包含隐私类型的流。
-          
-例如，在PRIVACY_TYPE_PUBLIC策略下，[STREAM_USAGE_VOICE_COMMUNICATION](#streamusage)类型音频流不会被屏幕投射。
-          
-然而，在PRIVACY_TYPE_SHARED策略下，这些音频流将会允许被屏幕投射。
-                 
+          | PRIVACY_TYPE_SHARED21+          | 2          | 表示音频流可以被屏幕投射，包含隐私类型的流。仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频（如[STREAM_USAGE_VOICE_COMMUNICATION](#streamusage)、[STREAM_USAGE_VIDEO_COMMUNICATION](#streamusage)）可以被屏幕投射，但不可以被其他应用录制。        
              
      
     
@@ -1138,7 +1132,9 @@ Mic音频源。
                  
         
           | SOURCE_TYPE_VOICE_COMMUNICATION          | 7          |           
-语音通话场景的音频源。该流类型启动录音时，会触发开启3A算法。
+语音通话场景的音频源。
+          
+在API版本23之前，单独启动录制不会开启3A算法，需同时使用[StreamUsage](#streamusage).STREAM_USAGE_VOICE_COMMUNICATION或[StreamUsage](#streamusage).STREAM_USAGE_VIDEO_COMMUNICATION类型播放才会触发开启3A算法。在API版本23及更高的版本中，单独启动此类型的录制，也会开启3A算法。
           
 系统能力： SystemCapability.Multimedia.Audio.Core
                  
@@ -1189,7 +1185,7 @@ Mic音频源。
         
           | MODE_MEDIA          | 0x1          | 媒体模式。录制媒体、语音消息和未知类型的音频流。        
         
-          | MODE_EXCLUDING_SELF          | 0x8000          | 排除自身模式。录制除应用自身播放的音频以外的音频流。        
+          | MODE_EXCLUDING_SELF          | 0x8000          | 排除自身模式。不录制发起内录的进程播放的音频。        
              
      
     
@@ -1405,7 +1401,7 @@ Mic音频源。
      
 表示音频内容类型的枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/nFn-HBYVT0iAhocxoktLWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/kF51ivs0QiikgkMODRwcpw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 10开始废弃，建议使用[StreamUsage](#streamusage)替代。
       
@@ -1437,7 +1433,7 @@ Mic音频源。
      
 表示活跃设备类型的枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/LKwXVFUDRPSrsxeK_Ikmhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/sR1TnN8pQgiuAxbiXD_UaQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[CommunicationDeviceType](#communicationdevicetype9)替代。
       
@@ -1461,7 +1457,7 @@ Mic音频源。
      
 表示中断事件返回类型的枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/AQerbq3CQjuEIYo3qcwMxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/HGRfmQ8lRNmHNAfgMRJUZQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[InterruptType](#interrupttype)替代。
       

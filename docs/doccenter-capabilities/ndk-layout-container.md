@@ -98,7 +98,7 @@ inline std::shared_ptr<ArkUIFlexNode> CreateFlexWrapExample()
      
 此时，CreateFlexContainer()已将Flex组件的换行行为设置为ARKUI_FLEX_WRAP_WRAP，因此当子组件总宽度超过容器宽度时，布局会自动换行；而第三个子组件调用SetAlignSelf()后，会按照自身的交叉轴对齐规则摆放，而不是使用容器设置的ARKUI_ITEM_ALIGNMENT_CENTER。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/7OdSyO25QFam3HhV9VekYQ/zh-cn_image_0000002821756885.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/9kw-SFE6TWeR5eB-9vh4dA/zh-cn_image_0000002834465039.jpg)
      
 如果要将布局方向改为纵向，则可将direction改为ARKUI_FLEX_DIRECTION_COLUMN。此时代码结构保持不变，主轴和交叉轴上的摆放逻辑也保持一致。
     
@@ -157,7 +157,7 @@ inline std::shared_ptr<ArkUIRowNode> CreateFlexGrowExample()
      
 示例中三个子组件的flexGrow值分别为1、2、1，因此在容器存在剩余空间时，中间子组件会占据更多宽度。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/WtURMboiTlSkM10_FHaNEA/zh-cn_image_0000002793036948.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/R6yFTWBtTua-f-eHMu6qiA/zh-cn_image_0000002806145290.jpg)
     
     
      []()[]()     
@@ -195,7 +195,7 @@ inline std::shared_ptr<ArkUIRowNode> CreateLayoutWeightExample()
      
 示例中三个子组件的layoutWeight值分别为1、2、1，因此中间子组件会分得更多主轴空间。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/m8YQOdHTRgmHQdBUJo8F8w/zh-cn_image_0000002792876978.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/s5s1pijiQmuNAoZCRUQT9g/zh-cn_image_0000002834385047.jpg)
     
     
      []()[]()     
@@ -236,4 +236,4 @@ inline std::shared_ptr<ArkUIRowNode> CreateDisplayPriorityExample()
      
 示例先设置了较窄的Row容器宽度，再分别设置3、2、1三个优先级。当空间不足时，优先级最低的第三个子组件会先隐藏。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/QdQvIGw3SHy-UrSbd3XuOg/zh-cn_image_0000002821836883.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/IQps_lfTSxyNYWBeylqHBQ/zh-cn_image_0000002805985354.jpg)

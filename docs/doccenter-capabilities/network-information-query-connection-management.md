@@ -31,7 +31,7 @@
  
 图 1 连接到指定网络效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/zWUkbtDxQeWsITTszs6hVQ/zh-cn_image_0000002821757349.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ZIf-Tfp8Qv6AltVAZmFZQA/zh-cn_image_0000002806145754.gif)
  
   
 []()[]()
@@ -39,7 +39,7 @@
 
 连接到指定Wi-Fi场景主要通过[@ohos.wifiManager (WLAN)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-wifimanager)模块结合[@ohos.net.connection (网络连接管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection)模块相关API来实现。通过@ohos.wifiManager模块检查Wi-Fi是否启用，获取系统扫描的Wi-Fi列表，选中指定Wi-Fi后发起连接请求；通过@ohos.net.connection模块检测网络连通性，判断是否需要进行登录认证（如 Portal 认证）才能正常访问网络。流程图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/pL6GOubcQSK2NqVeq9e8BQ/zh-cn_image_0000002793037412.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/-ZbEF8zjQwOD6rUuwaSRNA/zh-cn_image_0000002834385511.png)
  
   
 []()[]()
@@ -350,7 +350,7 @@ this.netCon.on('netCapabilitiesChange', (data: connection.NetCapabilityInfo) => 
   
 从Wi-Fi切换为蜂窝网络后视频播放场景效果如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/gZUJvihmSK2yw42LuFH1SA/zh-cn_image_0000002792877442.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/HyQKN_aPTDqQz5Fx74jEPA/zh-cn_image_0000002805985822.png)
   
 
 - 
@@ -369,7 +369,7 @@ this.netCon.on('netLost', (data: connection.NetHandle) => {
   
 网络断开时效果图：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/jOMX0MpFSFqJQm34nskKsA/zh-cn_image_0000002821837349.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/-P50HDQfSu2t9rIF7Ynbcw/zh-cn_image_0000002834465505.png)
   
 当网络断开时，将继续播放视频缓存；缓存播放完毕后，将触发Video组件的onError方法。若此时网络仍未连接，需提示用户检查网络。
    
@@ -388,7 +388,7 @@ Video({ src: this.videoUrl, controller: this.controller })
   
 播放错误时效果图
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/iGzMR5fSSjuPUGlqEO2iCw/zh-cn_image_0000002821757351.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/qOzqfFJ8Rgea9E2974XcTw/zh-cn_image_0000002806145756.png)
   
 
 - 
@@ -465,7 +465,7 @@ aboutToDisappear(): void {
  
 图 2 获取Wi-Fi MAC地址效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/_GmimgowTVOxzyHuQXHk-Q/zh-cn_image_0000002793037414.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Wp4eChEoQsKdJmKRiFEaHw/zh-cn_image_0000002834385513.gif)
  
   
 []()[]()
@@ -473,7 +473,7 @@ aboutToDisappear(): void {
 
 使用[@ohos.geoLocationManager (位置服务)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager)模块的[getCurrentWifiBssidForLocating()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager#geolocationmanagergetcurrentwifibssidforlocating14)方法获取当前连接的Wi-Fi MAC地址（Bssid）。通过将获取的MAC地址与业务服务端保存的Wi-Fi MAC地址进行比对，判断打卡是否成功。关于业务服务端的实现逻辑需要开发者自己实现，本文不做介绍。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/3k7Har7vQVqh175YV63ZUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/cBVWBWpeSViWj9um_GIBqA/note_3.0-zh-cn.png) 
  
 需要注意的是，虽然@ohos.wifiManager的[getLinkedInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-wifimanager#wifimanagergetlinkedinfo)也能获取当前连接Wi-Fi的MAC地址（Bssid），但需要申请ohos.permission.GET_WIFI_PEERS_MAC权限（仅系统应用可申请）才能返回真实地址，否则为随机地址，因此不推荐用于Wi-Fi打卡和其他需要真实MAC地址的场景。
   
@@ -651,7 +651,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 - 网络时延
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/MO41EQF2SyaElqhcrWu_4Q/zh-cn_image_0000002792877444.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/vzYjKMKmQgCeE-2K3uLHjw/zh-cn_image_0000002805985824.png)
  
   
 []()[]()

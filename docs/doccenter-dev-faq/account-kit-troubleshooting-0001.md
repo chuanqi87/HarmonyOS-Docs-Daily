@@ -221,7 +221,7 @@ quickLoginWithHuaweiID success
 []()[]()
 #### [h2]分析结论
 
-如下日志中有明显quickLoginWithHuaweiID success和callback huaweiIDLoginListener，说明华为账号信息已经成功获取，并进入后续回调环节。后续处理逻辑为业务逻辑，且日志打印有"[DID]登录源非法：16"，所以需要排查华为账号信息在后端的业务处理。
+如下日志中有明显quickLoginWithHuaweiID success和callback huaweiIDLoginListener，说明华为账号信息已经成功获取，并进入后续回调环节。后续处理逻辑为业务逻辑，且日志打印有“[DID]登录源非法：16”，所以需要排查华为账号信息在后端的业务处理。
  
 ```txt
 quickLoginWithHuaweiID success
@@ -229,11 +229,11 @@ callback huaweiIDLoginListener
 Succeed in clicking LoginWithHuaweiIDButton.
 这是请求头 9697694a-b678-4e99-ae27-cb0544ee09ca183d29ba03494a7b84307984b7393e9e1752734415t7quq6zpna4vpf18
 这是请求体undefined
-"这是请求头Accept: application/json, text/plain, */*\napp-token: OTY5NzY5NGEtYjY3OC00ZTk5LWFlMjctY2IwNTQ0ZWUwOWNhOjE4M2QyOWJhMDM0OTRhN2I4NDMwNzk4NGI3MzkzZTll\nencSign: a4876208b0134eb95e22ded4deb1b7e8e116c372bd1a67df08d4b16225ac2d53\ntimestamp: 1752734415\nrandomNumber: t7quq6zpna4vpf18"
+“这是请求头Accept: application/json, text/plain, */*\napp-token: OTY5NzY5NGEtYjY3OC00ZTk5LWFlMjctY2IwNTQ0ZWUwOWNhOjE4M2QyOWJhMDM0OTRhN2I4NDMwNzk4NGI3MzkzZTll\nencSign: a4876208b0134eb95e22ded4deb1b7e8e116c372bd1a67df08d4b16225ac2d53\ntimestamp: 1752734415\nrandomNumber: t7quq6zpna4vpf18”
 这是AppToken[object Object]
-加密后的明文:LQr2XOothnGibwv+R/fsLc9lsXa4pqjdlxqGvaDDO+Ni6zWK0v9gdv+HLKSL6oomOImENCMrgEmOp8M8n628KAMnkuUHsbBOw0SNix2dttqgRdrTHYFgk4lc1EpTgaNK/3+YsPUWmTbuo4FoAspyoPoLB4WDRAgssn8As1IeNSdIUyLnW9Iw8IKMZTicOMG0vTd1hKQDUX/3QrQsviH0ta4kKyzy1baD9ytCXNnh7Ydf0Pm2U+GEcLVHd03PCSDbGXWaB7KQ4wAqKBTMhZDGBYp9Lhnj3h2Afmi0hdJijQB3Em9GZoUBx6spiLlWj9/AmIqjcPHY9eyNQpq8Vp7mnnL9rupm4eAITI6XMy3DNpOKa5yTaDL/QMQukpJNvkvr+2HhvAViz31UakNhzi2518BgVT35Ofp04wUQxVHnH0y03xkCmaghlO1kxabywpflmsveKkqOnLAF62fekHWUZA==
+加密后的明文:LQr2XOothnGibwv+R/fsLc9lsXa4pqjdlxqGvaDDO+Ni6zWK0v9gdv+HLKSL6oomOImENCMrgEmOp8M8n628KAMnkuUHsbBOw0SNix2dttqgRdrTHYFgk4lc1EpTgaNK/3+YsPUWmTbuo4FoAspyoPoLB4WDRAgssn8As1IeNSdIUyLnW9Iw8IKMZTicOMG0vTd1hKQDUX/3QrYsviH0ta4kKyzy1baD9ytCXNnh7Ydf0Pm2U+GEcLVHd03PCSDbGXWaB7KQ4wAqKBTMhZDGBYp9Lhnj3h2Afmi0hdJijQB3Em9GZoUBx6spiLlWj9/AmIqjcPHY9eyNQpq8Vp7mnnL9rupm4eAITI6XMy3DNpOKa5yTaDL/QMQukpJNvkvr+2HhvAViz31UakNhzi2518BgVT35Ofp04wUQxVHnH0y03xkCmaghlO1kxabywpflmsveKkqOnLAF62fekHWUZA==
 这是请求体undefined
-"这是请求头Accept: application/json, text/plain, */*"
+“这是请求头Accept: application/json, text/plain, */*”
 wpfTag 一键登录返回信息：{
  "code": "0",
  "msg": "请求成功",
@@ -394,14 +394,14 @@ wpfTag 一键登录返回信息：{
 []()[]()
 #### [h2]分析结论
 
-Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，而Debug包功能正常。日志中1001502009的实际错误信息为"no client_id in metadata"，即华为账号服务初始化时找不到client_id。根因是agconnect-services.json配置文件中client_id字段缺失或为空，以及Release签名证书与HarmonyOS开发者中心后台注册的证书不匹配。Debug包正常是因为Debug使用自动生成的调试签名和调试配置，而Release包需要使用正式签名证书和对应的HarmonyOS开发者中心配置。"点击按钮没反应"是同一根因的另一种表现——按钮组件内部发起的授权请求在初始化阶段即失败，轻则静默无响应，重则通过回调返回内部错误码。
+Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，而Debug包功能正常。日志中1001502009的实际错误信息为“no client_id in metadata”，即华为账号服务初始化时找不到client_id。根因是agconnect-services.json配置文件中client_id字段缺失或为空，以及Release签名证书与HarmonyOS开发者中心后台注册的证书不匹配。Debug包正常是因为Debug使用自动生成的调试签名和调试配置，而Release包需要使用正式签名证书和对应的HarmonyOS开发者中心配置。“点击按钮没反应”是同一根因的另一种表现——按钮组件内部发起的授权请求在初始化阶段即失败，轻则静默无响应，重则通过回调返回内部错误码。
  
  
 []()[]()
 #### [h2]修改建议
 
 
-- 登录HarmonyOS开发者中心后台，进入"我的项目"→选择对应项目→"常规"→"应用信息"，确认client_id和app_id已正确生成（是应用的client_id，不是项目的client_id）。
+- 登录HarmonyOS开发者中心后台，进入“我的项目”→选择对应项目→“常规”→“应用信息”，确认client_id和app_id已正确生成（是应用的client_id，不是项目的client_id）。
 
 - 从HarmonyOS开发者中心后台下载最新的agconnect-services.json配置文件，替换工程中entry/src/main/resources/rawfile/（或AppScope/resources/rawfile/）下的旧文件，打开文件确认client_id字段存在且值非空。修复前（client_id缺失或为空）：
 ```json
@@ -425,10 +425,10 @@ Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，�
 ```
  
 
-- 在DevEco Studio中配置Release签名证书：File→Project Structure→Signing Configs→release，填写正式签名证书（.p12）、Profile（.p7b）和Certpath（.cer），确保证书已在HarmonyOS开发者中心后台"用户与访问"→"证书管理"/"Profile管理"中注册，且指纹与本地一致。
+- 在DevEco Studio中配置Release签名证书：File→Project Structure→Signing Configs→release，填写正式签名证书（.p12）、Profile（.p7b）和Certpath（.cer），确保证书已在HarmonyOS开发者中心后台“用户与访问”→“证书管理”/“Profile管理”中注册，且指纹与本地一致。
 
 - 如Release包启用了代码混淆，在obfuscation-rules.txt或consumer-rules.txt中添加keep规则，避免Account Kit相关类被混淆：
-```txt
+```text
 -keep class com.huawei.hms.** { *; }
 -keep class ohos.account.** { *; }
 ```
@@ -439,7 +439,51 @@ Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，�
  
  
 []()[]()
-#### 场景十：华为账号一键登录获取的手机号与匿名手机号不符如何解决
+#### 场景十：断开电脑后一键登录报错1007900007
+
+ 
+[]()[]()
+#### [h2]问题现象
+
+应用连接电脑真机调试时可以正常一键登录，断开电脑后一键登录报错，无法正常登录。
+ 
+ 
+[]()[]()
+#### [h2]定位过程
+
+
+- 查看报错日志，获取到错误码1007900007，当前换号请求地址为[127.0.0.1:8080/huawei/quickLogin/getPhoneNumber](http://127.0.0.1:8080/huawei/quickLogin/getPhoneNumber)。
+
+- 1007900007为Remote Communication Kit的“无法连接到服务器”错误码，详情可参考[错误码1007900007](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication)。
+
+- 请求地址中的127.0.0.1指向手机本机，连接电脑时通过hdc rport将该端口转发到电脑上的本地Node换号服务，断开电脑后端口转发失效，手机无法连接到该服务。
+
+ 
+ 
+[]()[]()
+#### [h2]分析结论
+
+问题根因是换号接口仍依赖电脑上的本地Node服务。当前请求地址使用的是127.0.0.1:8080，连接电脑时hdc rport将该端口转发到电脑，本地Node服务可用；断开电脑后端口转发失效，导致无法连接到服务器，报错1007900007。
+ 
+ 
+[]()[]()
+#### [h2]修改建议
+
+
+- 在工程中搜索127.0.0.1:8080、localhost:8080或quickLogin/getPhoneNumber，定位换号接口的请求地址配置。
+
+- 将现有Node换号服务部署到手机能够访问的服务器，再将客户端请求地址替换为实际的HTTPS服务地址。仅将地址改为电脑局域网IP只能用于临时联调，无法解决断开电脑后独立运行的问题。
+
+- 客户端获取一键登录的Authorization Code后传给应用服务端，服务端调用[/oauth2/v6/quickLogin/getPhoneNumber接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-user-info-quicklogin-by-code)（请求地址：POST [account-api.cloud.huawei.com/oauth2/v6/quickLogin/getPhoneNumber](https://account-api.cloud.huawei.com/oauth2/v6/quickLogin/getPhoneNumber)）换取手机号、UnionID和OpenID，客户端与服务端的完整开发流程可参考[华为账号一键登录（获取手机号和UnionID/OpenID）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-phone-unionid-login)。
+
+- clientSecret应保存在服务端，不建议写入HAP。一键登录组件返回的Authorization Code有效期为5分钟且只能使用一次，不要使用预取号阶段的Code换取手机号。
+
+- FAQ中提供了无服务端时通过RCP模拟服务端请求的示例，但不建议在客户端完成凭证交换，正式业务仍推荐使用服务端，可参考[无后端场景的接入方式及安全限制](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-account-13)。
+
+ 
+ 
+[]()[]()
+#### 场景十一：华为账号一键登录获取的手机号与匿名手机号不符如何解决
 
  
 []()[]()
@@ -454,7 +498,9 @@ Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，�
 
 - 首先获取到匿名手机号，点击华为账号一键登录按钮获取Authorization Code，将该值传给服务端获取Access Token，再通过Access Token获取华为账号绑定号码和UnionID/OpenID。该流程一一对应，正常不会出现问题。
 
-- 根据问题现象分析，考虑该问题在此流程中存在缓存机制，导致获取的手机号与匿名手机号不一致。首先获取到了匿名手机号B，所以获取的Authorization Code的值不会出现问题，由此得知在使用Authorization Code获取Access Token与使用Access Token获取华为账号绑定号码和UnionID/OpenID两个步骤中存在问题。
+- 根据问题现象分析，考虑该问题在此流程中存在缓存机制，导致获取的手机号与匿名手机号不一致。
+[]()[]()首先获取到了匿名手机号B，所以获取的Authorization Code的值不会出现问题，由此得知在使用Authorization Code获取Access Token与使用Access Token获取华为账号绑定号码和UnionID/OpenID两个步骤中存在问题。
+ 
 
 - 正常Authorization Code只有5分钟有效期，并且用完一次就会失效，所以着重排查使用Access Token获取华为账号绑定号码和UnionID/OpenID步骤中的Access Token是否存在异常。
 
@@ -470,3 +516,55 @@ Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，�
 #### [h2]修改建议
 
 使用Authorization Code获取Access Token后，应用服务端对缓存中的Access Token与获取的UnionID进行匹配，如果不匹配，则更新为获取的Access Token。
+ 
+ 
+[]()[]()
+#### 场景十二：服务端换取token报错1101/20152
+
+ 
+[]()[]()
+#### [h2]问题现象
+
+应用在使用华为账号一键登录时无法登录，客户端返回undefined。
+ 
+ 
+[]()[]()
+#### [h2]定位过程
+
+
+- 搜索日志关键字quickLoginWithHuaweiID success，查看日志中是否有调用成功。
+
+- 没有调用成功的话需要根据[华为账号一键登录FAQ](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-account-1)进行排查。
+
+- 调用成功后依然无法登录，则需要检查应用服务端日志，若服务端使用Authorization Code向华为账号服务端换取token时返回业务错误码1101/20152，提示“code格式不正确”，错误码说明可参考[Account Kit REST API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-server-error-code)。
+
+ 
+ 
+[]()[]()
+#### [h2]分析结论
+
+问题根因是Authorization Code格式错误或传输过程中被破坏，华为账号服务端返回业务错误码1101/20152，明确指示“code格式不正确”。华为账号OAuth2.0 token接口要求Content-Type为application/x-www-form-urlencoded，请求体中的每个参数值都必须进行URL编码。code中可能包含/、+、=等特殊字符，若未编码直接拼接，这些字符会被服务端解析为分隔符或空值，导致格式校验失败。常见原因包括：
+ 
+
+- code参数被篡改。
+
+- 请求头Content-Type为application/x-www-form-urlencoded，但未对请求体进行URLEncode处理。
+
+- code包含特殊字符（如/、+、=），在URL传输中被错误解析。
+
+ 
+ 
+[]()[]()
+#### [h2]修改建议
+
+
+- 应用服务端向华为账号OAuth2.0 token接口发起请求时，请求体中的每个参数值都必须进行URL编码后再拼接，参考代码如下：
+```java
+// 构造请求体时，对每个参数值进行URL编码，避免code中的特殊字符被错误解析
+String body = "grant_type=authorization_code"
++ "&code=" + URLEncoder.encode(code, "UTF-8")
++ "&client_id=" + URLEncoder.encode(clientId, "UTF-8");
+```
+ 
+
+- 客户端获取Authorization Code后传给应用服务端，服务端换取token及获取手机号、UnionID/OpenID的完整开发流程可参考[华为账号一键登录（获取手机号和UnionID/OpenID）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-phone-unionid-login)。

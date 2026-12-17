@@ -4,11 +4,11 @@
 # so信息可视化
  
 
-在native调试窗口中，点击Layout Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/T-QXidvgSwKP6rgjz3rcZQ/zh-cn_image_0000002808766791.png)，勾选Modules，打开模块视图。
+在native调试窗口中，点击Layout Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/wUFJaScrSG2AJNPg-aDVEQ/zh-cn_image_0000002792863554.png)，勾选Modules，打开模块视图。
  
 在native调试期间，Modules窗口会列出并显示有关应用使用的so信息。点击各属性可按升序/降序来排序，支持字符串匹配搜索。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UAOY0rH_RsOUNIb_2W89ow/zh-cn_image_0000002808886871.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/DiDY-jlqQ26EFqWcwhsyKw/zh-cn_image_0000002821823469.png)
  
 
 - 加载符号表文件

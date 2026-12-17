@@ -120,7 +120,7 @@ int32_t fd, char* sandboxPath, int32_t pathLen);
   {
     "name": "ohos.permission.PRELOAD_FILE"
   }
-],
+]
 ```
       
       

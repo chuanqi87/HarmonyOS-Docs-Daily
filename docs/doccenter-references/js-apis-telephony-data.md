@@ -6,7 +6,7 @@
     
 蜂窝数据提供了移动数据管理能力，包括获取默认移动数据的SIM卡、获取蜂窝数据业务的上下行数据流状态、蜂窝数据业务链路连接状态，以及检查蜂窝数据业务和漫游是否启用等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/DgugE1XlQrOhjBkrVEHAbw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/S8se1QpfR72sowD4eeyZug/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -206,7 +206,13 @@ getCellularDataFlowType(): Promise<DataFlowType>
      
 获取蜂窝网络的数据流类型（对应信号栏旁边的上下行箭头），使用Promise方式作为异步方法。
      
-需要权限：ohos.permission.GET_NETWORK_INFO
+需要权限：
+     
+      
+- API版本22之前：N/A
+      
+- API版本22+：ohos.permission.GET_NETWORK_INFO
+     
      
 系统能力：SystemCapability.Telephony.CellularData
      
@@ -937,7 +943,7 @@ setPreferredApn(apnId: number): Promise<boolean>
      
 异步设置apnId对应的APN为首选APN。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/BA3xAJ9yRNGxIjPzXGzjZA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/YqvhKqr2QEmwHG6qRHn9QQ/caution_3.0-zh-cn.png)       
        
 如果传入的apnId为无效的apnId，切回运营商默认配置的优选Apn。
       
@@ -1048,7 +1054,7 @@ showSystemApnSettings(context: Context): Promise<void>
      
 打开当前默认移动数据卡对应的APN配置界面。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/PCd_esOERrmgoYpYEpY_kQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/i27zhPLbQHircBjL8TQcpQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1092,7 +1098,7 @@ showSystemApnSettings(context: Context): Promise<void>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/AqR7CNgLRhSfmuPKN66m5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/8BDOUIv6RSivVfq2q2qNcA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       

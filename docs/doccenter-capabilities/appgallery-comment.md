@@ -6,7 +6,7 @@
     
 通过应用评论服务，用户无需进入应用市场应用详情页，可以直接在应用内进行评论。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ycb9VH2YRhWJU3bJvTOWQA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/yFFsRlunQC2ZPeCEgX558Q/note_3.0-zh-cn.png)      
       
 从版本6.0.0(20)开始，支持拉起应用评论弹框。
      
@@ -17,13 +17,13 @@
      
 开发者可以通过该接口拉起应用评论弹窗对应用进行评分及评论，无需进入应用市场应用详情页进行评论。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/5rO0hB-WQ_2h4Y-ss1Tmmg/zh-cn_image_0000002792877900.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/b1N1Lgf6Q7OdfAvEFlpgKQ/zh-cn_image_0000002834465979.jpg)
     
     
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/u3Oqylo-SECiKJLQ7cL5rg/zh-cn_image_0000002821837807.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/7_hARVa5QrCvdJ_ebLhEuQ/zh-cn_image_0000002806146228.png)
      
       
 -        

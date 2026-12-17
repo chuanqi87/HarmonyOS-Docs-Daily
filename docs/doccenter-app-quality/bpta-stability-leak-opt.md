@@ -3,17 +3,17 @@
 []()[]()  
 # 资源泄漏类问题优化建议
  
-
+ 
 []()[]()
 #### 内存泄漏问题优化建议
 
- 
+  
 []()[]()
 #### [h2]优化建议1：使用定时器组件销毁时一定要调用clearTimeout或clearInterval，否则对象无法析构
 
 定时器未清理导致组件一直没有析构。
  
-```screen
+```typescript
 export default class test {
   private timer: number | null = null; // Correctly declare class property
 
@@ -28,10 +28,7 @@ export default class test {
   }
 
   onDestroy() {
-    if (this.timer !== null) {
-      clearInterval(this.timer); // Clear timer
-      this.timer = null;
-    }
+    // Timer not cleared, object cannot be decomposed
   }
 }
 ```
@@ -40,7 +37,7 @@ export default class test {
  
 使用定时器组件销毁时一定要调用clearTimeout或clearInterval，否则对象无法析构。
  
-```screen
+```typescript
 export default class test {
   private timer: number | null = null; // Correctly declare class property
 
@@ -63,14 +60,13 @@ export default class test {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]优化建议2：异常分支需要关注释放申请的内存
 
- 
 申请堆内存但是没有在异常分支进行释放。
  
-```screen
+```cpp
 static bool InjectNativeLeak1()
 {
     char* p = (char*)malloc(g_cmdLen + 1);
@@ -92,13 +88,21 @@ static bool InjectNativeLeak1()
 在代码开发中需要特别注意以下场景：
  
 
-- 同一函数内，异常分支未释放资源。
+- 
+同一函数内，异常分支未释放资源。
+  
 
-- 构造函数中申请资源，析构函数未释放资源。
+- 
+构造函数中申请资源，析构函数未释放资源。
+  
 
-- 资源申请释放有配对，但配对函数或变量不匹配。
+- 
+资源申请释放有配对，但配对函数或变量不匹配。
+  
 
-- 指针地址偏移等原因导致申请的内存地址丢失。
+- 
+指针地址偏移等原因导致申请的内存地址丢失。
+  
 
  
 ```cpp
@@ -118,17 +122,17 @@ static bool InjectNativeLeak2()
 }
 ```
  
+  
 []()[]()
 #### ashmem/ION泄漏问题优化建议
 
- 
+  
 []()[]()
 #### [h2]优化建议：调用命名API接口，设定ashmem和ION的名字，与pixmap绑定，来提高这类内存泄漏的定位效率
 
- 
 未释放的共享内存映射。
  
-```screen
+```cpp
 void processWithLeak1(int fd, size_t size) {
     void* ptr = mmap(nullptr, size, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
     if (ptr == MAP_FAILED) {
@@ -145,7 +149,7 @@ void processWithLeak1(int fd, size_t size) {
  
 及时释放内存映射。
  
-```screen
+```cpp
 void processWithLeak2(int fd, size_t size) {
     void* ptr = mmap(nullptr, size, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
     if (ptr == MAP_FAILED) {
@@ -161,28 +165,29 @@ void processWithLeak2(int fd, size_t size) {
  
 提供的API接口使用方法可参考：
  
-JS层API：[setMemoryNameSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#setmemorynamesync13)
+JS层API： [setMemoryNameSync()](https://developer.huawei.ditamap)
  
-NATIVE层API：[OH_PixelmapNative_SetMemoryName()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h#oh_pixelmapnative_setmemoryname)
+NATIVE层API： [OH_PixelmapNative_SetMemoryName()](https://developer.huawei.ditamap)
  
 建议name按照窗口+组件+图片序号自定义，如果出现批量组件图片内存未释放，可快速定位。
  
-修改方法示例：
+修改方法示例 ：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/1OGxFk49QxW3ZFPg9IO-5Q/zh-cn_image_0000002370405688.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/I5FA7_cOTpW8NKoHcbF-Nw/zh-cn_image_0000002807502952.png)
  
 ashmem日志结果示例展示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/QRpP0BRbTwamJdzipZCyDg/zh-cn_image_0000002404045417.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/crnUao4zSmOvvOz15fDFKA/zh-cn_image_0000002807782944.png)
  
 ION日志结果示例展示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/c4qFItA3RMK1JJJXhVzDIA/zh-cn_image_0000002370565600.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/REOr5hD4Rym5C1I1WB6Tbw/zh-cn_image_0000002835662945.png)
  
+  
 []()[]()
 #### 句柄泄漏问题优化建议
 
- 
+  
 []()[]()
 #### [h2]优化建议：函数各个异常分支及时增加关闭句柄的操作
 
@@ -197,13 +202,12 @@ void InjectContinuingFileFdLeak1(std::string path) {
     }
 
     if (!CheckStatus()) {
-        // 异常分支未关闭句柄
+        // Handle not closed in exception branch
         return;
     }
-    close(fd); // 正常业务流程关闭句柄
+    close(fd); // Close handle in normal business flow
 }
 ```
- 
  
 优化建议：在创建文件句柄的同时在函数出口（含函数各个异常分支）及时增加关闭句柄的操作，防止句柄未正常关闭导致的泄漏。
  
@@ -219,14 +223,15 @@ void InjectContinuingFileFdLeak2(std::string path) {
         close(fd);
         return;
     }
-    close(fd); // 正常业务流程关闭句柄
+    close(fd); // Close handle in normal business flow
 }
 ```
  
+  
 []()[]()
 #### 线程泄漏问题优化建议
 
- 
+  
 []()[]()
 #### [h2]优化建议：严格控制线程生命周期
 
@@ -234,7 +239,7 @@ void InjectContinuingFileFdLeak2(std::string path) {
  
 ```cpp
 void riskyThreadFunction(int num) {
-    for (int i = 0; i < num; i++) { // 创建 Num 个线程
+    for (int i = 0; i < num; i++) { // Create num threads
         pthread_t thread;
         pthread_create(&thread, NULL, LeadThreadFn, NULL);
         // ...
@@ -247,17 +252,25 @@ void riskyThreadFunction(int num) {
 优化建议：
  
 
-- 严格控制线程的生命周期，尽量避免大量线程同时存在以及线程生命周期脱离控制的情况；
+- 
+严格控制线程的生命周期，尽量避免大量线程同时存在以及线程生命周期脱离控制的情况；
+  
 
-- 保证异常场景的线程安全，补充异常场景下的线程管理机制，推荐使用线程池来进行管理；
+- 
+保证异常场景的线程安全，补充异常场景下的线程管理机制，推荐使用线程池来进行管理；
+  
 
-- 创建线程时为线程取名（默认继承父进程名，导致大量同名线程），便于出现线程泄漏后的快速定位；
+- 
+创建线程时为线程取名（默认继承父进程名，导致大量同名线程），便于出现线程泄漏后的快速定位；
+  
 
-- pthread_create后需要调用pthread_join或者pthread_detach确保线程资源能回收掉。
+- 
+pthread_create后需要调用pthread_join或者pthread_detach确保线程资源能回收掉。
+  
 
  
 ```cpp
-class ThreadPool { // 线程池实现，支持线程生命周期管理和回收
+class ThreadPool { // Thread pool implementation, supports thread lifecycle management and recycling
 public:
     // ...
     static bool addTask(const Task& task) {
@@ -267,9 +280,9 @@ public:
 };
 
 void safeThreadFunction(int num) {
-    for (int i = 0; i < num; i++) { // 创建 Num 个线程
+    for (int i = 0; i < num; i++) { // Create Num threads
         Task task;
-        bool ret = ThreadPool::addTask(task); // 使用线程池管理线程
+        bool ret = ThreadPool::addTask(task); // Use thread pool to manage threads
         if (ret) {
             break;
         }

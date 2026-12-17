@@ -19,7 +19,7 @@
 - [图片资源加载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-texture-compression-improve-performance)：在应用开发中，当图片资源数量或大小超过特定阈值时，由于图片资源的格式需要通过CPU解压缩为纹理格式才能直接被GPU读取，将增加CPU的处理时间，导致图片加载延迟，此时应采用图片资源加载优化方案优化图片资源的处理。
 
 - ArkUI Inspector：DevEco Studio提供的[布局分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-arkui-inspector)工具，开发者可以借助它预览真机或模拟器中的UI效果，快速定位布局层级问题，也可以观察组件属性、不同组件之间的关系等。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/817jcgSGTl6r5peS1Vbh0w/zh-cn_image_0000002628395078.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/UfZ9HJ0fRvSi3TCatMT9BQ/zh-cn_image_0000002628395078.png)
  
 
  
@@ -119,7 +119,7 @@ SkiaOutputSurfaceImplOnGpu::SwapBuffers
 - Web页资源加载全流程：
 []()[]()不同于HarmonyOS ArkUI页面，Web页面的所有信息均是通过URL链接获取，在本地解析成DOM结构后渲染为适配当前设备屏幕比例、可操控的页面。全流程分为三大部分：浏览器控制流程，资源下载流程，渲染送显流程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/dKEsjl4yTpq0gkN8hz1_cw/zh-cn_image_0000002658914299.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/s7yAUWuxSVWbkhjgE5EjcA/zh-cn_image_0000002658914299.png)
 
 - 浏览器控制流程主要负责处理用户输入、创建Web组件、管控资源下载流程和渲染送显流程：
 
@@ -142,7 +142,7 @@ SkiaOutputSurfaceImplOnGpu::SwapBuffers
  
 
 - 资源下载流程：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/RZ-34-QYTjmhPQBCLdk4ZQ/zh-cn_image_0000002658794353.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/qqYnBVHdSVC3byUgpmEmyQ/zh-cn_image_0000002658794353.png)
 
 - 启动请求，创建URLRequest：
 []()[]()网页加载管理器URLLoader将初始化一个含有当前网络参数的URLRequest，它将驱动一次完整的网络请求任务。
@@ -201,11 +201,11 @@ SkiaOutputSurfaceImplOnGpu::SwapBuffers
 
 
 - 使用Ark Inspector查看应用布局，该页面布局为Web页面。在右侧搜索框输入content确认该网页地址。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/j8YGzRy9QfaRsGuQ4e3iUw/zh-cn_image_0000002628554986.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/LeMKjVwkTN-BS1nfwhJNnQ/zh-cn_image_0000002628554986.png)
  
 在浏览器中输入该网页地址，然后打开网络(Ctrl+U)，可以看到图片/视频资源地址为"https://xxx"。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/7ZfihUkKSTG_Tqmd_qLIWQ/zh-cn_image_0000002628395092.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/TvVcuIivQmemGYTtlK8dmg/zh-cn_image_0000002628395092.png)
  
 
 - 使用DevEco Studio Profiler的ArkWeb分析抓取该图片/视频资源加载过程的Trace，再根据加载流程中的Trace关键字表拆分该图片/视频资源加载过程，可找到其加载过程及耗时。
@@ -217,21 +217,21 @@ SkiaOutputSurfaceImplOnGpu::SwapBuffers
  
 最后放大该时间轴比例，直至可以清晰显示该线程的运行时长及其具体运行时间点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/cbrNh-BlRwGXk3pkrPxGbw/zh-cn_image_0000002658914313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pHPuOCSFQtm-q5tkWL2hCg/zh-cn_image_0000002658914313.png)
  
 重复以上步骤，依次搜索“应用收到点击事件”、“发起请求”、“开始接收资源下载数据”、“资源下载完成”、“绘制”、“渲染完成”的Trace关键字，获知以下加载流程全景图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/RMBLtl_dQoe3mSH5qek5uQ/zh-cn_image_0000002658794361.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tWREw_htQm2piHYon6jjhQ/zh-cn_image_0000002658794361.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Z3I5DehsSb-qjPCBxO8NtA/zh-cn_image_0000002628554996.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/1PDiV0axSFuuB2LrzFsBNw/zh-cn_image_0000002628554996.png)
  
 选中A点时间坐标，拖向B点的时间坐标，即可标记该时间段，并显示其时长。依次标记所需时间段，可知：总时长2s，应用收到点击事件到开始接收响应体耗时137ms，下载全程耗时1.5s，渲染流程单独耗时337ms。由此可知，总时长过长的主要原因是过长的下载耗时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/7LjemSL8Tceg9epU6FmAYw/zh-cn_image_0000002628395096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/XfOKopYxQZmoR12aqsrwMQ/zh-cn_image_0000002628395096.png)
  
 复制URL到浏览器，可打开下载该图片资源，发现该图片大小为3.2M，明显超出该场景表现所需的图片资源大小，在未经充分加载优化的情况下会导致加载耗时过长。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/L7rEuBjoTRqdLGg7ajZdXg/zh-cn_image_0000002658914315.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/DABF2VQuTCCo_-NjyVcD6A/zh-cn_image_0000002658914315.png)
  
 
  
@@ -245,4 +245,4 @@ SkiaOutputSurfaceImplOnGpu::SwapBuffers
 []()[]()
 #### 修改建议
 
-可采取[预下载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#section11708113212514)和[图片资源加载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-texture-compression-improve-performance)方案，优化图片/视频加载速度。
+可采取[预下载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预下载优化)和[图片资源加载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-texture-compression-improve-performance)方案，优化图片/视频加载速度。

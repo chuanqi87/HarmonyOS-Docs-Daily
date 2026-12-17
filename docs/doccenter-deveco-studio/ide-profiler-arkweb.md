@@ -22,7 +22,7 @@ ArkWeb模板支持的泳道包括：ArkWeb、User Events、ArkTS Callstack、Cal
 - CPU Core、Process泳道的介绍请参考[CPU活动分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-cpu)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/FKwPTcHbT729QuNu3HKyCg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Uz3U6Xs_TEyXEeC7QCtRZQ/note_3.0-zh-cn.png) 
 
 任务分析前，需创建ArkWeb模板，完成一次录制，录制期间触发Web相关场景，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)，或在[会话区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-session)选择Open File，导入历史数据。
  
@@ -37,7 +37,7 @@ ArkWeb模板支持的泳道包括：ArkWeb、User Events、ArkTS Callstack、Cal
  
 Details区域可以跳转关键trace所在泳道，进一步分析加载问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/mxI0s1bgQ5OCdfAYIuobvg/zh-cn_image_0000002808767169.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/F8-H8H8vTqyUXNvGD7UO3w/zh-cn_image_0000002821823827.png)
  
  
 []()[]()
@@ -65,7 +65,7 @@ Details区域可以跳转关键trace所在泳道，进一步分析加载问题�
 - Web应用Render线程：以 :render 结尾的线程，主要用于图形渲染任务，包括html、css解析，进行分层布局绘制。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/0qOXcuCBTxOJyJtIvQQm4g/zh-cn_image_0000002779567594.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/I9e6UX8xRWy3gOlwoZQkGQ/zh-cn_image_0000002793023876.png)
  
 
 
@@ -75,7 +75,7 @@ Details区域可以跳转关键trace所在泳道，进一步分析加载问题�
 
 H:RosenWeb上标识有待提交给渲染服务的数据量。正常情况下，每个数据量都会提交给硬件进行上屏，即PresentFence泳道上的H:Waiting for PresentFence trace点。如果某个数据量在PresentFence泳道上没有该trace点，那么很可能是存在丢帧问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/gKDpqeDyS_CieXmVIWE59A/zh-cn_image_0000002779407618.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ISm086k4R2WBpQgffZwtkA/zh-cn_image_0000002821823823.png)
  
 
 
@@ -87,7 +87,7 @@ H:RosenWeb上标识有待提交给渲染服务的数据量。正常情况下，�
 
 包括统一资源定位符、缓存类型、是否为本地资源替换、请求资源时间（ns）、队列时间（ns）、停滞时间（ms）、dns解析时间（ms）、连接耗时（ms）、ssl连接时间（ms）、服务器响应耗时（ms）、下载耗时（ms）、传输时间（ms）、请求方法、状态码、编码前资源大小、编码后资源大小以及HTTP版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ekAE5SndTCO9QH8PJuBKcA/zh-cn_image_0000002808887255.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/dxWsPhkwQ0eFtkkGC5Phig/zh-cn_image_0000002792863916.png)
  
 
 
@@ -95,4 +95,4 @@ H:RosenWeb上标识有待提交给渲染服务的数据量。正常情况下，�
 - 点选某一行，可以查看该URL对应的缓存信息。包括缓存存在时长、最后修改时刻、过期时刻、缓存指令、资源的唯一标识符以及资源是否过期。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Slrlx2iqTsupc2pOHfNvlw/zh-cn_image_0000002779567596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/JRVjnZxKSBye8RMOmYhvDA/zh-cn_image_0000002821743823.png)

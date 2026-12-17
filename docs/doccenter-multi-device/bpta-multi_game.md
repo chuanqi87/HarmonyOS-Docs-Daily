@@ -102,11 +102,11 @@ lg
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/BgGiMY2FQiu253MNpWpJGg/zh-cn_image_0000002276812628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/1SK4XKDWRpGNlrV0Wdd6lQ/zh-cn_image_0000002806947024.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/tEAt8DMdQ6S1U9QQRRGgDA/zh-cn_image_0000002311542241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/snbkcZjGT3iloz7q93D7zw/zh-cn_image_0000002835386671.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/MrN5LeZ4RwCZ0ejD7KK4iw/zh-cn_image_0000002311389197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/zB4bUADZQw6pxtM2aPOUxg/zh-cn_image_0000002807106934.png)
   
   
  
@@ -290,7 +290,7 @@ void AppNapi::OnSurfaceChanged(OH_NativeXComponent* component, void* window)
  
 为了获得更好的游戏体验，游戏应用不仅需要设置沉浸式界面，还需要扩展布局并隐藏避让区，即隐藏状态栏和导航条（示意图所示的导航条在真实使用场景下已隐藏）。界面元素示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/at38mAUeTUC9W9PNMZbQjg/zh-cn_image_0000002276709524.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Fjm89NZXRU6mcdIvhPMLLA/zh-cn_image_0000002835386673.png)
  
 在这样的场景下，挖孔区（即摄像头区域）可能会遮挡部分页面信息或用户操作按钮。因此，为了优化用户体验，操作按钮需要移动到挖孔区的另一侧，同时避免侧边出现大量留白，需要获取挖孔区域并进行相应的避让设计。具体步骤分为以下三步：
  

@@ -35,7 +35,7 @@ Image支持加载存档图、多媒体像素图和可绘制描述符三种类型
        
 Image组件引入本地图片路径，即可显示图片（根目录为ets文件夹）。不支持跨包、跨模块调用该Image组件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/ZLi4RBstQUGc2ZQVv-1TgQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ndv0HEyTT5mBFvHhLh65LQ/note_3.0-zh-cn.png)         
          
 从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使相关模块：build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
         
@@ -88,7 +88,7 @@ Resource资源
        
 图1 resources
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/-4F1cwqtQJypQpi1S-fJxw/zh-cn_image_0000002821756609.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/TgSfSUdMTw6KFi8bsmdJlA/zh-cn_image_0000002834464767.jpg)
        
 调用方式：
        
@@ -101,7 +101,7 @@ Image($r('app.media.icon'))
        
 图2 rawfile
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/zRlu04NrS4WcNOf7cuWaOw/zh-cn_image_0000002793036672.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/J1Hsdls-Rq6uKRNXW-570A/zh-cn_image_0000002806145018.jpg)
        
 调用方式：
        
@@ -375,7 +375,7 @@ struct DrawableDescriptorType {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Mp2Q_ZHeSOWqvp0Qn62Azg/zh-cn_image_0000002792876704.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/FHHJ7igcSzadQdiLUssY0A/zh-cn_image_0000002834384775.gif)
     
     
      []()[]()     
@@ -396,11 +396,11 @@ Image($r('app.media.cloud'))
      
 图3 原始图片
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/zDI3QiWXRkGKpWa9Y96M2Q/zh-cn_image_0000002821836609.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/HcQEUaq8TrmzDrHoAOG9gg/zh-cn_image_0000002805985082.png)
      
 图4 设置绘制颜色后的SVG图片
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/-qwi-VxaRpuN_2qvGKOzRQ/zh-cn_image_0000002821756611.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/HGrW3vCxSpiWWu_CJxmlEw/zh-cn_image_0000002834464769.png)
     
     
      []()[]()     
@@ -410,7 +410,7 @@ Image($r('app.media.cloud'))
      
 Image加载的SVG图源路径设置方法如下所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/TnYfYqfYSv6OIpwco63X3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/B_JiIuwwQjK_Jh0ifUpTNw/note_3.0-zh-cn.png)       
        
 从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使相关模块：build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -433,7 +433,7 @@ SVG图源通过<image>标签的xlink:href属性指定本地位图路径，本地
      
 文件工程路径示例如图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/hPINFjkVTViNXygMegzP0Q/zh-cn_image_0000002793036674.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/irdg2FTmQr6nIqMAFLTT1w/zh-cn_image_0000002806145020.png)
     
     
      []()[]()     
@@ -533,7 +533,7 @@ struct ImageScalingType {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/xs8t_yWhTcqxp3e3IHsXIA/zh-cn_image_0000002792876706.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Lc1BwlJaQ3SjAEfcdlbM8w/zh-cn_image_0000002834384777.png)
     
     
      []()[]()     
@@ -596,7 +596,7 @@ struct ImageInterpolationType {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/wvC0sRMpSVWnzuSzXrJXwg/zh-cn_image_0000002821836611.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/E5QZR4aJQAWj4pugd2PAQw/zh-cn_image_0000002805985084.png)
     
     
      []()[]()     
@@ -650,7 +650,7 @@ struct ImageRepetitionStyle {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/FgFQ6n6oTj-B0Vl_mh4MjA/zh-cn_image_0000002821756613.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/2eq7bbfYRyqX781cFaHSOw/zh-cn_image_0000002834464771.png)
     
     
      []()[]()     
@@ -689,7 +689,7 @@ struct SetImageRenderingMode {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/3zKyJPT7SmSYkLMTwITqlw/zh-cn_image_0000002793036676.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/GQ6uAOQ-RGijtCROWfCfjA/zh-cn_image_0000002806145022.png)
     
     
      []()[]()     
@@ -739,7 +739,7 @@ struct SetImageDecodingSize {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/2KMco6LhQ0-VAFk2zOh7dQ/zh-cn_image_0000002792876708.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/zXNtjwqwSlKwGLIvi2Xy6w/zh-cn_image_0000002834384779.png)
     
     
      []()[]()     
@@ -775,7 +775,7 @@ struct AddFilterEffectsToImages {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/n4Sy-kmQT_W4CcBDcZl32w/zh-cn_image_0000002821836613.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/d5qcPkowTGaEM88s9wVQtg/zh-cn_image_0000002805985086.png)
     
     
      []()[]()     
@@ -849,4 +849,4 @@ struct EventCall {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hVgwAHjoQcWSZ4COky7CUg/zh-cn_image_0000002821756615.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/NRmeYLn1Teu7E7dvnlGHRA/zh-cn_image_0000002834464773.png)

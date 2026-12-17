@@ -31,9 +31,9 @@ Wearable设备无法获取到手机号，会返回错误码[1001500003 不支持
      
      
 -       
-确认是否在AGC的[开发与服务](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/myProject)中申请华为账号一键登录权限。图示为未申请状态，未申请将返回错误码[1001502014 应用未申请scopes或permissions权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-faq-2)。
+确认是否在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中申请华为账号一键登录权限。图示为未申请状态，未申请将返回错误码[1001502014 应用未申请scopes或permissions权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-faq-2)。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/epy7_OZtTZGQfRGircnvuQ/zh-cn_image_0000002792877844.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZeVKxjtZQBOWs21ZvFtXXg/zh-cn_image_0000002805986240.png)
      
      
 -       

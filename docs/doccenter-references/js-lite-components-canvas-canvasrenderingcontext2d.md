@@ -6,7 +6,7 @@
 
 使用CanvasRenderingContext2D在canvas画布组件上进行绘制，绘制对象可以是矩形、文本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/iYSStxbVRDigzQel3Dzn8A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/tnkMKA01RI2vJWrxD_NXSg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -43,7 +43,7 @@ export default {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/8dlN9ESMRDGQwISSxZlObA/zh-cn_image_0000002821839627.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/mxejUce9RYOc8FYTujIj_Q/zh-cn_image_0000002834467785.png)
   
 []()[]()
 #### fillRect()
@@ -68,7 +68,7 @@ export default {
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/poureZPPRJaHn6VJYn5z7Q/zh-cn_image_0000002821759629.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/mwXLmXTVQf2ZSnbCbJ7ZlA/zh-cn_image_0000002806148032.png)
  
 ```javascript
 ctx.fillRect(20, 20, 200, 150);
@@ -92,7 +92,7 @@ ctx.fillRect(20, 20, 200, 150);
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/I-Z1lj4ETkqHOPxIcU4hgA/zh-cn_image_0000002793039696.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/3HXNqpNKQIeG8yv-_BZLAw/zh-cn_image_0000002834387787.png)
  
 ```javascript
 ctx.fillStyle = '#0000ff';
@@ -123,7 +123,7 @@ ctx.fillRect(20, 20, 150, 100);
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/8OvzMroXQFC-nsWmFX6udQ/zh-cn_image_0000002792879724.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/xHVJn1_5SSKTjn47wJJ-CA/zh-cn_image_0000002805988096.png)
  
 ```javascript
 ctx.strokeRect(30, 30, 200, 150);
@@ -151,7 +151,7 @@ ctx.strokeRect(30, 30, 200, 150);
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/2PZRlXY8Se6B0k59RTnpGQ/zh-cn_image_0000002821839629.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/hsxOUFxZRR-eKFth1vnv0g/zh-cn_image_0000002834467787.png)
  
 ```javascript
 ctx.font = '35px sans-serif';
@@ -176,7 +176,7 @@ ctx.fillText("Hello World!", 20, 60);
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/vmfoCON1SXGK6BhajQHvbw/zh-cn_image_0000002821759631.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/lsqgufQOS_SNeSmE6zmoAQ/zh-cn_image_0000002806148034.png)
  
 ```javascript
 ctx.lineWidth = 5;
@@ -201,7 +201,7 @@ ctx.strokeRect(25, 25, 85, 105);
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/xIPH7jVVQZ-G2PiQFhjRGw/zh-cn_image_0000002793039698.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/gmMSt6hOR926OcD8v7PYXQ/zh-cn_image_0000002834387789.png)
  
 ```javascript
 ctx.lineWidth = 10;
@@ -217,7 +217,7 @@ ctx.strokeRect(25, 25, 155, 105);
  
 示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/k9-gvWT8TuCYASBk1haUZA/zh-cn_image_0000002792879726.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/e1nZTXVbS0ioSzb5QAYLhw/zh-cn_image_0000002805988098.png)
  
 ```javascript
 ctx.moveTo(25, 25);
@@ -234,7 +234,7 @@ ctx.stroke();
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/AnYMuZ6tQQmxEljfknj3AA/zh-cn_image_0000002821839631.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Gt24cBnyQj2kZzwrZ37M2g/zh-cn_image_0000002834467789.png)
  
 ```javascript
 ctx.beginPath();
@@ -265,7 +265,7 @@ ctx.stroke();
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Lnm6ib0oSyGUDIJlZexrsA/zh-cn_image_0000002821759633.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/jgIAsAc8QTeeTVr1bCG7fA/zh-cn_image_0000002806148036.png)
  
 ```javascript
 ctx.beginPath();
@@ -294,7 +294,7 @@ ctx.stroke();
  
 示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/SyiYBcgnQIyTQUivobhQwQ/zh-cn_image_0000002793039700.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/aPpVj5wVRC63Yq2MVHftRQ/zh-cn_image_0000002834387791.png)
  
 ```javascript
 ctx.beginPath();
@@ -311,7 +311,7 @@ ctx.stroke();
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/A38DN36lQnmIwszIBKxyZg/zh-cn_image_0000002792879728.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/WzV9NHXTSPStsqHLtpl0QQ/zh-cn_image_0000002805988100.png)
  
 ```javascript
 ctx.beginPath();
@@ -340,7 +340,7 @@ ctx.stroke();
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/yFNCQ0knQluOqTtKGpRqUA/zh-cn_image_0000002821839633.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/QsPf5qAiRJ6QGM0PQCvgdw/zh-cn_image_0000002834467791.png)
  
 ```javascript
 ctx.font = '30px sans-serif';
@@ -373,7 +373,7 @@ ctx.fillText("Hello World", 20, 60);
  
 示例：
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/JMCVKld_SLuUnE1xQEJmDA/zh-cn_image_0000002821759635.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/cJeSbNZ-Rv-RZFIK7TPy0Q/zh-cn_image_0000002806148038.png)
  
 ```javascript
 ctx.strokeStyle = '#0000ff';
@@ -428,7 +428,7 @@ false：顺时针方向绘制弧线。
  
 示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/XauZcd5FTGaOibwtMtq9sQ/zh-cn_image_0000002793039702.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/xtvs01OTSCSEVIRMRLDPYA/zh-cn_image_0000002834387793.png)
  
 ```javascript
 ctx.beginPath();
@@ -460,7 +460,7 @@ ctx.stroke();
  
 示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/X_JjEfeHSc2KlkkXpuaBAw/zh-cn_image_0000002792879730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/B6YV6QndTCid8vFmIYHMgw/zh-cn_image_0000002805988102.png)
  
 ```javascript
 ctx.rect(20, 20, 100, 100); // Create a 100*100 rectangle at (20, 20)

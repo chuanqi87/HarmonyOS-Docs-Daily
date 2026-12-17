@@ -25,7 +25,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
 创建对象
      
-调用[OH_CryptoSymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)、[OH_CryptoSymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)，生成密钥算法为ChaCha20的对称密钥（OH_CryptoSymKey）。
+调用[OH_CryptoSymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)、[OH_CryptoSymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)，生成密钥算法为ChaCha20的对称密钥（OH_CryptoSymKey）。
      
 如何生成ChaCha20对称密钥，开发者可参考下文示例，并结合[对称密钥生成和转换规格：ChaCha20](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#chacha20)和[随机生成对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-sym-key-randomly-ndk)理解。参考文档与示例可能存在入参差异，请注意区分。
      
@@ -33,25 +33,25 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoSymCipher_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20'，创建对称密钥类型为ChaCha20的Cipher实例，用于完成加密操作。
+调用[OH_CryptoSymCipher_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20'，创建对称密钥类型为ChaCha20的Cipher实例，用于完成加密操作。
       
       
 -        
-调用[OH_CryptoSymCipherParams_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_create)创建参数对象，调用[OH_CryptoSymCipherParams_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_setparam)设置对应的加密参数。
+调用[OH_CryptoSymCipherParams_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_create)创建参数对象，调用[OH_CryptoSymCipherParams_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_setparam)设置对应的加密参数。
       
       
 -        
-调用[OH_CryptoSymCipher_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO_ENCRYPT_MODE），指定加密密钥（OH_CryptoSymKey）和对应的加密参数（OH_CryptoSymCipherParams），初始化加密Cipher实例。
+调用[OH_CryptoSymCipher_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO_ENCRYPT_MODE），指定加密密钥（OH_CryptoSymKey）和对应的加密参数（OH_CryptoSymCipherParams），初始化加密Cipher实例。
       
       
 -        
-调用[OH_CryptoSymCipher_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（明文）。
+调用[OH_CryptoSymCipher_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（明文）。
       
       
 -        
-调用[OH_CryptoSymCipher_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取加密后的数据。
+调用[OH_CryptoSymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取加密后的数据。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/HrGuG3BhQTOqDHR713rKEw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/zyDZqbtBS6qRRYCPN77WXA/note_3.0-zh-cn.png)         
          
 由于已使用update传入数据，此处data传入null。
          
@@ -61,7 +61,7 @@ final输出结果可能为null，在访问具体数据前，需要先判断结�
       
       
 -        
-调用[OH_CryptoSymKeyGenerator_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
+调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
       
      
      
@@ -69,19 +69,19 @@ final输出结果可能为null，在访问具体数据前，需要先判断结�
      
       
 -        
-调用[OH_CryptoSymCipher_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20'，创建对称密钥类型为ChaCha20的Cipher实例，用于完成解密操作。
+调用[OH_CryptoSymCipher_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20'，创建对称密钥类型为ChaCha20的Cipher实例，用于完成解密操作。
       
       
 -        
-调用[OH_CryptoSymCipher_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO_DECRYPT_MODE），指定解密密钥（OH_CryptoSymKey）和对应的解密参数（OH_CryptoSymCipherParams），初始化解密Cipher实例。
+调用[OH_CryptoSymCipher_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO_DECRYPT_MODE），指定解密密钥（OH_CryptoSymKey）和对应的解密参数（OH_CryptoSymCipherParams），初始化解密Cipher实例。
       
       
 -        
-调用[OH_CryptoSymCipher_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（密文）。
+调用[OH_CryptoSymCipher_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（密文）。
       
       
 -        
-调用[OH_CryptoSymCipher_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取解密后的数据。
+调用[OH_CryptoSymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取解密后的数据。
       
      
      
@@ -92,7 +92,7 @@ final输出结果可能为null，在访问具体数据前，需要先判断结�
 #include "file.h"
 
 // 参数赋值函数
-static OH_Crypto_ErrCode doChaCha20SetParams(Crypto_DataBlob *ivBlob, OH_CryptoSymCipherParams **params)
+static OH_Crypto_ErrCode DoChaCha20SetParams(Crypto_DataBlob *ivBlob, OH_CryptoSymCipherParams **params)
 {
     OH_Crypto_ErrCode ret = OH_CryptoSymCipherParams_Create(params);
     if (ret != CRYPTO_SUCCESS) {
@@ -108,10 +108,11 @@ static OH_Crypto_ErrCode doChaCha20SetParams(Crypto_DataBlob *ivBlob, OH_CryptoS
 }
 
 // 加密函数
-static OH_Crypto_ErrCode doChaCha20Encrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
+static OH_Crypto_ErrCode DoChaCha20Encrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
     Crypto_DataBlob *msgBlob, Crypto_DataBlob *encData)
 {
     OH_CryptoSymCipher *encCtx = nullptr;
+    Crypto_DataBlob finalOut = {.data = nullptr, .len = 0};
     OH_Crypto_ErrCode ret = OH_CryptoSymCipher_Create("ChaCha20", &encCtx);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
@@ -120,21 +121,28 @@ static OH_Crypto_ErrCode doChaCha20Encrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSym
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
-    ret = OH_CryptoSymCipher_Final(encCtx, msgBlob, encData);
+    ret = OH_CryptoSymCipher_Update(encCtx, msgBlob, encData);
+    if (ret != CRYPTO_SUCCESS) {
+        goto end;
+    }
+    // 加密数据已通过update传入，此处data传入null。
+    ret = OH_CryptoSymCipher_Final(encCtx, nullptr, &finalOut);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
 end:
+    OH_Crypto_FreeDataBlob(&finalOut);
     OH_CryptoSymCipher_Destroy(encCtx);
     return ret;
 }
 
 // 解密函数
-static OH_Crypto_ErrCode doChaCha20Decrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
+static OH_Crypto_ErrCode DoChaCha20Decrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
     Crypto_DataBlob *encData, Crypto_DataBlob *decData)
 {
     OH_CryptoSymCipher *decCtx = nullptr;
+    Crypto_DataBlob finalOut = {.data = nullptr, .len = 0};
     OH_Crypto_ErrCode ret = OH_CryptoSymCipher_Create("ChaCha20", &decCtx);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
@@ -143,17 +151,23 @@ static OH_Crypto_ErrCode doChaCha20Decrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSym
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
-    ret = OH_CryptoSymCipher_Final(decCtx, encData, decData);
+    ret = OH_CryptoSymCipher_Update(decCtx, encData, decData);
+    if (ret != CRYPTO_SUCCESS) {
+        goto end;
+    }
+    // 解密数据已通过update传入，此处data传入null。
+    ret = OH_CryptoSymCipher_Final(decCtx, nullptr, &finalOut);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
 end:
+    OH_Crypto_FreeDataBlob(&finalOut);
     OH_CryptoSymCipher_Destroy(decCtx);
     return ret;
 }
 
-OH_Crypto_ErrCode doTestChaCha20()
+OH_Crypto_ErrCode DoTestChaCha20()
 {
     OH_CryptoSymKeyGenerator *genCtx = nullptr;
     OH_CryptoSymKey *keyCtx = nullptr;
@@ -175,19 +189,19 @@ OH_Crypto_ErrCode doTestChaCha20()
     }
 
     // 参数赋值。
-    ret = doChaCha20SetParams(&ivBlob, &params);
+    ret = DoChaCha20SetParams(&ivBlob, &params);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
     // 加密。
-    ret = doChaCha20Encrypt(keyCtx, params, &msgBlob, &encData);
+    ret = DoChaCha20Encrypt(keyCtx, params, &msgBlob, &encData);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
     // 解密。
-    ret = doChaCha20Decrypt(keyCtx, params, &encData, &decData);
+    ret = DoChaCha20Decrypt(keyCtx, params, &encData, &decData);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
@@ -208,7 +222,7 @@ end:
      
 创建对象
      
-调用[OH_CryptoSymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)、[OH_CryptoSymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)，生成密钥算法为ChaCha20的对称密钥（OH_CryptoSymKey）。
+调用[OH_CryptoSymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)、[OH_CryptoSymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)，生成密钥算法为ChaCha20的对称密钥（OH_CryptoSymKey）。
      
 如何生成ChaCha20对称密钥，开发者可参考下文示例，并结合[对称密钥生成和转换规格：ChaCha20](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#chacha20)和[随机生成对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-sym-key-randomly-ndk)理解。参考文档与示例可能存在入参差异，请注意区分。
      
@@ -216,25 +230,25 @@ end:
      
       
 -        
-调用[OH_CryptoSymCipher_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20|Poly1305'，创建对称密钥类型为ChaCha20、模式为Poly1305的Cipher实例，用于完成加密操作。
+调用[OH_CryptoSymCipher_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20|Poly1305'，创建对称密钥类型为ChaCha20、模式为Poly1305的Cipher实例，用于完成加密操作。
       
       
 -        
-调用[OH_CryptoSymCipherParams_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_create)创建参数对象，调用[OH_CryptoSymCipherParams_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_setparam)设置对应的加密参数。
+调用[OH_CryptoSymCipherParams_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_create)创建参数对象，调用[OH_CryptoSymCipherParams_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_setparam)设置对应的加密参数。
       
       
 -        
-调用[OH_CryptoSymCipher_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO_ENCRYPT_MODE），指定加密密钥（OH_CryptoSymKey）和Poly1305模式对应的加密参数（OH_CryptoSymCipherParams），初始化加密Cipher实例。
+调用[OH_CryptoSymCipher_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO_ENCRYPT_MODE），指定加密密钥（OH_CryptoSymKey）和Poly1305模式对应的加密参数（OH_CryptoSymCipherParams），初始化加密Cipher实例。
       
       
 -        
-调用[OH_CryptoSymCipher_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（明文）。
+调用[OH_CryptoSymCipher_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（明文）。
       
       
 -        
-调用[OH_CryptoSymCipher_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取加密后的数据。
+调用[OH_CryptoSymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取加密后的数据。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/LRLS6iILQDKBvHUd4ZSdEQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Ivh21AA5Tx2vq7hzS5wa5Q/note_3.0-zh-cn.png)         
          
 由于已使用update传入数据，此处data传入null。
          
@@ -244,11 +258,11 @@ final输出结果可能为null，在访问具体数据前，需要先判断结�
       
       
 -        
-使用[OH_CryptoSymCipherParams_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_create)创建Params，使用[OH_CryptoSymCipherParams_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_setparam)设置authTag，作为解密的认证信息。在Poly1305模式下，需要从加密后的数据中取出末尾16字节，作为解密时初始化的认证信息。
+使用[OH_CryptoSymCipherParams_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_create)创建Params，使用[OH_CryptoSymCipherParams_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_setparam)设置authTag，作为解密的认证信息。在Poly1305模式下，需要从加密后的数据中取出末尾16字节，作为解密时初始化的认证信息。
       
       
 -        
-调用[OH_CryptoSymKeyGenerator_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
+调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
       
      
      
@@ -256,19 +270,19 @@ final输出结果可能为null，在访问具体数据前，需要先判断结�
      
       
 -        
-调用[OH_CryptoSymCipher_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20|Poly1305'，创建对称密钥类型为ChaCha20、模式为Poly1305的Cipher实例，用于完成解密操作。
+调用[OH_CryptoSymCipher_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20|Poly1305'，创建对称密钥类型为ChaCha20、模式为Poly1305的Cipher实例，用于完成解密操作。
       
       
 -        
-调用[OH_CryptoSymCipher_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO_DECRYPT_MODE），指定解密密钥（OH_CryptoSymKey）和Poly1305模式对应的解密参数（OH_CryptoSymCipherParams），初始化解密Cipher实例。
+调用[OH_CryptoSymCipher_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO_DECRYPT_MODE），指定解密密钥（OH_CryptoSymKey）和Poly1305模式对应的解密参数（OH_CryptoSymCipherParams），初始化解密Cipher实例。
       
       
 -        
-调用[OH_CryptoSymCipher_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（密文）。
+调用[OH_CryptoSymCipher_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（密文）。
       
       
 -        
-调用[OH_CryptoSymCipher_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取解密后的数据。
+调用[OH_CryptoSymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取解密后的数据。
       
      
      
@@ -279,7 +293,7 @@ final输出结果可能为null，在访问具体数据前，需要先判断结�
 #include "file.h"
 
 // 参数赋值函数
-static OH_Crypto_ErrCode doChaCha20Poly1305SetParams(Crypto_DataBlob *ivData, Crypto_DataBlob *aadData,
+static OH_Crypto_ErrCode DoChaCha20Poly1305SetParams(Crypto_DataBlob *ivData, Crypto_DataBlob *aadData,
     Crypto_DataBlob *tagData, OH_CryptoSymCipherParams **params)
 {
     OH_Crypto_ErrCode ret = OH_CryptoSymCipherParams_Create(params);
@@ -307,7 +321,7 @@ end:
 }
 
 // 加密函数
-static OH_Crypto_ErrCode doChaCha20Poly1305Encrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
+static OH_Crypto_ErrCode DoChaCha20Poly1305Encrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
     Crypto_DataBlob *msgBlob, Crypto_DataBlob *outUpdate, Crypto_DataBlob *tagOutPut)
 {
     OH_CryptoSymCipher *encCtx = nullptr;
@@ -334,7 +348,7 @@ end:
 }
 
 // 解密函数
-static OH_Crypto_ErrCode doChaCha20Poly1305Decrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
+static OH_Crypto_ErrCode DoChaCha20Poly1305Decrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
     Crypto_DataBlob *tagOutPut, Crypto_DataBlob *outUpdate, Crypto_DataBlob *decUpdate)
 {
     OH_CryptoSymCipher *decCtx = nullptr;
@@ -360,7 +374,7 @@ end:
     return ret;
 }
 
-OH_Crypto_ErrCode doTestChaCha20Poly1305()
+OH_Crypto_ErrCode DoTestChaCha20Poly1305()
 {
     OH_CryptoSymKeyGenerator *genCtx = nullptr;
     OH_CryptoSymKey *keyCtx = nullptr;
@@ -371,7 +385,7 @@ OH_Crypto_ErrCode doTestChaCha20Poly1305()
 
     uint8_t aad[8] = {1, 2, 3, 4, 5, 6, 7, 8};
     uint8_t tag[16] = {0};
-    uint8_t iv[12] = {1, 2, 4, 12, 3, 4, 2, 3, 3, 2, 0, 4}; // iv使用安全随机数生成。
+    uint8_t iv[12] = {1, 2, 4, 12, 3, 4, 2, 3, 3, 2, 0, 4};
     Crypto_DataBlob ivData = {.data = iv, .len = sizeof(iv)};
     Crypto_DataBlob aadData = {.data = aad, .len = sizeof(aad)};
     Crypto_DataBlob tagData = {.data = tag, .len = sizeof(tag)};
@@ -388,19 +402,19 @@ OH_Crypto_ErrCode doTestChaCha20Poly1305()
     }
 
     // 参数赋值。
-    ret = doChaCha20Poly1305SetParams(&ivData, &aadData, &tagData, &params);
+    ret = DoChaCha20Poly1305SetParams(&ivData, &aadData, &tagData, &params);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
     // 加密。
-    ret = doChaCha20Poly1305Encrypt(keyCtx, params, &msgBlob, &outUpdate, &tagOutPut);
+    ret = DoChaCha20Poly1305Encrypt(keyCtx, params, &msgBlob, &outUpdate, &tagOutPut);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
     // 解密。
-    ret = doChaCha20Poly1305Decrypt(keyCtx, params, &tagOutPut, &outUpdate, &decUpdate);
+    ret = DoChaCha20Poly1305Decrypt(keyCtx, params, &tagOutPut, &outUpdate, &decUpdate);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }

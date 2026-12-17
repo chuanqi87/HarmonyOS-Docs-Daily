@@ -8,7 +8,7 @@
     
 与BuilderNode相比，ReactiveBuilderNode能通过多参数的无状态UI方法@Builder生成组件树，适用于需要多参数数据绑定和响应式UI动态更新的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/w2NeRPQVTfiL4BAyvgA_4g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/nI28ze-CRQKo20SOGbde_A/note_3.0-zh-cn.png)      
       
        
 -         
@@ -89,7 +89,7 @@ import { BuilderNode, ReactiveBuilderNode, RenderOptions, NodeRenderType } from 
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/-jeaOis7QpW_oz6FAvdpAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/LPG-W2wGTHKsuKalh4v6OA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -255,7 +255,7 @@ BuilderNode的构造可选参数，参数用于构造节点的理想大小和节
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/13da3-DlQjKgufD9_Tio-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Rt2L3z68TNuC3TWMfjpZlA/note_3.0-zh-cn.png)       
        
 uiContext的入参需要为一个有效的值，即UI上下文正确，如果传入非法值或者未设置，会导致创建失败。
       
@@ -271,7 +271,7 @@ build(builder: WrappedBuilder<Args>, arg?: Object): void
      
 支持自定义组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/qnznC8GKSqSZJEdD-NM85g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/3kocL_GPRYO0bjD7Ff7bxg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -327,7 +327,7 @@ build(builder: WrappedBuilder<Args>, arg: Object, options: BuildOptions): void
      
 支持自定义组件。相比[build(builder: WrappedBuilder<Args>, arg?: Object)](#build)接口，本接口支持builder的配置参数，用于配置Builder的构建行为，具体属性见[BuildOptions](#buildoptions12)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/TmeMPQS9T-a-3cYg6_OyCw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/gQE0ppVBSqevJdAEt1Z2NA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -815,9 +815,9 @@ postTouchEvent是从组件树的中间节点往下分发，需要变换到父组
      
 offsetA为builderNode相对于父组件的偏移量，可以通过FrameNode中的[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getpositiontoparent12)获取。offsetB为触点相对于builderNode的偏移量，可以通过[TouchEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch#touchevent对象说明)获取。offsetC为offsetA与offsetB的和，是传给postTouchEvent的最终结果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/497L48dvT8uk6uJojoTtEA/zh-cn_image_0000002793038602.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/TGaMMBIyTfOY-O3IAcMI2g/zh-cn_image_0000002834386725.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/VF7QVgtaRCm744mS9EDv8g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/jMyivW6OTzW2mBfUW3bWlA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -972,7 +972,7 @@ dispose(): void
      
 立即释放当前BuilderNode对象对[实体节点](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-node#基本概念)的引用关系。关于BuilderNode的解绑场景请参见[节点解绑](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode#解除实体节点引用关系)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/TJ-chvLgQYaBDuFnsl2vjg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Rz9PAw6ASNq3n2OZr5eQ7Q/note_3.0-zh-cn.png)       
        
 当BuilderNode对象调用dispose之后，会与后端实体节点解除引用关系。若前端对象BuilderNode无法释放，容易导致内存泄漏。建议在不再需要对该BuilderNode对象进行操作时，开发者主动调用dispose释放后端节点，以减少引用关系的复杂性，降低内存泄漏的风险。具体场景可见[BuilderNode前后端循环引用导致的内存泄漏问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-node-faq#buildernode前后端循环引用导致的内存泄漏问题)。
       
@@ -1098,7 +1098,7 @@ recycle(): void
      
 触发BuilderNode中自定义组件的回收。自定义组件的回收是组件复用机制中的环节，具体信息请参见[@Reusable装饰器：V1组件复用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-reusable)。从API版本26.0.0开始，BuilderNode中的自定义组件支持V2组件复用，请参见[@ReusableV2装饰器：V2组件复用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-reusablev2)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/NobU6AWXQ9OvkrMr5c7yTg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/H9sZffXURzGXxlXvy7-o9Q/note_3.0-zh-cn.png)       
        
 BuilderNode通过reuse和recycle完成其内外自定义组件之间的复用事件传递，具体使用场景请参见[BuilderNode调用reuse和recycle接口实现节点复用能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode#buildernode调用reuse和recycle接口实现节点复用能力)。
       
@@ -1487,7 +1487,7 @@ updateConfiguration(): void
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/BDPU02AeQk6DjtB_aclRfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/4iuufeS8TJ6d6e5eJqfKxQ/note_3.0-zh-cn.png)       
        
 updateConfiguration接口用于通知对象更新，更新所使用的系统环境由应用当前的系统环境变化决定。
       
@@ -1784,7 +1784,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/7ulS4MOqRLu7uqaMcps0YA/zh-cn_image_0000002792878632.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ACnHSETpTju-0uw9t8jF4g/zh-cn_image_0000002805987034.gif)
     
     
      []()[]()     
@@ -1796,9 +1796,9 @@ postInputEvent(event: InputEventType): boolean
      
 offsetA为builderNode相对于父组件的偏移，offsetB为命中位置相对于builderNode的偏移，offsetC为offsetA+offsetB，最终输入给postInputEvent中的window信息。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/syVF8UEVTJiqnRQwJ9yikQ/zh-cn_image_0000002821838539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/HX14ZGZvQpivlzSDCpoT6g/zh-cn_image_0000002834466719.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/_1A7n6_iTuGWHp-WC2Gghw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/aTiUMERdQ3qACMeTFJChKw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1874,9 +1874,9 @@ postInputEventWithStrategy(event: InputEventType, competitionStrategy?: Competit
      
 接口调用前需要将event转化为对应的事件，并对event中的window参数的坐标进行转化：offsetA表示builderNode相对于父组件的偏移量，offsetB为命中位置相对于builderNode的偏移量，offsetC是offsetA与offsetB之和，最终作为event中的window参数，传递给postInputEventWithStrategy方法，具体请参考示例。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/h5wVbsZOQyasfxrbFZZU9Q/zh-cn_image_0000002821838539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/HaOVtu5MQE2KYkmRuvTn-Q/zh-cn_image_0000002834466719.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/qVnr9AloQpGZrUpSRkxqAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/hHq6T7pJQEeehEDgIaigtA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1954,7 +1954,7 @@ inheritFreezeOptions(enabled: boolean): void
      
 设置当前BuilderNode对象是否继承父组件中自定义组件的冻结策略。如果设置继承状态为false，则BuilderNode对象的冻结策略为false。在这种情况下，节点在不活跃状态下不会被冻结。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/BEIhwZTNSNmEjTbf6jE_Wg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/pGUZgqb8TaSMaFInfbJ5sQ/note_3.0-zh-cn.png)       
        
 BuilderNode设置inheritFreezeOptions为true，且父组件为自定义组件、BuilderNode、ComponentContent、ReactiveBuilderNode或ReactiveComponentContent时，会继承父组件的冻结策略。当子组件为自定义组件时，BuilderNode的冻结策略不会传递给子组件。
       
@@ -2183,7 +2183,7 @@ struct TextBuilder {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/jXe7fQ6RSMGrI0zpzx1DdQ/zh-cn_image_0000002821758541.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/oSbIhPBdR_OPpguI3EGjUg/zh-cn_image_0000002806146964.gif)
     
     
      []()[]()     
@@ -2233,7 +2233,7 @@ build(builder: WrappedBuilder<Args>, config: BuildOptions, ...args: Args): void
      
 支持自定义组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/eK1KR4IkRMK_vALC8Kx2dg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/VJmLNrqhSmaxhuZ8ZTM3CQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2332,7 +2332,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/GraI47zeQMShAbpxlbWFsQ/zh-cn_image_0000002793038604.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/XEb2fmeJQ96YmpqaEgG_pQ/zh-cn_image_0000002834386727.gif)
     
     
      []()[]()     
@@ -2451,7 +2451,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/vBZrm-u5Q56_zDtLBDUxtA/zh-cn_image_0000002792878634.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/-BzSfqHVQaS74NN3E2Z8AQ/zh-cn_image_0000002805987036.gif)
     
     
      []()[]()     
@@ -2465,9 +2465,9 @@ postTouchEvent是从组件树的中间节点往下分发，需要变换到父组
      
 offsetA为builderNode相对于父组件的偏移量，可以通过FrameNode中的[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getpositiontoparent12)获取。offsetB为触点相对于builderNode的偏移量，可以通过[TouchEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch#touchevent对象说明)获取。offsetC为offsetA与offsetB的和，是传给postTouchEvent的最终结果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/UEElyTN5S5-R1hbCCxrhFQ/zh-cn_image_0000002793038602.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/M3qI0tbXTZ-vroW1xaUHaw/zh-cn_image_0000002834386725.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/PHL0jCzTQnujCIEA4ARWdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/xrPfjGSjSxuovsP-GymVgg/note_3.0-zh-cn.png)       
        
 传入的坐标值需要转换为px，如果builderNode有仿射变换，则需要再叠加仿射变换。
        
@@ -2607,7 +2607,7 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/s7IINcesQviqUr6TH5k0sA/zh-cn_image_0000002821838541.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/K9f-KIGrT4mOkeXE97t0sA/zh-cn_image_0000002834466721.gif)
     
     
      []()[]()     
@@ -2617,7 +2617,7 @@ dispose(): void
      
 立即释放当前ReactiveBuilderNode对象对[实体节点](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-node#基本概念)的引用关系。关于ReactiveBuilderNode的解绑场景请参见[节点解绑](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode#解除实体节点引用关系)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/-hmS7IuiTEy_AKj8Q9AiCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Ba9ehVWETGWR0X0Df48CVQ/note_3.0-zh-cn.png)       
        
 当ReactiveBuilderNode对象调用dispose之后，会与后端实体节点解除引用关系。若前端对象ReactiveBuilderNode无法释放，容易导致内存泄漏。建议在不再需要对该ReactiveBuilderNode对象进行操作时，开发者主动调用dispose释放后端节点，以减少引用关系的复杂性，降低内存泄漏的风险。
       
@@ -2724,7 +2724,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/UayTw993QqSVQ20EAaxgBw/zh-cn_image_0000002821758543.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/PUDpTKFnRDu3WVLvMb6HiQ/zh-cn_image_0000002806146966.gif)
     
     
      []()[]()     
@@ -2959,7 +2959,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_JfSUfUcSFO2gPLAYWC4Rg/zh-cn_image_0000002793038606.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/rsewOvNvRYCFyerlexhpXA/zh-cn_image_0000002834386729.gif)
      
 从API版本26.0.0开始，ReactiveBuilderNode中的自定义组件支持V2组件复用。
      
@@ -3316,7 +3316,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/RyDFKMU7T0m5VNsF6XXt3w/zh-cn_image_0000002792878636.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Qe1OqZJJSzCt1Nkp1AG9_g/zh-cn_image_0000002805987038.gif)
     
     
      []()[]()     
@@ -3428,7 +3428,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/NKUpVsEjQGm1bMRFi9m2AQ/zh-cn_image_0000002821838543.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/4z1_1Cx1S3aQbyaj9mvPdw/zh-cn_image_0000002834466723.gif)
     
     
      []()[]()     
@@ -3440,9 +3440,9 @@ postInputEvent(event: InputEventType): boolean
      
 offsetA为builderNode相对于父组件的偏移，offsetB为命中位置相对于builderNode的偏移，offsetC为offsetA+offsetB，最终输入给postInputEvent当中。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/ofkCgAm2QB6DyvFtLVE6aw/zh-cn_image_0000002821838539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/HJFs85-wRBe1KicqUwuIDg/zh-cn_image_0000002834466719.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/hY75IRi8QguMLGDE7szvpw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Yg3aNnhkQVKRc-XLgmB2Jw/note_3.0-zh-cn.png)       
        
 传入的坐标值需要转换为px，坐标转换示例可以参考下面示例代码。
        
@@ -3500,9 +3500,9 @@ postInputEventWithStrategy(event: InputEventType, competitionStrategy?: Competit
      
 接口调用前需要将event转化为对应的事件，并对event中的window参数的坐标进行转化：offsetA表示ReactiveBuilderNode相对于父组件的偏移量，offsetB为命中位置相对于ReactiveBuilderNode的偏移量，offsetC是offsetA与offsetB之和，最终作为event中的window参数，传递给postInputEventWithStrategy方法，具体请参考示例。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Gt-GvWkAT0ywa6CblpiH7w/zh-cn_image_0000002821838539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/VVfGRCz7RIG9CFBLVRAebA/zh-cn_image_0000002834466719.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/wDJga1diRIuGAxY3Uo-pMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/6PA0emirRUmJCtrjT25k_w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3576,7 +3576,7 @@ inheritFreezeOptions(enabled: boolean): void
      
 设置当前ReactiveBuilderNode对象是否继承父组件中自定义组件的冻结策略。如果设置继承状态为false，则ReactiveBuilderNode对象的冻结策略为false。在这种情况下，节点在不活跃状态下不会被冻结。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/nGtJ8KIzT6OmioxeZmNR3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/FSGU30ePR4GWdsIiPwE9mQ/note_3.0-zh-cn.png)       
        
 ReactiveBuilderNode设置inheritFreezeOptions为true，且父组件为自定义组件、BuilderNode、ComponentContent、ReactiveBuilderNode或ReactiveComponentContent时，会继承父组件的冻结策略。当子组件为自定义组件时，ReactiveBuilderNode的冻结策略不会传递给子组件。
       
@@ -3831,7 +3831,7 @@ struct TextBuilder {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/taVD-nB9RqeGMjUDm5GOSg/zh-cn_image_0000002821758545.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Ww_FnkaAQbOCHxMTT-HRNA/zh-cn_image_0000002806146968.gif)
     
     
      []()[]()     
@@ -3974,7 +3974,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/RT9avO7bRSWtvCcENHF9gA/zh-cn_image_0000002793038608.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/0atSZjc2SDqYC7kIhLIl8Q/zh-cn_image_0000002834386731.gif)
     
     
      []()[]()     
@@ -4122,7 +4122,7 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Z76012puTciij_LAI-J6Jg/zh-cn_image_0000002792878638.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/o0My4bOpRuCk5U9gTmTpZQ/zh-cn_image_0000002805987040.gif)
     
     
      []()[]()     
@@ -4238,7 +4238,7 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/kRv1vR-HQl6HMbCWq6LHkQ/zh-cn_image_0000002821838545.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/u2YM8bNvR0W0z5T91oleTA/zh-cn_image_0000002834466725.gif)
     
     
      []()[]()     
@@ -4340,7 +4340,7 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/gs4Sc9mgTTy4bhP2Vk0W6g/zh-cn_image_0000002821758547.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/WJ-p66xCQQik3ycTJvmewA/zh-cn_image_0000002806146970.gif)
     
     
      []()[]()     
@@ -4507,13 +4507,13 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/MFssmmfOSU2zrekGGtmdjg/zh-cn_image_0000002793038610.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/zlNWrcFpSVGubmubXMHiUA/zh-cn_image_0000002834386733.gif)
     
     
      []()[]()     
 #### [h2]示例6（BuilderNode支持内部@Consumer接收外部的@Provider数据）
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/KnLmJwLrSEi-_dq3bIPgEA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/IqkeQZAVSs-m3v16SDBa-Q/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
       
@@ -4602,13 +4602,13 @@ struct AddChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/aQNgUbU8Qnq9BX4Nr5cX3A/zh-cn_image_0000002792878640.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/lz9KG_xrQv6EJe8rnzXDTA/zh-cn_image_0000002805987042.gif)
     
     
      []()[]()     
 #### [h2]示例7（BuilderNode上下树时的同步关系变化）
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/r4F4L3vpR0uEl6UcT7Lxyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/XUQWoYMwQaS90qrS3xWy2g/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
       
@@ -4736,7 +4736,7 @@ struct TestRemove {
      []()[]()     
 #### [h2]示例8（BuilderNode上树后再上另一棵树时的同步关系变化）
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/CzpOweZXQoGwxd3gUBZ-hw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/A75chDgmTpKFV8VVFybL9w/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
       
@@ -4883,7 +4883,7 @@ struct ConsumerChild {
      []()[]()     
 #### [h2]示例9（BuilderNode互相嵌套的场景下的同步关系变化）
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/AAfnI5euRxqJQAlEsXl-1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/tGE-pxi_S42iWH_4pzpQhA/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
       
@@ -5017,7 +5017,7 @@ struct BuildNodeToBuildNodeChild {
      []()[]()     
 #### [h2]示例10（BuilderNode下的@Consumer所在组件还有其他子组件时的同步关系）
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/SjyuOQF0QBmYC6aOvJKeMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/mYObyKsATs6rW-Rf35VCJw/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
       
@@ -5170,7 +5170,7 @@ struct NestedComponentChildChild {
      []()[]()     
 #### [h2]示例11（组件树为@Provider-@Consumer-BuilderNode-@Consumer时的同步关系）
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/hFxtNCcYQsi_pPeTxOAQAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/fdurGAdtTh-kGlcULT7krg/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
       
@@ -5335,7 +5335,7 @@ struct NestedComponentChild {
      []()[]()     
 #### [h2]示例12（组件树为@Provider-BuilderNode-@Provider-@Consumer时的同步关系）
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gspS45_4Sna_rHQylCyckw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/SCg15C9ISXa0qLSu5_33FQ/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
       
@@ -5644,7 +5644,7 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/xKJDUYtuQYCFHs0H85JixA/zh-cn_image_0000002821838547.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/zhQvAce5SsG0P-y9vgViSA/zh-cn_image_0000002834466727.gif)
     
     
      []()[]()     
@@ -5760,7 +5760,7 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/5Ml4Qhy0S5iWDqw1JvXjEw/zh-cn_image_0000002821758549.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/9iaQ39nZR0WhSNd3Ejt0Bw/zh-cn_image_0000002806146972.gif)
     
     
      []()[]()     
@@ -5863,7 +5863,7 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/xX3_Y02hS4605d5dL8a0DA/zh-cn_image_0000002793038612.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/G3ulWfOeQsOwFKv16WsmjA/zh-cn_image_0000002834386735.gif)
     
     
      []()[]()     

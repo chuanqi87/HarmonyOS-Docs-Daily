@@ -21,27 +21,27 @@
 
 
 - 在DevEco Studio下方点击Screen Mirroring，或点击菜单栏View > Tool Windows > Screen Mirroring，打开设备投屏窗口。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/BwKFTBXFTGi8Kxf6m3fvsA/zh-cn_image_0000002779566970.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/5BjmRt-YSTWkB2ZuZd8uMw/zh-cn_image_0000002793023068.png)
  
 
-- 从设备下拉列表中选择设备（设备需已连接），点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/HOJPLRq6TrejEmsKnx6eXA/zh-cn_image_0000002779406994.png)按钮开始投屏。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/zd4LavMuQsCtGrvzvGe9CQ/zh-cn_image_0000002779406992.png)
+- 从设备下拉列表中选择设备（设备需已连接），点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/0BRZeRsaRCyDM6b09I7uNw/zh-cn_image_0000002793023076.png)按钮开始投屏。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/gHuKLmoET321xBLoj9VnJA/zh-cn_image_0000002792863096.png)
  
 
 - 设备投屏后，支持对设备进行如下操作：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/3tPkE1gORwWCEf6J9a7PtQ/zh-cn_image_0000002779566972.png)：停止投屏。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/CGa4vkO6REW3Y5mmbV6X3g/zh-cn_image_0000002793023056.png)：停止投屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/CvumuuAUQumBLBTzeYaVMA/zh-cn_image_0000002808886623.png)：刷新重连设备。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/HiIvRyFGRfy9RTas8DpfAQ/zh-cn_image_0000002821743005.png)：刷新重连设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/hUb6i5lTS92NWoeOsqaqcA/zh-cn_image_0000002808886625.png)：对应设备返回键，返回上一屏幕或退出应用等。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/oNmkMCE9S7u-GTuWKMh5Nw/zh-cn_image_0000002821823013.png)：对应设备返回键，返回上一屏幕或退出应用等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/0JErjH6CTeyUX2pTYTDDFw/zh-cn_image_0000002808766549.png)：查看最近使用的应用列表。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/7gBSfK5rRle1CfB5UY7Tyw/zh-cn_image_0000002792863108.png)：查看最近使用的应用列表。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/jI9N1vsFSAauDeOfCylTIQ/zh-cn_image_0000002808886627.png)：对应Home键，返回主屏幕。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/B3iYxGMsTka_INhMBxImoA/zh-cn_image_0000002792863104.png)：对应Home键，返回主屏幕。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/ViX9mgQIQBmjBQ9ot7FdGg/zh-cn_image_0000002808766543.png)：对应电源键，可以锁屏和亮屏。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/1EczNQdiSx63XG7x8oRB7g/zh-cn_image_0000002821743019.png)：对应电源键，可以锁屏和亮屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/S6h1rYIJS_-01BeYil_umw/zh-cn_image_0000002779406988.png)：屏幕点击模式，默认为鼠标模式，点击按钮后切换为触摸屏模式，同时图标切换为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/91nP2ysZTAqpeaeoRxAJxw/zh-cn_image_0000002808766545.png)。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/N9AqCn7wSjOxcz0lv9YzCQ/zh-cn_image_0000002821823017.png)：屏幕点击模式，默认为鼠标模式，点击按钮后切换为触摸屏模式，同时图标切换为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/4wl3rCXdQSWpL7rxKmM9pQ/zh-cn_image_0000002793023062.png)。
  
 
 - 支持使用鼠标操控屏幕、使用键盘输入等，具体参考下文介绍。

@@ -17,7 +17,7 @@ ohpm config list
 ohpm config encrypt [options]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/BIjbeaLrShKxb4t68vS6iw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/d2J9H2ptQsyvNNpmo1cHaQ/note_3.0-zh-cn.png) 
 
 配置文件中信息以键值对<key> = <value>形式存在。
  
@@ -29,7 +29,7 @@ ohpm config encrypt [options]
 
 ohpm 从命令行和 .ohpmrc 文件中获取其配置设置。有关更多 .ohpmrc 文件信息和可用配置选项，请参阅 [ohpmrc](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc) 章节。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ANO_Hn2xQRSfIImq3ifCQw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/amcvz9QTQLScZZAI15cnXA/caution_3.0-zh-cn.png) 
 
 ohpm config 仅支持配置项字段（默认项字段请查阅[ohpmrc](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc#section44263447172)章节），且仅支持修改用户级目录下的 .ohpmrc 文件。
  
@@ -232,7 +232,7 @@ ohpm config encrypt --crypto_path D:\path\to\empty_dir
 
 - 成功执行后，在指定路径生成新的加密组件，并对用户输入内容进行加密，其中用户输入内容不可见。
 ```screen
-ohpm INFO: Attempted to create an crypto component at the "D:\path\to\empty_dir" path...
+ohpm INFO: Attempted to create a crypto component at the "D:\path\to\empty_dir" path...
 ohpm INFO: The crypto component has been created successfully.
 Please enter the password to be encrypted:
 ohpm INFO: encrypted result:
@@ -292,7 +292,7 @@ security:01:61AE9D3219664B7B785XXXXX:201f713d625daddafcb12198ea9d5121xxxxxx
 
 - 默认值：false
 
-- 类型： Boolean
+- 类型： boolean
 
 - 别名：j
 
@@ -370,7 +370,7 @@ security:01:61AE9D3219664B7B785XXXXX:201f713d625daddafcb12198ea9d5121xxxxxx
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。

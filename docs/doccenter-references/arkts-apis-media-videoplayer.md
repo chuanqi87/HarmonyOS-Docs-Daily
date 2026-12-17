@@ -6,7 +6,7 @@
     
 视频播放管理类，用于管理和播放视频媒体。在调用VideoPlayer的方法前，需要先通过[createVideoPlayer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-f#mediacreatevideoplayerdeprecated)构建一个VideoPlayer实例。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/yaXYczD-TMySs0wLZjfHdw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/1k9OrwL8SIOd-l0sQVzCCA/note_3.0-zh-cn.png)      
       
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)替代。
      
@@ -36,7 +36,7 @@ import { media } from '@kit.MediaKit';
           
 1. fd类型播放：fd://xx
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/wMDdc2maT12tU69QKkzAVA/zh-cn_image_0000002821839791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/HM6_O7uOQ2ifje28JUve-g/zh-cn_image_0000002834388237.png)
           
 2. http网络播放: http://xx
           
@@ -99,7 +99,7 @@ setDisplaySurface(surfaceId: string, callback: AsyncCallback<void>): void
      
 设置SurfaceId。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/G7Tf3gl-QcGtHKOst9uSIw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/xJmYCdMcR_ewkKugwKh_rw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -150,7 +150,7 @@ setDisplaySurface(surfaceId: string): Promise<void>
      
 设置SurfaceId。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Q03JojM2RUOHnSHwapDoeA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/VojuuQiVS9q6sis0nJOSog/note_3.0-zh-cn.png)       
        
         
 -          
@@ -207,7 +207,7 @@ prepare(callback: AsyncCallback<void>): void
      
 准备播放视频。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Dt7xIS2ST5eAQJ7h5wj9YA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/xb2nqF-TRCyYfQQ4phSO9g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.prepare](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#prepare9)替代。
       
@@ -247,7 +247,7 @@ prepare(): Promise<void>
      
 准备播放视频。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/aXvIbvCSTiq2CJdTAT0ohA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ITvxtWN7QPWCuLa35V-tFg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.prepare](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#prepare9-1)替代。
       
@@ -285,7 +285,7 @@ play(callback: AsyncCallback<void>): void
      
 开始播放视频。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/XU7LFtzxQoemmfWSoBQyFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/fZj3h5yQSNeLA2Vskmp2FQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.play](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#play9)替代。
       
@@ -325,7 +325,7 @@ play(): Promise<void>
      
 开始播放视频。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/QGL0KTBTSYK4xzFJcpX2mw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/cm2ZmOzMQEaM8alDaqzGwA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.play](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#play9-1)替代。
       
@@ -363,7 +363,7 @@ pause(callback: AsyncCallback<void>): void
      
 通过回调方式暂停播放视频。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/b5BRWLzcTMyQUp1c6gX8vA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/xBgVAdhRQnS--v2wqDdfZA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.pause](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#pause9)替代。
       
@@ -403,7 +403,7 @@ pause(): Promise<void>
      
 暂停播放视频。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/YXbsEkARTOe1WXdiUzlCMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/AUjxYiK5QP-ivL1zA5Xqtw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.pause](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#pause9-1)替代。
       
@@ -441,7 +441,7 @@ stop(callback: AsyncCallback<void>): void
      
 通过回调方式停止播放视频。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/XoDfTfmnQ9ez6s9-NH1hvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ym4SqdgBSnaop5mZTokaOQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.stop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#stop9)替代。
       
@@ -481,7 +481,7 @@ stop(): Promise<void>
      
 停止播放视频。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/oH63KOScTkK-3McoOgPc4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ckcKmIx5Q1uI4XUFDKGTRw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.stop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#stop9-1)替代。
       
@@ -519,7 +519,7 @@ reset(callback: AsyncCallback<void>): void
      
 重置播放视频。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/R6DZdwsbREyVkwGXsfB4lg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/-PdmL8mKRtGDnNXePP9jpA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.reset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#reset9)替代。
       
@@ -559,7 +559,7 @@ reset(): Promise<void>
      
 重置播放视频。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/xEcjy8FmSO-QnuyAQern0A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/uCu0IWjST0K2WMlgRB1DVA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.reset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#reset9-1)替代。
       
@@ -597,7 +597,7 @@ seek(timeMs: number, callback: AsyncCallback<number>): void
      
 跳转到指定播放位置，默认跳转到指定时间点的上一个关键帧。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/AocoBOeESlu6i5vXzNmZ1g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Ds9odflNRRiTL-9dOpB8_Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.seek](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#seek9)替代。
       
@@ -650,7 +650,7 @@ seek(timeMs: number, mode:SeekMode, callback: AsyncCallback<number>): void
      
 跳转到指定播放位置。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/KEDT_7PeTb-vkaUfJrT96A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/M8Q6kdtLQgK9EgOVVYPbAA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.seek](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#seek9)替代。
       
@@ -706,7 +706,7 @@ seek(timeMs: number, mode?:SeekMode): Promise<number>
      
 跳转到指定播放位置，如果没有设置mode则跳转到指定时间点的上一个关键帧。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/j6UdNYGXT_u9-a3hdATRtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/sGKGEX53TrCA_NCw7EY9aw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.seek](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#seek9)替代。
       
@@ -774,7 +774,7 @@ setVolume(vol: number, callback: AsyncCallback<void>): void
      
 设置音量。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/gwjbDbniTeW6hEjz3GPizA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/oC_uZvxORAGU2jRundwR1Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.setVolume](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setvolume9)替代。
       
@@ -817,7 +817,7 @@ setVolume(vol: number): Promise<void>
      
 设置音量。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/JuE4ktkNRMy0bOrf8ucXug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/mMNLdqyvRPWv82x04OeBsA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.setVolume](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setvolume9)替代。
       
@@ -866,7 +866,7 @@ release(callback: AsyncCallback<void>): void
      
 释放视频资源。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/q_-0f5NBRQaT8L75JyK3iA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/X6AX7HoUSxOH2K9wLHG2HA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.release](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#release9)替代。
       
@@ -906,7 +906,7 @@ release(): Promise<void>
      
 释放视频资源。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/b4c-A5jVS8aimgN38JWiBA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/1Gh1EyVpQt-R4t4WbhhRvQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.release](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#release9-1)替代。
       
@@ -944,7 +944,7 @@ getTrackDescription(callback: AsyncCallback<Array<MediaDescription>>): void
      
 获取视频轨道信息。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/FYgIiXAHSby4SB4YV6Q5Gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/TD6weDFTTm-9uUmTxgcFMQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.getTrackDescription](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#gettrackdescription9)替代。
       
@@ -984,7 +984,7 @@ getTrackDescription(): Promise<Array<MediaDescription>>
      
 获取视频轨道信息。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/TDR8i-kITJ6JZ14FG32_eQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/w8vFs_MnTi2J7N5q3CnQIw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.getTrackDescription](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#gettrackdescription9-1)替代。
       
@@ -1026,7 +1026,7 @@ setSpeed(speed: number, callback: AsyncCallback<number>): void
      
 设置播放速度。通过回调函数获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/kgdm5-fyQJCyd79fOmzPhw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/AtpI4KSdTJS263tDK2Uqdg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.setSpeed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)替代。
       
@@ -1080,7 +1080,7 @@ setSpeed(speed: number): Promise<number>
      
 设置播放速度。通过Promise获取返回值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/qGGXhlHDR1qTrjLRXWD6AQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9e2of7-5Sr6JvdoX1rweEA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.setSpeed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)替代。
       
@@ -1140,7 +1140,7 @@ on(type: 'playbackCompleted', callback: Callback<void>): void
      
 开始监听视频播放完成事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/P5Y9GwOHTleG0ePrjpX0XA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/C7gyQJAURK6VUCBgtnkvKg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.on('stateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onstatechange9)替代。
       
@@ -1176,7 +1176,7 @@ on(type: 'bufferingUpdate', callback: (infoType: BufferingInfoType, value: numbe
      
 开始监听视频缓存更新事件。仅网络播放支持该订阅事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/JK1NrIKEQBKv2Vo_mfxlUQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/u4CdRSH8S82BblHlXTnCpw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.on('bufferingUpdate')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onbufferingupdate9)替代。
       
@@ -1217,7 +1217,7 @@ on(type: 'startRenderFrame', callback: Callback<void>): void
      
 开始监听视频播放首帧送显上报事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Py-ImOS3TtCn5l9Fclri0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/_mdHSJYKTK27KU64Ozys7g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.on('startRenderFrame')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onstartrenderframe9)替代。
       
@@ -1253,7 +1253,7 @@ on(type: 'videoSizeChanged', callback: (width: number, height: number) => void):
      
 开始监听视频播放宽高变化事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/3btC3l0DRCeb8Bld1HOIfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/XFJqb4qaTsWGJYCDzfyPfg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.on('videoSizeChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onvideosizechange9)替代。
       
@@ -1290,7 +1290,7 @@ on(type: 'audioInterrupt', callback: (info: audio.InterruptEvent) => void): void
      
 监听音频焦点变化事件，参考[audio.InterruptEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-i#interruptevent9)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/eiubvJHdQeWOXEdsdKsNXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/kFoQDZVwRu2lVQ_yqfwEZQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 9开始废弃，建议使用[AVPlayer.on('audioInterrupt')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onaudiointerrupt9)替代。
       
@@ -1328,7 +1328,7 @@ on(type: 'error', callback: ErrorCallback): void
      
 开始监听视频播放错误事件，当上报error错误事件后，用户需处理error事件，退出播放操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/uFHRQ12KQmqBXT2VenMm1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/gDBZkhUqRPCpIwIPOLWn4Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[AVPlayer.on('error')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onerror9)替代。
       

@@ -10,7 +10,7 @@
  
 示例工程中包含一个模块entry，将entry模块交付到构建产物default中，模块定制两种不同的编译模式debug、release，将两种构建模式均绑定到构建产物default中。工程示例图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/9gonYKY6RIWUP-tayTmCdA/zh-cn_image_0000002792001186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/thkscC8HT3m0ObdSfMtcCw/zh-cn_image_0000002827191163.png)
  
 []()[]()
 #### 工程级build-profile.json5示例
@@ -23,7 +23,7 @@
       {
         "name": "default",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "strictMode": {
@@ -145,7 +145,7 @@ hvigorw --mode project -p product=default -p buildMode=debug assembleApp
  
 编译产物示例如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Vz05nlRpQWmwijD7M_CjdA/zh-cn_image_0000002792001188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/AfsFFkZNRbqP3w4vSBbGfQ/zh-cn_image_0000002798591322.png)
  
 示例2：构建APP时，构建产物为default，指定构建模式为release，可执行如下命令：
  
@@ -155,7 +155,7 @@ hvigorw --mode project -p product=default -p buildMode=release assembleApp
  
 编译产物示例如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/vNwBhN-PRH6xmR73WLj_vg/zh-cn_image_0000002820721151.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/9QbDk9YeQ9eL542jXihO9w/zh-cn_image_0000002827031211.png)
  
  
 []()[]()
@@ -163,4 +163,4 @@ hvigorw --mode project -p product=default -p buildMode=release assembleApp
 
 在鸿蒙电脑DevEco Studio界面进行可视化配置，Product选择default，构建模式选择debug后，点击构建 > 编译App(s) ，打包出产物为default、构建模式为debug的APP包。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/kqy375iATqSPOb6mhULvcw/zh-cn_image_0000002820721153.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ul6SH0YsSbusF4kcG6Zs5A/zh-cn_image_0000002798751238.png)

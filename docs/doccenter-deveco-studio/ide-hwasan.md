@@ -33,7 +33,7 @@ DevEco Studio 6.1.0 Beta1之前的版本，仅支持对C++源码开启HWASan。
 - 点击Run > Edit Configurations > Diagnostics，勾选Hardware-Assisted Address Sanitizer开启C++源码检测插桩。
 从DevEco Studio 6.1.0 Beta1版本开始，可以同时勾选BinXO check，开启无源码的so文件的HWASan检测插桩。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/OCxduCBRSQykksYBh-Z-hQ/zh-cn_image_0000002808886719.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/gPsPp3J8QOSjM19NCdwscg/zh-cn_image_0000002821823197.png)
  
 
 - （可选）如果部分无源码so不需要进行HWASan检测插桩，可以在工程级或模块级build-profile.json5文件中，配置excludeSoFromBinXO字段，填写需要忽略的so列表，支持正则匹配。
@@ -57,7 +57,7 @@ DevEco Studio 6.1.0 Beta1之前的版本，仅支持对C++源码开启HWASan。
 "hwasanEnabled": true
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/M_BfcLCJQP2aqHZ29hQHiQ/zh-cn_image_0000002808766637.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/5Y73WQuCSbKY9bmMlIPQkw/zh-cn_image_0000002793023252.png)
  
 
 - 在需要开启HWASan的模块级build-profile.json5中，添加构建参数开启HWASan检测插桩。
@@ -100,11 +100,11 @@ DevEco Studio 6.1.0 Beta1之前的版本，仅支持对C++源码开启HWASan。
  
 为确保正确解析堆栈，需保留代码中的调试信息，具体请参考[注意事项](#section1665820539148)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/QIsMHkd7TC6mK-Xap429BQ/zh-cn_image_0000002779407080.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/sdqQcoM5Tc2p_bSJ7Zbm7g/zh-cn_image_0000002793023250.png)
  
 
 - 如果是release应用，本地无工程代码，可以使用AnalyzeStackTrace功能，提供要解析堆栈的so，解析结果为源码地址。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/3mQvCda2RJG61MoMdGmlVQ/zh-cn_image_0000002779407078.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/31SFeKS7QCGMdoCeAo3-Fw/zh-cn_image_0000002821823199.png)
  
 
  

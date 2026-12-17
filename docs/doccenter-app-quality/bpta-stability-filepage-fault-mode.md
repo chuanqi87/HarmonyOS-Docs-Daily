@@ -3,13 +3,13 @@
 []()[]()  
 # 文件映射过大导致内存泄漏故障模式说明
  
-
+ 
 []()[]()
 #### 概述
 
 文件映射过大属于RSS内存泄漏的二级根因之一。本文旨在介绍文件映射内存泄漏的几种常见根因，结合案例提供开发态与运维态的问题分析思路。
  
- 
+  
 []()[]()
 #### 根因描述
 
@@ -25,15 +25,15 @@
 - HAP包过大，其主要原因包括主包聚合了过多非代码资源（如图片、音频、内嵌数据库），且未实施合理分包或资源压缩策略。游戏和媒体应用尤其容易将高清贴图或未压缩音视频直接打包，导致整体尺寸膨胀。解决思路是严格拆分Feature HAP实现按需加载，并对所有资源执行针对性压缩（如WebP有损转换、ASTC纹理压缩），同时将大型静态资源迁移至云端动态下发。
 
  
- 
+  
 []()[]()
 #### 问题分析思路
 
- 
+  
 []()[]()
 #### [h2]运维态问题分析思路
 
-基于[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section112542151112)，开发者可以将Smaps维测日志按照内存类别（Category）聚类并按照总内存占用排序，找到占用最高的内存类型：
+基于[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#基础日志分析方法)，开发者可以将Smaps维测日志按照内存类别（Category）聚类并按照总内存占用排序，找到占用最高的内存类型：
  
 
 - Category为.so，即文件映射-共享库过大。
@@ -43,21 +43,21 @@
 - Category为.hap，即文件映射-HAP包过大。
 
  
-如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section18531162841113)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section94641340515)对调用栈进行分析并找到泄漏点。
+如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志获取方法)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志分析方法)对调用栈进行分析并找到泄漏点。
  
- 
+  
 []()[]()
 #### [h2]开发态问题分析思路
 
-如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section1663214591559)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位匿名页内存泄漏问题。
+如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#开发态问题分析方法)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位匿名页内存泄漏问题。
  
- 
+  
 []()[]()
 #### 案例分析
 
 为直观展示文件映射过大导致内存泄漏的问题定位方法，下文结合应用包资源mmap未解映射导致内存泄漏的负向案例介绍了开发态与运维态下的问题分析过程。
  
- 
+  
 []()[]()
 #### [h2]案例：应用包资源mmap未解映射导致内存泄漏
 
@@ -67,13 +67,14 @@
  
 如果开发者在运维态遇到此问题，可以按照如下步骤进行分析：
  
- 
 
-- 通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)，在沙箱中接收到故障日志/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXX.log。
+- 
+通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)，在沙箱中接收到故障日志/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXX.log。
+  
 
-- 在故障日志中找到关键字LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO，并读取数据如下：
-
-
+- 
+在故障日志中找到关键字LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO，并读取数据如下：
+  
 ```screen
 LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
        Size         Rss        Swap                Category      Counts    Name
@@ -84,13 +85,11 @@ LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
     1048576       99832           0                    .hap           1    /data/storage/el2/base/files/huge_async_XXXXXX4
 ......
 ```
- 
+  
 
-
-
-- 分析Smaps维测日志，并按照Category列进行聚类，对每种类型的Rss列、Swap列求和，得到每种内存类型的申请总量，经过排序发现.hap类型整体占用的内存总量最大：
-
-
+- 
+分析Smaps维测日志，并按照Category列进行聚类，对每种类型的Rss列、Swap列求和，得到每种内存类型的申请总量，经过排序发现.hap类型整体占用的内存总量最大：
+  
 ```screen
        Size         Rss        Swap                Category      Counts    Name
     1048576       99832           0                    .hap           1    /data/storage/el2/base/files/huge_async_XXXXXX1
@@ -99,51 +98,45 @@ LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
     1048576       99832           0                    .hap           1    /data/storage/el2/base/files/huge_async_XXXXXX4
 ......
 ```
- 
+  
 
+- 
+根据上述信息可初步定界当前RSS内存泄漏故障为文件映射-HAP包过大。
+  
 
+- 
+参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志获取方法)获取内存栈日志后，将日志导入DevEco Studio，参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志分析方法)选中All Anonymous VM泳道，按照Bytes从大到小排序找到异常申请的内存及其调用栈，如下图所示：
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/8IPHc9rfQiG70HQ4xDc39A/zh-cn_image_0000002807502910.png)
+  
 
-- 根据上述信息可初步定界当前RSS内存泄漏故障为文件映射-HAP包过大。
-
-- 参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section18531162841113)获取内存栈日志后，将日志导入DevEco Studio，参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section94641340515)选中All Anonymous VM泳道，按照Bytes从大到小排序找到异常申请的内存及其调用栈，如下图所示：
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_6MBp4m8QqGah1kav_HvzQ/zh-cn_image_0000002729611089.png)
- 
-
-
-
-- 分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/pp7k1MGQQLuuAzAWBcqFmg/zh-cn_image_0000002699891762.png)
- 
-
-
+- 
+分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/kVo5Vpb3SmOIphUpj14LNQ/zh-cn_image_0000002807782902.png)
+  
 
  
 开发态分析思路
  
-在调试过程中，遇到应用闪退问题，可参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section1663214591559)，在DevEco Studio中找到日志组件，如果原因为“RssThresholdKiller”，说明应用在调试过程中发生了RSS内存泄漏故障。开发者可以使用DevEco Studio中Profiler工具的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations)。具体分析步骤如下：
+在调试过程中，遇到应用闪退问题，可参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#开发态问题分析方法)，在DevEco Studio中找到日志组件，如果原因为“RssThresholdKiller”，说明应用在调试过程中发生了RSS内存泄漏故障。开发者可以使用DevEco Studio中Profiler工具的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations)。具体分析步骤如下：
  
 
-- 启动录制后，遍历可疑的泄漏场景以复现RSS内存泄漏问题。
+- 
+启动录制后，遍历可疑的泄漏场景以复现RSS内存泄漏问题。
+  
 
-- 单击下图1处选择All Anonymous VM泳道，单击下图2处Call Trees查看内存申请调用栈，找到异常增长内存点及其申请调用栈如下图3处所示：
+- 
+单击下图1处选择All Anonymous VM泳道，单击下图2处Call Trees查看内存申请调用栈，找到异常增长内存点及其申请调用栈如下图3处所示：
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/MPl-PzfiSMOlzFTb-xZJCg/zh-cn_image_0000002835662903.png)
+  
 
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/dwOTa0hlR3yTA1gG9YcN1A/zh-cn_image_0000002699731876.png)
- 
-
-
-
-- 分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/tb26KYBqRmWFKMZ9QRpLrA/zh-cn_image_0000002729491131.png)
- 
-
-
+- 
+分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/-hmQ3n9CRHGxtuQS-xm1pA/zh-cn_image_0000002807782902.png)
+  
 
  
 修复建议

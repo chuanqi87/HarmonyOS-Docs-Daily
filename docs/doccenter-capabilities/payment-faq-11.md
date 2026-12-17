@@ -10,7 +10,7 @@
      
      
 -       
-检查[orderStr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#orderstr)入参格式、字段值（如merc_no、app_id、auth_id等）是否正确，auth_id是否归属于merc_no(即公私钥对以及商户是否匹配）。
+检查[orderStr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#orderstr)入参格式、字段值（如merc_no、app_id、auth_id等）是否正确，auth_id是否归属于merc_no（即公私钥对以及商户是否匹配）。
      
      
 -       

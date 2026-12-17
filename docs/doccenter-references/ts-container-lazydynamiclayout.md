@@ -8,7 +8,7 @@
     
 其父组件仅限于[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)、[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)、[FlowItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flowitem)或[LazyColumnLayout](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-lazycolumnlayout)，并支持使用[自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components)或[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)组件封装后应用在上述组件中。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/sRa9ZN_fRyKYFMUbdiAkGw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/c1CqEL4CSXOQGM6is2ZhhQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -75,7 +75,7 @@ LazyDynamicLayout(algorithm: LazyLayoutAlgorithm)
      
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/qg-sXilVR1unqeKb4c748w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/GyKXfQ8CS3ubUgyesQucaw/note_3.0-zh-cn.png)       
        
 当布局算法为[LazyCustomLayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-lazylayoutalgorithm#lazycustomlayoutalgorithm)时，LazyDynamicLayout组件[FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#framenode-1)的[setMeasuredSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#setmeasuredsize12)方法优先级高于[尺寸设置](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size)和[边框设置](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border)属性，子组件[FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#framenode-1)的[measure](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#measure12)和[layout](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#layout12)方法优先级高于[ignoreLayoutSafeArea](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-expand-safe-area#ignorelayoutsafearea20)属性。自定义算法完成测量或布局后，框架不再执行默认测量或布局流程，而是采用自定义算法设置的尺寸和位置。
       
@@ -479,4 +479,4 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/wQZDp1foRneCYeNZOThxHg/zh-cn_image_0000002793038860.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BpKbjof8TV-zqBvfWext0A/zh-cn_image_0000002834386975.gif)

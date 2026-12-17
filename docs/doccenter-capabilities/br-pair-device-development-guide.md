@@ -70,7 +70,7 @@ try {
      
 配对过程中，系统会弹出对话框。不同配对类型，对话框样式可能不一样，其中“确认配对密钥（Confirm Passkey）”模式如下图1。若用户同意授权，才能配对成功。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/fJznPw9qR-2qZrvV9cRQNg/zh-cn_image_0000002821757329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/4S-J0GonSRCeJG_uxwmUjQ/zh-cn_image_0000002806145734.png)
      
 图1 蓝牙配对请求对话框
      

@@ -15,7 +15,7 @@
 import { healthStore } from '@kit.HealthServiceKit';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/ijehwt7wRfex2cK3Lx7zJA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/6jtb2O0QT0C7c6S6HZABTg/note_3.0-zh-cn.png) 
  
 此模块为healthStore子模块，需通过healthStore.exerciseSequenceHelper方式使用。
   
@@ -3265,7 +3265,7 @@ type SummaryFields = healthFields.OutdoorSkiingSummary
 []()[]()
 #### [h2]DetailFields
 
-type DetailFields = healthFields.OutdoorSnowboardDetail
+type DetailFields = healthFields.OutdoorSkiingDetail
  
 户外双板滑雪详情数据字段列表。
  
@@ -3523,7 +3523,7 @@ type Model = healthModels.CrossCountrySkiing
 
  | 类型  | 说明 
   
- | [healthModels.SkiMountaineering](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthmodels#crosscountryskiing)  | 越野滑雪锻炼记录数据模型。 
+ | [healthModels.CrossCountrySkiing](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthmodels#crosscountryskiing)  | 越野滑雪锻炼记录数据模型。 
   
  
  

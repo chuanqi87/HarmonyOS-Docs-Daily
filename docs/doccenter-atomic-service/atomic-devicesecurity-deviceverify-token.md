@@ -29,7 +29,7 @@
  
 示例
  
-```json
+```text
 eyJra*****JjNjBjMXXX.
 eyJhd*****JodHRXXX.
 BRNss*****7az5oU7-Zp5g9X2WJVXXX
@@ -47,9 +47,9 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
   
 开发者需要在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/overview)上创建并下载服务账号的密钥文件，相关创建步骤请参见[API Console操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-credential-0000002723016406)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/dEfVJ3GRQi-gijn8T6OvGg/zh-cn_image_0000002825338333.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/kcrptnZAQJeiFMV2BeoGQA/zh-cn_image_0000002805988646.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/xo1bC5x1Se6kwLQ8O1itbQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Q_i2f4mVTk-hrHxHf83nEg/note_3.0-zh-cn.png) 
   
 您在开发者联盟需要申请开发者级的服务账号凭证。
   

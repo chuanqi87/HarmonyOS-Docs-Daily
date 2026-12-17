@@ -3,39 +3,49 @@
 []()[]()  
 # 星盾机密风控引擎
  
-
+ 
 []()[]()
 #### 概述
 
 星盾机密风控引擎是HarmonyOS安全能力的重要组成部分，作为基于端侧机密空间的创新风控解决方案，在基于内核容器隔离安全的运行环境中运行，支持开发者灵活配置自适应风控策略，实现高效风险研判。该引擎既能保障用户数据隐私安全（数据不出机密空间），又能进行实时风险检测，为诈骗等关键风险场景提供全面安全防护，有效保护鸿蒙用户的财产与设备安全。
  
-星盾机密风控引擎采用“云侧管理+端侧执行”的架构，功能原理如下：
+星盾机密风控引擎采用"云侧管理+端侧执行"的架构，功能原理如下：
  
 
-- 云侧管理：应用在云侧管理台注册应用风险因子并配置风控策略规则，启用后可将策略配置加密下发至端侧设备；
+- 
+云侧管理：应用在云侧管理台注册应用风险因子并配置风控策略规则，启用后可将策略配置加密下发至端侧设备；
+  
 
-- 端侧执行：端侧在机密计算空间中接收风险因子和风控策略配置，应用通过Device Security Kit的[riskControlEngine.importRiskFactors()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolengineimportriskfactors)接口写入业务风险因子数据，调用Device Security Kit的[riskControlEngine.getRiskControlResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolenginegetriskcontrolresult)接口执行策略规则，输出风险评估结果。
+- 
+端侧执行：端侧在机密计算空间中接收风险因子和风控策略配置，应用通过Device Security Kit的[riskControlEngine.importRiskFactors()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolengineimportriskfactors)接口写入业务风险因子数据，调用Device Security Kit的[riskControlEngine.getRiskControlResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolenginegetriskcontrolresult)接口执行策略规则，输出风险评估结果。
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Quyhmw9ASaGaCaSE71-drA/zh-cn_image_0000002624974657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/FWsysWe1SM62XSM1RBAvQw/zh-cn_image_0000002835387859.png)
  
 基于星盾机密风控引擎的架构设计，具备以下三个特点：
  
 
-- 可算不可取：系统与应用的风险因子，应用可以用于策略规则的计算，但是无法将数据拿出到系统外；
+- 
+可算不可取：系统与应用的风险因子，应用可以用于策略规则的计算，但是无法将数据拿出到系统外；
+  
 
-- 可知不可见：系统与应用的风险因子，应用可以知道因子意义，但是其明文内容无法看到；
+- 
+可知不可见：系统与应用的风险因子，应用可以知道因子意义，但是其明文内容无法看到；
+  
 
-- 可用不泄露：系统与应用的风控策略或风控数据，在计算和使用过程中，不会被逆向泄露出去。
+- 
+可用不泄露：系统与应用的风控策略或风控数据，在计算和使用过程中，不会被逆向泄露出去。
+  
 
  
 本文围绕星盾机密风控引擎，阐述诈骗场景识别、风险预警落地方案，覆盖涉诈全链路的检测与安全防护。
  
- 
+  
 []()[]()
 #### 涉诈风险检测
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
@@ -45,9 +55,9 @@
  
 本场景示例展示金融类应用基于星盾机密风控引擎，融合三方风险因子、系统风险因子进行联合风险决策。通过这种多方协作机制，各类应用均可接入星盾机密风控引擎，基于自有风险因子、系统风险因子及其他应用授权的风险因子，实现跨应用、跨平台的策略检测，构建全方位的反诈防护。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/8mVTQSfgQqiohBMjokGYbA/zh-cn_image_0000002624976475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/r3pT3pBgQSqs0LWP4_u0ew/zh-cn_image_0000002806948200.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -55,51 +65,47 @@
  
 端侧执行：①两类应用在风险发生时通过调用接口将风险因子写入端侧机密空间；②金融类应用在关键节点（例如：转账）主动调用接口获取策略执行结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/5gQUL8WeTPKlXGnBm5iQGQ/zh-cn_image_0000002594457686.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/icqH82mUTpSeP_3z5GUWIQ/zh-cn_image_0000002835387865.png)
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 在开发前，可参考指南中[星盾机密风控引擎](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-starshieldconfidentialriskcontrolengine)和API参考中[RiskControlEngine（星盾机密风控引擎）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api)。
  
 
-- [开通Device Security服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-activateservice)中的星盾机密风控引擎。
+- 
+[开通Device Security服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-activateservice)中的星盾机密风控引擎。
+  
 
-
-
-- 通过星盾机密风控引擎配置管理平台注册风险因子和配置策略。
-
-
+- 
+通过星盾机密风控引擎配置管理平台注册风险因子和配置策略。
+ 
 1、通联类APP和金融类APP注册风险因子，通联类APP将其风险因子授权给金融类APP，本场景主要涉及的风险因子： ①通联类风险因子：由通联类应用检测发现当前用户存在被诈骗风险；②系统风险因子：由系统检测出安装未知应用；③金融类风险因子：由金融类应用检测当前用户正在首次向陌生账户转账等异常行为特征。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/-310s8qtTTa1WHMTNbFAuA/zh-cn_image_0000002594229184.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gIaoaoZ7QbCcy4bqFdBI1A/zh-cn_image_0000002595064112.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/2CxcTDosTnmqOfavJ7Vj2A/zh-cn_image_0000002835547839.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/XuBFzXO1R6WCDJsm_gzJ8A/zh-cn_image_0000002807108108.png)
+  
 2、金融类APP通过融合以上三个维度的风险因子，可在端侧机密计算环境中执行多因子联动策略，综合评估用户当前面临的诈骗风险等级。本场景的风控策略配置采用"一策略三规则"的设计，在实际场景中开发者可基于自有业务场景灵活定义：①策略配置：当前策略采用权重累加模式，即将三条规则的执行结果分值相加作为策略结果，同时通过策略结果映射将累加结果映射为0~3的风险等级输出，便于应用根据不同等级采取差异化应对措施；②规则配置：通过规则表达式描述风险因子的命中条件，当风险因子满足表达式定义的条件时，则返回预设的分值，该分值将参与策略结果的累加计算。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/dPHD9q36SHS33jSq5E_0tQ/zh-cn_image_0000002807108116.png)
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Z5yW7F8dRe-pWZI90ts-HA/zh-cn_image_0000002835387867.png)
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/DpPu4sNuRcCYKVQAA5UPAA/zh-cn_image_0000002835547841.png)
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/i4QaDg0XQI6Pg-cQxosEYQ/zh-cn_image_0000002807108110.png)
+  
+
+- 
+通过调用接口的方式，应用写入风险因子值和执行策略返回结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/HRWdh_NOR5CRpXTd3FgDSQ/zh-cn_image_0000002624508809.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/rzGQJGtUSZCxvVnHza4Qnw/zh-cn_image_0000002594069274.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/h-qnJCPZQFiLB0ro32QRAg/zh-cn_image_0000002594229190.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/1jMoZ3SMQV-3A_6it6ydKw/zh-cn_image_0000002624628653.png)
- 
-
-
-
-
-
-- 通过调用接口的方式，应用写入风险因子值和执行策略返回结果。
-
-
 1、调用Device Security Kit的[riskControlEngine.importRiskFactors()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolengineimportriskfactors)接口导入应用风险因子数据。
- 
+  
 风险因子写入机制分为两类：应用自有风险因子需要通过调用接口主动写入风险值，开发者可根据业务逻辑灵活控制写入时机；系统风险因子已预制至端侧系统，当系统检测到风险事件发生时，会自动更新风险值，无需主动写入。
- 
+  
 金融类APP导入风险因子：
- 
-```typescript
+     
+```TypeScript
 let data: riskControlEngine.ImportData = {
   appFactorData: [
     { factorName: "isFirstTransfer", factorValue: true }
@@ -113,10 +119,10 @@ try {
     error.message);
 }
 ```
- 
+  
 通联类APP导入风险因子：
- 
-```typescript
+     
+```TypeScript
 let data: riskControlEngine.ImportData = {
   appFactorData: [
     { factorName: "isExistFraudRisk", factorValue: true }
@@ -130,12 +136,12 @@ try {
     error.message);
 }
 ```
- 
+  
 2、金融类APP在转账环节调用Device Security Kit的[riskControlEngine.getRiskControlResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolenginegetriskcontrolresult)接口，传入策略名称，获取策略执行结果（需要对结果解析后才可使用）。
- 
+  
 本场景中策略执行结果会根据风险因子命中情况返回不同值，若三项风险因子全部命中（代表风险较高）则返回"3"，金融类APP可根据返回结果制定不同风险预警。
- 
-```typescript
+     
+```TypeScript
 let rand = cryptoFramework.createRandom();
 let len = 32;
 let randData = rand.generateRandomSync(len);
@@ -151,30 +157,36 @@ try {
     error.message);
 }
 ```
- 
-
-
+  
 
  
- 
+  
 []()[]()
 #### 约束与限制
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/M7fh5sEwSVSQHIveM8U_kg/caution_3.0-zh-cn.png) 
-
-
-- 星盾机密风控引擎从API 26版本开始支持。
-
-- 星盾机密风控引擎依赖HarmonyOS开发者中心服务权限，开发者需在HarmonyOS开发者中心控制台申请开通服务权限并完成审批流程后方可使用。
-
-- 星盾机密风控引擎目前仅支持手机、平板和电脑，不支持的设备则会返回错误码801，Capability not supported。
-
-- 应用需要根据自身业务场景进行风险因子注册和创建策略，审批通过之后才能启用并下发端侧。
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/IPEogPVFS1W4A7x7X4AEzA/caution_3.0-zh-cn.png) 
  
 
+- 
+星盾机密风控引擎从API 26版本开始支持。
+  
+
+- 
+星盾机密风控引擎依赖HarmonyOS开发者中心服务权限，开发者需在HarmonyOS开发者中心控制台申请开通服务权限并完成审批流程后方可使用。
+  
+
+- 
+星盾机密风控引擎目前仅支持手机、平板和电脑，不支持的设备则会返回错误码801，Capability not supported。
+  
+
+- 
+应用需要根据自身业务场景进行风险因子注册和创建策略，审批通过之后才能启用并下发端侧。
+  
+
+  
+
  
- 
+  
 []()[]()
 #### 总结
 
@@ -183,8 +195,13 @@ try {
 以电信诈骗识别为典型场景：
  
 
-- 构建风控策略并下发至端侧机密计算空间；
+- 
+构建风控策略并下发至端侧机密计算空间；
+  
 
-- 应用风险事件发生时，调用Device Security Kit的[riskControlEngine.importRiskFactors()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolengineimportriskfactors)接口，将专属风险因子写入端侧机密计算空间；
+- 
+应用风险事件发生时，调用Device Security Kit的[riskControlEngine.importRiskFactors()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolengineimportriskfactors)接口，将专属风险因子写入端侧机密计算空间；
+  
 
-- 应用在关键节点（支付/转账）环节调用Device Security Kit的[riskControlEngine.getRiskControlResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolenginegetriskcontrolresult)接口，获取自定义风控策略结果用于业务决策，具体策略结果应根据应用的特定需求使用。
+- 
+应用在关键节点（支付/转账）环节调用Device Security Kit的[riskControlEngine.getRiskControlResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolenginegetriskcontrolresult)接口，获取自定义风控策略结果用于业务决策，具体策略结果应根据应用的特定需求使用。

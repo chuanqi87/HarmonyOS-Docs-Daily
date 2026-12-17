@@ -13,7 +13,7 @@
 ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/UMKDMq7xT8aDBmn7C9b22w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/WGeC35ITQuiQVMElMRU1xQ/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -50,7 +50,7 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
 - 别名：f
 
@@ -76,7 +76,7 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 
 - 默认值：""
 
-- 类型：String
+- 类型：string
 
  
 可以在 unpublish 命令后面配置 --publish_id <id> 参数，指定发布码。
@@ -88,7 +88,7 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 
 - 默认值：""
 
-- 类型：String
+- 类型：string
 
  
 可以在 unpublish 命令后面配置 --key_path <p> 参数，指定ssh私钥路径。
@@ -100,7 +100,7 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 
 - 默认值：60000
 
-- 类型：Number
+- 类型：number
 
 - 别名：ft
 
@@ -114,7 +114,7 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 
 - 默认值：true
 
-- 类型：Boolean
+- 类型：boolean
 
  
 可以在 unpublish 命令后面不配置参数、配置--strict_ssl或--strict_ssl true参数时，开启校验HTTPS证书。
@@ -128,7 +128,7 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.0.2.636版本开始，可以在 unpublish 命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -140,7 +140,7 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -157,4 +157,4 @@ ohpm unpublish demo@1.0.0 -f
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/b_Sl6HUSRBm9xu1nMdDddw/zh-cn_image_0000002779407356.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/BxJmm__yTNGIoR585OIqvA/zh-cn_image_0000002793023772.png)

@@ -10,7 +10,7 @@
  
 工程化算子开发流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/XDfhu7juSNCPTxku0nHAyg/zh-cn_image_0000002821838321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/0wwAqx2NS3y0Hd7wJSK3zg/zh-cn_image_0000002834466495.png)
  
 
 - 
@@ -29,7 +29,7 @@
 
 - [算子原型定义实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-operator-prototype-definition)。通过原型定义来描述算子输入输出、属性等信息以及算子在AI处理器上相关实现信息，并关联tiling实现等函数。
 
-- Kernel侧算子实现和host侧tiling实现请参考[算子实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-operator-implementation-overview)；工程化算子开发，支持开发者调用Tiling API基于DDK提供的编程框架进行tiling开发，kernel侧也提供对应的接口方便开发者获取tiling参数，具体内容请参考[Kernel侧算子实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-operator-implementation-on-the)和[Host侧Tiling实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-tiling-implementation-on-the-host)，由此而带来的额外约束也在上述章节说明。
+- Kernel侧算子实现和Host侧Tiling实现请参考[算子实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-operator-implementation-overview)；工程化算子开发，支持开发者调用Tiling API基于DDK提供的编程框架进行tiling开发，kernel侧也提供对应的接口方便开发者获取tiling参数，具体内容请参考[Kernel侧算子实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-operator-implementation-on-the)和[Host侧Tiling实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-tiling-implementation-on-the-host)，由此而带来的额外约束也在上述章节说明。
 
   
 

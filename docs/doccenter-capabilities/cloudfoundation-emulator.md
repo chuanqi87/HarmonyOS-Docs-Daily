@@ -4,7 +4,7 @@
 # 使用模拟器调试
  
 
-使用模拟器调试时，需在AGC云侧注册调试凭据，以保护应用/元服务对Cloud Foundation Kit的访问。在模拟器中启动应用/元服务时，开发者触发一次云函数、云数据库或云存储业务接口，该模拟器下会生成调试凭据并输出到日志；将生成的调试凭据注册到AGC云侧，即可在模拟器中调试应用/元服务。
+使用模拟器调试时，需在HarmonyOS 开发者中心云侧注册调试凭据，以保护应用/元服务对Cloud Foundation Kit的访问。在模拟器中启动应用/元服务时，开发者触发一次云函数、云数据库或云存储业务接口，该模拟器下会生成调试凭据并输出到日志；将生成的调试凭据注册到HarmonyOS 开发者中心云侧，即可在模拟器中调试应用/元服务。
  
 具体可按如下步骤操作：
  
@@ -26,7 +26,7 @@
   
  格式示例：[clouddevelopproxy.debugToken=xxx]，其中“xxx”为调试凭据。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/hlVzbq6pSp6rjWZiBrQJAQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/o18dV8YJTHmPm34AjkMMdw/note_3.0-zh-cn.png) 
  
 如日志中查找不到调试凭据，请排查：
   
@@ -42,13 +42,13 @@
   
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/WKsO_71gTxauMW44i_Wwyw/zh-cn_image_0000002821837891.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/e6ruOObmTLiITTy9OUftKg/zh-cn_image_0000002806146312.png)
   
 
   
 
 - 
-将获取的调试凭据注册到AGC云侧，具体可参见[注册模拟器调试凭据](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-add-credential-0000002415343501)。
+将获取的调试凭据注册到HarmonyOS 开发者中心云侧，具体可参见[注册模拟器调试凭据](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-add-credential-0000002415343501)。
   
 
 - 

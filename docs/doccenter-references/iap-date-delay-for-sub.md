@@ -9,7 +9,7 @@
 
 此接口用于将自动续期订阅商品的下一个续订日期延迟。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/8w3PT__yRQOqLsX-DenCmA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ULcpGoihSL-QjBdJ5T-ghg/note_3.0-zh-cn.png) 
  
 开发者延迟订阅续订日期后，建议使用电子邮件或应用通知用户，让用户知道自己的续订日期已被延迟（发生更改）。
   
@@ -185,7 +185,7 @@ Accept: application/json
  
  | responseMessage  | 否  | String  | 响应描述。 
  
- | newExpirationTime  | 是  | Long  | 延迟后的订阅有效期时间，标准时间戳，如：1737354632136。 
+ | newExpirationTime  | 是  | Long  | 延迟后的订阅有效期时间，标准时间戳（毫秒级），如：1737354632136。 
   
  
  

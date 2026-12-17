@@ -53,7 +53,7 @@ Call Service Kit（通话服务）是HarmonyOS为开发者提供的应用内通�
        
 业务流程如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/QbW4zXEUS4yJFi5wXB_JUQ/zh-cn_image_0000002821757841.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/_KxxDxU0R7GkY4wwtfVSxQ/zh-cn_image_0000002834386019.jpg)
       
       
 -        

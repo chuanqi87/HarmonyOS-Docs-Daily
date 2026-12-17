@@ -31,7 +31,7 @@ ruleSet：配置检查使用的规则集，规则集支持一次导入多条规�
 - 一次开发多端部署规则@cross-device-app-dev
 
 - ArkTS代码风格规则@hw-stylistic
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/JqEZ-denRSG5zxXceZLdSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/LEaxDwfiSb2Io2USVI-KMw/note_3.0-zh-cn.png) 
 
 
 - 以上规则集均分为all和recommended两种规则集。all规则集是规则全集，包含所有规则；recommended规则集是推荐使用的规则集合。all规则集包含recommended规则集。
@@ -109,9 +109,9 @@ overrides：针对工程根目录下部分特定目录或文件，可配置定�
 
 在已打开的代码编辑器窗口单击右键选择代码静态检查，或在工程管理窗口中鼠标选中单个或多个工程文件/目录，右键选择代码静态检查 > 全量检查执行代码全量检查。如只需对Git工程中增量文件（包含新增/修改/重命名）进行检查，右键选择代码静态检查 > 增量检查。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/GtpfnkW3Rw-40Yx_aGYbFQ/zh-cn_image_0000002820721057.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/sx1kwdjCSb-eSmd7vY-Jqg/zh-cn_image_0000002798591102.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/7_C5IatKSuCa4t9lRyo9Rw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/hNne7dY6TIGWMrWAG8Pzfw/note_3.0-zh-cn.png) 
 
 
 - 若未配置代码检查规则文件，直接执行代码静态检查，将按照默认的编程规范规则对.ets文件进行检查。
@@ -146,9 +146,9 @@ overrides：针对工程根目录下部分特定目录或文件，可配置定�
 扫描完成后，在底部工具面板查看检查结果，具体包括：
  
 
-- 单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/1iHAVHyLQ_uq8f4eCZYPjA/zh-cn_image_0000002820721059.png)图标，查看可修复的代码；点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/PG5ytTJpTkCDL42Ad6XnZA/zh-cn_image_0000002791841122.png)图标，可以一键式批量修复，并刷新检查结果；点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/HBB_zzptTbuxFoljjZyiVA/zh-cn_image_0000002820721065.png)图标，可以重新进行检查；点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ntSNYT7lQd29JO0CdlZC9g/zh-cn_image_0000002820721063.png)图标，可以收起或者展开检查结果。
+- 单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ky0vvpC_SOq5U2daviuNBQ/zh-cn_image_0000002798751024.png)图标，查看可修复的代码；点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/r817K53dSpWtuiKRPUuebw/zh-cn_image_0000002798751020.png)图标，可以一键式批量修复，并刷新检查结果；点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/3P_4Ja1aQ-mTkw4B19zx1A/zh-cn_image_0000002827190949.png)图标，可以重新进行检查；点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-AQKv2VwQ0uLjQmDWhX7tQ/zh-cn_image_0000002798591104.png)图标，可以收起或者展开检查结果。
 
-- 点击不同告警等级，可分别查看对应告警级别的信息，其中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/6ZztXXNHQSqMSMSKl8P32A/zh-cn_image_0000002820681063.png)表示错误、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/aREI0Fs5QpiaXrpESco_qg/zh-cn_image_0000002791841132.png)表示警告、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/3ZdiPRBnSkWwXp0Hk6cZ2w/zh-cn_image_0000002791841130.png)表示建议。
+- 点击不同告警等级，可分别查看对应告警级别的信息，其中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ODiFw6yPRwW5hTBe-Eu68g/zh-cn_image_0000002827030995.png)表示错误、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/dT-3F-DbScCzAQZyyKt9Cw/zh-cn_image_0000002798591106.png)表示警告、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/nI918jxATjW73IyDWvBRgQ/zh-cn_image_0000002827030993.png)表示建议。
 
 - 点击按场景筛选下拉菜单，可以筛选不同规则的检查结果。
 
@@ -157,18 +157,18 @@ overrides：针对工程根目录下部分特定目录或文件，可配置定�
 - 双击某条告警结果，可以跳转到对应代码缺陷位置。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/EtecyLvlQo6sxPuZLIKTYQ/zh-cn_image_0000002792001104.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/6rREgfEvQF6adJ7tc3el9w/zh-cn_image_0000002827030991.png)
  
 屏蔽告警信息：
  
 
-- 在某些特殊场景下，若扫描结果中出现误报，鼠标悬浮在该条告警结果后点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/rna5NX1SQpi_RxX42fToCw/zh-cn_image_0000002820681055.png)图标，可以忽略对告警所在行的code linter检查；或勾选多条待屏蔽的告警，点击工具面板![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/LlsUeSCfRXOxz1K6ktXATg/zh-cn_image_0000002820681061.png)图标批量执行。
+- 在某些特殊场景下，若扫描结果中出现误报，鼠标悬浮在该条告警结果后点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/va-AbOeLRhOMvQAPyT4Fgg/zh-cn_image_0000002827190951.png)图标，可以忽略对告警所在行的code linter检查；或勾选多条待屏蔽的告警，点击工具面板![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/LbF1rvulR6uBBaaqx0qB3A/zh-cn_image_0000002798751022.png)图标批量执行。
 
 - 在文件顶部添加注释/* eslint-disable */可以屏蔽整个文件执行code linter检查，在eslint-disable 后加入一个或多个以逗号分隔的规则Id，可以屏蔽具体检查规则。
 
 - 在需要忽略检查的代码块前后分别添加/* eslint-disable */和/* eslint-enable */添加注释信息，再执行Code Linter，将不再显示该代码块扫描结果；在待屏蔽的代码行前一行添加/* eslint-disable-next-line */，也可屏蔽对该代码行的codelinter检查。
 
  
-导出检查结果：点击工具面板![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/GUVkq-7dQlaEU7F0Zl6Uhw/zh-cn_image_0000002792001096.png)图标，即可导出检查结果到csv文件，包含告警所在行，告警明细，告警级别等信息。
+导出检查结果：点击工具面板![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/0_GkJk94R4KcOr0iY0bc9g/zh-cn_image_0000002827190947.png)图标，即可导出检查结果到csv文件，包含告警所在行，告警明细，告警级别等信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/fwQPMKnkSWy4xVBplJeiSg/zh-cn_image_0000002792001094.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/8suhJoCERza-lIXHMdXa0w/zh-cn_image_0000002798591100.png)

@@ -15,7 +15,7 @@
      
 通用收银台混合支付页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Tp9MhvpgSQWTPZ7O0A1sZg/zh-cn_image_0000002793038186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/jVdxQqWQR6yxBLqqQQVvJw/zh-cn_image_0000002805986614.png)
     
     
      []()[]()     
@@ -53,7 +53,7 @@
      
 混合支付模式，收银台上用户可选择华为支付或三方支付方式支付。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/o2G-nwu3QcaoDLtRrhBmag/zh-cn_image_0000002792878216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/kwTbjFasQRGwxkSPLLU-RQ/zh-cn_image_0000002834466297.png)
      
       
 -        
@@ -103,7 +103,7 @@ Payment Kit服务端通过回调接口将支付结果返回给商户服务端。
       
       
 -        
-商户服务端收到支付结果回调响应后，使用[SM2验签方式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)对支付结果进行验签
+商户服务端收到支付结果回调响应后，使用[SM2验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)方式对支付结果进行验签。
       
      
     
@@ -179,7 +179,7 @@ Payment Kit客户端将用户在通用收银台选择支付方式并确认支付
      []()[]()     
 #### 接口说明
      
-混合支付场景拉起通用收银台接口通过Promise返回结果。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
+混合支付场景拉起通用收银台接口通过Promise返回结果。具体API说明详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
      
       
                
@@ -284,7 +284,7 @@ struct Index {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/MfzMrTKySBOQBbXq1CkVfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/edjyeRg_RcWQWffbCS3p5Q/note_3.0-zh-cn.png)       
        
         
 -          

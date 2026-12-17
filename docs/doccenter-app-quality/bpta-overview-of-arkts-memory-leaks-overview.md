@@ -3,7 +3,7 @@
 []()[]()  
 # ArkTS内存泄漏故障模式概述
  
-
+ 
 []()[]()
 #### 概述
 
@@ -19,7 +19,7 @@
 - [申请超大对象导致OOM故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-huge-mode)：若开发者一次性申请超大内存对象，即使对象生命周期管理合理，仍可能因短时间内申请内存超过堆上限导致内存溢出。文章介绍开发者一次性申请超大内存导致ArkTS OOM故障的场景，介绍分析步骤并提供对应案例。
 
  
- 
+  
 []()[]()
 #### ArkTS内存相关概念介绍
 
@@ -31,73 +31,63 @@
  
 理解上述概念是定位和解决内存问题的前提，开发者需掌握内存堆结构、GC工作基本原理以及内存泄漏与OOM的因果关系，从而在实际开发中有效预防和排查内存异常，保障应用的流畅与稳定。
  
- 
+  
 []()[]()
 #### ArkTS根节点类型
 
- 
 ArkTS支持多种GC Root类型，通过分析Root类型可定位虚拟机无法回收对象的原因，进而辅助开发者进行内存分析与优化。主要GC Root类型如下：
  
 
-- VMRoot类型：虚拟机创建的模块级根节点，主要包括SourceTextModule和GlobalEnv两类。此类根节点本身由虚拟机管理，无需开发者主动释放，但其所引用的对象需要通过断开引用链来释放。
+- 
+VMRoot类型：虚拟机创建的模块级根节点，主要包括SourceTextModule和GlobalEnv两类。此类根节点本身由虚拟机管理，无需开发者主动释放，但其所引用的对象需要通过断开引用链来释放。
+  
 
-- LocalHandleRoot/GlobalHandleRoot类型：Handle本质上是Native代码对ArkTS对象的强引用，可防止GC提前回收该ArkTS对象。仅在开发者代码涉及Native交互时才会出现。Handle分为局部引用（LocalHandle）和全局引用（GlobalHandle）：
+- 
+LocalHandleRoot/GlobalHandleRoot类型：Handle本质上是Native代码对ArkTS对象的强引用，可防止GC提前回收该ArkTS对象。仅在开发者代码涉及Native交互时才会出现。Handle分为局部引用（LocalHandle）和全局引用（GlobalHandle）：
+  
 
 - LocalHandle（napi_value）：在Native代码执行上下文中创建的、作用域较短的引用，通过napi_handle_scope管理其作用域。
 
 - GlobalHandle（napi_ref）：开发者自行管理生命周期的强引用，生命周期持久。出现内存泄漏时，需重点检查应用是否通过对应接口及时释放napi_ref。
 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/G0ntrdgwRru--ADLmEB2CQ/note_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/0xP5DzadSMilBUKoqJfyDg/note_3.0-zh-cn.png) 
-
 作用域及生命周期管理方法参考[使用Node-API接口进行生命周期相关开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-life-cycle)。
- 
+  
 
- 
+  
 
-- FrameRoot类型：栈帧根节点，表示对象在栈上创建，或由栈上相关对象持有。当调用某函数且未退出其作用域时，局部变量和函数入参对象均被视为FrameRoot类型根节点。此类节点通常无需开发者特别关注，因为栈展开时对象被标记为不可达，会由 GC 回收，内存即可释放。
+- 
+FrameRoot类型：栈帧根节点，表示对象在栈上创建，或由栈上相关对象持有。当调用某函数且未退出其作用域时，局部变量和函数入参对象均被视为FrameRoot类型根节点。此类节点通常无需开发者特别关注，因为栈展开时对象被标记为不可达，会由 GC 回收，内存即可释放。
+  
 
  
 关于ArkTS虚拟机内存堆模型及GC回收流程的详细介绍，请参阅[分析ArkTS/JS内存](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-js-memory-analysis)。
  
+  
 []()[]()
 #### ArkTS内存堆OOM概念介绍
 
 基于ArkTS虚拟机内存堆模型，各堆及Space均设有独立内存上限。鸿蒙应用运行期间，若剩余ArkTS内存不足导致申请ArkTS对象失败，应用进程会触发GC回收。在GC回收后，若剩余内存不足仍旧无法申请本次ArkTS对象，即触发堆内存溢出（OOM）导致进程闪退。因此，开发者需关注各内存堆及内部Space的内存上限。
  
- 
+  
 []()[]()
 #### [h2]虚拟机内存堆大小上限
  
 
 
- | 
-内存堆
-   | 
-内存上限
+ | 内存堆  | 内存上限 
   
-  
- | 
-LocalHeap
-   | 
-主线程448MB，子线程（worker/taskpool）768MB
-  
+ | LocalHeap  | 主线程448MB，子线程（worker/taskpool）768MB 
  
- | 
-SharedHeap
-   | 
-778MB
-  
+ | SharedHeap  | 778MB 
  
- | 
-TotalHeap
-   | 
-1.5GB
-  
+ | TotalHeap  | 1.5GB 
   
  
  
- 
+  
 []()[]()
 #### [h2]内存堆内部Space大小上限
 
@@ -105,41 +95,15 @@ LocalHeap：触发OOM时，默认对触发OOM的线程对应的LocalHeap进行�
   
 
 
- | 
-内存堆
-   | 
-内存空间
-   | 
-内存上限
+ | 内存堆  | 内存空间  | 内存上限 
   
-  
- | 
-主线程LocalHeap
-   | 
-OldSpace+HugeSpace
-   | 
-350MB左右
-  
+ | 主线程LocalHeap  | OldSpace+HugeSpace  | 350MB左右 
  
- | 
-NonMovableSpace
-   | 
-64MB左右
-  
+ | 主线程LocalHeap  | NonMovableSpace  | 64MB左右 
  
- | 
-子线程LocalHeap
-   | 
-OldSpace+HugeSpace
-   | 
-687MB左右
-  
+ | 子线程LocalHeap  | OldSpace+HugeSpace  | 687MB左右 
  
- | 
-NonMovableSpace
-   | 
-64MB左右
-  
+ | 子线程LocalHeap  | NonMovableSpace  | 64MB左右 
   
  
  
@@ -147,71 +111,51 @@ SharedHeap：触发OOM时，默认对触发OOM的线程对应的共享堆对象�
   
 
 
- | 
-内存堆
-   | 
-内存空间
-   | 
-内存上限
+ | 内存堆  | 内存空间  | 内存上限 
   
-  
- | 
-SharedHeap
-   | 
-SharedOldSpace
-   | 
-350MB左右
-  
+ | SharedHeap  | SharedOldSpace  | 350MB左右 
  
- | 
-SharedHugeSpace
-   | 
-350MB左右
-  
+ | SharedHeap  | SharedHugeSpace  | 350MB左右 
  
- | 
-SharedNonMovableSpace
-   | 
-64MB左右
-  
+ | SharedHeap  | SharedNonMovableSpace  | 64MB左右 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/l-MNOZFlQjS6e6GqKVAgvA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/1pFIv_cPTcWEMJXolmdL5Q/note_3.0-zh-cn.png) 
+ 
 当SharedOldSpace达到上限且SharedHugeSpace剩余空间大于100MB时，SharedOldSpace可向SharedHugeSpace借用内存，极限情况下上限可达600MB。
- 
+  
 
  
 虚拟机Heap内部结构请参考[LocalHeap结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gc-introduction#localheap结构)和[SharedHeap结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gc-introduction#sharedheap结构)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Mq3U-aGATOanIIsxu0ImLA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/YPtQWz_QRlalu2ev7ZmVCQ/note_3.0-zh-cn.png) 
+ 
 Snapshot内存快照中，存放在SharedHeap中的对象类型包括：string、method、JSSharedObject、SharedArray、SharedMap、SharedSet、SharedArrayBuffer，以及代码中使用sendable创建的业务对象。若对象的proto原型为上述基本类型之一，则该对象存放在SharedHeap中。
- 
+  
 
  
- 
+  
 []()[]()
 #### Snapshot内存快照检测原理
 
 Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对象并生成的结构化数据文件。当前系统支持线程级与进程级两种内存快照。
  
- 
+  
 []()[]()
 #### [h2]内存快照形式
 
 线程级内存快照：包含触发OOM线程的所有ArkTS对象，涵盖该线程LocalHeap对象及SharedHeap中与该线程存在引用关系的对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Q3ajJGBiSB2RAyFKRVmUQg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/inmuMFaKTd-Q2d91yX_oPg/note_3.0-zh-cn.png) 
+ 
 由于SharedHeap溢出时，触发OOM的线程未必是泄漏最严重的线程，且线程级快照中的SharedHeap对象信息可能不完整，此类场景需抓取进程级快照。
- 
+  
 
  
-进程级内存快照：包含整个进程的所有ArkTS对象。导出进程级快照的方法参考[开发态内存快照获取方法](#section9836115155612)。
+进程级内存快照：包含整个进程的所有ArkTS对象。导出进程级快照的方法参考[开发态内存快照获取方法](#开发态内存快照获取方法)。
  
- 
+  
 []()[]()
 #### [h2]内存快照格式说明
 
@@ -219,13 +163,13 @@ heapsnapshot格式：业界标准的JS堆内存快照格式，可直接导入Dev
  
 rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙推出了rawheap格式。应用发生ArkTS内存OOM时会自动生成rawheap二进制文件，可使用[rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/rawheap-translator)解析为heapsnapshot文件，DevEco Studio也支持直接导入rawheap文件。
  
- 
+  
 []()[]()
 #### [h2]开发态内存快照获取方法
 
 1.应用OOM时获取
  
-应用发生ArkTS内存OOM时，系统自动生成rawheap快照文件。开发态可通过hdc命令从设备获取，运维态参考[OOM故障事件订阅方式说明](#section844818101813)。
+应用发生ArkTS内存OOM时，系统自动生成rawheap快照文件。开发态可通过hdc命令从设备获取，运维态参考[OOM故障事件订阅方式说明](#oom故障事件订阅方式)。
  
 2.通过DevEco Studio获取
  
@@ -239,7 +183,7 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
  
 使用命令hidumper --mem-jsheap pid --raw --single获取指定进程的进程级rawheap快照文件。
  
- 
+  
 []()[]()
 #### [h2]运维态内存快照获取方法
 
@@ -253,23 +197,23 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
  
 3.通过故障事件订阅获取
  
-开发者可通过[OOM故障事件订阅方式](#section844818101813)获取崩溃日志或rawheap文件。
+开发者可通过[OOM故障事件订阅方式](#oom故障事件订阅方式)获取崩溃日志或rawheap文件。
  
 4.进程级快照获取
  
 开发者可调用[hidebug.setProcDumpInSharedOOM()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hidebug#hidebugsetprocdumpinsharedoom24)接口开启进程级快照开关，开启后应用在共享堆OOM场景下自动生成进程级rawheap快照文件。
  
- 
+  
 []()[]()
 #### 开发态内存泄漏分析
 
- 
+  
 []()[]()
 #### [h2]开发态录制工具
 
 当需要内存优化或排查疑似内存泄漏时，可使用DevEco Studio、hidumper命令行工具[查询虚拟机堆内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询虚拟机堆内存)等开发态工具导出内存快照进行分析。
  
- 
+  
 []()[]()
 #### [h2]开发态内存泄漏分析方法
 
@@ -283,9 +227,9 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
  
 内存快照如何查看GC Root类型：
  
-在Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种[ArkTS根节点类型](#section14558183832315)。RootType虚拟节点仅代表Root节点类型，Root节点被何种RootType虚拟节点持有，即代表该Root类型。四种RootType虚拟节点中，LocalHandleRoot类型和GlobalHandleRoot类型在API24及之后版本的内存快照中可以查看，VMRoot和FrameRoot在API26及之后版本的内存快照中可以查看。四种RootType虚拟节点如下图所示：
+在Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种[ArkTS根节点类型](#arkts根节点类型)。RootType虚拟节点仅代表Root节点类型，Root节点被何种RootType虚拟节点持有，即代表该Root类型。四种RootType虚拟节点中，LocalHandleRoot类型和GlobalHandleRoot类型在API24及之后版本的内存快照中可以查看，VMRoot和FrameRoot在API26及之后版本的内存快照中可以查看。四种RootType虚拟节点如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/hF3TxHe_RxqGa3FKBrjXAA/zh-cn_image_0000002729464439.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/IIBXh-M6SUGZbPIaamsYWA/zh-cn_image_0000002835662861.png)
  
 3. 进一步确认泄漏根因或堆栈：
  
@@ -293,26 +237,30 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
  
 若泄漏对象的根节点类型为LocalHandleRoot/GlobalHandleRoot，可使用HandleRoot泄漏检测工具确认持有泄漏对象的混合堆栈。
  
- 
+  
 []()[]()
 #### [h2]Handle泄漏检测工具使用方法
 
 1. 在DevEco Studio -> Profiler中的Allocation模板中可以使用Handle泄漏检测工具，录制泄漏场景可以获取到快照泄漏对象对应的调用栈信息，精准定位泄漏对象在代码中的调用关系。泄漏检测工具配置步骤如下：
  
 
-- 打开DevEco Studio中的Profiler组件，选中下图1处创建Allocation模板。
+- 
+打开DevEco Studio中的Profiler组件，选中下图1处创建Allocation模板。
+  
 
-- 在过滤泳道中选择添加如下图2处所示ArkTS Snapshot泳道。
+- 
+在过滤泳道中选择添加如下图2处所示ArkTS Snapshot泳道。
+  
 
-- 单击3处设置录制配置项。
+- 
+单击3处设置录制配置项。
+  
 
-- 在设置中关闭统计模式，打开录制异步栈，选择如下图4所示LocalHandle/GlobalHandle。
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/iCmzI2FRSOaCgoNEN5Gfnw/zh-cn_image_0000002699865068.png)
- 
-
-
+- 
+在设置中关闭统计模式，打开录制异步栈，选择如下图4所示LocalHandle/GlobalHandle。
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/wzWqPZNJRVq6KPswcWunpA/zh-cn_image_0000002835942863.png)
+  
 
  
 2. 开始录制Allocation会话，操作应用的泄漏场景。
@@ -320,28 +268,34 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
 3. 操作应用后结束录制，Allocation录制结束后会同步抓取内存快照。Handle泄漏检测工具分析步骤如下：
  
 
-- 单击下图1处查看ArkTS Snapshot泳道。
+- 
+单击下图1处查看ArkTS Snapshot泳道。
+  
 
-- 依据[开发态内存泄漏分析方法](#section12155162055917)分析内存快照的结果，单击泄漏对象的根节点如下图2处。
+- 
+依据[开发态内存泄漏分析方法](#开发态内存泄漏分析方法)分析内存快照的结果，单击泄漏对象的根节点如下图2处。
+  
 
-- 单击下图3处Native List查看ArkTS对象内存申请调用栈。双击Native List中的调用栈可以跳转至4处对应的完整调用栈。
+- 
+单击下图3处Native List查看ArkTS对象内存申请调用栈。双击Native List中的调用栈可以跳转至4处对应的完整调用栈。
+  
 
-- 下图4处显示的Category代表调用栈类别，GlobalHandle会标注Native(G)，LocalHandle会标注Native(L)。
+- 
+下图4处显示的Category代表调用栈类别，GlobalHandle会标注Native(G)，LocalHandle会标注Native(L)。
+  
 
-- 选中下图5处ArkTS Object List，可以看到该调用栈申请的ArkTS对象，单击对应的跳转按钮可以跳转回2处内存快照中对应的ArkTS对象。
+- 
+选中下图5处ArkTS Object List，可以看到该调用栈申请的ArkTS对象，单击对应的跳转按钮可以跳转回2处内存快照中对应的ArkTS对象。
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/RaYGQzy7S-Gkr6oowCDoZQ/zh-cn_image_0000002807502870.png)
+  
 
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/9VgJDf8TQru54DDHZ9gMMA/zh-cn_image_0000002729584399.png)
  
-
-
-
- 
- 
+  
 []()[]()
 #### 运维态内存泄漏分析
 
- 
+  
 []()[]()
 #### [h2]OOM故障事件订阅方式
 
@@ -351,7 +305,7 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
 - [订阅资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events-arkts)：应用可订阅hiAppEvent.event.RESOURCE_OVERLIMIT事件回调。当resource_type字段为js_heap时，表示发生OOM。通过external_log可获取OOM快照（rawheap文件）。
 
  
- 
+  
 []()[]()
 #### [h2]OOM故障日志规格说明
 
@@ -359,7 +313,7 @@ jscrash崩溃日志
  
 应用OOM时会产生崩溃日志，重点关注[日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jscrash-guidelines#日志规格)中的几个关键字段。日志中Error name显示故障类型，OOM时显示OutOfMemoryError；Error message显示错误信息，里面会有导致崩溃的申请内存的大小，崩溃的堆类型等信息；Stacktrace表示导致崩溃的故障堆栈信息。崩溃日志示例如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/aC_ZYHIASN-m_m6Hl6DIhA/zh-cn_image_0000002699705180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/KfD18QU9Rp6vB_RFjh0EDw/zh-cn_image_0000002807782862.png)
  
 rawheap文件
  
@@ -371,7 +325,7 @@ OOM触发后，可在/data/log/reliability/resource_leak/memory_leak目录下获
 - 直接导入：在DevEco Studio的Profiler模块中，通过[离线导入内存快照文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section6760173514388)功能直接打开rawheap文件。
 
  
- 
+  
 []()[]()
 #### [h2]运维态内存泄漏分析方法
 
@@ -387,4 +341,4 @@ OOM触发后，可在/data/log/reliability/resource_leak/memory_leak目录下获
  
 通过泄漏对象的名字，属性名和文件名等信息，参考对应故障模式文档，找到相关业务逻辑和场景。若能确认内存泄漏的业务逻辑和场景后，可以尝试场景复现，通过开发态流程分析。
  
-具体分析思路，可参考ArkTS/JS内存[分析思路](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-js-memory-analysis#section3880144118139)。
+具体分析思路，可参考ArkTS/JS内存[分析思路](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-js-memory-analysis#分析思路)。

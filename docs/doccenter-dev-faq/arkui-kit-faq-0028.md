@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0028)
 
 []()[]()  
-# 解决不同主轴方向的Flex组件嵌套高度不
+# 解决不同主轴方向的Flex组件嵌套高度不一致问题
  
 
 Q：两个不同主轴方向的Flex组件相互嵌套，两个Flex组件的高度不一致。
@@ -60,7 +60,7 @@ struct FlexNested {
  
 问题效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/7DKumy3XS0qOkWgbd6ZFlw/zh-cn_image_0000002772726546.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/e73KLIaASRWPtt8jhUMUIA/zh-cn_image_0000002772726546.png)
  
 A：
   

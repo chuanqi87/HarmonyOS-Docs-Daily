@@ -6,7 +6,7 @@
     
 AppGallery Kit为使用动态图标的应用客户端提供查询动态图标信息、切换动态图标、恢复默认图标功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/5hao49M4SJqYLNLKcANAyA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/PtyWvr4iSXa4g1ciYAdRQw/note_3.0-zh-cn.png)      
       
 从版本5.0.3(15)开始，支持实现应用图标动态切换。
      
@@ -39,7 +39,7 @@ AppGallery Kit为使用动态图标的应用客户端提供查询动态图标信
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/GT_thUDpQyivcAXgj-pQxQ/zh-cn_image_0000002793037870.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/lsnkUtNoQwi3PXXSHLIwtg/zh-cn_image_0000002805986298.png)
     
     
      []()[]()     
@@ -139,7 +139,7 @@ AppGallery Kit为使用动态图标的应用客户端提供查询动态图标信
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/arnzNhyHT7yIkaXSt0_BVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/lbp8SsvzRHOwtScEDGItgw/note_3.0-zh-cn.png)       
        
 从版本6.0.0(20)开始，切换动态图标接口支持返回1006800013错误码。
       

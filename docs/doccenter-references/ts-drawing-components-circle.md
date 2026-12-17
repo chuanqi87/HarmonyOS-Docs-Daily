@@ -6,7 +6,7 @@
 
  用于绘制圆形的组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/C_rYNVLuRv-8WI_zP_U4Hw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/WMu15QUWQ9SjDp9x4YIDNQ/note_3.0-zh-cn.png) 
  
  该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -213,7 +213,7 @@ struct CircleExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/GlrLW1guSmOPGVxFRFXlng/zh-cn_image_0000002821839171.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/_lTViSJQSW6Yu4p9W2TlxA/zh-cn_image_0000002834467339.png)
  
   
 []()[]()
@@ -239,7 +239,7 @@ struct CircleTypeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/Ev2Cz_KKQpOnXOhutu3LWA/zh-cn_image_0000002821759173.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/jdsQbj95TKKzN5fP8sdQeg/zh-cn_image_0000002806147584.png)
  
   
 []()[]()
@@ -279,4 +279,4 @@ struct CircleModifierDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/wUdwkwKAStaZIM6kYkxy9A/zh-cn_image_0000002793039238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/lMFx9-E4RUi9HnVI1gVBoQ/zh-cn_image_0000002834387341.png)

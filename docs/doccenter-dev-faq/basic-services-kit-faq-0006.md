@@ -48,7 +48,7 @@ struct GetSysVersion {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/cXELrqb4QeKG-l34TZJ3AQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/FmKdN2y_TtiOb0l3Fq8ysQ/note_3.0-zh-cn.png) 
 
 示例结果通过 hilog 输出，运行后可在 DevEco Studio 的日志窗口查看，或执行 hdc shell hilog 并按 displayVersion TAG、osFullName TAG、versionId TAG 过滤查看。
  
@@ -67,3 +67,7 @@ A：可以通过设备信息模块deviceInfo查询，常见的版本号获取方
 
  
 参考链接：[@ohos.deviceInfo (设备信息)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-device-info)。
+ 
+Q：distributionOSVersion与sdkApiVersion版本映射不一致如何处理？
+ 
+A：distributionOSVersion和sdkApiVersion二者无映射关系。部分生态样机/开发调试样机可能存在版本号显示与商用机不一致的情况，商用机上不存在此问题。若在开发调试阶段需要确认设备版本，可以使用DevEco Studio连接设备，以实际展示在DevEco Studio上的版本号为准。

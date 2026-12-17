@@ -17,7 +17,7 @@
      
 单字图标([TextStyleMode.SINGLE_CHARACTER](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#textstylemode))：适用于需要节省空间的紧凑布局，常用于快速操作入口，建议仅在单个文字或字母的场景使用。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/MhSYjFT3SXyQWDQH_1oEWg/zh-cn_image_0000002821757229.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/xaRx7gzqR9WIVx3o2yxqNg/zh-cn_image_0000002834465383.jpg)
     
     
      []()[]()     

@@ -19,7 +19,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/PLfjHMGwSweVUF0QoCb2rQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/2eYiiBPgSIOZUeEFOWTUCQ/note_3.0-zh-cn.png)       
        
 以上两种方式都需要应用实现，若开发者不实现订阅系统未成年人模式公共事件，则应用无法实时感知系统未成年人模式的变化。
        
@@ -31,7 +31,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/yp5Uv3h1QZ6Az6h4EoSWPA/zh-cn_image_0000002793037834.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/2eBVD-r5SbWJ1-QUfDQu2Q/zh-cn_image_0000002805986260.png)
      
 流程说明：
      
@@ -61,7 +61,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/cUhFhcgzTOmSoxdOJVy8wQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/_CU1RG2cStKwrXjqoQs57g/caution_3.0-zh-cn.png)       
        
         
 -          

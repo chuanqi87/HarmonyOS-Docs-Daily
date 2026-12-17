@@ -11,7 +11,7 @@
  
 本文基于系统的媒体底座能力，为开发者提供媒体直播系统的解决方案。系统在音视频采集、编解码、播放等方面能够高效处理多种格式的音视频数据，有效提升了音视频的质量和流畅度，助力开发者构建高清采集、高效编码及流畅播放等能力。本文主要涉及开播端的音视频采集与编码、看播端的流媒体播放与音画同步等技术方案。关于直播推拉流协议、云上服务器转码与分发等内容，本文暂不涉及。直播系统的完整链路可参考下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/kmYeZJWhQPa2LVj54hGJkg/zh-cn_image_0000002455689320.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/RzTThYq4SiOZUS2Az3c3tA/zh-cn_image_0000002835547443.png)
  
  
 []()[]()
@@ -23,7 +23,7 @@
 []()[]()
 #### [h2]开播端架构设计
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/25cYe8qtSYO6cJ-asMH3hQ/zh-cn_image_0000002488808969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/P71Bs66mTaKCkIC8y6S3sQ/zh-cn_image_0000002807107730.png)
  
 开播端架构设计如上图所示。图中将直播系统划分为云端、应用、系统与硬件四个逻辑层次。本文重点介绍应用SDK层如何通过调用底层媒体能力完成直播音视频基础能力的构建。应用SDK层主要为应用业务层提供平台技术的基础能力，通常可分为音频SDK和视频SDK两部分：
  
@@ -139,7 +139,7 @@ LIVE直播录音
  
 应用接入AUDIOSTREAM_SOURCE_TYPE_LIVE录音流类型后，在未连接外设的情况下，将使用设备麦克风拾音，并具备48kHz回声抵消能力；而在连接有线或蓝牙耳机时，则会使用耳机麦克风拾音，具体拾音规格取决于耳机麦克风能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Pds_XGtjTUeohGMGLeb2CQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/iOyohTWyT9SfN70tYXMbGQ/caution_3.0-zh-cn.png) 
 
 高保真AEC的能力并非所有产品均支持，建议开发者在使用AUDIOSTREAM_SOURCE_TYPE_LIVE录音流类型前，先通过[OH_AudioStreamManager_IsAcousticEchoCancelerSupported()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-stream-manager-h#oh_audiostreammanager_isacousticechocancelersupported)接口查询当前设备是否支持回声消除能力。
  
@@ -147,7 +147,7 @@ LIVE直播录音
  
 音频采集开发流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/zE8KtCmES3iwERtHahtKQw/zh-cn_image_0000002455529676.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/QWrTKYFCQEe5n9qHH_HGeg/zh-cn_image_0000002835547449.png)
  
 音频采集开发详细步骤，可参考[推荐使用OHAudio开发音频录制功能（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-recording)。其中，开发者使用直播录音（AUDIOSTREAM_SOURCE_TYPE_LIVE）类型的回声消除能力的关键代码如下：
  
@@ -194,7 +194,7 @@ if (sampleInfo.audioInfo.isOpenEchoCancel) {
  
 音频编码的全流程主要包括：创建编码器、设置编码参数（采样率、码率、声道数等）、开始、刷新、重置、销毁资源。在应用开发过程中，开发者应按一定顺序调用方法，执行对应操作，否则系统可能会抛出异常或生成其他未定义的行为。关于音频编码的具体开发步骤，开发者可以参考[音频编码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-encoding)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Jd2x62jSR9mF4e5Y6HF7Lg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/RxPf5S_PQRG5VJYxCTJbVQ/note_3.0-zh-cn.png) 
 
 根据直播业务类型，一般建议开发者在单播场景下选择AAC编码格式，而对于低时延实时通信的连麦场景，建议选择OPUS编码格式。
  
@@ -208,11 +208,11 @@ if (sampleInfo.audioInfo.isOpenEchoCancel) {
  
 （1）音频文件 -> 解封装 -> 音频解码
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/p12I3Q8hSQClvYqnRwtcgg/zh-cn_image_0000002488689009.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/0wFRsZMZSImBBPdotdv7YA/zh-cn_image_0000002835387479.png)
  
 （2）音频解码 -> 播放
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/tbE8jdIkSJicgH41SI6gMg/zh-cn_image_0000002455689324.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/pSlCM_ZlT4OcXQrBifw7ew/zh-cn_image_0000002806947812.png)
  
 开播端主播可能会使用本机扬声器或耳机进行音频文件收听。若主播播放的音频文件由应用提供，则应用需同时将该音频文件编码后推流发送，以方便看播端的观众同步收听。
  
@@ -266,7 +266,7 @@ static int32_t OnRenderInterruptEvent(OH_AudioRenderer *renderer, [[maybe_unused
  
 在直播的视频采集场景中，建议应用仅采集一路预览流，以降低直播功耗和时延。同时，在SDR直播场景下，颜色空间可配置为BT709_LIMIT，以获得更广泛的设备支持。相机视频采集流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/XTjHFjVnS_a07RGkPyEPDg/zh-cn_image_0000002488808973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/2UWopO0AQh22_CsiuH5gUA/zh-cn_image_0000002807107724.png)
  
 关于相机视频采集的具体开发步骤，开发者可参考[录像实践（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-recording-case)。其中，配置颜色空间的关键代码如下所示：
  
@@ -304,7 +304,7 @@ setColorSpaceBeforeCommitConfig(session: camera.VideoSession, isHdr: number): vo
  
 在视频处理过程中，开发者需要完成NativeImage的创建、SurfaceId的获取及帧可用性监听设置，为后续相机数据的处理（如美颜、滤镜等）提供基础图像载体，确保相机生产的数据能被正确接收与处理。本文建议开发者通过NativeImage绑定外部OpenGL纹理并关联相机采集数据，由系统完成视频数据的流转，开发者可重点关注shader算法的实现。具体流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ecbn29yrRQOGsUewJt9qWA/zh-cn_image_0000002455529680.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/E-VUQT3KTqOsAY3ZvrYqAw/zh-cn_image_0000002806947804.png)
  
 该环节的关键代码如下所示：
  
@@ -507,7 +507,7 @@ registerSystemPressureLevelChangeCallback(videoSession: camera.VideoSession): vo
  
 该场景下，建议应用可在直播推后台时发送一张如“主播暂时离开”的画面垫片以告知看播端观众此时主播离开，音视频采集暂停。同时为满足后台存活需求，业务需向系统申请一个数据传输的[长时任务（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task)，且持续发送直播画面垫片以满足数据传输长时任务的流量监控需求，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/RU7ri4ekRq-vGA-c-4LvVg/zh-cn_image_0000002488689013.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/cpcOxDloRNa8XVl6IGTPlQ/zh-cn_image_0000002835387471.png)
  
 （5）同一页面内的相机切换生命周期如何管理？
  
@@ -537,7 +537,7 @@ registerSystemPressureLevelChangeCallback(videoSession: camera.VideoSession): vo
  
 获取音频流时间戳的接口推荐使用最新的[OH_AudioRenderer_GetAudioTimestampInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiorenderer-h#oh_audiorenderer_getaudiotimestampinfo)，该接口适配了倍速播放能力，相比[OH_AudioRenderer_GetTimestamp()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiorenderer-h#oh_audiorenderer_gettimestamp)功能更为完备。关于音画同步的具体开发指导，开发者可参考[音画同步](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-video-synchronization)最佳实践。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/MxEtXuXKTbejut4CmrFgnQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/IEoeeFSKSuGfJau_rsB5QA/caution_3.0-zh-cn.png) 
 
 
 - 在音频启动前，timestamp和framePosition返回结果为0。为避免卡顿等问题，建议开发者此时暂不同步，视频帧可直接送显。当获取到实际音频渲染时间戳时，再根据视频帧PTS和音频渲染位置计算延迟。

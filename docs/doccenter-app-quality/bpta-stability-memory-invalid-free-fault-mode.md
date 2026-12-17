@@ -6,24 +6,24 @@
 
 内存释放要求传入有效的堆内存对象起始地址，若传入偏移后的地址、未初始化指针、野指针或非堆内存地址，将导致非法释放。此类问题可能直接在释放接口中触发崩溃，也可能破坏堆内存管理结构，随后在其他模块的内存分配或释放过程中暴露，导致故障现场难以追溯。开启检测能力后，可在非法释放时检测异常并记录现场调用栈。
  
-本文结合、ASan（AddressSanitizer）、GWP-ASan（GWP-ASan Will Provide Allocation SANity）典型案例，介绍内存释放地址异常问题的日志特征与定位方法，具体包括：
+本文结合ASan（AddressSanitizer）、GWP-ASan（GWP-ASan Will Provide Allocation SANity）典型案例，介绍内存释放地址异常问题的日志特征与定位方法，具体包括：
  
 
-- [ASan堆内存释放地址非法](#section14741252144517)
+- [ASan堆内存释放地址非法](#asan堆内存释放地址非法)
 
-- [GWP-ASan堆内存释放地址非法](#section11832112555220)
+- [GWP-ASan堆内存释放地址非法](#gwp-asan堆内存释放地址非法)
 
- 
+  
 []()[]()
 #### ASan堆内存释放地址非法
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 堆内存释放地址非法是指在释放堆内存时传入了非法堆内存块地址。问题本质是：程序在调用free()、delete、delete[]等释放函数时，传入了未初始化的指针（非0）或野指针，或重复释放已申请的内存块，导致释放失败。当应用[开启ASan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-asan#section111599216114)检测能力后，运行时会根据分配器的元数据检查待释放地址是否为有效分配块的起始地址，以及该内存块是否已被释放。一旦检测异常，将触发bad-free异常并退出。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
@@ -49,13 +49,13 @@
 - 结合触发异常位置和被异常访问对象，分析堆内存释放地址非法的控制流路径。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 此类问题日志关键词为：bad-free。确认故障类型后，应重点分析非法释放栈、内存分配栈，以及非法释放地址相对于已分配内存对象起始地址的偏移关系。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
@@ -68,10 +68,11 @@
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：根据字段Reason:bad-free和字段ERROR: AddressSanitizer: attempting free on address which was not malloc，确认是堆内存释放地址非法错误。
+  
 ```screen
 module name:xxx
 Version:1.0.1
@@ -93,37 +94,32 @@ allocated by thread T0 (xample.dfx_test) here:
     #3 0x7fbfa429f4  (/system/lib64/module/arkcompiler/stub.an+0xe179f4)
     #4 0x7fbf096900  (/system/lib64/module/arkcompiler/stub.an+0x46b900)
 
-SUMMARY: AddressSanitizer: bad-free (/system/lib64/libclang_rt.asan.so+0xdb870) (BuildId: e535b144d2e5a0b26e777a78001e130175ae94be) 
+SUMMARY: AddressSanitizer: bad-free (/system/lib64/libclang_rt.asan.so+0xdb870) (BuildId: e535b144d2e5a0b26e777a78001e130175ae94be)
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，确认触发异常位置。
-
-
+- 
+分析报错栈，确认触发异常位置。
+  
 证据2：
- 
+  
 ```screen
 ==appspawn==37322==ERROR: AddressSanitizer: attempting free on address which was not malloc()-ed: 0x00260102d044 in thread T0 (xample.dfx_test)
     #0 0x690d8df164  (/system/lib64/libclang_rt.asan.so+0xdf164) (BuildId: e535b144d2e5a0b26e777a78001e130175ae94be)
     #1 TriggerInvalidFree(napi_env__*, napi_callback_info__*) at (xxx/entry/src/main/cpp/common/xsan/XsanTest.cpp:236)
     #2 0x6992be7c90  (/system/lib64/platformsdk/libace_napi.z.so+0x67c90) (BuildId: 76bc1ed675edcc5f429a976d6c9b955d)
 ```
- 
+  
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）或者DevEco Studio自带的堆栈跟踪分析等工具，完成调用栈#1的符号解析，定位到具体业务代码行。如下图所示，XsanTest.cpp第236行代码触发异常，结合代码确认为执行free((int *)ptr + 1)时触发的异常。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/S-iF16JPRmarYr-ihQZG-Q/zh-cn_image_0000002693605640.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/jU_FaS-7STqXUbrK7G1U3A/zh-cn_image_0000002807502832.png)
+  
 
-
-
-- 分析分配栈，确认非法地址所在已分配内存对象。
-
-
+- 
+分析分配栈，确认非法地址所在已分配内存对象。
+  
 证据3：日志显示，待释放地址0x00260102d044位于一个100字节的已分配内存对象[0x00260102d040, 0x00260102d0a4)内部，相对于对象起始地址向右偏移4字节。
- 
+  
 ```screen
 0x00260102d044 is located 4 bytes inside of 100-byte region [0x00260102d040,0x00260102d0a4)
 allocated by thread T0 (xample.dfx_test) here:
@@ -133,27 +129,23 @@ allocated by thread T0 (xample.dfx_test) here:
     #3 0x7fbfa429f4  (/system/lib64/module/arkcompiler/stub.an+0xe179f4)
     #4 0x7fbf096900  (/system/lib64/module/arkcompiler/stub.an+0x46b900)
 ```
- 
+  
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）或者DevEco Studio自带的堆栈跟踪分析等工具，完成调用栈#1的符号解析，定位到具体业务代码行。解析结果如下图所示，可以确认该内存的申请位置位于代码第235行。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/deDxEHv6T627dpsrKtdCSQ/zh-cn_image_0000002723285071.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/EPn5aVmBQS-he9-f61EHMg/zh-cn_image_0000002807782824.png)
+  
 
-
-
-- 分析堆内存释放地址非法的控制流路径，如下图所示：
-
-
+- 
+分析堆内存释放地址非法的控制流路径，如下图所示：
+  
 
 - 在函数内定义局部指针对象ptr，并申请100字节内存，并将地址赋值给ptr。
 
 - 释放ptr+1指向的非法地址，导致ASan分配器检测到异常。
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/64em-D4wQhWB0AGUBCB7lg/zh-cn_image_0000002693765526.png)
- 
-
-
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/T61de78aTVy7coeCe_wuQA/zh-cn_image_0000002835662825.png)
+  
 
  
 问题结论与总结
@@ -166,17 +158,17 @@ allocated by thread T0 (xample.dfx_test) here:
  
 谁申请，谁释放，释放的必须是malloc返回的原始地址，偏移运算后的地址不可直接释放。
  
- 
+  
 []()[]()
 #### GWP-ASan堆内存释放地址非法
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
-GWP-ASan是一种用于检测堆内存错误的轻量级检测机制。堆内存释放地址非法（Invalid Free）本质上是：程序调用free()、delete、delete[]等释放函数时，传入的地址并非有效的堆内存起始地址。当应用[GWP-ASan使能](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection#section2735718353)后，运行时会对堆内存分配进行采样，将采样对象放入受保护的内存池，并记录对象的起始地址、大小、分配栈和释放栈。当释放地址落在采样对象边界之外，或不是该对象的有效起始地址时，GWP-ASan会生成Invalid (Wild) Free异常日志。
+GWP-ASan是一种用于检测堆内存错误的轻量级检测机制。堆内存释放地址非法（Invalid Free）本质上是：程序调用free()、delete、delete[]等释放函数时，传入的地址并非有效的堆内存起始地址。当应用[GWP-ASan使能](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection#gwp-asan使能)后，运行时会对堆内存分配进行采样，将采样对象放入受保护的内存池，并记录对象的起始地址、大小、分配栈和释放栈。当释放地址落在采样对象边界之外，或不是该对象的有效起始地址时，GWP-ASan会生成Invalid (Wild) Free异常日志。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
@@ -202,17 +194,17 @@ GWP-ASan是一种用于检测堆内存错误的轻量级检测机制。堆内存
 - 还原指针生命周期，确认问题根因。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 此类问题确认是堆内存释放地址非法问题后，确认非法地址释放栈（Invalid (Wild) Free at）、分配栈（was allocated），分析业务侧调用栈代码。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
-案例一：指针偏移导致堆内存非法释放
+案例一 ：指针偏移导致堆内存非法释放
  
 问题现象
  
@@ -221,11 +213,11 @@ GWP-ASan是一种用于检测堆内存错误的轻量级检测机制。堆内存
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：日志中明确打印Invalid (Wild) Free，确认此问题为堆内存释放地址非法。
- 
+  
 ```screen
 Module name:xxx
 Version:1.0.0
@@ -251,29 +243,25 @@ Invalid (Wild) Free at 0x5bb1c18fef (1 byte to the left of a 16-byte allocation 
 Reason:GWP-ASAN
 *** End GWP-ASan report ***
 ```
- 
+  
 
-
-
-- 确认非法地址释放位置。
-
-
+- 
+确认非法地址释放位置。
+  
 证据2：
- 
+  
 ```screen
 Invalid (Wild) Free at 0x5bb1c18fef (1 byte to the left of a 16-byte allocation at 0x5bb1c18ff0) by thread 39823 here:
 ```
- 
+  
 1 byte to the left of表示非法释放地址为内存起始地址0x5bb1c18ff0左侧1字节，即0x5bb1c18fef；若为right则表示内存地址向右偏移1字节处的地址。
- 
+  
 
-
-
-- 确认非法地址释放栈（Invalid (Wild) Free at）和分配栈（was allocated），解析对应代码。
-
-
+- 
+确认非法地址释放栈（Invalid (Wild) Free at）和分配栈（was allocated），解析对应代码。
+  
 证据3：
- 
+  
 ```screen
 Invalid (Wild) Free at 0x5bb1c18fef (1 byte to the left of a 16-byte allocation at 0x5bb1c18ff0) by thread 39823 here:
  #0 0x5b01d4e57c  (/lib/ld-musl-aarch64.so.1+0x14f57c) (BuildId: 0a18abca27f391c78e76aa767de106a3)
@@ -282,21 +270,17 @@ Invalid (Wild) Free at 0x5bb1c18fef (1 byte to the left of a 16-byte allocation 
  #3 0x5ba828d1e8  (/system/lib64/module/arkcompiler/stub.an+0xe8c1e8)
  #4 0x5ba787edac  (/system/lib64/module/arkcompiler/stub.an+0x47ddac)
 ```
- 
+  
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出。如下图所示，1号位置为内存分配栈顶，2号位置为非法地址释放栈顶。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/HUFlIcKlTMy5SqZD3adnnA/zh-cn_image_0000002723404997.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/uuo3hsttTxGlD2GmCYaHuA/zh-cn_image_0000002835942827.png)
+  
 
-
-
-- 还原内存对象生命周期，确认问题根因。
-
-
+- 
+还原内存对象生命周期，确认问题根因。
+  
 解析代码后确定，p申请了一块16字节的内存，起始地址为0x5bb1c18ff0，但释放的是p起始地址左侧偏移1字节的非法地址，即0x5bb1c18fef，并非返回的原始地址。
- 
-
-
+  
 
  
 问题结论与总结

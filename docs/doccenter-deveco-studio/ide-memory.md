@@ -38,13 +38,13 @@
 #### 操作步骤
 
 
-- 点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ZJRlCzUeSbWIySt-dnKP_w/zh-cn_image_0000002779566788.png)按钮，选择Memory，进入配置页面。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/j8mexXeEQ2i4fQ2o1q5T4g/zh-cn_image_0000002808886451.png)
+- 点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Q3mgODb1RAWyGCsUp-X8fg/zh-cn_image_0000002793022846.png)按钮，选择Memory，进入配置页面。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/aTbT8SrqRP2IODCMhInqEg/zh-cn_image_0000002821822789.png)
  
 
 - 点击Memory后开关，开启和关闭记忆。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/6GoEzQHrSLy7xIMIACfmpw/zh-cn_image_0000002808766371.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/vC_0Jj1yTnCDTabL3DcFhw/zh-cn_image_0000002821822793.png)
  
 
 - 在Memory List（记忆列表）下展示所有记忆，包括Global（记录用户相关信息）、Project（记录项目相关信息）。将鼠标悬浮在记忆上会显示具体信息，以及出现编辑、删除按钮，方便开发者管理记忆。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/MEcgWyyNSAK3emHp_qtdCw/zh-cn_image_0000002808886453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/pn3N_wXqQz6Mm4DIYFXPrQ/zh-cn_image_0000002821742783.png)

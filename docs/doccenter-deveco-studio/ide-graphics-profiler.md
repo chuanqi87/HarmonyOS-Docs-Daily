@@ -32,7 +32,7 @@ Graphics Profiler（图形性能调优）是专为GPU分析和优化提供的一
  
 此处为可选配置，配置与否均可直接点击Launch APP拉起应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/cYV2SnCxTG6SLHWH9VqK0A/zh-cn_image_0000002808767081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/MJAFKZ5DSGu-rRLQ5CNbfg/zh-cn_image_0000002821823837.png)
  
 
 
@@ -46,16 +46,16 @@ Graphics Profiler（图形性能调优）是专为GPU分析和优化提供的一
 - Count：抓帧数量设置，范围为1-10帧。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/1qvLJdxgSOOOvBiFna5AsQ/zh-cn_image_0000002779407526.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/jmSWLLLxQq2m2lg7jmKRxQ/zh-cn_image_0000002792863928.png)
  
 
 
 
-- 抓帧完成后，在下方显示界面中选择一条捕获帧，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/0LLluT5-TrG4r0lDfXfEyw/zh-cn_image_0000002779567504.png)按钮，可自动打开Graphics Profiler工具解析捕获帧信息。
+- 抓帧完成后，在下方显示界面中选择一条捕获帧，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/CiHIyHRfQ-yev_LdUPvQtg/zh-cn_image_0000002792863926.png)按钮，可自动打开Graphics Profiler工具解析捕获帧信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/9OhFcJEVTvm_tVQcL1I6BQ/zh-cn_image_0000002808887167.png)
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/f_2JDWzMQwuXWLnlPf9m7w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/Ygo_NjdITc62Pbofp6yJDg/zh-cn_image_0000002821743831.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/bW8JpipdQ12h5Gkidv_Caw/note_3.0-zh-cn.png) 
 
 
 - 抓帧文件名格式为：[应用包名] _ [抓帧时间] _frame [帧号].rdc。
@@ -72,4 +72,4 @@ Graphics Profiler（图形性能调优）是专为GPU分析和优化提供的一
 - 若首次使用，需根据界面提示下载Graphics Profiler执行工具，并在菜单栏File > Settings（macOS为DevEco Studio > Preferences/Settings） > Tools > Graphics Profiler中配置工具路径。默认路径为：工具安装路径/frame_profiler/FrameProfiler.exe（macOS中为工具安装路径/Contents/MacOS/FrameProfiler）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/9qopSID2RH6fGFBur33_5A/zh-cn_image_0000002779567502.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/byqSy6ziRVufXrvtrz1a7w/zh-cn_image_0000002821743829.png)

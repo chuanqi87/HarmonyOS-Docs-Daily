@@ -13,13 +13,13 @@ Screen Time Guard Kit支持对用户设备的时间管理和应用限制，因�
      []()[]()     
 #### 用户体验设计
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/n2YHCAn3RK6puySgDDo11Q/zh-cn_image_0000002793038266.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/O0evP8F0S2qpg7vnnlhLIw/zh-cn_image_0000002805986694.png)
     
     
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/4Mp1yUFKTi6rtj-UfGnQvg/zh-cn_image_0000002792878296.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Gwvx4_jvSDCuKXR4vP95Sg/zh-cn_image_0000002834466377.png)
      
 流程说明：
      
@@ -55,7 +55,7 @@ Screen Time Guard Kit支持对用户设备的时间管理和应用限制，因�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/kBa7u6FiR8OgUb2kElXS8g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/LrpJOHCGRnGKRzx1wRko2Q/note_3.0-zh-cn.png)       
        
 若需更改授权应用配置信息，需要[取消用户授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/screentimeguard-revoke-user-auth)后，重新调用接口请求用户授权，同时设置授权应用相关配置。
       

@@ -10,7 +10,7 @@
     
 [通过创建自定义弹窗的内容对象显示自定义弹窗](#通过创建自定义弹窗的内容对象显示自定义弹窗)：该方式下的弹窗接口在[native_dialog.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-dialog-h#函数)的函数中定义。从API version 19开始支持，使用方式可以参考[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialog12)接口。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/peP8O640RlCjVuzJ8dWinA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/_bvoDm2oSOyGLdy4QWjJlg/note_3.0-zh-cn.png)      
       
        
 - [OH_ArkUI_QueryModuleInterfaceByName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-interface-h#oh_arkui_querymoduleinterfacebyname)用于获取指定类型的Native模块接口集合，可以通过其返回ArkUI_NativeDialogHandle类型的数据调用Native模块中的接口。
@@ -77,7 +77,7 @@ ArkUI_CustomDialogOptions* g_dialogOptions = nullptr;
     }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/V6QDDaQBQVuyJF1QNv28KQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/gqYQmD-yQomqzS99AVHsZQ/note_3.0-zh-cn.png)         
          
 ArkUITextNode的声明方式可以查看[ArkUINode.h](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-access-the-arkts-page#示例)文件中的实现文本组件。
         
@@ -103,7 +103,7 @@ OH_ArkUI_CustomDialog_DisposeOptions(g_dialogOptions);
 -        
 创建弹窗内容节点。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/1rCfVEq8QzGDSsUDeuL_sg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/2KsmO8eGSe2dLGg09sh52g/note_3.0-zh-cn.png)         
          
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2开始，新建工程或者模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOptions > resOptions > copyCodeResource > enable设置为true，详见[resOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)中相关介绍。
         
@@ -349,7 +349,7 @@ void OnButtonClicked(ArkUI_NodeEvent *event)
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/j4YGK0bCQiGPbZJc658JQw/zh-cn_image_0000002821756893.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/4YUdSbbGTbKDcFRmXCTcCw/zh-cn_image_0000002834465047.gif)
     
     
      []()[]()     
@@ -363,7 +363,7 @@ registerOnWillAppear -> 弹窗显示动画开始 -> 弹窗显示动画结束 -> 
      
 创建一个弹窗，弹窗显示和关闭时会触发生命周期的回调函数。其中 ArkUI_NodeContentHandle 类型节点的获取与使用可参考[接入ArkTS页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-access-the-arkts-page)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/wbeZTseIRByiABcl4AgZng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/VpSOJOZiQKqDi18STsarjw/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2开始，新建工程或者模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOptions > resOptions > copyCodeResource > enable设置为true，详见[resOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)中相关介绍。
       

@@ -9,7 +9,7 @@
      
 当元服务需要获取用户收货地址时，可使用[选择收货地址Button](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-button-ship-to)，引导用户添加或选择已有的收货地址，并最终获取用户的收货地址。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/cR1POGGTRZ-Edn2rVNSEig/zh-cn_image_0000002825338345.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/r6Wjg6L7SFmXIbf5HggR4A/zh-cn_image_0000002834468349.png)
     
     
      []()[]()     
@@ -21,7 +21,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/5YYOi_pdQdaOZzz7ZB03ZQ/zh-cn_image_0000002797058350.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/BBA1hM4BR1a_wxzW988T5g/zh-cn_image_0000002806148594.png)
      
 流程说明：
      
@@ -43,7 +43,7 @@
      
 1、是否完成[申请账号权限](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/account-guide-atomic-permissions)，未申请通过调用获取收货地址API，将返回[1008100005 应用未申请对应permissions权限](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-account-kit#section1008100005-应用未申请对应permissions权限)错误码，无法获取收货地址。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/iWjV8xnmRhKn9H3xg-S9qQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/U7o4P4W7TZuAeCAysr1OkQ/note_3.0-zh-cn.png)       
        
 如果在权限申请前已完成“配置签名和指纹”，则需要重新[申请调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)，并重新[手动配置签名信息](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-manual)。
       

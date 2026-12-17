@@ -8,7 +8,7 @@
 - 
 登录[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/home/101653523124949886)平台，进入“开发者管理 > ID、证书和Profile > APP ID > 项目管理”，获取客户端ID中的“Client ID"信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/vYcI0l-1QTK460dG5-c9Fw/zh-cn_image_0000002792878024.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/8TtRBhO0QiKS8sUVBpb67g/zh-cn_image_0000002834466103.png)
   
 
 - 

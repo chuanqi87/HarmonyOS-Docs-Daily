@@ -8,9 +8,9 @@
     
 该接口无需用户授权，仅需要确保应用已申请消息通知权限（参见[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)），否则接口将调用失败。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/FtYXZRYvS4CpNSBk508oaQ/zh-cn_image_0000002821757415.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/KHvxIM14Rwi9maizRJGw0Q/zh-cn_image_0000002805985896.png)
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/QttxxpXNT9uRNZ4fk5qnOQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/qU-adXXBTaS5mLLvh0tjXw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -49,7 +49,7 @@
      []()[]()     
 #### 向穿戴设备侧发送通知
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/1mYvc4ofSSihI_ajBRrtaw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/pXBWMvK7S9CmXWYf2hR4AA/note_3.0-zh-cn.png)       
        
 该接口的调用需要在开发者联盟申请消息通知权限（请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)）。
       
@@ -75,7 +75,8 @@
 -        
 调用[notify](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#notify)方法，从手机上的应用发送通知到穿戴设备侧。
        
-```typescript
+```TypeScript
+// ...
 // 步骤3 获取NotifyClient对象
 let notifyClient: wearEngine.NotifyClient = wearEngine.getNotifyClient(this.getUIContext().getHostContext());
 
@@ -94,17 +95,22 @@ let type1Notification: wearEngine.Notification = {
   text: 'text',
   buttons: [button1]
 }
+// ...
 let options: wearEngine.NotificationOptions = {
   notification: type1Notification,
   onAction: (feedback: wearEngine.NotificationFeedback) => {
+    // ...
+    // ...
     console.info(`one button notify get feedback is ${feedback.action ? feedback.action : feedback.errorCode}`);
   }
 }
 
 // 步骤5 发送模板化通知至设备侧
-notifyClient.notify(targetDevice.randomId, options).then(result => {
+notifyClient.notify(targetDevice.randomId, options).then(() => {
+  // ...
   console.info(`Succeeded in sending notification.`);
 }).catch((error: BusinessError) => {
+  // ...
   console.error(`Failed to send notification. Code is ${error.code}, message is ${error.message}`);
 })
 ```

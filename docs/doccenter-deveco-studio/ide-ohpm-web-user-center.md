@@ -6,7 +6,7 @@
 
 个人中心主页是ohpm-repo私仓的核心管理页面，整个系统在此进行集中管理和操作，页面效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/P2iAoXWDSxS7VqTVF6yqKw/zh-cn_image_0000002779565248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/y0-KsnFgTyGyKB0yjZ7rOw/zh-cn_image_0000002821823649.png)
  
 
  
@@ -21,7 +21,7 @@
 - 修改密码：点击后可以修改用户的密码。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/kFMldxOCTRyC_Wnzfm_2ig/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/4VQgjpX7SYGkyAP1verdIA/caution_3.0-zh-cn.png) 
 
 为保障账户安全，请勿使用简单或重复密码，并定期更换密码。
  
@@ -37,7 +37,7 @@
 - 
 管理员菜单：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/e-4AZd5yQHuhCVfQ85EjHA/zh-cn_image_0000002779405262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/FVOPKtVhRiK8u_zH24aOow/zh-cn_image_0000002792863736.png)
  
 
  
@@ -45,4 +45,4 @@
 - 
 普通用户菜单：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/z-oqvR8DT9-43vQI2cwLRg/zh-cn_image_0000002779405274.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/iJl_sVFgQeKX0aDM0tJP_Q/zh-cn_image_0000002821743645.png)

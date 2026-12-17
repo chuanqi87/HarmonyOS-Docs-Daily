@@ -9,7 +9,7 @@
      
 应用内快捷方式为用户提供了一种快速访问应用功能和内容的便捷方式。通过静态资源和自定义资源方式创建桌面快捷方式，并向用户展示确认弹窗。用户确认后，快捷方式将添加至桌面。静态快捷方式适用于常用功能，如创建新播放列表，而自定义快捷方式适用于特定的、临时内容，如添加最新的新闻文章。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/15qPOe4BQ--Tx_8cG6Ripw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/H11iau1jS9erqMZvD_fwyw/note_3.0-zh-cn.png)       
        
 单个应用可添加快捷方式数量限制如下：
        
@@ -27,7 +27,7 @@ PC/2in1：最多支持添加10个快捷方式。
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Rm9VBrWhSsOb-zL-ixSB8w/zh-cn_image_0000002821837787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/neytwJCDStuq5zIgejTNNg/zh-cn_image_0000002806146208.png)
      
       
 -        
@@ -145,7 +145,7 @@ const want: Want = {
 };
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/bOofuXkgTKK2KMxE-2-LVg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/TF9FCsODQYaXVAI6RBn85A/note_3.0-zh-cn.png)         
          
 需提前[创建应用静态快捷方式](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/typical-scenario-configuration)，且shortcutId、labelResName、iconResName、want参数需要与[shortcuts标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#shortcuts标签)中的配置保持一致。其中want参数仅支持bundleName、moduleName、abilityName、parameters四个字段，需与[wants标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#wants标签)中的配置一致。
          
@@ -210,7 +210,7 @@ try {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/U6DDmGYkRoesnzQqFgvJKw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/QWwwUGkxQjS7pjg-jWLVAg/note_3.0-zh-cn.png)         
          
 快捷方式加桌成功后，原校验结果tid会失效，再次加桌需重新校验生成新的tid。
          
@@ -261,7 +261,7 @@ const foregroundIcon = uiContext.filesDir + '/icon.png';
 const backgroundIcon = '';
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/CM-e-71tTYq-1BBWrPtOgg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/B9eXrJy8QqaBqMWpeC_2zg/note_3.0-zh-cn.png)         
          
 want参数仅支持bundleName、moduleName、abilityName、parameters四个字段，需与[wants标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#wants标签)中的配置一致。
          
@@ -328,7 +328,7 @@ try {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/A_YAtRH0StqnVSRKPYgYCQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/FZPvGrl3T4aVt2IhyREuKg/note_3.0-zh-cn.png)         
          
 快捷方式加桌成功后，原校验结果tid会失效，再次加桌需重新校验生成新的tid。
          

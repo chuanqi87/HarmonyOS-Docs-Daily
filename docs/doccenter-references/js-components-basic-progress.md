@@ -4,7 +4,7 @@
 # progress
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/zyDMM8-kSbedVNc6HznPDQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/EZZt65BfQfaTPw9UazzEkw/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -233,4 +233,4 @@ type=eclipse5+
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/R8Fipp_XSd2bTxds4WpsJA/zh-cn_image_0000002821839405.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/er-Yi62yQQmgwnSvX-lPkw/zh-cn_image_0000002834467567.png)

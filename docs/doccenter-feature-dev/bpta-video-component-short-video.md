@@ -35,7 +35,7 @@
 
 通过Video组件实现视频基础播放控制能力，包括播放视频、暂停播放等操作。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ARlrvcN7Q4CN1JF68mPDcQ/zh-cn_image_0000002555239530.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/cQQBibLESaausJCdRmuP8g/zh-cn_image_0000002807107966.gif)
  
  
 []()[]()
@@ -59,7 +59,7 @@
 
 当用户需要全屏播放视频时，可以通过点击按钮全屏播放，或通过旋转设备进行横竖屏切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/bV2VHw2FQ8CYacMZ_M_KVQ/zh-cn_image_0000002585679465.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/j_xcFVcoTHeMdyVah6T9fA/zh-cn_image_0000002807107968.gif)
  
  
 []()[]()
@@ -67,7 +67,7 @@
 
 
 - 自动旋转：在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中配置"orientation"字段，设置[自动旋转方向类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-rotation#自动旋转方向类型)为AUTO_ROTATION_RESTRICTED，应用会跟随传感器自动旋转。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/fLLYdyvmQ_-3A188nZlJMw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/fC5dT5FKRzSZ5y9WqRBWAQ/note_3.0-zh-cn.png) 
 
 须提前打开设备的控制中心，取消旋转锁定，否则自动旋转不生效。
  
@@ -99,7 +99,7 @@
 
 在用户上下滑动时，视频能快速切换到下一个或上一个，且加载和播放流畅、无卡顿。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/4RxeG3VxQLaaem4fshOByQ/zh-cn_image_0000002555079910.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/cLugMfuDRaSh9wBdRdivTg/zh-cn_image_0000002835387715.gif)
  
  
 []()[]()
@@ -141,7 +141,7 @@ Swiper(this.swiperController) {
 
 通过长按屏幕实现视频2倍速播放。如下图所示，长按触屏时，显示"2.0X快进中"，同时视频以2倍速进行播放；抬起后，视频以默认的1倍速进行播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/zTI7Qrd9SfiSizl6KwxCvg/zh-cn_image_0000002585799527.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/_NWWwK0CTXWA90-ogOqQXg/zh-cn_image_0000002807107970.gif)
  
  
 []()[]()
@@ -206,7 +206,7 @@ Video({
 
 应用从前台切到后台，再从后台切回前台时，能够保持原有进度继续播放原视频。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/MQM7rnGQTc-Q6ZRn6QvvBA/zh-cn_image_0000002555239532.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/1JK49W5bQ0aUS8IQAngeAQ/zh-cn_image_0000002835387717.gif)
  
  
 []()[]()
@@ -277,9 +277,9 @@ foregroundStatus() {
 []()[]()
 #### [h2]场景描述
 
-音量设置在视频应用中是一种常见功能，允许用户在不离开视频播放界面的情况下，通过长按结合滑动手势即可调节音量，以获得更佳的观看体验。
+音量设置在视频应用中是一种常见功能，允许用户在不离开视频播放界面的情况下，通过长按结合滑动手势调节音量，以获得更佳的观看体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/sqc1wLN6QSOJpwRurQHeEg/zh-cn_image_0000002585679469.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QDe9M0b1RaS60muSJkGOJw/zh-cn_image_0000002807107972.gif)
  
  
 []()[]()
@@ -367,7 +367,7 @@ PanGesture({ direction: PanDirection.Vertical })
 
 当前视频播放结束后，播放器将自动加载并播放下一个视频，无需用户手动操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/coLTlSq0TdW-4qSu_mAzsg/zh-cn_image_0000002555079912.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/DLRVIfDuQkKDeTUwNKnzhw/zh-cn_image_0000002806948054.gif)
  
  
 []()[]()

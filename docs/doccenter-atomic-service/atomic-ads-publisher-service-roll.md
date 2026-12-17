@@ -9,7 +9,7 @@
 
 贴片广告是一种在视频播放前、视频播放中或视频播放结束后插入的视频或图片广告。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/HbKuWFaRRRyt2WDsBgSSOQ/zh-cn_image_0000002796898424.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/pwX_R7JlQImLI0lPwsZ5gA/zh-cn_image_0000002834388367.png)
  
   
 []()[]()
@@ -17,7 +17,7 @@
 
 支持Phone、Tablet、PC/2in1设备。
  
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
  
   
 []()[]()

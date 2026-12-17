@@ -13,7 +13,7 @@
 ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/vWC19BY2R5Sk6HIHQhB7jw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ZFq6r1QaRNaDhegxnkyNug/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -56,7 +56,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
 - 默认值：60000
 
-- 类型：Number
+- 类型：number
 
 - 别名：ft
 
@@ -70,7 +70,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
 - 默认值：true
 
-- 类型：Boolean
+- 类型：boolean
 
  
 在info命令后面不配置参数、配置--strict_ssl或--strict_ssl true参数时，开启校验HTTPS证书。
@@ -84,7 +84,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
 - 默认值：1
 
-- 类型：Number
+- 类型：number
 
  
 当field设置为versions时生效，可以在field后面配置 --pageNum <number> 参数，取值范围：[1, 10000]，表示在版本以列表分页展示时的页码数，可与pageSize一起使用。
@@ -96,7 +96,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
 - 默认值：100
 
-- 类型：Number
+- 类型：number
 
  
 当field设置为versions时生效，可以在field后面配置 --pageSize <number> 参数，取值范围：[1, 500]，表示在版本以列表形式分页展示时每页的版本数量，可与pageNum一起使用。
@@ -108,7 +108,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -125,7 +125,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
  
 从ohpm 6.0.2.636版本开始，可以在 info 命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/LArpaNcjTB24FnFskXhPQA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/2ZPPvIGDRyyp6MACotTUfQ/note_3.0-zh-cn.png) 
 
 上述选项中配置的registry，fetch_timeout和strict_ssl，仅在执行当前info命令时生效，不会修改项目级或者用户级的配置文件。
  
@@ -158,7 +158,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ykndpWYdTDSXlEg-KX5hSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/CLXtIoWHSl2rqLHULzAp9Q/note_3.0-zh-cn.png) 
 
 
 - tags：展示三方库的所有tag列表，不支持在依赖名称后通过@拼接具体version或tag实现过滤，如“ohpm info @ohos/lottie tags”等同于“ohpm info @ohos/lottie@latest tags”、“ohpm info @ohos/lottie tags”等同于“ohpm info @ohos/lottie@1.0.0 tags”。

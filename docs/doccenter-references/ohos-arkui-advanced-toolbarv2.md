@@ -8,7 +8,7 @@
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以通过该组件更灵活地控制工具栏的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/UBTD6v5-TpCi0g8jtN0s4w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/ncfn9ex5TXOfdc-wYOsGgg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -922,7 +922,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kK7UXr7xQxipavCKqtlPTQ/zh-cn_image_0000002821839341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/7HbGaKV7SA-BBjdzMc9OpQ/zh-cn_image_0000002834467503.png)
     
     
      []()[]()     
@@ -1056,7 +1056,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/xqfwCvvjT36785k7V3mL2A/zh-cn_image_0000002821759339.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/LM8HnE4nSjWyxsPuWGyXIA/zh-cn_image_0000002806147750.png)
     
     
      []()[]()     
@@ -1184,4 +1184,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/pr8IPaJYSDa7kSiUmrR4kQ/zh-cn_image_0000002821839341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Q73j7PGAS4Wy3TykJXdokg/zh-cn_image_0000002834467503.png)

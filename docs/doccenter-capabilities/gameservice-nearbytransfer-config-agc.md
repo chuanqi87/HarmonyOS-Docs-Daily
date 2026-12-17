@@ -33,13 +33,15 @@
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)平台，在“开发与服务”中选择目标应用，获取“项目设置 > 常规 > 应用”的APP ID。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/L1TDl-l3Sre-GlfgBFCH1w/zh-cn_image_0000002793037986.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/gSlBA2uxRbiJg9woU09EoA/zh-cn_image_0000002805986414.png)
   
 
 - 
 在工程的entry模块module.json5文件中，新增metadata并配置app_id，同时新增requestPermissions并配置如下权限。
   
-```typescript
+
+ 
+```JSON5
 "module": {
   "name": "entry",
   "type": "entry",
@@ -57,26 +59,26 @@
       "value": "xxxxxx" // 配置为前面步骤中获取的APP ID
     }
   ],
-   "requestPermissions": [ // 配置权限
-     {
-       "name": "ohos.permission.INTERNET" // 允许使用Internet网络权限
-     },
-     {
-       "name": "ohos.permission.GET_NETWORK_INFO"  // 允许应用获取数据网络信息权限
-     },
-     {
-       "name": "ohos.permission.SET_NETWORK_INFO" // 允许应用配置数据网络权限
-     },
-     {
-       "name": "ohos.permission.DISTRIBUTED_DATASYNC", // 允许不同设备间的数据交换权限
-       "reason": "$string:distributed_permission",
-       "usedScene": {
-         "abilities": [
-           "EntryAbility"
-         ],
-         "when": "inuse"
-       }
-     }
-   ]
-}
+  "requestPermissions": [ // 配置权限
+    {
+      "name": "ohos.permission.INTERNET" // 允许使用Internet网络权限
+    },
+    {
+      "name": "ohos.permission.GET_NETWORK_INFO"  // 允许应用获取数据网络信息权限
+    },
+    {
+      "name": "ohos.permission.SET_NETWORK_INFO" // 允许应用配置数据网络权限
+    },
+    {
+      "name": "ohos.permission.DISTRIBUTED_DATASYNC", // 允许不同设备间的数据交换权限
+      "reason": "$string:distributed_permission",
+      "usedScene": {
+        "abilities": [
+          "EntryAbility"
+        ],
+        "when": "inuse"
+      }
+    }
+  ]
+},
 ```

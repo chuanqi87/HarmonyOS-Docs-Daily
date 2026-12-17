@@ -4,7 +4,7 @@
 # badge
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-oDnVPXbQ12kwCPYczCDrQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/g0acIzPXTCedGUKd5ZWjVg/note_3.0-zh-cn.png) 
  
  从API version 5开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -23,7 +23,7 @@
 
 支持单个子组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ML3j9FxxTyei-sAoWxpA5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/p8VKFrPLQjq5O2r8HeYE1Q/note_3.0-zh-cn.png) 
  
  仅支持单子组件节点，如果使用多子组件节点，默认使用第一个子组件节点。
   
@@ -95,7 +95,7 @@ maxcount属性支持的最大整数值为2147483647。
 
 支持[通用样式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-common-styles)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/ixJTejckSBGOTfRBVmO5NQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/LxM3oi7jRsivdjxmn4qPkw/note_3.0-zh-cn.png) 
  
  badge组件的子组件大小不能超过badge组件本身的大小，否则子组件不会绘制。
   
@@ -162,4 +162,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/8VYT36YnRX6rmxIdbuGVEA/zh-cn_image_0000002821839385.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/XXz4wKJjRKCOWLKBtJ_caQ/zh-cn_image_0000002834467547.png)

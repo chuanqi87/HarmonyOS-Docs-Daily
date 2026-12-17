@@ -275,6 +275,8 @@
  
  | [void OH_UdmfDataLoadParams_SetDataLoadInfo(OH_UdmfDataLoadParams* params, OH_UdmfDataLoadInfo* dataLoadInfo)](#oh_udmfdataloadparams_setdataloadinfo)  | -  | 设置数据加载参数[OH_UdmfDataLoadParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmfdataloadparams)中的数据加载信息。 
  
+ | [void OH_UdmfGetDataParams_SetAcceptableInfo(OH_UdmfGetDataParams* params, OH_UdmfDataLoadInfo* acceptableInfo)](#oh_udmfgetdataparams_setacceptableinfo)  | -  | 设置异步请求参数[OH_UdmfGetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmfgetdataparams)中可接收的数据描述信息。 
+ 
  | [OH_UdmfDataLoadInfo* OH_UdmfDataLoadInfo_Create()](#oh_udmfdataloadinfo_create)  | -  | 
 创建指向数据加载信息[OH_UdmfDataLoadInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmfdataloadinfo)实例的指针。
  
@@ -490,6 +492,12 @@ void OH_UdmfGetDataParams_SetAcceptableInfo(OH_UdmfGetDataParams* params, OH_Udm
  | [OH_UdmfDataLoadInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmfdataloadinfo)* acceptableInfo  | 表示指向[OH_UdmfDataLoadInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmfdataloadinfo)实例的指针。 
   
  
+ 
+参考：
+ 
+[OH_UdmfGetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmfgetdataparams)
+ 
+[OH_UdmfDataLoadInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmfdataloadinfo)
  
   
 []()[]()
@@ -3665,6 +3673,8 @@ OH_UDMF_Summary *OH_UDMF_CreateSummary(void)
  
 起始版本： 26.0.1
  
+资源释放： [OH_UDMF_DestroySummary](#oh_udmf_destroysummary)
+ 
 返回：
   
 
@@ -3674,6 +3684,12 @@ OH_UDMF_Summary *OH_UDMF_CreateSummary(void)
  | [OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmf-summary)  | 如果操作成功，返回一个指向[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmf-summary)实例的指针，否则返回nullptr。调用者拥有该实例的所有权。 
   
  
+ 
+参考：
+ 
+[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmf-summary)
+ 
+[OH_UDMF_DestroySummary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmf_destroysummary)
  
   
 []()[]()
@@ -3698,6 +3714,12 @@ void OH_UDMF_DestroySummary(OH_UDMF_Summary *summary)
  | [OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmf-summary) *summary  | [入参]表示指向[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmf-summary)实例的指针。 
   
  
+ 
+参考：
+ 
+[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmf-summary)
+ 
+[OH_UDMF_CreateSummary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmf_createsummary)
  
   
 []()[]()
@@ -3742,6 +3764,14 @@ int OH_UDMF_GetSummaryOverviewTypes(const OH_UDMF_Summary *summary, const char *
   
   
  
+ 
+参考：
+ 
+[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmf-summary)
+ 
+[OH_UDMF_GetSummaryOverviewSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmf_getsummaryoverviewsize)
+ 
+[Udmf_ErrCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-err-code-h#udmf_errcode)
  
   
 []()[]()
@@ -3788,6 +3818,14 @@ int OH_UDMF_GetSummaryOverviewSize(const OH_UDMF_Summary *summary, const char *t
   
   
  
+ 
+参考：
+ 
+[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-oh-udmf-summary)
+ 
+[OH_UDMF_GetSummaryOverviewTypes](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmf_getsummaryoverviewtypes)
+ 
+[Udmf_ErrCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-err-code-h#udmf_errcode)
  
   
 []()[]()

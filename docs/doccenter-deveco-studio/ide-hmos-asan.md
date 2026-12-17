@@ -26,16 +26,16 @@
 #### [h2]方式一
 
 
-- 点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/u3fJE5BJTsKwjVyJaq4ZSw/zh-cn_image_0000002791841154.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/VKutliUmSDiVO0npokrYoA/zh-cn_image_0000002792001130.png)按钮打开配置界面。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/bU1deg2PSvCrzvqRhNk_mA/zh-cn_image_0000002820721095.png)
+- 点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/cB8-37gxRam1cH_s-kN_Dw/zh-cn_image_0000002827191233.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/-tYv1_E1SxmUQMnfUPX5nA/zh-cn_image_0000002827031281.png)按钮打开配置界面。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/U1ZHFeTAS86sDCveK0Umdw/zh-cn_image_0000002827191237.png)
  
 
 - 在配置界面点击故障分析，勾选地址越界检测。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/g6z4BWaAQlmk9lo_s-pHrw/zh-cn_image_0000002820721097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Y-2M8JR9TBGuPMZFFLc49Q/zh-cn_image_0000002798751308.png)
  
 
 - 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS_ENABLE_ASAN=ON”，表示以ASan模式编译so文件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/1xJPt3oNTCyBcWyjGJmIwg/zh-cn_image_0000002820681089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Io5llaIHQNieUQjoMiRCUA/zh-cn_image_0000002798591388.png)
  
 
  
@@ -49,7 +49,7 @@
  "asanEnabled": true
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/C-H85KXASjKJuUTDu0DNlQ/zh-cn_image_0000002791841156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/QxrKQh7lT6Kb2_LwyxkdAg/zh-cn_image_0000002798751310.png)
  
 
 - 设置模块级构建ASan插桩。
@@ -59,9 +59,9 @@
 "arguments": "-DOHOS_ENABLE_ASAN=ON"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/OyiI5WnWRly4Mz8UuJVUFQ/zh-cn_image_0000002820681091.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/cW4Rent3RgmXNl4uNcd74g/zh-cn_image_0000002798591390.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/hI2AsdmxTHaYhDiFBxo8IA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ELtcFGS5TTiywfBp_38Tqg/note_3.0-zh-cn.png) 
 
 该参数未配置不会报错，但是除包含malloc和free函数等少数内存错误外，出现其他需要插桩检测的内存错误时，ASan无法检测到错误。
  
@@ -83,4 +83,4 @@ ASAN_OPTIONS用于在运行时配置ASan的行为，包括设置检测级别、�
 - 运行或调试当前应用。
 
 - 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。日志中各字段的说明请参考[ASan日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/address-sanitizer-guidelines#asan日志规格)，异常检测类型请参考[ASan异常检测类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection#section12508111110451)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/oIcNEYF4SoSlRbktVIUAlQ/zh-cn_image_0000002792001128.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/Hsc1fTvdQhuDMkwTx7yrEA/zh-cn_image_0000002827031283.png)

@@ -11,3 +11,6 @@
  
  
 - [头文件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/connectivity-headerfile)
+ 
+ 
+- [结构体](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/connectivity-struct)

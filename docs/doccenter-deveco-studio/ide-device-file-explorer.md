@@ -45,7 +45,7 @@
 - 在菜单栏单击View > Tool Windows > Device File Browser，打开Device File Browser。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/rKiG0KXKSiOGfzD8Sw7pfA/zh-cn_image_0000002808766447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/QIrNEaj8SoODRDUUIDmuuQ/zh-cn_image_0000002821742831.png)
  
 
 
@@ -61,7 +61,7 @@
 - 右键单击Save As将选定的文件或目录下载到PC上，右键单击Upload将PC上的文件上传到设备指定目录。
 如果需要查看数据库文件，可以通过该方式将数据库文件（路径举例：data > app > el2 > 100 > database >项目名称 > entry > rdb > 数据库文件）下载到PC上，再通过其他工具进行可视化查看。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/X8y8XcwqSV6aYnQrLtid0A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/hrVOjzrqTQaFDf7EluFrzA/note_3.0-zh-cn.png) 
 
 从DevEco Studio 6.0.0 Beta2版本开始，支持使用快捷键Ctrl或Shift+鼠标左键（macOS为Command或Shift+鼠标左键），选中多个文件/目录下载到本地计算机；从DevEco Studio 6.0.2 Beta1版本开始，支持使用快捷键选中多个文件/目录删除。
  
@@ -85,7 +85,7 @@
 
 Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-sandbox-directory)、一般暂存区目录、日志目录、设备公共目录、媒体库目录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/L6cUFva3TPS_WXFGgQd1Nw/zh-cn_image_0000002808886525.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/U2-KVuFQRGusfMNK0ISFIw/zh-cn_image_0000002792862936.png)
  
  
 []()[]()
@@ -97,7 +97,7 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
 - 普通文件视图
 普通文件视图将按照设备的真实物理路径显示当前设备上的文件结构。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/wgtVDgYITmqyFolWfu1eXg/zh-cn_image_0000002808886535.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/HryC0SzERaC7Z74cPj9dLw/zh-cn_image_0000002821742853.png)
  
 应用沙箱在设备上的物理路径位于/data/app/{el1，el2}/100/{base，database}/{packageName}路径下。
  
@@ -109,13 +109,13 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
 - 应用沙箱视图
 应用沙箱视图会展示所有debug类型的应用，按照应用的沙箱文件路径显示应用的沙箱文件结构。
  
-从DevEco Studio 6.1.0 Beta1版本开始，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/EUeIOI2cSCioXF2gAGI_FQ/zh-cn_image_0000002779406902.png)即可过滤出当前工程对应的沙箱目录。
+从DevEco Studio 6.1.0 Beta1版本开始，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/MMVt0hWFS6-3DCqdTjmeAw/zh-cn_image_0000002821822853.png)即可过滤出当前工程对应的沙箱目录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/x4Ly8dnWSPmtIFaNDwPTXQ/zh-cn_image_0000002808886533.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vkEeomScQuuWrlW2cARO5A/zh-cn_image_0000002821822855.png)
  
 API 15以下的版本，当需要以沙箱视图查看应用的文件结构时，需在module.json5文件内配置ohos.permission.INTERNET开启网络权限，卸载并重新安装应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/a0XreaiiSVSNoa6MsXlr3g/zh-cn_image_0000002779406904.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/HkT3S7pGSi2it-ss7RSFvA/zh-cn_image_0000002792862926.png)
  
 对应于物理路径，沙箱路径为/data/storage/{el1，el2}/{base，database}。
  
@@ -131,7 +131,7 @@ API 15以下的版本，当需要以沙箱视图查看应用的文件结构时�
 
 一般暂存区目录位于/data/local/tmp/路径下，支持新建、删除、上传、下载操作，在DevEco Studio进行调试、测试等操作时，将在此目录下生成相关的文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/b7e3SlV7RIm6pz8MRsgPLg/zh-cn_image_0000002779566862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/jWhiL0ppQ028W9RxDbpatw/zh-cn_image_0000002793022894.png)
  
  
 []()[]()
@@ -141,7 +141,7 @@ API 15以下的版本，当需要以沙箱视图查看应用的文件结构时�
  
 当需要查看历史日志时，需要将此目录下的压缩包文件和数据字典压缩包文件hilog_dict.XXX.zip下载到本地计算机，然后使用[hilogtool工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hilog-tool)解析出对应的日志原文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/BgUJmsD1RkmNnXrR3taZjQ/zh-cn_image_0000002808766457.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ed3GUqJHQyuFKxAP6M2fZw/zh-cn_image_0000002792862934.png)
  
  
 []()[]()
@@ -149,7 +149,7 @@ API 15以下的版本，当需要以沙箱视图查看应用的文件结构时�
 
 用户的桌面、文档、下载等公共目录位于/storage/media/100/local/files/Docs路径下，支持删除、上传、下载操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/RloPi2AmSz-pTsUwghWP_Q/zh-cn_image_0000002808886543.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/VKVjtvYwQZ2-AKFFx1P-6g/zh-cn_image_0000002793022906.png)
  
  
 []()[]()
@@ -157,13 +157,13 @@ API 15以下的版本，当需要以沙箱视图查看应用的文件结构时�
 
 从API 22开始，新增媒体库目录/mnt/data/100/media_fuse/Photo，原有的/storage/media/100/local/files/Photo目录变为一个链接，点击后跳转到/mnt/data/100/media_fuse/Photo，支持通过该目录上传、下载、删除图片、视频文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/-idvDnegRWKiyQqzrpobOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/1Fo5L0TtTnCj88Ijcetmiw/note_3.0-zh-cn.png) 
 
 Wearable设备不支持媒体库目录。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/NuprIdPVS9mIlmHosXF41w/zh-cn_image_0000002779566876.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/n69e9dnjQmiEmu7tfAaQ6g/zh-cn_image_0000002792862928.png)
  
  
 []()[]()
@@ -184,7 +184,7 @@ Wearable设备不支持媒体库目录。
 hdc shell hidumper -s 1201 -a "-p Faultlogger"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/86_4yrtTQvmU-WmnjQbzkw/zh-cn_image_0000002808886529.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/TnNloRfyT52aYDBDvNtFyw/zh-cn_image_0000002821742843.png)
  
 
 - 设备版本为5.1.0.54及以上时，崩溃日志文件名时间戳新增了毫秒级信息，执行以下命令。
@@ -192,7 +192,7 @@ hdc shell hidumper -s 1201 -a "-p Faultlogger"
 hdc shell hidumper -s 1201 -a "-p Faultlogger %s -LogSuffixWithMs"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/fsSa9BYbSLKJSh4osi5W9A/zh-cn_image_0000002808886541.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_WO9GaI9Qwqw__vJXKubeA/zh-cn_image_0000002793022904.png)
  
 
  
@@ -202,7 +202,7 @@ hdc shell hidumper -s 1201 -a "-p Faultlogger %s -LogSuffixWithMs"
 hdc shell hidumper -s 1201 -a "-p Faultlogger -f {filename}"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/-Z1U5gdGSNeN7ozYYFxyDg/zh-cn_image_0000002808766453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/19h16330QCqty4kQLCCArQ/zh-cn_image_0000002821822851.png)
  
 
 - 执行命令，将文件保存到本地计算机指定的路径下。
@@ -210,7 +210,7 @@ hdc shell hidumper -s 1201 -a "-p Faultlogger -f {filename}"
 hdc file recv /data/log/faultlog/faultlogger/{filename} {path}
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/myZeB8jATza8mkUJAdQBLA/zh-cn_image_0000002808766445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/OGZFZOSLQK-rZLHvHN9cUA/zh-cn_image_0000002792862956.png)
  
 
  
@@ -223,7 +223,7 @@ hdc file recv /data/log/faultlog/faultlogger/{filename} {path}
  
 
 - 在图库中查看文件名及后缀，例如a.mp4。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/5TkpU_7aRbaSksxALrzyKA/zh-cn_image_0000002808886531.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Rzs3ZlN7QDyw72vebIKKzg/zh-cn_image_0000002821822857.png)
  
 
  
@@ -235,7 +235,7 @@ hdc shell mediatool query a.mp4 -u
  
 
 - 如果查询的结果中包含uri字段，则返回值第三行对应的文件路径不允许直接下载。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/2SbCMdWHTlCZq97wmCCgAw/zh-cn_image_0000002808766461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/P-L1w6x4TvSGhJgG4Lu51Q/zh-cn_image_0000002793022908.png)
  
 需要再执行如下命令，指定该uri，将文件复制到有下载权限的路径中（如/data/local/tmp）。
  
@@ -245,13 +245,13 @@ hdc shell mediatool recv file://media/Photo/2/VID_1744944984_000/a.mp4 /data/loc
  
 命令返回值第二行即为文件路径{FilePath}。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/FPtYRV_RTKSGSeBptRj1Jg/zh-cn_image_0000002808886527.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/o6DN4qnUT76nrG85bt4vhw/zh-cn_image_0000002793022910.png)
  
 
  
 
 - 如果查询结果不包含uri字段，则返回值第二行即为文件路径{FilePath}。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/4eA7APD8TyC9D0gbfvJVMQ/zh-cn_image_0000002808766451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/KhWW0w36QVWj5SGA03EEJw/zh-cn_image_0000002821822861.png)
  
 
  
@@ -366,7 +366,7 @@ $ hdc file recv /data/local/tmp/test.txt test.txt  // 再从设备中获取
 
 沙箱视图下，打开沙箱文件夹时报错：[Fail][E003001] Invalid bundle name。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/wwVO2pRLTVeGsDOf7aueDA/zh-cn_image_0000002808766449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/xoYGQU3RQSyTvz0ip2WJEQ/zh-cn_image_0000002821742841.png)
  
 可能是以下原因：
  

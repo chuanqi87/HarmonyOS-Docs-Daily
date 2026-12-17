@@ -73,7 +73,7 @@ App未安装，调用[应用市场推荐](https://developer.huawei.com/consumer/
      
 解决办法：您提交的申请材料页签1和页签2中说明的权限少于所申请的权限，请检查填写的权限与所申请的权限是否一一对应，在页签1和页签2中补齐所申请的每一项权限的使用说明。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/vRfj4N_wRQy_r8_KuRMVpQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/jFly5dXCSGOmgEKVw1eLfA/note_3.0-zh-cn.png)       
        
 如您申请的数据读/写权限的使用场景在应用开发过程中发生变化，请在申请验证前更新申请材料清单。
       
@@ -103,7 +103,7 @@ App未安装，调用[应用市场推荐](https://developer.huawei.com/consumer/
      
       
 -        
-企业申请资质要求：企业以实缴注册资本为准，申请访问开放等级为基础的用户数据，企业实缴注册资本不低于50万元；申请访问开放等级为高阶的用户数据，企业实缴注册资本不低于500万元。申请主体存续且成立时间需1年以上；
+企业申请资质要求：企业以实缴注册资本为准，申请访问开放等级为基础的用户数据，企业实缴注册资本不低于50万元；申请访问开放等级为高阶的用户数据，企业实缴注册资本不低于500万元。
       
       
 -        
@@ -111,11 +111,11 @@ App未安装，调用[应用市场推荐](https://developer.huawei.com/consumer/
       
       
 -        
-社会团体申请资质要求：社会团体以活动资金（注册资本）为准，申请访问开放等级为基础的用户数据，活动资金不低于50万元；申请访问开放等级为高阶的用户数据，活动资金不低于500万元。申请主体存续且成立时间需1年以上。
+社会团体申请资质要求：社会团体以活动资金（注册资本）为准，申请访问开放等级为基础的用户数据，活动资金不低于50万元；申请访问开放等级为高阶的用户数据，活动资金不低于500万元。
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/jFrVVY1YTueYD4lQCqQ6qg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/_HMFgoorRwacUCGRpugnIw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -155,7 +155,7 @@ App未安装，调用[应用市场推荐](https://developer.huawei.com/consumer/
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/R6Zk0mUuTjuYfIpVXkwEXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/5Od_6gEEQ02ckBbCJerq7g/note_3.0-zh-cn.png)       
        
 《担保函》、《股东（大）会决议》文件中的“保证最高限额”，保留一个选项。
       
@@ -165,9 +165,9 @@ App未安装，调用[应用市场推荐](https://developer.huawei.com/consumer/
      []()[]()     
 #### [h2]个人开发者接入资质不符合审核要求
      
-要求：个人开发者应用未上架华为应用市场，或者个人开发者应用非移动应用，暂不开放运动健康服务数据；申请访问开放等级为基础的用户数据，个人开发者不得有个人信用不良记录。开放等级为高阶的用户数据暂不向个人开发者开放。数据开放等级请参见[开放数据和权限总览](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-permission-description)。
+要求：申请访问开放等级为基础的用户数据，个人开发者不得有个人信用不良记录。开放等级为高阶的用户数据暂不向个人开发者开放。数据开放等级请参见[开放数据和权限总览](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-permission-description)。
      
-解决办法：将您的移动应用上架至华为应用市场，或重新注册企业开发者账号申请运动健康服务；申请运动健康服务时，仅勾选开放等级为“基础”的用户数据。
+解决办法：申请Health Service Kit服务时，仅勾选开放等级为“基础”的用户数据，或重新注册企业开发者账号申请Health Service Kit服务。
      
 若仍未解决您的申请被驳回的问题，您可以选择以下方式寻求帮助：
      

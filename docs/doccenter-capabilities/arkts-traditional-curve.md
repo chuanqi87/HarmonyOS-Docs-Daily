@@ -106,4 +106,4 @@ struct CurveDemo {
 }
 ```
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/vQuYoH-bSUGi6NAgcnPO5Q/zh-cn_image_0000002793036852.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/GR3inxT-SRaTAbqKY8WdEA/zh-cn_image_0000002806145196.gif)

@@ -12,7 +12,7 @@
 - [版本说明](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-releasenote)
  
  
-- [下载与安装](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-install)
+- [快速入门](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-install)
  
  
 - [Agent模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-agent)
@@ -30,4 +30,4 @@
 - [斜杠命令](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-options)
  
  
-- [常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-faq)
+- [DevEco Code TUI常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-faq)

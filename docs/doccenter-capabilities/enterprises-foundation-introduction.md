@@ -4,7 +4,7 @@
 # Enterprise Foundation Kit简介
  
 
-从API版本26.0.1开始，新增Enterprise Foundation Kit（企业办公服务）。
+从API版本26.0.1开始，新增Enterprise Foundation Kit（企业办公开发服务）。
  
 Enterprise Foundation Kit面向企业应用，提供组织生产力开发能力，助力企业开发者高效构建安全合规的企业应用。
   

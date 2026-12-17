@@ -9,7 +9,7 @@
      
 当应用需要获取用户收货地址时，可使用Account Kit提供的获取收货地址的能力，引导用户添加或选择已有的收货地址，并最终获取用户的收货地址。以下对Account Kit提供的获取收货地址能力进行介绍，获取收货地址功能还可使用场景化控件[选择收货地址Button](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-button-ship-to)进行实现。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/zVNITR8GQrOf6fHGDZg0gw/zh-cn_image_0000002821757767.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MsqChyZiSkOJKv5uE6J1hg/zh-cn_image_0000002834385945.png)
     
     
      []()[]()     
@@ -29,7 +29,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/L-OuJ6L6RsOPIJxJRMf-lw/zh-cn_image_0000002793037830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/E3yXxwGKT_Gph6evfjpk0A/zh-cn_image_0000002805986256.png)
      
 流程说明：
      
@@ -57,7 +57,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ucc8SsmzR5uhfONT1YGBtg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/3jIAr82PRxiH5cFUo59Qxg/caution_3.0-zh-cn.png)       
        
 上述接口需在页面或自定义组件生命周期内调用。
       
@@ -71,7 +71,7 @@
      
 1、是否完成[申请账号权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-config-permissions)，未申请通过调用获取收货地址API，将返回[1008100005 应用未申请对应permissions权限](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-account-kit#section1008100005-应用未申请对应permissions权限)错误码，无法获取收货地址。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/kIztK9MDQJSF1DIIJRQWYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/AZianEnPQ5ujhd00e8ZWLg/note_3.0-zh-cn.png)       
        
 如果在权限申请前已完成“配置签名和指纹”，则需要重新[申请调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)，并重新[手动配置签名信息](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-manual)。
       

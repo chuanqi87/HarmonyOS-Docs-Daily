@@ -45,7 +45,7 @@
      
 简易启动页是每个UIAbility都必须配置的能力，开发者通过配置module.json5文件中的[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)的startWindowIcon和startWindowBackground字段，实现简易启动页的配置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Eu7BXxCOSAe8BvH_hkjcyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/10RAQzC5R8mAWCv0fsW8-Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -70,7 +70,7 @@ startWindowIcon用于展示应用图标，不会随窗口尺寸进行缩放。�
      
 图1 默认启动页示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/zuTa49lQSe-iihl3OGa8jg/zh-cn_image_0000002821837039.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Ic9SqSUyQLOv5K5fOIlJag/zh-cn_image_0000002805985510.png)
      
 开发者可以根据应用需要，配置使用自定义设计的图标资源和颜色资源。
     
@@ -82,7 +82,7 @@ startWindowIcon用于展示应用图标，不会随窗口尺寸进行缩放。�
      
 startWindow字段提供了增强的启动页配置能力，可用于元素更复杂的启动页配置。同时，相应资源也具备根据窗口尺寸进行缩放的能力，更易于多设备适配设计，更有利于“一次开发，多端部署”。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/pkNYy96gS0i0RSCwr8FTCA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/T1UqYrdTTcCkWiHVghVBRg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -226,7 +226,7 @@ startWindow字段提供了增强的启动页配置能力，可用于元素更复
      
 图2 增强启动页示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/PmMu4z5uThC8Ig3WY8JEWA/zh-cn_image_0000002821757041.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/mn-zP2dqQCSdh25FhaAF_A/zh-cn_image_0000002834465195.png)
      
 示例如下：
      

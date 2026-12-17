@@ -15,7 +15,7 @@
 - 本地管理：抓取的HCI日志保存在文件管理可访问路径下，日志文件由手机用户管理。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Jd6cY-bCRM6l-GXbDgAmvg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/cm6n_ELhQx2PpZR40RQGDw/note_3.0-zh-cn.png) 
  
 蓝牙HCI日志抓取功能面向开发者提供便捷高效的蓝牙HCI日志抓取能力。
  
@@ -35,7 +35,7 @@ Release版本出于数据安全与隐私保护，会屏蔽HCI日志中蓝牙报�
 
 在调测手机上进入开发者模式，开启方法请参考 [开启开发者选项](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-developer-mode#section530763213432)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/bTrG8HneRpOphnY2JU1bgg/zh-cn_image_0000002793037392.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/z7LFSt1KSyi7ylajyxUBMg/zh-cn_image_0000002834385491.png)
  
   
 []()[]()
@@ -43,7 +43,7 @@ Release版本出于数据安全与隐私保护，会屏蔽HCI日志中蓝牙报�
 
 开启手机蓝牙，连接需要调试的蓝牙外设，进行设备连接调试或问题复现操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/DRLLq_UxSWqcH36A1kA07g/zh-cn_image_0000002792877422.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wBOrV-GHQRKDcQ5lOtItuw/zh-cn_image_0000002805985802.png)
  
   
 []()[]()
@@ -51,11 +51,11 @@ Release版本出于数据安全与隐私保护，会屏蔽HCI日志中蓝牙报�
 
 连接调试操作完毕后，下拉通知栏，点击开发者模式卡片，卡片下方会显示收集按钮，点击即可一键采集HCI日志。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/m8kIVB4XS5Km0iHg8j9YaA/zh-cn_image_0000002821837329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/-4MkgQ8JSEG1I7cXQjZ9xA/zh-cn_image_0000002834465485.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/8rS4NA6VRjiZhSekLc7Qjw/zh-cn_image_0000002821757331.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/zN8LQa42Q8e9SOORLw_glw/zh-cn_image_0000002806145736.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/5cG7r0ORSwi0qCgWJ_etEQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/WiIb6PuGTIOp3OMhSsEA8g/note_3.0-zh-cn.png) 
  
 点击"收集"后，系统开始采集HCI日志，采集过程约30秒，请耐心等待。
   
@@ -69,15 +69,15 @@ Release版本出于数据安全与隐私保护，会屏蔽HCI日志中蓝牙报�
 
 采集完成后，进入手机文件管理，选择我的手机，点击Documents目录，即可找到日志压缩包
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ODcgV4ONR7O9hHhfAHhbJQ/zh-cn_image_0000002793037394.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/RnNNU_0ERair5UrtxSpqwA/zh-cn_image_0000002834385493.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/7YPSl_u2Sd2ohvxdzI4Ghg/zh-cn_image_0000002792877424.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/GJ393ptMT1qO2OZIx5el-g/zh-cn_image_0000002805985804.png)
  
 通过华为分享、三方应用等方式，将日志压缩包分享到PC侧。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/fO_pasl9RLm5XtsSGs-MAA/zh-cn_image_0000002821837331.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/gVxxECzESX-n_SIXM1Zy-w/zh-cn_image_0000002834465487.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/vxPxmABtR3aerdDYtwJPHQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/tZs--d9cT9W8eW2v6nfHKg/note_3.0-zh-cn.png) 
  
 抓取的HCI日志仅保存在手机本地，不自动上传，日志文件完全由手机用户管理。
   

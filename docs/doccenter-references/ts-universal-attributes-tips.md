@@ -6,7 +6,7 @@
 
 为组件绑定Tips悬浮气泡，当鼠标悬浮在组件上时，自动显示提示信息；鼠标离开组件时，悬浮气泡自动隐藏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/FBigsRZ7QrmOfWjEo0q2ng/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/arN7t_8jT22Sr7okhzlLzg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -31,7 +31,7 @@ bindTips(message: TipsMessageType, options?: TipsOptions): T
  
 为组件绑定Tips悬浮气泡。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/POfQ4eSbSEKXIxwrREDG8Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/FitACbwKTDmujatJp9va6Q/note_3.0-zh-cn.png) 
  
 当绑定bindTips的组件设置通用属性[enabled](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-enable#enabled)为false时，仍支持弹出悬浮气泡。
   
@@ -272,7 +272,7 @@ struct TipsExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/lKAqR28VSZK3o01bzSPIZg/zh-cn_image_0000002821838671.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/4Rv5wEcGQEa-LJXYO5Tt3g/zh-cn_image_0000002834466853.gif)
  
   
 []()[]()
@@ -314,7 +314,7 @@ struct TipsExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/k2rTISnwTxWfH6Gw0RLpxw/zh-cn_image_0000002821758675.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/y6YWaq81TpWZGTHCi2IQ_A/zh-cn_image_0000002806147098.gif)
  
   
 []()[]()
@@ -353,8 +353,8 @@ struct TipsExample {
  
 未设置系统材质时：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/kR8ufLJpReiY8W4vQP_JwA/zh-cn_image_0000002793038740.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/d4U1wVzpQgimoJ8ROHvS2g/zh-cn_image_0000002834386859.gif)
  
 设置系统材质后：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/XqGCJEWSQjKvCQMt_OXhgg/zh-cn_image_0000002792878766.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/xIcYEdjhQnm-DJVRoeBE_A/zh-cn_image_0000002805987168.gif)

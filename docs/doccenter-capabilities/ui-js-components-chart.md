@@ -64,7 +64,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/a0-F2HWFTIK0j5SA72I_lg/zh-cn_image_0000002793037006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/NAekeiOsTVa5AJuzna7h4A/zh-cn_image_0000002806145348.png)
     
     
      []()[]()     
@@ -209,9 +209,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/s7VkuS_uR1CKtH9aOiISug/zh-cn_image_0000002792877036.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/jvkoGiBlSyeMPjviIrqb8w/zh-cn_image_0000002834385105.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/tOZmzpQEQLCVddcu9wBNSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/qGWzR8lcTuCA69rE2Pn9vA/note_3.0-zh-cn.png)       
        
 chart不支持显示每个点的值。
       
@@ -299,7 +299,7 @@ export default {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/GyK01Qt9SsWMEy2Vy4RKJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/9NtbYEXqQ_mRwQBfPkCuZA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -529,4 +529,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/kytKU7oOQE-ANLbsTSkHbw/zh-cn_image_0000002821836943.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/cW_uN8h7Qya8-8EPJC5KHw/zh-cn_image_0000002805985412.gif)

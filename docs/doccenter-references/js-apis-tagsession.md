@@ -6,15 +6,17 @@
 
 本模块是对NFC TagSession的使用说明。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/B4Z8d8u8QM-ziw49Ij-dqg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/RM7MQNluTauWqBYsafMFAQ/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/p44GDo8RT7qf-HtxWdoWYQ/caution_3.0-zh-cn.png) 
- 
+- 
 导入tag模块编辑器报错，在某个具体设备型号上能力可能超出工程默认设备定义的能力集范围，如需要使用此部分能力需额外配置自定义syscap，参考[syscap开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/syscap)。
+  
+
   
 
   
@@ -43,7 +45,7 @@ getTagInfo(): tag.TagInfo
  
 获取该Tag被分发时，NFC服务所提供的Tag数据对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/_QjQ564FRTqpaNI0eh9pEQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/hEUO7n6AQS-GT_fbiZYRsw/note_3.0-zh-cn.png) 
  
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tag.getTagInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nfctag#taggettaginfo9)替代。
   
@@ -83,7 +85,7 @@ connectTag(): boolean
  
 和标签建立连接。在从标签读取数据或将数据写入标签之前，必须调用此方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/79f_PnDlQruqPJWo4xjhxQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/L0tuEuouSIGIPj0bWF123g/note_3.0-zh-cn.png) 
  
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tagSession.connect](#connect9)替代。
   
@@ -154,6 +156,7 @@ import { tag } from '@kit.ConnectivityKit';
 // getXXX，可以是getIsoDep、getNdef、getMifareClassic...
 
 try {
+    // connect是同步接口存在耗时，实际调用时请按需处理
     tag.getIsoDep(tagInfo).connect();
     console.info("tag connect success");
 } catch (businessError) {
@@ -169,7 +172,7 @@ reset(): void
  
 重置与标签的连接。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/_Qm2XFz6SjatIj99fVAnrw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/oFVrepDMQ56MKDaqFaBMCg/note_3.0-zh-cn.png) 
  
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tagSession.resetConnection](#resetconnection9)替代。
   
@@ -244,7 +247,7 @@ isTagConnected(): boolean
  
 检查是否已与标签建立连接。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/Y4QAKXnOSpCL33eQMqftaQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/osSlGpEEQzSFf0MHNnwpGA/note_3.0-zh-cn.png) 
  
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tagSession.isConnected](#isconnected9)替代。
   
@@ -332,7 +335,7 @@ getMaxSendLength(): number
  
 查询可以发送到标签的最大数据长度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/R4zCp56ZRYaEgxDuPhjeOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/8gfDhvIUTjud79JjiMBBGA/note_3.0-zh-cn.png) 
  
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tagSession.getMaxTransmitSize](#getmaxtransmitsize9)替代。
   
@@ -428,7 +431,7 @@ getSendDataTimeout(): number
  
 查询发送数据到Tag的等待超时时间，单位是毫秒。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/-MtRbzk7ToqiDDs9z3M1BA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/QyXF5RrFRMuC6u3t2pDhnw/note_3.0-zh-cn.png) 
  
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tagSession.getTimeout](#gettimeout9)替代。
   
@@ -524,7 +527,7 @@ setSendDataTimeout(timeout: number): boolean
  
 设置发送数据到Tag的等待超时时间，单位是毫秒。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/IhVv2TKiSkiUwJdKZIWUyA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/OkuxDMJKSaWqbODYko_qLw/note_3.0-zh-cn.png) 
  
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tagSession.setTimeout](#settimeout9)替代。
   
@@ -642,7 +645,7 @@ sendData(data: number[]): Promise<number[]>
  
 发送指令到Tag上。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/nLPAKef-Rf-UTlYg_Aq7gA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/afBRvy-OSIWQbzhzkiVvCw/note_3.0-zh-cn.png) 
  
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tagSession.transmit](#transmit9)替代。
   
@@ -707,7 +710,7 @@ sendData(data: number[], callback: AsyncCallback<number[]>): void
  
 发送指令到Tag上。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/k_r-lDgtQcyP-pNoCDy_lQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/N2_0ZgaHRGiODDHbW-G6ag/note_3.0-zh-cn.png) 
  
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tagSession.transmit](#transmit9-1)替代。
   
@@ -836,6 +839,7 @@ function tagSessionDemo() {
     // 如果没有连接，请先连接tag
     try {
         if (!tag.getIsoDep(tagInfo).isConnected()) {
+            // connect是同步接口存在耗时，实际调用时请按需处理
             tag.getIsoDep(tagInfo).connect();
         }
     } catch (businessError) {
@@ -927,6 +931,7 @@ function tagSessionDemo() {
     // 如果没有连接，请先连接tag
     try {
         if (!tag.getIsoDep(tagInfo).isConnected()) {
+            // connect是同步接口存在耗时，实际调用时请按需处理
             tag.getIsoDep(tagInfo).connect();
         }
     } catch (businessError) {

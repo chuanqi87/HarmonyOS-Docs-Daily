@@ -6,7 +6,7 @@
     
 焦点控制用于管理组件的获焦能力和焦点移动行为，支持设置组件是否可获焦、默认焦点、点击获焦、焦点框样式、焦点组与获焦优先级、Tab键和方向键走焦顺序、走焦停留规则，以及通过接口主动请求焦点和自定义走焦逻辑，适用于键盘、遥控器等非触控交互场景，帮助提升复杂页面的焦点导航效率。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ajQ3KSQjT9q7IQuwNuLQqA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/yZm7awR2QemEWR71EMR51Q/note_3.0-zh-cn.png)      
       
        
 -         
@@ -73,7 +73,7 @@ tabIndex(index: number): T
      
 自定义组件Tab键走焦能力。当组件未设置tabIndex时，默认按照预设的焦点移动规则进行焦点移动。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/MteFi-bIRO2KBRessbctPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/h4EM2r04SVSv_Q9oFCSrOw/note_3.0-zh-cn.png)       
        
         
 - tabIndex只能够自定义Tab键走焦，若想同时自定义方向键等走焦能力，建议使用[nextFocus](#nextfocus18)。
@@ -125,7 +125,7 @@ defaultFocus(value: boolean): T
      
 设置当前组件是否为当前[层级页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-events-focus-event#基础概念)上的默认焦点。当未设置defaultFocus时，组件默认不为当前层级页面的默认焦点。与[groupDefaultFocus](#groupdefaultfocus9)的区别：defaultFocus作用于层级页面范围，groupDefaultFocus作用于容器获焦范围；两者可同时使用但生效范围不同。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/GJsf1xlaTzmnGGFjoeahMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/2Z5gdpdOTe-XyNI3dnkQBw/note_3.0-zh-cn.png)       
        
 可以设置默认焦点的页面指的是支持页面路由或是弹窗类的容器组件，例如Page、NavDestination、NavBar、PopUp、Dialog等。
       
@@ -287,7 +287,7 @@ focusBox(style: FocusBoxStyle): T
      
 焦点控制模块，用于通过接口主动请求指定组件获焦，适用于需要在代码中主动控制焦点转移的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/a-cAWpE2Qr6I9d1_LjOnpg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/8eiCJhe4St2Gy7mGWWILaA/note_3.0-zh-cn.png)       
        
 直接使用focusControl可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getFocusController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getfocuscontroller12)获取绑定实例的focusControl。
       
@@ -331,7 +331,7 @@ requestFocus(value: string): boolean
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/_ix_jWBxTdOUCdwa99ABXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/TTzJmLnKQoGOZ1HiR8ve1Q/note_3.0-zh-cn.png)       
        
 支持焦点控制的组件：[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)、[TextArea](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textarea)、[Search](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-search)、[Button](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-button)、[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)、[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image)、[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)。焦点事件当前仅支持在真机上显示运行效果。
       
@@ -641,7 +641,7 @@ tabStop走焦规则：
      
 描述走焦时的按键以及获焦组件
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/2JfFOIJzT3iZNSWeXNJ22g/zh-cn_image_0000002821758645.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/36qVXIhfSDO2Slq5qTX-tw/zh-cn_image_0000002806147068.png)
      
 如果当前焦点停留在button2上，按下Tab键将会走焦到Column3，再按下Tab键会循环走焦到button1。
     
@@ -886,23 +886,23 @@ struct FocusableExample {
      
 首次进入时，焦点默认在defaultFocus绑定的TextInput组件上：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/D9RDdPXxQr2XMaYTP9WEgw/zh-cn_image_0000002793038706.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/8KnwdsjbQguoVMVLqxvffw/zh-cn_image_0000002834386829.png)
      
 首次按Tab键，焦点切换到tabIndex(1)的容器上，且自动走焦到内部第一个可获焦组件上：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/U6UyB8E-Ss6RmL6GyL1V6g/zh-cn_image_0000002792878736.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/FbIaIYtiR9KOy7vp2p1JLw/zh-cn_image_0000002805987138.png)
      
 第二次按Tab键，焦点切换到tabIndex(2)的容器上，且自动走焦到其内部的groupDefaultFocus绑定的组件上：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/_qWGnEtmQmObzUJoYMh63g/zh-cn_image_0000002821838643.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/kk1oHACXQUm4uQmTJdv5dA/zh-cn_image_0000002834466823.png)
      
 第三次按Tab键，焦点切换到tabIndex(3)的容器上，且自动走焦到内部配置了defaultFocus的组件上：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Td2x8XXxRGaHcEfqP5b_pQ/zh-cn_image_0000002821758647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/UO7OWETBQTyrOhPxuZ-Idg/zh-cn_image_0000002806147070.png)
      
 点击绑定了focusOnTouch的组件，组件自身获焦，焦点框被清除，再按下Tab键后，显示焦点框：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/lQ_uGhWhSh6keSTbq4UxvQ/zh-cn_image_0000002793038708.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/2CFsXpR8Q4eBOGJ1mfKspw/zh-cn_image_0000002834386831.png)
     
     
      []()[]()     
@@ -985,15 +985,15 @@ struct RequestFocusExample {
      
 申请不存在的组件获焦：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/QqKT-LkPRcqP5gxMFwtQHw/zh-cn_image_0000002792878738.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/trAMYFVzQ_iHC3xyNFuZzQ/zh-cn_image_0000002805987140.png)
      
 申请不可获焦的组件获焦：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/FpVM-wa8RGO8XPZPPlhubA/zh-cn_image_0000002821838645.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/pvudPilOStmwDqRQOaz6OA/zh-cn_image_0000002834466825.png)
      
 申请存在且可获焦的组件获焦：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/hQJKazjHRG2czOGxqQXtDg/zh-cn_image_0000002821758649.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/mpMZjatbTzihRzXCoLIFYw/zh-cn_image_0000002806147072.png)
     
     
      []()[]()     
@@ -1027,7 +1027,7 @@ struct FocusBoxExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/M_pqFciiRhW_9WfGmOWLTQ/zh-cn_image_0000002793038710.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/clL-asHqRtyuqZULtowXiA/zh-cn_image_0000002834386833.gif)
     
     
      []()[]()     
@@ -1168,23 +1168,23 @@ struct FocusableExample {
      
 首次按下Tab键时，焦点转移到容器1中绑定focusScopePriority的组件上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/LbRmlWzqShaAvrGLQVKr8g/zh-cn_image_0000002792878740.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LV04GYU4Q12YzTnhWHGPiQ/zh-cn_image_0000002805987142.png)
      
 继续按下Tab键，焦点转移到容器1下一个组件上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/nTXk1QdGSvGmtPgpz9CVDA/zh-cn_image_0000002821838647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/FjRlQF3yQ1ehSI0kK5usHA/zh-cn_image_0000002834466827.png)
      
 再次按下Tab键，焦点转移到容器1下一个组件上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/SSXxM4klRmS9AUJ-PS6LCQ/zh-cn_image_0000002821758651.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/V_5Hb49ITvq7aOqwdAqG6A/zh-cn_image_0000002806147074.png)
      
 继续按下Tab键，焦点转移到容器2中配置了focusScopePriority的组件上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/n3If8eROTvmfE7rQMP5Mdg/zh-cn_image_0000002793038712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/pn4PaxXaTImBn_tJkwm4Mg/zh-cn_image_0000002834386835.png)
      
 继续按下Tab键，焦点转移到容器1中名为Group1的组件上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/05syqMN5RGiMmTm8PmGpSw/zh-cn_image_0000002792878742.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/A8I-jfTdTCuRFJzajL6M9Q/zh-cn_image_0000002805987144.png)
     
     
      []()[]()     
@@ -1260,23 +1260,23 @@ struct TabStop {
      
 连续按下两次Tab键，焦点转移到button2上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/IcytboBRR3mIiy4_FrC92w/zh-cn_image_0000002821838649.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/1dRbBVdHTwSyVHO0vhohRQ/zh-cn_image_0000002834466829.png)
      
 接着按下Tab键，焦点转移到配置了tabStop的组件。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/RVytbt20SzeT8O9T3ViYdg/zh-cn_image_0000002821758653.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/baC7stGXRoiUro7dNzO6eQ/zh-cn_image_0000002806147076.png)
      
 再按下Enter键，焦点转移至内部button3上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/PjRvD_t6Q1Gm2epjfRH99w/zh-cn_image_0000002793038714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Xc86xZgRRGibfFLdTPnT3A/zh-cn_image_0000002834386837.png)
      
 再按下ESC键，焦点转移到配置了tabStop的组件上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/XZVSeI1xTPGovKmmvSiYOQ/zh-cn_image_0000002821758653.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vtxabDLpTCyvh55ZzI_fMQ/zh-cn_image_0000002806147076.png)
      
 再按下Tab键，焦点循环走焦到button1上。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/9JdvNOggTfOl1T4EhdFRHw/zh-cn_image_0000002792878744.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/jfhnids-TMGJUojKzEpuhA/zh-cn_image_0000002805987146.png)
     
     
      []()[]()     
@@ -1339,4 +1339,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/DfsZLhbBQNaYtGoUtpPcmA/zh-cn_image_0000002821838651.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/_0TKnbnlTI-IfGCX6VNsXg/zh-cn_image_0000002834466833.gif)

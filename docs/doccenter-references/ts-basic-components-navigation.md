@@ -6,7 +6,7 @@
     
 Navigation组件是路由导航的根视图容器，一般作为Page页面的根容器使用，其内部默认包含了标题栏、内容区和工具栏，其中内容区默认首页显示导航内容（Navigation的子组件）或非首页显示（[NavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination)的子组件），首页和非首页通过路由进行切换。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/-unpZ5DKTjKsxUczp3FF1g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/CpFK0i-aTy-btsVqX2i-YQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -111,7 +111,7 @@ Navigation(pathInfos: NavPathStack, homeDestination: HomePathInfo)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Ff8nYFxXRZmvCWOV1Eaaxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/zLy9IzvXTSa8FnIchmDqyA/note_3.0-zh-cn.png)       
        
 如果使用了主页NavDestination，则Navigation有如下变化：
        
@@ -141,7 +141,7 @@ title(value: ResourceStr | CustomBuilder | NavigationCommonTitle | NavigationCus
      
 设置页面标题。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/tJIxFaNKRqSGiXzAH1YZYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/iptan7EFQrqJ9QXpLvMaDw/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -201,7 +201,7 @@ menus(items: Array<NavigationMenuItem> | CustomBuilder, options?: NavigationMenu
      
 设置页面右上角菜单。不设置时不显示菜单项。与[menus](#menus)相比，新增菜单选项。使用Array<[NavigationMenuItem](#navigationmenuitem)> 写法时，竖屏最多支持显示3个图标，横屏最多支持显示5个图标，多余的图标会被放入自动生成的更多图标。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/FU_3UhiEQLuwEcG_6D05aw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/_4TOoZ9TQlKJUZj9M2nZWQ/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -259,7 +259,7 @@ toolbarConfiguration(value: Array<ToolbarItem> | CustomBuilder, options?: Naviga
      
 设置工具栏内容。不设置时不显示工具栏。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/p8cC-0G8S2-x2fb99LYu3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/-mKDx_rFQtCTNeCXPHtgdA/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -559,7 +559,7 @@ backButtonIcon(value: string | PixelMap | Resource | SymbolGlyphModifier)
      
 设置标题栏中返回键图标。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/nwYMdVa2TBeC4ARDmfYgQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/tSBqRaS7Tx2yj9pFbAmgtQ/note_3.0-zh-cn.png)       
        
 不支持通过[SymbolGlyphModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-symbolglyphmodifier#symbolglyphmodifier)对象的[fontSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-symbolglyph#fontsize)属性修改图标大小、[effectStrategy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-symbolglyph#effectstrategy)属性修改动效、[symbolEffect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-symbolglyph#symboleffect12)属性修改动效类型。
       
@@ -587,7 +587,7 @@ backButtonIcon(icon: string | PixelMap | Resource | SymbolGlyphModifier, accessi
      
 设置标题栏中返回键图标和无障碍播报内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/F85IUTPpQwyZlEpRptwPhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/eG0_54t0SGax6fAnmOPN9Q/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
        
@@ -757,7 +757,7 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
      
 控制组件的布局，使其扩展到非安全区域。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/3akFNBB1SQ6vnw5dQhP5lQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/bw0OlVn3R3qL_wA3D3Llyw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -815,7 +815,7 @@ systemBarStyle(style: Optional<SystemBarStyle>)
      
 当Navigation中显示Navigation首页时，设置对应系统状态栏的样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/8BIU2Nc7TKWvIdGSRGyXNQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/NkJ-Ear9Q5mXpSkETtrudA/note_3.0-zh-cn.png)       
        
         
 - 不建议混合使用systemBarStyle属性和window设置状态栏样式的相关接口，例如：[setWindowSystemBarProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowsystembarproperties9)。
@@ -865,7 +865,7 @@ recoverable(recoverable: Optional<boolean>)
      
 配置Navigation是否可恢复。如配置为可恢复，当应用进程异常退出并重新冷启动时，可自动创建该Navigation，并恢复至异常退出时的路由栈。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/hhPZhPYfTuakD88DQSHZJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/CA47aph4TPC2qgwlWkLBLQ/note_3.0-zh-cn.png)       
        
         
 - 使用该接口需要先设置Navigation的通用属性[id](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#id)，否则该接口无效。
@@ -1051,7 +1051,7 @@ enableVisibilityLifecycleWithContentCover(isEnabled: Optional<boolean>)
      
 设置是否启用[NavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination)页面[onHidden](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#onhidden10)、[onShown](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#onshown10)生命周期与全模态的联动触发。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/TUYqNRQvROWnAjSXFLdRRQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Y9pYoF2XQ76dTjhrQodCAg/note_3.0-zh-cn.png)       
        
 从API version 23开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1115,7 +1115,7 @@ subTitle(value: string)
      
 设置页面副标题。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/XeEEjgioReqYkoxb4nLLSA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/cWOk1ueSRpet7nmd45YxFw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[title](#title)替代。
       
@@ -1141,7 +1141,7 @@ toolBar(value: object | CustomBuilder)
      
 设置工具栏内容。不设置时不显示工具栏。items均分底部工具栏，在每个均分内容区布局文本和图标，文本超长时，逐级缩小，缩小之后换行，最后截断。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/h0HzlMPARaK1TcHQ_ehY5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/JdDBv7ROTKujV_aafeGBLQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 10开始废弃，建议使用[toolbarConfiguration](#toolbarconfiguration10)替代。
       
@@ -1257,7 +1257,7 @@ customNavContentTransition(delegate:(from: NavContentInfo, to: NavContentInfo, o
      
 自定义转场动画回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/JRiUqYvTRN-A952GYvrWtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/TfJxH5iaSaSA-eY4CXVGZA/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1311,7 +1311,7 @@ Navigation导航控制器，以栈的数据结构管理Navigation中所有的子
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/YSeHFj0USmWa0GClPCJqzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/cJ8MYSO4QU2C7PYxNk4-vg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1481,7 +1481,7 @@ pushDestination(info: NavPathInfo, animated?: boolean): Promise<void>
      
 将info指定的NavDestination页面信息入栈，使用Promise异步回调返回接口调用结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/aswcSEeZQ32gov8YppNgoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/7k4M_QXKQpCM1BMEYDFABQ/note_3.0-zh-cn.png)       
        
 不建议在[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)中使用栈操作，此时的页面还未构建完成，会导致白屏或跳转失败等问题。
       
@@ -1547,7 +1547,7 @@ pushDestination(info: NavPathInfo, options?: NavigationOptions): Promise<void>
      
 将info指定的NavDestination页面信息入栈，使用Promise异步回调返回接口调用结果，具体根据options中指定不同的[LaunchMode](#launchmode12枚举说明)，来实现不同的行为。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/YqnqOqMuTmOW4o8X5zOscw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/j2dEQbEwQg6plNc25cAlUw/note_3.0-zh-cn.png)       
        
 不建议在[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)中使用栈操作，此时的页面还未构建完成，会导致白屏或跳转失败等问题。
       
@@ -1607,7 +1607,7 @@ pushDestinationByName(name: string, param: Object, animated?: boolean): Promise<
      
 将name指定的NavDestination页面信息入栈，传递的数据为param，使用Promise异步回调返回接口调用结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/xarrPNg0SG6jLOKQSKKYlQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/FtmHPyvnTvam-95_Jp8Hag/note_3.0-zh-cn.png)       
        
 不建议在[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)中使用栈操作，此时的页面还未构建完成，会导致白屏或跳转失败等问题。
       
@@ -1675,7 +1675,7 @@ pushDestinationByName(name: string, param: Object, onPop: import('../api/@ohos.b
      
 将name指定的NavDestination页面信息入栈，传递的数据为param，并且添加用于页面出栈时处理返回结果的onPop回调，使用Promise异步回调返回接口调用结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/zOhlFYdwQMel1MrmSHZAEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/TkBXxZKlRNa4DCoArtPi8w/note_3.0-zh-cn.png)       
        
 不建议在[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)中使用栈操作，此时的页面还未构建完成，会导致白屏或跳转失败等问题。
       
@@ -1999,7 +1999,7 @@ pop(animated?: boolean): NavPathInfo | undefined
      
 弹出路由栈栈顶元素。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/zbYFE3w5TQuciwb7jjuEvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/ohE-yJDtRk2CzEithXavHQ/note_3.0-zh-cn.png)       
        
 连续调用多个导航控制器方法时，中间被pop的页面会被缓存，后续push同名页面时会优先复用该页面，不会走新的页面创建流程。
        
@@ -2065,7 +2065,7 @@ pop(result: Object, animated?: boolean): NavPathInfo | undefined
      
 弹出路由栈栈顶元素，并触发onPop回调传入页面处理结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/n49Vo9rSRr-Dqj1kszaysQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/wSfkaOVrT7S3g9M898YizA/note_3.0-zh-cn.png)       
        
 连续调用多个导航控制器方法时，中间被pop的页面会被缓存，后续push同名页面时会优先复用该页面，不会走新的页面创建流程。
        
@@ -2653,7 +2653,7 @@ setPathStack(pathStack: Array<NavPathInfo>, animated?: boolean): void
      
 将当前路由栈中的路由页面信息数组更新为指定内容，并实现路由转场。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Y8xvduZMR0KgtT2AuOPxAg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/1-0I1_i7QcSHgtW-s4CeLQ/note_3.0-zh-cn.png)       
        
         
 - 开发者可以在原有栈的基础上批量添加或删除页面。批量入栈的页面中，只有可见的页面会触发创建，其他页面虽已入栈但不会立即创建，当这些页面变为可见时，才会触发创建。
@@ -3041,7 +3041,7 @@ updateTransition?(progress: number): void;
      
 更新交互转场动画进度(不可交互动画不支持动画进度设置)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/fDPXzEngTjS5zAYwnG24bA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/f2rgNi2BQmGtar0kKlyCgA/note_3.0-zh-cn.png)       
        
 不建议在[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)中使用栈操作，此时的页面还未构建完成，会导致白屏或跳转失败等问题。
       
@@ -3607,7 +3607,7 @@ Navigation宽度>=600vp且高宽比小于等于1.2时，采用Split模式显示�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oLhMy0zgRI-ZAb4g1KjZcw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/FBK9sXDjSymGb62riP4Dtw/note_3.0-zh-cn.png)       
        
 为了简化表示，可以将组件宽度 - minContentWidth - 分割线宽度 (1px)称为calcNavBarWidth。
       
@@ -3701,7 +3701,7 @@ Navigation宽度>=600vp且高宽比小于等于1.2时，采用Split模式显示�
      
 标题栏滚动模糊效果选项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/cxK9EV5YT1CG485POY3DHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/VDDBqCWKSKioaEBojjqoNg/note_3.0-zh-cn.png)       
        
         
 - 如果同时设置了[NavigationTitleOptions](#navigationtitleoptions11)中的backgroundColor，则滚动模糊效果会被标题栏背景色覆盖。
@@ -3893,7 +3893,7 @@ true：响应悬停态；false：不响应悬停态。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/aUf_hml7SfS20qmRKJvN3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/OoELz5GnT0-ttKirAzJxFQ/note_3.0-zh-cn.png)       
        
 标题栏材质生效的范围是：返回键背板，menu按钮背板，menu的更多弹窗的背板。当应用级系统材质开关配置为disable时，无论systemMaterial设置为何值，标题栏材质效果都不生效，应用级系统材质开关请参考[MaterialState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uimaterial#materialstate)。标题栏系统材质设置不同值的效果：
        
@@ -4373,7 +4373,7 @@ struct NavigationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/4JQZas9eRPmufdDIPCOw8A/zh-cn_image_0000002793038870.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/IrzE4vffT4mDRDO9d_pV8g/zh-cn_image_0000002834386985.png)
     
     
      []()[]()     
@@ -4640,7 +4640,7 @@ export struct PageTwo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/cDD-kfpwTU2XkegUihgakw/zh-cn_image_0000002792878900.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Cm5HK0qMQluA5SAeHnu-mQ/zh-cn_image_0000002805987296.gif)
     
     
      []()[]()     
@@ -5126,7 +5126,7 @@ export class CustomTransition {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Bqj2on6pQeezF7mc29oGmw/zh-cn_image_0000002821838805.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/bhhEBjt0QAGRkulTdaQCsw/zh-cn_image_0000002834466983.gif)
     
     
      []()[]()     
@@ -5419,7 +5419,7 @@ export struct PageTwo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/PPGfbbB2THeKfZnzRqX68A/zh-cn_image_0000002821758803.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/uJmghf2UT0S9AQ_ly69ptA/zh-cn_image_0000002806147230.gif)
     
     
      []()[]()     
@@ -5717,7 +5717,7 @@ export const EFFECT_OPTION_2: BackgroundEffectOptions = {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/AqibeH09SZiAEXZb2voyJg/zh-cn_image_0000002793038872.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/yV38yIzUTGSlotyhPTUGYg/zh-cn_image_0000002834386987.gif)
     
     
      []()[]()     
@@ -5790,7 +5790,7 @@ export function PageOneBuilder(name: string) {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/nqerUbTvTvGFAmH4d77r3Q/zh-cn_image_0000002792878902.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/WsM1xDbuQmCVbqQR8owgMw/zh-cn_image_0000002805987298.gif)
     
     
      []()[]()     
@@ -5911,7 +5911,7 @@ struct NavigationExample2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Jl25TDS_QxSVcD874hwmdw/zh-cn_image_0000002821838807.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/2SNHq8-WTaiBWSDMRFQ-Rw/zh-cn_image_0000002834466985.gif)
     
     
      []()[]()     
@@ -6034,7 +6034,7 @@ struct NavigationExample3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/iHsPc4GxQIe0ybYFNG_Osw/zh-cn_image_0000002821758805.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/F482w_foSj60IxpNVfB3qQ/zh-cn_image_0000002806147232.gif)
     
     
      []()[]()     
@@ -6108,7 +6108,7 @@ struct NavigationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/sLoNpDikTDm6gsOlZEkNXw/zh-cn_image_0000002793038874.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/-YM1T6EVRxqnDhVkW4FB7A/zh-cn_image_0000002834386989.gif)
     
     
      []()[]()     
@@ -6260,7 +6260,7 @@ export class NewParam {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/C99dwBgRQMab24HtQB28ww/zh-cn_image_0000002792878904.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/7XknmQEeRrWMU_UNvir1NQ/zh-cn_image_0000002805987300.gif)
     
     
      []()[]()     
@@ -6413,7 +6413,7 @@ export struct NavigationMenu {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/tvIr8yv6TXO1BcgMHds6hQ/zh-cn_image_0000002821838809.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/cObvUqXyR9esSPCC9BPHLg/zh-cn_image_0000002834466987.gif)
     
     
      []()[]()     
@@ -6664,7 +6664,7 @@ export class SubTitleTextModifier extends TextModifier {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/5Z-uxYlqSkKtE84go_825w/zh-cn_image_0000002821758807.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/X-KDrI4UQHGe-FuLQIMvJw/zh-cn_image_0000002806147234.gif)
     
     
      []()[]()     
@@ -6914,7 +6914,7 @@ export class CustomTransition {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/klR0FStgSwOd72BBj0AajA/zh-cn_image_0000002793038876.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/flLcyKmTQne8oKedPBDYrQ/zh-cn_image_0000002834386991.gif)
     
     
      []()[]()     
@@ -7052,7 +7052,7 @@ struct NavigationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/prcaYBq0TEymtidvP9a9cw/zh-cn_image_0000002792878906.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/eYiyF6rhSL--zTWOHFZ63g/zh-cn_image_0000002805987302.gif)
     
     
      []()[]()     
@@ -7125,7 +7125,7 @@ struct NavigationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/ERv6geVKRQay0Vc65Ud7IQ/zh-cn_image_0000002821838811.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/062SH3mZQe2IlMVlqvZJuA/zh-cn_image_0000002834466989.gif)
     
     
      []()[]()     
@@ -7214,7 +7214,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/s5JuU1O2SBiIVhomvKOfLQ/zh-cn_image_0000002821758809.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/LMH-bdfCTsCKpt-ZYd9hnQ/zh-cn_image_0000002806147236.gif)
     
     
      []()[]()     
@@ -7486,7 +7486,7 @@ export struct PageTwo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/7d0hBgZjT6erk10SUKihZQ/zh-cn_image_0000002793038878.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/YPhfuXEaRKm2E83_LtaPGQ/zh-cn_image_0000002834386993.gif)
     
     
      []()[]()     
@@ -7647,7 +7647,7 @@ export struct NavigationMenu {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/MjcI8HYiQkK5YaDtjmL8hQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/1axgos3TT4G5BT0NTMwT6A/note_3.0-zh-cn.png)       
        
 为模拟进程异常退出并重新冷启动，可执行以下步骤：
        
@@ -7675,7 +7675,7 @@ export struct NavigationMenu {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/GVkGvy9PRNee8QJPsaPbPg/zh-cn_image_0000002792878908.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/C1t5oY0eRrOGjh9gZD_PEg/zh-cn_image_0000002805987304.gif)
     
     
      []()[]()     
@@ -7747,7 +7747,7 @@ struct NavigationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/J60mGqjtQTago6uCgWTIMw/zh-cn_image_0000002821838813.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/dHj4B_CZTWu1OA_CV54dAg/zh-cn_image_0000002834466991.gif)
     
     
      []()[]()     
@@ -7889,7 +7889,7 @@ struct NavigationTitleMaterialDemo {
      
 该示例配图为高算力设备强档效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/K0LF3KNhSUaqGoc3VBUBSg/zh-cn_image_0000002821758811.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/6gHPRLM1Se6YzOuH33onsg/zh-cn_image_0000002806147238.gif)
     
     
      []()[]()     
@@ -7997,4 +7997,4 @@ struct NavigationConfig {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Vyp1T4EaS8ucJ7ff3F4LIg/zh-cn_image_0000002793038880.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/zomgCKpxTLeB7UKIg9MDKw/zh-cn_image_0000002834386995.gif)

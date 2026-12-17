@@ -6,7 +6,7 @@
 
 设置组件由缩放大小或位移变化引起的运动过程中的运动模糊效果。需要与动画的[AnimateParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-explicit-animation#animateparam对象说明)的onFinish参数配合使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/JlV4gSerTrumF6W6nzi_MA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Cb-nUZq-QuulQkMNDHbazA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -27,7 +27,7 @@ motionBlur(value: MotionBlurOptions): T
  
 在当前组件由缩放大小或位移变化引起的运动过程中，增加运动模糊效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/tXQubiKSS4SqvQFp_Chb6g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/oeLlQ_0_T8CX2upTZat3ig/note_3.0-zh-cn.png) 
  
 
 - 
@@ -89,7 +89,7 @@ motionBlur(motionBlur: Optional<MotionBlurOptions>): T
  
 在当前组件由缩放大小或位移变化引起的运动过程中，增加运动模糊效果。与[motionBlur](#motionblur)相比，motionBlur参数新增了对undefined类型的支持。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/xJBCdVBST8GmY8sO93wZfQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/mcQ5MlnwRDe0aMJjGySR8A/note_3.0-zh-cn.png) 
  
 
 - 
@@ -241,4 +241,4 @@ struct MotionBlurTest {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/JGXeF2hDRsC1EV_vXugWlg/zh-cn_image_0000002821758643.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/L84PcQlDSC6ScPJCEQfmIg/zh-cn_image_0000002806147066.gif)

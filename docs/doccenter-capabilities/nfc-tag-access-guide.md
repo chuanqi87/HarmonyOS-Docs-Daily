@@ -147,7 +147,7 @@ NDEF格式Tag定制
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/8Q2Xw6bhQaOb_B_x4zdjTw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/SEcwEDd7TZiTye9O16omPg/caution_3.0-zh-cn.png)       
        
         
 - 从API version 9之后的应用开发新增支持[Stage模型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ability-terminology#stage模型)，作为目前主推并长期演进的模型。
@@ -262,6 +262,7 @@ async function readerModeCb(error: BusinessError, tagInfo: tag.TagInfo) {
 
     // 使用IsoDep技术连接到NFC标签
     try {
+      // connect是同步接口存在耗时，实际调用时请按需处理
       isoDep.connect();
     } catch (error) {
       hilog.error(0x0000, 'testTag', 'readerModeCb isoDep.connect() error = %{public}s', JSON.stringify(error));
@@ -295,7 +296,7 @@ export default class EntryAbility extends UIAbility {
     hilog.info(0x0000, 'testTag', '%{public}s', 'Ability onCreate');
 
     // 判断设备是否支持NFC能力
-    if (!canIUse("SystemCapability.Communication.NFC.Core")) {
+    if (!canIUse("SystemCapability.Communication.NFC.Tag")) {
       hilog.error(0x0000, 'testTag', 'NFC System Capability not supported.');
       return;
     }
@@ -358,7 +359,7 @@ export default class EntryAbility extends UIAbility {
      
 应用程序需要支持后台读卡时，需要在应用的属性配置文件中，声明与NFC相关的属性值。比如，在module.json5文件中，声明下面属性值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/AmTlHfc_SJOtSrGaTrSVCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/K_vtDS67Tk6wqZeEFNH0eA/note_3.0-zh-cn.png)       
        
         
 - 声明"actions"字段的内容填写，必须包含"ohos.nfc.tag.action.TAG_FOUND"，不能更改。
@@ -472,6 +473,7 @@ export default class EntryAbility extends UIAbility {
 
     // 使用IsoDep技术连接到NFC标签
     try {
+      // connect是同步接口存在耗时，实际调用时请按需处理
       isoDep.connect();
     } catch (error) {
       hilog.error(0x0000, 'testTag', 'isoDep.connect() error = %{public}s', JSON.stringify(error));
@@ -513,7 +515,7 @@ NFC标签定制
 - 根据应用业务逻辑的需要，标签内的第一个Record可以放入一个URI类型的数据（可选）。如果存在URI类型的Record，NFC拉起应用时会以want.uri格式传递给应用，此时应用可以通过识别URI来跳转到指定页面。
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/aYT_umMyT327Cpup2BvNXQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/uB2Uf4OmQLWwlynx4PJaFg/note_3.0-zh-cn.png)         
          
 若应用拉起时需要URI数据，第一个Record必须为URI类型。
         

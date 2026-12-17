@@ -10,15 +10,15 @@
     
 图1 示例效果图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/dtCMTl85SjCFIBfOh3-Gjg/zh-cn_image_0000002792876196.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/FoGqK-VGRIGwgOvD0u2Cmw/zh-cn_image_0000002834384265.gif)
     
 本示例中，ArkTS的基本组成如下所示。
     
 图2 ArkTS的基本组成
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/N8uz3r2FS1-05KMiicP1Jg/zh-cn_image_0000002821836101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/YaTVDVuVSSKEgRFZ53U9qA/zh-cn_image_0000002805984574.png)
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/3a0E7SgjRhauq8YR3bSUIA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/4I6z4Od6R9WYhiGFvncZCQ/note_3.0-zh-cn.png)      
       
 自定义变量不能与基础通用属性/事件名重复。
      

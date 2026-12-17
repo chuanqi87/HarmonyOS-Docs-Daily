@@ -47,7 +47,7 @@ Cython==0.29.35
 pymoo==0.3.2
 pathlib
 mpi4py==3.1.4
-sklearn
+scikit-learn
 opencv-python
 matplotlib
 numpy==1.23.5
@@ -59,7 +59,7 @@ Pillow==7.1.2
   
 请使用pip或者conda安装上述依赖。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/iNIL8FPXTt6sXZeM4nyR5A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/w3Q6bO7-Q7O5UtvXNQo5zQ/note_3.0-zh-cn.png) 
   
 如果仅需要在单机单卡运行工具，可跳过后续步骤。如需要单机多卡环境运行，请继续完成如下步骤。
   
@@ -101,7 +101,7 @@ horovodrun -np 4 -H localhost:4 python3 tensorflow_mnist.py
 - 
 在user_module.py中定义数据集函数，并在该函数中接收scen.yaml传入的数据集路径。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/UncjrpMCSCip-7MhSxlVmA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/5dlx2nLqQ-aCi0AqlOdQlg/note_3.0-zh-cn.png) 
  
 TensorFlow版本中函数名为build_dataset_search，PyTorch版本中函数名为dataset_define。
   
@@ -175,7 +175,7 @@ scenario:
  
  | name  | string  | NASEA  | 是  | 策略名。 
  
- | framework  | string  | TensorFlow、PyTorch  | 是  | 训练框架 
+ | framework  | string  | TensorFlow、PyTorch  | 是  | 训练框架。 
  
  | batch_size  | int  | N/A  | 是  | 数据集的batch_size。 
  
@@ -247,7 +247,7 @@ scenario:
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/1r_228H9RZGxsYegZfufKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/IDL3v-PMQ_SaGRh7Zx4nuw/note_3.0-zh-cn.png) 
  
 [1] 优化器类型支持SGD，Momentum和Adam三种优化器类型。
   
@@ -275,7 +275,7 @@ Adam优化器，支持betas、learning_rate参数，betas的形式为list，list
 
 网络结构搜索基于TensorFlow框架进行训练，开发者需要按照如下的接口定义配置模型训练文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/lKYet92vSVyWlAm3FB7UYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/RsDcT_2VQZianfbcvVj9Hw/note_3.0-zh-cn.png) 
  
 仅支持tf.keras实现。
   
@@ -367,7 +367,7 @@ global_step：TensorFlow的global step。
   
  
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/r-teJZ73QGGtIdmE5IzJpw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/nNmgcKjOSfC5icakpQ8VTg/note_3.0-zh-cn.png) 
  
 推荐将学习率的初始值设为常数。
   
@@ -587,7 +587,7 @@ logits：前向推理的结果。
 
 TensorFlow开发者执行python3 tools_dopt/dopt_tf_py3/dopt_so.py -c scen.yaml，即开启搜索训练；PyTorch开发者执行python3 tools_dopt/dopt_pytorch_py3/dopt_so.py -c scen.yaml。针对每种场景都有对应的demo目录入口，详见[TensorFlow NASEA网络结构搜索Demo](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-examples#tensorflow-nasea网络结构搜索demo)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/bvGmUYT3RWuFWOSPcpNJXA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/-A7oR4spQ3C9FBQwQTWZCw/note_3.0-zh-cn.png) 
  
 在执行上述命令时，工具将在当前目录下查找user_module.py文件。
   
@@ -603,19 +603,19 @@ TensorFlow开发者执行python3 tools_dopt/dopt_tf_py3/dopt_so.py -c scen.yaml�
 - 
 loss-模型精度损失loss曲线
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ZaEMB-W2SXyWVMorDSKfLg/zh-cn_image_0000002821758285.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/08okDXWGRseG2LZd1fwncg/zh-cn_image_0000002834386467.png)
   
 
 - 
 lr-学习率变化曲线
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/G2_aS5-KQeWvly9dGOsA2A/zh-cn_image_0000002793038348.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Q9oMTuvyT8y8E204CQc69Q/zh-cn_image_0000002805986776.png)
   
 
 - 
 pareto-帕累托前沿图
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/UaOArVjbStymGXaQLeM41g/zh-cn_image_0000002792878378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/vbWeYhjcR06FfH6Nla9AtQ/zh-cn_image_0000002834466459.png)
   
 
  
@@ -629,7 +629,7 @@ pareto-帕累托前沿图
 
 搜索结束后，工具会自动将pareto图中模型结构保存在results目录，生成多个model_arch_result_$NUM.py文件。其中$NUM文件编号与pareto图上的编号一致，头部有model_param_size和accuracy，开发者可根据TensorBoard中的pareto图或者这两个参数选择合适的网络结构，例如TensorFlow版本的搜索结果（PyTorch版本的搜索结果只是实现框架不同，不再赘述）如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/I_rj5b01R2CcvLtSkfuZRQ/zh-cn_image_0000002821838285.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/TtX_tW0HTNGu9zAzO8akUQ/zh-cn_image_0000002806146706.png)
  
 开发者选定合适的模型结构文件，可以拷贝到results的上一级目录，并执行模型结构文件。
  
@@ -639,4 +639,4 @@ python3 model_arch_result_$NUM.py
  
 执行结束后，当前目录下会生成模型的pb文件和TensorBoard日志文件，开发者可通过TensorBoard查看模型的图结构。如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/XTU4rGSnS62eRZRzx-qcBg/zh-cn_image_0000002821758287.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/6rl7WGhCRdmRx32m4bQ-pw/zh-cn_image_0000002834386469.png)

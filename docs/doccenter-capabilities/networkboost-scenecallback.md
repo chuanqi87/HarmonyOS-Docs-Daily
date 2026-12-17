@@ -33,7 +33,7 @@
 -        
 导入Network Boost Kit模块。
        
-```typescript
+```TypeScript
 import { netQuality } from '@kit.NetworkBoostKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -42,7 +42,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 通过订阅的方式监听网络场景识别信息。
        
-```typescript
+```TypeScript
 try {
   netQuality.on('netSceneChange', (list: Array<netQuality.NetworkScene>) => {
     if (list.length > 0) {
@@ -60,8 +60,10 @@ try {
       });
     }
   });
+  // ...
 } catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```
       
@@ -69,10 +71,12 @@ try {
 -        
 当应用业务流程结束，取消订阅监听网络场景识别信息。
        
-```typescript
+```TypeScript
 try {
   netQuality.off('netSceneChange');
+  // ...
 } catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```

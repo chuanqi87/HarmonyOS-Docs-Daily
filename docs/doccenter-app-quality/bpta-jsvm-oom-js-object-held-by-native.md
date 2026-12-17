@@ -9,23 +9,23 @@ JSVM-API允许开发者通过创建引用、作用域等方式管理JS对象的�
 本文将介绍以下内容：
  
 
-- [根因描述](#section195923221756)
+- [根因描述](#根因描述)
 
-- [问题分析思路](#section757914312136)
+- [问题分析思路](#问题分析思路)
 
-- [关键字](#section561510114274)
+- [关键字](#关键字)
 
-- [案例一：JS对象引用未删除导致内存泄漏](#section915417229281)
+- [案例一：JS对象引用未删除导致内存泄漏](#案例一js对象引用未删除导致内存泄漏)
 
-- [案例二：未正确管理引用计数导致内存泄漏](#section10364014102813)
+- [案例二：未正确管理引用计数导致内存泄漏](#案例二未正确管理引用计数导致内存泄漏)
 
-- [案例三：大对象生命周期超出实际业务需要导致内存泄漏](#section18426258154718)
+- [案例三：大对象生命周期超出实际业务需要导致内存泄漏](#案例三大对象生命周期超出实际业务需要导致内存泄漏)
 
-- [案例四：未关闭Handle Scope导致内存泄漏](#section96598594204)
+- [案例四：未关闭Handle Scope导致内存泄漏](#案例四未关闭handle-scope导致内存泄漏)
 
-- [案例五：未销毁env导致内存泄漏](#section19604474275)
+- [案例五：未销毁env导致内存泄漏](#案例五未销毁env导致内存泄漏)
 
- 
+  
 []()[]()
 #### 根因描述
 
@@ -43,7 +43,7 @@ JSVM-API允许Native侧通过接口持有JS对象或其引用，辅助业务逻�
 - 未销毁env导致内存泄漏：[OH_JSVM_CreateEnv()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_createenv)、[OH_JSVM_DestroyEnv()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_destroyenv)可以管理用于执行JS代码的上下文结构（简称env），env中会存放生命周期较长的对象，包含虚拟机本身的各种方法，以及JS源码创建的Global对象。当env中包含大量Global对象，且未销毁时，会引发OOM。
 
  
- 
+  
 []()[]()
 #### 问题分析思路
 
@@ -55,7 +55,7 @@ JSVM-API允许Native侧通过接口持有JS对象或其引用，辅助业务逻�
 - 开发者可结合源码，逐对象分析内存占用的合理性，找到引发OOM的对象。
 
  
- 
+  
 []()[]()
 #### 关键字
 
@@ -71,13 +71,13 @@ JSVM-API允许Native侧通过接口持有JS对象或其引用，辅助业务逻�
 - global_object：JSVM-API创建的env下包含的Global对象，在生成Heap Snapshot时归入global_object。
 
  
- 
+  
 []()[]()
 #### 案例一：JS对象引用未删除导致内存泄漏
 
 以下为负向用例，用于说明JS对象引用使用完成后未删除导致的内存泄漏。该用例首先调用[OH_JSVM_CreateArray()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_createarray)在当前作用域创建数组对象，随后调用OH_JSVM_CreateReference()创建数组对象的引用，并注释掉了对OH_JSVM_DeleteReference()的调用，最后调用OH_JSVM_CloseHandleScope()关闭当前作用域。由于对象引用未被删除，其引用的数组对象也无法随作用域关闭而回收，最终导致内存泄漏。
  
-```javascript
+```cpp
 static int32_t TestJsvmReference()
 {
     OH_LOG_INFO(LOG_APP, "TestJsvmReference");
@@ -145,47 +145,45 @@ static napi_value RunTestJsvmReference([[maybe_unused]] napi_env env, [[maybe_un
 }
 ```
  
- 
 [HeapMgmtTest()](https://gitcode.com/HarmonyOS_Samples/BestPracticeSnippets/blob/master/Jsvm/entry/src/main/cpp/napi_init.cpp#L78-L110)函数封装了[OH_JSVM_TakeHeapSnapshot()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_takeheapsnapshot)的调用细节。作用域关闭后，调用HeapMgmtTest()函数导出堆内存快照，开发者可通过分析该快照了解对象引用在堆内存快照上的特征，以辅助分析类似问题场景。
  
+  
 []()[]()
 #### [h2]分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#section08171224103515)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#堆内存快照)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
  
 1. 打开Chrome浏览器，按F12打开DevTools。
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/3WtyEnqVSv-GzZHZKPmq3A/zh-cn_image_0000002677658546.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/xEToeseeSH6MoRETW8il6g/zh-cn_image_0000002807782888.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见68%的内存分布在Array对象中，Array中包含大量字符串元素，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/mjkewvVKTk2qs9h57hhXgg/zh-cn_image_0000002707458407.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/GxcF6PqXRQa444_YivrFuA/zh-cn_image_0000002835662889.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/06XkuaP-QKmYMnOhafy-YQ/zh-cn_image_0000002677818396.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/46a-XV4RQeiiYlJwu4xHog/zh-cn_image_0000002835942891.png)
  
 可见大量内存被Global handles引用，这是Native侧对JS对象的引用。
  
- 
 5. 结合内存快照中给出的对象类型以及其他信息，找到OH_JSVM_CreateReference()调用点，并梳理其对应的OH_JSVM_DeleteReference()是否正确执行。
  
+  
 []()[]()
 #### [h2]预防建议
 
 引用的管理与Native代码结合，注意引用创建、删除是否成对出现。
  
- 
+  
 []()[]()
 #### 案例二：未正确管理引用计数导致内存泄漏
 
 以下为负向用例，用于说明未正确管理引用计数导致的内存泄漏。该用例依次调用OH_JSVM_CreateArray()创建数组对象、OH_JSVM_CreateReference()创建数组对象引用、两次OH_JSVM_ReferenceRef()将引用计数增加2、一次OH_JSVM_ReferenceUnref()将引用计数减少1。由于引用计数与创建引用的初始值时不一致，OH_JSVM_DeleteReference()未被调用，导致内存泄漏。
  
-```javascript
+```cpp
 static int32_t TestJsvmReferenceRef()
 {
     OH_LOG_INFO(LOG_APP, "TestJsvmReferenceRef");
@@ -261,47 +259,45 @@ static napi_value RunTestJsvmReferenceRef([[maybe_unused]] napi_env env, [[maybe
 }
 ```
  
- 
 HeapMgmtTest()函数封装了OH_JSVM_TakeHeapSnapshot()的调用细节。在作用域关闭后，调用HeapMgmtTest()函数导出堆内存快照，开发者可通过分析该快照了解对象引用在堆内存快照中的特征，以辅助分析类似问题。
  
+  
 []()[]()
 #### [h2]分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#section08171224103515)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#堆内存快照)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
  
 1. 打开Chrome浏览器，按F12打开DevTools。
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9wflzUtvRvKhaTpyuPq4Ow/zh-cn_image_0000002707578257.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/u8T3lv3NRj6-NRoWxpRX0A/zh-cn_image_0000002807782888.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见68%的内存分布在Array对象中，Array中包含大量的字符串元素，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/W9SIJ4-UQiecmlHwR9_mNA/zh-cn_image_0000002677658548.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/j-UWno27TgKbbizXHoVyDg/zh-cn_image_0000002807502898.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Am-2vTNBTB6FfRqVoLFi4A/zh-cn_image_0000002707458409.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/BFunJfDyRqGUxXCyT0j-hQ/zh-cn_image_0000002807782890.png)
  
 可见大量内存被Global handles引用，通常情况下这是Native侧对JS对象的引用。
  
 5. 结合内存快照中给出的对象类型以及其他信息，走读代码，找到OH_JSVM_CreateReference()对应的JSVM_Ref对象，在业务代码上下文中梳理对该JSVM_Ref对象引用计数的管理，即OH_JSVM_ReferenceRef()、OH_JSVM_ReferenceUnref()是否成对出现。
  
- 
+  
 []()[]()
 #### [h2]预防建议
 
 引用管理在Native侧代码应用较多，需注意引用的创建与删除及引用计数的管理逻辑，在多线程场景下需注意数据竞争导致引用计数出现非预期的情况。
  
- 
+  
 []()[]()
 #### 案例三：大对象生命周期超出实际业务需要导致内存泄漏
 
 以下为负向用例，用于说明大对象生命周期超出业务需求导致的内存泄漏。该用例调用OH_JSVM_OpenHandleScope()构建管理JS对象的作用域，随后使用花括号构建C++作用域，在C++作用域内调用OH_JSVM_CreateArray()创建数组对象。由于C++语法限制，该数组对象仅在花括号内可用，但其生命周期与管理JS对象的作用域一致。因此，在右花括号至OH_JSVM_CloseHandleScope()接口调用之间，数组对象占用的内存即为泄漏。该用例借助花括号语法凸显问题关键，在实际业务场景中，开发者应注意大对象生命周期管理，尽可能早地释放大对象。
  
-```javascript
+```cpp
 static int32_t TestJsvmHandleScopeEscape()
 {
     OH_LOG_INFO(LOG_APP, "TestJsvmHandleScopeEscape");
@@ -366,47 +362,45 @@ static napi_value RunTestJsvmHandleScopeEscape([[maybe_unused]] napi_env env, [[
 }
 ```
  
- 
 HeapMgmtTest()函数封装了OH_JSVM_TakeHeapSnapshot()的调用细节。在右花括号至OH_JSVM_CloseHandleScope()接口调用之间，调用HeapMgmtTest()函数导出堆内存快照，开发者可分析该快照，了解作用域中JS对象在堆内存快照中的特征，以辅助分析相关问题场景。
  
+  
 []()[]()
 #### [h2]分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#section08171224103515)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#堆内存快照)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
  
 1. 打开Chrome浏览器，按下F12打开DevTools。
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/w7WkGO0-RtSsbHb42HYHQw/zh-cn_image_0000002677818398.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/awUOTtX8TF2yp_PVitQqxQ/zh-cn_image_0000002807782888.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见66%的内存分布在(string)类对象中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7ZJpbg14SSaFhzE3DzKaOg/zh-cn_image_0000002707578259.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/5LP1mT8MRLuUJWOPUtq95w/zh-cn_image_0000002835662891.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直到无法进一步拆解，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Z3ubxeQTSs615fqd-9lkHA/zh-cn_image_0000002677658550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/RtH3ELbgR0Sl0mlszbHNAg/zh-cn_image_0000002835942893.png)
  
 可见大部分内存被Handle scopes引用，这是创建在作用域内的JS对象。
  
- 
 5. 结合内存快照中给出的对象类型以及其他信息，走读代码，结合业务上下文，找到该大对象创建的位置。
  
+  
 []()[]()
 #### [h2]预防建议
 
 大对象在符合业务需求的前提下应尽可能早地释放。
  
- 
+  
 []()[]()
 #### 案例四：未关闭Handle Scope导致内存泄漏
 
 以下为负向用例，用于说明未关闭Handle Scope导致的内存泄漏。该用例两次调用OH_JSVM_OpenHandleScope()构建出内外两层Handle Scope，并在内层Handle Scope中调用OH_JSVM_CreateArray()创建数组对象。该用例注释了内层Handle Scope的OH_JSVM_CloseHandleScope()调用，导致数组对象的生命周期从注释处延长到下一个OH_JSVM_CloseHandleScope()调用之前。在此期间，数组对象所占据的内存属于泄漏。
  
-```javascript
+```cpp
 static int32_t TestJsvmUnUseCloseHandleScope()
 {
     OH_LOG_INFO(LOG_APP, "TestJsvmUnUseCloseHandleScope");
@@ -472,47 +466,45 @@ static napi_value RunTestJsvmUnUseCloseHandleScope([[maybe_unused]] napi_env env
 }
 ```
  
- 
 HeapMgmtTest()函数封装了OH_JSVM_TakeHeapSnapshot()的调用细节。在右花括号到OH_JSVM_CloseHandleScope()接口调用之间，调用HeapMgmtTest()函数导出堆内存快照，开发者可通过分析该快照了解JS对象作用域中的对象在堆内存快照上的特征，以辅助分析类似问题场景。
  
+  
 []()[]()
 #### [h2]分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#section08171224103515)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#堆内存快照)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
  
 1. 打开Chrome浏览器，按下F12打开DevTools。
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/WlLBeT2ARGuG_zVBflNsmg/zh-cn_image_0000002707458411.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/G0vsZAEFQW6xC87XKsPlmw/zh-cn_image_0000002807782888.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见66%的内存分布在(string)类对象中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/NS0SSiOzQ1OpIcuqYm8reQ/zh-cn_image_0000002677818400.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/AClf786xTdChRwDqvIJKoA/zh-cn_image_0000002807502900.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/HLEn40mZSkC1tlwALLZ2ZA/zh-cn_image_0000002707578261.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/GTRlzPzsQYaM7pX0pfgU_Q/zh-cn_image_0000002807782892.png)
  
 可见大量内存被Handle scopes引用，这些是创建在作用域内的JS对象。
  
- 
 5. 结合内存快照中给出的对象类型以及其他信息，走读代码，结合业务上下文，找到这个大对象创建的位置，并检查对象所在作用域的OH_JSVM_OpenHandleScope()、OH_JSVM_CloseHandleScope()是否成对出现，OH_JSVM_CloseHandleScope()是否有被执行。
  
+  
 []()[]()
 #### [h2]预防建议
 
 要确保OH_JSVM_OpenHandleScope()、OH_JSVM_CloseHandleScope()成对出现，正确管理Handle Scope。
  
- 
+  
 []()[]()
 #### 案例五：未销毁env导致内存泄漏
 
 以下为负向用例，用于说明未销毁env导致的内存泄漏。该用例调用JSVM-API构建JS代码执行环境，随后执行JS代码创建全局对象largeArray。JS代码执行完毕后调用JSVM-API销毁JS代码执行环境，在销毁环境的过程中，注释OH_JSVM_DestroyEnv()调用，env被保留。因此，挂载在env中的全局变量也不会被回收，导致内存泄漏。
  
-```javascript
+```cpp
 const char *SRC_CALL_NATIVE_UN_USE_DESTROY_ENV = R"JS(
     var largeArray = new Array(1024 * 1024 * 20).fill(0);
 )JS";
@@ -574,35 +566,33 @@ static napi_value RunTestJsvmUnUseDestroyEnv([[maybe_unused]] napi_env env, [[ma
 }
 ```
  
- 
 HeapMgmtTest()函数封装了OH_JSVM_TakeHeapSnapshot()的调用细节。在OH_JSVM_DestroyEnv()注释点到[OH_JSVM_CloseVMScope()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_closevmscope)接口调用之间，调用HeapMgmtTest()函数导出堆内存快照，开发者可通过分析该快照，了解JS全局对象在堆内存快照上的特征，以辅助分析类似问题场景。
  
+  
 []()[]()
 #### [h2]分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#section08171224103515)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#堆内存快照)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
  
 1. 打开Chrome浏览器，按下F12打开DevTools。
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/PIMCzolWR2SnvFIlm4W3sg/zh-cn_image_0000002677658552.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/89O5ZpBmTMqMRxSKnIUTIg/zh-cn_image_0000002807782888.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见100%的内存分布在global_object中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/zuvGPWtsQQ-YG80Z75mW_Q/zh-cn_image_0000002707458413.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/eLLJR8iDReyfp3k2Xn9_Wg/zh-cn_image_0000002835662893.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CWX4zkPdQpuyLBj5uGPOVQ/zh-cn_image_0000002677818402.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bxVH0t8oQ7KUcxTQU3_Szg/zh-cn_image_0000002835942895.png)
  
 可见大量内存被global_object引用，内存占用集中在全局对象。
  
- 
 5. 结合内存快照中给出的对象类型以及其他信息，走读代码，找到这个全局对象对应的上下文环境，检查OH_JSVM_CreateEnv()、OH_JSVM_DestroyEnv()是否成对出现，OH_JSVM_DestroyEnv()是否有被执行。
  
+  
 []()[]()
 #### [h2]预防建议
 

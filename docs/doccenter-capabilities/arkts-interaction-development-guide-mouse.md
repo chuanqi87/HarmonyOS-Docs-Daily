@@ -4,11 +4,11 @@
 # 支持鼠标输入事件
    
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/4psedW97Sui5jrekLf9iFA/zh-cn_image_0000002821836727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/v_aVk9DKS0avWWjB53shVg/zh-cn_image_0000002805985200.png)
     
 鼠标设备是PC/2in1、Tablet类型设备必不可少的输入设备，其特点是可以通过按键达成点击或滑动操作，也可以通过滚轮触发滑动，另外还有一些按键，这些分别通过[MouseEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-mouse-key#mouseevent对象说明)及[AxisEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-axis#axisevent)上报给应用。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/bVmKj-x9TQSOE3f1A1HmFw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/x4yN0I7jSJmSvdHCc8Bcug/note_3.0-zh-cn.png)      
       
 所有单指可响应的触摸事件/手势事件，均可通过鼠标左键来操作和响应。
       
@@ -39,7 +39,7 @@ onMouse(event: (event?: MouseEvent) => void)
      
 开发者可以通过回调中的MouseEvent对象获取触发事件的坐标（displayX/displayY/windowX/windowY/x/y）、按键（[MouseButton](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-appendix-enums#mousebutton8)）、行为（[MouseAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-appendix-enums#mouseaction8)）、时间戳（[BaseEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click#baseevent8)的timestamp属性）、交互组件的区域（[EventTarget](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click#eventtarget8)）、事件来源（[SourceType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-gesture-settings#sourcetype枚举说明8)）等。MouseEvent的回调函数stopPropagation用于设置当前事件是否阻止冒泡。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/Oy_oCOWbR6a1lO3BOtj6Mg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/_bq-yfizSXaO85E9TvEzvw/note_3.0-zh-cn.png)       
        
 按键（MouseButton）的值：Left/Right/Middle/Back/Forward均对应鼠标上的实体按键，当这些按键被按下或松开时触发这些按键的事件。None表示没有鼠标按键按下或松开的状态下，仅移动鼠标所触发的事件。
       
@@ -112,7 +112,7 @@ struct MouseMove {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/jsRHv9gsQlKP1jyrD-spog/zh-cn_image_0000002821756729.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/l_O5S7nPQpC1Dut3w1onSg/zh-cn_image_0000002834464887.gif)
      
 如果需要阻止鼠标事件冒泡，可以通过调用stopPropagation方法进行设置。
      
@@ -168,7 +168,7 @@ struct StopPropagation {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/OwQ3g_WJTOKDGQmH0Jsxlw/zh-cn_image_0000002793036792.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/FasaTD7PRTK6JRH3To2b7A/zh-cn_image_0000002806145138.gif)
      
 在子组件（Button）的onMouse中，通过回调参数event调用stopPropagation回调方法（如上）即可阻止Button子组件的鼠标事件冒泡到父组件Column上。
     
@@ -218,7 +218,7 @@ struct OnHover {
      
 当鼠标从Button内移动到Button外的瞬间，回调响应，isHover值等于false，又将组件变成了初始的样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/K7Wyg84mQY-EFha9fjbusg/zh-cn_image_0000002792876824.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/mAy5JP_8QkKOKqRzMNmQkg/zh-cn_image_0000002834384895.gif)
     
     
      []()[]()     
@@ -360,7 +360,7 @@ struct ListExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/UkFPsY2VSJq8jS8B5aSFlw/zh-cn_image_0000002821836729.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/5S_x5hLqQ_KnJpny_0ep5Q/zh-cn_image_0000002805985202.gif)
     
     
      []()[]()     
@@ -384,7 +384,7 @@ struct ListExample {
      
 如果使用[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)，对于滚轮的响应，此时向前滚动，offsetY的上报数值为正，向后滚动，offsetY的上报数值为负。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/UhMEkE_ZT9SWhAMvI33rHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/IWp4LmicRSKbIoXhOpkknQ/note_3.0-zh-cn.png)       
        
         
 - 滚轮产生的纵向轴值，一般情况下只能触发纵向滚动手势，无法触发横向滚动。
@@ -517,7 +517,7 @@ struct MouseWheel {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/RkO13l2fTEe8_WH97Ct-lA/zh-cn_image_0000002821756731.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/UMDh4YK7QqOT8IveWHRo6A/zh-cn_image_0000002834464889.gif)
     
     
      []()[]()     
@@ -531,7 +531,7 @@ struct MouseWheel {
      
 在应用的entry/src/main/resources/base/profile目录下创建配置文件easy_go.json（示例文件名，可自行命名）。在[module.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)配置文件中添加easyGo字段，并指向引用的easy_go.json配置文件。easy_go.json是一个标准的Object类型JSON文件，整体结构分为两层。第一层配置[鼠标事件转换生效的设备类型](#配置鼠标左键或轴事件转触摸)；第二层可在对应设备类型下配置[鼠标左键或轴事件转触摸](#配置鼠标左键或轴事件转触摸)、[鼠标右键转长按](#配置鼠标右键转长按)的相关参数。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/AjjhM9KOSi2JA0S3XvIcaA/zh-cn_image_0000002793036794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/5GFkF_sAQQOwZ6F9dvz8Kg/zh-cn_image_0000002806145140.png)
     
     
      []()[]()     

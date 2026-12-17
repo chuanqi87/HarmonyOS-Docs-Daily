@@ -6,7 +6,7 @@
     
 TextInput、TextArea是输入框组件，用于响应用户输入，比如评论区的输入、聊天框的输入、表格的输入等，也可以结合其它组件构建功能页面，例如登录注册页面。具体用法请参考[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)和[TextArea](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textarea)组件的API文档。Search是特殊的输入框组件，称为搜索框，默认样式包含搜索图标。具体用法请参考[Search](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-search)组件的API文档。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/nnpSgO2eRqeIkug1UfCKtQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/3OkXLioIRr2O4YCNPS6kgg/note_3.0-zh-cn.png)      
       
 仅支持单文本样式，若需实现富文本样式，建议使用[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)组件。
      
@@ -37,7 +37,7 @@ Search(options?:{placeholder?: ResourceStr, value?: ResourceStr, controller?: Se
 TextInput()
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/G1WcTHuuToGfnAGB9YimtQ/zh-cn_image_0000002821756549.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/edoRQcabQBWupmogHdtobg/zh-cn_image_0000002834464707.png)
       
       
 -        
@@ -47,7 +47,7 @@ TextInput()
 TextArea()
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/0AXFQKh0ShSUdh_jTu5gJw/zh-cn_image_0000002793036612.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/iq8Wn2VASWmXOGFsw0NjOQ/zh-cn_image_0000002806144958.png)
       
       
 -        
@@ -61,7 +61,7 @@ TextArea({ text: $r('app.string.CreatTextInput_textContent') })
   .width(300)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/roMD78zdRpWXUbcsaSyPhw/zh-cn_image_0000002792876644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/myCIYJ7dQS-HFTT5W1ZcNw/zh-cn_image_0000002834384715.png)
       
       
 -        
@@ -73,7 +73,7 @@ Search()
   .searchButton($r('app.string.Creat_TextInput_Content'))
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/GybF-ZIDTXSs67DdbAZ7LQ/zh-cn_image_0000002821836549.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/cFnXLOelRjCysj22-GOhFg/zh-cn_image_0000002805985022.png)
       
      
     
@@ -94,7 +94,7 @@ TextInput()
   .type(InputType.Normal)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/A3WhmiCPR1WBWd2DBO1_Ww/zh-cn_image_0000002821756551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/W3vRNdxmR-Kyul7FdC2Kow/zh-cn_image_0000002834464709.png)
     
     
      []()[]()     
@@ -109,7 +109,7 @@ TextInput()
   .type(InputType.Password)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/AZz1GqzEQQepanwwXXO5Uw/zh-cn_image_0000002793036614.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Qvg3EAKgT6yBrJuRnNCL5A/zh-cn_image_0000002806144960.png)
     
     
      []()[]()     
@@ -122,7 +122,7 @@ TextInput()
   .type(InputType.Email)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZkYv6mYWQqGQ3TLX9DjC7w/zh-cn_image_0000002792876646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/On4VktkOT2a46ftCaDtyuQ/zh-cn_image_0000002834384717.png)
     
     
      []()[]()     
@@ -135,7 +135,7 @@ TextInput()
   .type(InputType.Number)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/z9_fppFgQxeD7RxWf4sJow/zh-cn_image_0000002821836551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/5-yn02cOTAKnNVd-JyGF7w/zh-cn_image_0000002805985024.png)
     
     
      []()[]()     
@@ -148,7 +148,7 @@ TextInput()
   .type(InputType.PhoneNumber)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/_xYqibhWQ8WOcxbqJB_8IA/zh-cn_image_0000002821756553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/9BzFJ4xIR1eyuGJRHyUYWA/zh-cn_image_0000002834464711.png)
     
     
      []()[]()     
@@ -161,7 +161,7 @@ TextInput()
   .type(InputType.NUMBER_DECIMAL)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/DnsEF00VTTGGFkbkThYp4g/zh-cn_image_0000002793036616.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/iGMrm5LKReS1L1R95u0xyQ/zh-cn_image_0000002806144962.png)
     
     
      []()[]()     
@@ -174,7 +174,7 @@ TextInput()
   .type(InputType.URL)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Vm6L0UaXQ8mxs8ZDHUouOQ/zh-cn_image_0000002792876648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/7m4_rJkMR6qEMEwy_CgeBA/zh-cn_image_0000002834384719.png)
     
     
      []()[]()     
@@ -195,7 +195,7 @@ TextArea()
   .style(TextContentStyle.DEFAULT)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/duHL9hb2Q3yvKeqIkpshXQ/zh-cn_image_0000002821836553.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/1Nx5VIuuSU-UC7fCoo_iMQ/zh-cn_image_0000002805985026.gif)
     
     
      []()[]()     
@@ -208,7 +208,7 @@ TextArea()
   .style(TextContentStyle.INLINE)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/2AMHhVBJSsCJYGfGB8bZww/zh-cn_image_0000002821756555.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/__YcD2p7S2q2qvqROqJBcg/zh-cn_image_0000002834464713.gif)
     
     
      []()[]()     
@@ -223,7 +223,7 @@ TextArea()
 TextInput({ placeholder: $r('app.string.i_am_placeholder') })
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/hW8pqowZS4SdnAGl68UGmQ/zh-cn_image_0000002793036618.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/QJ1aQm6jR7e4IAyXa8ReOQ/zh-cn_image_0000002806144964.png)
       
       
 -        
@@ -238,7 +238,7 @@ TextInput({
 })
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/pIojqqA5QCeLAtbuIutm8A/zh-cn_image_0000002792876650.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/6iQHiUdFRJmK5tf985f5lQ/zh-cn_image_0000002834384721.png)
       
       
 -        
@@ -254,7 +254,7 @@ TextInput({
   .backgroundColor(Color.Pink)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/wMEQ82eyTWqh5OoYyfk-WA/zh-cn_image_0000002821836555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/atSi8voFT42QD-RKh6iPhw/zh-cn_image_0000002805985028.png)
        
 更丰富的样式可以结合[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)实现。
       
@@ -266,7 +266,7 @@ TextInput({
      
 文本框主要用于获取用户输入的信息，并将信息处理成数据进行上传，绑定[onChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput#onchange)事件可以获取输入框内改变的文本内容，绑定[onSubmit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput#onsubmit)事件可以获取回车提交的文本信息，绑定[onTextSelectionChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput#ontextselectionchange10)事件可以获取文本选中时手柄的位置信息或者编辑时光标的位置信息等等。用户也可以使用通用事件进行相应的交互操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/1lbql_zzS8Wr9jCJ47dRCg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/8OXtKTCeQCKorEbPDmmDSg/note_3.0-zh-cn.png)       
        
 在密码模式下，设置[showPassword](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput#showpassword12)属性时，在[onSecurityStateChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput#onsecuritystatechange12)回调中，建议增加状态同步，具体详见如下示例。
        
@@ -364,7 +364,7 @@ struct TextInputEventAdd {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/iFk5zIHzTNuE23XJFuYRKQ/zh-cn_image_0000002821756557.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ArUl65rzTBKd_Sfa8rxMJA/zh-cn_image_0000002834464715.gif)
     
     
      []()[]()     
@@ -379,7 +379,7 @@ TextInput:
 TextInput({ text: $r('app.string.show_selected_menu') })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/8bI_rVttTe2AWndBFfLGpQ/zh-cn_image_0000002793036620.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/pJ_82ZAKSXmJGlrSUVsjig/zh-cn_image_0000002806144966.jpg)
      
 TextArea:
      
@@ -388,7 +388,7 @@ TextArea:
 TextArea({ text: $r('app.string.show_selected_menu') })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/f8ZH-DkKSaC4nz4b1UepRg/zh-cn_image_0000002792876652.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/MX52VmlLTPqM5XVIgmZ-Ww/zh-cn_image_0000002834384723.jpg)
     
     
      []()[]()     
@@ -438,7 +438,7 @@ struct DisableSystemServiceMenuItem {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/UghgCyAhQAquAsmkBgk2gw/zh-cn_image_0000002821836557.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/aAsVmBCyTHKLEMqoFhMYYg/zh-cn_image_0000002805985030.gif)
      
 从API version 20开始，支持使用[disableMenuItems](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-textmenucontroller#disablemenuitems20)方法屏蔽文本选择菜单中指定的系统服务菜单项。更多详见[disableMenuItems](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-textmenucontroller#disablemenuitems20)的API文档接口说明。以下示例只是完整示例工程中的一个示例，为了不影响工程其他页面示例效果，仅在页面的出现和消失生命周期中进行系统服务菜单的禁用和恢复，实际场景可自行选择其他时机，比如[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability)的[onCreate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#oncreate)和[onDestroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#ondestroy)。
      
@@ -484,7 +484,7 @@ struct DisableMenuItem {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/uDVHN-smRHSlFcLIpySGsQ/zh-cn_image_0000002821756559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/lHVOaC4qRwaixf2wVfU0Og/zh-cn_image_0000002834464717.png)
     
     
      []()[]()     
@@ -525,7 +525,7 @@ TextInput({ text: $r('app.string.Set_Omission_Property_textContent') })
   .margin(30)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/4P69eF4pRESTWndaLuWdPg/zh-cn_image_0000002793036622.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/TfuKnQMeSDu_6F2Zr49W2A/zh-cn_image_0000002806144968.jpg)
       
       
 -        
@@ -543,7 +543,7 @@ TextInput({ text: 'Text with stroke' })
   .strokeColor(Color.Red)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/W3r63Cv1TdWz6KapPDn0lg/zh-cn_image_0000002792876654.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/cteHI8ZPT6a5kfRUJHfzZQ/zh-cn_image_0000002834384725.jpg)
       
      
     
@@ -561,7 +561,7 @@ TextArea({
   .lineSpacing(LengthMetrics.px(20), { onlyBetweenLines: true })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/j8KHLPHoTh2nOVPMG_Vxdg/zh-cn_image_0000002821836559.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/qUyzEme7TPi6P7ulV3bv8A/zh-cn_image_0000002805985032.jpg)
     
     
      []()[]()     
@@ -591,7 +591,7 @@ struct KeyboardAvoid {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/pxTtyOfeTOyLAzIb5kwrIw/zh-cn_image_0000002821756561.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/7Aen91W7Q6SukVd1t-sOvw/zh-cn_image_0000002834464719.gif)
     
     
      []()[]()     
@@ -668,7 +668,7 @@ struct CursorAvoid {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/c01VYR_eQ-ClB_2wf7wnGw/zh-cn_image_0000002793036624.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/xkb0n9_wTMW1SIy8it_asQ/zh-cn_image_0000002806144970.gif)
     
     
      []()[]()     
@@ -741,4 +741,4 @@ struct TextExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/U3WF2yKrRA6nx5WtoeEbDw/zh-cn_image_0000002792876656.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/6SNqiSEgT8akaRnJHX5aGg/zh-cn_image_0000002834384727.gif)

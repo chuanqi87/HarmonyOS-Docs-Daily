@@ -35,3 +35,7 @@ A：可以通过[邀请测试](https://developer.huawei.com/consumer/cn/doc/app/
 Q：高校教学场景需要打包私有包供学生体验开发，如何实现？
  
 A：建议使用非公开发布方式，通过分发链接被用户发现、下载和更新，任何获取到分发链接的用户均可以下载应用。
+ 
+Q：企业内部应用不想上架应用市场，希望以公司名义发布，应如何操作？
+ 
+A：若需要以企业名义进行非公开发布，可先注册开发者账号并完成[企业开发者实名认证](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-edrna-0000002752527889)，然后申请[非公开发布](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-non-public-release-0000002278016482)资格，再将应用提交非公开发布。

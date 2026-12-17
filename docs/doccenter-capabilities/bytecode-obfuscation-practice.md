@@ -52,7 +52,7 @@ HAP包的开发者需要重点知悉[混淆规则的合并策略](https://develo
         
 - 当依赖发布态源码HAR包时，它被安装在工程级的oh_modules目录下的代码会跟随本模块一起混淆，因此在这部分代码中混淆前后的名称也会一起体现在编译中间产物的obfuscation/nameCache.json文件中。
         
-- 当依赖发布态字节码HAR包或HSP包时，参与编译的是其中的二进制字节码和声明文件，由于ArkGuard工具是字节码混淆，且为了保证声明文件中的接口与二进制中的实现的一致性，不会对这部分代码进行混淆。但是，若三方库未正确提供接口的声明或者未在consumer-rules中配置白名单，在HAP中使用这些三方库接口的地方可能会被混淆，此时HAP包开发者可以自行配置，来保证运行时的正确性。
+- 当依赖发布态字节码HAR包或HSP包时，参与编译的是其中的二进制字节码和声明文件。由于ArkGuard工具采用字节码混淆，且为保证声明文件中的接口与二进制实现的一致性，不会对这部分代码进行混淆。但是，若三方库未正确提供接口声明，或未在consumer-rules.txt中配置白名单，则HAP中使用这些三方库接口的地方可能会被混淆。此时，HAP包开发者可自行配置白名单，以保证运行时的正确性。
        
       
       
@@ -151,7 +151,7 @@ HAR包功能验证。需注意，在构建本模块HAR时会进行一次混淆�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/9eQKYfiiSx62XON47bw73w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/OfMbxFm7S9WQuMYYwRZ7jw/note_3.0-zh-cn.png)       
        
 当被其他模块依赖时，有以下两点需要注意：
        
@@ -209,6 +209,6 @@ HAR包功能验证。需注意，在构建本模块HAR时会进行一次混淆�
 - 集成态HSP包在发布后会被各方依赖，需要充分验证使用方开启混淆时HSP包接口可以被正常调用。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/86Wp8lr3TTKvM1aAXWgbkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/PGXqKNi_SiWQ1fHEcidHHQ/note_3.0-zh-cn.png)       
        
 HSP生成obfuscation.txt的规则来源，仅来自当前模块的consumer-rules.txt文件，不包含依赖模块的consumer-rules.txt文件或obfuscation.txt文件。

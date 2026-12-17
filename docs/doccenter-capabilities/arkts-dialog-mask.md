@@ -43,7 +43,7 @@ ArkUI提供多种弹出框，不同类型的弹出框具备不同的蒙层定制
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/VYMIsL25Si26ZJc_cvJFPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ZZHLB4TUQpewDZMnPwSPtg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -97,7 +97,7 @@ ArkUI提供多种弹出框，不同类型的弹出框具备不同的蒙层定制
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/iJZOsTw9RKq1f4y_g8veyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/zxk6NVzHQdWfTtmobgFstw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -157,7 +157,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/hANBiWUCTNCrPkfkEHaYsA/zh-cn_image_0000002793036742.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hqyUP11HRzqFGZpybmziSA/zh-cn_image_0000002806145088.gif)
      
 设置isModal为false，将默认的模态弹出框变为非模态弹出框。
      
@@ -188,7 +188,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VFhqqac9Q1KdgbkexiwfQA/zh-cn_image_0000002792876774.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/bAuxzTq5Ryubw1rwGelEbQ/zh-cn_image_0000002834384845.png)
     
     
      []()[]()     
@@ -231,7 +231,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/eUIXa9DZSDmorsxuESR3Bw/zh-cn_image_0000002821836679.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/tR9UJloTQ7OBCjXZOwpN8Q/zh-cn_image_0000002805985152.png)
      
 在levelMode为LevelMode.EMBEDDED下，展示不同immersiveMode对蒙层在导航栏和状态栏的延伸效果。
      
@@ -265,7 +265,7 @@ build() {
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/twSwDhkjRyu_41R2OPMM_w/zh-cn_image_0000002821756681.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/KCahBSxWTlS0h-25qCD_mA/zh-cn_image_0000002834464839.gif)
     
     
      []()[]()     
@@ -302,7 +302,7 @@ build() {
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/TN7DzlTsSvSo0d4KULu-Cw/zh-cn_image_0000002793036744.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/P7yVsQoaRQW2209w821NvQ/zh-cn_image_0000002806145090.gif)
      
 设置maskTransition，实现弹出框中蒙层单独的动画定制能力。
      
@@ -321,7 +321,7 @@ Button('openCustomDialog maskTransition')
   })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/pkHi5rHlRey9XCg1jYb0Iw/zh-cn_image_0000002792876776.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LNgex5GnR1aLurJwFhtIHQ/zh-cn_image_0000002834384847.gif)
      
 [CustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-custom-dialog)虽然不支持transition接口，但与之对应的openAnimation和closeAnimation接口在动画的打开和关闭时可进行定制，示例代码如下：
      
@@ -384,7 +384,7 @@ export struct CustomDialogAnimation {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/giWvTdb8RQexlCUtEZpKBw/zh-cn_image_0000002821836681.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/AB4oCa0cQK64THYdDgmdgw/zh-cn_image_0000002805985154.gif)
     
     
      []()[]()     
@@ -508,4 +508,4 @@ export struct CustomDialogControl {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nS9A3fExTiO8vC_0qMKOzA/zh-cn_image_0000002821756683.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/4Wx79S2_Txip-vv_warU0g/zh-cn_image_0000002834464841.gif)

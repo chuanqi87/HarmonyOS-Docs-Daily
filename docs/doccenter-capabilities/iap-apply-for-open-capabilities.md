@@ -4,7 +4,7 @@
 # （可选）申请嵌入式收银台开放能力权限
    
     
-如果需要接入[CashierComponent(iap嵌入式收银台组件)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-cashier-component)，则需要申请对应权限。
+如果需要接入[CashierComponent (iap嵌入式收银台组件)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-cashier-component)，则需要申请对应权限。
     
      []()[]()     
 #### 开放能力申请准备
@@ -29,18 +29,18 @@
 -        
 进入“开放能力管理”页签，点击“开放能力申请”，找到“应用内购买服务”，点击“嵌入式收银台”对应的“申请”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/WDG56fwiQeaC2Tn-soVscg/zh-cn_image_0000002793038004.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/-UMj474eSE-dw-TJthblcw/zh-cn_image_0000002805986432.png)
       
       
 -        
 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用介绍、使用场景，然后点击“提交”按钮。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/K7wAGOXORMeUGwk_iT5LjQ/zh-cn_image_0000002792878034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/g-axUa_WQ3CMDINuJtVgxA/zh-cn_image_0000002834466113.png)
        
 返回“开放能力管理”页面，原“申请”变为“申请中”，5个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/pt-ViMrMRdmp0ro7E6wF2w/zh-cn_image_0000002821837941.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Mo8NfHzPS0-vqf0p1HD9GA/zh-cn_image_0000002806146362.png)
        
 申请通过后，互动中心会发送通知给开发者，同时“申请中”会变为置灰显示的“申请”，至此，应用已成功开启嵌入式收银台开放能力。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/nGzkb4mNRZiP3B311pwDFA/zh-cn_image_0000002821757943.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/l-rR60g-RDWnWKsbUNgJzQ/zh-cn_image_0000002834386121.png)

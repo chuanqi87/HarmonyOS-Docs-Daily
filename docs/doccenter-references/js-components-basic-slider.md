@@ -4,7 +4,7 @@
 # slider
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/L0uQu0vzQBufUzoR76xMxQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/OS-WxvxgQJ6dZVAP7Xz27w/note_3.0-zh-cn.png) 
  
 从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -128,4 +128,4 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/jzkAN-O5THOwr8Sg3wkhcQ/zh-cn_image_0000002821759409.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/L5zHQYLYSj-tfr0sCMZHHQ/zh-cn_image_0000002806147816.png)

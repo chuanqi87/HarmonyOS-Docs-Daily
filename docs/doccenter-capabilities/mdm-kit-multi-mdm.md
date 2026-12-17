@@ -31,7 +31,7 @@ Admin组件可以通过不同的方式激活，不同的激活方式，成为的
      
 当单一设备上同时部署多个MDM应用时，各应用可能同时调用同一个MDM管控接口，传入的策略值各不相同，从而产生策略冲突。针对这类冲突，系统建立了策略冲突处理机制。根据不同的策略类型，可归纳为以下四条冲突规则。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/KBJjtUKGSjG6j0ID8_XDQA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/zUf1wmyzSKCn2wF_Gb1YbQ/note_3.0-zh-cn.png)       
        
 MDM Kit不支持自定义策略冲突处理机制，如果现有策略冲突处理机制无法满足企业的管控场景，企业需要提前规划好多个MDM应用的管控边界，避免管控策略冲突，或仅使用一个MDM应用进行设备管控。
       
@@ -63,9 +63,9 @@ MDM B：不禁用摄像头。
 -        
 Admin组件激活状态变更：
        
-设备上存在多个MDM应用：Admin组件被取消激活或MDM应用被卸载时，剩余MDM应用下发的策略基于从严管控策略生效逻辑重新计算最终状态。只要任一MDM应用仍要求禁用，禁用即保持。
+设备上存在多个MDM应用：Admin组件被解除激活或MDM应用被卸载时，剩余MDM应用下发的策略基于从严管控策略生效逻辑重新计算最终状态。只要任一MDM应用仍要求禁用，禁用即保持。
        
-设备上仅有一个MDM应用：Admin组件被取消激活或MDM应用被卸载时，相关策略被完全移除。
+设备上仅有一个MDM应用：Admin组件被解除激活或MDM应用被卸载时，相关策略被完全移除。
       
      
     
@@ -86,7 +86,7 @@ Admin组件激活状态变更：
 示例2：若MDM A先通过[setLocationPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-locationmanager#locationmanagersetlocationpolicy)接口设置了位置策略-禁用位置服务策略，则MDM B尝试再设置位置策略-强制开启位置服务策略将报策略冲突。
       
       
-- Admin组件激活状态变更：Admin组件被取消激活或MDM应用被卸载时，无论设备上是否还有其他MDM应用，该策略立即失效，相关设备设置恢复至系统默认状态，其他MDM应用即可重新配置该策略。
+- Admin组件激活状态变更：Admin组件被解除激活或MDM应用被卸载时，无论设备上是否还有其他MDM应用，该策略立即失效，相关设备设置恢复至系统默认状态，其他MDM应用即可重新配置该策略。
      
     
     
@@ -115,7 +115,7 @@ MDM B：设置NTP服务器为ntp.b.com。
 -        
 示例2：
        
-MDM A：配置Wi-Fi1，使设备连接到Wi-Fi1网络
+MDM A：配置Wi-Fi1，使设备连接到Wi-Fi1网络。
        
 MDM B：配置Wi-Fi2，使设备连接到Wi-Fi2网络。
        
@@ -123,7 +123,7 @@ MDM B：配置Wi-Fi2，使设备连接到Wi-Fi2网络。
       
       
 -        
-Admin组件激活状态变更：Admin组件被取消激活或MDM应用被卸载时，无论设备上是否还有其他MDM应用，已生效的配置均被保留，不受卸载影响。
+Admin组件激活状态变更：Admin组件被解除激活或MDM应用被卸载时，无论设备上是否还有其他MDM应用，已生效的配置均被保留，不受卸载影响。
       
      
     
@@ -157,6 +157,6 @@ MDM应用B：移除[应用2, 应用3]。
 -        
 Admin组件激活状态变更：
        
-设备存在多个MDM应用：Admin组件被取消激活或MDM应用被卸载时，基于剩余MDM应用的列表数据重新计算并集。
+设备存在多个MDM应用：Admin组件被解除激活或MDM应用被卸载时，基于剩余MDM应用的列表数据重新计算并集。
        
-设备仅此一个MDM应用：Admin组件被取消激活或MDM应用被卸载时，相关策略被完全移除，对应名单清空。
+设备仅此一个MDM应用：Admin组件被解除激活或MDM应用被卸载时，相关策略被完全移除，对应名单清空。

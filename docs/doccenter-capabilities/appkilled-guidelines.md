@@ -199,6 +199,12 @@
           
             | KillApplication            | 应用主动退出。            | 无需处理。            | 否            | 否          
           
+            | KillProcess            |             
+应用主动退出。
+            
+说明：从API版本26.0.0开始支持该参数。
+                       | 无需处理。            | 否            | 否          
+          
             | OnRemoteDied            | 远程服务死亡。            | 检查依赖的远程服务是否正常。            | 否            | 否          
           
             | Restart            | 应用重启。            | 无需处理。            | 否            | 否          
@@ -214,6 +220,18 @@
             | PermissionUpdate            | 应用权限更新。            | 检查应用权限使用是否合理。            | 否            | 否          
           
             | aaForceStop            | 通过aa命令强制停止应用。            | 无需处理。            | 否            | 否          
+          
+            | signalKill            |             
+应用收到SIGKILL等信号被终止。
+            
+说明：从API版本26.0.1开始支持该参数。
+                       | 检查是否有外部进程发送信号，或系统因资源管控发送信号。            | 否            | 否          
+          
+            | signalExit            |             
+应用进程通过exit()系统调用主动退出。
+            
+说明：从API版本26.0.1开始支持该参数。
+                       | 检查应用退出逻辑，确认是否为预期行为。若为非预期退出，需排查调用栈。            | 否            | 否          
           
             | ThreadBlock6S            | 应用主线程卡死超时。            | 检查应用主线程是否存在阻塞操作，优化代码逻辑。            | 是            | 是，具体参考[ThreadBlock6S](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines#thread_block_6s应用主线程卡死超时)。          
           

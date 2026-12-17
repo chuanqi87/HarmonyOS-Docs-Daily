@@ -43,7 +43,7 @@ Model Zoo中模型的名称、性能、模型下载信息如下表所示。
  
  | 图片分类  | Mobilenet_v2  | 2.49  | 1.18  | [TF&OM](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_package_901_9/a8/v3/DQrCYEWFRaO5bHS3nwZFRQ/hwhiaimodelzoo-mobilenetv2-100.520.020.011.zip)  | b1bca0efb898c1d3d1afda50803f172724c7b02e1b7abb07581656cf7401d622  | [论文&实现](https://arxiv.org/abs/1801.04381) 
  
- | 图片分类  | Mobilenet_v2_1.4  | 3.16  | 1.67  | [TF&OM](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_package_901_9/79/v3/NfX95ubPQGeiB0LsdJSRyw/hwhiaimodelzoo-mobilenetv2v1p4-100.520.020.011.zip)  | d78e276b5cec8c311ac4ac582a11efcaa7704fba798b0639809bdd7f6944256b  | [论文&实现](https://arxiv.org/abs/1704.04861) 
+ | 图片分类  | Mobilenet_v2_1.4  | 3.16  | 1.67  | [TF&OM](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_package_901_9/79/v3/NfX95ubPQGeiB0LsdJSRyw/hwhiaimodelzoo-mobilenetv2v1p4-100.520.020.011.zip)  | d78e276b5cec8c311ac4ac582a11efcaa7704fba798b0639809bdd7f6944256b  | [论文&实现](https://arxiv.org/abs/1801.04381) 
  
  | 图片分类  | Mobilenet_v3_Large  | 3.29  | 2.33  | [TF&OM](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_package_901_9/7c/v3/IykFBaHlQKqZDbm8U_zTIg/hwhiaimodelzoo-mobilenetv3-100.520.020.011.zip)  | b6a6ef84e2002e751a953de619a0442dd36d473612cee55362761ef14583d591  | [论文&实现](https://arxiv.org/abs/1905.02244) 
  
@@ -51,9 +51,13 @@ Model Zoo中模型的名称、性能、模型下载信息如下表所示。
  
  | 图片分类  | Squeezenet_v1  | 2.13  | 1.24  | [ONNX&OM](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_package_901_9/c3/v3/aC83DdmoTnqUfRdIWCw3Jw/hwhiaimodelzoo-squeezenetv1-100.520.020.011.zip)  | 0af69192a0139a82e7ab534a5331e03bfd6375e7bf4ed3432dfc292303004fb3  | [论文&实现](https://arxiv.org/abs/1602.07360) 
  
- | 目标检测  | SSD_mobilenetv2_voc  | 5.02  | 2.84  | [CAFFE&OM](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_package_901_9/1f/v3/p97a_G8OSDinS9Hv3nLrEg/hwhiaimodelzoo-mobilenetv2ssd-100.520.020.011.zip)  | 18623a50030858340b23a204b8c65a3fe713f6591c205e6880ff6fa7b3ef1e05  | [论文1&实现1](https://arxiv.org/abs/1801.04381)、[论文2&实现2](https://arxiv.org/abs/1512.02325) 
+ | 目标检测  | SSD_mobilenetv2_voc  | 5.02  | 2.84  | [CAFFE&OM](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_package_901_9/1f/v3/p97a_G8OSDinS9Hv3nLrEg/hwhiaimodelzoo-mobilenetv2ssd-100.520.020.011.zip)  | 18623a50030858340b23a204b8c65a3fe713f6591c205e6880ff6fa7b3ef1e05  | 
+[论文1&实现1](https://arxiv.org/abs/1801.04381)、[论文2&实现2](https://arxiv.org/abs/1512.02325)
  
- | 目标检测  | Yolo_v5  | 4.74  | 4.33  | [ONNX&OM](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_package_901_9/b4/v3/gP0tjMfUQQab0ygbagoowA/hwhiaimodelzoo-yolo-100.520.020.011.zip)  | 498efe2105fa2ee3f67d3eba270869d51ff667e149bbe4c86927be0bb635a4e3  | [论文&实现](https://arxiv.org/abs/1804.02767) 
+模型主体为SSD检测网络
+  
+ 
+ | 目标检测  | Yolo_v5  | 4.74  | 4.33  | [ONNX&OM](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_package_901_9/b4/v3/gP0tjMfUQQab0ygbagoowA/hwhiaimodelzoo-yolo-100.520.020.011.zip)  | 498efe2105fa2ee3f67d3eba270869d51ff667e149bbe4c86927be0bb635a4e3  | [论文&实现](https://arxiv.org/abs/1804.02767)、[官方源码](https://github.com/ultralytics/yolov5) 
  
  | 语义分割  | FCN  | 131.23  | 62.76  | [CAFFE&OM](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_package_901_9/c6/v3/3FbS7dMZRJaxIeFgbr4YjQ/hwhiaimodelzoo-fcn-100.520.020.011.zip)  | ee77a2e8cd4ba37de6c0587c4c814d4fe5ec1326ae5f6e248ea5e3fdccc0d8e2  | [论文&实现](https://arxiv.org/abs/1605.06211) 
  
@@ -65,7 +69,7 @@ Model Zoo中模型的名称、性能、模型下载信息如下表所示。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/FlGfw6fFRhya3yxT02xHoA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/RRyESqwnQ7O7Qwm38bYtWg/note_3.0-zh-cn.png) 
  
 
 - 

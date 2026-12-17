@@ -6,7 +6,7 @@
 
 从API version 22开始，Form Kit提供卡片背板元素透明显示的能力，满足更丰富的UI设计以及美观诉求。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/HZPoEoTdRL-9TIv1rTnOLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/HBZcXWBPSOOPEUFhvl7YEA/note_3.0-zh-cn.png) 
  
 示例效果请以真机运行为准，当前不支持DevEco Studio预览器。
   
@@ -37,43 +37,43 @@
 - 
 登录AppGallery Connect，选择“开发与服务”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/aE7Vou5kQv6rcTq2lD6hGg/zh-cn_image_0000002821757159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/hF8JH7ybSsCVo-nFa32UXQ/zh-cn_image_0000002834465313.png)
   
 
 - 
 在项目列表中找到您的项目，并点击选择需开启开放能力的应用/元服务。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/tmM0tW_tSuGYXfYGq0VNXA/zh-cn_image_0000002793037222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/rHvY4stYQ0WeZoFusdxUZA/zh-cn_image_0000002806145564.png)
   
 
 - 
 在“开放能力管理”页面，点击背板透明卡片对应的申请按钮。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/nn7b4-p4R5-aTN4P7f_ZKQ/zh-cn_image_0000002792877252.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/YxkS6JZGTkKSCgMWzNSvNg/zh-cn_image_0000002834385321.png)
   
 
 - 
 在“新建业务申请”窗口填写申请信息，然后点击“提交”。申请原因：必填，包括应用介绍、使用场景、申请用途，不超过256个字符。上传附件：必填，提供对应卡片UI设计释义材料，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/5Mm9Nn0jSAWO6D48kxP2iw/zh-cn_image_0000002821837159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/-n-TBWvYT_uceCTYTKDiSg/zh-cn_image_0000002805985632.png)
   
 
 - 
 返回“开放能力管理”页面，原“申请”按钮变为“申请中”，1-3个工作日反馈申请结果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/wtJHMdnyStyTO1Au1fkKEA/zh-cn_image_0000002821757161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/a1ty_11-TRuDpVTai3tDQA/zh-cn_image_0000002834465315.png)
   
 
 - 
 申请审批通过后，互动中心会发送通知给您，同时“申请中”按钮会变为置灰显示的“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/fKZzw_pxRsWeoYDzm4ZqhA/zh-cn_image_0000002793037224.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/gi9ARpnFTC2vykLxl9uUEA/zh-cn_image_0000002806145566.png)
   
 
 - 
 能力申请通过后，勾选背板透明卡片的能力开关，点击右上角“保存”。至此，您的应用已成功接入开放能力。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/E9U9KCAFRYi0RmeSo44dsA/zh-cn_image_0000002792877254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Fh5pe5BjQ-u0HNJGhL4MIA/zh-cn_image_0000002834385323.png)
   
 
  
@@ -256,4 +256,4 @@ interface  TextColor {
 - 
 用户可在卡片中心-卡片管理页面，点击“添加至桌面”，此时在桌面即可看到新添加的背板透明卡片。结果示例如下。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/5es0nFikQPerKVZLIHDORQ/zh-cn_image_0000002821837161.gif)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/McpMksiASsOyjETmz-EjaQ/zh-cn_image_0000002805985634.gif)

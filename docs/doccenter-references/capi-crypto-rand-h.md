@@ -46,13 +46,13 @@
  | [OH_Crypto_ErrCode OH_CryptoRand_Create(OH_CryptoRand **ctx)](#oh_cryptorand_create)  | 
 创建随机数生成器上下文。
  
- 注意：创建的资源必须通过[OH_CryptoRand_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_destroy)销毁。
+ 注意：创建的资源必须通过[OH_CryptoRand_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_destroy)销毁。
   
  
  | [OH_Crypto_ErrCode OH_CryptoRand_GenerateRandom(OH_CryptoRand *ctx, int len, Crypto_DataBlob *out)](#oh_cryptorand_generaterandom)  | 
 生成随机数。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
   
  
  | [const char *OH_CryptoRand_GetAlgoName(OH_CryptoRand *ctx)](#oh_cryptorand_getalgoname)  | 获取随机数生成器的算法名称。 
@@ -81,7 +81,7 @@ OH_Crypto_ErrCode OH_CryptoRand_Create(OH_CryptoRand **ctx)
  
 创建随机数生成器上下文。
  
-注意：创建的资源必须通过[OH_CryptoRand_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_destroy)销毁。
+注意：创建的资源必须通过[OH_CryptoRand_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_destroy)销毁。
  
 起始版本： 20
  
@@ -127,7 +127,7 @@ OH_Crypto_ErrCode OH_CryptoRand_GenerateRandom(OH_CryptoRand *ctx, int len, Cryp
  
 生成随机数。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
  
 起始版本： 20
  

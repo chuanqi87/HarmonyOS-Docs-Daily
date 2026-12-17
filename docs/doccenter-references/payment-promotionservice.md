@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-promotionservice)
 
 []()[]()   
-# promotionService(营销服务)
+# promotionService (营销服务)
    
     
 本模块支持拉起营销服务，包括活动入口组件以及选券组件。

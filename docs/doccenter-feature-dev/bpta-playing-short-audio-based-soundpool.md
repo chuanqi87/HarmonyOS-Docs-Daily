@@ -11,7 +11,7 @@ SoundPool提供短音频的播放能力，当需要播放一些急促简短的�
  
 本文是音频播放系列文章的第5篇，实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/21npVZ4wTVO7SWPrk5MX_Q/zh-cn_image_0000002555337527.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/nnO5FAFPQb6uPLwZd7hfzA/zh-cn_image_0000002807108200.png)
  
  
 []()[]()
@@ -103,7 +103,7 @@ wav
 
 通过创建SoundPool实例，加载和播放对应的音频资源。支持设置音频流的播放速率、音量、循环模式等播放参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/40ezESrYRWqBE5y9H15Lvw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ivJdiIjLQhW8P3G56i7MPw/note_3.0-zh-cn.png) 
 
 使用SoundPool播放短音频，且[StreamUsage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#streamusage)指定为Music、Movie、AudioBook等类型时，其申请焦点时默认为并发模式，不会影响其他音频，若开发过程中涉及焦点管理的问题，请参考[短音中断先播音频不恢复问题](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-focus-management#section8811136185118)。
  

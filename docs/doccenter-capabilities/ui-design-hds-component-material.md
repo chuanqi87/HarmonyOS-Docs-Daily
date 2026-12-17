@@ -351,4 +351,4 @@ const MENU_CONFIG: MenuItem[] = [
 ];
 ```
        沉浸光感材质效果展示       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/bw3gOkoOSiWrODOwD72Khg/zh-cn_image_0000002821837245.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/eid6HTXKSRW-G3T1I6IOGA/zh-cn_image_0000002805985718.png)

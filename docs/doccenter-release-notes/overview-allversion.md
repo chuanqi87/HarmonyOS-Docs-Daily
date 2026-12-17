@@ -33,11 +33,11 @@ DevEco Studio
                
                    
          |          
-[26.0.1 Beta1](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/overview-2601)
+[26.0.1](https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/overview-2601)
                  |          
-DevEco Studio 26.0.1 Beta1
+DevEco Studio 26.0.1
                  |          
-2026/11/10
+2026/11/30
                  |          
 按需使用。
          

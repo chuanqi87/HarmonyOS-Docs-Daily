@@ -183,7 +183,7 @@
         
           | [OH_AVErrCode OH_VideoDecoder_FreeOutputBuffer(OH_AVCodec *codec, uint32_t index)](#oh_videodecoder_freeoutputbuffer)          | 将处理后的输出缓冲区返回到解码器。用户使用完需要及时调用此接口释放输出缓冲区，否则会阻塞解码流程。        
         
-          | [OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)](#oh_videodecoder_isvalid)          | 在解码器实例存在的情况下，检查当前解码器服务是否有效。        
+          | [OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)](#oh_videodecoder_isvalid)          | 检查当前编解码器实例是否有效。        
         
           | [OH_AVErrCode OH_VideoDecoder_SetDecryptionConfig(OH_AVCodec *codec, MediaKeySession *mediaKeySession, bool secureVideoPath)](#oh_videodecoder_setdecryptionconfig)          | 设置解密配置。在调用OH_VideoDecoder_Prepare接口之前，可选择调用此接口。        
         
@@ -541,7 +541,7 @@ OH_AVErrCode OH_VideoDecoder_Configure(OH_AVCodec *codec, OH_AVFormat *format)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/flxlEI1wROipKwqZRsfJLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/jZwK0tFsR5K70ImkG19Ogw/note_3.0-zh-cn.png)       
        
 建议按照该实例需要支持的最大分辨率来配置，否则可能会出现高于该分辨率的码流解码会触发异常。该设置直接影响应用的内存使用情况。
       
@@ -1351,7 +1351,7 @@ OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)
      
 描述
      
-在解码器实例存在的情况下，检查当前解码器服务是否有效。
+检查当前编解码器实例是否有效。
      
 系统能力： SystemCapability.Multimedia.Media.VideoDecoder
      
@@ -1365,7 +1365,7 @@ OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)
                       
           | [OH_AVCodec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-codecbase-oh-avcodec) *codec          | 指向视频解码实例的指针。        
         
-          | bool *isValid          | 输出参数，指向布尔类型的指针。只有当接口返回AV_ERR_OK时，该值表示解码器服务的有效性（true为有效，false为无效）。建议开发者将isValid初始化为false。        
+          | bool *isValid          | 输出参数，指向布尔类型的指针。只有当接口返回AV_ERR_OK时，该值表示解码器实例的有效性（true为有效，false为无效）。建议开发者将isValid初始化为false。        
              
      
      

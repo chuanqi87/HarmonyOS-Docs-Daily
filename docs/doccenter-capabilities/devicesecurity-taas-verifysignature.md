@@ -6,7 +6,7 @@
     
 如果需要在端侧校验安全图像数据或安全地理位置数据签名的有效性，可以使用[Crypto Architecture Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-architecture-kit-intro)，使用方法请参考“[使用ECDSA密钥对签名验签](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-ecdsa-sign-sig-verify)”章节。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/yP4Ez2gMS1C4uK6sNWKPFQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/D-LdrKMnQNW2gwIzJrYL1w/note_3.0-zh-cn.png)      
       
 推荐开发者在服务器端完成安全图像或安全地理位置的签名验证，请参考“[Device Certificate Kit 设备真实性证明服务器端开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/device-attestation-servers)”。
      
@@ -33,7 +33,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
      
 安全图像数据的结构如下所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/lXIR_L6hRl6vKNs7Szf_0Q/zh-cn_image_0000002821757289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/yfXyloLXQKi_OrVrRiXSdA/zh-cn_image_0000002806145694.png)
      
 其中，用户数据和图像数据为被签名的原始数据，图像数据长度固定为460800字节，签名数据是Base64编码的签名结果，开发者需要解析出这些数据用来验证安全图像数据签名。参考代码如下：
      
@@ -58,7 +58,7 @@ const signature = base64Helper.decodeSync(signatureString);
      
 压缩、裁剪处理后返回的安全图像数据的结构如下所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/rLjfFH7HQReCnn9izGzbaQ/zh-cn_image_0000002793037352.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Ylapvu0STWeReWwNhmta9A/zh-cn_image_0000002834385451.jpg)
      
 返回的处理后安全图像数据具体包含：
      

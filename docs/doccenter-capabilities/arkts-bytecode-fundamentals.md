@@ -54,7 +54,7 @@
 约束
      
       
-- 本文中所有采用代码形式描述的内容均遵循[ArkTS语言规范](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/introduction-to-arkts)。
+- 本文中所有采用代码形式描述的内容均遵循[ArkTS语法](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide-basics)。
       
 - 本文仅适用于版本号为12.0.6.0的方舟字节码（版本号为方舟编译器内部保留字段，开发者无需关注）。
      
@@ -164,7 +164,7 @@ function foo1(): void {
      
 指令trystglobalbyname 0x3, b：将acc中的值存放到名称为b的全局变量上，不存在名称为b的全局变量时，抛出异常。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/VoR1oKpwTtmiBK6jQy-BSQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/aqQpVZ0mR3eYw0AzkNPB3w/caution_3.0-zh-cn.png)       
        
 上述指令中出现的0x0，0x2，0x3是方舟运行时内部使用的保留数字，开发者无需关注。
       
@@ -188,7 +188,7 @@ function foo1(): void {
 - export：local export
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/x9xyfMCBRb2BBGNRIE1fdQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/a9G4We-FRmGhG-laIbSiMg/caution_3.0-zh-cn.png)       
        
 模块相关的逻辑是编译器的内部实现，随着方舟编译器的后续演进，可能会出现新的涉及模块指令的场景；另一方面，现有的模块命名空间和模块变量指令的相关场景，也可能会随着需求演进和代码重构，不再涉及产生模块相关指令。
       
@@ -265,7 +265,7 @@ c;
 |xxx|xxx|xxx|xxx|   <-- 当前词法环境
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/WH2bkx_1SvCLMBY3tMabrQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/w_WoJzI3TUyQSepGx0o0iQ/caution_3.0-zh-cn.png)       
        
 lexical相关的逻辑是编译器的内部实现。随着方舟编译器的演进，可能会出现新的涉及lexical指令的场景。现有的lexical指令场景也可能会因需求演进和代码重构而不再涉及lexical的相关指令。
       
@@ -539,7 +539,7 @@ function foo3(a: number, b: number): void {}
 - vDD：8位寄存器索引。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/zVYN3TmoSTeAPLtm0SxK5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ECoDMWp5R-W-ChsFJnx3Cg/note_3.0-zh-cn.png)       
        
 下表中部分指令标注为"预留指令"，这些指令为字节码优化预留，当前版本功能未使能，暂不可用。
       

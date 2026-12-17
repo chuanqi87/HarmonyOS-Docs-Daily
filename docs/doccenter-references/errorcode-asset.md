@@ -4,7 +4,7 @@
 # 关键资产存储服务错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ko8e5Y03RU-MdPiHdsRa8Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/JHxMN3n9RjyiEvyklKNkBg/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -78,9 +78,9 @@ The asset already exists.
 请先确认写入同别名的关键资产是否符合预期，如果不符合需排查别名是否错误，如果符合则可通过以下任意一种方式处理：
      
       
-- 先调用[asset.remove](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetremove)删除同别名的关键资产，再调用[asset.add](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetadd)重新写入。
+- 先调用[asset.remove()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetremove)删除同别名的关键资产，再调用[asset.add()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetadd)重新写入。
       
-- 调用[asset.add](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetadd)时，指定参数asset.Tag.CONFLICT_RESOLUTION的值为asset.ConflictResolution.OVERWRITE。
+- 调用[asset.add()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetadd)时，指定参数asset.Tag.CONFLICT_RESOLUTION的值为asset.ConflictResolution.OVERWRITE。
      
     
     
@@ -200,7 +200,7 @@ The database operation failed.
 可能原因
      
       
-- 用户尚未调用过add接口，进行asset数据库的创建，此时数据库还没创建出来，直接查询，会有该报错。
+- 用户尚未调用过add()接口，进行asset数据库的创建，此时数据库还没创建出来，直接查询，会有该报错。
       
 - 数据库访问异常。
      
@@ -208,7 +208,7 @@ The database operation failed.
 处理步骤
      
       
-- 用户先调用add接口，将asset数据库创建出来之后再进行查询。
+- 用户先调用add()接口，将asset数据库创建出来之后再进行查询。
       
 - 查看错误信息，排查数据库异常原因。
      
@@ -371,11 +371,11 @@ The cache exceeds the limit.
      
 可能原因
      
-业务调用[asset.preQuery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetprequery)预查询后，没有通过[asset.postQuery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetpostquery)释放资源。
+业务调用[asset.preQuery()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetprequery)预查询后，没有通过[asset.postQuery()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetpostquery)释放资源。
      
 处理步骤
      
-业务调用[asset.preQuery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetprequery)预查询后，通过[asset.postQuery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetpostquery)释放资源。
+业务调用[asset.preQuery()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetprequery)预查询后，通过[asset.postQuery()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetpostquery)释放资源。
     
     
      []()[]()     

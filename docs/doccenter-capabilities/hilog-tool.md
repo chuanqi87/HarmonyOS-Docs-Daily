@@ -9,7 +9,7 @@
 
 当前hilog日志为编码后二进制形式保存的gz格式文件，开发者从设备/data/log/hilog路径下导出后无法直接解压查看，需要使用hilogtool工具进行解析，将转换为明文hilog日志。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/JWfWplB9Q12UNvRa43gNOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/k67utd7EQcmKNQg2vhoW6w/note_3.0-zh-cn.png) 
  
 当前机制下：kmsg日志不受影响，可直接查看；hilog日志，在shell窗口直接使用hilog命令在线查看日志，不受影响。
   
@@ -157,7 +157,7 @@ hilogtool parse -i D:\temp\hilog -d D:\temp\hilog\hilog_dict.20230908-142200.zip
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/P-cEwC2lSo2V0bUK2ew0pw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/gpB5FAKfT92ffnC8oDiwzg/note_3.0-zh-cn.png) 
  
 1.数据字典文件在data/log/hilog目录下，格式为：hilog_dict.2024xxxx-xxxxxx.zip，是设备启动时自动生成的，在解析日志时需要这个文件。
   
@@ -177,7 +177,7 @@ hilogtool parse -i D:\temp\hilog -d D:\temp\hilog\hilog_dict.20230908-142200.zip
 
 在当前日志所在目录，通过cmd进入shell窗口，在shell窗口直接执行hilogtool parse，即可进行解析操作，如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/2sPSbUMbR0apCLrtMsVrew/zh-cn_image_0000002793037516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/LsI2N4r5TjOniHBEsv1EMQ/zh-cn_image_0000002834385627.png)
  
   
 []()[]()
@@ -185,7 +185,7 @@ hilogtool parse -i D:\temp\hilog -d D:\temp\hilog\hilog_dict.20230908-142200.zip
 
 hilogtool parse -i D:\09-temp\dict-test -d D:\09-temp\dict-test
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/nZEEyEFWShqHt-vncK4ALQ/zh-cn_image_0000002792877546.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/q-yYcLK_TqGpBlFMez2RrQ/zh-cn_image_0000002805985936.png)
  
   
 []()[]()
@@ -193,7 +193,7 @@ hilogtool parse -i D:\09-temp\dict-test -d D:\09-temp\dict-test
 
 hilogtool parse -i D:\09-temp\dict-test\hilog.025.20231020-154659.gz -d D:\09-temp\dict-test
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Hw0C0lnuTzylDXY8FljpGg/zh-cn_image_0000002821837453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/FwdFv4XGQVmCCCiHyNsm_A/zh-cn_image_0000002834465619.png)
  
   
 []()[]()
@@ -219,7 +219,7 @@ pause
  
 脚本运行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Kz-BzTMBRyuOxRApIN1PRA/zh-cn_image_0000002821757455.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/APiXeW90SPyYB6Pdtki-Sw/zh-cn_image_0000002806145870.png)
  
   
 []()[]()

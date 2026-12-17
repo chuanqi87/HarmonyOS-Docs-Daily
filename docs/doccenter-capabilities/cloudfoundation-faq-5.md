@@ -12,7 +12,7 @@
 - 
 场景一：系统服务在应用安装期间预加载数据成功
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/OhSWLxY2T6W0v0YsaR4gXw/zh-cn_image_0000002821757895.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/YY5X2R-jTkaDnsAypwIOGA/zh-cn_image_0000002834386073.png)
   
 预加载数据成功时日志会提示：http onSuccess code: 200，并且提示预加载的数据大小：get rsp data, len 47（单位为字节）。
   
@@ -20,7 +20,7 @@
 - 
 场景二：应用调用getPrefetchResult接口获取预加载数据成功
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/6WWeHB_KQbq_wjROYH0APA/zh-cn_image_0000002793037958.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/yNeeJqivQrylAWyQDx7Scw/zh-cn_image_0000002805986386.png)
   
 数据获取成功时，无Error级别日志，会提示OnGetPreloadCache: end status:0。
   
@@ -28,7 +28,7 @@
 - 
 场景三：应用调用getPrefetchResult接口获取预加载数据失败
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/1Gq2dAVZTzaXG6tSVXrwHA/zh-cn_image_0000002792877988.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/e7dWJp_nTjGi1jtKs1_KLQ/zh-cn_image_0000002834466067.png)
   
 问题现象
   

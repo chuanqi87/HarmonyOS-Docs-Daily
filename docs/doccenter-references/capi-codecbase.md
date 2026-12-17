@@ -558,6 +558,22 @@ Cinepak视频编解码器的MIME类型。
           
 起始版本： 26.0.0
                  
+        
+          | OH_MD_KEY_VIDEO_SET_DMABUF_NAME_SUFFIX          |           
+设置视频编解码器DMABUF名称后缀的键，值类型为字符串。
+          
+后缀使用英文冒号:作为分隔符，拼接在编解码器内部DMABUF名称之后。最终的DMABUF名称格式为：{系统自定义字符串}:{后缀}。
+          
+后缀值的约束条件如下：
+          
+1. 仅允许ASCII可打印字符，若后缀包含任何非ASCII字符、空格、换行、制表符或其他不可见（控制）字符，将返回AV_ERR_INVALID_VAL。
+          
+2. 后缀必须至少包含一个非数字字符，否则将返回AV_ERR_INVALID_VAL。
+          
+该键是可选项，未设置时DMABUF名称保持不变。可通过[OH_VideoDecoder_Configure()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-videodecoder-h#oh_videodecoder_configure)或[OH_VideoEncoder_Configure()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-videoencoder-h#oh_videoencoder_configure)进行配置。
+          
+起始版本： 26.0.1
+                 
              
      
     

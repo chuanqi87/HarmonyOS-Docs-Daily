@@ -9,11 +9,11 @@
 
 - [应用泛PSS内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-extpssleak-fault-mode)：系统周期监控应用进程整体内存占用，如果应用进程未管理好持有的DMA、PSS、GPU等内存，就会导致应用进程整体内存膨胀，超过系统管控阈值。系统会在后台对应用进程进行管控，导致应用出现后台业务中断、冷启动等故障。此文围绕应用泛PSS内存泄漏问题，为开发者提供了开发态和运维态的分析思路，并以典型的PSS过大导致泛PSS内存泄漏的案例为例展示分析思路。
 
- 
+  
 []()[]()
 #### 泛PSS内存泄漏基本概念与故障检测机制
 
- 
+  
 []()[]()
 #### [h2]泛PSS内存以及泄漏概念介绍
 
@@ -22,12 +22,12 @@
 
 - DMA内存：在HarmonyOS上，DMA内存指DMA驱动分配的，支持在多进程、多硬件之间共享访问的RAM内存。详情可见：[DMA内存及泄漏概念介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section41401348165316)。
 
-- GPU内存：GPU专用板载显存或通过统一内存管理的图形/计算缓冲资源。详情可见：[GPU内存基础概念](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#section84161216133017)。
+- GPU内存：GPU专用板载显存或通过统一内存管理的图形/计算缓冲资源。详情可见：[GPU内存基础概念](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#gpu内存基础概念)。
 
 - [PSS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#pss)内存：进程实际占用的物理内存总量。计算方式为：将RSS和Swap内存中的共享部分按使用该内存的进程数量进行分摊后，再将其与进程私有内存相加。
 
  
- 
+  
 []()[]()
 #### [h2]泛PSS内存大小获取方式
 
@@ -36,12 +36,12 @@
 
 - PSS：使用[hidebug.getPss()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hidebug#hidebuggetpss)方法读取进程当前使用的PSS内存大小。
 
-- GPU：参考[GPU内存大小获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#section133116064920)。
+- GPU：参考[GPU内存大小获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#gpu内存大小获取方式)。
 
 - DMA：参考[DMA内存大小获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section714741117548)。
 
  
- 
+  
 []()[]()
 #### [h2]泛PSS内存泄漏检测原理
 
@@ -53,11 +53,10 @@
 - 如果检测到应用泄漏时，应用恰好处于前台，系统会等待应用切换到后台。等待一段时间后，系统会对应用泛PSS内存占用进行二次校验。
 
  
- 
+  
 []()[]()
 #### 故障感知
 
- 
 开发者可以按需订阅相关故障事件：
  
 
@@ -66,6 +65,7 @@
 - 订阅[应用终止事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-killed-events)，系统会对发生了泛PSS内存泄漏故障的应用进行管控，此时事件的终止原因为ResourceLeak(PSSSoftLeak)或者ResourceLeak(PSSLeak)。 开发者可以通过订阅此事件，快速判断本次发生的故障类型，也可以与其他应用终止事件汇总分析此类故障在所有故障中的占比。
 
  
+  
 []()[]()
 #### [h2]订阅资源泄漏事件
 
@@ -80,17 +80,23 @@ HiAppEvent eventInfo={"domain":"OS","name":"RESOURCE_OVERLIMIT","eventType":1,"p
 从收到的资源泄漏事件中，提取出以下有效信息：
  
 
-- resource_type字段的值为pss_memory，说明本次发生的资源泄漏问题属于泛PSS内存泄漏问题。
+- 
+resource_type字段的值为pss_memory，说明本次发生的资源泄漏问题属于泛PSS内存泄漏问题。
+  
 
-- external_log字段的值为["/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_1786179535693_21146.log","/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_1786179535694_21146.log"]，开发者可以通过此路径找到泛PSS内存泄漏故障日志。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/x0lhvTBXTnarGNbLrS0Ojg/note_3.0-zh-cn.png) 
-
+- 
+external_log字段的值为["/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_1786179535693_21146.log","/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_1786179535694_21146.log"]，开发者可以通过此路径找到泛PSS内存泄漏故障日志。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/NEMyMWzHRFyQJrmKA3xdMw/note_3.0-zh-cn.png) 
+  
 系统通过HiAppEvent下发的资源泄漏日志，默认无法通过文件名区分日志类型，需搜索关键词确认包含的内存维测信息。建议开发者参考[configEventPolicy接口参数设置说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events#configeventpolicy接口参数设置说明)，在resourceoverlimitpolicy中使能useRefinedLogFileName参数，开启资源泄漏日志精细化命名功能。开启后，开发者可直接通过文件名识别日志用途，推断维测信息。
- 
+  
 
- 
+  
 
-- memory字段的值为{"gpu":0,"ion":980344,"pss":2621223,"pss_detail":{......},"rss":0,"sys_avail_mem":10969088,"sys_free_mem":4494312,"sys_total_mem":16032868,"vss":0}，将其按照JSON格式整理后如下：
+- 
+memory字段的值为{"gpu":0,"ion":980344,"pss":2621223,"pss_detail":{......},"rss":0,"sys_avail_mem":10969088,"sys_free_mem":4494312,"sys_total_mem":16032868,"vss":0}，将其按照JSON格式整理后如下：
+  
 ```screen
 "memory": {
     "gpu": 0,
@@ -122,12 +128,12 @@ HiAppEvent eventInfo={"domain":"OS","name":"RESOURCE_OVERLIMIT","eventType":1,"p
     "vss": 0
 },
 ```
- 
+  
 开发者可以从"pss":2621223判断应用的PSS内存占用约2621223KB，是应用发生泛PSS内存泄漏的主要原因；从"ion": 980344判断应用的DMA内存占用约980344KB，是应用发生泛PSS内存泄漏的次要原因。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]订阅应用终止事件
 
@@ -141,21 +147,21 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
  
 其中，reason字段的值为ResourceLeak(PSSLeak)，foreground字段的值为false，说明应用处于后台时泛PSS内存超过系统管控阈值，系统在后台管控了此应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/oFJxNQYHTQuoh4bX1PriOQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/v4QD4F5JTfmqspHVCTX5xQ/note_3.0-zh-cn.png) 
+ 
 1. ResourceLeak(PSSSoftLeak)和ResourceLeak(PSSLeak)都代表应用泛PSS内存占用过大，系统对此应用进行了后台管控，开发者不用关注两个原因之间的差别。
- 
+  
 2. 如果应用在同一个生命周期内触发多次故障上报，那么这几次故障事件会持有相同的app_running_unique_id，开发者可以根据app_running_unique_id对应用发生的多个故障进行关联。
- 
+  
 
  
- 
+  
 []()[]()
 #### 日志规格与日志获取
 
 系统会在检测到应用发生泛PSS内存泄漏后，通过[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)将系统抓取的故障日志发送给应用沙箱，开发者可以从故障事件的external_log字段中提取出日志路径，并对提取出的维测日志进行分析。
  
- 
+  
 []()[]()
 #### [h2]日志规格
 
@@ -175,59 +181,43 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 - 内存栈日志，记录了抓栈期间进程申请的内存的调用栈。系统会根据当前占用的PSS、GPU和DMA内存大小，决定抓取的内存类型和范围。
 
  
- 
+  
 []()[]()
 #### [h2]内存栈日志获取方法
 
 泛PSS内存泄漏的运维态维测默认包含Smaps、jemalloc快照详细信息等基础维测日志。如果需要进一步定位到代码行，可参考以下方法获取内存栈日志进行下一步分析：
  
 
-- 应用自行通过[泛PSS内存大小获取方式](#section97711425164714)监听泛PSS内存大小，确定占用最大的内存类型，在合理的时机调用[OH_HiDebug_StartProfiler()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-hidebug-h#oh_hidebug_startprofiler)方法主动采集对应内存类型的内存调用栈日志。
+- 应用自行通过[泛PSS内存大小获取方式](#泛pss内存大小获取方式)监听泛PSS内存大小，确定占用最大的内存类型，在合理的时机调用[OH_HiDebug_StartProfiler()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-hidebug-h#oh_hidebug_startprofiler)方法主动采集对应内存类型的内存调用栈日志。
 
 - 通过用户描述、资源泄漏事件中的[页面切换日志](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pageswitch-log)或流水日志等信息推测故障复现路径，通过DevEco Studio中Profiler工具的Allocation功能抓取相关内存调用栈日志。
 
  
- 
+  
 []()[]()
 #### 运维态问题分析方法
 
-对于运维态泛PSS内存泄漏故障，开发者可以参考[订阅资源泄漏事件](#section151162273105)从事件提供的memory信息中找到占用最高的内存类型。开发者可以优先结合获取的维测日志分析top内存占用问题，不同内存类型及其分析方法见下表：
+对于运维态泛PSS内存泄漏故障，开发者可以参考[订阅资源泄漏事件](#订阅资源泄漏事件)从事件提供的memory信息中找到占用最高的内存类型。开发者可以优先结合获取的维测日志分析top内存占用问题，不同内存类型及其分析方法见下表：
   
 
 
- | 
-内存类型
-   | 
-问题分析方法
+ | 内存类型  | 问题分析方法 
   
-  
- | 
-PSS
-   | 
-优先参考[PSS基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-extpssleak-fault-mode-overreview#section28196459359)初步定界至二级根因，如果已经通过[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section18531162841113)获取到了应用内存栈维测日志，那么可以根据[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section94641340515)定位至泄漏点。
-  
+ | PSS  | 优先参考[PSS基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-extpssleak-fault-mode-overreview#pss基础日志分析方法)初步定界至二级根因，如果已经通过[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志获取方法)获取到了应用内存栈维测日志，那么可以根据[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志分析方法)定位至泄漏点。 
  
- | 
-DMA
-   | 
-参考DMA内存泄漏[运维态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#section1045562816)定位至内存泄漏点。
-  
+ | DMA  | 参考DMA内存泄漏[运维态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#运维态问题分析方法)定位至内存泄漏点。 
  
- | 
-GPU
-   | 
-参考GPU内存泄漏[运维态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#section1045562816)定位至内存泄漏点。
-  
+ | GPU  | 参考GPU内存泄漏[运维态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#运维态问题分析方法)定位至内存泄漏点。 
   
  
  
- 
+  
 []()[]()
 #### [h2]PSS基础日志分析方法
 
 对于PSS内存泄漏，开发者可以优先分析Smaps日志，将问题定界至NativeHeap堆过大、匿名映射过大等二级根因。
  
-将所有内存按照内存类别（Category）聚类并按照总内存占用排序，找到Pss+SwapPss占用最高的内存类型，并参考[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section112542151112)映射出本次内存泄漏问题的二级根因。如：从以下维测信息中可以确定AnonPage other类型的内存使用了9947148KB的PSS内存和292948KB的SwapPss内存，占用最高。开发者可以明确此问题的二级根因为其他匿名页映射大，并参考[匿名映射过大导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-anon-fault-mode)进行后续定位。
+将所有内存按照内存类别（Category）聚类并按照总内存占用排序，找到Pss+SwapPss占用最高的内存类型，并参考[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#基础日志分析方法)映射出本次内存泄漏问题的二级根因。如：从以下维测信息中可以确定AnonPage other类型的内存使用了9947148KB的PSS内存和292948KB的SwapPss内存，占用最高。开发者可以明确此问题的二级根因为其他匿名页映射大，并参考[匿名映射过大导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-anon-fault-mode)进行后续定位。
  
 ```screen
                                     Shared      Shared      Private     Private
@@ -248,22 +238,26 @@ Size        Rss         Pss         Clean       Dirty       Clean       Dirty   
 ......
 ```
  
- 
+  
 []()[]()
 #### 开发态问题分析方法
 
- 
 对于在开发验证过程中遇到的泛PSS内存泄漏问题，或者运维态遇到的已知场景的泛PSS内存泄漏问题，开发者可以在本地使用DevEco Studio中Profiler工具的Allocation功能、hidumper等开发工具复现问题并抓取维测日志进行分析。
  
+  
 []()[]()
 #### [h2]故障分析工具说明
 
 
 - [hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper)：在内存泄漏故障问题定位分析过程中，开发者可以使用以下指令抓取维测日志辅助问题定位。
 
-- 使用[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)中的“hidumper --mem pid”命令获取指定进程的内存使用情况，pid为指定的进程号。
+- 
+使用[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)中的“hidumper --mem pid”命令获取指定进程的内存使用情况，pid为指定的进程号。
+  
 
-- 使用[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)中的“hidumper --mem-smaps pid”命令获取指定进程的详细内存使用情况，pid为指定的进程号。开发者可以参考[PSS基础日志分析方法](#section28196459359)对PSS内存泄漏问题作初步分析。执行命令后的输出结果如下：
+- 
+使用[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)中的“hidumper --mem-smaps pid”命令获取指定进程的详细内存使用情况，pid为指定的进程号。开发者可以参考[PSS基础日志分析方法](#pss基础日志分析方法)对PSS内存泄漏问题作初步分析。执行命令后的输出结果如下：
+  
 ```screen
 # hidumper --mem-smaps 9598
 
@@ -296,9 +290,11 @@ Size        Rss         Pss         Clean       Dirty       Clean       Dirty   
 28          0           0           0           0           0           0           0           0           1           stack                            [anon:signal_stack:9820]
 ......
 ```
- 
+  
 
-- 使用[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)中的“hidumper --mem pid --show-dmabuf”命令获取指定pid的内存使用情况，并打印DMA内存详细信息。开发者获取的DMA内存详细信息等效于通过[订阅资源泄漏事件](#section151162273105)获取的DMA内存泄漏故障日志，开发者可以参考[DMA内存基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section170311436201)对DMA内存占用问题作初步分析。执行命令后的输出结果如下：
+- 
+使用[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)中的“hidumper --mem pid --show-dmabuf”命令获取指定pid的内存使用情况，并打印DMA内存详细信息。开发者获取的DMA内存详细信息等效于通过[订阅资源泄漏事件](#订阅资源泄漏事件)获取的DMA内存泄漏故障日志，开发者可以参考[DMA内存基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section170311436201)对DMA内存占用问题作初步分析。执行命令后的输出结果如下：
+  
 ```screen
 -------------------------------[memory]-------------------------------
 
@@ -352,9 +348,11 @@ xample.dfx_test        23338        312        13418496          825         142
 Ashmem:
 Total Ashmem:3372 kB
 ```
- 
+  
 
-- 使用[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)中的“hidumper --mem pid --show-gpumem”命令获取指定pid的内存使用情况，并打印GPU内存详细信息。详细信息可参考[ASHMEM/DMA/GPU/GPU_RS内存泄漏日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-guidelines#ashmemdmagpugpu_rs内存泄漏日志规格)中gpu内存泄漏字段说明。开发者可以参考[GPU内存基础维测分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#section1971511522381)对GPU内存占用问题作初步分析。执行命令后的输出结果如下：
+- 
+使用[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)中的“hidumper --mem pid --show-gpumem”命令获取指定pid的内存使用情况，并打印GPU内存详细信息。详细信息可参考[ASHMEM/DMA/GPU/GPU_RS内存泄漏日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-guidelines#ashmemdmagpugpu_rs内存泄漏日志规格)中gpu内存泄漏字段说明。开发者可以参考[GPU内存基础维测分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#gpu内存基础维测分析方法)对GPU内存占用问题作初步分析。执行命令后的输出结果如下：
+  
 ```screen
 # hidumper --mem 55126 --show-gpumem
 
@@ -436,48 +434,33 @@ C: gles default device (Total memory: 14721)
  12:                    1 / 2048
  14:                    1 / 10688
 ```
- 
+  
 
- 
+  
 
 - [hiprofiler](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiprofiler)：开发者可以根据应用进程内存占用分布，使用对应的命令抓取内存栈，来分析此问题的泄漏点。
 
 - DevEco Profiler调优工具：开发者可以通过使用DevEco Studio中Profiler工具的Allocation功能对应用进程的内存申请趋势、内存占用分布以及内存申请调用栈进行分析，定位出具体泄漏点。更多功能可参考[DevEco Profiler调优工具简介](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/2d1qMqNZSCqWmRuM8K9sAg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/T6GsBnZUQv6baJGDhMdfgA/note_3.0-zh-cn.png) 
+ 
 hidumper命令行工具更多用于实时观察应用的内存占用和进程内存使用分布，无法帮助开发者直接定位到内存泄漏点。hiprofiler命令行工具则仅能抓取预设时长的内存栈日志，无图形化界面，多用于压测场景使用脚本周期抓取维测日志。而DevEco Studio的Profiler调优功能不仅能图形化展示应用的内存增长趋势，还可以抓取出录制过程中应用申请的内存和对应的内存调用栈直接分析。因此，推荐开发者在开发态分析问题时优先使用DevEco Profiler调优工具分析泛PSS内存泄漏问题。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]故障分析方法
 
-开发者在调试过程中，如果遇到应用后台业务中断或者应用冷启动问题，可以通过[订阅应用终止事件](#section19969124021018)或者[订阅资源泄漏事件](#section151162273105)感知当前是否发生了泛PSS内存泄漏故障，并根据资源泄漏事件中的memory字段确定此次泛PSS内存泄漏故障的top根因。开发者可以根据确定的top内存类型参考各自的分析方法抓取维测日志并分析，不同内存类型及其分析方法见下表：
+开发者在调试过程中，如果遇到应用后台业务中断或者应用冷启动问题，可以通过[订阅应用终止事件](#订阅应用终止事件)或者[订阅资源泄漏事件](#订阅资源泄漏事件)感知当前是否发生了泛PSS内存泄漏故障，并根据资源泄漏事件中的memory字段确定此次泛PSS内存泄漏故障的top根因。开发者可以根据确定的top内存类型参考各自的分析方法抓取维测日志并分析，不同内存类型及其分析方法见下表：
   
 
 
- | 
-top内存类型
-   | 
-问题分析方法
+ | top内存类型  | 问题分析方法 
   
-  
- | 
-PSS
-   | 
-PSS实际为去重后的RSS内存，因此分析方法可参考RSS内存泄漏[故障分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section2982114911114)。
-  
+ | PSS  | PSS实际为去重后的RSS内存，因此分析方法可参考RSS内存泄漏[故障分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#故障分析方法)。 
  
- | 
-DMA
-   | 
-参考DMA内存泄漏[故障分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section198045621516)。
-  
+ | DMA  | 参考DMA内存泄漏[故障分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#故障分析方法)。 
  
- | 
-GPU
-   | 
-参考GPU内存泄漏[故障分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#section113804961519)。
+ | GPU  | 参考GPU内存泄漏[故障分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview#故障分析方法)。

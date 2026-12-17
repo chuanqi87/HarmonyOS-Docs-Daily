@@ -88,9 +88,9 @@ OH_Drawing_PixelMap *pixelMap = OH_Drawing_PixelMapGetFromOhPixelMapNative(pixel
       
 其中采样选项对象（OH_Drawing_SamplingOptions）表示了从原始像素数据（即Bitmap）中采样以生成新的像素值的具体方式，具体可见[drawing_sampling_options.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-sampling-options-h)。
       
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/JDqZ1N6CQ4mdToWYGIt-yw/caution_3.0-zh-cn.png)        
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/h9s6oKekQEyQDSxJ9hIkUA/caution_3.0-zh-cn.png)        
         
-通过Canvas相关接口绘制PixelMap时，仅支持像素格式为PIXEL_FORMAT_RGB_565、PIXEL_FORMAT_RGBA_8888、PIXEL_FORMAT_BGRA_8888、PIXEL_FORMAT_ALPHA_8和PIXEL_FORMAT_RGBA_F16的PixelMap。
+通过Canvas相关接口绘制PixelMap时，仅支持像素格式为PIXEL_FORMAT_RGB_565、PIXEL_FORMAT_RGBA_8888、PIXEL_FORMAT_BGRA_8888、PIXEL_FORMAT_ALPHA_8、PIXEL_FORMAT_RGBA_F16和PIXEL_FORMAT_RGBA_1010102的PixelMap。
        
       
       
@@ -122,7 +122,7 @@ delete[] pixels;
       
 绘制效果如下：
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/On42TaA8RZaDC2y2eIcfbg/zh-cn_image_0000002792877750.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/K7LXgXZsRzG0qDyPJcIo9A/zh-cn_image_0000002805986144.jpg)
      
     
     

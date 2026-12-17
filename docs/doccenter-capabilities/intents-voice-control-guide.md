@@ -57,7 +57,7 @@ HarmonyOS可视可说能力分为系统级和接入式两种方案，开发者�
      
 可视可说适配的整体交互流程如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/jBmyqBKbTNqQ5G-DQb6QEA/zh-cn_image_0000002792878474.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/yXWkF3L6QMuL7pKqGwxX4Q/zh-cn_image_0000002805986874.png)
      
       
 - 初始化：用户唤醒语音助手后，语音助手通过Intents Kit向应用建立连接。
@@ -203,7 +203,7 @@ onGetSupportStatus(): visibleVoiceControl.SupportStatus {
 - markCount为0：由应用自行管理角标展示，语音助手不再分配索引区间。应用需在界面变化时自行刷新角标，直到语音助手退出时触发隐藏角标回调（onHideCornerMark）。
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/RsbflxLJRR2CrX6aOu4HnQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Gwm0xaWCQ9KyLtKYCt8Akw/note_3.0-zh-cn.png)         
          
 onAllocateCornerMark、onShowCornerMark、onGetVisibleInfo的执行有时延有要求，避免在这些方法中执行耗时操作。
         
@@ -363,7 +363,7 @@ onExecuteSelect(context: visibleVoiceControl.VisibleVoiceControlContext,
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/hs0nEknQSKytWQOk6K24dA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/RZE0Q-EWQk6USsp1tpfkjg/note_3.0-zh-cn.png)         
          
           
 - 在执行回调中如需发起网络请求，应处理网络超时或失败场景，及时返回ResultCode.FAILURE并提供友好的speechText提示用户。
@@ -392,7 +392,7 @@ onDisconnect(): void {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/SOl1CUf9SYO3h87Qw5Raeg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/hZOqzcvdQNafzWxmfzGwkQ/note_3.0-zh-cn.png)         
          
 onDisconnect回调在语音助手崩溃场景下也可收到通知，应用通过实现该接口清理所有可视可说相关状态。
         
@@ -412,7 +412,7 @@ notifyChange(): void {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/4B7cilIRQeStFWvzNpvTDA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ffsKOVSGRSKoFaNBN1zvwg/note_3.0-zh-cn.png)         
          
 界面加载过程中的信息不可上报，否则可能影响热词生效。
         

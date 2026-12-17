@@ -485,7 +485,7 @@ reportIncomingCall(voipCallAttribute: VoipCallAttribute): Promise<ErrorReason>
 
  | 参数名  | 类型  | 必填  | 说明 
   
- | voipCallAttribute  | [VoipCallAttribute](#voipcallattribute)  | 是  | 应用内通话详细信息如用户头像、用户昵称、通话唯一标识等，详情请参见[VoipCallAttribute](#voipcallattribute)。（应用上报去电时，VoipCallAttribute中的voipCallState属性必须为VOIP_CALL_STATE_DIALING。） 
+ | voipCallAttribute  | [VoipCallAttribute](#voipcallattribute)  | 是  | 应用内通话详细信息如用户头像、用户昵称、通话唯一标识等，详情请参见[VoipCallAttribute](#voipcallattribute)。 
   
  
  
@@ -536,7 +536,7 @@ interface Content {
 
 export default class VoipAbility extends UIAbility {
   onCreate(): void {
-    hilog.info(0x0000, 'testTag', 'VoipExtAbility onCreate.');
+    hilog.info(0x0000, 'testTag', 'VoipAbility onCreate.');
     try {
       pushService.receiveMessage('VoIP', this, async (data) => {
         let content: Content = JSON.parse(data.data);
@@ -582,7 +582,7 @@ export default class VoipAbility extends UIAbility {
       hilog.error(0x0000, 'testTag', 'Failed to receive message: %{public}d %{public}s', e.code, e.message);
     }
 
-    hilog.info(0x0000, 'testTag', 'Succeeded in registering VoIP.');
+    hilog.info(0x0000, 'testTag', 'Succeeded in reporting incoming call.');
   }
 }
 ```
@@ -607,7 +607,7 @@ reportOutgoingCall(voipCallAttribute: VoipCallAttribute): Promise<ErrorReason>
 
  | 参数名  | 类型  | 必填  | 说明 
   
- | voipCallAttribute  | [VoipCallAttribute](#voipcallattribute)  | 是  | 应用内通话详细信息如用户头像、用户昵称、通话唯一标识等，详情请参见[VoipCallAttribute](#voipcallattribute)。 
+ | voipCallAttribute  | [VoipCallAttribute](#voipcallattribute)  | 是  | 应用内通话详细信息如用户头像、用户昵称、通话唯一标识等，详情请参见[VoipCallAttribute](#voipcallattribute)。（应用上报去电时，VoipCallAttribute中的voipCallState属性必须为VOIP_CALL_STATE_DIALING。） 
   
  
  
@@ -703,7 +703,7 @@ export default class VoipExtAbility extends UIAbility {
       hilog.error(0x0000, 'testTag', 'Failed to receive message: %{public}d %{public}s', e.code, e.message);
     }
     
-    hilog.info(0x0000, 'testTag', 'Succeeded in registering VoIP.');
+    hilog.info(0x0000, 'testTag', 'Succeeded in reporting outgoing call.');
   }
 }
 ```
@@ -795,8 +795,6 @@ export default class VoipExtAbility extends UIAbility {
       let e: BusinessError = err as BusinessError;
       hilog.error(0x0000, 'testTag', 'Failed to receive message: %{public}d %{public}s', e.code, e.message);
     }
-    
-    hilog.info(0x0000, 'testTag', 'Succeeded in registering VoIP.');
   }
 }
 ```

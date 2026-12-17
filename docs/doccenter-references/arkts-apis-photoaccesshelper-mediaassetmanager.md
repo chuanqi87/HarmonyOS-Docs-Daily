@@ -6,7 +6,7 @@
     
 媒体资产管理类，管理媒体资源读取。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/BLIDGZZiS_WdYe4NsWN7xA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/kB-9CVbCT-iCTYMHOjUUvw/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -412,6 +412,12 @@ static requestVideoFile(context: Context, asset: PhotoAsset, requestOptions: Req
 Capability not supported.
           
 适用版本：15+
+                 
+        
+          | 23800151          |           
+Scene parameters validate failed, possible causes: A request with the same parameters is currently being processed.
+          
+适用版本：22+
                  
         
           | 14000011          |           

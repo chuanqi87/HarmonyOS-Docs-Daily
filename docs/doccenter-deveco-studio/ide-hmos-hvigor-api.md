@@ -7,7 +7,7 @@
 []()[]()
 #### Hvigor预置对象
 
-"hvigor"对象是一个预定义的Hvigor对象，表示当前正在执行的Hvigor构建引擎的实例，通过"hvigor"对象可以获得有关构建的一些信息和操作。
+hvigor是一个预定义的Hvigor对象，表示当前正在执行的Hvigor构建引擎的实例，通过hvigor对象可以获得有关构建的一些信息和操作。
  
  
 []()[]()
@@ -40,7 +40,7 @@ getRootNode(): HvigorNode
  | 
 [HvigorNode](#section14832104719474)
    | 
-hvigor根节点对象
+hvigor根节点对象。
   
   
  
@@ -75,7 +75,7 @@ getAllNodes(): HvigorNode[]
  | 
 [HvigorNode](#section14832104719474)[]
    | 
-hvigor所有节点对象的数组
+hvigor所有节点对象的数组。
   
   
  
@@ -156,7 +156,7 @@ string
  | 
 [HvigorNode](#section14832104719474) | undefined
    | 
-根据名称找到的节点对象，如果不存在则返回undefined
+根据名称找到的节点对象，如果不存在则返回undefined。
   
   
  
@@ -191,7 +191,7 @@ getHvigorConfig(): HvigorConfig
  | 
 [HvigorConfig](#section7253174081515)
    | 
-HvigorConfig对象
+HvigorConfig对象。
   
   
  
@@ -226,7 +226,7 @@ getParameter(): Parameter
  | 
 [Parameter](#section18886457152915)
    | 
-Parameter对象
+Parameter对象。
   
   
  
@@ -261,7 +261,7 @@ getHvigorVersion(): string
  | 
 string
    | 
-Hvigor的版本号
+Hvigor的版本号。
   
   
  
@@ -304,12 +304,12 @@ fn
    | 
 是
    | 
-一个入参为空或者为hvigorConfig的方法
+一个入参为空或者为hvigorConfig的方法。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/EqSQ4sgFRIW6QNsj0fmC0Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/94O6j4DRSK2MaGeTwaTZ6Q/note_3.0-zh-cn.png) 
 
 此API写在[hvigorconfig.ts文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section810245135914)中才会生效，在构建生命周期的初始化阶段被执行。
  
@@ -356,12 +356,12 @@ fn
    | 
 是
    | 
-一个入参为空或者为HvigorNode的方法
+一个入参为空或者为HvigorNode的方法。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/mds2lxCaSb66_AacqxoI2g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/kbGoKutHSw6gUN5HZA4iyQ/note_3.0-zh-cn.png) 
 
 此API写在[hvigorconfig.ts文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section810245135914)中才会生效，在构建生命周期的初始化阶段被执行。
  
@@ -408,7 +408,7 @@ fn
    | 
 是
    | 
-一个入参为空或者为HvigorNode的方法
+一个入参为空或者为HvigorNode的方法。
   
   
  
@@ -453,12 +453,12 @@ fn
    | 
 是
    | 
-一个入参为空或者为Hvigor对象的方法
+一个入参为空或者为Hvigor对象的方法。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Rc2erhtMQqaD8bmaabq32w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/6l7bUsX6Qqq2FM9qel3X4w/note_3.0-zh-cn.png) 
 
 此API写在[hvigorconfig.ts文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section810245135914)中才会生效，在构建生命周期的初始化阶段被执行。
  
@@ -505,7 +505,7 @@ fn
    | 
 是
    | 
-一个入参为空或者为Hvigor对象的方法
+一个入参为空或者为Hvigor对象的方法。
   
   
  
@@ -556,7 +556,7 @@ fn
    | 
 是
    | 
-一个入参为空或者为Hvigor对象的方法
+一个入参为空或者为Hvigor对象的方法。
   
   
  
@@ -601,7 +601,7 @@ fn
    | 
 是
    | 
-一个入参为空或者为BuildResult对象的方法
+一个入参为空或者为BuildResult对象的方法。
   
   
  
@@ -640,7 +640,7 @@ getCommandEntryTask(): string[] | undefined
  | 
 string[] | undefined
    | 
-构建的入口任务名字符串数组，如果不存在返回undefined
+构建的入口任务名字符串数组，如果不存在返回undefined。
   
   
  
@@ -683,7 +683,7 @@ string
    | 
 是
    | 
-任务名
+任务名。
   
   
  
@@ -701,7 +701,7 @@ string
  | 
 boolean
    | 
-是否是入口任务
+是否是入口任务。
   
   
  
@@ -744,7 +744,7 @@ string
    | 
 是
    | 
-hvigorfile.ts脚本全路径
+hvigorfile.ts脚本全路径。
   
   
  
@@ -762,7 +762,7 @@ hvigorfile.ts脚本全路径
  | 
 [HvigorNode](#section14832104719474) | undefined
    | 
-hvigor节点对象，如果入参scriptPath未指向本工程内的hvigorfile.ts则返回undefined
+hvigor节点对象，如果入参scriptPath未指向本工程内的hvigorfile.ts则返回undefined。
   
   
  
@@ -929,7 +929,7 @@ getRootNodeDescriptor(): HvigorNodeDescriptor
  | 
 [HvigorNodeDescriptor](#section1914012226435)
    | 
-根节点的节点描述对象
+根节点的节点描述对象。
   
   
  
@@ -964,7 +964,7 @@ getAllNodeDescriptor(): HvigorNodeDescriptor[]
  | 
 [HvigorNodeDescriptor](#section1914012226435)[]
    | 
-所有节点的节点描述对象
+所有节点的节点描述对象。
   
   
  
@@ -1007,7 +1007,7 @@ string
    | 
 是
    | 
-根据此name查找NodeDescriptor
+根据此name查找NodeDescriptor。
   
   
  
@@ -1025,7 +1025,7 @@ string
  | 
 [HvigorNodeDescriptor](#section1914012226435)
    | 
-根据名称获取的节点描述对象
+根据名称获取的节点描述对象。
   
   
  
@@ -1068,7 +1068,7 @@ string
    | 
 是
    | 
-要添加的node的name
+要添加的node的name。
   
  
  | 
@@ -1078,7 +1078,7 @@ string
    | 
 是
    | 
-要添加的node的srcPath
+要添加的node的srcPath。
   
  
  | 
@@ -1088,12 +1088,12 @@ Record<string, any>
    | 
 否
    | 
-可以通过此参数传入额外的配置信息，会被解析成为此node的targets
+可以通过此参数传入额外的配置信息，会被解析成为此node的targets。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/U0NtFJwtRSCn54PDcZZbwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/yrmDCBEATxKvlsxhFl4Thw/note_3.0-zh-cn.png) 
 
 此API写在[hvigorconfig.ts文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section810245135914)中才会生效，在构建生命周期的初始化阶段被执行。
  
@@ -1165,12 +1165,12 @@ string
    | 
 是
    | 
-要排除的node的name
+要排除的node的name。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/8zro3DMzTHaUtgfX0aIDBw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/CFVl6iUxTpOBes880SPyAg/note_3.0-zh-cn.png) 
 
 此API写在[hvigorconfig.ts文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section810245135914)中才会生效，在构建生命周期的初始化阶段被执行。
  
@@ -1217,7 +1217,7 @@ string
    | 
 否
    | 
-节点的名称
+节点的名称。
    | 
 Hvigor 4.3.0
   
@@ -1229,7 +1229,7 @@ string
    | 
 否
    | 
-节点的src路径
+节点的src路径。
    | 
 Hvigor 4.3.0
   
@@ -1241,7 +1241,7 @@ Map<string, any>
    | 
 否
    | 
-自定义属性，用来保存传递数据
+自定义属性，用来保存传递数据。
    | 
 Hvigor 4.3.0
   
@@ -1271,7 +1271,7 @@ getChildNode(): HvigorNodeDescriptor[] | undefined
  | 
 [HvigorNodeDescriptor](#section1914012226435)[] | undefined
    | 
-所有的子节点描述对象，不存在子节点则返回undefined
+所有的子节点描述对象，不存在子节点则返回undefined。
   
   
  
@@ -1312,7 +1312,7 @@ getRootNode(): HvigorNodeDescriptor
  | 
 [HvigorNodeDescriptor](#section1914012226435)
    | 
-根节点的节点描述对象
+根节点的节点描述对象。
   
   
  
@@ -1332,7 +1332,7 @@ console.log(`rootNode name: ${entryNodeDescriptor.getRootNode().name}`);
 []()[]()
 #### Product
 
-HarmonyOS应用工程级配置中的Product信息接口。在调用Product的接口前，可以先通过OhosAppContext的[getCurrentProduct](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-build-expanding-context#section962214395515)方法来获取本对象。
+HarmonyOS应用工程级配置中的Product信息接口。在调用Product的接口前，可以先通过OhosAppContext的[getCurrentProduct()](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-build-expanding-context#section962214395515)方法来获取本对象。
  
  
 []()[]()
@@ -1363,7 +1363,7 @@ getProductName: () => string
  | 
 string
    | 
-product名称
+product名称。
   
   
  
@@ -1414,7 +1414,7 @@ getBundleType: () => string
  | 
 string
    | 
-bundleType值
+bundleType值。
   
   
  
@@ -1466,7 +1466,7 @@ getBundleName: () => string
  | 
 string
    | 
-bundleName值
+bundleName值。
   
   
  
@@ -1519,7 +1519,7 @@ getOutputArtifactName: () => string | undefined
  | 
 string | undefined
    | 
-自定义的应用包名称，不存在则返回undefined
+自定义的应用包名称，不存在则返回undefined。
   
   
  
@@ -1586,7 +1586,7 @@ getCurrentProduct: () => Product
  | 
 [Product](#section1553414254713)
    | 
-当前构建target应用的Product对象
+当前构建target应用的Product对象。
   
   
  
@@ -1640,7 +1640,7 @@ getBuildTargetOutputPath: () => string
  | 
 string
    | 
-当前target构建产物输出路径
+当前target构建产物输出路径。
   
   
  
@@ -1694,7 +1694,7 @@ getTargetName: () => string
  | 
 string
    | 
-target名称
+target名称。
   
   
  
@@ -1750,7 +1750,7 @@ getBuildOption: () => BuildOption
  | 
 [BuildOption](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-build-profile#section1010733210421)
    | 
-模块target在本次构建过程中使用的buildOption信息
+模块target在本次构建过程中使用的buildOption信息。
   
   
  
@@ -1806,7 +1806,7 @@ getModulePathDetails: () => PathDetails
  | 
 [PathDetails](#section1182334313507)
    | 
-模块级路径信息
+模块级路径信息。
   
   
  
@@ -1843,7 +1843,7 @@ export default {
 []()[]()
 #### PathDetails
 
-模块级路径信息。在调用PathDetails的接口前，可以先通过[getModulePathDetails](#section5902751035)方法来获取本对象。
+模块级路径信息。在调用PathDetails的接口前，可以先通过[getModulePathDetails()](#section5902751035)方法来获取本对象。
  
  
 []()[]()
@@ -2060,7 +2060,7 @@ string
    | 
 是
    | 
-properties配置中的key
+properties配置中的key。
   
   
  
@@ -2078,7 +2078,7 @@ properties配置中的key
  | 
 any | undefined
    | 
-properties配置中指定key对应的value值（string，number, boolean类型），若不存在配置时返回undefined
+properties配置中指定key对应的value值（string，number，boolean类型），若不存在配置时返回undefined。
   
   
  
@@ -2122,7 +2122,7 @@ getProperties(): Properties
  | 
 Properties
    | 
-Properties配置对象
+Properties配置对象。
   
   
  
@@ -2174,7 +2174,7 @@ string
    | 
 是
    | 
-hvigor-config.json5配置文件中properties字段的key值
+hvigor-config.json5配置文件中properties字段的key值。
   
  
  | 
@@ -2184,12 +2184,12 @@ any
    | 
 是
    | 
-hvigor-config.json5配置文件中properties字段的key值对应的value值
+hvigor-config.json5配置文件中properties字段的key值对应的value值。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/-6Q3rhSlTiKWmDZ93VH7SA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/39p-erU7TfuXdsGn4Cw67A/note_3.0-zh-cn.png) 
 
 在模块级hvigorfile.ts中调用该API不生效，请在工程级hvigorfile.ts中调用。
  
@@ -2250,7 +2250,7 @@ string
    | 
 是
    | 
-命令行参数-p配置中的key
+命令行参数-p配置中的key。
   
   
  
@@ -2268,7 +2268,7 @@ string
  | 
 string | undefined
    | 
-指定key值对应的-p参数对应的value，配置不存在时undefined
+指定key值对应的-p参数对应的value，配置不存在时undefined。
   
   
  
@@ -2310,7 +2310,7 @@ getExtParams(): Record<string, string>
  | 
 Record<string, string>
    | 
-命令行中所有配置的-p参数集合对象
+命令行中所有配置的-p参数集合对象。
   
   
  
@@ -2356,7 +2356,7 @@ StartParams
    | 
 daemon: boolean
    | 
-守护进程启用状态，true开启（默认开启）、false关闭
+守护进程启用状态，true开启（默认开启）、false关闭。
   
  
  | 
@@ -2364,7 +2364,7 @@ StartParams
    | 
 parallel: boolean
    | 
-并行编译能力启用状态，true开启（默认开启）、false关闭
+并行编译能力启用状态，true开启（默认开启）、false关闭。
   
  
  | 
@@ -2372,7 +2372,7 @@ StartParams
    | 
 incremental: boolean
    | 
-增量编译能力启用状态，true开启（默认开启）、false关闭
+增量编译能力启用状态，true开启（默认开启）、false关闭。
   
  
  | 
@@ -2380,7 +2380,7 @@ StartParams
    | 
 logLevel: string
    | 
-当前日志级别，info、debug、warn、error等
+当前日志级别，info、debug、warn、error等。
   
  
  | 
@@ -2388,7 +2388,7 @@ StartParams
    | 
 typeCheck: boolean
    | 
-hvigorfile.ts的类型检查，true开启、false关闭（默认关闭）
+hvigorfile.ts的类型检查，true开启、false关闭（默认关闭）。
   
   
  
@@ -2425,7 +2425,7 @@ getWorkspaceDir(): string
  | 
 string
    | 
-Hvigor工作空间路径
+Hvigor工作空间路径。
   
   
  
@@ -2442,7 +2442,7 @@ console.log(workspaceDir);
 []()[]()
 #### HvigorNode
 
-"HvigorNode"是hvigor中的节点模型接口，Hvigor工程中都有一个根模块对应的节点对象和每个子模块对应的节点对象，节点对象均为HvigorNode接口的实现。节点对象包含了该模块的配置，属性和任务等。
+HvigorNode是hvigor中的节点模型接口，Hvigor工程中都有一个根模块对应的节点对象和每个子模块对应的节点对象，节点对象均为HvigorNode接口的实现。节点对象包含了该模块的配置，属性和任务等。
  
  
 []()[]()
@@ -2456,7 +2456,7 @@ import { HvigorNode } from '@ohos/hvigor';
 []()[]()
 #### [h2]获取实例
 
-获取hvigorNode实例有多种方法，包括hvigor对象的[getRootNode](#section10705432367)和[getAllNodes](#section16393827185)方法、[getNode](#section208181154171019)方法、HvigorPlugin的[apply](#section2027815313120)方法都可以获取到hvigorNode实例。
+获取hvigorNode实例有多种方法，包括hvigor对象的[getRootNode()](#section10705432367)和[getAllNodes()](#section16393827185)方法、[getNode()](#section208181154171019)方法、HvigorPlugin的[apply()](#section2027815313120)方法都可以获取到hvigorNode实例。
  
 以HvigorPlugin的apply方法为例，示例如下：
  
@@ -2505,7 +2505,7 @@ task
    | 
 是
    | 
-HvigorTask的实现
+HvigorTask的实现。
   
   
  
@@ -2553,7 +2553,7 @@ string
    | 
 是
    | 
-任务名称
+任务名称。
   
   
  
@@ -2606,7 +2606,7 @@ getNodeName: () => string
  | 
 string
    | 
-节点名称
+节点名称。
   
   
  
@@ -2641,7 +2641,7 @@ getNodePath: () => string
  | 
 string
    | 
-节点路径
+节点路径。
   
   
  
@@ -2676,7 +2676,7 @@ getParentNode: () => HvigorNode | undefined
  | 
 [HvigorNode](#section14832104719474) | undefined
    | 
-节点对象或undefined
+节点对象或undefined。
   
   
  
@@ -2696,7 +2696,7 @@ subNodes: (callbackfn: (node: HvigorNode) => void) => void
  
 遍历当前节点下的子节点执行回调函数。可通过此接口在工程节点操作节点对象。
  
-补充：工程节点比模块节点优先加载，若需操作子节点，需使用hvigor.nodesEvaluated接口等待全部节点加载完成，才能操作子节点对象。
+补充：工程节点比模块节点优先加载，若需操作子节点，需使用hvigor.nodesEvaluated()接口等待全部节点加载完成，才能操作子节点对象。
  
 起始版本：Hvigor 4.0.2
  
@@ -2721,7 +2721,7 @@ callbackfn
    | 
 是
    | 
-入参类型为HvigorNode，返回类型为void的函数
+入参类型为HvigorNode，返回类型为void的函数。
   
   
  
@@ -2783,7 +2783,7 @@ string
    | 
 是
    | 
-节点名称
+节点名称。
   
   
  
@@ -2801,7 +2801,7 @@ string
  | 
 [HvigorNode](#section14832104719474) | undefined
    | 
-节点对象或undefined
+节点对象或undefined。
   
   
  
@@ -2861,7 +2861,7 @@ string
    | 
 是
    | 
-插件ID
+插件ID。
   
   
  
@@ -2879,7 +2879,7 @@ string
  | 
 any
    | 
-支持自定义返回值类型
+支持自定义返回值类型。
   
   
  
@@ -2939,7 +2939,7 @@ getAllPluginIds: () => string[]
  | 
 string[]
    | 
-当前已加载的插件ID集合
+当前已加载的插件ID集合。
   
   
  
@@ -3002,7 +3002,7 @@ getNodeDir: () => NormalizedFile
  | 
 [NormalizedFile](#section281448112713)
    | 
-当前节点的根目录的NormalizedFile对象
+当前节点的根目录的NormalizedFile对象。
   
   
  
@@ -3060,7 +3060,7 @@ string
    | 
 是
    | 
-要添加的自定义属性的key
+要添加的自定义属性的key。
   
  
  | 
@@ -3070,7 +3070,7 @@ any
    | 
 是
    | 
-要添加的自定义属性的value
+要添加的自定义属性的value。
   
   
  
@@ -3128,7 +3128,7 @@ string
    | 
 是
    | 
-自定义属性的key
+自定义属性的key。
   
   
  
@@ -3146,7 +3146,7 @@ string
  | 
 any
    | 
-自定义属性的value
+自定义属性的value。
   
   
  
@@ -3205,7 +3205,7 @@ fn
    | 
 是
    | 
-一个入参为空或者为HvigorNode的方法
+一个入参为空或者为HvigorNode的方法。
   
   
  
@@ -3256,7 +3256,7 @@ fn
    | 
 是
    | 
-一个入参为空或者为HvigorNode的方法
+一个入参为空或者为HvigorNode的方法。
   
   
  
@@ -3331,7 +3331,7 @@ export default {
 
 context?: (() => any) | any
  
-插件上下文实现接口，可选实现；实现此函数后，其他插件可通过node.getContext('插件ID'）获取插件中定义的上下文接口。
+插件上下文实现接口，可选实现；实现此函数后，其他插件可通过node.getContext('插件ID')获取插件中定义的上下文接口。
  
 返回值：
   
@@ -3346,7 +3346,7 @@ context?: (() => any) | any
  | 
 (() => any) | any
    | 
-自定义返回类型的Function或自定义任一返回类型
+自定义返回类型的Function或自定义任一返回类型。
   
   
  
@@ -3384,7 +3384,7 @@ export default {
 
 apply: (node: HvigorNode) => void | Promise<void>
  
-插件主体函数，用于定义插件实现逻辑（例如任务注册等）; 在Hvigor的生命周期配置阶段调用。
+插件主体函数，用于定义插件实现逻辑（例如任务注册等），在Hvigor的生命周期配置阶段调用。
  
 参数：
   
@@ -3407,7 +3407,7 @@ node
    | 
 是
    | 
-hvigor节点对象
+hvigor节点对象。
   
   
  
@@ -3425,7 +3425,7 @@ hvigor节点对象
  | 
 void | Promise<void>
    | 
-无返回值，或返回Promise<void>类型
+无返回值，或返回Promise<void>类型。
   
   
  
@@ -3511,7 +3511,7 @@ export default {
 
 context?: (() => any) | any
  
-任务中的局部内数据共享的对象定义。实现此函数中定义的对象将在任务注册时被注入到this.context属性上，在input、output、run函数中可使用直接this.context调用context函数中定义的对象和属性。
+任务中的局部内数据共享的对象定义。实现此函数中定义的对象将在任务注册时被注入到this.context属性上，在input()、output()、run()函数中可使用直接this.context调用context()函数中定义的对象和属性。
  
 返回值：
   
@@ -3526,7 +3526,7 @@ context?: (() => any) | any
  | 
 (() => any) | any
    | 
-自定义返回类型的Function或自定义任一返回类型
+自定义返回类型的Function或自定义任一返回类型。
   
   
  
@@ -3588,7 +3588,7 @@ input
    | 
 是
    | 
-控制任务增量的输入条件实现对象
+控制任务增量的输入条件实现对象。
   
   
  
@@ -3677,7 +3677,7 @@ output
    | 
 是
    | 
-控制任务增量的输出条件实现对象
+控制任务增量的输出条件实现对象。
   
   
  
@@ -3766,7 +3766,7 @@ taskContext
    | 
 否
    | 
-接口中默认注入的公共信息类型
+接口中默认注入的公共信息类型。
   
   
  
@@ -3784,7 +3784,7 @@ taskContext
  | 
 void | Promise<void>
    | 
-无返回值，或返回Promise<void>类型
+无返回值，或返回Promise<void>类型。
   
   
  
@@ -3841,7 +3841,7 @@ taskContext
    | 
 否
    | 
-接口中默认注入的公共信息
+接口中默认注入的公共信息。
   
   
  
@@ -3859,7 +3859,7 @@ taskContext
  | 
 void | Promise<void>
    | 
-无返回值，或返回Promise<void>类型
+无返回值，或返回Promise<void>类型。
   
   
  
@@ -3919,7 +3919,7 @@ taskContext
    | 
 否
    | 
-接口中默认注入的公共信息类型
+接口中默认注入的公共信息类型。
   
   
  
@@ -3937,7 +3937,7 @@ taskContext
  | 
 void | Promise<void>
    | 
-无返回值，或返回Promise<void>类型
+无返回值，或返回Promise<void>类型。
   
   
  
@@ -3991,12 +3991,12 @@ dependencies?: (() => string[]) | string[]
  | 
 (() => string[]) | string[]
    | 
-返回类型为string[]的函数或string[]类型
+返回类型为string[]的函数或string[]类型。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/8AGwUA0dTrGpuMCFpJ-VPA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/GDB6s-hQTZuPWUYV7Fa0HQ/note_3.0-zh-cn.png) 
 
 依赖其他模块的任务时，建议将任务注册操作放在[hook-nodesEvaluated](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)中，否则注册时其他模块的任务可能还未被初始化，导致当前任务无法注册。
  
@@ -4088,12 +4088,12 @@ postDependencies?: (() => string[]) | string[]
  | 
 (() => string[]) | string[]
    | 
-返回类型为string[]的函数或string[]类型
+返回类型为string[]的函数或string[]类型。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/nRfDjYbGQFWisYwVEEMGLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/2UsdnM4fRQWP4LVsLQAXpA/note_3.0-zh-cn.png) 
 
 依赖其他模块的任务时，建议将任务注册操作放在[hook-nodesEvaluated](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)中，否则注册时其他模块的任务可能还未被初始化，导致当前任务无法注册。
  
@@ -4191,7 +4191,7 @@ string
    | 
 是
    | 
-当前任务绑定的模块名称
+当前任务绑定的模块名称。
   
  
  | 
@@ -4201,7 +4201,7 @@ string
    | 
 是
    | 
-当前任务绑定的模块路径
+当前任务绑定的模块路径。
   
   
  
@@ -4249,7 +4249,7 @@ string
    | 
 是
    | 
-条件名称
+条件名称。
   
  
  | 
@@ -4259,7 +4259,7 @@ TaskInputValue
    | 
 是
    | 
-支持基本数组类型number、string、boolean及对应的数组类型的参数
+支持基本数组类型number、string、boolean及对应的数组类型的参数。
   
   
  
@@ -4277,7 +4277,7 @@ TaskInputValue
  | 
 [TaskInput](#section425723621113)
    | 
-当前控制任务增量的输入条件对象，用于链式调用
+当前控制任务增量的输入条件对象，用于链式调用。
   
   
  
@@ -4365,7 +4365,7 @@ string
    | 
 是
    | 
-目录或文件路径
+目录或文件路径。
   
   
  
@@ -4383,7 +4383,7 @@ string
  | 
 [TaskInput](#section425723621113)
    | 
-当前控制任务增量的输入条件对象，用于链式调用
+当前控制任务增量的输入条件对象，用于链式调用。
   
   
  
@@ -4471,7 +4471,7 @@ string[]
    | 
 是
    | 
-目录或文件路径列表
+目录或文件路径列表。
   
   
  
@@ -4489,7 +4489,7 @@ string[]
  | 
 [TaskInput](#section425723621113)
    | 
-当前控制任务增量的输入条件对象，用于链式调用
+当前控制任务增量的输入条件对象，用于链式调用。
   
   
  
@@ -4591,7 +4591,7 @@ string
    | 
 是
    | 
-目录或文件路径
+目录或文件路径。
   
   
  
@@ -4609,7 +4609,7 @@ string
  | 
 [TaskOutput](#section135442202125)
    | 
-当前控制任务增量的输出条件对象，用于支持链式调用
+当前控制任务增量的输出条件对象，用于支持链式调用。
   
   
  
@@ -4697,7 +4697,7 @@ string[]
    | 
 是
    | 
-目录或文件路径列表
+目录或文件路径列表。
   
   
  
@@ -4715,7 +4715,7 @@ string[]
  | 
 [TaskOutput](#section135442202125)
    | 
-控制任务增量的输出条件对象，用于支持链式调用
+控制任务增量的输出条件对象，用于支持链式调用。
   
   
  
@@ -4778,7 +4778,7 @@ export default {
 []()[]()
 #### Task
 
-HvigorTask的外置对象。您可以使用此对象访问任务的属性、 操作任务提供的接口函数。
+HvigorTask的外置对象。您可以使用此对象访问任务的属性、操作任务提供的接口函数。
  
  
 []()[]()
@@ -4810,7 +4810,7 @@ getName: () => string
  | 
 string
    | 
-任务名称
+任务名称。
   
   
  
@@ -4858,7 +4858,7 @@ getDependencies: () => string[]
  | 
 string[]
    | 
-当前任务依赖的前置任务名称列表
+当前任务依赖的前置任务名称列表。
   
   
  
@@ -4913,7 +4913,7 @@ boolean
    | 
 是
    | 
-true：启用任务， false: 禁用任务
+true：启用任务，false：禁用任务。
   
   
  
@@ -4971,7 +4971,7 @@ Function
    | 
 是
    | 
-回调函数
+回调函数。
   
   
  
@@ -5030,7 +5030,7 @@ Function
    | 
 是
    | 
-回调函数
+回调函数。
   
   
  
@@ -5062,7 +5062,7 @@ export default {
 []()[]()
 #### SdkDetails
 
-应用工程使用的SDK相关的信息。在调用SdkDetails的接口前，可以先通过OhosAppContext的[getSdkDetails](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-build-expanding-context#section085712212299)方法来获取本对象。
+应用工程使用的SDK相关的信息。在调用SdkDetails的接口前，可以先通过OhosAppContext的[getSdkDetails()](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-build-expanding-context#section085712212299)方法来获取本对象。
  
  
 []()[]()
@@ -5095,7 +5095,7 @@ getSdkDir: () => string
  | 
 string
    | 
-SDK所在目录
+SDK所在目录。
   
   
  
@@ -5156,7 +5156,7 @@ isOhos: () => boolean
  | 
 boolean
    | 
-是否为OpenHarmony SDK
+是否为OpenHarmony SDK。
   
   
  
@@ -5218,7 +5218,7 @@ getSdkVersion: () => number
  | 
 number
    | 
-SDK版本号
+SDK版本号。
   
   
  
@@ -5280,7 +5280,7 @@ getEtsComponentVersion: () => string
  | 
 string
    | 
-获取SDK中ets组件的版本号
+获取SDK中ets组件的版本号。
   
   
  
@@ -5342,7 +5342,7 @@ getEtsComponentReleaseType: () => string
  | 
 string
    | 
-获取SDK中ets组件发布类型值
+获取SDK中ets组件发布类型值。
   
   
  
@@ -5439,7 +5439,7 @@ getPath: () => string
  | 
 string
    | 
-当前对象的路径信息
+当前对象的路径信息。
   
   
  
@@ -5494,7 +5494,7 @@ string
    | 
 是
    | 
-需要拼接路径字符串
+需要拼接路径字符串。
   
   
  
@@ -5512,7 +5512,7 @@ string
  | 
 [NormalizedFile](#section281448112713)
    | 
-在原有的NormalizedFile对象的路径链式拼接所得到NormalizedFile对象
+在原有的NormalizedFile对象的路径链式拼接所得到NormalizedFile对象。
   
   
  
@@ -5560,12 +5560,12 @@ asFileList: () => NormalizedFile[]
  | 
 [NormalizedFile](#section281448112713)[]
    | 
-NormalizedFile对象下深层递归的目录与文件NormalizedFile[]，包含它本身
+NormalizedFile对象下深层递归的目录与文件NormalizedFile[]，包含它本身。
   
   
  
  
-当前只能通过node节点的node.nodeDir或者node.getNodeDir() 获取该node节点的根路径的NormalizedFile对象，再通过NormalizedFile.file(_path: string)方法拼接后续路径来获取到新的NormalizedFile对象，工程级hvigorfile.ts示例：
+当前只能通过node节点的node.nodeDir或者node.getNodeDir()获取该node节点的根路径的NormalizedFile对象，再通过NormalizedFile.file(_path: string)方法拼接后续路径来获取到新的NormalizedFile对象，工程级hvigorfile.ts示例：
  
 ```ts
 import { appTasks } from '@ohos/hvigor-ohos-plugin';
@@ -5644,7 +5644,7 @@ string
    | 
 是
    | 
-文件路径字符串
+文件路径字符串。
   
   
  
@@ -5662,7 +5662,7 @@ string
  | 
 boolean
    | 
-true: 文件路径存在，false: 文件路径不存在
+true：文件路径存在，false：文件路径不存在。
   
   
  
@@ -5723,7 +5723,7 @@ string | [NormalizedFile](#section281448112713)
    | 
 是
    | 
-文件路径字符串或者是NormalizedFile对象
+文件路径字符串或者是NormalizedFile对象。
   
   
  
@@ -5741,7 +5741,7 @@ string | [NormalizedFile](#section281448112713)
  | 
 boolean
    | 
-true: 是目录，false: 不是目录
+true：是目录，false：不是目录。
   
   
  
@@ -5803,7 +5803,7 @@ string | [NormalizedFile](#section281448112713)
    | 
 是
    | 
-文件路径字符串或者是NormalizedFile对象
+文件路径字符串或者是NormalizedFile对象。
   
   
  
@@ -5821,7 +5821,7 @@ string | [NormalizedFile](#section281448112713)
  | 
 boolean
    | 
-true: 是文件，false: 不是文件
+true：是文件，false：不是文件。
   
   
  
@@ -5883,7 +5883,7 @@ string
    | 
 是
    | 
-目标目录地址
+目标目录地址。
   
   
  
@@ -5938,7 +5938,7 @@ string
    | 
 是
    | 
-目标文件地址
+目标文件地址。
   
   
  
@@ -5995,7 +5995,7 @@ string | [NormalizedFile](#section281448112713)
    | 
 是
    | 
-json5文件路径或者NormalizedFile对象
+json5文件路径或者NormalizedFile对象。
   
   
  
@@ -6013,7 +6013,7 @@ json5文件路径或者NormalizedFile对象
  | 
 JSON
    | 
-读取出的JSON格式数据
+读取出的JSON格式数据。
   
   
  
@@ -6073,7 +6073,7 @@ string | [NormalizedFile](#section281448112713)
    | 
 是
    | 
-文件路径字符串或者是NormalizedFile对象
+文件路径字符串或者是NormalizedFile对象。
   
   
  
@@ -6091,7 +6091,7 @@ string | [NormalizedFile](#section281448112713)
  | 
 Buffer
    | 
-读取的Buffer数据
+读取的Buffer数据。
   
   
  
@@ -6151,7 +6151,7 @@ string | [NormalizedFile](#section281448112713)
    | 
 是
    | 
-文件路径字符串或者是NormalizedFile对象
+文件路径字符串或者是NormalizedFile对象。
   
   
  
@@ -6229,7 +6229,7 @@ string | [NormalizedFile](#section281448112713)
    | 
 是
    | 
-文件路径字符串或者是NormalizedFile对象
+文件路径字符串或者是NormalizedFile对象。
   
  
  | 
@@ -6239,7 +6239,7 @@ any
    | 
 是
    | 
-需要写入文件的内容
+需要写入文件的内容。
   
   
  
@@ -6299,7 +6299,7 @@ string | [NormalizedFile](#section281448112713)
    | 
 是
    | 
-文件路径字符串或者是NormalizedFile对象
+文件路径字符串或者是NormalizedFile对象。
   
  
  | 
@@ -6309,7 +6309,7 @@ any
    | 
 是
    | 
-需要写入文件的内容
+需要写入文件的内容。
   
   
  
@@ -6385,7 +6385,7 @@ string | [NormalizedFile](#section281448112713)
    | 
 是
    | 
-文件路径字符串或者是NormalizedFile对象
+文件路径字符串或者是NormalizedFile对象。
   
  
  | 
@@ -6395,7 +6395,7 @@ string
    | 
 是
    | 
-目标文件路径
+目标文件路径。
   
   
  
@@ -6454,7 +6454,7 @@ string | [NormalizedFile](#section281448112713)
    | 
 是
    | 
-文件路径字符串或者是NormalizedFile对象
+文件路径字符串或者是NormalizedFile对象。
   
  
  | 
@@ -6464,7 +6464,7 @@ string
    | 
 是
    | 
-目标文件路径
+目标文件路径。
   
   
  
@@ -6541,7 +6541,7 @@ string[]
    | 
 是
    | 
-文件路径信息数组
+文件路径信息数组。
   
   
  
@@ -6559,7 +6559,7 @@ string[]
  | 
 string
    | 
-拼接后得到的路径信息
+拼接后得到的路径信息。
   
   
  

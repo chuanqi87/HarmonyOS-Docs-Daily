@@ -15,9 +15,9 @@
      
 图1 层叠布局
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/MzMkxBYHQeCzOdhuitMHjw/zh-cn_image_0000002793036468.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/yEguKFauTxy0wgH1bDDukQ/zh-cn_image_0000002806144814.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/0idL4uhHSnqi-SHJse-RfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Benq3QqYSIuLAWBgOuj21w/note_3.0-zh-cn.png)       
        
 过多的嵌套组件数会导致性能劣化。在部分场景中，直接使用组件属性或借助系统API的能力可以替代层叠布局的效果，减少了嵌套组件数进而优化性能。最佳实践请参考[组件嵌套优化-优先使用组件属性代替嵌套组件](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-component-nesting-optimization#section78181114123811)。
       
@@ -48,7 +48,7 @@ struct StackLayoutExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/eGEKCbAeTLieihclFMlP8g/zh-cn_image_0000002792876500.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/z961uhFNQDmOt8hEXv0T3Q/zh-cn_image_0000002834384571.png)
     
     
      []()[]()     
@@ -58,7 +58,7 @@ Stack组件通过[alignContent参数](https://developer.huawei.com/consumer/cn/d
      
 图2 Stack容器内元素的对齐方式
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/jBWgtBfHRXCgnT--fm3Tbg/zh-cn_image_0000002821836405.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/pTmnw_b3Sle3n6M_rINbhQ/zh-cn_image_0000002805984878.png)
      
 ```TypeScript
 // xxx.ets
@@ -102,7 +102,7 @@ Stack({ alignContent: Alignment.BottomStart }) {
 }.width(350).height(350).backgroundColor(0xe0e0e0)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/wF3SsBE2Qm6ytu_RzYhyNg/zh-cn_image_0000002821756407.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/BfSz7aDsRLyU1kGIbNcKBQ/zh-cn_image_0000002834464565.png)
      
 上图中，最后的子元素3的尺寸大于前面的所有子元素，所以，前面两个元素完全隐藏。改变子元素1、子元素2的zIndex属性后，可以将元素展示出来。
      
@@ -125,7 +125,7 @@ Stack({ alignContent: Alignment.BottomStart }) {
 }.width(350).height(350).backgroundColor(0xe0e0e0)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Fxj5ndheRE62BSLDTVJLrA/zh-cn_image_0000002793036470.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/icIYKOddT8axQSsIOBkA0w/zh-cn_image_0000002806144816.png)
     
     
      []()[]()     
@@ -172,7 +172,7 @@ struct StackSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/SO9DGJwmSvCICAnkf-ZtvA/zh-cn_image_0000002792876502.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/y8jrVv4WTGmYPvcR0SEgWA/zh-cn_image_0000002834384573.png)
     
     
      []()[]()     

@@ -12,7 +12,7 @@
     
 图1 播放状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/PtWHIzwrRxCHViWI_pEmaQ/zh-cn_image_0000002821757565.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/mz0pLqwKRteqBQzHIqu09g/zh-cn_image_0000002806145980.png)
     
 状态的详细说明请参考[AVPlayerState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-t#avplayerstate9)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统大量的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源利用。
     
@@ -46,7 +46,7 @@
 ```TypeScript
 import { media } from '@kit.MediaKit';
 // ...
-    // 创建avPlayer实例对象
+    // 创建avPlayer实例对象。
     this.avPlayer = await media.createAVPlayer();
 ```
       
@@ -144,7 +144,7 @@ this.avPlayer.on('stateChange', async (state, reason) => {
     case 'idle': // 成功调用reset接口后触发该状态机上报。
       console.info(`${this.tag}: setAVPlayerCallback AVPlayer state idle called.`);
       break;
-    case 'initialized': // avplayer 设置播放源后触发该状态上报。
+    case 'initialized': // avplayer设置播放源后触发该状态上报。
       console.info(`${this.tag}: setAVPlayerCallback AVPlayer state initialized called.`);
       if (this.surfaceId) {
         this.avPlayer.surfaceId = this.surfaceId; // 设置显示画面，当播放的资源为纯音频时无需设置。
@@ -257,7 +257,7 @@ this.avPlayer.on('timeUpdate', (time: number) => {
 -        
 设置资源：设置属性url，AVPlayer进入initialized状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/VyzLIU3wTCu4WnYbAWM1UA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/opY82g-0Qd-CE_Qp3ZJmEw/note_3.0-zh-cn.png)         
          
 下面代码示例中的url仅作示意使用，开发者需根据实际情况，确认资源有效性并设置：
          
@@ -340,7 +340,7 @@ if (this.avPlayer) {
 -        
 音频播控：播放play()、暂停pause()、跳转seek()、停止stop() 等操作。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/R1MLDrfORZStM62O7j5z5Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/NwpYH8AQTd-jyHDyWqyyoQ/note_3.0-zh-cn.png)         
          
 在API version 23及之后版本中，播放音频时会跳过静音帧。
         
@@ -405,7 +405,7 @@ if (this.avPlayer) {
 ```
        
 ```TypeScript
-// 更换url。
+// 更换URL。
 let url = '';
 if (this.avPlayer == null) {
   return;

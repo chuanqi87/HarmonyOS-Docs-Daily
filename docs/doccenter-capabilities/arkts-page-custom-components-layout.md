@@ -86,4 +86,4 @@ struct CustomLayout {
 }
 ```
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/fuZ1ZLbwS-mblLj0yYYpnQ/zh-cn_image_0000002793036176.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Kjw-GTvkRluvaanhvwGZKg/zh-cn_image_0000002806144518.png)

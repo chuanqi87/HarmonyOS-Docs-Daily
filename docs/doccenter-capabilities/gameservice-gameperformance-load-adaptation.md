@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/2gHQAry_Q_WK45NbAqPJeA/zh-cn_image_0000002821757917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/luKkx9boQ0KI6VTJ8d4eGg/zh-cn_image_0000002834386095.png)
      
       
 -        
@@ -59,7 +59,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/vudHj--URcWe8_1M9L0otw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ULv9UVQUS6-VlhmwHdFpnA/note_3.0-zh-cn.png)       
        
 Mali系列GPU不支持采集GPU性能信息，调用订阅和查询设备状态信息接口时无法获取设备GPU性能信息。
       
@@ -111,16 +111,16 @@ import { BusinessError } from '@kit.BasicServicesKit';
      
 导入相关模块后，需先调用[init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance#gameperformanceinit)接口对游戏场景感知进行初始化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/wEJaSVhKRC-6YHvNKz0VYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/knwA5ExbRhifirhHGnP8kw/note_3.0-zh-cn.png)       
        
 init接口是调用其他接口的前提，如果未初始化或初始化失败，将无法调用其他接口。
       
      
      
-```typescript
+```TypeScript
 let gamePackageInfo: gamePerformance.GamePackageInfo = {
   messageType: 0,
-  bundleName: 'com.example.demo', // 请替换为实际的游戏包名
+  bundleName: 'com.example.demo', // 仅示例，请替换为实际的游戏包名
   appVersion: '1.0'
 };
 try {
@@ -159,7 +159,7 @@ try {
      
 目前支持订阅GPU和温度变化趋势两种类型的设备状态数据，也可以调用[on()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance#gameperformanceondevicestatechanged-1)接口按需订阅，如只订阅GPU数据：
      
-```typescript
+```TypeScript
 function onDeviceStateChange(data:gamePerformance.DeviceInfo) {
   // data中仅含有gpuInfo
   hilog.info(0x0001, 'demo', `device state changed. tempLevel is ${data.tempLevel}`);
@@ -167,7 +167,7 @@ function onDeviceStateChange(data:gamePerformance.DeviceInfo) {
 
 // 订阅deviceStateChanged事件
 try {
-  let types:Array<gamePerformance.DeviceInfoType> = [gamePerformance.DeviceInfoType.GPU];
+  let types: gamePerformance.DeviceInfoType[]= [gamePerformance.DeviceInfoType.GPU];
   gamePerformance.on('deviceStateChanged', onDeviceStateChange, types);
 } catch (error) {
   // 订阅失败
@@ -179,6 +179,8 @@ try {
     
      []()[]()     
 #### [h2]上报游戏信息
+     
+从API版本5.1.0(18)开始，游戏场景感知服务支持上报自定义数据。
      
 初始化成功后，可以通过调用[updateGameInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance#gameperformanceupdategameinfo)接口上报游戏信息（包信息、配置信息、场景信息和网络信息等）。若需上报自定义数据，可调用[addGameCustomData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance#gameperformanceaddgamecustomdata)接口。
      
@@ -238,7 +240,7 @@ try {
      
 除订阅设备状态变化的方式外，也可以通过调用[getDeviceInfoByScope()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance#gameperformancegetdeviceinfobyscope)接口主动查询设备状态：
      
-```typescript
+```TypeScript
 // 查询设备状态
 try {
   let gpuParam: gamePerformance.DeviceInfoParameter = {
@@ -247,9 +249,11 @@ try {
   let thermalParam: gamePerformance.DeviceInfoParameter = {
     deviceInfoType: gamePerformance.DeviceInfoType.THERMAL
   };
-  let gameInfos: Array<gamePerformance.DeviceInfoParameter> = [gpuParam, thermalParam];
+  let gameInfos: gamePerformance.DeviceInfoParameter[] = [gpuParam, thermalParam];
   gamePerformance.getDeviceInfoByScope(gameInfos).then((deviceInfo:gamePerformance.DeviceInfo) => {
     hilog.info(0x0001, 'demo', `Succeeded in querying device info. tempLevel is ${deviceInfo.tempLevel}`);
+  }).catch((error: BusinessError) => {
+    hilog.error(0x0001, 'demo', `Failed to query. Code: ${error.code}, message: ${error.message}`);
   });
 } catch (error) {
   // 查询失败
@@ -260,16 +264,18 @@ try {
      
 主动查询接口同样支持按需查询，如只查询温度变化趋势数据：
      
-```typescript
+```TypeScript
 // 只查询设备温度数据
 try {
   let thermalParam: gamePerformance.DeviceInfoParameter = {
     deviceInfoType: gamePerformance.DeviceInfoType.THERMAL
   };
-  let gameInfos: Array<gamePerformance.DeviceInfoParameter> = [thermalParam];
+  let gameInfos: gamePerformance.DeviceInfoParameter[] = [thermalParam];
   gamePerformance.getDeviceInfoByScope(gameInfos).then((deviceInfo:gamePerformance.DeviceInfo) => {
     // 此处的查询结果中将不含有gpuInfo
     hilog.info(0x0001, 'demo', `Succeeded in querying device info. tempLevel is ${deviceInfo.tempLevel}`);
+  }).catch((error: BusinessError) => {
+    hilog.error(0x0001, 'demo', `Failed to query. Code: ${error.code}, message: ${error.message}`);
   });
 } catch (error) {
   // 查询失败
@@ -278,6 +284,6 @@ try {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/0Lb2LaQMTaSPWBuWLt3PlA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tm8-2dOZRGWwwxdG2rBk4Q/note_3.0-zh-cn.png)       
        
 查询温度变化趋势需要历史数据作为计算依据，调用该接口时请保证设备已启动至少一分钟，否则会返回1010300003错误。

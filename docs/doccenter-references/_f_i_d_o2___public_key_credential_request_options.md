@@ -33,7 +33,7 @@
  
  | char * [rpId](#rpid)  | 依赖方标识（如域名等）。默认空。可选。 
  
- | [FIDO2_PublicKeyCredentialDescriptorArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_descriptor_array) [allowCredentials](#allowcredentials)  | 认证凭据的附加参数列表。默认空列表。可选。 
+ | [FIDO2_PublicKeyCredentialDescriptorArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_descriptor_array) [allowCredentials](#allowcredentials)  | 允许的凭据列表。默认空列表。可选。 
  
  | [FIDO2_UserVerificationRequirement](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/passkey#fido2_userverificationrequirement-1) [userVerification](#userverification)  | 用户认证需求枚举。默认值为FIDO2_PREFERRED。可选。 
  
@@ -57,7 +57,7 @@ FIDO2_PublicKeyCredentialDescriptorArray FIDO2_PublicKeyCredentialRequestOptions
  
 描述
  
-认证凭据的附加参数列表。默认空列表。可选。
+允许的凭据列表。默认空列表。可选。
  
   
 []()[]()

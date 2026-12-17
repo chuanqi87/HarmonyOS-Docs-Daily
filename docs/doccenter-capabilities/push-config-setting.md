@@ -6,7 +6,7 @@
 
 在开通和接入推送服务前，请先参考“[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)”创建项目和应用工程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/WxzSCdq4RB6Vxn-ZrxcjKw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/UoVejF5eTRmtWFAPmOpKvA/note_3.0-zh-cn.png) 
  
 从HarmonyOS NEXT Developer Beta2起，开发者接入推送服务无需配置公钥指纹和Client ID。
   
@@ -21,21 +21,21 @@
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/mak1HM4DTW2y1K-9dBaruw/zh-cn_image_0000002792878232.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/fTlAH_VNRsyua7NITNNSUg/zh-cn_image_0000002834466313.png)
   
 
 - 
 在项目列表中找到目标项目，在项目下的应用列表中选择需要配置推送服务参数的应用。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/hYPBjLFDTLyloN-bviBQVA/zh-cn_image_0000002821838139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qu4FUAeWTraLg0ptEm9t8Q/zh-cn_image_0000002806146560.png)
   
 
 - 
 在左侧导航栏选择“增长 > 推送服务”，点击“立即开通”，在弹出的提示框中点击“确定”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/7sAR9HvHSW-CZ7imaKWDGQ/zh-cn_image_0000002821758141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/TYCiUufiRJmAQRqeZXLcoA/zh-cn_image_0000002834386321.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/fVtJxO84Q9ayCrSDJyGjxQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/1_n4dUXFTz6EdQjYzEhFtA/note_3.0-zh-cn.png) 
  
 推送服务权益为项目级。如果项目中已有其他应用开通过推送服务，则添加新应用时无需再次开通。
   
@@ -47,9 +47,9 @@
   
 后续需要重新设置或更新，可以参见[设置数据处理位置](#可选设置数据处理位置)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/K1hT__naSX6mnOFDi9SxTQ/zh-cn_image_0000002793038204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/xp2p32G1QfqRW8WsVl8atA/zh-cn_image_0000002805986632.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/dgAoEitxRbyV8Eg0YiJ9tQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/nZL8n-EdSPWVCkgBVAkBYg/note_3.0-zh-cn.png) 
  
 
 - 对于Wearable设备，推送服务支持的国家/地区请参见[支持的国家/地区](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-country)，可根据应用的服务范围设定数据处理位置。
@@ -63,7 +63,7 @@
  
 完成以上步骤后，即为项目开通了推送服务。后续可在“项目设置 > 开放能力管理”查看推送服务，通过“增长 > 推送服务”设置通知、查阅报告或修改配置。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/fpli_9ZYSa6EN8zPaolR8w/zh-cn_image_0000002792878234.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/-oJAY152RP28x2mYF8aYcw/zh-cn_image_0000002834466315.png)
  
   
 []()[]()
@@ -81,11 +81,11 @@
 - 
 在DevEco Studio中打开项目，点击右上角项目结构，在“签名配置”页签中登录已注册待开发项目的[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)账号。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/a6x_xVoQQ-q5Zu4YpuF01g/zh-cn_image_0000002821838141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/QYnpHRDMSVaYdyWzj3sNmw/zh-cn_image_0000002806146562.png)
   
 登录成功后界面如下。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/yrAeIc9JQs-LYngdjVIodg/zh-cn_image_0000002821758143.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/-GanpU1-R7m51BxRBsTFyw/zh-cn_image_0000002834386323.png)
   
 
 - 
@@ -95,11 +95,11 @@
 - 
 滚动至页面底部，点击开通开放能力。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/WYWSd4YRS22fdelorc2bNQ/zh-cn_image_0000002793038206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/lrrgVck-Thyp687ibkuyOw/zh-cn_image_0000002805986634.png)
   
 在能力管理页面勾选Push Kit并确认。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/llqau7ywSkC1urQeGP9CWw/zh-cn_image_0000002792878236.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/9DFtehKySKSNHJMzbZaAFA/zh-cn_image_0000002834466317.png)
   
 
  
@@ -131,15 +131,15 @@
 
  应用发布前，需完成发布签名的配置。先确保已按[开通步骤](#开通步骤)开通推送服务，然后重新[申请发布Profile文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-release-profile-0000002248341090)并完成[手动签名](#手动签名)。详情请参见[配置签名信息](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app#section945904791115)。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/FTfcyBrQSw6ksxTIhMTo8Q/zh-cn_image_0000002792878234.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/uc8b2i21T3Cv6JDvdMSNag/zh-cn_image_0000002834466315.png)
  
   
 []()[]()
 #### 申请推送场景化消息权益
 
- 推送服务支持多种场景化消息类型，其中部分场景化消息类型需要申请特殊权益才能正常发送，具体包括：通知消息自分类权益、推送语音播报消息权益和推送应用内通话消息权益。各权益申请方法详见[申请推送场景化消息权益](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-apply-right)。
+ 推送服务支持多种场景化消息类型，其中部分场景化消息类型需要申请特殊权益才能正常发送，具体包括：通知消息自分类权益、推送语音播报消息权益、推送MDM消息权益和推送应用内通话消息权益。各权益申请方法详见[申请推送场景化消息权益](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-apply-right)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fceJQfGcSJm-o7w-IBdjpw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/58dGVFZvR8qh10y5vgAd5g/note_3.0-zh-cn.png) 
  
 未申请通知消息自分类权益时，Push Kit默认将通知消息分类为资讯营销类消息。资讯营销类消息每天可发送消息数量根据应用类型分为2条或5条。若发送通知消息被频控，请尝试发送测试消息或申请自分类权益。
   
@@ -151,7 +151,7 @@
 
  开发者可借助[消息回执](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-msg-receipt)获取消息下达端侧后的状态，定位问题等。通过“增长 > 推送服务 > 配置”，在“配置”页签开通或关闭项目级和应用级的[消息回执](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-msg-receipt)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/7AQ24tgxRxGmbLEAaodukg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/4XBRBz62RT68uOKO8JKiBA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -171,7 +171,7 @@
 
  在[开通推送服务](#开通步骤)时会第一次设置数据处理位置，后续开发者可以在“项目设置 > 数据处理位置”页面重新设置或更新数据处理位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/yh7nBAjjTeWalFKFRin84w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/TrP8dDa9TzeWoDFe0zl5HQ/note_3.0-zh-cn.png) 
  
 如果设置的数据处理位置与服务器位置不一致，或者与应用所服务的用户所在地不一致，都可能导致推送消息无法下发。
   
@@ -193,7 +193,7 @@
 - 
 按需设置数据处理位置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/STOXCh2FTBOG-HSnWs1FeQ/zh-cn_image_0000002821838143.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/wDctnewmR2GJ946BoreOpg/zh-cn_image_0000002806146564.png)
   
 
 - 

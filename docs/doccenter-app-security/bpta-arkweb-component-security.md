@@ -3,21 +3,21 @@
 []()[]()  
 # ArkWeb组件安全开发
  
-
+ 
 []()[]()
 #### 概述
 
- 
+  
 []()[]()
 #### [h2]目标
 
-本文旨在指导应用开发者在Hybrid混合应用开发模式下安全地使用ArkWeb组件。Hybrid混合开发指，开发者通过Web H5技术构建可动态加载与渲染的页面（如商品推广、隐私政策等），并通过应用内置的ArkWeb组件进行展示。同时，开发者可依托[JSBridge](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#section58781855115017)的能力，让Web页面能够方便地使用应用原生功能，例如获取地理位置、调用摄像头甚至移动支付等功能。
+本文旨在指导应用开发者在Hybrid混合应用开发模式下安全地使用ArkWeb组件。Hybrid混合开发指，开发者通过Web H5技术构建可动态加载与渲染的页面（如商品推广、隐私政策等），并通过应用内置的ArkWeb组件进行展示。同时，开发者可依托[JSBridge](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#jsbridge)的能力，让Web页面能够方便地使用应用原生功能，例如获取地理位置、调用摄像头甚至移动支付等功能。
  
 该模式在提升开发灵活性与Web交互能力的同时，也使大量敏感能力暴露至Web侧，显著扩大攻击面。此外，诸如跨站脚本攻击、身份混淆、明文数据传输等常见Web漏洞，会进一步削弱混合应用的整体安全性，增加了恶意代码注入、权限滥用、敏感信息泄露等高危风险的发生概率。
  
-因此，本文基于大量真实漏洞案例，为应用开发者提供了若干关于ArkWeb安全开发的最佳实践，涵盖[安全的Web资源访问](#section37021234194614)、[恰当的权限管控](#section18547133101712)、[确保敏感数据传输安全](#section74092496444)三种典型开发场景，以系统性提升应用的整体安全水平。
+因此，本文基于大量真实漏洞案例，为应用开发者提供了若干关于ArkWeb安全开发的最佳实践，涵盖[安全的Web资源访问](#安全的web资源访问)、[恰当的权限管控](#恰当的权限管控)、[确保敏感数据传输安全](#确保敏感数据的传输安全)三种典型开发场景，以系统性提升应用的整体安全水平。
  
- 
+  
 []()[]()
 #### [h2]适用范围
 
@@ -25,13 +25,13 @@
  
 注：纯网页浏览、资源搜索等需要访问全网内容的场景（例如开发浏览器应用）不受本文限制。
  
- 
+  
 []()[]()
 #### 安全的Web资源访问
 
- 
 遵循以下最佳实践使用ArkWeb进行Web资源访问，能够提升Web运行环境的可信度，保护应用的关键业务和数据。
  
+  
 []()[]()
 #### [h2]设置允许加载白名单来限制ArkWeb组件加载的网页内容
 
@@ -45,7 +45,7 @@
  
 【正例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -94,7 +94,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]避免将不可信域名配置到允许加载白名单
 
@@ -108,7 +108,7 @@ struct WebComponent {
  
 【反例】
  
-```screen
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -139,7 +139,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]加载外部来源的脚本或资源时，务必对不可信内容进行安全校验或过滤
 
@@ -155,7 +155,7 @@ struct WebComponent {
  
 【反例】
  
-```typescript
+```TypeScript
 Web({ src: $rawfile('index.html'), controller: this.controller })
   .javaScriptAccess(true)
   .onPageEnd(error => {
@@ -179,7 +179,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
  
 index.html内容如下：
  
-```
+```HTML
 <html>
 <meta charset="UTF-8">
 <body>
@@ -196,7 +196,7 @@ Hello world!
  
 【正例】
  
-```typescript
+```TypeScript
 Web({ src: $rawfile('index.html'), controller: this.controller })
   .javaScriptAccess(true)
   .onPageEnd(event => {
@@ -224,13 +224,13 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
   })
 ```
  
- 
+  
 []()[]()
 #### [h2]若要在onInterceptRequest中加载本地文件，务必校验文件URL，以防止本地数据被窃取
 
 【描述】
  
-通过[OnInterceptRequestEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-i#oninterceptrequestevent12)拦截URL资源访问，可以定制返回状态、内容等Response报文。若应用需要通过[getRequestUrl()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-webresourcerequest#getrequesturl)打开本地文件，务必对URL进行路径检查，并判断是否存在路径遍历符号“../”，防止目录穿越。
+通过[OnInterceptRequestEvent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-i#oninterceptrequestevent12)拦截URL资源访问，可以定制返回状态、内容等Response报文。若应用需要通过[getRequestUrl()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-webresourcerequest#getrequesturl)打开本地文件，务必对URL进行路径检查，并判断是否存在路径遍历符号“../”，防止目录穿越。
  
 【风险说明】
  
@@ -238,7 +238,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
  
 【正例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { fileIo } from '@kit.CoreFileKit';
 import { util } from '@kit.ArkTS';
@@ -305,7 +305,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]避免在允许跨域访问的本地文件目录中包含敏感资源
 
@@ -319,7 +319,7 @@ ArkWeb默认不允许跨域访问本地文件资源，除非使用[setPathAllowi
  
 若设置了允许跨域访问本地文件目录，可能会让攻击者访问本地文件，导致敏感资源泄露，并发起“应用克隆攻击”。
  
- 
+  
 []()[]()
 #### [h2]避免HTTP与HTTPS混合内容加载
 
@@ -329,23 +329,23 @@ ArkWeb默认不允许跨域访问本地文件资源，除非使用[setPathAllowi
  
 【风险说明】
  
-若允许ArkWeb组件同时加HTTP和HTTPS的混合内容，则会引入中间人攻击风险。
+若允许ArkWeb组件同时加载HTTP和HTTPS的混合内容，则会引入中间人攻击风险。
  
 【反例】
  
-```typescript
+```TypeScript
 Web({ src: 'www.huawei.com', controller: this.controller })
   .mixedMode(MixedMode.All)
 ```
  
 【正例】
  
-```typescript
+```TypeScript
 Web({ src: 'www.huawei.com', controller: this.controller })
   .mixedMode(MixedMode.None)
 ```
  
- 
+  
 []()[]()
 #### [h2]避免在SSL校验出错时继续加载页面
 
@@ -357,11 +357,11 @@ Web({ src: 'www.huawei.com', controller: this.controller })
  
 如果在SSL校验出错时忽略SSL错误并继续加载，容易导致中间人攻击等风险。
  
-例外情况：用于加载全网URL的应用（例如浏览器）可以例外，但需要在页面显式告知用户待加载页面存在安全风险。
+例外情况： 用于加载全网URL的应用（例如浏览器）可以例外，但需要在页面显式告知用户待加载页面存在安全风险。
  
 【反例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -383,7 +383,7 @@ struct WebComponent {
  
 【正例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -427,7 +427,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]正式Release版本务必关闭ArkWeb的网页调试功能
 
@@ -441,7 +441,7 @@ struct WebComponent {
  
 【反例】
  
-```typescript
+```TypeScript
 try {
   webview.WebviewController.setWebDebuggingAccess(true);
 } catch (error) {
@@ -449,13 +449,13 @@ try {
 }
 ```
  
- 
+  
 []()[]()
 #### 恰当的权限管控
 
- 
 遵循以下最佳实践，确保ArkWeb运行时满足最小特权原则，仅授予受信任的Web页面所需权限。
  
+  
 []()[]()
 #### [h2]注册JavaScriptProxy接口时，务必同时设置允许调用白名单检查调用接口的页面身份
 
@@ -463,21 +463,19 @@ try {
  
 [JavaScriptProxy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-i#javascriptproxy12)接口，尤其是访问敏感资源的接口，务必在调用前通过白名单来检查调用页面的合法性，以满足最小特权原则。建议开发者在注册JavaScriptProxy时，通过设置permission参数配置允许调用接口白名单。完成配置后，当Web侧调用该JavaScriptProxy接口时，ArkWeb会对调用页面的URL进行检查，仅符合白名单要求的URL的请求才会被允许，其余请求将被拦截。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/G_wGLcy_RtyGZP3RWvID-g/note_3.0-zh-cn.png) 
-
-避免利用[onPageBegin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onpagebegin)等生命周期函数自行实现接口白名单校验，务必统一通过permission参数进行控制。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Ea45xtkBTFG6heBvZ_HEhw/note_3.0-zh-cn.png) 
  
+避免利用[onPageBegin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onpagebegin)等生命周期函数自行实现接口白名单校验，务必统一通过permission参数进行控制。
+  
 
  
 【风险说明】
  
 通过JavaScriptProxy接口注册的方法能被攻击者利用，导致加载恶意内容、执行恶意代码、滥用敏感资源等风险。
  
-
- 
 参考文档：[如何建立应用侧与H5侧的交互通道](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-in-page-app-function-invoking#如何建立应用侧与h5侧的交互通道)
  
- 
+  
 []()[]()
 #### [h2]注册JavaScriptProxy接口时遵循最小必要原则
 
@@ -491,7 +489,7 @@ try {
  
 【反例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -523,7 +521,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]避免在onOverrideUrlLoading中进行页面加载
 
@@ -537,7 +535,7 @@ struct WebComponent {
  
 【反例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -565,7 +563,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]避免使用getUrl/getOriginalUrl函数获取URL进行调用白名单校验
 
@@ -581,29 +579,41 @@ struct WebComponent {
  
 【反例】
  
-```typescript
-let url: string = this.controller.getUrl();
-if (url === 'https://www.huawei.com') {
-  hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
-  // do some native invoke
-} else {
-  hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+```TypeScript
+jsBridge(cmd: string) {
+  try {
+    let url: string = this.controller.getUrl();
+    if (url === 'https://www.huawei.com') {
+      hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
+      // do some native invoke
+    } else {
+      hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+    }
+  } catch (error) {
+    hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
+  }
 }
 ```
  
 【正例】
  
-```typescript
-let url: string = this.controller.getLastJavascriptProxyCallingFrameUrl();
-if (url === 'https://www.huawei.com') {
-  hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
-  // do some native invoke
-} else {
-  hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+```TypeScript
+jsBridge(cmd: string) {
+  try {
+    let url: string = this.controller.getLastJavascriptProxyCallingFrameUrl();
+    if (url === 'https://www.huawei.com') {
+      hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
+      // do some native invoke
+    } else {
+      hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+    }
+  } catch (error) {
+    hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
+  }
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]避免在JavaScriptProxy中提供页面加载功能
 
@@ -617,7 +627,7 @@ if (url === 'https://www.huawei.com') {
  
 【反例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -658,7 +668,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]避免在JavaScriptProxy中提供脚本执行功能
 
@@ -672,7 +682,7 @@ struct WebComponent {
  
 【反例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -717,7 +727,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]务必在onPermissionRequest函数中显式通知用户进行授权
 
@@ -731,7 +741,7 @@ Web页面能够通过getUserMedia()标准接口访问设备摄像头/麦克风�
  
 【反例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { abilityAccessCtrl, common } from '@kit.AbilityKit';
@@ -770,7 +780,7 @@ struct WebComponent {
  
 index.html内容如下：
  
-```
+```HTML
 <html>
 <head>
     <meta charset="UTF-8">
@@ -803,7 +813,7 @@ index.html内容如下：
  
 【正例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { abilityAccessCtrl, common } from '@kit.AbilityKit';
@@ -860,7 +870,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]务必在onGeolocationShow函数中显式通知用户进行授权
 
@@ -874,7 +884,7 @@ struct WebComponent {
  
 【反例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -896,7 +906,7 @@ struct WebComponent {
  
 【正例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -930,7 +940,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]避免未经检查拼接和执行Web侧传递的JavaScript内容
 
@@ -944,7 +954,7 @@ struct WebComponent {
  
 【反例】
  
-```typescript
+```TypeScript
 this.controller.runJavaScript(
   // Trusting data_from_H5 passed through web pages will result in the execution of arbitrary JS code,
   // e.g., enclose the alert and execute other JS code through data_from_H5.
@@ -964,7 +974,7 @@ this.controller.runJavaScript(
  
 【正例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -1014,10 +1024,9 @@ struct WebComponent {
 }
 ```
  
- 
 index.html内容如下：
  
-```
+```HTML
 <html>
 <meta charset="UTF-8">
 <body>
@@ -1032,12 +1041,13 @@ Hello world!
 </html>
 ```
  
+  
 []()[]()
 #### 确保敏感数据的传输安全
 
- 
 遵循以下最佳实践，确保应用与Web网页安全地进行数据传递，提升应用安全性，同时为用户提供隐私安全保障。
  
+  
 []()[]()
 #### [h2]避免直接向Web页面追加认证Cookie
 
@@ -1053,7 +1063,7 @@ Hello world!
  
 【反例】
  
-```screen
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -1084,7 +1094,7 @@ struct WebComponent {
  
 【正例】
  
-```screen
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -1124,7 +1134,7 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]避免将用户敏感信息直接拼接到URL中进行加载
 
@@ -1138,7 +1148,7 @@ struct WebComponent {
  
 【反例】
  
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -1157,13 +1167,13 @@ struct WebComponent {
 }
 ```
  
- 
+  
 []()[]()
-#### [h2]应用通过postMessage接口向网页传送敏感数据时，务必指定接收该消息的URI
+#### [h2]应用通过postMessage()接口向网页传送敏感数据时，务必指定接收该消息的URI
 
 【描述】
  
-在使用[WebMessagePort](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webmessageport)和网页建立连接时，需要保证通信对端网页可信。
+在使用[Interface (WebMessagePort)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webmessageport)和网页建立连接时，需要保证通信对端网页可信。
  
 【风险说明】
  
@@ -1171,7 +1181,7 @@ struct WebComponent {
  
 【反例】
  
-```typescript
+```TypeScript
 this.ports = this.controller.createWebMessagePorts();
 this.controller.postMessage('__init_port__', [this.ports[0]], '*');
 this.ports[1].postMessageEvent('Post message event to html');
@@ -1179,7 +1189,7 @@ this.ports[1].postMessageEvent('Post message event to html');
  
 【正例】
  
-```typescript
+```TypeScript
 this.ports = this.controller.createWebMessagePorts();
 this.controller.postMessage('__init_port__', [this.ports[0]], this.url_in_whitelist);
 ```

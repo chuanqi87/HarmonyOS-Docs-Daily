@@ -77,7 +77,7 @@
 
 点击进入AudioLoopback页面，连接有线耳机，点击录制按钮开启耳返。开启耳返后开发者可通过麦克风在耳机中实时听到自己或周围的声音，同时进行耳返内音频的录制，并且可通过Slider滑块实现耳返音量调节功能。录制完成后进入播放页面，播放录制的音频资源。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/BICIMvDoRj6DRV_ilVR37A/zh-cn_image_0000002544829543.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/eLE2FFvsQgyIvNl2x07tfA/zh-cn_image_0000002806946936.gif)
  
  
 []()[]()
@@ -87,7 +87,7 @@ AudioLoopback是HarmonyOS提供的音频返听接口，用于实现低时延耳�
  
 AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，调用对应的方法可以进入指定的状态实现对应行为。同时需要注意的是，在确定的状态执行不合适的方法，可能导致AudioLoopback发生错误，建议开发者在调用状态转换的方法前进行状态检查，避免程序运行产生预期以外的结果，详细开发指导请参考：[实现低时延耳返](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-ear-monitor-loopback)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/w-i2aH7GTCy-Al3F44jAHA/zh-cn_image_0000002513149636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/wMDT9MCiQDeb701B9nhtdQ/zh-cn_image_0000002806946940.png)
  
  
 []()[]()
@@ -95,7 +95,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
 
 使用AudioLoopback控制耳返的开启和关闭，结合AVRecorder（参考[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder)）实现音频的录制，将录制的音频保存在应用沙箱目录，并通过[@ohos.file.fs (文件管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs)打开录制的音频文件，再通过AVPlayer（参考[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)）实现已录制音频的播放控制，详细流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/aQK0-oBbRamBJZ-feGFVrQ/zh-cn_image_0000002513309570.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/mLBC7XLqQXOKob1aNhZI7g/zh-cn_image_0000002806946934.png)
  
 具体开发步骤如下：
  
@@ -584,7 +584,7 @@ Column() {
 
 点击进入OHAudio页面，连接有线耳机或蓝牙耳机，点击录制按钮开启耳返。开启耳返后开发者同样可以通过麦克风在耳机中实时听到自己或周围的声音，并进行耳返音频的录制，以及可以通过Slider滑块实现耳返音量的调节。录制完成后进入播放页面，播放录制的音频资源。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/tIV-uOVJSoi5-GttfMBdDA/zh-cn_image_0000002544789547.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/sG-eeP_XQZa22NqJitG-ig/zh-cn_image_0000002806946942.gif)
  
  
 []()[]()
@@ -598,7 +598,7 @@ Column() {
 - 读取音频的公共缓存，通过native_audiorenderer播放音频，实现返听。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/c2W39uMkS5-pZpeThWRfnA/zh-cn_image_0000002544829551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/7mgcCUbmSpGXHhbn-FshJQ/zh-cn_image_0000002835386589.png)
  
  
 []()[]()

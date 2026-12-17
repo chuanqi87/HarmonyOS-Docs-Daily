@@ -494,6 +494,10 @@ int OH_PasteboardObserver_SetData(OH_PasteboardObserver* observer, void* context
                  
              
      
+     
+参考：
+     
+[OH_PasteboardObserver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-oh-pasteboardobserver) [Pasteboard_Notify](#pasteboard_notify) [PASTEBOARD_ErrCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-pasteboard-err-code-h#pasteboard_errcode)
     
     
      []()[]()     
@@ -1176,6 +1180,10 @@ void OH_Pasteboard_GetDataParams_SetProgressListener(Pasteboard_GetDataParams* p
           | const [OH_Pasteboard_ProgressListener](#oh_pasteboard_progresslistener) listener          | 表示进度上报回调函数，仅在[progressIndicator](#oh_pasteboard_getdataparams_setprogressindicator)设置为PASTEBOARD_NONE时生效。该参数支持传入NULL，以表示无需进度回调。        
              
      
+     
+参考：
+     
+[Pasteboard_GetDataParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pasteboard-getdataparams) [OH_Pasteboard_ProgressListener](#oh_pasteboard_progresslistener)
     
     
      []()[]()     
@@ -1335,7 +1343,7 @@ void OH_Pasteboard_SyncDelayedDataAsync(OH_Pasteboard* pasteboard, void (*callba
      
 通知剪贴板从应用同步所有延迟数据（延迟数据指在延迟复制模式下，先写入数据类型到剪贴板，实际数据内容按需延迟加载的数据传输机制），与延迟复制接口[OH_UdmfRecordProvider_SetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfrecordprovider_setdata)搭配使用。当所有延迟数据同步完成时，使用callback异步通知应用。当应用使用延迟复制功能复制时，仅将应用支持的数据类型写入剪贴板。应用应在退出时，重新调用[OH_Pasteboard_SetData](#oh_pasteboard_setdata)接口主动提交所有复制数据或调用此接口通知剪贴板获取全量数据，等待数据同步完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/chw262ryRnun-oGl7stNFA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/f4lWL210SK-EFnzEBHbEbw/caution_3.0-zh-cn.png)       
        
         
 - 调用此接口会延长退出过程，建议应用直接设置数据到剪贴板，而不是调用延迟复制接口[OH_UdmfRecordProvider_SetData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-udmf-h#oh_udmfrecordprovider_setdata)和此接口。

@@ -6,7 +6,7 @@
 
 Line组件用于在应用界面中绘制直线，支持自定义直线的起点、终点、颜色、宽度、透明度、虚线样式、端点样式等属性。适用于绘制分隔线、装饰性线条、图表中的坐标轴或连接线、自定义图形边框等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/2xLoWwz2Rf6EuyjZA53cpg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/rr1xo5zfTqqVSZShvIQQFQ/note_3.0-zh-cn.png) 
  
 该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -91,7 +91,7 @@ Line组件绘制区域，包含width和height属性，用于设置Line组件的�
 
 用于描述Line组件绘制属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/9UcYG3mkTQuHH-bSqpxZAQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/A8T69XokTlKdY-p3WN89GA/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -262,7 +262,7 @@ struct LineExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/wwgrQVF0TEaeKyxLClKMSQ/zh-cn_image_0000002821759175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/LJBpzQMJSp-y1XTuNeMnFA/zh-cn_image_0000002806147586.png)
  
   
 []()[]()
@@ -313,7 +313,7 @@ struct LineExample1 {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/FJZW-UC7QdWDOwnJf_6jAA/zh-cn_image_0000002793039240.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/nSHkDiA0S4eKmgB7Zs7ZFg/zh-cn_image_0000002834387343.png)
  
   
 []()[]()
@@ -376,7 +376,7 @@ struct LineExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/wCZpPv2VQQ-buYbmszSAeQ/zh-cn_image_0000002792879268.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/FXgMXSjVTjGHUPcE0sp3aQ/zh-cn_image_0000002805987654.png)
  
   
 []()[]()
@@ -420,7 +420,7 @@ struct LineTypeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/8ruWP9VBSlqh0NsAqsWPFQ/zh-cn_image_0000002821839175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Br-fIG73QYWak3yP3xvhcQ/zh-cn_image_0000002834467343.png)
  
   
 []()[]()
@@ -460,4 +460,4 @@ struct LineModifierDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/GVFnPwbWS32sSUgzElgi9Q/zh-cn_image_0000002821759177.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/rM4RgaBqQdKQVkkMguZ7Sw/zh-cn_image_0000002806147588.png)

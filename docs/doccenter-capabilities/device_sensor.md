@@ -4,7 +4,7 @@
 # 穿戴设备传感器获取
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/u9_Wf-L9Rwe1oWfxlcVJTA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/MbRzlKl1TY-O2DiX1P7HvA/note_3.0-zh-cn.png)      
       
 人体传感器功能仅限专业研究机构使用。
      
@@ -24,7 +24,7 @@
            
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/2vHy3lf6QhelhNyNXoAM0g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/-tnOyJDqRe67hPnwxACVjQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -41,7 +41,7 @@
      []()[]()     
 #### 获取穿戴设备的传感器列表
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/07C1YTeGSu2gjmzFeqr4TQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/GjNKKIdYRPigDmmvKqsYmw/note_3.0-zh-cn.png)       
        
 该接口的调用需要在开发者联盟申请运动传感器权限或人体传感器（受限开放，请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)）权限并获得用户授权。
       
@@ -65,14 +65,17 @@
 -        
 调用[getSensorList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#getsensorlist)方法，获取指定连接设备的传感器列表。
        
-```typescript
+```TypeScript
+// ...
 // 步骤3 获取SensorClient客户端
 let sensorClient: wearEngine.SensorClient = wearEngine.getSensorClient(this.getUIContext().getHostContext());
 
 // 步骤4 获取指定连接设备的传感器列表
 sensorClient.getSensorList(targetDevice.randomId).then((sensorList) => {
+  // ...
   console.info(`Succeeded in getting sensor list, result is ${sensorList}`);
 }).catch((error: BusinessError) => {
+  // ...
   console.error(`Failed to get sensor list. Code is ${error.code}, message is ${error.message}`);
 })
 ```
@@ -83,7 +86,7 @@ sensorClient.getSensorList(targetDevice.randomId).then((sensorList) => {
      []()[]()     
 #### 订阅指定传感器数据上报
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/3gASAumrTkG_RwXTC4sneQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/6UhV7RCAT4udYo3v4ikOTQ/note_3.0-zh-cn.png)       
        
 该接口的调用需要在开发者联盟申请运动传感器权限或人体传感器权限（受限开放，请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)）并获得用户授权。
       
@@ -109,34 +112,47 @@ sensorClient.getSensorList(targetDevice.randomId).then((sensorList) => {
       
       
 -        
-订阅或取消订阅传感器数据上报。
+订阅传感器数据上报。
        
-```typescript
+```TypeScript
+// ...
 let sensorClient: wearEngine.SensorClient = wearEngine.getSensorClient(this.getUIContext().getHostContext());
 let sensorList: wearEngine.Sensor[] = await sensorClient.getSensorList(targetDevice.randomId);
 sensorList.forEach((sensor, idx, arr) => {
-  if (sensor.type === wearEngine.SensorType.ACCELEROMETER) {
+  let sensorType: wearEngine.SensorType = wearEngine.SensorType.ACCELEROMETER;
+  // ...
+  if (sensor.type === sensorType) {
     let callback = (sensorResult: wearEngine.SensorResult) => {
+      // ...
       console.info(`Succeeded in getting sensor result, result is ${sensorResult}`);
     }
+    // ...
     // 订阅传感器数据上报
-    sensorClient.subscribeSensor(targetDevice.randomId, wearEngine.SensorType.ACCELEROMETER, callback).then(() => {
+    sensorClient.subscribeSensor(targetDevice.randomId, sensorType, callback).then(() => {
+      // ...
       console.info(`Succeeded in subscribing sensor data.`);
     }).catch((error: BusinessError) => {
+      // ...
       console.error(`Failed to subscribe sensor data. Code is ${error.code}, message is ${error.message}`);
-    })
-
-    // 取消传感器数据上报
-    sensorClient.unsubscribeSensor(targetDevice.randomId, wearEngine.SensorType.ACCELEROMETER, callback).then(() => {
-      console.info(`Succeeded in unsubscribing sensor data.`);
-    }).catch((error: BusinessError) => {
-      console.error(`Failed to unsubscribe sensor data. Code is ${error.code}, message is ${error.message}`);
     })
   }
 })
 ```
+      
+      
+-        
+请在合适时机取消订阅传感器数据上报。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/9GLZTnHETJyJ5R8nLXt4fA/note_3.0-zh-cn.png)         
+```TypeScript
+    // 取消传感器数据上报
+    sensorClient.unsubscribeSensor(targetDevice.randomId, sensorType, callback).then(() => {
+      console.info(`Succeeded in unsubscribing sensor data.`);
+    }).catch((error: BusinessError) => {
+      console.error(`Failed to unsubscribe sensor data. Code is ${error.code}, message is ${error.message}`);
+    })
+```
+       
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/bHZpiBcgQG2l-l1ts9dsyw/note_3.0-zh-cn.png)         
          
           
 -            
@@ -160,7 +176,7 @@ sensorList.forEach((sensor, idx, arr) => {
      []()[]()     
 #### 穿戴设备传感器数据格式及样例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/xjqbMMjGQi2QfOfWrcsSog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/9sKjIYj8QOO7p47BXf9yeA/note_3.0-zh-cn.png)       
        
 数据上报数量非固定，示例中给出的是通常上报结果，实际有可能根据设备原因增加或者减少数据。
       

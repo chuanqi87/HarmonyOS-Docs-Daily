@@ -10,7 +10,7 @@
 本文以新闻阅读应用为例，介绍如何基于三层架构、断点监听和自适应布局，实现一套代码在直板机、折叠屏、平板和电脑上的多端部署。目前该应用已适配设备包括：直板机、阔折叠、双折叠、三折叠、平板和电脑。
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Vv4DNX4JTBib0gIEQlw0xQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/CKQmcsiNRY21HOrT1_cKmA/note_3.0-zh-cn.png) 
 
 在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -31,7 +31,7 @@
 
 新闻阅读应用的UX设计可参考[新闻阅读类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples4-0000001746657290)设计指南。应用在直板机上采用单列纵向布局，在折叠屏和平板上以双列栅格展示，在电脑上采用侧边栏加内容区的分栏布局。多设备新闻阅读界面在不同设备形态下的效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/QIwKUV2TTBm9c18n-1NB7w/zh-cn_image_0000002693047956.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/p9IxdI3_SpOJn-wH5BwxDw/zh-cn_image_0000002806948074.png)
  
  
 []()[]()
@@ -154,13 +154,13 @@ lg、xl
  | 
 首页推荐页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/7CsAOEJaS-OFLLYwLcnrEg/zh-cn_image_0000002722887395.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/RyR2GN6ETOa_3qiW5Hf3ag/zh-cn_image_0000002806948072.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/KT_2S1gXSFmeuqdn84X4Uw/zh-cn_image_0000002693207820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/QNGktrbCQMyOiL6asVqivA/zh-cn_image_0000002835387725.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/w_S83uo8RYKUjMAuzmiOLQ/zh-cn_image_0000002723007313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Yh9-sdaURu2r0_XKN0GUBQ/zh-cn_image_0000002835547705.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ysfwx_ZIRBqDtJsYiIJ6Vw/zh-cn_image_0000002693047958.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fzd5hm-bRvOLE4Vvq9mxCQ/zh-cn_image_0000002807107990.png)
   
   
  
@@ -252,13 +252,13 @@ lg、xl
  | 
 新闻详情页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/mmUd5CYYSWCGwkQzO_qe_A/zh-cn_image_0000002722887397.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/MXYeCwHcQ-u5cm2CisP4AA/zh-cn_image_0000002835387735.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/SIQAQ8z3SsqBJevYds0HOA/zh-cn_image_0000002693207822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/WJdyXdDSTzGJnpuSMSRiiQ/zh-cn_image_0000002806948068.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Ur7ijfcMRt2pmjL9Ycl4UQ/zh-cn_image_0000002723007315.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/IP-XRgnjREeoK47CSdiRzQ/zh-cn_image_0000002835547711.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/5-i_WljlSOm-ZXjrqB23iQ/zh-cn_image_0000002693047960.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pHsRVjFoTJ66s9pwRN8Jgg/zh-cn_image_0000002806948064.png)
   
   
  
@@ -337,7 +337,7 @@ lg、xl
 
 电脑端首页推荐页的页签栏展示在左侧，右侧承载内容区。效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/naCTbQ8iSfOA2hit14VtTA/zh-cn_image_0000002722887399.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/wv0vkftoQ9qog00oQQgWPQ/zh-cn_image_0000002835547715.png)
  
 界面开发
  
@@ -358,7 +358,7 @@ lg、xl
    | 
 沉浸式标题栏
    | 
-通过[window.setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullScreen9)让内容占据标题栏区域，[window.setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)隐藏默认装饰。页面由标准Navigation/NavDestination承载，标题栏置于NavDestination的title槽位并设置BarStyle.STACK沉浸模式。左侧展示应用图标和名称，右侧依次放置顶部页签、加号按钮和搜索框，同时避让三键区。
+通过[window.setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)让内容占据标题栏区域，[window.setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)隐藏默认装饰。页面由标准Navigation/NavDestination承载，标题栏置于NavDestination的title槽位并设置BarStyle.STACK沉浸模式。左侧展示应用图标和名称，右侧依次放置顶部页签、加号按钮和搜索框，同时避让三键区。
   
  
  | 
@@ -385,7 +385,7 @@ lg、xl
 
 电脑端新闻详情页左侧为新闻内容、右侧展示评论区，底部嵌入工具栏。运行效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/AzEIDbchT8qBwRJs1RxnEQ/zh-cn_image_0000002693207824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/lHWJEU4qTl-HrTOM2x2h4A/zh-cn_image_0000002835547707.png)
  
 界面开发
  

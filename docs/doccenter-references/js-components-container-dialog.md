@@ -4,7 +4,7 @@
 # dialog
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/C4IqB-4mSz6xV46yZ74oKg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/e40M-Z4ESfKtuW8a2G2jcg/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -37,7 +37,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/XJ7dGV4USDSU3kCV9nAnew/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/mmJEm6sZQImQfS3Wu2N3CA/note_3.0-zh-cn.png) 
  
  弹窗类组件不支持focusable、click-effect属性。
   
@@ -83,7 +83,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ee8e3C08Qd-07mFbYeCQ_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/WrMM_UdwRHS4nqDMxdQgDA/note_3.0-zh-cn.png) 
  
  dialog属性、样式均不支持动态更新。
   
@@ -194,4 +194,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/sDC6O1tGSKaIwgXGhlWw9g/zh-cn_image_0000002821759383.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Bo3tHe0YTsmbpILtle_YaA/zh-cn_image_0000002806147794.gif)

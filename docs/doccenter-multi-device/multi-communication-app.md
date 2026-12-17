@@ -13,7 +13,7 @@
  
 应用当前已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/VZNSgbiEQMO-MUT2hhkWDQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/bsYQaG-FQLKOhaEvovcVvA/note_3.0-zh-cn.png) 
 
 阅读本文前，开发者需熟悉[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -35,7 +35,7 @@
 
 即时通讯应用的UX设计可参考社交通讯类多设备响应式设计指南的[社交通讯类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples2-0000001793536901)章节，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/qoeE1_EoRWSx8vHMooZSRw/zh-cn_image_0000002579689282.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/YU5UNWzmSA25TiBCkuuVnw/zh-cn_image_0000002835547535.png)
  
  
 []()[]()
@@ -164,11 +164,11 @@ lg
  | 
 消息页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/YaD5toHRQ_CNvq44TDwu_w/zh-cn_image_0000002579849182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/isgk7V3aRK2nDwBu5d4POg/zh-cn_image_0000002806947898.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Cb8QBPE-QA-Fcdq-Tv5IZg/zh-cn_image_0000002610129067.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qiHQkv1BTyq-9RCndO849A/zh-cn_image_0000002835387571.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7quqZCSZTomt8hZZ6Ilw8g/zh-cn_image_0000002610209161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/1iRUBOMcSZmpuq-m9NBjng/zh-cn_image_0000002806947896.png)
   
   
  
@@ -250,11 +250,11 @@ lg
  | 
 通讯录页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/zm4oml6GRmGcFI07hNBNjQ/zh-cn_image_0000002579689284.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/lcff7T26TCWDAw414o1eQg/zh-cn_image_0000002807107812.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/g0HtWxBtQBmovz4lweWijg/zh-cn_image_0000002579849184.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/oh0A1IYnQYCCARMaKaWCKQ/zh-cn_image_0000002835547539.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/LAmbqhEOSKqo7o7oYXp8GQ/zh-cn_image_0000002610129071.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VJc6BvolS9u4Oci1_x8zHQ/zh-cn_image_0000002835387559.png)
   
   
  
@@ -336,11 +336,11 @@ lg
  | 
 朋友圈页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/CxYX9qeUSSWJW5LQgvoSNw/zh-cn_image_0000002610209165.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/F2-4ClaTRrq6AZMAYd5IJA/zh-cn_image_0000002835547541.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/6GJ9X8fbTZmYCBYf0W6I4Q/zh-cn_image_0000002579689286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ogd3FUOlQiaWqjV0hWSiAg/zh-cn_image_0000002806947906.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ilb2lOLXQhaE3IZlNJDgiQ/zh-cn_image_0000002579849188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/tyt-b85oS76wJnVsErFFsQ/zh-cn_image_0000002807107822.png)
   
   
  
@@ -397,7 +397,7 @@ lg
 
 即时通讯应用消息页主要用于展示消息列表、消息详情，满足用户聊天需求。根据功能设计，将消息页相关内容划分为5个区域，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/R0hf8iDDSouq235CLD8cUg/zh-cn_image_0000002610129075.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/mrHCdjPkTaSVPrEkQ4KY-g/zh-cn_image_0000002835387567.png)
  
 界面开发
  
@@ -455,7 +455,7 @@ PC设备左侧导航栏
 
 即时通讯应用通讯录页主要用于展示通讯录列表、联系人主页，满足查看联系人需求。根据功能设计，将通讯录页相关内容划分为5个区域，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/uizOPmZ1TxeLv7nmlJ06pg/zh-cn_image_0000002610209169.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/SXV2tfuoRv2BxTNcGN4ALw/zh-cn_image_0000002835547547.png)
  
 界面开发
  
@@ -513,7 +513,7 @@ PC设备左侧导航栏
 
 即时通讯应用朋友圈页主要用于展示朋友圈列表，满足查看朋友动态分享的需求。根据功能设计，将朋友圈页相关内容划分为4个区域，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/2idBBMY8SgG5bQ2dSl9eoQ/zh-cn_image_0000002579689290.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/4ANJzA56Th61tXMaEs4cNQ/zh-cn_image_0000002835547531.png)
  
 界面开发
  

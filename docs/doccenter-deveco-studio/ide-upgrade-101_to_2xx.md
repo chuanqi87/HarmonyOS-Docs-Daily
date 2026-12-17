@@ -6,7 +6,7 @@
 
 升级至2.X.X版本与升级至5.X.X版本步骤一致，本文以升级至2.X.X版本为例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/l5pVsBgiQRCJDXKhzTFnuQ/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/ALFjIq5XS0mfJeJI4Onrsw/notice_3.0-zh-cn.png) 
 
 在升级之前，请务必备份好ohpm-repo 私仓工具中的历史数据，避免因升级操作失误，导致数据丢失。备份的内容包括ohpm-repo中[<deploy_root>](#li10435216234)部署根目录内的数据、db元数据以及store三方包数据，详细可参考[数据备份](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-data-backup)。
  
@@ -20,7 +20,7 @@
 ohpm-repo stop
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/VwiKblaIS0mSSo2rYu8dHg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/0MBXx_HfShCYcqESNlnGww/caution_3.0-zh-cn.png) 
 
 若您想在其他目录使用ohpm-repo，请将对应版本ohpm-repo工具包解压目录中bin目录的路径配置到[系统环境变量](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-faq#section1270373714319)path中。
  
@@ -30,7 +30,7 @@ ohpm-repo stop
 
 
 - 下载并解压工具包：下载版本2.X.X的ohpm-repo私仓工具包，并解压（请解压到一个空文件夹中）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/rT9EfEf4SXaSPAC1j9nZbw/zh-cn_image_0000002779565096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/7AXXRBD0Q8SrTg8UDh6-Ew/zh-cn_image_0000002792863548.png)
  
 
 
@@ -46,7 +46,7 @@ ohpm-repo -v
 
 
 - 移植配置文件信息：版本2.X.X的配置文件与版本1.0.1相比有较大差异，需要提取旧版本配置文件信息至新版本配置文件中，移植的具体内容如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/i2moBrt_SC2Sdkeihfnogw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/kACgOn7iTASYsp-3CFpw_Q/note_3.0-zh-cn.png) 
 
 
 - 如果ohpm-repo版本1.0.1使用的配置文件，配置项均为默认项，则无需移植配置文件信息，直接执行下一步启动操作。
@@ -81,7 +81,7 @@ https_cert: ./ssl/server.crt
  
 
 - [server](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_server)： 旧版本server有八个参数信息，对应拷贝到新版本server numeric limit section模块下，拷贝替换对应数字。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/HWwBH2ZnR7qd0vJcxIPf9A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ZB-00BskSBGyZkmy3rvZvg/note_3.0-zh-cn.png) 
 
 
 - 版本1.1.0开始，新增参数api_timeout。
@@ -135,7 +135,7 @@ db:
  
 
 - [store](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_store)：旧版本仅支持本地storage存储，不支持sftp，故使用新版本store.type为fs的模板，拷贝替换旧版本store.plugin_config.path路径信息和store.plugin_config.server值至新版本对应的store.config.path和 store.config.server中。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/xIG7lIGRRo66JdfJ0srA_w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/cUP03xsxQqGl2auEinUQuQ/caution_3.0-zh-cn.png) 
 
 在ohpm-repo 2.0.0版本中，listen的默认值已更改为listen: 0.0.0.0:8088，如果listen的host配置为0.0.0.0，则字段store.config.server不可省略，必须配置为详细地址，例如http://localhost:8088。
  
@@ -184,7 +184,7 @@ uplink_cache_time: 168
 - 修改新版本ohpm-repo配置文件：打开新版本ohpm-repo 2.0.0的解压目录，进入conf目录下，修改新配置文件config.yaml，修改配置项deploy_root为新的部署目录<new_deploy_root>。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/6fsgpTe3T22Vr8axiZRQtw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/1oKrmKqRR6-ADInoEk2YGw/caution_3.0-zh-cn.png) 
 
 在使用新部署目录时，旧版本部署目录中meta文件一定要迁移到新版本部署目录中，否则使用meta加密组件加密的数据无法被正确解密。
  
@@ -200,11 +200,11 @@ ohpm-repo install
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IG8dyTcDTBmp_Thx_V6q3g/zh-cn_image_0000002808764683.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/7PKjlABkTj-0dqDR5qJBAw/zh-cn_image_0000002821743453.png)
  
 
 - 刷新环境变量：安装成功后，必须根据给出的提示信息刷新环境变量，针对Windows系统和Linux/Mac系统，有不同处理方式：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/bWPkhvCHR2qSeosOcfh-XA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Kdqp4frlS0Cy1o5LgW2bIQ/note_3.0-zh-cn.png) 
 
 
 - 
@@ -226,8 +226,8 @@ ohpm-repo start
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/1uN4N462Q-21vHOutZ0W5Q/zh-cn_image_0000002779405124.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/n2tzzpEcQiS2dSScRj0QjQ/zh-cn_image_0000002821823459.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/lvqqjHLSQu-oaiLW_jhrpw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/pGZ07UAtTqavnFkxObB8QQ/note_3.0-zh-cn.png) 
 
 版本升级之前，如果浏览器中已访问ohpm-repo页面，版本升级之后请刷新ohpm-repo页面。

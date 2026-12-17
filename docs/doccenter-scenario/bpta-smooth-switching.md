@@ -21,7 +21,7 @@
  
 在动画开始时使用预先准备的播放器起播，起播时延不超过230ms，具体可参考[在线短视频类应用快速切换播放起播快](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/performance-delay#section12851131281914)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/P1F9ynvwTLuWI-a51J9pAA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/dZDT3JK4RUC7b-B60HCNNA/note_3.0-zh-cn.png) 
 
 如果使用自研播放器引擎而非AVPlayer，也可以参考该解决方案思路实现优化。
  
@@ -32,7 +32,7 @@
 #### 效果展示
 
 图1 在线短视频滑动切换效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/RKAExL13RLqT0Ck1gb6JNw/zh-cn_image_0000002229336849.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/N2LPWSlyRoiFA8hEeppdUw/zh-cn_image_0000002807107824.gif)
  
  
  
@@ -151,14 +151,14 @@ AVPlayer：
  
  
 图2 功能时序图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/MMK0s3QaTvO5An2vprPFnw/zh-cn_image_0000002193851456.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Lah5IN-5REWBnXVYlb2ZMQ/zh-cn_image_0000002835387573.png)
  
  
 []()[]()
 #### [h2]在线短视频快速切换
 
 图3 实现流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/kiuUtfctRCOS39u0f-CqKg/zh-cn_image_0000002229336837.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/_Apjb4f8TY-lgbY6b1EbPQ/zh-cn_image_0000002806947910.png)
  
  
 关键点
@@ -176,7 +176,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 在通过Swiper切换时，会根据当前轮询滑动的窗口索引index到缓存池中找到对应的视频（prepared阶段），直接进行播放，从而提高切换性能。
  
 图4 视频懒加载示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/r3l3GiBAQoGM2y3XUTkVKQ/zh-cn_image_0000002229451329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/4rVmesIATiaYdrqEjt7odQ/zh-cn_image_0000002835387575.png)
  
 异步视频预加载
  
@@ -185,12 +185,12 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 （1）本地播放一个短视频的耗时。
  
 图5 单视频加载示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/-bFn8HOSRXeANHnwVN7GRw/zh-cn_image_0000002229336853.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/n3yLpvZCRb-rPvc6hBTCXQ/zh-cn_image_0000002835547543.png)
  
 （2）播放视频A时，提前预加载视频B。切换短视频时，可以立即播放已预加载的视频B，从而减少切换时间，提升切换性能。
  
 图6 异步视频预加载示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/76g2fG62Qvi6Beyzah972w/zh-cn_image_0000002229451333.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/HjOWGY7QQjWgmXK3lgSJSA/zh-cn_image_0000002806947908.png)
  
 
  
@@ -205,7 +205,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 视频播放预启动接力：这种预加载机制的工作方式类似于接力赛跑。为了尽快完成接力，当第一个选手接近终点时，第二个选手会提前起跑并与第一个选手完美交接接力棒，从而减少整个接力赛的时间。短视频切换也是如此，如下图所示：
  
 图7 视频播放预启动接力示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/4ST2f6K2RNyczEaCsVEsKQ/zh-cn_image_0000002229336841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/1DosEhS5QHGXkGWeM_Pqsw/zh-cn_image_0000002807107818.png)
  
 开发步骤
  

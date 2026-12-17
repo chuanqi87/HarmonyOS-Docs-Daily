@@ -50,7 +50,7 @@ keytool -list -v -keystore /Users/admin/Downloads/Demo.jks
 - 
 获取SHA256指纹，下图为Windows示例。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/6OaTZ4j7TGS0LRhmH1p7lA/zh-cn_image_0000002793037478.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/6SuETlYqSxyAvlVDhmbQHw/zh-cn_image_0000002834385587.png)
   
 
  
@@ -70,7 +70,7 @@ Phone/Tablet/Wearable设备的应用，应用指纹信息是AppGallery Connect�
   
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)平台，在“开发与服务”中选择目标应用，获取“项目设置 > 常规 > 应用”的APP ID。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/7DSzzhaxS-Sx1SBditLOdQ/zh-cn_image_0000002792877508.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Mp58L8j2TBGh_tu4V8x6_Q/zh-cn_image_0000002805985898.png)
   
 
 - 
@@ -80,7 +80,7 @@ Lite Wearable设备的应用，应用指纹信息是应用包名_base64Encode(�
 - 
 用文本格式打开[数字证书.cer文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing)，将最后BEGIN CERTIFICATE、END CERTIFICATE以及中间信息复制到新的文本，创建一个新的.cer文件。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/fS6rDYrKSeGrmsLB3eajLQ/zh-cn_image_0000002821837415.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ekdDt73jTo-IPncBpr0vDA/zh-cn_image_0000002834465581.png)
   
 
 - 
@@ -88,11 +88,11 @@ Lite Wearable设备的应用，应用指纹信息是应用包名_base64Encode(�
   
 Windows系统 ：打开新的cer文件，点击“详细信息”，点击“公钥”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/PgNPpj3CQ0mK1Hewahlc8g/zh-cn_image_0000002821757417.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/sBJiQL01Qg6AAVkwjIhzKg/zh-cn_image_0000002806145832.png)
   
  MacOS系统：执行openssl x509 -in test.cer -text -noout命令，其中test.cer替换为新cer文件的名称。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/zWl3ahFjRAiekwcMsNDiRg/zh-cn_image_0000002793037480.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/pd_Kh_26T16fpOB8CLejjQ/zh-cn_image_0000002834385591.png)
   
 
 - 

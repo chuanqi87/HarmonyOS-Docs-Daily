@@ -11,7 +11,7 @@ Linx Kit提供实现热点加速优化的API接口，通过对线程执行过程
      
 以某场景为例，可以看到其CPU上的负载重点线程（逻辑线程和渲染线程），均具有帧粒度的周期性：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/qT7WyqVqS_CbFMVHK-RjCQ/zh-cn_image_0000002792877488.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/CbhnWxMyQpOCB8nboJSmAw/zh-cn_image_0000002805985868.png)
      
 开发者确定对应源码位置后，在具有周期性的热点流程入口和出口位置分别调用本接口，本热点加速模块便可记录程序运行行为，例如分支跳转等关键信息，将其保存，并在下一帧进行重放，达到提升线程执行效率的效果。
     

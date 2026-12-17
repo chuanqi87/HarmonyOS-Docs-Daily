@@ -49,7 +49,7 @@
      []()[]()     
 #### [h2]均衡器频段
      
-均衡器效果节点支持10个频段的增益调节，每个频段可以独立设置增益值。增益值范围为[-10, 10]，单位为分贝（dB）。开发者可以使用预设效果或自定义各频段增益。
+均衡器效果节点支持10个频段的增益调节，每个频段可以独立设置增益值。增益值范围为[-10, 10]，单位为分贝（dB）。开发者可以使用预置效果或自定义各频段增益。
      
 10个频段对应的频率如下表所示：
      
@@ -233,7 +233,7 @@ OH_AudioSuiteEngine_SetSoundFieldType(*node, static_cast<OH_SoundFieldType>(para
         
           | VOICE_BEAUTIFIER_TYPE_CD = 3          | CD效果          | 提供专业CD音质的听感，适合高品质音乐播放场景。        
         
-          | VOICE_BEAUTIFIER_TYPE_RECORDING_STUDIO = 4          | 录音棚效果          | 录音棚效果，营造专业录音棚的声音质感，适合录音制作场景。        
+          | VOICE_BEAUTIFIER_TYPE_RECORDING_STUDIO = 4          | 录音棚效果          | 营造专业录音棚的声音质感，适合录音制作场景。        
              
      
     

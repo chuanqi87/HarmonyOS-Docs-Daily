@@ -49,17 +49,17 @@
     
     
      []()[]()     
-#### [h2]Sharing mode area；分享方式区
-     
-通过HarmonyOS的包管理服务获取支持分享内容的目标应用，用于展示可分享的目标应用列表。
-    
-    
-     []()[]()     
 #### [h2]Sharing details page；分享详情页
      
 点击分享方式可跳转"分享详情页"。"分享详情页"由应用提供，用来完成分享数据的接收。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/5B5L0DHwTtGhu0UE5kbymA/zh-cn_image_0000002821838233.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/9mtV4R0wRvWrsjnM_g7NXQ/zh-cn_image_0000002806146654.png)
+    
+    
+     []()[]()     
+#### [h2]Sharing mode area；分享方式区
+     
+通过HarmonyOS的包管理服务获取支持分享内容的目标应用，用于展示可分享的目标应用列表。
     
     
      []()[]()     

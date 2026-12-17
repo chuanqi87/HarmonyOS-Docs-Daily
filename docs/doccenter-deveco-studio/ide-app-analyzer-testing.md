@@ -15,7 +15,7 @@
 []()[]()
 #### 进行体检
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/SKDe0D30SWesm878p4vvwQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/RMhsiZTmTzG-7ARBpOdFVg/note_3.0-zh-cn.png) 
 
 由于DevEco Testing和AppAnalyzer在检测能力、检测方法以及场景识别上存在差异，所以通过DevEco Testing检测并导入AppAnalyzer诊断和直接通过AppAnalyzer检测并诊断，检测和诊断结果会出现不一致的情况。
  
@@ -27,11 +27,11 @@
 
 
 - 点击菜单栏Tools > AppAnalyzer，打开AppAnalyzer页面，点击底部History，点击右上角的Import > Testing Report，根据界面提示，确保即将导入的检测报告满足相关要求。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/KS8L78_6R3eBOQn0jYSnfg/zh-cn_image_0000002808766413.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/5jvFT_NKTY65yo8hkqM7mQ/zh-cn_image_0000002793022926.png)
  
 
 - 选择从DevEco Testing导出的报告（zip文件），点击OK后，等待AppAnalyzer导入数据并对问题进行诊断分析。AppAnalyzer仅支持对DevEco Testing中的部分指标进行诊断，具体请参考[检测指标](#section16156317171913)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/mB1ZmLsiTXeIIQk3NwyGpQ/zh-cn_image_0000002779566834.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/9CJtWoDAQlGk8UZPnujWFQ/zh-cn_image_0000002821742863.png)
  
 
 - 诊断完成后，查看测试报告如下。
@@ -45,7 +45,7 @@
  
 从DevEco Studio 6.0.2 Beta1版本开始，如果在体检中遇到问题，可点击报告右上角的User Feedback向我们反馈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/VjptDMQoTiG7cNRwyIHkFQ/zh-cn_image_0000002808886493.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ieDtRu55SQasUcyvCYwjsA/zh-cn_image_0000002821822863.png)
  
 
  
@@ -57,17 +57,17 @@
 - 点击菜单栏Tools > AppAnalyzer，打开AppAnalyzer页面，点击底部历史记录按钮，进入历史记录页面。
 
 - 点击右上角的检测报告导入按钮，首次测试时，请根据AppAnalyzer的指引，下载Python及三方库，并根据界面提示，确保即将导入的检测报告满足相关要求。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Km-XYTPXRBuKhU7B6fL7Uw/zh-cn_image_0000002808886495.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/C7iWwB4MSSqJeegP3M6zvA/zh-cn_image_0000002793022920.png)
  
 
 - 选择从DevEco Testing导出的报告（zip文件），点击确认后，等待AppAnalyzer导入数据并对问题进行诊断分析。AppAnalyzer仅支持对DevEco Testing中的部分指标进行诊断，具体请参考[检测指标](#section16156317171913)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Y59BWxXeTrGbU5nL58OjaQ/zh-cn_image_0000002779406858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/c0ErohKdRkSVCPRYixXVUw/zh-cn_image_0000002821742865.png)
  
 
 - 诊断完成后，查看测试结果如下。
 
 - 测试报告：测试结果的汇总信息，点击详情链接可跳转到对应场景的详情报告。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/LTmal5frRSyWBl-Nw8jsQg/zh-cn_image_0000002779406856.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/2y2xNlq9TnG3gpDN6igMBQ/zh-cn_image_0000002821742857.png)
  
 
 - 详情报告：给出详细的测试结果、可能的故障原因和对应的优化建议。
@@ -79,11 +79,11 @@
 - 优化建议：针对可能的故障原因，给出对应的最佳实践，点击链接可跳转至官网文档。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/89tbfxYVS0Wa4tWxS2yCkg/zh-cn_image_0000002808766411.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/6kQTNlqyQnulL_FQ9FzdcA/zh-cn_image_0000002792862960.png)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/dts0U7bJR_qhC6xBWDqJdg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/JGv4sS3oSaqarpCiundXpg/note_3.0-zh-cn.png) 
 
 由于DevEco Testing和AppAnalyzer在检测能力、检测方法以及场景识别上存在差异，所以通过DevEco Testing检测并导入AppAnalyzer诊断和直接通过AppAnalyzer检测并诊断，检测和诊断结果会出现不一致的情况。
  

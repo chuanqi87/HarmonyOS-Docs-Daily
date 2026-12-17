@@ -13,7 +13,7 @@
  
 同时，将基于用户的听歌偏好进行内容精准推荐，推荐的内容源需要三方应用通过云侧接口捐赠给播控中心。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/rWj9n1Z6Spyj7csB6MjsFw/zh-cn_image_0000002821837521.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/A7t8scrtTNyzPDRBoN5MFA/zh-cn_image_0000002834465687.png)
  
   
 []()[]()

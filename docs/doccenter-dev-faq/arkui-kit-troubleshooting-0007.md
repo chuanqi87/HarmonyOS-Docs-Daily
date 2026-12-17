@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-troubleshooting-0007)
 
 []()[]()  
-# ArkUI-List组件滑动与展示问题定位
+# ArkUI列表滚动展示与滑动故障排查
  
 
 []()[]()
@@ -49,7 +49,7 @@ struct ListDisplay {
  
 问题效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/g68rg86BSoChyQMYrvV4Ow/zh-cn_image_0000002764664542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/MT3QiHomQMmtLfzoLWZHbA/zh-cn_image_0000002797593510.png)
  
  
 []()[]()
@@ -59,13 +59,13 @@ struct ListDisplay {
 - 首先观察到List组件未设置高度，根据height属性说明：height缺省时使用元素自身内容需要的高度。所以List组件高度为子组件之和200vp*7。
 
 - 之后根据官网List指南的[约束](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-list#约束)得知，当子组件主轴方向总尺寸超过List父组件尺寸时，List主轴方向尺寸适应List的父组件尺寸，而200vp*7>父组件高度100%，所以List组件高度为屏幕高度，示意图如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/OccGlrBsTJmpwGv0wgv4pw/zh-cn_image_0000002794183089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/n9IKM2NSTrO4cvqHb2j7zQ/zh-cn_image_0000002826113689.png)
  
 
 - 再然后根据layoutWeight布局说明：不设置layoutWeight属性或者layoutWeight属性生效值为0的元素优先占位。所以List组件会在剩余空间内占位，导致List组件被下压，下压后List组件就有部分区域会超过当前屏幕高度，所以造成List展示不全现象。
 
 - 最后可以利用ArkUI Inspector可以看到List组件超出屏幕范围，超出的距离刚好是上面Text组件占据高度200vp：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/BnLmWJ6dTHWVpf1khrr4tw/zh-cn_image_0000002794183091.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/cS81o_tCRISsAR5k1m7JIg/zh-cn_image_0000002797753684.png)
  
 
  
@@ -117,7 +117,7 @@ struct ListDisplayOne {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/sZSAePZFTcWgAT0CsoM8LQ/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/g8g7pKrhT5ipKs5VQqO_Ew/notice_3.0-zh-cn.png) 
 
 上文300vp只是演示效果，具体数值看业务需要；若height值超过剩余屏幕高度，比如1000vp，则设置无效。
  
@@ -159,7 +159,7 @@ struct ListDisplayTwo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/nsQUH8BkTA6Ct20ETjt2kg/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/bMg__xaZThitoviR_51YvQ/note_3.0-zh-cn.png) 
 
 calc公式中200vp的高度为List上面Text组件的高度。
  
@@ -206,7 +206,7 @@ struct ListDisplayThree {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/CdCT5zVQQPaBT5xiMhLVyQ/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xc8dS7MlTnK3fxYzqGzAYQ/note_3.0-zh-cn.png) 
 
 以上场景Text组件后面只有List组件，故layoutWeight设置无论何值都行，不过一般都会设置成layoutWeight(1)。
  
@@ -294,8 +294,7 @@ struct ListDisplayFive {
 ```
  
 
-- 方案五：给List组件设置contentEndOffset属性。
-设置内容区域末尾偏移量。
+- 方案五：给List组件设置contentEndOffset属性。设置内容区域末尾偏移量。
 ```ts
 @Entry
 @Component
@@ -330,12 +329,11 @@ struct ListDisplaySix {
 }
 ```
  
- 
 
  
 以上方案均可修复List展示不全问题，修正效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/dNpVjhmKSiibXeNmIaxbZg/zh-cn_image_0000002764665048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_QK29EheSz2sThp6TAd0Dw/zh-cn_image_0000002826119135.png)
  
 
  
@@ -349,11 +347,11 @@ struct ListDisplaySix {
 
 在滑动组件中，会出现不规则分隔线的情况，例如Grid组件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/swM3Qs0KSsKoqa-r1kluSA/zh-cn_image_0000002764826882.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CTIWo6R2QTuOQXP6zEWvhg/zh-cn_image_0000002797599576.png)
  
 或者List组件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/CC5AEPMkQWWgx9GrHFCaZg/zh-cn_image_0000002764666958.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/5Cr27ihkRmexUZrI68BFtQ/zh-cn_image_0000002826199473.png)
  
 以List列表为例，其中ListItem的height属性交替设置成162lpx以及163lpx，滚动时会出现闪烁的分隔线。问题代码如下：
  
@@ -425,7 +423,7 @@ export struct TestList {
  
 修正效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/HDWGe1LdQkqlZK70k31hFQ/zh-cn_image_0000002764827004.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ilc6myOWRMWn9DSUgCU5TQ/zh-cn_image_0000002826200727.png)
  
 
  
@@ -480,7 +478,7 @@ export struct ListDivideLineOne {
  
 修复效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/iXSLfFV2QxGPd3-0xF_Zkg/zh-cn_image_0000002764667102.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/TeTizO7ESzSgM5MHXVewrA/zh-cn_image_0000002826121187.png)
  
 
 - 方案三：更换lpx单位。
@@ -527,6 +525,8 @@ export struct ListDivideLineTwo {
   }
 }
 ```
+ 
+
  
 修复效果同方案一。
  
@@ -599,7 +599,7 @@ export struct ListDivideLineThree {
 
 滚动条ScrollBar配合List，通过懒加载实现子组件ListItem按需加载。但是滑动ScrollBar时，若持续加载ListItem，ScrollBar组件滑动距离会骤变。问题现象图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/mJQic66eRNyQQ-AIZmwRzg/zh-cn_image_0000002764828308.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/AWN5kp_4SVque-vLaRfguw/zh-cn_image_0000002797762092.png)
  
 问题代码如下：
  
@@ -834,8 +834,7 @@ struct ReusableChildComponent {
 
 可以使用childrenMainSize接口提前设置ListItemGroup内容的高度。
  
-
-- 页面加载前使用[ChildrenMainSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#childrenmainsize12对象说明)对象提供的splice方法批量增删改子组件在主轴方向的大小信息。
+页面加载前使用[ChildrenMainSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#childrenmainsize12对象说明)对象提供的splice方法批量增删改子组件在主轴方向的大小信息。
 ```ts
 aboutToAppear(): void {
     // splice方法批量增删改子组件在主轴方向的大小信息。
@@ -847,6 +846,7 @@ aboutToAppear(): void {
     this.groups.pushInitData(LIST_DATA);
   }
 ```
+ 
  
 示例代码如下：
  
@@ -1084,4 +1084,228 @@ struct ReusableChildComponent {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/YoPa_PNqQia5r-wym9YHTg/zh-cn_image_0000002764829338.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/hnjxuYAARUCGs-qer0DmQQ/zh-cn_image_0000002797762736.png)
+ 
+ 
+[]()[]()
+#### 列表上拉加载提示常显
+
+ 
+[]()[]()
+#### [h2]问题现象
+
+列表页中列表尚未滚动至底部边缘，但页面底部一直提示上拉加载更多和加载完成的文字，没有隐藏。
+ 
+ 
+[]()[]()
+#### [h2]定位过程
+
+排查加载提示组件及其父容器的visibility属性是否绑定变量，若未设置visibility属性，则未使用状态变量控制加载提示组件的显隐状态。
+ 
+ 
+[]()[]()
+#### [h2]分析结论
+
+未使用状态变量控制加载提示组件的显隐状态，导致加载提示组件一直显示。
+ 
+ 
+[]()[]()
+#### [h2]修改建议
+
+给Text的父组件设置visibility属性，通过修改绑定的状态变量来控制文字是否显示，可以在列表滚动至底部时显示文字，在加载列表数据完成后延时隐藏文字。示例代码如下：
+ 
+```ts
+@Entry
+@Component
+struct MessagePage {
+  // 是否显示加载文字
+  @State isLoading: boolean = true;
+  // 提示加载的文字内容
+  @State loadingText: string = '上拉加载更多';
+  @State listData: string[] = ['列表测试1', '列表测试2', '列表测试3', '列表测试4', '列表测试5'];
+
+  build() {
+    Column() {
+      Scroll() {
+        Column({ space: 20 }) {
+          ForEach(this.listData, (item: string) => {
+            Column() {
+              Text(item)
+            }
+            .justifyContent(FlexAlign.Center)
+            .width('100%')
+            .height('25%')
+            .borderRadius(20)
+            .backgroundColor('#f1f3f5')
+          })
+          Column() {
+            // 加载提示
+            Row() {
+              LoadingProgress()
+                .enableLoading(this.isLoading)
+                .color('#0A59F7')
+                .width(24)
+              Text(this.loadingText)
+            }
+          }
+          .visibility(this.isLoading ? Visibility.Visible : Visibility.None)
+        }
+      }
+      .width('100%')
+      .padding(10)
+      .scrollBar(BarState.Off)
+      .onScrollEdge((edge: Edge) => {
+        if (edge === Edge.Bottom) {
+          this.isLoading = true;
+          this.loadData();
+        }
+      })
+    }
+    .height('100%')
+  }
+
+  // 加载更多数据
+  loadData() {
+    this.loadingText = '加载中';
+    setTimeout(() => {
+      // 延时添加数据，模拟网络请求获取数据
+      for (let i = 0; i < 5; i++) {
+        let length = this.listData.length;
+        this.listData.push(`列表测试${length + 1}`);
+      }
+      // 加载完成后
+      this.loadingText = '加载完成';
+    }, 500);
+
+    // 延时隐藏提示内容
+    setTimeout(() => {
+      this.isLoading = false;
+    }, 1500);
+  }
+}
+```
+ 
+ 
+[]()[]()
+#### 页面滚动时滑动幅度过大
+
+ 
+[]()[]()
+#### [h2]问题现象
+
+页面滚动时，当用户快速滑动列表会导致滑动幅度过大（即单次滑动距离超过预期范围），造成页面跳动感明显，影响用户体验。
+ 
+ 
+[]()[]()
+#### [h2]定位过程
+
+
+- 检查List属性是否设置friction，通过friction增加滑动阻力。
+
+- 检查List属性是否设置onScrollFrameBegin，是否通过onScrollFrameBegin限制滑动偏移量。
+
+ 
+ 
+[]()[]()
+#### [h2]分析结论
+
+未设置onScrollFrameBegin或者较高的friction来限制滑动偏移量，导致即使用户小幅度的交互，也会引起大幅度的滑动。
+ 
+ 
+[]()[]()
+#### [h2]修改建议
+
+ 
+以下是通过friction与onScrollFrameBegin限制滑动偏移量的实现方案：
+ 
+```ts
+@Entry
+@Component
+struct ScrollerPage1 {
+  scroller: Scroller = new Scroller();
+  private arr: number[] = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20];
+
+  build() {
+    Column() {
+      List({ space: 20, initialIndex: 0, scroller: this.scroller }) {
+        ForEach(this.arr, (item: number) => {
+          ListItem() {
+            Text('' + item)
+              .width('100%')
+              .height(100)
+              .fontSize(16)
+              .textAlign(TextAlign.Center)
+              .borderRadius(10)
+              .backgroundColor(0xFFFFFF);
+          };
+        }, (item: number) => item.toString());
+      }
+      .listDirection(Axis.Vertical)
+      .scrollBar(BarState.Off)
+      .friction(3)
+      .divider({
+        strokeWidth: 2,
+        color: 0xFFFFFF,
+        startMargin: 20,
+        endMargin: 20
+      })
+      .width('90%');
+    }
+    .width('100%')
+    .height('100%')
+    .backgroundColor(0xDCDCDC)
+    .padding({ top: 5 });
+  }
+}
+```
+ 
+或者设置onScrollFrameBegin：
+ 
+```ts
+@Entry
+@Component
+struct ScrollerPage2 {
+  scroller: Scroller = new Scroller();
+  private arr: number[] = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20];
+
+  build() {
+    Column() {
+      List({ space: 20, initialIndex: 0, scroller: this.scroller }) {
+        ForEach(this.arr, (item: number) => {
+          ListItem() {
+            Text('' + item)
+              .width('100%')
+              .height(100)
+              .fontSize(16)
+              .textAlign(TextAlign.Center)
+              .borderRadius(10)
+              .backgroundColor(0xFFFFFF);
+          };
+        }, (item: number) => item.toString());
+      }
+      .listDirection(Axis.Vertical)
+      .scrollBar(BarState.Off)
+      .divider({
+        strokeWidth: 2,
+        color: 0xFFFFFF,
+        startMargin: 20,
+        endMargin: 20
+      })
+      .width('90%')
+      .onScrollFrameBegin((offset: number) => {
+        if (offset > 5) {
+          offset = 5;
+        }
+        if (offset < -5) {
+          offset = -5;
+        }
+        return { offsetRemain: offset };
+      });
+    }
+    .width('100%')
+    .height('100%')
+    .backgroundColor(0xDCDCDC)
+    .padding({ top: 5 });
+  }
+}
+```

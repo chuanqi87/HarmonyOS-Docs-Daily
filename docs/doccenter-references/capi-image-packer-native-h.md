@@ -338,7 +338,11 @@ Image_ErrorCode OH_PackingOptions_SetMimeType(OH_PackingOptions *options,Image_M
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
 IMAGE_SUCCESS：执行成功。
  
-IMAGE_BAD_PARAMETER：参数错误。
+IMAGE_BAD_PARAMETER：options或format为空。
+ 
+IMAGE_ALLOC_FAILED：内存分配失败。
+ 
+IMAGE_COPY_FAILED：内存拷贝失败。
   
   
  
@@ -380,11 +384,7 @@ Image_ErrorCode OH_PackingOptions_GetQuality(OH_PackingOptions *options,uint32_t
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
 IMAGE_SUCCESS：执行成功。
  
-IMAGE_BAD_PARAMETER：options或format为空。
- 
-IMAGE_ALLOC_FAILED：内存分配失败。
- 
-IMAGE_COPY_FAILED：内存拷贝失败。
+IMAGE_BAD_PARAMETER：options或quality为空。
   
   
  

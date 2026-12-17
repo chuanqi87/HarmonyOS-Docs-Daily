@@ -34,7 +34,7 @@ rating是评分组件，用于展示用户对某项内容的评价等级。具�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/1rEX2MbVQoS7ivdpEg7Bgg/zh-cn_image_0000002821836937.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/tl6WdNlyRWyayKIBDDKOIQ/zh-cn_image_0000002805985406.gif)
     
     
      []()[]()     
@@ -66,7 +66,7 @@ rating组件通过设置numstars和rating属性设置评分条的星级总数和
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/DdK3dddWTQStIHscGWz48w/zh-cn_image_0000002821756939.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/yAkVoYXHS7Ge7WcZ6MzyQw/zh-cn_image_0000002834465093.gif)
     
     
      []()[]()     
@@ -112,9 +112,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/5leFoldUSA2ICS5dbx11uQ/zh-cn_image_0000002793037002.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/IGOygFebT8iqSr2uyIYMlQ/zh-cn_image_0000002806145344.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/zOIm_xNVRhyD9b5wM4WfKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/oNqYVMD8R3SFxt6xqqaL_A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -168,7 +168,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/We7MvJeKQreh7dAqoOtikg/zh-cn_image_0000002792877032.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/bp2gzG9rRHyoHll6LUsJ6g/zh-cn_image_0000002834385101.gif)
     
     
      []()[]()     
@@ -255,4 +255,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Qug3mtH-QDmQklJfnT4hxA/zh-cn_image_0000002821836939.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/tQrINzqUSwWR7B-YQf8e5Q/zh-cn_image_0000002805985408.gif)

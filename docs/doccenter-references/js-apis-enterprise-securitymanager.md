@@ -6,7 +6,7 @@
     
 本模块提供企业设备安全管理能力，支持证书管理、设备安全策略管理、口令策略管理、剪贴板策略管理、水印策略管理、权限管理等功能。企业可使用本模块实现设备安全状态的实时监控、企业证书的生命周期管理、设备口令策略的统一配置、应用剪贴板使用行为的管控、屏幕和应用水印的设置以防止信息泄露、以及应用权限的精细化管理等场景，帮助企业提升设备安全防护能力，降低数据泄露风险。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/nQSDRxttTKKeLdwxFhb-tg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/tsHlw9WiQJSlCDb5WwxtuA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -436,9 +436,9 @@ setPasswordPolicy(admin: Want, policy: PasswordPolicy): void
      
 设置设备锁屏口令策略。策略设置后，当用户设置锁屏口令时，如果设置的锁屏口令不符合要求，会有安全提示重新设置锁屏口令。适用于企业安全合规场景，如强制要求员工使用强密码、定期更换密码等，降低企业数据泄露风险。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/PPcmPCumRb-fMEyrfyRplg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/XqNM4h03TSKnmmtoV7VctA/note_3.0-zh-cn.png)       
        
-在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则，任意MDM应用取消激活时，该应用设置的设备锁屏口令策略会被清除。
+在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则，任意MDM应用解除激活时，该应用设置的设备锁屏口令策略会被清除。
       
      
      
@@ -660,7 +660,7 @@ setScreenLockDisabledForAccount(admin: Want, disable: boolean): void
      
 禁用/启用当前用户的滑动解锁能力。启用时：设备灭屏后再亮屏，用户需要在屏幕上滑动后才能进入桌面。禁用时：设备灭屏后再亮屏会直接进入桌面。适用于企业设备管理场景，如在特定安全环境下禁用滑动解锁简化操作，或在通用场景下启用滑动解锁作为基础安全措施。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/3MzJZBpJThyFfb5u4bVDGA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/K_NhbGE1Qwm6hz5tvVN4Aw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -830,7 +830,7 @@ setAppClipboardPolicy(admin: Want, tokenId: number, policy: ClipboardPolicy): vo
      
 设置设备剪贴板策略。策略设置后，应用将按照设置的策略限制剪贴板的使用范围。适用于企业数据防泄露场景，如限制敏感应用（如企业邮箱、财务系统）的剪贴板使用范围，防止敏感数据被复制到非授权应用，降低数据泄露风险。企业可通过此接口控制应用的剪贴板使用权限，防止敏感数据通过剪贴板泄露到未授权应用，增强企业数据安全防护能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/hRMIw8aOQtm_KrYfG7wrwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/eGNwTx25QGCZMdME4dC6nw/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则。
       
@@ -1056,7 +1056,7 @@ setAppClipboardPolicy(admin: Want, bundleName: string, accountId: number, policy
      
 设置指定用户下指定应用的设备剪贴板策略。策略设置后，指定应用的剪贴板将按照策略限制使用范围。企业可为不同用户的不同应用配置差异化的剪贴板使用权限，实现精细化的数据访问控制，满足多用户多应用场景下的安全管控需求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/i0YtrX2xSx6knWIkuwMGDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/v7wWvfWWTH2C5G1gsm-TYg/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[从严管控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则1从严管控)规则。
       
@@ -1285,7 +1285,7 @@ setWatermarkImage(admin: Want, bundleName: string, source: string | image.PixelM
      
 为指定用户的指定应用设置水印策略。当前只支持最多保存100个策略。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/YiKcDBFGTw6S7C21nZihUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/WazJWdMbRICBSu55cwOJNw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1450,7 +1450,7 @@ setPermissionManagedState(admin: Want, applicationInstance: ApplicationInstance,
      
 设置指定应用的[user_grant权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all-user)的管理策略。适用于企业应用批量部署场景，如静默授权减少权限弹窗干扰、统一企业应用权限管理策略，提升员工使用体验和管理效率。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/vxJVnPQNS32VIW6qzhoX7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/RjXZHGvMQribqRbtVuZM_Q/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，同一个应用实例的同一个权限[独占](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则2独占)，不同应用实例不同权限[合并](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则4合并)。
       
@@ -1636,7 +1636,7 @@ FORCE_OPEN：
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/zuJFbmmtS166GTUMrwy4pw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/tEt7HNRzQpCtTbbsaa85jA/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[独占](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则2独占)规则。
       
@@ -1863,7 +1863,7 @@ installEnterpriseReSignatureCertificate(admin: Want, certificateAlias: string, f
      
 同一用户下最多可下发10本不同证书。证书别名作为证书的唯一标识，不支持重复下发相同别名的证书。如需更新同一别名的证书，需先调用[uninstallEnterpriseReSignatureCertificate](#securitymanageruninstallenterpriseresignaturecertificate24)进行卸载。
      
-在MDM应用卸载或admin取消激活场景下，已安装的证书会保留在设备上，不会被移除。
+在MDM应用卸载或admin解除激活场景下，已安装的证书会保留在设备上，不会被移除。
      
 在企业应用分发场景下，由开发者到[华为AGC](https://developer.huawei.com/consumer/cn/agconnect)申请企业应用重签名证书，开发者可以使用重签名证书对企业应用进行二次签名，签名完成后将应用包提供给企业管理员。企业管理员可以将重签名后的应用安装在已部署重签名证书的企业设备上。
      
@@ -1887,7 +1887,7 @@ installEnterpriseReSignatureCertificate(admin: Want, certificateAlias: string, f
      
 3.企业场景下，特别是在涉及信息安全的场景中，企业需要确保员工使用的移动设备中仅安装并运行特定的内部软件和工具。企业应用重签名证书通过统一的应用身份标识，与系统的应用管理与权限控制机制配合使用，可支持企业应用的静默安装、受控的系统能力调用及运行范围限制，从而实现企业软件在受控终端上的准入控制与安全管理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/G_TwUSZ-Rm2d_6cRb_tkwA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/maXMbwMkQPijfmRyav1Pzg/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则。
       
@@ -1977,11 +1977,11 @@ uninstallEnterpriseReSignatureCertificate(admin: Want, certificateAlias: string,
      
 使用场景：
      
-1.安装新证书：调用[installEnterpriseReSignatureCertificate](#securitymanagerinstallenterpriseresignaturecertificate24)接口安装新证书后，经新证书重签名的应用可正常运行。如果旧签名证书对应的应用为超级设备管理应用，需先取消激活后才能卸载证书，否则卸载证书后该应用无法卸载且无法运行。
+1.安装新证书：调用[installEnterpriseReSignatureCertificate](#securitymanagerinstallenterpriseresignaturecertificate24)接口安装新证书后，经新证书重签名的应用可正常运行。如果旧签名证书对应的应用为超级设备管理应用，需先解除激活后才能卸载证书，否则卸载证书后该应用无法卸载且无法运行。
      
 2.恢复误删证书：调用[installEnterpriseReSignatureCertificate](#securitymanagerinstallenterpriseresignaturecertificate24)接口重新安装误删除的证书后，已重签名的应用可正常运行，不受影响。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/2ZHmvIVIRBCGkQ-f7QuD6w/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/oNVd02GLTS2chgdWj2Xu7w/caution_3.0-zh-cn.png)       
        
 删除证书常见证书过期和证书泄露场景，建议开发者在实现该功能时，强提示管理员谨慎删除证书，并确保删除证书前加载新的重签名证书，并完成所有应用更新切换到新的重签名证书，否则重启后历史安装的应用将无法运行。
       
@@ -2060,7 +2060,7 @@ setScreenWatermarkImage(admin: Want, pixelMap: image.PixelMap): void
      
 设置屏幕水印策略，对所有用户生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/teyFl2DbS0yb1FBmD0aOEQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/BaizxdeTTtqGVj8ZKxjc1w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2216,7 +2216,7 @@ setDisallowedPermission(admin: Want, permission: string, disallow: boolean, acco
      
 禁用指定用户下的指定权限，禁用后指定用户下的所有应用申请和使用指定权限时默认拒绝。适用于企业安全合规场景，如禁用相机、麦克风等高风险权限防止隐私泄露，或禁用特定功能（如蓝牙分享）防止企业数据外传。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/WyjSmC8bSAiTyuNxl2jXvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/jSgNmSfUTLW_ckEhzg-yEg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2390,7 +2390,7 @@ addAllowedPermissionBundle(admin: Want, permission: string, applicationInstance:
      
 将应用添加至权限使用例外名单，例外名单中的应用不受[setDisallowedPermission](#securitymanagersetdisallowedpermission)设置的权限禁用策略限制。适用于企业应用场景，如相机权限被禁用时，允许考勤应用、协作办公应用继续使用相机功能，保障企业关键业务正常运行。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/LGsq6HReQ6SU9RF2hNNqrA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/mEiENlgyR0ySvdFmEaZEFQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2504,7 +2504,7 @@ removeAllowedPermissionBundle(admin: Want, permission: string, applicationInstan
      
 从权限使用例外名单中移除指定应用，移除后该应用不能继续使用对应的权限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/0Y4AAqLKQz2vymLeBp7-qA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/PP8KwNRaSpe2iZVxW30Xyw/note_3.0-zh-cn.png)       
        
 必须先通过[setDisallowedPermission](#securitymanagersetdisallowedpermission)接口禁用权限后，才能从权限使用例外名单移除应用，否则返回错误码9201044。
        
@@ -2669,7 +2669,7 @@ setWatermarkImage(admin: Want, bundleName: string, source: string | image.PixelM
      
 为指定用户的指定应用设置水印策略。当前只支持最多保存100个策略。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/_TvYFlAoSvGPaElCFiBM1g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/hZx_a3GKR3K18lUhG6xzuQ/note_3.0-zh-cn.png)       
        
 本接口适用于企业场景下为三方应用设置水印，降低企业信息泄露风险。不建议为系统应用设置水印（如：桌面应用），可能存在未知异常。
        
@@ -3043,7 +3043,7 @@ openSession(accountId: number): Promise<Uint8Array>
      
 打开用户身份认证凭据变更会话，获取挑战值（challenge，用于后续身份认证的防重放校验）。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ptRAC925QTS3xLxaTCj0CQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/cLFgkiTERBKgkNmJGrz5jw/note_3.0-zh-cn.png)       
        
 系统会话是唯一的，多次调用openSession开启会话，只有最后一次开启的会话生效，之前的会话会被自动关闭。
       
@@ -3128,7 +3128,7 @@ closeSession(accountId: number): void
      
 关闭用户身份认证凭据变更会话。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/4Ymr6a1DTQuGi2jSFMsBrA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/LO9nJ3iLScGis9bC2RdQeA/note_3.0-zh-cn.png)       
        
 系统会话是唯一的，同一时刻只有一个有效会话。会话在以下情况下会被关闭：
        
@@ -3601,7 +3601,7 @@ setDeviceSecurityLevelPolicy(level: DeviceSecurityLevelPolicy): void
      
 设置设备安全等级策略。适用于企业统一管控终端安全基线的场景，如要求设备仅保持在出厂默认安全等级。调用本接口前，可通过[common.isFeatureSupported](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-common#commonisfeaturesupported)接口（入参为common.ManagedFeature.DEVICE_SECURITY_LEVEL）查询设备是否支持设备安全等级特性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/uwpOmFd6Tf6xyZUJ_rIovA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/4UgGzI1_Q0yxFwrQvtFOrQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3696,7 +3696,7 @@ getDeviceSecurityLevelPolicy(): DeviceSecurityLevelPolicy
      
 获取设备安全等级策略。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/1UESqcdjSiuzqOIFU1rbeQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/LT3XuOhTTSmbZHikUV07yA/note_3.0-zh-cn.png)       
        
         
 -          

@@ -11,7 +11,7 @@ DevEco Studio支持使用多种语言进行应用/元服务的开发，包括Ark
 
 支持对代码关键字、运算符、字符串、类、标识符、注释等进行高亮显示，您可以打开File > Settings（macOS为DevEco Studio > Preferences/Settings）面板，在Editor > Color Scheme自定义各字段的高亮显示颜色。默认情况下，您可以在Language Defaults中设置源代码中的各种高亮显示方案，该设置将对所有语言生效；如果您需要针对具体语言的源码高亮显示方案进行定制，可以在左侧边栏选择对应的语言，然后取消“Inherit values from”选项后设置对应的颜色即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_HIJS5x7QkCA-gL-bjLVfQ/zh-cn_image_0000002808766939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Fekj2FtHSSu8ch3fBekUwA/zh-cn_image_0000002821823777.png)
  
  
 []()[]()
@@ -19,7 +19,7 @@ DevEco Studio支持使用多种语言进行应用/元服务的开发，包括Ark
 
 在编辑器中，可以按住Ctrl键（macOS为Command键），鼠标单击代码中引用的类、方法、参数、变量等名称，自动跳转到定义处。若单击定义处的类、变量等名称，当仅有一处引用时，可直接跳转到引用位置；若有多处引用，在弹窗中可以选择想要查看的引用位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/1U0QrvQ9RbacJ3o3MyknNw/zh-cn_image_0000002779567358.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/roToIcuYTtyEk8xw_Re5Zg/zh-cn_image_0000002792863874.gif)
  
  
 []()[]()
@@ -27,7 +27,7 @@ DevEco Studio支持使用多种语言进行应用/元服务的开发，包括Ark
 
 DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨语言跳转其对应的C/C++函数，从而提升混合语言开发时的开发效率。您可以选中接口名称单击右键，在弹出的菜单中选择Go To > Implementation(s)（或使用快捷键Ctrl+Alt+B，macOS为Command+Option+B）实现跨语言跳转。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/isDFZ_KaQXesWlBWVANJ6g/zh-cn_image_0000002779407400.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/c7nB13G-QQyj06e0yLe03w/zh-cn_image_0000002821743771.png)
  
  
 []()[]()
@@ -35,7 +35,7 @@ DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨
 
 代码格式化功能可以帮助您快速地调整和规范代码格式，提升代码的美观度和可读性。默认情况下，DevEco Studio已预置了代码格式化的规范，您也可以个性化的设置各个文件的格式化规范，设置方式如下：在File > Settings > Editor > Code Style（macOS为DevEco Studio > Preferences/Settings > Editor > Code Style）下，选择需要定制的文件类型，如ArkTS，然后自定义格式化规范即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/T3GhwBjET6SzK4m2Xu-K-A/zh-cn_image_0000002779567386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ZQMuNJFvSpC0N3R5qoH2gg/zh-cn_image_0000002792863880.png)
  
 在使用代码格式化功能时，您可以使用快捷键Ctrl + Alt + L（macOS为Option+Command +L） 快速对选定范围的代码进行格式化。
  
@@ -45,7 +45,7 @@ DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨
 - 在File > Settings >Editor > Code Style（macOS为DevEco Studio > Preferences/Settings > Editor > Code Style），单击“Formatter”，勾选“Turn formatter on/off with markers in code comments”。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/VXi1UVQORdafuHaHD4dqow/zh-cn_image_0000002808887035.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/4Z1nnSFPQBGtoGDgi0yKOA/zh-cn_image_0000002793023804.png)
  
 
 
@@ -53,7 +53,7 @@ DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨
 - 在不需要进行格式化操作的代码块前增加“//@formatter:off”，并在该代码块的最后增加“//@formatter:on”，即表示对该范围的代码块不需要进行格式化操作。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/GdplVlWoSTqGUzJvk4lxyQ/zh-cn_image_0000002808887013.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/DdydTsHiSiqn-bPHKIq-1g/zh-cn_image_0000002821743751.png)
  
 
 
@@ -61,7 +61,7 @@ DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨
  
 若工程已配置code-linter.json5文件，选中code-linter.json5文件右键选择Apply CodeLinter Style Rules，代码格式化规则将与已配置的code-linter.json5文件中相关规则保持一致。code-linter.json5文件配置请参考[配置代码检查规则](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter#section19310459444)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/5sQCT3AvSHCxL35PbomxMw/zh-cn_image_0000002779407422.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/_vLeEdTFQOu2EvmJxD0l6Q/zh-cn_image_0000002821823741.png)
  
  
 []()[]()
@@ -69,7 +69,7 @@ DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨
 
 支持对代码块的快速折叠和展开，既可以单击编辑器左侧边栏的折叠和展开按钮对代码块进行折叠和展开操作，还可以对选中的代码块单击鼠标右键选择折叠方式，包括折叠、递归折叠、全部折叠等操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Rczm2fZfT1WgqllW9Jz1Lg/zh-cn_image_0000002779407412.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/A4-tnAzGSAi5t7qWhdt4lw/zh-cn_image_0000002793023784.gif)
  
  
 []()[]()
@@ -77,7 +77,7 @@ DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨
 
 支持对选择的代码块进行快速注释，使用快捷键Ctrl+/（macOS为Command+/）进行快速注释。对于已注释的代码块，再次使用快捷键Ctrl+/（macOS为Command+/）取消注释。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Ovbx7bzCRkulaXx_Oxrxiw/zh-cn_image_0000002808766955.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/v-_aKsz0RO-IdM_Q31SNig/zh-cn_image_0000002821743783.gif)
  
  
 []()[]()
@@ -85,7 +85,7 @@ DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨
 
 使用快捷键Alt + 7 / Ctrl + F12（macOS为Command+7）打开代码结构树，快速查看文件代码的结构树，包括全局变量和函数，类成员变量和方法等，并可以跳转到对应代码行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/d83wfnC4RbqOPzz75Bqk_g/zh-cn_image_0000002779567396.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/W66x2oMSTSKMLi-PRnNM_Q/zh-cn_image_0000002821743777.png)
  
  
 []()[]()
@@ -93,9 +93,9 @@ DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨
 
 提供Find Usages代码引用查找功能，帮助开发者快速查看某个对象（变量、函数或者类等）被引用的地方，用于后续的代码重构，可以极大地提升开发者的开发效率。
  
-使用方法：在要查找的对象上，单击鼠标右键 > Find Usages或使用快捷键Alt +F7（macOS为Option + F7）。可点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/-7Rifr12SlmDreP-Xht4Wg/zh-cn_image_0000002808766935.png)图标查看变量赋值位置，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/uaD2WkSzRNy_luW4aLwVDQ/zh-cn_image_0000002808887015.png)图标查看变量引用情况。
+使用方法：在要查找的对象上，单击鼠标右键 > Find Usages或使用快捷键Alt +F7（macOS为Option + F7）。可点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/Is7TpJVGQKajG2MKP6wntA/zh-cn_image_0000002792863850.png)图标查看变量赋值位置，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1VYUhXmaTpqjhMx0-v6fpQ/zh-cn_image_0000002821823731.png)图标查看变量引用情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/aXOs59oFQmm5OeZKPtoRIg/zh-cn_image_0000002808887019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/3G_ITmlhRcuySqehA_iYJA/zh-cn_image_0000002793023782.png)
  
  
 []()[]()
@@ -103,13 +103,13 @@ DevEco Studio支持在声明或引用了Native接口的文件中（如d.ts）跨
 
 DevEco Studio支持在函数定义处，快速生成对应的注释。在函数定义的代码块前，输入“/**”+回车键，快速生成注释信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/YoRISAzcS9yl4y7kWfd87Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ofmhGyAzQ6iVtQM5-UviUw/note_3.0-zh-cn.png) 
 
 C++文件同时支持使用“//!”+回车键快速生成注释。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/gAu32fFNRmqlmo9tAkBeEg/zh-cn_image_0000002779567404.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/FV2f2v0uRDC2MPiviOOCJQ/zh-cn_image_0000002821743739.gif)
  
  
 []()[]()
@@ -117,7 +117,7 @@ C++文件同时支持使用“//!”+回车键快速生成注释。
 
 通过对符号、类或文件的即时导航来查找代码。检查调用或类型层次结构，轻松地搜索工程里的所有内容。通过连续点击两次Shift快捷键，打开代码查找界面，在搜索框中输入需要查找内容，下方窗口实时展示搜索结果。单击查找的结果可以快速打开所在文件的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/xHdWV7UYRZapLzDjw5ehBQ/zh-cn_image_0000002808887065.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/_i8f-Cn1Tay39WpW7Z_cUw/zh-cn_image_0000002821823769.png)
  
  
 []()[]()
@@ -129,13 +129,13 @@ C++文件同时支持使用“//!”+回车键快速生成注释。
  
 可在编辑器中，鼠标悬停在需要查阅的接口或组件，弹窗将显示当前接口/组件在不同API版本下的参数等信息，单击弹窗右下角Show in API Reference；或选中接口或组件，右键点击Show in API Reference（或使用快捷键Alt+A，macOS为Option+A），可以快速查阅更详细的API文档。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/yJbUvoXdToSnOSiv7XSDZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/zO6qw6cMRHeJEkQEneACSg/note_3.0-zh-cn.png) 
 
 DevEco Studio集成了离线版API参考类文档，最新版本请参考官网[HarmonyOS API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/development-intro-api)。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/QdmiDC78SgGSCaH4VAAAUA/zh-cn_image_0000002808766937.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/19I61HtsSAqpKbxkuMu-EQ/zh-cn_image_0000002821823745.gif)
  
 在弹窗中可以查看：
  
@@ -145,7 +145,7 @@ DevEco Studio集成了离线版API参考类文档，最新版本请参考官网[
 - 使用的接口状态。deprecated标签表示即将废弃的API接口，可使用useinstead标记的API进行替代，请开发时关注。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/2nu1ucJ9Sd-tq3DAjAc_uQ/zh-cn_image_0000002808766947.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/3H3_L4VGSpqdKPFk4RTdYg/zh-cn_image_0000002792863882.png)
  
  
 []()[]()
@@ -153,11 +153,11 @@ DevEco Studio集成了离线版API参考类文档，最新版本请参考官网[
 
 使用编辑器提供的Optimize Imports，可以快速清除未使用的import，并根据设置的规则对import进行合并或排序。选择文件或目录，使用快捷键Ctrl+Alt+O（macOS为Control+Option+O），或单击菜单栏Code > Optimize Imports。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/s7vk8xClQB-B75KZMWo6IA/zh-cn_image_0000002779567400.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/ZMm8azoZRTOT0iPVu93v8w/zh-cn_image_0000002821823733.gif)
  
 如需修改优化配置，进入File > Settings（macOS为DevEco Studio > Preferences/Settings） > Editor > Code Style，选择开发语言（当前以ArkTS为例），在Imports标签页中，可选择在优化时是否需合并来自同一模块的import，是否需要对同一条import语句导入的元素进行排序，或对多条import语句按模块排序。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/qKK4O52KTu24qz5uhiiNAA/zh-cn_image_0000002808766973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/bVa7E8T-RR6PBscmhevJug/zh-cn_image_0000002793023828.png)
  
  
 []()[]()
@@ -173,7 +173,7 @@ DevEco Studio集成了离线版API参考类文档，最新版本请参考官网[
  
  
 []()[]()
-#### [h2]使用约束
+#### [h2]约束与限制
 
 
 - 仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
@@ -231,18 +231,18 @@ MySig(NULL,NULL);
 - 在菜单栏点击Tools > API Change Assistant，编辑区下方的API Change Assistant页签中，支持按模块查看API变更情况，选择需要对比的SDK版本号范围，点击Start Scan开始扫描。同时，有进度条提示扫描进度。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/KcMXt-a9RX-xNhfgCm8Qqw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ppbWPZhXTaSAscUxjU85ew/note_3.0-zh-cn.png) 
 
 API变更查询以选择的起始版本为基线，查询当前工程中所使用的API是否存在行为变更。如选择的SDK版本为5.0.0(12) Release 到 6.0.0(20) Release，查询的是5.0.1(13) Beta3到6.0.0(20) Release版本相比5.0.0(12) Release的API变更。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/qamHmRn0RNCbtvBv2B96FQ/zh-cn_image_0000002779567382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/JBdr86cdT4Wp6dRjcnkz9g/zh-cn_image_0000002793023826.png)
  
 
 
 
-- 点击扫描结果中的代码地址，跳转到相应的代码编写位置；点击蓝色高亮的变更描述，跳转至版本说明文档中查看详情；修改完后可点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/x_1bewmxQGaiRy9GkXE9jg/zh-cn_image_0000002808766951.png)图标，标注已修改。同时，可通过如下入口搜索或筛选API变更扫描结果、导出扫描结果数据等。
+- 点击扫描结果中的代码地址，跳转到相应的代码编写位置；点击蓝色高亮的变更描述，跳转至版本说明文档中查看详情；修改完后可点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/tYE0Oq7ETkSXxjmrERtl-g/zh-cn_image_0000002821823771.png)图标，标注已修改。同时，可通过如下入口搜索或筛选API变更扫描结果、导出扫描结果数据等。
 
 
 
@@ -267,13 +267,13 @@ API变更查询以选择的起始版本为基线，查询当前工程中所使�
 - Code Location：变更接口在代码文件中的具体位置，点击可跳转至接口所在的代码行。点击位置右侧的Quick Ask可打开CodeGenie，在CodeGenie对话框点击发送，会根据代码文件和变更文档输出不兼容API修改建议；若文件中存在多处变更，CodeGenie根据文件中所有变更点输出不兼容API修改建议。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/5O0a4KfVRgaVEYTObFO-Bw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/LOU9nmCvTeCd8ac-g0XiOg/note_3.0-zh-cn.png) 
 
 通过Quick Ask打开CodeGenie后，仅支持使用HarmonyOS Ask智能体进行快速问答。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/hUnPj807QTuHkCDxxEodkA/zh-cn_image_0000002808766975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/iQb6yXiEQ866d8MlsCV-Zw/zh-cn_image_0000002821823761.png)
  
 
 
@@ -285,13 +285,13 @@ API变更查询以选择的起始版本为基线，查询当前工程中所使�
 - 在菜单栏点击Tools > API Change Assistant，编辑区下方的API Change Assistant页签中，支持按模块查看API变更情况，选择需要对比的SDK版本号范围，点击Start Scan开始扫描。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/siVWp5NEQYS2qS1xmrJyDQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/oo2L_Gm3QHKdls9a4pyK7Q/note_3.0-zh-cn.png) 
 
 API变更查询以选择的起始版本为基线，查询当前工程中所使用的API是否存在行为变更。如选择的SDK版本为5.0.0(12) Release 到 6.0.0(20) Release，查询的是5.0.1(13) Beta3到6.0.0(20) Release版本相比5.0.0(12) Release的API变更。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/tWouEQeHS6uW6ToQu0qFSw/zh-cn_image_0000002779567380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/HRHNHeutR2658qvSlVwWkQ/zh-cn_image_0000002793023818.png)
  
 
 
@@ -299,7 +299,7 @@ API变更查询以选择的起始版本为基线，查询当前工程中所使�
 - 点击Code Location中的代码地址，跳转到相应的代码编写位置；如需更多指导，可点击Guidance link中的链接，跳转至版本说明文档中查看详情。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/z1fUT7YUQ1iJtDY1Qz6wqw/zh-cn_image_0000002808887017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/TZrgyY86TXi_YtVgISYbjA/zh-cn_image_0000002821743743.png)
  
 
 
@@ -307,7 +307,7 @@ API变更查询以选择的起始版本为基线，查询当前工程中所使�
 - 点击Export，选择API变更的存放位置后导出变更数据；点击Scan Again可重新进行扫描。通过右侧Settings按钮，可以设置在扫描API时，可使用的最大堆内存的大小，默认值为3072MB，当工程代码量较大导致扫描缓慢时，可以调整该参数。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/qr2dRCAQR-iF_pv0wGGZ0A/zh-cn_image_0000002779407424.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/LzRQDR5IQ2iTD9HGUI26rA/zh-cn_image_0000002793023824.png)
  
 
 
@@ -320,20 +320,20 @@ API变更查询以选择的起始版本为基线，查询当前工程中所使�
 编辑器支持快速跳转至当前接口、类、方法、属性的子类/父类。点击代码编辑区域左侧的Gutter Icons（装订线图标）可以跳转到对应的父/子接口或类。如有多个继承关系，在弹窗的文件列表中选择需要查看的接口/类即可。
  
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/YPOmtC1-TYm4FhqOd-A4zA/zh-cn_image_0000002808887055.png)Implemented：支持跳转到对应的实现类或子接口及其对应的属性/方法。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ggvDX-z3TTCc338ulUrrGw/zh-cn_image_0000002821743745.png)Implemented：支持跳转到对应的实现类或子接口及其对应的属性/方法。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/PaP5D7LlTyGET9msdTZaIQ/zh-cn_image_0000002808766985.png)Implementing：支持跳转到对应的父接口或父接口的属性/方法。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/OZuisE_7RtObktEfN3O_uQ/zh-cn_image_0000002793023820.png)Implementing：支持跳转到对应的父接口或父接口的属性/方法。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/dN8ijBtFQxu00Z-BJRQlug/zh-cn_image_0000002808766933.png)Overridden：支持跳转到对应的子类或子类的属性/方法。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/N7bFKtTPQ8mupmOFpXbOsw/zh-cn_image_0000002821823765.png)Overridden：支持跳转到对应的子类或子类的属性/方法。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/8aygrLQDTseK-xYuWz_TLQ/zh-cn_image_0000002779407418.png)Overriding：支持跳转到对应的父类或父类的属性/方法。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/vbLasDomT9qpm6e4pJ7skA/zh-cn_image_0000002792863828.png)Overriding：支持跳转到对应的父类或父类的属性/方法。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/vJYAtwS3QJ2k-2e_zOjYdQ/zh-cn_image_0000002779407404.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/6VmDI2h2QcaOs-FjIXHjkA/zh-cn_image_0000002792863838.png)
  
 本功能默认开启，可以通过菜单栏进入File > Settings（macOS为DevEco Studio > Preferences/Settings） > Editor > General > Gutter Icons，通过勾选或取消勾选Implemented、Implementing、Overridden、Overriding四项可以开启或关闭该功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/DnD0rTzzQVqV_HRM-eP5BA/zh-cn_image_0000002808887063.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/a7owr25NR6ScBjBX45rjAw/zh-cn_image_0000002821823775.png)
  
  
 []()[]()
@@ -341,7 +341,7 @@ API变更查询以选择的起始版本为基线，查询当前工程中所使�
 
 编辑器支持查看当前接口/类父类或子类的层次结构。选中或将光标放置于类/接口名称处，使用快捷键Ctrl+H（macOS为Control+H），或在菜单栏Navigate页签下选择Type Hierarchy，在弹出的Hierarchy窗口中查看接口/类的继承关系结构。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/sYztFaJTRm-qjS8M0bsG0g/zh-cn_image_0000002779567398.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/be7IKV3uTLeN60x1_xifJw/zh-cn_image_0000002792863878.png)
  
 Hierarchy窗口按钮功能：
  
@@ -355,7 +355,7 @@ Hierarchy窗口按钮功能：
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/w38_m8BaRIqFDRxi8yRumg/zh-cn_image_0000002779407398.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/wpu9JKDpRLS-82UV4kd-Sg/zh-cn_image_0000002792863860.png)
    | 
 显示所选类的父类和子类。
  
@@ -363,57 +363,57 @@ Hierarchy窗口按钮功能：
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/SzBlt8E9T46uG4dqIrZuNQ/zh-cn_image_0000002779567362.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/9IQFKB3cQdyAHxMw02Qo8Q/zh-cn_image_0000002792863856.png)
    | 
 显示当前类/接口的父类。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/r97beo_AT7SErEirDQb55g/zh-cn_image_0000002779567384.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/4gmrAXDrSlql1NVoW6Qgeg/zh-cn_image_0000002821743757.png)
    | 
 显示当前类/接口的子类。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/duD2T_lPSnOonOQujR-bXg/zh-cn_image_0000002779567360.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/k-4k9yA6SByC5juv5nX1pA/zh-cn_image_0000002792863868.png)
    | 
 按字母顺序对继承关系结构树中的所有同级元素进行排序。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/WdwajXefTY-dzB5unaxFlg/zh-cn_image_0000002808887037.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/dYOY74AcS0Gl3XWH5q4jkQ/zh-cn_image_0000002821823751.png)
    | 
 更新所有的类/接口的继承关系结构。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/qw_eE7h4SaKEBM8mEwLCZQ/zh-cn_image_0000002779567402.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/z8OGM0SkSliBUnfiBr8qHA/zh-cn_image_0000002821743735.png)
    | 
 默认双击结构树中类/接口名称时，编辑窗口将跳转至所选类/接口所在的代码位置。勾选该选项后，单击结构树中类/接口名称，即可跳转访问。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/vylFBEgHSIa6mXbQPlffBg/zh-cn_image_0000002779407420.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/smHgqYj5Ti6DSzVS7T-7Mw/zh-cn_image_0000002821743759.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/pz2Vndj6Syu8r8J3rZAiMA/zh-cn_image_0000002779567364.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/RldLcuhuT5-WNpOsl_VmbA/zh-cn_image_0000002793023812.png)
    | 
 展开/折叠继承关系结构。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/oMxRx5aOTxCKfOPlNZzR-w/zh-cn_image_0000002779407406.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/VEJrN2t9QQiI5VgW15ho0Q/zh-cn_image_0000002793023836.png)
    | 
 锁定当前Hierarchy窗口显示于编辑窗口上。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/oyX7QF8cSjS4UWx4H2ofyA/zh-cn_image_0000002779567378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/p6gsQQV4QEKCC5iG2JsQKQ/zh-cn_image_0000002793023792.png)
    | 
 将类/接口的继承关系结构导出到文本文件中。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/_3Xl4mrnSDyPxdcoTKhFAA/zh-cn_image_0000002808766983.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/AOYB_QhVSmCiu1L4wkkIFg/zh-cn_image_0000002793023822.png)
    | 
 关闭工具窗口。
   
@@ -449,7 +449,7 @@ Hierarchy窗口按钮功能：
 - V2的状态变量传递给V1的自定义组件状态变量时的绑定关系。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9nKSYaELTQS0P0smyoKt4w/zh-cn_image_0000002808887033.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ZpvHbK1STpSkxKNB5xSHgQ/zh-cn_image_0000002793023788.png)
  
 State Variables窗口按钮功能：
   
@@ -462,27 +462,27 @@ State Variables窗口按钮功能：
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/PsHVP9EORfe5OtVWhFhTRg/zh-cn_image_0000002779407378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/9yoXqjFfRE6d9ouqSl2D6A/zh-cn_image_0000002792863830.png)
    | 
 更新所有的状态变量关系。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/mB3XSoIERlG06_3seygffg/zh-cn_image_0000002779407402.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/v_Fa9hyjRmK3d4uypTa1Mg/zh-cn_image_0000002821743763.png)
    | 
 移动到上一个节点。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/as36vFJzRkCb3ZFPvUaMDw/zh-cn_image_0000002779407410.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/slVOPOkzRDyzx_RyjnRzjw/zh-cn_image_0000002792863876.png)
    | 
 移动到下一个节点。
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/PshNjgkdQbqsCeIMuO72WQ/zh-cn_image_0000002779567390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-XtGX0zdQmGj7mgGla9D-Q/zh-cn_image_0000002821823773.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/IHc7Z9EETgK9uKuEd_ICWA/zh-cn_image_0000002808766953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/WofTOuhqSUaXsJQtLZHa-A/zh-cn_image_0000002821743775.png)
    | 
 展开/折叠状态变量关系。
   
@@ -495,12 +495,12 @@ State Variables窗口按钮功能：
 
 从DevEco Studio 6.0.0 Beta2 版本开始，在编辑时启用Inlay Hints嵌入提示功能，可以提供有关参数名称、类型等代码说明信息，提升代码可读性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/HArcwkoeQjKBWnZgLIzbBw/zh-cn_image_0000002779407408.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ObSaxRcMTCWS75bJnRUL8w/zh-cn_image_0000002821823757.png)
  
 进入File > Settings（macOS为DevEco Studio > Preferences/Settings） > Editor > Inlay Hints，配置勾选希望展示的变量名称、属性、参数、返回值类型，点击OK后生效。
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ISQXxTXYTEatAWavkO7fCw/zh-cn_image_0000002808766949.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/rVCj1zrxSQ2IGHaQcZLiJA/zh-cn_image_0000002792863844.png)
  
 
  
@@ -509,4 +509,4 @@ State Variables窗口按钮功能：
 
 从DevEco Studio 6.0.0 Beta2 版本开始，在编辑页面选中代码行或类、方法、参数、变量等名称，右键选择Copy / Paste Special > Copy Reference，将自动复制定义处的地址。复制成功的地址可以在双击Shift弹出的搜索框中进行搜索，帮助开发者快速找到该接口的定义位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/WmHd-7JhRcWaHV6gALD1zA/zh-cn_image_0000002779567388.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/7U7_po4LQyaIoFXZTRFLxg/zh-cn_image_0000002821743779.gif)

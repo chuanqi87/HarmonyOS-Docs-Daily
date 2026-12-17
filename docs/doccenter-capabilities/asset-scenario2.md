@@ -4,7 +4,7 @@
 # 保护需要用户认证的密码类数据
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/88JtfQQ8QLeV9jsJ9uNIIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/H0Ie2gncSkq8SS4Q-N74DA/note_3.0-zh-cn.png) 
  
 密码类数据可以是密码、登录令牌、信用卡号等用户敏感数据。
   
@@ -23,13 +23,13 @@
 
 业务调用ASSET保护需要用户认证的关键资产，可以参照以下流程进行开发。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Xz5nohisTtqYC7T0S_Q5HA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/RitgL3JSQRalApfFhGy2dQ/note_3.0-zh-cn.png) 
  
 由于统一用户认证（UserIAM）只提供ArkTS接口，故本场景只支持使用ArkTS语言开发。
   
 
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/QcL4xL3CRD-uyzGG8trxEQ/zh-cn_image_0000002821837267.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Lhy75I4nTnKn8O551Y5zmg/zh-cn_image_0000002805985740.png)
  
 
 - 

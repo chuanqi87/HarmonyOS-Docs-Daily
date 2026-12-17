@@ -8,7 +8,7 @@
     
 @Type的目的是标记类属性，配合PersistenceV2使用，防止序列化时类型信息丢失。在阅读本文档前，建议提前阅读：[PersistenceV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-persistencev2)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/FvW-jUG_QsO-eJttBjwqkw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/KJexzIiEQYmJN0KhLYWbYQ/note_3.0-zh-cn.png)      
       
 @Type从API version 12开始支持。
       
@@ -133,7 +133,7 @@ struct TestCase {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/M7sV8uiERXCYGltwGrdKjQ/zh-cn_image_0000002793036336.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/TrRUs2aRTPGpNTuk2WB16g/zh-cn_image_0000002806144680.gif)
     
     
      []()[]()     

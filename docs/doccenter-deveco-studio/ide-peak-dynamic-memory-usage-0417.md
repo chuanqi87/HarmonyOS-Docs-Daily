@@ -19,7 +19,7 @@
 - 执行hidumper --mem <进程pid>命令，获取如图Pss字段。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/2JVFKVU_Tu2BehY2SJXcxg/zh-cn_image_0000002779567538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/5UCN2SdLR_KZ503HapnDnw/zh-cn_image_0000002792863758.png)
  
  
 []()[]()

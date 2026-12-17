@@ -8,7 +8,7 @@ ArkUI在Native侧提供的能力作为ArkTS的子集，部分能力不会在Nati
     
 针对需要使用ArkTS侧独立能力的场景，ArkUI开发框架提供了Native侧嵌入ArkTS组件的能力，该能力依赖[ComponentContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-componentcontent)机制，通过ComponentContent完成对ArkTS组件的封装，然后将封装对象传递到Native侧，通过Native侧的[OH_ArkUI_GetNodeHandleFromNapiValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-napi-h#oh_arkui_getnodehandlefromnapivalue)接口转化为ArkUI_NodeHandle对象用于Native侧组件挂载使用。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/9NeVZNOhRqa2FCESi4Bpuw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/vTfZ8A6DSf6FMhxdfkRRRA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -30,7 +30,7 @@ ArkUI在Native侧提供的能力作为ArkTS的子集，部分能力不会在Nati
     
 图1 Refresh组件挂载文本列表
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/H3ZvbpwUTiqPu7MCGcv8PQ/zh-cn_image_0000002792876976.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/G9Qh7_b3Q0Oj6P6xgjBUpA/zh-cn_image_0000002834385045.gif)
     
      
 -       

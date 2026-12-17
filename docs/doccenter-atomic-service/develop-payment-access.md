@@ -104,7 +104,7 @@ has.createIap({
  
 具体业务流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Bv77W7GfTUOh5lRL31L61A/zh-cn_image_0000002796999620.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/vBKYoYusRiywq0j5LKS6Iw/zh-cn_image_0000002835422943.png)
  
 客户端根据商户已开通的支付方式调用cashierPicker接口拉起Payment Kit通用收银台，具体API说明详见[支付接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-payment#hascashierpicker)；用户选择支付方式后，再调用[requestPayment](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-payment#hasrequestpayment)接口跳转到三方支付。
  

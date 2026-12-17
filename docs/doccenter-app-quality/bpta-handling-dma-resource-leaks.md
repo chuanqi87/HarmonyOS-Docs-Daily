@@ -3,67 +3,85 @@
 []()[]()  
 # 运维态高效处理DMA资源泄漏
  
-
+ 
 []()[]()
 #### 概述
 
 DMA内存泄漏是指应用或驱动程序通过ION接口申请DMA Buffer后，在使用结束时未正常释放资源的现象。该问题会导致内核无法回收对应的物理内存，造成内存被持续占用且无法复用，进而引发系统资源的持续消耗。本文将详细介绍在运维阶段，如何依托应用质量管理（APMS）（[业务介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-monitoring/agc-help-apms-introduction-0000002236333914)）实现对DMA资源泄漏的全链路处理，涵盖监控、分析、定位及修复等关键环节。
  
- 
+  
 []()[]()
 #### 运维态DMA资源泄漏分析流程
 
- 
+  
 []()[]()
 #### [h2]整体流程图
 
 运维态处理流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/YXmRZ67FRxqzDsPocB-XNA/zh-cn_image_0000002729540769.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/pNQvkapjRD2XkO_hPMBdtA/zh-cn_image_0000002835942759.png)
  
-
- 
- 
+  
 []()[]()
 #### [h2]排查步骤
 
-1. 故障预警配置：在APMS平台配置DMA泄漏监控告警规则，设置监控时段、频率和触发条件。
+
+- 
+故障预警配置：在APMS平台配置DMA泄漏监控告警规则，设置监控时段、频率和触发条件。
+  
+
+- 
+问题发现与筛选：通过故障预警或主动分析页面，筛选DMA类型的泄漏问题，即MEMORY_LEAK下的ION_LEAK，查看DMA泄漏趋势与Top问题列表。
+  
+
+- 
+关键信息提取：分析故障模块、发生次数、影响设备数等关键信息，定位高优先级问题。
+  
+
+- 
+根因定位：通过证据链、持有链分布和现场数据，深入分析泄漏原因。
+  
+
+- 
+修复与验证：根据修复建议优化代码，并验证修复效果，形成闭环。
+  
+
  
-2. 问题发现与筛选：通过故障预警或主动分析页面，筛选DMA类型的泄漏问题，即MEMORY_LEAK下的ION_LEAK，查看DMA泄漏趋势与Top问题列表。
- 
-3. 关键信息提取：分析故障模块、发生次数、影响设备数等关键信息，定位高优先级问题。
- 
-4. 根因定位：通过证据链、持有链分布和现场数据，深入分析泄漏原因。
- 
-5. 修复与验证：根据修复建议优化代码，并验证修复效果，形成闭环。
- 
- 
+  
 []()[]()
 #### [h2]指标监控与关键信息提取
 
- 
 故障分析表格会将相同根因类型的故障聚类并排序。表格会展示故障模块、发生次数（占比）、影响设备数（占比）等关键信息，开发者可以通过发生占比和故障模块结合业务实际情况找出高优的问题，并在问题状态和优先级这一栏做出标记，优先解决高优的问题。
  
 资源泄漏信息详情页面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/yIKsgVWkQM2KhoEyBI1tHQ/zh-cn_image_0000002699661544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ywyd5jEiRN66ptYMaXxS_A/zh-cn_image_0000002807502766.png)
  
 关键指标说明
  
 
-- 问题特征ID：故障模块的哈希值，同类故障模块会聚类到一起。
+- 
+问题特征ID：故障模块的哈希值，同类故障模块会聚类到一起。
+  
+
+- 
+故障模块：发生泄漏的模块或组件，用于定位问题范围（例如Web组件、PixelMap组件、LastBuffer组件等）。
+  
+
+- 
+发生次数（占比）：泄漏问题发生的频率，帮助判断问题严重程度。
+  
+
+- 
+影响设备数（占比）：出现问题的设备数量，评估问题影响面。
+  
+
+- 
+最大泄漏数：单次泄漏的最大对象数量。
+  
 
  
-
-- 故障模块：发生泄漏的模块或组件，用于定位问题范围（例如Web组件、PixelMap组件、LastBuffer组件等）。
-
-- 发生次数（占比）：泄漏问题发生的频率，帮助判断问题严重程度。
-
-- 影响设备数（占比）：出现问题的设备数量，评估问题影响面。
-
-- 最大泄漏数：单次泄漏的最大对象数量。
-
- 
+  
 []()[]()
 #### [h2]故障详情页面介绍
 
@@ -71,13 +89,13 @@ DMA内存泄漏是指应用或驱动程序通过ION接口申请DMA Buffer后，�
  
 故障详情页面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ZGwjsQvbR5efOBDzFGcCbw/zh-cn_image_0000002729420817.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/b-iMdu68QXy2kCfiQR4E9A/zh-cn_image_0000002807782758.png)
  
- 
+  
 []()[]()
 #### APMS平台DMA泄漏分析案例
 
- 
+  
 []()[]()
 #### [h2]APMS故障预警
 
@@ -85,22 +103,21 @@ DMA内存泄漏是指应用或驱动程序通过ION接口申请DMA Buffer后，�
  
 故障预警配置界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Nx-Y6trhTIi1UlHaJi5izA/zh-cn_image_0000002699821452.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/6KsMx8fkS66MhPfGCMzpcg/zh-cn_image_0000002835662759.png)
  
 创建告警之后，后台会开始收集数据。当泄漏达到告警阈值后，会触发故障预警。
  
 故障预警通知如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/vzWSaik0RJ6PM_68ilkJPA/zh-cn_image_0000002729540771.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/IucuVXgtQiaP4sb5nrZr0Q/zh-cn_image_0000002835942761.png)
  
- 
+  
 []()[]()
 #### [h2]问题查看与聚类
 
- 
 聚类规则说明
  
-DMA资源泄漏聚类规则请参考[DMA泄漏聚类规则](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-guidelines#ashmemdmagpugpu_rs聚类规则)。
+DMA资源泄漏聚类规则请参考[ASHMEM/DMA/GPU/GPU_RS聚类规则](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-guidelines#ashmemdmagpugpu_rs聚类规则)。
  
 Top问题查看
  
@@ -108,7 +125,7 @@ Top问题查看
  
 故障告警页界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/GH8mETuISQ6lEfezik3Olg/zh-cn_image_0000002699661546.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ZMjqDu1LQsWGFopSYa6FOg/zh-cn_image_0000002807502768.png)
  
 资源泄漏信息详情Top问题
  
@@ -116,25 +133,25 @@ Top问题查看
  
 DMA资源泄漏查询界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/uhxVwa-GS0ObNZH_j_L-Sg/zh-cn_image_0000002729420819.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Onj8WqP2QYWK0JiGqxEW4Q/zh-cn_image_0000002807782760.png)
  
 在资源泄漏信息详情中，可查看当前应用的DMA资源泄漏情况。
  
 DMA资源泄漏信息详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/MOwSTI7-SwOMe-tewAVPFg/zh-cn_image_0000002699821454.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/pvCNvaLdRWu8QNPIPYy6EA/zh-cn_image_0000002835662761.png)
  
+  
 []()[]()
 #### [h2]根因定位与分析
 
- 
 证据链分析
  
 故障详情页面提供了证据链和现场数据等信息，证据链展示泄漏的具体标签内容、数量、大小。证据链列表根据这些泄漏最多的组件进行一个展示，展示其DMA内存，buffer类型等。
  
 证据链详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/YeQxLKwqTA6B78h8st3d0A/zh-cn_image_0000002729540773.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/eGOjxldCTKu5006S06W7Xw/zh-cn_image_0000002835942763.png)
  
 现场数据分析
  
@@ -142,7 +159,7 @@ DMA资源泄漏信息详情如下所示：
  
 现场数据详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/SX4kF62ISGurPKgKtLM2yw/zh-cn_image_0000002699661548.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/KPvHJ4ScRjSY0Z0J59hU2w/zh-cn_image_0000002807502770.png)
  
 线程调用栈信息
  
@@ -152,15 +169,15 @@ DMA资源泄漏信息详情如下所示：
  
 堆栈信息分析界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/5HoROZjdQFC-fbNbnv8stw/zh-cn_image_0000002729420821.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/b3v0ZT0qTh-kpMTcKqAuDA/zh-cn_image_0000002807782762.png)
  
 堆栈树分配界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/HD64nlsnToevwWIbAUjQOA/zh-cn_image_0000002699821456.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/1b6Jmw6GRxSOV_2jnlAwdQ/zh-cn_image_0000002835662763.png)
  
 火焰树界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/WvRi0efeRhqA59m_xArnYA/zh-cn_image_0000002729540775.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ZySl7y1hQEaXKe-cXKAmgA/zh-cn_image_0000002835942765.png)
  
 下钻分析
  
@@ -168,12 +185,12 @@ DMA资源泄漏信息详情如下所示：
  
 下钻分析界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/8qEkXMLBTLCdWJdVmkj3Ig/zh-cn_image_0000002699661550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/SfJYvhoQSM-PqYXBC1EOaQ/zh-cn_image_0000002807502772.png)
  
+  
 []()[]()
 #### [h2]修复建议验证与闭环
 
- 
 修复建议
  
 故障详情页面会提供修复建议，开发者可以通过给出的建议优化代码。
@@ -182,18 +199,19 @@ DMA资源泄漏信息详情如下所示：
  
 修复建议界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/7kTG_DW6TZ-c_ctLEOBMIw/zh-cn_image_0000002729420823.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/vCUs7b-QR6CTIvw68COwQw/zh-cn_image_0000002807782764.png)
  
 验证与闭环
  
 开发者根据修改建议，在工程中释放DMA泄漏对象。应用发布之后，更新平台告警规则，并持续关注新版本的DMA资源泄漏数据。对比修复前后的问题发生率，确认修复是否有效。
  
+  
 []()[]()
 #### 基于Operation Analyzer平台分析
 
 Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件。在DevEco Studio上可以通过此插件查看到应用对应的故障数据，数据和APMS平台上一致，开发者在IDE上也可以使用相同的方式分析运维态的泄漏问题。
  
- 
+  
 []()[]()
 #### [h2]Operation Analyzer平台入口
 
@@ -201,9 +219,9 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件。在DevE
  
 Operation Analyzer平台界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/tiYEEM7sR1qwLLfDpUSifA/zh-cn_image_0000002699821458.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ZwqyiX29RMugaC672DOIsw/zh-cn_image_0000002835662765.png)
  
- 
+  
 []()[]()
 #### [h2]问题分析
 
@@ -213,18 +231,17 @@ Operation Analyzer平台界面如下所示：
  
 问题详情页如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/z5ruPkQ3T02t36LfiFEGMQ/zh-cn_image_0000002729540777.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/E8iH2SlRSOmxPCiZcKbuMA/zh-cn_image_0000002835942767.png)
  
 Operation Analyzer平台的问题详情页同APMS平台功能相同，开发者可查看证据链与修复建议排查问题。如果修复建议不能支撑解决问题，可进一步查看现场数据、线程调用栈profiler进行具体分析。
  
 现场数据界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/XLtvj97OS8Gq4iilWo9qUA/zh-cn_image_0000002699661552.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/ULQMuuuWQdGVPbqh13yHlg/zh-cn_image_0000002807502774.png)
  
 线程调用栈profiler界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/JS6MpiIWQDmTAp9K_13EWg/zh-cn_image_0000002729420825.png)
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/iah1aCsHR5G96tqES27pMA/zh-cn_image_0000002807782766.png)
  
 Operation Analyzer关联离线符号表
  
@@ -232,11 +249,11 @@ Operation Analyzer平台提供了堆栈还原的能力，可以通过上传符�
  
 关联离线符号表界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/hXQS0XpUR_K_p9wJm2HJ5g/zh-cn_image_0000002699821460.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/PcaNB5atTq6AqUJtgxpaLg/zh-cn_image_0000002835662767.png)
  
 上传符号表界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/apIDiiFqSmm1qxTKfZs34A/zh-cn_image_0000002729540779.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/4_7W2fVaSZG4QvOgoaNP7A/zh-cn_image_0000002835942769.png)
  
 Operation Analyzer关联代码
  
@@ -244,12 +261,13 @@ Operation Analyzer关联代码
  
 关联代码界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/wGL2RO8lQRm9R5s_JbdrPw/zh-cn_image_0000002699661554.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/yewW9wRVSK6YU7jAN8uftQ/zh-cn_image_0000002807502776.png)
  
 查看故障处源码步骤如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/W7BL31u1SNCzJscNWhD3Qg/zh-cn_image_0000002729420827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tGkUrDx2Sy2I58clOGfgbA/zh-cn_image_0000002807782768.png)
  
+  
 []()[]()
 #### [h2]问题修复
 
@@ -257,4 +275,4 @@ Operation Analyzer平台会给出故障分析与修复建议，开发者可根�
  
 问题修复界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/DWkq9MQMQWGsNctHCiCxnw/zh-cn_image_0000002699821462.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/GPU__IFxSri-e1LXNUhw4g/zh-cn_image_0000002835662769.png)

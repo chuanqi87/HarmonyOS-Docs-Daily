@@ -8,7 +8,7 @@
     
 子组件可以通过设置[alignRules](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#alignrules9)来设置自身在相对容器中的对齐规则。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/w5YRGWRMQMeUYuKnA94yRw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/z2-H1hlLSveFjcdarLwCtQ/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -49,7 +49,7 @@ RelativeContainer()
      
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)外，还支持如下属性：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/kRgyIur6Te-z0O46ifmrMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/cAfo0tX1RA6a3XWuk61A2Q/note_3.0-zh-cn.png)       
        
 RelativeContainer中子组件的margin属性有特殊生效条件，详见上方说明。
       
@@ -408,7 +408,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/8WI4yujWQyCqBDu7RlKS7g/zh-cn_image_0000002821838725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/7VMFxdZ_TXqsVom13pdtIg/zh-cn_image_0000002834466905.png)
     
     
      []()[]()     
@@ -486,7 +486,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/3tCCIRhARYu9fYB2E4T1Cw/zh-cn_image_0000002821758727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/56yz4r4tT_ejTDRppQ_izA/zh-cn_image_0000002806147150.png)
     
     
      []()[]()     
@@ -558,7 +558,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/BcIBapoqQ3WWYXFgFY3VLQ/zh-cn_image_0000002793038794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/-A5pnrsrQ6OBx3rqnLUkLA/zh-cn_image_0000002834386911.png)
     
     
      []()[]()     
@@ -595,7 +595,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/mr-XqTLZSiCbAlTCuBiLrw/zh-cn_image_0000002792878822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/FwNzBkFMTHS47Pn142fW5g/zh-cn_image_0000002805987220.png)
     
     
      []()[]()     
@@ -632,7 +632,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/GnSWcSvYRcWTlWRtCxkXDw/zh-cn_image_0000002821838727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/j6U2V4DJQzOuQsd-Ss5Bgw/zh-cn_image_0000002834466907.png)
     
     
      []()[]()     
@@ -707,7 +707,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/LI4-qtzKROSgMVBCkCS_qg/zh-cn_image_0000002821758729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/fuFqxirKSk-aI0unZh_bZQ/zh-cn_image_0000002806147152.png)
     
     
      []()[]()     
@@ -860,7 +860,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/jIaoYrC7QSul7TWtHo_sdw/zh-cn_image_0000002793038796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/PA5HcV1LQY6VQk6KkmL9iA/zh-cn_image_0000002834386913.png)
     
     
      []()[]()     
@@ -928,7 +928,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/nPV2CefNROC-ElFlBMYlog/zh-cn_image_0000002792878824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/bZbu16fwTZmpvEd4YMFvpg/zh-cn_image_0000002805987222.png)
     
     
      []()[]()     
@@ -1004,7 +1004,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/MFR5AsfiSly0QE43DotWjA/zh-cn_image_0000002821838729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/fVofdCBGT8aytBh4E0wA2g/zh-cn_image_0000002834466909.png)
     
     
      []()[]()     
@@ -1075,4 +1075,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/hVohiiM0Scm_Hi4KNdIR1Q/zh-cn_image_0000002821758731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/15FbF3LST9S7dOGus68DBg/zh-cn_image_0000002806147154.png)

@@ -6,7 +6,7 @@
     
 用户更换移动设备后，车钥匙自动迁移至新设备，无须重新线下配对，保障用户持续使用数字车钥匙的便捷体验。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/kL5MlWuJRvaaeTKNIxn1VA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/U9hZy_dnT5u3OkaiMU5WBg/note_3.0-zh-cn.png)      
       
 目前仅手机车钥匙支持该功能。
      
@@ -15,7 +15,7 @@
      []()[]()     
 #### 交互流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/WRfciFwVRAyjjtVGePVeHw/zh-cn_image_0000002821758245.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/dK71tmsjTFimqvJkiStOzA/zh-cn_image_0000002834386425.png)
     
     
      []()[]()     

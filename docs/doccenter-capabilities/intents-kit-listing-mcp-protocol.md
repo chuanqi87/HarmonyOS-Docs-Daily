@@ -15,19 +15,19 @@
 - 
 登录[华为开发者联盟](https://developer.huawei.com/consumer/cn/) ，选择“管理中心 > 生态服务 > 智慧服务 > 小艺开放平台”，在管理中心找到小艺开放平台。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/z9t4iVLtTCOzx0Kl62V9Pg/zh-cn_image_0000002821758389.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/IMjKPtNMQvq-eRQ17tQx9w/zh-cn_image_0000002806146810.png)
   
 
 - 
 点击“立即体验”按钮，进入项目管理页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ERi5gt2pT4eHKBPoaA6jEA/zh-cn_image_0000002793038452.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/YFQ3-AitQYic9aiVeYtTeA/zh-cn_image_0000002834386571.png)
   
 
 - 
 在资源库中点击“MCP”页签，即可到达MCP配置操作入口。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/g7QGbeQ5TKKtCrgZPGoWyg/zh-cn_image_0000002792878482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/AZcgwhPuSUqNQmzO9aRZMw/zh-cn_image_0000002805986882.png)
   
 
   
@@ -39,13 +39,13 @@
 - 
 在资源库的“MCP”页签下，点击“新建MCP”按钮，创建一条MCP记录。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/mNVyfCI3SoagW_aUhRb0QA/zh-cn_image_0000002821838389.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/L9DAwN3QSyGxmHG0l9AcyQ/zh-cn_image_0000002834466565.png)
   
 
 - 
 选择“标准注册方式”并填写基本信息，创建MCP。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qeJZzK4cRrKsklHzsiKKPw/zh-cn_image_0000002821758391.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/tp42oOLqT2muiJZuieekeQ/zh-cn_image_0000002806146812.png)
   
 
 - MCP名称：需唯一标识。
@@ -65,7 +65,7 @@
 - 
 选择“外部平台导入”方式创建MCP的步骤，可参考[外部平台导入](https://developer.huawei.com/consumer/cn/doc/service/mcp-plugin-import-0000002493437678)章节。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/RfzNFLgzTiSzhkoC7HZ9iQ/zh-cn_image_0000002793038454.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/AEJr3nSJQPWIzTKm56Yp1g/zh-cn_image_0000002834386573.png)
   
 
   
@@ -77,7 +77,7 @@
 - 
 编辑基本信息：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/72jpzAcKSRKkD50iDL9MWA/zh-cn_image_0000002792878484.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/wet5om29QK-ouYNy3HHaGg/zh-cn_image_0000002805986884.png)
   
 
 - 开发者品牌：该信息是对外露出的品牌传播名（注意和企业账号，公司名称区别开）。
@@ -91,11 +91,11 @@
 - 
 工具检查：保存基本信息后，切换至"工具"页签。若基本信息配置无误，工具列表中会自动拉取出开发者该MCP下的所有工具信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/gkuO_JrlRB6qUWeFjStEvw/zh-cn_image_0000002821838391.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/AF2PGxXiTmqmN2w-NGzjxA/zh-cn_image_0000002834466567.png)
   
 出现工具列表：请点击“配置”，检查工具入参，参数是否重复或者缺失，参数类型是否正确。若一切无误，则配置成功。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ehExm6COTTGjGoR2cYWc8w/zh-cn_image_0000002821758393.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/VqH-eOIARgOvYuJyHOAIAA/zh-cn_image_0000002806146814.png)
   
 未出现工具列表：请等候几分钟重新进入，后台加载存在延时；如若重新进入后，仍未加载出工具信息，可能是插件的链接和鉴权信息配置错误。如果以上方法仍未解决您的问题，可以通过[在线工单系统](https://developer.huawei.com/consumer/cn/support/feedback/#/add/13?level2=111)与我们进行联系，提交后的工单可在开发者联盟“管理中心”的“开发者中心 > 我的客服”页面查看工单处理进展。
   
@@ -107,7 +107,7 @@
 - 
 选择发布渠道，点击确定，提交审核。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/BmRUVpC5SlivswKEeGsZYA/zh-cn_image_0000002793038456.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/dgyld9tnTraB2GE2vLNSOQ/zh-cn_image_0000002834386575.png)
   
 
 - 智能体：开发者上架MCP Server，仅供开发者自己开发的智能体来调用。发布后即可上架成功，无需人工审核。
@@ -121,4 +121,4 @@
 - 
 提交审核后，请耐心等待平台相关审核流程完成；审核完成后可在小艺开放平台内的[插件市场](https://developer.huawei.com/consumer/cn/hag/hagindex.html?isInFrame=true&lang=zh_CN#/agentHome/pluginShop)里找到您的工具。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/MSwLwm2ZQp6eaUPKFtVRHw/zh-cn_image_0000002792878486.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/CJZJk9qZSVinzDe82V60DQ/zh-cn_image_0000002805986886.png)

@@ -9,27 +9,27 @@
 本文结合HWASan（Hardware-assisted AddressSanitizer）、ASan（AddressSanitizer）和GWP-ASan（GWP-ASan Will Provide Allocation SANity）典型案例，介绍堆、栈内存越界访问的日志特征与定位方法，具体包括：
  
 
-- [HWASan堆内存越界访问](#section736683302917)
+- [HWASan堆内存越界访问](#hwasan堆内存越界访问)
 
-- [ASan堆内存越界访问](#section1856818444350)
+- [ASan堆内存越界访问](#asan堆内存越界访问)
 
-- [GWP-ASan堆内存越界访问](#section76131953611)
+- [GWP-ASan堆内存越界访问](#gwp-asan堆内存越界访问)
 
-- [HWASan栈内存越界访问](#section03007321117)
+- [HWASan栈内存越界访问](#hwasan栈内存越界访问)
 
-- [ASan栈内存越界访问](#section17970836152619)
+- [ASan栈内存越界访问](#asan栈内存越界访问)
 
- 
+  
 []()[]()
 #### HWASan堆内存越界访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 堆内存越界访问，通常是指代码访问了堆上已申请内存块边界之外的区域，包括上越界和下越界两类。此类问题本质上是：程序申请了一段堆内存，但后续使用时，下标、偏移、长度或对象大小计算错误，导致访问超出了该堆对象的合法范围。当应用[开启HWASan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hwasan#section38898177587)检测能力后，运行时会对指针和内存标签进行校验。一旦访问越过堆对象边界，应用就会因触发tag-mismatch异常而退出。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
@@ -42,7 +42,6 @@
 
 - memcpy()、memmove()、memset()、strcpy()等接口长度传参错误。
 
- 
  
 问题分析步骤如下：
  
@@ -58,17 +57,17 @@
 - 若步骤1~4仍无法定位根因，且发现分配栈和报错栈没有关联，可以查看是否存在ringbuffer满了的情况。HWASan依赖ringbuffer记录分配栈，在高频malloc()/free()的场景下，ringbuffer可能被写满并覆盖历史记录。建议修改ringbuffer上限大小并重新复现压测。
 
  
+  
 []()[]()
 #### [h2]关键字
 
 重点关注heap-buffer-overflow、READ/WRITE、right of/left等字段，用于确认故障类型、访问类型（读/写）及越界方向。确认是堆内存越界访问后，优先分析业务侧调用栈帧代码。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
 案例一：字符串缺少结束符导致的内存上越界
- 
  
 问题现象
  
@@ -77,10 +76,11 @@
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：日志中明确给出Cause: heap-buffer-overflow，并显示当前异常为READ of size 1，可初步确认该问题属于堆内存越界读。
+  
 ```screen
 Module name:XXXXX
 Version:6.0.0.735
@@ -106,58 +106,51 @@ allocated here:
     #1 0x5ab5b1a0ac  (/data/storage/el1/bundle/com.huawei.hmos.photobrowser/browserlibrary/libs/arm64/libHuaweiImageEditor.so+0x45a0ac) (BuildId: 69576485bdb7e5e28f6ce1245c8e137b168b5828)
     ...
 ```
- 
- 
+  
 
-
-
-- 分析越界边界信息，确认越界特征。
-
-
+- 
+分析越界边界信息，确认越界特征。
+  
 证据2：信息表明，异常属于上越界，且刚刚越过申请内存的边界。
- 
+  
 ```screen
 Cause: heap-buffer-overflow
 0x000100f466e1 is located 0 bytes to the right of 1-byte region [0x000100f466e0,0x000100f466e1)
 ```
- 
+  
 该越界地址位于[0x000100f466e0,0x000100f466e1)这段1字节堆区域的右边界之外，表明代码在读取一个比较小的堆对象时继续向后访问，最终触发HWASan检测。
- 
+  
 
-
-
-- 分析报错栈，定位触发异常的位置。
-
-
+- 
+分析报错栈，定位触发异常的位置。
+  
 证据3：
- 
+  
 ```screen
 ==appspawn==18212==ERROR: HWAddressSanitizer: tag-mismatch on address 0x000100f466e1 at pc 0x005a430f9d38
 READ of size 1 at 0x000100f466e1 tags: f9/01(f9) (ptr/mem) in thread 18310
     #0 0x5a430f9d38  (/lib/ld-musl-aarch64-asan.so.1+0x19ed38) (BuildId: c6e182d3bbb6f96e51d042120532d4b3)
     #1 0x5ab5d88f0c  (/data/storage/el1/bundle/com.huawei.hmos.photobrowser/browserlibrary/libs/arm64/libHuaweiImageEditor.so+0x5c8f0c) (BuildId: 69576485bdb7e5e28f6ce1245c8e137b168b5828)
 ```
- 
+  
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用），解析报错栈除系统库外的第一个业务栈，定位到具体的代码行，命令如下：
- 
+  
 ```screen
 llvm-addr2line -Cfpie /data/storage/el1/bundle/com.huawei.hmos.photobrowser/browserlibrary/libs/arm64/libHuaweiImageEditor.so 0x5c8f0c
 ```
- 
+  
 解析后代码如下图所示，越界发生在位置1：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/qVV_rohQSNG6ygq8P9y-uw/zh-cn_image_0000002693605642.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/KV95IElySWeFiWJebGv5Ag/zh-cn_image_0000002807502834.png)
+  
 应用侧将imageValue.data传入atoi()的流程中。atoi()是基于C字符串语义的接口，它会一直循环遍历字符串，直到遇到非数字字符或'\0'才停止。因此，如果传入的数据没有以'\0'结尾，则atoi()会继续向后读取，存在越界风险。初步猜测，该问题可能与字符串未加结束符相关。继续追溯数据来源发现，imageValue.data由位置2处通过引用赋值得到，因此需要进一步分析OH_PictureMetadata_GetProperty()接口里对imageValue.data的赋值流程。
- 
+  
 
-
-
-- 分析分配栈，进一步确认产生越界的原因。
-
-
+- 
+分析分配栈，进一步确认产生越界的原因。
+  
 证据4：
- 
+  
 ```screen
 Cause: heap-buffer-overflow
 0x000100f466e1 is located 0 bytes to the right of 1-byte region [0x000100f466e0,0x000100f466e1)
@@ -165,15 +158,13 @@ allocated here:
     #0 0x5a4446b970  (/system/asan/lib64/libclang_rt.hwasan.so+0x2b970) (BuildId: a2031fbf7d31e0be7d1e53fa375bc405637a720b)
     #1 0x5ab5b1a0ac  (/data/storage/el1/bundle/com.huawei.hmos.photobrowser/browserlibrary/libs/arm64/libHuaweiImageEditor.so+0x45a0ac) (BuildId: 69576485bdb7e5e28f6ce1245c8e137b168b5828)
 ```
- 
+  
 解析分配栈#1，定位到具体业务代码行如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/x7YHHU7gS-eRiXksmJOKGw/zh-cn_image_0000002723285073.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/yGULoxcERQ-vqjQELfxTZQ/zh-cn_image_0000002807782826.png)
+  
 结合源码发现，1号位置传入的value变量是通过2号位置的memcpy_s()拷贝得到。source传入的是字符串指针，实际包含末尾的'\0'结束符；但source_size却直接使用val.size()，该值仅统计有效字符长度，不包含末尾的'\0'。因此，回调返回的字符串本身未显式包含'\0'结束符，后续继续按照C字符串处理，导致堆内存上越界访问。
- 
-
-
+  
 
  
 问题结论与总结
@@ -193,11 +184,11 @@ atoi()属于危险函数，对于通过外部接口获取的数据，应做校�
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：日志中明确给出Cause: heap-buffer-overflow，并显示当前异常为WRITE of size 1，可初步确认该问题属于堆内存越界写。
- 
+  
 ```screen
 Module name:com.example.sanitzerdemo
 Version:1.0.0
@@ -221,34 +212,28 @@ allocated here:
     #2 0x622e5503bc  (/data/storage/el1/bundle/libs/arm64/libentry.so+0x103bc) (BuildId: e3e597aa173012c654732b13c047067e1886992b)
     #3 0x6210072e54  (/system/lib64/platformsdk/libace_napi.z.so+0x72e54) (BuildId: 1b237bc53a63dae13a2b44989f68017a)
 ```
- 
+  
 
-
-
-- 分析越界边界信息，确认越界特征。
-
-
-证据2：该信息说明，异常地址正好位于申请内存右边界之外，属于典型的“刚越过边界”的写越界。这块内存的大小是10 byte。
- 
+- 
+分析越界边界信息，确认越界特征。
+  
+证据2：该信息说明，异常地址正好位于申请内存右边界之外，属于典型的"刚越过边界"的写越界。这块内存的大小是10 byte。
+  
 ```screen
 Cause: heap-buffer-overflow
 0x00010065518a is located 0 bytes to the right of 10-byte region [0x000100655180,0x00010065518a)
 ```
- 
+  
 
-
-
-- 分析报错栈，定位触发异常的位置。
-
-
+- 
+分析报错栈，定位触发异常的位置。
+  
 证据3：解析调用栈，定位到具体业务代码行如下图所示，越界访问发生在位置1：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/wAE7SeC2RlGvI9Z221j5mQ/zh-cn_image_0000002693765528.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/k5_8nF97Rv6DCau-EqJsSA/zh-cn_image_0000002835662827.png)
+  
 Append()函数会直接将字符写入buffer_[length]，然后自增length。此处明显是个危险操作，如果length超过buffer的大小，就会发生写越界。
- 
-
-
+  
 
  
 问题结论与总结
@@ -287,7 +272,7 @@ Searched 1086630 records, find 0 with same addr 0x000600146000
 Cause: heap-buffer-overflow
 0x000600146000 is located 9216 bytes to the left of 168-byte region [0x000600148400,0x0006001484a8)
 allocated here:
-#0 0x595ec6b03c  (/system/asan/lib64/libclang_rt.hwasan.so+0x2b03c) (BuildId: 85ec92e5c808b63464374c75fb5f422d1fcabbac): 
+#0 0x595ec6b03c  (/system/asan/lib64/libclang_rt.hwasan.so+0x2b03c) (BuildId: 85ec92e5c808b63464374c75fb5f422d1fcabbac):
 #1 0x599a6a62f4  (/data/storage/el1/bundle/arkwebcore_asan/libs/arm64//libarkweb_engine.so+0x30662f4) (BuildId: 3dc2d56f0c958c088f6ef139a6a3e3953e8b814b)
 #2 0x599a6a619c  (/data/storage/el1/bundle/arkwebcore_asan/libs/arm64//libarkweb_engine.so+0x306619c) (BuildId: 3dc2d56f0c958c088f6ef139a6a3e3953e8b814b)
  
@@ -305,7 +290,7 @@ Thread: T0 0x005a00002000 stack: [0x007fa37a6000,0x007fa3fa5000) sz: 8384512 tls
 Thread: T68 0x005a00112000 stack: [0x0059b5851000,0x0059b5a51e80) sz: 2100864 tls: [0x0059b5a51e80,0x0059b5a6c8a1) rb:(1023/1023) records(71212/o:0) tid: 25010
 ```
  
-主线程和子线程的ringbuffer占用分别为1023000/1023000和1023/1023，均已达到容量上限，说明两个线程的ringbuffer均已写满。其中，rb格式为“当前占用条目数/容量上限”，表示ringbuffer的使用情况，records表示该线程累计记录的内存操作次数，可作为ringbuffer实际需求容量的参考上限。
+主线程和子线程的ringbuffer占用分别为1023000/1023000和1023/1023，均已达到容量上限，说明两个线程的ringbuffer均已写满。其中，rb格式为"当前占用条目数/容量上限"，表示ringbuffer的使用情况，records表示该线程累计记录的内存操作次数，可作为ringbuffer实际需求容量的参考上限。
  
 当records明显超过ringbuffer上限时，表明在运行过程中，新数据已多次覆盖了ringbuffer中的分配栈记录，从而可能导致历史分配栈丢失。本案例中，主线程records达到25065821，子线程达到71212，均远大于各自ringbuffer容量（1023000和1023），说明记录的栈可能已经被覆盖。
  
@@ -317,7 +302,7 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
  
 可通过在app.json5中配置heap_history_size和heap_history_size_main_thread参数，适当增大ringbuffer容量后重新压测复现问题。示例如下：
  
-```json
+```JSON
 {
   "app": {
     "appEnvironments": [
@@ -326,7 +311,6 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
         "value": "heap_history_size=10230 heap_history_size_main_thread=10230000"
       },
     ],
-    ...
   }
 }
 ```
@@ -335,48 +319,25 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
   
 
 
- | 
-参数
-   | 
-默认值
-   | 
-是否必填
-   | 
-说明
+ | 参数  | 默认值  | 是否必填  | 说明 
   
-  
- | 
-heap_history_size
-   | 
-1023
-   | 
-否
-   | 
-指定各个线程用于保存其堆内存释放记录的ringbuffer容量。
-  
+ | heap_history_size  | 1023  | 否  | 指定各个线程用于保存其堆内存释放记录的ringbuffer容量。 
  
- | 
-heap_history_size_main_thread
-   | 
-102300
-   | 
-否
-   | 
-指定主线程用于保存其堆内存释放记录的ringbuffer容量。
-  
+ | heap_history_size_main_thread  | 102300  | 否  | 指定主线程用于保存其堆内存释放记录的ringbuffer容量。 
   
  
  
+  
 []()[]()
 #### ASan堆内存越界访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 当应用[开启ASan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-asan#section111599216114)检测能力后，会在堆对象前后插入redzone，并通过影子内存（Shadow Memory）标记应用内存是否可访问。当程序访问到堆对象边界之外的redzone区域时，ASan会检测到非法访问，并上报heap-buffer-overflow，应用进程通常会中止退出。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
@@ -389,7 +350,6 @@ heap_history_size_main_thread
 
 - memcpy()、memmove()、memset()、strcpy()等接口长度传参错误。
 
- 
  
 问题分析步骤如下：
  
@@ -405,17 +365,17 @@ heap_history_size_main_thread
 - 结合ASan Shadow信息辅助确认。ASan日志中的Shadow bytes可辅助判断异常地址所处内存状态。
 
  
+  
 []()[]()
 #### [h2]关键字
 
 重点关注heap-buffer-overflow、READ/WRITE、right/left of等字段，用于确认故障类型、访问类型（读/写）、越界方向和内存分配位置。确认属于堆内存越界访问后，优先分析业务侧调用栈帧及对应代码，并结合分配栈和Shadow bytes信息辅助定位根因。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
 案例一：未校验缓冲区边界导致堆内存上越界
- 
  
 问题现象
  
@@ -424,11 +384,11 @@ heap_history_size_main_thread
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：日志中明确给出heap-buffer-overflow，并显示当前异常为WRITE of size 1，可确认该问题属于堆内存上越界写。
- 
+  
 ```screen
 Module name:xxxx
 Version:6.1.0.166
@@ -450,7 +410,7 @@ allocated by thread T0 (xample.dfx_test) here:
     #3 0x7fee9c29f4  (/system/lib64/module/arkcompiler/stub.an+0xe179f4)
     #4 0x7fee016900  (/system/lib64/module/arkcompiler/stub.an+0x46b900)
  
-SUMMARY: AddressSanitizer: heap-buffer-overflow (/data/storage/el1/bundle/libs/arm64/libentry.so+0x256bec) (BuildId: 749b1ab3684661ce4f308078e717067b1486605a) 
+SUMMARY: AddressSanitizer: heap-buffer-overflow (/data/storage/el1/bundle/libs/arm64/libentry.so+0x256bec) (BuildId: 749b1ab3684661ce4f308078e717067b1486605a)
 Shadow bytes around the buggy address:
   0x001dbaf8f7c0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
   0x001dbaf8f7d0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
@@ -465,7 +425,7 @@ Shadow bytes around the buggy address:
   0x001dbaf8f860: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
 Shadow byte legend (one shadow byte represents 8 application bytes):
   Addressable:           00
-  Partially addressable: 01 02 03 04 05 06 07 
+  Partially addressable: 01 02 03 04 05 06 07
   Heap left redzone:       fa
   Freed heap region:       fd
   Stack left redzone:      f1
@@ -483,50 +443,42 @@ Shadow byte legend (one shadow byte represents 8 application bytes):
   Left alloca redzone:     ca
   Right alloca redzone:    cb
 ```
- 
+  
 
-
-
-- 分析越界边界信息，确认越界特征。
-
-
+- 
+分析越界边界信息，确认越界特征。
+  
 证据2：该信息说明，这块内存的申请大小是1024，且异常地址正好位于申请内存的右边界上，属于上越界。
- 
+  
 ```screen
 0x006dd7c7c080 is located 0 bytes to the right of 1024-byte region [0x006dd7c7bc80,0x006dd7c7c080)
 ```
- 
+  
 
-
-
-- 分析报错栈，定位触发异常的位置。
-
-
+- 
+分析报错栈，定位触发异常的位置。
+  
 证据3：解析调用栈llvm-addr2line -Cfipe libentry.so 0x256bec，定位到具体业务代码如下图所示，越界访问发生在位置1：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/TYwTy-8ZRjCBOZohqDWfIg/zh-cn_image_0000002723404999.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Tw-tTSbeQ4SK0XZiwCa3SQ/zh-cn_image_0000002835942829.png)
+  
 该行在循环中持续写入heap_buffer，但循环上限是1500，超过了实际申请的1024字节缓冲区大小，因此在i == 1024时触发写越界。
- 
+  
 
-
-
-- 结合ASan Shadow信息辅助确认。
-
-
+- 
+结合ASan Shadow信息辅助确认。
+  
 证据4：
+  
 ```screen
 Shadow bytes around the buggy address:
   ...
   0x001dbaf8f800: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 =>0x001dbaf8f810:[fa]fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
 ```
- 
- 
+  
 异常地址对应的Shadow值为fa，fa表示堆内存redzone，即ASan在堆对象边界外插入的不可访问区域，用于检测堆越界访问。其中，Shadow值00表示对应映射内存可正常访问，fa表示对应内存不可访问。从日志可以看出，异常地址落在连续可访问区域00右侧的第一个fa位置，可以辅助判断该问题属于堆内存上越界。
- 
-
-
+  
 
  
 问题结论与总结
@@ -537,16 +489,17 @@ Shadow bytes around the buggy address:
  
 确保申请内存大小与实际写入长度一致，写入前校验数组下标和buffer大小。
  
+  
 []()[]()
 #### GWP-ASan堆内存越界访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
-当应用[GWP-ASan使能](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection#section2735718353)后，运行时会对堆内存分配进行采样，并将命中采样的堆对象分配至特殊的受保护内存区域。当程序访问超出对象边界的保护页时，GWP-ASan会捕获该非法内存访问行为，并生成相应的故障日志。
+当应用[GWP-ASan使能](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection#gwp-asan使能)后，运行时会对堆内存分配进行采样，并将命中采样的堆对象分配至特殊的受保护内存区域。当程序访问超出对象边界的保护页时，GWP-ASan会捕获该非法内存访问行为，并生成相应的故障日志。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
@@ -572,18 +525,17 @@ Shadow bytes around the buggy address:
 - 分析分配栈，确认堆对象由哪个函数申请，并结合申请大小、使用方式等信息，进一步判断越界产生的原因。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 此类问题日志关键词为：Buffer Overflow/Underflow。确认是堆内存越界类型的故障后，优先分析业务侧调用栈帧代码。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
 案例一：字节数与元素下标混用导致堆内存上越界
- 
  
 问题现象
  
@@ -592,11 +544,11 @@ Shadow bytes around the buggy address:
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：日志中明确给出Buffer Overflow，说明当前访问地址位于所申请堆内存的右边界之外，属于堆内存上越界访问。
- 
+  
 ```screen
 *** GWP-ASan detected a memory error ***
 Buffer Overflow at 0x5bfb29c000 (4096 bytes to the right of a 1024-byte allocation at 0x5bfb29b000) by thread 18082 here:
@@ -619,35 +571,29 @@ Buffer Overflow at 0x5bfb29c000 (4096 bytes to the right of a 1024-byte allocati
  #9 0x5b4b7a6394  (/lib/ld-musl-aarch64.so.1+0xb4394) (BuildId: 35422f66114500c7d794bf84b3fd302b)
 *** End GWP-ASan report ***
 ```
- 
+  
 
-
-
-- 分析越界边界信息，确认越界特征。
-
-
+- 
+分析越界边界信息，确认越界特征。
+  
 证据2：
- 
+  
 ```screen
 at 0x5bfb29c000 (4096 bytes to the right of a 1024-byte allocation at 0x5bfb29b000)
 ```
- 
+  
 申请内存起始地址为0x5bfb29b000，申请大小为1024字节，随后异常访问地址为0x5bfb29c000，该地址已超出申请内存的右边界3072字节（4096-1024）。因此，本次访问属于距离起始内存块较远的堆内存上越界访问。
- 
+  
 
-
-
-- 分析报错栈，定位触发异常的位置。
-
-
-证据3：解析报错栈llvm-addr2line -Cfipe libsample.so 0x93e4，定位到具体业务代码如下图所示，越界访问发生在位置1：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/Y6cFBtWGSOyzSmjxrmrXGA/zh-cn_image_0000002693605644.png)
- 
+- 
+分析报错栈，定位触发异常的位置。
+  
+证据3：解析报错栈llvm-addr2line-Cfipelibsample.so 0x93e4，定位到具体业务代码如下图所示，越界访问发生在位置1：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/J2_r57UfREe2CFqiXxY4Rw/zh-cn_image_0000002807502836.png)
+  
 malloc(bufferSize)申请了1024字节的堆内存，而buffer的类型为int*。1个int占4字节，因此该内存最多只能存放256个int，合法下标范围为buffer[0]至buffer[255]。代码中使用buffer[bufferSize]，实际访问的是buffer[1024]，对应相对起始地址4096字节的偏移（1024 × 4）。该地址已经超出所申请内存的右边界3072字节，与日志中4096 bytes to the right of a 1024-byte allocation的描述一致。因此，本次问题的根因是将表示字节数的bufferSize直接作为int数组下标使用，造成字节数与元素个数混用，最终触发堆内存上越界访问。
- 
-
-
+  
 
  
 问题结论与总结
@@ -667,11 +613,11 @@ malloc(bufferSize)申请了1024字节的堆内存，而buffer的类型为int*。
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：日志中明确给出Buffer Underflow，说明当前访问地址位于申请堆内存的左边界之外，属于堆内存下越界访问。
- 
+  
 ```screen
 *** GWP-ASan detected a memory error ***
 Buffer Underflow at 0x5bfb29cffc (4 bytes to the left of a 1024-byte allocation at 0x5bfb29d000) by thread 61754 here:
@@ -694,35 +640,29 @@ Buffer Underflow at 0x5bfb29cffc (4 bytes to the left of a 1024-byte allocation 
  #9 0x5b4b7a6394  (/lib/ld-musl-aarch64.so.1+0xb4394) (BuildId: 35422f66114500c7d794bf84b3fd302b)
 *** End GWP-ASan report ***
 ```
- 
+  
 
-
-
-- 分析越界边界信息，确认越界特征
-
-
+- 
+分析越界边界信息，确认越界特征
+  
 证据2：
- 
+  
 ```screen
 at 0x5bfb29cffc (4 bytes to the left of a 1024-byte allocation at 0x5bfb29d000)
 ```
- 
+  
 申请内存起始地址为0x5bfb29d000，申请大小为1024字节，然后异常访问地址为0x5bfb29cffc，异常地址位于申请内存起始地址左边界4字节。因此，本次访问属于堆内存下越界。
- 
+  
 
-
-
-- 分析报错栈，定位触发异常的位置。
-
-
-证据3：解析报错栈llvm-addr2line-Cfipelibsample.so+0x9460，定位到具体业务代码如下图所示，越界访问发生在位置1：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ch-f8wGURQmS7NfKH5N8iQ/zh-cn_image_0000002723285075.png)
- 
+- 
+分析报错栈，定位触发异常的位置。
+  
+证据3：解析报错栈llvm-addr2line -Cfipe libsample.so+0x9460，定位到具体业务代码如下图所示，越界访问发生在位置1：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Dh9VQIubTtS2kWI1iVYT1g/zh-cn_image_0000002807782828.png)
+  
 buffer[-1]会访问buffer起始地址之前的一个int。一个int为4字节，因此正好对应日志中的：4 bytes to the left of a1024-byte allocation。
- 
-
-
+  
 
  
 问题结论与总结
@@ -733,16 +673,17 @@ buffer[-1]会访问buffer起始地址之前的一个int。一个int为4字节，
  
 确保访问堆内存前校验数组下标和buffer边界，禁止使用负下标访问数组。
  
+  
 []()[]()
 #### HWASan栈内存越界访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 栈内存越界，是指程序向栈区申请了特定的内存空间后，在读写数据时超出了该空间设定的边界，导致访问了不属于它的内存区域，从而引发程序数据损坏或逻辑异常，包含上越界和下越界。当应用[开启HWASan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hwasan#section38898177587)检测能力后，运行时会对指针和内存标签进行校验。一旦访问越过保护页，应用就会触发stack tag-mismatch异常进而退出。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
@@ -764,18 +705,17 @@ buffer[-1]会访问buffer起始地址之前的一个int。一个int为4字节，
 - 结合业务代码，进一步判断越界产生的原因。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 此类问题日志关键词为：stack tag-mismatch。确认是栈内存越界类型的故障后，优先分析业务侧调用栈帧代码。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
 案例一：负下标访问导致栈内存下越界
- 
  
 问题现象
  
@@ -784,10 +724,11 @@ buffer[-1]会访问buffer起始地址之前的一个int。一个int为4字节，
 问题分析
  
 
-- 查看日志内容，确认故障类型。分析越界边界信息，确认越界位置。
-
-
+- 
+查看日志内容，确认故障类型。分析越界边界信息，确认越界位置。
+  
 证据1：日志中给出stack tag-mismatch，说明是一个栈内存使用错误。同时WRITE of size 1 at 0x007e30edbc9f表示程序向地址0x007e30edbc9f写入1字节时触发异常。
+  
 ```screen
 Reason:stack tag-mismatch
 ==appspawn==8081==ERROR: HWAddressSanitizer: tag-mismatch on address 0x007e30edbc9f at pc 0x00650153840c
@@ -799,37 +740,30 @@ Cause: stack tag-mismatch
 Address 0x007e30edbc9f is located in stack of thread 8081
 Thread: T0 0x005b00002000 stack: [0x007e306ea000,0x007e30ee9000) sz: 8384512 tls: [0x005a5cfd18f0,0x005a5cfd1feb) rb:(102300/102300/102300) records(1403725/o:0) tid: 8081
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，定位到具体业务代码行。
-
-
+- 
+分析报错栈，定位到具体业务代码行。
+  
 证据2：通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，完成调用栈#0的符号解析，定位到具体业务代码行。
- 
+  
 ```screen
 ==appspawn==8081==ERROR: HWAddressSanitizer: tag-mismatch on address 0x007e30edbc9f at pc 0x00650153840c
 WRITE of size 1 at 0x007e30edbc9f tags: 5c/00 (ptr/mem) in thread 8081
     #0 InjectStackBufferUnderflow(napi_env__*, napi_callback_info__*) at (C:/Users/Desktop/C/entry/src/main/cpp/napi_init.cpp:306)
     #1 0x5aec17010c  (/system/lib64/platformsdk/libace_napi.z.so+0x7010c) (BuildId: 226dc0ffc65e2899a5e810b4acb58e65)
 ```
- 
+  
 通过解析后的#0帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第306行，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/S_I3kzgNQaScxyW-g2HkGA/zh-cn_image_0000002693765530.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ZOo14cSKSq6aeNaTKnIr4Q/zh-cn_image_0000002835662829.png)
+  
 
-
-
-- 结合业务代码，进一步判断越界产生的原因。
-
-
+- 
+结合业务代码，进一步判断越界产生的原因。
+  
 程序定义了包含42个char元素的数组，合法索引范围是buffer[0]到buffer[41]，buffer[subscript]试图访问第-1个元素，是栈内存下越界访问。
- 
-
-
+  
 
  
 问题结论与总结
@@ -849,10 +783,11 @@ WRITE of size 1 at 0x007e30edbc9f tags: 5c/00 (ptr/mem) in thread 8081
 问题分析
  
 
-- 查看日志内容，确认故障类型。分析越界边界信息，确认越界位置。
-
-
+- 
+查看日志内容，确认故障类型。分析越界边界信息，确认越界位置。
+  
 证据1：日志中给出stack tag-mismatch，说明是一个栈内存使用错误。同时WRITE of size 5 at 0x007e093b2cd3表示程序向地址0x007e093b2cd3写入5字节时触发异常。
+  
 ```screen
 Reason:stack tag-mismatch
 ==appspawn==49272==ERROR: HWAddressSanitizer: tag-mismatch on address 0x007e093b2cd3 at pc 0x005ac88a7178
@@ -871,16 +806,13 @@ Previously allocated frames:
   record_addr:0x5b4c9ec4a0 record:0xbaf3005b70af6c0c  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xb6c0c) (BuildId: a12eb0b9ce683ad6964819d87f4b992d31c33409)
 Searched 107650 records, find 0 with same addr 0x007e093b2cd3
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，定位到具体业务代码行。
-
-
+- 
+分析报错栈，定位到具体业务代码行。
+  
 证据2：通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，完成调用栈#1的符号解析，定位到具体业务代码行。
- 
+  
 ```screen
 ==appspawn==49272==ERROR: HWAddressSanitizer: tag-mismatch on address 0x007e093b2cd3 at pc 0x005ac88a7178
 WRITE of size 5 at 0x007e093b2cd3 tags: 96/06(96) (ptr/mem) in thread 49272
@@ -889,21 +821,17 @@ Invalid access starting at offset 3
     #1 InjectMemcpyParamOverlap(napi_env__*, napi_callback_info__*) at (C:/Users/Desktop/C/entry/src/main/cpp/napi_init.cpp:244)
     #2 0x5b53db010c  (/system/lib64/platformsdk/libace_napi.z.so+0x7010c) (BuildId: 226dc0ffc65e2899a5e810b4acb58e65)
 ```
- 
+  
 通过解析后的#1帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第244行，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/xxcbyaxJQDinQdIwUWygdA/zh-cn_image_0000002723405001.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Y86GdoVrQImlUN2eIPT2vw/zh-cn_image_0000002835942831.png)
+  
 
-
-
-- 结合业务代码，进一步判断越界产生的原因。
-
-
+- 
+结合业务代码，进一步判断越界产生的原因。
+  
 程序定义了包含5个有效字母的字符串，合法索引范围是buffer到buffer+5，memcpy()试图写入buffer+6，是栈内存上越界访问。
- 
-
-
+  
 
  
 问题结论与总结
@@ -914,16 +842,17 @@ Invalid access starting at offset 3
  
 校验字符串操作，使用安全的字符串函数。
  
+  
 []()[]()
 #### ASan栈内存越界访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 栈内存越界，是指程序向栈区申请了特定的内存空间后，在读写数据时超出了该空间设定的边界，导致访问了不属于它的内存区域，从而引发程序数据损坏或逻辑异常，包含上越界和下越界。当应用[开启ASan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-asan#section111599216114)检测能力后，运行时会对指针和内存标签进行校验。一旦访问越过保护页，应用就会触发stack-buffer-overflow/stack-buffer-underflow异常进而退出。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
@@ -945,18 +874,17 @@ Invalid access starting at offset 3
 - 结合业务代码，进一步判断越界产生的原因。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 此类问题日志关键词为：stack-buffer-overflow/stack-buffer-underflow。确认是栈内存越界类型的故障后，优先分析业务侧调用栈帧代码。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
 案例一：负下标访问导致栈内存下越界
- 
  
 问题现象
  
@@ -965,10 +893,11 @@ Invalid access starting at offset 3
 问题分析
  
 
-- 查看日志内容，确认故障类型。分析越界边界信息，确认越界位置。
-
-
+- 
+查看日志内容，确认故障类型。分析越界边界信息，确认越界位置。
+  
 证据1：日志中给出stack-buffer-underflow，说明是一个栈内存下越界错误。同时WRITE of size 1 at 0x007e0eb55bdf表示程序向地址0x007e0eb55bdf写入1字节时触发异常。
+  
 ```screen
 Reason:stack-buffer-underflow
 ==appspawn==62569==AddressSanitizer: WARNING: unexpected format specifier in printf interceptor: %{ (reported once per process)
@@ -983,16 +912,13 @@ WRITE of size 1 at 0x007e0eb55bdf thread T0 (e.myapplication)
 Address 0x007e0eb55bdf is located in stack of thread T0 (e.myapplication) at offset 31 in frame
     #0 0x7b3ed905ec  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xd05ec) (BuildId: 6deec5f7da2a968662207c8b5aa0dfbc4e55b0fa)
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，定位到具体业务代码行。
-
-
+- 
+分析报错栈，定位到具体业务代码行。
+  
 证据2：通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，完成调用栈#0的符号解析，定位到具体业务代码行。
- 
+  
 ```screen
 Reason:stack-buffer-underflow
 ==appspawn==62569==AddressSanitizer: WARNING: unexpected format specifier in printf interceptor: %{ (reported once per process)
@@ -1007,21 +933,17 @@ WRITE of size 1 at 0x007e0eb55bdf thread T0 (e.myapplication)
 Address 0x007e0eb55bdf is located in stack of thread T0 (e.myapplication) at offset 31 in frame
     #0 InjectStackBufferUnderflow(napi_env__*, napi_callback_info__*) at (C:/Users/Desktop/C/entry/src/main/cpp/napi_init.cpp:303)
 ```
- 
+  
 通过解析后的#0帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第306行，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/0cq8gyJcQr25BdSGol91_A/zh-cn_image_0000002693605646.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/72tFrI7jSUKFSmZA0CZW1Q/zh-cn_image_0000002807502838.png)
+  
 
-
-
-- 结合业务代码，进一步判断越界产生的原因。
-
-
+- 
+结合业务代码，进一步判断越界产生的原因。
+  
 程序定义了包含42个char元素的数组，合法索引范围是buffer[0]到buffer[41]，buffer[subscript]试图访问第-1个元素，是栈内存下越界访问。
- 
-
-
+  
 
  
 问题结论与总结
@@ -1041,10 +963,11 @@ Address 0x007e0eb55bdf is located in stack of thread T0 (e.myapplication) at off
 问题分析
  
 
-- 查看日志内容，确认故障类型。分析越界边界信息，确认越界位置。
-
-
+- 
+查看日志内容，确认故障类型。分析越界边界信息，确认越界位置。
+  
 证据1：日志中给出stack-buffer-overflow，说明是一个栈内存上越界错误。同时WRITE of size 10 at 0x007e5ab98c06表示程序向地址0x007e5ab98c06写入10字节时触发异常。
+  
 ```screen
 Reason:stack-buffer-overflow
 ==appspawn==4511==AddressSanitizer: WARNING: unexpected format specifier in printf interceptor: %{ (reported once per process)
@@ -1058,16 +981,13 @@ WRITE of size 10 at 0x007e5ab98c06 thread T0 (e.myapplication)
 Address 0x007e5ab98c06 is located in stack of thread T0 (e.myapplication) at offset 38 in frame
     #0 0x7baf9cfb78  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xcfb78) (BuildId: 6deec5f7da2a968662207c8b5aa0dfbc4e55b0fa)
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，定位到具体业务代码行。
-
-
+- 
+分析报错栈，定位到具体业务代码行。
+  
 证据2：通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，完成调用栈#1的符号解析，定位到具体业务代码行。
- 
+  
 ```screen
 Reason:stack-buffer-overflow
 ==appspawn==4511==AddressSanitizer: WARNING: unexpected format specifier in printf interceptor: %{ (reported once per process)
@@ -1081,21 +1001,17 @@ WRITE of size 10 at 0x007e5ab98c06 thread T0 (e.myapplication)
 Address 0x007e5ab98c06 is located in stack of thread T0 (e.myapplication) at offset 38 in frame
     #0 InjectMemcpyParamOverlap(napi_env__*, napi_callback_info__*) at (C:/Users/Desktop/C/entry/src/main/cpp/napi_init.cpp:242)
 ```
- 
+  
 通过解析后的#1帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第244行，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/rKr3VU0xS3y2HMdEQ9EDZQ/zh-cn_image_0000002723285077.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/AhOlY6C0QymYUhiIQpR5uA/zh-cn_image_0000002807782830.png)
+  
 
-
-
-- 结合业务代码，进一步判断越界产生的原因。
-
-
+- 
+结合业务代码，进一步判断越界产生的原因。
+  
 程序定义了包含5个有效字母的字符串，合法索引范围是buffer到buffer+5，memcpy()试图写入buffer+6，是栈内存上越界访问。
- 
-
-
+  
 
  
 问题结论与总结

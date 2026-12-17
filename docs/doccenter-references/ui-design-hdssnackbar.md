@@ -289,7 +289,7 @@ HdsSnackBar的带有右箭头的文本按钮的id。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/QBKHmrOQQSiTJ6i-UUXVzA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/GyYETz7kQ6ae6zTaEnD2aA/note_3.0-zh-cn.png) 
  
 
 - 当operationType设置成TEXT_WITH_ARROW的枚举类型，onArrowClick点击热区是整个SnackBar容器，因此不需要设置onContentClick点击事件。
@@ -478,4 +478,4 @@ struct TestSnackBar {
  
 效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/klZaUvSNQGmIaM76EcJZ5g/zh-cn_image_0000002793039810.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/fa6NitIxR-KMClGzmMOEXQ/zh-cn_image_0000002834387899.gif)

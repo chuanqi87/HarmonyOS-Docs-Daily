@@ -20,7 +20,7 @@
 - 查询本地设备信息，包括设备名称、设备类型和设备标识等。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/J1OasN6SSgCT9C3WqDtzlg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/AoYsQCp0TMuz7fiMo0ebTA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -67,13 +67,17 @@ createDeviceManager(bundleName: string): DeviceManager
      
 错误码：
      
-以下的错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
+以下的错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[设备管理错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-device-manager)。
      
       
                
           | 错误码ID          | 错误信息        
                       
           | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter type; 3. Parameter verification failed.        
+        
+          | 11600101          | Failed to execute the function.        
+        
+          | 11600102          | Failed to obtain the service.        
              
      
      
@@ -944,7 +948,7 @@ try {
      
 bindTarget(deviceId: string, bindParam: {[key: string]: Object;} , callback: AsyncCallback<{deviceId: string;}>): void
      
-认证设备，将发现的不可信设备通过认证流程绑定为可信设备。认证过程中，系统会根据bindParam中指定的认证类型发起认证请求，认证成功后设备将加入可信设备列表，可通过getAvailableDeviceListSync查询。当不再需要与目标设备进行分布式业务时，可调用unbindTarget解除绑定。使用callback异步回调。
+认证设备，将发现的不可信设备通过认证流程绑定为可信设备（HarmonyOS产品的设备，登录相同华为账号后自动触发认证，用户无需通过此接口触发认证）。认证过程中，系统会根据bindParam中指定的认证类型发起认证请求，认证成功后设备将加入可信设备列表，可通过getAvailableDeviceListSync查询。当不再需要与目标设备进行分布式业务时，可调用unbindTarget解除绑定。使用callback异步回调。
      
 需要权限：ohos.permission.DISTRIBUTED_DATASYNC
      
@@ -1039,7 +1043,7 @@ try {
      
 unbindTarget(deviceId: string): void
      
-解除认证设备，用于在不再需要与目标设备进行分布式业务时，解除与该设备的认证关系。与bindTarget方法配合使用，仅能解除已通过bindTarget认证绑定的可信设备。解除后设备将从可信设备列表中移除，可通过getAvailableDeviceListSync或getAvailableDeviceList查询确认。
+解除认证设备，用于在不再需要与目标设备进行分布式业务时，解除与该设备的认证关系（HarmonyOS产品的设备，退出华为账号后，与周边同账号设备的可信关系自动解除，用户无需通过此接口触发同账号设备的可信关系解除认证）。与bindTarget方法配合使用，仅能解除已通过bindTarget认证绑定的可信设备。解除后设备将从可信设备列表中移除，可通过getAvailableDeviceListSync或getAvailableDeviceList查询确认。
      
 需要权限：ohos.permission.DISTRIBUTED_DATASYNC
      

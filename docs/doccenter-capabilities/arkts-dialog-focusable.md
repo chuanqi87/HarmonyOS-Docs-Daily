@@ -13,7 +13,7 @@ ArkUI的弹出框焦点策略可以设定是否中断用户当前操作，并聚
      
 [openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-uicontext-custom-dialog)和[CustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-custom-dialog)支持通过focusable参数来管理弹出框是否获取焦点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/iV7shjPCRBC5ZSzIR0INEA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Q0ok0msiTp-s5nW7_qU72A/note_3.0-zh-cn.png)       
        
 只有弹出覆盖在当前窗口之上的弹出框才可以获取焦点。
       
@@ -23,7 +23,7 @@ ArkUI的弹出框焦点策略可以设定是否中断用户当前操作，并聚
      []()[]()     
 #### 创建不获取焦点的弹出框
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/2sfQOkR6Qe68egk9YfFKug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/5nb5Ek84TcGDyYD_x58Z8A/note_3.0-zh-cn.png)       
        
 详细变量定义请参考[完整示例](#完整示例)。
       
@@ -196,4 +196,4 @@ export struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/3o0dt5JeRmOrcWS1UYpXXg/zh-cn_image_0000002821756679.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/oUtqLQdKTHiyGj0q_Dacsw/zh-cn_image_0000002834464837.gif)

@@ -37,7 +37,7 @@ List组件作为整个首页长列表的容器，通过ListItem对不同模块�
 
  | 页面整体结构图  | 页面效果图 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/0CVzRF-JSiG2mCppiu8Wtg/zh-cn_image_0000002821836519.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/lMl2ktroTe2AdAS-Ysi_0g/zh-cn_image_0000002821756521.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/23UCDPS7RlGmo55ZXIf9mg/zh-cn_image_0000002805984992.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/BE6fGDhIRj2rd4aX4444CA/zh-cn_image_0000002834464679.png) 
   
  
  
@@ -66,7 +66,7 @@ Row() {
   
 实现效果：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Z3rZYnZ_T4OiZFfjNGm5sA/zh-cn_image_0000002793036584.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/sCwYGvBcQVOw2zk-nZrH0w/zh-cn_image_0000002806144930.png)
   
 
 - 
@@ -99,7 +99,7 @@ List({ space: 12 }) {
   
 实现效果：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/OdNQnqB3RKmPE2o8vFIdRQ/zh-cn_image_0000002792876616.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/3ENI1OItQFWLNsHRl5clWw/zh-cn_image_0000002834384687.png)
   
 
 - 
@@ -134,7 +134,7 @@ List({ space: 12 }) {
   
 实现效果：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/i_pO9pr9Sw6kv5FSy1lyNA/zh-cn_image_0000002792876594.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/i5I5ub0lRQqioeLIeMpCGg/zh-cn_image_0000002834384665.png)
   
 
 - 
@@ -203,7 +203,7 @@ List({ space: 12 }) {
   
 实现效果：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/bjndHuM7SZGgI6T4_J6W_w/zh-cn_image_0000002821836521.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ZDcos_FYRLm9OodU0q5bGA/zh-cn_image_0000002805984994.png)
   
 
 - 
@@ -273,7 +273,7 @@ Refresh({ refreshing: $$this.isRefreshing }) {
 
  | 模拟下拉刷新+标题吸顶效果  | 上滑加载更多效果 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/k5qeaG5gTi-KQrZk0UXqiw/zh-cn_image_0000002821756523.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Fs0Vvnl_RLyGxmTWE62kYw/zh-cn_image_0000002793036586.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/_-k9mk6gQwW8rDqWrpXMGA/zh-cn_image_0000002834464681.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/F_DSKdiJSYy9X38zJIkwSg/zh-cn_image_0000002806144932.gif) 
   
  
  
@@ -291,7 +291,7 @@ Tabs嵌套List的吸顶效果，常用于新闻、资讯类应用的首页。
 
  | 页面整体结构图  | 页面效果图 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/6U5pkEurTUCDtj6lqpyLvg/zh-cn_image_0000002792876618.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/3hYIfQu2T-e3Z_rmQJusgQ/zh-cn_image_0000002821836523.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/YRcp6JfWQg-Se8W2IvmUuw/zh-cn_image_0000002834384689.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/ufTuUs0MRbSrhGnah1-L4g/zh-cn_image_0000002805984996.png) 
   
  
  
@@ -343,7 +343,7 @@ Tabs({ barPosition: BarPosition.End, controller: this.tabsController }) {
   
 实现效果：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/NhHkZvuZSP6c9p9Bx-UPfA/zh-cn_image_0000002821756525.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TYD-8z7XQPKNHs79C--5Kw/zh-cn_image_0000002834464683.png)
   
 
 - 
@@ -365,7 +365,7 @@ Row() {
   
 实现效果：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/6mxf4qJzSsGO85G6hnUD2g/zh-cn_image_0000002793036588.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/PeRc2TkHRrm9JBMiDcIJfA/zh-cn_image_0000002806144934.png)
   
 
 - 
@@ -415,7 +415,7 @@ Scroll(this.scrollController) {
   
 实现效果：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/I0AWJlv2Ryurii5wjsVYBA/zh-cn_image_0000002792876620.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/e73Ou1WNSCaRVJ3wzNlufQ/zh-cn_image_0000002834384691.png)
   
 
 - 
@@ -447,7 +447,7 @@ Tabs({ barPosition: BarPosition.Start, controller: this.contentTabController }) 
  
 实现效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/MiYA6JqeTDCx8-YJrfxbkA/zh-cn_image_0000002821836525.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/6xmIE1dwRZiihz555KbhZQ/zh-cn_image_0000002805984998.gif)
  
   
 []()[]()
@@ -463,7 +463,7 @@ Tabs({ barPosition: BarPosition.Start, controller: this.contentTabController }) 
 
  | 页面整体结构图  | 页面效果图 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Aqcv6rlrQ_6sgUjOpKWKJA/zh-cn_image_0000002821756527.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/eY3ZVVVSTS2x80H5RVskvA/zh-cn_image_0000002793036590.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ZC9AWHp_RfCbUAJz7zfLGw/zh-cn_image_0000002834464685.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/sdLKvTyOS8aGNTcwvrSGZw/zh-cn_image_0000002806144936.png) 
   
  
  
@@ -601,7 +601,7 @@ Stack({ alignContent: Alignment.End }) {
  
 实现效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/0wTy8lHcQ7iH1UDyIlwXkQ/zh-cn_image_0000002792876622.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/3k_DPvg0R_SHoXvoDHCTAg/zh-cn_image_0000002834384693.gif)
  
   
 []()[]()
@@ -617,7 +617,7 @@ Stack({ alignContent: Alignment.End }) {
 
  | 页面整体结构图  | 页面效果图 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/P_nYYSUsSkSRu54Xv5tR_A/zh-cn_image_0000002821836527.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/X8in_r-LTYOd6EK1QjmvYw/zh-cn_image_0000002821756529.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/ueF1gCL4TTWXiF-Xw0DEKQ/zh-cn_image_0000002805985000.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/JdOlyef_TFOZTK6vZ4Dbfw/zh-cn_image_0000002834464687.png) 
   
  
  
@@ -710,7 +710,7 @@ List({ scroller: this.goodsListScroller }) {
  
 实现效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/x6z84tr6S8eMD6kyIRz3SQ/zh-cn_image_0000002793036592.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/UJ3bhaJ_Rz2uy4WzNy-C9g/zh-cn_image_0000002806144938.gif)
  
   
 []()[]()

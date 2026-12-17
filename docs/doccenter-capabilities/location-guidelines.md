@@ -49,8 +49,9 @@
 -        
 导入geoLocationManager模块，所有与基础定位能力相关的功能API，都是通过该模块提供的。
        
-```ts
+```TypeScript
 import { geoLocationManager } from '@kit.LocationKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 ```
       
       
@@ -59,12 +60,12 @@ import { geoLocationManager } from '@kit.LocationKit';
        
 查询当前位置开关状态，返回结果为布尔值，true代表位置开关开启，false代表位置开关关闭，示例代码如下：
        
-```ts
-import { geoLocationManager } from '@kit.LocationKit';
+```TypeScript
 try {
-    let locationEnabled = geoLocationManager.isLocationEnabled();
+   let locationEnabled = geoLocationManager.isLocationEnabled();
+   // ...
 } catch (err) {
-    console.error("errCode:" + err.code + ", message:"  + err.message);
+   console.error('errCode:' + err.code + ', message:' + err.message);
 }
 ```
        
@@ -84,13 +85,13 @@ try {
          
 如果对位置的新鲜度比较敏感，可以先获取缓存位置，将位置中的时间戳与当前时间对比，若新鲜度不满足预期可以使用方式二获取位置。
          
-```ts
-import { geoLocationManager } from '@kit.LocationKit';
-import { BusinessError } from '@kit.BasicServicesKit';
+```TypeScript
 try {
-    let location = geoLocationManager.getLastLocation();
+   let location = geoLocationManager.getLastLocation();
+   // ...
 } catch (err) {
-    console.error("errCode:" + err.code + ", message:"  + err.message);
+   console.error('errCode:' + err.code + ', message:'  + err.message);
+   // ...
 }
 ```
         
@@ -120,9 +121,7 @@ try {
          
 以快速定位策略(PRIORITY_LOCATING_SPEED)为例，调用方式如下：
          
-```ts
-import { geoLocationManager } from '@kit.LocationKit';
-import { BusinessError } from '@kit.BasicServicesKit';
+```TypeScript
 let request: geoLocationManager.SingleLocationRequest = {
    'locatingPriority': geoLocationManager.LocatingPriority.PRIORITY_LOCATING_SPEED,
    'locatingTimeoutMs': 10000
@@ -130,13 +129,16 @@ let request: geoLocationManager.SingleLocationRequest = {
 try {
    geoLocationManager.getCurrentLocation(request).then((result) => { // 调用getCurrentLocation获取当前设备位置，通过promise接收上报的位置
       console.info('current location: ' + JSON.stringify(result));
+      // ...
    })
    .catch((error:BusinessError) => { // 接收上报的错误码
       console.error('promise, getCurrentLocation: error=' + JSON.stringify(error));
+      // ...
    });
- } catch (err) {
-   console.error("errCode:" + err.code + ", message:"  + err.message);
- }
+} catch (err) {
+   console.error('errCode:' + err.code + ', message:'  + err.message);
+   // ...
+}
 ```
         
        
@@ -167,29 +169,33 @@ try {
        
 以地图导航场景为例，调用方式如下：
        
-```ts
-import { geoLocationManager } from '@kit.LocationKit';
+```TypeScript
 let request: geoLocationManager.ContinuousLocationRequest= {
    'interval': 1,
    'locationScenario': geoLocationManager.UserActivityScenario.NAVIGATION
 }
 let locationCallback = (location:geoLocationManager.Location):void => {
    console.info('locationCallback: data: ' + JSON.stringify(location));
+   // ...
 };
+// ...
 try {
    geoLocationManager.on('locationChange', request, locationCallback);
+   // ...
 } catch (err) {
-   console.error("errCode:" + err.code + ", message:"  + err.message);
+   console.error('errCode:' + err.code + ', message:'  + err.message);
+   // ...
 }
 ```
        
 如果不主动结束定位可能导致设备功耗高，耗电快；建议在不需要获取定位信息时及时结束定位。
        
-```ts
+```TypeScript
 // 该回调函数需要与on接口传入的回调函数保持一致。
 try {
    geoLocationManager.off('locationChange', locationCallback);
 } catch (err) {
-   console.error("errCode:" + err.code + ", message:"  + err.message);
+   console.error('errCode:' + err.code + ', message:'  + err.message);
+   // ...
 }
 ```

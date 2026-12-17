@@ -397,7 +397,7 @@
 []()[]()
 #### XEngine Kit
 
-新增支持平板和PC/2in1设备。（[指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/xengine-kit-preparations#硬件要求)）
+新增支持平板和PC/2in1设备。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xengine-kit-introduction)）
  
  
 []()[]()

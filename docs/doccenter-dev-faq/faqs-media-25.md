@@ -38,7 +38,7 @@ IO错误原因通常有：
 
 - 源文件、输出文件配置错误，不可是同一个文件。
 
-- 目标文件格式错误，当前输出视频文件仅支持mp4，可参考[AVTranscoderConfig.fileFormat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-i#avtranscoderconfig12)参数说明，核心代码如下，完整代码可[参考官网](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcodering)。
+- 目标文件格式错误，当前输出视频文件仅支持mp4，可参考[AVTranscoderConfig.fileFormat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-i#avtranscoderconfig12)参数说明，核心代码如下，完整代码可[参考官网](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcoding)。
 ```ts
 private avConfig: media.AVTranscoderConfig = {
   audioBitrate: 100000, // 音频比特率。
@@ -52,7 +52,7 @@ private avConfig: media.AVTranscoderConfig = {
 ```
  
 
-- 文件路径设置错误，如果使用本地资源转码，必须确认资源文件可用，并使用应用沙箱路径访问对应资源，参考[获取应用文件路径](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#获取应用文件路径)。应用沙箱的介绍及如何向应用沙箱推送文件，请参考[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-sandbox-directory)。完整示例代码可以参考[使用AVTranscoder实现视频转码示例工程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcodering#运行示例工程)。
+- 文件路径设置错误，如果使用本地资源转码，必须确认资源文件可用，并使用应用沙箱路径访问对应资源，参考[获取应用文件路径](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#获取应用文件路径)。应用沙箱的介绍及如何向应用沙箱推送文件，请参考[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-sandbox-directory)。完整示例代码可以参考[使用AVTranscoder实现视频转码示例工程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcoding#运行示例工程)。
 
  
 
@@ -86,7 +86,7 @@ private avConfig: media.AVTranscoderConfig = {
  
 
 - 场景三：用户媒体相册里的文件怎么转码，需要复制到沙箱再转码吗？
-用户使用[photoViewPicker](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/photoaccesshelper-photoviewpicker)选择视频文件获取uri后，可通过[fs.opensync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioopensync)获取源视频文件fd后直接转码，不用复制到沙箱再转，示例代码如下，完整代码可[参考官网](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcodering)。
+用户使用[photoViewPicker](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/photoaccesshelper-photoviewpicker)选择视频文件获取uri后，可通过[fs.opensync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioopensync)获取源视频文件fd后直接转码，不用复制到沙箱再转，示例代码如下，完整代码可[参考官网](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcoding)。
 ```ts
 async picture() {
   let PhotoSelectOptions = new photoAccessHelper.PhotoSelectOptions();
@@ -123,7 +123,7 @@ AVTranscoder当前不支持mp4转mp3文件，可以使用三方库[@ohos/mp4pars
 
 Q：是否支持MOV格式视频转码？
  
-A：支持的，可参考[使用AVTranscoder实现视频转码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcodering)。
+A：支持的，可参考[使用AVTranscoder实现视频转码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcoding)。
  
 Q：参数设置不正常，如目标宽高参数小于源视频宽高，且码率设置远超源视频码率，转码后视频打开后没有画面，宽高分辨率均为0，并且码率也是0，这个压缩后的视频理论上说已经异常了，为什么回调的不是error方法呢？
  

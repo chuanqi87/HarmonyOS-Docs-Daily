@@ -49,7 +49,7 @@
  
  | struct  [FIDO2_PublicKeyCredentialDescriptor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_descriptor)  | 用于注册或认证凭据的参数。 
  
- | struct  [FIDO2_PublicKeyCredentialParameters](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_parameters)  | 认证凭据的附加参数。 
+ | struct  [FIDO2_PublicKeyCredentialParameters](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_parameters)  | PublicKey凭证参数。 
  
  | struct  [FIDO2_PublicKeyCredentialUserEntity](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_user_entity)  | 创建新凭据时用户的属性。 
  
@@ -61,7 +61,7 @@
  
  | struct  [FIDO2_PublicKeyCredentialRequestOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_request_options)  | 定义通行密钥认证请求参数。 
  
- | struct  [FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___credential_creation_option_array)  | 认证凭据的附加参数数组。 
+ | struct  [FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___credential_creation_option_array)  | PublicKey凭证参数列表。 
  
  | struct  [FIDO2_AttestationFormatsArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___attestation_formats_array)  | 依赖方的数组可以使用此成员指定一个关于认证方使用的证明语句格式的首选项。 
  
@@ -133,7 +133,7 @@
  
  | typedef struct [FIDO2_PublicKeyCredentialDescriptor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_descriptor) [FIDO2_PublicKeyCredentialDescriptor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/passkey#fido2_publickeycredentialdescriptor)  | 用于注册或认证凭据的参数。 
  
- | typedef struct [FIDO2_PublicKeyCredentialParameters](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_parameters) [FIDO2_PublicKeyCredentialParameters](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/passkey#fido2_publickeycredentialparameters)  | 认证凭据的附加参数。 
+ | typedef struct [FIDO2_PublicKeyCredentialParameters](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_parameters) [FIDO2_PublicKeyCredentialParameters](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/passkey#fido2_publickeycredentialparameters)  | PublicKey凭证参数。 
  
  | typedef struct [FIDO2_PublicKeyCredentialUserEntity](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_user_entity) [FIDO2_PublicKeyCredentialUserEntity](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/passkey#fido2_publickeycredentialuserentity)  | 创建新凭据时用户的属性。 
  
@@ -145,7 +145,7 @@
  
  | typedef struct [FIDO2_PublicKeyCredentialRequestOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_request_options) [FIDO2_PublicKeyCredentialRequestOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/passkey#fido2_publickeycredentialrequestoptions)  | 定义通行密钥认证请求参数。 
  
- | typedef struct [FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___credential_creation_option_array) [FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/passkey#fido2_credentialcreationoptionarray)  | 认证凭据的附加参数数组。 
+ | typedef struct [FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___credential_creation_option_array) [FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/passkey#fido2_credentialcreationoptionarray)  | PublicKey凭证参数列表。 
  
  | typedef struct [FIDO2_AttestationFormatsArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___attestation_formats_array) [FIDO2_AttestationFormatsArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/passkey#fido2_attestationformatsarray)  | 依赖方的数组可以使用此成员指定一个关于认证方使用的证明语句格式的首选项。 
  

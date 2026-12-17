@@ -119,7 +119,7 @@ noise：-80为干扰环境，到-60以上就是强干扰。
  
 具体如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Bv3Bxk2MTp20N4h3mhJ1Zg/zh-cn_image_0000002658914273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kI1STJ0bTgK_PJJTC9dt8g/zh-cn_image_0000002658914273.png)
  
 
  
@@ -142,23 +142,23 @@ noise：-80为干扰环境，到-60以上就是强干扰。
  
 
 - 如网络环境正常，使用DevEco Profiler ArkUI分析工具抓取点击图片到图片全屏显示完成的Trace信息，点击应用主线程泳道，在下方弹框中的Slice List页使用H:OnImageLoadSuccess来过滤图片加载完成的Trace信息，发现一共有7个Image组件加载图片资源完成。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Dlg6uF6SShWUf_n2p1cVZA/zh-cn_image_0000002658794319.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/ZfkxH38RTtqp9IZTg6CMwg/zh-cn_image_0000002658794319.png)
  
 由于无法确认何时图片全屏显示完成，使用Ark Inspector查看全屏显示完成后的Image组件，发现该组件Id为5505，在右侧Attributes中的输入框输入src确认图片数据源为网络图片。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/BUGbrM-0TCedVzmGkyrolg/zh-cn_image_0000002628554954.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/IYpwQBjrRDavufvx_sL1jQ/zh-cn_image_0000002628554954.png)
  
 在Profiler上方搜索框中分别输入type=1和H:OnImageLoadSuccess[self:5505]找到点击图片、图片全屏显示完成的位置，如下图所示，两者时间间隔3.6s，页面切换过程400ms左右，可知点击图片后400ms切换到新页面，过了3.2s后图片才全屏显示完成。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8duD-pNnSaST_DVtG2XZhw/zh-cn_image_0000002628395054.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/tJgEaj5zSHuEaZLRPP-vGA/zh-cn_image_0000002628395054.png)
  
 
 - 查看图片资源下载完成Trace点（H:DownloadImage）左侧的Runnable状态信息，可知应用主线程是由OS_NET_HttpWork线程唤醒，即该图片资源是应用通过http请求访问服务器下载的。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/T4PD5ozgQXe1gTSKaUL-5A/zh-cn_image_0000002658914275.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/DumwXURJS2q4fDdueANkqw/zh-cn_image_0000002658914275.png)
  
 查看http请求Trace点信息，可知该图片下载耗时达到3.2s。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/zlP5YqQZSiSPn_FnWiPkGg/zh-cn_image_0000002658794321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/VRVzFzVtQ1uJREYGnQdVlg/zh-cn_image_0000002658794321.png)
  
 排查日志中NETSTACK、Download image关键日志，发现该图片大小为6.95M，图片资源较大导致查看图片时图片加载慢的问题。
  
@@ -188,4 +188,4 @@ noise：-80为干扰环境，到-60以上就是强干扰。
 
 - 使用[LoadingProgress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-loadingprogress)，增加加载动效过渡。
 
-- [通过预下载的方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-image-white-lump-solution#section66762818562)可以将网络图片通过应用沙箱的方式进行提前缓存，将图片下载解码提前到组件创建之前执行，当Image组件加载时从应用沙箱中获取缓存数据。非首次请求时会判断应用沙箱里是否存在资源，如存在直接从缓存里获取，不再重复下载，减少Image加载大的网络图片时图片放大查看加载慢的问题，提升用户体验。
+- [通过预下载的方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-image-white-lump-solution#优化后通过预下载的方式)可以将网络图片通过应用沙箱的方式进行提前缓存，将图片下载解码提前到组件创建之前执行，当Image组件加载时从应用沙箱中获取缓存数据。非首次请求时会判断应用沙箱里是否存在资源，如存在直接从缓存里获取，不再重复下载，减少Image加载大的网络图片时图片放大查看加载慢的问题，提升用户体验。

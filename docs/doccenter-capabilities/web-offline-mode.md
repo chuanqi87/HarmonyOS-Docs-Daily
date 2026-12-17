@@ -21,7 +21,7 @@ Web组件能够实现在不同窗口的组件树上进行挂载或移除操作�
      
 如下图所示，在需要离屏创建Web组件时，定义一个自定义组件以封装Web组件，此Web组件在离线状态下被创建，封装于无状态的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)节点中，并与相应的[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)组件绑定。Web组件在后台预渲染完毕后，当需要展示时，通过[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)将其挂载到ViewTree的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)中，即与对应的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)组件绑定，即可挂载上树并显示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/P0sNAKl2Q06BhIQJd_Bxqg/zh-cn_image_0000002793037154.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/GaylUW8LTMmsI556U-mqLg/zh-cn_image_0000002806145496.png)
     
     
      []()[]()     
@@ -29,7 +29,7 @@ Web组件能够实现在不同窗口的组件树上进行挂载或移除操作�
      
 本示例展示了如何预先创建离线Web组件，并在需要的时候进行挂载和显示。在后续内容中，预启动渲染进程和预渲染Web页面作为性能优化措施，均利用离线Web组件实现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/t0W0KdxfROmN1N8rBhj_WQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Jkgi07zKSMySvqYN2g3MIw/note_3.0-zh-cn.png)       
        
 创建Web组件将占用内存（每个Web组件大约200MB）和计算资源，建议避免一次性创建大量离线Web组件，以减少资源消耗。
       
@@ -46,7 +46,7 @@ import { window } from '@kit.ArkUI';
         console.info('loadContent failed. errorCode: ' + err.code);
         return;
       }
-      let windowClass: window.Window = windowStage.getMainWindowSync(); // Obtain the main window of the application.
+      let windowClass: window.Window = windowStage.getMainWindowSync();
       if (!windowClass) {
         console.info('windowClass is null');
         return;
@@ -173,7 +173,7 @@ struct Index {
      
 在后台预先创建一个Web组件，以启动用于渲染的Web渲染进程，这样可以节省后续Web组件加载时启动Web渲染进程所需的时间。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/PLRXkpooQbOWwwjVOEl7fQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/lqZvXH6ySwu_LPiP__d1qg/note_3.0-zh-cn.png)       
        
 仅在采用单渲染进程模式的应用中，即全局共享一个Web渲染进程时，优化效果显著。Web渲染进程仅在所有Web组件都被销毁后才会终止。因此，建议应用至少保持一个Web组件处于活动状态。
        
@@ -195,7 +195,7 @@ import { createNWeb } from '../pages/Common';
         console.info('loadContent failed. errorCode: ' + err.code);
         return;
       }
-      let windowClass: window.Window = windowStage.getMainWindowSync(); // Obtain the main window of the application.
+      let windowClass: window.Window = windowStage.getMainWindowSync();
       if (!windowClass) {
         console.info('windowClass is null');
         return;
@@ -348,7 +348,7 @@ struct Index2 {
      
 预渲染Web页面的实现是提前创建离线Web组件，设置Web为Active状态来开启渲染引擎，进行后台渲染。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/rpd2iVIrTMmdsU2laB8ZZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/QEEyqocWTs-O1Lb5wEVW0Q/note_3.0-zh-cn.png)       
        
         
 - 预渲染Web页面时，需要明确加载的资源。
@@ -371,7 +371,7 @@ import { window } from '@kit.ArkUI';
         console.info('loadContent failed. errorCode: ' + err.code);
         return;
       }
-      let windowClass: window.Window = windowStage.getMainWindowSync(); // Obtain the main window of the application.
+      let windowClass: window.Window = windowStage.getMainWindowSync();
       if (!windowClass) {
         console.info('windowClass is null');
         return;
@@ -516,7 +516,7 @@ struct Index {
      
 通过复用和释放离线Web组件，可以优化内存占用，降低应用因内存占用过高被系统终止的概率。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/FQ9FR7a-TiiSO2J-0BtZdg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/xGmvROdmSma8Q_f9w1vfeg/note_3.0-zh-cn.png)       
        
         
 - 每个窗口推荐只使用一个Web组件。
@@ -548,7 +548,7 @@ struct Index {
      
 应用退至后台，或者明确在特定时间段内不再需要使用离线Web组件时，建议释放该组件以减少应用的内存占用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/REX4QyZNRAWkqah89gXJ2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/mlqSzGsyTB27cuiEV8UKRw/note_3.0-zh-cn.png)       
        
         
 - 仅当离线Web组件未绑定到UI页面时，才能释放该组件，否则可能导致NodeContainer组件显示空白。
@@ -650,13 +650,11 @@ export const restoreNWebs = (uiContext: UIContext | undefined = undefined) => {
      
 ```TypeScript
 onForeground(): void {
-  // Ability has brought to foreground
   hilog.info(0x0000, 'testTag', '%{public}s', 'Ability onForeground');
   restoreNWebs()
 }
 
 onBackground(): void {
-  // Ability has back to background
   hilog.info(0x0000, 'testTag', '%{public}s', 'Ability onBackground');
   recycleNWebs()
 }
@@ -702,7 +700,7 @@ Page1页面同时显示了两个Web页面，每个页面使用了一个离线Web
 - 第二个离线Web组件是复用空闲的离线Web组件，其在UI页面的aboutToAppear的生命周期中动态加载这个url。
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/XxBklEM3Rqq6TMSK-mo4RA/zh-cn_image_0000002792877184.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/r3hGLHFiTlqXmesZFU6j5A/zh-cn_image_0000002834385253.gif)
       
       
 -        
@@ -718,7 +716,7 @@ Page2页面显示单个Web页面，使用复用空闲离线Web组件的方式加
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/XWWi_vaFRy6o6znj8YafYg/zh-cn_image_0000002821837091.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/UjWB5RDeSpOr2kCOXDhAfA/zh-cn_image_0000002805985564.gif)
      
 完整示例
      
@@ -733,9 +731,7 @@ Page2页面显示单个Web页面，使用复用空闲离线Web组件的方式加
 排查应用上网权限配置。
        
 检查是否已在module.json5中添加网络权限，添加方法请参考[在配置文件中声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions#在配置文件中声明权限)。
-      
-     
-     
+       
 ```JSON5
 "requestPermissions":[
   {
@@ -743,7 +739,7 @@ Page2页面显示单个Web页面，使用复用空闲离线Web组件的方式加
   }
 ],
 ```
-     
+      
       
 -        
 排查[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)与节点绑定的逻辑。

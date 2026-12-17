@@ -121,7 +121,7 @@ consumerFiles
  
 开启混淆后，混淆规则配置文件obfuscation-rules.txt中默认开启推荐的混淆规则，包含-enable-property-obfuscation、-enable-toplevel-obfuscation、-enable-filename-obfuscation、-enable-export-obfuscation四项混淆项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/blx-yTVFS0ikx72jDCGVPQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/dneNVQotR4y-BvtVIFn5hg/note_3.0-zh-cn.png) 
 
 使用[release模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-compilation-options-customizing-guide#section192461528194916)编译发布时，建议开启混淆，需要正确配置混淆规则，否则可能会有[运行时问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-questions)。
  
@@ -164,7 +164,7 @@ consumerFiles
 - 打开模块目录内的obfuscation-rules.txt文件配置混淆规则，具体请参考[混淆选项](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-rule-options)，对于不需要混淆的内容，请配置[保留选项](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options)。
 当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation#混淆规则合并策略)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/HiAJnrqZS7OZ8Qj2jliN1w/zh-cn_image_0000002792001282.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/QZdPEFh8QYCc6P8YGJsBjQ/zh-cn_image_0000002827031127.png)
  
 
  
@@ -204,4 +204,4 @@ consumerFiles
 - 打开模块目录内的consumer-rules.txt文件配置保留选项。
 当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation#混淆规则合并策略)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/umJ0NxLuRfmo-DkzHOhaww/zh-cn_image_0000002820681243.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/bxaUJaabQKaT-EYMpQb2yA/zh-cn_image_0000002798751156.png)

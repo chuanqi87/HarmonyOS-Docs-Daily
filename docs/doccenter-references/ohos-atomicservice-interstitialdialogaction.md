@@ -6,7 +6,7 @@
 
 InterstitialDialogAction弹框在元服务中用于在保持当前的上下文环境时，临时展示用户需关注的信息或待处理的操作，用户点击弹框的不同区域可以触发对应的回调动作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/A367IHyOSgGUBF81TUUVQA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/v6fC35lxSAijbNPX0FVczw/note_3.0-zh-cn.png) 
  
 该组件从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -347,7 +347,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/BDVwzKHKTSC_WD98otVRwA/zh-cn_image_0000002792879358.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/meGGcDNLSm6I0eydLKsn-Q/zh-cn_image_0000002805987740.png)
  
   
 []()[]()
@@ -475,4 +475,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/HUQ3PopQQjS5p6OzC0dEIw/zh-cn_image_0000002821839265.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/icL63_jBRMOBiqzZkhDJvQ/zh-cn_image_0000002834467429.png)

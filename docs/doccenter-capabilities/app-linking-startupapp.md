@@ -11,7 +11,7 @@
  
 例如：当开发者使用App Linking应用链接接入“扫码直达”服务后，用户可通过控制中心扫一扫这类系统级扫码入口，扫描应用的二维码、条形码并跳转到应用对应服务页，实现一步直达的体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/rY62aO2EThyfUcKHvPCKrQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/gBowGZwCSrWC80lNFGF1AA/note_3.0-zh-cn.png) 
  
 该能力目前仅适用于5.0.0(12)及以上版本的HarmonyOS应用，如果开发的是元服务，请参考[使用元服务链接跳转元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-applinking)。
   
@@ -102,7 +102,7 @@ App Linking对于同一HTTPS网址，有应用和网页两种内容的呈现方�
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/IIJww_z5Rb6wqnPWtJRCIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/-dfgktzxQwe45yYINabBRA/note_3.0-zh-cn.png) 
   
 同一个网站域名可以关联多个应用，只需要在"apps"列表里放置多个"appIdentifier"元素即可，其中每个"appIdentifier"元素对应每个应用。
   
@@ -150,25 +150,25 @@ https://www.example.com/.well-known/applinking.json
 - 
 选择目标应用后，左侧导航栏选择“推广运营 > 增长运营 > App Linking > 应用链接”，点击“创建”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/6cgJWZp-Seebza6B4g-9sg/zh-cn_image_0000002821837813.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/dRxmjpIhSTeFzkq4U0nZbg/zh-cn_image_0000002806146234.png)
   
 
 - 
 填写[建立域名与应用关联关系](#建立域名与应用关联关系)的网址域名，例如：https://www.example.com。必须输入精确的域名，不可输入包含特殊字符的模糊网址。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/tMhgHuWMS5CKSZNo10JlxA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/B4oYYBK3TXyEroZUrHeyIQ/note_3.0-zh-cn.png) 
  
 不可以在域名末尾添加/，即不支持https://www.example.com/形式。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xJoOTqbNS4eODi1hx-wI6g/zh-cn_image_0000002821757815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/EL7KOa5zSYWPMyQ6aOnpCw/zh-cn_image_0000002834385993.png)
   
 
 - 
 设置完成后点击“发布”，HarmonyOS 开发者中心会对该网站域名的配置文件所包含的应用与本项目内的应用列表进行交集校验。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/tpYSueH3SLm-gMPro1cA1g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/p2qi0n4WRKux9SxIhxqLag/note_3.0-zh-cn.png) 
  
 应用链接发布完成后，如果距离上次更新超过24小时，系统会去域名服务器上重新获取配置文件进行交集校验。
   
@@ -176,13 +176,13 @@ https://www.example.com/.well-known/applinking.json
   
 例如：开发者在4月7日17:21创建了应用链接，系统会在4月8日17:30去域名服务器上重新获取配置文件，然后进行交集校验，更新发布状态。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/gjL3mq3NSBOmb8zvc6VjgQ/zh-cn_image_0000002793037878.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Ho82HywPTzyS_eSgmdUskQ/zh-cn_image_0000002805986306.png)
   
 
 - 
 如果域名的配置文件中存在本项目中的应用，则发布成功，点击“查看”可显示该域名关联的应用信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/lgmy93JlTl22P06VziM8Ow/zh-cn_image_0000002792877908.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/bxYPfv4BQSGmtIOCc73fDQ/zh-cn_image_0000002834465987.png)
   
 
 - 
@@ -192,7 +192,7 @@ https://www.example.com/.well-known/applinking.json
 - 
 如果配置文件中没有包含任何本项目中的应用，则发布失败，点击“查看”可显示发布失败原因。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/49Rjbg2HTVyG3tZrgUytxA/zh-cn_image_0000002821837815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/BF5ZFTuXSf6Wng5iYf6rjQ/zh-cn_image_0000002806146236.png)
   
 
   
@@ -222,7 +222,7 @@ https://www.example.com/.well-known/applinking.json
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/q6IynvW8SbiLs1gknAz7mQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/1F0DgavBQBWa2gNORbPmYg/note_3.0-zh-cn.png) 
  
 skills标签下默认包含一个skill对象，用于标识应用入口。应用跳转链接不能在该skill对象中配置，需要创建独立的skill对象。
   
@@ -479,7 +479,7 @@ ArkWeb深度集成了App Linking的能力，当用户在系统浏览器或者集
 
 通过系统级扫码入口扫描App Linking应用链接对应的二维码，然后查看跳转效果。以“扫码直达”服务的美团单车场景为例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/TbarbvLmSYeQnvVZqK7gIg/zh-cn_image_0000002821757817.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/AznXOSFtSgOk1hLUOQeJPA/zh-cn_image_0000002834385995.gif)
  
   
 []()[]()

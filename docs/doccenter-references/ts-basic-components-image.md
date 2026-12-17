@@ -4,9 +4,9 @@
 # Image
    
     
-Image为图片组件，常用于在应用中显示图片。Image支持加载[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)、[ResourceStr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#resourcestr)和[DrawableDescriptor](#drawabledescriptor10)类型的数据源，支持svg格式，其他需要解码的图片格式请参考[ImageSource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#属性)的supportedFormats属性说明。
+Image为图片组件，常用于在应用中显示图片。Image支持加载[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)、[ResourceStr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#resourcestr)和[DrawableDescriptor](#drawabledescriptor10)类型的数据源，支持svg格式，其他需要解码的图片格式请参考[ImageSource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#属性)的supportedFormats属性说明。支持的PixelMap类型请参考[图片绘制（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pixelmap-drawing-arkts)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/QnXICSRwQ0KyH4gaKqnKnw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jBqPsMjQRGO5YBu0YXyiRg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -69,7 +69,7 @@ Image组件默认按照居中裁剪，例如组件宽高设置相同，原图长
      
 Image加载成功且组件不设置宽高时，其显示大小自适应父组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/jvfwK54PSsCl_xy-ikkRzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/cvV7Gc4nRnSg0zu_NBB3Ag/note_3.0-zh-cn.png)       
        
         
 -          
@@ -317,7 +317,7 @@ PixelMap、ResourceStr和DrawableDescriptor的使用请参考[Image](#image-1)�
      
 属性的详细使用指导请参考[添加属性](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-graphics-display#添加属性)。除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)外，还支持以下属性：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/XVBhjWViROGzECkDVUGYBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/4aMLEovDQVK0uqI9fDfQrg/note_3.0-zh-cn.png)       
        
 Image组件不支持设置通用属性[foregroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-foreground-color#foregroundcolor)，可以通过Image组件的[fillColor](#fillcolor)属性设置填充颜色。
       
@@ -369,7 +369,7 @@ alt(src: ResourceStr | PixelMap | ImageAlt)
      
 设置图片加载过程中和加载失败时的占位图。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/c7FZRkosSTiLISgiOjIhww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/O4lIbgyKRaGBB1JojJ50Xg/note_3.0-zh-cn.png)       
        
 通过[ImageAlt](#imagealt22)配置占位图时，Image会根据用户配置的加载过程中和加载失败的占位图源生效，未配置时默认不显示。
       
@@ -778,7 +778,11 @@ autoResize(value: boolean)
           
 默认值：false。
           
-从API版本26.0.0开始，当图片解码后的宽×高像素乘积超过5000万时，默认值为true，即图片解码过程中开启降采样解码。该判断仅与图片像素尺寸相关，与图片文件大小及图片格式无关。
+从API版本26.0.0开始，当图片解码后的宽×高像素乘积超过5000万时，默认值为true，即图片解码过程中开启降采样解码。
+          
+从API版本26.0.1开始，当未显式设置该属性且原图的宽×高像素乘积超过5000万时，系统会自动开启降采样解码，在保持宽高比的前提下等比缩小，使解码后的像素总数不超过5000万。
+          
+该判断仅与图片像素尺寸相关，与图片文件大小及图片格式无关。
           
 false表示关闭图源自动缩放，true表示开启图源自动缩放。
                  
@@ -897,13 +901,13 @@ API version 11及之前，SVG类型图源不支持该属性。
      
 如果输入的滤镜矩阵如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/vhM2yaJGQkClXXCqUP6P1Q/zh-cn_image_0000002821758981.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ExEhPs1JTju50Zh_jr8AOA/zh-cn_image_0000002806147402.png)
      
 像素点为[R, G, B, A]，色值的范围[0, 255]
      
 则过滤后的颜色为 [R’, G’, B’, A’]
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Av330b1-SyWtTUuZfsVAig/zh-cn_image_0000002793039052.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/fz03bi3rQFCP3bbark_n_w/zh-cn_image_0000002834387159.png)
      
 该属性的具体使用可以参考[示例9](#示例9为图像设置颜色滤镜效果)。
     
@@ -951,7 +955,7 @@ draggable(value: boolean)
      
 设置组件默认拖拽效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0FOn4-p6T1KaXhjjFcCebQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/aQCZ7iZ-T1C8sXmYo_SDbw/note_3.0-zh-cn.png)       
        
 当Image组件的数据源为[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)类型且像素格式为RGBA_1010102时，若在[onDragStart](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragstart)回调中未写入有效的拖拽数据，系统将使用默认的PixelMap数据填充，此时拖拽数据传递至放置目标时目标端无法正确解析该像素格式的图片数据。建议在[onDragStart](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragstart)回调中自行处理该格式的数据转换。
       
@@ -995,7 +999,7 @@ enableAnalyzer(enable: boolean)
      
 当组件的参数类型为[AnimatedDrawableDescriptor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-drawabledescriptor#animateddrawabledescriptor12)时设置该属性不生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/mFDUqneLT4a-jektk4cWrg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/KvCXWcxRTWOMt6Hugy-qqg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1045,7 +1049,7 @@ resizable(value: ResizableOptions)
      
 当组件的参数类型为动图、[AnimatedDrawableDescriptor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-drawabledescriptor#animateddrawabledescriptor12)和SVG时设置该属性不生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/VGOVd5fPRKaaZwJDoA2_Gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/HWsI3Ln_RQ-BzHuoE5j-NQ/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1281,7 +1285,7 @@ antialiased(isAntialiased: Optional<boolean>)
      
 设置位图图片边缘是否开启抗锯齿。未通过该接口设置时，默认不开启抗锯齿。SVG类型图片不支持该属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/7nOzTXINS0uNu2tKuwptHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/72NOwhx1TDKTXH83fzHmFw/note_3.0-zh-cn.png)       
        
 如果图片设置了背景色属性([backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor))，图片的抗锯齿属性设置为true不会影响背景色的锯齿效果。
        
@@ -1433,7 +1437,7 @@ true表示开启边缘抗锯齿；false表示不开启边缘抗锯齿。
      
 图1 设置EdgeWidths效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/pYQ_Fw4jRWOwlFzkvtPvgg/zh-cn_image_0000002793039074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/EgUHC_WtS9aQqm9_OQGIOw/zh-cn_image_0000002834387181.png)
     
     
      []()[]()     
@@ -1506,7 +1510,7 @@ true表示开启边缘抗锯齿；false表示不开启边缘抗锯齿。
           
 元服务API： 从API version 14开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/U_QwsXnkSJKAzuKepwXo8w/zh-cn_image_0000002792879100.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/dpro23dRRk-3B33lg-SZOw/zh-cn_image_0000002805987492.png)
                  
         
           | UP          | 1          |           
@@ -1520,7 +1524,7 @@ true表示开启边缘抗锯齿；false表示不开启边缘抗锯齿。
           
 元服务API： 从API version 14开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/XXuQfJ-aQp67Bf2MeNP0IQ/zh-cn_image_0000002821839009.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/WT1tWYosQBWxAwlJGDlCNw/zh-cn_image_0000002834467181.png)
                  
         
           | DOWN          | 3          |           
@@ -1528,7 +1532,7 @@ true表示开启边缘抗锯齿；false表示不开启边缘抗锯齿。
           
 元服务API： 从API version 14开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/GHShueXqTy-4uhKNKPXjdw/zh-cn_image_0000002821759005.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/D1oaH4cXR76kw45uFdbmpw/zh-cn_image_0000002806147426.png)
                  
         
           | LEFT          | 4          |           
@@ -1536,7 +1540,7 @@ true表示开启边缘抗锯齿；false表示不开启边缘抗锯齿。
           
 元服务API： 从API version 14开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/pgsEGGdDQfe5q3EMnuJKmg/zh-cn_image_0000002793039076.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Xv3_5JNQSCWl1CS0jWfQMw/zh-cn_image_0000002834387183.png)
                  
         
           | UP_MIRRORED20+          | 5          |           
@@ -1544,7 +1548,7 @@ true表示开启边缘抗锯齿；false表示不开启边缘抗锯齿。
           
 元服务API： 从API version 20开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/FraCqE2XQhC9y_ZM1Luf5w/zh-cn_image_0000002792879102.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/o28J7AtTRUOGPLzZeo_euw/zh-cn_image_0000002805987494.png)
                  
         
           | RIGHT_MIRRORED20+          | 6          |           
@@ -1552,7 +1556,7 @@ true表示开启边缘抗锯齿；false表示不开启边缘抗锯齿。
           
 元服务API： 从API version 20开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/fEwYyK92SpGq2AN9t8j_cg/zh-cn_image_0000002821839011.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/38sUTXqJQVSjk7ROZk0uNQ/zh-cn_image_0000002834467183.png)
                  
         
           | DOWN_MIRRORED20+          | 7          |           
@@ -1560,7 +1564,7 @@ true表示开启边缘抗锯齿；false表示不开启边缘抗锯齿。
           
 元服务API： 从API version 20开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/5YJtdDQqTv-qXO_NR0oWeA/zh-cn_image_0000002821759007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/zCrsheuGSuKg03FUCE3Qkg/zh-cn_image_0000002806147428.png)
                  
         
           | LEFT_MIRRORED20+          | 8          |           
@@ -1568,7 +1572,7 @@ true表示开启边缘抗锯齿；false表示不开启边缘抗锯齿。
           
 元服务API： 从API version 20开始，该接口支持在元服务中使用。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/_WeLQQcLS6yCg6FTnckwDg/zh-cn_image_0000002793039080.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/TWDMR0sCRRKNSr0kkvgL5Q/zh-cn_image_0000002834387185.png)
                  
              
      
@@ -1579,7 +1583,7 @@ true表示开启边缘抗锯齿；false表示不开启边缘抗锯齿。
      
 图片解码尺寸。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/PSvevMCxQuK7w1g6wYs-YA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/N5th96nlQdO8-fijgiFD6w/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -2162,7 +2166,7 @@ struct ImageExample1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/tU7sTepoTEWOe8OEH2Jr0w/zh-cn_image_0000002792879104.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/PQdKsntnTxaroidH-_JJMw/zh-cn_image_0000002805987496.gif)
     
     
      []()[]()     
@@ -2229,7 +2233,7 @@ struct ImageExample2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/Z3nyj0hcR42xtUcwIjG2xQ/zh-cn_image_0000002821839013.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Cm-Bpv1xSiWzwdwJ9OJ6wg/zh-cn_image_0000002834467185.png)
     
     
      []()[]()     
@@ -2315,7 +2319,7 @@ struct ImageExample3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/wnsyUHLUQQ--x03jo9y-rA/zh-cn_image_0000002821759009.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/i-svMQ03Q3Gg2TRu045FhA/zh-cn_image_0000002806147430.gif)
     
     
      []()[]()     
@@ -2370,7 +2374,7 @@ struct ImageExample4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/bE-J-Fc5RgaPkN5evHQC-A/zh-cn_image_0000002793039082.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/9Vsizg5pR9mRso7VGUFPPw/zh-cn_image_0000002834387187.gif)
     
     
      []()[]()     
@@ -2441,7 +2445,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Zrpgwmy2RxW1U_3BcSgubA/zh-cn_image_0000002792879106.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JCNfdtomQXCTjb_SR0QVCw/zh-cn_image_0000002805987498.gif)
     
     
      []()[]()     
@@ -2489,7 +2493,7 @@ struct drawingLatticeTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/w9mprTu3TKCYq0N_Cl7n-g/zh-cn_image_0000002821839015.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/5MBMpF6mQgaEn4-FC7CYyw/zh-cn_image_0000002834467187.png)
     
     
      []()[]()     
@@ -2571,7 +2575,7 @@ struct ImageExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/slmJiQqcQaqjA9v-W0qNxQ/zh-cn_image_0000002821759011.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/i80-fbuATWGilBkYmXgMdg/zh-cn_image_0000002806147432.gif)
     
     
      []()[]()     
@@ -2641,7 +2645,7 @@ struct ImageExample3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/lcD-w6rwTgapUsQYpfoezQ/zh-cn_image_0000002793039084.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/n2sJlyHIS-e8z4gl5ECUDA/zh-cn_image_0000002834387189.gif)
     
     
      []()[]()     
@@ -2694,7 +2698,7 @@ struct ImageExample{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/oVsbPIGWR7GfbApyu4H3TQ/zh-cn_image_0000002792879108.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/UW_EXiuKSSKFHrf2r1DZow/zh-cn_image_0000002805987500.gif)
     
     
      []()[]()     
@@ -2726,7 +2730,7 @@ struct ImageContentExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/S1MpDoAnRCGomVdShGdrOg/zh-cn_image_0000002821839017.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/OmThCaOqTfW4VCjYFnFppQ/zh-cn_image_0000002834467189.gif)
     
     
      []()[]()     
@@ -2753,7 +2757,7 @@ struct ImageExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/7d2YaBODRd6zzAX136y6eA/zh-cn_image_0000002821759013.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/YkK4ROK4SZqETEoe--Ebtg/zh-cn_image_0000002806147434.gif)
     
     
      []()[]()     
@@ -2844,7 +2848,7 @@ struct ImageExample11 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/eiEA8ozFQ1e-dm9grQf2uQ/zh-cn_image_0000002793039086.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/cxdQycX7S3uOm6BBzmFc3g/zh-cn_image_0000002834387191.gif)
     
     
      []()[]()     
@@ -2915,7 +2919,7 @@ struct Test {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/6ysq9KPfQgmjXxUu0xCXlw/zh-cn_image_0000002792879110.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/gBavD789SyKM1QgEQeAaZQ/zh-cn_image_0000002805987502.jpeg)
     
     
      []()[]()     
@@ -2950,7 +2954,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/hhp7rT2vTA6NekVmMGKjEg/zh-cn_image_0000002821839019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/izW6MoquT32rZ9eEz0TdrA/zh-cn_image_0000002834467191.png)
     
     
      []()[]()     
@@ -2978,7 +2982,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/fTqH0W25Qz6BG4O7xL0eIw/zh-cn_image_0000002821759015.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/-xEuUoVUQUOTNZKkjoUYow/zh-cn_image_0000002806147436.png)
     
     
      []()[]()     
@@ -3006,7 +3010,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/0rQyoGw1SRS0bwVckjkEsQ/zh-cn_image_0000002793039088.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/e6CFVhJQQqyb47xRU45C3A/zh-cn_image_0000002834387193.png)
     
     
      []()[]()     
@@ -3058,7 +3062,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/GAXyl8hMTiutIcprQ46Ryw/zh-cn_image_0000002792879112.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/M3p2DxdjThuRAJbQjbjPqg/zh-cn_image_0000002805987504.png)
     
     
      []()[]()     
@@ -3153,7 +3157,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Pq0c-PUzQxO_dZ_FmK_dag/zh-cn_image_0000002821839021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/QfbQP0k-T3yz07sSKjdCGA/zh-cn_image_0000002834467193.png)
     
     
      []()[]()     
@@ -3249,7 +3253,7 @@ struct OrientationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Enbsgum6QROrAVZoH9ZZbA/zh-cn_image_0000002821759017.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/au7YnfyxTrujIHycHCZ86A/zh-cn_image_0000002806147438.png)
     
     
      []()[]()     
@@ -3371,7 +3375,7 @@ struct Example {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/sbuTSogET1OU9-2ljYD_5g/zh-cn_image_0000002793039090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/J_DzdhGrT8GrSAjuEpsjYA/zh-cn_image_0000002834387195.png)
     
     
      []()[]()     
@@ -3433,7 +3437,7 @@ struct fillColorMetricsDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/l_1ll4GkS56XIi80JffiZA/zh-cn_image_0000002792879114.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/NgjlPaFVTpmCom0Lo94lFA/zh-cn_image_0000002805987506.gif)
     
     
      []()[]()     
@@ -3470,7 +3474,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/q-3Z9z8tT0y4J7HtuQavlw/zh-cn_image_0000002821839023.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/n30rl0QdSb6Xbig5Fbw-mQ/zh-cn_image_0000002834467195.png)
     
     
      []()[]()     
@@ -3494,7 +3498,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/XRKoFaiETuCg9_QGZZpvRw/zh-cn_image_0000002821839023.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/rxQLLQE6TcqP0_hVd1RE1g/zh-cn_image_0000002834467195.png)
     
     
      []()[]()     
@@ -3533,7 +3537,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/QmvJHg9wSaCooRDCKaIHmA/zh-cn_image_0000002821759019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/cjzWqZYLTEKNM5KYAk9u7A/zh-cn_image_0000002806147440.png)
     
     
      []()[]()     
@@ -3568,7 +3572,7 @@ struct ImageExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/NzAKO-BJSlm8ASHA_Rqovw/zh-cn_image_0000002793039092.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/9zalqq6MTdaLKy7Lg6yomw/zh-cn_image_0000002834387197.gif)
     
     
      []()[]()     
@@ -3609,7 +3613,7 @@ struct ImageExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/AnDxd7fpT3qV9uaVtBwK9g/zh-cn_image_0000002792879118.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Ku_3VFAxT4yu5YHxLTuD-Q/zh-cn_image_0000002805987508.gif)
     
     
      []()[]()     
@@ -3685,4 +3689,4 @@ struct ImageExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/T54JdkeCRbaJnUGvqfgvfA/zh-cn_image_0000002821839025.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/gxysPnVQSaa8jvnZv7CrbA/zh-cn_image_0000002834467197.png)

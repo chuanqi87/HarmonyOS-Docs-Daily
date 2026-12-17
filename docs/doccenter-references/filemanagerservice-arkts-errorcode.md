@@ -4,7 +4,7 @@
 # ArkTS API错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/9UmTLC8KS5OC6IgwwFjehw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/W1YTLePGQNiPwPNCxRgOlA/note_3.0-zh-cn.png) 
  
 以下仅介绍本模块特有错误码，通用错误码请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
   
@@ -27,9 +27,15 @@ Operation not permitted
  
 处理步骤
  
-1、通过系统文件选择器（FilePicker），[选择用户文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/select-user-file)从而获取URI临时权限。
- 
-2、通过程序访问控制机制，[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)从而获取目录权限。
+
+- 
+通过系统文件选择器（FilePicker），[选择用户文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/select-user-file)从而获取URI临时权限。
+  
+
+- 
+通过程序访问控制机制，[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)从而获取目录权限。
+  
+
  
   
 []()[]()
@@ -45,15 +51,27 @@ No such file or directory
  
 可能原因
  
-1、文件或目录不存在。
- 
-2、当前调用方对该文件或目录无访问权限。
+
+- 
+文件或目录不存在。
+  
+
+- 
+当前调用方对该文件或目录无访问权限。
+  
+
  
 处理步骤
  
-1、确认文件路径是否存在。
- 
-2、确认当前调用方对该文件或目录是否有访问权限。
+
+- 
+确认文件路径是否存在。
+  
+
+- 
+确认当前调用方对该文件或目录是否有访问权限。
+  
+
  
   
 []()[]()

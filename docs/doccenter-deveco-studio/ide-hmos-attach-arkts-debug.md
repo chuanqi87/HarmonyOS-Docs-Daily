@@ -23,7 +23,7 @@
 - 本地无源码。
 
 - 应用包名不匹配，将出现提示“所选进程与当前项目的包名不匹配！”，但不阻塞调试过程。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/kRJ54iGsT9WYl_5EE15t6g/zh-cn_image_0000002792001174.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/NtfapgrbQZW62LTYPRGT_Q/zh-cn_image_0000002798751006.png)
  
 
  
@@ -33,20 +33,20 @@
 
 
 - 在工具栏中，选择调试的设备，并单击附加调试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/eDTrw9KbTaCY92_buC1Uzw/zh-cn_image_0000002791841202.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/pXWqnWxQSwK9kvxkIh3xFw/zh-cn_image_0000002827190935.png)
  
 
 - 选择要调试的应用进程，若应用包名与当前工程不一致，则需勾选显示所有进程。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/7FQP28G1TrWD3j-h4m8N_w/zh-cn_image_0000002791841204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/N0vDvNY_R1eyJTyeEJbW6A/zh-cn_image_0000002827190937.png)
  
 
 - 选择需要使用的调试配置。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/XIdbj1IcSx-PlMD1GC5oXA/zh-cn_image_0000002792001176.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/EoaTH6-XRHq-LxUz7Ew84Q/zh-cn_image_0000002798591088.png)
  
 
 - 选择好调试配置进行附加调试后，调试类型不可改变，只可在运行/调试配置界面修改。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/IZow_NrWRw-u3v-AxSGqaw/zh-cn_image_0000002820721143.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/oKWqjtGbQcCT-JaTwaI-3A/zh-cn_image_0000002798751010.png)
  
 
 - 点击确定开始附加调试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/yJue2kFAT4i9bRQZdnoqwQ/zh-cn_image_0000002820681139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/aGSlSEBlQDq6xakJKdBTJg/zh-cn_image_0000002798751008.png)

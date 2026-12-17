@@ -15,7 +15,7 @@
      
 在获取到相机支持的输出流能力后，开始创建拍照流，开发流程如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/su46DJN5S-C3CqXyY19ozw/zh-cn_image_0000002792877626.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Jj20RrCsROaVxbsVlebV8Q/zh-cn_image_0000002805986018.png)
     
     
      []()[]()     

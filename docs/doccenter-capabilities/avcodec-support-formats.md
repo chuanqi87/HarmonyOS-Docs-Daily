@@ -311,9 +311,9 @@ DRM解密能力支持的解封装格式：mp4(H.264，H.265，AAC)、mpeg-ts(H.2
         
           | m4a          | -          | AAC          | jpg、png、bmp        
         
-          | mp3          | -          | MPEG（MP3）          | jpg        
-        
           | amr          | -          | AMR(amrnb、amrwb)          | -        
+        
+          | mp3          | -          | MPEG（MP3）          | jpg        
         
           | wav          | -          | G711mu(pcm-mulaw) 、raw(pcm)          | -        
         
@@ -327,7 +327,7 @@ DRM解密能力支持的解封装格式：mp4(H.264，H.265，AAC)、mpeg-ts(H.2
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/5urAg8SISAOBc87dRlyCXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/sUQcdG5yQHirXFnJeVIC2Q/note_3.0-zh-cn.png)       
        
         
 - 封装格式为mp4时，音频编解码类型为MPEG（MP3）时采样率需大于等于16000Hz。
@@ -359,7 +359,7 @@ DRM解密能力支持的解封装格式：mp4(H.264，H.265，AAC)、mpeg-ts(H.2
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hig2BL1gR8WY1Oe54iPBoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/YAIEGydeSYe-zhXHi2xJJg/note_3.0-zh-cn.png)       
        
 封装格式为mp4时，用户自定义的key必须以"com.openharmony."为开头。值类型可以为int32_t、float、string，从API version 20开始增加支持uint8_t*。
        

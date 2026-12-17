@@ -8,7 +8,7 @@ ComposeTitleBarV2组件是一种标题栏，支持设置标题、头像（可选
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以通过该组件更灵活地控制普通标题栏的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/nl0wiGSTTyGEh7c7gA01zw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/o5y9tlIqTj6Axw9HFAY9JQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -45,7 +45,7 @@ ComposeTitleBarV2({item?: ComposeTitleBarV2MenuItem, title: ResourceStr, subtitl
      
 ComposeTitleBarV2组件是一种标题栏，支持设置标题、头像（可选）和副标题（可选），可用于一级页面、二级及其以上界面配置返回键。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/cpDAbElrRPyxk1qtfpqXQA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/uEks82uSSXuG8yDN9amwog/note_3.0-zh-cn.png)       
        
 入参不可为undefined，即ComposeTitleBarV2(undefined)。
       
@@ -388,7 +388,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/niZD_LJ8QIuwRfSWEaffIQ/zh-cn_image_0000002821839289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/egRwDvplSJ6H0WNNXPPHeA/zh-cn_image_0000002834467453.png)
     
     
      []()[]()     
@@ -491,7 +491,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/t9lu3vXAR_6_0mIS6evReg/zh-cn_image_0000002821759289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/wBv813ymRXaRxoJmuuAryA/zh-cn_image_0000002806147698.png)
     
     
      []()[]()     
@@ -581,4 +581,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Xs-BECd9R5Wvs7woN8HTKg/zh-cn_image_0000002793039356.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/K022E1wUQ1ijD_cxtRHUyg/zh-cn_image_0000002834387455.png)

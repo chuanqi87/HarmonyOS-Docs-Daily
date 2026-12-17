@@ -7,7 +7,7 @@
      []()[]()     
 #### 功能概述
      
-DevEco Code支持三种Agent模式，分别为Build模式、Plan模式、Goal模式。
+DevEco Code支持四种Agent模式，分别为Build模式、Plan模式、Goal模式、Ask模式。
      
 在DevEco Code对话框输入/agents，可查看当前可用的Agent模式，按Tab键可快速切换不同模式。
     
@@ -31,7 +31,7 @@ DevEco Code支持三种Agent模式，分别为Build模式、Plan模式、Goal模
      []()[]()     
 #### [h2]实现流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/U1dwSVvARlGlogivdEUUtQ/zh-cn_image_0000002779567392.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/SlMJxu9eRYmn_sjhCRR1Tw/zh-cn_image_0000002821823921.png)
     
     
      []()[]()     
@@ -61,7 +61,7 @@ DevEco Code支持三种Agent模式，分别为Build模式、Plan模式、Goal模
      []()[]()     
 #### [h2]实现流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/ubM16-CrSmyoEksxwVelWg/zh-cn_image_0000002808766971.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/1fgWSIe4RaSX9Fk4kEyzQQ/zh-cn_image_0000002793023976.png)
      
 Plan + Build模式实现流程分为三大阶段：
      
@@ -103,7 +103,7 @@ Plan + Build模式实现流程分为三大阶段：
      []()[]()     
 #### [h2]实现流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/DZzpuHEUSeap1VpXEeZL8A/zh-cn_image_0000002779407414.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/_nMt_67cQYO2xWzqMzxQUA/zh-cn_image_0000002792864016.png)
      
 Goal模式实现流程分为两大阶段：
      
@@ -111,6 +111,46 @@ Goal模式实现流程分为两大阶段：
 - 人机交互阶段：需求分析时，结合用户需求、工程目录结构、代码文件、依赖关系和技术约束等理解需求背景，主动识别需求中的模糊点，通过Question工具以交互的方式补全需求信息，确认设计方案、验收标准和任务列表等。
       
 - 自主迭代阶段：Agent自动进行代码开发、检查语法错误并修复，自动构建出包、推送到模拟器，自动验证功能的正确性，发现问题后自动修复代码，持续迭代直到完成用户的需求。
+     
+    
+    
+     []()[]()     
+#### [h2]示例
+     
+
+    
+    
+     []()[]()     
+#### Ask模式
+     
+开发者输入问题描述后，Agent直接进入问答任务阶段，自动输出整合后的回答，精准解答开发疑问和解析技术细节，为开发者提供实时技术支持。
+    
+    
+     []()[]()     
+#### [h2]约束与限制
+     
+鸿蒙电脑版DevEco Code不支持该模式。
+    
+    
+     []()[]()     
+#### [h2]实现流程
+     
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/E5Uv3NRFQ3SsA8UIAGHyFw/zh-cn_image_0000002821743919.png)
+     
+Ask模式实现流程分为两大阶段：
+     
+      
+- 意图分类阶段，开发者输入问题描述后，Agent进行意图分类，将开发者问题归入具体类别，再走对应流程。
+      
+- 分类执行阶段，基于意图分类，Agent自动进入不同流程产出最终回答。       
+        
+- 知识问答，首先根据问题检索知识库，随后基于已读内容撰写初版草稿，紧接着逐项核验草稿内容完成自检验证，最终以模板化结构输出回答。
+        
+- 工程问答，首先定位用户问题位置，随后读取或委派子代理深度检索相关信息，紧接着进行自检验证保障回答质量，最终输出回答。
+        
+- 其他问答，直接输出当前模式可完成的回答：讲解相关代码并定位修改点、检索涉及的API、给出可供其他模式执行的方案。
+       
+
      
     
     

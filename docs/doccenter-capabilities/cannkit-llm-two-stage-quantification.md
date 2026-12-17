@@ -38,15 +38,15 @@
     "layer_strategy":{
         "model.embed_tokens": {
             "type": "<class 'torch.nn.modules.sparse.Embedding'>",
-            "quant_strategy": "Quant_Embed_MinMax",
+            "quant_strategy": "Quant_Embed_MinMax"
         },
         "model.layers.0.self_attn.q_proj": {
             "type": "<class 'torch.nn.modules.linear.Linear'>",
-            "quant_strategy": "Quant_INT8-4_ECO",
+            "quant_strategy": "Quant_INT8-4_ECO"
         },
         "lm_head": {
             "type": "<class 'torch.nn.modules.linear.Linear'>",
-            "quant_strategy": "Quant_INT8-4_ECO",
+            "quant_strategy": "Quant_INT8-4_ECO"
         }
     }
 }

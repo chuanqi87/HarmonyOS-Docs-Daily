@@ -7,7 +7,7 @@
      []()[]()     
 #### 概述
      
-OH_UsbManager是HarmonyOS提供的USB设备管理C接口模块，支持开发者在C/C++层完成USB Host侧的设备枚举、权限管理、设备连接和底层通信等操作。该接口与ArkTS层的@ohos.usbManager接口功能对应，适用于需要使用C/C++进行原生USB设备管理的开发场景。
+OH_UsbManager是HarmonyOS提供的USB设备管理C接口模块，从API版本26开始支持，支持开发者在C/C++层完成USB Host侧的设备枚举、权限管理、设备连接和底层通信等操作。该接口与ArkTS层的@ohos.usbManager接口功能对应，适用于需要使用C/C++进行原生USB设备管理的开发场景。
      
 系统能力：SystemCapability.USB.USBManager
     
@@ -77,7 +77,7 @@ USB服务系统包含USB API、USB Service、USB HAL三层架构。
      
 图1 USB服务运作机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/qi16Dqw8SbGxn3svVYHsnQ/zh-cn_image_0000002793037436.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/iX3m0VLaRWGy6VYz27rNvg/zh-cn_image_0000002834385535.png)
      
       
 - USB API层：提供USB基础API，包含查询USB设备列表、权限控制、设备连接等接口。OH_UsbManager C接口属于该层，通过libohusb_manager.so动态链接库提供。
@@ -109,7 +109,7 @@ HDC配置
      
 HDC（HarmonyOS Device Connector）是为开发人员提供的用于调试的命令行工具，通过该工具可以在Windows/Linux/Mac系统上与真实设备或者模拟器进行交互，详细参考[HDC配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hdc)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/8SkZig4qSLW_MJVxwybD1w/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/2fEKZ38ITLOs9WgwYR4bKQ/caution_3.0-zh-cn.png)       
        
 "配置环境变量hdc_server_port"和"全局环境变量"为必须操作。
       
@@ -397,7 +397,7 @@ if (code != OH_USBMANAGER_SUCCESS) {
 - select/poll监听：通过文件描述符监听设备数据到达事件，实现异步通知。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/50k6P9vKQNWrOsYgBHCo1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/C1Jnv-ANRiewKNPJpwZtZw/note_3.0-zh-cn.png)       
        
 底层通信的具体ioctl命令和数据格式取决于USB设备协议和内核驱动实现，开发者需参考相关USB协议规范。
       
@@ -437,7 +437,7 @@ if (code != OH_USBMANAGER_SUCCESS) {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/-MsMuY12TG6pw-ENqiN0pw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/SLyG60IEQVmK-LSkhuEkUw/note_3.0-zh-cn.png)       
        
 完整示例代码请参考[USBManager C API Sample](https://gitcode.com/openharmony/applications_app_samples/blob/master/code/DocsSample/USB/USBManagerCApiSample/entry/src/main/cpp/napi_init.cpp)。
       

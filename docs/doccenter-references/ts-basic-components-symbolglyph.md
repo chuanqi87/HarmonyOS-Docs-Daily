@@ -6,7 +6,7 @@
 
 SymbolGlyph组件用于显示系统预置的图标小符号，支持设置颜色、大小、粗细、渲染策略、动效策略等样式属性，适用于需要在应用中展示系统图标的场景，如导航栏图标、按钮图标、状态指示图标等。相比使用图片资源，SymbolGlyph具有体积小、可动态着色、支持动效等优势。相关资源可参考[系统图标](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/system-icons-0000001929854962)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/vgov_IeQT7CQc5dQaEEmqw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4U-fQW7ISu6MdwwakGl7hw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -47,7 +47,7 @@ SymbolGlyph(value?: Resource)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/KXKhVA4_QiKMJeHk03S0zQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/RM1uABV4T_66cpHH8Vxrlg/note_3.0-zh-cn.png) 
  
  $r('sys.symbol.ohos_wifi')中引用的资源为系统预置，SymbolGlyph仅支持系统预置的symbol资源名，引用非symbol资源将显示异常。
   
@@ -67,7 +67,7 @@ fontColor(value: Array<ResourceColor>)
  
 设置SymbolGlyph组件字体颜色。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/wEzkBHmmRWyZG0UQTiTL6Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/904Eie7oTYm-i6F-jJ9gfg/note_3.0-zh-cn.png) 
  
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -103,7 +103,7 @@ fontColor(value: Array<ResourceColor | ColorMetrics> | undefined)
  
 设置SymbolGlyph组件的字体颜色，相比[fontColor](#fontcolor)接口，本接口支持传入[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-graphics#colormetrics12)类型参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Z1IowM1wRPSjEMH4NFfcsg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/IEb06tqoQZ6MkXwD1akVhA/note_3.0-zh-cn.png) 
  
 该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -141,7 +141,7 @@ fontSize(value: number | string | Resource)
  
 组件的图标显示大小由fontSize控制，设置width或height后，其他通用属性仅对组件的占位大小生效。未通过该接口设置时，默认字体大小为16fp。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ewu6dga4SfOW3xwiGkh6Lg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/McW-g_GqQ0u-p5hvPHb6tA/note_3.0-zh-cn.png) 
  
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -181,7 +181,7 @@ fontWeight(value: number | FontWeight | string)
  
 sys.symbol.ohos_lungs图标不支持设置fontWeight。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/yr27-D_PRYmVDk-6uGbyQw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/rXECxOLkT3y8RiXnaweatg/note_3.0-zh-cn.png) 
  
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -253,7 +253,7 @@ renderingStrategy(value: SymbolRenderingStrategy)
  
 设置SymbolGlyph组件渲染策略。未通过该接口设置时，默认渲染策略为SymbolRenderingStrategy.SINGLE。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/b1kIz_4FR2yFYVm6BRFE4w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/cm_gytKuThGimAn0sLISmA/note_3.0-zh-cn.png) 
  
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -277,7 +277,7 @@ renderingStrategy(value: SymbolRenderingStrategy)
  
 不同渲染策略效果可参考以下示意图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/DYvMjq3FQxemjcGabBKGrg/zh-cn_image_0000002792879084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/StRtpLtsTBiEdjQfq2DIZQ/zh-cn_image_0000002805987476.png)
  
   
 []()[]()
@@ -287,7 +287,7 @@ effectStrategy(value: SymbolEffectStrategy)
  
 设置SymbolGlyph组件动效策略。未通过该接口设置时，默认动效策略为SymbolEffectStrategy.NONE。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/1aURjmK4R6WU0tj3mkCjmw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/p_dQvG4DTt66Kj4DXn96KA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -329,7 +329,7 @@ symbolEffect(symbolEffect: SymbolEffect, isActive?: boolean)
  
 设置SymbolGlyph组件动效策略及播放状态。未通过该接口设置时，默认动效为SymbolEffect对象，默认播放状态为false。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/4LuxeBO_SQudMtIJ44UzTQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/dEdQ1ZqwRvaJCDeQwBr6fw/note_3.0-zh-cn.png) 
  
 动效属性，仅支持使用effectStrategy属性或单个symbolEffect属性，不支持多种动效属性混合使用。
   
@@ -387,7 +387,7 @@ SymbolGlyph组件动效播放触发器，在数值变更时触发动效。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/OthMSHl7TneFmuy0G1CRMw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/2g54x8vbRqGefSGptxIe7g/note_3.0-zh-cn.png) 
  
  动效属性，仅支持使用effectStrategy属性或单个symbolEffect属性，不支持多种动效属性混合使用。
   
@@ -1204,7 +1204,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/OzQ6R24TRF6MxQwEBCe3HQ/zh-cn_image_0000002792879086.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/5OeavKd2TS2nRs7sOtQ6nA/zh-cn_image_0000002805987478.gif)
  
   
 []()[]()
@@ -1310,7 +1310,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/_XXzKNveTniYo5Dzc0MEWQ/zh-cn_image_0000002821838995.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/-L6Be0z6RAeNlQeypHKExg/zh-cn_image_0000002834467167.gif)
  
   
 []()[]()
@@ -1452,7 +1452,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/LoP8yYVtS5S3asa0ImPZgg/zh-cn_image_0000002821758991.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/rkcbwit5TEuqBSL7Si40BA/zh-cn_image_0000002806147412.jpeg)
  
   
 []()[]()
@@ -1505,7 +1505,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/QBfjBVtwT_SdrtWNq-0R5g/zh-cn_image_0000002793039062.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/b5E3XzDVTLSAYMs9k53HxQ/zh-cn_image_0000002834387169.jpeg)
  
   
 []()[]()
@@ -1571,4 +1571,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/0aloNMJYSSyhKmsE2u6-Qw/zh-cn_image_0000002792879088.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/IFJuENqrTFO28hiknigfBQ/zh-cn_image_0000002805987480.png)

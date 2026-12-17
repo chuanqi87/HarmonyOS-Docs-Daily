@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0022)
 
 []()[]()  
-# Tabs组件常见问题
+# Tabs组件功能实现与问题排查
  
 
 Q：在使用Tabs组件构建页面时，如何实现沉浸式效果？
@@ -122,12 +122,6 @@ struct BackgroundPage {
 ```
  
 
- 
-参考图如下所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/VpCWIZTMQwu2devCdoXXiw/zh-cn_image_0000002801204549.png)
- 
-
 - 方案二：安全区域拓展实现沉浸式。
 []()[]()Tabs的expandSafeArea属性具有默认值，默认对底部导航条实现沉浸式效果，本文设置expandSafeArea属性为expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.TOP, SafeAreaEdge.BOTTOM])，将组件的安全区域延伸至状态栏和导航条区域，同时保持子组件在安全区内布局，对子组件TabContent设置expandSafeArea时，可实现对指定页签内容实现沉浸式。代码如下：
  
@@ -179,12 +173,6 @@ struct ExpandPage {
   }
 }
 ```
- 
-
- 
-参考图如下所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/za2OO5YSTYOyWone7FLiHQ/zh-cn_image_0000002771924890.png)
  
 
 - 方案三：设置页面沉浸。
@@ -306,12 +294,6 @@ export default class EntryAbility extends UIAbility {
  
 
  
-参考图如下所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/JMaqcHl0S2CSGtjsAg8WHA/zh-cn_image_0000002771925790.png)
- 
-
- 
 
 - 方案四：设置窗口沉浸。
 []()[]()调用aboutToAppear，在执行build()函数前，设置主窗为沉浸式布局，可实现对整个应用实现沉浸式效果。代码如下：
@@ -384,13 +366,7 @@ struct WindowPage {
 }
 ```
  
-
- 
 避让操作与方案三类似，不再赘述。
- 
-参考图如下所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/V6L-tZ3QSweM7MSCmTexFw/zh-cn_image_0000002801085839.png)
  
 
  
@@ -1035,3 +1011,274 @@ struct SwiperExample {
   }
 }
 ```
+ 
+
+ 
+Q：在实际开发过程中，切换Tabs时通常会涉及内容视图的数据刷新，如何实现Tabs每次切换时，目标TabContent页面都请求数据刷新页面？
+ 
+A：使用emitter发送切换信息，TabContent接收到消息后执行请求数据、刷新页面等操作。
+ 
+
+- 在Tabs组件的onAnimationStart回调中，通过全局事件发射器emitter.emit发送页签切换事件。
+
+- 在TabContent子组件通过emitter.on订阅事件，接收到事件时执行请求数据、刷新页面等操作。
+
+ 
+TabEmitterPage.ets代码如下：
+ 
+```ts
+import { emitter } from '@kit.BasicServicesKit';
+
+@Entry
+@Component
+struct TabEmitterPage {
+  fontColor: string = '#182431';
+  selectedFontColor: string = '#007DFF';
+  @State selectedIndex: number = 0;
+
+  @Builder
+  tabBuilder(index: number) {
+    Column() {
+      Text(`Tab${index + 1}`)
+        .fontColor(this.selectedIndex === index ? this.selectedFontColor : this.fontColor)
+        .fontSize(20)
+        .fontWeight(500);
+    }.width('100%');
+  }
+
+  refreshTabContent(index: number) {
+    if (index === 0) {
+      // 事件携带的数据
+      let eventData: emitter.EventData = {
+        data: {}
+      };
+      // 通过emitter.emit('refreshTableOne')发送指定的事件
+      emitter.emit('refreshTableOne', eventData);
+    } else if (index === 1) {
+      // 事件携带的数据
+      let eventData: emitter.EventData = {
+        data: {}
+      };
+      // 通过emitter.emit('refreshTableTwo')发送指定的事件
+      emitter.emit('refreshTableTwo', eventData);
+    }
+  }
+
+  build() {
+    Tabs({ barPosition: BarPosition.End }) {
+      TabContent() {
+        Column() {
+          EmitterContentOne();
+        }.height('100%').width('100%')
+        .justifyContent(FlexAlign.Center);
+      }.tabBar(this.tabBuilder(0));
+
+      TabContent() {
+        Column() {
+          EmitterContentTwo();
+        }.height('100%').width('100%')
+        .justifyContent(FlexAlign.Center);
+      }.tabBar(this.tabBuilder(1));
+    }
+    .barHeight(56)
+    .onAnimationStart((index: number, targetIndex: number) => {
+      if (index === targetIndex) {
+        return;
+      }
+      this.selectedIndex = targetIndex; // selectedIndex控制自定义TabBar内Text颜色切换
+      this.refreshTabContent(targetIndex); // 在切换动画启动时发送刷新事件
+    }).width('100%').height('100%');
+  }
+}
+
+@Component
+struct EmitterContentOne {
+  @State counter: number = 0;
+
+  aboutToAppear(): void {
+    // Tabs子组件通过emitter.on持续订阅该事件去刷新数据
+    emitter.on('refreshTableOne', () => {
+      this.counter += 1;
+    });
+  }
+
+  aboutToDisappear(): void {
+    emitter.off('refreshTableOne');
+  }
+
+  build() {
+    Text(`切换Tabs刷新数据${this.counter}`);
+  }
+}
+
+@Component
+struct EmitterContentTwo {
+  @State text: string = 'A';
+
+  aboutToAppear(): void {
+    // Tabs子组件通过emitter.on持续订阅该事件去刷新数据
+    emitter.on('refreshTableTwo', () => {
+      this.text += 'A';
+    });
+  }
+
+  aboutToDisappear(): void {
+    emitter.off('refreshTableTwo');
+  }
+
+  build() {
+    Text(`切换Tabs刷新数据${this.text}`);
+  }
+}
+```
+ 
+Tabs通过@Provider向TabContent子组件的@Consumer传递页签切换信息，TabContent监听页签切换信息并执行请求数据、刷新页面等操作。
+ 
+
+- 在Tabs组件中，使用@Provide('refreshNumber')将当前切换的页签索引作为共享状态进行发布。在onAnimationStart回调中更新该状态值，实现状态同步。
+
+- TabContent子组件通过@Consume('refreshNumber')获取该共享状态，并通过[@Watch](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-watch)监听refreshNumber的变化，当refreshNumber与自身对应的页签索引一致时，执行请求数据、刷新页面等操作。
+
+ 
+ConsumerPage.ets代码如下：
+ 
+```ts
+@Entry
+@Component
+struct ConsumerPage {
+  fontColor: string = '#182431';
+  selectedFontColor: string = '#007DFF';
+  @Provide('refreshNumber') refreshNumber: number = 0; // 记录要刷新的子页
+  @State selectedIndex: number = 0;
+
+  @Builder
+  tabBuilder(index: number) {
+    Column() {
+      Text(`Tab${index + 1}`)
+        .fontColor(this.selectedIndex === index ? this.selectedFontColor : this.fontColor)
+        .fontSize(20)
+        .fontWeight(500);
+    }.width('100%');
+  }
+
+  build() {
+    Tabs({ barPosition: BarPosition.End }) {
+      TabContent() {
+        Column() {
+          ConsumerContentOne({ index: 0 });
+        }.height('100%').width('100%')
+        .justifyContent(FlexAlign.Center);
+      }.tabBar(this.tabBuilder(0));
+
+      TabContent() {
+        Column() {
+          ConsumerContentTwo({ index: 1 });
+        }.height('100%').width('100%')
+        .justifyContent(FlexAlign.Center);
+      }.tabBar(this.tabBuilder(1));
+    }
+    .barHeight(56)
+    .onAnimationStart((index: number, targetIndex: number) => {
+      if (index === targetIndex) {
+        console.info(`onAnimationStart ${index} ${targetIndex}`);
+        return;
+      }
+      this.selectedIndex = targetIndex; // selectedIndex控制自定义TabBar内Text颜色切换
+      this.refreshNumber = targetIndex; // 更新目标页签，触发刷新
+    })
+    .width('100%')
+    .height('100%');
+  }
+}
+
+@Component
+struct ConsumerContentOne {
+  index: number = 0; // 记录当前子页的页签序号
+  @State counter: number = 0;
+  @Consume('refreshNumber') @Watch('refresh') refreshNumber: number;
+
+  refresh() {
+    // 目标页签是当前子页
+    if (this.index === this.refreshNumber) {
+      // 在此进行网络请求
+      this.counter += 1; // 刷新数据
+    }
+  }
+
+  build() {
+    Text(`切换Tabs刷新数据${this.counter}`);
+  }
+}
+
+@Component
+struct ConsumerContentTwo {
+  index: number = 0; // 记录当前子页的页签序号
+  @State text: string = 'A';
+  @Consume('refreshNumber') @Watch('refresh') refreshNumber: number;
+
+  refresh() {
+    // 目标页签是当前子页
+    if (this.index === this.refreshNumber) {
+      // 在此进行网络请求
+      this.text += 'A'; // 刷新数据
+    }
+  }
+
+  build() {
+    Text(`切换Tabs刷新数据${this.text}`);
+  }
+}
+```
+ 
+Q：如何实现TabContent仅在首次显示时请求数据并刷新页面，后续切换回该TabContent时不再重复请求？
+ 
+A：
+ 
+
+- 方案一：在场景一的方案一基础上，在TabContent子组件添加一个是否已请求数据的标识。在首次请求并完成数据加载后，将该标识设置为false，后续切换时不触发请求。
+
+- 方案二：在场景一的方案一基础上，在TabContent子组件添加一个是否已请求数据的标识。在首次请求并完成数据加载后，将该标识设置为false，以避免后续切换时重复请求。
+[]()[]()示例如下：对ConsumerPage.ets中的ConsumerContentTwo组件做如下修改后，则该子组件只会刷新一次。
+ 
+```ts
+@Component
+export struct ConsumerContentTwo {
+  enableFresh: boolean = true;
+  index: number = 0; // 记录当前子页的页签序号
+  @State text: string = 'A';
+  @Consume('refreshNumber') @Watch('refresh') refreshNumber: number;
+
+  refresh() {
+    // 目标页签是当前子页
+    if (this.enableFresh && this.index === this.refreshNumber) {
+      // 在此进行网络请求
+      this.text += 'A'; // 刷新数据
+      this.enableFresh = false;
+    }
+  }
+
+  build() {
+    Text(`切换Tabs刷新数据${this.text}`);
+  }
+}
+```
+ 
+
+- 方案三：将数据请求操作放在TabContent子组件的[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)生命周期中，此回调只会执行一次。
+
+ 
+Q：Tab中其嵌套Web页面，在Web页面的onPageShow添加页面刷新不生效？
+ 
+A：在TabContent里面的子组件不会回调onPageShow方法，参考上述方案刷新TabContent子页。
+ 
+Q：为什么数据在页签切换时没有立即更新，在切换完成后页面才刷新数据？
+ 
+A：Tabs的onChange事件是在页面切换之后才开始执行的，所以会出现数据未及时的情况。可以将刷新的逻辑放在[onAnimationStart](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#onanimationstart11)或[onSelected](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#onselected18)中执行。
+ 
+Q：数据dataSource已经改变了，但是页面没有刷新？
+ 
+A：根据dataSource所使用的装饰器，查看官网文档中此装饰器对应限制条件。并按[状态变量改变不触发组件刷新问题常用定位方法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/troubleshooting-state-manage)进行排查。
+ 
+Q：为什么TabContent切换时，布局会变动，页面内容闪烁？
+ 
+A：在设置根组件的justifyContent属性时，使用了和页签索引绑定的@State状态变量，所以页签切换时，TabContent会重绘。

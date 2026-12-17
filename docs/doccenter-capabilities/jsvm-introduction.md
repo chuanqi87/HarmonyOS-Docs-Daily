@@ -17,7 +17,7 @@ HarmonyOS JSVM-API是并发不安全接口，开发者需保障JSVM-API的并发
  
 本文中如无特别说明，后续均使用JSVM-API指代HarmonyOS JSVM-API能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/8nmnlalJSEa8eQkUmRacJA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/VR327FohQQKKpesuWR2n7g/caution_3.0-zh-cn.png) 
  
 JSVM-API仅支持JS与C/C++的交互，如果需要实现ArkTS与C/C++的交互，请参考[Node-API简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-introduction)。
   
@@ -31,7 +31,7 @@ JSVM-API仅支持JS与C/C++的交互，如果需要实现ArkTS与C/C++的交互�
  
   
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/w16mBQNFRQu6WlTf0Gny9w/zh-cn_image_0000002792878522.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/9nvy5Os3Qf-GKUCek3nEpA/zh-cn_image_0000002805986922.png)
  
 
 - 
@@ -97,7 +97,7 @@ Standard JS Engine：标准JS引擎。
 
 图2 JSVM-API的关键交互流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/RnJGgohvTWiEmVIyEWG0mA/zh-cn_image_0000002821838429.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/1DSJSVR5SfendA3-cN1NDg/zh-cn_image_0000002834466605.png)
  
 JSVM-API与Native模块之间的交互流程主要分为以下两步：
  

@@ -12,7 +12,7 @@
     
 当开发带有文本编辑框的应用（需要与输入法交互）或系统应用（需要管理输入法）时使用本模块。典型场景包括：应用中编辑框获取焦点时绑定输入法并显示键盘、编辑框失去焦点时解绑输入法并隐藏键盘、系统设置应用中切换和配置输入法等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/rxq1S69_S1K1IATblCUV8w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/EkPApoGJRLu8GK0sa1Sm5A/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -131,7 +131,7 @@ setting.getInputMethods(true);  // 获取已启用输入法列表
 inputMethod.switchInputMethod(targetProperty);  // 切换到目标输入法
 ```
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/_4awGNzfSNCkCA8iY0FkHA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/kSAJ9I2mTL-qbhNrUndKmw/note_3.0-zh-cn.png)      
       
 订阅输入法操作事件（如insertText、deleteLeft等）应在attach之前完成，避免事件遗漏。attach是编辑框应用使用输入法能力的前提，必须先绑定才能进行后续操作。
      
@@ -464,14 +464,6 @@ switchInputMethod(target: InputMethodProperty, callback: AsyncCallback<boolean>)
 - API版本11+：N/A
      
      
-需要权限：
-     
-      
-- API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-      
-- API版本11+：N/A
-     
-     
 系统能力： SystemCapability.MiscServices.InputMethodFramework
      
 参数：
@@ -529,7 +521,7 @@ inputMethod.switchInputMethod(currentIme, (err: BusinessError, result: boolean) 
 });
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/un43d4h5SsW89NwDc7nlBA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Ib7Np5VlRKqcDzwV9oYoFQ/note_3.0-zh-cn.png)       
        
 在 API11 中 201 Permission verification failed. The application does not have the permission required to call the API. 这个错误码被移除。
       
@@ -548,14 +540,6 @@ switchInputMethod(target: InputMethodProperty): Promise<boolean>
 使用场景：当前输入法应用需要切换到另一个输入法时使用。
      
 使用后效果：成功时系统将当前输入法切换为目标输入法；失败时当前输入法不变。
-     
-需要权限：
-     
-      
-- API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-      
-- API版本11+：N/A
-     
      
 需要权限：
      
@@ -628,7 +612,7 @@ inputMethod.switchInputMethod(currentIme).then((result: boolean) => {
 });
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/-0gD5E6NQVOVmzMAbNUyUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/6cyju8PKQAOc80ws7UNKlw/note_3.0-zh-cn.png)       
        
 在 API11 中 201 Permission verification failed. The application does not have the permission required to call the API. 这个错误码被移除。
       
@@ -673,14 +657,6 @@ let currentIme: inputMethod.InputMethodProperty = inputMethod.getCurrentInputMet
 switchCurrentInputMethodSubtype(target: InputMethodSubtype, callback: AsyncCallback<boolean>): void
      
 切换当前输入法的子类型。使用callback异步回调。
-     
-需要权限：
-     
-      
-- API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-      
-- API版本11+：N/A
-     
      
 需要权限：
      
@@ -752,7 +728,7 @@ inputMethod.switchCurrentInputMethodSubtype({
 });
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/trqtQPfiQWyAgsZJ6ifH7A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/WH8CJayNRdufSefP2aypCA/note_3.0-zh-cn.png)       
        
 在 API11 中 201 Permission verification failed. The application does not have the permission required to call the API. 这个错误码被移除。
       
@@ -765,14 +741,6 @@ inputMethod.switchCurrentInputMethodSubtype({
 switchCurrentInputMethodSubtype(target: InputMethodSubtype): Promise<boolean>
      
 切换当前输入法的子类型。使用promise异步回调。
-     
-需要权限：
-     
-      
-- API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-      
-- API版本11+：N/A
-     
      
 需要权限：
      
@@ -850,7 +818,7 @@ inputMethod.switchCurrentInputMethodSubtype({
 });
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/cXtk1WAuRICcH8Y5Kp9pXQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/xWAKgnIqT0qB6OHJ7JR7SQ/note_3.0-zh-cn.png)       
        
 在 API11 中 201 Permission verification failed. The application does not have the permission required to call the API. 这个错误码被移除。
       
@@ -891,14 +859,6 @@ let currentImeSubType: InputMethodSubtype = inputMethod.getCurrentInputMethodSub
 switchCurrentInputMethodAndSubtype(inputMethodProperty: InputMethodProperty, inputMethodSubtype: InputMethodSubtype, callback: AsyncCallback<boolean>): void
      
 切换至指定输入法的指定子类型，适用于跨输入法切换子类型。使用callback异步回调。
-     
-需要权限：
-     
-      
-- API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-      
-- API版本11+：N/A
-     
      
 需要权限：
      
@@ -963,7 +923,7 @@ inputMethod.switchCurrentInputMethodAndSubtype(currentIme, imSubType, (err: Busi
 });
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/zot0C1DzTbuJ-jCvYx0W0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/MU1Ei1pqQXKFvFX7bk3lkg/note_3.0-zh-cn.png)       
        
 在 API11 中 201 Permission verification failed. The application does not have the permission required to call the API. 这个错误码被移除。
       
@@ -976,14 +936,6 @@ inputMethod.switchCurrentInputMethodAndSubtype(currentIme, imSubType, (err: Busi
 switchCurrentInputMethodAndSubtype(inputMethodProperty: InputMethodProperty, inputMethodSubtype: InputMethodSubtype): Promise<boolean>
      
 切换至指定输入法的指定子类型，适用于跨输入法切换子类型。使用promise异步回调。
-     
-需要权限：
-     
-      
-- API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-      
-- API版本11+：N/A
-     
      
 需要权限：
      
@@ -1054,7 +1006,7 @@ inputMethod.switchCurrentInputMethodAndSubtype(currentIme, imSubType).then((resu
 });
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/-fEkTxJMT4iiKnBYi62ZTg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/5GblBaSdRjSWjqNAS7rv_Q/note_3.0-zh-cn.png)       
        
 在 API11 中 201 Permission verification failed. The application does not have the permission required to call the API. 这个错误码被移除。
       
@@ -1068,7 +1020,7 @@ getInputMethodController(): InputMethodController
      
 获取客户端实例[InputMethodController](#inputmethodcontroller)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Mo15k24kSdKhlnPUGDCJAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/2GPIEvtTSnGO7sUFHnAoyw/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[getController](#inputmethodgetcontroller9)替代。
       
@@ -1100,7 +1052,7 @@ getInputMethodSetting(): InputMethodSetting
      
 获取客户端设置实例[InputMethodSetting](#inputmethodsetting8)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/_wGzYoLdQ4mnL5kXpzFu0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/RzUfUa_lTu22qKb0yGRF_A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getSetting](#inputmethodgetsetting9)替代。
       
@@ -1774,7 +1726,7 @@ NONE。
      
 自定义通信对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/G4Y2YM28SdqHwdGsjLfF7A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/F4PncJLmSjmRH2F1DSeJeQ/note_3.0-zh-cn.png)       
        
 开发者可通过注册此对象来接收输入法应用发送的自定义通信数据，接收到自定义通信数据时会触发此对象中[onMessage](#onmessage15)回调函数。
        
@@ -1792,7 +1744,7 @@ onMessage(msgId: string, msgParam?: ArrayBuffer): void
      
 接收输入法应用发送的自定义数据回调函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/vOnbVcxjSqy2nDed8JpTBg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/YvDv0rBES26AH-5XI5HGPQ/note_3.0-zh-cn.png)       
        
 当已注册的MessageHandler接收到来自输入法应用发送的自定义通信数据时，会触发该回调函数。
        
@@ -1838,7 +1790,7 @@ onTerminated(): void
      
 监听对象终止回调函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/tp6fKU_tQkS7E78sWHLOqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/GiqHjE4NRVanO10jUMG8DA/note_3.0-zh-cn.png)       
        
 当应用注册新的MessageHandler对象时，会触发上一个已注册MessageHandler对象的OnTerminated回调函数。
        
@@ -1966,7 +1918,7 @@ InputMethodController是输入法客户端控制器，面向前台应用提供�
      
 典型调用序列：getController() → attach() → showTextInput()/hideTextInput() → detach()
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/8iwCXi5KQv21oxoo9CsaoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/pkdzcjLXQFiq3NNHEUHe2w/note_3.0-zh-cn.png)       
        
 attach和detach必须配对使用，showTextInput和hideTextInput必须配对使用，否则可能导致资源泄漏或状态不一致。
       
@@ -2000,7 +1952,7 @@ attach(showKeyboard: boolean, textConfig: TextConfig, callback: AsyncCallback<vo
 - 选取原则：API version 23+的Stage模型应用优先使用attachWithUIContext，以获得更完整的绑定选项支持。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/DeBAYow3Qw22_n8SeTrnpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/xge3b8tiRx2UHq4dWUkEIw/note_3.0-zh-cn.png)       
        
 需要先调用此接口，完成自绘控件与输入法的绑定，才能使用以下功能：显示/隐藏键盘、更新光标信息、更改编辑框选中范围、保存配置信息、监听处理由输入法应用发送的信息或命令等。
        
@@ -2073,7 +2025,7 @@ attach(showKeyboard: boolean, textConfig: TextConfig): Promise<void>
      
 自绘控件绑定输入法。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/BSuArm_6TF62GoQMJEgq-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/RZyRzeVNRwa3mKWiMk8bfA/note_3.0-zh-cn.png)       
        
 需要先调用此接口，完成自绘控件与输入法的绑定，才能使用以下功能：显示/隐藏键盘、更新光标信息、更改编辑框选中范围、保存配置信息、监听处理由输入法应用发送的信息或命令等。
        
@@ -2152,7 +2104,7 @@ attach(showKeyboard: boolean, textConfig: TextConfig, requestKeyboardReason: Req
      
 自绘控件绑定输入法。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/dJz-05PjTEySTmjaOPYNSA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/rZ0uMYFLQaSemfUoz7yIEA/note_3.0-zh-cn.png)       
        
 需要先调用此接口，完成自绘控件与输入法的绑定，才能使用以下功能：显示/隐藏键盘、更新光标信息、更改编辑框选中范围、保存配置信息、监听处理由输入法应用发送的信息或命令等。
        
@@ -2235,7 +2187,7 @@ attachWithUIContext(uiContext: UIContext, textConfig: TextConfig, attachOptions?
      
 自绘控件绑定输入法。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/sKDAuOHlSW-AtZWuMHnmPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/RKDCoT_sT4uxnKP-Q1W_cA/note_3.0-zh-cn.png)       
        
 需要先调用此接口，完成自绘控件与输入法的绑定，才能使用以下功能：显示/隐藏键盘、更新光标信息、更改编辑框选中范围、保存配置信息、监听处理由输入法应用发送的信息或命令等。
       
@@ -2311,7 +2263,7 @@ discardTypingText(): Promise<void>
      
 编辑框应用发送“清空正在输入的文字”命令到输入法。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Pm21P9FOTxeQsYIme2a3Lg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/7VRZZvVNSUS9nCrRJWiorQ/note_3.0-zh-cn.png)       
        
 当编辑框应用与输入法绑定成功后，才可调用该接口实现此功能。
       
@@ -2385,7 +2337,7 @@ showTextInput(callback: AsyncCallback<void>): void
 - 选取原则：自绘控件优先使用showTextInput；系统应用且有特殊需求时使用showSoftKeyboard。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/EOnwCTxkQr6pvDyYbe_2sQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/sWi0RG98TXeP3bCXMYJPsg/note_3.0-zh-cn.png)       
        
 编辑框与输入法绑定成功后，可调用该接口拉起软键盘，进入文本编辑状态。
       
@@ -2441,7 +2393,7 @@ showTextInput(): Promise<void>
      
 进入文本编辑状态。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/KuHbMuLqQzq9afkNdGroAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/-UIlm4umSCWuVOmiY86t4A/note_3.0-zh-cn.png)       
        
 编辑框与输入法绑定成功后，可调用该接口拉起软键盘，进入文本编辑状态。
       
@@ -2495,7 +2447,7 @@ showTextInput(requestKeyboardReason: RequestKeyboardReason): Promise<void>
      
 进入文本编辑状态。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/u2T5hUG4TSahCL8qjLdBoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/z_2l5PJpTqu0b3WqL1i1Jg/note_3.0-zh-cn.png)       
        
 编辑框与输入法绑定成功后，可调用该接口拉起软键盘，进入文本编辑状态。
       
@@ -2581,7 +2533,7 @@ hideTextInput(callback: AsyncCallback<void>): void
 - 选取原则：自绘控件优先使用hideTextInput；系统应用且有特殊需求时使用hideSoftKeyboard。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ltWjR9xaS326tavErqmxgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/UbZ6rdy-SbCsFRv6Th-6Ng/note_3.0-zh-cn.png)       
        
 调用接口时，若软键盘处于显示状态，调用接口后软键盘会被隐藏。
        
@@ -2639,7 +2591,7 @@ hideTextInput(): Promise<void>
      
 退出文本编辑状态。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/KEShQSOqTx-B5_Zsol_PbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/q9G4HzS6RpaubquDude2jA/note_3.0-zh-cn.png)       
        
 调用接口时，若软键盘处于显示状态，调用接口后软键盘会被隐藏。
        
@@ -2805,7 +2757,7 @@ setCallingWindow(windowId: number, callback: AsyncCallback<void>): void
      
 设置要避让软键盘的窗口。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/1t_cEKExSlOqXaxBKPVahg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/w-m81mGWSJqnW25Z-AhBow/note_3.0-zh-cn.png)       
        
 编辑框与输入法绑定成功后，才可调用该接口设置避让软键盘的窗口。
        
@@ -2868,7 +2820,7 @@ setCallingWindow(windowId: number): Promise<void>
      
 设置要避让软键盘的窗口。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/teOgNqTKTmG8Ex28PZDj_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/RKFss2bBRoGKbs3BnhH5yw/note_3.0-zh-cn.png)       
        
 将绑定到输入法的应用程序所在的窗口Id传入，此窗口可以避让输入法窗口。
       
@@ -2935,7 +2887,7 @@ updateCursor(cursorInfo: CursorInfo, callback: AsyncCallback<void>): void
      
 当编辑框内的光标信息发生变化时，调用该接口使输入法感知到光标变化。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/I6kKAVqESK2hYBLwaVbCsQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ou5D8lsARgSxqtxr64BivA/note_3.0-zh-cn.png)       
        
 编辑框与输入法绑定成功后，才可调用该接口更新光标信息。
       
@@ -3001,7 +2953,7 @@ updateCursor(cursorInfo: CursorInfo): Promise<void>
      
 当编辑框内的光标信息发生变化时，调用该接口使输入法感知到光标变化。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/QXO5W2JSQCK45iGsyCnrww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/sXsJqy1OQG68fsBKLAXqxQ/note_3.0-zh-cn.png)       
        
 编辑框与输入法绑定成功后，才可调用该接口更新光标信息。
       
@@ -3073,7 +3025,7 @@ changeSelection(text: string, start: number, end: number, callback: AsyncCallbac
      
 当编辑框内被选中的文本信息内容或文本范围发生变化时，可调用该接口更新文本信息，使输入法应用感知到变化。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/NHnm9R0xQQOqVbSGo71Zfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/XNKUmQj-Tr-DBH5IQ51Ohg/note_3.0-zh-cn.png)       
        
 编辑框与输入法绑定成功后，才可调用该接口更新文本选区信息。
       
@@ -3137,7 +3089,7 @@ changeSelection(text: string, start: number, end: number): Promise<void>
      
 当编辑框内被选中的文本信息内容或文本范围发生变化时，可调用该接口更新文本信息，使输入法应用感知到变化。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/5FxiU5GORAqTmDDZ5HF-JQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/ssnJ2sFOThi4k1dpxjz5OQ/note_3.0-zh-cn.png)       
        
 编辑框与输入法绑定成功后，才可调用该接口更新文本选区信息。
       
@@ -3262,7 +3214,7 @@ updateAttribute(attribute: InputAttribute): Promise<void>
      
 更新编辑框属性信息。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Br43dSwoQWGj8f2dQzPmCw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/4Q8YQKZFSlii-Adga0yUdA/note_3.0-zh-cn.png)       
        
 编辑框与输入法绑定成功后，才可调用该接口更新编辑框属性信息。
       
@@ -3339,7 +3291,7 @@ stopInputSession(callback: AsyncCallback<boolean>): void
      
 相关接口间的配合/制约关系：stopInputSession会隐藏软键盘并结束输入会话。如果使用自绘控件的attach/showTextInput/hideTextInput/detach流程，建议使用hideTextInput而非stopInputSession。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/kT9ilcXaRFSmVzbrsZX_Ng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/NR2JFGPORJabDp6pzqV2hA/note_3.0-zh-cn.png)       
        
 该接口需要编辑框与输入法绑定时才能调用，即点击编辑控件后，才可调用该接口结束输入会话。
       
@@ -3397,7 +3349,7 @@ stopInputSession(): Promise<boolean>
      
 结束输入会话。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/o2nwT9HPQHyCg_4y-oQ7ng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/pbzIFOndRHKsOaRJa27HKw/note_3.0-zh-cn.png)       
        
 该接口需要编辑框与输入法绑定时才能调用，即点击编辑控件后，才可调用该接口结束输入会话。
       
@@ -3471,7 +3423,7 @@ showSoftKeyboard(callback: AsyncCallback<void>): void
 - 选取原则：自绘控件使用showTextInput；系统应用且有权限时使用showSoftKeyboard。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/fKVCq1ZATDWkvwSIo6TeuQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/oEWNREIQShirzJ7Uorsp2A/note_3.0-zh-cn.png)       
        
 该接口需要编辑框与输入法绑定时才能调用，即点击编辑控件后，才可调用显示当前输入法的软键盘。
       
@@ -3529,7 +3481,7 @@ showSoftKeyboard(): Promise<void>
      
 显示输入法软键盘。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/XnkLVE3FSmuSU2BQ6cpyTg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/91d8aPJER_ON6jtLi8ZgNw/note_3.0-zh-cn.png)       
        
 该接口需要编辑框与输入法绑定时才能调用，即点击编辑控件后，才可调用显示当前输入法的软键盘。
       
@@ -3603,7 +3555,7 @@ hideSoftKeyboard(callback: AsyncCallback<void>): void
 - 选取原则：自绘控件使用hideTextInput；系统应用且有权限时使用hideSoftKeyboard。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/h9ShtODWTPG_AuJHoMmR9g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/S47ulDA_R-GREFCJ_jA8BQ/note_3.0-zh-cn.png)       
        
 该接口需要编辑框与输入法绑定时才能调用，即点击编辑控件后，才可调用隐藏当前输入法的软键盘。
       
@@ -3661,7 +3613,7 @@ hideSoftKeyboard(): Promise<void>
      
 隐藏输入法软键盘。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/iCdLldqwReClTGMvgOpoeg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Mk6Y2xHdQTW2WXHeikjYYA/note_3.0-zh-cn.png)       
        
 该接口需要编辑框与输入法绑定时才能调用，即点击编辑控件后，才可调用隐藏当前输入法的软键盘。
       
@@ -3717,7 +3669,7 @@ sendMessage(msgId: string, msgParam?: ArrayBuffer): Promise<void>
      
 发送自定义通信至输入法应用。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/tG8SxUauT8i2ozki1qWCsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/IV0FIQYgR_O2tXOIPwrUjQ/note_3.0-zh-cn.png)       
        
 该接口需要编辑框与输入法绑定并进入编辑状态，且输入法应用处于完整体验模式时才能调用。
        
@@ -3793,7 +3745,7 @@ recvMessage(msgHandler?: MessageHandler): void
      
 注册或取消注册MessageHandler。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/yu4iRS7eTY2nvZSmMshuZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oeChHBiDQQ-r6_VVh4PH8g/note_3.0-zh-cn.png)       
        
 [MessageHandler](#messagehandler15)对象全局唯一，多次注册仅保留最后一次注册的对象及有效性，并触发上一个已注册对象的[onTerminated](#onterminated15)回调函数。
        
@@ -3856,7 +3808,7 @@ stopInput(callback: AsyncCallback<boolean>): void
      
 结束输入会话。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/_jWaykgrTgafbd6iEk_Hag/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/NzfB54LDSLqwVUpnU-aeXw/note_3.0-zh-cn.png)       
        
 该接口需要编辑框与输入法绑定时才能调用，即点击编辑控件后，才可调用该接口结束输入会话。
        
@@ -3902,7 +3854,7 @@ stopInput(): Promise<boolean>
      
 结束输入会话。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/pEyN973mSs20pCw4KAuZAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qUNLyRm8QMmFLLEXzfAllQ/note_3.0-zh-cn.png)       
        
 该接口需要编辑框与输入法绑定时才能调用，即点击编辑控件后，才可调用该接口结束输入会话。
        
@@ -5000,7 +4952,7 @@ on(type: 'setPreviewText', callback: SetPreviewTextCallback): void
      
 订阅输入法应用操作文本预览内容的事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/dgD2MckkQe2X3_mMeyMeFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/M7vnl50kSmu6dvOwqF34-A/note_3.0-zh-cn.png)       
        
 使用预览文本功能，需在调用[attach](#attach10)前订阅此事件，并和[on('finishTextPreview')](#onfinishtextpreview17)一起订阅。
       
@@ -5114,7 +5066,7 @@ on(type: 'finishTextPreview', callback: Callback<void>): void
      
 订阅结束文本预览事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/C7ktRdQ5TwiNCAezdX3Vmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/VdaswJInSyerAiIsGEPXcQ/note_3.0-zh-cn.png)       
        
 使用预览文本功能，需在调用[attach](#attach10)前订阅此事件，并和[on('setPreviewText')](#onsetpreviewtext17)一起订阅。
       
@@ -5540,7 +5492,7 @@ getInputMethods(enable: boolean, callback: AsyncCallback<Array<InputMethodProper
      
 获取已激活/未激活的输入法应用列表。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/w3Fla689SqqMysJOFLiu_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/IWGjB4MkRd6j0i96T-DkQg/note_3.0-zh-cn.png)       
        
 已激活输入法为使能的输入法应用。默认输入法默认使能，其他输入法可被设置为使能或非使能。
        
@@ -5600,7 +5552,7 @@ getInputMethods(enable: boolean): Promise<Array<InputMethodProperty>>
      
 获取已激活/未激活的输入法应用列表。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/CVFGRPevTFGruTqCEs81xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/9G_iLWGUQ3ebEwEwpvLaeg/note_3.0-zh-cn.png)       
        
 已激活输入法为使能的输入法应用。默认输入法默认使能，其他输入法可被设置为使能或非使能。
        
@@ -5666,7 +5618,7 @@ getInputMethodsSync(enable: boolean): Array<InputMethodProperty>
      
 获取已激活/未激活的输入法应用列表。同步接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/tBL0XGyiR5Gm7HAyZKGRKg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ywOHCRW5R1iDIhczOt6j5g/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。
        
@@ -5822,7 +5774,7 @@ getAllInputMethodsSync(): Array<InputMethodProperty>
      
 获取所有输入法应用列表。同步接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/BQ7nB0zhSOymxRpDpKMNDw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/0OKeWFe7SxSXqochb2s-bA/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。
       
@@ -5868,7 +5820,7 @@ showOptionalInputMethods(callback: AsyncCallback<boolean>): void
      
 显示输入法选择对话框。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/qa8ftTzWRiSwQBB9oQ8TfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/93ziP12gS62SSCD932X0Pw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 18开始废弃，建议使用[InputMethodListDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodlist#inputmethodlistdialog)替代。
       
@@ -5924,7 +5876,7 @@ showOptionalInputMethods(): Promise<boolean>
      
 显示输入法选择对话框。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/kSHt8tacR2OO4XTqltbfzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/N4XkQs_HT66Bv0jbIq_ktA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 18开始废弃，建议使用[InputMethodListDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodlist#inputmethodlistdialog)替代。
       
@@ -5978,7 +5930,7 @@ listInputMethod(callback: AsyncCallback<Array<InputMethodProperty>>): void
      
 查询已安装的输入法列表。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/oXplzD9JQi2w4oy_VP2Dqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/kwKSljDuS3-z5MmKtSRFdA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getInputMethods](#getinputmethods9)替代。
       
@@ -6018,7 +5970,7 @@ listInputMethod(): Promise<Array<InputMethodProperty>>
      
 查询已安装的输入法列表。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/_hmReCFXQwmMf1Mlf7aN_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vzZJqklBQXCPC4-g--66ug/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getInputMethods](#getinputmethods9-1)替代。
       
@@ -6056,7 +6008,7 @@ displayOptionalInputMethod(callback: AsyncCallback<void>): void
      
 显示输入法选择对话框。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/5rBpcIC0TTGCHrnYJDflRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Pp7OoeWKRjCv0QrJJ3KdUQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[InputMethodListDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodlist#inputmethodlistdialog)替代。
       
@@ -6096,7 +6048,7 @@ displayOptionalInputMethod(): Promise<void>
      
 显示输入法选择对话框。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/FwPQqqSJQY6b7iUNu11a0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/gQl76gIQRk29gkE4LLNuXg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[InputMethodListDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodlist#inputmethodlistdialog)替代。
       

@@ -30,9 +30,9 @@
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/juO04xu5RBGLzQMpZqZIQQ/zh-cn_image_0000002821836951.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/rUmxqr9rS_-WFUiLqW-RSQ/zh-cn_image_0000002805985420.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/smwRh5NoTde5g0H63aOZsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/3RGOukchRLG5n4PuhMdkyw/note_3.0-zh-cn.png)       
        
 qrcode组件在创建的时候value的值为必填项。
       
@@ -83,7 +83,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/3-mDuZjWSHGpv28l8gBPoQ/zh-cn_image_0000002821756953.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/YTDY9ry7RGi4S83Qqg21Iw/zh-cn_image_0000002834465107.gif)
     
     
      []()[]()     
@@ -115,9 +115,9 @@ qrcode{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/hhUEHPuBRfaXDllEf5m_pA/zh-cn_image_0000002793037016.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/WH7A8w2DRTui-TSiqa94bg/zh-cn_image_0000002806145358.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/OJvLB8BbRbmU8YYOaWr3aQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/fA_FE2khT4Gx4xyi7wnnCQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -173,4 +173,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Upk4LoPoS4yBH16Tsjk82A/zh-cn_image_0000002792877046.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/B6N81H03ShmK00_lnedGVg/zh-cn_image_0000002834385115.gif)

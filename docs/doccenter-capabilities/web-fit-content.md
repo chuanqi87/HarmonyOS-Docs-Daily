@@ -27,7 +27,7 @@ Web布局跟随系统：
                
           | 图一 Web布局跟随系统          | 图二 Web布局跟随系统实机效果        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/ILuMarpRTmu5ts1uNYj2Dw/zh-cn_image_0000002821757047.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/PekFS7b_RvmuAg85v1QAGQ/zh-cn_image_0000002793037110.gif)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/oojaY-2ERVuHQNeXYhwE5w/zh-cn_image_0000002834465201.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/2GlGfhpDRLC0vHWUJB3mRg/zh-cn_image_0000002806145452.gif)        
              
      
      
@@ -39,7 +39,7 @@ Web组件大小自适应页面内容布局：
                
           | 图三 Web组件大小自适应页面内容布局          | 图四 Web组件大小自适应页面内容布局实机效果        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/zhijSmTFRTC58WsNI6ZXbA/zh-cn_image_0000002792877140.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/EI8h2JDdSSqf67dBlX4d_w/zh-cn_image_0000002821837047.gif)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/eG5tXvqlRZe6MxKcqc1cgQ/zh-cn_image_0000002834385209.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/bztL6FSgQsSFAwkvFM8RQg/zh-cn_image_0000002805985518.gif)        
              
      
     
@@ -143,7 +143,7 @@ fit_content.html页面代码如下：
             <li><p>维测能力：DevTools工具调试能力，使用crashpad收集Web组件崩溃信息。
             </p></li>
             <li><p>
-                其他高阶能力：与系统组件同层渲染、Web组件的网络托管、Web组件的媒体播放托管、Web组件输入框拉起自定义输入法、等。</p>
+                其他高阶能力：与系统组件同层渲染、Web组件的网络托管、Web组件的媒体播放托管、Web组件输入框拉起自定义输入法等。</p>
             </li>
         </ul>
     </div>

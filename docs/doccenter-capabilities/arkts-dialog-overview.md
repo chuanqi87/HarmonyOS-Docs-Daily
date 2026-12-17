@@ -8,11 +8,11 @@
     
 从ArkUI组件树层级上来看，Overlay浮层、弹窗、模态、带Order的Overlay浮层都挂载在Root节点下。弹窗、模态、带Order的Overlay浮层根据设置的层级（数字大小）进行逐层显示，并且全部显示在Overlay浮层上面。如图所示：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/j1MHeeApTVySTr7zkjTeXw/zh-cn_image_0000002792876758.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/pxAP7NwwST2F9jGfv6jY8Q/zh-cn_image_0000002834384829.png)
     
 对于一个多页面应用，基本树结构如下所示。多个Page页面之间使用[Router](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-router)的接口进行跳转。[NavBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navbar12)和[NavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination)组成的页面可以通过[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)接口进行跳转。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/vg2BqdLPQuO4k5GJU2i8OA/zh-cn_image_0000002821836663.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/lt2ybI5YS5eYQ8_q9pwHig/zh-cn_image_0000002805985136.png)
     
 而[Dialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-base-dialog-overview)、[Popup](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-popup-overview)、[Menu](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-menu-overview)、[OverlayManager](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-overlaymanager)、[Toast](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-toast)、[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sheet-page)以及[bindContentCover](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-contentcover-page)的组件在结合路由、导航使用时存在如下几种显示模式。
     
@@ -22,9 +22,9 @@
       
 如下图所示，触发弹窗显示时，弹窗层级要高于Page页面和Navigation页面，即如果弹窗组件没有被关闭的话，页面切换前后，弹窗组件都会显示在页面上方，而不会出现新的路由/导航页面覆盖在弹窗之上的情况。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/sa9mkKftR8WCPZfCAU9zyg/zh-cn_image_0000002821756665.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/nDOQ-5YbQT6W3gnff7XHRw/zh-cn_image_0000002834464823.png)
       
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/rnBvQ5HHROatFtTurQN1bg/note_3.0-zh-cn.png)        
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/aILUHjYpQv624uZIzOdlXg/note_3.0-zh-cn.png)        
         
 如果Popup或Menu等存在绑定组件的弹窗组件，在页面跳转后因为所绑定的组件不在新页面显示，系统内部会自动关闭对应弹窗组件。但因为弹窗组件显示同时受开发者配置的参数控制，例如当[Popup](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-popup-overview)的show参数设置为显示时，弹窗组件会覆盖在下一个页面上显示。
        
@@ -36,7 +36,7 @@
       
 当开发者期望弹窗是一个页面内的弹窗，即当路由/导航切换页面时，弹窗会被跳转的页面覆盖，随着页面切回原页面，弹窗仍然正常显示。此时弹窗层级如下图所示：
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/J8NRqadbQQmS0OvhL5gqUw/zh-cn_image_0000002793036728.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-b1cTn32T5GyfPnf0yJunw/zh-cn_image_0000002806145074.png)
       
 页面级弹窗功能需要结合弹窗组件的页面级能力使用，当前支持页面级能力的有[Dialog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-base-dialog-overview)和[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sheet-page)。
      
@@ -46,7 +46,7 @@
       
 在PC/2in1等设备上，开发者常期望弹窗的显示在应用窗口之外，此时需要借助子窗的能力。例如自定义弹窗可以通过[CustomDialogControllerOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box#customdialogcontrolleroptions对象说明)中的showInSubWindow属性控制是否使用子窗功能。基于子窗显示的弹窗效果如下图所示。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/1tuwXPi9Rie-0_ZfZG6iwA/zh-cn_image_0000002792876760.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/TVVgedevRNyuMY3l5jBC3A/zh-cn_image_0000002834384831.png)
       
 此时弹窗组件的显示层级受窗口的层级管理控制，会高于当前应用所在的窗口，低于系统窗口（如系统输入法、系统弹窗等）。
      
@@ -63,7 +63,7 @@
 - 非模态弹窗： 为弱交互形式，不会影响用户当前操作行为，用户可以不对其进行回应，通常都有时间限制，出现一段时间后会自动消失。一般仅用于告诉用户信息内容的场景。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/BwVr9wr8T5qHluLjgwXNEQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/pc5wF3DUSVm5HfBxY8M1iw/note_3.0-zh-cn.png)       
        
 当前模态弹窗通过设置指定属性变成非模态，例如AlertDialog，可以设置[AlertDialogParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-alert-dialog-box#alertdialogparam对象说明)中的isModal属性值为false变成非模态，其他弹窗详见API说明。
        
@@ -113,4 +113,4 @@
 -        
 在移动设备中，子窗模式的弹窗当前无法超出主窗口。而在2in1设备上，使用模态类弹窗时，会出现需要超出主窗口显示的场景，开发者可以通过设置showInSubWindow为true实现超出主窗口的显示效果。如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/GLP8XqxZSoKGh0cyhfNvcA/zh-cn_image_0000002821836665.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/sqFrclMsSmqfmBW8t2-vHg/zh-cn_image_0000002805985138.png)

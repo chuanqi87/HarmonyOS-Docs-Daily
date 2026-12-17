@@ -120,7 +120,7 @@ newversion参数应为一个合法的语义化版本，命令会将当前模块�
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.0.2.636版本开始，可以在 version 命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -132,7 +132,7 @@ newversion参数应为一个合法的语义化版本，命令会将当前模块�
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -149,7 +149,7 @@ ohpm version
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/hnaRhF8CQKei2yAl7Z5GVg/zh-cn_image_0000002808886359.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/IjdZlLBSSS-Dw6sw9X6WeQ/zh-cn_image_0000002792862738.png)
  
 接着执行：
  
@@ -159,7 +159,7 @@ ohpm version 1.0.1-beta.1
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/eqtHBKjfQN-vZT5_h_YFeQ/zh-cn_image_0000002808886355.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/5sIGEZsBR8-DUWZ7R2-Kbg/zh-cn_image_0000002821742645.png)
  
 接着执行：
  
@@ -169,4 +169,4 @@ ohpm version major
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/vckJTrDiR7quiyhiNsIBgw/zh-cn_image_0000002808766275.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Veerm-ybSca5OJs9z_zTOA/zh-cn_image_0000002792862734.png)

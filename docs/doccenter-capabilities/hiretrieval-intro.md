@@ -13,7 +13,7 @@
  
 当被圈选的设备发生对应故障后，系统可以精准采集故障日志并上报到云端平台，供开发者查阅，方便开发者解决问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/WgGljAiHQoCkhIfndn1W2w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/UWCv_HKXSzabce6hs0TfBg/note_3.0-zh-cn.png) 
  
 此功能会在采集故障日志时降低性能表现并增加功耗。
   
@@ -37,7 +37,7 @@
 []()[]()
 #### [h2]整体架构
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/qvIuZxlvRk2TTUAyeW6O5A/zh-cn_image_0000002793037500.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5--9fMGoQFC7a6hsmfpHyQ/zh-cn_image_0000002834385611.png)
  
   
 []()[]()
@@ -46,7 +46,7 @@
 
 - 应用开发者在云端平台注册账户，并通过应用开发者的认证。
 
-- 应用开发者在端侧的应用开发中集成应用灰度能力，并做适当的初始化使得应用能力功能开始运行。
+- 应用开发者在端侧的应用开发中集成应用灰度能力，并做适当的初始化使得应用灰度功能开始运行。
 
 - 应用开发者在云端平台登录账号以后，在平台发起灰度任务。通过填写任务时间，故障类型等信息，执行圈选算法，最终圈定参与此次任务的设备。随后任务会从云端下发到这些设备。
 

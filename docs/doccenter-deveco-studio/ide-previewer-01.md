@@ -35,3 +35,6 @@
  
  
 - [支持使用预览器的API清单](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-api-list)
+ 
+ 
+- [界面预览常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-previewer-faqs)

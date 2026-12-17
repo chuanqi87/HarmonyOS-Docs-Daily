@@ -15,7 +15,7 @@
      
 华为支付签约页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/IxOQq9GdSnaXO2ORZjeoUQ/zh-cn_image_0000002821758121.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/X7K68BI9Qu2FYpyFskJ5eA/zh-cn_image_0000002834386301.png)
     
     
      []()[]()     
@@ -23,7 +23,7 @@
      
 开发者通过接入Payment Kit 签约代扣能力，在获取用户签约授权的前提下，可以向用户的华为支付账户发起支付扣款，无需用户输入支付密码就可以优先使用签约的支付方式完成扣款。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/5G0LzOqNQACz54xiCCvH5g/zh-cn_image_0000002793038184.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/r9xz-wtpR1SPlaMXsAP_EQ/zh-cn_image_0000002805986612.png)
      
       
 -        
@@ -75,7 +75,7 @@ Payment Kit客户端展示签约结果页。
       
       
 -        
-商户服务器收到签约结果回调响应后，使用[SM2验签方式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)对签约结果进行验签。
+商户服务器收到签约结果回调响应后，使用[SM2验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)方式对签约结果进行验签。
       
       
 -        
@@ -91,7 +91,7 @@ Payment Kit服务端处理代扣扣款成功后，会调用商户服务器请求
       
       
 -        
-商户服务器收到扣款结果回调响应后，使用[SM2验签方式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)对扣款结果进行验签。
+商户服务器收到扣款结果回调响应后，使用[SM2验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)方式对扣款结果进行验签。
       
      
     
@@ -99,7 +99,7 @@ Payment Kit服务端处理代扣扣款成功后，会调用商户服务器请求
      []()[]()     
 #### 接口说明
      
-接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
+接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
      
       
                
@@ -225,7 +225,7 @@ struct Index {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/l9cQkhzbRIe1ASFvhf4a1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/aHonSr3CQKmxXj7AGKAfww/note_3.0-zh-cn.png)       
        
         
 -          
@@ -245,7 +245,7 @@ struct Index {
      
 支付成功后华为支付服务器会调用开发者提供的回调接口，将签约信息返回给开发者服务器，回调详细信息按商户模式请参见[签约结果回调通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-withhold-sign-notify)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/CVYc0rgqSiuA7tNChshhbQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/aVl_YQmCS8G9QmvFrHufUg/note_3.0-zh-cn.png)       
        
 回调接口是开发者调用预签约时的入参字段callbackUrl或签约模板配置的回调地址。
       

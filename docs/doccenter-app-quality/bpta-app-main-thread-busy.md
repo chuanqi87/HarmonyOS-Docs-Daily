@@ -3,35 +3,45 @@
 []()[]()  
 # 应用主线程繁忙故障模式说明
  
-
+ 
 []()[]()
 #### 概述
 
 本文旨在指导HarmonyOS应用开发者如何定位主线程繁忙类型的应用冻屏（AppFreeze）问题。通过分析应用冻屏故障日志中的主线程堆栈，将主线程繁忙类型的应用冻屏问题分为以下故障根因：
  
 
-- [频繁等锁](#section15741142111511)
+- 
+[频繁等锁](#频繁等锁)
+  
 
-- [频繁调用Binder接口](#section1249193810202)
+- 
+[频繁调用Binder接口](#频繁调用binder接口)
+  
 
-- [频繁执行I/O操作](#section711018112112)
+- 
+[频繁执行I/O操作](#频繁执行io操作)
+  
 
-- [频繁执行UI操作](#section6164181919215)
+- 
+[频繁执行UI操作](#频繁执行ui操作)
+  
 
-- [频繁执行特定业务](#section5769184718215)
+- 
+[频繁执行特定业务](#频繁执行特定业务)
+  
 
-- [执行耗时操作](#section9745134227)
+- 
+[执行耗时操作](#执行耗时操作)
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/J4EFMtXUTP2knH-6tcXctw/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/DGmH-fZxQlKVSSsL3RY9cA/note_3.0-zh-cn.png) 
+ 
 开发者可通过阅读[AppFreeze（应用冻屏）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines)了解关于应用冻屏（AppFreeze）问题的检测原理和日志说明。
- 
+  
 
  
-
- 
- 
+  
 []()[]()
 #### 确认问题类型
 
@@ -49,13 +59,11 @@
  
 对比AppFreeze日志中的主线程堆栈以及增强日志中的主线程采样栈是否一致，不一致则表明是主线程繁忙类型。
  
-
- 
- 
+  
 []()[]()
 #### 根因分类
 
- 
+  
 []()[]()
 #### [h2]频繁等锁
 
@@ -63,18 +71,20 @@
  
 应用主线程连续多次等锁，累计耗时长造成主线程繁忙。
  
-
- 
 问题分析思路
  
 
-- 对增强日志中主线程采样栈按照阻塞类别下的根因进行分析聚类；
+- 
+对增强日志中主线程采样栈按照阻塞类别下的根因进行分析聚类；
+  
 
-- 占比最高的根因是等锁；
+- 
+占比最高的根因是等锁；
+  
 
-- 从等锁的主线程采样栈中获取应用侧业务。
-
- 
+- 
+从等锁的主线程采样栈中获取应用侧业务。
+  
 
  
 关键字
@@ -88,11 +98,13 @@ ld-musl-aarch64.so.1
 符号：
  
 
-- __timedwait_cp
+- 
+__timedwait_cp
+  
 
-- pthread_join
-
- 
+- 
+pthread_join
+  
 
  
 案例分析
@@ -106,14 +118,14 @@ ld-musl-aarch64.so.1
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
-
-
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
+ 
 证据1：主线程堆栈关键栈帧
- 
+  
 THREAD_BLOCK_3S部分
- 
-```screen
+  
+```log
 Tid:58244, Name:pfreezeanalysis
 state=R, utime=597, stime=24, priority=-54, nice=-10, clk=100
 #00 pc 00000000000018a4 [shmm](__kernel_gettimeofday+68)
@@ -123,10 +135,10 @@ state=R, utime=597, stime=24, priority=-54, nice=-10, clk=100
 #04 pc 000000000047dd94 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+396)
 #05 at triggerFrequentLockWait entry (entry/src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ets:103:15)
 ```
- 
+  
 THREAD_BLOCK_6S部分
- 
-```screen
+  
+```log
 Tid:58244, Name:pfreezeanalysis
 state=S, utime=741, stime=24, priority=-54, nice=-10, clk=100
 #00 pc 00000000001f6bf8 /system/lib/ld-musl-aarch64.so.1(pthread_join+132)(0fd6c257b7c8566c76aa08c474be61aa)
@@ -137,18 +149,16 @@ state=S, utime=741, stime=24, priority=-54, nice=-10, clk=100
 #05 pc 000000000047dd94 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+396)
 #06 at triggerFrequentLockWait entry (entry/src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ets:110:12)
 ```
- 
+  
 两次主线程堆栈不一致，表明主线程没有阻塞，是处于繁忙状态。需要通过增强日志查看更多时间点的主线程堆栈切片来确认繁忙的原因。
+  
+
+- 
+查看增强日志中的主线程采样栈。
  
-
-
-
-- 查看增强日志中的主线程采样栈。
-
-
 证据2：主线程采样栈出现次数最多的关键栈帧
- 
-```screen
+  
+```log
 #00 pc 00000000001f6bf4 /system/lib/ld-musl-aarch64.so.1(pthread_join+128)(0fd6c257b7c8566c76aa08c474be61aa)
 #01 pc 00000000000d3d34 /data/storage/el1/bundle/libs/arm64/libc++_shared.so(std::__n1::thread::join()+28)(d6ecfba39e9497d96d44a304084a03488c99ebb0)
 #02 pc 00000000000be8fc /data/storage/el1/bundle/libs/arm64/libentry.so(WaitThread(napi_env__*, napi_callback_info__*)+400)(6264c42063cc3206ff41b971f2f20e61257fba21)
@@ -157,34 +167,26 @@ state=S, utime=741, stime=24, priority=-54, nice=-10, clk=100
 #05 pc 000000000047dd94 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+396)
 #06 at triggerFrequentLockWait (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:97:14)
 ```
- 
+  
 采样栈聚合后根因主要为等锁。#02栈帧表明业务方是libentry.so(WaitThread)，结合代码继续分析等锁原因。
+  
+
+- 
+开发调试场景下可直接在DevEco Studio中单击libentry.so所在的栈帧跳转到对应代码行；运维场景下使用llvm-addr2line（详见[通过SDK llvm-addr2line工具定位行号](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way#li186453444512)）解析找到对应代码行。
  
-
-
-
-- 开发调试场景下可直接在DevEco Studio中单击libentry.so所在的栈帧跳转到对应代码行；运维场景下使用llvm-addr2line（详见[通过SDK llvm-addr2line工具定位行号](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-crash-cpp-way#li186453444512)）解析找到对应代码行。
-
-
 证据3：故障栈帧所在的代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/CvRXOiLZS_WB13We7GN0CA/zh-cn_image_0000002673735603.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/oOo5Au17StqsP7leNV2DQA/zh-cn_image_0000002807782842.png)
+  
 代码中创建了多个子线程，并且子线程中循环竞争锁资源，导致主线程繁忙。
- 
-
-
-
- 
+  
 
  
 预防建议
  
 缩小锁粒度，使用无锁数据结构。
  
-
- 
- 
+  
 []()[]()
 #### [h2]频繁调用Binder接口
 
@@ -192,18 +194,20 @@ state=S, utime=741, stime=24, priority=-54, nice=-10, clk=100
  
 应用主线程业务连续多次向系统服务或其他进程发起Binder接口调用，累计耗时长造成主线程繁忙。
  
-
- 
 问题分析思路
  
 
-- 对增强日志中主线程采样栈按照阻塞类别下的根因进行分析聚类；
+- 
+对增强日志中主线程采样栈按照阻塞类别下的根因进行分析聚类；
+  
 
-- 占比最高的根因是同步Binder接口调用阻塞；
+- 
+占比最高的根因是同步Binder接口调用阻塞；
+  
 
-- 从Binder接口调用阻塞的主线程采样栈中获取应用侧业务。
-
- 
+- 
+从Binder接口调用阻塞的主线程采样栈中获取应用侧业务。
+  
 
  
 关键字
@@ -218,8 +222,6 @@ libipc_common.z.so
  
 WriteBinder
  
-
- 
 案例分析
  
 案例：循环调用系统音频服务接口导致主线程繁忙
@@ -231,14 +233,14 @@ WriteBinder
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
-
-
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
+ 
 证据1：主线程堆栈关键栈帧
- 
+  
 THREAD_BLOCK_3S部分
- 
-```screen
+  
+```log
 Tid:11480, Name:pfreezeanalysis
 state=S, utime=507, stime=48, priority=-54, nice=-10, clk=100
 #00 pc 000000000001c51c /system/lib64/libhilog_inner.so(OHOS::HiviewDFX::GetGlobalLevel() (.cfi)+92)(6354f07a703d8f245d82889f0cf8c14d)
@@ -253,10 +255,10 @@ state=S, utime=507, stime=48, priority=-54, nice=-10, clk=100
 #09 pc 00000000005a4658 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0withnameImm8Id16V8StwCopy+400)
 #10 at triggerFrequentBinderCalls (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:65:47)
 ```
- 
+  
 THREAD_BLOCK_6S部分
- 
-```screen
+  
+```log
 Tid:11480, Name:pfreezeanalysis
 state=S, utime=570, stime=127, priority=-54, nice=-10, clk=100
 #00 pc 000000000019c674 /system/lib/ld-musl-aarch64.so.1(ioctl+184)(58b5bc0b32f5d8462c0e616fbc5ee53a)
@@ -274,18 +276,16 @@ state=S, utime=570, stime=127, priority=-54, nice=-10, clk=100
 #12 pc 00000000005a4658 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0withnameImm8Id16V8StwCopy+400)
 #13 at triggerFrequentBinderCalls (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:65:47)
 ```
- 
+  
 两次主线程堆栈不一致，表明主线程没有阻塞，是处于繁忙状态。需要通过增强日志查看更多时间点的主线程堆栈切片来确认繁忙的原因。
+  
+
+- 
+查看增强日志中的主线程采样栈。
  
-
-
-
-- 查看增强日志中的主线程采样栈。
-
-
 证据2：主线程采样栈出现次数最多的关键栈帧
- 
-```screen
+  
+```log
 #00 pc 000000000019c674 /system/lib/ld-musl-aarch64.so.1(ioctl+184)(58b5bc0b32f5d8462c0e616fbc5ee53a)
 #01 pc 00000000000102e8 /system/lib64/platformsdk/libipc_common.z.so(OHOS::BinderConnector::WriteBinder(unsigned long, void*)+108)(79d15a46e94dbb151b338b9b4d955e09)
 #02 pc 00000000000779e0 /system/lib64/platformsdk/libipc_single.z.so(OHOS::BinderInvoker::TransactWithDriver(bool)+284)(fd75264c3da5d3ad49399e757c1fcd72)
@@ -303,34 +303,26 @@ state=S, utime=570, stime=127, priority=-54, nice=-10, clk=100
 #14 pc 00000000005a4658 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0withnameImm8Id16V8StwCopy+400)
 #15 at triggerFrequentBinderCalls (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:65:47)
 ```
- 
+  
 堆栈表明主线程耗时最多的业务是调用Binder接口。#15栈帧表明应用侧业务是triggerFrequentBinderCalls，结合代码进一步分析。
+  
+
+- 
+查看triggerFrequentBinderCalls的代码。
  
-
-
-
-- 查看triggerFrequentBinderCalls的代码。
-
-
 证据3：故障栈帧所在的代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1UwCAIBZQC2x3GvzTEzZww/zh-cn_image_0000002643575820.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ov-pIeVhR3ykaxUdZUTCdA/zh-cn_image_0000002835662843.png)
+  
 业务中循环调用系统音频服务接口导致主线程繁忙。
- 
-
-
-
- 
+  
 
  
 预防建议
  
 优化Binder调用频率，考虑批量处理或缓存结果。
  
-
- 
- 
+  
 []()[]()
 #### [h2]频繁执行I/O操作
 
@@ -338,18 +330,20 @@ state=S, utime=570, stime=127, priority=-54, nice=-10, clk=100
  
 应用主线程业务连续多次进行同步I/O操作，累计耗时长造成主线程繁忙。
  
-
- 
 问题分析思路
  
 
-- 对增强日志中主线程采样栈按照阻塞类别下的根因进行分析聚类；
+- 
+对增强日志中主线程采样栈按照阻塞类别下的根因进行分析聚类；
+  
 
-- 占比最高的根因是进行阻塞I/O操作；
+- 
+占比最高的根因是进行阻塞I/O操作；
+  
 
-- 从进行阻塞I/O操作的主线程采样栈中获取应用侧业务。
-
- 
+- 
+从进行阻塞I/O操作的主线程采样栈中获取应用侧业务。
+  
 
  
 关键字
@@ -363,21 +357,33 @@ ld-musl-aarch64.so.1
 符号：
  
 
-- __stdio_readx
+- 
+__stdio_readx
+  
 
-- __stdio_write
+- 
+__stdio_write
+  
 
-- pread
+- 
+pread
+  
 
-- writev
+- 
+writev
+  
 
-- pread64
+- 
+pread64
+  
 
-- pwrite64
+- 
+pwrite64
+  
 
-- dlopen_impl
-
- 
+- 
+dlopen_impl
+  
 
  
 案例分析
@@ -391,14 +397,14 @@ ld-musl-aarch64.so.1
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
-
-
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
+ 
 证据1：主线程堆栈关键栈帧
- 
+  
 THREAD_BLOCK_3S部分
- 
-```screen
+  
+```log
 Tid:45449, Name:pfreezeanalysis
 state=R, utime=419, stime=23, priority=-54, nice=-10, clk=100
 #00 pc 0000000000623aec /system/lib64/platformsdk/libark_jsruntime.so(panda::ecmascript::JSThread::Iterate(panda::ecmascript::RootVisitor&, panda::ecmascript::GlobalVisitType)+524)(528445894c7c84ccb26a5e5f1d8f925b)
@@ -415,10 +421,10 @@ state=R, utime=419, stime=23, priority=-54, nice=-10, clk=100
 #11 at anonymous (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard_2d/obj/commonlibrary/ets_utils/js_api_module/buffer/js_buffer.js:253:1)
 #12 at triggerHighFrequentIO (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:21:17)
 ```
- 
+  
 THREAD_BLOCK_6S部分
- 
-```screen
+  
+```log
 Tid:45449, Name:pfreezeanalysis
 state=R, utime=677, stime=57, priority=-54, nice=-10, clk=100
 #00 pc 00000000001f474c /system/lib/ld-musl-aarch64.so.1(write+64)(58b5bc0b32f5d8462c0e616fbc5ee53a)
@@ -431,18 +437,16 @@ state=R, utime=677, stime=57, priority=-54, nice=-10, clk=100
 #07 at highFrequencyIO5 (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:47:8)
 #08 at triggerHighFrequentIO (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:25:9)
 ```
- 
+  
 两次主线程堆栈不一致，表明主线程没有阻塞，是处于繁忙状态。需要通过增强日志查看更多时间点的主线程堆栈切片来确认繁忙的原因。
+  
+
+- 
+查看增强日志中的主线程采样栈。
  
-
-
-
-- 查看增强日志中的主线程采样栈。
-
-
 证据2：主线程采样栈出现次数最多的关键栈帧
- 
-```screen
+  
+```log
 #00 pc 00000000001f474c /system/lib/ld-musl-aarch64.so.1(write+64)(58b5bc0b32f5d8462c0e616fbc5ee53a)
 #01 pc 000000000001c408 /system/lib64/platformsdk/libuv.so(uv__fs_work+2564)(5c9b6391b25c71005320ce5b0e68e238)
 #02 pc 000000000001ec1c /system/lib64/platformsdk/libuv.so(uv_fs_write+300)(5c9b6391b25c71005320ce5b0e68e238)
@@ -453,34 +457,26 @@ state=R, utime=677, stime=57, priority=-54, nice=-10, clk=100
 #07 at highFrequencyIO5 (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:47:8)
 #08 at triggerHighFrequentIO (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:25:9)
 ```
- 
+  
 堆栈表明主线程耗时最多的业务是I/O操作。#08栈帧表明应用侧业务是triggerHighFrequentIO，结合代码进一步分析。
+  
+
+- 
+查看triggerHighFrequentIO的代码。
  
-
-
-
-- 查看triggerHighFrequentIO的代码。
-
-
 证据3：故障栈帧所在的代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/jEBiUlt6R2KLr532TzUIfg/zh-cn_image_0000002643415866.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/uvPOdXTOT6-_DmagJAJ57g/zh-cn_image_0000002835942845.png)
+  
 业务中循环进行文件读写操作导致主线程繁忙。
- 
-
-
-
- 
+  
 
  
 预防建议
  
 优化I/O读写策略，使用TaskPool或者Worker进行异步I/O操作。
  
-
- 
- 
+  
 []()[]()
 #### [h2]频繁执行UI操作
 
@@ -488,18 +484,20 @@ state=R, utime=677, stime=57, priority=-54, nice=-10, clk=100
  
 应用主线程UI渲染负载过重，累计耗时长造成主线程繁忙。
  
-
- 
 问题分析思路
  
 
-- 对增强日志中主线程采样栈进行分析聚类；
+- 
+对增强日志中主线程采样栈进行分析聚类；
+  
 
-- 主线程采样栈聚类后的根因中占比最高的是在进行UI组件操作；
+- 
+主线程采样栈聚类后的根因中占比最高的是在进行UI组件操作；
+  
 
-- 从进行UI组件操作的主线程采样栈中获取应用侧业务。
-
- 
+- 
+从进行UI组件操作的主线程采样栈中获取应用侧业务。
+  
 
  
 关键字
@@ -507,8 +505,6 @@ state=R, utime=677, stime=57, priority=-54, nice=-10, clk=100
 关注增强日志主线程采样栈共享库是否匹配如下关键字：
  
 libace_compatible.z.so
- 
-
  
 案例分析
  
@@ -521,14 +517,14 @@ libace_compatible.z.so
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
-
-
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
+ 
 证据1：主线程堆栈关键栈帧
- 
+  
 THREAD_BLOCK_3S部分
- 
-```screen
+  
+```log
 Tid:62838, Name:pfreezeanalysis
 state=R, utime=802, stime=42, priority=-54, nice=-10, clk=100
 #00 pc 00000000000df550 /system/lib/ld-musl-aarch64.so.1(arena_slab_reg_alloc_batch+316)(58b5bc0b32f5d8462c0e616fbc5ee53a)
@@ -547,10 +543,10 @@ state=R, utime=802, stime=42, priority=-54, nice=-10, clk=100
 #13 pc 00000000005a4a2c /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis1withnameImm8Id16V8V8StwCopy+424)
 #14 at anonymous (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:272:26)
 ```
- 
+  
 THREAD_BLOCK_6S部分
- 
-```screen
+  
+```log
 Tid:62838, Name:pfreezeanalysis
 state=R, utime=1024, stime=102, priority=-54, nice=-10, clk=100
 #00 pc 0000000000adee1c /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::TextPattern::RecoverCopyOption()+212)(37cb86795b559fcddf104355c179fdbc)
@@ -568,18 +564,16 @@ state=R, utime=1024, stime=102, priority=-54, nice=-10, clk=100
 #12 at forEachUpdateFunction (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard_2d/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:6200:1)
 #13 at anonymous (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:276:18)
 ```
- 
+  
 两次主线程堆栈不一致，表明主线程没有阻塞，是处于繁忙状态。需要通过增强日志查看更多时间点的主线程堆栈切片来确认繁忙的原因。
+  
+
+- 
+查看增强日志中的主线程采样栈。
  
-
-
-
-- 查看增强日志中的主线程采样栈。
-
-
 证据2：主线程采样栈出现次数最多的关键栈帧
- 
-```screen
+  
+```log
 #00 pc 0000000000adee1c /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::TextPattern::RecoverCopyOption()+212)(37cb86795b559fcddf104355c179fdbc)
 #01 pc 000000000285acd4 /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::TextPattern::OnModifyDone()+1012)(37cb86795b559fcddf104355c179fdbc)
 #02 pc 0000000000aaafd4 /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::FrameNode::MarkModifyDone()+224)(37cb86795b559fcddf104355c179fdbc)
@@ -595,34 +589,26 @@ state=R, utime=1024, stime=102, priority=-54, nice=-10, clk=100
 #12 at forEachUpdateFunction (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard_2d/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:6200:1)
 #13 at anonymous (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:276:18)
 ```
- 
+  
 堆栈表明主线程耗时最多的业务是刷新UI组件。结合代码进一步分析。
+  
+
+- 
+查看UI操作业务代码。
  
-
-
-
-- 查看UI操作业务代码。
-
-
 证据3：故障栈帧关联的代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/o7_41UqcTe67Zp6Q5uA_Fg/zh-cn_image_0000002673575733.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/iAaK_Y0HSK-tI0PDjYtk6g/zh-cn_image_0000002807502852.png)
+  
 业务中循环刷新Text组件导致主线程繁忙。
- 
-
-
-
- 
+  
 
  
 预防建议
  
 简化UI渲染逻辑，减少过度绘制，使用虚拟化列表。
  
-
- 
- 
+  
 []()[]()
 #### [h2]频繁执行特定业务
 
@@ -630,16 +616,16 @@ state=R, utime=1024, stime=102, priority=-54, nice=-10, clk=100
  
 应用主线程连续多次进行某项业务，累计耗时长造成主线程繁忙。
  
-
- 
 问题分析思路
  
 
-- 对增强日志中主线程采样栈进行分析聚类；
+- 
+对增强日志中主线程采样栈进行分析聚类；
+  
 
-- 从占比最高的主线程采样栈中获取应用侧业务。
-
- 
+- 
+从占比最高的主线程采样栈中获取应用侧业务。
+  
 
  
 关键字
@@ -647,19 +633,21 @@ state=R, utime=1024, stime=102, priority=-54, nice=-10, clk=100
 关注增强日志主线程采样栈中的应用侧业务栈帧：
  
 
-- at开头的栈帧，如下所示：
-```screen
+- 
+at开头的栈帧，如下所示：
+  
+```log
 #13 at triggerBinderInterfaceBlockSync (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:147:43)
 ```
- 
+  
 
-- /data/storage目录下的共享库的栈帧，如下所示：
-```screen
+- 
+/data/storage目录下的共享库的栈帧，如下所示：
+  
+```log
 #01 pc 000000000007a638 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerLongTimeOp(napi_env__*, napi_callback_info__*)+44)(f9377ecb68078186ec50cb9740a6a4c259058746)
 ```
- 
-
- 
+  
 
  
 案例分析
@@ -673,14 +661,14 @@ state=R, utime=1024, stime=102, priority=-54, nice=-10, clk=100
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
-
-
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
+ 
 证据1：主线程堆栈关键栈帧
- 
+  
 THREAD_BLOCK_3S部分
- 
-```screen
+  
+```log
 Tid:13354, Name:pfreezeanalysis
 state=R, utime=751, stime=23, priority=-54, nice=-10, clk=100
 #00 pc 00000000000b6e88 /system/lib/ld-musl-aarch64.so.1(sin+12)(0fd6c257b7c8566c76aa08c474be61aa)
@@ -691,10 +679,10 @@ state=R, utime=751, stime=23, priority=-54, nice=-10, clk=100
 #05 pc 000000000047dd94 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+396)
 #06 at anonymous entry (entry/src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ets:810:19)
 ```
- 
+  
 THREAD_BLOCK_6S部分
- 
-```screen
+  
+```log
 Tid:13354, Name:pfreezeanalysis
 state=R, utime=942, stime=23, priority=-54, nice=-10, clk=100
 #00 pc 0000000000199a00 /system/lib/ld-musl-aarch64.so.1(__rem_pio2_large+0)(0fd6c257b7c8566c76aa08c474be61aa)
@@ -707,52 +695,42 @@ state=R, utime=942, stime=23, priority=-54, nice=-10, clk=100
 #07 pc 000000000047dd94 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+396)
 #08 at anonymous entry (entry/src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ets:810:19)
 ```
- 
+  
 两次主线程堆栈不一致，表明主线程没有阻塞，是处于繁忙状态。需要通过增强日志查看更多时间点的主线程堆栈切片来确认繁忙的原因。
+  
+
+- 
+查看增强日志中的主线程采样栈。
  
-
-
-
-- 查看增强日志中的主线程采样栈。
-
-
 证据2：主线程采样栈出现次数最多的关键栈帧
- 
-```screen
+  
+```log
 #02 pc 00000000001e46c0 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerBusinessBusySync(napi_env__*, napi_callback_info__*)+212)(e57aefaa6cf62773d5dccf7a4e2f403def474600)
 #03 pc 000000000005f6b8 /system/lib64/platformsdk/libace_napi.z.so(panda::JSValueRef ArkNativeFunctionCallBack<true>(panda::JsiRuntimeCallInfo*)+240)(cbac5c2cdec75704b84a9ddba0333eb9)
 #04 pc 0000000000e8b488 /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+40)
 #05 pc 000000000047dd94 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+396)
 #06 at anonymous (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:1730:25)
 ```
- 
+  
 堆栈表明主线程耗时最多的业务是libentry.so(TriggerBusinessBusySync)。结合代码进一步分析。
+  
+
+- 
+开发调试场景下可直接在DevEco Studio中单击libentry.so所在的栈帧跳转到对应代码行；运维场景下使用llvm-addr2line解析找到对应代码行。
  
-
-
-
-- 开发调试场景下可直接在DevEco Studio中单击libentry.so所在的栈帧跳转到对应代码行；运维场景下使用llvm-addr2line解析找到对应代码行。
-
-
 证据3：故障栈帧所在的代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/NtnqKuyuSlOmfLYIQ2kFuw/zh-cn_image_0000002673735605.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/VB04Ki_6Roykv_38bPrpIg/zh-cn_image_0000002807782844.png)
+  
 业务中循环处理计算任务导致主线程繁忙。
- 
-
-
-
- 
+  
 
  
 预防建议
  
 优化业务逻辑，减少主线程工作量，使用延迟加载。
  
-
- 
- 
+  
 []()[]()
 #### [h2]执行耗时操作
 
@@ -760,16 +738,16 @@ state=R, utime=942, stime=23, priority=-54, nice=-10, clk=100
  
 应用主线程连续多次进行耗时操作，累计耗时长造成主线程繁忙。
  
-
- 
 问题分析思路
  
 
-- 获取故障日志中告警部分和卡死部分的主线程堆栈中的应用侧业务信息；
+- 
+获取故障日志中告警部分和卡死部分的主线程堆栈中的应用侧业务信息；
+  
 
-- 结合代码分析业务耗时原因。
-
- 
+- 
+结合代码分析业务耗时原因。
+  
 
  
 关键字
@@ -777,19 +755,21 @@ state=R, utime=942, stime=23, priority=-54, nice=-10, clk=100
 关注主线程堆栈中的应用侧业务栈帧：
  
 
-- at开头的栈帧，如下所示：
-```screen
+- 
+at开头的栈帧，如下所示：
+  
+```log
 #13 at triggerBinderInterfaceBlockSync (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:147:43)
 ```
- 
+  
 
-- /data/storage目录下的共享库的栈帧，如下所示：
-```screen
+- 
+/data/storage目录下的共享库的栈帧，如下所示：
+  
+```log
 #01 pc 000000000007a638 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerLongTimeOp(napi_env__*, napi_callback_info__*)+44)(f9377ecb68078186ec50cb9740a6a4c259058746)
 ```
- 
-
- 
+  
 
  
 案例分析
@@ -803,14 +783,14 @@ state=R, utime=942, stime=23, priority=-54, nice=-10, clk=100
 问题分析
  
 
-- 查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
-
-
+- 
+查看AppFreeze中THREAD_BLOCK_3S和THREAD_BLOCK_6S两部分的主线程堆栈，确认不一致。
+ 
 证据1：主线程堆栈关键栈帧
- 
+  
 THREAD_BLOCK_3S部分
- 
-```screen
+  
+```log
 Tid:22780, Name:pfreezeanalysis
 state=R, utime=1239, stime=92, priority=-54, nice=-10, clk=100
 #00 pc 0000000000240030 /system/lib64/platformsdk/libark_jsruntime.so(panda::ecmascript::JSDate::Now()+52)(a0191e40080d8d657554ee4036a515b0)
@@ -821,10 +801,10 @@ state=R, utime=1239, stime=92, priority=-54, nice=-10, clk=100
 #05 at businessOperationA entry (entry/src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ets:951:9)
 #06 at triggerComplexOperations entry (entry/src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ets:912:9)
 ```
- 
+  
 THREAD_BLOCK_6S部分
- 
-```screen
+  
+```log
 Tid:22780, Name:pfreezeanalysis
 state=R, utime=1529, stime=92, priority=-54, nice=-10, clk=100
 #00 pc 0000000000497270 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleLdobjbynameImm8Id16StwCopy+48)
@@ -833,25 +813,19 @@ state=R, utime=1529, stime=92, priority=-54, nice=-10, clk=100
 #03 at businessOperationB entry (entry/src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ets:948:9)
 #04 at triggerComplexOperations entry (entry/src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ets:912:9)
 ```
- 
+  
 两次主线程堆栈不一致，表明主线程没有阻塞，是处于繁忙状态。
+  
+
+- 
+无增强日志，根据两次主线程堆栈提取热点业务函数为triggerComplexOperations()。结合代码进一步分析。
  
-
-
-
-- 无增强日志，根据两次主线程堆栈提取热点业务函数为triggerComplexOperations()。结合代码进一步分析。
-
-
 证据2：故障栈帧所在的代码
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/qEvy-8T2QEWdPQisomnyxQ/zh-cn_image_0000002643575824.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/BENuQHkpRVSkw3FEwYSM-Q/zh-cn_image_0000002835662845.png)
+  
 业务中循环处理多个不同类型的耗时子任务导致主线程繁忙。
- 
-
-
-
- 
+  
 
  
 预防建议

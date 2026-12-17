@@ -8,7 +8,7 @@
     
 样例中可以看到GlobalSign自签名了证书，GlobalSign也签发了GlobalSign RSA OV SSL CA 2018的证书，GlobalSign RSA OV SSL CA 2018又签发了第三级证书。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/IKCQMF-3SRmqpAUtXnkKTg/zh-cn_image_0000002821837273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/mt2b9cySQiabfxvNPUMkpw/zh-cn_image_0000002805985746.png)
     
 开发者可以参考示例将已有的多个证书构建出证书链数据。
     
@@ -25,7 +25,7 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-调用[cert.createCertChainValidator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatecertchainvalidator)创建证书链校验器对象。
+调用[cert.createCertChainValidator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatecertchainvalidator)创建证书链校验器对象。
       
       
 -        
@@ -35,12 +35,13 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-调用[CertChainValidator.validate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#validate)校验证书链数据。
+调用[CertChainValidator.validate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#validate)校验证书链数据。
       
      
      
 ```TypeScript
 import { cert } from '@kit.DeviceCertificateKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 import { util } from '@kit.ArkTS';
 
 // CA数据，这只是一个示例，需要根据具体业务来赋值。
@@ -90,7 +91,7 @@ let secondCaCertData = '-----BEGIN CERTIFICATE-----\n' +
   '-----END CERTIFICATE-----\n';
 
 // 证书链校验器示例。在这个示例中，验证了一个二级证书链。
-function certChainValidatorSample(): void {
+async function certChainValidatorSample() {
   let textEncoder = new util.TextEncoder();
   // 证书链校验器算法。目前仅支持PKIX。
   let algorithm = 'PKIX';
@@ -100,7 +101,9 @@ function certChainValidatorSample(): void {
   try {
     validator = cert.createCertChainValidator(algorithm);
   } catch (err) {
-    console.error(`createCertChainValidator failed, errCode: ${err.code}, errMsg: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCertChainValidator failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
     return;
   }
 
@@ -144,14 +147,15 @@ function certChainValidatorSample(): void {
   };
 
   // 验证证书链。
-  validator.validate(certChainData, (err, data) => {
-    if (err != null) {
-      // 校验失败。
-      console.error(`validate failed, errCode: ${err.code}, errMsg: ${err.message}`);
-    } else {
-      // 校验成功。
-      console.info('validate result: success.');
-    }
-  });
+  try {
+    await validator.validate(certChainData);
+    // 校验成功。
+    console.info('validate result: success.');
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
+    // 校验失败。
+    console.error(`validate failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
+  }
 }
 ```

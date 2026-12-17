@@ -11,7 +11,7 @@
  
 本文旨在探讨如何使用[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)组件，在内容发布场景中实现自定义表情、@好友、添加话题等功能，并提供示例代码详细拆解细节逻辑，如@好友如何被视为一个整体，编辑器中内容如何获取并归一化处理等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/ZuX5oiJoRK2n1N_6la8njQ/zh-cn_image_0000002428614480.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/6NMpPQTNQda-YcuhbaJ-yw/zh-cn_image_0000002835546969.gif)
  
  
 []()[]()
@@ -21,7 +21,7 @@
 []()[]()
 #### [h2]RichEditor组件内容管理方式选型
 
-[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)组件提供两套内容管理接口，方式一使用[RichEditor(options: RichEditorStyledStringOptions)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditorstyledstringoptions12)接口创建基于[属性字符串（StyledString/MutableStyledString）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-styled-string)进行内容管理的组件，方式二使用[RichEditor(value: RichEditorOptions)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditoroptions)接口创建基于Span进行内容管理的组件。在本文内容发布场景中需要频繁进行输入文字、添加表情、@好友、删除等操作，且无需复杂的样式操作，选择使用方式二基于Span进行内容管理更为合适。
+[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)组件提供两套内容管理接口，方式一使用RichEditor(options: [RichEditorStyledStringOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditorstyledstringoptions12))接口创建基于[属性字符串（StyledString/MutableStyledString）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-styled-string)进行内容管理的组件，方式二使用RichEditor(value: [RichEditorOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditoroptions))接口创建基于Span进行内容管理的组件。在本文内容发布场景中需要频繁进行输入文字、添加表情、@好友、删除等操作，且无需复杂的样式操作，选择使用方式二基于Span进行内容管理更为合适。
  
 
 - 方式一：基于属性字符串管理
@@ -103,7 +103,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/UmnxbLC_Sd6Wy-qiHBukvQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/mqip5VPeR2-zOHSj8U3JgA/note_3.0-zh-cn.png) 
 
 为了方便表述，对通过addTextSpan()方法和addBuilderSpan()方法添加到编辑区域的内容分别命名为textSpan和builderSpan。
  
@@ -152,14 +152,14 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击下方表情按钮，系统键盘切换为表情面板。点击表情图标，会在编辑区域光标后方添加对应的表情内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/I8g9BkGKRW6tv9SLqod3NA/zh-cn_image_0000002428774296.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/tcs2xWlXQYKfsmnsABg4nQ/zh-cn_image_0000002806947336.gif)
  
  
 []()[]()
 #### [h2]开发步骤
 
 
-- 使用[customKeyboard(value: CustomBuilder, options?: KeyboardOptions)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#customkeyboard)属性给编辑区域绑定自定义键盘，通过状态变量isEmojiKeyboard控制系统键盘和自定义键盘（表情面板）的切换。并设置[KeyboardOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#keyboardoptions12)参数中的supportAvoidance属性值为true，使自定义键盘也支持避让功能。
+- 使用[customKeyboard](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#customkeyboard)属性给编辑区域绑定自定义键盘，通过状态变量isEmojiKeyboard控制系统键盘和自定义键盘（表情面板）的切换。并设置[KeyboardOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#keyboardoptions12)参数中的supportAvoidance属性值为true，使自定义键盘也支持避让功能。
 ```typescript
 @Link isEmojiKeyboard: boolean;
 // ...
@@ -209,7 +209,7 @@ addImageSpan(value: ResourceStr) {
  
 添加话题、标题与@好友逻辑一致。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/iZ9IcLrvQmWh_tUNUT9MeA/zh-cn_image_0000002462252949.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/tcW6e68oQi2zyvLlHfXTzw/zh-cn_image_0000002807107254.gif)
  
  
 []()[]()
@@ -321,7 +321,7 @@ aboutToIMEInput: (value: RichEditorInsertValue) => boolean = value => {
 
 光标不可落入@好友文本的内部。当用户点击或选中@好友这种自定义内容时，光标应自动跳转到内容的开始或结束位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/6QZxbA6MQw-5MJQzSEVF_Q/zh-cn_image_0000002462133105.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/LaYqmJDAQE6i1j0Q7hDuuQ/zh-cn_image_0000002835386999.gif)
  
  
 []()[]()
@@ -359,7 +359,7 @@ onSelectionChange: (range: RichEditorRange) => void = range => {
 
 - 当选中内容发生变化时，在[onSelect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#onselect)事件的回调函数中获取选中内容的起始位置和结束位置。
 
-- 当它们处于同一个自定义内容的textSpan中间时，更新两个光标的位置到该textSpan的起始位置和结束为止。
+- 当它们处于同一个自定义内容的textSpan中间时，更新两个光标的位置到该textSpan的起始位置和结束位置。
 
 - 否则，更新两个光标的位置到各自就近的textSpan边缘。
 
@@ -367,7 +367,7 @@ onSelectionChange: (range: RichEditorRange) => void = range => {
 最后通过setSelection()方法设置计算后的选中区域。
  
 ```screen
-onSelect: (selection: RichEditorSelection) => void = richEditorSelection => {
+public onSelect: (selection: RichEditorSelection) => void = richEditorSelection => {
   const caretStart = richEditorSelection.selection[0];
   const caretEnd = richEditorSelection.selection[1];
   // Determine if the selected content lies within a single textSpan.
@@ -380,8 +380,8 @@ onSelect: (selection: RichEditorSelection) => void = richEditorSelection => {
     return;
   }
   // Both values being -1 indicates clear selection operation.
-  if (caretStart === -1 && caretEnd ===  -1) {
-    return
+  if (caretStart === -1 && caretEnd === -1) {
+    return;
   }
   const selectionStart = this.snapCaretToTextSpanBoundary(caretStart);
   const selectionEnd = this.snapCaretToTextSpanBoundary(caretEnd);
@@ -401,7 +401,7 @@ onSelect: (selection: RichEditorSelection) => void = richEditorSelection => {
 
 点击软键盘删除按钮，光标前待删除的是@好友等自定义内容时，则作为整体删除。其余内容删除时无需额外处理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/DVGgW6K5Rm69ecbj1G1MzQ/zh-cn_image_0000002428614484.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YnLuP824R3SCGMMxzLl8Bw/zh-cn_image_0000002806947338.gif)
  
  
 []()[]()
@@ -499,7 +499,7 @@ getData(): CustomSpan[] {
  
 
 - 图中内容通过getData()方法生成的数据序列化后的数据如下，如何与服务端交互或使用这些数据，根据业务需求调整即可。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/u0r3oJJZT1KAqWillD8yhQ/zh-cn_image_0000002428774300.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/k7zxW-pUQPC4EQnPGSqWLA/zh-cn_image_0000002835546973.png)
 ```json
 [{
   "value": "Hello"

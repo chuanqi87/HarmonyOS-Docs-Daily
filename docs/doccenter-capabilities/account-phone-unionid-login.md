@@ -33,7 +33,7 @@
      
 若应用需同时获取手机号和UnionID完成用户登录，Account Kit提供了同时获取手机号和UnionID的华为账号一键登录按钮。应用可以将华为账号一键登录按钮嵌入自有的登录页，使用登录按钮获取手机号和UnionID，实现用户登录。设备登录华为账号（该账号已绑定手机号）后，一键登录获取手机号可不依赖设备插SIM卡。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/hGZGd2p9RDa0tWfFia3_NQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/WpILxJ1jRgKBhu0iPm-hhg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -65,7 +65,7 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
       
       
 -        
-应用在用户同意后获取到手机号，需要根据自身业务场景判断使用的方式，必要时增加其他安全验证手段，比如对二次放号的判断。
+应用在用户同意后获取到手机号，需要根据自身业务场景判断使用的方式，必要时增加其他安全验证手段，比如对二次放号的判断。应用在用户同意后获取到完整手机号，需要调用[getMobileNumberConsistency](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#getmobilenumberconsistency)接口校验该手机号与华为账号绑定手机号、当前设备SIM卡之间的一致性关系，将号卡一致性状态作为风控因子之一，判断是否触发必要的安全验证。
       
       
 -        
@@ -85,15 +85,15 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
      []()[]()     
 #### 用户体验设计
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/fF8Q6KmaS4GYhz9Y-FMcAw/zh-cn_image_0000002792877848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8-VrEk9QQ8mQKcsth8sTTA/zh-cn_image_0000002834465927.png)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/8Bif62H9Q_GNTTl1thZIeA/zh-cn_image_0000002821837755.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/KKMUFaOXSF-LzhmGdl0Isg/zh-cn_image_0000002806146174.png)
     
     
      []()[]()     
 #### 登录页面UX设计规范
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/rYgwjc1nQVq6YocfvEOxRw/zh-cn_image_0000002821757757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Lt4r3EmJTJKYaDxrgfz5nw/zh-cn_image_0000002834385933.png)
      
 一键登录按钮的用户体验和UX设计需符合[【华为账号一键登录】按钮](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/id-0000001880001344#section41792374210)规范，用户体验设计图2中的华为标志按钮可参考[华为账号登录视觉规范](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/id-0000001880001344#section61791745172816)中的样式三。不符合规范的UX设计可能会对应用上架和用户体验带来影响。一键登录按钮的样式设计具体可以参考[华为账号登录按钮类型](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-component-manager#style)。
     
@@ -103,9 +103,9 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
      
 用户使用华为账号一键登录能力，注册/登录应用时，可能存在多种场景，应用可参照以下流程，根据自身业务场景进行设计。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/d8Wsxcz_R1aYlV0JGIDibQ/zh-cn_image_0000002793037820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/OaZjxdkYR8OZ67Fc9D_Ckg/zh-cn_image_0000002805986246.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ARfOe0boRsKYt-Fhiu3s1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/64VgXFJYR2eSLmJja77Nrw/note_3.0-zh-cn.png)       
        
 将UnionID/OpenID和手机号同时与应用账号建立关联，可以为用户带来更多便利的功能。如：实现[静默登录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-silent-login)、[获取华为账号用户信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-get-user-info-overview)、[获取华为账号风险等级](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-get-risklevel-byquicklogin)等。实现免用户操作登录，获得安全快捷的应用登录体验。
       
@@ -123,7 +123,7 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
      
 图1 华为账号一键登录（用户首次登录应用）流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/1CYNePiuRLyB0FBo5LFNeQ/zh-cn_image_0000002792877850.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/a5Vz4aHrQ7ulydvL3mPVhg/zh-cn_image_0000002834465929.png)
      
 流程说明：
      
@@ -133,9 +133,17 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
        
         
 - 用户打开应用后，应用scope传quickLoginAnonymousPhone调用[AuthorizationWithHuaweiIDRequest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#authorizationwithhuaweiidrequest)授权请求获取匿名手机号。如果获取到匿名手机号为空，应用需要展示其他登录方式。         
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/XTMwdEeSRqi8KgY4aGIXfw/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/AS3ARddjSI6JYKM0J0Ub6A/note_3.0-zh-cn.png)           
            
+            
+-              
 获取匿名手机号时建议设置超时处理，推荐设置5秒以保证用户体验。
+            
+            
+-              
+若预取号未获取到匿名手机号，则无法通过华为账号一键登录完成登录，应用需要展示其他登录方式页面。
+            
+           
           
          
 
@@ -145,8 +153,10 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
       
       
 -        
-展示一键登录页面阶段（序号5）：
+展示登录页面阶段（序号5）：
        
+        
+- 未获取到匿名手机号，需要展示其他登录方式页面。
         
 - 获取到的匿名手机号需要展示在页面上并设置好隐私协议，设置登录按钮类型为LoginType.QUICK_LOGIN，展示包含[LoginWithHuaweiIDButton](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-huawei-id-button#loginwithhuaweiidbutton)组件的一键登录页面。应用可结合实际登录风控场景，通过组件参数传入风险等级标识以[获取华为账号风险等级](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-get-risklevel-byquicklogin)，从而对恶意账号进行风控，提升应用的安全等级。
        
@@ -159,6 +169,8 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
 - 用户同意协议后，点击华为账号一键登录按钮，应用可以通过[HuaweiIDCredential](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-component-manager#huaweiidcredential)获取到Authorization Code等数据。
         
 - 将获取的Authorization Code数据传给应用服务端，应用服务端通过Authorization Code调用[/oauth2/v6/quickLogin/getPhoneNumber接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-user-info-quicklogin-by-code#接口原型)获取用户完整手机号和UnionID、OpenID。
+        
+- 应用在获取到完整手机号与UnionID/OpenID后，调用[getMobileNumberConsistency](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#getmobilenumberconsistency)接口，校验该手机号与华为账号绑定手机号、当前设备SIM卡之间的一致性关系，将号卡一致性状态作为风控因子之一，判断是否触发必要的安全验证。
         
 - 应用通过关联用户手机号和UnionID、OpenID完成用户登录。
        
@@ -173,7 +185,7 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
      
 图2 华为账号一键登录（用户非首次登录应用）流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/J2eFpWYiRT251rE1wlMZNQ/zh-cn_image_0000002821837757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Aw3I9mOUR26D7ygbc5xWZQ/zh-cn_image_0000002806146176.png)
      
 流程说明：
      
@@ -223,7 +235,7 @@ Account Kit调用系统能力获取华为账号登录设备上的SIM卡手机号
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/fNEyTrE_S6qS083-eTumWA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/YPvIpOEaRquogF6AZaZBuQ/caution_3.0-zh-cn.png)       
        
 上述接口需在页面或自定义组件生命周期内调用。
       
@@ -283,7 +295,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
        
 调用[authentication](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication)模块的[AuthorizationWithHuaweiIDRequest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#authorizationwithhuaweiidrequest)请求获取华为账号用户的匿名手机号。匿名手机号用于登录页面展示。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Ctio0j4wQyuJ4GTFe4TJ1g/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ff0LII-IRnGO9UtyJUs_4Q/caution_3.0-zh-cn.png)         
          
 该场景下forceAuthorization参数需设置为false。
         
@@ -400,7 +412,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
       
       
 -        
-展示一键登录页面并获取Authorization Code
+展示登录页面并获取Authorization Code
        
 将获取到的匿名手机号设置给下面QuickLoginButtonComponent组件示例代码中的quickLoginAnonymousPhone变量，调用[LoginWithHuaweiIDButton](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-huawei-id-button#loginwithhuaweiidbutton)组件，实现应用自己的登录页面，并展示华为账号一键登录按钮和华为账号用户认证协议（Account Kit提供跳转链接，应用需实现协议跳转，参见[约束与限制](#约束与限制)第2点），用户同意协议并点击一键登录按钮后，可获取到Authorization Code，将该值传给应用服务端用于获取用户信息（完整手机号、UnionID、OpenID）。通过code凭证获取用户信息可以有效避免因数据遍历、身份伪造、重放攻击导致的安全风险。
        
@@ -1087,7 +1099,7 @@ struct WebPage {
      
 1）如已关联，结合风控、安全因素及自身业务场景判断，可展示已关联的账号，由用户选择是否使用华为账号登录应用，或免用户操作，静默登录应用，客户端开发结束。
      
-2）如未关联，则参考[首次登录应用开发流程](#用户首次登录应用-1)中的展示一键登录页面并获取Authorization Code继续开发。
+2）如未关联，则参考[首次登录应用开发流程](#用户首次登录应用-1)中的展示登录页面并获取Authorization Code继续开发。
     
     
      []()[]()     
@@ -1105,7 +1117,7 @@ struct WebPage {
 -        
 在左侧目录中点击选中AccountKit > QuickLoginButton，并拖拽至新创建的容器中。即可在当前位置插入相应的代码片段。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/iXHzkVIiT5GhPemW0QA41Q/zh-cn_image_0000002821757759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Jj4INfv9SfWzX_0DAnEAhg/zh-cn_image_0000002834385935.png)
        
 若代码片段插入失败，可查询[快速插入场景化代码片段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-kit-assistant)的说明排查原因。
       
@@ -1167,7 +1179,7 @@ struct WebPage {
      
 业务流程：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/IY2uwEPmQba636hGZJTWSg/zh-cn_image_0000002793037822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Wlvz5yj1SlmuDrobDDAzsQ/zh-cn_image_0000002805986248.png)
      
       
 - 准备：
@@ -1185,7 +1197,7 @@ struct WebPage {
 -          
 在应用客户端调用应用服务端提供的接口，将Authorization Code传输给应用的服务端。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Bo72nxOOT2iGr3AL9aliLg/caution_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/FaV_gxwUQxWJKC-nKdNdPA/caution_3.0-zh-cn.png)           
            
 应用客户端与应用服务端的交互安全需要应用自行保证。
           
@@ -1256,6 +1268,10 @@ export function rcpRequest(authCode: string) {
         
         
 -          
+应用客户端在获取到完整手机号后，调用[getMobileNumberConsistency](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-authentication#getmobilenumberconsistency)接口，校验该手机号与华为账号绑定手机号、当前设备SIM卡之间的一致性关系，将号卡一致性状态作为风控因子之一，判断是否触发必要的安全验证。
+        
+        
+-          
 保存或更新用户信息到应用服务端，完成处理后，返回登录用户的信息至应用客户端。
         
        
@@ -1272,7 +1288,7 @@ export function rcpRequest(authCode: string) {
 -        
 在客户端获取到Authorization Code之后，传送给服务端接口；在服务端使用Authorization Code获取华为账号绑定的手机号、UnionID、OpenID。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/jJr9F_7HTWirXwJ2a0WUjA/zh-cn_image_0000002792877852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/f1GGesNlTjW44Woq-Cg-dQ/zh-cn_image_0000002834465931.png)
       
       
 -        
@@ -1284,7 +1300,7 @@ export function rcpRequest(authCode: string) {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Tvrc536ZSLShNz-R1MJr_A/zh-cn_image_0000002821837759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/CzZNOHL3TQiI4T1FyKx42A/zh-cn_image_0000002806146178.png)
     
     
      []()[]()     

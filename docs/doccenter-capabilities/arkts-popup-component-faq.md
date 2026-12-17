@@ -23,7 +23,7 @@ Popup气泡优先在开发者设置的placement位置显示，当空间不足时
 -        
 Popup气泡的默认显示区域是绑定组件以外的窗口区域，如下示意图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/IKGV4xHxTPya_6KTXqrFfw/zh-cn_image_0000002821836991.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/qwxU97MOQ7altAEvUTJIlg/zh-cn_image_0000002805985462.png)
       
       
 -        

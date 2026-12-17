@@ -19,7 +19,7 @@ AOD（Always On Display，熄屏显示）界面实时显示当前导航状态和
 
  | 应用内体验  | 熄屏导航体验 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/zFbRuZzWTN20CO_EvnHS3A/zh-cn_image_0000002792877510.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/pZHkohdKTJuWn3eeSwAosw/zh-cn_image_0000002821837417.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/6SntLt1ESm-uGaxhclT33A/zh-cn_image_0000002805985900.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/MauK1guvTF2U3FLepNs1sg/zh-cn_image_0000002834465583.png) 
   
  
  
@@ -41,7 +41,7 @@ AOD（Always On Display，熄屏显示）界面实时显示当前导航状态和
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/yAXFnSZvRMiqKSOCh_yhFA/zh-cn_image_0000002821757419.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Y3nLJnuoSgWbxMjpCxrukw/zh-cn_image_0000002806145834.png)
  
 说明：
  
@@ -63,7 +63,7 @@ AOD（Always On Display，熄屏显示）界面实时显示当前导航状态和
 - 无能力约束，熄屏导航数据依旧来源于应用，熄屏导航时开发者仍可支持联网功能、可支持连接wearable设备数据（如步数、心率等）。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/jcNfOgNzTjO63iumCa901g/zh-cn_image_0000002793037482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/BMeCS5HcSR6yxBgZ3P8wtg/zh-cn_image_0000002834385593.png)
  
 说明：
  

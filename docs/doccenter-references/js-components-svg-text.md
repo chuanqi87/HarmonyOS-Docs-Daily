@@ -6,7 +6,7 @@
 
 文本，用于呈现一段信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Koy3C-RMSnqme_0B3ul76Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/I_t9sOufRH24E9F85kKsSg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -114,7 +114,7 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-MGG09OFRfSOF0NIaEJjIA/zh-cn_image_0000002821759453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/KMFEHHAZSn6mniP_9xoGcw/zh-cn_image_0000002806147862.png)
  
 属性动画示例
  
@@ -143,7 +143,7 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/eQcWtpaTQ-2EGm7fKdc_yA/zh-cn_image_0000002793039524.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/pwts5LBDTUOOHJlpl7OVyA/zh-cn_image_0000002834387615.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -158,7 +158,7 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/cu_y3Bh0RI2wB37Ji1Auig/zh-cn_image_0000002792879550.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/7Aq4NTzhTHSN5clpEbVBIw/zh-cn_image_0000002805987926.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -177,4 +177,4 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/dRxnHEs5S9yHcQHvcfvOhA/zh-cn_image_0000002821839457.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/sDOpERyGQZuVOkCvbTnn2w/zh-cn_image_0000002834467615.gif)

@@ -7,7 +7,7 @@
      []()[]()     
 #### 概述
      
-剪贴板分为本地剪贴板和跨设备剪贴板，本地剪贴板提供设备内的内容复制粘贴，跨设备剪贴板提供跨设备的内容复制粘贴。跨设备剪贴板通过全场景协同能力同步剪贴板内容，实现手机、PC/2in1、平板等设备间的无缝数据互通。
+剪贴板分为本地剪贴板和跨设备剪贴板，本地剪贴板提供设备内的内容复制粘贴，跨设备剪贴板提供跨设备的内容复制粘贴。跨设备剪贴板通过全场景协同能力同步剪贴板内容，实现手机、电脑、平板等设备间的无缝数据互通。
      
 当用户拥有多台设备时，可以通过跨设备剪贴板的功能，在A设备的应用上复制一段内容，粘贴到B设备的应用中，高效地完成多设备间的内容共享，其核心价值在于提升多设备协作效率。
     
@@ -67,7 +67,7 @@ await systemPasteboard.setData(pasteData);
      
 首先，应用在启动时或从后台进入前台时，在[onPageShow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#onpageshow)生命周期中检查系统剪贴板中是否包含URI类型数据。URI类型数据存在时检查权限ohos.permission.READ_PASTEBOARD是否已授权。确认权限授权后，使用[getData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getdata9)方法获取系统剪贴板内的数据，并使用[getPrimaryUri()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getprimaryuri7)方法获取单URI类型的数据。校验数据格式正确后，拉起弹窗询问用户是否需要执行跳转。
      
-```typescript
+```screen
 onPageShow(): void {
   let systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
   try {
@@ -107,7 +107,7 @@ checkPermissionGrant(): void {
   if (hasPermission) {
     let systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
     systemPasteboard.getData().then((pasteData: pasteboard.PasteData) => {
-      this.uri = pasteData.getPrimaryUri();
+      this.uri = pasteData.getPrimaryUri().replace('scheme://', '');
       if (this.uri === 'PageABuilder' || this.uri === 'PageBBuilder') {
         this.dialogControllerImage.open();
       }
@@ -133,40 +133,45 @@ checkPermissionGrant(): void {
      
 创建[PasteData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#pastedata)类型对象pasteData，通过PasteData.[getRecord()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getrecord9)方法获取数据条目[PasteDataRecord](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#pastedatarecord7)。本示例中使用[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)组件实现富文本数据的初始化，开发者可以选择其他富文本实现方案读取粘贴富文本数据。使用初始化RichEditor组件[RichEditorStyledStringController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditorstyledstringcontroller12)控制器的[getStyledString()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#getstyledstring12)方法获取富文本框内的数据。根据需要的数据类型，使用PasteDataRecord.[addEntry()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#addentry14)方法向条目中添加多种类型的数据。最后，调用[setData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#setdata9)方法将包含多样式数据的对象pasteData存入系统剪贴板。需要注意，PasteDataRecord 仅支持单个PixelMap数据传输，如需传输多个PixelMap，需要向PasteData中存入多个PasteDataRecord分别保存PixelMap。
      
-```typescript
-let pasteData: pasteboard.PasteData = pasteboard.createData(pasteboard.MIMETYPE_TEXT_PLAIN, '');
-let record: pasteboard.PasteDataRecord = pasteData.getRecord(0);
+```screen
+try {
+  let pasteData: pasteboard.PasteData = pasteboard.createData(pasteboard.MIMETYPE_TEXT_PLAIN, '');
+  let record: pasteboard.PasteDataRecord = pasteData.getRecord(0);
 
-let styledString: StyledString = this.editController.getStyledString();
-let html: string = StyledString.toHtml(styledString);
+  let styledString: StyledString = this.editController.getStyledString();
+  let html: string = StyledString.toHtml(styledString);
 
-record.addEntry(pasteboard.MIMETYPE_TEXT_HTML, html);
-record.addEntry(pasteboard.MIMETYPE_TEXT_PLAIN, styledString.getString());
-const htmlSpans = this.pastePixelMapController.fromStyledString(styledString);
-if (!htmlSpans || htmlSpans.length < 1) {
-  return;
-}
-for (let i = 0; i < htmlSpans.length; i++) {
-  const span = htmlSpans[i];
-  if (!!(span as RichEditorImageSpanResult)?.valuePixelMap) {
-    const pixelMap = (span as RichEditorImageSpanResult)?.valuePixelMap;
-    record.addEntry(pasteboard.MIMETYPE_PIXELMAP, pixelMap);
-    break;
+  record.addEntry(pasteboard.MIMETYPE_TEXT_HTML, html);
+  record.addEntry(pasteboard.MIMETYPE_TEXT_PLAIN, styledString.getString());
+  const htmlSpans = this.pastePixelMapController.fromStyledString(styledString);
+  if (!htmlSpans || htmlSpans.length < 1) {
+    return;
   }
-}
+  for (let i = 0; i < htmlSpans.length; i++) {
+    const span = htmlSpans[i];
+    if (!!(span as RichEditorImageSpanResult)?.valuePixelMap) {
+      const pixelMap = (span as RichEditorImageSpanResult)?.valuePixelMap;
+      record.addEntry(pasteboard.MIMETYPE_PIXELMAP, pixelMap);
+      break;
+    }
+  }
 
-let systemPasteBoard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
-await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
+  let systemPasteBoard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
+  await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
+    hilog.error(0x0000, '[PasteBoard]',
+      `Failed to set pastedata. Code: ${err.code}, message: ${err.message}`);
+  });
+} catch (error) {
   hilog.error(0x0000, '[PasteBoard]',
-    `Failed to set pastedata. Code: ${err.code}, message: ${err.message}`);
-});
+    `Failed to copy. Code: ${error.code}, message: ${error.message}`);
+}
 ```
      
 实现多样式数据读取
      
       
 - 数据写入系统剪贴板后，[使用粘贴控件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pastebutton)获得临时授权读取剪贴板数据。直接点击粘贴按钮，使用[getData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getdata9)方法，即可直接读取系统剪贴板的内容。       
-```typescript
+```screen
 PasteButton()
 // ...
   .onClick(async (_event: ClickEvent, result: PasteButtonOnClickResult) => {
@@ -174,7 +179,7 @@ PasteButton()
       try {
         // ...
         let systemPasteBoard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
-        let gettedData = await systemPasteBoard.getData();
+        let gotData = await systemPasteBoard.getData();
         // ...
       } catch {
         (err: BusinessError) => {
@@ -187,7 +192,7 @@ PasteButton()
 
       
 - 对于存储在系统剪贴板中的多样式数据，使用PasteDataRecord.[getValidTypes()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getvalidtypes14)方法获取剪贴板中数据类型与传入参数类型的交集的数据类型数组，交集结果表示请求的类型在剪贴板中存在。遍历数据类型数组，使用PasteDataRecord.[getData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pasteboard#getdata14)方法获取对应类型的数据，通过不同RichEditor组件的控制器，实现不同类型数据的粘贴。请注意若剪贴板中不存在请求的数据类型，则对应类型的粘贴操作无法执行，对应RichEditor组件中内容不做更新。       
-```typescript
+```screen
 PasteButton()
 // ...
   .onClick(async (_event: ClickEvent, result: PasteButtonOnClickResult) => {
@@ -195,14 +200,14 @@ PasteButton()
       try {
         // ...
         let systemPasteBoard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
-        let gettedData = await systemPasteBoard.getData();
-        if (gettedData.getRecordCount() <= 0) {
+        let gotData = await systemPasteBoard.getData();
+        if (gotData.getRecordCount() <= 0) {
           return;
         }
 
         let isPastedSuccess: boolean = false;
-        for (let i = 0; i < gettedData.getRecordCount(); i++) {
-          let record = gettedData.getRecord(i);
+        for (let i = 0; i < gotData.getRecordCount(); i++) {
+          let record = gotData.getRecord(i);
           let targetTypes: string[] = [
             pasteboard.MIMETYPE_TEXT_HTML,
             pasteboard.MIMETYPE_TEXT_PLAIN,
@@ -271,10 +276,15 @@ PasteButton()
 let filesDir = uiContext?.getHostContext()!.filesDir;
 let fileFullName = filesDir + '/test1.txt';
 hilog.info(0x0000, '[ProgressBar]', 'The fileFullName of str is:' + fileFullName);
-let file = fileIo.openSync(fileFullName, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE);
-let writeLen = fileIo.writeSync(file.fd, VALUE_TEST_STRING_ELEMENT);
-hilog.info(0x0000, '[ProgressBar]', 'The size of str is: ' + writeLen);
-fileIo.closeSync(file);
+try {
+  let file = fileIo.openSync(fileFullName, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE);
+  let writeLen = fileIo.writeSync(file.fd, VALUE_TEST_STRING_ELEMENT);
+  hilog.info(0x0000, '[ProgressBar]', 'The size of str is: ' + writeLen);
+  fileIo.closeSync(file);
+} catch (error) {
+  hilog.error(0x0000, '[ProgressBar]',
+    `Failed to oprate fileIo. Code: ${error.code}, message: ${error.message}`);
+}
 let pasteData =
   pasteboard.createData(pasteboard.MIMETYPE_TEXT_URI, fileUri.getUriFromPath(fileFullName));
 
@@ -292,7 +302,7 @@ await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
 ```screen
 PasteButton()
 // ...
-  .onClick(async (event: ClickEvent, result: PasteButtonOnClickResult) => {
+  .onClick(async (_event: ClickEvent, result: PasteButtonOnClickResult) => {
     if (result === PasteButtonOnClickResult.SUCCESS) {
       let systemPasteboard = pasteboard.getSystemPasteboard();
       let ProgressListener = (progress: pasteboard.ProgressInfo) => {
@@ -308,11 +318,15 @@ PasteButton()
         progressListener: ProgressListener
       };
       try {
-        await systemPasteboard.getDataWithProgress(params).then((data) => {
+        await systemPasteboard.getDataWithProgress(params).then((_data) => {
           hilog.info(0x0000, '[ProgressBar]', 'getDataWithProgress success');
-          fileIo.unlink(dstUri);
+          fileIo.unlink(dstUri).catch((error: BusinessError) => {
+            hilog.error(0x0000, '[ProgressBar]',
+              `unlink failed, cause code: ${error.code}, message: ${error.message}`);
+          });
         }).catch((error: BusinessError) => {
-          hilog.error(0x0000, '[ProgressBar]', 'getDataWithProgress failed,error: ' + JSON.stringify(error));
+          hilog.error(0x0000, '[ProgressBar]',
+            `getDataWithProgress failed, cause code: ${error.code}, message: ${error.message}`);
         })
       } catch (err) {
         hilog.error(0x0000, '[ProgressBar]',

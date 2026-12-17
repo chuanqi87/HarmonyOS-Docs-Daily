@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance)
 
 []()[]()  
-# gamePerformance（游戏场景感知）
+# gamePerformance (游戏场景感知)
  
 
 本模块提供接入Game Service Kit的游戏场景感知能力。
@@ -497,7 +497,7 @@ GPU当前频点，单位：KHz。
  
 起始版本： 5.0.0(12)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/lFkXX-AfQoe1mi-K7rNjMw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/jwWr9SwySZ-jTtGYnNVkEQ/caution_3.0-zh-cn.png) 
  
 gamePlayerId、teamPlayerId和thirdOpenId不能同时为空。
   
@@ -546,7 +546,7 @@ gamePlayerId、teamPlayerId和thirdOpenId不能同时为空。
  
   - key取值固定为[DeviceInfoParameterKey](#deviceinfoparameterkey).THERMAL_TEMP_LEVEL。
  
-  - value为指定的温控档位值，取值参见[温控档位](#deviceinfo)。若不传值则指定为系统默认温控档位。
+  - value为指定的温控档位值，取值参见[DeviceInfo](#deviceinfo)。若不传值则指定为系统默认温控档位。
   
   
  
@@ -882,7 +882,7 @@ on(type: 'deviceStateChanged', callback: Callback<DeviceInfo>): void
  
 订阅设备状态变化。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/J5u9_-gJTuOrbM58_KrNxQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Yumkx7ihTByPzBvxKqwbhA/note_3.0-zh-cn.png) 
  
 Mali系列GPU不支持采集GPU性能信息，无法获取设备GPU性能信息。
   
@@ -948,7 +948,7 @@ on(type: 'deviceStateChanged', callback: Callback<DeviceInfo>, scope: Array<Devi
  
 按需订阅设备状态变化。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/vCmDvOT3QY6vWqOZbZ2W3w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/7Z1md4_wQkirPXFkp7D8dQ/note_3.0-zh-cn.png) 
  
 Mali系列GPU不支持采集GPU性能信息，无法获取设备GPU性能信息。
   
@@ -1092,7 +1092,7 @@ getDeviceInfoByScope(scope: Array<DeviceInfoParameter>): Promise<DeviceInfo>
  
 查询设备状态信息。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/PWl44-FAQH-Pnl9jIWrzww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/-mV6zDlNSPeK_51qHbYGBA/note_3.0-zh-cn.png) 
  
 Mali系列GPU不支持采集GPU性能信息，无法获取设备GPU性能信息。
   

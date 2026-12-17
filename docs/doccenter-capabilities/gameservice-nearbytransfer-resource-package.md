@@ -8,7 +8,7 @@
     
 游戏近场快传支持已安装游戏的玩家间传输游戏内资源包，节省玩家下载资源包所需的流量和时间。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/RoWLzS8CQHuU7PNix_Ywjw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Ku-GRLlTQfSIq4FxrsRpqg/note_3.0-zh-cn.png)      
       
 请确保在使用近场快传传输资源包时接收端游戏未在前台运行，否则将无法进行传输。
      
@@ -17,7 +17,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/A6UoAR5TTLaLspYzexPqHQ/zh-cn_image_0000002792878016.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/2YrxRBK1Sfi26f4fACI-2Q/zh-cn_image_0000002834466095.png)
      
       
 -        
@@ -37,7 +37,7 @@
 -        
 发送端近场快传服务向游戏发送建链成功connectNotify事件回调。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/swVQ_TUVRBO6MpBm-x8CPg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/GTIUANkVRDGAVabvOdanrA/note_3.0-zh-cn.png)         
          
 仅发送端有建链成功connectNotify事件回调，接收端收到[onCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#oncreate)或[onNewWant()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onnewwant)回调即代表建链成功。
         
@@ -95,7 +95,7 @@
 -        
 处理传输完成的资源文件后，可调用[destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-nearbytransfer#gamenearbytransferdestroy)销毁服务。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/kmq1Yv3mSkWlfymG3gvISQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/dx8nJk0dTIaxpM0bqG4Skw/note_3.0-zh-cn.png)         
          
           
 -            

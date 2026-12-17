@@ -102,6 +102,8 @@ enum HMS_FileManagerService_ErrCode
  | HMS_FILEMANAGERSERVICE_ERRCODE_SIDEBAR_FOLDER_ALREADY_EXIST = 1014015028  | 侧边栏文件夹已存在。 
  
  | HMS_FILEMANAGERSERVICE_ERRCODE_SIDEBAR_FOLDER_NOT_EXIST = 1014015029  | URI未位于侧边栏中。 
+ 
+ | HMS_FILEMANAGERSERVICE_ERRCODE_NOT_SYNC_ROOT = 1014015030  | URI不是云盘同步根。 
   
  
  
@@ -174,7 +176,9 @@ HMS_FileManagerService_ErrCode HMS_FileManagerService_AddToSidebar(HMS_FileManag
  
 [HMS_FILEMANAGERSERVICE_ERRCODE_SERVICE_ERROR](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_errcode) 1014000004 -服务错误。
  
-[HMS_FILEMANAGERSERVICE_ERRCODE_NOT_SYNC_FOLDER](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_errcode) 1014015024 -文件夹非云盘同步文件夹。
+[HMS_FILEMANAGERSERVICE_ERRCODE_NOT_SYNC_ROOT](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_errcode) 1014015030 -URI不是云盘同步根。
+ 
+[HMS_FILEMANAGERSERVICE_ERRCODE_BUNDLE_NAME_MISMATCH](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_errcode) 1014015026 -不允许操作其它应用添加的内容。
  
 [HMS_FILEMANAGERSERVICE_ERRCODE_URI_NOT_EXIST](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_errcode) 1014015027 -URI不存在。
  
@@ -226,7 +230,7 @@ HMS_FileManagerService_ErrCode HMS_FileManagerService_RemoveFromSidebar(HMS_File
  
 [HMS_FILEMANAGERSERVICE_ERRCODE_SERVICE_ERROR](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_errcode) 1014000004 -服务错误。
  
-[HMS_FILEMANAGERSERVICE_ERRCODE_NOT_SYNC_FOLDER](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_errcode) 1014015024 -文件夹非云盘同步文件夹。
+[HMS_FILEMANAGERSERVICE_ERRCODE_NOT_SYNC_ROOT](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_errcode) 1014015030 -URI不是云盘同步根。
  
 [HMS_FILEMANAGERSERVICE_ERRCODE_BUNDLE_NAME_MISMATCH](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_errcode) 1014015026 -不允许操作其它应用添加的内容。
  

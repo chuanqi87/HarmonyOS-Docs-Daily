@@ -9,7 +9,7 @@
      
 基于OpenGL ES图形API平台，超帧外插模式的主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/G_ul597fRr2NIQ11ZVsxHw/zh-cn_image_0000002821757715.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/-RQcl4XRRrCOV9XpsBNwOg/zh-cn_image_0000002806146132.png)
      
       
 -        
@@ -61,7 +61,7 @@
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/bUxQX59IScCHeNjdyikPwg/notice_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/pAQuaN0WQ6-Go0qVQql0Gg/notice_3.0-zh-cn.png)       
        
 外插模式需要标记模板缓冲的第8位，用于区分静态物体和动态物体。静态物体所占区域的模板值需标记为0xxx xxxx，动态物体所占区域的模板值需标记为1xxx xxxx，模板缓冲的低7位模板值开发者可自行设置。如果标记错误或漏标记，可能会造成超帧预测效果不准确，如运动物体边缘区域拖影等现象。
       

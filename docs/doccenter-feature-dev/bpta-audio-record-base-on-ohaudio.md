@@ -11,7 +11,7 @@
  
 基于OHAudio录制PCM音频（C++）实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/rm2NCkscTe-f_FOzagpGww/zh-cn_image_0000002524221068.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/PWd69s97S-SJN7scZjwmhA/zh-cn_image_0000002806947228.gif)
  
 本文的主要内容如下：
  
@@ -28,7 +28,7 @@
 OH_AudioCapturer仅支持PCM格式，同时支持设置低时延通路、静音打断和回声消除，适用于依赖Native层实现音频录制的场景。整个开发流程可以概括为：音频流构建器实例创建、音频采集参数配置、采集回调注册（各类事件监听）、采集器实例创建、采集的开始与停止以及资源的释放等。其中，事件监听主要包括音频输入流回调等。在创建完实例后，开发者可以调用相关方法使得音频录制流进入对应的状态。
  
 图1 OHAudio音频录制状态变化示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/x7V-VTXHQHK0VUuDkppO8Q/zh-cn_image_0000002555340937.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lIQZ5WP0RaawD2o2ReU7aw/zh-cn_image_0000002835386885.jpg)
  
  
  

@@ -40,8 +40,6 @@ ArkUI 检查器支持的功能包括：
 
 - 已连接设备并运行应用或启动调试。
 
-- 仅支持查看运行在前台的应用。
-
 - 仅支持全屏应用。
 
 - 不支持应用市场上架的发布签名应用。
@@ -52,22 +50,22 @@ ArkUI 检查器支持的功能包括：
 #### 操作步骤
 
 
-- 在DevEco Studio右侧边栏点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/dq7MaVrxTMCaB2uvJDibxA/zh-cn_image_0000002792001126.png)图标展开ArkUI 界面检查器。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/iYLA1FnKRBusDlK2ORoZmQ/zh-cn_image_0000002820681085.png)
+- 在DevEco Studio右侧边栏点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/OpfghKRDRaShdG0O4M1qiw/zh-cn_image_0000002798751180.png)图标展开ArkUI 界面检查器。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/116D4odGTludqWDOn4VjoQ/zh-cn_image_0000002827191109.png)
  
 
 - 在设备应用列表选择要查看的设备和设备上的进程。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/f-es62D_RbuMJRd7wXmr2A/zh-cn_image_0000002820721089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/RJqFXB2pQb-f4VM_OUwL3A/zh-cn_image_0000002827031147.png)
  
 
 - ArkUI 界面检查器上方区域显示当前设备的UI界面，左下方区域为当前的组件树结构，右下方区域为选中组件的属性信息。
-可以在左下方区域组件树上或在上方UI界面点击选择组件。当设备上UI发生变化时，可点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/jpAQSzG9QAyMWtx9cUepew/zh-cn_image_0000002792001122.png)按钮同步设备上的UI效果。
+可以在左下方区域组件树上或在上方UI界面点击选择组件。当设备上UI发生变化时，可点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/23EPrX1vT8WlfWYNwt3u-A/zh-cn_image_0000002827191107.png)按钮同步设备上的UI效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/YiAy8G7LRjy7hs9bh6Ye0w/zh-cn_image_0000002792001120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/BVhyU7fNRFOCmVfCRNNLJQ/zh-cn_image_0000002798591260.png)
  
 
-- 点击右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/DHyBKg8CTzG4ZhHIcdGWvQ/zh-cn_image_0000002791841150.png)按钮，可断开与设备的连接。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/KBR6Ksc6RCaFxUSP8n5jKw/zh-cn_image_0000002820721091.png)
+- 点击右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/OqZAc_5jQNifL6_xwY1ISQ/zh-cn_image_0000002798591268.png)按钮，可断开与设备的连接。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/2NloSvUSSbuHINzae7BkPQ/zh-cn_image_0000002827191111.png)
  
 
  
@@ -76,12 +74,12 @@ ArkUI 检查器支持的功能包括：
 #### 显示组件信息
 
 
-- 点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/80U7dOanQY-3p7-v18-9vA/zh-cn_image_0000002820721087.png)，勾选显示统计数据，可显示组件树组件信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/3F_MqLt-S9i22ylQvytYgQ/zh-cn_image_0000002820681079.png)
+- 点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/IJktKeZ6SN27oZY4DQXgqw/zh-cn_image_0000002798751178.png)，勾选显示统计数据，可显示组件树组件信息。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/4uL0tiYkRE6cX_D7clWrGA/zh-cn_image_0000002827031155.png)
  
 
-- 点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/tVSxzR2kRsmXw9P0D0ttsA/zh-cn_image_0000002820721093.png)，勾选显示隐藏组件，可显示隐藏的组件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/paG0QVMrQDyvlhkj8ooslw/zh-cn_image_0000002791841146.png)
+- 点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/LgP0HFP8RsSVswTZWTWAfA/zh-cn_image_0000002798591266.png)，勾选显示隐藏组件，可显示隐藏的组件。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/nMfDv4XtQfaQeFbu6CKbNg/zh-cn_image_0000002827031157.png)
  
 
  
@@ -90,12 +88,12 @@ ArkUI 检查器支持的功能包括：
 #### UI组件源码跳转
 
 
-- 点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0dC4ezmBRDeXZMW8hKoBlw/zh-cn_image_0000002791841148.png)按钮，在菜单中点击Application并选择相应模块，点击右侧编辑![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/CwiXSUbqRvOEIghPkExNmg/zh-cn_image_0000002792001124.png)按钮打开配置界面。在通用中，勾选启用源码行跳转，重新运行工程。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rNvsZlztTja_MKDqPitiOw/zh-cn_image_0000002820681083.png)
+- 点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/GIn8Sl7tR6eTwLcGGDR95w/zh-cn_image_0000002827031153.png)按钮，在菜单中点击Application并选择相应模块，点击右侧编辑![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/AuLq_WZPQa6hGFQa3SuQFQ/zh-cn_image_0000002798591256.png)按钮打开配置界面。在通用中，勾选启用源码行跳转，重新运行工程。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/C28SuPfcTBCjHNv9mI50LQ/zh-cn_image_0000002798751186.png)
  
 
 - 在ArkUI 检查器中，选中要进行源码跳转的UI组件。点击右下方的源码跳转，即可跳转到UI组件源码位置。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/9oE8XubLQ1W7XGeKCQldAw/zh-cn_image_0000002820721085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/T3pkQhzxQBqXgVJwFZ18Dg/zh-cn_image_0000002827031145.png)
  
 
  
@@ -103,9 +101,9 @@ ArkUI 检查器支持的功能包括：
 []()[]()
 #### 显示布局边框
 
-点击组件树上方的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/DNXY62fYRmW9q8CQlh11lg/zh-cn_image_0000002820681081.png)按钮，可显示当前页面组件的布局信息。
+点击组件树上方的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/NFCPehOsRL2KLkzu9HlQAw/zh-cn_image_0000002827191105.png)按钮，可显示当前页面组件的布局信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/BMUiQFS0R82QQ0zuLxjn0g/zh-cn_image_0000002791841152.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/_XqXNoTESG-88E2cz4A9Dg/zh-cn_image_0000002798751182.png)
  
  
 []()[]()
@@ -113,4 +111,4 @@ ArkUI 检查器支持的功能包括：
 
 点击组件，可以查看组件的状态变量，以及状态变量影响的下一层组件
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/qf3youcsS-yE2Q-EPG4m-A/zh-cn_image_0000002820681087.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/iJ1LnWbrQU6C9sBR9fZPzg/zh-cn_image_0000002798751184.png)

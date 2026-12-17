@@ -18,6 +18,8 @@
 
 - [napi_add_env_cleanup_hook/napi_remove_env_cleanup_hook调用报错，该如何处理？](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-faq-about-stability#napi_add_env_cleanup_hook调用报错该如何处理)
 
+- [napi_open_handle_scope与napi_close_handle_scope进行生命周期相关开发的典型错误场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-faq-about-stability#napi_open_handle_scope与napi_close_handle_scope进行生命周期相关开发典型错误场景)
+
  
   
 []()[]()
@@ -44,7 +46,7 @@
 
 - [是否存在便捷的NAPI回调ArkTS的方式？](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-faq-about-common-basic#是否存在便捷的回调arkts的方式)
 
-- [如何在C++调用从ArkTS传递过来的function？](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-ndk-26)
+- [如何在C++调用从ArkTS传递过来的function？](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq-0006)
 
 - [如何在遵循 Node-API 单一返回值约束的前提下，安全、高效地将多个返回值（包括结构化数据和指针信息）传递给 ArkTS 运行时环境，并确保数据类型的正确映射与内存管理的安全性？](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-faq-about-common-basic#如何确保数据类型的正确映射与内存管理的安全性)
 

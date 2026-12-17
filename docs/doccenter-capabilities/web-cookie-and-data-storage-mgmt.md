@@ -71,7 +71,7 @@ struct WebComponent {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/YsTzhr6oQI6eF41vDT7DWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/T79FoMlcSJiwSlVY8CPL2Q/note_3.0-zh-cn.png)       
        
 Cookie每30s周期性保存到磁盘中，也可以使用接口[saveCookieAsync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webcookiemanager#savecookieasync)进行强制落盘（PC/2in1和Tablet设备不会持久化session cookie，即使调用saveCookieAsync()，也不会将session cookie写入磁盘）。
        
@@ -188,6 +188,6 @@ struct WebComponent {
     
     
      []()[]()     
-#### [h2]ArkWeb组件对静态资源文件缓存的大小限制是多少？
+#### [h2]ArkWeb组件对静态资源文件缓存的大小限制是多少
      
 ArkWeb对于单个应用静态资源缓存的大小限制是100M。

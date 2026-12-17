@@ -74,6 +74,9 @@ export struct Rule_2_1_12 {
             this.eventInfo.customId = 'button1';
             accessibility.sendAccessibilityEvent(this.eventInfo).then(() => {
               console.info(`Succeeded in send event, eventInfo is: ${JSON.stringify(this.eventInfo)}`);
+            }).catch((error: BusinessError) => {
+              // 捕获事件发送失败（rejected）的异常。
+              console.error(`Failed to send event, code: ${error.code}, message: ${error.message}.`);
             });
           })
         Blank()

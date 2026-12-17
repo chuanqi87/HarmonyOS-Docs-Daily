@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/linking-kit-faq-0001)
 
 []()[]()  
-# App Linking跳转失败问题排查
+# App Linking常见问题排查
  
 
 Q：开发者在HarmonyOS 开发者中心开通了App Linking服务，并且在域名服务器上配置了对应文件，HarmonyOS 开发者中心上面也显示发布成功，但是点击跳转失败，提示16000019，是什么原因呢？
@@ -23,10 +23,6 @@ A：[16000019](https://developer.huawei.com/consumer/cn/doc/doccenter-references
 
 - 检查应用中指定的目标应用HAP包是否安装成功。
 
- 
-Q：HarmonyOS是否支持从短信链接跳转到指定App？
- 
-A：可以设置一个链接，点击此链接，就能拉起目标应用。然后把此链接放进短信中，即可实现从短信链接跳转App。此链接可以使用App Linking实现。设置链接具体操作步骤可参考[使用App Linking实现应用间跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startup)。
  
 Q：已接入扫码直达服务，如何在应用的生命周期内获取到对应的码值信息？
  
@@ -90,8 +86,6 @@ Q：在HarmonyOS 开发者中心创建应用链接时错出现报错：源JSON�
  
 A：报错是由于applinking.json文件中类型不对导致的，比如HarmonyOS应用在applinking.json文件中类型为atomicServices，或者元服务应用在applinking.json文件中类型为apps。需要改为对应的正确类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/rDDjjisFRRGdxhDmi3sTEA/zh-cn_image_0000002786368354.png)
- 
 Q：应用链接发布失败后，在域名服务器上重新完成了applinking.json配置文件放置，为何HarmonyOS 开发者中心显示的状态仍然是“失败”？
  
 A：应用链接发布失败后，重新设置applinking.json配置文件，并不会自动去刷新配置状态，需要在HarmonyOS 开发者中心平台重新发布配置。
@@ -127,3 +121,7 @@ A：目标应用已安装且域名校验通过时，点击链接直接拉起目�
 Q：第三方应用能否直接拉起已安装的目标应用？
  
 A：可以。在确定目标应用后，可直接拉起该应用，无需用户再次选择，也无需特殊权限，要求API版本大于12。
+ 
+Q：使用其他平台的App Linking SDK生成聚合链接（短链）后，在HarmonyOS手机自带浏览器中打开该链接，点击页面中的打开App按钮，为何打开的页面链接是intent://形式，而非生成链接时传入的deeplink？
+ 
+A：intent协议是其他平台的应用拉起协议，系统不支持该协议，该聚合链接在浏览器中打开时会触发intent协议，导致打开的页面链接是intent://形式，而非生成链接时传入的deeplink。建议适配上架HarmonyOS应用，上架后可通过App Linking聚合链接实现应用跳转。

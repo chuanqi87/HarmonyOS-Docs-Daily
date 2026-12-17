@@ -33,7 +33,7 @@
 -        
 导入Network Boost Kit模块。
        
-```typescript
+```TypeScript
 import { netHandover } from '@kit.NetworkBoostKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -42,7 +42,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 通过订阅的方式监听多网状态变化信息。
        
-```typescript
+```TypeScript
 try {
   netHandover.on('multiPathStateChange', (data: netHandover.MultiPathStateInfo) => {
     // 回调信息处理
@@ -52,8 +52,10 @@ try {
     console.info('on multiPathStateChange pathState:', data.pathState);
     console.info('on multiPathStateChange pathType:', data.pathType);
   });
+  // ...
 } catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```
       
@@ -61,10 +63,12 @@ try {
 -        
 当应用业务流程结束和应用退出时，取消订阅多网状态变化信息。
        
-```typescript
+```TypeScript
 try {
   netHandover.off('multiPathStateChange');
+  // ...
 } catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```

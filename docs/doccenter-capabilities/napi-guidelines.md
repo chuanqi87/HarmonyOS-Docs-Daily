@@ -156,7 +156,7 @@ if (status != napi_ok) {
  
 使用uv_queue_work方法，不会走Node-API框架，此时需要开发者自己合理使用napi_handle_scope来管理napi_value的生命周期。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/BLLays_1S0-i77zyYLHrcQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/C4kZoZQBS1aPeLiyws9M5Q/note_3.0-zh-cn.png) 
  
 本规则旨在强调napi_value生命周期情况，若只想往JS线程抛任务，不推荐使用uv_queue_work方法。如有抛任务的需要，请使用[napi_threadsafe_function系列](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-thread-safety)接口。
   
@@ -298,7 +298,7 @@ napi_create_arraybuffer等同于JS代码中的new ArrayBuffer(size)，其生成�
  
 基准性能测试结果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/-y5btA-ITE2zXtI6VO4mxQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/WbV4AlkAQ_K33K2FOPrg_w/note_3.0-zh-cn.png) 
  
 以下数据为千次循环写入累计数据，为更好的体现出差异，已对设备核心频率进行限制。
   
@@ -344,7 +344,7 @@ nm_register_func对应的函数需要加上修饰符static，防止与其他二�
  
 错误示例
  
-以下代码为二进制so文件的名为nativerender时的错误示例
+以下代码是二进制so文件名为nativerender时的错误示例
  
 ```cpp
 EXTERN_C_START
@@ -397,11 +397,11 @@ extern "C" __attribute__((constructor)) void RegisterModule()
  
 图一
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/KDkSaq6VQMunfwJzmnE-iQ/zh-cn_image_0000002792878518.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/_Zrf6dIQQDqNmjx9tN41Qw/zh-cn_image_0000002805986918.png)
  
 图二
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/1fEW2xo1RMqSLPfOrEsB8w/zh-cn_image_0000002821838425.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/qJ0gDwq9Rpqmu6OSFaCVQA/zh-cn_image_0000002834466601.png)
  
 正确示例：
  
@@ -574,8 +574,8 @@ napi_object_freeze等同于Object.freeze语义，freeze后对象的所有属性�
 
 [Native侧子线程与UI主线程通信](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native_subthread-to-uimain);
  
-[如何在Native侧C++子线程直接调用ArkTS接口，不用通过ArkTS侧触发回调](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs-V5/faqs-ndk-8-V5);
+[如何在Native侧C++子线程直接调用ArkTS接口，不用通过ArkTS侧触发回调](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ndk-8);
  
-[napi_env、napi_value实例是否可以跨worker线程共享](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs-V5/faqs-ndk-55-V5);
+[napi_env、napi_value实例是否可以跨worker线程共享](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ndk-55);
  
-[Native如何创建子线程，有什么约束，与主线程如何通信](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs-V5/faqs-ndk-68-V5).
+[Native如何创建子线程，有什么约束，与主线程如何通信](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-ndk-68).

@@ -7,11 +7,11 @@
      []()[]()     
 #### 接口介绍
      
-开发者可以查阅API文档，获取关键资产更新接口的详细说明：[OH_Asset_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-asset-api-h#oh_asset_update)。
+开发者可以查阅API文档，获取关键资产更新接口的详细说明：[OH_Asset_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-asset-api-h#oh_asset_update)。
      
 在更新关键资产时，关键资产属性的内容参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/bQj3KVJYTweXQvjdx757HA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/c6lAcPFbTQGAjp2luwmjfg/caution_3.0-zh-cn.png)       
        
 下表中“ASSET_TAG_ALIAS”和名称包含“ASSET_TAG_DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
       
@@ -149,7 +149,7 @@ attributesToUpdate的参数列表：
      []()[]()     
 #### 代码示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/m-2BTJoAQcaDUkJCFtCf0A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/gax4kdrCQLGiQ0m20_iwtQ/note_3.0-zh-cn.png)       
        
 在更新前，需确保已有关键资产，可参考[指南文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-native-add)新增关键资产，否则将抛出NOT_FOUND错误（错误码24000002）。
       

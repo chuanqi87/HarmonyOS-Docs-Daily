@@ -7,4 +7,4 @@
  
  
  
-- [使用AVTranscoder实现音视频转码(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ndk-avtranscoder-for-transcodering)
+- [使用AVTranscoder实现音视频转码(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ndk-avtranscoder-for-transcoding)

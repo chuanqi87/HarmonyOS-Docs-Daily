@@ -22,6 +22,9 @@
 - [input](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-input)
  
  
+- [keyboard-accessory](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-keyboard-accessory)
+ 
+ 
 - [label](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/components-label)
  
  

@@ -6,7 +6,7 @@
     
 着色器。画刷和画笔设置着色器后，会使用着色器效果而不是颜色属性去绘制，但此时画笔和画刷的透明度属性仍然生效。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Nn0JORy9TcSuAoElu1QizQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/xtfv_Q5MRiCcG60VxXtz-w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -261,7 +261,7 @@ static createLinearGradient(startPt: common2D.Point, endPt: common2D.Point, colo
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/JdkR07w6R5OdSwKMA2HvSw/zh-cn_image_0000002821759803.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/BuYxP4Q-SvWstCBTfnTEJw/zh-cn_image_0000002805988552.png)
      
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0后的显示效果。三角下标表示对应颜色的起始点和终点之间的相对位置，颜色之间使用渐变填充。
      
@@ -327,7 +327,7 @@ static createRadialGradient(centerPt: common2D.Point, radius: number, colors: Ar
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/LZ7l8vE8QxyIVs3x94sNtQ/zh-cn_image_0000002793039872.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/-GfjR7VSQreYVDigXav7nA/zh-cn_image_0000002834468245.png)
      
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0后的显示效果。三角下标表示对应颜色所在圆心和圆边界之间的相对位置，颜色之间使用渐变填充。
      
@@ -394,7 +394,7 @@ static createSweepGradient(centerPt: common2D.Point, colors: Array<number>, mode
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/OFXM2vrATE-GhqUDS0IeKw/zh-cn_image_0000002792879898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/o798k-mWQqGomg7-K1SmLw/zh-cn_image_0000002806148488.png)
      
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0，起始角度设置为0度，结束角度设置为180度后的显示效果。0.0对应0度的位置，0.75对应135度的位置，1.0对应180度的位置，颜色之间使用渐变填充。
      
@@ -463,7 +463,7 @@ static createConicalGradient(startPt: common2D.Point, startRadius: number, endPt
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/1Qv9jaiIQoy8Y2LMpRfSQQ/zh-cn_image_0000002821839803.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/iV8Kh8OCQySwf00BbXW1SQ/zh-cn_image_0000002834388249.png)
      
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.5和1.0的绘制结果。左侧为起始圆不在结束圆内的绘制结果，右侧为起始圆在结束圆内的绘制结果。
      

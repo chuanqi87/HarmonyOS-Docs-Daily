@@ -6,15 +6,15 @@
 
 支持debug模式启动调试，启动调试前选择对应的设备进行调试，可参考[debug启动调试](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-debug-arkts-debug)。
  
-在启动调试前，点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/QRDv0TzeQnyqVymsFoMCtA/zh-cn_image_0000002792001088.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/oPQrHdNSTUitne7MqhGT6w/zh-cn_image_0000002820721051.png)按钮打开配置界面。在调试器中选择调试类型为Dual (ArkTS/JS + Native) 、Native 或Detect Automatically，设置调试代码类型为C/C++。
+在启动调试前，点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/yuKEtGTvTceW4Q02-79a7w/zh-cn_image_0000002798591378.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/gCqjvds9TnGnKoWS4eTnuQ/zh-cn_image_0000002827191221.png)按钮打开配置界面。在调试器中选择调试类型为Dual (ArkTS/JS + Native) 、Native 或Detect Automatically，设置调试代码类型为C/C++。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/mWf3YpXLTFyE1WHdmWW7QQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/3zBeTWrtSq6VePQmGi9lrg/note_3.0-zh-cn.png) 
 
 Detect Automatically类型会根据当前工程是否为Native工程判断是否启动Native调试。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/HHXwr1yZQAG6cZWJ_1GiWg/zh-cn_image_0000002792001086.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/pOoORrjxQLiBwptHu1KuyA/zh-cn_image_0000002798751294.png)
  
 调试器中还支持自定义以下配置：
  

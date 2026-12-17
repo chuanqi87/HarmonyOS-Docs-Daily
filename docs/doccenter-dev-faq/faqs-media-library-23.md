@@ -122,7 +122,7 @@ Button('Pack Image')
 ```
  
 
-- 使用[AVTranscoder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avtranscoder)对动态照片的视频内容进行编码转换压缩。具体可参考：[使用AVTranscoder实现视频转码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcodering)。
+- 使用[AVTranscoder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avtranscoder)对动态照片的视频内容进行编码转换压缩。具体可参考：[使用AVTranscoder实现视频转码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcoding)。
 ```ts
 Button('Pack Video')
   .width('100%')

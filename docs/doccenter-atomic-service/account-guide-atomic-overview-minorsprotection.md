@@ -53,7 +53,7 @@
        
 开发者可在“设置 > 华为账号 > 家人共享 > 远程守护”开启远程守护。开启远程守护后，未成年人的设备上的系统未成年人模式会自动退出。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/cz6iQ8qVQQeTUenrH7pinQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/LRv0yxLuTdqpfP6YA1TbIA/note_3.0-zh-cn.png)         
          
 远程守护场景下，开发者从未成年人的设备（即登录年龄小于18周岁的华为账号的设备）获取到的年龄段信息为当前设备上登录的华为账号的年龄段信息，且未成年人账号的年龄会随时间成长，开放的年龄段可能会变化。
         
@@ -127,7 +127,7 @@
      
 未成年人模式详细接入体验可参考Account Kit提供的[SampleCode示例工程](https://gitcode.com/HarmonyOS_Samples/account-kit-samplecode-clientdemo-for-atomicservice-arkts)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/4jw3XK5QRhK4pZorsldPbg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/IVj-GD3wSy-02zZFoHUeHA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -171,7 +171,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/fKgvp9abShCh5L_IUL8JpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/fdNe9xQ6SqGFKp07Jup-Sg/note_3.0-zh-cn.png)       
        
 针对上述场景，建议先调用[canIUse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/syscap#使用caniuse判断syscap是否可调用)接口和[supportMinorsMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-minorsprotection#supportminorsmode)接口来判断当前设备环境是否支持系统的未成年人模式，否则在不支持的设备环境上调用系统未成年人模式相关接口，可能会造成程序崩溃：
        
@@ -220,7 +220,7 @@
 }
 ```
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/G08fJehtTh6aoIMbUJ_tUg/caution_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Eg_yv0v3TKWQ3Vagk-wQHA/caution_3.0-zh-cn.png)           
            
             
 -              
@@ -252,6 +252,6 @@
      []()[]()     
 #### 用户体验设计
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/d1BUofAKTjqm-ByWP1rlZQ/zh-cn_image_0000002797058352.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/OHuBz_IsSUiALdXFsRnhFg/zh-cn_image_0000002806148596.png)
      
 当元服务开启未成年人模式后，建议元服务主页样式参考以上UX设计，保障用户体验的一致性。

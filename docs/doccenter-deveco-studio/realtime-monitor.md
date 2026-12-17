@@ -46,7 +46,7 @@
 - Other Processes：其他进程的内存占用。在5.1 Release版本之前，cached缓存空间（内存会被系统自动回收）占用的内存被计入Other Processes内存中。
 
 - Free：未使用的内存。在5.1 Release版本及以后，cached缓存空间占用的内存被计入Free内存中。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/1YMrGTzCRf-s0ynhHIeINw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/azpDQk1JQia0NJolON3x6A/note_3.0-zh-cn.png) 
 
 当前应用内存展示的是应用的PSS值，如需了解内存详细信息请参考[内存分析介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations-memory)。此处的PSS值比hidumper略大，原因是hidumper计算过程中会执行取整操作，计算值偏小。
  
@@ -76,7 +76,7 @@
 - Network Traffic泳道：左侧区域内仪表盘展示了当前设备网络上行瞬时速率和下行瞬时速率，仪表盘右边展示了时间窗内上行总流量和下行总流量。右侧泳道柱状图则展示了时间窗内网络流量消耗的实时情况。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/7KABwpavSOyp8xieXQ0qdQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Zh9BgEOIR76iik9n8Gr8VA/note_3.0-zh-cn.png) 
 
 FPS、GPU、Temperature、*Device Current泳道显示的是所使用设备的实时信息，而非当前调优应用/元服务的信息。
  
@@ -89,17 +89,17 @@ FPS、GPU、Temperature、*Device Current泳道显示的是所使用设备的实
  
 
 - 启停控制
-点击会话区“Realtime Monitor”页签上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/F2nb4cibSV-gBNPiaQ06_w/zh-cn_image_0000002808766921.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/965AHZlaTAGpmTZzRqPH7A/zh-cn_image_0000002779407364.png)按钮或工具控制栏上的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/NOLdC9dtQga4610HHKtOrg/zh-cn_image_0000002779567346.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/-jS_QEVHRUK_kz2eo3O7rQ/zh-cn_image_0000002779407360.png)来即时控制实时监控界面的录制状态。
+点击会话区“Realtime Monitor”页签上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/J_UPWgGiTtOEvGOnPE0oJQ/zh-cn_image_0000002792863820.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/FJegw_VhQsCLGT-8M7kJiA/zh-cn_image_0000002792863818.png)按钮或工具控制栏上的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/VkhgBsi-SOmlRbNcauc2Kg/zh-cn_image_0000002821743723.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/9Yne2U8uSuCsxWOrjb0vCw/zh-cn_image_0000002793023778.png)来即时控制实时监控界面的录制状态。
  
 
 - 泳道筛选
-点击工具控制栏上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Kpfr5DbUSEuCu7bC1keutA/zh-cn_image_0000002808766925.png)按钮，可以选择泳道进行筛选。筛选无需录制的泳道，可以降低数据采集本身的开销，但同时会造成数据分析维度的减少。
+点击工具控制栏上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/0jHP1yLnRde9mQIqufiCYw/zh-cn_image_0000002792863816.png)按钮，可以选择泳道进行筛选。筛选无需录制的泳道，可以降低数据采集本身的开销，但同时会造成数据分析维度的减少。
  
 
 - 详细数据展示
 将鼠标悬浮于所关心的泳道数据上时，界面上会出现当前时间点的时间标线以及含有当前时间点上泳道详细数据的Tooltips。更进一步，当您将鼠标悬浮于时间轴上时，实时监控页面内的所有泳道均会以Tooltips展示出该时刻的数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/n2yC3947Tje8HtMFT6wj9w/zh-cn_image_0000002779407368.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/82pr1sxgSyWbZS4t_GBBxg/zh-cn_image_0000002821823729.png)
  
 
  
@@ -118,11 +118,11 @@ FPS、GPU、Temperature、*Device Current泳道显示的是所使用设备的实
 
 - [使用USB连接方式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-device#section171436512424)或[使用无线连接方式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-device#section9315596477)，将真机设备与PC连接。无线连接方式从DevEco Studio 6.1.0 Beta1开始支持。
 
-- [打开DevEco Profiler](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler)。
+- [打开DevEco Profiler](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-layout)。
 
 - 在设备上启动您想要监测的应用。
 
 - 在DevEco Profiler界面左上角选择调优设备、应用、进程。如果您的应用不止有一个主进程（还存在Extension或者Render进程），那么需要手动选择一个想要监控的进程。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/n81jVTVcQn6e42JfDZu8Lw/zh-cn_image_0000002779567342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/g3-F9RyTSh-zSqP5xe4__Q/zh-cn_image_0000002821743721.png)

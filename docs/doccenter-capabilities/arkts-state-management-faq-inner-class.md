@@ -23,7 +23,7 @@ UIUtils.getTarget(value) === value
      []()[]()     
 #### 类的构造函数中通过捕获this修改变量无法观察
      
-当在构造函数中初始化修改isSuccess的[箭头函数](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/introduction-to-arkts#箭头函数又名lambda函数)时，TestModel实例尚未被代理封装，this指向TestModel实例本身。因此，后续触发query事件时，状态管理无法观测到变化。
+当在构造函数中初始化修改isSuccess的[箭头函数](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide-functions#箭头函数与函数类型)时，TestModel实例尚未被代理封装，this指向TestModel实例本身。因此，后续触发query事件时，状态管理无法观测到变化。
      
 当开发者将修改isSuccess的箭头函数放在query中时，已完成TestModel对象初始化和代理封装。通过this.viewModel.query()调用query时，query函数中的this指向viewModel代理对象，对代理对象成员属性isSuccess的更改能够被观测到，因此触发query事件可以被状态管理观测到变化。
      
@@ -318,7 +318,7 @@ struct Index {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/fjGU3go6Q2unXYRLp_uVbQ/zh-cn_image_0000002793036382.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/nwnU1wQRQFWPXxJS3-CzXw/zh-cn_image_0000002806144726.gif)
      
 页面内通过ForEach显示了20条信息，当点击某一条信息中age的Text组件时，可以通过日志发现其他的19条信息中age的Text组件也进行了刷新(这体现在日志上，所有的age的Text组件都打出了日志)，但实际上其他19条信息的age的数值并没有改变，也就是说其他19个Text组件并不需要刷新。
      
@@ -439,7 +439,7 @@ struct Page {
      
 上述代码的运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/NrAN_EYhQoaVUKtagFktJg/zh-cn_image_0000002792876414.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/JX2PdB0aTLmnfpAGgoa9HQ/zh-cn_image_0000002834384485.gif)
      
 修改后的代码使用对象数组代替了原有的多个属性数组，能够避免数组的“冗余刷新”的情况。这是因为对于数组来说，对象内的变化是无法感知的，数组只能观测数组项层级的变化，例如新增数据项，修改数据项（普通数组是直接修改数据项的值，在对象数组的场景下是整个对象被重新赋值，改变某个数据项对象中的属性不会被观测到）、删除数据项等。这意味着当改变对象内的某个属性时，对于数组来说，对象是没有变化的，也就不会去刷新。在当前状态管理的观测能力中，除了数组嵌套对象的场景外，对象嵌套对象的场景也是无法观测到变化的，这一部分内容将在[使用多属性类对象导致冗余刷新](#使用多属性类对象导致冗余刷新)中讲到。同时修改代码时使用了自定义组件与ForEach的结合，这一部分内容将在[ForEach和对象数组结合使用导致UI不刷新](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq-inner-component#foreach和对象数组结合使用导致ui不刷新)讲到。
     
@@ -447,7 +447,7 @@ struct Page {
      []()[]()     
 #### [h2]使用多属性类对象导致冗余刷新
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/gMLMZ4EiQNiIQHBNAFc5_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/oh-7nxSoRDeenHgDEuso-g/note_3.0-zh-cn.png)       
        
 从API version 11开始，推荐优先使用[@Track装饰器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-track)解决该场景的问题。
       
@@ -630,11 +630,11 @@ struct Page {
      
 上述代码的运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/57auOQPpQ_y6kelFyRiD3A/zh-cn_image_0000002821836319.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/9C91kBEFQzGbNaNC07fq3w/zh-cn_image_0000002805984792.gif)
      
 优化前点击move按钮的脏节点更新[耗时](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-inspector-profiler#trace调试能力)如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/JkmY3esRQduh3-WPho_3XA/zh-cn_image_0000002821756319.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/vgqhTVuETNCibzJcuHfd2A/zh-cn_image_0000002834464479.png)
      
 在上面的示例中，UiStyle定义了多个属性，并且这些属性分别被多个组件关联。当点击任意一个按钮更改其中的某些属性时，会导致所有这些关联uiStyle的组件进行刷新，虽然它们其实并不需要进行刷新（因为组件的属性都没有改变）。通过定义的一系列isRender函数，可以观察到这些组件的刷新。当点击“move”按钮进行平移动画时，由于translateY的值的多次改变，会导致每一次都存在“冗余刷新”的问题，这对应用的性能有着很大的负面影响。
      
@@ -880,11 +880,11 @@ struct Page {
 }
 ```
      
-上述代码的运行效果如下。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/N5u4WJSMT1ayMJtVCq5pkw/zh-cn_image_0000002793036384.gif)
+上述代码的运行效果如下。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/GwItKDa9QnapROmJqk248Q/zh-cn_image_0000002806144728.gif)
      
 优化后点击move按钮的脏节点更新耗时如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/PfAL6825SYmX8h4ZIgSS_Q/zh-cn_image_0000002792876416.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/rAn-ml4wQZaQLcIVBS9yLg/zh-cn_image_0000002834384487.png)
      
 修改后的代码将原来的大类中的十五个属性拆成了八个小类，并且在绑定的组件上也做了相应的适配。属性拆分遵循以下几点原则：
      
@@ -1230,9 +1230,9 @@ struct Page {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/_IWKiDmrTdWIjNRucEf-OQ/zh-cn_image_0000002821836321.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/UixVOo8qRpyuYdavSD0_Eg/zh-cn_image_0000002805984794.gif)
      
-上述代码维护了一个ChildList类型的数据源，点击"X"按钮删除一些数据后再点击Recover进行恢复ChildList，发现再次点击"X"按钮进行删除时，UI并没有刷新，同时也没有打印出“CompList ChildList change”的日志。
+上述代码维护了一个ChildList类型的数据源，点击“X”按钮删除一些数据后再点击Recover进行恢复ChildList，发现再次点击“X”按钮进行删除时，UI并没有刷新，同时也没有打印出“CompList ChildList change”的日志。
      
 代码中对数据源childList重新赋值时，是通过Ancestor对象的方法loadData。
      
@@ -1252,7 +1252,7 @@ public loadData() {
 @State ancestor: Ancestor = new Ancestor(this.childList);
 ```
      
-但是由于这里的childList实际上是被@State装饰了，根据当前状态管理的观测能力，尽管右边赋值的是一个Child[]类型的数据，它并没有被@Observed装饰，这里的childList却依然具备了被观测的能力，所以能够正常地触发UI的刷新。当去掉childList的@State的装饰器后，不去重置数据源，也无法通过点击"X"按钮触发刷新。
+但是由于这里的childList实际上是被@State装饰了，根据当前状态管理的观测能力，尽管右边赋值的是一个Child[]类型的数据，它并没有被@Observed装饰，这里的childList却依然具备了被观测的能力，所以能够正常地触发UI的刷新。当去掉childList的@State的装饰器后，不去重置数据源，也无法通过点击“X”按钮触发刷新。
      
 因此，需要将具有观测能力的类对象绑定组件，来确保当改变这些类对象的内容时，UI能够正常地刷新。
      
@@ -1411,7 +1411,7 @@ struct Page {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/3Oq075BiReintV_7bdxMXg/zh-cn_image_0000002821756321.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/h8-2UDt_Tv6X3d8aNmxgsg/zh-cn_image_0000002834464481.gif)
      
 核心的修改点是将原本Child[]类型的tempList修改为具有被观测能力的ChildList类。
      

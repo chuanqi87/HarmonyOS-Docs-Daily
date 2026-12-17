@@ -55,7 +55,7 @@
      
 部分Phone设备上，可通过下拉控制中心，点击“自由多窗”按钮开启自由多窗。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/alIiN7ivTL-JOpCkX03CeQ/zh-cn_image_0000002792877120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/9r4YI-o2R5eHsDsCfbQ5AA/zh-cn_image_0000002834385189.png)
     
     
      []()[]()     
@@ -71,7 +71,7 @@
      
 自由窗口可以通过拖动窗口边缘调节窗口大小，可以通过拖动标题栏移动窗口位置。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/-1fs2Fi0TwOL4Jk0831mOg/zh-cn_image_0000002793037090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/qfTfx1lBTeCPDtJh4xxtfw/zh-cn_image_0000002806145432.png)
      
 当前设备支持情况：
      
@@ -95,7 +95,7 @@
      
 在该坐标系中，所有物理屏幕被映射到同一连续的虚拟坐标空间内，各类窗口操作、坐标转换及窗口矩形变化事件均基于该坐标空间进行计算和回调。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/3xXqi85LRqmYK6QYt0Grnw/zh-cn_image_0000002793037104.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/VNeb859AQUag446hNn2THQ/zh-cn_image_0000002806145446.png)
      
 使用场景：
      
@@ -173,7 +173,7 @@
        
 桌面模式适用于折叠屏设备半折叠状态下，窗口铺满整个屏幕并在上下半屏之间适配不同布局的场景，例如视频播放、阅读等。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/lK40Vm1uRQuiTVXtcjLz_w/zh-cn_image_0000002792877134.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/9Cb8WIZvTfC22ngyHfI-OQ/zh-cn_image_0000002834385203.jpg)
       
      
     

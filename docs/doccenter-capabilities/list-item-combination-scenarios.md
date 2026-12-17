@@ -140,7 +140,7 @@ export struct Rule_2_1_13 {
                     .height(20)
                     .width(20)
                     .onChange((isChecked: boolean) => {
-                      console.info('Radio1 status is ' + isChecked);
+                      console.info('Radio2.1 status is ' + isChecked);
 
                     })
                     .id("radiotest1")

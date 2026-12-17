@@ -45,7 +45,7 @@ XEngine Kit针对折叠屏设备推出“控显分离”创新方案。在设备
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/WKwBunQtSB2zxkubvXD5pQ/zh-cn_image_0000002821837749.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/LVGFZ6c6QNyK34xOJw8Vog/zh-cn_image_0000002834465921.jpg)
      
       
 -        

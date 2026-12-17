@@ -13,7 +13,7 @@
      
 对此，Push Kit提供了测试消息分析功能，开发者只需输入推送请求唯一标识“requestId”和“token”，即可查询测试消息的历程以及消息简述。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/h3Izc3B7Rwu24MoLRmzgSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/-iKoFVygSeOlNFj57RITzg/note_3.0-zh-cn.png)       
        
 针对非测试消息的场景，请登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择“推送服务 > 更多 > 自助分析（Beta） ”页签进入自助分析功能页面进行查询。
       
@@ -49,7 +49,7 @@ requestId有效期为三天，超过有效期将无法查询。
 -        
 消息追踪，输入调用REST API推送消息时返回的“requestId”和“token”，点击“查询”即可查看消息发送情况。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/q00mgUemQpi9asA3OUYqSg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/QmdQ51faRd6irD4MZnzjqQ/note_3.0-zh-cn.png)         
          
 “requestId”是应用服务端调用REST API推送消息时返回的[消息响应参数](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-response)。
         
@@ -107,7 +107,7 @@ requestId有效期为三天，超过有效期将无法查询。
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/xMmK39BfTO-5f8Y0fNrSYQ/zh-cn_image_0000002821758175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/cE30AxOPRfCBD7xq-UN9bQ/zh-cn_image_0000002834386355.png)
       
      
     
@@ -119,4 +119,4 @@ requestId有效期为三天，超过有效期将无法查询。
      
 因此，当您的请求体中需要使用某个category值时，请提前确认该category对应的权益已开通。如未开通，请前往申请对应[推送场景化消息权益](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-apply-right#申请通知消息自分类权益)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/VT-d7fTZQfur0S3A98VSSQ/zh-cn_image_0000002793038238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/BpXY_baPRRCk0v76TW1h4A/zh-cn_image_0000002805986666.png)

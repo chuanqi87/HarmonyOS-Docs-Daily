@@ -6,7 +6,7 @@
 
 生成并显示二维码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/P4cDWlbcR1uFvGLNUzAG7g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/y8LJkF3pS6aY-4J0nr6xKg/note_3.0-zh-cn.png) 
  
 该组件从API version 5 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -131,7 +131,7 @@ left|top确定元素的偏移位置。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/p8LF66PzSjWf_zhROaDmrA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Avo5bqLbTGq4ag2ubbMJ7Q/note_3.0-zh-cn.png) 
  
 
 - 
@@ -211,4 +211,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/7Akj6OqBQaSZJ3hmU2qPJQ/zh-cn_image_0000002821839625.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/HLWGmN3DQ_uOsYqSPGpZDg/zh-cn_image_0000002834467783.gif)

@@ -8,12 +8,12 @@
     
 携带了actionButtons的通知示意图如下。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/NZcYjLuLTcC5cxh57dllzw/zh-cn_image_0000002821838089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/7DcXDSYbSl6Y2X_cerRcDA/zh-cn_image_0000002806146510.png)
     
      []()[]()     
 #### 运行机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/c14-DMoOSjmKuwQiV2WnVQ/zh-cn_image_0000002821758091.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/q-E6Xo9pSt26lvjFwgt0Ag/zh-cn_image_0000002834386269.png)
     
     
      []()[]()     
@@ -117,7 +117,7 @@ wantAgent.getWantAgent(wantAgentInfo, (err: BusinessError, data: WantAgent) => {
 -        
 构造NotificationRequest对象，并发布携带WantAgent的通知。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/jTrkaOZIS0uggoUwEX2R6g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Yedd6gzYSAq2PvGSbngB9g/note_3.0-zh-cn.png)         
          
           
 -            

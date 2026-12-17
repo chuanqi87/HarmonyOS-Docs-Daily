@@ -30,7 +30,7 @@ image是图片组件，用来渲染展示图片。具体用法请参考[image](h
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/s9uCLQk1R9CJLxr8FV2_tA/zh-cn_image_0000002821836933.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/DxI8iz12S_SOh_wDMZvb8Q/zh-cn_image_0000002805985402.png)
     
     
      []()[]()     
@@ -65,7 +65,7 @@ image{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/rlYNttGNT46-EXbwdahGwg/zh-cn_image_0000002821756935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/gKuFRJ5BQES1BsXYcyrv9Q/zh-cn_image_0000002834465089.png)
     
     
      []()[]()     
@@ -124,7 +124,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/SGmExpwfR4WvZj4LpGFLDA/zh-cn_image_0000002793036998.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/8McUy8FGRNGCJKFBt3Y6ZA/zh-cn_image_0000002806145340.gif)
     
     
      []()[]()     
@@ -207,4 +207,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/j5FT5M-BSyCZxJ5CRWktgA/zh-cn_image_0000002792877028.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ntlf-e0uQzm6S7VOaoNoJg/zh-cn_image_0000002834385097.gif)

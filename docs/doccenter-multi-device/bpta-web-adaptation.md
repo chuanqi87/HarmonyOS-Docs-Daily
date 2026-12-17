@@ -108,7 +108,7 @@ vw/vh
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/mH2PbP_tRKW2EVMlb0Tp8Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/7-BzFfoHRPu7ybr1wpqsOw/note_3.0-zh-cn.png) 
 
 CSS中设置的px单位会自动通过设备像素比（devicePixelRatio）进行换算，这使得px单位在视觉效果上与HarmonyOS中的vp单位相同。此特性可以消除设备物理像素的差异，便于Web应用迁移到HarmonyOS。
  
@@ -120,7 +120,7 @@ CSS中设置的px单位会自动通过设备像素比（devicePixelRatio）进�
 
 媒体查询允许开发者根据设备特性（如屏幕尺寸、分辨率、方向等）应用不同的样式规则。这确保了网页在不同设备和屏幕尺寸下都能有良好的显示效果，从而提升用户体验。在Web页面适配HarmonyOS侧一多时，横纵向断点对应的尺寸范围与HarmonyOS侧推荐的[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)划分范围保持一致。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/KmL6NfnJQdinP6rs8aC1xw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/yaAtW_gWTxO4E3B-v1kDHw/note_3.0-zh-cn.png) 
 
 在使用HarmonyOS侧纵向断点时，需要注意Web侧区分纵向断点时使用宽高比。而HarmonyOS侧定义的纵向断点使用高宽比。
  
@@ -276,7 +276,7 @@ window对象提供了resize事件注册，该事件在文档视图（窗口）�
 CSS中提供了grid布局，与[栅格布局（GridRow/GridCol）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-grid-layout)类似，它将网页内容划分成一个一个的网格，通过任意组合不同的网格，从而做出各种各样的布局。
  
 图1 宫格布局示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/57u0ShdcSzuzlCQYJJmfvw/zh-cn_image_0000002193850828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/HnTVNAD-RLKE77wO6WyQCQ/zh-cn_image_0000002835547263.png)
  
 关于宫格布局，有几个关键概念需要了解。更多详细信息，开发者可以查阅CSS Grid的相关资料。
  
@@ -340,7 +340,7 @@ CSS中提供了grid布局，与[栅格布局（GridRow/GridCol）](https://devel
  
 图2 示例代码效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/qkNyv6gmQQ2UsAXeHdYtDw/zh-cn_image_0000002193850848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/zlHmIhv8T_GUhBZJ4UJcGw/zh-cn_image_0000002807107548.png)
  
 当元素个数较少时，可以通过逐个书写（如grid-template-columns: 100px 100px 100px）的方式进行排列指定。然而，当元素数量较多，例如一行有十列时，这种写法的可读性会变差。此时，可以使用repeat()函数来简化书写。该函数接收两个参数：第一个参数为重复的次数，第二个参数为要重复的值。例如，上述写法可以改写为grid-template-columns: repeat(3, 100px)，效果相同。在多列情况下，repeat()函数能显著提高代码的可读性和简洁性。
  
@@ -361,11 +361,11 @@ lg
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/hBd057E9Qr-Ii7xf5d20yw/zh-cn_image_0000002229336233.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/ha0i5JtbS-i5LPUm6HnOiQ/zh-cn_image_0000002835547259.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/ibzS9tdMRKqvmRSTlKPasQ/zh-cn_image_0000002194010428.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/NXLGvrojS1mMpDTWpRAhcg/zh-cn_image_0000002807107550.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/AwavHsHtQSWAbvKhAFUaGw/zh-cn_image_0000002193850832.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/POnKLLjfStGtrxvJSHInxw/zh-cn_image_0000002806947630.png)
   
   
  
@@ -426,11 +426,11 @@ lg
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/OjmfLSTER3WpZu7DTRT5cQ/zh-cn_image_0000002193850824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/37HWN12ER7CdVxj7BQ-H1A/zh-cn_image_0000002835387297.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/PW65IbjkSYi6krZc8yl7vQ/zh-cn_image_0000002229336205.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/TT_4eAfcSBmPhYf9hDusVQ/zh-cn_image_0000002835547261.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/TumsAXlvSqShxF4UwqAgjw/zh-cn_image_0000002229336221.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/usy6VXbBTGWGizkMon7AGw/zh-cn_image_0000002835547255.png)
   
   
  
@@ -471,7 +471,7 @@ lg
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/0xif4n-rSimfdkroz4hquw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/YpYT-HyoSsaTejWIznf8Jg/note_3.0-zh-cn.png) 
 
 需要注意的是，不仅需要对弹窗的尺寸进行响应式适配，还需要对弹窗的内容进行响应式适配。由于弹窗内容高度定制，难以提供统一的适配方式，因此需要开发者根据弹窗内容采用合适的适配方案自行适配。
  
@@ -507,11 +507,11 @@ lg
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/GVPNy7MpRZ-LZYqRDHTMmg/zh-cn_image_0000002229450705.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/jAa7R1qZTCSN_prEXrGrhw/zh-cn_image_0000002806947634.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/e3QtizRFT8ip8qcIlzYltQ/zh-cn_image_0000002229336201.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/HohpGlB_R6WDOQ6DzUAbjg/zh-cn_image_0000002835547251.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/NGxyieLlT0KApp5oNAHy5A/zh-cn_image_0000002229450709.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/1gciqVSwQNeGPU9S1dxEfA/zh-cn_image_0000002806947640.png)
   
   
  

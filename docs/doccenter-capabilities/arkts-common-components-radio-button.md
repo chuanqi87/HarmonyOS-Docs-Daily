@@ -26,7 +26,7 @@ Radio({ value: 'Radio2', group: 'radioGroup' })
   .checked(true)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wpEYcnhoTjGqxCismVn0Bg/zh-cn_image_0000002821836651.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3s0V0tWJSTSXNgWXEEAtXw/zh-cn_image_0000002805985124.png)
     
     
      []()[]()     
@@ -127,7 +127,7 @@ export struct RadioExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/BCibshmPRVmlDKs_Jy_udQ/zh-cn_image_0000002821756653.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/l-1kgSoNRcSyIFmduXHBdg/zh-cn_image_0000002834464811.gif)
      
 为不同Swiper页中的Radio设置独立的group值，实现各季节活动选项的隔离与独立选择。
      
@@ -203,4 +203,4 @@ export struct RadioSwiperSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/2hG7TKWqTMisW1nibH2-bg/zh-cn_image_0000002793036716.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/4uYGLy5jTKKxZB7EeXQBDA/zh-cn_image_0000002806145062.gif)

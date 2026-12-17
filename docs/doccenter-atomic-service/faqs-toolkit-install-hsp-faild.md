@@ -8,7 +8,7 @@
  
 DevEco Studio或者在VSCode中点击运行元服务启动报错，错误提示如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/7fidpYoBQtOHQMqdGgKNIw/zh-cn_image_0000002797159566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/PZ7fnT9oT1a3Dr09zevzxQ/zh-cn_image_0000002807303218.png)
  
 解决措施：
  
@@ -26,11 +26,11 @@ hvigorw ascf args="-V"
   
 输出的结果如下图所示，可以看到当前工具链的版本。如果不是最新的，建议更新到当前最新的版本。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/IIBWCGzYSz25wlcnbkMaJQ/zh-cn_image_0000002796999626.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/7WOOpLi_RQSZRTiZTS3DdQ/zh-cn_image_0000002835422949.png)
   
 更新版本，可以如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/YyJnA_TKTMSf9y7xuY9dNg/zh-cn_image_0000002825599533.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/aj3Q_vDUSHy__H0OLCxJqQ/zh-cn_image_0000002835582931.png)
   
 
 - 

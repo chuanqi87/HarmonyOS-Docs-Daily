@@ -2994,7 +2994,7 @@ enum OH_NN_TensorType
   
  
  | OH_NN_DETECTION_POST_PROCESS_NMS_IOU_THRESHOLD = 133  | 
-当张量作为DetectionPostProcess算子的nmsIouThreshold参数时，使用本枚举值。
+当张量作为DetectionPostProcess算子的nmsIoUThreshold参数时，使用本枚举值。
  
 起始版本： 12
   

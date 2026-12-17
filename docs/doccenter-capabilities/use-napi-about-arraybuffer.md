@@ -72,7 +72,7 @@ cpp部分代码
 // napi_is_arraybuffer
 static napi_value IsArrayBuffer(napi_env env, napi_callback_info info)
 {
-    // 接受一个入参
+    // 接收一个入参
     size_t argc = 1;
     napi_value args[1] = {nullptr};
     napi_get_cb_info(env, info, &argc, args, nullptr, nullptr);
@@ -191,9 +191,9 @@ try {
   let buffer = typedArray.buffer;
   let result = testNapi.getArrayBufferInfo(buffer) as testNapi.ArrayBufferInfo;
   let resBuffer = new Uint8Array(result.buffer);
-  hilog.info(0x0000, 'testTag', 'Test Node-API get_arrayBuffer_info byteLength: %{public}d buffer: %{public}s', result.byteLength, JSON.stringify(resBuffer));
+  hilog.info(0x0000, 'testTag', 'Test Node-API napi_get_arraybuffer_info byteLength: %{public}d buffer: %{public}s', result.byteLength, JSON.stringify(resBuffer));
 } catch (error) {
-  hilog.error(0x0000, 'testTag', 'Test Node-API get_arrayBuffer_info error: %{public}s', error.message);
+  hilog.error(0x0000, 'testTag', 'Test Node-API napi_get_arraybuffer_info error: %{public}s', error.message);
 }
 ```
  
@@ -207,11 +207,15 @@ Test Node-API napi_get_arraybuffer_info byteLength: 5 buffer: {"0":1,"1":2,"2":3
 
 分离给定ArrayBuffer的底层数据。
  
+napi_detach_arraybuffer的使用示例与napi_is_detached_arraybuffer合并在下方napi_is_detached_arraybuffer小节中：先调用napi_detach_arraybuffer分离ArrayBuffer，再调用napi_is_detached_arraybuffer判断分离结果。
+ 
   
 []()[]()
 #### [h2]napi_is_detached_arraybuffer
 
 判断给定的ArrayBuffer是否已被分离。
+ 
+以下示例将napi_detach_arraybuffer与napi_is_detached_arraybuffer组合使用：先分离ArrayBuffer，再判断分离结果。
  
 cpp部分代码
  
@@ -229,7 +233,7 @@ static napi_value DetachedArrayBuffer(napi_env env, napi_callback_info info)
     return arrayBuffer;
 }
 
-// napi_is_detach_arraybuffer
+// napi_is_detached_arraybuffer
 static napi_value IsDetachedArrayBuffer(napi_env env, napi_callback_info info)
 {
     // 调用napi_is_detached_arraybuffer判断给定的arraybuffer是否已被分离
@@ -285,7 +289,7 @@ Test Node-API napi_is_detached_arraybuffer two: true
 
 用于在C/C++中创建一个具有指定字节长度的ArkTS ArrayBuffer对象，如果调用者想要直接操作缓冲区，则可以选择将底层缓冲区返回给调用者。要从ArkTS写入此缓冲区，需要创建类型化数组或DataView对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/16B6zYTZSqKQV9Tot9lXag/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/xuhuMQ7bRp-CJMGhiPwhOw/caution_3.0-zh-cn.png) 
  
 napi_create_arraybuffer在byte_length为0或超大值时，data返回值将为nullptr。因此在对data进行使用前，有必要对其进行判空。
   

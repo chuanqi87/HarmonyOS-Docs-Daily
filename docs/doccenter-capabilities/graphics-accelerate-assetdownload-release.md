@@ -55,13 +55,13 @@
 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，点击“APP与元服务 ”，在游戏列表中选择游戏后，选择“分发 > 服务 > 资源包后台下载申请”，在页面右侧点击“申请”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/7X3f8MzORzuKmjRQFbCIjw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/nyH4gYD2S9qlgm5aMTCrDQ/note_3.0-zh-cn.png) 
  
 资源包下载任务的状态说明请参见[下载任务状态说明](#下载任务状态说明)。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/4VLN_215SVeXj40If7Tdnw/zh-cn_image_0000002793037788.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/W5g-dS9kQjShqMYbJzXp6Q/zh-cn_image_0000002834385901.png)
  
   
 []()[]()
@@ -71,7 +71,7 @@
 []()[]()
 #### [h2]资源包下载方式一：使用三方CDN
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Rzcxp_3USBiBQ_VoHN7MIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/IRyJoE27Qhi5EjZKc8YW6A/note_3.0-zh-cn.png) 
  
 已提前将资源包上传至三方CDN服务器。
   
@@ -79,7 +79,7 @@
  
 在“资源包后台下载申请”页面填写资源包信息后，点击“提交申请”，提交资源包下载任务。若暂不提交该任务，点击“保存草稿”，允许继续编辑后再提交申请。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/qy3WvQaOS-WgomqJweGiOA/zh-cn_image_0000002792877818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/_FD3RBTIRlCVR0qfA-wX6A/zh-cn_image_0000002805986212.png)
   
 
 
@@ -123,7 +123,7 @@
 []()[]()
 #### [h2]资源包下载方式二：使用华为CDN
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/88w5FaPzSae-G41rGiuO5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/auVzJ1r9QeieFI2N_QQ0-Q/note_3.0-zh-cn.png) 
  
 除了支持在AppGallery Connect“页面”方式创建“华为CDN”的资源包下载任务，还支持开发者使用“API”方式创建“华为CDN”的资源包下载任务，详情请参见[API接口](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agcapi-res-pkg-preload-0000002362269981)。
   
@@ -131,7 +131,7 @@
  
 在“资源包后台下载申请”页面填写资源包信息，具体步骤如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Tc8kHl-vTmeyLJhnPeDk-Q/zh-cn_image_0000002821837725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/GqnzXe0qQKid2xGv06aIug/zh-cn_image_0000002834465895.png)
  
 
 - 
@@ -211,7 +211,7 @@
  
 在“上传资源包”栏点击“选择文件”，上传提前准备好的游戏资源包。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/erkcfPNZRFWQMuk46L0ZaQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/wfVPjz4TTMOJarYqbUTWGA/note_3.0-zh-cn.png) 
   
 
 - 
@@ -249,7 +249,7 @@
  
 开发者可以通过hotversion版本号指定下一级文件的存储路径。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/944E96iXTXK0Hw25_NQ5WQ/zh-cn_image_0000002821757727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/rbVSkvyJTgCDe5wvbsQyZA/zh-cn_image_0000002806146144.png)
   
 例如，资源包版本号为2.1，hotversion为2.1.0，资源包文件的存储路径如下：
   
@@ -271,7 +271,7 @@
  
 点击“提交申请”提交资源包下载任务。若暂不提交该任务，点击“保存草稿”，允许继续编辑后再提交申请。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/tXfqe5m9TTqbd-FAWXA_0w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/IPuASj9FSNSZmgms0T4DlQ/note_3.0-zh-cn.png) 
   
 若列表中有“预上线”、“审核中”中的任一状态任务，则无法在其他任务详情页点击“提交申请”。
   
@@ -291,13 +291,13 @@
 - 
 在任务列表中找到“草稿”状态的任务，点击“操作”列中的“编辑”进入申请详情页。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/BFS2wRIcSfGOsIDpeFcZ7A/zh-cn_image_0000002793037790.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Ok6-2Sz-RnCNVxLZi6MvMg/zh-cn_image_0000002834385903.png)
   
 
 - 
 在申请页填写资源包信息，填写要求请参见[创建下载任务](#创建下载任务)。完成后，点击“提交申请”提交资源包下载任务，当前任务状态变更为“预上线”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/pTaDMRWKRqSUIwOpgL2olw/zh-cn_image_0000002792877820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/p3oA7jt3TDOSxvrM6E4A9Q/zh-cn_image_0000002805986214.png)
   
 
  
@@ -313,7 +313,7 @@
 
 请在HarmonyOS 5.1.0及以上版本测试设备的“游戏中心”客户端打开“我的 > 设置 > 服务管理 > 游戏服务”，打开“允许资源包自动更新”开关。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/TQx64RSfROeD9PiHWYVheg/zh-cn_image_0000002821837727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MEJVw2WDQQ6Z4tSgTMWnNg/zh-cn_image_0000002834465897.png)
  
   
 []()[]()
@@ -327,19 +327,19 @@
 hdc shell bm get --udid
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/YsKbhdcORRiSK8C_Gq2hdQ/zh-cn_image_0000002821757729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/jEGzXI4pRtKuYZA74tP6KA/zh-cn_image_0000002806146146.png)
   
 
 - 
 在AppGallery Connect页面点击“测试设备”后的“编辑”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-skvg3paRReI7BP-WzvRMQ/zh-cn_image_0000002793037792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/1GdNn4T0TeqWjYF8kB0Sog/zh-cn_image_0000002834385905.png)
   
 
 - 
 在输入框中最多添加10台测试设备的设备号，且使用英文逗号（,）间隔开，完成后点击“保存”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/uETZgxHTQEWCnEVZuCYvUQ/zh-cn_image_0000002792877822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Z10fNCefSz6c6rSquAfoPA/zh-cn_image_0000002805986216.png)
   
 
  
@@ -370,7 +370,7 @@ hdc shell hidumper -s 1904 -a "-s 66272 7800"
 - 
 验证以上两个场景是否触发系统后台下载资源包：查看测试设备的通知栏出现下载任务，则系统后台下载资源包功能验证通过。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_0Ft907BRcy7MHIU5e1kfg/zh-cn_image_0000002821837729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ESoSUKYVRMqqmWzhxko4zg/zh-cn_image_0000002834465899.png)
   
 
  
@@ -382,11 +382,11 @@ hdc shell hidumper -s 1904 -a "-s 66272 7800"
 - 
 在任务列表找到“预上线”状态的任务，点击“操作”列中的“发布”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Qfwp09sOTH-rB1FOpDWd6A/zh-cn_image_0000002821757731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/NHY-25iOQxaf55GhhhnIiw/zh-cn_image_0000002806146148.png)
   
 在弹出的提示窗中点击“确认”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/r1y4W_5qQ8CxbEbs1F21Hw/zh-cn_image_0000002793037794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/tKSmqtSZQI6TAH0KdyDIxg/zh-cn_image_0000002834385907.png)
   
 发布该任务后，华为运营人员将在1~3个工作日内完成审批，请耐心等待。
   
@@ -396,7 +396,7 @@ hdc shell hidumper -s 1904 -a "-s 66272 7800"
 - 
 若需要终止已发布的任务，可以在任务列表中主动点击“终止”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/l7XQ40ZITwyoZVl1JaUAgA/zh-cn_image_0000002792877824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ARd3evDbQ1SnakJJ5I5Q7g/zh-cn_image_0000002805986218.png)
   
 此时，系统将不再对该资源包进行自动下载。对于用户设备上已开始下载的游戏资源包不会立刻删除，而是在下一次启动自动更新时，删除下载时间大于7*24小时的游戏资源包。
   

@@ -657,7 +657,7 @@ install-plugin命令参数列表
 bm install-plugin -n com.ohos.app -p /data/plugin.hsp
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ofZD-geDQXaXTt77-3p6Ew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/QygdVvdcQ3-12MIShVz_Sg/note_3.0-zh-cn.png)       
        
 在同一个应用中安装同一个插件，则视作插件版本更新，插件不支持降级安装；插件版本更新后，需要重启应用插件才能生效。
        
@@ -792,7 +792,7 @@ HAP/HSP包没有签名。
      
 请开发者根据实际场景选择自动签名或者手动签名，例如无法连接互联网的情况下推荐使用手动签名方式，详情参考[使用场景说明](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/HMSEQv2AQRC0SRYWbnsUMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ZFRxhLSPTgaUgxIgZ8Tm7A/note_3.0-zh-cn.png)       
        
 在工程级build-profile.json5文件下的products标签中，signingConfig字段为非必填字段，若该字段缺失，将导致签名失效。详情请参考[products](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section45865492619)标签下的字段说明。
       
@@ -998,7 +998,7 @@ error: fail to verify pkcs7 file.
      
 error: install parse profile prop check error.
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/b6z0dANWTQeUq9vt_4-6iA/zh-cn_image_0000002793037504.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/w7VXtQqRSKKXlACVwl_7AQ/zh-cn_image_0000002834385615.png)
      
 错误描述
      
@@ -1040,19 +1040,19 @@ error: Failed to install the HAP or HSP because the dependent module does not ex
 -        
 方法一：先通过[bm install -p](#安装命令install)命令安装依赖的动态共享包（HSP）模块，再在应用运行配置页勾选Keep Application Data，点击OK保存配置，再运行/调试。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/6FoknwAsQWOyKGmLOB5AHQ/zh-cn_image_0000002792877534.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/Ev0FIme7Szil1aQO3KonyQ/zh-cn_image_0000002805985924.png)
       
       
 -        
 方法二：在运行配置页，选择Deploy Multi Hap标签页，勾选Deploy Multi Hap Packages，选择依赖的模块，点击OK保存配置，再进行运行/调试。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/whxPU2VETReS6SWehFt-pQ/zh-cn_image_0000002821837441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ysLzDBWrRvqvxFpZoeTh_g/zh-cn_image_0000002834465607.png)
       
       
 -        
 方法三：单击Run > Edit Configurations，在General中，勾选Auto Dependencies。点击OK保存配置，再运行/调试。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/53KBk_vSTPqCZIa1SM4e2g/zh-cn_image_0000002821757443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/lA30SBXPR9SYbTbh32eEcg/zh-cn_image_0000002806145858.png)
       
      
      
@@ -1066,7 +1066,7 @@ error: Failed to install the HAP or HSP because the dependent module does not ex
      
 DevEco Studio自动安装运行应用时，查看Run中的日志，如果存在remote_hsp目录，说明依赖集成态HSP，remote_hsp目录下的HSP文件就是集成态HSP编译后的包。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/1h7qATqgQDyBjDYz7UsB5A/zh-cn_image_0000002793037506.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/yDeVCfm2TbmPyPdh002ruw/zh-cn_image_0000002834385617.png)
     
     
      []()[]()     
@@ -1076,7 +1076,7 @@ DevEco Studio自动安装运行应用时，查看Run中的日志，如果存在r
      
 error: install parse profile missing prop.
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/uvi1ynGgQtSL2bFx5VBG4g/zh-cn_image_0000002792877536.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/MGh2hT-CS2eAP7WSBHEJ_g/zh-cn_image_0000002805985926.png)
      
 错误描述
      
@@ -1116,7 +1116,7 @@ hilog -w start
      
 error: install releaseType target not same.
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/DgdA_ziMTwGOak3Ke6Gdww/zh-cn_image_0000002821837443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/9pubiudkSEWhinErY3lY2w/zh-cn_image_0000002834465609.png)
      
 错误描述
      
@@ -1350,7 +1350,7 @@ error: install file path invalid.
      
 error: signature verification failed due to not trusted app source.
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/F_gdFJ24T5axTtHcuQatOw/zh-cn_image_0000002821757445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/M4sgDv27Qeed7DyMROQ5ew/zh-cn_image_0000002806145860.png)
      
 错误描述
      
@@ -1440,7 +1440,7 @@ error: install failed due to insufficient disk memory.
      
 error: install failed due to grant request permissions failed.
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/lUmflpynR_u7sT7cDXGiDQ/zh-cn_image_0000002793037508.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Lyfahmx8SWOdCXJ4Tk7_dQ/zh-cn_image_0000002834385619.png)
      
 错误描述
      
@@ -1546,7 +1546,7 @@ SysCap不一致导致安装失败。
      
 error: install failed due to older sdk version in the device.
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/nXZLe3RzS9KuTseBPVLkgw/zh-cn_image_0000002792877538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/96oOgoXtSe-M7za6vKUb4w/zh-cn_image_0000002805985928.png)
      
 错误描述
      
@@ -1622,7 +1622,7 @@ error: moduleName is not unique.
      
 error: install sign info inconsistent.
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/jtMpJ-_sRr-juWSWWLg14Q/zh-cn_image_0000002821837445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/AGOgReqRRLmU-by5myay2Q/zh-cn_image_0000002834465611.png)
      
 错误描述
      
@@ -1654,7 +1654,7 @@ error: install sign info inconsistent.
      
 error: verify signature failed.
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/FbYbNM8ZSGaSk2Q4q3PP-g/zh-cn_image_0000002821757447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/vU8Y2dCYRkaer2ioJUm2vQ/zh-cn_image_0000002806145862.png)
      
 错误描述
      
@@ -1692,7 +1692,7 @@ error: verify signature failed.
      
 error: install permission denied.
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/yPair4o8TwaF178VK2Hohg/zh-cn_image_0000002793037510.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/otm3kTdJSjmd3e0OZo9mVg/zh-cn_image_0000002834385621.png)
      
 错误描述
      
@@ -3007,13 +3007,13 @@ error: installd set selinux label failed.
 -        
 确认签名文件p7b中apl字段是否有误。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/QUKcHRxUTqaFdMgM82876A/zh-cn_image_0000002792877540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/1C8ZLdwfTC-3QeRZSmGFtA/zh-cn_image_0000002805985930.png)
       
       
 -        
 若apl字段有误，修改UnsgnedReleasedProfileTemplate.json文件中apl字段，并重新签名。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KlQsFT2ES5Cz06vsIUCUxQ/zh-cn_image_0000002821837447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/nVx-a5BYTKCX9QMhdHN8-g/zh-cn_image_0000002834465613.png)
       
      
     
@@ -3677,7 +3677,7 @@ error: install parse native so failed.
      
 设备支持的Abi类型与C++工程中配置的Abi类型不匹配。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/vLu9dxv1TNeRYNbDVbUb8w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/3dO6swL0Q7GYxSC2i83-gA/note_3.0-zh-cn.png)       
        
         
 - 如果工程有依赖HSP或者HAR模块，请确保所有包含C++代码的模块配置的Abi类型包含设备支持的Abi类型。

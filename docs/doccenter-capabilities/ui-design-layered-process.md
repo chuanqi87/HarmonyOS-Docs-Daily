@@ -25,19 +25,19 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/mw9CXpIvSLC1sttHPptmPg/zh-cn_image_0000002821837221.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/A2-STuGFS22Xs4V7Z7GR0g/zh-cn_image_0000002821757223.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/mbhS1_gISg6v-P5rUfFfIw/zh-cn_image_0000002793037286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/sNBgHEbeTOmUUP4GON0yrQ/zh-cn_image_0000002805985694.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/6sKF7griTYG_HbvvWZBYqQ/zh-cn_image_0000002834465377.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Qoblr6n3RqaOxmlz69EVTQ/zh-cn_image_0000002806145628.png)
     
     
      []()[]()     
 #### 约束条件
      
-分层图标处理支持Phone、Tablet、PC/2in1设备，并且从5.1.1(19)版本开始，新增支持TV设备。
+分层图标处理支持Phone、Tablet及PC/2in1设备。从5.1.1(19)版本开始，新增支持TV设备，从26.0.1版本开始，新增支持Car设备。
     
     
      []()[]()     
 #### 开发步骤
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/kI_PuVDmT1qFZuRyhbUAxw/zh-cn_image_0000002792877316.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/lbe_TJCXREGjWufIlYJ-9Q/zh-cn_image_0000002834385385.png)
      
       
 -        

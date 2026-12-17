@@ -9,7 +9,7 @@
 
 原生广告是与应用内容融于一体的广告，通过“和谐”的内容呈现广告信息，在不破坏用户体验的前提下，为用户提供有价值的信息，展示形式包含图片和视频，支持您自由定制界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/0RL2QnIAQeGC_upSS8_VFw/zh-cn_image_0000002825418379.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/N4Lv0kY_RzuACmwt2M2Jig/zh-cn_image_0000002805988670.png)
  
   
 []()[]()
@@ -17,7 +17,7 @@
 
 支持Phone、Tablet、PC/2in1设备。
  
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
  
   
 []()[]()

@@ -13,7 +13,7 @@
  
 发布当日，您的鸿蒙应用会自动下载到预约用户的设备上，以便立即开始体验您的应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/JhD3EtZCSgOqm1NtkWWh5g/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Uf9_WXsRQU2uMnkaIoL6Bg/caution_3.0-zh-cn.png) 
 
 目前应用仅支持中国区域的预约发布服务。
  
@@ -45,12 +45,12 @@
 
 
 - 登录[应用推广引擎](https://developer.huawei.com/consumer/cn/service/apcs/aggrowth/chassis/resources/scheduledService/mgt)，进入预约发布服务页面，点击“新增发布”。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/6W6_GlamTW2nqoGsb42CQA/zh-cn_image_0000002449601249.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/4bi7DKgLT42bSIdWYamzZQ/zh-cn_image_0000002449601249.png)
  
 
 - 选择未上架应用创建发布项目，填写相关信息。提交审核，待通过后即可开始预约发布。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/11tKzA8GSTW9TKeHlkrFTA/zh-cn_image_0000002539970273.png)
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/nXAACajETNWSOwzkBtUfzw/note_3.0-zh-cn.png) 
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/huFtkpAgQJSm6DTRk1ZEUw/zh-cn_image_0000002539970273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/QaA5wfdHQx-coJ4TTQJCvw/note_3.0-zh-cn.png) 
 
 
 - 若未找到目标应用，请参考[前提条件](#section17149192215207)第1点和第2点，新建鸿蒙应用和补充应用信息。
@@ -176,37 +176,37 @@
   
  
  | 
-封面图片
+封面图片/封面视频
    | 
-必填项，关于预约应用的内容封面图片。设计原则可参考以下：
+必填项，关于预约应用的内容封面图片/封面视频。其中视频为选填项，规格支持MP4、MOV格式，大小请在120s内300M以内，建议尺寸1920*1080。设计原则可参考以下：
  
  说明： 
 
-1.黄色区域为图片的视觉重心。
+1.黄色区域为素材的视觉重心。
  
-2.蓝色区域为图片的辅助区域，其左上角及右上角系统自带圆角裁切效果。
+2.蓝色区域为素材的辅助区域，其左上角及右上角系统自带圆角裁切效果。
  
-3.红色区域作为底部区域，展示内容标题、内容简短文案或应用列表。请注意：系统将自动生成此区域的模糊蒙层，请勿在该区域上预置同类效果或文案，避免内容标题被遮挡。
+3.红色区域作为底部区域，展示内容标题、内容简短文案或应用列表。请注意：系统将自动生成此区域的模糊蒙层，请勿在该区域上预置同类效果或放置内容主体，避免内容标题被遮挡。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/V3m3wlPbQ8ua4jCUwVRagA/zh-cn_image_0000002506696036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/gsMt0hn6T36qhL4q1VVgdA/zh-cn_image_0000002506696036.png)
  
 
   
  
  | 
-详情页图片
+详情页图片/详情页视频
    | 
-必填项，关于预约应用的内容详情页图片，建议使用无文字的图片素材。
+必填项，关于预约应用的内容详情页图片/详情页视频。其中视频为选填项，规格支持MP4、MOV格式，大小请在120s内300M以内，建议尺寸1080*1920，需要使用无文字的图片/视频素材。
  
  说明： 
 
-1.蓝色区域为图片的辅助区域，会出现截断。
+1.蓝色区域为素材的辅助区域，会出现截断。
  
-2.黄色区域为图片的重心。
+2.黄色区域为素材的重心。
  
-3.红色区域作为底部区域一般会有标题或者应用列表，系统会自动生成蒙层+模糊效果，文字应避开该区域。
+3.红色区域作为底部区域一般会有标题或者应用列表，系统会自动生成蒙层+模糊效果，内容主体应避开该区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/tpVtS3ueS5WZ3vGoFrkwpA/zh-cn_image_0000002658503471.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/sK62Bl0ZQGmeV9qK-574Eg/zh-cn_image_0000002658503471.png)
  
 
  
@@ -221,7 +221,7 @@
 
 您可以在预约发布管理台处对已创建的预约发布任务进行修改，暂停，删除等操作。同一个未上架应用仅支持创建一个预约发布任务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/T5oFvVloQKGvrXDk20ezlg/zh-cn_image_0000002473988100.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/490nshjmQbqbUsh_2Rniwg/zh-cn_image_0000002473988100.png)
  
  
 []()[]()
@@ -229,9 +229,9 @@
 
 在预约发布管理台处，找到想要查看的预约发布任务，点击任务名称即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/PXokrLEpSCql7craWFvaXw/zh-cn_image_0000002506108047.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/wc-DLvJTTGe3kw9dsSIpmg/zh-cn_image_0000002506108047.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/v2qDJu2KQ-6AWkrnsqTe8g/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/-ApQIDbsSN2WEJzhLi1yFg/caution_3.0-zh-cn.png) 
 
 投放中的预约推广任务以通过审核的应用信息为准。
  
@@ -245,15 +245,15 @@
 
 
 - 在预约发布管理台处，找到想要修改的预约发布任务，点击"编辑"。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/ElE-Dh5TTomomdU2VrBUWw/zh-cn_image_0000002506227901.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/g8XtGsEFTSq0io_w02uLAw/zh-cn_image_0000002506227901.png)
  
 
 - 选择想要修改的信息，重新编辑。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dq-4Jql6SYGh7-HjOMsQLg/zh-cn_image_0000002522980799.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/drFqIaDaSmWIZGILoRXZRA/zh-cn_image_0000002522980799.png)
  
 
 - 重新提交，待审核通过后，预约推广任务即修改成功。任务审核通常会在7个工作日内完成。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ThqGLOmIQiSJcpWbJDXj5A/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Opuf5IP-TRic3ADtBBqhYA/caution_3.0-zh-cn.png) 
 
 若需涉及到应用名称及应用图标的编辑，则需要在开发者中心处修改。待5分钟后，数据会同步到应用推广引擎。
  
@@ -269,7 +269,7 @@
 
 在预约发布管理台处，找到想要暂停的预约发布任务，点击任务左侧按钮置灰即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/O7z_9h15RG2kM9NeS7Yg5Q/zh-cn_image_0000002506106857.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/JeOkELzEQFW-csICwwr3bg/zh-cn_image_0000002506106857.png)
  
  
 []()[]()
@@ -277,7 +277,7 @@
 
 在预约发布管理台处，找到想要重启的预约发布任务，点击任务左侧按钮变蓝即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/QbM_-6jiTe6Yb4oXhzxipg/zh-cn_image_0000002473826508.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/5wvoEWYsTLShua2683dboA/zh-cn_image_0000002473826508.png)
  
  
 []()[]()
@@ -285,7 +285,7 @@
 
 在预约发布管理台处，找到想要删除的预约发布项目，点击“删除”即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/BLmUGQZgRjChJ-8O1urv-w/zh-cn_image_0000002473986332.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/iLCXIfFQROGY96jB3gnUyQ/zh-cn_image_0000002473986332.png)
  
  
 []()[]()
@@ -293,7 +293,7 @@
 
 您可以在[数据分析](https://developer.huawei.com/consumer/cn/service/apcs/aggrowth/chassis/resources/scheduledService/analysis)页面，对已创建的预约发布任务进行数据分析和导出。当前支持应用、日期、任务维度的检索，查询预约量、展示量、取消预约量以及预约率的数据和趋势。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/4NXd0C3uTiuvh0fozU6W5w/zh-cn_image_0000002476773640.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/gwksUbGOQm-HFRCic-o1Xw/zh-cn_image_0000002476773640.png)
  
 
  

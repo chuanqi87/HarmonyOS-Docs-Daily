@@ -6,7 +6,7 @@
     
 本模块提供[意图框架](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/insight-intent-overview)基础定义。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/LBmLIDv9SlGz7CU9n-MJGw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/H5zbIplaSuaSKUHhw-WzVw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -117,7 +117,7 @@ import { insightIntent } from '@kit.AbilityKit';
      []()[]()     
 #### IntentResult<T>20+
      
-意图执行的返回结果，支持[泛型类型](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/introduction-to-arkts#泛型类和接口)。
+意图执行的返回结果，支持[泛型类型](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide-generics#泛型类和泛型接口)。
      
 系统能力：SystemCapability.Ability.AbilityRuntime.Core
      

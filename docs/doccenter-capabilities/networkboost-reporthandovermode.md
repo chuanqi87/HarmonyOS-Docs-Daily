@@ -31,7 +31,7 @@
 -        
 导入Network Boost Kit模块。
        
-```typescript
+```TypeScript
 import { netHandover} from '@kit.NetworkBoostKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -40,11 +40,13 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 调用setHandoverMode接口，设置为自主模式，禁止系统发起连接迁移。
        
-```typescript
+```TypeScript
 try{
   let mode: netHandover.HandoverMode = netHandover.HandoverMode.DISCRETION;
   netHandover.setHandoverMode(mode);
+  // ...
 } catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```

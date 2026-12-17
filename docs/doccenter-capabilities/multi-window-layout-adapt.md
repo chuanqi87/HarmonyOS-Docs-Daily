@@ -31,7 +31,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/K4A3kF0RRjecFye8K5SY1A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/TQewGjRDS6C3t9c_bOzI7A/note_3.0-zh-cn.png) 
  
 
 - 
@@ -63,7 +63,7 @@
 
 目前支持两种分屏样式：“上下分屏”和“左右分屏”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/pyQ5NvjpT060ZBD_zAdxlg/zh-cn_image_0000002792877116.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/3H2z1i1dSCiNZgEb-dDeSg/zh-cn_image_0000002834385185.jpg)
  
 分屏比例指的是分屏下两应用间尺寸的比例，调整分屏比例会调整应用窗口的大小。
  
@@ -97,11 +97,11 @@
  
 
 - 
-在onWindowStageCreate方法中，获取Window对象。
+在[onWindowStageCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitylifecyclecallback#onwindowstagecreate)方法中，获取[Window](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window)对象。
   
 
 - 
-通过getWindowProperties方法返回值中的windowRect获取窗口尺寸，写入AppStorage中用于UI侧窗口尺寸的首次初始化赋值。
+通过[getWindowProperties()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#getwindowproperties9)方法返回值中的[windowRect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-i#windowproperties)获取窗口尺寸，写入[AppStorage](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-appstorage)中用于UI侧窗口尺寸的首次初始化赋值。
   
 
 - 
@@ -109,7 +109,7 @@
   
 
 - 
-UI侧通过@StorageLink绑定窗口尺寸后，AppStorage中属性key值对应的数据一旦改变，UI侧会同步修改。
+UI侧通过[@StorageLink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-state-management-storagelink)绑定窗口尺寸后，AppStorage中属性key值对应的数据一旦改变，UI侧会同步修改。
   
 
 - 
@@ -137,7 +137,7 @@ export default class EntryAbility extends UIAbility {
     });
     windowStage.loadContent('pages/Index', (err) => {
       if (err.code) {
-        console.error('Failed to load the content. Cause: ' + JSON.stringify(err));
+        console.error(`Failed to load the content. Code: ${err.code}, message: ${err.message}`);
         return;
       }
       console.info('Succeeded in loading the content.');
@@ -173,4 +173,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/FHWoGCBuRiSI6h55HuwBOQ/zh-cn_image_0000002821837023.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/vufecGFXSu6g4ya_kNaowQ/zh-cn_image_0000002805985494.gif)

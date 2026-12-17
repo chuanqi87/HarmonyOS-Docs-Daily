@@ -6,7 +6,7 @@
     
 当路由（[router](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-router)）进行切换时，可以通过在[pageTransition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#pagetransition9)函数中自定义页面入场和页面退场的转场动效。详细指导请参考[页面转场动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-page-transition-animation)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/dVN6raEFTqqG5nIffrq6rg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/TXSdtnMZSxuCHHTRwjsLvQ/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
       
@@ -561,7 +561,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/lRN8fbXASF2aNGo9EpB59Q/zh-cn_image_0000002821839191.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/hR4Vo_jwRau_tQFQcRnBRQ/zh-cn_image_0000002834467359.gif)
      
 自定义方式2：配置了当前页面的入场动画为从左侧滑入，退场为平移加透明度变化。
      
@@ -621,7 +621,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/m2MlIU28QIeE-rR78-NpGg/zh-cn_image_0000002821759193.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/3IIq9AsWSeeJsCLaFSs8Bw/zh-cn_image_0000002806147604.gif)
     
     
      []()[]()     
@@ -709,7 +709,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/KepZQf-JRIC1-InxUoMzZg/zh-cn_image_0000002793039258.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/-Kr6uuZtQ3GAhbdUUlu9ig/zh-cn_image_0000002834387361.gif)
      
 自定义方式2：使用系统默认的退入场效果，将系统语言排版模式改为RTL。
      
@@ -769,4 +769,4 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/uwb5RKwySoOlTZW-RVMR0g/zh-cn_image_0000002792879288.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/uAhQU4y7QqWoDOsyCreRjg/zh-cn_image_0000002805987672.gif)

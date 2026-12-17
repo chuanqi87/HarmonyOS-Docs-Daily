@@ -13,9 +13,9 @@
      []()[]()     
 #### 场景描述
      
-开发者服务器收到IAP服务端关键事件通知后，调用[订单状态查询（消耗型/非消耗型/非续期订阅型商品）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-query-order-status)接口获取订单的最新状态，再根据订单状态发放权益，具体请参见[确保权益发放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-delivering-products#确保权益发放)。
+开发者服务器收到IAP服务端关键事件通知后，调用[订单状态查询（消耗型/非消耗型/非续期订阅商品）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-query-order-status)接口获取订单的最新状态，再根据订单状态发放权益，具体请参见[确保权益发放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-delivering-products#确保权益发放)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Wta1y7JmQomg5gdQsZqJzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/h9wVVvfYTjOjMh58Zf3U6A/note_3.0-zh-cn.png)       
        
 一个购买订单号ID（purchaseOrderId）只可以发货一次，请勿重复发货。
       

@@ -27,13 +27,13 @@
 -        
 如果当前设备已安装应用中存在匹配的应用，选择框中将展示已接入的垂类应用，由用户选择打开指定应用以实现相应的意图。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Fs4QcAZGTmSFFa6U2uCM8A/zh-cn_image_0000002821756029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/_H3Q9gCLQCGPnqIV7ZL6mA/zh-cn_image_0000002834464189.png)
       
       
 -        
 如果当前设备已安装应用中没有匹配的应用，系统将自动弹窗提示用户没有相关应用（下图以导航类应用匹配失败为例）。无需开发者适配。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3Uvx7Z8wQbOU29JuzzYKcQ/zh-cn_image_0000002793036094.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/urP5UYh_QsWfRWIC_XWXsQ/zh-cn_image_0000002806144436.png)
       
      
      

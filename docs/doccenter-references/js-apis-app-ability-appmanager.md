@@ -6,7 +6,7 @@
     
 appManager模块提供应用管理的能力，包括查询当前系统是否处于稳定性测试场景、查询当前设备是否为RAM（Random Access Memory，随机存取存储器）受限设备、获取当前应用程序可以使用的最大内存值、获取有关运行进程的信息等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Bcu2dUYRTGqwhKCgfMD7YA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/7Ok6lEBqQa6Fed9AaOea9A/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -53,7 +53,7 @@ isRunningInStabilityTest(callback: AsyncCallback<boolean>): void
      
 查询当前系统是否处于稳定性测试场景。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/M2Q7pCTERFeq3O57XzR_7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/IKrU94AtTq2djGUvAaD_wg/note_3.0-zh-cn.png)       
        
 稳定性测试场景指为验证应用在复杂、极端或长期运行条件下的可靠性而设计的特定测试环境。
       
@@ -113,7 +113,7 @@ isRunningInStabilityTest(): Promise<boolean>
      
 查询当前系统是否处于稳定性测试场景。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/KqVnsFgyQZeWcUwFqep7DA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/3UaNsN3cRXSgW3058ZimuQ/note_3.0-zh-cn.png)       
        
 稳定性测试场景指为验证应用在复杂、极端或长期运行条件下的可靠性而设计的特定测试环境。
       
@@ -362,7 +362,23 @@ appManager.getAppMemorySize((err, data) => {
      
 getRunningProcessInformation(): Promise<Array<ProcessInformation>>
      
-从API版本11开始，默认仅返回调用方自身的进程信息；若拥有 ohos.permission.GET_RUNNING_INFO 权限（该权限仅系统应用可申请），则可查询全量应用的进程信息。使用Promise异步回调。
+获取应用运行进程的相关信息。使用Promise异步回调。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/SGfqMPWFT5maIk-ahneUMg/note_3.0-zh-cn.png)       
+       
+        
+-          
+对于API version 11之前的版本，该接口需要申请权限ohos.permission.GET_RUNNING_INFO，可查询全量应用的运行进程信息。
+        
+        
+-          
+从API version 11开始，默认仅返回调用方自身的运行进程信息；若拥有ohos.permission.GET_RUNNING_INFO权限，
+         
+则可查询全量应用的运行进程信息。
+        
+       
+      
+     
      
 元服务API：从API version 11开始，该接口支持在元服务中使用。
      
@@ -413,7 +429,23 @@ appManager.getRunningProcessInformation().then((data) => {
      
 getRunningProcessInformation(callback: AsyncCallback<Array<ProcessInformation>>): void
      
-从API版本11开始，默认仅返回调用方自身的进程信息；若拥有 ohos.permission.GET_RUNNING_INFO 权限（该权限仅系统应用可申请），则可查询全量应用的进程信息。使用callback异步回调。
+获取应用运行进程的相关信息。使用callback异步回调。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/NJFHoXa_T92WneLVuecWuw/note_3.0-zh-cn.png)       
+       
+        
+-          
+对于API version 11之前的版本，该接口需要申请权限ohos.permission.GET_RUNNING_INFO，可查询全量应用的运行进程信息。
+        
+        
+-          
+从API version 11开始，默认仅返回调用方自身的运行进程信息；若拥有ohos.permission.GET_RUNNING_INFO权限，
+         
+则可查询全量应用的运行进程信息。
+        
+       
+      
+     
      
 元服务API：从API version 11开始，该接口支持在元服务中使用。
      
@@ -936,7 +968,7 @@ isAppRunning(bundleName: string, appCloneIndex?: number): Promise<boolean>
      
 判断所有用户下指定包名和分身应用索引的应用是否正在运行。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/EkEFujqfQ7u5qMLta8kPYg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/nv7e42DcTian4H9ToVH2fQ/note_3.0-zh-cn.png)       
        
 如果当前用户未安装该应用，则返回错误码16000073；如果当前用户已安装该应用，则判断所有用户下该指定应用是否正在运行。
       

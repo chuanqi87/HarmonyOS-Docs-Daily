@@ -9,13 +9,13 @@
      
 如元服务需要获取用户头像昵称信息，可使用Account Kit提供的头像昵称授权能力，用户允许元服务获取头像昵称后，可快速完成个人信息填写。以下对Account Kit提供的头像昵称授权能力进行介绍。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/icdC2jVnTSqig8tL0uiztg/zh-cn_image_0000002796898406.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/bKk1Ugr_T4GPRP2wbeHlrg/zh-cn_image_0000002834388349.png)
     
     
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/ycuRBewDQyK6L68TbYe70g/zh-cn_image_0000002825418365.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/RQ22F9h2RsaKMPJG68kjFQ/zh-cn_image_0000002805988656.png)
      
 流程说明：
      
@@ -59,7 +59,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/7RAuruxqRc-C_0Rt4ItE_w/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/OnacC8X1Qwi3eyPFWRXARQ/caution_3.0-zh-cn.png)       
        
 1.上述接口需在页面或自定义组件生命周期内调用。
        
@@ -75,7 +75,7 @@
      
 在进行代码开发前，请确保已按照“开发准备”章节中的指导完成[配置签名和指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/account-atomic-sign-fingerprints)、[配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/account-atomic-client-id)。该场景无需申请账号权限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/B2pN_PHxQKWQLQ0sQt2XTg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/826qEeJHR8SskU5nrWixqw/caution_3.0-zh-cn.png)       
        
 若未正确配置公钥指纹，将报错[1001500001 应用指纹证书校验失败](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/account-guide-atomic-faq#section1001500001-应用指纹证书校验失败的可能原因和解决办法)。
       
@@ -207,7 +207,7 @@ Access Token过期处理
        
 由于Access Token的有效期仅为60分钟，当Access Token失效或者即将失效时（可通过[REST API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-user-info-get-nickname-and-avatar#错误码)判断），可以使用Refresh Token（有效期180天）通过[刷新用户级凭证接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-refresh-token#接口原型)向华为账号服务器请求获取新的Access Token。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/_znPOpxgQvWAIRr7aC0E7A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/8gmAdMTuSk2mzC8arM4WGg/note_3.0-zh-cn.png)         
          
           
 -            

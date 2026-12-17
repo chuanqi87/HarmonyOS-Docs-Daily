@@ -71,7 +71,7 @@ local.html页面代码。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/-_f1UBfHQ9e1doU4ImC_Wg/zh-cn_image_0000002793037132.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Og4sVNdfT6ydeH2fpLwx9w/zh-cn_image_0000002806145474.gif)
     
     
      []()[]()     
@@ -141,7 +141,7 @@ local.html页面代码。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/T5OInWpbRvah0Y1eY3Vp-Q/zh-cn_image_0000002792877162.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/f-M6gKcXRj2LfbaU1P3O0A/zh-cn_image_0000002834385231.gif)
     
     
      []()[]()     
@@ -241,7 +241,7 @@ HTML页面代码
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/ZsBRicqJQ0GQ5vRcc3zOqw/zh-cn_image_0000002821837069.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/F5OrjAUQSuy6kwjLpf-EfA/zh-cn_image_0000002805985540.gif)
     
     
      []()[]()     
@@ -289,7 +289,7 @@ capture属性是一个字符串，如果accept属性指出了input是图片或�
 - 视频：mp4, mpg, mpeg, m4v, ogm, ogv, webm
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/0ZsFXzN-Q26YbVipSNE_8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/PoYWiY2cRtGjww9Ne9NHSA/note_3.0-zh-cn.png)       
        
 ArkWeb默认仅拉起相机后置摄像头，值'user'不会被处理成拉起前置摄像头。如有需要，请在应用侧通过[onShowFileSelector()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onshowfileselector9)接口另行处理。
       
@@ -356,7 +356,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/IeRRG7b9R1OPmQjGfNlyrA/zh-cn_image_0000002821757071.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/TC-SIuQQRe6mnERn-MpNOg/zh-cn_image_0000002834465225.gif)
     
     
      []()[]()     
@@ -510,7 +510,7 @@ struct WebComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/xwHY2fKrRpyxahsivYVf0A/zh-cn_image_0000002793037134.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/UTFieRFrRAWvfWnZJKbwcA/zh-cn_image_0000002806145476.gif)
      
 样例以HTML中的showSaveFilePicker()配合ArkTS中documentViewPicker.save()方法为例。
      

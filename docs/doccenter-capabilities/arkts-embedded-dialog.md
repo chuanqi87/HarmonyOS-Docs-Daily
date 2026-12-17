@@ -8,7 +8,7 @@ ArkUI的弹出框默认设置为全局级别，弹窗节点作为页面根节点
     
 从API version 15开始，如果开发者希望在路由跳转后，弹出框能够随前一个路由页面的切换而消失，并在路由返回后弹出框能够继续正常显示，可以通过页面级弹出框来实现。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Ducv8su6TEWuVXQGVjefCQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/349L91WNTreV0QbRCpbM_w/note_3.0-zh-cn.png)      
       
 当且仅当弹出框为非子窗模式时，页面级能力才会生效。即showInSubWindow参数不设置或设置为false。
       
@@ -21,7 +21,7 @@ ArkUI的弹出框默认设置为全局级别，弹窗节点作为页面根节点
      []()[]()     
 #### 设置参数
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/dSq7txW-TeGX8b8mc3WYTA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/eShgctRMSIicrnw7e9QIOA/note_3.0-zh-cn.png)       
        
 详细变量定义请参考[完整示例](#完整示例)。
       
@@ -43,7 +43,7 @@ this.getUIContext().getPromptAction().openCustomDialog({
      
 如果希望弹出框显示在某个指定页面内，需在options入参中设置[levelUniqueId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-promptaction#basedialogoptions11)属性来实现。此属性接收页面内的节点id，设置后，弹出框显示时会自动查询此id对应的节点所在的[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)页面，并将其挂载在子页面的[NavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination)节点下。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/r1m9cSTORbarJ0ZTp6bNQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/FyvQ7Ln9R_yeq7ZHJfcd-Q/note_3.0-zh-cn.png)       
        
         
 - 当levelMode参数设置为LevelMode.EMBEDDED，但是levelUniqueId传入的ID无法正确找到节点时，页面级能力不生效。如果levelUniqueId所映射的节点存在但向上遍历不存在NavDestination节点则会将弹出框节点挂载在Page节点下。
@@ -204,7 +204,7 @@ struct Next {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/flo_mGtiSF-kdqpuMlR_mg/zh-cn_image_0000002821756677.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/kBWIPKh3RW-Pwl7VX_wjAQ/zh-cn_image_0000002834464835.gif)
      
 下述示例为基于Navigation导航模式下的页面级弹出框。使用本示例前需要参考[Navigation使用NavDestination作为导航页](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#示例16navigation使用navdestination作为导航页)文档完成Index首页和router_map.json的创建与配置。并使用下述示例代码中的PageLevelDialogInNavigation和PageLevelDialogInNavigationTestTwo组件替换Navigation参考文档中的PageHome和PageOne组件。
      
@@ -306,4 +306,4 @@ export struct PageLevelDialogInNavigationTestTwo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Gf61B4onTI-8r-bprQxyAg/zh-cn_image_0000002793036740.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/uNqdKRBLSXWBlo1agNU4PA/zh-cn_image_0000002806145086.gif)

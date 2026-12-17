@@ -37,7 +37,7 @@ resources
 |---resfile // 其他类型文件，原始文件形式保存，不会被集成到resources.index文件中。文件名可自定义。
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/8VKK0Ju8QluZOkP64kmV2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/LBZeLAsCR_a56ZEYFgtB5w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -394,7 +394,7 @@ plural.json文件的内容如下：
      
 创建的目录名自动生成，格式固定为“限定词/资源组”，例如：创建一个限定词为dark的element目录，自动生成的目录名称为“dark/element”。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/aiZ036wnTbGLAlVCkQ4abA/zh-cn_image_0000002792876096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/rh5tv58EQoK69-yp1cQy0w/zh-cn_image_0000002834384165.png)
     
     
      []()[]()     
@@ -402,7 +402,7 @@ plural.json文件的内容如下：
      
 在resources目录右键菜单选择“New > Resource Directory”，可创建资源目录，默认创建的是base目录。如果选择了限定词，则会按照命名规范自动生成限定词和资源组目录。确定限定词后，选择资源组类型，当前资源组类型支持Element、Media、Profile三种，创建后生成资源目录。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Mah6IJ-QTramBmlcK1GN-A/zh-cn_image_0000002821836001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/5g0EkiuCRGmtaBXpV_f7Yg/zh-cn_image_0000002805984474.png)
     
     
      []()[]()     
@@ -410,7 +410,7 @@ plural.json文件的内容如下：
      
 在资源组目录（element、media、profile）的右键菜单选择“New > XXX Resource File”，可创建对应资源组目录的资源文件。例如，在element目录下可新建Element Resource File。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/KSNvpd6FTPmGc4ipifr-jQ/zh-cn_image_0000002821756001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/d4c9t_zwRguQHBMWUArVDw/zh-cn_image_0000002834464161.png)
     
     
      []()[]()     
@@ -422,7 +422,7 @@ plural.json文件的内容如下：
 -        
 在resources目录右键菜单选择“New > Resource File”，File name填写为string_sample，Resource type选择Element，Root Element选择string，Available qualifiers选中Locale，在右侧的语言列表中选择zh，地区列表中选择CN，将会在resources目录下创建zh_CN/element/string_sample.json文件。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/1wmJTHZmR_i_voT800WKOg/zh-cn_image_0000002793036066.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/oGyBN-4qSKKM6K3jV9s6qA/zh-cn_image_0000002806144408.png)
       
       
 -        
@@ -430,7 +430,7 @@ plural.json文件的内容如下：
        
 最终创建的资源文件如下。资源文件创建完成后，如何访问资源文件请参见[资源访问](#资源访问)。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/JF4KtO5OR0ai-soq1jHhJA/zh-cn_image_0000002792876098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/c2GV6FckR0Goq4PLIpqxYw/zh-cn_image_0000002834384167.png)
       
      
     
@@ -535,7 +535,7 @@ string资源配置attr属性示例如下，其中string1字符串被标记为不
 -        
 对于rawfile目录资源，通过$rawfile('filename')形式访问。其中，filename为rawfile目录下文件的相对路径，文件名需要包含后缀，路径开头不可以"/"开头。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/s5ENxjpdTyyb0KpJdhbdyg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/dT0efIuiTWCe0Ie9CBJZFA/note_3.0-zh-cn.png)         
          
           
 -            
@@ -596,7 +596,7 @@ Text($r('app.plural.eat_apple', 2, 2)).id('app_plural_resource')
      
 获取本模块上下文的resourceManager对象后，调用资源管理接口，通过资源ID值或资源名称访问各类资源，如通过getContext().resourceManager.getStringByNameSync('test')可获取字符串资源；通过getContext().resourceManager.getRawFd('rawfilepath')可获取rawfile文件所在HAP包的descriptor信息，再使用其中的{fd, offset, length}可访问rawfile文件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/De6YJniIRhOXUx-qFVx0eg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/Wp3IoaiJQxayxPH3brL7HQ/note_3.0-zh-cn.png)       
        
 若在HAR模块访问HAR自身资源时，在API version 22及之前版本，中间码HAR、字节码HAR通过资源ID相关接口访问资源时，因ID无效会抛出异常；从API version 23开始，若将[compatibleSdkVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section45865492619)配置为23及以上，则在当前Module的[AbilityStage](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/abilitystage)的onCreate()回调执行后，中间码HAR、字节码HAR通过资源ID相关接口可以正常访问资源。
       
@@ -616,7 +616,7 @@ bundle相同，跨module访问
 - 使用$rawfile('[hsp].name')访问rawfile资源目录下资源。rawfile下有多层目录，需要从rawfile下面第一个目录开始写，如$rawfile('[hsp].firstDir/secondDir/icon.png')。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/A6SPfox8Rk-3fl3IQr-0xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/JVwH8tk8TDiM67DqetY8Vg/note_3.0-zh-cn.png)       
        
 使用$r和$rawfile跨模块访问HSP包资源时，编译时不会对资源校验，需要确保资源在对应包中存在。
       
@@ -628,7 +628,7 @@ bundle相同，跨module访问
 -        
 在entry的oh-package.json5文件中添加依赖。如"dependencies": {"library": "file:../library"}。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/eUVeC3CEQLGaBCIxx_wsvg/zh-cn_image_0000002821836003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/dQYrKDt3S1K2jbepUtcxKA/zh-cn_image_0000002805984476.png)
       
       
 -        
@@ -743,7 +743,7 @@ struct Third {
      
 对于系统资源，可以通过$r('sys.type.name')的形式访问。其中，sys表示系统资源，type为资源类型，取值包括“color”、“float”、“string”、“media”、“symbol”，name为资源名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/bwMkyjOaTy-csyruLWYr7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Z541xINJQ3e_-EgEl6Qipw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -774,7 +774,7 @@ Text('Hello')
      
 应用使用某资源时，系统会根据当前设备状态优先从相匹配的限定词目录中寻找该资源。只有当resources目录中没有与设备状态匹配的限定词目录，或者在限定词目录中找不到该资源时，才会去base目录中查找。rawfile和resfile是原始文件目录，不会根据设备状态去匹配资源。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/GCGLvtrfSSylXLjFFeT0sQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/bqgozhP2QoSRXRSLYV8D3g/note_3.0-zh-cn.png)       
        
         
 - 在编译构建时，AppScope目录下的资源文件会合入到模块下面的资源文件中，如果两个目录下的相同资源目录和资源组目录下存在重名资源，编译打包后只会保留AppScope目录下的资源。
@@ -957,7 +957,7 @@ overlay是一种资源替换机制，针对不同品牌、产品的显示风格�
 - 应用通过[addResource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-resource-manager#addresource10)，实现资源覆盖；通过[removeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-resource-manager#removeresource10)，实现overlay删除。overlay资源路径需经过元能力的getContext().bundleCodeDir获取此应用对应的沙箱根目录，由应用的沙箱根目录与overlay资源包名称拼接而成。如：let path = getContext().bundleCodeDir + "overlay资源包名称"，其对应沙箱路径为/data/storage/el1/bundle/overlay资源包名称。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/HufCghDdTNW0QaSK-AjnHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/NZ4MDJysQi24dYLEsAw66g/note_3.0-zh-cn.png)       
        
 overlay包被加载时，系统会取overlay包资源与目标模块资源的交集。当多个目标模块共享同一overlay包时，仅首个加载的模块生效，后续模块无法获得交集外的资源覆盖。
        
@@ -1005,7 +1005,7 @@ overlay包被加载时，系统会取overlay包资源与目标模块资源的交
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/__uEUKA4TsOeFpxR8c-M1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/qw4uIIjlRY-Z1Z0MIjA4HQ/note_3.0-zh-cn.png)       
        
         
 -          

@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mechanic-glossary)
 
 []()[]()  
-# 术语
+# Mechanic Kit术语
  
  
 []()[]()

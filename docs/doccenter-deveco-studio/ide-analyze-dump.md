@@ -17,13 +17,13 @@
 - 应用需要在module.json5中配置[ohos.permission.ALLOW_COREDUMP权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all#ohospermissionallow_coredump)，配置方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
 
 - 在2in1设备的任务管理器中右键应用进程，选择创建转储文件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/CCVMIylDTJeRP4zMLroFyw/zh-cn_image_0000002779567248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/rBTcFlBwSU2VtDf7EiGaVA/zh-cn_image_0000002793023912.png)
  
 
  
 
 - 创建成功后，会提示coredump文件的保存位置。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/PSDZRyz2QquUiwu8g7qkUA/zh-cn_image_0000002808766833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/n8EoIDj6RO-fGSIoD9gPvQ/zh-cn_image_0000002793023910.png)
  
 
  
@@ -37,22 +37,22 @@
 
 
 - 打开DevEco Studio的Log窗口，点击AnalyzeDump页签打开界面，选择要解析的dump文件和带调试信息的so目录（默认是模块下的build/{product}/intermediates/libs/{target}/{abi}，其中product和target默认是default，{abi}是设备CPU架构类型，如arm64-v8a），点击Start Analyze开始解析。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/l_wUbb0jRhuc5natv2gi_Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/OnJgRimdRDiCiN6bFeyXgA/note_3.0-zh-cn.png) 
 
 应用产生的dump，需要借助同一次构建生成的so文件中的符号信息才能解析。若使用源码变更后重新构建生成的so目录，可能会因符号不一致导致解析结果不准确或解析失败。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/xLHNd_UTQHWUtMKTeHFlig/zh-cn_image_0000002779407278.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/rPPdo_c8R3WmDNK7X94pfA/zh-cn_image_0000002821823857.png)
  
 
 - 等待解析成功后，默认会展示异常线程和对应的堆栈，展开堆栈可查看变量信息，支持切换查看不同线程的堆栈，点击堆栈中的超链接可以跳转到对应的源码。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/xafLeBeAR9W4KnwGJ4b1Cw/zh-cn_image_0000002779407272.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/2plbOTtiTY2N7Nr5HlAQwg/zh-cn_image_0000002821823863.png)
  
 
 - 支持查看指定地址的内存，填写内存地址，点击View即可查看。也可以直接右键点击变量查看内存。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/m33eCYqJRmOUiUg6oKD34w/zh-cn_image_0000002779567254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/-CnMWyc_TNunZ3ZAWqVAlQ/zh-cn_image_0000002821823859.png)
  
 点击Settings，可设置进制、偏移量和展示的内存字节数量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/1fekuIT3TL6YlhBcfbAupA/zh-cn_image_0000002808886917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/l6g24HeKRQ2AkubsHS9oEQ/zh-cn_image_0000002793023914.png)

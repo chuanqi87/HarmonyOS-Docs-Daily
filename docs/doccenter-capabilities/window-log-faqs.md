@@ -90,7 +90,7 @@ total window num: 12
         
           | WinId          | 窗口唯一标识符          | 窗口ID，用于唯一标识一个窗口实例，如13。        
         
-          | Type          | 窗口类型          | 应用窗口：1表示应用主窗口，2表示应用子窗口；系统窗口：值为2000+。该值是系统内部标识，不直接对应[WindowType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#windowtype7)枚举值。        
+          | Type          | 窗口类型          | 应用主窗口为1；应用子窗口为1000+（1001表示普通应用子窗口）；系统窗口为2000+。该值是系统内部窗口类型标识，与[WindowType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#windowtype7)枚举取值不同。        
         
           | Mode          | 窗口模式          | 1表示全屏模式。该值是系统内部标识，不完全对应[WindowMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilityconstant#windowmode12)枚举值。        
         
@@ -102,6 +102,30 @@ total window num: 12
         
           | [ x y w h ]          | 窗口矩形区域          | 窗口位置和大小，坐标以屏幕左顶点为原点。如[0 0 720 1280]表示位置(0,0)，大小720x1280。        
              
+     
+     
+Type字段取值与窗口类型的对应关系如下表所示：
+     
+      
+               
+          | Type取值          | 窗口类型          | 说明        
+                      
+          | 1          | 应用主窗口          | 应用默认创建的主窗口，如示例中的note0（备忘录）、camera0（相机）。        
+        
+          | 1001          | 普通应用子窗口          | 通过createSubWindow()等接口创建的子窗口，如确认弹窗、菜单等。        
+        
+          | 2000+          | 系统窗口          | 主要为系统应用创建并使用的窗口（如状态栏、导航栏、桌面等），开发者通常不可创建；例外是全局悬浮窗，应用申请[ohos.permission.SYSTEM_FLOAT_WINDOW](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionsystem_float_window)权限后可通过[createWindow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-f#windowcreatewindow9-1)创建。该取值仅用于调试时识别窗口归属。        
+             
+     
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/LW9SD8wiSW6TZm1-okc__Q/note_3.0-zh-cn.png)       
+       
+        
+- 上表仅列出调试中开发者可感知的常见取值，系统内部还存在其他窗口类型，此处不一一列举。
+        
+- 该取值为系统内部窗口类型标识，与[WindowType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#windowtype7)枚举取值不同，开发时请勿在应用代码中使用该数值。
+       
+      
      
     
     
@@ -290,7 +314,7 @@ ParentWindowId: 0
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/bSm6iiUKSKmdS4QrwSwQdw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/3ilc-GhgQZyT4FS_dEMF1g/note_3.0-zh-cn.png)       
        
 hidumper命令需要在设备或模拟器上执行，开发者可以通过hdc shell连接设备后执行。hidumper输出的是实时窗口状态，可能随窗口操作而变化，建议在问题发生时立即执行查询以获取准确信息。
       
@@ -336,7 +360,7 @@ MSG = SetUIContent timeout uid: [uid], windowName: [windowName], bundleName: [bu
      
 系统在窗口创建时启动定时器监控页面加载过程。如果窗口创建后5秒内未调用[loadContent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#loadcontent9)或[setUIContent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setuicontent9)加载页面内容，系统判定为异常并生成故障日志。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/SQrxaYjpTba8yuzdj7SGHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XomX2gVxQF2RIV4qu6Xrpg/note_3.0-zh-cn.png)       
        
 系统的超时检测机制是为了保障用户体验，避免用户长时间看到空白窗口。开发者应重视此警告并及时修复。
       
@@ -445,7 +469,7 @@ RectCheck err size cur persistentId: [persistentId], windowType: [windowType], w
 - 尺寸小于最小限制且小于屏幕尺寸（非系统窗口类型）：curWidth < minWidth 且 curWidth < screenWidthVp，或 curHeight < minHeight 且 curHeight < screenHeightVp。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/aGJTBMLuRSiuzl7yMZ27LQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/XRttbehFTAiB0QOlT_cbcA/note_3.0-zh-cn.png)       
        
 screenWidthVp、screenHeightVp为屏幕尺寸的vp值，由系统内部根据故障日志中的screenWidth、screenHeight（px值）除以屏幕密度计算得到。故障日志中不直接输出这两个值，开发者可通过screenWidthVp = screenWidth / density自行计算。
        

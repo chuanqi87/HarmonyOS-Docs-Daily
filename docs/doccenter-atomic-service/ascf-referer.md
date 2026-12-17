@@ -17,7 +17,7 @@ ASCF元服务中所有网络请求的请求头中referer字段都不可设置，
 
 ASCF元服务的referer值为：https://hoas.huawei.com/{appId}/ 。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/xatr-xoAS4yPu3go7vnMDQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/T3gKWraQRe6EF0uCNmkFQw/note_3.0-zh-cn.png) 
  
 当前实现中仅提供的网络接口相关API的referer中携带appId，视图层发出的网络图片、视频等资源携带的referer仅携带域名，即https://hoas.huawei.com。
   
@@ -49,7 +49,7 @@ ASCF元服务的referer值为：https://hoas.huawei.com/{appId}/ 。
 - 
 []()[]()在防盗链配置模块，单击“编辑”，系统弹出“配置防盗链”对话框。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/mfhkaP2SRNeP4enG2NIQTg/zh-cn_image_0000002825519571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fvxdbrfORT2zmFYXqw4ekw/zh-cn_image_0000002807143290.png)
   
 
 - 打开“状态”开关按钮，开启该配置项。

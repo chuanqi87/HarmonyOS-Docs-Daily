@@ -320,7 +320,7 @@ struct Index {
 
  
 
-- 应用权限申请可以参考[应用权限申请开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application#section1816918297167)。
+- 应用权限申请可以参考[应用权限申请开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application)。
 
  
 场景二：在获取Context的时候指定this来明确上下文信息，但是getContext(this)接口已经废弃，Context获取方式可参考场景一的示例代码。

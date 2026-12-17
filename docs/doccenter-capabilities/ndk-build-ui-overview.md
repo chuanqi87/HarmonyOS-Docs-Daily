@@ -55,11 +55,11 @@ ArkUI NDK接口能力主要包括：
      
 图1 NDK接口和ArkTS声明式关系架构图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/RN_Y565vQPSd9q-6TGoE3w/zh-cn_image_0000002821756883.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/bilNVI10SQWpv8-nMd8Bnw/zh-cn_image_0000002834465037.png)
      
 图2 通过NDK接口创建的组件挂载示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/BYhxLD3DSKO_75hlsqNaPw/zh-cn_image_0000002793036946.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/YXX76U1BTieL5iPagorj7Q/zh-cn_image_0000002806145288.png)
      
       
 -        

@@ -177,7 +177,7 @@ Current test case XXX not found in the test file.
 - 选择要运行的测试用例，重新运行。
 
 - 在运行配置窗口修改Method name。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/CQLDCfcdRPuL7Nj7YcCVeA/zh-cn_image_0000002808886161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/r0WDRpAdTh6xgVoghb765w/zh-cn_image_0000002792862574.png)
  
 
  
@@ -185,6 +185,8 @@ Current test case XXX not found in the test file.
 []()[]()
 #### 00502002 找不到测试用例
 
+错误信息
+ 
 No Any Test Case Found In The XXX.
  
 错误描述
@@ -239,7 +241,7 @@ The current file does not have any function registered in the list file.
  
 在List.test.ets文件中注册函数，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/nRkWnNbXSwC_59Nxx2pZKQ/zh-cn_image_0000002808886167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/-40Go6OhTTyy1zr5bWW_ZQ/zh-cn_image_0000002821742481.png)
  
  
 []()[]()
@@ -261,7 +263,7 @@ The current package does not have any function registered in the list file.
  
 在List.test.ets文件中注册函数，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/aU4uTsDmT8y-VrvR7uG5lQ/zh-cn_image_0000002808766087.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/AUgfP8VNQuODod7_Ry0wCQ/zh-cn_image_0000002821742477.png)
  
  
 []()[]()
@@ -283,7 +285,7 @@ The function where the suite XXX is located is not registered in the ''List.test
  
 在List.test.ets文件中注册函数，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/WqjuCh0UTCCwr5JpN8-XTg/zh-cn_image_0000002808766083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/oaP_iyIjQMCN6A5Il110Bw/zh-cn_image_0000002821742483.png)
  
  
 []()[]()

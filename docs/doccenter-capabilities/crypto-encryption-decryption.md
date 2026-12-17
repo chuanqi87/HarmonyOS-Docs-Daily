@@ -39,7 +39,7 @@
      
 由于需要填充至分组大小，所以实际算法库中的PKCS5和PKCS7都是以分组大小作为填充长度的，即AES加密填充至16字节。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Cfaag8_jSwK803Lq8Vl-QA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/8amcaUE6Tqe18TDw4fyPbQ/note_3.0-zh-cn.png)       
        
 ECB、CBC加密模式，明文长度不是16字节整数倍，必须使用填充方法补足。
        
@@ -103,7 +103,7 @@ CCM加密模式，必须指定附加验证数据aad且其长度必须大于等�
      
 算法库当前提供了DES加解密常用的4种加密模式：ECB、CBC、OFB和CFB。不同的加密模式适用的加解密参数不同，具体请参考[ParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#paramsspec)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/bgMh7-vKTeCypvT6qAxnlQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/mR-PunSnQouEiQio3RunLQ/note_3.0-zh-cn.png)       
        
 ECB、CBC加密模式，明文长度不是64位整数倍，必须使用填充方法补足。
       
@@ -161,7 +161,7 @@ ECB、CBC加密模式，明文长度不是64位整数倍，必须使用填充方
      
 由于需要填充至分组大小，所以实际算法库中的PKCS5和PKCS7都是以分组大小作为填充长度的，即3DES加密填充至8字节。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/sWaBRzFETICqWwFjhlEPLg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/sJ8tQIDsQuihimfllSGDYQ/note_3.0-zh-cn.png)       
        
 ECB、CBC加密模式，明文长度不是8字节整数倍，必须使用填充方法补足。
       
@@ -217,7 +217,7 @@ ECB、CBC加密模式，明文长度不是8字节整数倍，必须使用填充�
      
 由于需要填充至分组大小，所以实际算法库中的PKCS5和PKCS7都是以分组大小作为填充长度的，即SM4加密填充至16字节。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/AqEhx9UjTw6z3Z3a3ZQ0bQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/riwHaXrDTmuv1074VLukGg/note_3.0-zh-cn.png)       
        
 ECB、CBC加密模式，明文长度不是16字节整数倍，必须使用填充方法补足。
       
@@ -313,7 +313,7 @@ PKCS7：填充方法和PKCS5一致。但PKCS7可以在1-255字节之间任意填
      
 从API版本22开始，算法库支持该算法。
      
-算法库当前提供了[ChaCha20](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#chacha20)加解密，默认的ChaCha20加解密时需要传入IV。默认ChaCha20需要的加解密参数为[IvParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#ivparamsspec)。
+算法库当前提供了[ChaCha20](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#chacha20)加解密，默认ChaCha20需要的加解密参数为[IvParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#ivparamsspec)。
      
 常用的加密模式：Poly1305。Poly1305模式适用的加解密参数为[Poly1305ParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#poly1305paramsspec22)。
      
@@ -341,7 +341,7 @@ PKCS7：填充方法和PKCS5一致。但PKCS7可以在1-255字节之间任意填
      
 算法库当前提供了RC2加解密常用的分组模式：ECB、CBC、OFB、CFB。不同的加密模式适用的加解密参数不同，具体请参考[ParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#paramsspec)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/JhAbUbI9S3uFyGXbGY-1xQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/hZeSBxLxTIC8zJUpoUYm5w/note_3.0-zh-cn.png)       
        
 ECB、CBC加密模式，明文长度不是8字节整数倍，必须使用填充方法补足。
       
@@ -389,7 +389,7 @@ CBC、OFB、CFB模式需传入IV，IV长度为8字节，对应[IvParamsSpec](htt
      
 从API版本26.0.0开始，支持密码算法[Blowfish](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#blowfishbf)，是一种分组密码算法，分组长度为8字节，密钥长度支持32位～448位，且该值须为8的倍数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/h2Sl_qvuQc6wOoKyK_7zrg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/3e_twZZKTOaxCKUSktXa5Q/note_3.0-zh-cn.png)       
        
 ECB、CBC加密模式，明文长度不是8字节整数倍，必须使用填充方法补足。
       
@@ -421,7 +421,7 @@ CBC、OFB、CFB模式需传入IV，IV长度为8字节，对应[IvParamsSpec](htt
      
 算法库当前提供了CAST加解密常用的分组模式：ECB、CBC、OFB、CFB。不同的加密模式适用的加解密参数不同，具体请参考[ParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#paramsspec)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/t-1YlZDBREK8MghrY80gdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/x4gkbnFtQp6VB58N9mt3Qw/note_3.0-zh-cn.png)       
        
 ECB、CBC加密模式，明文长度不是8字节整数倍，必须使用填充方法补足。
       
@@ -511,7 +511,7 @@ PKCS1_OAEP：即RFC3447规范中的RSAES-OAEP模式，对应OpenSSL中的RSA_PKC
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/JRPtX1NyR0G0AaD19zTZnA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/PAOMCoN9RZ2LkMRewGoIGA/caution_3.0-zh-cn.png)       
        
 使用同步接口生成RSA2048、RSA3072、RSA4096、RSA8192非对称密钥或明文长度超过2048均会增加耗时。
        
@@ -767,7 +767,7 @@ hashData：杂凑值，即C3。
      []()[]()     
 #### [h2]对称加解密
      
-对称密钥的分段加解密，通过调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)实现。
+对称密钥的分段加解密，通过调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)实现。
      
 开发者可自定义单次传入的数据量（示例中的updateLength），多次调用update传入数据。
      
@@ -783,9 +783,9 @@ hashData：杂凑值，即C3。
      []()[]()     
 #### [h2]非对称加解密
      
-非对称加解密，不支持update操作，仅需要调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)和[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)完成加解密。
+非对称加解密，不支持update操作，仅需要调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)和[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)完成加解密。
      
-非对称密钥的分段加密是指当明文大于单次加密支持的数据长度时（具体长度请查[非对称密钥加解密算法规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-encryption-decryption)），需要将待加密数据分为合适长度的数据段，并对每个数据段执行加密操作，即创建Cipher，然后调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)和[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)接口。
+非对称密钥的分段加密是指当明文大于单次加密支持的数据长度时（具体长度请查[非对称密钥加解密算法规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-encryption-decryption)），需要将待加密数据分为合适长度的数据段，并对每个数据段执行加密操作，即创建Cipher，然后调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)和[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)接口。
      
 严格意义上说，是数据的拆分加解密，此时单次传入的数据量长度与密钥规格的长度相关。
      

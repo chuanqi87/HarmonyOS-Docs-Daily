@@ -1022,7 +1022,7 @@ Audio Vivid元数据的键，值类型为uint8_t*，该键是可选的且仅用�
                  
         
           | const char * OH_FEATURE_PROPERTY_KEY_VIDEO_ENCODER_MAX_LTR_FRAME_COUNT          |           
-在视频编码中获取长期参考帧的最大个数的键，值类型为int32_t。
+在视频编码中获取长期参考帧（LTR）的最大个数的键，值类型为int32_t。
           
 可以通过[OH_AVCapability_GetFeatureProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcapability-h#oh_avcapability_getfeatureproperties)接口和枚举值[OH_AVCapabilityFeature](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcapability-h#oh_avcapabilityfeature)中的VIDEO_ENCODER_LONG_TERM_REFERENCE来查询这个最大值。
           
@@ -1084,9 +1084,9 @@ Audio Vivid元数据的键，值类型为uint8_t*，该键是可选的且仅用�
                  
         
           | const char * OH_MD_KEY_VIDEO_ENCODER_LTR_FRAME_COUNT          |           
-描述长期参考帧个数的键，值类型为int32_t，必须在支持的值范围内使用。
+描述长期参考帧（LTR）个数的键，值类型为int32_t，必须在支持的值范围内使用。
           
-使用前可以通过[OH_AVCapability_GetFeatureProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcapability-h#oh_avcapability_getfeatureproperties)接口和枚举值[OH_AVCapabilityFeature](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcapability-h#oh_avcapabilityfeature)中的VIDEO_ENCODER_LONG_TERM_REFERENCE来查询支持的LTR数目。
+使用前可以通过[OH_AVCapability_GetFeatureProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcapability-h#oh_avcapability_getfeatureproperties)接口和枚举值[OH_AVCapabilityFeature](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcapability-h#oh_avcapabilityfeature)中的VIDEO_ENCODER_LONG_TERM_REFERENCE来查询支持的长期参考帧（LTR）数目。
           
 该键是可选的且只用于视频编码，在Configure阶段使用。
           
@@ -1096,9 +1096,9 @@ Audio Vivid元数据的键，值类型为uint8_t*，该键是可选的且仅用�
                  
         
           | const char * OH_MD_KEY_VIDEO_ENCODER_PER_FRAME_MARK_LTR          |           
-标记当前帧为长期参考帧的键，值类型为int32_t，1表示被标记，0表示未被标记，默认值为0。配置非0值将按照配置1处理，表示被标记。
+标记当前帧为长期参考帧（LTR）的键，值类型为int32_t，1表示被标记，0表示未被标记，默认值为0。配置非0值将按照配置1处理，表示被标记。
           
-只在长期参考帧个数被配置后生效。
+只在长期参考帧（LTR）个数被配置后生效。
           
 该键是可选的且只用于视频编码输入轮转中，配置后立即生效。
           
@@ -1110,7 +1110,7 @@ Audio Vivid元数据的键，值类型为uint8_t*，该键是可选的且仅用�
                  
         
           | const char * OH_MD_KEY_VIDEO_ENCODER_PER_FRAME_USE_LTR          |           
-描述当前帧参考的长期参考帧POC号的键，值类型为int32_t。
+描述当前帧参考的长期参考帧（LTR）的POC号的键，值类型为int32_t。
           
 该键是可选的且只用于视频编码输入轮转中，配置后立即生效。
           
@@ -1122,7 +1122,7 @@ Audio Vivid元数据的键，值类型为uint8_t*，该键是可选的且仅用�
                  
         
           | const char * OH_MD_KEY_VIDEO_PER_FRAME_IS_LTR          |           
-当前OH_AVBuffer中输出的码流对应的帧是否为长期参考帧的键，值类型为int32_t，1表示是LTR，0表示不是LTR，默认值为0。配置非0值将按照配置1处理，表示是LTR。
+当前OH_AVBuffer中输出的码流对应的帧是否为长期参考帧（LTR）的键，值类型为int32_t，1表示是长期参考帧（LTR），0表示不是长期参考帧（LTR），默认值为0。配置非0值将按照配置1处理，表示是长期参考帧（LTR）。
           
 该键是可选的且只用于视频编码输出轮转中。
           
@@ -1779,6 +1779,22 @@ OH_AVBuffer中携带的键，用于跳过音频解码输出的数据。以采样
 可以通过[OH_VideoDecoder_Configure](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-videodecoder-h#oh_videodecoder_configure)和[OH_VideoDecoder_SetParameter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-videodecoder-h#oh_videodecoder_setparameter)接口进行配置。每种模式的详细说明及其行为请参考枚举定义[OH_FrameRetentionMode](#oh_frameretentionmode)。
           
 起始版本： 26.0.0
+                 
+        
+          | const char *OH_MD_KEY_VIDEO_SET_DMABUF_NAME_SUFFIX          |           
+设置视频编解码器DMABUF名称后缀的键，值类型为字符串。
+          
+后缀使用英文冒号:作为分隔符，拼接在编解码器内部DMABUF名称之后。最终的DMABUF名称格式为：{系统自定义字符串}:{后缀}。
+          
+后缀值的约束条件如下：
+          
+1. 仅允许ASCII可打印字符，若后缀包含任何非ASCII字符、空格、换行、制表符或其他不可见（控制）字符，将返回AV_ERR_INVALID_VAL。
+          
+2. 后缀必须至少包含一个非数字字符，否则将返回AV_ERR_INVALID_VAL。
+          
+该键是可选项，未设置时DMABUF名称保持不变。可通过[OH_VideoDecoder_Configure()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-videodecoder-h#oh_videodecoder_configure)或[OH_VideoEncoder_Configure()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-videoencoder-h#oh_videoencoder_configure)进行配置。
+          
+起始版本： 26.0.1
                  
              
      

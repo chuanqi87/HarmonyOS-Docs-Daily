@@ -8,7 +8,7 @@
  
 在DevEco studio中开发元服务配置签名可以参考：[配置调试签名-编写与调试应用 - 华为HarmonyOS开发者](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Ruhy3u4HTvqcyIb8yppLgg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/aT4IIrJRROOSPs50fkd4yw/note_3.0-zh-cn.png) 
  
 在DevEco studio中配置release签名，需要新增一个signingConfigs配置，其"name"字段为"release"。
   
@@ -105,17 +105,17 @@ generate-csr 生成 CSR 证书请求
 []()[]()
 #### [h2]在ASCF助手中生成密钥和证书请求文件
 
-在元服务项目中点击元服务图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/vcOAJCQaT3Gy_kEFsq4gsg/zh-cn_image_0000002797159536.png)显示开发者主页，点击签名配置，如下图所示：
+在元服务项目中点击元服务图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/KYMBlY38QTWRYSt1_kO1pA/zh-cn_image_0000002807303188.png)显示开发者主页，点击签名配置，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/krUTPMj6SLWnQB_lNqK_vQ/zh-cn_image_0000002796999596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/dybXDPVDTPWGK84PU0_qKw/zh-cn_image_0000002835422919.png)
  
-点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/radiC8EST-q4g1R8GjB4iQ/zh-cn_image_0000002825599503.png)，如下图所示，填入对应信息，点击“下一步”，即可生成或者使用已有的密钥。
+点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/umdNxO3EQma1y7l_KIWFvA/zh-cn_image_0000002835582901.png)，如下图所示，填入对应信息，点击“下一步”，即可生成或者使用已有的密钥。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/0eVEl7GoSRK83KdJ2Ch1SQ/zh-cn_image_0000002825519537.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/5jaGu4TWTfOExP2ciwQpSg/zh-cn_image_0000002807143256.png)
  
 如下图所示，填入对应信息后点击“完成”，即可生成证书请求文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/T0jCeuk6S5Wv5XF9tB5dpw/zh-cn_image_0000002797159538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/2ubxujwzQBOrIS-hJzQXLA/zh-cn_image_0000002807303190.png)
  
   
 []()[]()
@@ -139,13 +139,13 @@ generate-csr 生成 CSR 证书请求
 - 
 []()[]()在左侧导航栏选择“ID、证书和Profile > 证书”，进入“证书”页面，点击“新增证书”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/owyBcwz7TI6cGC3pF9st0A/zh-cn_image_0000002796999598.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/5NjhafOtSwWp2j-66rKjvg/zh-cn_image_0000002835422921.png)
   
 
 - 
 []()[]()在弹出的“新增证书”窗口填写要申请的证书信息，点击“提交”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/ofkJkMxRQGemYPcY3aTAwA/zh-cn_image_0000002825599505.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/onXvxGNQRh2BuNAIX6Dozg/zh-cn_image_0000002835582903.png)
    
 
 
@@ -163,14 +163,14 @@ generate-csr 生成 CSR 证书请求
 - 
 []()[]()证书申请成功后，“证书”页面展示证书名称等信息。点击“下载”，将生成的证书保存至本地，供后续调试签名使用。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/NZ-XPW6bTjWimUDQ2PEC5Q/zh-cn_image_0000002825519539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/DbdEaxneTLa6LnoD5ndR4Q/zh-cn_image_0000002807143258.png)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/mCitGTRyRT2qhD31pSCRgA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/XFV_KLUVTyKrmn9LWPYsDg/caution_3.0-zh-cn.png) 
  
 
-- 证书申请成功即为“生效”状态。目前实名认证开发者的调试证书有效期为180天，未实名开发者的调试证书有效期为14天。若调试过程中出现应用启动被拦截、提示应用过期等问题，可优先排查是否为调试证书过期导致，证书过期后将无法正常完成调试签名。
+- 证书申请成功即为“生效”状态。目前实名认证开发者的调试证书有效期为1年，未实名开发者的调试证书有效期为14天。若调试过程中出现应用启动被拦截、提示应用过期等问题，可优先排查是否为调试证书过期导致，证书过期后将无法正常完成调试签名。
 
 - 在调试阶段，如果您更新调试证书，则需要[同步更新调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)，如果您[配置了公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933)，也需要同步做更新。
 
@@ -189,6 +189,6 @@ generate-csr 生成 CSR 证书请求
  
 点击“配置”，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Obv-DSoFQlSS5Tx7QOlitQ/zh-cn_image_0000002796999596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/tOcgrbfRQBqrc6atMSUAbQ/zh-cn_image_0000002835422919.png)
  
 在输入对应的信息之后点击”应用“或者”确定“，即可在build-profile.json5文件中对应的signingConfigs字段生成配置。

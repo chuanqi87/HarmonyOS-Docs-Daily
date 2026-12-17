@@ -118,7 +118,7 @@ test(a2);
      
 下图为应用编译的简要流程图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/mJpn6AcNQBWs_APoSfFbiA/zh-cn_image_0000002793036160.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/jkyh0YLEQe60bcMBAt5DSw/zh-cn_image_0000002806144502.png)
      
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[字节码混淆开启指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/bytecode-obfuscation-guide)，从而在编译打包的过程中自动对abc进行混淆处理。
      
@@ -397,7 +397,7 @@ const module = import('../a/b');
 - 非路径引用方式，例如import module from 'json5'中的json5不会被混淆。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/vs2wo6NpTz21Q0L_wfv4Hw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/aPnJMEzCS2Gce-srfA6tlQ/caution_3.0-zh-cn.png)       
        
 由于系统会在应用运行时加载某些指定的文件，针对这类文件，开发者需要手动在[-keep-file-name](#section-keep-file-name)选项中配置相应的白名单，防止指定文件被混淆，导致运行失败。
        
@@ -427,7 +427,7 @@ TestA.prop1;
 class TestA { static prop1: number = 0; } TestA.prop1;
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/-mstGtxCQ2S6_bAhmrurZg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/zfC_j3Y4TRWWD9Uv0Lfqxg/caution_3.0-zh-cn.png)       
        
 release模式构建的应用栈信息仅包含代码行号，不包含列号，因此-compact功能开启后无法依据报错栈中的行号定位到源码具体位置。
       
@@ -514,7 +514,7 @@ switch (value) {
 ./customCache/nameCache.json
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/QT9GVUSbS2esZpnKFkzlzw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/7vDvnRxSSp6eAkAia0lekg/caution_3.0-zh-cn.png)       
        
 每次全量构建工程时都会生成新的namecache.json文件，因此开发者每次发布新版本时都要注意保存一个该文件的副本。
       
@@ -661,7 +661,7 @@ export class MyClass02 {
       
       
 -        
-在ArkTS/TS/JS文件中使用so库的API（例如示例中的foo）时，需手动保留API名称。
+在ArkTS/TS/JS文件中使用so库的API（例如示例中的add）时，需手动保留API名称。
        
 ```TypeScript
 export const add: (a: number, b: number) => number;
@@ -759,7 +759,7 @@ export namespace Ns {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/0lN16fY3Qfe0dFjMJeiQmg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Hn1cOFKNT1OyMGDm76ePIA/caution_3.0-zh-cn.png)       
        
 -keep-global-name指定的白名单作用于全局。即代码中出现多个顶层作用域名称或者导出名称，只要与-keep-global-name配置的白名单名称相同，均不会被混淆。
       

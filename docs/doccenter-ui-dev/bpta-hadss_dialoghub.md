@@ -58,7 +58,7 @@ DialogHub作为ArkUI弹窗能力的解决方案，提供了以下功能特性：
 #### 实现原理
 
 
-- 弹窗能力：基于ArkUI框架中的OverlayManager和BindSheet能力实现。[Class (OverlayManager)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-overlaymanager)为弹窗提供一个可以覆盖在其他UI元素之上的显示层，而[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)则支持将弹窗与特定的页面或组件绑定，实现更精细的控制。
+- 弹窗能力：基于ArkUI框架中的OverlayManager和bindSheet能力实现。[Class (OverlayManager)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-overlaymanager)为弹窗提供一个可以覆盖在其他UI元素之上的显示层，而[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)则支持将弹窗与特定的页面或组件绑定，实现更精细的控制。
 
 - 页面级弹窗控制：通过[Class (UIObserver)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uiobserver)实时监听应用内的路由变化，当路由发生变化时，触发相应的回调，从而允许DialogHub根据当前页面的状态来决定是否显示或隐藏弹窗。
 
@@ -69,7 +69,7 @@ DialogHub作为ArkUI弹窗能力的解决方案，提供了以下功能特性：
 
 前提
  
-开发者参考[DialogHub简介](https://gitcode.com/openharmony-sig/dialoghub/blob/master/README_zh.md)进行安装配置。
+开发者参考[DialogHub简介](https://gitcode.com/openharmony-sig/dialoghub)进行安装配置。
  
 开发者调用init()接口并传入UIContext以初始化DialogHub。
 ```screen
@@ -87,7 +87,7 @@ DialogHub.init(this.getUIContext());
 - 获取弹窗构造器：
 
 
-调用 DialogHub 的 getToast()等接口，获取不同类型的弹窗构造器 DialogBuilder。
+调用DialogHub的getToast()等接口，获取不同类型的弹窗构造器DialogBuilder。
  
 ```screen
 DialogHub.getToast();
@@ -99,7 +99,7 @@ DialogHub.getToast();
 - 配置弹窗内容：
 
 
-调用 DialogBuilder 的 setContent()、setAnimation()等接口，配置弹窗的具体内容、动画效果、样式等。
+调用DialogBuilder的setContent()、setAnimation()等接口，配置弹窗的具体内容、动画效果、样式等。
  
 ```screen
 DialogHub.getToast()
@@ -115,7 +115,7 @@ DialogHub.getToast()
 - 创建弹窗实例：
 
 
-调用 DialogBuilder 的 build() 接口，创建弹窗实例 InfDialog 对象。
+调用DialogBuilder的build()接口，创建弹窗实例InfDialog对象。
  
 ```screen
 let dialog: InfToast = DialogHub.getToast()
@@ -129,13 +129,13 @@ let dialog: InfToast = DialogHub.getToast()
 - 显示与销毁弹窗：
 
 
-调用 InfDialog 对象的 show() 方法显示弹窗。
+调用InfDialog对象的show()方法显示弹窗。
  
 ```screen
 dialog.show();
 ```
  
-调用 InfDialog 对象的 dismiss() 方法销毁弹窗。
+调用InfDialog对象的dismiss()方法销毁弹窗。
  
 ```screen
 dialog.dismiss();
@@ -208,7 +208,7 @@ DialogHub.getToastTemplate('SimpleToast')
   .show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/gvMOIrkVTb6tA9bbpXt3iw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/gfxMdLuiQjqnkGEN7wY5aQ/note_3.0-zh-cn.png) 
 
 获取模板后配置的属性(如动画、位置等)只针对当前弹窗对象生效，不会修改模板内容。
  
@@ -275,7 +275,7 @@ DialogHub.getToast()
   .show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/I76dECgYTw-iIRvBzFHs1w/zh-cn_image_0000002656422016.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/bkiZZcR-TCO8-rcJVck0dw/zh-cn_image_0000002807108546.png)
  
  
 []()[]()
@@ -306,7 +306,7 @@ this.specifiedLocationDialog = this.specifiedLocationDialog ?? DialogHub.getCust
 this.specifiedLocationDialog.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/nJansUe0Sxm-GyDRXcxATQ/zh-cn_image_0000002686503539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/sLT9XGAeSWmzf2zJ0_AHFg/zh-cn_image_0000002806948640.png)
  
  
 []()[]()
@@ -355,7 +355,7 @@ if (!this.intervalsDisappearsDialog) {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/MNGdQbW1Q7eMDqz2ZbCqHw/zh-cn_image_0000002686623461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/X9hqufOlToKmqaM5nwATOw/zh-cn_image_0000002835388281.png)
  
  
 []()[]()
@@ -388,7 +388,7 @@ if (forceFresh || this.avoidKeyboardDialog === null || this.avoidKeyboardDialog 
 this.avoidKeyboardDialog.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/eGIFBBcURsGrmXhQDBLQKQ/zh-cn_image_0000002656424912.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/wjDcz5HUR6mwRIkyBVRc2w/zh-cn_image_0000002656584862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/7YJXka_KRY6hC-tRFBXGJA/zh-cn_image_0000002806948622.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/6zrYRj7qSqW7YzVOVUOgcw/zh-cn_image_0000002835388287.png)
  
  
 []()[]()
@@ -398,7 +398,7 @@ this.avoidKeyboardDialog.show();
  
 setConfig()中preferPlacement可配置箭头偏向。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/SeMrnHNiSSqYFNGujI4MLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/JLh-aEn8TOCvAke9xzIP9w/note_3.0-zh-cn.png) 
 
 绑定组件需要调用setComponentTargetId(targetCompId)，targetCompId组件id标识确保唯一，否则会报错且弹窗位置异常。
  
@@ -420,7 +420,7 @@ this.arrowPointingPopup = DialogHub.getPopup()
 this.arrowPointingPopup.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/-avC3qatQhugxyC_RdS5gQ/zh-cn_image_0000002656427622.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/XBIHMypSQZy36gPxOCfcsQ/zh-cn_image_0000002835388285.png)
  
  
 []()[]()
@@ -436,7 +436,7 @@ this.maskCloseDialog = this.maskCloseDialog ?? DialogHub.getCustomDialog()
 this.maskCloseDialog.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/vu5cPelLSkGJ4lOOSVNFdg/zh-cn_image_0000002657633398.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/IRMY4bf_QGyix98jcCo3ww/zh-cn_image_0000002835388297.png)
  
  
 []()[]()
@@ -467,7 +467,7 @@ this.activelyCloseDialog = this.activelyCloseDialog ?? DialogHub.getCustomDialog
 this.activelyCloseDialog.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/zg5pkH8BR_qToy3ZS7CxAg/zh-cn_image_0000002687673109.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/m8Tpx4fMRNWuGTj9VaY4XQ/zh-cn_image_0000002835388301.png)
  
  
 []()[]()
@@ -511,7 +511,7 @@ this.adjustSheetDialog.addLifeCycleListener({
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/v328KMTBRlWrEHlvPv70Og/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/uQW04ZT8Q8WBsEgU_EiZ5w/note_3.0-zh-cn.png) 
 
 sheet类型弹窗须调用setComponentTargetId(targetCompId)以实现页面级弹窗，并且保证绑定的组件id存在。
  
@@ -519,7 +519,7 @@ sheet类型弹窗须调用setComponentTargetId(targetCompId)以实现页面级�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/MABXqoVWTw6F7rfQk21UEA/zh-cn_image_0000002686507285.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/PUS7rCWrT_OaXKM5yEPN8A/zh-cn_image_0000002656587618.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vnWYOYifTriAUbVfaqPS7Q/zh-cn_image_0000002807108544.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Zd-K_hV2RQSGLWdEgKPN7g/zh-cn_image_0000002807108550.png)
  
  
 []()[]()
@@ -549,7 +549,7 @@ this.sensorDialog?.getStatus();
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/pwsu-5_aTs6NIoiSBUhxoA/zh-cn_image_0000002686627183.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Uh8EM2sqSFyePyI9y8eohA/zh-cn_image_0000002656587700.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/BW0BN6FtQuudbV9eAwUnPw/zh-cn_image_0000002807108542.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/8oEkHiwcQf2L-FAGWPLLqA/zh-cn_image_0000002806948620.png)
  
  
 []()[]()
@@ -610,7 +610,7 @@ DialogHub.createCustomTemplate(CommonConstant.CUSTOM_TEMPLATE_SIMPLE)
   .setConfig({ dialogBehavior: { passThroughGesture: true, isModal: false } })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/OaoYEHJhT6-XN7-pkp9Ttg/zh-cn_image_0000002656427846.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/i9PkLHRDTMa6iQU0ym3rpg/zh-cn_image_0000002835548273.png)
  
  
 []()[]()
@@ -640,7 +640,7 @@ this.returnDataDialog = DialogHub.getCustomDialog()
 this.returnDataDialog.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/NQX3BQCkQE2xFlaXrK4O2A/zh-cn_image_0000002686507517.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/lAhJOUFhSaS5mijmX6_v5g/zh-cn_image_0000002656428000.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/tHUjEVGVQFSVOY4xHm233Q/zh-cn_image_0000002806948634.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/-9MFCWBMRGWt75IoiMZrJw/zh-cn_image_0000002835388279.png)
  
  
 []()[]()
@@ -672,7 +672,7 @@ this.intervalID = setInterval(() => {
 }, CommonConstant.Interval_20);
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/gIpiCvzISpac2JW5NryKAg/zh-cn_image_0000002686627433.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/UmJzbm7kQ_OvEaYwCfOutg/zh-cn_image_0000002835548269.png)
  
  
 []()[]()
@@ -705,7 +705,7 @@ this.skipDialog?.updateConfig({
 this.skipDialog?.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/RlDCZetAQnC0P-3BWuqysw/zh-cn_image_0000002686507615.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/B0HJXuK3QhStensp5GxMyw/zh-cn_image_0000002835548271.png)
  
  
 []()[]()
@@ -726,7 +726,7 @@ this.skipDialog?.updateConfig({
 this.skipDialog?.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/qtxur3UHRt-506YHO8R0KQ/zh-cn_image_0000002656588412.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/RGkOkskHRf-nEEGyYspdKQ/zh-cn_image_0000002835548267.png)
  
 弹窗在右半屏：
  
@@ -741,7 +741,7 @@ this.skipDialog?.updateConfig({
 this.skipDialog?.show();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/h4B6PTXqT6iLkomZQXCgiA/zh-cn_image_0000002656428632.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/GSHG5GZsRAWAs5V3DYl5hg/zh-cn_image_0000002806948624.png)
  
  
 []()[]()
@@ -786,7 +786,7 @@ DialogHub.updateToastTemplate(CommonConstant.MY_TEMPLATE_NAME)?.setStyle({
 ```
  
 
-- (可选)通过弹窗模板，定义本次弹出动画后弹出
+- （可选）通过弹窗模板，定义本次弹出动画后弹出
 ```screen
 DialogHub.getToastTemplate(CommonConstant.MY_TEMPLATE_NAME)?.setAnimation({
   dialogAnimation: AnimationType.UP_DOWN
@@ -871,7 +871,7 @@ this.dialogF = this.dialogF ??
 
  
 
-- 设置置顶弹窗OLD_FIRST (老置顶弹窗优先，新的置顶弹窗无法弹出)
+- 设置置顶弹窗OLD_FIRST （老置顶弹窗优先，新的置顶弹窗无法弹出）
 ```screen
 this.dialogG = this.dialogG ??
   this.createMessageBuilder(`${this.getParamString($r('app.string.Dialog').id)} G`,
@@ -885,7 +885,7 @@ this.dialogG = this.dialogG ??
 
  
 
-- 设置置顶弹窗NEW_FIRST (新弹窗优先，新的置顶弹窗弹出，老置顶弹窗被覆盖)
+- 设置置顶弹窗NEW_FIRST （新弹窗优先，新的置顶弹窗弹出，老置顶弹窗被覆盖）
 ```screen
 this.dialogH = this.dialogH ??
   this.createMessageBuilder(`${this.getParamString($r('app.string.Dialog').id)} H`,
@@ -907,7 +907,7 @@ this.dialogH = this.dialogH ??
 #### [h2]如何处理弹窗的获焦问题
 
 
-- 对于Sheet类别的弹窗，弹窗弹出后的焦点行为与系统BindSheet保持一致；
+- 对于Sheet类别的弹窗，弹窗弹出后的焦点行为与系统bindSheet保持一致；
 
 - DialogHub提供的其他类别弹窗，如CustomDialog，在弹窗弹出时父页面的焦点默认不会转移到弹窗上。
 开发者可以配置弹窗的requestFocusWhenShow属性实现：弹窗弹出时，将页面的焦点转移到弹窗中。进而实现[会避让键盘的弹窗](#section395448164119)的效果。
@@ -960,7 +960,7 @@ Toast弹窗默认为置顶弹窗，且置顶冲突策略为TopDialogPriority.NEW
 []()[]()
 #### [h2]弹窗如何处理用户的返回手势
 
-开发者可以通过Dialoghub.init(xxx，xx)设置不同的弹窗模式（参考[DialogMode枚举说明](https://gitcode.com/openharmony-sig/dialoghub/blob/master/docs/Reference_zh.md#dialogmode枚举说明)），不同的模式下处理措施不同。
+开发者可以通过DialogHub.init(xxx，xx)设置不同的弹窗模式（参考[DialogMode枚举说明](https://gitcode.com/openharmony-sig/dialoghub/blob/master/docs/Reference_zh.md#dialogmode枚举说明)），不同的模式下处理措施不同。
  
 
 - DialogMode.OverlayManager（默认）模式下，返回手势会优先作用于页面，由页面消费该事件。

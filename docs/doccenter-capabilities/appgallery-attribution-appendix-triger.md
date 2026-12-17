@@ -51,23 +51,29 @@
 []()[]()
 #### 归因来源签名计算规则
 
-1.按照如下规则（字段顺序及分隔符）拼接待签名的字符串：
- 
-```typescript
+
+- 
+按照如下规则（字段顺序及分隔符）拼接待签名的字符串。
+  
+```text
 adTechId+ '\u2063' + campaignId+ '\u2063'  + destinationId+ '\u2063' + serviceTag+ '\u2063' + mmpIdStr + '\u2063' + nonce + '\u2063' + timestamp
 ```
- 
-其中，mmpIdStr生成规则为：
- 
-若归因监测平台的数组不为空，则将归因监测平台中的元素以'\u2063'为连接符进行拼接，假设mmpIds中有两个归因监测平台，拼接示例：
- 
-```typescript
+  
+若归因监测平台的数组不为空，则归因监测平台中的mmpIdStr元素以'\u2063'为连接符进行拼接。假设mmpIds中有两个归因监测平台，拼接示例：
+  
+```text
 mmpIdStr = mmpId1 + '\u2063' + mmpId2
 ```
- 
-2.使用分发平台在应用归因服务云侧注册角色时，提供的公钥所对应的私钥，对步骤1拼接的字符串进行签名计算（签名算法：SHA256withRSA/PSS；生成密钥位数：RSA3072）。
- 
-3.接口中字段不为空则参与签名/验签，否则不参与签名/验签。
+  
+
+- 
+使用分发平台在应用归因服务云侧注册角色时，提供的公钥所对应的私钥，对步骤1拼接的字符串进行签名计算（签名算法：SHA256withRSA/PSS；生成密钥位数：RSA3072）。
+  
+
+- 
+接口中字段不为空则参与签名/验签，否则不参与签名/验签。
+  
+
  
   
 []()[]()
@@ -132,7 +138,7 @@ export class SignUtil {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/ippm1Ys3TumWfdDt1AfNtQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/5q6vFt6PRYiUB_AJldwOAw/note_3.0-zh-cn.png) 
  
 其中import {AegRsaSign} from "@hw-agconnect/petal-aegis" ， 使用AegRsaSign.ohAegSignRSAWithPSSTextBase64生成签名，使用方法如下:
   

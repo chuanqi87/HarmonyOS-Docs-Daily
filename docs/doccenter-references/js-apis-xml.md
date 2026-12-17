@@ -22,7 +22,7 @@
 - [XmlSAXParser24+](#xmlsaxparser24)：适用于流式解析XML文本的场景，当XML文本较大，其他解析方式会消耗较多内存，建议采用流式解析。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/ZdRFf6IdRyqKpDqe00JOVA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/xjSFtP3FTwiHVAWy6EswSA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -49,7 +49,7 @@ constructor(buffer: ArrayBuffer | DataView, encoding?: string)
      
 构造并返回一个XmlSerializer对象，用于将XML信息写入指定的ArrayBuffer或DataView内存中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/k1K5y7acRcqePiiFzabg7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/1E6gur-LRg6ZqoebCI4X7w/note_3.0-zh-cn.png)       
        
 buffer是开发者根据需要自定义大小的缓冲区，用于临时存储生成的XML文本。在使用过程中必须确保缓冲区足以容纳生成的文本内容。
       
@@ -86,7 +86,7 @@ setAttributes(name: string, value: string): void
      
 添加元素的属性和属性值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/0couaEATR8WwascpFP9Vpw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/XsRFhpWLQv6WUFsBjZIMrQ/note_3.0-zh-cn.png)       
        
 该接口必须在[startElement](#startelement)之后调用，用于为当前已开启的元素设置属性。在元素开始标记写入之前调用此接口将产生无效XML。
        
@@ -133,7 +133,7 @@ addEmptyElement(name: string): void
      
 添加一个空元素。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/nK-D_bh4RsOdSU2m5E2uXQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/fYpNxuwHStSjHsq_Jet_Pg/note_3.0-zh-cn.png)       
        
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的元素名称。
       
@@ -200,7 +200,7 @@ startElement(name: string): void
      
 根据给定名称添加元素开始标记。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/3p6wRcneROmgmL_q_-zr0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-BcYTORKRmKA_iCTd4qjiA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -252,7 +252,7 @@ endElement(): void
      
 添加元素结束标记。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/vv_doD2XR3aFbulPhmgaqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/tQC1d9xQSRGirZ7gBfhpQQ/note_3.0-zh-cn.png)       
        
 调用该接口前必须先调用[startElement](#startelement)接口写入元素开始标记。
       
@@ -286,7 +286,7 @@ setNamespace(prefix: string, namespace: string): void
      
 添加当前元素标记的命名空间，适用于需要在同一XML文档中区分来自不同词汇表或模式的元素的场景，如混合使用多个XML标准的文档。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/SE8MAhKtTy-vnvJ4qTLUhA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/dUgipHngTuKGvd5J1gDTiA/note_3.0-zh-cn.png)       
        
 该接口应在[startElement](#startelement)之前调用，为即将开启的元素设置命名空间前缀。调用顺序：先调用setNamespace设置命名空间，再调用startElement开启元素。
        
@@ -369,7 +369,7 @@ setCDATA(text: string): void
      
 提供在CDATA标签中添加数据的能力，适用于XML内容中包含特殊字符（如<、&等）需要原样保留而不被XML解析器处理的场景。所生成的CDATA标签结构为：<![CDATA[ + 所添加的数据 + ]]>。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/-1dpXR3xRdah_6R573d_rg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/6vUBL8ZTQtKYqj38GokC2A/note_3.0-zh-cn.png)       
        
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许在CDATA标签中添加包含"]]>"字符串的数据。
       
@@ -481,7 +481,7 @@ console.info(result); // <!DOCTYPE root SYSTEM "http://www.test.org/test.dtd">
      
 XmlDynamicSerializer类用于动态生成XML字符串。当无法确定XML内容长度时，推荐使用该类。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/nVVpovE2RlyLUx-sdmTxGA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/vpihE9z6QsiIKPgBL3SALA/note_3.0-zh-cn.png)       
        
 使用该类构造的对象无需自行创建ArrayBuffer，程序动态扩容，可以不断添加XML元素，最终序列化结果字符串长度上限为100000。
       
@@ -572,7 +572,7 @@ setAttributes(name: string, value: string): void
      
 写入元素的属性和属性值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/SGRkrQdDQD-ko_6wMTatuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ICnE8PxLQ7O_kNoI1Osw3A/note_3.0-zh-cn.png)       
        
 该接口必须在[startElement20+](#startelement20)之后调用，用于为当前已开启的元素设置属性。
        
@@ -635,7 +635,7 @@ addEmptyElement(name: string): void
      
 写入一个空元素。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jSkau8njQkell-H39lMLww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/QIGeIXsRTZ2FJE7vVnuZjQ/note_3.0-zh-cn.png)       
        
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的元素名称。
       
@@ -729,7 +729,7 @@ startElement(name: string): void
      
 写入元素开始标记。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/bPjMKWhwRLuchPnMPq6NFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/rLCw4OJER2qgqcBWDD7rWg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -794,7 +794,7 @@ endElement(): void
      
 写入元素结束标记。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/yWqddP2kQlemmcVSgskgIw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/peXEhqCCSl-ks1dtq5qEkw/note_3.0-zh-cn.png)       
        
 调用该接口前必须先调用[startElement20+](#startelement20)接口写入元素开始标记。
       
@@ -841,7 +841,7 @@ setNamespace(prefix: string, namespace: string): void
      
 写入当前元素标记的命名空间。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/oOa9QWaPTDuTT8EHb64JZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/eB-us_WvSNSBUjel8eiD4w/note_3.0-zh-cn.png)       
        
 该接口应在[startElement20+](#startelement20)之前调用，为即将开启的元素设置命名空间前缀。调用顺序：先调用setNamespace设置命名空间，再调用startElement开启元素。
        
@@ -951,7 +951,7 @@ setCdata(text: string): void
      
 提供在CDATA标签中添加数据的能力，所生成的CDATA标签结构为：<![CDATA[ + 所添加的数据 + ]]>。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/BO6d22ltSZqCFI1BIKfSUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/xt5NKB4EQx6_CwsCY5CVpA/note_3.0-zh-cn.png)       
        
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许在CDATA标签中添加包含"]]>"字符串的数据。
       
@@ -967,7 +967,7 @@ setCdata(text: string): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | text          | string          | 是          | CDATA标签中的数据内容。所组成的XML长度不能超过100000。        
+          | text          | string          | 是          | CDATA标签中的数据内容。所组成的XML长度不能超过100000。不能为空字符串。        
              
      
      
@@ -1006,7 +1006,7 @@ setText(text: string): void
      
 写入标签值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/2adRDCr7T1yvBdAeTU9POg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/XUVZcOnUSSO6JKj9NtOO2Q/note_3.0-zh-cn.png)       
        
 该接口必须在[startElement20+](#startelement20)之后、[endElement20+](#endelement20)之前调用，用于设置当前元素的文本内容。
       
@@ -1074,7 +1074,7 @@ setDocType(text: string): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | text          | string          | 是          | 文档类型声明的内容。所组成的XML长度不能超过100000。        
+          | text          | string          | 是          | 文档类型声明的内容。所组成的XML长度不能超过100000。不能为空字符串。        
              
      
      
@@ -1203,7 +1203,7 @@ parse(option: ParseOptions): void
      
 该接口用于根据指定的解析选项解析XML文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/fOuScs7uTBiErtyyD4Unrg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/SO4qd7-dQOCyJym_dZTkYA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 14开始废弃，建议使用[parseXml14+](#parsexml14)替代。
       
@@ -1260,6 +1260,8 @@ that.parse(options);
 #### AttributeWithTagCb20+
      
 type AttributeWithTagCb = (tagName: string, key: string, value: string) => boolean
+     
+ParseOptions中attributeWithTagCallbackFunction的回调方法，三个字符串参数都是由XML解析器在解析过程中自动提取的，开发者无法直接自定义这些值。开发者只能在回调函数中通过返回值来决定如何处理这些已存在的属性。
      
 元服务API：从API version 20开始，该接口支持在元服务中使用。
      
@@ -1395,7 +1397,7 @@ getDepth(): number
      
 获取元素的当前深度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/32FeC1NXSnW-8AWqPBEMwA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/vLbDafPnRwqknoMWKMBsdQ/note_3.0-zh-cn.png)       
        
 标签内的空白事件深度与标签的深度保持一致。
       
@@ -1835,7 +1837,7 @@ console.info(str);
      
 XmlSAXParser类用于以流式方式解析XML文本。适用于需要边读取边处理的场景，支持从[stream.Readable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-stream#readable) 流中读取XML数据并进行解析。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/XmTgwTG5SRO6TNv3-83Ctg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/V3Hx4Z_ZSvSBhUhDeoj-xQ/note_3.0-zh-cn.png)       
        
         
 - 本接口采用流式解析的方式，理论上可以解析任意大小的XML文本。但考虑到实际性能表现，建议单次解析的数据大小不超过300MB，以避免解析时间过长影响使用体验。
@@ -1851,7 +1853,7 @@ constructor(inputStream: stream.Readable, encoding?: string)
      
 构造并返回一个XmlSAXParser对象，用于以SAX方式从可读流中流式解析XML文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/j6_2B3qsSSmHayvgyCGEpQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/_DiRbdlJSIOeP3lDRwP41Q/note_3.0-zh-cn.png)       
        
         
 - inputStream参数必须传入继承自[Readable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-stream#readable)且实现[doRead](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-stream#doread)的类。可以传入其他模块中满足该条件的类，如[ReadStream](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#readstream12)。
@@ -1903,7 +1905,7 @@ parse(xmlSAXHandler: XmlSAXHandler): void
      
 使用SAX（Simple API for XML）方式解析XML数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/6nxBOKSVT1-X5mGownEXfw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/i3PWls-vQv-AYnIqEEMsPQ/note_3.0-zh-cn.png)       
        
         
 - 在调用parse函数后，用户可以通过控制流的方式来控制解析进度。任意数据块被推入后，解析器会解析相应的进度。具体流控制方式详见[@ohos.util.stream (数据流基类stream)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-stream)。
@@ -1993,7 +1995,7 @@ endDocument(): void
      
 当解析器在XML文本结束解析时触发的回调函数。该回调函数需要开发者自行实现。具体使用示例可见[characters24+](#characters24)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/BebMO6OrQdyFS6dMVkA1rQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/s5Y4IN_QQNeFrOcOMfeXlw/note_3.0-zh-cn.png)       
        
 当可读流结束时触发此回调。在stream中调用push()，传入null值，从而触发该回调。
       

@@ -3,7 +3,7 @@
 []()[]()  
 # 应用功耗体验
  
-
+ 
 []()[]()
 #### 应用功耗体验建议
 
@@ -12,14 +12,18 @@
 主要包括如下两种场景：
  
 
-- 前台场景：当应用或元服务处于设备屏幕的顶层时，用户可以直接看到并进行操作，即为前台场景。[前台场景](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/standard-foreground-power)提供了关于应用前台帧率、前台绘制渲染、前台资源使用的功耗规范。
+- 
+前台场景： 当应用或元服务处于设备屏幕的顶层时，用户可以直接看到并进行操作，即为前台场景。[前台场景](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/standard-foreground-power)提供了关于应用前台帧率、前台绘制渲染、前台资源使用的功耗规范。
+  
 
-- 后台场景：当应用或元服务未处于设备屏幕的顶层时，用户无法直接看到或进行操作，即为后台场景。[后台场景](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/standard-background-power)提供了关于后台任务、后台硬件资源、后台软件资源的使用规范。
+- 
+后台场景： 当应用或元服务未处于设备屏幕的顶层时，用户无法直接看到或进行操作，即为后台场景。[后台场景](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/standard-background-power)提供了关于后台任务、后台硬件资源、后台软件资源的使用规范。
+  
 
  
 本标准适用于应用和元服务的低功耗设计、开发及检测。
  
- 
+  
 []()[]()
 #### 应用功耗体验设计
 
@@ -28,9 +32,11 @@
 根据用户感知情况，任务分为用户可见的前台任务与不可见的后台任务。低功耗指设备通过技术策略降低能耗，从而延长电池寿命和使用时间。
  
 
-- 前台任务：
-前台任务指那些直接与用户进行交互的任务，它们通常会在用户界面中显示，并实时响应用户的操作。这些任务通常具有以下几个特点：
+- 
+前台任务：
  
+前台任务指那些直接与用户进行交互的任务，它们通常会在用户界面中显示，并实时响应用户的操作。这些任务通常具有以下几个特点：
+  
 
 - 用户交互：前台任务需要处理用户的输入，如点击、滑动、输入文本等，并实时更新用户界面以反映这些操作的结果。
 
@@ -38,11 +44,13 @@
 
 - 资源占用：由于前台任务需要与用户进行交互，并实时更新用户界面，因此它们通常会占用较多的CPU、内存和图形处理资源。
 
- 
+  
 
-- 后台任务：
-后台任务是指那些不需要与用户直接交互，或者仅在用户不可见的情况下运行的任务。这些任务通常具有以下几个特点：
+- 
+后台任务：
  
+后台任务是指那些不需要与用户直接交互，或者仅在用户不可见的情况下运行的任务。这些任务通常具有以下几个特点：
+  
 
 - 非交互性：后台任务通常不需要处理用户的直接输入，而是根据预设的逻辑或定时任务来执行。
 
@@ -50,12 +58,12 @@
 
 - 资源占用较少：由于后台任务不需要实时更新用户界面或处理用户输入，因此它们通常会占用较少的CPU、内存和图形处理资源。然而，某些后台任务（如数据同步、文件下载等）可能会在网络或存储资源上产生较大的开销。
 
- 
+  
 
  
 为了保障用户良好的功耗体验，开发者需要合理设计和管理应用的前台和后台任务来保障应用低功耗运行。
  
- 
+  
 []()[]()
 #### [h2]前台任务低功耗设计
 
@@ -65,29 +73,35 @@
  
 帧率
  
-帧率相关的详细低功耗体验设计可参考：[场景说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-ltpo-description#section073373341913)。
+帧率相关的详细低功耗体验设计可参考：[场景说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-ltpo-description#场景说明)。
  
-[LTPO技术简介](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-ltpo-description#section132241429121713)指自适应刷新率技术。通过按需自适应调整显示刷新率，实现最优的性能和功耗体验。应用通过适配LTPO可以精细化场景帧率控制，降低场景负载，减少偶发卡顿，降低场景功耗。
+[LTPO技术简介](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-ltpo-description#ltpo技术简介)指自适应刷新率技术。通过按需自适应调整显示刷新率，实现最优的性能和功耗体验。应用通过适配LTPO可以精细化场景帧率控制，降低场景负载，减少偶发卡顿，降低场景功耗。
  
 可变帧率能力支持开发者自定义应用业务的帧率，其常见的使用场景：
  
 
-- 通过配置属性动画/显示动画的帧率属性参数，用于动画的绘制，具体可见[请求动画绘制帧率](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/displaysync-animation)。
+- 
+通过配置属性动画/显示动画的帧率属性参数，用于动画的绘制，具体可见[请求动画绘制帧率](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/displaysync-animation)。
+  
 
-- 通过申请一个独立的绘制帧率，用于UI的绘制，具体可见[请求UI绘制帧率](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/displaysync-ui)。
+- 
+通过申请一个独立的绘制帧率，用于UI的绘制，具体可见[请求UI绘制帧率](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/displaysync-ui)。
+  
 
-- 通过XComponent在Native侧申请独立的绘制帧率，用于游戏等自绘制内容的绘制，具体可见[请求自绘制内容绘制帧率](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/displaysync-xcomponent)。
+- 
+通过XComponent在Native侧申请独立的绘制帧率，用于游戏等自绘制内容的绘制，具体可见[请求自绘制内容绘制帧率](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/displaysync-xcomponent)。
+  
 
  
 前台绘制渲染
  
 前台绘制渲染相关的详细低功耗体验设计可参考：[省电和深色模式下低功耗设计](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-low-power-design-in-dark-mode)与[高效利用HWC的低功耗设计](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-utilize-hwc-efficiently)。
  
-HarmonyOS默认提供了电源模式的特性，主要分为以下三类：正常模式、性能模式以及省电模式。当设备电量较低时，系统可以切换至[省电模式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-low-power-design-in-dark-mode#section1335695914514)，以减少设备的能耗并延长电池的使用时间。通过与系统省电模式的配合，应用程序可以更加智能地调整自身的功耗策略，以适应设备电量较低的情况，从而延长设备的续航时间，提供更加稳定和持久的使用体验。
+HarmonyOS默认提供了电源模式的特性，主要分为以下三类：正常模式、性能模式以及省电模式。当设备电量较低时，系统可以切换至[省电模式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-low-power-design-in-dark-mode#省电模式)，以减少设备的能耗并延长电池的使用时间。通过与系统省电模式的配合，应用程序可以更加智能地调整自身的功耗策略，以适应设备电量较低的情况，从而延长设备的续航时间，提供更加稳定和持久的使用体验。
  
-[深色模式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-low-power-design-in-dark-mode#section221914535123)使用更少的像素点和背光，因此能够减少能量的消耗。其次，深色模式在OLED屏幕上可以关闭像素点，这一特性进一步减少了能耗。
+[深色模式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-low-power-design-in-dark-mode#深色模式)使用更少的像素点和背光，因此能够减少能量的消耗。其次，深色模式在OLED屏幕上可以关闭像素点，这一特性进一步减少了能耗。
  
-系统基于的芯片平台除了通用的CPU/GPU计算单元外，还提供了[Hardware Composer](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-utilize-hwc-efficiently#li10223152812152)（下文简称HWC）专用硬件辅助系统进行图形渲染送显，相对于通用计算单元，在图层叠加场景具有更高的处理效率和更低的能耗。作为专用硬件单元，HWC需要满足一定条件才能充分发挥其硬件能力，降低系统CPU/GPU开销，减少发热和卡顿现象的出现。
+系统基于的芯片平台除了通用的CPU/GPU计算单元外，还提供了Hardware Composer（下文简称HWC，参考[高效利用HWC的低功耗设计](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-utilize-hwc-efficiently)）专用硬件辅助系统进行图形渲染送显，相对于通用计算单元，在图层叠加场景具有更高的处理效率和更低的能耗。作为专用硬件单元，HWC需要满足一定条件才能充分发挥其硬件能力，降低系统CPU/GPU开销，减少发热和卡顿现象的出现。
  
 前台资源使用
  
@@ -97,7 +111,7 @@ HarmonyOS默认提供了电源模式的特性，主要分为以下三类：正�
  
 目前主要提供了音乐播放、导航定位、静态场景、视频场景以及网络资源等前台资源使用的低功耗规则与建议。
  
- 
+  
 []()[]()
 #### [h2]后台任务低功耗设计
 
@@ -127,22 +141,28 @@ HarmonyOS默认提供了电源模式的特性，主要分为以下三类：正�
  
 目前主要提供了上传下载、音频播放、定位导航以及系统资源等后台软件资源使用的规范与建议。
  
- 
+  
 []()[]()
 #### 应用功耗关键指标
 
 综合考虑业界共识指标和实际用户使用体验，将主要对比屏幕显示耗电量、CPU耗电量、GPU耗电量以及最终总耗电量，关键指标详情如下所示：
  
 
-- 显示耗电量：显示耗电量是手机耗电的主要来源之一，它通常占总能耗的很大比例，影响显示耗电量的关键因素包括屏幕亮度、显示内容、刷新率等。
+- 
+显示耗电量：显示耗电量是手机耗电的主要来源之一，它通常占总能耗的很大比例，影响显示耗电量的关键因素包括屏幕亮度、显示内容、刷新率等。
+  
 
- 
+- 
+CPU耗电量：高性能的任务通常需要更多的CPU计算能力，通常会导致较高的CPU耗电量，影响CPU耗电量的关键因素包括CPU的工作频率、功耗管理策略以及对任务的调度和分配等。
+  
 
-- CPU耗电量：高性能的任务通常需要更多的CPU计算能力，通常会导致较高的CPU耗电量，影响CPU耗电量的关键因素包括CPU的工作频率、功耗管理策略以及对任务的调度和分配等。
+- 
+GPU耗电量：类似于CPU，高性能的图形任务会导致较高的GPU耗电量，影响GPU耗电量的关键因素包括GPU的工作频率、工作负载、绘制内容、分辨率、绘制帧率等。
+  
 
-- GPU耗电量：类似于CPU，高性能的图形任务会导致较高的GPU耗电量，影响GPU耗电量的关键因素包括GPU的工作频率、工作负载、绘制内容、分辨率、绘制帧率等。
-
-- 最终总耗电量：最终总耗电量是指设备在特定使用场景下的总能耗，包括屏幕显示、CPU计算和GPU图形处理等。它反映了设备在某种使用情境下的总体能耗水平。
+- 
+最终总耗电量：最终总耗电量是指设备在特定使用场景下的总能耗，包括屏幕显示、CPU计算和GPU图形处理等。它反映了设备在某种使用情境下的总体能耗水平。
+  
 
  
 通过对应用功耗关键指标的检测与分析，可以帮助开发者降低应用运行时的总功耗、提高用户体验感。详细的应用功耗检测与分析方法可参考[应用功耗检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-power-consumption-analysis)。

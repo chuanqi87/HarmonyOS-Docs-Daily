@@ -4,6 +4,8 @@
 # 使用SM2非对称密钥加解密(C/C++)
    
     
+从API版本20开始，支持SM2非对称密钥加解密。
+    
 对应的算法规格请查看[非对称密钥加解密算法规格：SM2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-encryption-decryption#sm2)。
     
      []()[]()     
@@ -17,21 +19,21 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoAsymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)、[OH_CryptoAsymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，生成SM2密钥类型为SM2_256的非对称密钥对（keyPair）。keyPair对象中包括公钥PubKey、私钥PriKey。
+调用[OH_CryptoAsymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)、[OH_CryptoAsymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，生成SM2密钥类型为SM2_256的非对称密钥对（keyPair）。keyPair对象中包括公钥PubKey、私钥PriKey。
        
 如何生成SM2非对称密钥对，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：SM2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#sm2)和[随机生成非对称密钥对](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-asym-key-pair-randomly-ndk)理解。参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
       
       
 -        
-调用[OH_CryptoAsymCipher_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_create)，指定字符串参数'SM2_256|SM3'，创建非对称密钥类型为SM2_256、摘要算法为SM3的Cipher实例，用于完成加解密操作。
+调用[OH_CryptoAsymCipher_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_create)，指定字符串参数'SM2_256|SM3'，创建非对称密钥类型为SM2_256、摘要算法为SM3的Cipher实例，用于完成加解密操作。
       
       
 -        
-调用[OH_CryptoAsymCipher_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_init)，设置模式为加密（CRYPTO_ENCRYPT_MODE），指定加密密钥（keyPair），初始化加密Cipher实例。
+调用[OH_CryptoAsymCipher_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_init)，设置模式为加密（CRYPTO_ENCRYPT_MODE），指定加密密钥（keyPair），初始化加密Cipher实例。
       
       
 -        
-调用[OH_CryptoAsymCipher_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_final)，传入明文，获取加密后的数据。
+调用[OH_CryptoAsymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_final)，传入明文，获取加密后的数据。
        
 OH_CryptoAsymCipher_Final输出结果可能为NULL，在访问具体数据前，需要先判断结果是否为NULL，避免产生异常。
       
@@ -41,15 +43,15 @@ OH_CryptoAsymCipher_Final输出结果可能为NULL，在访问具体数据前，
      
       
 -        
-由于SM2算法的Cipher实例不支持重复init操作，需要调用[OH_CryptoAsymCipher_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_create)，重新生成Cipher实例。
+由于SM2算法的Cipher实例不支持重复init操作，需要调用[OH_CryptoAsymCipher_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_create)，重新生成Cipher实例。
       
       
 -        
-调用[OH_CryptoAsymCipher_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_init)，设置模式为解密（CRYPTO_DECRYPT_MODE），指定解密密钥（keyPair）初始化解密Cipher实例。
+调用[OH_CryptoAsymCipher_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_init)，设置模式为解密（CRYPTO_DECRYPT_MODE），指定解密密钥（keyPair）初始化解密Cipher实例。
       
       
 -        
-调用[OH_CryptoAsymCipher_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_final)，传入密文，获取解密后的数据。
+调用[OH_CryptoAsymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-cipher-h#oh_cryptoasymcipher_final)，传入密文，获取解密后的数据。
       
      
      
@@ -59,7 +61,7 @@ OH_CryptoAsymCipher_Final输出结果可能为NULL，在访问具体数据前，
 #include <vector>
 #include <string>
 
-static std::vector<uint8_t> doTestSm2Enc(OH_CryptoKeyPair *keyPair, std::vector<uint8_t> &plainText)
+static std::vector<uint8_t> DoTestSm2Enc(OH_CryptoKeyPair *keyPair, std::vector<uint8_t> &plainText)
 {
     std::vector<uint8_t> cipherText;
     OH_CryptoAsymCipher *cipher = nullptr;
@@ -90,7 +92,7 @@ static std::vector<uint8_t> doTestSm2Enc(OH_CryptoKeyPair *keyPair, std::vector<
     return cipherText;
 }
 
-static std::vector<uint8_t> doTestSm2Dec(OH_CryptoKeyPair *keyPair, std::vector<uint8_t> &encryptText)
+static std::vector<uint8_t> DoTestSm2Dec(OH_CryptoKeyPair *keyPair, std::vector<uint8_t> &encryptText)
 {
     std::vector<uint8_t> decryptText;
     OH_CryptoAsymCipher *cipher = nullptr;
@@ -121,7 +123,7 @@ static std::vector<uint8_t> doTestSm2Dec(OH_CryptoKeyPair *keyPair, std::vector<
     return decryptText;
 }
 
-OH_Crypto_ErrCode doTestSm2EncMessage()
+OH_Crypto_ErrCode DoTestSm2EncMessage()
 {
     OH_CryptoAsymKeyGenerator *keyGen = nullptr;
     OH_Crypto_ErrCode ret = OH_CryptoAsymKeyGenerator_Create("SM2_256", &keyGen);
@@ -137,8 +139,8 @@ OH_Crypto_ErrCode doTestSm2EncMessage()
 
     std::string message = "This is a test";
     std::vector<uint8_t> plainText(message.begin(), message.end());
-    std::vector<uint8_t> cipherText = doTestSm2Enc(keyPair, plainText);
-    std::vector<uint8_t> decryptText = doTestSm2Dec(keyPair, cipherText);
+    std::vector<uint8_t> cipherText = DoTestSm2Enc(keyPair, plainText);
+    std::vector<uint8_t> decryptText = DoTestSm2Dec(keyPair, cipherText);
 
     if ((plainText.size() != decryptText.size()) ||
         (!std::equal(plainText.begin(), plainText.end(), decryptText.begin()))) {

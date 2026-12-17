@@ -4,7 +4,7 @@
 # DID分布式数字身份服务
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/m7cMPK82SNWvI8uqgWADeg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Z8JZ5lS4RBGmH1EGzwvhxQ/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -276,7 +276,13 @@ Unknown error.
 处理步骤
      
       
-- 重启设备后重试。
+-        
+重启设备后重试。
+      
+      
+-        
+若问题仍无法解决，请选择[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+      
      
     
     

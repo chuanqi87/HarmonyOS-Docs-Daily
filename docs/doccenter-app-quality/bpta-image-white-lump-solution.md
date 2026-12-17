@@ -3,7 +3,7 @@
 []()[]()  
 # Image白块解决方案
  
-
+ 
 []()[]()
 #### 概述
 
@@ -12,25 +12,36 @@
 为减少白块出现，开发者可采用预下载与缓存机制：
  
 
-- 预下载阶段：在组件创建前（如父页面初始化时），将网络图片通过[@ohos.file.fs (文件管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs)进行提前缓存。
+- 
+预下载阶段：在组件创建前（如父页面初始化时），将网络图片通过[@ohos.file.fs (文件管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs)进行提前缓存。
+  
 
-- 缓存复用阶段：当Image组件加载时，首先检查应用沙箱是否存在缓存。若存在，则直接读取缓存数据；若不存在，再发起网络请求。非首次请求时，该机制可避免重复下载，从而缩短白块持续时间。
+- 
+缓存复用阶段：当Image组件加载时，首先检查应用沙箱是否存在缓存。若存在，则直接读取缓存数据；若不存在，再发起网络请求。非首次请求时，该机制可避免重复下载，从而缩短白块持续时间。
+  
 
  
 图1 Image加载网络图片两种方式对比
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/nDxAUqREQfa8ycvq8SXfRQ/zh-cn_image_0000002429762245.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/GbTaM2JFSOqV6zSDmFGmjA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/euLDbgpBQ4SLAjQBkzIjjg/zh-cn_image_0000002807782536.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/k3yPtSfYT76-Xw4D_Wv5Bg/note_3.0-zh-cn.png) 
+ 
 
-1. 开发者在使用Image加载较大的网络图片时，网络下载推荐使用HTTP工具提前预下载，参考链接：[使用HTTP访问网络](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/http-request)。
- 
-2. 在预下载之后，开发者可根据业务自行选择数据处理方式，如将预下载后得到的ArrayBuffer转成BASE64、使用应用沙箱提前缓存、直接转PixelMap、或是业务上自行处理ArrayBuffer等多种方式灵活处理数据后，传给Image组件。
- 
+- 
+开发者在使用Image加载较大的网络图片时，网络下载推荐使用HTTP工具提前预下载，参考链接：[使用HTTP访问网络](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/http-request)。
+  
+
+- 
+在预下载之后，开发者可根据业务自行选择数据处理方式，如将预下载后得到的ArrayBuffer转成BASE64、使用应用沙箱提前缓存、直接转PixelMap、或是业务上自行处理ArrayBuffer等多种方式灵活处理数据后，传给Image组件。
+  
+
+  
 
  
 当子页面需要加载很大的网络图片时，可以在父页面提前将网络数据预下载到应用沙箱中，子组件加载时从沙箱中读取，减少白块出现时长。
  
- 
+  
 []()[]()
 #### 场景案例
 
@@ -38,13 +49,13 @@
  
 本文将以应用沙箱提前缓存举例，给出减少Image白块出现时长的一种优化方案。
  
- 
+  
 []()[]()
 #### [h2]【优化前】：使用Image组件直接加载网络地址
 
 使用Image组件直接加载网络地址。
  
-```screen
+```TypeScript
 @Builder
 export function PageOneBuilder() {
   PageOne();
@@ -75,31 +86,35 @@ export struct PageOne {
 }
 ```
  
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/4M9BDcLaRPi8wYgJgqJqcA/note_3.0-zh-cn.png) 
-
-
-- 使用Image直接加载网络图片时，可以使用.alt()的方式，在网络图片加载成功前使用占位图，避免白块出现时长过长，优化用户体验。
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/sBe8BKFyRlW0vprgwjdJEg/note_3.0-zh-cn.png) 
  
 
-- 使用网络图片时，需要申请权限ohos.permission.INTERNET。具体申请方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
+- 
+使用Image直接加载网络图片时，可以使用.alt()的方式，在网络图片加载成功前使用占位图，避免白块出现时长过长，优化用户体验。
+  
+
+- 
+使用网络图片时，需要申请权限ohos.permission.INTERNET。具体申请方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
+  
+
+  
 
  
-
- 
+  
 []()[]()
 #### [h2]【优化后】：通过预下载的方式
 
 子页面PageOne中需展示一张较大的网络图片，在父组件的aboutToAppear()中提前发起网络请求，并做判断文件是否存在，已下载的不再重复请求，存储在应用沙箱中。当父页面点击按钮跳转子页面PageOne，此时触发读取应用沙箱中已缓存解码的网络图片请求并存储，通过在子页面的Image中传入被[@LocalStorageLink](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-localstorage#localstoragelink)修饰的变量imageData进行数据刷新，图片送显。
  
 图2 使用预下载的方式，由开发者灵活地处理网络图片，减少白块出现时长
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/c99TlvG7QYOFfProp9g86A/zh-cn_image_0000002651406702.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BtE6T001Qjiaby1xCr-ZwA/zh-cn_image_0000002835662537.png)
  
 
-- 在父组件里aboutToAppear()中提前发起网络请求，当父页面点击按钮跳转子页面PageOne，此时触发读取应用沙箱中已缓存解码的网络图片请求并存储。非首次点击时，不再重复调用getPixMap()，避免每次点击都从沙箱里读取文件。
-```screen
+- 
+在父组件里aboutToAppear()中提前发起网络请求，当父页面点击按钮跳转子页面PageOne，此时触发读取应用沙箱中已缓存解码的网络图片请求并存储。非首次点击时，不再重复调用getPixMap()，避免每次点击都从沙箱里读取文件。
+    
+```TypeScript
 import { fileIo } from '@kit.CoreFileKit';
 import { image } from '@kit.ImageKit';
 import { common } from '@kit.AbilityKit';
@@ -183,10 +198,12 @@ struct MainPage {
   }
 }
 ```
- 
+  
 
-- 在NetRequest.ets中定义网络请求httpRequest()，通过fileIo.access()检查文件是否存在，当文件存在时不再重复请求，并写入沙箱中。
-```screen
+- 
+在NetRequest.ets中定义网络请求httpRequest()，通过fileIo.access()检查文件是否存在，当文件存在时不再重复请求，并写入沙箱中。
+    
+```TypeScript
 import { http } from '@kit.NetworkKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { fileIo } from '@kit.CoreFileKit';
@@ -239,10 +256,12 @@ async function readWriteFileWithStream(imageData: ArrayBuffer): Promise<void> {
   }
 }
 ```
- 
+  
 
-- 在子组件中通过在子页面的Image中传入被[@LocalStorageLink](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-localstorage#localstoragelink)修饰的变量imageData进行数据刷新，图片送显。
-```screen
+- 
+在子组件中通过在子页面的Image中传入被[@LocalStorageLink](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-localstorage#localstoragelink)修饰的变量imageData进行数据刷新，图片送显。
+    
+```TypeScript
 @Builder
 export function PageOneBuilder() {
   PageOne();
@@ -272,106 +291,76 @@ export struct PageOne {
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 性能分析
 
-下面使用trace对优化前后性能进行对比分析。开发者可以通过使用[DevEco Profiler](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-overview#section2012922312284)工具来抓捕trace图并识别分析应用中的性能问题。
- 
+下面使用trace对优化前后性能进行对比分析。开发者可以通过使用[DevEco Profiler](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-overview#deveco-profiler)工具来抓捕trace图并识别分析应用中的性能问题。
  
 【优化前】
  
 分析阶段的起点为父页面点击按钮开始计时即trace的H:DispatchTouchEvent，结束点为子页面图片渲染的首帧出现即H:CreateImagePixelMap标签后的第一个Vsync，记录白块出现时间为1.3s，其中以H:HttpRequestInner的标签起始为起点到H:DownloadImageSuccess标签结束为终点记录时间，即为网络下载耗时1.2s，因此使用Image直接加载网络图片时，出现长时间Image白块，其原因是需要等待网络下载资源完成。
  
 图3 直接使用Image加载网络数据
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/eGl2SV0TSyaSiBKF8g4wvA/zh-cn_image_0000002681606227.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/eVFAt21VQjOrkN7fHOk24g/zh-cn_image_0000002835942539.png)
  
 【优化后】
  
 分析阶段的起点为父页面点击按钮开始计时即trace的H:DispatchTouchEvent，结束点为子页面图片渲染的首帧出现即H:CreateImagePixelMap标签后的第一个Vsync，记录白块出现时间为32.6ms，其中记录H:HttpRequestInner的标签耗时即为提前网络下载的耗时1.16s，对比白块时长可知提前预下载可以减少白块出现时长。
  
 图4 使用预下载的方式
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/MXm-LcIVQv-S9343jyjXEQ/zh-cn_image_0000002651566612.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/qdJkrMJMRKSdHPTLRrMkAQ/zh-cn_image_0000002807502546.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/G_90HxWrRGqVUDknz5hYuA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/1Mahmv-oQcKx7IbPPc1Q5g/note_3.0-zh-cn.png) 
+ 
 网络下载耗时实际受到网络波动影响，优化前后的网络下载耗时数据总体差异在1s内，提供的性能数值仅供参考。
- 
+  
 
  
+  
 []()[]()
 #### 效果对比
  
 
 
- | 
-（优化前）直接使用Image加载网络数据，未使用预下载
-   | 
-（优化后）使用预下载
+ | （优化前）直接使用Image加载网络数据，未使用预下载  | （优化后）使用预下载 
   
-  
- | 
-
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/HdNKZBwYRda6IBRPfDHMcQ/zh-cn_image_0000002681486391.gif)
-   | 
-
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/HxB1_qFuShueuPd2zDLJjQ/zh-cn_image_0000002651406704.gif)
-  
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/9XVnqOSMTZe1JvBjPSh2kg/zh-cn_image_0000002807782538.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/ef6STg-jSQ-6MSdhGmVisw/zh-cn_image_0000002835662539.gif) 
   
  
  
- 
+  
 []()[]()
 #### 性能对比
 
 对比数据如下：
- 
   
 
 
- | 
-方案
-   | 
-白块出现时长(毫秒)
-   | 
-白块出现时长
+ | 方案  | 白块出现时长(毫秒)  | 白块出现时长 
   
-  
- | 
-（优化前）直接使用Image加载网络数据，未使用预下载
-   | 
-1300
-   | 
-图片位置白块出现时间较长
-  
+ | （优化前）直接使用Image加载网络数据，未使用预下载  | 1300  | 图片位置白块出现时间较长 
  
- | 
-（优化后）使用预下载
-   | 
-32.6
-   | 
-图片位置白块出现时间较短
-  
+ | （优化后）使用预下载  | 32.6  | 图片位置白块出现时间较短 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/dv8sRy1vRzK91mXpIPhvZg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/jPfVcqoLRZyC_9eSoYIz_A/note_3.0-zh-cn.png) 
+ 
 1.测试数据仅限于示例程序，不同设备特性和具体应用场景的多样性，所获得的性能数据存在差异，提供的数值仅供参考。
- 
+  
 2.由于该方案仅将下载解码网络图片的步骤提前，不会影响内存等应用数据。开发者可自行管理解码后的PixelMap，主动实现图片的复用和缓存。
- 
+  
 
  
 由此可见，加载网络图片时，使用预下载，提前处理网络请求并从应用沙箱中读取缓存数据的方式，可以减少用户可见Image白屏或白块出现时长，提升用户体验。
  
+  
 []()[]()
 #### 示例代码
 

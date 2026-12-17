@@ -13,7 +13,7 @@
      
 Stage模型支持多个应用组件共享同一个ArkTS引擎实例，以及应用组件间的状态共享与对象调用，可以降低内存开销、提升开发效率，适用于复杂应用的开发。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/djOLWRmGRvKEJqAXbxytYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/OU6WqjJkQFSdFozGnExwRA/note_3.0-zh-cn.png)       
        
         
 - 随着应用模型的演进发展，从API 7开始支持的FA模型已经不再主推。当前FA模型主要用于Lite Wearable设备，相关指导详见[应用模型开发概述](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/fa-model-development-overview)。
@@ -31,7 +31,7 @@ Stage模型支持多个应用组件共享同一个ArkTS引擎实例，以及应�
      
 图1 Stage模型概念图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/hdkpaAOaRsCD_GpmVh3fEQ/zh-cn_image_0000002793036068.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/fqPIxh8zTOuoKRap3II7Og/zh-cn_image_0000002806144410.png)
      
       
 -        
@@ -151,7 +151,7 @@ Bundle是应用在安装部署阶段的静态文件，包含了所有HAP、HSP�
      
 图2 Stage模型构成要素
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/EWdcJBFcSMSLAo0hIYxOpQ/zh-cn_image_0000002792876100.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/4HwoiAxbQAKaj3JQgO4XKQ/zh-cn_image_0000002834384169.png)
      
 开发阶段 ：需要通过Stage模型提供的应用组件（UIAbility组件和ExtensionAbility组件）开发应用功能，并在应用的配置文件（app.json5和module.json5）中注册应用的相关信息。
      

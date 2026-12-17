@@ -13,7 +13,7 @@ DevEco Studio开发环境依赖于网络环境，需要连接上网络才能确�
 
 为了您开发应用/元服务的良好体验，DevEco Studio提供了开发环境诊断的功能，帮助您识别开发环境是否完备。您可以在欢迎页面单击Diagnose进行诊断。如果您已经打开了工程开发界面，也可以在菜单栏单击Help > Diagnostic Tools > Diagnose Development Environment进行诊断。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/k8aJXfJVTjG6UAtW1oig-A/zh-cn_image_0000002808886397.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/0u7bHFFUSt2LE8Ozh5LfAg/zh-cn_image_0000002793022782.png)
  
 DevEco Studio开发环境诊断项包括电脑的配置、网络的连通情况等。如果检测结果为未通过，请根据检查项的描述和修复建议进行处理。
  
@@ -47,7 +47,7 @@ DevEco Studio开发环境诊断项包括电脑的配置、网络的连通情况�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/EdFIrpF8SuSLYlhZP5ovLQ/zh-cn_image_0000002808766319.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/oRLwGXR2ShSaX9_qekzEjA/zh-cn_image_0000002821822729.png)
  
 
 
@@ -65,7 +65,7 @@ Hvigor、ohpm在初始化时需要从npm仓库下载依赖，如果需要代理�
 - 进入C:\Users\用户名目录，打开.npmrc文件。如果该目录下没有.npmrc文件，请新建一个。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/1vmiqPr1TNe8Zl3ByrdV_Q/zh-cn_image_0000002808886399.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/G23lK2mEQLyhCXWraOFXNA/zh-cn_image_0000002793022786.png)
  
 
 
@@ -89,7 +89,7 @@ proxy=http://user:password@proxy.proxyserver.com:port
 https-proxy=http://user:password@proxy.proxyserver.com:port
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/_yZq6tr6Q9O1ir_ok77zkg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9gowhwbfSU6lY0IewK2jmA/note_3.0-zh-cn.png) 
 
 如果password中存在特殊字符，如@、#、*等符号，可能导致配置不生效，建议将特殊字符替换为ASCII码，并在ASCII码前加百分号%。常用符号替换为ASCII码对照表如下：
  
@@ -142,7 +142,7 @@ npm info express
  
 执行结果如下图所示，则说明代理设置成功。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/St6daKbaRoq2od72Gk7WKA/zh-cn_image_0000002808766315.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/6vQuHEaqR6euwJx8WxUTyw/zh-cn_image_0000002821822727.png)
  
 
 
@@ -182,7 +182,7 @@ http://user:password@proxy.proxyserver.com
  
 填写并勾选以上信息后，点击OK。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/zWB4GYEvQfOiiW2kaN2fwg/zh-cn_image_0000002808886401.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/cBS9p5YJTF-611Nvwth5fA/zh-cn_image_0000002821822733.png)
  
 说明：ohpm默认校验registry仓库地址证书。如果环境检查中ohpm registry access出现'SELF_SIGNED_CERT_IN_CHAIN'或'UNABLE_TO_VERIFY_LEAF_SIGNATURE'等证书校验错误时，请查看[FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0005)解决证书校验错误问题。
  
@@ -209,7 +209,7 @@ http_proxy=http://user:password@proxy.proxyserver.com:port
 https_proxy=http://user:password@proxy.proxyserver.com:port
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/_RQH-UNBTqCSfmdhTPu02Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rhSB6t0-ShCRactm2AjJXg/note_3.0-zh-cn.png) 
 
 如果password中存在特殊字符，如@、#、*等符号，可能导致配置不生效，建议将特殊字符替换为ASCII码，并在ASCII码前加百分号%。常用符号替换为ASCII码对照表如下：
  
@@ -262,4 +262,4 @@ ohpm info @ohos/lottie
  
 执行结果如下图所示，则说明代理设置成功。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/HccrvnrfRrmnxUCh4aq6MA/zh-cn_image_0000002779566740.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ujd_aD7fSM68dw7jjhUr5w/zh-cn_image_0000002793022790.png)

@@ -21,4 +21,4 @@
 - [斜杠命令](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-options)
  
  
-- [常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-faq)
+- [DevEco Code Plugin常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-plugin-faq)

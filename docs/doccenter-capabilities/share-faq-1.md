@@ -24,7 +24,7 @@
     
      
 -       
-首先排查是否是分享服务API使用不当导致抛出异常，具体参考[分享服务API](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share)和[错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)，找到问题后修改代码。
+首先排查是否是分享服务API使用不当导致抛出异常，具体参考[systemShare](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share)和[错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)，找到问题后修改代码。
      
      
 -       

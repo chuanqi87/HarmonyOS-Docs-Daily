@@ -36,7 +36,7 @@ struct PictureGaussianBlur1 {
  
 实现效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/00E8KwTlTkOfNO04zkFHqQ/zh-cn_image_0000002762492350.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/T9JuBzN6TYyP2BBV22apCA/zh-cn_image_0000002762492350.png)
  
 
 - 方案二：使用[图片编解码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-decoding)创建新的PixelMap实例对象，并通过创建一个图像效果实例Filter，将高斯模糊效果添加到效果链表当中，最后使用[getEffectPixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#geteffectpixelmap11)获取已添加链表的源图像，示例代码如下：
@@ -79,7 +79,7 @@ struct PictureGaussianBlur2 {
         .width(300)
         .height(350);
 
-      Button('加强模糊效果')
+      Button('TEST')
         .onClick(() => {
           this.CreatePixelMap();
         })
@@ -94,4 +94,4 @@ struct PictureGaussianBlur2 {
  
 实现效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ieRBOMqfSViFqYwWP7rz-Q/zh-cn_image_0000002792011127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/V1GV4zr_TYO1X3gWKH3Cdw/zh-cn_image_0000002809740730.png)

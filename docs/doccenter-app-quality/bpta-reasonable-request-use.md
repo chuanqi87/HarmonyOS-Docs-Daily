@@ -1,25 +1,25 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-request-use)
 
 []()[]()  
-# 后台上传下载合理使用 
+# 后台上传下载合理使用
  
 
 应用上传下载时，应使用系统服务，不要申请长时任务。
- 
+  
 []()[]()
 #### 约束
 
 不涉及
  
- 
+  
 []()[]()
 #### 示例
 
- 
+  
 []()[]()
 #### [h2]上传
 
-```typescript
+```TypeScript
 import { BusinessError, request } from '@kit.BasicServicesKit';
 
 const uiContext: UIContext | undefined = AppStorage.get('uiContext');
@@ -52,11 +52,11 @@ try {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]下载
 
-```typescript
+```TypeScript
 import { BusinessError, request } from '@kit.BasicServicesKit';
 import { common } from '@kit.AbilityKit';
 
@@ -76,6 +76,5 @@ import { common } from '@kit.AbilityKit';
       console.error(`Failedtorequestthedownload.err:${JSON.stringify(err)}`);
     }
 ```
- 
  
 有关上传下载相关接口的使用，详情可以参考[应用文件上传下载](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-file-upload-download)。

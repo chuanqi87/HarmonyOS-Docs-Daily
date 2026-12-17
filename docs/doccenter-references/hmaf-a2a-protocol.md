@@ -121,11 +121,11 @@ A2A Server收到客户端请求后，触发智能体执行的事件回调函数�
  
 'Cancel'：触发取消操作。当客户端发送"CancelTask"请求时触发。智能体应尝试停止context中指定的任务。
  
-'PerceptionSuggest'：触发感知建议操作。小艺在初始化期间使用此方法获取智能体的感知建议chips。智能体应从context中读取必要信息，通过updateStatus更新任务状态，并通过addArtifact返回产物。一旦状态更新为非WORKING或非SUBMITTED状态，则认为本次执行完成。详见[感知建议chips](https://developer.huawei.com/consumer/cn/doc/service/agent2agent-chips-0000002660585431)。
+'PerceptionSuggest'：触发感知建议操作。小艺在初始化期间使用此方法获取智能体的感知建议chips。智能体应从context中读取必要信息，通过updateStatus更新任务状态，并通过addArtifact返回产物。一旦状态更新为非WORKING或非SUBMITTED状态，则认为本次执行完成。详见[感知建议chips](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/agent2agent-chips-0000002735604998)。
  
 'GetOpening'：获取应用开场白操作。小艺在初始化期间使用此方法从应用的智能体获取开场白。
  
-其他A2A方法：有关支持的A2A消息指令完整列表，请参见[A2A消息指令定义](https://developer.huawei.com/consumer/cn/doc/service/agent2agent-message-0000002630186256)。
+其他A2A方法：有关支持的A2A消息指令完整列表，请参见[A2A消息指令定义](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/agent2agent-message-0000002735764872)。
   
  
  | context  | [RequestContext](#requestcontext)  | 是  | 请求上下文对象。 
@@ -176,7 +176,7 @@ start(): void
  
 启动A2A服务端实例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/hDaH6SsUQ_aNJZoVp_kRsw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/jOW6-xIlQiaVmPoc-7L7tw/note_3.0-zh-cn.png) 
  
 该接口调用后，退出时应使用[stop](#stop)方法停止服务器实例。
   
@@ -203,7 +203,7 @@ stop(): void
  
 停止服务器实例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/u1zGT1bbT4ao0VjAvBswjA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/tdFqSGpuTGykc1Gar_7Fng/note_3.0-zh-cn.png) 
  
 该接口调用前，应先调用[start](#start)方法启动A2A服务端实例，否则不会产生实际作用。
   

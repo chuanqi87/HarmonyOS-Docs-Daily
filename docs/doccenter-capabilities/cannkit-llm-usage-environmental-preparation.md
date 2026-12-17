@@ -70,13 +70,14 @@ CANN工具包：
 数据样本格式示例：
  
 ```json
-{
-    "text": " prompt1 , ..."
-},
-{
-    "text": " prompt2 , ..."
-},
-...
+[
+    {
+        "text": "prompt1, ..."
+    },
+    {
+        "text": "prompt2, ..."
+    }
+]
 ```
  
 
@@ -129,12 +130,12 @@ extra_training_config:          # 训练dtype
 
 cutoff_len: 128                 # 样本序列长度
 num_samples: 256                # 激活量化校准样本数
-quant_param_2: False            # kirinx90默认false，kirin9020平台默认为true
+quant_param_2: False            # Kirin X90默认False
 embedding_separate: True        # True表示单独保存为bin文件，False表示导出embedding的量化参数到量化文件
 lm_head_size:                   # 指定lmhead长度
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/eGYIGHBoQxikPIw5hFM3sg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/qz6fMGgrRPmEBrWH0z9I2w/note_3.0-zh-cn.png) 
  
 train_files必须使用YAML列表格式（每项一个-条目），每项由"数据文件绝对路径:采样比例"组成；采样比例表示从该文件采样的数据占比，取值0~1。支持配置多个文件组合采样，例如同时使用两个数据集各采一半：
   

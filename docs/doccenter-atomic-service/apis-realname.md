@@ -15,6 +15,10 @@ has.startRealNameVerification(Object object)
  
 依赖关系： HarmonyOS SDK版本≥5.1.1(19)且ROM版本≥5.1.1
  
+约束与限制：
+ 
+当前接口能力不支持在Car设备上使用。
+ 
 参数：
  
 参数为Object对象，包括以下字段。
@@ -98,6 +102,10 @@ has.startRealNameAuth(Object object)
  
 依赖关系： HarmonyOS SDK版本≥5.1.1(19)且ROM版本≥5.1.1
  
+约束与限制：
+ 
+当前接口能力不支持在Car设备上使用。
+ 
 参数：
  
 参数为Object对象，包括以下字段。
@@ -171,6 +179,10 @@ has.startFaceVerification(Object object)
 起始版本： 1.0.10
  
 依赖关系： HarmonyOS SDK版本≥5.1.1(19)且ROM版本≥5.1.1
+ 
+约束与限制：
+ 
+当前接口能力不支持在Car设备上使用。
  
 参数：
  

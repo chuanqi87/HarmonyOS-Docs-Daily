@@ -8,7 +8,7 @@
  
 点击菜单栏文件 > 项目结构进入配置文件可视化界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/gM8-RdbWQzSyTIFPSPx4Cg/zh-cn_image_0000002791841110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/uTqradwZRmSmL6yQfkX_QQ/zh-cn_image_0000002827191205.png)
  
 ① Project可视化配置：配置应用信息，包含基础信息、构建信息等。
  
@@ -20,7 +20,7 @@
  
 在可视化配置界面，点击文件名称跳转至对应映射文件查看配置字段。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/G3ABUSxsR1er7oXfkjIvLA/zh-cn_image_0000002820721049.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/jlapAECDSDW_Ag9yhVAr-g/zh-cn_image_0000002827031255.png)
  
 可视化配置内容及映射文件如下表所示：
   

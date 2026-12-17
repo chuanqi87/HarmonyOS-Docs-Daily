@@ -20,7 +20,7 @@ git clone https://gitcode.com/cann/cann-recipes-harmony-infer.git
 cp -r ./cann-recipes-harmony-infer/ops/ascendc/src/add_custom $HOME/sample/AddCustom
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/qNtXndwCTQKoZcZbdL-Sjg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/MTEx-lZGTfGR0Q0Drxhdog/note_3.0-zh-cn.png) 
   
 鸿蒙CANN社区recipe仓的更多介绍请参见[仓工程模板说明](https://gitcode.com/cann/cann-recipes-harmony-infer/blob/master/README.md)。
   
@@ -50,7 +50,7 @@ AddCustom
 ├── scripts // 自定义算子工程打包相关脚本所在目录
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/lbFp7zgNTnCbleNBgL29Ww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/GnTAgEdpSnCNxOdaDmpVFQ/note_3.0-zh-cn.png) 
   
 上述目录结构中的粗体文件op_host/add_custom_tiling.h、op_host/add_custom.cpp、op_kernel/add_custom.cpp为后续算子开发过程中需要修改的文件，其他文件无需修改。样例工程的实际目录结构以仓内工程为准。
   
@@ -68,7 +68,7 @@ AddCustom
  
 图1 核函数调用关系图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/33tIo6eWQui5KaoJ28ijrA/zh-cn_image_0000002792878392.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/CRj8LPX3RNS9S12NHSE2Gg/zh-cn_image_0000002805986790.png)
  
 由此可见除了Init函数完成初始化外，Process中完成了对流水任务：搬入、计算、搬出的调用，开发者可以重点关注三个流水任务的实现。
  

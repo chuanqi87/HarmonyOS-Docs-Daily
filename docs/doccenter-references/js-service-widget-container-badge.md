@@ -6,7 +6,7 @@
 
 应用中如果有需用户关注的新事件提醒，可以采用新事件标记来标识。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/0M7afQTVQAOgFdHGRsgRTQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/fAJ1jlNcSbGEfzTLjJVYtg/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -144,4 +144,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/eNKckY2xRmilunGvfGocRA/zh-cn_image_0000002821839637.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/MaSeJ0cASt-nv3VyZEKh0g/zh-cn_image_0000002834467795.png)

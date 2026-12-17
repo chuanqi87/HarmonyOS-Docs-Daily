@@ -24,9 +24,9 @@
  
 当前平板产品主要包括：MatePad Edge系列、MatePad Pro系列、MatePad Mini系列、MatePad Air系列、MatePad系列和MatePad SE系列。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ud5JHNyuSpOVpYMbAn5_Ig/zh-cn_image_0000002640420444.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/bdAQNRBXQnCdkxHpqihNgA/zh-cn_image_0000002835388073.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/VkEmtDC8S26ohixd8cF6Eg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/bINe-JVkRTSLSUBRxVZGhQ/note_3.0-zh-cn.png) 
 
 本文聚焦于平板应用的体验提升开发指导。如需多设备开发的基础通用能力指导，请参考“[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)”系列文章。
  
@@ -60,13 +60,13 @@
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/0NwAnJ0nQpCsDl750m2QxQ/zh-cn_image_0000002585626746.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-oQT7Y3LQBuDXPx1Zs0Wvw/zh-cn_image_0000002807108334.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Tq5_gSQ3TqW4xwNw269ITw/zh-cn_image_0000002615986461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/E4gc_YeqQjS01pDO5XheJQ/zh-cn_image_0000002806948402.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/oW8bzoNaSNSuI-l9XZyy2g/zh-cn_image_0000002616066557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/i7luYDp2RumL3W6PJC8LXA/zh-cn_image_0000002835388087.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/lOQSeKlxR1iV94pHGCnbNw/zh-cn_image_0000002585466816.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/GDCB-sYTStGl_ZcC-HlTRQ/zh-cn_image_0000002835388081.png)
   
  
  | 
@@ -95,7 +95,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/NLwynIIrSnCVBOrPPKd_SA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/yxgec1T3STW7NZ5WmuNLrQ/note_3.0-zh-cn.png) 
 
 MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸 2025、MatePad 11.5 S 2025，这四款平板设备符合上表的屏幕旋转角度和屏幕方向。MatePad Mini与这四款平板设备不一致，可参考下表。
  
@@ -120,13 +120,13 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/dWAgfDcpSwO5rp5e8DP54A/zh-cn_image_0000002585626752.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/L_M-8mfkTyehWEs3MhMaZQ/zh-cn_image_0000002835388067.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/w0U8tK4vTsWSdkbH6Rg_VQ/zh-cn_image_0000002615986469.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/v8yrh09JS46PHQdmTiwXOQ/zh-cn_image_0000002806948432.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Q7s-SbscQoOJO-ttu50k6A/zh-cn_image_0000002616066565.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/aw8_CrIpT_yM6HEQNr6-Vw/zh-cn_image_0000002835548059.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/HRJsWGtEQcOiVBz2EZRxRw/zh-cn_image_0000002585466822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/WTf4h_HcRCuclF4vplE0-g/zh-cn_image_0000002806948406.png)
   
  
  | 
@@ -244,13 +244,13 @@ MatePad Mini
  | 
 示意图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/nE6mNPCKR0-5iAZsrGGmMg/zh-cn_image_0000002585626758.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QyzSnWmQSsKtBoFWVj6DOQ/zh-cn_image_0000002835388089.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/6UPREygLTvWHZkCEjVK-uQ/zh-cn_image_0000002615986473.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ZKn2dwPARCeQ2Q4l7qCv2w/zh-cn_image_0000002806948408.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/-OjnlyaLShik4zZnlks1zA/zh-cn_image_0000002616066571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/sHbWVEwqSRqSLXEPIGPGFA/zh-cn_image_0000002806948404.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ARDTMaX7Q7if-5bLd7QXBg/zh-cn_image_0000002585466828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/r57GviTiSya50IB9B8TUgA/zh-cn_image_0000002806948428.png)
   
  
  | 
@@ -315,13 +315,13 @@ MatePad Mini
  
 
 - 跟手弹框：为了减少用户操作路径过长的情况，在平板上可通过跟手弹窗进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/F3y585FrR5iJeNnLdYa_Jg/zh-cn_image_0000002585626766.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ZuO956OeSJinvWtg_DyG_A/zh-cn_image_0000002835548067.png)
  
 通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
  
 
 - 跟手半模态：在平板上，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/bti1zAOlQnmtEleMWUtHWQ/zh-cn_image_0000002615986481.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/36mO8GDTRRGZHnxJ9AA4gA/zh-cn_image_0000002835388061.png)
  
 使用[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手弹窗。
  
@@ -333,7 +333,7 @@ MatePad Mini
 
 在平板设备上，可借助[HdsTab](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件的[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#barfloatingstyle)属性实现悬浮导航栏，进一步释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，可适配大屏的分区操作，有效提升操作效率与使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/crba76znQ1-08U1lgwXsAg/zh-cn_image_0000002616066579.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/VXHLl9KdSv-BGELrhX8Faw/zh-cn_image_0000002807108342.png)
  
  
 []()[]()
@@ -341,7 +341,7 @@ MatePad Mini
 
 平板设备可依托大屏带来的开阔视野提升视频观看体验，同时为避免画面出现拉伸、裁剪、比例异常等问题，建议采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，引导用户聚焦视频内容，提升整体观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-diff#section1452572513130)章节。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/LlvX-y-rSum09kOfrJanpA/zh-cn_image_0000002585466834.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-_WzjWNOScy0xJMqxgtuOQ/zh-cn_image_0000002806948410.gif)
  
  
 []()[]()
@@ -363,7 +363,7 @@ MatePad Mini
 - 键盘快捷键：应用需支持常用快捷键响应，提升用户操作效率。开发方案请参考[交互归一](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section088812013815)进行适配。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/nv0s9yqES9m7mqkwkESwrg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/OuRn5zO1RDiFmyjK50hrxA/note_3.0-zh-cn.png) 
 
 外接键盘时，系统默认提供ESC按键事件，若应用未监听ESC事件，则返回上一页。onKeyEvent事件是默认冒泡的，在其回调方法中，若按键事件已完成处理，建议返回true完成事件消费，避免事件继续向上冒泡，造成上层节点重复响应，导致按键事件被触发多次。
  
@@ -375,7 +375,7 @@ MatePad Mini
 
 平板设备接入键盘与应用程序进行间接交互时，建议将页面中可操作元素设置为可获焦状态，并配置获焦视觉效果，清晰指示当前焦点位置，以保证交互体验。开发方案请参考[焦点事件](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section168661941154220)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/rNOuQ8rkQk-d9x-t7pApUQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/RKOrneABQXWilt5UX6Kokg/note_3.0-zh-cn.png) 
 
 通常情况下，平板设备以触控交互为主，可通过[交互归一](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section088812013815)完成基础适配；当外接键鼠时，可额外适配鼠标悬浮效果、键盘快捷键及焦点导航，完善多输入方式的操作体验。
  
@@ -404,11 +404,11 @@ MatePad Mini
  
 
 - 设置为屏幕高度，且窗口宽度与高度的比例为9:18。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Ej9NWp8KTHqAb4YFsUa5cw/zh-cn_image_0000002585626788.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/y-H211w2TkOGxICWr_F57Q/zh-cn_image_0000002807108340.png)
  
 
 - 设置为屏幕高度，且窗口宽度与高度的比例为1:1。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/xh3lf66-QSqnhMzfVbe_gQ/zh-cn_image_0000002615986503.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/lO9-6E5GQ4-J0mm_ICGRLg/zh-cn_image_0000002835388069.png)
  
 
  
@@ -445,14 +445,14 @@ MatePad Mini
 应用安装完成后，进入设置->显示和亮度->强制横屏，将显示比例调整为原始比例，即可退出兼容模式，用于调试适配。
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/r5g2K7EnT2C0OM5n-0dueA/zh-cn_image_0000002616066601.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5gIZpQltSPaEt-C6X5DxKQ/zh-cn_image_0000002835388065.png)
  
 []()[]()
 #### [h2]兼容运行上架配置
 
 应用上架过程中，默认将以兼容模式上架平板设备，如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KcFCEY8UR4eMrOARDnG9fg/zh-cn_image_0000002585466856.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/JfnIDsjfTXeVO2gag0R0Ig/zh-cn_image_0000002835388083.png)
  
  
 []()[]()
@@ -594,15 +594,15 @@ FilePicker(DocumentViewPicker)
  
 PlaceHolder显示效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Css6vXNxSV6IgPIcL3sisg/zh-cn_image_0000002585626794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Z5JFTRh9Sk-XFeQJN8j7qw/zh-cn_image_0000002835388071.png)
  
 Page分栏显示效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/u3na0-ZoQG-i8Meh3P1daQ/zh-cn_image_0000002615986507.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/sQnpirD_QTqU152vdWCWfw/zh-cn_image_0000002806948426.png)
  
 
 - 强制分栏下的页面跳转规则
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/1j_w4UQUSe2y1ZyMPBBCWA/zh-cn_image_0000002616066605.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/RCDZnErJRqOKGq4YaNcDPw/zh-cn_image_0000002835388077.png)
  
 
 - 分栏显示模式下的应用优化建议

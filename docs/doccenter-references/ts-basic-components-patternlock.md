@@ -6,7 +6,7 @@
     
 图案密码锁组件，以九宫格图案的方式输入密码，用于密码验证场景。组件支持自定义九宫格尺寸、圆点及连线样式、选中/激活状态颜色等外观属性，支持密码输入过程中的实时反馈以及密码验证结果（正确/错误）的状态设置。手指在PatternLock组件区域按下时开始进入输入状态，手指离开屏幕时结束输入状态完成密码输入。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/J67w48ctRkizTwJqau2WUA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/XeBhWTQ5TLmCtu40GP4Wag/note_3.0-zh-cn.png)      
       
        
 -         
@@ -61,7 +61,7 @@ sideLength(value: Length)
      
 设置组件的宽度和高度（宽高相同）。当设置为0或负数时，组件不显示。未通过该接口设置时，默认宽高为288vp。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/T2PAD-DATFm3LCTkVjlT8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/cH02xqx4Q6KLja_b8G7Yng/note_3.0-zh-cn.png)       
        
 PatternLock组件设置了通用属性宽高比[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)，且不等于1时（组件尺寸被设定为长方形），九宫格依然绘制为正方形（超出组件范围）。
       
@@ -121,7 +121,7 @@ backgroundColor(value: ResourceColor)
      
 设置背景颜色。未通过该接口设置时，默认为透明，无背景色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6lFPj9bOQNqN-tXaga4lgw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/56YYSs7sRTe4_3ohdf20hg/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -349,7 +349,7 @@ onPatternComplete(callback: (input: Array<number>) => void)
      
 密码输入结束时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/1v42E4ExTQ6BViqMGcacsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/-aEqCs3QQyK9Rsh0oPo0Nw/note_3.0-zh-cn.png)       
        
 该回调在密码输入结束时触发，返回完整密码数组。与[onDotConnect](#ondotconnect11)的关系：onDotConnect在选中每个圆点时实时触发，onPatternComplete在输入结束时触发，两者可以配合使用以实现实时反馈和最终验证。
       
@@ -377,7 +377,7 @@ onDotConnect(callback: import('../api/@ohos.base').Callback<number>)
      
 密码输入选中宫格圆点时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/gzi17023S9qOmD_5Lb06hA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/nkFDWGr2S9O9Jk_JJbF24Q/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -577,7 +577,7 @@ struct PatternLockExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/EwxxwKBRSI-Dy_vLM7YoSQ/zh-cn_image_0000002792879192.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/XcZ1LXwLTYuI06xk1YzVUQ/zh-cn_image_0000002805987578.gif)
     
     
      []()[]()     
@@ -654,4 +654,4 @@ struct PatternLockExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/GujRH7r7Sg-cspz6LydWwA/zh-cn_image_0000002821839095.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/dJVLJanRRLCZmIz4DXi2NA/zh-cn_image_0000002834467267.gif)

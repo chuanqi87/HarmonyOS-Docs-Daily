@@ -120,7 +120,7 @@ struct Page2 {
 }
 ```
      
-使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/route_map.json，并替换pageSourceFile为Page2页面的路径，并且在module.json5中添加："routerMap": "$profile:route_map"。
+使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/router_map.json，并替换pageSourceFile为Page2页面的路径，并且在module.json5中添加："routerMap": "$profile:router_map"。
      
 ```json
 {
@@ -220,7 +220,7 @@ struct Page2 {
 }
 ```
      
-使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/route_map.json，并替换pageSourceFile为Page2页面的路径，并且在module.json5中添加："routerMap": "$profile:route_map"。
+使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/router_map.json，并替换pageSourceFile为Page2页面的路径，并且在module.json5中添加："routerMap": "$profile:router_map"。
      
 ```json
 {
@@ -240,7 +240,7 @@ struct Page2 {
 如果开发者需要实现类似于@LocalStorageProp的效果，但希望本地的修改不同步回LocalStorage中，可参考以下示例：
      
       
-- 在Page1中改变count值，由于count被@LocalStorageProp装饰的，因此其更改仅在本地生效，不会同步到LocalStorage。
+- 在Page1中改变count值，由于count被@LocalStorageProp装饰，因此其更改仅在本地生效，不会同步到LocalStorage。
       
 - 点击push to Page2按钮，跳转到Page2。由于在Page1中改变count值不会同步到LocalStorage，因此Page2中的Text组件仍显示初始值47。
       
@@ -283,7 +283,7 @@ struct Page1 {
      
 ```TypeScript
 // Page2.ets
-import { storage } from './Page1'
+import { storage } from './Page1';
 
 @Builder
 export function Page2Builder() {
@@ -855,13 +855,15 @@ import { UIAbility } from '@kit.AbilityKit';
 import { window } from '@kit.ArkUI';
 import PDFData from './model/PDFData';
 
-export default class PDFAbility extends UIAbility {
+export default class PdfEntryAbility extends UIAbility {
   onWindowStageCreate(windowStage: window.WindowStage): void {
     // 用单例存储数据
     const data = this.launchWant.parameters as Record<string, string>;
     PDFData.getInstance().setData(data.key, data.value);
     PDFData.getInstance().setFlag(this.launchWant.uri || '');
-    windowStage.loadContent('pages/internalmigrate/LocalStorageMultiInstance/PDF').catch();
+    windowStage.loadContent('pages/internalmigrate/LocalStorageMultiInstance/PDF').catch((err: BusinessError) => {
+      console.error(`PdfEntryAbility failed, ${JSON.stringify(err)}.`);
+    });
   }
 }
 ```
@@ -1386,7 +1388,7 @@ V2:
       
 - 将PersistentStorage的持久化数据迁移到V2的PersistenceV2中。V2对被@Trace标记的数据可以自动持久化，对于非@Trace数据，需要手动调用save进行持久化。
       
-- 示例中的move函数和需要显示的组件放在了一个ets中，开发者可以定义自己的move函数，并放入合适的位置进行统一迁移操作。
+- 示例中的move函数和需要显示的组件放在了一个ets文件中，开发者可以定义自己的move函数，并放入合适的位置进行统一迁移操作。
      
      
 ```TypeScript

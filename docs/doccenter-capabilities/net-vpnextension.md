@@ -11,7 +11,7 @@ VPN，即虚拟专用网络（Virtual Private Network），是在公用网络上
      
 HarmonyOS为开发者提供了用于创建VPN的API解决方案。当前提供三方VPN能力主要用于创建虚拟网卡及配置VPN路由信息，连接隧道过程及内部连接的协议需要应用内部自行实现。本文将指导您如何开发自己的VPN客户端。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/glBOi7a9RtujF6gPsf8-pQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tT33M2VaS6Sc0zcAiUJuiQ/note_3.0-zh-cn.png)       
        
         
 - 为了保证应用的运行效率，所有API调用都是异步的，对于异步调用的API均提供了Promise的方式，以下示例均采用Promise方式，更多方式可以查阅[@ohos.net.vpnExtension (VPN增强管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-vpnextension)。
@@ -67,7 +67,7 @@ HarmonyOS为开发者提供了用于创建VPN的API解决方案。当前提供�
 ],
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/fTwZux6ySEKWMpGpPVoLsw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/C2AMFx_SRoyyQ1Z8tSzn3A/caution_3.0-zh-cn.png)       
        
 如果DevEco Studio工具提示不能识别"type": "vpn"，需要您手动在SDK的toolchains\modulecheck\module.json文件中，给extensionAbilities对应的type枚举添加"vpn"定义，并清除build缓存和重启DevEco Studio工具。
       
@@ -393,7 +393,11 @@ let vpnConnection: vpnExtension.VpnConnection = vpnExtension.createVpnConnection
 vpnConnection.create(vpnConfig).then((data) => {
   hilog.info(0x0000, 'testTag', 'vpn create ' + JSON.stringify(data));
   // ...
-})
+}).catch((err: BusinessError) => {
+  // 如果 VPN 创建失败，捕获异常并处理
+  hilog.error(0x0000, 'testTag', 'vpn create Fail %{public}s', JSON.stringify(err) ?? '');
+  // ...
+});
 ```
     
     

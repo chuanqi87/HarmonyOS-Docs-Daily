@@ -4,7 +4,7 @@
 # 基于服务账号生成鉴权令牌
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/drUhl-pVTi-opPVmnGYXdg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ET_XOz18TtO3ZsWiW4fXxg/caution_3.0-zh-cn.png) 
  
 只有使用应用设备状态检测服务时才需要配置此章节。
   
@@ -35,7 +35,7 @@ Signature（签名）
  
 示例
  
-```json
+```text
 eyJra*****JjNjBjMXXX.
 eyJhd*****JodHRXXX.
 BRNss*****7az5oU7-Zp5g9X2WJVXXX
@@ -53,9 +53,9 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
   
 开发者需要在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/overview)上创建并下载服务账号的密钥文件，相关创建步骤请参见[API Console操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-credential-0000002723016406)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/yGn_zQX8Qu-AjELG62op0g/zh-cn_image_0000002792877376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/b_Y4hgWjRDCRTe-CI05kcw/zh-cn_image_0000002805985756.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/2AS7MdzDToqnvi182oAhNw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/QcfA18WBSk2xJrAF9F3kjQ/note_3.0-zh-cn.png) 
   
 您在开发者联盟需要申请开发者级的服务账号凭证。
   

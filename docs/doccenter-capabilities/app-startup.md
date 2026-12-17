@@ -13,7 +13,7 @@ AppStartup提供了一种简单高效的应用启动方式，可以支持任务�
      
 图1 启动框架使用场景
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/O2uVJAnKQeWnlRKtRKVmcQ/zh-cn_image_0000002821836019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/WhI-2cGEQCa9If6qvIxHMg/zh-cn_image_0000002805984492.png)
     
     
      []()[]()     
@@ -23,13 +23,13 @@ AppStartup提供了一种简单高效的应用启动方式，可以支持任务�
      
 图2 启动框架自动模式执行时机
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/pfBlvl8mSquZkfeS2cI8EQ/zh-cn_image_0000002821756019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/WuVEiEmmRfefS1lhQBPUJw/zh-cn_image_0000002834464179.png)
      
 开发者也可以在AbilityStage创建完后调用[startupManager.run](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-appstartup-startupmanager#startupmanagerrun)方法，执行手动模式的启动任务。
      
 图3 启动框架手动模式执行时机
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/-BytdTIPS3q-Mm6Dqz6Rzw/zh-cn_image_0000002793036084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/DMfFdmlnR52DRN62XG4X1w/zh-cn_image_0000002806144426.png)
     
     
      []()[]()     
@@ -201,7 +201,7 @@ startup_config.json文件示例如下：
      
 图4 启动任务依赖关系图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/UKTi-h1wSnCybHEON-WIJA/zh-cn_image_0000002792876116.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/G26hQugnR524K7g551d_aw/zh-cn_image_0000002834384185.png)
      
       
 -        
@@ -358,7 +358,7 @@ HSP、HAR中startupTask里的excludeFromAutoStart标签必须配置为true。
      
 图5 so预加载任务依赖关系图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/fAwy7eBCT96BnhL2wVoX3g/zh-cn_image_0000002821836021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/6gUngMN7Re-JHNnKFtVfgw/zh-cn_image_0000002805984494.png)
      
       
 -        
@@ -531,7 +531,7 @@ export default class MyStartupConfigEntry extends StartupConfigEntry {
      
 下面以[startup_config.json](#定义启动任务配置)中的StartupTask_001.ets文件为例，示例代码如下。开发者需要分别为每个待初始化功能组件添加启动任务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/07Z5i0yTT1mXczlbayRlTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/nlKUYNvHR7KtfJMMFq0zgw/note_3.0-zh-cn.png)       
        
 由于StartupTask采用了[Sendable协议](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable#sendable协议)，在继承该接口时，必须添加Sendable注解。
       
@@ -597,7 +597,7 @@ libhsp1_02
      
 图6 启动任务与so预加载依赖关系图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/q16Oi9a0QNytUWRlGmT00w/zh-cn_image_0000002821756021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/1YDzlntuRBqUwzSQC_Ziew/zh-cn_image_0000002834464181.png)
      
 开发步骤如下：
      
@@ -819,7 +819,7 @@ struct Index {
      
 图7 启动任务设置匹配规则
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/eR_b3jPRT7e2OkO_B4MyWw/zh-cn_image_0000002793036086.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/VwfUKHuNS0-7GY2dJJL66w/zh-cn_image_0000002806144428.png)
      
 可以通过以下两种方式添加匹配规则：
      
@@ -853,7 +853,7 @@ struct Index {
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/8ufNBwjRRae0S0sUkLSI9A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Apc9GBZyQ-O6dZEqJ5lw_Q/note_3.0-zh-cn.png)         
          
           
 - uris、insightIntents、actions、customization任一属性匹配成功即为任务匹配成功。
@@ -966,7 +966,7 @@ export default class MyStartupConfigEntry extends StartupConfigEntry {
      
 从API version 21开始，支持设置启动任务调度阶段。启动任务默认在AbilityStage模块加载后、[AbilityStage.onCreate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitystage#oncreate)生命周期之前开始执行。对于大型应用，AbilityStage模块的加载可能耗时较长，开发者可以将启动任务的schedulerPhase字段配置为preAbilityStageLoad，使启动任务在AbilityStage模块加载前被调度，并在异步线程中与AbilityStage模块加载并发执行，从而缩短应用启动时间。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/6pXbfsMXQMuizdeKmJgAIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/4d7L9ueIToCl48WGsn4y-A/note_3.0-zh-cn.png)       
        
 由于启动任务在AbilityStage模块加载前被调度执行，改变了原有的执行顺序。如果启动任务依赖于AbilityStage模块的加载，可能会导致运行结果不符合预期，请参考[模块加载副作用及优化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-module-side-effects)对依赖部分进行适配。
       
@@ -974,7 +974,7 @@ export default class MyStartupConfigEntry extends StartupConfigEntry {
      
 图8 设置启动任务提前调度
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/cKbQYc4WTfmT_dvQ2Q918Q/zh-cn_image_0000002792876118.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/8AMLE1lgTr-0aegWzmMohg/zh-cn_image_0000002834384187.png)
      
 例如，应用首页需要通过网络请求获取Feed流数据，且希望该任务能在异步线程中与AbilityStage模块加载并发执行。假设网络请求任务为[定义启动任务配置](#定义启动任务配置)步骤中的StartupTask_004，开发步骤如下：
      

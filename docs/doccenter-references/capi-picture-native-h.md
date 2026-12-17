@@ -788,21 +788,9 @@ Image_ErrorCode OH_PictureNative_GetAuxiliaryPictureCount(OH_PictureNative *pict
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：执行成功。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：picture或count为空指针、获取picture失败。
-
--  
-
--   
-
+IMAGE_SUCCESS：执行成功。
+ 
+IMAGE_INVALID_PARAMETER：picture或count为空指针、获取picture失败。
   
   
  
@@ -842,21 +830,9 @@ Image_ErrorCode OH_PictureNative_GetAuxiliaryPictureTypes(OH_PictureNative *pict
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：执行成功。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：picture、auxiliaryPictureTypes或count为空指针、无法获取图片、count小于要求。
-
--  
-
--   
-
+IMAGE_SUCCESS：执行成功。
+ 
+IMAGE_INVALID_PARAMETER：picture、auxiliaryPictureTypes或count为空指针、无法获取图片、count小于要求。
   
   
  
@@ -894,21 +870,9 @@ Image_ErrorCode OH_PictureNative_GetMetadataCount(OH_PictureNative *picture, uin
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：执行成功。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：picture或count为空指针、获取picture失败。
-
--  
-
--   
-
+IMAGE_SUCCESS：执行成功。
+ 
+IMAGE_INVALID_PARAMETER：picture或count为空指针、获取picture失败。
   
   
  
@@ -948,21 +912,9 @@ Image_ErrorCode OH_PictureNative_GetMetadataTypes(OH_PictureNative *picture, Ima
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：执行成功。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：picture、metadataTypes或count为空指针、获取picture失败、count小于所需大小。
-
--  
-
--   
-
+IMAGE_SUCCESS：执行成功。
+ 
+IMAGE_INVALID_PARAMETER：picture、metadataTypes或count为空指针、获取picture失败、count小于所需大小。
   
   
  
@@ -1000,21 +952,9 @@ Image_ErrorCode OH_PictureNative_RemoveAuxiliaryPicture(OH_PictureNative *pictur
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：辅助图被成功移除或不存在。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：picture为空指针、获取picture失败、辅助图类型不支持。
-
--  
-
--   
-
+IMAGE_SUCCESS：辅助图被成功移除或不存在。
+ 
+IMAGE_INVALID_PARAMETER：picture为空指针、获取picture失败、辅助图类型不支持。
   
   
  
@@ -1052,27 +992,11 @@ Image_ErrorCode OH_PictureNative_RemoveMetadata(OH_PictureNative *picture, Image
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：元数据被成功移除或不存在。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：picture为空指针、获取picture失败。
-
--  
-
--   
-
-- IMAGE_UNSUPPORTED_METADATA：不支持的元数据类型。
-
--  
-
--   
-
+IMAGE_SUCCESS：元数据被成功移除或不存在。
+ 
+IMAGE_INVALID_PARAMETER：picture为空指针、获取picture失败。
+ 
+IMAGE_UNSUPPORTED_METADATA：不支持的元数据类型。
   
   
  
@@ -1120,27 +1044,11 @@ Image_ErrorCode OH_PictureNative_DeepCopyWithItems(OH_PictureNative *source, con
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：执行成功。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：source或picture为空指针、获取picture失败或数量不匹配、数量不为零但对应数组为空指针。
-
--  
-
--   
-
-- IMAGE_ALLOC_FAILED：内存分配失败。
-
--  
-
--   
-
+IMAGE_SUCCESS：执行成功。
+ 
+IMAGE_INVALID_PARAMETER：source或picture为空指针、获取picture失败或数量不匹配、数量不为零但对应数组为空指针。
+ 
+IMAGE_ALLOC_FAILED：内存分配失败。
   
   
  
@@ -1570,33 +1478,13 @@ Image_ErrorCode OH_AuxiliaryPictureNative_AcquirePixelmap(OH_AuxiliaryPictureNat
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：执行成功。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：auxiliaryPicture或pixelmap为空指针。
-
--  
-
--   
-
-- IMAGE_GET_IMAGE_DATA_FAILED：无法获取辅助图或像素数据。
-
--  
-
--   
-
-- IMAGE_ALLOC_FAILED：内存分配失败。
-
--  
-
--   
-
+IMAGE_SUCCESS：执行成功。
+ 
+IMAGE_INVALID_PARAMETER：auxiliaryPicture或pixelmap为空指针。
+ 
+IMAGE_GET_IMAGE_DATA_FAILED：无法获取辅助图或像素数据。
+ 
+IMAGE_ALLOC_FAILED：内存分配失败。
   
   
  

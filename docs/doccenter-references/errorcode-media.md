@@ -4,7 +4,7 @@
 # Media错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-1MmZwP5Tv-Al0kViIGTSw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/_hkiSdeTSIyXOwU3ypd3_A/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -235,7 +235,7 @@ I/O error: video decode failed.
 -        
 视频码流数据不完整或损坏，网络不稳定导致关键帧数据缺失，解码器无法正常启动或持续解码。
        
-例如：当播放流媒体，HLS返回HTML分片（content-Type:text/html）时，错误信息：errorCode 5400103, errorMsg IO Error: DEM_PARSE_ERR-unkown error, media data source error unknow, video/avc.
+例如：当播放流媒体，HLS返回HTML分片（content-Type:text/html）时，错误信息：errorCode 5400103, errorMsg IO Error: DEM_PARSE_ERR-unknown error, media data source error unknown, video/avc.
       
       
 -        

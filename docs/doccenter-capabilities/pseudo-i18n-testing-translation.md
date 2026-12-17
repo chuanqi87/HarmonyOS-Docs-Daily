@@ -21,7 +21,7 @@
 - 
 切换到伪本地化测试区域，如“en-XA”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/TxPY_4BCSA6D2tDe_nernw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/k-Lw20BBRIewelH2JhzaeA/note_3.0-zh-cn.png) 
  
  测试区域的切换接口为系统接口，需由系统应用调用。系统应用切换测试区域成功后，普通应用可以进行伪本地化测试。
   
@@ -37,7 +37,7 @@
 []()[]()
 #### 测试事项
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/nhKL-ZHaQ1eBowFnIcBSJw/zh-cn_image_0000002821837213.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/wvRhXtVvTnqx9QPnJIyQSw/zh-cn_image_0000002805985686.png)
  
 
 - 

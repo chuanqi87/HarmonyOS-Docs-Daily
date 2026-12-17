@@ -3,33 +3,35 @@
 []()[]()  
 # ArkWeb GPU进程卡死故障模式说明
  
-
+ 
 []()[]()
 #### 概述
 
-本文旨在指导HarmonyOS应用开发者如何定位主线程阻塞在ArkWeb堆栈类型的应用冻屏（AppFreeze）问题。在这类问题中，GPU相关业务的堆栈较为普遍，造成这类问题的原因一般为I/O阻塞和等锁，本文将就这两个原因提供一些分析指导。
+本文旨在指导HarmonyOS应用开发者如何定位主线程阻塞在ArkWeb堆栈类型的应用冻屏（AppFreeze）问题。在这类问题中，在GPU相关业务的堆栈较为普遍，造成这类问题的原因一般为I/O阻塞和等锁，本文将就这两个原因提供一些分析指导。
  
 关于应用冻屏（AppFreeze）问题的检测原理和日志说明可先阅读[AppFreeze（应用冻屏）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines)。
  
- 
+  
 []()[]()
 #### I/O阻塞
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 主线程ArkWeb内核因被耗时I/O操作阻塞，导致应用卡死，从而触发抓取AppFreeze日志操作。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
-UI进程阻塞在WaitForGetOffsetInRange函数，该函数用于从UI进程向GPU进程发送mojo通信，I/O阻塞或GPU任务执行过慢，响应不及时，导致系统卡死。此类问题发生时，说明mojo通信对端有异常，可能存在耗时操作，需要查看I/O线程等堆栈进一步确认问题根因。
+UI进程阻塞在WaitFforGetOffsetInrange函数，该函数用于从UI进程向GPU进程发送mojo通信，I/O阻塞或GPU任务执行过慢，响应不及时，导致系统卡死。此类问题发生时，说明mojo通信对端有异常，可能存在耗时操作，需要查看I/O线程等堆栈进一步确认问题根因。
  
 
-- 参考[栈顶在方舟运行时的应用冻屏问题定位实践](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-ark-runtime)，分析AppFreeze日志，3S和6S的堆栈一致，且栈帧如下：
-```screen
+- 
+参考[栈顶在方舟运行时的应用冻屏问题定位实践](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-ark-runtime)，分析AppFreeze日志，3S和6S的堆栈一致，且栈帧如下：
+  
+```log
 Tid:xxx, Name:xxx
 #00 pc xxx /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+xx)
 #01 pc xxx /system/lib/ld-musl-aarch64.so.1(__pthread_cond_timedwait+xx)
@@ -37,22 +39,23 @@ Tid:xxx, Name:xxx
 #xx pc xxx /data/.../libarkweb_engine.so
 gpu::CommandBufferProxyImpl::WaitForGetOffsetInRange(...)
 ```
- 
+  
 
-- 搜索线程名Chrome_IOThread，分析该线程对应的堆栈。
+- 
+搜索线程名Chrome_IOThread，分析该线程对应的堆栈。
+  
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 3S和6S的堆栈一致，且其栈帧中包含关键字WaitForGetOffsetInRange；此外，Chrome_IOThread线程作为I/O线程，也需要关注。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
- 
 问题现象
  
 应用Web页面卡死，6秒后应用闪退。
@@ -60,7 +63,8 @@ gpu::CommandBufferProxyImpl::WaitForGetOffsetInRange(...)
 问题分析
  
 分析AppFreeze日志，3S和6S的堆栈一致，堆栈如下：
-```screen
+ 
+```log
 Tid:59546, Name:xxx
 #00 pc 00000000001b9438 /system/lib/ld-musl-aarch64.so.1
 #01 pc 00000000001bb58c /system/lib/ld-musl-aarch64.so.1
@@ -84,9 +88,9 @@ gpu::mojom::GpuChannelProxy::WaitForGetOffsetInRange(int, unsigned int, int, int
 gpu::CommandBufferProxyImpl::WaitForGetOffsetInRange(unsigned int, int, int) at /devcloud/ws/sSt7w/workspace/j_YFEIN8EW/HwHarmonyEngine/src/out/musl_64\../../gpu/ipc/client\command_buffer_proxy_impl.cc:317 (discriminator 4)
 ```
  
- 
 分析上述堆栈，发现卡在WaitForGetOffsetInRange函数，表明此时可能有I/O阻塞的情况，需要全局查找线程Chrome_IOThread。此时发现#19帧为Web提供的网络拦截接口，且最上层的#02栈是业务libxxx.so。分析可知，业务侧对Web进行网络拦截时，执行了超过6秒的逻辑，导致阻塞I/O线程超过6秒，此时UI线程转发mojo消息无法成功导致的卡死。
-```screen
+ 
+```log
 Tid:59729, Name:Chrome_IOThread
 #00 pc 00000000001b9438 /system/lib/ld-musl-aarch64.so.1
 #01 pc 00000000001bf5b4 /system/lib/ld-musl-aarch64.so.1
@@ -100,7 +104,6 @@ net_service::(anonymous namespace)::InterceptedRequestHandlerWrapper::GetOhosRes
  (inlined by) net_service::(anonymous namespace)::InterceptedRequestHandlerWrapper::GetOhosResourceHandlerResultInIO(int, network::ResourceRequest*, base::OnceCallback<void (std::__h::unique_ptr<net_service::ResourceResponse, std::__h::default_delete<net_service::ResourceResponse> >)>, scoped_refptr<CefResourceHandler>) (.df3920d6276824318412197eb3d7bb61) at /devcloud/ws/s9dho/workspace/j_Y9KURQTS/HwHarmonyEngine/src/out/musl_64\../../cef/libcef/browser/net_service\resource_request_handler_wrapper.cc:1073 (discriminator 4)
 ```
  
- 
 问题总结
  
 遇到此类问题时，需要分析Chrome_IOThread线程，查看该线程的调用栈来进一步分析。
@@ -109,22 +112,23 @@ net_service::(anonymous namespace)::InterceptedRequestHandlerWrapper::GetOhosRes
  
 针对网络拦截的接口实现，建议参考用法：start后直接返回，在异步线程完成操作后再调用DidReceiveResponse()/DidReceiveData()返回数据。接口使用参考[拦截Web组件发起的网络请求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-scheme-handler)。
  
+  
 []()[]()
 #### 等锁
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 主线程ArkWeb内核由于受到其他业务持锁影响，mojo消息转发受阻塞，导致应用卡死，从而触发抓取AppFreeze日志操作。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
 这类问题的3S和6S栈都报在ArkWeb的栈中，但此时往往ArkWeb是受害者，需要找到对应的持锁等待的线程，堆栈一般如下：
  
-```screen
+```log
 Tid:xxx, Name:xxx
 #00 pc xxx /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+xx)
 #01 pc xxx /system/lib/ld-musl-aarch64.so.1(pthread_cond_timedwait+xx)
@@ -134,7 +138,7 @@ Tid:xxx, Name:xxx
  
 被阻塞线程堆栈一般如下：
  
-```screen
+```log
 Tid:xxx, Name:xxx
 #00 pc xxx /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+xx)
 #01 pc xxx /system/lib/ld-musl-aarch64.so.1(pthread_cond_timedwait+xx)
@@ -145,13 +149,13 @@ Tid:xxx, Name:xxx
  
 需要找到Chrome_InProcGp、VizCompositorTh、CompositorGpuTh、Chrome_IOThread等线程分析持锁情况，查看系统或业务堆栈，分析持锁是否不当。
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 被阻塞线程堆栈一般有mutex、lock等关键字；3S和6S的堆栈则无特殊关键字。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
@@ -165,7 +169,7 @@ Tid:xxx, Name:xxx
  
 3S和6S的堆栈一致，堆栈如下：
  
-```screen
+```log
 Timestamp:2025-06-24 11:22:11:814
 Tid:8360, Name:xxx
 #00 pc 00000000001b67f8 /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+192)(35064c759de623f1ea3ec0b012a28c3c)
@@ -179,7 +183,7 @@ viz::mojom::FrameSinkManagerProxy::DestroyCompositorFrameSink(viz::FrameSinkId c
  
 根据栈顶分析，阻塞发生在mojo的接口中，分析调用栈发现是viz业务DestroyCompositorFrameSink触发的等待，因此优先检查Chrome_InProcGp线程堆栈是否存在阻塞。此时发现阻塞在EglWrapper调用中，#02帧显示正在等待recursive_mutex。
  
-```screen
+```log
 Tid:8599, Name:Chrome_InProcGp
 #00 pc 00000000001b67f8 /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+192)(35064c759de623f1ea3ec0b012a28c3c)
 #01 pc 00000000001bc810 /system/lib/ld-musl-aarch64.so.1(__pthread_mutex_timedlock_inner+592)(35064c759de623f1ea3ec0b012a28c3c)
@@ -198,7 +202,7 @@ base::RepeatingCallback<void ()>::Run() && at /devcloud/ws/sP0jU/workspace/j_HLC
  
 因单进程中仅允许一个线程持有EGL锁，故搜索EglWrapperDisplay，查看其他线程调用。
  
-```screen
+```log
 Tid:10052, Name:xxx
 #00 pc 00000000001b67f8 /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+192)(35064c759de623f1ea3ec0b012a28c3c)
 #01 pc 00000000001b87fc /system/lib/ld-musl-aarch64.so.1(__pthread_cond_timedwait+188)(35064c759de623f1ea3ec0b012a28c3c)
@@ -236,7 +240,7 @@ Tid:10052, Name:xxx
  
 3S和6S的堆栈如下：
  
-```screen
+```log
 Tid:50027, Name:xxx
 #00 pc 00000000001b64c8 /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+148)(16e71a67bfa83c977534a6b3e5f80cee)
 #01 pc 00000000001b8518 /system/lib/ld-musl-aarch64.so.1(__pthread_cond_timedwait+168)(16e71a67bfa83c977534a6b3e5f80cee)
@@ -253,7 +257,7 @@ Tid:50027, Name:xxx
  
 观察到有关键字WaitForGetOffsetInRange，在堆栈日志中全局搜索Chrome_IOThread，找到该线程的堆栈。
  
-```screen
+```log
 Tid:50276, Name:Chrome_IOThread
 #00 pc 00000000001b64c8 /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+148)(16e71a67bfa83c977534a6b3e5f80cee)
 #01 pc 00000000001b8518 /system/lib/ld-musl-aarch64.so.1(__pthread_cond_timedwait+168)(16e71a67bfa83c977534a6b3e5f80cee)
@@ -281,7 +285,7 @@ Tid:50276, Name:Chrome_IOThread
  
 3S和6S的堆栈一致，堆栈如下：
  
-```screen
+```log
 Tid:1558, Name:xxx
 #00 pc 00000000001cc2fc /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+156)(4dcf1315ac91d1611e703e23ab16e8c7)
 #01 pc 00000000001ce3cc /system/lib/ld-musl-aarch64.so.1(pthread_cond_timedwait+172)(4dcf1315ac91d1611e703e23ab16e8c7)
@@ -301,7 +305,7 @@ Tid:1558, Name:xxx
  
 根据堆栈分析，找到VizCompositorTh线程，进一步看到阻塞在了IPC通信中，需要找到对端的线程号，因此全局搜索2178；
  
-```screen
+```log
 Tid:2178, Name:VizCompositorTh
 #00 pc 000000000018a648 /system/lib/ld-musl-aarch64.so.1(ioctl+164)(4dcf1315ac91d1611e703e23ab16e8c7)
 #01 pc 000000000000ecd0 /system/lib64/chipset-sdk-sp/libipc_common.z.so(OHOS::BinderConnector::WriteBinder(unsigned long, void*)+124)(1c998eec085cdb89fa5895a5080a0839)
@@ -314,7 +318,7 @@ Tid:2178, Name:VizCompositorTh
  
 找到线程2178的对端线程为2150，因此全局搜索2150；
  
-```screen
+```log
 BinderCatcher --
     1558:2178 to 1790:2150 code 5004 wait:15.672447500 s frz_state:3,  ns:-1:-1 to -1:-1, debug:1558:2178 to 1790:2150, active_code:0, active_thread=0, pending_async_proc=0
 async   5921:6512 to 1558:0 code 13 wait:3.205905625 s frz_state:3,  ns:-1:-1 to -1:-1, debug:5921:6512 to 1558:0, active_code:2, active_thread=2037, pending_async_proc=5921
@@ -323,7 +327,7 @@ async   5921:6512 to 1558:0 code 2f wait:3.30637187 s frz_state:3,  ns:-1:-1 to 
  
 根据2150线程的堆栈，需要排查下面的业务so的持锁情况。
  
-```screen
+```log
 Tid:2150, Name:OS_IPC_0_2150
 #00 pc 00000000001cc2fc /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+156)(4dcf1315ac91d1611e703e23ab16e8c7)
 #01 pc 00000000001ce3cc /system/lib/ld-musl-aarch64.so.1(pthread_cond_timedwait+172)(4dcf1315ac91d1611e703e23ab16e8c7)

@@ -51,7 +51,7 @@
  
 目前HarmonyOS系统中设备的显示方向有以下四种，对应真机实际状态如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/c-gVRLN8RYKO0yBpg2URcA/zh-cn_image_0000002566756945.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/HIFP38CHRDeEx3KFNiyMQg/zh-cn_image_0000002835547951.png)
  
 基本定义：
  
@@ -200,9 +200,9 @@ LOCKED
    | 
 PORTRAIT
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/C1fc__BQSv-myj4iNr4BWQ/zh-cn_image_0000002535837162.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/2JPiBq7rQoiFEVExsJNuTw/zh-cn_image_0000002835387947.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/vPon35wlSGiQyiSIm5BFyA/zh-cn_image_0000002535997096.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/tGE6jHULQQSCOxTn3K4AXg/zh-cn_image_0000002835387983.gif)
   
  
  | 
@@ -210,9 +210,9 @@ PORTRAIT
    | 
 PORTRAIT_INVERTED
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/guvGjBkQR-OK3omZSIFudQ/zh-cn_image_0000002566916933.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/xhR7NSJcTI6VcrN_58BM8A/zh-cn_image_0000002807108208.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/LgTeoo8wSju0Ny1GRNFk0Q/zh-cn_image_0000002566756955.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/w2QWqp6uT1aEdKvkf1R10A/zh-cn_image_0000002807108224.gif)
   
  
  | 
@@ -220,11 +220,11 @@ PORTRAIT_INVERTED
    | 
 LANDSCAPE
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/foWWM3QSQRyEy73D-K0IFQ/zh-cn_image_0000002535837174.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/bZ1DQpMjTD27eICWmTN-Ng/zh-cn_image_0000002807108210.gif)
    | 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/vmhqDgaLTfylns1fFa44vw/zh-cn_image_0000002535997108.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/XccjFH4ZS9elWIsAsgDdew/zh-cn_image_0000002807108250.gif)
   
  
  | 
@@ -232,9 +232,9 @@ LANDSCAPE
    | 
 LANDSCAPE_INVERTED
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/lLOTo63wTpqCYS6dOrxx0A/zh-cn_image_0000002566916947.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/irAEX84HTUuEOKlPA-GKJA/zh-cn_image_0000002835387991.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/p4LnQLspShu-65oKidtpTw/zh-cn_image_0000002566756969.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Ong_x6dPQbK3UeSRPZDXDg/zh-cn_image_0000002835388003.gif)
   
  
  | 
@@ -242,9 +242,9 @@ LANDSCAPE_INVERTED
    | 
 LOCKED
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/aaPLO4wMRUuR1kSabsyuoA/zh-cn_image_0000002535837186.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/D5km_4HPToa0bOtZqcjRPw/zh-cn_image_0000002806948322.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/wKwEJU7eSEeOxEGQEFuFmQ/zh-cn_image_0000002535997124.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/x1v116mtTK2ZBm4T5wKnNg/zh-cn_image_0000002835547943.gif)
   
   
  
@@ -257,7 +257,7 @@ LOCKED
  
 自动旋转策略是指应用窗口能够根据设备物理方向（即重力传感器）的变化自动调整显示方向，且可能受系统控制中心“旋转锁定”开关的影响。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/085t33lKQ1uVGtbNXuPphQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/VMhnnZR2SfmI0mqYVGG0dw/note_3.0-zh-cn.png) 
 
 控制中心的旋转开关用于控制屏幕是否可以旋转。当“旋转锁定”高亮时，表示已锁定，无法旋转；当“旋转锁定”为灰色时，表示已解锁，可以旋转。
  
@@ -324,7 +324,7 @@ AUTO_ROTATION_LANDSCAPE
    | 
 AUTO_ROTATION
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/oVYn2m54Sz-eVgf9gwa1oA/zh-cn_image_0000002566916961.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/zoz63fowRRqAW5TL02Wwrg/zh-cn_image_0000002806948286.gif)
   
  
  | 
@@ -332,7 +332,7 @@ AUTO_ROTATION
    | 
 AUTO_ROTATION_PORTRAIT
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/SR4Gb2r4S_yhJAKmUZPZiw/zh-cn_image_0000002566756981.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/pSTMUKmkSnKoh9MK-Li6Sw/zh-cn_image_0000002835547917.gif)
   
  
  | 
@@ -340,12 +340,12 @@ AUTO_ROTATION_PORTRAIT
    | 
 AUTO_ROTATION_LANDSCAPE
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/CEcuMAQLTPKo1EiA9DjZew/zh-cn_image_0000002535837198.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dfnf1DxfQxabbYy133LseQ/zh-cn_image_0000002835547973.gif)
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/G7n3ADFKRVGPXQtzRuz6bA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/jfgeW6WOT1aK-2yJu6-WCw/note_3.0-zh-cn.png) 
 
 控制中心的旋转开关用于控制屏幕是否可以旋转。当“旋转锁定”高亮时，表示已锁定，无法旋转；当“旋转锁定”为灰色时，表示已解锁，可以旋转。
  
@@ -412,7 +412,7 @@ AUTO_ROTATION_UNSPECIFIED
    | 
 AUTO_ROTATION_RESTRICTED
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ZSRhOQBvQ2erB8h_ttL56w/zh-cn_image_0000002535997134.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/XTnZUHmoTYKQoStr13YrQA/zh-cn_image_0000002807108214.gif)
   
  
  | 
@@ -420,7 +420,7 @@ AUTO_ROTATION_RESTRICTED
    | 
 AUTO_ROTATION_PORTRAIT_RESTRICTED
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4_vt5SBNTc-gjJD3Uyp8Mw/zh-cn_image_0000002566916971.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/42ylcFbuTW-IRh2JtbnnnA/zh-cn_image_0000002835547923.gif)
   
  
  | 
@@ -428,7 +428,7 @@ AUTO_ROTATION_PORTRAIT_RESTRICTED
    | 
 AUTO_ROTATION_LANDSCAPE_RESTRICTED
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/1ONzdK0qRPCzvO5P-tL7Tg/zh-cn_image_0000002566756989.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/MpMcHwgLQV2gIavQ6qlgkg/zh-cn_image_0000002806948346.gif)
   
  
  | 
@@ -436,7 +436,7 @@ AUTO_ROTATION_LANDSCAPE_RESTRICTED
    | 
 AUTO_ROTATION_UNSPECIFIED
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/NTzlOivaTYOCzImag7byHw/zh-cn_image_0000002535837208.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/pldQ31dxTnOKt2oldvoCfw/zh-cn_image_0000002807108246.gif)
   
   
  
@@ -491,7 +491,7 @@ USER_ROTATION_LANDSCAPE_INVERTED
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Ytq3mDl0SqOg34th5Pzvxw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/mO4shGYjQS6_NUG_UTzf-w/note_3.0-zh-cn.png) 
 
 可旋转方向受系统判定：在自动旋转开关开启的状态下，窗口可旋转至的具体方向（如竖屏、横屏、反向横屏等）由系统根据当前设备的形态（如直板机、折叠屏展开态、平板等）自动决定，以提供最佳体验。在具体设备上会禁用不适合用户使用的方向，例如在直板机上可以旋转到竖屏、横屏、反向横屏三个方向，无法旋转到反向竖屏。
  
@@ -648,9 +648,9 @@ FOLLOW_DESKTOP
  
 上述表格也可以抽象为如下的决策逻辑，如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/JUA4hh9PRJemNvBWM8jADA/zh-cn_image_0000002572763022.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/wMVanXGtQrGs6c8_n_fcfA/zh-cn_image_0000002806948292.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/sjAKHTffSOyPUDFqDbhCcA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/0WAsicTYQoi1inx3ukldSg/note_3.0-zh-cn.png) 
 
 不推荐使用不受控制中心限制的自动旋转策略，故未将其列入表格。如特定场景需要，可直接使用[自动旋转策略](#section180611396137)中的该策略。
  
@@ -942,7 +942,7 @@ export type OrientationConfig = FixedConfig | AutoRotateConfig | FollowDesktopCo
 - 若应用为可旋转应用，建议配置AUTO_ROTATION_RESTRICTED为默认旋转策略。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/qm1Q8I3VQCertXYsNub0sA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/fCgtQVs_SEy0tbkawYMHIA/note_3.0-zh-cn.png) 
 
 对于需要通过控制中心进行旋转锁定控制的情况，可选择字段后方带有RESTRICTED字段的旋转策略。
  
@@ -950,7 +950,7 @@ export type OrientationConfig = FixedConfig | AutoRotateConfig | FollowDesktopCo
  
 以备忘录应用为例，当系统关闭旋转锁定后，应用页面会随手机旋转自动切换横竖屏；打开旋转锁定时，则不会发生旋转行为，此时需配置为AUTO_ROTATION_RESTRICTED。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/NSFxRW2USRuQSS_zdDD_pA/zh-cn_image_0000002693704626.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/nNLAC9YvTn24lUCjK4JTUA/zh-cn_image_0000002835387985.png)
  
 
  
@@ -963,7 +963,7 @@ export type OrientationConfig = FixedConfig | AutoRotateConfig | FollowDesktopCo
  
 
  
-1. 在onWindowStageCreate()中调用窗口提供的[setPreferredOrientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)方法即可设置整个应用窗口默认方向。
+1. 在onWindowStageCreate()中调用窗口提供的[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)方法即可设置整个应用窗口默认方向。
  
 
  
@@ -995,7 +995,7 @@ aboutToDisappear(): void {
  
 视频播窗横竖屏切换
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/4-w8aWw5RQOOlsM1opvZ5Q/zh-cn_image_0000002566916979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/jlqH9wfWQoqw4d2WEvbF1g/zh-cn_image_0000002835388005.png)
  
  
 []()[]()
@@ -1103,11 +1103,11 @@ NavDestination组件提供[preferredOrientation](https://developer.huawei.com/co
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/uQ6CrbhXQ_e0i1R4i-62-A/zh-cn_image_0000002566756997.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BJ_49aDMQ9G2VGbRwyqBXA/zh-cn_image_0000002806948330.png)
    | 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NEaXy-B_RgqFvagS25eWxw/zh-cn_image_0000002535837214.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/d48uv9qpTdG5nZsMDIf_mg/zh-cn_image_0000002806948304.png)
   
   
  
@@ -1207,9 +1207,9 @@ struct Index {
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/hJtr5EDcTXqDFvJvzxawIg/zh-cn_image_0000002535997148.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/1YkZymgXSOSPLrtYzYezHg/zh-cn_image_0000002835547979.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/RtjI5Z_VRtumtUyDegeeOg/zh-cn_image_0000002566916985.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/7gmqIpqGTca8H7v70xFoBg/zh-cn_image_0000002835547955.png)
   
   
  
@@ -1255,11 +1255,11 @@ aboutToDisappear(): void {
  
 例如：视频或者游戏类应用在横屏模式下开启悬浮窗后，页面没有适配横屏，导致内容显示不全或者观看体验不好。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/C2IA6D5FTsSZrjyGE0ctGQ/zh-cn_image_0000002566757003.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/06jnAapNS6eBaFYCzHfCJA/zh-cn_image_0000002835547929.gif)
  
 优化后效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/8y69UOh5Ss6Dj0G4b2QOPQ/zh-cn_image_0000002535837220.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/OkoL6xIOTq6OrFJH903ucw/zh-cn_image_0000002806948274.gif)
  
 []()[]()
 #### 为多设备配置旋转策略
@@ -1300,15 +1300,15 @@ Pura X折叠态
    | 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/_heD_l29SZaMMCGg2y4AyQ/zh-cn_image_0000002753353999.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/bsePCH2hTK-PeNvbfn6p8w/zh-cn_image_0000002806948352.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/5Bi4w1dRQi2W5ShLcQfohw/zh-cn_image_0000002566916993.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/mkhwMLNnTwWhK_Pbs5exIA/zh-cn_image_0000002835547935.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/XoREaS5HSH2NXVTOpEzINg/zh-cn_image_0000002566757011.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/M6U4XvYfSHawjlo3z5U0Dw/zh-cn_image_0000002835387939.png)
    | 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/iMUsx4pxTVCn_x1Ad4jdzw/zh-cn_image_0000002723913840.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Z4-ku1LoSAaJnPoo3wFvEw/zh-cn_image_0000002835547915.png)
   
   
  
@@ -1347,15 +1347,15 @@ Pura X折叠态
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/XWiPwAGeRc-7LJ-5Yuh-dg/zh-cn_image_0000002535997160.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/--VOyjFkSeGTLCsFseZlNg/zh-cn_image_0000002806948276.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SDcoPZLjRSS_dR3hsJs4BA/zh-cn_image_0000002753519027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_mlTeaY3RV6jqImIHOI3xw/zh-cn_image_0000002807108242.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/SxRLJsiCTDye1-w9iecctA/zh-cn_image_0000002566757015.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/0ie2eDdsRdeycatlZmVUew/zh-cn_image_0000002806948316.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/zVLoa8qySlmVdtPmWxcg8Q/zh-cn_image_0000002753520677.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/pQY6y6dKRPWJFQiiol1wwA/zh-cn_image_0000002806948336.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Q9sfeFW5RH6OJHRcjpiuJQ/zh-cn_image_0000002535997164.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/glF3fJJuRxGWRAPUQpRM3w/zh-cn_image_0000002806948308.png)
   
   
  
@@ -1661,7 +1661,7 @@ function ImageItem(imageSrc: ResourceStr) {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ZgytpOzrR1agzm6P_041wA/zh-cn_image_0000002723850036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/eUDn6NX5QEWaVPnghSvYew/zh-cn_image_0000002807108236.png)
  
 响应式规则引擎（responsiverule目录模块）
  
@@ -2749,9 +2749,9 @@ aboutToAppear() {
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/EmyCgdIgQmyFCxCY3NPmSw/zh-cn_image_0000002566916999.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/2wpETVpxSvSWg_FPdmEh0w/zh-cn_image_0000002835547985.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/QgU1KE4CRoO3MBDIHNc2kw/zh-cn_image_0000002566757017.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/YmJUtH29Qnmo04F9V8GauQ/zh-cn_image_0000002835387989.gif)
   
   
  
@@ -2827,9 +2827,9 @@ export struct Home {
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/wmLjFoinSaWQDnT3ZEBGqw/zh-cn_image_0000002535837230.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/9ydTkiyzReeH19whwVsLlw/zh-cn_image_0000002835387933.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/qH29JXitQ_CTZ5ZB5oeGiw/zh-cn_image_0000002535997166.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/r6fTrh1kR3qcuyvFSAwd3g/zh-cn_image_0000002806948326.gif)
   
   
  
@@ -2875,9 +2875,9 @@ export struct Home {
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/sfQNnNcrQFeTa0Me_dvtbA/zh-cn_image_0000002566917001.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/f3yg0EFsTeKmVmfSx11HbA/zh-cn_image_0000002835387945.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/aDx5StkXTWGfpTGfgJADBw/zh-cn_image_0000002566757083.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/hlubmsRQTuuN4TEtQRSAoA/zh-cn_image_0000002835387955.gif)
   
   
  
@@ -2913,9 +2913,9 @@ export struct Home {
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/hvTwHBsCSpuXcKZdNwzuVw/zh-cn_image_0000002535837318.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/qtC-wOv8SQmKctcXivBV7g/zh-cn_image_0000002835387999.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/fiGDR9tXQxqZsMm8obM-_Q/zh-cn_image_0000002535997254.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/BdLO_UgvSiuET9zg556kPw/zh-cn_image_0000002806948310.gif)
   
   
  
@@ -2973,7 +2973,7 @@ export struct StockDetail {
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/2dbjAEvuTU2asWNt2QPunQ/zh-cn_image_0000002566917091.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ul-Pj0pzSn-GzQB8TnyL3w/zh-cn_image_0000002806948290.gif)
   
   
  
@@ -3031,9 +3031,9 @@ aboutToDisappear(): void {
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/HI_BtGh8S3-whH9vKSF5Yw/zh-cn_image_0000002566757107.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Pwm02I8QRsqwew2u7ci2Vw/zh-cn_image_0000002806948332.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9UKn5H3VSXez0T3GNYi7UQ/zh-cn_image_0000002535837326.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ghep7PbmRGu4t8JtchR2Pw/zh-cn_image_0000002835387981.gif)
   
   
  
@@ -3065,11 +3065,11 @@ aboutToDisappear(): void {
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/BiJ0O2D0Rhu8TeiCXM27bQ/zh-cn_image_0000002535997264.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/cXcirjTjQAieeHAexNJcHw/zh-cn_image_0000002806948312.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/J-E9Zl1ETzSkX1EtYKf2gg/zh-cn_image_0000002566917097.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/8fr3f2SLSka92NypVsJlWg/zh-cn_image_0000002806948334.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/K29LlutHRhKyboeDzYaAaA/zh-cn_image_0000002566757121.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/0uJsaeTCTJ6iKBYvDEJSRA/zh-cn_image_0000002807108192.gif)
   
   
  
@@ -3238,7 +3238,7 @@ export struct VideoDetail {
  
 rotation的取值有4种，分别对应下图所示的4个方向（以直板机为例）。如果需要更精准的角度信息，则需要配合设备sensor获取。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/zjmJD6wqRuO2AbOtuRCGLA/zh-cn_image_0000002535837336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/y5z1_dUTQjuc5e9xUoFECQ/zh-cn_image_0000002806948324.png)
   
 
 
@@ -3290,18 +3290,18 @@ rotation的取值有4种，分别对应下图所示的4个方向（以直板机�
 []()[]()
 #### [h2]display.Orientation与display.rotation的关系
 
-display.Orientation 为屏幕当前的朝向状态，display.rotation 为屏幕相对自然方向的物理旋转角度。display.Orientation 和 display.rotation 均为只读属性，且用于描述屏幕当前旋转状态，但二者定义逻辑不同，在各类设备形态下不存在固定对应关系，开发过程中不可相互替代。若混用接口，在折叠屏等多形态设备适配场景中极易引发兼容性问题。以三折叠设备为例：当 display.rotation 取值为 0° 时，display.Orientation 既可能为竖屏状态，也可能为反向横屏状态。
+display.Orientation为屏幕当前的朝向状态，display.rotation为屏幕相对自然方向的物理旋转角度。display.Orientation和 display.rotation均为只读属性，且用于描述屏幕当前旋转状态，但二者定义逻辑不同，在各类设备形态下不存在固定对应关系，开发过程中不可相互替代。若混用接口，在折叠屏等多形态设备适配场景中极易引发兼容性问题。以三折叠设备为例：当 display.rotation取值为0°时，display.Orientation既可能为竖屏状态，也可能为反向横屏状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/c47lHoPiSHeQv6JUfsAV8w/zh-cn_image_0000002622960129.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7YXTEwSNR76YOw9rqwL_zA/zh-cn_image_0000002807108258.jpg)
  
  
 []()[]()
 #### [h2]window.getLastWindow的方式获取窗口出现延迟
 
 
-- 由于getLastWindow底层原因，需要经过查找获取实例，一定程度上会有性能损耗，可能会出现已经发生横屏或者竖屏切换的情况下，状态栏还没切换的情况。
+- 由于getLastWindow()底层原因，需要经过查找获取实例，一定程度上会有性能损耗，可能会出现已经发生横屏或者竖屏切换的情况下，状态栏还没切换的情况。
 
-- 使用windowStage.getMainWindowSync的同步方法获取窗口实例。
+- 使用windowStage.getMainWindowSync()的同步方法获取窗口实例。
 
  
 ```screen
@@ -3354,7 +3354,7 @@ aboutToDisappear(): void {
 - 操作问题页面后，在日志中查看系统日志，找到应用包名一行的日志，lastReqOrientation表示应用最后的窗口旋转策略，target表示目标窗口旋转策略，后面的数字可参考下方对照表。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/LBofn6iKTyeQfTLP7QKcFQ/zh-cn_image_0000002593796295.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nQni10a5R6anV0P-Y-OCVQ/zh-cn_image_0000002835387979.png)
  
 日志中查看窗口方向对照表
   

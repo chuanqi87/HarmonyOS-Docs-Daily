@@ -4,7 +4,7 @@
 # ArkTS API错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/C1jXg61eRj2DwXhW1xhxSg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/HnclYrAjRAa1V_gckbn-Dg/note_3.0-zh-cn.png) 
  
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
   
@@ -83,7 +83,7 @@ IPC data is oversized.
  
 错误描述
  
-跨进程传输数据超过上限200KB（包含want数据本身的字段）。
+跨进程传输数据超过[Want字段的约束限制](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want#约束限制)。
  
 可能原因
  

@@ -4,7 +4,7 @@
 # 错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/o1JV7t8xQeSe9sMcpgMXZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/fv05x6_hTvu7lrtsVFjP0Q/note_3.0-zh-cn.png) 
 
 如果返回的错误信息为“unknown error”，可以通过[在线工单系统](https://developer.huawei.com/consumer/cn/support/feedback/#/add/89?level2=9016)与我们联系。
  
@@ -21,7 +21,7 @@
  | 
 204144647
    | 
-更新服务失败。
+调用Publishing API接口，更新信息失败时，统一返回该错误码。建议按响应消息中msg字段提示的错误原因进行问题排查。
   
  
  | 
@@ -99,7 +99,7 @@
  | 
 204144664
    | 
-提交审核前预检查失败。
+调用Publishing API接口，预审失败时，统一返回该错误码。建议按响应消息中msg字段提示的错误原因进行问题排查。
   
  
  | 
@@ -111,7 +111,7 @@
  | 
 204144670
    | 
-创建应用失败。
+调用Publishing API接口，创建应用失败时，统一返回该错误码。建议按响应消息中msg字段提示的错误原因进行问题排查。
   
  
  | 

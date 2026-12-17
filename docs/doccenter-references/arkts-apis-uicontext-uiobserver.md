@@ -6,7 +6,7 @@
 
 UIObserver提供UI组件行为变化的无感监听能力。无感监听是指开发者注册回调函数后，无需手动轮询或主动查询组件状态；当目标组件状态变化时，系统会自动触发回调并返回变化信息。UIObserver支持监听Navigation页面状态变化（NavDestination）、滚动事件、路由页面状态、屏幕像素密度变化、绘制与布局完成情况、点击事件、手势触发信息、文本变化及组件内容切换等UI行为，适用于页面生命周期监控、滚动事件处理和渲染性能优化等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/eXSUwR-xTNmRIN-9wWxnoA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/KJXzsd3WSsSnG6EMJ59-Pw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -2656,7 +2656,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/c9VQ4-_xQjeRrkkAP2wkUQ/zh-cn_image_0000002792878604.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/WGxHOSmaSyiRCFEEm6QYJQ/zh-cn_image_0000002805987006.gif)
  
   
 []()[]()
@@ -2893,7 +2893,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/7E2HzPsTT-2YyH9vEPU5rg/zh-cn_image_0000002821838511.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/XLHK4addQ8O5b81BIlZ32Q/zh-cn_image_0000002834466691.gif)
  
   
 []()[]()

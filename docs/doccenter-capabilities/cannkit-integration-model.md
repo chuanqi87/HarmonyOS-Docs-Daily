@@ -10,7 +10,7 @@
  
 本节阐述同步模式下单模型的使用，从流程上分别阐述每个步骤在应用层和native层的实现和调用。接口请参见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cannkit)，示例请参见[SampleCode](https://gitcode.com/HarmonyOS_Samples/cannkit-samplecode-clientdemo-cpp)，本示例支持加载离线模型对图片中的物体进行分类，App运行效果图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/msyZ1wtXSHmRV5jHoQtKhw/zh-cn_image_0000002821838297.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/rBvU1J8yRhae2i3uciT2Zw/zh-cn_image_0000002834466471.png)
   
 []()[]()
 #### 预置模型
@@ -183,7 +183,7 @@ if (outputTensors_.size() != outputCount) {
 []()[]()
 #### 同步推理离线模型
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/x4PPw9J1QBiP7PM4Au03yA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/67NkCeeUQkypmYgDlIv6tw/note_3.0-zh-cn.png) 
  
 如果不更换模型，则首次编译加载完成后可多次推理，即一次编译加载，多次推理。
   
@@ -215,6 +215,6 @@ if (outputTensors_.size() != outputCount) {
  
 上述流程可参见[SampleCode](https://gitcode.com/HarmonyOS_Samples/cannkit-samplecode-clientdemo-cpp)中"entry/src/main/cpp/Classification.cpp"文件中的GetResult、UnloadModel函数和"entry/src/main/cpp/HIAIModelManager.cpp"中的HIAIModelManager::GetResult、HIAIModelManager::UnloadModel函数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/jU3GZsnAT1CEqecd6AKbWA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/vnxaKRbdSaGG_Ezo-FBr8Q/note_3.0-zh-cn.png) 
  
 开发者可根据需要自行设置模型推理优先级。使用[OH_NNCompilation_SetPriority](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nncompilation_setpriority)接口，默认值为OH_NN_PRIORITY_NONE，本接口应在模型推理前调用。

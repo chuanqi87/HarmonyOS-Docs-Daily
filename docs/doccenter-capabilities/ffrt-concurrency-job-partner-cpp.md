@@ -17,7 +17,7 @@
  
 为解决以上问题，Job Partner并发范式应运而生。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/oaJC1zYtQ4y4QACLpqT2fw/zh-cn_image_0000002821837383.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Oi5i08ZURRaGyrmctKpqnQ/zh-cn_image_0000002834465539.png)
  
 Job Partner并发范式中定义原先的线程为master线程，并支持动态管理partner线程（伙伴线程）。它有两个特性：
  
@@ -91,7 +91,7 @@ namespace market_system {
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/V5HuZOpET9iV-_UFejugrQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/wYmoFyvqSjmyGYnJcNwNQQ/note_3.0-zh-cn.png) 
  
 
 - 如何使用FFRT C++ API详见：[FFRT C++接口三方库使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-development-guideline#使用ffrt-c-api-1)。

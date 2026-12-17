@@ -23,7 +23,7 @@
 
 基础预览是自定义相机核心的功能，用户打开相机应用后，首先看到的就是实时的预览画面，该功能为画面调整、拍摄等操作提供基础。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/c1jw5SQ8RH6sSFcJ_115eA/zh-cn_image_0000002821757525.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/x-yDzhPZQZ6n-ZXDeha9aA/zh-cn_image_0000002806145940.gif)
  
   
 []()[]()
@@ -59,7 +59,7 @@ Surface：图像数据缓冲区的抽象概念。
 - 配置相机会话Session并启动。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/f4Z6QNfxS0q2rQf3DydwkQ/zh-cn_image_0000002793037588.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/g84WuhqNTUCsqAj98s5quQ/zh-cn_image_0000002834385699.png)
  
   
 []()[]()
@@ -158,7 +158,7 @@ await this.cameraInput?.open();
   
 使用[setXComponentSurfaceRotation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#setxcomponentsurfacerotation12)方法锁定surface在屏幕旋转时的方向。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/-OBWDhs-QgOTDrOqK9phNg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/O5LA2au6TQuBxxB39T9O9w/note_3.0-zh-cn.png) 
  
 未设置surface宽高时其取值为XComponent组件宽高。建议显式设置surface宽高而不是依赖XComponent宽高，防止surface宽高不对导致画面畸变。
   
@@ -245,7 +245,7 @@ async createOutput(config: CreateOutputConfig): Promise<camera.PreviewOutput | u
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ApoGOjK_TKCmwDnTVKbMtw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/zbKiIxtaTGmrNsMWzfR5LA/note_3.0-zh-cn.png) 
  
 以直板机后置相机为例，在设备自然方向下，相机的后置镜头安装角度为90度（不同设备的相机安装角度可通过[CameraDevice.cameraOrientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-i#cameradevice)获取），屏幕旋转角度为0度。所以输出能力profile中的宽高与预览显示区域或surface的宽高比例是倒置的。例如在显示区域宽高为1080*1920，所需查找profile的宽高为1920*1080。横屏显示方向下，profile宽高与预览显示区域或surface的宽高比例保持一致。
   
@@ -390,7 +390,7 @@ addFrameEndEventListener(output: camera.PreviewOutput): void {
 []()[]()
 #### [h2]切换前后置镜头
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/9iqccZ1ZSNuVusbY-81xYA/zh-cn_image_0000002792877618.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/5tSHyETsScm54ES-T7txrA/zh-cn_image_0000002805986008.gif)
  
 预览页面中用isFront属性标识前置还是后置镜头，根据isFront获取[camera.CameraPosition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#cameraposition)的值。关于折叠屏CameraPosition的选择可参考[相机硬件差异](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-camera#section13854163154917)。
  
@@ -406,7 +406,7 @@ getCameraPosition(): camera.CameraPosition {
  
 给切换镜头按钮绑定点击事件，在回调函数中先切换isFront属性的状态，获取新的CameraPosition，释放掉输入输出流等相机资源，再重新创建新镜头的输入输出流，并启动相机。参考[实现基础预览](#实现基础预览)开发步骤中的2、4、5步骤。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/SrzyfLNaSxuKAtr9J6Omfw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/kk_21ENLSTel0cFowbtFMw/note_3.0-zh-cn.png) 
  
 在本示例中，相机和基础预览的启动流程封装在自定义的CameraManager类的start()方法中，相机资源及输入输出流的释放封装在release()方法中。
   
@@ -434,7 +434,7 @@ toggleCameraPositionButton() {
 []()[]()
 #### [h2]设置相机焦距
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/24ly2jwERAyVg_CFoN5L7A/zh-cn_image_0000002821837525.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/jsyjcKWvSemwLbgLErERWA/zh-cn_image_0000002834465691.gif)
  
 使用[getZoomRatioRange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-zoomquery#getzoomratiorange11)方法获取当前相机设备支持设置的焦距范围，根据业务需求在页面上生成相应焦距的按钮。
  
@@ -465,7 +465,7 @@ setSmoothZoom(zoom: number): void {
 []()[]()
 #### [h2]设置闪光灯
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TILaGA_bQH6hUubC6hjXDg/zh-cn_image_0000002821757527.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/LWoJKmQsRrS6ZQKIi48y4w/zh-cn_image_0000002806145942.gif)
  
 使用[setFlashMode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-flash#setflashmode11)方法设置闪光灯模式，在设置前需使用[isFlashModeSupported()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-flashquery#isflashmodesupported11)方法检测设备是否支持设置所选闪光灯模式。
  
@@ -490,7 +490,7 @@ setFlashMode(flashMode: camera.FlashMode): void {
 
 点击预览区域，以点击处为焦点进行对焦，并显示对焦框。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/TEz0mPsgS6-r4WgY3eLeqg/zh-cn_image_0000002793037590.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/IEBJUoMaQuW_7FO4i2ajsg/zh-cn_image_0000002834385701.gif)
  
 设置焦点[camera.Point](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-i#point)的坐标是以充电口在右侧时横向设备方向为基准，该坐标系左上角为{ 0，0 }，右下角为{ 1，1 }。
  
@@ -502,7 +502,7 @@ setFlashMode(flashMode: camera.FlashMode): void {
 - 屏幕旋转角度为0：由下图可知，在焦点所处相机画面坐标系中，触碰点距原点在x轴方向的距离为y，在y轴方向的距离为w - x。由于该坐标系为0-1坐标系，所以实际焦点坐标为{ y / h, (w - x) / w }，即{ y / h, 1 - x / w }。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/CgoA6BLQR5qNTabgqAKLsg/zh-cn_image_0000002792877620.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/3g4RAR7uTkq7xxIWqMikyA/zh-cn_image_0000002805986010.png)
  
 同理，其他屏幕旋转方向上焦点坐标同可以计算出：
  
@@ -593,7 +593,7 @@ export function getClampedChildPosition(childSize: Size, parentSize: Size, point
 
 点击预览区域，设置点击处为曝光中心点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/8FgIEXMCRWq2fVz1ppITSw/zh-cn_image_0000002821837527.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/7d-_fDNGQGuEVfE8yBsf1g/zh-cn_image_0000002834465693.gif)
  
 在相机会话启动后，使用[setExposureMode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-autoexposure#setexposuremode11)方法设置曝光模式为EXPOSURE_MODE_CONTINUOUS_AUTO，当点击预览画面时，设置曝光模式为EXPOSURE_MODE_AUTO，以支持曝光区域中心点设置。在设置前需检测相机是否支持该曝光模式。手动设置结束后将曝光模式切换为EXPOSURE_MODE_CONTINUOUS_AUTO，以获得更好的曝光体验。
  
@@ -628,7 +628,7 @@ setMeteringPoint(point: camera.Point): void {
 []()[]()
 #### [h2]设置预览帧率
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/FX3-pWR5T3SpIapAw3mwPw/zh-cn_image_0000002821757529.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/xmqHgl7IQe6pS5nCsWZAoQ/zh-cn_image_0000002806145944.gif)
  
 使用[PreviewOutput.getSupportedFrameRates()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-previewoutput#getsupportedframerates12)方法获取预览流支持的帧率范围。
  
@@ -672,7 +672,7 @@ setFrameRate(minFps: number, maxFps: number): void {
 
 在预览画面进行手势捏合操作，预览画面焦距会随捏合手势进行对应缩放调整。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/C1cwhrP5RqGnmyLDPoRaNA/zh-cn_image_0000002793037592.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-IwGLFD7RNGamNfOk_qhiw/zh-cn_image_0000002834385703.gif)
  
 使用[PinchGesture()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pinchgesture)接口给预览区域元素绑定捏合事件。
  
@@ -711,7 +711,7 @@ XComponent({
 
 将相机预览画面划分为9个等比例区域（3×3宫格），为用户提供精准的构图参考框架。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Bdd4S1THTFW1LywbNnA_Jg/zh-cn_image_0000002792877622.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/g9sPAx6jTASu-OsEMD5bEQ/zh-cn_image_0000002805986014.png)
  
 获取预览区域的宽高，通过行数和列数计算出每条网格线的起始坐标，在[Canvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-canvas)上进行绘制。注意设置[hitTestBehavior](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-hit-test-behavior#hittestbehavior)属性为HitTestMode.Transparent，不影响下方预览区域的正常交互。
  
@@ -780,7 +780,7 @@ Stack({
 
 设备旋转过程中，水平仪指示线始终垂直于重力方向，当设备水平时（x轴或y轴垂直于重力方向），水平仪指示线由虚线变为实线。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WRum-xhfS1KdE1ODOYuy7A/zh-cn_image_0000002821837529.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/QDbUEednS0Ohwin33JsCAw/zh-cn_image_0000002834465697.png)
  
 水平仪的实现需要用到重力加速度传感器。通过[sensor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-sensor)模块获取重力加速度在x, y, z轴方向上的分量。以充电口在下的竖屏方向为基准，x, y, z轴的方向如下。
  
@@ -794,7 +794,7 @@ Stack({
  
 由下图可知，水平仪指示线与x轴的夹角用θ表示，若要指示线始终垂直重力方向，则tanθ = g(x) / -g(y)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/1hPqWXn8RlC2r60qGPoS2g/zh-cn_image_0000002821757531.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/jH3H3lNkSjWU5mj_XdkfOA/zh-cn_image_0000002806145946.png)
  
 在module.json5中配置加速度传感器权限。
  
@@ -884,7 +884,7 @@ export struct LevelIndicator {
 
 若相机在超过特定时间内未进行任何操作，则会暂停预览并显示遮罩。点击遮罩可重新启动预览，避免相机资源长时间浪费，从而降低功耗。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/XNEbqNqcQPiKg0CSazdSGg/zh-cn_image_0000002793037594.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/r-Xj9F3hRD-XX9jwTqaHVg/zh-cn_image_0000002834385705.gif)
  
 实现带刷新方法的定时器类，初始化时传入计时结束的回调函数。需要重置计时时间，调用refresh()方法实现。
  
@@ -969,7 +969,7 @@ wakeupMask() {
 
 当相机应用在退后台之后由于安全策略会被强制断流。当从后台切换至前台时，需要重启相机设备的预览流、拍照流以及相机会话。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/z-clwf8tTQC9rWT_keQKGw/zh-cn_image_0000002792877624.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/3S0OBmZ3RcyVHoWBwY_ppg/zh-cn_image_0000002805986016.gif)
  
 使用[ApplicationContext.on('applicationStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-applicationcontext#applicationcontextonapplicationstatechange10)方法注册对当前应用前后台状态变化的监听。在切换至后台触发的[onApplicationBackground()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-applicationstatechangecallback#applicationstatechangecallbackonapplicationbackground)回调函数中释放相机相关资源。在切换至前台触发的[onApplicationForeground()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-applicationstatechangecallback#applicationstatechangecallbackonapplicationforeground)回调函数中重新启动相机及预览。
  
@@ -994,7 +994,7 @@ registerApplicationStateChange(): void {
 
 相机拍摄人像时，在预览画面上添加人脸检测框可以辅助对焦和构图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/aYlSJq58T1aFH1FrhiAxuQ/zh-cn_image_0000002821837531.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/NmmTJbWLT76EgYecHNux9w/zh-cn_image_0000002834465699.png)
  
 相机的[元数据](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-metadata)输出流携带了人脸检测信息，应用可配置元数据输出流并读取检测信息绘制检测框。相较于[基于Core Vision Kit的人脸检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/core-vision-face-detector)能力，元数据输出流在相机预览时返回数据更快，性能更好，具体对比如下：
   
@@ -1074,7 +1074,7 @@ addMetadataObjectsAvailableListener(metadataOutput: camera.MetadataOutput): void
 - 
 通过回调接口返回的归一化数据，计算检测框实际坐标。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/aQGLEBhCTnSSEt7e-Wb9Mg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/3doTiEjBTS2n0t1Rg8lsog/note_3.0-zh-cn.png) 
   
 
 - 接口返回的坐标数据以预览画面左上角为原点，具体可参考[实现点击对焦](#实现点击对焦)章节中的页面布局坐标系。
@@ -1201,7 +1201,7 @@ faceBox(faceBoxRect: camera.Rect) {
 - 处理并释放帧数据。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/5VQnKeAaS6ik-cIcUXoWCA/zh-cn_image_0000002821757533.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/0kKX2KDITNCfKJKprvyPaQ/zh-cn_image_0000002806145948.png)
  
   
 []()[]()
@@ -1258,7 +1258,7 @@ onImageArrival(receiver: image.ImageReceiver): void {
 - 
 根据stride和图像宽高对Buffer数据进行裁剪。使用[image.createPixelMap()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-f#imagecreatepixelmap8)方法创建pixelMap数据。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/5jl6dmuAQ6-zpcpmIGBytQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/kOgeB7vtRUiFR3w2j0T8hw/note_3.0-zh-cn.png) 
  
 注意在使用createPixelMap()方法处理Buffer数据时，传入的Buffer数据的像素格式[(srcPixelFormat: PixelMapFormat)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-e#pixelmapformat7)要与获取预览输出流能力Profile中的[(format: CameraFormat)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#cameraformat)输出格式保持一致，防止出现图像数据显示异常。format格式之间的映射关系可参考[双路预览](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-dual-channel-preview#用于处理图像的第一路预览流)。
   

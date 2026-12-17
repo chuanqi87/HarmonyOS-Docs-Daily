@@ -33,7 +33,7 @@ AudioRenderer是音频渲染器，用于播放PCM（Pulse Code Modulation）音�
      
 图1 AudioRenderer状态变化示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/_ST_Zxc0Qqi_g4S8qBfEVQ/zh-cn_image_0000002793037528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Lx8bmHoFSTWl4vX7UkPEkQ/zh-cn_image_0000002834385639.png)
     
     
      []()[]()     
@@ -89,7 +89,7 @@ let audioRendererOptions: audio.AudioRendererOptions = {
 -          
 API version 12开始该方法支持返回回调结果，系统可以根据开发者返回的值来决定此次回调中的数据是否播放。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/pt1Jy4GDTEaQRj9LzVKEfg/caution_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/4I-h5OAdTGe6F_gGwg2noQ/caution_3.0-zh-cn.png)           
            
             
 - 能填满回调所需长度数据的情况下，返回audio.AudioDataCallbackResult.VALID，系统会取用完整长度的数据缓冲进行播放。请不要在未填满数据的情况下返回audio.AudioDataCallbackResult.VALID，否则会导致杂音、卡顿等现象。
@@ -143,7 +143,7 @@ class Options {
 -          
 API version 11该方法不支持返回回调结果，系统默认回调中的数据均为有效数据。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/YRQEwi5sQ-C7AlbSnyF-2A/caution_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/bCgVYnfUR7qX0UaWj4116w/caution_3.0-zh-cn.png)           
            
             
 - 开发者应避免在主线程中注册回调，以免被其他业务阻塞导致响应回调不及时造成卡顿。建议使用独立的异步线程池处理回调。
@@ -273,6 +273,36 @@ AudioRenderer支持枚举类型[AudioSamplingRate](https://developer.huawei.com/
 若通过AudioRenderer设置的输入音频采样率与设备输出采样率不一致，系统会将输入音频重采样为设备输出采样率。
      
 若为减少重采样功耗，可使用采样率与输出设备采样率一致的输入音频。推荐使用48k采样率。
+    
+    
+     []()[]()     
+#### [h2]配置音频隐私类型
+     
+音频隐私类型[AudioPrivacyType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#audioprivacytype10)用于控制其他应用直接录制本应用播放的音频（内录），以及音频随屏幕投射输出到远端设备。音频流[StreamUsage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#streamusage)的用途也会影响上述行为。下文以使用AudioRenderer播放音频为例说明。
+     
+使用AudioRenderer时，可以通过[AudioRendererOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-i#audiorendereroptions8)中的privacyType字段设置隐私类型。该字段为可选字段，默认值为PRIVACY_TYPE_PUBLIC，需要在调用[audio.createAudioRenderer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-f#audiocreateaudiorenderer8)创建实例时通过options参数进行配置。媒体类音频无需关注privacyType字段，使用默认值即可。在屏幕投射的游戏直播场景中，如需投射VoIP类音频，将该音频流的隐私类型设置为PRIVACY_TYPE_SHARED。投射VoIP（Voice over IP，网络语音通话）类音频可能涉及通话内容等个人信息，开发者需要结合业务场景做好用户授权与隐私保护。PRIVACY_TYPE_PRIVATE适用于需要禁止音频被其他应用录制或屏幕投射的场景。
+     
+各隐私类型的录制与投射行为如下。
+     
+      
+               
+          | 隐私类型          | 是否可被其他应用录制          | 是否允许屏幕投射          | 说明        
+                      
+          | PRIVACY_TYPE_PUBLIC          | 是          | 是          | 默认隐私类型。媒体类音频可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如STREAM_USAGE_VOICE_COMMUNICATION、STREAM_USAGE_VIDEO_COMMUNICATION），这些VoIP类音频流也不会被屏幕投射。        
+        
+          | PRIVACY_TYPE_PRIVATE          | 否          | 否          | 音频流不可以被其他应用录制或屏幕投射。        
+        
+          | PRIVACY_TYPE_SHARED          |           
+媒体类音频：是
+          
+VoIP类音频：否
+                   | 是          |           
+仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频可以被屏幕投射，但不可以被其他应用录制。
+          
+从API版本21开始支持。
+                 
+             
+     
     
     
      []()[]()     

@@ -48,7 +48,8 @@
 导入运动健康服务功能模块。
        
 ```javascript
-import healthStore from '@hms.health.store';
+import healthService from '@hms.health.service'
+import healthStore from '@hms.health.store'
 ```
       
       
@@ -56,19 +57,20 @@ import healthStore from '@hms.health.store';
 查询权限。
        
 ```javascript
-function getAuthorizations() {
-  let queryAuthorizationRequest = {
-    readDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
-    writeDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
-    scopes: ['https://www.huawei.com/healthkit/workout']
-  }
-
-  try {
-    let queryAuthorizationResponse = healthStore.getAuthorizations(queryAuthorizationRequest);
-  } catch (err) {
-    // 异常场景处理
-  }
-}
+getAuthorizations() {
+    let queryAuthorizationRequest = {
+        readDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
+        writeDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
+        scopes: ['https://www.huawei.com/healthkit/workout']
+    }
+    this.showResult1 = 'getAuthorizations begin'
+    try {
+        let queryAuthorizationResponse = healthStore.getAuthorizations(queryAuthorizationRequest);
+        this.showResult1 = JSON.stringify(queryAuthorizationResponse);
+    } catch (err) {
+        this.showResult1 = JSON.stringify(err);
+    }
+},
 ```
       
       
@@ -76,16 +78,18 @@ function getAuthorizations() {
 发起用户授权请求。
        
 ```javascript
-function requestAuthorizations() {
-  let authorizationParameter = {
-    readDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
-    writeDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
-    scopes: ['https://www.huawei.com/healthkit/workout']
-  }
-  try {
-    let authorizationResponse = healthStore.requestAuthorizations(authorizationParameter);
-  } catch (err) {
-    // 异常场景处理
-  }
-}
+requestAuthorizations() {
+    this.showResult1 = 'requestAuthorizations begin'
+    let authorizationParameter = {
+        readDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
+        writeDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
+        scopes: ['https://www.huawei.com/healthkit/workout']
+    }
+    try {
+        let authorizationResponse = healthStore.requestAuthorizations(authorizationParameter);
+        this.showResult1 = JSON.stringify(authorizationResponse);
+    } catch (err) {
+        this.showResult1 = JSON.stringify(err);
+    }
+},
 ```

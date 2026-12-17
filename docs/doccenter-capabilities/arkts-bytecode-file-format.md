@@ -57,7 +57,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ZyEh4l3vQIOpW8u2gTHyfw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/hndxfc6pRQqa2NxQijI54w/note_3.0-zh-cn.png) 
  
 MUTF-8是标准UTF-8的变体，主要差异为：使用双字节序列编码U+0000空字符，以及使用代理对编码大于U+FFFF的补充字符。
   
@@ -131,7 +131,7 @@ TypeDescriptor是类（[Class](#class)）名称的格式，由'L'、'_'、ClassN
  
  | lnp_idx_off  | uint32_t  | 偏移量，指向[LineNumberProgramIndex](#linenumberprogramindex)。 
  
- | reserved  | uint32_t  | 方舟字节码文件内部使用的保留字段。 
+ | reserved  | uint32_t[2]  | 方舟字节码文件内部使用的保留字段。 
  
  | num_index_regions  | uint32_t  | [IndexSection](#indexsection)结构中元素的数量，即文件中[IndexHeader](#indexheader)的数量。 
  
@@ -205,7 +205,7 @@ TypeDescriptor是类（[Class](#class)）名称的格式，由'L'、'_'、ClassN
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/gfYThWz_SbOuOSRnvbe6jw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/0-AdShC-TF-obXbW8epDCA/caution_3.0-zh-cn.png) 
  
 通过ForeignMethod的偏移量，可以找到偏移量所在的IndexHeader以解析class_idx。
   
@@ -301,7 +301,7 @@ ClassIndex结构能通过名称快速定位到Class的定义。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/iYdr2kCFSi-VJFJcnIUZSg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/uzOYqSmEQbuFRf5ThDgBVA/caution_3.0-zh-cn.png) 
  
 ClassTag是class_data中元素（[TaggedValue](#taggedvalue)）所具备的标记，表头中的“数量”指的是在某一个[Class](#class)的class_data中拥有此标记的元素出现的次数。
   
@@ -335,7 +335,7 @@ ClassTag是class_data中元素（[TaggedValue](#taggedvalue)）所具备的标�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/NW1Fa1NFSy-4unz_T4glZQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/TyLWgeAKQwaoE-YZ4pBYBg/caution_3.0-zh-cn.png) 
  
 通过Field的偏移量，可以找到偏移量所在的IndexHeader以解析class_idx和type_idx。
   
@@ -363,7 +363,7 @@ ClassTag是class_data中元素（[TaggedValue](#taggedvalue)）所具备的标�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/_NY2Z7ezS2KnmVJTHi1awQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/PdqRb-8vRQyEvguJ0DJVaQ/caution_3.0-zh-cn.png) 
  
 FieldTag是field_data中元素（[TaggedValue](#taggedvalue)）的标记。表头中的“数量”表示在某个[Field](#field)的field_data中拥有此标记的元素出现的次数。
   
@@ -397,7 +397,7 @@ FieldTag是field_data中元素（[TaggedValue](#taggedvalue)）的标记。表�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/G521ZMBOQQynRGygwXh2MQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/YVq0h7U7QRGAHf0dXzXtgQ/caution_3.0-zh-cn.png) 
  
 通过Method的偏移量，可以找到偏移量所在的IndexHeader以解析class_idx。
   
@@ -463,7 +463,7 @@ FunctionKind
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/7oHtIRRYT2y3YxmJZ2xMgA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Tp2WsA51RNqlBpJZzLjXWw/caution_3.0-zh-cn.png) 
  
 MethodTag是method_data中元素（[TaggedValue](#taggedvalue)）的标记。表头中的“数量”表示在某个[Method](#method)的method_data中，具有此标记的元素出现的次数。
   
@@ -521,7 +521,7 @@ MethodTag是method_data中元素（[TaggedValue](#taggedvalue)）的标记。表
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/CMezxdBDRGeZ4UiuKQo6dA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/MtqkxLH7QgiZoagtXO4pNg/note_3.0-zh-cn.png) 
  
 num_catches固定为1的原因是：ArkTS/TS/JS语言的异常处理机制中，try-catch语句仅支持单个catch块捕获所有类型的异常，不支持按异常类型分别捕获，因此每个TryBlock仅需关联一个CatchBlock。
   
@@ -575,7 +575,7 @@ num_catches固定为1的原因是：ArkTS/TS/JS语言的异常处理机制中，
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ijY9wJE6Qh2ucJ9OivNouQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/8acq09a5QjaIjLimPnf4NQ/caution_3.0-zh-cn.png) 
  
 通过Annotation的偏移量，可以找到偏移量所在的IndexHeader以解析class_idx。
   
@@ -811,7 +811,7 @@ sig_idx：一个偏移量，指向[字符串](#字符串)，表示变量的签�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/rH3cDcO0TMy8CADBNOSO_Q/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/EAERFyvfQiipngOTlRM1qw/caution_3.0-zh-cn.png) 
  
 特殊操作码计算方式：(line_increment - LINE_BASE) + (address_increment * LINE_RANGE) + OPCODE_BASE。
   
@@ -865,7 +865,7 @@ sig_idx：一个偏移量，指向[字符串](#字符串)，表示变量的签�
  
  | method_string_literal_region_idx_off  | uint32_t  | 一个偏移量，指向[MethodStringLiteralRegionIndex](#methodstringliteralregionindex)。 
  
- | reserved  | uint32_t  | 方舟字节码文件内部使用的保留字段。 
+ | reserved  | uint32_t[4]  | 方舟字节码文件内部使用的保留字段。 
   
  
  
@@ -973,7 +973,7 @@ MethodStringLiteralRegionIndex结构的作用是允许通过更紧凑的索引�
 []()[]()
 #### [h2]Literal
 
-描述字节码文件中的字面量，根据字面量值的字节数的不同，有四种编码格式。分别是单字节编码、双字节编码、四字节编码和八字节编码。根据不同数值长度对应相应的编译格式，优化字节码文件大小。
+描述字节码文件中的字面量，根据字面量值的字节数的不同，有四种编码格式。分别是单字节编码、双字节编码、四字节编码和八字节编码。根据不同数值长度对应相应的编码格式，优化字节码文件大小。
  
 
 - 对齐方式：每种格式都有对应的对齐规则。

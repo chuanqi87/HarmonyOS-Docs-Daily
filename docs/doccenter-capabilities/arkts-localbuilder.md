@@ -8,7 +8,7 @@
     
 在阅读本文档前，建议提前阅读：[@Builder](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-builder)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/H7KX_ddOQTmO_PzdWNhS4A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Yu1hyS_5TiSTpqX_LD8VHA/note_3.0-zh-cn.png)      
       
 从API version 12开始支持。
       
@@ -60,9 +60,9 @@ this.myBuilderFunction()
      
 跨组件传递局部@Builder函数时，会使用.bind(this)更改函数上下文，但这可能会导致组件的父子关系与状态管理的父子关系不一致。而@LocalBuilder无论是否使用.bind(this)，都不会改变组件的父子关系，即@LocalBuilder中定义组件所属的父组件是确定的，无法被改变。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Opj-8nJtTPuIu9nitkY_AA/zh-cn_image_0000002793036216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fWixQtIDTlW0-HuQf6XJQw/zh-cn_image_0000002806144558.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/VL1YMIeERYe1UqAMLwCDZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ypRWengJTDeZnRRARv7Kyg/note_3.0-zh-cn.png)       
        
 bind()方法创建一个新的函数，称为绑定函数，当调用者绑定bind()时，该绑定函数会以创建时传入的第一个this作为原函数的this。
       
@@ -118,7 +118,7 @@ struct Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/g8IK1sTjTDWBFVznPFT10w/zh-cn_image_0000002792876248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/zi03s5s4SVS-v3vJCU4pTA/zh-cn_image_0000002834384317.png)
     
     
      []()[]()     
@@ -197,7 +197,7 @@ struct Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/46iE4aTNQbmcSW_9KTTn4A/zh-cn_image_0000002821836153.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nvV7D7xuRBS_vTHVSIteDQ/zh-cn_image_0000002805984626.gif)
     
     
      []()[]()     
@@ -205,7 +205,7 @@ struct Parent {
      
 按引用传递参数时，传递的参数可为状态变量，且状态变量的改变会引起@LocalBuilder函数内的UI刷新。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/PgJLD69aSzK3rKafOmD80w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ZMP0RjQ_R0S4GPgLD3gwcQ/note_3.0-zh-cn.png)       
        
 若@LocalBuilder函数和$$参数一起使用，子组件调用父组件的@LocalBuilder函数，子组件传入的参数发生变化，不会引起@LocalBuilder函数内的UI刷新。见常见错误[@LocalBuilder函数和$$参数一起使用UI不刷新](#localbuilder函数和参数一起使用ui不刷新)。
       
@@ -248,7 +248,7 @@ struct Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/VEPlpbKqSAeakeked5D0Zw/zh-cn_image_0000002821756153.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/eCPFJtcsS3KwTBp6jKLzcg/zh-cn_image_0000002834464313.gif)
      
 按引用传递参数时，如果在@LocalBuilder函数内调用自定义组件，ArkUI提供$$作为按引用传递参数的范式。
      
@@ -306,7 +306,7 @@ struct Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/uP7_wD_ZQ-mhuTCRG36oxw/zh-cn_image_0000002793036218.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cMzPOySqSkifTSw7nDJLyA/zh-cn_image_0000002806144560.gif)
      
 当子组件引用父组件的@LocalBuilder函数并传入状态变量时，状态变量的改变不会触发@LocalBuilder函数内的UI刷新。这是因为调用@LocalBuilder装饰的函数创建出来的组件绑定于父组件，而状态变量的刷新机制仅作用于当前组件及其子组件，对父组件无效。而使用@Builder修饰函数可触发UI刷新，原因在于@Builder改变了函数的this指向，使创建出来的组件绑定到子组件上，从而在子组件修改变量能够实现@Builder中的UI刷新。
      
@@ -408,7 +408,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/CALm0t45RQu4B57rWnJEzQ/zh-cn_image_0000002792876250.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/KNLnygTQS12u1tROaODcFg/zh-cn_image_0000002834384319.gif)
     
     
      []()[]()     
@@ -445,7 +445,7 @@ struct Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/1ts93WwOTqKoHKXD193VhA/zh-cn_image_0000002821836155.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/o_9ZxPjLSXar3K9z8auyvA/zh-cn_image_0000002805984628.png)
     
     
      []()[]()     
@@ -541,7 +541,7 @@ struct ParentPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/5jUP263OT-S2INFzcUqpSw/zh-cn_image_0000002821756155.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/meqavw64SH-OrreRumkbew/zh-cn_image_0000002834464315.gif)
     
     
      []()[]()     
@@ -649,7 +649,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/93kwh-pSRQmvnfRzhEk90w/zh-cn_image_0000002793036220.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/TSO4kPqgQO6AdHBeJQHgfw/zh-cn_image_0000002806144562.gif)
     
     
      []()[]()     
@@ -691,7 +691,7 @@ struct Page {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Uqj1Q0aVR_WWcupXbt-2pA/zh-cn_image_0000002792876252.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/SFpn2KGDSDaChekEkkGf-A/zh-cn_image_0000002834384321.png)
      
 【正例】
      
@@ -729,4 +729,4 @@ struct Page {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/QSCKU0WvQ-aizFSLgWGM0A/zh-cn_image_0000002821836157.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/fpBH8-IGRE-NcMBwTum2-Q/zh-cn_image_0000002805984630.png)

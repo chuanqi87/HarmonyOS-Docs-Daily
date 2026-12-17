@@ -231,7 +231,7 @@
         
           | [void OH_ArkUI_ShadowOptions_Destroy(OH_ArkUI_ShadowOptions* options)](#oh_arkui_shadowoptions_destroy)          | -          | 销毁阴影选项对象。        
         
-          | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_SetRadius(OH_ArkUI_ShadowOptions* options, float radius)](#oh_arkui_shadowoptions_setradius)          | -          | 设置阴影选项的模糊半径。取值范围：[0, +∞)，单位为vp。传入负数时返回[ARKUI_ERROR_CODE_PARAM_INVALID](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-error-code-h#arkui_errorcode)。        
+          | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_SetRadius(OH_ArkUI_ShadowOptions* options, float radius)](#oh_arkui_shadowoptions_setradius)          | -          | 设置阴影选项的模糊半径。取值范围：(-∞, +∞)，单位为vp。传入负数时返回[ARKUI_ERROR_CODE_PARAM_INVALID](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-error-code-h#arkui_errorcode)。        
         
           | [ArkUI_ErrorCode OH_ArkUI_ShadowOptions_GetRadius(OH_ArkUI_ShadowOptions* options, float* radius)](#oh_arkui_shadowoptions_getradius)          | -          | 获取阴影选项的模糊半径。        
         
@@ -306,37 +306,37 @@ enum ArkUI_ShadowStyle
           | ARKUI_SHADOW_STYLE_OUTER_DEFAULT_XS = 0          |           
 超小阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/0qN8KBi6Rjywi9UUKSrKLw/zh-cn_image_0000002793039790.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Np9_8tjHRp61s0_ECYOcDg/zh-cn_image_0000002834387879.png)
                  
         
           | ARKUI_SHADOW_STYLE_OUTER_DEFAULT_SM = 1          |           
 小阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ZAcSMtBaSHK5yGxqJe0w3A/zh-cn_image_0000002792879818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/dMejqL7VS2e-0D8KP9Kn4A/zh-cn_image_0000002805988188.png)
                  
         
           | ARKUI_SHADOW_STYLE_OUTER_DEFAULT_MD = 2          |           
 中阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/4D0u8_XgSUKW_swOfGDVwQ/zh-cn_image_0000002821839723.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ZLmLLFJJQbyaB-QmRPBM8w/zh-cn_image_0000002834467881.png)
                  
         
           | ARKUI_SHADOW_STYLE_OUTER_DEFAULT_LG = 3          |           
 大阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/4kTSjWfWR8SLqzKuv6ZRKQ/zh-cn_image_0000002821759723.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/eUwcY0J0QsG4ZNv7swoVNw/zh-cn_image_0000002806148126.png)
                  
         
           | ARKUI_SHADOW_STYLE_OUTER_FLOATING_SM = 4          |           
 浮动小阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/WEtf0Vx5TzOCVeYvX-XL7w/zh-cn_image_0000002793039792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/jUX5jZL-SKqNbkl3nZ0GSw/zh-cn_image_0000002834387881.png)
                  
         
           | ARKUI_SHADOW_STYLE_OUTER_FLOATING_MD = 5          |           
 浮动中阴影。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/OTDKFki2TnuX_v1yZw4Rdg/zh-cn_image_0000002792879820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Arl4f3tuQveT3jW8NqdIGw/zh-cn_image_0000002805988190.png)
                  
              
      
@@ -436,79 +436,79 @@ enum ArkUI_BlurStyle
           | ARKUI_BLUR_STYLE_THIN = 0          |           
 轻薄材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/hu-hbsinQnyL56dUrn31JA/zh-cn_image_0000002821839725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/D5BYEGo-QOClgIII-QNegg/zh-cn_image_0000002834467883.png)
                  
         
           | ARKUI_BLUR_STYLE_REGULAR = 1          |           
 普通厚度材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/NU2_bPMOT5mEyW7FlvndnQ/zh-cn_image_0000002821759725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/LcefGGpTQP6Mov8agm2HuQ/zh-cn_image_0000002806148128.png)
                  
         
           | ARKUI_BLUR_STYLE_THICK = 2          |           
 厚材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/YJ2t-yBXR-K0OpaBLeKJhw/zh-cn_image_0000002793039794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/f41qbEh5SIyRjP1AXaEFCg/zh-cn_image_0000002834387883.png)
                  
         
           | ARKUI_BLUR_STYLE_BACKGROUND_THIN = 3          |           
 近距景深模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ifeYGtmWTtGdZ25LyVWRMw/zh-cn_image_0000002792879822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/oV6wK-wfQRiaDE30trraJQ/zh-cn_image_0000002805988192.png)
                  
         
           | ARKUI_BLUR_STYLE_BACKGROUND_REGULAR = 4          |           
 中距景深模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/F3Qyyyw7ThWDYurFqdv1bQ/zh-cn_image_0000002821839727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/-4N8leAnSLGKV2lGQSP5Kw/zh-cn_image_0000002834467885.png)
                  
         
           | ARKUI_BLUR_STYLE_BACKGROUND_THICK = 5          |           
 远距景深模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/3KOIso07Rj2wDAuwT66-9Q/zh-cn_image_0000002821759727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/zeww7CQpQhyY91rp-sta0g/zh-cn_image_0000002806148130.png)
                  
         
           | ARKUI_BLUR_STYLE_BACKGROUND_ULTRA_THICK = 6          |           
 超远距景深模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/9ckBeEWSQiWx2-UvyQfhRg/zh-cn_image_0000002793039796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/QwPIA6AjQwCRT_Y49glWjQ/zh-cn_image_0000002834387885.png)
                  
         
           | ARKUI_BLUR_STYLE_NONE = 7          |           
 关闭模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/dyKDp7mwSJGOpLL5JzumHw/zh-cn_image_0000002792879824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/bhvbv4DMTPaFSkDjBW81FQ/zh-cn_image_0000002805988194.png)
                  
         
           | ARKUI_BLUR_STYLE_COMPONENT_ULTRA_THIN = 8          |           
 组件超轻薄材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/AoawYs9cT7CJYzwAx_6DJw/zh-cn_image_0000002821839729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/z-r4w8viSDqU5xujoeg-GA/zh-cn_image_0000002834467887.png)
                  
         
           | ARKUI_BLUR_STYLE_COMPONENT_THIN = 9          |           
 组件轻薄材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/9H-SsX7KRl6Tc016dY4zfg/zh-cn_image_0000002821759729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/o50zfVpvRNGx5ifCC6nBZQ/zh-cn_image_0000002806148132.png)
                  
         
           | ARKUI_BLUR_STYLE_COMPONENT_REGULAR = 10          |           
 组件普通材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/KBMoZXHqQ4K3qzHVnqLCkg/zh-cn_image_0000002793039798.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/zccLmUHaTK-LeSBp2kGY2g/zh-cn_image_0000002834387887.png)
                  
         
           | ARKUI_BLUR_STYLE_COMPONENT_THICK = 11          |           
 组件厚材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/3PjXAbMpTM6bEo_dIokM_Q/zh-cn_image_0000002792879826.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/KVc6-T2bRxW2JnQWu5vN4w/zh-cn_image_0000002805988196.png)
                  
         
           | ARKUI_BLUR_STYLE_COMPONENT_ULTRA_THICK = 12          |           
 组件超厚材质模糊。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/_Gx7yPdjQXWfn8ntTQjPmw/zh-cn_image_0000002821839731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/AvT7v6GGTp6XTJ7PCRcEWQ/zh-cn_image_0000002834467889.png)
                  
              
      
@@ -3419,7 +3419,7 @@ ArkUI_ErrorCode OH_ArkUI_ShadowOptions_GetRadius(OH_ArkUI_ShadowOptions* options
                       
           | [OH_ArkUI_ShadowOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-oh-arkui-shadowoptions)* options          | 指向[OH_ArkUI_ShadowOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-oh-arkui-shadowoptions)对象的指针。        
         
-          | float* radius          | 阴影的模糊半径，单位为px。值为0时无模糊效果。        
+          | float* radius          | 阴影的模糊半径，单位为vp。值为0时无模糊效果。        
              
      
      

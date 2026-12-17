@@ -12,8 +12,8 @@
  
 
 - 选中ets文件夹下的pages，单击鼠标右键，选择新建 > Pages > Empty Page，创建一个普通页面，展示基础的Hello World功能。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/AncPd5M_TkSoU8hlbhJvEg/zh-cn_image_0000002820681073.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/NZb12aiRQVCXy_3j3LcZJg/zh-cn_image_0000002798751112.png)
  
 
 - 输入Page名称（由大小写字母、数字和下划线组成），单击确认完成添加。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/0EpkcxKySOqmauhGXvSw0Q/zh-cn_image_0000002820721077.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/h3t8j3L2TWeT-F-Op6F6jg/zh-cn_image_0000002827191037.png)

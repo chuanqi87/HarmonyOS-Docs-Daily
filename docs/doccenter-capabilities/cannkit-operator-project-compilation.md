@@ -11,9 +11,9 @@
 编译AscendC算子kernel侧代码实现文件*.cpp，分为源码发布和二进制发布两种方式。
   
 
-- 源码发布： 不对算子kernel侧实现进行编译，保留算子kernel源码文件*.cpp。该方式可以支持模型的离线编译场景。
+- 源码发布：不对算子kernel侧实现进行编译，保留算子kernel源码文件*.cpp。该方式可以支持模型的离线编译场景。
 
-- 二进制发布： 对算子kernel侧实现进行编译，生成描述算子相关信息的json文件*.json和算子二进制文件*.o。算子调用时，如果需要直接调用算子二进制，则使用该编译方式，当前暂不支持该方式进行部署。
+- 二进制发布：对算子kernel侧实现进行编译，生成描述算子相关信息的json文件*.json和算子二进制文件*.o。算子调用时，如果需要直接调用算子二进制，则使用该编译方式，当前暂不支持该方式进行部署。
 
   
 
@@ -32,7 +32,7 @@
  
 图1 算子工程编译示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/y9Bak5yNQLCn-E3u4W8hLA/zh-cn_image_0000002821838323.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/uTa63-UZQQq5jNvEDsW75g/zh-cn_image_0000002834466497.png)
   
 []()[]()
 #### 编译步骤
@@ -106,16 +106,10 @@
 在算子工程目录下执行如下命令，进行算子工程编译。
   
 ```shell
-./build.sh
+./build_and_install.sh
 ```
   
 编译成功后，会在当前目录下创建build_out目录，并将build_out目录下生成的自定义算子交付件安装到ATC工具中。
-  
-如果想单独编译算子kernel，可以在算子工程下执行如下命令：
-  
-```shell
-./build_devices.sh
-```
   
 开发者如果需要该编译过程日志存盘，可以使用环境变量ASCENDC_BUILD_LOG_DIR来控制存储路径。
   

@@ -12,7 +12,7 @@ PersistenceV2提供状态变量持久化能力，开发者可以通过connect或
     
 在阅读本文档前，建议提前阅读：[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)，[@ObservedV2和@Trace](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)，配合阅读：[PersistenceV2-API文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#persistencev2)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/vvEnKzBvTRK0Yj-xNPhsnw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/rRfGwAPCQGS7YV3vD4dxyg/note_3.0-zh-cn.png)      
       
 PersistenceV2从API version 12开始支持。
       
@@ -41,7 +41,7 @@ PersistenceV2继承自[AppStorageV2](https://developer.huawei.com/consumer/cn/do
      
       
 - globalConnect：创建或获取存储的数据。       
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/vhUH3QFgS0SzU04Xc5DO8w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/M-3XorbQTsG3ED348_VHzQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -87,7 +87,7 @@ globalConnect为应用级别存储，对于一个key，整个应用在对应加�
 - 从API version 23开始，提供globalConnect接口，支持[collections.Set](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-set)、[collections.Map](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-map)和[collections.Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-array)。collections.Set、collections.Map和collections.Array本身无法观察，在globalConnect接口使用defaultCreator时，需要使用[UIUtils.makeObserved](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#makeobserved)，才能在值变化时自动保存，如果不使用，开发者需要手动调用[PersistenceV2.save(key)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#save)保存变化的数据。
        
        
-如下是新增接口globalConnect支持collections.Array的示例代码:
+如下是新增接口globalConnect支持collections.Array的示例代码：
        
 ```TypeScript
 import { PersistenceV2, UIUtils } from '@kit.ArkUI';
@@ -183,7 +183,7 @@ struct Page1 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/JTCHOmCwTzmgS6JlcmfDwQ/zh-cn_image_0000002821756273.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/vFDCmMFkSAi_arIJleqkOA/zh-cn_image_0000002834464433.gif)
        
         
 - globalConnect在持久化多个相同[集合类型](#globalconnect支持的集合类型)时，需要提供不同的key来区分持久化数据。
@@ -289,7 +289,7 @@ struct Comp {
 }
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/DlqmR8bgTkak4yB1dSHQ7w/zh-cn_image_0000002793036338.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/y6sNxssOSt2VRSfDauAO3w/zh-cn_image_0000002806144682.gif)
          
 如下为globalConnect支持Date类型的持久化示例：
          
@@ -323,7 +323,7 @@ struct Page1 {
 }
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/4P_T5yLdTfOSYBSqVoaxbQ/zh-cn_image_0000002792876370.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/idjIxSdOTUqQAmK8Xd67oQ/zh-cn_image_0000002834384441.gif)
          
 如下为globalConnect支持Number类型作为class子属性的持久化示例：
          
@@ -364,7 +364,7 @@ struct Page1 {
 }
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/xaW7zQWaTPONWnYS12CHDw/zh-cn_image_0000002821836275.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/enKHJ6VORKutzgdhCSOK_A/zh-cn_image_0000002805984748.png)
         
        
       
@@ -440,7 +440,7 @@ struct Page1 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/0JpYU94nRvywBLtkLMk71g/zh-cn_image_0000002821756275.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/3dHEu0wOTl2gGSMCB_EFaw/zh-cn_image_0000002834464435.png)
       
       
 -        
@@ -743,7 +743,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/e81NZBUfROqgA2UCj9hUTQ/zh-cn_image_0000002793036340.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/RiINq7UpTGKMrrqPNnmfeA/zh-cn_image_0000002806144684.gif)
     
     
      []()[]()     
@@ -918,7 +918,7 @@ struct Page2 {
 }
 ```
      
-使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/route_map.json，并替换pageSourceFile为Page2页面的路径，并且在module.json5中添加："routerMap": "$profile:route_map"。
+使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/router_map.json，并替换pageSourceFile为Page2页面的路径，并且在module.json5中添加："routerMap": "$profile:router_map"。
      
 ```json
 {
@@ -935,7 +935,7 @@ struct Page2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/5YUzRk-JQJ2bAfiYH7H7Tg/zh-cn_image_0000002792876372.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/UMc88f_vQt2sgxUAb6Va1w/zh-cn_image_0000002834384443.gif)
     
     
      []()[]()     
@@ -1100,7 +1100,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/fcBLZVERTVSIwI_HexQV8A/zh-cn_image_0000002821836277.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/KVc9NV8iSIeiw5IXk4ZDAw/zh-cn_image_0000002805984750.gif)
     
     
      []()[]()     
@@ -1214,7 +1214,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/kizzdbreRXStb9Y5YbYgHg/zh-cn_image_0000002821756277.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/v2uTa0P2T1GyAYxUd_En2Q/zh-cn_image_0000002834464437.png)
      
 ```TypeScript
 // 模块2
@@ -1274,7 +1274,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/59DqNFqmRMSiE0KHLF_ScA/zh-cn_image_0000002793036342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/uMmw8mfmSneUuXA_kVs4OQ/zh-cn_image_0000002806144686.png)
      
 当开发者对newModule使用不同启动方式会有以下现象：
      
@@ -1364,7 +1364,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ZRKKgvpBRYyGGgKcRrDE5A/zh-cn_image_0000002792876374.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/nhYHljNnQUSVuTOAPOvf9w/zh-cn_image_0000002834384445.gif)
      
 起始时，SampleChild中的childInfo变量类型为SampleInfo，正常存储后，将childInfo变量的类型切换为number，并赋值为1，之后再次启动程序，此时会由于存储数据的结构与当前数据的结构不一致，导致数据反序列化失败。此时会通过notifyOnError中写入的回调，将磁盘中存储的旧的序列化数据打印出来。即在Error日志中显示：
      
@@ -1442,7 +1442,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/cdtcoT9sQASKPn1Xk9EgQQ/zh-cn_image_0000002821836279.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/IclIUuMkSHiYgtMkMytZ5Q/zh-cn_image_0000002805984752.gif)
      
 ```TypeScript
 // 迁移到globalConnect
@@ -1526,7 +1526,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/0N7XquXSQ-uALUs_7iYsyA/zh-cn_image_0000002821756279.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/59Tc6ohiTl2Dfd4hjnk1tw/zh-cn_image_0000002834464439.gif)
      
 connect向globalConnect迁移，需要将key绑定的value赋值给globalConnect进行存储，之后当自定义组件使用globalConnect连接时，globalConnect绑定的数据即为之前使用connect保存的数据，开发者可以自定义move函数，并将其放在合适位置迁移即可。
     
@@ -1586,11 +1586,11 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/viDDT52nSqy6buBIACRTXw/zh-cn_image_0000002793036344.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/lOM_SaJWTF6YbdpcJCP03w/zh-cn_image_0000002806144688.png)
      
 下表将结合样例，说明在变更数据结构时会触发notifyOnError的情形。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/EJ0itlbdSzWmtxuKrvVOYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/8lArBdDqSjGq8KD965Xzcg/note_3.0-zh-cn.png)       
        
         
 -          

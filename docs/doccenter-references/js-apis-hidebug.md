@@ -6,7 +6,7 @@
     
 为应用提供多种调试、调优的方法，帮助开发者定位性能瓶颈、优化应用性能。主要功能包括：内存数据分析、CPU使用率监控、trace采集、profiler采集、VM堆快照转储。由于该模块的接口大多比较耗费性能，接口调用较为耗时，且基于HiDebug模块定义，该模块内的接口仅建议在应用调试、调优阶段使用。若需要在其他场景使用时，请认真评估所需调用的接口对应用性能的影响。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/pcdMgQr0SrSfIsg72mkx_Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/D2r_eeF9QSacM90NqQjflA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -114,7 +114,7 @@ getPss(): bigint
      
 获取应用进程实际使用的物理内存大小。接口实现方式：读取/proc/{pid}/smaps_rollup节点中的Pss与SwapPss值并求和。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/rrxkSRjTQA2Z2orVjId9mA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/2TmK-BQhR7m9NrLzZQYPsA/caution_3.0-zh-cn.png)       
        
 由于/proc/{pid}/smaps_rollup的读取耗时较长，建议不要在主线程中使用该接口，可通过[@ohos.taskpool](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool)或[@ohos.worker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-worker)开启异步线程以避免应用出现卡顿。
       
@@ -178,7 +178,7 @@ getSharedDirty(): bigint
      
 获取进程的共享脏内存大小。接口实现方式：读取/proc/{pid}/smaps_rollup节点中的Shared_Dirty值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Ogb7M54pRJ6YDuWv0yUfkg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/SegACU9kTNumWhOgisvh1g/caution_3.0-zh-cn.png)       
        
 由于/proc/{pid}/smaps_rollup的读取耗时较长，建议不要在主线程中使用该接口，可通过[@ohos.taskpool](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool)或[@ohos.worker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-worker)开启异步线程以避免应用出现卡顿。
       
@@ -213,7 +213,7 @@ getPrivateDirty(): bigint
      
 获取进程的私有脏内存大小。读取/proc/{pid}/smaps_rollup中的Private_Dirty值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/TNN9pRWbSVm7Kbbc8usyKw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Sk9p3XIBSdOjJ0k0UpeZgQ/caution_3.0-zh-cn.png)       
        
 由于/proc/{pid}/smaps_rollup的读取耗时较长，建议不要在主线程中使用该接口，可通过[@ohos.taskpool](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool)或[@ohos.worker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-worker)开启异步线程以避免应用出现卡顿。
       
@@ -248,7 +248,7 @@ getCpuUsage(): number
      
 获取进程的CPU使用率。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/3MsOPY_ETKSyIxBSy82Oyg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/AwE2zHJaQ2SI_iLlYR2kYA/caution_3.0-zh-cn.png)       
        
 由于该接口涉及跨进程通信，耗时较长，为了避免引入性能问题，建议不要在主线程中直接调用该接口。
       
@@ -420,7 +420,7 @@ dumpJsHeapData(filename: string): void
      
 虚拟机堆数据转储。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/hhRjHbOvTHms24bHEgiodA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/D_bLD8k3Q9W2nRSPlgyHGQ/caution_3.0-zh-cn.png)       
        
 由于虚拟机堆导出极其耗时，且该接口为同步接口，建议不要在上架版本中调用该接口，以避免应用冻屏，影响用户体验。
       
@@ -471,7 +471,7 @@ dumpJsHeapData(filename: string, needClean: boolean): void
      
 虚拟机堆数据转储，支持清除nodeId缓存。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/d_CODXx3S2KLZwn601qA8Q/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/pjiW-RO6SPqTkZ6hjWB3Nw/caution_3.0-zh-cn.png)       
        
 由于虚拟机堆导出极其耗时，且该接口为同步接口，建议不要在上架版本中调用该接口，以避免应用冻屏，影响用户体验。
       
@@ -514,7 +514,7 @@ try {
      
 startProfiling(filename: string): void
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/pVqjmuUTSIqXn4uIkWu3og/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/DKS3MPUZTZW7KDg0ldZvBQ/note_3.0-zh-cn.png)       
        
 从API version 8支持，从API version 9开始废弃，建议使用[hidebug.startJsCpuProfiling](#hidebugstartjscpuprofiling9)替代。
       
@@ -552,7 +552,7 @@ hidebug.stopProfiling();
      
 stopProfiling(): void
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/rm1KBm1KSgiJhMWk4lJb-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/rQtqdyabT8Co1movIHxNhQ/note_3.0-zh-cn.png)       
        
 从API version 8支持，从API version 9开始废弃，建议使用[hidebug.stopJsCpuProfiling](#hidebugstopjscpuprofiling9)替代。
       
@@ -580,7 +580,7 @@ hidebug.stopProfiling();
      
 dumpHeapData(filename: string): void
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/LMhrJ9uSQ46oj9LSYKYdcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/pIwcGIqDQoiQnL-uUr9LXw/note_3.0-zh-cn.png)       
        
 从API version 8支持，从API version 9开始废弃，建议使用[hidebug.dumpJsHeapData](#hidebugdumpjsheapdata9)替代。
       
@@ -674,7 +674,7 @@ getAppThreadCpuUsage(): ThreadCpuUsage[]
      
 获取应用线程CPU使用情况。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/PJvLx6XdSk6Wb7WDwYrDOg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/1vRvLKOfRx2X7v_p7vLsUA/caution_3.0-zh-cn.png)       
        
 由于该接口涉及跨进程通信，耗时较长，为了避免引入性能问题，建议不要在主线程中直接调用该接口。
       
@@ -757,7 +757,7 @@ trace单位流量实测方法：limitSize设置为最大值500M，调用startApp
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Invalid argument, Possible causes:1.The limit parameter is too small. 2.The parameter is not within the enumeration type. 3.The parameter type error or parameter order error.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.        
         
           | 11400102          | Capture trace already enabled.        
         
@@ -950,7 +950,7 @@ getSystemCpuUsage(): number
      
 获取系统的CPU资源占用情况。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/tPRVGPiUQSmFInQOmFwpyQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Zysrz0v5ROCyanR12AVcew/caution_3.0-zh-cn.png)       
        
 由于该接口涉及跨进程通信，耗时较长，为了避免引入性能问题，建议不要在主线程中直接调用该接口。
       
@@ -1003,7 +1003,7 @@ setAppResourceLimit(type: string, value: number, enableDebugLog: boolean): void
      
 主要应用场景在于构造内存泄漏故障，参见[订阅资源泄漏事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events-arkts)、[订阅资源泄漏事件（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events-ndk)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/GST6L5W_SwqxXbO-4adQGQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/_FLv3FigSwGA3uLeZmzU1Q/caution_3.0-zh-cn.png)       
        
 打开设置中的开发者选项后，在开发者选项列表中找到“系统资源泄漏日志”并启用，重启设备后接口生效。
       
@@ -1061,7 +1061,7 @@ false：禁用外部调试日志。
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Invalid argument, Possible causes:1.The limit parameter is too small. 2.The parameter is not in the specified type. 3.The parameter type error or parameter order error.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.        
         
           | 11400104          | Set limit failed due to remote exception.        
              
@@ -1093,7 +1093,7 @@ getAppNativeMemInfo(): NativeMemInfo
      
 系统能力：SystemCapability.HiviewDFX.HiProfiler.HiDebug
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/HqdwwwV_SkaJqVg9mtWmrw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/cjniYkJ9SXqUnCxUDhihaQ/caution_3.0-zh-cn.png)       
        
 由于读取/proc/{pid}/smaps_rollup耗时较长，推荐使用异步接口[hidebug.getAppNativeMemInfoAsync](#hidebuggetappnativememinfoasync20)，以避免应用丢帧或卡顿。
        
@@ -1160,7 +1160,7 @@ getAppNativeMemInfoWithCache(forceRefresh?: boolean): NativeMemInfo
      
 获取应用进程内存信息。与getAppNativeMemInfo接口相比，该接口使用了缓存机制，以提高性能。缓存的有效期为5分钟。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Oygl4fEVTTy-_9jxwksoAQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rEuzBaCbQ8edjuAyV3TRrQ/caution_3.0-zh-cn.png)       
        
 由于读取 /proc/{pid}/smaps_rollup 比较耗时，建议不在主线程中使用该接口。可以通过[@ohos.taskpool](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool)或[@ohos.worker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-worker)开启异步线程，以避免应用卡顿。
       
@@ -1317,7 +1317,7 @@ getVMRuntimeStat(item: string): number
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Possible causes: 1. Invalid parameter, a string parameter required. 2. Invalid parameter, unknown property.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.        
              
      
      
@@ -1414,7 +1414,7 @@ VM内存信息。
      
 支持trace使用场景的标签，用户可通过[hitrace](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hitrace)抓取指定标签的trace内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/L_4j3syRTs-GeoP5rYfTAA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/mmO7EuzXThe-sV1WeKFQEw/caution_3.0-zh-cn.png)       
        
 以下标签实际值由系统定义，可能随版本升级而发生改变，为避免升级后出现兼容性问题，在生产中应直接使用标签名称而非标签数值。
       
@@ -1739,7 +1739,7 @@ getGraphicsMemorySync(): number
      
 使用同步方式获取应用显存总大小（gl + graph）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/AX6ZplVfRZSlbLGDuh6-4A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/jtNrKPYjSoKfug5GmOZhMQ/caution_3.0-zh-cn.png)       
        
 由于该接口涉及多次跨进程通信，其耗时可能达到秒级。为了避免引入性能问题，建议不要在主线程调用该接口，推荐使用异步接口getGraphicsMemory。
       
@@ -1853,7 +1853,7 @@ dumpJsRawHeapData(needGC?: boolean): Promise<string>
      
 为当前线程转储虚拟机的原始堆快照，并生成的rawheap格式文件，使用Promise异步回调完成。该文件可通过[rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/rawheap-translator)转化为heapsnapshot格式文件进行解析。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/8QBV0zCnTn6gyRNsHz6TGw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Ld1n90svTziRaXmC77x61A/caution_3.0-zh-cn.png)       
        
 系统通过该接口转储快照会消耗大量资源，因此严格限制了调用频率和次数。处理完生成的文件后，请立即删除。
        
@@ -1931,7 +1931,7 @@ dumpJsRawHeapData(needGC: boolean, needClean: boolean): Promise<string>
      
 为当前线程转储虚拟机的原始堆快照，并支持清除nodeId缓存。生成的文件为rawheap格式，使用Promise异步回调完成。该文件可通过[rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/rawheap-translator)转化为heapsnapshot格式文件进行解析。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/wKot2pHTSRey5neufW2RkA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/-u1EkTWMShagfCUKYj8HZA/caution_3.0-zh-cn.png)       
        
 系统通过该接口转储快照会消耗大量资源，因此严格限制了调用频率和次数。处理完生成的文件后，请立即删除。
        
@@ -2014,7 +2014,7 @@ dumpJsRawHeapData(needGC: boolean, needClean: boolean, processDump: boolean): Pr
      
 为当前线程或其所属进程生成虚拟机的原始堆快照，并支持清除nodeId缓存，生成的文件为rawheap格式。使用Promise异步回调。文件可通过[rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/rawheap-translator)转换为heapsnapshot格式文件进行解析。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/FNyYDCtqRJ-4dzbYjclmoQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/4Jh7D4loSjmJhreeyRM2vA/caution_3.0-zh-cn.png)       
        
 系统通过该接口转储快照会消耗大量资源，因此严格限制了调用频率和次数。处理完生成的文件后，请立即删除。
        
@@ -2105,7 +2105,7 @@ enableGwpAsanGrayscale(options?: GwpAsanOptions, duration?: number): void
      
 更多关于GWP-ASan的说明，请参见[使用GWP-ASan检测内存错误](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/-41P317SSJq_5dRTWgyeSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/qQFgvSnpTC6UrOHQ0Xqcyw/note_3.0-zh-cn.png)       
        
         
 - 若设备运行期间通过本接口设置的GWP-ASan应用数量超过配额限制，调用该接口将会失败并抛出错误码。请使用try-catch捕获异常，以避免应用异常退出。
@@ -2231,7 +2231,7 @@ disableGwpAsanGrayscale(): void
      
 停止使能GWP-ASan。调用该接口将取消自定义配置，恢复默认参数[GwpAsanOptions](#gwpasanoptions20)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/SVR-njNMQ8277OrQkCLjAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/QVPWi3y0TNW_eOR91PxrjA/note_3.0-zh-cn.png)       
        
 由于该接口涉及跨进程通信，耗时较长，为了避免引入性能问题，建议不要在主线程中直接调用该接口。可以通过[@ohos.taskpool](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool)或[@ohos.worker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-worker)开启异步线程，以避免应用卡顿。
       
@@ -2262,7 +2262,7 @@ getGwpAsanGrayscaleState(): number
      
 获取当前GWP-ASan剩余使能天数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/JSfLkNKiTQiWRfJ9Rbg7Lw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/TPHRFzC1Qw2E8qBihTIXVg/note_3.0-zh-cn.png)       
        
 由于该接口涉及跨进程通信，耗时较长，为了避免引入性能问题，建议不要在主线程中直接调用该接口。可以通过[@ohos.taskpool](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool)或[@ohos.worker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-worker)开启异步线程，以避免应用卡顿。
       
@@ -2303,7 +2303,7 @@ setJsRawHeapTrimLevel(level: JsRawHeapTrimLevel): void
      
 设置当前进程转储虚拟机原始堆快照的裁剪级别。使用该接口并传入参数TRIM_LEVEL_2，可以有效减少堆快照的文件大小。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/aDBDU1NNSqiDWEw5JBnWmw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/0oQtEMgfR2WD8yiu8U1vjg/caution_3.0-zh-cn.png)       
        
 默认裁剪级别是TRIM_LEVEL_1。如果设置了TRIM_LEVEL_2裁剪，需使用API version 20之后的[rawheap-translator](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/rawheap-translator)工具才能将.rawheap文件转换为.heapsnapshot文件，否则可能导致转换失败。
        
@@ -2359,7 +2359,7 @@ setProcDumpInSharedOOM(enable: boolean): void
      
 将转储的堆快照由线程级改为进程级。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9XMYKdBCTWGb1Epy1Z7mBg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/c8cS0jWITSiq__yudDlXfQ/caution_3.0-zh-cn.png)       
        
 要想转储进程级的堆快照，调用该接口并传参true、进程OOM时发生的是SharedHeap OOM，两个条件缺一不可。
        
@@ -2413,7 +2413,7 @@ getRssInfo(): RssInfo
      
 系统能力：SystemCapability.HiviewDFX.HiProfiler.HiDebug
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/fDydWGPaQjWcFkfgwRZ20g/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ZprTEhlcRauOD6Dv1PFkng/caution_3.0-zh-cn.png)       
        
 读取/proc/{pid}/status耗时很短，与[hidebug.getAppNativeMemInfo](#hidebuggetappnativememinfo12)接口中获取的rss值相比存在一点误差，但该接口更加轻量，为避免应用丢帧或卡顿推荐使用该接口。
       

@@ -51,7 +51,7 @@ UI： 即用户界面。开发者可以将应用的用户界面设计为多个�
        
 图1 方舟UI框架示意图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/4gRECVmRTRCloR4soZTr2w/zh-cn_image_0000002821756099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/90eprdf9RXa2oI7eaNVCbA/zh-cn_image_0000002834464259.png)
       
      
     

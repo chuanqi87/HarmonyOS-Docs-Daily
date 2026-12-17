@@ -68,11 +68,11 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/KK0wkfGMRGu3jcQiK4VZTA/zh-cn_image_0000002349574325.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ilLnTddzQO-_4iOX--S45w/zh-cn_image_0000002835388333.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/OcLN3JZsQdOqydiBOJp9vg/zh-cn_image_0000002349614525.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/adBTN0AuRiOSEci19Zx2qw/zh-cn_image_0000002806948676.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/rpJVwX_jSnaTJaYZ8Ws5zA/zh-cn_image_0000002315775450.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/jabJp5HHQoOH1tJdvIgwbA/zh-cn_image_0000002806948668.gif)
   
   
  
@@ -147,7 +147,7 @@ Column() {
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/kDQbaPJlRUGh6k51dTHORQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/-HPLp--wSE2xbxsNzFxn6A/note_3.0-zh-cn.png) 
 
 只有监听了[onDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondrop)事件，拖拽在组件范围内移动时，才会触发[onDragMove()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragmove)事件。
  
@@ -195,7 +195,7 @@ Column() {
 运行效果
  
 图1 拖拽图片增加水印
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/62YnjbzGRxWxpfzUCy2i1A/zh-cn_image_0000002315615638.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/qUXbMvqGQemPNAlPh9OLWg/zh-cn_image_0000002806948680.gif)
  
 实现原理
  
@@ -320,7 +320,7 @@ Image($rawfile('river.png'))
 运行效果
  
 图2 自定义拖拽背板
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/CnTDf9LcSxOsj0AcVo2VAg/zh-cn_image_0000002349574333.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/lqXtSYLjSg-zHlAFhR_8Gg/zh-cn_image_0000002806948670.gif)
  
 实现原理
  
@@ -364,7 +364,7 @@ private getComponentSnapshot(): void {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/1r62vkstRfSvqoeRQXdanA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/DD5HXwVdTKG94qtXvU8v1g/note_3.0-zh-cn.png) 
 
 由于[CustomBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#custombuilder8)需要离线渲染之后才能使用，存在一定的性能开销和时延，因此推荐开发者优先使用[DragItemInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#dragiteminfo)中的PixelMap方式返回背板图。
  
@@ -417,7 +417,7 @@ Image($r('app.media.mount'))
 运行效果
  
 图3 AI识别拖拽内容
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/nVqr1Mv9RPe8dFLlBj_DsA/zh-cn_image_0000002349614541.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/QsLQaWiwTx-BZbVVwMtBlA/zh-cn_image_0000002835388329.gif)
  
 实现原理
  
@@ -572,7 +572,7 @@ Column() {
 运行效果
  
 图4 在线图片拖拽
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/HBWBai39SLO_wtETldMyNw/zh-cn_image_0000002315775454.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/cy499eGsTf-0ZbdxmNBrqA/zh-cn_image_0000002806948674.gif)
  
 使用说明
  
@@ -692,7 +692,7 @@ Column() {
 运行效果
  
 图5 本地视频拖拽
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/I80plfA1T96m1UnNQdYPkg/zh-cn_image_0000002315615654.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/AlGnI0QNRQClL8h8B_UF2g/zh-cn_image_0000002835388331.gif)
  
 实现原理
  
@@ -816,7 +816,7 @@ Column() {
 运行效果如下所示
  
 图6 Text组件图文混排拖拽
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/ofOC-jC4R1eAmgNWinifgg/zh-cn_image_0000002349574337.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_U875LG9Sy-Z1e05B0IzTQ/zh-cn_image_0000002835388337.gif)
  
 实现原理
  
@@ -877,7 +877,7 @@ Column() {
 运行效果展示
  
 图7 RichEditor组件图文混排拖拽
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/7x1EjBRRSuO-mQILJkUtgQ/zh-cn_image_0000002349614553.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/etKLCJftQWCKliNcfYS51w/zh-cn_image_0000002807108584.gif)
  
 实现原理
  
@@ -953,7 +953,7 @@ async receiveDragData(event: DragEvent) {
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/eKTTsY8ORi2PJTBBgpzhkg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/mx_S0AUhTUeh84fHu0cjgQ/note_3.0-zh-cn.png) 
 
 使用RichEditor组件时，需要在[onDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondrop)回调里手动调用[DragEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#dragevent7)的[setResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#setresult10)接口设置拖拽结果，否则会执行系统默认的[onDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondrop)接口导致文字落入两次。参见[onDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondrop)接口。
  
@@ -965,7 +965,7 @@ async receiveDragData(event: DragEvent) {
 运行效果如下所示
  
 图8 多Entry图文混排拖拽
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/W2L64LnQT6GilcuoYOZVWA/zh-cn_image_0000002315775466.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/XgBIuZjWS_irqRGka2R8xw/zh-cn_image_0000002806948678.gif)
  
 实现原理
  
@@ -1216,7 +1216,7 @@ receiveDragData(event: DragEvent, area: DROP_AREA) {
 运行效果如下图所示
  
 图9 分屏拖拽
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/2gDb5P8ARU-EpT-IBYWh5g/zh-cn_image_0000002315615670.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/d9IM7WYjR2ONXH09rlAwRg/zh-cn_image_0000002835388327.gif)
  
  
 []()[]()
@@ -1231,7 +1231,7 @@ receiveDragData(event: DragEvent, area: DROP_AREA) {
 结果展示
  
 图10 跨设备拖拽效果展示
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/9-5Q-ZezSNKB1znHsdn8Sg/zh-cn_image_0000002349574349.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-MrLgSjjTYyQyLyo8UmlZg/zh-cn_image_0000002835388339.gif)
  
  
 []()[]()
@@ -1246,10 +1246,10 @@ receiveDragData(event: DragEvent, area: DROP_AREA) {
 运行效果如下图所示
  
 图11 将数据拖入小艺
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/aEZmMhapRaOsoYTQpPVv_w/zh-cn_image_0000002349614565.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/fTj8mjmCRAm7IJZcsmD1eg/zh-cn_image_0000002835388335.gif)
  
 图12 将数据拖入中转站
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/tMALapKNSNCYWlTrvWygfg/zh-cn_image_0000002315775482.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/5-zYM1ivQASqv2ccIy0JOA/zh-cn_image_0000002835548307.gif)
  
  
 []()[]()

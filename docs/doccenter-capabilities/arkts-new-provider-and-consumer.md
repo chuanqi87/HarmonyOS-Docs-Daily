@@ -10,7 +10,7 @@
     
 @Provider和@Consumer提供了跨组件层级数据双向同步的能力。在阅读本文档前，建议提前阅读：[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)。常见问题请参考[组件内状态变量常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq-inner-component)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/81YkU4ZHRnW_G0r74tibLw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/r9_0A2u9TWqtBSuKZ15i5g/note_3.0-zh-cn.png)      
       
 @Provider和@Consumer装饰器从API version 12开始支持。
       
@@ -29,7 +29,7 @@
      
 @Consumer，即数据消费方，可以通过绑定同样的key获取其最近父节点的@Provider的数据，当查找不到@Provider的数据时，使用本地默认值。图示如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/TmjZuT_2Rw-k8_r2aCttRA/zh-cn_image_0000002821756239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/PUmO6lEbQrepxWkGmMjDHQ/zh-cn_image_0000002834464399.png)
      
 @Provider和@Consumer装饰的数据类型需要一致。
      
@@ -85,7 +85,7 @@
                       
           | 装饰器参数          | aliasName?: string，别名，缺省时默认为属性名。        
         
-          | 支持类型          | 自定义组件中成员变量。属性的类型可以为number、string、boolean、class、[Array](#装饰array类型变量)、[Date](#装饰date类型变量)、[Map](#装饰map类型变量)、[Set](#装饰set类型变量)等类型。支持装饰[箭头函数](#provider和consumer装饰回调事件用于组件之间完成行为抽象)。        
+          | 支持类型          | 自定义组件中成员变量。属性的类型可以为number、string、boolean、class、[Array](#装饰array类型变量)、[Date](#装饰date类型变量)、[Map](#装饰map类型变量)、[Set](#装饰set类型变量)等类型。支持装饰箭头函数，参考用例[@Provider和@Consumer装饰回调事件用于组件之间完成行为抽象](#provider和consumer装饰回调事件用于组件之间完成行为抽象)。        
         
           | 从父组件初始化          | 禁止。        
         
@@ -121,7 +121,7 @@
      
 @Provider和@Consumer接受可选参数aliasName，没有配置参数时，使用属性名作为默认的aliasName。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/cve27lubTBWPZEK9d3datg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/neFKePHUS52kkyTs302avw/note_3.0-zh-cn.png)       
        
 aliasName是用于@Provider和@Consumer进行匹配的唯一指定key。
       
@@ -264,7 +264,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/w1cvX0etTbiHeETJuLu0tw/zh-cn_image_0000002793036304.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Ul0RRvG4TfiIplCigL15ZA/zh-cn_image_0000002806144648.gif)
      
 未建立双向绑定
      
@@ -325,7 +325,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/UrWhRjjdSQOPjqYXHNkn_A/zh-cn_image_0000002792876336.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/9YGPKgcKTUeUETYDG6Zmhw/zh-cn_image_0000002834384407.gif)
     
     
      []()[]()     
@@ -412,7 +412,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/qgS9jCqISEybL3ReS5W84A/zh-cn_image_0000002821836241.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/uj2pVJvHSsux-RT9x2F5tg/zh-cn_image_0000002805984714.gif)
     
     
      []()[]()     
@@ -502,7 +502,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/znhrNGITQbePV6jk514T9A/zh-cn_image_0000002821756241.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/MnZXAXOLSpmQ2wKVEZBNEg/zh-cn_image_0000002834464401.gif)
     
     
      []()[]()     
@@ -618,7 +618,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/6B6N61FsRwWp23FonsCb4w/zh-cn_image_0000002793036306.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/CarP5zmLTByq0dFUvx3n7w/zh-cn_image_0000002806144650.gif)
     
     
      []()[]()     
@@ -720,7 +720,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/2VG5SGQ4Q8eVkwKxYHs0Xg/zh-cn_image_0000002792876338.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/OY-9Df2WTvy5BQB-VKv54w/zh-cn_image_0000002834384409.gif)
     
     
      []()[]()     
@@ -770,7 +770,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/gqrsqLIWSl-tvABJjoFvGQ/zh-cn_image_0000002821836243.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/gjTaHZL5QAmzx2sblFFA1A/zh-cn_image_0000002805984716.gif)
     
     
      []()[]()     
@@ -850,7 +850,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ZeK9RY8nSoSULd55w8MCfg/zh-cn_image_0000002821756243.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/7QDd5DTrQ6-tEcEVZoO7lw/zh-cn_image_0000002834464403.gif)
     
     
      []()[]()     
@@ -903,7 +903,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ngV22SyhRnKHOBsQivxUHg/zh-cn_image_0000002793036308.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Ksp27lOmTAGtG7oWOzlCzg/zh-cn_image_0000002806144652.png)
      
 上面的例子中：
      
@@ -981,7 +981,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/fjfl44P4RV20GZWoGSIhdg/zh-cn_image_0000002792876340.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/2eYaEsiATqObDqp2VqomZA/zh-cn_image_0000002834384411.gif)
      
 上面的例子中：
      
@@ -997,7 +997,7 @@ struct Child {
      []()[]()     
 #### [h2]@Consumer在跨BuilderNode场景下和@Provider建立双向同步过程
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/K7o30LZITi6JVMweFq52Cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/csWI0KxfT6OPIGyHfgr22A/note_3.0-zh-cn.png)       
        
 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
       
@@ -1152,7 +1152,7 @@ struct TestRemove {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/nQ-EGo_7RvWjzz0egXIKeA/zh-cn_image_0000002821836245.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/9HFcjc7hSDmjsZSf91LOyg/zh-cn_image_0000002805984718.gif)
      
 上面的例子中：
      

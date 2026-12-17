@@ -9,7 +9,7 @@
 
 插件式量化运行环境依赖开发者本身的训练工程环境，目前轻量化工具支持TensorFlow和PyTorch两种框架的插件式量化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Qo3yuKhQRUKb5oYeNxZF2Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/fLwKom4ZQYSI0HAR4PSccQ/note_3.0-zh-cn.png) 
  
 插件式量化环境配置完成后，可同时支持无训练和重训练量化。
   
@@ -122,8 +122,7 @@ generate_config_file(sess, dst_path="./config_gen.json")
         "model/resnet_model/conv2d_1/Conv2D": {
             "op_type": "Conv2D",
             "quant_strategy": "float"
-        },
-
+        }
     }
 }
 ```
@@ -150,13 +149,12 @@ generate_config_file(sess, dst_path="./config_gen.json")
         "model/resnet_model/conv2d_1/Conv2D": {
             "op_type": "Conv2D",
             "quant_strategy": "Quant_INT8-8"
-        },
-
+        }
     }
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/wx4nyAdvQ2KEkiEQYQwW3w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/wAfXgfLETvO7bWWp7e6Udw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -208,7 +206,7 @@ with tf.Session(config=config) as sess:
     )
 
     ## 调用完optimize_model之后，加载模型权重
-    saver = tf.Saver()
+    saver = tf.train.Saver()
     saver.restore(ckpt)
     tf.global_variables_initializer().run()
 ```
@@ -296,7 +294,7 @@ from dopt.dopt_tf.opt_main import generate_final_model
 ```python
 with tf.Session(config=config) as sess:
     build_tf_model()
-        generate_final_model(
+    generate_final_model(
         sess,
         config_file         = FLAGS.config_file,
         output_name_list    = output_name_list,
@@ -384,7 +382,7 @@ pip3 install torch==2.7.1
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/VHmKPVy6QU2ViBTW3-2WgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/kiwFwXP9TEuK6xA-QTZMuQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -454,8 +452,7 @@ generate_config_file(model, input_shape, dst_path="./config_gen.json") # model�
         "conv2/Conv2D": {
             "op_type": "<class 'torch.nn.modules.conv.Conv2d'>",
             "quant_strategy": "float"
-        },
-
+        }
     }
 }
 ```
@@ -496,8 +493,7 @@ params_version 量化参数格式控制，v1为历史旧版本 v2是新版本，
         "conv2/Conv2D": {
             "op_type": "<class 'torch.nn.modules.conv.Conv2d'>",
             "quant_strategy": "float"
-        },
-
+        }
     }
 }
 ```
@@ -592,7 +588,7 @@ bool变量，开发者是否开启无训练（校准）模式。
  
 完成无训练模式的设置之后，使用量化后的quant_model对校准集进行前向推理就可进行无训练量化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/RGQd-aHLQ3qCFZxQubvIbw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/9DedIpeCRQ-jSrr7pfQ0hQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -644,7 +640,7 @@ generate_final_model(
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/KITNnSdZRvyhGEXsWSzifA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/e_E2C368Sh-Nz8kHi7Qqhg/note_3.0-zh-cn.png) 
  
 
 - 

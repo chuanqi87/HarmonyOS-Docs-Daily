@@ -29,7 +29,7 @@
 - 点击Run > Edit Configurations > Diagnostics，勾选Address Sanitizer。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/PglQ9hiUSc-ra0mgoYqXAQ/zh-cn_image_0000002808766633.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/1fM8kgkwR2WON-PoKUd1AA/zh-cn_image_0000002821823221.png)
  
 
  
@@ -39,7 +39,7 @@
 - 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS_ENABLE_ASAN=ON”，表示以ASan模式编译so文件。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/kUJFKd93Th-wCeGxVYOKFQ/zh-cn_image_0000002808766635.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/St7bTzknSAS5qgqx38p8AA/zh-cn_image_0000002793023276.png)
  
 
 
@@ -57,7 +57,7 @@
  "asanEnabled": true
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/nG1HNLMtQT2pYvdYLp90YA/zh-cn_image_0000002808886717.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Skltx0jJROOV_P6TcpLgUg/zh-cn_image_0000002792863318.png)
  
 
 
@@ -71,9 +71,9 @@
 "arguments": "-DOHOS_ENABLE_ASAN=ON"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/588enX1dRk2ivLPkDHyAPA/zh-cn_image_0000002808886715.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/IpLEnJEDQ8KCZ-HBUTj6ng/zh-cn_image_0000002793023280.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/1pHGoUtNQSKr0ugCo62VjQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/dt6S1MnbRoasf5y7na2G5w/note_3.0-zh-cn.png) 
 
 该参数未配置不会报错，但是除包含malloc和free函数等少数内存错误外，出现其他需要插桩检测的内存错误时，ASan无法检测到错误。
  
@@ -99,4 +99,4 @@ ASAN_OPTIONS用于在运行时配置ASan的行为，包括设置检测级别、�
 - 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。日志中各字段的说明请参考[ASan日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/address-sanitizer-guidelines#asan日志规格)，异常检测类型请参考[ASan异常检测类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection#section12508111110451)。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/ftXXBFU0SleRLIhNITAnoA/zh-cn_image_0000002808886713.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/GRDYpKgyRky2yM5ipNG5Gg/zh-cn_image_0000002821743223.png)

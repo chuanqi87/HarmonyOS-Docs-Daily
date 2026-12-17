@@ -90,7 +90,6 @@ find_library(
     lib_fast_dsp
     NAMES fast_dsp
 )
-
 target_link_libraries(entry PRIVATE ${lib_fast_dsp})
 ```
       

@@ -10,7 +10,7 @@
     
      
 -       
-在AppGallery Connect（AGC）申请Profile文件并在Profile内添加ACL权限。申请Profile的操作需在AGC完成，详细步骤请参阅[申请发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-release-profile-0000002248341090)。
+在HarmonyOS开发者中心申请Profile文件并在Profile内添加ACL权限。申请Profile的操作需在AGC完成，详细步骤请参阅[申请受限权限（ACL权限）](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1845215191112)。
      
      
 -       
@@ -96,11 +96,11 @@ async function checkPermissions(): Promise<void> {
        
 路径一：设置 > 隐私和安全 > 权限类型（如键盘输入辅助） > 某个应用
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/dOT4RYC5Rqm7j6kS7vOiSg/zh-cn_image_0000002821757249.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/1oa3zUSjROCO5rJoRLoDUg/zh-cn_image_0000002834465403.png)
        
 路径二：设置 > 应用和元服务 > 某个应用 > 权限类型（如键盘输入辅助）
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/owwxLvEBTfq8EgPWNN149Q/zh-cn_image_0000002793037312.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ob6urb6tTwa9Dku4_5Y8Zg/zh-cn_image_0000002806145654.png)
        
 应用在UIAbility的onWindowStageCreate()回调中调用[openPermissionOnSetting()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#openpermissiononsetting22)方法引导用户跳转到“设置”，或根据业务需要在UI中引导用户跳转到“设置”。
        
@@ -108,7 +108,7 @@ async function checkPermissions(): Promise<void> {
        
 效果展示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/MX1XX-OeRLqcR2K_zeNYzg/zh-cn_image_0000002792877342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/KvvHatGnQpC9QK4nabu-hQ/zh-cn_image_0000002834385411.png)
        
         
 -          

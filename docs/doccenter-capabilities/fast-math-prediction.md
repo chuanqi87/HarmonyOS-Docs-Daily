@@ -62,9 +62,7 @@ mathPrediction数理预测模块适用于以下场景：
       
 -        
 注意采样点的时间戳应为单调递增，否则可能导致预测结果不准确。
-      
-     
-     
+       
 ```typescript
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { mathPrediction } from '@kit.FASTKit';

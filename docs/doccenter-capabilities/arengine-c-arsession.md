@@ -72,7 +72,7 @@ HMS_AREngine_ARConfig_Destroy(arConfig);
      []()[]()     
 #### 销毁AR会话
      
-应用结束时，调用[HMS_AREngine_ARSession_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arsession_destroy)函数销毁当前的AR会话。
+应用结束前，调用[HMS_AREngine_ARSession_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arsession_destroy)函数销毁当前的AR会话。
      
 ```
 HMS_AREngine_ARSession_Destroy(mArSession);

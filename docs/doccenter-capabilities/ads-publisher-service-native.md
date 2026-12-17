@@ -9,7 +9,7 @@
 
 原生广告是与应用内容融于一体的广告，通过“和谐”的内容呈现广告信息，在不破坏用户体验的前提下，为用户提供有价值的信息，展示形式包含图片和视频，支持您自由定制界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/WILf16yOQ5idBSq2nYM1FA/zh-cn_image_0000002793037840.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/oTJp2FSaQBSrUEisnuGkFg/zh-cn_image_0000002805986266.png)
  
   
 []()[]()
@@ -17,7 +17,7 @@
 
 支持Phone、Tablet、PC/2in1设备。
  
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
  
   
 []()[]()
@@ -87,7 +87,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
   
 如何获取OAID参见[获取OAID信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/oaid-service)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/CN2XnJIJTCq2RXVO_iTiuw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/tS-vH1E1Tm--LKNKRFQO3w/note_3.0-zh-cn.png) 
   
 使用以下示例中提供的测试广告位时，必须先获取OAID信息。
   

@@ -119,7 +119,7 @@ HAP包的开发者需要重点知悉[混淆规则的合并策略](https://develo
      
 作为一个未发布的静态包，本地源码HAR包不会独立进行编译混淆，而是会跟随依赖它的主模块（如HAP）一同进行编译混淆，开发者需参阅[HAP包混淆建议](#hap包混淆建议)了解相关行为。
      
-由于本地源码HAR包会随着主模块一同进行混淆，多个HAP或HSP依赖相同本地源码HAR时，本地源码HAR在不同模块中的混淆结果可能不同。当开启useNormalizedOHMUrl（即在工程级build-profile.json5文件中，将strictMode属性的useNormalizedOHMUrl字段设置为true）时，运行时只会加载一份HAR，导致HAP和HSP无法找到对应的HAR，从而在调用HAR的方法时出现找不到的问题。
+由于本地源码HAR包会随着主模块一同进行混淆，多个HAP或HSP依赖相同本地源码HAR时，本地源码HAR在不同模块中的混淆结果可能不同。开启useNormalizedOHMUrl（即在工程级build-profile.json5中将strictMode.useNormalizedOHMUrl设为true）后，运行时仅会加载一份HAR，导致HAP或HSP无法找到对应的HAR，进而在调用HAR中的方法时报错。
      
 解决方案：
      
@@ -149,7 +149,7 @@ HAP包的开发者需要重点知悉[混淆规则的合并策略](https://develo
 - 发布HAR包。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4uz--FzrRWOV2xpTT5eTrg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/1ko9dahpQXeYCyHWo2AQvA/note_3.0-zh-cn.png)       
        
 当被其他模块依赖时，有以下两点需要注意：
        
@@ -200,14 +200,14 @@ HAP包的开发者需要重点知悉[混淆规则的合并策略](https://develo
 #### [h2]集成态HSP包
      
       
-- 集成态HSP包要明确对外提供哪些接口及其相关属性，并将这些名称配置到obfuscation-rules.txt中。consumer-rules.txt文件中无需配置，因为编译产物中的tgz压缩包中包含har与hsp两个子压缩包，har包中的声明文件内定义的对外导出接口及其属性会被自动收集到白名单中。
+- 集成态HSP包需明确对外提供哪些接口及其相关属性，并将这些名称配置到obfuscation-rules.txt中。consumer-rules.txt文件无需配置，因为编译产物中的tgz压缩包包含HAR与HSP两个子压缩包，HAR包中声明文件内定义的对外导出接口及其属性会被自动收集到白名单中。
       
 - 对于集成态HSP包的内部混淆效果，开发者可以参阅[HAP包混淆建议](#hap包混淆建议)中的所有建议。
       
 - 集成态HSP包在发布后会被各方依赖，需要充分验证使用方开启混淆时HSP包接口可以被正常调用。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/bXSIZ0nSSZO4KXkJGYvlMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/9ENTSCNoQOGaxAjlH0QWCQ/note_3.0-zh-cn.png)       
        
 HSP生成obfuscation.txt的规则仅来源于当前模块的consumer-rules.txt文件。不包括依赖模块的consumer-rules.txt文件或obfuscation.txt文件。
        

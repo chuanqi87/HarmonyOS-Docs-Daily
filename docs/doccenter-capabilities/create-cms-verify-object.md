@@ -4,7 +4,7 @@
 # 证书CMS验签
    
     
-从API version 22开始，支持证书CMS验签。
+从API版本22开始，支持证书CMS验签。
     
 PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic Message Syntax，加密消息语法）作为PKCS #7的扩展，支持的数据类型包括数据、签名数据、封装数据、签名和封装数据、摘要数据以及加密数据。该标准常用于保护数据的完整性和机密性。
     
@@ -27,15 +27,15 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-调用[cert.createCmsParser](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatecmsparser22)创建CmsParser对象。
+调用[cert.createCmsParser()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatecmsparser22)创建CmsParser对象。
       
       
 -        
-调用[cmsParser.setRawData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#setrawdata22)设置CMS数据。
+调用[cmsParser.setRawData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#setrawdata22)设置CMS数据。
       
       
 -        
-调用[cmsParser.verifySignedData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#verifysigneddata22)进行验签。
+调用[cmsParser.verifySignedData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#verifysigneddata22)进行验签。
       
      
      
@@ -43,6 +43,7 @@ import { cert } from '@kit.DeviceCertificateKit';
      
 ```TypeScript
 import { cert } from '@kit.DeviceCertificateKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 let ECC_256_PUB_ENTRY_CERT: string =
   '-----BEGIN CERTIFICATE-----\n' +
@@ -121,7 +122,9 @@ async function createX509Cert(inStream: string): Promise<cert.X509Cert> {
   try {
     x509Cert = await cert.createX509Cert(encodingBlob);
   } catch (error) {
-    console.error(`createX509Cert failed: errCode: ${error.code}, message: ${error.message}`);
+    let e: BusinessError = error as BusinessError;
+    console.error(`createX509Cert failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 
   return x509Cert;
@@ -153,7 +156,9 @@ async function testCmsVerifyTest() {
     await verify.verifySignedData(config);
     console.info(`verifySignedData result: success.`);
   } catch (error) {
-    console.error(`verifySignedData failed: errCode: ${error.code}, message: ${error.message}`);
+    let e: BusinessError = error as BusinessError;
+    console.error(`verifySignedData failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

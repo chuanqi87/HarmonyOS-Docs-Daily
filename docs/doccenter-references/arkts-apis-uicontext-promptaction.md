@@ -6,7 +6,7 @@
     
 创建并显示即时反馈、对话框、操作菜单以及自定义弹窗。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/PXibBsk7Rle8lKI5q-2iog/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Sh0gDuFeRNmxe4-Vi8wT-w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -422,11 +422,11 @@ struct Index {
      
 未设置系统材质时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/ZvakrPl6Qe6fDa5t1xNkEg/zh-cn_image_0000002821758503.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/nIaVimS6QVKHXqsvBSPbjA/zh-cn_image_0000002806146924.gif)
      
 设置系统材质后：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/wNAX_D9rSH-BVwPa2rUI8A/zh-cn_image_0000002793038566.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/xHDeC-KQS4aXKGrqkZpxgw/zh-cn_image_0000002834386689.gif)
     
     
      []()[]()     
@@ -1665,7 +1665,7 @@ openPopup<T extends Object>(content: ComponentContent<T>, target: TargetInfo, op
      
 创建并弹出以content作为内容的Popup弹窗，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/o8Jw34XSRp2rV_Vg8lXsTg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/kT5DzC4_RUS3P2xjMjL0kg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1827,7 +1827,7 @@ updatePopup<T extends Object>(content: ComponentContent<T>, options: PopupCommon
      
 更新content对应的Popup弹窗的样式，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/EvzpgWUNSDGbs8HID6KNkQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/gxaTn736Qd2rrQQm0FCVfA/note_3.0-zh-cn.png)       
        
 不支持更新showInSubWindow、focusable、onStateChange、onWillDismiss、transition。
       
@@ -1959,7 +1959,7 @@ openMenu<T extends Object>(content: ComponentContent<T>, target: TargetInfo, opt
      
 创建并弹出以content作为内容的Menu弹窗。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/NaDqBf3CQEC35olL7IIpjA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/dIcVOMagTOC_aNBYuDauTw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2100,7 +2100,7 @@ updateMenu<T extends Object>(content: ComponentContent<T>, options: MenuOptions,
      
 更新content对应的Menu弹窗的样式。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Ph766VWyQfGTNbIU7jRT7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/fnhF24jeSTWJUa1_y0FcdA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2350,7 +2350,7 @@ showActionMenu(options: promptAction.ActionMenuOptions, callback: [promptAction.
      
 创建并显示操作菜单，菜单响应结果使用callback异步回调返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/zaso_Ae-STWgulBmwdVSEQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/WEPYS9pnS3yoeTxiIbD2CA/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 11开始废弃，建议使用[showActionMenu](#showactionmenu11)替代。
       

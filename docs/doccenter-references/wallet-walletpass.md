@@ -580,7 +580,7 @@ key包括passType、serialNumber、deviceType、passDeviceId。
  
   - all：手机+穿戴
  
-- passDeviceId： 开卡设备的帐号/设备联合标识符。
+- passDeviceId： 开卡设备的账号/设备联合标识符。
   
   
  
@@ -1866,7 +1866,7 @@ key包括passType、serialNumber、rkeCommand、encryptFlag、directionFlag。
  
   0：不加密
  
-  1：需要基于通道会话秘钥加密
+  1：需要基于通道会话密钥加密
  
 - directionFlag：方向指示位。取值如下
  

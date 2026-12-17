@@ -8,7 +8,7 @@
     
 在状态管理V2中，推荐使用!!语法糖统一处理双向绑定。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/6Tt6OQ_zSRaXk2jr3xU3dQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/L688wcptQM-IMyLZUhBO2w/note_3.0-zh-cn.png)      
       
 !!语法从API version 12开始支持。
      
@@ -199,7 +199,7 @@ struct BindMenuInterface {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/QtQe17o6Td2reIxJJ2Py8A/zh-cn_image_0000002793036354.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/cNEEXoDUSH61L3TU1PgYBw/zh-cn_image_0000002806144698.gif)
      
 使用规则
      

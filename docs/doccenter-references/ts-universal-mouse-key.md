@@ -6,7 +6,7 @@
     
 鼠标事件用于监听组件上的鼠标点击、移动等交互，可获取鼠标按键、动作、坐标、历史点等事件信息，适用于需要处理鼠标交互、绘制轨迹、手势识别或优化输入响应体验的场景。在鼠标的单个动作触发多个事件时，事件的顺序是固定的，鼠标事件默认冒泡。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Hb7qV75hQK2VTd9hc7aO7w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/lUzAIJKRRGW23UURNQjR9g/note_3.0-zh-cn.png)      
       
        
 -         
@@ -482,7 +482,7 @@ struct MouseEventExample {
      
 鼠标点击时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/ofuLS6xjRlKdKBsyXhXo0Q/zh-cn_image_0000002792878668.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/a8jBkRwMRVuiSdYa16uCcQ/zh-cn_image_0000002805987070.gif)
     
     
      []()[]()     
@@ -567,4 +567,4 @@ struct GetCurrentLocalPositionExample {
      
 鼠标触发事件时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/LAHBCz2bRSCU89ib0FCT5g/zh-cn_image_0000002821838575.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/X2v3sIYzTM6UUgCe-Spaig/zh-cn_image_0000002834466755.gif)

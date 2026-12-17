@@ -7,7 +7,7 @@
 []()[]()
 #### 概述
 
-定义查询WIFI开关状态、获取设备MAC地址和获取WIFI连接信息的接口。
+定义查询Wi-Fi开关状态、获取设备MAC地址和获取Wi-Fi连接信息的接口。
  
 引用文件： <ConnectivityKit/wifi/oh_wifi.h>
  
@@ -25,22 +25,16 @@
 
   
 []()[]()
-#### [h2]宏定义
+#### [h2]结构体
  
 
 
- | 名称  | 描述 
+ | 名称  | typedef关键字  | 描述 
   
- | WIFI_MAX_SSID_LEN 33  | 
-[OH_WifiLinkedInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#oh_wifilinkedinfo) 成员变量ssid数组的长度（32 + \0）。 
+ | [OH_WifiLinkedInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-wifi-oh-wifilinkedinfo)  | OH_WifiLinkedInfo  | 
+表示Wi-Fi连接信息。此结构体描述当前STA连接的热点信息。
  
-起始版本： 24
-  
- 
- | WIFI_MAC_LEN 18  | 
-[OH_WifiLinkedInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#oh_wifilinkedinfo) 成员变量macAddress数组和bssid数组的长度（17 + \0）。 
- 
-起始版本： 24
+ 可通过调用 [OH_Wifi_GetLinkedInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#oh_wifi_getlinkedinfo) 获取这些信息。
   
   
  
@@ -53,29 +47,39 @@
 
  | 名称  | typedef关键字  | 描述 
   
- | [Wifi_ResultCode](#wifi_resultcode)  | Wifi_ResultCode  | 定义WIFI接口返回值的错误码。 
+ | [Wifi_ResultCode](#wifi_resultcode)  | Wifi_ResultCode  | 定义Wi-Fi接口返回值的错误码。 
  
- | [OH_WifiConnState](#oh_wificonnstate)  | OH_WifiConnState  | 定义WIFI连接状态。 
+ | [OH_WifiLinkType](#oh_wifilinktype)  | OH_WifiLinkType  | 定义Wi-Fi链路类型。 
  
- | [OH_WifiChannelWidth](#oh_wifichannelwidth)  | OH_WifiChannelWidth  | 定义当前连接热点的信道带宽。 
+ | [OH_WifiConnState](#oh_wificonnstate)  | OH_WifiConnState  | Wi-Fi连接状态。 
  
- | [OH_WifiStandard](#oh_wifistandard)  | OH_WifiStandard  | 当前连接热点的WIFI标准。 
+ | [OH_WifiChannelWidth](#oh_wifichannelwidth)  | OH_WifiChannelWidth  | Wi-Fi信道带宽。 
  
- | [OH_WifiCategory](#oh_wificategory)  | OH_WifiCategory  | 热点支持的最高WIFI级别。 
+ | [OH_WifiCategory](#oh_wificategory)  | OH_WifiCategory  | Wi-Fi类别。 
  
- | [OH_WifiLinkType](#oh_wifilinktype)  | OH_WifiLinkType  | WIFI7连接类型。 
+ | [OH_WifiStandard](#oh_wifistandard)  | OH_WifiStandard  | Wi-Fi标准。 
   
  
  
   
 []()[]()
-#### [h2]结构体
+#### [h2]宏定义
  
 
 
  | 名称  | 描述 
   
- | [OH_WifiLinkedInfo](#oh_wifilinkedinfo)  | 提供WLAN连接的相关信息。可以获取当前设备已连接的WIFI热点的信息。 
+ | WIFI_MAX_SSID_LEN 33  | 
+[OH_WifiLinkedInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-wifi-oh-wifilinkedinfo)表示ssid的最大长度，有效字符32，最后一位保留并设置为'\0'。
+ 
+起始版本： 24
+  
+ 
+ | WIFI_MAC_LEN 18  | 
+[OH_WifiLinkedInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-wifi-oh-wifilinkedinfo)表示MAC地址或bssid的最大长度，有效字符长度17，最后一位为'\0'。
+ 
+起始版本： 24
+  
   
  
  
@@ -87,11 +91,11 @@
 
  | 名称  | 描述 
   
- | [Wifi_ResultCode OH_Wifi_IsWifiEnabled(bool *enabled)](#oh_wifi_iswifienabled)  | 查询WIFI开关是否开启。 
+ | [Wifi_ResultCode OH_Wifi_IsWifiEnabled(bool *enabled)](#oh_wifi_iswifienabled)  | 查询Wi-Fi开关是否开启。 
  
  | [Wifi_ResultCode OH_Wifi_GetDeviceMacAddress(char *macAddr, unsigned int *macAddrLen)](#oh_wifi_getdevicemacaddress)  | 该接口用于获取设备真实MAC地址。 
  
- | [Wifi_ResultCode OH_Wifi_GetLinkedInfo(OH_WifiLinkedInfo *info)](#oh_wifi_getlinkedinfo)  | 该接口用于获取WIFI连接信息。 
+ | [Wifi_ResultCode OH_Wifi_GetLinkedInfo(OH_WifiLinkedInfo *info)](#oh_wifi_getlinkedinfo)  | 该接口用于获取Wi-Fi连接信息。 
   
  
  
@@ -109,7 +113,7 @@ enum Wifi_ResultCode
  
 描述
  
-定义WIFI接口返回值的错误码。
+定义Wi-Fi接口返回值的错误码。
  
 起始版本： 13
   
@@ -138,10 +142,44 @@ enum Wifi_ResultCode
  | WIFI_STA_DISABLED = 2501001  | 
 STA服务未拉起。
  
- 可能原因：WIFI未打开。
+ 可能原因：Wi-Fi未打开。
  
 起始版本： 21
   
+  
+ 
+ 
+  
+[]()[]()
+#### [h2]OH_WifiLinkType
+
+```c
+enum OH_WifiLinkType
+```
+ 
+描述
+ 
+定义Wi-Fi链路类型。
+ 
+起始版本： 24
+  
+
+
+ | 枚举项  | 描述 
+  
+ | OH_WIFI_LINK_DISCONNECT = -1  | 未连接。 
+ 
+ | OH_WIFI_LINK_DEFAULT_LINK = 0  | 默认链路。 
+ 
+ | OH_WIFI_LINK_WIFI7_SINGLE_LINK = 1  | Wi-Fi7单链路。 
+ 
+ | OH_WIFI_LINK_WIFI7_MLSR = 2  | Wi-Fi7 MLSR（Multi-Link Single Radio 多链路单射频）。 
+ 
+ | OH_WIFI_LINK_WIFI7_EMLSR = 3  | Wi-Fi7 EMLSR（Enhanced Multi-Link Single Radio 增强型多链路单射频）。 
+ 
+ | OH_WIFI_LINK_WIFI7_STR = 4  | Wi-Fi7 STR（Simultaneous Transmit and Receive 同时发送与接收）。 
+ 
+ | OH_WIFI_LINK_WIFI7_LEGACY = 5  | Wi-Fi7传统模式。 
   
  
  
@@ -155,7 +193,7 @@ enum OH_WifiConnState
  
 描述
  
-WLAN连接状态。
+Wi-Fi连接状态。
  
 起始版本： 24
   
@@ -163,23 +201,23 @@ WLAN连接状态。
 
  | 枚举项  | 描述 
   
- | OH_WIFI_CONN_SCANNING = 0  | 设备正在搜索可用的热点。 
+ | OH_WIFI_CONN_SCANNING  | 设备正在搜索可用的热点。 
  
- | OH_WIFI_CONN_CONNECTING = 1  | 正在建立WLAN连接。 
+ | OH_WIFI_CONN_CONNECTING  | Wi-Fi连接正在建立。 
  
- | OH_WIFI_CONN_AUTHENTICATING = 2  | WLAN连接正在认证中。 
+ | OH_WIFI_CONN_AUTHENTICATING  | Wi-Fi连接正在进行认证。 
  
- | OH_WIFI_CONN_OBTAINING_IPADDR = 3  | 正在获取WLAN连接的IP地址。 
+ | OH_WIFI_CONN_OBTAINING_IPADDR  | 正在获取Wi-Fi连接的IP地址。 
  
- | OH_WIFI_CONN_CONNECTED = 4  | WLAN连接已建立。 
+ | OH_WIFI_CONN_CONNECTED  | Wi-Fi连接已建立。 
  
- | OH_WIFI_CONN_DISCONNECTING = 5  | WLAN连接正在断开。 
+ | OH_WIFI_CONN_DISCONNECTING  | Wi-Fi连接正在断开。 
  
- | OH_WIFI_CONN_DISCONNECTED = 6  | WLAN连接已断开。 
+ | OH_WIFI_CONN_DISCONNECTED  | Wi-Fi连接已断开。 
  
- | OH_WIFI_CONN_SPECIAL_CONNECT = 7  | WLAN连接处于特殊状态。 
+ | OH_WIFI_CONN_SPECIAL_CONNECT  | Wi-Fi连接处于特殊状态。 
  
- | OH_WIFI_CONN_UNKNOWN = 8  | WLAN连接建立失败。 
+ | OH_WIFI_CONN_UNKNOWN  | Wi-Fi连接建立失败。 
   
  
  
@@ -193,7 +231,7 @@ enum OH_WifiChannelWidth
  
 描述
  
-WLAN信道带宽。
+Wi-Fi信道带宽。
  
 起始版本： 24
   
@@ -217,42 +255,6 @@ WLAN信道带宽。
  
   
 []()[]()
-#### [h2]OH_WifiStandard
-
-```c
-enum OH_WifiStandard
-```
- 
-描述
- 
-WIFI标准枚举。
- 
-起始版本： 24
-  
-
-
- | 枚举项  | 描述 
-  
- | OH_WIFI_STANDARD_UNDEFINED = 0  | 无效的WIFI标准。 
- 
- | OH_WIFI_STANDARD_11A = 1  | 802.11a WIFI标准。 
- 
- | OH_WIFI_STANDARD_11B = 2  | 802.11b WIFI标准。 
- 
- | OH_WIFI_STANDARD_11G = 3  | 802.11g WIFI标准。 
- 
- | OH_WIFI_STANDARD_11N = 4  | 802.11n WIFI标准。 
- 
- | OH_WIFI_STANDARD_11AC = 5  | 802.11ac WIFI标准。 
- 
- | OH_WIFI_STANDARD_11AX = 6  | 802.11ax WIFI标准。 
- 
- | OH_WIFI_STANDARD_11AD = 7  | 802.11ad WIFI标准。 
-  
- 
- 
-  
-[]()[]()
 #### [h2]OH_WifiCategory
 
 ```c
@@ -261,7 +263,7 @@ enum OH_WifiCategory
  
 描述
  
-WIFI类别枚举。
+Wi-Fi类别。
  
 起始版本： 24
   
@@ -271,27 +273,27 @@ WIFI类别枚举。
   
  | OH_WIFI_CATEGORY_DEFAULT = 1  | 默认类别。 
  
- | OH_WIFI_CATEGORY_WIFI6 = 2  | WIFI6类别。 
+ | OH_WIFI_CATEGORY_WIFI6 = 2  | Wi-Fi6类别。 
  
- | OH_WIFI_CATEGORY_WIFI6_PLUS = 3  | WIFI6+类别。 
+ | OH_WIFI_CATEGORY_WIFI6_PLUS = 3  | Wi-Fi6+类别。 
  
- | OH_WIFI_CATEGORY_WIFI7 = 4  | WIFI7类别。 
+ | OH_WIFI_CATEGORY_WIFI7 = 4  | Wi-Fi7类别。 
  
- | OH_WIFI_CATEGORY_WIFI7_PLUS = 5  | WIFI7+类别。 
+ | OH_WIFI_CATEGORY_WIFI7_PLUS = 5  | Wi-Fi7+类别。 
   
  
  
   
 []()[]()
-#### [h2]OH_WifiLinkType
+#### [h2]OH_WifiStandard
 
 ```c
-enum OH_WifiLinkType
+enum OH_WifiStandard
 ```
  
 描述
  
-WIFI7连接类型。
+Wi-Fi标准。
  
 起始版本： 24
   
@@ -299,99 +301,21 @@ WIFI7连接类型。
 
  | 枚举项  | 描述 
   
- | OH_WIFI_LINK_DISCONNECT = -1  | 未连接。 
+ | OH_WIFI_STANDARD_UNDEFINED = 0  | 无效的Wi-Fi标准。 
  
- | OH_WIFI_LINK_DEFAULT_LINK = 0  | 默认连接。 
+ | OH_WIFI_STANDARD_11A = 1  | 802.11a Wi-Fi标准。 
  
- | OH_WIFI_LINK_WIFI7_SINGLE_LINK = 1  | WIFI7单链连接。 
+ | OH_WIFI_STANDARD_11B = 2  | 802.11b Wi-Fi标准。 
  
- | OH_WIFI_LINK_WIFI7_MLSR = 2  | WIFI7 MLSR（Multi-Link Single Radio，多链路单射频）。 
+ | OH_WIFI_STANDARD_11G = 3  | 802.11g Wi-Fi标准。 
  
- | OH_WIFI_LINK_WIFI7_EMLSR = 3  | WIFI7 EMLSR（Enhanced Multi-Link Single Radio，增强型多链路单射频）。 
+ | OH_WIFI_STANDARD_11N = 4  | 802.11n Wi-Fi标准。 
  
- | OH_WIFI_LINK_WIFI7_STR = 4  | WIFI7 STR（Simultaneous Transmit and Receive，同时发送与接收）。 
+ | OH_WIFI_STANDARD_11AC = 5  | 802.11ac Wi-Fi标准。 
  
- | OH_WIFI_LINK_WIFI7_LEGACY = 5  | WIFI7 传统模式。 
-  
+ | OH_WIFI_STANDARD_11AX = 6  | 802.11ax Wi-Fi标准。 
  
- 
-  
-[]()[]()
-#### 结构体说明
-
-  
-[]()[]()
-#### [h2]OH_WifiLinkedInfo
-
-```c
-struct OH_WifiLinkedInfo
-```
- 
-描述
- 
-提供WLAN连接的相关信息。可以获取当前设备已连接的WIFI热点的信息。
- 
-起始版本： 24
-  
-
-
- | 名称  | 类型  | 只读  | 可选  | 说明 
-  
- | ssid  | char[]  | 否  | 否  | 
-热点的SSID（Service Set Identifier，服务集标识符），用于获取当前设备已连接的WIFI热点的公开名称（即无线网络的名称），编码格式为UTF-8。
- 
-长度 WIFI_MAX_SSID_LEN = 33。
-  
- 
- | bssid  | char[]  | 否  | 否  | 
-热点的BSSID（Basic Service Set Identifier，基本服务集标识符）即无线网络的MAC地址。如果应用已请求 ohos.permission.GET_WIFI_PEERS_MAC 权限，则返回的bssid为真实BSSID地址；否则为随机设备地址。
- 
-格式："AA:BB:CC:DD:EE:FF"
- 
-最大长度 WIFI_MAC_LEN = 18。
-  
- 
- | rssi  | int32_t  | 否  | 否  | 热点的信号强度(dBm)。RSSI（Received Signal Strength Indicator，接收信号强度指示）。 
- 
- | band  | int32_t  | 否  | 否  | WLAN接入点的频段，1表示2.4GHz；2表示5GHz。 
- 
- | linkSpeed  | int32_t  | 否  | 否  | WLAN接入点的上行速度单位Mbps。 
- 
- | rxLinkSpeed  | int32_t  | 否  | 否  | WLAN接入点的下行速度单位Mbps。 
- 
- | maxSupportedTxLinkSpeed  | int32_t  | 否  | 否  | 当前支持的最大上行速率单位Mbps。 
- 
- | maxSupportedRxLinkSpeed  | int32_t  | 否  | 否  | 当前支持的最大下行速率单位Mbps。 
- 
- | frequency  | int32_t  | 否  | 否  | WLAN接入点的频率，单位MHz。 
- 
- | isHidden  | bool  | 否  | 否  | WLAN接入点是否是隐藏网络，true表示是隐藏网络，false表示不是隐藏网络。 
- 
- | isRestricted  | bool  | 否  | 否  | WLAN接入点是否限制数据量，true表示限制，false表示不限制。 
- 
- | macType  | int32_t  | 否  | 否  | MAC地址类型。0 - 随机MAC地址，1 - 设备MAC地址。 
- 
- | macAddress  | char[]  | 否  | 否  | 
-设备的MAC地址。当macType为1时需要申请ohos.permission.GET_WIFI_LOCAL_MAC权限。
- 
-格式："AA:BB:CC:DD:EE:FF"
- 
-长度 WIFI_MAC_LEN = 18。
-  
- 
- | ipAddress  | uint32_t  | 否  | 否  | WLAN连接的IP地址。 
- 
- | connState  | [OH_WifiConnState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#oh_wificonnstate)  | 否  | 否  | WLAN连接状态。详情见OH_WifiConnState。 
- 
- | channelWidth  | [OH_WifiChannelWidth](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#oh_wifichannelwidth)  | 否  | 否  | 当前连接热点的信道带宽。详情见OH_WifiChannelWidth。 
- 
- | wifiStandard  | [OH_WifiStandard](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#oh_wifistandard)  | 否  | 否  | 当前连接热点的WIFI标准。详情见OH_WifiStandard。 
- 
- | supportedWifiCategory  | [OH_WifiCategory](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#oh_wificategory)  | 否  | 否  | 热点支持的最高WIFI级别。详情见OH_WifiCategory。 
- 
- | isHiLinkNetwork  | bool  | 否  | 否  | 热点是否支持hilink，true表示支持，false表示不支持。 
- 
- | wifiLinkType  | [OH_WifiLinkType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#oh_wifilinktype)  | 否  | 是  | WIFI7连接类型。详情见OH_WifiLinkType。 
+ | OH_WIFI_STANDARD_11AD = 7  | 802.11ad Wi-Fi标准。 
   
  
  
@@ -409,7 +333,7 @@ Wifi_ResultCode OH_Wifi_IsWifiEnabled(bool *enabled)
  
 描述
  
-查询WIFI开关是否开启。
+查询Wi-Fi开关是否开启。
  
 起始版本： 13
  
@@ -420,9 +344,9 @@ Wifi_ResultCode OH_Wifi_IsWifiEnabled(bool *enabled)
  | 参数项  | 描述 
   
  | bool *enabled  | 
-- bool类型的指针，用于接收WIFI开关状态值。
+- bool类型的指针，用于接收Wi-Fi开关状态值。
  
- 等于true表示WIFI开关开启，false表示WIFI开关关闭。
+ 等于true表示Wi-Fi开关开启，false表示Wi-Fi开关关闭。
  
  需要传入非空指针，否则会返回错误。
   
@@ -438,11 +362,11 @@ Wifi_ResultCode OH_Wifi_IsWifiEnabled(bool *enabled)
  | [Wifi_ResultCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode)  | 
 返回操作结果，详细定义参见[Wifi_ResultCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode)。
  
-[WIFI_SUCCESS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode)查询WIFI开关状态成功。
+ [WIFI_SUCCESS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 查询Wi-Fi开关状态成功。
  
-[WIFI_INVALID_PARAM](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode)入参为空指针。
+ [WIFI_INVALID_PARAM](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 入参为空指针。
  
-[WIFI_OPERATION_FAILED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 服务内部执行错误。
+ [WIFI_OPERATION_FAILED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 服务内部执行错误。
   
   
  
@@ -494,7 +418,7 @@ Wifi_ResultCode OH_Wifi_GetDeviceMacAddress(char *macAddr, unsigned int *macAddr
  
  [WIFI_OPERATION_FAILED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 内部执行失败。
  
- [WIFI_STA_DISABLED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) WIFI STA模式未启用。
+ [WIFI_STA_DISABLED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) Wi-Fi STA模式未启用。
   
   
  
@@ -509,9 +433,9 @@ Wifi_ResultCode OH_Wifi_GetLinkedInfo(OH_WifiLinkedInfo *info)
  
 描述
  
-该接口用于获取WIFI连接信息。
+该接口用于获取Wi-Fi连接信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/BZlQwkDyRoKAFDksGDBdTQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/D2yRaLcNRBaOfbxA9HS7wg/note_3.0-zh-cn.png) 
  
 
 - 当macType是1（设备MAC地址），获取macAddress还需申请ohos.permission.GET_WIFI_LOCAL_MAC权限（API version 8-15仅面向系统应用开放。从API version 16开始，在PC/2in1设备上面向普通应用开放，在其余设备上仍仅面向系统应用开放），无该权限时，macAddress返回为空。
@@ -531,7 +455,7 @@ Wifi_ResultCode OH_Wifi_GetLinkedInfo(OH_WifiLinkedInfo *info)
 
  | 参数项  | 描述 
   
- | [OH_WifiLinkedInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#oh_wifilinkedinfo) *info  | OH_WifiLinkedInfo类型的结构体。 
+ | [OH_WifiLinkedInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-wifi-oh-wifilinkedinfo) *info  | Wi-Fi连接信息结构体。 
   
  
  
@@ -544,14 +468,14 @@ Wifi_ResultCode OH_Wifi_GetLinkedInfo(OH_WifiLinkedInfo *info)
  | [Wifi_ResultCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode)  | 
 返回操作结果，详细定义参见[Wifi_ResultCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode)。
  
- [WIFI_SUCCESS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 成功获取WIFI连接信息。
+ [WIFI_SUCCESS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 成功获取Wi-Fi连接信息。
  
  [WIFI_PERMISSION_DENIED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 权限拒绝。
  
- [WIFI_NOT_SUPPORTED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 不支持获取连接信息。
+ [WIFI_NOT_SUPPORTED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 不支持该能力。
  
  [WIFI_INVALID_PARAM](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 输入参数info是空指针。
  
  [WIFI_OPERATION_FAILED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) 内部执行失败。
  
- [WIFI_STA_DISABLED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) WIFI STA模式未启用。
+ [WIFI_STA_DISABLED](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-wifi-h#wifi_resultcode) Wi-Fi STA模式未启用。

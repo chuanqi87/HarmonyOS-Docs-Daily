@@ -21,7 +21,7 @@
      
 图1 华为账号一键登录（用户首次登录应用）获取华为账号风险等级流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RHUaVO58Qb6T17qZ-8hteg/zh-cn_image_0000002821757769.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/am8Be4A9TjKolJxaErSSvA/zh-cn_image_0000002834385947.png)
      
       
 -        
@@ -69,31 +69,9 @@
       
       
 -        
-应用在使用获取风险等级能力之前，需要完成对应的scope权限申请。
+应用在使用获取风险等级能力之前，需要完成“获取用户风险等级”权限申请，请参考[申请账号权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-config-permissions)完成权限申请。
        
-scope权限申请审批未完成或未通过，将报错[1001502014 应用未申请scopes或permissions权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-faq-2)。当前可通过发送邮件至[accountkit@huawei.com](mailto:accountkit@huawei.com)进行申请。
-       
-请提供如下信息进行申请，我们会在1-2个工作日内回复申请结果，请您留意邮箱消息。
-       
-邮件主题：【获取风险等级】权限申请
-       
-邮件正文：（请在正文中描述下具体希望申请的权限）
-       
-企业名称：***
-       
-应用名称：***
-       
-应用包名：com.***.***
-       
-APP ID：1****12
-       
-Client ID：1****14
-       
-背景介绍：（请提供应用简单介绍，便于快速了解）
-       
-使用场景：（请提供相关使用场景的文字描述、交互流程图或参考交互视频等，可提供类似应用的使用场景进行说明）
-       
-使用该权限的必要性：（请提供应用需要该权限和信息的必要性）
+若权限申请审批未完成或未通过，将报错[1001502014 应用未申请scopes或permissions权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-faq-2)。
       
      
     
@@ -157,7 +135,7 @@ Access Token过期处理
        
 由于Access Token的有效期仅为60分钟，当Access Token失效或者即将失效时（可通过[REST API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-getuserrisklevel#错误码)判断），可以使用Refresh Token（有效期180天）通过[刷新用户级凭证接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-refresh-token#接口原型)向华为账号服务器请求获取新的Access Token。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/6Kt73EjwQXWwiObNfaN2Bw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/0X_dCgsnTNqixi-UUv09Uw/note_3.0-zh-cn.png)         
          
           
 -            

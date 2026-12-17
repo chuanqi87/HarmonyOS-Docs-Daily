@@ -6,7 +6,7 @@
 
 当开发者开始开发一个应用/元服务时，首先需要根据工程创建向导，创建一个新的工程。工具会自动生成对应的代码和资源模板。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/VggCpR6KTxiDpzQaV5rOOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/TWfcGR9oSgedzMTPByJaXg/note_3.0-zh-cn.png) 
 
 在运行DevEco Studio工程时，建议每一个运行窗口有2GB以上的可用内存空间。
  
@@ -23,7 +23,7 @@
 - 如果已经打开了工程，可以在菜单栏选择新建 > 工程。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/mGAgrt18TJmc4nn3w9PiWQ/zh-cn_image_0000002791841292.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/uY5N1wuFSFyeaUv0u8kP-w/zh-cn_image_0000002798751200.png)
  
 
 - 根据工程创建向导，在应用下所需的Ability工程模板，填写工程的基本信息。
@@ -31,7 +31,7 @@
 - 工程名：工程的名称，可以自定义，由大小写字母、数字和下划线组成，必须由大小写字母开头，长度为1~200个字符。
 
 - 包名：标识应用的包名，用于标识应用的唯一性。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ITE5BmSmSDax1xXvLuWYUg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pgaZzqh4RCi_Iz934naKXg/note_3.0-zh-cn.png) 
 
 应用包名要求：
  
@@ -57,7 +57,7 @@
 - 设备类型：该工程模板支持的设备类型。设备类型说明请参考[deviceTypes标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#devicetypes标签)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/l2IohrytRcWhDXkCYrMBrw/zh-cn_image_0000002791844076.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/mpV4D3ZGTfyAJc5MbX69BA/zh-cn_image_0000002827191123.png)
  
 
 - 单击确认，工具会自动生成示例代码和相关资源。
@@ -68,12 +68,12 @@
 #### 创建元服务工程
 
 
-- 若首次打开DevEco Studio，请选择新建工程。若已经打开了一个工程，请在菜单栏选择新建 > 工程。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/2JOIjuB7S9y4S9HTguZ8iw/zh-cn_image_0000002820721233.png)
+- 若首次打开DevEco Studio，请选择新建工程。若已经打开了一个工程，请在菜单栏选择新建 > 工程。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/h3PxHKE8RoS-TRNhXZKfxQ/zh-cn_image_0000002827031167.png)
 
 - 在元服务下选择所需的模板。
 选择华为账号后点击登录，登录华为开发者账号进行开发，或选择访客模式后点击确认。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/aYi0oIesTqmpvhZlmy7aPg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/zh2RX2SrQFWlKOeCya84Qw/note_3.0-zh-cn.png) 
 
 访客模式无需登录华为账号。
  
@@ -81,13 +81,13 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/y2R6M7FaSA-CZ9u1SQuuMw/zh-cn_image_0000002792001264.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/OvEBeSDIS3KUSPDVPMi42A/zh-cn_image_0000002827191121.png)
  
 
-- 若您DevEco Studio中登录的华为账号尚未进行实名制认证，请点击实名认证进行认证。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/C6cGkzqiTGqm0hzH5yD1Kw/zh-cn_image_0000002820724723.png)
+- 若您DevEco Studio中登录的华为账号尚未进行实名制认证，请点击实名认证进行认证。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/-kLSDU9oRzuFdnE3XpMwZA/zh-cn_image_0000002798751198.png)
 
 - 选择登录华为账号下已经在AppGallery中注册的应用ID。如您未在AppGallery中注册元服务应用，或者需要使用新应用ID时，请点击注册应用ID进行注册。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/tYCRtW47Qs2iF2QspioEsg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/E_PUVogWSeu4i_LhLi4QmA/note_3.0-zh-cn.png) 
 
 仅元服务应用的应用ID在界面展示。
  
@@ -95,7 +95,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/-LJnjKffRO-VONL1V-oRxQ/zh-cn_image_0000002820681229.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/OF3RaiG-SOKxvyWnIjCsjg/zh-cn_image_0000002798751196.png)
  
 
 - 点击注册应用ID，在弹窗中填写元服务的基本信息后，点击确认。
@@ -109,10 +109,10 @@
 - 应用分类：应用和游戏。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/BYK_kkY3RPOaZLQjjOs8EA/zh-cn_image_0000002820681227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/IulgEnTIQL6ldv2VNgKUVA/zh-cn_image_0000002827191125.png)
  
 
 - 完成注册后，返回DevEco Studio界面刷新，选择所需的应用ID。填写工程名，其他参数保持默认设置即可。点击确认，工具会自动生成示例代码和相关资源，等待工程创建完成。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-W6Ve0lAR-GwTnSdAItk8w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/VKwdC6RZSrG8J3VuMejdvQ/note_3.0-zh-cn.png) 
 
 元服务的包名自动生成，采用固定前缀和应用ID组合方式命名（com.atomicservice.应用ID），开发者无法手动修改。

@@ -41,4 +41,4 @@ ohpm-repo remove_instance
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ySEyazIGR5SiBbeP2raI7A/zh-cn_image_0000002779405138.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/4aXZc_-1TlmzyUob8dxZdg/zh-cn_image_0000002793023542.png)

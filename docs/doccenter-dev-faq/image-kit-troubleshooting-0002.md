@@ -7,9 +7,7 @@
 []()[]()
 #### 问题现象
 
-应用侧保存分辨率40320x25200大图到系统相册无法正常加载，且无法正常使用图片解码，如下图所示。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/iDOAhEZ3S9qtB_fxiPk-Yg/zh-cn_image_0000002789316857.png)
+应用侧保存分辨率40320x25200大图到系统相册无法正常加载，且无法正常使用图片解码。
  
  
 []()[]()
@@ -52,11 +50,11 @@ async createPixel() {
  
 如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/yFXl5XlVT3iZiFMyizkPcQ/zh-cn_image_0000002759918096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/cmcm3XsdRGut6vkUhRhnLQ/zh-cn_image_0000002806952310.png)
  
 可以看到使用超大图解码后，Heap存在明显上涨且长时间无回落。查询日志相关信息，通过日志发现尽管图片解码实例创建成功，但后续创建PixelMap以后的程序并未顺利执行，日志打印如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/7OPdo9UBTLebH7qsNjsUqA/zh-cn_image_0000002759918110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/alH9zgmwRmOyuQ8htO1yUQ/zh-cn_image_0000002806952520.png)
  
  
 []()[]()
@@ -70,6 +68,6 @@ async createPixel() {
 
 HarmonyOS的图片解码对图片分辨率及文件占用的空间有限制，单张图片的文件占用空间大小不能超过2G，单个应用运行内存占用达到4G会触发整机性能问题。建议在图片解码前将图片压缩到指定大小，既可展示图片，又可以保证系统的稳定运行。正常日志打印效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/f_Lgm9EARl6lna0WDSE8dA/zh-cn_image_0000002789316945.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/zjonXBWHQ4WzFdn9Df9qVg/zh-cn_image_0000002835392247.png)
  
 针对大图加载、图片编辑及长图预览场景，参考[图片区域解码与下采样指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-region-and-downsampling)和[图片解码内存优化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-allocator-type)。

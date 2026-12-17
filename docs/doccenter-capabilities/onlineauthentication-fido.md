@@ -61,7 +61,7 @@ FIDO服务会将匿名化的指纹ID和面容ID等个人信息返回至应用，
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/gQ3TSn43RoKglIbzroSbSg/zh-cn_image_0000002793037374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/dz_oZtQTQqeuhdlRO3xlSQ/zh-cn_image_0000002834385473.png)
      
 注册流程说明：
      
@@ -428,6 +428,6 @@ private async deRegister(deRegMessage: string) {
     console.error(`Failed to call processUAFOperation. Code is ${err.code}, message is ${err.message}`);
     // 业务根据错误码判断异常类型，进行相应处理
   }
-  // 发送认证响应报文至FIDO服务端进行验证并返回认证结果
+  // 发送注销响应报文至FIDO服务端进行验证并返回注销结果
 }
 ```

@@ -35,19 +35,19 @@
 - 
 本文展示的[正反例代码](https://gitcode.com/harmonyos_samples/BestPracticeSnippets/tree/master/ComponentReuse)分别位于positive和negative模块中，检测时需选择相应模块。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/0bwrVJ8FTJ64wd9ugjbG3A/zh-cn_image_0000002793036190.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/vevWKbCuSJ2pOvqI50FERg/zh-cn_image_0000002806144532.png)
   
 
 - 
 点击工具“手动性能页面滑动体检”，按照提示进行检测操作。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/1wRxs2y7THqQsxu24z5Zbg/zh-cn_image_0000002792876222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ZKezGMbXR2u_8quuPg3ymQ/zh-cn_image_0000002834384291.png)
   
 
 - 
 通过分析检测结果，结合滑动过程中列表卡片的创建次数，可以分析出当前列表的组件未使用复用或者复用未生效。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/yxz0WUsJSiOj2eA3k3SPiw/zh-cn_image_0000002821836127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/tqAwGhQCQm-WuzO-XeGIWg/zh-cn_image_0000002805984600.png)
   
 
  
@@ -63,7 +63,7 @@
   
 ListItem的根组件只有一个，且根组件整体结构组成不变。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/8bWDhuN2QgK0a6jaXBxY-w/zh-cn_image_0000002821756127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/eRV5W1l2QC6eCOkSpTAfTw/zh-cn_image_0000002834464287.png)
   
 例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部的文本，中部的图片以及底部的发布时间。
   
@@ -123,7 +123,7 @@ struct NewsContent {
   
   ①"总-分式"子组件可变结构：ListItem的根组件只有一个，且根组件整体结构组成不变，局部子组件进行替换。
   
-  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/XoqSgOs-RQKRHcFtG1lDZA/zh-cn_image_0000002793036192.png)
+  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Rcm6X7-pQq-tZ4RND50Zxg/zh-cn_image_0000002806144534.png)
   
   如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部文本、底部发布时间，根据展示类型不同，中部可展示单张图片、三张图片或视频。
   
@@ -189,7 +189,7 @@ struct NewsContent {
   
   ②分类组合式结构：ListItem的根组件有多种类型，不同类型的根组件布局组成不同。
   
-  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/ByJXvjRQSEStKcrqHlVhIw/zh-cn_image_0000002792876224.png)
+  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/mFhtU1uQRIiKNVmzKbIGLw/zh-cn_image_0000002834384293.png)
   
   例如以下示例中，新闻列表的内容列表页，根据展示类型的不同，可分别展示包含单张图片、三张图片、视频的内容NewsContent。
   
@@ -262,7 +262,7 @@ struct VideoNewsContent {
   
 ListItem没有根组件，通过不同子组件相互组合，形成多种布局形态。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/LdDz53xkQTCTehYqr6tlow/zh-cn_image_0000002821836129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/8Zw2-lX1S0GScp_mKHLg5Q/zh-cn_image_0000002805984602.png)
   
 例如以下示例中，ListItem列表项根据type的不同，其子组件包含了顶部文本元素、底部的文本元素，根据展示类型的不同，中间可分别展示单张图片、三张图片、视频。
   
@@ -358,7 +358,7 @@ struct MiddleVideoView {
 - 
 场景一：父组件未使用复用，子组件使用复用
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/EIBAiCeYRh6uE-DslUA1Fw/zh-cn_image_0000002821756129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DgYntyCkQE-OTHLxZykSxw/zh-cn_image_0000002834464289.png)
   
 例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部的文本，中部的图片以及底部的发布时间。
   
@@ -413,7 +413,7 @@ struct NewsContent {
 - 
 场景二：复用嵌套
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/evFDp5OzTCiOQLjKLTY9ww/zh-cn_image_0000002793036194.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/NW_svOZzQkWS4Bfug7C12A/zh-cn_image_0000002806144536.png)
   
 例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部的文本，中部的图片以及底部的发布时间。
   
@@ -480,7 +480,7 @@ struct MiddleSingleImageView {
 - 
 场景三：reuseId分类过粗
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/4Vj_T-ChS6-J-souN-Ahjw/zh-cn_image_0000002792876226.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ysSEIMyISHma_AGelK_CfA/zh-cn_image_0000002834384295.png)
   
 如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部文本、底部发布时间，根据展示类型不同，中部可展示单张图片、三张图片或视频。
   
@@ -545,7 +545,7 @@ List() {
 
 下图中简单示意了常见的列表效果，显示区域中有三种不同类型的列表项，真实场景中还会有更多类型的列表项，复杂场景可能会多达几十种，此时如果严格按照列表项类型分类，会造成分类过细，滑动时不断有新的类型元素进入可视区，创建新的类型列表项，此时就容易发生滑动卡顿。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/vl-ctjPsSpK9Lo-EXXmFbQ/zh-cn_image_0000002821836131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/03MMon4ERBuHzSKPRwyDDA/zh-cn_image_0000002805984604.png)
  
 例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含多种子组件：顶部文本、底部发布时间，根据展示类型不同，中部可展示文本、单张图片、三张图片、视频等。
  
@@ -675,11 +675,11 @@ struct MiddleTextView {
  
 典型Trace分析
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/2Dt-pOEsSlmAB-9HzFnkZw/zh-cn_image_0000002821756131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/PPNYzP0ERQuXEnvunTZbEA/zh-cn_image_0000002834464291.png)
  
 上述案例中，BuildRecycle是典型的复用成功回调，此处执行耗时过长造成了应用丢帧，虽然当前操作在帧间，但是长耗时仍然会影响下一帧的执行。通过耗时函数检测，可以定位到具体的耗时方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/4yoRdGG-S6qnIt5adfN8fA/zh-cn_image_0000002793036196.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/43r0ve_MQFy5lxZQ4mikMw/zh-cn_image_0000002806144538.png)
  
 这个场景下识别到Index文件中有stringify耗时长，此时可迅速定位到问题点，通过逻辑优化或者异步方案进行优化。
  
@@ -691,7 +691,7 @@ struct MiddleTextView {
 []()[]()
 #### [h2]复用过程刷新耗时长
 
-复用过程的更新与状态管理的标准更新一致，可参考文档：[状态管理最佳实践](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-status-management)。
+复用过程的更新与状态管理的标准更新一致，可参考文档：[学习UI范式状态管理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management)。
  
   
 []()[]()

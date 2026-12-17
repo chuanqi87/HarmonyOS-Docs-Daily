@@ -42,12 +42,12 @@
 #### 操作步骤
 
 
-- 在编辑器右侧点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/0ETgeQCJTVSjq71UEULcQA/zh-cn_image_0000002820681017.png)图标打开设备文件浏览器。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/LXDFK1NlSl6NwBONbnBXAQ/zh-cn_image_0000002820721025.png)
+- 在编辑器右侧点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/pUvyFRwtRUWbh3iPf4UA3A/zh-cn_image_0000002827031245.png)图标打开设备文件浏览器。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/WacVj4hqTBOyWJR5DNFrlQ/zh-cn_image_0000002798751270.png)
  
 
 - 从下拉列表中选择设备（设备需已连接）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/MHOF9tulRdqIM9PCkNNRmg/zh-cn_image_0000002820681019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/agFiJIIBR0iNs-UpIalHng/zh-cn_image_0000002827191197.png)
  
 
 - 选择设备后，显示文件/文件夹列表，可进行以下操作：
@@ -57,12 +57,12 @@
 - 右键单击下载将选定的文件或目录下载到本地，右键单击上传将本地文件上传到设备指定目录。
 
 - 在搜索框中输入关键字，可以对目录和文件进行搜索。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Gl6OJubfTPq3Jxz_mAibGg/zh-cn_image_0000002792001060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/gfQt5_U8TcimAic3OwWyHQ/zh-cn_image_0000002827031247.png)
  
 
 - 双击某个文件可在DevEco Studio中将其打开。打开文件会默认下载文件到临时目录，关闭文件后，临时文件将被删除。
 
-- 如果通过命令行方式上传文件到设备后，需要右键对应文件夹，选择刷新后（或点击顶部![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/mYLGASkYQcuyTzXm-FlJMg/zh-cn_image_0000002820721023.png)刷新按钮）才可以在设备文件浏览器窗口中显示该文件。
+- 如果通过命令行方式上传文件到设备后，需要右键对应文件夹，选择刷新后（或点击顶部![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/1iW5IdDMRWamrSsqs-J11Q/zh-cn_image_0000002798751272.png)刷新按钮）才可以在设备文件浏览器窗口中显示该文件。
 
  
 
@@ -73,7 +73,7 @@
 
 普通文件视图将按照设备的真实物理路径显示当前设备上的文件结构。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/4t153HP5TIOKagruzP5Wmw/zh-cn_image_0000002791841082.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/iS1I0JnLSNugWP19Q2xrDA/zh-cn_image_0000002798591356.png)
  
  
 []()[]()
@@ -82,13 +82,13 @@
 用户的桌面、文档、下载等公共目录位于/storage/media/100/local/files/Docs路径下，支持删除、上传、下载操作。
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/AOFW-KW7Q5SXhXw3X7vqqg/zh-cn_image_0000002792001056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/5l-CpIDzTiudOjj_-mVs2w/zh-cn_image_0000002798591358.png)
  
 []()[]()
 #### 应用沙箱视图
 
-连接真机设备，将调试应用推送到设备上并运行。点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/exn2SKUNRParOpF0sd1zOQ/zh-cn_image_0000002791841086.png)显示调试签名应用列表。
+连接真机设备，将调试应用推送到设备上并运行。点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/AqxMf-H3Q2uhBycHvpuV4A/zh-cn_image_0000002798591354.png)显示调试签名应用列表。
  
 应用沙箱视图将按照应用的沙箱文件路径显示应用的沙箱文件结构，支持文件的新建、删除、上传、下载等操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/nOvwBwQGSLyioYDhvHjrpw/zh-cn_image_0000002791841084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Km_Uy28yRrOuZsdEekphug/zh-cn_image_0000002827031243.png)

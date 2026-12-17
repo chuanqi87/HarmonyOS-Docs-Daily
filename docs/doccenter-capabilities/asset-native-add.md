@@ -7,11 +7,11 @@
      []()[]()     
 #### 接口介绍
      
-开发者可以查阅API文档，获取关键资产新增接口的详细说明：[OH_Asset_Add](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-asset-api-h#oh_asset_add)。
+开发者可以查阅API文档，获取关键资产新增接口的详细说明：[OH_Asset_Add()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-asset-api-h#oh_asset_add)。
      
 在新增关键资产时，关键资产属性的内容参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/aU8tObvgRheVVnRna22Tvw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/LnMBueX4TEa5QRL-tURpAw/caution_3.0-zh-cn.png)       
        
 下表中“ASSET_TAG_ALIAS”和名称包含“ASSET_TAG_DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
       

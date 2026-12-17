@@ -10,7 +10,7 @@
     
 下面以常见的游戏手柄为例，说明其按键及操纵杆的常见映射关系：按键通常被映射为离散的键值（方向键有时也可映射为轴值），操纵杆则映射为连续的轴值。[KeyCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-keycode#keycode)针对游戏手柄提供了可支持的键值，[AxisModel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-appendix-enums#axismodel15)则提供了可支持的轴值。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/atMrzoUpT8a21yO-wq1ojg/zh-cn_image_0000002793036800.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/amJrzM21Qx-TcVdXg-SpfQ/zh-cn_image_0000002806145146.png)
     
      []()[]()     
 #### 处理按键输入
@@ -59,7 +59,7 @@ struct CommonKey {
      
 手柄的方向键输入在触发按键事件时也会带来默认的走焦效果。当开发者仅需利用方向键进行游戏内操作（如控制角色移动、旋转视角等）时，这种默认的走焦行为可能会干扰正常操作。使用焦点组可以解决这一问题。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/zmDBtoOhRGKH8E0Qb6xNUw/zh-cn_image_0000002792876832.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/qmRRA-emR62xLmtMT_JmAg/zh-cn_image_0000002834384903.png)
      
 如图所示，在没有焦点组的情况下，方向键操作会使焦点在组件A、B、C之间自由移动。当使用焦点组容器将特定组件包裹起来时，就可以在该容器内部独立控制焦点行为。通过[focusScopeId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-focus#focusscopeid14)可以设置焦点组，并通过设置arrowStepOut参数为false来限制方向键走焦行为，以下示例展示了如何实现这一逻辑：
      
@@ -198,7 +198,7 @@ struct GamepadSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/5BgDxe_YQAWP8BFF2J1d6w/zh-cn_image_0000002821836737.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/DAVnOVLfTY6ryk9nWBOVwg/zh-cn_image_0000002805985210.gif)
      
 运行示例，分别使用游戏手柄进行以下操作：
      

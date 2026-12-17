@@ -6,7 +6,7 @@
     
 提供XComponent节点XComponentNode，表示组件树中的[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)组件，用于[EGL](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/egl)/[OpenGL ES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/opengles)渲染和媒体数据写入，并支持动态修改节点渲染类型，适用于需要在ArkUI组件树中嵌入Native自渲染内容的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/zwz3AZjkT-icDtM6a3Gp7w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/FTGVpy-BRaql5VN2H0NjkQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -47,7 +47,7 @@ constructor(uiContext: UIContext, options: RenderOptions, id: string, type: XCom
      
 XComponentNode的构造函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/VahDcN0wT8agD102LwB42A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/SIwcFsYRQ1WIOkmEMdmSUQ/note_3.0-zh-cn.png)       
        
 从API version 11开始支持，从API version 12开始废弃，建议使用[createNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#createnodexcomponent12)替代。
       
@@ -73,7 +73,7 @@ XComponentNode的构造函数。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/u_S45UvTTt-V2ouLoBJ1-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/trU8mbpsSju0MSU01COTKA/note_3.0-zh-cn.png)       
        
 需要显式指定[RenderOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#renderoptions)中的selfIdealSize，否则XComponentNode内容大小为空，不显示任何内容。
       
@@ -87,7 +87,7 @@ onCreate(event?: Object): void
      
 XComponentNode加载完成时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/tfYmrOlBTzySVueM4OPPTA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/x1slc5UgSDSREVcymgyQlg/note_3.0-zh-cn.png)       
        
 从API version 11开始支持，从API version 12开始废弃，建议使用[onLoad](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#onload)替代。
       
@@ -113,7 +113,7 @@ onDestroy(): void
      
 XComponentNode销毁时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/9bOCfnNWSrK5KL-ygkkJJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/a4YKoOIBQz22tz1KbXjgbg/note_3.0-zh-cn.png)       
        
 从API version 11开始支持，从API version 12开始废弃，建议使用[onDestroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#ondestroy)替代。
       
@@ -129,7 +129,7 @@ changeRenderType(type: NodeRenderType): boolean
      
 动态修改XComponentNode的渲染类型。可在运行时动态切换渲染策略，适用于根据内容渲染需求选择不同渲染类型的场景。例如，当需要在组件上进行EGL/OpenGL ES直接绘制时可使用DISPLAY类型；当需要将渲染内容作为纹理参与合成（如实现半透明叠加效果或离屏渲染）时可切换为TEXTURE类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/f0Ko5JYUSXeRdG5uL7XeUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/yjMvfeBfRxmCq0dnC3bF8Q/note_3.0-zh-cn.png)       
        
 从API version 11开始支持，从API version 12开始废弃，建议使用[appendChild](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#appendchild12)替代。
       
@@ -216,4 +216,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/7f3dKiCuSrWkTLS04jzvkw/zh-cn_image_0000002821838573.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/leXl3qiYT5CPdc284lTmBg/zh-cn_image_0000002834466753.jpg)

@@ -6,7 +6,7 @@
 
 DevEco Studio支持多种品类的应用/元服务开发，预置丰富的工程模板，可以根据工程向导轻松创建适应于各类设备的工程，并自动生成对应的代码和资源模板。同时，DevEco Studio还提供了多种编程语言供开发者进行应用/元服务开发，包括ArkTS、JS和C/C++。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-k5vmLwNT5CAxk6xgiF7gg/zh-cn_image_0000002808886157.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/PxcSrGNTSsujntkfVW93oA/zh-cn_image_0000002793022606.png)
  
 
  
@@ -46,6 +46,14 @@ Native C++
 [Lite]Empty Ability
    | 
 用于Lite Wearable设备的模板，展示了基础的Hello World功能。可基于此模板，修改设备类型及RuntimeOS，进行小型嵌入式设备开发。
+  
+ 
+ | 
+[Lite]Native C++
+   | 
+26.0.1版本新增。
+ 
+用于Lite Wearable设备的模板，展示了基础的Hello World功能。可基于此模板，修改设备类型，进行小型嵌入式SO应用开发。
   
  
  | 

@@ -187,7 +187,7 @@
         
           | avgGForce          | number          | 是          | 平均G-Force。        
         
-          | avgTurnFreq          | number          | 是          | 平均转弯频率。单位：bpm        
+          | avgTurnFreq          | number          | 是          | 平均转弯频率。单位：次/分钟        
         
           | carving          | number          | 否          | 卡宾次数。        
         
@@ -247,7 +247,7 @@
         
           | totalAltitude          | number          | 是          | 累计爬升。单位：m        
         
-          | totalAvgTurnFreq          | number          | 是          | 总平均转弯频率。单位：bpm        
+          | totalAvgTurnFreq          | number          | 是          | 总平均转弯频率。单位：次/分钟        
         
           | totalDescend          | number          | 是          | 累计下降。单位：m        
         
@@ -295,7 +295,7 @@
         
           | averageSpeed          | number          | 是          | 平均速度。单位：m/s        
         
-          | avgTurnFreq          | number          | 是          | 平均转弯频率。单位：bpm        
+          | avgTurnFreq          | number          | 是          | 平均转弯频率。单位：次/分钟        
         
           | carving          | number          | 否          | 卡宾次数。        
         
@@ -343,7 +343,7 @@
         
           | steeringRatio          | number          | 否          | 走刃占比。        
         
-          | totalAvgTurnFreq          | number          | 是          | 总平均转弯频率。单位：bpm        
+          | totalAvgTurnFreq          | number          | 是          | 总平均转弯频率。单位：次/分钟        
         
           | totalDescend          | number          | 是          | 累计下降。单位：m        
         
@@ -425,7 +425,7 @@
         
           | totalDescend          | number          | 是          | 累计下降。单位：m        
         
-          | totalRise          | number          | 是          | 累计爬升。单位：m        
+          | totalRise          | number          | 是          | 累计上升。单位：m        
         
           | turnRoundness          | number          | 否          | 弯形圆润度。        
         
@@ -483,9 +483,9 @@
         
           | totalShortRadiusTurn          | number          | 是          | 短弯总次数。        
         
-          | avgTurnFreq          | number          | 是          | 平均转弯频率。单位：bpm        
+          | avgTurnFreq          | number          | 是          | 平均转弯频率。单位：次/分钟        
         
-          | totalAvgTurnFreq          | number          | 是          | 总平均转弯频率。单位：bpm        
+          | totalAvgTurnFreq          | number          | 是          | 总平均转弯频率。单位：次/分钟        
         
           | avgGForce          | number          | 是          | 平均G-Force。        
         
@@ -591,7 +591,7 @@
         
           | totalDescend          | number          | 是          | 累计下降。单位：m        
         
-          | totalRise          | number          | 是          | 累计爬升。单位：m        
+          | totalRise          | number          | 是          | 累计上升。单位：m        
         
           | verticalOscillation          | number          | 是          | 垂直振幅。单位：cm        
              
@@ -645,7 +645,7 @@
         
           | totalDescend          | number          | 是          | 累计下降。单位：m        
         
-          | totalRise          | number          | 是          | 累计爬升。单位：m        
+          | totalRise          | number          | 是          | 累计上升。单位：m        
              
      
     

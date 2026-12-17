@@ -28,17 +28,17 @@
 #### 操作步骤
 
 
-- 点击多设备预览器界面下方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Sz-nA7c-RaWDqNFF_rFIUg/zh-cn_image_0000002791840982.png)图标进入预览模式。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/mwB-1QJhSZWiiIyCbOOeDQ/zh-cn_image_0000002792000952.png)
+- 点击多设备预览器界面下方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/iTYug2ekTnm4Z77sDqNEuQ/zh-cn_image_0000002827190973.png)图标进入预览模式。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/GgqpNhlCRI29NJxrJEo45A/zh-cn_image_0000002827190975.png)
  
 
 - 在预览界面中可以查看当前页面的组件树和各个属性，支持组件搜索，展开和折叠组件树。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/hWU0ac3lTamOqkAqXdvUhw/zh-cn_image_0000002820680917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/g9dCbKqUSIqnSwCr-QxD6Q/zh-cn_image_0000002798751046.png)
  
 
-- 点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/tOK_Ts5YSg6ayHWUxSS5tA/zh-cn_image_0000002791840986.png)图标，勾选显示统计数据，可显示组件树节点信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/HK9Y_aoBSIOn6cPOXbEzVA/zh-cn_image_0000002820720921.png)
+- 点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/al-5U9uURJOPRsXkUONnQw/zh-cn_image_0000002798751048.png)图标，勾选显示统计数据，可显示组件树节点信息。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/OmIHC0bcREeH-XO4WWYMFw/zh-cn_image_0000002798751044.png)
  
 
 - 选择要进行源码跳转的UI组件，在组件属性详情面板显示源码跳转链接，点击链接即可跳转到UI组件源码位置。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/HDCtrp4RQ3ePDwkIoSYy9g/zh-cn_image_0000002820720919.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/LIbh7IG0TsmQLy-ftWGeZQ/zh-cn_image_0000002827190969.png)

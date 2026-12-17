@@ -63,7 +63,7 @@ IFAA服务会将匿名化的指纹ID和面容ID等个人信息返回至应用，
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/CkecKs9cSpK0CvCVmRmKkg/zh-cn_image_0000002792877404.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/L0EqXCJdTNmNH6T-VwI1Rg/zh-cn_image_0000002805985784.png)
      
 注册流程说明：
      
@@ -151,7 +151,7 @@ try {
   console.error(`Failed to get anonymous id. Code is ${err.code}, message is ${err.message}`);
 }
 try {
-  // 开发者需使用getAnonymousIdSync从服务端获取签名后的开通数据
+  // 开发者需使用getAnonymousIdSync获取匿名化ID，并从服务端获取签名后的开通数据
   // 开发者将开通数据（IIFAA协议的TLV格式）转换为Uint8Array，得到tlvRegisterFp，再使用ifaa.register接口。
   let registerPromise: Promise<Uint8Array> = ifaa.register(tlvRegisterFp);
   registerPromise.then(registerResult => {
@@ -183,7 +183,7 @@ try {
   console.error(`Failed to get anonymous id. Code is ${err.code}, message is ${err.message}`);
 }
 
-// 开发者需使用getAnonymousIdSync从服务端获取签名后的认证数据
+// 开发者需使用getAnonymousIdSync获取匿名化ID，并从服务端获取签名后的认证数据
 // 获取此次免密支付的challenge
 let ifaaChallenge: Uint8Array = new Uint8Array([0]);
 try {

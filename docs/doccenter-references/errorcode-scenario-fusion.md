@@ -22,7 +22,7 @@ ArkTS组件错误码由通用错误码、语言基础类库错误码、依赖kit
  
 [REST API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-server-error-code)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PTqnusSMSAKi0103HETRZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/RAit09fnRMmaNqXlJb5UyQ/note_3.0-zh-cn.png) 
  
 以下仅介绍本模块特有错误码。
   
@@ -101,15 +101,27 @@ Invalid share parameter value. Possible causes: 1. The uniformDataType parameter
  
 可能原因
  
-1.分享参数uniformDataType不在支持的取值范围内。
- 
-2.content参数格式非法。
+
+- 
+分享参数uniformDataType不在支持的取值范围内。
+  
+
+- 
+content参数格式非法。
+  
+
  
 处理步骤
  
-1.按照取值范围修改分享参数[uniformDataType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scenario-fusion-functionalbuttoncomponentmanager#shareparam)的值。
- 
-2.确认[content](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scenario-fusion-functionalbuttoncomponentmanager#shareparam)参数的格式是否正确。
+
+- 
+按照取值范围修改分享参数[uniformDataType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scenario-fusion-functionalbuttoncomponentmanager#shareparam)的值。
+  
+
+- 
+确认[content](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scenario-fusion-functionalbuttoncomponentmanager#shareparam)参数的格式是否正确。
+  
+
  
   
 []()[]()

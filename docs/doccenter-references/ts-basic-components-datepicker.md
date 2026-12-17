@@ -6,7 +6,7 @@
     
 DatePicker是滑动选择日期的组件，支持公历和农历切换，可配置日期范围、选择模式和文本样式。用于需要用户选择日期的应用场景，提供统一的日期选择交互体验，能够提升用户体验，减少开发工作量。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/leY2gXSUQH69rxkpf8FClA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/EZTpQnNeQJC9qdp8cnF4Ag/note_3.0-zh-cn.png)      
       
        
 -         
@@ -123,7 +123,7 @@ Date对象可配置的日期范围：[Date('1900-01-31'), Date('2100-12-31')]，
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/m4Biycb6Q7eCGPUHJQGhFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/yVlQ_2WtQFaYVNYrcgzXRQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -175,7 +175,7 @@ Date的使用请参考[TimePickerOptions](https://developer.huawei.com/consumer/
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/UjgnDmagSx6sjUopgaWOuw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BhzSImkcTyyWuzDSKoe8AQ/note_3.0-zh-cn.png)       
        
 先处理起始日期与结束日期的异常情形，再处理选中日期的异常情形。
       
@@ -223,7 +223,7 @@ lunar(value: boolean)
      
 设置日期是否显示为农历。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/bEtUhLHqRneAUA24_qeCtQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/wrHN4gVwTqSf-nk5hHy7VQ/note_3.0-zh-cn.png)       
        
 仅在简体中文和繁体中文语言环境下生效，其他语言环境下设置该属性无效果。
       
@@ -259,7 +259,7 @@ lunar(isLunar: Optional<boolean>)
      
 设置日期是否显示为农历。与[lunar](#lunar)相比，isLunar参数新增了对undefined类型的支持。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/gvr2-aqMS_6LASNlKxo_uQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/17h-aOumQ_ewFfZHci5iMQ/note_3.0-zh-cn.png)       
        
 仅在简体中文和繁体中文语言环境下生效，其他语言环境下设置该属性无效果。
       
@@ -333,7 +333,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/vvFT3QLRQ1-2HMgAphQ00A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/pLxHXEfjSJS1g4gXnI32tA/note_3.0-zh-cn.png)       
        
 若选中项向上或向下的可视项数低于两项则无对应边缘项。
       
@@ -383,7 +383,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ZxpEulKAQLeunkCWqkA0_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/eTWUrt9XTz2lb7Axd2wNVA/note_3.0-zh-cn.png)       
        
 若选中项向上或向下的可视项数低于两项则无对应边缘项。
       
@@ -431,7 +431,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/d40chuv7Rjqt_Q40EmS5xg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/78i_lr48Rx22c-KPOZi2ig/note_3.0-zh-cn.png)       
        
 若选中项向上或向下可视项数低于一项则无对应待选项。
       
@@ -481,7 +481,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/knPpc62mS3y3KY9hc1i2VA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/U1D7BovRTlitfdAkeW3bOA/note_3.0-zh-cn.png)       
        
 若选中项向上或向下可视项数低于一项则无对应待选项。
       
@@ -647,7 +647,7 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/jzIajQtwRpqz-QO19By-Uw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ytyoE1NsQiaArMHoAu0Wdw/note_3.0-zh-cn.png)       
        
 用于穿戴设备圆形屏幕使用。组件响应[表冠事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-crown)，需要先获取焦点。
       
@@ -751,7 +751,7 @@ onDateChange(callback: Optional<Callback<Date>>)
      
 滑动DatePicker文本内容后，选项完全归位至选中项位置时，触发该回调。不能通过双向绑定的状态变量触发。与[onDateChange10+](#ondatechange10)相比，callback参数新增了对undefined类型的支持。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/XddTvd8DRHqUbCOxyDj9pQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/J18rvXapRPqDMHUQx-bb3A/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -852,7 +852,7 @@ struct DatePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wXF0WlloTTSUfyxyr4tMaQ/zh-cn_image_0000002792878956.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/uc7E0VRnSaOrxMK9EIwoeA/zh-cn_image_0000002805987350.gif)
     
     
      []()[]()     
@@ -887,7 +887,7 @@ struct DatePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/_Zrd77phTy-Dv4B9oHEuLA/zh-cn_image_0000002821838859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/T0l6KXk9RXSZZZRJA-r4AQ/zh-cn_image_0000002834467037.png)
     
     
      []()[]()     
@@ -942,7 +942,7 @@ struct DatePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/gS12jyKhSG-gmt-p05d1gg/zh-cn_image_0000002821758861.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vkMlGhSyQ-KWj4HbDd6dWw/zh-cn_image_0000002806147284.gif)
     
     
      []()[]()     
@@ -982,4 +982,4 @@ struct DatePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/TT-aenRgSw6pFjx7WDZmVQ/zh-cn_image_0000002793038926.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/_-YeQL5kQUK8mdfRgQPEIQ/zh-cn_image_0000002834387041.gif)

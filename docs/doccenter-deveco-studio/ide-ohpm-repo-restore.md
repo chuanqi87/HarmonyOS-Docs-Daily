@@ -29,7 +29,7 @@ ohpm-repo restore <file_path>
 
 该命令会停止当前ohpm-repo服务，并用打包文件<file_path>中的内容替换ohpm-repo部署根目录<deploy_root>的相应文件，然后重启ohpm-repo服务。该命令执行前必须已执行过ohpm-repo实例启动命令ohpm-repo start。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/tTpCr1T8QDGYgWIhsGTOWA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/a2dc3eSFTT2P8u-4FOYO6g/note_3.0-zh-cn.png) 
 
 
 - <file_path>：由ohpm-repo pack命令得到的打包产物。
@@ -71,4 +71,4 @@ ohpm-repo restore "D:\pack_1702625827995.zip"
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/t1e_nxpsRXa3PdV0lXkEKQ/zh-cn_image_0000002808764905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7yyySuaEQvWYYzLdeVrhfg/zh-cn_image_0000002792863638.png)

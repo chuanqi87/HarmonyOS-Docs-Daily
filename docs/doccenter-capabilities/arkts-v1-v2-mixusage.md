@@ -9,7 +9,7 @@
      
 为了帮助开发者顺利地向状态管理V2迁移，从API version 19开始，减少了对状态管理V1和V2混用场景的约束。具体变更可参考[限制条件](#限制条件)。同时提供新的方法[enableV2Compatibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#enablev2compatibility19)和[makeV1Observed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#makev1observed19)来帮助开发者解决在迁移过程中遇到的混用问题。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/WCfltji1SqOu5WuyjLOcAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/PD8biiTtRuie2Hj2Gvk-AQ/note_3.0-zh-cn.png)       
        
 本文档中使用“->”表示变量的传递，比如“V1->V2”，表示V1状态变量向V2状态变量传递。
       
@@ -43,7 +43,7 @@ V1中[@Link](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities
      
 [makeV1Observed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#makev1observed19)将不可观察的对象包装成状态管理V1可观察的对象，能力等同于@Observed，其返回值可初始化@ObjectLink。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/lqbk0GZjTteK8K0lUi8WvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/0DVYti4cRYC0nM8bcgwMEQ/note_3.0-zh-cn.png)       
        
 从API version 19开始，开发者可以使用UIUtils中的makeV1Observed接口将不可观察的对象包装成状态管理V1可观察的对象。
       
@@ -87,7 +87,7 @@ V1中[@Link](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities
      
 [enableV2Compatibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#enablev2compatibility19)将V1的状态变量使能V2的观察能力，即让V1状态变量可以在@ComponentV2中观察到变化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ZDY0ABOGSvmT3K59tQelUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/prjro5zyQnSRDHdWFGHACA/note_3.0-zh-cn.png)       
        
 从API version 19开始，开发者可以使用UIUtils中的enableV2Compatibility接口将V1的状态变量兼容V2中使用。
       
@@ -187,7 +187,7 @@ arr.push(UIUtils.makeV1Observed(new ArrayItem())); // 新增数据是V1的状态
      
 开发者在使用这两个接口混用V1V2时，可遵循下图逻辑。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/g4xTx8FVR0S5-R1g1KJLyw/zh-cn_image_0000002821756309.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/POvGtpNMTMa0cqaGDePZfQ/zh-cn_image_0000002834464469.png)
     
     
      []()[]()     
@@ -244,7 +244,7 @@ struct CompV2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/2vG9rleGRXebpYd4hY8Tuw/zh-cn_image_0000002793036374.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Up9I-jRzQuOPmT-MPbWgsA/zh-cn_image_0000002806144718.gif)
      
 @Observed+@Track装饰的class
      
@@ -324,7 +324,7 @@ struct CompV2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/WV_PZ23PS2yhXkusbVGmyw/zh-cn_image_0000002792876406.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/DcPRSYraTX6Asl9f6TyiAQ/zh-cn_image_0000002834384477.gif)
     
     
      []()[]()     
@@ -377,7 +377,7 @@ struct ArrayCompV2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/CbFAM7p7QTW0xUIToFN2OQ/zh-cn_image_0000002821836311.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/aPjCzQEMQRicpjTchxq9JA/zh-cn_image_0000002805984784.gif)
     
     
      []()[]()     
@@ -462,7 +462,7 @@ struct IndexPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/19M-doFGSkePxIo19AV4sA/zh-cn_image_0000002821756311.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/-3DClqnfS-iXfLmQX_y2Sg/zh-cn_image_0000002834464471.gif)
     
     
      []()[]()     
@@ -606,7 +606,7 @@ struct NestedClassV2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/pkjuTaTvQMyBtpyBir7oxA/zh-cn_image_0000002793036376.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/U8A3Ugq2Sj6YhaE5aFIdUA/zh-cn_image_0000002806144720.gif)
      
 以上例子刷新行为可总结为：
      
@@ -683,7 +683,7 @@ struct CompV1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/hyMfe8JuQV-cm0-sNOYo3Q/zh-cn_image_0000002792876408.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/MydsJoSIRo-cgoik4d0thw/zh-cn_image_0000002834384479.gif)
      
 @Observed+@Track装饰的class
      
@@ -751,7 +751,7 @@ struct CompV1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/zykO-E-XQBOgKA9G_ERsmA/zh-cn_image_0000002821836313.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/EDcxoYXnS9KUQNbjwDVh2A/zh-cn_image_0000002805984786.gif)
     
     
      []()[]()     
@@ -802,7 +802,7 @@ struct ArrayCompV1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/_KnSCU1LTrKyfVNvh4h3HA/zh-cn_image_0000002821756313.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/eznscFZLSh272G-3Voc9Mg/zh-cn_image_0000002834464473.gif)
     
     
      []()[]()     
@@ -888,7 +888,7 @@ struct IndexPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/UTM5ugwWTXmg5oxsvifjqQ/zh-cn_image_0000002793036378.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/OYWSDRk5TFKnE0IHlov3wg/zh-cn_image_0000002806144722.gif)
     
     
      []()[]()     
@@ -1030,4 +1030,4 @@ struct NestedClassV1ObjectLinkArrayItem {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ziqXBxmtQu60zBaXnFd6sA/zh-cn_image_0000002792876410.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/OfOKNh27RN67vZ4ixI9JFw/zh-cn_image_0000002834384481.gif)

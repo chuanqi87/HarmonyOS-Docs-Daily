@@ -339,4 +339,4 @@
  | 
 说明
    | 
-接入方法请参考：[托管隐私声明](https://developer.huawei.com/consumer/cn/doc/app/agc-help-privacy-policy-0000002316794885)
+接入方法请参考：[托管隐私声明](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-privacy-policy-overview-0000002316881805)

@@ -91,7 +91,7 @@ H:RenderFrameImpl::didStopLoading到之后的第一个SkiaOutputSurfaceImplOnGpu
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zRvPDJj1SvOA_H3-Kg741A/zh-cn_image_0000002792210187.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/sXJz_r20T9KquAqAx2TJyw/zh-cn_image_0000002792210187.png)
  
 
 - 耗时集中在html解析、子资源下载到页面加载完成：
@@ -157,11 +157,11 @@ H:RenderFrameImpl::didStopLoading到之后第一个SkiaOutputSurfaceImplOnGpu::S
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/XjkiN1BaR6OJ56KbRSNN5w/zh-cn_image_0000002762691394.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ebwHYn1FR0mTD2AfjWQJ9g/zh-cn_image_0000002762691394.png)
  
 
 - 通过查看应用包名:render线程的Trace点，html解析、子资源下载到页面加载完成部分耗时主要是在解析过程中脚本运行耗时，与网页本身有关，可使用DevTools分析网页侧性能。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/nMWgoEH5S6On5NL_21IRFA/zh-cn_image_0000002762689282.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/qvp5DLb9S-6PqpJwsorajg/zh-cn_image_0000002762689282.png)
  
 
 - 使用DevTools录制页面加载情况，分析"性能"页中"网络"和"主要"项的耗时情况。
@@ -169,27 +169,27 @@ H:RenderFrameImpl::didStopLoading到之后第一个SkiaOutputSurfaceImplOnGpu::S
 - 查看"网络"项是否有耗时较长的网页资源请求，网络请求是否正常。
 []()[]()如下图所示可以发现加载慢主要是网页资源加载造成的，耗时集中在发送请求、等待处理以及资源下载部分。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/B-azhddhRK-U0cQPs8zX-A/zh-cn_image_0000002792087867.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3L9v6-wbSUyd5VtE-cLXwg/zh-cn_image_0000002792087867.png)
  
 如发现有耗时超长的网络请求，耗时集中在排队和连接部分（如下图index.css），则可能是网络请求出现异常，可通过查看"网页"项的资源请求状态确认，如下图中请求index.css资源出现403状态码（服务器拒绝客户端授权访问）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/8fIMyH5gRBGU2CH6Yp1rEg/zh-cn_image_0000002762849204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/IJbhJbuvRsqCTFqKDkau4A/zh-cn_image_0000002762849204.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ImJHyyxhTj6fJAfd4WhnyQ/zh-cn_image_0000002762849208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/RfnjqfVsSaCuiV-dAIb-Cg/zh-cn_image_0000002762849208.png)
  
 如未发现有耗时较长的网络请求（如下图所示），可排查网络页和控制台是否有错误信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/lNq2k2dITfqjHC-_lFVf1Q/zh-cn_image_0000002792208089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/uJPTWKcwTjmlGLnD2xOtEQ/zh-cn_image_0000002792208089.png)
  
 下图中可看到网页加载时访问js脚本的地址出现ERR_NAME_NOT_RESOLVED错误（域名无法解析），IP地址不正确，资源请求超时导致页面加载慢。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/EIY_vrOwRF-GFj2hI6SYkw/zh-cn_image_0000002792208095.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/BrN4OmiMTteMMgTiorNvtQ/zh-cn_image_0000002792208095.png)
  
 
 - 查看"主要"项中是否存在耗时任务。
 []()[]()可查看"主要"项是否有标红的部分来确认网页是否存在耗时任务，如下图可看到网页存在472.92ms的长任务，其中耗时主要集中在脚本执行，脚本代码flushJobs函数执行耗时最长。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/JvD3PGhoTJWrDVLUZPE_yg/zh-cn_image_0000002792087877.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/AvGmukmTSoSHK8pjUDAbTA/zh-cn_image_0000002792087877.png)
  
 
  
@@ -230,9 +230,9 @@ H:RenderFrameImpl::didStopLoading到之后第一个SkiaOutputSurfaceImplOnGpu::S
 
 - 排查、确认后端服务器是否正常运行中，后端服务是否响应过慢，优化服务性能。
 
-- [预解析和预连接优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#section29621418112311)。
+- [预解析和预连接优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预解析和预连接优化)。
 
-- 通过[预下载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#section11708113212514)提前下载页面所需的资源。
+- 通过[预下载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预下载优化)提前下载页面所需的资源。
 
 - 检查服务器侧的权限设置，确认是否有权限限制。
 

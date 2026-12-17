@@ -1,17 +1,17 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-position-navigation-use)
 
 []()[]()  
-# 后台定位导航服务合理使用 
+# 后台定位导航服务合理使用
  
 
 使用定位导航服务时，申请长时任务的应用需设置正确应用场景。
- 
+  
 []()[]()
 #### 约束
 
 不涉及
  
- 
+  
 []()[]()
 #### 示例
 
@@ -19,7 +19,7 @@
  
 方式1：
  
-```typescript
+```TypeScript
 import { geoLocationManager } from '@kit.LocationKit';
 
 let requestInfo: geoLocationManager.LocationRequest = {
@@ -32,7 +32,7 @@ let requestInfo: geoLocationManager.LocationRequest = {
  
 方式2：
  
-```typescript
+```TypeScript
 import { geoLocationManager } from '@kit.LocationKit';
 
 let requestInfo: geoLocationManager.LocationRequest = {

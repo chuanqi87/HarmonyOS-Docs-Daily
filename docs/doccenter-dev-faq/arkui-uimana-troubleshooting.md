@@ -37,7 +37,7 @@
 - [ArkUI平板分栏显示异常问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0010)
  
  
-- [沉浸式状态栏显示与避让问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0011)
+- [沉浸式状态栏显示与避让异常问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0011)
  
  
 - [自定义弹窗键盘避让问题定位](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-troubleshooting-0012)

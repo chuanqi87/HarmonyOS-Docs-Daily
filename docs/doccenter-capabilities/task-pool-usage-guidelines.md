@@ -23,7 +23,7 @@
  
 在工程中导入文件和HAR时，某些文件使用了如[@Observed装饰器和@ObjectLink装饰器：嵌套类对象属性变化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-observed-and-objectlink)、[AppStorage：应用全局的UI状态存储](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-appstorage)等UI装饰器或状态变量，这些UI装饰器或状态变量即使没有被显式调用也可能会被解析执行。然而目前子线程并不支持UI属性，当解析到这些UI装饰器或状态变量时，会抛出异常并返回，导致本模块的解析会被中断。访问这些包含UI的文件中的某些变量时可能会抛出错误：xxx is not initialized，导致功能失效甚至crash。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/koDRc3vxRlyBAwIvjngfjg/zh-cn_image_0000002821836065.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ZupvRWf-RpyARwsdKveBiw/zh-cn_image_0000002805984538.png)
  
 另外在一些复杂项目中，即使本模块未发生改动，也可能由于SDK或其他依赖模块发生变更而导致该问题。此类问题排查起来较为困难，因此推荐在开发和迭代阶段就做好相应的约束和验证。
  
@@ -148,7 +148,7 @@ taskpool.execute(correctConcurrentFunc)
  
 因此，当开发者有监听需求时，推荐使用长时任务，主动管理任务所在线程的生命周期。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/HwGdaWMGRmiNuKWcSLGTew/zh-cn_image_0000002821756065.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/5JbC9ltEQfeDrh_6q-eHXg/zh-cn_image_0000002834464225.png)
  
 反例
  
@@ -242,13 +242,13 @@ TaskPool提供了支持TaskPool子线程和宿主线程通信的接口[sendData(
  
 如果有需要，推荐使用emitter，emitter能够方便地实现宿主线程和子线程之间的双向通信。另外emitter的on()接口具有监听性质，在没有取消注册的情况下，能在任意时间被触发，因此需要在LongTask中注册。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/va0R1-R6QGiHuMk0Veqcbw/zh-cn_image_0000002793036130.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/JeVDqJaNTLKEaD8DoD394w/zh-cn_image_0000002806144472.png)
  
 反例
  
 实现一个被@Concurrent修饰的并发函数方法，并在其中通过promise异步调用taskpool中的sendData()方法。
  
-```ts
+```TypeScript
 // Sample3.ets
 @Concurrent
 function wrongConcurrentFunc() {
@@ -258,7 +258,7 @@ function wrongConcurrentFunc() {
       taskpool.Task.sendData();
     } catch (error) {
       let err = error as BusinessError;
-      hilog.warn(0x000, 'testTag', `sendData failed, code=${err.code}, message=${err.message}`);
+      hilog.warn(0x0000, 'testTag', `sendData failed, code=${err.code}, message=${err.message}`);
     }
   })
 }
@@ -266,7 +266,7 @@ function wrongConcurrentFunc() {
  
 创建一个Task，通过onReceiveData()方法接收taskpool通过sendData()方法发送的数据。
  
-```ts
+```TypeScript
 // Sample3.ets
 let task: taskpool.Task = new taskpool.Task(wrongConcurrentFunc);
 task.onReceiveData(() => {
@@ -278,7 +278,7 @@ taskpool.execute(task)
     taskpool.terminateTask(task);
   })
   .catch((err: BusinessError) => {
-    hilog.error(0x000, 'testTag', `execute failed, code=${err.code}, message=${err.message}`);
+    hilog.error(0x0000, 'testTag', `execute failed, code=${err.code}, message=${err.message}`);
   })
 ```
  
@@ -288,20 +288,22 @@ taskpool.execute(task)
  
 实现一个被@Concurrent修饰的并发函数方法，并在其中通过[emitter.emit()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-emitter#emitteremit)方法发送数据。
  
-```ts
+```TypeScript
 // Sample3.ets
 @Concurrent
 function correctConcurrentFunc() {
   let promise = Promise.resolve();
   promise.then(() => {
     emitter.emit("1", { data: { name: "anonymous" } });
+  }).catch((err: BusinessError) => {
+    hilog.warn(0x0000, 'testTag', `emit failed, code=${err.code}, message=${err.message}`);
   })
 }
 ```
  
 创建一个LongTask，并在接收到数据后中断该task。
  
-```ts
+```TypeScript
 // Sample3.ets
 let task: taskpool.LongTask = new taskpool.LongTask(correctConcurrentFunc);
 emitter.on("1", (data: emitter.EventData) => {
@@ -315,7 +317,7 @@ taskpool.execute(task)
     taskpool.terminateTask(task);
   })
   .catch((err: BusinessError) => {
-    hilog.error(0x000, 'testTag', `execute failed, code=${err.code}, message=${err.message}`);
+    hilog.error(0x0000, 'testTag', `execute failed, code=${err.code}, message=${err.message}`);
   })
 ```
  
@@ -333,7 +335,7 @@ taskpool.execute(task)
  
 在合适的场景下也可以使用[SequenceRunner](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool#sequencerunner11)()等API，以避免短时间内大量任务连续进入任务池，使线程数瞬间提升到最大。主线程连续处理大量任务密集返回时的回调和微任务会阻塞UI，影响用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/BjW5FUKeR5q_Tzwb5b9vrQ/zh-cn_image_0000002792876162.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/BQK8THbaRQuF5EgIcGZOpA/zh-cn_image_0000002834384231.png)
  
 ```ts
 // Sample5.ets
@@ -583,7 +585,7 @@ function concurrentFunc() {
  
 因此在使用TaskPool时应该遵循最小化导入原则，尤其避免在独立的任务中引入大量不相关文件或者HAR。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/wmqRuL0JTZCKGwny1r6dZw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/MSomcYA8REuUCeoaWmHbhA/note_3.0-zh-cn.png) 
  
 由于不同线程中上下文对象不同，TaskPool工作线程只能使用线程安全的模块。例如，不能使用UI相关的非线程安全模块。TaskPool/Worker等工作线程不支持使用操作UI的模块、线程不安全的模块以及其他只支持在主线程中使用的模块。不支持UI模块是因为目前工作线程不支持操作UI，不支持线程不安全的模块是因为多线程使用该模块可能会导致多线程问题，只支持在主线程中使用的模块明确在文档中说明的有[ApplicationContext (应用上下文)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-applicationcontext)等。线程安全的模块是指多线程同时使用该模块也不会引入多线程问题，如TaskPool/[hilog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hilog)等。
   

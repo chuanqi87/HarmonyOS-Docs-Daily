@@ -21,26 +21,27 @@
       
      
      
-```typescript
-async function fun(deviceList: wearEngine.Device[]) {
-  let targetDevice: wearEngine.Device | undefined;
-  for (let index = 0; index < deviceList.length; index++) {
-    // 挑选类型为手表的设备
-    if (deviceList[index].category === wearEngine.DeviceCategory.WATCH) {
-      targetDevice = deviceList[index];
-      break;
-    }
-    if (index === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
-    }
+```TypeScript
+let targetDevice: wearEngine.Device | undefined;
+// 以挑选类型为手表的设备为例
+let deviceCategory: wearEngine.DeviceCategory = wearEngine.DeviceCategory.WATCH;
+// ...
+for (let index = 0; index < deviceList.length; index++) {
+  // 挑选类型为手表的设备
+  if (deviceList[index].category === deviceCategory) {
+    targetDevice = deviceList[index];
+    break;
   }
-  // targetDevice为undefined则抛出错误
-  if (!targetDevice) {
-    throw new Error('The value of targetDevice is undefined');
-  } else {
-    console.info('Get targetDevice success.');
+  if (index === deviceList.length - 1) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
   }
+}
+// targetDevice为undefined则抛出错误
+if (!targetDevice) {
+  throw new Error('The value of targetDevice is undefined');
+} else {
+  console.info('Get targetDevice success.');
 }
 ```
     
@@ -64,34 +65,35 @@ async function fun(deviceList: wearEngine.Device[]) {
       
      
      
-```typescript
-async function fun(deviceList: wearEngine.Device[]) {
-  // 声明目标设备
-  let targetDevice: wearEngine.Device | undefined;
-  for (let index = 0; index < deviceList.length; index++) {
-    // 挑选支持的WearEngine能力集的设备
-    try {
-      if (await deviceList[index].isWearEngineCapabilitySupported(wearEngine.WearEngineCapability.MONITOR)) {
-        targetDevice = deviceList[index];
-        break;
-      }
-    } catch (error) {
-      // 检查设备能力支持失败，记录错误并继续检查下一个设备
-      console.error(
-        `Failed to check capability for device at index ${index}. Code is ${error.code}, message is ${error.message}`);
-      continue;
+```TypeScript
+// 声明目标设备
+let targetDevice: wearEngine.Device | undefined;
+// 以查询设备是否支持状态监控能力为例
+let wearengineCapability: wearEngine.WearEngineCapability = wearEngine.WearEngineCapability.MONITOR;
+// ...
+for (let index = 0; index < deviceList.length; index++) {
+  // 挑选支持的WearEngine能力集的设备
+  try {
+    if (await deviceList[index].isWearEngineCapabilitySupported(wearengineCapability)) {
+      targetDevice = deviceList[index];
+      break;
     }
-    if (index === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
-    }
+  } catch (error) {
+    // 检查设备能力支持失败，记录错误并继续检查下一个设备
+    console.error(
+      `Failed to check capability for device at index ${index}. Code is ${error.code}, message is ${error.message}`);
+    continue;
   }
-  // targetDevice为undefined则抛出错误
-  if (!targetDevice) {
-    throw new Error('The value of targetDevice is undefined.');
-  } else {
-    console.info('Get targetDevice success.');
+  if (index === deviceList.length - 1) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
   }
+}
+// targetDevice为undefined则抛出错误
+if (!targetDevice) {
+  throw new Error('The value of targetDevice is undefined.');
+} else {
+  console.info('Get targetDevice success.');
 }
 ```
     
@@ -109,33 +111,34 @@ async function fun(deviceList: wearEngine.Device[]) {
       
      
      
-```typescript
-async function fun(deviceList: wearEngine.Device[]) {
-  // 声明目标设备
-  let targetDevice: wearEngine.Device | undefined;
-  for (let index = 0; index < deviceList.length; index++) {
-    // 挑选支持的Device能力集的设备
-    try {
-      if (await deviceList[index].isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
-        targetDevice = deviceList[index];
-        break;
-      }
-    } catch (error) {
-      // 检查设备能力支持失败，记录错误并继续检查下一个设备
-      console.error(
-        `Failed to check capability for device at index ${index}. Code is ${error.code}, message is ${error.message}`);
-      continue;
+```TypeScript
+// 声明目标设备
+let targetDevice: wearEngine.Device | undefined;
+// 以查询设备是否支持应用安装能力为例
+let deviceCapability: wearEngine.DeviceCapability = wearEngine.DeviceCapability.APP_INSTALLATION;
+// ...
+for (let index = 0; index < deviceList.length; index++) {
+  // 挑选支持的Device能力集的设备
+  try {
+    if (await deviceList[index].isDeviceCapabilitySupported(deviceCapability)) {
+      targetDevice = deviceList[index];
+      break;
     }
-    if (index === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
-    }
+  } catch (error) {
+    // 检查设备能力支持失败，记录错误并继续检查下一个设备
+    console.error(
+      `Failed to check capability for device at index ${index}. Code is ${error.code}, message is ${error.message}`);
+    continue;
   }
-  // targetDevice为undefined则抛出错误
-  if (!targetDevice) {
-    throw new Error('The value of targetDevice is undefined.');
-  } else {
-    console.info('Get targetDevice success.');
+  if (index === deviceList.length - 1) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
   }
+}
+// targetDevice为undefined则抛出错误
+if (!targetDevice) {
+  throw new Error('The value of targetDevice is undefined.');
+} else {
+  console.info('Get targetDevice success.');
 }
 ```

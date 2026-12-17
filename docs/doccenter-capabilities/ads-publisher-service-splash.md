@@ -11,7 +11,7 @@
  
 开屏广告分为全屏开屏广告、半屏开屏广告，其中全屏开屏广告展示形式为广告铺满整个页面；半屏开屏广告展示形式会根据媒体页面自定义布局渲染广告、icon和版权信息，一般情况下建议将icon和版权信息展示在广告下方。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/q2dMXYL6TUGguBRLNvs4LQ/zh-cn_image_0000002821757781.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/MjiNBNXCQ5-9ykFnPOQqGQ/zh-cn_image_0000002834385959.png)
  
   
 []()[]()
@@ -19,7 +19,7 @@
 
 支持Phone、Tablet、PC/2in1设备。
  
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
  
   
 []()[]()
@@ -67,7 +67,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
   
 如何获取OAID参见[获取OAID信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/oaid-service)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/FcKNKUrMRgCNPyKKb-lf8g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_9SDRIa9RBKXaPC0UkIsBQ/note_3.0-zh-cn.png) 
   
 使用以下示例中提供的测试广告位时，必须先获取OAID信息。
   
@@ -109,7 +109,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
   
  
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Ii8lL5iQSl6APs4Pe8tuGQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ZlqfwhX1T9aU8zgEmZirTQ/note_3.0-zh-cn.png) 
   
 1、如果超时没有请求到广告，应用自行跳转到默认首页。
   
@@ -305,7 +305,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
   
  
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/SPMhqnjxTJiffTNEMgsDPw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/c5y69dJdSpKoQd6h_J6nzg/note_3.0-zh-cn.png) 
   
 1、请求到广告之前需要展示默认的Slogan图片。
   

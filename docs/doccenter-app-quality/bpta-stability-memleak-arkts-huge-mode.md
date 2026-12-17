@@ -3,63 +3,66 @@
 []()[]()  
 # 申请超大对象导致OOM故障模式说明
  
-
+ 
 []()[]()
 #### 概述
 
 本文旨在指导HarmonyOS应用开发者定位因单次申请超大对象导致的ArkTS OOM（Out of Memory，内存溢出）故障。开发者可通过查看崩溃日志中的Error message进行判断。若显示单次申请对象内存超大，则表明本次OOM由单次申请ArkTS内存过大引发。
  
- 
+  
 []()[]()
 #### 根因描述
 
 应用代码一次性申请超大内存，致使ArkTS内存超出虚拟机剩余可用堆内存，从而触发ArkTS OOM故障。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/SZ95QdudTuiLVcOYwz5F5w/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/hHktmHsASSmmImv3FgHkuQ/note_3.0-zh-cn.png) 
+ 
 OOM故障根因是否为单次申请对象内存过大，无固定判定阈值，取决于应用剩余内存：剩余内存充足时可申请大内存对象，不足时则易触发ArkTS OOM故障。
- 
+  
 
  
- 
+  
 []()[]()
 #### 超大对象分配OOM问题分析思路
 
- 
+  
 []()[]()
 #### [h2]分析步骤
 
 
-- 开发者需获取OOM时产生的jscrash日志。运维态可通过[订阅崩溃事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events-arkts)获取，开发态可在DevEco Studio -> log -> FaultLog中获取。
+- 
+开发者需获取OOM时产生的jscrash日志。运维态可通过[订阅崩溃事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events-arkts)获取，开发态可在DevEco Studio -> log -> FaultLog中获取。
+  
 
-- 查看jscrash日志中的Error message，若申请内存较大，则可能为一次性申请超大内存导致OOM。
+- 
+查看jscrash日志中的Error message，若申请内存较大，则可能为一次性申请超大内存导致OOM。
+  
 
-- 查看崩溃日志中Stacktrace的ArkTS崩溃堆栈，定位到具体申请内存的代码位置。崩溃日志示例如下图所示：
+- 
+查看崩溃日志中Stacktrace的ArkTS崩溃堆栈，定位到具体申请内存的代码位置。崩溃日志示例如下图所示：
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/xLtZ1ob6S62w55deJcpZdA/zh-cn_image_0000002835662865.png)
+  
 
+- 
+开发者对申请内存的代码进行优化，避免一次性申请超大内存。
+  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mRelTM3hRAqSm7r6bs2JEQ/zh-cn_image_0000002729584407.png)
  
-
-
-
-- 开发者对申请内存的代码进行优化，避免一次性申请超大内存。
-
- 
- 
+  
 []()[]()
 #### [h2]关键字
 
 Error message：崩溃日志中Error message部分显示错误信息。若Error message中包含OutOfMemory及AllocateHugeObject字段，且申请内存size超大，可据此确认本次OOM原因为申请超大对象。
  
- 
+  
 []()[]()
 #### 故障案例分析
 
- 
+  
 []()[]()
 #### [h2]一次性申请超大对象OOM案例
 
- 
 问题现象
  
 开发者单击应用“Allocate huge_obj”按钮，应用申请超大内存，触发应用进程闪退，系统生成jscrash日志和rawheap二进制快照文件。
@@ -68,13 +71,13 @@ Error message：崩溃日志中Error message部分显示错误信息。若Error 
  
 在Index.ets文件中，前端按钮调用HugeObj()函数，在函数中一次性申请500MB内存触发应用进程OOM故障。问题代码如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/S5bPrwxoThig3rX8h86qRA/zh-cn_image_0000002699705188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/TcnMO_cjQE60H99wpXD-iQ/zh-cn_image_0000002835942867.png)
  
 问题分析思路
  
 1. 应用崩溃后，通过[OOM故障事件订阅方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkts-memory-leaks-overview#section844818101813)获取崩溃日志，崩溃日志如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/4RvPiInkTd6UvEHWstg2sg/zh-cn_image_0000002729464451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/jJINzcNPRo6yzTARxUm79g/zh-cn_image_0000002807502874.png)
  
 2. 查看崩溃日志中的Reason字段为OutOfMemory，明确应用进程崩溃原因是OOM故障。
  

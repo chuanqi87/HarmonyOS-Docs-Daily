@@ -5,6 +5,16 @@
  
 
 []()[]()
+#### DevEco Studio 26.0.1 Release
+
+
+- 工程级和模块级build-profile.json5的abiFilters字段支持配置为armv8m或riscv32，仅支持Lite Wearable设备使用。具体请参考[配置CPP](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp)。
+
+- 工程级和模块级build-profile.json5的filter下新增include字段，用于指定需要打包的Native产物，支持打包隐藏目录下的文件，但不支持隐藏文件。具体请参考[配置CPP](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp)。
+
+ 
+ 
+[]()[]()
 #### DevEco Studio 26.0.0 Release
 
 
@@ -467,7 +477,7 @@ warn、error
  
 如果历史工程的工程级build-profile.json5文件中signingConfigs下的name字段为空字符串，编译时会报错。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/V756ofnPTLGfwiMq3ub2Uw/zh-cn_image_0000002808766909.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/DfBpc800QqeUhPXqgUBYqw/zh-cn_image_0000002792863806.png)
  
 适配指导
  
@@ -509,7 +519,7 @@ warn、error
  
 如果历史工程使用了Form卡片并且在卡片页面文件（form_config.json文件src字段对应的值）中直接或间接引用了HSP模块，则编译会报错，并提示相关文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/v9zBOGcESNKiw5Yc6F1tIw/zh-cn_image_0000002808886989.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/uDJGhjIGQwq5R5OtZ_Zeog/zh-cn_image_0000002821823713.png)
  
 适配指导
  

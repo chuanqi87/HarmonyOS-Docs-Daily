@@ -10,23 +10,23 @@
     
      
 -       
-调用[cryptoFramework.createAsyKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair-1)，生成SM2密钥类型为SM2_256的非对称密钥对（KeyPair）。KeyPair对象中包括公钥PubKey、私钥PriKey。
+调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.convertKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-3)，转换SM2密钥类型为SM2_256的非对称密钥对（KeyPair）。KeyPair对象中包括公钥PubKey、私钥PriKey。
       
 如何生成SM2非对称密钥对，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：SM2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#sm2)和[随机生成非对称密钥对](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-asym-key-pair-randomly)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
      
      
 -       
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM2_256|SM3'，创建非对称密钥类型为SM2_256、摘要算法为SM3的Cipher实例，用于完成加解密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'SM2_256|SM3'，创建非对称密钥类型为SM2_256、摘要算法为SM3的Cipher实例，用于完成加解密操作。
      
      
 -       
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（KeyPair.PubKey），初始化加密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（KeyPair.PubKey），初始化加密Cipher实例。
       
 非对称密钥无加密参数，直接传入null。
      
      
 -       
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，传入明文，获取加密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，传入明文，获取加密后的数据。
       
 doFinal输出结果可能为null，在访问具体数据前，需要先判断结果是否为null，避免产生异常。
      
@@ -36,15 +36,15 @@ doFinal输出结果可能为null，在访问具体数据前，需要先判断结
     
      
 -       
-由于SM2算法的Cipher实例不支持重复init操作，需要调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，重新生成Cipher实例。
+由于SM2算法的Cipher实例不支持重复init操作，需要调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，重新生成Cipher实例。
      
      
 -       
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（KeyPair.PriKey）初始化解密Cipher实例。SM2无加密参数，直接传入null。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（KeyPair.PriKey）初始化解密Cipher实例。SM2无加密参数，直接传入null。
      
      
 -       
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，传入密文，获取解密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，传入密文，获取解密后的数据。
      
     
     
@@ -113,10 +113,12 @@ async function main() {
       console.info('decrypted result string:' + messageDecrypted);
     } else {
       console.error('decrypt failed.');
+      // ...
     }
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -182,10 +184,12 @@ function main() {
       console.info('decrypted result string:' + messageDecrypted);
     } else {
       console.error('decrypt failed.');
+      // ...
     }
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```

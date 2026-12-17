@@ -8,7 +8,7 @@ CounterV2组件用于精确调节数值，包含列表型、紧凑型、数值�
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以通过该组件更灵活地控制CounterV2的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/lzJUbNGFQgmaRJaSulPeaw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/18G1_Z5bT92zauUl_TZcsw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -318,7 +318,7 @@ CounterV2InlineStyleOptions定义了数值内联型CounterV2的属性和事件�
           
 默认值：0
           
-有效值范围：[min, max]，其中min和max分别对应CounterV2的最小值和最大值。
+取值范围：[min, max]，其中min和max分别对应CounterV2的最小值和最大值。
           
 值为undefined时，按默认值处理。
           
@@ -344,7 +344,7 @@ CounterV2InlineStyleOptions定义了数值内联型CounterV2的属性和事件�
           
 取值范围：[min, +∞)
           
-超出取值范围时（即设置值小于min），按min处理。
+超出取值范围时（即设置值小于min），min按max处理。
           
 值为undefined时，按默认值处理。
                  
@@ -375,7 +375,7 @@ CounterV2InlineStyleOptions定义了数值内联型CounterV2的属性和事件�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/cHiUfJAiSLCNbJJcvMzDfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/FL0M7TUmRoi5F1boIxMv_w/note_3.0-zh-cn.png)       
        
         
 - min应小于等于max。若min大于max，则按max处理。
@@ -501,11 +501,11 @@ CounterV2DateData的构造函数用于初始化日期对象。
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | year          | number          | 是          | 日期内联型的年份。取值范围：[1, 5000]。超出取值范围按默认值处理。        
+          | year          | number          | 是          | 日期内联型的年份。取值范围：[1, 5000]。默认值：1。超出取值范围按默认值处理。        
         
-          | month          | number          | 是          | 日期内联型的月份。取值范围：[1, 12]。超出取值范围按默认值处理。        
+          | month          | number          | 是          | 日期内联型的月份。取值范围：[1, 12]。默认值：1。超出取值范围按默认值处理。        
         
-          | day          | number          | 是          | 日期内联型的日。取值范围：[1, 31]。必须为合法日期，如month为2月时，day传入30将视为异常值，按默认值处理。超出取值范围按默认值处理。        
+          | day          | number          | 是          | 日期内联型的日。取值范围：[1, 31]。默认值：1。必须为合法日期，如month为2月时，day传入30将视为异常值，按默认值处理。超出取值范围按默认值处理。        
              
      
     
@@ -662,7 +662,7 @@ struct ListCounterExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/iy2mD_rVS5eWrcj9CLjoug/zh-cn_image_0000002793039414.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/0OHzWv3nRRSUXIZrbpLEsw/zh-cn_image_0000002834387507.gif)
     
     
      []()[]()     
@@ -698,7 +698,7 @@ struct CompactCounterExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/6PXXQW5OTleQF22o2UPu-g/zh-cn_image_0000002792879436.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/SBNCy7u5TEGtM4r12HSjzw/zh-cn_image_0000002805987818.gif)
     
     
      []()[]()     
@@ -737,7 +737,7 @@ struct NumberStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/rOjw2A_PQJma_Pex3mztpQ/zh-cn_image_0000002821839345.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/fLdmL36GQVSmP-gDAf3ZzQ/zh-cn_image_0000002834467507.gif)
     
     
      []()[]()     
@@ -772,7 +772,7 @@ struct DateStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/zdNCkqzCQ1mJnMnAo64IYw/zh-cn_image_0000002821759343.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/2zQpylYQREaX1cdeojs-Tg/zh-cn_image_0000002806147754.gif)
     
     
      []()[]()     
@@ -862,4 +862,4 @@ struct CounterPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/SXR933CRS2m4QEw5SaJ9Ug/zh-cn_image_0000002793039416.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/a4miAXtMSjqq85Wbjzx0Yg/zh-cn_image_0000002834387509.png)

@@ -67,7 +67,7 @@ vi ~/.bashrc
   
 在.bashrc文件的最后添加下面一行代码。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/xydvVCWnQHaDT19JkenpzA/zh-cn_image_0000002792878536.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/2w2VBSLyTw2cXsWKv6-17Q/zh-cn_image_0000002805986936.png)
   
 ```bash
 export PATH="$PATH:/xxx/depot_tools"
@@ -92,13 +92,13 @@ sudo apt install python
   
 直接输入指令sudo apt install python可能会安装失败，需要先输入sudo apt update更新一下可用包的最新列表。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mdtTA05IRoef00PwNM5ixg/zh-cn_image_0000002821838443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/iL9XFY63Tp28Rxc02hIuDg/zh-cn_image_0000002834466619.png)
   
 判断python是否安装成功：
   
 输入python显示python版本即可。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/qyU83VsVS9GzOP9kMRNFdg/zh-cn_image_0000002821758445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/GjG-U8txRwensk4NZK6a5Q/zh-cn_image_0000002806146866.png)
   
 
  
@@ -106,7 +106,7 @@ sudo apt install python
 []()[]()
 #### GN构建工程适配流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/ef3ldjh6SWGd63Jdl9-8bg/zh-cn_image_0000002793038508.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/81HF5kEPTB-ZWnsRzIHuHQ/zh-cn_image_0000002834386627.png)
  
 
 - 新增HarmonyOS平台的宏定义。
@@ -140,7 +140,7 @@ sudo apt install python
   
 这里主要在build/config/BUILDCONFIG.gn文件中适配HarmonyOS的default_compiler_configs和_default_toolchain。在GN工程里面，BUILDCONFIG.gn是第一位被解析的，里面定义的变量相当于全局变量，可以被后续所有的.gn文件使用。编译过程中可能会配置一些编译选项以及一些头文件搜索路径。default_compiler_configs指向的文件里面会包括一些默认的编译选项以及头文件搜索路径等等。_default_toolchain指向了一个工具链相关的函数。具体修改点如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/UmBuyZdPSTOHdIZVst9sBw/zh-cn_image_0000002792878538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/DnHUwsxuQa2H4NdQrbE5Hw/zh-cn_image_0000002805986938.png)
   
 
 - 
@@ -150,7 +150,7 @@ sudo apt install python
   
 此处ohos_sdk_native_root的值需要对应修改为自己本地HarmonyOS SDK中的native的路径。具体修改点如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/iyrqtv7zTUy3QD-gtJbxQA/zh-cn_image_0000002821838445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0T-k-m5SRzqpfObhusGoZg/zh-cn_image_0000002834466621.png)
   
 
 - 
@@ -158,7 +158,7 @@ sudo apt install python
   
 这里主要修改build/config/sysroot.gni文件，sysroot里面包含了许多头文件搜索路径，配置了sysroot之后，编译过程中会去该目录下搜索需要的头文件。SDK里面会提供大量的头文件，这些头文件都会放在sysroot目录下，所以需要引入HarmonyOS对应的sysroot。具体修改点如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Xzng6IzbT-iSeQ2_Ut6z0g/zh-cn_image_0000002821758447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/GFz6YqUvQ5S6yX1RWWMoow/zh-cn_image_0000002806146868.png)
   
 
 - 
@@ -166,7 +166,7 @@ sudo apt install python
   
 这里主要修改build/toolchain/toolchain.gni文件，在该文件中配置HarmonyOS对应的clang版本号。具体修改点如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/ZKGD5s6MSLm00kfWBNj-qg/zh-cn_image_0000002793038510.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/coDqAqqbQKqE4shc1eiYXg/zh-cn_image_0000002834386629.png)
   
 
 - 
@@ -285,17 +285,17 @@ ohos_clang_toolchain("ohos_clang_x86_64") {
   
 主要修改/build/toolchain/gcc_toolchain.gni文件。GN工程里面默认会配置gcc_toolchain，里面会包括一些tool，例如tool("cc")、tool("cxx")、tool("tolink")等等，编译不同的内容时调用其对应的配置项。这里主要是需要修改tool("solink")、tool("solink_module")中的rspfile_content配置以及tool("link")中的link_comand配置。需要在gcc_toolchain.gni中template("gcc_toolchain")下添加几个参数（libs_section_prefix、libs_section_postfix 、solink_libs_section_prefix、solink_libs_section_postfix ）的识别。这几个参数是指向了上一步骤中配置的用于启动引导程序的.o文件。这些参数会在需要修改的rspfile_content、link_comand参数中用到。具体修改如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ua4LVLXFTNCRGJVyjfYlrQ/zh-cn_image_0000002792878540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/pCCRlnzUQfi7pyIzBBKl7Q/zh-cn_image_0000002805986940.png)
   
 修改tool("solink")和tool("solink_module")中的rspfile_content为rspfile_content = "-Wl,--whole-archive {{inputs}} {{solibs}} -Wl,--no-whole-archive $solink_libs_section_prefix {{libs}} $solink_libs_section_postfix"，这里需要用到刚刚定义的参数信息。具体修改如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/ChKrkVhMSWyp9o6F7u8vgw/zh-cn_image_0000002821838447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/oSTErlRlQSqyM-xQtcVsBA/zh-cn_image_0000002834466623.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/1Io2qNeTSE244Syept11jA/zh-cn_image_0000002821758449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/mEKe_meWTqGY86YdIpFbPg/zh-cn_image_0000002806146870.png)
   
 修改tool("link")中link_command为link_command = "$ld {{ldflags}}${extra_ldflags} -o \"$unstripped_outfile\" $libs_section_prefix $start_group_flag @\"$rspfile\" {{solibs}} {{libs}} $end_group_flag $libs_section_postfix"，这里需要用到刚刚定义的参数信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Mpnxshy8RJCUEQ7zJEtIQA/zh-cn_image_0000002793038512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/AI1NSAm5T_SAIv7CiQ9p1Q/zh-cn_image_0000002834386631.png)
   
 
 - 
@@ -391,7 +391,7 @@ build/config/compiler/BUILD.gn中增加对is_ohos的判断
   
 保证可以正确走HarmonyOS支持的编译分支。这里主要是为了防止clang版本号校验失败导致异常。具体修改如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/irMbmnmwS7KGNAh1TC6G5g/zh-cn_image_0000002792878542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/5jpgu7Q5Thi6NFvQ5z6WIg/zh-cn_image_0000002805986942.png)
   
 
 - 
@@ -401,15 +401,15 @@ build/config/compiler/BUILD.gn中增加对is_ohos的判断
   
 修改modules/video_capture的BUILD.gn。具体修改如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/YdqmZFjTQISvbqvg1KKORw/zh-cn_image_0000002821838449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/3IQyACN2SE-2WpcEU91mow/zh-cn_image_0000002834466625.png)
   
 修改third_party/zlib的BUILD.gn。具体修改如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/ddLmU4n8TO6hbTxoK_s8Wg/zh-cn_image_0000002821758451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/kxTZ7VrvSr2tufB1Sy3byg/zh-cn_image_0000002806146872.png)
   
 修改third_party/libevent中的BUILD.gn。HarmonyOS SDK中没有queue.h头文件，需要使用compat dir目录下的queue.h头文件。具体修改如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/bJvDPEsjRFmVhQb-jtWd-A/zh-cn_image_0000002793038514.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/nbiC32k0Ryqqe6RwcIfvXg/zh-cn_image_0000002834386633.png)
   
 
 - 
@@ -446,7 +446,7 @@ Assertion failed. Unsupported ARM OS
   
 问题详情：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/HVZY_XsKRXKpLhitNZx52g/zh-cn_image_0000002792878544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/-sVnfpg3RNihK9DwBj_W-g/zh-cn_image_0000002805986944.png)
   
 问题原因/解决措施：
   
@@ -456,7 +456,7 @@ Assertion failed. Unsupported ARM OS
   
 修改third_party/zlib的BUILD.gn文件。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/0XiOIN-wQ4izaQV-KGlMng/zh-cn_image_0000002821838451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/44uZ0bm4SGm7Ym0oOJRuOg/zh-cn_image_0000002834466627.png)
   
 
 - 
@@ -464,7 +464,7 @@ python找不到pkg-config文件：No such file or directory: 'pkg-config'
   
 问题详情：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nV4gbV1CRxW9pwmlsWBVmg/zh-cn_image_0000002821758453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Mzs4GonfSI-7HJCqWWk_Rw/zh-cn_image_0000002806146874.png)
   
 问题原因/解决措施：
   
@@ -482,7 +482,7 @@ Unknown command line argument '-split-threshold-for-reg-with-hint=0'
   
 问题详情：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ie3QQ2PPTV2DFOchTRrdVg/zh-cn_image_0000002793038516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/9RQjiiuYREqnd-CYfknbXA/zh-cn_image_0000002834386635.png)
   
 问题原因/解决措施：
   
@@ -492,7 +492,7 @@ Unknown command line argument '-split-threshold-for-reg-with-hint=0'
   
 在build/config/compiler/BUILD.gn中删除以下配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/hGg-k-F1QKeRKJnRNLMrDQ/zh-cn_image_0000002792878546.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Rn_Q2yTiQ-yAZeEJTKT8Dw/zh-cn_image_0000002805986946.png)
   
 
 - 
@@ -500,13 +500,13 @@ WARN类型导致的ERROR
   
 问题详情：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/9p6NggrVQE-52C4RwVsB1Q/zh-cn_image_0000002821838453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_OesiWf5Rlyk08rhNNayhA/zh-cn_image_0000002834466629.png)
   
 问题原因/解决措施：
   
 编译器驱动程序有时（很少）会在调用之前发出警告。实际的链接器需要确保这些警告是否也被视为致命错误。为了避免编译中出现因警告而造成出错，可以添加编译参数treat_warnings_as_errors = false，或者去除config(treat_warnings_as_errors)中配置的“-Werror”，详情如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/8ME7MBjZTJmlP42QtJrIAg/zh-cn_image_0000002821758455.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/7-JbTUxbRd6xApU1MvyV9g/zh-cn_image_0000002806146876.png)
   
 具体修改：
   
@@ -514,13 +514,13 @@ WARN类型导致的ERROR
 - 
 添加编译指令配置项treat_warnings_as_errors （建议使用）
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/89wAPo_YQxWCZZ57kqYqIQ/zh-cn_image_0000002793038518.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/OsF7I-_xTvuRWQOtyXGd8A/zh-cn_image_0000002834386637.png)
   
 
 - 
 修改源代码，在build/config/compiler/BUILD.gn中删除以下配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/7GskUuSMSU6IDhPdrEFWLg/zh-cn_image_0000002792878548.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/d-t0zA-UQUWi8aADQJkRGA/zh-cn_image_0000002805986948.png)
   
 
   
@@ -530,7 +530,7 @@ error: reinterpret_cast from 'pthread_t' (aka 'unsigned long') to 'rtc::Platform
   
 问题详情：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/VFMC4-tnQhqup8YZjl4M5w/zh-cn_image_0000002821838455.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/VUP0IrhIT0WansfQTFGEOw/zh-cn_image_0000002834466631.png)
   
 问题原因/解决措施：
   
@@ -542,13 +542,13 @@ rtc_base/platform_thread_types.cc未识别到is_ohos导致内部走错分支导�
 - 
 首先需要在根目录的BUILD.gn中配置识别HarmonyOS系统的变量is_ohos：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/mnqj1qjoRumzV1q7mDh4jA/zh-cn_image_0000002821758457.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/LZ_z3XfzSs2H0G_ZFO5vQw/zh-cn_image_0000002806146878.png)
   
 
 - 
 修改rtc_base/platform_thread_types.cc业务代码：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/FCUuCFV3T7eQuRjZdcXtxg/zh-cn_image_0000002793038520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/pzincVOcT9-XHvVgiTnk8w/zh-cn_image_0000002834386639.png)
   
 
   
@@ -560,7 +560,7 @@ fatal error: 'sys/queue.h' file not found
   
 问题详情：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/qt3bkPdaTeq2ZyuQCefq7Q/zh-cn_image_0000002792878550.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/6HVmLUGVSuqEg9cGBRgKjA/zh-cn_image_0000002821838457.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Qi9wlV5qQquvI0WqGTc1nQ/zh-cn_image_0000002805986950.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/aqNyParOQk-8zry8V7EDtA/zh-cn_image_0000002834466633.png)
   
 问题原因/解决措施：
   
@@ -572,4 +572,4 @@ fatal error: 'sys/queue.h' file not found
   
 修改third_party/libevent中的BUILD.gn。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/J_FbhsijSNu4HeSQCwJOnQ/zh-cn_image_0000002821758459.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/lS31CPg5QEyCZwhVIbom-A/zh-cn_image_0000002806146880.png)

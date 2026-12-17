@@ -11,7 +11,7 @@
      
 应用使用[HdsListItem (列表项)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdslistitem)组件实现多设备上的系统列表的横滑动效按钮的内容和样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/6bTFQAVRSR2yW3smgglfvg/zh-cn_image_0000002821757241.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/18O2oqvVSzy5ANTvtjfvMQ/zh-cn_image_0000002834465395.gif)
     
     
      []()[]()     

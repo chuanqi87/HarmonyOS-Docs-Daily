@@ -110,7 +110,7 @@ napi_call_threadsafe_function_with_priority根据指定的入队方式执行。
 - 参考文档：
      
      
-[如何在C++调用从ArkTS传递过来的function](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-ndk-26)
+[如何在C++调用从ArkTS传递过来的function](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ndk-development-faq-0006)
     
     
      []()[]()     
@@ -310,11 +310,11 @@ napi_call_threadsafe_function执行顺序不符合预期
      
 原本期望的执行顺序是 a -> b -> c
      
+```cpp
 posttask(a);
-     
 posttask(b);
-     
 posttask(c);
+```
      
 但是实际的执行顺序是 b -> a -> c
      

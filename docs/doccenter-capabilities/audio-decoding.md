@@ -30,7 +30,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/yZE3JGeLSO2YSUgLA6j1Tw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/mXOYR3rpQ6ClZKWbUmkEKQ/note_3.0-zh-cn.png)      
       
 通过MP3音频编码流程生成的码流无法直接通过MP3音频解码流程进行解码。建议通过（PCM码流->MP3音频编码->封装->解封装->MP3音频解码）流程进行。
      
@@ -59,7 +59,7 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/WTHGD_pEQaGIG6ZEUbTjyA/zh-cn_image_0000002821757481.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/bpAccq8hRVemJidQfLfzgQ/zh-cn_image_0000002806145896.png)
     
     
      []()[]()     
@@ -71,7 +71,7 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
 target_link_libraries(sample PUBLIC libnative_media_acodec.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/3i6oiTovRmm4D1EQc7_UIg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/zovQ34lNT22bBprmoXKiZg/note_3.0-zh-cn.png)       
        
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
       
@@ -153,7 +153,7 @@ int32_t AudioDecoder::CreateByName(const std::string &codecMime)
        
 示例中的CodecUserData为应用自定义的透传数据结构，用于在回调线程与消费线程之间传递buffer队列。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/CK2UYcpzTpeTNmK03iPtJw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/vy5ireXgSUWrHvF_o2CsIw/caution_3.0-zh-cn.png)         
          
 请勿在回调中调用解码器的相关接口或进行耗时操作。
         
@@ -255,7 +255,7 @@ void SampleCallback::OnNewOutputBuffer(OH_AVCodec *codec, uint32_t index, OH_AVB
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/qXk1KaJZRX-I_bP-PtRLFQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/62B_gXBBQ9ieAxIYDHIL2w/note_3.0-zh-cn.png)         
          
 isDecFirstFrame分支内部调用OH_VideoDecoder_GetOutputDescription()，该接口声明于native_avcodec_videodecoder.h，属于视频解码库。示例中isDecFirstFrame分支与时域层级信息的获取（GetTemporalLayerID()）为视频解码场景的扩展逻辑，音频解码场景不会生效，可忽略。
         
@@ -306,31 +306,30 @@ target_link_libraries(sample PUBLIC libnative_drm.so)
 使用示例:
        
 ```
-// 根据DRM信息创建指定的DRM系统, 以创建"com.wiseplay.drm"为例。
-MediaKeySystem *system = nullptr;
-int32_t ret = OH_MediaKeySystem_Create("com.wiseplay.drm", &system);
-if (system == nullptr) {
-    printf("create media key system failed");
-    return;
-}
+int32_t AudioDecoder::SetDecryptionConfig()
+{
+    // 根据DRM信息创建指定的DRM系统，以创建“com.wiseplay.drm”为例。
+    MediaKeySystem *system = nullptr;
+    int32_t ret = OH_MediaKeySystem_Create("com.wiseplay.drm", &system);
+    CHECK_AND_RETURN_RET_LOG(ret == DRM_ERR_OK && system != nullptr, AVCODEC_SAMPLE_ERR_ERROR,
+        "Create media key system failed, ret: %{public}d", ret);
+    
+    // 创建解密会话。
+    MediaKeySession *session = nullptr;
+    DRM_ContentProtectionLevel contentProtectionLevel = CONTENT_PROTECTION_LEVEL_SW_CRYPTO;
+    ret = OH_MediaKeySystem_CreateMediaKeySession(system, &contentProtectionLevel, &session);
+    CHECK_AND_RETURN_RET_LOG(ret == DRM_ERR_OK && session != nullptr, AVCODEC_SAMPLE_ERR_ERROR,
+        "Create media key session failed, ret: %{public}d", ret);
+    
+    // 获取许可证请求、设置许可证响应等。
+    // 设置解密配置，即将解密会话、安全通路标志（当前音频解密不支持安全通路，应设置为false）设置到解码器中。
+    bool secureAudio = false;
+    ret = OH_AudioCodec_SetDecryptionConfig(decoder_, session, secureAudio);
+    CHECK_AND_RETURN_RET_LOG(ret == AV_ERR_OK, AVCODEC_SAMPLE_ERR_ERROR,
+        "Set decryption config failed, ret: %{public}d", ret);
 
-// 创建解密会话。
-MediaKeySession *session = nullptr;
-DRM_ContentProtectionLevel contentProtectionLevel = CONTENT_PROTECTION_LEVEL_SW_CRYPTO;
-ret = OH_MediaKeySystem_CreateMediaKeySession(system, &contentProtectionLevel, &session);
-if (ret != DRM_ERR_OK) {
-    // 如创建失败，请查看DRM接口文档及日志信息。
-    printf("create media key session failed.");
-    return;
+    return AVCODEC_SAMPLE_ERR_OK;
 }
-if (session == nullptr) {
-    printf("media key session is nullptr.");
-    return;
-}
-// 获取许可证请求、设置许可证响应等。
-// 设置解密配置, 即将解密会话、安全通路标志(当前音频解密不支持安全通路，应设置为false)设置到解码器中。
-bool secureAudio = false;
-ret = OH_AudioCodec_SetDecryptionConfig(audioDec_, session, secureAudio);
 ```
       
       
@@ -339,11 +338,11 @@ ret = OH_AudioCodec_SetDecryptionConfig(audioDec_, session, secureAudio);
        
 配置选项key值说明：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/q8EZMOrYSXuhbAdZr1cB9A/zh-cn_image_0000002821757483.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/MSCa2wYETSSqIM533aLPSA/zh-cn_image_0000002806145898.png)
        
 各音频解码类型参数范围说明：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/OIxJR7sqTn-b49k8CGGPTQ/zh-cn_image_0000002793037546.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/1VtRf3pvRd-rskrTVUhBGg/zh-cn_image_0000002834385657.png)
        
 从API version 20开始，支持通过[OH_AVCapability_GetAudioSupportedSampleRateRanges](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcapability-h#oh_avcapability_getaudiosupportedsamplerateranges)接口进行采样率范围能力查询，以下几种音频解码类型支持对范围内的任意采样率进行解码：
        
@@ -449,57 +448,59 @@ target_link_libraries(sample PUBLIC libnative_media_avcencinfo.so)
 使用示例：
        
 ```
-OH_AVBuffer *buffer = ...; // 待解密的输入buffer，获取方式可参考步骤9。
-uint32_t keyIdLen = DRM_KEY_ID_SIZE;
-uint8_t keyId[] = {
-    0xd4, 0xb2, 0x01, 0xe4, 0x61, 0xc8, 0x98, 0x96,
-    0xcf, 0x05, 0x22, 0x39, 0x8d, 0x09, 0xe6, 0x28};
-uint32_t ivLen = DRM_KEY_IV_SIZE;
-uint8_t iv[] = {
-    0xbf, 0x77, 0xed, 0x51, 0x81, 0xde, 0x36, 0x3e,
-    0x52, 0xf7, 0x20, 0x4f, 0x72, 0x14, 0xa3, 0x95};
-uint32_t encryptedBlockCount = 0;
-uint32_t skippedBlockCount = 0;
-uint32_t firstEncryptedOffset = 0;
-uint32_t subsampleCount = 1;
-DrmSubsample subsamples[1] = { { .clearHeaderLen = 0x10, .payLoadLen = 0x16 } };
-// 创建CencInfo实例。
-OH_AVCencInfo *cencInfo = OH_AVCencInfo_Create();
-if (cencInfo == nullptr) {
-    // 异常处理。
+void AudioDecoder::SetAVBuffer(OH_AVBuffer *buffer)
+{
+    uint32_t keyIdLen = DRM_KEY_ID_SIZE;
+    uint8_t keyId[] = {
+        0xd4, 0xb2, 0x01, 0xe4, 0x61, 0xc8, 0x98, 0x96,
+        0xcf, 0x05, 0x22, 0x39, 0x8d, 0x09, 0xe6, 0x28};
+    uint32_t ivLen = DRM_KEY_IV_SIZE;
+    uint8_t iv[] = {
+        0xbf, 0x77, 0xed, 0x51, 0x81, 0xde, 0x36, 0x3e,
+        0x52, 0xf7, 0x20, 0x4f, 0x72, 0x14, 0xa3, 0x95};
+    uint32_t encryptedBlockCount = 0;
+    uint32_t skippedBlockCount = 0;
+    uint32_t firstEncryptedOffset = 0;
+    uint32_t subsampleCount = 1;
+    DrmSubsample subsamples[1] = { { .clearHeaderLen = 0x10, .payLoadLen = 0x16 } };
+    // 创建CencInfo实例。
+    OH_AVCencInfo *cencInfo = OH_AVCencInfo_Create();
+    if (cencInfo == nullptr) {
+        // 异常处理。
+    }
+    // 设置解密算法。
+    OH_AVErrCode errNo = OH_AVCencInfo_SetAlgorithm(cencInfo, DRM_ALG_CENC_AES_CTR);
+    if (errNo != AV_ERR_OK) {
+        // 异常处理。
+    }
+    // 设置KeyId和Iv。
+    errNo = OH_AVCencInfo_SetKeyIdAndIv(cencInfo, keyId, keyIdLen, iv, ivLen);
+    if (errNo != AV_ERR_OK) {
+        // 异常处理。
+    }
+    // 设置Sample信息。
+    errNo = OH_AVCencInfo_SetSubsampleInfo(cencInfo, encryptedBlockCount, skippedBlockCount, firstEncryptedOffset,
+        subsampleCount, subsamples);
+    if (errNo != AV_ERR_OK) {
+        // 异常处理。
+    }
+    // 设置模式：KeyId、Iv和SubSamples已被设置。
+    errNo = OH_AVCencInfo_SetMode(cencInfo, DRM_CENC_INFO_KEY_IV_SUBSAMPLES_SET);
+    if (errNo != AV_ERR_OK) {
+        // 异常处理。
+    }
+    // 将CencInfo设置到AVBuffer中。
+    errNo = OH_AVCencInfo_SetAVBuffer(cencInfo, buffer);
+    if (errNo != AV_ERR_OK) {
+        // 异常处理。
+    }
+    // 销毁CencInfo实例。
+    errNo = OH_AVCencInfo_Destroy(cencInfo);
+    if (errNo != AV_ERR_OK) {
+        // 异常处理。
+    }
+    cencInfo = nullptr;
 }
-// 设置解密算法。
-OH_AVErrCode errNo = OH_AVCencInfo_SetAlgorithm(cencInfo, DRM_ALG_CENC_AES_CTR);
-if (errNo != AV_ERR_OK) {
-    // 异常处理。
-}
-// 设置KeyId和Iv。
-errNo = OH_AVCencInfo_SetKeyIdAndIv(cencInfo, keyId, keyIdLen, iv, ivLen);
-if (errNo != AV_ERR_OK) {
-    // 异常处理。
-}
-// 设置Sample信息。
-errNo = OH_AVCencInfo_SetSubsampleInfo(cencInfo, encryptedBlockCount, skippedBlockCount, firstEncryptedOffset,
-    subsampleCount, subsamples);
-if (errNo != AV_ERR_OK) {
-    // 异常处理。
-}
-// 设置模式：KeyId、Iv和SubSamples已被设置。
-errNo = OH_AVCencInfo_SetMode(cencInfo, DRM_CENC_INFO_KEY_IV_SUBSAMPLES_SET);
-if (errNo != AV_ERR_OK) {
-    // 异常处理。
-}
-// 将CencInfo设置到AVBuffer中。
-errNo = OH_AVCencInfo_SetAVBuffer(cencInfo, buffer);
-if (errNo != AV_ERR_OK) {
-    // 异常处理。
-}
-// 销毁CencInfo实例。
-errNo = OH_AVCencInfo_Destroy(cencInfo);
-if (errNo != AV_ERR_OK) {
-    // 异常处理。
-}
-cencInfo = nullptr;
 ```
       
       
@@ -695,7 +696,7 @@ int32_t AudioDecoder::Stop()
 -        
 调用OH_AudioCodec_Destroy()销毁解码器实例，释放资源。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/xDRWqqYcTraT7IUSuC72bg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/oWXQxRhwRXGUrAkRcr7-pA/note_3.0-zh-cn.png)         
          
 禁止重复销毁解码器。
         

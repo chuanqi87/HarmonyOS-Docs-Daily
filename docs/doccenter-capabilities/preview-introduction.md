@@ -127,7 +127,7 @@ Preview Kit支持图片、视频、音频、文本、html进行查看，表中�
      []()[]()     
 #### 文件预览基本概念
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/_nsvNGcfRYC7mTBl8RPZhg/zh-cn_image_0000002821838137.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/E_A5Q_WmS3WYR052qeMkDA/zh-cn_image_0000002806146558.png)
      
       
 -        

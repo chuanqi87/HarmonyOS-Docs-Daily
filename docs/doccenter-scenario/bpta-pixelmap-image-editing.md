@@ -133,7 +133,7 @@ PixelMap（参考[Interface（PixelMap）](https://developer.huawei.com/consumer
 
 获取图片信息展示在页面中。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/C9QFyozBQUeBPoXp78XcGw/zh-cn_image_0000002701095653.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/f0T6T8UqS7-jzobCErlnog/zh-cn_image_0000002807108432.png)
  
  
 []()[]()
@@ -215,7 +215,7 @@ List() {
 
 在编辑图片时，将图片按照1:1、4:3或16:9进行裁剪。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/HAMQXxx2RCW60epQR5vxHQ/zh-cn_image_0000002701055737.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/JmYASHIHRUKY0nVhpnbOnQ/zh-cn_image_0000002807108436.gif)
  
  
 []()[]()
@@ -223,7 +223,7 @@ List() {
 
 通过[crop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#crop9-1)方法，根据输入的尺寸对图片进行裁剪。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/EOK84W-lSOSmvIb0wgVdgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/voascP9ES9yZbVW0LranIw/note_3.0-zh-cn.png) 
 
 图片裁剪尺寸取值范围不能超过图片的宽高。
  
@@ -383,7 +383,7 @@ export async function rectangle(pixelMap: PixelMap, width: number, height: numbe
 
 通过滑动Slider，在横向/纵向调节图片位置。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/0UoLkUC-SaafHHF7bahDfg/zh-cn_image_0000002671335926.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/-1N2QI_BSduv4ZUFsPM2PA/zh-cn_image_0000002806948528.gif)
  
  
 []()[]()
@@ -537,7 +537,7 @@ async translateImage(moveValue: TranslateValue) {
 
 单击图片旋转按钮，改变图片显示方向。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/KiBYfWPITN6DZqpYs-BoVw/zh-cn_image_0000002671176072.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/s23Nf5SvS6uSOeS-oLlLNQ/zh-cn_image_0000002806948522.gif)
  
  
 []()[]()
@@ -598,7 +598,7 @@ private async applyTransforms(px: PixelMap, rotationAngle: number, isMirrored: b
 
 单击镜像翻转图标，使图片进行水平翻转。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nAw2QOwTTmKUX-QLc81Xow/zh-cn_image_0000002701095655.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Q3pkkAR3TWyzq1b0GDZKsA/zh-cn_image_0000002835388183.gif)
  
  
 []()[]()
@@ -665,7 +665,7 @@ private async applyTransforms(px: PixelMap, rotationAngle: number, isMirrored: b
 
 滑动Slider，图片按照比例进行缩小或放大。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/jG5j4Zr_S4SOBTrOJrZdbA/zh-cn_image_0000002701055781.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Z5b3aaYQRLeU18cwGyYcUA/zh-cn_image_0000002807108428.gif)
  
  
 []()[]()
@@ -719,7 +719,7 @@ async editImageScale(scale: number) {
 
 滑动Slider，调节图片显示亮度。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ARRlYMxGQ7KFqAQGNZ6GEg/zh-cn_image_0000002671335972.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/2NHQUsb-QdGZcnVMzV4GHA/zh-cn_image_0000002807108430.gif)
  
  
 []()[]()
@@ -935,7 +935,7 @@ Slider({
 
 滑动Slider，调节图片透明度。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/yc7XDfuCQMCtS98EuvuoyA/zh-cn_image_0000002671176144.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/l31ze3_eRWWpefXHYohyZw/zh-cn_image_0000002807108434.gif)
  
  
 []()[]()
@@ -995,7 +995,7 @@ async adjustImage(currentAdjustData: number[]) {
 
 滑动Slider，调节图片饱和度。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/plah2K0aSAS6z9a3PYONRA/zh-cn_image_0000002701095731.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/vwgBnOoIQmSkEuEt0a6ILw/zh-cn_image_0000002835548155.gif)
  
  
 []()[]()
@@ -1140,7 +1140,7 @@ async adjustImage(currentAdjustData: number[]) {
 
 选中黑白滤镜，图片显示黑白效果。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Zf8VFaebS6OEEPumD3k8MA/zh-cn_image_0000002701055811.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/_jdukzyLQhutJB_VF2VvLA/zh-cn_image_0000002835388177.png)
  
  
 []()[]()
@@ -1221,7 +1221,7 @@ ForEach(this.filterData, (item: filterDataType, index: number) => {
 
 选中高亮滤镜，图片显示高亮效果。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/QSC1jW8qQ2Cfy5253SxiQA/zh-cn_image_0000002671336002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/N1KXYOfiQROdMlSZV77dVw/zh-cn_image_0000002835548157.png)
  
  
 []()[]()
@@ -1281,7 +1281,7 @@ async handleFilter(type: FilterType) {
 
 选中反转滤镜，图片显示反转效果。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/tRi8d_fLTJOFWi30fJlkOg/zh-cn_image_0000002671176146.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/4Xo_qxcGRY6zrxS1qWc4fg/zh-cn_image_0000002835548161.png)
  
  
 []()[]()
@@ -1341,7 +1341,7 @@ async handleFilter(type: FilterType) {
 
 选中模糊滤镜，图片显示模糊效果。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/WiBRbL3hT4m54C68KBUirA/zh-cn_image_0000002701095733.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/SCpCAVr-SmCCO8DomT3mcA/zh-cn_image_0000002835548159.png)
  
  
 []()[]()

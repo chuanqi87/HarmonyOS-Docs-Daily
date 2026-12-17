@@ -8,7 +8,7 @@
  
 在一个窗口内，设置了独占控制的组件上的事件如果首先响应，则本次交互只允许此组件上设置的事件响应，窗口内其他组件上的事件不会响应。该能力适用于需要在组件优先响应后阻止同窗口内其他组件事件响应的场景，可减少多组件事件同时响应带来的交互冲突。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/QBby6yKKRRCD7je_qfi0Mg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ILtp9SydTzeVHi0qT8AJKQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -143,4 +143,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/N-9xHmD6TJaKu7BOznPmXg/zh-cn_image_0000002793038730.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/59lqu3ELRBy97JzIWbzNhA/zh-cn_image_0000002834386849.gif)

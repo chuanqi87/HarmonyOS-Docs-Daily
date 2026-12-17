@@ -305,7 +305,7 @@ int32_t OH_Asset_PreQuery(const Asset_Attr *query, uint32_t queryCnt, Asset_Blob
         
           | uint32_t queryCnt          | 关键资产查询条件的个数。        
         
-          | [Asset_Blob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-assettype-asset-blob) *challenge          | 挑战值，在后续调用[OH_Asset_Query](#oh_asset_query)时使用。        
+          | [Asset_Blob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-assettype-asset-blob) *challenge          | 挑战值，在后续调用[OH_Asset_Query()](#oh_asset_query)时使用。        
              
      
      
@@ -449,7 +449,7 @@ int32_t OH_Asset_PostQuery(const Asset_Attr *handle, uint32_t handleCnt)
                
           | 参数项          | 描述        
                       
-          | const [Asset_Attr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-assettype-asset-attr) *handle          | 待处理的查询句柄，当前包含[OH_Asset_PreQuery](#oh_asset_prequery)执行成功返回的挑战值。        
+          | const [Asset_Attr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-assettype-asset-attr) *handle          | 待处理的查询句柄，当前包含[OH_Asset_PreQuery()](#oh_asset_prequery)执行成功返回的挑战值。        
         
           | uint32_t handleCnt          | 句柄属性集合中元素的个数。        
              
@@ -567,7 +567,7 @@ Asset_Attr *OH_Asset_ParseAttr(const Asset_Result *result, Asset_Tag tag)
                
           | 参数项          | 描述        
                       
-          | const [Asset_Result](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-assettype-asset-result) *result          | 从[OH_Asset_Query](#oh_asset_query)中获取的查询结果。        
+          | const [Asset_Result](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-assettype-asset-result) *result          | 从[OH_Asset_Query()](#oh_asset_query)中获取的查询结果。        
         
           | [Asset_Tag](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-asset-type-h#asset_tag) tag          | 待获取的属性标签。        
              
@@ -603,7 +603,7 @@ void OH_Asset_FreeBlob(Asset_Blob *blob)
                
           | 参数项          | 描述        
                       
-          | [Asset_Blob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-assettype-asset-blob) *blob          | 从[OH_Asset_PreQuery](#oh_asset_prequery)获取的挑战值。        
+          | [Asset_Blob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-assettype-asset-blob) *blob          | 从[OH_Asset_PreQuery()](#oh_asset_prequery)获取的挑战值。        
              
      
     
@@ -627,4 +627,4 @@ void OH_Asset_FreeResultSet(Asset_ResultSet *resultSet)
                
           | 参数项          | 描述        
                       
-          | [Asset_ResultSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-assettype-asset-resultset) *resultSet          | 从[OH_Asset_Query](#oh_asset_query)得到的查询结果列表。
+          | [Asset_ResultSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-assettype-asset-resultset) *resultSet          | 从[OH_Asset_Query()](#oh_asset_query)得到的查询结果列表。

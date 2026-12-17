@@ -106,4 +106,4 @@ Tid:29060, Name:com.hx.example
 []()[]()
 #### 修改建议
 
-降低业务执行频次，或将其放到子线程执行，参考文档[使用多线程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#section32971936174416)。
+降低业务执行频次，或将其放到子线程执行，参考文档[使用多线程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#使用多线程能力)。

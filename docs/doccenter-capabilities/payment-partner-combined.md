@@ -15,7 +15,7 @@
      
 华为支付收银台合单支付展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/te5THNyORq2QmCaUweTGNw/zh-cn_image_0000002821758119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/FYzSYvy3TuSLs42EEceuMQ/zh-cn_image_0000002834386299.png)
     
     
      []()[]()     
@@ -23,7 +23,7 @@
      
 开发者通过接入Payment Kit合单支付，可以将多个子订单合并到同一个主订单里完成支付。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Q9k7_tL2THq6Bi8NtjPDTw/zh-cn_image_0000002793038182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/W1NGKrPlR8aXcPCSf6Guwg/zh-cn_image_0000002805986610.png)
      
       
 -        
@@ -75,7 +75,7 @@ Payment Kit服务端异步处理支付完成后，会调用商户预下单时通
       
       
 -        
-商户服务器收到支付结果回调响应后，使用[SM2验签方式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)对支付结果进行验签。
+商户服务器收到支付结果回调响应后，使用[SM2验签](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#验签规则)方式对支付结果进行验签。
       
      
     
@@ -83,7 +83,7 @@ Payment Kit服务端异步处理支付完成后，会调用商户预下单时通
      []()[]()     
 #### 接口说明
      
-接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
+接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice)。
      
       
                

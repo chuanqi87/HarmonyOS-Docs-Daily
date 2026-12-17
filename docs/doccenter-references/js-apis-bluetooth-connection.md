@@ -6,7 +6,7 @@
     
 connection模块提供了蓝牙设备的配对、连接、状态查询、设备扫描发现、扫描模式设置、电量信息获取及事件订阅等能力，适用于需要在应用中实现蓝牙设备发现、配对、连接和信息查询的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/nQpLSQ7IQ8idulLgLtCJSA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/wBngAFwfTJm-UXl8NcCFIA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -167,7 +167,7 @@ pairDevice(deviceId: string, callback: AsyncCallback<void>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 需要配对的对端蓝牙设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 需要配对的对端蓝牙设备地址，例如："11:22:33:44:55:66"。        
         
           | callback          | AsyncCallback<void>          | 是          | 回调函数。当配对成功，err为undefined，否则为错误对象。        
              
@@ -237,7 +237,7 @@ pairDevice(deviceId: string): Promise<void>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 需要配对的对端蓝牙设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 需要配对的对端蓝牙设备地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -397,7 +397,7 @@ getRemoteDeviceName(deviceId: string): string
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备的地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备的地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -438,7 +438,7 @@ getRemoteDeviceName(deviceId: string): string
 ```js
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-    let remoteDeviceName: string = connection.getRemoteDeviceName('XX:XX:XX:XX:XX:XX');
+    let remoteDeviceName: string = connection.getRemoteDeviceName('11:22:33:44:55:66');
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
 }
@@ -470,7 +470,7 @@ getRemoteDeviceName(deviceId: string, alias?: boolean): string
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备的地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备的地址，例如："11:22:33:44:55:66"。        
         
           | alias          | boolean          | 否          |           
 表示是否获取对端蓝牙设备别名。
@@ -519,7 +519,7 @@ getRemoteDeviceName(deviceId: string, alias?: boolean): string
 ```js
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-    let remoteDeviceName: string = connection.getRemoteDeviceName('XX:XX:XX:XX:XX:XX', true);
+    let remoteDeviceName: string = connection.getRemoteDeviceName('11:22:33:44:55:66', true);
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
 }
@@ -553,7 +553,7 @@ getRemoteDeviceClass(deviceId: string): DeviceClass
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备的地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备的地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -598,7 +598,7 @@ Permission denied.
 ```js
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-    let remoteDeviceClass: connection.DeviceClass = connection.getRemoteDeviceClass('XX:XX:XX:XX:XX:XX');
+    let remoteDeviceClass: connection.DeviceClass = connection.getRemoteDeviceClass('11:22:33:44:55:66');
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
 }
@@ -626,7 +626,7 @@ getRemoteDeviceTransport(deviceId: string): BluetoothTransport
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备的地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备的地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -663,7 +663,7 @@ getRemoteDeviceTransport(deviceId: string): BluetoothTransport
 ```js
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-    let transport: connection.BluetoothTransport = connection.getRemoteDeviceTransport('XX:XX:XX:XX:XX:XX');
+    let transport: connection.BluetoothTransport = connection.getRemoteDeviceTransport('11:22:33:44:55:66');
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
 }
@@ -695,7 +695,7 @@ getRemoteProfileUuids(deviceId: string, callback: AsyncCallback<Array<ProfileUui
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备地址，例如："11:22:33:44:55:66"。        
         
           | callback          | AsyncCallback<Array<[ProfileUuids](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-constant#profileuuids12)>>          | 是          | 回调函数。当获取UUID成功，err为undefined，获取到的是Profile协议能力集合；否则为错误对象。        
              
@@ -728,7 +728,7 @@ getRemoteProfileUuids(deviceId: string, callback: AsyncCallback<Array<ProfileUui
 ```js
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-    connection.getRemoteProfileUuids('XX:XX:XX:XX:XX:XX', (err: BusinessError, data: Array<connection.ProfileUuids>) => {
+    connection.getRemoteProfileUuids('11:22:33:44:55:66', (err: BusinessError, data: Array<connection.ProfileUuids>) => {
         console.info('getRemoteProfileUuids, err: ' + JSON.stringify(err) + ', data: ' + JSON.stringify(data));
     });
 } catch (err) {
@@ -762,7 +762,7 @@ getRemoteProfileUuids(deviceId: string): Promise<Array<ProfileUuids>>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -803,7 +803,7 @@ getRemoteProfileUuids(deviceId: string): Promise<Array<ProfileUuids>>
 ```js
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-    connection.getRemoteProfileUuids('XX:XX:XX:XX:XX:XX').then(() => {
+    connection.getRemoteProfileUuids('11:22:33:44:55:66').then(() => {
         console.info('getRemoteProfileUuids');
     }, (err: BusinessError) => {
         console.error('getRemoteProfileUuids: errCode' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
@@ -961,7 +961,7 @@ getPairState(deviceId: string): BondState
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备的地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备的地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -1002,7 +1002,7 @@ getPairState(deviceId: string): BondState
 ```js
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-    let res: connection.BondState = connection.getPairState("XX:XX:XX:XX:XX:XX");
+    let res: connection.BondState = connection.getPairState("11:22:33:44:55:66");
     console.info('getPairState: ' + res);
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
@@ -1113,7 +1113,7 @@ setDevicePairingConfirmation(deviceId: string, accept: boolean): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备地址，例如："11:22:33:44:55:66"。        
         
           | accept          | boolean          | 是          | 是否接受对端设备的配对请求。true表示接受，false表示不接受。        
              
@@ -1177,7 +1177,7 @@ setDevicePinCode(deviceId: string, code: string, callback: AsyncCallback<void>):
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备MAC地址，例如："11:22:33:44:55:66"。        
         
           | code          | string          | 是          | 用户输入的PIN码，该字符串的字符个数范围为(0, 16]，例如："12345"。        
         
@@ -1241,7 +1241,7 @@ setDevicePinCode(deviceId: string, code: string): Promise<void>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备MAC地址，例如："11:22:33:44:55:66"。        
         
           | code          | string          | 是          | 用户输入的PIN码，该字符串的字符个数范围为(0, 16]，例如："12345"。        
              
@@ -1304,7 +1304,7 @@ setLocalName(name: string): void
      
 设置本机蓝牙设备名称，不能设置为空字符串。如果设为空字符串会失败。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/XUlMinUBSwqcRLR5kJnQxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Gx2CXNSBSy63IhCZ8VjBNA/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，但出于安全与敏感信息等考虑，此接口从API version 12开始废弃，不再提供替代接口。若需要修改本机蓝牙设备名称，可在系统设置中进行修改。
       
@@ -1688,7 +1688,7 @@ setRemoteDeviceName(deviceId: string, name: string): Promise<void>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备MAC地址，例如："11:22:33:44:55:66"。        
         
           | name          | string          | 是          | 修改对端设备名称，名称长度范围：(0, 64]，单位：Byte。        
              
@@ -1764,7 +1764,7 @@ getRemoteDeviceBatteryInfo(deviceId: string): Promise<BatteryInfo>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端蓝牙设备的MAC地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端蓝牙设备的MAC地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -1802,7 +1802,7 @@ getRemoteDeviceBatteryInfo(deviceId: string): Promise<BatteryInfo>
 import { BusinessError } from '@kit.BasicServicesKit';
 // promise
 try {
-    connection.getRemoteDeviceBatteryInfo('11:22:33:AA:BB:FF').then((data: connection.BatteryInfo) => {
+    connection.getRemoteDeviceBatteryInfo('11:22:33:44:55:66').then((data: connection.BatteryInfo) => {
         console.info('getRemoteDeviceBatteryInfo success, DeviceType:' + JSON.stringify(data));
     });
 } catch (err) {
@@ -2591,7 +2591,7 @@ getLastConnectionTime(deviceId: string): Promise<number>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示对端设备MAC地址。例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示对端设备MAC地址。例如："11:22:33:44:55:66"。        
              
      
      
@@ -2671,7 +2671,7 @@ connectAllowedProfiles(deviceId: string, callback: AsyncCallback<void>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示需要连接的对端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示需要连接的对端设备MAC地址，例如："11:22:33:44:55:66"。        
         
           | callback          | AsyncCallback<void>          | 是          | 回调函数。当发起连接成功，err为undefined，否则为错误对象。        
              
@@ -2704,7 +2704,7 @@ connectAllowedProfiles(deviceId: string, callback: AsyncCallback<void>): void
 ```js
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-  connection.connectAllowedProfiles('68:13:24:79:4C:8C', (err: BusinessError) => {
+  connection.connectAllowedProfiles('11:22:33:44:55:66', (err: BusinessError) => {
     if (err) {
       console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
       return;
@@ -2748,7 +2748,7 @@ connectAllowedProfiles(deviceId: string): Promise<void>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示需要连接的对端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示需要连接的对端设备MAC地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -2789,7 +2789,7 @@ connectAllowedProfiles(deviceId: string): Promise<void>
 ```js
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-  connection.connectAllowedProfiles('68:13:24:79:4C:8C').then(() => {
+  connection.connectAllowedProfiles('11:22:33:44:55:66').then(() => {
       console.info('connectAllowedProfiles');
     }, (err: BusinessError) => {
       console.error('connectAllowedProfiles:errCode' + err.code + ', errMessage: ' + err.message);
@@ -2827,7 +2827,7 @@ disconnectAllowedProfiles(deviceId: string): Promise<void>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示需要断开连接的对端设备MAC地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示需要断开连接的对端设备MAC地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -2878,7 +2878,7 @@ Invalid parameter. Possible causes: 1. Mandatory parameters are left unspecified
 ```js
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-  connection.disconnectAllowedProfiles('68:13:24:79:4C:8C').then(() => {
+  connection.disconnectAllowedProfiles('11:22:33:44:55:66').then(() => {
       console.info('disconnectAllowedProfiles success');
     }, (err: BusinessError) => {
       console.error('disconnectAllowedProfiles:errCode' + err.code + ', errMessage: ' + err.message);
@@ -2922,7 +2922,7 @@ getVirtualAddressByHash(algorithmType: HashAlgorithmType, hashValue: string): st
                
           | 类型          | 说明        
                       
-          | string          | 返回与哈希值相对应的设备虚拟MAC地址，例如："XX:XX:XX:XX:XX:XX"，返回地址为大写。        
+          | string          | 返回与哈希值相对应的设备虚拟MAC地址，例如："11:22:33:44:55:66"，返回地址为大写。        
              
      
      
@@ -3392,7 +3392,7 @@ try {
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | deviceId          | string          | 否          | 否          | 表示对端设备的地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 否          | 否          | 表示对端设备的地址，例如："11:22:33:44:55:66"。        
         
           | state          | [AclState](#aclstate)          | 否          | 否          | 连接状态。        
              

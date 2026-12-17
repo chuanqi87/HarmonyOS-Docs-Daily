@@ -313,9 +313,3 @@ struct Index {
   }
 }
 ```
- 
-
- 
-运行效果图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/EJreVGEPTROsb1ARZ7_H2w/zh-cn_image_0000002772679736.png)

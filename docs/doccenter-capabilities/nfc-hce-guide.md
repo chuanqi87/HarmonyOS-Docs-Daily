@@ -37,7 +37,7 @@ HCE应用后台刷卡
      
       
 -        
-基于刷卡安全性考虑，不论HCE应用是前台方式还是后台方式刷卡，均不支持电子设备在灭屏或熄屏状态下的HCE刷卡操作。
+基于刷卡安全性考虑，不论HCE应用是前台方式还是后台方式刷卡，都要求电子设备处于亮屏解锁状态。
       
       
 -        
@@ -119,9 +119,11 @@ HCE应用后台刷卡
 - HceAbility的OnCreate函数中除了[hceService.on](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cardemulation#on8)外，尽量减少其它操作。
       
 - HceAbility的OnCreate函数中hceService.on要同步执行，不能异步执行，以免影响HCE通信时序。
+      
+- HCE后台刷卡只提供刷卡能力，不提供应用从后台拉起到前台能力。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ys5phOtSQkSj_ZL6FLnymg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xJB9SrzOQ7qs23or-N6xiA/caution_3.0-zh-cn.png)       
        
         
 - 从API version 9之后的应用开发新增支持[Stage模型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ability-terminology#stage模型)，作为目前主推并长期演进的模型。
@@ -420,7 +422,7 @@ export default class HceUIAbility extends UIAbility {
 - 将OFFHOST应用设置为默认付款应用。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ReROjT0ARoukMFgL_g6lZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/1-CNdhfCQK-ttgl_oRE-nA/note_3.0-zh-cn.png)       
        
         
 - 从 API version 22开始支持OFFHOST能力。

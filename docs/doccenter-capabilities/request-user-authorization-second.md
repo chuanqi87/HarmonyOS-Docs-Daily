@@ -18,7 +18,7 @@
     
 效果展示：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/42zOtKkrSdmTmoNsRCm_-g/zh-cn_image_0000002793037310.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Ai3_hBR0Qb-BAe80FZ7g-w/zh-cn_image_0000002806145652.png)
     
 以下示例代码展示了如何再次拉起弹框申请ohos.permission.APPROXIMATELY_LOCATION权限。
     

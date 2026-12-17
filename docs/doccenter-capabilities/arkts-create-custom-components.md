@@ -22,7 +22,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/7oTW5j9JQ7iGclKgHU4qhw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/lRdn9ckaQwWzR7g7nOBRBA/note_3.0-zh-cn.png)      
       
 从API version 24开始，可通过在应用工程的[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中配置[metadata标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#metadata标签)来使能自定义组件支持跨[Ability](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-ability)迁移。具体配置方式为：新增[name](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#metadata标签)为"enableCustomComponentCrossAbility"，[value](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#metadata标签)为"true"。因为自定义组件提供的是UI能力，所以这里的Ability也特指[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability)。具体示例参考[自定义组件支持跨Ability迁移](#自定义组件支持跨ability迁移)。
      
@@ -53,7 +53,7 @@ struct HelloComponent {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/hVC_JGv1TBKHVpWsqE-0hQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Kb3Zw81tRo2-DrSQOIcmvA/caution_3.0-zh-cn.png)       
        
 如果在其他文件中引用自定义组件，需要使用export关键字导出组件，并在使用的页面import该自定义组件。
       
@@ -80,7 +80,7 @@ struct ParentComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/5hBhD8gfQ1yigF98Cp-Bgw/zh-cn_image_0000002821756101.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/kpUrFblUSnq6GjmFMAJBUA/zh-cn_image_0000002834464261.gif)
      
 要完全理解上面的示例，需要了解自定义组件的以下概念定义，本文将在后面的小节中介绍：
      
@@ -116,7 +116,7 @@ struct ParentComponent {
      
 自定义组件基于struct实现，struct + 自定义组件名 + {...}的组合构成自定义组件，不能有继承关系。对于struct的实例化，可以省略new。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-WTPpbxUSgeMaomXUGLHGQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/2OLMUV7hT0iYeIWytb3gaA/note_3.0-zh-cn.png)       
        
 自定义组件名、类名、函数名不得与系统组件名重复。
       
@@ -128,7 +128,7 @@ struct ParentComponent {
      
 [@Entry](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-entry#entry)装饰的自定义组件将作为UI[页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-router-to-navigation#页面结构)的入口。在单个UI页面中，仅允许存在一个由@Entry装饰的自定义组件作为页面的入口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Kpw4XyhQTLemRaHeVN88Rg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/TSJv0rf-QxKJPP5N-FSF8g/note_3.0-zh-cn.png)       
        
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
        
@@ -162,7 +162,7 @@ EntryOptions10+
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/egY8sefxRQGwpbzWJAwnUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/cOwVjy6hQCi7tbCEtj-FRQ/note_3.0-zh-cn.png)       
        
 当useSharedStorage设置为true且storage已赋值时，useSharedStorage的优先级高于storage参数，此时无论loadContent中是否传入LocalStorage实例，都不会使用传入的storage参数。
       
@@ -182,7 +182,7 @@ struct MyComponent {
      
 [@Component](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-decorator-component#component)装饰的struct为V1自定义组件，可以使用[状态管理V1版本](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)装饰器的能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Ioinq31iTFKAHt0dvXn8PQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qedV4WQAS_2QhgpgAdzJOw/note_3.0-zh-cn.png)       
        
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
        
@@ -205,7 +205,7 @@ struct MyComponent {
      
 [@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-decorator-componentv2#componentv2)装饰的struct为V2自定义组件，可以使用[状态管理V2版本](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)装饰器的能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/kKmxUs3tScObOtDt65_I3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/d5JefEq1SO2kuq9R4t4t7Q/note_3.0-zh-cn.png)       
        
 @ComponentV2装饰器从API version 12开始支持。
        
@@ -263,7 +263,7 @@ struct ComponentV2Test { // struct声明的数据结构
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/iIw60SFRQsCyC1l1bLIJNg/zh-cn_image_0000002793036166.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/bC0RqnSHSCu72uyqHU8edg/zh-cn_image_0000002806144508.gif)
       
      
      
@@ -424,7 +424,7 @@ struct ParentComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0wxw_jmFQ7KWPJfxIsLRAg/zh-cn_image_0000002792876198.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/6illuRMbSxm6vJ14bQNk2Q/zh-cn_image_0000002834384267.png)
      
 以下示例代码将父组件中的函数传递给子组件，并在子组件中调用。
      
@@ -469,7 +469,7 @@ struct Son {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/7rRglaefSi6UByvIBoMIBQ/zh-cn_image_0000002821836103.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/7wz9DMeoTNG0swyOuungPw/zh-cn_image_0000002805984576.gif)
     
     
      []()[]()     
@@ -685,7 +685,7 @@ struct MyComponent {
        
 在ArkUI状态管理中，状态驱动UI更新。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/u32MuPC1S3WWN_h34ygLzw/zh-cn_image_0000002821756103.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/YdQyV0AtTCi8uyE100zHpw/zh-cn_image_0000002834464263.png)
        
 所以，不能在自定义组件的build()或@Builder方法里直接改变状态变量，这可能会造成循环渲染的风险。Text(`${this.count++}`)在全量更新或最小化更新会产生不同的影响：
        
@@ -764,9 +764,9 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/38MzNF3gRaKTFhLxe1CqgQ/zh-cn_image_0000002793036168.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1IMBuDjdStmceJcl01cbHA/zh-cn_image_0000002806144510.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/5zt-QQgBTcmLfV5-6gLKmA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/uDMzk9wcQyydFXVDHhlBVQ/note_3.0-zh-cn.png)       
        
 ArkUI给自定义组件设置样式时，相当于给ChildComponent套了一个不可见的容器组件，这些样式是设置在容器组件上，而非直接设置给ChildComponent的Button组件。渲染结果显示，背景颜色粉红色并没有直接设置到Button上，而是设置在Button所在的不可见容器组件上。
       
@@ -1021,7 +1021,7 @@ struct ExtraIndex {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/W23LUCmDSCWdAoYRbM26WQ/zh-cn_image_0000002792876200.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/mdNOXyXVST6Lv2gR-NJ9DQ/zh-cn_image_0000002834384269.gif)
     
     
      []()[]()     

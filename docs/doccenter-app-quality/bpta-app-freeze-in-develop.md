@@ -3,11 +3,10 @@
 []()[]()  
 # 开发态快速定位AppFreeze冻屏
  
-
+ 
 []()[]()
 #### 概述
 
- 
 当应用发生冻屏时，开发者通常会观察到以下现象：
  
 
@@ -22,16 +21,18 @@
  
 本文将通过高频冻屏场景及分析案例，协助开发者快速定位冻屏问题。
  
+  
 []()[]()
 #### 高频冻屏场景
 
- 
+  
 []()[]()
 #### [h2]THREAD_BLOCK_6S（应用主线程冻屏超时）
 
- 
 
-- 触发条件
+- 
+触发条件
+  
 
 - 如果主线程超过3秒未执行判活检测任务，系统会上报THREAD_BLOCK_3S警告事件，并抓取一次瞬时堆栈（Warning栈）。
 
@@ -39,44 +40,50 @@
 
 - 两个事件匹配后，系统会生成完整的应用冻屏日志，并通常会强制终止应用。
 
- 
+  
 
-- 根本原因
+- 
+根本原因
+  
 这表明应用主线程长时间阻塞，无法处理新任务。常见原因包括在主线程执行耗时计算、同步网络请求、大文件IO或复杂UI渲染。此外，死锁或消息队列中高优先级任务过多，也会导致系统无法及时调度watchdog任务。
- 
+  
 
  
+  
 []()[]()
 #### [h2]APP_INPUT_BLOCK（用户输入响应超时）
 
- 
 
-- 触发条件
+- 
+触发条件
+  
 如果应用侧的回执超时，系统即判定为用户输入响应超时，上报APP_INPUT_BLOCK故障。
- 
+  
 
-- 根本原因
+- 
+根本原因
+  
 主线程繁忙或阻塞，导致无法及时处理输入事件。
- 
+  
 
  
+  
 []()[]()
 #### 标准化排查流程
 
- 
 冻屏检测会生成故障日志，其中包含冻屏堆栈（3s Warning栈和6s Error栈）。
  
-1. 获取冻屏日志
+1.获取冻屏日志
  
 通过DevEco Studio的底部FaultLog模块或触发冻屏现象时DevEco Studio右下提示框直接跳转至FaultLog。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/7K3x0bj_ToaIZGaqIhN0eA/zh-cn_image_0000002644940872.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/rXv3SK2oQI6SCo-mUL4V7g/zh-cn_image_0000002835942661.png)
  
-2. 查看信息分析故障类型
+2.查看信息分析故障类型
  
 进入Fault Analysis页签查看Freeze type。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/JVBAv1LpS6-npiYd3VRPGA/zh-cn_image_0000002675100579.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/IimDzxvNTFSYdvNmCYM1ow/zh-cn_image_0000002807502668.png)
  
 
 - THREAD_BLOCK_6S：应用主线程冻屏超时（前台6秒，后台21秒）。
@@ -96,32 +103,32 @@
 - 没有采样栈场景：查看3s/6s Compare页签对比3s和6s堆栈是否一致，一致时确认为主线程阻塞，分析3s/6s堆栈定位。不一致时说明主线程任务还在执行，无法确认卡死栈，需结合APMS大数据分析。
 
  
-4. 优化代码修复问题
+4.优化代码修复问题
  
 结合指向的业务路径和系统负载信息，推断导致主线程繁忙或阻塞的业务代码逻辑并优化修复。
  
 冻屏问题的标准化排查流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/RNBhgQNgSnS_sB_uNgfnvQ/zh-cn_image_0000002675020727.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/L7Ge3-XNSW24kJoYkhokvw/zh-cn_image_0000002807782660.jpg)
  
+  
 []()[]()
 #### 冻屏分析案例
 
- 
+  
 []()[]()
 #### [h2]案例背景
 
-开发者测试应用时（如点击按钮、滑动屏幕、按键），应用界面完全无反应，仿佛“冻结”了一般。持续等待约5秒后，系统终止应用进程或弹出“应用无响应”提示框。
+开发者测试应用时（如点击按钮、滑动屏幕、按键），应用界面完全无反应，仿佛"冻结"了一般。持续等待约5秒后，系统终止应用进程或弹出"应用无响应"提示框。
  
- 
+  
 []()[]()
 #### [h2]分析流程
 
-
-- 配置获取App冻屏增强日志
-
-
-查看采样栈数据之前，需要在AppScope/app.json5文件中配置如下环境变量，获取App冻屏增强日志。
+1. 配置获取App冻屏增强日志
+ 
+ 查看采样栈数据之前，需要在AppScope/app.json5文件中配置如下环境变量，获取App冻屏增强日志。
+ 
 ```screen
 "appEnvironments": [
   {
@@ -131,88 +138,85 @@
 ]
 ```
  
+2. 查看FaultLog
+ 
+ 打开FaultLog窗口，双击app冻屏日志，查看FaultLog头部的Event、Timestamp及Reason字段可以初步定位场景。
+ 
+ 如下图所示：
+ 
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/fR6iR5rgTneoJ6iF6rVQgA/zh-cn_image_0000002835662661.png)
+ 
+3. 查看 Fault Analysis
+ 
+ Fault Info右侧会出现Fault Analysis页签，点击Fault Analysis页签，会展示结构化的日志信息。
+ 
+ 查看Freeze type确认场景为THREAD_BLOCK_6S（主线程卡死超时）。
+ 
+ 如下图所示：
+ 
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/sTaytYcMR5yfiV7A38W7mA/zh-cn_image_0000002835942663.png)
+ 
+ 对比3秒（Warning）和6秒（Error）的堆栈
  
 
-
-
-- 查看FaultLog
-
-
-打开FaultLog窗口，双击app冻屏日志，查看FaultLog头部的Event、Timestamp及Reason字段可以初步定位场景。
+- 
+3秒和6秒的栈不一致：说明线程仍在执行业务代码，可能是任务过重导致主线程繁忙，需结合采样栈进一步确认。如下图所示：
  
-如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/oWpFiiguTr2y3aeiF5LC3A/zh-cn_image_0000002645100776.png)
- 
-
-
-
-- 查看Fault Analysis
-
-
-Fault Info右侧会出现Fault Analysis页签，点击Fault Analysis页签，会展示结构化的日志信息。
- 
-查看Freeze type确认场景为THREAD_BLOCK_6S（主线程卡死超时）。
- 
-如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/KgI2XzQJQSCkDzookBDG4w/zh-cn_image_0000002644940874.png)
- 
-对比3秒（Warning）和6秒（Error）的堆栈
- 
-
-- 3秒和6秒的栈不一致：说明线程仍在执行业务代码，可能是任务过重导致主线程繁忙，需结合采样栈进一步确认。如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/0pK-4kzGRD61nGQc9tDCpA/zh-cn_image_0000002675100581.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pNzRnDjwQz61oCea7mdZsg/zh-cn_image_0000002807502670.png)
  
 
  
-
-
-
-- 分析Sampling Stack
-
-
-Sampling Stack页签展示应用堆栈（绿色标识）和系统堆栈（蓝色标识）。如下图所示：
+4. 分析Sampling Stack
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/5agIA2PfQweS2_tmOBisoA/zh-cn_image_0000002675020729.png)
+ Sampling Stack页签展示应用堆栈（绿色标识）和系统堆栈（蓝色标识）。如下图所示：
  
-点击切换图表类型按钮，可切换到堆栈火焰图，并通过不同颜色标识堆栈类型。其中红色代表异常堆栈，图中异常堆栈指向业务Page，结合前面步骤3s/6s堆栈不一致的场景，此时需要定位Page中导致主线程繁忙的业务逻辑。如下图所示：
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/QAvJup22QQ-NizxvTfCZVA/zh-cn_image_0000002807782662.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ths-l7NaT42tBK3fcFWv4g/zh-cn_image_0000002744118231.png)
+ 点击切换图表类型按钮，可切换到堆栈火焰图，并通过不同颜色标识堆栈类型。其中红色代表异常堆栈，图中异常堆栈指向业务Page，结合前面步骤3s/6s堆栈不一致的场景，此时需要定位Page中导致主线程繁忙的业务逻辑。如下图所示：
  
-开发者检查对应业务代码后，可发现两处导致主线程繁忙的严重问题。
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/YFtZTn9vRMms7mkR-a4rZQ/zh-cn_image_0000002835662663.png)
  
-1. 这是一个空循环，在主线程上持续运行3秒，循环体内没有任何操作，纯粹占用CPU资源。在此期间，主线程完全阻塞，无法响应任何UI事件、触摸输入或渲染更新。
- 
-2. 超大规模的同步I/O操作。
- 
-如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/-wfu--cMSyG2ENXURByeQg/zh-cn_image_0000002644940876.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/6QsnzAeXRg6OOhFX3l73jw/zh-cn_image_0000002675100583.png)
+ 开发者检查对应业务代码后，可发现两处导致主线程繁忙的严重问题。
  
 
+- 
+这是一个空循环，在主线程上持续运行3秒**，**循环体内没有任何操作，纯粹占用CPU资源。在此期间，主线程完全阻塞，无法响应任何UI事件、触摸输入或渲染更新。
+  
 
+- 
+超大规模的同步I/O操作。
+  
 
  
+ 如下图所示：
  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/b1q4_bIGTbOWf-j9vdhMcg/zh-cn_image_0000002835942665.png)
+ 
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/4DrzQtQlSCSLtyv1uLuUsA/zh-cn_image_0000002807502672.png)
+ 
+  
 []()[]()
 #### [h2]优化修复
 
-1. 移除忙等待循环。
- 
-2. 使用异步API替代同步API。
- 
-3. 根据实际需求设置合理的循环次数。
+
+- 
+移除忙等待循环。
+  
+
+- 
+使用异步API替代同步API。
+  
+
+- 
+根据实际需求设置合理的循环次数。
+  
+
  
 如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/UKW-lJjPTbSEpY3ESi4Fjg/zh-cn_image_0000002809059393.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/K4PXaIxsQ_e2nboADZ7dgw/zh-cn_image_0000002807782664.png)
  
-
- 
- 
+  
 []()[]()
 #### 常见修复建议
 

@@ -6,7 +6,7 @@
     
 将属性直接设置给组件，无需标记为状态变量即可直接触发UI更新。适用于需要在不定义状态变量的情况下动态更新组件属性的场景，如动态修改组件构造参数、避免为一次性属性更新定义状态变量等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/XPf6SiliTnuxs0-7UYYGXw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/vr_-aqsFSAmIljVHLorCvg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -27,7 +27,7 @@
 import { AttributeUpdater } from '@kit.ArkUI';
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/EAYE5zSxQ0-j5W0vPXzDHQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/I0T7wVf4R1GFr4cZ-2D9Gw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -198,7 +198,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/I01oJSzeSjekd2bWRNhk_Q/zh-cn_image_0000002792878662.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/2dn9FQf4RtiKh34sTuG4xg/zh-cn_image_0000002805987064.gif)
     
     
      []()[]()     
@@ -259,7 +259,7 @@ struct UpdaterDemo2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/IozsNrPsSN6hDVeBZk-G3g/zh-cn_image_0000002821838569.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/79lzOQD4QVqA0zH2bRbgrQ/zh-cn_image_0000002834466749.gif)
     
     
      []()[]()     
@@ -314,7 +314,7 @@ struct AttributeDemo3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/urKPpmlqSxyH3fcvEgKsyw/zh-cn_image_0000002821758571.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/1Z7nZE4KTsWhTp7IbtNFmw/zh-cn_image_0000002806146994.gif)
     
     
      []()[]()     
@@ -387,4 +387,4 @@ struct UpdaterDemo4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wXV2Me_vRGmjyLuLxjkGfg/zh-cn_image_0000002793038634.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/kunFbiaxR7SS4bJT6oHczg/zh-cn_image_0000002834386757.gif)

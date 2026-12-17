@@ -240,7 +240,7 @@ JSON文件共包含3个属性。
 -        
 新建一个工程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/SF159urcQxqbxC4g34Wtpw/zh-cn_image_0000002821757409.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GsbQGnocS2mGcAepe0YAQQ/zh-cn_image_0000002805985890.png)
       
       
 -        

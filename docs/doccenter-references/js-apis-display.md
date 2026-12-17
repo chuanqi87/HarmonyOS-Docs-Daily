@@ -6,7 +6,7 @@
     
 屏幕属性提供管理显示设备的基础能力，包括获取默认显示设备的信息、获取所有显示设备的信息以及监听显示设备的插拔状态变化等。该模块支持多种显示设备类型的管理，适用于多屏协同、折叠屏适配或屏幕状态监听等场景，帮助开发者实现适配不同显示设备的应用布局、响应屏幕状态变化和优化多屏用户体验等功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/6ZukmOujQSyiiuvAjlxMRQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rnNvn2OqSGK836qDpR4U-Q/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -173,7 +173,7 @@ import { display } from '@kit.ArkUI';
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/tj0WmLHQQyGjdq8Jeu75aw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/YA47UWMkTw6hrlJ3K_m8Ew/note_3.0-zh-cn.png)       
        
         
 -          
@@ -217,7 +217,7 @@ FOLD_STATUS_UNKNOWN是一种不可用的折叠状态。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/tHOUKAYBQLKd_8V6Py7aPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/t3WDX-GFQRScXjuIeWL-GA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2300,7 +2300,7 @@ getDefaultDisplay(callback: AsyncCallback<Display>): void
      
 获取当前默认的Display对象，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/PpYwiVNoRXaQo3GyloqQTA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/CbuZKEw7RamNGhnNMdZ2YQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[getDefaultDisplaySync()](#displaygetdefaultdisplaysync9)替代。
       
@@ -2343,7 +2343,7 @@ getDefaultDisplay(): Promise<Display>
      
 获取当前默认的Display对象，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/KPbCchprSAKe2ABS038ejw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/5drp1wDbTnSPtDxk7fGLSA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[getDefaultDisplaySync()](#displaygetdefaultdisplaysync9)替代。
       
@@ -2384,7 +2384,7 @@ getAllDisplay(callback: AsyncCallback<Array<Display>>): void
      
 获取当前所有的Display对象，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/OyexV5ncSW6kgR4vYUaRdA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/0-i7xUnCSQ2TM8Uk3XrnoQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[getAllDisplays()](#displaygetalldisplays9)替代。
       
@@ -2425,7 +2425,7 @@ getAllDisplay(): Promise<Array<Display>>
      
 获取当前所有的Display对象，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/DDR-vF9mSWi-NuIg6mJsjg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/wVvYVb76Rv2hSvBn84z8iA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[getAllDisplays()](#displaygetalldisplays9-1)替代。
       
@@ -2561,7 +2561,7 @@ promise.then((data: Array<display.Display>) => {
                  
         
           | densityPixels          | number          | 是          | 否          |           
-显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/d0KKU0gOQUuzGcDH74QHBw/zh-cn_image_0000002821758573.jpg)
+显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/ibavj93DRrGIjyJgT1pgYQ/zh-cn_image_0000002806146998.jpg)
           
 该参数为浮点数，受densityDPI范围限制，取值范围在[0.5, 4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的densityDPI。
           

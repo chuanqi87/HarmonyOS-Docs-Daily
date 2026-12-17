@@ -13,33 +13,33 @@
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，点击“开发与服务”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/W6BGiIGgStKqfA3CaeA9AQ/zh-cn_image_0000002792878330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/eHqCqhkvTQaSenYLxHTTEA/zh-cn_image_0000002834466411.png)
   
 
 - 
 选择对应项目。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Jtf2XussT6C7r_qfhn2fzw/zh-cn_image_0000002821838237.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/QLg8jsFjRViv2xeDDcJXZQ/zh-cn_image_0000002806146658.png)
   
 
 - 
 选择“钱包服务”，点击“申请服务”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/4oBDnMgnSjKHlB56qSmYFg/zh-cn_image_0000002821838239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/DTvA6v44Rqy_fuWnVdJcOA/zh-cn_image_0000002806146660.png)
   
 
 - 
 点击“点击申请”，并选择新版本。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/fh633a4kSielrD_2QPXFYQ/zh-cn_image_0000002821758241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/FBx7r8ruSaWBRL1ouuQgqQ/zh-cn_image_0000002834386421.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/dHFZ-ktxQBargTzGIZTERg/zh-cn_image_0000002821838249.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/TMXhVTUqT9Cc8vZ7lXWB4w/zh-cn_image_0000002806146670.png)
   
 
 - 
 配置Wallet Kit服务参数：服务类型选择钥匙，服务子类型选择酒店卡，服务项目按需选择，并指定服务号、开发者服务公钥及开发者云侧服务地址前缀后，点击“下一步”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/3dJmGLeTTVqGrOAYJ-Ba8Q/zh-cn_image_0000002821758251.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/fWjiChASSA-SzFjei6khHA/zh-cn_image_0000002834386431.png)
    
 
 
@@ -67,7 +67,7 @@
 - 
 配置NFC&二维码参数。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ESPDbXU-TOysbky4TrQDfA/zh-cn_image_0000002792878358.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/DFBoaZ9ISLyJg_n857gsjQ/zh-cn_image_0000002834466439.png)
    
 
 
@@ -97,7 +97,7 @@
 - 
 配置添加预览信息：按要求上传卡面底图。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/kcMU2xRRRXmRIZWYs9H9kg/zh-cn_image_0000002821838265.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/-Rfy5k-9SBe4EWWNKcAb9g/zh-cn_image_0000002806146686.png)
   
 
 - 
@@ -105,7 +105,7 @@
   
 个性化信息配置：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/DiKNJZbJSIamp5bmkJeHVw/zh-cn_image_0000002821758267.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/TLQco7TxQfeK7NBRR_K8IA/zh-cn_image_0000002834386447.png)
    
 
 
@@ -123,7 +123,7 @@
   
 功能区配置：按需配置详情页功能。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/UsGyN7oqTgugFekOkM8tLg/zh-cn_image_0000002793038330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/6P0kctBUREC9TsTxMysbFg/zh-cn_image_0000002805986758.png)
    
 
 
@@ -141,7 +141,7 @@
   
 运营区配置：可以按需配置服务菜单（最多支持5个），是否提供使用记录查看链接，选择后按照提示配置即可，右边可以查看配置的预览效果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/mM6wHiH2T7W64MN9X5Z8Mw/zh-cn_image_0000002792878360.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/g3RkgsFhTUKl5-Ug5tL24w/zh-cn_image_0000002834466441.png)
    
 
 
@@ -157,10 +157,10 @@
   
 官方App/元服务跳转配置：按需配置官方App/元服务跳转，如果选择是，需要按需配置跳转链接，右边可以查看配置的预览效果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/uJYLSzQBSsiESJSEpYLmxw/zh-cn_image_0000002821838267.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/bK2V0RJATsGXdWrArgnbeQ/zh-cn_image_0000002806146688.png)
   
 
 - 
 提交前进行信息核对及预览，确认无误后，点击“提交”完成酒店房卡Wallet Kit服务接入配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/1rBARqzgRjWnGnXE7QaV3g/zh-cn_image_0000002821838253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/95UVxbrPREOkEURyhpztRw/zh-cn_image_0000002806146674.png)

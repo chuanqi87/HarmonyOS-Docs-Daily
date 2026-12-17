@@ -6,7 +6,7 @@
     
 数据量规图表组件，用于将数据展示为环形图表。适用于展示任务完成进度、性能指标、数据占比等场景，支持自定义颜色、起止角度、指针样式、阴影效果等多种视觉配置，能够直观地呈现数据状态，提升用户对数据的理解和交互体验。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/VlYI8JTMTmyF7JG7YVyAHg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/BznlWPTOTMe4r_bz0Zi3EQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -29,7 +29,7 @@
      
 可以包含单个子组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/2HQkpY7oRNiMxNy-mhq-Fw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/a6gPVpyTSryQ_p2MWvJb_w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -453,7 +453,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
      
 设置隐私敏感。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/iHI_q4_cSxusVsp2MmKbDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/B9hUTiylTQ2MjEBZ_4sunw/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -670,7 +670,7 @@ struct Gauge1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/leuBW9Q7RDSrHkQwG6NpKg/zh-cn_image_0000002821759085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/YvgWS9brQ4SeA1kHTLKokw/zh-cn_image_0000002806147504.png)
     
     
      []()[]()     
@@ -716,7 +716,7 @@ struct Gauge2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/nyGggtbRSZ-xbQVlZBLp-g/zh-cn_image_0000002793039156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ZlW6PSRXTH2BjyM9cMIKUA/zh-cn_image_0000002834387261.png)
     
     
      []()[]()     
@@ -780,7 +780,7 @@ struct Gauge2 {
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/dfX2-GDFTGaOzXeSYHzd4w/zh-cn_image_0000002792879186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iAnZo4bPT3aRMjU5MUWjSw/zh-cn_image_0000002805987572.png)
     
     
      []()[]()     
@@ -837,7 +837,7 @@ struct Gauge4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/umBH-4LcRVaZYNNr4kqDfA/zh-cn_image_0000002821839089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/mrf3RfjwTbKpYmeXx7pgjQ/zh-cn_image_0000002834467261.png)
     
     
      []()[]()     
@@ -881,7 +881,7 @@ struct Gauge5 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/aRMFpPzRTUa0msO7Gtwzxg/zh-cn_image_0000002821759089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/4qmJe4IuTG-fOzXONBlTmQ/zh-cn_image_0000002806147506.png)
     
     
      []()[]()     
@@ -931,7 +931,7 @@ struct Gauge6 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/QE2St9yaTG-GbhYE13ZACQ/zh-cn_image_0000002793039158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/4nboSbMcTAGrSnkY6zm4zQ/zh-cn_image_0000002834387263.png)
     
     
      []()[]()     
@@ -973,7 +973,7 @@ struct Gauge7 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/adt9uwOVSYe03uhGwi4WwQ/zh-cn_image_0000002792879188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/YCwcRNA3Rle-HKSQoQ-BSA/zh-cn_image_0000002805987574.png)
     
     
      []()[]()     
@@ -1058,7 +1058,7 @@ struct RefreshExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/7haajvVwRRKlaQsR28Xerg/zh-cn_image_0000002821839091.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/b1JXFXBoSwu5cQ-XMmexEA/zh-cn_image_0000002834467263.gif)
     
     
      []()[]()     
@@ -1091,7 +1091,7 @@ struct GaugeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/48pbA_tiSqKp72V5cX3-wA/zh-cn_image_0000002821759093.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/jItqhCh7RBqBBhYkTQeSOA/zh-cn_image_0000002806147508.gif)
     
     
      []()[]()     
@@ -1128,4 +1128,4 @@ struct Gauge2 {
 </svg>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/YHS8LGA7SQmSrnPBp4-caQ/zh-cn_image_0000002793039160.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/pbBdrhGaSUaOEOZgPNz5oA/zh-cn_image_0000002834387265.png)

@@ -6,9 +6,9 @@
 
 设置组件外描边（outline）样式。外描边绘制在组件的外侧，不影响布局，不会占用组件本身大小。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/A4_wWhPhQAmiFmiT7Ti33Q/zh-cn_image_0000002792878730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/eF_RXBa9SOaDFcc6isWx0w/zh-cn_image_0000002805987132.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/sRnm_pBlRe2WNdm0CYvMEQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/vMepjM0pQlyzGFjc3vW4SQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -462,7 +462,7 @@ struct OutlineExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/yJ_laMhxRoyUt5UJv-3KaQ/zh-cn_image_0000002821838637.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/xwLWAMtPTkGTPtNZjkEggQ/zh-cn_image_0000002834466817.png)
  
   
 []()[]()
@@ -515,8 +515,8 @@ struct OutlineExample {
  
 从左至右显示语言示例图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Rfag8T-wRaGiqfrq4Wr7wg/zh-cn_image_0000002821758641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/lilf05_WSVWJt2t6Chywsw/zh-cn_image_0000002806147064.png)
  
 从右至左显示语言示例图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/0pEfPXO_TuWegjUXaKxpnA/zh-cn_image_0000002793038702.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9P89Pi-lQpeNcNU-_VZbTQ/zh-cn_image_0000002834386825.png)

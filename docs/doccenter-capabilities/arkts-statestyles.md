@@ -6,7 +6,7 @@
     
 @Styles仅应用于静态页面的样式复用，stateStyles可以依据组件的内部状态的不同，快速设置不同样式。这就是我们本章要介绍的内容stateStyles（又称为：多态样式）。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/WWJq40oKTQ6zg4l6c05Dsg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/i_X11jS9THKQWgPnLnineQ/note_3.0-zh-cn.png)      
       
 多态样式仅支持通用属性。如果多态样式不生效，则该属性可能为组件的私有属性，例如：[fontColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-button#fontcolor)、[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件的[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)等。此时，可以通过[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置组件属性来解决此问题。
      
@@ -47,7 +47,7 @@ hovered：悬浮态。起始版本： 26.0.0
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/IWnrUGh8QqWhw0bdoqb4aQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/PyWstu4MTPqXCsYRnkvamg/note_3.0-zh-cn.png)       
        
 获焦态目前仅支持通过外接键盘的Tab键或方向键触发，不支持在嵌套滚动组件场景下通过按键触发。
       
@@ -101,7 +101,7 @@ struct StateStylesSample {
      
 图1 获焦态和按压态
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/8fo2dWqBR8u8R_Y6dAL2vQ/zh-cn_image_0000002821836167.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/mpDHvYBqS06dnXpwFd6Ytg/zh-cn_image_0000002805984640.gif)
     
     
      []()[]()     
@@ -136,7 +136,7 @@ struct MyComponent {
      
 图2 正常态和按压态
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/cIJgCp-wTVunoj90k_6Lcg/zh-cn_image_0000002821756167.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/hjN1UY9nRFCQ9iSAskH1pA/zh-cn_image_0000002834464327.gif)
     
     
      []()[]()     
@@ -177,4 +177,4 @@ Button默认normal态显示蓝色，第一次按下Tab键让Button获焦显示�
      
 图3 点击改变获焦态样式
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/tN6LokLnSo-V3BUsRIk5RQ/zh-cn_image_0000002793036232.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/w15cDZ-URrGQ4IcOkZJjwQ/zh-cn_image_0000002806144576.gif)

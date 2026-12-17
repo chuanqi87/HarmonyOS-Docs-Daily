@@ -25,7 +25,7 @@ UIAbility启动：[UIAbility](https://developer.huawei.com/consumer/cn/doc/docce
      
 进程、AbilityStage与UIAbility生命周期的关系如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Ykb23QTbSUqzlrWmsY4jzg/zh-cn_image_0000002792876114.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/6mG1oaAIRhu-M7ro9CxgSg/zh-cn_image_0000002834384183.png)
      
       
                

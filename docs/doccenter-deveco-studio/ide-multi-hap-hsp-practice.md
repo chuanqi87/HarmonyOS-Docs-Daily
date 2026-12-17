@@ -57,13 +57,13 @@ Make Module
  
 因此，修改单模块后，建议通过Make Module进行构建，这样可以在多HAP/HSP场景下减少单次修改所编译的安装包数量，从而降低耗时和内存占用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ylTgP02DTvCF-3qXMqBljQ/zh-cn_image_0000002808766979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/69HO0ZZVSOCMCYs0PUUlgA/zh-cn_image_0000002821823703.png)
  
 
 - 运行（Run）启动优化
 通过推包运行的方式启动编译构建，可以降低某些场景下的耗时和内存占用。例如频繁增量修改某个HSP模块，如果不涉及修改其导出接口，可以优先选择运行该HSP模块，从而避免重新编译和打包其他未修改的HAP/HSP模块。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/0hMBfJdIRiK_1YOf2s5kMA/zh-cn_image_0000002808766981.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/cW3biQo5RAq1FW_fZLlrLA/zh-cn_image_0000002821743701.png)
  
 
  
@@ -73,7 +73,7 @@ Make Module
 
 HAP和HSP、HSP之间可能依赖相同的HAR，导致编译、包体积都会有重复的部分。如果模块不需要按需加载特性，将HSP改造为HAR，可以降低编译耗时及内存占用，减小包体积。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/DiK6t4qaRKSc6LqMqyJADw/zh-cn_image_0000002808766977.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/hJnCuxo7TjmiFcBh1RJe9A/zh-cn_image_0000002821823707.png)
  
  
 []()[]()
@@ -89,7 +89,7 @@ HAP和HSP、HSP之间可能依赖相同的HAR，导致编译、包体积都会�
 - 原因：如果从底层HSP开始改造为HAR，上层的HSP可能引入重复的HAR依赖，导致构建时间不减反增。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/deDayVTuQGiyCSYSGuJVjA/zh-cn_image_0000002808887061.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ozgS1isbRzeqrZbjjQR8uA/zh-cn_image_0000002793023754.png)
  
 
 - 适用对象
@@ -119,7 +119,7 @@ HAP和HSP、HSP之间可能依赖相同的HAR，导致编译、包体积都会�
  
 资源命名规范化，为各模块的资源文件增加唯一标识。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/zikq3mInRBudZrZj4bSg5g/zh-cn_image_0000002808887059.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MhL_uP1UTw2Czh76JjpKsQ/zh-cn_image_0000002792863794.png)
  
 
 - Worker线程加载路径变更

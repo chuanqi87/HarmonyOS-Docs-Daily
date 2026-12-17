@@ -19,7 +19,7 @@
 - [应用文件分享](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-file)
  
  
-- [应用共享目录配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-file-configuration)
+- [应用可授权沙箱目录范围配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-app-file-configuration)
  
  
 - [应用数据备份恢复](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-file-backup-restore)

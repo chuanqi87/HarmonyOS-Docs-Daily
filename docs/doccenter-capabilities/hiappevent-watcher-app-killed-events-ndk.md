@@ -107,7 +107,7 @@ onReceive类型观察者：
 编辑工程中的“entry > src > main > cpp > napi_init.cpp”文件，定义onReceive类型观察者相关方法，并且新增Native内存泄漏方法：
        
 ```
-// 定义一变量，用来缓存创建的观察者的指针。
+// 定义一个变量，用来缓存创建的观察者的指针。
 static HiAppEvent_Watcher *appKillWatcherR;
 
 static void HandleAppKillEventInfo(const struct HiAppEvent_AppEventInfo &appEventInfos)
@@ -269,7 +269,7 @@ testNapi.leak();
   HiAppEvent eventInfo.params.last_exit_detail_info={"exit_msg":"","kill_reason":"RssThresholdKiller","pid":"17248","process_name":"com.example.dfx_test","process_state":"2","pss":"227764","rss":"227764","timestamp":"1792739581947","uid":"20020207"}
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/qVRINberQdqgb6QkaE82fA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/jKhxeRxLRl2pFacxJzTIww/note_3.0-zh-cn.png)         
          
 根据日志报错内容，可查看具体[应用终止事件介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-app-killed-events#事件字段说明)。
         

@@ -6,7 +6,7 @@
 
 为组件设置对应的工具栏。toolbar是组件通用属性，可在窗口顶部标题栏相应分栏位置创建由ToolBarItem构成的自定义工具栏，适用于需要在标题栏区域添加自定义操作项（如按钮、滑动条、搜索栏等）的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/e3M1JaO_TF2P-0chRgQQQQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/LTYlXvrkTuipLi5VrAswzA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -31,7 +31,7 @@ toolbar(value: CustomBuilder): T
  
 为绑定该属性的组件，在窗口顶部标题栏相应分栏创建由[ToolBarItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-toolbaritem)构成的工具栏，分栏位置由绑定该属性的组件所在分栏决定。[CustomBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#custombuilder8)必须由[ToolBarItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-toolbaritem)构成，该工具栏才能生效。适用于在分栏导航场景下，需要在标题栏区域集成快捷操作入口（如收藏、分享、编辑等操作按钮）的应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/sM8Gq3LWSaWlEuIRHocKrA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/i13V_3rMRUixxBfZNfQvwQ/note_3.0-zh-cn.png) 
  
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -59,7 +59,7 @@ toolbar(value: CustomBuilder): T
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Px0YnedJTuCjzfcwtu4BFg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/_6pa60CgTEauoEsajVYs_w/note_3.0-zh-cn.png) 
  
 
 - 
@@ -208,4 +208,4 @@ struct ToolbarExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5r7-xZu5T-mQd4xzG8kbMw/zh-cn_image_0000002821838705.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/T_9QHR64Sym_dqKlnFuHaQ/zh-cn_image_0000002834466887.png)

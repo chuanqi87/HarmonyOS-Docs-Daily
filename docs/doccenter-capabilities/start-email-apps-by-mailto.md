@@ -25,7 +25,7 @@
 - 移动应用中，用户点击“反馈”按钮时，应用调用系统功能，拉起默认邮件客户端，预先填写反馈邮箱、问题描述等信息。
         
 - 移动应用中，当用户点击“通过邮件分享”按钮时，应用会通过 mailto 调用邮件客户端，预填邮件主题和正文。         
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/tsK_dmvmRm-FxFWDigzwjw/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/r8AvcIT9T3KGF70Q1uzNGQ/note_3.0-zh-cn.png)           
            
             
 - 如果使用mailto方式拉起邮件应用，需要拉起方先按mailto格式封装字符串，再使用mailto方式拉起。邮件应用会解析收到的mailto协议字符串，并填充发件人、收件人、邮件内容等信息。
@@ -113,7 +113,7 @@ key-value：邮件头参数，详细参数见下表。
      
 实现效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/b8NgX1sFRhy2mJMqrER9MQ/zh-cn_image_0000002821756031.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/RX1Wd8BGQd-v6poHd5bUJQ/zh-cn_image_0000002834464191.gif)
     
     
      []()[]()     
@@ -144,7 +144,7 @@ struct Index {
      
 实现效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/pFCjHHkeQk2bOQ1iZvrfRQ/zh-cn_image_0000002793036096.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/C7VS1ltST8GOJ8pUYaufmQ/zh-cn_image_0000002806144438.gif)
     
     
      []()[]()     

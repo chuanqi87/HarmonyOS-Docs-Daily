@@ -18,10 +18,10 @@
 - [zip压缩数据长度获取](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0003)
  
  
-- [设备标识符获取与说明](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0004)
+- [设备标识符获取、共享与持久化常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0004)
  
  
-- [文件下载分享功能常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0005)
+- [文件下载分享全流程常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0005)
  
  
 - [设备版本号获取常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0006)

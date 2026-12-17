@@ -8,7 +8,7 @@
     
 在使用该接口前，建议开发者对状态管理框架有基本的了解。提前阅读：[状态管理概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/oAwsDrdQQ-S2BreplaNO-Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Th18vagkToK47pahKIAhGA/note_3.0-zh-cn.png)      
       
 从API version 23开始，开发者可以使用UIUtils中的canBeObserved接口判断数据对象是否为可观察对象。
      
@@ -32,7 +32,7 @@ import { UIUtils } from '@kit.ArkUI';
 canBeObserved仅支持非空的对象类型传参。如果传入undefined或null，isObserved返回false。如果传入非Object类型，则会编译报错。
      
 ```ts
-import { UIUtils } from '@kit.ArkUI';
+import { UIUtils, ObservedResult } from '@kit.ArkUI';
 
 let res1 = UIUtils.canBeObserved(2); // 非法类型入参，错误用法，编译报错
 let res2 = UIUtils.canBeObserved(undefined); // 非法类型入参，错误用法，isObserved返回false

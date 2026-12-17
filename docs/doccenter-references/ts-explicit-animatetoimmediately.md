@@ -12,7 +12,7 @@ animateToImmediately接口提供[显式动画](https://developer.huawei.com/cons
  
 因此，建议开发者优先使用[animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)，仅在应用主线程存在耗时操作且需提前更新部分用户界面时使用animateToImmediately，以防止干扰框架的显示时序，避免在动画启动时因状态设置不完整而导致的显示错误。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/jjXeAogFQwaDvKLduNi6Fw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/IKpyfXe3SN-2A1hlfuRWDQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -117,4 +117,4 @@ struct AnimateToImmediatelyExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/8n2ATcu1RgC8iDzghA0xew/zh-cn_image_0000002821839203.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/zTFdajgnTiCbM5kzNOC-aA/zh-cn_image_0000002834467369.gif)

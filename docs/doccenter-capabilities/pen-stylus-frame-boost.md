@@ -4,12 +4,12 @@
 # 接入手写笔跟手性加速
    
     
-从API版本26.0.0开始，新增手写笔跟手性加速接口，支持笔记类应用提升手写笔书写时延。
+从API版本26.0.0开始，新增手写笔跟手性加速接口，支持笔记类应用降低手写笔书写时延。
     
      []()[]()     
 #### 场景介绍
      
-在应用使用书写绘制功能时，获取到界面的触摸事件的类型，通过调用手写笔跟手性加速的接口，可以提升手写笔书写时延。
+在应用使用书写绘制功能时，获取到界面的触摸事件的类型，通过调用手写笔跟手性加速的接口，可以降低手写笔书写时延。
     
     
      []()[]()     
@@ -33,7 +33,7 @@
                
           | 接口名          | 描述        
                       
-          | [forceRefreshOneFrame](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-stylusframeboost#forcerefreshoneframe)(action: number): number          | 提高手写应用在高帧率状态下的手写笔书写时延。        
+          | [forceRefreshOneFrame](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-stylusframeboost#forcerefreshoneframe)(action: number): number          | 降低手写应用在高帧率状态下的手写笔书写时延。        
              
      
     
@@ -55,7 +55,7 @@
       
       
 -        
-导入相关模块，并调用手写笔跟手性加速的接口，提升手写笔书写时延。
+导入相关模块，并调用手写笔跟手性加速的接口，降低手写笔书写时延。
        
 ```TypeScript
 import { inputDevice } from '@kit.InputKit';

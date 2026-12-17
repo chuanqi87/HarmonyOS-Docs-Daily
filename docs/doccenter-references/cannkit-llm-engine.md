@@ -11,7 +11,7 @@
  
 引用文件： <CANNKit/llm_engine.h>
  
-库： 新增libcann_llm_engine.so
+库： libcann_llm_engine.so
  
 系统能力： SystemCapability.AI.CANN.LLMEngine
  
@@ -52,9 +52,15 @@
  | 
 [HMS_LLMEngine_InferPerfMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cannkit#hms_llmengine_inferperfmode) {
  
-[HMS_LLMENGINE_INFERPERF_UNSET](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cannkit) = 0, [HMS_LLMENGINE_INFERPERF_LOW](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cannkit), [HMS_LLMENGINE_INFERPERF_MIDDLE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cannkit), [HMS_LLMENGINE_INFERPERF_HIGH](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cannkit),
+HMS_LLMENGINE_INFERPERF_UNSET = 0,
  
-[HMS_LLMENGINE_INFERPERF_EXTREME_HIGH](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cannkit)
+HMS_LLMENGINE_INFERPERF_LOW, 
+ 
+HMS_LLMENGINE_INFERPERF_MIDDLE,
+ 
+HMS_LLMENGINE_INFERPERF_HIGH,
+ 
+HMS_LLMENGINE_INFERPERF_EXTREME_HIGH
  
 }
    | 推断性能模式。 

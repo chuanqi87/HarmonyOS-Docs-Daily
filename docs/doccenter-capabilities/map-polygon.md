@@ -11,7 +11,7 @@
      
 多边形主要用于标识小区、学校、商圈等封闭区域范围，同时可呈现省、市、区县等行政区域边界。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/9-vL0PfgSoWoQDFF6gjZVQ/zh-cn_image_0000002821838063.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/-Obeh7LcQkSeAyk4MUKurA/zh-cn_image_0000002806146484.jpg)
     
     
      []()[]()     
@@ -114,4 +114,4 @@ struct MapPolygonDemo {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/lbz_KMYASEq-A8ruPd-u2A/zh-cn_image_0000002821758065.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/XeF5Un-MTPWcLA1AdpxnOg/zh-cn_image_0000002834386243.jpg)

@@ -45,7 +45,7 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
 
 通过Video组件实现视频基础播放控制能力，包括播放视频、暂停播放等操作。实现效果如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/umo87onGQ4iQ-q-8jtIkNg/zh-cn_image_0000002555237888.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/_9p4EHD5QnW98ayQBCrZKA/zh-cn_image_0000002835547511.gif)
  
  
 []()[]()
@@ -55,7 +55,7 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
  
 Video组件的接口和状态变化关系如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/hX_2tfh6SbyMwPnAQwfBkQ/zh-cn_image_0000002555078262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/GZm4gSa-SjuQeTWaIR9_eg/zh-cn_image_0000002835547503.png)
  
  
 []()[]()
@@ -87,7 +87,7 @@ Video组件和Video控制器的基础使用请参考：[视频播放 (Video)](ht
 
 长视频未播放时，显示视频资源的首帧画面或特定画面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/qYWRSX83R2O2qxHehIELzA/zh-cn_image_0000002585797859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/T8p4qLX8QZutM0BVdNKRbg/zh-cn_image_0000002807107788.png)
  
  
 []()[]()
@@ -192,7 +192,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](https:
 
 播放视频时，可通过点击全屏图标按钮实现全屏播放，或通过旋转设备进行横竖屏切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/1dbjhrZNSfiBzphTXJ3q0g/zh-cn_image_0000002585677821.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_01dbzwzQA6s-ZDdK8483Q/zh-cn_image_0000002807107776.gif)
  
  
 []()[]()
@@ -200,7 +200,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](https:
 
 
 - 自动旋转：在设备控制面板中取消旋转锁定，并将orientation设置为AUTO_ROTATION_RESTRICTED时，应用会跟随传感器自动旋转。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/FIZT2BtwRSKsG-bMKvAOPg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/b4lSC0e6Tz-ZOD3R1f9Hxw/note_3.0-zh-cn.png) 
 
 须提前打开设备的控制中心，取消旋转锁定，否则自动旋转不生效。
  
@@ -303,7 +303,7 @@ this.windowUtil.setMainWindowOrientation(window.Orientation.USER_ROTATION_PORTRA
 
 通过点击或拖动自定义进度条，实现视频跳转至指定时间进行播放功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/f2AMuvZQSvaqQETj9zJoUg/zh-cn_image_0000002555237890.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/dilOREm5TJSE7DXnHbrbQA/zh-cn_image_0000002835387525.gif)
  
  
 []()[]()
@@ -356,7 +356,7 @@ Slider({
 
 播放视频时，向下滑动视频列表，Video组件从页面消失后，视频以小窗口模式进行播放，同时用户可以进行其它操作，提升使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Jqt8HQH2QKiHQGNA0D3FPA/zh-cn_image_0000002555078264.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/zMjzzodFSQKBy0VB1Pu_8w/zh-cn_image_0000002835547505.gif)
  
  
 []()[]()
@@ -364,7 +364,7 @@ Slider({
 
 Video通过自定义组件实现小窗口播放视频，通过[onWillScroll()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#onwillscroll12)计算Scroll组件在竖直方向的偏移量，当偏移量超过Video组件自身高度时，通过自定义组件实现小窗口播放视频。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/TrHbf3T8QouD60HhqeOBXg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/lQk8uu-uT0qATtP6mFecTw/note_3.0-zh-cn.png) 
 
 Video组件不支持视频以画中画模式播放，如需使用画中画模式，请参考基于AVPlayer播放长视频实践[画中画播放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avplayer-long-video#画中画播放)小节。
  
@@ -449,7 +449,7 @@ if (this.scrollVal >= 240 && this.isPlaying && !this.isFullScreen) {
 
 视频横屏时，通过点击按钮选择预设播放速度，实现视频倍速（1.0、1.25、1.75或2.0速度）播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/GSWxAp0ZRc6ug7J6sE_bag/zh-cn_image_0000002585797861.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/3JA81yfxRcuUOHJMK8v8MA/zh-cn_image_0000002806947864.gif)
  
  
 []()[]()
@@ -526,7 +526,7 @@ Video({
 
 视频横屏时，长按屏幕可实现2倍速播放，离手后视频恢复至默认1倍速播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/6s1Vi3N0QM-NCoA6Q7GZ3A/zh-cn_image_0000002585677825.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/aVnH8hxjQhCi3ceqk6x0Yg/zh-cn_image_0000002807107784.gif)
  
  
 []()[]()
@@ -577,7 +577,7 @@ Video({
 
 视频播放结束后，立即重新开始播放，以实现无缝循环播放的效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/V9VgSzpkS3epMpy1cmyTCg/zh-cn_image_0000002555237894.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/IeBDwkvxQ-iO-dX3iINOeg/zh-cn_image_0000002835387533.gif)
  
  
 []()[]()
@@ -614,7 +614,7 @@ Video({
 
 滑动调节音量是视频应用中的常见交互：在播放界面左侧上下滑动，即可快速调节音量，无需中断观看，从而提升用户的观看体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/8dYLorj_RROL0DdzdSvs_g/zh-cn_image_0000002555078268.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/VsxkLoq0SUKy554t1ofS7Q/zh-cn_image_0000002806947872.gif)
  
  
 []()[]()
@@ -679,7 +679,7 @@ PanGesture({ direction: PanDirection.Vertical })
 
 Video组件播放视频时，可以通过控制中心，实现视频的播放、暂停、切换视频、跳转播放、点击拉起应用等功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/qN6hZGlzRZiIoG66bBgkCg/zh-cn_image_0000002585797863.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/nfh1VBRiRY2AqcSBcBGBMg/zh-cn_image_0000002807107780.gif)
  
  
 []()[]()

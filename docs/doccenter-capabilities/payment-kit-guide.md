@@ -49,7 +49,7 @@
 - [运营工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-promotion-service)
  
  
-- [Payment Kit术语表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-glossary)
+- [Payment Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-glossary)
  
  
 - [服务与支持](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-service-support)

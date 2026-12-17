@@ -21,33 +21,33 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
   
 选择团队账号，点击编辑，为对应的账号添加权限。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/RT8v42ejQcKkt1ZZoQShfw/zh-cn_image_0000002821837827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/YRlZRM-OQSqc5XhNfRrKMg/zh-cn_image_0000002806146248.png)
   
 确认对应的信息后，点击下一步。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/97CagdtTReCNZBqzXVQ6zQ/zh-cn_image_0000002821757829.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/sDsbdoeeTrK1Fnw7p-u6Mw/zh-cn_image_0000002834386007.png)
   
 勾选小艺开放平台管理员，选择下一步。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/5PKylVywTkma_H4wScSyDg/zh-cn_image_0000002793037892.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/kEaggfbRQk6vuDS7bJy9lw/zh-cn_image_0000002805986320.png)
   
 
 - 
 登录成功后，在侧边栏菜单中生态服务下选择智慧服务，点击进入小艺开放平台。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/h8EyXWQuQxaJMI7REcSyHg/zh-cn_image_0000002792877922.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/-FVcuJs3RLyBK_RGXSbH5g/zh-cn_image_0000002834466001.png)
   
 
 - 
 进入页面后，选择右侧资源管理，点击选择其他服务。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/iaqO2BFyS8q-OY8BArcxWA/zh-cn_image_0000002821837829.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Kj5ycOBCRzWS4vJvc9Itfw/zh-cn_image_0000002806146250.png)
   
 
 - 
 进入页面后，点击右侧创建服务按钮。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/hxEPPyAIRA2Krc9lgmaL8g/zh-cn_image_0000002821757831.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/T-IN7pgEQCCXMw1tSVXBeA/zh-cn_image_0000002834386009.png)
   
 
 - 
@@ -61,7 +61,7 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
   
 默认语言：由开发者根据业务选择配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/KVTuEFpBTwaae9sO_L2KPA/zh-cn_image_0000002793037894.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Pn1sQIWjSH2LfpT-IBUi8A/zh-cn_image_0000002805986322.png)
   
 
 - 
@@ -73,7 +73,7 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
   
 服务分级：由开发者根据业务选择配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/O9hFhJl1QAGMw7F3i7yDwg/zh-cn_image_0000002792877924.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/U6kOKACMQJGfqAl3IdOaSA/zh-cn_image_0000002834466003.png)
   
 
 - 
@@ -81,13 +81,13 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
   
 此页面必填字段均由开发者根据业务选择配置。建议在服务预览处上传用户界面示意图。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/cPXxW2xNRZWqVMIJ4sGrDw/zh-cn_image_0000002821837831.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/gHaXLavBRQ6Ikcex5H9aBA/zh-cn_image_0000002806146252.png)
   
 
 - 
 进入配置，选择新增用户意图。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/E7aLrG7DSkGXPo4zIo5FDQ/zh-cn_image_0000002821757833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Zg80__P7QDuw1Cfg92mNmA/zh-cn_image_0000002834386011.png)
   
 
 - 
@@ -99,13 +99,13 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
 - 勾选一键服务之后，选择服务类型（请与Calendar Kit提供的日程服务类型[ServiceType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-calendarmanager#servicetype)一致），点击添加关联按钮，输入app包名及app名称（请确保app包名及app名称准确匹配，否则一键服务无法生效）。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Nxqwp0xPRBismjuHpTreaQ/zh-cn_image_0000002793037896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/nxDuSk9ARyeYqZRDSdqxMg/zh-cn_image_0000002805986324.png)
   
 
 - 
 配置意图的实现类型，选择APK/RPK/FA/H5 link，选择新增实现，点击配置按钮。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/UQJ8WAVMTLWRKmVKiAI9Yw/zh-cn_image_0000002792877926.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/kgK_trgxQV-1bRo7BdF5Cg/zh-cn_image_0000002834466005.png)
   
 
 - 
@@ -123,7 +123,7 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
   
 填写跳转链接，即用户在系统日历中点击一键服务按钮拉起的落地页；请勿打开跳转参数开关。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/1lEeXwWOQ9u-fkjpEkqDzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/p_RzaCd5SuWxB7CmYgSjcw/note_3.0-zh-cn.png) 
  
 跳转链接为链接模板，实际[EventService](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-calendarmanager#eventservice)填入的uri需遵循此模板。例如，若填写跳转链接为“demo://mobile/player?params=”，则对应可匹配的uri为“demo://mobile/player?params=AAAABBBBCCCCDDDD”，其中“=”及“=”之前的部分为强校验，“=”之后的部分可由业务方根据需要自定义。
   
@@ -131,9 +131,9 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
   
 其他必填字段，由开发者根据业务自行配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/xtlQICZiTKuZtlN_i1mMDQ/zh-cn_image_0000002821837833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/1BbYnjNjRYC5C6cq1FwIPw/zh-cn_image_0000002806146254.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/9_lryYJ0Q-yVZoRe0wDX9Q/zh-cn_image_0000002821757835.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/jyo199BMSUOOKS1c256bqg/zh-cn_image_0000002834386013.png)
   
 
   
@@ -143,13 +143,13 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/QNXJWCJST5mXCVffuET0Cg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/leW_Ljt9QgWuIZnH32q3Fg/note_3.0-zh-cn.png) 
  
 若已完成上架的服务，支持根据上文步骤再次调整修改，修改完成后，点击升级。
   
 
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/fiXIpMYJSl6ryCROzI059A/zh-cn_image_0000002793037898.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Ih9dnuwTQeqXj-F8teSmXg/zh-cn_image_0000002805986326.png)
  
   
 []()[]()

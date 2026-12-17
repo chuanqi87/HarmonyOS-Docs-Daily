@@ -11,7 +11,7 @@ SVG（Scalable Vector Graphics）是可缩放矢量图形，它是一种基于XM
 
 基础形状标签包括：<rect>、<circle>、<ellipse>、<line>、<polyline>、<polygon>和<path>。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/JLJtT29KTjuC4KKl5AiMSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/NZfxWDf2RyG8FJUoAL5szw/note_3.0-zh-cn.png) 
  
  基础标签支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-svg-common-attributes)：id、fill、fill-rule、fill-opacity、stroke、stroke-dasharray、stroke-dashoffset、stroke-opacity、stroke-width、stroke-linecap、stroke-linejoin、stroke-miterlimit、opacity、transform、clip-path、clip-rule，其中transform属性只支持平移。
   
@@ -166,7 +166,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/5c5uEBtPQ_KmaZey04xk9Q/zh-cn_image_0000002821839029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/IzAZRJn0S6W8swsztctq8g/zh-cn_image_0000002834467201.png)
  
   
 []()[]()
@@ -372,7 +372,7 @@ x：图像x轴偏移；
 
 动画标签：<animate>、<animateTransform>
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/R4Iy8rFWRiW6XArTtikI_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/TWZ-fG7tR3WnjXi4lUOf2w/note_3.0-zh-cn.png) 
  
 当前仅支持单个元素的属性动画或者变形动画，不支持元素间动画嵌套。
   
@@ -436,7 +436,7 @@ keyTimes：设置关键帧动画的开始时间，值为0~1之间的数值用分
 
 除了标识图形图像效果的标签，还支持分组等标签，分别有<svg>、<g>、<use>和<defs>。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Vd30aWuUQT2I-Rwb3JtMVA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Sa-XmzI0Tum7yeZeU8r3NA/note_3.0-zh-cn.png) 
  
 当前支持的颜色值格式包括#rgb、#rrggbb、rgb()、rgba()，以及常用颜色关键字（如red、black、blue等）。
   

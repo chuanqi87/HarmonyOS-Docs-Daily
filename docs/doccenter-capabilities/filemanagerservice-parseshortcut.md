@@ -27,14 +27,18 @@
      []()[]()     
 #### 示例代码
      
-1.导入文件管理服务模块及相关模块。
+      
+- 导入文件管理服务模块及相关模块。
+     
      
 ```typescript
 import { fileManagerService } from '@kit.FileManagerServiceKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
      
-2.根据指定快捷方式文件的URI解析出对应原文件的URI。
+      
+- 根据指定快捷方式文件的URI解析出对应原文件的URI。
+     
      
 ```typescript
 private async getTargetUriByLinkUri(linkUri: string): Promise<string> {

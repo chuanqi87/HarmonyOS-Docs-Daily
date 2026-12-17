@@ -73,11 +73,11 @@ Image Kit还提供了读取和[编辑图片EXIF信息](https://developer.huawei.
      
 图1 图片解码流程示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/_of23bQaTTuOM2g9LYHm9Q/zh-cn_image_0000002821837553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/yjqjhXZIRTWo0j5HgRqfUQ/zh-cn_image_0000002834465721.png)
      
 图2 图片编码流程示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/q8PmB5KoTE-tZ9zLiOsWIw/zh-cn_image_0000002821757555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/GTD6G6tYS1WCI_BDNWX6fQ/zh-cn_image_0000002806145970.png)
     
     
      []()[]()     
@@ -109,7 +109,7 @@ Image Kit当前提供了两套C API接口，分别为依赖于JS对象的C API�
         
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/NM4uQmUeS0KkCnLHRvBmww/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/7NRu6pHXQZS9BzrWjYRoKQ/caution_3.0-zh-cn.png)         
          
 两套C API不建议同时使用，在部分场景下存在不兼容的问题。
         

@@ -5,6 +5,22 @@
  
 
 []()[]()
+#### 26.0.1 Release
+
+ 
+[]()[]()
+#### [h2]ArkUI
+
+新增C API，支持将外部的ArkUI子树绑定到第三方框架无障碍树中指定的占位节点上（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-interface-accessibility-h#oh_arkui_accessibility_bindexporttree)），同时提供解绑接口（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-interface-accessibility-h#oh_arkui_accessibility_unbindexporttree)）。
+ 
+ 
+[]()[]()
+#### [h2]Contact Kit
+
+新增联系人重要日期的类定义SignificantDate。（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-contact#significantdate)）
+ 
+ 
+[]()[]()
 #### 26.0.1 Beta1
 
  
@@ -112,7 +128,9 @@
 
 - 新增卷（Volume）管理模块，提供外置存储磁盘设备和卷设备信息查询的相关功能。（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-volumemanager)）
 
-- 云盘管理新增支持云盘类应用注册带占位符信息的同步根（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-cloud-disk-manager-h#oh_clouddisk_registersyncfolderex)），适用于需要将本地目录设置为云盘同步目录并标记是否支持占位符的场景。同时支持获取所有带占位符的同步根（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-cloud-disk-manager-h#oh_clouddisk_getsyncfoldersex)）。
+- 网盘管理新增支持网盘类应用注册带占位符信息的同步根（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-cloud-disk-manager-h#oh_clouddisk_registersyncfolderex)），适用于需要将本地目录设置为网盘同步目录并标记是否支持占位符的场景。同时支持获取所有带占位符的同步根（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-cloud-disk-manager-h#oh_clouddisk_getsyncfoldersex)）。
+
+- 新增网盘服务底座能力指南，为网盘应用提供同步根管理、文件变更监听与同步状态管理、占位符文件生命周期管理、占位符文件水合/脱水等能力，用于网盘应用管理同步根并接入文件管理器、将云端文件以占位符文件形式映射到本地使用等场景。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/clouddisk-foundation)）
 
  
  
@@ -283,7 +301,7 @@ KeyCode定义中新增云台设备的相关按键定义。（[ArkTS API参考](h
 []()[]()
 #### [h2]Media Kit
 
-屏幕录制的C API能力新增支持创建虚拟扩展屏幕并对其内容进行录制。（[指南](https://gitcode.com/openharmony/docs/blob/weekly_20261012/zh-cn/application-dev/media/media/avscreencapture-c-basic-process.md#录制虚拟扩展屏幕)）
+屏幕录制的C API能力新增支持创建虚拟扩展屏幕并对其内容进行录制。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avscreencapture-c-basic-process#录制虚拟扩展屏幕)）
  
  
 []()[]()

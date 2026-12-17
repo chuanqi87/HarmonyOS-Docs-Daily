@@ -11,7 +11,7 @@
      
 使用Navigation等路由策略导航至Web组件页面时，通常根据网页的回调通知判断是否隐藏系统导航栏。若决定隐藏，Web组件布局会进行调整。这一布局调整过程可简化为如下四个阶段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/ySIcQuqGSbq8oAwfN7mifQ/zh-cn_image_0000002821757049.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/9sSL8lurQtik-tFsofspIA/zh-cn_image_0000002834465203.png)
      
 图中四个状态的说明（从左至右）：
      
@@ -46,6 +46,6 @@
 以下为设置Web组件背景色的接口示例（示例中将Web组件背景色设置为灰色，若不设置，Web组件背景色默认为白色）：
      
 ```TypeScript
-Web({ src: $rawfile('xxx.html'),  controller: this.webController})
+Web({ src: $rawfile('xxx.html'), controller: this.webController})
   .backgroundColor(Color.Gray)
 ```

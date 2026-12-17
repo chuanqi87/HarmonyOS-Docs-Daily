@@ -13,7 +13,7 @@
  
 因此，本文将聚焦于客户端开播侧的音视频流解码播放，详细介绍对应的技术实现方案。关于直播推拉流协议、云上服务器转码与分发等内容，本文暂不涉及。直播连麦系统的处理链路可参考下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/-YdpIpq2R0yFUSwqy5EKow/zh-cn_image_0000002765180728.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/vXpoCGJmRC-I79N19jYwbw/zh-cn_image_0000002835386865.png)
  
 
  
@@ -23,7 +23,7 @@
 
 以两路主播连麦场景为例，云端、应用客户端及系统的分层技术架构图如下图所示。实际直播场景支持多路连麦，每一路客户端的技术方案和基本原理均相似。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3hmOuRV0Rcyhg-Z6cT1oDA/zh-cn_image_0000002518209536.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0ra3dN0yTlK2ehSy5dCJ9g/zh-cn_image_0000002835546835.png)
  
 由上图可见，直播连麦的整个流程可以分为“发起连麦”、“连麦建立” 和 “观众观看”三个主要阶段。
  
@@ -53,7 +53,7 @@
 
 主播1客户端从云端拉取主播2的视频码流（通常为H.264或H.265格式）并解码，与连麦UI布局XComponent创建的Surface ID关联后，即可直接渲染上屏显示。其原理示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/F2ggjHN7Tn6c1X03i56fSQ/zh-cn_image_0000002518369668.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/u2tGguf2Raem0-TJFcQgug/zh-cn_image_0000002806947208.png)
  
  
 []()[]()

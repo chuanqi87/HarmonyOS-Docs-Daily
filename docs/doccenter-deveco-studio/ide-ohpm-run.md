@@ -117,7 +117,7 @@ ohpm run --prefix <path> <脚本别名>
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -129,7 +129,7 @@ ohpm run --prefix <path> <脚本别名>
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -178,7 +178,7 @@ ohpm run testSuc
  
 执行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/yVKGqzhJRbmcXa9LvBizrg/zh-cn_image_0000002808886983.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/U5SunOXYTrOW8xW6p38FTA/zh-cn_image_0000002821823663.png)
  
  
 []()[]()
@@ -192,7 +192,7 @@ ohpm run testFail
  
 执行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/lB7_hBZ2SuW2Hjxfg5yqww/zh-cn_image_0000002779567318.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7RXdVN_4QFO2jB9gHRDDqw/zh-cn_image_0000002793023714.png)
  
  
 []()[]()
@@ -206,4 +206,4 @@ ohpm run testLogic
  
 执行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/n1W1_HbxQE6lRYcxRJbcaQ/zh-cn_image_0000002808886981.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/D_dSClaCRyiPZP25587lgw/zh-cn_image_0000002821823665.png)

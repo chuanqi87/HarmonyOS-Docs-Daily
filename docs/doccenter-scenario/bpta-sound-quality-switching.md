@@ -77,7 +77,7 @@ AVPlayer
 
 本场景以同一音频文件的PCM格式与MP3格式之间进行切换播放为例，切换后保持音频播放进度一致，即无缝衔接。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/7LXQDXzgQ-KMTiW9VuGy9A/zh-cn_image_0000002490682592.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/h-dWehG0SISX7FiP0eKWvQ/zh-cn_image_0000002835546997.gif)
  
  
 []()[]()
@@ -413,7 +413,7 @@ Menu() {
 
 本场景以同一音频文件的FLAC格式与MP3格式之间进行切换播放为例，切换后保持音频播放进度一致，即无缝衔接。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/QsImhQ-FSnOX2zFKjpccdQ/zh-cn_image_0000002522762335.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/MoV5JWiqQ1mtQliA6-JvIg/zh-cn_image_0000002835387027.gif)
  
  
 []()[]()

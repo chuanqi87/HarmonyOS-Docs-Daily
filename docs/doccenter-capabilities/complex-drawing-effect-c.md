@@ -62,7 +62,7 @@ OH_Drawing_BrushDestroy(brush);
 OH_Drawing_PointDestroy(point);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/OKCoFCtfQ5a21qHImOAPpg/zh-cn_image_0000002792877730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0TlHmLIIRWC8hAfxHwjudA/zh-cn_image_0000002805986124.png)
     
     
      []()[]()     
@@ -118,7 +118,7 @@ OH_Drawing_PathEffectDestroy(pathEffect);
                
           | 不设置虚线路径效果的示意图          | 设置虚线路径效果的示意图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/lP4NctFNSu2IUpVJAHiwJw/zh-cn_image_0000002821837637.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/DYC3yjqsRiqtEJmWaJ9d1A/zh-cn_image_0000002821757639.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/jFmzshliQG-BUvbhhw0TBA/zh-cn_image_0000002834465807.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/_UmZXIhmT12zbkZ-P7etcw/zh-cn_image_0000002806146056.png)        
              
      
     
@@ -199,7 +199,7 @@ OH_Drawing_PointDestroy(endPt);
      
 此例绘制的具有线性渐变着色器效果的矩形如下所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/pXEd_BjNSGawvDPxsczeEw/zh-cn_image_0000002793037702.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/-2jpgTTvSPKgHHIj8C_wdw/zh-cn_image_0000002834385815.png)
     
     
      []()[]()     
@@ -243,7 +243,7 @@ OH_Drawing_PointDestroy(centerPt);
      
 此例绘制的具有径向渐变着色器效果的矩形如下所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/VYTTG2WBRe2JrFVCvYD3qg/zh-cn_image_0000002792877732.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/HkyISz9qQ9eDSZoDhRkyyQ/zh-cn_image_0000002805986126.png)
     
     
      []()[]()     
@@ -285,7 +285,7 @@ OH_Drawing_PointDestroy(centerPt);
      
 此例绘制的具有扇形渐变着色器效果的矩形如下所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/tYBwAaHnQBSoHEEP87jbeQ/zh-cn_image_0000002821837639.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/DKxEHB6USYehA-_qnYSZ6A/zh-cn_image_0000002834465809.png)
     
     
      []()[]()     
@@ -395,7 +395,7 @@ OH_Drawing_FilterDestroy(filter);
                
           | 不设置颜色滤波器效果的示意图          | 设置5x4颜色矩阵的颜色滤波器效果的示意图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/drJsximrSw2cYiadzlG2DA/zh-cn_image_0000002821757641.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/ZkpSGqgDSlCiZPvlctt4Mw/zh-cn_image_0000002793037704.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/pqlgAPCtT5SqBdITWufcnQ/zh-cn_image_0000002806146058.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ypvmhDCLQVaOU0mGbvITzA/zh-cn_image_0000002834385817.png)        
              
      
     
@@ -462,7 +462,7 @@ OH_Drawing_FilterDestroy(filter);
                
           | 不设置图像滤波器效果的示意图          | 设置图像滤波器效果的示意图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/QRmOUO9gRZObV68GDXBCNA/zh-cn_image_0000002792877734.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/5Bg8lmG1TwyTrGiB7mKEPw/zh-cn_image_0000002821837641.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/dlfAfxCuRvuzUxt_PzduAg/zh-cn_image_0000002805986128.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ndEj-HKLSvux-L8wGKMrhg/zh-cn_image_0000002834465811.png)        
              
      
     
@@ -528,7 +528,7 @@ OH_Drawing_FilterDestroy(filter);
                
           | 不设置蒙版滤波器效果的示意图          | 设置蒙版滤波器效果的示意图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/D9Y-5YiKRhm1-yT9dL0q4w/zh-cn_image_0000002821757643.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/cSBT_cdaRq6vvSdX5hxtnQ/zh-cn_image_0000002793037706.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/wLWNKRf_T_OVXfk7234eoQ/zh-cn_image_0000002806146060.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/JBdJSdEQT1CjTfLOLR9qfA/zh-cn_image_0000002834385819.png)        
              
      
     

@@ -70,7 +70,7 @@ struct StateValueChangePage {
 }
 ```
      
-观察日志输出this.message前后发生改变，日志输出如下：
+观察日志输出，this.message前后发生改变，日志输出如下：
      
 ```text
 message set before Hello World
@@ -92,7 +92,7 @@ message set after Welcome
       
 - 如果状态变量为复杂类型且需要观察其属性的赋值变化，开发者还可以通过[getTarget](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-gettarget)来判断当前变量是否可观察。
       
-- 使用DevEco Studio的Profiler工具观察此次赋值是否有状态变量变化的上报，具体使用方法见[状态管理profiler调优能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-inspector-profiler#状态管理profiler调优能力)。
+- 使用DevEco Studio的Profiler工具观察此次赋值是否有状态变量变化的上报，具体使用方法见[状态管理Profiler调优能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-inspector-profiler#状态管理profiler调优能力)。
      
      
 ```TypeScript
@@ -165,7 +165,7 @@ struct Child {
 -        
 ArkUI State泳道没有状态变量变化的上报信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/56aSvdOwTaqdvehv09y4Yw/zh-cn_image_0000002793036386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/JhOO0p75TqqLGv26t2qduA/zh-cn_image_0000002806144730.png)
       
      
      
@@ -242,7 +242,7 @@ struct InnerDisplay {
 -        
 ArkUI State泳道有状态变量变化的上报信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/PaPIy8MbQ-a1UaPvtev2gQ/zh-cn_image_0000002792876418.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Ez7ELkhrQKmPPTmaBgLnZw/zh-cn_image_0000002834384489.png)
       
      
      
@@ -322,7 +322,7 @@ struct ObservabilityV2Page {
      
 基于上面的示例，观察ArkUI State泳道，有两次状态变量的变化上报，即this.info.value和this.info.numberArr。count不是@Trace装饰的，所以不会被观察到变化，也不会在Profiler上报状态变量的变化。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/_rSE_FoKQMC0Xt-fz5SFkQ/zh-cn_image_0000002821836323.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/gTXtkd46QESj65x7VZPp8Q/zh-cn_image_0000002805984796.png)
     
     
      []()[]()     
@@ -372,7 +372,7 @@ struct Index {
       // 第二步：点击该Button，@ObjectLink info的@Watch的函数没有被触发
       // 日志打印：this.infos[0] hashcode: 993656661
       // this.infos[0]和@ObjectLink info不是同一个对象的引用，@State无法通知@ObjectLink刷新
-      Button('change first item value').onClick(() => {
+      Button('add first item value').onClick(() => {
         this.infos[0].value += '1';
         console.info(`this.infos[0] hashcode: ${util.getHash(this.infos[0])}`);
       })
@@ -441,7 +441,7 @@ struct ForEachSyncPage {
 
       // 第二步：点击该Button，@ObjectLink info的@Watch的函数被触发
       // 日志打印：this.infos[0] hashcode: 358024053
-      Button('change first item value')
+      Button('add first item value')
         .onClick(() => {
         this.infos[0].value += '1';
         hilog.info(DOMAIN, TAG, '%{public}s', `this.infos[0] hashcode: ${util.getHash(this.infos[0])}`);
@@ -464,7 +464,7 @@ struct InfoItemDisplay {
   aboutToAppear(): void {
     // 日志输出:
     // 首次创建： info is observed object, hashcode: 2026693567
-    // 点击Button('change first item value')，触发Child重建：info is observed object, hashcode: 358024053
+    // 点击Button('add first item value')，触发Child重建：info is observed object, hashcode: 358024053
     hilog.info(DOMAIN, TAG, '%{public}s', `info is ${UIUtils.getTarget(this.info) === this.info ? 'not observed object' :
       'observed object'}, hashcode: ${util.getHash(this.info)}`);
   }

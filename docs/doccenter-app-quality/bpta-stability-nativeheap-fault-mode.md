@@ -3,20 +3,19 @@
 []()[]()  
 # NativeHeap堆过大导致内存泄漏故障模式说明
  
-
+ 
 []()[]()
 #### 概述
 
 应用的NativeHeap堆过大属于RSS内存泄漏的二级根因之一。本文旨在介绍NativeHeap堆过大的可能根因，结合案例提供开发态与运维态的问题分析思路。
  
- 
+  
 []()[]()
 #### 根因描述
 
 NativeHeap堆内存：在RSS的细分统计中，NativeHeap是由原生代码（C/C++）通过系统内存分配器动态申请的常驻物理内存。如：通过malloc()、calloc()、realloc()、free()或new、delete等方式申请常驻物理内存。
  
 NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请缓存等原因，导致NativeHeap堆过大，最后导致了RSS内存泄漏问题。
- 
  
 此类问题，通常情况下，会有如下几种可能原因：
  
@@ -34,23 +33,26 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
 - 【业务过载】由于业务需要申请内存，但是相关资源对内存消耗极大，导致内存超限。
 
  
+  
 []()[]()
 #### 问题分析思路
 
- 
+  
 []()[]()
 #### [h2]运维态问题分析思路
 
-开发者可以根据[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section112542151112)对日志中的轻量化smaps维测信息进行分析，如果类型为“native heap”的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到NativeHeap内存泄漏问题。除了使用[运维态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section174994597510)中展示的通用方法外，NativeHeap堆过大问题还可以通过以下方法缩小内存调用栈分析范围：
+开发者可以根据[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#基础日志分析方法)对日志中的轻量化smaps维测信息进行分析，如果类型为“native heap”的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到NativeHeap内存泄漏问题。除了使用[运维态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section174994597510)中展示的通用方法外，NativeHeap堆过大问题还可以通过以下方法缩小内存调用栈分析范围：
  
 
-- 分析轻量化NMD维测日志，排查可疑的内存泄漏区间如下：
+- 
+分析轻量化NMD维测日志，排查可疑的内存泄漏区间如下：
+  
 
 - 单次申请32-48字节范围内的堆内存有127MB左右（133161808字节）。
 
 - 单次申请48-64字节范围内的堆内存有336MB左右（351869376字节）。
 
- 
+  
 ```screen
 LOGGER_MEMCHECK_SAMPLE_NMD_INFO
             size       allocated         nmalloc         ndalloc
@@ -62,36 +64,41 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
               64       351869376          908151          878942
 ......
 ```
- 
+  
 
-- 根据[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section94641340515)找到NativeHeap内存调用栈后，计算每份内存的Bytes/Count，筛选符合可疑size范围的内存调用栈，并通过调用栈进一步确认泄漏位置。每个内存调用栈申请的总内存Bytes与申请次数count，如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Wro8Z04eRZacaA_6wu_zaw/zh-cn_image_0000002680624044.png)
- 
+- 
+根据[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section94641340515)找到NativeHeap内存调用栈后，计算每份内存的Bytes/Count，筛选符合可疑size范围的内存调用栈，并通过调用栈进一步确认泄漏位置。每个内存调用栈申请的总内存Bytes与申请次数count，如下图所示：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Xwu4MU5kTlqfXOqag8F8kg/zh-cn_image_0000002835942905.png)
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发态问题分析思路
 
- 
 如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section1663214591559)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位NativeHeap内存泄漏问题。
  
+  
 []()[]()
 #### 案例分析
 
- 
+  
 []()[]()
 #### [h2]案例一：malloc申请内存未释放
 
- 
 此案例通过模拟动态malloc申请NativeHeap内存未释放，构造NativeHeap内存泄漏，最终触发系统管控，导致了应用闪退。
  
 运维态分析思路
  
 
-- 通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)，开发者可以在沙箱中接收到故障日志/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXXX.log。
+- 
+通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)，开发者可以在沙箱中接收到故障日志/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXXX.log。
+  
 
-- 在故障日志中找到关键字LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO，并读取数据如下：
+- 
+在故障日志中找到关键字LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO，并读取数据如下：
+  
 ```screen
 LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
     Size         Rss        Swap                Category      Counts    Name
@@ -124,17 +131,21 @@ LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
    47136         904         872             native heap          24    [anon:native_heap:jemalloc meta]
  9186304     6041112      277404             native heap           9    [anon:native_heap:jemalloc]
 ```
- 
+  
 
-- 分析smaps维测，并按照Category列进行聚类，对每种类型的Rss列、Swap列求和，得到每种内存类型的申请总量，经过排序发现native heap类型的内存总量最大：
+- 
+分析smaps维测，并按照Category列进行聚类，对每种类型的Rss列、Swap列求和，得到每种内存类型的申请总量，经过排序发现native heap类型的内存总量最大：
+  
 ```screen
    Size         Rss        Swap                Category      Counts     Name
    47136         904         872             native heap          24    [anon:native_heap:jemalloc meta]
  9186304     6041112      277404             native heap           9    [anon:native_heap:jemalloc]
 ```
- 
+  
 
-- 参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section18531162841113)获取轻量化NMD维测以及内存调用栈后，可以参考[运维态问题分析思路](#section151162273105)进行下一步分析，通过分析以下NMD维测日志，可以得出：402653184字节的内存共申请了4831838208字节，导致应用发生了RSS内存泄漏。
+- 
+参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section18531162841113)获取轻量化NMD维测以及内存调用栈后，可以参考[运维态问题分析思路](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-nativeheap-fault-mode#section151162273105)进行下一步分析，通过分析以下NMD维测日志，可以得出：402653184字节的内存共申请了4831838208字节，导致应用发生了RSS内存泄漏。
+  
 ```screen
 ******************************
 LOGGER_MEMCHECK_SAMPLE_NMD_INFO
@@ -161,27 +172,41 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
        402653184      4831838208              12               0
 ************ endl ************
 ```
- 
+  
 
-- 获取到内存栈日志后，开发者可以使用DevEco Studio中Profiler工具，导入内存栈日志进一步分析泄漏点：
+- 
+获取到内存栈日志后，开发者可以使用DevEco Studio中Profiler工具，导入内存栈日志进一步分析泄漏点：
+  
 
-- 打开DevEco Studio中的Profiler组件，单击下图①处导入获取的内存栈日志。
+- 
+打开DevEco Studio中的Profiler组件，单击下图①处导入获取的内存栈日志。
+  
 
-- 单击选择All Heap下的Native Heap泳道，如下图②处。
+- 
+单击选择All Heap下的Native Heap泳道，如下图②处。
+  
 
-- 单击③处Call Trees查看内存申请调用栈。
+- 
+单击③处Call Trees查看内存申请调用栈。
+  
 
-- 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
+- 
+单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
+  
 
-- 找到内存申请异常的内存及其调用栈，如下图⑤处框选的内容。从框选的内容中可以看出这份内存栈共申请了6次，总共申请了2.25GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/uDjXtv8gRBmxQ3FplyZtlQ/zh-cn_image_0000002710303807.png)
- 
+- 
+找到内存申请异常的内存及其调用栈，如下图⑤处框选的内容。从框选的内容中可以看出这份内存栈共申请了6次，总共申请了2.25GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/JCbw8aD-Q6-L1uENS_XeLA/zh-cn_image_0000002807502912.png)
+  
 
- 
+  
 
-- 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/U-VbI8UtRWuQ78uSGdvw7w/zh-cn_image_0000002680464162.png)
- 
+- 
+分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/U8vqdx0PSHaVthtEqk6k2A/zh-cn_image_0000002807782904.png)
+  
 
  
 开发态分析思路
@@ -189,17 +214,23 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
 对于开发态存在的问题，开发者大致能够推断出当前出现RSS内存泄漏的场景，那么可以通过尝试复现此场景并使用DevEco Studio中Profiler工具的Allocation功能抓取内存异常增长的点，可以参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations)。
  
 
-- 录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/UV_BxQiFS-uwBSqfMK0qrw/zh-cn_image_0000002710143971.png)
- 
+- 
+录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/r-9ocJGhS820oQDgsZNibg/zh-cn_image_0000002835662905.png)
+  
 
-- 单击①处Call Trees按钮，单击②处筛选Created & Existing，可以找到异常申请的内存块和它的内存申请调用栈，内存申请调用栈如下图③处框中所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Zpb0spbhSjmm0iHtEz5aQg/zh-cn_image_0000002680624056.png)
- 
+- 
+单击①处Call Trees按钮，单击②处筛选Created & Existing，可以找到异常申请的内存块和它的内存申请调用栈，内存申请调用栈如下图③处框中所示：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Sdbfe55ZQA2ch9kEklt8tw/zh-cn_image_0000002835942907.png)
+  
 
-- 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/dmfJh74FTZqS8oBU1qb5zA/zh-cn_image_0000002710303817.png)
- 
+- 
+分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/x4jWttocRnW0hleGtTV4Zw/zh-cn_image_0000002807502914.png)
+  
 
  
 修复建议

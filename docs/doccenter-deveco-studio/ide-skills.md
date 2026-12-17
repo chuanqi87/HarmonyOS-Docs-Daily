@@ -34,18 +34,18 @@ Skills实际是一个包含SKILL.md文件（区分大小写）的文件夹，在
 #### 操作步骤
 
 
-- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/HqhPncZtSBqNTljeO-hmRA/zh-cn_image_0000002779567222.png)按钮，或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/FkO89nnQRQmi1CKRTudpsg/zh-cn_image_0000002779407240.png)按钮，选择Skills，进入配置页面。
+- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3-KEEMmtTiyNQQlMke_sKw/zh-cn_image_0000002792863570.png)按钮，或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/fmzFVjIMQNWJAFLtDr8tdA/zh-cn_image_0000002821743467.png)按钮，选择Skills，进入配置页面。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/rz3U03s8TYS5jLkZDM-OWQ/zh-cn_image_0000002808886883.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Np_h_tD0RfioEFvrsszGuQ/zh-cn_image_0000002821823483.png)
  
 
 
 
-- 在Global Skills或Project Skills下，首次导入时，点击Import导入技能文件；若已存在技能文件，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/aJ7jnqCqT5qDPkamfqS0lg/zh-cn_image_0000002808766799.png)按钮进行导入。
+- 在Global Skills或Project Skills下，首次导入时，点击Import导入技能文件；若已存在技能文件，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/55V0zLy-TM-R5LlKFg__yg/zh-cn_image_0000002792863562.png)按钮进行导入。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/wxhXtVI0Qau0UiEd8PFaWw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/cUJzkZynRFCGgGIE2TDJ8g/note_3.0-zh-cn.png) 
 
 
 - 若选择的文件夹中存在SKILL.md，则作为单个skill导入。
@@ -55,15 +55,15 @@ Skills实际是一个包含SKILL.md文件（区分大小写）的文件夹，在
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/VO6e4BCLRK2S8K54n-VG_A/zh-cn_image_0000002808886881.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/4oZPN_Q5Qrq3ovXVmSqcOA/zh-cn_image_0000002821743479.png)
  
 
 
 
-- 在Global Skills和Project Skills列表中，显示已导入的技能信息，包括技能名称（如openharmony-build）、描述信息、启用状态。同时，将鼠标悬浮在技能信息上会显示编辑和删除的操作按钮，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Q_6W4WpQSlq5Mx6CeYVW2A/zh-cn_image_0000002779407242.png)可在代码编辑区打开SKILL.md文件。
+- 在Global Skills和Project Skills列表中，显示已导入的技能信息，包括技能名称（如openharmony-build）、描述信息、启用状态。同时，将鼠标悬浮在技能信息上会显示编辑和删除的操作按钮，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/IyTmjLfxSCKTt2CTomNWsQ/zh-cn_image_0000002821823477.png)可在代码编辑区打开SKILL.md文件。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Ayvkn75bTX6p_YTZSrmgZA/zh-cn_image_0000002808766803.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/JP3zr3k5QtmMbsfa5yb67Q/zh-cn_image_0000002793023528.png)
  
 
 
@@ -71,4 +71,4 @@ Skills实际是一个包含SKILL.md文件（区分大小写）的文件夹，在
 - 返回CodeGenie对话框调用Skills，在对话框输入时需要带有技能的name（如openharmony-build）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/bColCk9pSguA-Kix6Rmjyw/zh-cn_image_0000002779567220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/lVHg5rJ3TIyHAS9EHS_znA/zh-cn_image_0000002821743471.png)

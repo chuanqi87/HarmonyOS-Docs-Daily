@@ -22,7 +22,7 @@
  
 若默认目录的磁盘空间不足，开发者需要自定义.hvigor目录路径，可通过以下方式配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/hJj5_KU1TzyZ-NA02iZr-A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/0SNMp_iuTKCCJlnyCDqTxA/note_3.0-zh-cn.png) 
 
 自定义.hvigor目录时，不能包含空格。
  
@@ -36,7 +36,7 @@
  
 变量值：自定义存放.hvigor目录的绝对路径。如D:\HvigorUserHome
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/DcIoGQ8nRnKmTwkNRuBeQg/zh-cn_image_0000002808886441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/YEiStGFNSGyLHACmm8e1Rg/zh-cn_image_0000002821822709.png)
  
 
 - macOS环境变量设置方法：
@@ -53,7 +53,7 @@ launchctl setenv HVIGOR_USER_HOME /Users/xx #本处路径请替换为.hvigor目�
  
 
 - 重启不失效的设置方式：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/HvC1sAN5REms2m8bW8WmSg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/TXrSwE23QVS_VE6DRv9ngw/note_3.0-zh-cn.png) 
 
 在macOS上设置系统变量的方式因系统版本不同而存在多种差异，以下仅为在macOS上为DevEco Studio设置系统变量的一种示例，具体设置方式以系统版本为准。
  

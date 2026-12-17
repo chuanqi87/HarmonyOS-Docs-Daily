@@ -64,7 +64,7 @@ Taro从3.6.38以上以及4.X版本开始支持编译为ASCF元服务。
      
 选择ASCF模板：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Cjm9ozmTSe-8AsiXpB4Njg/zh-cn_image_0000002796999594.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/055jzWb4TDyDjjIu94Hydw/zh-cn_image_0000002835422917.png)
      
 项目初始化完成后，修改Taro项目下config/index.{js,ts}配置文件，将 outputRoot: 'dist/ascf' 修改为 outputRoot: process.env.TARO_ENV === 'ascf' ? 'ascf-project/ascf/ascf_src' : 'dist'。其中outputRoot是已经创建好的一个ASCF工程路径。 详见[全新创建ASCF工程](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/create-ascf-project)。
      

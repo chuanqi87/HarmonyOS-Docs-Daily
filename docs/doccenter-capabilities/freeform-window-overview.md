@@ -17,7 +17,7 @@
  
 自由窗口可以通过拖动窗口边缘调节窗口大小，可以通过拖动标题栏移动窗口位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/gtr4NB1aTjSZ9hDJsl-fhA/zh-cn_image_0000002793037090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/i1I09CbnTk-bB_zWVc3fqg/zh-cn_image_0000002806145432.png)
  
 当前设备支持情况：
  
@@ -47,7 +47,7 @@ Phone设备： 部分Phone设备，支持开启[自由多窗模式](#自由多�
  
 部分Phone设备上，可通过下拉控制中心，点击“自由多窗”按钮开启自由多窗。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/HIAKHbRGQXmYqCkv4yaJ9w/zh-cn_image_0000002792877120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9K9aY50jQD618I0raLFB8w/zh-cn_image_0000002834385189.png)
  
   
 []()[]()

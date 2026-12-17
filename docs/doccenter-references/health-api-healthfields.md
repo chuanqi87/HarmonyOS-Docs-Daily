@@ -15,7 +15,7 @@
 import { healthStore } from '@kit.HealthServiceKit';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/LllbT_1gQH2qxqKkbPiI4g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ghE0_UnySaCFP8M3hN92yg/note_3.0-zh-cn.png) 
  
 此模块为healthStore子模块，需通过healthStore.healthFields方式使用。
   
@@ -4921,7 +4921,7 @@ type WaterTemperatureSummary = Omit<QuantitySummary, 'avg'>
 
  | 名称  | 类型  | 必填  | 说明 
   
- | trainingLoad  | number  | 是  | 有氧训练负荷和有氧训练负荷的总和。 
+ | trainingLoad  | number  | 是  | 有氧训练负荷和无氧训练负荷的总和。 
  
  | aerobic  | number  | 是  | 有氧训练负荷。 
  
@@ -5793,7 +5793,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
 type AnalogPowerSummary = Omit<QuantitySummary, 'max' | 'min'>
  
-模拟功率统计数据字段列表，继承自统计基类数据字段列表中min以外字段。
+模拟功率统计数据字段列表，继承自统计基类数据字段列表中max和min以外字段。
  
 系统能力： SystemCapability.Health.HealthStore
  

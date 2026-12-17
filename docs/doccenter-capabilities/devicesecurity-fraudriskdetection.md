@@ -21,7 +21,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/guvgi9W2SbWpjLPtEz6nsw/zh-cn_image_0000002821757303.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/6Deq874-SU2t0AIVltd2XA/zh-cn_image_0000002806145708.png)
      
 流程说明：
      
@@ -31,7 +31,7 @@
        
 在调用detectFraudRisk接口时，开发者必须传入一个随机生成的nonce值。在检测结果中会包含这个nonce值，您可以通过校验这个nonce值来确定返回结果能够对应您的请求，并且没有被重放攻击。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/t5fcZ9uJQWSQGgn0eVi6Kg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/cbS-MjtdSHGBZo6PKiGhGA/note_3.0-zh-cn.png)         
          
           
 -            
@@ -75,7 +75,7 @@ Device Security Kit收到请求后，首先采集当前设备涉诈风险线索�
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/I8RIBqdGRiOFLaBBG2Tb7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/9z46TbXoSsaLE3l-tjbi8Q/note_3.0-zh-cn.png)       
        
 请确保已打开“[涉诈剧本检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-activateservice)”开关并[申请Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)。
       
@@ -162,7 +162,7 @@ Header字段如下：
 }
 ```
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/l9LXNXNlSJuYGkiZzP9eaA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/hYa5l9VoTMuTZH0MNl0R9w/note_3.0-zh-cn.png)           
            
             
 -              
@@ -184,7 +184,7 @@ Payload字段如下：
            
 ```JSON
 {
-  "timestampMs": 9xxxxxxxxx,
+  "timestampMs": 9860437986543,
   "nonce": "Rxxxxxxxxx",
   "appId": "xxxxxxxxx",
   "version": 1,
@@ -204,7 +204,7 @@ Payload字段如下：
            
 ```JSON
 {
-  "timestampMs": 9xxxxxxxxx,
+  "timestampMs": 9860437986543,
   "nonce": "Rxxxxxxxxx",
   "appId": "xxxxxxxxx",
   "version": 2,
@@ -226,7 +226,7 @@ Payload字段如下：
            
 ```JSON
 {
-  "timestampMs": 9xxxxxxxxx,
+  "timestampMs": 9860437986543,
   "nonce": "Rxxxxxxxxx",
   "appId": "xxxxxxxxx",
   "version": 3,
@@ -242,7 +242,7 @@ Payload字段如下：
           
          
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/5A6rIpjaRfeoOTThOuMGVA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/GP6ppx0OQyeuclRvgNZ16g/note_3.0-zh-cn.png)           
            
             
 -              
@@ -299,9 +299,9 @@ tags：涉诈风险线索。如果tags列表为空，表示未发现涉诈风险
               | interdiction              |               
 当前设备上存在阻碍用户接听电话的行为。命中一个或多个下面的风险因子：
               
-当前已开启呼叫转移
+近期开启过呼叫转移
               
-当前已开启飞行模式
+近期开启过飞行模式
               
 当前处于在电话语音中
                          
@@ -309,7 +309,7 @@ tags：涉诈风险线索。如果tags列表为空，表示未发现涉诈风险
               | control              |               
 当前设备上是否存在被操控的风险。命中一个或多个下面的风险因子：
               
-当前启用了共享屏幕
+当前启用了共享屏幕、投屏或录屏
                          
                      
          
@@ -348,4 +348,4 @@ tags：涉诈风险线索。如果tags列表为空，表示未发现涉诈风险
             
               | videoCalling              | 当前处于在电话语音中            
             
-              | screenSharing              | 当前启用了共享屏幕
+              | screenSharing              | 当前启用了共享屏幕、投屏或录屏

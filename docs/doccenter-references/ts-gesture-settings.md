@@ -6,7 +6,7 @@
 
 为组件绑定不同类型的手势事件，并设置事件的响应方法；支持普通手势绑定、父组件优先识别手势和父子组件同时触发手势，适用于组件交互响应、父子组件手势优先级控制以及多组件手势协同触发等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/y3mJ71VNTuCqk9dSOfrHnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/TrR-M80XSNGm4VWZ2Lc8zQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -27,7 +27,7 @@ gesture(gesture: GestureType, mask?: GestureMask): T
  
 绑定手势。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/BY2AS1JnS-uQgDGk7nSNwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/8oPNfmy2Tv-1BmXLjdVNRQ/note_3.0-zh-cn.png) 
  
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -77,7 +77,7 @@ priorityGesture(gesture: GestureType, mask?: GestureMask): T
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/pcszx-ZHRkiBaLE_DqwIsg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/5JiY-BYnR6CLbpk3tywLUA/note_3.0-zh-cn.png) 
  
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -121,7 +121,7 @@ parallelGesture(gesture: GestureType, mask?: GestureMask): T
  
 绑定可与子组件手势同时触发的手势。手势事件为非冒泡事件。父组件设置parallelGesture时，父子组件相同的手势事件都可以触发，实现类似冒泡效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/byQgM2G5RL-Z4FDquL-sSg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/J-Q-eTSsRcexD6Rz9_5cXA/note_3.0-zh-cn.png) 
  
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -321,7 +321,7 @@ struct GestureSettingsExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/R0qrgcYERUe41iEsh7US4w/zh-cn_image_0000002821758709.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/oJqzJd6STS6ouUsgKGDC7A/zh-cn_image_0000002806147132.gif)
  
   
 []()[]()
@@ -394,4 +394,4 @@ struct PanGestureWithFingerCount {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/uDmBbjdWRFaSCJmqllQrAA/zh-cn_image_0000002793038776.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FeFtL4DUSDuw2EZ_xOT0Vg/zh-cn_image_0000002834386893.gif)

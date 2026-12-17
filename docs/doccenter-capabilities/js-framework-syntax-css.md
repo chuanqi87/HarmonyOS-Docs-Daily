@@ -146,7 +146,7 @@ div {
      
 以上样式运行效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/5kwU8N7PQkC7HTeWGNaTdg/zh-cn_image_0000002793036968.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/RaaOdPCgSbGjNYdldjH5Qg/zh-cn_image_0000002806145310.png)
      
 其中“.container text”将“标题”和“内容”设置为蓝色，而“.container > text”直接后代选择器将“标题”设置为红色。两者优先级相同，但直接后代选择器声明顺序靠后，将前者样式覆盖（优先级计算见[选择器优先级](#选择器优先级)）。
     
@@ -205,7 +205,7 @@ css伪类是选择器中的关键字，用于指定要选择元素的特殊状�
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Bx4Kki28TUSOYXeMvjuNFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Q4SVCKG7QzSPuACr3jt5Iw/note_3.0-zh-cn.png)       
        
 针对弹窗类组件及其子元素不支持伪类效果，包括popup、dialog、menu、option、picker。
       
@@ -251,7 +251,7 @@ $colorBackground: #000000;
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/sltRkeMNSzOhA6mR8zWlfQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/cb6ReHtYTe22mLehU4zV1g/note_3.0-zh-cn.png)         
          
 引用的预编译文件建议放在common目录进行管理。
         

@@ -105,7 +105,7 @@ try {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/D4UqOSJNQQm5zbp3tiRxfg/zh-cn_image_0000002792879828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/KsxZjwD-QfCUwsMQ7wHLHw/zh-cn_image_0000002805988198.png)
  
   
 []()[]()
@@ -187,7 +187,7 @@ hdsDrawable.getHdsLayeredIconAsync(bundleName, layeredDrawableDescriptor, 48, tr
   });
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ORMs1pk6RnehKqVxbGAIqg/zh-cn_image_0000002792879828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/yNcKWhKdRQCsMcLJGff4NA/zh-cn_image_0000002805988198.png)
  
   
 []()[]()
@@ -277,7 +277,7 @@ try {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/-t2UwSbpQ1SKIYzc_EDEUA/zh-cn_image_0000002821839733.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Htyv_ZsQSk6P-_bA-vMqsA/zh-cn_image_0000002834467891.png)
  
   
 []()[]()
@@ -370,7 +370,7 @@ try {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/YKFyB5iRQkqgiMy4bx5T4w/zh-cn_image_0000002821839733.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7Qb43eY8TAuMnG0e8y4TGg/zh-cn_image_0000002834467891.png)
  
   
 []()[]()
@@ -469,7 +469,7 @@ try {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/vzWtKWKhSvmSgf8SgCgPwQ/zh-cn_image_0000002792879828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/8skZc-okTWGrWreC-dYNFQ/zh-cn_image_0000002805988198.png)
  
   
 []()[]()
@@ -573,7 +573,7 @@ try {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/20RsejcER1Ods87Mv03LRw/zh-cn_image_0000002821839733.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/m2o5w84bTCqHExfeperZuQ/zh-cn_image_0000002834467891.png)
  
   
 []()[]()

@@ -13,9 +13,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，DevEco Studio�
 []()[]()
 #### [h2]界面设置
 
-DevEco Studio支持界面配置Build Mode配置选项，点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/iSJmcWpTTqWa9T5a6d9Mjg/zh-cn_image_0000002779567224.png)图标选择构建模式：
+DevEco Studio支持界面配置Build Mode配置选项，点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/DFH8csxiT6KHJBnsTPJ5vw/zh-cn_image_0000002821743503.png)图标选择构建模式：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Y4MVd2ObRLGTMVzuNpKSLg/zh-cn_image_0000002808766805.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/klnX1gPsSjusSvZwNe7kUA/zh-cn_image_0000002821823511.png)
  
 内置三个选项：<Default>，debug，release。
  
@@ -29,12 +29,12 @@ DevEco Studio支持界面配置Build Mode配置选项，点击右上角![image](
 - release：构建APP/HAP/HSP/HAR包，均使用release构建模式，buildOption中的debuggable默认为false。此时的构建产物会去掉大量的调试信息，只包含应用程序必要的代码和数据，以减小程序的体积，并且会对编译的字节码进行优化，提高程序的运行速度。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/__81Ft9gTd6iaIg5iLuoJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/S4h-5EsqTH62D6rMmTbFyQ/note_3.0-zh-cn.png) 
 
 
 - DevEco Studio界面设置或命令行中指定的buildMode构建模式，只代表当前选择的buildMode的名称，最终编译产物是否是Debug应用取决于buildOption配置中的debuggable字段，构建模式使用的具体buildOption配置信息，请参见[模块级buildOption](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section1010733210421)。
 
-- LiteWearable设备使用标准JS运行时，因此对应的应用开发在release模式下的构建产物中包含JS源码，请注意代码资产保护。
+- Lite Wearable设备使用标准JS运行时，因此对应的应用开发在release模式下的构建产物中包含JS源码，请注意代码资产保护。
 
  
 
@@ -44,13 +44,13 @@ DevEco Studio支持界面配置Build Mode配置选项，点击右上角![image](
 #### [h2]命令行设置
 
 
-- 使用命令行参数-p buildMode指定构建模式，比如指定"release"模式，构建entry模块的HAP包：
+- 使用命令行参数-p buildMode指定构建模式，比如指定release模式，构建entry模块的HAP包：
 ```bash
 hvigorw --mode module -p product=default -p module=entry@default -p buildMode=release assembleHap
 ```
  
 
-- 使用命令行参数-p debuggable=true指定"debug"构建模式，-p debuggable=false指定"release"构建模式，比如指定"release"模式，构建entry模块的HAP包：
+- 使用命令行参数-p debuggable=true指定debug构建模式，-p debuggable=false指定release构建模式，比如指定release模式，构建entry模块的HAP包：
 ```bash
 hvigorw --mode module -p product=default -p module=entry@default -p debuggable=false assembleHap
 ```
@@ -373,4 +373,4 @@ buildOption
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/0vyqzp8oT16rgapKphbuSg/zh-cn_image_0000002808886885.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/IcNrs6ViSt6wvs8KqV4srA/zh-cn_image_0000002821823507.png)

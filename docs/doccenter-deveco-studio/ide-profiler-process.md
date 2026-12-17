@@ -20,4 +20,4 @@ DevEco Profiler也遵循以上流程，在使用DevEco Profiler进行性能优�
 - 再次通过实时监控查看各项资源的使用情况是否符合预期，来验证代码修改的可行性。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/f4vJXsl9S8KyyRaOL-PfCQ/zh-cn_image_0000002779567216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/MHzskkNhRWCi--sEMFtyZw/zh-cn_image_0000002793023540.png)

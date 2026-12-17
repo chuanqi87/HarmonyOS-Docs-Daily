@@ -11,3 +11,6 @@
  
  
 - [应用间消息通信](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/watch_p2p_communication)
+ 
+ 
+- [自定义表盘的样式和功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/watchface_customize)

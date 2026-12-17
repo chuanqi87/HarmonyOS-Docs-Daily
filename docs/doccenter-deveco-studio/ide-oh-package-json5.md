@@ -243,7 +243,7 @@ properties
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/UyjqtZZPTHWNMczbOiZB1w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/r4T2FTiVTqO4nNr7LRQTfA/caution_3.0-zh-cn.png) 
 
 不建议在工程级依赖中配置非devDependencies的依赖，即一个Hsp/Har模块的非开发态依赖都要在相应模块的dependencies和dynamicDependencies中声明。
  
@@ -753,7 +753,7 @@ false
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/VjJTrZ_5QtSfQCqyezkOUA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/q3x7tT5FRQaAKfG9M0oCbA/caution_3.0-zh-cn.png) 
 
 依赖名使用要求：
  
@@ -862,7 +862,7 @@ ohpm init --yes
 
 ohpm 存在 dependencies，devDependencies和dynamicDependencies 三种依赖类型。同时支持具体版本号，范围版本号，tag标签，本地har/tgz文件路径、本地源码目录和使用@module通过模块名指向模块目录（示例："module_key": "@module:module_name"）多种方式引入依赖。当依赖的三方库版本号配置为 * 时，表示当前依赖的包版本为该三方库的最新包版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/0eOBIq47TY65Aa3yA087aQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/HS-KJpTRSL6hM2eRZ98cOA/note_3.0-zh-cn.png) 
 
 1、从DevEco Studio 6.0.0 Beta1开始支持@module配置方式；从DevEco Studio 6.0.2 Beta1开始，通过devDependencies引入的依赖，不校验循环依赖。
  
@@ -952,7 +952,7 @@ ohpm客户端在1.4.0版本开始支持Override机制，可以在项目级别的
  
 例如，想要确保foo始终安装1.0.0版本，可以在项目级的oh-package.json5中增加如下配置：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/P1Qx91VuSA2GrrMf0w_KGQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/nlbjHhgVSH-kLziT5EWh2A/note_3.0-zh-cn.png) 
 
 
 - overrides必须配置在项目级别的oh-package.json5中，配置在模块级别的oh-package.json5中将不会生效。
@@ -1089,7 +1089,7 @@ ohpm客户端在5.3.0版本开始支持exclusions机制，可以在项目级oh-p
  
 ```json5
 {
-  "modelVersion": "6.1.1",
+  "modelVersion": "26.0.1",
   "description": "Please describe the basic information.",
   "exclusions": {
     "@ohos/lib1@1.0.0": ['@ohos/lib1_sub1'],  // 排除远程依赖@ohos/lib1的子依赖：@ohos/lib1_sub1
@@ -1133,7 +1133,7 @@ OHPM客户端在1.6.0版本开始支持参数化配置。可以在项目级别�
 - 参数化value类型为是"string"或"object"。 value类型为string时，可以是符合[semver规范](https://semver.org/)的版本号，也可以使用本地相对路径（相对于parameterFile文件所在目录）或本地绝对路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/oct2LUp9RYKvLtrB_4NUCQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/0Fb4xkDSSX-6uN1OiSJrEA/note_3.0-zh-cn.png) 
 
 
 - parameterFile字段必须配置在项目级别的oh-package.json5中，否则将不会生效或产生报错提示。
@@ -1157,7 +1157,7 @@ OHPM客户端在1.6.0版本开始支持参数化配置。可以在项目级别�
  
 ```json5
 {
-  "modelVersion": "6.1.1",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": './parameterFile/parameterFile.json5', // 开启参数化并指定参数化配置文件路径
   "overrides": {
@@ -1285,7 +1285,7 @@ AppTest
 ```json5
 // 使用${key}方式获取参数值
 {
-  "modelVersion": "6.1.1",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": '${ohpm_environment}', 
   "properties": {
@@ -1295,7 +1295,7 @@ AppTest
 
 // 使用json属性访问方式获取参数值
 {
-  "modelVersion": "6.1.1",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": '${versions.release}',
   "properties": {
@@ -1308,7 +1308,7 @@ AppTest
 
 // 使用字符串拼接的方式获取参数值
 {
-  "modelVersion": "6.1.1",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": './parameterFile/${versions.debug}.json5',
   "properties": {
@@ -1484,7 +1484,7 @@ entry 1.0.0 D:\overrideDependencyMapTest\entry
  
 
 - 配置格式
-projectPackageJson:<project_root>=<config_path>, 其中 projectPackageJson:<project_root> 部分视做key,  config_path 部分视做value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
+projectPackageJson:<project_root>=<config_path>, 其中 projectPackageJson:<project_root> 部分视作key,  config_path 部分视作value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
  
 
 - 配置示例

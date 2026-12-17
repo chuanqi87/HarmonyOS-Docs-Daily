@@ -25,14 +25,18 @@
      []()[]()     
 #### 示例代码
      
-1.导入文件管理服务模块及相关模块。
+      
+- 导入文件管理服务模块及相关模块。
+     
      
 ```typescript
 import { fileManagerService } from '@kit.FileManagerServiceKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
      
-2.删除指定文件到回收站。
+      
+- 删除指定文件到回收站。
+     
      
 ```typescript
 private async deleteFile(targetUri: string) {

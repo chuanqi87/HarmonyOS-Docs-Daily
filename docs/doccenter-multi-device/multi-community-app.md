@@ -9,7 +9,7 @@
 
 本文从当前常见的多设备应用场景中，选取社区评论应用作为典型案例，详细阐述“一多”理念在实际开发中的应用。社区评论应用的核心功能包括关注首页和热点页查看。基于这些核心功能，案例实现了关注页、热点页、社交详情、图片详情图片查看和输入评论等典型页面。文章重点介绍关键布局能力及对应实现。当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/WN4uABVnSfiMAzXryjD3hQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Q8b57OEvTuq-5z--TFo2cA/note_3.0-zh-cn.png) 
 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -34,7 +34,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/bz6CUReQTX66yJzUPV_95A/zh-cn_image_0000002591828652.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/aXPJnmqUQFaPdXRPeZR-Pg/zh-cn_image_0000002806947662.png)
  
 []()[]()
 #### 工程管理
@@ -54,9 +54,9 @@
 多设备社区评论应用采用推荐的分层架构，将代码工程按products、features、common三个层级组织。各层级设计如下：
  
 
-- product层：多设备社区应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
+- products层：多设备社区应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
 
-- features层：包含两个核心业务模块——社交（social）和内容（content）。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
+- features层：包含两个核心业务模块——社交模块（socialcommunity）和内容模块（contentcommunity）以及公共业务组件模块（commoncommunityui）。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
 
 - common层：为实现代码复用并减少冗余，集中存放公共常量、日志工具类及窗口管理工具等基础能力，供其他模块统一调用。
 
@@ -74,27 +74,18 @@
 │        │  └──view                           // feature公共业务组件
 │        └──resources                         // 公共资源
 ├──features                                   
-│  ├──commonui                                // product公共业务组件模块
+│  ├──commoncommunityui                       // products公共业务组件模块
 │  │  └──src/main
 │  │     ├──ets
-│  │     │  ├──view                           // product公共业务组件
-│  │     │  └──viewmodel                      // product公共视图模型
+│  │     │  ├──view                           // products公共业务组件
+│  │     │  └──viewmodel                      // products公共视图模型
 │  │     └──resources                         // 公共业务组件模块资源
-│  ├──contentcommunity                        // 内容社区模块
-│  │  └──src/main
-│  │     ├──ets
-│  │     │  ├──model                          // 帖子数据模型
-│  │     │  ├──view                           // 帖子组件
-│  │     │  └──viewmodel                      // 帖子视图模型
-│  │     └──resources                         // 帖子模块资源
-│  └──socialcommunity                         // 社交社区模块
+│  └──contentcommunity                        // 内容社区模块
 │     └──src/main
-│        ├──ets
-│        │  ├──model                          // 关注者/评论数据模型
 │        │  ├──view                           // 关注者/评论组件
 │        │  └──viewmodel                      // 关注者/评论视图模型
 │        └──resources                         // 社交模块资源
-├──product                                    
+├──products                                   
 │  ├──default                                 // 手机/平板设备
 │  │  └──src/main
 │  │     ├──ets
@@ -157,11 +148,11 @@ lg
  | 
 关注页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/0oR1DiHrTwCEGek1Ze3v4A/zh-cn_image_0000002622348217.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/JGmylivtSo29xj701b8uxg/zh-cn_image_0000002806947674.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/syQ2mPuHRB62WOcMMYFXrA/zh-cn_image_0000002591988546.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/9kj_evkfTdWTNSb89z67tw/zh-cn_image_0000002835387335.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/HDPm9RkGR9y2oKvz-xbQLA/zh-cn_image_0000002622308081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/g240VSvvRk6qgzVfuv0Ceg/zh-cn_image_0000002835387323.png)
   
   
  
@@ -235,11 +226,11 @@ lg
  | 
 热点页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/hwK2mTEmRdCpO4i0H0cHuA/zh-cn_image_0000002591828654.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/C1t6CQM6QlalQA7oeDbDcQ/zh-cn_image_0000002806947668.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/nOxlyEwPTjegHaOAEfMUYQ/zh-cn_image_0000002622348219.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/uEgULJA6TuuJS2wYeG-qbw/zh-cn_image_0000002807107590.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/RPpeFkoqSV2BZAf6t9dWIA/zh-cn_image_0000002591988548.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5K5uH4jKR7Chsrf1sKdQjA/zh-cn_image_0000002835387341.png)
   
   
  
@@ -288,7 +279,7 @@ lg
 []()[]()
 #### [h2]社交详情页
 
-社交详情页。根据功能设计，社交详情页相关内容划分为4个区域，效果图如下：
+根据功能设计，社交详情页相关内容划分为4个区域，效果图如下：
   
 
 
@@ -305,11 +296,11 @@ lg
  | 
 社交详情页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/BQLjaUViShi-t-alNg_KCQ/zh-cn_image_0000002622308083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Rrfj9TOPSoGWNl2E8oKBEA/zh-cn_image_0000002835387329.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/UMbKutZWQAuzQGLvPbhRsg/zh-cn_image_0000002591828656.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Ne0O7sorTgOZ0OiVDq3nCQ/zh-cn_image_0000002806947670.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/g1QGj-D1RMmu9L-tE7qe2Q/zh-cn_image_0000002622348221.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/cmfPv0ueSECrmgbLg0qhHg/zh-cn_image_0000002807107572.png)
   
   
  
@@ -366,7 +357,7 @@ lg
 []()[]()
 #### [h2]图片详情页
 
-图片详情页。根据功能设计，图片详情页相关内容单独一个区域，效果图如下：
+根据功能设计，图片详情页相关内容单独一个区域，效果图如下：
   
 
 
@@ -383,11 +374,11 @@ lg
  | 
 图片详情页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/C2ePQSlSTcGvOrF2MH1pBQ/zh-cn_image_0000002591988550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/6ZKhLuetR2WmVSPdEvC2kA/zh-cn_image_0000002835547285.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/0LWwLFHtRMidz097hp6nGg/zh-cn_image_0000002622308085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/RZ6oBH01TTqkkIsMFkaD6Q/zh-cn_image_0000002835387333.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/boPvWniwTYiCcPk5mBarng/zh-cn_image_0000002591828658.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/yUJ8XXXNTrmAGHMwiYfcPQ/zh-cn_image_0000002835547303.png)
   
   
  
@@ -428,7 +419,7 @@ lg
 
 社区评论应用首页作为业务入口，关注页相关内容划分为4个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ObrY2EamSl667arxPipTPw/zh-cn_image_0000002622348223.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/lIIox-cjSNWlfXtuaGvRog/zh-cn_image_0000002807107578.png)
  
 界面开发
  
@@ -469,7 +460,7 @@ lg
    | 
 电脑设备左侧导航栏
    | 
-使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)实现。通过设置[showSidebar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。
+使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)实现。通过设置[showSideBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。
   
   
  
@@ -480,7 +471,7 @@ lg
 
 热点页用于展示当前实时热点内容。根据功能设计，热点页相关内容划分为3个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/nxsyPmTBQXCfJrDlT1ZCmw/zh-cn_image_0000002591988552.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/88P_D-ziQjS966hw1yYW8A/zh-cn_image_0000002835547291.png)
  
 界面开发
  
@@ -515,7 +506,7 @@ lg
    | 
 电脑设备左侧导航栏
    | 
-使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)实现。通过设置[showSidebar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。
+使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)实现。通过设置[showSideBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。
   
   
  
@@ -526,7 +517,7 @@ lg
 
 根据功能设计，社交详情页相关内容划分为5个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/PgmiibpvRlmCMITxVWxaFA/zh-cn_image_0000002622308087.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/9MdZw6hPQMCtrw3SLWCy6Q/zh-cn_image_0000002807107584.png)
  
 界面开发
  
@@ -573,7 +564,7 @@ lg
    | 
 电脑设备左侧导航栏
    | 
-使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)实现。通过设置[showSidebar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。
+使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)实现。通过设置[showSideBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。
   
   
  
@@ -584,7 +575,7 @@ lg
 
 图片详情页相关内容划分为1个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/andNaVOKTkO6zVf9PSVzKw/zh-cn_image_0000002591828660.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4mDKMT_fTxilZ2NasdzTxw/zh-cn_image_0000002806947656.png)
  
 界面开发
  

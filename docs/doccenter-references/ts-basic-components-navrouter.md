@@ -6,7 +6,7 @@
 
 导航组件，默认提供点击响应处理，不需要开发者自定义点击事件逻辑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Z1tVHQCPSnees14K0axHQA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/V7E5YXv-SrSte23ZGeehWg/note_3.0-zh-cn.png) 
  
 从API version 13开始，该组件不再维护，推荐使用[NavPathStack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navpathstack10)配合navDestination属性进行页面路由。
   
@@ -19,7 +19,7 @@
 
 必须包含两个子组件，其中第二个子组件必须为[NavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/YGOQcqgyQ7miRtN06luEXw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Rz9B8TsATOeKxOaNX2hyAg/note_3.0-zh-cn.png) 
  
 子组件个数异常时：
   
@@ -45,7 +45,7 @@
 
 NavRouter()
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Z-gLqqa9TaiEXO8ZJ82iaw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/NVjI55WTRtS4uff3eSfwHA/note_3.0-zh-cn.png) 
  
 从API version 9开始支持，从API version 13开始废弃，建议使用[NavPathStack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navpathstack10)和[navDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navdestination10)替代。
   
@@ -63,7 +63,7 @@ NavRouter(value: RouteInfo)
  
 提供路由信息，指定点击NavRouter时，要跳转的NavDestination页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/pQmBb7n-TfiRwP3iMxBiFg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/988RjwEETaaf6enCXLMv_Q/note_3.0-zh-cn.png) 
  
 从API version 10开始支持，从API version 13开始废弃，建议使用[NavPathStack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navpathstack10)和[navDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navdestination10)替代。
   
@@ -99,7 +99,7 @@ mode(mode: NavRouteMode)
  
 设置指定点击NavRouter跳转到NavDestination页面时，使用的路由模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/7Q9SQ4u5TuyV8mnJyHR-rw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/tvwpraPTQs-lp-rdcljHTg/note_3.0-zh-cn.png) 
  
 从API version 10开始支持，从API version 13开始废弃，建议使用[LaunchMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#launchmode12枚举说明)替代。
   
@@ -165,7 +165,7 @@ mode(mode: NavRouteMode)
 
 路由模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/s37Hc1JMRJqgbj7zER1TjA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/r9JYQRBiQx-xsPfzIpz5Cw/note_3.0-zh-cn.png) 
  
 从API version 10开始支持，从API version 13开始废弃，建议使用[NavPathStack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navpathstack10)和[navDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navdestination10)替代。
   
@@ -201,7 +201,7 @@ onStateChange(callback: (isActivated: boolean) => void)
  
 组件激活状态切换时触发该回调。开发者点击激活NavRouter，加载对应的NavDestination子组件时，回调onStateChange(true)。NavRouter对应的NavDestination子组件不再显示时，回调onStateChange(false)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/D3b6YhiuRfijoHFn3RaI7w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/n5klQBTbQYi3IS9FCMP1qw/note_3.0-zh-cn.png) 
  
 从API version 9开始支持，从API version 13开始废弃，建议使用[onShown](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#onshown10)和[onHidden](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#onhidden10)替代。
   
@@ -305,4 +305,4 @@ struct NavRouterExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/TYqUC5SMQzqVxAO5_N0VNA/zh-cn_image_0000002792879468.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/0sU_221ZTcmp76IazDa57g/zh-cn_image_0000002805987846.gif)

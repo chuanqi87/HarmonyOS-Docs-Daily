@@ -7,7 +7,7 @@
 []()[]()
 #### 媒体封面
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/7DfxxNOeQzas2y5_hdu_7A/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/e0Bxb4-AREKGOv58y8hFMA/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中查看播控中心是否显示媒体封面，封面图是否清晰。
   
@@ -17,7 +17,7 @@
  
 音乐类媒体内容应提供比例为1:1的方形封面图片，建议分辨率为800px * 800px（如果应用提供的图片分辨率更大，将被压缩到800px * 800px 显示），最小分辨率是300px * 300px。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/GVk7wOW7R0uGG-CqbDVeCg/zh-cn_image_0000002793037576.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/VwyQpeEwQzG9u4XZpqzBZg/zh-cn_image_0000002834385687.png)
  
 视频及其他类型的媒体内容除了上述建议分辨率的方形模板外，还支持纵向及横向的矩形封面模板。
  
@@ -25,13 +25,13 @@
  
 横向矩形模板的宽高比为16:9，如大于此比例，将会被自动缩放、裁切到该比例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/tRYVVmIAREyZSoKX4WO-3Q/zh-cn_image_0000002792877606.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/wPqWis__SAGAgfb4gbsSaA/zh-cn_image_0000002805985996.png)
  
   
 []()[]()
 #### 主标题
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/MipDkLzHQwSJlNIXe6GbbA/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/88B0MFhfQp2K0CCuvgoLAQ/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中查看播控中心是否显示主标题，显示是否正确。
   
@@ -39,13 +39,13 @@
  
 主标题（[AVMetadata.title](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-i#avmetadata10)）用于显示歌曲名、影片名等内容名称，直播应用也可设置直播间名等，用于向用户展示当前正在播放的媒体内容，建议采用简短的字符串。字符串超长时会从右向左滚动显示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/P6AhCOMqScC3csbCRikiiA/zh-cn_image_0000002821837513.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/iS_a8aBxRv22ph2__Wweow/zh-cn_image_0000002834465679.png)
  
   
 []()[]()
 #### 进度与时间
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/aqbPN3BaSCOQh--l9bBsug/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/co4lcs72QwKG9x68tYK_3Q/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中查看播控中心进度条是否正常显示，是否支持拖拽，拖拽后是否正确响应，不出现进度条回弹、抖动等。
   
@@ -69,7 +69,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/CJ-0y9InQEG1p1qN62J3aw/zh-cn_image_0000002821757515.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/U_sUkhMJQh-Bo7TNQTSsyA/zh-cn_image_0000002806145930.png)
  
 进度的控制
  
@@ -123,7 +123,7 @@ VIP/广告进度处理。
 []()[]()
 #### 副标题
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/PK_G81JURh6HV-vc4X31nA/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/wVNXN_e5SfCnJwCdV1rkvQ/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中查看播控中心是否显示副标题，显示是否正确。
   
@@ -131,13 +131,13 @@ VIP/广告进度处理。
  
 副标题用于显示媒体内容的辅助信息，如歌曲的歌手名、影片的发布者信息、剧集/综艺节目的选集信息等。可通过[AVMetadata.subtitle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-i#avmetadata10)或者[AVMetadata.artist](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-i#avmetadata10)，选其一设置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/o1KzP7hsQfiY_HzGo6Ql6g/zh-cn_image_0000002793037578.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/d8A1ibaWQH6Hbe_s6mY8xg/zh-cn_image_0000002834385689.png)
  
   
 []()[]()
 #### 滚动歌词
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CRBvDMJoRhCbaDHl7LkhkQ/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/IvwHtSFYQtWZkSw-esGndA/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中查看播控中心是否显示歌词，显示是否正确，是否随进度正确刷新显示。
   
@@ -145,13 +145,13 @@ VIP/广告进度处理。
  
 歌曲类媒体内容如有歌词信息，可以选择在副标题区域显示歌词。将当前播放歌曲的全曲歌词内容，按照标准lyric格式拼接为字符串，如[00:25.44]xxx\r\n[00:26.44]xxx\r\n，通过[AVMetadata.lyric](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-i#avmetadata10)设置给播控中心。播控中心会自动按照进度，在副标题位置刷新显示，应用不需要实现其余功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/2rY5cRP8SL6YBe241vqCeA/zh-cn_image_0000002792877608.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/6WYxyOXzTna0tWmPiu_apw/zh-cn_image_0000002805985998.png)
  
   
 []()[]()
 #### 媒体音源特殊标识
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/gOCdjktHRKaKFyRvgU2SPw/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/H9F5xbgPTBitv3OMTKmJEQ/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中查看播控中心是否显示“AudioVivid”等标识。
   
@@ -159,13 +159,13 @@ VIP/广告进度处理。
  
 应用可以提供当前播放的媒体内容的资源标签信息（[AVMetadata.displayTags](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-i#avmetadata10)）。根据媒体资源的属性，应用可用提供标签信息以体现该媒体内容的特殊性，如：AudioVivid。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/xc_2ibMbSQO2IBwTH9G4uA/zh-cn_image_0000002821837515.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/q15HcO0_QpC_TF_Vnz9LtA/zh-cn_image_0000002834465681.png)
  
   
 []()[]()
 #### 播放/暂停
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ZVQmSedSSd27c2wcwxbj-A/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/pJc1ZRksQb6-ZDSb3b5tTw/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中，进入播控中心，点击播放暂停查看是否生效，状态是否与应用内对应。
   
@@ -173,13 +173,13 @@ VIP/广告进度处理。
  
 应用需支持播控中心播放暂停，在接收到播控的播放/暂停回调，或者用户在应用内播放暂停，需上报当前的播放状态与进度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/PwgIoahfQsm0cbxdTdUTcw/zh-cn_image_0000002821757517.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/wCXsq-ZBS5yh7DKX2x-TOA/zh-cn_image_0000002806145932.png)
  
   
 []()[]()
 #### 上下一首/集
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/zSql6I-PQVSZUNZNSKvebg/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/9VCyOQ2ATyOfa_6X8v64cw/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中，进入播控中心，点击上一首、下一首查看是否生效，播放内容是否与应用内对应。
   
@@ -187,19 +187,19 @@ VIP/广告进度处理。
  
 应用按照内部实现，接入上下一首/集，在接收到播控的上下一首/集回调，或者用户在应用切歌切集时，需上报切换后新的媒体信息，播放状态、进度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/GOYzqxl2SNS7IuFfXGTGZQ/zh-cn_image_0000002793037580.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/P-LUITraSdmsSapwU5a3vw/zh-cn_image_0000002834385691.png)
  
   
 []()[]()
 #### 按钮置灰
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/XBOB4zxtTPehKUE_lxLgTA/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Zn88n17RQN-uGZKwkVoXFw/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中，进入播控中心，查看不支持的功能按钮是否已置灰。请按照自检表按应用类型接入必需的控制指令，以保障用户的体验。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/jnDRmjZCQYSp-RanodlDBg/zh-cn_image_0000002792877610.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/NByYa-AQSE2Qcq1tzdAcKA/zh-cn_image_0000002805986000.png)
  
 应用按照内部实现，按需注册支持的播放控制指令。对于未注册的播放控制指令，在播控中心会显示为上图置灰样式，明确告知用户当前指令该应用不支持。具体实现可参考[处理不支持的控制命令](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-access-scene#处理不支持的控制命令)。
  
@@ -207,7 +207,7 @@ VIP/广告进度处理。
 []()[]()
 #### 点击播控卡片跳转应用指定页面
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/qsEqd0ooQQCSGL_chsFfCw/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/paEJL9cfT5Cfydl8_M0hcQ/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中，进入播控中心，点击封面大图查看是否跳转至应用当前播放页面。
   
@@ -215,13 +215,13 @@ VIP/广告进度处理。
  
 用户通过点击播控卡片，应跳转到应用的具体业务页，如：音乐/听书/视频的播放详情页，直播间页，新闻阅读播放页，浏览器具体tab页。具体实现可参考[媒体会话提供方-开发步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avsession-developer#开发步骤)的第3步。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ZoEy95NvSTSWh1rhZqk_hQ/zh-cn_image_0000002821837517.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/knuSYkmbRdKCF2wquBBjcg/zh-cn_image_0000002834465683.png)
  
   
 []()[]()
 #### 收藏
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/8u5lvexZQo6JL4h4Qnb-0w/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/_scLx7rKT82EhlEz8ULo-Q/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中，进入播控中心，点击收藏按钮，查看是否生效，是否与应用内同功能按钮状态一致。
   
@@ -229,13 +229,13 @@ VIP/广告进度处理。
  
 音乐/听书类应用，如应用内支持收藏/喜欢功能，可按需适配播控的收藏功能，用户播放过程中可以通过播控中心点击收藏/取消收藏。应用适配收藏功能，接收到播控的收藏/取消收藏的回调，或者用户在应用内点击收藏/取消收藏，均需上报当前播放内容的收藏状态，保证应用与播控的显示一致。具体实现可参考[实现收藏功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-access-scene#实现收藏功能)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/AOcd02NBTCKaYYYzjUTu5A/zh-cn_image_0000002821757519.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/7mah7a0YR6aDiwf6-eVmZg/zh-cn_image_0000002806145934.png)
  
   
 []()[]()
 #### 循环模式
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/VvG2K3rgRs-OTvBckI5zRQ/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/KLEPWNfJS0mxdNGNbtACtQ/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中，进入播控中心，点击切换循环模式，查看是否生效。
   
@@ -253,13 +253,13 @@ VIP/广告进度处理。
  
 例：收到播控切换循环模式回调参数为列表循环，表示当前的循环模式，应用内下一个循环模式为心动模式，可上报为随机播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/0JKPhKJQSjiZbZazkP8WDA/zh-cn_image_0000002793037582.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Z00DNTGUQH6Z74Pp-3eb2w/zh-cn_image_0000002834385693.png)
  
   
 []()[]()
 #### 快进/快退
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/y6hBzzMATDO-5J-m7GU-Og/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/KqhGYlHjQcipEXuOPMF2mg/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放过程中，进入播控中心，点击快进、快退查看是否正常响应，播控中心进度是否显示正确。
   
@@ -269,4 +269,4 @@ VIP/广告进度处理。
  
 可选择快进快退的时间长度：[10s、15s、30s](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-e#skipintervals11)。如下图显示。用户通过播控中心快进/快退，或在应用内快进快退，应用都需要通知播控当前调节完毕的状态与进度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/r6UTfmSTQkGfKSyrLqXE9w/zh-cn_image_0000002792877612.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/mNwpJf71RGikTsHThE0l1g/zh-cn_image_0000002805986002.png)

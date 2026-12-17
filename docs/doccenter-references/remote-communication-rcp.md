@@ -6134,7 +6134,7 @@ HTTP请求各阶段相关的时间信息的接口。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/r15buxHLQ4ucHKRZTY8jwg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/UkZ9pE1_SYWBGTUgUNOYcA/note_3.0-zh-cn.png) 
  
 TimeInfo时间线：请求开始 （0时刻） -> nameLookupTimeMs（DNS解析）-> connectTimeMs（建立连接）-> tlsHandshakeTimeMs（TLS握手）-> preTransferTimeMs（请求业务数据发送到服务器的时间点） -> startTransferTimeMs（从服务器接收到首包数据的时间点），各时间节点所显示的时间均相对于0时刻，即从0时刻开始计时的时间。例如tlsHandshakeTimeMs为150.1ms，指从发起请求时间0开始，直到TLS握手结束所花费的时间为150.1ms。
   
@@ -7033,7 +7033,7 @@ HttpEventsHandler接口使开发者能够定义自定义逻辑，用于处理会
  
  | onUploadProgress  | [OnUploadProgress](#onuploadprogress)  | 否  | 是  | 用于在响应期间处理上传进度的回调。默认为undefined。 
  
- | onDownloadProgress  | [OnDownloadProgress](#ondownloadprogress)  | 否  | 是  | 用于在响应期间处理下载进度的的回调。默认为undefined。 
+ | onDownloadProgress  | [OnDownloadProgress](#ondownloadprogress)  | 否  | 是  | 用于在响应期间处理下载进度的回调。默认为undefined。 
  
  | onHeaderReceive  | [OnHeaderReceive](#onheaderreceive)  | 否  | 是  | 用于在响应期间处理接收到的headers的回调。默认为undefined。 
  

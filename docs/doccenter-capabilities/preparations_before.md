@@ -11,13 +11,13 @@
 - 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)网站，选择协议与声明中的“已签署”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/2ahU4WkUQ6mz1zenaVoJSw/zh-cn_image_0000002821838085.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ckhSAxtTSAm-NlNleYxByg/zh-cn_image_0000002806146506.jpg)
   
 
 - 
 下载“华为地图服务使用协议”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/YZrkVIcES4yE2GfGQp_vEg/zh-cn_image_0000002821758087.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/xIm-QwXfRfWC1N3peTwdFQ/zh-cn_image_0000002834386265.jpg)
   
 
  

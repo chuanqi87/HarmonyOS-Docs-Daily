@@ -167,7 +167,7 @@ OH_AttachOptions_Destroy(attachOptions);
      
 示例代码总入口为InputMethodNdkDemo函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/HOnYbh8VS-CQMlIKUmOn6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/4XHp_PhaSH6BNFjKe1ks1A/note_3.0-zh-cn.png)       
        
 需要在CMakeLists.txt中添加libohinputmethod.so libhilog_ndk.z.so依赖。
       
@@ -182,7 +182,7 @@ OH_AttachOptions_Destroy(attachOptions);
 #include "hilog/log.h"
 #include "inputmethod/inputmethod_controller_capi.h"
 
- constexpr int32_t TEXTSIZE = 1024;
+constexpr int32_t TEXTSIZE = 1024;
 
 static std::string g_strText;
 char g_strTextChar[TEXTSIZE];

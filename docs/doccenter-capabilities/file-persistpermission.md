@@ -81,7 +81,7 @@ export async function persistPermissionExample(context: common.UIAbilityContext)
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/6L_ZbN7PSH2KXE2pKZ6a3w/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/-grNkEbHTti9hbripl-wzA/caution_3.0-zh-cn.png)         
          
           
 - 持久化授权文件信息建议应用在本地存储数据，供后续按需激活持久化文件。
@@ -150,7 +150,7 @@ export async function revokePermissionExample(context: common.UIAbilityContext):
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/0pr2okxpRdC1rRK7WqzmPw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/tLQTEjXvQBa_J3xEZutR5w/caution_3.0-zh-cn.png)         
          
           
 - 示例中的URI来源自应用存储的持久化数据中。
@@ -217,7 +217,7 @@ export async function activatePermissionExample(context: common.UIAbilityContext
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/k3Brzs0pS2uBZUOM8Q0GNw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ZUxVdFk2RRWn1H0QIoJwMQ/caution_3.0-zh-cn.png)       
        
         
 - 示例中的URI来源自应用存储的持久化数据中。
@@ -267,4 +267,20 @@ ohos.fileshare.supportPreservePersistentPermission标签说明
                
           | 属性名称          | 含义          | 数据类型          | 是否可缺省        
                       
-          | name          | 标识元信息名称，固定值为ohos.fileshare.supportPreservePersistentPermission。          | 字符串          | 该标签不可缺省。
+          | name          | 标识元信息名称，固定值为ohos.fileshare.supportPreservePersistentPermission。          | 字符串          | 该标签不可缺省。        
+             
+     
+    
+    
+     []()[]()     
+#### 外接存储介质授权保留机制
+     
+从API版本26.0.1开始，新增外接存储介质授权保留机制。
+     
+当外接存储介质（如U盘、TF卡等）被拔出时，系统会清除该介质下所有的临时授权，并保留该介质下所有已持久化的授权记录。当同一介质再次插入时，系统自动恢复该介质下已保留的持久化授权至可用状态，无需用户重新授权。
+     
+持久化授权记录的保留期限为 30天。当外接存储介质超过30天未再次插入，其对应的持久化授权记录将在任意外接介质插入时自动清理。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/MNFfSzyMSzqT-c-3KU0T0Q/note_3.0-zh-cn.png)       
+       
+授权记录的30天保留期限基于系统时间计算。若系统时间被调整，保留期限的到期判断将以调整后的系统时间为准，可能导致授权记录提前清理或保留时间延长。

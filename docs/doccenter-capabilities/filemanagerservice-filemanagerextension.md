@@ -15,7 +15,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/QvjA0OwbRkedQjdKz7-V3A/zh-cn_image_0000002793037962.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/GkSRMGrUT3WxS1B0AoCYgQ/zh-cn_image_0000002805986390.png)
     
     
      []()[]()     
@@ -24,7 +24,7 @@
       
 - FileManagerExtensionAbility为独立的进程，由系统的文件管理服务拉起，不允许应用主动拉起。
       
-- 文件角标显示按应用安装顺序决策，仅问询当前设备上先安装的前15个注册文件扩展能力的应用；若同一文件目录被多个文件扩展监听，则按此顺序查询，仅展示最先安装且返回文件角标的第一个FileManagerExtensionAbility的角标。
+- 文件角标显示遵循应用安装顺序，系统仅查询设备上最先安装的前15个注册文件扩展能力的应用。若同一文件目录被多个文件扩展监听，则仅展示最先安装并返回角标的FileManagerExtensionAbility的角标。
       
 - 右键菜单最多支持3级子菜单。
      

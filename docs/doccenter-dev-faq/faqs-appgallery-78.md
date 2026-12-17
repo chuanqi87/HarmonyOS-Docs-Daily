@@ -31,7 +31,7 @@
 - [受限开放权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions)仅适用于少量符合特殊场景的应用，需要在通过审批后，才能使用受限权限。在申请前，请审视是否符合受限权限的使用场景。为避免应用的上架申请被驳回，开发者应优先使用Picker/控件等替代方案。[受限开放权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions)列表展示了所有可以申请的权限名称，申请场景，权限级别，授权方式和起始版本。申请方式参考[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/0hnp7AwpQXCtCAJQDD81bw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/1D4S8jfKQRaGdYeH2RWzgg/note_3.0-zh-cn.png) 
 
 部分ACL权限只对受邀应用开放，非受邀应用在HarmonyOS 开发者中心上无法申请该权限。
  
@@ -49,13 +49,13 @@
 - 在module.json5配置文件的requestPermissions标签中声明需要申请的ACL权限。具体操作可参考[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
 
 - 使用真机设备连接开发工具DevEco Studio后，进入File > Project Structure... > Project > Signing Configs界面，勾选"Automatically generate signature"即可完成签名。如果未登录，请先单击Sign In进行登录，然后自动完成签名。申请了受限权限页面也会弹窗提示：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/MmVW2NDQQpukfTce2CVKBw/zh-cn_image_0000002728875983.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/W8PLDN9wTsqYMb408cuhsw/zh-cn_image_0000002728875983.png)
  
 
-- 签名完成后，将鼠标悬停在Provisioning Profile: DevEco Managed Profile后![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/aaKhYbkXRPyif4MDfR9nxA/zh-cn_image_0000002728995927.png)，也可查看申请的ACL权限信息：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/dnGEc8eWQQaRqP_Kti6jBQ/zh-cn_image_0000002728995933.png)
+- 签名完成后，将鼠标悬停在Provisioning Profile: DevEco Managed Profile后![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/IbBaJDfcT9OrXcpB1HDTBw/zh-cn_image_0000002728995927.png)，也可查看申请的ACL权限信息：
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Cj0idHiKRXyHk3En5jenFA/zh-cn_image_0000002728995933.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/3d0epRAXQ5G9sDXsQKA60w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/osWLW3oQTz6AAWhuFb9-6A/note_3.0-zh-cn.png) 
 
 只有在[自动签名支持的ACL权限](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto#section5301916183411)权限列表的权限才可以通过自动签名申请。
  
@@ -66,24 +66,24 @@
 
 
 
-- 在HarmonyOS 开发者中心[创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1443958124819)，完成[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138)后，在审核等待期间，还可以创建试用调试Profile来提前试用您申请的这些权限。试用调试Profile有效期为5天，到期即失效。具体操作指导如下：
+- 在HarmonyOS 开发者中心[创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section156614215418)，完成[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138)后，在审核等待期间，还可以创建试用调试Profile来提前试用您申请的这些权限。试用调试Profile有效期为5天，到期即失效。具体操作指导如下：
 
 - 在提交ACL权限申请后弹出的提示框中，点击"Profile页面"链接。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/zzdZsnKMTOWH1TWo_Mb9xA/zh-cn_image_0000002699237296.png) 
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ctRSIZYTSny23gM0G79YLA/zh-cn_image_0000002699237296.png) 
 
 - 进入"添加试用调试Profile"页面，配置Profile信息。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/mf7xs5IWQzaCp178Oeu-1g/zh-cn_image_0000002728876701.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/a0SRNYXvR3iqfvDgnHxigA/zh-cn_image_0000002728876701.png)
  
 
 - 添加ACL权限到Profile。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Vo4ggRytSZKWRMBx_9Mvow/zh-cn_image_0000002699237306.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/lnfxBco0QIGFWv_w0WybEA/zh-cn_image_0000002699237306.png)
  
 
 - 核对Profile信息无误后，点击右上角"添加"，试用调试Profile创建成功。点击"下载"，将生成的Profile保存至本地，供后续签名使用。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/t8PY8b13Tq-NDkDDJh3aIg/zh-cn_image_0000002699077430.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7cjHYx76RGG0CQFltLFZig/zh-cn_image_0000002699077430.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/7oqW2oX4RUilCv6PHhSlpw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/l4QgD496TKyFrw4uNfDquQ/note_3.0-zh-cn.png) 
 
 必须先提交ACL权限申请，才能创建试用调试Profile。不支持直接创建试用调试Profile。
  

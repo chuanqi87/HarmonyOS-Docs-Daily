@@ -48,7 +48,7 @@
 
  
 图1 用户B点击链接跳转到详情页的效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3t_EFi8dSxmUpm3quDTU9A/zh-cn_image_0000002284820634.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/D5URsKE6ReeRKar0FwMDcQ/zh-cn_image_0000002835547965.png)
  
 通过系统分享面板，将包含App Linking（请参考[App Linking Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-introduction)）的链接分享给好友，实现一键直达原内容。详细请参见[社交分享跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/social-sharing-redirection)。
  
@@ -65,7 +65,7 @@
 
  
 图2 点击视频应用广告跳转汽车商城应用详情
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/vF1Vkcn3SKqJm-ByG72UvQ/zh-cn_image_0000002319316925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/3G4fn5m9SlKCe5F60hQN9A/zh-cn_image_0000002807108238.png)
  
 通过App Linking实现从广告链接到应用特定页面的精准跳转，提高营销转化率。详细请参见[广告跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ad-redirection)。
  
@@ -84,7 +84,7 @@
 
  
 图3 点击聊天界面电话号码拉起系统拨号界面
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/l6HSUeeGRGS8In8ODLpJCQ/zh-cn_image_0000002314187250.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/T1kbJcoiSVmf4D5jZqv3fw/zh-cn_image_0000002806948328.png)
  
 
  
@@ -121,7 +121,7 @@
 - 延迟链接：[通过延迟链接跳转至应用详情页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)，支持应用安装后恢复之前的跳转意图。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/B_WCdrxGRWqHnSO7vAqoOg/zh-cn_image_0000002319469989.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/7WlCgU0lSryhk_nQAFVidw/zh-cn_image_0000002835547967.png)
  
 基于安全性和用户体验的全面考量，建议优先采用App Linking技术。与Deep Linking相比，App Linking提供了更高的安全性，避免了仿冒风险，并提升了用户在应用间跳转时的整体使用体验。
  

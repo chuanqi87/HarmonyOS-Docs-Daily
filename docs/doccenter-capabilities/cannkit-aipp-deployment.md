@@ -13,7 +13,7 @@ AIPP部署是指动态AIPP推理时开发者按需配置动态AIPP参数，从�
 []()[]()
 #### 业务流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/LY_mhtsBRkC6EM8dlGP5LQ/zh-cn_image_0000002792878388.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/jFVeMhXYRpaQuSJfKvsIxA/zh-cn_image_0000002834466469.png)
  
   
 []()[]()
@@ -190,6 +190,8 @@ for (size_t i = 0; i < inputCount; ++i) {
     // 给NN_Tensor设置AippParams
     ret = HMS_HiAITensor_SetAippParams(tensor, aippParas, 1);
     if (ret != OH_NN_SUCCESS) {
+        OH_NNTensorDesc_Destroy(&tensorDesc);
+        OH_NNTensor_Destroy(&tensor);
         OH_LOG_ERROR(LOG_APP, "SetAippParams failed");
         return OH_NN_FAILED;
     }

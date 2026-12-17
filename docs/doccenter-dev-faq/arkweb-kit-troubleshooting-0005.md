@@ -19,21 +19,21 @@
 
 
 - 使用DevEco Profiler ArkWeb模板抓取应用内各页面相互跳转的Trace，搜索关键字H:NWebImpl | CreateNWeb无结果，说明应用内各页面跳转时并未创建新的Web。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/4XrC9bcqT3qu6ar_IevCuA/zh-cn_image_0000002768118980.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/uguysEEUR86uPq8KehReKQ/zh-cn_image_0000002768118980.png)
  
 
 - 使用ArkUI Inspector发现应用从首页开始即为Web页面。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/vbHytbI7REG07oiSxtTS9A/zh-cn_image_0000002768118982.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/JRtF-a6XRaKUEBfElT4bHQ/zh-cn_image_0000002768118982.png)
  
 使用DevEco Profiler Launch模板抓取应用启动过程Trace，搜索关键字H:NWebImpl | CreateNWeb，可以找到应用在加载主页面后创建了Web组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/O3hL4onwTI-ZBO52FgQ47A/zh-cn_image_0000002797438939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/FjJmlEa4Sf6uAOOzudxS6Q/zh-cn_image_0000002797438939.png)
  
 结合步骤1可以得出应用在启动时创建此Web，后续应用内的各页面跳转均在此Web中完成。
  
 
 - 使用DevTools分析网页内各页面跳转的性能。在“性能”页签下的“网络”模块可以看到存在下载图片资源耗时1秒以上以及执行脚本耗时1.3s以上的情况。是子资源加载、脚本运行耗时导致的页面加载耗时长。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/yNS_3J_YQRGzPHtpJTKg9Q/zh-cn_image_0000002768118984.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/VEQOlKmsSNWc87t76MdRzw/zh-cn_image_0000002768118984.png)
  
 
  
@@ -47,7 +47,7 @@
 []()[]()
 #### [h2]修改建议
 
-通过[预下载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#section11708113212514)提前下载页面所需的资源。
+通过[预下载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预下载优化)提前下载页面所需的资源。
  
  
 []()[]()
@@ -59,7 +59,7 @@
 
 第一次进入Web页面之后，再次进入该页面会重新加载，造成闪烁现象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Uz2yoQ-PSJGeWEvpjHKXvw/zh-cn_image_0000002797438969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/l0w3CpyqRE6Qu1CiLcs7wQ/zh-cn_image_0000002797438969.png)
  
  
 []()[]()
@@ -272,7 +272,7 @@ src/main/resources/rawfile/text3.html：
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/uEZ1_9ScTzei44ys97rivg/zh-cn_image_0000002797439231.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/EFH-_tHhTmqB7KA8mC99ww/zh-cn_image_0000002797439231.png)
  
  
 []()[]()

@@ -8,7 +8,7 @@
     
 全局复用池提供了在不同父组件间共享回收组件实例、控制缓存生命周期和大小、以及首次使用前预渲染组件的能力。在阅读本文档之前，建议先阅读[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)、[@Component](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#component)、[@Reusable](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-reusable)和[@ReusableV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-reusablev2)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/LTkcPKFFTeWZaZ7pAARCCQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/V6BZUKvxSGOIyqOKLRpW4g/note_3.0-zh-cn.png)      
       
 全局复用池功能从API版本26.0.0开始支持。
       
@@ -77,7 +77,7 @@
      
 新增全局复用能力后，在最上层组件Index上声明全局复用池，可以提升子组件的复用效率。在if切换组件时，ChildComponentA下的复用组件ReusableComponent能存入Index上的全局复用池，然后在ChildComponentB中的ReusableComponent创建时从全局复用池中取出并复用，避免重复创建复用组件。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/XZDh4OFxT-2QYvWgODp9ug/zh-cn_image_0000002821836117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/biVgmMG-RFyzYU8v3TMmuQ/zh-cn_image_0000002805984590.png)
      
 默认复用池实例代码：
      
@@ -224,7 +224,7 @@ struct ChildComponentB {
      
 "shared"：拥有@Component/@ComponentV2类的所有实例共享单个复用池实例。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/YpkssjegRaa6ox-xvJFt1g/zh-cn_image_0000002821756117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/BcwRqrZrTCKbBXoe-pUY7g/zh-cn_image_0000002834464277.png)
      
 shared复用池的生命周期：
      
@@ -242,7 +242,7 @@ shared复用池的生命周期：
      
 具体shared复用池示例代码，参考使用场景：[多个父组件间共享复用池](#多个父组件间共享复用池)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/4UVyVVhLQw-H8Qd9-5Xp1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/0uNZA7-iRgOwB7ep7GEFQQ/note_3.0-zh-cn.png)       
        
 shared所有权与static类属性不同。全局复用池有跨实例的引用计数，而非永久单例。
       
@@ -250,7 +250,7 @@ shared所有权与static类属性不同。全局复用池有跨实例的引用�
      
 "perInstance"：拥有@Component/@ComponentV2的每个实例都有自己的复用池实例。复用池的生命周期与其拥有组件实例的生命周期相同。当拥有组件被销毁时，其复用池和其中的所有回收组件也被销毁。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/VwkR4N34R5a2F5qU9Qrxlw/zh-cn_image_0000002793036182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/b9U1hmhoQdevXH83OU6O3g/zh-cn_image_0000002806144524.png)
      
 具体perInstance复用池示例代码，参考使用场景：[使用@Provider/@Consumer的独立复用池](#使用providerconsumer的独立复用池)。
      
@@ -426,7 +426,7 @@ struct CompA {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/FEJNPsqCQZi6KTmcwneAJg/zh-cn_image_0000002792876214.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/d-SeDxtATE2Fo6Qno5zP3g/zh-cn_image_0000002834384283.gif)
      
 启动 — 6个ReusableCompA子组件被创建：
      
@@ -571,7 +571,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/16gkKAKeTC2YNC2Df6dBIA/zh-cn_image_0000002821836119.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/CRMeVTDQTLqQIn7DHkJKxA/zh-cn_image_0000002805984592.gif)
      
 从ReusableChild切换到Child：
      
@@ -768,7 +768,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/YDJ6SbfdQcmon7_JwsvwHA/zh-cn_image_0000002821756119.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/G-dqMnEASgmp1vJN7RkW4w/zh-cn_image_0000002834464279.gif)
      
 启动（GlobalChild可见）：
      
@@ -929,7 +929,7 @@ struct PoolOwner {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/mz0HCxd7RACZuUt-14_7gg/zh-cn_image_0000002793036184.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/19qRSZMxSteF0cqLDPkjCA/zh-cn_image_0000002806144526.gif)
      
 当所有3个都被关闭时，getReusableInfo(TestChild)（不带reuseId）返回一个数组：
      
@@ -1067,7 +1067,7 @@ struct ParentA {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/_kl_9HxKSfSWftglOyKnmQ/zh-cn_image_0000002792876216.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Ob5U3lXZSJKOfMIJXFb-7w/zh-cn_image_0000002834384285.gif)
      
       
 - ChildA使用EntryComp上声明的全局复用池，因为EntryComp复用池配置poolAccepts接受ChildA。
@@ -1178,7 +1178,7 @@ struct CompA {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/cbnqTQoyQrCGw53qF4I1Eg/zh-cn_image_0000002821836121.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Cg9BbFs7QPCDVo4p1ZDpkg/zh-cn_image_0000002805984594.gif)
      
 执行序列：
      
@@ -1212,6 +1212,6 @@ ReusableComponent reuse pool count=0
 
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/JGJCSdgmR96wUH-5aGXo9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/c7lJHItjSFual22XsSof5A/note_3.0-zh-cn.png)       
        
 preRender仅将池配置为接受的组件放入其中。预渲染复用池不接受的组件会立即创建并销毁。预渲染期间不会从全局池中复用组件；复用池仅接受新创建的实例。

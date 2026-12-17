@@ -6,7 +6,7 @@
 
 设置组件的前景属性，通过模糊半径参数对组件前景内容应用模糊效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/bBFzk7xCTyOW4mh1lF1UjA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/cA2uNKnMSKKiQpMB1o3bxg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -100,4 +100,4 @@ struct Index {
  
 radius表示模糊半径，数值越大，效果越模糊。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/oJMYl3_6QLSMSFWI1QvYXQ/zh-cn_image_0000002793038700.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/axKms_IgR6CknI_M5RgoTA/zh-cn_image_0000002834386823.jpg)

@@ -101,7 +101,7 @@ on(type: 'filePreloadStateChanged', callback: Callback<FilePreloadStatusInfo>): 
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[模块错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preview)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preview)。
      
       
                
@@ -179,7 +179,7 @@ off(type: 'filePreloadStateChanged', callback?: Callback<FilePreloadStatusInfo>)
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[模块错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preview)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preview)。
      
       
                
@@ -260,7 +260,7 @@ addFile(file: string): void
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[模块错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preview)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preview)。
      
       
                
@@ -330,7 +330,7 @@ removeFile(file: string): void
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[模块错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preview)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preview)。
      
       
                
@@ -400,7 +400,7 @@ queryFilePreloadStatusInfo(file: string): FilePreloadStatusInfo
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[模块错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preview)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preview)。
      
       
                

@@ -27,31 +27,31 @@
      
       
 -        
-调用[cryptoFramework.createAsyKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)和[AsyKeyGenerator.generateKeyPair](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair)，使用ECC算法生成密钥对。
+调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)和[AsyKeyGenerator.generateKeyPair()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair)，使用ECC算法生成密钥对。
       
       
 -        
-调用[cryptoFramework.createKeyAgreement](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatekeyagreement)和[KeyAgreement.generateSecret](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatesecret11)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
+调用[cryptoFramework.createKeyAgreement()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatekeyagreement)和[KeyAgreement.generateSecret()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatesecret11)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
       
       
 -        
-X963KDF密钥派生，调用[cryptoFramework.createKdf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatekdf11)和[Kdf.generateSecret](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatesecret11)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
+X963KDF密钥派生，调用[cryptoFramework.createKdf()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatekdf11)和[Kdf.generateSecret()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatesecret11)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
       
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成加密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成加密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey）和GCM模式对应的加密参数（GcmParamsSpec），初始化加密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey）和GCM模式对应的加密参数（GcmParamsSpec），初始化加密Cipher实例。
       
       
 -        
-调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
+调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
       
       
 -        
@@ -65,31 +65,31 @@ X963KDF密钥派生，调用[cryptoFramework.createKdf](https://developer.huawei
      
       
 -        
-调用[cryptoFramework.createAsyKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)和[AsyKeyGenerator.generateKeyPair](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair)，使用ECC算法生成密钥对。
+调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)和[AsyKeyGenerator.generateKeyPair()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair)，使用ECC算法生成密钥对。
       
       
 -        
-调用[cryptoFramework.createKeyAgreement](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatekeyagreement)和[KeyAgreement.generateSecret](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatesecret11)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
+调用[cryptoFramework.createKeyAgreement()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatekeyagreement)和[KeyAgreement.generateSecret()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatesecret11)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
       
       
 -        
-X963KDF密钥派生，调用[cryptoFramework.createKdf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatekdf11)和[Kdf.generateSecret](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatesecret11)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
+X963KDF密钥派生，调用[cryptoFramework.createKdf()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatekdf11)和[Kdf.generateSecret()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatesecret11)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
       
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成解密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成解密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（SymKey）和GCM模式对应的解密参数（GcmParamsSpec），初始化解密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT_MODE），指定解密密钥（SymKey）和GCM模式对应的解密参数（GcmParamsSpec），初始化解密Cipher实例。
       
       
 -        
-调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
+调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
       
      
     
@@ -168,7 +168,11 @@ namespace ECIES {
     // AES-GCM对称解密
     let cipher: cryptoFramework.Cipher = cryptoFramework.createCipher('AES128|GCM');
     await cipher.init(cryptoFramework.CryptoMode.DECRYPT_MODE, symKey, gcmParams);
-    let plainText: cryptoFramework.DataBlob = await cipher.doFinal(cipherText);
+    let plainText: cryptoFramework.DataBlob = await cipher.update(cipherText);
+    let decryptData: cryptoFramework.DataBlob = await cipher.doFinal(null);
+    if (decryptData === null) {
+      console.info('AES-GCM decrypt result: success, decryptData is null.');
+    }
     return plainText;
   }
 
@@ -277,7 +281,11 @@ namespace ECIES {
     // AES-GCM对称解密
     let cipher: cryptoFramework.Cipher = cryptoFramework.createCipher('AES128|GCM');
     cipher.initSync(cryptoFramework.CryptoMode.DECRYPT_MODE, symKey, gcmParams);
-    let plainText: cryptoFramework.DataBlob = cipher.doFinalSync(cipherText);
+    let plainText: cryptoFramework.DataBlob = cipher.updateSync(cipherText);
+    let decryptData: cryptoFramework.DataBlob = cipher.doFinalSync(null);
+    if (decryptData === null) {
+      console.info('AES-GCM decrypt result: success, decryptData is null.');
+    }
     return plainText;
   }
 

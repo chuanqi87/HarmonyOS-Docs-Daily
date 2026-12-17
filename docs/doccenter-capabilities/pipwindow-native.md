@@ -6,12 +6,10 @@
 
 本文以视频播放场景为例，介绍通过NDK接口实现画中画功能的基本开发步骤。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/RLWC88qHQvu1eBxiAGaKYw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/o1FESmLKRZ6H1Xm7zwmIVw/note_3.0-zh-cn.png) 
  
 
 - 从API version 20开始，支持使用NDK接口实现画中画功能开发。
-
-- 支持在Phone、PC/2in1、Tablet设备使用NDK接口实现画中画功能开发。
 
   
 
@@ -23,6 +21,8 @@
 - 画中画窗口中画面的呈现不通过传入XComponent Controller实现，而是通过渲染surfaceId（在开启画中画回调中获取）对应的组件实现。
 
 - 与typeNode实现方式相同，系统不缓存页面。如需进行页面操作，应用需要开启画中画生命周期监听，在对应生命周期内进行相应操作。
+
+- 设备限制：支持在Phone、PC/2in1、Tablet设备使用NDK接口实现画中画功能开发。
 
  
   
@@ -220,7 +220,7 @@ napi_value PiPManager::UpdatePipContentSize(napi_env env, napi_callback_info inf
 
 - 
 通过[OH_PictureInPicture_StopPip](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-window-pip-h#oh_pictureinpicture_stoppip)关闭画中画。
-    
+     
 ```
 napi_value PiPManager::StopPip(napi_env env, napi_callback_info info)
 {
@@ -231,7 +231,7 @@ napi_value PiPManager::StopPip(napi_env env, napi_callback_info info)
     napi_value resultValue = nullptr;
 
     ConvertFromJsValue(env, argv[0], controlId);
-    uint32_t result = OH_PictureInPicture_StopPip(controlId);
+    int32_t result = OH_PictureInPicture_StopPip(controlId);
     napi_create_uint32(env, result, &resultValue);
     return resultValue;
 }

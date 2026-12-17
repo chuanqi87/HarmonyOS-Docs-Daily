@@ -13,7 +13,7 @@
 []()[]()
 #### 效果展示
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/6STBMOxtTgi6N3TAUlfXUQ/zh-cn_image_0000002229450033.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/k3oOX6MvQfSSGB_6ibFtQQ/zh-cn_image_0000002835387635.gif)
  
  
 []()[]()
@@ -109,19 +109,19 @@
 
 左图展示了当前骑行场景的流程，右图展示了优化后的流程。优化后，省去了在应用间切换和寻找功能入口的步骤，简化了用户操作，提升了用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/i4zgn01mT_KoXgbbdXsHtQ/zh-cn_image_0000002193850172.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/45r4LsdnT7C5nR3CshdTHw/zh-cn_image_0000002807107884.png)
  
  
 []()[]()
 #### [h2]骑行状态图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/g_LeBVimRLawgF1lP8Aqaw/zh-cn_image_0000002194009740.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/PPPscaRiRJWgl7CPPC6K1g/zh-cn_image_0000002807107882.png)
  
  
 []()[]()
 #### [h2]时序图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/H72aCisTTiClDzyFvGkLkA/zh-cn_image_0000002193850156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/2EkOmkZYRGWTmF3Jr9ofrQ/zh-cn_image_0000002806947976.png)
  
  
 []()[]()
@@ -135,7 +135,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/-gZWcYyHSKyqIEE-dqQwvA/zh-cn_image_0000002229335549.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/chufyeUIRjG8NLmrwD1LKw/zh-cn_image_0000002835387641.gif)
  
  
 []()[]()
@@ -143,7 +143,7 @@
 
 主要业务流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/q4pdbHK9QYuw0wnXREBnPg/zh-cn_image_0000002193850148.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Dz5XjI0sT6-ojDnT08ZPmQ/zh-cn_image_0000002835387639.png)
  
  
 []()[]()
@@ -218,13 +218,13 @@ export class ScanUtil {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/e9ibworyRt2QkcRka4o0pw/zh-cn_image_0000002193850168.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/W2MWcA9bQ96tlbV2s-PU0g/zh-cn_image_0000002835547617.gif)
  
  
 []()[]()
 #### [h2]时序图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Cp4p6q83QR6FcZnvOP3agA/zh-cn_image_0000002194009744.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/_Bj0iizLSGaic2sQtPQR_g/zh-cn_image_0000002807107888.png)
  
  
 []()[]()
@@ -441,13 +441,13 @@ public static async paintRoute(routeResult: navi.RouteResult, mapPolyline?: map.
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/FIj65DMESQyIZlkMLcAdyw/zh-cn_image_0000002229335553.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/s4BhrtdkQMCrIUtFq1-myA/zh-cn_image_0000002806947972.gif)
  
  
 []()[]()
 #### [h2]时序图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/xQVEM9IcQTGX-G8tQUzQoQ/zh-cn_image_0000002194009760.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/_CfveOF4ROSYFvMHgZYnLw/zh-cn_image_0000002835547609.png)
  
  
 []()[]()

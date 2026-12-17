@@ -232,7 +232,7 @@ export default class DriverExtAbility extends DriverExtensionAbility {
      []()[]()     
 #### 应用签名
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/7uJEcCONT-Sj22AviKooQQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ie76HQP9QQym78BEuCxMJA/caution_3.0-zh-cn.png)       
        
 先配置权限，再自动签名。
       
@@ -248,14 +248,24 @@ ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER
       
       
 -        
-ohos.permission.ACCESS_DDK_DRIVERS
+ohos.permission.ACCESS_DDK_DRIVERS（API version 18及以上版本，需要申请此权限。）
        
         
-- 在module.json5配置文件的requestPermissions标签中[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
+-          
+在module.json5配置文件的requestPermissions标签中[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
         
-- HarmonyAppProvision配置文件中，修改acls字段，跨级别申请权限，可参考[申请使用受限权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)。
-       
-      
-     
-     
-完成权限配置后，可参考[自动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto)对应用进行签名。
+        
+-          
+在HarmonyOS开发者中心申请"外设驱动访问权限"开放能力：
+         
+          
+- 登录[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)，选择"开发者管理 > ID、证书和Profile > APP ID > 开放能力管理"。
+          
+- 在"选择应用"下拉框中，配置对应的应用。
+          
+- 在下方搜索栏中搜索"外设驱动访问权限"，点击其对应的"申请"。
+         
+         
+详细操作请参考[外设驱动访问权限申请指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/driverextensin-permission-request)。
+         
+说明： 申请通过后，该能力才会在应用的签名Profile中体现；需重新生成/更新Profile并重新安装应用，权限方可生效。

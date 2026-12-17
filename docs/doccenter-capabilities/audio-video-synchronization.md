@@ -19,7 +19,7 @@
  
 从上述两种典型场景出发，本文旨在指导第三方视频播放应用正确获取并使用音频和视频相关信息来保证播放时的音视频同步。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/pkEkR8R9SL-WCGF-sXrGXQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/mJ1c2s0jSUy9t0GFFkcCdQ/note_3.0-zh-cn.png) 
  
 如果开发者使用自研播放器引擎而非AVPlayer，也可以参考该解决方案思路实现优化。
   
@@ -137,7 +137,7 @@
  
 连续播放音帧方案示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/qzK7RcgORcS5CWslARWo2g/zh-cn_image_0000002821757499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/7y6hHrbaRDeZvZ8jTy1zMQ/zh-cn_image_0000002806145914.png)
  
 音频和视频的管道必须同时以相同的时间戳呈现每帧数据。将音频播放位置用作主时间参考，而视频管道只输出与最新渲染音频帧匹配的视频帧。对于所有可能的实现，精确计算最后一次呈现的音频时间戳是至关重要的。[OH_AudioRenderer_GetTimestamp()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiorenderer-h#oh_audiorenderer_gettimestamp) 接口用以查询音频管道各个阶段的音频时间戳和延迟信息，此信息可用于控制视频管道，使视频帧与音频帧匹配。
  
@@ -321,7 +321,7 @@ ret = videoDecoder->FreeOutputBuffer(bufferInfo.bufferIndex, !dropFrame);
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/y2FYITmSTb6PjozfbiIypQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/DplMxv65TYCrc9005Zhj8w/note_3.0-zh-cn.png) 
  
 
 - [OH_AudioRenderer_Start()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiorenderer-h#oh_audiorenderer_start)接口调用后，到音频数据真正写入硬件存在一定延迟。因此，调用后需等待一定时间才能通过[OH_AudioRenderer_GetTimestamp()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiorenderer-h#oh_audiorenderer_gettimestamp)获取到有效的时间戳值，期间音频未发声时建议画面帧先按照正常速度播放，后续再逐步追赶音频位置从而提升用户看到画面的起播时延。例如，可以在音频输出稳定前，让视频按标准帧率渲染；待音频时间戳可用后，根据音画差值执行慢速渲染或丢帧操作。
@@ -351,7 +351,7 @@ ret = videoDecoder->FreeOutputBuffer(bufferInfo.bufferIndex, !dropFrame);
 
 系统提供了[OH_AVSource_CreateWithURI()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avsource-h#oh_avsource_createwithuri)接口，可以对网络视频资源直接进行解封装并获取对应的音频和视频信息，然后使用连续播放音频帧方案进行音频和视频的播放同步。具体开发步骤如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/f0HhU726Su21oxadusECvw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/hclSR1DvTpuPJfAZ_Lt4sA/note_3.0-zh-cn.png) 
  
 使用[OH_AVSource_CreateWithURI()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avsource-h#oh_avsource_createwithuri)接口需要先配置网络权限ohos.permission.INTERNET。
   

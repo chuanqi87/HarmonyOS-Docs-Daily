@@ -28,7 +28,7 @@
 - 我的：提供设置与个人信息入口，包含用户信息页、应用设置页等子页面。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Tsom2k6ZQvGndh0Bjg90Dg/zh-cn_image_0000002784839686.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/qJnE6lLxQTymuzN4R6N_vA/zh-cn_image_0000002784839686.png)
   
   
  
@@ -92,7 +92,7 @@
 
  
 图1 软件视图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/fMaxfhTkSZ6UUNtuHYw_cA/zh-cn_image_0000002814119485.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/gOlMjzFbR16YWzg2r1o3hA/zh-cn_image_0000002814119485.png)
  
  
 []()[]()
@@ -101,7 +101,7 @@
 根据本应用功能的模块以及依赖，分解对基础服务以及三方的依赖，逻辑视图如下：
  
 图2 逻辑视图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/tuKiL-D_T-6QorE1iyKewg/zh-cn_image_0000002785000312.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/wPYJiq-9SierD8QED6-R1w/zh-cn_image_0000002785000312.png)
  
  
 []()[]()
@@ -132,7 +132,7 @@
  
 代码参考
  
-代码详情参见[图文帖子信息流代码实现](#section16402455175717)。
+代码详情参见图文帖子信息流代码实现。
  
 []()[]()
 #### [h2]健康记录日历技术方案
@@ -152,7 +152,7 @@
  
 代码参考
  
-代码详情参见[健康记录日历代码实现](#section13137143955811)。
+代码详情参见健康记录日历代码实现。
  
 []()[]()
 #### [h2]图文发帖技术方案
@@ -171,13 +171,13 @@
  
 代码参考
  
-代码详情参见[图文发帖代码实现](#section9874164185915)。
+代码详情参见图文发帖代码实现。
  
  
 []()[]()
 #### 应用框架代码
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/t8xbRLHSR2eP50bmAEGaGA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/LM0uKKLTSRuP5W7EgFMGww/note_3.0-zh-cn.png) 
 
 本篇代码非应用的全量代码，只包括应用的部分框架代码。
  
@@ -223,7 +223,7 @@
 │   │   ├── ModelItem.ets                       // 模式卡片数据模型
 │   │   ├── NavItem.ets                         // 可跳转列表项
 │   │   ├── PageHeaderComp.ets                  // 子页面标题栏
-│   │   ├── SerachInputComp.ets                 // 搜索框组件
+│   │   ├── SearchInputComp.ets                 // 搜索框组件
 │   │   ├── ToggleComp.ets                      // 是否切换开关
 │   │   ├── TopicLabelComp.ets                  // 话题标签组件
 │   │   └── TopicListItem.ets                   // 帖子列表项

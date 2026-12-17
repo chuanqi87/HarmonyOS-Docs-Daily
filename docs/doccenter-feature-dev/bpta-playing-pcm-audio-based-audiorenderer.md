@@ -11,9 +11,9 @@ AudioRenderer是用于音频播放的ArkTS API，仅支持PCM格式的音频。�
  
 本文是音频播放系列文章的第1篇，实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/h3Mj1QOYRUSm7Jz2I4Sr1Q/zh-cn_image_0000002555217465.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/qfIVTngZTBa3yuqkhNwXzQ/zh-cn_image_0000002524217568.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/7CE4rcEUQaWBmYh5oc67MA/zh-cn_image_0000002835548133.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Epkte7aXRZGKSEUISRs8KA/zh-cn_image_0000002835388159.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/eVlGd8DNQPypkUE-8T66ug/zh-cn_image_0000002591983530.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/KJFSpevXQPCNrOu47d_25w/zh-cn_image_0000002835548129.gif)
  
  
 []()[]()
@@ -121,7 +121,7 @@ AudioRenderer是用于音频播放的ArkTS API，仅支持PCM格式的音频。�
 
 通过[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiorenderer)实现基础的音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/e9zUH3CnRNCSWiki3m8dXA/zh-cn_image_0000002524057574.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/MuHPS1kXSGWzJMLKUnvOWA/zh-cn_image_0000002807108406.gif)
  
  
 []()[]()
@@ -350,7 +350,7 @@ public async release() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/60FMgszbSISir1R2WTyMQg/zh-cn_image_0000002555217467.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kqUVEjMtS8CeSHwjFr_zow/zh-cn_image_0000002835388157.gif)
  
  
 []()[]()
@@ -358,7 +358,7 @@ public async release() {
 
 在pcm文件中，每1秒时间对应的音频帧数是固定的，并且每音频帧的字节数是固定的，所以歌曲在不同时长对应的资源起始位置也可以计算出来。当用户拖动进度条到指定时间后，计算出当前时间对应当前资源的起始位置，在AudioRenderer的on('writeData')回调中，从对应的起始位置开始获取歌曲资源并写入回调中，从而实现跳转播放。另外一种方案可以参考[基于OHAudio播放PCM音频](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-pcm-audio-based-ohaudio)中[跳转播放](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-pcm-audio-based-ohaudio#section16920851193717)的[实现原理](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-pcm-audio-based-ohaudio#section5752111843915)一节。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/qorBEd_DTJiRXcPgYq_dLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/GWCTjD3gTPSxy-oFEYo2DQ/note_3.0-zh-cn.png) 
 
 音频帧大小 =  通道数 * （采样位深  / 8），单位为字节。
  
@@ -520,7 +520,7 @@ private setWriteDataCallback() {
 
 通过界面按钮快捷切换音频播放静音模式，实现一键开启或关闭静音模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/91r1om7cRb-MSUjppuBc5A/zh-cn_image_0000002524217570.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/hx3--ZphTG6pEppCDUeewg/zh-cn_image_0000002806948488.gif)
  
  
 []()[]()
@@ -555,7 +555,7 @@ public setSilentMode(isSupportSilent: boolean = false) {
 
 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/isoLvO6yQBW0y02ovFCWPQ/zh-cn_image_0000002555337439.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/OGo0EBxhQduC68OX-ivfVQ/zh-cn_image_0000002835388161.gif)
  
  
 []()[]()
@@ -637,7 +637,7 @@ public async playNext() {
 
 选择不同档位调节播放速度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/0IfGdiAKTziv6sTambGjYw/zh-cn_image_0000002622303659.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/0y3xGC4rQP2SJD1TUy-qPQ/zh-cn_image_0000002806948504.gif)
  
  
 []()[]()
@@ -704,7 +704,7 @@ public setSpeed(speed: number) {
 
 滑动音量调节面板调节播放音量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/bK3ls50aQYSKp7WtRntXAw/zh-cn_image_0000002555217469.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/XNXjszGXQaeMO0Ygyerdvw/zh-cn_image_0000002806948502.gif)
  
  
 []()[]()
@@ -765,7 +765,7 @@ public setVolume(volume: number) {
 
 通过播控中心，控制播放、暂停、切换上一首或者下一首音频。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/BWrvxvnzQQSQCOS7SShftw/zh-cn_image_0000002524217572.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/v6ShWrU0T6Wk0I5U2TL1NQ/zh-cn_image_0000002555337441.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/-kDfu3zTSYi-O1yAyscIVg/zh-cn_image_0000002524057578.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/kAK-XtAQTBSA2A2jZ0sVGA/zh-cn_image_0000002835548131.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mXmKtYqXScKxnqGpTzLW8w/zh-cn_image_0000002807108404.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/PAbbvCxhQpaOdEMQwr4pqQ/zh-cn_image_0000002806948500.gif)
  
  
 []()[]()
@@ -973,7 +973,7 @@ public setPlayState(isPlay: boolean) {
 
 音频切换到后台播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Jd1XOd6dTDmuBGvQpD0VMw/zh-cn_image_0000002624787553.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/4tCmPoFaQ3KewIUPGKB_uQ/zh-cn_image_0000002806948496.gif)
  
 
  
@@ -1108,7 +1108,7 @@ public pause() {
 
 用户在应用内播放后，上滑结束应用进程，再进入播控中心，点击播放键拉起应用播放，或者点击历史歌单拉起应用播放，播控中心正确显示当前播放信息及播放状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/T9DnYjriTkCHPpD74JILeA/zh-cn_image_0000002524217574.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/UO0xveDoTaGL-pVYlblQvA/zh-cn_image_0000002624867455.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/oLEMJyriTcym5BbsRbmnKA/zh-cn_image_0000002835388155.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Qpc-jLNJRgajGB2c3fNMmQ/zh-cn_image_0000002806948498.gif)
  
  
 []()[]()

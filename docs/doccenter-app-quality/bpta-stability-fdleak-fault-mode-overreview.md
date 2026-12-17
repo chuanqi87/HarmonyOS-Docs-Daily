@@ -9,11 +9,11 @@
 
 - [句柄泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode)：此文围绕应用进程的文件句柄泄漏、socket句柄泄漏、pipe句柄泄漏、ASHMEM句柄泄漏、dmabuf句柄泄漏5种常见类型，结合案例为开发者展示了每种句柄泄漏类型的根因分布和问题分析思路。
 
- 
+  
 []()[]()
 #### 句柄泄漏基本概念与故障检测机制
 
- 
+  
 []()[]()
 #### [h2]句柄以及句柄泄漏概念介绍
 
@@ -31,34 +31,36 @@
 - 子进程继承问题：调用fork()创建子进程后，子进程未能及时关闭不需要的文件描述符，导致系统无法回收资源。
 
  
- 
+  
 []()[]()
 #### [h2]句柄数量获取方式
 
 开发者可以参考以下方法读取应用进程当前持有的句柄数：
  
 
-- 应用自行查询/proc/self/fd_num，获取自身持有的句柄数量。
-```screen
+- 
+应用自行查询/proc/self/fd_num，获取自身持有的句柄数量。
+  
+```text
 # cat /proc/self/fd_num
 1008
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]句柄泄漏系统检测机制
 
 在HarmonyOS上，系统会周期性检测应用进程的句柄使用量，当超过系统阈值时，系统会判定应用出现了较严重的句柄泄漏故障，并管控后台应用。
  
- 
+  
 []()[]()
 #### 故障感知
 
- 
 如果需要感知应用是否发生过句柄泄漏故障，开发者可以订阅以下故障事件：
  
+  
 []()[]()
 #### [h2]订阅资源泄漏事件
 
@@ -70,7 +72,7 @@ HiAppEvent eventName=RESOURCE_OVERLIMIT
 HiAppEvent eventInfo={"domain":"OS","name":"RESOURCE_OVERLIMIT","eventType":1,"params":{"bundle_name":"com.example.myapplication","bundle_version":"1.0.1","fd":{"num":20068,"top_fd_num":20008,"top_fd_type":"pipe"},"pid":11796,"resource_type":"fd","time":1784534499111,"uid":20020215,"external_log": ["/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_1784534499125_11796.log"], "log_over_limit": false}}
 ```
  
- 
+  
 []()[]()
 #### [h2]订阅应用终止事件
 
@@ -80,13 +82,13 @@ HiAppEvent eventInfo={"domain":"OS","name":"RESOURCE_OVERLIMIT","eventType":1,"p
 HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{"app_running_unique_id":"2273502076130646286","bundle_version":"1.0.1","foreground":false,"reason":"ResourceLeak(FDLeak)","time":1784534489402}}
 ```
  
- 
+  
 []()[]()
 #### 日志规格与日志获取
 
 系统会在检测到应用发生句柄泄漏后，通过资源泄漏事件将系统抓取的故障日志发送给应用沙箱，开发者可以从故障事件的external_log字段中提取出日志路径/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXXX.log，并对提取出的维测日志进行分析。
  
- 
+  
 []()[]()
 #### [h2]日志规格
 
@@ -95,10 +97,10 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 
 - 句柄基础维测日志：记录了应用申请句柄的详细分布。日志具体内容参考：[句柄泄漏日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-guidelines#句柄泄漏日志规格)。
 
-- 句柄栈日志：记录了句柄申请调用栈信息。注意：句柄栈日志无法直接打开，开发者可以参考[句柄栈分析方法](#section1937413433216)将此日志导入DevEco Studio的Profiler工具分析。
+- 句柄栈日志：记录了句柄申请调用栈信息。注意：句柄栈日志无法直接打开，开发者可以参考[句柄栈分析方法](#句柄栈分析方法)将此日志导入DevEco Studio的Profiler工具分析。
 
  
- 
+  
 []()[]()
 #### [h2]句柄栈日志获取方法
 
@@ -107,28 +109,30 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 
 - 通过订阅[应用灰度采集](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiretrieval)，在运维态订阅句柄调用栈日志。
 
-- 应用通过[句柄数量获取方式](#section15612122912911)自行监听句柄水线，在合理的时机调用[OH_HiDebug_StartProfiler()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-hidebug-h#oh_hidebug_startprofiler)方法主动采集句柄调用栈日志。
+- 应用通过[句柄数量获取方式](#句柄数量获取方式)自行监听句柄水线，在合理的时机调用[OH_HiDebug_StartProfiler()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-hidebug-h#oh_hidebug_startprofiler)方法主动采集句柄调用栈日志。
 
 - 结合用户描述或流水日志等推测故障的复现路径，通过DevEco Studio中Profiler工具的Allocation功能抓取相关句柄调用栈日志。
 
  
- 
+  
 []()[]()
 #### 运维态分析方法
 
-运维态通过[订阅资源泄漏事件](#section151162273105)感知到句柄泄漏故障后，开发者可以优先参考[句柄基础日志分析方法](#section9627141273)对获取到的基础维测日志进行分析，初步定界获取句柄泄漏的二级根因。如果通过[句柄栈日志获取方法](#section4734165151217)获取到了应用句柄栈维测日志，那么可以进一步根据[句柄栈分析方法](#section1937413433216)定位至泄漏点。
+运维态通过[订阅资源泄漏事件](#订阅资源泄漏事件)感知到句柄泄漏故障后，开发者可以优先参考[句柄基础日志分析方法](#句柄基础日志分析方法)对获取到的基础维测日志进行分析，初步定界获取句柄泄漏的二级根因。如果通过[句柄栈日志获取方法](#句柄栈日志获取方法)获取到了应用句柄栈维测日志，那么可以进一步根据[句柄栈分析方法](#句柄栈分析方法)定位至泄漏点。
  
- 
+  
 []()[]()
 #### [h2]句柄基础日志分析方法
 
 
-- 通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)，开发者可以在沙箱中接收到故障日志/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXXX.log。
+- 
+通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)，开发者可以在沙箱中接收到故障日志/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXXX.log。
+  
 
-- 在故障日志中找到关键字Summary，并读取基础维测日志如下：
-
-
-```screen
+- 
+在故障日志中找到关键字Summary，并读取基础维测日志如下：
+  
+```text
 *****************************
 Summary:
 Leaked fd:socket
@@ -149,72 +153,34 @@ Top Dir 10:
 01	/proc/12196/sched_rtg_ctrl
 01	/proc/12196/task/12266/sched_qos_ctrl
 ```
- 
-
-
-
-- 在基础维测日志中，系统已经将进程持有的所有句柄按照句柄类别聚类，并按照句柄个数将每一类句柄进行排序。Leaked fd Top 10中展示了数量前十的句柄。对于文件类型句柄，系统还会单独根据文件路径聚类，Top Dir 10中展示了数量前十的路径句柄。开发者可以从Leaked fd Top 10和Top Dir 10中筛选出数量最多的句柄，作为本次句柄泄漏的主要根因。开发者可以按照定位出的top句柄类型，索引出对应的二级故障，如下表所示：
- 
-
-
-
- | 
-句柄类型
-   | 
-二级故障根因
-   | 
-定位手段
   
+
+- 
+在基础维测日志中，系统已经将进程持有的所有句柄按照句柄类别聚类，并按照句柄个数将每一类句柄进行排序。Leaked fd Top 10中展示了数量前十的句柄。对于文件类型句柄，系统还会单独根据文件路径聚类，Top Dir 10中展示了数量前十的路径句柄。开发者可以从Leaked fd Top 10和Top Dir 10中筛选出数量最多的句柄，作为本次句柄泄漏的主要根因。开发者可以按照定位出的top句柄类型，索引出对应的二级故障，如下表所示：
+   
+
+
+ | 句柄类型  | 二级故障根因  | 定位手段 
   
- | 
-文件
-   | 
-文件句柄泄漏
-   | 
-参考：[文件句柄泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode#section1460613474513)
+ | 文件  | 文件句柄泄漏  | 参考：[文件句柄泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode#section1460613474513) 
+ 
+ | socket  | socket句柄泄漏  | 参考：[socket句柄泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode#section1232317539454) 
+ 
+ | pipe  | pipe句柄泄漏  | 参考：[pipe句柄泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode#section94463205454) 
+ 
+ | ASHMEM  | ASHMEM句柄泄漏  | 参考：[ASHMEM句柄泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode#section1338618214454) 
+ 
+ | dmabuf  | dmabuf句柄泄漏  | 参考：[dmabuf句柄泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode#section15702142194514) 
   
  
- | 
-socket
-   | 
-socket句柄泄漏
-   | 
-参考：[socket句柄泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode#section1232317539454)
   
- 
- | 
-pipe
-   | 
-pipe句柄泄漏
-   | 
-参考：[pipe句柄泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode#section94463205454)
-  
- 
- | 
-ASHMEM
-   | 
-ASHMEM句柄泄漏
-   | 
-参考：[ASHMEM句柄泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode#section1338618214454)
-  
- 
- | 
-dmabuf
-   | 
-dmabuf句柄泄漏
-   | 
-参考：[dmabuf句柄泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode#section15702142194514)
-  
-  
- 
- 
 
-
-
-- 句柄泄漏的运维态维测日志仅包含基础维测，如果需要进一步定位到代码行，可以参考[句柄栈日志获取方法](#section4734165151217)获取句柄栈，然后参考[句柄栈分析方法](#section1937413433216)进行下一步分析。
+- 
+句柄泄漏的运维态维测日志仅包含基础维测，如果需要进一步定位到代码行，可以参考[句柄栈日志获取方法](#句柄栈日志获取方法)获取句柄栈，然后参考[句柄栈分析方法](#句柄栈分析方法)进行下一步分析。
+  
 
  
- 
+  
 []()[]()
 #### [h2]句柄栈分析方法
 
@@ -235,25 +201,23 @@ dmabuf句柄泄漏
 
 - 结合调用栈对代码进行分析，找到泄漏根因。
 
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/vtv6ZDWbTkq74aQYpeTzDw/zh-cn_image_0000002729611109.png)
  
-
-
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ffbP4x1KSZ-NOZfLW0TZug/zh-cn_image_0000002807782860.png)
  
- 
+  
 []()[]()
 #### 开发态分析方法
 
 对于在开发验证过程中遇到的句柄泄漏问题，或者运维态遇到的已知场景的句柄泄漏问题，开发者可以在本地基于问题场景复现并使用hidumper、hiprofiler或DevEco Studio中Profiler工具的Allocation功能抓取维测日志进行分析。
  
- 
+  
 []()[]()
 #### [h2]故障分析工具说明
 
 
-- [hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper)：使用[查询fd及线程信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询fd及线程信息)中的“hidumper -p pid --fd”命令，查询进程详细fd信息。
+- 
+[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper)：使用[查询fd及线程信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询fd及线程信息)中的"hidumper -p pid --fd"命令，查询进程详细fd信息。
+  
 ```screen
 # hidumper -p 22519 --fd
 fd num: 386
@@ -285,30 +249,32 @@ Top Dir 10:
 01      /proc/22519/task/23235/sched_qos_ctrl
 5       /data/storage/el2/database/entry/kvdb/
 ```
- 
+  
 
-- [hiprofiler](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiprofiler)：开发者定界当前泄漏问题为句柄泄漏时，可以使用句柄抓取命令抓取句柄申请调用栈，进而分析此问题的泄漏点。
+- 
+[hiprofiler](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiprofiler)：开发者定界当前泄漏问题为句柄泄漏时，可以使用句柄抓取命令抓取句柄申请调用栈，进而分析此问题的泄漏点。
+  
 
-- DevEco Profiler调优工具：开发者可以通过使用DevEco Studio中Profiler工具的Allocation功能抓取句柄申请调用栈，分析定位具体泄漏点。使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations)。
+- 
+DevEco Profiler调优工具：开发者可以通过使用DevEco Studio中Profiler工具的Allocation功能抓取句柄申请调用栈，分析定位具体泄漏点。使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations)。
+  
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/XrhZvJLaRaCzfF9QBm-_cw/note_3.0-zh-cn.png) 
-
+  
+说明
+  
 开发阶段：推荐使用DevEco Studio的Profiler调优功能，不仅支持图形化展示应用的句柄增长趋势，也支持抓取录制过程中应用申请的句柄调用栈。
- 
+  
 测试阶段：测试阶段重点需要脚本形式批量部署和长时间采集，推荐使用hidumper命令行定时监控应用的句柄占用情况，当超过某阈值后使用hiprofiler命令抓取一段时间的句柄申请堆栈定位问题。
- 
-
- 
- 
+  
+  
 []()[]()
 #### [h2]故障分析方法
 
-开发者在调试过程中，如果遇到应用后台业务中断或者应用冷启问题，可以通过[订阅资源泄漏事件](#section151162273105)或者[订阅应用终止事件](#section19969124021018)感知当前发生了句柄泄漏故障。对于开发态存在的问题，如果开发者大致能够推断出当前出现句柄泄漏的场景，推荐开发者使用DevEco Studio中Profiler工具的Allocation功能抓取句柄的异常增长点。
+开发者在调试过程中，如果遇到应用后台业务中断或者应用冷启问题，可以通过[订阅资源泄漏事件](#订阅资源泄漏事件)或者[订阅应用终止事件](#订阅应用终止事件)感知当前发生了句柄泄漏故障。对于开发态存在的问题，如果开发者大致能够推断出当前出现句柄泄漏的场景，推荐开发者使用DevEco Studio中Profiler工具的Allocation功能抓取句柄的异常增长点。
  
 
 - 确认问题为句柄泄漏后，开发者可以使用DevEco Studio中Profiler工具的Allocation功能抓取句柄数量和申请调用栈，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations)。
 
 - 启动录制后，不断尝试复现发生过句柄泄漏的场景。
 
-- 录制完成后，可参考[句柄栈分析方法](#section1937413433216)对句柄泄漏点进行定位。
+- 录制完成后，可参考[句柄栈分析方法](#句柄栈分析方法)对句柄泄漏点进行定位。

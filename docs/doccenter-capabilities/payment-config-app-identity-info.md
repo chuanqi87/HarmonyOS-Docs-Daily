@@ -28,7 +28,7 @@
 ```json
 {
   "app": {
-    "bundleName": "com.huawei.******.******.demo",
+    "bundleName": "com.huawei.******.******.demo"
   }
 }
 ```
@@ -52,7 +52,7 @@
             {
                 "name": "client_id",
                 "value": "..."
-            },
+            }
         ]
     }
 }
@@ -68,4 +68,4 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/D607SKZ0SNqWuMmvGsQhwQ/zh-cn_image_0000002792878208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sfDNKpGxQqCk2j2gHpQfDw/zh-cn_image_0000002834466289.png)

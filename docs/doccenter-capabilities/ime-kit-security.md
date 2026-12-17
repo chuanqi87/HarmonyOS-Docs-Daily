@@ -75,7 +75,7 @@
  
 图1 共享沙箱
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/UgWkfWpHSne48usTGPWZHg/zh-cn_image_0000002821837205.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zAFI3NiXTHu6jBDp8L6nlg/zh-cn_image_0000002805985678.png)
   
 
 - 
@@ -107,7 +107,7 @@ InputMethodExtensionAbility所在的module.json5配置信息中，该ability在[
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择“APP与元服务”，选择要配置的应用，在应用信息中[配置应用分类、标签](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-app-class-tag-0000002271695234)为工具、输入法。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/sahejfI-Tpu_UUWEGI-RIA/zh-cn_image_0000002821757207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/vhHE7aeHSEyRHWFmSgrKAA/zh-cn_image_0000002834465361.png)
   
 
 - 
@@ -117,21 +117,21 @@ InputMethodExtensionAbility所在的module.json5配置信息中，该ability在[
 - 
 进入“项目设置 > 开放能力管理”页面，点击“输入法应用内数据共享”对应的“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/mU_CWF76RJSgHI1CCXJXnA/zh-cn_image_0000002793037270.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/zPD4tbXPSv2ipmcUhFV6WA/zh-cn_image_0000002806145612.png)
   
 
 - 
 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用名称、应用appId、开发者Id，并参考样例提供附件材料，然后点击“提交”按钮。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/NSjsump0R8a0vsDsmuiWmA/zh-cn_image_0000002792877300.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/HZL--TThQzS_uglBju8Lpw/zh-cn_image_0000002834385369.png)
   
 返回“开放能力管理”页面，原“申请”变为“申请中”，1~3个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/R2QTa270QNa0Z0HwQ_o8kQ/zh-cn_image_0000002821837207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/A4Gv6ogSQUK05u2devXymg/zh-cn_image_0000002805985680.png)
   
 申请通过后，互动中心会发送通知给您，“申请中”会变为置灰显示的“申请”，同时，您将收到一个data-group-id。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/lagVPNZOShySIZzIaYNo5A/zh-cn_image_0000002821757209.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/BXbKNOmQTGW3dbvSCdT19g/zh-cn_image_0000002834465363.png)
   
 
   
@@ -145,7 +145,7 @@ InputMethodExtensionAbility所在的module.json5配置信息中，该ability在[
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/1ZRUwEQwRY2mKHU4n-0moA/zh-cn_image_0000002793037272.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/nLFFdzY3SDGwbJ8VnG4nIw/zh-cn_image_0000002806145614.png)
   
 
 - 
@@ -153,7 +153,7 @@ InputMethodExtensionAbility所在的module.json5配置信息中，该ability在[
   
 a. 分别在输入法扩展和应用主入口通过[getGroupDir](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-context#getgroupdir10)获取共享沙箱路径。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/3LQSOEc6RVKEBVz964941w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ucQrJXqMQ1ucfKkuJgcNEw/note_3.0-zh-cn.png) 
  
 接口入参dataGroupID应该填写您本次申请到的data-group-id。
   
@@ -161,6 +161,6 @@ a. 分别在输入法扩展和应用主入口通过[getGroupDir](https://develop
   
 b. 如果接口调用成功，且能够返回共享沙箱路径，说明您申请并配置的data-group-id已生效，此时您可通过共享沙箱在应用主入口和输入法扩展之间进行数据共享。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/nUKcwE2oS-2NWCBdTnwl9A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/uDousmpKS7qSLHqkcMTZZg/note_3.0-zh-cn.png) 
  
 基础模式下输入法扩展对共享沙箱是只读权限，不可写入数据；完整体验模式下可读写。

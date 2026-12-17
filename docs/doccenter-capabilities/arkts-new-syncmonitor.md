@@ -8,7 +8,7 @@
     
 @SyncMonitor提供了对V2状态变量的同步监听。在阅读本文档前，建议提前阅读：[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)，[@ObservedV2和@Trace](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)，[@Local](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-local)，[@Monitor](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-monitor)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/wsPSNgV3S_Om8f0M2KlfFw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/w_AfPzvtSySDmtuN3y3qFA/note_3.0-zh-cn.png)      
       
 @SyncMonitor装饰器从API version 23开始支持。
       
@@ -83,7 +83,7 @@
              
      
      
-[addMonitor和clearMonitor](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-addmonitor-clearmonitor)API允许在应用程序执行期间动态添加和清除监听器。当isSynchronous设置为true，addMonitor类似于@SyncMonitor，当设置为false，addMonitor类似于@Monitor功能。
+[addMonitor和clearMonitor](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-addmonitor-clearmonitor)API允许在应用程序执行期间动态添加和清除监听器。当isSynchronous设置为true，addMonitor类似于@SyncMonitor，当设置为false，addMonitor类似于@Monitor的功能。
      
 @Monitor和@SyncMonitor分别是@ComponentV2和@ObservedV2类的成员函数装饰器，属于V2状态管理的一部分。@Watch是[@Component](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#component)中使用的变量装饰器，属于V1状态管理的一部分。
      

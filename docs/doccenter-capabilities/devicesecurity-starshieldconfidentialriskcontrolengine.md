@@ -37,7 +37,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/mHcdNrh1SQe-LBqbcxSYTw/zh-cn_image_0000002821837303.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/2hM06yIFTHetAKiEtQy4Rg/zh-cn_image_0000002834465459.png)
      
 流程说明：
      
@@ -47,7 +47,7 @@
        
 开发者应用在调用[importRiskFactors](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolengineimportriskfactors)和[getRiskControlResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-riskcontrolengine-api#riskcontrolenginegetriskcontrolresult)接口时，需传入随机生成的nonce值。返回的检测结果中将包含该nonce值，开发者可通过校验此值确认响应与请求的对应关系，并防范重放攻击。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/UhfDjMi6S3i52o3qhzIDHQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/JDvwR2eYTSijuv_04oW4PQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -103,7 +103,7 @@ Device Security Kit收到请求后，首先调用星盾机密风控引擎，风�
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/I-xj_UczQ9m4WNhQf23J5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/M0prB5epQAGsvR_R-vw7Iw/note_3.0-zh-cn.png)       
        
 请确保已打开“[星盾机密风控引擎](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-activateservice)”开关并[申请Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)。
       

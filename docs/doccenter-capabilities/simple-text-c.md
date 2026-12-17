@@ -108,4 +108,4 @@ OH_Drawing_DestroyTypography(typography);
      []()[]()     
 #### 效果展示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/nRkL5vyWRNmpktbt7Q0IQw/zh-cn_image_0000002821837689.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/UQ5c39DIS3aeRMDM0lLmyQ/zh-cn_image_0000002834465859.png)

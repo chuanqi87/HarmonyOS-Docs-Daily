@@ -53,7 +53,7 @@ PC/2in1设备不支持发现PC/2in1设备。
 - 
 [AVCastController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avcastcontroller)：投播控制器，用于投播场景下，完成播放控制、远端播放状态监听等操作。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/Raq7RoVfTGSEcCc9hmcYnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/4tsEgtOfTsO0t6JvuEevLw/note_3.0-zh-cn.png) 
  
 AVCastController由系统获取并返回，在设备连接成功后获取，在设备断开后不能继续使用，否则会抛出异常。
   
@@ -79,9 +79,9 @@ AVCastController由系统获取并返回，在设备连接成功后获取，在�
  
  | AVCastController  | start(item: AVQueueItem, callback: AsyncCallback<void>): void  | 开始播放媒体资源。 
  
- | AVCastController  | processMediaKeyResponse(assetId: string, response: Uint8Array): Promise<void>  | 提供DRM资源所需的秘钥。 
+ | AVCastController  | processMediaKeyResponse(assetId: string, response: Uint8Array): Promise<void>  | 提供DRM资源所需的密钥。 
  
- | AVCastController  | on(type: 'keyRequest', callback: KeyRequestCallback): void  | 注册DRM秘钥请求的回调。 
+ | AVCastController  | on(type: 'keyRequest', callback: KeyRequestCallback): void  | 注册DRM密钥请求的回调。 
  
  | AVCastController  | on(type: 'playbackStateChange', filter: Array<string> | 'all', callback: (state: AVPlaybackState) => void): void  | 注册播放状态变化的回调。 
  
@@ -132,7 +132,7 @@ struct Index {
 - 
 设置媒体资源信息，注册基础播控回调，接入系统播控中心的基础播控。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/nFLo2IAJSgO3UBvget9CBw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/HLnO5hMBTGet_kRm7n_F4A/note_3.0-zh-cn.png) 
   
 
 - 
@@ -194,7 +194,7 @@ struct Index {
 - 
 在需要投播的播放界面创建投播组件AVCastPicker。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/EcDO8MYzSkao-8ObU7_pXw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/h2L3V3bqTjem1Z9XppXV2w/note_3.0-zh-cn.png) 
   
 
 - 
@@ -249,7 +249,7 @@ export struct AVCastPickerComponent {
 - 
 注册AVSession投播控制回调。用于感知投播设备连接。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/kj2wiG1eSUOslTOQKEmg0Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/fWE-s2qoTCOeKNv3elhn9w/note_3.0-zh-cn.png) 
   
 下面代码展示设备连接成功后的相应的处理
   
@@ -329,7 +329,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 - 
 使用AVCastController进行资源播放。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/IWa04GWFQIuysFyOQ0vt9Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/a-XWQJJ3QYiqxxH34A5MCA/note_3.0-zh-cn.png) 
   
 下面代码示例中的url仅作示意使用，开发者需根据实际情况，确认资源有效性并设置：
   
@@ -385,7 +385,7 @@ playItem() {
 - 
 使用AVCastController，监听控制命令和进行播放控制。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/NZBnyCaZRwiGquWJhpwwow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/MCoG9AKWQxuJCRyXuIyKcQ/note_3.0-zh-cn.png) 
   
 
 - 应用可以通过如下监听与控制指令，实现从应用内控制投播设备，及响应来自对端设备或者系统播控中心的控制。
@@ -465,7 +465,7 @@ controlListener() {
 - 
 申请投播长时任务，避免应用在投播时进入后台时被系统冻结，导致无法持续投播。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/uwfRdkS7SN2bvj_rkVPSpg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/0StDra-mSQ22765lzk6STg/note_3.0-zh-cn.png) 
   
 在申请长时任务时，需要在module.json5文件中：
   

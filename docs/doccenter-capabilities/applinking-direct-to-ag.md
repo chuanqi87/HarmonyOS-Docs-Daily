@@ -15,7 +15,7 @@
 
  | 华为分享打开场景  | 其他社交APP打开场景 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/9MprvnieSc2G2FiI09Uu8w/zh-cn_image_0000002793037880.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/jHIoetVYSnqg6FB0p_Yf8Q/zh-cn_image_0000002792877910.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/l1Y94rJcSq2HPtLZuYxm_A/zh-cn_image_0000002805986308.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/F10jfJLcTsq3VHZ45XUsuQ/zh-cn_image_0000002834465989.gif) 
   
  
  
@@ -47,11 +47,19 @@
 []()[]()
 #### 约束与限制
 
+
+- 
 只能获取通过App Linking域名校验的应用链接，请参见[在HarmonyOS 开发者中心为应用创建关联的网址域名](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startupapp#在harmonyos-开发者中心为应用创建关联的网址域名)。
- 
-支持接入直达应用市场能力的服务：华为分享、碰一碰分享、短信、畅联以及其他支持openLink API的场景。
- 
+  
+
+- 
+支持接入直达应用市场能力的服务：华为分享、碰一碰分享、畅联以及其他支持openLink API的场景。
+  
+
+- 
 暂不支持接入的服务：浏览器、扫码（规划中，上线后自动生效，无需适配）。
+  
+
  
   
 []()[]()
@@ -69,19 +77,19 @@
 - 
 选择目标应用后，左侧导航栏选择“推广运营 > 增长运营 > App Linking > 应用链接”，点击“操作”列的“直达应用市场”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/MYPUcdV4QoGsgNzDHkc8UA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/gv7JO6PIQ66CErh2AIkBSQ/note_3.0-zh-cn.png) 
   
 只有[在HarmonyOS 开发者中心创建关联的网址域名](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startupapp#在harmonyos-开发者中心为应用创建关联的网址域名)状态为“成功”时，才支持配置直达应用市场链接。
   
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/soaVQuw7QB23edRzn4qUWQ/zh-cn_image_0000002821837817.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/emQm6SRDQY6Q_Dzr3TXLEw/zh-cn_image_0000002806146238.png)
   
 
 - 
 在配置页面，下拉选择与该域名关联的在架应用，为应用配置直达应用市场链接。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/b-R2eCZjRd-noHQKTixniw/zh-cn_image_0000002821757819.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/o7s5gN0_SRqjAudhHSMZ5Q/zh-cn_image_0000002834385997.png)
   
 
 - 
@@ -137,13 +145,13 @@
   
  如下图，“是否配置直达应用市场”显示“是”，表示链接配置成功。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/WfgczNVvT1eF20sX39Ibtw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/MNdnVDfkR3y9pqoIjxi-Tg/note_3.0-zh-cn.png) 
   
 链接配置成功后，一般需要24~48小时才能生效，请耐心等待。
   
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MG5qxMxQS8S9m2H__bNSeQ/zh-cn_image_0000002793037882.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-Cyu51uMQOiR5J0zWoHtjg/zh-cn_image_0000002805986310.png)
   
 
   

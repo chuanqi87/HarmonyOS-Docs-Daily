@@ -5,7 +5,7 @@
  
 
 JS引擎通过GC机制在JS代码执行结束后释放JS对象所占内存，若想在JS代码执行期间及时释放内存，需由开发者管理JS对象的生命周期。本文通过两种场景分析JS对象内存占用过高导致引擎OOM的问题，并利用堆快照文件展示此类情况的堆内存特征。
- 
+  
 []()[]()
 #### 根因描述
 
@@ -15,7 +15,7 @@ JS引擎通过GC机制在JS代码执行结束后释放JS对象所占内存，若
 - 闭包函数可引用外部临时对象，使对象生命周期延长至与闭包函数相同；当闭包加入微任务队列时，对象生命周期进一步延长至微任务执行完毕。若对象数量过多、单个对象内存占用过大或微任务队列积压，容易导致OOM。
 
  
- 
+  
 []()[]()
 #### 内存泄漏分析方法
 
@@ -27,7 +27,7 @@ JS引擎通过GC机制在JS代码执行结束后释放JS对象所占内存，若
 - 开发者可结合源码，逐个分析对象的内存占用合理性，定位导致OOM的对象。
 
  
- 
+  
 []()[]()
 #### 关键字
 
@@ -39,13 +39,13 @@ JS引擎通过GC机制在JS代码执行结束后释放JS对象所占内存，若
 - Micro tasks：指通过Promise或queueMicrotask语法加入微任务队列的任务，在生成Heap Snapshot时归入Micro tasks。
 
  
- 
+  
 []()[]()
 #### 案例一：创建过大的临时对象导致堆内存泄漏
 
 以下为负向用例，用于说明创建过大的临时变量会造成堆内存泄漏。用例在foo()函数内创建了两个占用内存较大的临时对象，在foo()函数执行结束前，这两个对象所占用的内存都不会释放，导致堆内存使用量保持较高水平。
  
-```javascript
+```cpp
 const char *SRC_CALL_NATIVE_STACK = R"JS(
     function foo()
     {
@@ -108,47 +108,45 @@ static napi_value RunTestJsvmStack([[maybe_unused]] napi_env env, [[maybe_unused
 }
 ```
  
- 
 heapMgmtTest()函数封装了OH_JSVM_TakeHeapSnapshot()的调用细节。首次创建临时对象后，调用heapMgmtTest()函数导出堆内存快照，开发者可通过分析该快照，了解JS函数内临时对象在堆内存快照中的特征，以辅助分析此类问题。
  
+  
 []()[]()
 #### [h2]分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#section08171224103515)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#堆内存快照)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
  
 1. 打开Chrome浏览器，按F12打开DevTools。
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Mbh9nZlkTZ-BKBaOtEK7nw/zh-cn_image_0000002707578265.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/3haQq4ACRHeTRS1GkL-SwQ/zh-cn_image_0000002807502894.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见100%的内存分布在Array对象中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/YeLcmBONTrWWAuotmh1vuQ/zh-cn_image_0000002677658554.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/KqhdAOvbQiqalqXp3hLaNA/zh-cn_image_0000002807782886.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/G8noaStmQrOZGdbgO1BMCg/zh-cn_image_0000002707458415.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vQBImm7fTlupHFWnhiWNaQ/zh-cn_image_0000002835662887.png)
  
 可见大量内存被Stack roots引用，表明当前内存分布主要集中在栈上局部变量。
  
- 
 5. 结合内存快照中给出的对象类型以及其他信息，梳理内存泄漏对象的生命周期是否合理，是否可以被优化。
  
+  
 []()[]()
 #### [h2]预防建议
 
 由函数内分配的临时对象引发的OOM，需要检视JS代码，是否在栈上进行了大量的内存分配（如超大数组分配、扩容等），或者是函数递归调用，导致栈上内存始终无法被回收并持续进行累积，最终导致OOM发生。开发者需要梳理业务逻辑，为临时对象给出合理的作用范围与生命周期，降低临时对象的内存占用峰值。
  
- 
+  
 []()[]()
 #### 案例二：微任务长时间引用临时对象导致内存泄漏
 
 以下为负向用例，用于说明微任务长时间引用临时对象会造成内存泄漏。该用例在longLivedClosure闭包函数内引用了foo()函数内创建的临时对象bigObject，并将longLivedClosure加入微任务队列。foo()函数执行结束后，longLivedClosure成为bigObject的唯一引用，在longLivedClosure执行完成前，bigObject所占内存不会释放，堆内存使用量将保持较高水平。
  
-```javascript
+```cpp
 const char *SRC_CALL_NATIVE_MICRO_TASK = R"JS(
     function foo()
     {
@@ -219,35 +217,33 @@ static napi_value RunTestJsvmMicroTask([[maybe_unused]] napi_env env, [[maybe_un
 }
 ```
  
- 
 heapMgmtTest()函数封装了OH_JSVM_TakeHeapSnapshot()的调用细节。foo()函数执行后，微任务尚未开始执行，此时调用heapMgmtTest()函数导出堆内存快照，开发者可通过分析该快照了解微任务队列持有临时对象在堆内存快照上的特征，以辅助分析类似问题。
  
+  
 []()[]()
 #### [h2]分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#section08171224103515)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-jsvm-oom-fault-modes#堆内存快照)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
  
 1. 打开Chrome浏览器，按F12打开DevTools。
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ZTjV69bMSXyFTCed5br1iA/zh-cn_image_0000002677818404.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/CFroAGnjQzutxw7CC4N7FQ/zh-cn_image_0000002807502894.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见98%的内存分布在bigObject对象中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/z05VQSogSAqdoTKjchK5dQ/zh-cn_image_0000002707578267.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/l4XYAuexTLSmigUycg6ybw/zh-cn_image_0000002835942889.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/O9VH2U1QQKiucmQOLMczAA/zh-cn_image_0000002677658556.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/VXdG6szvQnmJWoSnd7NkKA/zh-cn_image_0000002807502896.png)
  
 可见大量内存被Micro tasks引用，表明当前内存分布集中在微任务所引用的变量。
  
- 
 5. 结合内存快照中给出的对象类型以及其他信息，梳理相关Promise或queueMicrotask语法的使用，识别业务逻辑是否存在微任务队列积压、微任务长时间引用外部变量的可能。
  
+  
 []()[]()
 #### [h2]预防建议
 

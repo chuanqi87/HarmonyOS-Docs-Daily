@@ -69,9 +69,9 @@
         
           | [bool OH_AVCapability_IsHardware(OH_AVCapability *capability)](#oh_avcapability_ishardware)          | 检查能力实例是否描述了硬件编解码器。        
         
-          | [bool OH_AVCapability_IsSecure(OH_AVCapability *capability)](#oh_avcapability_issecure)          | 检查能力实例是否描述了一个DRM解码器。        
+          | [bool OH_AVCapability_IsSecure(OH_AVCapability *capability)](#oh_avcapability_issecure)          | 检查能力实例是否描述了一个DRM（Digital Rights Management）解码器。        
         
-          | [const char *OH_AVCapability_GetName(OH_AVCapability *capability)](#oh_avcapability_getname)          | 获取对应的编解码器名称。        
+          | [const char *OH_AVCapability_GetName(OH_AVCapability *capability)](#oh_avcapability_getname)          | 获取编解码器名称。        
         
           | [const char *OH_AVCapability_GetMimeType(OH_AVCapability *capability)](#oh_avcapability_getmimetype)          | 获取编解码器的MIME类型。        
         
@@ -353,7 +353,7 @@ OH_AVCapability **OH_AVCodec_GetCapabilityList(OH_AVCodecType codecType, uint32_
      
 获取指定编解码器类型的能力列表。此功能会根据提供的编解码器类型检索出系统支持的所有匹配的编解码器能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/fT4goJjBRH23h5-bq6m42g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/3mCD7FHITqq3BJmggJDq-g/note_3.0-zh-cn.png)       
        
 编解码器能力列表的内存由系统底层全局维护，调用者无需管理其生命周期，不得手动分配或释放此内存。
       
@@ -433,7 +433,7 @@ bool OH_AVCapability_IsSecure(OH_AVCapability *capability)
      
 描述
      
-检查能力实例是否描述了一个DRM解码器。
+检查能力实例是否描述了一个DRM（Digital Rights Management）解码器。
      
 起始版本： 24
      
@@ -471,7 +471,7 @@ const char *OH_AVCapability_GetName(OH_AVCapability *capability)
      
 描述
      
-获取对应的编解码器名称。
+获取编解码器名称。
      
 系统能力： SystemCapability.Multimedia.Media.CodecBase
      

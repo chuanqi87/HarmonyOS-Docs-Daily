@@ -15,11 +15,11 @@ ECC的算法规格请查看[非对称密钥生成和转换规格：ECC](https://
      
       
 -        
-指定Uint8Array类型的ECC非压缩点数据，调用[ECCKeyUtil.convertPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpoint12)，构造[Point](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#point10)对象，用于生成点数据。
+指定Uint8Array类型的ECC非压缩点数据，调用[ECCKeyUtil.convertPoint()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpoint12)，构造[Point](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#point10)对象，用于生成点数据。
       
       
 -        
-调用[ECCKeyUtil.getEncodedPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencodedpoint12)，获取压缩点数据。
+调用[ECCKeyUtil.getEncodedPoint()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencodedpoint12)，获取压缩点数据。
       
      
      
@@ -40,6 +40,7 @@ function eccPointUncompressedToCompressed() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`eccPointUncompressedToCompressed failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -49,19 +50,19 @@ function eccPointUncompressedToCompressed() {
 #### 指定压缩点数据获取密钥对象
      
       
-- 指定Uint8Array类型的ECC压缩点数据，调用[ECCKeyUtil.convertPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpoint12)，得到[Point](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#point10)对象，用于密钥对象生成。
+- 指定Uint8Array类型的ECC压缩点数据，调用[ECCKeyUtil.convertPoint()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpoint12)，得到[Point](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#point10)对象，用于密钥对象生成。
       
-- 调用[ECCKeyUtil.genECCCommonParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#genecccommonparamsspec11)，指定曲线名'NID_brainpoolP256r1'，生成ECC的非对称公共密钥参数。
+- 调用[ECCKeyUtil.genECCCommonParamsSpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#genecccommonparamsspec11)，指定曲线名'NID_brainpoolP256r1'，生成ECC的非对称公共密钥参数。
       
-- 构造[ECCPubKeySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#eccpubkeyspec10)对象，用于指定ECC算法中公钥包含的参数。ECCPubKeySpec是AsyKeySpec的子类。需要通过参数algName指定算法'ECC'；指定密钥参数类型[AsyKeySpecType.PUBLIC_KEY_SPEC](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#asykeyspectype10)，参数pk指定为得到的point对象。
+- 构造[ECCPubKeySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#eccpubkeyspec10)对象，用于指定ECC算法中公钥包含的参数。ECCPubKeySpec是AsyKeySpec的子类。需要通过参数algName指定算法'ECC'；指定密钥参数类型[AsyKeySpecType.PUBLIC_KEY_SPEC](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#asykeyspectype10)，参数pk指定为得到的Point对象。
       
-- 通过得到的公钥参数，调用[createAsyKeyGeneratorBySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygeneratorbyspec10)，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
+- 通过得到的公钥参数，调用[createAsyKeyGeneratorBySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygeneratorbyspec10)，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
       
-- 调用[AsyKeyGeneratorBySpec.generatePubKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatepubkey10)，得到指定的公钥。
+- 调用[AsyKeyGeneratorBySpec.generatePubKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatepubkey10)，得到指定的公钥。
       
-- 调用[ECCKeyUtil.getEncodedPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencodedpoint12)，得到非压缩点数据。
+- 调用[ECCKeyUtil.getEncodedPoint()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencodedpoint12)，得到非压缩点数据。
       
-- 调用[PubKey.getAsyKeySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getasykeyspec10)，获取ECC算法中公钥pk的x坐标。
+- 调用[PubKey.getAsyKeySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getasykeyspec10)，获取ECC算法中公钥pk的x坐标。
      
      
 ```TypeScript
@@ -92,6 +93,7 @@ async function eccPointCompressedToPoint() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`eccPointCompressedToPoint failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```

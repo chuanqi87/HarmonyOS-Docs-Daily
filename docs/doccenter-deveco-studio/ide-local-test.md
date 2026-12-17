@@ -4,7 +4,7 @@
 # 本地测试（Local Test）
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/n8iIHcJdQ-yYZ5-CFSaDjA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Bj67odUbQDS0Mzc3sFchhw/note_3.0-zh-cn.png) 
 
 当前不支持测试C/C++方法及系统API。
  
@@ -17,7 +17,7 @@
 - 在工程目录下打开待测试模块（支持HAP、HAR、HSP模块）下的ets文件，将光标置于代码中任意位置，单击右键 > Show Context Actions > Create Local Test或快捷键Alt+Enter（macOS为Option+Enter） > Create Local Test创建测试类。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/1Le4VqSBSL2Do9I8npvqHg/zh-cn_image_0000002779567518.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/_54zb_ZkSqmhacfmw1QJFw/zh-cn_image_0000002821823575.png)
  
 
 
@@ -33,7 +33,7 @@
 - Destination package：测试文件存放的位置，建议存放在待测试模块的test目录下。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/uq4LxtMZRVOGFiDKnIZb0A/zh-cn_image_0000002808767097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/7l0HG3xaTzmqD3v6saDKUQ/zh-cn_image_0000002793023610.png)
  
 
 
@@ -41,7 +41,7 @@
 - DevEco Studio在test目录下自动生成对应的测试类。在测试类中，DevEco Studio会生成对应方法的用例模板，具体测试代码需要开发者根据业务逻辑进行开发，具体请参考[单元测试框架](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines)。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/19jKforgS6SEnZP0cfYmkQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/1W44fIPOT7iGeP-7hEfooA/note_3.0-zh-cn.png) 
 
 您也可以手动在test文件夹下创建测试用例，手动创建后，需要在List.test.ets文件中添加创建的用例类。
  
@@ -66,9 +66,9 @@
 
 
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Ffmxx1M7TfKRpGW0IOvIPQ/zh-cn_image_0000002779567524.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/QT8-H_mHTquluUE5ncWwow/zh-cn_image_0000002793023616.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Tkq8tCJFQPuNig5PhbcORQ/zh-cn_image_0000002779407540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/2ssdKQPHSV-56zFUK_2MDw/zh-cn_image_0000002793023630.png)
   
  
  | 
@@ -78,9 +78,9 @@
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/3iMR5xwgS22n8IGDCVUviA/zh-cn_image_0000002808887185.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/sHmaAJqVT5yeh3LjXeXhTA/zh-cn_image_0000002792863642.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/MlSqG_1HQ--MDHRzbrJILw/zh-cn_image_0000002779567520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/scoaBvGKTTyL-s5PhRpPFg/zh-cn_image_0000002821743579.png)
   
  
  | 
@@ -93,21 +93,21 @@
  
 以文件级别为例，在工程目录中，选中文件，单击右键 > Run'测试文件名称'，执行测试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/UmpI-bqgSISLIrLQWr3ugA/zh-cn_image_0000002808887183.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/vNSfaWKIRWeq3gjBGw5ECA/zh-cn_image_0000002793023620.png)
  
 也可以通过如下方式，执行Local Test：
 
 - 在工具栏主菜单单击Run > Run'测试名称'。
 
-- 在DevEco Studio的右上角，选择一项测试任务的配置，然后单击右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/YeiK8UYVQFSlKxw2E1Je3g/zh-cn_image_0000002779407544.png)按钮，执行Local Test。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/iULtjNypTwWJlUG9WTdfHw/zh-cn_image_0000002779407546.png)
+- 在DevEco Studio的右上角，选择一项测试任务的配置，然后单击右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/dDlpLw-3Q0ictCudw8U9nw/zh-cn_image_0000002792863674.png)按钮，执行Local Test。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/vl5CVp0ASgK_iRWnWwdBJg/zh-cn_image_0000002821823563.png)
  
 
  
  
 执行完测试任务后，查看测试结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/dpmaJLv4TASht8PahDuOXA/zh-cn_image_0000002779567516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/pYWyP_N4THquXFiqfhW5Pg/zh-cn_image_0000002792863660.png)
  
  
 []()[]()
@@ -117,21 +117,21 @@
  
 以文件级别为例，在添加断点之后，在工程目录中，选中文件，单击右键 > Debug'测试文件名称'，以调试模式执行测试任务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/qFpHLFM8Tw64LE4xj4xOkQ/zh-cn_image_0000002779407536.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_9j9M222QliqrnbVIvnefA/zh-cn_image_0000002793023626.png)
  
 在断点命中时，下方将出现Debug窗口。开发者可在该窗口中进行断点管理与基础调试能力的可视化操作，在断点命中时可查看当前线程的变量和堆栈信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/EnozrLZvRgK2x9R6agvL_g/zh-cn_image_0000002779567522.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/gTRDff2TSEyi7Jf-tqNcUw/zh-cn_image_0000002821743553.png)
  
 
  
 断点命中时，在代码编辑器窗口单击右键，在弹出的菜单中将出现调试模式特有功能，如计算表达式、添加变量监视等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/U9_3gArzSKqxKLphxsUvWg/zh-cn_image_0000002808767101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/dzoyZk1NR2OyuzXvpxz4uQ/zh-cn_image_0000002821743581.png)
  
 在跳出所有断点后，测试结束，与运行模式相同，在测试窗口查看测试结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/R5lq04xbRNyRCCdPuy5NVQ/zh-cn_image_0000002808767099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/mJv9x7NNTsixx94qZNzoaw/zh-cn_image_0000002793023604.png)
  
  
 []()[]()
@@ -145,31 +145,31 @@
  
 
 - 方式一：在工程目录中，选中文件，单击右键 > Run '测试文件名称' with Coverage，以覆盖率统计模式执行测试任务。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/4NWFG6ZbTV2BHFYOnGcamA/zh-cn_image_0000002779407542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/5XRu8OmYRVqaUdtquYBReA/zh-cn_image_0000002821743585.png)
  
 
  
 
  
 
-- 方式二：在DevEco Studio的右上角，选择测试任务，然后单击右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ckrvyoceQJaYJAnApPms4w/zh-cn_image_0000002779567514.png)按钮，执行测试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/LM3tuaOxQmSaiJDVarFtJw/zh-cn_image_0000002808887187.png)
+- 方式二：在DevEco Studio的右上角，选择测试任务，然后单击右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/OKNwueIpR5OEcFY5gwTVSQ/zh-cn_image_0000002821823577.png)按钮，执行测试。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ongtMdGyRseyThsLXYizAw/zh-cn_image_0000002792863670.png)
  
 
  
 启动测试后，进行编译构建，底部将出现Cover窗口，构建结束后自动拉起Cover窗口，测试任务结束后，窗口中会打印测试报告的路径。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/9_h_D2jWR0q65MNq3JNmGQ/zh-cn_image_0000002808767095.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/wZdkoNJLQyeBJK3Pv5FY1w/zh-cn_image_0000002821823561.png)
  
 
  
 点击链接可打开报告，查看代码覆盖率详情，关于覆盖率的计算方式请参考[查看覆盖率报告](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ui-test#section10394362109)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/PCRwM8GOSYKM7wgMKVleQQ/zh-cn_image_0000002779407538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/js9NaY3uS02cLiSdZZXbRQ/zh-cn_image_0000002793023622.png)
  
 在Cover窗口中，单击rerun按钮可以按照之前的设置，重新执行覆盖率用例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/82LQSJCuScKmIyO0Eiq_fQ/zh-cn_image_0000002808887181.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/An3sTkpvTWeQ2WYFscZQsQ/zh-cn_image_0000002792863676.png)
  
  
 []()[]()
@@ -183,7 +183,7 @@
 - 在Run/Debug Configurations界面，单击+按钮，在弹出的下拉菜单中，单击Local Test。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/0ES7Ozz1SSaimakkObotyQ/zh-cn_image_0000002779567512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/3G314BQxQym_DCCXZUBsMQ/zh-cn_image_0000002821743547.png)
  
 
 
@@ -191,7 +191,7 @@
 - 根据实际情况，配置Local Test的运行参数。 然后单击OK，完成配置。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/4AwACpIjTK27QIqrN6yCpw/zh-cn_image_0000002779407534.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/asnOYRYQTwWOtcvErfCWuQ/zh-cn_image_0000002821823567.png)
  
 
 
@@ -216,7 +216,7 @@ hvigorw test -p module={moduleName} -p coverage={true | false} -p scope={suiteNa
 - patch：可选参数，指定代码补丁文件路径，用于统计增量代码覆盖率。仅支持绝对路径，后缀必须为.patch或.diff，可以通过git diff等命令生成。从26.0.0版本开始支持。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Lahf6ReBTI2H-I3s4CNLzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/keN5YhdaQW-Ygw4gP4-wEw/note_3.0-zh-cn.png) 
 
 
 - 多个module和scope之间用英文逗号隔开。

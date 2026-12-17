@@ -31,7 +31,7 @@ HarmonyOS应用程序包支持多模块开发，生成的应用程序包（.app�
  
 这样，启动元服务时，只需下载和安装首包，即可立即启动元服务，大大缩短元服务启动时间。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/si98gVphSYSgScw27FR2XA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/bHm3rzg7S_CI-rsZyRqSzw/note_3.0-zh-cn.png) 
  
 
 - 元服务仅支持单个Ability，分包模块类型需要使用shared （HSP）。元服务不支持feature类型模块。
@@ -45,7 +45,7 @@ HarmonyOS应用程序包支持多模块开发，生成的应用程序包（.app�
  
 图1 元服务架构设计示例图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/pcceg5RrTpq_3wFzYuaDyg/zh-cn_image_0000002797058306.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/hr_lY5xXTNekVRdOhhNbfw/zh-cn_image_0000002834468309.png)
  
 设计原则：
  
@@ -77,7 +77,7 @@ HarmonyOS应用程序包支持多模块开发，生成的应用程序包（.app�
   
 图2 元服务分包的工程目录结构图
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZNcSpQNlRSGxmPj8phB82w/zh-cn_image_0000002796898368.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/F92M_irDQ6ObajjgJAm4QA/zh-cn_image_0000002806148552.png)
   
 
 - 

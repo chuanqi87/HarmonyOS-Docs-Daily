@@ -1,16 +1,17 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/basic-services-kit-faq-0005)
 
 []()[]()  
-# 文件下载分享功能常见问题
+# 文件下载分享全流程常见问题
  
 
 Q：对于文件下载并分享给三方，是应用开发过程中常见的一类场景，那么，如何实现文件下载并打开分享功能呢？
  
 A：实现文件下载并打开分享功能可参考如下流程进行：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/FoG9SlLhSaWxGjWDc5WDSw/zh-cn_image_0000002801512925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/N7BzAQG9QC6H_Ny1MXwK8w/zh-cn_image_0000002837992861.png)
  
 各步骤实现样例参考如下：
+ 
 
 - 可根据业务需要自行确定文件的下载路径，以下是创建待下载文件沙箱保存路径样例：
 ```ts
@@ -133,7 +134,6 @@ downLoad2Share() {
  
 
  
- 
 完整代码如下：
  
 ```ts
@@ -198,10 +198,6 @@ downLoad2Share() {
   }
 ```
  
-实现效果：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/c-sZj3RHQE26zHZ2RzzqfA/zh-cn_image_0000002772439048.png)
- 
 Q：文件下载到沙箱失败，报错Invoke downloadFile failed，code is 13400003。
  
 A：在使用request.downloadFile()接口时，需要保证存储下载文件的父级路径必须存在。
@@ -247,3 +243,28 @@ A：request.downloadFile在开始下载时可能会先创建目标文件（或�
 Q：下载文件保存到沙箱后，调起分享另存为到本地目录，文件大小为0，如何解决？
  
 A：拼接文件沙箱路径时，若文件名前多了一个"/"（如dirPath + '/' + '/' + fileName），虽然在沙箱中可以正常读写，但分享时无法正常将文件保存或分享给其他应用，导致文件大小为0。应确保路径中文件名前只有一个"/"，正确写法为dirPath + '/' + fileName。
+ 
+Q：在使用request.downloadFile下载完成后保存图片和保存文件，保存的图片是空白图片。示例代码如下：
+ 
+```ts
+// 需要手动将url替换为真实服务器的HTTP协议地址
+ let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
+request.downloadFile(context, { url, description: '即将开始下载', filePath: savePath })
+  .then((data: request.DownloadTask) => {
+    let downloadTask: request.DownloadTask = data;
+    downloadTask.on("complete", async () => {
+      let file = fs.openSync(savePath, fs.OpenMode.READ_ONLY);
+      let arrayBuffer = new ArrayBuffer(4096);
+      let readLen = fs.readSync(file.fd, arrayBuffer);
+      let buf = buffer.from(arrayBuffer, 0, readLen);
+      this.saveImage(buf.buffer)
+      fs.closeSync(file);
+    })
+  })
+```
+ 
+A：示例代码中创建了ArrayBuffer使用了固定大小4096，推断是读取的图片过大导致显示空白。使用保存文件的大小初始化ArrayBuffer，比如：let arrayBuffer = new ArrayBuffer(fs.statSync(file.fd).size);
+ 
+在处理文件读取时，必须确保缓冲区大小能够容纳完整的文件内容，对于未知大小的文件，动态获取文件大小是更安全的做法。
+ 
+在保存文件时，建议添加错误处理机制，确保文件完整性。

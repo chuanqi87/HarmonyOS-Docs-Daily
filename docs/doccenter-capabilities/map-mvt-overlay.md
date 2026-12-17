@@ -11,7 +11,7 @@
      
 6.0.0(20)开始，支持矢量图层功能。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/_ZvaQnhQT9agmT4-qO5HYg/zh-cn_image_0000002821758073.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/e_f-Aj8tRvC299gtGuMhRA/zh-cn_image_0000002834386251.gif)
     
     
      []()[]()     

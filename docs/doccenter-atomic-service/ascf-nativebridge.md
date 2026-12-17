@@ -130,13 +130,13 @@ export default class EntryAbility extends AscfUIAbility {
 
 开发者在EntryAbility类中复写onNativeCalled或者onNativeCalledAsync接口，然后在js代码中调用has.callNative或者has.callNativeAsync，即可实现在JS代码中调用ArkTS系统能力的功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/rnAxW-w0R76wSxFjj8L08w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/FNATik7-R5mhLHoQI55j3w/caution_3.0-zh-cn.png) 
  
 当前接口仅允许在ArkTS侧实现对于底层接口的调用，不建议在ArkTS侧实现任何界面逻辑。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/8nOmmnpxTYqaWIo9eDEkyA/zh-cn_image_0000002797159572.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/A2_gYr0GSMeK3gqdIkrkyA/zh-cn_image_0000002807303224.png)
  
   
 []()[]()

@@ -25,7 +25,7 @@ ohpm-repo restart
 
 停止当前ohpm-repo服务，重新启动一个新的ohpm-repo服务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/E2U3uFhxThWFZbi54D8m3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/f7XEHyGuQ8mkq1ncxh8UmQ/note_3.0-zh-cn.png) 
 
 启动时将ohpm-repo服务的pid存放到<deploy_root>/runtime/.pid文件，其中<deploy_root>为[ohpm-repo私仓部署目录](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#section77641227123)。
  
@@ -43,4 +43,4 @@ ohpm-repo restart
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/m44dDI4jShCzwXaxx14h8g/zh-cn_image_0000002779405398.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/sc2w21UZRuSVUF1vqFH5KA/zh-cn_image_0000002821743583.png)

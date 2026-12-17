@@ -55,7 +55,7 @@
 
 在开始录制音频之前，获取系统的输入设备信息并展示；当设备发生变化时，同步更新设备列表。例如，当蓝牙耳机上线时，将蓝牙耳机添加到设备列表中；当蓝牙耳机下线时，将蓝牙耳机从设备列表中移除。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/wYS494-_Su6H-wItj45gng/zh-cn_image_0000002513603472.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/b8wLF534SEKL7C9O2pQZsA/zh-cn_image_0000002807108232.gif)
  
  
 []()[]()
@@ -222,7 +222,7 @@ watchPreferredInputDeviceChange() {
 
 音频流类型对输入设备的选择具有决定性影响，对于不同类型的音频流，系统会自动选择相应的输入设备。例如音频流类型是SOURCE_TYPE_MIC时，系统使用内置麦克风作为音频输入设备。如果默认的输入设备不符合使用需求，应用可以调用相关接口进行修改。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/LtB6Z2qBRN6rvQqaE_cIKw/zh-cn_image_0000002545043447.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/zGvo0tlfS6KNa2yDJzXS2Q/zh-cn_image_0000002835387987.gif)
  
  
 []()[]()
@@ -232,9 +232,9 @@ watchPreferredInputDeviceChange() {
  
 整体流程如图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/ZViJ2MK1R6WPkOJ3geuZ9w/zh-cn_image_0000002545123443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/evPwXIXNQwyq_TSbFo4j3A/zh-cn_image_0000002835547961.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/u_MxPvfZRQSAlEUKyVNgfA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/2dJsrB4vSAm7jzvR5bPcpw/note_3.0-zh-cn.png) 
 
 在语音通话场景下，由于输入设备跟随当前输出设备，因此使用AudioSessionManager的API无法切换输入设备。
  
@@ -335,7 +335,7 @@ getSelectedMediaInputDevice() {
 
 在PC设备上，通过系统提供的录音设备选择组件[AVInputCastPicker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avinputcastpicker#avinputcastpicker)切换音频输入设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/L2SJhT8pTdyHf7Qvr6RjxQ/zh-cn_image_0000002513443564.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/enb1jzfoQrmigLSOBT_uNg/zh-cn_image_0000002807108234.gif)
  
  
 []()[]()
@@ -379,7 +379,7 @@ AVInputCastPicker({
 
 当系统因音频输入设备上下线、用户主动切换设备、设备抢占或设备选择策略变更等导致音频流输入设备变更时，应用可以根据需要做出对应的处理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ApdL_K6eQQOBDQrOswbCEw/zh-cn_image_0000002513603474.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vZ0TKtdFQKmejcX0U3oHuA/zh-cn_image_0000002835547963.gif)
  
  
 []()[]()

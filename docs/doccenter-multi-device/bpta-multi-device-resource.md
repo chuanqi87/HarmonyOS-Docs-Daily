@@ -41,7 +41,7 @@
  
 base目录默认存在，而限定词目录需要开发者自行创建，其名称可以由一个或多个表征应用场景或设备特征的限定词组合而成。应用使用某资源时，系统会根据当前设备状态优先从相匹配的限定词目录中寻找该资源。只有当resources目录中没有与设备状态匹配的限定词目录，或者在限定词目录中找不到该资源时，才会去base目录中查找。rawfile是原始文件目录，它不会根据设备状态去匹配不同的资源，故不在本文的讨论范围内。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/KgkT0KI5QCKOfo-MM6vzpw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/9nA3OplATPG5xTxzZKUT_w/note_3.0-zh-cn.png) 
 
 
 - 
@@ -148,7 +148,7 @@ media
 
 在工程中，通过 "$r('app.type.name')" 的形式引用应用资源。app代表是应用模块内resources目录中定义的资源；type 代表资源类型（或资源的存放位置），可以取 color、float、string、plural和media，name代表资源命名，由开发者添加资源时确定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/IimusBMbSyS5Jc7CWsZyQg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/e4abA7wjTH6FmvGVdMZyIQ/note_3.0-zh-cn.png) 
 
 可以查看声明式范式的[资源访问](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/resource-categories-and-access#资源访问)，了解资源访问的更多细节。
  
@@ -216,7 +216,7 @@ my_image.png（月亮图标）
  
 在代码中通过 "$r('app.type.name')" 的形式使用应用资源，并分别在默认设备和平板上查看代码的运行效果，可以发现同一资源在不同设备上的取值不同。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/mUTOftadQe2tUWzXvyefwA/zh-cn_image_0000002321308262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/J1TW9nmRQtm2TcrYFo3csA/zh-cn_image_0000002806948062.png)
  
 ```typescript
 @Entry
@@ -247,7 +247,7 @@ struct ResourceQualifier {
  
 在开发过程中，分层参数的用法与资源限定词基本一致。开发者可以通过"$r('sys.type.resource_id')"的形式引用系统资源。sys代表是系统资源；type代表资源类型，值可以取color、float、string和media；resource_id代表资源id。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/FoAcO9U2QuOfV1uFnvlbJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/76DuP2jnQXm4ngKlt7SZ4g/note_3.0-zh-cn.png) 
 
 
 - 

@@ -4,6 +4,8 @@
 # 使用RSA密钥对签名验签(C/C++)
    
     
+从API版本20开始，支持RSA密钥对签名验签。
+    
 对应的算法规格请查看[签名验签算法规格：RSA](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-sign-sig-verify-overview#rsa)。
     
      []()[]()     
@@ -25,23 +27,23 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoSign_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，创建Sign实例，用于完成签名操作。
+调用[OH_CryptoSign_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，创建Sign实例，用于完成签名操作。
       
       
 -        
-调用[OH_CryptoSign_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_init)，使用私钥（OH_CryptoPrivKey）初始化Sign实例。
+调用[OH_CryptoSign_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_init)，使用私钥（OH_CryptoPrivKey）初始化Sign实例。
       
       
 -        
-调用[OH_CryptoSign_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH_CryptoSign_Final接口一次性传入。
+调用[OH_CryptoSign_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH_CryptoSign_Final接口一次性传入。
       
       
 -        
-调用[OH_CryptoSign_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_final)，获取签名后的数据。
+调用[OH_CryptoSign_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_final)，获取签名后的数据。
       
       
 -        
-调用[OH_CryptoSign_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_destroy)释放内存。
+调用[OH_CryptoSign_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_destroy)释放内存。
       
      
      
@@ -121,27 +123,27 @@ bool DoTestRsaSignature()
      
       
 -        
-调用[OH_CryptoVerify_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
+调用[OH_CryptoVerify_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
       
       
 -        
-调用[OH_CryptoVerify_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_init)，使用公钥（OH_CryptoPubKey）初始化Verify实例。
+调用[OH_CryptoVerify_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_init)，使用公钥（OH_CryptoPubKey）初始化Verify实例。
       
       
 -        
-调用[OH_CryptoVerify_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_update)，传入待验证的数据。
+调用[OH_CryptoVerify_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_update)，传入待验证的数据。
        
 当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH_CryptoVerify_Final接口一次性传入。
        
         
-- 当待验签的数据较短时，可以在init完成后直接调用[OH_CryptoVerify_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_final)。
+- 当待验签的数据较短时，可以在init完成后直接调用[OH_CryptoVerify_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_final)。
         
 - 当数据量较大时，可以多次调用update，即[分段验签](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-rsa-sign-sig-verify-ndk#使用rsa密钥对pkcs1模式分段签名验签)。
        
       
       
 -        
-调用[OH_CryptoVerify_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_final)，对数据进行验签。
+调用[OH_CryptoVerify_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_final)，对数据进行验签。
       
      
      
@@ -241,15 +243,15 @@ bool DoTestRsaVerify()
      
       
 -        
-调用[OH_CryptoVerify_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256|Recover'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
+调用[OH_CryptoVerify_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256|Recover'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
       
       
 -        
-调用[OH_CryptoVerify_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_init)，使用公钥（OH_CryptoPubKey）初始化Verify实例。
+调用[OH_CryptoVerify_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_init)，使用公钥（OH_CryptoPubKey）初始化Verify实例。
       
       
 -        
-调用[OH_CryptoVerify_Recover](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_recover)，对数据进行签名恢复。
+调用[OH_CryptoVerify_Recover()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_recover)，对数据进行签名恢复。
       
      
      
@@ -331,6 +333,9 @@ OH_Crypto_ErrCode DoTestRsaSignatureRecover()
     }
     Crypto_DataBlob rawSignData = {.data = nullptr, .len = 0};
     ret = OH_CryptoVerify_Recover(verify, (Crypto_DataBlob *)&signBlob, &rawSignData);
+    if (rawSignData.data != nullptr) {
+        OH_Crypto_FreeDataBlob(&rawSignData);
+    }
     CleanupRsaRecoverResources(keyCtx, keyPair, verify);
     return ret;
 }
@@ -344,23 +349,23 @@ OH_Crypto_ErrCode DoTestRsaSignatureRecover()
      
       
 -        
-调用[OH_CryptoSign_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，创建Sign实例，用于完成签名操作。
+调用[OH_CryptoSign_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，创建Sign实例，用于完成签名操作。
       
       
 -        
-调用[OH_CryptoSign_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_init)，使用私钥（OH_CryptoPrivKey）初始化Sign实例。
+调用[OH_CryptoSign_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_init)，使用私钥（OH_CryptoPrivKey）初始化Sign实例。
       
       
 -        
-调用[OH_CryptoSign_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH_CryptoSign_Final接口一次性传入。
+调用[OH_CryptoSign_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH_CryptoSign_Final接口一次性传入。
       
       
 -        
-调用[OH_CryptoSign_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_final)，获取签名后的数据。
+调用[OH_CryptoSign_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_final)，获取签名后的数据。
       
       
 -        
-调用[OH_CryptoSign_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_destroy)释放内存。
+调用[OH_CryptoSign_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_destroy)释放内存。
       
      
      
@@ -462,19 +467,19 @@ bool DoTestRsaSignatureSeg()
      
       
 -        
-调用[OH_CryptoVerify_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
+调用[OH_CryptoVerify_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
       
       
 -        
-调用[OH_CryptoVerify_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_init)，使用公钥（OH_CryptoPubKey）初始化Verify实例。
+调用[OH_CryptoVerify_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_init)，使用公钥（OH_CryptoPubKey）初始化Verify实例。
       
       
 -        
-调用[OH_CryptoVerify_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH_CryptoVerify_Final接口一次性传入。
+调用[OH_CryptoVerify_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH_CryptoVerify_Final接口一次性传入。
       
       
 -        
-调用[OH_CryptoVerify_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_final)，对数据进行验签。
+调用[OH_CryptoVerify_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_final)，对数据进行验签。
       
      
      
@@ -601,15 +606,15 @@ bool DoTestRsaSignatureVerifySeg()
 签名开发步骤
      
       
-- 调用[OH_CryptoSign_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_create)，指定字符串参数'RSA2048|PSS|SHA256|MGF1_SHA256'，创建非对称密钥类型为RSA2048、填充模式为PSS、摘要算法为SHA256、掩码算法为MGF1_SHA256的Sign实例，用于完成签名操作。
+- 调用[OH_CryptoSign_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_create)，指定字符串参数'RSA2048|PSS|SHA256|MGF1_SHA256'，创建非对称密钥类型为RSA2048、填充模式为PSS、摘要算法为SHA256、掩码算法为MGF1_SHA256的Sign实例，用于完成签名操作。
       
-- 调用[OH_CryptoSign_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_init)，使用私钥（OH_CryptoPrivKey）初始化Sign实例。
+- 调用[OH_CryptoSign_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_init)，使用私钥（OH_CryptoPrivKey）初始化Sign实例。
       
-- 调用[OH_CryptoSign_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH_CryptoSign_Final接口一次性传入。
+- 调用[OH_CryptoSign_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH_CryptoSign_Final接口一次性传入。
       
-- 调用[OH_CryptoSign_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_final)，获取签名后的数据。
+- 调用[OH_CryptoSign_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_final)，获取签名后的数据。
       
-- 调用[OH_CryptoSign_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_destroy)释放内存。
+- 调用[OH_CryptoSign_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptosign_destroy)释放内存。
      
      
 ```
@@ -688,19 +693,19 @@ bool DoTestRsaPssSignSeg()
      
       
 -        
-调用[OH_CryptoVerify_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_create)，指定字符串参数'RSA2048|PSS|SHA256|MGF1_SHA256'，创建非对称密钥类型为RSA2048、填充模式为PSS、摘要算法为SHA256、掩码算法为MGF1_SHA256的Verify实例，用于完成验签操作。
+调用[OH_CryptoVerify_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_create)，指定字符串参数'RSA2048|PSS|SHA256|MGF1_SHA256'，创建非对称密钥类型为RSA2048、填充模式为PSS、摘要算法为SHA256、掩码算法为MGF1_SHA256的Verify实例，用于完成验签操作。
       
       
 -        
-调用[OH_CryptoVerify_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_init)，使用公钥（OH_CryptoPubKey）初始化Verify实例。
+调用[OH_CryptoVerify_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_init)，使用公钥（OH_CryptoPubKey）初始化Verify实例。
       
       
 -        
-调用[OH_CryptoVerify_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH_CryptoVerify_Final接口一次性传入。
+调用[OH_CryptoVerify_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH_CryptoVerify_Final接口一次性传入。
       
       
 -        
-调用[OH_CryptoVerify_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_final)，对数据进行验签。
+调用[OH_CryptoVerify_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-signature-h#oh_cryptoverify_final)，对数据进行验签。
       
      
      

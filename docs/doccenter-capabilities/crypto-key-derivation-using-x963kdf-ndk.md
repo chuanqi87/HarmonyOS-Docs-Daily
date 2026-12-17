@@ -21,11 +21,11 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoKdfParams_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdfparams_create)，指定字符串参数'X963KDF'，创建密钥派生参数对象。
+调用[OH_CryptoKdfParams_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdfparams_create)，指定字符串参数'X963KDF'，创建密钥派生参数对象。
       
       
 -        
-调用[OH_CryptoKdfParams_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdfparams_setparam)，设置X963KDF所需的参数。示例如下：
+调用[OH_CryptoKdfParams_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdfparams_setparam)，设置X963KDF所需的参数。示例如下：
        
         
 - CRYPTO_KDF_KEY_DATABLOB：用于生成派生密钥的原始密钥材料。
@@ -35,11 +35,11 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
       
       
 -        
-调用[OH_CryptoKdf_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_create)，指定字符串参数'X963KDF|SHA256'，创建密钥派生函数对象。
+调用[OH_CryptoKdf_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_create)，指定字符串参数'X963KDF|SHA256'，创建密钥派生函数对象。
       
       
 -        
-调用[OH_CryptoKdf_Derive](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_derive)，指定目标密钥的字节长度，进行密钥派生。
+调用[OH_CryptoKdf_Derive()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_derive)，指定目标密钥的字节长度，进行密钥派生。
       
      
      
@@ -49,7 +49,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 #include <cstring>
 #include "file.h"
 
-OH_Crypto_ErrCode doTestX963Kdf()
+OH_Crypto_ErrCode DoTestX963Kdf()
 {
     // 创建X963KDF参数对象。
     OH_CryptoKdfParams *params = nullptr;

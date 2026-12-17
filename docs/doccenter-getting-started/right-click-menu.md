@@ -19,7 +19,7 @@
  
 在菜单配置文件中，开发者可以定义应用注册的右键菜单项及其响应行为，用于声明当前HAP的右键菜单配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bLO_H1cESDmoyhnMSOjq_A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/XbvUtcouTGugoDJV8c6WhQ/note_3.0-zh-cn.png) 
  
 仅支持在entry类型模块中配置。
   
@@ -190,9 +190,9 @@ resources/base/profile路径下的menu.json配置文件示例如下：
  
 响应行为
  
-应用进行右键菜单注册后，在文件管理器通过右键操作拉起菜单，该菜单中会有“更多”选项。单击“更多”选项后，会出现注册后的menuItem列表，单击任意一个选项后，文件管理器默认通过startAbility的方式拉起三方应用，除了指定三方应用的包名和Ability名之外，want中的parameter中，也会传入如下标签：
+应用进行右键菜单注册后，在文件管理器通过右键操作拉起菜单，该菜单中会有“更多”选项。单击“更多”选项后，会出现注册后的menuItem列表，单击任意一个选项后，文件管理器默认通过startAbility的方式拉起三方应用，除了指定三方应用的包名和Ability名之外，want中的parameters中，也会传入如下标签：
  
-表3 want中parameter标签说明
+表3 want中parameters标签说明
   
 
 
@@ -311,4 +311,4 @@ resources/base/profile路径下的menu.json配置文件示例如下：
  
 效果图如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/PCyrMpYxQNeHHuR3LLukog/zh-cn_image_0000002793036056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/yN13sUduSViR4bwfSslJHA/zh-cn_image_0000002834384153.png)

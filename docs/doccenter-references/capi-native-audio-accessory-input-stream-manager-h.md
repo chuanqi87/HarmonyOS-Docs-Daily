@@ -115,6 +115,10 @@ false：流打开失败。
   
  
  
+参考：
+ 
+[OH_AudioAccessoryInputStreamManager_RegisterStartCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-accessory-input-stream-manager-h#oh_audioaccessoryinputstreammanager_registerstartcallback)
+ 
   
 []()[]()
 #### [h2]OH_AudioAccessoryInputStream_StartCallback()
@@ -349,7 +353,7 @@ OH_AudioCommon_Result OH_AudioAccessoryInputStreamManager_RegisterStartCallback(
  
 注册输入流启动事件回调函数。应用需要通过音频配件输入流采集音频时，需注册此回调。如果未注册，音频系统将拒绝创建输入流并清理相关资源。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/w12MandsQZ-y6mg17-kb4A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/e8ptPkQsQ1yE4sfwaYTGAA/note_3.0-zh-cn.png) 
  
 
 - 此函数需在OH_AudioAccessory_OpenInputStreamCallback执行期间调用。
@@ -401,7 +405,7 @@ OH_AudioCommon_Result OH_AudioAccessoryInputStreamManager_RegisterStopCallback(O
  
 注册输入流停止事件回调函数。应用需要通过音频配件输入流采集音频时，需注册此回调。如果未注册，音频系统将拒绝创建输入流并清理相关资源。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/jMJM7OBkRn2Ile5aXfhR_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/fxqyUlA9TyylwXMuYDwrsg/note_3.0-zh-cn.png) 
  
 
 - 此函数需在OH_AudioAccessory_OpenInputStreamCallback执行期间调用。
@@ -453,7 +457,7 @@ OH_AudioCommon_Result OH_AudioAccessoryInputStreamManager_RegisterReleaseCallbac
  
 注册输入流释放事件回调函数。应用需要通过音频配件输入流采集音频时，需注册此回调。如果未注册，音频系统将拒绝创建输入流并清理相关资源。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/XyWkb9VOT5KdhXEbUlLeug/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/n_tz4kx3QIey1EXXPAUBxA/note_3.0-zh-cn.png) 
  
 
 - 此函数需在OH_AudioAccessory_OpenInputStreamCallback执行期间调用。
@@ -505,7 +509,7 @@ OH_AudioCommon_Result OH_AudioAccessoryInputStreamManager_RegisterLatencyCallbac
  
 注册输入流时延查询回调函数。应用需要通过音频配件输入流采集音频时，需注册此回调。如果未注册，音频系统将拒绝创建输入流并清理相关资源。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/osPxDaHbQsKQEb9zMn0HJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/VDfAJOkaQJG33h7TBrbnKw/note_3.0-zh-cn.png) 
  
 
 - 此函数需在OH_AudioAccessory_OpenInputStreamCallback执行期间调用。
@@ -557,7 +561,7 @@ OH_AudioCommon_Result OH_AudioAccessoryInputStreamManager_RegisterFramePositionC
  
 注册输入流帧位置查询回调函数，用于查询输入流当前采集位置。应用需要通过音频配件输入流采集音频时，需注册此回调。如果未注册，音频系统将拒绝创建输入流并清理相关资源。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/wEnznABGQkOg6MrXpKCo5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/EKI-sQlFRQeJR-WJ6KveCA/note_3.0-zh-cn.png) 
  
 
 - 此函数需在OH_AudioAccessory_OpenInputStreamCallback执行期间调用。
@@ -609,7 +613,7 @@ OH_AudioCommon_Result OH_AudioAccessoryInputStreamManager_Write(OH_AudioAccessor
  
 向音频配件输入流写入音频数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/pa7P332oRleLRJvVzs9edQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/-ECgG5inQXqhdQLStPuRxA/note_3.0-zh-cn.png) 
  
 
 - 调用此函数后，在某一帧音频数据写入成功或发生错误后返回。
@@ -679,7 +683,7 @@ OH_AudioCommon_Result OH_AudioAccessoryInputStreamManager_GetWritableSize(OH_Aud
  
 获取音频配件输入流缓冲区的可写大小。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/8m_hlYyfQRWu5Xk08ldBNA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/JlP2_nSaTLCcs6CX_xG74w/note_3.0-zh-cn.png) 
  
 
 - 调用方可使用此函数在调用OH_AudioAccessoryInputStreamManager_Write之前查询当前缓冲区可用空间。

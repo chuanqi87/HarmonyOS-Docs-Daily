@@ -14,7 +14,7 @@
 ```json
 {
   "app": {
-    "bundleName": "com.huawei.***.***.demo",
+    "bundleName": "com.huawei.***.***.demo"
   }
 }
 ```
@@ -27,7 +27,7 @@
 - 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，点击“应用管理”，选择目标应用，在“基础信息”页“OAuth 2.0客户端ID（凭据）”栏获取目标应用的Client ID。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/3_hJlqLaQ2ejEqQXRTOr8g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Jvt26XoOSomG0OpYk7ac_w/note_3.0-zh-cn.png) 
   
 
 - 
@@ -41,7 +41,7 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/4QTX63NHTh24tUXoiEWhNQ/zh-cn_image_0000002793038006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/WRACuPaDQ9GZdQiKZc2rYg/zh-cn_image_0000002805986434.png)
   
 
 - 
@@ -54,7 +54,7 @@
     "name": "***",
     "description": "***",
     "mainElement": "***",
-    "deviceTypes": [***],
+    "deviceTypes": ["***"],
     "metadata": [
       {
         "name": "client_id",

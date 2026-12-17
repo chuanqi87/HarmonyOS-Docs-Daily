@@ -10,7 +10,7 @@
 - [初识ArkTS语言](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-get-started)
  
  
-- [ArkTS语言介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/introduction-to-arkts)
+- [ArkTS语法](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide)
  
  
 - [ArkTS编程规范](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-coding-style-guide)

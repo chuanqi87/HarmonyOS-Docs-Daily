@@ -22,7 +22,7 @@ declare class DrawModifier {
 
   drawFront?(drawContext: DrawContext): void;
 
-  drawForeground?(drawContext: DrawContext): void;
+  drawForeground(drawContext: DrawContext): void;
 
   drawOverlay(drawContext: DrawContext): void;
 
@@ -32,11 +32,11 @@ declare class DrawModifier {
      
 DrawModifier可设置遮罩层前景（[drawOverlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#drawoverlay23)）、前景（[drawForeground](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#drawforeground20)）、内容前景（[drawFront](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#drawfront)）、内容（[drawContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#drawcontent)）和内容背景（[drawBehind](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#drawbehind)）的绘制方法，开发者需要重载这些方法，并通过[Canvas](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-drawing-customization-on-canvas)的接口进行自定义绘制。自定义绘制层级图如下所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/N2Q2N9wGSkeDWJtYE9mpEQ/zh-cn_image_0000002793036908.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/bh1WJXrXTkaOSjuLKwXv5Q/zh-cn_image_0000002806145250.png)
      
 DrawModifier还提供主动触发重绘的方法[invalidate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-draw-modifier#invalidate)，该接口开发者无需也无法重载，调用会触发所绑定组件的重绘。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/8ceQngMCRBCbTl7pnYEd8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/aRGUjc6lSEOzP2wkRAlDog/note_3.0-zh-cn.png)       
        
         
 -          
@@ -196,7 +196,7 @@ struct DrawModifierExample {
       end: 2
     });
     this.drawAnimator.onFrame = (value: number) => {
-      hilog.info(LOG_PRINT_DOMAIN, PREFIX, 'frame value = %{public}', value);
+      hilog.info(LOG_PRINT_DOMAIN, PREFIX, 'frame value = %{public}d', value);
       const tempModifier = self.modifier as MyFullDrawModifier | MyFrontDrawModifier;
       tempModifier.scaleX = Math.abs(value - 1);
       tempModifier.scaleY = Math.abs(value - 1);
@@ -269,7 +269,7 @@ struct DrawModifierExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/-W-7IgndTva5M-u5aPwtlw/zh-cn_image_0000002792876938.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/3C-GBsH1TK6eWyjf3u95yg/zh-cn_image_0000002834385007.gif)
     
     
      []()[]()     
@@ -336,7 +336,7 @@ struct DrawModifierExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OTcbCPpUTquMfekJoApF7Q/zh-cn_image_0000002821836841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/TpOEfARKSPGqZvh3nHwb2w/zh-cn_image_0000002805985314.png)
     
     
      []()[]()     
@@ -346,7 +346,7 @@ struct DrawModifierExample {
      
 通过[concatMatrix](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#concatmatrix12)可以调整自定义绘制画布的变换矩阵。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/qZ5lKfdCQZKMJB-QnLa8Xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/DVo0VcNwQ2OdGsKPVz9o0w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -446,7 +446,7 @@ class MyDrawModifier extends DrawModifier {
 @Component
 struct Index {
   myDrawModifier: MyDrawModifier = new MyDrawModifier();
-  myDrawModifier1: MyDrawModifier = new MyDrawModifier1();
+  myDrawModifier1: MyDrawModifier1 = new MyDrawModifier1();
 
   build() {
     Row() {
@@ -470,4 +470,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/2iFmB4x4QrKkKNU-HSA5Tw/zh-cn_image_0000002821756847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Ln8Es_xGQa-nJ1c0D1hClQ/zh-cn_image_0000002834465001.png)

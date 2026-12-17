@@ -60,7 +60,7 @@
  | [OH_Crypto_ErrCode OH_CryptoSymCipherParams_Create(OH_CryptoSymCipherParams **params)](#oh_cryptosymcipherparams_create)  | 
 创建对称密钥加解密参数。
  
- 注意：创建的资源必须通过[OH_CryptoSymCipherParams_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁。
+ 注意：创建的资源必须通过[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁。
   
  
  | [OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams *params, CryptoSymCipher_ParamsType paramsType, Crypto_DataBlob *value)](#oh_cryptosymcipherparams_setparam)  | 设置加解密参数。 
@@ -70,7 +70,7 @@
  | [OH_Crypto_ErrCode OH_CryptoSymCipher_Create(const char *algoName, OH_CryptoSymCipher **ctx)](#oh_cryptosymcipher_create)  | 
 根据给定的算法名称创建对称密钥加解密上下文。
  
- 注意：创建的资源必须通过[OH_CryptoSymCipher_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)销毁。
+ 注意：创建的资源必须通过[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)销毁。
   
  
  | [OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher *ctx, Crypto_CipherMode mod, OH_CryptoSymKey *key, OH_CryptoSymCipherParams *params)](#oh_cryptosymcipher_init)  | 使用给定的加解密模式、密钥和参数初始化加解密操作。 
@@ -78,13 +78,13 @@
  | [OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_DataBlob *in, Crypto_DataBlob *out)](#oh_cryptosymcipher_update)  | 
 更新加解密数据，输出已加密或已解密的数据。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
   
  
  | [OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataBlob *in, Crypto_DataBlob *out)](#oh_cryptosymcipher_final)  | 
 结束加解密操作，输出最终结果。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
   
  
  | [const char *OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher *ctx)](#oh_cryptosymcipher_getalgoname)  | 获取对称密钥加解密算法名称。 
@@ -139,7 +139,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipherParams_Create(OH_CryptoSymCipherParams **par
  
 创建对称密钥加解密参数。
  
-注意：创建的资源必须通过[OH_CryptoSymCipherParams_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁。
+注意：创建的资源必须通过[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁。
  
 起始版本： 12
  
@@ -175,7 +175,7 @@ CRYPTO_OPERTION_ERROR：加解密操作失败。
  
 参考：
  
-[OH_CryptoSymCipherParams_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_setparam) 设置加解密参数。
+[OH_CryptoSymCipherParams_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_setparam) 设置加解密参数。
  
   
 []()[]()
@@ -201,7 +201,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams *pa
  
  | [CryptoSymCipher_ParamsType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#cryptosymcipher_paramstype) paramsType  | [in] 设置的加解密参数类型。 
  
- | [Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob) *value  | [in] 参数值。本接口为浅拷贝，不会复制value中的数据。 调用者必须确保value指向的内存在[OH_CryptoSymCipher_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)调用完成前保持有效。不能为NULL。 
+ | [Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob) *value  | [in] 参数值。本接口为浅拷贝，不会复制value中的数据。 调用者必须确保value指向的内存在[OH_CryptoSymCipher_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)调用完成前保持有效。不能为NULL。 
   
  
  
@@ -261,7 +261,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Create(const char *algoName, OH_CryptoSymCi
  
 根据给定的算法名称创建对称密钥加解密上下文。
  
-注意：创建的资源必须通过[OH_CryptoSymCipher_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)销毁。
+注意：创建的资源必须通过[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)销毁。
  
 起始版本： 12
  
@@ -274,27 +274,27 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Create(const char *algoName, OH_CryptoSymCi
  | const char *algoName  | 
 [in] 对称加解密算法名称，不能为NULL。格式为"算法|模式|填充"，各部分以"|"分隔。算法包括：AES128、AES192、AES256、SM4_128、3DES192、DES64、ChaCha20、RC2、Blowfish、CAST。模式包括：ECB、CBC、CTR、OFB、CFB、CFB1、CFB8、CFB64、CFB128、GCM、CCM、XTS、Poly1305。填充包括：NoPadding、PKCS5、PKCS7。各算法支持情况如下：
  
-- 从API version 12开始支持AES系列：AES128、AES192、AES256算法，ECB、CBC、CTR、OFB、CFB、GCM、CCM模式，填充为NoPadding、PKCS7。 示例："AES128|GCM"、"AES256|CBC|PKCS7"。
+- 从API版本12开始支持AES系列：AES128、AES192、AES256算法，ECB、CBC、CTR、OFB、CFB、GCM、CCM模式，填充为NoPadding、PKCS7。 示例："AES128|GCM"、"AES256|CBC|PKCS7"。
  
-- 从API version 12开始支持3DES系列：3DES192算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。示例："3DES192|CBC|PKCS5"。
+- 从API版本12开始支持3DES系列：3DES192算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。示例："3DES192|CBC|PKCS5"。
  
-- 从API version 12开始支持SM4系列：SM4_128算法，ECB、CBC、CTR、OFB、CFB、CFB128、GCM模式，填充为NoPadding、PKCS7。示例："SM4_128|CBC|PKCS7"、"SM4_128|GCM|NoPadding"。
+- 从API版本12开始支持SM4系列：SM4_128算法，ECB、CBC、CTR、OFB、CFB、CFB128、GCM模式，填充为NoPadding、PKCS7。示例："SM4_128|CBC|PKCS7"、"SM4_128|GCM|NoPadding"。
  
-- 从API version 20开始支持DES系列：DES64算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。示例："DES64|CBC|PKCS5"。
+- 从API版本20开始支持DES系列：DES64算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。示例："DES64|CBC|PKCS5"。
  
-- 从API version 22开始支持AES128_WRAP、AES192_WRAP、AES256_WRAP算法。 示例："AES128_WRAP"、"AES192_WRAP"、"AES256_WRAP"。
+- 从API版本22开始支持AES128_WRAP、AES192_WRAP、AES256_WRAP算法。 示例："AES128_WRAP"、"AES192_WRAP"、"AES256_WRAP"。
  
-- 从API version 22开始支持"ChaCha20"、"ChaCha20|Poly1305"。 示例："ChaCha20|Poly1305"、"ChaCha20"。
+- 从API版本22开始支持"ChaCha20"、"ChaCha20|Poly1305"。 示例："ChaCha20|Poly1305"、"ChaCha20"。
  
-- 从API version 26.0.0开始支持AES算法，XTS模式。 示例："AES128|XTS"、"AES256|XTS"。注意不支持AES192。
+- 从API版本26.0.0开始支持AES算法，XTS模式。 示例："AES128|XTS"、"AES256|XTS"。注意不支持AES192。
  
-- 从API version 26.0.0开始支持RC2算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。 示例："RC2|CBC|PKCS5"。
+- 从API版本26.0.0开始支持RC2算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。 示例："RC2|CBC|PKCS5"。
  
-- 从API version 26.0.0开始支持"RC4"。 示例："RC4"。
+- 从API版本26.0.0开始支持"RC4"。 示例："RC4"。
  
-- 从API version 26.0.0开始支持Blowfish算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。示例："Blowfish|CBC|PKCS5"。
+- 从API版本26.0.0开始支持Blowfish算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。示例："Blowfish|CBC|PKCS5"。
  
-- 从API version 26.0.0开始支持CAST算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。 示例："CAST|CBC|PKCS5"。填充说明：
+- 从API版本26.0.0开始支持CAST算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。 示例："CAST|CBC|PKCS5"。填充说明：
  
 - ECB、CBC模式涉及填充：当明文长度不是算法分组大小的整数倍时，必须使用PKCS5或PKCS7填充；使用NoPadding时，输入数据长度必须是算法分组大小的整数倍（AES和SM4为16字节，DES、3DES、RC2、Blowfish和CAST为8字节）。
  
@@ -333,7 +333,7 @@ CRYPTO_OPERTION_ERROR：加解密操作失败。
  
 参考：
  
-[OH_CryptoSymCipher_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init) 使用给定的加解密模式、密钥和参数初始化加解密操作。
+[OH_CryptoSymCipher_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init) 使用给定的加解密模式、密钥和参数初始化加解密操作。
  
   
 []()[]()
@@ -389,9 +389,9 @@ CRYPTO_OPERTION_ERROR：加解密初始化失败。可能的原因：密钥长�
  
 参考：
  
-[OH_CryptoSymCipher_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update) 更新加解密数据，输出已加密或已解密的数据。
+[OH_CryptoSymCipher_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update) 更新加解密数据，输出已加密或已解密的数据。
  
-[OH_CryptoSymCipher_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final) 结束加解密操作，输出最终结果。
+[OH_CryptoSymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final) 结束加解密操作，输出最终结果。
  
   
 []()[]()
@@ -405,7 +405,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_Data
  
 更新加解密数据，输出已加密或已解密的数据。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
  
 起始版本： 12
  
@@ -447,7 +447,7 @@ CRYPTO_OPERTION_ERROR：加解密更新失败。
  
 参考：
  
-[OH_CryptoSymCipher_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final) 结束加解密操作，输出最终结果。
+[OH_CryptoSymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final) 结束加解密操作，输出最终结果。
  
   
 []()[]()
@@ -461,7 +461,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataB
  
 结束加解密操作，输出最终结果。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
  
 起始版本： 12
  
@@ -473,7 +473,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataB
   
  | [OH_CryptoSymCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptosymcipherapi-oh-cryptosymcipher) *ctx  | [in] 对称密钥加解密上下文。不能为NULL。 
  
- | [Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob) *in  | [in] 待加密或解密的数据。如果数据已通过[OH_CryptoSymCipher_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)接口更新了所有数据，此参数可以为NULL。 
+ | [Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob) *in  | [in] 待加密或解密的数据。如果数据已通过[OH_CryptoSymCipher_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)接口更新了所有数据，此参数可以为NULL。 
  
  | [Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob) *out  | [out] 指向用于存储最终结果的Crypto_DataBlob结构体的指针。不能为NULL。调用前需将out初始化为{0}，不要预分配out->data内存。 
   

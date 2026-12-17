@@ -23,7 +23,7 @@
 
 在File > Settings（macOS为DevEco Studio > Preferences/Settings） > Build,Execution,Deployment > Debugger > C++ Debugger设置界面，勾选Enable time travel debug开启C++反向调试开关。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/TxH90GpCTfKGV_1GZL9LbQ/zh-cn_image_0000002808886189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/yvrl30FPRqimPU95ZdKySg/zh-cn_image_0000002792862666.png)
  
  
 []()[]()
@@ -35,30 +35,30 @@
 - 开启反向调试开关后，在Debugger中会出现反向调试相关按钮。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/m8nDXZxzTgerbhwmaMKUfQ/zh-cn_image_0000002808766105.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/yogRpxswTuyGbEL1iyIZnw/zh-cn_image_0000002793022630.png)
  
-需要查看历史调试信息时，点击“Open Time Travel Debug”按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/2tTl3h9PTSOc8iHuJWOwjw/zh-cn_image_0000002808766109.png)进入反向调试模式，您可以在此模式下进行调试。
+需要查看历史调试信息时，点击“Open Time Travel Debug”按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/DxGYxWZ2TlS5LdkEf3xI4Q/zh-cn_image_0000002821742575.png)进入反向调试模式，您可以在此模式下进行调试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/QX_YucM9SzaSC3Uboe-VaQ/zh-cn_image_0000002779406548.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/-8xKiN8-TMWtvQN93bLHjg/zh-cn_image_0000002793022638.png)
  
 其中，操作按钮说明如下：
  
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/q4pym4izRvKNBZ7JaBGN7g/zh-cn_image_0000002779406552.png)：退出反向调试模式。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/gJ9_hdLjQ_mtMi1D4Q4vZQ/zh-cn_image_0000002821822577.png)：退出反向调试模式。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/qnislT_KQIywl_95lMaAjg/zh-cn_image_0000002808886193.png)：切换当前高亮行到下一个历史断点，并显示断点相关信息。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/N3d-OrJmQteAm-u7Yes87w/zh-cn_image_0000002821742577.png)：切换当前高亮行到下一个历史断点，并显示断点相关信息。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/WCjVSizASkSb9jB6jiEvBQ/zh-cn_image_0000002779566532.png)：切换当前高亮行到上一个历史断点，并显示断点相关信息。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/f1t9Y8NPRw2YkP_XBj3nmQ/zh-cn_image_0000002792862660.png)：切换当前高亮行到上一个历史断点，并显示断点相关信息。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/S7SgHAnsTCWtsT_9VEUpGQ/zh-cn_image_0000002808886185.png)：切换当前高亮行到下一个历史行，并显示历史行相关信息。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/f1d-bxfKRUi-1r5H3usw4A/zh-cn_image_0000002793022632.png)：切换当前高亮行到下一个历史行，并显示历史行相关信息。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/xDtJdDy-TLuJo3nm-88boA/zh-cn_image_0000002779566528.png)：切换当前高亮行到上一个历史行，并显示历史行相关信息。
-
- 
-
-
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/2yr2gSUvSoGH-09w0qOX5g/zh-cn_image_0000002792862670.png)：切换当前高亮行到上一个历史行，并显示历史行相关信息。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/qUqd1oflT1mLoD7TkpdGBw/note_3.0-zh-cn.png) 
+
+
+
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/m3t12v7jT1W2Ovn1A5Dnkw/note_3.0-zh-cn.png) 
 
 某些功能在反向调试模式下无法使用，此时会根据您的行为进行对应提示。

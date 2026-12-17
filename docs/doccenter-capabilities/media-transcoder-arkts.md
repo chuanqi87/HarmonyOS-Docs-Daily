@@ -7,7 +7,7 @@
  
  
  
-- [使用AVTranscoder实现音视频转码(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcodering)
+- [使用AVTranscoder实现音视频转码(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcoding)
  
  
 - [创建异步线程执行AVTranscoder视频转码(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avtranscoder-practice)

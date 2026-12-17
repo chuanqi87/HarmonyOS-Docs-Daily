@@ -147,7 +147,7 @@ flexBasis属性不是必需的，通过width或height也可以达到同样的效
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/3lg3Xb3aTOyvkxYjifUtKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zasIRTwPR3-KEuFvtWPjfQ/note_3.0-zh-cn.png) 
 
 
 - 
@@ -193,7 +193,7 @@ flexBasis属性不是必需的，通过width或height也可以达到同样的效
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/R8J0WdoVTNios4Lh1rrBaA/zh-cn_image_0000002768365066.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/WddKgoOGTzOMIX5zGpJYig/zh-cn_image_0000002807107500.gif)
  
 
  
@@ -256,7 +256,7 @@ struct FlexibleCapability1 {
  
 文字和开关的尺寸固定，仅有中间空白区域（Blank组件）随父容器尺寸变化而伸缩。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/-X9JsZi6Tkiym5tFcQTJLA/zh-cn_image_0000002768205236.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/MgyFTP-2TTe_23shB-hNXA/zh-cn_image_0000002835387243.gif)
  
 
  
@@ -318,7 +318,7 @@ struct FlexibleCapability2 {
  
 均分能力可以通过将[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)组件、[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)组件或[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)组件的justifyContent属性设置为FlexAlign.SpaceEvenly实现，即子元素在父容器主轴方向等间距布局，相邻元素之间的间距、第一个元素与行首的间距、最后一个元素到行尾的间距都完全一样。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/rke-9bzNSwWUmYOoIdlILw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ktOpjFWOTnaMJTMAEPv6YA/note_3.0-zh-cn.png) 
 
 
 - 
@@ -336,7 +336,7 @@ struct FlexibleCapability2 {
  
 父容器尺寸变化过程中，图标及文字的尺寸不变，图标间的间距及图标离左右边缘的距离同时均等改变。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/1ConHSaQRUWgxAsY6n2opg/zh-cn_image_0000002797525223.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/BeD79HtfRzCBvdM-gEDPRA/zh-cn_image_0000002835547211.gif)
  
 
  
@@ -442,7 +442,7 @@ struct EquipartitionCapability {
  
 layoutWeight存在使用限制，所以实际使用过程中大多通过将子组件宽高设置为父组件的百分比来实现占比能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/qObPhTGmRkC-CD_PBuqGZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/JnboeCeEQFKmVQM8GAT8JQ/note_3.0-zh-cn.png) 
 
 
 - 
@@ -466,7 +466,7 @@ layoutWeight存在使用限制，所以实际使用过程中大多通过将子�
  
 将三个按钮的.layoutWeight(1)分别替换为.width('33%')、.width('34%')、.width('33%')，也可以实现与当前同样的显示效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/CAgBrVKQR_y6hjfBTH3qyA/zh-cn_image_0000002797525315.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/HBrb5IwERiiQdHIlUZ2TRA/zh-cn_image_0000002835547213.gif)
  
 
  
@@ -547,7 +547,7 @@ struct ProportionCapability {
  
 可以访问[布局约束](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints)，了解aspectRatio属性的详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/bb_AWPjtTRWH55KrapNs1g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/g4Hz68GXQlK_do-L-NqJZQ/note_3.0-zh-cn.png) 
 
 类Web开发范式同样提供了[固定比例](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-common-atomic-layout#固定比例)，用于固定组件的宽高比。
  
@@ -557,7 +557,7 @@ struct ProportionCapability {
  
 为方便查看效果，示例中特意给Column组件加了边框。可以看到Column组件随着其Flex父组件尺寸变化而缩放的过程中，始终保持预设的宽高比，其中的图片也始终正常显示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/6erUmQkKSpeF-vM5XF-Xnw/zh-cn_image_0000002768205538.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/t7ac11CwTEywlpdafzLwig/zh-cn_image_0000002807107506.gif)
  
 
  
@@ -649,7 +649,7 @@ struct ScaleCapability {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/lwnvouXJSQi3aJnWBN2TJg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/UlNoayJzS4m364iJwOjuEA/note_3.0-zh-cn.png) 
 
 
 - 
@@ -673,7 +673,7 @@ List、Row或Column组件中子节点在页面显示时就已全部完成布局�
  
 分别通过List组件实现及通过Scroll组件配合Row组件实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Yd_EQwW6Shqh60y3KNIV-A/zh-cn_image_0000002797525681.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/58QcOMZTQl-jXHreV_xurQ/zh-cn_image_0000002835547209.gif)
  
 
  
@@ -818,7 +818,7 @@ struct ExtensionCapability1 {
  
 可以访问[布局约束](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints)，了解displayPriority属性的详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/ONn-bX3VTICPzsJV8H7zJg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/9txFztlDQRavGX1a90bpnQ/note_3.0-zh-cn.png) 
 
 类Web开发范式同样支持[隐藏能力](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-common-atomic-layout#隐藏能力)，用于设置布局优先级。
  
@@ -828,7 +828,7 @@ struct ExtensionCapability1 {
  
 父容器尺寸发生变化时，其子元素按照预设的优先级显示或隐藏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/PITvOQ_URr-3w5m-XyVTuw/zh-cn_image_0000002768365876.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/AGhCp0mPTSW4AyHz7yTSKQ/zh-cn_image_0000002806947586.gif)
  
 
  
@@ -930,7 +930,7 @@ struct HiddenCapability {
  
 可以访问[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)组件，了解Flex组件的详细用法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/4wyvJGeARFC7heTMbVpr3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/2C1jtel7RTmZw4xj3TGoQw/note_3.0-zh-cn.png) 
 
 类Web开发范式通过将[div](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-container-div)组件的flex-wrap样式设置为wrap来使用折行能力。
  
@@ -940,7 +940,7 @@ struct HiddenCapability {
  
 父容器中的图片尺寸固定，当父容器尺寸发生变化，其中的内容做自适应换行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Rqw_zSSORfmtjWhgvavqgQ/zh-cn_image_0000002797528317.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/fnlultjVSCuZob3JvefHjA/zh-cn_image_0000002806947588.gif)
  
 
  

@@ -9,7 +9,7 @@
 
 场景动效类型互动卡片（本文后续简称为互动卡片），是一种支持动态动画和实时交互的卡片形态，区别于动态卡片，互动卡片能够在用户触发时展示流畅的帧动画、3D变换效果，并支持陀螺仪等传感器交互，还能将动效渲染区域扩展到卡片自身边界之外，营造“破框”效果。互动卡片包含非激活态和激活态两种状态：非激活态下，卡片与普通卡片行为一致，由FormExtensionAbility管理；激活态下，由LiveFormExtensionAbility加载动态UI页面展示动画和交互内容。详细信息请参考[场景动效类型互动卡片开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-sceneanimation-development)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/e05cttPMSPuT-CKIMWPI7g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/owGSIow-SguDcTitH0VzSQ/note_3.0-zh-cn.png) 
 
 互动卡片包含趣味交互类型互动卡片和场景动效类型互动卡片两种类型，本文仅介绍场景动效类型互动卡片。
  
@@ -85,7 +85,7 @@ Canvas自绘制、点击交互
  
 效果预览
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/l5IqEuVcRZ6wlS2I-N6gEw/zh-cn_image_0000002623694219.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/r5QMOJp0RduPAwSqBmq-rg/zh-cn_image_0000002806948288.gif)
  
  
 []()[]()
@@ -105,7 +105,7 @@ Canvas自绘制、点击交互
  
 效果预览
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/EJjs62u_TESIPtcRKTO9Rg/zh-cn_image_0000002623534345.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/00xTx0RkSSySQBIULnpyEw/zh-cn_image_0000002835547919.gif)
  
  
 []()[]()
@@ -131,11 +131,11 @@ Canvas自绘制、点击交互
  
 
 - 开始运动
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/ZC-_rG5fSR-hwoZfM78lkw/zh-cn_image_0000002593094810.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Ec6dMio2SriEbrapoF6cGg/zh-cn_image_0000002835387935.gif)
  
 
 - 结束运动
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/mflGRbQfSSySLhXxA46Wfg/zh-cn_image_0000002593254736.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/DwwmT6XBQ7mGsYvfeXz50A/zh-cn_image_0000002835547921.gif)
  
 
  
@@ -163,11 +163,11 @@ Canvas自绘制、点击交互
  
 
 - 播放：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/zvyoBe3yRbmYcdSreWE_zA/zh-cn_image_0000002623694221.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ms8zJvGfQ4WGJrXD3wljww/zh-cn_image_0000002807108188.gif)
  
 
 - 切歌：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/qNAhHIbMTk6r5ucXQv7Rqw/zh-cn_image_0000002623534347.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/E8slOpDIS7uQ8M0Ceie6UA/zh-cn_image_0000002807108194.gif)
  
 
  
@@ -286,7 +286,7 @@ FormExtensionAbility中主动拉起激活互动卡片
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/9-kgEZ2XQpSSd5QIYMbDiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-SPIDdF2SmWnhckqLOibIg/note_3.0-zh-cn.png) 
 
 摇一摇激活互动卡片能力仅在HarmonyOS 7.0及以上版本触发。
  
@@ -402,7 +402,7 @@ FormExtensionAbility中主动拉起激活互动卡片
 
 以快递卡片为例，演示完整的互动卡片开发流程。快递卡片需要实现点击触发出框动画、陀螺仪交互驱动憨憨移动、摇一摇激活等功能。效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/XMO41df1TsO24y8E08FjbA/zh-cn_image_0000002593094812.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/hjcphxMZSMycIZg9_LTmcA/zh-cn_image_0000002807108190.gif)
  
  
 []()[]()

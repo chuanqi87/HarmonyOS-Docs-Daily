@@ -11,7 +11,7 @@
 
 设备自然方向指设备默认的使用方向，以手机为例，如图所示，手机的自然方向为竖屏且充电口向下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Ndxsx_jOQq6hbcbG1tQRJQ/zh-cn_image_0000002821757541.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/QmeBZaK9R_Gp_xAuDAk_uA/zh-cn_image_0000002806145956.png)
  
   
 []()[]()
@@ -19,7 +19,7 @@
 
 屏幕显示方向指当前用户视角下，设备正确的显示方向。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mwPsly9NRkerow0rTrPxWQ/zh-cn_image_0000002793037604.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/LyALxP56QwSMyirn9Hnlzg/zh-cn_image_0000002834385715.png)
  
   
 []()[]()
@@ -29,7 +29,7 @@
  
 如图所示，图示夹角即为屏幕旋转角度，可通过[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性)获取。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/khJC_Sk6QI2N30s4u3_czQ/zh-cn_image_0000002792877634.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/WOxlyik8SVKGCqikV8sa0Q/zh-cn_image_0000002805986026.png)
  
   
 []()[]()
@@ -41,17 +41,17 @@
  
 此时图像需要顺时针旋转90度，才能与设备自然方向保持一致，所以后置相机的镜头角度为90度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/YeZYLCCJR3SG6ojWDcHEnA/zh-cn_image_0000002821837541.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/I-v6AvbRSwilvqCLfFK7KQ/zh-cn_image_0000002834465709.png)
  
 而手机前置镜头，是朝向使用者的，当手机在竖屏方向使用前置相机镜头拍摄时，出图方向与后置出图方向互为镜像，如下图所示，前置相机的镜头角度为270度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/E8wJpmxBQyqOfcq8VNPxTg/zh-cn_image_0000002821757543.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/uU0iwb69SvekTbc94hOlWg/zh-cn_image_0000002806145958.png)
  
   
 []()[]()
 #### 预览旋转角度
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ZoCtcbmIRSeP5n2Sp7rzDA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/O7Fhbf0dSoGSFUHUTUQb-Q/note_3.0-zh-cn.png) 
  
 开发者可参考以下章节，了解框架实现的机制，在实际开发过程中，推荐通过接口[获取预览旋转角度](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-rotation-angle-adaptation#预览)。
   
@@ -81,7 +81,7 @@
 - 屏幕旋转角度= 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 0
  
 - 图像预览旋转角度 = 90°+0° = 90°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/etfUQpf1R_ajqzPTbGgm1g/zh-cn_image_0000002793037606.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/xNXRo24MTPuNoD6egMGhxA/zh-cn_image_0000002834385717.png) 
  
  | 
 设备条件：
@@ -97,7 +97,7 @@
 - 屏幕旋转角度 = 90°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 1
  
 - 图像预览旋转角度 = 90°+90° = 180°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/vPwxu3cGRuaxW2FHgJjGWQ/zh-cn_image_0000002792877636.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/j7djSZA7QTSlcZDrxU0QkA/zh-cn_image_0000002805986028.png) 
  
  | 
 设备条件：
@@ -113,7 +113,7 @@
 - 屏幕旋转角度 = 180°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 2
  
 - 图像预览旋转角度 = 90°+180° = 270°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/-QFi6jfgSzenCpFAbo2ZQg/zh-cn_image_0000002821837543.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/0oKTZnaxRq6LIWKzk4F38w/zh-cn_image_0000002834465711.png) 
  
  | 
 设备条件：
@@ -129,7 +129,7 @@
 - 屏幕旋转角度 = 270°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 3
  
 - 图像预览旋转角度 = 90°+270° = 0°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LUKNVbEMQ8ingweS2H_s4g/zh-cn_image_0000002821757545.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/LOYZTefeSAmOTTXhnyP_8w/zh-cn_image_0000002806145960.png) 
  
  | 
 设备条件：
@@ -147,7 +147,7 @@
 - 屏幕旋转角度= 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 0
  
 - 图像预览旋转角度 = 270°+0° = 270°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/ZJSYUxKrTfWRWSXsyauZkA/zh-cn_image_0000002793037608.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/KIh5Fqn9RcCtlySm1bxdww/zh-cn_image_0000002834385721.png) 
  
  | 
 设备条件：
@@ -165,7 +165,7 @@
 - 屏幕旋转角度 = 90°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 1
  
 - 图像预览旋转角度 = 270°+90° =0°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/6GKeclBNT2CZF6TZTwR1mA/zh-cn_image_0000002792877638.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/lBE3Q1FESMG5Dy7iZFI0Bg/zh-cn_image_0000002805986030.png) 
  
  | 
 设备条件：
@@ -183,7 +183,7 @@
 - 屏幕旋转角度 = 180°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 2
  
 - 图像预览旋转角度 = 270°+180° = 90°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/gey_w_aNQ8qYoVSe21fXGQ/zh-cn_image_0000002821837545.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/aC-DrrnCSX29IPSphNGkUQ/zh-cn_image_0000002834465713.png) 
  
  | 
 设备条件：
@@ -201,7 +201,7 @@
 - 屏幕旋转角度 = 270°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 3
  
 - 图像预览旋转角度 = 270°+270° = 180°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/0fJbDOj_RdmYMj88-4lR3g/zh-cn_image_0000002821757547.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ENaJIGnRTLiznMEaOEX9lQ/zh-cn_image_0000002806145962.png) 
   
  
  
@@ -245,7 +245,7 @@
 - 屏幕旋转角度= 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 0
  
 - 图像预览旋转角度 = 270°+0° = 270°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Vflevl0YQbenEsuKlpwDVA/zh-cn_image_0000002793037610.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/BASrYh36QsiYmgvrSx5Lpw/zh-cn_image_0000002834385723.png) 
  
  | 
 设备条件：
@@ -263,7 +263,7 @@
 - 屏幕旋转角度 = 90°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 1
  
 - 图像预览旋转角度 = 270°+90° = 0°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/S322a97iSaCUBg_v3Irksg/zh-cn_image_0000002792877640.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/2ime0vgBQwqCD8YjbvyVbA/zh-cn_image_0000002805986032.png) 
   
  
  
@@ -301,7 +301,7 @@
 - 设备旋转角度 = 90°
  
 - 图像预览旋转角度 = 90°+90° = 180°
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/0eNDfQWbTMmWpUILIgKDXw/zh-cn_image_0000002821837547.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/VgitoUE-QYKHG5qyRpl_4g/zh-cn_image_0000002834465715.png) 
   
  
  

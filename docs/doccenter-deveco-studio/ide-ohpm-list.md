@@ -14,7 +14,7 @@ ohpm list [options] [[<@group>/]<pkg>[@<version>]]
 alias: ls
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/XShBs6aQSXmjmuzHqwxn8A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MavH96jRTOCqXaLaDS2ZkA/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -54,7 +54,7 @@ alias: ls
  
 由于DevEco Studio控制台默认最多输出5000行，对于大工程建议通过 ohpm list -d <number> > fileName.txt 命令，将内容输出到指定文件中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/daq-T8lwSaWrMk1a2HqdbA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/JHQ4ItKhSZufMcZUlG6Gww/note_3.0-zh-cn.png) 
 
 若输出出现乱码问题，请执行 powershell -Command "(Get-Content 'fileName.txt') -replace ([char]27 + '\[[0-9;]*m'), ''" > result.txt，将内容输出到result.txt文件中。
  
@@ -105,7 +105,7 @@ alias: ls
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
 - 别名：r
 
@@ -131,7 +131,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.0.2.636版本开始，可以在 list 命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -143,7 +143,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该命令仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -164,7 +164,7 @@ ohpm list
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ywM1NEj3REi93ecw07k_vg/zh-cn_image_0000002779407528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/swH580vgRF20GcItu-8xAw/zh-cn_image_0000002793023886.png)
  
 
 - 
@@ -178,7 +178,7 @@ ohpm list universalify
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/j5U7ePy8RjyXxpjdoooHnw/zh-cn_image_0000002808767083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/N8-VddDOQTSUoBGcjcxgag/zh-cn_image_0000002792863930.png)
  
 
 - 查看当前项目所有module安装的所有三方库及依赖关系。

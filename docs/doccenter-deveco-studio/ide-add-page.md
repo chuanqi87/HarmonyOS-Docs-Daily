@@ -25,9 +25,9 @@
 - Iap Page：IAP Kit场景化模板，支持快速创建应用内支付购买虚拟数字商品相关代码。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/iNYU_wWaRBGKTJUNeRdk3w/zh-cn_image_0000002779407176.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/HhlUrmh2Tl6zZ83-1i34aA/zh-cn_image_0000002821823451.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/XvJZwtyXSSaenkNyGMV4Jg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/iWJJK2vPSJWmwsi3sDbJwQ/note_3.0-zh-cn.png) 
 
 API 10工程中仅支持创建Page，展示基础的Hello World功能；如需使用场景化Page模板，请将工程切换为API 11及以上后进行开发。
  
@@ -39,4 +39,4 @@ API 10工程中仅支持创建Page，展示基础的Hello World功能；如需�
 - 输入Page name（由大小写字母、数字和下划线组成），单击Finish完成添加。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/YpPIi49CTYWHoJdVrpkEZA/zh-cn_image_0000002808766737.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/fhGFbyUxTHG_75KoGopq7Q/zh-cn_image_0000002792863536.png)

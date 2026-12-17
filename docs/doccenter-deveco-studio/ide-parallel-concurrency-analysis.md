@@ -20,7 +20,7 @@ Concurrency模板支持的泳道包括：FFRT、TaskPool、Async NAPI、Async Ar
 - Process泳道的介绍请参考[CPU活动分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-cpu)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/3Nh04UbDRmKXC7Kz4brB7w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/PZALuJU-R9mfXnuM7FzLHQ/note_3.0-zh-cn.png) 
 
 任务分析前，需创建Concurrency分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)，或在[会话区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-session)选择Open File，导入历史数据。
  
@@ -33,7 +33,7 @@ Concurrency模板支持的泳道包括：FFRT、TaskPool、Async NAPI、Async Ar
 - 选择展开某个泳道，可以用options下拉框筛选不同进程。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/7EkWnGFYQtS8BngE4VpT9w/zh-cn_image_0000002779567228.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/czD0yrK_RamijJ-enkoiHg/zh-cn_image_0000002821823699.png)
  
 
 
@@ -43,7 +43,7 @@ Concurrency模板支持的泳道包括：FFRT、TaskPool、Async NAPI、Async Ar
 - 点击Task Name的跳转按钮可跳转到对应的Task泳道。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/NED9yhFnQ-6P9dJI3cAhBA/zh-cn_image_0000002808886897.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/W9EnO_gITCGb5gAFJSE-Ww/zh-cn_image_0000002793023746.png)
  
 
 
@@ -57,7 +57,7 @@ Concurrency模板支持的泳道包括：FFRT、TaskPool、Async NAPI、Async Ar
 - 选择展开某个泳道，可以用options下拉框筛选不同进程。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/hWXE_HV_Taq3NwGScuwIPw/zh-cn_image_0000002808886891.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/NI_aNqgCREavmfLhRO35pw/zh-cn_image_0000002793023742.png)
  
 
 
@@ -67,7 +67,7 @@ Concurrency模板支持的泳道包括：FFRT、TaskPool、Async NAPI、Async Ar
 - 点击Task Name的跳转按钮可跳转到对应线程的泳道，可查看在该Task执行时间范围内，trace文件的打点信息，反映的是线程该时段内的函数执行情况。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/GwKaDM8GRvqSlL1S2MQcvA/zh-cn_image_0000002808766813.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Pj2gQAAYSzuzB3Lx7Sussg/zh-cn_image_0000002821743687.png)
  
 
 
@@ -75,7 +75,7 @@ Concurrency模板支持的泳道包括：FFRT、TaskPool、Async NAPI、Async Ar
 - 展开Async ArkTS泳道，可单独查看ArkTS异步调用任务详情。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qTxPvkG9RvqTlt7sY95xKQ/zh-cn_image_0000002779567234.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Rhm6sT9kS56v40sklZcVyQ/zh-cn_image_0000002793023748.png)
  
 
 
@@ -83,7 +83,7 @@ Concurrency模板支持的泳道包括：FFRT、TaskPool、Async NAPI、Async Ar
 - 展开Async NAPI泳道，单独查看NAPI异步调用任务详情。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/0z8E2ALsS6iwxwcQfqJ6Iw/zh-cn_image_0000002779407252.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/DkdNNlrlRnuKPyUlExW6Zw/zh-cn_image_0000002821823697.png)
  
 
 
@@ -95,4 +95,4 @@ Concurrency模板支持的泳道包括：FFRT、TaskPool、Async NAPI、Async Ar
 
 点击Task子泳道的某个执行节点，Details详情区里会出现task在该状态下的详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/tXAJb9e1Rdiz5CK9t1RHNw/zh-cn_image_0000002808766811.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/TvXpDSdGTOmSG42oeeS-cA/zh-cn_image_0000002821823695.png)

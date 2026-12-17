@@ -21,15 +21,15 @@
 - 
 进入项目设置 > 开放能力管理页面，点击运动健康服务对应的管理。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/3hPSaxG8Q6G-y4rIMcPT1w/zh-cn_image_0000002792878020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/7ztc74SSTQSsXKJG9XvbSA/zh-cn_image_0000002834466099.png)
   
 
 - 
 单击“申请验证”按钮，选择验证的权限，提交审核材料由专家组进行评审，审批周期约为15个工作日，请耐心等待。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Oq5A9ZPTTqSAHoUyHyQJxQ/zh-cn_image_0000002821837933.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/B-2_w0SdTU-7z_qE9LYTDw/zh-cn_image_0000002806146354.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/m5-eruImTfGKbxr2qWoZhQ/zh-cn_image_0000002821757935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/kKMYQAifRvKgvIQVLmvIFA/zh-cn_image_0000002834386113.png)
   
 审核结果会出现以下两种类型，将以短信和邮件的形式通知您。
   
@@ -39,7 +39,7 @@
 - “验证驳回”，我们会以邮件的形式告知驳回原因（也可在开发者联盟中运动健康服务卡片上查看您应用的状态信息），请在我们的指引下调整并再次提交“申请验证”。重新提交的审核周期约为15个工作日，如有其他疑问，请通过[智能客服](https://developer.huawei.com/consumer/cn/customerService/#/bot-dev-top/faq-top/faq-talk-top)反馈。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/2APeGo9CQXS6GDkCGNrucQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/E0eX6AwhSymguhdqI6DZRA/note_3.0-zh-cn.png) 
  
 申请验证审核通过后，您申请的权限将于24小时后生效。
   
@@ -53,7 +53,7 @@
 
 以下为申请验证被驳回的高频问题，请您在申请前阅读以下内容，避免在您的申请材料中出现下述问题影响您审核通过的进度。若您已提交申请并被驳回，也可参考以下解决方案修改申请材料并重新提交。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/lo3JzKDQTaa0Tay7vzOxqQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/syFCdviPS12r5oJUrNm28g/note_3.0-zh-cn.png) 
  
 
 - 
@@ -279,4 +279,4 @@
   
 方式一：在手机设置 > 华为账号 > 账号安全 > 使用华为账号的应用选取您想要取消授权的应用，进行取消授权。
   
-方式二：在华为运动健康App > 我的 > 隐私管理 > 运动健康数据管理 > 数据分享与授权选取您想要取消授权的应用，进行取消授权。
+方式二：在华为运动健康App > 我的 > 设置 > 运动健康数据管理 > 数据分享与授权选取您想要取消授权的应用，进行取消授权。

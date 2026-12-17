@@ -6,7 +6,7 @@
     
 承载绘制内容与绘制状态的载体。Canvas提供矩形、圆形、椭圆、弧线、路径、文字、图片等多种图形的绘制能力，支持通过画笔和画刷设置绘制样式，支持画布裁剪、矩阵变换、画布状态保存与恢复等功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/RwfwKe4GTnif14uUJZgv8Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/M_rnke9YStyD7fdi1dZ4cQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -20,13 +20,11 @@
 -         
 本模块为单线程模型策略，需要调用方自行管理线程安全和上下文状态的切换。
        
-      
-     
-    
-    
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/lqas8t7VT8SOmRvhLiB-Ag/note_3.0-zh-cn.png)      
-      
+       
+-         
 画布自带一个默认画刷，该画刷为黑色，具备抗锯齿，不具备其他任何样式效果。当画布中没有主动设置画刷和画笔时，该默认画刷生效。
+       
+      
      
     
     
@@ -925,13 +923,13 @@ drawColor(alpha: number, red: number, green: number, blue: number, blendMode?: B
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | alpha          | number          | 是          | ARGB格式颜色的透明度通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。        
+          | alpha          | number          | 是          | ARGB格式颜色的透明度通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。        
         
-          | red          | number          | 是          | ARGB格式颜色的红色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。        
+          | red          | number          | 是          | ARGB格式颜色的红色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。        
         
-          | green          | number          | 是          | ARGB格式颜色的绿色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。        
+          | green          | number          | 是          | ARGB格式颜色的绿色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。        
         
-          | blue          | number          | 是          | ARGB格式颜色的蓝色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。        
+          | blue          | number          | 是          | ARGB格式颜色的蓝色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。        
         
           | blendMode          | [BlendMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-e#blendmode)          | 否          | 颜色混合模式，用于指定绘制颜色与画布已有内容的混合方式。当需要自定义颜色叠加效果时传入此参数，不传入时默认模式为SRC_OVER。        
              
@@ -1677,7 +1675,7 @@ drawTextBlob(blob: TextBlob, x: number, y: number): void
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/rM4hrt5SRc2ltObgWMhM_w/zh-cn_image_0000002821839799.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/0LvRHUR5RB-du4KpoYNYIA/zh-cn_image_0000002834388245.png)
      
 错误码：
      
@@ -1832,7 +1830,7 @@ drawSingleCharacter(text: string, font: Font, x: number, y: number): void
              
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/FINBuYlFQEmaHOYzprZTKA/zh-cn_image_0000002821839799.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/uxUDLFmKTIaeOdF992Ey-w/zh-cn_image_0000002834388245.png)
      
 错误码：
      
@@ -1991,7 +1989,7 @@ attachPen(pen: Pen): void
      
 绑定画笔到画布上，在画布上进行绘制时，将使用画笔的样式去绘制图形形状的轮廓。调用本方法后，画笔将持续生效于后续所有绘制操作，直至调用[detachPen](#detachpen)解除绑定。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/1iOeLPuXR4O4gNOkI8qDvw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/nbsUo3L5RBqqcTdVQgBqsw/note_3.0-zh-cn.png)       
        
 执行该方法后，若pen的效果发生改变并且开发者希望该变化在接下来的绘制动作中生效，需要再次调用本方法。
       
@@ -2048,7 +2046,7 @@ attachBrush(brush: Brush): void
      
 绑定画刷到画布上，在画布上进行绘制时，将使用画刷的样式对绘制图形形状的内部进行填充。调用本方法后，画刷将持续生效于后续所有绘制操作，直至调用[detachBrush](#detachbrush)解除绑定。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/XO9XjVLaTRqJH4fxzujPew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Yb_GgvzpQOSIgfnDl866FA/note_3.0-zh-cn.png)       
        
 执行该方法后，若brush的效果发生改变并且开发者希望该变化在接下来的绘制动作中生效，需要再次调用本方法。
       

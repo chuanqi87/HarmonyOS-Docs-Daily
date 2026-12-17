@@ -35,15 +35,7 @@ ARGB8888_U8
   
 
 - 
-YUYV_U8
-  
-
-- 
 YUV422SP_U8
-  
-
-- 
-AYUV444_U8
   
 
 - 
@@ -59,7 +51,7 @@ RGB888_U8
  
 除以上列举的图片类型，AIPP还可以通过开启Channel Swap通道交换功能，支持更加丰富的图片输入格式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/5kW63t37R7aVKB6C72fq0w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/OXGSLG8fSWi8NX7UL5dSag/note_3.0-zh-cn.png) 
  
  YUYV_U8和AYUV444_U8当前版本不支持。
   
@@ -213,13 +205,13 @@ input_bias_2
 - 
 YUV转BGR
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/g6xyVYywQf-SSe6fa5N7AQ/zh-cn_image_0000002821838291.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BDbHnrMBT9CcZ7sJlE7YCg/zh-cn_image_0000002806146712.png)
   
 
 - 
 BGR转YUV
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/XUXTxcXHQbKIvDbW6_xlGg/zh-cn_image_0000002821758293.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/JJLEVyOkSFe3B4uu4F7Mhw/zh-cn_image_0000002834386475.png)
   
 
  
@@ -229,19 +221,19 @@ BGR转YUV
 - 
 BT-601 narrow
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/UdClohOlQnu2PnauEX8UWQ/zh-cn_image_0000002793038356.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/OVUv-VGYSIyZSbU8vST0Gw/zh-cn_image_0000002805986784.png)
   
 
 - 
 JPEG
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/oV52BUMcTu6sC8Mq8sC-dA/zh-cn_image_0000002792878386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/glWBg6YeTVCpfGebEJP_iA/zh-cn_image_0000002834466467.png)
   
 
 - 
 BT-709 narrow
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/bdSy0JN_ShOoWNitmFgUEQ/zh-cn_image_0000002821838293.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/9i1a0XWUTgGp2NrUbppgEg/zh-cn_image_0000002806146714.png)
   
 
  
@@ -743,7 +735,7 @@ output_bias_2 : 128
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/lzCIRl6vQdKzTUt13MorKQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/a_5-cYceRyCoMQb07kMTCw/note_3.0-zh-cn.png) 
  
 从使用的角度，将灰度图转成RGB没有意义，系统约束当输入格式配置为YUV400_U8时，不支持CSC。
   
@@ -765,7 +757,7 @@ output_bias_2 : 128
  
  | resize_input_h  | 缩放前图像高度  | [16, 4096]  | [16, 4096] 
  
- | resize_output_w  | 缩放后图像宽度  | [16, 1280]  | [16, 448] 
+ | resize_output_w  | 缩放后图像宽度  | [16, 1280]  | [16, 1792] 
  
  | resize_output_h  | 缩放后图像高度  | [16, 4096]  | [16, 4096] 
   
@@ -845,7 +837,7 @@ DTC涉及的配置参数如下表。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/fY808UC7Sg2Ou3aJct1bHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/COCCzlHERfuz5J3V8usTJg/note_3.0-zh-cn.png) 
  
 当DTC开关为false时，或者开发者调用CANN Kit接口未传入DTC参数时，系统默认对图片输入数据进行类型强转，效果同通道均值和最小值均为0，通道方差为1。
   
@@ -897,12 +889,7 @@ AIPP的Padding功能用于对输入图片进行补边，涉及的参数如下。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/oOYdp0dnRZyda8w1KLwgLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Obp8qaCTQ3C_C4pTTU1-pA/note_3.0-zh-cn.png) 
  
 
-- 
-上下左右的Padding值不要超过32，如果Padding值过大，AIPP将使用软件代码进行处理，效率低于硬件实现。
-  
-
-- 
-padding_value_chn_0~padding_value_chn_3暂不支持。
+- 上下左右的Padding值不要超过32，如果Padding值过大，AIPP将使用软件代码进行处理，效率低于硬件实现。

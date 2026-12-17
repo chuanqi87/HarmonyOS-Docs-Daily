@@ -11,11 +11,11 @@ DevEco Studio提供的Simulator可以运行和调试Lite Wearable设备上的Har
 
 
 - 在DevEco Studio右上角的设备框中选择Huawei Lite Wearable Simulator。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/kZQmcwZCS1q-QhqmOYUR8A/zh-cn_image_0000002779406648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/R7FZ0SppQXWjCJ_PTjlgIw/zh-cn_image_0000002821822589.png)
  
 
-- 点击Run ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/01SMRYBfRJa_9tcGBh3Xsg/zh-cn_image_0000002779566642.png)或Debug ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7SUk3Pu8SPWNDLGECLHbyA/zh-cn_image_0000002779406660.png)按钮，在弹框中选择设备形状和分辨率，点击OK按钮，开始运行或调试应用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/ETNW4pEXROa15y5VnvEdyg/zh-cn_image_0000002779406654.png)
+- 点击Run ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bfu_tSKcQkiEiXuTwj6X0g/zh-cn_image_0000002792862698.png)或Debug ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/gbYVOC2ERq2liVLo2gPOMw/zh-cn_image_0000002792862688.png)按钮，在弹框中选择设备形状和分辨率，点击OK按钮，开始运行或调试应用。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/JHLR3GhwQuWDa_MOqHeP9A/zh-cn_image_0000002793022652.png)
  
 
 - DevEco Studio会启动编译构建和安装，完成后应用即可运行在Simulator上。
@@ -27,7 +27,7 @@ DevEco Studio提供的Simulator可以运行和调试Lite Wearable设备上的Har
 
 在Simulator界面中，点击设备上方的More可展开更多功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/wtW7UdZURUyPrs_E_pg9bw/zh-cn_image_0000002779406662.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/YqSIzcp1Tiyt8XhmWFMY6w/zh-cn_image_0000002793022658.png)
  
  
 []()[]()
@@ -41,7 +41,7 @@ DevEco Studio提供的Simulator可以运行和调试Lite Wearable设备上的Har
 - Brightness adjustment mode：调节屏幕亮度。
 
 - Manual：手动调节，可拖动滑动条，或直接输入亮度。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/vPqGn4fiTlmBC2COBU3gLQ/zh-cn_image_0000002808886289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/0r-45uR4RLOlSSC2awN3xQ/zh-cn_image_0000002821742603.png)
  
 
 - Automatic：自动调节。
@@ -69,7 +69,7 @@ DevEco Studio提供的Simulator可以运行和调试Lite Wearable设备上的Har
 - Geographic location：输入经度、纬度，模拟设备所处的地理位置。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/AG--7gt5Q66sesSamHhzgw/zh-cn_image_0000002779566632.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/m12Z230sSCSOn4c4Z-5tJA/zh-cn_image_0000002792862692.png)
  
  
 []()[]()
@@ -85,7 +85,7 @@ DevEco Studio提供的Simulator可以运行和调试Lite Wearable设备上的Har
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/9GNi-Db3Ta-hbdzMLRA-MA/zh-cn_image_0000002808766211.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ytImQDAWSC6XiUqJ90t80A/zh-cn_image_0000002821822591.png)
  
  
 []()[]()
@@ -93,7 +93,7 @@ DevEco Studio提供的Simulator可以运行和调试Lite Wearable设备上的Har
 
 您可以更改设备的语言和地区，当前仅运行模式可以更改，调试模式暂不支持。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/5r06_fGuTD-meLGYMISU5g/zh-cn_image_0000002779406656.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/14-jGOPyR6iVV8gUvPhEZw/zh-cn_image_0000002792862686.png)
  
  
 []()[]()
@@ -101,8 +101,8 @@ DevEco Studio提供的Simulator可以运行和调试Lite Wearable设备上的Har
 
 
 - Screen coordinate system：开启屏幕坐标系后，将光标移动到表盘上时，会显示屏幕坐标。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8bqIwNI2RI2HBiL2noWVtA/zh-cn_image_0000002779566636.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/mSpkOmaSShq32rXDTCwctw/zh-cn_image_0000002821822601.gif)
  
 
 - Show device mask：关闭开关后，表盘周围的表冠颜色淡化。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/WK4yqdydSxezXRbw-A_kpA/zh-cn_image_0000002779566628.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/KDo5peZ0Sw2YifSJJb9sZg/zh-cn_image_0000002821822597.gif)

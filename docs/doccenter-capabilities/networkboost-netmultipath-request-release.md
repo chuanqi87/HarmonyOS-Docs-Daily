@@ -9,7 +9,7 @@
      
 应用可根据自身业务的需要，以及系统的建议来发起多网络加速的请求，并在使用结束后及时释放。支持WiFi和蜂窝并发以及主卡和副卡并发，不支持开发者指定并发组合，并发组合由系统决定。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ilfOZ0XySYqqnwkzzd3nwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/W8LiDKU9REy5QeOVg8EZNw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -57,7 +57,7 @@
 -        
 导入Network Boost Kit模块。
        
-```typescript
+```TypeScript
 import { netHandover } from '@kit.NetworkBoostKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -66,13 +66,15 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 发起多网请求，同步监听多网状态可以获取多网的状态信息。
        
-```typescript
+```TypeScript
 try {
   netHandover.requestMultiPath((data: netHandover.MultiPathRequestResult) => {
-   console.info(` requestMultiPath result:` + JSON.stringify(data));
+    console.info(` requestMultiPath result:` + JSON.stringify(data));
   });
- } catch (err) {
+  // ...
+} catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```
       
@@ -80,10 +82,12 @@ try {
 -        
 当应用业务流程结束，通过releaseMultiPath接口释放多网。
        
-```typescript
+```TypeScript
 try {
   netHandover.releaseMultiPath();
- } catch (err) {
+  // ...
+} catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```

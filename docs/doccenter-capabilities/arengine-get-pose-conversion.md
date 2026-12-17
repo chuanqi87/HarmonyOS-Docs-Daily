@@ -10,7 +10,7 @@ AR Engine通过获取终端设备摄像头数据，结合图像特征和惯性�
  
 图1 6DoF运动跟踪能力示意图（红色线代表设备运动方向）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/rzi4JFkUTUiyD0mVvMVCYA/zh-cn_image_0000002793037668.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Y4PRaswgReKpzr9oMdsUdQ/zh-cn_image_0000002834385781.png)
   
 []()[]()
 #### 世界坐标系与位姿示意
@@ -19,14 +19,14 @@ AR Engine通过获取终端设备摄像头数据，结合图像特征和惯性�
  
 图2 世界坐标系示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ojXipghcSSOryYm5OW1kAw/zh-cn_image_0000002792877698.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/vE49HCbWT161bmYeDaNBXA/zh-cn_image_0000002805986092.png)
  
 AR Engine会自动完成世界坐标系初始化。
  
-在AR Engine中，设备位姿由一个7维向量描述，包括旋转量![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/wpMaKfTaT-aEe8rEdc67Vg/zh-cn_image_0000002821837605.png)和位移量![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/7qkCRui6QHmlGls0uoEtsA/zh-cn_image_0000002821757607.png)。其中旋转量![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/RMbOXhd2QOKiYcOPa9Ta2Q/zh-cn_image_0000002793037670.png)是一组四元数，描述了设备相对于坐标原点的旋转状态；位移量![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/0xU3Yv2gR9GXxDIUyof0ZA/zh-cn_image_0000002792877700.png)是一组三维向量，描述了设备相对于坐标原点的平移状态，如下图所示。
+在AR Engine中，设备位姿由一个7维向量描述，包括旋转量![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/UP2cX6unScCQ9nTlhLN3hA/zh-cn_image_0000002834465773.png)和位移量![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/kRHJlrNcSuuj0C5V-Z9NlA/zh-cn_image_0000002806146022.png)。其中旋转量![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/zg0a2u1ESjyKcJAHziLSAg/zh-cn_image_0000002834385783.png)是一组四元数，描述了设备相对于坐标原点的旋转状态；位移量![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/zNxRBbp5TBOu-nX_Uwj3cQ/zh-cn_image_0000002805986094.png)是一组三维向量，描述了设备相对于坐标原点的平移状态，如下图所示。
  
 图3 设备位姿的旋转和平移变化示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6UVWc_H4RNe3-3V-zRAa-g/zh-cn_image_0000002821837607.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/DzJzLpv6Rhm2wTED3HRnHA/zh-cn_image_0000002834465775.png)
  
 通过旋转分量和平移分量，可以描述设备在空间中任意时刻的位姿状态。

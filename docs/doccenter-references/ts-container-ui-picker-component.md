@@ -6,7 +6,7 @@
     
 UIPickerComponent容器是用于实现用户选择操作的组件。它支持从一组有限的选项中让用户进行单选，采用立体滚轮样式提供直观的视觉反馈和流畅的滑动体验。该组件支持选项按需定制，包括文本类型、图片类型和图文组合类型，可根据业务需求提供更丰富的信息展示，可广泛应用于时间选择、日期选择、地区选择、状态选择等多种场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/1wNspvxbQU6punAxSDS6PA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/xkxG_fA4TpmrhsokjGAzuQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -57,7 +57,7 @@ UIPickerComponent容器当前不支持智能手表设备。开发者可通过dev
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/jnBziSK_TlqSMjlrvDM3Pw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/hfb6TWx3RXCnuhshtVeSnA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -365,7 +365,7 @@ onChange(callback: Optional<OnUIPickerComponentCallback>)
      
 滑动选择器选项时，若选中项发生变化，触发该事件。适用于需要在选中项变化时实时更新界面、加载对应数据或执行相关逻辑的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/4SPiOafPTpykgkz9LWyJ9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Dbb_suKyTseXXpSNUN8tUQ/note_3.0-zh-cn.png)       
        
 如果某个选项有一半以上的区域进入选中项区域内，则该选项成为选中项。
        
@@ -401,7 +401,7 @@ onScrollStop(callback: Optional<OnUIPickerComponentCallback>)
      
 选择器滑动停止时，触发该事件。选择器滑动停止指某次行为触发的滑动动画完全结束。如果某次滑动动画还未结束时又触发了新的滑动动画，则不属于滑动停止。适用于需要在滑动结束后提交最终选择结果、停止加载动画或执行一次性回调的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/twFD8gxjSNypSgTcn_WsFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/niHCTc2iTBuwpwtuyXPHNA/note_3.0-zh-cn.png)       
        
 onChange与onScrollStop的差异：
        
@@ -658,7 +658,7 @@ struct UIPickerComponentAttrsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/GKxYGgG7QieEonspYZLEVw/zh-cn_image_0000002793038918.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/kNovDtmFSSKQcjPiFmG7CA/zh-cn_image_0000002834387033.gif)
     
     
      []()[]()     
@@ -710,7 +710,7 @@ struct UIPickerComponentEventsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/JSqLacxIQh2ZzjUH-oh0Ig/zh-cn_image_0000002792878950.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/dhVwimhqQq--ojsPqWi4Jg/zh-cn_image_0000002805987344.gif)
     
     
      []()[]()     
@@ -763,7 +763,7 @@ struct UIPickerComponentSelectedIndexExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/epSH00SiSz2OCM8ODyxYvQ/zh-cn_image_0000002821838853.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Is9qpmuEQXCL8W0MyK00tw/zh-cn_image_0000002834467031.gif)
     
     
      []()[]()     
@@ -1064,7 +1064,7 @@ struct UIPickerComponentIndicatorExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/-mk0aRjRTy6xnzZsXMtjPg/zh-cn_image_0000002821758855.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/kgm4RBFMRbaUiwx1-BncIQ/zh-cn_image_0000002806147278.gif)
     
     
      []()[]()     
@@ -1118,7 +1118,7 @@ struct MonthUIPickerComponentExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/KNjKrtNoQW2TfUW6IsVSwA/zh-cn_image_0000002793038920.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Yjp6hVS8TESbAvz6_ZI8KA/zh-cn_image_0000002834387035.gif)
     
     
      []()[]()     
@@ -1238,7 +1238,7 @@ struct RegionUIPickerComponentExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/mlMr3lj9SBiRO5fPq8PaiA/zh-cn_image_0000002792878952.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/2I7ZIbvYSOeiJ-VziiZJpg/zh-cn_image_0000002805987346.gif)
     
     
      []()[]()     
@@ -1337,7 +1337,7 @@ struct UIPickerComponentExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/lmSmRpRxTSeMcWwcCekt7Q/zh-cn_image_0000002821838855.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/OeEjfT7OTg6Rb3kcXEW5AA/zh-cn_image_0000002834467033.gif)
     
     
      []()[]()     
@@ -1345,7 +1345,7 @@ struct UIPickerComponentExample {
      
 从API version 22开始，该示例实现了一个时间选择器，功能包含设置切换是否循环滚动、切换是否显示秒数、切换是否使用24小时制、切换是否显示前导0，还可按照当前系统语言显示对应语言的内容，并根据语言习惯调整各列的显示顺序。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2TDZCcFkQl6OffissN53xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/s9uevz2ITO67D6SZYiJr4w/note_3.0-zh-cn.png)       
        
         
 - 该示例中，时间选择器的各列内容根据系统语言显示对应语言的内容，例如：英文系统显示AM/PM，中文系统显示上午/下午。
@@ -1822,7 +1822,7 @@ struct TimeUIPickerComponentExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/4P618cGRSXWyVdgYZa-74Q/zh-cn_image_0000002821758857.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/sPR6svj8St-h5HKTQvLnQw/zh-cn_image_0000002806147280.gif)
     
     
      []()[]()     
@@ -1888,7 +1888,7 @@ struct UIPickerComponentItemHeightExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/5YOxgxQaS72G02Z6tl-JkQ/zh-cn_image_0000002793038922.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/JzXWsNq2SP6BjthwNFLtog/zh-cn_image_0000002834387037.jpg)
     
     
      []()[]()     
@@ -1958,4 +1958,4 @@ struct UIPickerComponentDisplayedCountExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/bqjLLDjGSXKuOizr_gifbg/zh-cn_image_0000002792878954.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/I1iZFuulSD6FnD9RnonJ4w/zh-cn_image_0000002805987348.jpg)

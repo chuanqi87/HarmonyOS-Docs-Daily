@@ -14,7 +14,7 @@ ohpm convert [[<@group>/]<pkg>[@<version> | @tag:<tag>]] --registry <string> [--
 ohpm convert <node_modules_path> [--publish]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/L9aN4636QMqivpx46h2zzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/os54YJbMRJ2S7tdqaphpxg/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -54,7 +54,7 @@ ohpm convert ./xxxx/node_modules
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PnIH9ZyrSL2d7_w8jQnz5A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/qYclpqQGSF2yU5yNMqJ3Jw/note_3.0-zh-cn.png) 
 
 ohpm convert命令仅保留npm包中package.json配置文件中的name、version、main、types、license、description、author、keywords、homepage、repository、artifactType、dependencies、devDependencies、dynamicDependencies、overrides、scripts、hooks，module、packageType、typesVersions、exports和jsnext:main字段，具体字段说明请参考[oh-package.json5 字段说明](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5)。
  
@@ -83,7 +83,7 @@ ohpm convert命令仅保留npm包中package.json配置文件中的name、version
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 可以在 convert命令后面配置 --publish 参数 ，若指定该参数，执行convert命令前请确认.ohpmrc推包相关配置无误，当所有包转换完成后将根据.ohpmrc中的配置依次进行推包。
@@ -95,7 +95,7 @@ ohpm convert命令仅保留npm包中package.json配置文件中的name、version
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.0.2.636版本开始，可以在convert命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -107,7 +107,7 @@ ohpm convert命令仅保留npm包中package.json配置文件中的name、version
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -137,7 +137,7 @@ ohpm INFO: A total of 9 packets are converted successfully.
 ohpm INFO: Converted packages are saved to the "C:\Users\xxxxx\Desktop\convert_1712127991590" directory.
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/9v46U3JLRQSFqemOwBBQkQ/zh-cn_image_0000002808886923.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/bxpqtu2sQUGePzjuYFahkg/zh-cn_image_0000002821823867.png)
  
 
  
@@ -145,7 +145,7 @@ ohpm INFO: Converted packages are saved to the "C:\Users\xxxxx\Desktop\convert_1
  
 执行npm install uuid后，转换本地node_modules目录中的包，执行以下命令：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/8qrrvzDuS5KX3_Q6HkHGtQ/zh-cn_image_0000002808766845.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/ItwiKB9ITL2cGuFJFqfTMg/zh-cn_image_0000002793023918.png)
  
 ```screen
 ohpm convert C:\Users\xxxxx\Desktop\uuidInstallDir\node_modules
@@ -161,4 +161,4 @@ ohpm INFO: A total of 1 package(s) are converted successfully.
 ohpm INFO: Converted packages are saved to the "C:\Users\xxxxx\Desktop\convert_1712128912583" directory.
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/WPxxkyrQSECfflTJmB98xg/zh-cn_image_0000002779407284.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/i88Y6mBoTQqrwmyA4CIJfQ/zh-cn_image_0000002793023916.png)

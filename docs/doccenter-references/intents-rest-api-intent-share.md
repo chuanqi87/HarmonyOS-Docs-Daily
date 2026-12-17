@@ -205,7 +205,7 @@ Content-Type: application/json
     "sid": "0bda3b89e3f44a44940eaad6b863dcc6", // 华为分配的第三方账号与华为账号的关联ID（非账号绑定场景）
     "overwriteByEventName": false, // 是否根据事件名覆盖本用户同Ability的其他卡片。默认不覆盖
     "overwriteByAbility": false, // 是否覆盖本用户同Ability的其他卡片。默认为true
-    "content": { // 事件内容数据列表
+    "content": { // 事件内容数据
       "contentData": [{ // 事件内容数据列表
         "header": { // 内容定义信息
           "namespace": "Intent", // 内容定义命名空间，填写Intent

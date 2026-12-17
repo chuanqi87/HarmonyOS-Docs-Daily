@@ -27,7 +27,7 @@
      
 
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Qp2DootXTZaegRfmn9pEhQ/zh-cn_image_0000002307668620.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/NbNan8c0SrudORTpuJxeUA/zh-cn_image_0000002807107460.gif)
     
     
      []()[]()     
@@ -35,7 +35,7 @@
      
 当对端未安装目标应用且开发者配置了直达应用市场功能时，将直接跳转到应用市场的应用详情页。安装完成后，首次打开应用将[通过延迟链接跳转至应用详情页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)功能自动跳转到视频播放页面，无需用户重新搜索或操作。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/pahY4dPPRZeHM-PqSeuhvA/zh-cn_image_0000002340377337.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/F1q4dBFKRMeTKCncVzIMYQ/zh-cn_image_0000002806947552.gif)
     
     
      []()[]()     
@@ -43,9 +43,9 @@
      
 对端收到分享的视频链接之后，系统通过浏览器打开Web页面，用户可直接查看内容。在Web页面可提供“下载”按钮，引导用户安装应用获取更佳体验，安装后仍可通过[延迟链接](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)直达原内容。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/CenHURm4QxSiZYG9JgN15Q/zh-cn_image_0000002341667937.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NRmCeJwBTs6JWbIQWq-qAg/zh-cn_image_0000002807107470.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/KYTab_w2T5yfBHiEEiOXtQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/4WykSxQbRgy9_Ee-1aRrBg/note_3.0-zh-cn.png)       
        
 对于不提供Web页面的应用，建议开启直达应用市场功能，避免因无法访问内容而造成体验断裂，具体可参考：[通过直达应用市场能力跳转至应用市场下载详情页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-direct-to-ag)。
       
@@ -59,13 +59,13 @@
      
 碰一碰视频分享后对端跳转目标应用的流程图如下，对端无论是否安装视频应用，用户都能获得连贯流畅的体验。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/EIXMd88SQJKvYaeMYgu4IQ/zh-cn_image_0000002306538072.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/4qz2vBizTaKVvmKCRDeQRA/zh-cn_image_0000002835387207.png)
      
 碰一碰视频分享时序图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/kLn2hA9JSrOFle-NQpOw3A/zh-cn_image_0000002306378348.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/FXTHE-mPStKwIPAQ30p1DQ/zh-cn_image_0000002807107472.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rC3SspmiQROiA8oaBY3VRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/xha9aqvrTnmfi2I4iAcdjg/note_3.0-zh-cn.png)       
        
 碰一碰分享环境要求请参见[环境要求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/knock-share-between-phones-overview#环境要求)。
       
@@ -294,7 +294,7 @@ struct VideoPlay {
 ```
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/4o7hAKgHQF2rVDjfJHr8wQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/RW1W5N9YRfqoxTwollaw5w/note_3.0-zh-cn.png)      
       
 收到碰一碰分享事件回调后，需尽快调用sharableTarget.[share()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#share)方法发起分享，超过3秒可能会失败。
      
@@ -343,7 +343,7 @@ public immersiveCallback(target: harmonyShare.SharableTarget) {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ouHxlCZcTX2FtBYckPSUkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/dcc14EvMT-CF-FwWPSgUxA/note_3.0-zh-cn.png)       
        
 为了提升分享预览模板缩略图的清晰度和整体用户体验，建议开发者优先使用thumbnailUri参数来设置缩略图。虽然thumbnailUri和thumbnail两个参数均可用于实现缩略图效果，但是thumbnail参数由于大小限制为32KB，在实际应用中可能会导致图片模糊不清，从而影响用户体验。因此，采用thumbnailUri来指定高质量的缩略图是更为推荐的做法。
       
@@ -393,7 +393,7 @@ export class ImageUtil {
      
 卡片效果图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/L6kvEm48TzqNsHoskwCUUQ/zh-cn_image_0000002340377341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/53-lljetTa-tiSEMTrsf4w/zh-cn_image_0000002806947546.png)
     
     
      []()[]()     
@@ -534,11 +534,11 @@ struct VideoPlay {
 - 配置直达应用市场与延迟链接       
 为提升用户未安装应用时的体验，可配置直达应用市场功能，引导用户下载安装应用，具体可参考：[通过直达应用市场能力跳转至应用市场下载详情页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-direct-to-ag)。配置完成后，当对端收到源端分享的App Linking链接时，若设备未安装目标应用，系统将直接跳转至应用市场的应用详情页，支持一键下载安装。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/kok0TxbOSsyw-wSJ2opjuw/zh-cn_image_0000002340497529.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/paQ66k8VQcyMsgH3FqFvUw/zh-cn_image_0000002807107474.gif)
        
 同时，需要实现[延迟链接](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)功能，确保安装后首次启动可直达内容。安装完应用之后，开发者可以在用户首次打开应用时，使用延迟链接，直接跳转到视频播放页面，这一流程不仅优化了用户体验，还有助于提升链接的转化率。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/RTv92ZagReCs8TUU0zgmcQ/zh-cn_image_0000002306538076.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/GKm__-_eQVW0_LVjc_hCjQ/zh-cn_image_0000002806947548.gif)
        
 通过deferredLink.[popDeferredLink()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/applinking-deferredlink-api#popdeferredlink)接口获取原始App Linking链接，并根据解析该链接直接跳转至视频播放页面。
        
@@ -572,7 +572,7 @@ struct Index {
 - Web页面开发与部署       
 当应用未安装且未配置直达应用市场时，系统会打开浏览器加载视频播放Web页面来播放视频，保证应用在未安装的情况下也能体验播放视频功能，特别是与[通过延迟链接跳转至应用详情页功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)结合使用，详细请参见[Web页面开发与部署（可选）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/social-sharing-redirection#web页面开发与部署可选)。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/6H0XbqBWQY2lfBsR7WIImw/zh-cn_image_0000002306378360.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/yJ1u7Pn7RJ-rPreJq4mDpQ/zh-cn_image_0000002835547177.png)
 
      
     

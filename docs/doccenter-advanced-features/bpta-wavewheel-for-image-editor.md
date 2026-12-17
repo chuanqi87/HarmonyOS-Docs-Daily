@@ -25,7 +25,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/iZU2DeefQgKafsiWL0BFDQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/CYVsHdxNS-qevM7F_JMjLw/note_3.0-zh-cn.png) 
 
 阅读本文前，推荐开发者先了解ArkTS语法基础（参考：[学习ArkTS语言](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/learning-arkts)）、ArkUI组件开发（参考：[自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-custom-components)）、[窗口管理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-manager)基础等相关知识，并准备好[DevEco Studio](https://developer.huawei.com/consumer/cn/download/deveco-studio) 6.0.0及以上版本的开发环境。
  
@@ -60,11 +60,11 @@
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/1tkmCf-cTwScOQjYga5-jw/zh-cn_image_0000002624858981.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/8qF_nY9yT62ZBE5LsVsdmg/zh-cn_image_0000002835386577.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/mlW7fHulQ7GkxkwXdVbp7A/zh-cn_image_0000002624779119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/hDLzCmGZSciacA4oEeKnqQ/zh-cn_image_0000002835386579.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/TZYHIMeQRjmlCw6wGSf47Q/zh-cn_image_0000002594339608.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/7WYFzV6HSpC5qo9RyqttNw/zh-cn_image_0000002806946926.png)
   
   
  
@@ -86,7 +86,7 @@ SDK接入主要包括导入SDK模块、获取控制器实例、初始化控制�
  
 WaveWheelController是SDK的核心控制器，负责管理菜单选项、处理手写笔事件、控制子窗生命周期。开发者通过控制器提供的API完成SDK的初始化、配置和使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/LzPfw6CGTEaBAA_zZ5KCRg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/CBC-jCZfSx-Tp-LXvmM7OQ/note_3.0-zh-cn.png) 
 
 关键API介绍：
  
@@ -193,7 +193,7 @@ onConfigurationUpdate(newConfig: Configuration): void {
 
 SDK使用SimpleWaveWheelOption定义菜单选项的基本属性，使用WaveWheelCallback定义菜单点击回调。通过setWaveWheelOptionsBySimple()方法将选项和回调关联起来。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Tv-epdmVQmCT4GVH9xCVMQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/gLdhuOBQTmmuBs75L2XNjA/note_3.0-zh-cn.png) 
 
 
 - SimpleWaveWheelOption：菜单选项定义，包含id、title、icon、enable等属性

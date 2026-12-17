@@ -9,7 +9,7 @@
  
  
  
-- [如何设置禁止分屏](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0001)
+- [分屏与悬浮窗配置及常见问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0001)
  
  
 - [软键盘事件监听与避让模式设置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0002)
@@ -21,10 +21,10 @@
 - [屏幕常亮设置常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0004)
  
  
-- [自定义弹窗和子窗口间的层级关系](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0005)
+- [自定义弹窗和窗口间的层级关系](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0005)
  
  
 - [手机应用页面透明背景设置问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0006)
  
  
-- [如何监听窗口大小的变化](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0007)
+- [应用窗口大小变化监听常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-windmana-faq-0007)

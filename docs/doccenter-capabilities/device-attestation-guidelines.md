@@ -15,7 +15,7 @@
      
 图1 创建密钥确立可信凭证流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/soqaTkukTFOxpBQxSopr5Q/zh-cn_image_0000002793037382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nZJydBZ0Ql-ebtsxNmNgqA/zh-cn_image_0000002834385481.png)
     
     
      []()[]()     
@@ -23,7 +23,7 @@
      
 应用创建密钥对后，将创建的公钥保存到应用服务器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/QTyQjjBWTpW3HXxsQHxuaQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Q8RrZk6-SG2Cy_7eZFTIBg/caution_3.0-zh-cn.png)       
        
 步骤4“对应用公钥和应用ID进行证明”推荐使用离线密钥证明接口（[anonAttestKeyItemOffline](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksanonattestkeyitemoffline)），如果您的应用仍然使用在线密钥证明接口（[anonAttestKeyItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksanonattestkeyitem11) / [OH_Huks_AnonAttestKeyItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_anonattestkeyitem)），则需要确保遵循如下约束和注意项：
        
@@ -81,7 +81,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/f5ARaWzYRTGIRfOVQwQeaQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Q-Uo_jadSvm15pR7RPrgPQ/note_3.0-zh-cn.png)       
        
 在“签名验签识别真实请求”流程中，为了便于应用服务器查找应用公钥，建议为应用公钥生成一个唯一的应用公钥ID，并在应用服务器中保存应用公钥ID和应用公钥的对应关系。同时，应用服务器应该返回应用公钥ID给应用，并由应用存储应用ID。
       

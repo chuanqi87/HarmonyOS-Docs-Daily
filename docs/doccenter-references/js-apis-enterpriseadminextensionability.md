@@ -24,7 +24,7 @@
     
 设备管理应用需要存在一个EnterpriseAdminExtensionAbility并重写相关接口，以此具备模块提供的各项能力，比如接收由系统发送的该应用被激活或者解除激活的通知。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pMwPeITFRCqhFiRBnlIivA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/DZcgspNiRSyg9Gu5hUGIhw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12 开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -951,7 +951,7 @@ onLogCollected(result: common.Result): void
      
 通过[systemManager.startCollectLog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-systemmanager#systemmanagerstartcollectlog23)接口成功创建日志收集任务后，当日志收集完成时，将触发该回调。回调中包含日志收集结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/5MXqwuUPRtGCqxMywEl9Iw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/a1-8Nzm8SfCE6Ih1haCDaw/note_3.0-zh-cn.png)       
        
 日志收集成功时，必须在应用的EnterpriseAdminExtensionAbility中访问沙箱目录（/data/edm/log）获取日志，获取日志方式参考下列示例代码。应用取走日志后，建议调用[systemManager.finishLogCollected](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-systemmanager#systemmanagerfinishlogcollected23)删除已收集到的日志。
       
@@ -1218,7 +1218,7 @@ export default class EnterpriseAdminAbility extends EnterpriseAdminExtensionAbil
      
 onUnmountExternalStorageDevice(deviceInfo: common.ExternalStorageDeviceInfo): void
      
-外置存储设备插入事件回调。通过[usbManager.setExternalStorageInterceptEnable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-usbmanager#usbmanagersetexternalstorageinterceptenable)接口开启外置存储设备拦截后，当有外置存储设备插入时，系统会通过该回调将插入的外置存储设备信息上报给开启了该拦截的设备管理应用。仅当插入的外置存储设备类型为[DiskType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-common#disktype)枚举所列的三种类型（SD卡、U盘、光盘）时，才会触发该回调进行上报。
+外置存储设备插入事件回调。无需注册，通过[usbManager.setExternalStorageInterceptEnable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-usbmanager#usbmanagersetexternalstorageinterceptenable)接口开启外置存储设备拦截后，当有外置存储设备插入时，系统会通过该回调将插入的外置存储设备信息上报给开启了该拦截的设备管理应用。仅当插入的外置存储设备类型为[DiskType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-common#disktype)枚举所列的三种类型（SD卡、U盘、光盘）时，才会触发该回调进行上报。
      
 起始版本： 26.0.1
      

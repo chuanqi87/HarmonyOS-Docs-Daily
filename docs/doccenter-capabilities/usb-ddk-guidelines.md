@@ -39,7 +39,7 @@ DDK（Driver Development Kit）是HarmonyOS基于扩展外设框架，为开发�
      
 图1 UsbDdk调用原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/9OjjOZ3sRySmj9AofJhOMg/zh-cn_image_0000002821837399.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Tb48ymZHQJ2F4qTdqotMqA/zh-cn_image_0000002834385571.png)
     
     
      []()[]()     

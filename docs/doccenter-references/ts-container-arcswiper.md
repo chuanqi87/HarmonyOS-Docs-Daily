@@ -6,7 +6,7 @@
     
 弧形滑块视图容器，提供子组件滑动轮播显示的能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/F3-pCm71SmWgQ7RFskq6Sw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/aLkwrxNUSBWt_PZrzNaZdg/note_3.0-zh-cn.png)      
       
 该组件从API version 18开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -15,7 +15,7 @@
      []()[]()     
 #### 导入模块
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/aSor7Zo-ThagrIRtVAHodg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/_dkFIB2WQWae6o3Xdok78Q/note_3.0-zh-cn.png)       
        
         
 - ArcSwiperAttribute是用于配置ArcSwiper组件属性的关键接口。API version 21及之前版本，导入ArcSwiper组件后需要开发者手动导入ArcSwiperAttribute，否则会编译报错。从API version 22开始，编译工具链识别到导入ArcSwiper组件后，会自动导入ArcSwiperAttribute，无需开发者手动导入ArcSwiperAttribute。
@@ -56,7 +56,7 @@ import {
      
 可以包含子组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/tKOIamsbRsacT8cmepBO2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/QBof4v9BR3imYRrXtIlUVQ/note_3.0-zh-cn.png)       
        
         
 - 子组件类型：系统组件和自定义组件，支持渲染控制类型（[if/else](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-ifelse)、[ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)和[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)）。
@@ -868,7 +868,7 @@ ArcSwiper自定义切换动画相关信息。
      
 ArcSwiper自定义切换动画执行过程中，返回给开发者的proxy对象。开发者可通过该对象获取自定义动画视窗内的页面信息，同时，也可以通过调用该对象的finishTransition接口通知ArcSwiper组件页面自定义动画已结束。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/B4oOqTdcR6iJG7eED2nbpw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/XLLC01OQQ6KzEPhsfGnxcg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1042,7 +1042,7 @@ struct TestNewInterface {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/gw2pU2ddS_yoBsyEIqgT4w/zh-cn_image_0000002821838781.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/GgK3xUCqR6SE0FswYoi4xw/zh-cn_image_0000002834466961.gif)
     
     
      []()[]()     
@@ -1108,4 +1108,4 @@ struct TestNewInterface {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/f4AQETd8Qr2dEVnnvxcM-w/zh-cn_image_0000002821758781.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/b2BYubIJR-2YPwUpDc5mGA/zh-cn_image_0000002806147208.gif)

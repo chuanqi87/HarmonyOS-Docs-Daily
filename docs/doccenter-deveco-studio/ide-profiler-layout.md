@@ -4,6 +4,30 @@
 # 界面布局
  
 
+您可以通过如下三种方式打开Profiler：
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/DHpHBXHZRWCO_oVBJM0_6w/note_3.0-zh-cn.png) 
+
+
+- DevEco Profiler工具支持[使用USB连接方式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-device#section171436512424)或[使用无线连接方式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-device#section9315596477)的真机设备进行调优分析，不支持模拟器调优。
+
+- macOS 12及以上系统版本支持使用DevEco Profiler工具。
+
+ 
+
+ 
+
+- 在DevEco Studio顶部菜单栏中选择“View -> Tool Windows -> Profiler”。
+
+- 在DevEco Studio底部/左侧的工具栏中单击“Profiler”。
+
+- 使用“Ctrl+Shift+A”（macOS中为双击“Shift”）打开搜索功能，搜索“Profiler”。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/SHje_Fh9QLm0BuxHd31mWA/zh-cn_image_0000002821743475.png)
+ 
+
+ 
+
+ 
 DevEco Profiler工具的界面分为两大区域：
  
 ①[会话区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-session)：负责调优会话的管理。会话区提供了性能实时监控工具Realtime Monitor来帮助开发者先明确问题场景，完成问题的发现和初步定界。开发者可以在会话区选择待调优的设备、应用及当前应用进程，当前已创建的调优分析任务将在下方以列表的形式展示。
@@ -14,4 +38,4 @@ DevEco Profiler工具的界面分为两大区域：
  
 ②[数据区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-data)：负责性能数据的可视化呈现。包含工具控制栏、时间轴、泳道区域、详情区域，通过不同泳道展示，直观展示调优详情。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OyrKgDoFR6ay0T9JLuZvCA/zh-cn_image_0000002779567214.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/5dXCofFzTDWrIA1d1DbCNQ/zh-cn_image_0000002793023532.png)

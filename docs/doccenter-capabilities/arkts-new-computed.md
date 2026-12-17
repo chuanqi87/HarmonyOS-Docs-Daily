@@ -22,7 +22,7 @@ Text(`${this.sum}`) // 读取@Computed sum的缓存值，节省上述重复计�
     
 在阅读本文档前，建议提前阅读：[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)，[@ObservedV2和@Trace](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)，[@Local](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-local)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/W8W4l7vzSduv_7AIDR27rg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/gwzexE_cRSuDpcNP1ETOzg/note_3.0-zh-cn.png)      
       
 @Computed装饰器从API version 12开始支持。
       
@@ -140,7 +140,7 @@ struct Page {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/uYUw4zTFQRmKK5A4VvT5cQ/zh-cn_image_0000002821836269.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EJ1cUJWTT2qjPaX-iwnd0w/zh-cn_image_0000002805984742.gif)
       
       
 -        
@@ -295,7 +295,7 @@ struct Page {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/c5xIMd2PSByj8VorU7_hAw/zh-cn_image_0000002821756269.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/C4vPICOCSIGeCP6x_lTF9A/zh-cn_image_0000002834464429.gif)
       
      
     
@@ -376,7 +376,7 @@ struct CustomComponentUse {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/iSr2RvDkTmaxLxbTg0vpkg/zh-cn_image_0000002793036334.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/GghYTNSlRFOAyhNrzh-6ig/zh-cn_image_0000002806144678.gif)
        
 计算属性本身会带来性能开销，在实际应用开发中需要注意：
        
@@ -439,7 +439,7 @@ struct ObservedV2ClassUser {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/P0_8x-H-TYy1syQ6_Z8I6A/zh-cn_image_0000002792876366.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/5j4UZTCBSTe5IQ5Y3KFO7g/zh-cn_image_0000002834384437.gif)
       
      
     
@@ -512,7 +512,7 @@ struct ComputedPropertyResolution {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/tOUB1trdSxyagpp0JhMWjw/zh-cn_image_0000002821836271.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/pkFehmHhRgOUd-dD3dQtJw/zh-cn_image_0000002805984744.gif)
       
      
     
@@ -615,4 +615,4 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/321fpoZYRpWV06yhNPwd6Q/zh-cn_image_0000002821756271.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/DIpQusF4R_6_jC42Zye__w/zh-cn_image_0000002834464431.gif)

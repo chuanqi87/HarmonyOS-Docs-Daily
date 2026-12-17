@@ -8,7 +8,7 @@
  
 通过命令行方式构建应用或元服务，可在Windows、Linux和macOS下调用相应命令来执行，本文将以Linux系统为例进行讲解，包括准备构建环境、构建HAP、签名运行等操作。在调用命令行任务上，Windows/macOS系统与Linux系统没有区别，仅在搭建构建环境上存在差异。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/7xcrNFWXR6qlyaQZKCDJUg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/5kHxX9i6QSmeGAqqllwNJg/note_3.0-zh-cn.png) 
 
 
 - 如果开发者所使用的电脑处于完全无网络的环境中，搭建构建环境请参考[无网络流水线搭建](#section15767113454814)。
@@ -81,7 +81,7 @@ export PATH=$PATH:$JAVA_HOME/bin
 java -version
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/jxPRXESHRcGYE8JGDXTG1w/zh-cn_image_0000002779566842.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0wjIkrWaQmmabQOoJU56lw/zh-cn_image_0000002792862890.png)
  
 
 
@@ -101,7 +101,7 @@ java -version
 unzip commandline-tools-linux-x64-5.0.3.XXX.zip
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/7eeS0Q-CRcmEmqtUAZacfQ/zh-cn_image_0000002779406866.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/iW-J0rxrQ_SY_tlDZ_sjQg/zh-cn_image_0000002793022854.png)
  
 
 
@@ -262,7 +262,7 @@ function ohpm_install() {
 PROJECT_PATH=xxx/xxx/project_name  # 工程路径
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/liDp8a_HQq65dFk0qZ03hw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/TXYYUiovR2iB49d9BKTJ2w/caution_3.0-zh-cn.png) 
 
 工程目录不要存放在隐藏目录下，即工程路径的每一级目录中不要以.开头，例如xxx/.xxx/project，否则构建时可能会将模块中的代码和配置文件等作为资源打包进产物中，不会进行混淆或加密。
  
@@ -533,7 +533,7 @@ java -jar hap-sign-tool.jar sign-app -keyAlias "demo_key" -signAlg "SHA256withEC
 - keystorePwd：密钥库密码。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/tKRZm9UZQhaazXQ00zl7eA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/qasgygURSZmX4krpAgaCZA/note_3.0-zh-cn.png) 
 
 如果要对APP进行签名，只需将inFile和outFile参数修改为APP包即可。
  
@@ -572,7 +572,7 @@ hdc shell aa start -a EntryAbility -b com.example.myapplication -m entry
 []()[]()
 #### 示例脚本
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/QLlEuEPwTJq6YCMVlw88WA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/8aKyIOWYR8yQjl4Nuhumog/note_3.0-zh-cn.png) 
 
 此脚本无法直接运行，仅供参考，业务要根据自己的情况来进行适配。
  
@@ -688,7 +688,7 @@ main
  
 
 - 打开[命令行工具](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-commandline-get)，在文件夹下执行npm install命令，会生成node_modules文件夹。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/hLMjOSzWQCeeRHM8vVqe0Q/zh-cn_image_0000002779406862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/op-tyJ9aQg-8vaYmewIQvg/zh-cn_image_0000002821822797.png)
  
 
 - 26.0.0及以上版本：将node_modules文件夹和package.json文件拷贝到无网络电脑的C:\Users\用户名目录\.hvigor\wrapper\tools\x.x.x下（若当前无该目录，请手动创建），其中x.x.x是步骤一的pnpm版本号。
@@ -718,7 +718,7 @@ npm config set offline true
  
 
 - 打开[命令行工具](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-commandline-get)，在文件夹下执行npm install命令，会生成node_modules文件夹。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ynZdKKs_SXqGZ03l_0UvBQ/zh-cn_image_0000002808766423.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/i-ZvIt6WRqyQ5NXaQCJx_Q/zh-cn_image_0000002821742797.png)
  
 
 - 将node_modules文件夹拷贝到无网络电脑的工程根目录下。

@@ -43,9 +43,9 @@
 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/101653523124949886)，在“所有应用”列表中找到并点击已开通图标管理服务的HarmonyOS应用，进入应用管理页面。在左侧导航栏中，依次选择“分发 >更多服务> 图标管理”，进入图标管理页面后，就可以管理HarmonyOS应用的个性化图标。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/gB-ukTZgTdeP6XD6UfuQGA/zh-cn_image_0000002793037868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/LptsHfmoRni8VyqhRa126g/zh-cn_image_0000002805986296.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Mc5ShiCyRViGKeeHeHY7PA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/0tnhJqkpRuqorOGYYo-VTw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -67,7 +67,7 @@
 - 
 在图标管理页面点击“新增图标”按钮，进入创建图标页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/jMBfoNELTh-JosV9tCjTtg/zh-cn_image_0000002792877898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/t_Rek3JPRYqTJ4PLih5RSQ/zh-cn_image_0000002834465977.png)
   
 
 - 
@@ -75,7 +75,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/E0gleFylRcGapXAs7h5xhQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/a9Lg3a-XRWygEBLy4SyWbQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -97,7 +97,7 @@
 - 
 在图标管理页面选择一个草稿或审核不通过的图标，点击“编辑”按钮，或选择一个审核通过的图标，点击“更新”按钮，进入图标编辑页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/qPvZPnlnQ6igpkVPlBlQgw/zh-cn_image_0000002821837805.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/HHfsYAbVRZObqscyHhp96g/zh-cn_image_0000002806146226.png)
   
 
 - 
@@ -105,7 +105,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Eh0-9x8JRl2v7IOM35OYzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/p037khsDRt2n7lr8YcpbBg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -127,11 +127,11 @@
 - 
 在图标管理页面选择一个图标，点击“删除”按钮，再点击提示框中的“确认”按钮，就可以删除指定图标。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/T_o-Qz6ZTFO3x5m1jpEMWA/zh-cn_image_0000002821757807.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/tkoqTSeDRpy4gWF00uTwjQ/zh-cn_image_0000002834385985.png)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/4YTkWpZUTQSZF-ZnPMacBg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/xcmf0ypmTDSIJ-1YJ_V_Dw/note_3.0-zh-cn.png) 
  
 
 - 

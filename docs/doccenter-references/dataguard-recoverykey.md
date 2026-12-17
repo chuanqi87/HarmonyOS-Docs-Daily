@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/dataguard-recoverykey)
 
 []()[]()   
-# recoveryKey（企业恢复密钥）
+# recoveryKey (企业恢复密钥)
    
     
 在确保用户数据安全性的基础上，提供用于加密硬盘数据的安全解密机制和重置锁屏密码的企业恢复密钥。

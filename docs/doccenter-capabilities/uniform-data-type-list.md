@@ -983,7 +983,7 @@
  
  | com.pentax.pef-raw-image  | general.raw-image  | .pef  | image/x-pentax-pef  | Pentax电子原始图像格式。 
  
- | com.sumsung.srw-raw-image  | general.raw-image  | .srw  | image/x-samsung-srw  | Samsung原始图像格式。 
+ | com.samsung.srw-raw-image  | general.raw-image  | .srw  | image/x-samsung-srw  | Samsung原始图像格式。从HarmonyOS 7.0.0.130开始支持此类型。 
  
  | com.epson.erf-raw-image  | general.raw-image  | .erf  | image/x-epson-erf  | Epson原始图像格式。 
  

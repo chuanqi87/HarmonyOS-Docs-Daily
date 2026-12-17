@@ -483,7 +483,7 @@ Image_ErrorCode OH_ImageSourceInfo_GetMimeType(OH_ImageSource_Info *info, Image_
      
 获取图片源的MIME类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/mwfWbAvKR_CLl2VxWk0AYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Jifl-w-0TQeFWn942PJjJA/note_3.0-zh-cn.png)       
        
         
 - [mimeType结构体的成员变量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-nativemodule-image-string#成员变量)data为char *类型指针，其指向info结构体内部持有的mimeType地址，释放info会导致该地址对应的内存也被释放。
@@ -1987,7 +1987,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImagePropertyShort(OH_ImageSourceNative 
      
 以短整型类型获取图像属性的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/kiUJqTV4S92T1nen36fYqA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/OpD-g090RmSrd_lkN5o_iw/note_3.0-zh-cn.png)       
        
 读取DNG格式图片时，该接口对部分key有特殊处理。以下字段的字符串取值请参考[变量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#变量)中定义的OHOS_IMAGE_PROPERTY_XXX系列常量的值：
        
@@ -2055,7 +2055,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImagePropertyLong(OH_ImageSourceNative *
      
 以长整型类型获取图像属性的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/DTpa4Y3wT02V2EGrRN14UQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/e3Gf0q9JTw2mDGf-k37a9A/note_3.0-zh-cn.png)       
        
 读取DNG格式图片时，该接口对部分key有特殊处理。以下字段的字符串取值请参考[变量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#变量)中定义的OHOS_IMAGE_PROPERTY_XXX系列常量的值：
        
@@ -2123,7 +2123,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImagePropertyDouble(OH_ImageSourceNative
      
 以浮点型类型获取图像属性的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/g7goYew4QkqQ0kkbkHElyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/B1EAEfYLQByWlIVqN4oy1A/note_3.0-zh-cn.png)       
        
 读取DNG格式图片时，该接口对部分key有特殊处理。以下字段的字符串取值请参考[变量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#变量)中定义的OHOS_IMAGE_PROPERTY_XXX系列常量的值：
        
@@ -2220,7 +2220,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImagePropertyArraySize(OH_ImageSourceNat
           | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)          |           
 IMAGE_SUCCESS：执行成功。
           
-IMAGE_SOURCE_INVALID_PARAMETER：source、key、value或size为nullptr。
+IMAGE_SOURCE_INVALID_PARAMETER：source、key或size为nullptr。
           
 IMAGE_SOURCE_UNSUPPORTED_MIME_TYPE：不支持查询当前mimetype的图像属性。
           
@@ -2241,7 +2241,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImagePropertyString(OH_ImageSourceNative
      
 以字符串类型获取图像属性的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/gfSDs5p8QNiwgCWm6AifrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/rAdVyCMzSxuCeCjdpny7gQ/note_3.0-zh-cn.png)       
        
 读取DNG格式图片时，该接口对部分key有特殊处理。以下字段的字符串取值请参考[变量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#变量)中定义的OHOS_IMAGE_PROPERTY_XXX系列常量的值：
        
@@ -2311,7 +2311,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImagePropertyIntArray(OH_ImageSourceNati
      
 以整型数组类型获取图像属性的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/rlavq5YqSjmaUblBQKQi9g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/8YAxH2gCQQm5G1jCHOow2g/note_3.0-zh-cn.png)       
        
 读取DNG格式图片时，该接口对部分key有特殊处理。以下字段的字符串取值请参考[变量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#变量)中定义的OHOS_IMAGE_PROPERTY_XXX系列常量的值：
        
@@ -2381,7 +2381,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImagePropertyDoubleArray(OH_ImageSourceN
      
 以浮点型数组类型获取图像属性的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Css_EvY3SFiL6Qvgh5yaCA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/DDqj5548TLCLGnSpfMZwVg/note_3.0-zh-cn.png)       
        
 读取DNG格式图片时，该接口对部分key有特殊处理。以下字段的字符串取值请参考[变量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#变量)中定义的OHOS_IMAGE_PROPERTY_XXX系列常量的值：
        
@@ -2451,7 +2451,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImagePropertyBlob(OH_ImageSourceNative *
      
 以二进制对象类型获取图像属性的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/MKe2LB3GQguvMo4n57yI_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/X5yTXc-VQfiXWGCyyiKjGQ/note_3.0-zh-cn.png)       
        
 读取DNG格式图片时，该接口对部分key有特殊处理。以下字段的字符串取值请参考[变量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#变量)中定义的OHOS_IMAGE_PROPERTY_XXX系列常量的值：
        

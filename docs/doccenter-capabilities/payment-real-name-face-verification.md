@@ -15,7 +15,7 @@
      
 人脸核身实人验证页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/miih9AsWSJOquc4m2uZrfg/zh-cn_image_0000002793038190.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/gJE0_qejQsi5mRVxUMx-bQ/zh-cn_image_0000002805986618.png)
     
     
      []()[]()     
@@ -53,7 +53,7 @@
      
 开发者通过接入人脸核身实人验证能力，可以简便快捷的实现用户信息验证及本人操作的验证。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8pz-kns7R7KSMDzHhbiQvA/zh-cn_image_0000002792878220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/jBtCQQDBSWmlLfieEZdUGw/zh-cn_image_0000002834466301.png)
      
       
 -        
@@ -121,7 +121,7 @@ Payment Kit服务端返回人脸核身实人验证结果给开发者服务端。
      []()[]()     
 #### 接口说明
      
-拉起用户人脸核身实人验证页面的接口。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-realnameservice#startfaceverification)。
+拉起用户人脸核身实人验证页面的接口。具体API说明详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-realnameservice#startfaceverification)。
      
       
                

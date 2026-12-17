@@ -5,7 +5,7 @@
  
 
 ```c
-typedef struct  {...} OH_Rdb_Config
+typedef struct OH_Rdb_Config {...} OH_Rdb_Config
 ```
   
 []()[]()

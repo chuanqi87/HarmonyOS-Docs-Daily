@@ -30,7 +30,7 @@ picker是滑动选择器组件，类型支持普通选择器、日期选择器�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/-1GnVXmYRg-ji2j_FFviNA/zh-cn_image_0000002792877024.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/JAsdf0llTs-N8fKPTpcyqA/zh-cn_image_0000002834385093.gif)
     
     
      []()[]()     
@@ -72,9 +72,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/18FLs6Q7SB6rAlocBTwYqg/zh-cn_image_0000002821836931.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/8H0e0bz7SpCp7d7kWl4JZw/zh-cn_image_0000002805985400.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/AJa-28Q3R7ilKQvYgfgkBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/WlKsz2YOTUehKX5lpc516A/note_3.0-zh-cn.png)       
        
 普通选择器设置取值范围时，需要使用数据绑定的方式。
       
@@ -89,8 +89,8 @@ picker组件的hours属性用于设置时间显示格式，支持12小时制和2
 ```html
 <!-- xxx.hml -->
 <div class="container">
-  <picker id="picker_time" type="time" value="12-hour format" hours="12" onchange="timeonchange"  class="pickertime"></picker>
-  <picker id="picker_time" type="time" value="24-hour format" hours="24" onchange="timeonchange"  class="pickertime"></picker>
+  <picker id="picker_time_12" type="time" value="12-hour format" hours="12" onchange="timeonchange"  class="pickertime"></picker>
+  <picker id="picker_time_24" type="time" value="24-hour format" hours="24" onchange="timeonchange"  class="pickertime"></picker>
 </div>
 ```
      
@@ -111,9 +111,9 @@ picker组件的hours属性用于设置时间显示格式，支持12小时制和2
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/NcwUexipRwiGgvlvMHhcPA/zh-cn_image_0000002821756933.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/zUFe_CnoSrqPk0A8KSmuNA/zh-cn_image_0000002834465087.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/rBFE4TbOQq--FMwPqTlLTA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ft1ay6F6QD2jUQwnR7Mnsg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -179,7 +179,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/TX6xMdODSQ67Hr_2U7hjtQ/zh-cn_image_0000002793036996.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/-maSiI-eT_C8QQdOLA-XOw/zh-cn_image_0000002806145338.gif)
     
     
      []()[]()     
@@ -308,4 +308,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/V_OqdcZFRR-zhj0fa_yakg/zh-cn_image_0000002792877026.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/2HxFM-4GSX2r-7jgu-MrYg/zh-cn_image_0000002834385095.gif)

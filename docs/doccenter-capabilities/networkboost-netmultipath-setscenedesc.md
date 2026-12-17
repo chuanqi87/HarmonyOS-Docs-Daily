@@ -31,7 +31,7 @@
 -        
 导入Network Boost Kit模块。
        
-```typescript
+```TypeScript
 import { netBoost } from '@kit.NetworkBoostKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -40,7 +40,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 设置业务场景。
        
-```typescript
+```TypeScript
 try {
   let sceneDesc : netBoost.SceneDesc = {
     // scene: 'realtimeVoice' 表示实时语音业务场景，可通过业务需求配置; sceneEvent: SCENE_EVENT_ENTER 表示进入场景事件
@@ -48,7 +48,9 @@ try {
     sceneEvent : netBoost.SceneEvent.SCENE_EVENT_ENTER
   }
   netBoost.setSceneDesc(sceneDesc);
+  // ...
 } catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```

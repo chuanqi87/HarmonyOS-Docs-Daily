@@ -17,11 +17,11 @@
 
 操作日志中主要包含操作时间、日志级别、操作人id（userId）、终端IP（ip）、操作资源（resource）、操作方法名（event）以及操作结果（result），其文件保存个数最多为180个。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/HvtrCJKHRd2QqnD3XOCGGA/zh-cn_image_0000002808884785.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/CJUBSjuXSMe6xSEYymLr8g/zh-cn_image_0000002793023524.png)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/O9xG4NpGQWuvwQ5ZrFaQOg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/30Bn9dpdRHWi30pgOjgSow/note_3.0-zh-cn.png) 
 
 操作方法名(event)： 当在ohpm-repo管理界面执行操作时，会在operate.log文件生成操作数据，操作方法名即该操作涉及的方法名，例如login即表示登录操作，analyzePackage即表示上传包时对包的解析操作。
  
@@ -249,7 +249,7 @@ editPackageReadPolicy
 
 运行日志中主要包含操作时间、日志级别以及日志信息，其文件保存个数最多为30个。运行日志定义了日志级别：all，trace，debug，info，warn，error，fatal，mark和off。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/pNred-KpT0SWCEXZPFinkQ/zh-cn_image_0000002808764693.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/hQ80yPBSRUOAMfrUG71nVA/zh-cn_image_0000002792863552.png)
  
 
  

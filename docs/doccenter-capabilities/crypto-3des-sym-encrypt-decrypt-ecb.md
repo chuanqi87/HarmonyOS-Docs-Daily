@@ -13,23 +13,23 @@
      
       
 -        
-调用[cryptoFramework.createSymKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为3DES、密钥长度为192位的对称密钥（SymKey）。
+调用[cryptoFramework.createSymKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为3DES、密钥长度为192位的对称密钥（SymKey）。
        
 如何生成3DES对称密钥，开发者可参考下文示例，并结合[对称密钥生成和转换规格：3DES](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#section3des)和[指定二进制数据转换对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-convert-binary-data-to-sym-key)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
       
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'3DES192|ECB|PKCS7'，创建对称密钥类型为3DES192、分组模式为ECB、填充模式为PKCS7的Cipher实例，用于完成加密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'3DES192|ECB|PKCS7'，创建对称密钥类型为3DES192、分组模式为ECB、填充模式为PKCS7的Cipher实例，用于完成加密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey），初始化加密Cipher实例。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为加密（CryptoMode.ENCRYPT_MODE），指定加密密钥（SymKey），初始化加密Cipher实例。
        
 ECB模式无加密参数，传入null。
       
       
 -        
-调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
+调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（明文）。
        
         
 - 当数据量较小时，可以在init完成后直接调用doFinal。
@@ -41,7 +41,7 @@ ECB模式无加密参数，传入null。
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取加密后的数据。
        
         
 - 已使用update，data传入null。
@@ -55,19 +55,19 @@ ECB模式无加密参数，传入null。
      
       
 -        
-调用[cryptoFramework.createCipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'3DES192|ECB|PKCS7'，创建对称密钥类型为3DES192、分组模式为ECB、填充模式为PKCS7的Cipher实例，用于完成解密操作。
+调用[cryptoFramework.createCipher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatecipher)，指定字符串参数'3DES192|ECB|PKCS7'，创建对称密钥类型为3DES192、分组模式为ECB、填充模式为PKCS7的Cipher实例，用于完成解密操作。
       
       
 -        
-调用[Cipher.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（CryptoMode.DECRYPT_MODE），并指定解密密钥（SymKey）初始化解密Cipher实例。ECB模式无加密参数，调用时直接传入null。
+调用[Cipher.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-1)，设置模式为解密（CryptoMode.DECRYPT_MODE），并指定解密密钥（SymKey）初始化解密Cipher实例。ECB模式无加密参数，调用时直接传入null。
       
       
 -        
-调用[Cipher.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
+调用[Cipher.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-1)，更新数据（密文）。
       
       
 -        
-调用[Cipher.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
+调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)，获取解密后的数据。
       
      
      
@@ -129,10 +129,12 @@ async function main() {
       console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
     } else {
       console.error('decrypt failed');
+      // ...
     }
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -185,10 +187,12 @@ function main() {
       console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
     } else {
       console.error('decrypt failed');
+      // ...
     }
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```

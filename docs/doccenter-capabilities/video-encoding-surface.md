@@ -23,7 +23,7 @@ Surface主要是用于管理、传递图形和媒体的共享内存，具体场�
  
 Surface分为生产者ProducerSurface和消费者ConsumerSurface。NativeWindow作为生产者ProducerSurface，进行图像/媒体数据的传递。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/4WDIOIwVSWCvqrmTdglR2w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/o3_wYODNTZCpdt-CYUfVaQ/note_3.0-zh-cn.png) 
  
 相对于Buffer模式，Surface模式避免了进程之间的媒体数据拷贝，所以Surface模式的性能会更高。
   
@@ -31,7 +31,7 @@ Surface分为生产者ProducerSurface和消费者ConsumerSurface。NativeWindow�
  
 Surface轮转流程如下所示，生产者先申请到一块Buffer，填充数据后将Buffer返回给BufferQueue。在触发回调函数后，通知消费者Buffer已经被生产者填充好数据。之后，消费者可以获取填充好数据的Buffer，直到不再需要该Buffer后，释放对应的Buffer。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/sSq0UL54TS2nsdULcy6TwQ/zh-cn_image_0000002793037572.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/5p6-7mOVQ0uszf4u6Uk6kg/zh-cn_image_0000002834385683.png)
  
 视频编码器提供了获取NativeWindow的接口，通过NativeWindow可以将相机产生的数据与视频编码器进行对接。视频编码器作为消费者，将Buffer数据进行消费编码，从而实现视频编码的操作。下面我们将通过相机录制和屏幕录制，介绍基于Surface模式进行视频编码。
  
@@ -67,7 +67,7 @@ Surface模式是通过NativeWindow包含的Surface传递录屏数据进行视频
 - 将从编码器中获取的NativeWindow对象设置给AVScreenCapture，启动屏幕录制。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ParIp7hrRJaG7V6lLsMrsw/zh-cn_image_0000002792877602.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/g_u9KgAHTwmTYZWzvw5e1Q/zh-cn_image_0000002805985992.png)
  
   
 []()[]()
@@ -362,7 +362,7 @@ void CAVScreenCaptureToStream::StartScreenCapture(int32_t outputFd, int32_t vide
 - 创建并启动编码输出子线程。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/X03bnuJOT-C4Z8EeRGPxFg/zh-cn_image_0000002821837509.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/85nc77sER36yYXovMLdGcQ/zh-cn_image_0000002834465675.png)
  
   
 []()[]()

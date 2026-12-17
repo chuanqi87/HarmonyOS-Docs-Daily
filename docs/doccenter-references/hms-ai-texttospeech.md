@@ -938,7 +938,7 @@ struct Page {
      
 pause(): void
      
-关闭引擎，释放引擎资源。
+暂停语音播报，仅在语音播报时使用，在合成模式下调用此接口无作用。
      
 系统能力： SystemCapability.AI.TextToSpeech
      
@@ -997,7 +997,7 @@ struct Page {
      
 resume(): void
      
-关闭引擎，释放引擎资源。
+恢复语音播报，仅在语音播报被暂停之后调用，在合成模式下调用无作用。
      
 系统能力： SystemCapability.AI.TextToSpeech
      
@@ -1300,7 +1300,7 @@ onData?: OnDataCallback
      
 合成播报过程中回调此接口，返回请求ID，音频流信息，音频附加信息如格式、时长等。若需要返回音频流信息，请实现此接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/bbC-lMzaTVWvuQLnoEtlug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/rqd8vVOuTe2-oneHyq8Pog/note_3.0-zh-cn.png)       
        
 调用方在播放音频前需要按照[sequence](#synthesisresponse)对音频流进行排序, 避免播放时音频流顺序错乱。
        
@@ -1891,7 +1891,7 @@ on(type: 'cancel', callback: Callback<string>): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Jq5ik9AqTWmXiK4_i59blw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/AxpoXGBvSkuU3Ml71RFacg/note_3.0-zh-cn.png)       
        
 点击下载同意弹窗上的“取消”按钮不会触发此回调。
       

@@ -28,7 +28,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/KHyu9V5MSX6oM1iogkdrXw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/DXCrwG6sTOOBa7GNeORdJQ/note_3.0-zh-cn.png) 
  
 该组件从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -293,4 +293,4 @@ struct SettingsItem {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/XdyPr0BmQS29Woss3JqPhA/zh-cn_image_0000002793039800.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/J67_nogkS-yzGOZk_6cVUw/zh-cn_image_0000002834387889.png)

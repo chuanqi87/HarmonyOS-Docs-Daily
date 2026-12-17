@@ -4,11 +4,11 @@
 # ChipV2
    
     
-ChipV2是提供丰富样式和交互能力的操作块组件，支持前缀图标、后缀图标、激活状态、关闭按钮等特性，支持Symbol和Image两种图标类型，并提供完善的无障碍访问能力。该组件适用于搜索历史记录、邮件发送列表、标签选择、过滤器、联系人展示等场景。
+ChipV2是提供丰富样式和交互能力的操作块组件，支持前缀图标、后缀图标、激活状态、关闭图标等特性，支持Symbol和Image两种图标类型，并提供完善的无障碍访问能力。该组件适用于搜索历史记录、邮件发送列表、标签选择、过滤器、联系人展示等场景。
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以更灵活地控制组件的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Me0uMTKlTK2Q1rTbc15meg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/oYrdG8CeRHSIdMjBoteGvA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -134,7 +134,7 @@ ChipV2前缀图标。
           
 值为undefined时，按默认值处理。
           
-图标为Symbol类型时，fontColor默认值为：normalFontColor：[$r('sys.color.chip_usually_icon_color')]、activatedFontColor：[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。
+图标为Symbol类型时，非激活态下图标颜色fontColor默认值为[$r('sys.color.chip_usually_icon_color')]，激活态下图标颜色fontColor默认值为[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。
           
 图标为Image类型时，fillColor默认值为：$r('sys.color.chip_usually_icon_color')，activatedFillColor默认值为：$r('sys.color.chip_active_icon_color')，fillColor和activatedFillColor对颜色的解析与Image组件保持一致。仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效；非SVG图片不应用默认值。
           
@@ -150,7 +150,7 @@ ChipV2后缀图标。
           
 说明：当suffixIcon有传入参数时，allowClose属性不生效。
           
-图标为Symbol类型时，fontColor默认值为：normalFontColor：[$r('sys.color.chip_usually_icon_color')]、activatedFontColor：[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。
+图标为Symbol类型时，非激活态下图标颜色fontColor默认值为[$r('sys.color.chip_usually_icon_color')]，激活态下图标颜色fontColor默认值为[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。
           
 图标为Image类型时，fillColor默认值为：$r('sys.color.chip_usually_icon_color')，activatedFillColor默认值为：$r('sys.color.chip_active_icon_color')。fillColor和activatedFillColor对颜色的解析与Image组件保持一致，仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效。
           
@@ -180,7 +180,7 @@ true：关闭图标显示；false：关闭图标不显示。
           
 - 无障碍默认值：无无障碍描述。
           
-fontSize不支持百分比设置，异常值按默认值处理。
+fontSize不支持百分比设置，传入百分比时按默认值处理。
           
 值为undefined时，按默认值处理。
           
@@ -1502,7 +1502,7 @@ ChipV2ImageIcon定义图标图片的基类。
                  
         
           | size          | [SizeT](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-graphics#sizett12)<[LengthMetrics](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-graphics#lengthmetrics12)>          | 否          | 是          |           
-图标大小，不支持百分比。异常值按默认值处理。
+图标大小，不支持百分比。传入百分比时按默认值处理。
           
 默认值：
           
@@ -1575,7 +1575,7 @@ ChipV2ImageIcon的构造函数。
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | config          | [ChipV2ImageIconConfig](#chipv2imageiconconfig)          | 是          | 图标共通属性配置，用于设置Image类型图标的基本显示属性，包含src、size、fillColor、activatedFillColor等配置项。        
+          | config          | [ChipV2ImageIconConfig](#chipv2imageiconconfig)          | 是          | 图标通用属性配置，用于设置Image类型图标的基本显示属性，包含src、size、fillColor、activatedFillColor等配置项。        
              
      
     
@@ -2143,7 +2143,7 @@ ChipV2AccessibilityConfig定义无障碍属性配置。
      []()[]()     
 #### ChipV2Size
      
-ChipV2Size是ChipV2可指定的尺寸类型，如普通型ChipV2。
+ChipV2Size是ChipV2可指定的尺寸类型，如普通尺寸ChipV2。
      
 起始版本： 26.0.0
      
@@ -2255,7 +2255,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ECGLxt_ITQ6evSYp_9tdGA/zh-cn_image_0000002793039340.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/DO8ksuv7RvOYHv2X76mkUA/zh-cn_image_0000002834387441.png)
     
     
      []()[]()     
@@ -2322,7 +2322,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/saS_RQ95TW2TtO0z76eocg/zh-cn_image_0000002792879370.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/aUrvm4AETnCKIBSo7qZ2DQ/zh-cn_image_0000002805987752.gif)
     
     
      []()[]()     
@@ -2383,7 +2383,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/_yvdznH8RNOOZ_WFLMYs8A/zh-cn_image_0000002821839277.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4M9jMGvETFiHEqqd4geUeg/zh-cn_image_0000002834467441.gif)
     
     
      []()[]()     
@@ -2428,7 +2428,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/zFlY0ZPpQxaafvLDJis__Q/zh-cn_image_0000002821759277.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/xVrVW1xRSti_3VbyYLI79A/zh-cn_image_0000002806147686.gif)
     
     
      []()[]()     
@@ -2457,7 +2457,6 @@ struct Index {
     borderRadius: LengthMetrics.resource($r('sys.float.ohos_id_corner_radius_button')),
     enabled: true,
   });
-  @Local currentPadding: number = 20;
 
   @Builder
   NavigationTitle() {
@@ -2489,4 +2488,4 @@ struct Index {
      
 该示例配图为高算力设备强档效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/iNqwE5QES2OCwPVnl3vdYg/zh-cn_image_0000002793039342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/z44CvDWyRXCWRkUeTrPSZA/zh-cn_image_0000002834387443.png)

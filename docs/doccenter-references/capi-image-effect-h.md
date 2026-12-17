@@ -415,6 +415,8 @@ OH_EffectFilter *OH_ImageEffect_ReplaceFilter(OH_ImageEffect *imageEffect, uint3
                       
           | [OH_ImageEffect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-imageeffect-oh-imageeffect) *imageEffect          | 效果器指针。        
         
+          | uint32_t index          | OH_EffectFilter创建和替换的位置。        
+        
           | const char *filterName          | 滤镜名。        
              
      

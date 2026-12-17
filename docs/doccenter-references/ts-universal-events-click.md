@@ -6,7 +6,7 @@
     
 点击事件用于监听组件被点击时触发的交互行为，开发者可通过该事件获取点击位置、触发来源等点击事件信息，并可在支持的接口中设置点击手势移动阈值，适用于处理组件点击响应、区分触发来源和控制点击识别范围的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/WCJCncxDQoSclhrsoRYMKQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/q_VSBBYhRSWeX5kM7j75eQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -43,7 +43,7 @@ onClick(event: Callback<ClickEvent>, distanceThreshold: number): T
      
 卡片能力： 从API version 12开始，该接口支持在ArkTS卡片中使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/8qqBjRvjQVS-_SfQBEGtfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/gKpdOTw3SGapAuj1KhqgwA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -91,7 +91,7 @@ onClick(event: Callback<ClickEvent>, distanceThreshold: number): T
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/BGWrvBSBRQeg5n7mS83Wcw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/yyJyCq9VSiOM7sokOvH9AQ/note_3.0-zh-cn.png)       
        
 如果执行滑动操作，但滑动距离未超过点击事件移动阈值，并且抬手时手指在组件热区范围内，也会触发点击事件。
       
@@ -119,7 +119,7 @@ onClick(event: (event: ClickEvent) => void): T
      
 卡片能力： 从API version 9开始，该接口支持在ArkTS卡片中使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/oRy-q_W8QLaiErRmfC9EZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/ILM_n8-FQmapDAoI_Q0JLA/note_3.0-zh-cn.png)       
        
 从API version 9开始，使用卡片能力时存在以下限制：
        
@@ -519,7 +519,7 @@ getModifierKeyState?(keys: Array<string>): boolean
      
 获取修饰键按压状态，可用于在手势事件处理中判断Ctrl、Alt、Shift修饰键是否被按下，以处理组合键交互逻辑。报错信息请参考以下错误码。支持修饰键'Ctrl'|'Alt'|'Shift'。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/0Mmmtin_QhepjwNIHosqGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/We3NGfcoRkievRrlgnKODQ/note_3.0-zh-cn.png)       
        
 此接口不支持在手写笔场景下使用。
       
@@ -639,7 +639,7 @@ struct ClickExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/NkW9xG1rTxqqS-_g-86bsA/zh-cn_image_0000002793038642.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hSuUpx7pRaeuWreUpm49-Q/zh-cn_image_0000002834386765.gif)
     
     
      []()[]()     
@@ -677,4 +677,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/DJ5DSObuT5G_Xf15hyBhIw/zh-cn_image_0000002821838575.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/sAN4EJQ9T5ah5_1N0fgqhA/zh-cn_image_0000002834466755.gif)

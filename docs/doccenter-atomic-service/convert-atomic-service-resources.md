@@ -10,19 +10,19 @@
 - 
 []()[]()在DevEco Studio顶部菜单栏中选择“Tools> ASCF Devtools > ASCF Converter”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/VE4erkbRSEW0U6jOAKGV7w/zh-cn_image_0000002797159468.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/eLTTxOJ3SZ2Eb2Gv9wY7Hg/zh-cn_image_0000002807303120.png)
   
 
 - 
 []()[]()选择元服务源码目录和输出目录。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/XHF6QapkSAKMsxwNS3GYgA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/knLoHY8lTh6RIJAHEdBRQw/caution_3.0-zh-cn.png) 
  
 在转换之前，请确保ascf目录为空，避免覆盖已有的代码。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/LWQm5x-jTAKvxj8uRSMvJg/zh-cn_image_0000002796999528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/9mKsk0_FRmSxJAax5mIu9w/zh-cn_image_0000002835422851.png)
   
 
 - 

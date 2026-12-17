@@ -13,26 +13,26 @@
 
  
 
-- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/I6_e318FSQaz2A10dbNGaA/zh-cn_image_0000002779407190.png)按钮，或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/nNeHY94gTs6TQLoDCheqLQ/zh-cn_image_0000002779567164.png)按钮，选择MCP > MCP Market。
+- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Gh8nQmDeT7-fVkCbMfzacw/zh-cn_image_0000002821823493.png)按钮，或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/MDmgsoUpRtChucY3jeCBRA/zh-cn_image_0000002792863580.png)按钮，选择MCP > MCP Market。
 
 - 添加和开启所需的MCP工具。
 
-- 返回到CodeGenie首页，在对话区域输入“/”，在弹出的菜单中选择“Project ”，输入所需的描述，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/CCIKc7iJSnmAy2eJ-R3NEQ/zh-cn_image_0000002779567166.png)发送后等待回复。
+- 返回到CodeGenie首页，在对话区域输入“/”，在弹出的菜单中选择“Project ”，输入所需的描述，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/driru1T5R-m32f6Q4womyQ/zh-cn_image_0000002793023552.png)发送后等待回复。
 
  
 示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/FCZpU15CTaGisEIx9BXQXA/zh-cn_image_0000002808886833.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/2JsfUupCRNWNN0cUr7LYOA/zh-cn_image_0000002821823501.gif)
  
 []()[]()
 #### 调用LSP工具
 
-在对话区域输入“/”，在弹出的菜单中选择“Project ”，输入所需的描述，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/TS6GKiEBSiu1FdHoJ9GGQw/zh-cn_image_0000002808766751.png)发送后等待回复。
+在对话区域输入“/”，在弹出的菜单中选择“Project ”，输入所需的描述，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/CqtUQRfwQr2x5oMZsUQsqg/zh-cn_image_0000002792863588.png)发送后等待回复。
  
 示例：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/ejtBsNlXSpOQoE5YM1nyqg/zh-cn_image_0000002779407188.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/njjEjNEtQ-qe67YnkXqGqg/zh-cn_image_0000002821743489.gif)
  
 []()[]()
 #### 语义检索
@@ -43,9 +43,9 @@
 
 - 点击Apply或点击OK，开启语义检索功能。
 
-- 在对话区域输入“/”，在弹出的菜单中选择“Project ”，输入所需的描述，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/TixToyAATNOQGWHoUCDL1w/zh-cn_image_0000002779407186.png)发送后等待回复。
+- 在对话区域输入“/”，在弹出的菜单中选择“Project ”，输入所需的描述，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/RNS97ezNTfm3IItedQx8Jg/zh-cn_image_0000002793023558.png)发送后等待回复。
 
  
 示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/g-IT83gMSVqC7qCqzEUgAQ/zh-cn_image_0000002779567168.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/2nCjV62FSyGhjjgGYbvmpQ/zh-cn_image_0000002821743497.gif)

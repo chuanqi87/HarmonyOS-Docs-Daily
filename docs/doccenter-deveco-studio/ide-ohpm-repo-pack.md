@@ -63,4 +63,4 @@ ohpm-repo pack D:\ohpm-repo
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/asPSFSNySXSmtY33eDo2zw/zh-cn_image_0000002779565084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Q-fBcF72RsaIESUDtomVEw/zh-cn_image_0000002792863492.png)

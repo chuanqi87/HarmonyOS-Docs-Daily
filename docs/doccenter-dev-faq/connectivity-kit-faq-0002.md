@@ -10,7 +10,7 @@ A：方案一：
  
 在BLE扫描距离范围内扫描时，可以通过扫描过滤参数[ScanFilter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-ble#scanfilter)来过滤出目标设备，如设备的随机MAC地址、设备名称、serviceUUID等，可以快速找到目标设备。如果已经连接过，可以将随机MAC地址或deviceName保存起来，下次可以直接用保存的信息去过滤扫描。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/gw5CA4wpR7CO9Ad5m0pMpQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/g2AozVdtQ-yul5GoryJ6bg/note_3.0-zh-cn.png) 
 
 该随机MAC在如下情况会改变：已配对设备取消配对后重新扫描或蓝牙服务下电时，该随机地址会变更，若和该设备地址配对成功后，该地址不会变更，参考[ble.getConnectedBLEDevices](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-ble#blegetconnectedbledevices)。
  
@@ -101,7 +101,7 @@ duration: 3000
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/uml6yecdSE-utZJQc2f14g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/5pvIoHVMRxqgd3VfsxtS-Q/note_3.0-zh-cn.png) 
 
 使用蓝牙能力时，需要在module.json5中添加ohos.permission.ACCESS_BLUETOOTH权限。
  
@@ -493,8 +493,6 @@ this.stopScan();
 方案二：
  
 [ble.startBLEScan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-ble#blestartblescan)发起BLE扫描流程时，可以选择SCAN_MODE_LOW_LATENCY扫描模式，减少蓝牙扫描的时间，提高扫描发现效率。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/znuD0YiGTKm7e16EUUQ1Bg/zh-cn_image_0000002765862042.png)
  
 方案三：
  

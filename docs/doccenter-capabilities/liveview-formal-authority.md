@@ -10,39 +10,39 @@
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择“开发与服务”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/z2uYNeMMRHCEXcXvs1QPLA/zh-cn_image_0000002821757993.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/L67uCOazQCWbnOhtmQKHaQ/zh-cn_image_0000002834386171.png)
   
 
 - 
 在项目列表中找到需要开通实况窗的项目。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/iENzVJEURGmvDz7Mnw2o8A/zh-cn_image_0000002793038056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/2As63sdqS0GPBNPbCP4NYw/zh-cn_image_0000002805986484.png)
   
 
 - 
 通过“增长 > 推送服务 > 配置”导航到“配置”页签，选择需要开通实况窗的应用，并点击“实况窗”的“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/fFMqWt-ER5ON0pCUmrJjrQ/zh-cn_image_0000002821837997.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/SEboQX4XRLqqZBnVGFxk1w/zh-cn_image_0000002806146418.png)
   
 
 - 
 开发者可点击开通实况窗权限，进入实况窗介绍页面，点击“立即申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/R5xVp4b7S9O-3i0b0yNvag/zh-cn_image_0000002821757999.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/InFl4qucT6KKNOyb6Q_twg/zh-cn_image_0000002834386177.png)
   
 
 - 
 点击“立即申请”后进入实况窗页面。可点击“应用场景”列表中各场景的“申请”按钮，按需申请开通实况窗权益。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/L5awKXQ3R_WnLInoJVgzzw/zh-cn_image_0000002793038062.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/YEX4BHH-SWyf1idp08YWdw/zh-cn_image_0000002805986490.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lObTz4xKTNO5k1zSLk6QsA/zh-cn_image_0000002792878092.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/p1yjqGZ5SGKgxCc7BxXqjQ/zh-cn_image_0000002834466173.png)
   
 
 - 
 按要求填写场景的描述信息、场景接入方案和备注信息后提交申请，等待审批结果即可。可参见[实况窗权益申请填写要求](#实况窗权益申请填写要求)进行申请。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/uCVNO6kBR-uh42A45oCKvA/zh-cn_image_0000002821837999.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/mjSV69BJTS-RiPtDxPXwrQ/zh-cn_image_0000002806146420.png)
   
 
   
@@ -64,7 +64,7 @@
 展示节点：呼叫司机、司机赶来、司机到达上车点、前往目的地、到达目的地-待支付、到达目的地-已支付
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/53pbapEGQ7-qTl68_XLYPA/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/za-w7dR4Qcuy-GW_MhsqsA/notice_3.0-zh-cn.png) 
  
 若开发者的应用内支持使用其他应用的小程序，需明确说明本次申请的场景使用范围是否涉及到其他应用的小程序。若涉及，开发者需确保不会出现同一个任务多端推送实况窗的体验，在提交申请时需在附件中一并附上如下内容：
   
@@ -90,7 +90,7 @@
  
 示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/2o3N0EoNTfW89lSMQfpPgw/zh-cn_image_0000002821758001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/c3F6NLcWSrmDND4bjEnMBQ/zh-cn_image_0000002834386179.png)
  
 实况窗接入方案请需满足《实况窗设计规范》中的要求，开发者可按照模板进行设计。
  
@@ -128,6 +128,6 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/eav0zvmsQmC_LXlk6vpiyA/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/se5O_zrMQQiHKZ-7ESiwYQ/notice_3.0-zh-cn.png) 
  
 开通正式权益涉及方案评审与测试验收，方案评审阶段通过后，须开发者配合测试验收（如提供验收方式和验收版本）。整个流程周期约15个工作日，请留意[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)平台申请结果或邮箱。

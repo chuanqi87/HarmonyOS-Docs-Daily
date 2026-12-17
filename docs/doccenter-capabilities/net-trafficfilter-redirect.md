@@ -17,7 +17,9 @@
 - VPN透明代理：将需要代理的应用流量无感知地引流到本地或远程代理服务。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Lr-92rvPScSueqRki2Z1dw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/AYSilE4-TM6P9PMfbQmL3A/note_3.0-zh-cn.png)       
+       
+从API版本26.0.0开始支持网络流量重定向能力。
        
 流量重定向能力需要系统权限支持，应用需在module.json5中声明ohos.permission.kernel.TRAFFIC_FILTER权限，并在原生侧调用C API。
       

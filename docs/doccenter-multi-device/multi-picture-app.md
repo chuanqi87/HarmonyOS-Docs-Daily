@@ -9,11 +9,11 @@
 
 本文从当前常见的多设备应用场景中，选取图片美化应用作为典型案例，详细介绍“一多”在实际开发中的应用。
  
-图片美化应用的核心功能是用户交互，主要功能模块包含对话聊天、通讯录和社交圈等。开发者在开发“一多”应用时，常面临多端适配问题。本文针对图片美化应用的常见多端适配问题，提供解决方案。
+片美化应用的实际功能模块，如照片浏览、照片编辑、滤镜等。开发者在开发“一多”应用时，常面临多端适配问题。本文针对图片美化应用的常见多端适配问题，提供解决方案。
  
 应用当前已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7VjhRe7xTR6ggR6TSSZ4Vg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/modO_emPRbyfk3k_YBHACA/note_3.0-zh-cn.png) 
 
 阅读本文前，开发者需熟悉[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -35,7 +35,7 @@
 
 图片美化应用的UX设计可参考社交通讯类多设备响应式设计指南的[拍摄美化类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples3-0000001746498074)章节，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/xVUb6UtAQK6W1rzrVr9mvA/zh-cn_image_0000002610145561.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/K-yMA5QESqO-jFkKhy6SRA/zh-cn_image_0000002806947932.png)
  
  
 []()[]()
@@ -162,13 +162,13 @@ lg、xl
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Cl4O0v1aSgK6eM8iDxBJBg/zh-cn_image_0000002579625668.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/2VLT1ROMQl6jJEZYm-RW9g/zh-cn_image_0000002806947934.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/1IxyA8haSt2mvw_wEF6BWQ/zh-cn_image_0000002579785580.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/IH9ab2PeQy21bK63pKhzAg/zh-cn_image_0000002835387597.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/8S1Y3qwJTFef2KP4Sh9gkg/zh-cn_image_0000002610065453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/BLSZd0FgSCaNgZWVtMfu-A/zh-cn_image_0000002835547575.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/De6OCWpkRg-tAyIWMd-hKQ/zh-cn_image_0000002610145563.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/tkrTA-qGQmKTPAZrjy_96w/zh-cn_image_0000002807107844.png)
   
   
  
@@ -192,7 +192,7 @@ lg、xl
    | 
 侧边导航栏
    | 
-使用[HdsNavigation (导航根视图容器)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation)实现，通过窗口宽度与高宽比，控制窗口变化时，修改mode单双栏显示。
+使用[HdsNavigation (导航根视图容器)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation)实现，通过监听窗口宽度变化，动态修改mode单双栏显示。
   
  
  | 
@@ -242,15 +242,15 @@ lg
   
   
  | 
-消息页
+照片编辑页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/_rUokIOiSKGb83-dcz9LZg/zh-cn_image_0000002579625670.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/iLmCBQZ9T4GAcRSw6nFjrg/zh-cn_image_0000002806947928.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/7BPmQz1qTH6Vc2iXMJBsqw/zh-cn_image_0000002579785582.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/JBEPjtP8TL6j_3yiQaXpDQ/zh-cn_image_0000002835547571.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/b3Niy0SRR4uzN85QbNenHw/zh-cn_image_0000002610065457.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/uAwRlk18Rt6xEsSporIkGA/zh-cn_image_0000002807107846.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/F1zSGs5FQz69PFlpBgpeoA/zh-cn_image_0000002610145565.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/qPLHYAmWTretJjlmHfqI8A/zh-cn_image_0000002835387589.png)
   
   
  
@@ -309,7 +309,7 @@ lg
 
 在照片浏览页面，用户可通过双指缩放手势动态调整图片宫格布局的显示大小。双指向外张开时，宫格放大，每行图片数量减少；双指向内捏合时，宫格缩小，每行图片数量增多。效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/-9eyaSECT_WZuXG7MH7XXA/zh-cn_image_0000002788551508.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qeZ4PgciSwapf_6SW0MKGg/zh-cn_image_0000002835387595.gif)
  
 使用[PinchGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pinchgesture)实现双指捏合手势触发时，动态修改Grid组件的显示列数。开发详情请参考[手势事件](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section182814229423)或[示例代码](#section23671643329)。
  
@@ -345,7 +345,7 @@ lg
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/39h74NF4QYeFcdxBxp-nUw/zh-cn_image_0000002754317059.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/FLxi_AGwTlWzWzq3V73Yvg/zh-cn_image_0000002806947938.png)
  
 界面开发
  
@@ -389,7 +389,7 @@ lg
 
 图片美化应用的照片编辑页主要用于一键套用预设滤镜，以满足用户的个性化表达需求。根据功能设计，将照片编辑页的相关内容划分为3个区域，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/jd5u3IsISwuRzfPihpFHTw/zh-cn_image_0000002610065459.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/y2uvYN_5RL-0BfEG95wkzQ/zh-cn_image_0000002835547569.png)
  
 界面开发
  

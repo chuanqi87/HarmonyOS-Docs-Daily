@@ -3,7 +3,7 @@
 []()[]()  
 # 文件句柄泄漏类问题检测方法
  
-
+ 
 []()[]()
 #### 概述
 
@@ -11,19 +11,19 @@
  
 常见的能生成句柄的系统调用有open、pipe、socket等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/nMPkzzqtQt6CVpJKVKWKAA/caution_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/GmjGBYtATZ6cvm7mHPlOaQ/caution_3.0-zh-cn.png) 
+ 
 为防止句柄泄漏，请务必记得在使用完fd后，调用close方法进行关闭。
- 
+  
 
  
- 
+  
 []()[]()
 #### 实现原理
 
 每个进程打开句柄后，操作系统会在/proc/pid/fd目录下新生成一个链接文件，这个链接文件的名字就是句柄号（进程内唯一的一个数值），通过遍历每个进程下的/proc/pid/fd目录，统计目录下文件个数（进程句柄数），当该进程的句柄数超过系统设置的阈值，则认为是该进程发生了句柄泄漏异常。
  
- 
+  
 []()[]()
 #### 约束和限制
 
@@ -31,25 +31,33 @@
  
 在开发者选项关闭的场景下，只有普通维测信息，即包含按照句柄类型聚类后的个数信息，大概能知道是哪种类型的句柄泄漏。
  
- 
+  
 []()[]()
 #### 检测步骤
 
 如果不知道明确的复现步骤，可以尝试如下方法：
  
 
-- 打开“开发者选项”，同时打开它下面的子开关“系统资源泄漏日志”；
+- 
+打开“开发者选项”，同时打开它下面的子开关“系统资源泄漏日志”。
+  
 
-- 在应用中调用HiDebug.setAppResourceLimit设置fd泄漏上限值，默认为5000，如果想快速复现问题，建议设置成2000左右（不建议设置成1000以下，因为系统框架默认会打开很多文件句柄，过小容易导致误报）；
+- 
+在应用中调用HiDebug.setAppResourceLimit设置fd泄漏上限值，默认为5000，如果想快速复现问题，建议设置成2000左右（不建议设置成1000以下，因为系统框架默认会打开很多文件句柄，过小容易导致误报）。
+  
 
-- 启动[DevEco Testing](https://developer.huawei.com/consumer/cn/deveco-testing/)工具进行稳定性测试，开发者可以选择应用探索测试，如果检测到异常，从工具中能获取到异常日志。
+- 
+启动[DevEco Testing](https://developer.huawei.com/consumer/cn/deveco-testing/)工具进行稳定性测试，开发者可以选择应用探索测试，如果检测到异常，从工具中能获取到异常日志。
+  
 
  
 如果知道明确的复现步骤，可以尝试如下方法：
  
 
-- 修改应用代码，做一个测试按钮，点击这个按钮枚举下进程的所有句柄。
-```screen
+- 
+修改应用代码，做一个测试按钮，点击这个按钮枚举下进程的所有句柄。
+     
+```TypeScript
 import { fileIo, ListFileOptions } from '@kit.CoreFileKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -98,9 +106,11 @@ struct Index {
   }
 }
 ```
- 
+  
 
-- 尝试复现问题，然后点击一下上述代码对应的测试按钮，分析日志输出，看多了哪些句柄。如果句柄增加不明显，可以反复重复本步骤。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/BSvbuaM6SHOev6RsjVgQ8Q/note_3.0-zh-cn.png) 
-
+- 
+尝试复现问题，然后点击一下上述代码对应的测试按钮，分析日志输出，看多了哪些句柄。如果句柄增加不明显，可以反复重复本步骤。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/xaG9ovCGR2qVCeS1RWPtKw/note_3.0-zh-cn.png) 
+  
 这个演示代码只能打印出应用沙箱目录的文件路径，其他系统路径的文件因为权限问题可能会打印不出来，所以只能定位沙箱目录下文件句柄的泄漏问题。

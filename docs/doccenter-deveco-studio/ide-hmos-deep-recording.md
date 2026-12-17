@@ -29,30 +29,30 @@
 - 通过如下两种方式打开Profiler：
 方式一：在鸿蒙电脑DevEco Studio图标上右键，选择调优，打开DevEco Profiler。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hrW6Y1o7TwqQtwg73bM13A/zh-cn_image_0000002820721163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Mw8zuv6MTGC6L9VI4vX2Mw/zh-cn_image_0000002827191213.png)
  
 方式二：打开DevEco Studio后，在菜单栏点击运行 > 调优。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/ssEIvz7sR7OqG2Rl6wL_Hg/zh-cn_image_0000002820681157.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/aQx7ClRnRqW9xgY4VCu_oQ/zh-cn_image_0000002798591372.png)
  
 
 - 选择待调优的设备、应用或进程，以及选择实时监控的模板后，点击右下角立即开始录制，或点击打开文件，导入历史数据。
 录制时若设备不止有一个主进程，还存在Extension或者Render进程，那么您需要再手动选择一个您想要监控的进程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/wn9nDq1_T12V48XVQedoPw/zh-cn_image_0000002820721165.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/cSxsqhQaSqOZeNud60yfiQ/zh-cn_image_0000002827031265.png)
  
 
 - 配置并确认会话环境，录制前单击任务区域启动录制按钮右侧下拉三角可以配置录制参数。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/srSlOEERSz-x-ralHcCoCQ/zh-cn_image_0000002792001198.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/qSxrBm9qR362UwEarHPZIw/zh-cn_image_0000002798751290.png)
  
 
 - 启动录制，复现性能劣化场景。
-单击任务窗口左上角的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/BeJRcd9XTVO4G7j63YcI7A/zh-cn_image_0000002820721167.png)按钮启动录制，等待任务状态由初始化变为录制中，在调优设备上操作应用，执行要验证的操作，复现设备性能问题。
+单击任务窗口左上角的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Fpxn5mi0TSaFWs_kMuu10Q/zh-cn_image_0000002798751286.png)按钮启动录制，等待任务状态由初始化变为录制中，在调优设备上操作应用，执行要验证的操作，复现设备性能问题。
  
 录制过程中整个DevEco Profiler不能再点击其他的模板进行操作，如果想录制其他模板，可以结束本次录制重新选择其他模板开始录制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ZUFZYV4gRLuZ5Z3QdWCI9w/zh-cn_image_0000002792001196.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/jd3o0PlqS0yg-wuPcvh-GQ/zh-cn_image_0000002798591374.png)
  
 
 - 录制场景结束，停止录制。
-单击该任务的停止按钮 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/5aSHkIroR3midefVMIcz4w/zh-cn_image_0000002792001200.png)，进入数据解析阶段，所有泳道任务状态由录制中变为解析中，解析结束后右侧区域会显示具体调优内容。解析过程可能包含大量的数据，需要等待一段时间，请耐心等待解析完成。
+单击该任务的停止按钮 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/nsZUsbQWQXu0Rd2Ryky4MA/zh-cn_image_0000002827031267.png)，进入数据解析阶段，所有泳道任务状态由录制中变为解析中，解析结束后右侧区域会显示具体调优内容。解析过程可能包含大量的数据，需要等待一段时间，请耐心等待解析完成。

@@ -7,11 +7,11 @@
      []()[]()     
 #### 接口介绍
      
-开发者可以查阅API文档，获取关键资产查询接口的详细说明：[OH_Asset_Query](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-asset-api-h#oh_asset_query)。
+开发者可以查阅API文档，获取关键资产查询接口的详细说明：[OH_Asset_Query()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-asset-api-h#oh_asset_query)。
      
 在查询关键资产时，关键资产属性的内容参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/WNl-Dfm6RP2ABTZdop72xQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/tGDFU6FjSW2yKVJ-2pab-w/caution_3.0-zh-cn.png)       
        
 下表中“ASSET_TAG_ALIAS”和名称包含“ASSET_TAG_DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
        
@@ -123,7 +123,7 @@
      []()[]()     
 #### 代码示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/-uhaOZO2Sp64nuDp41izAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/UAtbiDI5TAiffQUKnmZJdA/note_3.0-zh-cn.png)       
        
 在查询前，需确保已有关键资产，可参考[指南文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-native-add)新增关键资产，否则将抛出NOT_FOUND错误（错误码24000002）。
       

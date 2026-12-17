@@ -8,7 +8,7 @@
  
 用户证书凭据功能提供了用户级别的证书凭据（包含证书链和私钥）的安全存储、授权管理和签名能力。用户证书凭据的公私钥对存储在[Universal Keystore Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-overview)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/I3e7Q5LHQ5ePN5kM1e6v_g/zh-cn_image_0000002793037340.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/9_Ky-eNqT7KI-OGf9gJCHg/zh-cn_image_0000002806145682.png)
  
 用户证书凭据归属于设备的用户，可以由设备的用户通过系统设置应用进行安装和管理，应用也可以通过API拉起证书管理服务的对话框，引导用户完成安装。
  
@@ -16,7 +16,7 @@
  
 应用在获得用户授权后，可以读取对应用户证书凭据的证书链，及使用对应私钥进行签名，但不能读取私钥数据（保护私钥数据的安全）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/1z52_nTNTcy1di3rakjQ3g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/j0ahOXGDRCOFBHjQIWY_aA/note_3.0-zh-cn.png) 
  
 本开发指导需使用API版本23及以上版本SDK。
   
@@ -59,7 +59,7 @@ import { JSON, util } from '@kit.ArkTS';
   
 调用openInstallCertificateDialog接口可拉起用户证书凭据安装的对话框（certType参数设置为CREDENTIAL_USER），安装页面需要用户输入正确的密钥库文件密码。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/q0p5o1Y-SMK_gbPONqbWvg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/xRcbUkNpSmmyhnnYMGXllw/note_3.0-zh-cn.png) 
   
 用户证书凭据功能当前仅支持RSA、ECC及SM2算法类型的证书和私钥。
   
@@ -75,7 +75,7 @@ openInstallCertificateDialog接口当前只支持P12格式的密钥库文件。
   
 授权成功后，openAuthorizeDialog接口返回已授权的用户证书凭据标识（KeyUri），您的应用可使用该KeyUri使用授权的用户证书凭据。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Z168ONKHQWCImD-9I420_A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/jxBS5L35SeesY-kFJ6uCkg/note_3.0-zh-cn.png) 
   
 您的应用只需要请求用户进行一次授权，但用户可以在系统设置应用取消授权，因此在使用用户证书凭据前，可以先调用isAuthorizedApp接口判断指定的用户证书凭据授权是否仍然有效。
   
@@ -113,7 +113,7 @@ openInstallCertificateDialog接口当前只支持P12格式的密钥库文件。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/CfW9FB-OQZy1293gtRDxgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/jaiA_aLmRx-6fuKPicNyCw/note_3.0-zh-cn.png) 
  
 签名、验签操作支持的参数组合，详见HUKS声明的[签名/验签介绍及算法规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-signing-signature-verification-overview)中RSA、ECC及SM2的描述。
   

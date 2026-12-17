@@ -1589,6 +1589,12 @@ enum Image_ErrorCode
  
  | IMAGE_BAD_PARAMETER = 401  | 无效参数。 
  
+ | OH_IMAGE_ERROR_NOT_SYSTEM_APPLICATION = 202  | 
+权限校验失败。非系统应用调用系统接口。
+ 
+起始版本： 26.0.1
+  
+ 
  | IMAGE_UNSUPPORTED_MIME_TYPE = 7600101  | 不支持的MIME类型。 
  
  | IMAGE_UNKNOWN_MIME_TYPE = 7600102  | 未知的MIME类型。 
@@ -1635,6 +1641,12 @@ PixelMap已被释放。
 不支持的数据格式。
  
 起始版本： 22
+  
+ 
+ | OH_IMAGE_ERROR_DECOMPOSE_FAILED = 7600208  | 
+图像分解失败。
+ 
+起始版本： 26.0.1
   
  
  | IMAGE_ALLOC_FAILED = 7600301  | 申请内存失败。 
@@ -1972,33 +1984,13 @@ Image_ErrorCode OH_PictureMetadata_SetBlobData(OH_PictureMetadata *metadata, uin
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：执行成功。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：metadata或blob为空指针、blobSize为0。
-
--  
-
--   
-
-- IMAGE_UNSUPPORTED_METADATA：不支持的元数据类型。
-
--  
-
--   
-
-- IMAGE_UNSUPPORTED_OPERATION：未能设置二进制数据。
-
--  
-
--   
-
+IMAGE_SUCCESS：执行成功。
+ 
+IMAGE_INVALID_PARAMETER：metadata或blob为空指针、blobSize为0。
+ 
+IMAGE_UNSUPPORTED_METADATA：不支持的元数据类型。
+ 
+IMAGE_UNSUPPORTED_OPERATION：未能设置二进制数据。
   
   
  
@@ -2036,27 +2028,11 @@ Image_ErrorCode OH_PictureMetadata_GetBlobDataSize(OH_PictureMetadata *metadata,
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：执行成功。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：metadata或blobSize为空指针。
-
--  
-
--   
-
-- IMAGE_UNSUPPORTED_METADATA：不支持的元数据类型。
-
--  
-
--   
-
+IMAGE_SUCCESS：执行成功。
+ 
+IMAGE_INVALID_PARAMETER：metadata或blobSize为空指针。
+ 
+IMAGE_UNSUPPORTED_METADATA：不支持的元数据类型。
   
   
  
@@ -2096,33 +2072,13 @@ Image_ErrorCode OH_PictureMetadata_GetBlobData(OH_PictureMetadata *metadata, uin
  | 类型  | 说明 
   
  | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)  | 
-
--   
-
-- IMAGE_SUCCESS：执行成功。
-
--  
-
--   
-
-- IMAGE_INVALID_PARAMETER：metadata或blob为空指针、blobSize为0或小于要求。
-
--  
-
--   
-
-- IMAGE_UNSUPPORTED_METADATA：不支持的元数据类型。
-
--  
-
--   
-
-- IMAGE_UNSUPPORTED_OPERATION：无法获取二进制数据。
-
--  
-
--   
-
+IMAGE_SUCCESS：执行成功。
+ 
+IMAGE_INVALID_PARAMETER：metadata或blob为空指针、blobSize为0或小于要求。
+ 
+IMAGE_UNSUPPORTED_METADATA：不支持的元数据类型。
+ 
+IMAGE_UNSUPPORTED_OPERATION：无法获取二进制数据。
   
   
  

@@ -103,7 +103,7 @@
 - 
 []()[]()已经为项目[创建元服务链接](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-applinking#section48651523147)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/y4bQ4bKmQtqY09kVHUMVzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/8yazwucTTaa1mNmo0CTNbA/note_3.0-zh-cn.png) 
  
 链接有效期最大为90天，超出范围需要进行重新配置发布。
   
@@ -125,7 +125,7 @@
 - 
 []()[]()在HarmonyOS 开发者中心上创建元服务链接。如果需要在拉起目标元服务时，跳转到指定页面，可以在此阶段配置静态自定义参数，具体请参见[创建元服务链接](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-applinking#section48651523147)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/q-yW4QWaTIqVniz-O065cg/zh-cn_image_0000002825418329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/-xUMRgodSvSvT9kEJSUMQw/zh-cn_image_0000002834388313.png)
   
 例如，打开menu页面，在自定义参数中填写页面路径：
   
@@ -133,7 +133,7 @@
 pagePath=pages/menu
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/2nBlcrkZSsq6m80js40MAg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/UuIDHI7DSfSjGEede-EboQ/note_3.0-zh-cn.png) 
   
 
 - 如果需要跳转到分包的页面，则pagePath需要配置为：@bundle:包名（bundleName）/模块名（moduleName）/路径/页面所在的文件名，例如：pagePath=@bundle:com.atomicservice.123456789/library/ets/pages/menu。
@@ -243,7 +243,7 @@ Button('start link', { type: ButtonType.Capsule, stateEffect: true })
 - 
 []()[]()如需直达指定元服务页面，需要配置[options参数](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-atomicserviceoptions)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/HPEa3EZpR96SXgBdTv-FWQ/zh-cn_image_0000002825338307.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/JhKA1B6WRW-JE9qgsQlUUQ/zh-cn_image_0000002805988620.png)
   
 
  

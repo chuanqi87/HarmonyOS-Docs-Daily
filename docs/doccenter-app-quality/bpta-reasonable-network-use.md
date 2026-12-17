@@ -1,25 +1,25 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-network-use)
 
 []()[]()  
-# 网络资源合理使用 
+# 网络资源合理使用
  
 
 无长时任务的应用退到后台时，主动断开TCP和UDP连接。
- 
+  
 []()[]()
 #### 约束
 
 如果应用不主动断开socket连接，系统将强制断开TCP连接。应用返回前台后，需主动重新创建连接。
  
- 
+  
 []()[]()
 #### 示例
 
- 
+  
 []()[]()
 #### [h2]HTTP数据请求
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { http } from '@kit.NetworkKit';
 
@@ -39,13 +39,13 @@ export default class EntryAbility extends UIAbility {
 }
 ```
  
- 
 有关HTTP数据请求相关接口的使用，详情可以参考[使用HTTP访问网络](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/http-request)。
  
+  
 []()[]()
 #### [h2]Socket连接
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { socket } from '@kit.NetworkKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -72,11 +72,11 @@ export default class EntryAbility extends UIAbility {
  
 有关网络Socket相关接口的使用，详情可以参考[使用Socket访问网络](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/socket-connection)。
  
- 
+  
 []()[]()
 #### [h2]WebSocket连接
 
-```screen
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { webSocket } from '@kit.NetworkKit';
 import { BusinessError } from '@kit.BasicServicesKit';

@@ -185,7 +185,7 @@ napi_value NewObject(napi_env env, napi_callback_info info)
     napi_create_string_utf8(env, "Hello from Node-API!", NAPI_AUTO_LENGTH, &value);
     // 将属性设置到对象上
     napi_set_property(env, object, name, value);
-    //result离开作用域后，对象句柄（handle）跟随释放，返回到ArkTS侧的对象由ArkTS侧管理
+    // object离开作用域后，对象句柄（handle）跟随释放，返回到ArkTS侧的对象由ArkTS侧管理
     return object;
 }
 // NewObject调用函数结束后框架层会close scope
@@ -285,7 +285,7 @@ napi_ref 是 napi 中用于管理 ArkTS 对象生命周期的引用类型，分�
 
 获取与reference相关联的ArkTS Object。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/W7gx9p5bTHKJwttOlEk6qg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/CA3-BMoEQqy19HDRQSCwUQ/note_3.0-zh-cn.png) 
  
 由于弱引用（引用计数为0的napi_ref）的释放与gc回收js对象并非同时发生。
   

@@ -113,4 +113,4 @@
 - 内核文件系统：负责文件目录树访问、文件增删改查与占位符文件处理，为占位符文件提供受保护的文件系统语义。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/--GZjwVvQOa98J62SPxjow/zh-cn_image_0000002793037192.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/6PmWoELJQ9i2J9djtTQijw/zh-cn_image_0000002806145534.png)

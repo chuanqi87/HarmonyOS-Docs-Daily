@@ -49,13 +49,13 @@
 - 
 []()[]()检查module type为entry的模块下的module.json5配置文件中的Client ID是否正确，请参考[配置Client ID](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/account-atomic-client-id)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/3UtB-XyCTwek9ssx8P6XVQ/zh-cn_image_0000002825418375.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/xP0UpfA6T0CUvvUwfcSZbQ/zh-cn_image_0000002805988666.png)
   
 
 - 
-[]()[]()检查AppGallery Connect上是否正确配置元服务的指纹证书，详情请见[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933#section7398154810570)。
+[]()[]()检查HarmonyOS 开发者中心上是否正确配置元服务的指纹证书，详情请见[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933#section7398154810570)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/aakCfUnARD6FObeWaaDpRQ/zh-cn_image_0000002825418363.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/5rzuZt4gRcKqWMYU6k8eBA/zh-cn_image_0000002805988654.png)
   
 
 - 
@@ -63,19 +63,19 @@
   
 
 - 
-[]()[]()配置公钥指纹10分钟后，您可通过修改元服务工程 > app.json5中的versionCode触发公钥指纹生效。具体修改方法见下图所示。
+[]()[]()配置公钥指纹10分钟后，您可通过修改元服务工程app.json5中的versionCode触发公钥指纹生效。具体修改方法见下图所示。
   
 
 - 
-[]()[]()调试证书切换为发布证书或发布证书切换为调试证书，需要升级元服务的版本号（修改元服务工程 > app.json5中的versionCode），具体修改方法见下图所示。
+[]()[]()调试证书切换为发布证书或发布证书切换为调试证书，需要升级元服务的版本号（修改元服务工程app.json5中的versionCode），具体修改方法见下图所示。
  
 图1 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/prvSmMpxRzmqzzpESrjMQQ/zh-cn_image_0000002825418361.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/GNONQzQuRn-LD_dTgkcJ9g/zh-cn_image_0000002834388345.png)
   
 图2 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/YWs1kPOpQE2cOXLhgKZhoQ/zh-cn_image_0000002825338339.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/8UcqHrcITSulzVIFgUCy9g/zh-cn_image_0000002805988652.png)
   
 
 - 
@@ -115,15 +115,15 @@
   
 
 - 
-[]()[]()权限申请通过后，您可通过修改元服务工程 > app.json5中的versionCode触发权限生效。
+[]()[]()权限申请通过后，您可通过修改元服务工程app.json5中的versionCode触发权限生效。
  
 图3 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/1ywlgxYuQmWlN7BEcq3qgQ/zh-cn_image_0000002825418361.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8DBygWLsTHODdSam2u5zVg/zh-cn_image_0000002834388345.png)
   
 图4 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/vktq1EOhQSKWmFFU94NiCA/zh-cn_image_0000002825338339.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/c8soiUAWQN-7WspWUz7nvw/zh-cn_image_0000002805988652.png)
   
 
  
@@ -289,7 +289,7 @@ Access Token和Refresh Token的长度与其中编码的信息有关，目前来�
  
 如果元服务处于前台（用户正在浏览内容或播放音视频等场景），可以在监听到状态变化后回到元服务的主页，并将主页内容刷新为当前模式下的适龄内容。如果未及时刷新，可能存在未成年用户浏览到非适龄内容绕过管控，或成年用户仍浏览未成年人模式下的内容，无法关闭未成年人模式的情况。刷新后的未成年人模式主页可参考如下设计：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/PtSQwwMrS8avOSA2Ice1Qw/zh-cn_image_0000002797058352.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/WeLK1aIoRgadTKKyYLpXoA/zh-cn_image_0000002806148596.png)
  
   
 []()[]()
@@ -319,6 +319,6 @@ Access Token和Refresh Token的长度与其中编码的信息有关，目前来�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/PeR-y9IHRPCRwUNwEasSrQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/iOfwsVLuTy6yf9AlsOaIDw/caution_3.0-zh-cn.png) 
  
 GroupUnionID是一个大小写敏感的字符串，最大长度为64字符，在存储、查询、比较GroupUnionID时，请务必保留其原始大小写。

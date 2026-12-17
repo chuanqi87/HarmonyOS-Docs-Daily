@@ -8,7 +8,7 @@ WebCookieManager是Web组件的cookie管理器，提供对Web组件中cookie的�
     
 使用隐私模式浏览网页时，cookie、缓存等数据不会写入本地持久化存储；隐私模式的Web组件销毁后，这些数据将被清除，不会保留。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/nTmHo7rNTZmU0AjZV3piXw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/7P0-1fKbRbCysVugyF-bzw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -45,7 +45,7 @@ static fetchCookieSync(url: string, incognito?: boolean): string
      
 获取指定URL对应的cookies。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/3PiAs6JkRg2lehfiQs2knw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/AgXU0BCERMuIAUNyCvuWQg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -71,7 +71,7 @@ fetchCookieSync用于获取所有的cookies，每条cookie值之间会通过"; "
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | url          | string          | 是          | 要获取cookies的URL，建议使用完整的URL。        
+          | url          | string          | 是          | 要获取cookies所属的URL，建议使用完整的URL。        
         
           | incognito          | boolean          | 否          |           
 true表示获取隐私模式下webview的内存cookies，false表示正常非隐私模式下的cookies。
@@ -144,7 +144,7 @@ static fetchCookieSync(url: string, incognito?: boolean, includePartitionedCooki
      
 获取指定URL对应的cookies，可以通过可选参数incognito指定是否获取隐私模式下的cookies，也可以通过可选参数includePartitionedCookies指定是否获取第一方partitioned cookies。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Kj5rr8ffQ-GmGN68I2c5cQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/a7yX8bQcSFyuIEiX48WKcg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -261,7 +261,7 @@ static fetchCookie(url: string, callback: AsyncCallback<string>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | url          | string          | 是          | 要获取cookies的URL，建议使用完整的URL。        
+          | url          | string          | 是          | 要获取cookies所属的URL，建议使用完整的URL。        
         
           | callback          | AsyncCallback<string>          | 是          | 回调函数，用于获取cookies。        
              
@@ -333,7 +333,7 @@ static fetchCookie(url: string): Promise<string>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | url          | string          | 是          | 要获取cookies的URL，建议使用完整的URL。        
+          | url          | string          | 是          | 要获取cookies所属的URL，建议使用完整的URL。        
              
      
      
@@ -343,7 +343,7 @@ static fetchCookie(url: string): Promise<string>
                
           | 类型          | 说明        
                       
-          | Promise<string>          | Promise实例，用于获取指定URL对应的cookies。        
+          | Promise<string>          | Promise对象，用于获取指定URL对应的cookies。        
              
      
      
@@ -411,7 +411,7 @@ static fetchCookie(url: string, incognito: boolean): Promise<string>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | url          | string          | 是          | 要获取cookies的URL，建议使用完整的URL。        
+          | url          | string          | 是          | 要获取cookies所属的URL，建议使用完整的URL。        
         
           | incognito          | boolean          | 是          | true表示获取隐私模式下webview的内存cookies，false表示正常非隐私模式下的cookies。        
              
@@ -423,7 +423,7 @@ static fetchCookie(url: string, incognito: boolean): Promise<string>
                
           | 类型          | 说明        
                       
-          | Promise<string>          | Promise实例，用于获取指定URL对应的cookies。        
+          | Promise<string>          | Promise对象，用于获取指定URL对应的cookies。        
              
      
      
@@ -646,7 +646,7 @@ static configCookieSync(url: string, value: string, incognito?: boolean): void
      
 为指定URL设置单个cookie的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/z4GIeQnISXqVMHtHXoK0Hw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/WlxQwPECTqGzERwHaqOsYA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -755,7 +755,7 @@ static configCookieSync(url: string, value: string, incognito: boolean, includeH
      
 为指定URL设置单个cookie的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/2giQYuI0Tmq7qxQR-NqZRQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/KgC5S8wyTke4xRzd28udWg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -856,7 +856,7 @@ static configCookie(url: string, value: string, callback: AsyncCallback<void>): 
      
 为指定URL设置单个cookie的值。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/FqVxR7yyTjKF9PZFL-3s3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/oIqHGLGWSwGUeCnNxrb12w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -962,7 +962,7 @@ static configCookie(url: string, value: string): Promise<void>
      
 为指定URL设置单个cookie的值。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/FIhTHTgPSja51baCfRfJHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/UPESuUNYRgmjgf8A_sxOvg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1016,7 +1016,7 @@ value参数必须遵循Set-Cookie HTTP响应头的格式。形式为"key=value"�
                
           | 类型          | 说明        
                       
-          | Promise<void>          | Promise实例，用于获取指定URL设置单个cookie值是否成功。        
+          | Promise<void>          | Promise对象，用于获取指定URL设置单个cookie值是否成功。        
              
      
      
@@ -1078,7 +1078,7 @@ static configCookie(url: string, value: string, incognito: boolean, includeHttpO
      
 为指定URL设置单个cookie的值。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/gEg6KX9IRWiV2NI9W05KVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/U4cRyRL5RAOEVe_C7u2UrQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1132,7 +1132,7 @@ value参数必须遵循Set-Cookie HTTP响应头的格式。形式为"key=value"�
                
           | 类型          | 说明        
                       
-          | Promise<void>          | Promise实例，用于获取指定URL设置单个cookie值是否成功。        
+          | Promise<void>          | Promise对象，用于获取指定URL设置单个cookie值是否成功。        
              
      
      
@@ -1194,7 +1194,7 @@ static saveCookieSync(): void
      
 将当前可通过fetchCookie获取到的所有需要持久化的cookies同步保存到磁盘中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/v3ECe92gRvuS8egwyG_sCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/5Bh-9bgaR72BscutS6EiTA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1246,10 +1246,10 @@ static saveCookieAsync(callback: AsyncCallback<void>): void
      
 将当前可通过fetchCookie获取到的所有需要持久化的cookies异步保存到磁盘中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/j9MqOy4gSwaKL_nuIW8IKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/UMs_tJFOQriD3BADUx_-Aw/note_3.0-zh-cn.png)       
        
         
-- saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookie，即使调用saveCookieAsync，也不会将session cookie写入磁盘。
+- saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookies，即使调用saveCookieAsync，也不会将session cookies写入磁盘。
        
       
      
@@ -1318,10 +1318,10 @@ static saveCookieAsync(): Promise<void>
      
 将当前可通过fetchCookie获取到的所有需要持久化的cookies保存到磁盘中。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/heFs3dXoSAusg3MiD6q2Rg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/AiDuRx9kQR20u52uvOreFw/note_3.0-zh-cn.png)       
        
         
-- saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookie，即使调用saveCookieAsync，也不会将session cookie写入磁盘。
+- saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookies，即使调用saveCookieAsync，也不会将session cookies写入磁盘。
        
       
      
@@ -1334,7 +1334,7 @@ static saveCookieAsync(): Promise<void>
                
           | 类型          | 说明        
                       
-          | Promise<void>          | Promise实例，用于获取cookies是否成功保存。        
+          | Promise<void>          | Promise对象，用于获取cookies是否成功保存。        
              
      
      
@@ -1797,7 +1797,7 @@ static clearAllCookies(): Promise<void>
                
           | 类型          | 说明        
                       
-          | Promise<void>          | Promise实例，用于获取清除所有cookies是否成功。        
+          | Promise<void>          | Promise对象，用于获取清除所有cookies是否成功。        
              
      
      
@@ -1956,7 +1956,7 @@ static clearSessionCookie(): Promise<void>
                
           | 类型          | 说明        
                       
-          | Promise<void>          | Promise实例，用于获取清除所有会话cookies是否成功。        
+          | Promise<void>          | Promise对象，用于获取清除所有会话cookies是否成功。        
              
      
      
@@ -2014,7 +2014,7 @@ static setLazyInitializeWebEngine(lazy: boolean): void
      
 设置是否延后初始化ArkWeb内核，不调用该方法时，默认不延后初始化ArkWeb内核。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/LLYfIiaiRViuxpXVjKLK6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ZVh0Z29vTbmzECR1cGZVmA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2078,7 +2078,7 @@ static getCookie(url: string): string
      
 获取指定URL对应的cookies。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/-s_biYMiTKS-4S0vL2CviA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/_NkjzTcMRvG_FABuDz6RkA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 11开始废弃。建议使用[fetchCookieSync](#fetchcookiesync11)替代。
       
@@ -2092,7 +2092,7 @@ static getCookie(url: string): string
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | url          | string          | 是          | 要获取cookies的URL，建议使用完整的URL。        
+          | url          | string          | 是          | 要获取cookies所属的URL，建议使用完整的URL。        
              
      
      
@@ -2157,7 +2157,7 @@ static setCookie(url: string, value: string): void
      
 为指定URL设置单个cookie的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/g2oVxW-vRVGhAwouSN-WBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/THSl5mZwT-GFP8X9BmWXEA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 11开始废弃。建议使用[configCookieSync11+](#configcookiesync11)替代。
       
@@ -2229,7 +2229,7 @@ static deleteEntireCookie(): void
      
 清除所有cookies。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/slQueksCTAC90UZYjnn-tw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/eRR6LE8aS7q9QKmw4DA0dw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 11开始废弃。建议使用[clearAllCookiesSync](#clearallcookiessync11)替代。
       
@@ -2268,7 +2268,7 @@ static deleteSessionCookie(): void
      
 清除所有会话cookies。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/sH5nkHOSRjGVk2lgNzC60A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/t3X53S3BRa--eqz6dW8oMQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 11开始废弃。建议使用[clearSessionCookieSync](#clearsessioncookiesync11)替代。
       

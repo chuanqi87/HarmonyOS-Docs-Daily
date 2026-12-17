@@ -69,7 +69,7 @@ arm64相关elf文件格式定义请参考《[arm64架构elf文件格式](https:/
 
 此ABI是以[《ARM架构应用二进制接口》](https://developer.arm.com/Architectures/ABI)为基础制定，适用于32位armv7a架构的cpu，支持的核心包括Cortex-A5，Cortex-A7，Cortex-A8，Cortex-A9，Cortex-A12，Cortex-A15，以及Cortex-A17，支持arm32，thumb-2，VFPv3-D16指令。
  
-此ABI使用-mfloat-cpu=softfp作为强制浮点数调用规则，本身不影响实际指令是否使用硬件浮点指令。Neon指令等其他扩展在此ABI中是可选的，为了更好的兼容性，建议应用开发者采用-mfpu=softvfp来编译native库 。
+此ABI使用-mfloat-abi=softfp作为强制浮点数调用规则，本身不影响实际指令是否使用硬件浮点指令。Neon指令等其他扩展在此ABI中是可选的，为了更好的兼容性，建议应用开发者采用-mfpu=vfpv3-d16来编译native库 。
  
 此ABI使用64位long double(IEEE binary64)。
  
@@ -81,7 +81,7 @@ arm64相关elf文件格式定义请参考《[arm64架构elf文件格式](https:/
 
 此ABI是以《ARM架构应用二进制接口》为基础制定，支持AArch64指令集，默认支持neon特性。
  
-此ABI使用-mfloat-cpu=softfp作为强制浮点数调用规则。
+此ABI使用-mfloat-abi=softfp作为强制浮点数调用规则。
  
 此ABI使用128位long double(IEEE binary128)。
  
@@ -118,7 +118,7 @@ arm64相关elf文件格式定义请参考《[arm64架构elf文件格式](https:/
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/1yIQp7b3RU2Wv4UK-HS2rw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/aIrV6pIjT5OYrGhrkiEJ_g/caution_3.0-zh-cn.png) 
  
 如果DevEco Studio中不设置abiFilters字段，则默认配置的指定架构为：arm64-v8a。
   

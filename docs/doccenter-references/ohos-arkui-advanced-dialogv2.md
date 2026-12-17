@@ -8,7 +8,7 @@
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以通过该组件更灵活地控制弹出框的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/HiL00AE-QPOXGKBHpT6Ltg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/98pzWNffRtqOGtYEQ4aLkg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -483,7 +483,7 @@ PopoverDialogV2({visible: boolean, $visible?: PopoverDialogV2OnVisibleChange, po
      
 继承自[CustomPopupOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-popup#custompopupoptions8类型说明)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/SSizGNj_RduKsDsp_zc35A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/X2816dVWTk-BhYCXQFDSyw/note_3.0-zh-cn.png)       
        
 radius默认值为32vp。
       
@@ -617,7 +617,7 @@ false：按钮不可用。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/kOQD05SUTI-gcguFyTOYjg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/v--yk6K7QIOrh_cEYFrtvw/note_3.0-zh-cn.png)       
        
 buttonStyle和role优先级高于fontColor和background。当buttonStyle和role为默认值时，fontColor和background可生效。
        
@@ -811,7 +811,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/e3FQtnaSQO6P6YqYYJozqQ/zh-cn_image_0000002821839293.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Sq9HxyJHSDqf6oUOa4pydw/zh-cn_image_0000002834467455.png)
     
     
      []()[]()     
@@ -883,7 +883,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/wy4MEP3FQ8mdgtZ8T1fX6A/zh-cn_image_0000002821839243.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/9d2eYJaeRc6iz9x2frv1Ng/zh-cn_image_0000002834467409.png)
     
     
      []()[]()     
@@ -953,7 +953,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/BbWEUGRAR3-V8c2GGP4KeA/zh-cn_image_0000002821759243.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/2OYlnJ6vRNaYr7qszb-6SA/zh-cn_image_0000002806147654.png)
     
     
      []()[]()     
@@ -1015,7 +1015,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/GvF24tzoSWWT2hQtIUpp4A/zh-cn_image_0000002793039310.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/gfBK1ZiqSZmwaYBp62ZBkA/zh-cn_image_0000002834387411.png)
     
     
      []()[]()     
@@ -1062,7 +1062,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Cygp3CyZSEqr-dd7Ljd1JA/zh-cn_image_0000002792879340.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/rx-TXb2wRJW0x_a3kVTkOg/zh-cn_image_0000002805987722.gif)
     
     
      []()[]()     
@@ -1123,7 +1123,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/2X_I9K_CQeuI4UJUtUtw4Q/zh-cn_image_0000002821759291.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ARuf0cCcQ_-HvDO4STxflQ/zh-cn_image_0000002806147700.png)
     
     
      []()[]()     
@@ -1186,7 +1186,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Mlvk0PKvQeS4LwO-At6cYA/zh-cn_image_0000002793039358.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/5NiNLL6IRr-E06osbUAYow/zh-cn_image_0000002834387457.png)
     
     
      []()[]()     
@@ -1246,4 +1246,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/3g4BccozSh6mRr0JabwZfw/zh-cn_image_0000002792879386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/HmInuDkCS5SlTFQ43Db82g/zh-cn_image_0000002805987768.png)

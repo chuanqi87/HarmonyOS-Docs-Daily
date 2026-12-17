@@ -1,9 +1,9 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-screen-flicker-solution)
 
 []()[]()  
-# 应用闪屏解决方案 
+# 应用闪屏解决方案
  
-
+ 
 []()[]()
 #### 概述
 
@@ -12,27 +12,30 @@
 本文概述几种常见的闪屏场景，分析其成因，并提供针对性解决方案，帮助开发者有效应对这些问题。
  
 
-- 动画过程闪屏
+- 
+动画过程闪屏
+  
 
-- 刷新过程闪屏
+- 
+刷新过程闪屏
+  
 
  
- 
+  
 []()[]()
 #### 常见问题
 
- 
+  
 []()[]()
 #### [h2]动画过程中，应用连续点击场景下的闪屏问题
 
- 
 问题现象
  
 连续点击后，图标大小会异常变化，导致闪屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/vgFLDhsqToeaCQkAwGHx3w/zh-cn_image_0000002229337129.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/8KlfD0XNSnWYQeRNhbijAA/zh-cn_image_0000002835942541.gif)
  
-```screen
+```typescript
 @Entry
 @Component
 struct ClickError {
@@ -91,10 +94,14 @@ struct ClickError {
 解决措施
  
 
-- 如果在动画结束回调中设值，可以通过计数器等方法判断属性上是否还有动画。
+- 
+如果在动画结束回调中设值，可以通过计数器等方法判断属性上是否还有动画。
+  
 
-- 仅在属性上最后一个动画结束时，结束回调中才设值，避免因动画打断导致异常。
-```screen
+- 
+仅在属性上最后一个动画结束时，结束回调中才设值，避免因动画打断导致异常。
+    
+```typescript
 @Entry
 @Component
 struct ClickRight {
@@ -154,13 +161,14 @@ struct ClickRight {
   }
 }
 ```
- 
+  
 
  
 运行效果如下图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/RScs0CCkTPyGRMN8sWcfyg/zh-cn_image_0000002229337141.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/uU-90PbFQ6GIKx0CsZt6NA/zh-cn_image_0000002807502548.gif)
  
+  
 []()[]()
 #### [h2]动画过程中，Tabs页签切换场景下的闪屏问题
 
@@ -168,9 +176,9 @@ struct ClickRight {
  
 滑动Tabs组件时，上方标签不能同步更新。下方内容完全切换后，标签闪动跳转，产生闪屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/M1Q_OZwkTZW-BCGLYgsLJA/zh-cn_image_0000002229451637.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/z2U0nONYRJuZdR3xEL3ghQ/zh-cn_image_0000002807782540.gif)
  
-```screen
+```typescript
 @Entry
 @Component
 struct TabsContainer {
@@ -254,7 +262,6 @@ struct TabsContainer {
 }
 ```
  
- 
 可能原因
  
 在Tabs左右翻页动画的结束回调中，刷新选中页面的索引值。这导致页面左右转场动画结束时，页签栏中索引对应的页签样式（如字体大小、下划线等）立即改变，从而产生闪屏现象。
@@ -263,7 +270,7 @@ struct TabsContainer {
  
 在左右跟手翻页过程中，通过TabsAnimationEvent事件获取手指滑动距离，改变下划线在前后两个子页签间的位置。离手触发翻页动画时，同步触发下划线动画，确保下划线与页面左右转场动画同步。事件具体请参阅[TabsAnimationEvent对象说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#tabsanimationevent11对象说明)。
  
-```screen
+```typescript
 build() {
   Stack({ alignContent: Alignment.TopStart }) {
     Tabs({ barPosition: BarPosition.Start }) {
@@ -342,7 +349,7 @@ build() {
  
 TabsAnimationEvent方法如下所示。
  
-```screen
+```typescript
 private getCurrentIndicatorInfo(index: number, event: TabsAnimationEvent): Record<string, number> {
   let nextIndex = index;
   if (index > 0 && event.currentOffset > 0) {
@@ -380,8 +387,9 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
  
 运行效果如下图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/9g2J52hBS7GzAeGff4xg1w/zh-cn_image_0000002229337133.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/I6Fpdgo8TIi_KTEDXucP3g/zh-cn_image_0000002835662541.gif)
  
+  
 []()[]()
 #### [h2]刷新过程中，ForEach键值生成函数未设置导致的闪屏问题
 
@@ -389,9 +397,9 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
  
 下拉刷新时，应用卡顿，出现闪屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/6s7x6atsQ42TYM7Z9TMgzQ/zh-cn_image_0000002229337137.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/taWXc183RAKdfyO1pthcLQ/zh-cn_image_0000002835942543.gif)
  
-```screen
+```typescript
 @Builder
 private getListView() {
   List({
@@ -429,7 +437,7 @@ ForEach提供了一个名为keyGenerator的参数，这是一个函数，开发�
  
 在ForEach第三个参数中定义自定义键值的生成规则，即(item: NewsData, index?: number) => item.id，这样可以在渲染时降低重复组件的渲染开销，从而消除闪屏问题。可参考ForEach组件[使用建议](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach#使用建议)。
  
-```screen
+```typescript
 @Builder
 private getListView() {
   List({
@@ -459,23 +467,29 @@ private getListView() {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/zubT-90ZT5G78A7cXr7Krw/zh-cn_image_0000002194011344.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Gg1HzKUiT1ygrzb5w1UNcA/zh-cn_image_0000002807502550.gif)
  
- 
+  
 []()[]()
 #### 总结
 
 当出现应用闪屏问题时，首先确定可能的原因，分别测试每个原因。找到问题后，尝试使用相应的解决方案，以消除问题现象。
  
 
-- 在应用连续点击场景下，通过计数器优化动画逻辑。
+- 
+在应用连续点击场景下，通过计数器优化动画逻辑。
+  
 
-- 在Tabs页签切换场景下，完善动画细粒度，提高流畅表现。
+- 
+在Tabs页签切换场景下，完善动画细粒度，提高流畅表现。
+  
 
-- 在ForEach刷新内容过程中，根据业务场景调整键值生成函数。
+- 
+在ForEach刷新内容过程中，根据业务场景调整键值生成函数。
+  
 
  
- 
+  
 []()[]()
 #### 示例代码
 

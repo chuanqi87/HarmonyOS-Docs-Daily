@@ -71,6 +71,7 @@ app
             └── workers
         └── nativeLib
             └── filter
+                └── include
                 └── excludes
                 └── pickFirsts
                 └── pickLasts
@@ -1787,7 +1788,7 @@ excludes
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/JfO9hm2KRr-Df1pH-tG5hg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/-9_oYcRNQrmaY-8ZquikgA/caution_3.0-zh-cn.png) 
 
 
 - 模块的src/main/ets目录下，编译时仅处理.ets/.ts/.js文件，其他文件会被当作资源文件打包进产物中，不会进行混淆或加密，如需过滤请配置excludes字段。
@@ -2623,7 +2624,7 @@ removePermissions字段示例：
 "buildOption": {
   "removePermissions": [
     {
-      "name": "ohos.permission.ABILITY_BACKGROUND_COMMUNICATION"
+      "name": "ohos.permission.USE_BLUETOOTH"
     },
     {
       "name": "ohos.permission.ACCELEROMETER"

@@ -14,7 +14,7 @@
 - 
 选择“分发分析 > 资源包后台下载分析”，在页面右侧切换“资源包版本”和“日期”为展示依据查看资源包下载数据。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/bziNGgLLRFmSvXVfBJ6aXw/zh-cn_image_0000002821837731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/YKY_0B0vQpShcCiyJ3rIxQ/zh-cn_image_0000002834465901.png)
    
 
 

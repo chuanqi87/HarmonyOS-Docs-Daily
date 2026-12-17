@@ -31,7 +31,7 @@
      
 从API version 23开始，DNS解析支持中文转码，支持中文域名与ASCII编码之间的相互转换。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/oq0sC9YvTQWdWyzFpDw28Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/4LRJjZ8kT1KLbR_60x5Dsw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，资源文件中hostName需修改成一个实际的中文域名。
       
@@ -97,6 +97,8 @@ getAddressName(isChange: boolean) {
         this.ipResult = JSON.stringify(data);
         hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
       });
+  }).catch((error: BusinessError) => {
+    hilog.error(0x0000, 'testTag', `getDefaultNet error: ${JSON.stringify(error)}`);
   });
 }
 ```

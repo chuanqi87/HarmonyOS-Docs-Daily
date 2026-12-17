@@ -6,7 +6,7 @@
     
 UserAgentMetadata是ArkWeb框架中用于配置User-Agent Client Hints（UA客户端提示）完整元数据的类。User-Agent Client Hints是一种现代化的HTTP请求标头机制，通过一组Sec-CH-UA系列标头向服务器报告客户端信息，替代传统User-Agent字符串实现更安全、更细粒度的浏览器身份标识。通过UserAgentMetadata，应用可以自定义Web组件向服务器报告的所有客户端信息字段。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/5ez07D5wS3aiP8CekXh5WQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/-VC36ULxQoGX-9w6_OQFKA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -55,7 +55,21 @@ setBrandVersionList(brandVersionList: Array<UserAgentBrandVersion>): void
      
 getBrandVersionList(): Array<UserAgentBrandVersion>
      
-获取品牌和版本信息列表。不调用对应的[setBrandVersionList](#setbrandversionlist)进行设置时，列表默认值：[{"brand":"Chromium","version":[ChromeCompatibleVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-default-useragent#默认user-agent结构)}, {"brand":"ArkWeb","version":[OSVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-default-useragent#默认user-agent结构)}]。
+获取品牌和版本信息列表。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/oEyZOJhZQ6KIH5YeMCKrHA/note_3.0-zh-cn.png)       
+       
+        
+-          
+开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：[{"brand":"Chromium","version":[ChromeCompatibleVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-default-useragent#默认user-agent结构)}, {"brand":"ArkWeb","version":[OSVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-default-useragent#默认user-agent结构)}]。
+        
+        
+-          
+若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+        
+       
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -107,7 +121,21 @@ setArchitecture(arch: string): void
      
 getArchitecture(): string
      
-获取平台的架构类型。不调用对应的[setArchitecture](#setarchitecture)设置时，架构类型默认值：""。
+获取平台的架构类型。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/aXVh4FF3QhmsyVAB7ui0Lg/note_3.0-zh-cn.png)       
+       
+        
+-          
+开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：""。
+        
+        
+-          
+若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+        
+       
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -159,7 +187,21 @@ setBitness(bitness: string): void
      
 getBitness(): string
      
-获取平台的位数类型。不调用对应的[setBitness](#setbitness)设置时，位数类型默认值：Desktop："64"，其他设备：""。
+获取平台的位数类型。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/mtOFCJ9rRNmIp7lWtXl9Xw/note_3.0-zh-cn.png)       
+       
+        
+-          
+开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：Desktop："64"，其他设备：""。
+        
+        
+-          
+若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+        
+       
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -211,7 +253,21 @@ setFormFactors(formFactors: Array<UserAgentFormFactor>): void
      
 getFormFactors(): Array<UserAgentFormFactor>
      
-获取设备形态信息，如手机、平板等。不调用对应的[setFormFactors](#setformfactors)进行设置时，形态信息默认值：手机："Mobile"、手表："Watch"、车机："Automotive"、PC："Desktop"、平板："Tablet"。
+获取设备形态信息，如手机、平板等。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YT3zIucSQp6-5he3IznWYg/note_3.0-zh-cn.png)       
+       
+        
+-          
+开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：手机："Mobile"、手表："Watch"、车机："Automotive"、PC："Desktop"、平板："Tablet"。
+        
+        
+-          
+若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+        
+       
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -263,7 +319,21 @@ setFullVersion(fullVersion: string): void
      
 getFullVersion(): string
      
-获取完整版本号。不调用对应的[setFullVersion](#setfullversion)设置时，版本号默认值：""。
+获取完整版本号。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/w9_ymv95T4mT2-8HR0tZ2w/note_3.0-zh-cn.png)       
+       
+        
+-          
+开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：""。
+        
+        
+-          
+若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+        
+       
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -315,7 +385,21 @@ setMobile(isMobile: boolean): void
      
 getMobile(): boolean
      
-获取是否为移动设备。不调用对应的[setMobile](#setmobile)设置时，默认值：手机: true，手表、车机、平板、大屏: false。
+获取是否为移动设备。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/DBUFSHzySoWNtdTH7xl1gg/note_3.0-zh-cn.png)       
+       
+        
+-          
+开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：手机: true，手表、车机、平板、大屏、PC: false。
+        
+        
+-          
+若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+        
+       
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -367,7 +451,21 @@ setModel(model: string): void
      
 getModel(): string
      
-获取设备型号。不调用对应的[setModel](#setmodel)设置时，型号默认值：手机根据const.product.model取设备型号；手表、大屏、车机、PC、平板：""。
+获取设备型号。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/U1xrifI_TLa1_2lJsK94pA/note_3.0-zh-cn.png)       
+       
+        
+-          
+开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：手机根据const.product.model取设备型号；手表、大屏、车机、PC、平板：""。
+        
+        
+-          
+若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+        
+       
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -419,7 +517,21 @@ setPlatform(platform: string): void
      
 getPlatform(): string
      
-获取操作系统名称。不调用对应的[setPlatform](#setplatform)设置时，名称默认值："OpenHarmony" 。
+获取操作系统名称。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ZKEIOm2KSlekwpILUbXnYQ/note_3.0-zh-cn.png)       
+       
+        
+-          
+开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为："HarmonyOS"。
+        
+        
+-          
+若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+        
+       
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -471,7 +583,21 @@ setPlatformVersion(platformVersion: string): void
      
 getPlatformVersion(): string
      
-获取操作系统版本号。不调用对应的[setPlatformVersion](#setplatformversion)设置时，版本号默认值：按OpenHarmony平台版本号规则，同const.product.os.dist.version。
+获取操作系统版本号。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/uKjpzr65SNCOaV_Mgx3q8w/note_3.0-zh-cn.png)       
+       
+        
+-          
+开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：按HarmonyOS平台版本号规则，同const.product.os.dist.version。
+        
+        
+-          
+若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+        
+       
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      
@@ -523,7 +649,21 @@ setWow64(isWow64: boolean): void
      
 getWow64(): boolean
      
-获取二进制文件是否是在64位Windows上以32位模式运行。不调用对应的[setWow64](#setwow64)设置时，默认值为false。
+获取二进制文件是否是在64位Windows上以32位模式运行。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/WT3VA87qSXq8jPWxI6xu5A/note_3.0-zh-cn.png)       
+       
+        
+-          
+开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：false。
+        
+        
+-          
+若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
+        
+       
+      
+     
      
 系统能力： SystemCapability.Web.Webview.Core
      

@@ -6,7 +6,7 @@
     
 本模块提供基于增强音频分发协议（Advanced Audio Distribution Profile，[A2DP](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#a2dp)）的蓝牙媒体音频能力，支持获取媒体播放状态和连接状态等方法。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/O0-oNpDjSTKBjVAMkyEqZA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/At-tOk3rSS2IjZoo_B8bzw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -167,7 +167,7 @@ getPlayingState(deviceId: string): PlayingState
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 对端设备地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -211,7 +211,7 @@ getPlayingState(deviceId: string): PlayingState
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
     let a2dpSrc = a2dp.createA2dpSrcProfile();
-    let state = a2dpSrc.getPlayingState('XX:XX:XX:XX:XX:XX');
+    let state = a2dpSrc.getPlayingState('11:22:33:44:55:66');
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
 }

@@ -4,7 +4,7 @@
 # 删除应用内快捷方式
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/lt4ECraeR3eJ01Jo4bCwMQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/PVCe0SpaRnSmwuJ5Fl6pHA/note_3.0-zh-cn.png)      
       
 6.1.1(24)版本开始，新增删除桌面快捷方式接口，支持用户删除桌面快捷方式。
      
@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/WRGS_MbnSGGgrhk5F_yA0w/zh-cn_image_0000002793037852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/K59jP9PUSByDehWuR7iBxg/zh-cn_image_0000002805986278.png)
      
       
 -        
@@ -81,31 +81,31 @@ AppGallery Kit向应用弹出快捷方式删除确认框。
 -        
 登录AppGallery Connect，选择“开发与服务”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/eD67fK8aRRudTvMugHPEtw/zh-cn_image_0000002821837785.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/94Y1PqH1TUaVjzcDpLbmSQ/zh-cn_image_0000002806146206.png)
       
       
 -        
 在项目列表中找到您的项目，并点击选择需申请静默删除桌面快捷方式能力的应用。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pWQqK4UpTyaLgtpJqEOySQ/zh-cn_image_0000002792877882.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/g42gyQHhSHqpf8hTE2Sk5Q/zh-cn_image_0000002834465961.png)
       
       
 -        
 在“开放能力管理”页面，点击静默删除桌面快捷方式对应的“申请”按钮。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/DR9_PRTUQEGfvX1zp20Cxg/zh-cn_image_0000002821837789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/rMTQNXCVS8OM2hvnU-F6qw/zh-cn_image_0000002806146210.png)
       
       
 -        
 在“新建业务申请”窗口填写申请信息，然后点击“提交”。申请原因：必填，包括应用介绍、使用场景，不超过256个字符。上传附件：必填，提供应用的使用场景录屏，录屏中需要体现应用自己的弹框以及在弹框中显示提示用户删除桌面快捷方式，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/fw-C1tfpQlqIQtPcme8zMA/zh-cn_image_0000002821757791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_-pjNuzWSUCvb-U5kxdeeA/zh-cn_image_0000002834385969.png)
       
       
 -        
 返回“开放能力管理”页面，原“申请”按钮变为“申请中”，1-3个工作日反馈申请结果。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/f0yHuLQOQBiMGI9DYnu7Tw/zh-cn_image_0000002793037854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/r_cN4E2iSfq4GeAQXHEA1w/zh-cn_image_0000002805986280.png)
       
       
 -        

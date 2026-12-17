@@ -35,33 +35,33 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoAsymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)和[OH_CryptoAsymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，使用ECC算法生成密钥对。
+调用[OH_CryptoAsymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)和[OH_CryptoAsymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，使用ECC算法生成密钥对。
       
       
 -        
-调用[OH_CryptoKeyAgreement_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-key-agreement-h#oh_cryptokeyagreement_create)和[OH_CryptoKeyAgreement_GenerateSecret](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-key-agreement-h#oh_cryptokeyagreement_generatesecret)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
+调用[OH_CryptoKeyAgreement_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-key-agreement-h#oh_cryptokeyagreement_create)和[OH_CryptoKeyAgreement_GenerateSecret()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-key-agreement-h#oh_cryptokeyagreement_generatesecret)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
       
       
 -        
-X963KDF密钥派生，调用[OH_CryptoKdf_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_create)和[OH_CryptoKdf_Derive](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_derive)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
+X963KDF密钥派生，调用[OH_CryptoKdf_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_create)和[OH_CryptoKdf_Derive()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_derive)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
       
       
 -        
-调用[OH_CryptoSymCipher_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成加密操作。
+调用[OH_CryptoSymCipher_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成加密操作。
       
       
 -        
-调用[OH_CryptoSymCipher_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO_ENCRYPT_MODE），指定加密密钥（OH_CryptoSymKey），初始化加密Cipher实例。
+调用[OH_CryptoSymCipher_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO_ENCRYPT_MODE），指定加密密钥（OH_CryptoSymKey），初始化加密Cipher实例。
       
       
 -        
-调用[OH_CryptoSymCipher_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（明文），获取加密后的数据。
+调用[OH_CryptoSymCipher_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（明文），获取加密后的数据。
       
       
 -        
-调用[OH_CryptoSymCipher_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取authTag。
+调用[OH_CryptoSymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取authTag。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/zhEcMrCDQReNs51RwMb0aw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/3qDuWbuMRF-cMSkLVLe8rw/note_3.0-zh-cn.png)         
          
 在GCM模式下，一次加密流程中，将每次update和最后final的结果拼接起来，会得到“密文 + authTag”，authTag为末尾的16字节。其余部分均为密文。如果final的data参数传入null，则final的结果就是authTag。
         
@@ -75,31 +75,31 @@ X963KDF密钥派生，调用[OH_CryptoKdf_Create](https://developer.huawei.com/c
      
       
 -        
-调用[OH_CryptoAsymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)和[OH_CryptoAsymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，使用ECC算法生成密钥对。
+调用[OH_CryptoAsymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)和[OH_CryptoAsymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，使用ECC算法生成密钥对。
       
       
 -        
-调用[OH_CryptoKeyAgreement_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-key-agreement-h#oh_cryptokeyagreement_create)和[OH_CryptoKeyAgreement_GenerateSecret](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-key-agreement-h#oh_cryptokeyagreement_generatesecret)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
+调用[OH_CryptoKeyAgreement_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-key-agreement-h#oh_cryptokeyagreement_create)和[OH_CryptoKeyAgreement_GenerateSecret()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-key-agreement-h#oh_cryptokeyagreement_generatesecret)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
       
       
 -        
-X963KDF密钥派生，调用[OH_CryptoKdf_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_create)和[OH_CryptoKdf_Derive](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_derive)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
+X963KDF密钥派生，调用[OH_CryptoKdf_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_create)和[OH_CryptoKdf_Derive()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_derive)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
       
       
 -        
-调用[OH_CryptoSymCipher_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成解密操作。
+调用[OH_CryptoSymCipher_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_create)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成解密操作。
       
       
 -        
-调用[OH_CryptoSymCipher_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO_DECRYPT_MODE），指定解密密钥（OH_CryptoSymKey），初始化解密Cipher实例。
+调用[OH_CryptoSymCipher_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO_DECRYPT_MODE），指定解密密钥（OH_CryptoSymKey），初始化解密Cipher实例。
       
       
 -        
-调用[OH_CryptoSymCipher_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（密文）。
+调用[OH_CryptoSymCipher_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_update)，更新数据（密文）。
       
       
 -        
-调用[OH_CryptoSymCipher_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取解密数据。
+调用[OH_CryptoSymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取解密数据。
       
      
     
@@ -287,7 +287,16 @@ OH_Crypto_ErrCode Decrypt(CryptoContext *ctx, Crypto_DataBlob *cipherText, Crypt
         OH_CryptoSymCipherParams_Destroy(params);
         return ret;
     }
-    ret = OH_CryptoSymCipher_Final(decCtx, cipherText, plainText);
+    ret = OH_CryptoSymCipher_Update(decCtx, cipherText, plainText);
+    if (ret != CRYPTO_SUCCESS) {
+        OH_CryptoSymCipher_Destroy(decCtx);
+        OH_CryptoSymCipherParams_Destroy(params);
+        return ret;
+    }
+    // 解密数据已通过update传入，此处data传入null。
+    Crypto_DataBlob finalOut = { .data = nullptr, .len = 0 };
+    ret = OH_CryptoSymCipher_Final(decCtx, nullptr, &finalOut);
+    OH_Crypto_FreeDataBlob(&finalOut);
     OH_CryptoSymCipher_Destroy(decCtx);
     OH_CryptoSymCipherParams_Destroy(params);
     return ret;
@@ -308,7 +317,7 @@ void CleanupContext(CryptoContext *ctx)
 }
 } // namespace ECIES
 
-OH_Crypto_ErrCode doNativeTest()
+OH_Crypto_ErrCode DoNativeTest()
 {
     ECIES::CryptoContext ctxA = {};
     ECIES::CryptoContext ctxB = {};

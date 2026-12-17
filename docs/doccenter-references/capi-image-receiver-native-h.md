@@ -91,7 +91,7 @@
         
           | [Image_ErrorCode OH_ImageReceiverNative_OffImageArrive(OH_ImageReceiverNative *receiver, OH_ImageReceiver_ImageArriveCallback callback)](#oh_imagereceivernative_offimagearrive)          | -          | 注销[OH_ImageReceiver_ImageArriveCallback](#oh_imagereceiver_imagearrivecallback)回调。        
         
-          | [Image_ErrorCode OH_ImageReceiverNative_SetMemoryName(const OH_ImageReceiverNative* receiver, const char *name, uint32_t size)](#oh_imagereceivernative_setmemoryname)          | -          | 设置OH_ImageReceiverNative对象的内存名称。仅支持ASCII可见字符，空格、换行、制表符及其他控制字符将被过滤掉。如果过滤后的结果完全由数字组成，将自动添加前缀"ImageReceiver:"。过滤后的名称长度（包括结束符'\0'）不得超过256字节。        
+          | [Image_ErrorCode OH_ImageReceiverNative_SetMemoryName(const OH_ImageReceiverNative* receiver, const char *name, uint32_t size)](#oh_imagereceivernative_setmemoryname)          | -          | 设置OH_ImageReceiverNative对象的内存名称。仅支持ASCII可见字符，空格、换行、制表符及其他控制字符将被过滤掉。如果过滤后的结果完全由数字组成，将自动添加前缀"ImageReceiver:"。过滤后的名称长度（包括结束符'\0'）不得超过255字节。        
              
      
     
@@ -461,7 +461,7 @@ Image_ErrorCode OH_ImageReceiverNative_ReadLatestImage(OH_ImageReceiverNative* r
      
 通过OH_ImageReceiverNative获取最新的一张图片。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ghJKTe2ZR4aGLR9wwd76UQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/NupLYU9wQ3-k45vO4KrLqg/note_3.0-zh-cn.png)       
        
         
 - 此接口需要在[OH_ImageReceiver_OnCallback](#oh_imagereceiver_oncallback)回调后调用，才能正常的接收到数据。
@@ -517,7 +517,7 @@ Image_ErrorCode OH_ImageReceiverNative_ReadNextImage(OH_ImageReceiverNative* rec
      
 通过OH_ImageReceiverNative获取下一张图片。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/J3WXXYMRRkSA8gqOMVfF2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/qEHzYq9LTlSnMH5eqTyopw/note_3.0-zh-cn.png)       
        
         
 - 此接口需要在[OH_ImageReceiver_OnCallback](#oh_imagereceiver_oncallback)回调后调用，才能正常的接收到数据。
@@ -735,7 +735,7 @@ Image_ErrorCode OH_ImageReceiverNative_Release(OH_ImageReceiverNative* receiver)
      
 释放Native OH_ImageReceiverNative对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/BtRAM7H2Rg2Sdt0fhOx8xw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/qtGlZ7s1Q5uiW1X43AZZ-Q/note_3.0-zh-cn.png)       
        
 此接口需加锁保证释放后OH_ImageReceiverNative对象不被其他接口使用，具体使用方法可参考开发指南[使用imagereceiver完成图片接收](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-receiver-c)。
       
@@ -859,7 +859,7 @@ Image_ErrorCode OH_ImageReceiverNative_SetMemoryName(const OH_ImageReceiverNativ
      
 描述
      
-设置OH_ImageReceiverNative对象的内存名称。仅支持ASCII可见字符，空格、换行、制表符及其他控制字符将被过滤掉。如果过滤后的结果完全由数字组成，将自动添加前缀"ImageReceiver:"。过滤后的名称长度（包括结束符'\0'）不得超过256字节。
+设置OH_ImageReceiverNative对象的内存名称。仅支持ASCII可见字符，空格、换行、制表符及其他控制字符将被过滤掉。如果过滤后的结果完全由数字组成，将自动添加前缀"ImageReceiver:"。过滤后的名称长度（包括结束符'\0'）不得超过255字节。
      
 起始版本： 26.0.1
      
@@ -886,4 +886,4 @@ Image_ErrorCode OH_ImageReceiverNative_SetMemoryName(const OH_ImageReceiverNativ
           | [Image_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-common-h#image_errorcode)          |           
 IMAGE_SUCCESS：操作成功。
           
-IMAGE_RECEIVER_INVALID_PARAMETER：receiver/name为NULL、size为0、name过滤后无可视字符或过滤后大小超过256字节。
+IMAGE_RECEIVER_INVALID_PARAMETER：receiver/name为NULL、size为0、name过滤后无可视字符或过滤后大小超过255字节。

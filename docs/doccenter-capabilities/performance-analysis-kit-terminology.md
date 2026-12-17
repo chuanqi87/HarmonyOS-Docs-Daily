@@ -53,7 +53,13 @@ ASan（Address Sanitizer）为内存地址消毒器，用于检测非法地址�
  
   
 []()[]()
-#### [h2]CPP Crash
+#### [h2]Call Stack；调用栈
+
+记录线程执行到当前现场（如崩溃、冻屏等）的函数调用顺序。具体说明请参见[调用栈帧内容说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cppcrash-guidelines#一般故障场景日志规格)和[JS混合栈帧内容说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cppcrash-guidelines#一般故障场景日志规格)。
+ 
+  
+[]()[]()
+#### [h2]CPP Crash；CPP代码崩溃
 
 进程C++代码未处理posix崩溃异常信号时导致的异常退出，其中异常信号包含如下：
   
@@ -93,7 +99,7 @@ HWASan（Hardware-Assisted Address Sanitizer）是Clang LLVM提供的一套内�
  
   
 []()[]()
-#### [h2]JS Crash
+#### [h2]JS Crash；JS/ArkTS代码崩溃
 
 应用JS/ArkTS代码执行过程中发生的未捕获异常或错误，应用会因为无法继续正常运行而直接崩溃。
  
@@ -108,12 +114,6 @@ TSan（Thread Sanitizer）是一个检测数据竞争的工具。
 #### [h2]UBSan
 
 UBSan（Undefined Behavior Sanitizer）可以检测代码中出现的未定义行为，帮助用户清除未定义行为引起运行时的错误。
- 
-  
-[]()[]()
-#### [h2]调用栈
-
-记录线程执行到当前现场（如崩溃、冻屏等）的函数调用顺序。具体说明请参见[调用栈帧内容说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cppcrash-guidelines#一般故障场景日志规格)和[JS混合栈帧内容说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cppcrash-guidelines#一般故障场景日志规格)。
  
   
 []()[]()
@@ -225,6 +225,6 @@ NMD（Native Malloc Detail）指的是进程的jemalloc快照详细信息。
  
   
 []()[]()
-#### [h2]minidump
+#### [h2]minidump；轻量化内存转储文件
 
 minidump（Mini Dump）指的是进程崩溃时生成的微型转储文件，包含了进程崩溃时的寄存器、线程、栈内存等信息。当前系统侧最大支持回溯400个线程。

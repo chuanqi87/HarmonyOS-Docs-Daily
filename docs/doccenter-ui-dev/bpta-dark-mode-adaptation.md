@@ -23,7 +23,7 @@
  
 系统为深色模式预留了dark目录，该目录在应用创建时默认不存在。在进行深色模式适配时，需要开发者在src/main/resources中手动创建出dark目录，将深色模式所需的资源放置到该目录下。对于浅色模式所需的资源，可以放入默认存在的src/main/resources/base目录下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/uLLWhbpJQ0W9f9i3Hs0fpw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/43Lb5FMpQ_2adPREJfyKiA/note_3.0-zh-cn.png) 
 
 在进行资源定义时，需要在base目录与dark目录中定义同名的资源。例如在base/element/color.json文件中定义text_color为黑色，在dark/element/color.json文件中定义text_color为白色，那么当深浅色切换时，应用内使用了$('app.color.text_color')作为颜色值的元素会自动切换到对应的颜色，而无需使用其他逻辑判断进行控制。
  
@@ -32,7 +32,7 @@
 一般情况下深浅色模式切换不会导致应用界面产生结构上的变化，而是保持应用界面结构一致的同时展示不同的主题配色、配图等，使得整个应用在切换到深色模式后依然保持自然美观。以下为深色模式适配的UX示例。
  
 图1 深色模式适配UX示例图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/h5OXxfz8SmWGdYxUAGIMyg/zh-cn_image_0000002229450789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/T-GF5Y8tRha3UOAZl3ch5w/zh-cn_image_0000002807108594.png)
  
 从图1中可以看到，在应用进行深色模式适配过程中主要的适配项有[颜色资源适配](#section1292642062514)、[媒体资源适配](#section07671855272)、[状态栏适配](#section1618831013284)，除此之外若应用内使用了Web组件加载Web页面，那么还需实现[Web页面适配深色模式](#section157048320276)。
  
@@ -127,9 +127,9 @@ Web内容适配
  | 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/EB_xUc28Smq61I-XTbztnw/zh-cn_image_0000002193850916.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Xk4Lh6rCSkKRJvOr-SQCZA/zh-cn_image_0000002835548315.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/2GQBp-7jShqgAP9XCRgt-Q/zh-cn_image_0000002194010512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/h9kb4r4aSdymuL9e9On0lw/zh-cn_image_0000002835548313.png)
  
 
   
@@ -220,9 +220,9 @@ struct Index {
  | 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/KA3HLSfhTxads0CFW8wYXg/zh-cn_image_0000002193850900.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/9doznRBIR3qlva_mTjIdfg/zh-cn_image_0000002835548309.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/DmaZdJyrTbKAFOZhGQNgoQ/zh-cn_image_0000002229336321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/9vPRg9ZUTC257CQaTG6Qjg/zh-cn_image_0000002835548311.png)
   
   
  
@@ -244,11 +244,11 @@ struct Index {
  | 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/spGTgR9MSQKC9vBUpl0Z_A/zh-cn_image_0000002193850912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/-w6E5Kw7RAeucF-_qJfu5Q/zh-cn_image_0000002807108588.png)
    | 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/3CytSjRqSCmh8Pu1HIAkJQ/zh-cn_image_0000002194010500.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/9H2p4E1xR7ylZxGR4vrS1A/zh-cn_image_0000002807108586.png)
   
   
  
@@ -304,11 +304,11 @@ struct Home {
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/UDleX6noTMmL-_gsK1dCLg/zh-cn_image_0000002229450769.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/C4B7ydfSR8icwxPEMEy6rw/zh-cn_image_0000002806948682.png)
    | 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Iqb8uPz0QFG5yYhs-5IEnA/zh-cn_image_0000002229336317.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/GJdERNbvQv2cZHqOZNtmTA/zh-cn_image_0000002807108592.png)
   
   
  
@@ -320,7 +320,7 @@ struct Home {
 状态栏适配即在深浅色模式下，采用不同的状态栏背景色与字体颜色。若应用未启用沉浸式布局（[Immersive Layout：沉浸式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-terminology#immersive-layout沉浸式布局)），那么默认情况下，浅色模式下状态栏为白底黑字，深色模式下状态栏为黑底白字。当应用启用了沉浸式，状态栏背景色与应用背景色保持一致，而状态栏文字默认在浅色模式下显示黑色，在深色模式下切换成白色。此时如果应用在浅色模式下设置了偏暗的背景或在深色模式下设置了偏亮的背景，都会造成状态栏背景色与状态栏字体颜色对比度过低而显示异常。错误效果示例见图2。
  
 图2 状态栏适配错误效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/GjkwBLl8SdKAqor9u66TnQ/zh-cn_image_0000002193850908.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/8gzQ8YjWTHigATZ19kGW2Q/zh-cn_image_0000002835548317.png)
  
 上述错误效果的主要问题在于页面的背景色固定为黑色，当系统切换到浅色模式后，状态栏文字默认切换到黑色，此时状态栏背景色与文字颜色一致，对比度过低，于是状态栏中的文字就不可见了，此类问题对应解决方案有以下两种。
  
@@ -419,7 +419,7 @@ struct Index {
 
  
 图3 状态栏适配深色模式后效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/xEFdr5TcRGGS1NB_NyimWw/zh-cn_image_0000002229450793.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/DL6CVtjaQfKiLE4z_G_Fbg/zh-cn_image_0000002807108590.png)
  
 []()[]()
 #### [h2]Web页面适配深色模式

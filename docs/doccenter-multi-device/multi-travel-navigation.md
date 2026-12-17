@@ -14,7 +14,7 @@
  
 当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/WLgjSlb6TZO1xXFkbLhQAQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/hhiB6SfzRfOSiG-pyO_bAA/note_3.0-zh-cn.png) 
 
 开发者在开发地图导航应用前，需要进行前置开发准备：
  
@@ -59,7 +59,7 @@
  
 地图导航应用的UX设计可参考[出行导航类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/travel-and-navigation-0000001957391017)多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/DThq8TS_TVKJXKfQxTtZBQ/zh-cn_image_0000002584589316.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/HgonliSlQieJVGAyXPdixw/zh-cn_image_0000002835547371.png)
  
  
 []()[]()
@@ -199,13 +199,13 @@ lg、xl
  | 
 地图容器
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/zmeVBUH5Qa2eJoLGvdvt6w/zh-cn_image_0000002614789049.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/7tKX8BWcQ565FliDTxN8tg/zh-cn_image_0000002807107664.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/XUujYCXcTi-257QBsIKfTw/zh-cn_image_0000002614909157.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/3Cba1jXYSH2pAP9pqzSF8w/zh-cn_image_0000002806947742.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/oBz3sH9DSzK2ZdqVLuWOqw/zh-cn_image_0000002584429380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/iK8nXIG0QuKbesoRaWDmmg/zh-cn_image_0000002835547327.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/hxN-qL-gTPS-tlog1B8Inw/zh-cn_image_0000002584589320.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/W5-fGBH0Q_WuIdDLFBiztA/zh-cn_image_0000002835547333.png)
   
   
  
@@ -319,35 +319,35 @@ lg、xl
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/jKJzTP_9QFO1iOaHK29XYA/zh-cn_image_0000002614789055.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/MtWbt63ZReSfS2Zg3EMWeA/zh-cn_image_0000002807107642.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/JpULutPISHSCjNEttVBmkg/zh-cn_image_0000002614909159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/UE71iprTS-2ZZn2tuJWWgA/zh-cn_image_0000002835547387.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/X6H3ZuyeTbqf4SGEkI5DCw/zh-cn_image_0000002584429382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/KR4yZ09zQPW_Xu74MsBf0Q/zh-cn_image_0000002807107626.png)
   
  
  | 
 中档位
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/d96fHJFDRMqdWJhfAPGV4w/zh-cn_image_0000002584589322.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/r175UPEoSTWu8gu_rAZhkA/zh-cn_image_0000002835387383.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Knoe86r-TsORtQMX-QozXQ/zh-cn_image_0000002614789057.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/30fBqxmQRRaOljHsAft-7g/zh-cn_image_0000002807107656.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/gewGb8mEQVyNVbm-0niOjQ/zh-cn_image_0000002614909161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/wL6FMo8cTBGwcQzOUM_4Xw/zh-cn_image_0000002835387373.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/jcCdfRCxTOK-lntK5hQAtA/zh-cn_image_0000002584429386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/uFkHhtK6TLecxGUpQ-l1-w/zh-cn_image_0000002835547367.png)
   
  
  | 
 高档位
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/_4fAKLn1S7W0R8zieVkBhg/zh-cn_image_0000002584589326.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/xJF-ISM4QYmME83jr7JyPg/zh-cn_image_0000002835387403.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/DiEDaQtERAumAFy5SV2MLw/zh-cn_image_0000002614789061.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/EbhDmzoBRx-tjSeX4Qai2w/zh-cn_image_0000002807107618.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/s845o9ZeR4GNtDi2dLiYrw/zh-cn_image_0000002614909167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/MzRnTtdQTzyNfSbHlvT-gw/zh-cn_image_0000002807107660.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/vx-E1F-mRZCHjXgZ4ZUwuw/zh-cn_image_0000002584429390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/4aAcg-ziT6eUsqyXxGUZHg/zh-cn_image_0000002807107608.png)
   
  
  | 
@@ -357,9 +357,9 @@ lg、xl
    | 
 /
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/txRuuHeYSaq042aqLiE66w/zh-cn_image_0000002584589328.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/dAzqYjrrRHGPEU2hSIctRA/zh-cn_image_0000002807107662.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/_WmQCYXrQt61AFxMe65deA/zh-cn_image_0000002614789063.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/jytu1Ks0QCavaMqN5TA9Aw/zh-cn_image_0000002806947718.png)
   
   
  
@@ -370,7 +370,7 @@ lg、xl
  
 地图容器页功能开发流程如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/pwhRVu0eQFekiPkEFg1bMA/zh-cn_image_0000002614909169.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Nkc5C64aSwe36WDua9uypw/zh-cn_image_0000002835387419.png)
  
 地图容器页主要包含以下功能：
  
@@ -419,13 +419,13 @@ lg、xl
  | 
 首页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/4Lbq3W0EQIW5qK7Sk1a-2A/zh-cn_image_0000002584429392.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TuLcTd47Si-Ea6OIiGBSKA/zh-cn_image_0000002806947714.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/hXAKVwZbRkqUfrbij_6E8w/zh-cn_image_0000002584589330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/i6vVBQrQTqKNn97I5j7j-g/zh-cn_image_0000002806947700.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/i3s384DMRCWxZVn7ZHicTg/zh-cn_image_0000002614789065.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/79EoVASiQbe_DA9y9XHXlg/zh-cn_image_0000002806947728.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/T-h4z1DXSaqaA5SPRdbSug/zh-cn_image_0000002614909171.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/bCTuxJBeRUKzZm3_-4yfuQ/zh-cn_image_0000002807107624.png)
   
   
  
@@ -494,7 +494,7 @@ lg、xl
  
 
 - 搜索入口交互：用户点击搜索框时，通过点击事件触发回调自动将面板提升到高档位；以直板机为例，点击搜索框面板自动升高示意图如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/5dSeI52ZTWahTWD9_EWieQ/zh-cn_image_0000002584429394.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/BNhj7Ct0SNCbsk_t0uhl4Q/zh-cn_image_0000002807107638.gif)
  
 
  
@@ -533,13 +533,13 @@ lg、xl
  | 
 默认面板
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/xhrtOkV-RIWiSvo5_4qWlA/zh-cn_image_0000002584589334.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Cjx4RVFAQuiGgt-O9XgPOw/zh-cn_image_0000002806947724.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/GWRiPZ9oTH-B_noIjXa0Xw/zh-cn_image_0000002614789069.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/BFUa7OW5RYWrr3OYQYp-1g/zh-cn_image_0000002806947750.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/dOW8PaF2QVqz98qFLmKz5g/zh-cn_image_0000002614909175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/MIhlgcT1R7q8wIlZzW2i9Q/zh-cn_image_0000002807107646.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/DyfJ6AspTCu528ZzhwUY8w/zh-cn_image_0000002584429400.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/HpGltwe3Rq-gKVrG_b4AXw/zh-cn_image_0000002835547331.png)
   
   
  
@@ -619,13 +619,13 @@ lg、xl
  | 
 地点详情页（含长截图）
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/OG5kRlw6STWYRMRiPi5o5w/zh-cn_image_0000002584589336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/xn2Ml2_vRDuCPLeeeV-NrQ/zh-cn_image_0000002835387405.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/oYOturBORGi43gxI_AwDgQ/zh-cn_image_0000002614789071.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/g3ymV_UESvyvCyC9Cem_Fw/zh-cn_image_0000002806947704.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/tdWXIKUKR6iDBtihVNOBNQ/zh-cn_image_0000002614909177.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/BNTv4omZQZeXIP8FewVbIw/zh-cn_image_0000002835387411.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/4d7cKILtRleLhvbpnK89Tw/zh-cn_image_0000002584429402.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/B0jjvjA6RNGhotuZGpyM3g/zh-cn_image_0000002806947716.png)
   
   
  
@@ -707,13 +707,13 @@ lg、xl
  | 
 路线规划页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/bxKVHhKiTyKa_SIaVV7Hpw/zh-cn_image_0000002584589340.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/2J746p2yTT2or6I8RRxErA/zh-cn_image_0000002835387367.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/nfsPhLgBSp2OEFMvZ47x1Q/zh-cn_image_0000002614789075.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/zXlHFLMDRkiD9uZB7Fidyw/zh-cn_image_0000002835547365.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Y6YkocF-RqauT-s8E3HO1Q/zh-cn_image_0000002614909181.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ehpVoYpASiKBrL7GCff4_w/zh-cn_image_0000002835547349.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/sBhNuk5dQEOVAVi3tHDqJw/zh-cn_image_0000002584429406.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/_0xSnMPqQL-C-9Wkw61z3g/zh-cn_image_0000002835387399.png)
   
   
  
@@ -792,7 +792,7 @@ lg、xl
 - 返回地点详情：用户点击返回按钮时，页面通过按钮点击事件触发返回逻辑，调用路线清理回调并将地图状态恢复为地点详情状态，同时通过页面路由退栈NavPathStack.[pop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#pop11)返回上一页。路线清理后，地图侧重新展示当前地点标记，避免路线折线继续停留在详情场景中。
 以直板机为例，返回清除路线并恢复地点标记的示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/sQueGBTGQk2sz57OYemYMQ/zh-cn_image_0000002584589344.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/gmopVn-iTjGUA5yvXPSJdg/zh-cn_image_0000002835547361.gif)
  
 
  
@@ -814,7 +814,7 @@ lg、xl
 
 导航类应用退到后台后，用户仍希望查看距离、车辆信息或导航状态。实况窗可以在通知中心和胶囊区域展示关键状态，减少用户频繁回到应用的操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/8vs3dQiTTCyJQlnKobK2rQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ujzVJcJeQly50gBMOQkiFw/note_3.0-zh-cn.png) 
 
 阅读本章节前，开发者需熟悉[Live View Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-introduction)及[实况窗支持对接的场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-introduction#实况窗支持对接的场景)，并进行[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-preparations)。下面将详细介绍实况窗在“一多”开发中的实践。
  
@@ -837,9 +837,9 @@ lg、xl
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/iCLNGvCfRhKNfUOnb1ApDQ/zh-cn_image_0000002614789081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/vLXYfVIBTFmwGshlXYnR3Q/zh-cn_image_0000002806947706.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/jpnyzxWuQQizH1-bPmGndw/zh-cn_image_0000002614909187.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/u9ebEmYURziD3A-fMIrDUw/zh-cn_image_0000002835547381.png)
   
   
  
@@ -900,7 +900,7 @@ lg、xl
 
 电脑端地图容器页与移动端功能一致，信息面板固定在侧边栏，面板右侧承载地图画布和电脑端装饰工具栏。效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/52toQFctRqiNfKPaBoNFyA/zh-cn_image_0000002584429408.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Hl1NtMZMSZShB2ABG047zQ/zh-cn_image_0000002806947746.png)
  
 界面开发
  
@@ -942,7 +942,7 @@ lg、xl
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/DRDihkKuTWSzKVnTy3isqw/zh-cn_image_0000002584589348.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/hJytAtjAQV63h_pfzit35A/zh-cn_image_0000002835387413.png)
  
  
 []()[]()
@@ -994,7 +994,7 @@ lg、xl
 
 电脑端地点搜索页在侧栏中展示搜索结果列表，在地图主区域同步展示搜索结果标记。运行效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/4mITomH1SyCDRFwhpz9JcA/zh-cn_image_0000002614789083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/9HPoMrGxT9mk-32YaJb_Vg/zh-cn_image_0000002806947720.png)
  
 界面开发
   
@@ -1036,7 +1036,7 @@ lg、xl
 
 电脑端地点详情页固定在侧栏中，用户可以在确认地点信息的同时查看地图中的目的地位置。运行效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/HSiYE-rzTuaJZ_VF8EDtZg/zh-cn_image_0000002614909193.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Ef4Uk1LwTSaS4Zs5XLBjvQ/zh-cn_image_0000002835387387.png)
  
 界面开发
  
@@ -1080,7 +1080,7 @@ lg、xl
 
 电脑端路线规划页在侧栏中展示起终点和路线方案，在地图主区域展示完整路线走向。运行效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ZZ7b1YEhS8Gih67IcDU08g/zh-cn_image_0000002584429410.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/r0U8rHQWSLOCHM-MC7VyDQ/zh-cn_image_0000002807107610.png)
  
 界面开发
  

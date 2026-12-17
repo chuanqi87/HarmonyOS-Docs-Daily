@@ -6,7 +6,7 @@
     
 默认界面扫码能力提供系统级体验一致的扫码界面，包含相机预览流，相册扫码入口，暗光环境闪光灯开启提示。Scan Kit默认界面扫码对系统相机权限进行了预授权且调用期间处于安全访问状态，无需开发者再次申请相机权限。适用于不同扫码场景的应用开发。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/XZQ0_omeTPGmib67U54m7g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/mWOpIRrVQyuvxAssz2Q2jg/note_3.0-zh-cn.png)      
       
 通过默认界面扫码可以实现应用内的扫码功能，为了获得更好的应用体验，推荐同时[接入“扫码直达”服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scan-directservice)，应用可以同时支持系统扫码入口（控制中心扫一扫）和应用内扫码两种方式跳转到指定服务页面。
      
@@ -19,9 +19,9 @@
      
 默认界面扫码UX：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/ZmAW5HUERLeHAZTNMvvQOg/zh-cn_image_0000002793037662.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/X9JU5ocgR6KieYk4uZVkaQ/zh-cn_image_0000002834385775.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/wBG_bFZiQquPPpEO8_6O6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/D17s8j2LTTSGscrt6C5U6A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -91,7 +91,7 @@
      
 使用默认界面扫码的主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/cDbdwxdmRx283mV0KZP8-w/zh-cn_image_0000002792877692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/B_zck8YxQ3yxzy0WdvIDlQ/zh-cn_image_0000002805986086.png)
      
       
 -        
@@ -141,7 +141,7 @@ Scan Kit通过Callback回调函数或Promise方式返回扫码结果。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/e1wTL12qS-SwuotCQvRJaQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/kzrwq7A-QxqmOCUsagsvgQ/note_3.0-zh-cn.png)       
        
 startScanForResult()接口需要在页面和组件的生命周期内调用。若需要设置扫码页面为全屏或沉浸式，请参见[开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-develop-apply-immersive-effects)。
       

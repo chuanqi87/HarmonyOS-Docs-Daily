@@ -11,7 +11,7 @@
  
 图1 矢量算子实现流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/lofucZsORzShuX9dxUFTCQ/zh-cn_image_0000002821758315.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/jC1tpmzCRauZ1ruCIPqS6g/zh-cn_image_0000002806146734.png)
  
 
 - 
@@ -49,7 +49,7 @@ z = x + y
   
 图2 算子计算逻辑
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/m0TGW73kQCiwwbAeRRFdWA/zh-cn_image_0000002793038378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/UqwebsJtQ2e7t188LVM_lw/zh-cn_image_0000002834386497.png)
   
 
 - 
@@ -90,25 +90,25 @@ z = x + y
 通过以上分析，得到AscendC Add算子的设计规格如下。
   
 
-- 算子类型(OpType)： Add
+- 算子类型(OpType)：Add
 
 - 算子输入输出：
 
-- name: x（输入）、y（输入）、z（输出）
+- name：x（输入）、y（输入）、z（输出）
 
-- shape: (8, 2048)
+- shape：(8, 2048)
 
-- data type: half
+- data type：half
 
-- format: ND
+- format：ND
 
   
 
-- 核函数名称： add_custom
+- 核函数名称：add_custom
 
-- 使用的主要接口： DataCopy：数据搬移接口；Add：矢量双目指令接口；EnQue、DeQue等接口：Queue队列管理接口。
+- 使用的主要接口：DataCopy：数据搬移接口；Add：矢量双目指令接口；EnQue、DeQue等接口：Queue队列管理接口。
 
-- 算子实现文件名称： add_custom.cpp
+- 算子实现文件名称：add_custom.cpp
 
   
 
@@ -172,7 +172,7 @@ CopyIn，Compute任务间通过VECIN队列inQueueX，inQueueY进行通信和同�
  
 图3 Add算子实现流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/9W8QEgvMSHCOtMAAW0Rwmg/zh-cn_image_0000002792878408.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/v_GXXDI1RD2TbmlulwJUtA/zh-cn_image_0000002805986806.png)
  
 算子类中主要实现上述流程，包含对外开放的初始化Init函数和核心处理函数Process，Process函数中会对上图中的三个基本任务进行调用；同时包括一些算子实现中会用到的私有成员，比如上图中的Global Tensor和VECIN、VECOUT队列等。KernelAdd算子类具体成员如下。
  
@@ -221,7 +221,7 @@ xGm.SetGlobalBuffer((__gm__ half*)x + BLOCK_LENGTH * GetBlockIdx(), BLOCK_LENGTH
   
 图4 多核并行处理示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/lohq5sEBQxm6UjHPN3JTZQ/zh-cn_image_0000002821838315.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/zFbTs-ujRoua48ExbBgNLA/zh-cn_image_0000002834466489.png)
   
 
 - 
@@ -239,7 +239,7 @@ pipe.InitBuffer(inQueueX, BUFFER_NUM, TILE_LENGTH * sizeof(half))
   
 图5 单核数据切分示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/-NoLqZrJTJWskR5EsO_EeA/zh-cn_image_0000002821758317.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/WtwN8MWXStqe-hQESNacDg/zh-cn_image_0000002806146736.png)
   
 
  

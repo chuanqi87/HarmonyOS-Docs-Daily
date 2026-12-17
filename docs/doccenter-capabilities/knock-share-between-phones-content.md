@@ -15,13 +15,13 @@
 -        
 文本提示可碰一碰分享至 HarmonyOS 5 及以上版本手机。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/y2AV-XWPQCiLttge3rCapg/zh-cn_image_0000002821838221.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/VDv93CxaTh2lu1UGB8cC4A/zh-cn_image_0000002806146642.png)
       
       
 -        
 动图提示可碰一碰分享。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/TLVdfRARSb-hYbwLX3lPJw/zh-cn_image_0000002821758223.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8rllNH_4RTK72H1HapKHqQ/zh-cn_image_0000002834386403.png)
        
 Share Kit提供统一的动图资源文件以方便应用接入。
        
@@ -62,7 +62,7 @@ Share Kit提供统一的动图资源文件以方便应用接入。
           
 预览图：支持最小宽高比1:4，超出部分将被裁剪。
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/U4N3xblfRrG_Xwzq1nklxg/zh-cn_image_0000002793038286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/VwQQ0Yg5QFqmJU_0QhzRqA/zh-cn_image_0000002805986714.png)
                  
         
           | 沉浸式大卡布局          |           
@@ -88,7 +88,7 @@ Share Kit提供统一的动图资源文件以方便应用接入。
           
 4. 应用图标：无需配置，系统将默认获取应用图标用于显示在卡片底部。
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/svKnKH71T6iuVp053m5_uw/zh-cn_image_0000002792878316.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/WsngBPgLSvOn3hZEHtRnTQ/zh-cn_image_0000002834466397.png)
                  
         
           | 白卡上下布局          |           
@@ -112,7 +112,7 @@ Share Kit提供统一的动图资源文件以方便应用接入。
           
 4. 应用图标：无需配置，系统将默认获取应用图标用于显示在卡片底部。
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/mby8HFHbRL-VvDex2eWCSA/zh-cn_image_0000002821838223.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/MJ0PyYJESqW3OakXvPGu7A/zh-cn_image_0000002806146644.png)
                  
              
      
@@ -223,11 +223,11 @@ export default struct Index {
           | 碰一碰发送端          |           
 若对端已登录华为账号，将展示接收端华为账号昵称和头像。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/w6hsZv8zTT6sEEoPD3-FCA/zh-cn_image_0000002821758225.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/NwySoZYwR8aQs9JZG8oYuw/zh-cn_image_0000002834386405.png)
                    |           
 若对端未登录华为账号，将展示接收端设备信息。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/fK00ahcKS-aOe__L5BiZMA/zh-cn_image_0000002793038288.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/MHNTTzyITGGS9vN5EvuPzg/zh-cn_image_0000002805986716.png)
                  
         
           | 碰一碰接收端          |           
@@ -235,13 +235,13 @@ export default struct Index {
           
 说明： 若发送端为HarmonyOS NEXT 5.0.0.123 SP16之前的版本，则不会展示任何信息。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/P8OVRtXYQQGp9bgvNqcOSQ/zh-cn_image_0000002792878318.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4PMArQhmT9WgIlvilHhHbg/zh-cn_image_0000002834466399.png)
                    |           
 若对端未登录华为账号，将展示发送端设备信息。
           
 说明： 若发送端为HarmonyOS NEXT 5.0.0.123 SP16之前的版本，则不会展示任何信息。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/QPsrIqZPQBCHBGWyMEWUOQ/zh-cn_image_0000002821838225.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/7h4uEzZeSW-QtwPMJo-G-g/zh-cn_image_0000002806146646.png)
                  
              
      
@@ -356,7 +356,7 @@ export default struct Index {
      
 效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/SG9bd73mSJ-MjBZsNvuYOw/zh-cn_image_0000002821758227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Mh0OHYluTfiA9KDn9cNjHA/zh-cn_image_0000002834386407.png)
      
 示例代码：
      

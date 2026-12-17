@@ -542,7 +542,7 @@ modelVersion
 
 - DevEco Profiler heapsnapshot文件导入功能支持导入泄漏文件列表，展示泄漏的ArkTS实例。具体请参考[Heap Snapshot离线导入](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-snapshot-basic-operations-V5#section6760173514388)。
 
-- DevEco Profiler 支持perfdata、sys类型trace数据数据文件导入。具体请参考[会话区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-profiler-session-V5)。
+- DevEco Profiler 支持perfdata、sys类型trace数据文件导入。具体请参考[会话区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-profiler-session-V5)。
 
 - 工程级build-profile.json5中modules的srcPath字段新增支持引用工程外模块。具体请参考[build-profile.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-hvigor-build-profile-V5)。
 

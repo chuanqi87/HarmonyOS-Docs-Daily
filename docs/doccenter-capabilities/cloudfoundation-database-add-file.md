@@ -33,11 +33,11 @@
   
 
 - 
-按照AGC控制台上创建的对象类型“BookInfo”在代码工程“entry/src/main/ets/model”目录下创建BookInfo.ets文件，文件内容参考以下代码。
+按照HarmonyOS 开发者中心创建的对象类型“BookInfo”在代码工程“entry/src/main/ets/model”目录下创建BookInfo.ets文件，文件内容参考以下代码。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/_rURMueGQRKF66ebPA8jog/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/CxkuxXr3RkWndgWIJRJeoA/note_3.0-zh-cn.png) 
   
-在AGC控制台创建的字段类型与ArkTS数据类型的匹配关系如下：
+在HarmonyOS 开发者中心创建的字段类型与ArkTS数据类型的匹配关系如下：
   
 
 - 

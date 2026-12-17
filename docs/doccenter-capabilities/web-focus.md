@@ -140,7 +140,7 @@ autofocus样式：设置了autofocus样式的元素网页完成加载时默认�
 示例：
      
       
-- requestFocus接口允许应用开发者主动控制让Web组件获焦。
+- requestFocus()接口允许应用开发者主动控制让Web组件获焦。
       
 - onFocus和onBlur两个接口通常成对使用，来监听组件的焦点变化。
      
@@ -165,7 +165,7 @@ struct WebComponent {
             try {
               this.controller.requestFocus();
             } catch (error) {
-              console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
+              console.error(`ErrorCode: ${(error as BusinessError).code}, Message: ${(error as BusinessError).message}`);
             }
           });
         Button('web2 requestFocus')
@@ -173,7 +173,7 @@ struct WebComponent {
             try {
               this.controller2.requestFocus();
             } catch (error) {
-              console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
+              console.error(`ErrorCode: ${(error as BusinessError).code}, Message: ${(error as BusinessError).message}`);
             }
           });
       }
@@ -208,9 +208,9 @@ struct WebComponent {
      
 示例图1 组件获焦/失焦事件
      
-通过requestFocus接口主动请求获焦，并监听通用接口onFocus和onBlur事件，改变Web组件边框颜色。
+通过requestFocus()接口主动请求获焦，并监听通用接口onFocus和onBlur事件，改变Web组件边框颜色。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/BzTgOx0KQJiiLfJVC0_d8w/zh-cn_image_0000002792877148.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/BQkJbW4SRjm-n7w8pbETmQ/zh-cn_image_0000002834385217.gif)
     
     
      []()[]()     
@@ -306,4 +306,4 @@ form.addEventListener(
      
 通过监听W3C接口focus和blur事件，改变输入背景色。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Y4Vv3jT7Qlu8rZ06ovTt1A/zh-cn_image_0000002821837055.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qT5sntFQTIKSq-EhbC3Oyw/zh-cn_image_0000002805985526.gif)

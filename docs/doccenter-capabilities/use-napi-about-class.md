@@ -59,7 +59,7 @@ Node-API接口开发流程参考[使用Node-API实现跨语言交互开发流程
 
 通过给定的构造函数实例化一个对象，将这个对象返回ArkTS侧使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/zp2552cyT1iYOI0lNPwCOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/dQ3v_cQeRc2-W6WkA_NymQ/note_3.0-zh-cn.png) 
  
 
 - 参数constructor不是function类型则返回napi_function_expected。
@@ -138,11 +138,13 @@ hilog.info(0x0000, 'Node-API', 'napi_new_instance %{public}s', JSON.stringify(ob
 
 在ArkTS object上绑定一个native对象实例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Qq9QcIB3TGilBogqBZKWqw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/91b1yP1YTCqcKl40kbDhBg/note_3.0-zh-cn.png) 
  
 参数js_object不为object类型或function类型时返回napi_object_expected。
   
 
+ 
+napi_wrap的使用示例与napi_unwrap、napi_remove_wrap合并在下方napi_remove_wrap小节中：三个接口作用于同一ArkTS对象，需先通过napi_wrap完成绑定，再调用napi_unwrap或napi_remove_wrap。
  
   
 []()[]()
@@ -150,11 +152,13 @@ hilog.info(0x0000, 'Node-API', 'napi_new_instance %{public}s', JSON.stringify(ob
 
 从一个被包装的对象中获取与之关联的数据指针。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/8nMtirAITQuf7HfqvzFVwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/1b-pEjD0SuizODupyRKJdA/note_3.0-zh-cn.png) 
  
 参数js_object不为object类型或function类型时返回napi_object_expected。
   
 
+ 
+napi_unwrap的使用示例见下方napi_remove_wrap小节。
  
   
 []()[]()
@@ -162,13 +166,15 @@ hilog.info(0x0000, 'Node-API', 'napi_new_instance %{public}s', JSON.stringify(ob
 
 从ArkTS object上获取先前绑定的native对象实例，并解除绑定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/bcnzqjV5Rpe2YoZoGSSUSg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_GPsneQvRX-vqHaig1xpRw/note_3.0-zh-cn.png) 
  
 参数js_object不为object类型或function类型时返回napi_object_expected。
  
 如果封装中关联有finalize回调，本接口将在移除封装前调用它。
   
 
+ 
+以下示例将napi_wrap、napi_unwrap、napi_remove_wrap组合使用：先通过napi_wrap将native对象绑定到ArkTS对象上，再通过napi_unwrap获取绑定的native对象，最后通过napi_remove_wrap获取并解除绑定。
  
 cpp部分代码
  

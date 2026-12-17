@@ -39,7 +39,7 @@
 []()[]()
 #### 实现原理
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/XyCvevv2QR2yfngCPqxovQ/zh-cn_image_0000002563683642.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Y7aTQikdSRqYolc7TIQNdQ/zh-cn_image_0000002806948016.png)
  
 实现原理见[运作机制](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#section1218874218264)。
  
@@ -49,7 +49,7 @@
 
 接入应用接续需要[启用应用接续能力](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#section15192222815)、[配置应用启动模式类型](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#section10604645308)、[源端保存迁移数据](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#section634613594303)和[对端恢复数据](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#section12346113618453)，具体开发流程见[应用接续概述](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast)，本文只关注在不同场景下迁移数据方案的选择。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ZCfVLWWOS3qjgLM8zMWOgg/zh-cn_image_0000002594323411.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/8hUAmohSRMe3P95ACF8P1w/zh-cn_image_0000002835387675.png)
  
  
 []()[]()
@@ -134,7 +134,7 @@ export default class EntryAbility extends UIAbility {
 - 将生成的sessionId通过want传递到对端，供对端激活同步使用。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/sWJnXDfQRRuEl8IwUTyGJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/eq1snlrLQAq434KrBVsktA/note_3.0-zh-cn.png) 
 
 
 - 分布式数据对象需要先激活，再持久化，因此必须在调用setSessionId()后再调用save()接口。
@@ -217,7 +217,7 @@ export default class EntryAbility extends UIAbility {
 - 调用setSessionId()加入组网，激活分布式数据对象。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/_8mtvZAhQBOi5AvCNL44rw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/q8Mn37PjTbKfgLiur9WbDg/note_3.0-zh-cn.png) 
 
 
 - 对端加入组网的分布式数据对象不能为临时变量，因为分布式数据对象on()接口为异步回调，可能在onCreate()/onNewWant()执行结束后才执行，临时变量被释放可能导致空指针异常。可以使用类成员变量避免该问题。

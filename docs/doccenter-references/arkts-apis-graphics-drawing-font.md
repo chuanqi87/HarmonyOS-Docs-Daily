@@ -6,7 +6,7 @@
     
 Font类用于描述字型绘制时所使用的属性（如大小、字体、粗细、倾斜、缩放等），并支持文本测量、字形转换、路径轮廓获取、主题字体跟随等能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/5ck02uHKQYy1vEOjNI0X9g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/8bjMHWr9QESUnCixKIVQ1g/note_3.0-zh-cn.png)      
       
        
 -         
@@ -570,7 +570,7 @@ measureText(text: string, encoding: TextEncoding): number
      
 测量文本的宽度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/lSZY4EvGR8GaiGlFAJDAFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/7YVzl-7ZSXeaul0mZvZwAw/note_3.0-zh-cn.png)       
        
 此接口用于测量原始字符串的文本宽度，若想测量排版后的文本宽度，建议使用[measure.measureText](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-measureutils#measuretext12)替代。
       
@@ -1328,9 +1328,9 @@ let font: drawing.Font = new drawing.Font();
 let text: string = 'hello world';
 let glyphs: number[] = font.textToGlyphs(text);
 let fontWidths: Array<number> = font.getWidths(glyphs);
-for (let index = 0; index < fontWidths.length; index++) {
-  console.info("get fontWidths[", index, "]:", fontWidths[index]);
-}
+fontWidths.forEach((fontWidth, index) => {
+  console.info("get fontWidths[", index, "]:", fontWidth);
+});
 ```
     
     
@@ -1452,16 +1452,16 @@ class DrawingRenderNode extends RenderNode {
     let infos : Array<drawing.TypefaceFallbackInfo> = font.textToGlyphsWithFallback(text);
     console.info("drawing textToGlyphsWithFallback infos length = " + infos.length );
     let offset = 0;
-    for (let run of infos) {
+    infos.forEach((run) => {
       font.setTypeface(run.typeface);
       let positions: Array<common2D.Point> = [];
       let glyphWidths = font.getWidths(run.glyphIds);
-      for (let j = 0; j < run.glyphIds.length; j++) {
+      glyphWidths.forEach((glyphWidth) => {
         positions.push({x: offset, y: 80});
-        offset += glyphWidths[j];
-      }
+        offset += glyphWidth;
+      });
       canvas.drawGlyphs(run.glyphIds, 0, positions, 0, run.glyphIds.length, font);
-    }
+    });
   }
 }
 ```
@@ -1507,10 +1507,10 @@ let font: drawing.Font = new drawing.Font();
 let text: string = 'hello world';
 let glyphs: number[] = font.textToGlyphs(text);
 let fontBounds: Array<common2D.Rect> = font.getBounds(glyphs);
-for (let index = 0; index < fontBounds.length; index++) {
-  console.info("get fontBounds[", index, "] left:", fontBounds[index].left, " top:", fontBounds[index].top,
-    " right:", fontBounds[index].right, " bottom:", fontBounds[index].bottom);
-}
+fontBounds.forEach((fontBound, index) => {
+  console.info("get fontBounds[", index, "] left:", fontBound.left, " top:", fontBound.top,
+    " right:", fontBound.right, " bottom:", fontBound.bottom);
+});
 ```
     
     
@@ -1691,10 +1691,10 @@ class DrawingRenderNode extends RenderNode {
     font.setSize(50);
     let text: string = '你好';
     let glyphs: number[] = font.textToGlyphs(text);
-    for (let index = 0; index < glyphs.length; index++) {
-      let path: drawing.Path = font.createPathForGlyph(glyphs[index]);
+    glyphs.forEach((glyph) => {
+      let path: drawing.Path = font.createPathForGlyph(glyph);
       canvas.drawPath(path);
-    }
+    });
   }
 }
 ```
@@ -1745,7 +1745,7 @@ console.info("font is theme font followed: " + font.isThemeFontFollowed());
     
     
      []()[]()     
-#### isThemeFontFollowed()15+
+#### isThemeFontFollowed15+
      
 isThemeFontFollowed(): boolean
      

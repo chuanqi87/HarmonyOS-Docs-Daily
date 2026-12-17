@@ -6,7 +6,7 @@
     
 本模块为企业MDM应用提供admin权限管理能力，包括激活/解除激活admin权限、事件订阅、委托授权等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/db0WVY2ASPaFwu9Xs94WsQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Z0XQmDIMQBKWYJZBhmz30g/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -565,7 +565,7 @@ startAdminProvision(admin: Want, type: AdminType, context: common.Context, param
           
 - customizedInfo：企业自定义信息。
           
-- localDeactivationPolicy：本地延迟取消激活时间（单位：小时），端侧传入时长要小于等于云侧配置时长，否则会激活失败并提示为无效的激活参数，实际生效以端侧传入时长为准，从API version 22开始支持。
+- localDeactivationPolicy：本地延迟解除激活时间（单位：小时），端侧传入时长要小于等于云侧配置时长，否则会激活失败并提示为无效的激活参数，实际生效以端侧传入时长为准，从API version 22开始支持。
                  
              
      
@@ -769,7 +769,7 @@ enableSelfDeviceAdmin(admin: Want, credential: string): void
      
 在企业设备中，MDM应用没有预置激活的场景下，MDM应用可以通过该接口实现自激活。调用此接口前，此设备必须通过[HEM商用部署](https://developer.huawei.com/business/cn/doc/HEM/hem_user-guide_add-reseller_management-resellerr-0000002469112100)。该接口仅支持激活MDM应用自身，不支持激活其他MDM应用；支持的激活类型包括超级设备管理应用和普通设备管理应用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/RIUlUoLVSjWvaG7TtnafiA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/uyXC0x7ZSzS17JDpRM8Bpg/caution_3.0-zh-cn.png)       
        
 1、此接口只能在企业设备上生效。
        

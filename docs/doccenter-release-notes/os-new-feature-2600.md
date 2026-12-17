@@ -134,7 +134,7 @@ JS Crash检测新增支持NativeModuleErrorInfo，可记录最早的20条so加�
 #### [h2]AppGallery Kit
 
 
-- 新增支持暂停下载任务。（[指南-ArkTS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall_arkts#暂停下载任务)、[ArkTS API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-moduleinstallmanager#moduleinstallmanagerpausetask)、[指南-C](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall_c#暂停下载任务)、[C API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-c-moduleinstall#hms_moduleinstall_pausetask)）
+- 新增支持暂停下载任务。（[指南-ArkTS](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-moduleinstall_arkts#暂停下载任务)、[ArkTS API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-moduleinstallmanager#moduleinstallmanagerpausetask)、[指南-C](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-moduleinstall_c#暂停下载任务)、[C API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-c-moduleinstall#hms_moduleinstall_pausetaskdeprecated)）
 
 - 新增支持Car设备，涉及的能力包括：应用归因服务、隐私管理服务、图标管理服务、应用市场推荐、产品特性按需分发、生态查询、应用市场更新。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-introduction#支持的设备)）
 
@@ -306,13 +306,13 @@ C API新增元数据对象扩展概念的声明。（[C API参考](https://devel
 
 - 新增高性能排序能力，支持通用数据类型的排序操作。（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast-utils-algorithm-8h)）
 
-- 新增多项式零点求解器能力，支持一元多项式的实数根计算。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-polynomial-root)、[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast-solver-polynomial-8h)）
+- 新增多项式零点求解器能力，支持一元多项式的实数根计算。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-solver-polynomial)、[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast-solver-polynomial-8h)）
 
 - 新增复数向量基础运算、信号处理与线性代数、向量归约与统计能力。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-dsp-vector-calculation)、[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast-dsp-transform-8h#函数)）
 
-- 新增高性能哈希表数据结构能力，支持哈希表的创建与销毁等功能。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-hashmap)、[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast-collections-hashmap-8h)）
+- 新增高性能哈希表数据结构能力，支持哈希表的创建与销毁等功能。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-collections-hashmap)、[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast-collections-hashmap-8h)）
 
-- 新增系统优化能力，支持应用程序向系统提供性能场景信息，系统在生效范围内优化应用性能，提升用户体验。（[指南-ArkTS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization_arkts)、[ArkTS API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-scheduling-optimization)、[指南-C](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization_c)、[C API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-scheduling-optimization-8h)）
+- 新增系统优化能力，支持应用程序向系统提供性能场景信息，系统在生效范围内优化应用性能，提升用户体验。（[指南-ArkTS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization-arkts)、[ArkTS API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-scheduling-optimization)、[指南-C](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-scheduling-optimization-c)、[C API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-scheduling-optimization-8h)）
 
  
  
@@ -836,9 +836,9 @@ JSVM新增支持从外部内存创建ArrayBuffer对象。（[API参考](https://
 #### [h2]Scan Kit
 
 
-- 新增支持查询当前设备是否支持默认界面扫码。（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-scancore#isdefaultscansupported)）
+- 新增支持查询当前设备是否支持默认界面扫码。（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-scancore#scancoreisdefaultscansupported)）
 
-- 新增支持查询当前设备是否支持自定义界面扫码。（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-scancore#iscustomscansupported)）
+- 新增支持查询当前设备是否支持自定义界面扫码。（[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-scancore#scancoreiscustomscansupported)）
 
  
  

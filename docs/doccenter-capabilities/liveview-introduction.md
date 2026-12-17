@@ -17,7 +17,7 @@ Live View Kit（实况窗服务）支持应用将订单或者服务的实时状�
 
  | 通知中心  | 状态栏  | 锁屏 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Uz5vTDaAS5i_UTHIUP2cig/zh-cn_image_0000002821757969.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/dlrYL51nRiurQFyeC7yXnA/zh-cn_image_0000002793038032.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/A-VQRknzQ6u8wuABjBDCGQ/zh-cn_image_0000002792878062.png) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/z5Y3bWiuT9eyiNwTT371DA/zh-cn_image_0000002834386147.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/QiOcfVPiSDeESX14oJQ0_g/zh-cn_image_0000002805986460.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/2d2CNShYSQydJEBHeZlCdw/zh-cn_image_0000002834466143.png) 
   
  
  

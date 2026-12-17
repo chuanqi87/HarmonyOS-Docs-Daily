@@ -8,12 +8,12 @@
  
 操作日志的数据每隔一天会定时清除，默认保留100天内的操作日志数据，数据保留时间可通过config.yaml中配置项[operation_log_retention](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#li38847353322)设定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/d-6n5gDAQc2Hkz5YagPX8Q/zh-cn_image_0000002808764727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/WqRkzHOaS76_nwvKKhexoQ/zh-cn_image_0000002793023496.png)
  
 数据筛选：操作日志的数据筛选类别有五类，分别为：用户类型，事件类型，操作类型，操作时间区间和操作对象的用户名。
 
 - 用户类型：分为系统管理员用户和普通用户，当选中普通用户时，只会显示普通用户的操作日志信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/hc_9ZKThRd-dxTmsRlr66A/zh-cn_image_0000002779405216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/AkjlTFIpRBmkJrSYCTE1ng/zh-cn_image_0000002821823447.png)
  
 
  
@@ -21,7 +21,7 @@
 - 事件类型：六种事件类型包括用户管理、仓库管理、包权限管理、认证管理、组织管理、系统设置。通过选择事件类型进行日志的筛选。
 
 - 例如当事件类型选择用户管理中的新增用户时，操作日志界面仅显示事件类型为新增用户的日志信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/h3C7M242QsyEHjRq9_BVOw/zh-cn_image_0000002779405196.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/XDSn7wpMQdebpYlEgU2pTQ/zh-cn_image_0000002821743431.png)
  
 
  
@@ -347,16 +347,16 @@ Access Token
  
 
 - 操作结果：选择成功/失败进行筛选。如操作结果选择失败，操作日志页面结果如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/bGBBy9uBQ6C7zOZIlt0PfA/zh-cn_image_0000002779405178.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ZgIKu3PWSsaY-mkcts5hqw/zh-cn_image_0000002821743445.png)
  
 
  
 
 - 操作时间区间：选中操作时间的区间进行筛选。如区间时间选择在2026.6.27到2026.7.4，操作日志页面结果如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/8lGngofhSiq4FJ3_flljGQ/zh-cn_image_0000002808884863.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/U34SfDYNTOCHK0ZHtW4XPQ/zh-cn_image_0000002793023506.png)
  
 
  
 
 - 操作对象用户名：输入操作对象用户名进行筛选。如输入用户名为user，操作日志页面结果如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/IyK0EElNQUeCyivT6jQnFA/zh-cn_image_0000002779565178.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/_0xshGmPSqqU3dJlvNabWA/zh-cn_image_0000002792863524.png)

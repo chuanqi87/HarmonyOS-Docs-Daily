@@ -6,7 +6,7 @@
     
 焦点事件指页面焦点在可获焦组件间移动时触发的事件，组件可使用焦点事件来处理相关逻辑。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/oZiwOLDeT32PZ0op-uDHaQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/eOf8iqmJQnWdAP_w_tBGXw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -154,4 +154,4 @@ struct FocusEventExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/tjR5ebVmTbemfDoEfr3rew/zh-cn_image_0000002793038646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/JN5tta2IRMKtJWfa9uZ95w/zh-cn_image_0000002834386769.png)

@@ -31,7 +31,7 @@ OAID的获取受应用的“跨应用关联访问权限”开关影响：当应�
 - 
 同一台设备上首个应用开启应用“跨应用关联访问权限”开关时，会首次生成OAID。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/syrb8khMRCarSr82UTKoDA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/3GdVn0atQQ6QLEyqLs8eAA/note_3.0-zh-cn.png) 
  
 设置项“跨应用关联访问权限”在HarmonyOS NEXT Developer Beta5及更早版本名称为“应用跟踪访问权限”。
   
@@ -57,7 +57,7 @@ OAID会在下述场景中发生变化：
 
 开放匿名设备标识服务能力支持Phone、Tablet、PC/2in1设备，并且从API version 20开始，新增支持TV设备。
  
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
  
 获取OAID信息前，请确保已充分告知用户相关信息并取得用户授权同意。请务必先弹出隐私协议窗口，获得用户的明确同意后再获取OAID。未经用户同意，获取 OAID 将涉嫌违反数据采集相关规定，可能会面临隐私合规风险。
  
@@ -75,7 +75,7 @@ OAID会在下述场景中发生变化：
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/PzeSzvpIQGKBkfe-NakkVw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/SdhL101uQVOloLip1sgG0g/note_3.0-zh-cn.png) 
  
 如调用getOAID()接口需要申请ohos.permission.APP_TRACKING_CONSENT权限，且“要求应用请求关联”保持关闭状态。存在如下三种情况：
   
@@ -116,9 +116,9 @@ OAID会在下述场景中发生变化：
   
 
 - 
-应用在需要获取OAID信息时，应通过调用requestPermissionsFromUser接口获取对应权限。
+应用在需要获取OAID信息时，应通过调用requestPermissionsFromUser()接口获取对应权限。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/88LkGkzRSLCdO-843z3wUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/TyzaiwwJSIi12fQ6F-BV9w/note_3.0-zh-cn.png) 
  
 其中context的获取方式参见[各类Context的获取方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage#context的获取方式)。示例代码如下所示：
     

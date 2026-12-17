@@ -49,11 +49,11 @@ UTD中定义的标准化数据类型在设计原则上按物理和逻辑分为�
      
 图1 物理标准化数据类型示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Er4qjrqWSgOpB2eolHVnfw/zh-cn_image_0000002793036120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/PmnQxhxoQDKpF2SFoNosJQ/zh-cn_image_0000002806144462.png)
      
 图2 逻辑标准化数据类型示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/V4ZyE19yR3-fQibRXGZIpQ/zh-cn_image_0000002792876152.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/oNUnrNi5TlK5qOVtPuJyLw/zh-cn_image_0000002834384221.png)
     
     
      []()[]()     

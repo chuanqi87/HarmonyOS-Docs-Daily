@@ -15,7 +15,7 @@
 import { healthStore } from '@kit.HealthServiceKit';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/sqGdILNSS7yakggqd9AbiA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/T1_8HT8vSpiC6vybimaaNg/note_3.0-zh-cn.png) 
  
 此模块为healthStore子模块，需通过healthStore.healthModels方式使用。
   
@@ -1341,7 +1341,7 @@ type OutdoorSnowboard = healthStore.ExerciseSequence<healthFields.OutdoorSnowboa
 
  | 类型  | 说明 
   
- | [healthStore.ExerciseSequence](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthstore#exercisesequence)<[healthFields.OutdoorSnowboardSummary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthfields#outdoorsnowboardsummary), [healthFields.OutdoorSnowboardgDetail](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthfields#outdoorsnowboarddetail)>  | 户外单板滑雪锻炼记录数据模型。 
+ | [healthStore.ExerciseSequence](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthstore#exercisesequence)<[healthFields.OutdoorSnowboardSummary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthfields#outdoorsnowboardsummary), [healthFields.OutdoorSnowboardDetail](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthfields#outdoorsnowboarddetail)>  | 户外单板滑雪锻炼记录数据模型。 
   
  
  

@@ -209,7 +209,7 @@ parameterFile
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/oeW5e8bSSheFdcLq3YHU1g/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Wbp4jS3MQPy_n8yp-JHOPA/caution_3.0-zh-cn.png) 
 
 不建议在工程级依赖中配置非devDependencies的依赖，即一个Hsp/Har模块的非开发态依赖都要在相应模块的dependencies和dynamicDependencies中声明。
  
@@ -647,7 +647,7 @@ InterfaceHar
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/5m-JMB0ORKWWp4t9xOyjLw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/TLD7iPgXSLu_EH6AVu8nsw/caution_3.0-zh-cn.png) 
 
 依赖名使用要求：
  
@@ -756,7 +756,7 @@ ohpm init --yes
 
 ohpm 存在 dependencies，devDependencies和dynamicDependencies 三种依赖类型。同时支持具体版本号，范围版本号，tag标签，本地har/tgz文件路径、本地源码目录和使用@module通过模块名指向模块目录（示例："module_key": "@module:module_name"）多种方式引入依赖。当依赖的三方库版本号配置为 * 时，表示当前依赖的包版本为该三方库的最新包版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/vvxX1zIgRsKviRCoXYPPJg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/YIHIKMy3QR6aGH0VNImh5Q/note_3.0-zh-cn.png) 
 
 
 - @module配置中，module_name必须在project/build-profile.json5文件或者project/.hvigor/dependencyMap/dependencyMap.json5（hvigor生成）文件的modules节点下存在。
@@ -846,7 +846,7 @@ ohpm 存在 dependencies，devDependencies和dynamicDependencies 三种依赖类
  
 例如，想要确保foo始终安装1.0.0版本，可以在项目级的oh-package.json5中增加如下配置：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/CojqDizsRWuauSsFvY9z-Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/RygEFrQlRp2ZzOTobQXprg/note_3.0-zh-cn.png) 
 
 
 - overrides必须配置在项目级别的oh-package.json5中，配置在模块级别的oh-package.json5中将不会生效。
@@ -981,7 +981,7 @@ ohpm 存在 dependencies，devDependencies和dynamicDependencies 三种依赖类
  
 ```json5
 {
-  "modelVersion": "26.0.0",
+  "modelVersion": "26.0.1",
   "description": "Please describe the basic information.",
   "exclusions": {
     "@ohos/lib1@1.0.0": ['@ohos/lib1_sub1'],  // 排除远程依赖@ohos/lib1的子依赖：@ohos/lib1_sub1
@@ -1025,7 +1025,7 @@ OHPM新增了参数化配置功能。开发者可在项目根目录配置一个�
 - 参数化value类型为是"string"或"object"。 value类型为string时，可以是符合[semver规范](https://semver.org/)的版本号，也可以使用本地相对路径（相对于parameterFile文件所在目录）或本地绝对路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/_Su0-MwbRtSdIVoLH8GxpA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/a6JEsY4bTXqOMWgyA8xHcg/note_3.0-zh-cn.png) 
 
 
 - parameterFile字段必须配置在项目级别的oh-package.json5中，否则将不会生效或产生报错提示。
@@ -1049,7 +1049,7 @@ OHPM新增了参数化配置功能。开发者可在项目根目录配置一个�
  
 ```json5
 {
-  "modelVersion": "26.0.0",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": './parameterFile/parameterFile.json5', // 开启参数化并指定参数化配置文件路径
   "overrides": {
@@ -1283,7 +1283,7 @@ entry 1.0.0 /storage/Users/currentUser/path/to/Myproject/entry
  
 
 - 配置格式
-projectPackageJson:<project_root>=<config_path>, 其中 projectPackageJson:<project_root> 部分视做key,  config_path 部分视做value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
+projectPackageJson:<project_root>=<config_path>, 其中 projectPackageJson:<project_root> 部分视作key,  config_path 部分视作value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
  
 
 - 配置示例

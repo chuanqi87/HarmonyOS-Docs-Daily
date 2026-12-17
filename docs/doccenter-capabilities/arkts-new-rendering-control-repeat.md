@@ -4,7 +4,7 @@
 # Repeat：可复用的循环渲染
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/0fGy0U6GQcm2j7msSmfsIQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/4Orn53mUQfSBe38xEewRPw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -31,7 +31,7 @@ Repeat根据容器组件的显示区域和预加载区域加载子组件。当�
      
 本文档依次介绍了Repeat的[基础特性](#基础特性)、[高级特性](#高级特性)、[常见使用场景](#常见使用场景)和[常见问题](#常见问题)，开发者可以按需阅读。在[子组件生成规则](#子组件生成规则)小节中，给出了简单的示例，可以帮助开发者快速上手Repeat的使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/MFrOkSC4RiW-a3-6PM_OIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/3fU9mjqZRRGvC1G5UPeNHA/note_3.0-zh-cn.png)       
        
 Repeat与[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)组件的区别：
        
@@ -67,7 +67,7 @@ Repeat必须在滚动类容器组件内使用，仅有[List](https://developer.h
 - Repeat子组件复用时不会触发[aboutToRecycle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttorecycle10)、[aboutToReuse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoreuse10)生命周期。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/gW-CUTzUTyaJ_NdJmhgjQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/6rDrTlWyRX26KC6NMs6dYw/note_3.0-zh-cn.png)       
        
 Repeat功能依赖数组属性的动态修改。如果数组对象被密封（sealed）或冻结（frozen），将导致Repeat部分功能失效，因为密封操作会禁止对象扩展属性并锁定现有属性的配置。
        
@@ -128,13 +128,13 @@ struct RepeatExample {
      
 运行后界面如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/speqkyvRSr6nim4rFqdH0w/zh-cn_image_0000002821836345.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/DJqDfMW8RNyR_yJT-G1JrQ/zh-cn_image_0000002805984818.png)
      
 多种类型子组件
      
 Repeat提供渲染模板（template）能力，可以在同一个数据源中渲染多种子组件。每个数据项会根据[.templateId()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-repeat#templateid)得到template type，从而渲染type对应的.template()中的子组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/e6s-sbvmTwmGgxuMlYeAeQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/F3hRq7TXRI6Ey7RkhbCLxg/note_3.0-zh-cn.png)       
        
         
 - .template()需要在[懒加载模式](#懒加载能力说明)下使用。
@@ -200,7 +200,7 @@ struct RepeatExampleWithTemplates {
      
 运行后界面如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Z4eG2bKZQFe6b7BFriXBTg/zh-cn_image_0000002821756345.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/7dPYd63RRM-NUVyWSdmk6A/zh-cn_image_0000002834464505.png)
     
     
      []()[]()     
@@ -210,7 +210,7 @@ Repeat的[.key()](https://developer.huawei.com/consumer/cn/doc/doccenter-referen
      
 当.key()缺省时，Repeat会生成新的随机键值。当发现有重复key时，Repeat会在已有键值的基础上递归生成新的键值，直到没有重复键值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/I8pn0E8yTRmApq6fqWUVxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/usDjNsm5Q-CCoZ4Mfl5mtA/note_3.0-zh-cn.png)       
        
         
 - 键值（key）与索引（index）的区别：键值是数据项的唯一标识符，Repeat根据键值是否发生变化判断数据项是否更新；索引只标识数据项在数组中的位置。
@@ -285,9 +285,9 @@ Repeat加载子节点具有懒加载和全量加载两种模式。开发者可�
      
 使用Repeat的.virtualScroll()属性，即可使能懒加载能力。在懒加载模式下，Repeat根据当前的容器组件显示区域和预加载区域范围，按需加载子组件。如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/hP87ArPERCmn5YSaFR2RzQ/zh-cn_image_0000002793036410.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/EOIzTLeCQUOc7lq3Fik0SQ/zh-cn_image_0000002806144754.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/qmWu6E3sRwOC2mrzd19Qxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/liJlsCGYSeeC0POn-hMeRA/note_3.0-zh-cn.png)       
        
         
 - 懒加载模式需要和滚动容器组件[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[ListItemGroup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-listitemgroup)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)或[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)配合使用。
@@ -303,7 +303,7 @@ Repeat加载子节点具有懒加载和全量加载两种模式。开发者可�
      
 当关闭Repeat的.virtualScroll()属性时（即省略该属性），Repeat在初始化页面时加载列表中的所有子组件，适合短数据列表/组件全部加载的场景。对于长数据列表（数据长度大于30），如果关闭懒加载，Repeat会一次性加载全量子组件，此操作耗时长，不建议使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/lIFZNfJ8Twq1VylpUFDkmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/jIIo_07UT9eD5XSvriNwmw/note_3.0-zh-cn.png)       
        
         
 - 渲染模板特性（template）不可用。
@@ -329,7 +329,7 @@ Repeat组件默认开启节点复用功能。从API version 18开始，在懒加
      
 从API version 18开始，Repeat允许在[.each()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-repeat#each)中使用[@ReusableV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-reusablev2)装饰的自定义组件。Repeat自身的复用能力优先于@ReusableV2的复用能力。在懒加载模式下，正常滑动场景、更新场景不会触发@ReusableV2的回收和复用，若开发者希望使用@ReusableV2的复用能力，建议关闭Repeat自身的复用能力。在全量加载模式下，删除、创建子组件会触发@ReusableV2的回收和复用。使用示例可参考[在Repeat组件中使用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-reusablev2#在repeat组件中使用)@ReusableV2。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/1vJpsuoNSKOdixaacqWQcw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/jBv-XYGuT1278RSzODalGQ/note_3.0-zh-cn.png)       
        
 Repeat子组件的节点操作分为四种：节点创建、节点更新、节点复用、节点销毁。其中，节点更新和节点复用的区别为：
        
@@ -357,7 +357,7 @@ Repeat节点复用时，不会触发子组件的[aboutToRecycle](https://develop
        
 首次渲染时列表的节点状态如下图所示（template type在图中简写为ttype）。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/5bofldOzQOW2iPqa_TNZdA/zh-cn_image_0000002792876442.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/XaFvTJG6ScyCB9Y9-s0GvA/zh-cn_image_0000002834384513.png)
       
       
 -        
@@ -371,7 +371,7 @@ Repeat节点复用时，不会触发子组件的[aboutToRecycle](https://develop
        
 3）其余节点仍在容器显示区域和预加载区域范围，均只更新索引index。如果对应template type的缓存池已满，Repeat会在UI主线程空闲时销毁掉多余的节点。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Oq1Hh05BS86NS-IgnRGtzA/zh-cn_image_0000002821836347.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/66vGnV57RMemBahLq0d2Fg/zh-cn_image_0000002805984820.png)
       
       
 -        
@@ -385,7 +385,7 @@ Repeat节点复用时，不会触发子组件的[aboutToRecycle](https://develop
        
 3）对于节点数据从07变为new的情况，页面监听到数据源变化将会触发重新渲染。Repeat数据更新触发重新渲染的逻辑是比较当前索引处节点数据item是否变化，以此判断是否进行UI刷新，仅改变键值不改变item的情况不会触发刷新。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/R9HEKd0zTQGJqK8pKOFyew/zh-cn_image_0000002821756347.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/RNk53SUWSN-BepSywrho5g/zh-cn_image_0000002834464507.png)
       
      
      
@@ -407,15 +407,15 @@ Repeat节点复用时，不会触发子组件的[aboutToRecycle](https://develop
      
 最后，如果新数组键值遍历结束后，deletedKeys非空，则销毁集合中的键值所对应的节点。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/3PbMMatCRMekMRpjyl9UnQ/zh-cn_image_0000002793036412.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/3eYAGdu-T7C95qTW2Plahg/zh-cn_image_0000002806144756.png)
      
 以下图中的数组变化为例，图中的item_X表示数据项的键值key。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/FpQl9rsYTWifQ5Lb2vOkIg/zh-cn_image_0000002792876444.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/wT_gy69tTVWYyDZx1Z5S-A/zh-cn_image_0000002834384515.png)
      
 根据上述判断逻辑：item_0没有变化，item_1和item_2只更新了索引，item_n1和item_n2分别由item_4和item_3进行节点更新获得，item_n3为新创建的节点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/g8fpvZgUTGaAGfAI4r8PsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/0Xg4kZdvR7uH7fI89xxYzw/note_3.0-zh-cn.png)       
        
 Repeat全量加载模式与[ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)组件的区别：
        
@@ -474,7 +474,7 @@ struct ChildItem {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/8j7InLWQSCiHx2hrsCkReg/zh-cn_image_0000002821756327.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/U6VWz3WZTQSn4TEzLyMtZA/zh-cn_image_0000002834464487.gif)
      
 点击红色字体，第三个数据项发生变化（直接使用旧的组件节点，仅刷新数据）。
      
@@ -482,7 +482,7 @@ struct ChildItem {
      
 查看节点是否为复用可以使用[DevEco Testing](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/deveco-testing)工具进行查看，进入DevEco Testing工具后，选择实用工具，界面如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/CUmgS2zTRueXY-tKZYrOpQ/zh-cn_image_0000002821836349.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ztzuGWaESfSoar6inffUTQ/zh-cn_image_0000002805984822.png)
      
 在实用工具中选择UIViewer，该工具可以获取设备快照、控件树信息及控件节点属性，在右侧的控件树中选择Repeat子节点，右下方的节点属性会显示节点ID等信息，可以通过节点ID是否相同，判断组件复用或者新建的情况。
     
@@ -551,7 +551,7 @@ struct RepeatLazyLoadingLongData {
      
 运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/TDcvX778QmmBRdBQg1p9HA/zh-cn_image_0000002821756349.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/YBYkEcxbTbm-AxJH1QX9CA/zh-cn_image_0000002834464509.gif)
      
 示例2
      
@@ -599,13 +599,13 @@ struct RepeatLazyLoadingSync {
      
 运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/JCzGDJ6DR6iOjFFMKr_yFw/zh-cn_image_0000002793036414.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/_D69xKZqTKSQDph_8sxWkQ/zh-cn_image_0000002806144758.gif)
      
 示例3
      
 使用数据懒加载，并配合设置onTotalCount: () => { return this.arr.length + 1; }，可实现数据无限懒加载。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/FDFHSUDrRr-MdcKXgn5FaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/8MlV1VhTRCO6TBUuR90UZw/note_3.0-zh-cn.png)       
        
         
 - 此场景下，开发者需要提供首屏显示所需的初始数据，并建议设置父容器组件[cachedCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#cachedcount) > 0，否则将会导致渲染异常。
@@ -663,7 +663,7 @@ struct RepeatLazyLoadingInfinite {
      
 运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/d4UqWMjqQHC3szWO5nOIGA/zh-cn_image_0000002792876446.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/A2SGLDKOTteQbhDjdR6eQQ/zh-cn_image_0000002834384517.gif)
     
     
      []()[]()     
@@ -671,7 +671,7 @@ struct RepeatLazyLoadingInfinite {
      
 当Repeat在[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)组件下使用，并且设置了[onMove](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-drag-sorting#onmove)事件，Repeat每次迭代都生成一个[ListItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-listitem)时，可以使能拖拽排序。Repeat拖拽排序特性从API version 19开始支持。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/9DaKiD4lSvC2XG9ejmTRZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/_OYriZNuT2-cV_zgGz79wg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -734,7 +734,7 @@ struct RepeatVirtualScrollOnMove {
      
 运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/neS0mIrwTfCP4opo9GL3aQ/zh-cn_image_0000002821836351.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/bspH7fO_R1CGTH8MF082FA/zh-cn_image_0000002805984824.gif)
     
     
      []()[]()     
@@ -808,7 +808,7 @@ struct PreInsertDemo {
      
 运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/bUecKLelTUubHejitaqC9Q/zh-cn_image_0000002821756351.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/uRn9UpG5QIeKTLMB_5thbg/zh-cn_image_0000002834464511.gif)
     
     
      []()[]()     
@@ -830,7 +830,7 @@ Repeat子组件过渡动画的判定规则如下：
 - 过渡动画中的子组件，滑出显示区域和预加载区域时，动画将直接结束（仅懒加载模式）。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/QtayAR49QLCPo1yxn_N3fA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/SF2ELomDQj-HQiFAaHBEUw/note_3.0-zh-cn.png)       
        
         
 - 仅支持与List配合使用，与其他容器组件配合使用时的动画效果为未定义行为。
@@ -929,7 +929,7 @@ class ItemInfo {
      
 运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/3-vj62juQVW9gftDcK3ivg/zh-cn_image_0000002793036416.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/UpocSxg6S5eB5YCPcFZdFQ/zh-cn_image_0000002806144760.gif)
     
     
      []()[]()     
@@ -1085,7 +1085,7 @@ struct RepeatVirtualScroll {
      
 该示例代码展示了100项自定义类Repeat006Clazz的message字符串属性，[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)组件的[cachedCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#cachedcount)属性设为2，模板'odd'和'even'的空闲节点缓存池大小分别设为3和1。运行后界面如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/crE5W9H0S0SvfF3DoteMZQ/zh-cn_image_0000002792876448.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/MCBTt-cyS76mao-qGkifSA/zh-cn_image_0000002834384519.gif)
     
     
      []()[]()     
@@ -1155,7 +1155,7 @@ struct NestedRepeat {
      
 运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/3b9XXfTwSjGVdxp6KifJZQ/zh-cn_image_0000002821836353.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/pClBNdE8R5OzNBnZ_0AhPw/zh-cn_image_0000002805984826.png)
     
     
      []()[]()     
@@ -1264,7 +1264,7 @@ struct DemoList {
      
 右滑并点击按钮，或点击底部按钮，可删除视频卡片：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/OWIF78S3QJm1Ieq0hyHMrw/zh-cn_image_0000002821756353.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ypaOdDhjSLOVzTt_E9aMTA/zh-cn_image_0000002834464513.gif)
      
 与Grid组合使用
      
@@ -1396,7 +1396,7 @@ struct DemoGrid {
      
 下拉屏幕，或点击刷新按钮，或点击“先前浏览至此，点击刷新”，可加载新的视频内容：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/6_-B3_3ARLKWLk_6_4oyBA/zh-cn_image_0000002793036418.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/AOco_0RxRkOEPen4VuG8kw/zh-cn_image_0000002806144762.gif)
      
 与Swiper组合使用
      
@@ -1473,7 +1473,7 @@ struct DemoSwiper {
      
 定时1秒后加载图片，模拟网络延迟：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/iH7ETCxHSlycTYPV0nAzFg/zh-cn_image_0000002792876450.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/RV4g4PRDTe-SefCwJCMYgw/zh-cn_image_0000002834384521.gif)
     
     
      []()[]()     
@@ -1546,7 +1546,7 @@ struct RepeatTemplateSingle {
      
 运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_ATBlhb4QsaBfTNsNgZWog/zh-cn_image_0000002821836355.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/iJ5mcaNMQre-EQeQh0BPHw/zh-cn_image_0000002805984828.gif)
      
 以下为修正后的示例：
      
@@ -1554,7 +1554,7 @@ struct RepeatTemplateSingle {
      
 示例代码仅对增加数据的情况进行展示。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/kBhmHQeYSiObHl_eNnRp0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/rVD6wChHTO-Rtbpp9exUUw/note_3.0-zh-cn.png)       
        
 Repeat从API version 20开始支持[数据前插保持](#数据前插保持)，该功能特性可通过简单配置List组件的属性实现相同的效果。
       
@@ -1628,7 +1628,7 @@ struct RepeatSingle {
      
 运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/AGOGnpU1SdWBolMyrYwvQQ/zh-cn_image_0000002821756355.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/rsfsx-E3RXCHF9ArBuS5NQ/zh-cn_image_0000002834464515.gif)
     
     
      []()[]()     
@@ -1640,7 +1640,7 @@ totalCount > array.length时，在父组件容器滚动过程中，应用需要�
      
 上述规范可以通过实现父组件[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)/[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)的[onScrollIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#onscrollindex)属性的回调函数完成。示例代码如下：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/3XDQ4pHaSYi1uf7equ40Wg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/oFHwm-EUTTixkojm3ojNug/note_3.0-zh-cn.png)       
        
 Repeat从API version 19开始支持[数据精准懒加载](#数据精准懒加载)，该功能特性可通过配置onLazyLoading回调函数动态加载对应区域内的数据。
       
@@ -1731,7 +1731,7 @@ struct EntryCompSucc {
      
 示例代码运行效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Q2IwI45QQW2XRxh9VbbINg/zh-cn_image_0000002793036420.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/seCxcG4pRHOMdbIu3evo6g/zh-cn_image_0000002806144764.gif)
     
     
      []()[]()     
@@ -1808,7 +1808,7 @@ struct RepeatBuilderPage {
      
 @Builder传参方式依次为makeBinding()、引用传递和值传递，界面展示如下图，进入页面后点击按钮改变数据。在@Builder构造函数中使用值传递传参不会引起函数内的UI刷新。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/tOpchcGzSpu50SX3gaHDdA/zh-cn_image_0000002792876452.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/bgzbev6xTumm8S9RiopWVA/zh-cn_image_0000002834384523.png)
     
     
      []()[]()     

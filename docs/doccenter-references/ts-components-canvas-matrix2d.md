@@ -22,7 +22,7 @@ Matrix2D的使用场景包括：
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/d6PqZ-mUSESFnUeqJ5MnYg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/nRI4_bz2R7STBsny4eKG-w/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -143,7 +143,7 @@ constructor(unit: LengthMetricsUnit)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/koB1yPC0QWWdugX45vRoUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/PaP_pvBuQxG9OJBdmqD5Ow/note_3.0-zh-cn.png) 
  
  可使用[px2vp](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#px2vp12)接口进行单位转换。
   
@@ -184,7 +184,7 @@ struct Parameter {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/D0pL7KhqTqC1n1Wc6jCWJA/zh-cn_image_0000002793039188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/mS0Wmta7SlCQe5o2oiXZ6A/zh-cn_image_0000002834387293.png)
  
   
 []()[]()
@@ -240,7 +240,7 @@ struct Identity {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/IDD0Cc3SSrCXyi75AHxwnw/zh-cn_image_0000002792879218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/tSCXFm4WRTGiEU-KFLVvXg/zh-cn_image_0000002805987604.png)
  
   
 []()[]()
@@ -302,7 +302,7 @@ struct Invert {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/hpmp0I-kQGuZdUYlp1qDWg/zh-cn_image_0000002821839123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/RZgHudoKTJ-lVgiOxFROmQ/zh-cn_image_0000002834467293.png)
  
   
 []()[]()
@@ -350,7 +350,7 @@ rotate(rx?: number, ry?: number): Matrix2D
  
 对当前矩阵进行旋转运算。此接口为空接口，无实际效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/MyyBRzLiSim2KCAfA3kelw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Ir1569auTtexpF39PEJY7Q/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 10开始废弃。建议使用[rotate](#rotate10)替代。
   
@@ -432,7 +432,7 @@ struct Rotate {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/abFTkLCpSuG37jjE1_FxkQ/zh-cn_image_0000002821759123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/_jniBnr5QGOq41-uNH0htg/zh-cn_image_0000002806147538.png)
  
   
 []()[]()
@@ -532,7 +532,7 @@ struct Rotate {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/X-UiBovoTiK_9ZG4B86Qww/zh-cn_image_0000002793039190.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/OMeG0AQGQ8C9yWAwK7OsLA/zh-cn_image_0000002834387295.png)
  
   
 []()[]()
@@ -622,7 +622,7 @@ struct Translate {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/5XLN6Ai4SnSz7u_W5R-IxQ/zh-cn_image_0000002792879220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/hfNZ0TiNR4afw66LXtvq_A/zh-cn_image_0000002805987606.png)
  
   
 []()[]()
@@ -708,4 +708,4 @@ struct Scale {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/wipW1UgAQsic2cirimCBUw/zh-cn_image_0000002821839127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/n99T0rjAQgumY58q5Dq7yA/zh-cn_image_0000002834467295.png)

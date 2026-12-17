@@ -13,7 +13,7 @@
 ohpm publish [options] <har_or_tgz_file>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/NV8fl2szRvSvpNClg5yU2A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/ygbhwASGQOayuNL5dViwxw/note_3.0-zh-cn.png) 
 
 
 - har_or_tgz_file：压缩包路径，可以是 .har 包格式和由 hsp 模块打包出来的 .tgz 包格式，必选参数。
@@ -39,7 +39,7 @@ ohpm publish [options] <har_or_tgz_file>
 - 一旦三方库以给定的名称和版本发布并审核通过后，该特定名称及对应的版本号将被占用，无法再次使用，即使它已被 [ohpm unpublish](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-unpublish) 下架。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/2BRMDfaAS2-ONSZtlc1bbg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/voFjKL9ESxytRKSZEJm28w/caution_3.0-zh-cn.png) 
 
 
 - 为了保证.har 和 .tgz 包的编译与运行正常，包中的 oh-package.json5 必须包含该包的所有直接依赖，若有依赖通过项目级别的 oh-package.json5 引入，则相应的依赖也必须写入包中对应的 oh-package.json5 中。
@@ -63,7 +63,7 @@ ohpm publish [options] <har_or_tgz_file>
 - ohpm打包的三方库须以.har和.tgz作为其扩展名；
 
 - 三方库所有内容须放置在package目录内，且package目录内需包含oh-package.json5配置文件、README.md文件、LICENSE文件和CHANGELOG.md文件，其中oh-package.json5配置文件须包含必选字段（请参阅[oh-package.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5)文件字段说明）；
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Y7SQeXMmTjONh_mjBVXmSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/RCaXY74YSKaOZDpQZcGHqA/note_3.0-zh-cn.png) 
 
 README.md文件、LICENSE文件和CHANGELOG.md三个文件在该HAR包发布至[OpenHarmony 三方库中心仓](https://ohpm.openharmony.cn/#/cn/help/publishrequirefile)时必须包含，且不能为空。
  
@@ -102,7 +102,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：""
 
-- 类型：String
+- 类型：string
 
  
 可以在 publish 命令后面配置 --publish_id <id> 参数，指定发布码。
@@ -114,7 +114,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：""
 
-- 类型：String
+- 类型：string
 
  
 可以在 publish 命令后面配置 --key_path <p> 参数，指定ssh私钥路径。
@@ -126,7 +126,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
 - 别名：t
 
@@ -152,7 +152,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.1.1.816版本开始，可以在 publish 命令后配置--source_type <string>参数，指定将要发布的三方库的开闭源类型。如果值为closed，则不校验发布的三方包是否包含 LICENSE 文件，发布的三方库是闭源类型；如果值为open，则校验发布的三方包必须包含 LICENSE 文件，发布的三方库是开源类型。
@@ -164,7 +164,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：60000
 
-- 类型：Number
+- 类型：number
 
 - 别名：ft
 
@@ -178,7 +178,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：true
 
-- 类型：Boolean
+- 类型：boolean
 
  
 在publish命令后面不配置参数、配置--strict_ssl或--strict_ssl true参数时，开启校验HTTPS证书。
@@ -192,7 +192,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.0.2.636版本开始，可以在 publish 命令后配置--log_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -204,7 +204,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
@@ -216,7 +216,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：无
 
-- 类型：Number
+- 类型：number
 
  
 从ohpm 6.0.2.636版本开始，可以在 publish 命令后配置--use_stream_threshold_size <number>参数，指定流式上传阈值，取值范围：[0, 300]，单位mb。当publish三方库的文件体积超过阈值时，将使用流式方式上传；如果仓库不存在流式上传接口，则转为Base64方式上传。
@@ -228,7 +228,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：无
 
-- 类型：String
+- 类型：string
 
  
 从ohpm 6.0.2.636版本开始，可以在 publish 命令后配置 --compability_log_level <string> 参数，在publish命令时，ohpm会检测oh-package.json5文件中是否配置了兼容性检测需要的所有字段（'compatibleSdkVersion', 'compatibleSdkType', 'obfuscated', 'nativeComponents'）。如果未配置，则会根据compability_log_level设置的日志等级（info、debug、warn、error）打印提示或报错。详情请见[compability_log_level](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc#section96369529419)。
@@ -240,7 +240,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在 publish 命令后配置 --disallow_nested_package 参数。在执行publish命令时，会扫描包内是否存在'./'形式配置，且后缀为.har/.tgz格式的依赖。如果存在，则命令执行失败并提示报错信息，详情请见[disallow_nested_package](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc#section1237023983514)。
@@ -252,7 +252,7 @@ ArkTS 代码会被编译成混淆的 js 和 d.ets 和 d.ts 等声明文件，进
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在 publish 命令后配置 --ensure_dependency_include 参数，会开启依赖扫描功能，详情请见[ensure_dependency_include](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpmrc#section1291814578276)。
@@ -293,4 +293,4 @@ ohpm publish publish_test.har
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Qnt7HUpqRdyyfx-bgTas6A/zh-cn_image_0000002808766099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/EIfx0HKdTwKnj-q2PGl-0A/zh-cn_image_0000002821742461.png)

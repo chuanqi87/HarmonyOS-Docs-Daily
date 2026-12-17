@@ -93,6 +93,8 @@
         
           | [int32_t OH_ImageSource_GetImageProperty(const ImageSourceNative* native, struct OhosImageSourceProperty* key, struct OhosImageSourceProperty* value)](#oh_imagesource_getimageproperty)          | 通过关键字从ImageSource中获取图像源属性。        
         
+          | [int32_t OH_ImageSource_ModifyImageProperty(const ImageSourceNative* native, struct OhosImageSourceProperty* key, struct OhosImageSourceProperty* value)](#oh_imagesource_modifyimageproperty)          | 通过关键字为ImageSource修改图像源属性。        
+        
           | [int32_t OH_ImageSource_UpdateData(const ImageSourceNative* native, struct OhosImageSourceUpdateData* data)](#oh_imagesource_updatedata)          | 为了增量类型的ImageSource更新源数据。        
         
           | [int32_t OH_ImageSource_Release(ImageSourceNative* native)](#oh_imagesource_release)          | 释放native层图像源 ImageSourceNative。        
@@ -780,7 +782,7 @@ IMAGE_RESULT_ERR_SHAMEM_DATA_ABNORMAL：共享内存数据异常。
           
 IMAGE_RESULT_DECODE_ABNORMAL：图片解码异常。
           
-IMAGE_RESULT_MALLOC_ABNORMAL：图像错误。
+IMAGE_RESULT_MALLOC_ABNORMAL：图像内存分配异常。
           
 IMAGE_RESULT_DATA_UNSUPPORT：图片初始化错误。
           
@@ -878,7 +880,7 @@ IMAGE_RESULT_ERR_SHAMEM_DATA_ABNORMAL：共享内存数据异常。
           
 IMAGE_RESULT_DECODE_ABNORMAL：图片解码异常。
           
-IMAGE_RESULT_MALLOC_ABNORMAL：图像错误。
+IMAGE_RESULT_MALLOC_ABNORMAL：图像内存分配异常。
           
 IMAGE_RESULT_DATA_UNSUPPORT：图片初始化错误。
           

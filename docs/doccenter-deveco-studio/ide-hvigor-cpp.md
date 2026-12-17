@@ -49,6 +49,12 @@ HarmonyOS当前支持的ABI编译环境，包括：
 
 - x86_64
 
+- armv8m（从26.0.1版本开始支持）
+
+- riscv32（从26.0.1版本开始支持）
+
+ 
+仅Lite Wearable设备支持armv8m和riscv32，并且需在FA模型工程的工程级build-profile.json5中配置runtimeOS为HarmonyOS，nativeCompiler为BiSheng。
  
 如不配置该参数，编译时默认为arm64-v8a。
   
@@ -277,7 +283,7 @@ ets文件中是否能够加载libs/{ABI}/子目录下的.so文件，其中{ABI}�
 []()[]()
 #### [h2]filter
 
-filter是Native 库（.so）文件的筛选选项。配置后优先级高于[napiLibFilterOption](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section1488712919295)。
+filter是Native 库文件的筛选选项。配置后优先级高于[napiLibFilterOption](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section1488712919295)。
   
 
 表3 filter字段说明
@@ -292,13 +298,31 @@ filter是Native 库（.so）文件的筛选选项。配置后优先级高于[nap
   
   
  | 
+include
+   | 
+字符串数组
+   | 
+可选
+   | 
+指定需要打包的Native产物，支持打包隐藏目录（以“.”开头的目录）下的文件，但不支持隐藏文件（以“.”开头的文件）。支持glob语法。include优先级比excludes低。
+ 
+示例请参考[配置字段示例](#section813742919594)。
+ 
+从26.0.1版本开始支持。
+  
+ 
+ | 
 excludes
    | 
 字符串数组
    | 
 可选
    | 
-根据正则表达式排除匹配到的.so文件，匹配到的.so文件将不会被打包。
+指定需要排除的Native产物，匹配到的Native产物将不会被打包。支持glob语法。excludes优先级比include高。
+ 
+示例请参考[配置字段示例](#section813742919594)。
+ 
+
   
  
  | 
@@ -361,7 +385,7 @@ select的优先级高于excludes、pickFirsts等配置项。
 - 三方包（包括远程三方包及本地har包）的优先级高于本地依赖模块的优先级。
 
 - 按照广度优先的遍历方式来收集依赖，如下图，优先级顺序为current > library0 > library1 > library5 > library2 > library3 > library4。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Q9CPfAYATvKki3QdKEWmGA/zh-cn_image_0000002808886437.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/acguY0RNQtyGXT9BllrQoA/zh-cn_image_0000002793022762.png)
  
 
  
@@ -449,7 +473,7 @@ exclude
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/kL7WF07_SuG6prXb6td6xQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/AKbQbljTSbay5AB82d4NkA/note_3.0-zh-cn.png) 
 
 includePattern/excludePattern字段和include/exclude字段不能同时配置。
  
@@ -691,9 +715,14 @@ set_target_properties(library::library PROPERTIES
           "exclude": [] //执行strip的过滤正则表达式规则
         },
         "filter": { // 可通过此选项自定义此cpp产物.so是否打包到应用包中
+          "include": [
+            "arm64-v8a/lib1.bin", // 打包所有名称为“lib1”的.bin文件
+            "arm64-v8a/.bin/*.so", // 打包所有.bin目录下的.so文件
+            "**/*" // 打包该模块libs目录下的所有文件
+          ], 
           "excludes": [ // 根据正则表达式排除匹配到的.so文件，匹配到的.so文件将不会被打包，可用于打包时缩小包体积
             "**/3.so", // 排除所有名称为“3”的.so文件
-            "**/x86_64/*.so" // 排除所有x86_64架构的.so文件
+            "**/x86_64/*.so" // 排除所有x86_64架构的.so文件    
           ], 
           "pickFirsts": ["**/1.so"], // 按照.so文件的优先级顺序，打包最高优先级的.so文件
           "pickLasts": ["**/2.so"], // 按照.so文件的优先级顺序，打包最低优先级的.so文件

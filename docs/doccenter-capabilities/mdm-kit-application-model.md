@@ -19,11 +19,11 @@
      []()[]()     
 #### [h2]进程模型
      
-MDM应用进程模型继承于普通应用[进程模型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/process-model-overview)，在普通应用模型基础上MDM应用会多一个独立的EnterpriseAdmin进程，MDM应用的Admin组件被激活后，EnterpriseAdmin进程会被创建，EnterpriseAdmin进程作为设备管理应用的后台进程，用于接收MDM应用的激活、取消激活等事件的回调。EnterpriseAdmin进程的生命周期不受到主进程的影响，由系统管理其生命周期。Admin组件的激活方式不同，EnterpriseAdmin进程的生命周期的[管理方式](#admin组件激活规格的差异)也不同。
+MDM应用进程模型继承于普通应用[进程模型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/process-model-overview)，在普通应用模型基础上MDM应用会多一个独立的EnterpriseAdmin进程，MDM应用的Admin组件被激活后，EnterpriseAdmin进程会被创建，EnterpriseAdmin进程作为设备管理应用的后台进程，用于接收MDM应用的激活、解除激活等事件的回调。EnterpriseAdmin进程的生命周期不受到主进程的影响，由系统管理其生命周期。Admin组件的激活方式不同，EnterpriseAdmin进程的生命周期的[管理方式](#admin组件激活规格的差异)也不同。
      
 图1 MDM应用进程模型
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zY1ninPMR6OL8tnaRlokvQ/zh-cn_image_0000002821837387.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/hC8A1MdLTx-ZQKOmlWotTg/zh-cn_image_0000002834465543.png)
     
     
      []()[]()     
@@ -33,24 +33,24 @@ Admin组件被激活后有独立的进程，支持系统状态变更回调。与
      
 图2 MDM应用处于前台并且已经激活时
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/lI4kV4CMQxu5sgaxeffY4A/zh-cn_image_0000002821757389.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VPZB5-_CQfWjSAF2PFw8vw/zh-cn_image_0000002806145794.png)
      
 图3 存在MDM应用的前台进程和EnterpriseAdmin进程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/RWwkirF1QwiHcu-inEU49Q/zh-cn_image_0000002793037452.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Zw2Ojq-CRSe4cYuH63g4Vg/zh-cn_image_0000002834385551.png)
      
 图4 应用主进程停止时，EnterpriseAdmin进程仍然运行
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/jMJ7p_ZZTiKubSOgffoPUQ/zh-cn_image_0000002792877482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/OLu2g51USoSHttVNgQVCJA/zh-cn_image_0000002805985862.png)
      
 图5 EnterpriseAdmin进程支持系统事件回调
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rhgxUv2ATPq9UDv0cGRuHA/zh-cn_image_0000002821837389.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sGJkcEm4THa9Cqff0SQtZQ/zh-cn_image_0000002834465545.png)
      
       
 - onAdminEnabled：当MDM应用的Admin组件被激活时的事件回调。
       
-- onAdminDisabled：当MDM应用的Admin组件被取消激活时的事件回调。
+- onAdminDisabled：当MDM应用的Admin组件被解除激活时的事件回调。
       
 - onAppStart：应用启动的事件回调，回调的参数中包含应用包名。需要通过[adminManager.subscribeManagedEventSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-adminmanager#adminmanagersubscribemanagedeventsync)接口注册MANAGED_EVENT_APP_START事件才能收到此回调。
       
@@ -81,7 +81,7 @@ Admin组件有不同的激活方式，可以通过不同的接口，例如[admin
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/jyUSCQkiR_ipttwfxtvrbg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YJwkcLgmThmD-wwZg1TQOg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -89,7 +89,7 @@ BDA与其他Admin角色不能同时存在。
         
         
 -          
-SDA和DA同时存在的数量加起来最多10个。SDA具备管理其他DA应用的能力（激活/去激活），而DA仅能对设备进行管控，无法管理其他DA应用。当MDM应用激活为SDA时，具备管控其他DA的能力，可以通过调用[adminManager.enableDeviceAdmin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-adminmanager#adminmanagerenabledeviceadmin23)接口激活其他DA应用，或调用[adminManager.disableDeviceAdmin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-adminmanager#adminmanagerdisabledeviceadmin23)接口去激活其他DA应用。
+SDA和DA同时存在的数量加起来最多10个。SDA具备管理其他DA应用的能力（激活/解除激活），而DA仅能对设备进行管控，无法管理其他DA应用。当MDM应用激活为SDA时，具备管控其他DA的能力，可以通过调用[adminManager.enableDeviceAdmin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-adminmanager#adminmanagerenabledeviceadmin23)接口激活其他DA应用，或调用[adminManager.disableDeviceAdmin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-adminmanager#adminmanagerdisabledeviceadmin23)接口解除激活其他DA应用。
         
        
       
@@ -109,4 +109,4 @@ MDM管控接口使用[ACL授权](https://developer.huawei.com/consumer/cn/doc/do
      
 图6 EDM服务校验逻辑
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/UKo2iGyxTvWb_-eKlJdcjQ/zh-cn_image_0000002821757391.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/TNkhOk7DSC2EQGgUUQG5tA/zh-cn_image_0000002806145796.png)

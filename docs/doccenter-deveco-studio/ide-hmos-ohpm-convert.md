@@ -16,7 +16,7 @@ ohpm convert [[<@group>/]<pkg>[@<version> | @tag:<tag>]] --registry <string> [--
 ohpm convert <node_modules_path> [--publish]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-4QAlzvcRRO-82qmYr_BAQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/itdUTVHiQYKVq9F3OXQEiA/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -56,7 +56,7 @@ ohpm convert ./xxxx/node_modules
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/BocnmfAHQKCBcRHb8bvAtw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/n1APE5j1SXqGjEJtxe2gMw/note_3.0-zh-cn.png) 
 
 ohpm convert命令仅保留npm包中package.json配置文件中的name、version、main、types、license、description、author、keywords、homepage、repository、artifactType、dependencies、devDependencies、dynamicDependencies、overrides、scripts、hooks，module、packageType、typesVersions、exports和jsnext:main字段，具体字段说明请参考[oh-package.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-oh-package-json5)。
  
@@ -139,7 +139,7 @@ ohpm INFO: A total of 9 packets are converted successfully.
 ohpm INFO: Converted packages are saved to the "/storage/Users/currentUser/Documents/DevEcoStudioProjects/MyApplication01/convert_1774947993178" directory.
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/ynzQemAkQYyKsV9A2RzTNw/zh-cn_image_0000002791840938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/4OvrbW1vSxODHh-oH3frmA/zh-cn_image_0000002827031209.png)
  
 
  
@@ -147,7 +147,7 @@ ohpm INFO: Converted packages are saved to the "/storage/Users/currentUser/Docum
  
 执行npm install uuid后，转换本地node_modules目录中的包，执行以下命令：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ZW8N_KliTj-oRpxQj6v4PQ/zh-cn_image_0000002792000910.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/fvMf7RXXTFC8KMNNcw9M1A/zh-cn_image_0000002798751236.png)
  
 ```screen
 ohpm convert ./node_modules
@@ -163,4 +163,4 @@ ohpm INFO: A total of 1 package(s) are converted successfully.
 ohpm INFO: Converted packages are saved to the "/storage/Users/currentUser/xxxxx/convert_1774948851809" directory.
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ip3ldtIsQXSpx1n33ZEohQ/zh-cn_image_0000002820720877.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/4lARCAq6Q6OXV3hW4AwZ0Q/zh-cn_image_0000002798591320.png)

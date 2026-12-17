@@ -8,7 +8,7 @@
     
 如需订阅通话状态请使用[observer.on('callStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-observer#observeroncallstatechange)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/78XZwPiDTny5VScFBcZ6Cw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/orjEKvPdRSyfZLiXaZTFQg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -29,7 +29,7 @@ dial(phoneNumber: string, callback: AsyncCallback<boolean>): void
      
 拨打电话。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Of8YHm_DT7-Bw1Kpb7B4Qw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/T6EJfafuSqqi2P-WNdeAOw/note_3.0-zh-cn.png)       
        
 从API version 6 开始支持，从API version 9 开始废弃。替代接口能力仅对系统应用开放。
       
@@ -69,7 +69,7 @@ dial(phoneNumber: string, options: DialOptions, callback: AsyncCallback<boolean>
      
 拨打电话，可设置通话参数。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/4X1h5dkATbKPch9O6P882A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/TxuhTB1fSYyQcQzZ4HQBzw/note_3.0-zh-cn.png)       
        
 从API version 6 开始支持，从API version 9 开始废弃。替代接口能力仅对系统应用开放。
       
@@ -114,7 +114,7 @@ dial(phoneNumber: string, options?: DialOptions): Promise<boolean>
      
 拨打电话，可设置通话参数。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/hMQA3cHDTpmJy3mxfc4Rtw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ZDuTchq7SXuEkzgcM7VKIw/note_3.0-zh-cn.png)       
        
 从API version 6 开始支持，从API version 9 开始废弃。替代接口能力仅对系统应用开放。
       
@@ -405,7 +405,7 @@ makeCall(context: Context, phoneNumber: string): Promise<void>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ppYymVJUR5GoWE2phggLKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/T4bnW-DSRPKJtH5bYP71-A/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -431,7 +431,7 @@ makeCallWithToken(phoneNumber: string, options?: MakeCallOptions): Promise<strin
      
 跳转到拨号界面，并显示待拨出的号码。使用Promise异步回调。只支持在UIAbility中调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/P9szoVMPT3udFHRZU4wxQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/7_pVf3GGTBa3ck7dkEcG0Q/note_3.0-zh-cn.png)       
        
 该接口返回校验token，应用可以利用phoneNumber和token实现特定能力，比如蜂窝下行流的录制。
       
@@ -508,7 +508,7 @@ call.makeCallWithToken("138xxxxxxxx", makeOptions).then(() => {
      
 makeDirectCall(phoneNumber: string): Promise<void>
      
-允许应用一键拨号。只支持在[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#uiability)中调用。使用Promise异步回调。
+允许应用一键拨号（26.0.1仅部分商用设备支持）。只支持在[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#uiability)中调用。使用Promise异步回调。
      
 起始版本： 26.0.1
      

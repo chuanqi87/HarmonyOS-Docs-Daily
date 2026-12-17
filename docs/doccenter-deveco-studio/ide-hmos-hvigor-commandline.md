@@ -19,7 +19,7 @@ hvigorw [taskNames...] <options>
  
 其中taskNames是任务，可同时执行多个任务，options是可选参数，具体的任务和可选参数请参考[常用命令](#section16300629103)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ec9_pNBUQ6acej8qwz_Mbg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/PKyC-EFjTaC_TcA9USL6CA/note_3.0-zh-cn.png) 
 
 以下命令支持在任意路径下执行，其他hvigorw命令需要在工程根目录下执行。
  
@@ -160,9 +160,9 @@ assembleHar
   
  
  | 
--p parameterFile=param.json/json5
+-p parameterFile=param.json5
    | 
-设置oh-package.json5文件的参数配置文件，其中"param"可自行修改为对应配置文件名称。详细使用请参考[parameterFile](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-oh-package-json5#section122411462820)。
+设置oh-package.json5文件的参数配置文件，其中param可自行修改为对应配置文件名称。详细使用请参考[parameterFile](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-oh-package-json5#section122411462820)。
   
  
  | 

@@ -14,12 +14,12 @@
 
 - 在DevEco Studio底部切换到Log页签。
 
-- 点击左侧工具栏中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/DUcdKEbaQuu6zKhfuFRhdw/zh-cn_image_0000002808886869.png)，即可截取屏幕截图。
+- 点击左侧工具栏中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/a_VFMyUrTua-eDKFX10rPw/zh-cn_image_0000002793023534.png)，即可截取屏幕截图。
 
 
 截图的图片将直接显示在DevEco Studio中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/BCLfeRvRQp6erAkBJrYUgg/zh-cn_image_0000002808766789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/UuXWa8QjQ6SA5TmisXWurA/zh-cn_image_0000002821823475.png)
  
 
 
@@ -27,7 +27,7 @@
 - （可选）在图片显示区域右击，选择Copy Path/Reference...可以查看截屏的本地存储路径或者在菜单栏下方查看本地存储路径。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/6QaHIXyEQum8-Is7s5uHUw/zh-cn_image_0000002779407228.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/uKQI7LebQYa0caHuOpwPYw/zh-cn_image_0000002792863566.png)
  
 
 

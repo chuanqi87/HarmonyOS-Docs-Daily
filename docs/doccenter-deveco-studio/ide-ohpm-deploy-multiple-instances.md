@@ -4,7 +4,7 @@
 # 多实例部署
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/ASeBnSSISv2EeYepAX_QFQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/0tw0_gfxRQKyKWSx3OhiyA/note_3.0-zh-cn.png) 
 
 
 - ohpm-repo私仓不允许在Linux或macOS系统中使用root用户启动，请使用普通用户安装运行。
@@ -25,7 +25,7 @@
 - 安装Node.js，并完成环境变量的配置。具体安装请参考[Node.js官方网站](https://nodejs.org/download/release/latest/)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/tV7y-SXQTSexVrH3acLYxw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/jaCeRodvQSiGkV6iR7dDQQ/note_3.0-zh-cn.png) 
 
 
 - 确保sftp服务端口能够被外部机器访问。
@@ -49,7 +49,7 @@
 
 
 - 解压ohpm-repo工具包。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/NZeA5sSMRLSbtZzMePv4ZQ/zh-cn_image_0000002808884803.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/vD_3E7zOSFyu_cQP0iSrIA/zh-cn_image_0000002821743521.png)
  
 
 - 请将ohpm-repo工具包解压目录中bin目录的路径配置到[系统环境变量](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-faq#section1270373714319)path中，执行如下查询命令:
@@ -59,7 +59,7 @@ ohpm-repo -v
  
 终端输出版本号（如：2.0.0），则表示安装包解压无问题。如有报错，请参考[FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-faq#section14413125433915)解决。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/SQUmAFHiQdmMMtrntlN--w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/aLqHTD5KR_2rXM_mZBh35A/caution_3.0-zh-cn.png) 
 
 针对Linux和Mac系统，建议使用bash作为命令行界面。
  
@@ -120,7 +120,7 @@ store:
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/9TwRcASHTiyTmoT6ZOVJoQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/nfhuz9EETs2mEiE56W-3WQ/caution_3.0-zh-cn.png) 
 
 1、ohpm-repo文件的存储路径为： <sftp服务器配置的存储根目录> +<store配置的[path](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_li1275312401171146)路径>，其中path只支持相对路径，必须以/开头。例如sftp服务器存储根目录为/user/sftp/data，store中[path](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_li1275312401171146)配置的路径为/source，故最终ohpm-repo文件存储路径为/user/sftp/data/source。
  
@@ -139,7 +139,7 @@ ohpm-repo install
 ```
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Dp9IHX94T167tVIwc5yUhQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/0MnO2GFhTZOpn_0fo2O14w/note_3.0-zh-cn.png) 
 
 不配置参数--config，则默认使用ohpm-repo解压目录中conf目录内自带的配置文件config.yaml。
  
@@ -148,11 +148,11 @@ ohpm-repo install
  
 安装成功日志信息如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/iyw6E6hRQe-kQTE10bzmzQ/zh-cn_image_0000002779405156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/mqV4QtiHSC2TzltuLbkTJg/zh-cn_image_0000002821743513.png)
  
 
 - 安装成功后，必须根据给出的提示信息刷新环境变量，针对Windows系统和Linux/Mac系统，有不同处理方式：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/GBsN4HVjSdeyjc9yc7jQ2A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/OXTkUhzOTM6P1uSDrLRhGg/note_3.0-zh-cn.png) 
 
 
 - Windows系统： 关闭当前窗口，重新开启一个窗口。
@@ -176,7 +176,7 @@ ohpm-repo start
  
 启动成功日志信息如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Rdb_WNz_TTCQtBzeWnbU5A/zh-cn_image_0000002779565136.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/mze199y-SAekzMnyvgKfHA/zh-cn_image_0000002821743519.png)
  
  
 []()[]()
@@ -194,7 +194,7 @@ ohpm-repo start
 ohpm-repo pack D:\ohpm-repo
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/x3NSQH1pTOKn4joPH8gwgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/7HeaCP4MQX6j9CWlIPVIKw/note_3.0-zh-cn.png) 
 
 该命令用来打包备份ohpm-repo的<deploy_root>/conf，<deploy_root>/meta目录，并在命令行工作目录下生成压缩包。
  
@@ -202,7 +202,7 @@ ohpm-repo pack D:\ohpm-repo
  
 打包成功日志信息如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MGom6S5lT_eCC0Id3esuCQ/zh-cn_image_0000002808764719.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/A2E8SEnmQxSWTBSGmQwJCg/zh-cn_image_0000002793023580.png)
  
  
 []()[]()
@@ -214,7 +214,7 @@ ohpm-repo pack D:\ohpm-repo
 ohpm-repo deploy D:\ohpm-repo\bin\pack_1695805599689.zip --deploy_root D:\new-ohpm-repo\ohpm-repo-deploy
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/vzK_OyD5SuWremHGkymCJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/1x2h2P5gSMGEUQNE99rynA/note_3.0-zh-cn.png) 
 
 
 - <file_path>： 参数指定备份压缩包地址。
@@ -226,11 +226,11 @@ ohpm-repo deploy D:\ohpm-repo\bin\pack_1695805599689.zip --deploy_root D:\new-oh
  
 部署成功日志信息如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/jLLWEQgkRCiktBkiwHDQuw/zh-cn_image_0000002808764711.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/vGsMvWxzT0KBCLU5Fq3fpA/zh-cn_image_0000002792863610.png)
  
 部署成功后可执行ohpm-repo start启动ohpm-repo。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Hmxt3D9TRHu3PWUvNhGbuw/zh-cn_image_0000002808884797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/oyUEB-zvS3aKfOw-zZ8Uaw/zh-cn_image_0000002793023574.png)
  
  
 []()[]()
@@ -238,7 +238,7 @@ ohpm-repo deploy D:\ohpm-repo\bin\pack_1695805599689.zip --deploy_root D:\new-oh
 
 为ohpm-repo实例配置系统重启时自动重启的功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/0z4tTqNBTxWfudTcAHLvRg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/BhdMJruRRFeepEeI9CL7lg/note_3.0-zh-cn.png) 
 
 在进行该配置前需要将ohpm-repo工具bin目录配置到[系统环境变量](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-faq#section1270373714319)path中。
  
@@ -256,7 +256,7 @@ touch run-repo.sh
  
 
 - 写入下面内容，保存并关闭文件：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/hdJfTHDbSsqz2e0H3fbTiA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/ydjD8dJHQQSbHRizEjtwiQ/note_3.0-zh-cn.png) 
 
 当mysql或sftp服务与ohpm-repo部署在同一服务器上时，请将mysql和sftp的启动命令放在ohpm-repo start命令之前。
  
@@ -299,7 +299,7 @@ crontab -e
 
 
 - 新建run-repo.bat文件，写入下面内容：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/wWYvpX1aQZuo6Oyuhxmkcw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/1XdqPMgaS-isgnso17nXIQ/note_3.0-zh-cn.png) 
 
 当mysql或sftp服务与ohpm-repo部署在同一服务器上时，请将mysql和sftp的启动命令放在ohpm-repo start命令之前。
  
@@ -315,7 +315,7 @@ exit
  
 
 - 按下win+R，输入shell:startup，回车：弹出启动文件框；将run-repo.bat文件剪切到启动文件夹下即可。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/K_bTGxozQMeOafkUXYkrrg/zh-cn_image_0000002779405160.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/0D5SKhoxTh6mRaOGjkeXmQ/zh-cn_image_0000002793023578.png)
  
 
  

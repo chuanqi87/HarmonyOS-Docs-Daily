@@ -6,7 +6,7 @@
     
 Chip组件用于标签展示和交互场景，支持自定义样式、图标、激活态等功能，适用于搜索框历史记录、邮件发送列表等场景，可快速实现标签的创建、删除和交互能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/iEhUgwKrTvKuJNYVUCCvww/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/2uU0XOyhQQWXa-4lLdyE3g/note_3.0-zh-cn.png)      
       
        
 -         
@@ -411,7 +411,7 @@ Chip组件的内边距。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/DIlm_ZdVQFCt6XFcyyjjyw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/GcTS9RlRS4yY9nz7AmJuuw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -537,7 +537,7 @@ Chip激活时的图标填充颜色。仅在图片格式为SVG时生效。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/62T44cvLQ--DAKyWR3fzMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/SCslXMV3TNan28Ex0RINaQ/note_3.0-zh-cn.png)       
        
 仅在图片格式为SVG时，fillColor和activatedFillColor属性才生效。
       
@@ -747,7 +747,7 @@ ChipSymbolGlyphOptions定义前缀图标和后缀图标的属性。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/nptrxZXWQYS1t51so76UCA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/xoo9qI7gS4KACDoza1IMHA/note_3.0-zh-cn.png)       
        
 不支持使用[SymbolEffect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-symbolglyph#symboleffect12对象说明)修改动效类型及effectStrategy设置动效。
       
@@ -839,7 +839,7 @@ size为ChipSize.NORMAL时，
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/CZ78r0SaRlecQ81hqGVsqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Pnh_UaVtQduKJlI8kbXGcA/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，backgroundSystemMaterial设置自动反色的系统材质时，fontColor使用支持反色的特殊系统资源，文字颜色自动适配到材质背景色的反色；activatedBackgroundSystemMaterial设置自动反色的系统材质时，activatedFontColor使用支持反色的特殊系统资源，Chip激活时的文字颜色自动适配到材质背景色的反色。
       
@@ -1040,7 +1040,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Nvcuy_Q6QBW5pW1m_kiXFQ/zh-cn_image_0000002821839271.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/jSf88oX3R6KDdSXb6usr6w/zh-cn_image_0000002834467435.png)
     
     
      []()[]()     
@@ -1091,7 +1091,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/v3IlYgevR7q-ocMlf-6rpQ/zh-cn_image_0000002821759271.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/HMaGj165Qfuky96Zz-cR9A/zh-cn_image_0000002806147680.png)
     
     
      []()[]()     
@@ -1141,7 +1141,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/qe0H6ETFSbuHBX3pKsuvew/zh-cn_image_0000002793039336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/wpfXsG12SpiCEwp7Mp07qg/zh-cn_image_0000002834387437.png)
     
     
      []()[]()     
@@ -1201,7 +1201,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/bEYlttsdQgijsFvBRUx_9g/zh-cn_image_0000002792879366.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/KG3Z_L4SQ6O-YvyDcQLK9w/zh-cn_image_0000002805987748.gif)
     
     
      []()[]()     
@@ -1258,7 +1258,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5ajOC_YeQmuIUZYuk65f2Q/zh-cn_image_0000002821839273.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/DmDV7LUrRzeM5pvWLJLYMQ/zh-cn_image_0000002834467437.gif)
     
     
      []()[]()     
@@ -1312,7 +1312,7 @@ struct ChipPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/IBVgJFIZTJSBo5QSrkHUVA/zh-cn_image_0000002821759273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/dfkU-RXuRf6Ugibdj7EY7g/zh-cn_image_0000002806147682.png)
     
     
      []()[]()     
@@ -1406,7 +1406,7 @@ struct ChipExample2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/s8Hdm9XBS7KAkWM8U48eQQ/zh-cn_image_0000002793039338.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/S-AJZBI8QoOPg9iuss44OA/zh-cn_image_0000002834387439.png)
     
     
      []()[]()     
@@ -1538,7 +1538,7 @@ struct ChipExample2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/qivcgm_ETx-q0JaOcSqftw/zh-cn_image_0000002792879368.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/C8WAbt_9SW2qIj4sTYToQw/zh-cn_image_0000002805987750.png)
     
     
      []()[]()     
@@ -1642,7 +1642,7 @@ struct ChipAccessibilityExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/6CDyICUBSFi2qjHSwWd4rw/zh-cn_image_0000002821839275.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Aax3-YTfRjSOelDqo3jERA/zh-cn_image_0000002834467439.png)
     
     
      []()[]()     
@@ -1713,4 +1713,4 @@ struct ChipMaterialExample {
      
 该示例配图为高算力设备强档效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/5wKmcV76TayPuWXMTL_eQA/zh-cn_image_0000002821759275.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/bYXu-ctMSKK9oiJ1L-2ifQ/zh-cn_image_0000002806147684.png)

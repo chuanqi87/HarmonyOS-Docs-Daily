@@ -4,7 +4,7 @@
 # 图片接收
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/xg4TuJrBS9mlRYCuG00o0g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/1ywgKg98Sbuuef8bz-kAPA/note_3.0-zh-cn.png)      
       
 当前开发指导使用的接口为[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image)模块下的C API，可完成图片编解码，图片接收器，处理图像数据等功能。这部分API在API version 11之前发布，在后续的版本不再增加新功能，不再推荐使用。
       
@@ -124,6 +124,10 @@ struct Index {
            img.release();
         })
 
+     })
+     .catch((error: BusinessError) => {
+     // 申请处理权限被拒绝。
+     console.error('Failed to request permission: code=${error.code}, msg=${error.msg}');
      });
   }
 

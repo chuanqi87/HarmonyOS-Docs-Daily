@@ -29,7 +29,7 @@
      []()[]()     
 #### 运行机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/fmG-GRosSrSwLDkQYQB3Sw/zh-cn_image_0000002821756049.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/HyKEg0MKSRmUA3Jmukzg-A/zh-cn_image_0000002834464209.png)
      
 ModularObjectDispatcher的调用流程分为以下几个阶段：
      
@@ -541,7 +541,7 @@ OH_LOG_INFO(LOG_APP, "addResult :%{public}d", addResult);
 // 简单类型不需要清理
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/v1pM74VCRpGnAcCgCXPfag/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/phY5y1uaR2Gp3tOHoBFQpA/note_3.0-zh-cn.png)       
        
 CallMethod采用双层错误处理机制：
        

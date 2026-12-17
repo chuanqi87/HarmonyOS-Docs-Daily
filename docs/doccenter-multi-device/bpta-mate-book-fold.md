@@ -20,7 +20,7 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 - 屏幕显示方向：半折叠态仅支持固定显示方向，不支持屏幕旋转；展开态支持三种屏幕显示方向（[display.Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10)）：横屏（1-LANDSCAPE）、反向横屏（3-LANDSCAPE_INVERTED）和竖屏（0-PORTRAIT），且默认开启屏幕旋转，无法关闭。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/4DaaA-KFRsuFdK-uHzOmLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/hA3C6fFkRVmucF2lLT1Dmg/note_3.0-zh-cn.png) 
 
 
 - 当磁吸键盘贴附在下屏时，设备进入半折叠态（唤起全尺寸键盘），此时下屏无法使用。
@@ -43,18 +43,18 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
  | 
 MateBook Fold系列
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/3dKY_cGqTjaNK_1chqW2-w/zh-cn_image_0000002824258347.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/qhwLC79hQKSrW3DdGJI_Jw/zh-cn_image_0000002806947020.png)
   
  
  | 
 MateBook Fold S系列
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/xXetEatSSUirVyIYbaWkjQ/zh-cn_image_0000002795858296.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/983moPANSnebPPTPbwdaHA/zh-cn_image_0000002806947018.png)
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/JTRz6E_tSMyv0_n16Su2hg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/5vioe_EiQRuMYd5LuXKmgw/note_3.0-zh-cn.png) 
 
 本文聚焦于折叠电脑应用体验提升的开发指导。如需多设备开发的基础通用能力指导，请参考“[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)”系列文章。
  
@@ -112,9 +112,9 @@ NA
  | 
 半折叠态效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/wfrpsDaxSsy1Rli04aP5nQ/zh-cn_image_0000002795698380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Dvs83SViRrK-pSQnwhLQKA/zh-cn_image_0000002835386649.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/wZAKWe4dSLmTL6QxiuUaUQ/zh-cn_image_0000002824378335.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/HhbWZgFPSxukKpROcC55zQ/zh-cn_image_0000002807106926.png)
    | 
 NA
    | 
@@ -334,15 +334,15 @@ NA
  | 
 展开态效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/0oPWsrikRAWiDQ7bJy2q0w/zh-cn_image_0000002824258349.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/BiiGrHkdSYq0kaUa4e5OWQ/zh-cn_image_0000002806947030.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/bPpdx_vFRNqqKGShE3wIPA/zh-cn_image_0000002795858302.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/15_nTHMwSc6zdy8do3KmyA/zh-cn_image_0000002835386657.png)
    | 
 NA
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/SjDfivF0QG-AtbGKg3dD8A/zh-cn_image_0000002795698382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/SFfuSa34Sdyjok9H2wmuBw/zh-cn_image_0000002835386655.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4dXMQTBUQW-OCjpyTELmsg/zh-cn_image_0000002824378339.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/gGK4WRkCRnW0zoqxt5Cm_Q/zh-cn_image_0000002806947036.png)
   
  
  | 
@@ -522,7 +522,7 @@ MateBook Fold S
    | 
 980*980
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/hqbIz7njTTWgx9H27MkiGA/zh-cn_image_0000002824258351.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/wf3Fl6mpRyKbtk4-HSSjHQ/zh-cn_image_0000002835386653.png)
   
  
  | 
@@ -539,7 +539,7 @@ sm*md
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/cW3vXGRzROmWopO0br8kgg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/egY8rKR3TqCBXyEjrOJ8vQ/note_3.0-zh-cn.png) 
 
 应用页面适配背部外屏的开发场景，请参考[小方形屏](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-layout#section1395830175918)。
  
@@ -551,7 +551,7 @@ sm*md
  
 [Display](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#display)对象中包含屏幕宽高，屏幕可用区域宽高等重要信息，对应的Display区域如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/NlB1sxRrQsStyXaSdF_-kg/zh-cn_image_0000002795858304.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/6-OTHjt5QPKGsJL5SBZQUA/zh-cn_image_0000002807106924.png)
   
 
 
@@ -581,7 +581,7 @@ API
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Igg0GHywS-G1z0k6MrzoOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/O_CDcEBCS1mklaayFRLAKQ/note_3.0-zh-cn.png) 
 
 display.on('add' | 'remove' | 'change')触发场景如下：
 
@@ -618,15 +618,15 @@ display.on('add' | 'remove' | 'change')触发场景如下：
  | 
 示意图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/eLbKg8kgR9ygh-UJGVApiQ/zh-cn_image_0000002795698386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/0CHLGHrFQCCPu8k_7vqJPQ/zh-cn_image_0000002807106932.png)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/LZLyq2gYSjOpEWu31Pg0cA/zh-cn_image_0000002824378345.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/J6PrfaJlTa-kydUMiL1C-g/zh-cn_image_0000002835546643.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/f_Z32gokSMC9WX-xbw0tCw/zh-cn_image_0000002824258357.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/J7ztsS90QRm-GifaG6bbag/zh-cn_image_0000002835546651.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/uplyIt96RrCLX9sbmO55BQ/zh-cn_image_0000002795858308.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/nAn-yzEcSQ2026Lx-IwgXA/zh-cn_image_0000002806947028.png)
   
  
  | 
@@ -693,11 +693,11 @@ MateBook Fold S
  | 
 示意图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/zB7iIHjsTmyz_JDjydeATw/zh-cn_image_0000002795698388.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/lWdUJyUnTH6Vo_3q-mIr8w/zh-cn_image_0000002806947026.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Y5xCodj1RoSZ4jLNHXdsIw/zh-cn_image_0000002824378347.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/7ztp6DIBS0myzD1Tg8-Q9w/zh-cn_image_0000002835386677.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/agmLWVsNQ1Os_1lUCoi3Bw/zh-cn_image_0000002824258359.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/htFsiuFqTuuaOsPYPGczBA/zh-cn_image_0000002807106946.png)
   
  
  | 
@@ -732,7 +732,7 @@ MateBook Fold S
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/VQgLt8_1RsCeOHyLPHv4FQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/AiMvyi6RQo-SxUiIRaDCAA/note_3.0-zh-cn.png) 
 
 MateBook Fold S产品由展开态->折叠态后，后置相机镜头会变为前置相机镜头。
  
@@ -762,13 +762,13 @@ MateBook Fold S产品由展开态->折叠态后，后置相机镜头会变为前
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/BywNmM_KQW-_dkkcDmIAVQ/zh-cn_image_0000002795858310.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/vKq1FIUBRAmVYvbFwUDN-w/zh-cn_image_0000002806946998.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/MNANsEvpTK-0YSlOcPNrNQ/zh-cn_image_0000002795698394.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/vIRSCeq8SHCVk_3_8bDrYw/zh-cn_image_0000002835386661.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/eljbeUClQUW-6Ru03yyQFg/zh-cn_image_0000002824378349.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/zSbpjAupSbeNGrZJy34KLw/zh-cn_image_0000002835386691.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/7rB6VUyDRIOVqNHdibZAYw/zh-cn_image_0000002824258363.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/fYNLIXcMQfi9h1XKpWpNWQ/zh-cn_image_0000002835386659.png)
   
  
  | 
@@ -879,7 +879,7 @@ API
 
 悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/x8DiO7EoTL2caWyqB3emKg/zh-cn_image_0000002795858314.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/a5Lj_nduQqa_NB0fyZPgAA/zh-cn_image_0000002835546641.png)
  
  
 []()[]()

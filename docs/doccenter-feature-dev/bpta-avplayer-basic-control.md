@@ -11,7 +11,7 @@
  
 本文指导开发者基于HarmonyOS提供的媒体和ArkUI等能力，实现视频播放、暂停、跳转播放、静音播放、循环播放、窗口缩放模式设置、倍速设置、音量设置等基本开发场景，可以为视频播放应用提供灵活的交互体验和良好的观看效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/jc8k5PkrTHerjQ-58QiNhg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/3jOWf4jhQG6CRpCVlnDNxw/note_3.0-zh-cn.png) 
 
 在阅读本文之前，建议开发者先熟悉视频播放器——[使用AVPlayer播放视频(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-playback)。
  
@@ -37,7 +37,7 @@
    | 
 视频资源的加载、播放、暂停、退出等操作。
    | 
-使用[AVPlayer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)接口实现。
+使用[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)接口实现。
   
  
  | 
@@ -53,7 +53,7 @@
    | 
 点击按钮设置静音播放。
    | 
-使用AVPlayer的[setMediaMuted()方法](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setmediamuted12)控制静音状态。
+使用AVPlayer的[setMediaMuted()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setmediamuted12)控制静音状态。
   
  
  | 
@@ -61,7 +61,7 @@
    | 
 视频播放结束后会从初始位置再次播放。
    | 
-通过在prepared状态下，设置视频播放器AVPlayer的[loop属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#属性)值为true，实现视频循环播放。
+通过在prepared状态下，设置视频播放器AVPlayer[属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#属性)下的loop值值为true，实现视频循环播放。
   
  
  | 
@@ -69,7 +69,7 @@
    | 
 设置窗口缩放模式体验不同的缩放效果。
    | 
-通过设置AVPlayer的[videoScaleType属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#videoscaletype9)设置窗口缩放模式。
+通过设置AVPlayer的[videoScaleType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#videoscaletype9)属性设置窗口缩放模式。
   
  
  | 
@@ -77,7 +77,7 @@
    | 
 可以通过[点击按钮选择倍速](#section1333481316184)或者通过[长按手势调节倍速](#section364983943913)。
    | 
-使用AVPlayer的[setSpeed()方法](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)设置倍速。通过添加按钮和弹窗实现通过按钮调节倍速；通过给组件绑定[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)实现长按倍速。
+使用AVPlayer的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)方法设置倍速。通过添加按钮和弹窗实现通过按钮调节倍速；通过给组件绑定[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)实现长按倍速。
   
  
  | 
@@ -85,7 +85,7 @@
    | 
 可以滑动屏幕调节音量。
    | 
-使用[音量面板](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avvolumepanel)显示音量，通过给组件绑定[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)实现调节音量。
+使用[AVVolumePanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avvolumepanel)显示音量，通过给组件绑定[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)实现调节音量。
   
  
  | 
@@ -93,7 +93,7 @@
    | 
 视频下方显示字幕。
    | 
-使用AVPlayer的[addSubtitleFromFd()方法](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#addsubtitlefromfd12)设置外挂字幕资源，并通过AVPlayer实例注册字幕回调函数[on('subtitleUpdate')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onsubtitleupdate12)；通过切换字幕资源并使用AVPlayer的[reset()方法](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#reset9-1)重置播放实现切换字幕。
+使用AVPlayer的[addSubtitleFromFd()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#addsubtitlefromfd12)方法设置外挂字幕资源，并通过AVPlayer实例注册字幕回调函数[on('subtitleUpdate')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onsubtitleupdate12)；通过切换字幕资源并使用AVPlayer的[reset()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#reset9-1)方法重置播放实现切换字幕。
   
   
  
@@ -105,7 +105,7 @@
 []()[]()
 #### [h2]场景描述
 
-通过[AVPlayer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-playback)实现核心视频播放控制能力，包括视频资源加载、播放、暂停、停止及退出等操作。
+通过[AVPlayer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-intro#avplayer)实现核心视频播放控制能力，包括视频资源加载、播放、暂停、停止及退出等操作。
  
  
 []()[]()
@@ -147,7 +147,7 @@
 
 进度条是视频应用的一个基础能力，可以通过点击或拖动进度条精准跳转到指定时间进行播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/HpMcvAjzTRaWXKECBUsyYA/zh-cn_image_0000002453067562.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/jhX4HLIXRa6vztskifVUTw/zh-cn_image_0000002835546787.gif)
  
  
 []()[]()
@@ -201,7 +201,7 @@ Slider({
 
 通过界面按钮快捷切换视频播放静音状态，实现一键开启或关闭静音，提升媒体播放的交互便捷性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/0aTRJxOISk2WVeX8lowvJg/zh-cn_image_0000002486107325.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/TGdrsGVrRRaK4erOz44yzw/zh-cn_image_0000002807107072.gif)
  
  
 []()[]()
@@ -315,10 +315,10 @@ this.avPlayer.on('stateChange', async (state) => {
 点击按钮即可弹出设置弹窗，可选择"拉伸至与窗口等大"模式，视频拉伸至与窗口等大，适合需要充分利用显示区域且对比例变化不敏感的场景；选择"缩放至最短边填满窗口"模式，视频将保持原始宽高比并以最短边为基准进行缩放，适合需要保持画面比例不变的场景。
  
 图1 拉伸至与窗口等大模式
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/mLWlXFk1TM2TzCSUniGH6Q/zh-cn_image_0000002452907970.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BZa22SPxRqqpJscjJtqrSg/zh-cn_image_0000002807107068.gif)
  
 图2 缩放至最短边填满窗口
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/CrcCm2leQKWPaZykHTWH1w/zh-cn_image_0000002485947349.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/I5s_puijSwKTq1lWUxMQkg/zh-cn_image_0000002835386817.gif)
  
  
 []()[]()
@@ -326,7 +326,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 通过设置视频播放器AVPlayer的[videoScaleType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#videoscaletype9)属性值，实现窗口缩放模式的切换。由于VIDEO_SCALE_TYPE_SCALED_ASPECT（缩放至长边填满窗口）属性值从APIversion20开始才支持在元服务中使用，因此在这之前的版本中可根据屏幕大小为视频设置固定宽高来实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Kz1j8LEUSKqRpAiTpPu6gA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mkFo8zutRWuNSHLizJVrwA/note_3.0-zh-cn.png) 
 
 在未设置视频固定宽高的情况下，即未设置XComponent的height和width为固定值时，设置AVPlayer的videoScaleType属性值才能生效。
  
@@ -424,7 +424,7 @@ videoScaleFitCrop(): void {
 
 通过点击按钮选择预设倍速实现倍速设置，为用户提供灵活的视频播放速率控制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/A44AnA-1RVm25v0APzzoJA/zh-cn_image_0000002453067566.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/DyUnQX90SaKC7CzcRg30GQ/zh-cn_image_0000002806947162.gif)
  
  
 []()[]()
@@ -576,7 +576,7 @@ videoSpeed(speed: number): void {
 
 滑动调节音量是一项非常实用的功能，它允许用户在不离开视频播放界面的情况下快速调整音量，以获得更好的观看体验。该功能位于窗口左侧，通过上下滑动手势即可调整音量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/PznWFmQaSOKdCTYAv8edzw/zh-cn_image_0000002486107329.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/D6NfVvoaQ8SloyM_LnimFg/zh-cn_image_0000002807107082.gif)
  
  
 []()[]()
@@ -657,7 +657,7 @@ export struct SetVolume {
 
 在视频播放前，用户可设置外挂字幕文件，字幕将精准同步显示于视频画面下方，并可以通过按钮切换字幕语言，提升观看体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/hF-bjg6pSC63nwlcQySElQ/zh-cn_image_0000002452907974.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Wqh8Ej8FQrW4Z9enRjI3Jg/zh-cn_image_0000002835386813.gif)
  
  
 []()[]()

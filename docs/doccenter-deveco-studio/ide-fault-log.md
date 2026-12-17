@@ -26,7 +26,7 @@ FaultLog由系统自动从设备进行收集，包括如下几类故障信息：
 - [UBSan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ubsan)
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/EdrvSZTlRu6nq3xXzwlRwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/C13UNzoPR1WTzI4mrjbB1A/note_3.0-zh-cn.png) 
 
 调试模式（debug和attach）下，DevEco Studio会屏蔽当前工程的App Freeze和System Freeze等超时检测，避免调试过程出现超时检测影响开发者调试。
  
@@ -57,7 +57,7 @@ FaultLog由系统自动从设备进行收集，包括如下几类故障信息：
  
 FaultLog故障信息左侧按照应用/元服务包名 > 故障类型 > 故障时间结构组成，选中具体的故障日期，则会在右侧展示详细的故障信息，并对部分关键信息进行高亮展示，便于开发者进行故障定位。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/6OV4U7NFSTuxQGWbNjWbtQ/zh-cn_image_0000002779407250.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/BMS3vyAIS6Cn0eelXWLNkw/zh-cn_image_0000002792863822.png)
  
  
 []()[]()
@@ -65,7 +65,7 @@ FaultLog故障信息左侧按照应用/元服务包名 > 故障类型 > 故障�
 
 当设备抛出FaultLog日志时，DevEco Studio将弹出消息提示框，点击Jump to Log即可跳转至FaultLog窗口查看日志信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/k_aNtJwGSdWFUYQeDzXRNg/zh-cn_image_0000002779407254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/fuXtjrWBTaC1rEJdOeDIHg/zh-cn_image_0000002821743729.png)
  
  
 []()[]()
@@ -73,7 +73,7 @@ FaultLog故障信息左侧按照应用/元服务包名 > 故障类型 > 故障�
 
 若抛出的FaultLog中的堆栈信息中的链接或偏移地址指向的是当前工程中的某行代码，该段信息将会被转换为超链接形式，点击后可跳转至对应代码行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/8a3COxSFRCW_C5S1WvRuug/zh-cn_image_0000002779567230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/FGGs5wX9Q3KE2Vatwgq6rA/zh-cn_image_0000002792863824.png)
  
  
 []()[]()
@@ -85,13 +85,13 @@ FaultLog故障信息左侧按照应用/元服务包名 > 故障类型 > 故障�
 - 保存当前选中节点的日志：
 
 - 在当前选中节点右键点击Export FaultLog。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/QYkURbKdSbCd9XESV5Vx5g/zh-cn_image_0000002808766815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/VlrWexkBRfurQAciM_GUAw/zh-cn_image_0000002821743733.png)
  
 
-- 点击Export FaultLog按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/XiOULdlLQZ6p-kck7aMX7w/zh-cn_image_0000002779567232.png)，弹出子选项后进一步点击Export Selected FaultLog。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/q7hbsN6sQWWcL7tKgoc3UA/zh-cn_image_0000002808766809.png)
+- 点击Export FaultLog按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/-fsaD8xYSSa8ZSbSp-wfVw/zh-cn_image_0000002793023786.png)，弹出子选项后进一步点击Export Selected FaultLog。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/1Fo1uJCxQduJXRMUuoEYSw/zh-cn_image_0000002821823735.png)
  
 
  
 
-- 保存所有日志：点击Export FaultLog按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/g10q2IV2TPm8gat88zDmHA/zh-cn_image_0000002808886893.png)，弹出子选项后进一步点击Export All FaultLog。
+- 保存所有日志：点击Export FaultLog按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ZHJEvOtBQOmmEaK5lyQ-qQ/zh-cn_image_0000002821743727.png)，弹出子选项后进一步点击Export All FaultLog。

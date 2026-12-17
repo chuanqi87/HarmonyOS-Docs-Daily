@@ -1,32 +1,38 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread)
 
 []()[]()  
-# 主线程耗时操作优化 
+# 主线程耗时操作优化
  
-
+ 
 []()[]()
 #### 概述
 
 在应用开发实践中，有效避免主线程执行冗余与易耗时操作是至关重要的策略。此举能有效降低主线程负载，提升UI的响应速度。面对高频回调接口在短时间内密集触发的场景，需要避免接口内的耗时操作，尽量保证主线程不被长时间占用，从而防止阻塞UI渲染，引发界面卡顿。本文介绍开发过程中常见的冗余操作，常见的高频回调场景以及其他主线程优化思路。
  
- 
+  
 []()[]()
 #### 常见冗余操作
 
 在软件开发中，冗余操作指的是那些不必要、重复执行且对程序功能无实质性贡献的操作。这些操作不仅会浪费计算资源，还可能降低程序的运行效率，特别是在高频调用的场景下，其负面影响更为显著。下面列举一些release版本中常见的冗余操作：
  
 
-- debug日志打印
+- 
+debug日志打印
+  
 
-- Trace打点
+- 
+Trace打点
+  
 
-- 冗余空回调
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/z48Yzqs8R7mAqhovG0lydA/note_3.0-zh-cn.png) 
-
-建议开发者优先使用[Code Linter代码检查](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)，重点关注[@performance/hp-arkui-avoid-empty-callback](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-avoid-empty-callback)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+- 
+冗余空回调
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/21U-4X6xSKaAw7UZUuq4GA/note_3.0-zh-cn.png) 
  
+建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-arkui-avoid-empty-callback](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-avoid-empty-callback)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+  
 
- 
+  
 
  
 【反例】：release版本中冗余日志打印，Trace打点，以及无业务代码的空回调
@@ -187,31 +193,42 @@ struct NoRedundantOperation {
 ```
  
 图1 反例标签"H:ScrollSlide"Trace图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/XbjvUfasTNSgId48XdveRA/zh-cn_image_0000002193850140.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/yGGYev7SRcSP6RJwtGtg1w/zh-cn_image_0000002835662505.png)
  
 通过上图可知，在3.5s的滑动过程中，总计触发了424次日志打印以及Trace追踪，打印一次日志的平均耗时为84μs，由此可以计算出冗余的debug日志浪费了35.616ms。release版本建议删除无效日志的打印。
  
 对于回调函数体内不包含任何业务逻辑代码的冗余回调而言，即使开发者在回调函数内部未进行任何实质性的操作，只要注册了回调接口，如onAreaChange，系统底层仍会耗费资源去监测对应事件的发生，例如计算组件的位置或大小变化，并将这些数据传递给ArkTS侧。即使这些数据最终在ArkTS层没有被有效利用，底层的计算和通信开销已然存在。所以，为了避免不必要的资源消耗，提升应用性能，应当仔细审查并移除这类无实际用途的回调函数注册。开发过程中，除了需要避免冗余操作，还需要注意避免在高频回调场景执行耗时操作，接下来介绍一下高频回调场景以及需要避免的耗时操作。
  
- 
+  
 []()[]()
 #### 高频回调场景
 
 高频回调接口通常是指在应用程序运行过程中会被频繁触发的事件或回调函数，以下常见高频回调场景中需要避免执行耗时操作:
  
 
-- [高频事件回调](#section204221336134312)
+- 
+[高频事件回调](#高频事件回调)
+  
 
-- [组件复用回调](#section20815336174316)
+- 
+[组件复用回调](#组件复用回调)
+  
 
-- [组件生命周期回调](#section418843713435)
+- 
+[组件生命周期回调](#组件生命周期回调)
+  
 
-- [循环渲染](#section4551193714439)
+- 
+[循环渲染](#循环渲染)
+  
 
-- [组件属性](#section166841738154316)
+- 
+[组件属性](#组件属性)
+  
 
  
- 
+  
 []()[]()
 #### [h2]高频事件回调
 
@@ -375,7 +392,6 @@ struct PositiveOfOnScroll {
 }
 ```
  
- 
 结果对比
  
 下面将通过自定义Trace打点，统计不同案例场景下，单次onWillScroll事件回调的耗时差异，帧率差异以及分析。
@@ -385,34 +401,40 @@ struct PositiveOfOnScroll {
 
  
 图2 案例一onWillScroll事件回调耗时
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/wXIn_lXWTw6LQcyhjySDFw/zh-cn_image_0000002194009712.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/01apLh-rQm2U9suAbxvGRw/zh-cn_image_0000002835942507.png)
  
 图3 案例二onWillScroll事件回调耗时
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/5QdzRUu9SJmhhRDlhHZ1Lw/zh-cn_image_0000002194009728.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Esfqy4yRRQK00ZOPoJu1Qw/zh-cn_image_0000002807502514.png)
  
 
 - 帧率对比
 
  
 图4 onWillScroll执行耗时操作的丢帧率
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/zPhEDQjdRVq8HnPWskoO3Q/zh-cn_image_0000002194009704.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/M9K6RPIIRJigZT10QLZIKQ/zh-cn_image_0000002807782506.png)
  
 图5 onWillScroll不执行耗时操作的丢帧率
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/UYFoBeCgS2K353QT20z6xg/zh-cn_image_0000002193850112.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/cnLYUQvLQ2qRuJ9SuC7hug/zh-cn_image_0000002835662507.png)
  
 图6 首帧Trace详细信息
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/298hVRJYRrGgrdNaABhQ3Q/zh-cn_image_0000002231669457.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/eufL0CfkSmqgqqZdWV835Q/zh-cn_image_0000002835942509.png)
  
 通过图2、图3可知，onWillScroll事件回调中带有耗时操作，会占用主线程20ms左右的时间。由图4可知在具有耗时操作的滑动过程中，丢帧率高达87.5%。观察图6卡顿首帧Trace的详细信息发现，原本期望完成时间为8.3ms。因为onWillScroll中耗时操作的影响，使得实际处理时间为25ms，远超期望时间，短时间内连续触发该回调就会导致发生连续丢帧现象。因此在开发过程中，开发者应该尽量避免在高频事件回调中处理耗时操作，否则将导致应用性能大幅下降。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/i9LWXjjvRP-b1sOA_1pKlQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/R7XIG5nSSMGD9GHo_kC4MQ/note_3.0-zh-cn.png) 
+ 
 本案例在onWillScroll事件回调的开始开启打点追踪，在事件回调结束前停止性能打点追踪，用以测试有无耗时操作的性能差异。关于本例中使用性能打点的介绍，请参考[@ohos.hiTraceMeter (性能打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter)。案例中关于帧率检测，丢帧分析，请参考[帧率问题分析](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-zhenlv)。
- 
+  
 由于本章节各场景的帧率数据统计以及分析步骤与方式大体一致，下文将不再对各场景的帧率进行重复统计分析。
- 
+  
 
  
+  
 []()[]()
 #### [h2]组件复用回调
 
@@ -460,14 +482,16 @@ aboutToReuse(params: Record<string, number>): void {
 结果对比
  
 图7 反例滑动时单个aboutToReuse耗时
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/-1PxrmkTRLWp_UYDCKg2bw/zh-cn_image_0000002194009716.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/--LfrIB3QjWEeW0QpLA9eA/zh-cn_image_0000002807502516.png)
  
 图8 正例滑动时单个aboutToReuse耗时
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/xjbifvobQWO-CIV5rD8tiQ/zh-cn_image_0000002231555137.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/QzlEvufDSlm0njlZnLqrkQ/zh-cn_image_0000002807782508.png)
  
 如图7所示，从反例Trace中“H:ReuseOfGrid”标签可以看出，单个aboutToReuse执行耗时20ms。而从图8正例Trace中“H:ReuseOfGrid”标签看，单个aboutToReuse执行耗时仅56μs。带有耗时操作的单个aboutToReuse执行耗时远超期望时间8.3ms，在Grid滑动高频调用aboutToReuse的场景中，将会导致应用连续丢帧卡顿，性能大幅下降。因此，组件复用时应避免在aboutToReuse中执行耗时操作。
  
- 
+  
 []()[]()
 #### [h2]组件生命周期回调
 
@@ -592,7 +616,7 @@ struct CustomComponentB {
  
 因为示例中使用了条件渲染，每次销毁前一个自定义组件都会调用一次aboutToDisappear函数，然后创建新的自定义组件时，又会调用一次aboutToAppear，所以调用较为频繁。因此，在频繁创建和销毁组件的场景中，应尽量避免在aboutToAppear，aboutToDisappear中执行耗时操作。
  
- 
+  
 []()[]()
 #### [h2]循环渲染
 
@@ -610,15 +634,16 @@ LazyForEach(
  
 三种函数的正反例效果类似，故本次只针对itemGenerator进行测试，下面依然基于Grid懒加载组件复用场景进行分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/2R9I22rnSVyZVzLEAveVpA/note_3.0-zh-cn.png) 
-
-本案例中子组件生成函数itemGenerator以及键值生成函数keyGenerator详细信息，请参考[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)。获取索引数据函数getData的说明，请参考[IDataSource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach#idatasource)。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/yJzYYT07QOSk4Soc2Wow6A/note_3.0-zh-cn.png) 
  
+本案例中子组件生成函数itemGenerator以及键值生成函数keyGenerator详细信息，请参考[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)。获取索引数据函数getData的说明，请参考[IDataSource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach#idatasource)。
+  
 
  
 本案例中懒加载的子组件生成函数即GridItem组件的生成函数。
  
 【反例】：在itemGenerator中执行itemGeneratorFunc()耗时函数
+ 
 ```typescript
 // ...
 aboutToAppear(): void {
@@ -681,22 +706,23 @@ build() {
 }
 ```
  
- 
- 
 【正例】：itemGenerator不执行耗时操作
  
 结果对比
  
 图9 itemGenerator中执行耗时操作的滑动效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/jnL0mGY6TT-LTOg8NRnsAw/zh-cn_image_0000002229335521.gif)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/X50umBpST5i_oavF5rs3Pw/zh-cn_image_0000002835662509.gif)
  
 图10 itemGenerator中不执行耗时操作的滑动效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/kNb9Vd_BSAmWpE_W4qZOEg/zh-cn_image_0000002194009708.gif)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/BihyeKOxSny8GUQ_ZykaSw/zh-cn_image_0000002835942511.gif)
  
 图9是在itemGenerator入参函数中执行耗时操作的滑动效果，可以明显看出滑动时存在卡顿，item节点刷新慢等问题。图10是在aboutToAppear中执行耗时操作，把耗时操作计算的值timeConsumingValue传入itemGenerator的滑动效果，可以看出滑动效果流畅，无卡顿问题。
  
 因此，在懒加载滑动场景中，应避免在LazyForEach的itemGenerator，keyGenerator，getData中执行耗时操作，可以有效减少应用卡顿丢帧的问题，提升用户体验。
  
+  
 []()[]()
 #### [h2]组件属性
 
@@ -863,34 +889,40 @@ struct PositiveOfProperty {
 }
 ```
  
- 
-在组件单一属性刷新时，组件的其他属性也会同时进行刷新。每次点击按钮改变Row组件宽度时，Row的高度也会同时刷新。反例每次改变Row组件宽度rowWidth，都会调用一次耗时的Row高度入参函数getHeight()。正例在页面加载时通过taskpool方式仅执行一次耗时的getHeight()。然后返回结果直接赋值给Row高度变量rowHeight。后续每次改变Row组件宽度rowWidth时,不需要重复调用耗时的getHeight()，有效减少了不必要的性能开销。
+在组件单一属性刷新时，组件的其他属性也会同时进行刷新。每次点击按钮改变Row组件宽度时，Row的高度也会同时刷新。反例每次改变Row组件宽度rowWidth，都会调用一次耗时的Row高度入参函数getHeight()。正例在页面加载时通过taskpool方式仅执行一次耗时的getHeight()。然后返回结果直接赋值给Row高度变量rowHeight。后续每次改变Row组件宽度rowWidth时，不需要重复调用耗时的getHeight()，有效减少了不必要的性能开销。
  
 因此，在高频刷新组件属性的场景中，应避免在组件的属性中执行耗时操作（如属性使用耗时的函数入参），能有效减少应用卡顿丢帧的情况，提升用户体验。
  
+  
 []()[]()
 #### 其他主线程优化思路
 
 当主线程中遇到一些难以避免的耗时操作时，可以从以下角度进行性能优化：
  
 
-- [避免使用耗时接口](#section193673511440)
+- 
+[避免使用耗时接口](#避免使用耗时接口)
+  
 
-- [使用多线程能力](#section32971936174416)
+- 
+[使用多线程能力](#使用多线程能力)
+  
 
-- [@Sendable装饰器](#section7359185917239)
+- 
+[@Sendable装饰器](#sendable装饰器)
+  
 
  
- 
+  
 []()[]()
 #### [h2]避免使用耗时接口
 
 在应用开发中，经常会调用系统提供的接口，比如读取本地文件、处理服务端数据等等。若对接口使用不合理，可能引起延迟、卡顿、丢帧等性能问题。以如下系统提供的接口为例，总结了使用中的注意事项。下面以ResourceManager同步获取资源的接口为例进行分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/fa6TdWw7T_GfTvtGcCcQ2Q/note_3.0-zh-cn.png) 
-
-建议开发者优先使用[Code Linter代码检查](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)，重点关注[@performance/hp-arkui-use-taskpool-for-web-request](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hp-arkui-use-taskpool-for-web-request)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/gwme5nFETAqC_9TdKCKRwA/note_3.0-zh-cn.png) 
  
+建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-arkui-use-taskpool-for-web-request](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hp-arkui-use-taskpool-for-web-request)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+  
 
  
 ResourceManager
@@ -899,69 +931,71 @@ ResourceManager通过getXXXSync接口同步获取资源的方式有两种，1、
  
 
 - 通过resource对象获取（当前已被废弃不推荐使用）
-```screen
-import { hilog, hiTraceMeter } from '@kit.PerformanceAnalysisKit';
 
-
-@Entry
-@Component
-struct GetStrOfResource {
-  @State message: string = 'getStringSync';
-
-  aboutToAppear(): void {
-    hiTraceMeter.startTrace('getStringSync', 1);
-    // The input parameter of the getStringSync operation directly uses the resource and does not use the resource ID
-    try {
-      this.getUIContext().getHostContext()!.resourceManager.getStringSync($r('app.string.test'))
-    } catch (error) {
-      hilog.error(0x0000,'',`getStringSync failed. code=${error.code}, message=${error.message}`);
-    }
-    hiTraceMeter.finishTrace('getStringSync', 1)
-  }
-
-  build() {
-    Column() {
-      Row({ space: 5 }) {
-        Column() {
-          Image($r('app.media.chevron_left'))
-            .width(16)
-            .height(16)
-        }
-        .width(40)
-        .height(40)
-        .justifyContent(FlexAlign.Center)
-        .backgroundColor('#E8E8E8')
-        .borderRadius(40)
-        .onClick(() => {
-          this.getUIContext().getRouter().back({
-            url: 'pages/Index'
-          });
-        })
-
-        Text('Through resource objects')
-          .fontSize(20)
-          .fontWeight(700)
-          .height(26)
-      }
-      .width('100%')
-      .height(56)
-      .margin({ top: 20 })
-
-      TextArea({text: this.message})
-        .height('40%')
-    }
-    .height('100%')
-    .width('100%')
-    .padding(16)
-    .backgroundColor('#F5F5F5')
-  }
-}
+ 
+```typescript
+ import { hilog, hiTraceMeter } from '@kit.PerformanceAnalysisKit';
+ 
+ 
+ @Entry
+ @Component
+ struct GetStrOfResource {
+   @State message: string = 'getStringSync';
+ 
+   aboutToAppear(): void {
+     hiTraceMeter.startTrace('getStringSync', 1);
+     // The input parameter of the getStringSync operation directly uses the resource and does not use the resource ID
+     try {
+       this.getUIContext().getHostContext()!.resourceManager.getStringSync($r('app.string.test'))
+     } catch (error) {
+       hilog.error(0x0000,'',`getStringSync failed. code=${error.code}, message=${error.message}`);
+     }
+     hiTraceMeter.finishTrace('getStringSync', 1)
+   }
+ 
+   build() {
+     Column() {
+       Row({ space: 5 }) {
+         Column() {
+           Image($r('app.media.chevron_left'))
+             .width(16)
+             .height(16)
+         }
+         .width(40)
+         .height(40)
+         .justifyContent(FlexAlign.Center)
+         .backgroundColor('#E8E8E8')
+         .borderRadius(40)
+         .onClick(() => {
+           this.getUIContext().getRouter().back({
+             url: 'pages/Index'
+           });
+         })
+ 
+         Text('Through resource objects')
+           .fontSize(20)
+           .fontWeight(700)
+           .height(26)
+       }
+       .width('100%')
+       .height(56)
+       .margin({ top: 20 })
+ 
+       TextArea({text: this.message})
+         .height('40%')
+     }
+     .height('100%')
+     .width('100%')
+     .padding(16)
+     .backgroundColor('#F5F5F5')
+   }
+ }
 ```
  
 
- 
-
 - 通过id获取
+
+ 
 ```typescript
 import { hilog, hiTraceMeter } from '@kit.PerformanceAnalysisKit';
 
@@ -1020,16 +1054,15 @@ struct GetStrOfId {
 }
 ```
  
-
- 
- 
 结果对比
  
 图11 通过资源对象获取数据的耗时
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/baNkLHfAQa-NGMdu9yXZ3g/zh-cn_image_0000002229335497.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/mF-aoj9OT6eGYtIFKAf_JA/zh-cn_image_0000002807502518.png)
  
 图12 通过资源id获取数据的耗时
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/4Tdi0YDyStq5DnEqtnFCmQ/zh-cn_image_0000002193850108.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/CpAfX6DLSzG5LlSJVyeC2Q/zh-cn_image_0000002807782510.png)
  
 getStringSync参数为资源信息时（1.956ms）比参数为资源ID值时（0.071ms）耗时更多，因为通过resource对象获取资源时，获取的是拷贝对象，获取过程中发生了一次深拷贝，而通过资源ID获取子元素，直接获取原对象的引用。所以当需要使用类似方法时，使用资源ID值作为参数更优。
  
@@ -1037,10 +1070,10 @@ getStringSync参数为资源信息时（1.956ms）比参数为资源ID值时（0
  
 wordBreak属性
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/kUHr_bgMS2WCxR0xCYKp3Q/note_3.0-zh-cn.png) 
-
-建议开发者优先使用[Code Linter代码检查](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)，重点关注[@performance/hp-arkui-use-word-break-to-replace-zero-width-space](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-use-word-break-in-space)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/m34et300SlKuGuX-cY4z7g/note_3.0-zh-cn.png) 
  
+建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-arkui-use-word-break-to-replace-zero-width-space](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-use-word-break-in-space)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+  
 
  
 零宽空格（Zero Width Space, ZWSP）是一个特殊的Unicode字符。它是一个不可见的字符，其宽度为零，不占用任何可见空间。在文本处理系统中，尽管它在视觉上是不可见的，但它在文本中确实存在，并可以作为潜在的断点，即允许在此位置断开行。这意味着如果一行文本过长需要自动换行时，文本可以在零宽空格的位置进行折行，而不影响单词的完整性。
@@ -1049,14 +1082,15 @@ wordBreak属性
  
 避免在文本组件内使用零宽空格(\u200b)的形式来设置断行规则，推荐使用[wordBreak](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#wordbreak11)，wordBreak在使用性能方面优于零宽空格。例如推荐用法为：Text(this.diskName).wordBreak(WordBreak.BREAK_ALL)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/dVAmiXjFRNWYlXlPBJP1AA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-zbXrnV_QAKItpqKen-c8Q/note_3.0-zh-cn.png) 
+ 
 常见高耗时接口有：[getInspectorByKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#getinspectorbykey9)、[getInspectorTree()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#getinspectortree9)、[sendEventByKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#sendeventbykey9)、[sendTouchEvent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#sendtouchevent9)、[sendKeyEvent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#sendkeyevent9)、[sendMouseEvent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#sendmouseevent9)。
- 
+  
 以上接口由于耗时长，建议仅用于应用测试阶段。
- 
+  
 
  
+  
 []()[]()
 #### [h2]使用多线程能力
 
@@ -1066,9 +1100,9 @@ wordBreak属性
  
 列表无限滑动的场景，在即将触底的时候需要进行数据请求，如果在主线程中直接处理请求数据，可能会导致滑动动画被中断。如果回调函数处理的耗时较长，会直接阻塞主线程，卡顿就会非常明显。使用异步执行的方式进行异步调用，回调函数的执行还是会在主线程，一样会阻塞UI绘制和渲染。
  
-以[示例1（使用基本瀑布流）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow#示例1使用基本瀑布流)为基础进行代码改造,得到如下代码,瀑布流在即将触底时调用异步函数mockRequestData获取新数据，并将新数据写入数据源。异步函数mockRequestData用于模拟耗时的网络请求，从rawfile目录下读取数据，将数据处理后返回。
+以[示例1（使用基本瀑布流）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow#示例1使用基本瀑布流)为基础进行代码改造，得到如下代码，瀑布流在即将触底时调用异步函数mockRequestData获取新数据，并将新数据写入数据源。异步函数mockRequestData用于模拟耗时的网络请求，从rawfile目录下读取数据，将数据处理后返回。
  
-```screen
+```typescript
 build() {
   Column({ space: 2 }) {
     Row({ space: 5 }) {
@@ -1134,7 +1168,7 @@ async mockRequestData(): Promise<Item[]> {
     try {
       let str: string = buffer.from(data).toString();
       res = JSON.parse(str);
-    } catch(error) {
+    } catch (error) {
       hilog.error(0x0000,'',`buffer.from failed. code=${error.code}, message=${error.message}`);
     }
   }).catch((error: BusinessError)=>{
@@ -1153,15 +1187,15 @@ export class Item {
 }
 ```
  
- 
 使用profiler工具抓取Trace：
  
 图13 不使用多线程的Trace信息
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/9RPle-cxRxCt7lw-e-uJOg/zh-cn_image_0000002229450001.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/jec4HV6fQ96uArEwoVv7gg/zh-cn_image_0000002835662511.png)
  
 从图中可以看到，在主线程中出现了大块的耗时，直接导致用户在滑动的时候能感受到明显的卡顿。异步回调函数最后也由主线程执行，所以应该尽量避免在回调函数中执行耗时操作。可以使用系统自带的[@ohos.taskpool（启动任务池）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool)多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞，以下为使用TaskPool优化后的代码：
  
-```screen
+```typescript
 build() {
   Column({ space: 2 }) {
     Row({ space: 5 }) {
@@ -1253,15 +1287,18 @@ async function mockRequestData(context: Context): Promise<Item[]> {
 ```
  
 图14 使用多线程的Trace信息
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Qq_bGeAhRG2gGne0Lz95HQ/zh-cn_image_0000002229335505.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/SpWuJiqySX-E2B-QSLIYaA/zh-cn_image_0000002835942513.png)
  
 通过上图可以看出，使用多线程能力TaskPool后，将原先在主线程中的获取资源的任务getRawFileContent转移到了TaskWorker线程，避免了获取资源导致的主线程长时间阻塞，但是TaskWorker将结果返回给主线程，主线程反序列化数据的过程中依然会消耗一定时间，接下来在泳道图中搜索"H:Deserialize"标签查看主线程反序列化耗时。
  
 图15 主线程反序列化耗时
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/tQa6uHjsSSO3vXWYorAm4w/zh-cn_image_0000002229335525.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/PgH32xj0SJ-7P_GL1H7aVg/zh-cn_image_0000002807502520.png)
  
 从图中可以看出主线程在反序列化TaskWorker线程返回的数据依然存在12ms的耗时，超过当前测试设备的Vsync周期（8.3ms），应用可能会因此引起卡顿。针对跨线程的序列化耗时问题，系统提供了@Sendable装饰器来实现内存共享，可以在返回的Item类上使用@Sendable装饰器，继续优化性能。
  
+  
 []()[]()
 #### [h2]@Sendable装饰器
 
@@ -1276,30 +1313,41 @@ export class Item {
 }
 ```
  
- 
 关于@Sendable装饰器的详细介绍以及使用限制，请参考[Sendable对象简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable)。
  
 上述示例代码中在TaskWorker线程返回的Item对象上使用了@Sendable，系统会使用共享内存的方式处理使用了@Sendable的类，从而降低反序列化的开销，抓取Trace图如下：
  
 图16 使用@Sendable装饰器后主线程反序列化耗时
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/4s6Pg24BRNaSsleemSkhhw/zh-cn_image_0000002229449973.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/CQ47xou5Tna3nCeF3M5rpA/zh-cn_image_0000002807782512.png)
  
 从图中可以看出反序列化的耗时由12ms减少到1.6ms，明显减少了主线程的阻塞时间，所以当主线程需要反序列化其他线程返回的大量数据时，可以使用@Sendable装饰器减少主线程的时间消耗。
  
 开发过程中，在主线程执行一些耗时任务，可能会阻塞UI渲染导致卡顿、掉帧等性能问题。具有如下优化思路
  
 
-- 正式发布版本避免冗余日志，Trace打点以及没有业务操作的系统回调；
+- 
+正式发布版本避免冗余日志，Trace打点以及没有业务操作的系统回调；
+  
 
-- 在高频回调的场景中，避免执行耗时操作；
+- 
+在高频回调的场景中，避免执行耗时操作；
+  
 
-- 避免使用耗时接口，同一接口的不同使用方式存在性能差异，开发者应该选择耗时更少，性能更优的接口；
+- 
+避免使用耗时接口，同一接口的不同使用方式存在性能差异，开发者应该选择耗时更少，性能更优的接口；
+  
 
-- 使用多线程能力，将一些必要的耗时操作交由子线程执行，减小主线程的阻塞耗时；
+- 
+使用多线程能力，将一些必要的耗时操作交由子线程执行，减小主线程的阻塞耗时；
+  
 
-- 主线程与其他线程存在大量数据交互时，使用@Sendable装饰器，可以提升线程间数据的传输与同步效率。
+- 
+主线程与其他线程存在大量数据交互时，使用@Sendable装饰器，可以提升线程间数据的传输与同步效率。
+  
 
  
+  
 []()[]()
 #### 示例代码
 

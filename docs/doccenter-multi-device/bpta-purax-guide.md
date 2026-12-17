@@ -52,24 +52,24 @@
  | 
 Pura X
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/AhVNsx1hS4as16C5TIKfMQ/zh-cn_image_0000002616066177.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/UBPAnec2QYiHsTZpl67dkw/zh-cn_image_0000002806946984.png)
   
  
  | 
 Pura X Max
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/LCVsxBOqT6Gn52yfqeonlQ/zh-cn_image_0000002585466436.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/9pQXa9KNTuugvbSMhvHvkg/zh-cn_image_0000002807106886.png)
   
  
  | 
 Pura X View
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Pql2AWFxSHuIwMl7SA5mfw/zh-cn_image_0000002747300005.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/spJLFwPjS5mDgOdgJ5psow/zh-cn_image_0000002835386627.png)
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/BqAYlT27RXOYHTXcjTnTYA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/b3jaKDrNRD6797m5-DbKyQ/note_3.0-zh-cn.png) 
 
 
 - 本文聚焦于阔折叠/阔直板应用的体验提升开发指导。如需多设备开发的基础通用能力指导，请参考“[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)”系列文章。
@@ -98,7 +98,7 @@ Pura X View
    | 
 屏幕比例（高宽比）
    | 
-屏幕规格信息(宽*高)
+屏幕规格信息（宽*高）
    | 
 示意图
   
@@ -112,7 +112,7 @@ Pura X
    | 
 分辨率(vp)(向下取整)：326*326
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/cIDfynWsTr-PWiU_aa9vAQ/zh-cn_image_0000002585626372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/EKE6rgKeQeKiAoenxpbSvw/zh-cn_image_0000002835386629.png)
   
  
  | 
@@ -130,7 +130,7 @@ Pura X
    | 
 分辨率(vp)(向下取整)：440*707
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/PwK6uyapSyu_0rXaEq7_Zw/zh-cn_image_0000002615986085.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/u2H-wUr_SK211wc23yyZ8w/zh-cn_image_0000002835386637.jpg)
   
  
  | 
@@ -150,7 +150,7 @@ Pura X Max
    | 
 分辨率(vp)(向下取整)：459*672
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/dGXtZSkyTQCQ3fyw_RK01g/zh-cn_image_0000002616066183.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/3uHRiOKEQm6mfncNIn0PeQ/zh-cn_image_0000002835546595.jpg)
   
  
  | 
@@ -168,7 +168,7 @@ Pura X Max
    | 
 分辨率(vp)(向下取整)：939*664
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/mFs4K7n6Smq1AsmsGKKqxg/zh-cn_image_0000002585466442.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/8s2mPdX-R8WiOsBwtzHlwg/zh-cn_image_0000002835386639.jpg)
   
  
  | 
@@ -188,7 +188,7 @@ Pura X View
    | 
 分辨率(vp)(向下取整)：440*744
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/2B2dZfMcSJqVjLxYesrSCQ/zh-cn_image_0000002717620072.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/fWPT9BVcSJWU3mquwE0Hcg/zh-cn_image_0000002835546605.png)
   
  
  | 
@@ -230,7 +230,7 @@ Pura X
    | 
 270度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/nRrGC5RXTkKGK-t7GJtZpw/zh-cn_image_0000002585626378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/EB61mOEDTfGkvVREjsPErQ/zh-cn_image_0000002806946972.png)
   
  
  | 
@@ -246,7 +246,7 @@ Pura X
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/zgPlrrddThmmDoEFdPhKAA/zh-cn_image_0000002615986091.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/d2rA15TWSBiBeRv8MS9OAg/zh-cn_image_0000002835546619.png)
   
  
  | 
@@ -278,7 +278,7 @@ Pura X Max
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/L7f4LXZJQCOxTDvH-rv5yw/zh-cn_image_0000002616066189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ZNcLsDZwT5Glp6U2b_IBdg/zh-cn_image_0000002807106906.png)
   
  
  | 
@@ -306,7 +306,7 @@ Pura X Max
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/QwiH39dcS4CrxzkovQiLyw/zh-cn_image_0000002585466448.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/0XMd-J_TT7OaiP9-OaS46w/zh-cn_image_0000002806946974.png)
   
  
  | 
@@ -331,7 +331,7 @@ Pura X Max
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/jptUGCdjS3KHfg2X8GJmAA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/yEDuV6v-QsWSGkxMmiHkiw/note_3.0-zh-cn.png) 
 
 
 - 相机预览流旋转角度=(镜头安装角度+屏幕旋转角度)%360，在设备状态改变后（如横竖屏旋转）需要重置相机预览流，更多相机硬件差异和开发详情可参考[相机硬件差异](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-camera)。
@@ -362,11 +362,11 @@ Pura X Max
  | 
 示意图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/hVzL0Tk0TxWQQKbclWQSTQ/zh-cn_image_0000002585626382.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/AkSDZhR3T5mH5kM15dKSAA/zh-cn_image_0000002835546603.jpg)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/SM7_OhVcQk6k7vsb9LphfQ/zh-cn_image_0000002615986097.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/XvmVjFfmSTun8B5jVV0TEQ/zh-cn_image_0000002807106894.jpg)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/VlrhXf7RThOWg7fvYUhOoQ/zh-cn_image_0000002616066193.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/4m-1i3BWRTuzHlwsS1OYPA/zh-cn_image_0000002807106884.jpg)
   
  
  | 
@@ -397,7 +397,7 @@ FOLD_STATUS_EXPANDED
 
 以Pura X Max产品为例，该产品外屏高度小于直板机，在用户滑动浏览内容时，自动隐藏底部导航栏与顶部标题栏，可最大化可视区域，提升有效信息的呈现面积。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/45KJURXdQL6_iKnX7720vQ/zh-cn_image_0000002585466452.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/hWyp3s69RWaO2VsnWwUG2w/zh-cn_image_0000002806946986.gif)
  
 将导航栏与标题栏的高度、透明度设为变量，通过监听滑动动作并根据交互实时改变变量值，即可达到预期效果。详细实现可参考小方形屏[布局设计与实现](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-layout#section13926555601)的沉浸式浏览章节。
  
@@ -419,17 +419,17 @@ FOLD_STATUS_EXPANDED
  
 1.智感握姿：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，自适应调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/g902ahWzTpefVMs4euwjmw/zh-cn_image_0000002585626390.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/-ATaWPJiQNCn8Y3CB-h15w/zh-cn_image_0000002835546607.gif)
  
 通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
  
 2.跟手弹框：设备展开状态下，屏幕中间的弹窗组件手指不易触达。采用跟手式弹出设计，让弹窗在点击位置就近唤起，可降低操作难度，提升交互效率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/wpTD56KYQFu6NwninzeW1A/zh-cn_image_0000002615986115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/tGHPHIR1RPW3KVIZHzZ51g/zh-cn_image_0000002806946978.png)
  
 构建UI布局时，可通过条件表达式判断：当横向断点为sm时，使用普通居中弹框；否则，使用跟手弹框[PopoverDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-dialog#popoverdialog14)，提升大屏设备的操作效率。
  
-3.跟手半模态.：横屏设备可根据业务需要，灵活选用跟手半模态窗口或居中半模态窗口。
+3.跟手半模态：横屏设备可根据业务需要，灵活选用跟手半模态窗口或居中半模态窗口。
  
 使用[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)绑定半模态转场时，设置半模态属性preferType为SheetType.POPUP（请参考[SheetType枚举说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheettype11枚举说明)）。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手弹窗。
  
@@ -439,7 +439,7 @@ FOLD_STATUS_EXPANDED
 
 以Pura X Max产品为例，该产品悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。开发详情请参考[自定义实现悬停态](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-folded-hover#section4691264319)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/KU_cjt-mTsKsxv8VOasa4Q/zh-cn_image_0000002616066279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/_gPlccaxTLOxik3-GXut7g/zh-cn_image_0000002807106902.png)
  
  
 []()[]()
@@ -455,7 +455,7 @@ FOLD_STATUS_EXPANDED
  
 借助[HdsTabs(底部页签)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件的[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#barfloatingstyle)属性实现悬浮导航栏，并通过悬浮材质参数[SystemMaterialParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#systemmaterialparams)配置透明磨砂材质效果，能有效提升可视区域面积。此外，为增强界面的可玩性与功能延展性，可接入[HdsTabsMiniBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsminibar)组件，在导航区增设一个可扩展迷你标签栏。该组件可在不占用过多空间的前提下，提供额外的导航维度或快捷功能入口，丰富用户交互路径，进一步提升界面操作的灵活性和趣味性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/_WZJx3SiQwmz5u-a47i68A/zh-cn_image_0000002585466534.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/fPlrjL_SSA6JUD4vm00KQg/zh-cn_image_0000002807106896.gif)
  
  
 []()[]()
@@ -463,7 +463,7 @@ FOLD_STATUS_EXPANDED
 
 以Pura X Max产品为例，该产品外屏高度小于直板机，为避免视频播放画面出现异常拉伸、过度裁剪等问题，可通过自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-diff#section1452572513130)章节。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/a3HKpKFGSlaNGIv8a-xIyQ/zh-cn_image_0000002585626472.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/BYVXDZxPSrq53nMVU1oeIg/zh-cn_image_0000002835546599.gif)
  
  
 []()[]()
@@ -471,7 +471,7 @@ FOLD_STATUS_EXPANDED
 
 [全景多窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-window-intro#全景多窗)旨在帮助用户高效处理多个任务。通过全景多窗，用户可以突破物理屏幕局限，在同一屏幕内并行运行多款应用，实现应用间快捷切换，提升操作效率。以Pura X Max产品为例，该产品展开态横屏状态下拥有更大的显示视野，具备更强的信息展示与内容承载能力。该产品可依托全景多窗能力，充分利用大屏空间优势，最高支持三个窗口同屏并行运行，助力用户一边浏览资讯、一边编辑内容、一边沟通办公，多任务同步处理、互不冲突，实现办公、娱乐、日常操作一站式协同。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/DRKDsYU6R16ZPZmNxlVWgQ/zh-cn_image_0000002615986189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/0iFnMP2hRVeFG4rxqyBNgw/zh-cn_image_0000002807106888.png)
  
  
 []()[]()
@@ -487,7 +487,7 @@ FOLD_STATUS_EXPANDED
 
 以Pura X View产品为例，游戏类应用横屏布局时，需要关注四边圆角变大导致的视野或按钮遮挡问题，如下图所示。推荐使用display.[getRoundedCorner](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#getroundedcorner23)()方法获取屏幕的圆角信息。应用需要结合UI布局局部遮挡的情况，调整视野/按钮控件与屏幕边缘的边距，避免因圆角变大导致的布局截断。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Zrx-twWxSAqZH2r3-UxZjQ/zh-cn_image_0000002717779986.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/cnoGmqeTRUS3cgqAJbTCJg/zh-cn_image_0000002835386621.png)
  
  
 []()[]()
@@ -533,7 +533,7 @@ FOLD_STATUS_EXPANDED
 
 设备形态切换应用启动显示异常
  
-问题描述：以 Pura X Max 为例，在折叠态冷启动应用并退出至后台，将设备展开再热启动该应用，页面会先以竖屏样式展示，再自动切换为横屏显示。
+问题描述：以Pura X Max为例，在折叠态冷启动应用并退出至后台，将设备展开再热启动该应用，页面会先以竖屏样式展示，再自动切换为横屏显示。
  
 可能原因：应用将折叠态窗口旋转策略配置为portrait，展开态配置为auto_rotation_restricted。应用在折叠态后台运行时，页面维持竖屏窗口状态；设备展开后应用会先保留原有竖屏样式，再响应设备形态变更，触发旋转策略切换为横屏展示。
  

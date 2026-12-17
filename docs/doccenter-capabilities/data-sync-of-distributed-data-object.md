@@ -45,7 +45,7 @@
      
 图1 分布式数据对象运作机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Y1kSPC6dS3-MCFPB2Jntbg/zh-cn_image_0000002821756061.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-7KqIegBSFCvyRBw-CAtDQ/zh-cn_image_0000002834464221.jpg)
      
 分布式数据对象生长在分布式内存数据库之上，在分布式内存数据库上进行了JS对象型的封装，能像操作本地变量一样操作分布式数据对象，数据的跨设备同步由系统自动完成。
     
@@ -77,7 +77,7 @@
      
 图2 对象的同步关系
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/WRC66ddbS9WNgAXpN4bpfA/zh-cn_image_0000002793036126.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/zUGdL4omRU-j7vV7qM9OjA/zh-cn_image_0000002806144468.jpg)
      
 一个同步关系中，一个设备只能有一个对象加入。比如上图中，设备A的“分布式数据对象1”已经加入了session1的同步关系，所以设备A的“分布式数据对象2”就加入失败了。
      
@@ -106,7 +106,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
      
 图3 数据同步视图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/tpQNjVDYS9O7znQmg2ADNw/zh-cn_image_0000002792876158.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/CW7ywCNdQd6fNoSEqXtnug/zh-cn_image_0000002834384227.jpg)
     
     
      []()[]()     
@@ -246,7 +246,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/BD-ggP6_T22LnJ8QYfmVWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/GftfW7T-TLin16beqJRp4A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -486,7 +486,7 @@ export default class EntryAbility extends UIAbility {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/0tukiF9XRNyBX1zitA_meQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/4ttZSfbZSNqN8Lji310yHQ/note_3.0-zh-cn.png)       
        
         
 -          

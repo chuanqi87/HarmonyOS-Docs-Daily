@@ -8,7 +8,7 @@
     
 随机数主要用于临时会话密钥生成和非对称加密算法密钥生成等场景。在加解密场景中，安全随机数生成器需要具备随机性、不可预测性和不可重现性。
     
-使用更安全的熵源，对随机数而言，就意味着 “结果难以被猜测或复现”，是 “真随机性” 的量化体现。
+使用更安全的熵源，对随机数而言，就意味着“结果难以被猜测或复现”，是“真随机性”的量化体现。
     
 当前硬件熵源通过调用[HUKS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-overview)接口实现。
     
@@ -65,19 +65,19 @@
      
       
 -        
-调用[cryptoFramework.createRandom](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreaterandom)，生成随机数实例。
+调用[cryptoFramework.createRandom()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreaterandom)，生成随机数实例。
       
       
 -        
-调用[cryptoFramework.enableHardwareEntropy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#enablehardwareentropy21)，开启硬件熵源。
+调用[Random.enableHardwareEntropy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#enablehardwareentropy21)，开启硬件熵源。
       
       
 -        
-（可选）设置DataBlob数据，调用[Random.setSeed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#setseed)，为随机数生成器设置种子。
+（可选）设置DataBlob数据，调用[Random.setSeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#setseed)，为随机数生成器设置种子。
       
       
 -        
-设置指定字节长度，调用[Random.generateRandom](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generaterandom)或[Random.generateRandomSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generaterandomsync10)，生成安全随机数。
+设置指定字节长度，调用[Random.generateRandom()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generaterandom)或[Random.generateRandomSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generaterandomsync10)，生成安全随机数。
        
 指定字节长度范围为1~INT_MAX。
       
@@ -103,6 +103,7 @@ async function doRand() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -125,10 +126,12 @@ function doRandBySync() {
       console.info('[Sync]: rand result: ' + randData.data);
     } else {
       console.error('[Sync]: get rand result: fail!');
+      // ...
     }
   } catch (error) {
     let e: BusinessError = error as BusinessError;
     console.error(`do rand failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

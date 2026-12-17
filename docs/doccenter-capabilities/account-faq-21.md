@@ -28,7 +28,7 @@
     
      
 -       
-在获取到的匿名手机号和隐私协议在一键登录页面展示时，登录按钮的[LoginWithHuaweiIDButtonParams.loginType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-component-manager#loginwithhuaweiidbuttonparams)属性需设置为LoginType.QUICK_LOGIN，完整示例代码请参考一键登录[客户端开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-phone-unionid-login#客户端开发)的步骤3.展示一键登录页面并获取Authorization Code。
+在获取到的匿名手机号和隐私协议在一键登录页面展示时，登录按钮的[LoginWithHuaweiIDButtonParams.loginType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-component-manager#loginwithhuaweiidbuttonparams)属性需设置为LoginType.QUICK_LOGIN，完整示例代码请参考一键登录[客户端开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-phone-unionid-login#客户端开发)的步骤3.展示登录页面并获取Authorization Code。
       
 ```typescript
 import { loginComponentManager } from '@kit.AccountKit';
@@ -44,7 +44,7 @@ let params: loginComponentManager.LoginWithHuaweiIDButtonParams = {
      
      
 -       
-一键登录预取号阶段获取到的Authorization Code不具备用户一键登录数据的授权，因此调用服务器接口报错。请参考一键登录[客户端开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-phone-unionid-login#客户端开发)的步骤3.展示一键登录页面并获取Authorization Code及示例代码，获取正确的Authorization Code。
+一键登录预取号阶段获取到的Authorization Code不具备用户一键登录数据的授权，因此调用服务器接口报错。请参考一键登录[客户端开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/account-phone-unionid-login#客户端开发)的步骤3.展示登录页面并获取Authorization Code及示例代码，获取正确的Authorization Code。
      
      
 -       

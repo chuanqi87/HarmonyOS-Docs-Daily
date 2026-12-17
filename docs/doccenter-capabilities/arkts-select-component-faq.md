@@ -13,11 +13,11 @@ Slider的滑块与滑轨显示样式[SliderStyle](https://developer.huawei.com/c
      
 SliderStyle.OutSet模式下，滑块的中心与滑轨的端点对齐，示例图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/AF7VyoMTTmOkEWeH9GBCyA/zh-cn_image_0000002821836989.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/HbKaXwmWT4S6HYNhgjTD2Q/zh-cn_image_0000002805985460.jpg)
      
 SliderStyle.InSet模式下，滑块与滑轨的中心对齐，即距离端点滑轨高度的一半的位置，示例图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7chok4kMSaeY7Vp064QTOg/zh-cn_image_0000002821756991.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_B87eLpARciMUKWlDAc0_w/zh-cn_image_0000002834465145.jpg)
      
 示例
      
@@ -119,7 +119,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Dj0hmQWyRIOu9ft4AwTeEg/zh-cn_image_0000002793037054.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ejzCgTSxSu2x-6Kb8TX9-w/zh-cn_image_0000002806145396.png)
     
     
      []()[]()     
@@ -197,4 +197,4 @@ struct ButtonTypeDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/iREAPhofT-W9h64gtaYn9g/zh-cn_image_0000002792877084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/d77XL1T2T8am-ETdA0-twg/zh-cn_image_0000002834385153.png)

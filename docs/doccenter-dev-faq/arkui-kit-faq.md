@@ -36,10 +36,10 @@
 - [ArkUI-List组件布局与渲染常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0009)
  
  
-- [bindPopup弹窗常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0010)
+- [Popup弹窗常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0010)
  
  
-- [ArkUI-List组件滚动与滑动常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0011)
+- [List组件滑动与功能实现常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0011)
  
  
 - [ArkUI设置图形效果与颜色渐变的常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0012)
@@ -54,7 +54,7 @@
 - [如何使子组件间自适应保持相同间距](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0015)
  
  
-- [滚动与滑动组件实现吸顶效果常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0016)
+- [实现列表标题吸顶效果的方式以及常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0016)
  
  
 - [如何控制TextArea最多显示多少行，超出尺寸的显示滚动条](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0017)
@@ -63,7 +63,7 @@
 - [Swiper嵌套Scroll组件滑动问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0018)
  
  
-- [ArkUI-Image组件图片显示与处理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0019)
+- [ArkUI图片加载显示与处理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0019)
  
  
 - [Menu菜单使用常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0020)
@@ -90,4 +90,4 @@
 - [ForEach与LazyForEach界面不刷新问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0027)
  
  
-- [解决不同主轴方向的Flex组件嵌套高度不](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0028)
+- [解决不同主轴方向的Flex组件嵌套高度不一致问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0028)

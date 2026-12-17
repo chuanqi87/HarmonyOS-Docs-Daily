@@ -40,10 +40,6 @@ struct GIFBackgroundDemo {
 }
 ```
  
-效果图：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Le6r1txUS22vYf4fFYejjQ/zh-cn_image_0000002762450782.gif)
- 
 Q：元服务开发中可以加入GIF格式的动图并且正常循环播放吗？
  
 A：能加入动图，且可以循环播放。

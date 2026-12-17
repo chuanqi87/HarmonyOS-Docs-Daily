@@ -176,7 +176,7 @@ struct ExploreHomePage {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/d2GhO9zMR9m2kZEIhKi8ig/zh-cn_image_0000002821836707.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/XiMm9XoGTGulv3i3UV2ZWQ/zh-cn_image_0000002805985180.gif)
     
     
      []()[]()     
@@ -354,4 +354,4 @@ struct GamePage {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/kwpjHeLIR827cVWl1-75rA/zh-cn_image_0000002821756709.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/HP1WlfORRC-i7fuagqxc2A/zh-cn_image_0000002834464867.gif)

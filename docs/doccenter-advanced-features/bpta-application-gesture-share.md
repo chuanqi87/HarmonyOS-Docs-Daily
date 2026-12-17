@@ -16,7 +16,7 @@
    | 
 通过隔空传送手势触发文件分享，接收端为手机、平板设备会将媒体文件存储至图库，非媒体文件存储至文件管理器，接收端为电脑设备则会将媒体以及非媒体文件存储至文件管理器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/khpI6q7oSmeKirLC6MQl5w/zh-cn_image_0000002497204225.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Zu1OQcTpSEylHNtiGTycGg/zh-cn_image_0000002806947432.gif)
   
  
  | 
@@ -24,7 +24,7 @@
    | 
 通过隔空传送手势触发分享App Linking链接，接收端已安装应用可直接打开应用查看内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/yGDgAsquSYeL72ISDPHYKA/zh-cn_image_0000002464284810.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ZAkLgJEmQCu_aGvLg-BjeA/zh-cn_image_0000002807107342.gif)
   
   
  
@@ -37,7 +37,7 @@
 []()[]()
 #### [h2]关键技术
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ApPu3FcrSqGgFjoWaEU4Rg/zh-cn_image_0000002464125198.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/2dPRx2CGRfOr4InsXCBRUA/zh-cn_image_0000002806947434.jpg)
  
 隔空传送基于分享服务，允许用户通过简单的“一抓一放”手势实现跨设备分享，当前支持手机、平板、电脑，使用体验一致，应用接入只需监听harmonyShare.on('gesturesShare')方法。
  
@@ -57,7 +57,7 @@
 []()[]()
 #### [h2]开发流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/izRbZu5YRy2bPiMC4K14mQ/zh-cn_image_0000002497324205.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/XM8QHrqLSeynZDzU5rUUqQ/zh-cn_image_0000002835387095.jpg)
  
 
 - 分享注册监听与取消监听：在分享页面的生命周期函数（如aboutToAppear或onPageShow）中，注册 harmonyShare.on('gesturesShare') 事件监听，以监听隔空传送事件。当页面即将隐藏或应用退至后台时，通过harmonyShare.off('gesturesShare')取消该监听。
@@ -75,7 +75,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Ptzi9P4XSYmSi1Hpe1iT4g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ijerv4AHT9OP-I0C_PBPOg/note_3.0-zh-cn.png) 
 
 
 - 超时控制：从触发事件到调用sharableTarget.share需在3秒内完成，否则可能导致失败。
@@ -97,7 +97,7 @@
 
 [harmonyShare（华为分享）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share)模块提供了隔空传送分享事件的监听方法[on('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#ongesturesshare)及取消监听的方法[off('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#ongesturesshare)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/_vzmGAWVQV2AY2l0VI1w9w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/H-cBw5JKRDm2Uk1M88NuLA/note_3.0-zh-cn.png) 
 
 隔空传送监听方法：
  
@@ -232,7 +232,7 @@ export struct FileSharePageComponent {
 
 在分享数据时，分享发起方需要构建SharedData对象，此对象封装一组数据记录[SharedRecord](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#sharedrecord)对象。在文件分享场景中，发起方在构造SharedRecord对象时，必须传入uri和utd这两个属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/rqUIzHLpSCa7Lch3eEjCyw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/LFFwTQxvSkmw-SStBJ5nNg/note_3.0-zh-cn.png) 
 
 
 - uri是指要分享的文件URI，而非文件路径，例如沙箱路径content.fileDir，应通过[fileUri.getUriFromPath](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fileuri#fileurigeturifrompath)获取其URI。
@@ -392,7 +392,7 @@ export struct LinkSharePageComponent {
 
 在隔空传送事件回调中调用this.immersiveLinkCallback()方法，实现分享数据构建，在链接分享场景中，发起方在构造[SharedRecord](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#sharedrecord)参数时，必须传入content和utd这两个属性，并通过sharableTarget.share()方法传输数据，完成隔空传送链接分享流程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/4OTx43_KTae7nJrYUCK5FA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/0t7rKTXDSW6dSPJYU72vXw/note_3.0-zh-cn.png) 
 
 
 - utd需设置为uniformTypeDescriptor.UniformDataType.HYPERLINK，表示分享内容为链接；content设置为[配置App Linking](#section1685558173015)章节中配置的链接，链接中拼接视频唯一标识符videoIndex。

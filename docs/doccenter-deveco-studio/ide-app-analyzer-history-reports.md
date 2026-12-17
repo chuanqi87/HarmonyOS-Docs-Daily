@@ -17,7 +17,7 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 - 在DevEco Studio中，点击菜单栏Tools > AppAnalyzer，弹出AppAnalyzer页面。
 
 - 点击底部History按钮，可查看体检报告卡片，点击卡片可跳转至详细的体检报告。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/SAZELPdfRrqrL1qCd9VQaw/zh-cn_image_0000002808886733.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/_JesGN_hSHK_7nj-kJXUOg/zh-cn_image_0000002793023294.png)
  
 
  
@@ -29,7 +29,7 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 - 在DevEco Studio中，点击菜单栏Tools > AppAnalyzer，弹出AppAnalyzer页面。
 
 - 点击底部历史记录按钮，可查看最近15次的体检报告记录，点击时间戳可跳转至详细的体检报告。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/AaeTBekyRyKm_vzDXrojdg/zh-cn_image_0000002808886737.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/sTnT3VrsSfaLTA9p6iIamg/zh-cn_image_0000002792863324.png)
  
 
  
@@ -49,11 +49,11 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
  
 
 - 点击AppAnalyzer底部的History按钮，选择符合条件的报告卡片进入报告页面，点击右上角的Export按钮，选择需要保存的路径，点击OK后，等待报告导出。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/BtpAUtvmQHW6hod0h2uKgA/zh-cn_image_0000002808766657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/FNWw6qrITdqWq6h3QvesNw/zh-cn_image_0000002821743235.png)
  
 
 - 报告导出成功后，在DevEco Studio右下角会弹框提示，点击View the report可打开报告保存的路径。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/r-PhoUicSASmxE8o-T3v-w/zh-cn_image_0000002808766653.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/mB1GyI3AS3SvCQlhDhCuUQ/zh-cn_image_0000002792863328.png)
  
 
  
@@ -73,8 +73,8 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
  
 
 - 点击AppAnalyzer底部的History按钮，点击右上角的Import > Analyzer Report，根据界面提示，确保即将导入的报告满足相关要求。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/8WHBbgQmRJGEp4QFLd0FHA/zh-cn_image_0000002808766655.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/iY8BGXunSGiLbO0guDj80w/zh-cn_image_0000002821743231.png)
  
 
 - 选择本地的体检报告zip文件，点击OK后，等待报告导入。导入成功后，AppAnalyzer会自动打开报告。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/YLikMfcTQkapbu0MrXPMOQ/zh-cn_image_0000002808886735.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/GcIIR15tSSKgdMIPIB3gAg/zh-cn_image_0000002792863326.png)

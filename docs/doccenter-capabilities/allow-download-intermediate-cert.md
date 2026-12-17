@@ -4,7 +4,7 @@
 # 证书链校验时下载缺失的中间CA证书
    
     
-从API version 23开始，支持证书链校验时下载缺失的中间CA证书。
+从API版本23开始，支持证书链校验时下载缺失的中间CA证书。
     
 以创建X.509证书链为例，完成证书链对象的创建，创建过程校验时允许下载缺失的中间证书。
     
@@ -21,15 +21,15 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-基于已有的证书数据，调用[cert.createX509Cert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert-1)创建X.509证书对象，并返回结果。
+基于已有的证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert-1)创建X.509证书对象，并返回结果。
       
       
 -        
-调用[cert.buildX509CertChain](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certbuildx509certchain12)创建X.509证书链对象，将validationParameters的allowDownloadIntermediateCa参数设置为true，开启允许校验过程中从网络下载缺失的中间CA。
+调用[cert.buildX509CertChain()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certbuildx509certchain12)创建X.509证书链对象，将validationParameters的allowDownloadIntermediateCa参数设置为true，开启允许校验过程中从网络下载缺失的中间CA。
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/b-JAfv0sRguEvHixiVCMsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/KYlM9vdQSYGw29KZT5sltg/note_3.0-zh-cn.png)       
        
 本开发指导中提供的示例代码需要在配置网络的前提下执行。需要申请ohos.permission.INTERNET权限，配置方式请参见[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
       
@@ -139,7 +139,8 @@ async function buildX509CertChain() {
     let data = await cert.buildX509CertChain(param);
     console.info('buildX509CertChain result: success, certChainLength = ' + data.certChain.getCertList().length);
   } catch (err) {
-    console.error(`buildX509CertChain failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`buildX509CertChain failed: errCode: ${e.code}, message: ${e.message}`);
   }
 }
 ```

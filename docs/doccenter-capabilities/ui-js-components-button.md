@@ -30,7 +30,7 @@ button是按钮组件，其类型包括胶囊按钮、圆形按钮、文本按�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/m4mb6slSTaKEZoHQtKQmoQ/zh-cn_image_0000002821836929.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/dNgpgC9USraon-sB_ImTzw/zh-cn_image_0000002805985398.png)
     
     
      []()[]()     
@@ -72,9 +72,9 @@ button是按钮组件，其类型包括胶囊按钮、圆形按钮、文本按�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/UNmmg1_OSR6Jv0IvTL_w3g/zh-cn_image_0000002821836643.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/aXCv-tsoSaG4z5aTei9jVg/zh-cn_image_0000002805985116.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/an2T0KA2R2WTkNO8xcRqng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/KZASPQGGRW6yNFEGi8krFg/note_3.0-zh-cn.png)       
        
         
 - button组件使用的icon图标如果来自云端路径，需要添加网络访问权限 ohos.permission.INTERNET。
@@ -171,9 +171,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/XQmyjQ5YQ_KTZZhbg9uknA/zh-cn_image_0000002821756931.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/KMDdwjbTSb2ZG1iXGuM45A/zh-cn_image_0000002834465085.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/a9r_CRIKSNWmSDh4zXl2Dg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/WenechEKThOaRdWGGH-82Q/note_3.0-zh-cn.png)       
        
 setProgress方法只支持button的类型为download。
       
@@ -282,4 +282,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/g82lu5PFT521oQ41MoTGfA/zh-cn_image_0000002793036994.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/lwF2EYwES7WU3jYA39Wlow/zh-cn_image_0000002806145336.gif)

@@ -39,7 +39,7 @@ DevEco Studio作为驱动开发工具，是进行驱动开发的必备条件之�
      
 检查DevEco Studio是否已连接上HarmonyOS设备。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/tpMpt6zVSg62HWQTAbtVYQ/zh-cn_image_0000002792877490.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/CHbjnzhbRMGIvDzmMldbMQ/zh-cn_image_0000002806145812.png)
     
     
      []()[]()     
@@ -47,7 +47,7 @@ DevEco Studio作为驱动开发工具，是进行驱动开发的必备条件之�
      
 HDC（HarmonyOS Device Connector）是为开发人员提供的用于调试的命令行工具，通过该工具可以在Windows/Linux/Mac系统上与真实设备或者模拟器进行交互，详细参考[hdc](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hdc)配置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/UNHu_hJAQXiLaXc9wXUxnw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/JcmlhULITeGr5q_jhFHNZg/caution_3.0-zh-cn.png)       
        
 “配置环境变量hdc_server_port”和“全局环境变量”为必须操作。
       

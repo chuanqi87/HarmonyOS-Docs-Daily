@@ -93,7 +93,7 @@ canvas.drawImage(pixelMap, 0, 0);
       
 drawImage()函数接受4个参数，第一个就是上文中创建的PixelMap，第二个是绘制图片位置的左上角x轴坐标，第三个是左上角y轴坐标，第四个为采样选项对象，默认为不使用任何参数构造的原始采样选项对象。
       
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/qwYv6q8RTN-vIENcGFHksw/caution_3.0-zh-cn.png)        
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/WvJa9uejT1m8EqL8b8udUQ/caution_3.0-zh-cn.png)        
         
 通过Canvas相关接口绘制PixelMap时，仅支持像素格式为RGB_565、RGBA_8888、BGRA_8888、ALPHA_8和RGBA_F16的PixelMap。
        
@@ -106,7 +106,7 @@ canvas.drawImage(pixelMap, 0, 0);
       
 绘制效果如下：
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/VauwXb25TtiANHzyR9__qg/zh-cn_image_0000002793037710.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/T3MUwDWRSPeU8_26eGerdg/zh-cn_image_0000002834385823.png)
      
     
     

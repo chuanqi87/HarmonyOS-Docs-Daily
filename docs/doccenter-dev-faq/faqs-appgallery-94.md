@@ -16,7 +16,7 @@
 
 - 应用开发过程中如果需要使用ACL权限，需要在HarmonyOS 开发者中心申请权限[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138)，HarmonyOS 开发者中心会根据应用的使用场景审核是否可以使用对应的权限。
 
-- 申请ACL权限需要审核，在审核过程中可以[创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1443958124819)。
+- 申请ACL权限需要审核，在审核过程中可以[创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section156614215418)。
 
  
  

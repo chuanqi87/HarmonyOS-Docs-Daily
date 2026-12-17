@@ -13,7 +13,7 @@
      
 ```TypeScript
 this.getUIContext().getPromptAction()
-  .openMenu(this.contentNode, { id: targetId }, {
+  .openMenu(this.contentNode, { id: 'button' }, {
     enableArrow: true
   })
   .then(() => {
@@ -24,7 +24,7 @@ this.getUIContext().getPromptAction()
   });
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/DcNtZp5mTQ-aMLSfYP-zqQ/zh-cn_image_0000002792876780.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/sFw1HeueSuuroNL6VQMKBw/zh-cn_image_0000002834384851.gif)
     
     
      []()[]()     
@@ -42,51 +42,15 @@ private contentNode: ComponentContent<Object> =
 ```TypeScript
 @Builder
 export function buildText(params: Params) {
-  Popup({
-    // 设置图标内容
-    icon: {
-      // 请将$r('app.media.app_icon')替换为实际资源文件
-      image: $r('app.media.app_icon'),
-      width: 32,
-      height: 32,
-      fillColor: Color.White,
-      borderRadius: 10
-    } as PopupIconOptions,
-    // 设置文字内容
-    title: {
-      text: `This is a Popup title 1`,
-      fontSize: 20,
-      fontColor: Color.Black,
-      fontWeight: FontWeight.Normal
-    } as PopupTextOptions,
-    // 设置消息内容
-    message: {
-      text: `This is a Popup message 1`,
-      fontSize: 15,
-      fontColor: Color.Black
-    } as PopupTextOptions,
-    // 设置按钮内容
-    buttons: [{
-      text: 'confirm',
-      action: () => {
-        hilog.info(0xFF00, 'globalOpenMenu', 'confirm button click');
-      },
-      fontSize: 15,
-      fontColor: Color.Black,
-    },
-      {
-        text: 'cancel',
-        action: () => {
-          hilog.info(0xFF00, 'globalOpenMenu', 'cancel button click');
-        },
-        fontSize: 15,
-        fontColor: Color.Black
-      },] as [PopupButtonOptions?, PopupButtonOptions?]
-  })
+  Column() {
+    Menu() {
+      MenuItem({ startIcon: $r('app.media.startIcon'), content: '菜单选项1' })
+      MenuItem({ startIcon: $r('app.media.startIcon'), content: '菜单选项2' })
+    }
+  }
+  .width('80%')
+  .padding('20lpx')
 }
-
-let contentNode: ComponentContent<Object> =
-  new ComponentContent(uiContext, wrapBuilder(buildText), message, { nestingBuilderSupported: true });
 ```
     
     
@@ -179,7 +143,7 @@ this.getUIContext().getPromptAction()
   });
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/yGKkEgMsS8imJ6oBLbFb7Q/zh-cn_image_0000002792876780.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nKWbOvllQCq-O0iNNOOlhQ/zh-cn_image_0000002834384851.gif)
     
     
      []()[]()     
@@ -198,9 +162,9 @@ this.getUIContext().getPromptAction()
   });
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/wlWMDiY4TiCW9vIzTTMFGw/zh-cn_image_0000002792876780.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/MHl0B5AETa6XopAzPdZOwA/zh-cn_image_0000002834384851.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/OVdhQtjdQ-2sE8ID1fsauQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/s97O9u9MRcaF97VRQyRAzQ/note_3.0-zh-cn.png)       
        
 由于[updateMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#updatemenu18)和[closeMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#closemenu18)依赖content来更新或者关闭指定的菜单，开发者需自行维护传入的content。
       

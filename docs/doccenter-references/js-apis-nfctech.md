@@ -6,7 +6,7 @@
     
 本模块主要用于采用不同Nfc技术的Tag的读写操作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/_jl1zbL1SpWDQqzSp39uSA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/vyPDeFm6SeGV9oZTMkKg7g/note_3.0-zh-cn.png)      
       
        
 -         
@@ -3556,7 +3556,7 @@ format(message: [NdefMessage](#ndefmessage9), callback: AsyncCallback<void>): vo
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | message          | [NdefMessage](#ndefmessage9)          | 是          | 格式化成功时要写入的Ndef消息。可以为null，为null时仅格式化标签，不写入内容。        
+          | message          | [NdefMessage](#ndefmessage9)          | 是          | 格式化成功时要写入的NDEF消息。可以为null，为null时仅格式化标签，不写入内容。        
         
           | callback          | AsyncCallback<void>          | 是          | 回调函数。当NDEF消息写入标签成功时，err为undefined，否则为错误对象。        
              

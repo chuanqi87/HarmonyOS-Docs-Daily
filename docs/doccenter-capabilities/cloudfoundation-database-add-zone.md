@@ -17,24 +17,26 @@
 
 
 - 
-登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，点击“开发与服务”。
+登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入“应用管理”页面。
   
 
 - 
-在项目列表中点击需要创建存储区的项目。
+点击左上角切换至项目控制台，在项目列表中点击需要配置云数据库的项目。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XMqRwWzWQcOtagUvwUoUbw/zh-cn_image_0000002834386033.png)
   
 
 - 
-在左侧导航栏选择“云开发（Serverless）> 云数据库”，进入云数据库页面。
+左侧导航栏选择“开放能力配置 > 云数据库”，进入云数据库页面。
   
 
 - 
 点击“存储区”页签，点击“新增”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/iRIw5JSMRdWKKE82uUTL7Q/zh-cn_image_0000002821757879.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/E-hcIhdkQaaLduqVORSJ8Q/zh-cn_image_0000002805986370.png)
   
 
 - 
 在“新增存储区”弹框中填写“存储区名称”为“QuickStartDemo”，点击“确定”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/a90PeeruTyuT-P6inFOGoQ/zh-cn_image_0000002793037942.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/g_R5oK78SjStZkAf2hXtVA/zh-cn_image_0000002834466051.png)

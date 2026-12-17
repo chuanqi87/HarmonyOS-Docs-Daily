@@ -27,7 +27,7 @@
      
 以下为一入二出架构图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cqTatVdEQ3OQozqtDeaCuA/zh-cn_image_0000002793037554.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/6h3tRUHrTea0X9Vg9owXbQ/zh-cn_image_0000002834385665.png)
     
     
      []()[]()     
@@ -255,7 +255,7 @@ if (ret != AV_ERR_OK || g_secondary == nullptr) {
      
 和普通编码器实现一致，参考视频编码[Surface模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-encoding#surface模式)的“步骤3-调用OH_VideoEncoder_RegisterCallback()设置回调函数”。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/OL9shJ6OS6Gb7CUgMRo-kw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/py5crKDxTzOkJcfY7nfUvQ/caution_3.0-zh-cn.png)       
        
 Primary和Secondary的回调在不同线程中执行。两路都必须各自调用FreeOutputBuffer，否则可能导致阻塞或饥饿。
       

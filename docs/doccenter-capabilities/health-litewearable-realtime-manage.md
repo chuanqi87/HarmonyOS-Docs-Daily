@@ -425,7 +425,7 @@
         
           | totalDescend          | number          | 是          | 累计下降。单位：m        
         
-          | totalRise          | number          | 是          | 累计爬升。单位：m        
+          | totalRise          | number          | 是          | 累计上升。单位：m        
         
           | turnRoundness          | number          | 否          | 弯形圆润度。        
         
@@ -591,7 +591,7 @@
         
           | totalDescend          | number          | 是          | 累计下降。单位：m        
         
-          | totalRise          | number          | 是          | 累计爬升。单位：m        
+          | totalRise          | number          | 是          | 累计上升。单位：m        
         
           | verticalOscillation          | number          | 是          | 垂直振幅。单位：cm        
              
@@ -645,7 +645,7 @@
         
           | totalDescend          | number          | 是          | 累计下降。单位：m        
         
-          | totalRise          | number          | 是          | 累计爬升。单位：m        
+          | totalRise          | number          | 是          | 累计上升。单位：m        
              
      
     
@@ -871,7 +871,7 @@
         
           | totalCalories          | number          | 是          | 运动消耗总热量，包含基础代谢与活动消耗，单位：cal，取值范围：(0, ∞)。        
         
-          | totalRise          | number          | 是          | 累计爬升。单位：m        
+          | totalRise          | number          | 是          | 累计上升。单位：m        
         
           | floors          | number          | 否          | 爬楼层数。        
         
@@ -887,4 +887,4 @@
      []()[]()     
 #### 订阅/写入实时运动数据
      
-开启运动后，可通过[onData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#ondata)接口订阅运动中产生的实时数据，并通过[sendData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#ondata)写入实时数据，具体用法请参考[管理运动](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-litewearable-sport-linkage-manage)。
+开启运动后，可通过[onData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#ondata)接口订阅运动中产生的实时数据，并通过[sendData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#senddata)写入实时数据，具体用法请参考[管理运动](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-litewearable-sport-linkage-manage)。

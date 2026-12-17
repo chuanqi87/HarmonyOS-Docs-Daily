@@ -83,7 +83,7 @@ struct Index {
        
 效果示例图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Df7igj77REaA26f8uEWxew/zh-cn_image_0000002792876128.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/GUjIrXCnQ0S1Nx5Dk8Wkfw/zh-cn_image_0000002834384197.png)
       
      
     

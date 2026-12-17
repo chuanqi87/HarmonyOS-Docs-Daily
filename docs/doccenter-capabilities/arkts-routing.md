@@ -6,7 +6,7 @@
     
 页面路由指在应用程序中实现不同页面之间的跳转和数据传递。Router模块通过不同的url地址，可以方便地进行页面路由，轻松地访问不同的页面。本文将从[页面跳转](#页面跳转)、[页面返回](#页面返回)、[页面返回前增加一个询问框](#页面返回前增加一个询问框)和[命名路由](#命名路由)这几个方面，介绍如何通过Router模块实现页面路由。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/BkPB-1pPQk-yTfv97zOkoQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/wL-5SrlYQb6wMTpoDznctw/note_3.0-zh-cn.png)      
       
 [组件导航 (Navigation)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-architecture)具有更强的功能和自定义能力，推荐使用该组件作为应用的路由框架。Navigation和Router的差异可参考[Router切换Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-router-to-navigation)指导。
      
@@ -19,7 +19,7 @@
      
 图1 页面跳转
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/WxcnAtq0SGOKEqtWiusa5g/zh-cn_image_0000002793036446.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/9MpdCur-SBCwSXk9urOUQw/zh-cn_image_0000002806144790.gif)
      
 Router模块提供了两种跳转模式，分别是[pushUrl](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-router#pushurl)和[replaceUrl](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-router#replaceurl)。这两种模式决定了目标页面是否会替换当前页。
      
@@ -33,7 +33,7 @@ replaceUrl：目标页面会替换当前页，并销毁当前页。这样可以�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/pUce87jBR72hwhRaAaWtew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/n-yEuRNuSGGaznSKnRSgwg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -89,7 +89,7 @@ struct Index {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/dBCaL1ZNReylMvxH_Cwqbw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/VWMq46CuTIuUSJJFJCP-DQ/note_3.0-zh-cn.png)         
          
 多实例模式下，router.RouterMode.Standard参数可以省略。
         
@@ -127,7 +127,7 @@ struct Login {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/a5okJX1mTxSLQhbx4e1hsQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/MziPGbocRSGcuoOXld7taw/note_3.0-zh-cn.png)         
          
 多实例模式下，router.RouterMode.Standard参数可以省略。
         
@@ -267,7 +267,7 @@ private age: number = this.params.info.age; // 获取age属性的值
      
 图2 页面返回
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/KjoxqBOhSvesgsBwv7xkbw/zh-cn_image_0000002792876478.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/fMgYGDvIQI697J6Cy0E80g/zh-cn_image_0000002834384549.gif)
      
 直接使用router可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getRouter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getrouter)获取绑定实例的router。
      
@@ -339,7 +339,7 @@ this.getUIContext().getRouter().back({
      
 在目标页面中，在需要获取参数的位置调用[getParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-router#getparams)方法即可，例如在[onPageShow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#onpageshow)生命周期回调中：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/GFTIfp7fThuliSeZJpjYdg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/F82xo1zsQ9igSpyvbuNrkw/note_3.0-zh-cn.png)       
        
 直接使用router可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getRouter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getrouter)获取绑定实例的router。
       
@@ -362,7 +362,7 @@ struct Home {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/-1HS4smIQCm4OgbAgWmL7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/r99s_LzlQ92_qFcX8f1i5Q/note_3.0-zh-cn.png)       
        
 当使用back方法返回到指定页面时，原栈顶页面（包括）到指定页面（不包括）之间的所有页面栈都将从栈中弹出并销毁。
        
@@ -476,7 +476,7 @@ struct Page {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/zLFlIT3GRiedB2YNBWqzMw/zh-cn_image_0000002821836383.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/lY1R9F0pRf6bChoRcmUJ1g/zh-cn_image_0000002805984856.gif)
     
     
      []()[]()     
@@ -494,7 +494,7 @@ router自定义转场可以通过[pageTransition](https://developer.huawei.com/c
      
 图3 页面返回前增加一个询问框
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/BDEPfegESXSi2StDAfLZ6Q/zh-cn_image_0000002821756385.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ZV_IOANaQkuTeGGjWyIzpw/zh-cn_image_0000002834464543.gif)
     
     
      []()[]()     
@@ -606,7 +606,7 @@ onBackClick() {
      
 图4 命名路由跳转
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ko0C0vOtT72LYXoFihu7qQ/zh-cn_image_0000002793036448.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/EYV_MF6oRXqPspD5HwL-Rg/zh-cn_image_0000002806144792.gif)
      
 在想要跳转到的共享包[HAR](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/har-package)或者[HSP](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/in-app-hsp)页面里，给[@Entry](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#entry)装饰的自定义组件EntryOptions命名：
      
@@ -632,7 +632,7 @@ export struct MyComponent {
      
 配置成功后需要在跳转的页面中引入命名路由的页面：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/_KXNxAx7QXuw-ULA0yVNJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/EbmbA0FHTm6PH2qtguxNRQ/note_3.0-zh-cn.png)       
        
 使用命名路由方式跳转时，需要在当前应用包的oh-package.json5文件中配置依赖。例如：
        

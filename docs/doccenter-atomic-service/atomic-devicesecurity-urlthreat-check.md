@@ -29,7 +29,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wjYk8KbRTRy6G9ov-m4DOg/zh-cn_image_0000002825338335.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ACQgcMprRC-QwACAbZDFDw/zh-cn_image_0000002805988648.png)
      
 流程说明：
      
@@ -63,7 +63,7 @@ Device Security Kit将请求发送到华为服务器检测URL风险，并将检�
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ZoBhrjEMTZidn1qWk_3zmg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/U7c8ncrXT16p9A18G6W7cQ/note_3.0-zh-cn.png)       
        
 请确保已打开“[安全检测服务](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-devicesecurity-deviceverify-activateservice)”开关并[申请Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-profile-0000002270709473)。
       
@@ -83,7 +83,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 -        
 []()[]()调用[checkUrlThreat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-safetydetectenhanced-api#safetydetectcheckurlthreat)接口获取URL检测结果。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Va38F-z-RYWLAMQnBz56aA/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SWFaPWMaR4W_Umwid23M2w/caution_3.0-zh-cn.png)         
          
 该接口涉及端云协同，需要联网等耗时操作，因此不要在UI线程中执行，避免阻塞UI线程。
         

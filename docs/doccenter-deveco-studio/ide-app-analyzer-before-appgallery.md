@@ -14,7 +14,7 @@
 
 - 点击菜单栏Tools > AppAnalyzer，打开AppAnalyzer页面。
 
-- 在编辑窗口右侧的工具栏，点击AppAnalyzer或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/2k9tnE4BRPqFNo9zt6YCmg/zh-cn_image_0000002779566850.png)，打开AppAnalyzer页面。
+- 在编辑窗口右侧的工具栏，点击AppAnalyzer或![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/ys4DnjU1Sy63_yL8UPAPsA/zh-cn_image_0000002821822907.png)，打开AppAnalyzer页面。
 
  
 
@@ -33,7 +33,7 @@
 
 
 - 在AppAnalyzer页面，选择上架前体检，点击预置的体检卡片，在弹框中选择待上架的产物和调试签名。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/sANt4ERyRpi8meJJ4REjrg/zh-cn_image_0000002779566852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/kfgyvgauSda3lDOPYqiNxA/zh-cn_image_0000002821742901.png)
  
 
 - 该体检模式无法自定义测试方式和体检规则，默认勾选所有规则，这些规则是[规则体检](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-all-rules)的子集。单击底部的开始体检按钮，等待AppAnalyzer完成构建、签名、安装等操作。
@@ -43,13 +43,13 @@
 - 测试完成后，查看测试报告如下。
 
 - 如果测试分数是100分，可点击右上角Sync To AG按钮，确认弹框内容后点击OK，上传本次的检测报告，用于应用市场上架参考。上传报告后，无法再次上传报告。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/n7A6bxV6Ru2HCRub1PZs7A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/CDD05mAqQnSR-KSM0j4J2w/note_3.0-zh-cn.png) 
 
 如需上传报告，请在体检结束后上传，[历史报告](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-history-reports)中无法上传报告。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/oGhSZ8OJRnakdefGvVGD3w/zh-cn_image_0000002779406874.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Gkfg4H8NSkG5d_ET0Fp-lA/zh-cn_image_0000002793022962.png)
  
 
 - 如果测试分数不是100分，无法上传报告，可根据详情报告中的信息，对问题进行分析优化，详情报告的具体内容可参考[规则体检](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-rules#li22241112508)。
@@ -67,7 +67,7 @@
 
 
 - 在AppAnalyzer页面，选择上架前体检，弹出上架前检测配置的弹框，选择待上架的产物和调试签名。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/IuUypAjySba_WAsg8ugtnA/zh-cn_image_0000002779406872.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Cb-tBeM6TimPyp5t6dZTMg/zh-cn_image_0000002792863000.png)
  
 
 - 该体检模式无法自定义测试方式、模块和体检规则，默认勾选所有规则，这些规则是[规则体检](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-all-rules)的子集。单击底部的开始按钮，等待AppAnalyzer完成构建、签名、安装等操作。
@@ -77,13 +77,13 @@
 - 测试完成后点击结束按钮停止测试任务，等待数据解析完成后，查看测试结果如下。
 
 - 如果测试分数是100分，可点击右上角报告同步按钮，确认弹框内容后点击OK，上传本次的检测报告，用于应用市场上架参考。上传报告后，无法再次上传报告。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/33dHa3t9Qzugi8qq527dfg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/pVxea7lmSJS3ppNbawQSpw/note_3.0-zh-cn.png) 
 
 如需上传报告，请在体检结束后上传，[历史报告](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-history-reports)中无法上传报告。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/a-ODRgKRRKiFmfGGr3Sh5w/zh-cn_image_0000002808766435.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/FFwrvKadR5CxoUWTwmSsLw/zh-cn_image_0000002792862996.png)
  
 
 - 如果测试分数不是100分，无法上传报告，可根据详情报告中的信息，对问题进行分析优化，详情报告的具体内容可参考[规则体检](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-app-analyzer-rules#li131614342254)。

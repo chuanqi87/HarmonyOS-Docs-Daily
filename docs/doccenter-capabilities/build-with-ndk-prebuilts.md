@@ -25,7 +25,7 @@
 
 可以通过直接将预构建的库文件复制到项目文件中，来使用预构建库。例如在项目中需要使用预构建库libavcodec_ffmpeg.so，其开发态存放路径如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/DT68HdQ0RfWu8hulxprjsA/zh-cn_image_0000002793038474.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/GsuaafqIQcGX1cl2wJ3yXg/zh-cn_image_0000002834386593.png)
  
 在模块的CMakeLists.txt编译脚本中通过add_library添加所需的预构建库，并声明预构建库路径等信息后，可以在target_link_libraries中声明链接该预构建库，脚本示例如下所示：
  
@@ -51,7 +51,7 @@ include_directories(
  
 当在HAR中使用预构建库时，当前编译的库和链接所需预构建库会打包到HAR中的libs目录下，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/C4_XYJR9TfaZ0Igj2FeHrQ/zh-cn_image_0000002792878504.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/fi6sWqiATF2pUfWW1_W4hA/zh-cn_image_0000002805986904.png)
  
   
 []()[]()

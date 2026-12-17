@@ -11,7 +11,7 @@
      
 应用可根据自身业务的需要，以及系统的建议来发起多网络加速的请求，并在使用结束后及时释放。支持WiFi和蜂窝并发以及主卡和副卡并发，不支持开发者指定并发组合，并发组合由系统决定。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/0hHQW-ZMTA-NKCA4SwVGbw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ehgB0z82Rdq8NcJY4mvH0g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -93,10 +93,10 @@ int32_t RequestMultiPath()
       
       
 -        
-当应用业务流程结束，通过ReleasetMultipath接口释放多网。
+当应用业务流程结束，通过ReleaseMultipath接口释放多网。
        
 ```cpp
-int32_t ReleasetMultipath()
+int32_t ReleaseMultipath()
 {
     // 释放多网请求
     int32_t ret = HMS_NetworkBoost_ReleaseMultiPath();

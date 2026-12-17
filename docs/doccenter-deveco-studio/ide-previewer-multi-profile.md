@@ -5,7 +5,7 @@
  
 
 DevEco Studio支持HarmonyOS分布式应用/元服务开发，同一个应用/元服务可以运行在多个设备上。在HarmonyOS分布式应用/元服务的开发阶段，因不同设备的屏幕分辨率、形状、大小等不同，开发者需要在不同的设备上查看应用/元服务的UI布局和交互效果，此时便可以使用多端设备预览器功能，方便开发者在应用/元服务开发过程中，随时查看不同设备上的界面显示效果。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/_u-LxOocR-Ou8rqBlSaizw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/BET_TyfwTWS3oOdEMDANOQ/note_3.0-zh-cn.png) 
 
 多端设备预览最多同时支持4个设备的预览。
  
@@ -34,14 +34,14 @@ DevEco Studio支持HarmonyOS分布式应用/元服务开发，同一个应用/�
 - 在Previewer窗口中，打开Profile Manager中的Multi-profile preview开关，同时查看多设备上的应用/元服务运行效果。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Ez2HEnzIQgW_9-eYuYRJHQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Gp-o4aBMQruoW5luCZMpLA/note_3.0-zh-cn.png) 
 
 多端设备预览不支持动画的预览，如果需要查看动画在设备上的预览效果，请关闭Multi-profile preview功能后在单设备预览界面进行查看。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/MMt0dM0ASWiO3EDJemB7Jw/zh-cn_image_0000002808886607.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Bdv7cOuQQl20RLh_MSjwbw/zh-cn_image_0000002793023114.png)
  
 多设备预览效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/BVvDDBvXR4y60O5qtpo3SA/zh-cn_image_0000002808766527.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/qJ-lx3OARdOsyjvISRJEfw/zh-cn_image_0000002793023116.gif)

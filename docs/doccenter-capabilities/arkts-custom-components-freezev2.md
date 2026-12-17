@@ -8,7 +8,7 @@
     
 在阅读本文档前，开发者需要了解@ComponentV2基本语法。建议提前阅读：[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/d0mdsllCSaiPhEaPQP4QGg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/841UW6fdR3Crve05r6aCRg/note_3.0-zh-cn.png)      
       
 从API version 12开始，支持@ComponentV2装饰的自定义组件冻结功能。
       
@@ -27,7 +27,7 @@
      []()[]()     
 #### [h2]页面路由
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ELRsqjlaTXqBsxlKwe_73Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/L1fITSwSRCiLlAvbJ_RAbg/note_3.0-zh-cn.png)       
        
 本示例使用了router进行页面跳转，建议开发者使用组件导航(Navigation)代替页面路由(router)来实现页面切换。Navigation提供了更多的功能和更灵活的自定义能力。请参考[使用Navigation的组件冻结用例](#navigation)。
       
@@ -37,7 +37,7 @@
      
 图示如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/UwmaP6AfQ5m_OeoONlZEBw/zh-cn_image_0000002792876228.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/pGt_hdORT8SYmQHlZG5z1g/zh-cn_image_0000002834384297.png)
      
 页面1：
      
@@ -117,13 +117,13 @@ struct Page2 {
        
 Trace如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/X6d-qZDaT8ifr-56bQqPuw/zh-cn_image_0000002793036206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ySV5Bz0YRy-qi1_qLe64EQ/zh-cn_image_0000002806144548.png)
       
       
 -        
 点击Back，页面2被销毁，页面1的状态由inactive变为active。状态变量bookTest的更新被观察到，@Monitor中注册的方法onMessageChange被调用，对应的Text显示内容改变。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/2h7ZKhhvQgSLPFNePUhbpQ/zh-cn_image_0000002792876238.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/_xsaz3HnTpCt1qQ_PMfoNQ/zh-cn_image_0000002834384307.gif)
       
      
     
@@ -137,7 +137,7 @@ Trace如下：
      
 图示如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GmpNargYQEuaZRiicrDTKg/zh-cn_image_0000002821836133.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/uKfLcvSpRk6rfLKszYeSQg/zh-cn_image_0000002805984606.png)
      
 ```TypeScript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -204,7 +204,7 @@ struct FreezeChild {
 -        
 再次点击change message更改message的值，仅当前显示的TabContent子组件中@Monitor注册的方法onMessageUpdated被触发。其他inactive的TabContent组件不会触发@Monitor。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/sv9ZbxXiTSqtGIZv52OVng/zh-cn_image_0000002821756133.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/PyZUVwyZQhK6ktnoJP_Kog/zh-cn_image_0000002834464293.gif)
       
      
     
@@ -419,13 +419,13 @@ struct NavigationContentMsgStack {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/g2obuzVXTJOecbha1QUG1g/zh-cn_image_0000002792876230.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/8jYkSz-xSaadXwEF64utDQ/zh-cn_image_0000002834384299.gif)
     
     
      []()[]()     
 #### [h2]Repeat
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Hc_21mg3SXmcBUye6U_mLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/hc1uUZ8kS2mDHRKWoYLOxA/note_3.0-zh-cn.png)       
        
 Repeat从API version 18开始支持自定义组件冻结。
       
@@ -510,7 +510,7 @@ struct ChildComponent {
      
 开启组件冻结（freezeWhenInactive: true），只有剩余节点中@Monitor装饰的方法onBgColorChange被触发，如示例中屏上的5个节点会刷新并打印5条日志，缓存池中的节点则不会。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/lPhQqyXXQ4a5Z13LGmgcgw/zh-cn_image_0000002821836143.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/a9GbgAMJRP-4jIrnGxDVxQ/zh-cn_image_0000002805984616.gif)
      
 ```TypeScript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -539,7 +539,7 @@ struct ChildComponent1 {
      
 不开启组件冻结（freezeWhenInactive: false，当未指定freezeWhenInactive参数时默认不开启组件冻结），剩余节点和缓存池节点中@Monitor装饰的方法onBgColorChange都会被触发，即会有7个节点会刷新并打印7条日志。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Wuv6uoXQQZWd5xOQYzhGew/zh-cn_image_0000002821756143.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/3uNSkj48Qva62SabvW52qA/zh-cn_image_0000002834464303.gif)
     
     
      []()[]()     
@@ -640,7 +640,7 @@ struct PageB {
 }
 ```
      
-使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/route_map.json，并替换pageSourceFile为PageB页面的路径，并且在module.json5中添加："routerMap": "$profile:route_map"。
+使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/router_map.json，并替换pageSourceFile为PageB页面的路径，并且在module.json5中添加："routerMap": "$profile:router_map"。
      
 ```json
 {
@@ -1003,4 +1003,4 @@ struct FreezeBuildNode {
      
 点击change，改变message的值，当前正在显示的TabContent组件中@Monitor注册的方法onMessageChange被触发。未显示的TabContent中的BuilderNode节点下组件的@Monitor方法onMessageChange也被触发，并没有被冻结。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/SEh7tgIrRd-Sx6OTik3eeA/zh-cn_image_0000002821756141.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/rNcU7Qv4Tjq5GwK5ESWhvw/zh-cn_image_0000002834464301.gif)

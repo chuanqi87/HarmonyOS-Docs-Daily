@@ -46,9 +46,7 @@ A：PhotoPicker组件自定义按钮进入或退出大图预览可参考以下�
 
  
  
-Q：PhotoPicker组件点击缩略图进入预览界面，当PhotoPicker组件存在尺寸限制时，预览界面大小被限制为PhotoPicker组件的尺寸，体验不佳，想实现全屏预览的效果，当前效果如下。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Kh4LBqCwTRiI3IzF9N5KOA/zh-cn_image_0000002765913422.png)
+Q：PhotoPicker组件点击缩略图进入预览界面，当PhotoPicker组件存在尺寸限制时，预览界面大小被限制为PhotoPicker组件的尺寸，体验不佳，希望实现全屏预览的效果。
  
 A：PhotoPicker组件点击缩略图进入预览界面，界面大小被限制可参考以下方案。
  

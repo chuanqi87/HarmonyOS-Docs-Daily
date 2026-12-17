@@ -19,6 +19,9 @@
 - [界面元素自适应变化](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive)
  
  
+- [弹窗的响应式变化](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-half-modal-responsive)
+ 
+ 
 - [特殊界面布局场景](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-hardware)
  
  

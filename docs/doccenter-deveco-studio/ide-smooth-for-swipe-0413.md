@@ -25,23 +25,23 @@ H:WEB_LIST_FLING
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Toda453HTAe7RiT00qFEPA/zh-cn_image_0000002779406434.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/e1O2krJcQ0WchkSn4xHt6A/zh-cn_image_0000002793022476.png)
  
 
 - 查找滑动泳道：H:APP_LIST_FLING，如果是web页面，找H:WEB_LIST_FLING。
 
 - 刷新率：查找关键词H:RSHardwareThread::CommitAndReleaseLayers rate，如下图：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/BMGfX2gDRXeLQHNPusqflA/zh-cn_image_0000002779566412.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/V0a5Qy0NSXKDv7j3_M90bQ/zh-cn_image_0000002821742425.png)
  
 
 - 每帧标准时长(ms)：1000ms/刷新率。
 总时长(s)：在以上泳道时间范围内，总时长 =【最后一个“H:Waiting for Present Fence xxxx” 时间（如图标记2）】 - 【第一个“H:Waiting for Present Fence xxxx” 时间（如图标记1）】。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/U8pV753yQqKrbk4ndMqAIA/zh-cn_image_0000002779566408.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Yq2LCUiGTMaLpITPvLn0ZA/zh-cn_image_0000002821822417.png)
  
 
 - 实际每帧时长：【下一个H:Waiting for Present Fence xxxx的起始时间（如图标记2）】 - 【当前H:Waiting for Present Fence xxxx的起始时间（如图标记1）】。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/yl02sbfXQV-_YICL0qmudQ/zh-cn_image_0000002779406430.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/9MwKd-sJTyG2RlR0lC3EVw/zh-cn_image_0000002821822419.png)
  
 每帧丢帧时间(ms)：max（【Waiting for Present Fence实际时长(ms)】- 【每帧时长(ms)】 * 1.5 , 0）；即每帧耗时大于标准耗时1.5倍时则判定为丢帧。
  

@@ -15,7 +15,7 @@
                
           | 语音去电(正在呼叫)          | 语音去电（通话中）          | 视频去电（正在呼叫）          | 视频去电（通话中）        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Ou4xlz3yTd6zUC0154OS2A/zh-cn_image_0000002821837845.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/WeFBFBWeTWGsN9qsdXNrPQ/zh-cn_image_0000002821757847.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/QjzwLVMDRP6e1ypoEm5ZnQ/zh-cn_image_0000002793037910.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/iOEc6XZ1QieG3qB6YybB4Q/zh-cn_image_0000002792877940.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/ZaOYLBDDTO6THaayRj8K_Q/zh-cn_image_0000002806146266.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/CM-8Ppg9RMWo9zti0Egwjg/zh-cn_image_0000002834386025.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/wTm0t0haT-KzFCDjQQItFA/zh-cn_image_0000002805986338.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/jGAkFw_DSumPounrtHSCcA/zh-cn_image_0000002834466019.jpg)        
              
      
      
@@ -25,7 +25,7 @@
                
           | 去电实况窗通知（正在呼叫）          | 去电实况窗通知（通话中）        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/GTTnTPGUSqyb5nGRMnUYRA/zh-cn_image_0000002821837847.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/c1bD7KrDSraqZemO7ZybPw/zh-cn_image_0000002821757849.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/NXTLRd_4Ss-QM8cxYx1NWA/zh-cn_image_0000002806146268.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Zn_sCcTMTyS4D-g8DuK8aQ/zh-cn_image_0000002834386027.jpg)        
              
      
     
@@ -39,13 +39,13 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/pH29AoSjS4Kq9_hdDBY1wQ/zh-cn_image_0000002793037912.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/d1ab_ZpvRr2xrNArpZv3lQ/zh-cn_image_0000002805986340.jpg)
     
     
      []()[]()     
 #### 接口说明
      
-去电场景的接口，由[voipCall](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/call-voipcall)提供。更多接口信息详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/call-voipcall)。
+去电场景的接口，由[voipCall](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/call-voipcall)提供。
      
       
                
@@ -124,9 +124,9 @@ voipCall.reportOutgoingCall(voipCallAttribute).then(errorReason => {
 });
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/lmo2XskZRaaSgEb1FUvBlw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/7N_jd4YcQ9aD5qCx_9RsdA/caution_3.0-zh-cn.png)         
          
-上报去电时，通话状态必须是VOIP_CALL_STATE_DIALING，否则Call Service Kit会认为参数不合法而返回[1007200001错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/call-error-code#section1007200001-参数无效)。
+上报去电时，通话状态必须是VOIP_CALL_STATE_DIALING，否则Call Service Kit会认为参数不合法而返回[1007200001 参数无效](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/call-error-code#section1007200001-参数无效)。
         
        
       

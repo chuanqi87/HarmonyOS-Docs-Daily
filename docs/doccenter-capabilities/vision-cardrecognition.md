@@ -15,7 +15,7 @@
      
 图1 银行卡识别示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/aOafs037QMK3QQkA_8co1Q/zh-cn_image_0000002821838403.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/sSO5MScHRGq-7_SPXiPtNg/zh-cn_image_0000002834466579.png)
     
     
      []()[]()     
@@ -76,7 +76,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 -        
 配置页面的布局，选择需要识别的卡证类型和需要识别的卡证页面，配置对应设置项，在回调中获取结果返回值。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/PI5T3XHCSu-pe-WDx9NpOg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/vMiOhjQ9ReuBvZ8k3Kzi3w/note_3.0-zh-cn.png)         
          
 从5.1.1(19)开始，[CardRecognition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/vision-card-recognition#cardrecognition)接口中的callback参数废弃，请使用onResult代替。
         

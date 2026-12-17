@@ -113,7 +113,7 @@ Environment.envProp('languageCode', 'en');
      
 设备环境到Component的更新链：Environment --> AppStorage --> Component。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/6Hcu-6iyTuWbdQF0PQQyNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/FG9HZ1xgSMCY_rpwTqB9nQ/note_3.0-zh-cn.png)       
        
 应用无法修改环境变量参数，因此使用@StorageProp获取。这样即使在组件内修改，也不会同步回AppStorage中，影响其他组件处获取环境变量的结果。
       
@@ -143,7 +143,7 @@ struct UiEnvironment {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/veEKx1oDRMeGcrmMjA6kVw/zh-cn_image_0000002821756227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/rJTegV-NTROuSbawmbYMmA/zh-cn_image_0000002834464387.png)
     
     
      []()[]()     

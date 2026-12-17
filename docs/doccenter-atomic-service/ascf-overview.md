@@ -43,12 +43,12 @@
 
 ASCF（Atomic Service Cross Framework）是元服务为小程序生态定制的一套解决方案，能够使用类似于小程序的开发技术，高效开发元服务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/V-uh0I2KQL2Sd0GJj2ym_w/zh-cn_image_0000002825519461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/VX5sFSEuTRqELUDm0vCvSQ/zh-cn_image_0000002807143180.png)
  
 ASCF框架提供了系统级的运行时能力，开发阶段编译调试的工具链。同时提供了转换工具将已有的小程序项目快速转换为ASCF框架的元服务项目。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/qrQv2StUSpyt12Yc2du-hg/zh-cn_image_0000002797159462.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/1M2FT-GQTtuJzpDZ116dJw/zh-cn_image_0000002807303114.png)
  
 可以使用控制中心扫一扫入口，扫描下方二维码，打开体验ASCF元服务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/QP1jB-pQQoKRdLQN1ZPeZw/zh-cn_image_0000002796999522.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Zu99bIbtRqmmUxMhUnyvhQ/zh-cn_image_0000002835422845.png)

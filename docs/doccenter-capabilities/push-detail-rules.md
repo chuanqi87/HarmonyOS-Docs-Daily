@@ -19,7 +19,7 @@
  
 推送各元素的定义：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/z1AUsZu2TkWJbQ4v2oBp2g/zh-cn_image_0000002792878272.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/wyFvhEa6TvGiH1SfzUcMnw/zh-cn_image_0000002834466353.png)
  
 
 - 

@@ -83,13 +83,13 @@ Worker拥有独立的运行环境，每个Worker线程和主线程一样拥有�
  
 图 1 Worker工作原理
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/_cPV8WLiSuqzR8TMo5fPUA/zh-cn_image_0000002821756067.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/EhADZGzDSemd_kpe5iMEcA/zh-cn_image_0000002834464227.png)
  
 在多核的情况下（下图中的CPU 1和CPU 2能同时工作），多个Worker线程（下图中的Worker thread1和Worker thread2）可以同时执行，因此Worker线程做到了真正的并发，如下图所示：
  
 图 2 多核CPU下Worker并发原理图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/yJ3_HeHTTeuC2fsOa4A1IQ/zh-cn_image_0000002793036132.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Pyo4088ZQPGl9oYF6iKOgg/zh-cn_image_0000002806144474.png)
  
   
 []()[]()
@@ -99,7 +99,7 @@ TaskPool在Worker之上实现了调度器和Worker线程池，无需管理生命
  
 图 3 TaskPool工作原理图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/vWgay7pbQZOViTtrvyHvGA/zh-cn_image_0000002792876164.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/z3LFTLd_Qsew0eJgV7tfYA/zh-cn_image_0000002834384233.png)
  
   
 []()[]()
@@ -181,9 +181,9 @@ TaskPool在Worker之上实现了调度器和线程池，随着任务数的增多
  
 图 4 ArkTS图片编辑效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/l64pxMxQTma9PPnrp3d1sg/zh-cn_image_0000002821836069.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/4KyjBXQzSeeRintVHMBbSQ/zh-cn_image_0000002805984542.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/U_QsKGmeR12lX3la01h1iw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/wjChup2JTQyCCpnFL8iuCg/note_3.0-zh-cn.png) 
  
 
 - 本文中对TaskPool的实验均是在配置了高优先级（taskpool.Priority.HIGH）模式下进行的。
@@ -504,11 +504,11 @@ TaskPool与Worker都具有转移控制权、深拷贝两种方式，Worker不支
  
 图 5 中载模型下Worker与TaskPool耗时对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/inU2W0-vQsqik4WBC8QqzA/zh-cn_image_0000002821756069.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/_PiwyuWDRXaIX7-T7Cm8wg/zh-cn_image_0000002834464229.png)
  
 图 6 重载模型下TaskPool与Worker耗时对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/_G883nhJTNmsYxCDVW-3HA/zh-cn_image_0000002793036134.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/YRK7uCkQTvqZB2Mn-79Nqw/zh-cn_image_0000002806144476.png)
  
 从模型实验数据可以看出：
  
@@ -542,11 +542,11 @@ TaskPool与Worker都具有转移控制权、深拷贝两种方式，Worker不支
  
 图 7 中载模型下TaskPool与Worker运行时内存占用对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/TIKaaTjrR667UqmAuJ6dMA/zh-cn_image_0000002792876166.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/INrJhGbxSVejXJFmCrZLfg/zh-cn_image_0000002834384235.png)
  
 图 8 重载模型下TaskPool与Worker运行时内存占用对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/0Rco9CUqQ12YE4iG95KcVw/zh-cn_image_0000002821836071.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/-fDTYGobSXyN4htHR04Prw/zh-cn_image_0000002805984544.png)
  
 从以上实验数据可以看出：
  

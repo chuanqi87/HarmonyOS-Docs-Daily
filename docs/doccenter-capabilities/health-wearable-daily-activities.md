@@ -8,9 +8,9 @@
     
      
 - Harmony SDK类型常量：[samplePointHelper.dailyActivities.DATA_TYPE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-samplepointhelper#常量-3)      
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/y07KKETsTNqefBrZr3GaPA/note_3.0-zh-cn.png)        
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/mq-VtgxaRQSWElnCGZbetQ/note_3.0-zh-cn.png)        
         
-Wearable设备暂不支持该数据类型。读取实时日常活动数据使用[读取实时三环数据](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-wearable-three-ring-read)接口。
+读取实时日常活动数据使用[读取实时三环数据](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-wearable-three-ring-read)接口。
        
       
 

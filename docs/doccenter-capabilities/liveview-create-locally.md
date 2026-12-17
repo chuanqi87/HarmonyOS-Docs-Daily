@@ -9,7 +9,7 @@
      
 开发者可以通过[liveViewManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/liveview-liveviewmanager)模块构建本地实况窗，完成实况窗的整个生命周期流程（包括创建、更新与结束）。请注意，只有应用在前台运行，即用户实际使用应用并且产生了服务合约的情况下，开发者才可以创建实况窗；与此同时，本地更新或结束实况窗依赖于开发者的应用进程，所以我们更推荐开发者在本地创建实况窗后使用Push Kit更新或结束实况窗。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/0tFhOWK2Ry-lyBagaPhe6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/mssCjbQRT0OjTADw5MO5Ag/note_3.0-zh-cn.png)       
        
 Live View Kit提供了“出行打车/即时配送/航班/高铁火车/排队叫号/取餐/赛事比分/共享租赁/计时/运动锻炼/导航/打卡/快递”共13个场景的包含实况窗整个生命周期流程的示例代码，如开发者想在正式开发实况窗前先行体验效果，请参考[实况窗SampleCode](https://gitcode.com/HarmonyOS_Samples/live-view-kit_-sample-code_-clientdemo_-arkts)。
        
@@ -47,13 +47,13 @@ export class LiveViewController {
      
 进度可视化模板适用于打车、外卖等场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/QdH2Wws9SKGXYtrEaGerTQ/zh-cn_image_0000002793038064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/waEsvdTQQoGMwDy9eRhMuQ/zh-cn_image_0000002805986492.png)
      
 从6.0.2(22)开始，实况窗卡片进度可视化模板支持显示雨、雪天气动效背景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/WWu0zfnEQcaVXXw-EV7mVg/zh-cn_image_0000002792878094.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/NX8NmdHVRUCHrBUrKn7TBw/zh-cn_image_0000002834466175.png)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/ziW4zrGeTZ-tR0sxM8FSYg/zh-cn_image_0000002821838001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/LzMhTGTySz2y05efPmV-4w/zh-cn_image_0000002806146422.png)
      
 示例代码如下：
      
@@ -188,13 +188,13 @@ export class ContextUtil {
      
 强调文本模板适用于取餐、排队等场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/vhZD_jxsTCOT48jTmy7zAA/zh-cn_image_0000002821758003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/AWbYYaACRrWPWxwvrIOKmg/zh-cn_image_0000002834386181.png)
      
 从6.0.2(22)开始，实况窗卡片强调文本模板支持显示雨、雪天气动效背景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/APG82XIaSL-vZdO3SN1kIg/zh-cn_image_0000002793038066.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/6jPMlLVKQvmGXdl9N8srqQ/zh-cn_image_0000002805986494.png)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Fs_2931pShagIVojsHd3Cw/zh-cn_image_0000002792878096.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/kWfOicTQQmW8Ifmbw9xf-A/zh-cn_image_0000002834466177.png)
      
 示例代码如下：
      
@@ -324,11 +324,11 @@ export class ContextUtil {
      
 左右文本模板适用于高铁、航班等场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/FEgITXFgSt65n3vJ8MJ-_g/zh-cn_image_0000002821838003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/sQP6dPLeRtS37hKBmRdQOA/zh-cn_image_0000002806146424.png)
      
 从6.0.0(20)开始，实况窗卡片左右文本模板支持显示雨、雪天气动效背景或夕阳、赏月氛围背景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/8zx2J0N0Rv2yA8UE6BBYbQ/zh-cn_image_0000002821758005.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/1WGJWJlnRfShd8JfavO0YA/zh-cn_image_0000002834386183.gif)
      
 示例代码如下：
      
@@ -474,7 +474,7 @@ export class ContextUtil {
      
 赛事比分模板适用于赛事场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/xyNj1t3FRVadZux53O9s6g/zh-cn_image_0000002793038068.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iPqjMPgVQvaQU_tzQ_f58g/zh-cn_image_0000002805986496.png)
      
 示例代码如下：
      
@@ -610,7 +610,7 @@ export class ContextUtil {
      
 导航模板适用于出行导航场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/RcWvxMhsR6m2p9dUOgOP8A/zh-cn_image_0000002792878098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Udn4RYfnQd27ZVpaNc7U9Q/zh-cn_image_0000002834466179.png)
      
 示例代码如下：
      
@@ -1301,7 +1301,7 @@ export class ContextUtil {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/lTktfFo-Qt-TBP67x44c9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/7Hs7YeRBRJO4nQz-ZG6L8w/note_3.0-zh-cn.png)       
        
         
 - 结束地理围栏实况消息，复用原有stopLiveView接口，支持结束所有实况。
@@ -1317,9 +1317,9 @@ export class ContextUtil {
      []()[]()     
 #### [h2]实况胶囊
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/8kZL6m7OTN2zPtpbhliBjg/zh-cn_image_0000002821838005.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/kWDxDQFyQ0e-ec_g3kKdtA/zh-cn_image_0000002806146426.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/FEYUwIs-QYixBkJn6KuWcA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/3U_-uGspTniacP6ZGhm7aQ/note_3.0-zh-cn.png)       
        
 胶囊形态各模板参数固定，与创建实况窗时的模板类型无关。可创建的胶囊类型有：文本胶囊、计时器胶囊、进度胶囊，详情请参见[CapsuleData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/liveview-liveviewmanager#capsuledata)。
       
@@ -1459,7 +1459,7 @@ export class ContextUtil {
      []()[]()     
 #### [h2]小折叠外屏实况窗
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/Pvv5Bod3S6SLvZnWIudJOw/zh-cn_image_0000002821758007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/cHWTtFuCQQ2ROmJ30dLbwA/zh-cn_image_0000002834386185.png)
      
 外屏实况窗适用于在小折叠屏的外屏显示实况窗的简要信息，方便用户可以在折叠状态便捷查看。
      
@@ -1603,7 +1603,7 @@ export class ContextUtil {
      
 例如：固定区的文本内容中使用占位符，系统将替代占位符为实况窗计时器。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/JYvhEWooS2SkQQ4-Kny1-A/zh-cn_image_0000002793038070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/D6Vx-ylLT-K5FYDvaZfW7Q/zh-cn_image_0000002805986498.png)
      
 示例代码如下：
      
@@ -1978,6 +1978,6 @@ export class ContextUtil {
      
 更详细的参数请参考[Live View Kit ArkTS API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/liveview-liveviewmanager)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/WW4lHrOwSpCBUAsDK6fB2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/OQPCBrdBTzi9MfDhlFbR1A/note_3.0-zh-cn.png)       
        
 以上是应用在本地创建、更新和结束实况窗通知的全部流程。应用在本地结束实况窗的方法还可参照[关于实况窗生命周期的问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-faq-3)。此外，应用也可以通过Push Kit实现远程[创建、更新和结束实况窗消息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-update-liveview)。

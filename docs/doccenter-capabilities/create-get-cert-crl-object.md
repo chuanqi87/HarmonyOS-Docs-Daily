@@ -19,23 +19,23 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-基于已有的证书数据，调用[cert.createX509Cert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert-1)创建X.509证书的对象。
+基于已有的证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert-1)创建X.509证书的对象。
       
       
 -        
-基于已有的CRL数据，调用[cert.createX509CRL](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509crl11-1)创建X.509证书吊销列表的对象。
+基于已有的CRL数据，调用[cert.createX509CRL()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509crl11-1)创建X.509证书吊销列表的对象。
       
       
 -        
-调用[cert.createCertCRLCollection](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatecertcrlcollection11)创建[CertCRLCollection](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcrlcollection11)的对象，并返回相应的结果。
+调用[cert.createCertCRLCollection()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatecertcrlcollection11)创建[CertCRLCollection](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcrlcollection11)的对象，并返回相应的结果。
       
       
 -        
-调用[CertCRLCollection.selectCerts](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#selectcerts11)查找所有与[X509CertMatchParameters](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#x509certmatchparameters11)匹配的证书对象数组，并返回结果。
+调用[CertCRLCollection.selectCerts()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#selectcerts11)查找所有与[X509CertMatchParameters](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#x509certmatchparameters11)匹配的证书对象数组，并返回结果。
       
       
 -        
-调用[CertCRLCollection.selectCRLs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#selectcrls11)查找所有与[X509CRLMatchParameters](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#x509crlmatchparameters11)匹配的证书吊销列表数组，并返回结果。
+调用[CertCRLCollection.selectCRLs()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#selectcrls11)查找所有与[X509CRLMatchParameters](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#x509crlmatchparameters11)匹配的证书吊销列表数组，并返回结果。
       
      
      
@@ -67,6 +67,7 @@ async function createX509CRL(): Promise<cert.X509CRL> {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`createX509CRL failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
   return x509CRL;
 }
@@ -95,6 +96,7 @@ async function createX509Cert(): Promise<cert.X509Cert> {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`createX509Cert failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
   return x509Cert;
 }
@@ -107,7 +109,9 @@ async function sample() {
     collection = cert.createCertCRLCollection([x509Cert], [x509CRL]);
     console.info('createCertCRLCollection result: success.');
   } catch (err) {
-    console.error(`createCertCRLCollection failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCertCRLCollection failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 
   const certParam: cert.X509CertMatchParameters = {
@@ -116,7 +120,9 @@ async function sample() {
   try {
     let certs: cert.X509Cert[] = await collection.selectCerts(certParam);
   } catch (err) {
-    console.error(`selectCerts failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`selectCerts failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 
   const crlParam: cert.X509CRLMatchParameters = {
@@ -126,7 +132,9 @@ async function sample() {
     let crls: cert.X509CRL[] = await collection.selectCRLs(crlParam);
     console.info('selectCRLs result: success.');
   } catch (err) {
-    console.error(`selectCRLs failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`selectCRLs failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

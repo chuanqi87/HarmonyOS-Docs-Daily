@@ -13,7 +13,7 @@
 ohpm dependency-check [options] [<@group>/<pkg>]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/pii5LYlLQAKF34jgsYTvVA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/GDVrnd1kRyCXsuIzYC0dgQ/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -52,7 +52,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：60000
 
-- 类型：Number
+- 类型：number
 
 - 别名：ft
 
@@ -66,7 +66,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：true
 
-- 类型：Boolean
+- 类型：boolean
 
  
 可以在dependency-check命令后面不配置参数、配置--strict_ssl或--strict_ssl true参数时，开启校验HTTPS证书。
@@ -80,7 +80,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：1
 
-- 类型：Number
+- 类型：number
 
 - 别名：rt
 
@@ -94,7 +94,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：1000
 
-- 类型：Number
+- 类型：number
 
 - 别名：ri
 
@@ -108,7 +108,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
 - 别名：all
 
@@ -122,12 +122,12 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：""
 
-- 类型：String
+- 类型：string
 
 - 别名：m
 
  
-可以在 dependency-check 命令后面配置 -m <string> 或者 --modules<string> 参数，string可以是一个或多个模块名称，多个模块时使用英文逗号隔开，用来获取模块下三方库版本的更新信息。
+可以在 dependency-check 命令后面配置 -m <string> 或者 --modules <string> 参数，string可以是一个或多个模块名称，多个模块时使用英文逗号隔开，用来获取模块下三方库版本的更新信息。
  
  
 []()[]()
@@ -136,7 +136,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
 - 别名：p
 
@@ -150,7 +150,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
 - 别名：d
 
@@ -164,7 +164,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
 - 别名：j
 
@@ -178,7 +178,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
 - 别名：l
 
@@ -192,14 +192,14 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
 - 别名：c
 
  
 可以在 dependency-check 命令后面配置 -c 或者 --console 参数，默认会将获取到的三方库更新信息输出到工程级目录下的 dependency-check-output.txt 文件中，配置此参数可以将获取到的三方库更新信息同时输出到控制台。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/m4R3rq1tRxqgIcex60m3fw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/fbqG9v6nSuy1vW_B_d9r_g/note_3.0-zh-cn.png) 
 
 查询三方库的版本更新信息规则如下：
  

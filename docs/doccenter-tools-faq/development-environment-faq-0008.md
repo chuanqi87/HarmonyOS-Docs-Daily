@@ -8,7 +8,7 @@ Q：安装ohpm后，如果在命令行中无法直接使用ohpm，请检查环�
  
 A：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/_13hUBQ7THGip5PvCDGcow/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/lHfUk5CARBG_oqPXmU5bMw/notice_3.0-zh-cn.png) 
 
 安装node.js 18.x及以上版本，并配置环境变量。
  
@@ -18,11 +18,9 @@ ohpm 默认解压路径为：DevEco Studio 中默认安装位置：<DevEco Studi
  
 
 - 在Windows系统中，右键点击“此电脑”选择“属性”，进入“高级系统设置”，点击“环境变量”，在“系统变量”中找到“Path”，点击“编辑”，添加ohpm工具包解压后的bin目录。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/RQgLKnWpRFOXqqevjLXSaA/zh-cn_image_0000002772993938.png)
- 
 
 - 添加变量后，重开命令行窗口，执行ohpm -v查看ohpm版本号，终端输出版本号信息（如1.0.0）即为成功。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ipnkxogXRDuQVqXsIOmf_Q/zh-cn_image_0000002802393747.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/26O2lZgvTfC9briurgNE0Q/zh-cn_image_0000002802393747.png)
  
 
  
@@ -56,7 +54,7 @@ source ~/.zshrc
 ohpm -v
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/h6aQ37ygTHGTk_Hg7AKr4Q/zh-cn_image_0000002802353669.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/REK__WQCS2mvFjMHxxT_eA/zh-cn_image_0000002802353669.png)
  
 
  

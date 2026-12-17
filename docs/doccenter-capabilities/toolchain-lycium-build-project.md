@@ -237,11 +237,11 @@ ALL JOBS DONE!!!
   
 如下图所示，xxx代表三方库名称，xxx文件夹下包含了aarch64架构以及arm架构两种方式生成的二进制文件，每种架构目录下包含了该库的头文件目录include以及二进制文件目录lib。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/CErOK4tOTC6BPgpDcwVkxA/zh-cn_image_0000002792878552.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/xZcB54nwQjO9VPf40gi34w/zh-cn_image_0000002805986952.png)
   
 如果三方库二进制文件为so文件，还需要将so文件拷贝到工程目录的entry/libs/${OHOS_ARCH}/目录下，如下图：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/hnwCeS22TgOuNrLGK5r3Tg/zh-cn_image_0000002821838459.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/4skKBO2-RjWf7k59SaYY_g/zh-cn_image_0000002834466635.png)
   
 动态库引用注意事项：
   
@@ -249,7 +249,7 @@ ALL JOBS DONE!!!
 - 
 应用在引用动态库的时候是通过soname来查找的，所以开发者需要将名字为soname的库文件拷贝到entry/libs/${OHOS_ARCH}/目录下（soname查看方法：${OHOS_SDK}/native/llvm/bin/llvm-readelf -d libxxx.so）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/PQywWDP1QJuWle5YepmX8A/zh-cn_image_0000002821758461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Z-Qmf-K4RCScfKKRNUHqQA/zh-cn_image_0000002806146882.png)
   
 
 - 
@@ -257,7 +257,7 @@ ALL JOBS DONE!!!
   
 拷贝方法：不通过压缩直接将so文件拷贝到windows，或将so文件压缩成.zip格式拷贝到windows，正确拷贝so文件后，so文件大小应该与原库实体文件大小一致。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/yOIVvDi5QUOAantYwuclnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/JjW-58ibScOmI7fyQjbT7w/note_3.0-zh-cn.png) 
  
 如果将so文件以tar、gz、7z、bzip2等压缩方式拷贝到windows后在解压，其文件是实体库的软连接，大小和实体库大小不一致，文件也不能正常使用。
   
@@ -289,7 +289,7 @@ target_link_libraries(entry PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/xxx/$
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/MyL0Au-uTKGMOpeWHSoAJQ/zh-cn_image_0000002793038524.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/dXPPYbTXTXSmr-b7gOYnqQ/zh-cn_image_0000002834386643.png)
   
 
 - 
@@ -301,7 +301,7 @@ target_link_libraries(entry PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/xxx/$
 target_include_directories(entry PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/xxx/${OHOS_ARCH}/include)
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/vtGIASSnRxObtAtR9ZF2WQ/zh-cn_image_0000002792878554.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/cHQCNUCMTcOQiNro4dVYfw/zh-cn_image_0000002805986954.png)
   
 
 - 

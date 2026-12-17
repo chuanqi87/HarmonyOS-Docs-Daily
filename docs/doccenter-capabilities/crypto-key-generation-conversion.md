@@ -28,7 +28,7 @@
      
     
     
-其中，密钥对象Key包括对称密钥SymKey和非对称密钥（公钥PubKey和私钥PriKey），其中公钥和私钥组成密钥对KeyPair。
+其中，密钥对象Key包括对称密钥SymKey和非对称密钥（公钥PubKey和私钥PriKey），公钥和私钥组成密钥对KeyPair。
     
      []()[]()     
 #### 对称密钥生成和转换规格
@@ -361,7 +361,7 @@ RSA（Rivest–Shamir–Adleman），当前支持使用字符串参数和密钥�
      
 以字符串参数生成RSA密钥，具体的“字符串参数”由“RSA密钥类型”和“素数个数”使用符号“|”拼接而成，用于在创建非对称密钥生成器时，指定密钥规格。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/MgE47rZxQHO9iRb6dfD-jA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/AVH33kh5TFeVo1DNGyNfWw/note_3.0-zh-cn.png)       
        
 生成RSA非对称密钥时，默认素数为2，PRIMES_2参数可省略。
       
@@ -403,7 +403,7 @@ RSA（Rivest–Shamir–Adleman），当前支持使用字符串参数和密钥�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/cv6uEGoyTs-qE4sLTQn7Vw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/sMAiTxjjQEeDZD8mSly6WQ/caution_3.0-zh-cn.png)       
        
 使用同步接口生成RSA2048、RSA3072、RSA4096和RSA8192非对称密钥会增加耗时。
        
@@ -529,7 +529,7 @@ ECC（Elliptic Curve Cryptography），是一种基于椭圆曲线数学的公�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/_KeRs56US-WRbU1U1ioHOw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/wLx4DBPvRbiRWBMP0ediEA/caution_3.0-zh-cn.png)       
        
 创建ECC非对称密钥生成器时，如果用于随机生成密钥，生成的ECC密钥规格与创建密钥生成器时指定的密钥规格一致。如果用于密钥转换，生成的ECC密钥规格与密钥转换时指定的密钥数据规格一致。
       
@@ -601,7 +601,7 @@ pk：公钥，是椭圆曲线上的一个点， pk = sk * g。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/AeKvfBHoSFuB-B95kaxEow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/1lmL7sF9TNOH3AU1Cxy6tg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -619,7 +619,7 @@ g和pk为ECC曲线上的点，属于[Point](https://developer.huawei.com/consume
      
 从API版本11开始，支持使用曲线名来生成ECC公共密钥参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/fCEyRcCNT8-X6mLpZuK21w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_a7wmup3SviXedOuc3Y69g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -641,12 +641,6 @@ DSA（Digital Signature Algorithm），是一种基于模运算和整数有限�
      
 当前支持使用字符串参数和密钥参数两种方式生成DSA密钥。
      
-约束与限制
-     
-使用同步接口生成DSA2048或DSA3072非对称密钥，或者处理明文长度超过2048位，会导致耗时增加。
-     
-系统对主线程有时间限制，耗时较长会导致失败。建议生成大位数密钥时，使用异步接口或[使用多线程并发能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-thread-concurrency-overview)。
-     
 使用字符串参数生成
      
 使用字符串参数生成DSA密钥，具体的“字符串参数”由“非对称密钥算法”和“密钥长度”拼接而成，用于在创建非对称密钥生成器时，指定密钥规格。
@@ -663,7 +657,7 @@ DSA（Digital Signature Algorithm），是一种基于模运算和整数有限�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/9aW84t86QruxF5VG9WSSvQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/CulzziEuR8CBh-Sfj6pJkQ/caution_3.0-zh-cn.png)       
        
 使用同步接口生成DSA2048、DSA3072非对称密钥或明文长度超过2048位会导致耗时增加。
        
@@ -729,7 +723,7 @@ pk：公钥，pk = (g ^ sk) mod p。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/XoHvJcdPSjq7IfiRbcS16A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/66pxvyYDR0S2IORzKqLzFg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -829,7 +823,7 @@ pk：公钥，是椭圆曲线上的一个点，pk = sk * g。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/mEkonLZERK6ektfnQZ3NMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/rH2L2j3AS1qQsHqJebaSzw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -847,7 +841,7 @@ g和pk为SM2曲线上的点，属于[Point](https://developer.huawei.com/consume
      
 从API版本11开始，支持使用曲线名称生成SM2公钥参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/88C4ffdjRvm7NwU_a9YWHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/g9GR-hnAR-e1R4ialWLieg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -913,7 +907,7 @@ pk：公钥，一个 32 字节的值，从私钥派生而来。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/03a4wtGpS4uevd4ADh7m1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ebClDPpWSTuk7h8KPAh4Gw/note_3.0-zh-cn.png)       
        
 Ed25519密钥参数没有公共参数，不支持通过公共参数生成密钥。
       
@@ -971,7 +965,7 @@ pk：公钥，一个 32 字节的值，从私钥派生而来。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/pgOjIepDSjqyKvLBjG5l1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/gquvBSXeR4C95q4wAy5-Rw/note_3.0-zh-cn.png)       
        
 X25519没有公共密钥参数，不支持通过公共参数生成密钥。
       
@@ -1017,7 +1011,7 @@ DH（Diffie–Hellman key exchange），是一种密钥协商算法，只涉及�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Y3be3memSh-mYWy3fnM25Q/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/4l5cwmyRQXiBJumDHPiNYw/caution_3.0-zh-cn.png)       
        
 创建DH非对称密钥生成器时，如果用于随机生成密钥，生成的DH密钥规格与创建密钥生成器时指定的密钥规格一致；如果用于密钥转换，生成的DH密钥规格与密钥转换时指定的密钥数据规格一致。
       

@@ -22,7 +22,7 @@
 以使用方点击按钮后展示自定义弹窗场景为例，若需实现下图效果，基于promptAction封装弹窗工具类和使用步骤如下：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/qjp-bDVvT9271W2LuSNIvw/zh-cn_image_0000002396265913.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/rj6gkI-QRmWAKflkPIo_Tg/zh-cn_image_0000002835547231.gif)
  
 
 - 使用方通过全局@Builder封装弹窗结构。

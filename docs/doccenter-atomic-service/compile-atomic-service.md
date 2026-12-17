@@ -6,7 +6,7 @@
 
 开发者点击右上角运行按钮，就可以自动编译运行元服务。重新构建也会重新编译元服务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/8luPEWdZT9-Q3iGqul9fLw/zh-cn_image_0000002825599437.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/xKxg2sI5SHCv65B0zl1ioA/zh-cn_image_0000002835582835.png)
   
 []()[]()
 #### ASCF构建产物说明
@@ -15,9 +15,9 @@ ASCF构建后会将ascf/ascf_src的内容编译到entry/src/main/resources/rawfi
  
 然后使用hvigor，在release模式下将项目编译为APP包（默认保存位置为build/outputs/default/AscfTodo-default-signed.app）。在debug模式下将项目编译为HAP/HSP（如果存在分包，主包默认保存位置在entry/build，分包默认保存位置在ascf_build/subPkgName/build下面的HAP和HSP）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/hEh2loe7QyaAL4JXAMTSoQ/zh-cn_image_0000002825519471.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/MrtZc4maQP6dP0CXDsYZSQ/zh-cn_image_0000002807143190.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/BLwHzPZ4QfC62XLilvt4fg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/bFxYszvRRs22znQmLH1PIg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -37,11 +37,11 @@ ASCF构建后会将ascf/ascf_src的内容编译到entry/src/main/resources/rawfi
  
 控制编译元服务的行为，可以通过修改项目根路径下hvigorfile.ts文件中plugins字段的ascfPlugin方法中添加参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/YkQPo3SQSX6iNf0G64vTJw/zh-cn_image_0000002797159472.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/ojpo9S0-RDCi4kWTKABEQA/zh-cn_image_0000002807303124.png)
  
 使用参数可以参考[命令行指令选项](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/run-ascf-cli#命令行指令选项)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gYgjLX8ZQCCp3_CbmmUunA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/N0P_5ZzYRoGxhGdUvuxvew/caution_3.0-zh-cn.png) 
  
 compilerOptions参数表示编译模式，默认为babel模式，目前还支持swc模式。
   

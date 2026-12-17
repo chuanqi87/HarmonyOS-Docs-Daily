@@ -31,4 +31,4 @@
      []()[]()     
 #### 运作机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/5tdsyTHXRM-aGPvOARHu2A/zh-cn_image_0000002793038154.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/X42LgzmORZmW4NV-wKv_0Q/zh-cn_image_0000002805986582.png)

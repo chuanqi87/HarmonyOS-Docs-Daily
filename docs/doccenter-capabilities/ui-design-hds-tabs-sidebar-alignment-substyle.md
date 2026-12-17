@@ -15,15 +15,15 @@
 -        
 半屏居中对齐布局
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gf71nJ9vQbGY4CVT6Wy1iw/zh-cn_image_0000002792877328.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/cuVmq58QSFyHtzQBpYcvbA/zh-cn_image_0000002834385397.png)
       
       
 -        
 默认横向和纵向布局
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/az1S-1KnQouTh37ShdtT0w/zh-cn_image_0000002821837235.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/V3_Kouu3RGerAkX5HGI1Qw/zh-cn_image_0000002805985708.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/z0GMD1LATtKjrE8mry6gTQ/zh-cn_image_0000002821757237.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/OG_OMrpqTVuK2tJgDx4Y0w/zh-cn_image_0000002834465391.png)
       
      
     

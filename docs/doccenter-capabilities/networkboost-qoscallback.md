@@ -33,7 +33,7 @@
 -        
 导入Network Boost Kit模块。
        
-```typescript
+```TypeScript
 import { netQuality } from '@kit.NetworkBoostKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -42,7 +42,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 通过订阅的方式监听网络质量评估信息。
        
-```typescript
+```TypeScript
 try {
   netQuality.on('netQosChange', (list: Array<netQuality.NetworkQos>) => {
     if (list.length > 0) {
@@ -62,19 +62,24 @@ try {
       });
     }
   });
+  // ...
 } catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```
       
       
 -        
-当应用业务流程结束，去订阅的方式取消监听网络质量评估信息。
+当应用业务流程结束，取消订阅网络质量评估信息。
        
-```typescript
+```TypeScript
 try {
   netQuality.off('netQosChange');
+  // ...
 } catch (err) {
-  console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  const error: BusinessError = err as BusinessError;
+  console.error(`Failed to unregister netQosChange callback, code is ${error.code}, message is ${error.message}`);
+  // ...
 }
 ```

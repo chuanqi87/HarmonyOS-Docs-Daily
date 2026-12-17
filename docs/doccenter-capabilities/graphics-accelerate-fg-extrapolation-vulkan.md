@@ -9,7 +9,7 @@
      
 基于Vulkan图形API平台，超帧外插模式的主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/mkdU2MnPTf-4fYesc4NARw/zh-cn_image_0000002793037778.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Nq3eiUfWTTqwgwA1pwBqCA/zh-cn_image_0000002834385891.png)
      
       
 -        

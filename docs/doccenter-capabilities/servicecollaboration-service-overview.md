@@ -8,7 +8,7 @@
     
 跨设备互通提供相机、扫描以及图库（图片和视频）的跨设备调用能力，例如：Tablet或PC/2in1设备可以调用Phone的相机、扫描、图库等功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/z-IokYxYTRChqjD4cfPUZw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/oQ9U7v9KR9-q3TfgyTacXA/note_3.0-zh-cn.png)      
       
 本章节以拍照为例展开介绍，扫描、图库功能的使用与拍照类似。
      
@@ -18,14 +18,14 @@
     
 如果同一组网下有多台Phone或Tablet设备，用户可以选择不同的设备进行拍摄。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/9eH34d7BT06XdH72c7sHlA/zh-cn_image_0000002793037420.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/9ypHeHX1QXepWuQj4BM9EA/zh-cn_image_0000002834385519.gif)
     
      []()[]()     
 #### 运作机制
      
 基于分布式协同框架面向跨设备拍照的业务场景，为您提供了[createCollaborationServiceMenuItems](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-collaborationservice#createcollaborationservicemenuitems)（相机设备列表组件）和[CollaborationServiceStateDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-collaborationservice#collaborationservicestatedialog)（远端相机状态弹窗组件）两个组件。应用只需要调用这两个组件，即可完成跨端拍照，无需关注分布式场景下数据传输、指令控制等具体细节。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/JH9kcL47Q_GBaGmZNkb4aw/zh-cn_image_0000002792877450.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/FeNghPtQQhG1lsokuI2qwQ/zh-cn_image_0000002805985830.png)
      
 跨设备互通-拍照的具体流程如上图所示。
      
@@ -41,7 +41,7 @@
                    
             | 附近仅有一个或两个可用设备            | 附近有两个以上可用设备          
                             
-            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/TJIwS7ihRrmY3XlNCufjuA/zh-cn_image_0000002821837357.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/AkPYfQSNTPiPriMf0lqtCQ/zh-cn_image_0000002821757359.png)          
+            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/8xxikmNnTQC2VTzkekVXxA/zh-cn_image_0000002834465513.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Q1a1wes6SXagUukyokyFhw/zh-cn_image_0000002806145764.png)          
                  
        
       
@@ -67,7 +67,7 @@
                        
               | 对端设备拍摄中              | 图片导入中              | 协同失败              | 本端WLAN未开启              | 双端WLAN或者蓝牙未开启            
                                   
-              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/T8I2Tc6hQ5ucdhkhc90lFA/zh-cn_image_0000002793037422.png)              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/AhGpqLYLQAWy6RRlzCxjpg/zh-cn_image_0000002792877452.png)              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/4PDJm8JzSHWCJQ4q2cQ_rA/zh-cn_image_0000002821837359.png)              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/JFgYyJ4pT1yo68cAgn0HCg/zh-cn_image_0000002821757361.png)              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/ZM7m2ctQQXKvCM6INy93gw/zh-cn_image_0000002793037424.png)            
+              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/8EuxTdttTZ-Va-YbZfqHqA/zh-cn_image_0000002834385521.png)              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/97j5FTg2RhaQD90wFlEgaA/zh-cn_image_0000002805985832.png)              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/W0DPqgxiScqTTfpupvTmFw/zh-cn_image_0000002834465515.png)              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/h-5am1YsSk2VScfncoLKrQ/zh-cn_image_0000002806145766.png)              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/JEUCyJ2ORfmWEFEH9TBZJA/zh-cn_image_0000002834385523.png)            
                      
          
          

@@ -11,11 +11,11 @@
 
 在某一个堆栈处右键，在弹出菜单中选择打开反汇编视图，可以查看该栈帧对应的汇编码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/CmaLOfoST5KLBkjyfWOdSA/zh-cn_image_0000002820681167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/XWNLlMBQQguI4vMjF9-J2w/zh-cn_image_0000002798591090.png)
  
 汇编视图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/wLMdL64RQUO511PPnumfAA/zh-cn_image_0000002792001204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/kPN_g4A-S6qjO1O14j8feA/zh-cn_image_0000002827190933.png)
  
  
 []()[]()
@@ -23,4 +23,4 @@
 
 汇编视图下，单步按钮默认以汇编指令级别进行单步调试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IoWK6m2MSfGU2YeUCfDiaw/zh-cn_image_0000002791841230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/9yu6PJnrQJqDFM4TlrxEtQ/zh-cn_image_0000002827030981.png)

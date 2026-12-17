@@ -47,7 +47,7 @@
 -        
 位于后台的UIAbility应用，启动组件需校验BACKGROUND权限ohos.permission.START_ABILITIES_FROM_BACKGROUND（该权限仅系统应用可申请）。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/it0YRJClSpG4yuK-Pitw0A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Cue6u98gRF2H9txGSXZyGA/note_3.0-zh-cn.png)         
          
           
 - 前后台应用的判断依据：若应用进程获焦或所属的UIAbility组件位于前台则判定为前台应用，否则为后台应用。
@@ -91,13 +91,13 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/zXr4o_8-QzyHawhoqQwKcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/o9YcTKVEQHOV2Y66tThI6w/note_3.0-zh-cn.png)       
        
 下图中的BACKGROUND权限是指ohos.permission.START_ABILITIES_FROM_BACKGROUND，CALL权限是指ohos.permission.ABILITY_BACKGROUND_COMMUNICATION。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/ZEeL5hVqSISzWNcnS4Q25g/zh-cn_image_0000002821836015.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/MExhtqeWQLWIB2KADckWsg/zh-cn_image_0000002805984488.png)
     
     
      []()[]()     
@@ -119,10 +119,10 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/G5CaFy0iSTC62AoBLwHXZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/50jMCn-pRn-Kn-8SojZlLA/note_3.0-zh-cn.png)       
        
 下图中的BACKGROUND权限是指ohos.permission.START_ABILITIES_FROM_BACKGROUND，DATASYNC权限是指ohos.permission.DISTRIBUTED_DATASYNC。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/82LyFYZCRDCLlEycs_9JSA/zh-cn_image_0000002821756015.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/yVQNr6xbQTmH_KK7x2NjLA/zh-cn_image_0000002834464175.png)

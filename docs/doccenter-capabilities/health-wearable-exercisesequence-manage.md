@@ -25,7 +25,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/y5VM9g_bQEKThPgHxbA8aA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/1PASlBeWS9OLhGnlrdBbYQ/note_3.0-zh-cn.png)       
        
 当前ExerciseSequenceReadRequest里的时间参数暂不生效，仅支持返回手表侧最新一条数据。
       
@@ -115,7 +115,7 @@ try {
        
 ```typescript
 try {
-  await healthStore.saveData(runningSequence);
+  await healthStore.saveData(runningSequences);
   hilog.info(0x0000, 'testTag', 'Succeeded in saving data.');
 } catch (err) {
   hilog.error(0x0000, 'testTag', `Failed to save data. Code: ${err.code}, message: ${err.message}`);

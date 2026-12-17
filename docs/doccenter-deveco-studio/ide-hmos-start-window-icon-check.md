@@ -4,9 +4,9 @@
 # @performance/start-window-icon-check
  
 
-启动页图标分辨率建议不超过256 * 256，[冷启动响应时延场景](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#section5953164714132)下，建议优先修改。
+启动页图标分辨率建议不超过256 * 256，[冷启动响应时延场景](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#缩短应用进程创建和初始化阶段耗时)下，建议优先修改。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/92VsZLmcR9W40SJuohk3mw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/_55AficcSdyO99hm27sLKg/note_3.0-zh-cn.png) 
 
 
 - 在检查整个工程时，该规则才生效。

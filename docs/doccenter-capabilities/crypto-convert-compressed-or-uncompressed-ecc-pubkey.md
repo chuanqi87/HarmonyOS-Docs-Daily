@@ -16,23 +16,13 @@ ECC的算法规格请查看[非对称密钥生成和转换规格：ECC](https://
 #### 指定非压缩公钥数据转换为压缩公钥数据
      
       
--        
-将Uint8Array类型的ECC非压缩公钥数据封装成[DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#datablob)对象。
-       
-公钥和私钥可只传入其中一个。此处示例传入非压缩公钥。
+- 将Uint8Array类型的ECC非压缩公钥数据封装成[DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#datablob)对象。此处示例传入非压缩公钥。
       
+- 调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)，指定字符串参数'ECC_BrainPoolP256r1'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
       
--        
-调用[cryptoFramework.createAsyKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)，指定字符串参数'ECC_BrainPoolP256r1'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
+- 调用[AsyKeyGenerator.convertKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-3)，传入封装后的DataBlob对象，生成非对称密钥对象（KeyPair）。
       
-      
--        
-调用[AsyKeyGenerator.convertKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-3)，传入封装后的DataBlob对象，生成非对称密钥对象（KeyPair）。
-      
-      
--        
-调用[PubKey.getEncodedDer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencodedder12)，设置参数为'X509|COMPRESSED'，获取压缩公钥数据的字节流。
-      
+- 调用[PubKey.getEncodedDer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencodedder12)，设置参数为'X509|COMPRESSED'，获取压缩公钥数据的字节流。
      
      
 ```TypeScript
@@ -54,6 +44,7 @@ async function eccPubUncompressedToCompressed() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`eccPubUncompressedToCompressed failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```

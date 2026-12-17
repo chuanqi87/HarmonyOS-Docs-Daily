@@ -15,7 +15,7 @@
 
 模型推理的主要开发流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/6whiXfj5SIyi1mzn-7W5sw/zh-cn_image_0000002793038358.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/QJuoOop7T0CqSd8zluSpsQ/zh-cn_image_0000002805986786.png)
  
   
 []()[]()

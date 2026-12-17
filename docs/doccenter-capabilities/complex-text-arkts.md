@@ -102,7 +102,7 @@ paragraph.paint(canvas, 10, 0);
      []()[]()     
 #### [h2]效果展示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ze2mCGRiS5aj5vzSv3wUhQ/zh-cn_image_0000002821757671.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/3qxmCcGEQPSXtJc9C4OodQ/zh-cn_image_0000002806146088.png)
     
     
      []()[]()     
@@ -201,33 +201,33 @@ paragraph.paint(canvas, 10, 0);
                
           | 段落样式设置（断词策略、文本对齐方式、最大行数限制）          | 效果示意        
                       
-          | 文本对齐方式为text.TextAlign.LEFT，最大行数为3，断词策略为text.WordBreak.BREAK_WORD。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/O5GCCLxgTQq-Hzq4sEjI1A/zh-cn_image_0000002793037734.png)        
+          | 文本对齐方式为text.TextAlign.LEFT，最大行数为3，断词策略为text.WordBreak.BREAK_WORD。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9xKL2s__Rp2txz-0yDbgcQ/zh-cn_image_0000002834385847.png)        
         
-          | 文本对齐方式为text.TextAlign.RIGHT，最大行数为3，断词策略为text.WordBreak.BREAK_WORD。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/jQfDh9CeQVG8opLozjEc1w/zh-cn_image_0000002792877764.png)        
+          | 文本对齐方式为text.TextAlign.RIGHT，最大行数为3，断词策略为text.WordBreak.BREAK_WORD。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/X4FnI1lyT6GlRiAZvonU5g/zh-cn_image_0000002805986158.png)        
         
-          | 文本对齐方式为text.TextAlign.JUSTIFY，最大行数为10，断词策略为text.WordBreak.BREAK_WORD。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/kLpYbY4xQj68i6POrX8RYQ/zh-cn_image_0000002821837671.png)        
+          | 文本对齐方式为text.TextAlign.JUSTIFY，最大行数为10，断词策略为text.WordBreak.BREAK_WORD。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/JG48AS8AQFe5ibJjqSKCdQ/zh-cn_image_0000002834465841.png)        
         
-          | 文本对齐方式为text.TextAlign.LEFT，最大行数为3，断词策略为text.WordBreak.BREAK_ALL。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/OOj46-RaQy-duRb5jYYieg/zh-cn_image_0000002821757673.png)        
+          | 文本对齐方式为text.TextAlign.LEFT，最大行数为3，断词策略为text.WordBreak.BREAK_ALL。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/A-7QqFTJS7GqstpdCwvb_w/zh-cn_image_0000002806146090.png)        
         
-          | 文本对齐方式为text.TextAlign.LEFT，最大行数为10，断词策略为text.WordBreak.BREAK_ALL。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/u1dX1vKbR3mM6kc5uTAUMg/zh-cn_image_0000002793037736.png)        
+          | 文本对齐方式为text.TextAlign.LEFT，最大行数为10，断词策略为text.WordBreak.BREAK_ALL。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/FyaSBBofSW2LetzthDehdQ/zh-cn_image_0000002834385849.png)        
         
           |           
 文本对齐方式为text.TextAlign.LEFT，最大行数为10，断词策略为text.WordBreak.BREAK_HYPHEN，
           
 不设置语言偏好。段落无连字符“-”断词效果。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/TyBYaN7uRwm5Hop92J4BdA/zh-cn_image_0000002792877766.jpg)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/xPg21Zv8Q2Gb72K9ycPzbg/zh-cn_image_0000002805986160.jpg)        
         
           |           
 文本对齐方式为text.TextAlign.LEFT，最大行数为10，断词策略为text.WordBreak.BREAK_HYPHEN，
           
 语言偏好为en-gb（英式英语）。段落产生连字符“-”断词效果，并根据语言偏好呈现英式语言环境断词效果。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/nL3UTFGsQm6XaMtLDQyDZg/zh-cn_image_0000002821837673.jpg)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/zZ5GoEFrStO4X9OfReS61A/zh-cn_image_0000002834465843.jpg)        
         
           |           
 文本对齐方式为text.TextAlign.LEFT，最大行数为10，断词策略为text.WordBreak.BREAK_HYPHEN，
           
 语言偏好为en-us（美式英语）。段落产生连字符“-”断词效果，并根据语言偏好呈现美式语言环境断词效果。
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/gZZ2viL5QAWK5cY0VKmM5Q/zh-cn_image_0000002821757675.jpg)        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/xEgF4lhVSFeIvlJNtRu-qw/zh-cn_image_0000002806146092.jpg)        
              
      
     
@@ -646,9 +646,9 @@ struct Font08 {
                
           | 样式设置（装饰线样式、字体特征）          | 示意效果        
                       
-          | 不开启装饰线和字体特征          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/iBr-ibrvRSKLpVa5JfoQHw/zh-cn_image_0000002793037738.png)        
+          | 不开启装饰线和字体特征          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/XyOHplrpT6uJXmfDBioRkg/zh-cn_image_0000002834385851.png)        
         
-          | 开启装饰线和字体特征          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/PONkMoZGRt2PzfRvD_ky_Q/zh-cn_image_0000002792877768.png)        
+          | 开启装饰线和字体特征          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ETYGP0tBSb6a_aebwMEpEA/zh-cn_image_0000002805986162.png)        
              
      
     
@@ -827,9 +827,9 @@ struct Font08 {
                
           | 样式设置（可变字体、文本阴影、占位符）          | 示意效果        
                       
-          | 不开启可变字体和文本阴影，不使用占位符          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/xypxoxtvT4KUBV6Vo69GxA/zh-cn_image_0000002821837675.png)        
+          | 不开启可变字体和文本阴影，不使用占位符          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Lw8c4VXoSU-_1y78wXvGTg/zh-cn_image_0000002834465845.png)        
         
-          | 开启可变字体和文本阴影，使用占位符          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/qLuSqgZURF2sKqR-SBToBA/zh-cn_image_0000002821757677.png)        
+          | 开启可变字体和文本阴影，使用占位符          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/d9sDwQEqSMi68eMeMpnWzA/zh-cn_image_0000002806146094.png)        
              
      
     
@@ -973,13 +973,13 @@ struct Font08 {
                
           | 样式设置（垂直对齐）          | 示意效果（黑框仅为展示文本绘制区域，实际不绘制）        
                       
-          | 基线对齐（默认）          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6xaKxORDSQOgBl1sHC3zDA/zh-cn_image_0000002793037740.jpg)        
+          | 基线对齐（默认）          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/TKoLty8vRUiYWTzKmUG6cw/zh-cn_image_0000002834385853.jpg)        
         
-          | 顶部对齐          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/x6OPVedeRi65Spdq-pJsVQ/zh-cn_image_0000002792877770.jpg)        
+          | 顶部对齐          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/THjAAfqfQ1S8CbMcQdJhSg/zh-cn_image_0000002805986164.jpg)        
         
-          | 居中对齐          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/kJ7CsZ0fRPuxt_FuCNwb0Q/zh-cn_image_0000002821837677.jpg)        
+          | 居中对齐          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/fOI-ijiXQPWJANVqvqEDaA/zh-cn_image_0000002834465847.jpg)        
         
-          | 底部对齐          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/zPOYDWiyQDGrkAq-MvkcSg/zh-cn_image_0000002821757679.jpg)        
+          | 底部对齐          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/C-VGRgPmQguvHjGuKqGGzw/zh-cn_image_0000002806146096.jpg)        
              
      
     
@@ -1133,9 +1133,9 @@ struct Font08 {
                
           | 样式设置（上下标）          | 示意效果        
                       
-          | 上标文本          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/4-oQBYHvRdaIRGM2vCWKfg/zh-cn_image_0000002793037742.jpg)        
+          | 上标文本          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/VG6LtrrKR8-pNcnZmxyUbw/zh-cn_image_0000002834385855.jpg)        
         
-          | 下标文本          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/RnHFhEOUTWiDJao01xl94g/zh-cn_image_0000002792877772.jpg)        
+          | 下标文本          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Ey8Pvwf1TOWWJIpPe3lRsw/zh-cn_image_0000002805986166.jpg)        
              
      
     
@@ -1275,9 +1275,9 @@ struct Font08 {
                
           | 高对比度设置          | 示意效果        
                       
-          | 不开启高对比度          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/OV8hJmItQFKnTSOGr6v0eQ/zh-cn_image_0000002821837679.png)        
+          | 不开启高对比度          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/G87xtH24QOWoLqqvv-QOiQ/zh-cn_image_0000002834465849.png)        
         
-          | 开启高对比度          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/DqxYtZ-CQVuqNGW48WFRbA/zh-cn_image_0000002821757681.png)        
+          | 开启高对比度          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/6x4MKFK8R_u25eBMIzbT9A/zh-cn_image_0000002806146098.png)        
              
      
     
@@ -1419,9 +1419,9 @@ struct Font08 {
                
           | 行高上限值          | 行高下限值          | 示意效果（黑框仅为展示文本绘制区域，实际不绘制）        
                       
-          | 65          | 65          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/4vlbc2XRSWOraVDEYWtsjg/zh-cn_image_0000002793037744.png)        
+          | 65          | 65          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/zUsD1atcTOWkw_nS--AbJg/zh-cn_image_0000002834385857.png)        
         
-          | 200          | 200          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/XG_H-iUKQs-VyfBS2kf67g/zh-cn_image_0000002792877774.png)        
+          | 200          | 200          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/jiqKGOtXSrihXBhY8Pt4kw/zh-cn_image_0000002805986168.png)        
              
      
     
@@ -1565,9 +1565,9 @@ struct Font08 {
                
           | 行高缩放样式          | 示意效果（黑框仅为展示文本绘制区域，实际不绘制）        
                       
-          | FontSize          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/HPC7T6MXT6eXVcft0lOqcQ/zh-cn_image_0000002821837681.png)        
+          | FontSize          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/IhJ2C4U4RzCn3EjI-JXrrg/zh-cn_image_0000002834465851.png)        
         
-          | FontHeight          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/3LWJVcz5QBaMUYklYMsJHg/zh-cn_image_0000002821757683.png)        
+          | FontHeight          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/TQDwqg_QRSG2CqDebiOaKQ/zh-cn_image_0000002806146100.png)        
              
      
     
@@ -1709,9 +1709,9 @@ struct Font08 {
                
           | 上升部下降部开关          | 示意效果（黑框仅为展示文本绘制区域，实际不绘制）        
                       
-          | DISABLE_ALL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/DvTEJ0zWRNqf_IAXmuT_UQ/zh-cn_image_0000002793037746.png)        
+          | DISABLE_ALL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/k18mxd58TDeQpBwAFku7OQ/zh-cn_image_0000002834385859.png)        
         
-          | ALL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/IuoLAdv5QxyMjUtoFR3gLg/zh-cn_image_0000002792877776.png)        
+          | ALL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/WYoxgXFcQ2O2gH-hoyuq8w/zh-cn_image_0000002805986170.png)        
              
      
     
@@ -1750,17 +1750,17 @@ let myParagraphStyle: text.ParagraphStyle = {
                
           | 省略号模式          | 示意效果        
                       
-          | 不开启省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/BzBmwlmhR0eiF98V5FwUQA/zh-cn_image_0000002821837683.png)        
+          | 不开启省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/BoOnYWBYRQ2Gcp3W8evPYg/zh-cn_image_0000002834465853.png)        
         
-          | 开启头部省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/i4CPDjPzSbSfm451yIEuNg/zh-cn_image_0000002821757685.png)        
+          | 开启头部省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/MdJaSnXsS1-mqL0EeIZOww/zh-cn_image_0000002806146102.png)        
         
-          | 开启中部省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/iuxnpjUMQruEjUWZROCjkw/zh-cn_image_0000002793037748.png)        
+          | 开启中部省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/dxY_y7-iSu6-bGFfEPbzmg/zh-cn_image_0000002834385861.png)        
         
-          | 开启尾部省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/HSSj4aPtSlmRJoD3do6Zsg/zh-cn_image_0000002792877778.png)        
+          | 开启尾部省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/3FmWgLRfSfuzhBIKCEGvMw/zh-cn_image_0000002805986172.png)        
         
-          | 开启多行头部省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/EeVTmZ-BTlaMRk2iZshrLA/zh-cn_image_0000002821837685.png)        
+          | 开启多行头部省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/D9vxKnUYRJyijBF2ujtpaw/zh-cn_image_0000002834465855.png)        
         
-          | 开启多行中部省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/IaBg7WNjSdKqOhCoqe00ng/zh-cn_image_0000002821757687.png)        
+          | 开启多行中部省略号          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/HJXFLlBNQjOunQyME8AEAQ/zh-cn_image_0000002806146104.png)        
              
      
     
@@ -1785,11 +1785,11 @@ let myParagraphStyle: text.ParagraphStyle = {
                
           | 断行策略          | 示意效果        
                       
-          | GREEDY          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/xw76q8eUQsyI_es676n6hw/zh-cn_image_0000002793037750.png)        
+          | GREEDY          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/lxPeWcrZR3idaUhVWDrnFQ/zh-cn_image_0000002834385863.png)        
         
-          | BALANCED          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/pd1CzJY_S-KjLURVJDOL-w/zh-cn_image_0000002792877780.png)        
+          | BALANCED          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/kP10b20QTH2YuMQxkcD2wQ/zh-cn_image_0000002805986174.png)        
         
-          | HIGH_QUALITY          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gkD_8EC5Q1afnO6piNmGjA/zh-cn_image_0000002821837687.png)        
+          | HIGH_QUALITY          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/udkd-kgUQAGCt1TUwFy9uA/zh-cn_image_0000002834465857.png)        
              
      
     
@@ -1813,6 +1813,6 @@ let myParagraphStyle: text.ParagraphStyle = {
                
           | 标点压缩设置          | 示意效果        
                       
-          | 未开启标点压缩          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/PDgrYMnlQxuBis_XITLDFg/zh-cn_image_0000002821757689.png)        
+          | 未开启标点压缩          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/iexnF9tvQlGvMh3PiMyXOA/zh-cn_image_0000002806146106.png)        
         
-          | 开启标点压缩          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/IbVGF2o1RVCUYLCuu7WidA/zh-cn_image_0000002793037752.png)
+          | 开启标点压缩          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/lq8gX7nyRq6UOz-DmG3KaQ/zh-cn_image_0000002834385865.png)

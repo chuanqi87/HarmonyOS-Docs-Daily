@@ -6,14 +6,13 @@
 
 APM作为应用性能管理平台，可线上监控应用质量。系统提供采集质量数据的能力，开发者可以收集这类数据构建APM平台。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/lBX-oOnbT0yIxJDvpbKIzw/zh-cn_image_0000002404125277.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/_gME2viRR5mpLMU9rrXngg/zh-cn_image_0000002807782942.png)
  
-本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
- 
+本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent(应用事件打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
+  
 []()[]()
 #### HiAppEvent系统事件订阅能力
 
- 
 当前HiAppEvent支持的各种系统事件介绍、检测原理、事件参数对象params包含的字段说明，具体请查阅各种系统事件的介绍。
  
 [崩溃事件介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events)
@@ -40,56 +39,56 @@ APM作为应用性能管理平台，可线上监控应用质量。系统提供�
  
 [音频卡顿事件介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-audio-jank-event)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/UlR7EBmiQiq2f6_fxVB7pg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Uyawa_1AQJKoxSdWk_3IwA/note_3.0-zh-cn.png) 
+ 
 external_log返回的路径是沙箱目录，非真实物理路径，应用有权限访问自己的沙箱目录，参考[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-sandbox-directory)。external_log日志空间受限，应用处理完日志文件后请及时删除。
- 
+  
 
  
+  
 []()[]()
 #### [h2]系统事件订阅机制
 
- 
 应用调用HiAppEvent接口订阅系统事件，并生成一个共享目录。当应用进程发生故障，DFX系统抓取相关信息生成事件和日志，分享到应用共享目录。HiAppEvent监听到有事件发生回调给应用。
  
 原理如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/e8L3ymx6Smah81iAe4iQgA/zh-cn_image_0000002382129722.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Jv2ccTFISH67E688-1GsVg/zh-cn_image_0000002835662943.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/DmdWaB7vR_yJ-QhgzEad4Q/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/vsk61hTuQqejGUt5yvwW_g/note_3.0-zh-cn.png) 
+ 
 发生崩溃、卡死和地址越界故障时，应用会退出，所以需要在应用下次启动时才能获取到相应系统事件。
- 
+  
 
  
+  
 []()[]()
 #### HiAppEvent系统事件订阅方法
 
- 
+  
 []()[]()
 #### [h2]订阅接口使用方法
 
- 
 HiAppEvent提供addWatcher()接口可以订阅系统事件，支持三种订阅方式。
  
 方式一：设置回调条件triggerCondition，实现onTrigger()回调，满足回调条件自动触发回调。
  
 方式二：未设置回调条件参数，使用事件订阅返回的holder对象主动获取系统事件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/oQ9z2TMNTw-lG_ygMnU2VQ/note_3.0-zh-cn.png) 
-
-主动获取系统事件，由于系统事件可能未生成或者日志信息未抓取完成，可能查询为空，可以尝试多次调用查询接口。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ZL-Wsi9KRji9Y4YlNeh_2g/note_3.0-zh-cn.png) 
  
+主动获取系统事件，由于系统事件可能未生成或者日志信息未抓取完成，可能查询为空，可以尝试多次调用查询接口。
+  
 
  
 方式三：实现onReceive()回调，监听到订阅的事件生成后实时回调。
  
 ArkTS接口参考[hiAppEvent.addWatcher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent#hiappeventaddwatcher)，C/C++接口参考[OH_HiAppEvent_AddWatcher()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-hiappevent-h#oh_hiappevent_addwatcher)。
  
+  
 []()[]()
 #### [h2]参数扩展接口使用方法
 
- 
 HiAppEvent提供setEventParam()接口可以在系统事件中添加自定义参数，当前支持在崩溃和卡死事件中增加自定义参数。ArkTS接口参考[hiAppEvent.setEventParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent#hiappeventseteventparam12)。
  
 使用接口完成参数键值对赋值。以在订阅崩溃事件中添加自定义参数为例，ArkTS接口示例代码如下：
@@ -101,9 +100,9 @@ import { BusinessError } from '@kit.BasicServicesKit';
 let params: Record<string, hiAppEvent.ParamType> = {
   "test_data": 100,
 };
-/* 添加崩溃事件的自定义参数 */
-// domain.OS表示操作系统级事件
-// event.APP_CRASH指定订阅崩溃事件类型
+/* Add custom parameters for crash events */
+// domain.OS represents operating system level events
+// event.APP_CRASH specifies the type of subscription crash event
 hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRASH).then(() => {
   hilog.info(0x0000, 'testTag', `HiAppEvent success to set event param`);
 }).catch((err: BusinessError) => {
@@ -111,23 +110,34 @@ hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRAS
 });
 ```
  
+  
 []()[]()
 #### HiAppEvent系统事件订阅方案设计
 
- 
 以崩溃采集为例，可参考如下设计：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/X-B_5A22TkSCdc_bU6McMw/zh-cn_image_0000002404045473.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/PWYBD5xXQwGpPjhdukut3g/zh-cn_image_0000002835942945.png)
  
 
-- APM代码早于业务代码。
+- 
+APM代码早于业务代码。
+  
 
-- 应用启动阶段注册ErrorManager()，可以捕获JS异常，发生JsError崩溃时进程不会退出。参考[如何使用ErrorManager捕获异常](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs-V5/faqs-arkts-81-V5)。
+- 
+应用启动阶段注册ErrorManager()，可以捕获JS异常，发生JsError崩溃时进程不会退出。参考[错误管理开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/errormanager-guidelines)。
+  
 
-- 在ErrorManager回调中执行takeNext()接口获取JsError崩溃事件。
+- 
+在ErrorManager回调中执行takeNext()接口获取JsError崩溃事件。
+  
 
-- 应用发生CPP Crash异常退出，下次启动获取NativeCrash崩溃事件。
+- 
+应用发生CPP Crash异常退出，下次启动获取NativeCrash崩溃事件。
+  
 
-- 获取的崩溃信息可以持久化存储，上传后再删除，避免上传失败导致数据丢失。
+- 
+获取的崩溃信息可以持久化存储，上传后再删除，避免上传失败导致数据丢失。
+  
 
-- 日志管理，external_log日志处理后（比如上传后）及时清理。
+- 
+日志管理，external_log日志处理后（比如上传后）及时清理。

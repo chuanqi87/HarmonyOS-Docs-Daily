@@ -134,7 +134,7 @@ C API新增支持设置子进程配置信息对象的uid是否隔离。（[API�
 
  
 
-- 新增ListItem划出菜单管理器，支持展开和收起指定ListItem的划出菜单。（[ArkTS API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-listitem#listitemswipeactionmanager21)、[C API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-type-h#oh_arkui_listitemswipeaction_expand)）
+- 新增ListItem划出菜单管理器，支持展开和收起指定ListItem的划出菜单。（[ArkTS API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-listitem#listitemswipeactionmanager21)、[C API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-list-item-h#oh_arkui_listitemswipeaction_expand)）
 
 - 滚动组件通用接口增强生命周期回调事件，新增：
 

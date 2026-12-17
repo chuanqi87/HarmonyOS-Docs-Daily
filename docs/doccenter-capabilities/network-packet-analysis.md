@@ -9,7 +9,7 @@
 
 网络报文分析是HarmonyOS提供的一种开发者调试能力，开发者可以在Windows PC安装Wireshark工具，对设备的网络报文进行分析。在移动应用开发过程中，网络通信调试是常见需求。网络报文分析功能提供了一种即插即用的解决措施，开发者只需将Phone或Tablet通过USB连接到PC，即可在PC端捕获设备上的网络报文。常用于应用网络请求调试（HTTP/HTTPS/WebSocket等）、网络协议分析（TCP/UDP等）、网络性能问题排查。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/iSgW-uvQROaIqlH-KERivA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/PA-ZCaYBRwu6zjzs9pmgTQ/note_3.0-zh-cn.png) 
  
 网络报文分析功能从API版本26.0.0开始支持。
   
@@ -109,7 +109,7 @@ USB连接后系统自动识别设备并创建以太网卡，无需手动安装�
 - 在设备的USB连接弹窗中，选择合适的连接模式（建议选择"仅充电"）。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/ipjsBsYeRn2D5QBM0sHtLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/5pUbc6-PQWWhTOlOlM5Yjg/note_3.0-zh-cn.png) 
  
 如果开发者选项中的"网络报文分析"开关显示为灰色（不可用状态），请检查USB连接是否正常。
   
@@ -125,9 +125,9 @@ USB连接后系统自动识别设备并创建以太网卡，无需手动安装�
 - 开启后胶囊实况窗会提示"报文分析运行中"，设备网络报文会被抓取到Windows PC Wireshark。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/_rYlLrC4TA-NyCFlimpvMQ/zh-cn_image_0000002793037432.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/RznPdL15TaWRjCgfRwqSKg/zh-cn_image_0000002834385531.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Sm4VWAVGQOWugkR18GRfPw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/73IO0i4eSVqr_jCZDI34-w/note_3.0-zh-cn.png) 
  
 1、USB调试过程中开启网络报文分析功能，USB调试功能将自动关闭。
  
@@ -151,9 +151,9 @@ USB连接后系统自动识别设备并创建以太网卡，无需手动安装�
 - 记录该以太网卡的名称。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/2jzMlULCSbq6f7LWeRK55w/zh-cn_image_0000002792877462.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/iuyDgKU1Tgq_JIP8kXSaSQ/zh-cn_image_0000002805985842.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/5oXvbeUHSm2q7tXI1dlCDA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/nPeAXaTyTv69W5SWb7Rmug/note_3.0-zh-cn.png) 
  
 如果看不到新增的以太网卡，请检查：
  
@@ -171,7 +171,7 @@ USB连接后系统自动识别设备并创建以太网卡，无需手动安装�
 - 报文数据会显示在抓包窗口中。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/WbWRFIvVToqUXaCddFUH0w/zh-cn_image_0000002821837369.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/dtQZSXSTRLiPE36V_spR1w/zh-cn_image_0000002834465525.png)
  
  步骤三：解读抓包结果
  
@@ -261,7 +261,7 @@ Wireshark通过颜色区分不同类型的报文：
 - 选择保存路径和文件名。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/djSt2BG3SOuIY4lSxYBTcg/zh-cn_image_0000002821757371.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/M_ki7kICSuiYBUHZ1KvL5Q/zh-cn_image_0000002806145776.png)
  
   
 []()[]()
@@ -275,7 +275,7 @@ Wireshark通过颜色区分不同类型的报文：
 - 点击开关，将其关闭。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/50Nwo4fJTX-hbtzHJ3IVlA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/H2dlGJ-eTyWDm4TSRQo7iQ/note_3.0-zh-cn.png) 
  
 关闭功能后再次打开，PC端Wireshark需要重新关闭抓包窗口后重新选择新增的以太网卡再次进行抓包。
   
@@ -327,7 +327,7 @@ Phone或Tablet设备的网络报文分析功能已开启，但Wireshark网卡列
 - 重启Wireshark并在Wireshark中点击刷新网卡列表按钮。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/heHj87ivQaGDiH60qd5Xeg/zh-cn_image_0000002793037434.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/SdgwqMu3R2ezZb-LS53uKQ/zh-cn_image_0000002834385533.png)
  
   
 []()[]()
@@ -353,7 +353,7 @@ Wireshark过滤器设置过于严格，例如限制特定IP、端口等。
 - 确认以太网卡是否在接收数据（查看Wireshark底部状态栏的包统计）。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/2HyXA1D9SjOv50uuxKTwOA/zh-cn_image_0000002792877464.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/YhGiW9bVSN2QVjkFTcKu4A/zh-cn_image_0000002805985844.png)
  
   
 []()[]()

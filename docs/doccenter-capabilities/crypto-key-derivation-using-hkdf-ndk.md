@@ -4,6 +4,8 @@
 # 使用HKDF进行密钥派生(C/C++)
    
     
+从API版本20开始，支持使用HKDF进行密钥派生。
+    
 对应算法规格请查看[密钥派生算法规格：HKDF](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-derivation-overview#hkdf算法)。
     
      []()[]()     
@@ -19,11 +21,11 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoKdfParams_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdfparams_create)，指定字符串参数'HKDF'，创建密钥派生参数对象。
+调用[OH_CryptoKdfParams_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdfparams_create)，指定字符串参数'HKDF'，创建密钥派生参数对象。
       
       
 -        
-调用[OH_CryptoKdfParams_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdfparams_setparam)，设置HKDF所需的参数。示例如下：
+调用[OH_CryptoKdfParams_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdfparams_setparam)，设置HKDF所需的参数。示例如下：
        
         
 - CRYPTO_KDF_KEY_DATABLOB：用于生成派生密钥的原始密钥材料。
@@ -35,11 +37,11 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
       
       
 -        
-调用[OH_CryptoKdf_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_create)，指定字符串参数'HKDF|SHA256|EXTRACT_AND_EXPAND'，创建密钥派生函数对象。
+调用[OH_CryptoKdf_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_create)，指定字符串参数'HKDF|SHA256|EXTRACT_AND_EXPAND'，创建密钥派生函数对象。
       
       
 -        
-调用[OH_CryptoKdf_Derive](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_derive)，指定目标密钥的字节长度，进行密钥派生。
+调用[OH_CryptoKdf_Derive()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-kdf-h#oh_cryptokdf_derive)，指定目标密钥的字节长度，进行密钥派生。
       
      
      
@@ -49,7 +51,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 #include <cstring>
 #include "file.h"
 
-static OH_Crypto_ErrCode setParams(OH_CryptoKdfParams **params)
+static OH_Crypto_ErrCode SetParams(OH_CryptoKdfParams **params)
 {
     const char *keyData = "012345678901234567890123456789";
     Crypto_DataBlob key = {
@@ -91,7 +93,7 @@ static OH_Crypto_ErrCode setParams(OH_CryptoKdfParams **params)
     return CRYPTO_SUCCESS;
 }
 
-OH_Crypto_ErrCode doTestHkdf()
+OH_Crypto_ErrCode DoTestHkdf()
 {
     // 创建HKDF参数对象。
     OH_CryptoKdfParams *params = nullptr;
@@ -100,7 +102,7 @@ OH_Crypto_ErrCode doTestHkdf()
         return ret;
     }
 
-    ret = setParams(&params);
+    ret = SetParams(&params);
     if (ret != CRYPTO_SUCCESS) {
         return ret;
     }

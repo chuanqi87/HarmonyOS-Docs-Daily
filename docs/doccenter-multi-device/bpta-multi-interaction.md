@@ -24,7 +24,7 @@
 支持多模态输入，可响应触屏点击事件；当连接外接鼠标时，支持鼠标左键点击事件；连接外接键盘时，可通过监听键盘事件（如空格键）实现快捷控制。
  
 
-- 电脑：单击屏幕、外接鼠标单击左键、触控板按下或点击左键、外接键盘按下空格键。
+- 电脑：单击屏幕、外接鼠标单击左键、触控板点击、外接键盘按下空格键。
 支持多模态输入，可响应触屏点击事件；当连接外接鼠标时，支持鼠标左键点击事件；连接外接触控板时，支持触控板点击事件；连接外接键盘时，可通过监听键盘事件（如空格键）实现快捷控制。
  
 
@@ -37,16 +37,16 @@
  
 
  
-多设备交互开发需针对触屏、鼠标、键盘、遥控器等不同输入设备进行交互适配，在保证功能一致性的基础上，遵循各设备的交互规范，实现自然流畅的应用体验。
+多设备交互开发需针对触控屏、鼠标、键盘、遥控器等不同输入设备进行交互适配，在保证功能一致性的基础上，遵循各设备的交互规范，实现自然流畅的应用体验。
  
  
 []()[]()
 #### 交互归一
 
-交互归一是一种面向多设备输入的响应框架，通过将不同输入设备的交互行为抽象为同一事件，来简化开发逻辑，例如：触屏点击、触控板点击、鼠标左键单击、遥控器OK键确认等统一抽象为点击事件；遥控器功能键、键盘快捷键抽象为按键事件。交互归一实现对多样化输入源的统一处理，确保组件在不同交互场景下具备一致的行为逻辑与用户体验。
+交互归一是一种面向多设备输入的响应框架，通过将不同输入设备的交互行为抽象为同一事件，来简化开发逻辑，例如：触控屏点击、触控板点击、鼠标左键单击、遥控器OK键确认等统一抽象为点击事件；遥控器功能键、键盘快捷键抽象为按键事件。交互归一实现对多样化输入源的统一处理，确保组件在不同交互场景下具备一致的行为逻辑与用户体验。
  
 图1 输入设备
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/w57w1GOmQd6C-9lELmWZHA/zh-cn_image_0000002499409917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Zzfj26rdRWaMf2zAHXy1EA/zh-cn_image_0000002835548303.png)
  
 交互归一并非将所有输入方式简单合并为单一事件或通过一个API处理，而是通过对不同设备的几十种底层交互事件进行语义抽象与归类，在保证交互差异可控的前提下，大幅减少事件类型数量。最终形成的是一组标准化的交互API集合，开发者仍需根据具体场景选择并适配相应的抽象事件，以实现跨设备的一致性与灵活性兼顾的交互体验。
  
@@ -66,7 +66,7 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
  
 图2 手写笔套件效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/5I4z-QTpSCa42V9e0GT6ZA/zh-cn_image_0000002821317037.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/eSs9AUjMRdGuwd5ALTfwpg/zh-cn_image_0000002807108580.gif)
  
 手写笔套件的示例代码如下所示：
  
@@ -92,7 +92,7 @@ if (canIUse('SystemCapability.Stylus.Handwrite')) {
  
 按键事件的示例代码如下所示，鼠标的按键事件通过[鼠标事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-mouse-key)处理：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/QRExThIGTL-k0uRA4I0WZQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/vVbNwEYBTIuGeiJb6opaTA/note_3.0-zh-cn.png) 
 
 鼠标左键的事件响应，推荐使用[onClick()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click#onclick12)点击事件，其他按键通过[鼠标事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-mouse-key)处理。
  
@@ -122,9 +122,9 @@ if (canIUse('SystemCapability.Stylus.Handwrite')) {
 下图为常见基础输入事件，在不同输入设备上的触发方式。
  
 []()[]()图3 输入设备基础输入事件触发方式一览表
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/9_z1oCF_TG6agbpELpcEkA/zh-cn_image_0000002545929217.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/zkBwp3OiToOdIAb818ggpg/zh-cn_image_0000002806948666.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/9DJivyw6SbGkt5_WQQMdLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/bVza0l1GRY-jtQ45JUe0Bw/note_3.0-zh-cn.png) 
 
 onKeyEvent事件默认是冒泡的，在onKeyEvent事件的回调函数中，若事件已被处理，建议开发者返回true，表示已消费该事件。这可以阻止事件继续冒泡，避免上层节点重复响应，从而防止按键事件被触发多次。
  
@@ -153,7 +153,7 @@ onKeyEvent事件默认是冒泡的，在onKeyEvent事件的回调函数中，若
 下图为常见手势事件在不同输入设备上的触发方式。
  
 []()[]()图4 输入设备手势事件触发方式一览表
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-s_ogA1VQ1KS63Nbnb3JGw/zh-cn_image_0000002518761840.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/AYwGk5WmTqOMxJUqhcavlQ/zh-cn_image_0000002806948660.png)
  
 如下是旋转手势的示例代码：
  
@@ -189,9 +189,9 @@ lg
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/cYqSJM7oQ3CfU7AdWGCQWw/zh-cn_image_0000002518308191.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/AVibgat-SFC3RLWycUEiQA/zh-cn_image_0000002835388323.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/cl8qTyjxQ9-oyvXblWn6cw/zh-cn_image_0000002485948322.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/dMhyCxq-RrW9GAk9rXGHZQ/zh-cn_image_0000002807108578.gif)
   
   
  
@@ -248,7 +248,7 @@ Grid() {
 
 - 走焦：触发走焦时，系统遍历组件树中可走焦的组件。当前焦点框架支持三种走焦算法：线性走焦，按照子节点在节点树中的挂载顺序进行焦点导航；投影走焦，适用于容器内子组件尺寸不一的场景，通过空间位置关系计算最佳焦点目标；此外，开发者还可通过 [tabIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-focus#tabindex9)和[nextFocus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-focus#nextfocus18)灵活自定义走焦逻辑，满足复杂交互需求。详情可参考[走焦规范](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-events-focus-event#走焦规范)和[走焦算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-events-focus-event#走焦算法)。
 图5 使用键盘走焦
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/kxUn3P5NQ_C-Lbs5nBBVZw/zh-cn_image_0000002728977626.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/rzWlZoY9QBaUCedJyy_fEg/zh-cn_image_0000002835388325.gif)
  
 
  
@@ -257,7 +257,7 @@ Grid() {
 
  
 图6 走焦样式指引案例
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/7IRd1holR9StzHoj1ei86Q/zh-cn_image_0000002499449901.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/hRgNmqllTPGjh2jERFlX6g/zh-cn_image_0000002835548299.png)
  
 更多焦点事件的能力和规范请参考[支持焦点处理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-events-focus-event)。
   
@@ -316,7 +316,7 @@ Optional<[FocusMovement](https://developer.huawei.com/consumer/cn/doc/doccenter-
 下图为不同输入设备上支持触发焦点事件的方式。
  
 图7 输入设备焦点事件触发方式一览表
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/0T7SxC77Q9CGNhDVIk5mgw/zh-cn_image_0000002545901089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Xkotohq5RHC81ksFMxKJhw/zh-cn_image_0000002807108582.png)
  
  
 []()[]()
@@ -387,7 +387,7 @@ Optional<[FocusMovement](https://developer.huawei.com/consumer/cn/doc/doccenter-
 下图为不同输入设备上触发拖拽事件的方式。
  
 图8 输入设备拖拽事件触发方式一览表
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/AruFEphrQRmEL9k9XfheMQ/zh-cn_image_0000002545813259.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/QZUBUaK7Q2yvd_ZqfpDIKQ/zh-cn_image_0000002835548305.png)
  
 如下是图片拖拽的示例代码：
  

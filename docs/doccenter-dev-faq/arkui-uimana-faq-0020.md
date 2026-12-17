@@ -4,9 +4,7 @@
 # ArkUI自定义弹窗交互与样式常见问题
  
 
-Q：利用this.getUIContext().getPromptAction().openCustomDialog打开自定义弹窗，并且给dialog设置宽高100%依旧无法全屏，问题效果预览：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/QaspJHyUT3Sq2wWpqQTY0g/zh-cn_image_0000002796198816.png)
+Q：利用this.getUIContext().getPromptAction().openCustomDialog打开自定义弹窗，并且给dialog设置宽高100%依旧无法全屏。
  
 A：解决方法如下：
  
@@ -141,15 +139,7 @@ struct Index {
  
 
  
-效果预览：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ytAJ1DA1QfOtLN1f7jqQfA/zh-cn_image_0000002824679057.png)
- 
-
- 
-Q：如何给自定义弹窗使用CustomBuilder，实现下图的功能，且确认取消按钮需要一个带有倒计时的功能，倒计时结束后才能点击。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/jW-CQm9XT8GK5WSCp49aEQ/zh-cn_image_0000002824679067.png)
+Q：如何给自定义弹窗使用CustomBuilder，且确认取消按钮需要一个带有倒计时的功能，倒计时结束后才能点击。
  
 A：实现弹窗按钮计时禁用效果步骤如下：
 
@@ -307,10 +297,6 @@ struct Index {
 }
 ```
  
-实现效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Ur8-3BxdTO-PQFFkwnR1Ww/zh-cn_image_0000002824559475.png)
- 
 Q：当弹窗内容高度不确定时，如何实现动态高度、最大高度限制以及滚动体验？
  
 A：实现方式如下：
@@ -442,15 +428,7 @@ struct customDialogScroll {
 }
 ```
  
-效果图：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Frjxi5qwRXe6PFi3fk_oJQ/zh-cn_image_0000002796039630.png)
- 
 Q：对于一个弹窗，如何使用非交互方式关闭，即支持使用代码关闭它，不是用户触摸屏幕操作关闭？
- 
-效果预览：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/8iZwmDM_Qk2euIUq9jnMIw/zh-cn_image_0000002796039634.png)
  
 A：在aboutToAppear生命周期中调用setInterval方法实现一个倒计时功能，在倒计时结束后调用[关闭弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box#close)的方法并清理interval任务。
  

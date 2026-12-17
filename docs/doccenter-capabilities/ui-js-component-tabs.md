@@ -51,7 +51,7 @@ tabs是一种常见的界面导航结构。通过页签容器，用户可以快�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/kqMynAM4Th-08DXbvsYNlA/zh-cn_image_0000002821836919.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Idu7WuKNQIy5fawqKKSJQg/zh-cn_image_0000002805985388.gif)
     
     
      []()[]()     
@@ -107,7 +107,7 @@ tabs是一种常见的界面导航结构。通过页签容器，用户可以快�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/s44LvRtrSDaJNVPqY7uCMw/zh-cn_image_0000002821756921.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/orrYT0GGTF2Np0EsosjMjQ/zh-cn_image_0000002834465075.gif)
     
     
      []()[]()     
@@ -147,9 +147,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/dYcDBKvuSjWd7ojcA6z6BA/zh-cn_image_0000002793036984.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/bp1nmiEvRf2bUjkq0Q_YBQ/zh-cn_image_0000002806145326.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/q2qMxmdXRQyMqvkwV-ff_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/RGNONXECS0u-0Li0f2EYNw/note_3.0-zh-cn.png)       
        
 tabs子组件仅支持一个[<tab-bar>](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-container-tab-bar)和一个[<tab-content>](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-container-tab-content)。
       
@@ -269,4 +269,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/muuUnWoMSMmtNElnqC_wbQ/zh-cn_image_0000002792877014.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/HhNldVgZSaKttGBMd2mJKA/zh-cn_image_0000002834385083.gif)

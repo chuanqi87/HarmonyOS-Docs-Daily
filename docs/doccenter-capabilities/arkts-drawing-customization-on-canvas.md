@@ -42,7 +42,7 @@ struct CanvasExample1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/iKinKaTGSaCx_skIaZ2NGA/zh-cn_image_0000002793036900.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/IeuLKL4CRt6PN7FfnJ_7Gg/zh-cn_image_0000002806145242.jpg)
      
       
 -        
@@ -89,9 +89,9 @@ struct CanvasExample2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/86rjeKu3Qn6sdHAwqcVQgg/zh-cn_image_0000002793036900.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/N0jdCJo-QR-RgHesinNpOQ/zh-cn_image_0000002806145242.jpg)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/r2bz0TnFS7mxhk_kYJy6zw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/YRIVozT9TNGikU5WNxZm3A/note_3.0-zh-cn.png)       
        
 在画布组件中，通过CanvasRenderingContext2D对象和OffscreenCanvasRenderingContext2D对象在Canvas组件上进行绘制时调用的接口相同，另外，接口参数如无特别说明，单位均为vp。
       
@@ -122,7 +122,7 @@ Canvas(this.context)
   })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/59g-QztSSOKu5z0tYVn-tw/zh-cn_image_0000002792876930.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/-cEDC8dKQ_6AH1CR0vsRvA/zh-cn_image_0000002834384999.jpg)
     
     
      []()[]()     
@@ -147,7 +147,7 @@ Canvas(this.context)
   })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/0yrWwEcxRU63HaNBerhkbw/zh-cn_image_0000002821836833.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/SsVtThasS5uZw6gzk2qr9w/zh-cn_image_0000002805985306.jpg)
      
       
 - 先单独定义path2D对象构造理想的路径，再通过调用CanvasRenderingContext2D对象和OffscreenCanvasRenderingContext2D对象的[stroke](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#stroke-1)接口或者[fill](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#fill-1)接口进行绘制，具体使用可以参考[Path2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-path2d)对象。
@@ -165,7 +165,7 @@ Canvas(this.context2)
   })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/PldgwHC6RAqlXSsh0VIagQ/zh-cn_image_0000002821756839.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/M2-d2JfATQqBCrRbKKh99g/zh-cn_image_0000002834464993.jpg)
     
     
      []()[]()     
@@ -202,7 +202,7 @@ Canvas(this.context)
   })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/-z7WMlzHSqGumyvzQV-ixg/zh-cn_image_0000002793036902.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Y06YjJ16RPy_4gRuzY8HWg/zh-cn_image_0000002806145244.jpg)
      
       
 -        
@@ -229,7 +229,7 @@ Canvas(this.context)
   })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/s6Affm0NTqueqlcR8rYD8w/zh-cn_image_0000002792876932.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/QbuH_Gu0SKO2YY7sqK9oiw/zh-cn_image_0000002834385001.jpg)
      
       
 -        
@@ -277,7 +277,7 @@ struct CanvasComponentTextBorder {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/BP14fkkDQA6PRRPaR9Cx5g/zh-cn_image_0000002821836835.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/9YoL4IaIRwyijd0wGg4O9w/zh-cn_image_0000002805985308.png)
      
       
 -        
@@ -317,7 +317,7 @@ struct CustomFont {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/N1LIDQUoRo-qmm2sVVxfAQ/zh-cn_image_0000002821756841.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/IoEKVYHmRqCQGFjgxpvZ0Q/zh-cn_image_0000002834464995.jpeg)
      
       
 -        
@@ -362,7 +362,7 @@ struct CanvasComponentDrawingPictureAndImagePixel {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/RKy9YLUeTuCKq9iN4_xJNQ/zh-cn_image_0000002793036904.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Yzl5F9VcTZaOeJN23-0nBA/zh-cn_image_0000002806145246.png)
      
       
 -        
@@ -390,7 +390,7 @@ Canvas(this.context)
   })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/vp6fNVxEQeGwS0irrdqatQ/zh-cn_image_0000002792876934.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/kS_GifiVR4elWC4vZoJ3uQ/zh-cn_image_0000002834385003.jpg)
     
     
      []()[]()     
@@ -432,7 +432,7 @@ struct CanvasContentUpdate {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/DOEyobI-QUC2DVSTrcubJA/zh-cn_image_0000002821836837.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/8qitUOaTRxG-R4zHgbLINg/zh-cn_image_0000002805985310.gif)
     
     
      []()[]()     
@@ -509,7 +509,7 @@ struct CanvasContentSetOnVisibleAreaApproximateChange {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/0SbC8n6QR6a2Jn9rNhPZCg/zh-cn_image_0000002821756843.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/AbRILsmHTzutzLvQoXcs8w/zh-cn_image_0000002834464997.gif)
      
       
 - 从API version 17开始，使用[onVisibleAreaApproximateChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-visible-area-change-event#onvisibleareaapproximatechange17)接口监听Canvas组件可见性。
@@ -577,7 +577,7 @@ struct CanvasContentOnVisibleAreaApproximateChange {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/vdKjIVzVSRCGWrPBBbhhjQ/zh-cn_image_0000002793036906.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/SLAoqlXMRSSmTd1gnNH-4g/zh-cn_image_0000002806145248.gif)
     
     
      []()[]()     
@@ -615,7 +615,7 @@ struct ClearRect {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/u-8_4oxKRbG4cM9OdFVuGA/zh-cn_image_0000002792876936.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/IIw6r30XQn-fbjvFOHjYSg/zh-cn_image_0000002834385005.jpg)
      
       
 - 绘制不规则图形。
@@ -657,7 +657,7 @@ struct Path2d {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/4RfIGX3ARDmke8NrIiufSQ/zh-cn_image_0000002821836839.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/OVoYRO7rSzmS60d2geD-_g/zh-cn_image_0000002805985312.jpg)
      
       
 -        
@@ -854,7 +854,7 @@ export interface Position {
 };
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/aNhVW4YwTUaqX1PwopmW0g/zh-cn_image_0000002821756845.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/jYCbA50LSse5WN5C8BBihg/zh-cn_image_0000002834464999.gif)
     
     
      []()[]()     

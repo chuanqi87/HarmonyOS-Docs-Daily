@@ -13,7 +13,7 @@
 -        
 在使用Wear Engine服务前，请导入WearEngine与相关模块。
        
-```typescript
+```TypeScript
 import { wearEngine } from '@kit.WearEngine';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -22,22 +22,25 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 构造当服务连接断开时执行的回调函数。
        
-```typescript
+```TypeScript
 let callback = () => {
   console.info(`The service destruction event`);
 };
+// ...
 ```
       
       
 -        
 调用[wearEngine](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api)中的[on](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#wearengineon)方法，订阅监听应用与Wear Engine服务的断联事件。
        
-```typescript
+```TypeScript
 try {
   wearEngine.on('serviceDie', callback);
+  // ...
   console.info(`Succeeded in subscribing the service destruction event.`);
 } catch (error) {
   const err: BusinessError = error as BusinessError;
+  // ...
   console.error(`Failed to subscribe the service destruction event. Code is ${err.code}, message is ${err.message}`);
 };
 ```
@@ -46,12 +49,15 @@ try {
 -        
 调用[wearEngine](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api)中的[off](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#wearengineoff)方法，取消监听应用与Wear Engine服务的断联事件。需要传入订阅监听时的同一个回调函数对象。
        
-```typescript
+```TypeScript
+// ...
 try {
   wearEngine.off('serviceDie', callback);
+  // ...
   console.info(`Succeeded in unsubscribing the service destruction event.`);
 } catch (error) {
   const err: BusinessError = error as BusinessError;
+  // ...
   console.error(`Failed to unsubscribe the service destruction event. Code is ${err.code}, message is ${err.message}`);
 };
 ```
@@ -68,7 +74,7 @@ try {
 -        
 在使用Wear Engine服务前，请导入WearEngine与相关模块。
        
-```typescript
+```TypeScript
 import { wearEngine } from '@kit.WearEngine';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -77,10 +83,12 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 调用[wearEngine](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api)中的[destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#wearenginedestroy)方法，断开应用与Wear Engine服务的连接。
        
-```typescript
+```TypeScript
 wearEngine.destroy().then(() => {
+  // ...
   console.info(`Succeeded in destroying wear engine channel`);
 }).catch((error: BusinessError) => {
+  // ...
   console.error(`Failed to destroy wear engine channel. Code is ${error.code}, message is ${error.message}`);
 });
 ```

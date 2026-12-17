@@ -9,13 +9,13 @@
 
 开发者可以通过该接口完成结算账单离线表单文件的下载。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/VhdX1U2uTSONJXvd4JqOog/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/2nWkLm8yRCC8l1UUJ5OXFg/note_3.0-zh-cn.png) 
  
 
 - 
 获取结算账单API接口能力需要管理员先在“[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)”的“功能设置”中开启“结算单接口获取开关”，开启后次日开始生成前一日的账单。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/9rUwRGFhSqGyBxUNekv2hA/zh-cn_image_0000002821839849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/yqa0CR6ZSNCoVpfkvw60Mg/zh-cn_image_0000002834388295.png)
   
 
 - 

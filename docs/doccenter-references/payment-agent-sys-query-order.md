@@ -9,7 +9,7 @@
 
 开发者可以调用此接口来查询所有通过华为支付方式支付且已成功创建交易订单的订单详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/w_eVuA66Q2qH2Dkhf0ilPA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/COOYDoB6SoGelNXRIKceRQ/note_3.0-zh-cn.png) 
  
 resultCode返回“000000”表示查询支付订单成功，不代表支付订单成功，订单状态需根据orderStatus字段判断。
   
@@ -130,7 +130,7 @@ Response Body
  
  | sysTransOrderNo  | 否  | String  | 华为支付系统订单号。 
  
- | mercOrderNo  | 是  | String  | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最大长度46。 
+ | mercOrderNo  | 是  | String  | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最大长度为46。 
  
  | orderStatus  | 是  | String  | 
 订单状态。
@@ -172,9 +172,9 @@ CNY （默认，当前仅支持该币种单位）
  
  | promotionDetail  | 否  | List<[PromotionItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#promotionitem)>  | 营销信息，订单参与营销活动时才会返回。 
  
- | spMercNo  | 否  | String  | 平台类商户/服务商商户号。最大长度12。 
+ | spMercNo  | 否  | String  | 平台类商户/服务商商户号。最大长度为12。 
  
- | subMercNo  | 否  | String  | 平台子商户/特约商户商户号。最大长度12。 
+ | subMercNo  | 否  | String  | 平台子商户/特约商户商户号。最大长度为12。 
  
  | spAppId  | 否  | String  | 平台类商户/服务商关联的应用ID。 
  

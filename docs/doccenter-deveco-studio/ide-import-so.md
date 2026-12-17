@@ -94,7 +94,7 @@ cmake --build build_ohos
 - 构建目录结构如下。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/zcy1571vSfOuI-itqg7Hjg/zh-cn_image_0000002808886457.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/a0mzrvv7Rz2-L0iw4XMOBw/zh-cn_image_0000002821742721.png)
  
 
 
@@ -108,7 +108,7 @@ cmake --build build_ohos
 - 点击左侧导航栏的Project展开工程目录，将需要导入的so库文件复制到模块的libs目录下。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/T9GRtxZsTVe7Tb7cF2_k4A/zh-cn_image_0000002808886461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/6shi3_6MRGSBZAEZ_XrgWQ/zh-cn_image_0000002793022776.png)
  
 
 
@@ -116,7 +116,7 @@ cmake --build build_ohos
 - 点击File > Sync and Refresh Project进行工程同步。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/7naBl5s0SfyH7S5BGMybNQ/zh-cn_image_0000002808886465.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/4F3HZIgcTse6EmE_YAX5dw/zh-cn_image_0000002792862814.png)
  
 
 
@@ -124,7 +124,7 @@ cmake --build build_ohos
 - 在External Libraries上右键，点击Import Source Code of .so Library。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/lHxvwozBQ-6_aku98LCTYg/zh-cn_image_0000002808766375.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/hPxA0O8wST6TGqrOH8QTFg/zh-cn_image_0000002792862804.png)
  
 
 
@@ -132,7 +132,7 @@ cmake --build build_ohos
 - 点击.so Mapping File尾部的文件夹图标，打开文件资源管理器。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/uLD6x6w4TZGf5SoDNHENZw/zh-cn_image_0000002808766373.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/davrFIkgSTWVPRCvfT1-bw/zh-cn_image_0000002821822717.png)
  
 
 
@@ -140,7 +140,7 @@ cmake --build build_ohos
 - 选择CMake项目的配置描述文件codemodel-v2-xxxx.json（文件路径为构建目录路径/.cmake/api/v1/reply/codemodel-v2-xxxx.json），点击OK。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ZQxBGqLjSzOKW3LUd90-Hw/zh-cn_image_0000002779566790.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/gdWWWrdzRgC-wlbO_4SQWw/zh-cn_image_0000002821822719.png)
  
 
  
@@ -150,7 +150,7 @@ cmake --build build_ohos
 - 工具自动解析并展示匹配的so库，可选择单个或多个so库，也可在搜索栏输入关键字搜索，勾选后点击OK。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/sg6_cRfMTDGJPH2S9NJqkQ/zh-cn_image_0000002808886455.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/NxELzO_2SKekqD24C0c1fg/zh-cn_image_0000002821822711.png)
  
 
 
@@ -158,7 +158,7 @@ cmake --build build_ohos
 - 导入完成后，点击OK确认。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/-cagDHGtRweyNRYEl6sfvA/zh-cn_image_0000002808766383.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/xAsFGjnNSJaSg3E5jguOLQ/zh-cn_image_0000002821822721.png)
  
 
 
@@ -166,7 +166,7 @@ cmake --build build_ohos
 - 点击File > Sync and Refresh Project进行工程同步， 等待索引完成。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/SVl8Zs8zSxK8Yhjz0LiEnQ/zh-cn_image_0000002779566796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/gf5GvrDoTraZCEyMRVM5AQ/zh-cn_image_0000002821742709.png)
  
 
 
@@ -180,7 +180,7 @@ cmake --build build_ohos
 - 点击左侧导航栏的Project展开工程目录，在External Libraries上右键，点击Remove SO。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/CvHiknSTR_e3a-o3VqNrhQ/zh-cn_image_0000002808766377.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ErlJhbncT-y90x_wMe5p_w/zh-cn_image_0000002793022768.png)
  
 
 
@@ -188,7 +188,7 @@ cmake --build build_ohos
 - 在弹出的对话框中，列表仅展示已成功导入的so库，可直接勾选或通过搜索框过滤，选中需移除的so库，点击OK。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/oetVaATTRIOVAomldOVxGg/zh-cn_image_0000002779406822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/VgtltVggQtG0vwB5VUrKXA/zh-cn_image_0000002793022780.png)
  
 
 
@@ -196,7 +196,7 @@ cmake --build build_ohos
 - 移除操作完成后，点击OK确认。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/xZd6EcjYQsGzk3o0sK-nOg/zh-cn_image_0000002779406812.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/14dyBcquR6KC1wPJsijKsQ/zh-cn_image_0000002793022774.png)
  
 
 
@@ -206,4 +206,4 @@ cmake --build build_ohos
 
 点击File，选择Sync and Refresh Project进行工程同步，然后等待索引完成。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/4-N8_Z4YT2yy5FdkfnLokQ/zh-cn_image_0000002808766385.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/JEPxBmw0RouuXPoltJzc4w/zh-cn_image_0000002793022772.png)

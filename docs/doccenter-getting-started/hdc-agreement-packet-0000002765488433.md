@@ -65,7 +65,7 @@ HarmonyOS 开发者中心网站基础功能
  
 [HarmonyOS 开发者中心数据处理附录](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-dataprocessingaddendum-0000002735968986)
  
-[AppGallery Connect付费服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-paidservice-0000002735809112)
+[HarmonyOS 开发者中心付费服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-paidservice-0000002735809112)
  
 [华为推送用户增长服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-pushgrow-0000002765488447)
    | 
@@ -75,7 +75,7 @@ HarmonyOS 开发者中心网站基础功能
  
 [HarmonyOS 开发者中心数据处理附录](https://terms-drcn.platform.dbankcloud.cn/agreementservice/developer/getAgreementTemplate?agrType=1068&country=cn&language=zh_cn&version=2026101606)
  
-[AppGallery Connect付费服务协议](https://terms-dre.platform.hicloud.com/agreementservice/developer/getAgreementTemplate?agrType=1108&country=cn&language=zh_cn&version=2020103101)
+[HarmonyOS 开发者中心付费服务协议](https://terms-dre.platform.hicloud.com/agreementservice/developer/getAgreementTemplate?agrType=1108&country=cn&language=zh_cn&version=2020103101)
  
 [华为推送用户增长服务协议](https://terms-drcn.platform.dbankcloud.cn/agreementservice/developer/getAgreementTemplate?agrType=1192&country=cn&language=zh_cn&version=2026101401)
   
@@ -109,7 +109,7 @@ HarmonyOS 开发者中心网站基础功能
  
 [HUAWEI HarmonyOS 开发者中心 Serverless服务使用协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-serverless-0000002765328559)
  
-[AppGallery Connect付费服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-paidservice-0000002735809112)
+[HarmonyOS 开发者中心付费服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-paidservice-0000002735809112)
    | 
 [华为APIs使用协议](https://terms-drcn.platform.dbankcloud.cn/agreementservice/developer/getAgreementTemplate?agrType=1067&country=cn&language=zh_cn&version=2026101601)
  
@@ -117,7 +117,7 @@ HarmonyOS 开发者中心网站基础功能
  
 [HUAWEI HarmonyOS 开发者中心 Serverless服务使用协议](https://terms-drcn.platform.dbankcloud.cn/agreementservice/developer/getAgreementTemplate?agrType=1061&country=cn&language=zh_cn&version=2026101202)
  
-[AppGallery Connect付费服务协议](https://terms-dre.platform.hicloud.com/agreementservice/developer/getAgreementTemplate?agrType=1108&country=cn&language=zh_cn&version=2020103101)
+[HarmonyOS 开发者中心付费服务协议](https://terms-dre.platform.hicloud.com/agreementservice/developer/getAgreementTemplate?agrType=1108&country=cn&language=zh_cn&version=2020103101)
   
  
  | 
@@ -157,7 +157,7 @@ Serverless模板
  
 [华为定位服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-locationkit-0000002765328551)
  
-[AppGallery Connect付费服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-paidservice-0000002735809112)
+[HarmonyOS 开发者中心付费服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-paidservice-0000002735809112)
    | 
 [华为APIs使用协议](https://terms-drcn.platform.dbankcloud.cn/agreementservice/developer/getAgreementTemplate?agrType=1067&country=cn&language=zh_cn&version=2026101601)
  
@@ -165,7 +165,7 @@ Serverless模板
  
 [华为定位服务协议](https://terms-drcn.platform.dbankcloud.cn/agreementservice/developer/getAgreementTemplate?agrType=1166&country=cn&language=zh_cn&version=2026101604)
  
-[AppGallery Connect付费服务协议](https://terms-dre.platform.hicloud.com/agreementservice/developer/getAgreementTemplate?agrType=1108&country=cn&language=zh_cn&version=2020103101)
+[HarmonyOS 开发者中心付费服务协议](https://terms-dre.platform.hicloud.com/agreementservice/developer/getAgreementTemplate?agrType=1108&country=cn&language=zh_cn&version=2020103101)
   
  
  | 
@@ -185,7 +185,7 @@ Serverless模板
  
 [华为地图服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-mapkit-0000002735968990)
  
-[AppGallery Connect付费服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-paidservice-0000002735809112)
+[HarmonyOS 开发者中心付费服务协议](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-paidservice-0000002735809112)
    | 
 [华为APIs使用协议](https://terms-drcn.platform.dbankcloud.cn/agreementservice/developer/getAgreementTemplate?agrType=1067&country=cn&language=zh_cn&version=2026101601)
  
@@ -193,7 +193,7 @@ Serverless模板
  
 [华为地图服务协议](https://terms-drcn.platform.hicloud.com/agreementservice/developer/getAgreementTemplate?agrType=1070&country=cn&language=zh_cn&version=2023101901)
  
-[AppGallery Connect付费服务协议](https://terms-dre.platform.hicloud.com/agreementservice/developer/getAgreementTemplate?agrType=1108&country=cn&language=zh_cn&version=2020103101)
+[HarmonyOS 开发者中心付费服务协议](https://terms-dre.platform.hicloud.com/agreementservice/developer/getAgreementTemplate?agrType=1108&country=cn&language=zh_cn&version=2020103101)
   
  
  | 

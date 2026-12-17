@@ -6,7 +6,7 @@
     
 提供鼠标光标样式设置的能力，支持恢复默认鼠标光标样式、设置系统鼠标光标样式以及设置自定义鼠标光标样式，适用于需要根据界面交互状态动态调整鼠标光标显示效果的场景，有助于提升界面交互提示的清晰度。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3QuD7LyLRQyQL2RaKFqzAA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/taqhYVjURMuSq5vGMId6pw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -70,7 +70,7 @@ struct CursorControlExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/WYodK_s6Qwq9ewDhKcTmfA/zh-cn_image_0000002821758495.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/U-9TXtvhSmGBJl8cvy5eig/zh-cn_image_0000002806146916.gif)
     
     
      []()[]()     
@@ -82,7 +82,7 @@ setCursor(value: PointerStyle): void
      
 模型约束： 此接口仅可在Stage模型下使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/YcD-G7AZShe9G03QTvGxUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/I0lD0iPPR2urSR4ZLWYdzw/note_3.0-zh-cn.png)       
        
 该接口调用后不会立即生效，而是在下一帧改变鼠标光标样式。
       
@@ -131,7 +131,7 @@ struct CursorControlExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/VsHz0H7PTz6cJqfA6kxrCw/zh-cn_image_0000002793038558.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/lWbY51c0Qr-TXasbrApd2g/zh-cn_image_0000002834386679.gif)
     
     
      []()[]()     
@@ -141,7 +141,7 @@ setCustomCursor(value: image.PixelMap, focusX?: number, focusY?: number): void
      
 设置自定义鼠标光标样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/-g2LXhpNQ_6DFt84OO0vIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/C06CZuogSr6Xl5_XVju9uQ/note_3.0-zh-cn.png)       
        
         
 - 该接口调用后不会立即生效，而是在下一帧改变鼠标光标样式。
@@ -281,4 +281,4 @@ struct CustomCursorExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/GRjoLAv9QAusJ5OKcWnxLw/zh-cn_image_0000002792878588.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/qwHVPnNRTz21MMyU1MuIVw/zh-cn_image_0000002805986990.gif)

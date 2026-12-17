@@ -3,23 +3,23 @@
 []()[]()  
 # 运维态高效处理线程泄漏
  
-
+ 
 []()[]()
 #### 概述
 
- 
 线程泄漏是指程序在运行过程中，动态创建了线程，但没能正确释放或终止这些线程，导致线程数量持续增长。每个线程会占用一个线程栈，线程泄漏会导致内存泄漏。如果线程持续占用CPU，还会使CPU资源耗尽，最终导致应用前台闪退或系统查杀后台应用。本文主要介绍在运维态下如何通过应用质量管理（APMS）平台（[业务介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-monitoring/agc-help-apms-introduction-0000002236333914)）进行线程泄漏的监控、分析、定位与修复整套处理方法。
  
+  
 []()[]()
 #### 运维态线程泄漏分析流程
 
- 
+  
 []()[]()
 #### [h2]标准化排查流程
 
 排查流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/IZGcljtQShafmiav9TAueg/zh-cn_image_0000002729540781.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/7H2mBrEdQDC1OxbYQpLsXA/zh-cn_image_0000002835942787.png)
  
 排查步骤
  
@@ -33,7 +33,7 @@
  
 5.修复与验证：根据修复建议优化代码，并验证修复效果，形成闭环。
  
- 
+  
 []()[]()
 #### [h2]指标监控与关键信息提取
 
@@ -41,9 +41,7 @@
  
 故障分析表格会将相同根因类型的故障聚类并排序。表格会展示故障模块、发生次数（占比）、影响设备数（占比）等关键信息，开发者可以通过发生占比和故障模块结合业务实际情况找出高优的问题，并在问题状态和优先级这一栏做出标记，优先解决高优先级的问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/_97Xwc4EQruveICspdsMGw/zh-cn_image_0000002699661556.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/7tNHOM_qTFaEntn375Egiw/zh-cn_image_0000002807502794.png)
  
 关键指标说明
  
@@ -59,13 +57,11 @@
 - 最大泄漏数：单次泄漏的最大线程数量。
 
  
-
- 
 故障详情页关键信息提取
  
 故障详情页如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qeYhJM3MTP-R9ltq6F24rg/zh-cn_image_0000002729420829.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/IObi3uUBQH2urDcss15ITg/zh-cn_image_0000002807782786.png)
  
 证据链
  
@@ -83,7 +79,7 @@
  
 证据链列表界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/98CInmsMSp-vYBUkLbs71w/zh-cn_image_0000002699821464.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Wf_vA5bDSx2Vnpj3j7fWTw/zh-cn_image_0000002835662787.png)
  
 现场数据
  
@@ -91,7 +87,7 @@
  
 现场数据页面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/dS57c8PXTaOyjpvSJyRbRA/zh-cn_image_0000002729540783.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/koitqlwsSwynqVecUwkR7g/zh-cn_image_0000002835942789.png)
  
 创建线程调用栈信息
  
@@ -99,13 +95,13 @@
  
 创建线程调用栈信息页面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/q2LPHaUlTz-TsAfS6CGH3Q/zh-cn_image_0000002699661558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ahilWbmZR1WxTohCo9w2ig/zh-cn_image_0000002807502796.png)
  
- 
+  
 []()[]()
 #### APMS平台线程泄漏分析案例
 
- 
+  
 []()[]()
 #### [h2]APMS故障预警
 
@@ -113,17 +109,15 @@
  
 故障预警配置界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Y5adoN4PSlOzFu4HshNNhQ/zh-cn_image_0000002729420831.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/GmaCc9_YSBSM1rogE6MeAg/zh-cn_image_0000002807782788.png)
  
 创建告警之后，故障触发后台会开始收集数据。当泄漏达到告警阈值后，会触发故障预警。
  
 故障预警通知如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ha0c-LsDS8G5zjVaYX3DQw/zh-cn_image_0000002699821466.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BqFtcBCRQf2WrQBNJTOT8w/zh-cn_image_0000002835662789.png)
  
- 
+  
 []()[]()
 #### [h2]问题查看与聚类
 
@@ -137,15 +131,15 @@ Top问题查看
  
 线程泄漏查询界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7j60Xx6uR_C2Ct28j7K6SA/zh-cn_image_0000002729540785.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/DiIcCTDWQvqmnPYhNg-J6g/zh-cn_image_0000002835942791.png)
  
 在资源泄漏信息详情中，可查看当前应用的线程泄漏情况。
  
 资源泄漏信息详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Eub7-aHDRy-Ksx6HJJFDVw/zh-cn_image_0000002699661560.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/GsyUN5CtS8yWXqAEN_HTpg/zh-cn_image_0000002807502798.png)
  
- 
+  
 []()[]()
 #### [h2]根因定位与分析
 
@@ -157,7 +151,7 @@ Top问题查看
  
 证据链详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/YHft-eAtTZi4ziZVjQDnyg/zh-cn_image_0000002729420833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/-nKmgOmeTg2JmREMH-5O7w/zh-cn_image_0000002807782790.png)
  
 现场数据分析
  
@@ -165,7 +159,7 @@ Top问题查看
  
 现场数据详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/OZX-fL6QRmmPvaiRaOyPtQ/zh-cn_image_0000002699821468.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/1hluXYoZQByNP6uU2ycZLA/zh-cn_image_0000002835662791.png)
  
 创建线程调用栈信息分析
  
@@ -173,7 +167,7 @@ Top问题查看
  
 创建线程调用栈信息详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/G2UnLCP6T1ypUoNvkQf7XQ/zh-cn_image_0000002729540787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/7S9ynsw6Qky0r8WYbPzuGw/zh-cn_image_0000002835942793.png)
  
 下钻分析
  
@@ -181,9 +175,9 @@ Top问题查看
  
 下钻分析界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/wVrTBYTBTyS49B08v4nqnQ/zh-cn_image_0000002699661562.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/BVxMpdrqT9SxXDHlT2VxXQ/zh-cn_image_0000002807502800.png)
  
- 
+  
 []()[]()
 #### [h2]修复建议验证与闭环
 
@@ -193,19 +187,17 @@ Top问题查看
  
 修复建议界面如下所示：
  
-
- 
 应用发布
  
 应用发布之后，更新平台告警规则，并持续关注新版本的线程泄漏数据。对比修复前后的问题发生率，确认修复是否有效。
  
- 
+  
 []()[]()
 #### 基于Operation Analyzer平台分析
 
 Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件。在DevEco Studio上可以通过此插件查看到应用对应的故障数据，数据和APMS平台上一致，开发者在IDE上也可以使用相同的方式分析运维态的泄漏问题。
  
- 
+  
 []()[]()
 #### [h2]Operation Analyzer平台入口
 
@@ -213,9 +205,9 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件。在DevE
  
 Operation Analyzer平台界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/1A4zElMiRzCNuMbw6a7KSg/zh-cn_image_0000002729420835.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/4IjBoSsrT6O_6etgYwTonA/zh-cn_image_0000002807782792.png)
  
- 
+  
 []()[]()
 #### [h2]问题分析
 
@@ -225,9 +217,7 @@ Operation Analyzer平台界面如下所示：
  
 Operation Analyzer证据链界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/j-904IiuT4uOEgGzcB4LjQ/zh-cn_image_0000002699821470.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Mzt5svGIR9SllXUlUrbG-g/zh-cn_image_0000002835662793.png)
  
 分析现场数据
  
@@ -235,7 +225,7 @@ Operation Analyzer证据链界面如下所示：
  
 现场数据界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/9cVdLPnSReit7OB5ug2oZw/zh-cn_image_0000002729540789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/YdnQXoJFT-C-hd4hi38-2w/zh-cn_image_0000002835942795.png)
  
 分析创建线程调用栈
  
@@ -243,8 +233,7 @@ Operation Analyzer证据链界面如下所示：
  
 创建线程调用栈界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LGQrefAKSZKFyQQwTq4JCw/zh-cn_image_0000002699661564.png)
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Pw2HMTGCRgaCp3xis9qyGg/zh-cn_image_0000002807502802.png)
  
 Operation Analyzer关联离线符号表
  
@@ -252,11 +241,11 @@ Operation Analyzer平台提供了堆栈还原的能力，可以通过上传符�
  
 关联离线符号表界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/-7JjUNjiQsKAiQ2cAsTEMQ/zh-cn_image_0000002729420837.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/nmzBr8K2QjO0tImFILxqJA/zh-cn_image_0000002807782794.png)
  
 上传符号表界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/C_hPteLXSGSnlFmOLuQ8nA/zh-cn_image_0000002699821472.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/BlI_FKN6S2GYmrsElDWwhg/zh-cn_image_0000002835662795.png)
  
 Operation Analyzer关联代码
  
@@ -264,12 +253,13 @@ Operation Analyzer关联代码
  
 关联代码界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/2py88R6AT5-rGaoSMCl6_w/zh-cn_image_0000002729540791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/2nJ0WJm2QLePHVIJ61-1rg/zh-cn_image_0000002835942797.png)
  
 查看故障处源码步骤如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/sW-Yi_N8Se2U9_2RACvWqA/zh-cn_image_0000002699661568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/C8H0puARTfyocBDAA8SZVQ/zh-cn_image_0000002807502804.png)
  
+  
 []()[]()
 #### [h2]问题修复
 
@@ -277,4 +267,4 @@ Operation Analyzer平台会给出故障分析与修复建议，开发者可根�
  
 问题修复界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/OvyiOMMuTcqQGmuVEXj5JA/zh-cn_image_0000002729420841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Ym1uTtYITYSIlShFiwb8ow/zh-cn_image_0000002807782796.png)

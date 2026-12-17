@@ -49,9 +49,9 @@
 - 
 将第一部分生成的so库文件置于entry/libs对应的架构目录下，将其对应的头文件置于src/main/cpp目录下。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/lZsUBn15QvSWXXx7090k-w/zh-cn_image_0000002792878510.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/TjaGSn86SnWAbHjqsNUMdw/zh-cn_image_0000002805986910.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/0f_f0lOoRZC_ABufiWLoAg/zh-cn_image_0000002821838417.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/BFJrVHuoTWqUFCwjX7LZdw/zh-cn_image_0000002834466593.png)
   
 
 - 
@@ -124,7 +124,7 @@ let result = testNapi.nativeAdd(Number(this.paramX), Number(this.paramY));
  
 图 1 在Native侧通过编译动态链接库的方式引用so库完成加法运算效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/crCKHvD_S86oyvvBc9_LWQ/zh-cn_image_0000002821758419.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/hbC2dfyFTeKMQfnLVq8yXw/zh-cn_image_0000002806146840.png)
  
   
 []()[]()
@@ -142,13 +142,13 @@ let result = testNapi.nativeAdd(Number(this.paramX), Number(this.paramY));
 - 
 将第一部分生成的so库文件置于entry/libs对应的架构目录下。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/N-zXpveETK6oNKI4Kk43Nw/zh-cn_image_0000002793038482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IEsyk-4QTEW7F97VNP6RxQ/zh-cn_image_0000002834386601.png)
   
 
 - 
 在ArkTS侧将so库的[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-sandbox-directory)传递至Native侧。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/9H7BCO7nTOWhnVujZRiVzg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/4yiVczUXS4-qfPtBYZxOlg/note_3.0-zh-cn.png) 
  
 此处需要使用so库的沙箱路径，而不是其真实路径。
  
@@ -227,7 +227,7 @@ let result = testNapi.nativeSub(Number(this.paramX), Number(this.paramY), soLibP
  
 图 2 在Native侧通过调用dlopen引用三方so库完成减法运算效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/O3ntLhmMSf-ganOFAUTrbg/zh-cn_image_0000002792878512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/YYFOtaNCQNu1Py7hmXV1zQ/zh-cn_image_0000002805986912.png)
  
   
 []()[]()
@@ -255,13 +255,13 @@ let result = testNapi.nativeSub(Number(this.paramX), Number(this.paramY), soLibP
 - 
 将第一部分生成的so库文件置于entry/libs对应的架构目录下。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/2k1Qz1puTVCUZbvdb6oyUg/zh-cn_image_0000002821838419.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xakGoJNwRIulloKjRzM8sA/zh-cn_image_0000002834466595.png)
   
 
 - 
 在src/main/cpp/types下新建目录并将so库模块src/main/cpp/types目录下的index.d.ts、oh-package.json5移动到该目录下。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/RPLawhyLR4ixVNFvc_qFxw/zh-cn_image_0000002821758421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/HWyjbgDTQM6ITQYWpLLFuw/zh-cn_image_0000002806146842.png)
   
 
 - 
@@ -291,7 +291,7 @@ let result = multiplyNapi.multiply(Number(this.paramX), Number(this.paramY));
  
 图 3 在ArkTS侧引用已经适配Native的三方so库完成乘法运算效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/CMkbWpuDQg6xXLJdwNWPGg/zh-cn_image_0000002793038484.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/kCblQHMAR26QMg6cdku9Pg/zh-cn_image_0000002834386603.png)
  
   
 []()[]()
@@ -333,7 +333,7 @@ target_link_libraries(entry PUBLIC ${NATIVERENDER_ROOT_PATH}/../../../libnativeA
  
 示例如下
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/17_YBgk1Q4KsEo2LX-IDKg/zh-cn_image_0000002792878514.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Oams_IgWRvK8_FwoynOlWw/zh-cn_image_0000002821838421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/GEs_El4jTkifptP65rRlgw/zh-cn_image_0000002805986914.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/0YAvcbYYRdGnsk1jdZ3fTQ/zh-cn_image_0000002834466597.png)
  
   
 []()[]()

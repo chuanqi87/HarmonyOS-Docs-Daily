@@ -123,7 +123,7 @@ PS D:\> ohpm-repo export_pkginfo
  
 使用第2步生成的pkgInfo_xxxx.json作为[batch_download](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-batch-download)命令参数，批量下载har或tgz包，在命令执行目录生成batch_download_xxx.zip文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/lTk985mBQTehVAsZ1-q0WQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/DZ_0OR_tQ9mjlLj98T3qew/caution_3.0-zh-cn.png) 
 
 如果不迁移所有的包，您可以在第2步生成的pkgInfo_xxxx.json文件中删除掉不需要下载的包。
  
@@ -171,7 +171,7 @@ PS D:\> ohpm-repo export_pkgPermission
 
 打开ohpm-repo压缩包解压根目录中配置文件config.yaml，修改db和store配置项，指定所需存储方式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/dcA18uS8RtmHB-bvoevBMA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/qFziRPYrTfyvndDDm69mTQ/caution_3.0-zh-cn.png) 
 
 修改db和store配置项后，需要您在配置文件中同时配置新的<deploy_root>目录。
  
@@ -183,7 +183,7 @@ PS D:\> ohpm-repo export_pkgPermission
 ohpm-repo install --config <配置文件路径>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/hoiZfPrETx-2ekCzw8wmQg/zh-cn_image_0000002779565386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ctNnqPbHRNK8qCZxZDBSrg/zh-cn_image_0000002793023666.png)
  
 根据提示信息刷新环境变量，然后重新启动ohpm-repo。
  
@@ -191,13 +191,13 @@ ohpm-repo install --config <配置文件路径>
 ohpm-repo start
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/AksmyC5mT-GHmm8x3bsLTA/zh-cn_image_0000002779405420.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/QzcBLfnBQki7Rbfs5BHasA/zh-cn_image_0000002821743613.png)
  
  
 []()[]()
 #### 使用迁移命令导入数据
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/POqgnS_GRK-MJX1VlfHeIQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/lLthnnxBSH2-E0aNvA1DNw/caution_3.0-zh-cn.png) 
 
 
 - 若需要部署在新机器上，将上面ohpm-repo导出的export_userInfo_xxx.zip、batch_download_xxx.zip和packagePermission_xxx.json文件传到需要部署的机器中。
@@ -233,7 +233,7 @@ PS D:\> ohpm-repo import_userinfo D:\export_userInfo_1754738056722.zip --clean-d
 [2025-08-09T19:19:31.674] [INFO] default - data import finished.
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/tQjQydWZRM2yxpUFpU3_jg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/q9e6PkIbS8uIdUhsTGz8Dw/note_3.0-zh-cn.png) 
 
 
 - '--clean-db' 表示在导入数据前会清空所有表数据，包括启动ohpm-repo时默认生成的admin用户。
@@ -245,7 +245,7 @@ PS D:\> ohpm-repo import_userinfo D:\export_userInfo_1754738056722.zip --clean-d
  
 数据导入成功后，可启动ohpm-repo服务并登录管理页验证。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/2ctdT1aTTRK1Ngp-SVVtjA/zh-cn_image_0000002779405412.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/MA7zwZvJT5mhFWTLNdhujg/zh-cn_image_0000002821823613.png)
  
 
  
@@ -268,7 +268,7 @@ PS D:\> ohpm-repo batch_publish D:\batch_download_1754735610304.zip
  
 所有包发布成功，进入ohpm-repo网站查看包数量和包详情是否正确。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/SnZQZVVYToWmLmR189WQkw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/geQqDqpGQFi7_eiluaiWtQ/note_3.0-zh-cn.png) 
 
 1. 在batch_publish命令后面可以配置“--force”，如果进行批量上传时某个包的组织在ohpm-repo中不存在，将任意选取ohpm-repo中一位管理员用户作为组织负责人，自动创建组织。
  

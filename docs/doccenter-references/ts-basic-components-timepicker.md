@@ -6,7 +6,7 @@
     
 TimePicker是用于滑动选择时间的组件，支持12/24小时制、多种时间格式（小时/分钟/秒）、循环滚动、样式定制和时间范围限制等功能。适用于日程安排、时间预约、任务管理等需要用户选择时间的场景，能够提升用户体验，减少输入错误，并可快速集成到应用中。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/tF28InaPRly5jTY2lSpA1A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/MqYqRcOqQYaFq-yIf7Mx_w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -313,7 +313,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/AJiaqnRXS3-8IJkPOCzeLw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/WRX2d7-gQVaKI0an53OV7g/note_3.0-zh-cn.png)       
        
 若选中项向上或向下的可视项数低于两项则无对应边缘项。
       
@@ -363,7 +363,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/mPgZZaSoT6OYOrPi2gFQ9g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/r2BalWkhQA60nxq-A_aBKQ/note_3.0-zh-cn.png)       
        
 若选中项向上或向下的可视项数低于两项则无对应边缘项。
       
@@ -411,7 +411,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Ve3aObNAQxyBdwYTe39Fxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2YANTZV2SHafjJ29Dr_bGg/note_3.0-zh-cn.png)       
        
 若选中项向上或向下可视项数低于一项则无对应待选项。
       
@@ -461,7 +461,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Vr5HONb1RxmI24PExDYUkg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/yCgdlu4CTz-ZEIxpGPC6EQ/note_3.0-zh-cn.png)       
        
 若选中项向上或向下可视项数低于一项则无对应待选项。
       
@@ -595,7 +595,7 @@ loop(isLoop: Optional<boolean>)
      
 设置是否启用循环模式。与[loop11+](#loop11)相比，isLoop参数新增了对undefined类型的支持。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/HuRDVwqoTkWZmBKtN4ZucA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Yc5Jr78NRsyXZnR3A4ry-g/note_3.0-zh-cn.png)       
        
 设置了start或end且为非默认值的场景下，loop不生效。
       
@@ -717,7 +717,7 @@ enableHapticFeedback(enable: boolean)
 ]
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/KthY2hagSnaE7dsw43auhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/EYFwkRpISbabGB6xNFk7EQ/note_3.0-zh-cn.png)       
        
 从API version 18开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -827,7 +827,7 @@ enableCascade(enabled: boolean)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/n22bXmURQLaqqrRHxCSzqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ky1TEdxDTmW6HgQP-xhHOQ/note_3.0-zh-cn.png)       
        
 制约关系：
        
@@ -871,7 +871,7 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/tIZfU9T8SBSdG2FSRFBdLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/fqfRYKpRR-ejuBeVv78r5A/note_3.0-zh-cn.png)       
        
 用于圆形屏幕的穿戴设备。组件响应[表冠事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-crown)，需要先获取焦点。
       
@@ -947,7 +947,7 @@ onEnterSelectedArea(callback: Callback<TimePickerResult>)
      
 与[onChange](#onchange)事件的差别在于，该事件的触发时机早于[onChange](#onchange)事件，当滑动列的滑动距离超过选中项高度的一半时，选项已经进入分割线区域内，会触发该事件。当[enableCascade](#enablecascade18)设置为true时，由于上午/下午列与小时列存在联动关系（即上午/下午标识会根据小时数自动调整），不建议使用该回调。该回调标识的是滑动过程中选项进入分割线区域内的节点，而联动变化的选项并不涉及滑动，因此，回调的返回值中，仅当前滑动列的值会正常变化，其余未滑动列的值保持不变。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/X03slvjRQ0WgTqNSskf5wA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/I7B92HkBT8KRWoVvjKJpUw/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1085,7 +1085,7 @@ struct TimePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/DQrN75hnSZG22Ff3DZUYZg/zh-cn_image_0000002793038932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/BbV6lUR5T3K09j8CmdsWLA/zh-cn_image_0000002834387047.png)
     
     
      []()[]()     
@@ -1127,7 +1127,7 @@ struct TimePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/I4-2nbRXSBGXNgYpEItD8w/zh-cn_image_0000002792878964.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/E5gl-57hTD6AmwmjbQ3TFQ/zh-cn_image_0000002805987358.gif)
     
     
      []()[]()     
@@ -1160,7 +1160,7 @@ struct TimePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/y1s3RZ35RH6l3eErK41mfg/zh-cn_image_0000002821838867.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/EHWU_wFFTuS1PY8cOzSV6g/zh-cn_image_0000002834467045.gif)
     
     
      []()[]()     
@@ -1203,7 +1203,7 @@ struct TimePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/qZxVL8AJRxeLHpjEm0tTQA/zh-cn_image_0000002821758871.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/HxcWqpnjT9ejJv0vRaDsOw/zh-cn_image_0000002806147292.gif)
     
     
      []()[]()     
@@ -1237,7 +1237,7 @@ struct TimePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/fePOQHLESI6sv7p7dqqG_Q/zh-cn_image_0000002793038934.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/qrDo_BZcR6iALzWUbHml-g/zh-cn_image_0000002834387049.png)
     
     
      []()[]()     
@@ -1271,7 +1271,7 @@ struct TimePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/flyozUQbR8-cSSA5xQSYhw/zh-cn_image_0000002792878966.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/EvNThowXTeSzLy2y0CcjPQ/zh-cn_image_0000002805987360.png)
     
     
      []()[]()     
@@ -1307,4 +1307,4 @@ struct TimePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/bNS9QinaTq6qmA-7FNl0fA/zh-cn_image_0000002821838869.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/VPyDQjOyQ4-ak8Q3t3Lv8Q/zh-cn_image_0000002834467047.gif)

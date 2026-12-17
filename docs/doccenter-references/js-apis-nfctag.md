@@ -10,7 +10,7 @@
     
 前台读卡是指提前打开应用程序，并进入对应的NFC读卡页面后读卡，只会把读到的标签卡片信息分发给前台应用程序。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/VGTNBZQ5R3KLnSM_Ts6KfA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/bDVGJ48uRn6gMrQUNjWVBA/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -102,7 +102,7 @@ getNfcATag(tagInfo: [TagInfo](#taginfo)): [NfcATag](https://developer.huawei.com
      
 获取NFC A类型Tag对象，通过该对象可访问NfcA技术类型的Tag。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/yFRH40wfSwCMEPoYFfi3pw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/IUwm8DbYQX-VpdXttT6hag/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tag.getNfcA](#taggetnfca9)替代。
       
@@ -194,7 +194,7 @@ getNfcBTag(tagInfo: [TagInfo](#taginfo)): [NfcBTag](https://developer.huawei.com
      
 获取NFC B类型Tag对象，通过该对象可访问NfcB技术类型的Tag。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3VIT_k2yTtS5QYAGtmj1Lw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/1iGyFIQ5QzibdgJ3RG_Hcg/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tag.getNfcB](#taggetnfcb9)替代。
       
@@ -286,7 +286,7 @@ getNfcFTag(tagInfo: [TagInfo](#taginfo)): [NfcFTag](https://developer.huawei.com
      
 获取NFC F类型Tag对象，通过该对象可访问NfcF技术类型的Tag。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/ZOoTG8ApQD-lWjMAT13Y-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/aTzlblYXQBC0e9PUtREMYQ/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tag.getNfcF](#taggetnfcf9)替代。
       
@@ -378,7 +378,7 @@ getNfcVTag(tagInfo: [TagInfo](#taginfo)): [NfcVTag](https://developer.huawei.com
      
 获取NFC V类型Tag对象，通过该对象可访问NfcV技术类型的Tag。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/DqNztoVVTOS251x7FpachA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/91E_ZjN1Q0GbTkmXX9g9Mg/note_3.0-zh-cn.png)       
        
 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[tag.getNfcV](#taggetnfcv9)替代。
       
@@ -987,14 +987,14 @@ function foregroundCb(err : BusinessError, tagInfo : tag.TagInfo) {
     if (!err) {
         console.info("foreground callback: tag found tagInfo = ", JSON.stringify(tagInfo));
     } else {
-        console.error("foreground callback err: " + err.message);
+        console.error(`foreground callback err: ${err.message}`);
         return;
     }
   // taginfo的其他操作
 }
 
 export default class MainAbility extends UIAbility {
-    OnCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
+    onCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
         console.info("OnCreate");
         elementName = {
             bundleName: want.bundleName as string,
@@ -1008,7 +1008,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.registerForegroundDispatch(elementName, discTech, foregroundCb);
         } catch (e) {
-            console.error("registerForegroundDispatch error: " + (e as BusinessError).message);
+            console.error(`registerForegroundDispatch error:  ${(e as BusinessError).message}`);
         }
     }
 
@@ -1017,7 +1017,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.unregisterForegroundDispatch(elementName);
         } catch (e) {
-            console.error("unregisterForegroundDispatch error: " + (e as BusinessError).message);
+            console.error(`unregisterForegroundDispatch error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -1026,7 +1026,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.unregisterForegroundDispatch(elementName);
         } catch (e) {
-            console.error("unregisterForegroundDispatch error: " + (e as BusinessError).message);
+            console.error(`unregisterForegroundDispatch error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -1174,14 +1174,14 @@ function readerModeCb(err : BusinessError, tagInfo : tag.TagInfo) {
     if (!err) {
         console.info("offCallback: tag found tagInfo = ", JSON.stringify(tagInfo));
     } else {
-        console.error("offCallback err: " + err.message);
+        console.error(`offCallback err: ${err.message}`);
         return;
     }
   // taginfo的其他操作
 }
 
 export default class MainAbility extends UIAbility {
-    OnCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
+    onCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
         console.info("OnCreate");
         elementName = {
             bundleName: want.bundleName as string,
@@ -1195,7 +1195,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.on('readerMode', elementName, discTech, readerModeCb);
         } catch (e) {
-            console.error("tag.on error: " + (e as BusinessError).message);
+            console.error(`tag.on error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -1204,7 +1204,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.off('readerMode', elementName, readerModeCb);
         } catch (e) {
-            console.error("tag.off error: " + (e as BusinessError).message);
+            console.error(`tag.off error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -1213,7 +1213,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.off('readerMode', elementName, readerModeCb);
         } catch (e) {
-            console.error("tag.off error: " + (e as BusinessError).message);
+            console.error(`tag.off error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -1352,7 +1352,7 @@ function readerModeCb(tagInfo: tag.TagInfo) {
 }
 
 export default class MainAbility extends UIAbility {
-    OnCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
+    onCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
         console.info("OnCreate");
         elementName = {
             bundleName: want.bundleName as string,
@@ -1366,7 +1366,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.on('readerModeWithInterval', elementName, discTech, readerModeCb, interval);
         } catch (e) {
-            console.error("tag.on error: " + (e as BusinessError).message);
+            console.error(`tag.on error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -1375,7 +1375,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.off('readerModeWithInterval', elementName, readerModeCb);
         } catch (e) {
-            console.error("tag.off error: " + (e as BusinessError).message);
+            console.error(`tag.off error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -1384,7 +1384,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.off('readerModeWithInterval', elementName, readerModeCb);
         } catch (e) {
-            console.error("tag.off error: " + (e as BusinessError).message);
+            console.error(`tag.off error: ${(e as BusinessError).message}`);
         }
     }
 

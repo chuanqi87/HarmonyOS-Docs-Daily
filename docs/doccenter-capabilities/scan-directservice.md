@@ -4,7 +4,7 @@
 # 接入“扫码直达”服务
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/axdf7K-jRWuDIfdYY02BfQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/qP2_DszQTamxTo4JfAG7DA/note_3.0-zh-cn.png) 
  
 扫码直达能力仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）接入使用。
   
@@ -33,7 +33,7 @@ HarmonyOS强大的扫码能力。
 []()[]()
 #### 业务流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/FwxfeqeFQ76pJIpPMdvYEQ/zh-cn_image_0000002821837597.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ac6rZxPzTsKNvkviPeBKhw/zh-cn_image_0000002834465765.png)
  
 
 - 
@@ -163,7 +163,7 @@ export default class EntryAbility extends UIAbility {
  
 集成效果，以美团单车场景为例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/kvnPxVKiQm64wxEwqauRgg/zh-cn_image_0000002821757599.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/s6aIMc-HQMGVz4p5G_ir1A/zh-cn_image_0000002806146014.gif)
  
   
 []()[]()

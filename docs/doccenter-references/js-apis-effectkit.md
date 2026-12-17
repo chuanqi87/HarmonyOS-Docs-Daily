@@ -16,7 +16,7 @@
 - [ColorPicker](#colorpicker)：智能取色器。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qlaS2bDETcyl5u4GzrdSgw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/SHmAssKCSI-s5t8dlh0YlA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -475,7 +475,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/gkN7snXnSTaHLkEe8_vJsQ/zh-cn_image_0000002821759795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/-PIBkixXTWKylI24jhN1iQ/zh-cn_image_0000002805988544.png)
     
     
      []()[]()     
@@ -529,7 +529,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/MP4ViWtlSwa4W-ylLh9I2Q/zh-cn_image_0000002821759795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/HAqLb-heQkGCsEya2aWKDA/zh-cn_image_0000002805988544.png)
     
     
      []()[]()     
@@ -583,7 +583,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/qXAUiIGcQYayKUcrpOpkQg/zh-cn_image_0000002793039864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/sR-_4FWlQxaB3lrvMi5-vQ/zh-cn_image_0000002834468237.png)
     
     
      []()[]()     
@@ -661,7 +661,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/qj8TJxk8R-aK-zCXgF39UQ/zh-cn_image_0000002792879890.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/LoBKSIFyTRuTOr_98f2Stw/zh-cn_image_0000002806148480.png)
     
     
      []()[]()     
@@ -715,7 +715,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/OVgWvu6CQ_Se62Ul15zTdw/zh-cn_image_0000002821839795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kxC9_kPLS9ule2bP9sAw8A/zh-cn_image_0000002834388241.png)
     
     
      []()[]()     
@@ -769,7 +769,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/jtYEPP--SGeRK2y2PmK3XA/zh-cn_image_0000002821759797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/izRl6bBJTZS-c3K-LpOs5Q/zh-cn_image_0000002805988546.png)
     
     
      []()[]()     
@@ -847,7 +847,7 @@ blur(radius: number): Filter
      
 将模糊效果添加到效果链表中，返回链表的头节点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/AkmU_-hKST-5c4xa7byung/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/jrhe91nxSgK05K2Hh1dt5w/note_3.0-zh-cn.png)       
        
 该接口为静态模糊接口，为静态图像提供模糊化效果，如果要对组件进行实时渲染的模糊，可以使用[动态模糊](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-blur-effect)。
       
@@ -956,7 +956,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/d9-bMFAxQbSroKKQ908tEw/zh-cn_image_0000002793039866.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Fpanz7eCQQ2yX1_urfmO2Q/zh-cn_image_0000002834468239.png)
     
     
      []()[]()     
@@ -966,7 +966,7 @@ blur(radius: number, tileMode: TileMode): Filter
      
 将模糊效果添加到效果链表中，返回链表的头节点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/nFuSuXLJSxu2xknY2IxXsQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/XL0ug3AFR1mRjOC19TLu2g/note_3.0-zh-cn.png)       
        
 该接口为静态模糊接口，为静态图像提供模糊化效果，如果要对组件进行实时渲染的模糊，可以使用[动态模糊](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-blur-effect)。
       
@@ -1073,7 +1073,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ZZBZrcP6SDOPTimBF5FC0A/zh-cn_image_0000002792879892.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Vncr2XYkRDCSIXX4TJIGkg/zh-cn_image_0000002806148482.png)
     
     
      []()[]()     
@@ -1171,7 +1171,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/_5z3q1TIS3uoXz-2BbTxtA/zh-cn_image_0000002821839797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uisQwFCbT4miu218RrZGng/zh-cn_image_0000002834388243.png)
     
     
      []()[]()     
@@ -1301,7 +1301,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/0JUHsZHRSX2fMvsI_h24og/zh-cn_image_0000002821759799.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/R26VaRaBSvKQipUqbSFZVg/zh-cn_image_0000002805988548.png)
     
     
      []()[]()     
@@ -1414,7 +1414,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/RsQUBqHtSdakRB7Rzxc4hA/zh-cn_image_0000002793039868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/mSCWq3OmRXeWMjXYSlI2KQ/zh-cn_image_0000002834468241.png)
     
     
      []()[]()     
@@ -1516,7 +1516,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/xD_c-cUETHGgQzVCz3SWjQ/zh-cn_image_0000002792879894.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/HGPHUjKKQqOP9nU8e7Bxyw/zh-cn_image_0000002806148484.png)
     
     
      []()[]()     
@@ -1634,7 +1634,7 @@ getPixelMap(): image.PixelMap
      
 获取已添加链表效果的源图像的image.PixelMap。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/1ZQDKYGdSrSdIVf5U8MY5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_0JHMzfeQ_yL_5865JF31g/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 11开始废弃，建议使用[getEffectPixelMap](#geteffectpixelmap11)替代。
       

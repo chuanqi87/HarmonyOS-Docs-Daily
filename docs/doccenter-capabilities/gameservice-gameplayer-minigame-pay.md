@@ -27,7 +27,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/DxcdoIHDQhSubA8GtK02rQ/zh-cn_image_0000002792878008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/3Z3iQ60ySxypgahGkJGl0w/zh-cn_image_0000002834466087.png)
      
       
 -        
@@ -77,12 +77,11 @@ Game Service Kit返回此次商品购买的结果等信息，开发者将接收�
      
 导入Game Service Kit及公共模块。
      
-```typescript
+```TypeScript
 import { gamePlayer } from '@kit.GameServiceKit';
 import { common } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
-import { window } from '@kit.ArkUI';
 ```
     
     
@@ -91,16 +90,16 @@ import { window } from '@kit.ArkUI';
      
 调用[init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerinit-1)接口初始化Game Service Kit。
      
-```typescript
+```TypeScript
 onWindowStageCreate(windowStage: window.WindowStage) {
-  windowStage.loadContent('pages/index', (err, data) => {
+  windowStage.loadContent('pages/Index', (err, data) => {
     try {
-      gamePlayer.init(this.context,()=>{
-        hilog.info(0x0000, 'testTag', `Succeeded in initializing.`);
+      gamePlayer.init(this.context, () => {
+        hilog.info(DOMAIN, TAG, `Succeeded in initializing.`);
       });
     } catch (error) {
       let err = error as BusinessError;
-      hilog.error(0x0000, 'testTag', `Failed to init. Code: ${err.code}, message: ${err.message}`);
+      hilog.error(DOMAIN, TAG, `Failed to init. Code: ${err.code}, message: ${err.message}`);
     }
   });
 }
@@ -112,7 +111,13 @@ onWindowStageCreate(windowStage: window.WindowStage) {
      
 调用[miniGamePay()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#gameplayerminigamepay)向Game Service Kit发起支付请求，Game Service Kit将向IAP Kit发送请求拉起收银台，IAP Kit处理支付请求。IAP Kit处理完成后向Game Service Kit返回此次商品购买的结果等信息，Game Service Kit将此次商品购买的结果等信息通过[CreatePurchaseResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameplayer#createpurchaseresult)对象返回给开发者。
      
-```typescript
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Vbr5jf5WRHS4mMz8DVVmAA/note_3.0-zh-cn.png)       
+       
+在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
+      
+     
+     
+```TypeScript
 let context = this.getUIContext()?.getHostContext() as common.UIAbilityContext;
 let request: gamePlayer.PurchaseParameter = {
   productId: 'testProduct01', // 待支付的商品ID
@@ -123,15 +128,47 @@ let request: gamePlayer.PurchaseParameter = {
 try {
   gamePlayer.miniGamePay(context, request).then((result: gamePlayer.CreatePurchaseResult) => {
     if (JSON.parse(result?.purchaseData).resultCode == 0) {
-      hilog.info(0x0000, 'testTag', `Succeeded in paying`);
+      this.logtext = 'Succeeded in paying';
+      hilog.info(DOMAIN, TAG, `Succeeded in paying`);
     } else {
-      hilog.error(0x0000, 'testTag', `Failed to pay. resultCode: ${JSON.parse(result?.purchaseData).resultCode}`);
+      this.logtext = `Failed to pay. resultCode: ${JSON.parse(result?.purchaseData).resultCode}`;
+      hilog.error(DOMAIN, TAG, `Failed to pay. resultCode: ${JSON.parse(result?.purchaseData).resultCode}`);
     }
   }).catch((error: BusinessError) => {
-    hilog.error(0x0000, 'testTag', `Failed to pay. Code: ${error.code}, message: ${error.message}`);
+    this.logtext = `Failed to pay. Code: ${error.code}, message: ${error.message}`;
+    hilog.error(DOMAIN, TAG, `Failed to pay. Code: ${error.code}, message: ${error.message}`);
   });
 } catch (error) {
   let err = error as BusinessError;
-  hilog.error(0x0000, 'testTag', `Failed to pay. Code: ${err.code}, message: ${err.message}`);
+  this.logtext = `Failed to pay. Code: ${err.code}, message: ${err.message}`;
+  hilog.error(DOMAIN, TAG, `Failed to pay. Code: ${err.code}, message: ${err.message}`);
+}
+```
+     
+```TypeScript
+let context = this.getUIContext()?.getHostContext() as common.UIAbilityContext;
+let request: gamePlayer.PurchaseParameter = {
+  productId: 'testProduct01', // 待支付的商品ID
+  productType: 0, // 待查询的商品类型
+  developerPayload: 'test developer payload string.', // 商户侧保留信息，该参数长度限制为[0, 256]。若该字段有值，在支付成功后的回调结果中会原样返回给应用
+  reservedInfo: '{"key1":"value1","key2":"value2"}' // 要求JSON String格式，商户可以将额外需要传入的字段以key-value的形式设置在JSON String中，并通过该参数传入
+};
+try {
+  gamePlayer.miniGamePay(context, request).then((result: gamePlayer.CreatePurchaseResult) => {
+    if (JSON.parse(result?.purchaseData).resultCode == 0) {
+      this.logtext = 'Succeeded in paying';
+      hilog.info(DOMAIN, TAG, `Succeeded in paying`);
+    } else {
+      this.logtext = `Failed to pay. resultCode: ${JSON.parse(result?.purchaseData).resultCode}`;
+      hilog.error(DOMAIN, TAG, `Failed to pay. resultCode: ${JSON.parse(result?.purchaseData).resultCode}`);
+    }
+  }).catch((error: BusinessError) => {
+    this.logtext = `Failed to pay. Code: ${error.code}, message: ${error.message}`;
+    hilog.error(DOMAIN, TAG, `Failed to pay. Code: ${error.code}, message: ${error.message}`);
+  });
+} catch (error) {
+  let err = error as BusinessError;
+  this.logtext = `Failed to pay. Code: ${err.code}, message: ${err.message}`;
+  hilog.error(DOMAIN, TAG, `Failed to pay. Code: ${err.code}, message: ${err.message}`);
 }
 ```

@@ -34,7 +34,7 @@
  | [OH_AudioChannelSet](#oh_audiochannelset)  | OH_AudioChannelSet  | 
 音频声道集合。
  
- 将每一个声道映射为int64的变量。
+ 一个64位比特整型代表一个声道位置。
   
  
  | [OH_AmbAttributeSet](#oh_ambattributeset)  | OH_AmbAttributeSet  | 
@@ -67,7 +67,7 @@ enum OH_AudioChannelSet
  
 音频声道集合。
  
- 将每一个声道映射为int64的变量。
+ 一个64位比特整型代表一个声道位置。
  
 系统能力： SystemCapability.Multimedia.Media.Core
  

@@ -59,7 +59,7 @@ let hours = (finishTime - startTime) / (3600 * 1000); // hours = 23
  
  在夏令时内，本地时间显示建议添加夏令时标识。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/m2erFhq1TOStyFOx5wbGPg/zh-cn_image_0000002793037276.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/lBcF89g_R0WGhF31xqS2IQ/zh-cn_image_0000002806145618.png)
  
   
 []()[]()

@@ -13,7 +13,7 @@
      
 同时，选择密码时也会将关联网站/应用的密码展示为推荐密码。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/JIl8Yl1FRtiC9uFU9N8NHg/zh-cn_image_0000002793037328.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/pqvXjCguRnW8upRNp7sDOw/zh-cn_image_0000002806145670.png)
     
     
      []()[]()     
@@ -25,7 +25,7 @@
      []()[]()     
 #### 接入方式
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/UB68etSeT-O-t5phNdzTwA/zh-cn_image_0000002792877358.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/TD9ghs7cQS2VshEVDS7L7w/zh-cn_image_0000002834385427.png)
      
 应用及网页接入App Linking后绑定关联关系，密码保险箱将基于这个关系完成识别。
      

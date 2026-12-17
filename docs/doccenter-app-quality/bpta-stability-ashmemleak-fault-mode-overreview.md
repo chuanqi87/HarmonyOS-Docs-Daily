@@ -3,7 +3,7 @@
 []()[]()  
 # ASHMEM内存泄漏故障模式概述
  
-
+ 
 []()[]()
 #### 概述
 
@@ -13,17 +13,17 @@
 - [ASHMEM内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-ashmemleak-fault-mode)：应用在使用ASHMEM进行IPC数据传输、图像共享或媒体缓冲等场景中，因未正确释放ASHMEM机制创建的共享内存区域导致内存持续占用超过系统管控阈值，系统会主动管控问题应用，造成应用前台闪退等故障。此文通过典型的ASHMEM内存泄漏案例，为开发者提供开发态和运维态的问题分析思路。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/3A_5MiqxRA-aR_ND8-fAsA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gL6Dxf0RSImTTpkSts4T_g/note_3.0-zh-cn.png) 
+ 
 开发者可通过阅读[内存基础知识](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-memory-basic-knowledge)了解内存基础概念。
- 
+  
 
  
- 
+  
 []()[]()
 #### ASHMEM内存泄漏基本概念与故障检测机制
 
- 
+  
 []()[]()
 #### [h2]ASHMEM内存及泄漏概念介绍
 
@@ -47,7 +47,7 @@ ASHMEM在HarmonyOS中的主要使用场景包括：
 - 图形缓冲共享：图形渲染管线中，通过ASHMEM在不同图形模块间共享缓冲资源。
 
  
- 
+  
 []()[]()
 #### [h2]ASHMEM内存泄漏检测原理
 
@@ -65,15 +65,15 @@ ASHMEM在HarmonyOS中的主要使用场景包括：
  
 只有在上述条件均成立时，系统才会管控问题应用进程，从而优先保障整机稳定性，避免因资源耗尽导致重启、冻屏等严重故障。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/7UulnQDDQ-qQmy8xAmX84w/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/fQppyTlmSLmBT8nTX8f24w/note_3.0-zh-cn.png) 
+ 
 1. 低端设备的内存总量较小，更容易进入低内存状态。
- 
+  
 2. 整机压力影响因素较多，应用需要关注自身内存是否超出合理使用范围，只要超过或接近系统管控阈值，就需要进行相关优化，提升应用保活成功率和良好的使用体验。
- 
+  
 
  
- 
+  
 []()[]()
 #### 故障感知
 
@@ -85,7 +85,7 @@ ASHMEM在HarmonyOS中的主要使用场景包括：
 - 订阅[应用终止事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-killed-events)，如果应用发生了ASHMEM内存泄漏问题，那么事件的终止原因为ResourceLeak(AshmemLeak)或者AshmemKiller。开发者可以通过监听此事件，快速判断本次发生的故障类型，也可以与其他应用终止事件汇总分析此类故障在所有故障中的占比。
 
  
- 
+  
 []()[]()
 #### [h2]订阅资源泄漏事件
 
@@ -97,7 +97,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"RESOURCE_OVERLIMIT","eventType":1,"p
  
 其中，resource_type字段的值为ashmem_memory，说明本次发生的资源泄漏问题属于ASHMEM内存泄漏问题。external_log字段的值为/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_1779983144774_34482.log，开发者可以通过此路径找到ASHMEM内存泄漏故障日志。
  
- 
+  
 []()[]()
 #### [h2]订阅应用终止事件
 
@@ -105,23 +105,11 @@ HiAppEvent eventInfo={"domain":"OS","name":"RESOURCE_OVERLIMIT","eventType":1,"p
   
 
 
- | 
-Reason
-   | 
-管控原因
+ | Reason  | 管控原因 
   
-  
- | 
-AshmemKiller
-   | 
-应用ASHMEM内存超过系统前台管控阈值，系统会在整机进入低内存时管控问题应用，通常表现为应用前台闪退。
-  
+ | AshmemKiller  | 应用ASHMEM内存超过系统前台管控阈值，系统会在整机进入低内存时管控问题应用，通常表现为应用前台闪退。 
  
- | 
-ResourceLeak(AshmemLeak)
-   | 
-应用ASHMEM内存超过系统周期检测阈值触发的系统管控，通常表现为应用后台冷启动。
-  
+ | ResourceLeak(AshmemLeak)  | 应用ASHMEM内存超过系统周期检测阈值触发的系统管控，通常表现为应用后台冷启动。 
   
  
  
@@ -133,19 +121,19 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
  
 其中，reason字段为AshmemKiller，foreground字段为true，说明此次应用终止是因为系统检测到应用ASHMEM内存占用超过系统前台管控阈值，触发了系统前台管控。开发者也可以通过[params字段说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-app-killed-events#params字段说明)了解更详细的故障参数说明。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Cyipk0RbRCmWCe5PRPxRNA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Ccwcbtv2QT-FC3arKESblQ/note_3.0-zh-cn.png) 
+ 
 如果应用在同一个生命周期内触发多次故障上报，那么这几次故障事件会持有相同的app_running_unique_id，开发者可以根据app_running_unique_id对应用发生的多个故障进行关联。
- 
+  
 
  
- 
+  
 []()[]()
 #### 日志规格与日志获取
 
 系统会在检测到应用发生ASHMEM内存泄漏后，通过[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)将抓取的故障日志发送给应用沙箱，开发者可以从故障事件的external_log字段中提取出日志路径，分析提取出的维测日志。
  
- 
+  
 []()[]()
 #### [h2]日志规格
 
@@ -157,23 +145,24 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 - 内存栈日志，记录了抓栈期间进程申请的ASHMEM内存的调用栈，详细信息可参考[内存栈](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-guidelines#内存栈-1)。
 
  
- 
+  
 []()[]()
 #### [h2]内存栈日志获取方法
 
-ASHMEM内存泄漏的运维态维测日志仅包含ASHMEM内存基础维测日志。如果需要进一步定位至代码行，开发者可以通过用户描述或流水日志等手段推测故障复现路径，并参考[开发态问题分析方法](#section796854014215)使用DevEco Studio的Profiler调优功能抓取相关内存调用栈日志。
+ASHMEM内存泄漏的运维态维测日志仅包含ASHMEM内存基础维测日志。如果需要进一步定位至代码行，开发者可以通过用户描述或流水日志等手段推测故障复现路径，并参考[开发态问题分析方法](#开发态问题分析方法)使用DevEco Studio的Profiler调优功能抓取相关内存调用栈日志。
  
- 
+  
 []()[]()
 #### 运维态问题分析方法
 
-对于运维态通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)感知到的资源泄漏故障，开发者可以优先参考[ASHMEM内存基础维测日志分析方法](#section170311436201)对获取到的基础维测日志进行分析，初步定界至相关业务。如果已经通过[内存栈日志获取方法](#section2689241446)获取到了应用内存栈维测日志，那么可以尝试根据[内存栈日志分析方法](#section94641340515)定位至泄漏点。
+对于运维态通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)感知到的资源泄漏故障，开发者可以优先参考[ASHMEM内存基础维测日志分析方法](#ashmem内存基础维测日志分析方法)对获取到的基础维测日志进行分析，初步定界至相关业务。如果已经通过[内存栈日志获取方法](#内存栈日志获取方法)获取到了应用内存栈维测日志，那么可以尝试根据[内存栈日志分析方法](#内存栈日志分析方法)定位至泄漏点。
  
- 
+  
 []()[]()
 #### [h2]ASHMEM内存基础维测日志分析方法
 
 在出现ASHMEM内存泄漏的场景下，开发者可借助[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/resource-leak-events)获取ASHMEM基础维测日志，并以LOGGER_MEMCHECK_PROC_INFO为关键字检索，得到如下维测日志：
+ 
 ```text
 *****************************
 LOGGER_MEMCHECK_PROC_INFO
@@ -190,57 +179,66 @@ com.example.lk	23632	        67	328330	        23632	        dev/ashmem/Create P
 ************ endl ************
 ```
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/F97IahsRTzuATDjTSiM_ug/note_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kil7YQyUQMaWhqzWKbnRgA/note_3.0-zh-cn.png) 
-
 ASHMEM内存维测日志中，一行代表申请的一个ASHMEM内存的句柄，magic是ASHMEM的唯一标识符。如果遇到两行ASHMEM的magic一致，说明两个ASHMEM句柄指向了同一块ASHMEM内存，在计算总内存占用的时候要做去重处理。
- 
+  
 
  
 开发者可以先排查Physical_size较大或者存在大量重复Physical_size的ASHMEM内存，筛选出可疑的内存块。开发者可以根据ASHMEM内存块的Ashmem_name初步排查可疑的业务。
  
-对于与PixelMap相关的ASHMEM内存，推荐开发者使用[setMemoryNameSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap#setmemorynamesync13)和[OH_PixelmapNative_SetMemoryName()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-pixelmap-native-h#oh_pixelmapnative_setmemoryname)方法自定义ASHMEM内存标签。发生ASHMEM内存泄漏问题时，开发者可以根据ASHMEM块的名字快速锁定哪张图片存在问题，反推至对应的问题组件与业务场景。
+对于与PixelMap相关的ASHMEM内存，推荐开发者使用[setMemoryNameSync()](https://developer.huawei.ditamap)和[OH_PixelmapNative_SetMemoryName()](https://developer.huawei.ditamap)方法自定义ASHMEM内存标签。发生ASHMEM内存泄漏问题时，开发者可以根据ASHMEM块的名字快速锁定哪张图片存在问题，反推至对应的问题组件与业务场景。
  
- 
+  
 []()[]()
 #### [h2]内存栈日志分析方法
 
-通过[内存栈日志获取方法](#section2689241446)获取到内存栈日志后，开发者可以将内存栈日志导入DevEco Studio中，分析其中可疑的内存调用栈，排查潜在的内存泄漏点。具体操作步骤如下：
+通过[内存栈日志获取方法](#内存栈日志获取方法)获取到内存栈日志后，开发者可以将内存栈日志导入DevEco Studio中，分析其中可疑的内存调用栈，排查潜在的内存泄漏点。具体操作步骤如下：
  
 
-- 单击下图1处导入文件按钮导入内存栈日志。
+- 
+单击下图1处导入文件按钮导入内存栈日志。
+  
 
-- 单击All Anonymous VM下的VM:ASHMem泳道查看ASHMEM内存申请的调用栈，如下图2处。
+- 
+单击All Anonymous VM下的VM:ASHMem泳道查看ASHMEM内存申请的调用栈，如下图2处。
+  
 
-- 单击下图3处Call Trees查看内存申请调用栈。
+- 
+单击下图3处Call Trees查看内存申请调用栈。
+  
 
-- 单击下图4处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
+- 
+单击下图4处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
+  
 
-- 找到异常申请的内存及其调用栈，如下图5、6处框选的内容。这里建议将Bytes从大到小排序，按照申请大小顺序排查内存调用栈，分析可疑的内存泄漏点。
+- 
+找到异常申请的内存及其调用栈，如下图5、6处框选的内容。这里建议将Bytes从大到小排序，按照申请大小顺序排查内存调用栈，分析可疑的内存泄漏点。
+  
 
-- 结合调用栈对代码进行分析，找到泄漏根因。
+- 
+结合调用栈对代码进行分析，找到泄漏根因。
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/cG1hTge_SQmRnnx2GYkJGg/zh-cn_image_0000002807502884.png)
+  
 
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/0muI0S-xTXWAVdsWwHWxCQ/zh-cn_image_0000002699731892.png)
  
-
-
-
- 
- 
+  
 []()[]()
 #### 开发态问题分析方法
 
 针对开发验证过程中遇到的ASHMEM内存泄漏问题，开发者可借助hidumper或DevEco Studio的Profiler调优功能等工具，在本地复现问题并抓取维测日志进行分析。
  
- 
+  
 []()[]()
 #### [h2]故障分析工具说明
 
 开发者如果在开发态遇到ASHMEM内存泄漏的问题可以尝试使用以下开发态工具进行分析：
  
 
-- [hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper)：开发者可以使用[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)中的"hidumper --mem pid --show-ashmem"命令获取指定进程的内存使用情况，并打印ASHMEM内存详细信息。这里获取到的ASHMEM内存详细信息等效于开发者通过运维态订阅方式拿到的ASHMEM内存泄漏故障日志，执行命令后的输出结果如下：
+- 
+[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper)：开发者可以使用[查询进程内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询进程内存)中的"hidumper --mem pid --show-ashmem"命令获取指定进程的内存使用情况，并打印ASHMEM内存详细信息。这里获取到的ASHMEM内存详细信息等效于开发者通过运维态订阅方式拿到的ASHMEM内存泄漏故障日志，执行命令后的输出结果如下：
+  
 ```screen
 # hidumper --mem 46206 --show-ashmem
 
@@ -290,30 +288,30 @@ com.example.lk  46206   65      328444  46206   dev/ashmem/XXXXXXXXXX   10484644
 com.example.lk  46206   66      328444  46206   dev/ashmem/XXXXXXXXXX   1048464400      1048465408      837709
 com.example.lk  46206   67      328444  46206   dev/ashmem/XXXXXXXXXX   1048464400      1048465408      837710
 ```
- 
+  
 开发者可以通过"Ashmem:"段落中"Total Ashmem"的值观察应用ASHMEM内存使用趋势，若该值持续增长且不回落，则说明应用存在ASHMEM内存泄漏的风险。
- 
+  
 
  
 
 - DevEco Profiler调优工具：开发者可以通过使用DevEco Studio的Profiler调优功能对应用进程的内存申请趋势以及内存申请调用栈进行分析，定位出具体泄漏点。更多功能可参考[DevEco Profiler调优工具简介](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ADC1RP7wQOe6ni_Kh6eVxQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/sxoeHhR4SO2nuK0_ZdNbpQ/note_3.0-zh-cn.png) 
+ 
 hidumper命令行工具更多用于实时观察应用的内存占用和ASHMEM内存使用情况，无法帮助开发者直接定位到内存泄漏点，更多用于脚本压测。而DevEco Studio的Profiler调优功能不仅能图形化展示应用的内存增长趋势，还可以抓取出录制过程中应用申请的内存和对应的内存调用栈。因此，推荐开发者在开发态分析问题时优先使用DevEco Studio的Profiler调优功能分析ASHMEM内存泄漏问题。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]故障分析方法
 
-开发者在调试过程中，如果遇到应用闪退或者冷启动问题，可以通过[订阅资源泄漏事件](#section84828182411)或者[订阅应用终止事件](#section19969124021018)感知当前是否发生了ASHMEM内存泄漏故障。确认问题为ASHMEM内存泄漏后，推荐开发者按照以下步骤使用DevEco Profiler调优工具定位泄漏问题：
+开发者在调试过程中，如果遇到应用闪退或者冷启动问题，可以通过[订阅资源泄漏事件](#订阅资源泄漏事件)或者[订阅应用终止事件](#订阅应用终止事件)感知当前是否发生了ASHMEM内存泄漏故障。确认问题为ASHMEM内存泄漏后，推荐开发者按照以下步骤使用DevEco Profiler调优工具定位泄漏问题：
  
 
 - 启动Allocation分析：使用DevEco Studio的Profiler工具中的Allocation功能录制应用内存数据，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations)。
 
 - 复现泄漏场景：启动抓取后，遍历可疑的泄漏场景。
 
-- 分析内存栈日志：抓取完成后，结合[内存栈日志分析方法](#section94641340515)定位内存泄漏点。
+- 分析内存栈日志：抓取完成后，结合[内存栈日志分析方法](#内存栈日志分析方法)定位内存泄漏点。

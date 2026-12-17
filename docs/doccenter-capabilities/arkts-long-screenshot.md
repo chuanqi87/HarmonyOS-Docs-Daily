@@ -21,15 +21,15 @@ List组件可以通过模拟用户滚动行为，然后使用getComponentSnapsho
  
 图 1 长截图拼接原理图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/flvpw6YmTamVhaBciSl8uQ/zh-cn_image_0000002793036940.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/E4gWcSHkQIKlHpSy1yEosQ/zh-cn_image_0000002806145282.png)
  
 长截图主要流程如下：
  
 图 2 滚动长截图流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nBsVD9KKTK6El5lyGUJWUg/zh-cn_image_0000002792876970.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/FRdc7In0T32DGlNOk8Lw2w/zh-cn_image_0000002834385039.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/mbUSiclsSK-bvMa3cghIKw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/pHM-O4NiR96vQyUtbBnGRQ/note_3.0-zh-cn.png) 
  
 在长截图的拼接过程中，所有截图会被暂时缓存到内存中。对于无限滚动或数据量较大的场景，应当限制单张截图的高度，以防止过高的内存占用影响应用性能。
   
@@ -53,7 +53,7 @@ List、Scroll、Grid、WaterFlow等滚动组件均是通过Scroller来控制组�
  
 点击“一键截图”，会生成整个列表的长截图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cUNbqowuQdW-twfjbnw5NQ/zh-cn_image_0000002821836875.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/0AFqX9OaSBycfes7uy6LQQ/zh-cn_image_0000002805985346.gif)
  
 开发流程
  
@@ -563,7 +563,7 @@ async saveSnapshot(result: SaveButtonOnClickResult): Promise<void> {
  
 点击“滚动截图”按钮后，列表将自动滚动。点击列表中的任意条目时，滚动会立即停止，并开始截取从滚动开始到停止这段时间内的数据截图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/nLDye1WuTHSI4r0OVbijiA/zh-cn_image_0000002821756879.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/T-RB5jLbRBCVj7ZVbwA4nw/zh-cn_image_0000002834465033.gif)
  
 功能实现
  

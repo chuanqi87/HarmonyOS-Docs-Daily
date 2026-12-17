@@ -21,7 +21,7 @@
      
 关键事件通知处理流程建议如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/7kltVxAxRPq9hQt2T4FIZw/zh-cn_image_0000002793039908.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Qs6gzOn8S36nVKa47e0bQg/zh-cn_image_0000002834468279.png)
      
       
 -        
@@ -53,7 +53,7 @@ IAP服务器发送退款请求关键事件通知。
      
 如开发者需接收退款关键事件通知，需要在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)中配置开发者服务器的回调地址，地址必须支持HTTPS协议且具有合法商用证书，出于安全考虑，cipher需要支持ECDHE-RSA-AES128-GCM-SHA256、ECDHE-ECDSA-AES128-GCM-SHA256、ECDHE-RSA-AES256-GCM-SHA384或ECDHE-ECDSA-AES256-GCM-SHA384中至少一种，否则无法正常接收通知消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/6q1-8025RLCaHXyy-N7DZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/nDtBmSMESbuF9X5NLeFeqw/note_3.0-zh-cn.png)       
        
 当前沙盒订单退款不支持退款申请事件通知，用户提交退款请求后，IAP服务会跳过退款审核流程，直接完成退款，同时给开发者服务器发送退款成功事件通知（NotificationSubtype：REFUND_TRANSACTION）。
       

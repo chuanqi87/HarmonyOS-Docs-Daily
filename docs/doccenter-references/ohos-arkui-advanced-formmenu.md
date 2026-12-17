@@ -22,7 +22,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/4W-sNTANQbeKExVYbOODqw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/abarnXg8SFy7OIb9Bt-meA/note_3.0-zh-cn.png)      
       
 该组件从API version 12开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
       
@@ -119,7 +119,7 @@ AddFormMenuItem(want: Want, componentId: string, options?: AddFormOptions): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/20mD2THXT0-qQykCLZeAjA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/8l49bb4OTNiNt2suF8u-fg/note_3.0-zh-cn.png)       
        
 仅在 style配置为空或不配置时，使用默认的图标和menu文字。
       
@@ -261,10 +261,10 @@ struct WidgetCard {
      
 高级自定义控件界面
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/XqFjp49PQz-DBBaSYlclsQ/zh-cn_image_0000002821839313.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/CPDDkRclSUax7P3eE7GbTg/zh-cn_image_0000002834467475.jpeg)
      
 调用高级自定义控件桌面加桌结果
      
 左侧是formBindingData为空加桌结果，右侧是formBindingData为{ data: 'share' }的加桌结果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/0eCmoK2tRP6tS9b8BXNmJw/zh-cn_image_0000002821759311.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/-RNQfrvRQ5aDeh13HbjHsg/zh-cn_image_0000002806147720.jpeg)

@@ -79,8 +79,7 @@ void onNetworkSceneChanged(NetworkBoost_NetworkScene *ns)
 
 int32_t RegisterNetSceneCallback()
 {
-    HMS_NetworkBoost_NetSceneChange callback;
-    callback = onNetworkSceneChanged;
+    HMS_NetworkBoost_NetSceneChange callback = onNetworkSceneChanged;
     // 注册回调，获取回调Id，该Id由系统返回并用于后续取消注册操作
     int32_t ret = HMS_NetworkBoost_RegisterNetSceneCallback(callback, &callbackId);
     printf("注册网络场景结果: %d, Id：%d\n", ret, callbackId);
@@ -90,7 +89,7 @@ int32_t RegisterNetSceneCallback()
       
       
 -        
-当应用业务流程结束，通过取消注册的方式取消监听网络场景识别信息。
+当应用业务流程结束，取消注册网络场景信息状态变化回调。
        
 ```cpp
 int32_t UnregisterNetSceneCallback()

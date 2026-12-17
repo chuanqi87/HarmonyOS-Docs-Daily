@@ -8,7 +8,7 @@ ArkTS卡片开发采用通用[ArkTS语言](https://developer.huawei.com/consumer
  
 如下卡片页面由DevEco Studio模板自动生成，开发者可以根据自身的业务场景进行调整。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/CnWKxL80TVyfPFkpSzQm8Q/zh-cn_image_0000002792877238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ZvRw0EbsSr6fo6_wWJF7aw/zh-cn_image_0000002834385307.png)
   
 []()[]()
 #### ArkTS卡片支持的页面能力
@@ -19,4 +19,4 @@ ArkTS卡片具备JS卡片的全量能力，并且新增了动效能力和自定�
  
 例如：以下说明表示CircleShape可在ArkTS卡片中使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/6_eAKtsVR6-kUUec7gHdfg/zh-cn_image_0000002821837145.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/NBRk1NV8Qmu3LsQtTus0NQ/zh-cn_image_0000002805985618.png)

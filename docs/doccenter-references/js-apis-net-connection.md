@@ -6,7 +6,7 @@
     
 网络连接管理提供管理网络一些基础能力，包括获取默认激活的网络、获取所有激活网络列表、获取网络能力信息等功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/K06slpZ0TG-oUv9lbQnGpg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/tRIrr1VPTzaxEz3jnt1sjA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -29,7 +29,7 @@ createNetConnection(netSpecifier?: NetSpecifier, timeout?: number): NetConnectio
      
 创建一个NetConnection对象，可用于监听网络状态。[netSpecifier](#netspecifier)表示需要监听网络的网络特征；timeout是超时时间（单位：毫秒)；netSpecifier是timeout的必要条件，两者都没有则表示关注默认网络。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/WZlMeLw1Tz-i4ebf-KRmtQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/laWDf9-ZQh20s0ktR9vKqQ/note_3.0-zh-cn.png)       
        
 若需要监听网络状态，创建一个NetConnection对象后，还需调用[register](#register)注册指定网络状态变化的通知。
       
@@ -98,7 +98,7 @@ getDefaultNet(callback: AsyncCallback<NetHandle>): void
      
 获取系统默认使用的网络句柄，包含网络ID。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/rvqldEEJTcmb3QUIidxj6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/q9kKKlCiS_-fm4NvW_jRIA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -177,7 +177,7 @@ getDefaultNet(): Promise<NetHandle>
      
 获取系统默认使用的网络句柄，包含网络ID。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/_DeFv9phRY6zheof-5tNDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/nsdtU-X0TyqVMRIUtIfw5A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -249,7 +249,7 @@ getDefaultNetSync(): NetHandle
      
 获取系统默认使用的网络句柄，包含网络ID。使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0Z0fgXaxTiWeNtW2lrMOWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/l_lRNwB-S1ynsa1LdiYmOw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -319,7 +319,7 @@ setAppHttpProxy(httpProxy: HttpProxy): void
      
 设置应用级Http代理配置信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/9OjqrauKS4-TOxCJYfZeNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/DP9n-wxzTBOm1OpI4yvL5w/note_3.0-zh-cn.png)       
        
 若需使用本接口所配置的代理信息，则需在[HttpRequestOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#httprequestoptions)字段中将usingProxy设置为true以启用代理转发。本接口仅负责配置代理规则，不校验代理服务的有效性。
       
@@ -393,7 +393,7 @@ getDefaultHttpProxy(callback: AsyncCallback<HttpProxy>): void
      
 获取网络的默认代理配置信息。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/yEzwH4rjR66grGAipMICvg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/5ELiSnTlTT6-ibInl5D3yw/note_3.0-zh-cn.png)       
        
         
 - 如果设置了全局代理，则返回全局代理配置信息。
@@ -452,7 +452,7 @@ getDefaultHttpProxy(): Promise<HttpProxy>
      
 获取网络默认的代理配置信息。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/KzEs3pZYT8uWrrq5wyhjOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/dq7BynZjR0-sQQH954rS4g/note_3.0-zh-cn.png)       
        
         
 - 如果设置了全局代理，则返回全局代理配置信息。
@@ -665,7 +665,7 @@ setAppNet(netHandle: NetHandle, callback: AsyncCallback<void>): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YIBcs33dR46xYpEIX0pE4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/MCybqulOQk-l1wL7cz8MMA/note_3.0-zh-cn.png)       
        
 当应用不再使用该网络或者该网络不可用时，需要解除App和指定网络的绑定关系，以免导致应用无法上网。
        
@@ -779,7 +779,7 @@ setAppNet(netHandle: NetHandle): Promise<void>
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8QHMXfVzSJCu2uNzMOSPLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/LecImGb7QDmvLZSwAmAb2g/note_3.0-zh-cn.png)       
        
 当应用不再使用该网络或者该网络不可用时，需要解除App和指定网络的绑定关系，以免导致应用无法上网。
        
@@ -1744,7 +1744,7 @@ reportNetConnected(netHandle: NetHandle, callback: AsyncCallback<void>): void
      
 向网络管理上报网络处于可用状态。使用callback方式异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/CCcloR6JTWqBfmfvdEhUDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/_3qmV9ppRCif5va4JkV6kw/note_3.0-zh-cn.png)       
        
 该接口用于浏览器连接portal网络，网络认证成功后，向网络管理上报网络连接成功，网络管理会触发网络探测，更新网络状态。
       
@@ -2227,7 +2227,7 @@ addCustomDnsRule(host: string, ip: Array<string>, callback: AsyncCallback<void>)
      
 为当前应用程序添加自定义host和对应的IP地址的映射。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/rFpkr3P_RHWzmXmijBqdog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/VvYj2gPOSbyzANX8J_avkQ/note_3.0-zh-cn.png)       
        
 不需要时可调用[removeCustomDnsRule](#connectionremovecustomdnsrule11)删除某一条自定义规则或调用[clearCustomDnsRules](#connectionclearcustomdnsrules11)删除当前应用程序的所有的自定义DNS规则 。
        
@@ -2300,7 +2300,7 @@ addCustomDnsRule(host: string, ip: Array<string>): Promise<void>
      
 为当前应用程序添加自定义host和对应的IP地址的映射。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/iFPDWuzZSSupy80dSlD3Dw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/D6JjnVX5Qj638224r8Xn4A/note_3.0-zh-cn.png)       
        
 不需要时可调用[removeCustomDnsRule](#connectionremovecustomdnsrule11)删除某一条自定义规则或调用[clearCustomDnsRules](#connectionclearcustomdnsrules11)删除当前应用程序的所有的自定义DNS规则 。
        
@@ -2377,7 +2377,7 @@ removeCustomDnsRule(host: string, callback: AsyncCallback<void>): void
      
 删除当前应用程序中对应host的自定义DNS规则。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/FUcii4ayROmOn2L6XyOyvw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/LWN1KynWRT2knu1hHaRCcg/note_3.0-zh-cn.png)       
        
 删除前需确认当前无线程正在使用该自定义规则，以避免冲突。
        
@@ -2446,7 +2446,7 @@ removeCustomDnsRule(host: string): Promise<void>
      
 删除当前应用程序中对应host的自定义DNS规则。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/vWkKQiwxTmOBvH55I31crQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Qj4jpKv6TomUnQGaGV4Gqg/note_3.0-zh-cn.png)       
        
 删除前需确认当前无线程正在使用该自定义规则，以避免冲突。
        
@@ -2523,7 +2523,7 @@ clearCustomDnsRules(callback: AsyncCallback<void>): void
      
 删除当前应用程序的所有的自定义DNS规则。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/G2oID4lFTFKGrGwGr0Tygg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/OVmHm-OiQDetMRa-OXcn8w/note_3.0-zh-cn.png)       
        
 删除前需确认当前无线程正在使用当前存在的自定义规则，以避免冲突。
        
@@ -2588,7 +2588,7 @@ clearCustomDnsRules(): Promise<void>
      
 删除当前应用程序的所有的自定义DNS规则。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/BH4dbsDSTQmbEFXg0chmCg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/h9xSR4FhTBuKU8rM318yNw/note_3.0-zh-cn.png)       
        
 删除前需确认当前无线程正在使用当前存在的自定义规则，以避免冲突。
        
@@ -2649,7 +2649,7 @@ setPacFileUrl(pacFileUrl: string): void
      
 设置PAC脚本（Proxy Auto-Configuration Script，代理自动配置脚本）的URL地址，并启动PAC代理能力，比如：http://127.0.0.1:21998/PacProxyScript.pac。可通过调用[findProxyForUrl](#connectionfindproxyforurl20)解析URL地址来获取代理信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/6jRSwDlPTKaAUdA7Hr2jEg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/XV6TNg0FQBqXmq3sOV1pMw/caution_3.0-zh-cn.png)       
        
         
 -          
@@ -2747,7 +2747,7 @@ findProxyForUrl(url: string): string
      
 通过设置的PAC脚本，解析指定的URL代理地址，返回对应的PAC代理信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/H3RBdOS0SuqNCV3AU4XbRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/frI_qDViT5aoH-H4E6zS2w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2802,7 +2802,7 @@ setPacUrl(pacUrl: string): void
      
 设置系统级代理自动配置（Proxy Auto Config，PAC）脚本地址。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/37kqtLuCRYSroeY7Sdp4fw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/plNzlyABTG-wpVmkEWowpw/note_3.0-zh-cn.png)       
        
 只支持设置脚本地址，不支持解析和启用代理功能，如需设置脚本并启用代理，则可调用[setPacFileUrl](#connectionsetpacfileurl20)接口。
       
@@ -2899,7 +2899,7 @@ setNetExtAttribute(netHandle: NetHandle, netExtAttribute: string): Promise<void>
      
 为netHandle对应的网络设置扩展属性，标识网络的安全级别。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/d_DXO2IKToiisrmi6Fmshw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/b3mN3s6hT3SFLQSFmqDf7g/note_3.0-zh-cn.png)       
        
 该接口所需的权限目前仅支持PC设备。
       
@@ -2977,7 +2977,7 @@ setNetExtAttributeSync(netHandle: NetHandle, netExtAttribute: string): void
      
 为netHandle对应的网络设置扩展属性，标识网络的安全级别。使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/WXI1DfSJQe2bR7V3UukJPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/j6yXq1vET7OYMlyF15wYsQ/note_3.0-zh-cn.png)       
        
 该接口所需的权限目前仅支持PC设备。
       
@@ -3170,7 +3170,7 @@ getIpNeighTable(): Promise<Array<NetIpMacInfo>>
      
 获取本地设备IP邻居表条目信息，包括IPv4和IPv6，每个条目信息包括IP地址、MAC地址、网卡名。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/L5mNgNvUTgK01v2G12lGYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/C-CBWYSnQzKzG_H3RZG4GQ/note_3.0-zh-cn.png)       
        
 该接口获取IP邻居表的缓存的数据，并非局域网内所有连接的数据。
        
@@ -3233,7 +3233,7 @@ getConnectOwnerUid(protocol: ProtocolType, local: NetAddress, remote: NetAddress
      
 用于查询发起指定网络连接的应用UID。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/lEwmPz_ZSym0hY6aa-ilxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LP57tpc1RXu4SqygA3N0ug/note_3.0-zh-cn.png)       
        
         
 - 该接口仅限在VPN应用中调用。
@@ -3317,7 +3317,7 @@ getConnectOwnerUidSync(protocol: ProtocolType, local: NetAddress, remote: NetAdd
      
 用于查询发起指定网络连接的应用UID。使用同步方式返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/zgXls8xYQhiSfB2KBa0tsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/iJtzgp7BS_6mqxnBeovuJw/note_3.0-zh-cn.png)       
        
         
 - 该接口仅限在VPN应用中调用。
@@ -3405,7 +3405,7 @@ getDnsAscii(host: string, flag?: ConversionProcess): string
      
 将Unicode编码形式的主机名转换为ASCII编码形式，并可通过可选的转换流程参数（conversionProcess）控制转换行为。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/88f6nywtSp6oEYf0cDhBhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/FALlkoGBT9q6u90lE8c3Lg/note_3.0-zh-cn.png)       
        
 conversionProcess设置为NO_CONFIGURATION时，只能转换已正式分配含义的Unicode字符所对应的域名。
        
@@ -3535,7 +3535,7 @@ getSystemNetPortStates(): Promise<NetPortStatesInfo>
      
 获取系统当前监听的所有TCP、UDP端口信息，以及监听端口进程的PID、UID，支持IPv4和IPv6。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/tGF9CR3LQjCam7LGoZBOwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/gCsiURqySxWEpzPsl0b2pA/note_3.0-zh-cn.png)       
        
 该接口获取系统当前监听的TCP、UDP端口信息，详细字段包括：
        
@@ -3612,7 +3612,7 @@ queryTraceRoute(destination: string, option?: TraceRouteOptions): Promise<TraceR
      
 查询网络路由跟踪信息，使用Promise方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/AQHgVmE4QIGGgfFesNfHvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/C-Yz7juNQoe1ATuOhMKpTw/note_3.0-zh-cn.png)       
        
 应用调用该接口需申请精确位置权限。根据[申请位置权限开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/location-permission-guidelines)，调用方需同时申请ohos.permission.APPROXIMATELY_LOCATION和ohos.permission.LOCATION。
       
@@ -3691,7 +3691,7 @@ queryProbeResult(destination: string, duration: number): Promise<ProbeResultInfo
      
 查询网络探测结果。若出现异常（例如断网），导致发送请求失败，则接口会立即返回，不再进行后续探测。本接口使用Promise方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/jnMqawfeSSK2_hrBSdZRtg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/yStVCiXrQF2imK-ENA_o_w/note_3.0-zh-cn.png)       
        
 此接口用于对目标主机进行一段持续时间的网络探测，以获取丢包率和RTT信息。
       
@@ -3767,7 +3767,7 @@ refreshGlobalHttpProxy(): Promise<HttpProxy>
      
 通知系统重新认证全局代理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/mb4Tji6NTJ2bpK6tx4JUDQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/b50D67tsSiyrTBFuBHEudA/note_3.0-zh-cn.png)       
        
 若当前未配置全局代理或代理配置信息有误（例如未正确配置username和password），则会抛出2100003错误码。可通过[getDefaultHttpProxy](#connectiongetdefaulthttpproxy10)接口查询当前代理配置信息。
       
@@ -3826,7 +3826,7 @@ connection.refreshGlobalHttpProxy().then((data: connection.HttpProxy) => {
      
 网络连接对象类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/O37HFK1dTkiig44EQ_mPPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/USxoxjtXTWGnYPbrTfnFyg/note_3.0-zh-cn.png)       
        
 （1）设备从无网络状态转变为有网络状态时，将触发[on('netAvailable')](#onnetavailable)事件、[on('netCapabilitiesChange')](#onnetcapabilitieschange)事件和[on('netConnectionPropertiesChange')](#onnetconnectionpropertieschange)事件；
        
@@ -3846,7 +3846,7 @@ register(callback: AsyncCallback<void>): void
      
 订阅指定网络状态变化的通知。如需监听特定事件，确保调用on监听事件后再调用register进行注册。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/2qybZ9myRaWoEBbpCGIi7A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/WZ2RxuJ0T6yVtfDObq0ERA/caution_3.0-zh-cn.png)       
        
 使用完register接口后需要及时调用[unregister](#unregister)取消注册。
       
@@ -3932,6 +3932,12 @@ unregister(callback: AsyncCallback<void>): void
                
           | 错误码ID          | 错误信息        
                       
+          | 201          |           
+Permission denied.
+          
+适用版本：8-11
+                 
+        
           | 401          | Parameter error.        
         
           | 2100002          | Failed to connect to the service.        
@@ -5330,7 +5336,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
      
 网络连接信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/f69yCQpVT8We07JtTRlYwg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/W9V6PHabQamCXOQskrUKiw/caution_3.0-zh-cn.png)       
        
 linkAddresses、routes和dnses可能为空，需要做好空值保护，建议使用前先判断对象是否存在。
       

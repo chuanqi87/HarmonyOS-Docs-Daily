@@ -123,7 +123,7 @@
   
 整理web-view需要用到的相关域名，进入[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/) - 应用管理左侧 - 基础服务 - 元服务域名管理。按照提示进行填写。填写完成后打开“手机设置 - 应用与元服务”，删掉正在开发的元服务，重新启动应用。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/d8gdsgzSRua6DklBs3-9ZA/zh-cn_image_0000002825599537.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/lCQTrCPKS16qKnRgmkY3Dw/zh-cn_image_0000002835582935.png)
   
 
  
@@ -177,7 +177,7 @@ uni.authorize({
 
 当提交审核报错时，请检查华为后台隐私政策中 “设备权限调用” 是否填写完整。即检查代码中module.json5中的requestPermissions字段和HarmonyOS 开发者中心后台的隐私协议权限第二条的设备权限调用是否严格一致。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/j1cm9vp5QIatc07vbZg26A/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/p-ON-XdDRzK7GHW5IeF1VQ/caution_3.0-zh-cn.png) 
  
 
 - 

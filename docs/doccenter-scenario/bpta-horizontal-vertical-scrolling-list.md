@@ -11,7 +11,7 @@
  
 然而，当表格需要同时支持纵向和横向滚动（下文简称为双向滚动）时，单一列表组件无法满足需求。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/SrBYZbLtR8GgEkyG32qmlg/zh-cn_image_0000002683157325.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/SqFFnKLxT_ah9K8Zhszipg/zh-cn_image_0000002806947854.gif)
  
 本文基于List组件和Scroller控制器，封装核心组件[DualScrollTable](https://gitcode.com/HarmonyOS_Samples/DualScrollList/blob/master/tableview/src/main/ets/components/DualScrollTable.ets)（双向滚动列表组件）。提供满足基础功能的双向滚动列表解决方案，助力开发者快速实现表格双向滚动功能。
  
@@ -47,7 +47,7 @@
  
 列表整体布局结构如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ALzHowggQV2fLYkeNz1G7A/zh-cn_image_0000002652957852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/6-TeB7DgTQiWheVP7BBIdA/zh-cn_image_0000002835387515.png)
  
  
 []()[]()
@@ -71,7 +71,7 @@
 
 同步滚动时序图，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Q_xwkQJZRGOSyRD7DsEF3A/zh-cn_image_0000002653117762.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/s_szNGw1SrmHcjqC0i0cSQ/zh-cn_image_0000002807107766.png)
  
 
 - 横向滚动TopList时，通过[onScrollFrameBegin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#onscrollframebegin9)回调方法拦截滚动偏移量，调用RightList的[scrollTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrollto)方法同步横向滚动。
@@ -150,7 +150,7 @@ export class TableRow {
 }
 ```
  
-在DualScrollTable中定义TableSceneConfig接口用于自定义表格样式，包括是否显示分割线、表格宽高等。
+在DualScrollTable中定义TableSceneConfig()接口用于自定义表格样式，包括是否显示分割线、表格宽高等。
  
 ```screen
 /**
@@ -557,7 +557,7 @@ private scrollToY(scroller: Scroller, yOffset: number): void {
  
 在股票行情场景中，多只股票的最新价、涨跌额、涨跌幅等指标需要横向排列展示。该场景不启用分组标题和列分割线，表格布局尺寸更紧凑。股票信息表如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/eTsahZmzQ6G6DHrWWB8uug/zh-cn_image_0000002682997519.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/qOslirTUTmOFJEz1vKLMeg/zh-cn_image_0000002835387521.gif)
  
 []()[]()
 #### [h2]开发步骤
@@ -714,7 +714,7 @@ struct StockInfoTable {
  
 左侧参数名称与右侧数据行纵向同步滚动，顶部车型名称与底部数据列横向同步滚动。汽车参数表如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/zOKQAtdJSfSBnEmljkfcXA/zh-cn_image_0000002683157331.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/lFZfnJ6OQMi_j8a3KvwShw/zh-cn_image_0000002806947850.gif)
  
 []()[]()
 #### [h2]开发步骤
@@ -826,7 +826,7 @@ struct CarSpecTable {
  
 本示例通过Frame分析结果显示，卡顿帧数为0，滚动过程流畅，无卡顿或掉帧现象。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ae0-DHsNQ_-yZ4agbEy7IQ/zh-cn_image_0000002652957856.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hJKhLdf4SteNkfjy1vsb8g/zh-cn_image_0000002835547491.png)
  
  
 []()[]()

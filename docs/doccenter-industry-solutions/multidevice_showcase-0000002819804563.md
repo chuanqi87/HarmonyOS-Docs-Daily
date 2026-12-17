@@ -9,7 +9,7 @@
 
 “一次开发，多端部署”（下称“一多”）是HarmonyOS的开发理念之一：一套工程代码，部署到手机、折叠屏、平板等多种形态的设备上。本文聚焦一多中的“页面自适应”——同一套ArkTS声明式UI代码，随屏幕尺寸、横竖方向、折叠状态等窗口变化自适应调整布局，为不同设备提供一致的交互体验。
  
-全文围绕四个场景，以购物类应用的形式展开：
+全文围绕七个场景，以购物类应用的形式展开：
   
 
 
@@ -22,7 +22,7 @@
  | 
 轮播图
    | 
-分屏平铺 / 封面流 / 区域拉伸三种[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)方式，通过displayCount、容器高度、宽高比等几何参数随[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)联动
+分屏平铺 / 封面流 / 区域拉伸三种[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)方式：分屏平铺按[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)调每屏张数，封面流按断点算容器高，区域拉伸宽屏把高度钉在手机端、由预缩放lattice的拉伸带横向铺满
   
  
  | 
@@ -42,26 +42,88 @@ GridRow[栅格](https://developer.huawei.com/consumer/cn/doc/doccenter-reference
    | 
 悬停分栏 + 预览窗口旋转锁定 + 拍照/扫码双模式 + 智感握姿镜像 + 横竖屏按钮重排
   
+ 
+ | 
+启动引导页
+   | 
+启动后轮播引导：沉浸式视频（单解码器同帧双绘制：全屏模糊氛围层 + 原比例前景层）、图片区域拉伸
+  
+ 
+ | 
+金刚区宫格
+   | 
+轮播图下方的功能入口宫格：Swiper分页、列数随断点增减、高度按当前页行数实时收缩
+  
+ 
+ | 
+导航页签与列表页
+   | 
+主框架双层Navigation：竖屏底部页签 / 宽窗侧边页签栏 / 悬浮胶囊三种导航形态（双击页签按样式序列切换，胶囊带[沉浸光感](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense-overview)材质与自动反色、页签标题栏同步玻璃材质，列表内容从磨砂玻璃下穿过）；页签内容WaterFlow列表列数随断点2/3/4/5列自适应
+  
   
  
  
  
 []()[]()
-#### 效果预览
+#### [h2]基础能力速览
+ 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/KHbi2IiIRneUQiH5d4GvXg/zh-cn_image_0000002791298824.png) 
+
+ | 
+能力
+   | 
+要点
+  
+  
+ | 
+响应式状态体系
+   | 
+WindowUtil单例把windowSizeChange / avoidAreaChange汇聚为@Trace数据源，页面在@Computed / build()中订阅即自动刷新；折叠态由相机页直订display API（foldStatusChange / getFoldStatus）
+  
+ 
+ | 
+断点体系
+   | 
+宽度断点XS~XL驱动列数、分栏、弹窗形态；高度断点HEIGHT_SM判横扁形态，宽×高组合判定避免双折叠近方形误判；断点取值统一经WidthBreakpointType工具类
+  
+ 
+ | 
+沉浸式与安全区
+   | 
+全局setWindowLayoutFullScreen(true)；固定UI叠加topAvoidVp等避让值，滚动容器用contentEndOffset避让尾部安全区，挖孔判定用纯cutout条带值
+  
+ 
+ | 
+窗口尺寸监听
+   | 
+on('windowSizeChange')150ms节流（出自[官方FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-app-framework-multi-device-1)），@Trace同值不刷新实现断点去重（[响应式布局最佳实践](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)）
+  
+ 
+ | 
+深色主题
+   | 
+resources/dark/双份颜色资源+语义色，COLOR_MODE_NOT_SET跟随系统深浅色开关
+  
+  
+ 
+ 
+ 
+[]()[]()
+#### [h2]效果预览
+
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/aM1iaNSORRmJPTHtNsBpzQ/zh-cn_image_0000002791298824.png) 
  
 各场景的完整效果截图与实现见对应章节。
  
  
 []()[]()
-#### 关键场景：轮播图
+#### 轮播图
 
  
 []()[]()
 #### [h2]场景描述
 
-轮播图承载首页推广位的内容展示。本示例以购物类应用首页为例，基于[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)提供三种呈现——分屏平铺、封面流、区域拉伸，分别适合"素材充足并排展示"、"单卡聚焦、相邻露边"、"单图宽屏压缩高度"的内容形态。
+轮播图承载首页推广位的内容展示。本示例以购物类应用首页为例，基于[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)提供三种呈现——分屏平铺、封面流、区域拉伸，分别适合"素材充足并排展示"、"单卡聚焦、相邻露边"、"单图宽屏钉高铺满"的内容形态。
  
  
 []()[]()
@@ -76,28 +138,28 @@ GridRow[栅格](https://developer.huawei.com/consumer/cn/doc/doccenter-reference
 
 
  | 
-折叠外屏·竖屏（SM，每屏1张）
+外屏竖窗（SM，每屏1张）
    | 
-展开内屏·宽屏（LG，每屏3张）
+内屏宽窗（LG，每屏3张）
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/jnW0S4RdTva9NKjB8oJV_A/zh-cn_image_0000002820019787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/LFRHE9RzTKasYLWDF6g_0Q/zh-cn_image_0000002820019787.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/F-Dbx0qNTwu1L9UqSIawKg/zh-cn_image_0000002820019795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/4NWngfnjTnqvZm7pDCSLwA/zh-cn_image_0000002820019795.png)
   
   
  
  
 实现原理
  
-通过displayCount(n, swipeByGroup)让Swiper每屏同时展示n张图片，n由宽度断点决定——SM每屏1张、MD 2张、LG 3张、XL 4张，大屏信息密度随屏幕宽度提升。容器高度=单卡宽度÷素材宽高比（单卡宽度为扣除(n−1)×itemSpace间距后的均分值），任意断点下图片比例一致。
+通过displayCount(n, swipeByGroup)让Swiper每屏同时展示n张图片，n由宽度断点决定——SM每屏1张、MD 2张、LG与XL 3张，大屏信息密度随屏幕宽度提升。容器高度=单卡宽度÷素材宽高比（单卡宽度为扣除(n−1)×itemSpace间距后的均分值），任意断点下图片比例一致。
  
-每屏张数由WidthBreakpointType按宽度断点取值（1/2/3/4），直接绑定到displayCount(n, true)；swipeByGroup: true使每次滑动移动一组（n张），翻页节奏与并排展示一致。
+每屏张数由AppTheme.bannerDisplayCount按宽度断点取值（1/2/3/3），直接绑定到displayCount(n, true)；swipeByGroup: true使每次滑动移动一组（n张），翻页节奏与并排展示一致。
  
 开发步骤
  
-Swiper根据WidthBreakpointType的取值设置每屏展示张数，实现并排平铺：
+Swiper根据AppTheme.bannerDisplayCount的取值设置每屏展示张数，实现并排平铺：
  
 ```ts
 Swiper() {
@@ -116,7 +178,6 @@ Swiper() {
 .onAreaChange((oldArea: Area, newArea: Area) => {
   const width = newArea.width as number;
   if (width > 0 && width !== this.measuredWidth) {
-    // ...
     this.measuredWidth = width;
   }
 })
@@ -136,7 +197,7 @@ Swiper() {
  
 效果预览
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/hIlFwDaQRsOQ3KICOI7igw/zh-cn_image_0000002791143726.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/XTatdjuQR-SlOXVjRv7DMg/zh-cn_image_0000002791143726.png) 
  
 实现原理
  
@@ -149,64 +210,19 @@ displayCount(1)单卡聚焦，prevMargin / nextMargin让左右相邻卡探出容
 参数计算实现为CoverFlowBanner.ets的私有方法：
  
 ```ts
-// Cover-flow banner: displayCount(1) with prev/nextMargin to peek side cards
-import { WindowUtil } from '../../utils/WindowUtil';
-import { Logger } from '../../utils/Logger';
-import { LogTagConstants } from '../../common/AppConstants';
-
-const TAG: string = LogTagConstants.HOME_PAGE;
-
-const BANNER_ASPECT_RATIO: number = 3;
-const ITEM_SPACE_VP: number = 8;
-
-@ComponentV2
-export struct CoverFlowBanner {
-  @Require @Param images: Resource[];
-  @Local measuredWidth: number = 0;
-
-  private isLandscapeLike(): boolean {
-    return WindowUtil.getInstance().widthBp !== WidthBreakpoint.WIDTH_SM;
+private boxHeight(): number {
+  if (this.measuredWidth <= 0) {
+    return 0;
   }
+  return this.measuredWidth * AppTheme.coverFlowHeightRatio;
+}
 
-  private boxHeight(): number {
-    if (this.measuredWidth <= 0) {
-      return 0;
-    }
-    if (this.isLandscapeLike()) {
-      return this.measuredWidth / 4.5;
-    }
-    return this.measuredWidth / BANNER_ASPECT_RATIO;
-  }
+private cardWidth(): number {
+  return this.boxHeight() * BANNER_ASPECT_RATIO;
+}
 
-  private cardWidth(): number {
-    return this.boxHeight() * BANNER_ASPECT_RATIO;
-  }
-
-  private sideMargin(): number {
-    return Math.max(0, (this.measuredWidth - this.cardWidth()) / 2);
-  }
-
-  // Rawfile path embedded in the key so swapping the language-specific image set
-  // produces new keys and ForEach rebuilds the items instead of reusing stale ones
-  private rawKey(res: Resource): string {
-    const params: Array<string | number> | undefined = res.params;
-    if (params && params.length > 0) {
-      return `${params[0]}`;
-    }
-    return '';
-  }
-
-  build() {
-    Swiper() {
-      // ...
-    }
-    .width('100%')
-    .height(this.boxHeight())
-    .displayCount(1)
-    .prevMargin(this.sideMargin())
-    .nextMargin(this.sideMargin())
-    // ...
-  }
+private sideMargin(): number {
+  return Math.max(0, (this.measuredWidth - this.cardWidth()) / 2);
 }
 ```
  
@@ -230,52 +246,68 @@ Swiper() {
 
 场景描述
  
-适合单张大图的推广位（活动主入口、品牌推广等），宽屏下需压缩高度展示，适用于素材简洁、内容简单的图片。
+适合单张大图的推广位（活动主入口、品牌推广等）：宽屏下容器宽度铺满、高度钉在手机端高度不随屏宽变化，宽度增量全部由拉伸带吸收——素材内容等比缩放，文字与关键图形不变形。
  
 效果预览
   
 
 
  | 
-单屏竖窗（3:1 原比例）
+外屏竖窗
    | 
-展开内屏宽窗（压缩至 6:1）
+内屏宽窗
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/V5r8F_joTgO02hCskkAZ8w/zh-cn_image_0000002819864281.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4lBt3GUuRECJEsm2I2xClw/zh-cn_image_0000002827085031.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/LzB8ZhW9QOKO3843MeGIqA/zh-cn_image_0000002820024295.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Yk9WpYw1SQ2_l9MII37P9w/zh-cn_image_0000002826925265.png)
   
   
  
  
 实现原理
  
-区域拉伸方案在宽屏（MD+）让容器宽度铺满、高度减半（3:1→6:1），压缩量由resizable(lattice)九宫格的拉伸区域承担——文字与关键图形所在区域不变形。lattice分割点按原图像素声明，onComplete拿到原图实际尺寸后生成；纵向分割点为空时图片渲染空白，纵向给上下两个固定点。
+lattice固定格的语义是"源像素1:1"：[官方Lattice文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-lattice)写明固定格按原始尺寸绘制、仅在目标放不下固定格时才整体缩小，没有任何等比缩放模式可配（objectFit也不参与lattice映射）。由此得到两个推论：
  
-分割点数量是硬约束：fXCount、fYCount取值范围均为[0,5]（[官方Lattice文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-lattice)），超限会在createImageLattice创建时抛401，不会静默降级。
+
+- 容器高度与素材源高成比例失调时，横向固定列保持1:1、纵向被整体压缩，内容会被竖向压扁——这是区域拉伸方案最容易踩的形变根源；
+
+- 解法是预缩放对齐：把rawfile按"目标px÷源高"的系数s解码成一张钉高中间图（createPixelMap({desiredSize})），固定格落在中间图上正好等于容器尺度，内容等比缩放、纵向零压缩；拉伸带坐标同乘s后生成分割点。中间图按路径@高度缓存，折叠开合（密度变化）按新高度重解码一次，切换页签复用缓存。
+
  
-拉伸带按素材声明为数据（StretchImage { image, xBands?, yBands? }，源像素），缺省yBands时纵向为"上下固定缘+中间整行拉伸"。照片类、图案复杂的素材，如果拉伸区域配置不当，会让关键内容变形。
+组件契约保持"属性进、内部自治"：调用方只传images（拉伸带按原图像素坐标声明）与可选的bannerHeightVp。
+ 
+```ts
+// pinned phone banner height; omit bannerHeightVp to follow the source image height
+StretchBanner({ images: this.stretchImages, bannerHeightVp: 120 })
+```
+ 
+不传高度时容器高=图片源像素高的vp等值（getImageInfo只读头信息、不解码像素），此时不需要中间图也不需要坐标换算——s=1时lattice语义天然对齐，固定格以原始大小直接落地。
+ 
+分割点数量是硬约束：fXCount、fYCount取值范围均为[0,5]，超限会在createImageLattice创建时抛401，不会静默降级。拉伸带按素材声明为数据（StretchImage { image, xBands?, yBands? }，源像素），缺省yBands时纵向为"上下固定缘+中间整行拉伸"；照片类、图案复杂的素材，如果拉伸区域配置不当，会让关键内容变形。
  
 开发步骤
  
-Image按声明的拉伸带生成九宫格、在onComplete回传原图尺寸：
+Image按声明的拉伸带生成九宫格、在onComplete回传原图尺寸。
  
 ```ts
-Image(item.image)
+Image(this.entry ? this.entry.pm : this.item.image)
   // ...
   .objectFit(ImageFit.Fill)
   .autoResize(false)
-  .resizable(makeLattice(this.sizes[idx][0], this.sizes[idx][1], item.xBands, item.yBands))
-  .onComplete((msg) => {
-    this.captureSize(idx, msg?.width ?? 0, msg?.height ?? 0);
-  })
+  .resizable(makeLattice(
+    this.imgWidth(),
+    this.imgHeight(),
+    scaleBands(this.item.xBands, this.bandScale()),
+    scaleBands(this.item.yBands, this.bandScale())))
 ```
+ 
+异步加载可能存在@Builder按值传参不响应状态更新的现象。中间图异步解码完成前，Builder已用undefined渲染了兜底图，之后父组件状态更新不会重刷Builder内容（官方文档明确按值传递不触发刷新）——加载完成后的切换必须由V2子组件的@Param更新驱动，本例的StretchLatticeImage子组件即为此而设。
  
  
 []()[]()
-#### 关键场景：弹窗
+#### 弹窗
 
  
 []()[]()
@@ -292,15 +324,15 @@ Image(item.image)
 
 
  | 
-底部弹窗（折叠外屏竖窗）
+底部弹窗（外屏竖窗）
    | 
-居中弹窗（展开内屏宽窗）
+居中弹窗（内屏宽窗）
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/45-Q8tJQQjCnadrXSNIM4A/zh-cn_image_0000002819869857.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Pe29Ts91RxOQIbVAW71jig/zh-cn_image_0000002819869857.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/p4vyCZ4jTNiV0wCQg3E_Eg/zh-cn_image_0000002819869863.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KVoNYaSBTDC4wpK2ExNUig/zh-cn_image_0000002819869863.png)
   
   
  
@@ -322,7 +354,7 @@ $$双向绑定让Sheet内下拉/遮罩等手势关闭时回写itemSheetVisible�
 #### [h2]开发步骤
 
 
-- 弹窗类型选择：实现位于components/dialog/ItemDialog.ets（两种呈现的内容组件）与components/list/CategoryPage.ets（打开/关闭/接续）。呈现方式可依据useCenterDialog确定：
+- 弹窗类型选择：实现位于components/dialog/ItemDialog.ets（两种呈现的内容组件）与components/list/CategoryPage.ets（打开/关闭/接续）。呈现方式可依据useCenterDialog确定。
 ```ts
 @Computed
 get useCenterDialog(): boolean {
@@ -335,15 +367,17 @@ get useCenterDialog(): boolean {
 ```
  
 
-- 底部弹窗（竖向窗口）：bindSheet绑定底部弹出面板，内容上下布局：产品图在上、参数列表在下，上划时产品图随滚动同步收缩并左对齐、商品标题渐显；showClose使用组件关闭按钮（居中弹窗组件无关闭按钮，需自绘）。
+- 底部弹窗（竖向窗口）：bindSheet绑定底部弹出面板，内容上下布局：产品图在上、参数列表在下，上划时产品图随滚动同步收缩并左对齐、商品标题渐显；产品图收起后经showClose显示组件关闭按钮（居中弹窗组件无关闭按钮，需自绘）。
 ```ts
-Refresh({ refreshing: $$this.refreshing }) {
+Refresh({ refreshing: $$this.refreshing, refreshingContent: this.refreshIndicator }) {
   // ...
 }
 // ...
+.refreshOffset(this.refreshTriggerVp())
+// ...
 .bindSheet($$this.itemSheetVisible, this.ItemSheetBuilder(), {
-  height: sheetHeight(),
-  showClose: true
+  height: `${AppTheme.sheetHeightPercent}%`,
+  showClose: this.sheetCollapsed
 })
 ```
  
@@ -378,6 +412,8 @@ private closeItemDialog(): void {
 }
 ```
  
+窗口形态变化时按新形态重新拉起弹窗，会话号与会话关闭检查保证旧弹窗的关闭回调不会误关新弹窗。
+ 
 ```ts
 @Monitor('useCenterDialog')
 onDialogPresentationChange(monitor: IMonitor): void {
@@ -401,7 +437,7 @@ onDialogPresentationChange(monitor: IMonitor): void {
  
  
 []()[]()
-#### 关键场景：表单
+#### 表单
 
  
 []()[]()
@@ -416,15 +452,15 @@ onDialogPresentationChange(monitor: IMonitor): void {
 
 
  | 
-竖窗（外屏竖向，上下堆叠）
+外屏竖窗（上下堆叠）
    | 
-宽横窗（内屏横向，左右分栏）
+内屏横窗（左右分栏）
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/jZRtj14QRXKsJKBpsgJNIA/zh-cn_image_0000002791152042.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/eaSHZRruQFKh0br3gUQDgg/zh-cn_image_0000002791152042.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/grQ8FU_0RHS1u8qL_FUxvA/zh-cn_image_0000002819872019.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/RVsCuKpxRiinxvJJnuaB1w/zh-cn_image_0000002819872019.png)
   
   
  
@@ -454,33 +490,34 @@ export function isLoginSplitLayout(): boolean {
 }
 ```
  
-LoginPage根据该判定结果编排12列栅格——品牌区与表单区各占一个GridCol，span随分栏状态在6/12列间切换：
+LoginPage根据该判定结果编排12列栅格——品牌区与表单区各占一个GridCol，span随分栏状态在6/12列间切换。
  
 ```ts
-GridRow({ columns: 12, gutter: { x: 12, y: 12 } }) {
-GridCol({ span: isLoginSplitLayout() ? 6 : 12 }) {
-  Column() {
-    LoginBrandArea()
+  GridRow({ columns: 12, gutter: { x: 12, y: 12 } }) {
+  GridCol({ span: isLoginSplitLayout() ? 6 : 12 }) {
+    Column() {
+      LoginBrandArea()
+    }
+    // ...
   }
-  // ...
-}
-.height(this.brandAreaHeight())
+  .height(this.brandAreaHeight())
 
-GridCol({ span: isLoginSplitLayout() ? 6 : 12 }) {
-  // ...
+  GridCol({ span: isLoginSplitLayout() ? 6 : 12 }) {
+    // ...
+  }
+  .height(isLoginSplitLayout() ? '100%' : undefined)
 }
-.height(isLoginSplitLayout() ? '100%' : undefined)
 ```
  
 
-- 矮屏紧凑模式：表单区外层Scroll + constraintSize({ minHeight: '100%' })：无键盘时内容占满视口（保留分栏垂直居中），键盘压缩后自然高度超出、可滚动兜底。
+- 矮屏紧凑模式：表单区外层Scroll + constraintSize({ minHeight: '100%' })：无键盘时内容占满视口（保留分栏垂直居中），键盘压缩后自然高度超出、可滚动兜底。键盘避让取全局KeyboardAvoidMode.RESIZE（键盘弹起压缩窗口高度；默认OFFSET模式在小屏会把顶部内容推出屏外），配合上述Scroll实现"无键盘时布局不变、键盘压缩后可滚动"。
 
 - 协议说明弹窗：弹窗内容为独立子组件components/login/LoginAgreementDialog.ets，背景用语义色app.color.card_background，深浅色自动适配。密码框提供明文/密文切换（InputType.Normal / InputType.Password）。
 
  
  
 []()[]()
-#### 关键场景：相机
+#### 相机
 
  
 []()[]()
@@ -501,34 +538,24 @@ GridCol({ span: isLoginSplitLayout() ? 6 : 12 }) {
   
   
  | 
-横窗：预览画面与真实世界方向一致
+内屏横窗：预览画面与真实世界方向一致
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/cfu3XPrkQjqj-2PmPYEA9g/zh-cn_image_0000002820033891.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/-7U1izC9RxentONAIHDMtA/zh-cn_image_0000002820033891.png)
   
  
  | 
-竖窗（转屏后）：预览画面方向不变、预览组件几何不变
+内屏竖窗（转屏后）：预览画面方向不变、预览组件几何不变
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/pYtHbQnVRqmY3JLUY8CPHQ/zh-cn_image_0000002791154024.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/3A8DQj6XQ2yQVp6ZgZI5vQ/zh-cn_image_0000002791154024.png)
   
  
  | 
 悬停分栏（横窗口）：控制区与预览左右分栏，分栏方向随折痕矩形宽高比与窗口方向自适应
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/8YMaTE67TS2jPZnpwDuRDA/zh-cn_image_0000002820034037.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Gzb56qvNSVajhFIspfxJHQ/zh-cn_image_0000002820034037.png)
   
   
  
- 
- 
-[]()[]()
-#### [h2]实现约束
-
-
-- 申请相机权限：[ohos.permission.CAMERA](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all#ohospermissioncamera)。
-
-- 申请手势检测权限：[ohos.permission.DETECT_GESTURE](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all#ohospermissiondetect_gesture)，用于相机页智感握姿感知（[动作感知 API](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion) 自 API 20 起支持，仅此权限可订阅握持手事件）。工程已启用motion.on('holdingHandChanged')握持手与motion.on('operatingHandChanged')操作手双通道订阅：握持手状态实时判定左右手持机，驱动关闭按钮等控件的左右镜像自适应。
-
  
  
 []()[]()
@@ -540,7 +567,7 @@ GridCol({ span: isLoginSplitLayout() ? 6 : 12 }) {
  
 
 - 模块与调用链（两步配合使用）：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/GP75sRZeRgK5I4d8-ZGTHA/zh-cn_image_0000002791316336.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Mgyq8ri_RFSfVHFXQdTPHA/zh-cn_image_0000002791316336.png)
  
 isDisplayLocked=true与①的lock: true成对出现：告诉相机服务"应用已锁定surface方向，旋转角由你按设备姿态补偿"。只有①时预览内容方向错误；只有②时窗口重排会带动surface抖动。
  
@@ -550,7 +577,7 @@ isDisplayLocked=true与①的lock: true成对出现：告诉相机服务"应用�
 - 悬停分栏（不支持三折叠）
 监听display.on('foldStatusChange')，进入悬停态（FOLD_STATUS_HALF_FOLDED，Pura X等竖折机型）自动切换为分栏布局——预览固定在前置摄像头所在半屏、控制区放另一半，中间按官方UX标准留空避让折痕。三折叠的半折态不做悬停分栏：其半折是无稳定上下半屏结构的局部折叠（9种折叠状态组合之一），跟随系统相机行为按常规形态工作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/SEAnrMvvSJSeNFkUzZQlfA/zh-cn_image_0000002819876331.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/cKIJ6bbmSDmHH9JvYkaZgQ/zh-cn_image_0000002819876331.png)
  
 分栏方向读getCurrentFoldCreaseRegion().creaseRects[0]的宽高比（宽≥高=横向折线=上下分）；折痕矩形是物理坐标系（不随窗口旋转），横窗口时方向取反。预览所在半区按纯cutout条带判定（cutoutLeftVp / cutoutRightVp / cutoutTopVp / cutoutBottomVp）——挖孔贴哪缘、预览在哪半（前置摄像头与挖孔同侧），无挖孔数据默认左/上半；不用合并系统条带的leftAvoidVp，横窗口状态栏会淹没挖孔信号。折痕避让参考官方[《折叠屏应用UX体验标准》4.1.4](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/ux-guidelines-foldable-screen-0000001807866557)（上半屏避让16vp(3毫米)、下半屏避让40vp(7毫米)），实现按角色分配：预览半区自折痕避让16vp、控制半区避让40vp，预览居上半屏时与官方取值一致。
  
@@ -596,6 +623,20 @@ isDisplayLocked=true与①的lock: true成对出现：告诉相机服务"应用�
  
  
 []()[]()
+#### [h2]实现约束
+
+
+- 申请相机权限：[ohos.permission.CAMERA](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all-user#ohospermissioncamera)。
+
+- 申请手势检测权限：[ohos.permission.DETECT_GESTURE](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all#ohospermissiondetect_gesture)，用于相机页智感握姿感知（[动作感知 API](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion) 自 API 20 起支持，仅此权限可订阅握持手事件）。工程已启用motion.on('holdingHandChanged')握持手与motion.on('operatingHandChanged')操作手双通道订阅：握持手状态实时判定左右手持机，驱动关闭按钮等控件的左右镜像自适应。
+
+- 硬件约束：需真机摄像头；悬停分栏依赖折叠屏悬停态（不支持三折叠）；智感握姿镜像依赖动作感知能力（API 20+）。
+
+- 三方库依赖：无。
+
+ 
+ 
+[]()[]()
 #### [h2]开发步骤
 
 
@@ -605,7 +646,6 @@ private markDualAxis(status: display.FoldStatus): void {
   if (this.isDualAxis) {
     return;
   }
-  // Composite statuses (xxx_WITH_SECOND_xxx) only exist on dual-fold-axis
   // ...
   const composite: boolean =
     status === display.FoldStatus.FOLD_STATUS_EXPANDED_WITH_SECOND_EXPANDED ||
@@ -615,7 +655,6 @@ private markDualAxis(status: display.FoldStatus): void {
     // ...
     return;
   }
-  // Fallback for paths that skip every composite status (e.g. folded ->
   // ...
   try {
     if (display.getCurrentFoldCreaseRegion().creaseRects.length >= 2) {
@@ -642,14 +681,18 @@ private watchFold(): void {
     }
     this.kickAdaptDebounce();
   };
-  display.on('foldStatusChange', this.foldCallback);
+  try {
+    display.on('foldStatusChange', this.foldCallback);
+  } catch (error) {
+    this.foldCallback = undefined;
+    Logger.error(TAG, `watch fold status failed: ${JsonUtil.stringify(error)}`);
+  }
   try {
     const status: display.FoldStatus = display.getFoldStatus();
     this.markDualAxis(status);
     if (status === display.FoldStatus.FOLD_STATUS_HALF_FOLDED && !this.isDualAxis) {
       this.isHalfFolded = true;
       this.refreshCreaseDirection();
-      // ...
     }
   } catch (error) {
     // ...
@@ -679,36 +722,538 @@ private async switchMode(mode: 'photo' | 'scan'): Promise<void> {
  
  
 []()[]()
-#### 基础能力
+#### 启动引导页
 
- 
-[]()[]()
-#### [h2]能力总览
-
-三层数据流：应用入口一次性初始化全局配置 → WindowUtil单例把窗口事件与挖孔信息汇聚为@Trace数据源 → 页面与组件在@Computed / build()中按需订阅；折叠态不经WindowUtil，由相机页直接订阅display API（foldStatusChange / getFoldStatus）。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/o7rF7MoeQIuS9quGTFytYg/zh-cn_image_0000002791324204.png)
+启动引导页承载应用抵达主页前的品牌展示与能力预告。本示例以购物类应用为例，在一个两页轮播里演示两种一多素材适配手段——沉浸式视频、图片区域拉伸。
  
  
 []()[]()
-#### [h2]响应式状态体系
+#### [h2]场景描述
 
-基于状态管理V2（@ComponentV2 + @Local / @Param / @Computed / @Monitor / @ObservedV2 + @Trace）构建：WindowUtil的断点值与安全区值均为@Trace装饰，组件在@Computed或build()中读取即建立依赖，窗口变化自动驱动UI更新，无需手动刷新或事件广播。
+启动后先进入引导页再进主页，是各类应用的常见形态。引导页素材需要在手机竖屏、折叠展开、平板宽窗等形态下都保持观感：画面既要贴合不同窗口比例，又不能因拉伸变形或裁切丢信息。两页引导分别对应两种处理，右上角提供跳过按钮，每次冷启动都会展示。
+ 
+引导页注册为独立页面（pages/GuidePage），入口改为loadContent('pages/GuidePage')；跳过时router.replaceUrl进主页，不保留返回栈。
  
  
 []()[]()
-#### [h2]断点体系
+#### [h2]沉浸式视频（AmbientVideo）
+
+场景描述
+ 
+适合需要动态品牌氛围的引导页：背景铺满全屏模糊画面、前景保持原比例清晰播放，形成"沉浸背景 + 正片"的层次。难点在两层内容的相位——若背景与前景各用一个播放器渲染，两个解码器时钟无法逐帧对齐，硬切镜头时背景会慢一拍，解码开销也翻倍。
+ 
+效果预览
+  
 
 
-- 宽度断点（UIContext.getWindowWidthBreakpoint()）：XS [0,320) / SM [320,600) / MD [600,840) / LG [840,1440) / XL [1440,+∞) vp，驱动列数、分栏、弹窗形态等横向布局决策。
+ | 
+外屏窄窗
+   | 
+内屏宽窗
+  
+  
+ | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/NQRvnja0RpyaO7El-xVSbw/zh-cn_image_0000002798697660.png)
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/pTMpdSGeSpOrf05BP5AMZg/zh-cn_image_0000002798697696.png)
+  
+  
+ 
+ 
+实现原理
+ 
+单解码器同帧双绘制：只创建一个解码器，解码帧收进一张共享纹理；GL 渲染线程在同一次帧提交里把同一帧画两遍——先画全屏模糊氛围层，再画原比例居中的前景层。两层取自同一次纹理上传，相位差结构上恒为 0，解码开销也只有单路。
+ 
+氛围层模糊用双 Kawase 金字塔：逐级降采样再逐级上采样，观感对标同参数.blur()且无明显摩尔纹、色带；前景层按视频宽高比居中等比缩放，任意窗口比例下不变形。
+ 
+播放状态收敛为一个开关：翻页离屏、退后台都只切换active，暂停与恢复不重建播放器；surface 因折叠重建时原地重绑surfaceId继续播放。
+ 
+开发步骤
+ 
+渲染循环的核心——每帧只上传一次纹理，金字塔产出模糊底图后，两次绘制把氛围层与前景层画到同一个 surface。
+ 
+```cpp
+// consume latest decoder frame into the OES texture
+if (OH_NativeImage_UpdateSurfaceImage(image_) != 0) {
+    return;  // no frame yet
+}
+float texMat[16];
+bool hasTexMat = OH_NativeImage_GetTransformMatrix(image_, texMat) == 0;
+if (!hasTexMat) {
+    std::memcpy(texMat, IDENTITY_MAT, sizeof(texMat));
+}
+EnsureTargets(surfW_, surfH_);
+if (fboA_ == 0 || fboMip_[0] == 0 || fboMip_[KAWASE_LEVELS - 1] == 0) {
+    return;
+}
 
-- 高度断点（getWindowHeightBreakpoint()）：HEIGHT_SM表示"横扁形态"。横竖屏判断建议组合宽度断点与高度断点（如lg/xl × HEIGHT_SM算宽横屏），只看宽度会误判——双折叠设备展开近正方形（md×md），不应触发横屏布局。
+// pass 1: OES -> texA. When the video is LARGER than the window this draw decimates,
+// so a 4-tap box (uStep) prefilters it; upscale keeps uStep 0 and stays LINEAR
+GLfloat oesStep[2] = {0.0f, 0.0f};
+if (p.videoHeight > 0.0f && p.videoAspect > 0.0f) {
+    GLfloat vw = p.videoHeight * p.videoAspect;
+    if (vw > static_cast<GLfloat>(surfW_)) {
+        oesStep[0] = 0.5f / static_cast<GLfloat>(surfW_);
+    }
+    if (p.videoHeight > static_cast<GLfloat>(surfH_)) {
+        oesStep[1] = 0.5f / static_cast<GLfloat>(surfH_);
+    }
+}
+glBindFramebuffer(GL_FRAMEBUFFER, fboA_);
+glViewport(0, 0, surfW_, surfH_);
+glUseProgram(progOes_);
+glBindVertexArray(vao_);
+glActiveTexture(GL_TEXTURE0);
+glBindTexture(GL_TEXTURE_EXTERNAL_OES, oesTex_);
+glUniformMatrix4fv(locOesTexMat_, 1, GL_FALSE, texMat);
+glUniform1i(locOesTex_, 0);
+glUniform2f(locOesStep_, oesStep[0], oesStep[1]);
+glDrawArrays(GL_TRIANGLE_STRIP, 0, 4);
 
-- 按断点取值：统一用WidthBreakpointType<T>工具类（utils/BreakpointType.ets）：
+// pass 2: kawase down chain (full -> 1/16); 5-tap offsets sit on texel junctions,
+// so every decimation is prefiltered and never aliases
+GLfloat scale = p.blurRadius / KAWASE_SIGMA_BASE;
+if (scale < KAWASE_SCALE_MIN) {
+    scale = KAWASE_SCALE_MIN;
+}
+if (scale > KAWASE_SCALE_MAX) {
+    scale = KAWASE_SCALE_MAX;
+}
+glBindVertexArray(vao_);
+glUseProgram(progDown_);
+glActiveTexture(GL_TEXTURE0);
+glUniform1i(locDownTex_, 0);
+for (int i = 0; i < KAWASE_LEVELS; i++) {
+    glBindFramebuffer(GL_FRAMEBUFFER, fboMip_[i]);
+    glViewport(0, 0, mipW_[i], mipH_[i]);
+    glBindTexture(GL_TEXTURE_2D, i == 0 ? texA_ : texMip_[i - 1]);
+    glUniform2f(locDownHalf_, 0.5f * scale / static_cast<GLfloat>(mipW_[i]),
+                0.5f * scale / static_cast<GLfloat>(mipH_[i]));
+    glDrawArrays(GL_TRIANGLE_STRIP, 0, 4);
+}
+
+// pass 3: kawase up chain (1/16 -> 1/2), overwriting each level in place, so no
+// scratch target is needed
+glUseProgram(progUp_);
+glUniform1i(locUpTex_, 0);
+for (int i = KAWASE_LEVELS - 1; i >= 1; i--) {
+    glBindFramebuffer(GL_FRAMEBUFFER, fboMip_[i - 1]);
+    glViewport(0, 0, mipW_[i - 1], mipH_[i - 1]);
+    glBindTexture(GL_TEXTURE_2D, texMip_[i]);
+    glUniform2f(locUpHalf_, 0.5f * scale / static_cast<GLfloat>(mipW_[i]),
+                0.5f * scale / static_cast<GLfloat>(mipH_[i]));
+    glDrawArrays(GL_TRIANGLE_STRIP, 0, 4);
+}
+```
+ 
+ 
+[]()[]()
+#### [h2]图片区域拉伸（StretchImage）
+
+场景描述
+ 
+适合白底居中、文字与图形集中在中央的引导素材：宽窗下容器铺满，高度钉在手机端高度，宽度增量全部由四边白边吸收——中央内容横竖两个轴都不变形。
+ 
+效果预览
+  
+
+
+ | 
+外屏窄窗
+   | 
+内屏宽窗
+  
+  
+ | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/EHWSLyGXR3edeRKzvoPOrA/zh-cn_image_0000002798701256.png)
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/IsIdmpm5R9S-WKIrSq96BA/zh-cn_image_0000002827141177.png)
+  
+  
+ 
+ 
+实现原理
+ 
+与"区域拉伸轮播"同源——lattice分割点按原图像素声明，onComplete拿到原图尺寸后生成resizable。素材用白底居中的品牌图，拉伸带声明在四边纯白边区（左右各一条竖带、上下各一条横带）：窗口比例无论怎么变，形变量全部由白边吸收，中央内容横竖两个轴都不拉伸变形；素材仅放base/media一份，深色模式下同样显示白底画布。
+ 
+开发步骤
+ 
+按声明的拉伸带生成九宫格并铺满窗口的实现如下：
+ 
+```ts
+Image(GuideResources.stretchImage.image)
+  .width('100%')
+  .height('100%')
+  .objectFit(ImageFit.Fill)
+  .autoResize(false)
+  .resizable(makeLattice(this.stretchSize[0], this.stretchSize[1],
+    scaleBands(GuideResources.stretchImage.xBands, this.bandScale()),
+    scaleBands(GuideResources.stretchImage.yBands, this.bandScale())))
+  .onComplete((msg) => {
+    this.captureStretchSize(msg?.width ?? 0, msg?.height ?? 0);
+  })
+```
+ 
+ 
+[]()[]()
+#### 金刚区宫格
+
+金刚区是首页轮播图下方的功能快捷入口宫格。本示例以购物类应用为例，实现Swiper分页、列数随断点增减、高度按当前页行数实时收缩三个效果。
+ 
+ 
+[]()[]()
+#### [h2]场景描述
+
+金刚区聚合应用的核心功能入口，入口数量多、首屏空间有限，需要分页展示；手机、折叠展开、平板的宽度差异大，每行列数需跟随断点变化以保持入口尺寸稳定；翻到末页时入口常不满一页，若容器高度固定，末页会出现大片留白。
+ 
+ 
+[]()[]()
+#### [h2]效果预览
+ 
+
+
+ | 
+说明
+   |    
+  
+ | 
+外屏窄窗：4列×2行分页，末页不满一行时区域自动变矮不留白
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/rUng9_pJRZqaosv0U4smAw/zh-cn_image_0000002826983415.png)
+  
+ 
+ | 
+内屏竖窗：列数随断点增加，入口尺寸保持稳定
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/yeafGsP4Sfm6Yn_KBijwCA/zh-cn_image_0000002798543512.png)
+  
+ 
+ | 
+内屏宽窗：列数继续增加，12个入口合并为单页
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1zcnGsK8R7uDyTAnarj-mA/zh-cn_image_0000002798703466.png)
+  
+  
+ 
+ 
+ 
+[]()[]()
+#### [h2]实现原理
+
+金刚区作为WaterFlow的独立section插在轮播图与商品流之间，由CategoryPage的showKingKong参数控制是否启用（本示例仅手机页签开启）。布局由Swiper与Grid组合：Swiper按页承载，Grid按断点列数排布，页容量固定为两行；容器高度不写死，由外层裁剪窗口按当前页高度逐帧插值，翻页落定后钉在落点页高度；断点变化时经@Monitor把高度复位到首页高度。三项机制的具体实现见开发步骤。
+ 
+ 
+[]()[]()
+#### [h2]开发步骤
+
+
+- 分页与列数：Swiper每页渲染一个Grid（ForEach按pages分块渲染）；列数由AppTheme.kingKongColumns按断点取值（SM 4列 / MD、LG、XL 6列），页容量=列数×2行。同一份12个入口的数据，SM分为2页（末页仅1行），MD及以上合并为1页——分页与行数收缩在单屏手机上即可验证，无需大屏。
+```ts
+@Computed
+get columnCount(): number {
+  return AppTheme.kingKongColumns;
+}
+
+@Computed
+get pageSize(): number {
+  return this.columnCount * KONG_ROWS;
+}
+
+@Computed
+get pages(): KingKongItem[][] {
+  const result: KingKongItem[][] = [];
+  for (let i: number = 0; i < this.items.length; i += this.pageSize) {
+    result.push(this.items.slice(i, i + this.pageSize));
+  }
+  return result;
+}
+```
+ 
+
+- 高度实时调整：Swiper 自身高度固定为"最高页高度+指示器条带"，任何时刻不自改——高度变化落在正在拖拽的手势目标上会取消拖拽（页面卡住、内容抖动）。建议把逐帧尺寸变化放在非手势目标上：外层容器作为裁剪窗口（clip(true)），高度按帧在"离场页高度"与"进场页高度"间线性插值，末页不满两行时区域自动变矮不留白。可视高度由swiperHeight统一产出——冷启动回落到首页高度，翻页中取逐帧插值，收尾取钉住的落点页高度。
+```ts
+// Visible height: interpolated mid-gesture, settled page height otherwise
+@Computed
+get swiperHeight(): number {
+  if (this.liveHeight >= 0) {
+    return this.liveHeight;
+  }
+  return this.pageHeight(this.pages[0]);
+}
+```
+ 
+翻页插值与收尾钉高：onContentDidScroll按|position|归一化进度（0→1，双向通吃），在两页高度间线性插值；onChange把高度钉在落点页精确值，消除插值的亚像素误差。内建圆点的bottom随裁剪量补偿（indicatorBottom），裁剪窗口收缩时圆点仍保持在可视带内。
+ 
+```ts
+.onContentDidScroll((selectedIndex: number, index: number, position: number): void => {
+  if (selectedIndex === index) {
+    return;
+  }
+  const fromPage: KingKongItem[] | undefined = this.pages[selectedIndex];
+  const toPage: KingKongItem[] | undefined = this.pages[index];
+  if (!fromPage || !toPage) {
+    return;
+  }
+  const fromH: number = this.pageHeight(fromPage);
+  const toH: number = this.pageHeight(toPage);
+  if (fromH === toH) {
+    return;
+  }
+  // position is the SIGNED distance of the incoming page from its resting spot
+  // (+1 -> 0 forward, -1 -> 0 back); |position| makes progress run 0 -> 1
+  const progress: number = Math.min(1, Math.max(0, 1 - Math.abs(position)));
+  this.liveHeight = fromH + (toH - fromH) * progress;
+})
+// pin the clip window to the settled page exactly (interpolation may end sub-pixel off)
+.onChange((idx: number) => {
+  this.liveHeight = this.pageHeight(this.pages[idx] ?? this.pages[0]);
+})
+```
+ 
+
+- 断点切换高度复位：列数变化时页容量变化、分块整体重排，已钉住的高度随之失效——@Monitor监听columnCount把插值高度复位为冷启动值（回落到首页高度）；页码不强制复位，Swiper在重排后自行把当前页钳制到有效范围（分页只减不增时无越界）。
+
+ 
+ 
+[]()[]()
+#### 导航页签与列表页
+
+导航页签与列表页构成应用的主框架：Navigation承载全局路由，Tabs承载三个品类页签（手机/手表/耳机），页签内容为商品瀑布流列表。本示例用一套代码交付三种导航形态——竖屏底部页签、宽窗侧边页签栏、悬浮胶囊页签（沉浸光感材质+自动反色），以及列表列数随断点自适应（2/3/4/5列）。
+ 
+ 
+[]()[]()
+#### [h2]场景描述
+
+手机竖屏用底部页签；折叠展开、平板等宽窗形态把页签移到侧边栏，内容区获得完整宽度，列表多列排布提高信息密度；悬浮胶囊形态把页签收窄成一条悬浮于内容之上的胶囊，最大化沉浸浏览——API 26设备上胶囊带沉浸光感材质，页签前景颜色随滚动内容的明暗自动反色，任意背景下保持可读，页签标题栏同步开启玻璃材质，列表内容从磨砂玻璃下穿过。
+ 
+ 
+[]()[]()
+#### [h2]效果预览
+ 
+
+
+ | 
+说明
+   |    
+  
+ | 
+底部页签·外屏窄窗：竖屏页签贴底，列表2列
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/3LEXeLMhTzmNy2JEDVycHg/zh-cn_image_0000002827146747.png)
+  
+ 
+ | 
+悬浮胶囊·外屏窄窗：页签收窄为浮于内容之上的胶囊，列表全屏铺开
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7HR7tGGbRIG7o6CTTpVVrw/zh-cn_image_0000002826986817.png)
+  
+ 
+ | 
+侧边页签栏·内屏宽窗：页签移至侧边，列表获得完整宽度、多列排布
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/dKq05tmuQXmNlTo9Ko7jXQ/zh-cn_image_0000002826986823.png)
+  
+ 
+ | 
+悬浮胶囊·内屏宽窗：沉浸光感材质+自动反色，列表内容从玻璃下穿过
+   | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/9S721YJQQjqHrGIw4JZmig/zh-cn_image_0000002798546914.png)
+  
+  
+ 
+ 
+ 
+[]()[]()
+#### [h2]实现原理
+
+主框架为双层Navigation：外层HdsNavigation承载全局路由，每个页签内的空栈HdsNavigation只负责提供标题栏；页签容器常态为单实例HdsTabs，悬浮胶囊形态在API 26+切换为系统Tabs，以获取barFloatingStyle的沉浸光感材质与自动反色。导航形态、栏位与材质全部由状态驱动，同一实例换属性而不重建，页签内容状态天然保留。具体实现见开发步骤。
+ 
+ 
+[]()[]()
+#### [h2]开发步骤
+
+
+- 双层Navigation框架：外层HdsNavigation只管全局路由——登录页、相机页、商详页从标题栏入口push，覆盖整个窗口（含侧边页签栏区域）；页签容器常态为单实例HdsTabs三个TabContent，旋转、折叠开合、形态切换都不重建实例，页签内容状态（滚动位置等）天然保留；悬浮胶囊在API 26+设备改由系统Tabs承载（见第3点），两种实现共享同一套tabPane builder与页签状态，切换形态不换内容。每个TabContent内再套一个始终空栈的内层HdsNavigation，只为提供该页签的标题栏——横屏侧栏形态下侧栏独占一列，各页签标题仍留在内容区顶部。
+```ts
+HdsNavigation(this.pathStack) {
+  // Floating on API 26+ devices renders the native Tabs path; everything else — side rail,
+  // default bar and pre-26 capsules — stays on HdsTabs
+  if (this.isFloatingBar() && deviceInfo.sdkApiVersion >= 26) {
+    this.nativeFloatingTabs();
+  } else {
+    HdsTabs({
+      // Floating has no side-rail form: force the bottom-bar position while active
+      barPosition: this.isLandscape() && !this.isFloatingBar()
+        ? SIDE_TAB_POSITION : BarPosition.End,
+      index: this.currentIndex
+    }) {
+      TabContent() {
+        this.tabPane(ProductCategory.PHONE, BannerKind.TILED, HomeTabIndex.PHONE,
+          $r('app.string.tab_phone'), this.phoneScroller, true);
+      }
+      .tabBar(this.buildTabBar(TabResources.phoneIcon, $r('app.string.tab_phone')))
+
+      TabContent() {
+        this.tabPane(ProductCategory.WATCH, BannerKind.COVER_FLOW, HomeTabIndex.WATCH,
+          $r('app.string.tab_watch'), this.watchScroller, false);
+      }
+      .tabBar(this.buildTabBar(TabResources.watchIcon, $r('app.string.tab_watch')))
+
+      TabContent() {
+        this.tabPane(ProductCategory.EARPHONE, BannerKind.STRETCH, HomeTabIndex.EARPHONE,
+          $r('app.string.tab_earphone'), this.earphoneScroller, false);
+      }
+      .tabBar(this.buildTabBar(TabResources.earphoneIcon, $r('app.string.tab_earphone')))
+    }
+    // Floating has no side-rail form: lay tabs out vertically (bottom bar) while active,
+    // the landscape rail only applies to the occupying styles
+    .vertical(this.isLandscape() && !this.isFloatingBar())
+    .scrollable(true)
+    // Floating style requires barOverlap(true) (doc constraint): the bar overlays content
+    // instead of occupying its own layout slot
+    .barOverlap(this.isFloatingBar())
+    // Floating bar overlays content, so the bottom safe-area padding only applies to
+    // the default occupying bar
+    .padding({
+      bottom: this.isLandscape() || this.isFloatingBar()
+        ? 0 : WindowUtil.getInstance().bottomAvoidVp
+    })
+    .barFloatingStyle(this.currentBarFloatingStyle())
+    .onChange((index: number) => {
+      this.currentIndex = index;
+    })
+    .onTabBarClick((index: number) => {
+      this.handleTabBarClick(index);
+    })
+  }
+}
+```
+ 
+
+- 导航形态自适应：barPosition按窗口形态动态取值——横屏且非悬浮时Start（侧边页签栏），其余End（底部页签）。竖屏↔横屏旋转、折叠开合时同一Tabs实例换位，无重建。
+
+- 悬浮胶囊页签：双击"手机"页签按样式序列循环切换——样式定义在BAR_STYLE_SEQUENCE数组（当前含"默认栏"与"悬浮胶囊"两项，新增样式向数组追加即可），双击使索引在序列内递增循环并带250ms动画（300ms双击窗口；两次点击间隔小于80ms视为同一次点击的重投递、直接吞掉，循环切换后短窗内的补发点击也不再配对）。悬浮是用户持有偏好，与横竖屏无关，侧边栏形态下双击同样生效。悬浮态下页签收窄为320vp胶囊、悬浮于内容之上（barOverlap），底部渐变遮罩过渡，横屏跟随握持手换边。
+胶囊材质分设备档位：API 26+设备悬浮态切换为系统Tabs，经barFloatingStyle挂ULTRA_THIN沉浸光感材质并开启colorInvert自动反色——页签图标/文字颜色随胶囊下方滚动内容的明暗自动翻转，无需应用写任何深浅判断（HDS封装的HdsTabsFloatingStyle不透传colorInvert，故悬浮态改由系统Tabs承载，两种实现共享同一套tabPane）。API 26以下设备保持HdsTabs玻璃胶囊（systemMaterialEffect），无反色。
+ 
+胶囊激活时各页签标题栏同步开启玻璃，与胶囊同一光影语言。整栏玻璃走titleBar样式的静态GRADIENT_BLUR——systemMaterialEffect按官方语义只作用于标题栏按钮，不承载整栏背景。玻璃能透出列表内容，靠三处配合：标题栏enableComponentSafeArea: false（内容不再避让栏）、内层导航ignoreLayoutSafeArea（内容区全屏铺开）、滚动容器clipContent(ContentClipMode.SAFE_AREA)加cachedCount(_, true)（条目画进栏下且不消失）；静止时列表以contentStartOffset把首屏压到玻璃栏之下，滚动时内容从玻璃下穿过。双层嵌套下avoidLayoutSafeArea建议保持true——官方单层示例的false写法在嵌套内层会把标题行锚进状态栏、压住时间栏（真机验证）。
+ 
+```ts
+// Immersive-light-sense: GRADIENT_BLUR + systemMaterialEffect + content-under layout
+private titleBarStyleOptions(): TitleBarStyleOptions | undefined {
+  if (!this.isFloatingBar()) {
+    return undefined;
+  }
+  return {
+    scrollEffectOpts: {
+      enableScrollEffect: false,
+      scrollEffectType: ScrollEffectType.GRADIENT_BLUR
+    },
+    // ADAPTIVE/ADAPTIVE: system picks the material tier from device capability and
+    // the user's immersive-light-sense system setting (recommended official path)
+    systemMaterialEffect: {
+      materialType: hdsMaterial.MaterialType.ADAPTIVE,
+      materialLevel: hdsMaterial.MaterialLevel.ADAPTIVE
+    }
+  };
+}
+
+private tabTitleBar(title: ResourceStr): HdsNavigationTitleBarOptions {
+  // Capsule mode keeps the immersive duo: the bar stops being a safe area for content, but
+  // avoidLayoutSafeArea stays true or the nested nav mis-anchors the title into the status bar
+  const immersive: boolean = this.isFloatingBar();
+  return {
+    avoidLayoutSafeArea: true,
+    enableComponentSafeArea: !immersive,
+    style: this.titleBarStyleOptions(),
+    content: this.tabTitleContent(title)
+  };
+}
+```
+ 
+滚动容器一侧的三行配合在components/list/CategoryPage.ets，与上面的标题栏三件套一一对应。
+ 
+```ts
+// clipContent+cachedCount lets items draw into the expanded safe area
+.cachedCount(CategoryPage.PRELOAD_AHEAD_COUNT, true)
+.clipContent(ContentClipMode.SAFE_AREA)
+```
+ 
+静止时列表再用contentStartOffset把首屏压到玻璃栏之下。
+ 
+自动反色依赖两个条件：页签前景色用可反色的系统资源（硬编码颜色不参与反色）；胶囊材质经系统Tabs的barFloatingStyle挂载。实现位于pages/Index.ets。
+ 
+```ts
+// Auto-invertible resources via sys.color tokens + SymbolGlyphModifier.fontColor
+private invertibleTabBar(icon: Resource, text: ResourceStr): BottomTabBarStyle {
+  return new BottomTabBarStyle({
+    normal: new SymbolGlyphModifier(icon).fontColor([$r('sys.color.font_primary')]),
+    selected: new SymbolGlyphModifier(icon).fontColor([$r('sys.color.brand')])
+  }, text)
+    .labelStyle({
+      unselectedColor: $r('sys.color.font_primary'),
+      selectedColor: $r('sys.color.brand')
+    });
+}
+```
+ 
+胶囊形态下，页签容器经barFloatingStyle挂载沉浸光感材质并开启自动反色。
+ 
+```ts
+// Native Tabs path for colorInvert (HdsTabsFloatingStyle lacks it)
+@Builder
+nativeFloatingTabs() {
+  Tabs({ barPosition: BarPosition.End, index: this.currentIndex }) {
+    TabContent() {
+      this.tabPane(ProductCategory.PHONE, BannerKind.TILED, HomeTabIndex.PHONE,
+        $r('app.string.tab_phone'), this.phoneScroller, true);
+    }
+    .tabBar(this.invertibleTabBar(TabResources.phoneIcon, $r('app.string.tab_phone')))
+
+    TabContent() {
+      this.tabPane(ProductCategory.WATCH, BannerKind.COVER_FLOW, HomeTabIndex.WATCH,
+        $r('app.string.tab_watch'), this.watchScroller, false);
+    }
+    .tabBar(this.invertibleTabBar(TabResources.watchIcon, $r('app.string.tab_watch')))
+
+    TabContent() {
+      this.tabPane(ProductCategory.EARPHONE, BannerKind.STRETCH, HomeTabIndex.EARPHONE,
+        $r('app.string.tab_earphone'), this.earphoneScroller, false);
+    }
+    .tabBar(this.invertibleTabBar(TabResources.earphoneIcon, $r('app.string.tab_earphone')))
+  }
+  .barFloatingStyle({
+    barWidth: {
+      smallBarWidth: FLOAT_BAR_WIDTH_VP,
+      mediumBarWidth: FLOAT_BAR_WIDTH_VP,
+      largeBarWidth: FLOAT_BAR_WIDTH_VP
+    },
+    barBottomMargin: FLOAT_BAR_MARGIN_VP + WindowUtil.getInstance().bottomAvoidVp,
+    maskColor: '#66F1F3F5',
+    maskHeight: 92,
+    // Grip awareness follows the operating hand in landscape, portrait keeps centered
+    adaptToHandedness: this.isLandscape(),
+    systemMaterial: new uiMaterial.ImmersiveMaterial({
+      // Doc: colorInvert only pairs with the ULTRA_THIN/THIN styles
+      style: uiMaterial.ImmersiveStyle.ULTRA_THIN,
+      colorInvert: true
+    })
+  })
+  .barOverlap(true)
+  .scrollable(true)
+  .onChange((index: number) => {
+    this.currentIndex = index;
+  })
+  .onTabBarClick((index: number) => {
+    this.handleTabBarClick(index);
+  })
+}
+```
+ 
+
+- 列表列数随断点自适应：每个页签内容为带分区的WaterFlow瀑布流——section 0轮播图、section 1金刚区（仅手机页签启用）、末段商品流，商品区列数随宽度断点取2/3/4/5（SM 2列、MD 3列、LG 4列、XL 5列），由分区crossCount与独立列宽@Computed共同控制；列宽按实时流宽、列数与区块边距、列间距纯函数派生，未激活页签在折叠开合时也能正确重算。
 ```ts
 private flowColumnCount(): number {
-  return new WidthBreakpointType<number>(2, 3, 4, 4)
-    .getValue(WindowUtil.getInstance().widthBp);
+  return AppTheme.flowColumns;
 }
 
 // Column count follows the width breakpoint (@Trace widthBp), the waterfall is rebuilt on change via @Monitor
@@ -720,181 +1265,21 @@ get columnCount(): number {
 // ...
 ```
  
-
- 
- 
-[]()[]()
-#### [h2]沉浸式与安全区
-
-全局一次性setWindowLayoutFullScreen(true)，不做页面级开关（切换闪跳）。状态栏/导航条/挖孔悬浮于内容之上，各页面按实际暴露面避让：
+商品流按页加载：每页固定20条、数据不足一页时来源循环填充；卡片onAppear临近尾部（剩6张）即提前追加下一页，onReachEnd兜底，cachedCount(6)配合预渲染；追加经逐条onDataAdd通知，避免整表刷新引发卡片图片重载闪烁——数据源与页面同文件定义，预加载检查沿onAppear→appendData→onDataAdd链路做单文件静态追踪，跨文件数据源不在追踪范围内。品类静态数据按语种缓存，aboutToAppear先同步预填充上次数据再异步刷新，消除页签重建、旋转、语言切换时的白屏闪烁。悬浮胶囊激活时列表以contentStartOffset/contentEndOffset分别避让顶部玻璃栏与底部胶囊，首屏与尾卡都不被遮挡。三个页签头部各用一种轮播形态（分屏平铺/封面流/区域拉伸，见轮播图章节），同一首页框架下演示不同内容形态。
  
 
-- 固定UI（标题栏、悬浮按钮）：padding/position叠加WindowUtil.topAvoidVp / leftAvoidVp / rightAvoidVp（@Trace，随avoidAreaChange与窗口旋转自动更新）；bottomAvoidVp用于页面底部padding与滚动容器避让（见下条）。
-
-- 滚动容器：用contentEndOffset避让尾部安全区，不建议直接在滚动容器上padding安全区——直接padding会与tab栏等固有间隔叠加出双份空隙。
-
-- 挖孔判定：WindowUtil同时提供纯cutout条带值（cutoutLeftVp等）与合并系统条带的避让值（leftAvoidVp等）。判断"挖孔在哪一侧"用纯cutout值——横窗口时状态栏条带会淹没挖孔信号导致误判。
-
- 
- 
-[]()[]()
-#### [h2]键盘避让
-
-全局KeyboardAvoidMode.RESIZE（键盘弹起压缩窗口高度）。默认OFFSET模式（窗口上抬）在小屏上会把顶部内容推出屏幕外；RESIZE配合页面内Scroll容器（constraintSize({ minHeight: '100%' })）可实现"无键盘时布局不变、键盘压缩后可滚动"。
- 
- 
-[]()[]()
-#### [h2]窗口尺寸监听与节流
-
-WindowUtil对on('windowSizeChange')回调做150ms节流。该数值出自官方FAQ《三折叠设备未适配，页面出现错乱、重叠、拉伸、截断等异常情况》——三折叠切换过渡动画约300ms，150ms节流后仅触发1~2次布局重算，可避免折叠过程中频繁重排（[官方FAQ链接](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-app-framework-multi-device-1)）。官方《响应式布局》最佳实践同时建议：回调内重取断点、仅在断点真正变化时更新状态变量（用"断点值去重"替代无差别刷新）——本工程以150ms节流落实前者，后者依赖@Trace特性：同值赋值不触发UI刷新（[响应式布局最佳实践](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)）。
- 
- 
-[]()[]()
-#### [h2]深色主题
-
-resources/dark/element/color.json覆盖浅色语义色；工程内自定义颜色声明app.color.*资源（base/dark双份），组件内引用语义色或资源色，深浅色自动适配。入口setColorMode(COLOR_MODE_NOT_SET)跟随系统开关（调用链见"能力总览"）。
  
  
 []()[]()
 #### 环境准备
 
- 
-[]()[]()
-#### [h2]软件要求
 
+- 本方案基于DevEco Studio 6.1.1 Release版本进行编译运行。
 
-- 本示例基于DevEco Studio 6.1.1 Release版本进行编译运行。
+- 本方案基于API Version 24 Release版本进行开发与验证。
 
-- 本示例基于API Version 24 Release版本进行开发与验证。
+- 支持设备类型：直板机/平板/折叠屏。
 
- 
- 
-[]()[]()
-#### [h2]硬件要求
-
-
-- 手机（含折叠屏）：HarmonyOS 6.1.1（API Version 24）及以上。
-
-- 平板：HarmonyOS 6.1.1（API Version 24）及以上。
-
- 
- 
-[]()[]()
-#### 工程目录
-
-```ts
-├── entry/src/main/ets                     // 代码区
-│   ├── entryability
-│   │   └── EntryAbility.ets               // 入口能力（沉浸式/键盘避让/深浅色一次性初始化）
-│   ├── entrybackupability
-│   │   └── EntryBackupAbility.ets         // 备份能力
-│   ├── pages
-│   │   ├── Index.ets                      // 首页（HdsNavigation + HdsTabs 三页签 + 标题栏入口）
-│   │   ├── LoginPage.ets                  // 表单页（栅格分栏编排，UI 拆至 components/login/）
-│   │   ├── CapturePage.ets                // 相机页（状态机编排，控件拆至 components/capture/）
-│   │   └── ProductDetailPage.ets          // 商详页（多布局编排，块拆至 components/detail/）
-│   ├── components                         // 子组件按业务模块归档
-│   │   ├── banner                         // 轮播图三方案
-│   │   │   ├── TiledBanner.ets            //   方案一：分屏平铺
-│   │   │   ├── CoverFlowBanner.ets        //   方案二：封面流
-│   │   │   └── StretchBanner.ets          //   方案三：区域拉伸（lattice）
-│   │   ├── dialog
-│   │   │   └── ItemDialog.ets             // 弹窗两种呈现内容（Sheet / 居中）
-│   │   ├── list
-│   │   │   ├── CategoryPage.ets           // 品类列表页（WaterFlow 瀑布流 + 弹窗编排）
-│   │   │   └── ProductCard.ets            // 商品卡片
-│   │   ├── login
-│   │   │   ├── LoginBrandArea.ets         // 表单页品牌区
-│   │   │   └── LoginAgreementDialog.ets   // 协议弹窗内容
-│   │   ├── capture
-│   │   │   ├── CaptureButtons.ets         // 快门/镜头/相册/模式切换按钮集
-│   │   │   ├── CaptureActionButtons.ets   // 全屏操作栏（竖横两套排布）
-│   │   │   ├── CaptureCloseButton.ets     // x 关闭按钮（握姿镜像）
-│   │   │   ├── CaptureScanOverlay.ets     // 扫码框 + 轻触点亮
-│   │   │   └── CapturePermissionHint.ets  // 权限拒绝提示
-│   │   └── detail
-│   │       └── SpecGroupBlock.ets         // 规格参数组头（List header吸顶）+ 属性行块（商详/弹窗共用）
-│   ├── service
-│   │   ├── ProductService.ets             // 商品数据服务
-│   │   └── LoginService.ets               // 表单提交状态服务（Preferences 持久化）
-│   ├── model
-│   │   ├── Product.ets                    // 商品数据模型
-│   │   └── StretchImage.ets               // 拉伸图模型（图 + 拉伸带）与 lattice 工具函数
-│   ├── common
-│   │   ├── AppConstants.ets               // 路由/日志/Tab/登录存储常量与数据语言函数
-│   │   ├── LocaleState.ets                // 系统语言状态（数据/图片语言切换数据源）
-│   │   └── BasicDataSource.ets            // 懒加载数据源基类
-│   ├── utils
-│   │   ├── WindowUtil.ets                 // 窗口断点与安全区唯一数据源
-│   │   ├── BreakpointType.ets             // 断点值映射工具类
-│   │   ├── JsonUtil.ets                   // JSON 序列化/反序列化工具
-│   │   ├── StickyGroupUtil.ts             // 规格吸顶几何常量（组头行高/分组间距）
-│   │   └── Logger.ets                     // 日志工具（hilog 封装）
-│   └── resource
-│       ├── TabResources.ets               // Tab 图标资源
-│       ├── ListResources.ets              // 列表页图标与横幅资源
-│       └── LoginResources.ets             // 表单页图标资源
-└── entry/src/main/resources               // 应用资源目录
-    ├── base/element
-    │   ├── color.json                     // 浅色主题颜色
-    │   ├── string.json                    // 字符串资源
-    │   └── float.json                     // 尺寸资源
-    ├── base/media                         // 应用图标（桌面图标、分层图标）
-    ├── base/profile
-    │   ├── main_pages.json                // 页面路由配置
-    │   └── backup_config.json             // 备份恢复配置
-    ├── dark/element
-    │   └── color.json                     // 深色主题颜色
-    ├── en_US/element
-    │   └── string.json                    // 英文字符串资源
-    ├── zh_CN/element
-    │   └── string.json                    // 中文字符串资源
-    └── rawfile
-        ├── data
-        │   ├── zh_CN                      // 中文商品数据
-        │   └── en_US                      // 英文商品数据
-        └── images
-            ├── zh_CN                      // 中文横幅图片
-            └── en_US                      // 英文横幅图片
-```
- 
- 
-[]()[]()
-#### 参考文档
-
-[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)
- 
-[三折叠设备未适配，页面出现错乱、重叠、拉伸、截断等异常情况](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-app-framework-multi-device-1)
- 
-[购物商城应用案例](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/practice-purchase-app-architecture-v1-0000002077367333)
- 
-[@ohos.window (窗口)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-window)
- 
-[@ohos.arkui.UIContext (UIContext)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext)
- 
-[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)
- 
-[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)
- 
-[GridRow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow)
- 
-[GridCol](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridcol)
- 
-[HdsNavigation (导航根视图容器)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation)
- 
-[HdsTabs (底部页签)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)
- 
-[Scan Kit（统一扫码服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scan-kit-guide)
- 
-[拍照(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-shooting)
- 
-[@ohos.display (屏幕属性)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display)
- 
-[@ohos.multimodalAwareness.motion (动作感知能力)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion)
- 
-[应用权限列表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-permissions)
- 
-[@ohos.app.ability.ConfigurationConstant (环境变量相关的常量定义)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-configurationconstant)
  
  
 []()[]()

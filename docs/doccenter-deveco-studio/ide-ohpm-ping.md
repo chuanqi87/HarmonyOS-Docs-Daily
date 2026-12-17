@@ -54,7 +54,7 @@ ohpm ERROR: HttpCode 404, API ping in your_registry - Not Found
 
 - 默认值：60000
 
-- 类型：Number
+- 类型：number
 
 - 别名：ft
 
@@ -68,7 +68,7 @@ ohpm ERROR: HttpCode 404, API ping in your_registry - Not Found
 
 - 默认值：true
 
-- 类型：Boolean
+- 类型：boolean
 
  
 可以在ping命令后面不配置参数、配置--strict_ssl或--strict_ssl true参数时，开启校验HTTPS证书。
@@ -94,7 +94,7 @@ ohpm ERROR: HttpCode 404, API ping in your_registry - Not Found
 
 - 默认值：false
 
-- 类型：Boolean
+- 类型：boolean
 
  
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。

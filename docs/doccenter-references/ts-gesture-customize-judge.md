@@ -6,7 +6,7 @@
 
 为组件提供自定义手势判定能力。开发者可根据需要，在手势识别期间，结合手势类型、触点位置等信息决定是否响应手势，适用于需要自定义组件手势响应逻辑、按区域控制手势响应或过滤特定手势的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/oWehqO13RAWsJjsc3Y2aRw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/sFAtSaEFSXeyuEjnSH45Gg/note_3.0-zh-cn.png) 
  
 从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -19,7 +19,7 @@ onGestureJudgeBegin(callback: (gestureInfo: GestureInfo, event: BaseGestureEvent
  
 为组件绑定自定义手势判定回调。当手势即将成功时，触发用户定义的回调获取结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/tHBvj2KYQum5vu3Wn6_aXA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/hMqhrzwfTqWnBrd2TWSaAw/note_3.0-zh-cn.png) 
  
  在Text组件中使用该接口时，不支持对点击事件进行自定义手势判定。
   
@@ -152,7 +152,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/BMh7hNKASSCKVlii9GmlVw/zh-cn_image_0000002793038782.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/BLP_ghFnTpytEXWFwL49Ww/zh-cn_image_0000002834386899.gif)
  
   
 []()[]()
@@ -232,7 +232,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/mphfU3EbREi7avxI8w6U2A/zh-cn_image_0000002792878810.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/xZEaXsSxT4i1oC5-vD3s6g/zh-cn_image_0000002805987208.gif)
  
   
 []()[]()
@@ -322,4 +322,4 @@ struct GestureDetectorExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/7a8XkmQlRe-FAn7AgC3kGA/zh-cn_image_0000002821838713.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/uqX3r3wxQmWU9kAF4S9XMw/zh-cn_image_0000002834466895.gif)

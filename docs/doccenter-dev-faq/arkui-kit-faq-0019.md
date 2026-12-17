@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-kit-faq-0019)
 
 []()[]()  
-# ArkUI-Image组件图片显示与处理常见问题
+# ArkUI图片加载显示与处理常见问题
  
 
 Q：gif图解码出来的PixelMap放到Image组件中只显示静态图，怎么显示动图？
@@ -231,15 +231,15 @@ struct ChatBubbleStretchDemo {
  
 正常大小
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/9CK2h_YjQPiJiQwrQfk_uQ/zh-cn_image_0000002797250681.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Kf3gTLUpRZaRNH0wrR0-dA/zh-cn_image_0000002827728547.png)
  
 左右拉伸操作
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JzIc0v85Tqa-cYQA_lvMmg/zh-cn_image_0000002767970732.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/SNoDAYlNT8yagTKSArs3eA/zh-cn_image_0000002827768491.png)
  
 支持多行上下左右拉伸
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/JUza2639Q3q7uwhoG0oA0g/zh-cn_image_0000002797250683.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/qtQjVUVeT8CwcYrN6yRISA/zh-cn_image_0000002799208628.png)
  
 上述示例实现的是图片拉伸中间，四周保持不变。还有另一种拉伸方式，实现图片拉伸四周，中间保持不变，示例如下。
  
@@ -316,7 +316,7 @@ Q：使用Image组件时，若对图片进行尺寸放大（尤其是等比例�
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/cAi69LyFQia0XMtPLTBNdA/zh-cn_image_0000002797370663.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/XVCe-SOXRj6IIJrKgCIOOA/zh-cn_image_0000002799368580.png)
  
 A：要缓解图片放大时的锯齿问题，可将Image组件的interpolation属性设置为ImageInterpolation.High，以启用高质量的插值算法。
  
@@ -348,7 +348,7 @@ struct ImageScalingDemo {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/aaC6iEULRoW8qH4o5rkjqg/zh-cn_image_0000002797250685.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/da1Ro_wyS0KD0b3jHuavRg/zh-cn_image_0000002827768495.png)
  
 Q：如何实现图片自适应不失真？
  
@@ -630,3 +630,147 @@ export struct Index {
 Q：还有其他方式可以实现图片圆形展示吗？
  
 A：可以利用三方库[CircleImageView](https://gitee.com/openharmony-sig/CircleImageView)实现。但是需要注意该三方库只能加载rawfile目录下的图片资源。
+ 
+Q：应用内的图片在渲染时出现了非预期的拉伸或压缩变形，导致实际显示效果与设计预期不符。
+ 
+将横向图片放入方形容器展示时，完整呈现原图、保持等比比例、填满容器这三个需求无法同时满足，需要根据场景选择合适的缩放模式？
+ 
+A：当objectFit属性设置为ImageFit.Fill时，图片将不保持宽高比进行缩放以填满整个显示区域，这可能导致图片拉伸失真。同时如果Image组件未设置宽高属性，其尺寸将由父容器决定，并自动保持与父容器的宽高比例。
+ 
+针对不同场景，objectFit的选择建议如下：
+ 
+
+- 图片主体必须完整展示时，使用Contain模式，接受容器留白，可给容器设置背景色使留白区域与背景融合。
+
+- 卡片视觉必须铺满容器时，使用Cover模式，接受边缘裁剪，应由服务端提供方形缩略图或安全裁剪区。
+
+- Fill模式会强行改变宽高比，仅适合可变形的背景纹理，不适合需要保持比例的图片。
+
+- Cover模式被裁剪的位置可通过图片构图或展示位置调整，不要试图用[sourceSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#sourcesize)修复构图问题。
+
+ 
+推荐做法：列表卡片使用方形缩略图，详情页展示原图并使用Contain模式。
+ 
+示例代码如下：
+ 
+```ts
+@Entry
+@Component
+struct Page {
+  build() {
+    Column() {
+      // 本地资源，自行替换
+      Image($r('app.media.startIcon'))
+        .objectFit(ImageFit.Contain)
+        .width('80%')
+        .height('80%');
+    }
+    .height('100%')
+    .width('100%')
+    .justifyContent(FlexAlign.Center)
+    .alignItems(HorizontalAlign.Center);
+  }
+}
+```
+ 
+Q：如何在Image组件切换时，形成透明度由高到低的动画效果？
+ 
+A：可以利用if条件语句来控制Image的展示，配合关键帧动画修改图片的透明度，从而达成透明度渐变动画，示例代码参考如下：
+ 
+```ts
+@Entry
+@Component
+struct ImageOpacityAnimate {
+  @State showOpacity: number = 1;
+  @State showIndex: number = 0;
+  data: ResourceStr[] = [];
+
+  aboutToAppear() {
+    // 图片资源需自行替换
+    this.data.push($r('app.media.img1'));
+    this.data.push($r('app.media.img2'));
+    this.data.push($r('app.media.startIcon'));
+  }
+
+  build() {
+    Column({ space: 5 }) {
+      Column() {
+        ForEach(this.data, (item: ResourceStr, index: number) => {
+          if (this.showIndex === index) {
+            Image(item)
+              .width(200)
+              .height(200)
+              .opacity(this.showOpacity);
+          }
+        });
+      };
+
+      Button('click').onClick(() => {
+        this.show();
+      });
+    }
+    .width('100%');
+  }
+
+  show() {
+    this.getUIContext().keyframeAnimateTo({
+      iterations: 1,
+      onFinish: () => {
+        // 递归调用
+        this.show();
+      }
+    },
+      [
+        {
+          duration: 1000,
+          event: () => {
+            // 第一段动画把图片透明度从1变成0
+            this.showOpacity = 0;
+          }
+        },
+        {
+          duration: 500,
+          event: () => {
+            // 第二段动画完成图片切换
+            this.showIndex = (this.showIndex + 1) % this.data.length;
+          }
+        },
+        {
+          duration: 1000,
+          event: () => {
+            // 第三段动画把图片透明度从0变成1
+            this.showOpacity = 1;
+          }
+        }
+      ]);
+  }
+}
+```
+ 
+Q：在Column内放置Image组件，给Image组件同时设置aspectRatio、margin、width属性，但图片设置的width属性不生效？
+ 
+问题代码如下：
+ 
+```ts
+@Entry
+@Component
+struct Index {
+
+  build() {
+    Column() {
+      Image($r('app.media.startIcon'))
+        .width('100%')
+        .aspectRatio(2)
+        .objectFit(ImageFit.Cover)
+        .margin({ top: 100 })
+    }.width('100%').height(300)
+  }
+}
+```
+ 
+A：线性布局在给子组件设置[margin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#margin)值时，子组件的高度就是本身的高度加上margin的高度，指定了[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)后，为了保持宽高比，Column的宽度会根据aspectRatio宽高比重新计算。
+ 
+
+- 如果要给Image设置宽度100%的话，移除margin属性的设置。
+
+- 如果要给Image组件设置margin属性的话，不显式设置width属性。

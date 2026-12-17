@@ -23,7 +23,7 @@
      
 [PointAnnotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-pointannotation)有默认风格，同时也支持自定义。由于内容丰富，以下只展示一些基础功能的使用，详细内容可参见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-pointannotation)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/00Q58wNXTniAEMG1QW056g/zh-cn_image_0000002821838065.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/07rypn1pQOGi0Fts8DDVAg/zh-cn_image_0000002806146486.jpg)
     
     
      []()[]()     
@@ -159,7 +159,7 @@ struct PointAnnotationDemo {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/j5nf-MbYTZW-ZJEtcOIAGw/zh-cn_image_0000002821758067.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/q0tdbxMjR12PWKBSUHNkvg/zh-cn_image_0000002834386245.jpg)
       
       
 -        
@@ -219,7 +219,7 @@ this.pointAnnotation.setAnimation(animation);
 this.pointAnnotation.startAnimation();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/6k4YjkcqS-K7a1iyFFsAEg/zh-cn_image_0000002793038130.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/l83ixeAqRlOwmtupc-o4pw/zh-cn_image_0000002805986558.gif)
     
     
      []()[]()     
@@ -255,4 +255,4 @@ this.pointAnnotation.setTitleAnimation(animation);
 this.pointAnnotation.startTitleAnimation();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/ECgOBs9IRqGe-7nywvEjIg/zh-cn_image_0000002792878160.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/7GBmxw_yT12hshiH_zpVJQ/zh-cn_image_0000002834466241.gif)

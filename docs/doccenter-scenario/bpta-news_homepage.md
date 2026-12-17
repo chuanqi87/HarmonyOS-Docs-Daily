@@ -22,7 +22,7 @@
  
 
 - 应用的运行效果图：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/UZtq6xSYQmigi1QgJix0lw/zh-cn_image_0000002193851428.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/-WujohTtSdibH5DOO8M01A/zh-cn_image_0000002806948096.gif)
  
 
  
@@ -149,13 +149,13 @@ Tabs组件添加动画开始时触发事件
 
 通过添加Tab组件的动效触发事件，实现页面内容切换与页签样式切换的同步效果。具体效果如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/oHUB6ECLR5urPmZw2ylG9A/zh-cn_image_0000002229336809.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/nm7pbkb4TTmQ87fKsOHWaA/zh-cn_image_0000002835387765.gif)
  
 
 - 动效触发事件节点
 推荐使用onAnimationStart()事件设置切换标签动效。使用onChange()事件会导致页面切换后再触发动效，造成效果延迟。使用onClick()事件会与页面切换冲突。
  
-```typescript
+```screen
 // TabBar.ets
 @Builder
 TabBuilder(id: number, index: number) {
@@ -163,7 +163,7 @@ TabBuilder(id: number, index: number) {
     Text(this.tabBarArray[id].name)
     // ...
   }
-  .alignItems(HorizontalAlign.Start)
+  .alignItems(HorizontalAlign.Start);
 }
 
 build() {
@@ -178,7 +178,7 @@ build() {
   // ...
   .onAnimationStart((_index: number, targetIndex: number, _event: TabsAnimationEvent) => {
     this.currentIndex = targetIndex;
-  })
+  });
 }
 ```
  
@@ -191,11 +191,11 @@ build() {
 底部页签样式添加lottie动画，使跳转更加精致流畅。效果如图所示：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/qyoKy0hrSp2-blgtguuSIA/zh-cn_image_0000002229451313.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/S3HTSpMIRU6yZPLmC5tPBA/zh-cn_image_0000002835547727.gif)
  
 
 - 底部页签跳转功能时序图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/mJrw548rRXScEc5Fri9_Vg/zh-cn_image_0000002194011036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/WqpgsHdbR6KyN39LrgZtZQ/zh-cn_image_0000002807108006.png)
  
 
  
@@ -311,11 +311,11 @@ Canvas(tabBarOption.canvasRenderingContext)
 通过三方库组件PullToRefresh实现下拉刷新页面和上拉加载更多数据的效果。具体效果如图所示：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/MUcWrISBQhGhG_LOO0XdXQ/zh-cn_image_0000002229451321.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/7lGQ4bcSSLeqPKiqISHCrA/zh-cn_image_0000002806948082.gif)
  
 
 - 上拉加载和下拉刷新时序图：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/w_kXjUIGQpySpRF4aCnd6w/zh-cn_image_0000002229336825.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/NcihCZ8-R6eOQqN8cBfJMA/zh-cn_image_0000002835387757.png)
  
 
  
@@ -375,7 +375,7 @@ PullToRefresh({
 使用懒加载实现首页 feed 流的快速渲染和流畅滑动。效果如图所示：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/NPdsoDNJTXKjfBji3sCZRQ/zh-cn_image_0000002194011028.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/uzFlYfedQNCAfKGwOty2Eg/zh-cn_image_0000002835547737.gif)
  
 
 - 懒加载
@@ -420,11 +420,11 @@ List({ space: CommonConstants.LIST_SPACE, scroller: this.scroller }) {
 使用位置服务实现定位功能，AlphabetIndexer组件实现地址首字母定位导航条。效果如图所示：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/9ZDdCnKsQ86sqIp9g3WOyw/zh-cn_image_0000002229336813.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/YgTBrHN4SAiUOTWLaap8-g/zh-cn_image_0000002835547721.gif)
  
 
 - 地址选择页效果功能时序图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/wMsvn1MwT2WGoeSJoEHH2g/zh-cn_image_0000002229336833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ojMrgHQvQkSth6mzd5U0fg/zh-cn_image_0000002806948088.png)
  
 
  

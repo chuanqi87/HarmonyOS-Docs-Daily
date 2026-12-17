@@ -13,7 +13,7 @@
  
 目前该应用已适配设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/foeeVFeTTh24KaaZe9X1iw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/NURSLdZ4Swun0JY7seS5-g/note_3.0-zh-cn.png) 
 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -35,7 +35,7 @@
 
 移动支付应用的UX设计可参考[移动支付类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/mobile-payment-0000001957421613)多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/hMmMehuOQCCJyGiW1rflVQ/zh-cn_image_0000002583509660.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/oQl9uocESGWhYA9wTfoSug/zh-cn_image_0000002807107546.png)
  
 
  
@@ -147,7 +147,7 @@
 - 窗口沉浸式
 根据UX设计规范，需要实现沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。在推荐页中，可通过window.[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式，并配合动态安全区避让，确保显示效果完整。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/rXyvlVvERY25dGOABvgGxA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/5_RLDMKcTBGcgMWtID7dLg/note_3.0-zh-cn.png) 
 
 由于扫一扫页面和收付款页面通过半模态转场实现，无法通过setWindowLayoutFullscreen()达到沉浸式的目的，需要针对性进行沉浸式处理：
  
@@ -179,11 +179,11 @@ lg/xl
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/pQNGTHmOQYy9gjsajU7tCA/zh-cn_image_0000002583669562.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/5NIaEXQtRh-ut5Pl_jEMnA/zh-cn_image_0000002807107552.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/8i52ayM1SXCrSCF8gOAogQ/zh-cn_image_0000002614029339.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/xrk9YyPPRD-2I1BTP-Dccg/zh-cn_image_0000002835387313.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/hMTHPnZkRDa6Umh3kMi6sA/zh-cn_image_0000002613909457.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Oz8lXUdLTcKOqgAl9oQjpQ/zh-cn_image_0000002807107558.png)
   
   
  
@@ -210,7 +210,7 @@ lg/xl
    | 
 底部页签
    | 
-使用[HdsTabs (底部页签)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件实现，通过[HdsTabsFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsfloatingstyle)属性设置页签栏的悬浮样式。
+使用[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件实现，通过[HdsTabsFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsfloatingstyle)属性设置页签栏的悬浮样式。
   
  
  | 
@@ -280,11 +280,11 @@ lg/xl
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/XKl9xLN0TkeLshHEdR4N7g/zh-cn_image_0000002583509662.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/rr3BajzMSumH79jrAvxszw/zh-cn_image_0000002835387303.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/1AbUsbMvQrmor_XiYQp8dQ/zh-cn_image_0000002583669564.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/9Bf8kB7PQx-lnnE-y7VueA/zh-cn_image_0000002835547271.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/tAnjamhUSSKytkAcmt9y1Q/zh-cn_image_0000002614029341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/iNuxsB3DRKuaMr9MoE3ABA/zh-cn_image_0000002835547265.png)
   
   
  
@@ -368,11 +368,11 @@ lg/xl
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/TxMnHPhjTbC-jNNPnazYBg/zh-cn_image_0000002613909459.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/siA385wvSxCm3Z9FfbeP2Q/zh-cn_image_0000002806947648.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ZOo9rMlZQiCcER56l6KrWw/zh-cn_image_0000002583509664.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Gl8ElZEnSSi446Bx7Of6xw/zh-cn_image_0000002807107554.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/pn6bDBaAT5SCLwMfhJpU9g/zh-cn_image_0000002583669566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/WOVTmcbORIeARsnyieUBTg/zh-cn_image_0000002835547273.png)
   
   
  
@@ -431,7 +431,7 @@ lg/xl
  
 功能开发
  
-二维码通过[generateBarcode (码图生成)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-generatebarcode)能力实现，需要设备具备码图生成能力，所以在开发时，需要通过[canIUse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-syscap#caniuse)接口进行判断，防止因设备不兼容导致功能异常或崩溃。
+二维码通过[generateBarcode（码图生成）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-generatebarcode)能力实现，需要设备具备码图生成能力，所以在开发时，需要通过[canIUse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-syscap#caniuse)接口进行判断，防止因设备不兼容导致功能异常或崩溃。
  
  
 []()[]()
@@ -459,7 +459,7 @@ lg/xl
 
 电脑端推荐页与移动端推荐页内容基本一致，差异点在于，移动端使用底部页签进行内容视图切换，电脑端使用侧边栏进行切换。按照模块，将推荐页相关内容划分为2个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gy_slQzrSBCWlo4gqyk2hQ/zh-cn_image_0000002614029343.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/KduFPyz1Sp6ar1RF00nRTA/zh-cn_image_0000002835547269.png)
  
 界面开发
  
@@ -520,7 +520,7 @@ xs
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/L-KqlI6mTmOyJcPrKTTRZg/zh-cn_image_0000002613909461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/U_PrFIYgQc-uJ0ZT3yny9g/zh-cn_image_0000002806947636.png)
   
   
  
@@ -547,7 +547,7 @@ xs
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/adQp4qGQRiOXYdyNZgs6tw/zh-cn_image_0000002583509666.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nAvcZceLRMe0hmmaxKubJQ/zh-cn_image_0000002807107556.png)
   
   
  

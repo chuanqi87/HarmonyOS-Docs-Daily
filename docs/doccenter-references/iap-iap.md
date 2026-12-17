@@ -923,7 +923,7 @@ purchase(context: common.UIAbilityContext, parameter: PurchaseParameter): Promis
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中返回1001860001错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中返回1001860001错误码。
      
 起始版本： 4.0.0(10)
      
@@ -1029,7 +1029,7 @@ purchase(context: common.UIAbilityContext, parameter: PurchaseParameter, callbac
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中无响应。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中无响应。
      
 起始版本： 4.0.0(10)
      
@@ -1367,7 +1367,7 @@ consumePurchase(context: common.UIAbilityContext, parameter: ConsumePurchasePara
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中返回1001860001错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中返回1001860001错误码。
      
 起始版本： 4.0.0(10)
      
@@ -1465,7 +1465,7 @@ consumePurchase(context: common.UIAbilityContext, parameter: ConsumePurchasePara
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中返回1001860001错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中返回1001860001错误码。
      
 起始版本： 4.0.0(10)
      
@@ -1771,7 +1771,7 @@ queryOwnedPurchases(context: common.UIAbilityContext, parameter: QueryPurchasesP
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中返回1001860001错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中返回1001860001错误码。
      
 起始版本： 4.0.0(10)
      
@@ -1880,7 +1880,7 @@ queryOwnedPurchases(context: common.UIAbilityContext, parameter: QueryPurchasesP
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中返回1001860001错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中返回1001860001错误码。
      
 起始版本： 4.0.0(10)
      
@@ -1971,7 +1971,7 @@ queryPurchaseRecords(context: common.UIAbilityContext, parameter: QueryPurchases
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中返回1001860001错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中返回1001860001错误码。
      
 起始版本： 4.0.0(10)
      
@@ -2060,7 +2060,7 @@ queryPurchaseRecords(context: common.UIAbilityContext, parameter: QueryPurchases
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中返回1001860001错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中返回1001860001错误码。
      
 起始版本： 4.0.0(10)
      
@@ -2351,7 +2351,7 @@ showManagedSubscriptions(context: common.Context, uiParameter: UIWindowParameter
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1、TV设备中可正常调用，从API版本26.0.1开始，新增支持Car设备，在其他设备中返回801错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1、TV设备中可正常调用，从API版本26.0.1开始，新增支持Car设备，在其他设备中返回801错误码。
      
 起始版本： 5.0.0(12)
      
@@ -2553,7 +2553,7 @@ createRefundRequest(context: common.Context, purchaseOrderId: string): Promise<v
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中返回801错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中返回801错误码。
      
 起始版本： 5.0.3(15)
      
@@ -2655,7 +2655,7 @@ showManagedInvoices(context: common.Context, purchaseOrderId: string): Promise<v
      
 系统能力： SystemCapability.Payment.IAP.Extension
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中返回1001860065错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中返回1001860065错误码。
      
 起始版本： 6.1.0(23)
      
@@ -2751,7 +2751,7 @@ queryPaymentPromotions(context: common.Context, params: QueryPaymentPromotionPar
      
 系统能力： SystemCapability.Payment.IAP
      
-设备行为差异： 该接口在Phone、Tablet、2in1设备中可正常调用，在其他设备中返回1001860065错误码。
+设备行为差异： 该接口在Phone、Tablet、PC/2in1设备中可正常调用，在其他设备中返回1001860065错误码。
      
 起始版本： 26.0.1
      

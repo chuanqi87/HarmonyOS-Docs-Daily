@@ -25,12 +25,12 @@
  | 
 Mate TV
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/okFqc8LwTNmK6pZuH598TQ/zh-cn_image_0000002615986545.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/ylMSwfeLSIq9Br86CnorVw/zh-cn_image_0000002807107774.png)
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/vu0yKymSTrW8_ZcVYD2mMQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/EKRS244-RfK3Ih1Jj-7Xyw/note_3.0-zh-cn.png) 
 
 本文聚焦于智慧屏应用的体验提升开发指导。如需多设备开发的基础通用能力指导，请参考“[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)”系列文章。
  
@@ -64,7 +64,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
  | 
 示意图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/WgF8p4hJSKSW3eBIqPG8Ww/zh-cn_image_0000002616066637.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/OzEnKQDSRr684SC7Y1hTeA/zh-cn_image_0000002806947862.png)
    | 
 不支持
    | 
@@ -158,7 +158,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
  | 
 示意图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lnkZTjocQiqaNF55kpJVDA/zh-cn_image_0000002585466914.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/zAR7XuYkTbS06uTGd_h_rA/zh-cn_image_0000002835547495.png)
    | 
 不支持
    | 
@@ -217,7 +217,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/8Oy35pq1QFS0EfrbLIimHQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/i32ThrtpRAWmiehy9eK-Rw/note_3.0-zh-cn.png) 
 
 
 - 智慧屏仅配备一枚位于设备前方的摄像头，其[CameraPosition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#cameraposition)参数显示为CAMERA_POSITION_BACK，开发者在适配时需注意这一设备差异，避免因位置判断错误导致功能异常。
@@ -237,7 +237,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 采用光标指向交互时，使用的是灵犀指向遥控器，相比传统的焦点导航遥控器，点选方式更加轻松自如。操控方式如同激光笔，可精准指向并选中目标，无需逐级切换图标，所指即所得，高效便捷、操控流畅。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/EdJR1wS0RBiHcDrDOXNc4A/zh-cn_image_0000002585626848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/JOyrNcNAT9OpoSBJngCFXg/zh-cn_image_0000002835547501.png)
  
 以下是对灵犀指向遥控按键的说明：
   
@@ -385,7 +385,7 @@ KEYCODE_VOLUME_DOWN
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/QFjqv8z0SQuSGfEAyxeXgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/CSWbvA6KQVu0grT_RzNRcg/note_3.0-zh-cn.png) 
 
 
 - 灵犀指向遥控上的电源键、Home键、OK键、返回键、语音键均具备默认功能，不响应onKeyEvent事件，例如：电源键默认功能为关机或熄屏；Home键默认功能为短按返回Home页，长按进入任务中心。
@@ -403,7 +403,7 @@ KEYCODE_VOLUME_DOWN
  
 应用接续的核心机制，是将应用当前的完整任务（涵盖页面路由、控件状态及业务数据等）无缝迁移至目标设备，从而保障用户体验的连续性。具体的开发指导可参考应用接续数据迁移的[开发步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-data#section58703554417)章节。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/YU4p_IqFSRORBi7VM4Xm0A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/tp2Xxc3aQb2z1j4FLcs9Kg/note_3.0-zh-cn.png) 
 
 同一应用在不同设备类型上可能使用不同的BundleName，若需支持应用接续，需进行额外配置以确保接续正常。详情可参考[支持同应用不同BundleName的Ability跨端迁移（适用于同一开发者）](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#section1610864011610)。
  

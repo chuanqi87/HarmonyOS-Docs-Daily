@@ -66,7 +66,7 @@ linear
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/pd2a85mLRPqPa639l771KA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Jr85gDH_SReuyXuxpwoToQ/note_3.0-zh-cn.png) 
  
  轻量级智能穿戴仅支持原始大小的图片进行旋转。
   
@@ -104,8 +104,8 @@ linear
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/G_oFkuoESn-HrjH20wz5bQ/zh-cn_image_0000002821839617.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/7MS8xp1oRjKvJIwaALuZsw/zh-cn_image_0000002834467775.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/HTQrtbaqSxKpnmLb1spmTQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/dU2kGIhVRMWKuxXDtr9_SA/note_3.0-zh-cn.png) 
  
  @keyframes的from/to不支持动态绑定。

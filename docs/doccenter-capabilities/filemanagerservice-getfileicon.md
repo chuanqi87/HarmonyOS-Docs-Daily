@@ -27,7 +27,9 @@
      []()[]()     
 #### 示例代码
      
-1.导入文件管理服务模块及相关模块。
+      
+- 导入文件管理服务模块及相关模块。
+     
      
 ```typescript
 import { fileManagerService } from '@kit.FileManagerServiceKit';
@@ -35,9 +37,15 @@ import { BusinessError } from '@kit.BasicServicesKit';
 import { uniformTypeDescriptor } from '@kit.ArkData';
 ```
      
-2.申请权限。使用获取文件图标接口时，需要在module.json5中声明申请接口所需的权限：ohos.permission.GET_FILE_ICON。具体指导可见[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
+      
+-        
+申请权限。使用获取文件图标接口时，需要在module.json5中声明申请接口所需的权限：ohos.permission.GET_FILE_ICON。具体指导可见[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
+      
+      
+-        
+获取文件图标。
+      
      
-3.获取文件图标。
      
 ```typescript
 @Component

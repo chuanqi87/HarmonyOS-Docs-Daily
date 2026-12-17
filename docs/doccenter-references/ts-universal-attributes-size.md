@@ -6,7 +6,7 @@
 
 设置组件的宽高、边距。通过设置组件尺寸相关属性，可以实现灵活的页面布局和响应式设计，常见场景包括固定组件大小、按比例分配布局空间、设置组件内外边距、实现安全区域适配等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/o1AAgT8ASMSrsyWi0dtXfw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/N44o_zjsQyyIWw-J6Huhpg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -67,7 +67,7 @@ width(value: Length): T
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/uwjEfTrUSdCK9o2LNlNnlA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/6XfoJB91QVKE1R7kNKSfaQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -129,7 +129,7 @@ height(value: Length): T
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/aEaRIj-iRkW0Qj-gwpKR_g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/iCPk5WlgSlOHYRu6_WwsAA/note_3.0-zh-cn.png) 
  
  在[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)、[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)、[RelativeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-relativecontainer)组件中，width、height设置auto表示自适应子组件。
   
@@ -367,7 +367,7 @@ safeAreaPadding(paddingValue: Padding | LengthMetrics | LocalizedPadding): T
  
 设置安全区边距属性。允许容器向自身添加组件级安全区域，供子组件延伸，支持[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置属性方法。与padding不同，safeAreaPadding用于设置组件级安全区域供子组件延伸使用，而padding用于设置组件内容区域的内边距，两者可同时设置、分别生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/UDigBG84SFyaeT1qvLUPmQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/fD6KXZ4ZQ6WsUmqgWBxQiA/note_3.0-zh-cn.png) 
  
 从API version 18开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -409,7 +409,7 @@ paddingValue设置百分比时，上下左右内边距均以父容器的width作
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/rppWI-trRvGkmhPS2-Je9A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/gBbzedS4Q7-VsT5O6MeFdg/note_3.0-zh-cn.png) 
  
 当父辈和祖先容器设置了组件级安全区域时，子组件可以感知并利用该区域，称该区域为累计安全区延伸（accumulatedSafeAreaExpand，下文简称SAE），表示子组件在四个方向上各可延伸的长度。当祖辈与更上一级祖辈的safeAreaPadding相邻接（即未被margin、border、padding分隔）时，SAE将递归地向外累积，直至不存在相邻的更外层safeAreaPadding或递归至页面容器外。系统级避让区域（如状态栏、导航条、挖孔区等，详情参见[安全区域](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-expand-safe-area)中的说明）可视为页面容器特有的safeAreaPadding，同样参与该延伸范围的计算。
   
@@ -617,7 +617,7 @@ height以所设值为基础，根据其他布局属性发生可能的拉伸或�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/HHD2AYHpQqOfMn0Z_Ahy7Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/SalEyJUDSvejd1wDddjBbA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -750,7 +750,7 @@ struct SizeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/iSrg91xHQreIK5GBdMg7Gg/zh-cn_image_0000002821758603.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DKnVKNgCQyyGWj3HDJ29BA/zh-cn_image_0000002806147028.png)
  
   
 []()[]()
@@ -804,11 +804,11 @@ struct SizeExample {
  
 从左至右显示语言示例图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/QoKqDtU_QiuwGW6Ig5NN9A/zh-cn_image_0000002793038666.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/uL6EvXjQSIyyihFpNqCSPA/zh-cn_image_0000002834386789.png)
  
 从右至左显示语言示例图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/2iNQxIYNTOaWLUKrht4XsQ/zh-cn_image_0000002792878696.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ykRY1H2EQFyUJ17tDV24_Q/zh-cn_image_0000002805987098.png)
  
   
 []()[]()
@@ -844,7 +844,7 @@ struct SafeAreaPaddingExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Qf1sYTBpRGaR2k7w93vZJA/zh-cn_image_0000002821838603.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/_K5ibd9FSGCRuq9Z4uXcHg/zh-cn_image_0000002834466783.png)
  
   
 []()[]()
@@ -891,7 +891,7 @@ struct SafeAreaPaddingExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/iLOugdeiTeuyw4cP9wrIEg/zh-cn_image_0000002821758605.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/_FBqos6RQH-5AzeCeKo8ug/zh-cn_image_0000002806147030.png)
  
   
 []()[]()
@@ -950,7 +950,7 @@ struct LayoutPolicyExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/rBO_9t9wSIu6t84hxw1y7w/zh-cn_image_0000002793038668.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/vOzTjlC4Tyyb9lIM3xlWkg/zh-cn_image_0000002834386791.jpg)
  
   
 []()[]()
@@ -995,4 +995,4 @@ struct Demo {
 
  | API版本26.0.0前  | 从API版本26.0.0开始 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/2_TOMHGDRh6G-cB3Y6SzYQ/zh-cn_image_0000002792878698.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/FCb5IvpPTkqSOXEVlbequQ/zh-cn_image_0000002821838605.png)
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/0iku6ZpcSmu-CO60nBHJew/zh-cn_image_0000002805987100.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/iUEgE6VpRaycAWN33xO9lA/zh-cn_image_0000002834466785.png)

@@ -77,7 +77,7 @@ int32_t RegisterMultiPathStateChange()
       
       
 -        
-当应用业务流程结束，通过取消注册的方式取消多网状态监听。
+当应用业务流程结束，取消注册多网状态变化回调。
        
 ```cpp
 int32_t UnregisterMultiPathStateChange() {

@@ -13,7 +13,7 @@ HdsNavigation组件是路由导航的根视图容器，一般作为Page页面的
      []()[]()     
 #### 导入模块
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/QsMKAWoBRFCmjsvdRdqDWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/LU3mbHPyTCOLYAqZmzQURA/note_3.0-zh-cn.png)       
        
         
 - HdsNavigationAttribute是用于配置HdsNavigation组件属性的关键接口。6.0.1(21)及之前版本，导入HdsNavigation组件后需要开发者手动导入HdsNavigationAttribute，否则会编译报错。从6.0.2(22)版本开始，编译工具链识别到导入HdsNavigation组件后，会自动导入HdsNavigationAttribute，无需开发者手动导入。
@@ -137,7 +137,7 @@ titleMode(value: HdsNavigationTitleMode)
      
 toolbarConfiguration(value: Array<ToolbarItem> | CustomBuilder, options?: NavigationToolbarOptions)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/XWCLqn5pTWKtDw-c3OBSeQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/baXh1u0FT4GDA1DqIxAQ-Q/note_3.0-zh-cn.png)       
        
 不支持通过SymbolGlyphModifier对象的fontSize属性修改图标大小、effectStrategy属性修改动效、symbolEffect属性修改动效类型。
       
@@ -517,7 +517,7 @@ undefined：行为不做处理，导航栏内容区最小宽度与默认值保�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/zTbptCl5SZ-3lEq238yBCA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/PT_y5qIsTAui1YTtQq1WKw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -569,7 +569,7 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/RdPPlfkxRCmIc0BYak9BRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/X4vfWEQrT2SmzK7f5YBcVA/note_3.0-zh-cn.png)       
        
 组件设置LayoutSafeArea之后生效的条件为：
        
@@ -605,7 +605,7 @@ systemBarStyle(originalStyle: Optional<SystemBarStyle>, scrollEffectStyle: Optio
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/s_RHP__kQGeQvqltRWCIvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/8qUr5p10QmKCU-0ox6VMPA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -663,7 +663,7 @@ HdsNavigation是否可恢复，默认为不可恢复。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/mVgwRgm-SJOt6IhHeBmqfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/tqcfOf7ZSJ-skpC2E4r9Yw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -763,7 +763,7 @@ bindToNestedScrollable(scrollers: Array<NestedScrollInfo>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/z9NhWU-3QEKVG0QSe_Iy5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/vEdpSiDzRHeX60fZ_-sglw/note_3.0-zh-cn.png)       
        
 当多个可滚动容器组件绑定了同一个导航组件时，滚动任何一个容器都会触发标题栏显示或隐藏效果。且当任何一个可滚动容器组件滑动到底部或顶部位
        
@@ -2724,7 +2724,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/jjkZl39DT1iA50ARVkJ_tg/zh-cn_image_0000002821759735.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/PgRUhI7UTdqA6yK6tmbccw/zh-cn_image_0000002806148138.gif)
     
     
      []()[]()     
@@ -2790,7 +2790,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Yhz_DHAjR3mq4xWlFFC2_g/zh-cn_image_0000002793039804.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/EYF15ZXOQc68e7M3aV2S_Q/zh-cn_image_0000002834387893.jpg)
     
     
      []()[]()     
@@ -2880,7 +2880,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/frggf4NgSsOs3KsnYa_tyA/zh-cn_image_0000002792879832.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/tKTgs_9ORvu9vt9O0p4e7w/zh-cn_image_0000002805988202.jpg)
     
     
      []()[]()     
@@ -2949,7 +2949,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/zuNyVqX1Tr-nZbyAFCdnew/zh-cn_image_0000002821839737.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/mF0VhJ2gQViYdjPUMlEYQA/zh-cn_image_0000002834467895.gif)
     
     
      []()[]()     
@@ -3027,7 +3027,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/17GeynhzRfWhjxtCHIbuwQ/zh-cn_image_0000002821759737.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/lfnTCIc1SJeB_a1MmNKfZQ/zh-cn_image_0000002806148140.jpg)
     
     
      []()[]()     
@@ -3122,7 +3122,7 @@ struct SheetTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/5j0cuGUxQBOHtvD6_DahmQ/zh-cn_image_0000002793039806.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/WjbgOrVvQsmwwsgSkCs8zw/zh-cn_image_0000002834387895.jpg)
     
     
      []()[]()     
@@ -3217,7 +3217,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/tGev_wVlTMKxsrhNojW9Jw/zh-cn_image_0000002792879834.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/D6FyQmwnQWK_ZNmNY9EfmA/zh-cn_image_0000002805988204.gif)
     
     
      []()[]()     
@@ -3272,7 +3272,7 @@ struct MultiWindowEntryInAPPTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/zLVnE_5cQz6tzBtitraemA/zh-cn_image_0000002821839739.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/s-ZF86vRTsaTgseQFSuoQA/zh-cn_image_0000002834467897.jpg)
     
     
      []()[]()     
@@ -3341,7 +3341,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/d7AFOvaVQ32VDXqahOn2pQ/zh-cn_image_0000002821759739.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/sY7DXjPXTHyEe9KBn2lj0Q/zh-cn_image_0000002806148142.gif)
     
     
      []()[]()     
@@ -3451,7 +3451,7 @@ struct Index {
      
 执行上述代码展示的效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/RrLITsEQSceanwnKju0mGQ/zh-cn_image_0000002793039808.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/f3d5oqtfTNepy0Q8tVrOTw/zh-cn_image_0000002834387897.gif)
     
     
      []()[]()     
@@ -3601,4 +3601,4 @@ struct NavigationExample2 {
      
 执行上述代码，效果展示如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/Qz6fibdcQySYb_B-4vRq6Q/zh-cn_image_0000002792879836.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/NZLSH615TcumVqax5EnhNw/zh-cn_image_0000002805988206.gif)

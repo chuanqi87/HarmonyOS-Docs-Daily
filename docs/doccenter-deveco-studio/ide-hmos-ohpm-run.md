@@ -180,7 +180,7 @@ ohpm run testSuc
  
 执行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/0kktThzqS7OwqJQIdgDOGg/zh-cn_image_0000002820721099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Freyo-GvQHy2SI7g6uzqPA/zh-cn_image_0000002827191161.png)
  
  
 []()[]()

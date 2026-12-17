@@ -481,7 +481,7 @@ createWorkspace(localName: string, workspaceType: WorkspaceType, params?: Create
  
 创建工作空间。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/K82JJ40SSyCcTuHjUl0e3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/SOhVJ2tXS_mHLqTngZRi-w/note_3.0-zh-cn.png) 
  
 从6.1.0(23)开始，在创建工作空间时，增加如下校验：
   
@@ -497,7 +497,7 @@ createWorkspace(localName: string, workspaceType: WorkspaceType, params?: Create
  
 模型约束： 此接口仅可在Stage模型下使用。
  
-需要权限： ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+需要权限： ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
  
 系统能力： SystemCapability.EnterpriseSpace.ServiceManage
  
@@ -585,7 +585,7 @@ enableWorkspace(enable: boolean): Promise<void>
  
 开启企业数字空间特性。企业数字空间包含企业空间和个人空间，企业空间为完全受企业管控的通用办公空间，个人空间为因工作需要对外交流、作业、开源开发等用途的空间。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/7daO6205QPO8YNz44UCqdQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/i39nnjs1RG2-5hlwtBp-pg/note_3.0-zh-cn.png) 
  
 从6.1.0(23)开始，开启企业数字空间特性时，增加以下校验：
   
@@ -601,7 +601,7 @@ enableWorkspace(enable: boolean): Promise<void>
  
 模型约束： 此接口仅可在Stage模型下使用。
  
-需要权限： ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+需要权限： ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
  
 系统能力： SystemCapability.EnterpriseSpace.ServiceManage
  
@@ -751,7 +751,7 @@ removeWorkspace(workspaceId: number): Promise<void>
  
 移除工作空间。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/yo3fX684SbiSwRXILFl5mQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/wgZsTYpGRpGNTM6az3_L0A/note_3.0-zh-cn.png) 
  
 工作空间ID为100的首空间不支持移除，其余空间可正常移除。
   
@@ -761,7 +761,7 @@ removeWorkspace(workspaceId: number): Promise<void>
  
 模型约束： 此接口仅可在Stage模型下使用。
  
-需要权限： ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+需要权限： ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
  
 系统能力： SystemCapability.EnterpriseSpace.ServiceManage
  
@@ -833,7 +833,7 @@ setWorkspaceInfo(workspaceId: number, domainInfo: WorkspaceDomainInfo): Promise<
  
 模型约束： 此接口仅可在Stage模型下使用。
  
-需要权限： ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+需要权限： ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
  
 系统能力： SystemCapability.EnterpriseSpace.ServiceManage
  
@@ -1528,7 +1528,7 @@ setWorkspacePolicy(key: string, value: number, workspaceId?: number): Promise<vo
  
 模型约束： 此接口仅可在Stage模型下使用。
  
-需要权限： ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+需要权限： ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
  
 系统能力： SystemCapability.EnterpriseSpace.ServiceManage
  
@@ -1602,7 +1602,7 @@ getWorkspacePolicy(key: string, workspaceId?: number): Promise<number>
  
 模型约束： 此接口仅可在Stage模型下使用。
  
-需要权限： ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+需要权限： ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
  
 系统能力： SystemCapability.EnterpriseSpace.ServiceManage
  
@@ -1751,7 +1751,7 @@ getLockdownExemptionApps(workspaceId?: number): Promise<string[]>
  
 模型约束： 此接口仅可在Stage模型下使用。
  
-需要权限： ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+需要权限： ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
  
 系统能力： SystemCapability.EnterpriseSpace.ServiceManage
  
@@ -2169,7 +2169,7 @@ isEnterpriseWorkspaceEnabled(): Promise<boolean>
  
 模型约束： 此接口仅可在Stage模型下使用。
  
-需要权限： ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+需要权限： ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
  
 系统能力： SystemCapability.EnterpriseSpace.ServiceManage
  
@@ -2220,7 +2220,7 @@ isEnterpriseWorkspace(workspaceId?: number): Promise<boolean>
  
 模型约束： 此接口仅可在Stage模型下使用。
  
-需要权限： ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+需要权限： ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
  
 系统能力： SystemCapability.EnterpriseSpace.ServiceManage
  

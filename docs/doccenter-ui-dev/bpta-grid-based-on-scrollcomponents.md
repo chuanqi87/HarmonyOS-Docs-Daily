@@ -9,7 +9,7 @@
 
 网格是应用开发中常见的开发场景。它通过相交的横线和竖线，形成整齐有序的网状布局。网格适用于展示图片、媒体文件、购物商品等多种数据。当网格上下滑动时，子组件会带来测量和绘制的性能消耗。本文通过跨页面复用、加速首屏渲染、下拉刷新等场景，介绍ScrollComponents库创建高流畅滑动的网格页面。
  
-ScrollComponents作为高性能滑动解决方案，主要解决组件复用的问题，支持通过少量的代码实现高性能滑动，同时开发者无需关注复用池管理和其他性能优化方案的交互细节。可以参考[快速开始](https://gitcode.com/openharmony-sig/scroll_components/blob/master/README_zh.md#快速开始)进行安装配置与快速上手。ScrollComponents框架提供了下列功能特性：
+ScrollComponents作为高性能滑动解决方案，主要解决组件复用的问题，支持通过少量的代码实现高性能滑动，同时开发者无需关注复用池管理和其他性能优化方案的交互细节。可以参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components/)快速开始章节进行安装配置与快速上手。ScrollComponents框架提供了下列功能特性：
  
 
 - 支持List，WaterFlow，Grid三种常见复杂页面的流畅滑动
@@ -48,7 +48,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 如图1是RecyclerView整体流程图，当节点从可视区移除时，NodeAdapter会通知视图管理器将组件回收，经NodeFactory回收处理之后，组件最终被存入到组件复用池。当节点需要创建时，NodeAdapter通知视图管理器开始创建，NodeFactory会向复用池请求复用节点，获取到节点之后经过一系列更新组件、组件拼接之后返回，最后由NodeAdapter将节点添加到可视区。
  
 图1 RecyclerView整体流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/cVefSc-mS5Krp0crGIT97Q/zh-cn_image_0000002390335989.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/1CAs7y9_TZaQ-VGsX-sS_w/zh-cn_image_0000002835386729.jpg)
  
  
 []()[]()
@@ -81,9 +81,9 @@ class GridViewManager extends GridManager {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/_KdoQDk4S0uNKga8Pbt9jg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/JdU7UXOwS2GgeF4mBPrkww/note_3.0-zh-cn.png) 
 
-如果开发者想通过ScrollComponents快速创建网格，方便使用懒加载、预创建等提升滑动效率的能力，而不考虑组件复用，则直接使用ScrollComponents库提供的GridManager创建网格视图管理器即可。具体可参考[ScrollComponents使用说明](https://gitcode.com/openharmony-sig/scroll_components/blob/master/README_zh.md)。
+如果开发者想通过ScrollComponents快速创建网格，方便使用懒加载、预创建等提升滑动效率的能力，而不考虑组件复用，则直接使用ScrollComponents库提供的GridManager创建网格视图管理器即可。具体可参考[通过GridManager实现网格视图](https://gitcode.com/openharmony-sig/scroll_components#通过gridmanager实现网格视图)。
  
 
  
@@ -93,7 +93,7 @@ class GridViewManager extends GridManager {
 - 网格组件初始化
 页面初始化时，开发者通过视图管理器的setViewStyle()接口，给视图设置对应的视图属性。
  
-```typescript
+```screen
 aboutToAppear(): void {
   this.gridViewManager.setViewStyle()
     .alignItems(GridItemAlignment.STRETCH);
@@ -110,19 +110,19 @@ aboutToAppear(): void {
 
 - 设置数据源并渲染组件
 
-- 开发者通过自定义的视图管理器调用setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供了基于懒加载的数据增删改查能力，开发者无需关心LazyForEach的使用限制，无需定义DataSource，引入即用。懒加载接口可参考：[基于NodeAdapter为视图管理器提供懒加载能力](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)。
+- 开发者通过自定义的视图管理器调用setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供了基于懒加载的数据增删改查能力，开发者无需关心LazyForEach的使用限制，无需定义DataSource，引入即用。懒加载接口可参考：基于[LazyNodeAdapter 类](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)为视图管理器提供懒加载能力。
 
 - 开发者通过自定义的视图管理器调用registerNodeItem()接口，注册item子节点模板，传入模板名称和节点构建函数。
 ```screen
-import { GridManager, NodeItem, RecyclerView } from "@hadss/scroll_components";
-import WordGridViewModel from "../viewModel/WordGridViewModel";
-import WordViewModel from "../viewModel/WordViewModel";
+import { GridManager, type NodeItem, RecyclerView } from '@hadss/scroll_components';
+import WordGridViewModel from '../viewModel/WordGridViewModel';
+import type WordViewModel from '../viewModel/WordViewModel';
 // ...
 
 @Component
 export default struct WordGridComponent {
-  gridViewManager: GridViewManager = new GridViewManager({ defaultNodeItem: 'word', context: this.getUIContext() });
-  viewModel: WordGridViewModel = new WordGridViewModel(this.gridViewManager);
+  public gridViewManager: GridViewManager = new GridViewManager({ defaultNodeItem: 'word', context: this.getUIContext() });
+  public viewModel: WordGridViewModel = new WordGridViewModel(this.gridViewManager);
 
   aboutToAppear(): void {
     // ...
@@ -131,16 +131,16 @@ export default struct WordGridComponent {
     this.viewModel.loadData();
   }
 
-  build() {
+  public build(): void {
     Column() {
       // place the grid in a column.
       RecyclerView({
         viewManager: this.gridViewManager
-      })
+      });
     }
-    .width('100%')
-  }
-}
+    .width('100%');
+  };
+};
 ```
  
 
@@ -148,11 +148,11 @@ export default struct WordGridComponent {
 ```screen
 @Observed
 export default class WordGridViewModel {
-  @Track data: WordViewModel[] = [];
-  gridViewManager?: GridManager;
+  @Track public data: WordViewModel[] = [];
+  public gridViewManager?: GridManager;
   // ...
 
-  async loadData() {
+  public async loadData(): Promise<void> {
     // simulated request data.
     for (let index = 0; index < 15; index++) {
       let viewModel: WordViewModel = new WordViewModel();
@@ -166,7 +166,7 @@ export default class WordGridViewModel {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/TdKVRvqBRdiaeSMms4k1hQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/3_P0bviSQ1Oi5M_cwVNy7g/note_3.0-zh-cn.png) 
 
 1. 注册子节点模板方法registerNodeItem()中使用@builder函数目前仅支持全局。
  
@@ -180,7 +180,7 @@ export default class WordGridViewModel {
 
 
 - []()[]()注册子节点模板
-开发者自定义模板后，在定义视图管理器时需要实现onWillCreateItem()接口，并在此接口中通过dequeueReusableNodeByType()获取可复用node，实现组件复用，同时也需要在复用组件的aboutToReuse生命期中，对数据进行更新。
+开发者自定义模板后，在定义视图管理器时需要实现onWillCreateItem()接口，并在此接口中通过dequeueReusableNodeByType()获取可复用node，实现组件复用，同时也需要在复用组件的aboutToReuse生命周期中，对数据进行更新。
  
 
 - 单元格结构类型相同
@@ -226,12 +226,12 @@ class GridViewManager extends GridManager {
 如果复用的单元格组件结构基本相同，存在部分差异，差异的部分会复用失效。ScrollComponents提供了PartReuse来保证命中组件复用。
  
 图2 可拆分组件复用创建流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/YUdKcxqESlycb_NvdfC4uw/zh-cn_image_0000002356815874.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/2WgEdNsaQL6UdTd9EJ_tDA/zh-cn_image_0000002835386727.jpg)
  
 开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
  
 图3 日志效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/SmQkMaOdQ8mpGJTGsEB9vw/zh-cn_image_0000002390415913.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/IDqwYmRQTKWbB-Sc9hMGfQ/zh-cn_image_0000002806947074.png)
  
 子组件1：
  
@@ -530,12 +530,12 @@ public aboutToAppear(): void {
 @Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长
  
 图4 @Reusable测试结果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/xy_4eCSOTH-MgE4pu1o3tw/zh-cn_image_0000002356655986.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/BgPaBY8mQQOMZfil9lz-Sg/zh-cn_image_0000002806947076.png)
  
 ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
  
 图5 ScrollComponents测试结果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/aYzGCPkTReq4TQHImc6FKA/zh-cn_image_0000002390336069.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/aZgRWGJiTHaIWsMmPrsQZw/zh-cn_image_0000002806947078.png)
   
 
 表1 
@@ -659,7 +659,7 @@ export default class WorkGridViewModel {
 []()[]()
 #### [h2]场景描述
 
-当开发网格页面涉及大量数据，需要进行分页或分批次进行请求时，结合ScrollComponents提供的懒加载能力实现加载更多的效果。效果参考：[Refresh示例6实现下拉刷新上拉加载更多](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-refresh#示例6实现下拉刷新上拉加载更多)。
+当开发网格页面涉及大量数据，需要进行分页或分批次进行请求时，结合ScrollComponents提供的懒加载能力实现加载更多的效果。效果参考：[示例6（实现下拉刷新上拉加载更多）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-refresh#示例6实现下拉刷新上拉加载更多)。
  
  
 []()[]()
@@ -983,7 +983,7 @@ export default class CardGridViewModel {
 []()[]()
 #### [h2]场景描述
 
-通过nestedScroll和onScrollFrameBegin设置嵌套滚动效果。效果参考：[示例4grid嵌套滚动](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例4grid嵌套滚动)。
+通过nestedScroll和onScrollFrameBegin设置嵌套滚动效果。效果参考：[示例4（Grid嵌套滚动）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例4grid嵌套滚动)。
  
  
 []()[]()
@@ -1011,7 +1011,7 @@ public aboutToAppear(): void {
 []()[]()
 #### [h2]场景描述
 
-通过对拖拽事件处理和数据交换逻辑可以实现单元格拖拽效果。效果参考：[示例5grid拖拽场景](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例5grid拖拽场景)。
+通过对拖拽事件处理和数据交换逻辑可以实现单元格拖拽效果。效果参考：[示例5（Grid拖拽场景）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例5grid拖拽场景)。
  
  
 []()[]()
@@ -1020,9 +1020,9 @@ public aboutToAppear(): void {
 
 - 设置属性editMode(true)设置网格是否进入编辑模式，进入编辑模式可以拖拽网格组件内部单元格。
 
-- 在[onItemDragStart](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#onitemdragstart8)回调中设置拖拽过程中显示的图片。
+- 在[onItemDragStart()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#onitemdragstart8)回调中设置拖拽过程中显示的图片。
 
-- 在[onItemDrop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#onitemdrop8)中获取拖拽起始位置，和拖拽插入位置，并在[onItemDrop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#onitemdrop8)中完成转移数组位置逻辑。
+- 在[onItemDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#onitemdrop8)回调中获取拖拽起始位置，和拖拽插入位置，并在[onItemDrop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#onitemdrop8)回调中完成转移数组位置逻辑。
 ```screen
 @Component
 export default struct WorkComponent {
@@ -1093,7 +1093,7 @@ export default class WorkGridViewModel {
 []()[]()
 #### [h2]场景描述
 
-通过layoutDirection、maxCount、minCount、cellLength实现自适应效果。rowsTemplate、columnsTemplate都不设置layoutDirection、maxCount、minCount、cellLength才生效。效果参考：[示例6自适应grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例6自适应grid)。
+通过layoutDirection、maxCount、minCount、cellLength实现自适应效果。rowsTemplate、columnsTemplate都不设置layoutDirection、maxCount、minCount、cellLength才生效。效果参考：[示例6（自适应Grid）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例6自适应grid)。
  
  
 []()[]()
@@ -1124,7 +1124,7 @@ public aboutToAppear(): void {
 []()[]()
 #### [h2]场景描述
 
-通过属性columnsTemplate中auto-fill、auto-fit和auto-stretch实现列数自适应效果。效果参考：[示例8设置自适应列数](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例8设置自适应列数)。
+通过属性columnsTemplate中auto-fill、auto-fit和auto-stretch实现列数自适应效果。效果参考：[示例8（设置自适应列数）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例8设置自适应列数)。
  
  
 []()[]()
@@ -1175,7 +1175,7 @@ aboutToAppear(): void {
 []()[]()
 #### [h2]场景描述
 
-通过[fadingEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#fadingedge14)属性来设置边缘渐隐效果。效果参考：[示例10设置边缘渐隐](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例10设置边缘渐隐)。
+通过[fadingEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#fadingedge14)属性来设置边缘渐隐效果。效果参考：[示例10（设置边缘渐隐）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#示例10设置边缘渐隐)。
  
  
 []()[]()
@@ -1200,7 +1200,7 @@ public aboutToAppear(): void {
 []()[]()
 #### [h2]场景描述
 
-可以使用gridViewManager.setItemViewStyle()接口设置单元格样式。效果参考：[示例2设置griditem样式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-griditem#示例2设置griditem样式)[示例2设置griditem样式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-griditem#示例2设置griditem样式)[示例2设置griditem样式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-griditem#示例2设置griditem样式)。
+可以使用gridViewManager.setItemViewStyle()接口设置单元格样式。效果参考：[示例2（设置GridItem样式）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-griditem#示例2设置griditem样式)。
  
  
 []()[]()

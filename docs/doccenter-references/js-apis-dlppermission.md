@@ -16,7 +16,7 @@
 - 文档分享与协作，实现细粒度的权限控制。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Y7uBoTuMREOMUT-Rau5QOQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/bYWU4dmyS9KBMMPkOOT9cA/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -81,7 +81,7 @@
 - DlpConnManager：是数据防泄露系统的核心管理类，在SA（System Ability）中注册或注销回调能力。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/vGEcgqCnTQ2sH0qeDOtkpg/zh-cn_image_0000002821759749.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/kp0atN03Te-xzkeoY58lgw/zh-cn_image_0000002806148152.png)
     
     
      []()[]()     
@@ -1414,7 +1414,7 @@ startDLPManagerForResult(context: common.UIAbilityContext, want: Want): Promise<
      
 该接口用于拉起DLP权限管理应用配置文件权限，并将用户操作结果返回给调用方。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/gDtXjqcERF2HekdFcUUmuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Ol3T_TxRTTWvib9uOXSM-A/note_3.0-zh-cn.png)       
        
 该接口仅支持域账号调用。
       
@@ -1688,7 +1688,7 @@ isDLPFeatureProvided(): Promise<boolean>
      
 该接口用于判断当前系统是否支持DLP加密功能，以便在不支持的设备上做兼容处理或功能降级。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/RStbGO81RemGNnw1IgfuIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ORD1R3ghThmEUxLzAcIMfw/note_3.0-zh-cn.png)       
        
 该接口由[MDM](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-intro)配置使能，且使能场景为企业设备。其他设备（如消费者终端设备）无需关注该接口，如若调用该接口，则返回值为false。
       
@@ -1746,7 +1746,7 @@ setEnterprisePolicy(policy: EnterprisePolicy): void
      
 该接口可用于企业管理员配置DLP安全策略，以统一管理企业数据安全防护规则。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/jaklkA-wRji9Y59fL8DzVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/QpkdbVHETfqAxGk3wmeL-g/note_3.0-zh-cn.png)       
        
 该接口仅支持企业账号调用。
       
@@ -2000,7 +2000,7 @@ generateDlpFileForEnterprise(plaintextFd: number, dlpFd: number, property: DLPPr
      
 用于将明文文件加密生成企业账号的DLP权限受控文件，实现企业级的文件权限管理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/gCiLUZRPTw6wn956vvD32Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/gbNYz7mqQ2KOstIsSQCfew/note_3.0-zh-cn.png)       
        
 该接口仅支持企业账号调用，需要企业自行搭建企业账号服务器配套使用。使用该接口可以将明文文件加密生成权限受控文件，由企业服务器管控账号是否有权限解密该文件。
       
@@ -2118,7 +2118,7 @@ decryptDlpFile(dlpFd: number, plaintextFd: number): Promise<void>
      
 该接口用于将DLP加密文件解密为明文文件，适用于拥有者权限用户导出或迁移文件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Uw7-MjZ5SEyt6w2OmThpyw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/LDLDkivdT1aw9TwDd0NKcw/note_3.0-zh-cn.png)       
        
 该接口仅支持企业账号调用，需要企业自行搭建企业账号服务器配套使用。由企业服务器管控账号是否有权限解密DLP文件。
       
@@ -2222,7 +2222,7 @@ queryDlpPolicy(dlpFd: number): Promise<string>
      
 该接口可用于在查看DLP文件权限配置等场景中，获取文件的策略信息以便进行分析。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BngQ8G2EQBKkJu6kHjChhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/MU-30SxdRj-Z-YlQZbijlg/note_3.0-zh-cn.png)       
        
 该接口仅支持企业账号调用。
       
@@ -2448,7 +2448,7 @@ dlpPermission.queryDlpPolicy(dlpFd).then((policy) => {
      
 被用于registerPlugin接口中，将回调能力注册到SA（System Ability）中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Lhl-8TfNS6Gl81ipjldvqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/Zf-98GRFTm2V6zI3CpCkag/note_3.0-zh-cn.png)       
        
 [registerPlugin](#registerplugin21)接口的参数需要继承该接口，[connectServer](#connectserver21)由SA（System Ability）侧调用，通过callback进行回传参数。
       
@@ -2466,7 +2466,7 @@ connectServer(requestId: string, requestData: string, callback: Callback<string>
      
 该接口可用于企业账号认证、云端权限验证等场景，实现SA与云服务器的通信能力，完成权限校验或账号验证流程。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/pImJBCNgQ9KOBHtiCogRVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/vYZmehziQjqRhGHUhtOGow/note_3.0-zh-cn.png)       
        
 connectServer接口代表系统能力侧向前端通信的一次调用。
       
@@ -2537,7 +2537,7 @@ let plugin: dlpPermission.DlpConnPlugin = new DataCapsulePlugin();
      
 用于调用registerPlugin和unregisterPlugin接口，在SA（System Ability）中注册或注销回调能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/kzxynUxTRryUGtjN0qze3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/PfRxDKQgSDWd2X_Jl7TaNA/note_3.0-zh-cn.png)       
        
 registerPlugin接口将回调能力注册进SA（System Ability），而unregisterPlugin接口将回调能力从SA（System Ability）中注销。
       
@@ -2591,7 +2591,7 @@ static registerPlugin(plugin: DlpConnPlugin): number
      
 该接口提供将回调注册到SA（System Ability）侧的功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/nDM39bYURRe6tK4eLIpUTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/EJsxZL4qTMyXUuRsMiPt_w/note_3.0-zh-cn.png)       
        
 registerPlugin将plugin注册到SA（System Ability）侧，待SA（System Ability）调用。
       
@@ -2682,7 +2682,7 @@ static unregisterPlugin(): void
      
 该接口可用于应用退出时注销回调以释放资源。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/xOF2dcrHSQqK5mSR9Uo0uw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/tSR8xfiBQtyy-4klIk-W1w/note_3.0-zh-cn.png)       
        
 unregisterPlugin将plugin从SA（System Ability）侧注销。
       
@@ -2756,7 +2756,7 @@ queryOpenedEnterpriseDlpFiles(options?: DlpFileQueryOptions): Promise<Array<stri
      
 在需要管理或追踪当前应用已打开的企业DLP文件时调用该接口，可用于文件状态检查、资源管理等场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/RbguQnqCQBmg9M-9TbM5mg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Iy8b2U33SP-BpjfKNGrRYA/note_3.0-zh-cn.png)       
        
         
 - 该接口仅能查询调用方应用通过[generateDlpFileForEnterprise](#dlppermissiongeneratedlpfileforenterprise21)生成的企业DLP文件，无法查询其他应用生成的企业DLP文件。
@@ -2839,7 +2839,7 @@ closeOpenedEnterpriseDlpFiles(options?: DlpFileQueryOptions): Promise<void>
      
 在需要批量关闭企业DLP文件、清理文件资源或应用退出前释放文件句柄时调用该接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/i1RhTHdeRHipavtiWiCQww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/NN0CSapBRACJ98kNDZofAA/note_3.0-zh-cn.png)       
        
 该接口仅能关闭调用方应用通过[generateDlpFileForEnterprise](#dlppermissiongeneratedlpfileforenterprise21)生成的企业DLP文件。
       
@@ -3003,7 +3003,7 @@ getControlledAppLists(): Promise<Array<string>>
      
 获取当前用户受企业DLP控制的应用程序列表。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/ZSKYvcccQZ2mPRz7OYs1dw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CccPNDKfRmKS5_IJUWx-uw/note_3.0-zh-cn.png)       
        
 该接口仅能查询通过[setControlledAppLists](#dlppermissionsetcontrolledapplists)设置的受企业DLP控制的应用程序列表。
       

@@ -58,7 +58,7 @@
  | [OH_Crypto_ErrCode OH_CryptoMac_Create(const char *algoName, OH_CryptoMac **ctx)](#oh_cryptomac_create)  | 
 根据给定的算法名称创建MAC上下文。
  
- 注意：创建的资源必须通过[OH_CryptoMac_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_destroy)销毁。
+ 注意：创建的资源必须通过[OH_CryptoMac_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_destroy)销毁。
   
  
  | [OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType type, const Crypto_DataBlob *value)](#oh_cryptomac_setparam)  | 设置MAC上下文的指定参数。 
@@ -70,7 +70,7 @@
  | [OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)](#oh_cryptomac_final)  | 
 结束MAC操作。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
   
  
  | [OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)](#oh_cryptomac_getlength)  | 获取MAC结果的长度。 
@@ -102,13 +102,13 @@ enum CryptoMac_ParamType
  | 枚举项  | 描述 
   
  | CRYPTO_MAC_DIGEST_NAME_STR = 0  | 
-HMAC的消息摘要算法名称，通过[OH_CryptoMac_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_setparam)设置。取值："SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"SM3"、"MD5"。从API version 26.0.0开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。
+HMAC的消息摘要算法名称，通过[OH_CryptoMac_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_setparam)设置。取值："SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"SM3"、"MD5"。从API版本26.0.0开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。
  
 起始版本： 20
   
  
  | CRYPTO_MAC_CIPHER_NAME_STR = 1  | 
-CMAC的对称加密算法名称，通过[OH_CryptoMac_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_setparam)设置。取值："AES128"、"AES256"。
+CMAC的对称加密算法名称，通过[OH_CryptoMac_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_setparam)设置。取值："AES128"、"AES256"。
  
 起始版本： 20
   
@@ -131,7 +131,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Create(const char *algoName, OH_CryptoMac **ctx)
  
 根据给定的算法名称创建MAC上下文。
  
-注意：创建的资源必须通过[OH_CryptoMac_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_destroy)销毁。
+注意：创建的资源必须通过[OH_CryptoMac_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_destroy)销毁。
  
 起始版本： 20
  
@@ -169,7 +169,7 @@ CRYPTO_OPERTION_ERROR：密码操作失败。
  
 参考：
  
-[OH_CryptoMac_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_setparam) 设置MAC上下文的指定参数。
+[OH_CryptoMac_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_setparam) 设置MAC上下文的指定参数。
  
   
 []()[]()
@@ -221,7 +221,7 @@ CRYPTO_OPERTION_ERROR：密码操作失败。
  
 参考：
  
-[OH_CryptoMac_Init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_init) 使用对称密钥初始化MAC上下文。
+[OH_CryptoMac_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_init) 使用对称密钥初始化MAC上下文。
  
   
 []()[]()
@@ -271,7 +271,7 @@ CRYPTO_OPERTION_ERROR：MAC初始化失败。可能的原因：密钥长度与�
  
 参考：
  
-[OH_CryptoMac_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_update) 更新MAC数据。
+[OH_CryptoMac_Update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_update) 更新MAC数据。
  
   
 []()[]()
@@ -321,7 +321,7 @@ CRYPTO_OPERTION_ERROR：MAC更新失败。
  
 参考：
  
-[OH_CryptoMac_Final](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_final) 结束MAC操作。
+[OH_CryptoMac_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-mac-h#oh_cryptomac_final) 结束MAC操作。
  
   
 []()[]()
@@ -335,7 +335,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)
  
 结束MAC操作。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
  
 起始版本： 20
  

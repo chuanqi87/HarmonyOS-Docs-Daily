@@ -39,7 +39,7 @@ Cloud Foundation Kit提供的云端文件存储服务，支持上传、下载、
 []()[]()
 #### [h2]Debug Credential；调试凭据
 
-模拟器调试时使用的临时访问凭证，需在AppGallery Connect云侧注册后用于验证HarmonyOS应用/元服务对Cloud Foundation Kit的访问。
+模拟器调试时使用的临时访问凭证，需在HarmonyOS 开发者中心注册后用于验证HarmonyOS应用/元服务对Cloud Foundation Kit的访问。
  
   
 []()[]()

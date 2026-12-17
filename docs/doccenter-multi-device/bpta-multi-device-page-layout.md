@@ -25,7 +25,7 @@ HarmonyOS基于“一次开发，多端部署”的理念设计了响应式布�
  | 
 [重复布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section198611812185)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/CVS6AxWGT5iN-_IYR2jtYQ/zh-cn_image_0000002477212786.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kCX75QZnSDq2i8uoKCSvXw/zh-cn_image_0000002806947436.png)
    | 
 列表布局
    | 
@@ -53,7 +53,7 @@ Grid组件+断点
  | 
 [分栏布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section20649152191817)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/opnMomArS_-HV6sUoN4ybQ/zh-cn_image_0000002669706430.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/m0B_0n4RSISRv2faU7Q2Ag/zh-cn_image_0000002806947390.png)
    | 
 侧边栏
    | 
@@ -75,7 +75,7 @@ SideBarContainer组件+Navigation组件+断点
  | 
 [挪移布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section114691379188)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/gIGfweTcS1ytCVAuNwqUng/zh-cn_image_0000002669546576.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZvRCJ711T0K4jOGVki-tCA/zh-cn_image_0000002835387099.png)
    | 
 插图和文字组合布局
    | 
@@ -91,7 +91,7 @@ Tabs组件+断点
  | 
 [缩进布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section19655124713115)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/8UC4x9yhQzidRKftJnLohg/zh-cn_image_0000002509292751.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TtqrqInpS7eHjoQbJbMe5A/zh-cn_image_0000002835547029.png)
    | 
 单列列表布局
    | 
@@ -149,11 +149,11 @@ lg
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/73coa_P3SLS2tYIBe0J6Wg/zh-cn_image_0000002509087129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/zgcjLSDeQoaS9udhVCbEfQ/zh-cn_image_0000002835387121.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/KEuT3wn8TRyjntEmC67Egw/zh-cn_image_0000002509087131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/bWZvq6csROKHgE8BNPkKmA/zh-cn_image_0000002835387055.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/mhkmR86xR5q_jft7OSaMjw/zh-cn_image_0000002477007158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/p5WBpKA-T8GNqHMgkTPDpA/zh-cn_image_0000002806947446.png)
   
   
  
@@ -208,11 +208,11 @@ lg
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Jc5DMEJYTaS2uMoGYlNsUg/zh-cn_image_0000002477167134.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/jJFpoto5SSeHgXSP-__atg/zh-cn_image_0000002806947428.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Fr9GqjX_S-WfnAIiRhaWAw/zh-cn_image_0000002509247103.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/zVsVI8ENRBuwAnWuSVAylg/zh-cn_image_0000002806947420.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/GYnNrbUyRZiZ5_YXTxs79g/zh-cn_image_0000002477167142.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/LUmAscWYT_q1PsSXMWJC6A/zh-cn_image_0000002807107318.png)
   
   
  
@@ -288,11 +288,11 @@ lg
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/DD2xbepcRDmTfssMpG2ABw/zh-cn_image_0000002509247113.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/W2EQBB9rTGGh1Tpid1o98Q/zh-cn_image_0000002835387083.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/qCzWgAdnSPymgMS8hUE7Ig/zh-cn_image_0000002509087149.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/58Wwn7x2QLGkIWfI1A0VoQ/zh-cn_image_0000002835547089.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/ekvrgRPFSWuo2xk7dBGgNg/zh-cn_image_0000002477007180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/fatIG-8HS22cy0h6J-FAhw/zh-cn_image_0000002835387045.png)
   
   
  
@@ -355,16 +355,16 @@ lg
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/dpNuFNMOQuqaZWXUCSv-uQ/zh-cn_image_0000002509087163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/hdN3baplTmKxkHxT45zI1g/zh-cn_image_0000002835547045.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/P4UO7zMOShiUTERQyEXOQA/zh-cn_image_0000002477007190.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/CHw_jVdfRL2y0dPQ8EHEog/zh-cn_image_0000002806947384.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ZNMtX88ZSBiMvVYRBmk8Ag/zh-cn_image_0000002509247141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Fp2hyV2KTJGA5v9q7zDqzA/zh-cn_image_0000002806947396.png)
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/edGpMkFxSTCEM9nS0SQweA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/L9MdNtjYTG2jpmGypOmiwg/note_3.0-zh-cn.png) 
 
 网格布局将容器按行和列划分为规则的网格，每个子组件严格对齐，实现均分和占比能力，详情请参考[创建网格 (Grid/GridItem)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-grid)；瀑布流布局子组件高度支持自定义，无需对齐，适合展示高度不一的内容，详情请参考[创建瀑布流（WaterFlow）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-waterflow)。
  
@@ -451,11 +451,11 @@ lg
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/hnEmBtm9Qwa9qcvq18VJyQ/zh-cn_image_0000002509087121.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/cjQYtnXLSs6YYJrYbzevfw/zh-cn_image_0000002477007150.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GCxeQs9fQsWV2RFtwAMSdQ/zh-cn_image_0000002835547023.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/XauPROGPQriRywzFdLOjJA/zh-cn_image_0000002806947382.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/XZNIEIixRCWEqesoCOhQZw/zh-cn_image_0000002477167128.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/9TGDkOZcSpGsHdN-lx8COw/zh-cn_image_0000002807107362.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/w34gxrKiSD-BPocnsZKZ4Q/zh-cn_image_0000002509247093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/MXtr5w5HTeGuFOfFuE6P2Q/zh-cn_image_0000002807107330.png)
   
   
  
@@ -527,11 +527,11 @@ lg
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/t5gS_BKORuSqgW18Y33GTQ/zh-cn_image_0000002477167182.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/iZLyUYqeTl2l60M0q7orTg/zh-cn_image_0000002477007204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/AIpE36d9Tim8DcZlm_Vtwg/zh-cn_image_0000002835387071.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/_oRgqeFySB-0KApTU6Gxiw/zh-cn_image_0000002835547055.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/cKMskoi5T-CdqJujoc8jFA/zh-cn_image_0000002477167186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7f2sLwXlRHSoNSf3HTu0Ww/zh-cn_image_0000002835547067.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/TQ88l-YFR_m05WwJIZbwug/zh-cn_image_0000002699306215.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/iQ_GTK1PQz-iyTvvQGnAVw/zh-cn_image_0000002807107344.png)
   
   
  
@@ -594,7 +594,7 @@ Navigation(this.pathStack) {
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ciOme6TuSxaFcCKy_ZkvHA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/4Ga1tH8_RQ-ZzJamoSd3jg/note_3.0-zh-cn.png) 
 
 单/双栏与侧边栏的主要区别是单/双栏的导航栏能够控制内容区的路由跳转，例如商品列表与商品详情；侧边栏通常不控制内容区展示的内容，例如图文详情与评论区。
  
@@ -636,21 +636,21 @@ lg/xl
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/8AJzyp_dRVuQcOGareFT5Q/zh-cn_image_0000002477212788.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/sdetFkYgT2efddDJvWooIw/zh-cn_image_0000002835547085.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/e1dolBi-REilsqgoSKICHg/zh-cn_image_0000002477052808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/TKu_nurNR4K6BqmultAHDg/zh-cn_image_0000002835387113.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/yGRnv0IxS7iZEqAJiB1FTw/zh-cn_image_0000002509132783.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/dn3jXvwDSDWuFVzERkxPDg/zh-cn_image_0000002835547047.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/m2yy80ZQS1ujv0P3mdgK3Q/zh-cn_image_0000002509292753.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/L-CgojuZT1apSD01DIhdyQ/zh-cn_image_0000002806947422.png)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ZpfSPlLdQ7GY9Mcq3dbAhg/zh-cn_image_0000002513807549.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/HqzbPHMxSt-vtbQYJho6zw/zh-cn_image_0000002807107382.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/_F7h2uxeQCSNa84v7yrgiQ/zh-cn_image_0000002699426305.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/MGUP-Gz9Q9aC3pcUHNMN1w/zh-cn_image_0000002835547065.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/cE-1fXaCSiimSZ_yY_gYww/zh-cn_image_0000002669706436.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/RUgVJRRoRV2UzN9-6bovcw/zh-cn_image_0000002835547071.png)
  
 
   
@@ -663,7 +663,7 @@ lg/xl
  
 对于聊天页面的双栏路由模式切换，开发者可以抽象为：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/KvFs1lG4QXmKaMCFdBTA4A/zh-cn_image_0000002509292755.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/DS7zV4rMS16y_8zAa5ZNTg/zh-cn_image_0000002835387093.png)
  
 示例代码
  
@@ -733,13 +733,13 @@ lg/xl
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/MKu5xzuZQQmc9ZP6MDp1qw/zh-cn_image_0000002669546584.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/EL2V2C0bQW6cNzr-s-lMLw/zh-cn_image_0000002835547061.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/KNvhLviySSGVsCWzIGx_nA/zh-cn_image_0000002699306219.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/RctWdIZjRk-4YhoWvFG5Zg/zh-cn_image_0000002806947470.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2zD_57KfSvyqTjLnPQ91zA/zh-cn_image_0000002699426311.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/XJsZyDMkQxewZq3f5qHrOw/zh-cn_image_0000002807107314.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/bx6B3B7xRQC5JNAg1Lu1EA/zh-cn_image_0000002669706438.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/d1cY4EcnSuOkGlCf0IcB2w/zh-cn_image_0000002806947456.png)
   
   
  
@@ -750,7 +750,7 @@ lg/xl
  
 对于边看边评的多分栏模式变化，开发者可参考下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/WqmVMNvDQu6U8no4Pe_6_Q/zh-cn_image_0000002669546586.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/7cb5CP71SlOvB1jeWRpQSw/zh-cn_image_0000002806947438.png)
  
 示例代码
  
@@ -842,11 +842,11 @@ lg
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/c8N4dYxdSpagR3VsqBeIrw/zh-cn_image_0000002509087183.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/JqqFY7srT8eEQO7kQLreSw/zh-cn_image_0000002477007214.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/QuVkpOb7Rom0V7P0K2vdVA/zh-cn_image_0000002509087191.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/z4VkYIIgRdOTh2JTyloYew/zh-cn_image_0000002806947414.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/3bOPgSdNQ9-A1rAGe6bgBA/zh-cn_image_0000002835387087.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Yr-OW3aPQwS8Fn_3Hq0cPA/zh-cn_image_0000002807107306.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/flPaBxwhQTq-03IaFj5e-g/zh-cn_image_0000002477167208.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/u8dLECcXS72r52OSyc_SAQ/zh-cn_image_0000002509247169.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/fpFyw7_IQJiQ5VESixC_9A/zh-cn_image_0000002806947452.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Q2wyy88oS1OxgKvPyjLlUg/zh-cn_image_0000002835547095.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/mmfP9_qbRhaV3eNUJ3lqwA/zh-cn_image_0000002509087209.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/xNEVLvocSQaG444nj06h1Q/zh-cn_image_0000002835387123.png)
   
   
  
@@ -911,21 +911,21 @@ lg/xl
  | 
 效果图（默认）
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/_t2iA53mQ82FzRjtf6h6sQ/zh-cn_image_0000002477212794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/6Fz2WJYMQeSu3TBC4f9avw/zh-cn_image_0000002807107340.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UPl6DkhJSbquYMFMPw8qmw/zh-cn_image_0000002477052812.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/f9LhhidVR_aR6EwS7JBHXQ/zh-cn_image_0000002807107316.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/TFrk5iMKRHKKLFw9jA7g-w/zh-cn_image_0000002509132787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/DDA72ETJSDWbKlpu3s4kiw/zh-cn_image_0000002835387103.png)
   
  
  | 
 效果图（内容）
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/nxk_Mp9kQmiYdn6u-Z30xg/zh-cn_image_0000002509292757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/tWMh7mLXQXWRb9Qk4nvdFQ/zh-cn_image_0000002807107356.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/It-FyliGTJmDZm_j4Wm7gg/zh-cn_image_0000002477212796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/GIkZ_FF8RomoutQcjJJGCA/zh-cn_image_0000002807107348.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/rW28QprrT_axeu5Qrr0ZCA/zh-cn_image_0000002477052814.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/a9PoLRFKQniGImnF66Uuug/zh-cn_image_0000002835387089.png)
   
   
  
@@ -935,7 +935,7 @@ lg/xl
 对于邮箱页面的一多分栏变化，开发者可以抽象为：
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/yoq_iePMS_2Etmt6Ychsfg/zh-cn_image_0000002509132789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/fiT73RVjRwexyhK_ldfNUg/zh-cn_image_0000002807107374.png)
  
 示例代码
  
@@ -1002,7 +1002,7 @@ build() {
 
 在三分栏的单栏布局中，通常展示的重点是Navigation的内容区。但在某些场景下，内容区的优先级低于导航区，例如日历日程功能。在这种情况下，单栏布局会优先展示日历（即Navigation的导航区）。效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QTc8WR1QR-qPVR4s3Ztq7g/zh-cn_image_0000002509292759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/3IgJu_RDTWm4T5EsBOdDMw/zh-cn_image_0000002807107380.png)
  
 日历日程分为三个层级，账户信息->日历->日程，开发者通常在单栏显示日历，双栏显示日历、日程，三栏显示账户信息、日历、日程。日历日程页面与邮箱页面的主要区别在于，日历日程页面的单栏页面重点显示Navigation导航栏，邮箱页面的单栏重点显示Navigation内容区。
  
@@ -1023,11 +1023,11 @@ lg/xl
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/_Dj82_T7Tp-sdluAz4M6EA/zh-cn_image_0000002477212798.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/OmAkIbqEQBi6eGw5KW1xlQ/zh-cn_image_0000002835387119.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/uGp68aCATMO3k2VddPzeaw/zh-cn_image_0000002477052816.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/zlWerUoKSFqYmeIWLxYwaw/zh-cn_image_0000002807107346.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/WhY5RoLbSsG_lPrCuDddmg/zh-cn_image_0000002509132791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/D0Mr1Q0pTsC8cdslm7fUPg/zh-cn_image_0000002835547027.png)
   
   
  
@@ -1119,11 +1119,11 @@ lg
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/nw4SfnUMQE6BnMPFwkYVHg/zh-cn_image_0000002477007240.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/36X16PgHTEOKxZmvjKhNFA/zh-cn_image_0000002835547017.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/qITD4DPITSKPibOwGP3daw/zh-cn_image_0000002477167220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/7-9HrCF9RhCPKjE4Br1NLw/zh-cn_image_0000002807107300.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/NiunSv33TECrJJGYuFke6A/zh-cn_image_0000002509247189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Q1nDCzklS5SzIafKu9HkjQ/zh-cn_image_0000002807107378.png)
   
   
  
@@ -1183,11 +1183,11 @@ lg
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/P_Nr82e7Qyepbcn-1BJ5SA/zh-cn_image_0000002489851162.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Kve-Cbk_RAqYscxow9Keag/zh-cn_image_0000002835387073.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/tlrE1g39QOyK8SAO2rCy2w/zh-cn_image_0000002522090947.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/GNjBfY0pTtS7hULPdevAxQ/zh-cn_image_0000002806947444.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/A6bgZI7qQnmT_16EePPIrA/zh-cn_image_0000002522210939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/qRnWxBpERQOmkl8IwiVMWQ/zh-cn_image_0000002835387131.png)
   
   
  
@@ -1233,13 +1233,13 @@ xl
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/00tqfd15QZ2tZDwTIaN4EA/zh-cn_image_0000002509292761.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/LfMnFD33T1qD5wU43ixF4A/zh-cn_image_0000002807107312.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2zoTIMihTaCbGAJCKOAQRg/zh-cn_image_0000002477212802.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/RkbEpQ7aReSc81VDM6WoDA/zh-cn_image_0000002807107322.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/XyvZxYPTTG2_EQROMaAeZQ/zh-cn_image_0000002477052820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/J2HjjAJCTdCf4peUdP6xLw/zh-cn_image_0000002835387049.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/WnzXCLExT1ijr8HeBWZNRg/zh-cn_image_0000002509132793.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/mOJmxNzxSViTDNdmuYDJcg/zh-cn_image_0000002835387079.png)
   
   
  
@@ -1392,11 +1392,11 @@ lg
  | 
 展示布局
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/sPhnDCiYSYSKjKBI1c5f5Q/zh-cn_image_0000002477007254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/_cAFzYPLQ2OWbu4hoQeOOQ/zh-cn_image_0000002806947426.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/nfFu5BxjSt2ftSkL3blb3A/zh-cn_image_0000002477007258.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/1v0BcBceS6W6y098VG2DeQ/zh-cn_image_0000002835547079.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/tfIS_CTCSxCP7NYji6eMUA/zh-cn_image_0000002509087231.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/xmagXH_BR4Kmjy0oh9BzCg/zh-cn_image_0000002835387057.png)
   
   
  

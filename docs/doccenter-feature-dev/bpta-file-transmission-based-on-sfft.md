@@ -21,7 +21,7 @@
 
 多线程下载是一种通过同时开启多个线程，并行下载文件不同部分的文件传输特性，能够充分利用带宽资源，显著提升下载速度，尤其适用于下载大文件或在网络带宽受限的环境下下载文件。其核心原理是将文件分割为多个小块，由多个线程同时下载这些部分，并发写入到本地文件中，从而实现高效、稳定的下载。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/HE70ZKyoQt6sTjN-2QHRUQ/zh-cn_image_0000002236694464.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Md4dfyMfR9GbL8OwsA5vPw/zh-cn_image_0000002806947346.png)
  
  
 []()[]()
@@ -47,7 +47,7 @@ SFFT基于[@ohos.taskpool (启动任务池)](https://developer.huawei.com/consum
 []()[]()
 #### [h2]开发步骤
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/B3bRp_sSTeqGasIwN0wxGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/mwyf7HDkSOuOu8v1uQQAfw/note_3.0-zh-cn.png) 
 
 SFFT三方库使用RCP发送HTTP请求，因此使用了以下权限。权限设置详情参考[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/remote-communication-preparations)。
  
@@ -99,7 +99,7 @@ await this.downloadInstance?.start(); // Enable multi-threaded download.
 
 当使用SFFT进行大文件多线程下载时，下载速率相比于单线程下的普通下载，可以得到明显地提升。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/5xHJsISLSWmj779xj-obHQ/zh-cn_image_0000002271813645.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/6sMIZV3pSyWsWpAtADD5ww/zh-cn_image_0000002835546983.gif)
  
  
 []()[]()
@@ -111,7 +111,7 @@ await this.downloadInstance?.start(); // Enable multi-threaded download.
 
 分片上传是一种将本地大文件分成多个小块（分片）后，分别上传的特性，可提升传输效率并减少网络波动的影响。若某个分片上传失败，只需重传该分片，无需重新上传整个文件。结合断点续传技术，即使传输被中断也能继续上传，确保上传过程的稳定性，特别适合复杂的网络环境。分片上传需要服务端支持将多个小文件合并成完整文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/zv_D4I_LQV60lil0kjyn4w/zh-cn_image_0000002271853533.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/rAbjd1qbR72modinf24FwQ/zh-cn_image_0000002807107260.png)
  
  
 []()[]()
@@ -172,7 +172,7 @@ await this.uploadInstance?.start(); // Enable chunk upload.
 
 当使用SFFT进行大文件分片上传时，上传速率相比于不使用分片上传，可以得到明显地提升。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/kZJAWXshTQynLRIdIbVTSA/zh-cn_image_0000002236854260.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/feYNu8G-T5evvjenSp57yg/zh-cn_image_0000002807107256.gif)
  
  
 []()[]()
@@ -194,7 +194,7 @@ await this.uploadInstance?.start(); // Enable chunk upload.
  
 在SFFT中，断点续下基于上述多线程下载原理，结合关系型数据库[@ohos.data.relationalStore(关系型数据库)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-relationalstore)实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/AFQWI_GmSne5AcnXNRmVdw/zh-cn_image_0000002236694468.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/fFJmTe2yR1ye3gMTwFTP4Q/zh-cn_image_0000002835546985.png)
  
 当使用断点续下时：
  
@@ -212,7 +212,7 @@ await this.uploadInstance?.start(); // Enable chunk upload.
  
 在SFFT中，断点续传基于上述分片上传原理，结合RDB实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/jZZJu3PPQY6QrKN3oBo7PQ/zh-cn_image_0000002271813649.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/0NuQptMZQB68ZWbahxSndw/zh-cn_image_0000002806947354.png)
  
 当使用断点续传时：
  
@@ -299,9 +299,9 @@ await this.uploadInstance?.resume(); // Resume the upload.
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/n0X40NTSRyiOF8ejKOQVIg/zh-cn_image_0000002271853537.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/BirDUWsPSOCior3Yj00k7Q/zh-cn_image_0000002807107266.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/xkUq16xBRkWhxI-YJqYeOQ/zh-cn_image_0000002236854264.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/5y8fJU-xTZKZY7xjNR7Pnw/zh-cn_image_0000002835546981.gif)
   
   
  
@@ -361,7 +361,7 @@ this.downloadInstance = downloadTask;
 
 当使用SFFT进行大文件传输时，应用能在网络条件恢复时自动重新连接。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/bFujlzT6T7GEDhRX-fbPng/zh-cn_image_0000002236694472.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/-OUNm5pjSkGid1KQdUwGQA/zh-cn_image_0000002835546975.gif)
  
  
 []()[]()

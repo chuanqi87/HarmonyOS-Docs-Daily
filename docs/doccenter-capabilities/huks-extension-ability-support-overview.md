@@ -19,11 +19,11 @@ CryptoExtensionAbility作为Stage模型中扩展组件[ExtensionAbility](https:/
       
       
 -        
-注册到HUKS：在密钥管理扩展设备/服务可用时调用[registerProvider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)将CryptoExtensionAbility注册到HUKS。注册成功后，HUKS和证书管理将对应的密钥管理扩展能力开放给应用。
+注册到HUKS：在密钥管理扩展设备/服务可用时调用[registerProvider()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)将CryptoExtensionAbility注册到HUKS。注册成功后，HUKS和证书管理将对应的密钥管理扩展能力开放给应用。
       
       
 -        
-注销下线：在设备拔出、服务停止等不可用场景下调用[unregisterProvider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptounregisterprovider)注销已注册的能力，避免资源残留。
+注销下线：在设备拔出、服务停止等不可用场景下调用[unregisterProvider()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptounregisterprovider)注销已注册的能力，避免资源残留。
       
      
     
@@ -51,7 +51,7 @@ Ability：代表开发者针对各业务定制的扩展能力，标识一个Cryp
      []()[]()     
 #### [h2]可用性检测与注册/注销时机
      
-密钥管理扩展应用需根据接入的设备/服务形态，检测其可用性。当设备或服务可用时调用[registerProvider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)接口注册CryptoExtensionAbility，不可用时调用[unregisterProvider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptounregisterprovider)接口注销CryptoExtensionAbility，可参考[CryptoExtensionAbility注册与注销](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-extension-registration-and-unregistration-arkts-ndk)。
+密钥管理扩展应用需根据接入的设备/服务形态，检测其可用性。当设备或服务可用时调用[registerProvider()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)接口注册CryptoExtensionAbility，不可用时调用[unregisterProvider()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptounregisterprovider)接口注销CryptoExtensionAbility，可参考[CryptoExtensionAbility注册与注销](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-extension-registration-and-unregistration-arkts-ndk)。
      
 检测机制因设备形态而异：
      
@@ -137,14 +137,14 @@ CryptoExtensionAbility接口按职责可分为7个能力域，部分能力域在
 - [密钥会话管理](#密钥会话管理)通过三段式协议（initSession/updateSession/finishSession）处理签名/验签的中间状态，典型场景包括签名/验签、加解密等。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/14qngIzLQeyWOxxXd9jdBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/dyiN4qXTRku4j8HN4s85tA/note_3.0-zh-cn.png)       
        
         
 - CryptoExtensionAbility所有接口的params中都会携带调用方身份信息（通过HUKS_EXT_CRYPTO_TAG_UID标识）。密钥管理扩展应用可基于业务需要决定是否使用，例如在句柄管理、会话管理、认证管理等场景下基于UID进行隔离与校验。
         
 - 接口函数的resultCode不支持自定义，必须按[HuksCryptoExtensionResultCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#hukscryptoextensionresultcode)枚举定义的错误码返回，否则可能导致异常。
         
-- 从API版本26.0.0开始，厂商如需传递自定义的细粒度错误信息，可通过返回值的errInfo字段传入，errInfo为[HuksExternalErrorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalerrorinfo)类型。上层应用可通过[huksExternalCrypto.getErrorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogeterrorinfo)接口获取。
+- 从API版本26.0.0开始，厂商如需传递自定义的细粒度错误信息，可通过返回值的errInfo字段传入，errInfo为[HuksExternalErrorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalerrorinfo)类型。上层应用可通过[huksExternalCrypto.getErrorInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogeterrorinfo)接口获取。
        
       
      
@@ -153,11 +153,11 @@ CryptoExtensionAbility接口按职责可分为7个能力域，部分能力域在
      []()[]()     
 #### [h2]句柄管理
      
-针对同一个密钥管理扩展资源（例如容器下的密钥），需要通过句柄管理来控制资源访问的生命周期。
+从API版本22开始，针对同一个密钥管理扩展资源（例如容器下的密钥），需要通过句柄管理来控制资源访问的生命周期。
      
       
 -        
-打开资源：通过[onOpenResource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onopenresource)接口打开resourceId标识的资源。
+打开资源：通过[onOpenResource()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onopenresource)接口打开resourceId标识的资源。
        
 密钥管理扩展应用需在内部建立resourceId与新句柄的映射（具体实现由接入的设备/服务决定，如UKey打开会话、数字盾启动服务等），并返回给HUKS，句柄值由密钥管理扩展应用自行生成并保证唯一性。
        
@@ -165,7 +165,7 @@ CryptoExtensionAbility接口按职责可分为7个能力域，部分能力域在
       
       
 -        
-关闭资源：通过[onCloseResource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#oncloseresource)接口关闭handle对应的资源，密钥管理扩展应用需在内部释放resourceId与句柄的映射关系（具体实现由接入的设备/服务决定，如UKey关闭会话等），并通知HUKS资源已关闭。
+关闭资源：通过[onCloseResource()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#oncloseresource)接口关闭handle对应的资源，密钥管理扩展应用需在内部释放resourceId与句柄的映射关系（具体实现由接入的设备/服务决定，如UKey关闭会话等），并通知HUKS资源已关闭。
       
       
 -        
@@ -179,7 +179,7 @@ CryptoExtensionAbility接口按职责可分为7个能力域，部分能力域在
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/9YHOSKhvSgKilRlU8klf9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Qi4HGf6tTSyVN98wjwvEpg/note_3.0-zh-cn.png)       
        
 句柄资源存储的key建议为(UID, handle)二元组，避免不同应用间的句柄冲突。
       
@@ -189,7 +189,7 @@ CryptoExtensionAbility接口按职责可分为7个能力域，部分能力域在
      []()[]()     
 #### [h2]认证状态管理
      
-支持应用维度的PIN码认证状态管理（认证/查询/重置）。每个HarmonyOS应用需独立完成PIN认证。
+从API版本22开始，支持应用维度的PIN码认证状态管理（认证/查询/重置）。每个HarmonyOS应用需独立完成PIN认证。
      
       
 -        
@@ -197,11 +197,11 @@ CryptoExtensionAbility接口按职责可分为7个能力域，部分能力域在
       
       
 -        
-PIN加密传输：调用方传入的PIN是通过[onGetProperty](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#ongetproperty)中导出的公钥加密后的密文，密钥管理扩展应用在[onAuthUkeyPin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onauthukeypin)中需先使用对应私钥解密，再调用底层驱动进行验证。[onGetUkeyPinAuthState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#ongetukeypinauthstate)用于查询PIN认证状态。
+PIN加密传输：调用方传入的PIN是通过[onGetProperty()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#ongetproperty)中导出的公钥加密后的密文，密钥管理扩展应用在[onAuthUkeyPin()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onauthukeypin)中需先使用对应私钥解密，再调用底层驱动进行验证。[onGetUkeyPinAuthState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#ongetukeypinauthstate)用于查询PIN认证状态。
       
       
 -        
-重置认证状态范围：[onClearUkeyPinAuthState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onclearukeypinauthstate)用于清除应用维度的认证状态（不解除外部密钥管理能力或设备本身的PIN锁定）。例如UKey物理PIN解锁需通过UKey物理按键或厂商私有通道完成，不通过CryptoExtensionAbility接口暴露。
+重置认证状态范围：[onClearUkeyPinAuthState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onclearukeypinauthstate)用于清除应用维度的认证状态（不解除外部密钥管理能力或设备本身的PIN锁定）。例如UKey物理PIN解锁需通过UKey物理按键或厂商私有通道完成，不通过CryptoExtensionAbility接口暴露。
       
      
     
@@ -213,15 +213,15 @@ PIN加密传输：调用方传入的PIN是通过[onGetProperty](https://develope
      
       
 -        
-生成密钥：通过[onGenerateKeyItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#ongeneratekeyitem)接口在密钥管理扩展服务中生成密钥对。入参支持指定算法、密钥长度、用途，密钥管理扩展应用需设置合理默认值（如RSA-2048、签名用途）。返回成功表示密钥对已生成。
+生成密钥：通过[onGenerateKeyItem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#ongeneratekeyitem)接口在密钥管理扩展服务中生成密钥对。入参支持指定算法、密钥长度、用途，密钥管理扩展应用需设置合理默认值（如RSA-2048、签名用途）。返回成功表示密钥对已生成。
       
       
 -        
-导出公钥：通过[onExportKeyItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onexportkeyitem)接口从密钥管理扩展服务导出公钥。推荐传入密钥用途参数以导出指定用途的公钥，建议未指定时默认签名用途。导出的公钥数据通过result.outData返回。
+导出公钥：通过[onExportKeyItem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onexportkeyitem)接口从密钥管理扩展服务导出公钥。推荐传入密钥用途参数以导出指定用途的公钥，建议未指定时默认签名用途。导出的公钥数据通过result.outData返回。
       
       
 -        
-导入封装密钥：通过[onImportWrappedKeyItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onimportwrappedkeyitem)接口将加密封装的密钥对导入到密钥管理扩展服务。需配合密钥管理扩展服务内的传输密钥（wrappingHandle）使用，wrappedKey数据格式由密钥管理扩展应用定义。典型场景：通过密钥管理扩展服务内的传输密钥安全导入外部生成的密钥对。
+导入封装密钥：通过[onImportWrappedKeyItem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onimportwrappedkeyitem)接口将加密封装的密钥对导入到密钥管理扩展服务。需配合密钥管理扩展服务内的传输密钥（wrappingHandle）使用，wrappedKey数据格式由密钥管理扩展应用定义。典型场景：通过密钥管理扩展服务内的传输密钥安全导入外部生成的密钥对。
       
      
     
@@ -229,18 +229,18 @@ PIN加密传输：调用方传入的PIN是通过[onGetProperty](https://develope
      []()[]()     
 #### [h2]密钥会话管理
      
-签名/验签、加解密等操作采用三段式协议完成。
+从API版本22开始，签名/验签、加解密等操作采用三段式协议完成。
      
       
 -        
 会话模型：
        
         
-- [onInitSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#oninitsession)：初始化密钥会话，返回新的会话handle。
+- [onInitSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#oninitsession)：初始化密钥会话，返回新的会话handle。
         
-- [onUpdateSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onupdatesession)：传入分段数据（可调用0次或多次），执行中间密码运算。
+- [onUpdateSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onupdatesession)：传入分段数据（可调用0次或多次），执行中间密码运算。
         
-- [onFinishSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onfinishsession)：传入最后一段数据，执行最终密码运算，结束会话并返回最终结果。
+- [onFinishSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onfinishsession)：传入最后一段数据，执行最终密码运算，结束会话并返回最终结果。
        
       
       
@@ -257,7 +257,7 @@ PIN加密传输：调用方传入的PIN是通过[onGetProperty](https://develope
      []()[]()     
 #### [h2]证书查询与导入
      
-密钥管理扩展应用可支持按证书用途[HUKS_EXT_CRYPTO_TAG_PURPOSE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)查询、枚举和导入证书。如未指定，密钥管理扩展应用需设置合理默认值（如签名用途的证书）。
+从API版本22开始，密钥管理扩展应用可支持按证书用途[HUKS_EXT_CRYPTO_TAG_PURPOSE](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)查询、枚举和导入证书。如未指定，密钥管理扩展应用需设置合理默认值（如签名用途的证书）。
      
       
 -        
@@ -277,11 +277,11 @@ PIN加密传输：调用方传入的PIN是通过[onGetProperty](https://develope
       
       
 -        
-证书查询：[onExportCertificate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onexportcertificate)查询resourceId下的单个证书。
+证书查询：[onExportCertificate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onexportcertificate)查询resourceId下的单个证书。
       
       
 -        
-证书枚举：[onEnumCertificates](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onenumcertificates)枚举当前CryptoExtensionAbility下的所有证书。
+证书枚举：[onEnumCertificates()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onenumcertificates)枚举当前CryptoExtensionAbility下的所有证书。
       
       
 -        
@@ -289,7 +289,7 @@ PIN加密传输：调用方传入的PIN是通过[onGetProperty](https://develope
       
       
 -        
-证书导入（从API版本26.0.0起支持）：通过[onImportCertificate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onimportcertificate)接口将证书导入密钥管理扩展服务。
+证书导入（从API版本26.0.0起支持）：通过[onImportCertificate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onimportcertificate)接口将证书导入密钥管理扩展服务。
       
      
     
@@ -297,9 +297,9 @@ PIN加密传输：调用方传入的PIN是通过[onGetProperty](https://develope
      []()[]()     
 #### [h2]属性查询与设置
      
-密钥管理扩展应用可支持对密钥管理扩展服务信息的查询与设置。
+从API版本22开始，密钥管理扩展应用可支持对密钥管理扩展服务信息的查询与设置。
      
-通过[onGetProperty](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#ongetproperty)接口可实现对设备信息、公钥等属性的查询；在API版本26.0.0之后，可通过[onSetProperty](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onsetproperty)接口设置属性。
+通过[onGetProperty()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#ongetproperty)接口可实现对设备信息、公钥等属性的查询；在API版本26.0.0之后，可通过[onSetProperty()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#onsetproperty)接口设置属性。
      
       
 -        
@@ -319,7 +319,7 @@ propertyId命名约定：propertyId是上层应用与密钥管理扩展应用之
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ZH8o9GYlS72faQRfdobqCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/UNFtFzfoS4-d-6PlTiOY-Q/note_3.0-zh-cn.png)       
        
 建议使用GM/T 0016-2023定义的SKF标准函数名作为propertyId，以保证不同厂商之间的互操作性。
       
@@ -329,7 +329,7 @@ propertyId命名约定：propertyId是上层应用与密钥管理扩展应用之
      []()[]()     
 #### [h2]资源标识
      
-从API版本26.0.0开始，提供[onGetResourceId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#ongetresourceid)接口。根据密钥管理扩展应用自定义的Provider/Ability/Bundle名称、调用方UID等参数，返回对应的resourceId。
+从API版本26.0.0开始，提供[onGetResourceId()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability#ongetresourceid)接口。根据密钥管理扩展应用自定义的Provider/Ability/Bundle名称、调用方UID等参数，返回对应的resourceId。
      
       
 -        

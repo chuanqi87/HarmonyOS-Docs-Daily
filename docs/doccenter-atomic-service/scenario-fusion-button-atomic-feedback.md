@@ -11,7 +11,7 @@
      
 反馈与投诉Button可以帮助开发者在元服务中，通过组件拉起元服务反馈与投诉页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/JrPBb988Td2BfxJtSapO6w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/fzCqdghyRg6I3rbQTArgKQ/note_3.0-zh-cn.png)       
        
 该场景在元服务中可正常使用，在其他场景中返回[10008](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-scenario-fusion#section10008-调用方非元服务)错误码。
       
@@ -35,7 +35,7 @@
      
 单击“反馈与投诉”按钮，拉起反馈与投诉页面。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/69Gy9_ehQru9QwdVickeKQ/zh-cn_image_0000002797058366.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/oghT83jTT02L0l4OcQmW5g/zh-cn_image_0000002806148610.png)
     
     
      []()[]()     
@@ -91,7 +91,7 @@ struct Index {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/nIjXWHHHTJ2xKAAmYwEKzw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/VxGj3tFYSfu4aAsJ1xoJdw/note_3.0-zh-cn.png)         
          
           
 -            

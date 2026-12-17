@@ -4,7 +4,7 @@
 # animateTransform
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ZY_24Ky3TSKs3FJOaIMKWQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/UiLm94PTRYO7zlhanetecg/note_3.0-zh-cn.png) 
  
 该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -102,7 +102,7 @@ transform动效，支持的组件范围：
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/QU-3y60KQ-6fsOWLx942EQ/zh-cn_image_0000002821759463.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/WmDzuYmSSdWCYClEmocR6Q/zh-cn_image_0000002806147872.gif)
  
 动画叠加
  
@@ -157,7 +157,7 @@ transform动效，支持的组件范围：
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/UPF-r_H0T-iPiwQsiheOsQ/zh-cn_image_0000002793039534.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Su1neQJSQp65hmOEydFG9w/zh-cn_image_0000002834387625.gif)
  
 涉及组件示例
  
@@ -225,4 +225,4 @@ transform动效，支持的组件范围：
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/WpSEIHQbRbSpPqcrvrZEnQ/zh-cn_image_0000002792879560.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/sBk2f67FRdqqYbvKh4LFYw/zh-cn_image_0000002805987936.gif)

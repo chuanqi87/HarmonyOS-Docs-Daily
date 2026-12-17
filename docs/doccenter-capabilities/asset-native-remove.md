@@ -7,11 +7,11 @@
      []()[]()     
 #### 接口介绍
      
-开发者可以查阅API文档，获取关键资产删除接口的详细说明：[OH_Asset_Remove](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-asset-api-h#oh_asset_remove)。
+开发者可以查阅API文档，获取关键资产删除接口的详细说明：[OH_Asset_Remove()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-asset-api-h#oh_asset_remove)。
      
 在删除关键资产时，关键资产属性的内容参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/A8wo2hVJRHmFcbrCICm0mw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ZIsAd9qES-C_Qbx8BmFeOQ/caution_3.0-zh-cn.png)       
        
 下表中“ASSET_TAG_ALIAS”和名称包含“ASSET_TAG_DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
       
@@ -99,7 +99,7 @@
      []()[]()     
 #### 代码示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/HEsHywYRQ7OR9sYKqT7pxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/9eddCX_9RKSmuIp9Bc4xMg/note_3.0-zh-cn.png)       
        
 在删除前，需确保已有关键资产，可参考[指南文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-native-add)新增关键资产，否则将抛出NOT_FOUND错误（错误码24000002）。
       

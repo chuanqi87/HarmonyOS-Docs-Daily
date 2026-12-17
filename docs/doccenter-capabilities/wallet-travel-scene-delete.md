@@ -9,7 +9,7 @@
      []()[]()     
 #### 交互流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/YX4YNxDcSVuYZ-I340Ab9Q/zh-cn_image_0000002793038326.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/YiW8OEZaRs2Uws04WkWqCQ/zh-cn_image_0000002805986754.png)
     
     
      []()[]()     

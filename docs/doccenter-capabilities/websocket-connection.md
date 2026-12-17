@@ -17,7 +17,7 @@ WebSocket是一种网络通信协议，它允许客户端和服务器之间建�
      
 服务端：（从API version 23开始支持全设备使用，之前仅支持TV设备使用）使用WebSocket建立服务器与客户端的双向连接，需要先通过[createWebSocketServer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#websocketcreatewebsocketserver19)方法创建[WebSocketServer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#websocketserver19)对象，然后通过[start()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#start19)方法启动服务器，监听客户端申请建链的消息。当连接成功后，服务端会收到[connect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#onconnect19)事件的回调，之后服务端可以通过[send()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#send19)方法与客户端进行通信，可以通过[listAllConnections()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#listallconnections19)方法列举出当前与服务端建链的所有客户端信息。当客户端给服务端发消息时，服务端会收到[messageReceive](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#onmessagereceive19)事件回调。当服务端想断开某个与客户端的连接时，可以通过调用[close()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#close19)方法主动断开与某个客户端的连接，之后服务端会收到[close](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#onclose19)事件的回调。当服务端想停止service时，可以调用[stop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#stop19)方法。若在上述任一过程中发生错误，服务端会收到[error](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#onerror19)事件的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/-ClVEoDeR_S2T2_jITFldA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/LSvOjVUbSwmfdJyEXCct_A/note_3.0-zh-cn.png)       
        
 WebSocket支持[心跳检测机制](https://datatracker.ietf.org/doc/html/rfc6455#section-5.5.2)，在客户端和服务端建立WebSocket连接之后，从连接建立或者客户端收到Pong帧开始计时，每间隔pingInterval秒客户端会发送Ping帧给服务器。服务器若支持WebSocket协议则会在收到Ping帧后自动回复Pong帧，表示连接正常，若服务端异常或服务端不支持WebSocket协议则不会回复Pong帧；若Ping帧发出去后，pongTimeout秒内没有收到Pong帧，则会主动断开连接。支持开发者关闭心跳检测机制，自定义pingInterval与pongTimeout，详情请参考[WebSocketRequestOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-websocket#websocketrequestoptions)。
        
@@ -246,5 +246,7 @@ localServer.stop().then((success: boolean) => {
     hilog.error(0x0000, 'testTag', 'server stop service failed');
     // ...
   }
+}).catch((err: BusinessError) => {
+  hilog.error(0x0000, 'testTag', 'errCode: ' + err.code + 'errMessage: ' + err.message);
 });
 ```

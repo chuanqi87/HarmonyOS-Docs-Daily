@@ -35,7 +35,7 @@
 -        
 插件包本质上是动态共享包HSP，参考[创建HSP模块](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hsp#section79378499185)在工程中创建插件模块plugin。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/HjUxYLVaQRKDgkZ7votvHg/zh-cn_image_0000002793036060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/zmucJf6wQq2GASFdT7LYWA/zh-cn_image_0000002834384157.png)
       
       
 -        
@@ -60,7 +60,7 @@
 -        
 选择DevEco Studio菜单栏中的File > Project Structure，在Signing Configs页面勾选Automatically generate signature。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/DM_QZrExR5SVBeYmlcYWlw/zh-cn_image_0000002792876092.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/irI8CLROSBmsuAMGmGbpcA/zh-cn_image_0000002805984466.png)
       
      
     
@@ -72,13 +72,13 @@
 -        
 选中工程目录中插件模块的文件目录，通过DevEco Studio菜单栏的Build > Make Module ${libraryName}进行编译构建。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8_nmFD4aQQWKbudisVcBCw/zh-cn_image_0000002821835997.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/a9UClSdHRo67GjmVCHzGrA/zh-cn_image_0000002834464153.png)
       
       
 -        
 编译完成后，会在工程目录中生成对应的产物。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-yFD0B-ETCOULUl1TWkGtA/zh-cn_image_0000002821755997.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/efy0rIuJR4Gu3iAbmiNaog/zh-cn_image_0000002806144400.png)
       
      
     
@@ -122,7 +122,7 @@ pluginBundleManager.installLocalPlugin(pluginPaths)
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/_8V50i0zTwO7qfipdhvOwA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/mc1B_rTCSbaHIpRLqHT_PQ/note_3.0-zh-cn.png)       
        
         
 - 更新插件后，依赖宿主应用重新加载或重启宿主应用生效。

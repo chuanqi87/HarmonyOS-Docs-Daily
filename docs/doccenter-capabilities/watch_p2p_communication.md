@@ -29,17 +29,20 @@
 -        
 调用[isRemoteAppInstalled](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#isremoteappinstalled)方法，查看对端设备是否安装指定应用。
        
-```typescript
+```TypeScript
 // 将对端应用包名定义为remoteBundleName
-let remoteBundleName: string = '';
+let remoteBundleName: string = this.remoteBundleName;
 
 // 步骤2 获取P2pClient对象
 let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext().getHostContext());
 
 // 步骤3 查看是否安装指定的对端应用
-p2pClient.isRemoteAppInstalled(targetDevice.randomId, remoteBundleName).then((isInstall) => {
+p2pClient.isRemoteAppInstalled(this.targetDevice.randomId, remoteBundleName).then((isInstall) => {
+  this.printContent += `Succeeded in checking remote app install, result is ${isInstall}.` + '\n';
   console.info(`Succeeded in checking remote app install, result is ${isInstall}.`);
 }).catch((error: BusinessError) => {
+  this.printContent +=
+  `Failed to check remote app install. Code is ${error.code}, message is ${error.message}.` + '\n';
   console.error(`Failed to check remote app install. Code is ${error.code}, message is ${error.message}.`);
 })
 ```
@@ -86,28 +89,28 @@ import { util } from '@kit.ArkTS';
 -        
 调用[sendMessage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#sendmessage)方法，从穿戴侧应用发送简短消息到对端应用。对端应用已注册监听消息接收后，即可收到穿戴侧应用发送的消息。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ol4otpugQuymcuXOke4CCA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/nQFA-cuDQuevJq_GE02NUw/note_3.0-zh-cn.png)         
          
 步骤3中fingerprint表示应用指纹，具体请参考[如何获取应用指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_faq-9)。
         
        
        
-```typescript
+```TypeScript
 // 步骤3 构造对端应用参数
 let appInfo: wearEngine.AppInfo = {
   // 设置对端应用的应用信息：包名与指纹
-  bundleName: '',
-  fingerprint: ''
+  bundleName: this.remoteBundleName,
+  fingerprint: this.remoteFingerprint
 };
 let appParam: wearEngine.P2pAppParam = {
   remoteApp: appInfo
 };
 
 // 设置需要发送的消息内容，长度限制为4096字节
-let messageContent: string = 'this is message';
+let messageContent: string = this.messageContent;
 
 // 步骤4 构造消息结构体
-let textEncoder: util.TextEncoder = new util.TextEncoder;
+let textEncoder: util.TextEncoder = new util.TextEncoder();
 let message: wearEngine.P2pMessage = {
   content: textEncoder.encodeInto(messageContent)
 };
@@ -116,9 +119,11 @@ let message: wearEngine.P2pMessage = {
 let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext().getHostContext());
 
 // 步骤6 发送消息
-p2pClient.sendMessage(targetDevice.randomId, appParam, message).then((p2pResult) => {
+p2pClient.sendMessage(this.targetDevice.randomId, appParam, message).then((p2pResult) => {
+  this.printContent += `Succeeded in sending message, result is ${p2pResult.code}.` + '\n';
   console.info(`Succeeded in sending message, result is ${p2pResult.code}.`);
 }).catch((error: BusinessError) => {
+  this.printContent += `Failed to send message. Code is ${error.code}, message is ${error.message}.` + '\n';
   console.error(`Failed to send message. Code is ${error.code}, message is ${error.message}.`);
 });
 ```
@@ -157,68 +162,84 @@ import { fileIo } from '@kit.CoreFileKit';
 -        
 调用[transferFile](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#transferfile)方法，从穿戴侧应用发送文件到对端应用。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/3wHK3iv3RNe2q9NEv4f9Uw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/0XfKc-CWT86BSuQIg4iGjw/note_3.0-zh-cn.png)         
          
 步骤2中fingerprint表示应用指纹，具体请参考[如何获取应用指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_faq-9)。
         
        
        
-```typescript
+```TypeScript
 // 步骤2 构造对端应用参数
 let appInfo: wearEngine.AppInfo = {
   // 设置对端应用的应用信息：包名与指纹
-  bundleName: '',
-  fingerprint: ''
+  bundleName: this.remoteBundleName,
+  fingerprint: this.remoteFingerprint
 };
 let appParam: wearEngine.P2pAppParam = {
   remoteApp: appInfo
 };
 let p2pfile: wearEngine.P2pFile | undefined;
 
-try {
-     // 步骤3 构造需要发送的文件
-     p2pfile = {
-     // 设置需要发送的文件路径，其中不能包含'..'
-     file: fileIo.openSync('')
-   };
-
-   // 步骤4 获取P2pClient对象
-   let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext().getHostContext());
-
-   // 步骤5 发送指定文件至对端
-   p2pClient.transferFile(targetDevice.randomId, appParam, p2pfile, (error: BusinessError,
-     p2pResult: wearEngine.P2pResult) => {
-     // callback处理逻辑
-      if (error) {
-         console.error(`Failed to transfer file. Code is ${error.code}, message is ${error.message}.`);
-         return;
-      }
-      if (p2pResult.code) {
-         if (p2pResult.code === wearEngine.P2pResultCode.COMMUNICATION_SUCCESS) {
-            console.info(`Succeeded in transferring file, the result is ${p2pResult.code}.`);
-         } else {
-            console.error(`Failed to transfer file, the error code is ${p2pResult.code}.`);
-            return;
-         }
-      }
-      if (p2pResult.progress) {
-         console.info(`Succeeded in transfering file, the progress is ${p2pResult.progress}.`);
-      }
-   });
-} catch(error) {
-   console.error(`Failed to transferFile. Code is ${error.code}, message is ${error.message}.`);
-} finally {
-  // 确保文件被关闭
-   if (p2pfile && p2pfile.file) {
-     fileIo.close(p2pfile.file)
-     .then(() => {
-       console.info('File closed successfully.');
-     })
-     .catch((closeError: BusinessError) => {
-       console.error(`Failed to close file. Code is ${closeError.code}, message is${closeError.message}.`);
-     });
-   }
+// 关闭文件句柄，需在文件传输完成后调用，避免传输过程中文件被提前关闭
+let closeFile: () => void = () => {
+  if (p2pfile && p2pfile.file) {
+    fileIo.close(p2pfile.file)
+      .then(() => {
+        console.info('File closed successfully.');
+      })
+      .catch((closeError: BusinessError) => {
+        console.error(`Failed to close file. Code is ${closeError.code}, message is${closeError.message}.`);
+      });
+  }
 };
+
+try {
+  // 步骤3 构造需要发送的文件
+  p2pfile = {
+    // 设置需要发送的文件路径，其中不能包含'..'
+    file: fileIo.openSync(this.filePath)
+  };
+
+  // 步骤4 获取P2pClient对象
+  let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext().getHostContext());
+
+  // 步骤5 发送指定文件至对端
+  p2pClient.transferFile(this.targetDevice.randomId, appParam, p2pfile, (error: BusinessError,
+    p2pResult: wearEngine.P2pResult) => {
+    // callback处理逻辑
+    if (error) {
+      this.printContent +=
+      `Failed to transfer file. Code is ${error.code}, message is ${error.message}.` + '\n';
+      console.error(`Failed to transfer file. Code is ${error.code}, message is ${error.message}.`);
+      // 传输结束，关闭文件句柄
+      closeFile();
+      return;
+    }
+    if (p2pResult.code) {
+      if (p2pResult.code === wearEngine.P2pResultCode.COMMUNICATION_SUCCESS) {
+        this.printContent += `Succeeded in transferring file, the result is ${p2pResult.code}.` + '\n';
+        console.info(`Succeeded in transferring file, the result is ${p2pResult.code}.`);
+      } else {
+        this.printContent += `Failed to transfer file, the error code is ${p2pResult.code}.` + '\n';
+        console.error(`Failed to transfer file, the error code is ${p2pResult.code}.`);
+        // 传输结束，关闭文件句柄
+        closeFile();
+        return;
+      }
+    }
+    if (p2pResult.progress) {
+      this.printContent += `Succeeded in transfering file, the progress is ${p2pResult.progress}.` + '\n';
+      console.info(`Succeeded in transfering file, the progress is ${p2pResult.progress}.`);
+    }
+    // 传输结束，关闭文件句柄
+    closeFile();
+  });
+} catch (error) {
+  this.printContent += `Failed to transferFile. Code is ${error.code}, message is ${error.message}.` + '\n';
+  console.error(`Failed to transferFile. Code is ${error.code}, message is ${error.message}.`);
+  // 传输未发起或异常中断，关闭文件句柄
+  closeFile();
+}
 ```
       
      
@@ -247,49 +268,51 @@ try {
 -        
 调用[registerMessageReceiver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#registermessagereceiver)方法，订阅监听消息接收事件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/l0WOWfz9Rb6yYmGxbZiSjw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/X_KZl30CS_yu905ViWx3KA/note_3.0-zh-cn.png)         
          
 步骤3中fingerprint表示应用指纹，具体请参考[如何获取应用指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_faq-9)。
         
        
        
-```typescript
-// 步骤2 获取P2pClient对象
-let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext().getHostContext());
-
+```TypeScript
 // 步骤3 构造对端应用参数
 let appInfo: wearEngine.AppInfo = {
-  bundleName: '',
-  fingerprint: ''
+  bundleName: this.remoteBundleName,
+  fingerprint: this.remoteFingerprint
 };
 // 将对端应用参数类定义为appParam
 let appParam: wearEngine.P2pAppParam = {
   remoteApp: appInfo
 };
 
-// 步骤4 构造回调函数
-let callback = (p2pMessage: wearEngine.P2pMessage) => {
-  console.info(`Succeeded in receiving message, the message is ${p2pMessage.content}.`);
-};
-
-// 步骤5 订阅监听消息接收事件
-p2pClient.registerMessageReceiver(targetDevice.randomId, appParam, callback).then(() => {
-  console.info(`Succeeded in registering message receiver.`);
-}).catch((error: BusinessError) => {
-  console.error(`Failed to register message receiver. Code is ${error.code}, message is ${error.message}.`);
-});
+if (register) {
+  // 步骤5 订阅监听消息接收事件
+  this.p2pClient.registerMessageReceiver(this.targetDevice.randomId, appParam, this.msgCallback).then(() => {
+    this.printContent += `Succeeded in registering message receiver.` + '\n';
+    console.info(`Succeeded in registering message receiver.`);
+  }).catch((error: BusinessError) => {
+    this.printContent +=
+    `Failed to register message receiver. Code is ${error.code}, message is ${error.message}.` + '\n';
+    console.error(`Failed to register message receiver. Code is ${error.code}, message is ${error.message}.`);
+  });
 ```
       
       
 -        
 调用[unregisterMessageReceiver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#unregistermessagereceiver)方法，穿戴侧应用取消接收对端应用发过来的消息，需要传入订阅监听时的同一个回调函数对象。
        
-```typescript
-p2pClient.unregisterMessageReceiver(targetDevice.randomId, appParam, callback).then(() => {
-  console.info(`Succeeded in unregistering message receiver.`);
-}).catch((error: BusinessError) => {
-  console.error(`Failed to unregister message receiver. Code is ${error.code}, message is ${error.message}.`);
-});
+```TypeScript
+// 步骤6 取消接收对端应用发过来的消息
+this.p2pClient.unregisterMessageReceiver(this.targetDevice.randomId, appParam, this.msgCallback)
+  .then(() => {
+    this.printContent += `Succeeded in unregistering message receiver.` + '\n';
+    console.info(`Succeeded in unregistering message receiver.`);
+  }).catch((error: BusinessError) => {
+    this.printContent +=
+    `Failed to unregister message receiver. Code is ${error.code}, message is ${error.message}.` + '\n';
+    console.error(
+      `Failed to unregister message receiver. Code is ${error.code}, message is ${error.message}.`);
+  });
 ```
       
      
@@ -318,49 +341,51 @@ p2pClient.unregisterMessageReceiver(targetDevice.randomId, appParam, callback).t
 -        
 调用[registerFileReceiver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#registerfilereceiver)方法，订阅监听文件接收事件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/8Cv_gtdAT2mym3TDJW2UOQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ya9tk1PbRsy4kDOwkpteHQ/note_3.0-zh-cn.png)         
          
 步骤3中fingerprint表示应用指纹，具体请参考[如何获取应用指纹](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_faq-9)。
         
        
        
-```typescript
-// 步骤2 获取P2pClient对象
-let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext().getHostContext());
-
+```TypeScript
 // 步骤3 构造对端应用参数
 let appInfo: wearEngine.AppInfo = {
-  bundleName: '',
-  fingerprint: ''
+  bundleName: this.remoteBundleName,
+  fingerprint: this.remoteFingerprint
 };
 // 将对端应用参数类定义为appParam
 let appParam: wearEngine.P2pAppParam = {
   remoteApp: appInfo
 };
 
-// 步骤4 构造回调函数
-let callback = (p2pMessage: wearEngine.P2pFile) => {
-  console.info(`Succeeded in receiving file.`);
-};
-
-// 步骤5 订阅监听文件接收事件
-p2pClient.registerFileReceiver(targetDevice.randomId, appParam, callback).then(() => {
-  console.info(`Succeeded in registering file receiver.`);
-}).catch((error: BusinessError) => {
-  console.error(`Failed to register file receiver. Code is ${error.code}, message is ${error.message}.`);
-});
+if (register) {
+  // 步骤5 订阅监听文件接收事件
+  this.p2pClient.registerFileReceiver(this.targetDevice.randomId, appParam, this.fileCallback).then(() => {
+    this.printContent += `Succeeded in registering file receiver.` + '\n';
+    console.info(`Succeeded in registering file receiver.`);
+  }).catch((error: BusinessError) => {
+    this.printContent +=
+    `Failed to register file receiver. Code is ${error.code}, message is ${error.message}.` + '\n';
+    console.error(`Failed to register file receiver. Code is ${error.code}, message is ${error.message}.`);
+  });
 ```
       
       
 -        
 调用[unregisterFileReceiver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#unregisterfilereceiver)方法，穿戴侧应用取消接收对端应用发过来的文件，需要传入订阅监听时的同一个回调函数对象。
        
-```typescript
-p2pClient.unregisterFileReceiver(targetDevice.randomId, appParam, callback).then(() => {
-  console.info(`Succeeded in unregistering file receiver.`);
-}).catch((error: BusinessError) => {
-  console.error(`Failed to unregister file receiver. Code is ${error.code}, message is ${error.message}.`);
-});
+```TypeScript
+// 步骤6 取消接收对端应用发过来的文件
+this.p2pClient.unregisterFileReceiver(this.targetDevice.randomId, appParam, this.fileCallback)
+  .then(() => {
+    this.printContent += `Succeeded in unregistering file receiver.` + '\n';
+    console.info(`Succeeded in unregistering file receiver.`);
+  }).catch((error: BusinessError) => {
+    this.printContent +=
+    `Failed to unregister file receiver. Code is ${error.code}, message is ${error.message}.` + '\n';
+    console.error(
+      `Failed to unregister file receiver. Code is ${error.code}, message is ${error.message}.`);
+  });
 ```
       
      
@@ -496,7 +521,7 @@ export default class HiWearMainAbility extends UIAbility {
 -        
 调用[startRemoteApp](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#startremoteapp-1)方法，指定需要拉起对端侧应用包名和对端侧应用的服务类型与名称。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ji5HG5k0RxmP73xNbW-Z-g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/REQ_Jg8jRw2XTSmnyMJjlg/note_3.0-zh-cn.png)         
          
 该接口的调用需要在开发者联盟申请拉起已配对设备的指定应用权限（请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)）。
          
@@ -504,27 +529,29 @@ export default class HiWearMainAbility extends UIAbility {
         
        
        
-```typescript
+```TypeScript
 // 步骤2 构造对端应用参数
 let remoteAppInfo: wearEngine.AppInfo = {
   // 设置对端应用的应用信息：包名与指纹
-  bundleName: 'xxx',
-  fingerprint: 'xxx'
+  bundleName: this.remoteBundleName,
+  fingerprint: this.remoteFingerprint
 }
 
 // 步骤3 构造需要拉起对端应用的组件类型
 let startConfig: wearEngine.StartConfig = {
-   entryType: wearEngine.EntryType.DISTRIBUTED_SERVICE,
-   entryName: 'xxx'
- };
+  entryType: wearEngine.EntryType.DISTRIBUTED_SERVICE,
+  entryName: this.remoteBundleName
+};
 
 // 步骤4 获取P2pClient对象
 let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext().getHostContext());
-  
+
 // 步骤5 拉起对端指定应用
-p2pClient.startRemoteApp(targetDevice.randomId, remoteAppInfo, startConfig).then((p2pResult) => {
+p2pClient.startRemoteApp(this.targetDevice.randomId, remoteAppInfo, startConfig).then((p2pResult) => {
+  this.printContent += `Succeeded in starting remote app, result is ${p2pResult.code}.` + '\n';
   console.info(`Succeeded in starting remote app, result is ${p2pResult.code}.`);
 }).catch((error: BusinessError) => {
+  this.printContent += `Failed to start remote app. Code is ${error.code}, message is ${error.message}.` + '\n';
   console.error(`Failed to start remote app. Code is ${error.code}, message is ${error.message}.`);
 })
 ```
@@ -547,17 +574,20 @@ p2pClient.startRemoteApp(targetDevice.randomId, remoteAppInfo, startConfig).then
 -        
 调用[getRemoteAppVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#getremoteappversion)方法，获取指定设备对应的应用版本号。
        
-```typescript
+```TypeScript
 // 构造对端应用参数
-let remoteBundleName: string = 'xxx';
+let remoteBundleName: string = this.remoteBundleName;
 
 // 步骤2 获取P2pClient对象
 let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext().getHostContext());
 
 // 步骤3 获取指定设备应用对应的版本号
-p2pClient.getRemoteAppVersion(targetDevice.randomId, remoteBundleName).then((version) => {
+p2pClient.getRemoteAppVersion(this.targetDevice.randomId, remoteBundleName).then((version) => {
+  this.printContent += `Succeeded in getting remote app version, version is ${version}.` + '\n';
   console.info(`Succeeded in getting remote app version, version is ${version}.`);
 }).catch((error: BusinessError) => {
+  this.printContent +=
+  `Failed to get remote app version. Code is ${error.code}, message is ${error.message}.` + '\n';
   console.error(`Failed to get remote app version. Code is ${error.code}, message is ${error.message}.`);
 })
 ```

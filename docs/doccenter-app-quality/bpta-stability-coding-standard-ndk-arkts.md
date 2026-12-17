@@ -7,7 +7,7 @@
 ArkTS通过引用编译好的so文件来调用native方法。为避免不规范引用导致的运行时异常和故障排查成本，开发者应按照本文的标准进行引用。
  
 NDK工程创建步骤及目录结构可参考：[创建NDK工程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/create-with-ndk)。
- 
+  
 []()[]()
 #### import本模块的so
 
@@ -30,7 +30,7 @@ NDK工程创建步骤及目录结构可参考：[创建NDK工程](https://develo
 }
 ```
  
-依赖文件中引用的so名称，要与CMakeLists.txt文件中定义的模块名称保持一致。
+依赖文件中引用的so名称要与CMakeLists.txt文件中定义的模块名称保持一致。
  
 模块根目录 > src > main > cpp > CMakeLists.txt
  
@@ -45,10 +45,10 @@ endif()
 include_directories(${NATIVERENDER_ROOT_PATH}
                     ${NATIVERENDER_ROOT_PATH}/include)
 
-# Declare a shared library artifact named libentry.so, where SHARED indicates that the artifact is a dynamic library, and napi_init.cpp is the source code for the artifact.              
+# Declare a shared library artifact named libentry.so, where SHARED indicates that the artifact is a dynamic library, and napi_init.cpp is the source code for the artifact
 add_library(entry SHARED napi_init.cpp)
 
-# Declare the third-party library libace_napi.z.so required for linking the artifact entry
+# Declare the third-party libace_napi.z.so required for linking the artifact entry
 target_link_libraries(entry PUBLIC libace_napi.z.so)
 ```
  
@@ -92,13 +92,13 @@ struct Index {
 export const add: (a: number, b: number) => number;
 ```
  
- 
+  
 []()[]()
 #### import其它模块的so
 
 开发者可以在har/hsp中编写公共的so，供其他模块调用。
  
- 
+  
 []()[]()
 #### [h2]引用方模块
 
@@ -115,22 +115,22 @@ export const add: (a: number, b: number) => number;
   "author": "",
   "license": "",
   "dependencies": {
-    // Depend on other modules within the current project
+    // Depend on onther modules within the current project
     "library": "file:../library"
   }
 }
 ```
  
- 
 远程依赖：
  
 运行命令
+ 
 ```screen
 ohpm install library --registry http://localhost:8088/repos/ohpm
 ```
  
- 
 工程根目录 > oh-package.json5 中会自动配置依赖。
+ 
 ```screen
 {
   "name": "depend_othermodule_so",
@@ -150,8 +150,8 @@ ohpm install library --registry http://localhost:8088/repos/ohpm
 }
 ```
  
- 
 引用native方法：
+ 
 ```typescript
 import { hilog } from '@kit.PerformanceAnalysisKit';
 // Reference napi in dependent modules
@@ -180,11 +180,10 @@ struct Index {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]导出方模块
 
- 
 通过统一出口将napi导出。
  
 模块根目录 > index.ets

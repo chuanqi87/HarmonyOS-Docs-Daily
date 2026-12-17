@@ -12,7 +12,7 @@
 - [VisualEffect](#visualeffect)：用于添加指定VisualEffect效果到组件上。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/NI90kwMUS_eeThYxoeyWRQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/5oG8TXBqTYCHXu9I9vO3Xg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -150,7 +150,7 @@ struct UIEffectFilterExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/EX-D-u3pRFagsUaP5NmmPw/zh-cn_image_0000002792879930.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/7Zn2mJF0T5G_BYYoMWMzhA/zh-cn_image_0000002806148520.png)
     
     
      []()[]()     
@@ -164,7 +164,7 @@ hdrBrightnessRatio(ratio: number): Filter
      
 设备当前支持最大提亮倍数为设备当前的最大亮度除以设备SDR参考白亮度得到的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/5cuqiODHTnybIAdd5zx4aw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/b2NTx0j9Ta-o-C_1d_9DAg/note_3.0-zh-cn.png)       
        
 使用HDR提亮效果会带来一定的性能功耗开销，建议在已有HDR图片或视频的场景使用。
       

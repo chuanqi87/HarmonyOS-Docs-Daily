@@ -20,7 +20,7 @@ HUKS提供了完备的密钥访问控制能力，以保证存储在HUKS中的密
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/6OyO0ButR4qd31F2ISsT7A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8hHnrZUFQkqcgQd88A8L_w/note_3.0-zh-cn.png) 
  
 轻量级智能穿戴不支持用户身份认证访问控制功能。
   
@@ -99,7 +99,7 @@ HUKS提供了完备的密钥访问控制能力，以保证存储在HUKS中的密
 - 
 根据AuthToken进行访问控制
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/o5bU7W6XTsKg0jh-_cPwJQ/zh-cn_image_0000002821837317.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/XVOi4VKLSDei3zvUgYH1Yw/zh-cn_image_0000002834465473.png)
   
 用户身份认证访问控制流程如上图所示。
   

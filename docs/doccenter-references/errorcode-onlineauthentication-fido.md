@@ -4,7 +4,7 @@
 # FIDO
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/kn9_hn_YQbuur1hOc_ojgw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/X9yYD486Q7yjoXAgOzcDzQ/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -203,7 +203,15 @@ System Interruption.
      
 处理步骤
      
+      
+-        
 重启移动端设备。
+      
+      
+-        
+若问题仍无法解决，请选择[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+      
+     
     
     
      []()[]()     
@@ -230,6 +238,10 @@ FIDO服务未知异常。
       
 -        
 重启设备，重试。
+      
+      
+-        
+若问题仍无法解决，请选择[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
       
      
     

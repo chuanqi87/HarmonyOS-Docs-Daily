@@ -43,7 +43,7 @@
 - 
 安装应用：两部设备应用安装后，登录账号，在设置->云空间中找到开发应用同步开关，如下图中的端云协同demo，打开同步开关，可以借助IDE的[Device File Browser](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-device-file-explorer)浏览/data/storage/el2/cloud目录。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/86Wr20IYTKavkMJbChpPZQ/zh-cn_image_0000002821757129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/-iKMreeMR52761TKYI5JbA/zh-cn_image_0000002834465283.png)
   
 
  

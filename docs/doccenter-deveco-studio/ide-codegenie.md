@@ -11,15 +11,15 @@ DevEco CodeGenie是DevEco Studio AI辅助编程工具，支持智能问答、代
 
 在DevEco Studio右侧边栏点击CodeGenie，26.0.0 Beta1之前版本，可直接进入CodeGenie问答界面；从26.0.0 Beta1版本开始，进入CodeGenie后界面如下图显示，点击View Installation Guide可查看DevEco Code的具体操作指导，点击Continue with CodeGenie可进入CodeGenie问答界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Q43BsvaAQSyraZsNI-e2QA/zh-cn_image_0000002808767087.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/1oa24VlwST27fjKtusOTLQ/zh-cn_image_0000002821743837.png)
  
 进入CodeGenie问答界面后，若未登录点击Sign in，跳转至华为账号登录页面。授权登录完成后返回DevEco Studio，提示登录成功后点击Agree，同意隐私安全政策及使用条款后开始体验。
  
 若需使用最新版本的CodeGenie，可通过[下载中心](https://developer.huawei.com/consumer/cn/download/deveco-codegenie)获取并使用相关功能，具体请参考[插件获取及安装](#section18337533718)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/O30h76Y8Rlay7uIsxALOfA/zh-cn_image_0000002808887171.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/qmCrDclzR4Srvlat5Ek9jA/zh-cn_image_0000002792863936.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/6in_CyeXRTiv07PqmRMFRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/uI_vM-6EQCyCs1uH8SdV3g/note_3.0-zh-cn.png) 
 
 
 - 若已经安装DevEco Code，打开CodeGenie后直接进入CodeGenie问答界面。
@@ -39,22 +39,22 @@ DevEco CodeGenie是DevEco Studio AI辅助编程工具，支持智能问答、代
 下载完成后，插件安装包无需解压，依照下方步骤进行安装：
  
 
-- 在DevEco Studio菜单栏，点击File > Settings（macOS为DevEco Studio > Preferences/Settings）> Plugins，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/CidoqsOFQPKywJL1sLpG7g/zh-cn_image_0000002779567510.png) > Install Plugin from Disk…安装本地插件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/DNSOfzCrRIKJ195NjtjkGQ/zh-cn_image_0000002779567508.png)
+- 在DevEco Studio菜单栏，点击File > Settings（macOS为DevEco Studio > Preferences/Settings）> Plugins，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/gcmcXi4HSKSEDF8aHOEtkA/zh-cn_image_0000002793023888.png) > Install Plugin from Disk…安装本地插件。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/c8MwEcHJRruFKtALYgrHnA/zh-cn_image_0000002821743835.png)
  
 
 - 在弹出的文件选择窗口中，选择未解压的插件包的存放位置，点击OK确认安装插件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/P67a3MmdQdigP5rPSWtuFw/zh-cn_image_0000002779407532.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/mcp__fzgTEmOXbwOd3Be8Q/zh-cn_image_0000002792863934.png)
  
 
 - 点击Restart IDE，重新启动DevEco Studio。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/uzd03YYyTQCTeXtAQbTtkg/zh-cn_image_0000002808887173.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rVXCviAeSrmmCTxzKlUEOw/zh-cn_image_0000002821823841.png)
  
 
 - 在DevEco Studio右侧边栏点击CodeGenie，完成登录并开始体验。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/5JkxFe0QQxqsmpcVq2JpXA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/FRDMwr3eRlGnAqqrXR9S3g/note_3.0-zh-cn.png) 
 
 进入File > Settings（macOS为DevEco Studio > Preferences/Settings） > CodeGenie > General页面，勾选Auto Update，可以自动升级插件配置。
  

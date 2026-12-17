@@ -9,16 +9,18 @@
      
 网盘服务底座为应用开发者提供了一套高效、安全的文件管理能力，支持对网盘同步根目录及其子目录进行状态管理，状态查询，变更监听等功能。网盘服务底座的接口由CloudDisk模块提供，详细API请参考[oh_cloud_disk_manager.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-cloud-disk-manager-h)。
      
-本开发指导围绕以下四个方面展开，各项能力存在层层依赖关系：
+本开发指导围绕以下五个方面展开，各项能力存在层层依赖关系：
      
       
-- [同步根管理开发指导](#同步根管理开发指导)：注册/取消注册、激活/取消激活同步根，是其余三项能力的前置条件。
+- [同步根管理开发指导](#同步根管理开发指导)：注册/取消注册、激活/取消激活同步根，是其余各项能力的前置条件。
       
 - [文件变更感知与同步状态管理开发指导](#文件变更感知与同步状态管理开发指导)：监听同步根下文件变更、查询历史操作记录、管理文件同步状态，依赖已注册的同步根。
       
 - [占位符文件操作开发指导](#占位符文件操作开发指导)：在同步根下创建、更新、识别占位符文件，查询水合状态与读写自定义信息，是水合/脱水的操作对象，依赖已注册的同步根。
       
 - [按需水合与脱水开发指导](#按需水合与脱水开发指导)：注册回调表后触发水合/脱水，依赖已创建的占位符文件与已注册的同步根。
+      
+- [占位符元数据一致性开发指导](#占位符元数据一致性开发指导)：说明占位符预设大小与云侧文件实际大小不一致的影响及设置修正要求，依赖已创建的占位符文件。
      
     
     
@@ -36,7 +38,7 @@
       
 - [同步根管理开发](#同步根管理开发指导)与[文件变更感知与同步状态管理开发](#文件变更感知与同步状态管理开发指导)：IDE为DevEco Studio 6.0.0 Release及以上版本，SDK为API版本21及以上。
       
-- [占位符文件操作开发](#占位符文件操作开发指导)与[按需水合与脱水开发](#按需水合与脱水开发指导)：IDE为DevEco Studio 26.0.0 Release及以上版本，SDK为API版本26.0.1及以上。
+- [占位符文件操作开发](#占位符文件操作开发指导)、[按需水合与脱水开发](#按需水合与脱水开发指导)与[占位符元数据一致性开发指导](#占位符元数据一致性开发指导)：IDE为DevEco Studio 26.0.0 Release及以上版本，SDK为API版本26.0.1及以上。
      
      
 如需使用网盘服务底座的全部能力，请使用DevEco Studio 26.0.0 Release及以上版本，SDK为API版本26.0.1及以上。IDE下载地址：[DevEco Studio官网](https://developer.huawei.com/consumer/cn/deveco-studio/)。
@@ -161,7 +163,7 @@ static napi_value RegisterSyncFolder(napi_env env, napi_callback_info info)
      
 应用不再需要某个同步根，或需替换同步根目录时，可调用OH_CloudDisk_UnregisterSyncFolder()接口注销该同步根，注销后会自动批量清理同步根下的占位符文件，普通文件保留。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/viVvXz3WTbqNr3y6wANDow/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/obMs-8uaS-OYJh-pMbONzQ/caution_3.0-zh-cn.png)       
        
 每个应用最大注册同步根目录数量为10，超过上限时需先注销一个同步根目录才能注册新的同步根目录。
       
@@ -485,7 +487,7 @@ static napi_value UnregisterSyncFolderChange(napi_env env, napi_callback_info in
      
 应用启动时需补拉离线期间错过的变更、或因回调丢失需重新对齐变更进度时，可调用OH_CloudDisk_GetSyncFolderChanges()接口基于上次的变更序列号增量查询同步根下的历史操作记录。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/q3uYe0a5S-y5-pGIEDIXKw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/uGZHDgSgTBGkjV47omvL0g/caution_3.0-zh-cn.png)       
        
 单次最大允许查询100条。
       
@@ -535,7 +537,7 @@ static napi_value GetSyncFolderChanges(napi_env env, napi_callback_info info)
      
 应用完成某文件的上行/下行同步后，可调用OH_CloudDisk_SetFileSyncStates()接口标记该文件的同步状态（如同步成功、同步失败等），供文件管理器展示同步结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/58XO-LEGTh6tu7lLWnBOuA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/-Q80uO47Qv-WR5qpDD02RA/caution_3.0-zh-cn.png)       
        
 单次最大允许传入100个文件路径。
       
@@ -612,7 +614,7 @@ static napi_value SetFileSyncStates(napi_env env, napi_callback_info info)
      
 应用需查询同步根下文件的当前同步状态（如展示同步进度、排查同步异常）时，可调用OH_CloudDisk_GetFileSyncStates()接口批量查询同步根下文件的同步状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/nRYSkHgQR6W0CWKlPDSekw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/4hsIkpgWQzqvNuYbx_iJzQ/caution_3.0-zh-cn.png)       
        
 单次最大允许查询100个文件。
       
@@ -759,7 +761,7 @@ static napi_value GetFileSyncStates(napi_env env, napi_callback_info info)
      
 创建占位符文件
      
-调用OH_CloudDisk_CreatePlaceholder()接口，应用创建一个本地的占位符文件来映射云侧的真实数据，以达到在端侧浏览云侧文件的目的。需已注册同步根，创建的占位符文件是后续水合/脱水的操作对象。创建时可通过customInfo参数可选写入自定义信息（如云侧文件标识），不写入时传NULL，写入后可通过OH_CloudDisk_GetPlaceholderCustomInfo()读回。
+调用OH_CloudDisk_CreatePlaceholder()接口，应用创建一个本地的占位符文件来映射云侧的真实数据，以达到在端侧浏览云侧文件的目的。需已注册同步根，创建的占位符文件是后续水合/脱水的操作对象。创建时可通过customInfo参数可选写入自定义信息（如云侧文件标识），不写入时传NULL，写入后可通过OH_CloudDisk_GetPlaceholderCustomInfo()读回。创建占位符时应按云侧文件实际大小设置logicalSize（即占位符预设大小），避免预设大小与实际大小不一致导致水合后文件体积异常，详见[占位符元数据一致性开发指导](#占位符元数据一致性开发指导)。
      
 ```
 static napi_value CreatePlaceholderFile(napi_env env, napi_callback_info info)
@@ -1238,7 +1240,7 @@ static napi_value UnmarkPlaceholderFile(napi_env env, napi_callback_info info)
      
 应用需承接水合取数、取消取数、流式读取、脱水授权等场景的回调时，可调用OH_CloudDisk_RegisterCallbackTable接口为同步根注册回调表，注册后网盘服务底座会通过回调向应用下发相应请求。需已注册同步根，这是水合/脱水操作的前置条件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/TZZZlhDrRM-WeRWnOY8SPA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/LXoNBCofRxmdNjePWZdifQ/caution_3.0-zh-cn.png)       
        
 开始水合前必须先注册回调表。
       
@@ -1408,11 +1410,37 @@ static napi_value UnregisterCallbackTable(napi_env env, napi_callback_info info)
      
 应用在回调中收到水合取数请求后，从云侧下载完文件数据，可调用OH_CloudDisk_Execute()接口将数据回传给网盘服务底座完成落盘；收到取消取数请求时，也通过该接口响应。该接口为统一的Execute函数，根据不同的回调类型处理不同的请求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8-mv-SFoSyCu7dS3BytILA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Rs_YfjoORauRJpm0ol2P6Q/caution_3.0-zh-cn.png)       
        
-数据分多次传输时，需重复调用直至fetchDataRsp.isComplete为true。
+        
+- 数据分多次传输时，需重复调用直至fetchDataRsp.isComplete为true。
+        
+- 水合总量以首次调用OH_CloudDisk_Execute()回传的fetchDataRsp.totalSize为准，后续回传的totalSize必须与首次一致，否则返回CLOUD_DISK_INVALID_ARG。
+        
+- 占位符logicalSize即创建占位符时设置的预设大小，不参与水合总量控制；若预设大小与回传totalSize不一致，可能导致水合后文件体积异常，详见[占位符元数据一致性开发指导](#占位符元数据一致性开发指导)。
+        
+- 系统不保障水合后本地文件实际数据大小与占位符预设大小（logicalSize）的一致性。应用需通过OH_CloudDisk_UpdatePlaceholder()接口及时更新占位符元数据，使其与云侧文件的真实大小保持一致，详见[占位符元数据一致性开发指导](#占位符元数据一致性开发指导)。
+       
       
      
+     
+调用OH_CloudDisk_Execute()回传数据前，需了解网盘服务底座对占位符与水合任务的以下限制：
+     
+      
+               
+          | 约束项          | 上限/规则          | 后果        
+                      
+          | 占位符logicalSize上限          | int64理论最大值（9223372036854775807字节），实际应按云侧文件真实大小设置          | 创建/更新占位符返回OH_CLOUD_DISK_FILE_TOO_LARGE。        
+        
+          | 单次Execute回传数据块上限          | 128 KiB          | 回传请求被拒绝，返回CLOUD_DISK_INVALID_ARG。        
+        
+          | 同一应用并发水合任务上限（水合中状态）          | 5个          | 超过后新任务排队等待、不报错，取数回调延后下发。        
+        
+          | 水合任务空闲超时          | 5分钟（自上次成功回传起计时，每次Execute回传刷新，排队任务不计入）          | 任务被取消，并通过回调表下发取消取数请求。        
+             
+     
+     
+调用OH_CloudDisk_Execute()回传数据的核心流程如下（示例为简化演示，未体现分块回传：实际使用时单次回传数据块不能超过128 KiB，超过时需分块多次调用Execute回传，并在最后一块将fetchDataRsp.isComplete置为true）：
      
 ```
 static napi_value Execute(napi_env env, napi_callback_info info)
@@ -1472,7 +1500,7 @@ static napi_value Execute(napi_env env, napi_callback_info info)
      
 用户在文件管理器打开占位符文件、或应用主动需要将占位符文件变为可访问的普通文件时，可调用OH_CloudDisk_HydratePlaceholder()接口触发水合；不再需要下载时可取消水合。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/zt_8E8WcRcKGvw_eKx3RfQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/aJ_2VItbTwyiMPZ8Do1wqg/caution_3.0-zh-cn.png)       
        
 开始水合前需已通过OH_CloudDisk_RegisterCallbackTable注册回调表；该接口为同步接口，触发成功后立即返回，应用收到回调后再开始下载数据。
       
@@ -1529,7 +1557,7 @@ static napi_value HydratePlaceholder(napi_env env, napi_callback_info info)
      
 用户或应用需要释放本地存储空间、且文件内容仍保留在云侧时，可调用OH_CloudDisk_DehydrateFile()接口将完全水合的占位符文件脱水为未水合状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/2Hfr0TSZSGCZreDB4vIqjg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/RlOH5unaQYWOnu7jYTfRXw/caution_3.0-zh-cn.png)       
        
 目标须为已水合的占位符文件且未在水合中，否则返回错误码。
       
@@ -1572,4 +1600,71 @@ static napi_value DehydrateFile(napi_env env, napi_callback_info info)
     napi_create_int32(env, ret, &result);
     return result;
 }
+```
+    
+    
+     []()[]()     
+#### 占位符元数据一致性开发指导
+     
+占位符的logicalSize是应用创建占位符时设置的预设大小，用于映射云侧文件的实际大小。本章节说明占位符预设大小与云侧文件实际大小不一致的影响，以及应用侧的设置与修正要求，依赖[占位符文件操作开发指导](#占位符文件操作开发指导)中的占位符创建与更新能力。
+    
+    
+     []()[]()     
+#### [h2]占位符预设大小与云侧文件实际大小不一致的影响
+     
+      
+- 占位符预设大小（logicalSize）小于云侧文件实际大小：水合后文件被实际数据扩展至真实大小，水合进度百分比、文件管理器显示的文件大小与应用本地记录的文件大小不一致，应用无法再根据预设大小校验文件数据的一致性。
+      
+- 占位符预设大小（logicalSize）大于云侧文件实际大小：水合完成后本地文件体积大于实际数据量，尾部区域无实际数据；按本地文件大小全量读取、拷贝、上传时，尾部区域会被当作真实数据处理，一旦被写入实际数据还会占用额外磁盘空间，造成磁盘占用与流量放大。
+     
+    
+    
+     []()[]()     
+#### [h2]示例代码
+     
+      
+- 创建占位符时按云侧文件实际大小设置logicalSize；云侧大小未知时，应用应先从自身维护的云侧元数据获取实际大小，再创建占位符，避免为未知大小的文件创建占位符。
+      
+- 云侧文件大小变化时，需先通过OH_CloudDisk_GetPlaceholderState()确认目标文件为占位符文件，再调用OH_CloudDisk_UpdatePlaceholder()按云侧最新元数据重置占位符（重置会清空本地已水合数据，占位符回到未水合状态；若存在水合任务会返回OH_CLOUD_DISK_HYDRATE_IN_PROGRESS，可稍后重试或者取消水合后重试），详见下方示例代码。
+      
+- 不要以本地文件大小判断文件实际数据量：未水合占位符的本地文件大小等于预设大小但本地无数据，应以应用自身记录的云侧文件大小为准。
+     
+     
+云侧文件大小变化后重置占位符的示例代码如下（源自CloudDisk示例更新占位符元数据模块，示例中cloudDisk为该工程对CAPI的ETS封装）：
+     
+```TypeScript
+Button($r('app.string.update_on_cloud_size_change_btn'))
+  .id('updateOnCloudSizeChangeBtn')
+  .onClick(() => {
+    // 步骤1：查询占位符水合状态，确认目标文件为占位符文件
+    // （非占位符文件无法更新占位符元数据）
+    let stateRet: PlaceholderStateResult = cloudDisk.getPlaceholderState(
+      this.updatePlaceholderSyncPath, this.updatePlaceholderFilePath);
+    if (stateRet.code !== 0) {
+      this.promptAction.showDialog({ title: $r('app.string.update_failed'), message: this.resStr($r('app.string.error_code_label')) + stateRet.code.toString() + '\n' + this.resStr($r('app.string.reason_label')) + this.getErrorCodeMsg(stateRet.code), buttons: [{ text: $r('app.string.confirm'), color: '#000000' }] });
+      return;
+    }
+    if (stateRet.state === 0) {
+      this.promptAction.showDialog({ title: $r('app.string.update_failed'), message: $r('app.string.not_placeholder'), buttons: [{ text: $r('app.string.confirm'), color: '#000000' }] });
+      return;
+    }
+    // 步骤2：按云侧最新元数据（大小、时间戳从云侧元数据查询获得，此处由入参模拟；
+    // 示例简化了输入校验，实际使用时应对非法输入做校验）
+    // 更新占位符：本地已水合数据会被清空，占位符回到未水合状态；
+    // 若存在水合任务会返回OH_CLOUD_DISK_HYDRATE_IN_PROGRESS，可稍后重试或者取消水合后重试。
+    // 重置完成后，应用需再通过OH_CloudDisk_HydratePlaceholder()接口触发水合，
+    // 并在收到水合取数回调后调用OH_CloudDisk_Execute()回传云侧最新数据，完成重新水合
+    let ret: number = cloudDisk.updatePlaceholder(
+      this.updatePlaceholderSyncPath, this.updatePlaceholderFilePath,
+      parseInt(this.updateOnCloudSizeChangeAtimeMs) || 0,
+      parseInt(this.updateOnCloudSizeChangeMtimeMs) || 0,
+      parseInt(this.updateOnCloudSizeChangeSize) || 0
+    );
+    if (ret === 0) {
+      // 重置成功：占位符已回到未水合状态，本地数据已清空，提示重置后的目标状态
+      this.promptAction.showDialog({ title: $r('app.string.update_success'), message: $r('app.string.state_unhydrated'), buttons: [{ text: $r('app.string.confirm'), color: '#000000' }] });
+    } else {
+      this.promptAction.showDialog({ title: $r('app.string.update_failed'), message: this.resStr($r('app.string.error_code_label')) + ret.toString() + '\n' + this.resStr($r('app.string.reason_label')) + this.getErrorCodeMsg(ret), buttons: [{ text: $r('app.string.confirm'), color: '#000000' }] });
+    }
+  })
 ```

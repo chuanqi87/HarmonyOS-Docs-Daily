@@ -15,7 +15,7 @@
      
 证书使用如图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/5Xn4-ORhSnya2Dg-4yZ7cQ/zh-cn_image_0000002821758113.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/DiqbLB_sSYKYLYu70vFUTw/zh-cn_image_0000002834386291.png)
     
     
      []()[]()     
@@ -53,7 +53,7 @@
 -        
 证书上传（参见[上传商户证书](#上传商户证书)）后，可以在“商户中心 > 证书管理 > 上传商户证书 > 证书ID”处获取。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ddNgqq6xRaCjjNCwiscukg/zh-cn_image_0000002793038176.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Qaux5bbcT7qAcdvo7fJcNg/zh-cn_image_0000002805986604.png)
       
      
     
@@ -69,11 +69,11 @@
        
 登录[Node.js](https://nodejs.org/en/download/)官方网站，下载Node.js软件包。请选择LTS版本，并根据电脑操作系统选择对应的软件包。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/45V3-Pi0Q_KM0XOJgFk9-Q/zh-cn_image_0000002792878206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/HPPbF4yqQP6nIL5FI059eQ/zh-cn_image_0000002834466287.png)
        
 双击下载后的软件包进行安装。全部按照默认设置点击“Next”，直至“Finish”。安装过程中，Node.js会自动在系统的path环境变量中配置node.exe的目录路径。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/t2Zq-QxNSIGZHNicfuEWnw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/rLAiKxKbRdWow6OnYI4JnQ/note_3.0-zh-cn.png)         
          
 如果安装Node.js没有选择默认安装目录，则需要在系统变量“path”中手动添加环境变量信息“我的电脑>属性>高级系统设置>环境变量”增加Node.js的安装路径。
         
@@ -81,7 +81,7 @@
        
 打开命令行工具，输入node -v命令，能正常查询Node.js的版本号，说明Node.js执行环境配置完成。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/yT1W1stJQWyUFZUV0aEiVQ/zh-cn_image_0000002821838113.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/jSpbRfehS_eBjkectBksyg/zh-cn_image_0000002806146534.png)
       
       
 -        
@@ -115,7 +115,7 @@ console.info(privateKey);
 -        
 从结果中拷贝生成的公私钥并保存。结果如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/KsGqTwQ_R6CkbZQ0pbh1Gw/zh-cn_image_0000002821758115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/oT-H0otWTFCZZqA31K1QWg/zh-cn_image_0000002834386293.png)
       
      
      
@@ -123,7 +123,7 @@ console.info(privateKey);
      
 开发者可自行搜索使用相关开源的在线工具或网站生成相应证书公私钥对。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/T1xh-PT1SROuCcLnxUk7ew/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/w9_hkBUgRVyW2OZIK179eQ/caution_3.0-zh-cn.png)       
        
 生成公私钥为敏感操作，请谨慎使用，建议开发者自行生成密钥对。
       
@@ -135,7 +135,7 @@ console.info(privateKey);
      
 证书公钥生成后须商户手动上传到[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)，用于华为支付服务器对支付请求验证签名。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/WLDrbzr7TLSC0iSbbZ5dvw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/XJZeLBNfTKmOhsNnPvUC8Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -199,4 +199,4 @@ DQIDAQAB
      
 登录[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)后，通过“商户中心 > 证书管理 > 华为支付证书”页签进行华为支付证书下载，该证书用于校验华为支付给商户业务系统发送的信息，如支付结果信息等。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/H5g8tXqEQ4G1fcSi3pYcKg/zh-cn_image_0000002793038178.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/K1BTaa2dQUyHm-bI5warTw/zh-cn_image_0000002805986606.png)

@@ -8,7 +8,7 @@
     
 随机数主要用于临时会话密钥生成和非对称加密算法密钥生成等场景。在加解密场景中，安全随机数生成器需要具备随机性、不可预测性和不可重现性。
     
-使用更安全的熵源，对随机数而言，就意味着 “结果难以被猜测或复现”，是 “真随机性” 的量化体现。
+使用更安全的熵源，对随机数而言，就意味着“结果难以被猜测或复现”，是“真随机性”的量化体现。
     
 当前硬件熵源通过调用[HUKS](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-overview)接口实现。
     
@@ -73,23 +73,23 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoRand_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_create)，创建随机数生成器。
+调用[OH_CryptoRand_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_create)，创建随机数生成器。
       
       
 -        
-调用[OH_CryptoRand_EnableHardwareEntropy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_enablehardwareentropy)，开启硬件熵源。
+调用[OH_CryptoRand_EnableHardwareEntropy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_enablehardwareentropy)，开启硬件熵源。
       
       
 -        
-（可选）调用[OH_CryptoRand_SetSeed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_setseed)，为随机数生成器设置种子。
+（可选）调用[OH_CryptoRand_SetSeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_setseed)，为随机数生成器设置种子。
       
       
 -        
-调用[OH_CryptoRand_GenerateRandom](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_generaterandom)，生成指定长度的安全随机数。指定字节长度范围为1~INT_MAX。
+调用[OH_CryptoRand_GenerateRandom()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_generaterandom)，生成指定长度的安全随机数。指定字节长度范围为1~INT_MAX。
       
       
 -        
-调用[OH_CryptoRand_GetAlgoName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_getalgoname)，获取随机数生成器使用的算法名称。
+调用[OH_CryptoRand_GetAlgoName()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-rand-h#oh_cryptorand_getalgoname)，获取随机数生成器使用的算法名称。
       
      
      
@@ -98,7 +98,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 #include <cstdio>
 #include "file.h"
 
-OH_Crypto_ErrCode doTestHardwareRandomNumber()
+OH_Crypto_ErrCode DoTestHardwareRandomNumber()
 {
     // 创建随机数生成器。
     OH_CryptoRand *rand = nullptr;

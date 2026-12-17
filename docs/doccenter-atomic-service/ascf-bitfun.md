@@ -27,7 +27,7 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 - 
 []()[]()申请[鸿蒙电脑版DevEco Studio](https://developer.huawei.com/consumer/cn/activity/developerbeta/deveco-studio-preview)体验名额。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/cHAQp_uRR7OkJkKwNAeZ2Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/k0rgBEdTSkGUI7D6B5R0JQ/note_3.0-zh-cn.png) 
  
 当前鸿蒙电脑版DevEco Studio处于测试阶段，申请通过后即可下载体验。
   
@@ -43,11 +43,11 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
   
 
 - 
-[]()[]()在侧边栏出现元服务图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/iPr32pG-QZumt6h8mqC4uQ/zh-cn_image_0000002796999532.png)即安装成功。
+[]()[]()在侧边栏出现元服务图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/WrVIIqyWSuesKmNevIlddg/zh-cn_image_0000002835422855.png)即安装成功。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Hh4j_9WDTUygAEUITEHWZg/zh-cn_image_0000002825599439.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/9ynyK4VMRYO8NvfjPcEAzg/zh-cn_image_0000002835582837.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/rvHtenQhQKqSCHSIbrS42A/zh-cn_image_0000002825519473.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/FMmnpRvRRMu9NAhIpg3fzQ/zh-cn_image_0000002807143192.png)
   
 
  
@@ -63,7 +63,7 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 - 
 []()[]()点击新建项目按钮，打开新建项目页。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/ti0nRlZaTCiXvx9H-dx3cw/zh-cn_image_0000002797159474.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/5BOe_rNJQO-53mDvTeoL6A/zh-cn_image_0000002807303126.png)
   
 
 - 
@@ -77,9 +77,9 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
   
 构建元服务需要先配置好签名，可以使用自动签名或手动方式完成签名，详情请参见[签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Nvx51p5WRQCyIP-3c_EyKw/zh-cn_image_0000002796999534.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/4s5CFjsMS6qfaQdssloBuQ/zh-cn_image_0000002835422857.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/gkVvOF0oRQyx4oIaOpB_Qg/zh-cn_image_0000002825599441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/HtZj9K96SJiYoabuBO28Pw/zh-cn_image_0000002835582839.png)
   
 
  
@@ -101,9 +101,9 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 - 
 []()[]()点击转换按钮，选择小程序项目。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/o7ku_sgQT1GioBXtuF7I8Q/zh-cn_image_0000002825519475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/fX5-hDIjQ_KkQZ1oNDLzSA/zh-cn_image_0000002807143194.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/TTHJYpkSR7yNqL1s0UtSig/zh-cn_image_0000002797159476.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/rQwCC4TAQUqxLYQSZmIrxw/zh-cn_image_0000002807303128.png)
   
 
  
@@ -137,13 +137,13 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 
 鸿蒙电脑版DevEco Studio支持在PC上运行元服务，无需额外的设备链接。需要先在系统设置中打开无线调试，然后重启ide。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/9C8jTsjSQ3OxbcVBrNKbkA/zh-cn_image_0000002796999536.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/U8avqDEYRVS3Stv-cvAIPQ/zh-cn_image_0000002835422859.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/ZqD25KGEQjm1EWwqsL45ZA/zh-cn_image_0000002825599443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/IjmucztZRvybVi4HccnvZw/zh-cn_image_0000002835582841.png)
  
 可以点击鸿蒙电脑版DevEco Studio下方运行按钮，编译元服务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/GsHIreDCRwShm2JCAeUeqA/zh-cn_image_0000002825519477.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/fMS_Np6dS822vhZw4zN8wA/zh-cn_image_0000002807143196.png)
  
   
 []()[]()
@@ -169,7 +169,7 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 
 按下快捷鍵Ctrl + Shift + A如图所示，可以执行ASCF相关的命令。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/1cCB7YimTPuSDiX3xL_1FQ/zh-cn_image_0000002797159478.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/qD6kmu5wSeeVCZ2fsRM86A/zh-cn_image_0000002807303130.png)
  
   
 []()[]()
@@ -181,9 +181,9 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 []()[]()
 #### 插件配置
 
-可通过点击左上角图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/iPqcBWlgTPyfRdOrcpfVqg/zh-cn_image_0000002796999538.png)选择“设置” -> 在搜索设置中输入ascf，可设置ASCF助手插件的行为。插件配置同[ASCF插件配置](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ascf-assistant#插件配置)。
+可通过点击左上角图标![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/PlUKtlJ9QEenEOsKm_tqLQ/zh-cn_image_0000002835422861.png)选择“设置” -> 在搜索设置中输入ascf，可设置ASCF助手插件的行为。插件配置同[ASCF插件配置](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ascf-assistant#插件配置)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/S5MPBLjyRseNAVbY5SK1tw/zh-cn_image_0000002825599445.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/okME70ngSMaHAoGsRrrJpg/zh-cn_image_0000002835582843.jpeg)
  
   
 []()[]()

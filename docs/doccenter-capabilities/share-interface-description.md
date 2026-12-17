@@ -9,7 +9,7 @@
      []()[]()     
 #### 接口说明
      
-getSharedData接口用于从want中获取分享数据；getContactInfo接口用于从want中获取联系人信息（仅当用户选择联系人分享时有返回值）。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#getshareddata)。
+getSharedData接口用于从want中获取分享数据；getContactInfo接口用于从want中获取联系人信息，当用户选择联系人分享时有返回值，否则返回空值。具体API说明详见[systemShare](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share)。
      
 表1 目标应用解析分享数据接口功能介绍
      

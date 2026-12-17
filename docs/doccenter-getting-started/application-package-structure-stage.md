@@ -13,9 +13,9 @@
  
 图1 项目工程结构示意图（以实际为准）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/MB9j-r6aQfiQyLb1ZmhZ-Q/zh-cn_image_0000002792876082.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/cpzpZefdRd2NGfoTViOtyw/zh-cn_image_0000002805984456.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/ebY6qPPpTJuQMna7YVYWKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/tzunJPEuSjSAYJpkq3A3nA/note_3.0-zh-cn.png) 
  
 
 - AppScope目录由DevEco Studio自动生成，该目录名称更改会导致当前目录下配置文件和资源加载失败，导致编译报错问题，因此该目录名称请勿修改。
@@ -71,7 +71,7 @@
  
 图2 开发态与编译态的工程结构视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/XiARh9D6SwaDRT81fzNVAA/zh-cn_image_0000002821835987.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/YAoUpc9mTIqgpRoyNcehvg/zh-cn_image_0000002834464143.png)
  
 从开发态到编译态，Module文件变更如下：
  
@@ -91,7 +91,7 @@
  
 当应用发布上架到应用市场时，需要将Bundle打包为一个.app后缀的文件用于上架，这个.app文件称为App Pack（Application Package），与此同时，DevEco Studio工具会自动生成一个pack.info文件。pack.info文件描述了App Pack中每个HAP和HSP的属性，包含APP中的bundleName和versionCode信息、以及Module中的name、type和abilities等信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/wQQ3vM-eSJ6NiNClhgaROA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/S2wmowakQ3K2bak58jFelw/note_3.0-zh-cn.png) 
  
 
 - App Pack是发布上架到应用市场的基本单元。
@@ -103,4 +103,4 @@
  
 图3 编译发布与上架部署流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/ZLIZMxkGRTqhCAL9dsmzhA/zh-cn_image_0000002821755987.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/SCJlZS7ZTXWoFZ6icHEKvg/zh-cn_image_0000002806144390.png)

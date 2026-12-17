@@ -3,7 +3,7 @@
 []()[]()  
 # 自动化测试框架开发实践
  
-
+ 
 []()[]()
 #### 概述
 
@@ -12,218 +12,148 @@
 该框架涵盖单元测试框架（[单元测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines)）、UI测试框架（[UI测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/uitest-guidelines)）和白盒性能测试框架（[白盒性能测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/perftest-guideline)）。
  
 
-- 单元测试框架：是自动化测试框架的基础底座，UI测试脚本和性能测试脚本需基于单元测试框架进行开发，用于定义测试用例及验证执行结果。
+- 
+单元测试框架：是自动化测试框架基础底座，UI测试脚本和性能测试脚本需基于单元测试框架进行开发，用于定义测试用例及验证执行结果。
+  
 
-- UI测试框架：调用[@ohos.UiTest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest)接口进行UI界面查找和模拟操作。
+- 
+UI测试框架：调用[@ohos.UiTest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest)接口进行UI界面查找和模拟操作。
+  
 
-- 白盒性能测试框架：调用[@ohos.test.PerfTest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-perftest)接口采集和度量测试应用内指定逻辑执行时的基础性能数据。
+- 
+白盒性能测试框架：调用[@ohos.test.PerfTest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-perftest)接口采集和度量测试应用内指定逻辑执行时的基础性能数据。
+  
 
  
 本文介绍了单元测试框架和UI测试框架的实现。旨在帮助开发者了解和掌握自动化测试框架的开发流程与实现细节。关键步骤如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/jjaJy5NIS3WXEVQzz_-uCQ/zh-cn_image_0000002515546966.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8-e9d6bST_-mRmDthzwo_A/zh-cn_image_0000002807330238.png)
  
- 
+  
 []()[]()
 #### 场景案例
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 本节基于官网codelab[从简单页面开始](https://developer.huawei.com/consumer/cn/codelabsPortal/carddetails/tutorials_PageAndData01)介绍自动化测试框架的开发流程与实现细节，主要涵盖单元测试和UI测试两部分，开发者可根据具体业务场景对应用实施自动化测试。
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 
-- 单元测试
-使用单元测试框架通过Mock隔离被测代码与外部依赖。在无需启动完整应用的前提下，对应用逻辑（如工具函数、业务服务等）进行快速、隔离、可重复的验证。本文采用该框架的以下特性来实现单元测试：
-  
+- 
+单元测试
+ 
+使用单元测试框架通过Mock隔离被测代码与外部依赖，在无需启动完整应用的前提下，对应用逻辑（如工具函数、业务服务等）进行快速、隔离、可重复的验证。本文采用该框架的以下特性来实现单元测试：
+   
 
 
- | 
-特性
-   | 
-使用说明
-   | 
-使用场景
+ | 特性  | 使用说明  | 使用场景 
   
-  
- | 
-[基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)
-   | 
-通过describe、it等基础流程接口定义测试套和测试用例，并为测试套和测试用例设置预置条件和清理条件。
-   | 
-定义测试套和测试用例，以及测试用例执行前需要预置条件和执行后需要清理条件的场景，如：设置定时器和清理定时器。
+ | [基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)  | 通过describe、it等基础流程接口定义测试套和测试用例，并为测试套和测试用例设置预置条件和清理条件。  | 定义测试套和测试用例，以及测试用例执行前需要预置条件和执行后需要清理条件的场景，如：设置定时器和清理定时器。 
+ 
+ | [断言能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)  | 使用如assertEqual等断言接口判断检验实际值是否等于预期值。  | 检验函数功能是否正常。 
+ 
+ | [Mock能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#mock能力)  | 使用Mock能力，Mock自定义对象的函数。  | 函数依赖外部资源或复杂逻辑，如：依赖网络请求返回值。 
+ 
+ | [数据驱动](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#数据驱动)  | 使用数据驱动能力，对测试套或者测试用例执行若干次。  | 多个测试用例或测试套有相同类型参数，如：进行压力测试。 
   
  
- | 
-[断言能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)
-   | 
-使用如assertEqual等断言接口判断检验实际值是否等于预期值。
-   | 
-检验函数功能是否正常。
-  
- 
- | 
-[Mock能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#mock能力)
-   | 
-使用Mock能力，Mock自定义对象的函数。
-   | 
-函数依赖外部资源或复杂逻辑，如：依赖网络请求返回值。
-  
- 
- | 
-[数据驱动](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#数据驱动)
-   | 
-使用数据驱动能力，对测试套或者测试用例执行若干次。
-   | 
-多个测试用例或测试套有相同类型参数，如：进行压力测试。
-  
-  
- 
- 
-
- 
-
-- UI测试
-通过[DevEco Testing](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/deveco-testing)的UIViewer获取屏幕坐标点信息。并使用UI测试框架接口对指定坐标点或指定控件注入模拟的输入事件（如点击、滑动等），实现界面交互和验证的自动化。本文针对不同UI测试场景提供如下实现方案：
   
 
+- 
+UI测试
+  
+通过[DevEco Testing](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/deveco-testing)的UIViewer获取屏幕坐标点信息，并使用UI测试框架接口对指定坐标点或指定控件注入模拟的输入事件（如点击、滑动等），实现界面交互和验证的自动化。本文针对不同UI测试场景提供如下实现方案：
+   
 
- | 
-场景
-   | 
-实现方案
+
+ | 场景  | 实现方案 
   
-  
- | 
-查找组件
-   | 
-创建[On](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#on9)对象，通过[id](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#id9)或[type](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#type9)描述目标控件，然后使用[findComponent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#findcomponent9)根据目标控件的属性要求查找该控件。
+ | 查找组件  | 创建[On](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#on9)对象，通过[id](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#id9)或[type](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#type9)描述目标控件，然后使用[findComponent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#findcomponent9)根据目标控件的属性要求查找该控件。 
+ 
+ | 模拟输入  | 通过[inputText()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#inputtext9)模拟文本输入。 
+ 
+ | 模拟点击  | 通过[Component](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#component9)或[Driver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#driver9)中的click属性模拟点击。 
+ 
+ | 模拟触摸屏手指滑动  | 通过[swipe()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#swipe9)方法模拟对轮播图的滑动。 
+ 
+ | 等待页面加载  | 使用[waitForIdle()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#waitforidle9)等待当前界面的所有控件空闲后，再进行下一步操作。 
   
  
- | 
-模拟输入
-   | 
-通过[inputText()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#inputtext9)模拟文本输入。
   
- 
- | 
-模拟点击
-   | 
-通过[Component](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#component9)或[Driver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#driver9)中的click属性模拟点击。
-  
- 
- | 
-模拟触摸屏手指滑动
-   | 
-通过[swipe()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#swipe9)方法模拟对轮播图的滑动。
-  
- 
- | 
-等待页面加载
-   | 
-使用[waitForIdle()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#waitforidle9)等待当前界面的所有控件空闲后，再进行下一步操作。
-  
-  
- 
- 
 UI测试流程图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Wfgxlk_7QtCInwXZX7Yo3g/zh-cn_image_0000002515387058.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/nhJxylhOQtam3stYLdfHTQ/zh-cn_image_0000002835449975.png)
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 搭建DevEco Studio环境
+- 
+搭建DevEco Studio环境
+ 
 测试脚本基于DevEco Studio编写，开发者需先[下载与安装DevEco Studio](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-software-install)并完成[环境准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hdc#环境准备)。
- 
+  
 
-- 下载安装Hypium
+- 
+下载安装Hypium
+ 
 Hypium是OpenHarmony上的测试框架，提供测试用例的编写、执行及结果显示功能，用于OpenHarmony系统应用接口和应用界面的测试。使用DevEco Studio打开测试项目，并按以下方案进行配置。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/9seuL_zxRRa2yy9Hq3sX2g/note_3.0-zh-cn.png) 
-
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Cq-G2rq3Qwu-QsJQapsIWg/note_3.0-zh-cn.png) 
+  
 本示例使用的Hypium版本为@ohos/hypium(V1.0.24)，若开发者需使用最新版本，请查看[@ohos/hypium](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)。
- 
+  
 
- 
+  
 
 - 方案一：通过ohpm命令下载@ohos/hypium。
 ```screen
 ohpm install @ohos/hypium@1.0.24 --save-dev
 ```
+  
+
+- 
+方案二：在应用工程的[oh-package.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5)文件的devDependencies中配置版本号，然后点击编辑器窗口上方的“Sync Now”同步工程，即可使用对应版本的框架功能。
+ 
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/vjEXowckR2q1OSKpF1F5yQ/zh-cn_image_0000002835609951.png)
  
 
-- 方案二：在应用工程的[oh-package.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5)文件的devDependencies中配置版本号，然后点击编辑器窗口上方的“Sync Now”同步工程，即可使用对应版本的框架功能。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ySVE2zWTQO-ulB1uc2sDIA/zh-cn_image_0000002554811799.png)
- 
+  
 
+- 
+新建测试脚本
  
-
-- 新建测试脚本
 参考[创建ArkTS测试用例](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test#section36049271219)，导入所需的单元测试框架能力（[单元测试框架能力使用说明](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#单元测试框架能力使用说明)）及其他测试脚本中依赖的接口，[编写单元测试脚本](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#编写单元测试脚本)。
- 
+  
 启动被测试页面，检查设备显示的页面是否为预期页面。流程图如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/6L3utbPVQpGbzXARiM62AA/zh-cn_image_0000002547066887.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yPG3u1qxSXq2bD6K1bY2iA/zh-cn_image_0000002807170310.png)
+  
 在自动化测试中，常用[基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)的it定义测试用例，其参数如下：
-  
+   
 
 
- | 
-参数名
-   | 
-类型
-   | 
-必填
-   | 
-说明
+ | 参数名  | 类型  | 必填  | 说明 
   
-  
- | 
-testCaseName
-   | 
-string
-   | 
-是
-   | 
-测试用例的名称，用于标识该测试用例。
+ | testCaseName  | string  | 是  | 测试用例的名称，用于标识该测试用例。 
+ 
+ | attribute  | TestType | Size | Level  | 是  | 测试类型，用于标记测试用例的类型。 
+ 
+ | func  | Function  | 是  | 异步函数（async），包含测试用例的具体逻辑。 
   
  
- | 
-attribute
-   | 
-TestType | Size | Level
-   | 
-是
-   | 
-测试类型，用于标记测试用例的类型。
   
- 
- | 
-func
-   | 
-Function
-   | 
-是
-   | 
-异步函数（async），包含测试用例的具体逻辑。
-  
-  
- 
- 
 使用it创建测试用例后，通过[@ohos.app.ability.abilityDelegatorRegistry(AbilityDelegatorRegistry)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitydelegatorregistry)获取应用包名，构造want启动对象、调用[startAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-abilitydelegator#startability-1)启动应用。在应用加载完成后，调用[getCurrentTopAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-abilitydelegator#getcurrenttopability-1)获取设备上前台显示页面，并使用expect()（[基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)）和assertEqual()（[断言能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)）断言当前页面是否为预期启动页面。
- 
-```screen
+     
+```TypeScript
 const delegator: abilityDelegatorRegistry.AbilityDelegator = abilityDelegatorRegistry.getAbilityDelegator();
 
 export default function UITest() {
@@ -256,14 +186,18 @@ export default function UITest() {
   })
 }
 ```
- 
+  
 
-- 编写单元测试用例
+- 
+编写单元测试用例
+  
 
-- [基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)
-使用基础流程能力[beforeAll()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)定义预置条件，[afterAll()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)定义清理条件。预置条件在所有测试用例开始前执行一次，清理条件在所有测试用例结束后执行一次。
+- 
+[基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)
  
-```typescript
+ 使用基础流程能力[beforeAll()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)定义预置条件，[afterAll()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)定义清理条件。预置条件在所有测试用例开始前执行一次，清理条件在所有测试用例结束后执行一次。
+      
+```TypeScript
 let success = -1;
 let timeout = 0;
 
@@ -292,12 +226,14 @@ afterAll(() => {
   clearTimeout(timeout);
 })
 ```
- 
+  
 
-- [断言能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)
-通过[assertUndefined()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)判断被检验的值是否为undefined，并使用[assertEqual()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)检验实际值是否符合预期值。
+- 
+[断言能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)
  
-```typescript
+ 通过[assertUndefined()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)判断被检验的值是否为undefined，并使用[assertEqual()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)检验实际值是否符合预期值。
+      
+```TypeScript
 it('inputAccountLength', 0, () => {
   let inputAccountLength = CommonConstants.INPUT_ACCOUNT_LENGTH;
   // Check if INPUT_ACCOUNT_LENGTH is not undefined.
@@ -305,10 +241,10 @@ it('inputAccountLength', 0, () => {
   expect(inputAccountLength).assertEqual(11);
 })
 ```
- 
-检验mainViewModel类中自定义函数返回值的长度及数据类型是否符合预期。
- 
-```typescript
+  
+ 检验mainViewModel类中自定义函数返回值的长度及数据类型是否符合预期。
+      
+```TypeScript
 it('getFirstGridData', 0, () => {
   const firstGridData = mainViewModel.getFirstGridData();
   // Verify if the return value of getFirstGridData is eight.
@@ -317,12 +253,14 @@ it('getFirstGridData', 0, () => {
   expect(firstGridData[0] instanceof ItemData).assertTrue();
 })
 ```
- 
+  
 
-- [Mock能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#mock能力)
-对mainViewModel类中的getSwiperImages()函数进行Mock，并设置函数被Mock后的返回值。用例执行完毕后，恢复被Mock对象的实例。
+- 
+[Mock能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#mock能力)
  
-```typescript
+ 对mainViewModel类中的getSwiperImages()函数进行Mock，并设置函数被Mock后的返回值。用例执行完毕后，恢复被Mock对象的实例。
+      
+```TypeScript
 it('getSwiperImages', 0, () => {
   const swiperImages = mainViewModel.getSwiperImages();
   expect(swiperImages).assertInstanceOf('Array');
@@ -340,16 +278,18 @@ it('getSwiperImages', 0, () => {
   expect(mainViewModel.getSwiperImages().length).assertEqual(4);
 })
 ```
- 
+  
 
-- [数据驱动](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#数据驱动)
-数据驱动需要使用Ability能力，可参考[自定义Ability和Resources](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test#section760061533)。文件内容示例可在[运行测试用例](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test#section14415226122419)后，在对应模块的build/{productName}/intermediates/src/ohosTest下查看。
+- 
+[数据驱动](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#数据驱动)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/-bWo0-ixTUSg-RLZJyFhHw/zh-cn_image_0000002504491476.png)
- 
-定义Ability后需要在module.json5文件中补充配置字段mainElement、pages和abilities。关于字段的具体说明，请参考[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)。
- 
-```json
+ 数据驱动需要使用Ability能力，可参考[自定义Ability和Resources](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test#section760061533)。文件内容示例可在[运行测试用例](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test#section14415226122419)后，在对应模块的build/{productName}/intermediates/src/ohosTest下查看。
+  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/g2mgKySsSTe-PvT35eEPLw/zh-cn_image_0000002807330240.png)
+  
+ 定义Ability后需要在module.json5文件中补充配置字段mainElement、pages和abilities。关于字段的具体说明，请参考[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)。
+      
+```JSON5
 {
   "module": {
     "name": "entry_test",
@@ -377,16 +317,16 @@ it('getSwiperImages', 0, () => {
   }
 }
 ```
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/TkR2TOHFSBqhWxJsSbvVzw/note_3.0-zh-cn.png) 
-
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/h_lT9d3PS0KUhGcXxW0Fgg/note_3.0-zh-cn.png) 
+  
 build/{productName}/intermediates/src/ohosTest目录下的resources不包含icon图标，需开发者自行添加。
- 
+  
 
- 
-数据驱动能力依据测试数据配置，驱动测试用例的执行次数及每次执行时的参数传递，使用时依赖data.json配置文件。
- 
-```json
+  
+ 数据驱动能力依据测试数据配置，驱动测试用例的执行次数及每次执行时的参数传递，使用时依赖data.json配置文件。
+  
+```JSON5
 {
   "suites": [
     {
@@ -418,10 +358,10 @@ build/{productName}/intermediates/src/ohosTest目录下的resources不包含icon
   ]
 }
 ```
- 
-Stage模型在测试工程中的TestAbility目录下TestAbility.ets文件中导入data.json，并在文件中的Hypium.hypiumTest()函数执行前设置参数数据。
- 
-```screen
+  
+ Stage模型在测试工程中的TestAbility目录下TestAbility.ets文件中导入data.json，并在文件中的Hypium.hypiumTest()函数执行前设置参数数据。
+      
+```TypeScript
 export default class TestAbility extends UIAbility {
   abilityDelegator: abilityDelegatorRegistry.AbilityDelegator;
 
@@ -443,10 +383,10 @@ export default class TestAbility extends UIAbility {
   // ...
 }
 ```
- 
-在data.json文件配置的测试套（MainViewModelTest）中定义测试用例，测试用例名称应与配置文件中items下的it名称一致。
- 
-```screen
+  
+ 在data.json文件配置的测试套（MainViewModelTest）中定义测试用例，测试用例名称应与配置文件中items下的it名称一致。
+      
+```TypeScript
 interface DataDriverParam {
   name: string,
   value: number
@@ -469,18 +409,22 @@ export default function MainViewModelTest() {
   })
 }
 ```
- 
+  
 
- 
+  
 
-- 编写UI测试用例
+- 
+编写UI测试用例
+ 
 在UI测试中，开发者可以利用[@ohos.UiTest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest)接口模拟点击、双击、长按、滑动等操作，以验证应用程序中的UI行为。
- 
+  
 
-- 模拟文本输入
-通过[On](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#on9)对象匹配目标控件，然后使用[inputText()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#inputtext9)模拟文本输入。
+- 
+模拟文本输入
  
-```typescript
+ 通过[On](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#on9)对象匹配目标控件，然后使用[inputText()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#inputtext9)模拟文本输入。
+      
+```TypeScript
 it('accountInputText', TestType.FUNCTION, async () => {
   let driver = Driver.create();
   // Match TextInput component by id.
@@ -491,14 +435,14 @@ it('accountInputText', TestType.FUNCTION, async () => {
   expect(account).assertEqual('123456');
 })
 ```
- 
+  
 
+- 
+模拟触摸屏手指操作
  
-
-- 模拟触摸屏手指操作
-使用[click()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#click9-1)模拟触摸屏手指操作以收起键盘，然后通过[findComponent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#findcomponent9)查找Button控件，点击该按钮进行登录操作。
- 
-```typescript
+ 使用[click()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#click9-1)模拟触摸屏手指操作以收起键盘，然后通过[findComponent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#findcomponent9)查找Button控件，点击该按钮进行登录操作。
+      
+```TypeScript
 it('loginButton', TestType.FUNCTION, async () => {
   let driver = Driver.create();
   // Click the location of the confirm button in the input method to collapse the input method.
@@ -511,10 +455,10 @@ it('loginButton', TestType.FUNCTION, async () => {
   await driver.waitForIdle(4000, 5000);
 })
 ```
- 
-等待Swiper控件加载完成后，使用[swipe()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#swipe9)模拟触摸屏手指滑动。
- 
-```typescript
+  
+ 等待Swiper控件加载完成后，使用[swipe()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#swipe9)模拟触摸屏手指滑动。
+      
+```TypeScript
 it('swiper', TestType.FUNCTION, async () => {
   let driver = Driver.create();
   // Wait the Swiper component for displaying in the current page.
@@ -530,12 +474,14 @@ it('swiper', TestType.FUNCTION, async () => {
   await driver.waitForIdle(1000, 2000);
 })
 ```
- 
+  
 
-- 页面加载等待
-使用[swipe()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#swipe9)切换页面后，通过[waitForIdle()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#waitforidle9)和[waitForComponent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#waitforcomponent9)等待Toggle控件出现来判断页面跳转是否完成。
+- 
+页面加载等待
  
-```typescript
+ 使用[swipe()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#swipe9)切换页面后，通过[waitForIdle()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#waitforidle9)和[waitForComponent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#waitforcomponent9)等待Toggle控件出现来判断页面跳转是否完成。
+      
+```TypeScript
 it('setting', TestType.FUNCTION, async () => {
   let driver = Driver.create();
   await driver.swipe(1100, 1500, 100, 1500, 3000);
@@ -547,28 +493,30 @@ it('setting', TestType.FUNCTION, async () => {
   // ...
 })
 ```
- 
+  
 
- 
+  
 
-- 执行测试脚本
+- 
+执行测试脚本
+ 
 连接目标测试设备（如手机）或模拟器后，在DevEco Studio页面点击对应按钮，或通过命令行执行测试脚本。详细可参考[DevEco Studio执行测试脚本](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#deveco-studio执行测试脚本)和[命令行执行测试脚本](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#命令行执行测试脚本)。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]实现效果
 
 自动化测试实现效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/gRaMJRBpQaefOOBBl20IUQ/zh-cn_image_0000002536291283.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/VK1pHND6TRqJ-rHIW8Q9cg/zh-cn_image_0000002835449977.gif)
  
- 
+  
 []()[]()
 #### 常见问题
 
- 
+  
 []()[]()
 #### [h2]断言能力assertInstanceOf接口无法检验自定义类型
 
@@ -576,7 +524,7 @@ it('setting', TestType.FUNCTION, async () => {
  
 使用[assertInstanceOf()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)检验自定义数据类型，脚本运行时报错“Error in getFirstGridData, [object Object] is [object Object]not ItemData”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/r-92jqanRSG5V-4CYNJ1BA/zh-cn_image_0000002536411247.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/B2KksutkQwy8dmxot1BwCA/zh-cn_image_0000002835609953.png)
  
 可能原因
  
@@ -586,11 +534,11 @@ it('setting', TestType.FUNCTION, async () => {
  
 在[expect()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)中进行instanceof类型判断，并使用[assertTrue()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)进行检验。修改后示例代码如下：
  
-```typescript
+```TypeScript
 expect(firstGridData[0] instanceof ItemData).assertTrue();
 ```
  
- 
+  
 []()[]()
 #### [h2]UI测试时inputText接口无法输入字母和特殊字符
 
@@ -606,7 +554,7 @@ expect(firstGridData[0] instanceof ItemData).assertTrue();
  
 将输入框类型修改为InputType.USER_NAME，开发者可根据业务场景[设置输入框类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-text-input#设置输入框类型)后再进行测试。
  
- 
+  
 []()[]()
 #### [h2]UI测试时对控件首次操作无效
 
@@ -622,7 +570,7 @@ expect(firstGridData[0] instanceof ItemData).assertTrue();
  
 使用[waitForComponent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-uitest#waitforcomponent9)等待控件加载完成后再进行UI操作。
  
- 
+  
 []()[]()
 #### 总结
 
@@ -632,10 +580,9 @@ expect(firstGridData[0] instanceof ItemData).assertTrue();
  
 若开发者需对应用逻辑进行性能测试，可参考[白盒性能测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/perftest-guideline)。
  
- 
+  
 []()[]()
 #### 示例代码
 
 
-- 
-[基于自动化测试框架实现单元测试和UI测试](https://gitcode.com/HarmonyOS_Samples/ArkTSComponentsTest)
+- [基于自动化测试框架实现单元测试和UI测试](https://gitcode.com/HarmonyOS_Samples/ArkTSComponentsTest)

@@ -35,4 +35,4 @@ fileIo.write(file.fd, str).then((writeLen: number) => {
 
 通过查看storage_info节点的信息，如下所示：Total Host Write Data表示整机下载文件的总大小（单位为100MB）。建议文件下载的总速率不超过20MB/min。以视频播放10分钟为例，测试前后的Total Host Write Data节点差值应小于或等于2，符合要求。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/5SXybjfsSQO5wV_uh8UwDg/zh-cn_image_0000002229337325.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/AZQ-xi_uQh2ZEggo--D8TQ/zh-cn_image_0000002835386973.png)

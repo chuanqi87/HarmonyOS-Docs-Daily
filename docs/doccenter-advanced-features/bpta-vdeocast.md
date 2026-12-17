@@ -21,7 +21,7 @@
 - [视频资源切换](#section1133113013013)和[设备切换](#section6237193134112)：支持投播过程中集数的切换及投播设备的切换。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/JtU3KK7MToi3VyCF8xs83A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/zu3j4EVmTaqSITIv69FzJg/note_3.0-zh-cn.png)       
        
 设备限制：
        
@@ -78,15 +78,15 @@
                  
         
           |             |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/v7_unZD2TqG6CerIlko4CQ/zh-cn_image_0000002345973085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/ZvzJ65v1RAivOEkbEYLwkA/zh-cn_image_0000002806948536.png)
                    |           
 
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/yw57K6c6Qcm-ZljJFoNLTw/zh-cn_image_0000002472853941.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/6JU1nT1nSgusuHbBVIATPw/zh-cn_image_0000002835388187.jpg)
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/5Da-0HbDQu2_6L5mYcCi3A/zh-cn_image_0000002439694750.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_TQiZYyRT9ecwC7Pp4T0xA/zh-cn_image_0000002835388185.jpg)
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/E8j80F9sQdORKhjN8hn3Yg/zh-cn_image_0000002473015905.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/auNngDOYTX6zZxzkUE-o1w/zh-cn_image_0000002835388193.jpg)
                  
              
      
@@ -127,7 +127,7 @@
      
 投播功能通过AVSession建立设备连接，由AVCastController控制远端播放。详见[运作机制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/distributed-playback-overview#运作机制)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/k0wvpC_TRrGxWamjLYhCNg/zh-cn_image_0000002345973089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/bSZQEszQSnWntkSnVi0RPg/zh-cn_image_0000002806948544.png)
     
     
      []()[]()     
@@ -146,7 +146,7 @@
     
 完成投播功能，建议参考如下流程接入，其中本端视频显示和控制可参考[视频播放（Video）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-video-player)组件、[使用AVPlayer播放视频(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-playback)、[使用AVPlayer播放视频(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ndk-avplayer-for-video-playback)等视频实现方案根据功能诉求自行实现，本文从接入播控中心进行介绍。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/U_xXqhwAR8ujtVPvga9NNQ/zh-cn_image_0000002345853277.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/oYvp-ZbkQymLhg2mGCKS5w/zh-cn_image_0000002835388197.png)
     
      []()[]()     
 #### 接入播控中心
@@ -155,7 +155,7 @@
      
 
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/WxJSlu7-TbGeNeGKqEUCng/zh-cn_image_0000002346524017.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/z8C7_8pxQF6ynwtCTAvgdg/zh-cn_image_0000002806948542.gif)
     
     
      []()[]()     
@@ -235,7 +235,7 @@ this.videoSession.on('play', () => avPlayerController.setAVPlayerPlaying());
 this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/uIKapLcRSE2pXL8S2P6CgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3marlKesT9S000RI44BAmw/note_3.0-zh-cn.png)       
        
 这里注册的交互监听所有on()事件建议在退出播放页时通过videoSession.off()事件销毁。
       
@@ -259,7 +259,7 @@ this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
      
 时序图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/b9o7QL84RTi2axQablDsiA/zh-cn_image_0000002345973101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/jPWDOy0lRteJskVufn25Pg/zh-cn_image_0000002806948530.png)
      
 开发步骤
      
@@ -273,7 +273,7 @@ await videoSession.setExtras({
 
       
 - 绘制AVCastPicker，AVCastPicker是投播组件，点击后系统会弹出设备选择半模态。       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/vlsFty41R9qJuO9vDbR0vw/zh-cn_image_0000002473018785.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/pL9zvOy3SaaIMnZ3rXZytA/zh-cn_image_0000002806948538.jpg)
        
 ```typescript
 AVCastPicker({
@@ -411,7 +411,7 @@ await this.avCastController.start(playItem).catch((err: BusinessError) => {
      
 时序图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/dksLWLMYSpmNFAKFKTVb0A/zh-cn_image_0000002311894312.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/JEjnrcCwTIi8NhfiBMdENA/zh-cn_image_0000002806948532.png)
      
 开发步骤
      
@@ -478,7 +478,7 @@ try {
      
 时序图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/qnup-_yjTHuNMoUbcgLjWQ/zh-cn_image_0000002345853289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/jI_j2uSxToadgX_aZH7thw/zh-cn_image_0000002835388199.png)
      
 开发步骤
      
@@ -516,7 +516,7 @@ export class VideoCastController {
      
 时序图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/ltz-3YVKRQOzP8XYU1vtqQ/zh-cn_image_0000002311894316.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/jUFlHog4RC6rtltL86C8Ag/zh-cn_image_0000002806948540.png)
      
 开发步骤
      
@@ -592,7 +592,7 @@ await this.avCastController.start(playItem);
      
 
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/oe1ESeo2SBS0fI_SrRDJmw/zh-cn_image_0000002346644421.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Cc2L1zILTIy3-kRdbYQxtA/zh-cn_image_0000002807108438.gif)
      
 
      

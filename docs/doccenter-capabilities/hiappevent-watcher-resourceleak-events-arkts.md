@@ -95,7 +95,7 @@ let configParams: Record<string, hiAppEvent.ParamType> = {
 }
 // 设置资源泄漏事件的自定义配置
 hiAppEvent.setEventConfig(hiAppEvent.event.RESOURCE_OVERLIMIT, configParams);
-if (deviceInfo.sdkApiVersion >= 24) {  // API Version 24及以后版本，支持设置页面切换日志
+if (deviceInfo.sdkApiVersion >= 24) {  // 从API version 24开始，支持设置页面切换日志
   // 配置页面切换日志
   let switchLogPolicy : hiAppEvent.EventPolicy = {
     "resourceOverlimitPolicy": {
@@ -336,7 +336,8 @@ static napi_value Init(napi_env env, napi_value exports)
 {
     napi_property_descriptor desc[] = {
         // ...
-        { "leakMB", nullptr, LeakMB, nullptr, nullptr, nullptr, napi_default, nullptr}
+        { "leakMB", nullptr, LeakMB, nullptr, nullptr, nullptr, napi_default, nullptr},
+        // ...
     };
     napi_define_properties(env, exports, sizeof(desc) / sizeof(desc[0]), desc);
     return exports;
@@ -357,7 +358,7 @@ export const leakMB: (size: number) => void;
 -        
 点击DevEco Studio界面中的运行按钮，运行应用工程，点击“pss leak”按钮，等待15~30分钟，系统会上报pss内存泄漏事件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/F9rHicF7SEqygUFxK_-jsw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/hzWMMqs4QQCPk8XqzzqY_Q/note_3.0-zh-cn.png)         
          
           
 -            
@@ -454,7 +455,7 @@ nolog版本虚拟机堆快照生成规格限制
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/jtvcKfhjSSOF65jUInDRHg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/6Fz6acwKSJeM9SmYwRJSxQ/caution_3.0-zh-cn.png)       
        
 json5配置文件中的value字段内容格式支持键值对集合“key1:value1;key2:value2;...”。目前系统仅支持配置如上键值对的应用，在nolog版本使能oomdump功能。
       

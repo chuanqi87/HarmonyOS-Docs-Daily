@@ -7,31 +7,31 @@
 []()[]()
 #### 创建函数
 
-开通云函数服务后，首先需要在AGC中创建函数，并添加函数执行的代码。
+开通云函数服务后，首先需要在HarmonyOS 开发者中心创建函数，并添加函数执行的代码。
  
 
 - 
-登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，点击“开发与服务”。
+登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入“应用管理”页面。
   
 
 - 
-在项目列表中点击需要创建云函数的项目。
+在左上角的应用列表中点击“切换至项目”，选择需要创建云函数的项目。
   
 
 - 
-在左侧导航栏选择“云开发（Serverless） > 云函数”，进入云函数主界面。
+在左侧导航栏选择“开放能力配置 > 云函数”，进入云函数主界面。
   
 
 - 
 选择“函数”页签，点击“创建函数”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/RZKQD-W1QcOAfKmwy1Z9ZA/zh-cn_image_0000002821757859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/r4lZiHJuRBuFusdAaUacpQ/zh-cn_image_0000002805986350.png)
   
 
 - 
 页面右侧抽屉式滑出“创建函数”窗口，按照“函数配置 -> 触发器 -> 函数代码 -> 层配置”引导顺序配置函数。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/XVzZMd2rSt2cP-pDLH3wYg/zh-cn_image_0000002793037922.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/43hC-qNqQ8-y63hKxaUvLg/zh-cn_image_0000002834466031.png)
   
 
  
@@ -43,7 +43,7 @@
 - 
 在“函数配置”页面，配置“函数名称”、“触发方式”、“超时时长”等函数信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/tvHb8f1uSxGdD5VG7yrAqA/zh-cn_image_0000002792877952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ereEPinmSUmTbVnzfohLPw/zh-cn_image_0000002806146280.png)
    
 
 
@@ -77,7 +77,7 @@
 - 
 （可选）可根据需要添加环境变量，支持表单格式和JSON格式两种编辑方式。添加完成后，还可以点击“JSON格式导出”，导出以“函数名称.json”格式命名的环境变量文件，以备后续使用。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/h2fw2KbASdabA44okne8vQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/SRHIwAIZSl2GNq12EQFL4Q/note_3.0-zh-cn.png) 
  
 
 - 
@@ -95,9 +95,9 @@
 - 
 表单格式编辑
   
- 点击“新增变量”，输入key和value值，如下图中所示，env1为环境变量的key值，test为value值。点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/in-TFxntQmumX4vemjWFcA/zh-cn_image_0000002821837859.png)可将变量删除。
+ 点击“新增变量”，输入key和value值，如下图中所示，env1为环境变量的key值，test为value值。点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/PLiIbyofSQWnCtAKU9a7oQ/zh-cn_image_0000002834386039.png)可将变量删除。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/YgSP5lLoQUai5BiGpuR4qA/zh-cn_image_0000002821757861.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Ihxf6-eUShacREG0_ljifQ/zh-cn_image_0000002805986352.png)
   
 
 - 
@@ -105,7 +105,7 @@ JSON格式编辑
   
  选中“JSON格式编辑”，在文本框中以key-value键值对JSON格式添加环境变量。当添加的环境变量比较多时，为了方便核对，可点击“format”对变量进行格式化排列。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/R1QnEsIcTTa1tqpWLCL9Hw/zh-cn_image_0000002793037924.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/lj1QMD8zQIirghwsBS7gxw/zh-cn_image_0000002834466033.png)
   
 
   
@@ -121,7 +121,7 @@ JSON格式编辑
 
 进入“触发器”页面，可基于函数触发场景配置需要的触发器，本场景下添加HTTP触发器。“触发器类型”和“请求方式”保持默认选择，并配置“认证类型”，配置完成后点击“下一步”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/2c2pYSe_TYS89ih5EzFqJQ/zh-cn_image_0000002792877954.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/DtWJaK2HQBWViOHVmnMFFw/zh-cn_image_0000002806146282.png)
   
 
 
@@ -149,7 +149,7 @@ HTTP触发器的认证类型。
 
 进入“函数代码”页面，配置“运行环境”、“内存配置”、“代码输入类型”等信息，配置完成后点击“下一步”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/vSP6r-RbSrCarftPkHpOyA/zh-cn_image_0000002821837861.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-bxiGVE3S4KOsEOU_RXeqw/zh-cn_image_0000002834386041.png)
   
 
 
@@ -176,7 +176,7 @@ nodejs运行环境下入口文件必须放置在函数部署包的根目录下�
  
 - “代码输入类型”配置项选择“在线编辑”时，可在创建函数界面集成的WebIDE区域在线编辑函数代码。WebIDE的详细使用方法见下文。
  
-- “代码输入类型”配置项选择“*.zip文件”时，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/FQF9FctGRkyL_KMgD5LKtA/zh-cn_image_0000002821757863.png)即可上传函数部署包，也可直接拖曳zip文件至虚线框内。
+- “代码输入类型”配置项选择“*.zip文件”时，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/hlpJD2Y4QYSc4hmPyEz3XQ/zh-cn_image_0000002805986354.png)即可上传函数部署包，也可直接拖曳zip文件至虚线框内。
   
   
  
@@ -185,15 +185,15 @@ WebIDE
  
 当“代码输入类型”配置项选择“在线编辑”时，创建函数界面中集成了WebIDE功能，支持在线编辑函数代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Qua5ymTASJKD3Qp7nKHExw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/TVDROfIzTf6_B7tktbeMtQ/note_3.0-zh-cn.png) 
  
-如果在函数实例已经运行的情况下进行函数代码或配置更新，AGC后台会滚动更新函数实例，请耐心等待10-20s。
+如果在函数实例已经运行的情况下进行函数代码或配置更新，云函数后台会滚动更新函数实例，请耐心等待10s-20s。
   
 
  
 WebIDE从左至右分两个部分：目录树、代码编辑器和最大化，如下图所示。编辑完成后平台会生成部署包并上传。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/K2t_F4cMSHOgRV85xFWkxA/zh-cn_image_0000002793037926.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/D9z_OLs3T_GAXJjAOxJ7JA/zh-cn_image_0000002834466035.png)
   
 
 
@@ -202,11 +202,11 @@ WebIDE从左至右分两个部分：目录树、代码编辑器和最大化，�
  | 目录树  | 
 目录树支持如下能力：
  
-- 新增文件夹：选中一个文件或文件夹，点击右上角新增文件夹按钮“![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Q6Zvtu_CTlajnPG48gK4fA/zh-cn_image_0000002792877956.png)”。若选中的是文件夹，则新增一个子文件夹。若选中的是文件，则新增一个同级文件夹。
+- 新增文件夹：选中一个文件或文件夹，点击右上角新增文件夹按钮“![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/juqymhZTQk2G9iWmDvYKog/zh-cn_image_0000002806146284.png)”。若选中的是文件夹，则新增一个子文件夹。若选中的是文件，则新增一个同级文件夹。
  
-- 新增文件：选中一个文件或文件夹，点击右上角新增文件按钮“![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/M2zX0vEnRxqv5yGs7oUTtg/zh-cn_image_0000002821837863.png)”。若选中的是文件夹，则新增一个子文件。若选中的是文件，则新增一个同级文件。
+- 新增文件：选中一个文件或文件夹，点击右上角新增文件按钮“![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/FuLPy32yQhGxzLOAVpnIPw/zh-cn_image_0000002834386043.png)”。若选中的是文件夹，则新增一个子文件。若选中的是文件，则新增一个同级文件。
  
-- 删除文件：选中一个文件或文件夹，点击右侧删除按钮“![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/rLAQgbTRQOGJvxltl5jvLA/zh-cn_image_0000002821757865.png)”，删除文件或文件夹。不允许删除根目录。
+- 删除文件：选中一个文件或文件夹，点击右侧删除按钮“![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/59t_-QyuRJaZLNoiwGhrfw/zh-cn_image_0000002805986356.png)”，删除文件或文件夹。不允许删除根目录。
  
 - 重命名：双击文件或文件夹，输入新名称（仅支持字母、数字、下划线和中划线），完毕后按Enter键完成重命名。
   
@@ -227,7 +227,7 @@ WebIDE从左至右分两个部分：目录树、代码编辑器和最大化，�
 - 支持快捷键操作：Ctrl+v, Ctrl+c, Ctrl+z, Ctrl+x, Ctrl+f, Ctrl+/等。
   
  
- | 最大化  | 点击最大化按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Ue_yR_zlRnKOYYMpWF_-8g/zh-cn_image_0000002793037928.png)，可以最大化在线编辑区，再次点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/roUVtJvRSgyNaINp-6eX_A/zh-cn_image_0000002792877958.png)按钮或按ESC键退出最大化。 
+ | 最大化  | 点击最大化按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/USHEa4yCSOawE_Pi5SMfqg/zh-cn_image_0000002834466037.png)，可以最大化在线编辑区，再次点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/WNXFq21lTNSsbk_9v-RCuA/zh-cn_image_0000002806146286.png)按钮或按ESC键退出最大化。 
   
  
  
@@ -243,19 +243,19 @@ WebIDE从左至右分两个部分：目录树、代码编辑器和最大化，�
 - 
 进入“层配置”页面，点击“绑定层”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/wjA9z7lMRqmqTpRsGVN8qg/zh-cn_image_0000002821837865.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Q9-zV4-eTZaiHcHRz25GPQ/zh-cn_image_0000002834386045.png)
   
 
 - 
 在右侧弹出的“绑定层”界面中，下拉框选择“层名称”和“版本”，“层范围”等信息根据层的配置将被自动填充，完成层绑定后点击“确定”。一个函数最多可以绑定5个层。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Q_Nal4oaQjOzHS5JHeRxSg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/-GhNpl4fQROnev2n1GOBEQ/note_3.0-zh-cn.png) 
  
 选择层时，层的兼容运行时需与函数运行环境相符，系统会自动完成过滤。如果无匹配的层，请参考[创建层](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-cloud-function-layer-0000001517762624#section11358162018572)创建相同运行环境的层后再进行绑定。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/l4-JGLIjTAyIuHmxQsQClw/zh-cn_image_0000002821757867.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/rNp9evq9QmSwfvox1GhZRg/zh-cn_image_0000002805986358.png)
    
 
 
@@ -283,7 +283,7 @@ WebIDE从左至右分两个部分：目录树、代码编辑器和最大化，�
 - 
 返回到“层配置”界面，绑定成功的层将展示在层列表中。如果需要解除层与函数的绑定关系，点击“解绑”即可。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/zxOrCENNRjen0XtPvN-RFg/zh-cn_image_0000002793037930.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/pXeuFzJXTxuA3qq-6lEDFQ/zh-cn_image_0000002834466039.png)
   
 
 - 

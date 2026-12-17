@@ -9,9 +9,9 @@
 
 - [（推荐）Service Account方式](#section104621343151212)
 使用Service Account方式，您可以实现服务器与服务器之间接口的鉴权，相比API客户端方式更安全。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/i1lBPT0oSZiEmeC_yLy0MQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Bo5ykPUfTUiwMnzbJm2tgQ/note_3.0-zh-cn.png) 
 
-Service Account即将替代API客户端，新创建凭据请您选择Service Account，并请尽快将您使用的API客户端切换到Service Account。
+Service Account即将替代API客户端，新创建凭证请您选择Service Account，并请尽快将您使用的API客户端切换到Service Account。
  
 
  
@@ -39,17 +39,17 @@ Service Account即将替代API客户端，新创建凭据请您选择Service Acc
 []()[]()
 #### [h2]创建服务账号凭证
 
-服务账号凭证是用于管理使用Service Account鉴权方式访问Connect API的身份凭据，您可以给不同角色创建不同的服务账号凭证，使不同角色可以访问对应权限的Connect API。
+服务账号凭证是用于管理使用Service Account鉴权方式访问Connect API的身份凭证，您可以给不同角色创建不同的服务账号凭证，使不同角色可以访问对应权限的Connect API。
  
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入“开发者管理”页面。
 
 - 左侧导航栏选择“ID、证书和Profile > 凭证”，选择“开发者级凭证”页签，在“服务账号凭证”栏点击“创建”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/l1uCWK_QTCyYM6Guw5TUtw/zh-cn_image_0000002754983919.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/PGzndvJaTGinlP91pYIh-Q/zh-cn_image_0000002820822643.png)
  
 
 - 在“创建服务账号凭证”页面，配置相关信息后，点击“确认”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/hMssfrLsSmGpPsRhUJ7bbg/zh-cn_image_0000002761609317.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7WWAmstYRCiWEj5LdEtIug/zh-cn_image_0000002792062690.png)
   
 
 
@@ -99,7 +99,7 @@ Service Account即将替代API客户端，新创建凭据请您选择Service Acc
  
 
 - 点击“确认”，服务账号创建成功。平台将自动下载对应的“******private.json”格式的凭证文件。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jiDeWf_wR7egZ-B8_l6p0A/zh-cn_image_0000002725267086.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/6TXIm9E8QNGoJCKGpEoCjQ/zh-cn_image_0000002791902720.png)
  
 凭证文件信息如下，请妥善保存。
 ```screen
@@ -117,7 +117,7 @@ Service Account即将替代API客户端，新创建凭据请您选择Service Acc
  
 
 - （可选）每个服务账号凭证最多可以添加10对公私钥，可点击服务账号凭证所在行的“添加”增加新的公私钥。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/xcxXRl9PT8G0knpW85yQ5w/zh-cn_image_0000002780991501.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Vx4g6GikTPyCXVy6Aa5DtA/zh-cn_image_0000002820862649.png)
  
 
  
@@ -125,7 +125,7 @@ Service Account即将替代API客户端，新创建凭据请您选择Service Acc
 []()[]()
 #### [h2]获取鉴权令牌
 
-创建服务账号凭证后，您可以使用凭据文件中返回的key_id和private_key来获取鉴权令牌。
+创建服务账号凭证后，您可以使用凭证文件中返回的key_id和private_key来获取鉴权令牌。
  
 鉴权令牌为JWT（JSON Web Token）格式字符串，JWT数据格式包括Header（头部）、Payload（负载）和Signature（签名），示例：eyJraWQiOiIx******.eyJhdWQiOiJodHR******.QRodgXa2xeXSt4Gp******
  
@@ -152,7 +152,7 @@ Service Account即将替代API客户端，新创建凭据请您选择Service Acc
  | 
 kid
    | 
-填写JSON凭据文件中的key_id字段的值。
+填写JSON凭证文件中的key_id字段的值。
   
  
  | 
@@ -199,7 +199,7 @@ aud
  | 
 iss
    | 
-JSON凭据文件中sub_account字段的值，标识数据生成者。
+JSON凭证文件中sub_account字段的值，标识数据生成者。
   
  
  | 
@@ -320,7 +320,7 @@ Host: connect-api.cloud.huawei.com
 - [访问API](#section105mcpsimp)
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/021MnRzRSea4u5eF2WGaiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/EPk1qMACRhWPGgQ_wA-TRw/note_3.0-zh-cn.png) 
 
 为了帮助您更好地开发，我们提供了[示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-demo-0000002238448026)。您可以参考Demo工程中的示例代码编写您的应用程序。
  
@@ -330,17 +330,17 @@ Host: connect-api.cloud.huawei.com
 []()[]()
 #### [h2]创建API客户端凭证（开发者级）
 
-API客户端凭证是用于管理使用API客户端鉴权方式访问Connect API的身份凭据，您可以给不同角色创建不同的API客户端凭证，使不同角色可以访问对应权限的API。
+API客户端凭证是用于管理使用API客户端鉴权方式访问Connect API的身份凭证，您可以给不同角色创建不同的API客户端凭证，使不同角色可以访问对应权限的API。
  
 
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入“开发者管理”页面。
 
 - 左侧导航栏选择“ID、证书和Profile > 凭证”，选择“开发者级凭证”页签，在“API客户端凭证”栏点击“创建”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/TuznQ5P7QtihuncrIq2viw/zh-cn_image_0000002725421152.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/6XUzIaShRcuGv_s6JYPPYw/zh-cn_image_0000002798842860.png)
  
 
 - 在“创建API客户端凭证”页面，配置相关信息。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/9SJEQnsFRXyvS7gfFBUmPA/zh-cn_image_0000002725441352.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/dRYqIA_rSPayjWrKZOtLaQ/zh-cn_image_0000002827366711.png)
   
 
 
@@ -366,7 +366,7 @@ API客户端凭证是用于管理使用API客户端鉴权方式访问Connect API
  
 
 - API客户端凭证创建成功后，可获取“凭证ID”和“密钥”。后续需要使用凭证ID和密钥获取访问API的Token。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/cbFfKkzESUWS0i-Wzy4akA/zh-cn_image_0000002754881209.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/SI-s-yOgRUmAOWS5wFHCyw/zh-cn_image_0000002791902724.png)
  
 
  

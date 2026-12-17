@@ -53,7 +53,7 @@ sensor.on(sensor.SensorId.ACCELEROMETER, (data: sensor.AccelerometerResponse) =>
 }, { interval: 'game' });
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/PyQ1wPHQQ8KG7zcZq7mfoQ/zh-cn_image_0000002825338313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Ti4TPLjCSnKB967IZfQF1A/zh-cn_image_0000002805988626.png)
   
 
 - 

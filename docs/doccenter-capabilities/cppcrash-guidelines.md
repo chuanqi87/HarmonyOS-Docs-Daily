@@ -7,7 +7,7 @@
      []()[]()     
 #### 简介
      
-进程发生崩溃后，系统首先感知到崩溃，然后抓取崩溃相关的信息，最后生成崩溃日志并上报崩溃事件，为开发者提供详细的维测日志以辅助故障定位。本文分为基本概念、实现原理、约束与限制、日志获取、日志规格五个小节介绍系统提供的CppCrash检测方法。开发者如果想进一步了解如何分析CppCrash问题，请参见[CppCrash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way)。
+进程发生崩溃后，系统首先感知到崩溃，然后抓取崩溃相关的信息，最后生成崩溃日志并上报崩溃事件，为开发者提供详细的维测日志以辅助故障定位。本文分为基本概念、实现原理、约束与限制、日志获取、日志规格、CppCrash聚类、不同采集方式下日志规格差异、常见问题八个小节介绍系统提供的CppCrash检测方法。开发者如果想进一步了解如何分析CppCrash问题，请参见[CppCrash类问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way)。
     
     
      []()[]()     
@@ -279,7 +279,7 @@ SIGSEGV是一种信号，它表示进程试图访问一个不属于它的内存�
       
       
 -        
-上述崩溃信号和35、38、42信号已经被系统注册信号处理函数，建议应用不要对这些信号注册信号处理函数，如果应用注册了可能会造成系统检测能力失效。
+上述崩溃信号以及35、38、42信号已被系统注册使用，应用注册这些信号可能会造成系统检测能力失效，不建议应用注册使用这些信号。
       
       
 -        
@@ -419,7 +419,7 @@ liteprocessdump： render/cpu等低权限进程崩溃时由用户态生成
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/rMgWhDnPSIKRbY8gDWO3dQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/vsM5TGrqTgO1nZPsWSw9dg/note_3.0-zh-cn.png)       
        
 从API version 20开始，故障现场寄存器中新增状态寄存器pstate和esr。
       
@@ -457,7 +457,7 @@ liteprocessdump： render/cpu等低权限进程崩溃时由用户态生成
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ZJTvyyaOQoy9CmT-hwYaOw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/r8-TqfcQSFGJD3k8PH8tLA/note_3.0-zh-cn.png)       
        
 以下崩溃日志示例中"<-"右边的文字不是日志内容，是用来解释日志格式的说明文字。
       
@@ -638,7 +638,7 @@ HiTraceId：HiTraceChain提供的唯一跟踪标识，参考[HiTraceChain介绍]
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/wqvKgoyOSjyN5veA-xBfRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/3QT0_Sy9Se2gpewqcLwPpw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -859,7 +859,7 @@ pstate:0000000060001000 esr:0000000000000000
      
 原理示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/PkWAXZPPRU6ojDH1Bi_1Kg/zh-cn_image_0000002792877516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/oR483e1TRwmU9nWNepGN_Q/zh-cn_image_0000002805985906.png)
      
       
 -        
@@ -901,7 +901,7 @@ processdump跨进程读取异步栈表，根据stackId值查询获取提交线�
      
 以下是一份DevEco Studio归档在FaultLog的进程崩溃日志的核心内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hvof6zuJS66ezLSDQFVsDw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/W-I6pAxpQhC4_F5nHBiJLA/caution_3.0-zh-cn.png)       
        
 异步线程栈跟踪维测功能默认仅在ARM 64位系统中开启。
        
@@ -1064,7 +1064,7 @@ Uid:0
     切换时间      页面URL       页面名
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/hUlJBqESTpSWzSJL6To1OA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/veYsYlQOSxa53cKrUdFrnA/caution_3.0-zh-cn.png)       
        
 仅在通过Navigation跳转到子页面时才会有页面名，页面名在[系统路由表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-cross-package#系统路由表)中定义。
        
@@ -1404,7 +1404,7 @@ onPageShow (sample|sample|1.0.0|src/main/ets/pages/Index.ts:381:36)
      
 从API version 24开始，当应用发生SIGPIPE异常退出时，可开启SIGPIPE信号打印调用栈功能，重启应用后，开发者复现问题场景，可以抓取调用栈信息并输出到HILOG。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/8PkXOmKAQhuGz72G-EyJLQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Muid_WIpQd2QIc4FqTrxBQ/caution_3.0-zh-cn.png)       
        
 此功能只能在[debug版本应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#debug版本应用)开启。
       

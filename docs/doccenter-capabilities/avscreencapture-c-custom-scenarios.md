@@ -64,7 +64,7 @@ OH_AVScreenCapture_SetCaptureStrategy(capture, strategy);
 OH_AVScreenCapture_ReleaseCaptureStrategy(strategy);
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/mj2nJboRSt2AOzgtTmH6Kg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/wMqa25UHQ_27_8wdN8wtGA/note_3.0-zh-cn.png)       
        
 从API版本26.0.1开始，当录屏模式设置为[OH_CaptureMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avscreen-capture-base-h#oh_capturemode).OH_CAPTURE_VIRTUAL_EXTENDED_SCREEN时，无论OH_AVScreenCapture_StrategyForPickerPopUp设置为任何值，都不会弹出Picker。
       
@@ -94,7 +94,7 @@ OH_AVScreenCapture_ReleaseCaptureStrategy(strategy);
      
 使用[OH_AVScreenCapture_SetMicrophoneEnabled](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avscreen-capture-h#oh_avscreencapture_setmicrophoneenabled)，可设置在录屏过程中是否开启麦克风，默认麦克风开关为开启状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/7FNf4Ma-QOaw5RRXbja_KA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/dUmImiQfS2GEI617L1Sd0Q/note_3.0-zh-cn.png)       
        
 使用麦克风录制，需要：
        
@@ -190,13 +190,19 @@ OH_AVScreenCapture_ResizeCanvas(g_avCapture, CANVAS_RESIZE_WIDTH, CANVAS_RESIZE_
     
     
      []()[]()     
-#### 设置内容过滤
+#### 设置录屏内容过滤声音和窗口
      
 选择录屏时要过滤的声音和窗口。
      
-使用[OH_AVScreenCapture_ContentFilter_AddAudioContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avscreen-capture-h#oh_avscreencapture_contentfilter_addaudiocontent)设置可过滤的声音，包含系统音和应用自身声音。
+使用[OH_AVScreenCapture_ContentFilter_AddAudioContent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avscreen-capture-h#oh_avscreencapture_contentfilter_addaudiocontent)设置可过滤的声音，包含系统音和应用自身声音。
      
-使用[OH_AVScreenCapture_ContentFilter_AddWindowContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avscreen-capture-h#oh_avscreencapture_contentfilter_addwindowcontent)设置可过滤的窗口，通过窗口ID来指定。
+使用[OH_AVScreenCapture_ContentFilter_AddWindowContent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avscreen-capture-h#oh_avscreencapture_contentfilter_addwindowcontent)设置可过滤的窗口，通过窗口ID来指定。
+     
+      
+- 过滤本应用窗口：通过[getWindowProperties()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#getwindowproperties9)拿到窗口ID；在组件内也可用this.getUIContext().getWindowId()获取当前窗口ID。
+      
+- 过滤其他应用窗口：通过[getVisibleWindowInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-f#windowgetvisiblewindowinfo18)可以获取其他前台窗口ID。
+     
      
 ```
 OH_AVScreenCapture_ContentFilter *contentFilter = OH_AVScreenCapture_CreateContentFilter();

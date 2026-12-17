@@ -6,7 +6,7 @@
     
 触摸事件由手指、手写笔或鼠标左键在组件上按下、滑动或抬起时触发，可用于获取触摸类型、触点位置、触点变化和历史点等信息，适用于处理点击、滑动、多指触控等交互场景，帮助应用根据用户触摸行为进行响应。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/SH_7vYFTQAOyrZMzglt_lA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4HEZPQ9vTBmFowbsGmLxWw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -483,7 +483,7 @@ struct TouchExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/g1IWWBd1RvaNQ7rwV7oyUA/zh-cn_image_0000002821758575.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IWUI2TmmR0mbX_sGUiPIrg/zh-cn_image_0000002806147000.gif)
     
     
      []()[]()     
@@ -520,4 +520,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/vmOekyxSSTWMPgSvK_YD7g/zh-cn_image_0000002793038638.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/wzEm344DR5qO1Cn7_pFKPA/zh-cn_image_0000002834386761.gif)

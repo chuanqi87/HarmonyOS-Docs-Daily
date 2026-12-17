@@ -23,15 +23,15 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-调用[cert.createX509CertChain](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509certchain11)创建证书链对象。
+调用[cert.createX509CertChain()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509certchain11)创建证书链对象。
       
       
 -        
-调用[cert.createX509Cert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert)创建X.509证书对象。
+调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert)创建X.509证书对象。
       
       
 -        
-调用[cert.createX509CRL](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509crl11)创建X.509证书吊销列表对象。
+调用[cert.createX509CRL()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509crl11)创建X.509证书吊销列表对象。
       
       
 -        
@@ -39,7 +39,7 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-调用[cert.validate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#validate11)，传入证书链校验参数，进行证书链校验。
+调用[x509CertChain.validate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#validate11)，传入证书链校验参数，进行证书链校验。
       
      
      
@@ -47,6 +47,7 @@ import { cert } from '@kit.DeviceCertificateKit';
      
 ```TypeScript
 import { cert } from '@kit.DeviceCertificateKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 // string转Uint8Array。
 function stringToUint8Array(str: string): Uint8Array {
@@ -69,7 +70,9 @@ async function createCertChain(certData: string): Promise<cert.X509CertChain> {
   try {
     x509CertChain = await cert.createX509CertChain(encodingBlob);
   } catch (err) {
-    console.error(`createCertChain failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCertChain failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
   return x509CertChain;
 }
@@ -86,7 +89,9 @@ async function createCert(certData: string): Promise<cert.X509Cert> {
   try {
     x509Cert = await cert.createX509Cert(encodingBlob);
   } catch (err) {
-    console.error(`createCert failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCert failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
   return x509Cert;
 }
@@ -125,7 +130,9 @@ async function doTestLeafCertCrlCheck() {
     await x509CertChain.validate(param);
     console.info(`validate result: success.`);
   } catch (error) {
-    console.error(`x509CertChain validate failed: errCode: ${error.code}, message: ${error.message}`);
+    let e: BusinessError = error as BusinessError;
+    console.error(`x509CertChain validate failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -150,11 +157,11 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-调用[cert.createX509CertChain](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509certchain11)创建证书链对象。
+调用[cert.createX509CertChain()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509certchain11)创建证书链对象。
       
       
 -        
-调用[cert.createX509Cert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert)创建X.509证书对象。
+调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert)创建X.509证书对象。
       
       
 -        
@@ -162,13 +169,13 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-调用[cert.validate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#validate11)，传入证书链校验参数，进行证书链校验。
+调用[x509CertChain.validate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#validate11)，传入证书链校验参数，进行证书链校验。
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/h8DSSV_pQGuHq8G1Bf96iw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Rff9bBxESRu9GFFadNznBw/note_3.0-zh-cn.png)       
        
-本开发指导中提供的示例代码需要在配置网络的前提下执行。
+本开发指导中提供的示例代码需要在配置网络的前提下执行。需要申请ohos.permission.INTERNET权限，配置方式请参见[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)。
       
      
      
@@ -176,6 +183,7 @@ import { cert } from '@kit.DeviceCertificateKit';
      
 ```TypeScript
 import { cert } from '@kit.DeviceCertificateKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 // string转Uint8Array。
 function stringToUint8Array(str: string): Uint8Array {
@@ -198,7 +206,8 @@ async function createCertChain(certData: string): Promise<cert.X509CertChain> {
   try {
     x509CertChain = await cert.createX509CertChain(encodingBlob);
   } catch (err) {
-    console.error(`createCertChain failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCertChain failed: errCode: ${e.code}, message: ${e.message}`);
   }
   return x509CertChain;
 }
@@ -215,7 +224,8 @@ async function createCert(certData: string): Promise<cert.X509Cert> {
   try {
     x509Cert = await cert.createX509Cert(encodingBlob);
   } catch (err) {
-    console.error(`createCert failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCert failed: errCode: ${e.code}, message: ${e.message}`);
   }
   return x509Cert;
 }
@@ -239,7 +249,8 @@ async function doTestCaCheck() {
     await x509CertChain.validate(param);
     console.info(`validate result: success.`);
   } catch (error) {
-    console.error(`x509CertChain validate failed: errCode: ${error.code}, message: ${error.message}`);
+    let e: BusinessError = error as BusinessError;
+    console.error(`x509CertChain validate failed: errCode: ${e.code}, message: ${e.message}`);
   }
 }
 ```
@@ -264,11 +275,11 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-调用[cert.createX509CertChain](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509certchain11-2)创建证书链对象。
+调用[cert.createX509CertChain()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509certchain11-2)创建证书链对象。
       
       
 -        
-调用[cert.createX509Cert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert)创建X.509证书对象。
+调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert)创建X.509证书对象。
       
       
 -        
@@ -276,7 +287,7 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-调用[cert.validate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#validate11)，传入证书链校验参数，进行证书链校验。
+调用[certChain.validate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#validate11)，传入证书链校验参数，进行证书链校验。
       
      
      
@@ -343,7 +354,8 @@ async function validateCRL() {
     await certChain.validate(param);
     console.info('validateCRL result: success.');
   } catch (err) {
-    console.error(`X509CertChain validate failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`X509CertChain validate failed: errCode: ${e.code}, message: ${e.message}`);
   }
 }
 ```

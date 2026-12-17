@@ -23,7 +23,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
      
 建议开发者同步勾选"只看筛选内容"，查阅当前使用的SDK支持的API接口。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/UtGTJpGxSumK0lElwYXNQw/zh-cn_image_0000002821838471.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/xiqRaSdCTsmiXXvim4wlRw/zh-cn_image_0000002834466647.gif)
     
     
      []()[]()     
@@ -41,7 +41,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
      
 建议开发者同步勾选"只看筛选内容"，查阅对应设备支持的API接口。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/GwdfY7aIS8-dV_67A50fTQ/zh-cn_image_0000002821758473.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/H_4xYxy1SqiidkhqUZpzCA/zh-cn_image_0000002806146894.gif)
     
     
      []()[]()     
@@ -51,7 +51,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
      
 标记示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Z3PP0VKVQ0i1iz06wBSDvg/zh-cn_image_0000002793038536.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/MhsBPfLbS0ChZw3uUU-QXw/zh-cn_image_0000002834386655.png)
      
 标记适用范围说明：
      
@@ -105,7 +105,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
      
 HarmonyOS SDK提供的开放能力（接口）需要在导入声明后使用。SDK对同一个Kit下的接口模块进行了封装，开发者在示例代码中可通过导入Kit的方式来使用Kit所包含的接口能力。其中，Kit封装的接口模块可查看SDK目录下Kit子目录中各Kit的定义。
      
-导入Kit的方式请参见[导入-导入HarmonyOS SDK的开放能力](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/introduction-to-arkts#导入)。
+导入Kit的方式请参见[导入-导入HarmonyOS SDK的开放能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/introduction-to-arkts#导入)。
     
     
      []()[]()     

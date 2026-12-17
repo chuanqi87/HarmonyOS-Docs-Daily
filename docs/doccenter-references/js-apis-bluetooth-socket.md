@@ -18,7 +18,7 @@
     
 通过[socket.sppListen](#socketspplisten)创建服务端套接字并监听客户端的连接。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Mn9cUj60S8yjo8GMdI1aoQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/K7h-B90zQ5KiPc-eak8LEg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -122,7 +122,7 @@ getL2capPsm(serverSocket: number): number
      
 获取服务端L2CAP链路类型套接字的协议/服务多路复用器值（Protocol/Service Multiplexer, [PSM](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#psm)），该值用于标识特定的服务数据传输通道。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/qQ7oi69KQJqAcq6gUlX4Dw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/VTCEKlCUR5ew1nicea6VTw/note_3.0-zh-cn.png)       
        
 需要在服务端调用完[socket.sppListen](#socketspplisten)后调用该接口，且传入的链路类型[SppType](#spptype)需是SPP_L2CAP或SPP_L2CAP_BLE。
       
@@ -286,7 +286,7 @@ sppConnect(deviceId: string, options: SppOptions, callback: AsyncCallback<number
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 对端设备地址，例如："11:22:33:44:55:66"。        
         
           | options          | [SppOptions](#sppoptions)          | 是          | 客户端套接字连接配置参数。        
         
@@ -336,7 +336,7 @@ let clientSocket = (code: BusinessError, number: number) => {
 // 以RFCOMM链路类型套接字为例
 let sppOption:socket.SppOptions = {uuid: '00001810-0000-1000-8000-00805F9B34FB', secure: false, type: socket.SppType.SPP_RFCOMM};
 try {
-    socket.sppConnect('XX:XX:XX:XX:XX:XX', sppOption, clientSocket);
+    socket.sppConnect('11:22:33:44:55:66', sppOption, clientSocket);
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
 }

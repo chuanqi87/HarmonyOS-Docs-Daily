@@ -29,7 +29,7 @@ PublicKey凭证描述符数组。
   
  | uint32_t [allowCredentiallNum](#allowcredentiallnum)  | 允许凭证数目，最大为20。 
  
- | [FIDO2_PublicKeyCredentialDescriptor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_descriptor) * [allowCredentials](#allowcredentials)  | 认证凭据的附加参数列表。默认值为[]。 
+ | [FIDO2_PublicKeyCredentialDescriptor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_i_d_o2___public_key_credential_descriptor) * [allowCredentials](#allowcredentials)  | 允许的凭据列表。默认值为[]。 
   
  
  
@@ -59,4 +59,4 @@ FIDO2_PublicKeyCredentialDescriptor* FIDO2_PublicKeyCredentialDescriptorArray::a
  
 描述
  
-认证凭据的附加参数列表。默认值为[]。
+允许的凭据列表。默认值为[]。

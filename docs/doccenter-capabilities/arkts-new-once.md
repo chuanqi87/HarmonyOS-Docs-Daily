@@ -8,7 +8,7 @@
     
 阅读本文档前，请先阅读[@Param](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-param)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Z88CKPKuRFmjVV_-FfvTfQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/0yNSvnINTUuh9ZabKI87mw/note_3.0-zh-cn.png)      
       
 从API version 12开始，在@ComponentV2装饰的自定义组件中支持使用@Once装饰器。
       
@@ -131,7 +131,7 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/gJeTxeCZQnO5aSNWCwx1cg/zh-cn_image_0000002821756237.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/oubhzoonRvGRU0wLF2QkEQ/zh-cn_image_0000002834464397.gif)
     
     
      []()[]()     
@@ -213,4 +213,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/nA8iYrfuSwiCBkZtiXcc1g/zh-cn_image_0000002793036302.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_RVJVqXpRommLkty3AuiEA/zh-cn_image_0000002806144646.gif)

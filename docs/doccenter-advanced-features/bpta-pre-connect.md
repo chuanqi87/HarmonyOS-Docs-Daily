@@ -23,7 +23,7 @@
  
 使用预建链请求与未使用预建链请求时序对比图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/fZmdevULRE6LZRsxDeQR_w/zh-cn_image_0000002594079346.png)                     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/skEl-TFWRs-569JXPooTNA/zh-cn_image_0000002624518875.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/KSBTiK9hTGOZL1rJ5MEbHg/zh-cn_image_0000002806947688.png)                     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/cZ_qiv9FTBmbFNuGVMzcDA/zh-cn_image_0000002806947686.png)
  
  
 []()[]()
@@ -71,7 +71,7 @@ try {
  
 在应用启动时，使用预建链请求与非预建链正常请求对比：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/AP6TOtirQK6BhZE3P5z3Jw/zh-cn_image_0000002594239264.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/hC4Xug8aSRWXLYsYf5ZxZg/zh-cn_image_0000002807107596.png)
  
 
  
@@ -102,7 +102,7 @@ try {
  
 从应用启动到发起请求获取数据内容，使用预建链技术与正常请求对比：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/dNx_zKCaQfq7SxVAGuqW2Q/zh-cn_image_0000002624638731.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/oe1uSVwWTTykANj34whuTw/zh-cn_image_0000002835387347.gif)
  
  
 []()[]()

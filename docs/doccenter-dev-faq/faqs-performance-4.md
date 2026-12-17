@@ -18,7 +18,7 @@
 
 - Vsync信号：垂直同步信号，设备的屏幕通过固定频率发送Vsync信号来控制每一帧绘制操作的时机。
 
-- 在HarmonyOS中，图形系统采用统一渲染模式，遵循典型流水线模式。在渲染流程中，应用侧首先响应消费者的屏幕点击等输入事件，处理完成后提交给Render Service。Render Service协调GPU等资源处理，最终将图像送到屏幕上显示，整个流程应用侧和Render Service侧都可能出现卡顿，导致最终用户观察到丢帧，具体可看[渲染流程](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-overview#section1625893416218)。
+- 在HarmonyOS中，图形系统采用统一渲染模式，遵循典型流水线模式。在渲染流程中，应用侧首先响应消费者的屏幕点击等输入事件，处理完成后提交给Render Service。Render Service协调GPU等资源处理，最终将图像送到屏幕上显示，整个流程应用侧和Render Service侧都可能出现卡顿，导致最终用户观察到丢帧，具体可看[渲染流程](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-overview#渲染流程)。
 
 - Trace：一种用于追踪应用程序在运行时的性能和行为的文件，它是通过调用系统提供的Trace类的方法来记录应用程序的操作。通过Trace文件能够分析应用程序运行时各阶段的耗时情况，查看Trace文件可使用[Smartperf_Host](https://gitcode.com/openharmony/developtools_smartperf_host/tree/master/smartperf_host)。
 页面滑动相关Trace关键字如下：
@@ -139,7 +139,7 @@ H:ViewPU.viewPropertyHasChanged 组件名 状态变量名 N
 
 
 - 使用SmartPerf抓取或打开问题场景Trace文件，通过滑动Trace点H:APP_LIST_FLING确定应用滑动操作区间。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/j8FKBV53RlmCHc58-g61LQ/zh-cn_image_0000002658914265.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/F9HYbVSEShGhlBruO-WHEQ/zh-cn_image_0000002658914265.png)
  
 
 - 确定滑动区域内卡顿点。
@@ -147,7 +147,7 @@ H:ViewPU.viewPropertyHasChanged 组件名 状态变量名 N
  
 查看滑动操作区间内的屏幕刷新率（找到render_service泳道中H:PreferredFrameRate对应的位置），如下图为120Hz，则在滑动区间内应用主线程接收Vsync信号周期（两个Vsync信号的起始点之间的间隔时间）为8.3ms，超出8.3ms的地方为卡顿点，需要分析排查其中耗时部分。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/GDiR8P3oQj-DFDSDFiddHA/zh-cn_image_0000002658794313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/VmdLzNmETu-NASbVMLmEuA/zh-cn_image_0000002658794313.png)
  
 
 - 卡顿点可能存在以下情况：
@@ -155,49 +155,49 @@ H:ViewPU.viewPropertyHasChanged 组件名 状态变量名 N
 - 应用执行耗时操作：
 []()[]()应用在两侧接收Vsync信号处理存在长时间的Running，如下图所示，此处应用在执行耗时操作，会导致卡顿。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/x1rp2NGyRaydL91W5ONMrw/zh-cn_image_0000002628554948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/nKJmE9b5QCGyw6bTBNeL4w/zh-cn_image_0000002628554948.png)
  
 
 - 应用执行耗时的ArkTS业务逻辑：
 []()[]()如下图所示，应用在接收Vsync信号处理时耗时20.1ms，远远超出了8.3ms，耗时主要在H:ExecuteJS，运行ArkTS业务逻辑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/d9CXACs8QZOZRN5bdBrbMg/zh-cn_image_0000002628395048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/kw8duuhFSHGkhgBpIiekoA/zh-cn_image_0000002628395048.png)
  
 
 - 应用组件复杂，测量、布局耗时：
 []()[]()如下图所示，应用在接收Vsync信号处理时耗时10ms，超出了预期时间8.3ms，耗时主要集中在组件ListItem测量部分。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/yPt4p-N0R-CweV1oV6-10g/zh-cn_image_0000002658914267.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/dhKJqx4KTiWQH_mjQkU5Dg/zh-cn_image_0000002658914267.png)
  
 使用ArkUI Inspector工具查看该组件的层级，可看到该组件层级达到了10+，组件层级较多。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/WkHu18qQTYi7jEu2TSPqDQ/zh-cn_image_0000002658794315.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/8JsxG0eSR-eeGCZW5lNxTA/zh-cn_image_0000002658794315.png)
  
 
 - 应用以独立的帧率绘制更新UI页面：
 []()[]()如下图所示，应用在接收Vsync信号处理时耗时14.3ms，超出了预期时间8.3ms，耗时主要集中在H:DispatchDisplaySync，推测应用进行了降帧率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/klRcWwG4RLuVHS0mc0B20Q/zh-cn_image_0000002628554950.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7H-BPQn7QECOfH5Gdfo_ww/zh-cn_image_0000002628554950.png)
  
 可以使用DevEco Profiler [Frame分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-frame)工具抓取该过程Trace信息，查看DispatchDisplaySync部分应用的调用栈，如下图可看到耗时集中在应用so文件的帧回调函数，应用有[请求自绘制内容绘制频率](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/displaysync-xcomponent)，该频率较低导致滑动卡顿问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/04XZxW9HR2yF9Idae0GeDQ/zh-cn_image_0000002628395050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/4DriSIfhRHOtSh6VSoryYQ/zh-cn_image_0000002628395050.png)
  
 
 - 滑动期间binder调用过多：
 []()[]()如下图所示，应用接收Vsync信号的周期超过90ms，远大于预期的11.11ms，耗时主要集中在大量binder调用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/gW9mHp6AS1Sq_muwAgPvGA/zh-cn_image_0000002658914269.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/p6_xSiF2SlCioxruX5KjMA/zh-cn_image_0000002658914269.png)
  
 
 - 状态变量变化，组件更新耗时多：
 []()[]()如下图所示，应用在接收Vsync信号处理时耗时10.1ms，超出了预期时间8.3ms，耗时主要集中在H:FlushDirtyNodeUpdate，状态变量变化，组件更新耗时多。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/-KbW_-cWQrmTUxIST0f40A/zh-cn_image_0000002658794317.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/0Ojx_-r5Qe2vpz4IMa4W5Q/zh-cn_image_0000002658794317.png)
  
 查看滑动过程中Trace信息，发现有大量状态变量更新、节点刷新，同时在日志中可以看到有大量State variable 'xxx' has changed during render日志打印，这是由于组件渲染绘制时有更新状态变量，一直触发节点刷新，导致滑动卡顿丢帧问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/QOzTwCiEQvKAIJsNlymPZg/zh-cn_image_0000002628554952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Dg7bYsBDQpKyUvk8QryXqA/zh-cn_image_0000002628554952.png)
  
 ```txt
 11889-11889  C03947/com.exam...AceStateMgmt com.examp...lication  E     [(100000:100000:scope)] FIX THIS APPLICATION ERROR:  @Component 'XXXXXX'[11248]: State variable 'XXXXXX' has changed during render! It's illegal to change @Component state while build (initial render or re-render) is on-going. Application error!
@@ -214,7 +214,7 @@ H:ViewPU.viewPropertyHasChanged 组件名 状态变量名 N
 - List组件多次测量布局：
 []()[]()如下图所示，在滑动过程List组件有多次进行测量布局，测量布局耗时较多导致滑动卡顿。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/V4aLzgJjRXOCWPYnn1E5cg/zh-cn_image_0000002628395052.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qEftY5KURC2c9bTOSOQ15g/zh-cn_image_0000002628395052.png)
  
 
  
@@ -247,7 +247,7 @@ ArkUI页面滑动卡顿的原因有：
 #### 修改建议
 
 
-- 优化处理逻辑，减少不必要的流程，或者[使用多线程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#section32971936174416)将该耗时操作迁移到子线程中。
+- 优化处理逻辑，减少不必要的流程，或者[使用多线程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#使用多线程能力)将该耗时操作迁移到子线程中。
 
 - 在接收Vsync信号处理时减少其中耗时逻辑或移到其他流程中处理。
 

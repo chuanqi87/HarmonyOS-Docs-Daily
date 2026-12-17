@@ -61,7 +61,7 @@ Scroll大量子组件场景优化：Scroll组件作为通用滚动容器，本�
         
           | 布局模式          | 垂直网格布局          | 垂直瀑布流布局          | 垂直线性布局        
         
-          | 示例图          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/1Zu2aJzWS568iYD5qhSmcg/zh-cn_image_0000002793036578.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/4MA4iqL6SCiVz7bsCBVaSA/zh-cn_image_0000002792876610.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/bRhNAmVdQrSTnC_D6aj6IQ/zh-cn_image_0000002821836515.png)        
+          | 示例图          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/NPPneX-TSOyOGfMzExvjSw/zh-cn_image_0000002806144924.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/lHeVuO0sQUemEIIhbCwsHA/zh-cn_image_0000002834384681.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/-IZRfueTS_mQF_TVdpUWeA/zh-cn_image_0000002805984988.png)        
              
      
     
@@ -140,7 +140,7 @@ columnsTemplate属性值是一个由多个空格和'数字+fr'间隔拼接的字
      
 图1 列数占比示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/BnezJVHWROq9GNoRzkYJww/zh-cn_image_0000002821756517.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/5gAx8HM5RnSn1l_-_kR74g/zh-cn_image_0000002834464675.png)
      
 如上图所示，构建的是一个三行三列的网格布局，其在水平方向上分为四等份，第一列占一份，第二列占两份，第三列占一份。只要将columnsTemplate设置为'1fr 2fr 1fr'，即可实现上述网格布局。
      
@@ -180,7 +180,7 @@ columnsTemplate还支持通过repeat关键字自动计算列数，格式为'repe
      
 图2 网格的行列间距示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/hC5oZ9bLQkiiX3oBK-yIlw/zh-cn_image_0000002821756503.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PJ_0KhPVRUGL_CXajgJz0Q/zh-cn_image_0000002834464661.png)
      
 LazyVGridLayout组件提供了[rowsGap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-lazyvgridlayout#rowsgap)和[columnsGap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-lazyvgridlayout#columnsgap)属性分别设置行间距和列间距。默认值均为LengthMetrics.vp(0)，设置为小于0的值时按默认值显示。
      
@@ -621,7 +621,7 @@ export struct ListNestedLazyLayout {
      
 图3 List嵌套懒加载布局容器效果示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/CU5JwoAIT96R-O9yZ7BW2Q/zh-cn_image_0000002821836479.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/1J4OGYrUSmGwAxlquQfryg/zh-cn_image_0000002805984952.gif)
      
       
 - 通过LazyColumnLayout嵌套组合多种懒加载布局容器
@@ -853,7 +853,7 @@ export struct LazyColumnLayoutNestedLazyLayout {
      
 图4 LazyColumnLayout嵌套懒加载布局容器效果示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/2X3ZAyhpRm-anCUf2188fA/zh-cn_image_0000002793036580.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/FLKVHda1Q8ecAOoqZos-oQ/zh-cn_image_0000002806144926.gif)
     
     
      []()[]()     
@@ -963,7 +963,7 @@ build() {
                
           | StickyStyle.Header          | StickyStyle.Footer          | StickyStyle.BOTH        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/GwK2CRBgRQO8Ak_fy28Jag/zh-cn_image_0000002792876612.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/YnJESqjwSu-cFJveb-xRIQ/zh-cn_image_0000002821836517.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/UTBjHq4ES3Su1xYEeXDT2Q/zh-cn_image_0000002821756519.gif)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/pfO4MGmNR9etOg7R_dF6JQ/zh-cn_image_0000002834384683.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/e1ZVx0FDQDy7S-I8KCgPQg/zh-cn_image_0000002805984990.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/nnBjfUqDRXKENu45nMsy5Q/zh-cn_image_0000002834464677.gif)        
              
      
      
@@ -1178,4 +1178,4 @@ export struct LazyLayoutGroup {
      
 图6 分组展示与粘性标题效果示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/DWCUXgexSUeHhcnoTpnP9A/zh-cn_image_0000002793036582.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/iaKqv2v6Q6WKYIHdM8XT5Q/zh-cn_image_0000002806144928.gif)

@@ -8,7 +8,7 @@ Q：应用上架应用市场后，有新的版本更新时，如何实现老版�
  
 A：业务流程：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/29BN4VOQR02VPMkgkq0GYw/zh-cn_image_0000002792076741.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MZth-GJEQdyPRYZduTrJHg/zh-cn_image_0000002792076741.png)
  
 
 - 应用调用检查更新接口。
@@ -32,7 +32,7 @@ A：业务流程：
  
 
 - 调用checkAppUpdate[检测应用新版本](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-update#检测应用新版本)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/gQAfGF9lQr6wVbZNvPNJnw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/JpZGrOypTASYJ5UgAJTJxw/note_3.0-zh-cn.png) 
 
 本地安装版本须低于应用市场在架版本才能检查到更新。
  
@@ -44,7 +44,7 @@ A：业务流程：
  
 
 - 调用showUpdateDialog[显示升级对话框](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-update#显示升级对话框)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/cYOWeA42Q7-TgELcpuj14A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/GSg1YudFSduT_SVa9tb4hA/note_3.0-zh-cn.png) 
 
 调用showUpdateDialog需要在执行checkAppUpdate后进行，不能单独执行showUpdateDialog，否则即使应用市场有新版本也无法显示升级框。
  
@@ -160,7 +160,7 @@ A：当穿戴设备系统版本较低（如5.1.0）无法使用checkAppUpdate等
 - 用户点击"立即更新"后，通过startAbility搭配Want跳转应用市场详情页，拉起方式参考[拉起应用市场并跳转应用详情](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-appgallery-31)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/uxuaSyX0Q-62DtRVaIzKug/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/CbuToY_9TO6Im_h7VfWP-A/note_3.0-zh-cn.png) 
 
 loadProduct接口不支持穿戴设备。
  
@@ -175,16 +175,16 @@ A：实现应用升级自定义弹窗，可保持应用内弹窗样式的统一�
 操作步骤：
  
 
-- 调用[updateManager.checkAppUpdate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-updatemanager#section10984155711373)接口，检查到有更新。
+- 调用[updateManager.checkAppUpdate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-updatemanager#updatemanagercheckappupdate)接口，检查到有更新。
 
 - 调用自定义的UI更新弹框[CustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box)。
 
-- 用户点击自定义弹框里的“立即更新”按钮，调用[productViewManager.loadProduct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-productviewmanager#section144826162913)接口展示应用详情页，用户在应用详情页里更新应用。
+- 用户点击自定义弹框里的“立即更新”按钮，调用[productViewManager.loadProduct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-productviewmanager#productviewmanagerloadproduct)接口展示应用详情页，用户在应用详情页里更新应用。
 
 - 开发者结合自己的业务来监控“以后再说”或“立即更新”按钮，代码中是通过[hilog](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hilog)输出日志体现。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/YXTsDXGuR6Wv8vmJgkbIwg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/LQfhZPdFR_az1UdqUGHfHw/note_3.0-zh-cn.png) 
 
 采用这种自定义弹框，需要自己维护新版本的版本号、大小、更新详情描述信息。
  

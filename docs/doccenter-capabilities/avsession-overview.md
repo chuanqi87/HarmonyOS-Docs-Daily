@@ -85,7 +85,7 @@ AVSession Kit（Audio & Video Session Kit，音视频播控服务）是系统提
      
 媒体会话分为本地和分布式两种场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Rmzwbh77Rg6rLYYs0HlVZQ/zh-cn_image_0000002793037574.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/9qIZtJIbTZy6mUYTYqY8vg/zh-cn_image_0000002834385685.png)
      
       
 -        

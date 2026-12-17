@@ -6,7 +6,7 @@
 
 空白填充组件，在容器主轴方向上，空白填充组件具有自动填充容器空余部分的能力。仅当父组件为[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)/[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)/[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)时生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/SjoFzhB2QFK-wgXjxj3WXA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/_kJ335rXS7yzuEVyHXGVHQ/note_3.0-zh-cn.png) 
  
  该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -132,11 +132,11 @@ struct BlankExample {
  
 竖屏状态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/2n-ogfvsREWPtSjJBQl0GA/zh-cn_image_0000002792879204.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yIbcmkTOR8ONlBPS6QbS4w/zh-cn_image_0000002805987590.gif)
  
 横屏状态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/C-2xSP1KR-CooH5pZSrDKw/zh-cn_image_0000002821839107.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Qao1DvZ_QKCPAm4OYna_Tw/zh-cn_image_0000002834467279.gif)
  
   
 []()[]()
@@ -172,4 +172,4 @@ struct BlankExample {
  
 Blank父组件未设置宽度时，子组件间无空白填充，使用min参数设置填充尺寸
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/t1Dc58GtSvmLLyB_e_zswg/zh-cn_image_0000002821759109.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/g_PWSWkJQPGsWZm6bvG85Q/zh-cn_image_0000002806147524.png)

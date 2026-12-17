@@ -6,7 +6,7 @@
     
 ArkWeb的网络协议栈错误列表，错误码直接映射Chromium错误码[net_error_list.h](https://chromium.googlesource.com/chromium/src.git/+/refs/heads/main/net/base/net_error_list.h)，可在网络请求异常时基于标准化错误码快速定位问题、统一错误处理，提升排查效率。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/IxJsRtz8Q2qvrt4hhOTLSQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/NHHmp0lATYOjEtB_fcRRTg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -233,7 +233,7 @@ ArkWeb的网络协议栈错误列表
         
           | ERR_INVALID_ECH_CONFIG_LIST          | -182          | 无法解析通过DNS获取的ECHConfigList。        
         
-          | ERR_ECH_NOT_NEGOTIATED          | -183          | ECH已启用，但服务器无法解密加密的ClientHello。        
+          | ERR_ECH_NOT_NEGOTIATED          | -183          | ECH（Encrypted Client Hello，加密客户端Hello）已启用，但服务器无法解密加密的ClientHello。        
         
           | ERR_ECH_FALLBACK_CERTIFICATE_INVALID          | -184          | ECH已启用，服务器无法解密加密的ClientHello，并且没有提供对公用名称有效的证书。        
         
@@ -245,11 +245,11 @@ ArkWeb的网络协议栈错误列表
         
           | ERR_CERT_CONTAINS_ERRORS          | -203          | 证书中包含错误。        
         
-          | ERR_CERT_NO_REVOCATION_MECHANISM          | -204          | 证书无撤销机制，实际上，此证书不能被吊销。        
+          | ERR_CERT_NO_REVOCATION_MECHANISM          | -204          | 证书无吊销机制，实际上，此证书不能被吊销。        
         
           | ERR_CERT_UNABLE_TO_CHECK_REVOCATION          | -205          | 此网站的安全证书的吊销信息不可用。这可能意味着：1.一个攻击者破坏了证书中的私钥，并阻止了本端发现证书已被吊销的尝试。2.证书未被吊销，但吊销服务器正忙或不可用。        
         
-          | ERR_CERT_REVOKED          | -206          | 证书已撤销。本端有能力忽略这个错误，但这可能不是本端应该做的事情。        
+          | ERR_CERT_REVOKED          | -206          | 证书已吊销。本端有能力忽略这个错误，但这可能不是本端应该做的事情。        
         
           | ERR_CERT_INVALID          | -207          | 证书无效。        
         
@@ -287,7 +287,7 @@ ArkWeb的网络协议栈错误列表
         
           | ERR_UNSAFE_PORT          | -312          | 不安全的端口。        
         
-          | ERR_INVALID_RESPONSE          | -320          | 非法返回。        
+          | ERR_INVALID_RESPONSE          | -320          | 非法响应。        
         
           | ERR_INVALID_CHUNKED_ENCODING          | -321          | 分块传输编码错误。        
         
@@ -295,7 +295,7 @@ ArkWeb的网络协议栈错误列表
         
           | ERR_UNEXPECTED_PROXY_AUTH          | -323          | 意外的代理身份验证。        
         
-          | ERR_EMPTY_RESPONSE          | -324          | 空返回错误。        
+          | ERR_EMPTY_RESPONSE          | -324          | 空响应错误。        
         
           | ERR_RESPONSE_HEADERS_TOO_BIG          | -325          | HTTP响应标头过大。        
         

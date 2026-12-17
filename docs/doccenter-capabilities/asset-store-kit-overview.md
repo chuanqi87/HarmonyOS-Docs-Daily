@@ -18,7 +18,7 @@ Asset Store Kit（关键资产存储服务，简称ASSET）用于提供用户短
     
 ASSET数据存储结构如下图所示：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/H7mDg2_rSO-k8USbDcg7FA/zh-cn_image_0000002821757267.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yfVBEkk4T_ekv1ZC71Bgng/zh-cn_image_0000002834465421.png)
     
      []()[]()     
 #### 基本概念
@@ -164,7 +164,7 @@ ASSET不支持沙箱应用、应用分身存储或访问群组数据。
 关键资产有且仅有以下删除时机：
      
       
-- 业务主动调用remove删除关键资产时，删除符合条件的数据。详见[删除关键资产(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-js-remove)/[删除关键资产(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-native-remove)开发指导。
+- 业务主动调用[remove()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetremove)删除关键资产时，删除符合条件的数据。详见[删除关键资产(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-js-remove)/[删除关键资产(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-native-remove)开发指导。
       
 - 应用卸载时，关键资产存储服务会清除对应的数据。[IS_PERSISTENT](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#tag)属性设置为true的数据将保留。       
         

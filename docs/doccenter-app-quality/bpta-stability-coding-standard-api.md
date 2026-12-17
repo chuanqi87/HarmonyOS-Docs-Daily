@@ -3,18 +3,17 @@
 []()[]()  
 # 易错API的使用规范
  
-
+ 
 []()[]()
 #### 视效API
 
- 
-静态图片，建议使用[@ohos.effectKit (图像效果)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit)异步模糊；[AdaptiveColor枚举说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-foreground-blur-style#adaptivecolor枚举说明)
+静态图片，建议使用[@ohos.effectKit (图像效果)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit)异步模糊；[AdaptiveColor枚举说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-foreground-blur-style#adaptivecolor枚举说明)。
  
 【问题描述】
  
 内外部多个应用在使用取色模糊时，AdaptiveColor参数选择了AVERAGE方式，导致出现帧率不达标问题。此参数已经标注在非DEFAULT方式下会产生耗时。典型trace如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/63sY2vChTweUIy_K-Y4ecQ/zh-cn_image_0000002194009804.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/L7QchEb8RGyekOmYcXVMpg/zh-cn_image_0000002835942947.png)
  
 【使用错误影响】
  
@@ -30,15 +29,15 @@
  
 EffectKit的[ColorPicker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#colorpicker)：取色类，用于从一张图像数据中获取它的主要颜色。
  
+  
 []()[]()
 #### 媒体平台API
 
- 
+  
 []()[]()
 #### [h2]播控
 
- 
-1、回调泄漏问题
+1、回调泄漏问题。
  
 【问题描述】
  
@@ -46,11 +45,11 @@ EffectKit的[ColorPicker](https://developer.huawei.com/consumer/cn/doc/doccenter
  
 【使用错误影响】
  
-应用程序无响应
+应用程序无响应。
  
 【使用建议】
  
-如需删除回调，请先定义回调方法，然后传参
+如需删除回调，请先定义回调方法，然后传参。
  
 【文档链接】
  
@@ -79,17 +78,15 @@ sessionController.on('playbackStateChange', 'all', this.playStateCallback);
 sessionController.off('playbackStateChange', this.playStateCallback);
 ```
  
-
- 
-2、打印日志过多问题
+2、打印日志过多问题。
  
 【问题描述】
  
-日志打印量超过60MB
+日志打印量超过60MB。
  
 【使用建议】
  
-减少频繁调用setAVPlaybackState和SetAVMetadata的场景
+减少频繁调用setAVPlaybackState()和SetAVMetadata()的场景。
  
 【文档链接】
  
@@ -97,9 +94,7 @@ sessionController.off('playbackStateChange', this.playStateCallback);
  
 媒体会话管理[setAVMetadata()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#setavmetadata10)
  
-
- 
-3、投播时正确播放资源
+3、投播时正确播放资源。
  
 【问题描述】
  
@@ -107,7 +102,7 @@ sessionController.off('playbackStateChange', this.playStateCallback);
  
 【使用错误影响】
  
-无法播放投屏内容
+无法播放投屏内容。
  
 【使用建议】
  
@@ -137,7 +132,7 @@ this.castController?.prepare(playItem, () => {
 });
 ```
  
-4、正确设置播放状态和进度
+4、正确设置播放状态和进度。
  
 【问题描述】
  
@@ -180,11 +175,11 @@ this.session?.on('pause', async () => {
 });
 ```
  
+  
 []()[]()
 #### [h2]相机
 
- 
-1、回调on('xxx')接口中，禁止添加（调用on）或者移除（调用off）回调操作
+1、回调on('xxx')接口中，禁止添加（调用on）或者移除（调用off）回调操作。
  
 【问题描述】
  
@@ -192,7 +187,7 @@ this.session?.on('pause', async () => {
  
 【使用错误影响】
  
-应用发生卡死
+应用发生卡死。
  
 【使用建议】
  
@@ -217,8 +212,6 @@ function callback() {
 cameraManager.on('cameraStatus', callback);
 ```
  
-
- 
 2、CameraSession中，addInput()接口的入参必须是一个已经调用了open的CameraInput。
  
 【问题描述】
@@ -227,7 +220,7 @@ cameraManager.on('cameraStatus', callback);
  
 【使用错误影响】
  
-应用在调用接口时发生错误
+应用在调用接口时发生错误。
  
 【使用建议】
  
@@ -235,7 +228,7 @@ CameraInput打开成功后，添加到CameraSession中。
  
 【文档链接】
  
-相机管理[createCameraInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createcamerainput)
+相机管理[createCameraInput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createcamerainput)
  
 相机管理[Interface (Session)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-session)
  
@@ -258,8 +251,6 @@ session.beginConfig();
 session.addInput(cameraInput);
 ```
  
-
- 
 3、CameraSession中，addOutput()前需要先addInput()。
  
 【问题描述】
@@ -268,7 +259,7 @@ session.addInput(cameraInput);
  
 【使用错误影响】
  
-应用在调用接口时发生错误
+应用在调用接口时发生错误。
  
 【使用建议】
  
@@ -276,11 +267,11 @@ Session添加Input后，再添加Output。
  
 【文档链接】
  
-相机管理[createCameraInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createcamerainput)
+相机管理[createCameraInput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createcamerainput)
  
 Output包括PreviewOutput、PhotoOutput、VideoOutput、MetadataOutput。
  
-相机管理[createPreviewOutput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createpreviewoutput)
+相机管理[createPreviewOutput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createpreviewoutput)
  
 相机管理[Interface (Session)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-session)
  
@@ -308,8 +299,6 @@ session.addInput(cameraInput);
 session.addOutput(previewOutput);
 ```
  
-
- 
 4、Session增减Input和Output的接口调用流程必须在beginConfig()和commitConfig()接口调用之间。
  
 【问题描述】
@@ -318,25 +307,25 @@ session.addOutput(previewOutput);
  
 【使用错误影响】
  
-应用调用接口时出现错误
+应用调用接口时出现错误。
  
 【使用建议】
  
-Session调用beginConfig()接口之后再添加Input和Output，最后记得调用commitConfig()。
+Session调用beginConfig接口之后再添加Input和Output，最后记得调用commitConfig()。
  
 【文档链接】
  
-相机管理[createCameraInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createcamerainput)
+相机管理[createCameraInput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createcamerainput)
  
-Output包括PreviewOutput、PhotoOutput、VideoOutput 和 MetadataOutput。
+Output包括PreviewOutput、PhotoOutput、VideoOutput和MetadataOutput。
  
-相机管理[createPreviewOutput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createpreviewoutput)
+相机管理[createPreviewOutput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createpreviewoutput)
  
 相机管理[Interface (Session)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-session)
  
-相机管理[beginConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-session#beginconfig11)
+相机管理[beginConfig()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-session#beginconfig11)
  
-相机管理[commitConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-session#commitconfig11)
+相机管理[commitConfig()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-session#commitconfig11)
  
 【典型案例】
  
@@ -346,7 +335,7 @@ Output包括PreviewOutput、PhotoOutput、VideoOutput 和 MetadataOutput。
 previewOutput = cameraManager.createPreviewOutput(profile, surfaceId);
 cameraInput = cameraManager.createCameraInput(camera);
 await cameraInput.open();
-session.addInput(cameraInput); 
+session.addInput(cameraInput);
 session.beginConfig();
 session.addOutput(previewOutput);
 ```
@@ -362,8 +351,6 @@ session.addInput(cameraInput);
 session.addOutput(previewOutput);
 session.commitConfig();
 ```
- 
-
  
 5、Session的release()，Input的close()等返回Promise的操作如果在异步函数内调用，请确保调用了await保证时序正常。
  
@@ -403,15 +390,15 @@ async function onBackground(): Promise<void> {
 }
 ```
  
+  
 []()[]()
 #### [h2]音频
 
- 
 1、多次调用裸指针的Release()会触发UAF（use after free）。
  
 【问题描述】
  
-应用在使用OHAudioRenderer或OHAudioCapturer等OHAudio相关接口时，需要传递相关对象的裸指针给音频。调用对象的Release()方法后，框架会删除对象。此时，如果应用再次传递裸指针调用方法，音频接收到的指针只能进行判空，无法判断指针的有效性，导致UAF问题。
+应用在使用OHAudioRenderer()或OHAudioCapturer()等OHAudio相关接口时，需要传递相关对象的裸指针给音频。调用对象的Release()方法后，框架会删除对象。此时，如果应用再次传递裸指针调用方法，音频接收到的指针只能进行判空，无法判断指针的有效性，导致UAF问题。
  
 【使用错误影响】
  
@@ -423,11 +410,9 @@ async function onBackground(): Promise<void> {
  
 【文档链接】
  
-[使用OHAudio开发音频录制功能(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-recording)
+[推荐使用OHAudio开发音频录制功能(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-recording)
  
-[使用OHAudio开发音频播放功能(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-playback)
- 
-
+[推荐使用OHAudio开发音频播放功能(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-playback)
  
 2、使用OHAudio的应用仅注册部分回调，可能导致野指针崩溃。
  
@@ -445,17 +430,15 @@ async function onBackground(): Promise<void> {
  
 【文档链接】
  
-[使用OHAudio开发音频录制功能(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-recording)
+[推荐使用OHAudio开发音频录制功能(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-recording)
  
-[使用OHAudio开发音频播放功能(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-playback)
+[推荐使用OHAudio开发音频播放功能(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-playback)
  
-
- 
-3、OnWriteData回调排查
+3、OnWriteData回调排查。
  
 【问题描述】
  
-开发者使用OHAudio的接口时，使用了OH_AudioStreamBuilder_SetRendererCallback设置了OH_AudioRenderer_OnWriteData()作为写数据的回调函数。然而，由于网络或解码性能问题，应用在系统请求音频数据时，无法提供完整的数据块，而只能写入部分数据。例如，当系统请求10ms的数据时，应用只提供了6ms的数据。系统在拿到这段数据后，仍然按照10ms的数据播放，导致未写入的4ms数据不可控，表现为播放卡顿和杂音。
+开发者使用OHAudio的接口时，使用了OH_AudioStreamBuilder_SetRendererCallback()设置了OH_AudioRenderer_OnWriteData()作为写数据的回调函数。然而，由于网络或解码性能问题，应用在系统请求音频数据时，无法提供完整的数据块，而只能写入部分数据。例如，当系统请求10ms的数据时，应用只提供了6ms的数据。系统在拿到这段数据后，仍然按照10ms的数据播放，导致未写入的4ms数据不可控，表现为播放卡顿和杂音。
  
 【使用错误影响】
  
@@ -464,60 +447,84 @@ async function onBackground(): Promise<void> {
 【使用建议】
  
 
-- 应用确认调用的接口类型及设置的回调函数。
+- 
+应用确认调用的接口类型及设置的回调函数。
+  
 
-- 当前系统有两种设置回调的接口，分别设置两种回调函数：
+- 
+当前系统有两种设置回调的接口，分别设置两种回调函数：
+  
 
-- 通过OH_AudioStreamBuilder_SetRendererCallback设置OH_AudioRenderer_OnWriteData（不支持返回值）
+- 通过OH_AudioStreamBuilder_SetRendererCallback()设置OH_AudioRenderer_OnWriteData()（不支持返回值）。
 
-- 通过OH_AudioStreamBuilder_SetRendererWriteDataCallback设置OH_AudioRenderer_OnWriteDataCallback（支持返回值）
+- 通过OH_AudioStreamBuilder_SetRendererWriteDataCallback()设置OH_AudioRenderer_OnWriteDataCallback()（支持返回值）。
 
- 
+  
 
-- 应用需明确每次回调时，Buffer是否已写满。
+- 
+应用需明确每次回调时，Buffer是否已写满。
+  
 
-- 可通过比较应用自身写入的数据长度是否与回调函数的参数length或者是audioDataSize相等
+- 
+可通过比较应用自身写入的数据长度是否与回调函数的参数length或者是audioDataSize相等。
+  
 
  
 【注意事项】
  
 
-- 应用需保证连续发送音频数据，避免数据断续导致听感卡顿。
+- 
+应用需保证连续发送音频数据，避免数据断续导致听感卡顿。
+  
 
-- 应用需明确自身写入的数据长度能否填满系统回调的Buffer。如果无法填满，对于无返回值的回调函数，推荐应用暂时停止写入数据（不暂停音频流），阻塞回调函数（AudioRender其他操作前要解阻塞）或将Buffer置空，等待数据充足时再继续写入数据。需注意，如果Buffer置空，也会被统计到已写入的数据。如果使用支持返回值的回调函数，可返回INVALID，系统会暂不处理该段音频数据，再次向应用请求数据，等返回VALID后，系统继续播放。
+- 
+应用需明确自身写入的数据长度能否填满系统回调的Buffer。如果无法填满，对于无返回值的回调函数，推荐应用暂时停止写入数据（不暂停音频流），阻塞回调函数（AudioRender其他操作前要解阻塞）或将Buffer置空，等待数据充足时再继续写入数据。需注意，如果Buffer置空，也会被统计到已写入的数据。如果使用支持返回值的回调函数，可返回INVALID，系统会暂不处理该段音频数据，再次向应用请求数据，等返回VALID后，系统继续播放。
+  
 
-- 应用避免在回调函数外访问回调Buffer，确保其数据不被异步修改。
+- 
+应用避免在回调函数外访问回调Buffer，确保其数据不被异步修改。
+  
 
-- 应用需注意，不支持返回值的回调函数与支持返回值的回调函数的注册是相互覆盖的。如果需要使用支持返回值的回调函数，可将OH_AudioStreamBuilder_SetRendererWriteDataCallback()接口的调用放在OH_AudioStreamBuilder_SetRendererCallback()接口后面。
+- 
+应用需注意，不支持返回值的回调函数与支持返回值的回调函数的注册是相互覆盖的。如果需要使用支持返回值的回调函数，可将OH_AudioStreamBuilder_SetRendererWriteDataCallback()接口的调用放在OH_AudioStreamBuilder_SetRendererCallback()接口后面。
+  
 
-- 推荐使用OH_AudioStreamBuilder_SetRendererWriteDataCallback()设置支持返回值的回调函数，处理异常帧或数据不足。
+- 
+推荐使用OH_AudioStreamBuilder_SetRendererWriteDataCallback()设置支持返回值的回调函数，处理异常帧或数据不足。
+  
 
  
 【文档链接】
  
-[使用OHAudio开发音频播放功能(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-playback)
+[推荐使用OHAudio开发音频播放功能(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-playback)
  
-
- 
-4、防止Offload流卡顿的自排查步骤
+4、防止Offload流卡顿的自排查步骤。
  
 【问题描述】
  
-offload功能说明
+offload功能说明。
  
 
-- 应用在播放流类型为MUSIC或AUDIOBOOK时，熄屏后会进入低功耗模式，调度间隔为7秒。
+- 
+应用在播放流类型为MUSIC或AUDIOBOOK时，熄屏后会进入低功耗模式，调度间隔为7秒。
+  
 
-- 休眠结束唤醒后，应用需在200毫秒内提供至少1帧数据。
+- 
+休眠结束唤醒后，应用需在200毫秒内提供至少1帧数据。
+  
 
-- offload通路会请求应用数据，应用需保证数据充足。
+- 
+offload通路会请求应用数据，应用需保证数据充足。
+  
 
-- 应用数据写入后不立即播放，播放进度需通过框架接口获取。
+- 
+应用数据写入后不立即播放，播放进度需通过框架接口获取。
+  
 
  
 【使用建议】
  
-典型案例（应用自查）
+典型案例（应用自查）。
  
 Q1.【息屏异常停流】当CPU休眠时，APP检测到解码阻塞或长时间未收到系统请求，会执行停流操作。
  
@@ -532,19 +539,23 @@ Q3.【息屏卡顿杂音】APP在数据不足一帧时写入，导致出现卡�
 A3：根据情况排查。
  
 
-- 若使用OH_AudioStreamBuilder_SetRendererCallback()回调：
+- 
+若使用OH_AudioStreamBuilder_SetRendererCallback()回调：
+  
 
-- 需要应用阻塞直到数据准备充足，确保buffer写满
+- 需要应用阻塞直到数据准备充足，确保buffer写满。
 
- 
+  
 
-- 若使用OH_AudioStreamBuilder_SetRendererWriteDataCallback()，可以选择两种方案：
+- 
+若使用OH_AudioStreamBuilder_SetRendererWriteDataCallback()，可以选择两种方案：
+  
 
-- 数据不足时，返回AUDIO_DATA_CALLBACK_RESULT_INVALID，框架会在短时间内再次请求数据
+- 数据不足时，返回AUDIO_DATA_CALLBACK_RESULT_INVALID，框架会在短时间内再次请求数据。
 
-- 若需要写数据，确保buffer写满
+- 若需要写数据，确保buffer写满。
 
- 
+  
 
  
 Q4.【未播完切歌】APP在一段数据写完后，切歌进入下一首，此时数据尚未播放完毕。
@@ -554,23 +565,31 @@ A4.通过框架接口OH_AudioRenderer_GetTimeStamp()获取框架侧播放的数�
 PS:针对案例3和4，应用可以添加维测：统计实际写入的数据数量p1，通过框架接口OH_AudioRenderer_GetTimeStamp()获取框架侧播放的数据数量p2。符合预期的场景：
  
 
-- 在p1 - p2约为休眠水线(目前约7s)时，进入休眠；
+- 
+在p1 - p2约为休眠水线(目前约7s)时，进入休眠。
+  
 
-- 在p1 - p2约为唤醒水线(目前约400ms)时，唤醒。
+- 
+在p1 - p2约为唤醒水线(目前约400ms)时，唤醒。
+  
 
  
 不符合预期的场景：
  
 
-- p1 - p2为负值
+- 
+p1 - p2为负值。
+  
 
-- p1 - p2没达到休眠水线时，进入休眠；
+- 
+p1 - p2没达到休眠水线时，进入休眠。
+  
 
  
+  
 []()[]()
 #### [h2]视频
 
- 
 AVImageGenerator或AVMetadataExtractor功能失效问题。
  
 【问题描述】
@@ -579,7 +598,7 @@ AVImageGenerator或AVMetadataExtractor功能失效问题。
  
 【使用错误影响】
  
-功能失效，导致数据读取异常
+功能失效，导致数据读取异常。
  
 【使用建议】
  
@@ -589,10 +608,10 @@ AVImageGenerator或AVMetadataExtractor功能失效问题。
  
 [Interface (AVImageGenerator)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avimagegenerator)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/BMNzqLNRTFi6uqoAzQLi0Q/note_3.0-zh-cn.png) 
-
-将资源句柄（fd）传递给AVImageGenerator实例后，请勿使用该句柄进行其他读写操作，包括传递给多个AVPlayer、AVMetadataExtractor、AVImageGenerator或AVTranscoder。同一时间通过该句柄读写文件会导致视频缩略图数据异常。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Ot5QwlzWTt-MJqXU8PMz5A/note_3.0-zh-cn.png) 
  
+将资源句柄（fd）传递给AVImageGenerator实例后，请勿使用该句柄进行其他读写操作，包括传递给多个AVPlayer、AVMetadataExtractor、AVImageGenerator或AVTranscoder。同一时间通过该句柄读写文件会导致视频缩略图数据异常。
+  
 
  
 【最佳实践】
@@ -677,11 +696,11 @@ async fetchMeta(): Promise<void> {
 }
 ```
  
+  
 []()[]()
 #### ArkUI相关API
 
- 
-1.Inspector接口在业务代码里使用
+1.Inspector接口在业务代码里使用。
  
 【问题描述】
  
@@ -705,9 +724,7 @@ async fetchMeta(): Promise<void> {
  
 [getInspectorInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getinspectorinfo12)
  
-
- 
-2、OH_NativeXComponent_RegisterCallback()接口传参
+2、OH_NativeXComponent_RegisterCallback()接口传参。
  
 【问题描述】
  
@@ -720,18 +737,20 @@ async fetchMeta(): Promise<void> {
 【使用建议】
  
 
-- 在Native侧的OnSurfaceXXX回调中，nativewindow指针的生命周期在OnSurfaceDestroyed()回调之后结束。因此，应用需要确保在此之后不再使用该指针，特别是在多线程场景中，以避免访问野指针的问题。
+- 
+在Native侧的OnSurfaceXXX回调中，nativewindow指针的生命周期在OnSurfaceDestroyed()回调之后结束。因此，应用需要确保在此之后不再使用该指针，特别是在多线程场景中，以避免访问野指针的问题。
+  
 
-- 在OnSurfaceDestroyed()回调触发前，不要释放该回调所在对象，否则会导致系统在调用该回调时出错。
+- 
+在OnSurfaceDestroyed()回调触发前，不要释放该回调所在对象，否则会导致系统在调用该回调时出错。
+  
 
  
 【文档链接】
  
 [OH_NativeXComponent_RegisterCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-interface-xcomponent-h#oh_nativexcomponent_registercallback)
  
-
- 
-3、@ohos.measure和@ohos.font不推荐在UIAbility的生命周期中调用
+3、@ohos.measure和@ohos.font不推荐在UIAbility的生命周期中调用。
  
 【问题描述】
  
@@ -765,9 +784,7 @@ onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
  
 [@ohos.measure (文本计算)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-measure)
  
-
- 
-4、在CustomdialogController方法中禁止动态赋值。
+4、在CustomdialogController()方法中禁止动态赋值。
  
 【问题描述】
  
@@ -779,15 +796,13 @@ onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
  
 【使用建议】
  
-在@component下定义并初始化
+在@component下定义并初始化。
  
 【文档链接】
  
 [自定义弹窗 (CustomDialog)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box)
  
-
- 
-5、在懒加载、list与web场景下手动控制CheckboxGroup的状况变量
+5、在懒加载、list与web场景下手动控制CheckboxGroup的状况变量。
  
 【问题描述】
  
@@ -845,9 +860,7 @@ struct CheckBoxPage {
 }
 ```
  
-
- 
-6、UIExtensionComponent send&sendSync能力有效周期注意点
+6、UIExtensionComponent send&sendSync能力有效周期注意点。
  
 【问题描述】
  
@@ -855,7 +868,7 @@ UIExtensionComponent用于承载跨进程UI，提供send()和sendSync()方法，
  
 【使用错误影响】
  
-send()和sendSync()失效
+send()和sendSync()失效。
  
 【使用建议】
  
@@ -880,7 +893,7 @@ UIExtensionComponent({
         console.info("on invoke for test, type is syncReceiverRegister");
         this.isExtensionReady = true;
     });
-    //或者如下
+    //Or as follows
     this.proxy.on("asyncReceiverRegister", (proxy1) => {
         console.info("on invoke for test, type is asyncReceiverRegister");
         this.isExtensionReady = true;
@@ -910,8 +923,6 @@ Button("点击向UIExtensionAbility发送数据").onClick(() => {
     }
 })
 ```
- 
-
  
 7、在使用多态配置按钮的按压效果和hover效果之前，需要先关闭按钮自身的按压和hover效果。
  
@@ -984,9 +995,7 @@ struct StyleExample {
 }
 ```
  
-
- 
-8、Image组件接口使用不规范
+8、Image组件接口使用不规范。
  
 【问题描述】
  
@@ -994,15 +1003,13 @@ struct StyleExample {
  
 【使用错误影响】
  
-应用会闪退
+应用会闪退。
  
 【使用建议】
  
 使用Image组件时，建议通过autoSize或sourceSize降低编解码分辨率。
  
-
- 
-9、GetRectangleById()接口可能存在组件不存在场景
+9、GetRectangleById()接口可能存在组件不存在场景。
  
 【问题描述】
  
@@ -1010,11 +1017,11 @@ struct StyleExample {
  
 【使用错误影响】
  
-错误使用位置信息会导致应用异常
+错误使用位置信息会导致应用异常。
  
 【使用建议】
  
-判断入参ComponentInfo是否为全0的默认值
+判断入参ComponentInfo是否为全0的默认值。
  
 【文档链接】
  
@@ -1026,13 +1033,11 @@ struct StyleExample {
  
 【最佳实践】
  
-
- 
 10、getInspectorByKey()接口可能存在组件不存在场景，返回的是空字符串而不是空json对象。
  
 【问题描述】
  
-getInspectorByKey()接口可能存在组件不存在场景，返回的是空字符串而不是空json对象
+getInspectorByKey()接口可能存在组件不存在场景，返回的是空字符串而不是空json对象。
  
 【使用错误影响】
  
@@ -1046,16 +1051,18 @@ getInspectorByKey()接口可能存在组件不存在场景，返回的是空字�
  
 [getInspectorByKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id#getinspectorbykey9)
  
-
- 
 11、不推荐在aboutToAppear()、aboutToDisappear()中调用动画。
  
 【问题描述】
  
 
-- 如果在[aboutToAppear()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)中调用动画，自定义组件内的build还未执行，内部组件还未创建，动画时机过早，动画属性没有初值无法对组件产生动画。
+- 
+如果在[aboutToAppear()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)中调用动画，自定义组件内的build还未执行，内部组件还未创建，动画时机过早，动画属性没有初值无法对组件产生动画。
+  
 
-- 执行[aboutToDisappear()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttodisappear)时，组件即将销毁，不能在aboutToDisappear()里面做动画。
+- 
+执行[aboutToDisappear()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttodisappear)时，组件即将销毁，不能在aboutToDisappear()里面做动画。
+  
 
  
 【使用建议】
@@ -1091,14 +1098,14 @@ getInspectorByKey()接口可能存在组件不存在场景，返回的是空字�
     this.uiContext = this.getUIContext?.();
     this.uiContext.keyframeAnimateTo({ iterations: 3 }, [
       {
-        // 第一段关键帧动画时长为800ms，scale属性做从1到1.5的动画
+        // The first keyframe animation lasts for 800ms, with the scale attribute animating from 1 to 1.5
         duration: 800,
         event: () => {
           this.myScale = 1.5;
         }
       },
       {
-        // 第二段关键帧动画时长为500ms，scale属性做从1.5到1的动画
+        // The duration of the second keyframe animation is 500ms, and the scale attribute animating from 1.5 to 1
         duration: 500,
         event: () => {
           this.myScale = 1;
@@ -1123,14 +1130,14 @@ getInspectorByKey()接口可能存在组件不存在场景，返回的是空字�
     this.uiContext = this.getUIContext?.();
     this.uiContext.keyframeAnimateTo({ iterations: 3 }, [
       {
-        // 第一段关键帧动画时长为800ms，scale属性做从1到1.5的动画
+        // The duration of the first keyframe animation is 800ms, and the scale attribute is animated from 1 to 1.5
         duration: 800,
         event: () => {
           this.myScale = 1.5;
         }
       },
       {
-        // 第二段关键帧动画时长为500ms，scale属性做从1.5到1的动画
+        // The duration of the second keyframe animation is 500ms, and the scale attribute is animated from 1.5 to 1
         duration: 500,
         event: () => {
           this.myScale = 1;
@@ -1140,8 +1147,6 @@ getInspectorByKey()接口可能存在组件不存在场景，返回的是空字�
   }
 ```
  
-
- 
 12、使用if/else来做数据保护时，不建议在动画闭包里操作数据，否则会crash。
  
 【问题描述】
@@ -1150,11 +1155,11 @@ getInspectorByKey()接口可能存在组件不存在场景，返回的是空字�
  
 【使用错误影响】
  
-应用会生成jscrash日志
+应用会生成jscrash日志。
  
 【使用建议】
  
-请参见“最佳实践”示例代码
+请参见“最佳实践”示例代码。
  
 【文档链接】
  
@@ -1177,19 +1182,19 @@ struct Index {
   build() {
     Column() {
       if (this.data1) {
-        // 如果在动画中增加/删除，会给Text增加默认转场
-        // 对于删除时，增加默认透明度转场后，会延长组件的生命周期，Text组件没有真正删除，而是等转场动画做完后才删除
+        // If adding/deleting in the animation, it will add default transitions to the Text
+        // When deleting, increasing the default transparency transition will extend the lifecycle of the component. The Text component is not actually deleted, but is only deleted after the transition animation is completed
         Text(this.data1.str)
           .id("1")
       } else if (this.data2) {
-        // 如果在动画中增加/删除，会给Text增加默认转场
+        // If adding/deleting in the animation, it will add default transitions to the Text
         Text(this.data2.str)
           .id("2")
       }
       Button("play with animation")
         .onClick(() => {
           this.getUIContext().animateTo({}, ()=>{
-            // 在animateTo中修改if条件，在动画当中，会给if下的第一层组件默认转场
+            // Modifying the if condition in animateTo will give default transitions to the first layer components under if in the animation
             if (this.data1) {
               this.data1 = undefined;
               this.data2 = new MyData("branch 1");
@@ -1201,7 +1206,7 @@ struct Index {
         })
       Button("play directly")
         .onClick(() => {
-          // 直接改if条件，不在动画当中，可以正常切换，也不会加默认转场
+          // Directly changing the if condition, not in the animation, can switch normally without adding default transitions
           if (this.data1) {
             this.data1 = undefined;
             this.data2 = new MyData("branch 1");
@@ -1315,8 +1320,6 @@ struct Index {
 }
 ```
  
-
- 
 13、滚动类组件当Scroller控制器未绑定容器组件或者容器组件被异常释放时，currentOffset()的返回值为空。
  
 【问题描述】
@@ -1335,12 +1338,11 @@ currentOffset()的返回值为空，导致应用出现异常。
  
 [currentOffset()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#currentoffset)
  
-
- 
+  
 []()[]()
 #### IPC相关API
 
-1、使用IPC&RPC通信时，调用writeString()使用不规范
+1、使用IPC&RPC通信时，调用writeString()使用不规范。
  
 【问题描述】
  
@@ -1348,23 +1350,25 @@ currentOffset()的返回值为空，导致应用出现异常。
  
 【使用错误影响】
  
-调用IPC接口失败
+调用IPC接口失败。
  
 【使用建议】
  
 
-- 使用writeString()传递字符串时，长度不要超过40960字节。
+- 
+使用writeString()传递字符串时，长度不要超过40960字节。
+  
 
-- 如果超过上限，业务在做分段传递时需要考虑截断字符串时不要截出异常字符。
+- 
+如果超过上限，业务在做分段传递时需要考虑截断字符串时不要截出异常字符。
+  
 
  
 【文档链接】
  
 [writeString()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#writestring9)
  
-
- 
-2、使用IPC&RPC通信时，MessageSequence使用不规范
+2、使用IPC&RPC通信时，MessageSequence使用不规范。
  
 【问题描述】
  
@@ -1372,7 +1376,7 @@ currentOffset()的返回值为空，导致应用出现异常。
  
 【使用错误影响】
  
-调用IPC接口失败
+调用IPC接口失败。
  
 【使用建议】
  
@@ -1384,13 +1388,11 @@ currentOffset()的返回值为空，导致应用出现异常。
  
 [MessageSequence](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#messagesequence9)
  
-
- 
-3、rpc.MessageParcel或rpc.MessageSequence使用不规范
+3、rpc.MessageParcel或rpc.MessageSequence使用不规范。
  
 【问题描述】
  
-业务TS应用客户端使用rpc.MessageParcel.create()或rpc.MessageSequence.create()创建的data和reply未调用其reclaim接口，导致资源无法释放。
+业务TS应用客户端使用rpc.MessageParcel.create()或rpc.MessageSequence.create()创建的data和reply未调用其reclaim()接口，导致资源无法释放。
  
 【使用错误影响】
  
@@ -1398,7 +1400,7 @@ currentOffset()的返回值为空，导致应用出现异常。
  
 【使用建议】
  
-客户端发消息结束后需调用data和reply的reclaim接口。
+客户端发消息结束后需调用data和reply的reclaim()接口。
  
 【文档链接】
  
@@ -1408,13 +1410,11 @@ currentOffset()的返回值为空，导致应用出现异常。
  
 达到parcel的上限200KB后，使用RawData传输超过200KB的数据。
  
-
- 
 4、创建Ashmem对象后，写入数据正常，但读取数据失败。
  
 【问题描述】
  
-创建Ashmem对象后，写数据正常读数据失败
+创建Ashmem对象后，写数据正常读数据失败。
  
 【使用错误影响】
  
@@ -1432,15 +1432,13 @@ currentOffset()的返回值为空，导致应用出现异常。
  
 [Ashmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#ashmem8)
  
-[mapReadWriteAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#mapreadwriteashmem9)
+[mapReadWriteAshmem()](https://developer.huawei.ditamap)
  
 [writeDataToAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#writedatatoashmem11)
  
 [readDataFromAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#readdatafromashmem11)
  
-
- 
-5、使用Ashmem()对象传递数据，Ashmem()的内存未释放
+5、使用Ashmem()对象传递数据，Ashmem()的内存未释放。
  
 【问题描述】
  
@@ -1468,9 +1466,7 @@ MessageSequence类中的读写方法：
  
 [readAshmem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-rpc#readashmem9)
  
-
- 
-6、调用新接口传递ArrayBuffer数据时，读取数据对应不上
+6、调用新接口传递ArrayBuffer数据时，读取数据对应不上。
  
 【问题描述】
  
@@ -1478,13 +1474,13 @@ MessageSequence类中的读写方法：
  
 【使用错误影响】
  
-写入的数据和读取的数据有差异
+写入的数据和读取的数据有差异。
  
 【使用建议】
  
-1、读写的第一个参数一定是ArrayBuffer类型，不能传具体的TypedArray，例如：Int16Array
+1、读写的第一个参数一定是ArrayBuffer类型，不能传具体的TypedArray，例如：Int16Array。
  
-2、读写第二个参数是具体的typedArray类型枚举值，读和写的TypeCode值需要是对应的
+2、读写第二个参数是具体的typedArray类型枚举值，读和写的TypeCode值需要是对应的。
  
 【文档链接】
  
@@ -1494,45 +1490,41 @@ MessageSequence类中的读写方法：
  
 【典型案例】
  
-具体创建的typedArray跟写时传递的类型枚举值TypeCode不匹配，报错read data from message sequence failed
+具体创建的typedArray跟写时传递的类型枚举值TypeCode不匹配，报错read data from message sequence failed。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/mAeCe7-7QsawSXS6SfFZuQ/zh-cn_image_0000002229335629.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/_McPhI0ZQGmsZYQK06Gc9g/zh-cn_image_0000002807502954.png)
  
-字节不匹配，写入失败
+字节不匹配，写入失败。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ejiuyzcfQuau4xx41-hOKw/zh-cn_image_0000002229335593.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/SbY6CWGPTk-aD5eAvYeJLA/zh-cn_image_0000002807782946.png)
  
-
- 
-7、onRemoteRequest()函数报错，返回错误码4
+7、onRemoteRequest()函数报错，返回错误码4。
  
 【问题描述】
  
 客户端发送信息给服务端，服务端处理时出现错误，错误日志为：OnJsRemoteRequest failed, ret:4, time:xxxxx。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/-3Zu5t_DQqqqx5KwF8mHTw/zh-cn_image_0000002193850224.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/gZAKQlD8TBSOqUHI50BVPQ/zh-cn_image_0000002835662947.png)
  
 【使用错误影响】
  
-服务端在处理接受的消息后，客户端无法拿到其回传的信息
+服务端在处理接受的消息后，客户端无法拿到其回传的信息。
  
 【使用建议】
  
-1、业务在onRemoteRequest()或RemoteMessageRequest()函数中，合理返回true或false。
+a、业务在onRemoteRequest()或RemoteMessageRequest()函数中，合理返回true或false。
  
-2、当上层业务返回false时，IPC内部会认为此次通信是失败的，会直接赋值为4，结束此次通信
+b、当上层业务返回false时，IPC内部会认为此次通信是失败的，会直接赋值为4，结束此次通信。
  
-
- 
-8、使用IPC进行通信时，业务data和reply释放时机不对
+8、使用IPC进行通信时，业务data和reply释放时机不对。
  
 【问题描述】
  
-使用IPC进行通信时，业务data和reply释放时机不对，业务在调用readInt方法时调用失败
+使用IPC进行通信时，业务data和reply释放时机不对，业务在调用readInt()方法时调用失败。
  
 【使用错误影响】
  
-方法调用失败，无法拿到业务回传的信息
+方法调用失败，无法拿到业务回传的信息。
  
 【使用建议】
  
@@ -1548,20 +1540,19 @@ sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, 
  
 在使用上述方法时，确保在promise的.finally()回调中释放不再需要的对象，并且确保promise的.then()或.catch()回调中的逻辑先于释放对象的操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/4c5FZhvLS_i0-p2tN_iz-w/zh-cn_image_0000002229335609.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/KvNqMNiJSPWxhublrUFtJA/zh-cn_image_0000002835942949.png)
  
 sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, options: MessageOption, callback: AsyncCallback<RequestResult>): void
  
 在使用此方法时，必须在AsyncCallback()回调中获取业务数据后才能释放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/gOFMgb6WTLCfKstmG7Sqqg/zh-cn_image_0000002229335617.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/7EDE1hsfTqGc8xc5oi0SKQ/zh-cn_image_0000002807502956.png)
  
- 
+  
 []()[]()
 #### 图形API
 
- 
-1、OH_NativeWindow_DestroyNativeWindow()使用问题
+1、OH_NativeWindow_DestroyNativeWindow()使用问题。
  
 【问题描述】
  
@@ -1569,7 +1560,7 @@ sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, 
  
 【使用错误影响】
  
-处理地址越界问题
+处理地址越界问题。
  
 【使用建议】
  
@@ -1579,47 +1570,53 @@ sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, 
  
 [native_image.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-image-h)
  
-
- 
-2、OH_NativeWindow相关接口野指针crash问题
+2、OH_NativeWindow相关接口野指针crash问题。
  
 【问题描述】
  
-通过Native层接口调用时出现的崩溃问题
+通过Native层接口调用时出现的崩溃问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/94iX-GncQLWpRjDM62cZuQ/zh-cn_image_0000002229450073.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/QiTy_eGfQ7u54rXA0ESZ9g/zh-cn_image_0000002807782948.png)
  
 【使用错误影响】
  
 
-- 当应用在XComponent析构后，如果已经触发了OnSurfaceDestroyedCB()回调接口，nativewindow的引用计数会减少1。当引用计数减少到0时，将触发nativewindow的析构。在nativewindow析构后，如果再通过nativewindow调用接口，将会触发野指针崩溃。
+- 
+当应用在XComponent析构后，如果已经触发了OnSurfaceDestroyedCB()回调接口，nativewindow的引用计数会减少1。当引用计数减少到0时，将触发nativewindow的析构。在nativewindow析构后，如果再通过nativewindow调用接口，将会触发野指针崩溃。
+  
 
-- 应用可能手动调用OH_NativeWindow_DestroyNativeWindow()接口对nativewindow进行引用计数减1。如果nativewindow已经析构，再次调用该接口会导致崩溃。
+- 
+应用可能手动调用OH_NativeWindow_DestroyNativeWindow()接口对nativewindow进行引用计数减1。如果nativewindow已经析构，再次调用该接口会导致崩溃。
+  
 
  
 【使用建议】
  
 
-- 排查XComponent组件释放后是否还通过nativewindow进行接口调用。
+- 
+排查XComponent组件释放后是否还通过nativewindow进行接口调用。
+  
 
-- 排查是否存在并发释放XComponent组件和并发调用nativewindow接口。
+- 
+排查是否存在并发释放XComponent组件和并发调用nativewindow接口。
+  
 
-- 排查应用是否调用了OH_NativeWindow_DestroyNativeWindow()对nativewindow进行引用计数减1。
+- 
+排查应用是否调用了OH_NativeWindow_DestroyNativeWindow()对nativewindow进行引用计数减1。
+  
 
  
 【文档链接】
  
 [external_window.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-external-window-h)
  
-
- 
-3、OH_NativeWindow相关接口空指针crash问题
+3、OH_NativeWindow相关接口空指针crash问题。
  
 【问题描述】
  
 crash的栈顶在libsurface.z.so中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/MB3bsf7BR_6TH_cxW4axDg/zh-cn_image_0000002194009832.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/61Mg7JjLRRW7hGHCta3spw/zh-cn_image_0000002835662949.png)
  
 【使用错误影响】
  
@@ -1627,24 +1624,25 @@ crash的栈顶在libsurface.z.so中。
  
 2、另一个线程触发了nativewindow的析构流程。在析构流程中，会将buffer进行unreference操作，随后触发buffer的析构，最后将sfbuffer置空。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/gdCZ9OJuRzeW-v6EhWM8oA/zh-cn_image_0000002194009780.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/CDspG_riTqyexdJE18NkNg/zh-cn_image_0000002835942951.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/3DJw6V2tQU2ieMJFxIryBA/zh-cn_image_0000002229335597.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MkGTEuGaQ-OUKwsPT_zvQQ/zh-cn_image_0000002807502958.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/wmDP11f3TYezUvJyhIAdrA/zh-cn_image_0000002193850200.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/h7XTzItSQjiv5TVkvidWxw/zh-cn_image_0000002807782950.png)
  
 【使用建议】
  
-通过调用栈往下找，找到真正使用nativewindow的so，例如上面的调用栈就找libweb_engine.so
+通过调用栈往下找，找到真正使用nativewindow的so，例如上面的调用栈就找libweb_engine.so。
  
 【文档链接】
  
 [external_window.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-external-window-h)
  
+  
 []()[]()
 #### 方舟运行时API
 
-1、【use after free】napi_async_work()使用不规范
+1、【use after free】napi_async_work()使用不规范。
  
 【问题描述】
  
@@ -1662,15 +1660,15 @@ napi_async_work()使用不规范导致了UAF问题。涉及的接口主要包括
  
 打开某应用时发生闪退。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/VPch7krBTayWm5CiPfYhPQ/zh-cn_image_0000002229450089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/hbomFv0PQhChXCuUVS3UXg/zh-cn_image_0000002835662951.png)
  
 此栈主要由native开发者使用napi_async_work变量时，因生命周期管理不当导致UAF问题。难点在于这些栈都是系统栈，无法追踪到具体的调用方。然而，该问题是必然出现的，因此使用memtracker压测后，崩溃栈如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/T0ZoEmz4QJSP7S0zm64OuA/zh-cn_image_0000002229335605.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/9uk-X1p_RuiV3g6U_5gDPw/zh-cn_image_0000002835942953.png)
  
-根据上面崩溃栈，发现是liblargelanguagemodel.z.so申请和释放的内存，看一下他们的代码
+根据上面崩溃栈，发现是liblargelanguagemodel.z.so申请和释放的内存，看一下他们的代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/OAk2EN0cRL688zICYB5XPw/zh-cn_image_0000002229450065.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/BpV_U6xfTT6G1RN_TJ7XQA/zh-cn_image_0000002807502960.png)
  
 开发者使用智能指针管理AsyncWorkData这块内存。在将任务插入到异步任务队列后，智能指针被重置，导致在析构函数中调用napi_delete_async_work()。这使得异步任务流程还未完成时，内存已被释放，从而产生了UAF问题：
  
@@ -1692,15 +1690,15 @@ static napi_value Add(napi_env env, napi_callback_info info)
     napi_value work_name;
     napi_async_work work;
     napi_create_string_utf8(env, "ohos", NAPI_AUTO_LENGTH, &work_name);
-    /* 第四个参数是异步线程的work任务，第五个参数为主线程的回调 */
+    /* The fourth parameter is the asynchronous thread's work task, and the fifth parameter is the main thread's callback */
     napi_create_async_work(env, nullptr, work_name, [](napi_env env, void* data){
         OH_LOG_INFO(LOG_APP, "ohos in execute");
     }, [](napi_env env, napi_status status, void *data){
-        /* 不关心具体实现 */
+        /* Not concerned with the specific implementation */
         OH_LOG_INFO(LOG_APP, "ohos in complete");
         napi_delete_async_work(env, (napi_async_work)data);
     }, nullptr, &work);
-    /* 通过napi_queue_async_work触发异步任务执行 */
+    /* Triggering asynchronous task execution through napi_queue_ sync_ work */
     napi_queue_async_work(env, work);
     return 0;
 }
@@ -1730,9 +1728,7 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void){
  
 在napi_create_async_work()的第五个参数中设置回调函数，将napi_delete_async_work()的工作放在该回调函数中执行。这可以确保在异步任务执行期间，上层开发者的内存问题不会反映在系统栈中，从而避免问题难以定位。
  
-
- 
-2、【double free】开发者手动释放ArrayBuffer内存导致double free
+2、【double free】开发者手动释放ArrayBuffer内存导致double free。
  
 【问题描述】
  
@@ -1742,7 +1738,7 @@ napi_create_arraybuffer()、napi_create_sendable_arraybuffer()、napi_get_arrayb
  
 【使用错误影响】
  
-应用出现闪退
+应用出现闪退。
  
 【使用建议】
  
@@ -1756,21 +1752,19 @@ napi_create_arraybuffer()、napi_create_sendable_arraybuffer()、napi_get_arrayb
  
 安装某应用后，如果搁置一段时间，会被强制退出，崩溃栈如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/nB9mcoNiTfGUY677Vb-NMA/zh-cn_image_0000002229450097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/xGcbOGbgRQavTuT9Y1vhMw/zh-cn_image_0000002807782952.png)
  
 【案例分析】
  
 安装MemTracker地址越界检测工具后，发现问题是由于开发者手动释放了通过虚拟机创建的ArrayBuffer内存，而虚拟机在垃圾回收时再次尝试释放同一块内存，导致了double free。对于ArrayBuffer内存，应由虚拟机统一管理，无需开发者手动释放。如果开发者尝试手动释放这块内存，可能会引发double free问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/EBuAifNkQpaDHucKoWouBw/zh-cn_image_0000002194009824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/chiykOiJQfKcX3q7kNbXqw/zh-cn_image_0000002835662953.png)
  
 【最佳实践】
  
 开发者不允许主动释放虚拟机管理的ArrayBuffer指针。
  
-
- 
-3、【memory leak】开发者使用uv_queue_work()方法将任务抛到js线程上面执行的时候，对js线程的回调方法未加handle scope
+3、【memory leak】开发者使用uv_queue_work()方法将任务抛到js线程上面执行的时候，对js线程的回调方法未加handle scope。
  
 【问题描述】
  
@@ -1778,7 +1772,7 @@ napi_create_arraybuffer()、napi_create_sendable_arraybuffer()、napi_get_arrayb
  
 【使用错误影响】
  
-内存泄漏
+内存泄漏。
  
 【使用建议】
  
@@ -1829,37 +1823,57 @@ void callbackTest(CallbackContext* context)
 }
 ```
  
-
- 
-4、【multi-thread】开发者使用napi接口时，跨线程使用napi_env或napi_value引发多线程安全问题
+4、【multi-thread】开发者使用napi接口时，跨线程使用napi_env或napi_value引发多线程安全问题。
  
 【问题描述】
  
 绝大多数napi接口在调用时要求线程安全。即：
  
-1. NAPI接口仅能在JS线程上使用。
- 
-2. 使用napi接口的线程需要与napi_env对应的JS线程保持一致。
- 
-3. 使用napi接口的线程必须与创建资源类型（如napi_value、napi_ref等）的JS线程一致。
+
+- 
+NAPI接口仅能在JS线程上使用。
+  
+
+- 
+使用napi接口的线程需要与napi_env对应的JS线程保持一致。
+  
+
+- 
+使用napi接口的线程必须与创建资源类型（如napi_value、napi_ref等）的JS线程一致。
+  
+
  
 如果开发者使用以下任一方式，则存在多线程安全问题：
  
-1. 开发者在非JS线程中使用NAPI接口。
- 
-2. 开发者在JS线程中使用napi接口，但不在napi_env对应的JS线程上。
- 
-3. 开发者使用napi接口时，不在napi_value或napi_ref创建的JS线程上。
+
+- 
+开发者在非JS线程中使用NAPI接口。
+  
+
+- 
+开发者在JS线程中使用napi接口，但不在napi_env对应的JS线程上。
+  
+
+- 
+开发者使用napi接口时，不在napi_value或napi_ref创建的JS线程上。
+  
+
  
 以上指的是“绝大多数napi接口”。部分napi接口例外，无以上约束。涉及接口有：1.napi_call_threadsafe_function()/napi_call_threadsafe_function_with_priority()/napi_acquire_threadsafe_function()/napi_release_threadsafe_function()/napi_get_threadsafe_function_context()/napi_ref_threadsafe_function()/napi_unref_threadsafe_function() -- napi的线程安全函数。
  
-2. napi_get_uv_event_loop() -- 获取env上的loop，不涉及上述限制。
- 
-3. napi_get_node_version()。
+
+- 
+napi_get_uv_event_loop() -- 获取env上的loop，不涉及上述限制。
+  
+
+- 
+napi_get_node_version()。
+  
+
  
 【使用错误影响】
  
-应用闪退
+应用闪退。
  
 【使用建议】
  
@@ -1878,7 +1892,7 @@ struct AddonData {
 };
 static void AddExecuteCB(napi_env env, void *data) {
     napi_value ret = nullptr;
-    napi_create_object(env, &ret); // 在非js线程使用napi_create_object接口，存在多线程安全问题
+    napi_create_object(env, &ret); // There is a multi-threaded safety issue when using the napi_creat_order interface in non JS threads
 }
 static void AddCallbackCompleteCB(napi_env env, napi_status status, void *data) {
 
@@ -1912,9 +1926,9 @@ hdc shell reboot
  
 也可在DevEco Studio中勾选多线程检测选项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/vzEeQmEPS2ihypG9im6fbQ/zh-cn_image_0000002194009784.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/U21WsGjaTqObrO-4jNavyQ/zh-cn_image_0000002835942955.png)
  
-5、【multi-thread】跨线程使用napi_add_env_cleanup_hook()导致多线程安全问题
+5、【multi-thread】跨线程使用napi_add_env_cleanup_hook()导致多线程安全问题。
  
 【问题描述】
  
@@ -1922,7 +1936,7 @@ hdc shell reboot
  
 【使用错误影响】
  
-应用闪退
+应用闪退。
  
 【使用建议】
  
@@ -1931,7 +1945,7 @@ hdc shell reboot
 【典型案例】
  
 ```screen
-Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x006b6b5b440fd5c8 
+Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x006b6b5b440fd5c8
 LastFatalMessage:LabelServiceStub construct
 Fault thread info:
 Tid:9138, Name:OS_IPC_13_9138
@@ -1951,9 +1965,9 @@ Tid:9138, Name:OS_IPC_13_9138
  
 开发过程中可打开多线程安全检测开关。若存在napi_add_env_cleanup_hook()或napi_remove_env_cleanup_hook()的多线程问题，hilog会打印第一现场的调用栈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/57Pp66hSTKqrLxx9Oq2HYg/zh-cn_image_0000002229450085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/R4juw18xRXyg7vytQFtdww/zh-cn_image_0000002807502962.png)
  
-6、开发者使用napi_add_env_cleanup_hook()时，键值重复导致注册失败
+6、开发者使用napi_add_env_cleanup_hook()时，键值重复导致注册失败。
  
 【问题描述】
  
@@ -1971,17 +1985,17 @@ Tid:9138, Name:OS_IPC_13_9138
  
 使用env作为参数调用AddCleanHook()注册可能会失败。如果注册失败，将无法调用回调来清理map中的reference。这可能导致env的指针后续被复用，从而获取到一个已经被释放的napi_ref。
  
-修改方案：使用唯一的key
+修改方案：使用唯一的key。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/gUFxOYeWRhOEo4fyrndb2Q/zh-cn_image_0000002194009776.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/yUNU_hXuQxy-ix1YQljULg/zh-cn_image_0000002807782954.png)
  
 【最佳实践】
  
 打开多线程检测开关后，hilog会打印注册失败的backtrace。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/kPYS-rx2R9CXd7s-cqJvnA/zh-cn_image_0000002229335637.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/xxOJH6-6SuOdnU8-oNeY1Q/zh-cn_image_0000002835662955.png)
  
-7、【use after free】合理运用napi_handle_scope()，避免超napi_value生命周期导致崩溃
+7、【use after free】合理运用napi_handle_scope()，避免超napi_value生命周期导致崩溃。
  
 【问题描述】
  
@@ -1989,19 +2003,25 @@ napi_value受scope管控，出scope后napi_value将失效，出scope后再使用
  
 【使用错误影响】
  
-应用闪退/应用行为异常
+应用闪退/应用行为异常。
  
 【使用建议】
  
 可选方案（任选其一）：
  
-1. 使用napi_escapable_handle_scope()，将napi_value逃逸出当前作用域，交由上层作用域管理。
- 
-2. 使用napi_ref创建强引用，主动管理JS对象的生命周期。注意，需要主动调用napi_delete_reference()以释放强引用。
+
+- 
+使用napi_escapable_handle_scope()，将napi_value逃逸出当前作用域，交由上层作用域管理。
+  
+
+- 
+使用napi_ref创建强引用，主动管理JS对象的生命周期。注意，需要主动调用napi_delete_reference()以释放强引用。
+  
+
  
 【典型案例】
  
-案例一：napi_value超开发者自己声明的scope范围
+案例一：napi_value超开发者自己声明的scope范围。
  
 ```screen
 static napi_value Test2(napi_env env, napi_callback_info info) {
@@ -2022,11 +2042,11 @@ static napi_value Test2(napi_env env, napi_callback_info info) {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/i_gAbOf5RfKn995EWtiMag/zh-cn_image_0000002193850244.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/vcvcy7wMRh2DSq6M6q7JbA/zh-cn_image_0000002835942957.png)
  
 创建时是对象（obj），但超出作用域后再次使用时，类型变为字符串（string），导致行为异常。
  
-案例二：napi_value超napi框架的scope范围
+案例二：napi_value超napi框架的scope范围。
  
 ```screen
 testNapi.test3(2, 3);
@@ -2043,7 +2063,7 @@ static napi_value Test3(napi_env env, napi_callback_info info) {
 static napi_value Test4(napi_env env, napi_callback_info info) { return objvalues; }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/c3cLxd7dQbG0Z2KsGMsVRw/zh-cn_image_0000002229335621.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/7SX2gC9sT4SK14n4aHFknQ/zh-cn_image_0000002807502964.png)
  
 原因分析：
  
@@ -2053,7 +2073,9 @@ static napi_value Test4(napi_env env, napi_callback_info info) { return objvalue
  
 【最佳实践】
  
-1. 针对案例1，使用napi_escapable_handle_scope()，并在close之前提前escape。
+
+- 针对案例1，使用napi_escapable_handle_scope()，并在close之前提前escape。
+
  
 ```cpp
 static napi_value Test2(napi_env env, napi_callback_info info) {
@@ -2079,11 +2101,13 @@ static napi_value Test2(napi_env env, napi_callback_info info) {
 }
 ```
  
-以上代码，结果符合预期
+以上代码，结果符合预期。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/c0k0RCg-S4O4Do2er0hGfA/zh-cn_image_0000002193850212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ugjZuEJDQwmq_ZZa-rv52g/zh-cn_image_0000002807782956.png)
  
-2. 针对案例2，使用napi_ref保存强引用。
+
+- 针对案例2，使用napi_ref保存强引用。
+
  
 ```cpp
 napi_ref g_ref = nullptr;
@@ -2102,9 +2126,7 @@ static napi_value Test4(napi_env env, napi_callback_info info) {
 }
 ```
  
-
- 
-8、【use after free】开发者保存env指针，env释放后开发者继续使用，产生UAF导致崩溃
+8、【use after free】开发者保存env指针，env释放后开发者继续使用，产生UAF导致崩溃。
  
 【问题描述】
  
@@ -2112,14 +2134,18 @@ static napi_value Test4(napi_env env, napi_callback_info info) {
  
 【使用错误影响】
  
-应用闪退
+应用闪退。
  
 【使用建议】
  
 
-- 减少保存env指针的行为，直接使用napi框架层透传的env更为安全。
+- 
+减少保存env指针的行为，直接使用napi框架层透传的env更为安全。
+  
 
-- 若需保存env指针，可使用napi_add_env_cleanup_hook()接口注册回调，在回调中处理env的退出。
+- 
+若需保存env指针，可使用napi_add_env_cleanup_hook()接口注册回调，在回调中处理env的退出。
+  
 
  
 【典型案例】
@@ -2128,7 +2154,7 @@ static napi_value Test4(napi_env env, napi_callback_info info) {
 Timestamp:2023-07-21 22:42:43.036
 Pid:3952
 Uid:20010086
-Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x0000000000000028 
+Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x0000000000000028
 Tid:3997, Name:PaEngineRunner1
 #00 pc 0000000000022794 /system/lib64/platformsdk/libace_napi.z.so(NativeEngineInterface::ClearLastError()+0)(7c5267e605f12e7abb774fca82e34826)
 #01 pc 000000000001c150 /system/lib64/platformsdk/libace_napi.z.so(napi_delete_reference+44)(7c5267e605f12e7abb774fca82e34826)
@@ -2142,9 +2168,9 @@ Tid:3997, Name:PaEngineRunner1
  
 根据日志打印的env地址定位，发现env被释放后仍在使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/F8Z_HEcYS72_I8QuokrWMA/zh-cn_image_0000002229450105.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/pkBChnk0RmG-HheGbbtBXg/zh-cn_image_0000002835662957.png)
  
-9、【use after free】开发者使用napi_get_reference_value()时，napi_ref已被释放，导致UAF问题
+9、【use after free】开发者使用napi_get_reference_value()时，napi_ref已被释放，导致UAF问题。
  
 【问题描述】
  
@@ -2152,7 +2178,7 @@ Tid:3997, Name:PaEngineRunner1
  
 【使用错误影响】
  
-应用闪退
+应用闪退。
  
 【使用建议】
  
@@ -2160,11 +2186,11 @@ Tid:3997, Name:PaEngineRunner1
  
 【典型案例】
  
-napi_ref被释放后使用
+napi_ref被释放后使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/5LSjO01ETGaQzePKbZaw0A/zh-cn_image_0000002229450077.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/fBHaUWx-RjqIRmQyzZ_JXw/zh-cn_image_0000002835942959.png)
  
-10、【buffer overflow】napi_get_value_string_utf8()时，buffer长度不足导致越界问题
+10、【buffer overflow】napi_get_value_string_utf8()时，buffer长度不足导致越界问题。
  
 【问题描述】
  
@@ -2172,13 +2198,19 @@ napi_ref被释放后使用
  
 【使用错误影响】
  
-应用闪退
+应用闪退。
  
 【使用建议】
  
-1. 开发者需确保buffer容量充足，防止越界。
- 
-2. 对于napi_get_value_string_xxx系列接口，可以传入NAPI_AUTO_LENGTH作为buffer长度，接口会自动计算buffer长度。
+
+- 
+开发者需确保buffer容量充足，防止越界。
+  
+
+- 
+对于napi_get_value_string_xxx系列接口，可以传入NAPI_AUTO_LENGTH作为buffer长度，接口会自动计算buffer长度。
+  
+
  
 【典型案例】
  
@@ -2186,16 +2218,16 @@ argc的值超过argv数组的实际长度，导致数组越界。
  
 ```screen
 static napi_value Test5(napi_env env, napi_callback_info info) {
-    size_t argc; // 未初始化，argc可能是个随机的、很大的值
+    size_t argc; // Uninitialized, argc may be a random, large value
     napi_value argv[3] = {nullptr};
     napi_get_cb_info(env, info, &argc, argv, nullptr, nullptr);
     return argv[0];
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/fH-nQsgMTniOstc7-EfRMg/zh-cn_image_0000002193850216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/6h25QErWRXa5d5Pq50H98g/zh-cn_image_0000002807502966.png)
  
- 
+  
 []()[]()
 #### 示例代码
 

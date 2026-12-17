@@ -19,7 +19,7 @@ cd entry
 ohpm install @ohos/aki
 ```
  
-在CMakeLists.txt中添加依赖，假设编译的动态库名为libentry.so。
+在CMakeLists.txt中添加依赖，假设编译的动态库名为libentry.so。添加依赖后点击右上角Sync Now同步工程。
  
 ```screen
 # ...
@@ -35,10 +35,6 @@ add_library(entry SHARED napi_init.cpp)
 # 2. To link the binary dependencies & header file, you need to make sure that the target (e.g. entry) is the same as the target in the add_library() method
 target_link_libraries(entry PUBLIC Aki::libjsbind)
 ```
- 
-在右上角同步工程。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/QMbhx9GGQPmR65kCu1x7rg/zh-cn_image_0000002774068822.png)
  
 
 - 在napi_init.cpp文件中定义业务，并将业务接口导出给ArkTS：
@@ -96,7 +92,7 @@ struct Index {
  
 参考链接：[AKI项目介绍](https://gitcode.com/openharmony-sig/aki)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/OM4jwDIpSLKezjRhDvOYJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/AWf1Lez9SyKtwvzaXFlbzA/note_3.0-zh-cn.png) 
 
 一个APP中多模块引入aki时必须保持版本一致，否则运行时符号表不一致会导致crash。
  
@@ -185,7 +181,7 @@ aki::Promise一键返回Promise
  | 
 与NAPI混用
    | 
--
+—
    | 
 支持与现有NAPI代码混用
   
@@ -204,3 +200,18 @@ aki::Promise一键返回Promise
 系统级接口，长期稳定
    | 
 三方库，需关注版本维护
+  
+  
+ 
+ 
+Q：AKI库能否作为静态库打包进so库文件中提供给客户项目集成？如果客户项目中也使用了AKI，会不会有问题？
+ 
+A：不建议将AKI作为静态库打包进so库，如果客户项目中也用到了AKI，会存在符号冲突。建议由客户项目通过ohpm install统一引入AKI三方库。
+ 
+Q：使用AKI在C/C++侧调用@ohos.xxx等ArkTS系统API方法时，是如何依赖ArkTS运行时环境的？是否需要在外部创建运行时环境？
+ 
+A：AKI底层依赖[napi_env](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-data-types-interfaces)，napi_env与ArkTS/JS线程的上下文环境绑定，每一个napi_env都持有独立的运行时上下文环境。不需要开发者自行创建运行时环境，通过import的方式被HAP进程加载即可。
+ 
+Q：使用AKI的so库不被import进ArkTS中，而是被其他so库调用，此时AKI还能使用吗？
+ 
+A：无法使用。AKI底层依赖napi_env，被其他so库直接调用时没有napi_env传入，必须由ArkTS侧import某个so触发初始化。

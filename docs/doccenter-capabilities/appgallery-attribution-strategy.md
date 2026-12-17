@@ -12,9 +12,9 @@
  
 点击左侧归因策略管理菜单栏，进入归因策略管理页面，开发者基于推广应用、转化事件等维度进行归因策略的维护，所有的归因策略都是基于开发者下具体某个推广应用配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/MPCPKp_XRGO-WPOxUCHIhg/zh-cn_image_0000002792877894.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/5FQVITAvTU-xDzGsHbMPAg/zh-cn_image_0000002834465973.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/w4fh_rCPQqOti_BOmT2pYA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/G-Gr4yVWSyqpqIRvdenzvw/note_3.0-zh-cn.png) 
  
 支持在列表点滑块左右切换表示“暂停”和“启用”。
   
@@ -25,7 +25,7 @@
 
 在归因策略管理页面点击“新增”按钮，进入“新增归因策略”页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/APGAWbPBT_Ojjs1WbMDxrw/zh-cn_image_0000002821837801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/_3_WEnxEThOesc2VLOuJ7g/zh-cn_image_0000002806146222.png)
  
 参数填写说明如下：
   
@@ -101,7 +101,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/LITlVqsuRf-YkZAY4vxNOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Y2sVZWydQf-vepVC9Zab3g/note_3.0-zh-cn.png) 
  
 开发者创建归因策略上限为20条，即最多同时有20条生效的归因策略记录。
   
@@ -113,7 +113,7 @@
 
 在归因策略管理页面点击右侧“编辑”按钮，弹出窗口期维护页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/FumawctySOeLZYM1Eg-aHg/zh-cn_image_0000002821757803.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/qd3TVgwBQKy4jeii4_f0dQ/zh-cn_image_0000002834385981.png)
  
 维护完成后，点击“确认”即可生成有效记录，若点击“取消”，则不创建相应记录。
  
@@ -123,7 +123,7 @@
 
 在归因策略管理页面点击右侧“查看”按钮，弹出归因策略查看页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/wzR8pFw5RHqztZVB7a53XA/zh-cn_image_0000002793037866.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/jnDzEnsqQ6W-ClrKiBkqfQ/zh-cn_image_0000002805986294.png)
  
 可点击“编辑”按钮进入编辑页面，或点击“取消”关闭当前页面返回列表页面。
  
@@ -133,10 +133,10 @@
 
 在归因策略管理页面点击右侧“删除”按钮：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Ce5OiplFTwWgHs042EAyqQ/zh-cn_image_0000002792877896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/5_JBQZH0SAmPuroqo_ogdw/zh-cn_image_0000002834465975.png)
  
 点击确认该记录状态变为“删除”，删除状态的记录仅可查看。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/I37FfJgjTsqWkiZdjkBYnA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/dxQqFRC_Sw6iqG187qlwkg/note_3.0-zh-cn.png) 
  
 新增、编辑、查看、删除等操作，无需审批，新增、编辑成功即为“启用”，支持在列表点滑块切换“暂停”和“启用”，删除完成即为“删除”。

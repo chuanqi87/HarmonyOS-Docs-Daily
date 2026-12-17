@@ -8,7 +8,7 @@
  
 界面效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/UoKUF2PQSnuRYynmdF-Vzw/zh-cn_image_0000002793037656.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/QAgVu6s8Q86YvpKSZMgjjA/zh-cn_image_0000002834385769.png)
   
 []()[]()
 #### 开发步骤

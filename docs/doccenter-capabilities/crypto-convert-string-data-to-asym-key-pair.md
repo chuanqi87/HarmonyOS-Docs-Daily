@@ -6,7 +6,7 @@
     
 以RSA为例，根据指定的非对称密钥字符串数据，生成非对称密钥对（KeyPair）。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/HeKLDhGESu6IcQ62doZ1Zw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/tE2Mf38eQFqufAk6RDrs4w/note_3.0-zh-cn.png)      
       
 针对非对称密钥的convertPemKey操作：
       
@@ -29,17 +29,17 @@
      
       
 -        
-调用[cryptoFramework.createAsyKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（AsyKeyGenerator）。
+调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（AsyKeyGenerator）。
        
 生成RSA非对称密钥时，默认素数为2，此处省略了参数PRIMES_2。
       
       
 -        
-调用[AsyKeyGenerator.convertPemKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpemkey12)，传入二进制密钥数据，生成非对称密钥对象（KeyPair）。
+调用[AsyKeyGenerator.convertPemKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpemkey12)，传入二进制密钥数据，生成非对称密钥对象（KeyPair）。
       
       
 -        
-调用[AsyKeyGenerator.getEncodedPem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencodedpem12)，将非对称密钥对象中的公钥转换成PKCS #1或X.509格式，私钥转换成PKCS #1或PKCS #8格式。
+调用[AsyKeyGenerator.getEncodedPem()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencodedpem12)，将非对称密钥对象中的公钥转换成PKCS #1或X.509格式，私钥转换成PKCS #1或PKCS #8格式。
       
      
      
@@ -87,16 +87,18 @@ async function testPkcs1ToPkcs8ByPromise() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`testPkcs1ToPkcs8ByPromise failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
       
       
 -        
-同步返回结果（调用方法[convertPemKeySync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpemkeysync12)）：
+同步返回结果（调用方法[convertPemKeySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertpemkeysync12)）：
        
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 let priKeyPkcs1Str1024: string =
   '-----BEGIN RSA PRIVATE KEY-----\n' +
@@ -129,6 +131,7 @@ function testPkcs1ToPkcs8BySync() {
       console.info('[Sync]: convert pem key pair result: success.');
     } else {
       console.error('[Sync]: convert pem key pair result: fail.');
+      // ...
     }
     let priPemKey = keyPairData.priKey;
     let pubPemKey = keyPairData.pubKey;
@@ -136,8 +139,10 @@ function testPkcs1ToPkcs8BySync() {
     let pubString = pubPemKey.getEncodedPem('X509');
     console.info('[Sync]TestPkcs1ToPkcs8BySync priString output: ' + priString);
     console.info('[Sync]TestPkcs1ToPkcs8BySync pubString output: ' + pubString);
-  } catch (e) {
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
     console.error(`Sync failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

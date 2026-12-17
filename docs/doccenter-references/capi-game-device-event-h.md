@@ -445,7 +445,7 @@ GameController_ErrorCode OH_GameDevice_DeviceInfo_GetProduct(const struct GameDe
 
 - 如果执行成功，返回[GAME_CONTROLLER_SUCCESS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-controller-type-h#gamecontroller_errorcode)。
 
-- 如果参数deviceInfo为null，返回[GAME_CONTROLLER_PARAM_ERROR](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-controller-type-h#gamecontroller_errorcode)。
+- 如果参数deviceInfo或product为null，返回[GAME_CONTROLLER_PARAM_ERROR](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-controller-type-h#gamecontroller_errorcode)。
 
   
   
@@ -475,11 +475,11 @@ GameController_ErrorCode OH_GameDevice_DeviceInfo_GetVendor(const struct GameDev
   
  | [const struct GameDevice_DeviceInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-gamecontroller-gamedevice-deviceinfo)* deviceInfo  | [in]指向[GameDevice_DeviceInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-gamecontroller-gamedevice-deviceinfo)实例的指针。指针不能为空。 
  
- | int32_t* vendor  | [out]输出参数。供应商信息。 
+ | int32_t* vendor  | [out]输出参数。厂商信息。 
   
  
  
-返回值：
+返回：
   
 
 
@@ -487,9 +487,9 @@ GameController_ErrorCode OH_GameDevice_DeviceInfo_GetVendor(const struct GameDev
   
  | GameController_ErrorCode  | 
 
-- 如果操作成功，则返回[GAME_CONTROLLER_SUCCESS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-controller-type-h#gamecontroller_errorcode)。
+- 如果执行成功，则返回[GAME_CONTROLLER_SUCCESS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-controller-type-h#gamecontroller_errorcode)。
 
-- 如果deviceInfo或vendor参数为空，返回[GAME_CONTROLLER_PARAM_ERROR](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-controller-type-h#gamecontroller_errorcode)。
+- 如果参数deviceInfo或vendor为null，返回[GAME_CONTROLLER_PARAM_ERROR](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-controller-type-h#gamecontroller_errorcode)。
 
   
   
@@ -533,7 +533,7 @@ GameController_ErrorCode OH_GameDevice_DeviceInfo_GetVersion(const struct GameDe
 
 - 如果执行成功，返回[GAME_CONTROLLER_SUCCESS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-controller-type-h#gamecontroller_errorcode)。
 
-- 如果参数deviceInfo为null，返回[GAME_CONTROLLER_PARAM_ERROR](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-controller-type-h#gamecontroller_errorcode)。
+- 如果参数deviceInfo或version为null，返回[GAME_CONTROLLER_PARAM_ERROR](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-game-controller-type-h#gamecontroller_errorcode)。
 
   
   

@@ -11,7 +11,7 @@
      
 在应用中实现一笔成形，效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/CgKdINxpRT21Rqh_J4C0zg/zh-cn_image_0000002821837401.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/yRQRj-oUR-2F-uKflqhMxQ/zh-cn_image_0000002834385573.png)
      
       
 -        

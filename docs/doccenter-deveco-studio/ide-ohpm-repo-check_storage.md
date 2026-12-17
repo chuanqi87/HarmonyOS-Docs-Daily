@@ -75,7 +75,7 @@ ohpm-repo check_storage <target> [options]
 ohpm-repo check_storage @ohos/basic-ftp
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/6IUykFvMTd2986gnVMh45w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/RU0lHWOHRqKZRWY6scfqVA/note_3.0-zh-cn.png) 
 
 检查@ohos/basic-ftp包在所有sftp存储目录中的完整性。
  
@@ -83,4 +83,4 @@ ohpm-repo check_storage @ohos/basic-ftp
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/z5GodcYLTMeRFxdtkfnR_A/zh-cn_image_0000002779565482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Es1ngmmCTPib35R8geNqKQ/zh-cn_image_0000002793023612.png)

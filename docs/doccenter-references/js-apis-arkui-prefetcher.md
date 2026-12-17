@@ -6,7 +6,7 @@
 
 配合LazyForEach，为List、Grid、WaterFlow和Swiper等容器组件滑动浏览时提供内容预取能力，提升用户浏览体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/g_miRdsJQAaOJYbHtWcPCA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Bmo-hcDjT7aDAyBbftMr2Q/note_3.0-zh-cn.png) 
  
 
 - 
@@ -493,7 +493,7 @@ function create10x10Bitmap(color: number): ArrayBuffer {
  
 演示效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/6UqIvOOQTZCIACfuuTx1PQ/zh-cn_image_0000002793038554.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/4GmE_s8QTiWDN9E7fdN0TA/zh-cn_image_0000002834386675.gif)
  
   
 []()[]()

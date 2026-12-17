@@ -9,8 +9,6 @@
 
 应用内点击分享，可通过华为分享将页面链接分享到其他华为手机，但是在手机收到的就是一个链接文字，而且只有WPS能打开，并不能跳转应用市场下载该应用，从应用内打开页面，方便阅读。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/tkMAaY-gT1GQvog4_tAR2Q/zh-cn_image_0000002789419845.png)
- 
  
 []()[]()
 #### 定位过程

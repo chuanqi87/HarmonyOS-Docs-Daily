@@ -61,7 +61,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/iJIaRwn5Sgmeirrmi23_QA/zh-cn_image_0000002821837299.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/YT1F6QLcRK2NioToVj-kKg/zh-cn_image_0000002834465455.png)
      
 流程说明：
      
@@ -97,7 +97,7 @@
 -        
 当业务结束时，开发者可以删除步骤1中创建的实例。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/8rygJUMYR46oyETNqQSjlA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/AmVaBDIiTDmktfpfh1aJ9g/note_3.0-zh-cn.png)         
          
 支持先设置过滤条件再订阅事件。
          
@@ -169,7 +169,7 @@ auth(auditEvent: AuditEvent, authResult: AuthResult): void;
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/uG8xlBg2RFqg9IZZyYb2Tw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/YMG5H86TRJGdMfZfCegjHQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -243,7 +243,7 @@ try {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/eRmlm_kLRAm8ATw7T79ELA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/GAee888rQ5ySY-MwJwkvFg/note_3.0-zh-cn.png)         
          
 此方式为创建客户端的另一种方式，与步骤2二选一执行。配置项可指定事件响应超时后的默认授权结果，若不配置默认超时放行。起始版本：26.0.0。
         

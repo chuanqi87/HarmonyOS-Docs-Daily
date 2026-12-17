@@ -20,7 +20,7 @@
       {
         "name": "default",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "arkOptions": {
@@ -34,7 +34,7 @@
       {
         "name": "mirror",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "arkOptions": {
@@ -48,7 +48,7 @@
       {
         "name": "product",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "arkOptions": {
@@ -210,25 +210,25 @@ struct Index {
 
 右键点击har模块，在菜单中点击生成BuildProfile文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/5y5FOmryTxGgmV_dz_aomw/zh-cn_image_0000002820681047.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xj92CMvtQeCpo5UJ5tR2OA/zh-cn_image_0000002798750980.png)
  
  
 default模式下初始化的message为defaultMessage。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/cvNQRwY0QaaiIWRAjVMIFA/zh-cn_image_0000002792001092.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/pSDTEyoWRVCo7N1Yr1tSfg/zh-cn_image_0000002827190907.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/OhloG-aUQ76O-4-AfrWaug/zh-cn_image_0000002791841114.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/71W-cUyHQQ29ctC1qp2UHA/zh-cn_image_0000002798591064.png)
  
 通过切换不同的product，可以使用不同的自定义参数来初始化message。
  
 切换product为mirror，可以观察到初始化参数为mirrorMessage。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/-_NtPKtuQdC1hUjUjKPJ3w/zh-cn_image_0000002820721055.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/IqjnsEAXSB20C8E47whlIg/zh-cn_image_0000002827030955.png)
  
 点击不同的Button，message会变为对应的自定义参数：
  
 图1 点击Button1
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/7bxTvWfVQjyp7Ac7otbw9w/zh-cn_image_0000002820681049.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/EdZ9PZi3SJmn-yQihXAqww/zh-cn_image_0000002798591062.png)
  
 图2 点击Button2
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/sQs-TuetSNSTH7B3C4hSPg/zh-cn_image_0000002791841116.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/dID3QuXeRZa4kbE4TZTHBg/zh-cn_image_0000002827030953.png)

@@ -15,7 +15,7 @@
      
 引导用户绑卡页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/jc6P4OGoQoG65Zlh3e98NA/zh-cn_image_0000002793038188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/31Z6GR8IT-avqcckPuA5-w/zh-cn_image_0000002805986616.png)
     
     
      []()[]()     
@@ -37,7 +37,7 @@
      
 开发者接入引导用户绑卡，具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/0Vb4y1CkTZqbQZDr3bcY1Q/zh-cn_image_0000002792878218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/9PnxaVuBShODfsHhT-y0EA/zh-cn_image_0000002834466299.png)
      
 场景1：用户取消绑卡
      
@@ -99,7 +99,7 @@ Payment Kit客户端展示绑卡结果页面。
      []()[]()     
 #### 接口说明
      
-拉起用户绑卡页面接口。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice#requestbindcard)。
+拉起用户绑卡页面接口。具体API说明详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice#requestbindcard)。
      
       
                

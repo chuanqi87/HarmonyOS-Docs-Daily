@@ -181,9 +181,9 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 onQueryBadges(params: QueryBadgesParams): Promise<QueryBadgesResult>
  
-文件管理应用查询指定目录下文件的角标。文件管理器进入目录或刷新文件角标时回调，开发者在此回调中返回需要刷新的文件角标信息。使用Promise异步回调。
+文件管理应用查询指定目录下文件的角标。当文件管理应用查询指定目录下文件的角标时触发，开发者在此回调中返回需要刷新的文件角标信息。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/YH_70CodQ2uV1aZnyUlokQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/bglp69BWRCCV7qFUF1I5sw/note_3.0-zh-cn.png) 
  
 文件角标显示按应用安装顺序决策，仅问询当前设备上先安装的前15个注册文件扩展能力的应用；若同文件目录被多个文件扩展监听，则按此顺序查询，只显示第一个文件扩展类型应用isMemberOf为true的角标。
   
@@ -240,7 +240,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 onQueryMenu(params: QueryMenuParams): Promise<MenuConfig[]>
  
-右键单击菜单时查询扩展菜单配置。用户进入文件管理应用目录或桌面使用右键时调用，限制最多3级菜单。使用Promise异步回调。
+右键单击菜单时查询扩展菜单配置。当用户在文件管理应用目录或桌面单击右键时触发，开发者在此回调中返回菜单配置列表。限制最多3级菜单。使用Promise异步回调。
  
 模型约束：此接口仅可在Stage模型下使用。
  
@@ -295,7 +295,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 onMenuAction(params: MenuActionParams): Promise<void>
  
-菜单项点击处理。当用户点击菜单时，选择应用FileManagerExtensionAbility进行点击后的动作。FileManagerExtensionAbility收到回调后可执行自定义动作。使用Promise异步回调。
+菜单项点击处理。当用户点击菜单项时触发，开发者在此回调中处理自定义动作。使用Promise异步回调。
  
 模型约束：此接口仅可在Stage模型下使用。
  

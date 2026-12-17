@@ -10,14 +10,14 @@
  
 点击通知弹窗中的发送报告，点击确认后向DevEco Studio回传日志信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/DM4Ou2mSSQ22ngu_-KCyQw/zh-cn_image_0000002820721079.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Q0DZelfpQIGvwT_aqy-Z9w/zh-cn_image_0000002827191219.png)
  
 方式二
  
 
 - 请在文件 > 设置 > 应用程序 > 数据共享设置界面，勾选发送使用统计数据，开启数据采集开关。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/RkuxVTMPTdy8HX9A5fvTsQ/zh-cn_image_0000002792001112.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/QP_hqCKOQh-g5iLCl3FFjQ/zh-cn_image_0000002798751292.png)
  
 
 - 在菜单栏单击帮助 > 采集日志与诊断数据，选择并上传相关日志。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/__YB9mT6Qwa1oRUUZZ3BDw/zh-cn_image_0000002820681075.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/2nmGEAaxT1-tq_fiJeNqlA/zh-cn_image_0000002827031271.png)

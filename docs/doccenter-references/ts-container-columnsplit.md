@@ -6,7 +6,7 @@
 
 将子组件纵向布局，并在每个子组件之间插入横向分割线。适用于需要垂直方向上多区域布局且支持动态调整区域大小的场景，如仪表盘界面、可调节高度的上下分区布局等。通过可拖拽的分割线，用户可以灵活调整各区域高度，提升界面交互性和用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mb8UXrmjSxWBH6YHEJadPg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/V3HUHsYLQXKIrh1Bom409Q/note_3.0-zh-cn.png) 
  
 该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -39,7 +39,7 @@ ColumnSplit()
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)外，还支持以下属性：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/7t3jKRQZQKSZPSdyuxaVow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/02dIJ7YNQcq2zjhWesm05Q/note_3.0-zh-cn.png) 
  
 ColumnSplit组件[形状裁剪](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sharp-clipping)的默认值为true。
   
@@ -53,7 +53,7 @@ resizeable(value: boolean)
  
 设置分割线是否可拖拽。设置为true时，用户可拖动分割线调整相邻子组件高度；设置为false时，分割线不可拖动，子组件高度固定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/c2gE1afeS82L3b2_4_xpSg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ApStXpiWS424mh7UyoVAhg/note_3.0-zh-cn.png) 
  
 初始化后，当动态修改[margin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#margin)、[border](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#border)、[padding](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#padding)通用属性导致子组件尺寸大于相邻分割线间距时，不支持拖动分割线改变子组件的高度。
   
@@ -147,7 +147,7 @@ divider(value: ColumnSplitDividerStyle | null)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/9T7ivRXtRhajKR1gdo-_2Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/sxzQUV_VR5SgHJBd2YALig/note_3.0-zh-cn.png) 
  
 与[RowSplit](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-rowsplit)相同，ColumnSplit的分割线可调整上下两侧子组件的高度，子组件的高度调整范围受其最大最小高度限制。
   
@@ -194,7 +194,7 @@ struct ColumnSplitExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/VIlD4I1pSCmJby3E97rirA/zh-cn_image_0000002792878830.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/R7HsCiAVRYGlREq76TJWmQ/zh-cn_image_0000002805987228.gif)
  
   
 []()[]()
@@ -226,4 +226,4 @@ struct ColumnSplitDividerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/8bodSN4nRmeHCepRXdORAA/zh-cn_image_0000002821838735.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/sJYHKYmdQdyn81NE6Yyn3A/zh-cn_image_0000002834466915.png)

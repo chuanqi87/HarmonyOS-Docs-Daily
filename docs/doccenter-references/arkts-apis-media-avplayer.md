@@ -12,7 +12,7 @@
     
 音视频播放开发指导请参考：[使用AVPlayer播放音频(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avplayer-for-playback)和[使用AVPlayer播放视频(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-playback)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/6zsHn1scRF-oSGzksSf2sw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DOYFsZWwTHONtQp-aYYm7w/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -50,7 +50,7 @@ import { media } from '@kit.MediaKit';
           
 1. fd类型播放：fd://xx。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/nEV1vUT4SvmX8BUGcFXhDg/zh-cn_image_0000002821839791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/GRsao1T9RNe05wsYh8tYiA/zh-cn_image_0000002834388237.png)
           
 2. http网络播放：http://xx。
           
@@ -821,7 +821,7 @@ removePlaybackMediaSource(id: string): Promise<void>
      
 从播放器的播放列表中移除指定的媒体源。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/nWlObCzuTMmmeOjInS1lfw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/cZ7LFwwORHeYCTyd2e50Cg/caution_3.0-zh-cn.png)       
        
         
 - 如果该ID在当前播放列表中不存在，将返回错误码。
@@ -2634,7 +2634,7 @@ seek(timeMs: number, mode?:SeekMode): void
      
 跳转到指定播放位置，只能在prepared/playing/paused/completed状态调用，可以通过[on('seekDone')](#onseekdone9)事件确认是否生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/UoUCLqQHTImyULSSfjSgdg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/5rCQgcK9S42WhGKXqq7jng/caution_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，直播场景支持seek。
       
@@ -2806,7 +2806,7 @@ setSpeed(speed: PlaybackSpeed): void
      
 setSpeed使用固定的枚举倍速值，适合标准倍速场景；setPlaybackRate支持任意倍速值且取值范围更大，适合自定义倍速场景。两者功能相同，建议根据API版本和精度需求选择：API version 9-19，使用setSpeed；API version 20及以上且需要精确倍速控制，使用setPlaybackRate。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/TsaWrykwSEmwk9zF9V6OOw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/V7nUCnV-QICRgZ8B7_p3CA/caution_3.0-zh-cn.png)       
        
 直播场景不支持setSpeed。
       
@@ -2914,7 +2914,7 @@ setPlaybackRate(rate: number): void
      
 设置倍速模式。只能在'prepared' | 'playing' | 'paused' | 'completed'状态下调用，在API版本26.0.0及以上的取值范围是[0.125, 8.0]，API版本26.0.0以下的取值范围是[0.125, 4.0]，可以通过[playbackRateDone](#onplaybackratedone20)事件确认是否生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Q8QebUkjRtSjELIb7qk3Rg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Xj-Zr8-8SAmT_xV6YIG_gw/caution_3.0-zh-cn.png)       
        
 直播场景不支持setPlaybackRate。
       
@@ -3071,7 +3071,7 @@ getLoadedTimeRanges(): Promise<Array<Range>>
      
 获取已加载的时间区间段的列表。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-pSHSrW0Spy1tqA4W8XhIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/oNsxq8V5S56qyZm9atIyww/note_3.0-zh-cn.png)       
        
         
 - 对于本地媒体资源，返回的时间区间为0到整个媒体时长。
@@ -3124,7 +3124,7 @@ getSeekableTimeRanges(): Promise<Array<Range>>
      
 获取可跳转的时间区间段的列表。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_ZZVZorbTyaFk4zGCLIE7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/VXmdH8WYT1u3xxIdOuYiew/note_3.0-zh-cn.png)       
        
         
 - 对于本地媒体资源及支持分段请求的媒体资源，返回的时间区间为0到整个媒体时长。
@@ -3473,7 +3473,7 @@ setLoudnessGain(loudnessGain: number): Promise<void>
      
 设置播放器的响度增益。响度是指音频的主观感知强度，响度增益通过调整音频信号的强度来改变感知音量，与setVolume的相对音量调节不同。调用该接口后，响度增益立即生效。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/L52CpXQLRcGNFDN9M6Tbmg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/I9l-4e-9RZyJwpq_a24LEg/note_3.0-zh-cn.png)       
        
         
 - 当播放处于prepared/playing/paused/completed/stopped状态时，可调用该接口。
@@ -3708,7 +3708,7 @@ on(type: 'timeUpdate', callback: Callback<number>): void
      
 监听资源播放当前时间，单位为毫秒（ms），用于刷新进度条当前位置，默认间隔100ms时间上报，因用户操作（seek）产生的时间变化会立刻上报。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Cu4fFSV7RJuOPZ8glEeN4g/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/RixcBA5iRUuPi4_1WuZxrQ/caution_3.0-zh-cn.png)       
        
         
 - 直播场景不支持timeUpdate上报。
@@ -3827,7 +3827,7 @@ on(type: 'durationUpdate', callback: Callback<number>): void
      
 监听资源播放资源的时长，单位为毫秒（ms），用于刷新进度条长度，默认只在prepared上报一次，同时允许一些特殊码流刷新多次时长。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/HKqCvt0ZQ_ee-WJHygiSAg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/iyVSW2JORUiSOD6LjJbwlQ/caution_3.0-zh-cn.png)       
        
 直播场景不支持durationUpdate上报。
       
@@ -4780,7 +4780,7 @@ setSuperResolution(enabled: boolean) : Promise<void>
      
 动态开启/关闭超分辨率（超分）算法。超分辨率是一种视频画质增强技术，可将低分辨率视频提升至更高分辨率显示。可在'initialized' | 'prepared' | 'playing' | 'paused' | 'completed' | 'stopped'状态下调用。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/NKUYCm2ORLKyUF0pTugxgg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KBLOW4K-Toafq_xqEFK01A/note_3.0-zh-cn.png)       
        
         
 - 在调用[prepare()](#prepare9)前先通过[PlaybackStrategy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-i#playbackstrategy12)使能超分。

@@ -37,7 +37,7 @@
 []()[]()
 #### 分栏结构示意图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/C6nU-3VtTMGNic9_hZOVeg/zh-cn_image_0000002825519557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/NtKt-k8nTPyB4LM_eQwlBw/zh-cn_image_0000002807143276.png)
  
   
 []()[]()
@@ -109,7 +109,7 @@
 - 分类筛选：左栏一级分类，右栏二级分类或筛选结果。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/CGObNJcgTTKdtfVG6HrmJQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Fe3KUJUpTC2FK8gjlZQRYg/caution_3.0-zh-cn.png) 
  
 元服务采用锚定模式，左栏始终固定为根页面。对于需要"左栏也随路径推进"的级联场景（如A→B→C时左栏变为B），当前版本不支持，可关注后续多栏模式规划。
   
@@ -147,7 +147,7 @@
 
 当右栏无任何页面展示时（如元服务刚启动、仅有一个首页），右栏会展示默认占位图。开发者可自定义占位图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/PMlBlKY9Q366koFuoakjJw/zh-cn_image_0000002797159558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/4wiZx5qdQJyW0f9R3aWYSA/zh-cn_image_0000002807303210.png)
  
 
 - 文件路径：frameset/placeholder.png

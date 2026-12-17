@@ -91,7 +91,7 @@ static napi_module nativeModule = {
     .reserved = { 0 },
 };
 
-extern "C" __attribute__((constructor)) void RegisterQueueWorkModule()
+extern "C" __attribute__((constructor)) void RegisterEntryModule()
 {
     napi_module_register(&nativeModule);
 }
@@ -170,7 +170,7 @@ static napi_value CreateArkRuntime(napi_env env, napi_callback_info info)
   
 
 - 
-ArkTS导入头文件
+ArkTS导入模块
   
 ```TypeScript
 import testNapi from 'libentry.so';

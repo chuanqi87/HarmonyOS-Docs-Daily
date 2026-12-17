@@ -6,7 +6,7 @@
 
 以垂直列表形式显示的菜单。Menu组件支持配置菜单项、子菜单、图标、分隔线等内容，可用于展示操作选项、功能入口等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/dZsNozQ4SEGc9A2E4hfw2Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ovbZ7EfDRl-XURO5smB_GQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -33,7 +33,7 @@ Menu()
  
 作为菜单的固定容器，无参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/g2Py_pQ7SKyRtB7ZhcbF-A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/wm3zMLvpT0GxxVK74l1QXw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -321,7 +321,7 @@ fontSize(value: Length)
  
 统一设置Menu中所有文本的尺寸。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/FaMubqoWSbCXAA6mTDXljg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/NXdxMp_VSS-JPExhK080_w/note_3.0-zh-cn.png) 
  
 从API version 9开始支持，从API version 10开始废弃，建议使用[font](#font10)代替。
   
@@ -437,7 +437,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/T2geEzUnTlajVP2zu0cmug/zh-cn_image_0000002793039252.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/oQ0h_CnbRpWIYQmI3DaSWQ/zh-cn_image_0000002834387355.png)
  
   
 []()[]()
@@ -513,7 +513,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/mIw7Yaf1Qi-ryopRJ1kRRw/zh-cn_image_0000002792879280.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/VvLsdZhsTqSwg8y8nPTo5A/zh-cn_image_0000002805987666.png)
  
   
 []()[]()
@@ -581,7 +581,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/f44seFvIRiuYTLJOycxw-Q/zh-cn_image_0000002821839187.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/qo9EOQ9jQ_uJa1J8meN7qg/zh-cn_image_0000002834467355.gif)
  
   
 []()[]()
@@ -633,7 +633,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/JzfUHOuLRvqAcYF-U8Wodw/zh-cn_image_0000002821759189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/5hbUUDhZTc2-H6zd4sD6sA/zh-cn_image_0000002806147600.png)
  
   
 []()[]()
@@ -692,4 +692,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/otOftkZPS9-nAv9DpN_qPw/zh-cn_image_0000002793039254.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/UbHze166TTmEFrpo028KbQ/zh-cn_image_0000002834387357.jpg)

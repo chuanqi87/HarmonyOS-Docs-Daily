@@ -159,7 +159,7 @@ OH_AVErrCode OH_VideoMetadata_AppendRoiString(char **roiStrInOut, OH_AVFormat *f
  
 将OH_AVFormat句柄中的感兴趣区域（ROI）配置转化为字符串，并将其追加到目标字符串中。此函数从提供的格式句柄中提取ROI属性（如坐标、量化参数偏移量和语义标签），构建标准的ROI字符串表示，并将其追加到roiStrInOut指向的字符串末尾。如果*roiStrInOut为NULL，则会分配一个新字符串，如果不为NULL，则会重新分配现有字符串的内存以追加新配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/U_q9uyQ8RGGaQujPYk0X8A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/N5dF6HyGS_2jZ6o0fhO0tA/note_3.0-zh-cn.png) 
  
 调用者拥有为*roiStrInOut分配内存的所有权。
  
@@ -190,7 +190,7 @@ OH_AVErrCode OH_VideoMetadata_AppendRoiString(char **roiStrInOut, OH_AVFormat *f
  | 类型  | 说明 
   
  | OH_AVErrCode  | 
-AV_ERR_OK：表示字符串成功转化并追加。
+AV_ERR_OK：表示字符串成功格式化并追加。
  
  AV_ERR_INVALID_VAL：表示roiStrInOut指针或format句柄为NULL，或者格式缺少必需的ROI键。
  
@@ -251,7 +251,7 @@ OH_AVErrCode OH_VideoMetadata_ParseRoiString(const char *roiStr, OH_AVFormat **o
  
 解析ROI字符串并填充调用者提供的OH_AVFormat数组。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ke9XsiikTIq0Bp87tMUIIw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/wTKwyamXQy2axiSTmyLHdQ/note_3.0-zh-cn.png) 
  
 调用者拥有每个成功创建的OH_AVFormat句柄的所有权。返回时，有效的句柄存储在outOwnedFormats数组的前*outCount个元素中。
   

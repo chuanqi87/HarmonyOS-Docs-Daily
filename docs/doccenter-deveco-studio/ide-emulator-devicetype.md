@@ -86,6 +86,8 @@ Tablet
 2in1 Foldable
    | 
 仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+ 
+从26.0.1版本开始，2in1 Foldable品类下新增MateBook Fold S设备型号。
   
  
  | 
@@ -122,6 +124,6 @@ Car
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/6_XvH54gQcOFnLn3DDRv3A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ahJcbYzzSRCfACwotkFEoA/note_3.0-zh-cn.png) 
 
 使用x86模拟器时，C++工程及三方库需要编译出x86_64版本的so，请在工程级或模块级build-profile.json5的externalNativeOptions/abiFilters的值中增加"x86_64"，具体编译配置请参见[externalNativeOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp#section0721057575)。

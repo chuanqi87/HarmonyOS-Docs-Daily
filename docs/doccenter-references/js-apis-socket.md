@@ -6,7 +6,7 @@
     
 本模块提供利用Socket进行数据传输的能力，支持TCPSocket、UDPSocket、WebSocket和TLSSocket。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/w5f2L_zjThWrl_7QMZyEZw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/i9oQp8XfRs2ZeBrgFtT2Jw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -622,7 +622,7 @@ getState(callback: AsyncCallback<SocketStateBase>): void
      
 获取UDPSocket状态。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/-Qo_3TrORa6Tzpg2kQnFbw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/cnjBFyObTGCiw3onV-QUvw/note_3.0-zh-cn.png)       
        
 bind方法调用成功后，才可调用此方法。
       
@@ -689,7 +689,7 @@ getState(): Promise<SocketStateBase>
      
 获取UDPSocket状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/aDO-4OYFSza_WO9gzTHpog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/AQ3u9tLUSZ6oFNBrodM3oQ/note_3.0-zh-cn.png)       
        
 bind方法调用成功后，才可调用此方法。
       
@@ -754,7 +754,7 @@ getSocketFd(): Promise<number>
      
 获取UDPSocket的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/QmsGLe4UTIyN59ubGRGdEA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/E4kSjUnbSkaLhLb8ShJ6-w/note_3.0-zh-cn.png)       
        
         
 - [bind](#bind)方法调用成功后，才可调用此方法。
@@ -824,7 +824,7 @@ setExtraOptions(options: UDPExtraOptions, callback: AsyncCallback<void>): void
      
 设置UDPSocket连接的其他属性。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/v5SWeZRZRZWd9lFAMlkSQA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/U-z6ISeTQxyKXKW-7b5_mw/note_3.0-zh-cn.png)       
        
 bind方法调用成功后，才可调用此方法。
       
@@ -903,7 +903,7 @@ setExtraOptions(options: UDPExtraOptions): Promise<void>
      
 设置UDPSocket连接的其他属性。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/XbGBy9auRBSo6AcQWcmnnQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/NYuRZMYYTe-_VxXB7nHv7w/note_3.0-zh-cn.png)       
        
 bind方法调用成功后，才可调用此方法。
       
@@ -988,7 +988,7 @@ getLocalAddress(): Promise<NetAddress>
      
 获取UDP连接的本地Socket地址。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/c5DjrzyoRm24Z11KZbBL-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/2LfwttoqTLO96-rmTCv8FQ/note_3.0-zh-cn.png)       
        
 bind方法调用成功后，才可调用此方法。
       
@@ -1522,7 +1522,7 @@ setReuseAddress(reuse: boolean): void
      
 设置多播Socket是否支持地址复用。使用同步方式调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/tzCTQF4KQcOoXbzzKc5gQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/M6dimLZGSWaEmDFc5tq-fg/note_3.0-zh-cn.png)       
        
 用于控制多播Socket绑定端口时是否开启地址复用能力。
        
@@ -1580,7 +1580,7 @@ addMembership(multicastAddress: NetAddress, callback: AsyncCallback<void>): void
      
 加入多播组。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/UMahF9v5QoeIfzuavLp4yA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/3fNPK-v6RCmPdvtGPYpQzw/note_3.0-zh-cn.png)       
        
 多播使用的IP地址属于特定的范围（例如224.0.0.0到239.255.255.255）。
        
@@ -1651,7 +1651,7 @@ addMembership(multicastAddress: NetAddress): Promise<void>
      
 加入多播组。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/TNMeHkZ1Q9iFki2vPuhz8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/9nlEPf59R4yG5A64_ZNyZg/note_3.0-zh-cn.png)       
        
 多播使用的IP地址属于特定的范围（例如224.0.0.0到239.255.255.255）。
        
@@ -1726,7 +1726,7 @@ dropMembership(multicastAddress: NetAddress, callback: AsyncCallback<void>): voi
      
 退出多播组。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/eu3yoaJTSYS9EYQP0j7DvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/bnMNG99XRy28dHzlPGGtAA/note_3.0-zh-cn.png)       
        
 多播使用的IP地址属于特定的范围（例如224.0.0.0到239.255.255.255）。
        
@@ -1795,7 +1795,7 @@ dropMembership(multicastAddress: NetAddress): Promise<void>
      
 退出多播组。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/MEsQGSGbQPmzmAYYTABtdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/x9hqVF0dQxmhnNcw2c1hrQ/note_3.0-zh-cn.png)       
        
 多播使用的IP地址属于特定的范围（例如224.0.0.0到239.255.255.255）。
        
@@ -1870,7 +1870,7 @@ setMulticastTTL(ttl: number, callback: AsyncCallback<void>): void
      
 设置多播通信时数据包在网络传输过程中路由器最大跳数。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/KO8DenJITkSgteMDTlntSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/7z11q_ueRp-NKCC-aBpJ9g/note_3.0-zh-cn.png)       
        
 用于限制数据包在网络中传输时能够经过的最大路由器跳数的字段，TTL (Time to live)。
        
@@ -1936,7 +1936,7 @@ setMulticastTTL(ttl: number): Promise<void>
      
 设置多播通信时数据包在网络传输过程中路由器最大跳数。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/09V1NXfsQxK5MmuzqaJVOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/UA8pQSErT0OLbv9zaXq4cA/note_3.0-zh-cn.png)       
        
 用于限制数据包在网络中传输时能够经过的最大路由器跳数的字段，TTL (Time to live)。
        
@@ -2007,7 +2007,7 @@ getMulticastTTL(callback: AsyncCallback<number>): void
      
 获取数据包在网络传输过程中路由器最大跳数(TTL)的值。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/9DzHrJRkTxSljeGG3UhEug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/W673cc4XS3CnrncTqpzpUQ/note_3.0-zh-cn.png)       
        
 用于限制数据包在网络中传输时能够经过的最大路由器跳数的字段，TTL (Time to live)。
        
@@ -2068,7 +2068,7 @@ getMulticastTTL(): Promise<number>
      
 获取数据包在网络传输过程中路由器最大跳数(TTL)的值。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/a7eLNr-MRW2fYz4V7Dc79w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/88Z6RyBnSNGkyfMCoT7TTw/note_3.0-zh-cn.png)       
        
 用于限制数据包在网络中传输时能够经过的最大路由器跳数的字段，TTL (Time to live)。
        
@@ -2127,7 +2127,7 @@ setLoopbackMode(flag: boolean, callback: AsyncCallback<void>): void
      
 设置多播通信中的环回模式标志位。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/rTuSJxTSTL2shcIikCpihQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/1slAKr2-QmCkCyVYBtfMuw/note_3.0-zh-cn.png)       
        
 用于设置环回模式，开启或关闭两种状态，默认为开启状态。
        
@@ -2188,7 +2188,7 @@ setLoopbackMode(flag: boolean): Promise<void>
      
 设置多播通信中的环回模式标志位。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/W3EMWP-kQBikMDeKJi3nfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/rEEGnN3KRO6lN1DoG722xw/note_3.0-zh-cn.png)       
        
 用于设置环回模式，开启或关闭两种状态，默认为开启状态。
        
@@ -2255,7 +2255,7 @@ getLoopbackMode(callback: AsyncCallback<boolean>): void
      
 获取多播通信中的环回模式状态。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/VepAJlXkRr23qus6GxApzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/GIpBjA4eQ2SEw0C_wp5kzw/note_3.0-zh-cn.png)       
        
 用于获取当前环回模式开启或关闭的状态。
        
@@ -2314,7 +2314,7 @@ getLoopbackMode(): Promise<boolean>
      
 获取多播通信中的环回模式状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/4txfcQ2uQROt7TxfSnC25g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/D-wjSZ1jTJ-QpWEnUDkPmg/note_3.0-zh-cn.png)       
        
 用于获取当前环回模式开启或关闭的状态。
        
@@ -2371,7 +2371,7 @@ getSocketFd(): Promise<number>
      
 获取MulticastSocket的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/qN4eJ_ODTNCKHXzCqoNUrw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/qGXvZirQTlOEIP_nf5WfNA/note_3.0-zh-cn.png)       
        
         
 - [bind](#bind)方法调用成功后，才可调用此方法。
@@ -2476,7 +2476,7 @@ bind(address: NetAddress, callback: AsyncCallback<void>): void
      
 绑定IP地址和端口，端口可以指定为0由系统随机分配或由用户指定为其它非0端口。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/q09KHPYKQDKJ5fVEw0rpRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/k0aDN3AdRGS0RqEHqUytew/note_3.0-zh-cn.png)       
        
 bind方法如果因为端口冲突而执行失败，则会由系统随机分配端口号。
        
@@ -2544,7 +2544,7 @@ bind(address: NetAddress): Promise<void>
      
 绑定IP地址和端口，端口可以指定为0由系统随机分配或由用户指定为其它非0端口。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/GsfoIhZMSFqMiOdKSoRzUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/x9P0HUOZQjmoYgepp4BWEQ/note_3.0-zh-cn.png)       
        
 bind方法如果因为端口冲突而执行失败，则会由系统随机分配端口号。
        
@@ -2618,7 +2618,7 @@ connect(options: TCPConnectOptions, callback: AsyncCallback<void>): void
      
 连接到指定的IP地址和端口。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Y5c8kHV9T5y5QeUQZHVmlA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/lziLjGDfQL6knX_s7_AbYg/note_3.0-zh-cn.png)       
        
 在没有执行tcp.bind的情况下，也可以直接调用该接口完成与TCP服务端的连接
       
@@ -2769,7 +2769,7 @@ connect(options: TCPConnectOptions): Promise<void>
      
 连接到指定的IP地址和端口。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/sdOecqrMQR2Yt4wVm8568g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/mCY4x0lTRGSvw7WNatzTCg/note_3.0-zh-cn.png)       
        
 在没有执行tcp.bind的情况下，也可以直接调用该接口完成与TCP服务端的连接。
       
@@ -2924,7 +2924,7 @@ send(options: TCPSendOptions, callback: AsyncCallback<void>): void
      
 通过TCPSocket连接发送数据。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Vyi8Bo6zSWK2v2R9ZXKblw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/_6GaKME8QNKQZ3HOJxrcpg/note_3.0-zh-cn.png)       
        
 connect方法调用成功后，才可调用此方法。该接口为耗时操作，请在Worker线程或taskpool线程调用该接口。
       
@@ -2998,7 +2998,7 @@ send(options: TCPSendOptions): Promise<void>
      
 通过TCPSocket连接发送数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/zrccgIQASWW19I1C2zxEbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/8xvzlIzuQyK7a67Y4z9dIw/note_3.0-zh-cn.png)       
        
 connect方法调用成功后，才可调用此方法。该接口为耗时操作，请在Worker线程或taskpool线程调用该接口。
       
@@ -3178,7 +3178,7 @@ getRemoteAddress(callback: AsyncCallback<NetAddress>): void
      
 获取对端Socket地址。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/aiNg6Wv3T9SnAy-5PD-JCg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/jNy3JhlRShWz0y-jQpUc2A/note_3.0-zh-cn.png)       
        
 connect方法调用成功后，才可调用此方法。
       
@@ -3245,7 +3245,7 @@ getRemoteAddress(): Promise<NetAddress>
      
 获取对端Socket地址。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/fHmMFFMATN-HdtVK-SG7WQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ploHL6rhTlGyYwe7Zw7ceQ/note_3.0-zh-cn.png)       
        
 connect方法调用成功后，才可调用此方法。
       
@@ -3312,7 +3312,7 @@ getState(callback: AsyncCallback<SocketStateBase>): void
      
 获取TCPSocket状态。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/wZwNKB-1QrqbGH9B5p5MqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/4xiQZBO0S6-m8gs9RQBydQ/note_3.0-zh-cn.png)       
        
 bind或connect方法调用成功后，才可调用此方法。
       
@@ -3379,7 +3379,7 @@ getState(): Promise<SocketStateBase>
      
 获取TCPSocket状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/PMYYXxk_QCOctLHl2meY1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/eKqJ_0abQfKaZ38yyfcQjA/note_3.0-zh-cn.png)       
        
 bind或connect方法调用成功后，才可调用此方法。
       
@@ -3446,7 +3446,7 @@ getSocketFd(callback: AsyncCallback<number>): void
      
 获取TCPSocket的文件描述符。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/jXW4q6KMTXG0eZHUkivvtQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/BlwwbpmISWiRX6wSQh-6Sg/note_3.0-zh-cn.png)       
        
         
 - bind或connect方法调用成功后，才可调用此方法。
@@ -3503,7 +3503,7 @@ getSocketFd(): Promise<number>
      
 获取TCPSocket的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/KFiGJw5HRnSm35iEyVt25A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/zrQuPPT2Tt2qcRXiY6pS_w/note_3.0-zh-cn.png)       
        
         
 - bind或connect方法调用成功后，才可调用此方法。
@@ -3559,7 +3559,7 @@ setExtraOptions(options: TCPExtraOptions, callback: AsyncCallback<void>): void
      
 设置TCPSocket连接的其他属性。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/a119LqiqQYmbNmQq5jYF0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/RmefEiRzQl22jq2YY7YFrA/note_3.0-zh-cn.png)       
        
 bind或connect方法调用成功后，才可调用此方法。
       
@@ -3647,7 +3647,7 @@ setExtraOptions(options: TCPExtraOptions): Promise<void>
      
 设置TCPSocket连接的其他属性。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8pNJABkBRMuaA9DRd8Hc-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/3inpfPZMR2KZEdwynhL95g/note_3.0-zh-cn.png)       
        
 bind或connect方法调用成功后，才可调用此方法。
       
@@ -3741,7 +3741,7 @@ getLocalAddress(): Promise<NetAddress>
      
 获取TCPSocket的本地Socket地址。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ccP4V450QmGo9clRbLPStw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/yXTdcACTR46Vhjfb751YCw/note_3.0-zh-cn.png)       
        
 bind方法调用成功后，才可调用此方法。
       
@@ -4169,7 +4169,7 @@ listen(address: NetAddress, callback: AsyncCallback<void>): void
      
 绑定IP地址和端口，端口可以指定或由系统随机分配。监听并接受与此套接字建立的TCPSocket连接。该接口使用多线程并发处理客户端的数据。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/4X8Yq4eDQ_uZU_UT3ULcXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/9G9zUXhwT62UU7WLDxqjYQ/note_3.0-zh-cn.png)       
        
 服务端使用该方法完成bind，listen，accept操作，bind方法失败会由系统随机分配端口号。
       
@@ -4244,7 +4244,7 @@ listen(address: NetAddress): Promise<void>
      
 绑定IP地址和端口，端口可以指定或由系统随机分配。监听并接受与此套接字建立的TCPSocket连接。该接口使用多线程并发处理客户端的数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/omEuGl7sQXGr9F2jsnLjVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/sClr2YXCTWSSGbtVLNyZAA/note_3.0-zh-cn.png)       
        
 服务端使用该方法完成bind，listen，accept操作，bind方法失败会由系统随机分配端口号。
       
@@ -4325,7 +4325,7 @@ getState(callback: AsyncCallback<SocketStateBase>): void
      
 获取TCPSocketServer状态。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/15z5qzIhQ7SGCfCShP126A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/0lrb2slBTfWmatQ8bw0vzQ/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -4399,7 +4399,7 @@ getState(): Promise<SocketStateBase>
      
 获取TCPSocketServer状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/i8YUOpuJRaa5eMwVWqOtIw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yiyyiHVLSxSc1ZcNEgmycw/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -4469,7 +4469,7 @@ getSocketFd(): Promise<number>
      
 获取TCPSocketServer监听端口绑定的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/HVCpZdfOQ92EWDoEsaAyKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/QnYqywy6Qte7eCr4OlJe_A/note_3.0-zh-cn.png)       
        
         
 - [listen](#listen10)方法调用成功后，才可调用此方法。多次调用listen时，会获取最新监听端口绑定的文件描述符。
@@ -4539,7 +4539,7 @@ setExtraOptions(options: TCPExtraOptions, callback: AsyncCallback<void>): void
      
 设置TCPSocketServer连接的其他属性。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/owu_VZeSSlmoCCJ_BrmfVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/3WWW1dOTRAK_XKafAf_i_w/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -4631,7 +4631,7 @@ setExtraOptions(options: TCPExtraOptions): Promise<void>
      
 设置TCPSocketServer连接的其他属性。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/sfb8fTGZQf-zqvCvVPLU6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/iFb86oe1RfmhImp8iBxH2A/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -4730,7 +4730,7 @@ getLocalAddress(): Promise<NetAddress>
      
 获取TCPSocketServer的本地Socket地址。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/gVSFqCS-RRqqc_3g-mqhhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/v7ozYc8cSx-NyHDrqbssdg/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -4795,7 +4795,7 @@ on(type: 'connect', callback: Callback<TCPSocketConnection>): void
      
 订阅TCPSocketServer的连接事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/w_Fcp2IXQWygJmR_ulLr4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/KvPo8Hn6SB6yqZgc5m8zSw/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -4923,7 +4923,7 @@ on(type: 'error', callback: ErrorCallback): void
      
 订阅TCPSocketServer连接的error事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/1Qqpd1ViR_CRBM2vcr1eOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/5A-86I4aT0ui0-FzzicFfQ/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -5051,7 +5051,7 @@ close(): Promise<void>
      
 TCPSocketServer停止监听并释放通过[listen](#listen10)方法绑定的端口。若多次调用[listen](#listen10)方法，再调用此方法时会释放TCPSocketServer的所有监听端口。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Su4_zgMIRtmb3a6qP_qS0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/3xXhydmpQPyelUGFrm5WjQ/note_3.0-zh-cn.png)       
        
 该方法不会关闭已有连接。如需关闭，请调用[TCPSocketConnection](#tcpsocketconnection10)的[close](#close10)方法。
       
@@ -5116,7 +5116,7 @@ tcpServer.listen(listenAddr).then(() => {
      
 TCPSocketConnection连接，即TCPSocket客户端与服务端的连接。在调用TCPSocketConnection的方法前，需要先获取TCPSocketConnection对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/XhCptXlWS-muq_BabZzlAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/OlbeHgtySWirGEsuhvHs6w/note_3.0-zh-cn.png)       
        
 客户端与服务端成功建立连接后，才能通过返回的TCPSocketConnection对象调用相应的接口。
       
@@ -5144,7 +5144,7 @@ send(options: TCPSendOptions, callback: AsyncCallback<void>): void
      
 通过TCPSocketConnection连接发送数据。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/qOwXRcOzR3mrzrLoO5vgqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/OjdW9EKFS62mST8w7FKmEQ/note_3.0-zh-cn.png)       
        
 与客户端建立连接后，才可调用此方法。
       
@@ -5207,7 +5207,7 @@ send(options: TCPSendOptions): Promise<void>
      
 通过TCPSocketConnection连接发送数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/8WNc9kDVSAyaS0fosVgrDQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/kL0kmeCYS3uhAadwRaUUHg/note_3.0-zh-cn.png)       
        
 与客户端建立连接后，才可调用此方法。
       
@@ -5390,7 +5390,7 @@ getRemoteAddress(callback: AsyncCallback<NetAddress>): void
      
 获取对端Socket地址。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/8LMvpLx4Tx-8SYBAz-BXCw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/pfrXpa2WRjub2eNOFhq57Q/note_3.0-zh-cn.png)       
        
 与客户端建立连接后，才可调用此方法。
       
@@ -5454,7 +5454,7 @@ getRemoteAddress(): Promise<NetAddress>
      
 获取对端Socket地址。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/_9sWP1m-TdGXxvtrv5C3zQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/nkeC1N3bTQKVIXuwIkeb9Q/note_3.0-zh-cn.png)       
        
 与客户端建立连接后，才可调用此方法。
       
@@ -5589,7 +5589,7 @@ getSocketFd(): Promise<number>
      
 获取TCPSocketConnection连接的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/FUiARKQKSIe0wA1h_W5luw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/avsx6UMoRZC4CGue4uj2aQ/note_3.0-zh-cn.png)       
        
         
 - 与客户端建立连接后，才可调用此方法。
@@ -6017,7 +6017,7 @@ bind(address: LocalAddress): Promise<void>;
      
 绑定本地套接字文件的路径。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Z02xaPbgR9azjezl_G4E4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/BmGhTyUETfevO1rQXnrqLA/note_3.0-zh-cn.png)       
        
 bind方法可以使客户端确保有个明确的本地套接字路径，显式的绑定一个本地套接字文件。
        
@@ -6067,7 +6067,7 @@ bind方法在本地套接字通信中非必须。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/p2oEaezdRhmNMUYOXV-ryA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/QaiaG9osSvCZ0R7Qo4Q97Q/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6098,7 +6098,7 @@ connect(options: LocalConnectOptions): Promise<void>
      
 连接到指定的套接字文件。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/7IZS-J8iSpiyq8JPKK6aVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/t-AFNgh8QwmZWyEmyJTQOg/note_3.0-zh-cn.png)       
        
 在没有执行localsocket.bind的情况下，也可以直接调用该接口完成与LocalSocket服务端的连接。
       
@@ -6148,7 +6148,7 @@ connect(options: LocalConnectOptions): Promise<void>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/8duC4qHbTR-1QaQP93s_ww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/zQxVUaGXRQW0eKl-tvhtzA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6183,7 +6183,7 @@ send(options: LocalSendOptions): Promise<void>
      
 通过LocalSocket连接发送数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Vr2F0T5CS1OYd4VETW25nQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ZaCU6OugQp-881ETgBqWUg/note_3.0-zh-cn.png)       
        
 connect方法调用成功后，才可调用此方法。
       
@@ -6227,7 +6227,7 @@ connect方法调用成功后，才可调用此方法。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/xFcdrbzBS7Ok-K7GAQQaEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/zHDmMEKfR1mNR_eIfSFchA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6316,7 +6316,7 @@ getState(): Promise<SocketStateBase>
      
 获取LocalSocket状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/znF_vGsfQCq1VcGQaF1sjw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Cws6RYtBT5aymQyUGI4BCQ/note_3.0-zh-cn.png)       
        
 bind或connect方法调用成功后，才可调用此方法。
       
@@ -6336,7 +6336,7 @@ bind或connect方法调用成功后，才可调用此方法。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/aFoI1ryiTOmR8yOVs9mZyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Ja-wnml6Rt2H86WLszaKHQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6376,7 +6376,7 @@ getSocketFd(): Promise<number>
      
 获取LocalSocket的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/zMZQsT-hT-Gq636fACGr-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/2-D8PBZESoGTe9mChtNdhQ/note_3.0-zh-cn.png)       
        
         
 - bind或connect方法调用成功后，才可调用此方法。
@@ -6402,7 +6402,7 @@ getSocketFd(): Promise<number>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NhfQf0BKSyi-fES9YHRoIQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/SkCOKSdgSyqZhU-mLiCzuw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6442,7 +6442,7 @@ setExtraOptions(options: ExtraOptionsBase): Promise<void>
      
 设置LocalSocket的套接字属性。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Ku0zQ852TvicmaQ65G2Qew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/LZJDMjt-T9agl58VxXeosw/note_3.0-zh-cn.png)       
        
 bind或connect方法调用成功后，才可调用此方法。
       
@@ -6486,7 +6486,7 @@ bind或connect方法调用成功后，才可调用此方法。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/fGV-4PNtTjyHqFUALBJwfw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/n4k_nBKqQnKcdcIYN0eTow/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6531,7 +6531,7 @@ getExtraOptions(): Promise<ExtraOptionsBase>;
      
 获取LocalSocket的套接字属性。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2wTOlqNvRXulszJWReytJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/TQPDKHzIQyyNInrdjkGFqQ/note_3.0-zh-cn.png)       
        
 bind或connect方法调用成功后，才可调用此方法。
       
@@ -6563,7 +6563,7 @@ bind或connect方法调用成功后，才可调用此方法。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/XuSvDcyKRFm9dUykK7O9_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/MBurr6W_TnSZusxswLP_Ug/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6588,7 +6588,7 @@ client.connect(connectOpt).then(() => {
   client.getExtraOptions().then((options : socket.ExtraOptionsBase) => {
     console.info('options: ' + JSON.stringify(options));
   }).catch((err: Object) => {
-    console.error('setExtraOptions fail: ' + JSON.stringify(err));
+    console.error('getExtraOptions fail: ' + JSON.stringify(err));
   });
 }).catch((err: Object) => {
   console.error('connect fail: ' + JSON.stringify(err));
@@ -6603,7 +6603,7 @@ getLocalAddress(): Promise<string>
      
 获取LocalSocket的本地Socket地址。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/F_u-Sm1hS6i8NexV37Pb6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ftlXYentTcysckYsYMuW8w/note_3.0-zh-cn.png)       
        
 bind方法调用成功后，才可调用此方法。
       
@@ -6639,7 +6639,7 @@ bind方法调用成功后，才可调用此方法。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/MZKX88yuRu2BAXY6vLa49g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/yraozkwiRVecsTHIG2FK0g/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -6711,9 +6711,9 @@ let client: socket.LocalSocket = socket.constructLocalSocketInstance();
 client.on('message', (value: socket.LocalSocketMessageInfo) => {
   const uintArray = new Uint8Array(value.message)
   let messageView = '';
-  for (let i = 0; i < uintArray.length; i++) {
-    messageView += String.fromCharCode(uintArray[i]);
-  }
+  uintArray.forEach((code: number) => {
+    messageView += String.fromCharCode(code);
+  });
   console.info('total: ' + JSON.stringify(value));
   console.info('message information: ' + messageView);
 });
@@ -6763,9 +6763,9 @@ let messageView = '';
 let callback = (value: socket.LocalSocketMessageInfo) => {
   const uintArray = new Uint8Array(value.message)
   let messageView = '';
-  for (let i = 0; i < uintArray.length; i++) {
-    messageView += String.fromCharCode(uintArray[i]);
-  }
+  uintArray.forEach((code: number) => {
+    messageView += String.fromCharCode(code);
+  });
   console.info('total: ' + JSON.stringify(value));
   console.info('message information: ' + messageView);
 }
@@ -7191,7 +7191,7 @@ listen(address: LocalAddress): Promise<void>
      
 绑定本地套接字文件，监听并接受与此套接字建立的LocalSocket连接。该接口使用多线程并发处理客户端的数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/8W92Ku_kRdiLfevHxetTDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/uTYXUCE_TESFsObQLS0ybA/note_3.0-zh-cn.png)       
        
 服务端使用该方法完成bind，listen，accept操作，传入套接字文件路径，调用此接口后会自动生成本地套接字文件。
       
@@ -7241,7 +7241,7 @@ listen(address: LocalAddress): Promise<void>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/3qw8rJ-mS46bUpUqwnMkSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/zElIf1T8QaqCdq06xDPMHQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -7272,7 +7272,7 @@ getState(): Promise<SocketStateBase>
      
 获取LocalSocketServer状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/y868GCJaQ-aGl0tGk--MFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/-jGp01xaTOeyIoWkHD7HjQ/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -7292,7 +7292,7 @@ listen方法调用成功后，才可调用此方法。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/vkxM8wq4RaKUOIZA3CmQSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/uqyyoQ98T4idGEwhkE37Xw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -7329,7 +7329,7 @@ setExtraOptions(options: ExtraOptionsBase): Promise<void>
      
 设置LocalSocketServer连接的套接字属性。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/QcSnXFNRQY2Ms8BGb2Ze4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/0qTmxpWQTuiZ5WGgrfosSw/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -7373,7 +7373,7 @@ listen方法调用成功后，才可调用此方法。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/HgtB1tQ_SUa3JeqUtp17Gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/rTtne2fcQbubSWugIyeDFA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -7415,7 +7415,7 @@ getExtraOptions(): Promise<ExtraOptionsBase>;
      
 获取LocalSocketServer中连接的套接字的属性。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/FdGYLdXhSgeropiu9dV_uw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/MVQyZ8iHS3qGHY2FgktImw/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -7447,7 +7447,7 @@ listen方法调用成功后，才可调用此方法。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/XcaccZ5pQ7iY9dJbLdPBuw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZYHYTsT5TV2UYuLRTxCM6g/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -7483,7 +7483,7 @@ getLocalAddress(): Promise<string>
      
 获取LocalSocketServer中本地Socket地址。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ChdiTPnsTvmEmgni1CqOYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/PQbcs3j9TN6MBJE9o9uj4w/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -7519,7 +7519,7 @@ listen方法调用成功后，才可调用此方法。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/UkFxBQ3RRoqxPrkYz73JpQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/WoSqXKLXQLe8of-wS6W1ZA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -7556,7 +7556,7 @@ getSocketFd(): Promise<number>
      
 获取LocalSocketServer监听端口绑定的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/0_z-D94qSouJUykrRm-SCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/DPlbwn-ATaOdWyht5R2OpQ/note_3.0-zh-cn.png)       
        
         
 - [listen](#listen11)方法调用成功后，才可调用此方法。
@@ -7582,7 +7582,7 @@ getSocketFd(): Promise<number>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/9eX3E5MERs6PwwgKvt384A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/QdJXYN39Qgi9gz76eGiKJw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -7619,7 +7619,7 @@ on(type: 'connect', callback: Callback<LocalSocketConnection>): void
      
 订阅LocalSocketServer的连接事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ImnYu12hTGaMTmr3nxJujw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/P13-Y_38T1iYaztpicq2jQ/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -7723,7 +7723,7 @@ on(type: 'error', callback: ErrorCallback): void
      
 订阅LocalSocketServer连接的error事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/EMKuK0EeRHywORqpYx9xPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/M6Mp4SrxRY23NRQMF1KQUg/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -7823,7 +7823,7 @@ close(): Promise<void>
      
 LocalSocketServer停止监听并释放通过[listen](#listen11)方法绑定的监听端口。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/rIs0KJVNS66VelhZhL3Bww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/un7Ivc74TqyQAHnWkoemsQ/note_3.0-zh-cn.png)       
        
 该方法不会关闭已有连接。如需关闭，请调用[LocalSocketConnection](#localsocketconnection11)的[close](#close11-1)方法。
       
@@ -7855,7 +7855,7 @@ LocalSocketServer停止监听并释放通过[listen](#listen11)方法绑定的�
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/V9DOxXUDR1euq6uR51Tx-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/hyTzyR67QjGPI_IOninXTA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -7891,7 +7891,7 @@ localserver.listen(addr).then(() => {
      
 LocalSocketConnection连接，即LocalSocket客户端与服务端的会话连接。在调用LocalSocketConnection的方法前，需要先获取LocalSocketConnection对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/SVJFqMlkQu2rrgSCzt5nrg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/AHqHdPqFQuKkmA2TPCUA7A/note_3.0-zh-cn.png)       
        
 客户端与服务端成功建立连接后，才能通过返回的LocalSocketConnection对象调用相应的接口。
       
@@ -7919,7 +7919,7 @@ send(options: LocalSendOptions): Promise<void>
      
 通过LocalSocketConnection连接对象发送数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/547DsXcgQNyhmsprPav8MQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/5Y193PbTStmQ9JEyVmBCBw/note_3.0-zh-cn.png)       
        
 服务端与客户端建立连接后，服务端通过connect事件回调得到LocalSocketConnection连接对象后，才可使用连接对象调用此方法。
       
@@ -8065,7 +8065,7 @@ getLocalAddress(): Promise<string>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/SVfpDAqzQxGOfY6VwRokkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/lZ16_447S7qkAftSGF5DnA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -8109,7 +8109,7 @@ getSocketFd(): Promise<number>
      
 获取LocalSocketConnection连接的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/PAbgWXf3Qf2F96eB6HvUQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/WW2LfqEtRL2leBqYGD8sfQ/note_3.0-zh-cn.png)       
        
         
 - 成功建立连接后，才可调用此方法。
@@ -8135,7 +8135,7 @@ getSocketFd(): Promise<number>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/F-uGFvcZTzuqOozzeeMLyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/PanSvOngRrycWzlQY0LQSQ/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -8201,7 +8201,7 @@ on(type: 'message', callback: Callback<LocalSocketMessageInfo>): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ZtwZ7ZAeRfWGkMUNp07VFw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/7vDt1wp5SDm5QQ2PvleWVw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -8211,28 +8211,40 @@ on(type: 'message', callback: Callback<LocalSocketMessageInfo>): void
 import { socket } from '@kit.NetworkKit';
 import { common } from '@kit.AbilityKit';
 
-let server: socket.LocalSocketServer = socket.constructLocalSocketServerInstance();
-let context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
-let sandboxPath: string = context.filesDir + '/testSocket';
-let listenAddr: socket.LocalAddress = {
-  address: sandboxPath
-}
-server.listen(listenAddr).then(() => {
-  console.info("listen success");
-}).catch((err: Object) => {
-  console.error("listen fail: " + JSON.stringify(err));
-});
-server.on('connect', (connection: socket.LocalSocketConnection) => {
-  connection.on('message', (value: socket.LocalSocketMessageInfo) => {
-    const uintArray = new Uint8Array(value.message);
-    let messageView = '';
-    for (let i = 0; i < uintArray.length; i++) {
-      messageView += String.fromCharCode(uintArray[i]);
+@Entry
+@Component
+struct Index {
+  aboutToAppear(): void {
+    let server: socket.LocalSocketServer = socket.constructLocalSocketServerInstance();
+    let context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
+    let sandboxPath: string = context.filesDir + '/testSocket';
+    let listenAddr: socket.LocalAddress = {
+      address: sandboxPath
     }
-    console.info('total: ' + JSON.stringify(value));
-    console.info('message information: ' + messageView);
-  });
-});
+    server.listen(listenAddr).then(() => {
+      console.info("listen success");
+    }).catch((err: Object) => {
+      console.error("listen fail: " + JSON.stringify(err));
+    });
+    server.on('connect', (connection: socket.LocalSocketConnection) => {
+      connection.on('message', (value: socket.LocalSocketMessageInfo) => {
+        const uintArray = new Uint8Array(value.message);
+        let messageView = '';
+        uintArray.forEach((code: number) => {
+          messageView += String.fromCharCode(code);
+        });
+        console.info('total: ' + JSON.stringify(value));
+        console.info('message information: ' + messageView);
+      });
+    });
+  }
+
+  build() {
+    Column() {
+      Text('LocalSocketServer')
+    }
+  }
+}
 ```
     
     
@@ -8278,9 +8290,9 @@ let server: socket.LocalSocketServer = socket.constructLocalSocketServerInstance
 let callback = (value: socket.LocalSocketMessageInfo) => {
   const uintArray = new Uint8Array(value.message)
   let messageView = '';
-  for (let i = 0; i < uintArray.length; i++) {
-    messageView += String.fromCharCode(uintArray[i]);
-  }
+  uintArray.forEach((code: number) => {
+    messageView += String.fromCharCode(code);
+  });
   console.info('total: ' + JSON.stringify(value));
   console.info('message information: ' + messageView);
 }
@@ -8532,7 +8544,7 @@ constructTLSSocketInstance(tcpSocket: TCPSocket): TLSSocket
      
 将TCPSocket升级为TLSSocket，创建并返回一个TLSSocket对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/00wO2HfDQRKF-OBK7BuVvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/cZEqI8LeSiauAf8H8sae7A/note_3.0-zh-cn.png)       
        
 需要确保TCPSocket已连接，并且当前已经没有传输数据，再调用constructTLSSocketInstance升级TLSSocket。当升级成功后，无需对TCPSocket对象调用close方法。
       
@@ -8620,7 +8632,7 @@ bind(address: NetAddress, callback: AsyncCallback<void>): void
      
 绑定IP地址和端口。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/jav-xNnMSO2u7xYzBO6PUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/jy6daseiSJOduRoNZCyZLA/note_3.0-zh-cn.png)       
        
 如果TLSSocket对象是通过TCPSocket对象升级创建的，可以不用执行bind方法。
       
@@ -8688,7 +8700,7 @@ bind(address: NetAddress): Promise<void>
      
 绑定IP地址和端口。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Zh0_h8DUTcGROBTZ1ubM0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Zuz8o7-6T3WBZ1k8KLdXfg/note_3.0-zh-cn.png)       
        
 如果TLSSocket对象是通过TCPSocket对象升级创建的，可以不用执行bind方法。
       
@@ -9052,7 +9064,7 @@ on(type: 'message', callback: Callback<SocketMessageInfo>): void
      
 订阅TLSSocket连接的接收消息事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/0nR0BYuvQ_WyqkjR2r9cuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Ig7ds69_TiigsDOS88KbJg/note_3.0-zh-cn.png)       
        
 bind方法调用成功后，才可调用此方法。
       
@@ -9178,7 +9190,7 @@ on(type: 'connect' | 'close', callback: Callback<void>): void
      
 订阅TLSSocket的连接事件或关闭事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/I8TfPtYVQTCuLx4f4bFMqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/iaJBW4F7SKeESPfozC55KA/note_3.0-zh-cn.png)       
        
 bind方法调用成功后，才可调用此方法。
       
@@ -9308,7 +9320,7 @@ on(type: 'error', callback: ErrorCallback): void
      
 订阅TLSSocket连接的error事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/xRwQ4mh7QqKWiZGF8VRVrw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ixlsXh2yR2m7bxa621nekQ/note_3.0-zh-cn.png)       
        
 bind方法调用成功后，才可调用此方法。
       
@@ -10541,7 +10553,7 @@ getLocalAddress(): Promise<NetAddress>
      
 获取TLSSocket的本地Socket地址。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/AoPHr-ObSTquGipzOE3fgg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/X2gSuLL8SCC6ci2vyfSmTA/note_3.0-zh-cn.png)       
        
 在TLSSocketServer通信连接成功之后，才可调用此方法。
       
@@ -10595,7 +10607,7 @@ getSocketFd(): Promise<number>
      
 获取TLSSocket的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/UblzT7mlTYq3oZpgWViwgg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/q70Hx9CMReKGpKqmmdUpQg/note_3.0-zh-cn.png)       
        
         
 - bind方法调用成功后，才可调用此方法。
@@ -11004,7 +11016,7 @@ listen(options: TLSConnectOptions, callback: AsyncCallback<void>): void
      
 绑定IP地址和端口，在TLSSocketServer上bind成功之后，监听客户端的连接，创建和初始化TLS会话，实现建立连接过程，加载证书密钥并验证，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/diA5f3EDT7KBuZuxkgAJdQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/d7K63-0jRp-chhMFKmBoyg/caution_3.0-zh-cn.png)       
        
 IP地址设置为0.0.0.0时，可以监听本机所有地址。
       
@@ -11196,7 +11208,7 @@ getState(callback: AsyncCallback<SocketStateBase>): void
      
 在TLSSocketServer的listen成功之后，获取TLSSocketServer状态。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/RsBhFkGfS2uQdobf8zRJzQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/zpjX4hJXRpygPxrCepsxIg/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -11276,7 +11288,7 @@ getState(): Promise<SocketStateBase>
      
 在TLSSocketServer的listen成功之后，获取TLSSocketServer状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/weTaKr7MR3OAQLOrO4l0Tg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/73QKHTCVSyCFIir-qZWT7A/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -11352,7 +11364,7 @@ getSocketFd(): Promise<number>
      
 获取TLSSocketServer监听端口绑定的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ebzGSReeS3yn_qz-QMpx3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/qEuyPzbDQd6tph3zUVMTVw/note_3.0-zh-cn.png)       
        
         
 - [listen](#listen10-3)方法调用成功后，才可调用此方法。多次调用listen时，会获取最新监听端口绑定的文件描述符。
@@ -11436,7 +11448,7 @@ setExtraOptions(options: TCPExtraOptions, callback: AsyncCallback<void>): void
      
 在TLSSocketServer的listen成功之后，设置TLSSocketServer连接的其他属性。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/59St6vWhQimM74anGmN6SQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-aalHQnbQlumjm2rKY6wTw/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -11534,7 +11546,7 @@ setExtraOptions(options: TCPExtraOptions): Promise<void>
      
 在TLSSocketServer的listen成功之后，设置TLSSocketServer连接的其他属性，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/mPH-DzMgTRGUXPq-1zswMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/O3wN461YRM2VarnjFfwIZw/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -11638,7 +11650,7 @@ getCertificate(callback: AsyncCallback<[X509CertRawData](#x509certrawdata9)>): v
      
 在TLSSocketServer通信连接成功之后，获取本地的数字证书，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/X9f01_SHRm-C5rHDiEz3hw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/FOj8r62qSn6TUc5cGOeKNw/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -11723,7 +11735,7 @@ getCertificate():Promise<[X509CertRawData](#x509certrawdata9)>
      
 在TLSSocketServer通信连接之后，获取本地的数字证书，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/SPNSLrteTROSM-eXHWcyEQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/kRlISawyRyS6ARG3zQLASQ/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -11804,7 +11816,7 @@ getProtocol(callback: AsyncCallback<string>): void
      
 在TLSSocketServer通信连接成功之后，获取通信的协议版本，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/dy-YAFAtRCSIGHoxyATxcA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Gje_r4OVSg-r91Ue77Slkg/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -11886,7 +11898,7 @@ getProtocol():Promise<string>
      
 在TLSSocketServer通信连接成功之后，获取通信的协议版本，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/J7ipGZq1TZefLEB1nIbwdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/JT1S1YgCQJym2-fomGG_4w/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -11964,7 +11976,7 @@ getLocalAddress(): Promise<NetAddress>
      
 获取TLSSocketServer的本地Socket地址。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/p2VAYy30RCWpAVz2fRTRUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/MOKcOhKTSD2gpxUa_bf9Xw/note_3.0-zh-cn.png)       
        
 在TLSSocketServer通信连接成功之后，才可调用此方法。
       
@@ -12018,7 +12030,7 @@ on(type: 'connect', callback: Callback<TLSSocketConnection>): void
      
 订阅TLSSocketServer的连接事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/5iSMd5efQcmn8AB2HDuO8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/5cXaK47LTW6xhOY-1_Mo6g/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -12092,7 +12104,7 @@ off(type: 'connect', callback?: Callback<TLSSocketConnection>): void
      
 取消订阅TLSSocketServer的连接事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/UcCqWE8zQU2VH-4y8Gnl0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/75o9Y8_XS4-uRaSlWilC9Q/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
        
@@ -12173,7 +12185,7 @@ on(type: 'error', callback: ErrorCallback): void
      
 订阅TLSSocketServer连接的error事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/n6vfvANZQBGJCOWazM3UsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/_qN-k_yISBmZMZPZhGEfcw/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
       
@@ -12247,7 +12259,7 @@ off(type: 'error', callback?: ErrorCallback): void
      
 取消订阅TLSSocketServer连接的error事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Psw1xpznQp6R7YszFLz_TQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/DeNLvvMbQ2KOmQM1ejVn5Q/note_3.0-zh-cn.png)       
        
 listen方法调用成功后，才可调用此方法。
        
@@ -12328,7 +12340,7 @@ close(): Promise<void>
      
 TLSSocketServer停止监听并释放通过[listen](#listen10-2)方法绑定的端口。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/pT7nznq7QxGXwDoSZvnMhA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/kuxkx1FATo2C8XHr6ENQrg/note_3.0-zh-cn.png)       
        
 该方法不会关闭已有连接。如需关闭，请调用[TLSSocketConnection](#tlssocketconnection10)的[close](#close10-2)方法。
       
@@ -12407,7 +12419,7 @@ tlsServer.listen(tlsConnectOptions).then(() => {
      
 TLSSocketConnection连接，即TLSSocket客户端与服务端的连接。在调用TLSSocketConnection的方法前，需要先获取TLSSocketConnection对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/S4xMddOHTBO-4vwttXcSHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/LEmuivbERi6OlfqYitUeXg/note_3.0-zh-cn.png)       
        
 客户端与服务端成功建立连接后，才能通过返回的TLSSocketConnection对象调用相应的接口。
       
@@ -13374,7 +13386,7 @@ getLocalAddress(): Promise<NetAddress>
      
 获取TLSSocketConnection连接的本地Socket地址。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/WFtiZt0oT7a9pqhwRWCo4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/MahaZ3JAQP6Vv3g9Hw7Trg/note_3.0-zh-cn.png)       
        
 在TLSSocketServer通信连接成功之后，才可调用此方法。
       
@@ -13455,7 +13467,7 @@ getSocketFd(): Promise<number>
      
 获取TLSSocketConnection连接的文件描述符。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/VcdGYWYHTomgHSC6lbb7Ow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/p9zxCe5_QJaEshVw8l8Mkw/note_3.0-zh-cn.png)       
        
         
 - 在TLSSocketServer通信连接成功之后，才可调用此方法。

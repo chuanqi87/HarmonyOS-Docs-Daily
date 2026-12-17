@@ -10,13 +10,13 @@
  
 本指南将帮助开发者了解如何在升级后，继承媒体文件的访问权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/xt6ZfSaHQhqnjAhGLk0DCw/zh-cn_image_0000002821837595.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/-XyQsyOzQfymyVQzM9CEvQ/zh-cn_image_0000002834465763.png)
  
 应用在启动或是进入对应的业务界面之后，从应用数据中获取在HarmonyOS 3.1/4.0版本的应用上已有权限且需要继承权限的媒体文件uri，调用Scenario Fusion Kit的接口[convertFileUris](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scenario-fusion-fileuriresult#convertfileuris)，获取转换后的HarmonyOS 5.0可访问的uri。再调用Media Library Kit的接口[requestPhotoUrisReadPermission()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-photoaccesshelper#requestphotourisreadpermission14)，输入需要继承访问权限的媒体文件uri，拉起授权界面。在授权界面，根据应用输入的uri，将显示对应图片/视频缩略图。用户可以勾选对应的图片/视频，并同意授权，此时应用将获取该图片/视频的访问权限。
  
 在用户界面的效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/D0vC14fORNiGuFJsTZUl4A/zh-cn_image_0000002821757597.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/sY42C-AsQBGBGvY685K6Aw/zh-cn_image_0000002806146012.png)
   
 []()[]()
 #### 开发步骤

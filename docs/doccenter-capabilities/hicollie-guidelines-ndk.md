@@ -109,7 +109,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/rrJr-u-ZSt-2dDi4Elxp_Q/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/OInddGlkTT6ZkMBG1hK7Gg/caution_3.0-zh-cn.png)       
        
 当开发者通过DevEco Studio的Debug按钮安装并启动应用时，会自动关闭当前工程的超时检测机制。避免调试过程出现超时检测影响开发者调试。
       
@@ -146,7 +146,7 @@ entry:
       cpp:
         types:
           libentry:
-            - index.d.ts
+            - Index.d.ts
         - CMakeLists.txt
         - napi_init.cpp
       ets:
@@ -160,8 +160,8 @@ entry:
 -        
 编辑工程中的“entry > src > main > cpp > CMakeLists.txt”文件，添加源文件及动态库：
        
-```cmake
-# 新增动态库依赖libhilog_ndk.z.so(日志输出)
+```Text
+# 链接NAPI、日志输出和卡顿检测所需的动态库
 target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libohhicollie.so)
 ```
       
@@ -170,9 +170,13 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libohhicol
 编辑工程中的“entry > src > main > cpp > napi_init.cpp”文件，导入依赖的文件，定义LOG_TAG，下述代码步骤用于模拟卡死卡顿场景，具体使用请结合业务需要。示例代码如下：
        
         
-- 从API version 12开始，支持应用线程卡顿检测：OH_HiCollie_Init_JankDetection，示例代码如下：
-       
-       
+-          
+从API version 12开始，支持应用线程卡顿检测：OH_HiCollie_Init_JankDetection，示例代码如下：
+         
+          
+-            
+导入依赖文件并定义LOG_TAG。
+           
 ```
 #include <thread>
 #include <string>
@@ -180,14 +184,28 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libohhicol
 #include "napi/native_api.h"
 #include "hilog/log.h"
 #include "hicollie/hicollie.h"
-
+// ...
 #undef LOG_TAG
 #define LOG_TAG "JankTest"
-
+```
+          
+          
+-            
+定义回调函数对象。
+           
+```
 // 定义两个回调函数对象
 static OH_HiCollie_BeginFunc beginFunc_;
 static OH_HiCollie_EndFunc endFunc_;
-
+```
+          
+          
+-            
+定义监控应用显示开始、结束的回调函数。
+           
+```
+// 线程启动后的延迟等待时长，单位：s
+constexpr int INIT_DELAY_SECONDS = 1;
 // 定义监控应用显示开始、结束的回调函数
 void InitBeginFunc(const char* eventName)
 {
@@ -202,13 +220,25 @@ void InitEndFunc(const char* eventName)
 
 void StartDelayTimer()
 {
-  // 等待1s
-  std::chrono::seconds delay(1);
-  OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_JankDetection delay before");
-  std::this_thread::sleep_for(delay);
-  OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_JankDetection delay after");
+    // 等待1s
+    std::chrono::seconds delay(INIT_DELAY_SECONDS);
+    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_JankDetection delay before");
+    std::this_thread::sleep_for(delay);
+    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_JankDetection delay after");
 }
-
+```
+          
+          
+-            
+定义子线程回调函数。
+           
+```
+// 卡顿检测的循环次数
+constexpr int JANK_DETECTION_LOOP_COUNT = 3;
+// 单次模拟任务的执行耗时，单位：ms
+constexpr int JANK_TASK_DURATION_MS = 350;
+// 毫秒与微秒的换算系数（1ms = 1000us）
+constexpr int MICROSECONDS_PER_MILLISECOND = 1000;
 // 定义子线程回调函数
 void TestJankDetection()
 {
@@ -223,11 +253,11 @@ void TestJankDetection()
     // 成功结果：0
     OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_JankDetection: %{public}d", initResult);
     int count = 0;
-    while (count < 3) {
+    while (count < JANK_DETECTION_LOOP_COUNT) {
         // 设置处理开始回调函数，监控线程任务执行开始时长
         beginFunc_("TestBegin");
         // 休眠350ms，模拟任务线程处理事件卡顿场景
-        usleep(350 * 1000);
+        usleep(JANK_TASK_DURATION_MS * MICROSECONDS_PER_MILLISECOND);
         // 设置处理结束回调函数，监控线程任务执行结束时长
         endFunc_("TestEnd");
         count++;
@@ -242,18 +272,31 @@ static napi_value TestHiCollieJankNdk(napi_env env, napi_callback_info info)
     threadObj.join();
     return 0;
 }
-
+```
+          
+          
+-            
+定义初始化函数。
+           
+```
 EXTERN_C_START
 static napi_value Init(napi_env env, napi_value exports)
 {
     napi_property_descriptor desc[] = {
         { "testHiCollieJankNdk", nullptr, TestHiCollieJankNdk, nullptr, nullptr, nullptr, napi_default, nullptr },
+        // ...
     };
     napi_define_properties(env, exports, sizeof(desc) / sizeof(desc[0]), desc);
     return exports;
 }
 EXTERN_C_END
-
+```
+          
+          
+-            
+定义demoModule函数。
+           
+```
 static napi_module demoModule = {
     .nm_version = 1,
     .nm_flags = 0,
@@ -269,96 +312,138 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
     napi_module_register(&demoModule);
 }
 ```
-       
+          
+         
         
-- 从API version 12开始，支持应用线程卡死检测： OH_HiCollie_Init_StuckDetection, 示例代码如下：
-       
-       
+        
+-          
+从API version 12开始，支持应用线程卡死检测： OH_HiCollie_Init_StuckDetection, 示例代码如下：
+         
+          
+-            
+导入依赖文件并定义LOG_TAG。
+           
 ```
+#include <thread>
+#include <string>
+#include <unistd.h>
 #include "napi/native_api.h"
 #include "hilog/log.h"
 #include "hicollie/hicollie.h"
 #include <atomic>
-#include <thread>
-#include <string>
-#include <unistd.h>
-
+// ...
 #undef LOG_TAG
 #define LOG_TAG "StuckTest"
-
+```
+          
+          
+-            
+定义阻塞时间、设置应用线程执行任务情况标志位与上报应用线程卡死事件标志位。
+           
+```
 // 自定义阻塞时间，模拟卡死场景，单位：s
 const int64_t BLOCK_TIME = 3;
+// ...
 // 设置应用线程执行任务情况标志位, true-正常，false-卡死
 std::shared_ptr<std::atomic<bool>> appThreadIsAlive_ = std::make_shared<std::atomic<bool>>(true);
 // 设置上报应用线程卡死事件标志位
 std::shared_ptr<std::atomic<bool>> isSixSecondEvent_ = std::make_shared<std::atomic<bool>>(false);
-
-void ReportEvent() {
+```
+          
+          
+-            
+定义事件上报函数、超时设置函数和周期性检测任务。
+           
+```
+void ReportEvent()
+{
     bool temp = isSixSecondEvent_->load();
     int reportResult = OH_HiCollie_Report(&temp);
     // 成功：0
-    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Report: %{public}d, isSixSecondEvent: %{public}d", reportResult, isSixSecondEvent_->load());
+    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Report: %{public}d, isSixSecondEvent: %{public}d",
+        reportResult, isSixSecondEvent_->load());
     isSixSecondEvent_->store(temp);
 }
 
 void SetTimeout()
 {
-  int64_t now = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::
-    system_clock::now().time_since_epoch()).count();
-  sleep(BLOCK_TIME);
-  int64_t currentTime = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::
-    system_clock::now().time_since_epoch()).count();
-  if (currentTime - now < BLOCK_TIME) {
-    appThreadIsAlive_->store(true);
-    return;
-  }
-  appThreadIsAlive_->store(false);
+    int64_t now = std::chrono::duration_cast<std::chrono::milliseconds>(
+        std::chrono::system_clock::now().time_since_epoch()).count();
+    sleep(BLOCK_TIME);
+    int64_t currentTime = std::chrono::duration_cast<std::chrono::milliseconds>(
+        std::chrono::system_clock::now().time_since_epoch()).count();
+    if (currentTime - now < BLOCK_TIME) {
+        appThreadIsAlive_->store(true);
+        return;
+    }
+    appThreadIsAlive_->store(false);
 }
 
 // 开发者可自定义周期性检测任务
 void Timer()
 {
-  // 每隔3s检查应用是否正常执行任务
-  if (appThreadIsAlive_->load()) {
-    OH_LOG_INFO(LogType::LOG_APP, "Check appThread isAlive.");
-    // 更新appThreadIsAlive_，正常执行下次检测时为true
-    appThreadIsAlive_->store(false);
-    // 模拟超时场景
-    SetTimeout();
-    return;
-  }
-  ReportEvent();
+    // 每隔3s检查应用是否正常执行任务
+    if (appThreadIsAlive_->load()) {
+        OH_LOG_INFO(LogType::LOG_APP, "Check appThread isAlive.");
+        // 更新appThreadIsAlive_，正常执行下次检测时为true
+        appThreadIsAlive_->store(false);
+        // 模拟超时场景
+        SetTimeout();
+        return;
+    }
+    ReportEvent();
 }
-
+```
+          
+          
+-            
+定义子线程回调函数。
+           
+```
 // 定义子线程回调函数
 void InitStuckDetection()
 {
-  // 初始化线程卡死监控函数
-  int initResult = OH_HiCollie_Init_StuckDetection(Timer);
-  // 成功结果：0
-  OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_StuckDetection: %{public}d", initResult);
+    // 初始化线程卡死监控函数
+    int initResult = OH_HiCollie_Init_StuckDetection(Timer);
+    // 成功结果：0
+    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_StuckDetection: %{public}d", initResult);
 }
 
 static napi_value TestHiCollieStuckNdk(napi_env env, napi_callback_info info)
 {
-  // 创建子线程
-  std::thread threadObj(InitStuckDetection);
-  // 执行任务
-  threadObj.join();
-  return 0;
+    // 创建子线程
+    std::thread threadObj(InitStuckDetection);
+    // 执行任务
+    threadObj.join();
+    return 0;
 }
-
+```
+          
+          
+-            
+定义初始化函数。
+           
+```
 EXTERN_C_START
 static napi_value Init(napi_env env, napi_value exports)
 {
     napi_property_descriptor desc[] = {
+        // ...
         { "testHiCollieStuckNdk", nullptr, TestHiCollieStuckNdk, nullptr, nullptr, nullptr, napi_default, nullptr },
+        // ...
+        // ...
     };
     napi_define_properties(env, exports, sizeof(desc) / sizeof(desc[0]), desc);
     return exports;
 }
 EXTERN_C_END
-
+```
+          
+          
+-            
+定义demoModule函数。
+           
+```
 static napi_module demoModule = {
     .nm_version = 1,
     .nm_flags = 0,
@@ -374,95 +459,139 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
     napi_module_register(&demoModule);
 }
 ```
-       
+          
+         
         
-- 从API version 18开始，支持应用线程卡死检测，自定义检测时间：OH_HiCollie_Init_StuckDetectionWithTimeout，示例代码如下：
-       
-       
+        
+-          
+从API version 18开始，支持应用线程卡死检测，自定义检测时间：OH_HiCollie_Init_StuckDetectionWithTimeout，示例代码如下：
+         
+          
+-            
+导入依赖文件并定义LOG_TAG。
+           
 ```
-#include "napi/native_api.h"
-#include "hilog/log.h"
-#include "hicollie/hicollie.h"
 #include <thread>
 #include <string>
 #include <unistd.h>
-
+#include "napi/native_api.h"
+#include "hilog/log.h"
+#include "hicollie/hicollie.h"
+// ...
 #undef LOG_TAG
 #define LOG_TAG "StuckTest"
-
-// 自定义休眠时间，模拟卡死场景
-const int64_t BLOCK_TIME = 5;
-// 设置应用线程执行任务情况标志位, true-正常， false-卡死
+```
+          
+          
+-            
+定义阻塞时间、设置应用线程执行任务情况标志位与上报应用线程卡死事件标志位。
+           
+```
+// 自定义阻塞时间，模拟卡死场景，单位：s
+// ...
+const int64_t BLOCK_TIME2 = 5;
+// 设置应用线程执行任务情况标志位, true-正常，false-卡死
 std::shared_ptr<std::atomic<bool>> appThreadIsAlive_ = std::make_shared<std::atomic<bool>>(true);
 // 设置上报应用线程卡死事件标志位
 std::shared_ptr<std::atomic<bool>> isSixSecondEvent_ = std::make_shared<std::atomic<bool>>(false);
-
-void ReportEvent() {
+```
+          
+          
+-            
+定义事件上报函数、超时设置函数和周期性检测任务。
+           
+```
+void ReportEvent2()
+{
     bool temp = isSixSecondEvent_->load();
     int reportResult = OH_HiCollie_Report(&temp);
     // 成功：0
-    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Report: %{public}d, isSixSecondEvent: %{public}d", reportResult, isSixSecondEvent_->load());
+    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Report: %{public}d, isSixSecondEvent: %{public}d",
+        reportResult, isSixSecondEvent_->load());
     isSixSecondEvent_->store(temp);
 }
 
-void SetTimeout()
+void SetTimeout2()
 {
-  int64_t now = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::
-    system_clock::now().time_since_epoch()).count();
-  sleep(BLOCK_TIME);
-  int64_t currentTime = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::
-    system_clock::now().time_since_epoch()).count();
-  if (currentTime - now < BLOCK_TIME) {
-    appThreadIsAlive_->store(true);
-    return;
-  }
-  appThreadIsAlive_->store(false);
+    int64_t now = std::chrono::duration_cast<std::chrono::milliseconds>(
+        std::chrono::system_clock::now().time_since_epoch()).count();
+    sleep(BLOCK_TIME2);
+    int64_t currentTime = std::chrono::duration_cast<std::chrono::milliseconds>(
+        std::chrono::system_clock::now().time_since_epoch()).count();
+    if (currentTime - now < BLOCK_TIME2) {
+        appThreadIsAlive_->store(true);
+        return;
+    }
+    appThreadIsAlive_->store(false);
 }
 
 // 开发者可自定义周期性检测任务
-void Timer()
+void Timer2()
 {
-  // 每隔5s检查应用是否正常执行任务
-  if (appThreadIsAlive_->load()) {
-    OH_LOG_INFO(LogType::LOG_APP, "Check appThread isAlive.");
-    // 更新appThreadIsAlive_，正常执行下次检测时为true
-    appThreadIsAlive_->store(false);
-    // 模拟超时场景
-    SetTimeout();
-    return;
-  }
-  ReportEvent();
+    // 每隔5s检查应用是否正常执行任务
+    if (appThreadIsAlive_->load()) {
+        OH_LOG_INFO(LogType::LOG_APP, "Check appThread isAlive.");
+        // 更新appThreadIsAlive_，正常执行下次检测时为true
+        appThreadIsAlive_->store(false);
+        // 模拟超时场景
+        SetTimeout2();
+        return;
+    }
+    ReportEvent2();
 }
-
+```
+          
+          
+-            
+定义子线程回调函数。
+           
+```
+// 卡死检测阈值，单位：s，取值范围为[3, 15]
+constexpr int STUCK_DETECTION_TIMEOUT_SECONDS = 5;
 // 定义子线程回调函数
 void InitStuckDetectionWithTimeout()
 {
-  // 初始化线程卡死监控函数
-  int initResult = OH_HiCollie_Init_StuckDetectionWithTimeout(Timer, 5); // 5：卡死检测阈值
-  // 成功结果：0
-  OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_StuckDetectionWithTimeout: %{public}d", initResult);
+    // 初始化线程卡死监控函数
+    int initResult = OH_HiCollie_Init_StuckDetectionWithTimeout(Timer2, STUCK_DETECTION_TIMEOUT_SECONDS);
+    // 成功结果：0
+    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_StuckDetectionWithTimeout: %{public}d", initResult);
 }
 
 static napi_value TestHiCollieStuckWithTimeoutNdk(napi_env env, napi_callback_info info)
 {
-  // 创建子线程
-  std::thread threadObj(InitStuckDetectionWithTimeout);
-  // 执行任务
-  threadObj.join();
-  return 0;
+    // 创建子线程
+    std::thread threadObj(InitStuckDetectionWithTimeout);
+    // 执行任务
+    threadObj.join();
+    return 0;
 }
-
+```
+          
+          
+-            
+定义初始化函数。
+           
+```
 EXTERN_C_START
 static napi_value Init(napi_env env, napi_value exports)
 {
     napi_property_descriptor desc[] = {
-        { "testHiCollieStuckWithTimeoutNdk", nullptr, TestHiCollieStuckWithTimeoutNdk, nullptr, nullptr, nullptr, napi_default, nullptr },
+        // ...
+        { "testHiCollieStuckWithTimeoutNdk", nullptr, TestHiCollieStuckWithTimeoutNdk, nullptr, nullptr, nullptr,
+            napi_default, nullptr },
+        // ...
     };
     napi_define_properties(env, exports, sizeof(desc) / sizeof(desc[0]), desc);
     return exports;
 }
 EXTERN_C_END
-
+```
+          
+          
+-            
+定义demoModule函数。
+           
+```
 static napi_module demoModule = {
     .nm_version = 1,
     .nm_flags = 0,
@@ -478,107 +607,148 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
     napi_module_register(&demoModule);
 }
 ```
-       
+          
+         
         
-- 从API version 24开始，支持应用线程卡死检测，应用主动上报输入无响应故障：OH_HiCollie_ReportInputBlock，示例代码如下：
-       
-       
+        
+-          
+从API version 24开始，支持应用线程卡死检测，应用主动上报输入无响应故障：OH_HiCollie_ReportInputBlock，示例代码如下：
+         
+          
+-            
+导入依赖文件并定义LOG_TAG。
+           
 ```
+#include <thread>
+#include <string>
+#include <unistd.h>
 #include "napi/native_api.h"
 #include "hilog/log.h"
 #include "hicollie/hicollie.h"
 #include <atomic>
-#include <thread>
-#include <string>
-#include <unistd.h>
-
+// ...
 #undef LOG_TAG
 #define LOG_TAG "StuckTest"
-
+```
+          
+          
+-            
+定义阻塞时间、设置应用线程执行任务情况标志位与上报应用线程卡死事件标志位。
+           
+```
 // 自定义阻塞时间，模拟卡死场景，单位：s
 const int64_t BLOCK_TIME = 3;
+// ...
 // 设置应用线程执行任务情况标志位, true-正常，false-卡死
 std::shared_ptr<std::atomic<bool>> appThreadIsAlive_ = std::make_shared<std::atomic<bool>>(true);
 // 设置上报应用线程卡死事件标志位
 std::shared_ptr<std::atomic<bool>> isSixSecondEvent_ = std::make_shared<std::atomic<bool>>(false);
-
-void ReportEvent() {
+```
+          
+          
+-            
+定义事件上报函数、超时设置函数和周期性检测任务。
+           
+```
+void ReportEvent()
+{
     bool temp = isSixSecondEvent_->load();
     int reportResult = OH_HiCollie_Report(&temp);
     // 成功：0
-    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Report: %{public}d, isSixSecondEvent: %{public}d", reportResult, isSixSecondEvent_->load());
+    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Report: %{public}d, isSixSecondEvent: %{public}d",
+        reportResult, isSixSecondEvent_->load());
     isSixSecondEvent_->store(temp);
 }
 
 void SetTimeout()
 {
-  int64_t now = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::
-    system_clock::now().time_since_epoch()).count();
-  sleep(BLOCK_TIME);
-  int64_t currentTime = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::
-    system_clock::now().time_since_epoch()).count();
-  if (currentTime - now < BLOCK_TIME) {
-    appThreadIsAlive_->store(true);
-    return;
-  }
-  appThreadIsAlive_->store(false);
+    int64_t now = std::chrono::duration_cast<std::chrono::milliseconds>(
+        std::chrono::system_clock::now().time_since_epoch()).count();
+    sleep(BLOCK_TIME);
+    int64_t currentTime = std::chrono::duration_cast<std::chrono::milliseconds>(
+        std::chrono::system_clock::now().time_since_epoch()).count();
+    if (currentTime - now < BLOCK_TIME) {
+        appThreadIsAlive_->store(true);
+        return;
+    }
+    appThreadIsAlive_->store(false);
 }
 
 // 开发者可自定义周期性检测任务
 void Timer()
 {
-  // 每隔3s检查应用是否正常执行任务
-  if (appThreadIsAlive_->load()) {
-    OH_LOG_INFO(LogType::LOG_APP, "Check appThread isAlive.");
-    // 更新appThreadIsAlive_，正常执行下次检测时为true
-    appThreadIsAlive_->store(false);
-    // 模拟超时场景
-    SetTimeout();
-    return;
-  }
-  ReportEvent();
+    // 每隔3s检查应用是否正常执行任务
+    if (appThreadIsAlive_->load()) {
+        OH_LOG_INFO(LogType::LOG_APP, "Check appThread isAlive.");
+        // 更新appThreadIsAlive_，正常执行下次检测时为true
+        appThreadIsAlive_->store(false);
+        // 模拟超时场景
+        SetTimeout();
+        return;
+    }
+    ReportEvent();
 }
-
+```
+          
+          
+-            
+定义子线程回调函数。
+           
+```
 // 定义子线程回调函数
 void InitStuckDetection()
 {
-  // 初始化线程卡死监控函数
-  int initResult = OH_HiCollie_Init_StuckDetection(Timer);
-  // 成功结果：0
-  OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_StuckDetection: %{public}d", initResult);
+    // 初始化线程卡死监控函数
+    int initResult = OH_HiCollie_Init_StuckDetection(Timer);
+    // 成功结果：0
+    OH_LOG_INFO(LogType::LOG_APP, "OH_HiCollie_Init_StuckDetection: %{public}d", initResult);
 }
 
 static napi_value TestHiCollieStuckNdk(napi_env env, napi_callback_info info)
 {
-  // 创建子线程
-  std::thread threadObj(InitStuckDetection);
-  // 执行任务
-  threadObj.join();
-  return 0;
+    // 创建子线程
+    std::thread threadObj(InitStuckDetection);
+    // 执行任务
+    threadObj.join();
+    return 0;
 }
 
 static napi_value TestHiCollieInputBlock(napi_env env, napi_callback_info info)
 {
-  // 子线程未卡死，不上报
-  if (appThreadIsAlive_->load()) {
+    // 子线程未卡死，不上报
+    if (appThreadIsAlive_->load()) {
+        return 0;
+    }
+    OH_HiCollie_ReportInputBlock();
     return 0;
-  }
-  OH_HiCollie_ReportInputBlock();
-  return 0;
 }
-
+```
+          
+          
+-            
+定义初始化函数。
+           
+```
 EXTERN_C_START
 static napi_value Init(napi_env env, napi_value exports)
 {
     napi_property_descriptor desc[] = {
+        // ...
         { "testHiCollieStuckNdk", nullptr, TestHiCollieStuckNdk, nullptr, nullptr, nullptr, napi_default, nullptr },
-        { "testHiCollieInputBlock", nullptr, TestHiCollieInputBlock, nullptr, nullptr, nullptr, napi_default, nullptr}
+        { "testHiCollieInputBlock", nullptr, TestHiCollieInputBlock, nullptr, nullptr, nullptr, napi_default, nullptr },
+        // ...
     };
     napi_define_properties(env, exports, sizeof(desc) / sizeof(desc[0]), desc);
     return exports;
 }
 EXTERN_C_END
-
+```
+          
+          
+-            
+定义demoModule函数。
+           
+```
 static napi_module demoModule = {
     .nm_version = 1,
     .nm_flags = 0,
@@ -594,66 +764,104 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
     napi_module_register(&demoModule);
 }
 ```
-       
+          
+         
         
-- 从API version 24开始，支持应用线程卡死检测，三方框架生成自定义日志：OH_HiCollie_SetFreezeCallback、OH_HiCollie_AssociateProcessReport，示例代码如下：
-       
-       
+        
+-          
+从API version 24开始，支持应用线程卡死检测，三方框架生成自定义日志：OH_HiCollie_SetFreezeCallback、OH_HiCollie_AssociateProcessReport，示例代码如下：
+         
+          
+-            
+导入依赖文件并定义LOG_TAG。
+           
 ```
-#include "napi/native_api.h"
-#include "hilog/log.h"
-#include "hicollie/hicollie.h"
 #include <thread>
 #include <string>
 #include <unistd.h>
-
+#include "napi/native_api.h"
+#include "hilog/log.h"
+#include "hicollie/hicollie.h"
+// ...
 #undef LOG_TAG
 #define LOG_TAG "StuckTest"
-
+```
+          
+          
+-            
+定义用户回调函数、冻屏回调函数与事件上报函数。
+           
+```
 static size_t UserCall(OH_HiCollie_Freeze_Type type, void* buffer, size_t size)
 {
-   std::string source("Freeze is happened");
-   if (type == OH_THREAD_BLOCK_3S) {
-       source += ":block 3s";
-   } else if (type == OH_THREAD_BLOCK_6S) {
-       source += ":block 6s";
-   } else {
-       source += ":other block";
-   }
-   char* buffer1 = (char*)buffer;
-   int needed = snprintf(buffer1, size, "UserCallback%s", source.c_str());
-   return needed;
+    std::string source("Freeze is happened");
+    if (type == OH_THREAD_BLOCK_3S) {
+        source += ":block 3s";
+    } else if (type == OH_THREAD_BLOCK_6S) {
+        source += ":block 6s";
+    } else {
+        source += ":other block";
+    }
+    if (buffer == nullptr || size == 0) {
+        return 0;
+    }
+    std::string info = "UserCallback" + source;
+    char* dest = static_cast<char*>(buffer);
+    // 末尾预留1字节写入结束符'\0'，避免缓冲区越界
+    size_t maxCopyLen = size - 1;
+    size_t copyLen = info.size() < maxCopyLen ? info.size() : maxCopyLen;
+    info.copy(dest, copyLen);
+    dest[copyLen] = '\0';
+    return copyLen;
 }
 
 static napi_value TestHiCollieSetFreezeCallback(napi_env env, napi_callback_info info)
 {
-   // 设置用户回调
-   OH_HiCollie_SetFreezeCallback(UserCall);
-   return 0;
+    // 设置用户回调
+    OH_HiCollie_SetFreezeCallback(UserCall);
+    return 0;
 }
+
+// 模拟线程阻塞时长，单位：s，用于触发BUSINESS_THREAD_BLOCK_3S事件
+constexpr int THREAD_BLOCK_3S_SECONDS = 3;
 
 static napi_value TestHiCollieAssociateProcessReport(napi_env env, napi_callback_info info)
 {
-   // 上报BUSSINESS_THREAD_BLOCK_3S事件
-   OH_HiCollie_AssociateProcessReport(false);
-   sleep(3);
-   // 上报BUSSINESS_THREAD_BLOCK_6S事件
-   OH_HiCollie_AssociateProcessReport(true);
-   return 0;
+    // 上报BUSINESS_THREAD_BLOCK_3S事件
+    OH_HiCollie_AssociateProcessReport(false);
+    sleep(THREAD_BLOCK_3S_SECONDS);
+    // 上报BUSINESS_THREAD_BLOCK_6S事件
+    OH_HiCollie_AssociateProcessReport(true);
+    return 0;
 }
-
+```
+          
+          
+-            
+定义初始化函数。
+           
+```
 EXTERN_C_START
 static napi_value Init(napi_env env, napi_value exports)
 {
     napi_property_descriptor desc[] = {
-        { "testHiCollieSetFreezeCallback", nullptr, TestHiCollieSetFreezeCallback, nullptr, nullptr, nullptr, napi_default, nullptr },
-        { "testHiCollieAssociateProcessReport", nullptr, TestHiCollieAssociateProcessReport, nullptr, nullptr, nullptr, napi_default, nullptr }
+        // ...
+        { "testHiCollieSetFreezeCallback", nullptr, TestHiCollieSetFreezeCallback, nullptr, nullptr, nullptr,
+            napi_default, nullptr },
+        { "testHiCollieAssociateProcessReport", nullptr, TestHiCollieAssociateProcessReport, nullptr, nullptr,
+            nullptr, napi_default, nullptr }
     };
     napi_define_properties(env, exports, sizeof(desc) / sizeof(desc[0]), desc);
     return exports;
 }
 EXTERN_C_END
-
+```
+          
+          
+-            
+定义demoModule函数。
+           
+```
 static napi_module demoModule = {
     .nm_version = 1,
     .nm_flags = 0,
@@ -669,59 +877,65 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
     napi_module_register(&demoModule);
 }
 ```
+          
+         
+        
+       
       
       
 -        
-编辑工程中的“entry > src > main > cpp > types > libentry > Index.ets”文件，定义ArkTS接口。
+编辑工程中的“entry > src > main > cpp > types > libentry > Index.d.ts”文件，定义ArkTS接口。
        
         
-- OH_HiCollie_Init_JankDetection示例：
-       
-       
-```ts
+-          
+OH_HiCollie_Init_JankDetection示例：
+         
+```TypeScript
 export const testHiCollieJankNdk: () => void;
 ```
-       
         
-- OH_HiCollie_Init_StuckDetection示例：
-       
-       
-```ts
+        
+-          
+OH_HiCollie_Init_StuckDetection示例：
+         
+```TypeScript
 export const testHiCollieStuckNdk: () => void;
 ```
-       
         
-- OH_HiCollie_Init_StuckDetectionWithTimeout示例：
-       
-       
-```ts
+        
+-          
+OH_HiCollie_Init_StuckDetectionWithTimeout示例：
+         
+```TypeScript
 export const testHiCollieStuckWithTimeoutNdk: () => void;
 ```
-       
         
-- OH_HiCollie_ReportInputBlock示例：
-       
-       
-```ts
+        
+-          
+OH_HiCollie_ReportInputBlock示例：
+         
+```TypeScript
 export const testHiCollieStuckNdk: () => void;
 export const testHiCollieInputBlock: () => void;
 ```
-       
         
-- OH_HiCollie_SetFreezeCallback、OH_HiCollie_AssociateProcessReport示例：
-       
-       
-```ts
+        
+-          
+OH_HiCollie_SetFreezeCallback、OH_HiCollie_AssociateProcessReport示例：
+         
+```TypeScript
 export const testHiCollieSetFreezeCallback: () => void;
 export const testHiCollieAssociateProcessReport: () => void;
 ```
+        
+       
       
       
 -        
 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件：
        
-```ts
-import testNapi from 'libentry.so'
+```TypeScript
+import testNapi from 'libentry.so';
 
 @Entry
 @Component
@@ -730,7 +944,7 @@ struct Index {
     RelativeContainer() {
       Column() {
         // 选择下方对应的功能，可在此处添加不同的点击事件
-        
+        // ...
       }
       .width('100%')
     }
@@ -741,12 +955,12 @@ struct Index {
 ```
        
         
-- 添加点击事件，触发OH_HiCollie_Init_JankDetection方法。
-       
-       
-```ts
+-          
+添加点击事件，触发OH_HiCollie_Init_JankDetection方法。
+         
+```TypeScript
 Column() {
-  Button("testHiCollieJankNdk", { stateEffect:true, type: ButtonType.Capsule})
+  Button('testHiCollieJankNdk', { stateEffect: true, type: ButtonType.Capsule })
     .width('75%')
     .height(50)
     .margin(15)
@@ -755,14 +969,14 @@ Column() {
     .onClick(testNapi.testHiCollieJankNdk);
 }
 ```
-       
         
-- 添加点击事件，触发OH_HiCollie_Init_StuckDetection方法。
-       
-       
-```ts
+        
+-          
+添加点击事件，触发OH_HiCollie_Init_StuckDetection方法。
+         
+```TypeScript
 Column() {
-  Button("testHiCollieStuckNdk", { stateEffect:true, type: ButtonType.Capsule})
+  Button('testHiCollieStuckNdk', { stateEffect: true, type: ButtonType.Capsule })
     .width('75%')
     .height(50)
     .margin(15)
@@ -771,14 +985,14 @@ Column() {
     .onClick(testNapi.testHiCollieStuckNdk);
 }
 ```
-       
         
-- 添加点击事件，触发OH_HiCollie_Init_StuckDetectionWithTimeout方法。
-       
-       
-```ts
+        
+-          
+添加点击事件，触发OH_HiCollie_Init_StuckDetectionWithTimeout方法。
+         
+```TypeScript
 Column() {
-  Button("testHiCollieStuckWithTimeoutNdk", { stateEffect:true, type: ButtonType.Capsule})
+  Button('testHiCollieStuckWithTimeoutNdk', { stateEffect: true, type: ButtonType.Capsule })
     .width('75%')
     .height(50)
     .margin(15)
@@ -787,21 +1001,21 @@ Column() {
     .onClick(testNapi.testHiCollieStuckWithTimeoutNdk);
 }
 ```
-       
         
-- 添加点击事件，触发OH_HiCollie_Init_StuckDetectionWithTimeout方法和OH_HiCollie_ReportInputBlock方法。
-       
-       
-```ts
+        
+-          
+添加点击事件，触发OH_HiCollie_Init_StuckDetection方法和OH_HiCollie_ReportInputBlock方法。
+         
+```TypeScript
 Column() {
-  Button("testHiCollieStuckNdk", { stateEffect:true, type: ButtonType.Capsule})
+  Button('testHiCollieStuckNdk', { stateEffect: true, type: ButtonType.Capsule })
     .width('75%')
     .height(50)
     .margin(15)
     .fontSize(20)
     .fontWeight(FontWeight.Bold)
     .onClick(testNapi.testHiCollieStuckNdk);
-  Button("testHiCollieInputBlock", { stateEffect:true, type: ButtonType.Capsule})
+  Button('testHiCollieInputBlock', { stateEffect: true, type: ButtonType.Capsule })
     .width('75%')
     .height(50)
     .margin(15)
@@ -810,21 +1024,21 @@ Column() {
     .onClick(testNapi.testHiCollieInputBlock);
 }
 ```
-       
         
-- 添加点击事件，触发OH_HiCollie_SetFreezeCallback方法和OH_HiCollie_AssociateProcessReport方法。
-       
-       
-```ts
+        
+-          
+添加点击事件，触发OH_HiCollie_SetFreezeCallback方法和OH_HiCollie_AssociateProcessReport方法。
+         
+```TypeScript
 Column() {
-  Button("testHiCollieSetFreezeCallback", { stateEffect:true, type: ButtonType.Capsule})
+  Button('testHiCollieSetFreezeCallback', { stateEffect: true, type: ButtonType.Capsule })
     .width('75%')
     .height(50)
     .margin(15)
     .fontSize(20)
     .fontWeight(FontWeight.Bold)
     .onClick(testNapi.testHiCollieSetFreezeCallback);
-  Button("testHiCollieAssociateProcessReport", { stateEffect:true, type: ButtonType.Capsule})
+  Button('testHiCollieAssociateProcessReport', { stateEffect: true, type: ButtonType.Capsule })
     .width('75%')
     .height(50)
     .margin(15)
@@ -833,6 +1047,8 @@ Column() {
     .onClick(testNapi.testHiCollieAssociateProcessReport);
 }
 ```
+        
+       
       
       
 -        

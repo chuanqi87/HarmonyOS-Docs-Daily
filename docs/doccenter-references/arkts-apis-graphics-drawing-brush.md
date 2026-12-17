@@ -8,7 +8,7 @@
     
 画刷需通过Canvas的[attachBrush](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#attachbrush)方法绑定到画布后生效，绘制完成后通过[detachBrush](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#detachbrush)方法解绑；画刷用于图形填充，画笔（Pen）用于图形描边，详见[Pen](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-pen)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/YUNQDwNtS7GbCVuUgBNHgw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/QRi-n-xmTJWYMGwRFw7VEg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -110,7 +110,7 @@ setColor(color: common2D.Color) : void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | color          | [common2D.Color](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-common2d#color)          | 是          | ARGB格式的颜色，每个颜色通道的取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。        
+          | color          | [common2D.Color](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-common2d#color)          | 是          | ARGB格式的颜色，每个颜色通道的取值范围为[0, 255]的整数，传入浮点数会向下取整。        
              
      
      
@@ -152,13 +152,13 @@ setColor(alpha: number, red: number, green: number, blue: number): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | alpha          | number          | 是          | ARGB格式颜色的透明度通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。        
+          | alpha          | number          | 是          | ARGB格式颜色的透明度通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。        
         
-          | red          | number          | 是          | ARGB格式颜色的红色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。        
+          | red          | number          | 是          | ARGB格式颜色的红色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。        
         
-          | green          | number          | 是          | ARGB格式颜色的绿色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。        
+          | green          | number          | 是          | ARGB格式颜色的绿色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。        
         
-          | blue          | number          | 是          | ARGB格式颜色的蓝色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。        
+          | blue          | number          | 是          | ARGB格式颜色的蓝色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。        
              
      
      
@@ -438,7 +438,7 @@ setAlpha(alpha: number) : void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | alpha          | number          | 是          | 用于表示透明度的取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。        
+          | alpha          | number          | 是          | 用于表示透明度的取值范围为[0, 255]的整数，传入浮点数会向下取整。        
              
      
      

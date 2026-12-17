@@ -11,7 +11,7 @@ IPC让运行在不同进程间的Proxy和Stub实现互相通信。IPC CAPI是IPC
      
 IPC CAPI接口不直接提供获取通信代理对象的能力，该功能由[Ability Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/abilitykit-overview)提供。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/cFn4-FJiSdeIgoR_c7xn6w/zh-cn_image_0000002821837209.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/qcHi2UcLQ0mtXgCcYzRe8g/zh-cn_image_0000002805985682.png)
      
 进程间IPC通道的建立，请参考[子进程开发指导（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/capi-nativechildprocess-development-guideline)。本文重点介绍IPC CAPI的使用。
     
@@ -182,8 +182,15 @@ static void OnNativeChildProcessStarted(int errCode, OHIPCRemoteProxy *remotePro
 
 void CreateNativeChildProcess()
 {
+    // 创建子进程配置信息对象
+    Ability_ChildProcessConfigs *configs = OH_Ability_CreateChildProcessConfigs();
+    // 设置子进程的进程名
+    OH_Ability_ChildProcessConfigs_SetProcessName(configs, "childprocess_ipc");
     // 第一个参数"libchildprocesssample.so"为实现了子进程必要导出方法的动态库文件名称
-    int32_t ret = OH_Ability_CreateNativeChildProcess("libchildprocesssample.so", OnNativeChildProcessStarted);
+    Ability_NativeChildProcess_ErrCode ret = OH_Ability_CreateNativeChildProcessWithConfigs("libchildprocesssample.so",
+        configs, OnNativeChildProcessStarted);
+    // configs对象使用完毕后需要销毁，避免内存泄漏
+    OH_Ability_DestroyChildProcessConfigs(configs);
     if (ret != NCP_NO_ERROR) {
         // 子进程未能正常启动时的异常处理
         // ...
@@ -376,7 +383,7 @@ int IpcStub::OnRemoteRequest(uint32_t code, const OHIPCParcel *data, OHIPCParcel
 
 void* IpcStub::OnIpcMemAlloc(int32_t len)
 {
-    // limit ipc memory alloc size to 128 bytes
+    // 限制IPC内存分配大小为128字节
     if (len > 128) {
         return nullptr;
     }

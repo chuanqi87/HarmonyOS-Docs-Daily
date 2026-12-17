@@ -13,7 +13,7 @@
  
 图 1 音乐服务卡片场景效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rh4f5cjDRCaCk_IJO1oNOg/zh-cn_image_0000002793037236.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/vU6kXDsyTF6mqYNR0Qyc3Q/zh-cn_image_0000002806145578.png)
  
 本文将以音乐服务卡片场景为例，分别介绍音乐播控、歌单推荐、心动歌词、动态歌词四种服务卡片的实现，包括卡片设计和功能开发，以及开发中常见的一些问题。通过本案例，开发者可以更加深入的了解服务卡片与应用的交互和卡片的数据更新机制，快速高效的进行精美的服务卡片开发。
  
@@ -25,7 +25,7 @@
 []()[]()
 #### [h2]音乐播控
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ncAM5QHzSJuGkT_AeWDuHg/zh-cn_image_0000002792877266.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/rvr2vZvlTKqjZ2njm-bC-Q/zh-cn_image_0000002834385335.png)
  
 场景定义：
  
@@ -43,7 +43,7 @@
 []()[]()
 #### [h2]动态歌词
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/eQKPSCL8TqyBvLVpaZJeSg/zh-cn_image_0000002821837173.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/1AKOJSeqSwGngSCKK_jLrQ/zh-cn_image_0000002805985646.png)
  
 场景定义：
  
@@ -61,7 +61,7 @@
 []()[]()
 #### [h2]歌单推荐
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/E4vE8EvRTB6StEA0UkZhbQ/zh-cn_image_0000002821757175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/HKF9bTMzSpyLmW0iZZMLbg/zh-cn_image_0000002834465329.png)
  
 场景定义：
  
@@ -75,7 +75,7 @@
 []()[]()
 #### [h2]心动歌词
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/2IvHhkV9RnaveZKgzr58nQ/zh-cn_image_0000002793037238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/eU6dU-jRQ6OI7nXRd_xuKA/zh-cn_image_0000002806145580.png)
  
 场景定义：
  
@@ -93,7 +93,7 @@
 []()[]()
 #### [h2]场景互动卡片
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/EOp7GMj7SyC_IVFj4Y_Icw/zh-cn_image_0000002792877268.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/mQzeLMogRf65GIxqHeBYsQ/zh-cn_image_0000002834385337.png)
  
 场景定义：
  
@@ -111,7 +111,7 @@
  
 图 2 音乐服务卡片沉浸效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/vWGes3dcRWaInO_a8uK0fQ/zh-cn_image_0000002821837175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1R_W3jClSTe8T8ZII7Y1Yg/zh-cn_image_0000002805985648.png)
  
 音乐播控、歌单推荐、心动歌词和动态歌词卡片设计效果如下所示：
  
@@ -125,25 +125,25 @@
 1. 音乐播放控制，点击上一曲/下一曲，音乐封面会跟随歌曲切换。
  
 2. 音乐收藏/取消收藏功能
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/SfnrrApqT9GV9cujoco3CA/zh-cn_image_0000002821757177.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/RlyiIRhZSNSs9gYIVmimwQ/zh-cn_image_0000002793037240.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/fNjTB_vvQq6Qse52oe7fZA/zh-cn_image_0000002792877270.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/ca_B3ff_SgOIKavAB_vJPw/zh-cn_image_0000002834465331.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/vW_jwG3PT2ybe5dZo7FxWg/zh-cn_image_0000002806145582.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/anfpHgN6QCu_TA4vqE7tYQ/zh-cn_image_0000002834385339.png) 
  
  | 歌单推荐  | [1x2] [2x4]  | 
 1. 点击我的收藏跳转到应用收藏列表。
  
 2. 点击热门歌单，跳转到歌单列表。
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/gjuh8eSVRY-MSphW5ZoUVw/zh-cn_image_0000002821837177.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/X-Z06nEjSFemKAx_McAZjg/zh-cn_image_0000002821757179.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/sSy4QCXySvWoizlSN3vn4w/zh-cn_image_0000002793037242.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/RAnAdYUjQZKkWgvdKZYC9w/zh-cn_image_0000002805985650.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/CooXx1ZVR7iCeC7AvPqWzQ/zh-cn_image_0000002834465333.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/WOefpZsCSTuVFWt35xyLew/zh-cn_image_0000002806145584.png) 
  
  | 心动歌词  | [2x4] [4x4]  | 
 1. 展示心动歌词，以及歌曲信息。
  
 2. 点击卡片拉起对应歌曲播放页面。
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/E0BaDNf7Q4Sy5NkrFyuYyw/zh-cn_image_0000002792877272.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/nStEyWjORRSTJZSHvMfrSw/zh-cn_image_0000002821837179.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/4cmj4QbSQ9i-HPu8cH8aLw/zh-cn_image_0000002821757181.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ih98n23aRC-V4yyfsLCcGQ/zh-cn_image_0000002834385341.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/FkI1zHcmQcS_1GrinihJXQ/zh-cn_image_0000002805985652.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/nl75YcwYSyW9JhbdSFTBAg/zh-cn_image_0000002834465335.png) 
  
  | 动态歌词  | [2x4]  | 
 1. 音乐播放控制，点击上一曲/下一曲，音乐封面会跟随歌曲切换。
  
 2. 当前音乐歌词会跟随播放进度，显示对应歌词。
-   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/_zuwUIx_RuGHNkYNQyP4Kg/zh-cn_image_0000002793037244.png)  | 暂无  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/DBTGIuvnQCGQJAaNXA0MUQ/zh-cn_image_0000002792877274.png) 
+   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/sEEU6KyORLOZiorSdx2vcQ/zh-cn_image_0000002806145586.png)  | 暂无  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ROG3ebMlTiKvGRkzoCIXiQ/zh-cn_image_0000002834385343.png) 
   
  
  
@@ -159,13 +159,13 @@
  
 图 3 音乐服务卡片运行机制
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/O5rguneZTJ-26oKGOyyNOg/zh-cn_image_0000002821837181.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/DnpDh0YrSFmHB5MHdPzrWg/zh-cn_image_0000002805985654.png)
  
 音乐应用包含[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#uiability)（主进程）和[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability#formextensionability)（卡片进程）两个进程。其中，主进程包含音乐播控、收藏、热门歌单、以及歌词处理等功能模块；卡片进程是卡片业务逻辑模块，提供卡片创建、刷新、销毁等生命周期回调。如下图所示：
  
 图 4 音乐应用进程结构
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/e4bYGkRTSoeUqmwBS93E4g/zh-cn_image_0000002821757183.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/hKFe21Z2RCSLwvEHVnZ8Wg/zh-cn_image_0000002834465337.png)
  
 开发者可以根据FormExtensionAbility生命周期回调，在对应回调方法中处理卡片数据持久化、卡片数据更新等操作，FormExtensionAbility生命周期回调时机和功能实现说明如下表所示：
  
@@ -191,7 +191,7 @@
 
 场景类型互动卡片在定位上是对普通卡片能力的增强，因此开发者需首先完成普通卡片的业务开发。之后在特定业务环节通过接口请求，触发互动卡片特有的动态效果。开发者可参考[互动卡片开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/UKopHnBERx-WF6_Wd3hlig/zh-cn_image_0000002793037246.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/_KMiJzy9TSyy0NXbAv_5tA/zh-cn_image_0000002806145588.png)
  
   
 []()[]()
@@ -285,13 +285,13 @@
 
 实现步骤
  
-音乐播控卡片的主要实现步骤如下：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Nnj5CClfQb64rAD9aiC4ww/zh-cn_image_0000002792877276.png)
+音乐播控卡片的主要实现步骤如下：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/kvNucypqRFiIkULDLOU4Bw/zh-cn_image_0000002834385345.png)
  
 其中“实现音乐播控功能”需要通过卡片、数据库、媒体播放等多个模块之间的数据交互来实现，音乐播控功能实现时序图如下：
  
 图 5 卡片音乐播控时序图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/T1uE-LovRx-6Bi3kEtnNXg/zh-cn_image_0000002821837183.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/pf5yBSL8QEebkfIIQqOznw/zh-cn_image_0000002805985656.png)
  
 音乐播控卡片的详细开发流程如下：
  
@@ -301,7 +301,7 @@
   
 图 6  音乐播控卡片效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/OljOj1TwQL-GWPcwp1b-6Q/zh-cn_image_0000002821757185.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/-xH7yFayRMKODtUlDDx6Eg/zh-cn_image_0000002834465339.png)
   
 分别创建2x2和2x4两个规格的动态卡片，动态卡片的创建可以参考[创建ArkTS卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-creation)。对于比较复杂的布局，优先考虑使用[相对布局 (RelativeContainer)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-relative-layout)来减少性能开销。由于2x4卡片包含了2x2卡片的功能，下面将以2x4卡片为例介绍音乐播控卡片的实现。
   
@@ -358,7 +358,7 @@ struct PlayControlCard2x4 {
   
 图 7  音乐播控卡片预览效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/yTdZoeREQMaOj7nVsL1aTQ/zh-cn_image_0000002793037248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/aVYmK1UwTvGeTitx_hQt9A/zh-cn_image_0000002806145590.png)
   
 在音乐应用中，EntryFormAbility继承了FormExtensionAbility类并实现了其生命周期回调方法。当预览卡片时，会触发EntryFormAbility的onAddForm()回调方法，在此方法中可以获取卡片名称、卡片ID等信息。开发者可以根据卡片名称判断是否为音乐播控卡片，如果是，则调用FormUtils.updateMusicControlCard()方法更新卡片数据。FormUtils是卡片管理工具类，封装了卡片添加、删除、更新等相关功能。示例代码如下：
      
@@ -786,7 +786,7 @@ class FormUtils {
 
  | 批量更新卡片  | 通过卡片切换歌曲，卡片和应用均更新数据  | 通过应用切换歌曲，卡片和应用均更新数据 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/HtG-NbGNRMqBHluaV1YHHQ/zh-cn_image_0000002792877278.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_6IqBWadQ7-cT42NpMfkKw/zh-cn_image_0000002821837185.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/4kOXf65aS3mQQNwROyUHvg/zh-cn_image_0000002821757187.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/dPWWfzYbReuTtvgr82kt5A/zh-cn_image_0000002834385347.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/BFmCmrh_QrSabY6IZtDl7g/zh-cn_image_0000002805985658.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/NBSSPot8Q5mFb1FA9Fygsw/zh-cn_image_0000002834465341.gif) 
   
  
   
@@ -1139,9 +1139,9 @@ struct PlayControlCard2x4 {
   
 图 8  卡片沉浸效果图
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/TDx5Gx-7SiidabOMOVQHzA/zh-cn_image_0000002793037250.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/jlS3mMqdRm-NhdeCzwA-OQ/zh-cn_image_0000002806145592.gif)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/5grElyOnQ8qkRPUDeDVqaQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Xje1hnzOS-CNBwzka22RKg/note_3.0-zh-cn.png) 
  
 智能取色Picker目前支持取出PixelMap图片中的主要颜色、平均颜色、饱和度最高、以及占比靠前的颜色。在沉浸式UI中应避免出现纯白色或者纯黑色的色调背景，防止服务卡片的其他组件及内容受到影响。
   
@@ -1278,7 +1278,7 @@ export struct PlayController {
   
 图 9  点击卡片跳转到播放页面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/tzjq6r4nQzCymxlScyHwSw/zh-cn_image_0000002792877280.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/9GnfK-XPRsuPJ7wrwUK-AA/zh-cn_image_0000002834385349.gif)
   
 
  
@@ -1290,13 +1290,13 @@ export struct PlayController {
  
 动态歌词卡片的主要实现步骤如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/SwU82d_jTv6m9a3-Qf346w/zh-cn_image_0000002821837187.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/3Cq57nMOTmKNXWUmGfJBeg/zh-cn_image_0000002805985660.png)
  
 动态歌词目前支持2*4规格的卡片，效果图如下：
  
 图 10 动态歌词卡片效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/KjJlV8ptSQ-1ymyuc5pyjg/zh-cn_image_0000002821757189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/jTIFdL7bR0KVTdrrFIBNDA/zh-cn_image_0000002834465343.png)
  
 动态歌词卡片的播控相关内容，具体实现请参考[音乐播控卡片](#音乐播控卡片)的详细开发流程。
  
@@ -1366,7 +1366,7 @@ Column() {
   
 图 11  动态歌词最终效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/e0qEDMbuQuGqP_1xB-8ciQ/zh-cn_image_0000002793037252.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/jiXv-QWTRTON5mynqlwqVA/zh-cn_image_0000002806145594.gif)
   
 
  
@@ -1374,7 +1374,7 @@ Column() {
  
 应用内添加卡片到桌面功能开发流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/mXH4cvtCRi6Dfr7S37avig/zh-cn_image_0000002792877282.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/rp0F4eSxRNiuf_GrPK1Spg/zh-cn_image_0000002834385351.png)
  
 
 - 
@@ -1501,7 +1501,7 @@ SheetModal() {
   
 图 12  应用内添加到桌面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/uCMJiKhFQgSvLW1s7EHLPQ/zh-cn_image_0000002821837189.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/6dalvn7SR0iCSulDIZ9xjg/zh-cn_image_0000002805985662.gif)
   
 
  
@@ -1509,7 +1509,7 @@ SheetModal() {
 []()[]()
 #### [h2]音乐播控互动卡片
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/WvjstkRzSMuPYXnGeOCHaQ/zh-cn_image_0000002821757191.png)/
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/hDW1mM4BQ5CjB6huvupjWA/zh-cn_image_0000002834465345.png)/
  
 实现步骤
  
@@ -1611,7 +1611,7 @@ export default class UIExtensionAbility extends LiveFormExtensionAbility {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/MEW1icCET0WmK-ydykGCxQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/-a6q7DXoQUWE42atjwNUqA/note_3.0-zh-cn.png) 
  
 设置背景图的目的是为了盖住普通卡片的布局，重新绘制激活态卡片。
   
@@ -1692,7 +1692,7 @@ build() {
  
 图 13 歌单推荐卡片效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/neqtkkQWQiyr9OH152Nx0Q/zh-cn_image_0000002793037254.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/xT5pes-bR4WYNWnfd5wG7g/zh-cn_image_0000002806145596.png)
  
 实现步骤
  
@@ -1823,7 +1823,7 @@ struct RecommendedMusic2x4 {
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/bNasIpcmRzWf5HgVegnSbw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/SZDiPH60RQS3tqEyxHfUCQ/note_3.0-zh-cn.png) 
  
 卡片加载的图片过大可能会导致卡片白屏，建议卡片加载的图片大小不超过2M，在加载卡片图片前需要判断下图片是否过大，如果过大可以采取压缩的方案，图片压缩可以参考FAQ：[如何将图片压缩到指定大小以下](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/image-kit-faq-0001)。
   
@@ -2052,7 +2052,7 @@ struct MainPage {
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/i4t-pb0STZC2ZxZbhRn2Jg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/JAaqYSOFSNSaiYg6mXexXA/note_3.0-zh-cn.png) 
  
 在通过卡片多次拉起应用进行页面路由时，可能会导致页面栈中同一页面出现多次，从而使得返回操作需要执行多次。为了避免这种情况，应对页面跳转逻辑进行优化，具体处理方法可以参考：[多次点击服务卡片拉起应用指定页面后，该页面在路由栈内存在多个，导致返回上一面需要多次返回操作](#多次点击服务卡片拉起应用指定页面后该页面在路由栈内存在多个导致返回上一面需要多次返回操作)。
   
@@ -2062,7 +2062,7 @@ struct MainPage {
   
 图 14  点击卡片跳转效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/m0IPOWttSJqNEoyRJdlXaQ/zh-cn_image_0000002792877284.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/fCzu_PhaQtax1HAEgrzAXw/zh-cn_image_0000002834385353.gif)
   
 
  
@@ -2192,7 +2192,7 @@ struct LyricsCard {
   
 图 15  心动歌词卡片效果图
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/sEcXO1PXQrKROefBCPb7lA/zh-cn_image_0000002821837191.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/R_UIERmuTgi1QTbC2leE4Q/zh-cn_image_0000002805985664.png)
   
 
  

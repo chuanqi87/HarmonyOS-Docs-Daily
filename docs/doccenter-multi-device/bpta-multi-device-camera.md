@@ -47,13 +47,13 @@
  | 
 UX图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/JfvE9ehcTLKTZ6qPEP14Pg/zh-cn_image_0000002355147085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/8aVCQdc8Qqy6Y9DNvpIU9g/zh-cn_image_0000002807107192.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Sz91bxcoQG-mq1g0JEJnKQ/zh-cn_image_0000002321148362.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BoeoMTpTRLqSlXpW2oISbQ/zh-cn_image_0000002806947272.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/kZDtJmkfQr2rsPtStmID1A/zh-cn_image_0000002355266917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/h5NnmA6rSLWcdjHReFBlmA/zh-cn_image_0000002807107198.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/USq3WC-PR2-JOJ_rHlp3PQ/zh-cn_image_0000002321308206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ISTdEbvJR6WMna_zHbEF8w/zh-cn_image_0000002835546913.png)
   
   
  
@@ -227,11 +227,11 @@ CameraPosition是相对的而不是固定的，例如Pura X外屏的相机。
  
 
 - 在折叠态时CameraPosition为CAMERA_POSITION_FRONT，效果图如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Obggw1TBTMubti6ikWuPXg/zh-cn_image_0000002355147089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/dsz_yYQuQU2bun4w9qWtgw/zh-cn_image_0000002835386947.png)
  
 
 - 在展开态时CameraPosition为CAMERA_POSITION_BACK，效果图如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/g_XnZ6FNQGKK2_d4zJ3w4A/zh-cn_image_0000002321148366.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/JTfv4LY1SRSkA52d1NTPTQ/zh-cn_image_0000002835546911.png)
  
 
  
@@ -430,15 +430,15 @@ Pura X折叠态
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/DaR3W_oaTz--QRdSAr6Hbw/zh-cn_image_0000002355266921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/zpRYQ8-3Tlmvo1QeFn2_SA/zh-cn_image_0000002835546901.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/0kuYWXBqS_uvRLgms8FA0A/zh-cn_image_0000002321308218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/3KzAXXq2TGGJNbyxyaoQ5w/zh-cn_image_0000002835546915.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/343L2vQiQiugOwh0P7JrfQ/zh-cn_image_0000002355147093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/qj6AzgtTQpeAKrhZu6UIrg/zh-cn_image_0000002835386937.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ufokMAdfSqezFp5Vs2wPCA/zh-cn_image_0000002321148390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/FPP18k0QQ9a6k8ufvueA2w/zh-cn_image_0000002835546899.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/CeSQ5GqISBOc8QYwdE43fA/zh-cn_image_0000002355266941.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/JWEy34j3RFKNLs5OMyax0g/zh-cn_image_0000002807107186.png)
   
  
  | 
@@ -446,11 +446,11 @@ Pura X折叠态
    | 
 页面不支持旋转
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/8-dA6GwTRGOWZTGjPOBbpA/zh-cn_image_0000002321308238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Nfu1nYckTciIsQLd54Cqzw/zh-cn_image_0000002807107200.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/PUCfUu2OSZefqQtUmGJDTw/zh-cn_image_0000002355147121.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/zk7cVNKUTfy0ssc49zv9Vw/zh-cn_image_0000002807107184.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/QxD34QgAR5qs94S-Gbonag/zh-cn_image_0000002321148422.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/nDIjzJ8LT_K0_J4zb7dHlA/zh-cn_image_0000002835546905.png)
   
   
  
@@ -623,7 +623,7 @@ capture(): void {
 
 悬停态对应折叠状态为FOLD_STATUS_HALF_FOLDED。在进入悬停态时，可以设计特殊的用户体验，UX效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/AvzTKgxBSeuQRhikjScczQ/zh-cn_image_0000002355266965.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/xy8piLMcRv6OTGb4sq007A/zh-cn_image_0000002807107194.png)
  
  
 []()[]()

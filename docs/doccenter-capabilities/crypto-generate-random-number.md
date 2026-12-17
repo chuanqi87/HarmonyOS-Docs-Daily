@@ -4,7 +4,7 @@
 # 安全随机数生成(ArkTS)
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/kx9CwAqNTPCNQ05OAKFnIA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/wSuQmfZWTkW53_xWIFfWJQ/note_3.0-zh-cn.png)      
       
 从API版本12开始，轻量级智能穿戴设备支持获取随机数相关操作。
      
@@ -61,15 +61,15 @@
      
       
 -        
-调用[cryptoFramework.createRandom](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreaterandom)，生成随机数实例。
+调用[cryptoFramework.createRandom()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreaterandom)，生成随机数实例。
       
       
 -        
-（可选）设置DataBlob数据，调用[Random.setSeed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#setseed)，为随机数生成池设置种子。
+（可选）设置DataBlob数据，调用[Random.setSeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#setseed)，为随机数生成池设置种子。
       
       
 -        
-设置指定字节长度，调用[Random.generateRandom](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generaterandom)或[Random.generateRandomSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generaterandomsync10)，生成安全随机数。
+设置指定字节长度，调用[Random.generateRandom()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generaterandom)或[Random.generateRandomSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generaterandomsync10)，生成安全随机数。
        
 指定字节长度范围为1~INT_MAX。
       
@@ -94,6 +94,7 @@ async function doRand() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -115,10 +116,12 @@ function doRandBySync() {
       console.info('[Sync]: rand result: ' + randData.data);
     } else {
       console.error('[Sync]: get rand result: fail!');
+      // ...
     }
   } catch (error) {
     let e: BusinessError = error as BusinessError;
     console.error(`do rand failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

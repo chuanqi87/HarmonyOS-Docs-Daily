@@ -91,7 +91,7 @@ OH_ArkUI_NodeContent_RemoveNode(handle_, myNativeNode);
      
 NDK提供的UI组件能力如组件创建、树操作、属性设置、事件注册等是通过函数指针结构体（如[ArkUI_NativeNodeAPI_1](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativenodeapi-1)）进行暴露，该函数指针结构体可以通过[OH_ArkUI_GetModuleInterface](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-interface-h#oh_arkui_getmoduleinterface)获取。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/LTBmt6cFQzq8GcvF9wR1eA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Amtf2MUuS8Gdp_Ve2qq84Q/note_3.0-zh-cn.png)       
        
         
 - [OH_ArkUI_GetModuleInterface](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-interface-h#oh_arkui_getmoduleinterface)带有初始化NDK的逻辑，建议先调用该接口进行全局初始化，再使用NDK进行UI构造。
@@ -194,7 +194,7 @@ arkUINativeNodeApi->registerNodeEvent(stack, NODE_ON_CLICK, 0, nullptr);
      
 图1 Native文本列表
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/kg1gI_JwT4-YpkQV1oJPmQ/zh-cn_image_0000002821836881.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/8_i6BZAgTuO14t8IOQb2NA/zh-cn_image_0000002805985352.gif)
      
       
 -        

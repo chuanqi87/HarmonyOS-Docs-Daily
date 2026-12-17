@@ -6,7 +6,7 @@
     
 AccessibilityExtensionAbility基于ExtensionAbility框架，提供辅助功能扩展业务的能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/uCRarFwkSVW-Y9wDrXPHkA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ttXlpTg7R4iGEvrDbjgWwQ/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 9开始支持，后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -428,6 +428,12 @@ type TouchGuideType = 'touchBegin' | 'touchEnd' | 'touchGuideGesture'
 #### AccessibilityExtensionAbility
      
 AccessibilityExtensionAbility基于ExtensionAbility框架，提供辅助功能扩展业务的能力。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Fi-o_0NNQ7efytgyid7-wA/note_3.0-zh-cn.png)       
+       
+AccessibilityExtensionAbility接口自API version 12起已废弃，当前版本不支持调用，无替代接口。
+      
+     
     
     
      []()[]()     
@@ -451,7 +457,7 @@ onConnect(): void
      
 用户启用AccessibilityExtensionAbility时，系统服务完成连接后回调此接口，可在该方法中执行初始化业务逻辑操作。该方法可选择性重写。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/qlEVfZxaTNS8-kMRr-HZJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/FR5fMnyqQ7-ROMskk-RWWg/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -479,7 +485,7 @@ onDisconnect(): void
      
 用户停用AccessibilityExtensionAbility时，系统服务完成断开连接后回调此接口，可在该方法中执行资源回收和退出业务操作。该方法可选择性重写。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/3wLfDpqyTJujXoyOiKmIqA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/SJtydQDfQEaW7aBkrrx6FQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -507,7 +513,7 @@ onAccessibilityEvent(event: AccessibilityEvent): void
      
 当无障碍事件发生时回调此接口，可在该方法中根据事件信息进行业务逻辑处理。通常需要重写该方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/hKRlwECqTtO2WDgnFz6HUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/EBxBUz0lSI6Pya4u_VBObQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -548,7 +554,7 @@ onKeyEvent(keyEvent: KeyEvent): boolean
      
 在按键按下时回调此接口，可在该方法中根据业务判断是否消费事件。该方法可选择性重写。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ejJQDs67Q-OUxEpMYKFxdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/huDRflIJSICWeLZm_EuYBg/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       

@@ -133,7 +133,7 @@ struct WebComponent {
        
 （3）网络里面是否有资源加载时间特别长等。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/j7vK8xicTdOvyXaG6ZQHQA/zh-cn_image_0000002821837099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/mjayHfCiR2-dYXD4tZcWuQ/zh-cn_image_0000002805985572.png)
       
       
 -        
@@ -401,21 +401,17 @@ body.appendChild(element);
      
 若页面使用了复杂布局或渲染模式，需注意其应用场景和约束条件，不当使用可能导致布局混乱或白屏。
      
-Web组件提供了两种渲染模式，能够根据不同的容器大小进行适配，从而满足使用场景中对容器尺寸的需求，详情见[Web组件渲染模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-render-mode)。在使用过程中需要注意以下几点：
-     
-      
-- 异步渲染模式下（renderMode: [RenderMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-e#rendermode12).ASYNC_RENDER），Web组件的宽高不能超过7,680px（物理像素），超过会导致白屏。
-     
+Web组件提供了两种渲染模式，能够根据不同的容器大小进行适配，从而满足使用场景中对容器尺寸的需求，详情见[Web组件渲染模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-render-mode)。在使用过程中需要注意：异步渲染模式下（renderMode: [RenderMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-e#rendermode12).ASYNC_RENDER），Web组件的宽高不能超过7,680px（物理像素），超过会导致白屏。
      
 Web组件提供了自适应页面布局的能力，详情见[ Web组件大小自适应页面内容布局](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-fit-content)，使用时也需要注意以下约束条件：
      
       
 -        
-配置同步渲染模式：webSetting({renderingMode: WebRenderingMode.SYNCHRONOUS})。
+配置同步渲染模式：Web({renderMode: RenderMode.SYNC_RENDER})。
       
       
 -        
-关闭滚动效果：webSetting({overScrollMode: OverScrollMode.NEVER})。
+关闭滚动效果：.overScrollMode(OverScrollMode.NEVER)。
       
       
 -        
@@ -445,7 +441,7 @@ css样式height: <number> vh和Web组件大小自适应页面布局存在计算�
 ```html
 <body>
   <div id = "1">
-    <div id = "2"><div style = "height: 20px"><div/></div>
+    <div id = "2"><div style = "height: 20px"></div></div>
     <div id = "3" style = "height: 20px">子dom</div>
   </div>
 </body>
@@ -526,7 +522,7 @@ css样式height: <number> vh和Web组件大小自适应页面布局存在计算�
      
 下面说明一下Web组件网络加载过程中的关键日志，正常情况下一个Web组件的加载过程应该包含这些关键节点：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/-eRyFiFJTVabVhAQYVconw/zh-cn_image_0000002821757101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/M7QJ4mezSzmjVKjmUT6Sxw/zh-cn_image_0000002834465255.png)
      
       
                
@@ -584,11 +580,11 @@ NWebHandlerDelegate::OnFirstMeaningfulPaint
      
 问题现象：
      
-用WebView加载H5在Phone上表现正常，但是在Tablet/PC/2in1上白屏。
+用WebView加载H5在Phone上表现正常，但是在Tablet/2in1上白屏。
      
 可能原因：
      
-Tablet/PC/2in1的WebView默认采用多进程加载，iframe默认使用子进程加载。主进程加载完成后，若子进程尚未加载完成，会导致白屏现象。
+Tablet/2in1的WebView默认采用多进程加载，iframe默认使用子进程加载。主进程加载完成后，若子进程尚未加载完成，会导致白屏现象。
      
 解决措施：
      

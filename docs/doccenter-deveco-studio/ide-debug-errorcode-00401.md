@@ -143,7 +143,7 @@ Error running entry : Ability not specified.
  
 打开运行/调试配置面板，在Specified Ability下设置Ability。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/gVvl0aH9QlqiaOe-rMGDxw/zh-cn_image_0000002808886085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/XkbO4AEtRNOMAoXtXrA_3Q/zh-cn_image_0000002821822423.png)
  
  
 []()[]()
@@ -449,9 +449,9 @@ compatibleSdkVersion and releaseType of the app do not match the apiVersion and 
  
 方法一：请升级设备系统版本以匹配当前工程版本。在系统设置界面升级设备系统。
  
-方法二：降低工程的API版本，点击DevEco Studio右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/YKTKRo6dT12isVDPiWz6XQ/zh-cn_image_0000002779406444.png)，Compatible SDK选择更低的版本号，以兼容设备的API版本。
+方法二：降低工程的API版本，点击DevEco Studio右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/jBBpUSiuTwy7qHlSzX8IIg/zh-cn_image_0000002792862518.png)，Compatible SDK选择更低的版本号，以兼容设备的API版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/jN5_wV9QSM6wnVU1pAwILQ/zh-cn_image_0000002808766001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/lCKXUZwBQ1K1kySRdKhC8A/zh-cn_image_0000002821742429.png)
  
  
 []()[]()
@@ -525,7 +525,7 @@ The local package does not exist.
 - 点击菜单栏Build > Clean Project清理缓存，再重新运行。
 
 - 检查运行配置是否取消了构建任务，如果取消就重新添加构建任务。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/R1rY_GYnT7WbIvwB-PxPcA/zh-cn_image_0000002808886081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/LRrMmSJXQNSr4MQ6oaB9kQ/zh-cn_image_0000002793022486.png)
  
 
 - 点击菜单栏File > Sync and Refresh Project重新同步工程，等待同步成功后再运行。

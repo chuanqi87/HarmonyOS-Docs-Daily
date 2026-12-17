@@ -21,7 +21,7 @@
 - [ArkUI-Row组件布局问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0004)
  
  
-- [RichEditor组件常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0005)
+- [RichEditor富文本图文编辑常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0005)
  
  
 - [ArkUI状态管理与组件通信常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0006)
@@ -30,7 +30,7 @@
 - [TextInput组件常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0007)
  
  
-- [Text组件常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0008)
+- [Text组件渲染布局与交互问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0008)
  
  
 - [组件背景拉伸常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0009)
@@ -48,7 +48,7 @@
 - [横竖屏旋转锁定与设备适配常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0013)
  
  
-- [ArkUI-Canvas组件绘制功能常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0014)
+- [ArkUI Canvas绘制与交互常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0014)
  
  
 - [List组件下拉刷新与加载](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0015)
@@ -60,7 +60,7 @@
 - [ArkUI-Grid组件布局与交互常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0017)
  
  
-- [ArkUI页面路由跳转常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0018)
+- [ArkUI页面路由常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0018)
  
  
 - [ArkUI组件手势交互与冲突常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0019)
@@ -72,7 +72,7 @@
 - [Pura X外屏适配申请与审核常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0021)
  
  
-- [Tabs组件常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0022)
+- [Tabs组件功能实现与问题排查](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0022)
  
  
 - [软键盘避让与布局弹起常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0023)

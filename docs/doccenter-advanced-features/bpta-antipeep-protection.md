@@ -31,15 +31,15 @@ HarmonyOS自发布以来持续深化安全与隐私能力体系建设：从早�
  
 
 - 金融类应用汇集了大量的财务敏感信息——账户余额、收益曲线、持仓明细，每一项都是不希望被他人知晓的隐私数据。在地铁、咖啡厅等人流密集的公共场所，用户往往无暇顾及身旁是否有人窥视屏幕。接入dlpAntiPeep能力后，应用可在检测到窥视的瞬间自动将敏感数字替换为 ****，并可选触发系统级防窥蒙层，让用户在任何环境下都能放心查看财务信息，效果如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/zlD6DRHXS5OneQUcjESqbA/zh-cn_image_0000002624454639.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bYoP1Og9Rl23C0ZgPtGwCg/zh-cn_image_0000002807106878.gif)
  
 
 - 短视频内容往往折射出用户的个人偏好、生活习惯乃至私密时刻，这些信息在公共场所被他人看到，会带来不同程度的隐私不适感。接入dlpAntiPeep能力后，应用可在检测到窥视时暂停定制化推送内容的展示，或对关注列表进行模糊隐藏，待窥视解除后自动恢复，在不打断用户使用节奏的前提下，为内容浏览筑起一道隐形屏障，效果如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/wjoom5kWR3i5ooSdQ1Yfbg/zh-cn_image_0000002594175038.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/x5dRwoprR4WQqZu_cjJyTA/zh-cn_image_0000002835546589.png)
  
 
 - 即时通讯是隐私敏感度最高的应用场景之一——消息列表中的联系人姓名、消息预览，聊天详情中的情感交流、商业沟通，任何一条信息被旁观者读取都可能造成难以挽回的隐私损失。接入dlpAntiPeep能力后，应用可在检测到窥视时将消息内容隐藏或替换为自定义不敏感内容，确保私密对话只属于对话双方，效果如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ZYfsz46BRdq3Mkq5DeqNiA/zh-cn_image_0000002624574493.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/CcICfUVXS2eOGN9V476gqQ/zh-cn_image_0000002835546583.png)
  
 
  
@@ -57,7 +57,7 @@ dlpAntiPeep能力属于[Device Security Kit（设备安全服务）](https://dev
  
 整体实现流程如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/eGIRINzLTFGOUqwbaawRsw/zh-cn_image_0000002594015116.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/-ztRnyiPQSK6EsoI5GAWrQ/zh-cn_image_0000002835546585.jpg)
  
  
 []()[]()
@@ -297,16 +297,16 @@ export function listenOffAntiPeepStatus() {
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/BRnrrkeORwipLQnKOIZ3AQ/zh-cn_image_0000002624454647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/-87FYtSSRSubQ_BPxy8v6w/zh-cn_image_0000002807106874.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Y1FJPftbRn-NbdzSvxSG3Q/zh-cn_image_0000002594175040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/UxQYpiLxTSiLIpxv686d7A/zh-cn_image_0000002806946956.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/SPGv_jqoRESK5sgipif4IA/zh-cn_image_0000002624574495.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/gooP9TlORZCqfo-KWc7npg/zh-cn_image_0000002807106872.png)
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/0wDVQWu3SaGOLbTG3-mrmQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Dc7Fa5yeSHmnk47TtiICCA/caution_3.0-zh-cn.png) 
 
 调用任何dlpAntiPeep API之前，必须先通过canIUse('SystemCapability.Security.DlpAntiPeep')检测设备能力，在不支持该SystemCapability的设备上直接调用会抛出异常导致应用崩溃。
  

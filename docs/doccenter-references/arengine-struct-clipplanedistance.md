@@ -29,9 +29,9 @@
 
  | 名称  | 描述 
   
- | float [near](#near)  | OpenGL近裁剪平面距离，以m为单位。 
+ | float [near](#near)  | OpenGL近裁剪平面距离，单位为米（m）。 
  
- | float [far](#far)  | OpenGL远裁剪平面距离，以m为单位。 
+ | float [far](#far)  | OpenGL远裁剪平面距离，单位为米（m）。 
   
  
  
@@ -49,7 +49,7 @@ float AREngine_ClipPlaneDistance::far
  
 描述
  
-OpenGL远裁剪平面距离，以m为单位。
+OpenGL远裁剪平面距离，单位为米（m）。
  
   
 []()[]()
@@ -61,4 +61,4 @@ float AREngine_ClipPlaneDistance::near
  
 描述
  
-OpenGL近裁剪平面距离，以m为单位。
+OpenGL近裁剪平面距离，单位为米（m）。

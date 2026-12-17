@@ -7,7 +7,7 @@
 []()[]()
 #### 概述
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/8C-IjlpsSwqdTmetIz3Ykw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/eu0e2zdWQmWmhn25uSmT1g/note_3.0-zh-cn.png) 
  
 本文档中使用“->”表示变量的传递，比如“V1->V2”，表示V1状态变量向V2状态变量传递。
   
@@ -369,7 +369,7 @@ struct IndexFour {
  
 V2装饰器不能和@Observed一起使用，V1传递@Observed装饰的class类给V2自定义组件时，不直接用@Param接收数据，如下图所示先定义V1BridgeComponent组件作为桥接层。在桥接层监听V1组件的数据，同步到V2定义的单例数据。V1组件直接使用V1BridgeComponent，在V1BridgeComponent中引入V2自定义组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/H9b-XfE7QoScy_IF4yvD_g/zh-cn_image_0000002821836309.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/zVmLiIQRQUeXZl7sJet1og/zh-cn_image_0000002805984782.png)
  
 具体实现可参考以下示例代码：
  

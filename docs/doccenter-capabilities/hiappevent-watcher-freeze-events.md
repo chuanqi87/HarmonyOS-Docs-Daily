@@ -21,7 +21,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/RUConPCXSgK21Z9IsHJA6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/cCIpqX1-TUOVhn3LzWXYtQ/note_3.0-zh-cn.png)       
        
 应用冻屏事件支持在[应用分身](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-clone)场景下使用 HiAppEvent 进行订阅，支持在元服务场景下使用HiAppEvent 进行订阅，从 API version 22 开始支持在[输入法应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/inputmethod-application-guide)场景下使用 HiAppEvent 进行订阅。
       
@@ -156,7 +156,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
           | log_over_limit12+          | boolean          |           
 生成的故障日志文件与已存在的日志文件总大小是否超过5MB上限。true表示超过上限，日志写入失败；false表示未超过上限。
           
-启用[minidump](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#minidump)时，上限调整至35MB；关闭minidump时，上限恢复到5MB。
+启用[minidump](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#minidump轻量化内存转储文件)时，上限调整至35MB；关闭minidump时，上限恢复到5MB。
                  
         
           | process_life_time          | number          |           

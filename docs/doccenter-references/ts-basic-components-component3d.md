@@ -6,7 +6,7 @@
     
 3D渲染组件，用于将ArkGraphics 3D场景或glTF（.gltf文件和.glb文件）模型渲染到ArkUI界面中，支持自定义场景模式与自动场景模式，并提供自定义渲染管线能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/YMlXXo-OSBy-ZC5ZtTMxjw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/P7EYPiDST_iuvYEMPt8aOw/note_3.0-zh-cn.png)      
       
 该组件从API version 12开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -57,7 +57,7 @@ Component3D组件配置选项。
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | scene          | [ResourceStr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#resourcestr) | [Scene](#scene12)          | 否          | 是          |           
+          | scene          | [ResourceStr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#resourcestr) | [Scene](#scene)          | 否          | 是          |           
 3D模型资源文件或场景对象，默认值为undefined。
           
 当传入glTF（.gltf文件和.glb文件）模型时，组件以自动场景模式运行，框架会自动创建基础相机、光源和默认手势交互（旋转、缩放），其相关参数由框架内部管理，不支持外部修改，开发者仅可通过Component3D的属性对展示效果进行配置。
@@ -109,7 +109,7 @@ Component3D组件配置选项。
     
     
      []()[]()     
-#### Scene12+
+#### Scene
      
 type Scene = import('../api/@ohos.graphics.scene').Scene
      
@@ -257,7 +257,7 @@ renderWidth(value: Dimension)
      
 设置3D渲染分辨率的宽度。渲染分辨率的宽高可以不同于控件的宽高，若渲染分辨率与控件分辨率宽高不一致时会上采样或下采样到控件宽高。
      
-不调用此属性时默认渲染分辨率。
+若不调用此属性，则使用默认渲染分辨率。
      
 渲染分辨率在控件创建后不支持动态修改。
      
@@ -283,7 +283,7 @@ renderHeight(value: Dimension)
      
 设置3D渲染分辨率的高度。渲染分辨率的宽高可以不同于控件的宽高，若渲染分辨率与控件分辨率宽高不一致时会上采样或下采样到控件宽高。
      
-不调用此属性时默认渲染分辨率。
+若不调用此属性，则使用默认渲染分辨率。
      
 渲染分辨率在控件创建后不支持动态修改。
      

@@ -9,7 +9,7 @@
      []()[]()     
 #### 技术适用场景介绍
      
-应用开发的有些场景中，如果希望根据条件导入模块或者按需导入模块，可以使用动态import代替[静态import](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/introduction-to-arkts#导入)。下面是可能会需要动态import的场景：
+应用开发的有些场景中，如果希望根据条件导入模块或者按需导入模块，可以使用动态import代替[静态import](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide-module-system#静态导入)。下面是可能会需要动态import的场景：
      
       
 - 当静态import的模块明显降低了代码的加载速度且很少被使用，或者并不需要马上使用它。
@@ -123,7 +123,7 @@ import('harlibrary').then((ns: ESObject) => {
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/m3ufBoYWS2aHr3dXUftQ1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/JgwDjP9cRQKxymF0Eb6qkg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -765,11 +765,11 @@ import(packageName).then((ns: ESObject) => {
      
 当应用包含多个HAR包，HAR包之间的依赖关系比较复杂。在DevEco Studio中配置依赖关系时，可能会形成循环依赖。这时，如果HAR之间的依赖关系中仅有变量动态import，可以将HAR包之间直接依赖关系转移到HAP/HSP中配置，HAR包之间无需配置依赖关系，从而达到HAR包间依赖解耦的目的。如下示意图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/gDoPAAU1SPKTVdcSE8x5mw/zh-cn_image_0000002821756081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/-C2vai8uTIyPVcR4xq822g/zh-cn_image_0000002834464241.png)
      
 HAR之间的依赖关系转移至HAP/HSP后：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/sXwhuyQqTGmJpUhfbauKiA/zh-cn_image_0000002793036146.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/R_I6XVHaQvixEtoWD_5RTA/zh-cn_image_0000002806144488.png)
      
 使用限制
      
@@ -791,7 +791,7 @@ HAR之间的依赖关系转移至HAP/HSP后：
      
 下面的实例通过在单向依赖HAP->HAR1->HAR2->HAR3之上增加依赖HAR2->HAR1、HAR3->HAR1，形成了循环依赖。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/gwobvzzuRzWcNRv0xmmquA/zh-cn_image_0000002821756081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/sac6mBnfRHCGQFPN610y4g/zh-cn_image_0000002834464241.png)
      
 ```TypeScript
 // HAP's src/main/ets/pages/Index.ets

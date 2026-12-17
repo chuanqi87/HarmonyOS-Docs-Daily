@@ -21,7 +21,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/NSDvCmpORVCWy6BHz0maOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/3dxZeS23SGy7s5D9lzXgaw/note_3.0-zh-cn.png)       
        
 资源泄漏事件支持在[应用分身](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-clone)场景下使用 HiAppEvent 进行订阅，支持在元服务场景下使用 HiAppEvent 进行订阅，从 API version 22 开始支持在[输入法应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/inputmethod-application-guide)场景下使用 HiAppEvent 进行订阅。
       
@@ -46,7 +46,7 @@
           | 接口名          | 描述        
                       
           | setEventConfig(name: string, config: Record<string, ParamType>): Promise<void>          |           
-设置资源泄漏日志规格参数，name应为资源泄漏事件名称常量hiappevent.event.RESOURCE_OVERLIMIT。仅支持JS内存泄漏类型。
+设置资源泄漏日志规格参数，name应为资源泄漏事件名称常量hiAppEvent.event.RESOURCE_OVERLIMIT。仅支持JS内存泄漏类型。
           
 说明：从API version 20开始，支持该接口。
                  
@@ -73,7 +73,7 @@ event_rawheap：应用发生oom时，系统生成并传递堆快照
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/hBx_vwAmTPO0zcJVuQJGUQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/-mLgqMRORxu86qBLhFrg8A/caution_3.0-zh-cn.png)       
        
 即使参数js_heap_logtype设置为event_rawheap，也不能保证生成堆快照文件。这是因为生成堆快照时，应用可能因性能问题触发冻屏而提前退出。
       
@@ -90,13 +90,13 @@ let configParams: Record<string, hiAppEvent.ParamType> = {
 hiAppEvent.setEventConfig(hiAppEvent.event.RESOURCE_OVERLIMIT, configParams);
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/pucF-iAfS5iKpmwDDvudjQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/_EXukYcTS42WoQkn6xHm_w/caution_3.0-zh-cn.png)       
        
 应用调用setEventConfig接口时，每次调用的内容只会在当前应用生命周期内生效。应用重启后，需要重新通过setEventConfig接口设置。
        
 在同一个应用生命周期内，可以多次调用setEventConfig，以最后一次成功调用的值为准。
        
-开发者在调试以及自测试过程中，单日内触发OOM次数过多，可能会遇到无法收到hiappevent回传JS内存泄漏事件的情况，可以通过将系统时间往后调一天进行规避。
+开发者在调试以及自测试过程中，单日内触发OOM次数过多，可能会遇到无法收到hiAppEvent回传JS内存泄漏事件的情况，可以通过将系统时间往后调一天进行规避。
       
      
     
@@ -187,7 +187,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
         
           | external_log          | string[]          | 故障日志文件路径。为避免目录空间超限（限制参考log_over_limit），导致新生成的日志文件写入失败，请在日志文件处理完后及时删除。        
         
-          | log_over_limit          | boolean          | 生成的故障日志文件与已存在的日志文件总大小是否超过2GB上限。true表示超过上限，日志写入失败；false表示未超过上限。        
+          | log_over_limit          | boolean          | 生成的故障日志文件与已存在的日志文件总大小是否超过2GB上限。true表示超过上限，日志写入失败；false表示未超过上限。若该字段未展示，说明本次泄漏不生成故障日志。        
         
           | page_switch_log          | string          |           
 页面切换日志路径，日志介绍详见[页面切换日志](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pageswitch-log)。
@@ -209,6 +209,12 @@ hiAppEvent.configEventPolicy(policy).then(() => {
         
           | rss_memory          |           
 rss内存泄漏。
+          
+说明：从API版本26.0.0开始，支持该字段。
+                 
+        
+          | ashmem_memory          |           
+ashmem内存泄漏。
           
 说明：从API版本26.0.0开始，支持该字段。
                  
@@ -267,7 +273,7 @@ gpu内存泄漏。
         
           | limit_size          | number          | （resource_type为js_heap专有）基线大小，单位：KB。        
         
-          | live_object_size          | number          | （resource_type为js_heap专有）实际使用内存大小，单位：KB。        
+          | live_object_size          | number          | （resource_type为js_heap专有）实际使用内存大小，单位：B。        
         
           | rss_detail          | object          |           
 （resource_type为rss_memory）RSS内存详细分布信息，详见[detail字段说明](#detail字段说明)。

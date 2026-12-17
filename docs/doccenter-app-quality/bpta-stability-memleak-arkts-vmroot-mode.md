@@ -3,17 +3,16 @@
 []()[]()  
 # VMRoot类型内存泄漏故障模式说明
  
-
+ 
 []()[]()
 #### 概述
 
 本文旨在指导HarmonyOS应用开发者定位VMRoot类型的ArkTS内存泄漏问题。若泄漏对象的根节点为VMRoot类型，即可确认为此类问题。
  
- 
+  
 []()[]()
 #### 根因描述
 
- 
 系统侧创建的VMRoot类型根节点会持有应用在进程中创建的ArkTS对象。ArkTS引擎管理该类根节点，垃圾回收机制（GC）无法回收对应内存，从而引发内存泄漏。具体场景如下：
  
 
@@ -22,10 +21,11 @@
 - GlobalObject持有：当全局变量（如globalThis挂载的对象）持有ArkTS对象导致其无法释放时，即为GlobalObject持有导致的内存泄漏。
 
  
+  
 []()[]()
 #### 问题分析思路
 
- 
+  
 []()[]()
 #### [h2]分析步骤
 
@@ -41,7 +41,7 @@
 - 追溯业务代码：结合代码分析，尝试断开重复创建对象与复用对象间的引用关系，释放重复创建的对象。
 
  
- 
+  
 []()[]()
 #### [h2]模块级对象持有泄漏
 
@@ -61,8 +61,7 @@
  
 SourceTextModule在内存快照中的属性如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/7Pz-pW7SQ7ms65A8pbkLBQ/zh-cn_image_0000002699865074.png)
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/X8PdjYRpSoGhODwID_dy2Q/zh-cn_image_0000002835662869.png)
  
 export导致泄漏的常见场景如下：
  
@@ -74,10 +73,10 @@ export导致泄漏的常见场景如下：
 - 无限累积对象：在应用设计时尝试保留大量对象在模块级对象中，但未做数量和大小限制处理，也未做超时释放逻辑。
 
  
+  
 []()[]()
 #### [h2]全局对象持有泄漏
 
- 
 全局对象泄漏根因为GlobalEnv或GlobalObject直接或间接持有大量ArkTS对象，垃圾回收（GC）机制无法释放该对象。
  
 在堆快照中，GlobalEnv是独立的堆对象且作为根节点存在，GlobalObject则是GlobalEnv的成员。globalThis和GlobalObject在内存快照中通常指向同一个对象，因此使用globalThis挂载对象时，在内存快照中GlobalObject持有该对象。
@@ -94,6 +93,7 @@ GlobalEnv或GlobalObject导致泄漏的常见场景：
 - 缺乏限制逻辑：在应用设计时尝试保留大量对象在全局对象中，既未做数量和大小限制，也未做超时释放逻辑。
 
  
+  
 []()[]()
 #### [h2]关键字
 
@@ -105,11 +105,11 @@ GlobalEnv或GlobalObject导致泄漏的常见场景：
 - GlobalObject：系统侧创建GlobalObject，用于管理全局对象。在生成Heap Snapshot时，全局对象由GlobalObject持有，开发者可据此确认泄漏对象问题类型。
 
  
- 
+  
 []()[]()
 #### 运维态故障案例分析思路
 
- 
+  
 []()[]()
 #### [h2]模块级对象持有泄漏案例
 
@@ -121,7 +121,7 @@ GlobalEnv或GlobalObject导致泄漏的常见场景：
  
 代码中ModuleHoldMain()函数申请300MB对象存放进数组baseArray，其中baseArray为export对象。前端按钮在单击后调用问题ModuleHoldMain()函数申请内存，然后申请300MB超大内存确保触发OOM崩溃。代码如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/0JK3T-QdRxWSuFHf2zUZSA/zh-cn_image_0000002729584405.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/UtyhM6ndTguQMtFebAEiFg/zh-cn_image_0000002835942871.png)
  
 问题分析思路
  
@@ -129,7 +129,7 @@ GlobalEnv或GlobalObject导致泄漏的常见场景：
  
 2. 参考[运维态内存快照获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkts-memory-leaks-overview#section16548548153614)，获取OOM生成的rawheap快照文件，将快照导入到DevEco Studio查看。从快照文件发现NodeId为154217的JSArray对象存放在NodeId为49439的JSArray中，而该JSArray对象的根节点是SourceTextModule，SourceTextModule无法释放。内存快照如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/yVla41wAQi6gSshXI1H-tA/zh-cn_image_0000002699705186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/aOB8rkgOR1GyZs2zpEP2vg/zh-cn_image_0000002807502878.png)
  
 3. 分析引用链，发现模块级对象NodeId为49439的JSArray没有重复创建，但是JSArray中存放的其他JSArray对象在重复创建，需要主动断开两者间的引用关系。
  
@@ -149,7 +149,7 @@ SourceTextModule持有export的baseArray数组无法自动释放，而该数组�
  
 2. 若应用在设计上就希望保留大量的对象在模块级对象中，建议在数量或大小上做出限制，设计定时清理的逻辑。
  
- 
+  
 []()[]()
 #### [h2]全局对象持有泄漏案例
 
@@ -161,7 +161,7 @@ SourceTextModule持有export的baseArray数组无法自动释放，而该数组�
  
 代码中GlobalHoldMain()函数申请300MB对象存放进数组globalArray，其中globalArray挂载在globalThis上。前端按钮在单击后调用问题GlobalHoldMain()函数申请内存，然后申请300MB超大内存确保触发OOM崩溃。代码如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/33BFwzFaT-ejLPCOjvkeOw/zh-cn_image_0000002729464447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hG7nLxq_T96JjJxbpr71vQ/zh-cn_image_0000002807782870.png)
  
 问题分析思路
  
@@ -169,7 +169,7 @@ SourceTextModule持有export的baseArray数组无法自动释放，而该数组�
  
 2. 参考[运维态内存快照获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkts-memory-leaks-overview#section16548548153614)，获取OOM生成的rawheap快照文件，将快照导入到DevEco Studio查看。在快照文件中发现有内存占用大的JSArray对象。该JSArray对象的根节点是GlobalObject，GlobalObject无法释放。从持有关系为globalArray可以看出该JSArray对象名称为globalArray。内存快照如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/PlXb969LTg6PbZc9MHlJtA/zh-cn_image_0000002699865076.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/j3CJ95U8Q0yz1mWGmp6eyw/zh-cn_image_0000002835662871.png)
  
 3. 查看引用链，发现全局对象NodeId为1969的JSArray没有重复创建，但是JSArray中存放的其他JSArray对象在重复创建，需要主动断开两者间的引用关系。
  

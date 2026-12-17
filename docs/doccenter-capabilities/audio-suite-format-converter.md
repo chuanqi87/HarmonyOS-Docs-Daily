@@ -52,7 +52,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
       
 - 回调数据大小限制：单次回调最多返回400KB数据，超出部分需要分多次返回。
       
-- 输出缓冲区容量：输出缓冲区容量必须至少能容纳一个完整音频帧（采样率 × 声道数 × 采样格式字节数）。
+- 输出缓冲区容量：必须至少能容纳一个完整音频帧（声道数 × 采样格式字节数）。
       
 - 数据流结束处理：当输入回调函数返回AUDIOCONVERTER_INPUT_DATA_FINISHED表示输入数据已经输入完成时，仍需要继续调用[OH_AudioConverter_Process()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-converter-h#oh_audioconverter_process)直到outputSize为0，以确保所有缓存的转换数据都被输出。
       
@@ -180,14 +180,14 @@ if (result != AUDIOCONVERTER_SUCCESS) {
      []()[]()     
 #### [h2]设置输入数据回调函数
      
-创建输入数据回调函数RequestDataCallback，函数类型为[OH_AudioConverter_RequestDataCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-converter-h#oh_audioconverter_requestdatacallback)，调用[OH_AudioConverter_SetInputCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-converter-h#oh_audioconverter_setinputcallback)接口设置回调函数。
+创建输入数据回调函数AudioConverterRequestDataCallback，函数类型为[OH_AudioConverter_RequestDataCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-converter-h#oh_audioconverter_requestdatacallback)，调用[OH_AudioConverter_SetInputCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-converter-h#oh_audioconverter_setinputcallback)接口设置回调函数。
      
 输入数据回调函数。
      
 ```
 // 设置输入数据指针。
 // 注意：数据指针的值并不一定要从userData中获取，也可以是存储数据的缓存地址。
-// 例如：从文件中读取数据放入缓存，然后将该缓存地址赋值给输出数据指针。
+// 例如：从文件中读取数据放入缓存，然后将该缓存地址赋值给输入数据指针。
 // 只要确保数据指针在OH_AudioConverter_Process()返回前保持有效即可。
 *outInputData = dataInfo->buffer + dataInfo->readDataOffset;
 
@@ -230,7 +230,7 @@ if (result != AUDIOCONVERTER_SUCCESS) {
      
 调用[OH_AudioConverter_Process()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-converter-h#oh_audioconverter_process)接口执行格式转换。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/20q5VseuREyDuW5EZqaqng/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ZgNSe_TgSFib-FQXcizi1w/caution_3.0-zh-cn.png)       
        
         
 - 判断数据处理是否完成需要同时满足以下三个条件：         

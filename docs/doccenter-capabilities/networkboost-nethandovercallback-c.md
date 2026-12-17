@@ -76,7 +76,7 @@ int32_t RegisterNetworkHandoverCallback()
       
       
 -        
-当应用业务流程结束，通过取消注册的方式取消监听连接迁移信息。
+当应用业务流程结束，取消注册连接迁移回调。
        
 ```cpp
 int32_t UnregisterNetworkHandoverCallback() {

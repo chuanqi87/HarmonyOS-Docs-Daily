@@ -31,13 +31,13 @@ napi_queue_async_work接口使用uv_queue_work能力，并管理回调中napi_va
      
 异步调用支持callback和Promise两种方式，选择哪种方式由开发者决定。以下是两种方式的示例代码：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/OjgC8QCsQyGYYsdGp9zLkQ/zh-cn_image_0000002793038490.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/66wI6IEvS5SIYgh4WxXy_g/zh-cn_image_0000002834386609.png)
     
     
      []()[]()     
 #### 使用Promise方式示例
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dsqNOGXWSoGkA3t_QxtXwA/zh-cn_image_0000002792878520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/gVsWF0bKSeqPgNtYIG4M7g/zh-cn_image_0000002805986920.png)
      
       
 -        
@@ -57,9 +57,11 @@ endif()
 include_directories(${NATIVERENDER_ROOT_PATH}
                     ${NATIVERENDER_ROOT_PATH}/include)
 
+# entry为本节Promise方式示例所使用的模块，对应napi_init.cpp
 add_library(entry SHARED napi_init.cpp)
 target_link_libraries(entry PUBLIC libace_napi.z.so)
 
+# entry1为下方callback方式示例所使用的模块，对应callback.cpp
 add_library(entry1 SHARED callback.cpp)
 target_link_libraries(entry1 PUBLIC libace_napi.z.so)
 ```
@@ -186,7 +188,7 @@ testNapi.asyncWork(1024).then((result: number) => {
      []()[]()     
 #### 使用callback方式示例
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/JjGNNyiAQsiBPkxI5a1Qzw/zh-cn_image_0000002821838427.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/uNmcxoSXRTyptRwget54jw/zh-cn_image_0000002834466603.png)
      
       
 -        

@@ -4,7 +4,7 @@
 # 状态查询与订阅
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/0zyUk6njTz-stNT5BLLQxg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ME78CP8nQwK9i-7BkFFUAw/note_3.0-zh-cn.png)      
       
 该接口的调用需要在开发者联盟申请设备基础信息权限与穿戴用户状态权限（请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)），穿戴用户状态权限还需获得用户授权。
      
@@ -130,7 +130,7 @@
            
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/GoyrGMWYSQqAXEsSvIEewg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/LV2sFlEXRVS20xnGE4NXVg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -185,16 +185,21 @@
 
         
 - 通过[MonitorData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#monitordata)对象，返回指定指标状态的查询结果。         
-```typescript
+```TypeScript
+// ...
 // 步骤3 获取MonitorClient对象
 let monitorClient: wearEngine.MonitorClient = wearEngine.getMonitorClient(this.getUIContext().getHostContext());
+let monitorItem: wearEngine.MonitorItem = wearEngine.MonitorItem.WEAR_STATUS;
+// ...
 
 // 步骤4 查询指定指标状态（以佩戴状态为例）
-monitorClient.queryStatus(targetDevice.randomId, wearEngine.MonitorItem.WEAR_STATUS).then((result: wearEngine.MonitorData) => {
+monitorClient.queryStatus(targetDevice.randomId, monitorItem).then((result: wearEngine.MonitorData) => {
   // 获取到所查状态的状态值，处理对应业务逻辑
+  // ...
   console.info(`Succeeded in querying wear status, result is ${result.code}.`);
 }).catch((error: BusinessError) => {
   // 处理调用失败时捕获到的异常
+  // ...
   console.error(`Failed to query wear status. Code is ${error.code}, message is ${error.message}.`);
 });
 ```
@@ -247,24 +252,31 @@ monitorClient.queryStatus(targetDevice.randomId, wearEngine.MonitorItem.WEAR_STA
 - 通过[Callback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-base#callback)<[MonitorEventData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#monitoreventdata)>对象，返回设备状态的订阅结果。
        
        
-```typescript
+```TypeScript
+// ...
 // 步骤3 获取MonitorClient对象
 let monitorClient: wearEngine.MonitorClient = wearEngine.getMonitorClient(this.getUIContext().getHostContext());
 
 // 步骤4 定义回调函数
 let callback = (monitorEventData: wearEngine.MonitorEventData) => {
   // 处理监听到状态变化后的业务逻辑
+  // ...
   console.info(`Succeeded in listening change of ${monitorEventData.event}, the new status is ${monitorEventData.data}.`);
 };
+// ...
 
 // 步骤5 调用订阅方法
+let monitorEvent: wearEngine.MonitorEvent = wearEngine.MonitorEvent.EVENT_WEAR_STATUS_CHANGED;
+// ...
 monitorClient.subscribeEvent(
   targetDevice.randomId,
-  wearEngine.MonitorEvent.EVENT_WEAR_STATUS_CHANGED,
+  monitorEvent,
   callback
 ).then(() => {
+  // ...
   console.info(`Succeeded in subscribing wear status.`);
 }).catch((error: BusinessError) => {
+  // ...
   console.error(`Failed to subscribe wear status. Code is ${error.code}, message is ${error.message}.`);
 });
 ```
@@ -273,15 +285,20 @@ monitorClient.subscribeEvent(
 -        
 调用[unsubscribeEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#unsubscribeevent)方法，解除穿戴设备状态变化的订阅。（需要传入订阅时使用的回调函数对象）
        
-```typescript
+```TypeScript
+// ...
 // 步骤6 取消订阅，取消订阅时需要传入与订阅时相同的回调函数对象才可正常取消订阅
+let monitorEvent: wearEngine.MonitorEvent = wearEngine.MonitorEvent.EVENT_WEAR_STATUS_CHANGED;
+// ...
 monitorClient.unsubscribeEvent(
   targetDevice.randomId,
-  wearEngine.MonitorEvent.EVENT_WEAR_STATUS_CHANGED,
+  monitorEvent,
   callback
 ).then(() => {
+  // ...
   console.info(`Succeeded in unsubscribing wear status`);
 }).catch((error: BusinessError) => {
+  // ...
   console.error(`Failed to unsubscribe wear status. Code is ${error.code}, message is ${error.message}.`);
 });
 ```

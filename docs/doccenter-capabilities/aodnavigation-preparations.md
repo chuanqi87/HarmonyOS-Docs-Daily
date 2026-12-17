@@ -19,33 +19,33 @@
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Ep3NUYQITfGyANZA-5H8Yw/zh-cn_image_0000002792877512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/0i0rEWeHTTCYAjCni3Yrrg/zh-cn_image_0000002805985902.png)
   
 
 - 
 在项目列表中找到需要开通服务的应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/IE-LO3uURMek-freB-t2dg/zh-cn_image_0000002821837419.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/UyNRGjS9TQa135WymqxFAA/zh-cn_image_0000002834465585.png)
   
 
 - 
 进入“开放能力管理”页签，找到“熄屏导航服务”，点击“申请”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/00ZM8Cp4QMOz3AF88kIW1Q/zh-cn_image_0000002821757421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/n_P_i-BhQfaHQBxymKtOKg/zh-cn_image_0000002806145836.png)
   
 
 - 
 确认您已满足开通熄屏导航服务的所有条件后，点击“下一步”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/hLEQIxobRU63Er--7qCuDg/zh-cn_image_0000002793037484.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Sbi00uiUSMWJSqRSL0H08A/zh-cn_image_0000002834385595.png)
   
 
 - 
 填写熄屏导航服务申请相关参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/UuRZFtrmSF2i-DIQUr6xkw/zh-cn_image_0000002792877514.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/c0Ug_4m5ToWUlIywYW1VQQ/zh-cn_image_0000002805985904.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/6ps2BON1SWe6e1DDUckvig/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/WWNyNFgZT-CL6b_VsxLydA/note_3.0-zh-cn.png) 
  
 “申请原因”一栏填写要求如下：
   
@@ -67,4 +67,4 @@
 - 
 系统将推送消息到互动中心，请等待审核。3个工作日内审核结果会通过站内消息的形式发送到[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)，审核通过后，熄屏导航服务默认勾选生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/0NSGtil_Rvq1CcJr8fGUTA/zh-cn_image_0000002821837421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/E1P00eaFT7OwrWAsYhxgBg/zh-cn_image_0000002834465587.png)

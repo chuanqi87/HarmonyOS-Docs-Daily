@@ -33,7 +33,7 @@ H:APP_TABS_FLING
 - 备注：由于trace的响应时延小于用户实际感知的时延，所以目前点击类算法会补偿20ms。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/aoV37Fj_Rf2lIXxaLMfe9g/zh-cn_image_0000002779567046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/ZNiOlAhsThesLILrWMhnJw/zh-cn_image_0000002821823177.png)
  
  
 []()[]()

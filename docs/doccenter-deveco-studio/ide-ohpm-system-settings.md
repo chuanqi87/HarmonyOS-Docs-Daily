@@ -19,7 +19,7 @@ name字段是否必须包含组织名：oh-package.json5文件中name字段是�
  
 页面效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ojfBoXG3RkGRY9iLQMgneg/zh-cn_image_0000002808764823.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/cWDy5yp-TTSdReHOCfXdMQ/zh-cn_image_0000002793023560.png)
  
  
 []()[]()
@@ -27,7 +27,7 @@ name字段是否必须包含组织名：oh-package.json5文件中name字段是�
 
 系统安全页面中有两部分配置项：重置系统密钥和配置是否支持匿名访问。页面效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/6xkc6z1LRh-ALeSEuAdaBQ/zh-cn_image_0000002808884877.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/W-p-3z9eSC6jXx08FXLlGA/zh-cn_image_0000002792863584.png)
  
 
  
@@ -37,19 +37,19 @@ name字段是否必须包含组织名：oh-package.json5文件中name字段是�
 - 重置系统密钥
 系统密钥用于重新加密ohpm-repo服务中用户上传的公钥和uplinks的网络代理口令信息。多实例部署ohpm-repo时不支持重置系统密钥。点击重置系统密钥，将出现重置提示，如果确定重置，需要点击按钮“是”，将出现密码输入框，由于重置系统密钥是敏感操作，故需要输入当前登录账户的密码进行再次认证，页面效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/4ognsBwXQ-OhN70XWqzYDw/zh-cn_image_0000002808764785.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/7Rkq6-tLTPiTKNBGjkj5fA/zh-cn_image_0000002821823499.png)
  
 
 - ohpm-repo匿名访问配置
 ohpm-repo从5.0.5版本开始，支持配置匿名访问功能。默认情况下，ohpm-repo支持匿名访问。如果需要配置不支持匿名访问，需要点击按钮“否”后提交，页面效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/5frgfix3R3CGkRdqaNfQjQ/zh-cn_image_0000002808884909.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/uHjwG8-TSQu45Ygj0cytsQ/zh-cn_image_0000002821823497.png)
  
 
  
 
 - 当配置禁用匿名访问后，用户未登录状态下，不能够访问ohpm-repo管理界面首页中的包列表页面和包详情页面，只有登录后才能正常访问；首页也不能注册用户，只有登录选项。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/CVlCZOD4TGWyx-r_nGQL5A/zh-cn_image_0000002808764817.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/_3rOYQUzQ2CcsKrsuyiEkQ/zh-cn_image_0000002793023556.png)
  
 
 - 配置禁用匿名访问后，当没有在.ohpmrc文件中正确配置AccessToken认证信息时，ohpm没有权限执行需要读权限的install，info和update命令。必须在.ohpmrc文件中正确配置读写/只读AccessToken认证信息。

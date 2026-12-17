@@ -9,7 +9,7 @@
      
 基于OpenGL ES图形API平台，系统送显模式的主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/WPbWPAj4QG-aqH3SMd61_g/zh-cn_image_0000002793037780.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/PoQN9xVSQNOGT1CSCPJ_MA/zh-cn_image_0000002834385893.png)
      
       
 -        
@@ -27,7 +27,7 @@
 -        
 设置系统侧的集成模式。
        
-系统侧的集成模式默认选择游戏送显模式；若选择系统送显模式，开发者可以调用[HMS_FG_SetIntegrationMode_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_graphics_accelerate#hms_fg_setintegrationmode_gles)，设置超帧预测的集成信息[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)。送显模式参见[FG_PresentMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_graphics_accelerate#fg_presentmode-1)。
+系统侧的集成模式默认选择游戏送显模式；若选择系统送显模式，开发者可以调用[HMS_FG_SetIntegrationMode_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_graphics_accelerate#hms_fg_setintegrationmode_gles)，设置超帧预测的集成信息[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)。送显模式参见[FG_PresentMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_graphics_accelerate#fg_presentmode-1)。
        
 在系统送显模式下，开发者可以调用[HMS_FG_SetUiPredictionEnabled_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_graphics_accelerate#hms_fg_setuipredictionenabled_gles)，启用UI预测功能；若不启用，预测帧会复用上一帧的UI进行展示。
        

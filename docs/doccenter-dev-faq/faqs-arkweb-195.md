@@ -166,7 +166,7 @@ url将要加载到当前Web组件时触发（针对用户交互行为）
 
 - onInterceptRequest可拦截所有跳转请求并返回响应数据，但无法访问POST请求体（Body）内容，且不支持分片缓冲（buffer）类型数据获取。此类场景需改用[WebSchemeHandler](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webschemehandler)实现。onInterceptRequest常用于拦截请求进行本地资源替换，提升加载速度；解决本地资源跨域等问题。实现方式可参考：
 
-- 拦截请求进行本地资源替换，提升加载速度，参考文档：[资源拦截替换的JavaScript生成字节码缓存](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#section1495115588211)。
+- 拦截请求进行本地资源替换，提升加载速度，参考文档：[资源拦截替换的JavaScript生成字节码缓存](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#资源拦截替换的javascript生成字节码缓存code-cache)。
 
 - 解决本地资源跨域问题，参考文档：[本地资源跨域问题解决方法#方法一](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-cross-origin#本地资源跨域问题解决方法)。
 

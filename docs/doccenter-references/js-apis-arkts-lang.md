@@ -6,7 +6,7 @@
     
 本模块提供ArkTS语言的基础类型定义，支持跨线程传递数据结构、注解保留策略控制等功能。当前提供ISendable类型、RetentionPolicy枚举类型和Retention注解。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/5DrgRtzAQlC6eeQAkEupMw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/dkjcLns_SqGl9DNVbqZH_A/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -59,7 +59,7 @@ class CustomData implements lang.ISendable {
      []()[]()     
 #### RetentionPolicy24+
      
-描述[注解](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/introduction-to-arkts#注解)类型保留策略的枚举类型。其枚举值和[Retention](#retention24)结合使用，以指定注解的生命周期。
+描述[注解](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide-annotations#注解的定义与作用)类型保留策略的枚举类型。其枚举值和[Retention](#retention24)结合使用，以指定注解的生命周期。
      
 模型约束： 此接口仅可在Stage模型下使用。
      

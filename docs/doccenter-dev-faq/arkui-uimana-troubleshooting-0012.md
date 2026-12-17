@@ -15,14 +15,6 @@
 - 实际效果：系统软键盘弹出后，出现键盘与输入框分离的情况。
 
  
-预期效果：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Me8XeL4vRd-NsQeWniulAw/zh-cn_image_0000002772938024.png)
- 
-实际效果：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/0s3RdHdQRtuN2Xspr95nfA/zh-cn_image_0000002772938026.png)
- 
  
 []()[]()
 #### 定位过程
@@ -41,13 +33,14 @@
 
 
 - 方法一：用[offset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-componentutils#offset)属性设置弹窗整体向下偏移16vp。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/kBxyKDCxQJGLm-liRbEYMA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/TfZpLTuuRRKedIt0fNPGnA/note_3.0-zh-cn.png) 
 
 弹窗高度加上键盘高度大于屏幕高度时，弹窗会被压缩导致显示异常，不适用此方案，请选择方案二、方案三。
  
 
  
 示例代码如下：
+ 
 ```ts
 @Entry
 @Component
@@ -121,12 +114,11 @@ export struct CustomEditDialogWidget {
 }
 ```
  
- 
 
 - 方法二：动态判断软键盘高度，并基于软键盘高度调整自定义弹窗的外边距尺寸。
 []()[]()在自定义弹窗的aboutToAppear生命周期接口中，监听键盘的拉起和隐藏，获取键盘的高度，并将高度动态赋值给弹窗根容器的底部外边距，实现弹窗避让软键盘。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/7QYfDksCRVuLoboeo_y10Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/5RPVW4noRQSOeQLHIY-l3g/note_3.0-zh-cn.png) 
 
 必须设置自定义弹窗不自动避让软键盘，否则弹窗会出现不符合预期的顶起。
  

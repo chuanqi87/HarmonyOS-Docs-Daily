@@ -37,7 +37,7 @@
  
 在开始阅读之前，建议开发者先了解[应用图标](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/application-icon-0000001953444009)和[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/6gct9cDKSZiuDiq4NBFoJQ/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/pW8LK4mcQQud4NK0mkONwA/notice_3.0-zh-cn.png) 
 
 在应用图标设计阶段，建议开发者依据[通用应用UX体验标准](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/ux-guidelines-general-0000001760708152)与[上架HarmonyOS开发者中心时的图标规范](#section1470095312575)，准备相应格式的图标资源。
  
@@ -53,7 +53,7 @@
 
 若开发者需将分层图标生成为单层图标，可使用DevEco Studio的Image Asset功能，具体操作可参考[生成单层图标](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-apply-generated-icon)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/X5QagSpmRYGXqSLEa8QiVw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/W9CnHk0ARbCCnRB1pt9KhA/note_3.0-zh-cn.png) 
 
 发布应用时，phone-xxxldpi/media（设备类型为phone时生成）目录下的icon.png（216*216px）图片可用于在HarmonyOS开发者中心上传应用图标。
  
@@ -96,18 +96,18 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Ft-6cUhIS0CwhP2lOisiqA/zh-cn_image_0000002516546238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/m8hBOxe_TXudlNmuHC4W5g/zh-cn_image_0000002835547563.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/OF4jxSvYSLC2HM7QEHsbAA/zh-cn_image_0000002516386330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/43teRTiPRn-jGn97wVw4JQ/zh-cn_image_0000002806947920.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/P-iHxfdTRv2DxaMJACruAg/zh-cn_image_0000002548106139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/kY48GC23SQCFqxxxA5_I9w/zh-cn_image_0000002806947926.png)
   
   
  
  
 应用图标可通过单层图标或分层图标两种方式进行配置，具体操作可参考[配置单层图标和应用名称](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/layered-image#配置单层图标和应用名称)与[配置分层图标和应用名称](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/layered-image#配置分层图标和应用名称)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/1UipeaikTCOXa9e7iV3B3A/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/5HFBav9VSxCRrIxZmDEo_Q/notice_3.0-zh-cn.png) 
 
 轻量级智能穿戴应用在entry/src/main/config.json文件的abilities标签下配置icon和label字段。相关要求请查看[上架HarmonyOS开发者中心时的图标规范](#section1470095312575)。
  
@@ -138,11 +138,11 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/AYdkqIXvSTy1NC928c76Nw/zh-cn_image_0000002548066133.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/idqHy7g_Sj64Qg-Lz9R8Jg/zh-cn_image_0000002835547561.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/IYchdQMxTz-9F3Yqh75f6g/zh-cn_image_0000002516546240.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/0N6S8afkTgKFkT1TscPqRQ/zh-cn_image_0000002835387583.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/u_fpSkXaTuC0N1lrhwxoCA/zh-cn_image_0000002516386332.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/mY_qoE3ZRKSWWSNFHouOag/zh-cn_image_0000002835547559.gif)
   
   
  
@@ -403,8 +403,8 @@ icon_small.png
 - 当需要显示module.json5文件中配置的应用图标时，可以修改AppScope中的图标资源文件名称（如修改分层图标资源文件为app_layered_image.json，并修改前景图名称为app_foreground.png、背景图名称修改为app_background.png）。
 app.json5文件：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/wZkRd3d-TUWGUMFw8V1-HA/zh-cn_image_0000002548066135.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/GUH1fSe8Tcqqzf7Q6m73uQ/zh-cn_image_0000002835387587.png)
  
 module.json5文件的abilities标签：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/NWcwuwEGSj-xojdMMhQkAg/zh-cn_image_0000002516546242.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/nbzGqxI8SC2EIU5dqGpsMw/zh-cn_image_0000002807107838.png)

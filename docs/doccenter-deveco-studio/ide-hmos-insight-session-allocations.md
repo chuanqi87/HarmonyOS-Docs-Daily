@@ -10,9 +10,9 @@ DevEco Profiler提供了基础的Allocation内存场景分析功能。通过使�
  
 Allocation模板支持的泳道包括：Memory、Native Allocation。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/hYY3e-wrQYKEi4pM_4TxhA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/E5sbvagwSZWyOOLFo_eeGA/note_3.0-zh-cn.png) 
 
-任务分析前，需创建Allocation分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-deep-recording)，或在[会话区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-profiler-session)点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/HMXYeS-4T8-fsvBB_H0zWg/zh-cn_image_0000002792001024.png)图标，导入历史数据。
+任务分析前，需创建Allocation分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-deep-recording)，或在[会话区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-profiler-session)点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/t8lmhnx7QtS5dp1W6N2pmg/zh-cn_image_0000002827031075.png)图标，导入历史数据。
  
 
  

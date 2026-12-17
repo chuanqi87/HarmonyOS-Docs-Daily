@@ -15,7 +15,9 @@
 - 应用流量管控：对特定进程的网络行为进行审计或限制。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/jFn3KNzxRMq-uyJI3IbDFw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/woefYJQsTPe3GYWVIVVvqQ/note_3.0-zh-cn.png)       
+       
+从API版本26.0.1开始支持网络报文过滤能力。
        
 报文过滤能力需要系统权限支持，应用需在module.json5中声明ohos.permission.kernel.TRAFFIC_FILTER权限，并在原生侧调用C API。该权限为系统权限，仅系统应用或经签名的特权应用可申请使用。
       

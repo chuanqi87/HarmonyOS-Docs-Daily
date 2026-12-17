@@ -151,7 +151,7 @@ import { systemShare } from '@kit.ShareKit';
      
 分享悬浮窗视图依附锚点，分享面板会根据屏幕大小选择是否在指定的位置显示悬浮窗。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/JK1gO84NQFmsoCcdmdDFBA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/CJdLKNGdQVW17DdD5AU4rw/note_3.0-zh-cn.png)       
        
 设备屏幕宽度较小时，不会以悬浮形态展示，而是以模态形式/弹窗形式显示。
       
@@ -591,9 +591,9 @@ web文本选中分享场景，建议携带textFragement信息(#:~:text=[prefix-,
      
 一个分享数据对象至少存在一条记录，开发者需要在SharedData实例化过程中，通过构造器第一个参数传入；当分享数据包含多条数据记录时，则需要使用addRecord(record: SharedRecord)方法追加记录。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/dApsTCemS52FlacsDhnqow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Dkr7PNF3T1uFJIWmmXLnyQ/note_3.0-zh-cn.png)       
        
-数据记录当前最大可支持500条，且需同时满足数据总大小不超过[IPC](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ipc-rpc-overview#基本概念)传输上限200KB。
+数据记录当前最大可支持500条，且需同时满足最大数据不超过[Want字段的约束限制](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want#约束限制)。
       
      
      
@@ -674,7 +674,7 @@ addRecord(record: SharedRecord): void
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[分享服务错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)。
      
       
                
@@ -861,7 +861,7 @@ show(context: common.UIAbilityContext, options: ShareControllerOptions): Promise
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[分享服务错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)。
      
       
                
@@ -1204,7 +1204,7 @@ getSharedData(want: Want): Promise<SharedData>
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[分享服务错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)。
      
       
                
@@ -1273,7 +1273,7 @@ getContactInfo(want: Want): Promise<ContactInfo>
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[分享服务错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)。
      
       
                
@@ -1305,7 +1305,7 @@ getWant(data: SharedData, options?: ShareControllerOptions): Promise<Want>
      
 基于SharedData和预览模式构造want数据，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/tF-RzghrSfWn4c_DdbRZ7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/rRfmtlWJRqaivCgkYXbYLw/note_3.0-zh-cn.png)       
        
 请勿随意修改返回值want数据中的参数，可能会导致未知的错误。
       
@@ -1341,7 +1341,7 @@ getWant(data: SharedData, options?: ShareControllerOptions): Promise<Want>
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[分享服务错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-error-code)。
      
       
                

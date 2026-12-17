@@ -22,4 +22,4 @@
 - [stylusInteraction (手写笔交互功能)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-stylusinteraction)
  
  
-- [StylusFrameBoost（手写笔跟手性加速功能）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-stylusframeboost)
+- [StylusFrameBoost (跟手性加速功能)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-stylusframeboost)

@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-faq)
 
 []()[]()  
-# 常见问题
+# DevEco Code TUI常见问题
  
 
  

@@ -19,7 +19,7 @@
   
 
  
-支持设置模态类型的弹窗控件包括[Popup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-popup)、[Menu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-menu)、[Diaglog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-dialog)、[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)。
+支持设置模态类型的弹窗控件包括[Popup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-popup)、[Menu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-menu)、[Dialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-dialog)、[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)。
  
   
 []()[]()

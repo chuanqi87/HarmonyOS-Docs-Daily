@@ -13,7 +13,7 @@
  
 目前该应用已适配设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/nOMZ9pvUQMuFNyXW0NO2jQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/iA-QxPqaShaC-uKhAWK_UA/note_3.0-zh-cn.png) 
 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -35,7 +35,7 @@
 
 购物比价应用的UX设计可参考[电商购物类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples5-0000001930419478)多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/vuAnkYY1QAyqzeckVzVfEQ/zh-cn_image_0000002591755542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3kt16alFSrqHXQak7gnCnQ/zh-cn_image_0000002806948268.png)
  
  
 []()[]()
@@ -170,11 +170,11 @@ lg
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/19iog-99Rc2YW_v4tgRDBg/zh-cn_image_0000002622235075.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/_hAmqkFTRLy6iyhfwSEBUg/zh-cn_image_0000002835547905.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/DDrnQlqNTJ-R8W9ts4O1HQ/zh-cn_image_0000002622155219.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/phee8HiwS8GVs5n27sO2FQ/zh-cn_image_0000002806948262.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/zC6fsiVSTpCpyeDvPnPffA/zh-cn_image_0000002591595628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/1g7JwfMaT9OWjiz6hnBjVg/zh-cn_image_0000002835387921.png)
   
   
  
@@ -264,11 +264,11 @@ lg
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/QV3Fcj5tQXSq3wfaeafejg/zh-cn_image_0000002591755544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/G6kZWDTaSsmb8uk_K2eYfQ/zh-cn_image_0000002835387929.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/WU8z_VmJRjiqAOs48zc2WQ/zh-cn_image_0000002622235077.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/EjIv0ZXaQJWni8C1P7pmHw/zh-cn_image_0000002835387931.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/bUB813LMR0uT9t3Npz5cJA/zh-cn_image_0000002622155221.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Cmi0kZH9TVuMlbpu122opg/zh-cn_image_0000002835547909.png)
   
   
  
@@ -342,11 +342,11 @@ lg
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/hjsQhjxyRYSGQ_9Mw808rg/zh-cn_image_0000002591595630.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/fBslQ6pXSF-vUY_Z7Ptvtw/zh-cn_image_0000002835547895.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/visYTuUwRTmXUp2JHSlUHw/zh-cn_image_0000002591755546.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/1MnBrd3sRSyMiokBP2laBQ/zh-cn_image_0000002835547903.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/apXigXbJS1-x63VKndPEyg/zh-cn_image_0000002622235079.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Su19Nos3Qw-JYygD39ue9A/zh-cn_image_0000002807108182.png)
   
   
  
@@ -401,7 +401,7 @@ lg
  
 商品详情页在折叠屏上提供分屏功能，满足用户同时查看两个商品详细参数进行比价的需求。分屏功能通过创建新的UIAbility并设置窗口显示为分屏模式实现。分屏后，左右屏幕的宽度比例为1:1。双折叠上的效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/hAOLh8N2QP2eNqJlNRD9vw/zh-cn_image_0000002622155223.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/prkW1VIhQtGRVCq-jk2jnA/zh-cn_image_0000002807108178.png)
  
  
 []()[]()
@@ -421,11 +421,11 @@ lg
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/cNUps6nlQXehMFZSkBAXXQ/zh-cn_image_0000002591595632.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/y2YLI5YASymW4ucPCvu2HA/zh-cn_image_0000002835387919.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Y-25KevDSQG0s-UsQchF5A/zh-cn_image_0000002591755548.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/xQhivJPQQrio3rgq-HfYpA/zh-cn_image_0000002807108176.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/1INsaAQ8Sq-O3Z2n4ciL3Q/zh-cn_image_0000002622235081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/txtPR-hcQn2g4kA5C0UA7Q/zh-cn_image_0000002806948266.png)
   
   
  
@@ -451,11 +451,11 @@ lg
  | 
 效果图
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Z464Y4n7Rye_OEPmXaKBcg/zh-cn_image_0000002622155227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/OCQBBt6TQuyKFuPzgY16wA/zh-cn_image_0000002835387917.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/IgE2opDBRv23uqvVXXSF1w/zh-cn_image_0000002591595634.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/dAkx7t12QAywkLEzg00H7w/zh-cn_image_0000002835547897.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/j8zLyf5HQWCB--_-iHwoFQ/zh-cn_image_0000002591755550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/IewFkJu7Ra20n9N6czTICQ/zh-cn_image_0000002806948258.png)
   
   
  
@@ -518,21 +518,21 @@ lg
  | 
 侧边面板-口袋宝贝页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Ck4k09BQSju-8J4-r_k7fQ/zh-cn_image_0000002622235083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/6_2n-W0nREerHPb_xNyEpg/zh-cn_image_0000002806948272.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/CHFjYPZySgiRRjfqBUYHZA/zh-cn_image_0000002622155229.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/PnSL3MMqQ3SdFHbN6rM39g/zh-cn_image_0000002807108174.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/gBzCrKr7ReuBuJtJ8qjMqQ/zh-cn_image_0000002591595636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Ew9mrp74RweIkN3ghjOcBQ/zh-cn_image_0000002835387923.png)
   
  
  | 
 侧边面板-支付页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/jaaAXIc-T1GRICtTJOWJ6Q/zh-cn_image_0000002591755552.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/a_HlHK6bQuSPUZVVL7-xDw/zh-cn_image_0000002806948260.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3nnYguYJTMyMwE45NiHq1g/zh-cn_image_0000002622235085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Iz75UhkpRHemdz2MrJHFww/zh-cn_image_0000002835547907.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/gzzi-EXnS9GFq8uo6kGfXA/zh-cn_image_0000002622155231.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/DsziKex4QQ-Mhbjhj1LwIw/zh-cn_image_0000002806948270.png)
   
   
  
@@ -573,7 +573,7 @@ lg
 []()[]()
 #### [h2]首页
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/DHDj1eDGQsm3RjCDpxWPzw/zh-cn_image_0000002591595638.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/fJIVZO1KSnK7hIfsFMROFQ/zh-cn_image_0000002806948264.png)
  
 使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)代替[HdsTabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)作为导航，其余feature层代码复用，自由窗口的布局会复用断点进行适配，可以使自由窗口无论何时都有较好的布局效果。
  

@@ -5,7 +5,7 @@
  
 
 ```c
-typedef struct {...} OH_Cursor
+typedef struct OH_Cursor {...} OH_Cursor
 ```
   
 []()[]()

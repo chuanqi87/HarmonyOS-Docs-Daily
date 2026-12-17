@@ -15,6 +15,6 @@
 
 对于零拷贝使用场景，在模型加载完成后，使用[OH_NNTensor_CreateWithFd](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-neural-network-core-h#oh_nntensor_createwithfd)，将ION内存封装为输入张量“input_tensor”，输出张量"output_tensor"，执行推理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/122Nqh8xQKSwaC5EHnfw3w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/_AnXmPpFQaO-G-ss8iVUKA/note_3.0-zh-cn.png) 
  
-若size为模型输出大小，对于输出张量，建议开发者申请ION内存的大小为![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/8ykbSq-gTcGBPgKTXJRRew/zh-cn_image_0000002821758297.png)。
+若size为模型输出大小，对于输出张量，建议开发者申请ION内存的大小为：((size + 255)/4096 +1)*4096。

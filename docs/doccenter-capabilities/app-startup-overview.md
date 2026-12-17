@@ -6,7 +6,7 @@
     
 本章节主要介绍如何通过应用链接跳转的方式拉起指定应用。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/qnEMwhNCTn-wzkd0BrinIA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/RTcnw6kbT_y2nJrtQHnQSQ/note_3.0-zh-cn.png)      
       
 从API 12开始，已不再推荐三方应用使用指定Ability方式（即显式Want）拉起其他应用。关于如何从指定Ability方式切换到指定[应用链接](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-startup-overview#应用链接)方式，详见[显式Want跳转切换应用链接跳转适配指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-startup-adjust)。
      
@@ -53,21 +53,51 @@ App Linking：其限定了scheme必须为https，同时通过增加域名校验�
      
       
                
-          | 类型          | App Linking（推荐）          | Deep Linking        
+          |           
+类型
+                   |           
+App Linking（推荐）
+                   |           
+Deep Linking
+                 
                       
-          | 实现方案          | 目标应用需要在module.json5中声明应用链接；同时需要向系统注册域名并通过域名认证。          | 目标应用需要在module.json5中声明应用链接。        
+          |           
+实现方案
+                   |           
+目标应用需要在module.json5中声明应用链接；同时需要向系统注册域名并通过域名认证。
+                   |           
+目标应用需要在module.json5中声明应用链接。
+                 
         
-          | 链接格式          | scheme必须为https。          | scheme可以自定义。通常不为https、http、file，否则会拉起默认的系统浏览器。        
+          |           
+链接格式
+                   |           
+scheme必须为https。
+                   |           
+scheme可以自定义。通常不为https、http、file，否则会拉起默认的系统浏览器。
+                 
         
-          | 是否可用于分享或直接在网页中访问          | 可以          | 不可以，需在代码中调用。        
+          |           
+是否可用于分享或直接在网页中访问
+                   |           
+可以
+                   |           
+不可以，需在代码中调用。
+                 
         
-          | 是否可以直接拉起目标应用          | 可以          | 可以，但不推荐使用，存在被仿冒风险。        
+          |           
+是否可以直接拉起目标应用
+                   |           
+可以
+                   |           
+可以，但不推荐使用，存在被仿冒风险。
+                 
              
      
      
 Deep Linking与App Linking均可以使用[openLink()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#openlink12)接口实现，不同条件下的跳转效果如下。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/pyU5lWRrT5y9SwmNUtCnuw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/kWhdJ2TKTl-ljNZEETfPDA/note_3.0-zh-cn.png)       
        
 该接口中的appLinkingOnly字段表示是否必须以App Linking的方式启动UIAbility，默认为false。appLinkingOnly为true一般只用于浏览器等应用。
       
@@ -75,25 +105,69 @@ Deep Linking与App Linking均可以使用[openLink()](https://developer.huawei.c
      
       
                
-          | 应用链接类型          | App Linking（推荐）          | Deep Linking        
+          |           
+应用链接类型
+                   |           
+App Linking（推荐）
+                   |           
+Deep Linking
+                 
                       
-          | appLinkingOnly为false且目标应用已安装          | 直接跳转打开目标应用。          | 跳转目标应用（如果有多个符合条件的应用时，展示应用选择弹框）。        
+          |           
+appLinkingOnly为false且目标应用已安装
+                   |           
+直接跳转打开目标应用。
+                   |           
+跳转目标应用；若[隐式匹配](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/explicit-implicit-want-mappings#隐式want匹配原理)到多个应用，则展示应用选择框。
+                 
         
-          | appLinkingOnly为false且目标应用未安装          | 跳转默认浏览器打开网页。          | 返回失败，系统不跳转，由应用自行处理；当前会展示“链接无法打开”弹框。        
+          |           
+appLinkingOnly为false且目标应用未安装
+                   |           
+跳转默认浏览器打开网页或应用市场。
+                   |           
+返回失败，系统不跳转，由应用自行处理；当前会展示“暂无可用打开方式”弹框。
+                 
         
-          | appLinkingOnly为true且目标应用已安装          | 直接跳转打开目标应用。          | 返回失败，系统不跳转，由应用自行处理。        
+          |           
+appLinkingOnly为true且目标应用已安装
+                   |           
+直接跳转打开目标应用。
+                   |           
+返回失败，系统不跳转，由应用自行处理。
+                 
         
-          | appLinkingOnly为true且目标应用未安装          | 返回失败，系统不跳转由应用自行处理。          | 返回失败，系统不跳转，由应用自行处理。        
+          |           
+appLinkingOnly为true且目标应用未安装
+                   |           
+返回失败，系统不跳转由应用自行处理。
+                   |           
+返回失败，系统不跳转，由应用自行处理。
+                 
              
+     
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/1m1pNR7qRxe_YjhT9DMv5Q/note_3.0-zh-cn.png)       
+       
+仅当使用Deep Linking且appLinkingOnly为false时，系统才会拉起弹窗（无论是否匹配到目标应用）；其余场景均不会拉起弹窗，系统将直接完成应用跳转、跳转浏览器或静默返回失败。
+       
+        
+- appLinkingOnly为false的Deep Linking，且仅隐式匹配到一个应用时，展示“想要打开”确认弹框。
+        
+- appLinkingOnly为false的Deep Linking，且隐式匹配到多个应用时，展示应用选择框。
+        
+- appLinkingOnly为false的Deep Linking，且目标应用未安装时，展示“暂无可用打开方式”弹框。
+       
+      
      
      
 通过App Linking方式拉起指定应用的示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/rDeaY_LQRR6wGzq03PfKlg/zh-cn_image_0000002821836027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/20aUiksDS5ebKQJ0ADPfKA/zh-cn_image_0000002805984500.png)
      
 通过Deep Linking方式拉起应用时，如果存在多个符合条件的应用，需要用户选择后方可跳转到指定应用。示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/nRF0SgwoSZCPB1Plaeb3RQ/zh-cn_image_0000002821756027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mJUn-XjFRpOiacd7CW6nog/zh-cn_image_0000002834464187.png)
     
     
      []()[]()     
@@ -111,7 +185,7 @@ Deep Linking与App Linking均可以使用[openLink()](https://developer.huawei.c
      
 通过[openLink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#openlink12)或[startAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#startability)拉起其他应用时，为了防止应用的恶意跳转，系统会弹出“是否允许跳转”的确认弹框，由用户进行确认。不支持开发者取消该弹框。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/jYWynim8RcCACUzz6qZGZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/o5oVDodwSdulT7URWxAybg/note_3.0-zh-cn.png)       
        
 “是否允许跳转”的确认弹框实际显示的提示语由系统定义，比如“xx想要拉起xx”，此处仅为举例。
       

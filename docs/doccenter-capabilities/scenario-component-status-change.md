@@ -9,7 +9,7 @@
 
 例如下图，播放暂停按钮对应着两种状态，在状态切换时需要实时变化对应的标注信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/buoJTS36TnaAVoSKDFmTIg/zh-cn_image_0000002821836053.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/_xbsaUFAQvmCjwOePMDTtA/zh-cn_image_0000002805984526.png)
  
 ```TypeScript
 import { PromptAction } from "@kit.ArkUI"
@@ -46,7 +46,7 @@ export struct Rule_2_1_8 {
               .height(50)
               .onClick(() => {
                 this.promptAction.showToast({
-                  message :this.isPlaying ? 'Play' : 'Pause'
+                  message :this.isPlaying ? 'Pause' : 'Play'
                 })
                 this.isPlaying = !this.isPlaying;
                 if (this.isPlaying) {
@@ -55,7 +55,7 @@ export struct Rule_2_1_8 {
                   this.pause();
                 }
               })
-              .accessibilityText(this.isPlaying ? 'Pause' : 'Play') // 设置可访问性框架的注释信息。
+              .accessibilityText(this.isPlaying ? 'Pause' : 'Play') // 设置可访问性框架的标注信息。
           }
         }
         .width('100%')

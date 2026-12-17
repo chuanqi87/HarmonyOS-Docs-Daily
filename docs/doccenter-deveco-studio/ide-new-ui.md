@@ -11,37 +11,37 @@
 
 从26.0.0版本开始，启动DevEco Studio时，默认开启新UI。26.0.0以下版本，启动DevEco Studio时，将有弹窗提示是否启用新UI。点击Enable and Restart，将重启DevEco Studio开始体验新UI。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/rQAT5DyoSi-juZhDiJNsMw/zh-cn_image_0000002779407560.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/-oEA_R63SxWrTYC27xHvqg/zh-cn_image_0000002821823647.png)
  
 此外，也可以在菜单栏进入File > Settings...（macOS系统为DevEco Studio > Preferences/Settings...）> Appearance & Behavior > New UI，勾选Enable new UI，点击Apply，在弹窗中点击Restart重启完成后体验新UI。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/RN3_knFRR5yKl3NZaPcIqg/zh-cn_image_0000002808767115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/LcXe-5CIQ-iZdYycnPx4gA/zh-cn_image_0000002821743649.png)
  
-如需切换回原有的经典UI，在界面左上角点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/yP1xta8kQgCZyNttsPxFBQ/zh-cn_image_0000002808887199.png)图标，进入File > Settings... （macOS系统为DevEco Studio > Preferences/Settings...）> Appearance & Behavior > New UI，取消勾选Enable new UI，点击Apply，在弹窗中点击Restart重启即可完成切换。
+如需切换回原有的经典UI，在界面左上角点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/KncrR5ceTquL4mrs7dzQ4w/zh-cn_image_0000002821743655.png)图标，进入File > Settings... （macOS系统为DevEco Studio > Preferences/Settings...）> Appearance & Behavior > New UI，取消勾选Enable new UI，点击Apply，在弹窗中点击Restart重启即可完成切换。
  
  
 []()[]()
 #### 菜单栏体验变化
 
-原有固定于界面上方的菜单栏，在新UI中收起到页面左上角工具栏中Main Menu主菜单![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/2hE0xLxoQZScY2e-4tjC1g/zh-cn_image_0000002779567536.png)图标内。点击图标即可展开菜单，继续选择需要执行的功能或操作。
+原有固定于界面上方的菜单栏，在新UI中收起到页面左上角工具栏中Main Menu主菜单![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Sjkk3MLKS_OT_8Hr4fO8Ig/zh-cn_image_0000002792863740.png)图标内。点击图标即可展开菜单，继续选择需要执行的功能或操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/rSL_yYrKSoeB1zWKqfj5QQ/zh-cn_image_0000002808767113.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/f4fldkEsTmG6QiAlsD9uvg/zh-cn_image_0000002821823655.png)
  
 如需将菜单栏展开并固定在主界面。从26.0.0版本开始，在菜单栏进入File > Settings... > Appearance & Behavior > Appearance > UI Options，在Main menu下拉选项中选择Show above Main Toolbar，点击Apply；26.0.0及以下版本，在菜单栏进入File > Settings... > Appearance & Behavior > Appearance > UI Options，勾选Show main menu in a separate toolbar，点击Apply。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/WpbVomG-S3mWDuZAjAXMJg/zh-cn_image_0000002808887201.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/EXF7iU3SRH2Xd68IVjcvlA/zh-cn_image_0000002793023704.png)
  
  
 []()[]()
 #### 工具窗口优化
 
-主窗口两侧的工具窗口提供更丰富的功能选择。与经典UI相比，ArkUI Inspector、Services、Terminal、Problems、Version Control等功能图标在左侧工具窗口中呈现。点击工具窗口中Project![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Mj_g7fhPQaWWOeLjc38b4g/zh-cn_image_0000002779407562.png)图标，显示当前工程目录。
+主窗口两侧的工具窗口提供更丰富的功能选择。与经典UI相比，ArkUI Inspector、Services、Terminal、Problems、Version Control等功能图标在左侧工具窗口中呈现。点击工具窗口中Project![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/0M0vIcj9SBqvavuPKHSLWg/zh-cn_image_0000002821743653.png)图标，显示当前工程目录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/vARvhp7BSZmAFDsoW4nNGA/zh-cn_image_0000002779407558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/E5iFv4BzQJOSeW5I5B1ctg/zh-cn_image_0000002821743641.png)
  
 在菜单栏进入File > Settings... > Appearance & Behavior > Appearance > Tool Windows，勾选Show tool window names后点击Apply，或将鼠标放置于工具窗口区域右键选择Show Tool Window Names，选择在界面中展示各功能图标的名称。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Cb8xnhvGRlWM3hDzaLkCkQ/zh-cn_image_0000002808887197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/-3CxT3z3TW-7BehayCrvkA/zh-cn_image_0000002792863750.png)
  
  
 []()[]()
@@ -49,9 +49,9 @@
 
 在新UI中，当前编辑的文件所在的工程路径将展示在页面左下方。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WT3gdFPGQlyWrS6Ur1tmLg/zh-cn_image_0000002779567534.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/5k0fXlqARc2RHjCpVy5fBA/zh-cn_image_0000002792863752.png)
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/4Dku8qupQ6iW4pMS67DSWA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/rKEkOkSNR-6AGIeoFPp61g/note_3.0-zh-cn.png) 
 
 更多新用户界面变化详情，请参见[New UI](https://www.jetbrains.com.cn/en-us/help/idea/2024.3/new-ui.html)。

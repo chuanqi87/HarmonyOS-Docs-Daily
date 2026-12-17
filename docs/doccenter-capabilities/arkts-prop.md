@@ -8,7 +8,7 @@
     
 在阅读@Prop文档前，建议开发者首先了解[@State](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state)的基本用法。常见问题请参考[状态管理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/ik8W-uzHQIKFSqCdbyOq7A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/sUrM-oYFTvyhHeMec6qSvQ/note_3.0-zh-cn.png)      
       
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
       
@@ -83,7 +83,7 @@ API version 11及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
 初始化规则图示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/F4Ty7Lt9RHGTqLXlafk_OQ/zh-cn_image_0000002821756181.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/CkcNmxJtTcmAqA8rwdDvRQ/zh-cn_image_0000002834464341.png)
     
     
      []()[]()     
@@ -232,7 +232,7 @@ this.title.push('3');
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/HYk_qYRGReO04txMWxHd3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/d2QjyadQQDWW_QxqzF2QcQ/note_3.0-zh-cn.png)       
        
 @Prop同步数据源依赖于数据源所在组件的刷新，而应用进入后台后无法触发刷新，因此应用进入后台后，@Prop无法从数据源更新。在此场景下，若需即时数据同步，推荐使用@Link代替。
       
@@ -276,7 +276,33 @@ struct Father {
      
       
 -        
-@Prop装饰变量时会进行深拷贝，在拷贝的过程中除了基本类型、Map、Set、Date、Array外，都会丢失类型。例如，对于通过NAPI提供的复杂类型（如[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)），由于其部分实现在Native侧，因此无法在ArkTS侧通过深拷贝获得完整的数据；同样，RegExp类型在拷贝过程中会丢失原类型，导致被@Prop装饰后无法调用正则相关函数。
+@Prop装饰变量时会进行深拷贝，在拷贝的过程中除了基本类型、Map、Set、Date、Array外，都会丢失类型。例如，对于通过NAPI提供的复杂类型（如[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)和[HashSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hashset)），由于其部分实现在Native侧，因此无法在ArkTS侧通过深拷贝获得完整的数据，调用复杂类型的函数时会抛出运行时异常The xxx method cannot be bound；同样，RegExp类型在拷贝过程中会丢失原类型，导致被@Prop装饰后无法调用正则相关函数。
+       
+```ts
+import { HashSet } from '@kit.ArkTS';
+
+@Entry
+@Component
+struct Parent {
+  @State hashSet: HashSet<string> = new HashSet<string>();
+  build() {
+    Column() {
+      Child({
+        hashSet: this.hashSet
+      })
+    }
+  }
+}
+
+@Component
+struct Child {
+  @Prop hashSet: HashSet<string> = new HashSet<string>(); // @Prop不支持系统类型，无法获取底层数据
+  build() {
+    // 调用has函数会抛出运行时异常'The has method cannot be bound'
+    Text(`Calling HashSet.has: ${this.hashSet.has('Hello world')}`)
+  }
+}
+```
       
       
 -        
@@ -682,7 +708,7 @@ class Book {
      
 @Observed装饰的类的实例会被不透明的代理对象包装，此代理可以检测到包装对象内的所有属性更改。如果发生这种情况，此时，代理通知@Prop，@Prop对象值被更新。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-B6R2XbMTGukK7YoIFfSsg/zh-cn_image_0000002793036246.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/bgLak0dyQLe7A3UJGEWEwQ/zh-cn_image_0000002806144590.gif)
     
     
      []()[]()     
@@ -765,7 +791,7 @@ struct MainProgram {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/cHH3UYWtSzqF1_NUZJvelg/zh-cn_image_0000002792876278.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/1i7IRi3aT_KVIVLm6ICvmQ/zh-cn_image_0000002834384347.gif)
     
     
      []()[]()     
@@ -877,7 +903,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/v5cgXXBvR7GsY6DM7uuecw/zh-cn_image_0000002821836183.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/GOfChHNESYKhAOE1LHj78A/zh-cn_image_0000002805984656.gif)
     
     
      []()[]()     
@@ -950,7 +976,7 @@ struct Child {
      []()[]()     
 #### [h2]装饰Map类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/l9zkl9-NTvOkfDMjUV2YDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/8EvLSO8FQUSyqGu8dwB9IQ/note_3.0-zh-cn.png)       
        
 从API version 11开始，@Prop支持Map类型。
       
@@ -1012,7 +1038,7 @@ struct MapSample {
      []()[]()     
 #### [h2]装饰Set类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/8Z4Xs3WiQSyZOOAVFU4p6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/9FExBG_wS2iCexN1rIdcsg/note_3.0-zh-cn.png)       
        
 从API version 11开始，@Prop支持Set类型。
       

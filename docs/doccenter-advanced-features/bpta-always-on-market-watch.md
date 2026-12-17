@@ -25,22 +25,22 @@
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/EMnrfiCgSUK4VoQyraEZPw/zh-cn_image_0000002748531709.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/11o1wLn2SNOSzkxQ_G8vNQ/zh-cn_image_0000002835547405.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VgM1sxC7S7uaVGwJB6REhw/zh-cn_image_0000002748611783.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/RuCoNJcST1WqgBbzb95Lew/zh-cn_image_0000002835547391.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/nsSALYb5QYGRJ_Ncqe7Gpw/zh-cn_image_0000002718931882.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/lkcH7cJITS-nJAJOSznSFw/zh-cn_image_0000002806947754.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/hVtT1vt9R1SesQUsSlypug/zh-cn_image_0000002719091800.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/bbXPtbUkQRqMlwce-SeVDQ/zh-cn_image_0000002835547385.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/NwLML-HrR5CPPI5n-Dyf-Q/zh-cn_image_0000002748531711.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/qEvd0ordSwCZ-dnE6J2REQ/zh-cn_image_0000002835387417.png)
   
   
  
  
 全链路盯盘涉及多项系统能力的综合运用，各能力之间的协作关系如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/MSt-dbGLSRCuNpSAPMseKw/zh-cn_image_0000002748611785.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OmNRLmahRF22HTUq4pu28Q/zh-cn_image_0000002835547395.png)
  
 本文主要内容如下：
  
@@ -107,7 +107,7 @@
  
 闪控球
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/MHFaZ2u6RMy3ZZvjR8uddw/zh-cn_image_0000002718931886.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/7VP3V33XQuaxZn--HqQ1LA/zh-cn_image_0000002835547397.png)
   
 
 
@@ -120,11 +120,11 @@
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/UyvsiOlaS4WHM3UrzM1_Ag/zh-cn_image_0000002719091804.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/nIageliiRcawV7cu_ie_2Q/zh-cn_image_0000002806947756.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/JflFn-k9TriaqASfILFywg/zh-cn_image_0000002748531713.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/L08IKgbcRzmSdMzOSCJzUQ/zh-cn_image_0000002835387421.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/fIa5TbhgQvKAncOxEeSo_Q/zh-cn_image_0000002748611787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/qxletBkRRB2VxZqemsWQbg/zh-cn_image_0000002835387431.png)
   
   
  
@@ -140,11 +140,11 @@
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/HbP6GXDvS8mOU-5lmdfsAQ/zh-cn_image_0000002718931888.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/WxP0spFIQW6HOzFOn_rHjg/zh-cn_image_0000002807107682.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/8EdbNxkuQ-uFLawS8fjcgQ/zh-cn_image_0000002719091806.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/bmxXdUi4SxGQoGfj5F_F2A/zh-cn_image_0000002807107678.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/NkFSjVqcRXeLSTSCpLwnbQ/zh-cn_image_0000002748531715.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/s7t1YdMXSNOWgbsZCc9y7g/zh-cn_image_0000002835547393.png)
   
   
  
@@ -155,7 +155,7 @@
 
 桌面盯盘功能基于闪控球（floatingBall）和闪控窗（floatView）两个系统能力协同工作。闪控球是轻量级的桌面入口，单击后可展开为闪控窗，以展示详细行情信息。两者通过floatView.bind()接口绑定，实现联动控制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/gmmiziUDQDKGG_bkGgUWBg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/z3qDJ2GeQJaVr8yFhibOfA/note_3.0-zh-cn.png) 
 
 核心API说明如下：
  
@@ -179,7 +179,7 @@
  
 桌面盯盘的初始化流程如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/VVvwMWy5QX-zcfHpuy03dw/zh-cn_image_0000002748611789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/XIff2rraQf2r1h6HZBjnCw/zh-cn_image_0000002806947768.png)
  
  
 []()[]()
@@ -456,14 +456,14 @@ async startFloatPanel() {
  
 防窥保护
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/SiGnVuUTQaizrSg8Hoy4nA/zh-cn_image_0000002718931890.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/vd_MQN0yR4W6WoJRWlEgsw/zh-cn_image_0000002806947748.png)
  
  
 []()[]()
 #### [h2]实现原理
 
 防窥保护基于Device Security Kit中的[DlpAntiPeep（防窥保护）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-dlpantipeep-api)模块实现。系统通过智能判断，识别长期通过人脸解锁手机的用户为机主。当检测到非机主与机主同时注视屏幕时，系统会回调通知应用进入被窥视状态。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/_WpOEWXcQUa5u7ZPr2NoVQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/d_rKHPDGSTGIcD_qic3KjA/note_3.0-zh-cn.png) 
 
 核心API说明如下：
  
@@ -484,7 +484,7 @@ async startFloatPanel() {
  
 防窥保护的监听流程如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/cdwIi4xiTUWMVkjJHlvyqQ/zh-cn_image_0000002719091808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/gO3S9xGtTHyplV1ujbNS7Q/zh-cn_image_0000002835387433.png)
  
 
  
@@ -633,7 +633,7 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
  
 锁屏卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/g9RJ3lA1TbK9br2hmQ370Q/zh-cn_image_0000002748531717.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/p4q-wC3hQduwE8V3CpaMsA/zh-cn_image_0000002835547399.png)
  
 []()[]()
 #### [h2]实现原理
@@ -755,7 +755,7 @@ struct LockScreenCard {
 
 当设备插入充电器或开启“不充电可显示”开关，设备横屏锁屏并与桌面夹角45°至90°稳定摆放（折叠机需切换为外屏；同时折叠机支持帐篷模式显示），即可进入待机屏保界面。用户可在待机屏保编辑界面添加全链路盯盘卡片，在充电待机状态下持续查看股票行情。待机屏保盯盘功能效果如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/kgtkAY6VSwGtCIWvpAM7hQ/zh-cn_image_0000002748611791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2LIUO-dcRFaeXiXXVaHoUw/zh-cn_image_0000002807107668.png)
  
  
 []()[]()

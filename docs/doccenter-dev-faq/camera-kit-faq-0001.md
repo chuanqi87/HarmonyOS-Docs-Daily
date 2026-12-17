@@ -4,7 +4,7 @@
 # 相机设备查询与获取常见问题
  
 
-Q：使用[getSupportedCameras](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#getsupportedcameras)接口获取摄像头设备时，获得的后置摄像头有且仅有一个广角的，无法指定其他类型的后置摄像头。
+Q：使用[getSupportedCameras](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#getsupportedcameras)接口获取相机设备时，获得的后置相机有且仅有一个广角的，无法指定其他类型的后置相机。
  
 另外，如何获取USB相机、分布式相机等外部相机？
  
@@ -32,8 +32,10 @@ A：解决方案如下：
 
  
 
-- 如何获取物理摄像头？
-[]()[]()对于内置相机来说，当前还不支持直接获取物理摄像头，只能获取逻辑摄像头。一台设备上可能存在多个内置物理摄像头，但是通过接口最多只能查询到两个逻辑摄像头，即前置和后置摄像头，无法显式指定具体使用哪颗后置摄像头。
+- 如何获取物理相机？
+[]()[]()可通过[getCameraDevices](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#getcameradevices23)接口，指定接口参数的connectType为ConnectionType.CAMERA_CONNECTION_BUILT_IN，所获取的就是内置物理相机。但是在部分机型上该接口可能查询到的为空集，即表示当前机型无法获取物理相机。
+ 
+对于无法获取物理相机的设备，只能通过[getSupportedCameras](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#getsupportedcameras)接口获取逻辑相机。一台设备上可能存在多个内置物理相机，但是通过接口最多只能查询到两个逻辑相机，即前置和后置相机，无法显式指定具体使用哪颗后置相机。
  
 
 - 如何使用USB相机/分布式相机起流拍摄？
@@ -44,8 +46,10 @@ API23之后，如想使用分布式相机，需要通过getCameraDevices接口�
 如果接口返回的设备列表中不存在CAMERA_CONNECTION_USB_PLUGIN/CAMERA_CONNECTION_REMOTE的设备，则说明当前设备不支持对应的外接USB相机或分布式相机设备。
  
 
-- 如何理解getCameraDevice接口的入参type？
-[]()[]()目前getCameraDevice/getCameraDevices两个接口的type/types参数只能指定为CameraType.CAMERA_TYPE_DEFAULT，无法通过该参数定向查找广角/超广角/长焦/带景深信息的相机设备。
+- 如何理解getCameraDevices接口的入参type？
+[]()[]()在支持调用物理相机的设备上，通过getCameraDevices接口去发现相机时，可以指定types参数来定向查找广角/超广角/长焦/带景深信息的相机设备，如果查询列表为空则表示当前设备上不存在对应类型的相机。
+ 
+注：当前getCameraDevice接口的type入参仅支持传入CameraType.CAMERA_TYPE_DEFAULT，因此无法通过该接口定向查找某一类型的内置相机，即便该设备支持调用物理相机。
  
 
 - PC上探测到外接设备之后，能否通过外接设备的商品传播名去选择设备？

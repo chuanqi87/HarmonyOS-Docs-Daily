@@ -9,7 +9,7 @@
      
 本文介绍如何使用HiAppEvent提供的C/C++接口订阅应用崩溃事件。详细使用说明请参考[hiappevent.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-hiappevent-h)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/zokqfMqKSBaAUBoTVMJU9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/7sWij7eVQx2_SESlgFv1fA/note_3.0-zh-cn.png)       
        
 使用C/C++接口订阅JsError和NativeCrash崩溃事件。
       
@@ -59,7 +59,7 @@ entry:
             jsoncpp:    //  放置jsoncpp关联三方库的文件夹
         - types:
             libentry:
-              - index.d.ts
+              - Index.d.ts
         - CMakeLists.txt
         - napi_init.cpp
       ets:
@@ -312,9 +312,9 @@ static napi_value RegisterWatcherClickCrash(napi_env env, napi_callback_info inf
       
       
 -        
-将RegisterWatcher注册为ArkTS接口。
+将RegisterWatcherCrashEvent和RegisterWatcherClickCrash注册为ArkTS接口。
        
-在"napi_init.cpp"文件中，将RegisterWatcher注册为ArkTS接口：
+在"napi_init.cpp"文件中，将RegisterWatcherCrashEvent和RegisterWatcherClickCrash注册为ArkTS接口：
        
 ```
 static napi_value Init(napi_env env, napi_value exports)
@@ -332,7 +332,7 @@ static napi_value Init(napi_env env, napi_value exports)
 }
 ```
        
-在"index.d.ts"文件中，定义ArkTS接口：
+在"Index.d.ts"文件中，定义ArkTS接口：
        
 ```TypeScript
 export const registerWatcherClickCrash: () => void;
@@ -345,9 +345,9 @@ export const registerWatcherCrashEvent: () => void;
        
 ```TypeScript
 // 在onCreate()函数中添加C API接口调用
-// 启动时，注册崩溃事件观察者
-testNapi.registerWatcherClickCrash();
 // 启动时，注册按钮点击事件观察者
+testNapi.registerWatcherClickCrash();
+// 启动时，注册崩溃事件观察者
 testNapi.registerWatcherCrashEvent();
 ```
       
@@ -418,7 +418,7 @@ Button('MergeLogNativeCrash')
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/iyKcq1n6Tg2iReM3unvVbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ScE8fOqLRXeR2ZZv-fwrsQ/note_3.0-zh-cn.png)       
        
 JsError通过进程内采集故障信息触发回调，速度快。NativeCrash采取进程外采集故障信息，平均耗时约2秒，具体受业务线程数量和进程间通信影响。订阅崩溃事件后，故障信息采集完成会异步上报，不阻塞当前业务。
       

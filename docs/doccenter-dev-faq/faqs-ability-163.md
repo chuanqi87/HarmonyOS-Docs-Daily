@@ -15,7 +15,7 @@
 
 应用在访问数据或者执行操作时，需要评估该行为是否需要应用具备相关的权限。如果确认需要目标权限，则需要在应用安装包中申请目标权限，开发者可以依据下述流程图判断是否可以申请[受限权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QCIkjcZCTvq1oDnRzgBvPw/zh-cn_image_0000002628631568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/68exndBFSjy3GCahaQHUWQ/zh-cn_image_0000002628631568.png)
  
  
 []()[]()
@@ -134,7 +134,7 @@ usedScene
  
  
 
-- 在UIAbility中向用户申请授权，调用[requestPermissionsFromUser](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#requestpermissionsfromuser9)拉起弹框请求用户授权。如果用户拒绝授权，将无法再次拉起弹框，需要用户在系统应用“设置”的界面中，手动授予权限。或是调用[requestPermissionOnSetting](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#requestpermissiononsetting12)，拉起权限设置弹框，引导用户授权。需要注意的是，在进行权限申请之前，需要先检查当前应用程序是否已经被授予权限。参考[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application#section1816918297167)。
+- 在UIAbility中向用户申请授权，调用[requestPermissionsFromUser](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#requestpermissionsfromuser9)拉起弹框请求用户授权。如果用户拒绝授权，将无法再次拉起弹框，需要用户在系统应用“设置”的界面中，手动授予权限。或是调用[requestPermissionOnSetting](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#requestpermissiononsetting12)，拉起权限设置弹框，引导用户授权。需要注意的是，在进行权限申请之前，需要先检查当前应用程序是否已经被授予权限。参考[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application#向用户申请授权)。
 
  
  

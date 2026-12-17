@@ -19,7 +19,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
  
 若开发者需要创建新的构建脚本，推荐将这些脚本统一放在工程或模块的scripts目录下，以便与应用代码进行隔离，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/E9oYIVvBSfupMoQsc8Wq0Q/zh-cn_image_0000002792001020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ntr4xytQQ5aL5dHPjEVzuw/zh-cn_image_0000002827190917.png)
  
 以工程级hvigorfile.ts脚本为例，开发步骤如下。
  
@@ -76,7 +76,7 @@ export default {
 
 执行Hvigor命令时，在Hvigor生命周期配置阶段执行插件中的apply方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/QLanclCERZ6NUVAFI3FNQA/zh-cn_image_0000002820720987.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Enl60ygpSzu4GtOYdDJj1g/zh-cn_image_0000002798750990.png)
  
 
 
@@ -135,7 +135,7 @@ tsc --init
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BtDWKx-jRSypPl1tQIJ1mQ/zh-cn_image_0000002820720985.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/1MDmS_VKQkGoDMCZ_hUBwA/zh-cn_image_0000002827030963.png)
  
 
 
@@ -178,7 +178,7 @@ registry=https://repo.huaweicloud.com/repository/npm/
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/QRcsUBjRRsyq_x2OsEHFKg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/k6b4ze9dT6-P3ks1xX-r_Q/note_3.0-zh-cn.png) 
 
 如果依赖配置在dependencies中，会导致使用插件时编译报错。
  
@@ -275,7 +275,7 @@ tsc
  
 如果编译时报以下错误，请检查初始化项目时是否[删除了verbatimModuleSyntax](#li88369101451)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/FTJdLjRxQIqZE8caiGU0Xw/zh-cn_image_0000002792001018.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/6vC5dvH8RkCWmp3D7YBx7Q/zh-cn_image_0000002798591072.png)
  
 
 

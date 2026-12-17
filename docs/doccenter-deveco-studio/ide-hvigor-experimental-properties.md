@@ -77,7 +77,7 @@
  
 可能影响：单文件解析后写入磁盘的时序被提前，可能导致用户自定义源码插桩插件在文件写入磁盘后执行，无法生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/tOPnr-mURqyxDNpKb-fVCg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/hsk3e9VSTP-U9PVYaurudg/note_3.0-zh-cn.png) 
 
 
 - 仅在debug模式下生效。
@@ -135,7 +135,7 @@
  
 可能影响：无影响。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/M4SWrXGqTauOV2r6MDl_fg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/LzZIo4ZnSeawcCEilnK_Gw/note_3.0-zh-cn.png) 
 
 以下场景均不支持该字段，配置后也会生成中间态的js代码：
  
@@ -146,7 +146,7 @@
 
 - [在release模式下，开启混淆构建包含js中间码的HAR](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-har#section19788284410)。
 
-- LiteWearable设备对应的工程。
+- Lite Wearable设备对应的工程。
 
  
 
@@ -199,17 +199,17 @@
  
 使用场景一
  
-开启开关后，可通过[excludeNodeByName方法](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-api#section14183309272)排除一个不存在的模块。
+开启开关后，可通过[excludeNodeByName()方法](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-api#section14183309272)排除一个不存在的模块。
  
 
 - 按照以上方式开启开关Enable ohpm execution by hvigor。
 
 - 在工程级build-profile.json5的module字段下，添加工程中不存在的模块，如testModule。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/jNWSXlmPS1qBQgx7lYscfQ/zh-cn_image_0000002808886515.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/5uX5Lt15RvCQpB77kd7QiA/zh-cn_image_0000002792862904.png)
  
 
 - 调用excludeNodeByName方法，排除不存在的模块testModule。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/8Za5lgoSRQ6hT2JtykZIKQ/zh-cn_image_0000002808766433.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/XhJxx6JSTyK-SkHJFIbvMQ/zh-cn_image_0000002821742811.png)
  
 
 - 执行构建成功。
@@ -217,9 +217,9 @@
  
 使用场景二
  
-调用[setDependenciesOpt](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-expanding-context#section18789410129)、[setOverrides](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-expanding-context#section469812496459)等方法动态修改oh-package.json5中的依赖信息后，执行sync或build等操作时，DevEco Studio会执行两次ohpm install操作，开启开关后，Hvigor仅执行一次ohpm install，可提升构建的效率。
+调用[setDependenciesOpt()](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-expanding-context#section18789410129)、[setOverrides()](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-build-expanding-context#section469812496459)等方法动态修改oh-package.json5中的依赖信息后，执行sync或build等操作时，DevEco Studio会执行两次ohpm install操作，开启开关后，Hvigor仅执行一次ohpm install，可提升构建的效率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/563a_dq6SGauL5LPOi_94Q/zh-cn_image_0000002808886513.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/QeVLsHTkRGmBUswnVw1w_A/zh-cn_image_0000002821822815.png)
  
  
 []()[]()

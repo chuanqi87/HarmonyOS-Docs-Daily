@@ -4,7 +4,7 @@
 # 转场样式
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/eCnV6iHISAmZFw7EbavtGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/JWEMoX8UT-eGL8Lr989UxA/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -61,7 +61,7 @@
   
 图1 共享元素转场默认效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Em1UKp1PTRKUnnZ4fXgjDg/zh-cn_image_0000002792879478.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/e1gDpBWOSyO4uGh-4ip9NQ/zh-cn_image_0000002805987856.png)
   
 
 - 
@@ -157,7 +157,7 @@ export default {
 []()[]()
 #### 卡片转场样式
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/EUfQEmORT52303BuPov-ow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/w8R07B0tRdq2t_uhLAsOOQ/note_3.0-zh-cn.png) 
  
  卡片转场无法和其他转场（包括共享元素转场和自定义转场）共同使用。
   
@@ -270,7 +270,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/TPve2h_5RxuvtrbYg4CTUQ/zh-cn_image_0000002821839383.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/A6TOklCUTgKxMiZ7r-Sgjg/zh-cn_image_0000002834467545.gif)
  
   
 []()[]()
@@ -312,11 +312,11 @@ transition-enter/transition-exit说明如下：
   
 a. push场景下：进入页面栈的Page2.js应用transition-enter描述的动画配置；进入页面栈第二位置的Page1.js应用transition-exit描述的动画配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/-8oKFlZiR1WfXTDKbmjRYA/zh-cn_image_0000002821759381.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/6Wf1awvKTqOFTP6RYP5beQ/zh-cn_image_0000002806147792.png)
   
 b. back场景下：退出页面栈的Page2.js应用transition-enter描述的动画配置，并进行倒播；从页面栈第二位置进入栈顶位置的Page1.js应用transition-exit描述的动画配置，并进行倒播。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/nx-j0mpeQeOzA7PfcXgLTw/zh-cn_image_0000002793039454.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/usnScjhQQG6xVVEZhkJEPA/zh-cn_image_0000002834387547.png)
   
 
  
@@ -464,4 +464,4 @@ export default {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UQ0Id6zKTSuOn7zVxDcpdQ/zh-cn_image_0000002792879480.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/p-1u5i3oRAuWvK987WR2BQ/zh-cn_image_0000002805987858.gif)

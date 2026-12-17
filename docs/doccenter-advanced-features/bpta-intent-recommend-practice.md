@@ -27,13 +27,13 @@
 
 以“音乐播放”为例，从意图注册、意图共享以及意图调用三大块介绍意图运行的开发过程。如果应用支持播放功能并且需要实现推荐播放接续，例如音乐、长视频以及课程的播放接续，可以参考本文。首先需要在设置中开启意图框架调试，如下图所示。确保意图框架调试开启且在界面成功展示设备支持测试应用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/St9A40eHTk-2vtjstWsU6Q/zh-cn_image_0000002229337513.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/x8-tq1BeTj-6UWxXG6lWmw/zh-cn_image_0000002835546443.png)
  
 开发步骤
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/upgxh7uKQ0KDrvkjE24_dA/zh-cn_image_0000002521635964.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7aAhB3LJR727iHuIvApv7A/zh-cn_image_0000002806946820.png)
  
 
 - 在应用工程中新增PROJECT_HOME/entry/src/main/resources/base/profile/insight_intent.json文件注册意图，指定意图名称和所属垂域，并且指定一个意图调用逻辑入口。比如在本示例中将调用逻辑放在了EntryAbility下的InsightIntentExecutorImpl文件中。
@@ -188,7 +188,7 @@
  
 
 - 调用[shareIntent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/intents-arkts-api-insightintent#shareintent)接口将意图对象输入到HarmonyOS，用于学习用户的行为规律。成功共享后“小艺建议”会展示对应应用的音乐模板卡片。展示效果如图所示。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/lE8cNak3T_K9NkHp_EyRZQ/zh-cn_image_0000002229337517.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ryyZgQMCRM-I1uGlhe6-Fg/zh-cn_image_0000002807106734.png)
  
 ```typescript
 static async shareIntent(context: Context, input: string): Promise<string> {
@@ -343,11 +343,11 @@ private playMusic(param: Record<string, Object>,
  
 如果想删除掉意图，可以调用[deleteIntent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/intents-arkts-api-insightintent#deleteintent)，在注册文件只有一个意图的情况下卡片入口会消失。运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Atw5HKUZQ3KYBLTNH2Q98Q/zh-cn_image_0000002229452009.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/-VmHaYEiQlOuRsfKWYUK_g/zh-cn_image_0000002835546445.gif)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/UG3aS76wT3e1t7OJf8h-Tw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Ft89mbWzTV6YpacT57GXSA/note_3.0-zh-cn.png) 
 
 在真机设备上，小艺建议卡片不会实时刷新。可以通过点击卡片中的服务，重新返回到桌面后，进行卡片刷新。
  

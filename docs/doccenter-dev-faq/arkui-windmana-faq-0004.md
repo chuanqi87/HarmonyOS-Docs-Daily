@@ -66,10 +66,6 @@ export struct SetScreenStatePage {
 }
 ```
  
-运行结果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/s3LOX_78S7e-K9uzts7bHQ/zh-cn_image_0000002795314303.png)
- 
 Q：为什么设置了屏幕常亮，但是在APP里依然会息屏？
  
 A：仅在必要场景（导航、视频播放、绘画、游戏等场景）下，设置该属性为true；退出上述场景后，应当重置该属性为false；其他场景（无屏幕互动、音频播放等）下，不使用该接口；系统检测到非规范使用该接口时，可能会恢复自动熄屏功能。

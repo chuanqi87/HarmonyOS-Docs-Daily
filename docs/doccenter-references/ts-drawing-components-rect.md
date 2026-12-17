@@ -6,7 +6,7 @@
 
 矩形绘制组件，用于在界面中绘制矩形图形，支持设置填充颜色、边框样式、圆角等属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/JGU6Z2RiRAu6fxgunSoAvg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/sj78NY9yT564Lp-6HqYd6A/note_3.0-zh-cn.png) 
  
  该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -85,7 +85,7 @@ Rect绘制属性，包含宽度、高度、圆角等配置。不传入时使用�
 
 用于描述矩形绘制组件的绘制属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/NQjjvZ3ASDubdpfPJXkU-A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/xFgrPc7yQ_O6ptBR9NqLhw/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -155,7 +155,7 @@ Rect绘制属性，包含宽度、高度、圆角等配置。不传入时使用�
 
 用于描述圆角矩形绘制组件的绘制属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/5AsR1jiRTVWQ608yBDBAtA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/l18Or-x9S6Ox_qlh5buyPQ/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -387,7 +387,7 @@ struct RectExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/m6hVLyxmRdiaiRD9HgWRUA/zh-cn_image_0000002821759133.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/KfXQCSl8TfSJ6pwHV_VmWg/zh-cn_image_0000002806147548.png)
  
   
 []()[]()
@@ -430,7 +430,7 @@ struct RectExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/m8aWm_2vRviBgnatsywYzQ/zh-cn_image_0000002792879250.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/4PuKU8MZTiincgTAk2OW_g/zh-cn_image_0000002805987636.jpeg)
  
   
 []()[]()
@@ -467,7 +467,7 @@ struct RectExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/DwnEd6_yRtKmxR9AnpXb4w/zh-cn_image_0000002792879274.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/NV1nEar_RJi7kzN99VyZPg/zh-cn_image_0000002805987660.png)
  
   
 []()[]()
@@ -511,4 +511,4 @@ struct RectModifierDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Ecv9iEKOQ1WBiMgw8QA6Gg/zh-cn_image_0000002821839181.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/HoBM4sHuRNeKKGdDQKgopg/zh-cn_image_0000002834467349.png)

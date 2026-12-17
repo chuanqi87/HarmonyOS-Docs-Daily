@@ -3,29 +3,29 @@
 []()[]()  
 # 应用冻屏类问题案例
  
-
+ 
 []()[]()
 #### ThreadBlock类问题案例-未正确使用锁
 
- 
+  
 []()[]()
 #### [h2]概述
 
-由于没有考虑到多线程操作时锁的时序问题，从而导致死锁，触发ThreadBlock检测，原理可参考[THREAD_BLOCK_6S 应用主线程卡死超时](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines#thread_block_6s应用主线程卡死超时)。
+由于没有考虑到多线程操作时锁的时序问题，从而导致死锁，触发ThreadBlock检测，原理可参考[THREAD_BLOCK_6S应用主线程卡死超时](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines#thread_block_6s应用主线程卡死超时)。
  
- 
+  
 []()[]()
 #### [h2]问题现象
 
 xxxservice上报THREAD_BLOCK_6S的AppFreeze问题。后台应用卡死时，用户无感知，但相关功能将不可用。
  
- 
+  
 []()[]()
 #### [h2]问题代码
 
 代码中通过mutex_.lock()加锁，但是在返回失败情况下未解锁，会导致其他线程一直等锁。
  
-```screen
+```cpp
 bool ContainTarget(int target) {
     auto ret = std::find(sharedVec.begin(), sharedVec.end(), target);
     if (ret == sharedVec.end()) {
@@ -46,17 +46,16 @@ int AppFreezeAdvise1() {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]分析思路
 
- 
 请参考应用冻屏问题排查方法中的[定位步骤与思路](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-way#section1950514261110)。
  
+  
 []()[]()
 #### [h2]分析步骤
 
- 
 提取故障日志关键类别信息。
  
 ```screen
@@ -104,7 +103,7 @@ PROCESS_NAME = com.xxx.xxx.xxx
 3s上报时会抓取此时的EventHandler信息，时间为08:24:29.413，符合预期上报的原因为：App main thread is not response! 主线程无响应，当前正在运行的任务开始时间为08:24:01.514。
  
 ```screen
-MSG = 
+MSG =
 Fault time:2024/04/08-08:24:29
 App main thread is not response!
 mainHandler dump is:
@@ -209,6 +208,7 @@ Tid:979, Name:xxxserver
  
 反编译后，确定对应卡锁代码行，结合上下文检测锁的使用。
  
+  
 []()[]()
 #### [h2]修复方法
 
@@ -223,7 +223,6 @@ int AppFreezeAdviseNegative() {
      return 0;
 }
 ```
- 
  
 修改为：
  
@@ -243,53 +242,53 @@ int AppFreezeAdvisePositive() {
  
 结合上下文，合理调整锁的使用。
  
+  
 []()[]()
 #### [h2]建议与总结
 
- 
 多线程交互时需要格外注意时序、死锁问题。
  
+  
 []()[]()
 #### APP_INPUT_BLOCK类典型案例-组件全量刷新
 
- 
+  
 []()[]()
 #### [h2]概述
 
- 
 由于线程繁忙，导致用户在合一桌面切换主题时，页面高概率卡死，点击无响应，然后闪退到锁屏界面，严重影响用户体验，从而触发APP_INPUT_BLOCK检测，原理可参考[日志差异性信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines#日志差异性信息)APP_INPUT_BLOCK用户输入响应超时小节。
  
+  
 []()[]()
 #### [h2]问题现象
 
- 
 用户在切换主题时突然卡死，有sceneboard的AppFreeze问题上报。
  
+  
 []()[]()
 #### [h2]问题代码
 
- 
 组件的刷新复用通过其key值控制。页面更新时，key值不变复用之前的组件，key值变化更新组件及其子组件。
  
 该函数用于生成桌面组件的key，并与themeStyle关联，当用户在桌面连续切换主题时，组件反复全量刷新，导致卡死。
  
-```screen
+```typescript
 function getForeachKey(item : ItemType) : string {
     // ...
     return `${item.xxx2}${item.xxx2}...${item.themeStyle}`;
 } // Frequent timeFrequent time-consuming logic accumulates into app-freezing durations
 ```
  
+  
 []()[]()
 #### [h2]分析思路
 
- 
 请参考应用冻屏问题排查方法中的[定位步骤与思路](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-way#section1950514261110)。
  
+  
 []()[]()
 #### [h2]分析步骤
 
- 
 提取故障关键信息。
  
 ```screen
@@ -314,7 +313,7 @@ PROCESS_NAME:com.example.sceneboard
 可以看到，当前任务在主线程（Thread ID == Pid）上运行，任务从14:40:53.499开始运行，直到Fault time14:40:58仍未运行完。
  
 ```screen
-MSG = 
+MSG =
 Fault time:2024/03/14-14:40:58
 User input does not respond!
 mainHandler dump is:
@@ -386,52 +385,54 @@ Tid:2918, Name:example.sceneboard
  
 首先找到上报APP_INPUT_BLOCK的时间点，大约在13:40:59.448。事件上报完后，dfx将卡死的scb杀掉。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/cBKiHIkZT4avdhfV_bWd8Q/zh-cn_image_0000002370565628.png)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/BmBehW-ZQ7Cu1raeSPd9Gg/zh-cn_image_0000002807782932.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/qQKKmGkxRpau7o45qU1_RA/zh-cn_image_0000002404125265.png)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Nit95IkWTXSB4qZXyJJ0dA/zh-cn_image_0000002807782932.png)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/a3KK4JZWTsSDf2DWMX45Qg/zh-cn_image_0000002411349608.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/M97eonxST4e1qBi_KXNVDQ/zh-cn_image_0000002835662933.png)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/FjLGMWbvSHu31PTZjiPqTw/zh-cn_image_0000002835942935.png)
  
 查看对应时间点的trace：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/3Tmx57gpQ3aztC33Y8QDFw/zh-cn_image_0000002404045457.png)发现scb主线程被占满，非常繁忙。耗时较长的任务是CustomNodeUpdate SwiperPage，后续需排查该组件里为何一直在刷新。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/h1WKAPBKQ_e4thWHZm9r8Q/zh-cn_image_0000002807502942.png)发现scb主线程被占满，非常繁忙。耗时较长的任务是CustomNodeUpdate SwiperPage，后续需排查该组件里为何一直在刷新。
  
 对应领域排查后发现：swiperPage上将themeStyle加入到了key里面，key变化就会触发控件新建流程。
  
 当切换主题或者切换图标风格时，桌面上控件会全量新建，使得主线程繁忙，导致输入事件未响应。
  
+  
 []()[]()
 #### [h2]修复方法
 
- 
 仅在切换桌面组件风格时，才触发桌面组件的刷新，缩小刷新范围。
  
+  
 []()[]()
 #### [h2]建议与总结
 
- 
 用户点击触发页面更新时，需要合理控制页面刷新的范围，考虑大量组件、频繁刷新等场景。
  
+  
 []()[]()
 #### LIFECYCLE_TIMEOUT类典型案例-加载云图
 
- 
+  
 []()[]()
 #### [h2]概述
 
- 
 由于主线程中存在耗时操作，导致应用拉起、切前台等过程中卡死并闪退，触发LIFECYCLE_TIMEOUT，原理可参考[AppFreeze（应用冻屏）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines)。
  
+  
 []()[]()
 #### [h2]问题现象
 
- 
 用户在打开云笔记时应用卡死后闪退。
  
+  
 []()[]()
 #### [h2]问题代码
 
- 
 在循环中同步获取云图。
  
 ```screen
@@ -445,16 +446,16 @@ function xxxFunction1(fileUris : string[]): void {
 } // When using synchronous operations, consider extreme cases such as weak or no network in the container
 ```
  
+  
 []()[]()
 #### [h2]分析思路
 
- 
 详见应用冻屏问题排查方法中的[定位步骤与思路](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-way#section1950514261110)。
  
+  
 []()[]()
 #### [h2]分析步骤
 
- 
 提取故障关键信息：
  
 ```screen
@@ -464,7 +465,7 @@ sysfreeze: LIFECYCLE_TIMEOUT LIFECYCLE_TIMEOUT at 20240201100459
 查看MSG信息：foreground timeout，对应时长为5s。
  
 ```screen
-MSG = 
+MSG =
 Fault time:2024/02/01-10:04:57
 ability:MainAbility foreground timeout.
 server:
@@ -583,14 +584,14 @@ Tid:5235, Name:edialibrarydata
  
 查看对应时间点的流水信息：进程调用datashare加载云图后卡死，与堆栈信息吻合。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/lAAdC4TUQZKaKnL-2qCggQ/zh-cn_image_0000002370565632.png)查看具体代码：
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/WxdL7CKSRF6xo8oHdVp1bQ/zh-cn_image_0000002807782934.png)查看具体代码：
  
 在循环中同步加载fileUri是不合理的，当弱网环境或者同时加载大量数据时，极易出现卡死情况，应用侧需进行整改。
  
+  
 []()[]()
 #### [h2]修复方法
 
- 
 同步加载改为异步加载，并使用标志位标识是否加载完毕，用户界面展示加载中效果。
  
 ```screen
@@ -606,7 +607,7 @@ function xxxFunction1(fileUris : string[]): void {
  
 修改为：
  
-```screen
+```typescript
 async function xxxFunction2(fileUris : string[]) : Promise<void> {
     // ...
     AppStorage.setOrCreate<boolean>('isLoadingPic', true); // Used for page loading effect display
@@ -618,42 +619,46 @@ async function xxxFunction2(fileUris : string[]) : Promise<void> {
 }
 ```
  
+  
 []()[]()
 #### [h2]建议与总结
 
+
+- 
+请求云侧数据需要验证充分，包括有网、弱网和无网场景下；
+  
+
+- 
+不要在应用生命周期函数中做耗时操作。
+  
+
  
-
-- 请求云侧数据需要验证充分，包括有网、弱网和无网场景下；
-
-- 不要在应用生命周期函数中做耗时操作。
-
- 
+  
 []()[]()
 #### 资源高负载类典型案例
 
- 
+  
 []()[]()
 #### [h2]概述
 
- 
 该类问题一般由于整机资源问题导致进程执行慢或没有执行，从而出现应用冻屏（AppFreeze）问题。
  
+  
 []()[]()
 #### [h2]问题现象
 
- 
 进程执行慢或者不执行，导致出现无响应。
  
+  
 []()[]()
 #### [h2]分析思路
 
- 
 遇到此类问题时，需要结合AppFreeze日志中的日志信息和HiLog流水分析。具体而言就是发生故障时间段内故障进行HiLog打印不多，且故障日志获取的信息之间时间间隔较久，可以怀疑是整机资源出现问题。
  
+  
 []()[]()
 #### [h2]分析步骤
 
- 
 查看CPU故障时间内1min、5min和15min的平均负载（Load average）,该数值越大表示此时整机负载越高，数值越接近100表明负载越高，超过100表明负载极高。
  
 ```screen

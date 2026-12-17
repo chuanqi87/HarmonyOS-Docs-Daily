@@ -57,7 +57,7 @@ int32_t SetSceneDesc()
     sceneDesc.duration = 0;
     sceneDesc.startTime = 0;
     sceneDesc.scene = NB_SERVICE_LOGIN;
-    sceneDesc.sceneEvent = SCENE_EVENT_ENTER;
+    sceneDesc.sceneEvent = NB_SCENE_EVENT_ENTER;
     int32_t ret = HMS_NetworkBoost_SetSceneDesc(sceneDesc);
     if (ret == 0) {
         printf("业务场景设置成功: duration=%ld, startTime=%ld, scene=%d, sceneEvent=%d\n",

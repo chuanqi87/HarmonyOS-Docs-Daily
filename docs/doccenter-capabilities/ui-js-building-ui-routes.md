@@ -96,4 +96,4 @@ export default {
  
 运行效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/-g6D4JxKTfuhQCxrRa0BAQ/zh-cn_image_0000002793036974.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Z9kNqpMQSGOSwsaDyMtZiw/zh-cn_image_0000002806145316.png)

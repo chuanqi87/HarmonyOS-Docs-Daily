@@ -5,7 +5,7 @@
  
 
 ArkWeb V8引擎通过GC机制保证JS代码执行结束后释放JS对象占用的内存，如需在JS代码执行过程中及时释放内存，则依靠开发者对JS对象生命周期的管理。本文通过两种场景分析JS对象内存占用过高导致引擎OOM的问题，并通过堆快照文件展示相关堆内存特征。
- 
+  
 []()[]()
 #### 根因描述
 
@@ -15,7 +15,7 @@ ArkWeb V8引擎通过GC机制保证JS代码执行结束后释放JS对象占用�
 - 闭包函数可以引用闭包外部的临时对象，对象的生命周期会延长至与闭包函数相同。当闭包被加入微任务队列，对象的生命周期会进一步延长至微任务执行完毕。对象数量多、单个对象内存占用过大以及微任务队列积压都会导致引擎OOM。
 
  
- 
+  
 []()[]()
 #### 内存泄漏分析方法
 
@@ -27,7 +27,7 @@ ArkWeb V8引擎通过GC机制保证JS代码执行结束后释放JS对象占用�
 - 开发者可结合源码，逐对象分析内存占用的合理性，找到引发OOM的对象。
 
  
- 
+  
 []()[]()
 #### 关键字
 
@@ -39,7 +39,7 @@ ArkWeb V8引擎通过GC机制保证JS代码执行结束后释放JS对象占用�
 - Micro tasks：Promise或queueMicrotask语法向微任务队列中放入的微任务，在生成Heap Snapshot时归入Micro tasks。
 
  
- 
+  
 []()[]()
 #### 案例一：创建过大的临时对象导致堆内存泄漏
 
@@ -60,49 +60,47 @@ const msgEl = document.getElementById('message');
 msgEl.innerHTML = 'JS execute finish.';
 ```
  
- 
 在Chrome浏览器DevTools调试中，JS执行到第一次创建临时对象后，会停留在debugger语句，开发者可通过hidumper获取并分析快照，了解临时对象在堆内存快照上的特征，以辅助分析类似问题场景。
  
+  
 []()[]()
 #### [h2]分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkweb-oom-fault-modes#section1276158153214)章节中介绍，本节介绍使用Chrome浏览器DevTools工具分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkweb-oom-fault-modes#堆内存快照)章节中介绍，本节介绍使用Chrome浏览器DevTools工具分析Heap Snapshot文件的流程。
  
 1. 打开Chrome浏览器，按下F12打开DevTools开发者工具。
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/vQfPCok_RQiue4TK1iqcqQ/zh-cn_image_0000002677818392.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/KwhDDdDNT-yOjrhaFCOP4g/zh-cn_image_0000002835942873.png)
  
 3. 打开后默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见98%的内存分布在Array对象中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/iAHzIPzSR1mj-WBDlK64Pw/zh-cn_image_0000002707578253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/KO-Q4C2wSmG236aJOK_UGg/zh-cn_image_0000002807502880.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，大致估算每个节点的Retained size累计值，找到累计值最大的节点，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/K9tv1Vq_Q2-CrKGWIIPdEQ/zh-cn_image_0000002677658544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/0qV0mUFVSkOph9ijiuurBw/zh-cn_image_0000002807782872.png)
  
 可见大量内存被Stack roots引用，表明当前内存分布主要集中在栈上局部变量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/zotssFzYSYStmtWVcwy8bw/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WTE3zBtLQNGfEfiAgweAcw/note_3.0-zh-cn.png) 
+ 
 Containment视图以Retained Size大小降序排序结果中，Stack roots的Retained Size为0，按照依次展开保留大小最大的节点的思路无法得到内存分布主要集中在栈上局部变量的结论。从Summary视图中能看到Array对象拥有Stack roots与DevTools console两个引用，Array对象的Retained Size不能累计给Stack roots。来自DevTools console的引用与用例本身无关，DevTools停留在JS代码断点处时，会引用断点附近的所有局部变量。
- 
+  
 依次展开保留大小最大的节点的分析方法，是统计节点下所有引用对象内存占用方法的简化版，多数情况下该方法是有效可行的。
- 
+  
 
- 
  
 5. 结合内存快照中给出的对象类型以及其他信息，梳理内存泄漏对象的生命周期是否合理，是否可以被优化。
  
+  
 []()[]()
 #### [h2]预防建议
 
 由函数内分配的临时对象引发的OOM，需要检查JS代码，判断是否在栈上进行了大量的内存分配（如超大数组分配、扩容等），或者是函数递归调用，导致栈上内存始终无法被回收并持续进行累积，最终导致OOM发生。开发者需要梳理业务逻辑，为临时对象给出合理的作用范围与生命周期，降低临时对象的内存占用峰值。
  
- 
+  
 []()[]()
 #### 案例二：微任务长时间引用临时对象导致内存泄漏
 
@@ -129,35 +127,33 @@ const msgEl = document.getElementById('message');
 msgEl.innerHTML = 'JS execute finish.';
 ```
  
- 
 在Chrome DevTools调试中，func()执行完成后，会停留在debugger语句，开发者可通过hidumper获取并分析快照，了解微任务队列中临时对象在堆内存快照上的特征，以辅助分析类似问题场景。
  
+  
 []()[]()
 #### [h2]分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkweb-oom-fault-modes#section1276158153214)章节中介绍，本节介绍使用Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkweb-oom-fault-modes#堆内存快照)章节中介绍，本节介绍使用Chrome浏览器DevTools分析Heap Snapshot文件的流程。
  
 1. 打开Chrome浏览器，按F12打开DevTools。
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/3lXIZGeYSairEQZEkR3LQw/zh-cn_image_0000002707458405.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5yDz8Ni8QQKwNox21N99Rw/zh-cn_image_0000002835942873.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见97%的内存被bigObject占用，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/cUvQYjDxQ7eGyjCRihqGiQ/zh-cn_image_0000002677818394.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/GoHGf2GETTyJUpTg86WO-Q/zh-cn_image_0000002835662873.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/gqj5MJ2UTQiqsLTrOO-Kvw/zh-cn_image_0000002707578255.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/QqiqC82XQ_6x0y_ihHdZuQ/zh-cn_image_0000002835942875.png)
  
 可见大量内存被Micro tasks引用，表明当前内存分布集中于微任务所引用的变量。
  
- 
 5. 结合内存快照中的对象类型及其他信息，梳理Promise或queueMicrotask语法的使用情况，识别业务逻辑是否存在微任务队列积压或微任务长时间引用外部变量的情况。
  
+  
 []()[]()
 #### [h2]预防建议
 

@@ -81,7 +81,7 @@ struct PageMaterialReverse {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/T0SQdsEZS6GhU6NNuA7clg/zh-cn_image_0000002792876798.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/VLOLZtApSJOtJAG3KWucZQ/zh-cn_image_0000002834384869.gif)
     
     
      []()[]()     
@@ -89,7 +89,7 @@ struct PageMaterialReverse {
      
 通过[ImmersiveOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uimaterial#immersiveoptions)中的[materialColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uimaterial#immersiveoptions)参数，可为材质滤镜再混合一层纯色效果，用于色调表达或降低折射的可见程度。该颜色需要带有一定的透明度，传入纯不透明颜色（如Color.Red或'#FFFF0000'）会遮挡材质滤镜效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/KLdm7fT0SYGOjWP4kUk7xg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/jcagjvoXToSULTudysmYZA/note_3.0-zh-cn.png)       
        
 materialColor参数对所有档位的算力设备均生效。在高算力和中算力设备上，该参数为材质滤镜再混合一层纯色效果；在低算力设备上，该参数作为背景色[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)属性值。
       
@@ -144,7 +144,7 @@ struct MaterialColorExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/jLgwR20nR-a_rYWOEQGS3w/zh-cn_image_0000002821836703.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/lKFF6SS3S4q8Rg-HaVxgYg/zh-cn_image_0000002805985176.jpg)
     
     
      []()[]()     
@@ -207,7 +207,7 @@ struct MaterialInteractiveLightExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/TWLmW3shQoKYINSv_kK5oQ/zh-cn_image_0000002821756705.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/fIZTJejlRuCvS8ZC87EcGw/zh-cn_image_0000002834464863.gif)
     
     
      []()[]()     
@@ -265,4 +265,4 @@ struct CustomShadowExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/AuJJ5cZ2ROmCC5Vl-pFDyw/zh-cn_image_0000002793036768.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/o7ivqTGmRiyM4YhI5qhdWQ/zh-cn_image_0000002806145114.jpg)

@@ -50,6 +50,7 @@
 ```cmake
 find_library(filemanager-service-lib libfilemanager_service_ndk.z.so)
 target_link_libraries(entry PUBLIC ${filemanager-service-lib})
+target_link_libraries(entry PUBLIC libhilog_ndk.z.so)
 ```
       
       
@@ -57,7 +58,8 @@ target_link_libraries(entry PUBLIC ${filemanager-service-lib})
 引入头文件。
        
 ```
-#include <filemanager_service.h>
+#include "FileManagerServiceKit/filemanager_service.h"
+#include <hilog/log.h>
 ```
       
       
@@ -69,13 +71,19 @@ target_link_libraries(entry PUBLIC ${filemanager-service-lib})
 当需要将同步文件夹展示到文件管理器侧边栏时，构造侧边栏文件夹信息，调用[HMS_FileManagerService_AddToSidebar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_addtosidebar)将文件夹添加到侧边栏。
        
 ```
-HMS_FileManagerService_SidebarFolder folder = {0};
+HMS_FileManagerService_SidebarFolder folder{};
 folder.uri = "file://docs/storage/Users/currentUser/Documents/cloudFolder";
 folder.iconResId = "icon_cloud_folder";
 folder.displayNameResId = "str_cloud_folder_name";
 folder.alias = "cloudFolder";
 
-HMS_FileManagerService_AddToSidebar(HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD, &folder);
+HMS_FileManagerService_ErrCode ret = HMS_FileManagerService_AddToSidebar(
+    HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD, &folder);
+if (ret != HMS_FILEMANAGERSERVICE_ERRCODE_SUCCESS) {
+    OH_LOG_ERROR(LOG_APP, "AddToSidebar failed, ret=%{public}d", static_cast<int32_t>(ret));
+    return ret;
+}
+OH_LOG_INFO(LOG_APP, "AddToSidebar success");
 ```
       
       
@@ -83,10 +91,15 @@ HMS_FileManagerService_AddToSidebar(HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD, &f
 当需要为侧边栏文件夹设置自定义图标时，调用[HMS_FileManagerService_SetFolderIcon](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_setfoldericon)设置文件夹图标。
        
 ```
-HMS_FileManagerService_SetFolderIcon(
+HMS_FileManagerService_ErrCode ret = HMS_FileManagerService_SetFolderIcon(
     HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD,
     "file://docs/storage/Users/currentUser/Documents/cloudFolder",
     "icon_custom");
+if (ret != HMS_FILEMANAGERSERVICE_ERRCODE_SUCCESS) {
+    OH_LOG_ERROR(LOG_APP, "SetFolderIcon failed, ret=%{public}d", static_cast<int32_t>(ret));
+    return ret;
+}
+OH_LOG_INFO(LOG_APP, "SetFolderIcon success");
 ```
       
       
@@ -94,9 +107,14 @@ HMS_FileManagerService_SetFolderIcon(
 当不再需要自定义图标时，调用[HMS_FileManagerService_UnSetFolderIcon](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_unsetfoldericon)取消设置文件夹图标。
        
 ```
-HMS_FileManagerService_UnSetFolderIcon(
+HMS_FileManagerService_ErrCode ret = HMS_FileManagerService_UnSetFolderIcon(
     HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD,
     "file://docs/storage/Users/currentUser/Documents/cloudFolder");
+if (ret != HMS_FILEMANAGERSERVICE_ERRCODE_SUCCESS) {
+    OH_LOG_ERROR(LOG_APP, "UnSetFolderIcon failed, ret=%{public}d", static_cast<int32_t>(ret));
+    return ret;
+}
+OH_LOG_INFO(LOG_APP, "UnSetFolderIcon success");
 ```
       
       
@@ -104,7 +122,12 @@ HMS_FileManagerService_UnSetFolderIcon(
 当文件夹不再需要展示在侧边栏时，调用[HMS_FileManagerService_RemoveFromSidebar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-filemanager-service-h#hms_filemanagerservice_removefromsidebar)从侧边栏删除文件夹。
        
 ```
-HMS_FileManagerService_RemoveFromSidebar(
+HMS_FileManagerService_ErrCode ret = HMS_FileManagerService_RemoveFromSidebar(
     HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD,
     "file://docs/storage/Users/currentUser/Documents/cloudFolder");
+if (ret != HMS_FILEMANAGERSERVICE_ERRCODE_SUCCESS) {
+    OH_LOG_ERROR(LOG_APP, "RemoveFromSidebar failed, ret=%{public}d", static_cast<int32_t>(ret));
+    return ret;
+}
+OH_LOG_INFO(LOG_APP, "RemoveFromSidebar success");
 ```

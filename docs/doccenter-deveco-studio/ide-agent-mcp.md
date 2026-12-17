@@ -28,22 +28,22 @@
 #### 操作步骤
 
 
-- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/bFnboywWS6qRDby9PAdvRw/zh-cn_image_0000002779566794.png)按钮，或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/vuuQGXgCRHesXSLiUsyJTg/zh-cn_image_0000002779406806.png)按钮，选择MCP，进入配置页面。
+- 点击界面右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/exB9ynsyRrOTmkyw2pv-3A/zh-cn_image_0000002792862816.png)按钮，或者点击界面右上方Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/BmP2WWPGRhezlqx9YmqBZg/zh-cn_image_0000002792862812.png)按钮，选择MCP，进入配置页面。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/RAgAE7IvT2m0Asm4PNAh2g/zh-cn_image_0000002779406816.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/8Yf5l0xGTLihc6FsEZheUA/zh-cn_image_0000002821822725.png)
  
 
 
 
-- 添加MCP工具。点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/pMUtJGGmR4aptBMspan8wQ/zh-cn_image_0000002779566792.png)按钮或Add Manually手动添加，点击MCP Market或Add from MCP Market从MCP Market添加。
+- 添加MCP工具。点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/GMPcsKhnRoSDypekh54lSg/zh-cn_image_0000002821742717.png)按钮或Add Manually手动添加，点击MCP Market或Add from MCP Market从MCP Market添加。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/KSbIXNJYSjWQIf4oXNaA8w/zh-cn_image_0000002808766381.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/GvzUp2KjQFi4cyCANMrGcw/zh-cn_image_0000002821742725.png)
  
 
 - 手动添加：在编辑框中填写MCP工具的配置信息，填写完成后点击Add。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/JgTwm2C0TfG65uTCDuM9rw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/r7rDhqBGRvWG6uNoMFhaEQ/note_3.0-zh-cn.png) 
 
 MCP Server支持三种通信方式：Stdio、Server-Sent Events (SSE) 和Streamable HTTP。
  
@@ -51,11 +51,11 @@ Stdio方式支持配置cmd、args和env字段，SSE和Streamable HTTP方式支�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/wJJaRu4dSQeuhHFxpitG7g/zh-cn_image_0000002808886459.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/57eiFLn-QkeLmDs9Fi5Hzg/zh-cn_image_0000002821742727.png)
  
 
-- 从MCP Market添加：在搜索框中搜索目标MCP工具，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/BWbndIqbSk2MljvUKTYtCw/zh-cn_image_0000002779406814.png)按钮添加。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/xs6p745-QGKNRiUILwhTkg/zh-cn_image_0000002779566800.png)
+- 从MCP Market添加：在搜索框中搜索目标MCP工具，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/DwyGh01oQUma92lD0wjm7g/zh-cn_image_0000002792862820.png)按钮添加。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/UtYlrGCoRnWXJ-U0NiL5ag/zh-cn_image_0000002821742719.png)
  
 
  
@@ -65,7 +65,7 @@ Stdio方式支持配置cmd、args和env字段，SSE和Streamable HTTP方式支�
 - 在MCP Tools列表中，展示所有MCP工具信息，包括名称、连接状态、启用状态。同时，将鼠标悬浮在工具上会显示三个操作按钮：刷新、编辑和删除，方便开发者管理工具。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/gmxp7SP_QXGipHdseUbxNg/zh-cn_image_0000002779406820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/quVKkmYrSXyJeLN1e3dLIw/zh-cn_image_0000002793022788.png)
 
 - 名称：MCP工具名称，如time。
 

@@ -17,7 +17,7 @@
 - 沉浸体验：在游戏、视频等场景中隐藏系统元素，提供无干扰的全屏体验。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/56F95hGXTemz29cpp-vUtQ/zh-cn_image_0000002499414192.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Sdn3ygBoQPeGvwAEGUGXew/zh-cn_image_0000002835546775.jpg)
  
 本文将介绍沉浸式原理、实现方案，并提供常见沉浸式页面开发场景下适配问题的解决方案。
  
@@ -70,16 +70,16 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FRL4g-8rSPu2Ot1_aT5XCA/zh-cn_image_0000002518622962.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/4oDZkLZBS0ikIbRfFUpZ-w/zh-cn_image_0000002807107044.jpg)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/YY3KW3eHTeiuDtM78Tx7zQ/zh-cn_image_0000002531374081.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/f7dzKzVYRVGIdQwe3THSmg/zh-cn_image_0000002807107058.gif)
   
   
  
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/yD8zLzE9TV6YTK5QP59k7Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/o-2FncYNQ5qkHfVONkxiWA/note_3.0-zh-cn.png) 
 
 [backgroundColor()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)：背景颜色限定在安全区内。
  
@@ -89,7 +89,7 @@
  
 
 - 方案二：组件设置页面沉浸（组件级）
-通过设置[ignoreLayoutSafeArea()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-expand-safe-area#ignorelayoutsafearea20)并设置高度为LayoutPolicy.matchParent适应父组件，页面背景与布局均扩展至顶部状态栏和底部导航条。作为组件级的沉浸式方案，每个页面均需单独配置。当页面内容与避让区发生冲突时，需由开发者手动进行避让处理。
+通过[ignoreLayoutSafeArea()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-expand-safe-area#ignorelayoutsafearea20)将布局策略设置为[LayoutPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutpolicy15).matchParent以适配父组件，页面背景与布局均扩展至顶部状态栏和底部导航条。作为组件级的沉浸式方案，每个页面均需单独配置。当页面内容与避让区发生冲突时，需由开发者手动进行避让处理。
   
 []()[]()
 
@@ -100,15 +100,15 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Uj-qmzTXSWOkdDjmh_NBIQ/zh-cn_image_0000002499574174.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/DdEmW3wgTMCccZKQZzWgXg/zh-cn_image_0000002835546771.jpg)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/8SIHyltCT_eWSHWL6HC2jg/zh-cn_image_0000002499414200.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/RNKU3ze8Qmatho6DA7GHmw/zh-cn_image_0000002807107048.jpg)
   
   
  
  
 
-- 方案三：安全区域拓展（组件级）
+- 方案三：安全区域扩展（组件级）
 设置组件的[expandSafeArea](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-expand-safe-area#expandsafearea)属性，将组件的安全区域延伸至状态栏或导航条区域，同时保持子组件在安全区内布局，无需额外避让处理。支持指定系统避让区域类型（[SafeAreaType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-expand-safe-area#safeareatype)）和延伸方向（[SafeAreaEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-expand-safe-area#safeareaedge)），实现沉浸式的方案可参考[组件安全区方案](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-develop-apply-immersive-effects#组件安全区方案)。
   
 
@@ -124,20 +124,20 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/cyX1lf-kQGqSdGB0g2a89g/zh-cn_image_0000002531334135.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/utSYiuX4TaqSpul3qFUzoQ/zh-cn_image_0000002835386803.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/tMAl08O-TFmsLF3MnajHiw/zh-cn_image_0000002531374089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/8QB83HSQQqKTzh2Jl3d8pg/zh-cn_image_0000002807107064.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/rUyCDqf4Sl6N_1VVqA7oDw/zh-cn_image_0000002499574180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ECEoD3C6QleoOwLHA0tVYQ/zh-cn_image_0000002807107060.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/cgeb2ulZQfKAKi_hZwSHRQ/zh-cn_image_0000002499414206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/s1nYFKgdRbKEPyEIQc0sxg/zh-cn_image_0000002807107046.png)
   
   
  
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/Fq5nX5ZfR82Z39oe0gEGFQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/AMXDR1doRGS_JH6tSKf3Xg/note_3.0-zh-cn.png) 
 
 
 - 边界重合要求：组件必须与安全区域边界重合（例如顶部组件需紧贴屏幕顶部）。
@@ -270,9 +270,9 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ycEEoVvJRta9U5HGeZ5s9w/zh-cn_image_0000002531334139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/H3taeVOzRoqukhmZ2rB2-g/zh-cn_image_0000002835386797.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/33KtTuEyS-2NidWT3KwwxQ/zh-cn_image_0000002531374093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/sYAsUTvKTkGEofNLMg7bSA/zh-cn_image_0000002807107052.png)
   
   
  
@@ -288,9 +288,9 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/YW9w1qXmQlqGdpAOozivRg/zh-cn_image_0000002499574186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/1z8AxTy2Rn-fUhJdpuAuwA/zh-cn_image_0000002835546781.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/7SBFi-MpR6iUnfRKfOy2Qw/zh-cn_image_0000002499414210.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/3Ljt-H_hR6awo7YAEWh-jQ/zh-cn_image_0000002806947138.png)
   
   
  
@@ -298,7 +298,7 @@
 
 - 使用[on('avoidAreaChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onavoidareachange9)动态监听避让区变化。
 
-- 通过AvoidAreaType.TYPE_SYSTEM获取状态栏区域信息。
+- 通过[AvoidAreaType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#avoidareatype7).TYPE_SYSTEM获取状态栏区域信息。
 
 - 通过AvoidAreaType.TYPE_NAVIGATION_INDICATOR获取底部导航条区域信息。
 
@@ -311,7 +311,7 @@
 []()[]()
 #### [h2]自由窗口标题栏沉浸
 
-在PC设备及平板和Mate XTs设备的自由多窗模式下，开发者可以设置应用窗口的标题栏不可见，将应用页面扩展至原标题栏区域，实现窗口的沉浸式效果。组件沉浸式的策略不适用于自由窗口标题栏的沉浸，需要开发者单独适配。
+在电脑设备及平板和Mate XTs设备的自由多窗模式下，开发者可以设置应用窗口的标题栏不可见，将应用页面扩展至原标题栏区域，实现窗口的沉浸式效果。组件沉浸式的策略不适用于自由窗口标题栏的沉浸，需要开发者单独适配。
  
 自由窗口标题栏包含应用图标、应用名称和三个按钮（全屏/还原、最小化、关闭）。通过设置标题栏不可见，隐藏应用图标和应用名称，保留三键区，实现窗口的沉浸式效果。
  
@@ -327,7 +327,7 @@
 - 使用[on('windowTitleButtonRectChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowtitlebuttonrectchange11)注册右上角三键大小变化监听。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/IcuFODz5TIW2j7em2fsXdw/zh-cn_image_0000002531334143.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/LIPVGJwsQY69d2y6XBxJsQ/zh-cn_image_0000002835546779.jpg)
  
  
 []()[]()
@@ -350,11 +350,11 @@
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/yX1TOjcyRg25ZKwka2JDOA/zh-cn_image_0000002531374097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/X2El2DHORV2Q_zu82Dpryg/zh-cn_image_0000002835386807.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/G0YIVWhBQDulLBChCXQ3eQ/zh-cn_image_0000002499574190.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/LSOVElrlRBeVxt0-_wPK_A/zh-cn_image_0000002835546777.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/PlXRkAPlTfCpNQoSQV9k1A/zh-cn_image_0000002499414212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/SMZIj8lZSO20XQMD8JQqSQ/zh-cn_image_0000002835546765.png)
   
   
  
@@ -475,13 +475,13 @@ Column() {
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/QDX1M4ZcSpyS8UpdjL7OiA/zh-cn_image_0000002531334147.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/U8_LGS1xRkeSN5goq2wcFA/zh-cn_image_0000002807107056.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/bvRh3eG8So-j_NBtHcR39A/zh-cn_image_0000002531374103.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/K5EY0gqIQxegdbN2vr_TQg/zh-cn_image_0000002806947150.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/dDrb-jR2TCGCSOtU8fG5RA/zh-cn_image_0000002499574194.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/BaPVDy7VTYGQaIVnSBA-DQ/zh-cn_image_0000002835386793.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/NgydExoUQ26KPCoxKtNQxA/zh-cn_image_0000002499414218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/M0n5k9-KRSG13XmYt-1lXg/zh-cn_image_0000002835386787.png)
   
   
  
@@ -599,7 +599,7 @@ Column() {
 
 自由窗口模式下，需隐藏默认标题栏，保留关闭、最小化、最大化三键区，使页面延伸至原标题栏区域，实现窗口沉浸式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/j9RUN7_zSMWgbvwKQ7Pzfg/zh-cn_image_0000002531334153.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/kVvqiywdQj6U46mbmHBn8g/zh-cn_image_0000002835386805.jpg)
  
  
 []()[]()

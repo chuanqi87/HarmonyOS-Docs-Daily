@@ -9,11 +9,11 @@
      
 本地媒体会话的数据源均在设备本地，交互过程如图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Y1QE2N6JTxqzwYqYT-xEzw/zh-cn_image_0000002792877604.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/lnw1w6FYRsK3vP1zixIZZA/zh-cn_image_0000002805985994.png)
      
 此过程中涉及两大角色，媒体会话提供方和媒体会话控制方。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/iVkNMo3WTtGbqDb1SwuCGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/-ubpkAIWSjmy-UUxAoK2ww/note_3.0-zh-cn.png)       
        
 媒体会话控制方为系统应用，三方应用可以成为媒体会话提供方。
       
@@ -63,7 +63,7 @@ import { avSession as AVSessionManager } from '@kit.AVSessionKit';
      
 例如，媒体会话提供方通过AVSessionManager创建媒体会话的示例如下所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/PZReAywXRwanFkG9-gc1xA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/6WNTjqAaTN6hm2flrzz5oA/note_3.0-zh-cn.png)       
        
 以下示例代码仅展示创建AVSession对象的接口调用，应用在真正使用时，需要确保AVSession对象实例在应用后台播放期间一直存在，避免被系统回收、释放，导致后台播放音频时被系统管控。
       

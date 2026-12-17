@@ -10,7 +10,7 @@ OHAudio是系统在API version 10中引入的一套C API，此API在设计上实
     
 OHAudio音频播放状态变化示意图：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/PfCwbFC2RuqswYY6yfO_Ew/zh-cn_image_0000002821757465.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Duht5ow2TJ6mAmWV-pJxVg/zh-cn_image_0000002806145880.png)
     
      []()[]()     
 #### 使用入门
@@ -124,7 +124,7 @@ OH_AudioStreamBuilder_SetRendererInfo(builder, AUDIOSTREAM_USAGE_MUSIC);
 -          
 从API version 12开始推荐使用[OH_AudioRenderer_OnWriteDataCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostream-base-h#oh_audiorenderer_onwritedatacallback)用于写入音频数据。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/nGhzEhjITte93g-9kuqoGw/caution_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/nAQBCpnDSoGwipNMFGwXfg/caution_3.0-zh-cn.png)           
            
             
 -              
@@ -232,7 +232,7 @@ OH_AudioRenderer* audioRenderer;
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/eb32CzKUT72Gc-iSnJiKbA/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/rF6ovrzdQZGOt0urC8wu8w/caution_3.0-zh-cn.png)         
          
 音频流控制接口执行会有耗时（例如OH_AudioRenderer_Stop接口需要播完缓存，单次执行普遍超过50ms），应避免在主线程中直接调用，以免造成界面显示卡顿。
         
@@ -274,7 +274,7 @@ OH_AudioRenderer_SetVolume(audioRenderer, volume);
      
 开发流程与普通播放（[实现音频播放](#实现音频播放)）场景一致，仅需要在步骤1创建音频流构造器时，调用[OH_AudioStreamBuilder_SetLatencyMode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setlatencymode)设置低时延模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/SFgpVOMXQEuRXB2LgFsdWA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/gauFPHGWQx6nNZA146J1wg/caution_3.0-zh-cn.png)       
        
         
 - 当音频播放场景[OH_AudioStream_Usage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostream-base-h#oh_audiostream_usage)为AUDIOSTREAM_USAGE_VOICE_COMMUNICATION和AUDIOSTREAM_USAGE_VIDEO_COMMUNICATION时，不支持主动设置低时延模式，系统会根据设备的能力，决策输出的音频通路。
@@ -339,6 +339,36 @@ int32_t MyOnWriteDataWithMetadata_New(
     // 设置同时写入PCM数据和元数据的回调。
     OH_AudioStreamBuilder_SetWriteDataWithMetadataCallback(builder, metadataCallback, nullptr);
 ```
+    
+    
+     []()[]()     
+#### [h2]配置音频隐私类型
+     
+音频隐私类型[OH_AudioStream_PrivacyType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostream-base-h#oh_audiostream_privacytype)用于控制其他应用直接录制本应用播放的音频流（内录），以及音频随屏幕投射输出到远端设备。音频流[OH_AudioStream_Usage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostream-base-h#oh_audiostream_usage)的用途也会影响上述行为。下文以使用OHAudio播放音频为例说明。
+     
+从API版本12开始，可以调用[OH_AudioStreamBuilder_SetRendererPrivacy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererprivacy)设置隐私类型。需要在调用[OH_AudioStreamBuilder_GenerateRenderer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostreambuilder-h#oh_audiostreambuilder_generaterenderer)创建输出音频流实例前完成设置，并检查返回值是否为AUDIOSTREAM_SUCCESS。媒体类音频无需关注隐私类型，使用默认值AUDIO_STREAM_PRIVACY_TYPE_PUBLIC即可。在屏幕投射的游戏直播场景中，如需投射VoIP类音频，将该音频流的隐私类型设置为AUDIO_STREAM_PRIVACY_TYPE_SHARED。投射VoIP（Voice over IP，网络语音通话）类音频可能涉及通话内容等个人信息，开发者需要结合业务场景做好用户授权与隐私保护。AUDIO_STREAM_PRIVACY_TYPE_PRIVATE适用于需要禁止音频被其他应用录制或屏幕投射的场景。
+     
+各隐私类型的录制与投射行为如下。
+     
+      
+               
+          | 隐私类型          | 是否可被其他应用录制          | 是否允许屏幕投射          | 说明        
+                      
+          | AUDIO_STREAM_PRIVACY_TYPE_PUBLIC          | 是          | 是          | 默认隐私类型。媒体类音频可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如AUDIOSTREAM_USAGE_VOICE_COMMUNICATION、AUDIOSTREAM_USAGE_VIDEO_COMMUNICATION），这些VoIP类音频流也不会被屏幕投射。        
+        
+          | AUDIO_STREAM_PRIVACY_TYPE_PRIVATE          | 否          | 否          | 音频流不可以被其他应用录制或屏幕投射。        
+        
+          | AUDIO_STREAM_PRIVACY_TYPE_SHARED          |           
+媒体类音频：是
+          
+VoIP类音频：否
+                   | 是          |           
+仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频可以被屏幕投射，但不可以被其他应用录制。
+          
+从API版本21开始支持。
+                 
+             
+     
     
     
      []()[]()     

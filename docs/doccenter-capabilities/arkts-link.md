@@ -8,7 +8,7 @@
     
 在阅读@Link文档前，建议先熟悉[@State](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state)的基本用法。常见问题请参考[状态管理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TEUWI_LfSbKg-FRUxHTpYA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/hbzR4Hw6QrOSil4t_a02pg/note_3.0-zh-cn.png)      
       
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
       
@@ -77,7 +77,7 @@ API version 11及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
 图1 初始化规则示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Riho-ShVRBymy09XYXWE5Q/zh-cn_image_0000002821756183.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/D0KPL1vOSZ-8nVWuixZzbg/zh-cn_image_0000002834464343.png)
     
     
      []()[]()     
@@ -165,7 +165,7 @@ API version 11及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
 -        
 @Link装饰的变量的类型要和数据源类型保持一致，否则编译期会报错。同时，数据源必须是状态变量，否则框架会抛出运行时错误。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/SkYhzYWkTaOt1l0ojpGuMg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/JNO207fqS9WPXqBGA-PwTg/note_3.0-zh-cn.png)         
          
 从API version 23开始，添加对@Link数据源错误的校验，运行时错误变为编译期报错。详情参见[UI相关应用崩溃常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-stability-crash-issues)。
         
@@ -249,7 +249,7 @@ struct LinkExample {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/8HnYGTkGQSOkLLtTVIlgyA/zh-cn_image_0000002793036248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ibbOiOlXRU6gOYr0Lz_83Q/zh-cn_image_0000002806144592.png)
       
       
 -        
@@ -307,7 +307,7 @@ struct LinkExample2 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/i-9_51EKS_-4icDoMven2w/zh-cn_image_0000002793036248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/knSOOW7hRraGHoMtsw9qDQ/zh-cn_image_0000002806144592.png)
       
       
 -        
@@ -416,7 +416,7 @@ struct ShufflingContainer {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/nsqZo2mvQZaCLMhZc3R7vQ/zh-cn_image_0000002792876280.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/SED5CjD2QJCU4kBjj2me8A/zh-cn_image_0000002834384349.gif)
     
     
      []()[]()     
@@ -475,7 +475,7 @@ struct ArrayTypes {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ncvnMQJHT8eFlqVZu_7lIA/zh-cn_image_0000002821836185.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/DTURZEWZRiirqW4-Bi1gsQ/zh-cn_image_0000002805984658.gif)
      
 状态管理框架可以观察到数组元素的添加、删除和替换。在该示例中，@State和@Link的类型均为number[]，不支持将@Link定义成number类型（@Link item : number），并用@State数组中的每个数据项在父组件中创建子组件。如需使用这种场景，可以参考[@Prop](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-prop)和[@Observed](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-observed-and-objectlink)。
     
@@ -483,7 +483,7 @@ struct ArrayTypes {
      []()[]()     
 #### [h2]装饰Map类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/P6QgGGUpRiiORUDsxtr9HA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/iQyGXYvXToqvh2JFaDth-A/note_3.0-zh-cn.png)       
        
 从API version 11开始，@Link支持Map类型。
       
@@ -561,13 +561,13 @@ struct MapSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/q2B3BYaZTL6R1UGIAOed9Q/zh-cn_image_0000002821756185.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/zm5l7mjkQyqNmBB03kQTbg/zh-cn_image_0000002834464345.gif)
     
     
      []()[]()     
 #### [h2]装饰Set类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/4Usbna9SRaOJtRAsMRjnzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/A_JtNbvYSI-38HVetyV85g/note_3.0-zh-cn.png)       
        
 从API version 11开始，@Link支持Set类型。
       
@@ -636,7 +636,7 @@ struct SetSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/iUDF27ZHTgOaj7wrttCRDA/zh-cn_image_0000002793036250.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/zJmOgAqTRpSOEmj4vK0cpg/zh-cn_image_0000002806144594.gif)
     
     
      []()[]()     
@@ -706,7 +706,7 @@ struct ParentComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/I3FsDINsTVCUHKNmNcz7MA/zh-cn_image_0000002792876282.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/_E5TJHdZTVufF11-TumXBw/zh-cn_image_0000002834384351.gif)
     
     
      []()[]()     
@@ -770,7 +770,7 @@ struct ChangeVariablesChild {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/o6-BmrkDQkGaIlf9EpWfSw/zh-cn_image_0000002821836187.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1YbIcjzcTlmwRoNDrdG03A/zh-cn_image_0000002805984660.gif)
     
     
      []()[]()     
@@ -837,4 +837,4 @@ struct UnionTypes {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/3C5sEVIsT4iZDzxfbW9bDQ/zh-cn_image_0000002821756187.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/nHAWLVWORAmDfQvxH9meBg/zh-cn_image_0000002834464347.gif)

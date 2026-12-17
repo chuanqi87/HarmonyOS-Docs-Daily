@@ -26,10 +26,10 @@ BundleResourceLoader --> request -> fetch bundle resource from ascfDevServer fai
 - 
 []()[]()点击DevEco Studio底部的Log。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/v8bvQrpjQhmfRd-MxEgsow/zh-cn_image_0000002797159570.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/AhERFKisQcyXX9M0vPZNlw/zh-cn_image_0000002807303222.png)
   
 
 - 
 []()[]()在搜索栏搜索“fetch bundle resource from ascfDevServer failed, name”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/DzzfAmpdSwi165VHhtdGwQ/zh-cn_image_0000002796999630.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/eSemQcIHQP-d8jAAoHC38A/zh-cn_image_0000002835422953.png)

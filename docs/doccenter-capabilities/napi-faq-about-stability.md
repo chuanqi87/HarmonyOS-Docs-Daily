@@ -48,7 +48,7 @@ DevEco Studio中提供了相关开关，开启开关后，重新编译打包并�
   
 DevEco Studio开关：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/lRJ69G7XTcGgEsh510-c6w/zh-cn_image_0000002793038492.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/P-QG6k5vQtKa0u7MsQTfCw/zh-cn_image_0000002834386611.png)
   
 
 - 

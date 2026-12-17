@@ -9,7 +9,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/R1KnRxJaSe2_lo6sV2tksg/zh-cn_image_0000002821837921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/X2dTyHlbQi2j-Vlo2eBCpQ/zh-cn_image_0000002806146342.png)
      
       
 -        
@@ -103,8 +103,8 @@ HMS_GamePerformance_DestroyInitParameters(&initParameters);
      
 初始化成功后，可以通过调用[HMS_GamePerformance_UpdateSceneInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-game-performance#hms_gameperformance_updatesceneinfo)接口上报游戏场景信息。当游戏切换至后台时，游戏场景感知服务将根据上报的场景ID展示对应ID下配置的实况窗内容，实况窗配置内容请参考[实况窗配置模板](#实况窗配置模板)。
      
-```c
-// HMS_GamePerformance_SceneInfo_SetXXX接口的第二个参数均为示例，请替换成实际参数
+```
+// SetXXX接口的第二个参数均为示例，请替换成实际参数
 GamePerformance_SceneInfo *sceneInfo = NULL;
 HMS_GamePerformance_CreateSceneInfo(&sceneInfo);
 
@@ -154,7 +154,7 @@ HMS_GamePerformance_DestroySceneInfo(&sceneInfo);
 hdc shell hidumper -s 66006 -a "<命令参数>"
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/S4bZuezeS7W4EiU80AWo5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/0IAg1xstTSWX1ZAdGDJ1Cg/note_3.0-zh-cn.png)       
        
 “-a”后的命令参数需要用引号包裹。
       
@@ -261,7 +261,7 @@ hdc shell hidumper -s 66006 -a "-se keepLiveTemplate com.game.test -f config.jso
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/OJnpz98mS_aftjVrrT3gzQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/bF1yCSvWR2OCKWeMIZqDJg/note_3.0-zh-cn.png)         
          
           
 -            
@@ -355,7 +355,7 @@ hdc shell hidumper -s 66006 -a "-sr keepLiveTemplate com.game.test"
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/odGwP_iVTK-zOqasV4XHDw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/r16J9Za2QeG6M3y39fqY7Q/note_3.0-zh-cn.png)         
          
           
 -            

@@ -4,7 +4,7 @@
 # Interfaces (其他)
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/b93CywMYQS6tMgV9zQJkhA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/sws3vhsbRjujebeZlntVtg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -236,7 +236,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
                  
         
           | url          | string          | 否          | 否          |           
-录制输出URL：fd://xx (fd number) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/cAbT2NKLR5yvc4T-0Q7Fbw/zh-cn_image_0000002821839791.png)，必要参数。
+录制输出URL：fd://xx (fd number) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/JjuQJZUkRxiWHgTBJFcTSA/zh-cn_image_0000002834388237.png)，必要参数。
           
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
                  
@@ -1223,7 +1223,7 @@ true表示允许，false表示不允许。默认是false。
      []()[]()     
 #### AudioRecorderConfig(deprecated)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/tirX0qE5QNuKB6D-ssy6Pg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/2ZExYS4rQuqzT8ryDw7A0g/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[AVRecorderConfig](#avrecorderconfig9)替代。
       
@@ -1278,7 +1278,7 @@ true表示允许，false表示不允许。默认是false。
           | uri          | string          | 否          | 否          |           
 音频输出URI：fd://xx (fd number)
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/QWs4_GswRzmcihlK21GVdA/zh-cn_image_0000002821839791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-bf0kY6WQuGPaMuGgAhqgw/zh-cn_image_0000002834388237.png)
           
 文件需要由调用者创建，并赋予适当的权限。
           

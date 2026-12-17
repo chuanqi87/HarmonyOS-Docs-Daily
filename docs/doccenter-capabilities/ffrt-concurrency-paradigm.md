@@ -23,7 +23,7 @@
 - 资源管理：在某些情况下，限制并发任务的数量可以避免资源争用和过载。串行队列可以控制并发任务的数量，优化系统资源的使用。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/4hi5eX9PSJS3p0Iw2wWTxA/zh-cn_image_0000002821757383.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/3I1MaYL-Rwmcj9ZIKgGYFw/zh-cn_image_0000002806145788.png)
  
 串行队列并发范式开发样例可以参考[串行队列(C)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-concurrency-serial-queue-c)/[串行队列(C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-concurrency-serial-queue-cpp)
  
@@ -43,7 +43,7 @@
 - 避免资源冲击：并发队列允许设置最大并发度，避免任务并发过多对系统资源造成的冲击，从而保证系统的稳定性和性能。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/OBjOIsa9Qwm_g9Eaa1zdjg/zh-cn_image_0000002793037446.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/71PDk-t-Q2ihiLfzVYJQow/zh-cn_image_0000002834385545.png)
  
 并发队列并发范式开发样例可以参考[并发队列(C)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-concurrency-concurrent-queue-c)/[并发队列(C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-concurrency-concurrent-queue-cpp)
  
@@ -63,7 +63,7 @@
 - 结构化并发：图依赖并发范式中可以通过明确的任务生命周期和依赖关系，确保并发任务的创建和完成在代码结构中清晰可见，减少并发编程的复杂性和错误。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/_BkBVNtbRCeMJBAdy6dREg/zh-cn_image_0000002792877476.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/jXTOj5lSS2SeLvPS_ASLIA/zh-cn_image_0000002805985856.png)
  
 图依赖并发范式开发样例可以参考[图依赖并发(C)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-concurrency-graph-c)/[图依赖并发(C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-concurrency-graph-cpp)
  
@@ -77,13 +77,13 @@
 - 
 多线程协作：在许多实际应用中，某些功能需要在特定环境进行运行，而其他功能可以在任何环境运行，这个时候需要多线程协作，部分功能在A线程运行，然后回到B线程，最后再回到A线程。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/0z9q8Mx0QfaoJePZKG_OOg/zh-cn_image_0000002821837383.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/c4Xg_KRRRYSeQzIMwakE6A/zh-cn_image_0000002834465539.png)
   
 
 - 
 动态并发调度：有些场景并发任务数量动态变化，时多时少，所以可以通过动态调整worker数量来最大提升性能，降低调度开销。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Ix9uyVl1Rc-lJfOSGOy-Uw/zh-cn_image_0000002821757385.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/p0bgoUAORJ2_4onguf_nYQ/zh-cn_image_0000002806145790.png)
   
  图中的参数如下所示：
   

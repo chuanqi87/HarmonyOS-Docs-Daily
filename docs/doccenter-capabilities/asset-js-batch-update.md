@@ -7,11 +7,11 @@
      []()[]()     
 #### 接口介绍
      
-从版本26.0.0开始，系统提供异步接口[batchUpdate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetbatchupdate)以便开发者批量更新关键资产。
+从版本26.0.0开始，系统提供异步接口[batchUpdate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset#assetbatchupdate)以便开发者批量更新关键资产。
      
 在批量更新关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/MEMK1KtWSHOBifdUEfVr2g/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/yr-BDDrJR8ewK3KnTu-iFA/caution_3.0-zh-cn.png)       
        
 下表中“ALIAS”和名称包含“DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
       
@@ -157,7 +157,7 @@ destAttributes的参数列表：
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Fc5zs9DbRIuCw4g4KrFf6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/t40BZwFYSc-KYg0JTaVDxw/note_3.0-zh-cn.png)       
        
 以下为批量更新接口的使用示例。
        

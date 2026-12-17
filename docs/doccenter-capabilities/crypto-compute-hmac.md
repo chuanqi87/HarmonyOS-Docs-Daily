@@ -11,7 +11,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
      
 在调用update接口传入数据时，可以[一次性传入所有数据](#hmac一次性传入)，也可以把数据人工分段，然后[分段update](#分段hmac)。对于同一段数据而言，是否分段，计算结果没有差异。对于数据量较大的数据，开发者可以根据实际需求选择是否分段传入。
      
-下面分别提供两种方式的示例代码。
+下面分别提供三种方式的示例代码。
     
     
      []()[]()     
@@ -19,29 +19,29 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
      
       
 -        
-调用[cryptoFramework.createMac](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatemac)，指定摘要算法SHA256，生成消息认证码实例（Mac）。
+调用[cryptoFramework.createMac()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatemac)，指定摘要算法SHA256，生成消息认证码实例（Mac）。
       
       
 -        
-调用[cryptoFramework.createSymKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
+调用[cryptoFramework.createSymKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
        
 详细开发指导请参考[指定二进制数据生成对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-convert-binary-data-to-sym-key)。
       
       
 -        
-调用[Mac.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-6)，指定共享对称密钥（SymKey），初始化Mac对象。
+调用[Mac.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-6)，指定共享对称密钥（SymKey），初始化Mac对象。
       
       
 -        
-调用[Mac.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-8)，传入自定义消息，进行消息认证码计算。单次update长度没有限制。
+调用[Mac.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-8)，传入自定义消息，进行消息认证码计算。单次update长度没有限制。
       
       
 -        
-调用[Mac.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-2)，获取Mac计算结果。
+调用[Mac.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-2)，获取Mac计算结果。
       
       
 -        
-调用[Mac.getMacLength](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getmaclength)，获取Mac消息认证码的长度，单位为字节。
+调用[Mac.getMacLength()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getmaclength)，获取Mac消息认证码的长度，单位为字节。
       
      
      
@@ -80,6 +80,7 @@ async function doHmac() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -97,7 +98,7 @@ function genSymKeyByData(symKeyData: Uint8Array) {
   let symKeyBlob: cryptoFramework.DataBlob = { data: symKeyData };
   let hmacGenerator = cryptoFramework.createSymKeyGenerator('HMAC');
   let symKey = hmacGenerator.convertKeySync(symKeyBlob);
-  console.info('[Sync]convertKey result: success.');
+  console.info('[Sync]convertKeySync result: success.');
   return symKey;
 }
 
@@ -119,6 +120,7 @@ function doHmacBySync() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -131,29 +133,29 @@ function doHmacBySync() {
      
       
 -        
-调用[cryptoFramework.createMac](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatemac)，指定摘要算法SHA256，生成消息认证码实例（Mac）。
+调用[cryptoFramework.createMac()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatemac)，指定摘要算法SHA256，生成消息认证码实例（Mac）。
       
       
 -        
-调用[cryptoFramework.createSymKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
+调用[cryptoFramework.createSymKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
        
 生成对称密钥的开发指导，请参考[指定二进制数据生成对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-convert-binary-data-to-sym-key)。
       
       
 -        
-调用[Mac.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-7)，指定共享对称密钥（SymKey），初始化Mac对象。
+调用[Mac.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-7)，指定共享对称密钥（SymKey），初始化Mac对象。
       
       
 -        
-传入自定义消息，将一次传入数据量设置为20字节，多次调用[Mac.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-9)，进行消息认证码计算。
+传入自定义消息，将一次传入数据量设置为20字节，多次调用[Mac.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-9)，进行消息认证码计算。
       
       
 -        
-调用[Mac.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-3)，获取Mac计算结果。
+调用[Mac.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-3)，获取Mac计算结果。
       
       
 -        
-调用[Mac.getMacLength](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getmaclength)，获取Mac消息认证码的长度，单位为字节。
+调用[Mac.getMacLength()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getmaclength)，获取Mac消息认证码的长度，单位为字节。
       
      
      
@@ -181,7 +183,7 @@ async function doLoopHmac() {
     let key = await genSymKeyByData(keyData);
     let macAlgName = 'SHA256'; // 摘要算法名
     let mac = cryptoFramework.createMac(macAlgName);
-    // 假设信息总共43字节，根据utf-8解码后，也是43字节
+    // 假设信息总共43字节，根据utf-8编码后，也是43字节
     let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
     let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
     let updateLength = 20; // 假设以20字节为单位进行分段update，实际并无要求
@@ -198,6 +200,7 @@ async function doLoopHmac() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -215,7 +218,7 @@ function genSymKeyByData(symKeyData: Uint8Array) {
   let symKeyBlob: cryptoFramework.DataBlob = { data: symKeyData };
   let hmacGenerator = cryptoFramework.createSymKeyGenerator('HMAC');
   let symKey = hmacGenerator.convertKeySync(symKeyBlob);
-  console.info('[Sync]convertKey result: success.');
+  console.info('[Sync]convertKeySync result: success.');
   return symKey;
 }
 
@@ -226,7 +229,7 @@ function doLoopHmacBySync() {
     let key = genSymKeyByData(keyData);
     let macAlgName = 'SHA256'; // 摘要算法名
     let mac = cryptoFramework.createMac(macAlgName);
-    // 假设信息总共43字节，根据utf-8解码后，也是43字节
+    // 假设信息总共43字节，根据utf-8编码后，也是43字节
     let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
     let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
     let updateLength = 20; // 假设以20字节为单位进行分段update，实际并无要求
@@ -243,6 +246,7 @@ function doLoopHmacBySync() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -255,29 +259,29 @@ function doLoopHmacBySync() {
      
       
 -        
-调用[cryptoFramework.createMac](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatemac)，指定消息认证码算法HMAC，指定摘要算法SHA256，生成消息认证码实例（Mac）。
+调用[cryptoFramework.createMac()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatemac)，指定消息认证码算法HMAC，指定摘要算法SHA256，生成消息认证码实例（Mac）。
       
       
 -        
-调用[cryptoFramework.createSymKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
+调用[cryptoFramework.createSymKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
        
 参考[指定二进制数据生成对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-convert-binary-data-to-sym-key)。
       
       
 -        
-调用[Mac.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-6)，指定共享对称密钥（SymKey），初始化Mac对象。
+调用[Mac.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-6)，指定共享对称密钥（SymKey），初始化Mac对象。
       
       
 -        
-调用[Mac.update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-8)，传入自定义消息，进行消息认证码计算。单次update长度没有限制。
+调用[Mac.update()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#update-8)，传入自定义消息，进行消息认证码计算。单次update长度没有限制。
       
       
 -        
-调用[Mac.doFinal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-2)，获取Mac计算结果。
+调用[Mac.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-2)，获取Mac计算结果。
       
       
 -        
-调用[Mac.getMacLength](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getmaclength)，获取Mac消息认证码的长度，单位为字节。
+调用[Mac.getMacLength()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getmaclength)，获取Mac消息认证码的长度，单位为字节。
       
      
      
@@ -316,6 +320,7 @@ async function doHmac() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```

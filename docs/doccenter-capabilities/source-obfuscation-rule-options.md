@@ -37,9 +37,9 @@
  
  | 输出未混淆名单  | [-print-kept-names](#section-print-kept-names)  | 18 
  
- | 缩减语言预置白名单  | [-extra-options strip-language-default](#section-extra-options-strip-language-default)  | 18 
+ | 缩减预置语言白名单  | [-extra-options strip-language-default](#section-extra-options-strip-language-default)  | 18 
  
- | 缩减系统预置白名单  | [-extra-options strip-system-api-args](#section-extra-options-strip-system-api-args)  | 18 
+ | 缩减预置系统白名单  | [-extra-options strip-system-api-args](#section-extra-options-strip-system-api-args)  | 18 
  
  | 不保留未参与编译模块名称  | [-extra-options strip-not-compiled-module-name](#section-extra-options-strip-not-compiled-module-name)  | 22 
  
@@ -67,7 +67,7 @@
 []()[]()
 #### -enable-property-obfuscation
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/CtGj2rN4T86H1MZnp5V_Hg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Ab56EtHdRcKBHuO6zeAS7Q/note_3.0-zh-cn.png) 
  
 开启该选项后，在需要[手动配置白名单的场景中](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-property-name)，请将对应的属性名配置到白名单中。
   
@@ -178,7 +178,7 @@ person["exampleAge"] = 22;
  
 ```TypeScript
 // 混淆后：
-// example.ts
+// ArkGuardAbility.ts
 let person = {"a": "abc"};
 person["b"] = 22;
 ```
@@ -214,7 +214,7 @@ let params = obj1['ohos.want.action.home'];
 []()[]()
 #### -enable-toplevel-obfuscation
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/ewXP0DhqTZaC9esU2HTpxQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/GqZtftmfTjCP3ebfDZAasg/note_3.0-zh-cn.png) 
  
 开启该选项后，在需要[手动配置白名单的场景中](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-global-name)，请将对应的顶层作用域名称配置到白名单中。
   
@@ -278,7 +278,7 @@ namespace ns {
 []()[]()
 #### -enable-filename-obfuscation
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/YaFy2t7STV2Lk5R2RsQHJg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/PdFfKkWkSsePRfle2E8afg/note_3.0-zh-cn.png) 
  
 开启该选项后，在需要[手动配置白名单的场景中](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-file-name)，请将对应的文件夹/文件名称配置到白名单中。
   
@@ -332,7 +332,7 @@ async function func() {
 - 非路径引用方式，例如import module from 'json5'中的json5不会被混淆。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/xznpKvVcQ-aUQ8hG5JXriQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/gSJsJ5ZiShKtPtgYjPQcyA/note_3.0-zh-cn.png) 
  
 由于系统会在应用运行时加载某些指定的文件，针对这类文件，开发者需要手动在[-keep-file-name](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-file-name)选项中配置相应的白名单，防止指定文件被混淆，导致运行失败。
   
@@ -361,7 +361,7 @@ TestA.prop1;
 class TestA { static prop1: number = 0; } TestA.prop1;
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/c_UFSwb0Swqhla5KqxkAcQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/zcC02mxvQS-WfDtpxBYKRg/note_3.0-zh-cn.png) 
  
 release模式构建的应用堆栈信息仅包含代码行号，不包含列号，因此-compact功能开启后无法依据报错堆栈中的行号精确定位到源码中的具体语句位置。
   
@@ -394,7 +394,7 @@ declare let count: number;
  
 使用[-keep-comments](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-comments)配置保留声明文件中的JSDoc注释。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/eV9mMSRuQ6O6xst0i8NetA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Ghnrp_fjTceZetQVb4XWEg/note_3.0-zh-cn.png) 
  
 编译生成的源码文件中的注释默认全部删除，不支持保留配置。
   
@@ -485,7 +485,7 @@ function getDayName(day: number): string {
 ./customCache/nameCache.json
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rohC7TacT2-hhPef-0m--g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/dzIygiMKRIeSHtmyVfkEMg/note_3.0-zh-cn.png) 
  
 每次全量构建工程都会生成新的nameCache.json文件，因此发布新版本时需保存该文件的副本。
   
@@ -522,7 +522,7 @@ function getDayName(day: number): string {
  
 一次全量编译流程中收集到的白名单分为以下七种：
  
-(1)'sdk'：表示系统api。
+(1)'sdk'：表示系统API。
  
 (2)'lang'：表示语言中的关键字。
  
@@ -553,7 +553,7 @@ enum Test1 {
 }
 ```
   
- enum白名单内容为['member1', 'member2']。这是由于历史版本的har模块的编译中间产物为js文件，在js文件中enum类型会转换为一个立即执行函数，而enum成员会被转化为一个字符串属性和一个字符串常量。因此，为了保证开启属性混淆的情况下功能正常，需要将enum成员名称收集为白名单。在编译新版字节码har模块时，此特性仍然被保留。
+ enum白名单内容为['member1', 'member2']。这是由于历史版本的HAR模块的编译中间产物为JS文件，在JS文件中enum类型会转换为一个立即执行函数，而enum成员会被转化为一个字符串属性和一个字符串常量。因此，为了保证开启属性混淆的情况下功能正常，需要将enum成员名称收集为白名单。在编译新版字节码HAR模块时，此特性仍然被保留。
   
 
 - 
@@ -598,9 +598,9 @@ enum Test2 {
  
 系统API白名单文件（systemApiCache.json）的ReservedLocalNames、ReservedPropertyNames和ReservedGlobalNames字段可以查看系统API白名单的具体内容。系统API白名单文件位于模块目录下build/default/cache/{...}/release/obfuscation路径中，记录了SDK中的接口与属性名称，与其重名的源码不会被混淆。
  
-开发者可通过以下方式确定系统白名单减少的具体范围：
+开发者可通过以下方式确定系统API白名单减少的具体范围：
  
-通过对比开启和关闭-extra-options strip-system-api-args选项时系统API白名单文件（systemApiCache.json）中ReservedLocalNames和ReservedPropertyNames字段的内容差异，该差异即为系统白名单的具体减少范围，ReservedGlobalNames字段的内容不会产生变化。
+通过对比开启和关闭-extra-options strip-system-api-args选项时系统API白名单文件（systemApiCache.json）中ReservedLocalNames和ReservedPropertyNames字段的内容差异，该差异即为系统API白名单的具体减少范围，ReservedGlobalNames字段的内容不会产生变化。
  
   
 []()[]()
@@ -612,7 +612,7 @@ enum Test2 {
  
 从API version 22开始，支持此选项。
  
-开启该选项后，仅编译的模块及其直接和间接依赖的本地源码Har模块名称加入混淆白名单，其余模块名称不会被保留。
+开启该选项后，仅编译的模块及其直接和间接依赖的本地源码HAR模块名称加入混淆白名单，其余模块名称不会被保留。
  
 使用-extra-options选项的方法如下：
  
@@ -712,7 +712,7 @@ strip-not-compiled-module-name
  
 // @KeepAsConsumer：用来标记需要保留的名称，通常写在代码上一行，表示该名称在编译时不会被混淆。在HAR/HSP模块中，被@KeepAsConsumer标记的名称还会生成在obfuscation.txt中；在HAP模块中，@KeepAsConsumer和@KeepSymbol的效果相同。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Ud9gAAZQThOn39ofWSg5LQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/cZn10seORWSxM4CUKjNfqQ/note_3.0-zh-cn.png) 
  
 以上两种标记均为注释，不可去除"//"。
   
@@ -813,7 +813,7 @@ enum Color01 {
   BLUE01
 }
 
-// 保留枚举名指定的枚举成员名
+// 保留枚举名和指定的枚举成员名
 enum Color02 {
   RED02,
   // @KeepSymbol
@@ -960,7 +960,7 @@ enum MyEnum {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Fl0DCwG5Q_u_mfiCaNPiFQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/7NJVCEaiT1mgMN09W6-onQ/note_3.0-zh-cn.png) 
  
 在开启属性混淆或者同时开启属性混淆和字符串属性混淆的情况下，-keep-object-props选项才会生效，否则该选项无效。
   
@@ -990,7 +990,7 @@ const stringPropertyObj = {
 - 
 开启属性混淆时，如果配置了-keep-object-props选项，对于对象字面量中的属性名称，将不会被混淆。
   
-混淆配置选项文件obfuscation-rules.txt如下：
+混淆配置文件obfuscation-rules.txt如下：
   
 ```text
 -keep-object-props
@@ -1003,7 +1003,7 @@ const stringPropertyObj = {
 - 
 开启属性混淆和字符串属性混淆时，如果配置了-keep-object-props选项，对于对象字面量中的属性名称和字符串属性名称，将不会被混淆。
   
-混淆配置选项文件obfuscation-rules.txt如下：
+混淆配置文件obfuscation-rules.txt如下：
   
 ```text
 -keep-object-props
@@ -1031,7 +1031,7 @@ interface TypeLiteralDemo {
   'typeLiteral5': string
 }
 
-// -keep-object-props不生效场景：Symbol.iterator、dynamic、Property均为复杂的计算属性，在开启属性混淆或者开启属性混淆和字符串属性混淆的前提下，开启-keep-object-props选项前后均不会被混淆。
+// -keep-object-props不生效场景：Symbol.iterator及"dynamic"+"Property"均为复杂的计算属性，在开启属性混淆或者开启属性混淆和字符串属性混淆的前提下，开启-keep-object-props选项前后均不会被混淆。
 const complexComputedPropertyObj = {
   [Symbol.iterator]: 'value',
   ["dynamic" + "Property"]: 'value'

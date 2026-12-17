@@ -25,15 +25,15 @@
 
  | 名称  | 描述 
   
- | [abr_base.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/abr__base_8h)  | 声明不区分图形API平台的ABR（自适应稳态渲染）接口。 
+ | [abr_base.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/abr-base-8h)  | 声明不区分图形API平台的ABR（自适应稳态渲染）接口。 
  
- | [abr_gles.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/abr__gles_8h)  | 声明OpenGL ES图形API平台的ABR接口。 
+ | [abr_gles.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/abr-gles-8h)  | 声明OpenGL ES图形API平台的ABR接口。 
  
- | [frame_generation_base.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/frame__generation__base_8h)  | 声明不区分图形API平台的超帧接口。 
+ | [frame_generation_base.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/frame-generation-base-8h)  | 声明不区分图形API平台的超帧接口。 
  
- | [frame_generation_gles.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/frame__generation__gles_8h)  | 声明OpenGL ES图形API平台的超帧接口。 
+ | [frame_generation_gles.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/frame-generation-gles-8h)  | 声明OpenGL ES图形API平台的超帧接口。 
  
- | [frame_generation_vk.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/frame__generation__vk_8h)  | 声明Vulkan图形API平台的超帧接口。 
+ | [frame_generation_vk.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/frame-generation-vk-8h)  | 声明Vulkan图形API平台的超帧接口。 
  
  | [opengtx_base.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/opengtx__base_8h)  | 声明不区分OpenGL ES和Vulkan图形API平台的OpenGTX接口。 
   
@@ -47,35 +47,35 @@
 
  | 名称  | 描述 
   
- | struct  [ABR_Vector3](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_a_b_r___vector3)  | 此结构体描述ABR三维向量。 
+ | struct  [ABR_Vector3](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/abr-vector3)  | 此结构体描述ABR三维向量。 
  
- | struct  [ABR_CameraData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_a_b_r___camera_data)  | 此结构体描述游戏应用每帧的相机运动数据，ABR会结合相机运动数据自适应调整FrameBuffer（帧缓冲，下文简称Buffer）分辨率因子。 
+ | struct  [ABR_CameraData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/abr-camera-data)  | 此结构体描述游戏应用每帧的相机运动数据，ABR会结合相机运动数据自适应调整FrameBuffer（帧缓冲，下文简称Buffer）分辨率因子。 
  
- | struct  [FG_Mat4x4](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___mat4x4)  | 此结构体描述列主序4x4矩阵。列主序是指在连续的线性内存地址中，优先按列遍历矩阵元素。 
+ | struct  [FG_Mat4x4](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-mat4x4)  | 此结构体描述列主序4x4矩阵。列主序是指在连续的线性内存地址中，优先按列遍历矩阵元素。 
  
- | struct  [FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___algorithm_mode_info)  | 此结构体描述超帧算法模式信息。 
+ | struct  [FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-algorithm-mode-info)  | 此结构体描述超帧算法模式信息。 
  
- | struct  [FG_Dimension2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___dimension2_d)  | 此结构体描述2D图像分辨率，以px为单位。 
+ | struct  [FG_Dimension2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-dimension2-d)  | 此结构体描述2D图像分辨率，以px为单位。 
  
- | struct  [FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___resolution_info)  | 此结构体描述超帧输入输出图像的分辨率。 
+ | struct  [FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-resolution-info)  | 此结构体描述超帧输入输出图像的分辨率。 
  
- | struct  [FG_Vec3D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___vec3_d)  | 此结构体描述超帧三维向量。 
+ | struct  [FG_Vec3D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-vec3-d)  | 此结构体描述超帧三维向量。 
  
- | struct  [FG_PerFrameExtendedCameraInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___per_frame_extended_camera_info)  | 此结构体描述相机扩展信息。当视图投影矩阵的平移分量非常大时（超过十万），可以提供更加详细的相机信息以获得更加准确的超帧预测效果。 
+ | struct  [FG_PerFrameExtendedCameraInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-per-frame-extended-camera-info)  | 此结构体描述相机扩展信息。当视图投影矩阵的平移分量非常大时（超过十万），可以提供更加详细的相机信息以获得更加准确的超帧预测效果。 
  
- | struct [FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)  | 此结构体描述超帧集成的信息。包括送显模式，是否需要额外缓存深度和颜色纹理，以及是否需要翻转颜色纹理。仅在[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时生效。 
+ | struct [FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)  | 此结构体描述超帧集成的信息。包括送显模式，是否需要额外缓存深度和颜色纹理，以及是否需要翻转颜色纹理。仅在[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时生效。 
  
- | struct  [FG_DispatchDescription_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___dispatch_description___g_l_e_s)  | 此结构体描述下发帧生成命令[HMS_FG_Dispatch_GLES](#hms_fg_dispatch_gles)需要的参数信息，每一帧都需要进行更新。该接口仅适配OpenGL ES图形API平台。 
+ | struct  [FG_DispatchDescription_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-dispatch-description-gles)  | 此结构体描述下发帧生成命令[HMS_FG_Dispatch_GLES](#hms_fg_dispatch_gles)需要的参数信息，每一帧都需要进行更新。该接口仅适配OpenGL ES图形API平台。 
  
- | struct  [FG_ContextDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___context_description___v_k)  | 此结构体描述创建超帧上下文实例[FG_Context_VK](#fg_context_vk)所需的属性信息，该接口仅适配Vulkan图形API平台。 
+ | struct  [FG_ContextDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-context-description-vk)  | 此结构体描述创建超帧上下文实例[FG_Context_VK](#fg_context_vk)所需的属性信息，该接口仅适配Vulkan图形API平台。 
  
- | struct  [FG_ImageFormat_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___image_format___v_k)  | 此结构体描述超帧输入输出图像的格式信息，该接口仅适配Vulkan图形API平台。 
+ | struct  [FG_ImageFormat_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-image-format-vk)  | 此结构体描述超帧输入输出图像的格式信息，该接口仅适配Vulkan图形API平台。 
  
- | struct  [FG_ImageSync_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___image_sync___v_k)  | 此结构体描述超帧输入输出图像同步状态信息，用于创建超帧图像内存屏障。该接口仅适配Vulkan图形API平台。 
+ | struct  [FG_ImageSync_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-image-sync-vk)  | 此结构体描述超帧输入输出图像同步状态信息，用于创建超帧图像内存屏障。该接口仅适配Vulkan图形API平台。 
  
- | struct  [FG_ImageInfo_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___image_info___v_k)  | 此结构体描述超帧输入输出图像信息，该接口仅适配Vulkan图形API平台。 
+ | struct  [FG_ImageInfo_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-image-info-vk)  | 此结构体描述超帧输入输出图像信息，该接口仅适配Vulkan图形API平台。 
  
- | struct  [FG_DispatchDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___dispatch_description___v_k)  | 此结构体描述下发帧生成命令[HMS_FG_Dispatch_VK](#hms_fg_dispatch_vk)需要的参数信息，每一帧都需要进行更新。该接口仅适配Vulkan图形API平台。 
+ | struct  [FG_DispatchDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-dispatch-description-vk)  | 此结构体描述下发帧生成命令[HMS_FG_Dispatch_VK](#hms_fg_dispatch_vk)需要的参数信息，每一帧都需要进行更新。该接口仅适配Vulkan图形API平台。 
  
  | struct  [OpenGTX_ConfigDescription](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_open_g_t_x___config_description)  | 此结构体描述OpenGTX属性配置。 
  
@@ -105,13 +105,13 @@
  
  | typedef enum [ABR_RenderAPI_Type](#abr_renderapi_type-1) [ABR_RenderAPI_Type](#abr_renderapi_type)  | 此枚举描述ABR支持的图形API类型。 
  
- | typedef struct [ABR_Vector3](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_a_b_r___vector3) [ABR_Vector3](#abr_vector3)  | 此结构体描述ABR三维向量。 
+ | typedef struct [ABR_Vector3](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/abr-vector3) [ABR_Vector3](#abr_vector3)  | 此结构体描述ABR三维向量。 
  
- | typedef struct [ABR_CameraData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_a_b_r___camera_data) [ABR_CameraData](#abr_cameradata)  | 此结构体描述游戏应用每帧的相机运动数据，ABR会结合相机运动数据自适应调整FrameBuffer（帧缓冲，下文简称Buffer）分辨率因子。 
+ | typedef struct [ABR_CameraData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/abr-camera-data) [ABR_CameraData](#abr_cameradata)  | 此结构体描述游戏应用每帧的相机运动数据，ABR会结合相机运动数据自适应调整FrameBuffer（帧缓冲，下文简称Buffer）分辨率因子。 
  
  | typedef enum [ABR_ErrorCode](#abr_errorcode-1) [ABR_ErrorCode](#abr_errorcode)  | 此枚举描述ABR接口调用错误码。 
  
- | typedef struct [FG_Mat4x4](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___mat4x4) [FG_Mat4x4](#fg_mat4x4)  | 此结构体描述列主序4x4矩阵。列主序是指在连续的线性内存地址中，优先按列遍历矩阵元素。 
+ | typedef struct [FG_Mat4x4](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-mat4x4) [FG_Mat4x4](#fg_mat4x4)  | 此结构体描述列主序4x4矩阵。列主序是指在连续的线性内存地址中，优先按列遍历矩阵元素。 
  
  | typedef enum [FG_PredictionMode](#fg_predictionmode-1) [FG_PredictionMode](#fg_predictionmode)  | 此枚举描述超帧预测算法模式。 
  
@@ -119,25 +119,25 @@
  
  | typedef enum [FG_PresentMode](#fg_presentmode-1) [FG_PresentMode](#fg_presentmode)  | 此枚举定义预测帧送显模式，支持游戏端送显预测帧模式和系统端送显预测帧模式。 
  
- | typedef struct [FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___algorithm_mode_info) [FG_AlgorithmModeInfo](#fg_algorithmmodeinfo)  | 此结构体描述超帧算法模式信息。 
+ | typedef struct [FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-algorithm-mode-info) [FG_AlgorithmModeInfo](#fg_algorithmmodeinfo)  | 此结构体描述超帧算法模式信息。 
  
- | typedef struct [FG_Vec3D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___vec3_d) [FG_Vec3D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___vec3_d)  | 此结构体描述超帧三维向量。 
+ | typedef struct [FG_Vec3D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-vec3-d) [FG_Vec3D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-vec3-d)  | 此结构体描述超帧三维向量。 
  
- | typedef struct [FG_PerFrameExtendedCameraInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___per_frame_extended_camera_info) [FG_PerFrameExtendedCameraInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___per_frame_extended_camera_info)  | 此结构体描述相机扩展信息。当视图投影矩阵的平移分量非常大时（超过十万），可以提供更加详细的相机信息以获得更加准确的超帧预测效果。 
+ | typedef struct [FG_PerFrameExtendedCameraInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-per-frame-extended-camera-info) [FG_PerFrameExtendedCameraInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-per-frame-extended-camera-info)  | 此结构体描述相机扩展信息。当视图投影矩阵的平移分量非常大时（超过十万），可以提供更加详细的相机信息以获得更加准确的超帧预测效果。 
  
- | typedef struct [FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)  | 此结构体描述超帧集成的信息。包括送显模式，是否需要额外缓存深度和颜色纹理，以及是否需要翻转颜色纹理。仅在[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时生效。 
+ | typedef struct [FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)  | 此结构体描述超帧集成的信息。包括送显模式，是否需要额外缓存深度和颜色纹理，以及是否需要翻转颜色纹理。仅在[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时生效。 
  
  | typedef enum [FG_ErrorCode](#fg_errorcode-1) [FG_ErrorCode](#fg_errorcode)  | 此枚举描述超帧接口调用错误码。 
  
  | typedef enum [FG_CvvZSemantic](#fg_cvvzsemantic-1) [FG_CvvZSemantic](#fg_cvvzsemantic)  | 此枚举描述经过相机投影变换后，齐次裁剪空间Z/W范围及深度测试模式。 
  
- | typedef struct [FG_Dimension2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___dimension2_d) [FG_Dimension2D](#fg_dimension2d)  | 此结构体描述2D图像分辨率，以px为单位。 
+ | typedef struct [FG_Dimension2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-dimension2-d) [FG_Dimension2D](#fg_dimension2d)  | 此结构体描述2D图像分辨率，以px为单位。 
  
- | typedef struct [FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___resolution_info) [FG_ResolutionInfo](#fg_resolutioninfo)  | 此结构体描述超帧输入输出图像的分辨率。 
+ | typedef struct [FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-resolution-info) [FG_ResolutionInfo](#fg_resolutioninfo)  | 此结构体描述超帧输入输出图像的分辨率。 
  
  | typedef struct [FG_Context_GLES](#fg_context_gles) [FG_Context_GLES](#fg_context_gles)  | 此结构体描述超帧上下文，该接口仅适配OpenGL ES图形API平台。 
  
- | typedef struct [FG_DispatchDescription_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___dispatch_description___g_l_e_s) [FG_DispatchDescription_GLES](#fg_dispatchdescription_gles)  | 此结构体描述下发帧生成命令[HMS_FG_Dispatch_GLES](#hms_fg_dispatch_gles)需要的参数信息，每一帧都需要进行更新。该接口仅适配OpenGL ES图形API平台。 
+ | typedef struct [FG_DispatchDescription_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-dispatch-description-gles) [FG_DispatchDescription_GLES](#fg_dispatchdescription_gles)  | 此结构体描述下发帧生成命令[HMS_FG_Dispatch_GLES](#hms_fg_dispatch_gles)需要的参数信息，每一帧都需要进行更新。该接口仅适配OpenGL ES图形API平台。 
  
  | typedef enum [FG_ImageFormat_GLES](#fg_imageformat_gles-1) [FG_ImageFormat_GLES](#fg_imageformat_gles)  | 此枚举描述真实渲染帧颜色缓冲区和预测帧缓冲区的图像格式。该接口仅适配OpenGL ES图形API平台。 
  
@@ -145,15 +145,15 @@
  
  | typedef struct [FG_Image_VK](#fg_image_vk) [FG_Image_VK](#fg_image_vk)  | 超帧输入输出图像结构体，该接口仅适配Vulkan图形API平台。 
  
- | typedef struct [FG_ContextDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___context_description___v_k) [FG_ContextDescription_VK](#fg_contextdescription_vk)  | 此结构体描述创建超帧上下文实例[FG_Context_VK](#fg_context_vk)所需的属性信息，该接口仅适配Vulkan图形API平台。 
+ | typedef struct [FG_ContextDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-context-description-vk) [FG_ContextDescription_VK](#fg_contextdescription_vk)  | 此结构体描述创建超帧上下文实例[FG_Context_VK](#fg_context_vk)所需的属性信息，该接口仅适配Vulkan图形API平台。 
  
- | typedef struct [FG_ImageFormat_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___image_format___v_k) [FG_ImageFormat_VK](#fg_imageformat_vk)  | 此结构体描述超帧输入输出图像的格式信息，该接口仅适配Vulkan图形API平台。 
+ | typedef struct [FG_ImageFormat_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-image-format-vk) [FG_ImageFormat_VK](#fg_imageformat_vk)  | 此结构体描述超帧输入输出图像的格式信息，该接口仅适配Vulkan图形API平台。 
  
- | typedef struct [FG_ImageSync_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___image_sync___v_k) [FG_ImageSync_VK](#fg_imagesync_vk)  | 此结构体描述超帧输入输出图像同步状态信息，用于创建超帧图像内存屏障。该接口仅适配Vulkan图形API平台。 
+ | typedef struct [FG_ImageSync_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-image-sync-vk) [FG_ImageSync_VK](#fg_imagesync_vk)  | 此结构体描述超帧输入输出图像同步状态信息，用于创建超帧图像内存屏障。该接口仅适配Vulkan图形API平台。 
  
- | typedef struct [FG_ImageInfo_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___image_info___v_k) [FG_ImageInfo_VK](#fg_imageinfo_vk)  | 此结构体描述超帧输入输出图像信息，该接口仅适配Vulkan图形API平台。 
+ | typedef struct [FG_ImageInfo_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-image-info-vk) [FG_ImageInfo_VK](#fg_imageinfo_vk)  | 此结构体描述超帧输入输出图像信息，该接口仅适配Vulkan图形API平台。 
  
- | typedef struct [FG_DispatchDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___dispatch_description___v_k) [FG_DispatchDescription_VK](#fg_dispatchdescription_vk)  | 此结构体描述下发帧生成命令[HMS_FG_Dispatch_VK](#hms_fg_dispatch_vk)需要的参数信息，每一帧都需要进行更新。该接口仅适配Vulkan图形API平台。 
+ | typedef struct [FG_DispatchDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-dispatch-description-vk) [FG_DispatchDescription_VK](#fg_dispatchdescription_vk)  | 此结构体描述下发帧生成命令[HMS_FG_Dispatch_VK](#hms_fg_dispatch_vk)需要的参数信息，每一帧都需要进行更新。该接口仅适配Vulkan图形API平台。 
  
  | typedef enum [FG_FeatureType](#fg_featuretype-1) [FG_FeatureType](#fg_featuretype)  | 此枚举定义超帧的特性类型，根据平台（OPENGL ES，Vulkan）、超帧方式（内插，外插）以及算法等因素划分不同类型。 
  
@@ -451,7 +451,7 @@ TEMP_LEVEL6 = 6
  
  | [ABR_ErrorCode](#abr_errorcode-1) [HMS_ABR_Deactivate](#hms_abr_deactivate)([ABR_Context](#abr_context)* context)  | 去激活ABR上下文实例，可通过[HMS_ABR_Activate](#hms_abr_activate)重新激活。 
  
- | [ABR_ErrorCode](#abr_errorcode-1) [HMS_ABR_UpdateCameraData](#hms_abr_updatecameradata)([ABR_Context](#abr_context)* context, [ABR_CameraData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_a_b_r___camera_data)* data)  | 更新每帧相机运动数据，ABR更新相机运动数据前需调用[HMS_ABR_Activate](#hms_abr_activate)接口激活ABR上下文实例，在未激活状态下调用此函数，会返回ABR_CONTEXT_NOT_ACTIVE错误码。 
+ | [ABR_ErrorCode](#abr_errorcode-1) [HMS_ABR_UpdateCameraData](#hms_abr_updatecameradata)([ABR_Context](#abr_context)* context, [ABR_CameraData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/abr-camera-data)* data)  | 更新每帧相机运动数据，ABR更新相机运动数据前需调用[HMS_ABR_Activate](#hms_abr_activate)接口激活ABR上下文实例，在未激活状态下调用此函数，会返回ABR_CONTEXT_NOT_ACTIVE错误码。 
  
  | [ABR_ErrorCode](#abr_errorcode-1) [HMS_ABR_GetScale](#hms_abr_getscale)([ABR_Context](#abr_context)* context, float* scale)  | 获取ABR Buffer分辨率因子。 
  
@@ -467,9 +467,9 @@ TEMP_LEVEL6 = 6
  
  | [FG_Context_GLES](#fg_context_gles)* [HMS_FG_CreateContext_GLES](#hms_fg_createcontext_gles)(void)  | 创建超帧上下文实例，调用成功则返回指向[FG_Context_GLES](#fg_context_gles)对象的指针，失败返回nullptr。该接口仅适配OpenGL ES图形API平台。 
  
- | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetAlgorithmMode_GLES](#hms_fg_setalgorithmmode_gles)([FG_Context_GLES](#fg_context_gles)* context, const [FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___algorithm_mode_info)* predictionModeInfo)  | 设置超帧预测算法模式和运动估计模式，必选。该接口仅适配OpenGL ES图形API平台。 
+ | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetAlgorithmMode_GLES](#hms_fg_setalgorithmmode_gles)([FG_Context_GLES](#fg_context_gles)* context, const [FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-algorithm-mode-info)* predictionModeInfo)  | 设置超帧预测算法模式和运动估计模式，必选。该接口仅适配OpenGL ES图形API平台。 
  
- | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetResolution_GLES](#hms_fg_setresolution_gles)([FG_Context_GLES](#fg_context_gles)* context, const [FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___resolution_info)* resolutionInfo)  | 设置超帧输入输出图像分辨率，必选。该接口仅适配OpenGL ES图形API平台。 
+ | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetResolution_GLES](#hms_fg_setresolution_gles)([FG_Context_GLES](#fg_context_gles)* context, const [FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-resolution-info)* resolutionInfo)  | 设置超帧输入输出图像分辨率，必选。该接口仅适配OpenGL ES图形API平台。 
  
  | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetCvvZSemantic_GLES](#hms_fg_setcvvzsemantic_gles)([FG_Context_GLES](#fg_context_gles)* context, [FG_CvvZSemantic](#fg_cvvzsemantic-1) semantic)  | 设置超帧齐次裁剪空间Z/W范围及深度测试函数，可选调用，未调用则默认模式设置为FG_CVV_Z_SEMANTIC_MINUS_ONE_TO_ONE_FORWARD_Z。该接口仅适配OpenGL ES图形API平台。 
  
@@ -483,27 +483,27 @@ TEMP_LEVEL6 = 6
  
  | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_IsActive_GLES](#hms_fg_isactive_gles)([FG_Context_GLES](#fg_context_gles)* context, bool* isActive)  | 查询超帧上下文实例是否处于激活状态。该接口仅适配OpenGL ES图形API平台。 
  
- | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_Dispatch_GLES](#hms_fg_dispatch_gles)([FG_Context_GLES](#fg_context_gles)* context, const [FG_DispatchDescription_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___dispatch_description___g_l_e_s)* desc)  | 配置帧预测所需的参数信息，生成预测帧，当前处于激活状态时有效，该接口仅适配OpenGL ES图形API平台。 
+ | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_Dispatch_GLES](#hms_fg_dispatch_gles)([FG_Context_GLES](#fg_context_gles)* context, const [FG_DispatchDescription_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-dispatch-description-gles)* desc)  | 配置帧预测所需的参数信息，生成预测帧，当前处于激活状态时有效，该接口仅适配OpenGL ES图形API平台。 
  
- | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetExtendedCameraInfo_GLES](#hms_fg_setextendedcamerainfo_gles)([FG_Context_GLES](#fg_context_gles)* context, const [FG_PerFrameExtendedCameraInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___per_frame_extended_camera_info)* info)  | 设置超帧相机扩展属性信息，当视图投影矩阵的平移分量非常大时，提供该信息以获得更加准确的超帧效果。可选调用，该接口仅适配OpenGL ES图形API平台。 
+ | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetExtendedCameraInfo_GLES](#hms_fg_setextendedcamerainfo_gles)([FG_Context_GLES](#fg_context_gles)* context, const [FG_PerFrameExtendedCameraInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-per-frame-extended-camera-info)* info)  | 设置超帧相机扩展属性信息，当视图投影矩阵的平移分量非常大时，提供该信息以获得更加准确的超帧效果。可选调用，该接口仅适配OpenGL ES图形API平台。 
  
  | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_DestroyContext_GLES](#hms_fg_destroycontext_gles)([FG_Context_GLES](#fg_context_gles)** context)  | 销毁超帧上下文实例并释放内存资源。该接口仅适配OpenGL ES图形API平台。 
  
- | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetIntegrationMode_GLES](#hms_fg_setintegrationmode_gles)([FG_Context_GLES](#fg_context_gles)* context, const [FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)* integrationInfo)  | 设置超帧预测的集成信息，当[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时，[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配OpenGL ES图形API平台。 
+ | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetIntegrationMode_GLES](#hms_fg_setintegrationmode_gles)([FG_Context_GLES](#fg_context_gles)* context, const [FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)* integrationInfo)  | 设置超帧预测的集成信息，当[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时，[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配OpenGL ES图形API平台。 
  
  | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetUiPredictionEnabled_GLES](#hms_fg_setuipredictionenabled_gles)([FG_Context_GLES](#fg_context_gles)* context, bool isEnabled)  | 选择是否启用UI预测功能，这个功能只能在系统送显模式下启用，在游戏送显模式下无效。该接口仅适配OpenGL ES图形API平台。 
  
  | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetTargetFps_GLES](#hms_fg_settargetfps_gles)([FG_Context_GLES](#fg_context_gles)* context, int targetFps)  | 设置超帧后的目标帧率，这个设置仅在系统送显模式下生效，对游戏送显模式无影响。参数targetFps的取值范围[30, 144]，旨在确保在不同平台上的性能稳定性和用户体验一致性。开发者应根据实际业务场景选择合适的帧率。该接口在游戏初次上架之后生效且仅适配OpenGL ES图形API平台。 
  
- | [FG_Context_VK](#fg_context_vk)* [HMS_FG_CreateContext_VK](#hms_fg_createcontext_vk)(const [FG_ContextDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___context_description___v_k)* contextDescription)  | 创建超帧上下文实例，调用成功则返回指向[FG_Context_VK](#fg_context_vk)对象的指针，失败返回nullptr。该接口仅适配Vulkan图形API平台。 
+ | [FG_Context_VK](#fg_context_vk)* [HMS_FG_CreateContext_VK](#hms_fg_createcontext_vk)(const [FG_ContextDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-context-description-vk)* contextDescription)  | 创建超帧上下文实例，调用成功则返回指向[FG_Context_VK](#fg_context_vk)对象的指针，失败返回nullptr。该接口仅适配Vulkan图形API平台。 
  
- | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetAlgorithmMode_VK](#hms_fg_setalgorithmmode_vk)([FG_Context_VK](#fg_context_vk)* context, const [FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___algorithm_mode_info)* predictionModeInfo)  | 设置超帧算法模式，包括预测算法模式和运动估计模式，必选。该接口仅适配Vulkan图形API平台。 
+ | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetAlgorithmMode_VK](#hms_fg_setalgorithmmode_vk)([FG_Context_VK](#fg_context_vk)* context, const [FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-algorithm-mode-info)* predictionModeInfo)  | 设置超帧算法模式，包括预测算法模式和运动估计模式，必选。该接口仅适配Vulkan图形API平台。 
  
- | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetResolution_VK](#hms_fg_setresolution_vk)([FG_Context_VK](#fg_context_vk)* context, const [FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___resolution_info)* resolutionInfo)  | 设置超帧输入输出图像分辨率，必选。该接口仅适配Vulkan图形API平台。 
+ | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetResolution_VK](#hms_fg_setresolution_vk)([FG_Context_VK](#fg_context_vk)* context, const [FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-resolution-info)* resolutionInfo)  | 设置超帧输入输出图像分辨率，必选。该接口仅适配Vulkan图形API平台。 
  
  | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetCvvZSemantic_VK](#hms_fg_setcvvzsemantic_vk)([FG_Context_VK](#fg_context_vk)* context, [FG_CvvZSemantic](#fg_cvvzsemantic-1) semantic)  | 设置超帧齐次裁剪空间Z/W范围及深度测试函数，可选调用，未调用则默认模式设置为FG_CVV_Z_SEMANTIC_ZERO_TO_ONE_FORWARD_Z。 该接口仅适配Vulkan图形API平台。 
  
- | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetImageFormat_VK](#hms_fg_setimageformat_vk)([FG_Context_VK](#fg_context_vk)* context, const [FG_ImageFormat_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___image_format___v_k)* format)  | 设置超帧输入输出图像格式，可选调用。未调用则真实帧颜色缓冲区和预测帧缓冲区图像格式默认为VK_FORMAT_R8G8B8A8_UNORM；深度模板缓冲区图像格式默认为VK_FORMAT_D24_UNORM_S8_UINT。该接口仅适配Vulkan图形API平台。 
+ | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetImageFormat_VK](#hms_fg_setimageformat_vk)([FG_Context_VK](#fg_context_vk)* context, const [FG_ImageFormat_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-image-format-vk)* format)  | 设置超帧输入输出图像格式，可选调用。未调用则真实帧颜色缓冲区和预测帧缓冲区图像格式默认为VK_FORMAT_R8G8B8A8_UNORM；深度模板缓冲区图像格式默认为VK_FORMAT_D24_UNORM_S8_UINT。该接口仅适配Vulkan图形API平台。 
  
  | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetDepthStencilYDirectionInverted_VK](#hms_fg_setdepthstencilydirectioninverted_vk)([FG_Context_VK](#fg_context_vk)* context, bool inverted)  | 设置颜色缓冲区相对深度模板缓冲区是否存在y轴翻转的标志位，可选调用，未调用则默认无翻转。如果渲染管线中颜色缓冲区相对深度模板缓冲区基于y轴翻转了180度，则设为true；如果颜色缓冲区与深度模板缓冲区绘制方向一致则设为false。该接口仅适配Vulkan图形API平台。 
  
@@ -517,11 +517,11 @@ TEMP_LEVEL6 = 6
  
  | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_IsActive_VK](#hms_fg_isactive_vk)([FG_Context_VK](#fg_context_vk)* context, bool* isActive)  | 查询超帧上下文实例是否处于激活状态。该接口仅适配Vulkan图形API平台。 
  
- | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_Dispatch_VK](#hms_fg_dispatch_vk)([FG_Context_VK](#fg_context_vk)* context, const [FG_DispatchDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___dispatch_description___v_k)* desc)  | 配置帧预测所需的参数信息，生成预测帧，当前处于激活状态时有效，该接口仅适配Vulkan图形API平台。 
+ | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_Dispatch_VK](#hms_fg_dispatch_vk)([FG_Context_VK](#fg_context_vk)* context, const [FG_DispatchDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-dispatch-description-vk)* desc)  | 配置帧预测所需的参数信息，生成预测帧，当前处于激活状态时有效，该接口仅适配Vulkan图形API平台。 
  
  | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_DestroyContext_VK](#hms_fg_destroycontext_vk)([FG_Context_VK](#fg_context_vk)** context)  | 销毁超帧上下文实例并释放内存资源，该接口仅适配Vulkan图形API平台。 
  
- | [FG_ErrorCode](#fg_errorcode) [HMS_FG_SetIntegrationMode_VK](#hms_fg_setintegrationmode_vk)([FG_Context_VK](#fg_context_vk)* context, const [FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)* integrationInfo)  | 设置超帧预测的集成信息，当[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时，[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配Vulkan图形API平台。 
+ | [FG_ErrorCode](#fg_errorcode) [HMS_FG_SetIntegrationMode_VK](#hms_fg_setintegrationmode_vk)([FG_Context_VK](#fg_context_vk)* context, const [FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)* integrationInfo)  | 设置超帧预测的集成信息，当[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时，[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配Vulkan图形API平台。 
  
  | [FG_ErrorCode](#fg_errorcode-1) [HMS_FG_SetUiPredictionEnabled_VK](#hms_fg_setuipredictionenabled_vk)([FG_Context_VK](#fg_context_vk)* context, bool isEnabled)  | 选择是否启用UI预测功能，这个功能只能在系统送显模式下启用，在游戏送显模式下无效。该接口仅适配Vulkan图形API平台。 
  
@@ -1989,7 +1989,7 @@ ABR_ErrorCode HMS_ABR_UpdateCameraData(ABR_Context* context, ABR_CameraData* dat
   
  | context  | 已创建的ABR上下文实例，即指向[ABR_Context](#abr_context)实例的指针，非空，否则返回失败。 
  
- | data  | 游戏应用每帧的相机运动数据，即指向ABR相机运动数据[ABR_CameraData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_a_b_r___camera_data)的指针，非空，否则返回失败。 
+ | data  | 游戏应用每帧的相机运动数据，即指向ABR相机运动数据[ABR_CameraData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/abr-camera-data)的指针，非空，否则返回失败。 
   
  
  
@@ -2119,7 +2119,7 @@ FG_Context_VK* HMS_FG_CreateContext_VK(const FG_ContextDescription_VK* contextDe
 
  | 名称  | 描述 
   
- | contextDescription  | 指向创建超帧上下文实例所需属性信息结构体[FG_ContextDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___context_description___v_k)对象的指针，不允许为空。 
+ | contextDescription  | 指向创建超帧上下文实例所需属性信息结构体[FG_ContextDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-context-description-vk)对象的指针，不允许为空。 
   
  
  
@@ -2323,7 +2323,7 @@ FG_ErrorCode HMS_FG_Dispatch_GLES(FG_Context_GLES* context, const FG_DispatchDes
   
  | context  | 已创建的超帧上下文实例，即指向[FG_Context_GLES](#fg_context_gles)对象的指针，不允许为空。 
  
- | desc  | 下发帧生成命令的参数结构体[FG_DispatchDescription_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___dispatch_description___g_l_e_s)的指针，不允许为空，需每帧更新。 
+ | desc  | 下发帧生成命令的参数结构体[FG_DispatchDescription_GLES](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-dispatch-description-gles)的指针，不允许为空，需每帧更新。 
   
  
  
@@ -2353,7 +2353,7 @@ FG_ErrorCode HMS_FG_SetExtendedCameraInfo_GLES(FG_Context_GLES* context, const F
   
  | context  | 已创建的超帧上下文实例，即指向[FG_Context_GLES](#fg_context_gles)对象的指针，不允许为空。 
  
- | info  | 指向相机扩展信息结构体[FG_PerFrameExtendedCameraInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___per_frame_extended_camera_info)对象的指针，不允许为空。 
+ | info  | 指向相机扩展信息结构体[FG_PerFrameExtendedCameraInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-per-frame-extended-camera-info)对象的指针，不允许为空。 
   
  
  
@@ -2383,7 +2383,7 @@ FG_ErrorCode HMS_FG_Dispatch_VK(FG_Context_VK* context, const FG_DispatchDescrip
   
  | context  | 已创建的超帧上下文实例，即指向[FG_Context_VK](#fg_context_vk)对象的指针，不允许为空。 
  
- | desc  | 下发帧生成命令的参数结构体[FG_DispatchDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___dispatch_description___v_k)的指针，不允许为空，需每帧更新。 
+ | desc  | 下发帧生成命令的参数结构体[FG_DispatchDescription_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-dispatch-description-vk)的指针，不允许为空，需每帧更新。 
   
  
  
@@ -2485,7 +2485,7 @@ FG_ErrorCode HMS_FG_SetAlgorithmMode_GLES(FG_Context_GLES* context, const FG_Alg
   
  | context  | 已创建的超帧上下文实例，即指向[FG_Context_GLES](#fg_context_gles)对象的指针，不允许为空。 
  
- | predictionModeInfo  | 指向超帧算法模式结构体[FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___algorithm_mode_info)对象的指针，不允许为空。 
+ | predictionModeInfo  | 指向超帧算法模式结构体[FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-algorithm-mode-info)对象的指针，不允许为空。 
   
  
  
@@ -2515,7 +2515,7 @@ FG_ErrorCode HMS_FG_SetAlgorithmMode_VK(FG_Context_VK* context, const FG_Algorit
   
  | context  | 已创建的超帧上下文实例，即指向[FG_Context_VK](#fg_context_vk)对象的指针，不允许为空。 
  
- | predictionModeInfo  | 指向超帧算法模式结构体[FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___algorithm_mode_info)对象的指针，不允许为空。 
+ | predictionModeInfo  | 指向超帧算法模式结构体[FG_AlgorithmModeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-algorithm-mode-info)对象的指针，不允许为空。 
   
  
  
@@ -2707,7 +2707,7 @@ FG_ErrorCode HMS_FG_SetImageFormat_VK(FG_Context_VK* context, const FG_ImageForm
   
  | context  | 已创建的超帧上下文实例，即指向[FG_Context_VK](#fg_context_vk)对象的指针，不允许为空。 
  
- | format  | 指向超帧输入输出图像格式结构体[FG_ImageFormat_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___image_format___v_k)对象的指针，不允许为空。 
+ | format  | 指向超帧输入输出图像格式结构体[FG_ImageFormat_VK](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-image-format-vk)对象的指针，不允许为空。 
   
  
  
@@ -2737,7 +2737,7 @@ FG_ErrorCode HMS_FG_SetResolution_GLES(FG_Context_GLES* context, const FG_Resolu
   
  | context  | 已创建的超帧上下文实例，即指向[FG_Context_GLES](#fg_context_gles)对象的指针，不允许为空。 
  
- | resolutionInfo  | 指向超帧输入输出图像分辨率结构体[FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___resolution_info)对象的指针，不允许为空。 
+ | resolutionInfo  | 指向超帧输入输出图像分辨率结构体[FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-resolution-info)对象的指针，不允许为空。 
   
  
  
@@ -2767,7 +2767,7 @@ FG_ErrorCode HMS_FG_SetResolution_VK(FG_Context_VK* context, const FG_Resolution
   
  | context  | 已创建的超帧上下文实例，即指向[FG_Context_VK](#fg_context_vk)对象的指针，不允许为空。 
  
- | resolutionInfo  | 指向超帧输入输出图像分辨率结构体[FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___resolution_info)对象的指针，不允许为空。 
+ | resolutionInfo  | 指向超帧输入输出图像分辨率结构体[FG_ResolutionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-resolution-info)对象的指针，不允许为空。 
   
  
  
@@ -2785,7 +2785,7 @@ FG_ErrorCode HMS_FG_SetIntegrationMode_GLES(FG_Context_GLES* context, const FG_I
  
 描述
  
-设置超帧预测的集成信息，当[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时，[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配OpenGL ES图形API平台。
+设置超帧预测的集成信息，当[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时，[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配OpenGL ES图形API平台。
  
 起始版本： 5.1.0(18)
  
@@ -2797,7 +2797,7 @@ FG_ErrorCode HMS_FG_SetIntegrationMode_GLES(FG_Context_GLES* context, const FG_I
   
  | context  | 已创建的超帧上下文实例，即指向[FG_Context_GLES](#fg_context_gles)对象的指针，不允许为空。 
  
- | integrationInfo  | 指向超帧集成信息的结构体[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)对象的指针，不允许为空。 
+ | integrationInfo  | 指向超帧集成信息的结构体[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)对象的指针，不允许为空。 
   
  
  
@@ -2815,7 +2815,7 @@ FG_ErrorCode HMS_FG_SetIntegrationMode_VK(FG_Context_VK* context, const FG_Integ
  
 描述
  
-设置超帧预测的集成信息，当[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时，[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配Vulkan图形API平台。
+设置超帧预测的集成信息，当[FG_PredictionMode](#fg_predictionmode-1)为FG_PREDICTION_MODE_INTERPOLATION时，[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配Vulkan图形API平台。
  
 起始版本： 5.1.0(18)
  
@@ -2827,7 +2827,7 @@ FG_ErrorCode HMS_FG_SetIntegrationMode_VK(FG_Context_VK* context, const FG_Integ
   
  | context  | 已创建的超帧上下文实例，即指向[FG_Context_VK](#fg_context_vk)对象的指针，不允许为空。 
  
- | integrationInfo  | 指向超帧集成信息的结构体[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_f_g___intergration_info)对象的指针，不允许为空。 
+ | integrationInfo  | 指向超帧集成信息的结构体[FG_IntegrationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fg-integration-info)对象的指针，不允许为空。 
   
  
  

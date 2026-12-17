@@ -39,7 +39,7 @@
  
 "dopt_tf_py3/demo/quant8-8/notrain/tensorflow_mnist"中存有量化后的pb模型和量化配置文件，运行demo后生成的文件如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/s4y776aARUeTAPOWaZSoxA/zh-cn_image_0000002793038350.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/fKO3CxRdSyKadG6agFj-sA/zh-cn_image_0000002805986778.png)
  
   
 []()[]()
@@ -79,7 +79,7 @@
  
 "dopt_pytorch_py3/demo/quant8-8/notrain/pytorch_mnist/"中存有PyTorch无训练量化示例文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/LkBImtzQQzuN2sW1-wj5hg/zh-cn_image_0000002792878380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/6zJkgxIdRq6yg-UwylLsuA/zh-cn_image_0000002834466461.png)
  
   
 []()[]()
@@ -104,8 +104,10 @@ python3 ./dopt_so.py \
     --model "./resnet18_matmul.onnx" \          ## 待量化的ONNX模型
     --cal_conf "./config.prototxt" \            ## 校准集配置文件
     --output  "./resnet18_matmul_quant.onnx" \  ## 量化后的ONNX文件
-    --input_shape   input:1,3,128,128 \         ## 浮点模型输入shape
-    --compress_conf  ./mnist_param              ## dopt 工具生成的量化文件
+    --input_shape input:1,3,128,128 \           ## 浮点模型输入shape
+    --input_format NCHW \                       ## 模型输入format
+    --out_nodes  "output" \                     ## 模型输出节点名称
+    --compress_conf  ./resnet18_param              ## dopt 工具生成的量化文件
 ```
  
 其中，./config.prototxt配置内容为（[配置文件使用方法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cannkit-no-training-and-quantization#onnx模型无训练量化)）：
@@ -114,10 +116,8 @@ python3 ./dopt_so.py \
 strategy: 'Quant_INT8-8'
 device: USE_CPU
 preprocess_parameter:
-{
     input_type: BINARY
     input_file_path: './input1.bin'
-}
 ```
  
   
@@ -158,7 +158,7 @@ def train_model():
             quant_flag
         )
         ## 调用完optimize_model之后，加载模型权重
-        saver = tf.Saver()
+        saver = tf.train.Saver()
         saver.restore(ckpt)
         tf.global_variables_initializer().run()
         ## train model
@@ -187,7 +187,7 @@ def calibrate_model():
             quant_flag
         )
         ## 调用完optimize_model之后，加载模型权重
-        saver = tf.Saver()
+        saver = tf.train.Saver()
         saver.restore(ckpt)
 
         calibration_mode = True
@@ -317,7 +317,7 @@ if __name__ == "__main__":
 
 分类网络Demo位于tools_dopt/dopt_tf_py3/demo/nas_ea/ea_cls_imagenet，包含5个文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/prC4fUdlRvqoFEQYk8Z8YA/zh-cn_image_0000002821838287.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Ef_MBCD4TfaZe1G4dNMlUQ/zh-cn_image_0000002806146708.png)
  
 
 - 
@@ -419,7 +419,7 @@ export PYTHONPATH=$PYTHONPATH:`pwd`/models/
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/cago8V4ZSh60Cmh5YcgyMg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Ay4x7M3SQIeAsP-CfD3lxQ/note_3.0-zh-cn.png) 
   
 每次打开终端需要重新执行一次上述命令，或添加到“~/.bashrc”文件，并执行“source ~/.bashrc”。
   
@@ -445,7 +445,7 @@ export PYTHONPATH=$PYTHONPATH:`pwd`/models/
 
 检测网络Demo位于"tools_dopt/dopt_tf_py3/demo/nas_ea/ea_det_coco"，包含6个文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BPpAk_79QyC79r_XUYmsUg/zh-cn_image_0000002821758289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ar8jzrl_RYGanG3DB0kN_A/zh-cn_image_0000002834386471.png)
  
 
 - 
@@ -594,7 +594,7 @@ export PYTHONPATH=$PYTHONPATH:`pwd`/models/
 
 分割网络Demo位于tools_dopt/dopt_tf_py3/demo/nas_ea/ea_seg_voc，包含 6个文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/v-SySI6bTHqM3JWiUVSBrw/zh-cn_image_0000002793038352.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/JEgp1dVzTK-ZhUp1Qj8opQ/zh-cn_image_0000002805986780.png)
  
 
 - 
@@ -723,7 +723,7 @@ cd ..
 export PYTHONPATH=$PYTHONPATH:`pwd`/models/
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/9rOJ1gOfRx-IB3BeYrXaCw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/hJYVvtttRa2HrGyYBuBrHg/note_3.0-zh-cn.png) 
   
 每次打开终端需要重新执行一次上述命令，或添加到"~/.bashrc"文件，并执行"source ~/.bashrc"。
   
@@ -759,7 +759,7 @@ export PYTHONPATH=$PYTHONPATH:`pwd`/models/
 
 分类网络Demo位于tools_dopt/dopt_pytorch_py3/demo/nas_ea/ea_cls_imagenet_pytorch，包含5个文件，如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/D0L37Pj6Qxe3nndBp-chPQ/zh-cn_image_0000002792878382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/NOqMarFLQg-Ad_i1T__6fA/zh-cn_image_0000002834466463.png)
  
 
 - 
@@ -813,7 +813,7 @@ user_module.py：工具的自定义接口
 
 分割网络Demo位于tools_dopt/dopt_pytorch_py3/demo/nas_ea/ea_seg_voc_pytorch，包含 6个文件，如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/QYw10flYSjqggU7GmfcGdQ/zh-cn_image_0000002821838289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/kyBPTIowRXCc7iFTEn1qYw/zh-cn_image_0000002806146710.png)
  
 
 - 

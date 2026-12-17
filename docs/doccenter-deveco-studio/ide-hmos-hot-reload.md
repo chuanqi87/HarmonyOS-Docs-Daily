@@ -10,7 +10,7 @@
  
 热重载和热重启均不支持C++文件和资源文件的修改，针对该问题，DevEco Studio提供基于热重启的增强能力——冷重载。开启冷重载开关后，并且设备版本在API 24及以上，DevEco Studio在增量调试C++代码及资源文件时，会自动切换至冷重载。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/pnjr-U_yQgeE26zvVWclwQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/kpKoc8n9Qim6qTZI22a0tA/note_3.0-zh-cn.png) 
 
 Hot Reload不支持卡片，不建议在hotReload模式下执行与卡片相关的操作。
  
@@ -541,7 +541,7 @@ Lambda函数
 - 启用冷重载：增量构建并重启应用。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/-hsCMSi0Sb2qFpuC5CH0RA/zh-cn_image_0000002820681175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ACIPvotqRIydKxf_PM9uWw/zh-cn_image_0000002798591258.png)
  
  
 []()[]()
@@ -550,22 +550,22 @@ Lambda函数
 
 - 连接真机设备或多设备预览器。
 
-- 在下拉菜单中，将运行/调试配置切换为Hot Reload的配置![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/-mSROn7nSQaFnISMsgobXw/zh-cn_image_0000002792001218.png)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/cZCi97wtS_qxJkiVVR2Z-Q/zh-cn_image_0000002820681177.png)
+- 在下拉菜单中，将运行/调试配置切换为Hot Reload的配置![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ycOSCTt8Qm2bA67t3LwHAw/zh-cn_image_0000002798591262.png)。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/cyUneRgMS0SfyD9-hJwliw/zh-cn_image_0000002798751176.png)
  
 
 - 运行/调试应用，请参考[使用本地真机运行应用/元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-run-device)或[使用多设备预览器运行应用/元服务](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-run-previewer)。
 
 - 修改代码后，可以通过如下操作，查看设备上修改后的显示效果。
 
-- 方式一：点击热重载![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/J28WcbkeSDqD4pcBA3FEBQ/zh-cn_image_0000002820721185.png)按钮：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/rpCg0XxdThKWu1s0MpFr8A/zh-cn_image_0000002791841240.png)
+- 方式一：点击热重载![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/cFtcpDejTpivT9vwju4DRw/zh-cn_image_0000002827031149.png)按钮：
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/wFiNY_kJSrOT74FlWx2eYQ/zh-cn_image_0000002827031151.png)
  
 
 - 方式二：通过快捷键方式触发热重载：需要先在菜单栏点击文件 > 设置 > 扩展 > 热重载，勾选保存时执行热重载。修改代码后通过快捷键Ctrl + S或失焦即可触发热重载。
 方式二不支持冷重载，如需使用冷重载功能，请使用方式一。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/OO5-FGFFQUmRduwABt4nEQ/zh-cn_image_0000002820721181.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/7_VxSpZpSk-o5SXrEHi4Kw/zh-cn_image_0000002798591264.png)
  
 
  

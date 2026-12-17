@@ -8,7 +8,7 @@ AccessibilityExtensionContext是AccessibilityExtensionAbility上下文环境，�
     
 辅助功能扩展上下文模块提供辅助功能扩展的相关能力，包括配置关注信息类型、查询节点信息、手势注入等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/me1u6MYNTW2Qa2i2qjdjgg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/lmLMwKcNQXmrFcKLd9gWyg/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -93,7 +93,7 @@ class EntryAbility extends AccessibilityExtensionAbility {
         
           | isHint          | boolean          | 否          | 否          | 表示元素是否为提示状态。true表示元素处于提示状态，false表示元素不处于提示状态，默认值为false。        
         
-          | isFocused          | boolean          | 否          | 否          | 表示元素是否聚焦。true表示元素处于聚焦状态，false表示元素不处于聚焦状态，默认值为false。        
+          | isFocused          | boolean          | 否          | 否          | 表示元素是否处于聚焦状态。true表示元素处于聚焦状态，false表示元素不处于聚焦状态，默认值为false。        
         
           | isPassword          | boolean          | 否          | 否          | 表示元素是否为密码。true表示元素为密码，false表示元素不为密码，默认值为false。        
         
@@ -291,7 +291,7 @@ setTargetBundleName(targetNames: Array<string>): Promise<void>
      
 设置关注应用的包名。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/GU_KJMpITna4iYI1OZ8o0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Rhg5-HrIQIChsgAsMkt4lA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -353,7 +353,7 @@ setTargetBundleName(targetNames: Array<string>, callback: AsyncCallback<void>): 
      
 设置关注应用的包名。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/PF2igjUGQGu3Inm6RkMLzQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/_F9qFCqbTKKLYBSZwKgaxw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -413,7 +413,7 @@ getFocusElement(isAccessibilityFocus?: boolean): Promise<AccessibilityElement>
      
 获取焦点元素。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/LlhvwFtmQrCFvTQerlrYPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/88UAC4PTQAeCzV-8PUQTqg/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -480,7 +480,7 @@ getFocusElement(callback: AsyncCallback<AccessibilityElement>): void
      
 获取焦点元素。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/C2VnpORgRaSP0hJbnNFfQA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/7dc8KYZpRb6HdeOPeZuAYA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -539,7 +539,7 @@ getFocusElement(isAccessibilityFocus: boolean, callback: AsyncCallback<Accessibi
      
 获取焦点元素。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/oKBvpaAETJS0ysLE7Zi25g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/eQzVtcBETKWjRtgFRR0h9Q/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -601,7 +601,7 @@ getWindowRootElement(windowId?: number): Promise<AccessibilityElement>
      
 获取指定窗口的根节点元素。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/YyaqTHLJQ--Wd5P8IO5OGA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/RlBZqouxSFave8xaGsos3Q/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -668,7 +668,7 @@ getWindowRootElement(callback: AsyncCallback<AccessibilityElement>): void
      
 获取当前活跃窗口的根节点元素。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/8dwdp72OShKbU_0dteaD3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/E5y58CXgRE-jpuKaxEv8yg/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -727,7 +727,7 @@ getWindowRootElement(windowId: number, callback: AsyncCallback<AccessibilityElem
      
 获取指定窗口的根节点元素。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/epyX3mOUToiWCe6EGZpf_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/IY3UvO1PRMeudQ-38FbdqA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -789,7 +789,7 @@ getWindows(displayId?: number): Promise<Array<AccessibilityElement>>
      
 获取指定屏幕中的所有窗口。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Q1w8IMe6QVyMdZtRMukZeQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/9gg824ZuTzOK5OnK0zptzQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -853,7 +853,7 @@ getWindows(callback: AsyncCallback<Array<AccessibilityElement>>): void
      
 获取默认主屏幕中的所有窗口。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/q1Iw6FOhS4WxHHjyrf_0Zw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/TnUsnTIxTrqD4smPnQgFYw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -909,7 +909,7 @@ getWindows(displayId: number, callback: AsyncCallback<Array<AccessibilityElement
      
 获取指定屏幕中的所有窗口。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ijFewhtpSBaalMhMcy-fjQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/8yAP0ufaTGWHC5xPr18eeQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -968,7 +968,7 @@ injectGesture(gesturePath: GesturePath): Promise<void>
      
 注入手势，适用于辅助功能应用替用户执行触摸交互的场景，如点击、滑动等操作。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/c-kzdOo-TcSiCQmOcGC48A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/_7kn0C2aQm6i0560lfwQpg/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 10开始废弃。建议使用[injectGestureSync](#injectgesturesyncdeprecated)替代，但该替代接口从API version 12开始也已废弃。
       
@@ -1038,7 +1038,7 @@ injectGesture(gesturePath: GesturePath, callback: AsyncCallback<void>): void
      
 注入手势，适用于辅助功能应用替用户执行触摸交互的场景，如点击、滑动等操作。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/2k6tmDvvRTOtXQjsghHu3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ckmYMlodRxiHz59zCrpKVA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 10开始废弃。建议使用[injectGestureSync](#injectgesturesyncdeprecated)替代，但该替代接口从API version 12开始也已废弃。
       
@@ -1101,7 +1101,7 @@ injectGestureSync(gesturePath: GesturePath): void
      
 注入手势，适用于辅助功能应用替用户执行触摸交互的场景，如点击、滑动等操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ZuT4OOJrRNOrHTU6xZRkww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/EZ8i8EJvQV2V8civxbB2Qw/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 12开始废弃。
       
@@ -1163,7 +1163,7 @@ attributeNames<T extends keyof ElementAttributeValues>() : Promise<Array<T>>
      
 获取节点元素的所有属性名称。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/iKq2qzkLSaWwTQo20F-XLg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/B9Fg0mmBTiCv8AhW0jpt_w/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1203,7 +1203,7 @@ attributeNames<T extends keyof ElementAttributeValues>(callback: AsyncCallback<A
      
 获取节点元素的所有属性名称。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ar4AWThhRrKsEWdPZBhn7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/NpAzTMnTS4Sft-Ej0USYUQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1245,7 +1245,7 @@ attributeValue<T extends keyof ElementAttributeValues>(attributeName: T): Promis
      
 根据属性名称获取属性值。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/c3gdNMjdSyabnYyY0ct9aQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Jq7XK0oqRUyQ_1Np6BCOVA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1311,7 +1311,7 @@ attributeValue<T extends keyof ElementAttributeValues>(attributeName: T, callbac
      
 根据属性名称获取属性值。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/rithrZggS2S8vOAhHUsOpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/q9HENTD9RPy8jobSw7af1A/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1371,7 +1371,7 @@ actionNames(): Promise<Array<string>>
      
 获取节点元素支持的所有操作名称。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/3i4UnsUfTZSe8DjjLd1PBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Z3j6URouQCuMiNyq7GxQjg/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1410,7 +1410,7 @@ actionNames(callback: AsyncCallback<Array<string>>): void
      
 获取节点元素支持的所有操作名称。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/MMiLBdGFR-CrNlBAvFVKLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/WTy_Wuf9Rk2Z1e0MY0bWfA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1451,7 +1451,7 @@ performAction(actionName: string, parameters?: object): Promise<void>
      
 对无障碍节点元素执行指定操作。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/uxR1YUAKQXS9jZtoi2PmKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/5UTN3p_MSUaOGYLwvaoN5g/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1561,7 +1561,7 @@ performAction(actionName: string, callback: AsyncCallback<void>): void
      
 对无障碍节点元素执行指定操作。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/78TCKD3_R-CpG5F8ZmhlnA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/sXqkhM-3QJqcWbDmgqo2ng/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1620,7 +1620,7 @@ performAction(actionName: string, parameters: object, callback: AsyncCallback<vo
      
 对无障碍节点元素执行指定操作。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/qLQow1SRR7WoSzqg_uiW9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Sh9ZqU3JSpmygsnI1X2BAQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1682,7 +1682,7 @@ findElement(type: 'content', condition: string): Promise<Array<AccessibilityElem
      
 根据节点内容查询所有节点元素。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/vxQL-MWDTriLx458pjmzPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/1_w5QF7tRgKd6l3SwipAIQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1748,7 +1748,7 @@ findElement(type: 'content', condition: string, callback: AsyncCallback<Array<Ac
      
 根据节点内容查询所有节点元素。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/U3xlKf24Tu6JyWKcaaKH_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/QS3XBgHiRY6Ur1Rjw5Fkww/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1808,7 +1808,7 @@ findElement(type: 'focusType', condition: FocusType): Promise<AccessibilityEleme
      
 根据焦点元素类型查询节点元素。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/fQ-FnY-BStarrtp9yjD80Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Fk5EUOG7SM2pbdkfjCrHCA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1874,7 +1874,7 @@ findElement(type: 'focusType', condition: FocusType, callback: AsyncCallback<Acc
      
 根据焦点元素类型查询节点元素。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/KkZCaOpiTWqsIo352nBekg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/UWMxZ0u4R4OBoiYB15AfXQ/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -1934,7 +1934,7 @@ findElement(type: 'focusDirection', condition: FocusDirection): Promise<Accessib
      
 根据下一焦点元素方向查询节点元素。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/GAteCrWsQX-Nbbtuw73QzQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/P_-BPKntR3S5J_ZYIUgwpg/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       
@@ -2000,7 +2000,7 @@ findElement(type: 'focusDirection', condition: FocusDirection, callback: AsyncCa
      
 根据下一焦点元素方向查询节点元素。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/sPD53xCXQF2BuXMuIh7ArQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/54Kz0xg-TiadFzX9dQJXBw/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃。
       

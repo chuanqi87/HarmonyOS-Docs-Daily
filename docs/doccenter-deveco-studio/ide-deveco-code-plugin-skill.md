@@ -6,7 +6,7 @@
 
 在日常工作中，我们经常需要处理重复性任务，如调整文档结构、撰写周报告等，每次都需要输入格式要求、偏好、操作流程，这种模式不仅耗时，也容易遗漏关键细节。Skill是一份标准化的操作指导教程，用于规范DevEco Code处理任务时的思考方式、执行步骤、输出格式及注意事项。开发者只需要定义一次，DevEco Code便能在后续的每次对话中自动识别并应用，实现“一次定义，长期稳定复用”。
  
-DevEco Code支持导入Global Skills和Project Skills两种。其中，Global Skills支持当前用户在本地所有项目中使用，不可跨设备同步；Project Skills仅适用于当前项目。开发者根据业务需要选择导入对应的Skills。
+DevEco Code支持导入Global Skills（全局Skills）和Project Skills（项目Skills）两种。其中，Global Skills支持当前用户在本地所有项目中使用，不可跨设备同步；Project Skills仅适用于当前项目。开发者根据业务需要选择导入对应的Skills。
  
 []()[]()
 #### Skill的结构
@@ -55,7 +55,7 @@ metadata:选填
 ```
  
 
-- SKILL.md命名固定，区分大小写，不支持修改，且SKILL.md文件大小不超过100MB。
+- SKILL.md命名固定，区分大小写，不支持修改，且SKILL.md文件大小不超过1MB。
 
 - SKILL.md中Frontmatter要求：以“---”开始，以"---"或"..." 结束。
 
@@ -70,20 +70,18 @@ metadata:选填
 #### 操作步骤
 
 
-- 点击DevEco Code界面Menu中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/WuOyBeh_Q1Segq9vUUe-BQ/zh-cn_image_0000002779407322.png)Skill卡片，或点击菜单栏File > Settings > AI > Skills（鸿蒙电脑版DevEco Code为File > Settings > Extensions > AI > Deveco Code Setting > Skills），进入配置页面。
+- 点击DevEco Code界面Menu中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/9-oWdv9HRUyWRx2_UAKtZQ/zh-cn_image_0000002821823627.png)Skill卡片，或点击菜单栏File > Settings > AI > Skills（鸿蒙电脑版DevEco Code为File > Settings > Extensions > AI > Deveco Code Setting > Skills），进入配置页面。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/VYwPEHjZTHuLvzZwJafzSg/zh-cn_image_0000002779567296.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/27X7CyJ4QPKrMbep3wiluQ/zh-cn_image_0000002792863722.png)
  
 
- 
 
 
+- 在Global Skills或Project Skills下，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/O7cLU-KBRQS7qsZ6U80bEg/zh-cn_image_0000002793023678.png)导入Skill文件夹或文件夹的压缩包（.zip格式），点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/eLWs3hN2TvO7N7v6ZfhwHg/zh-cn_image_0000002793023688.png)删除。SKILL.md的父目录为技能根目录。
 
-- 在Global Skills或Project Skills下，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/iwjZihTQQHmaqQp1-dW8XQ/zh-cn_image_0000002808886959.png)导入Skill文件夹或文件夹的压缩包（.zip格式），点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/e6rpfzJFRpeFMxdSIy6Fog/zh-cn_image_0000002808766879.png)删除。SKILL.md的父目录为技能根目录。
 
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ZvwNRrbjTeKZ84l7T1cq4Q/zh-cn_image_0000002808886961.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/_SmjCBSaS3WNcz2kHt9bgQ/zh-cn_image_0000002821823623.png)
  
 
 
@@ -91,7 +89,7 @@ metadata:选填
 - 在Global Skills和Project Skills列表中，显示已导入的技能信息，包括启用状态、技能名称、描述信息（最多显示60字符）。鸿蒙电脑版DevEco Code不支持禁用/启用功能。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/VFZ-AouARdqwkArj5y9Jvw/zh-cn_image_0000002808886957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/1OC4hoLzTYSZd5FXEQ1BCg/zh-cn_image_0000002821743623.png)
  
 
 
@@ -99,4 +97,4 @@ metadata:选填
 - 返回DevEco Code，在输入框输入"/"可以查看所有的Skills，选择对应Skill后进行问答。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/_i86Wa_nTbudpCvOHSRhbQ/zh-cn_image_0000002808766877.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Al4C_Wc-SU-alF7x6qbqTg/zh-cn_image_0000002792863720.png)

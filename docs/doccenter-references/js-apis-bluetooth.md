@@ -6,7 +6,7 @@
     
 蓝牙模块提供了基础的传统蓝牙能力以及[BLE](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#ble)的扫描、广播等功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/5IrrNp-aS4aoqFo8FAjdOw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/bd9EuziSSYa3Iv0SXukLVQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -29,7 +29,7 @@ enableBluetooth(): boolean
      
 开启蓝牙。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/O5cx6zVETPGUlrwYfxHn-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/qrclqYxATMKHH64KGH7DEg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.enableBluetooth](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagerenablebluetoothdeprecated)替代。
       
@@ -63,7 +63,7 @@ disableBluetooth(): boolean
      
 关闭蓝牙。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7tSuGUn9SpOpOPwmzhgE5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/3Q-UjlJGR-m-01dEY_zvsg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.disableBluetooth](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagerdisablebluetoothdeprecated)替代。
       
@@ -97,7 +97,7 @@ getLocalName(): string
      
 获取蓝牙本地设备名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/VmQm8XbkR7-mPCSt4nnlNQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/RWR97llfSzqBSb8yQNHtlw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.getLocalName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagergetlocalnamedeprecated)替代。
       
@@ -131,7 +131,7 @@ getState(): BluetoothState
      
 获取蓝牙开关状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/gb9_M8KAR_uVuEiAJHFgGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/lvTNUnzySzyxWdFqUBTJ9w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.getState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagergetstatedeprecated)替代。
       
@@ -165,7 +165,7 @@ getBtConnectionState(): ProfileConnectionState
      
 获取蓝牙本端的Profile连接状态，例如：任意一个支持的Profile连接状态为已连接，则此接口返回状态为已连接。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/xTJzxBDoSJaZT3UkpZ0O1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/sYyONXhmTkiP1J46rAgJWA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.getBtConnectionState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagergetbtconnectionstatedeprecated)替代。
       
@@ -199,7 +199,7 @@ setLocalName(name: string): boolean
      
 设置蓝牙本地设备名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/5pnRdGLwQTqZPfqzqhSRSg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/_AZI82ehQN-GspoDbK7z9A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.setLocalName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagersetlocalnamedeprecated)替代。
       
@@ -243,7 +243,7 @@ pairDevice(deviceId: string): boolean
      
 发起蓝牙配对。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/howG_KcdRVeCeNA-QcqQog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/5p9qvgXJQwet87ZQS2tfTQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.pairDevice](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagerpairdevicedeprecated)替代。
       
@@ -259,7 +259,7 @@ pairDevice(deviceId: string): boolean
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示配对的远端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示配对的远端设备地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -277,7 +277,7 @@ pairDevice(deviceId: string): boolean
      
 ```js
 // 实际的地址可由扫描流程获取
-let result : boolean = bluetooth.pairDevice("XX:XX:XX:XX:XX:XX");
+let result : boolean = bluetooth.pairDevice("11:22:33:44:55:66");
 ```
     
     
@@ -288,7 +288,7 @@ getProfileConnState(profileId: ProfileId): ProfileConnectionState
      
 依据ProfileId获取指定profile的连接状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7zPsjMENS1ahQctCWWfwlg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/SMaXEcQtSRmGjEloTIOGzw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.getProfileConnectionState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagergetprofileconnectionstatedeprecated)替代。
       
@@ -332,7 +332,7 @@ getRemoteDeviceName(deviceId: string): string
      
 获取对端蓝牙设备的名称。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ShyI8PgXSZ2s-6XYnWmaUQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/XTXlYvlSSAWitBnnS80_lA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.getRemoteDeviceName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagergetremotedevicenamedeprecated)替代。
       
@@ -348,7 +348,7 @@ getRemoteDeviceName(deviceId: string): string
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示远程设备的地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示远程设备的地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -365,7 +365,7 @@ getRemoteDeviceName(deviceId: string): string
 示例：
      
 ```js
-let remoteDeviceName : string = bluetooth.getRemoteDeviceName("XX:XX:XX:XX:XX:XX");
+let remoteDeviceName : string = bluetooth.getRemoteDeviceName("11:22:33:44:55:66");
 ```
     
     
@@ -376,7 +376,7 @@ getRemoteDeviceClass(deviceId: string): DeviceClass
      
 获取对端蓝牙设备的类别。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/fzpsKHZ-TKulnRMCns25UQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/FWZchf-xSPKw2CKFgZgcgQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.getRemoteDeviceClass](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagergetremotedeviceclassdeprecated)替代。
       
@@ -392,7 +392,7 @@ getRemoteDeviceClass(deviceId: string): DeviceClass
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 表示远程设备的地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 表示远程设备的地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -409,7 +409,7 @@ getRemoteDeviceClass(deviceId: string): DeviceClass
 示例：
      
 ```js
-let remoteDeviceClass : bluetooth.DeviceClass = bluetooth.getRemoteDeviceClass("XX:XX:XX:XX:XX:XX");
+let remoteDeviceClass : bluetooth.DeviceClass = bluetooth.getRemoteDeviceClass("11:22:33:44:55:66");
 ```
     
     
@@ -420,7 +420,7 @@ getPairedDevices(): Array<string>
      
 获取蓝牙配对列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/fAV7NowrT3OgpVZ1RoknhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kBQoQQ9rTiGoC5Hz81IUMA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.getPairedDevices](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagergetpaireddevicesdeprecated)替代。
       
@@ -454,7 +454,7 @@ setBluetoothScanMode(mode: ScanMode, duration: number): boolean
      
 设置蓝牙扫描模式，可以被远端设备发现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/kuMld6fHTDKsfgYt0-HHAg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/sUHOSDpMSs69kc89iu5qLw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.setBluetoothScanMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagersetbluetoothscanmodedeprecated)替代。
       
@@ -502,7 +502,7 @@ getBluetoothScanMode(): ScanMode
      
 获取蓝牙扫描模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/SSr_XnjAStKdZcMY4owGnw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/DansxQmMRpq3_g2tDq8tag/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.getBluetoothScanMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagergetbluetoothscanmodedeprecated)替代。
       
@@ -536,7 +536,7 @@ startBluetoothDiscovery(): boolean
      
 开启蓝牙扫描，可以发现远端设备。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/zBV86SSRS92IgV74DIapUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/g7PlInP3T76Z6N7YK-3nKA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.startBluetoothDiscovery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagerstartbluetoothdiscoverydeprecated)替代。
       
@@ -575,7 +575,7 @@ stopBluetoothDiscovery(): boolean
      
 关闭蓝牙扫描。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/vFAP0a5uStaPE3grLiB-bw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/GDJYyNjkScGFfohfNNsTZw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.stopBluetoothDiscovery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagerstopbluetoothdiscoverydeprecated)替代。
       
@@ -609,7 +609,7 @@ setDevicePairingConfirmation(device: string, accept: boolean): boolean
      
 设置设备配对请求确认。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/_S0cGA9XTSiNvrrrJ6MYaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/RMhdxvrxTeqROas7csJGeQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.setDevicePairingConfirmation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagersetdevicepairingconfirmationdeprecated)替代。
       
@@ -625,7 +625,7 @@ setDevicePairingConfirmation(device: string, accept: boolean): boolean
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | device          | string          | 是          | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | device          | string          | 是          | 表示远端设备地址，例如："11:22:33:44:55:66"。        
         
           | accept          | boolean          | 是          | 接受配对请求设置为true，否则设置为false。        
              
@@ -660,7 +660,7 @@ on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): void
      
 订阅蓝牙设备发现上报事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/FCvpXa61TIaWbDOEvA2QJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/OagT_TxLS6WWMwffprgNlw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.on('bluetoothDeviceFind')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanageronbluetoothdevicefinddeprecated)替代。
       
@@ -703,7 +703,7 @@ off(type: 'bluetoothDeviceFind', callback?: Callback<Array<string>>): void
      
 取消订阅蓝牙设备发现上报事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/pIlYE9VaSPCCNyKvSkglvw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/2ephl4GETMOy2_n0XNRZxQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.off('bluetoothDeviceFind')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanageroffbluetoothdevicefinddeprecated)替代。
       
@@ -747,7 +747,7 @@ on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void
      
 订阅远端蓝牙设备的配对请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/GdhS4esVRnimgd68_RDE4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/gOs0HdEYQ-aR_umRPVjiwQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.on('pinRequired')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanageronpinrequireddeprecated)替代。
       
@@ -790,7 +790,7 @@ off(type: 'pinRequired', callback?: Callback<PinRequiredParam>): void
      
 取消订阅远端蓝牙设备的配对请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/SBBIkO1jTFuvg9FHV88V6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/6h61LqNLRvadr3COjdVL-Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.off('pinRequired')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanageroffpinrequireddeprecated)替代。
       
@@ -834,7 +834,7 @@ on(type: 'bondStateChange', callback: Callback<BondStateParam>): void
      
 订阅蓝牙配对状态改变事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hP_i-gvCQxqxCfPiOVEvJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/mYQ6-fnJTbysWsF3y5EURg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.on('bondStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanageronbondstatechangedeprecated)替代。
       
@@ -877,7 +877,7 @@ off(type: 'bondStateChange', callback?: Callback<BondStateParam>): void
      
 取消订阅蓝牙配对状态改变事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/S6FcQZWpTs-DEGtpO0hL7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/w5vL3FLGTY2oWkrTWAgssg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.off('bondStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanageroffbondstatechangedeprecated)替代。
       
@@ -921,7 +921,7 @@ on(type: 'stateChange', callback: Callback<BluetoothState>): void
      
 订阅蓝牙连接状态改变事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/vyWPUI0cQZ-8Ze5C00M2AQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ZOUylQUJSKSvFRPy6yMbSA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.on('stateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanageronstatechangedeprecated)替代。
       
@@ -964,7 +964,7 @@ off(type: 'stateChange', callback?: Callback<BluetoothState>): void
      
 取消订阅蓝牙连接状态改变事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/rsAMlM3oT1mibGFx2oisiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/o-tx_m0mRGe6SoCc4HC2kg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.off('stateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanageroffstatechangedeprecated)替代。
       
@@ -1008,7 +1008,7 @@ sppListen(name: string, option: SppOption, callback: AsyncCallback<number>): voi
      
 创建一个服务端监听Socket。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Doaq--tmRU-pI-rSbVYSWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/6PS7HY4_SlyO7FhewQlO0A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.sppListen](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagerspplistendeprecated)替代。
       
@@ -1057,7 +1057,7 @@ sppAccept(serverSocket: number, callback: AsyncCallback<number>): void
      
 服务端监听socket等待客户端连接。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/aph360zeR3C3s_oJXLs3pg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/TAVRepNWT-iwsrclsdR7-A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.sppAccept](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagersppacceptdeprecated)替代。
       
@@ -1109,7 +1109,7 @@ sppConnect(device: string, option: SppOption, callback: AsyncCallback<number>): 
      
 客户端向远端设备发起spp连接。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/bYnJWbWNRTOMrslvPEiibQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/WnXd2OiIRgOE8AHXzL-JFw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.sppConnect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagersppconnectdeprecated)替代。
       
@@ -1125,7 +1125,7 @@ sppConnect(device: string, option: SppOption, callback: AsyncCallback<number>): 
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | device          | string          | 是          | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | device          | string          | 是          | 对端设备地址，例如："11:22:33:44:55:66"。        
         
           | option          | [SppOption](#sppoptiondeprecated)          | 是          | spp客户端连接配置参数。        
         
@@ -1147,7 +1147,7 @@ function clientSocket(code : BusinessError, number : number) {
   clientNumber = number;
 }
 let sppOption : bluetooth.SppOption = {uuid: '00001810-0000-1000-8000-00805F9B34FB', secure: false, type: 0};
-bluetooth.sppConnect('XX:XX:XX:XX:XX:XX', sppOption, clientSocket);
+bluetooth.sppConnect('11:22:33:44:55:66', sppOption, clientSocket);
 ```
     
     
@@ -1158,7 +1158,7 @@ sppCloseServerSocket(socket: number): void
      
 关闭服务端监听Socket，入参socket由sppListen接口返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/z6sXbkxERsOCH3Q_2zN23Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/lKgJmXyuQ2er1s82tab2mg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.sppCloseServerSocket](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagersppcloseserversocketdeprecated)替代。
       
@@ -1199,7 +1199,7 @@ sppCloseClientSocket(socket: number): void
      
 关闭客户端socket，入参socket由sppAccept或sppConnect接口获取。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/aF0VtLTtRGOHx-s5olyMoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/jLbaiPcAQfSTW3V1Goui7A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.sppCloseClientSocket](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagersppcloseclientsocketdeprecated)替代。
       
@@ -1241,7 +1241,7 @@ sppWrite(clientSocket: number, data: ArrayBuffer): boolean
      
 通过socket向远端发送数据，入参clientSocket由sppAccept或sppConnect接口获取 。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ci7mq1EdTTi8qysDF16Zmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Kbq30ECLSfWafVdYhVv4zQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.sppWrite](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagersppwritedeprecated)替代。
       
@@ -1301,7 +1301,7 @@ if (ret) {
      
 on(type: 'sppRead', clientSocket: number, callback: Callback<ArrayBuffer>): void
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/C2bO8qFES3mpM9tP1hWf2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/6tM4eNh3Tfup3vpKxRYe0g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.on('sppRead')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanageronsppreaddeprecated)替代。
       
@@ -1356,7 +1356,7 @@ off(type: 'sppRead', clientSocket: number, callback?: Callback<ArrayBuffer>): vo
      
 取消订阅spp读请求事件，入参clientSocket由sppAccept或sppConnect接口获取。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/JFjH_wLPQTCd3WbACLaeoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/w6VtZVcCRu--4dEpE5sTbw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.off('sppRead')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanageroffsppreaddeprecated)替代。
       
@@ -1406,7 +1406,7 @@ getProfile(profileId: ProfileId): A2dpSourceProfile | HandsFreeAudioGatewayProfi
      
 通过ProfileId，获取profile的对象实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/J0Kh92ffSB6fP17BCAUGWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/uWnJgCh6Su-B2QzCTDnBYg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.getProfileInstance](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothmanagergetprofileinstancedeprecated)替代。
       
@@ -1452,7 +1452,7 @@ createGattServer(): GattServer
      
 创建一个可使用的GattServer实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/OZ4feX17SniqNLovdFr5bw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/O-xp1SLaS9uEyyz3XUHp4A/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BLE.createGattServer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#creategattserverdeprecated)替代。
       
@@ -1484,7 +1484,7 @@ createGattClientDevice(deviceId: string): GattClientDevice
      
 创建一个可使用的GattClientDevice实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/SOWjPnvDTHaITSd4zkRRbg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/49t3OEAoRiSKpUWZLSn-Dw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BLE.createGattClientDevice](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#creategattclientdevicedeprecated)替代。
       
@@ -1498,7 +1498,7 @@ createGattClientDevice(deviceId: string): GattClientDevice
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 对端设备地址， 例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 对端设备地址， 例如："11:22:33:44:55:66"。        
              
      
      
@@ -1515,7 +1515,7 @@ createGattClientDevice(deviceId: string): GattClientDevice
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 ```
     
     
@@ -1526,7 +1526,7 @@ getConnectedBLEDevices(): Array<string>
      
 获取和当前设备连接的BLE设备。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/mXmPLJfLTW-3TigU7gRC1g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/wdSDOFMLS_6qdlmfgjVHNQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BLE.getConnectedBLEDevices](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#getconnectedbledevicesdeprecated)替代。
       
@@ -1560,7 +1560,7 @@ startBLEScan(filters: Array<ScanFilter>, options?: ScanOptions): void
      
 发起BLE扫描流程。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/v_Pd6O-vQhaVYVJzv-onlg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/JB4Bg38fSv63De63yR3Kow/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BLE.startBLEScan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#startblescandeprecated)替代。
       
@@ -1600,7 +1600,7 @@ let scanOptions : bluetooth.ScanOptions = {
 }
 
 let scanFilter : bluetooth.ScanFilter = {
-    deviceId:"XX:XX:XX:XX:XX:XX",
+    deviceId:"11:22:33:44:55:66",
     name:"test",
     serviceUuid:"00001888-0000-1000-8000-00805f9b34fb"
 }
@@ -1617,7 +1617,7 @@ stopBLEScan(): void
      
 停止BLE扫描流程。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/EzmdEG28RX-aONiPpLj6YA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/yHpPWPAzTea8CfWLpeW0FQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BLE.stopBLEScan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#stopblescandeprecated)替代。
       
@@ -1645,7 +1645,7 @@ on(type: 'BLEDeviceFind', callback: Callback<Array<ScanResult>>): void
      
 订阅BLE设备发现上报事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/1gV5M_boTHS1Qf60f36_PQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pgDwdSKmTOywDOz1a0_5DA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BLE.on('BLEDeviceFind')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#onbledevicefinddeprecated)替代。
       
@@ -1688,7 +1688,7 @@ off(type: 'BLEDeviceFind', callback?: Callback<Array<ScanResult>>): void
      
 取消订阅BLE设备发现上报事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/x3Dq1N6vRoe5fEZSQmG1Cw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/sOqJFJmiQZGIgk1QgJn53w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BLE.off('BLEDeviceFind')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#offbledevicefinddeprecated)替代。
       
@@ -1738,7 +1738,7 @@ getConnectionDevices(): Array<string>
      
 获取已连接设备列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/WHIOJYCVQTqxGQHbUoWl-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/qdqo_am1RY-TJ-Gcr5RXCA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BaseProfile.getConnectionDevices](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#getconnectiondevicesdeprecated)替代。
       
@@ -1773,7 +1773,7 @@ getDeviceState(device: string): ProfileConnectionState
      
 获取设备profile的连接状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/sq3L4x6MQCqKLUfo-iWfHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/0B5rP-IUQN6TGnGNeoxwFg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BaseProfile.getDeviceState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#getdevicestatedeprecated)替代。
       
@@ -1807,7 +1807,7 @@ getDeviceState(device: string): ProfileConnectionState
      
 ```js
 let a2dpSrc : bluetooth.A2dpSourceProfile = bluetooth.getProfile(bluetooth.ProfileId.PROFILE_A2DP_SOURCE) as bluetooth.A2dpSourceProfile;
-let ret : bluetooth.ProfileConnectionState = a2dpSrc.getDeviceState('XX:XX:XX:XX:XX:XX');
+let ret : bluetooth.ProfileConnectionState = a2dpSrc.getDeviceState('11:22:33:44:55:66');
 ```
     
     
@@ -1824,7 +1824,7 @@ connect(device: string): boolean
      
 发起设备的A2dp服务连接请求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/4A5tnUfgTNOv5P7Ame6vjw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/VgmiOGOoTZOF4-gNL0dDMA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.A2dpSourceProfile.connect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#connectdeprecated)替代。
       
@@ -1858,7 +1858,7 @@ connect(device: string): boolean
      
 ```js
 let a2dpSrc : bluetooth.A2dpSourceProfile = bluetooth.getProfile(bluetooth.ProfileId.PROFILE_A2DP_SOURCE) as bluetooth.A2dpSourceProfile;
-let ret : boolean = a2dpSrc.connect('XX:XX:XX:XX:XX:XX');
+let ret : boolean = a2dpSrc.connect('11:22:33:44:55:66');
 ```
     
     
@@ -1869,7 +1869,7 @@ disconnect(device: string): boolean
      
 断开设备的a2dp服务连接。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/hwgI8TCkRQiHPXDEdvZCfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/sIIKvCdISkykESMs4Z4QoA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.A2dpSourceProfile.disconnect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#disconnectdeprecated)替代。
       
@@ -1903,7 +1903,7 @@ disconnect(device: string): boolean
      
 ```js
 let a2dpSrc : bluetooth.A2dpSourceProfile = bluetooth.getProfile(bluetooth.ProfileId.PROFILE_A2DP_SOURCE) as bluetooth.A2dpSourceProfile;
-let ret : boolean = a2dpSrc.disconnect('XX:XX:XX:XX:XX:XX');
+let ret : boolean = a2dpSrc.disconnect('11:22:33:44:55:66');
 ```
     
     
@@ -1914,7 +1914,7 @@ on(type: 'connectionStateChange', callback: Callback<[StateChangeParam](#statech
      
 订阅a2dp连接状态变化事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ADTuKIt6QZOvtG4Int2eqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/yXEaM-KwS2CG9G5DW7dfpA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.A2dpSourceProfile.on('connectionStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#onconnectionstatechangedeprecated)替代。
       
@@ -1956,7 +1956,7 @@ off(type: 'connectionStateChange', callback?: Callback<[StateChangeParam](#state
      
 取消订阅a2dp连接状态变化事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/tazlf3GWQOKChJjXwSmrwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/aD5Eig6uQI6GW9RY-lUvaA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.A2dpSourceProfile.off('connectionStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#offconnectionstatechangedeprecated)替代。
       
@@ -1999,7 +1999,7 @@ getPlayingState(device: string): PlayingState
      
 获取设备的播放状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/uylTzsj-TTGc7QZ11BVkug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/LlyOVzppS3-VLUTY_UTj9g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.A2dpSourceProfile.getPlayingState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#getplayingstatedeprecated)替代。
       
@@ -2031,7 +2031,7 @@ getPlayingState(device: string): PlayingState
      
 ```js
 let a2dpSrc : bluetooth.A2dpSourceProfile = bluetooth.getProfile(bluetooth.ProfileId.PROFILE_A2DP_SOURCE) as bluetooth.A2dpSourceProfile;
-let state : bluetooth.PlayingState = a2dpSrc.getPlayingState('XX:XX:XX:XX:XX:XX');
+let state : bluetooth.PlayingState = a2dpSrc.getPlayingState('11:22:33:44:55:66');
 ```
     
     
@@ -2048,7 +2048,7 @@ connect(device: string): boolean
      
 连接设备的HFP服务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/zBKyWAQpSdmrzF1vNCCMPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/WTvKcKvPQBa_avskNNqGEA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.HandsFreeAudioGatewayProfile.connect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#connectdeprecated-1)替代。
       
@@ -2083,7 +2083,7 @@ connect(device: string): boolean
 ```js
 let hfpAg : bluetooth.HandsFreeAudioGatewayProfile= bluetooth.getProfile(bluetooth.ProfileId
     .PROFILE_HANDS_FREE_AUDIO_GATEWAY);
-let ret : boolean = hfpAg.connect('XX:XX:XX:XX:XX:XX');
+let ret : boolean = hfpAg.connect('11:22:33:44:55:66');
 ```
     
     
@@ -2094,7 +2094,7 @@ disconnect(device: string): boolean
      
 断开连接设备的HFP服务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/i6rcfbJwTACYAspxhKTOWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/edIj6KwNQeaAThOGN6_SxQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.HandsFreeAudioGatewayProfile.disconnect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#disconnectdeprecated-1)替代。
       
@@ -2129,7 +2129,7 @@ disconnect(device: string): boolean
 ```js
 let hfpAg : bluetooth.HandsFreeAudioGatewayProfile = bluetooth.getProfile(bluetooth.ProfileId
     .PROFILE_HANDS_FREE_AUDIO_GATEWAY);
-let ret : boolean = hfpAg.disconnect('XX:XX:XX:XX:XX:XX');
+let ret : boolean = hfpAg.disconnect('11:22:33:44:55:66');
 ```
     
     
@@ -2140,7 +2140,7 @@ on(type: 'connectionStateChange', callback: Callback<[StateChangeParam](#statech
      
 订阅HFP连接状态变化事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/bskuB07GTDex9sLTbocugA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/m2Ou1WTTQJSUxGDO9gS0Sg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.HandsFreeAudioGatewayProfile.on('connectionStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#onconnectionstatechangedeprecated-1)替代。
       
@@ -2183,7 +2183,7 @@ off(type: 'connectionStateChange', callback?: Callback<[StateChangeParam](#state
      
 取消订阅HFP连接状态变化事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/XBgaEITTSnCvSSz4J17f8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/YNfgK-KrTweWyIP0ZFlHyA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.HandsFreeAudioGatewayProfile.off('connectionStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#offconnectionstatechangedeprecated-1)替代。
       
@@ -2233,7 +2233,7 @@ startAdvertising(setting: AdvertiseSetting, advData: AdvertiseData, advResponse?
      
 开始发送BLE广播。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/9hxkJDV8SYGL0eZlmXenFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/qbVL9srcRzW6USnwGfEvFg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.startAdvertising](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#startadvertisingdeprecated)替代。
       
@@ -2316,7 +2316,7 @@ stopAdvertising(): void
      
 停止发送BLE广播。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/eMRsqFNuQUeQBHdKwFqVpg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/7C0nLPzsTii8_gfwwVSoEg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.stopAdvertising](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#stopadvertisingdeprecated)替代。
       
@@ -2345,7 +2345,7 @@ addService(service: GattService): boolean
      
 server端添加服务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/TtRWkFmHTG-xLAIn0cBBhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/rOxhI6whRT6dbDka-P9MsQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.addService](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#addservicedeprecated)替代。
       
@@ -2419,7 +2419,7 @@ removeService(serviceUuid: string): boolean
      
 删除已添加的服务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/PaQV4kcMQCC8J2gHj_OQqw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/8oDvrShMS2SbTMr8ceLx_w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.removeService](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#removeservicedeprecated)替代。
       
@@ -2464,7 +2464,7 @@ close(): void
      
 关闭服务端功能，注销server在协议栈的注册，调用该接口后[GattServer](#gattserver)实例将不能再使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ZUVZ2Q1pRzqCXMSip_ePfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/rklxy6-sSnGn0z4XYpbrGw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.close](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#closedeprecated)替代。
       
@@ -2489,7 +2489,7 @@ notifyCharacteristicChanged(deviceId: string, notifyCharacteristic: NotifyCharac
      
 server端特征值发生变化时，主动通知已连接的client设备。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/-O6HwSkISa-gMTTA3CeF2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/-kZK0HLWTsmr44yS7k-eCw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.notifyCharacteristicChanged](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#notifycharacteristicchangeddeprecated)替代。
       
@@ -2505,7 +2505,7 @@ server端特征值发生变化时，主动通知已连接的client设备。
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 接收通知的client端设备地址，例如“XX:XX:XX:XX:XX:XX”。        
+          | deviceId          | string          | 是          | 接收通知的client端设备地址，例如“11:22:33:44:55:66”。        
         
           | notifyCharacteristic          | [NotifyCharacteristic](#notifycharacteristicdeprecated)          | 是          | 通知的特征值数据。        
              
@@ -2539,7 +2539,7 @@ let characteristic : bluetooth.BLECharacteristic = {serviceUuid: '00001810-0000-
 let notifyCharacteristic : bluetooth.NotifyCharacteristic = {serviceUuid: '00001810-0000-1000-8000-00805F9B34FB',
   characteristicUuid: '00001821-0000-1000-8000-00805F9B34FB', characteristicValue: characteristic.characteristicValue, confirm: false};
 let server : bluetooth.GattServer = bluetooth.BLE.createGattServer();
-server.notifyCharacteristicChanged('XX:XX:XX:XX:XX:XX', notifyCharacteristic);
+server.notifyCharacteristicChanged('11:22:33:44:55:66', notifyCharacteristic);
 ```
     
     
@@ -2550,7 +2550,7 @@ sendResponse(serverResponse: ServerResponse): boolean
      
 server端回复client端的读写请求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/hULSz8LYQFWILpXtEv_MWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/pD_BZoGETtSR0svf18etvQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.sendResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#sendresponsedeprecated)替代。
       
@@ -2588,7 +2588,7 @@ let arrayBufferCCC = new ArrayBuffer(8);
 let cccValue = new Uint8Array(arrayBufferCCC);
 cccValue[0] = 1;
 let serverResponse : bluetooth.ServerResponse = {
-    "deviceId": "XX:XX:XX:XX:XX:XX",
+    "deviceId": "11:22:33:44:55:66",
     "transId": 0,
     "status": 0,
     "offset": 0,
@@ -2612,7 +2612,7 @@ on(type: 'characteristicRead', callback: Callback<CharacteristicReadReq>): void
      
 server端订阅特征值读请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-nq7zXG5Qkm4RxplgjHpfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/2Q6EoTa8TNeNVR4M3Ji-vw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.on('characteristicRead')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#oncharacteristicreaddeprecated)替代。
       
@@ -2673,7 +2673,7 @@ off(type: 'characteristicRead', callback?: Callback<CharacteristicReadReq>): voi
      
 server端取消订阅特征值读请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/zHb1ssSBSNqL5LM7SjKKKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/XKLks8RuQ-W5zqM_9sK_1g/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.off('characteristicRead')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#offcharacteristicreaddeprecated)替代。
       
@@ -2714,7 +2714,7 @@ on(type: 'characteristicWrite', callback: Callback<CharacteristicWriteReq>): voi
      
 server端订阅特征值写请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/-mHC5D-cQWupbgMzs9OrOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/K5yAxcrySvKA4r_HlJi1Bg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.on('characteristicWrite')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#oncharacteristicwritedeprecated)替代。
       
@@ -2778,7 +2778,7 @@ off(type: 'characteristicWrite', callback?: Callback<CharacteristicWriteReq>): v
      
 server端取消订阅特征值写请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ypQ8-gXnQAi4KM43EjPwVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/0iZniwm9SP6Kp8yC4mVEsA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.off('characteristicWrite')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#offcharacteristicwritedeprecated)替代。
       
@@ -2819,7 +2819,7 @@ on(type: 'descriptorRead', callback: Callback<DescriptorReadReq>): void
      
 server端订阅描述符读请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ZYxia8t5SV2HvQ_ChqpYPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/w9h8bpPaQ3-cHjGBEEixYw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.on('descriptorRead')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#ondescriptorreaddeprecated)替代。
       
@@ -2880,7 +2880,7 @@ off(type: 'descriptorRead', callback?: Callback<DescriptorReadReq>): void
      
 server端取消订阅描述符读请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/9VBaEjucT5igDTpg4GpcEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/qY7w_WkuT9y0BvwCCQpLog/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.off('descriptorRead')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#offdescriptorreaddeprecated)替代。
       
@@ -2921,7 +2921,7 @@ on(type: 'descriptorWrite', callback: Callback<DescriptorWriteReq>): void
      
 server端订阅描述符写请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/_l6GVWmURvuUBvvQVrac4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/7cbrp74CRrSd1myeEThB6Q/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.on('descriptorWrite')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#ondescriptorwritedeprecated)替代。
       
@@ -2984,7 +2984,7 @@ off(type: 'descriptorWrite', callback?: Callback<DescriptorWriteReq>): void
      
 server端取消订阅描述符写请求事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/rLjxsLiNQ2O_J0cs1WaAmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/RULTpzCwQnGg0ISGXVjUDw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.off('descriptorWrite')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#offdescriptorwritedeprecated)替代。
       
@@ -3025,7 +3025,7 @@ on(type: 'connectStateChange', callback: Callback<BLEConnectChangedState>): void
      
 server端订阅BLE连接状态变化事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Y4VaffivTg6zeqjW8hAU-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-EE2Jr4LTTCOKdZkEnw1lg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.on('connectStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#onconnectstatechangedeprecated)替代。
       
@@ -3071,7 +3071,7 @@ off(type: 'connectStateChange', callback?: Callback<BLEConnectChangedState>): vo
      
 server端取消订阅BLE连接状态变化事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/g8egf3FYQSONa002K3OUnQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/-L3ACnxCScarAtPiyE1dbQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattServer.off('connectStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#offconnectstatechangedeprecated)替代。
       
@@ -3118,7 +3118,7 @@ connect(): boolean
      
 client端发起连接远端蓝牙低功耗设备。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/xwEuTrDYTUeTdbqxmxYVOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/3tdYmgawR5a2T20KCYQ8Bw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.connect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#connectdeprecated-1)替代。
       
@@ -3141,7 +3141,7 @@ client端发起连接远端蓝牙低功耗设备。
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 let ret : boolean = device.connect();
 ```
     
@@ -3153,7 +3153,7 @@ disconnect(): boolean
      
 client端断开与远端蓝牙低功耗设备的连接。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Vgtc3e54ToGKCrNWUDmqVA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/_PUQ4KUSQgmTN_9AhoZ_Hg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.disconnect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#disconnectdeprecated-2)替代。
       
@@ -3176,7 +3176,7 @@ client端断开与远端蓝牙低功耗设备的连接。
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 let ret : boolean = device.disconnect();
 ```
     
@@ -3188,7 +3188,7 @@ close(): boolean
      
 关闭客户端功能，注销client在协议栈的注册，调用该接口后[GattClientDevice](#gattclientdevice)实例将不能再使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fC8YaCUmTveuzZFabtZM3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/p19Tir4zSnudspi_-504nw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.close](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#closedeprecated-1)替代。
       
@@ -3211,7 +3211,7 @@ close(): boolean
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 let ret : boolean = device.close();
 ```
     
@@ -3223,7 +3223,7 @@ getServices(callback: AsyncCallback<Array<GattService>>): void
      
 client端获取蓝牙低功耗设备的所有服务，即服务发现 。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/oOmRDMCLRr2Cf3wnszipWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/J_W8ZopaS0KkhczSYkylHw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.getServices](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#getservicesdeprecated)替代。
       
@@ -3263,7 +3263,7 @@ function getServices(code : BusinessError, gattServices : Array<bluetooth.GattSe
   }
 }
 
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 device.connect();
 device.getServices(getServices);
 ```
@@ -3276,7 +3276,7 @@ getServices(): Promise<Array<GattService>>
      
 client端获取蓝牙低功耗设备的所有服务，即服务发现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/qkDH39eEQpG4MctSMQ2f1g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qaY74UlBRzKpUC1WzWUTcg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.getServices](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#getservicesdeprecated-1)替代。
       
@@ -3300,7 +3300,7 @@ client端获取蓝牙低功耗设备的所有服务，即服务发现。
      
 ```js
 // Promise 模式
-let device : bluetooth.GattClientDevice= bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice= bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 device.connect();
 device.getServices().then((result : Array<bluetooth.GattService>) => {
     console.info("getServices successfully:" + JSON.stringify(result));
@@ -3315,7 +3315,7 @@ readCharacteristicValue(characteristic: BLECharacteristic, callback: AsyncCallba
      
 client端读取蓝牙低功耗设备特定服务的特征值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/oTjlT_54Q1iHSLObmSbK3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5wVR6oatSoqUCsE9wVLblA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.readCharacteristicValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#readcharacteristicvaluedeprecated)替代。
       
@@ -3353,7 +3353,7 @@ function readCcc(code : BusinessError, BLECharacteristic : bluetooth.BLECharacte
   let value = new Uint8Array(BLECharacteristic.characteristicValue);
 }
 
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 let descriptors : Array<bluetooth.BLEDescriptor> = [];
 let bufferDesc : ArrayBuffer = new ArrayBuffer(8);
 let descV : Uint8Array = new Uint8Array(bufferDesc);
@@ -3381,7 +3381,7 @@ readCharacteristicValue(characteristic: BLECharacteristic): Promise<BLECharacter
      
 client端读取蓝牙低功耗设备特定服务的特征值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/EtHZtARHSQaJBI5BgjrCHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/oEMRBPjnStG0b1BPAEGfNQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.readCharacteristicValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#readcharacteristicvaluedeprecated-1)替代。
       
@@ -3414,7 +3414,7 @@ client端读取蓝牙低功耗设备特定服务的特征值。
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 let descriptors : Array<bluetooth.BLEDescriptor> = [];
 let bufferDesc = new ArrayBuffer(8);
 let descV = new Uint8Array(bufferDesc);
@@ -3442,7 +3442,7 @@ readDescriptorValue(descriptor: BLEDescriptor, callback: AsyncCallback<BLEDescri
      
 client端读取蓝牙低功耗设备特定的特征包含的描述符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/lR8T8bhbRpmiAa5Ic6gcIQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Fof9YehcR5OtH_R4WmnnTg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.readDescriptorValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#readdescriptorvaluedeprecated)替代。
       
@@ -3480,7 +3480,7 @@ function readDesc(code : BusinessError, BLEDescriptor : bluetooth.BLEDescriptor)
   let value = new Uint8Array(BLEDescriptor.descriptorValue);
 }
 
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 let bufferDesc = new ArrayBuffer(8);
 let descV = new Uint8Array(bufferDesc);
 descV[0] = 11;
@@ -3498,7 +3498,7 @@ readDescriptorValue(descriptor: BLEDescriptor): Promise<BLEDescriptor>
      
 client端读取蓝牙低功耗设备特定的特征包含的描述符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/NRdD1CEdQpymrvXjaayNpw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/mVsX34U4Tg6vnfxHo0JIng/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.readDescriptorValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#readdescriptorvaluedeprecated-1)替代。
       
@@ -3531,7 +3531,7 @@ client端读取蓝牙低功耗设备特定的特征包含的描述符。
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 let bufferDesc = new ArrayBuffer(8);
 let descV = new Uint8Array(bufferDesc);
 descV[0] = 11;
@@ -3549,7 +3549,7 @@ writeCharacteristicValue(characteristic: BLECharacteristic): boolean
      
 client端向低功耗蓝牙设备写入特定的特征值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Y8KUui25SNqWaA51OS5UaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/eRwPBJ6vTVyWQliCAMui7g/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.writeCharacteristicValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#writecharacteristicvaluedeprecated)替代。
       
@@ -3582,7 +3582,7 @@ client端向低功耗蓝牙设备写入特定的特征值。
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 let descriptors : Array<bluetooth.BLEDescriptor> = [];
 let bufferDesc = new ArrayBuffer(8);
 let descV = new Uint8Array(bufferDesc);
@@ -3614,7 +3614,7 @@ writeDescriptorValue(descriptor: BLEDescriptor): boolean
      
 client端向低功耗蓝牙设备特定的描述符写入二进制数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/ZngzmtLLTOqGoMmAn-51Hg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/DCj854ttQm688YwIemPHNQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.writeDescriptorValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#writedescriptorvaluedeprecated)替代。
       
@@ -3647,7 +3647,7 @@ client端向低功耗蓝牙设备特定的描述符写入二进制数据。
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 let bufferDesc = new ArrayBuffer(8);
 let descV = new Uint8Array(bufferDesc);
 descV[0] = 22;
@@ -3670,7 +3670,7 @@ setBLEMtuSize(mtu: number): boolean
      
 client协商远端蓝牙低功耗设备的最大传输单元（Maximum Transmission Unit, MTU），调用[connect](#connectdeprecated)接口连接成功后才能使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/NapXRr28Q4WQWdkqw0YZIQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/CTUiyAPTSDi9K6vwLywpkA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.setBLEMtuSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#setblemtusizedeprecated)替代。
       
@@ -3703,7 +3703,7 @@ client协商远端蓝牙低功耗设备的最大传输单元（Maximum Transmiss
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 device.setBLEMtuSize(128);
 ```
     
@@ -3715,7 +3715,7 @@ setNotifyCharacteristicChanged(characteristic: BLECharacteristic, enable: boolea
      
 向服务端发送设置通知此特征值请求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/yec9U8VnRnKS06nLa2mv1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/-EGa8UX6TrqvmPjZi1Otog/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.setNotifyCharacteristicChanged](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#setnotifycharacteristicchangeddeprecated)替代。
       
@@ -3762,7 +3762,7 @@ descriptors[0] = descriptor;
 let arrayBufferC = new ArrayBuffer(8);
 let characteristic : bluetooth.BLECharacteristic = {serviceUuid: '00001810-0000-1000-8000-00805F9B34FB',
   characteristicUuid: '00001820-0000-1000-8000-00805F9B34FB', characteristicValue: arrayBufferC, descriptors:descriptors};
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 device.setNotifyCharacteristicChanged(characteristic, false);
 ```
     
@@ -3774,7 +3774,7 @@ on(type: 'BLECharacteristicChange', callback: Callback<BLECharacteristic>): void
      
 订阅蓝牙低功耗设备的特征值变化事件。需要先调用setNotifyCharacteristicChanged接口才能接收server端的通知。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-FizI3kyRzmrZYBCHmTosw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/-GclhMuHTDKiYhslcVgO7w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.on('BLECharacteristicChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#onblecharacteristicchangedeprecated)替代。
       
@@ -3808,7 +3808,7 @@ function CharacteristicChange(CharacteristicChangeReq : bluetooth.BLECharacteris
   let characteristicUuid : string = CharacteristicChangeReq.characteristicUuid;
   let value = new Uint8Array(CharacteristicChangeReq.characteristicValue);
 }
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 device.on('BLECharacteristicChange', CharacteristicChange);
 ```
     
@@ -3820,7 +3820,7 @@ off(type: 'BLECharacteristicChange', callback?: Callback<BLECharacteristic>): vo
      
 取消订阅蓝牙低功耗设备的特征值变化事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Qse6xufPQKmG3zWfeOXlVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/1lSaN4HHSiCXpXA5hmkzmw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.off('BLECharacteristicChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#offblecharacteristicchangedeprecated)替代。
       
@@ -3849,7 +3849,7 @@ off(type: 'BLECharacteristicChange', callback?: Callback<BLECharacteristic>): vo
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 device.off('BLECharacteristicChange');
 ```
     
@@ -3861,7 +3861,7 @@ on(type: 'BLEConnectionStateChange', callback: Callback<BLEConnectChangedState>)
      
 client端订阅蓝牙低功耗设备的连接状态变化事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/UE6_kgiARqy3F1bYOJyzCw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/_tBnUbPOSe2KDhKqCQ4a8A/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.on('BLEConnectionStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#onbleconnectionstatechangedeprecated)替代。
       
@@ -3894,7 +3894,7 @@ function ConnectStateChanged(state : bluetooth.BLEConnectChangedState) {
   console.info('bluetooth connect state changed');
   let connectState : bluetooth.ProfileConnectionState = state.state;
 }
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 device.on('BLEConnectionStateChange', ConnectStateChanged);
 ```
     
@@ -3906,7 +3906,7 @@ off(type: 'BLEConnectionStateChange', callback?: Callback<BLEConnectChangedState
      
 取消订阅蓝牙低功耗设备的连接状态变化事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/WAxNlf1CQamtOGItaTiM_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/iepYtOeESeyBgnijGvnHrQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.off('BLEConnectionStateChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#offbleconnectionstatechangedeprecated)替代。
       
@@ -3935,7 +3935,7 @@ off(type: 'BLEConnectionStateChange', callback?: Callback<BLEConnectChangedState
 示例：
      
 ```js
-let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('XX:XX:XX:XX:XX:XX');
+let device : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice('11:22:33:44:55:66');
 device.off('BLEConnectionStateChange');
 ```
     
@@ -3947,7 +3947,7 @@ getDeviceName(callback: AsyncCallback<string>): void
      
 client获取远端蓝牙低功耗设备名。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/xL4TSVFzSYeFTV2tWMrS-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/D3HADLYZQca10bOxHMhq_g/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.getDeviceName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#getdevicenamedeprecated)替代。
       
@@ -3976,7 +3976,7 @@ client获取远端蓝牙低功耗设备名。
 ```js
 import { BusinessError } from '@ohos.base';
 // callback
-let gattClient : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice("XX:XX:XX:XX:XX:XX");
+let gattClient : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice("11:22:33:44:55:66");
 let deviceName : void = gattClient.getDeviceName((err : BusinessError, data : string)=> {
     console.info('device name err ' + JSON.stringify(err));
     console.info('device name' + JSON.stringify(data));
@@ -3991,7 +3991,7 @@ getDeviceName(): Promise<string>
      
 client获取远端蓝牙低功耗设备名。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/kiGfB_XoSYym9iZ4KE--2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/mC4vwnYgTxy1jt86xYiVlg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.getDeviceName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#getdevicenamedeprecated-1)替代。
       
@@ -4015,7 +4015,7 @@ client获取远端蓝牙低功耗设备名。
      
 ```js
 // promise
-let gattClient : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice("XX:XX:XX:XX:XX:XX");
+let gattClient : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice("11:22:33:44:55:66");
 gattClient.getDeviceName().then((data) => {
     console.info('device name' + JSON.stringify(data));
 })
@@ -4029,7 +4029,7 @@ getRssiValue(callback: AsyncCallback<number>): void
      
 client获取远端蓝牙低功耗设备的信号强度 (Received Signal Strength Indication, RSSI)，调用[connect](#connectdeprecated)接口连接成功后才能使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/nQgejLmuRdSGxvZ6UCvrKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/k-nNwDsEQ-KevhCJAAEXsw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.getRssiValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#getrssivaluedeprecated)替代。
       
@@ -4058,7 +4058,7 @@ client获取远端蓝牙低功耗设备的信号强度 (Received Signal Strength
 ```js
 import { BusinessError } from '@ohos.base';
 // callback
-let gattClient : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice("XX:XX:XX:XX:XX:XX");
+let gattClient : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice("11:22:33:44:55:66");
 let ret : boolean = gattClient.connect();
 gattClient.getRssiValue((err : BusinessError, data : number)=> {
     console.info('rssi err ' + JSON.stringify(err));
@@ -4074,7 +4074,7 @@ getRssiValue(): Promise<number>
      
 client获取远端蓝牙低功耗设备的信号强度 (Received Signal Strength Indication, RSSI)，调用[connect](#connectdeprecated)接口连接成功后才能使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/nSVZ0WjaTkunYVgEH7zJdw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/qutqfhE1SJii0YeYg-KCag/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattClientDevice.getRssiValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#getrssivaluedeprecated-1)替代。
       
@@ -4098,7 +4098,7 @@ client获取远端蓝牙低功耗设备的信号强度 (Received Signal Strength
      
 ```js
 // promise
-let gattClient : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice("XX:XX:XX:XX:XX:XX");
+let gattClient : bluetooth.GattClientDevice = bluetooth.BLE.createGattClientDevice("11:22:33:44:55:66");
 gattClient.getRssiValue().then((data : number) => {
     console.info('rssi' + JSON.stringify(data));
 })
@@ -4110,7 +4110,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 枚举，扫描模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/u4Y6eYz-SUCZvt2RgI_REw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pTuPHONDTzuqYI5YOfTRag/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.ScanMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#scanmodedeprecated)替代。
       
@@ -4142,7 +4142,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 枚举，配对状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/baHPItMjRPaq9BLyu_5Ydw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ddh3BJTjSEKhA_oNVwTbLA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BondState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bondstatedeprecated)替代。
       
@@ -4168,7 +4168,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述spp的配置参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ff8UE3QoR7Opk-UKDPOB3g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/SzBB1wbJQWKlk6s6P3y5hQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.SppOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#sppoptiondeprecated)替代。
       
@@ -4194,7 +4194,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 枚举，Spp链路类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/HHScLLRAReqj__qM20BqAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/dWVCnvQxSyCXpGAVBfNv1w/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.SppType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#spptypedeprecated)替代。
       
@@ -4216,7 +4216,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述service的接口参数定义。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/3AtjS9ZRSRyVUmX2j1PFQQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/0kfBOGt1RFSvpLM9qYQeSA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.GattService](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#gattservicedeprecated)替代。
       
@@ -4244,7 +4244,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述characteristic的接口参数定义 。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/vwwyoVZ_QcSxt39e6QWyow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/7WtG6EF2TrCNCrQIc0oX4A/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BLECharacteristic](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#blecharacteristicdeprecated)替代。
       
@@ -4272,7 +4272,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述descriptor的接口参数定义 。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WS6yg4K8SnSZg-x5AWmo7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/H6wTVHKzRNunbcHjIjHuYg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BLEDescriptor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bledescriptordeprecated)替代。
       
@@ -4300,7 +4300,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述server端特征值变化时发送的特征通知参数定义。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/yX4cwv08Sw6IjrN1wvCEOw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/j5n1qDq8TmObPwb6u5d3ng/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.NotifyCharacteristic](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#notifycharacteristicdeprecated)替代。
       
@@ -4328,7 +4328,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述server端订阅后收到的特征值读请求事件参数结构。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/xWckvHreR2qo34VoJVPmhw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kZxSsXDkT_66R8EugHP_-w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.CharacteristicReadRequest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#characteristicreadrequestdeprecated)替代。
       
@@ -4340,7 +4340,7 @@ gattClient.getRssiValue().then((data : number) => {
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | deviceId          | string          | 否          | 否          | 表示发送特征值读请求的远端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 否          | 否          | 表示发送特征值读请求的远端设备地址，例如："11:22:33:44:55:66"。        
         
           | transId          | number          | 否          | 否          | 表示读请求的传输ID，server端回复响应时需填写相同的传输ID。        
         
@@ -4358,7 +4358,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述server端订阅后收到的特征值写请求事件参数结构。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/6X1qskXpRXSND7en6K622A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/BQwScC4XSyq4dIXUjpItDA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.CharacteristicWriteRequest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#characteristicwriterequestdeprecated)替代。
       
@@ -4370,7 +4370,7 @@ gattClient.getRssiValue().then((data : number) => {
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | deviceId          | string          | 否          | 否          | 表示发送特征值写请求的远端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 否          | 否          | 表示发送特征值写请求的远端设备地址，例如："11:22:33:44:55:66"。        
         
           | transId          | number          | 否          | 否          | 表示写请求的传输ID，server端回复响应时需填写相同的传输ID。        
         
@@ -4394,7 +4394,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述server端订阅后收到的描述符读请求事件参数结构。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qVxPPzS5TX6D9aENANx4rQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/GyYfIa7yQvaTGEckNeiDqA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.DescriptorReadRequest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#descriptorreadrequestdeprecated)替代。
       
@@ -4406,7 +4406,7 @@ gattClient.getRssiValue().then((data : number) => {
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | deviceId          | string          | 否          | 否          | 表示发送描述符读请求的远端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 否          | 否          | 表示发送描述符读请求的远端设备地址，例如："11:22:33:44:55:66"。        
         
           | transId          | number          | 否          | 否          | 表示读请求的传输ID，server端回复响应时需填写相同的传输ID。        
         
@@ -4426,7 +4426,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述server端订阅后收到的描述符写请求事件参数结构。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/K6Clg7TtQ9-_SBqAecieNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/gmfxxa_aRty9e-EUQCnP7A/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.DescriptorWriteRequest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#descriptorwriterequestdeprecated)替代。
       
@@ -4438,7 +4438,7 @@ gattClient.getRssiValue().then((data : number) => {
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | deviceId          | string          | 否          | 否          | 表示发送描述符写请求的远端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 否          | 否          | 表示发送描述符写请求的远端设备地址，例如："11:22:33:44:55:66"。        
         
           | transId          | number          | 否          | 否          | 表示写请求的传输ID，server端回复响应时需填写相同的传输ID。        
         
@@ -4464,7 +4464,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述server端回复client端读/写请求的响应参数结构。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/homZbeCUTCONk3pOcNgePQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/yT19gTX8QaSPf5uUhKU1kg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.ServerResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#serverresponsedeprecated)替代。
       
@@ -4476,7 +4476,7 @@ gattClient.getRssiValue().then((data : number) => {
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | deviceId          | string          | 否          | 否          | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 否          | 否          | 表示远端设备地址，例如："11:22:33:44:55:66"。        
         
           | transId          | number          | 否          | 否          | 表示请求的传输ID，与订阅的读/写请求事件携带的ID保持一致。        
         
@@ -4494,7 +4494,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述Gatt profile连接状态 。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/d94QvSjQSlyM73-E4e1jEw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/LPQkCCguTcWXFrEnrnK2Zg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BLEConnectChangedState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bleconnectchangedstatedeprecated)替代。
       
@@ -4506,7 +4506,7 @@ gattClient.getRssiValue().then((data : number) => {
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | deviceId          | string          | 否          | 否          | 表示远端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 否          | 否          | 表示远端设备地址，例如："11:22:33:44:55:66"。        
         
           | state          | [ProfileConnectionState](#profileconnectionstatedeprecated)          | 否          | 否          | 表示BLE连接状态的枚举。        
              
@@ -4518,7 +4518,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 枚举，蓝牙设备的profile连接状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/KcrN_iUqQuCg5QGkDoI5Iw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/58QuguycSuGMN3TAYL8pmQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.ProfileConnectionState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#profileconnectionstatedeprecated)替代。
       
@@ -4546,7 +4546,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 扫描过滤参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/3Dl_BflfSHODKvfHpzXI8g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/nul2irGkSJqrgkOJZ1RICA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.ScanFilter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#scanfilterdeprecated)替代。
       
@@ -4558,7 +4558,7 @@ gattClient.getRssiValue().then((data : number) => {
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | deviceId          | string          | 否          | 是          | 表示过滤的BLE设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 否          | 是          | 表示过滤的BLE设备地址，例如："11:22:33:44:55:66"。        
         
           | name          | string          | 否          | 是          | 表示过滤的BLE设备名。        
         
@@ -4572,7 +4572,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 扫描的配置参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/gEDouMgfTjOwNpJdUsG43A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/6XmgemY3SeGp_2kAkWb8BA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.ScanOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#scanoptionsdeprecated)替代。
       
@@ -4598,7 +4598,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 枚举，扫描模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/PQr3Q2TTRs-yyTgwAFpHIg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/flgxf5xHRHGWswGXXrsNvw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.ScanDuty](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#scandutydeprecated)替代。
       
@@ -4624,7 +4624,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 枚举，硬件过滤匹配模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/FpnEISWxQ1-jOnHdgi-I4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/FKL9av-MS5mfbAJ_h9bYGA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.MatchMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#matchmodedeprecated)替代。
       
@@ -4648,7 +4648,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 扫描结果上报数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/rvZ8bmNJTgG-pkPGtgJfGQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/1r6mswMgTzO026vn4VnUlg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.ScanResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#scanresultdeprecated)替代。
       
@@ -4660,7 +4660,7 @@ gattClient.getRssiValue().then((data : number) => {
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | deviceId          | string          | 否          | 否          | 表示扫描到的设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 否          | 否          | 表示扫描到的设备地址，例如："11:22:33:44:55:66"。        
         
           | rssi          | number          | 否          | 否          | 表示扫描到的设备的rssi值。        
         
@@ -4674,7 +4674,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 枚举，蓝牙开关状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/oJVhbEiiSGm0y0sPvO90eg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/qbtteVEvTq-mhiVxbN4HRw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BluetoothState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bluetoothstatedeprecated)替代。
       
@@ -4708,7 +4708,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述蓝牙低功耗设备发送广播的参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/T3GVn0mmQZW43kvwQ9PZCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/RU4juaFHQ2WuDee8tmSSKw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.AdvertiseSetting](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#advertisesettingdeprecated)替代。
       
@@ -4734,7 +4734,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述BLE广播数据包的内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-yjprf5rTLKccLB7P3TuHQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/g4snWrpQQXyB_ayTCpMM2w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.AdvertiseData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#advertisedatadeprecated)替代。
       
@@ -4760,7 +4760,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述BLE广播数据包的内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/v6IMM89LRua_KDWu2aHdiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/DYGPQShHRYmKnXnfUPmDaA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.ManufactureData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#manufacturedatadeprecated)替代。
       
@@ -4784,7 +4784,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述广播包中服务数据内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/yfzjXdKTQh2GW6yfxGgiyQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ij0TcSBdRo67f56PoMPwLg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[bluetoothManager.ServiceData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#servicedatadeprecated)替代。
       
@@ -4808,7 +4808,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述配对请求参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SEy6LChCSMG2wvwDRoj9Qg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/m7eV77YXQNmRUoZ1mDe28A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.PinRequiredParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#pinrequiredparamdeprecated)替代。
       
@@ -4832,7 +4832,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述配对状态参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/vmY_PiZNRRO3hnz6fioTsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/WzuCuH6MTqKr_yIBUSHNrw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.BondStateParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#bondstateparamdeprecated)替代。
       
@@ -4856,7 +4856,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述profile状态改变参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/1Uho2V2DS_mBpzmgTNthxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/EAeD1tulREq88MTINY1L6w/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.StateChangeParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#statechangeparamdeprecated)替代。
       
@@ -4880,7 +4880,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 描述蓝牙设备的类别。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/tFthWt2BQ-SyrVdVs0vAkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/x_vUS0dWTiKQniURQ5OSrw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.DeviceClass](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#deviceclassdeprecated)替代。
       
@@ -4906,7 +4906,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 枚举，蓝牙设备主要类别。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/-kwZBG8EQM60666wtH1tAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/c8HMtzv_RpifwsNq-cRL0g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.MajorClass](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#majorclassdeprecated)替代。
       
@@ -4948,7 +4948,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 枚举，主要次要蓝牙设备类别。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/bQdbE2OySGq4hAOpoHe-pQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/G_qvYtqmSAGdRVDT5v86iQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.MajorMinorClass](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#majorminorclassdeprecated)替代。
       
@@ -5140,7 +5140,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 枚举，蓝牙A2DP 播放状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/uXuL8bWZRSK33y6OSAHPjA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/8mrlJTmgS9OSmI0p4h38pQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.PlayingState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#playingstatedeprecated)替代。
       
@@ -5164,7 +5164,7 @@ gattClient.getRssiValue().then((data : number) => {
      
 蓝牙profile枚举，API9新增PROFILE_HID_HOST，PROFILE_PAN_NETWORK。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ORkDp4hYTOWwKPxBuOSEaw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/unYxTufiQS2pRJLC43TurA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃。建议使用[bluetoothManager.ProfileId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetoothmanager#profileiddeprecated)替代。
       

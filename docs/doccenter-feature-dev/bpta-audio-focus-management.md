@@ -35,7 +35,7 @@
 - [典型问题场景](#section8750452171110)：通过分析典型问题场景，有助于开发者获取解决方案，以提升开发效率。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/gj6d0FRCTwuwlnNbUPsSqA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/1Mp3DzYxQrS4_0mT9aA2Fw/note_3.0-zh-cn.png) 
 
 移动端与电脑端的音频焦点在系统默认策略上存在差异。在移动端，默认策略为新应用播放时会中断或降低先前应用的音量，以避免同时大声播放。例如，用户在听音乐时打开短视频App，音乐将自动暂停或音量显著降低，确保短视频声音清晰。而在电脑端，默认策略允许多个应用的音频同时输出，音量叠加。例如，用户可以一边听音乐，一边观看游戏直播，通过调整不同窗口的音量来实现平衡。
  
@@ -44,7 +44,7 @@
  
 不同应用可通过设置不同的音频焦点策略，以适配各种体验场景，满足用户良好的应用体验。同一应用内，则可通过调整焦点模式，适配不同体验场景，确保多音频播放的优质体验。同时本篇文章配套的sample覆盖了上述所有场景，效果如下图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/g6pkqH9NRxe8YrVU3lerRg/zh-cn_image_0000002624617405.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/rTmuL0OlRxqZCTtAcm56KQ/zh-cn_image_0000002835547849.gif)
  
 []()[]()
 #### 实现原理
@@ -71,7 +71,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/cosKil3jR--KUmH3-62Czg/zh-cn_image_0000002531200167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/V31JzRQeT1qSTIOwdG1I0A/zh-cn_image_0000002835547851.png)
  
 从上图可以看出系统音频焦点管理机制，开发者在开发音频相关功能时需要关注以下3点：
  
@@ -119,7 +119,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/et3ay2m2T0aJvXBpuBBErg/zh-cn_image_0000002499520260.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/i5yMPT9-Q6CxTrZK53BLjQ/zh-cn_image_0000002835547843.png)
  
 音频流类型设置方法
  
@@ -245,7 +245,7 @@ AudioSession的自定义焦点策略原理主要通过降低音频流优先级�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/vj0RMuX9S7WUIEi_miIvgA/zh-cn_image_0000002499360276.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/OOEZB_QiRcqoQY1MsN-L1w/zh-cn_image_0000002807108118.png)
  
 以上文的内嵌短视频播放中断后台音乐场景为例，短视频音频流类型为STREAM_USAGE_MOVIE，后台音乐音频流类型为STREAM_USAGE_MUSIC，系统默认策略为Stop模式，用户预期策略为Pause模式。
  
@@ -259,7 +259,7 @@ AudioSession的自定义焦点策略原理主要通过降低音频流优先级�
 - 系统按照内嵌短视频Pause后台音乐的策略执行中断操作。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Opcbm6EgQwyzQcrgCBSiCg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/HiO9OaxfQ2yMFRQFO_wkHg/caution_3.0-zh-cn.png) 
 
 AudioSession自定义焦点策略的原则主要为以下2点：
  
@@ -383,7 +383,7 @@ AudioSession自定义焦点策略的原则主要为以下2点：
  
 应用可根据需求选择合适的焦点模式。在创建音频流时，系统默认采用共享焦点模式（SHARE_MODE），多音频流间可以并发播放，若设置为独立模式，则音频流之前的打断策略使用系统默认焦点策略。应用可根据不同场景需求主动设置所需的焦点模式。下面以同应用内有两条音频流A和B为例，展示下在不同焦点模式下A和B的播放差异。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/CeH813A0RfukqUJhguY93w/zh-cn_image_0000002531280215.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/BK0DNr23QPmHNdn0RJMcWA/zh-cn_image_0000002806948202.png)
  
 设置焦点模式的方法：
  
@@ -838,7 +838,7 @@ setAudioInterruptCallBack() {
  
 短视频应该配置的音频流类型是STREAM_USAGE_MOVIE，根据所用的音频开发方法，正确[设置播放流类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-right-streamusage-for-playback#设置播放流类型)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/ebC30e77QoWQzRuDiuQctg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/gMoZSWYSRpitJk22LX_rqw/caution_3.0-zh-cn.png) 
 
 
 - 如果使用AVPlayer进行短视频应用开发，可以通过设置AVPlayer的属性audioRenderInfo来设置音频流类型。
@@ -1089,7 +1089,7 @@ async handleCallStateChange() {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Clvumeh-RoOL0e38K0Ek4w/zh-cn_image_0000002531200173.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GepvNz0NQxKIQmAB1YKQZg/zh-cn_image_0000002807108114.png)
  
 
 - 若AudioSession处于激活状态，应用的音频流全部停止时，不会立刻释放音频焦点，系统会保持音频焦点进入静默等待状态，直到音频会话停用或者该应用有新的音频流申请焦点。
@@ -1419,7 +1419,7 @@ async mediaPause() {
 - 当结束或者暂停播放时，需要使用停用音频会话以[释放音频焦点](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-playback-concurrency#释放音频焦点)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5HZzdWQqT4GCaGEbq88_tw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/USBUDa0XQPWsjEgCtZ8DMg/note_3.0-zh-cn.png) 
 
 当应用[使用AudioRenderer开发音频播放功能(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-audiorenderer-for-playback)或[使用AVPlayer播放视频(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-playback)，当暂停或者结束播放时，系统会自动为相应的音频流释放音频焦点。
  

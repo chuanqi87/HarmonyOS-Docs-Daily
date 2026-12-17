@@ -10,7 +10,7 @@
     
 应用事件来源于应用，是应用开发者自己定义的事件，这类事件信息支持自定义后通过[Write](#hiappeventwrite-1)打点接口进行配置设定，具体字段含义可结合开发者需求展开。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/gdHeudx-QIqCAnWHKmKLsA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/YVRvZ_AySrGQuYaXIPxZCg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -77,7 +77,7 @@ addWatcher(watcher: Watcher): AppEventPackageHolder
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/IluEAHjARpa7pNDKn2_oQQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/REwhhGLqS_qxxqAyIGiJhQ/caution_3.0-zh-cn.png)       
        
 addWatcher接口涉及I/O操作。在对性能敏感的业务场景中，开发者应根据实际需要确定该接口是在主线程还是在子线程中调用。
        
@@ -359,7 +359,7 @@ setEventConfig(name: string, config: Record<string, ParamType>): Promise<void>
 - RESOURCE_OVERLIMIT（参数配置详见[资源泄漏事件检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events#自定义规格设置)）
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/W_irivqARSq4CTjd8NTAQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/2PiHFCM7Rm6fGQl7ODsowA/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始，configEventPolicy已支持本接口所有设置，推荐使用[configEventPolicy](#hiappeventconfigeventpolicy22)。
       
@@ -538,7 +538,7 @@ appEventGroups：回调事件集合。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/nyY5hNR0Sb-9B3E5-2RiUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/_3Wzeb_oQwuccKMnP0BHwg/note_3.0-zh-cn.png)       
        
 不建议在回调函数中执行[removeWatcher](#hiappeventremovewatcher)的操作，watcher一旦被移除，则其原有的订阅回调功能也会随之失效，可能会造成某些事件发生后无订阅回调情况。
       
@@ -588,7 +588,7 @@ appEventGroups：回调事件集合。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/JaRk0mmES1C5Z7PKE36O-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/L--YZSrDSDeKo5jLn6s2YA/note_3.0-zh-cn.png)       
        
 不同类型应用上，系统事件的订阅规格不同，具体规格可参见[HiAppEvent约束与限制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-intro#约束与限制)。
       
@@ -910,7 +910,7 @@ write(info: AppEventInfo, callback: AsyncCallback<void>): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7dUdRGOVQYKDhxwYkHvD-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/mny6z6K5RdK98TCxlDBVVQ/note_3.0-zh-cn.png)       
        
 write接口涉及I/O操作，执行时间通常在毫秒级别。因此，开发者应根据实际业务需求，确定该接口是在主线程还是在子线程中调用。
        
@@ -1002,7 +1002,7 @@ write(info: AppEventInfo): Promise<void>
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/lHfn1lGERbmwJaNfWBRgeg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ylS1hu4iT_6TCXWb_m0oOw/note_3.0-zh-cn.png)       
        
 write接口涉及I/O操作，执行时间通常在毫秒级别。因此，开发者应根据实际业务需求，确定该接口是在主线程还是在子线程中调用。
        
@@ -1652,7 +1652,7 @@ false：达到设置的采样次数时停止采样。
      
 提供CPU高负载事件配置策略的定义。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/1jNE327HSfqpud-EYQ5TBQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/WdOjDo88St-gh8OfjUTSag/caution_3.0-zh-cn.png)       
        
 该接口被调用后，会将设置值持久化。后续重复调用该接口时，若不设置对应参数，则取上一次系统取用的值。
       
@@ -1771,7 +1771,7 @@ false：打印所有VMA映射信息。
                  
         
           | collectMinidump          | boolean          | 否          | 是          |           
-是否使能[minidump](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#minidump)，默认值为false。
+是否使能[minidump](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#minidump轻量化内存转储文件)，默认值为false。
           
 true：在Native Crash场景同时生成minidump。
           

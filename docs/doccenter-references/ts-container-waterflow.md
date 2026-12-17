@@ -6,7 +6,7 @@
     
 瀑布流容器，由“行”和“列”分割的单元格所组成，通过容器自身的排列规则，将不同大小的“项目”自上而下，如瀑布般紧密布局。支持多列布局、分组混合布局、懒加载、自动计算列数和边缘渐隐等功能，适用于图片画廊、商品展示、内容信息流等需要展示不同尺寸内容的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/LihIbD8aTzysysKLVRX8MA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/1FuxanVFTXOmFBtr_QPKOQ/note_3.0-zh-cn.png)      
       
 该组件从API version 9 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
       
@@ -25,7 +25,7 @@ WaterFlow组件支持展示瀑布流布局，不支持编辑模式和子元素�
      
 支持通过渲染控制类型（[if/else](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-ifelse)、[ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)、[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)和[Repeat](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-rendering-control-repeat)）动态生成子组件，更推荐使用LazyForEach或Repeat以优化性能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/9uOzKO0tShyO4KINs30oWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/JjgzqYHnRc21fvrk-3E0ng/note_3.0-zh-cn.png)       
        
 WaterFlow子组件的visibility属性设置为None时不显示，但该子组件周围的columnsGap、rowsGap、margin仍会生效。
        
@@ -147,7 +147,7 @@ WaterFlow(options?: WaterFlowOptions)
      
 瀑布流分组信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/1yTDcurBRBO9oU0uRsScsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/8Z1RjQ5sTii4nOfUKyYRew/note_3.0-zh-cn.png)       
        
 使用splice、push、update修改分组信息后需要保证所有分组子组件总数与瀑布流实际子组件总数一致，否则会出现瀑布流因为不能正常布局而无法滑动的问题。
       
@@ -507,7 +507,7 @@ FlowItem在WaterFlow中的索引。
      
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)和[滚动组件通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#属性)外，还支持以下属性：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/WBFc4TGMQx6YxnuDvdEw7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/SKfs1d--SO-YS3vI4jglSg/note_3.0-zh-cn.png)       
        
 WaterFlow组件使用通用属性[clip12+](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sharp-clipping#clip12)和通用属性[clip18+](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sharp-clipping#clip18)时默认值都为true。
        
@@ -781,7 +781,7 @@ enableScrollInteraction(value: boolean)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/s42a-goDRc-On_-ROSSCmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/3zEZY0JsTG6DgDM1U7tvug/note_3.0-zh-cn.png)       
        
 组件无法通过鼠标按下拖动操作进行滚动。
       
@@ -959,7 +959,7 @@ supportEmptyBranchInLazyLoading(supported: boolean | undefined)
      
 设置当前WaterFlow组件是否支持在LazyForEach或Repeat中使用if/else渲染控制语法生成不包含任何子组件的空分支节点。未设置时不支持空分支节点。此属性初次赋值后不支持更新，所以赋值后无法在支持空分支、不支持空分支行为之间切换。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/DJVlGINfQqGpKNzyDNBTHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/G-gVEFPdQtibtQjQeicDqA/note_3.0-zh-cn.png)       
        
 当通过[sections](#waterflowoptions对象说明)参数设置了[WaterFlowSections](#waterflowsections12)分组，或通过[layoutMode](#waterflowoptions对象说明)设置[SLIDING_WINDOW](#waterflowlayoutmode12枚举说明)布局模式时，无论supportEmptyBranchInLazyLoading设为何值或未设置，空分支后的FlowItem都会显示。
       
@@ -1093,7 +1093,7 @@ onScrollIndex(event: (first: number, last: number) => void)
      
 瀑布流显示区域上第一个子组件/最后一个组件的索引值有变化就会触发。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/5-mps5OOQ_2FieQki-nsGQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/u1eIJEdLQBSC93GD51OlUA/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1183,7 +1183,7 @@ setOnDidScroll(callback: OnScrollCallback | undefined): void
      
 设置[onDidScroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#ondidscroll12)事件的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/4syaatknSwaPIL6RE6pBug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/58tdOmfCRnyVmoEwbZhXFQ/note_3.0-zh-cn.png)       
        
 setOnWillScroll用于设置每帧滚动开始前的回调，setOnDidScroll用于设置每帧滚动完成后的回调。两者可同时使用，setOnWillScroll的回调先于setOnDidScroll触发。
       
@@ -1566,7 +1566,7 @@ struct WaterFlowDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/xjFbtGV2R6SbLAnuYn2w_Q/zh-cn_image_0000002793038850.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Xi1RVhgsQX24w-z27b-yTQ/zh-cn_image_0000002834386965.gif)
     
     
      []()[]()     
@@ -1640,7 +1640,7 @@ struct WaterFlowDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/mpmCFeP2QRq3a9uE5MgZKg/zh-cn_image_0000002792878878.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/POtKiMkEQ0eXzaCNssZkug/zh-cn_image_0000002805987276.png)
     
     
      []()[]()     
@@ -1899,7 +1899,7 @@ struct WaterFlowDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/POoXDkChQieK6ySlMkjITQ/zh-cn_image_0000002821838783.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/0F-DBh_3QD2QbHItC_76wg/zh-cn_image_0000002834466963.png)
     
     
      []()[]()     
@@ -2103,7 +2103,7 @@ struct WaterFlowDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ZjZnSwtOSiGQOt7L_Dhzjg/zh-cn_image_0000002821758783.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/1RxB_Fg2RvOvmGVomTSm-Q/zh-cn_image_0000002806147210.gif)
     
     
      []()[]()     
@@ -2178,7 +2178,7 @@ struct WaterFlowDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/zMqGrcEFQeGPz16pSBvkBA/zh-cn_image_0000002793038852.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ldAgmGfwQQ-pzducN-y0gw/zh-cn_image_0000002834386967.gif)
     
     
      []()[]()     
@@ -2253,7 +2253,7 @@ struct WaterFlowDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/k4K_0VfdR6e4uvVzH1OpsA/zh-cn_image_0000002792878880.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/jedqI7MVSrGgOq9UQ2AmUg/zh-cn_image_0000002805987278.gif)
     
     
      []()[]()     
@@ -2366,7 +2366,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/kmvydTkRQcG0cz6hQU1VOg/zh-cn_image_0000002821838785.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/oB7N4bdnTlOLzSp-1cbRXQ/zh-cn_image_0000002834466965.gif)
     
     
      []()[]()     
@@ -2459,7 +2459,7 @@ struct WaterFlowDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/2v7ILmu0SBiujX3n7EWaqQ/zh-cn_image_0000002821758785.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/s1l02-bJSSKn8HyY5FTgOw/zh-cn_image_0000002806147212.gif)
     
     
      []()[]()     
@@ -2533,15 +2533,15 @@ struct WaterFlowDemo {
      
 WaterFlow宽度属于sm及更小的断点区间时显示2列。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/dGTz2fFmR6mkyuqxo4m8nA/zh-cn_image_0000002793038854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/I_nSyT9jTzq-vTMPhtJ_Uw/zh-cn_image_0000002834386969.png)
      
 WaterFlow宽度属于md断点区间时显示3列。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ZnvdrNU0TjKDtP8Q9UVV7w/zh-cn_image_0000002792878882.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Sj8hSsMTSjOJ17FUo-NjNQ/zh-cn_image_0000002805987280.png)
      
 WaterFlow宽度属于lg及更大的断点区间时显示5列。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/rgMshz-YTwO5mBDCu_BbnQ/zh-cn_image_0000002821838787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8rW-69fqQ5q-CvOPkKEwYA/zh-cn_image_0000002834466967.png)
     
     
      []()[]()     
@@ -2648,7 +2648,7 @@ struct WaterFlowContentSizeDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/vKyTNLFVQTGWrHantIQjSA/zh-cn_image_0000002821758787.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Bbdrli8mT0qLJsNFYwk7Ug/zh-cn_image_0000002806147214.gif)
     
     
      []()[]()     

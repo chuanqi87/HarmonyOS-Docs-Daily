@@ -6,7 +6,7 @@
     
 矩形网格对象。该对象用于将图像按照矩形网格进行划分，支持固定指定网格区域、缩放其余网格实现局部拉伸、自定义网格绘制类型、网格颜色填充以及指定绘制边界矩形等能力。创建Lattice对象后，需配合[Canvas.drawImageLattice](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#drawimagelattice18)方法使用以实现图像的局部拉伸绘制。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/bb9gS0AhSk6lnS8qb9EX-A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/azMlpfT9QGmv16aHS4AUFg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -104,7 +104,7 @@ class DrawingRenderNode extends RenderNode {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/8t9_-2a8TcKIkoKs4SkOTw/zh-cn_image_0000002821759801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/MWRtbFkKRyec8Y-B0nSh9g/zh-cn_image_0000002805988550.png)
     
     
      []()[]()     

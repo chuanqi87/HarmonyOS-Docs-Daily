@@ -9,7 +9,7 @@
 
 云调试为华为第三方应用提供在线真机调试解决方案，每天以账号为维度针对部分机型提供360分钟的优惠时长，适用于“优惠机型”的远程测试和应用调试，帮助您及时发现问题并解决问题，从而提升应用质量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/TacRVQxiQqCGtq0td__hDA/zh-cn_image_0000002764136368.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/xqP6hfJjTs-_Py_jklA-Yg/zh-cn_image_0000002789635702.png)
  
 超出优惠时长上限后，您可以订购付费套餐或升级到按量付费档，详见[计费说明](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/agc-help-clouddebug-price-0000002255019568)。
  
@@ -18,6 +18,12 @@
 #### 一个账号可以同时使用多部手机吗？
 
 单机调试场景下，每次调试仅支持申请1部手机，同一账号最多可同时占用2部手机
+ 
+ 
+[]()[]()
+#### 本地未主动连接VPN，为什么在云调试界面申请设备时仍然弹窗提示“连接设备失败，请检查本地网络或代理设置后重试”？
+
+该提示通常不是由于您主动开启VPN引起的，而是因为当前网络环境中设置了代理。建议您先切换至热点进行调试；若使用热点可成功申请设备，再检查并调整本地网络的代理设置，然后重试。
  
  
 []()[]()
@@ -71,7 +77,7 @@
 []()[]()
 #### 使用云调试时如何查看手机的基本信息？
 
-为了方便用户查看正在使用的手机信息，云调试在单机调试界面提供了手机信息查看功能。您只需将鼠标悬停在设备图框顶部的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/OkPujMAYT9--uMXa4jJEzw/zh-cn_image_0000002764136372.png)按钮上，即可查看手机相关信息。
+为了方便用户查看正在使用的手机信息，云调试在单机调试界面提供了手机信息查看功能。您只需将鼠标悬停在设备图框顶部的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/B3Z0G0vuSdiCASMwFyUf9g/zh-cn_image_0000002789795622.png)按钮上，即可查看手机相关信息。
  
  
 []()[]()
@@ -105,10 +111,16 @@ HarmonyOS 5及以上系统的设备展示为“HiLog”页签，详情请参见[
  
  
 []()[]()
+#### 调试结束后，云调试远程真机是否会自动卸载应用并清理调试数据？
+
+当您释放设备后，云调试会自动清理该设备上您安装的应用。在远程真机系统上运行的所有应用均部署在受保护的沙箱中，沙箱机制限定只有目标应用自身才能访问应用内的数据，同时限定应用可访问的数据范围，您无需担心应用被其他开发者看到或使用。
+ 
+ 
+[]()[]()
 #### 云调试怎么开具发票？开具发票周期是多久？
 
 点击云调试服务页面右上角的“订单查看”。然后在左侧菜单栏中选择“财务结算 > 费用 > 发票管理”，进入发票管理页面对已购订单申请开票即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/JA5-ioW9SfeoaeXM_A1W-Q/zh-cn_image_0000002793455213.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Ux8QR-PkS_i2cjwulkhMzA/zh-cn_image_0000002789795628.png)
  
 开具发票周期为华为财务工作人员收到发票申请或您确认结算金额后的30个自然日内。

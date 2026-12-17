@@ -1,9 +1,9 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-redundancy-refresh-guide)
 
 []()[]()  
-# 组件冗余刷新解决方案 
+# 组件冗余刷新解决方案
  
-
+ 
 []()[]()
 #### 简介
 
@@ -11,13 +11,13 @@
  
 下面通过一个点击按钮更改状态变量引起组件刷新的场景示例，结合hidumper工具，介绍状态变量使用范围不当，导致UI冗余刷新的问题定位。
  
- 
+  
 []()[]()
 #### 示例代码
 
 在以下代码中，创建了自定义组件ComponentA、SpecialImage，每个组件都拥有一些状态变量和UI组件。组件ComponentA中存在Move和Scale两个按钮，在按钮的点击回调中改变状态变量的值刷新相应的组件。
  
-```typescript
+```TypeScript
 // constant declaration
 const animationDuration: number = 500; // Move animation duration
 const opacityChangeValue: number = 0.1; // The value of each change in opacity
@@ -153,22 +153,26 @@ struct DFXStateBeforeOptimization {
 运行上述示例并分别点击按钮，可以看到点击Move按钮和Scale按钮时组件SpecialImage都出现了刷新，运行效果图如下。
  
 图1 修改代码前点击Scale按钮和Move按钮时运行动图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-_TjYhpRRrKe7e8K-H8N2Q/zh-cn_image_0000002229451917.gif)
  
-
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/tebbYmTxTs2PTP34H2lP3A/zh-cn_image_0000002807502510.gif)
  
 点击Move按钮的时候SpecialImage组件却发生了旋转动画，这就造成了冗余刷新。
  
- 
+  
 []()[]()
 #### 问题定位
 
 下面通过这个示例代码结合hidumper工具来介绍冗余刷新的问题定位。
  
-1. 首先在设备上打开应用，进入ComponentA组件所在的页面。
- 
-2. 使用以下命令获取示例应用的窗口Id。当前运行的示例应用包名为performancelibrary，可以在输出结果中找到对应窗口名performancelibrary0的WinId，即为应用的窗口Id。或者当应用正处于前台运行时，Focus window的值就是应用的窗口Id。此处示例应用的窗口Id为11，后面的流程中使用的命令都需要指定窗口Id。
+
+- 
+首先在设备上打开应用，进入ComponentA组件所在的页面。
+  
+
+- 
+使用以下命令获取示例应用的窗口Id。当前运行的示例应用包名为performancelibrary，可以在输出结果中找到对应窗口名performancelibrary0的WinId，即为应用的窗口Id。或者当应用正处于前台运行时，Focus window的值就是应用的窗口Id。此处示例应用的窗口Id为11，后面的流程中使用的命令都需要指定窗口Id。
+  
+
  
 ```screen
 hdc shell "hidumper -s WindowManagerService -a '-a'"
@@ -176,9 +180,11 @@ hdc shell "hidumper -s WindowManagerService -a '-a'"
  
 图2 命令行获取应用窗口Id运行界面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/oWnhuFMITKSOqmlAo9ZF6A/zh-cn_image_0000002194011628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/eeXkoo-gTzyE-pd_y3y3aA/zh-cn_image_0000002807782502.png)
  
-3. 基于上一步获取的窗口Id 11，使用-viewHierarchy命令携带-r 参数递归打印应用的自定义组件树。
+
+- 基于上一步获取的窗口Id 11，使用-viewHierarchy命令携带-r 参数递归打印应用的自定义组件树。
+
  
 ```screen
 hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -viewHierarchy -r'"
@@ -198,7 +204,9 @@ hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -viewHierarchy -r'
  
 从结果中找到目标组件ComponentA，后面括号中的内容即为组件ComponentA的节点Id 6。
  
-4. 使用命令-stateVariables携带参数-viewId（参数的值为ComponentA的节点Id）获取自定义组件ComponentA中的状态变量信息。
+
+- 使用命令-stateVariables携带参数-viewId（参数的值为ComponentA的节点Id）获取自定义组件ComponentA中的状态变量信息。
+
  
 ```screen
 hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -stateVariables -viewId=6'"
@@ -222,7 +230,9 @@ hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -stateVariables -v
  
 结果显示ComponentA拥有@Link类型的状态变量uiStyle。每条状态变量的详细信息都包含状态变量的所属组件、同步对象和关联组件。
  
-5. 以状态变量uiStyle为例。
+
+- 以状态变量uiStyle为例。
+
  
 ① Sync peers表示uiStyle在自定义组件SpecialImage中存在@Link类型的状态变量specialImageUiStyle订阅数据变化。
  
@@ -234,7 +244,7 @@ hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -stateVariables -v
  
 由于提取后存在Class的嵌套，因此需要使用@Observed/@ObjectLink装饰器装饰相应的Class和状态变量。修改后的部分代码如下：
  
-```typescript
+```TypeScript
 // constant declaration
 const animationDuration: number = 500; // Move animation duration
 const opacityChangeValue: number = 0.1; // The value of each change in opacity
@@ -389,8 +399,8 @@ struct DFXStateAfterOptimization {
 修改后的示例运行效果图如下，只有点击Scale按钮时SpecialImage产生刷新现象，点击Move按钮时SpecialImage不会刷新。
  
 图3 修改代码后点击Scale按钮和Move按钮时运行动图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/RX64KAU2Qo-WCS4XMlH43g/zh-cn_image_0000002193852044.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/z8cbElXsTsm6mCOoaaW83Q/zh-cn_image_0000002835662503.gif)
  
 可以使用上文步骤再次获取ComponentA组件的状态变量信息如下，可以看到ComponentA中状态变量scaleStyle影响组件SpecialImage[8]和Image[18]，状态变量translateStyle影响组件Column[9]，translateStyle的变化不会再导致SpecialImage的刷新。
  

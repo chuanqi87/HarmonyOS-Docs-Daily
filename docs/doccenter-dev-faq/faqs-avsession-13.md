@@ -164,4 +164,4 @@ let aVRecorderConfig: media.AVRecorderConfig = {
 - 方案四
 ArkTS提供了AVTranscoder接口用于视频转码。视频的码率和分辨率是影响视频画质和文件大小的关键因素，通过AVTranscoder进行视频转码，可以实现节省视频存储空间和提高视频文件的设备兼容性。
  
-AVTranscoder使用方式及常见问题请参考文档：[视频转码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcodering)。
+AVTranscoder使用方式及常见问题请参考文档：[视频转码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcoding)。

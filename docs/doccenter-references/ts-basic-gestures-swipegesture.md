@@ -6,7 +6,7 @@
 
 用于触发快滑手势，适用于快速翻页、轮播图切换、列表项快速切换等需要识别快速滑动操作的场景，滑动速度需大于速度阈值，默认最小速度为100vp/s。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/1YIkDicISz6DhR9sP761zQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/TXrUk9D2RxWfvwoCS7Oetw/note_3.0-zh-cn.png) 
  
  从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -113,7 +113,7 @@ SwipeGesture(options?: SwipeGestureHandlerOptions)
 []()[]()
 #### 事件
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/XiIoh73pTyCSTlBtwmy9TQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/VTwLUxv8RjqglJnaTMHhuQ/note_3.0-zh-cn.png) 
  
  在[GestureEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-gesture-common#gestureevent对象说明)的fingerList元素中，手指索引编号与位置相对应，即fingerList[index]的id为index。对于先按下但未参与当前手势触发的手指，fingerList中对应的位置为undefined。建议开发者优先使用fingerInfos。
   
@@ -181,4 +181,4 @@ struct SwipeGestureExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/1lccfnOlR1ezmRuxjX84QA/zh-cn_image_0000002792878808.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/PWJx752EQhiyPZjqYkkZ8w/zh-cn_image_0000002805987206.png)

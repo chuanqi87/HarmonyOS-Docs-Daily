@@ -88,8 +88,6 @@ message(STATUS "Include directories: ${CMAKE_INCLUDE_PATH}")
  
 
 - 如果报错接口是系统API，查询该接口在当前版本是否可用。例如OH_AudioWorkgroup_AddCurrentThread从API 20开始支持。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/YV-IgeUZSoi-GJSACTLxWg/zh-cn_image_0000002772287400.png)
- 
-结论：
+[]()[]()结论：
  
 通过上述步骤，可以定位和解决 unknown type name 问题。在使用 CMake、Ninja 和 LLVM 编译 C++ 项目时，确保所有头文件正确包含并设置正确的头文件路径。

@@ -85,41 +85,41 @@ struct Index {
 
 - 
 设置/查询设备“设置”中应用管理页面内关怀模式状态。
-  
+    
 ```typescript
- @Entry
- @Component
- struct Index {
-   @State state: boolean = false;
+@Entry
+@Component
+struct Index {
+  @State state: boolean = false;
 
-   async aboutToAppear(): Promise<void> {
-     console.info('aboutToAppear');
-     // 组件初始化时，获取长辈模式开关状态
-     this.state = await accessibility.getSeniorModeStateForSelf();
-   }
+  async aboutToAppear(): Promise<void> {
+    console.info('aboutToAppear');
+    // 组件初始化时，获取长辈模式开关状态
+    this.state = await accessibility.getSeniorModeStateForSelf();
+  }
 
-   aboutToDisappear(): void {
-     console.info('aboutToDisappear');
-   }
+  aboutToDisappear(): void {
+    console.info('aboutToDisappear');
+  }
 
-   build() {
-     Column() {
-       Row() {
-       Text(`${'senior mode: '} ${this.state ? 'open' : 'closed'}`)
-         .fontSize(18)
-       Toggle({ type: ToggleType.Switch, isOn: this.state })
-         .onChange(async (isOn: boolean) => {
-           console.info(`Toggle state changed to: ${isOn}`);
-           if (isOn !== this.state) {
-             this.state = isOn;
-             // 设置长辈模式状态
-             await accessibility.setSeniorModeStateForSelf(isOn);
-           }
-         })
+  build() {
+    Column() {
+      Row() {
+        Text(`${'senior mode: '} ${this.state ? 'open' : 'closed'}`)
+          .fontSize(18)
+        Toggle({ type: ToggleType.Switch, isOn: this.state })
+          .onChange(async (isOn: boolean) => {
+            console.info(`Toggle state changed to: ${isOn}`);
+            if (isOn !== this.state) {
+              this.state = isOn;
+              // 设置长辈模式状态
+              await accessibility.setSeniorModeStateForSelf(isOn);
+            }
+          })
       }
-     }
-     .height('100%')
-     .width('100%')
-   }
- }
+    }
+    .height('100%')
+    .width('100%')
+  }
+}
 ```

@@ -3,66 +3,75 @@
 []()[]()  
 # 并行化性能优化
  
-
+ 
 []()[]()
 #### 概述
 
- 
 目前，多数应用存在性能优化的诉求，而并行化改造是一项有效的性能优化措施。并行化改造通过合理设计和重构，使原本在主线程中串行执行的任务能够并行执行，从而提升应用性能和处理效率。多个头部应用均已进行针对性的并行化改造，显著提升了性能。
  
-目前并行化改造的主要实现方案有两种：一是使用[TaskPool](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool)或[Worker](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-worker)创建子线程，将耗时逻辑迁移至子线程执行；二是使用[Sendable](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable)加速数据传递，避免跨线程间的数据拷贝耗时。
+目前并行化改造的主要实现方案有两种：一是使用[@ohos.taskpool (启动任务池)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-taskpool)或[@ohos.worker (启动一个Worker)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-worker)创建子线程，将耗时逻辑迁移至子线程执行；二是使用[Sendable对象简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable)加速数据传递，避免跨线程间的数据拷贝耗时。
  
 本文将通过实际场景介绍并行化改造的过程和思路，为开发者提供性能优化方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/_i42CYQQQLGEhMlYUtf-gA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/JOt7Lo_9Rkm641dCjhOILg/note_3.0-zh-cn.png) 
+ 
 相关使用说明与注意事项：
+  
+
+- 
+[TaskPool注意事项](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/taskpool-introduction#taskpool注意事项)
+  
+
+- 
+[Worker简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-introduction)
+  
+
+- 
+[线程间通信对象概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/serializable-overview)
+  
+
+- 
+[Sendable类必须继承自Sendable类](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/sendable-constraints#sendable类必须继承自sendable类)
+  
+
+- 
+[Sendable支持的数据类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable#sendable支持的数据类型)
+  
+
+  
+
  
-
-- [TaskPool注意事项](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/taskpool-introduction#taskpool注意事项)
-
-- [Worker简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-introduction)
-
-- [线程间通信对象概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/serializable-overview)
-
-- [Sendable类必须继承自Sendable类](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/sendable-constraints#sendable类必须继承自sendable类)
-
-- [Sendable支持的数据类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable#sendable支持的数据类型)
-
- 
-
- 
+  
 []()[]()
 #### 数据解析与传递并行化
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 某应用首页的业务逻辑如下图所示：首先从网络端获取数据，解析数据，生成数据类，随后与业务对象结合以渲染页面。上述业务逻辑均在主线程执行（耗时100ms+），由于主线程阻塞时间较长，导致出现丢帧现象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/jv568kvZSv6VQCp4_FkR_g/zh-cn_image_0000002547101027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/PxfPnVBVRjamcgP3vTRtwA/zh-cn_image_0000002835662471.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 逻辑迁移到子线程的改造：上述业务逻辑中，网络库下载JSON字符串、解析及生成Model数据类这三个阶段均涉及数据操作，且无需在主线程中执行，因此可将上述业务逻辑迁移到子线程中。优化后整体流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ve8ljBnST3SPETzG6EnCgA/zh-cn_image_0000002515421200.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/VZnh6YGsQvSbYVJamKKb9g/zh-cn_image_0000002835942473.png)
  
 数据进行线程间共享改造：业务逻辑迁移到子线程后，为避免跨线程通信导致的数据拷贝消耗，可基于Sendable思想，将通信数据改造成多线程间共享对象。由于UI逻辑无法在子线程中执行，实际操作中需将数据结构解耦，分离数据与UI。将数据抽取为Sendable类，剥离UI相关部分，从而在子线程中完成数据的请求、解析和生成。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
- 
 如下图所示，在原实际场景中，业务逻辑存在三个主要类结构，并且相互持有。组件LightArtUIComponent可获取上下文说明document，并调用其中的方法。LightArtViewModel使用了装饰器@Observed，该UI装饰器无法在子线程中执行，导致并行化难以实现。
  
 应用业务逻辑为：首先生成LightArtDocument对象。该对象作为组件树的上下文，包含树结构和方法等信息。接着，通过LightArtDocument记录的节点和方法，递归生成树，即对LightArtUIComponent填充数据，形成数据模型。最后递归生成LightArtViewModel。因此，数据结构中存在互相持有及数据与UI耦合的情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/k-I1OpaaRLyIta3Rf5VqTQ/zh-cn_image_0000002515581110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/PU5wQbNdSPSCkQKxA6k7dA/zh-cn_image_0000002807502480.png)
  
 针对上述三大主要结构的整改，主要是将数据生成部分迁移至子线程，在子线程中完成数据下载与解析，并封装成Sendable数据，返回主线程后将数据组装到UI中进行渲染。
  
@@ -127,81 +136,99 @@ export class LightArtDataComponentType implements ISerializableType<LightArtData
     let ans = new LightArtDataComponent();
     ans.mergeFrom(jsonObj);
     return ans;
-  }  
+  }
   public static instance: LightArtDataComponentType = new LightArtDataComponentType();
 }
 ```
  
+  
 []()[]()
 #### [h2]实现效果
 
- 
 优化前，数据下载至解析生成Model数据类的耗时有130ms+。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/WbZj6XoMTsmVDZmRmJpGRQ/zh-cn_image_0000002547181033.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/y6QbXvfBR22X24KDifYonA/zh-cn_image_0000002807782472.png)
  
 优化后，数据下载至解析生成Model数据类的操作已全部移至子线程执行，主线程耗时下降至40ms，共优化90ms+。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/4DuRJP4eTpqOC5pV3-YT6Q/zh-cn_image_0000002547101029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/7OI_3gxlSuu1zjITeMooXA/zh-cn_image_0000002835662473.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/csXFl_hqQS2fGVGmTYReSg/note_3.0-zh-cn.png) 
-
-1. Sendable对象及其成员必须均为Sendable类型。
- 
-2. 若类中包含非Sendable属性，可将该类拆分，将支持Sendable的属性组合成一个Sendable类，挂载于该类上，再进行序列化传递。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/TSVhF4rQTyqn9dMq7RkfOg/note_3.0-zh-cn.png) 
  
 
+- 
+Sendable对象及其成员必须均为Sendable类型。
+  
+
+- 
+若类中包含非Sendable属性，可将该类拆分，将支持Sendable的属性组合成一个Sendable类，挂载于该类上，再进行序列化传递。
+  
+
+  
+
  
+  
 []()[]()
 #### 数据网络请求并行化
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 当应用频繁使用网络库进行网络请求，并希望在全局范围内使用同一网络请求时，可对该网络请求进行并行化改造。将网络相关操作置于子线程中，能有效避免在主线程中调用耗时网络请求导致的卡顿。
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 首先，对于端侧应用而言，主线程的非UI操作耗时大多与网络数据驱动相关，流程如下图所示，因此并行化改造主要集中在网络数据的请求和处理上。在改造前，需对图中各步骤的时间开销进行合理评估，依据改造的投入产出比，确定改造范围。
  
 
-- 在子线程范围1进行改造：如果Network下发的数据为JSON格式，且网络库能够将数据以ArrayBuffer形式返回，则可以在此范围内进行改造。改造时，可使用ASON.[parse()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-utils-ason#parse)将Network下发的字符串反序列化成可共享的JSON对象。还需对部分Model对象进行Sendable处理，使其能够在子线程中完成JSON对象到Model对象的转换。
+- 
+在子线程范围1进行改造：如果Network下发的数据为JSON格式，且网络库能够将数据以ArrayBuffer形式返回，则可以在此范围内进行改造。改造时，可使用ASON.[parse()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-utils-ason#parse)将Network下发的字符串反序列化成可共享的JSON对象。还需对部分Model对象进行Sendable处理，使其能够在子线程中完成JSON对象到Model对象的转换。
+  
 
-- 在子线程范围2进行改造：在此改造范围内，网络请求需在子线程发起，因此网络请求所需的全局对象数据必须在子线程中可访问，这部分数据需进行相应的Sendable改造。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/R_krvNmRQVmcBuzxvXzA5w/zh-cn_image_0000002515421202.png)
+- 
+在子线程范围2进行改造：在此改造范围内，网络请求需在子线程发起，因此网络请求所需的全局对象数据必须在子线程中可访问，这部分数据需进行相应的Sendable改造。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/0ql8C7KaRnSGTTJXjiEsoQ/zh-cn_image_0000002835942475.png)
+  
 
  
 其次，在改造过程中，应先尝试并行化改造，再考虑Sendable改造。仅在需要跨线程传递方法或传递较大对象时，才需进行Sendable改造。
  
 最后，此处的并行化和Sendable改造均是基于ArkTS改造，因此并不适用于一些特别底层的场景，比如小程序框架。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/B1vQfpycTdiNa89reyn2IA/caution_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/A3_LK2aOSBKCO-7kZ0W5KQ/caution_3.0-zh-cn.png) 
+ 
 TS/JS（ArkTS默认继承了这种行为）多线程之间默认内存隔离，在多线程之间传递信息时，非sendable的普通对象存在以下限制：
+  
+
+- 
+不同线程之间只能传递数据，函数无法在多线程间传递。
+  
+
+- 
+包含Function成员变量的类型也不能在多线程间传递（将Function作为成员变量的对象在跨线程传递时会直接失败）。
+  
+
+- 
+JS的private properties也不能跨线程传递（以#开头的成员变量）。
+  
+
+  
+
  
-
-- 不同线程之间只能传递数据，函数无法在多线程间传递。
-
-- 包含Function成员变量的类型也不能在多线程间传递（将Function作为成员变量的对象在跨线程传递时会直接失败）。
-
-- JS的private properties也不能跨线程传递（以#开头的成员变量）。
-
- 
-
- 
- 
+  
 []()[]()
 #### [h2]开发步骤
 
- 
-本案例主要描述子线程范围2中使用全局对象信息调用网络库请求网络数据的场景。以[Axios](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Faxios)(基于Promise的网络请求库，需要安装后使用)为例，进行相关并行化改造。
+本案例主要描述子线程范围2中使用全局对象信息调用网络库请求网络数据的场景。以[@ohos/axios(V2.2.15)](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Faxios)(基于Promise的网络请求库，需要安装后使用)为例，进行相关并行化改造。
  
 
-- 抽取网络库相关配置并封装为一个Sendable类。
+- 
+抽取网络库相关配置并封装为一个Sendable类。
+    
 ```typescript
 // AxiosConfig.ets
 import { collections, lang } from '@kit.ArkTS';
@@ -260,11 +287,11 @@ export class AxiosGlobalConfig {
   public static instance: AxiosGlobalConfig = new AxiosGlobalConfig();
 }
 ```
- 
+  
 
-
-
-- 结合配置类生成Axios对象。
+- 
+结合配置类生成Axios对象。
+    
 ```typescript
 // AxiosAdapter.ets
 import axios, { Axios, AxiosInstance, AxiosProxyConfig, AxiosResponse, InternalAxiosRequestConfig } from '@ohos/axios';
@@ -303,11 +330,11 @@ export function getAxios(): Axios {
   return axios;
 }
 ```
- 
+  
 
-
-
-- 对相关类进行Sendable改造。
+- 
+对相关类进行Sendable改造。
+    
 ```typescript
 // Interceptor.ets
 import { AxiosResponse, InternalAxiosRequestConfig } from '@ohos/axios';
@@ -337,13 +364,13 @@ export class ResponseInterceptor implements IResponseInterceptor {
   }
 }
 ```
+  
+
+- 
+在子线程中执行相关逻辑。
  
-
-
-
-- 在子线程中执行相关逻辑。
 结合TaskPool，使Axios在主线程初始化，并在子线程中执行相关逻辑。
- 
+    
 ```typescript
 // Sample7.ets
 import { taskpool } from '@kit.ArkTS';

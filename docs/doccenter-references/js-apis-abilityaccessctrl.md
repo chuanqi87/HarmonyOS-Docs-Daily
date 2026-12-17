@@ -16,7 +16,7 @@
 - 订阅当前应用的权限状态变化事件，在权限状态变化后及时调整业务流程。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/f-xu6sA5S_OD7ALyyQPYVg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/tq5DNCe_RU6l_r_AQOiwbw/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -63,7 +63,7 @@
 - [AtManager](#atmanager)： 程序访问控制管理类，提供权限校验、权限弹窗申请、设置页授权引导和权限状态监听等能力。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/3frvuEXvQqiWKHPdXYOMrw/zh-cn_image_0000002821838479.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/KgHxzO7USs-hIBt1IF_XDg/zh-cn_image_0000002834466655.png)
     
     
      []()[]()     
@@ -502,7 +502,7 @@ requestPermissionsFromUser(context: Context, permissionList: Array<Permissions>,
      
 如果用户拒绝授权，将无法通过此接口再次拉起授权弹窗。开发者可引导用户前往系统设置界面手动授权，或调用[requestPermissionOnSetting](#requestpermissiononsetting12)拉起权限设置弹窗，引导用户完成授权。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/_pzp3dtpQ7WQSqG8cJwRbw/zh-cn_image_0000002821758481.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/TGc5t-kQTUacgbZNMxOd1w/zh-cn_image_0000002806146902.png)
      
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
@@ -666,7 +666,7 @@ requestPermissionOnSetting(context: Context, permissionList: Array<Permissions>)
      
 在调用此接口前，应用需要先调用[requestPermissionsFromUser](#requestpermissionsfromuser9)。如果用户已在首次弹窗中授权，则调用当前接口不会拉起授权弹窗。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/21wARCsjTN2HgrH05b7Plw/zh-cn_image_0000002793038544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/tM9tTMP-Sy-E3PJqA2vO9w/zh-cn_image_0000002834386663.png)
      
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
@@ -768,7 +768,7 @@ requestGlobalSwitch(context: Context, type: SwitchType): Promise<boolean>
      
 当应用需要使用相机、麦克风或定位等需要全局开关管控的功能时，如果对应的全局开关被关闭，应用可拉起此弹窗请求用户开启对应功能。如果当前全局开关的状态为开启，则不拉起弹窗。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/AEYDDH5BT8Ggdcrc7AL83A/zh-cn_image_0000002792878574.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/vTU195YXT1agiYbpmpaE7w/zh-cn_image_0000002805986974.png)
      
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
@@ -1064,7 +1064,7 @@ verifyAccessToken(tokenID: number, permissionName: Permissions): Promise<GrantSt
      
 适用于应用访问受保护资源前进行前置权限判断的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/zuedtTKcTO6ktlCQ6z2qMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/cgRT6DWlQty9koIRnsX-_w/note_3.0-zh-cn.png)       
        
 建议使用[checkAccessToken](#checkaccesstoken9)替代。
       
@@ -1124,7 +1124,7 @@ verifyAccessToken(tokenID: number, permissionName: string): Promise<GrantStatus>
      
 校验应用是否已被授予指定权限。调用成功后，返回当前权限的授权状态，开发者可据此决定后续操作。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/quKSRsePQHyCpemGHUSreg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/hl_d6iaHQ5qFuaRQ-neE1Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[checkAccessToken](#checkaccesstoken9)替代。
       

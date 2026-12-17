@@ -6,7 +6,7 @@
 
 设置组件的点击回弹效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/gthGdp1SQ_eVqzhchWclSw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/sLCaDdopSxGv_1bP21MhRg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -223,4 +223,4 @@ struct ToggleExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/_UzJqUiJQ4e9LT0H2MTlUw/zh-cn_image_0000002793038704.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/RCSWgBfzStO4uCpV_kHM0A/zh-cn_image_0000002834386827.gif)

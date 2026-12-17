@@ -13,13 +13,13 @@ Screen Time Guard Kit支持用户通过被管控应用拦截页跳转至当前�
 []()[]()
 #### 用户体验设计
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/T7QMT9XwRTODzltiIBiEaA/zh-cn_image_0000002821758211.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ah6FsLsJRTe_sQ-EwcEEEw/zh-cn_image_0000002834386391.png)
  
   
 []()[]()
 #### 业务流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/R48po-j5SICUXZNIoa1-Mw/zh-cn_image_0000002821838213.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/MPbzPQ-IQdyRAtGf7eseEg/zh-cn_image_0000002806146634.png)
  
 流程说明：
  

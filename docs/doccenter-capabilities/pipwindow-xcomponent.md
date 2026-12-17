@@ -4,15 +4,19 @@
 # 使用XComponent实现画中画功能开发 (ArkTS)
  
 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/7MbDNSljQMaUVU44cVS_9w/note_3.0-zh-cn.png) 
+ 
+
+- 从API version 12开始，支持使用XComponent实现画中画功能开发。
+
+  
+
+ 
 本文以视频播放为例，介绍通过XComponent实现画中画功能的基本开发步骤。
   
 []()[]()
 #### 约束与限制
 
-
-- 
-HarmonyOS 6.0.0之前，支持在Phone、Tablet设备使用XComponent实现画中画功能开发；从HarmonyOS 6.0.0开始，支持在Phone、PC/2in1、Tablet设备使用XComponent实现画中画功能开发。
-  
 
 - 
 仅支持以[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)作为媒体流播放组件的界面进入画中画模式，XComponent的type必须为XComponentType.SURFACE。
@@ -28,6 +32,10 @@ UIAbility使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccent
 
 - 
 在关闭画中画时，需要检查自定义组件节点是否释放，避免出现内存泄漏。
+  
+
+- 
+设备限制：支持在Phone、Tablet、TV设备上使用XComponent实现画中画；从API version 20开始，新增支持在PC/2in1设备使用XComponent实现画中画；从API version 21开始，新增支持在Car设备使用XComponent实现画中画。
   
 
  
@@ -369,4 +377,4 @@ stopPip() {
  
 以上示例代码对应的示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/weIuAoi1SHaESmhadto_fw/zh-cn_image_0000002793037072.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/KxybxhwHTyW3-EqACDa6Tw/zh-cn_image_0000002806145414.gif)

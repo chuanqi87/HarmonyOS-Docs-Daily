@@ -40,7 +40,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
 刻度线绘制主要将时间戳转换为Canvas像素坐标。例如，开发者自定义刻度间隔的宽度为intervalWidth（如intervalWidth = 10vp），相同长度的时间间隔对应10分钟，实现“固定时间对应固定像素”的精准映射，确保任意时间戳均能通过公式计算出唯一的画布坐标。
  
 图1 时间-像素映射示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/gPxmQ1KrSGuwdhWA53Shtw/zh-cn_image_0000002478758526.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/0Ugu_93zRVe5esJW4yZSHw/zh-cn_image_0000002835546957.png)
  
  
 []()[]()
@@ -270,7 +270,7 @@ this._onTimeBarMoveListener?.onMoveScaleCallback(this._currentTime, PlayStatus.P
 
  
 图2 缩放时间轴示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/7m3U2xLVTmOibYNFaQMTIA/zh-cn_image_0000002478598550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/XoFtqHiVQHWlTBcx5qrvkg/zh-cn_image_0000002835546955.png)
  
 ```screen
 // Update per-division width
@@ -377,7 +377,7 @@ TimeBarView时间轴与视频播放联动，滑动时间轴可快速定位至目
 滑动停止时，若时间轴中线对应的时间点在录像片段有效时间内，视频立即跳转并继续播放；若处于两端录像间的空白区域，系统自动跳转至最近的录像起始时间点，避免无画面时段，提高效率。时间轴滑动存在硬性边界限制，用户试图将时间轴向右滑动至所有录像片段的最末端（即最新一段录像的结束时间）时，将无法继续拖动，防止超出录像数据范围导致播放异常。
  
 图3 效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/AWH83AmrSG6896XFRq8GCA/zh-cn_image_0000002510798495.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/cHfj-dr0Rkyy3DCIv9B63A/zh-cn_image_0000002807107238.gif)
  
  
 []()[]()
@@ -421,7 +421,7 @@ struct TimeBarVideoLinkage {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Lt8jBvpDThq4vv7F62v-eA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/dJayMNXURCKNrX8dAY-kdw/note_3.0-zh-cn.png) 
 
 TimeBarView组件属性参考：[TimeBarView 接口信息](https://gitcode.com/harmonyos_samples/timebar#具体实现)。
  
@@ -462,7 +462,7 @@ async getTimeInfoFromVideo() {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/gJtlgQIeSYiowxE1BJtrsg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/pysLe66uTs2Hzp8KEiPIHQ/note_3.0-zh-cn.png) 
 
 可向TimeBarView组件传递videoAreaOption属性，以修改时间区域的背景色及在时间轴垂直方向的位置；传递timeScaleOption属性，以修改时间轴刻度的长度、颜色及对齐方式。
  
@@ -497,7 +497,7 @@ Column() {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/IyUfVB5aSxyk9wniWvvLag/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/x3ipN0GbSKSJaL1w6yVqfA/note_3.0-zh-cn.png) 
 
 onMoveScaleCallback()回调会在时间轴开始滑动（START）、滑动过程中（PLAYING）、松手后（STOP）触发，curTime为时间轴中间线对应的绝对时间戳，是视频跳转的核心依据。
  

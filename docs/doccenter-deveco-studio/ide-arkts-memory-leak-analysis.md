@@ -15,7 +15,7 @@
 
 当在一段时间内应用内存没有明显增加或者在内存上涨后又逐渐回落至正常水平，则基本可以排除应用存在内存问题；反之，在一段时间内不断上涨且无回落或者内存占用明显增长超出预期，则可初步判断应用可能存在内存问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/azUMWHCRSGuRIXdKOLFWvQ/zh-cn_image_0000002808887045.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/TDf-YGdjRZ67LeHChrp2cQ/zh-cn_image_0000002793023734.png)
  
 
 
@@ -25,25 +25,25 @@
 - 以Allocation模板为例，创建模板后，将模板中的其余泳道去除勾选，仅录制Memory泳道的数据。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/bDI4MtZSQcaKKVWuuK-maA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/o8u1OEpbTlep7QiiKMbujA/note_3.0-zh-cn.png) 
 
 其余泳道会抓取内存分配、内存对象等数据，为避免额外开销和影响分析，建议先排除录制。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/TWYDojc3Rkas3U_eioKezw/zh-cn_image_0000002808887041.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/zAYNoJc3Suaa5RMBgos9GQ/zh-cn_image_0000002821743681.png)
  
 
 
 
-- 点击三角按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/QRDs6IvURW-NlI4iAoAP4w/zh-cn_image_0000002779407392.png)即开始录制。
+- 点击三角按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/gl_eoZAXT5S4dF5bRo4MKg/zh-cn_image_0000002821823685.png)即开始录制。
 
 - 录制过程中，不断操作应用在问题场景的功能，将问题放大，便于快速定界问题点。
 
 - 点击下图中方块按钮或者左侧停止按钮结束录制。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/__3ewg0fShG-0p4w07ro7g/zh-cn_image_0000002779567374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/8-T6qXctRKOqBAEWrXyK0w/zh-cn_image_0000002821823679.png)
  
 
 
@@ -51,7 +51,7 @@
 - 录制完成后，展开Memory泳道，其中ArkTS Heap表示方舟虚拟机内存，这部分内存受到方舟虚拟机的管控。当ArkTS Heap有明显的上涨，说明在方舟虚拟机内的堆内存上可能存在内存泄漏，可以使用Snapshot模板进行下一步分析。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/B2HGxvnnTXm6FbOpgS5iuw/zh-cn_image_0000002779407380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/PRe-klNuSU-E-hMrJIuoOQ/zh-cn_image_0000002821823681.png)
  
 
 
@@ -86,7 +86,7 @@
 - 创建模板后，点击三角按钮即开始录制。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/0TCtks0rS4urqqv3KNiopg/zh-cn_image_0000002808766969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/CL9PUDmIQTCr1h7MAJS7YQ/zh-cn_image_0000002821823689.png)
  
 
 
@@ -94,7 +94,7 @@
 - 待右侧泳道全部显示recording后则表明正在录制中。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Ki4u0nLeRSW8kSSFtDGNJQ/zh-cn_image_0000002808766957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/kmSzKV0iTXOUetQFPv7leg/zh-cn_image_0000002793023736.png)
  
 
 
@@ -102,13 +102,13 @@
 - 拍摄第一次堆快照作为基准（点击图中①处拍摄按钮，待②处显示出紫色条块表示快照拍摄完成）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/FJCnf-MuSqOrEMJHlGCsAQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/g5zUrej2RfSy8EBX6plz3A/note_3.0-zh-cn.png) 
 
 方舟虚拟机提供了在获取快照前自动GC（Garbage Collection，对堆内存进行垃圾回收）的能力，因此拍摄快照之前不用主动触发GC。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1UAQtPyIRh2WZmWtK_tLpQ/zh-cn_image_0000002779407382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/_xvzb9plSVi_jE2sHyR6UQ/zh-cn_image_0000002821823683.png)
  
 
 
@@ -120,7 +120,7 @@
 - 点击下图中方块按钮或者左侧停止按钮结束录制。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/p0SvXEqaTi2ZrDy4eyCo7w/zh-cn_image_0000002808766965.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/D_xeSwBjQlS8PUbjZ9H7uQ/zh-cn_image_0000002821823693.png)
  
 
 
@@ -134,7 +134,7 @@
 - 在每次拍摄堆快照之前，虚拟机都会触发GC，所以理论上堆快照内存在的对象都是当前虚拟机已经无法GC掉的对象。我们可以将两个堆快照进行比较，来查看哪些对象是在触发问题场景时新增了且不能释放的。切换到窗口下方详情区域的Comparison区域，将两次快照进行对比。图中数据的含义是以Snapshot2作为基准，Snapshot2对比Snapshot1的数据变化量。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/fxUEDrYUT9S1QinEDpxsUA/zh-cn_image_0000002779407384.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/6pnjfwV-SeGGd4jEP9mdoQ/zh-cn_image_0000002792863764.png)
  
 
 
@@ -142,7 +142,7 @@
 - 优先寻找与触发内存泄漏操作次数强相关、与业务代码强相关的Constructor，首先来分析这些对象是否正常。主要是按照Distance逐渐减小的方式找引用链，可以从references里面一层层去寻找，排查引用链上的可疑对象（一般指与业务代码关联的对象）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/_0QoJxsAQqWlKUWE7MYICA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/GHm1jIMuTM6KXSwZpTIDGQ/note_3.0-zh-cn.png) 
 
 选择一个实例节点，系统会计算从GC Roots到选定对象的最短路径，并在右侧Shortest Paths页签实时切换和展示。
  
@@ -163,7 +163,7 @@ JSArray
  
 目前所有JSArray展开后为数组里的各个元素：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/IrGCViu-S3KPuvZZ0D_Fzg/zh-cn_image_0000002808766959.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Y2cIOvkvSPCusXIKCbX4DQ/zh-cn_image_0000002821823673.png)
  
 其中__proto__：原型对象，所有数组的__proto__应该是一致的；length：内置属性访问器，可以访问数组长度。
  
@@ -183,7 +183,7 @@ JSObject
  
 JSObject展开后为内部的各个属性如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/a_gNp63GTQWLrhHeVPQBCQ/zh-cn_image_0000002808887031.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/0R1WiLVfTOmY-nPnm6WCLQ/zh-cn_image_0000002821743667.png)
  
 以下通过具体代码来介绍下实例化对象、声明对象、构造函数间的关系：
  
@@ -226,39 +226,39 @@ struct HelloWorldPage {
  
 采集到的snapshot数据如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/cAXRHzPVQk28w5C8d2X_PQ/zh-cn_image_0000002808887047.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/JNCJyvqOTaOHsesinu9D7w/zh-cn_image_0000002821743673.png)
  
 202169对象对应的是People，其主要声明了对象的属性和方法。
  
-实例化对象的__proto__属性指向声明时的对象，声明对象里则会有constructor()构造函数。当实例化多个对象时，实例化对象会有多个，但是声明对象和构造函数只有一个。
+实例化对象的__proto__属性指向声明时的对象，声明对象里则会有constructor构造函数。当实例化多个对象时，实例化对象会有多个，但是声明对象和构造函数只有一个。
  
 JSFunction
  
 目前所有JSFunction都在（closure）标签中，展开即可看到所有JSFunction：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/CM7KREjfRemRTM7rInJu5Q/zh-cn_image_0000002779407394.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/bKSFg2AvSDG39rkfZNKv5A/zh-cn_image_0000002821743675.png)
  
 每个函数展开后为函数内的各个属性：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/iLx6H13dRIGLFXhzravNDA/zh-cn_image_0000002808887049.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Lz-UtMNwR2-N4Isi9RWbkg/zh-cn_image_0000002793023740.png)
  
 其中HomeObject表示父类对象，即该方法属于哪个对象；_proto_表示原型对象；LexicalEnv表示该函数的闭包上下文；name是内置属性访问器，可获取函数名；FunctionExtraInfo表示额外信息，比如一些napi接口会在这里记录函数地址；ProtoOrHClass表示原型或者隐藏类。
  
 如果函数显示为anonymous()，则表示为匿名函数；如果函数显示为JSFunction()，则表示该函数可能为框架层函数，创建函数的时候未设置函数名。对于这两种函数名不可见的情况，可以通过查看其引用来间接确认其名称：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/tfGAptibQuKvdSbtdziB9g/zh-cn_image_0000002808766967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/QRLM92vaRpa_iXfQopyZBA/zh-cn_image_0000002792863768.png)
  
 ArkInternalConstantPool
  
 虚拟机创建的常量池，ArkTS代码层面不可见，涉及到的字符串常量会在（array）标签中展示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/fpXtYmScTLK2wjxxuNOakQ/zh-cn_image_0000002779567372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/jPtdEjsfSx6Y1oXNcjZcTg/zh-cn_image_0000002792863770.png)
  
 LexicalEnv
  
 闭包变量上下文；闭包是一个链状结构，如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/9wZkqcGES4qKqtkyVE6boA/zh-cn_image_0000002808766961.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/XWR94ZUCRkyuhpaAcNg04w/zh-cn_image_0000002793023726.png)
  
 733这个节点本身是一个闭包数组，其中0号元素是调用者（或者再往上的调用者，以此类推）的闭包；1号元素存储的是调试信息；2号及以后的元素存储的就是闭包传递的变量，上例传递了一个变量。
  
@@ -270,7 +270,7 @@ LocalHandleRoot
  
 DevEco Studio 6.1.0 Release版本新增，位于（handle）标签中，用于管理JS对象生命周期的引用句柄（napi_value）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ntiozhYzR9G97dNirhDbjA/zh-cn_image_0000002808887039.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/saejA7DzRiKliybURzqFng/zh-cn_image_0000002821743679.png)
  
 GlobalHandleRoot
  
@@ -282,9 +282,9 @@ GlobalHandleObject
  
 如下图，ReferenceAddress:0x5b0b560160是napi_ref地址，子节点是napi_ref关联的ArkTS对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/HLfnw28BQfqiuR_51bK6NQ/zh-cn_image_0000002808887027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/M0_9g52tQg6KbFZ5pBoGTQ/zh-cn_image_0000002821743671.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/eb5QSNEWTjqt9750sBqM7A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/8VvJWJukSnKJiGpXANkF9Q/note_3.0-zh-cn.png) 
 
 GlobalHandleObject中记录了存在napi_ref的ArkTS对象，对象是GlobalHandleRoot对象子集。
  
@@ -308,7 +308,7 @@ Proxy-<对象实例名称>
  
 26.0.0版本新增，被@Observed装饰的class实例，或被状态管理V1装饰器（如@State）装饰的对象实例，系统会自动在Proxy后带上对象实例名称。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/B0ZOnlu0QxeBqmy6675tTg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/YT310iEQSk6yO9dq7ai2Fg/note_3.0-zh-cn.png) 
 
 若开启进程级堆快照转储以后，是由子线程触发的进程级堆快照转储将不会展示对象实例名称。
  
@@ -414,17 +414,17 @@ Inlineproperty
  
 对于声明对象，可以通过constructor属性来确定对象名称。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/S4Qx7muFQFiVM0dz75LTSA/zh-cn_image_0000002779407396.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/GN6_LF3jRYCHay0u5Hr5eA/zh-cn_image_0000002792863780.png)
  
 对于实例化对象，一般没有constructor，则需要展开__proto__属性后查找constructor；
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/a7m3HL6ZTGOh7UHVBUc5yw/zh-cn_image_0000002808887043.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/tD8WWQ78Ta-rzoii92GyiQ/zh-cn_image_0000002792863784.png)
  
 若对象里有一些标志性属性，可以通过在代码里搜索属性名称来找到具体是哪个对象。
  
 如果对象间有继承关系，则可以继续展开__proto__：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/aRZgx0jDQOqacfsLguKJDQ/zh-cn_image_0000002808766963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/e09tK-kTQN2mt2v_pwyMOw/zh-cn_image_0000002821743685.png)
  
 如上图则表明Man对象继承自People对象。
  

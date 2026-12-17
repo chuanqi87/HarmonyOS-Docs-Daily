@@ -6,7 +6,7 @@
     
 svg组件主要作为svg画布的根节点使用，也可以在svg中嵌套使用。具体用法请参考[svg](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-svg)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/GdTCq50rRWC6_eoky0gM7Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/OKLTJQASRhyHiQxpwiQrtw/note_3.0-zh-cn.png)      
       
 svg父组件或者svg组件需要定义宽高值，否则不进行绘制。
      
@@ -39,7 +39,7 @@ svg{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/_6OXVFPwS7qkKMxJLrHiSA/zh-cn_image_0000002793037028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/mlpkRHOmRNS3cFh_Yh7_kg/zh-cn_image_0000002806145370.png)
     
     
      []()[]()     
@@ -75,9 +75,9 @@ svg{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/fPoXXROmQGOK3f-Cc4izCQ/zh-cn_image_0000002792877058.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/AlnmZoFlT7yRiKBXHTB13A/zh-cn_image_0000002834385127.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/eSgewWpySPanbsapnbkyqw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/dbVqMaJSTeWeTP74XhwqPw/note_3.0-zh-cn.png)       
        
         
 -          

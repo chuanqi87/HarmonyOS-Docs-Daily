@@ -6,7 +6,7 @@
 
 图形绘制组件的通用属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/UIkzlTynRgGQ4g0tBVifzg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/cXS8EArkRcaWEKpvPiC2fg/note_3.0-zh-cn.png) 
  
 本模块首批接口从API版本7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -160,7 +160,7 @@ strokeDashArray(value: Array<any>): T
  | 参数名  | 类型  | 必填  | 说明 
   
  | value  | Array<any>  | 是  | 
-定义Rect边框的虚线模式的数组，数组元素交替表示线段长度和间隙长度。
+定义边框的虚线模式的数组，数组元素交替表示线段长度和间隙长度。
  
 默认值：[]（空数组）
  
@@ -195,7 +195,7 @@ strokeDashArray(value: Array<any>): T
 
 strokeDashOffset(value: number | string): T
  
-设置边框绘制起点的偏移量，支持[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置属性方法。异常值按照默认值处理。
+设置边框绘制起点的偏移量，支持[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置属性方法。异常值undefined和null按照默认值处理，NaN和Infinity会导致strokeDashArray失效。
  
 卡片能力： 从API版本9开始，该接口支持在ArkTS卡片中使用。
  
@@ -319,7 +319,7 @@ strokeMiterLimit(value: number | string): T
  
 设置斜接长度与边框宽度比值的极限值，支持[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置属性方法。斜接长度表示外边框外边交点到内边交点的距离，边框宽度即strokeWidth属性的值。该属性取值需在strokeLineJoin属性取值LineJoinStyle.Miter时生效。
  
-该属性的合法值范围应当大于等于1.0，当取值范围在[0,1)时按1.0处理，其余异常值按默认值处理。
+该属性的合法值范围应当大于等于1.0，当取值范围在[0,1)时按1.0处理，其余异常值undefined、null和NaN按默认值处理，Infinity会导致stroke失效。
  
 卡片能力： 从API版本9开始，该接口支持在ArkTS卡片中使用。
  

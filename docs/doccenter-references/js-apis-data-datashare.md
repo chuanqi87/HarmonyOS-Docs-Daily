@@ -6,11 +6,11 @@
     
 DataShare用于应用管理其自身数据，同时支持同一个设备上不同应用间的数据共享。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/rSCb1_WnThGPJMsdJfcmHQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/rfoOqycpQMujKVuNqgt7RQ/note_3.0-zh-cn.png)      
       
        
 -         
-本模块首批接口从API version 20开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
        
        
 -         
@@ -266,7 +266,7 @@ API版本26.0.0之前，数组中每个元素为应用的[appIdentifier](https:/
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | type          | [DataProxyType](#dataproxytype20)          | 否          | 否          | 数据代理操作的类型。        
+          | type          | [DataProxyType](#dataproxytype20)          | 否          | 否          | 数据代理操作的类型，此字段取值不生效。        
         
           | maxValueLength          | [DataProxyMaxValueLength](#dataproxymaxvaluelength)          | 否          | 是          |           
 设置共享配置的值允许的最大长度。如果未填写，默认为MAX_LENGTH_4K，即共享配置的值允许的最大长度为4096字节。

@@ -6,7 +6,7 @@
 
 嵌入页面的滑动选择器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ei6PVhe1TQuqUN8xdAA_kQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/2Qw-_U5oQ26Zt1KOmrxMBQ/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -278,4 +278,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/l-4NGy1QSxSqUOd9Ou8-Jg/zh-cn_image_0000002793039692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/S6hTOOBfTEeb2UhLVYxukA/zh-cn_image_0000002834387783.png)

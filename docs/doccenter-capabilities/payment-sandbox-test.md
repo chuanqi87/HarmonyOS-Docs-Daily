@@ -6,7 +6,7 @@
     
 华为支付提供沙盒环境，开发者无需真实完成商户入网即可开始调试华为支付接入，模拟真实环境下华为支付交易过程，提前介入方案设计和开发联调，提升接入效率。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/CeXnxThtTFeVgIQRRHaCeQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/EURBCtw8R4SneCpA-Ytr-g/note_3.0-zh-cn.png)      
       
        
 -         
@@ -83,7 +83,7 @@
      []()[]()     
 #### [h2]构建debug签名应用
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/r4Do1MHDQpGBH4Me6BPADw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/9gOycxAXSGebf0JC7RX-AQ/note_3.0-zh-cn.png)       
        
 开发者应用为debug模式，应用相关测试场景才能正常进入沙盒环境。
       
@@ -152,7 +152,7 @@ REST API请求说明：
           
 - [申请退款](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-service--refund)：商户可以调用此接口将订单金额退还给用户。
           
-- [退款结果通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-refund-notify)：用户支付完成后，华为支付服务器通过开发者请求申请退款接口时入参传递的回调通知URL（callbackUrl）向开发者的服务器发送支付关键事件通知。
+- [退款结果回调通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-refund-notify)：用户支付完成后，华为支付服务器通过开发者请求申请退款接口时入参传递的回调通知URL（callbackUrl）向开发者的服务器发送支付关键事件通知。
           
 - [查询退款订单](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-merc-query-refund)：商户调用退款申请成功后，商户可以调用此接口查询退款订单状态。
           
@@ -166,7 +166,7 @@ REST API请求说明：
           
 - [申请退款](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-agent-refund)：平台类商户/服务商可调用此接口将订单金额退还给用户。
           
-- [退款结果通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-agent-refund-notify)：用户支付完成后，华为支付服务器通过开发者请求申请退款接口时入参传递的回调通知URL（callbackUrl）向开发者的服务器发送支付关键事件通知。
+- [退款结果回调通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-agent-refund-notify)：用户支付完成后，华为支付服务器通过开发者请求申请退款接口时入参传递的回调通知URL（callbackUrl）向开发者的服务器发送支付关键事件通知。
           
 - [查询退款订单](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-agent-merc-query-refund)：调用退款申请成功后，平台类商户/服务商可调用此接口查询退款订单状态。
                  
@@ -183,7 +183,7 @@ REST API请求说明：
 -        
 在满足沙盒验证条件（已获取[沙盒环境调试配置](#沙盒环境调试配置)）下，开发者可以使用沙盒环境配置调用[直连商户预下单](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-prepay)/[平台类商户/服务商预下单](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-agent-prepay)获取预支付ID（prepayId）构建[orderStr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#orderstr)请求[requestPayment](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice#requestpayment)接口拉起Payment Kit支付收银台（开发步骤可参见[商户基础支付场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-payment-process#开发步骤)）。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/BxDbHGeOTTqAHG6WFvs-_A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/VXLLp512TCirybL2wMpcgA/note_3.0-zh-cn.png)         
          
           
 -            

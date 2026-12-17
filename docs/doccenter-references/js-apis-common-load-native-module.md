@@ -6,7 +6,7 @@
     
 本模块提供了同步动态加载系统库接口的能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/kDv79r8SQheOeKsv0aS7ow/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/EpLKCBYpQlyhEMs0xe6-Lw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -87,7 +87,7 @@ loadNativeModule支持的场景
      
       
 -        
-在模块级oh-package.json5文件中配置dependencies字段。配置说明见[模块级oh-package.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5#zh-cn_topic_0000001792256137_oh-packagejson5-字段说明)。
+在模块级oh-package.json5文件中配置dependencies字段。配置说明见[模块级oh-package.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5#section13378134951212)。
        
 ```json
 {

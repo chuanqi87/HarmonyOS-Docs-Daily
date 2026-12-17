@@ -9,6 +9,244 @@
 使用Beta版本的DevEco Studio开发的应用无法上架应用市场，仅可用于本地开发调测。如有应用上架的诉求，请使用Release版本进行开发。
  
 []()[]()
+#### DevEco Studio 26.0.1 Release（26.0.1.450）
+
+ 
+[]()[]()
+#### [h2]兼容性配套关系
+
+DevEco Studio 26.0.1.450携带的工具列表、支持的API范围及开发态版本号信息如下：
+  
+
+表1 DevEco Studio
+ | 
+组件
+   | 
+版本
+   | 
+说明
+  
+  
+ | 
+HarmonyOS SDK
+   | 
+HarmonyOS SDK 26.0.1 Release
+   | 
+-
+  
+ 
+ | 
+HarmonyOS Emulator
+   | 
+26.0.1.200
+   | 
+模拟器。
+  
+ 
+ | 
+Hvigor
+   | 
+6.26.22
+   | 
+编译构建工具DevEco Hvigor（以下简称Hvigor），适用于API 10及以上的工程。
+  
+ 
+ | 
+ohpm
+   | 
+26.0.1.220
+   | 
+OpenHarmony三方库的包管理工具。
+  
+ 
+ | 
+Node.js
+   | 
+24.14.1
+   | 
+Hvigor、ohpm等工具的运行时环境。
+  
+ 
+ | 
+modelVersion
+   | 
+26.0.1
+   | 
+开发态版本号。
+  
+ 
+ | 
+[compatibleSdkVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section45865492619)
+   | 
+最低兼容版本：4.0.0(10)
+   | 
+标识应用/元服务运行所需兼容的最低SDK版本。
+  
+ 
+ | 
+[compileSdkVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section45865492619)
+   | 
+26.0.1
+   | 
+标识编译应用/元服务所使用的SDK版本。
+  
+ 
+ | 
+[targetSdkVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section45865492619)
+   | 
+4.0.0(10)~26.0.1
+   | 
+标识应用/元服务运行所需目标SDK版本，介于compatibleSdkVersion和compileSdkVersion之间。
+  
+  
+ 
+ 
+DevEco Studio 26.0.1.450配套使用的命令行工具列表、支持的API范围及开发态版本号信息如下：
+  
+
+表2 命令行工具
+ | 
+组件
+   | 
+版本
+   | 
+说明
+  
+  
+ | 
+Command Line
+   | 
+26.0.1.450
+   | 
+命令行工具集版本。
+  
+ 
+ | 
+codelinter
+   | 
+6.0.240
+   | 
+执行代码检查与修复的工具。
+  
+ 
+ | 
+hstack
+   | 
+6.1.0
+   | 
+将release应用混淆后的crash堆栈还原为源码对应堆栈的工具。
+  
+ 
+ | 
+hvigorw
+   | 
+6.26.22
+   | 
+编译构建工具DevEco Hvigor（以下简称Hvigor），适用于API 10及以上的工程。
+  
+ 
+ | 
+ohpm
+   | 
+26.0.1.220
+   | 
+OpenHarmony三方库的包管理工具。
+  
+ 
+ | 
+HarmonyOS Emulator
+   | 
+26.0.1.200
+   | 
+模拟器。
+  
+ 
+ | 
+Node.js
+   | 
+24.14.1
+   | 
+codelinter、hvigorw、hstack、ohpm等工具的运行时环境。
+  
+ 
+ | 
+sdk
+   | 
+HarmonyOS SDK 26.0.1 Release
+   | 
+-
+  
+ 
+ | 
+modelVersion
+   | 
+26.0.1
+   | 
+开发态版本号。
+  
+ 
+ | 
+[compatibleSdkVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section45865492619)
+   | 
+最低兼容版本：4.0.0(10)
+   | 
+标识应用/元服务运行所需兼容的最低SDK版本。
+  
+ 
+ | 
+[compileSdkVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section45865492619)
+   | 
+26.0.1
+   | 
+标识编译应用/元服务所使用的SDK版本。
+  
+ 
+ | 
+[targetSdkVersion](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section45865492619)
+   | 
+4.0.0(10)~26.0.1
+   | 
+标识应用/元服务运行所需目标SDK版本，介于compatibleSdkVersion和compileSdkVersion之间。
+  
+  
+ 
+ 
+ 
+[]()[]()
+#### [h2]新增和增强特性
+
+开发环境搭建
+ 
+
+- 工程模板中新增用于Lite Wearable设备的[Lite]Native C++模板。具体请参考[工程目录结构介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-project-structure)、[工程模板介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-template)。
+
+ 
+编写与调试应用
+ 
+
+- 在DevEco Studio中查看App Killed（应用终止）日志时，支持按类型批量过滤和按时间范围过滤。具体请参考[查看App Killed（应用终止）日志](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-faultlog-appkilled)。
+
+- 2in1 Foldable品类下新增MateBook Fold S模拟器。
+
+ 
+构建应用
+ 
+
+- 工程级和模块级build-profile.json5中的abiFilters字段支持配置为armv8m或riscv32，仅支持LiteWearable设备使用。具体请参考[配置CPP](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp)。
+
+- 工程级和模块级build-profile.json5的filter下新增include字段，用于指定需要打包的Native产物，支持打包隐藏目录下的文件，但不支持隐藏文件。具体请参考[配置CPP](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-cpp)。
+
+ 
+优化应用性能
+ 
+
+- Native Leaks泳道会话数据支持导入导出。具体请参考[内存分析介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations-memory)。
+
+- ArkTS Snapshot泳道的Comparison区域支持聚类展示构造器或对象。具体请参考[Snapshot模板基本操作](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section16681149195317)。
+
+ 
+ 
+[]()[]()
 #### DevEco Studio 26.0.1 Beta1（26.0.1.290）
 
  
@@ -18,7 +256,7 @@
 DevEco Studio 26.0.1.290携带的工具列表、支持的API范围及开发态版本号信息如下：
   
 
-表1 DevEco Studio
+表3 DevEco Studio
  | 
 组件
    | 
@@ -104,7 +342,7 @@ modelVersion
 DevEco Studio 26.0.1.290配套使用的命令行工具列表、支持的API范围及开发态版本号信息如下：
   
 
-表2 命令行工具
+表4 命令行工具
  | 
 组件
    | 

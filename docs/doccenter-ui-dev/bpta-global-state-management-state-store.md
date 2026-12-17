@@ -31,15 +31,15 @@ StateStore提供了下列功能特性：
  
 图1 待办列表效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/POMZ9uyoTXK5fyLSvhIaiw/zh-cn_image_0000002194011108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/96tKi1wLQhCXKTf5FV95Gg/zh-cn_image_0000002806947566.png)
  
 新增和删除功能按钮分别位于两个兄弟组件中。在开发时，父组件需要维护一个listDatas列表，并通过@Link装饰器实现数据的双向同步，从而实现兄弟组件之间的状态同步。删除功能和新增功能逻辑分别由两个子组件处理，但是这两个组件都需要引入与UI渲染无关的listDatas数据，造成了状态与UI的高耦合。使得状态管理变得复杂，难以维护和扩展。组件结构图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/8ZlCEEq-QxWISH8YZOJ-GA/zh-cn_image_0000002194011116.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/1DTOhMiMT0GtAOgROGOzaw/zh-cn_image_0000002806947562.png)
  
 引入StateStore库后，开发者可以将listDatas数据存储在全局仓库（Store）中，组件从Store中获取数据进行UI渲染，并通过向Store发送事件来更新数据。这样，状态更新逻辑被集中管理，组件无需额外引入状态进行逻辑处理，从而实现了状态与UI的低耦合。组件结构图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/QTYjh5OFRTuvmcmpaCmNsw/zh-cn_image_0000002194011104.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ZXukNXkHT8WuNumiCUy88g/zh-cn_image_0000002835547197.png)
  
  
 []()[]()
@@ -57,14 +57,14 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
  
 图2 运行原理图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/o4k7aV9sQMClto0hYvW6vQ/zh-cn_image_0000002194011124.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ZAl1bhIfRKSgiKE8d8ZYbA/zh-cn_image_0000002835387231.png)
  
 核心概念解释
  
  
 
 - View：视图层
-View构成了用户界面，它包含了丰富的页面UI组件，并响应用户操作。当用户和UI进行交互时，View会通过dispatch方法分发Action事件，从而触发状态更新的流程。
+View构成了用户界面，它包含了丰富的页面UI组件，并响应用户操作。当用户和UI进行交互时，View会通过dispatch()方法分发Action事件，从而触发状态更新的流程。
  
 
 - Store：状态管理仓库
@@ -76,7 +76,7 @@ Reducer是一个专门负责状态刷新逻辑的函数。它会根据传入的A
  
 
 - Dispatch：事件分发方法
-Dispatch是UI侧与Store进行交互的桥梁，也是UI侧触发状态更新的唯一途径。UI侧通过调用Dispatch方法，将封装了事件类型的Action对象发送到Store，从而触发后续的状态更新流程。
+Dispatch是UI侧与Store进行交互的桥梁，也是UI侧触发状态更新的唯一途径。UI侧通过调用Dispatch()方法，将封装了事件类型的Action对象发送到Store，从而触发后续的状态更新流程。
  
 
 - Action：事件描述对象
@@ -88,7 +88,7 @@ UI刷新原理
  
 数据改变刷新UI的能力依赖系统侧@Observed/@ObservedV2对数据的观测能力，StateStore不接管数据驱动UI更新。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/GmqN6TqeT9GH2rEw_Ta_gA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Dbw7UuxqScKz5DUmnLX14A/note_3.0-zh-cn.png) 
 
 以上概念与基本使用参考[StateStore](https://gitcode.com/openharmony-sig/state_store)
  
@@ -107,7 +107,7 @@ UI刷新原理
  
 
 - 创建状态管理仓库
-为了集中管理状态更新，开发者使用StateStore.createStore方法来创建一个状态管理仓库（即Store对象）。在调用createStore方法时，需要传入业务数据的对象实例和业务逻辑函数，以便为Store对象绑定相应的初始状态和Reducer。
+为了集中管理状态更新，开发者使用StateStore.createStore()方法来创建一个状态管理仓库（即Store对象）。在调用createStore()方法时，需要传入业务数据的对象实例和业务逻辑函数，以便为Store对象绑定相应的初始状态和Reducer。
  
 
 - 组件UI的初始渲染
@@ -145,7 +145,7 @@ Reducer类型函数的逻辑被触发后，状态会随之更新。借助系统�
  
 图3 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/6eAJl3zeRxioeH7keNKx0g/zh-cn_image_0000002194011120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/vBKtyUNxRW-4U0GrwtUjew/zh-cn_image_0000002807107484.png)
  
  
 []()[]()
@@ -258,12 +258,12 @@ export const todoStore: Store<TodoStoreModel> =
 
 - 在UI中使用
 
-- 通过getState()拿到Store中的状态数据。
+- 通过getState()方法拿到Store中的状态数据。
 
-- 使用dispatch()派发一个状态更新事件来刷新UI。
+- 使用dispatch()方法派发一个状态更新事件来刷新UI。
 
  
-如下例子中：Index组件内，通过getState()方法获取状态数据并绑定UI，通过dispatch触发GetTodoList事件获取全量数据并更新状态；TodoItem子组件中通过dispatch方法派发一个CompleteTodoItem事件来改变全局状态，将当前项设置为已完成。
+如下例子中：Index组件内，通过getState()方法获取状态数据并绑定UI，通过dispatch()方法触发GetTodoList事件获取全量数据并更新状态；TodoItem子组件中通过dispatch()方法派发一个CompleteTodoItem事件来改变全局状态，将当前项设置为已完成。
  
 ```screen
 @Entry
@@ -348,7 +348,7 @@ export struct TodoItem {
  
 图4 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/fIyiFmv9RvipRoQlaHkCFg/zh-cn_image_0000002229336913.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/WMchWIyWRfKFrIsvza5WxQ/zh-cn_image_0000002835387227.gif)
  
 上图效果图中，用户点击同步数据库按钮，子线程去读写数据库，同时更新进度条。
  
@@ -377,9 +377,9 @@ export class ToDoItemSendable implements lang.ISendable {
  
 
 - 定义子线程操作函数并发送SendableAction
-通过StateStore.createSendableAction方法定义一个sendableAction事件，它的作用与Action的作用一致，在子线程中需要使用taskpool的sendData发送一个sendableAction事件。
+通过StateStore.createSendableAction()方法定义一个sendableAction事件，它的作用与Action的作用一致。在子线程中需要使用taskpool的sendData()方法发送一个sendableAction事件。
  
-createSendableAction方法接受三个参数分别是：
+createSendableAction()方法接受三个参数分别是：
  
 
 - storeId: string，必选参数，用于描述当前的sendableAction事件需要操作的数据仓库。
@@ -497,11 +497,11 @@ export struct AsyncProgressBuilder {
 在本节中，我们将通过日志埋点场景，展示如何利用中间件优雅地扩展状态管理功能。
  
 图5 日志效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/F1wzZic_SKGxtjmKREUr9Q/zh-cn_image_0000002194011100.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Zmg6YhvzSnu7YhjrDmqPAw/zh-cn_image_0000002835547203.png)
  
 图6 中间件执行流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/bLVykicwT-y1kRfILCmPkg/zh-cn_image_0000002229451401.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/t6GUFm37QnSkMc8mnYnc0g/zh-cn_image_0000002807107480.png)
  
  
 []()[]()

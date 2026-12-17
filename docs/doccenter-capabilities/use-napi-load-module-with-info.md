@@ -27,7 +27,7 @@ napi_status napi_load_module_with_info(napi_env env, const char* path, const cha
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/PN8kZxKXQdi7a7UdR3pKJQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/096Bq-MRTkqZf6fEjE9Wgg/caution_3.0-zh-cn.png) 
  
 
 - bundleName表示AppScope/app.json5中配置的工程名。
@@ -59,7 +59,7 @@ napi_status napi_load_module_with_info(napi_env env, const char* path, const cha
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/k8i1PippQcm0frn1vVNzLw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/wbHXMugGS3qBVDArzNm_VQ/caution_3.0-zh-cn.png) 
  
 
 - 加载一个模块名，实际的行为是加载该模块的入口文件，一般为index.ets/ts。
@@ -81,7 +81,7 @@ napi_status napi_load_module_with_info(napi_env env, const char* path, const cha
 - 
 在模块加载过程中，若出现包内未找到对应文件或build-profile.json5配置错误等问题，返回错误码napi_generic_failure，并打印报错日志。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/bFfABPctQ2Sm4rL2apkdgw/zh-cn_image_0000002821758429.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/j2tdeo6YQhaAY1WIY8Jbeg/zh-cn_image_0000002806146850.png)
   
 
 - 
@@ -130,7 +130,7 @@ export {value, test};
 - 
 使用napi_load_module_with_info加载Test文件，调用函数test以及获取变量value。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/9_jGMGiGQnO1Ge31w8c1zA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/qh7lJsZAQUmy8DTTgWgI6Q/caution_3.0-zh-cn.png) 
   
 开启useNormalizedOHMUrl后（即将工程目录中与entry同级别的应用级build-profile.json5文件中strictMode属性的useNormalizedOHMUrl字段配置为true），加载模块内文件路径时：
   

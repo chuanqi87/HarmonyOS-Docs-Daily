@@ -13,7 +13,7 @@
      
 当前系统已定义的ExtensionAbility类型如下表所示。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/l4Rf7iu6TemeFy_2nURb7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/xhITV_mbTfSGCIrnEvMfkQ/note_3.0-zh-cn.png)       
        
         
 - “是否允许三方应用实现”是指：三方应用能否继承该类型ExtensionAbility实现自己的业务逻辑。
@@ -109,7 +109,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/oHXx_KjRSBiAaihfbs1qsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/QhmnwiGCTdajnyJa9KwMIA/note_3.0-zh-cn.png)       
        
 通常情况下，应用中（同一Bundle名称）所有同一类型的ExtensionAbility均运行在同一个独立进程。以下为例外场景：
        
@@ -133,7 +133,7 @@
      
 图1 使用InputMethodExtensionAbility组件
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/j_jikb6oT32Eon9eL2S5Lw/zh-cn_image_0000002821836009.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/MYnNBC9yTcu699kkYxVcag/zh-cn_image_0000002805984482.png)
     
     
      []()[]()     
@@ -143,7 +143,7 @@
      
 卡片FormExtensionAbility实现方不用关心使用方何时去请求添加、删除卡片，FormExtensionAbility实例及其所在的[ExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-extensionability)进程的整个生命周期，都是由卡片管理系统服务FormManagerService进行调度管理。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/96nmEXBOTVG-5YbY7PxFag/zh-cn_image_0000002821756009.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/vNeKvA9nTOO_meBISTtz0A/zh-cn_image_0000002834464169.png)
     
    
    

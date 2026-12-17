@@ -12,7 +12,7 @@
     
 当开发输入法应用时使用本模块。本模块需在InputMethodExtensionAbility中使用，适用于系统输入法开发、第三方输入法开发、自定义键盘布局等场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/U2tEvG9DTzK4ZzY5jcKVjw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/HDUJ3yYhQha8L0YiHQNnDQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -286,7 +286,7 @@ getInputMethodEngine(): InputMethodEngine
      
 输入法应用获取该实例后，可订阅软键盘显示/隐藏请求事件等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/QLRyXjRwRFumqm-vnGdPXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/w1LzSm3lQzu25YBYZhiG8w/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.getInputMethodAbility()](#inputmethodenginegetinputmethodability9)替代。
       
@@ -319,7 +319,7 @@ createKeyboardDelegate(): KeyboardDelegate
      
 获取客户端编辑事件监听代理实例[KeyboardDelegate](#keyboarddelegate)。输入法应用获取该实例后，可订阅物理键盘按键事件、选中文本变化事件等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/X7ZjHC5bS9ikK6VQD-S2kQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PskFyu95QTCXnchIa5zzew/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.getKeyboardDelegate()](#inputmethodenginegetkeyboarddelegate9)替代。
       
@@ -391,7 +391,7 @@ type SizeChangeCallback = (size: window.Size, keyboardArea?: KeyboardArea) => vo
      []()[]()     
 #### InputMethodEngine(deprecated)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/I5mgBHv7QzS7e0cXU2MXtw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/O36ARscURkiXFL0UvnpFug/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 23开始废弃。建议使用[InputMethodAbility](#inputmethodability)替代。
       
@@ -407,7 +407,7 @@ on(type: 'inputStart', callback: (kbController: KeyboardController, textInputCli
      
 订阅输入法绑定成功事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Qdy5LvnlTQq8JpuAMfF3-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Mzplc0trRoyXwpz8a4C9pA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，API version 23开始废弃，建议使用[inputMethodEngine.InputMethodAbility.on](#oninputstart9)替代。
       
@@ -445,7 +445,7 @@ off(type: 'inputStart', callback?: (kbController: KeyboardController, textInputC
      
 取消订阅输入法绑定成功事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/cDV6TKnjRpG3gW6_uIglrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/fPHi2FlZSAa2GltYWqRZng/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，API version 23开始废弃，建议使用[inputMethodEngine.InputMethodAbility.off](#offinputstart9)替代。
       
@@ -483,7 +483,7 @@ on(type: 'keyboardShow'|'keyboardHide', callback: () => void): void
      
 订阅输入法软键盘显示或隐藏事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/o8uMtHnXRW2nV5BefSD3RA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/XDNYsmbETWWxiz-mf4bqOA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，API version 23开始废弃，建议使用[inputMethodEngine.InputMethodAbility.on](#onkeyboardshowkeyboardhide9)替代。
       
@@ -528,7 +528,7 @@ off(type: 'keyboardShow'|'keyboardHide', callback?: () => void): void
      
 取消订阅输入法软键盘显示或隐藏事件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/uVxiWh4ZRW-BjBhPvZXqQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/awBqrEF-RWmkHlXKSpgZaw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，API version 23开始废弃，建议使用[inputMethodEngine.InputMethodAbility.off](#offkeyboardshowkeyboardhide9)替代。
       
@@ -1315,7 +1315,7 @@ createPanel(ctx: BaseContext, info: PanelInfo, callback: AsyncCallback<Panel>): 
 - 单个输入法应用仅允许创建一个软键盘类型和一个状态栏类型的面板。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/EceTnO4LTha7DC91DiuYiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/G2_olHZ1RqamHngWtF0XOw/note_3.0-zh-cn.png)       
        
 单个输入法应用仅允许创建一个[软键盘类型](#paneltype10)和一个[状态栏类型](#paneltype10)的面板。
        
@@ -1393,7 +1393,7 @@ createPanel(ctx: BaseContext, info: PanelInfo): Promise<Panel>
      
 创建输入法面板，仅支持输入法应用在[InputMethodExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethod-extension-ability)类中调用。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/uWVfncEYTCGuYk2FqSRPgw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/278gw4PTTMKruYOlq8axoA/note_3.0-zh-cn.png)       
        
 单个输入法应用仅允许创建一个[软键盘类型](#paneltype10)和一个[状态栏类型](#paneltype10)的面板。
        
@@ -2360,7 +2360,7 @@ resize(width: number, height: number, callback: AsyncCallback<void> ): void
      
 改变当前输入法面板的大小，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/z71y9SHzSr6O70Hu__ATSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ZqlSOmQwTNOEjpn56txJRw/note_3.0-zh-cn.png)       
        
 面板宽度不超出屏幕宽度，面板高度不高于屏幕高度的0.7倍。
        
@@ -2419,7 +2419,7 @@ resize(width: number, height: number): Promise<void>
      
 改变当前输入法面板的大小，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/xjrVBQqAT3-FG_xAa6e_8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/BoRpRG8PS6emA5-wj-XvmA/note_3.0-zh-cn.png)       
        
 面板宽度不超出屏幕宽度，面板高度不高于屏幕高度的0.7倍。
        
@@ -2804,7 +2804,7 @@ adjustPanelRect(flag: PanelFlag, rect: PanelRect): void
      
 预设置输入法应用横竖屏大小。接口调用完毕表示adjust请求已提交到输入法框架，不表示执行完毕。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/V53J2vuZQGeiD8odkf8L_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/m9ms3EucQcuKsf8BDB8p1Q/note_3.0-zh-cn.png)       
        
 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED或FLG_FLOATING的面板。
        
@@ -2882,7 +2882,7 @@ adjustPanelRect(flag: PanelFlag, rect: EnhancedPanelRect): void
      
 预设置输入法应用横竖屏大小、位置、自定义避让区域以及热区。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/7zRoyySBQbeezx86j-LEQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/K4oLtItcRUewWfTsN8CQ9w/note_3.0-zh-cn.png)       
        
 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED或FLG_FLOATING的面板。此接口兼容[adjustPanelRect](#adjustpanelrect12)的调用方法，若入参rect仅填写属性landscapeRect和portraitRect，则默认调用[adjustPanelRect](#adjustpanelrect12)。
        
@@ -2965,7 +2965,7 @@ updatePanelRect(flag: PanelFlag, rect: PanelRect): Promise<void>
      
 预设置输入法应用横竖屏大小。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/2ZK_Dt3pSTuFwANZiA02Zg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/alMXKhbrS8GE-Pn1PtcY7A/note_3.0-zh-cn.png)       
        
 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED或FLG_FLOATING的面板。
        
@@ -3052,7 +3052,7 @@ updatePanelRect(flag: PanelFlag, rect: EnhancedPanelRect): Promise<void>
      
 预设置输入法应用横竖屏大小、位置、自定义避让区域以及热区。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/RlM3ru4RQ4WruX6joNtBtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/A2kvu5XeQdqkQ5nEA6l1cQ/note_3.0-zh-cn.png)       
        
 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED或FLG_FLOATING的面板。此接口兼容[adjustPanelRect](#adjustpanelrect12)的调用方法，若入参rect仅填写属性landscapeRect和portraitRect，则默认调用[adjustPanelRect](#adjustpanelrect12)。
        
@@ -3147,7 +3147,7 @@ updatePanelRectSync(flag: PanelFlag, rect: PanelRect): void
      
 预设置输入法应用横竖屏大小。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/bZssj-hKQn2teLKkjVxRXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/O_M8FuB-TJGTHnl_wJyheg/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[updatePanelRect](#updatepanelrect)。
        
@@ -3226,7 +3226,7 @@ updatePanelRectSync(flag: PanelFlag, rect: EnhancedPanelRect): void
      
 预设置输入法应用横竖屏大小、位置、自定义避让区域以及热区。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/vgnGJAq6Rlq3PaHTqqUfhw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/cGh-aGmiTOWoWK7bzB8mfA/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[updatePanelRect](#updatepanelrect)。
        
@@ -3313,7 +3313,7 @@ updateRegion(inputRegion: Array<window.Rect>): void
      
 更新当前状态下输入法面板内的热区。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/0_Mw77AmRUSV3wBs-9Y7bg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7q2TS4BlQ6q1jw9Mh1ZXGg/note_3.0-zh-cn.png)       
        
 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED或FLG_FLOATING的面板。
        
@@ -3440,7 +3440,7 @@ on(type: 'sizeChange', callback: SizeChangeCallback): void
      
 监听当前面板大小变化，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/eixE7OxdRR2pGMo12qCA9g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/PFGVSm9wTRayVxnzqPd9iA/note_3.0-zh-cn.png)       
        
 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED或FLG_FLOATING的面板。输入法通过adjustPanelRect等接口对面板大小进行调节时，系统会根据一定规则校验计算出最终的数值（例如超出屏幕等场景），输入法应用可通过该回调获取的真实面板大小，完成最终的面板布局刷新。
        
@@ -3571,7 +3571,7 @@ off(type: 'sizeChange', callback?: SizeChangeCallback): void
      
 取消监听当前面板大小变化，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/i3XXzLRSRg-6G_rG2YKhgw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/DKUXUuiaRfeKhmyUVl8ETw/note_3.0-zh-cn.png)       
        
 仅用于SOFT_KEYBOARD类型，状态为FLG_FIXED或FLG_FLOATING的面板。输入法通过adjustPanelRect等接口对面板大小进行调节时，系统会根据一定规则校验计算出最终的数值（例如超出屏幕等场景），输入法应用可通过该回调获取的真实面板大小，完成最终的面板布局刷新。
        
@@ -3843,7 +3843,7 @@ setKeepScreenOn(isKeepScreenOn: boolean): Promise<void>
      
 设置屏幕常亮。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/M4resphDTC-Pjl45v61NQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/QAwSpvRWQoGai4JI1Naa9w/note_3.0-zh-cn.png)       
        
         
 - 当键盘拉起时设置常亮生效，键盘关闭则自动失效。
@@ -4131,7 +4131,7 @@ hideKeyboard(callback: AsyncCallback<void>): void
      
 隐藏输入法。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/PxloJcPaSLCC7YhUmKc3YA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/YirK50yPT3m6yf5Y5MjVOQ/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.KeyboardController.hide](#hide9)替代。
       
@@ -4171,7 +4171,7 @@ hideKeyboard(): Promise<void>
      
 隐藏输入法。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/YjqJzlCZSquJ1OTbQHR6ag/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/qKl3EWRNTziPDUSVYTviCQ/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.KeyboardController.hide](#hide9)替代。
       
@@ -4397,7 +4397,7 @@ keyboardController.exitCurrentInputType().then(() => {
      
 自定义通信对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/_SvLgoQ-RrKdzdxNoUSl_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ao5mLKjlRte_hWmLYyQDNA/note_3.0-zh-cn.png)       
        
 开发者可通过注册此对象来接收已绑定当前输入法应用的编辑框应用所发送的自定义通信数据，接收到自定义通信数据时会触发此对象中[onMessage](#onmessage15)回调函数。
        
@@ -4417,7 +4417,7 @@ onMessage(msgId: string, msgParam?: ArrayBuffer): void
      
 接收已绑定当前输入法应用的编辑框应用发送的自定义数据回调函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/0G7aIIEjTdunq12vrMtBOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/wjWj90IeQZ6eSemZ_Q7XgA/note_3.0-zh-cn.png)       
        
 当已注册的[MessageHandler](#messagehandler15)接收到来自已绑定当前输入法应用的编辑框应用所发送的自定义通信数据时，会触发该回调函数。
        
@@ -4465,7 +4465,7 @@ onTerminated(): void
      
 监听对象终止回调函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LvP6VORTRv-W3M_iZE43rg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/yiEPKR5QTqqCfb56JE6JXg/note_3.0-zh-cn.png)       
        
 当应用注册新的[MessageHandler](#messagehandler15)对象时，会触发上一个已注册[MessageHandler](#messagehandler15)对象的[onTerminated](#onterminated15)回调函数。
        
@@ -4782,7 +4782,7 @@ getForwardSync(length:number): string
      
 获取光标前固定长度的文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/fsCzlRWLSwOGThNLisjPkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/0lQyVVp9StWRXxZAnQ_fFQ/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[getForward](#getforward9-1)。
       
@@ -4954,7 +4954,7 @@ getBackwardSync(length:number): string
      
 获取光标后固定长度的文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/XDDhLIp0QOmsbiKHOh6X5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/hBBsWHCxRHakqnrIZd2V9w/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[getBackward](#getbackward9)。
       
@@ -5138,7 +5138,7 @@ deleteForwardSync(length:number): void
      
 删除光标前固定长度的文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/77P2hbGwQ92eaK2oPvAKlQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/yOpU2ZtsTwSEZJaJAIrc4w/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[deleteForward](#deleteforward9)。
       
@@ -5311,7 +5311,7 @@ deleteBackwardSync(length:number): void
      
 删除光标后固定长度的文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/THMwhF06R2axbT26P1VRrg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/nCW0JZP6QDOC5O7gz_PwjA/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[deleteBackward](#deletebackward9-1)。
       
@@ -5483,7 +5483,7 @@ insertTextSync(text: string): void
      
 插入文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/PSpLDIdESV2Q6oJU1Pwy6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PA1d6GPQTdCa9D9oI61Cjw/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[insertText](#inserttext9-1)。
       
@@ -5627,7 +5627,7 @@ getEditorAttributeSync(): EditorAttribute
      
 获取编辑框属性值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/uW5omceoQwqNIO5yoJuh8w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/efx02q06SKSvEy8II_DP5Q/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[getEditorAttribute](#geteditorattribute9)。
       
@@ -5803,7 +5803,7 @@ moveCursorSync(direction: number): void
      
 移动光标。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/uXNN7xeHQOO0yqij_fozPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/MMsnyfyNQhOB-Hji4auZGw/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[moveCursor](#movecursor9)。
       
@@ -5971,7 +5971,7 @@ selectByRangeSync(range: Range): void
      
 根据索引范围选中文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/rmwSfWmHTgWa2Zqwzwkc2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/MulGWJHUQW6xF3p4XxopZw/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[selectByRange](#selectbyrange10)。
       
@@ -6130,7 +6130,7 @@ selectByMovementSync(movement: Movement): void
      
 根据光标移动方向选中文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/kHlWPqpBQlqtqXGrL1rNaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zf0JEVFYT2CW7eXsQWc4og/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[selectByMovement](#selectbymovement10-1)。
       
@@ -6272,7 +6272,7 @@ getTextIndexAtCursorSync(): number
      
 获取光标所在处的文本索引。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/SIlNZkZsTn-r_srC5FM1IQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/5iA8fYQdS7iusqlsbQwJmw/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[getTextIndexAtCursor](#gettextindexatcursor10)。
       
@@ -6321,7 +6321,7 @@ sendExtendAction(action: ExtendAction, callback: AsyncCallback<void>): void
      
 使用场景：输入法应用需要触发编辑框的扩展编辑功能。例如：用户点击键盘上的剪切按钮时发送CUT操作；用户点击复制按钮时发送COPY操作；用户点击粘贴按钮时发送PASTE操作；用户点击全选按钮时发送SELECT_ALL操作；自定义工具栏中集成编辑快捷操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/mHctQrinTRyHOfwysslVgQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/I2SvLL5TS5ecacXtAqHqvw/note_3.0-zh-cn.png)       
        
 输入法应用调用该接口向编辑框发送扩展编辑操作，编辑框监听相应事件[on('handleExtendAction')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethod#onhandleextendaction10)，从而进一步做出处理。
        
@@ -6381,7 +6381,7 @@ sendExtendAction(action: ExtendAction): Promise<void>
      
 发送扩展编辑操作。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/w49S-TTNR9ep67tfEwH_Ng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/D6a-kz1QRDeluqYB3xiuuA/note_3.0-zh-cn.png)       
        
 输入法应用调用该接口向编辑框发送扩展编辑操作，编辑框监听相应事件[on('handleExtendAction')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethod#onhandleextendaction10)，从而进一步做出处理。
        
@@ -6447,7 +6447,7 @@ sendPrivateCommand(commandData: Record<string, CommandDataType>): Promise<void>
      
 发送私有数据至需要与输入法应用通信的系统其他部分。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/MbsVUPUMQsGNbAd64dDFSA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/dIYsJ-kLRDSuPaSci52Ktg/note_3.0-zh-cn.png)       
        
         
 - 私有数据通道是系统预置输入法应用与系统特定组件（如文本框、桌面应用等）的通信机制，常用于设备级厂商在特定设备上实现自定义的输入法功能。
@@ -6526,7 +6526,7 @@ getCallingWindowInfo(): Promise<WindowInfo>
      
 获取当前拉起输入法的输入框所在应用窗口信息。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/a5WsSz7IRV-4nek_ktQeyw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/nCDmOHEoTFWvx5M5EhjksQ/note_3.0-zh-cn.png)       
        
 本接口仅适用于适配使用[Panel](#panel10)作为软键盘窗口的输入法应用。
       
@@ -6658,7 +6658,7 @@ setPreviewTextSync(text: string, range: Range): void
      
 设置预上屏文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/BUEsz0ZlT7e3YtvL_Y1j3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/7sIFhpHvRi2r_r07NvfTuw/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[setPreviewText](#setpreviewtext12)。
       
@@ -6725,7 +6725,7 @@ finishTextPreview(): Promise<void>
      
 结束预上屏。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/9zK1lBe8Ss2mxEodfpy1uA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/T8iWnx8ZRxOltnyMFfuUjw/note_3.0-zh-cn.png)       
        
 若当前输入框已有预上屏状态文本，调用此接口后，预上屏内容将被系统正式上屏。
       
@@ -6777,7 +6777,7 @@ finishTextPreviewSync(): void
      
 结束预上屏。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/GeoNCMMvSAuS57Rcg1L6IQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/cUdrhu5kR--F74Y8cHfWhg/note_3.0-zh-cn.png)       
        
 同步接口阻塞主线程，容易影响UI交互，需谨慎使用。建议优先使用对应的异步接口[finishTextPreview](#finishtextpreview12)。
        
@@ -6815,7 +6815,7 @@ sendMessage(msgId: string, msgParam?: ArrayBuffer): Promise<void>
      
 发送自定义通信至已绑定当前输入法应用的编辑框应用。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2_fBJPIeQ-6YxSm7gKbhRA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/KZbveJdxTNaqcRpObxvaNg/note_3.0-zh-cn.png)       
        
 该接口需要编辑框与输入法绑定并进入编辑状态，且输入法应用处于完整体验模式时才能调用。
        
@@ -6891,7 +6891,7 @@ recvMessage(msgHandler?: MessageHandler): void;
      
 注册或取消注册MessageHandler。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/MDaIAHOjQO-I5knpDpOWMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/6bAnu-tjQnuSFW0ES6QAbw/note_3.0-zh-cn.png)       
        
 [MessageHandler](#messagehandler15)对象全局唯一，多次注册仅保留最后一次注册的对象及有效性，并触发上一个已注册对象的[onTerminated](#onterminated15)回调函数。
        
@@ -6983,7 +6983,7 @@ Capability not supported. Possible causes: 1. The hardware does not support the 
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/G8bLesCDSvaSZRw3zW7ANQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/qHc1Cl4oQte5dQohFtiFzA/caution_3.0-zh-cn.png)       
        
 从API version 20 开始，错误码801 Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported.被移除。
       
@@ -7030,7 +7030,7 @@ on(type: 'attachOptionsDidChange', callback: Callback<AttachOptions>): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/5GmhtFJORzGqSZK00xe0tw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/43xWq1OWSjy8T6Umv6oJTw/caution_3.0-zh-cn.png)       
        
 从API version 20 开始，错误码801 Capability not supported. Possible causes: 1. The hardware does not support the capability; 2. The chip does not support the capability; 3. A dependent service feature is not supported.被移除。
       
@@ -7499,7 +7499,7 @@ console.info(`attachOptionsDidChange unsubscribed from attachOptionsDidChange`);
      
 下列API示例中都需使用[on('inputStart')](#oninputstartdeprecated)回调获取到TextInputClient实例，再通过此实例调用对应方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/g6EMOQ0sRrKyQ5u-btPz6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/x2FX_TYrSDGWAo2pUOEV3w/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[InputClient](#inputclient9)替代。
       
@@ -7519,7 +7519,7 @@ getForward(length:number, callback: AsyncCallback<string>): void
      
 使用后效果：成功时返回光标前指定长度的文本字符串，输入法应用可据此更新候选词或输入建议。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/yPnnZ7ICSNqOHrk-ktOKXQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/SN1CGnVpRW2hAeVuTvXXHQ/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.getForward](#getforward9)替代。
       
@@ -7562,7 +7562,7 @@ getForward(length:number): Promise<string>
      
 获取光标前固定长度的文本。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/kpv_khoHTnqaSqxzAJ82uQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/_dh8lDOeS0K2jr1CkdLPXg/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.getForward](#getforward9-1)替代。
       
@@ -7611,7 +7611,7 @@ getBackward(length:number, callback: AsyncCallback<string>): void
      
 获取光标后固定长度的文本。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/5FsTi5NQQuGAF0mNi0N3gQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/djWSrRsBQN64Cod1mX7O6g/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.getBackward](#getbackward9)替代。
       
@@ -7654,9 +7654,9 @@ getBackward(length:number): Promise<string>
      
 获取光标后固定长度的文本。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/uviQftG7RVCylXponkomHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/NNGw6FR1TvewJfKAGbDhYQ/note_3.0-zh-cn.png)       
        
-从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.getBackward](#getbackward9)替代。
+从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.getBackward](#getbackward9-1)替代。
       
      
      
@@ -7707,7 +7707,7 @@ deleteForward(length:number, callback: AsyncCallback<boolean>): void
      
 使用后效果：成功时返回true，编辑框中光标前指定长度的文本被删除。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/PlgrsE4PSmSV03Zgx5j14A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/DXD-OoNsQOy9ACHGs4tpzA/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.deleteForward](#deleteforward9)替代。
       
@@ -7754,7 +7754,7 @@ deleteForward(length:number): Promise<boolean>
      
 删除光标前固定长度的文本。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/iu2HU6CvSGW1BFXJgzptAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Scenbf0dS0OGROTrQSqPzw/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.deleteForward](#deleteforward9)替代。
       
@@ -7811,7 +7811,7 @@ deleteBackward(length:number, callback: AsyncCallback<boolean>): void
      
 使用后效果：成功时返回true，编辑框中光标后指定长度的文本被删除。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/hoqKv_5bQmOWQT54Nh3DPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/mE3kkkdsT2mqESZ_ZLKkNg/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.deleteBackward](#deletebackward9)替代。
       
@@ -7858,7 +7858,7 @@ deleteBackward(length:number): Promise<boolean>
      
 删除光标后固定长度的文本。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/y12KBGFhS1e403VWXMpL5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/LCga0SNpTvqRasnSGpRWpw/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.deleteBackward](#deletebackward9)替代。
       
@@ -7911,7 +7911,7 @@ sendKeyFunction(action: number, callback: AsyncCallback<boolean>): void
      
 发送功能键。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/-5O6Z1LxTBmmY5q8uouSuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/6bS86e_XS7O8WfhNVgjO7g/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.sendKeyFunction](#sendkeyfunction9)替代。
       
@@ -7964,7 +7964,7 @@ sendKeyFunction(action: number): Promise<boolean>
      
 发送功能键。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/a-R-t5TnQ7SWxLv3Xw0o0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/BYmrkRmKSg6992eWNAo0Zw/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.sendKeyFunction](#sendkeyfunction9)替代。
       
@@ -8027,7 +8027,7 @@ insertText(text:string, callback: AsyncCallback<boolean>): void
      
 使用后效果：成功时返回true，文本已插入到编辑框光标位置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/nRVW14edQ7qD2owXR3giPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/iPrOWVojRTePb30R02MMbg/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.insertText](#inserttext9)替代。
       
@@ -8073,7 +8073,7 @@ insertText(text:string): Promise<boolean>
      
 插入文本。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/BerCuNEfRmKZkq_fBm52oA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/F6NkBcryR62r6vNhNS0bQA/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.insertText](#inserttext9)替代。
       
@@ -8129,7 +8129,7 @@ getEditorAttribute(callback: AsyncCallback<EditorAttribute>): void
      
 使用后效果：返回编辑框属性信息（包括inputPattern输入类型和enterKeyType回车键类型），输入法应用据此调整键盘布局。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/SHLC5HfJRcOngNt9G2HZ2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/v0uPL3PhREihLvOjodYQfw/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.getEditorAttribute](#geteditorattribute9)替代。
       
@@ -8172,7 +8172,7 @@ getEditorAttribute(): Promise<EditorAttribute>
      
 获取编辑框属性值。使用promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/z9e-M7fnSbK2zuwb-ClUaQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/blJsww-UTgim6udrGfqhww/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.getEditorAttribute](#geteditorattribute9)替代。
       

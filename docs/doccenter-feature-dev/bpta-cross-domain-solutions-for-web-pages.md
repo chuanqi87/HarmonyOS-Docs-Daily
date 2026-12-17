@@ -95,7 +95,7 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
   })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/JTEhHCdSQ_e8evqNGHafEw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/SqHB3yXRTRi6qMn2yXa6lw/note_3.0-zh-cn.png) 
 
 使用setPathAllowingUniversalAccess需确保该路径可信任，并与用户文件隔离。
  
@@ -122,7 +122,7 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
 
 - 代理请求：在WebView中设置拦截器拦截Web页面发起的跨域请求，使用[rcp（数据请求）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-rcp)代理请求到目标远程服务器。rcp与远程服务器的通信不受浏览器限制，因此可以接收到服务器的响应结果，但将结果传回WebView时仍需配置跨域响应头来解决跨域问题。
 图1 代理请求方案流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Bwh_s5nhQc-YPHxoWyChVw/zh-cn_image_0000002451165758.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/yFQAQuAhS2KO-ouVeU2mhQ/zh-cn_image_0000002807107268.png)
  
 
  

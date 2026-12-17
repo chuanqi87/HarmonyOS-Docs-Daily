@@ -42,7 +42,7 @@
 
 - 账号持有者账号登录[应用推广引擎](https://developer.huawei.com/consumer/cn/service/apcs/aggrowth/chassis/workbench)。
 
-- 点击右上角-账号管理-新增按钮。若您的账号已被账号持有者授予过其他权限，请找到对应的华为账号，编辑权限即可。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/U5fEQzN5Sc2NSO_TJfW0WA/zh-cn_image_0000002658513729.png)
+- 点击右上角-账号管理-新增按钮。若您的账号已被账号持有者授予过其他权限，请找到对应的华为账号，编辑权限即可。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/u4hYPSSMQdWZpcE5GUc8Jw/zh-cn_image_0000002658513729.png)
 
 - 填写需增加协作者对应权限的账号id（手机号/邮箱），勾选内容推广，预约宣发权限，选择授权应用，并保存。
 
@@ -59,15 +59,15 @@
  
 
 - 进入内容预约服务页面：
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/LCgzKtBFRBSUJM_wrGVdVQ/zh-cn_image_0000002628434348.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Ft0v06xdQ0aWJDQFPGgLMw/zh-cn_image_0000002628434348.png)
  
 
 - 点击“新增发布”。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Evyul3k9S5CQLglBaPMZtw/zh-cn_image_0000002658633673.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/nf4TunrhTQGpd2_7XdcoIQ/zh-cn_image_0000002658633673.png)
  
 
 - 选择内容预约。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/ebWyusKuSjiGl86AdL_ocw/zh-cn_image_0000002628274446.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/pyfuvpLiQ1KLZXMRaCbyTQ/zh-cn_image_0000002628274446.png)
  
 
 - 选择已上架应用创建任务，填写相关信息。
@@ -136,17 +136,19 @@
   
  
  | 
-封面图片
+封面图片/封面视频
    | 
 必填项，用于在内容卡片上展示。
  
-支持上传PNG、JPEG、JPG格式文件，大小不超过 500 KB，尺寸 1920*1080像素（请确保宽高比16:9）。
+图片支持上传PNG、JPEG、JPG格式文件，大小不超过 500 KB，尺寸 1920*1080像素（请确保宽高比16:9）。
+ 
+视频为选填项，规格支持MP4、MOV格式，大小请在120s内300M以内，建议尺寸1920*1080。
  
  说明： 
 
 输出样式：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/HSdeFBLnRqqn_EfMiWmurw/zh-cn_image_0000002657355197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/hwPKZPB_Q3e7KSoPftKRlg/zh-cn_image_0000002657355197.png)
  
 
  
@@ -154,7 +156,7 @@
  
 应用页/游戏页：
  
-①黄色区域为图片的重心。
+①黄色区域为素材的重心。
  
 ②红色区域为标题和内容介绍放置区域，系统会自动生成蒙层+模糊效果。
  
@@ -164,23 +166,23 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/xVHL1itMRI6bK7zRGijYWw/zh-cn_image_0000002671495828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/eUTdEvKLT0aFc3aiuP9X0Q/zh-cn_image_0000002671495828.png)
  
 
  
 上线效果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/buba8uVnSreI4MzzSyEcmA/zh-cn_image_0000002627155852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/fZj3nZxNRmqFg4eoOT9GUQ/zh-cn_image_0000002627155852.png)
  
 
  
 应用详情页：
  
-①黄色区域为图片的重心。
+①黄色区域为素材的重心。
  
 ②红黑色区域为标题和内容介绍放置区域，系统会自动生成蒙层+模糊效果。
  
-③蓝色区域为图片的辅助区域，左/右上角出现截断。
+③蓝色区域为素材的辅助区域，左/右上角出现截断。
  
 
  
@@ -188,9 +190,7 @@
  
 上线效果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/qb9hdRV6QdixVcSNLp5RMQ/zh-cn_image_0000002626995942.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/2IB6kaKQR4y6TcwaW403ZA/zh-cn_image_0000002626995942.png)
  
 
  
@@ -198,41 +198,41 @@
   
  
  | 
-详情页图片
+详情页图片/详情页视频
    | 
 必填项，用于在内容详情页上展示。
  
-支持上传PNG、JPEG、JPG格式文件，大小不超过 500 KB，尺寸1080*1920像素（请确保宽高比9:16）。
+图片支持上传PNG、JPEG、JPG格式文件，大小不超过 500 KB，尺寸1080*1920像素（请确保宽高比9:16）。
+ 
+视频为选填项，规格支持MP4、MOV格式，大小请在120s内300M以内，建议尺寸1080*1920
  
  说明： 
 
 输出样式：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/A__OExJ9S8-d8m9EoYqURA/zh-cn_image_0000002657355199.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/bpIO9QbEQyuxaLCDQvx0wA/zh-cn_image_0000002657355199.png)
  
 
  
 设计规范要求：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/QC6aL_PFTl67VehaOVf8yA/zh-cn_image_0000002657235251.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/zjHY0b7cQZCJVzTYEfRIfQ/zh-cn_image_0000002657235251.png)
  
-①蓝色区域为图片的辅助区域，会出现截断。
+①蓝色区域为素材的辅助区域，会出现截断。
  
-②黄色区域为图片的重心。
+②黄色区域为素材的重心。
  
-③红色区域作为底部区域一般会有标题或者应用列表，系统会自动生成蒙层+模糊效果，文字应避开该区域。
+③红色区域作为底部区域一般会有标题或者应用列表，系统会自动生成蒙层+模糊效果，内容主体应避开该区域。
  
 
  
 上线效果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/SU-L1uzVT86jnVqGQ5wRSg/zh-cn_image_0000002627155854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/CzVzRgn9R-e07Av3vkrgqQ/zh-cn_image_0000002627155854.png)
  
 
  
  
- 
-
   
  
  | 
@@ -258,7 +258,7 @@
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/CDW8os9LSPa7vez3Lmxe1Q/zh-cn_image_0000002754506787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/5N5qzmYjRpS_8E0TD2yLJw/zh-cn_image_0000002754506787.png)
  
 
  
@@ -272,14 +272,14 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/UeD2BY_qTjSJWju6WtFTAg/zh-cn_image_0000002754467505.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/tUvM1KmeQwWbPa-SQoUsDQ/zh-cn_image_0000002754467505.png)
  
 []()[]()
 #### [h2]暂停内容预约任务
 
 在内容预约管理台处，找到想要暂停的预约发布任务，点击任务左侧按钮置灰即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ANfBloB0Q-WkIlfJfxbRqw/zh-cn_image_0000002657235253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/QOFLexTITXuuMGhMj4HExg/zh-cn_image_0000002657235253.png)
  
  
 
@@ -291,7 +291,7 @@
 
 在内容预约管理台处，找到想要重启的预约发布任务，点击任务左侧按钮变蓝即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/QH97SOSVSpqROEH_6Fdzdg/zh-cn_image_0000002627155856.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/apexCsDDQP232k_p_5GvJg/zh-cn_image_0000002627155856.png)
  
  
 
@@ -301,11 +301,11 @@
 
 在预约发布管理台处，找到被驳回的内容预约项目，最右侧操作栏有【查看报告】按钮。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/z93t1bHTRtyoKrVHwBTL7w/zh-cn_image_0000002724953240.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Rl9_wm2YR4WcqI-TXh_3Jw/zh-cn_image_0000002724953240.png)
  
 点击查看报告即可查看驳回原因。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/t9HNAntVQbeRQZRgc2oElw/zh-cn_image_0000002754672989.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/gR698v5HTia0gz2GTee1Mw/zh-cn_image_0000002754672989.png)
  
  
 []()[]()
@@ -317,7 +317,7 @@
 
 在预约发布管理台处，找到想要删除的预约发布项目，点击“删除”即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/fqmSHF91Ro-IL23SLNvzDg/zh-cn_image_0000002626995948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/SZRHcl32TL6AhYl1HuPxYg/zh-cn_image_0000002626995948.png)
  
  
 
@@ -327,7 +327,7 @@
 
 您可以在[数据分析](https://developer.huawei.com/consumer/cn/service/apcs/aggrowth/chassis/resources/scheduledService/analysis)页面，对已创建的预约发布任务进行数据分析和导出。当前支持应用、日期、任务维度的检索，查询预约量、展示量、取消预约量以及预约率的数据和趋势。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/VkgtVFhFTyCu7tYtI-taBA/zh-cn_image_0000002657355203.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Juz6fRftQJy1R5-fVHvMyA/zh-cn_image_0000002657355203.png)
  
  
 
@@ -338,3 +338,8 @@
 1.为什么创建内容预约任务时选不到我的应用？
  
 开发者您好，一般有两种情况：1.您的应用在[开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home)状态异常，请确认应用是已经正常上架的状态。2.您登录应用推广引擎的开发者账号没有权限，请用主账号或有授权的账号创建内容预约任务。
+ 
+ 
+2.如何获取deeplink？
+ 
+开发者您好，可以参考[使用Deep Linking实现应用间跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/deep-linking-startup)，构建deeplink。

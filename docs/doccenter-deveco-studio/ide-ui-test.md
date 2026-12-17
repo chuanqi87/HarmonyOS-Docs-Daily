@@ -29,9 +29,9 @@ DevEco Studio支持黑盒覆盖率测试，不需要开发测试用例，将编�
 
 从DevEco Studio 5.1.0 Release版本开始，支持自定义参与覆盖率测试的文件。在工程目录下创建coverage-filter.json5文件，在文件中配置相关字段，DevEco Studio编译插桩时将按照coverage-filter.json5文件中的配置进行过滤。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/fjHOnEPGRd-HThmoJzXIWQ/zh-cn_image_0000002779406754.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/DNjA7MotT2uGuoth6QKTog/zh-cn_image_0000002793022704.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/6VnjukAER4ORa8MMSKsBPQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ibdWahdGSNy9ATdk6nfAbg/note_3.0-zh-cn.png) 
 
 修改配置文件后不会触发增量编译，需要重新编译插桩再测试。
  
@@ -215,7 +215,7 @@ export default EntryAbility;
 - 方式一：通过DevEco Studio进行编译与安装，从DevEco Studio 6.0.2 Beta1版本开始支持。
 
 - 点击菜单栏Run > Edit Configurations > Diagnostics，勾选Black Coverage，开启黑盒覆盖率测试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/I1zTrS4sQwKBvbJ1JHZ8Iw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/gN7g8jeVSnKO_KABtATVSA/note_3.0-zh-cn.png) 
 
 
 - 调试场景下，该配置不生效，运行的是未插桩的应用。
@@ -225,10 +225,10 @@ export default EntryAbility;
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/iSFeicWsSW6DM5xM5rFZ5w/zh-cn_image_0000002779406758.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/pcs2oaSiSHOvRSamTFpdvA/zh-cn_image_0000002821742643.png)
  
 
-- 点击工具栏![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/JhpsxBRsTN-QD_pJ7B1rBA/zh-cn_image_0000002779406766.png)，DevEco Studio会启动编译插桩，并推包安装到设备上。
+- 点击工具栏![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_-CyQq4nTnujWnpVuFSxbA/zh-cn_image_0000002792862732.png)，DevEco Studio会启动编译插桩，并推包安装到设备上。
 
  
 
@@ -242,10 +242,10 @@ hvigorw --mode module -p module={moduleName@targetName} -p product={productName}
 
 - moduleName：执行测试的模块。
 
-- targetName/productName：当前生效的target/product，可以通过点击DevEco Studio右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/mgLPw0rfSJyCxyxynBw8LQ/zh-cn_image_0000002779406752.png)图标进行查看。
+- targetName/productName：当前生效的target/product，可以通过点击DevEco Studio右上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/TfkQa7vDTzq3X3fZuj7Tkg/zh-cn_image_0000002821742647.png)图标进行查看。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/gBAQv_uKRoig__oLe12r6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/xreimbNgQ72eeEBYy-CLuw/note_3.0-zh-cn.png) 
 
 如果HAP依赖HSP，需要单独编译HSP，将以上命令的assembleHap替换为assembleHsp即可。
  
@@ -299,7 +299,7 @@ context.eventHub.emit('coverage');
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/1io7biGURQ-37PGGMAEEVA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/mVhuiGj0Q8uy3BFo781aNQ/note_3.0-zh-cn.png) 
 
 从API 13开始，如果用户使用最近任务列表一键清理来关闭应用，将不会执行onDestroy()回调，导致获取不到覆盖率数据。
  
@@ -323,7 +323,7 @@ hdc file recv -b {bundleName} ls ./data/storage/el2/base/haps/{moduleName}/cache
 - LocalPath：数据在电脑本地存放的路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qxuQyrhcTnCct1KHzk3yHQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/OLQstcbzQFK2Qpn7SVh9Mg/note_3.0-zh-cn.png) 
 
 在多模块相互跳转的场景下，只需要取最后退出的模块下生成的覆盖率数据json文件，但特殊场景下如多模块无跳转关系，则需要取每个独立模块下生成的覆盖率数据json文件。
  
@@ -345,7 +345,7 @@ hvigorw collectCoverage -p projectPath={projectPath} -p reportPath={reportPath} 
 - patchPath：可选参数，指定代码补丁文件路径，用于统计增量代码覆盖率。仅支持绝对路径，后缀必须为.patch或.diff，可以通过git diff等命令生成。从26.0.0版本开始支持。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/3cxPkSHgSACxdfkgYg1gHQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/z647vUk3RgWWfiZ-ImDQ0w/note_3.0-zh-cn.png) 
 
 在多模块相互跳转的场景下，需要取各模块的init_coverage.json文件路径，与bjc_cov_yyyyMMdd_HHmmss_SSS.json文件通过#拼接生成coverageFile参数。
  
@@ -353,7 +353,7 @@ hvigorw collectCoverage -p projectPath={projectPath} -p reportPath={reportPath} 
  
 
 - 在本地找到报告文件路径并在浏览器中打开，查看代码覆盖率详情，关于覆盖率的计算方式请参考[查看覆盖率报告](#section10394362109)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/eMHCNamOQvmPJdhtEnDoDw/zh-cn_image_0000002779406760.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/lzapaDFHS5KGQRTouU27yQ/zh-cn_image_0000002792862744.png)
  
 
  
@@ -379,7 +379,7 @@ hvigorw collectCoverage -p projectPath={projectPath} -p reportPath={reportPath} 
 - 行覆盖率（Lines）：每个可执行代码行是否都已执行。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/hfTJ1gRGRDehktYHPzG0qw/zh-cn_image_0000002808766327.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/e-ql-vneQ9eM4i7lKJaSLg/zh-cn_image_0000002821822643.png)
  
 以下是关于三个测量维度的细节说明：
  
@@ -401,7 +401,7 @@ hvigorw collectCoverage -p projectPath={projectPath} -p reportPath={reportPath} 
 - 方法内，如果某行只包含标点符号}、}) 或 }); ，会被视为非可执行行（+0）。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/RqGF37oaT8iNgmZb9JIbwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/QRyVTcR4QDO7MOtNpkfq9Q/note_3.0-zh-cn.png) 
 
 箭头函数在方法内时，可以正常统计覆盖率，如果作为参数声明，则无法统计该行覆盖率。
  
@@ -471,7 +471,7 @@ foo(1, bar());                       // +0  方法外不统计
 - 绿色：语句/函数覆盖。
 
 - Nx：表示当前可执行代码行被执行了N次。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ugpKog96SSGaFVX7kkE8tg/zh-cn_image_0000002779566742.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/EH-3DWObRi-lUn_bjCBG6w/zh-cn_image_0000002792862742.png)
  
 
  
@@ -479,7 +479,7 @@ foo(1, bar());                       // +0  方法外不统计
 - 通过注释语法忽略指定代码
 代码中的某些分支可能很难、甚至无法测试，DevEco Studio提供了instrument ignore * 语法来进行忽略，使得某些代码不计入覆盖率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/FqYvytYGQX-TnVV3P82u5w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/a09MXTQmQqmSad5K4vE1Uw/note_3.0-zh-cn.png) 
 
 使用时需先清除缓存，点击菜单栏Build -> Clean Project。
  
@@ -624,7 +624,7 @@ regions是一个可执行行数组，数组可能有一个元素、两个元素�
  
 
 - 如果方法内没有任何实现，是个空方法，则regions数组只有一个元素，即方法对应的代码区域，示例如下。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Byd0ReRGQMiluLoDsm0XDA/zh-cn_image_0000002779566750.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/uDI8o_0tSBSKZh3csC0lrw/zh-cn_image_0000002793022702.png)
  
 ```json5
 {
@@ -649,7 +649,7 @@ regions是一个可执行行数组，数组可能有一个元素、两个元素�
  
 
 - 如果方法内只有一个代码区域，则regions数组有两个元素，示例如下。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ICxHKSwJRUCmxtIaNG6drQ/zh-cn_image_0000002808886409.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/B7hH2IP8Th2vSSQOPKGTfg/zh-cn_image_0000002821742637.png)
  
 ```json5
 {
@@ -686,7 +686,7 @@ regions是一个可执行行数组，数组可能有一个元素、两个元素�
  
 
 - 如果方法内存在多个代码区域，则每新增一个代码区域，regions数组就增加一个元素，示例如下。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ZDds3XCMSVaxFwDn9HEulg/zh-cn_image_0000002808766329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/05X6EpM6TweOeBeW8oSc0g/zh-cn_image_0000002821822645.png)
  
 ```json5
 {
@@ -763,7 +763,7 @@ branches是个分支数组，会将if和switch case这种条件判断语句相�
  
 示例一：调用eeee(2)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/k8QubfoQTkOElMRWBQpUqA/zh-cn_image_0000002779406764.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/O5l7tSsDTyeEkvJbUMfzlQ/zh-cn_image_0000002821742649.png)
  
 ```json5
 {
@@ -847,7 +847,7 @@ branches是个分支数组，会将if和switch case这种条件判断语句相�
  
 示例二：调用bbb(2)和bbb(-1)，该方法触发两次。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/XGZo81mDQ8e57Q9FhsmZQQ/zh-cn_image_0000002779566730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/lQ7uaPj2S2e1tqwJO6Vu2Q/zh-cn_image_0000002821822639.png)
  
 branches的0号元素，对应12行，trueCount和falseCount都为1，表示该行触发了两次，一次满足条件，一次不满条件。
  
@@ -911,7 +911,7 @@ branches的0号元素，对应12行，trueCount和falseCount都为1，表示该�
 - []()[]()exeLine
 exeLine记录了所有可执行行的行号，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ztj2k1ZxTMa_99qm4cBVTg/zh-cn_image_0000002808886411.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/_8gIWm9sQhuRW0ljJ5lkFQ/zh-cn_image_0000002793022698.png)
  
 生成的exeLine为：
  

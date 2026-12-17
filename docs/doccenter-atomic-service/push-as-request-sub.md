@@ -21,7 +21,7 @@
 
 一次性订阅消息弹窗样式请参考如下示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/hjachSM9TPm5cwgT-Q93TQ/zh-cn_image_0000002507373129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/JSxtwocERfGtXkL-VEZnRw/zh-cn_image_0000002507373129.png)
  
 一次性订阅消息弹窗中包含以下信息：
  
@@ -41,7 +41,7 @@
 - 不允许：代表用户不允许本次订阅，您无法向用户发送模板对应的消息，下次针对同样的模板发起消息订阅时仍弹出弹窗，请求用户授权。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/1IjFnZOHQmu3dmTNeKEQEQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/dim5MtOySJmjuHfuzta1GQ/note_3.0-zh-cn.png) 
 
 当用户勾选“总是保持以上选择”之后，下次订阅调用[serviceNotification.requestSubscribeNotification](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-servicenotification#servicenotificationrequestsubscribenotification)()不会弹窗，保持之前的选择，修改选择需要打开元服务通知管理设置页进行修改。
  
@@ -49,7 +49,7 @@
  
 长期订阅消息弹窗样式请参考如下示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/IDpwQc-sR--2O-s4YO49zg/zh-cn_image_0000002507493211.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Ab49LINxTr6LFavZ1fUPLA/zh-cn_image_0000002507493211.png)
  
 长期订阅消息弹窗中包含以下信息：
  
@@ -103,7 +103,7 @@ export default class EntryAbility extends UIAbility {
       // entityIds请替换为待订阅的模板ID
       let entityIds: string[] = ['13B6000E24008000', '13B90C82D3802680'];
       let type: serviceNotification.SubscribeNotificationType =
-        serviceNotification.SubscribeNotificationType.SUBSCRIBE_WITH_OS_DISTRIBUTED_ACCOUNT;
+        serviceNotification.SubscribeNotificationType.SUBSCRIBE_WITH_HUAWEI_ID;
       const res: serviceNotification.RequestResult =
         await serviceNotification.requestSubscribeNotification(this.context, entityIds, type);
       hilog.info(0x0000, 'testTag', 'Succeeded in requesting serviceNotification: %{public}s',
@@ -129,7 +129,7 @@ export default class EntryAbility extends UIAbility {
  
 
 - entityIds：订阅模板的id，请使用在服务通知中领用的模板ID。单次可订阅模板最多不超过3个。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/SiOrnkbbRKSOH1L0EsvuRg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/gwDnN7FXSCe_ZIkE9D_LqQ/note_3.0-zh-cn.png) 
 
 
 - 一个订阅请求中不可以使用相同模板标题的模板ID。若一个订阅请求中包含多个相同模板标题的模板ID，订阅弹窗面板仅保留第一个模板ID，被过滤的模板ID订阅结果为FILTERED。
@@ -140,7 +140,7 @@ export default class EntryAbility extends UIAbility {
 
  
 
-- type：订阅类型，元服务仅支持基于账号订阅，固定类型为SUBSCRIBE_WITH_OS_DISTRIBUTED_ACCOUNT。详情见[SubscribeNotificationType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-servicenotification#subscribenotificationtype)。
+- type：订阅类型，元服务仅支持基于账号订阅，固定类型为SUBSCRIBE_WITH_HUAWEI_ID。详情见[SubscribeNotificationType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-servicenotification#subscribenotificationtype)。
 
 - res：订阅操作返回的结果。值包括'ACCEPTED'、'REJECTED'、'FILTERED'、'BANNED'、'UNKNOWN'。
 []()[]()'ACCEPTED'表示用户同意订阅该条模板ID对应的通知模板。

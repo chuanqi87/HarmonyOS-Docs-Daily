@@ -15,7 +15,7 @@
  
 使用方式：在编辑器内选中需要删除的标识符对象，右键单击重构，选择安全删除，单击确认后将自动检查当前对象在代码中被引用的情况，点击查看引用可查看具体使用的代码内容，点击删除将直接删除该对象的定义。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/svhNiD7ER5WKGlObW_lixw/zh-cn_image_0000002820721037.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/morv4chRQgmUF3Akfv_1Pg/zh-cn_image_0000002798591280.png)
  
  
 []()[]()
@@ -25,11 +25,11 @@
  
 使用方式：选中需要重新命名的标识符（变量、类、接口、函数等），右键单击重构 > 重命名（或快捷键Shift+F6），在弹框中输入新的标识符名称，点击重命名完成变量重命名。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ES3BE92yQb-N8hNY7M9hdw/zh-cn_image_0000002820681029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/e1IDZlHyT_mfTFZi63ADmg/zh-cn_image_0000002827191127.png)
  
 代码重命名支持预览功能。在重命名弹窗中点击预览，编辑器左侧的预览列表中查看变量被引用的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/PQm0a8KVT7ugmYgZL1Cx1Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/109rC-4KQF6od5GMGV5xDA/note_3.0-zh-cn.png) 
 
 若ArkTS文件中存在C++接口调用，使用Rename进行重命名时，C++文件中涉及的函数名也会被重命名。
  
@@ -43,27 +43,27 @@
  
 
 - 将选中的表达式提取为变量（Variable）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/22LcThvFQSeR7jqmK8IOOQ/zh-cn_image_0000002820681037.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/HWgRq8AARrqMDadiSVUHzw/zh-cn_image_0000002798591288.gif)
  
 
 - 将选中的单行表达式提取为常量（Constant）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/VYD2PMIfRVmdUPEZ_eByIA/zh-cn_image_0000002792001068.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/thKrPueZStaQPbOhFaAxCg/zh-cn_image_0000002827031169.gif)
  
 
 - 将选中颜色、字体、间距和图标提取为资源（Resource）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/5bRK5BBlSWSPGeaKdldzzQ/zh-cn_image_0000002791841094.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Jb6zWFZtTieBfxkxT5Vh9A/zh-cn_image_0000002827031171.gif)
  
 
 - 将选中的代码块或完整语句提取为方法/函数（Method）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/uuDGud8hTTqvDzPHX24heQ/zh-cn_image_0000002820681025.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/RqxFgvQwQXW2mwzlLjoEJQ/zh-cn_image_0000002798591286.gif)
  
 在ArkTS语言中，也支持将组件调用代码块提取为@Builder装饰器装饰方法，组件属性调用表达式则可提取为@Styles或@Extend装饰器装饰方法。选中需要提取的组件或属性，右键单击重构，选择提取函数，组件私有属性可提取为@Extend装饰的方法，通用属性可提取为@Styles或@Extend装饰的方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/YiUyr5PYRKSIaeGMjyaOoA/zh-cn_image_0000002791841108.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Ux5TYEIqRCqYQsTQ2KGtoA/zh-cn_image_0000002798591282.gif)
  
 
 - 将选中的对象自变量提取为接口（Interface）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ap0y-WGTQuiyMAXtVclZOQ/zh-cn_image_0000002792001080.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/pTb0dqmzSq-hyyHTyIut8A/zh-cn_image_0000002798591284.gif)
  
 
  
@@ -205,7 +205,7 @@ JS/TS/ArkTS
  
 编辑器内选择需要转换的代码区域，右键单击重构 > 代码操作，选择Swap if branches，对原有if条件取反，并交换if-else原代码块顺序。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/KDo9yzKNTn6XW9BhsQRj2Q/zh-cn_image_0000002792001074.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ZYjUD_dyTaGbe33r75sf7g/zh-cn_image_0000002827031177.gif)
  
  
 []()[]()
@@ -215,7 +215,7 @@ JS/TS/ArkTS
  
 在编辑器内选择字符串代码区域，右键单击重构 > 代码操作，选择Convert to raw string，将语句转换为原始字符串。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/wofwVSFZS1mCm1mMINfl7w/zh-cn_image_0000002792001082.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/eKxxvX_qTACVp8O31GjZbA/zh-cn_image_0000002798751202.gif)
  
  
 []()[]()
@@ -235,7 +235,7 @@ JS/TS/ArkTS
  
 使用方法：在类的定义的类名处，右键单击重构 > 代码操作，选择Define constructor，为成员变量定义一个构造函数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/67NVp5AYSO-v73YKy1aBsA/zh-cn_image_0000002820721031.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/OsNzDCwiR0-7b1BOx8Tfew/zh-cn_image_0000002827191131.gif)
  
  
 []()[]()
@@ -243,13 +243,13 @@ JS/TS/ArkTS
 
 在编辑器内，选中需要提取的表达式范围，右键单击重构 > 代码操作，选择Extract subexpression to variable，支持提取表达式到变量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/EuZtrr6cTWW9qknnAANG9Q/zh-cn_image_0000002820721039.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/e2vpqrw6Q4-w39wr-VcS7Q/zh-cn_image_0000002827191129.gif)
  
  
 []()[]()
 #### [h2]移除namespace
 
-光标停留在需要移除的namespace处，右键单击重构 > 代码操作，选择Remove using namespace, re-qualify names instead进行移除，可以避免命名冲突，提高代码可读性。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/zq8PspUETbyD8hm_KnqmjQ/zh-cn_image_0000002792001078.gif)
+光标停留在需要移除的namespace处，右键单击重构 > 代码操作，选择Remove using namespace, re-qualify names instead进行移除，可以避免命名冲突，提高代码可读性。![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/L0fudi7YRRSW0ylmdt_dRQ/zh-cn_image_0000002827031175.gif)
  
  
 []()[]()
@@ -257,7 +257,7 @@ JS/TS/ArkTS
 
 编辑器内，光标停留在需要添加using声明处，右键单击重构 > 代码操作，选择Add using-declaration for ff and remove qualifier完成使用using定义类型别名。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Os_zErU7SvuoPjTz45LB0Q/zh-cn_image_0000002792001072.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/SW2TEyE8S5C_vf_iLc36VQ/zh-cn_image_0000002798751204.gif)
  
  
 []()[]()
@@ -265,7 +265,7 @@ JS/TS/ArkTS
 
 在auto关键字处右键单击重构 > 代码操作，选择Replace with deduced type，可以使用推断类型替换auto类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/vmOt92t8TL6BFRgxtjWyEw/zh-cn_image_0000002820721033.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/k81doH5eQsCNAPabAwxkxQ/zh-cn_image_0000002798751206.gif)
  
  
 []()[]()
@@ -273,4 +273,4 @@ JS/TS/ArkTS
 
 编辑器支持在类中声明隐式复制/移动成员。光标停留在需要生成的类处，右键单击重构 > 代码操作, 选择Declare implicit copy/move members。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/HQEm0EITQMi-2XHF-WA4Ew/zh-cn_image_0000002820681043.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/h72kg9c9R7qRskCmMr0e-g/zh-cn_image_0000002827031173.gif)

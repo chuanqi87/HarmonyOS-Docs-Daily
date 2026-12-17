@@ -11,7 +11,7 @@ HarmonyOS Node-API是基于Node.js 18.x LTS的[Node-API](https://nodejs.org/docs
      
 本文中如无特别说明，后续均使用Node-API指代HarmonyOS Node-API能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/UPv7iHyOSmmQWkkCDWcYDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/4vF058mXSVO4xiqEOdgA4g/note_3.0-zh-cn.png)       
        
 HarmonyOS Node-API与Node.js 18.x LTS的Node-API规范的接口异同点，详见[Node-API参考文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/napi)
       
@@ -37,7 +37,7 @@ HarmonyOS Node-API与Node.js 18.x LTS的Node-API规范的接口异同点，详�
      
 
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/-FLZiXUdQ8apBH3tz9_dJQ/zh-cn_image_0000002821758425.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/RVbR2JjnSXyIlQVal4p50g/zh-cn_image_0000002806146846.png)
      
       
 -        
@@ -77,7 +77,7 @@ ArkCompiler ArkTS Runtime：ArkTS运行时。
      
 
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/sTlnWcDjS8aghr_F_MZGYA/zh-cn_image_0000002793038488.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/feHV9YI5RzOU1Cr13AuBdg/zh-cn_image_0000002834386607.png)
      
 ArkTS和C++之间的交互流程，主要分为以下两步：
      

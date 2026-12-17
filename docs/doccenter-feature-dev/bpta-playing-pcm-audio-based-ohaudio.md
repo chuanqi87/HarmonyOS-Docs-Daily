@@ -11,7 +11,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
  
 本文是音频播放系列文章的第2篇，实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/S0qyCX03Q2W8OR5wzpCxWQ/zh-cn_image_0000002524057588.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/GCshSyOwSnOQ-xgGqUtGzw/zh-cn_image_0000002555217487.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/kiY4Ci0jSzuboelVD-NXtw/zh-cn_image_0000002524217594.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/LJNh96P5QpiK5FwlVLeOoA/zh-cn_image_0000002835546621.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/85iZDrK5QSmkaVn00VXODA/zh-cn_image_0000002835386643.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Ak30eMo5RN-UCWDC5whYHw/zh-cn_image_0000002806946988.gif)
  
  
 []()[]()
@@ -119,7 +119,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 
 通过[OHAudio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio)接口实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/xCC7HavgRl2iJgTixkoWRw/zh-cn_image_0000002555337465.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ixOgrwlDTVupvjM200JrTQ/zh-cn_image_0000002806946992.gif)
  
  
 []()[]()
@@ -341,7 +341,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/yeWrSEHCQ46VpZb1rfs1QA/zh-cn_image_0000002524057598.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/9Dv7l5vUQl2_Th-zA7L4Sw/zh-cn_image_0000002806946994.gif)
  
  
 []()[]()
@@ -349,7 +349,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 在[基于AudioRender播放PCM音频](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-pcm-audio-based-audiorenderer)中[跳转播放](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-pcm-audio-based-audiorenderer#section16920851193717)的[实现原理](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-pcm-audio-based-audiorenderer#section5752111843915)一节中，介绍了通过每1s走过的字节数来判断对应资源起始位置的方法来实现seek，本章节将介绍另一种实现方法，通过计算目标时间和歌曲总时长的比例，来计算目标时间对应的音频帧的起始位置。音频本质上是连续的采样流，无论采集、编码、播放、网络传输等均无法逐字节处理，必须按音频帧分块处理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/3lri-lUeSZGHLG1s4J3G_A/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/iu_2sqYiQbim1_yAqdi06g/caution_3.0-zh-cn.png) 
 
 通过比例计算要注意，计算出目标时间对应的目标字节位置后，下一步要计算目标字节数对应的目标音频帧的起始位置，以音频帧的起始位置为准，不能随便以目标字节数为此次的播放起始位置，否则会因为当前播放的音频帧不完整，从而产生杂音。
  
@@ -467,7 +467,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 通过界面按钮切换音频播放静音状态，实现一键开启或关闭静音。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Sc3duXlfTb6BGoOOnqcTDQ/zh-cn_image_0000002555217499.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/OTSbhKxYRc6IaxeJqmi_ug/zh-cn_image_0000002807106908.gif)
  
  
 []()[]()
@@ -508,7 +508,7 @@ void OHAudioPlayer::SetSilentMode(bool isSilentMode) {
 
 点击上一首、下一首或歌单列表中的其他歌曲来进行切换歌曲播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/yV8_7rv0TBWZrlMwZMcXoA/zh-cn_image_0000002524217620.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/wrOSKAAUR8GeiOIMGp4oow/zh-cn_image_0000002806946980.gif)
  
  
 []()[]()
@@ -613,7 +613,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 滑动倍速调节面板调节播放速度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/O5vSV8fUQPS_ouQDTFa8Sg/zh-cn_image_0000002555337493.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/q9AsEKlXTRq4rjvB83aVzw/zh-cn_image_0000002835546609.gif)
  
  
 []()[]()
@@ -673,7 +673,7 @@ void OHAudioPlayer::SetPlayingSpeed(float speed) {
 
 滑动音量调节面板调节播放音量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/pbIaB7MLTt-JYv_DhCqX6g/zh-cn_image_0000002524057630.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/o8xSrD5nS-CxWzrYn0advg/zh-cn_image_0000002807106890.gif)
  
  
 []()[]()

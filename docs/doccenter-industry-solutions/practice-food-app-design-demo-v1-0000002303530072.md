@@ -21,7 +21,7 @@
 []()[]()
 #### 应用布局
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/n3FqtrKeQH2TrsCAbhoqRg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/4KcXfYXgQ_Wm2xEM0tw6OA/note_3.0-zh-cn.png) 
 
 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
  
@@ -38,7 +38,9 @@
 - 平板/PC等大屏设备上，底部页签自动转为侧边导航，内容区限宽显示。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/dwcezKBhQ7qPkHVGcpTCiw/zh-cn_image_0000002806769815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Q7ICTLbYSjK341WWswN6jg/zh-cn_image_0000002827364551.png)
+ 
+
   
   
  
@@ -104,7 +106,7 @@
  
 图1 软件视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/bsKu4YiXTuCIJrqL1byMLg/zh-cn_image_0000002777448976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/cGb0fUpPTuudXztIoJkSWA/zh-cn_image_0000002827245103.png)
  
 []()[]()
 #### [h2]逻辑视图设计
@@ -114,7 +116,7 @@
  
 图2 逻辑视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/9EWvYQ2eQZiEnz_gYHlsnA/zh-cn_image_0000002806888569.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/VbA5AymQSFegeNkqBQMxsw/zh-cn_image_0000002827601989.png)
  
 []()[]()
 #### 公共关键技术方案
@@ -139,7 +141,7 @@
  
 图3 点餐功能设计
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/lfYapjfXSsesMZJziHrIYQ/zh-cn_image_0000002777608994.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/_hrXgsxtQg2ZCjJTO-qRxw/zh-cn_image_0000002798645510.png)
  
 方案设计
  
@@ -147,7 +149,7 @@
  
 代码参考
  
-代码详情参见点餐代码实现。
+代码详情参见[点餐代码实现](#section102111345161020)。
  
  
 []()[]()
@@ -165,7 +167,7 @@
  
 图4 餐饮店地址选择功能设计
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/eoQv4wTQQSGePyLpcuiT2w/zh-cn_image_0000002806768729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/aMWBrU1ITJCH24Whsf6K1Q/zh-cn_image_0000002827245681.png)
  
 方案设计
  
@@ -177,15 +179,15 @@
  
 代码参考
  
-代码详情参见餐饮店地址选择。
+代码详情参见[餐饮店地址选择](#section1525095181015)。
  
  
 []()[]()
 #### 行业创新设计
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/5jtqJctZT7S0JL5k46DQ0w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sV2R-lVQRDiIutXstS4nbA/note_3.0-zh-cn.png) 
 
-说明： 结合HarmonyOS生态，针对行业的创新场景设计，开发者可以参考行业创新设计方案，实现创新场景代码。
+结合HarmonyOS生态，针对行业的创新场景设计，开发者可以参考行业创新设计方案，实现创新场景代码。
  
 
  
@@ -209,7 +211,7 @@
 []()[]()
 #### 应用框架代码
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/z3Lm1oLNTuiYlO_xouQa5A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/V-GJ7C9pR3GMxKH74OwJUA/note_3.0-zh-cn.png) 
 
 本篇代码非元服务的全量代码，只包括元服务的部分框架代码。
  
@@ -251,9 +253,9 @@
  
 图5 features层集成的HAR列表
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/CYY1XwSYTgy6EWfFgMdXlg/zh-cn_image_0000002777449156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/0giIHnnAS-e7bIceDKJAqg/zh-cn_image_0000002798646790.png)
  
-```ts
+```txt
 ├── common
 │  ├── common_utils/src/main/ets/
 │  │   ├── constants                      // 常量类
@@ -330,7 +332,6 @@
 
 点餐并加入购物车中，核心代码位于feature/feature_food/src/main/ets/components/FoodCategory.ets：
  
- 
 ```ts
 @Builder
 buyNumBuilder(foodDetail: FoodDetail) {
@@ -383,7 +384,7 @@ buyNumBuilder(foodDetail: FoodDetail) {
  
 进行付款，并生成已完成订单，核心代码位于feature/feature_order/src/main/ets/pages/PageOrderPreview.ets：
  
-```screen
+```ts
 .onClick(async () => {
   // Simulate payment
   this.enableLoading = true;
@@ -432,12 +433,13 @@ buyNumBuilder(foodDetail: FoodDetail) {
 });
 ```
  
+ 
 []()[]()
 #### [h2]餐饮店地址选择
 
 使用[Map Kit（地图服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-kit-guide)和[Location Kit（位置服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/location-kit)，加载地图，初始化请求附近的地点，匹配当前位置与最近的门店，核心代码位于feature/feature_map/src/main/ets/pages/PageShopList.ets：
  
-```screen
+```ts
 aboutToAppear(): void {
   this.preChooseShop = this.chooseShop;
 
@@ -492,4 +494,4 @@ aboutToAppear(): void {
 []()[]()
 #### 示例代码
 
-[在线点餐与订单管理示例代码](https://gitcode.com/scenario_samples/Food)
+[在线点餐与订单管理应用案例示例代码](https://gitcode.com/scenario_samples/Food)

@@ -12,7 +12,7 @@ ImageReceiver类，用于获取组件surface id、接收最新的图片和读取
  
 由于图片占用内存较大，所以当ImageReceiver实例使用完成后，应主动调用[release](#release9)方法及时释放内存。释放时应确保该实例的所有异步方法均执行完成，且后续不再使用该实例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/TYFy-_VrRfKz1aiT7cN4Hg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/r6ykx-MdRdOPn23x6VnFDg/note_3.0-zh-cn.png) 
  
 
 - 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -125,7 +125,7 @@ readLatestImage(callback: AsyncCallback<Image>): void
  
 从ImageReceiver读取最新的图片。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/kjh--aF8R9aSye_KKOaOxw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/bp1BFnplTLKSj658MBRJNw/caution_3.0-zh-cn.png) 
  
 此接口需要在[on](#on9)回调触发后调用，才能正常地接收到数据。且此接口返回的[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-image)对象使用完毕后需要调用[release](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-image#release9)方法释放，释放后才可以继续接收新的数据。
   
@@ -180,7 +180,7 @@ readLatestImage(): Promise<Image>
  
 从ImageReceiver读取最新的图片。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/u0UCpIAQTKqTcBT4L6ncfQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/R9B-Rd2lREy0O-upZW5L_w/caution_3.0-zh-cn.png) 
  
 此接口需要在[on](#on9)回调触发后调用，才能正常地接收到数据。且此接口返回的[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-image)对象使用完毕后需要调用[release](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-image#release9)方法释放，释放后才可以继续接收新的数据。
   
@@ -233,7 +233,7 @@ readNextImage(callback: AsyncCallback<Image>): void
  
 从ImageReceiver读取下一张图片。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/_oc8CJbGTB2NUGBaFWLNvQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/tSyvNAozSli05BJo6UJlqA/caution_3.0-zh-cn.png) 
  
 此接口需要在[on](#on9)回调触发后调用，才能正常地接收到数据。且此接口返回的[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-image)对象使用完毕后需要调用[release](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-image#release9)方法释放，释放后才可以继续接收新的数据。
   
@@ -288,7 +288,7 @@ readNextImage(): Promise<Image>
  
 从ImageReceiver读取下一张图片。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/vdKvf8lHTnG_bp3L9a_uYA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/EjuDECGyQxC0Rg-0sVvPBQ/caution_3.0-zh-cn.png) 
  
 此接口需要在[on](#on9)回调触发后调用，才能正常地接收到数据。且此接口返回的[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-image)对象使用完毕后需要调用[release](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-image#release9)方法释放，释放后才可以继续接收新的数据。
   
@@ -491,7 +491,7 @@ setMemoryName(name: string): void
  
 为ImageReceiver接收的图像缓冲区设置内存标识符，便于在内存调试或问题定位时识别相关缓冲区。建议在注册[on](#on9)回调，以及调用[readNextImage](#readnextimage9)或[readLatestImage](#readlatestimage9)读取图像前进行设置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/yOP7Uz-SRQ-fJNgRsss4WQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/DCxH0oy7TQ6MFDPpMr1meQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -544,7 +544,7 @@ Name is empty.
  
 Name contains no visible characters after filtering.
  
-The length of name exceeds 256 bytes.
+The length of name exceeds 255 bytes.
  
 Ensure the name parameter contains visible ASCII characters.
   

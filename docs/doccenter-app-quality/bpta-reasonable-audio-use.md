@@ -1,25 +1,25 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-audio-use)
 
 []()[]()  
-# 音频资源合理使用 
+# 音频资源合理使用
  
 
 无长时任务的应用退到后台时，禁止使用麦克风和扬声器。
- 
+  
 []()[]()
 #### 约束
 
 NA
  
- 
+  
 []()[]()
 #### 示例
 
- 
+  
 []()[]()
 #### [h2]播音场景（audioRenderer）
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { audio } from '@kit.AudioKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -40,11 +40,11 @@ export default class EntryAbility extends UIAbility {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]播音场景（AVPlayer）
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -70,11 +70,11 @@ export default class EntryAbility extends UIAbility {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]播音场景（OpenSL ES）
 
-```cpp
+```CPP
 //The foreground scene starts to play
 SLPlayItfplayItf=nullptr;
 (*pcmPlayerObject)->GetInterface(pcmPlayerObject,SL_IID_PLAY,&playItf);
@@ -85,11 +85,11 @@ SLPlayItfplayItf=nullptr;
 (*engineObject)->Destroy(engineObject);
 ```
  
- 
+  
 []()[]()
 #### [h2]播音场景（OHAudio）
 
-```cpp
+```CPP
 //Construct the audio stream to play
 OH_AudioRenderer*audioRenderer;
 ret=OH_AudioStreamBuilder_GenerateRenderer(builder,&audioRenderer);
@@ -100,11 +100,11 @@ ret=OH_AudioRenderer_Start(audioRenderer);
 ret=OH_AudioRenderer_Stop(audioRenderer);
 ```
  
- 
+  
 []()[]()
 #### [h2]播音场景（SoundPool）
 
-```screen
+```TypeScript
 import { fileIo } from '@kit.CoreFileKit';
 import { media } from '@kit.MediaKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -141,11 +141,11 @@ const SoundPool = async () => {
  
 有关音频播放开发相关接口的使用，详情可以参考[音频播放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-playback)。
  
- 
+  
 []()[]()
 #### [h2]录音场景
 
-```screen
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { audio } from '@kit.AudioKit';
@@ -171,6 +171,5 @@ export default class EntryAbility extends UIAbility {
   }
 }
 ```
- 
  
 有关音频录制开发相关接口的使用，详情可以参考[音频录制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-recording)。

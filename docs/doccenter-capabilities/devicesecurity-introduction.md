@@ -93,7 +93,7 @@ nonce：由开发者生成，并且在系统完整性检测结果中会包含这
  
 业务关联如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/_NKi5_VRQdaiXnJ9wnoheQ/zh-cn_image_0000002821837277.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/p9Ul455YSkSUmw5czpURvw/zh-cn_image_0000002805985750.jpg)
  
   
 []()[]()

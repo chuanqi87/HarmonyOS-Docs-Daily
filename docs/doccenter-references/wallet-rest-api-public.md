@@ -179,7 +179,7 @@ public static String getToken(String clientId, String clientSecret) {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/JVYglqt7Q4CA-gy2A2evMQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/c9vFmqjdTeuKvM5gX_TE_A/note_3.0-zh-cn.png) 
  
 webServiceURL为开发者业务管理服务域名。
   
@@ -578,7 +578,7 @@ Request Body
 
  | 父节点参数  | 子节点参数  | 参数类型  | 是否必选  | 描述 
   
- | requestBody  | cardSEId  | String  | 是  | Applet唯一标识，可以用于车端秘钥分散 
+ | requestBody  | cardSEId  | String  | 是  | Applet唯一标识，可以用于车端密钥分散 
  
  | requestBody  | passTypeIdentifier  | String  | 是  | 创建Wallet Kit服务时注册的服务号，需要开发者到华为AGC网站申请。 
  
@@ -594,9 +594,9 @@ Request Body
  
  | requestBody  | personalizeCertType  | String  | 是  | 固定值，默认为私钥签名。 
  
- | requestBody  | transPublicKey  | String  | 是  | 用于加密返回的对称秘钥，用于对返回的数据做数字信封。 
+ | requestBody  | transPublicKey  | String  | 是  | 对称密钥，用于对返回的数据做数字信封。 
  
- | requestBody  | transId  | String  | 是  | 事务流水，用于拼接返回的对称秘钥。 
+ | requestBody  | transId  | String  | 是  | 事务流水，用于拼接返回的对称密钥。 
  
  | signature  | -  | String  | 是  | Applet的身份私钥对requestBody的SHA256 Hash值的签名。[获取个人化数据Token](#获取个人化数据token)作为其中requestbody一个key参与Hash值计算。签名算法：SHA256withECDSA（园区卡）或SHA256WithRSAandMGF1（其他卡类型）。 
  
@@ -681,7 +681,7 @@ Response Body
  
  | card_id  | String  | 是  | 9F3B + Lc + CardId  | 发卡方发放的卡片唯一标识，长度16个字节。TLV格式存储：T=9F3B，Lc=10，V=CardId；加密方式：明文数据补800...00到16个字节整数倍，使用aesKey，aesIv对整个TLV加密，并转换成十六进制字符串。CBC模式加密，加密算法：AES/CBC/NoPadding。 
  
- | card_key  | String  | 是  | -  | 发卡方发放的卡片密钥，16个字节，一张卡支持1个秘钥，计算SessionKey时使用。使用"34010133"作为前缀拼接后加密；使用Applet个人化公钥appletPublicKey对拼接后的十六进制字符进行加密。加密算法RSA/NONE/OAEPWithSHA1AndMGF1Padding。 
+ | card_key  | String  | 是  | -  | 发卡方发放的卡片密钥，16个字节，一张卡支持1个密钥，计算SessionKey时使用。使用"34010133"作为前缀拼接后加密；使用Applet个人化公钥appletPublicKey对拼接后的十六进制字符进行加密。加密算法RSA/NONE/OAEPWithSHA1AndMGF1Padding。 
  
  | card_info  | String  | 是  | 9F05 + Lc + CardInfo1 + 9F31 + Lc + CardAuthParameter  | 发卡方发放的卡片私有信息，允许在AUTH认证之前读取（GetProcessData步骤），TLV格式存储（多个TLV数据拼接）。加密方式：TLV明文数据补800...00到16个字节整数倍，使用aesKey，aesIv加密后的结果，并转换成十六进制字符串。CBC模式加密，加密算法：AES/CBC/NoPadding。Card Info1最长150个字节，如果长度超出127，则Lc需要使用两个字节标识，第一字节固定为81，例如正好150个字节则Lc为8196。CardAuthParameter最长30个字节。 
  
@@ -691,7 +691,7 @@ Response Body
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/9Vi3xtNOR4GDbDBDWlIUcw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/RzT_cBX-RkWaUQjqgR4_KA/note_3.0-zh-cn.png) 
  
 园区卡的encryptAppletPersonalizeFields数据使用ECDH密钥协商 + AES-GCM加密方式，ECDH密钥派生过程如下：
   

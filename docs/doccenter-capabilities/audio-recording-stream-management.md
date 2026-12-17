@@ -57,7 +57,7 @@ audioCapturer.on('stateChange', (capturerState: audio.AudioState) => {
 - 判断指定录制请求是否可启动：如果需要在启动录音前判断指定音源类型的录制请求是否可以启动，可调用[isRecordingAvailable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiostreammanager#isrecordingavailable20)，传入业务要使用的[AudioCapturerInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-i#audiocapturerinfo8)。如果返回true，表明可以使用麦克风进行录制；如果返回false，表明麦克风可能已被占用。示例代码可参考[isRecordingAvailable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiostreammanager#isrecordingavailable20)。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/L2RAvrLLQnCWjt64sH71xA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/1FCL9tmlSY69Oz_RUbqlKg/note_3.0-zh-cn.png)       
        
         
 - isRecordingAvailable用于判断指定录制请求是否可以启动，不返回当前录制流详情。
@@ -71,7 +71,7 @@ audioCapturer.on('stateChange', (capturerState: audio.AudioState) => {
      
 如下为音频流管理调用关系图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/i4SQFi_ZTFO9Bd9KDs7sXg/zh-cn_image_0000002793037532.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/F5mzM38qS-G_k_ZVOhV6sQ/zh-cn_image_0000002834385643.png)
      
 在进行应用开发的过程中，开发者需要先调用[getStreamManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiomanager#getstreammanager9)创建AudioStreamManager实例，进而通过该实例管理音频流。
      
@@ -137,7 +137,7 @@ console.info('CapturerChange Off is called');
 -        
 （可选）使用[getCurrentAudioCapturerInfoArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiostreammanager#getcurrentaudiocapturerinfoarray9)获取当前音频录制流的信息。该接口可获取音频录制流唯一ID、音频采集器信息以及音频录制设备信息。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/7j478mDcSvOJBgzGMxNxcA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/BiyawRejTCKaJIXTNxM6AA/note_3.0-zh-cn.png)         
          
 对所有音频流状态进行监听的应用需要[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)ohos.permission.USE_BLUETOOTH，否则无法获得实际的设备名称和设备地址信息，查询到的设备名称和设备地址（蓝牙设备的相关属性）将为空字符串。
          

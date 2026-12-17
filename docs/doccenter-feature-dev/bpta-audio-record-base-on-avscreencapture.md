@@ -11,7 +11,7 @@
  
 基于AVScreenCapture录制音频实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/peHYUxbdTcmOuZ9-YmIYfA/zh-cn_image_0000002524061076.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/5Vov1j_tTrixHgErV7xlWw/zh-cn_image_0000002835387097.gif)
  
 本文的主要内容如下：
  
@@ -43,7 +43,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libace_ndk.z.so libjsvm.so l
 - 设置视频录制相关参数[OH_VideoInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avscreencapture-oh-videoinfo)，包括[OH_VideoCaptureInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avscreencapture-oh-videocaptureinfo)和[OH_VideoEncInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avscreencapture-oh-videoencinfo)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/T8vpvDMsQIWwXEd0SOEtNA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Vd5xpesZSASXeeuvcyOtHQ/note_3.0-zh-cn.png) 
 
 AVScreenCapture用于实现屏幕录制。当OH_VideoCaptureInfo的videoFrameWidth和videoFrameHeight设置为0时，AVScreenCapture会忽略视频相关参数，不录制屏幕数据。
  

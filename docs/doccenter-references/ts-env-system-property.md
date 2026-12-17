@@ -6,7 +6,7 @@
     
 @Env装饰器用于获取系统环境变量，帮助开发者感知系统环境变化并动态调整UI显示。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/sUj2iO0NQXqr_vTmcIcgLg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/RAhnPkHsRoaaDGNMoVo9kg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 22开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -280,8 +280,6 @@ protected constructor()
 起始版本： 26.0.0
      
 模型约束： 此接口仅可在Stage模型下使用。
-     
-元服务API： 从API版本26.0.0开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
     

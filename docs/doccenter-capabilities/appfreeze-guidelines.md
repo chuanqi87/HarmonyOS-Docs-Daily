@@ -9,7 +9,7 @@
      
 用户在使用应用时，如果出现点击无反应或应用无响应等情况，并且持续时间超过一定限制，就会被定义为应用冻屏（AppFreeze），即应用无响应。系统会检测应用无响应，并生成AppFreeze日志，供应用开发者分析。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/SYnXeJApRf-4OUpjqRSuzQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/1_dqiI_bTI6uv3oPGpNZnQ/note_3.0-zh-cn.png)       
        
 本文仅适用于Stage模型下的应用。在根据本文分析日志前，开发者需要具备JS在系统中运行情况、C++程序堆栈信息的相关基础知识，并对应用相关的子系统有一定了解。
       
@@ -21,7 +21,7 @@
      
 目前应用冻屏检测从以下维度检测，了解其原理有助于应用开发者定位和分析AppFreeze故障。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Mi-ttJJJRTiUUi_YgRUOdA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kwKtTdRUTpitIMciF4mDgQ/caution_3.0-zh-cn.png)       
        
 当开发者通过DevEco Studio的Debug按钮安装并启动应用时，会自动关闭当前工程的超时检测机制。避免调试过程出现超时检测影响开发者调试。
       
@@ -71,7 +71,7 @@
      
 图1
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/p38MNs7-RBO2XohgxsB2oA/zh-cn_image_0000002821837423.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/9vpftb--Qqe1b__WiXEn_w/zh-cn_image_0000002834465589.png)
     
     
      []()[]()     
@@ -79,7 +79,7 @@
      
 概述：该故障是指点击事件超过5s未得到响应。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/1Yjn2iY2R6SXpWPwUy4XAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/RtnwNcimS1KPd3Do53KXUA/note_3.0-zh-cn.png)       
        
 从API version 24开始，5s检测阈值扩大到8s。
       
@@ -91,7 +91,7 @@
      
 图2
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/U0H1w55VQxiOg6sVlN5bMA/zh-cn_image_0000002821757425.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/CU63CAFBR6G8KBwvFYWTiA/zh-cn_image_0000002806145840.png)
     
     
      []()[]()     
@@ -103,7 +103,7 @@
      
 从API版本26.0.0开始，应用在AppScope/app.json5文件中配置如下环境变量，可获取故障日志，获取方式参考[日志获取](#日志获取)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/94EAHj4TRjCKVYVJYHsvqA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/nQN95qhQTTep32ePayZ20w/caution_3.0-zh-cn.png)       
        
 配置日志获取后，该类型日志将以Appfreeze类型上报给三方应用，会增加Appfreeze故障统计，计入Appfreeze故障指标。
       
@@ -136,7 +136,7 @@
      
 图3
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/h5qvXYaQQfKW6oRZRyczfg/zh-cn_image_0000002793037488.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/j_ULukjAQcmyQiR6KPi6wQ/zh-cn_image_0000002834385599.png)
     
     
      []()[]()     
@@ -423,7 +423,7 @@ dump信息包含以下字段：
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/OlkbWLAgThO075CUGXCHrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/1lzHLnHzQgizOx7enCGC6g/note_3.0-zh-cn.png)       
        
 EventHandler信息中，开发者只需重点关注EventHandler dump begin curTime，trigger time和completeTime time时间即可。
        
@@ -507,7 +507,7 @@ state=S, utime=0, stime=0, priority=0, nice=-20, clk=100
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/t99bisyNRa6fQgMRuNjCVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/mGUkW2MTQTSaHdM4tcg88A/note_3.0-zh-cn.png)       
        
 在整机高负载情况（如CPU高负载）下，采用低开销方式获取调用栈时，可能损失函数名信息。
        
@@ -734,7 +734,7 @@ client actions for app:
      
 下面表格用两个完整生命周期切换示例来解释MSG中的信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/0H5u08-8R9SUkHbxrQA8rw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/3VIcAT_JRWugAhUmuNZnNQ/note_3.0-zh-cn.png)       
        
 每条记录均带有时间戳，通过相邻记录的时间戳差值可定位耗时步骤。
        
@@ -969,7 +969,7 @@ DisplayPowerInfo:powerState:AWAKE
 -        
 应用进程在运行时发生THREAD_BLOCK_6S、LIFECYCLE_TIMEOUT或APP_INPUT_BLOCK时，会停止上述流程的采集主线程调用栈流程，并计算周期内的CPU信息。一般情况下，会抓取1~10次堆栈日志。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/A8jMpgawSYSLu-MhBTtYbw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/XQdSWXhBSe-kepWJsvKcXg/note_3.0-zh-cn.png)         
          
 由于应用冻屏事件的采样栈会与[主线程超时检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/apptask-timeout-guidelines#主线程超时检测)冲突，如果应用接入MAIN_THREAD_JANK的setEventConfig接口自定义配置采集堆栈的个数，应用冻屏事件的采集堆栈会与应用当前配置的采集堆栈的个数一致。
          
@@ -1187,7 +1187,7 @@ AppFreeze故障日志信息中的故障线程信息表示业务线程发生故�
      
 AppFreeze故障信息聚类方法同Cpp Crash一致，参考[CppCrash聚类](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cppcrash-guidelines#cppcrash聚类)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/-MPHohoHRdyZh6ofTGDAHg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/du4S4kgwT9ytjMKUIoYp7g/caution_3.0-zh-cn.png)       
        
 如果故障线程堆栈中有IPC栈帧，可获取[binder堆栈](#对端信息与当前故障进程通信的进程信息)信息用于聚类。
       

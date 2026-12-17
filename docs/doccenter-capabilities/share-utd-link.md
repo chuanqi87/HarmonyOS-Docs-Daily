@@ -9,7 +9,7 @@
 
 使用App Linking分享应用，目标设备接收后可直达应用，参见：[使用App Linking实现应用间跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startup)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/hWKQRwOFQYmHHw8SQjRkNQ/zh-cn_image_0000002793038282.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/zPyqtRIES_KC8JBPz7212A/zh-cn_image_0000002805986710.png)
  
   
 []()[]()

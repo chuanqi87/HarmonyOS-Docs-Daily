@@ -34,7 +34,7 @@
  
 效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/7I17PKFfQ-GDJO-I5XzH6w/zh-cn_image_0000002396390305.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/2vQtAp-FT7u-q4u4YgLa2Q/zh-cn_image_0000002807108338.gif)
  
 []()[]()
 #### [h2]实现原理
@@ -87,7 +87,7 @@ Swiper(this.swiperController) {
  
 示意效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/juTfmYrDQDec0_HyPWXkUA/zh-cn_image_0000002362872296.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/S0b8rs2KRU2JI3XbnQQLxw/zh-cn_image_0000002835548071.gif)
  
 
 
@@ -128,7 +128,7 @@ progressComponent() {
  
 示意效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/8pd6CChJTZWdefbOYI88zw/zh-cn_image_0000002396272325.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/slqSazblS4Ox5VTdwB90VA/zh-cn_image_0000002835548069.gif)
  
 
 
@@ -150,7 +150,7 @@ Swiper(this.swiperController) {
  
 示意效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/bafW4z9VTh-nsRKZJ9M8kA/zh-cn_image_0000002362712392.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/YARwylvxRGqnwnYuXcYMng/zh-cn_image_0000002807108336.gif)
  
 
 
@@ -208,7 +208,7 @@ aboutToAppear(): void {
  
 效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/8xmS5nb8SHa2dLOC8BXXSg/zh-cn_image_0000002362716188.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/2KO_EzbvSZmm2xV5Nu_jbg/zh-cn_image_0000002835388091.gif)
  
  
 []()[]()

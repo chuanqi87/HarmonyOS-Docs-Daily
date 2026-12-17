@@ -36,7 +36,7 @@
 
 - 从全屏进入分屏模式后，窗口尺寸、宽高比例会发生变化。[on('windowSizeChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowsizechange7)实现对窗口尺寸大小变化的监听，再根据窗口的尺寸变化，更新调整自身应用布局以实现适配。
 
-- 参考[合理控制元素显示与隐藏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-control-rendering-range#section1922265142317)设置[小窗口布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section8955133118444)。
+- 参考[合理控制元素显示与隐藏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-control-rendering-range#合理控制元素显示与隐藏)设置[小窗口布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section8955133118444)。
 
 - [Scroll组件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)是可滚动的容器组件，上下分屏时，窗口高度会减小至约屏幕的1/2，可能导致全屏完整显示的内容在上下分屏时显示不全。推荐使用Scroll组件实现页面支持滑动。
 

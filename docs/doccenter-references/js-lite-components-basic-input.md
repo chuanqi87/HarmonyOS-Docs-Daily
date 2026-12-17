@@ -6,7 +6,7 @@
     
 交互式组件，包括单选框，多选框，按钮。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/aYcjgnm5StS1tzudKEbBMg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/IzhIzXTjTIS_ngBTfiR70g/note_3.0-zh-cn.png)      
       
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -200,7 +200,7 @@ type为button
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Al-FIBnmRlK_cM-WBx2bXQ/zh-cn_image_0000002793039690.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/xSkM6t_VS4icXCLJbHKjpg/zh-cn_image_0000002834387781.png)
       
       
 -        
@@ -244,7 +244,7 @@ export default {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/4qJeIZQ3SJOeB_oMzSoCbA/zh-cn_image_0000002792879718.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/YTWjnPmXT5S9k93kZUJaHw/zh-cn_image_0000002805988090.gif)
       
       
 -        
@@ -291,4 +291,4 @@ type为radio
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Wb3NbKozRIm_UC4BPH3bHg/zh-cn_image_0000002821839623.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ohEyKeYLSteqRSZXBy2ztQ/zh-cn_image_0000002834467781.gif)

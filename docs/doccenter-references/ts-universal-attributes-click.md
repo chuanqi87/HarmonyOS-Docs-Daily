@@ -6,7 +6,7 @@
 
 用于根据交互需求设置组件是否可以响应点击事件、触摸事件等手指交互事件，满足不同场景下对组件交互响应的控制需求。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/J0IN4iiXRx6578hQbEH_ig/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/K5eUnjAjSl-TvPWpX7-_ww/note_3.0-zh-cn.png) 
  
  本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -19,7 +19,7 @@ touchable(value: boolean): T
  
 设置当前组件的交互响应能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Da1HYwbyTRCAAGeo8t-3eA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/jUYWGHf2QM61gLC5NWrErQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[hitTestBehavior](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-hit-test-behavior#hittestbehavior)替代。
   
@@ -83,4 +83,4 @@ struct TouchableExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/0wIbYW5DSwGzBntSR8uAsg/zh-cn_image_0000002821759371.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ozEeqXF5QXKUnXJv-jn2tw/zh-cn_image_0000002806147782.gif)

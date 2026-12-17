@@ -100,7 +100,7 @@ geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, async (err, d
 
 - 运行效果如下图所示
 图1 获取当前位置信息效果展示
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/e9XQiaxHSUGmMrcR0vr16w/zh-cn_image_0000002193852028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/SIsz6BIWRV6gyUXVCabFHA/zh-cn_image_0000002835547389.png)
  
 
  
@@ -160,9 +160,9 @@ try {
 
 - 运行效果如下图所示
 图2 持续获取实时位置信息效果展示
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/2XcFgYhBSaKadZ0riD0XVQ/zh-cn_image_0000002194011616.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/9xXnoAhsRgW7o7SNedH0MQ/zh-cn_image_0000002807107666.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/pjBcGAirQ9WN5-MegHCCHA/zh-cn_image_0000002229451909.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/GKnhKg5wQsW2BmC4-YaejA/zh-cn_image_0000002807107670.png)
  
 
  
@@ -317,9 +317,9 @@ offLocationChange(): void {
 
  
 图3 在应用后台持续获取位置信息效果展示
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/AseVOKktSo-Y5vvhtZP1Pw/zh-cn_image_0000002229337413.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/SHAdXOtERJ-QQK6UXuLFTQ/zh-cn_image_0000002835387415.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pokY5Y5NSPi9lktXSyjh-g/zh-cn_image_0000002229451897.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/wXwScPNWQ9SObiCRnwBTBw/zh-cn_image_0000002806947752.png)
  
  
 []()[]()
@@ -364,7 +364,7 @@ geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, async (err, d
 
 - 运行效果如下图所示
 图4 获取缓存位置信息效果展示
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/X-A8O-O_Qkutfz-MUET_WA/zh-cn_image_0000002193852040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/aGKsSOgkToOJ9sjblDaexw/zh-cn_image_0000002835547383.png)
  
 
  

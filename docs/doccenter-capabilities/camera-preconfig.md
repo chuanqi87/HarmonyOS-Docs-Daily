@@ -12,7 +12,7 @@
  
 在开发相机应用时，需要先[申请相关权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-preparation)。以拍照（PhotoSession）为例，相机预配置（Preconfig）开发流程与[通用流程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-shooting-case)开发，存在以下差异：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/kBW4IFWwTNGK2dDUSlQvUg/zh-cn_image_0000002792877642.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/WtURoYB7Q9qMlFliUkO9Lg/zh-cn_image_0000002805986034.png)
  
 其他相关能力：
  
@@ -27,7 +27,7 @@
 
 系统提供了4种预配置类型（[PreconfigType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#preconfigtype12)），分别为PRECONFIG_720P、PRECONFIG_1080P、PRECONFIG_4K、PRECONFIG_HIGH_QUALITY。以及3种画幅比例规格（[PreconfigRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#preconfigratio12)），1:1画幅（PRECONFIG_RATIO_1_1）、4:3画幅（PRECONFIG_RATIO_4_3）、16:9画幅（PRECONFIG_RATIO_16_9）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6n92wOjIT320EgVdfN2Rcg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/nNdxXp01QkGwhIBYtTyLtQ/caution_3.0-zh-cn.png) 
  
 由于不同的设备所支持的能力不同。使用相机预配置（Preconfig）功能时，需要先调用[canPreconfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-photosession#canpreconfig12)检查对应的PreconfigType和PreconfigRatio的组合在当前设备上是否支持。
   
@@ -215,7 +215,7 @@ async function createAndOpenCameraInput(cameraManager: camera.CameraManager) : P
 - 
 调用[createSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createsession11)创建会话（Session）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/oCUU_zLsTUOZAlkfQQ-6Pg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/nKU5KmwEQeCOvQeHBcRWIA/note_3.0-zh-cn.png) 
   
 SceneMode需要指定为NORMAL_PHOTO或NORMAL_VIDEO，对应拍照场景[PhotoSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-photosession)和录像场景[VideoSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-videosession)。
   
@@ -267,7 +267,7 @@ function GetPreconfig(photoSession: camera.PhotoSession) : void {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/kBIuFfG3TCe6_geAI9J7oA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/8IAVu_RiQCu6coa7lD_dxA/note_3.0-zh-cn.png) 
   
 若当前模式为普通录像模式，且[PreconfigType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#preconfigtype12)使用PRECONFIG_HIGH_QUALITY类型时，为避免录制失败，请务必将[AVRecorderProfile](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-i#avrecorderprofile9)配置文件中videoCodec参数必须配置为[VIDEO_HEVC](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#codecmimetype8)，isHdr参数配置为true。
   
@@ -277,7 +277,7 @@ function GetPreconfig(photoSession: camera.PhotoSession) : void {
 - 
 Session添加Input和Output。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/hYulBWEvSq-AkNnFW5fqNw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/EApvhbAQTJ6UXDlILvAEbw/note_3.0-zh-cn.png) 
   
 Session调用preconfig接口成功之后，Session内部会将预置数据准备好，如果向Session中进行添加未配置Profile的Output，Session则会对相应的Output进行配置对应Profile。如果向Session中添加已配置Profile的Output，则Session的预配置数据不生效。
   

@@ -85,25 +85,25 @@ target_link_libraries(entry PUBLIC libnetwork_boost.so) #链接libnetwork_boost.
 - 
 [申请调试Profile文件和添加权限信息](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-manual#section201901445352)和[申请发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-release-profile-0000002248341090)操作步骤中第4步“申请权限”是必须的，选中“受限ACL权限”后再点击“选择”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/08UJ4l9NSv28RY0_hjYNrA/zh-cn_image_0000002821757353.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/uZalDsUKTLKDXNChtCq3mg/zh-cn_image_0000002806145758.png)
   
 
 - 
 在权限搜索框中输入"ohos.permission.LINKTURBO"找到LINKTURBO的权限并勾选，再提交申请。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/CIhFUIstTyy3ME0TOXKJJA/zh-cn_image_0000002793037416.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/tKcZKtDVTGWV9VKLBdSNSA/zh-cn_image_0000002834385515.png)
   
 
 - 
 根据实际业务需求填写申请原因并提交，提交后将在1个工作日回复，可以[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)查看申请情况。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/zVpC03I8QYGly5SHKMwMAw/zh-cn_image_0000002792877446.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/n-KuIVgJTEaU0huH2avhsA/zh-cn_image_0000002805985826.png)
   
 
 - 
 权限申请通过后在“已获取权限”中可以看到已申请的权限，勾选后点击确定。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/3XGkNm0YR1qHzc2tTJJWrw/zh-cn_image_0000002821837353.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/YRVLmbZdRWeUl4r0B6cqDQ/zh-cn_image_0000002834465509.png)
   
 
 - 

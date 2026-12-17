@@ -104,7 +104,7 @@ struct Index {
  
 组件如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/axT-_VkdTN2eOlOIA259Bg/zh-cn_image_0000002792879960.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/KYVcHETYT8ml93qipKeIAQ/zh-cn_image_0000002806148548.png)
  
   
 []()[]()

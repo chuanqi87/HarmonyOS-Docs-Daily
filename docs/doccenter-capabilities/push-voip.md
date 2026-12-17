@@ -27,11 +27,11 @@
                
           | 锁屏          | 来电横幅        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/G0_f2D4vR0G9NJUWoRSZUw/zh-cn_image_0000002792878254.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/8mEEY_gxSYW_n5T52j9eGA/zh-cn_image_0000002821838161.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/x5XULYzsQX-QXQ6iErm9gQ/zh-cn_image_0000002834466335.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/8T-cqTFbRtKr9QuquFLtag/zh-cn_image_0000002806146582.png)        
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/glQgEuRaTEqGDfMRKh--6w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8uXFXrSBT2iYK07Hj-Szhg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -271,7 +271,7 @@ export class VoipCallService {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/MGWl7WHGSsqJ930_LxiPOA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/0vjZfRtPQmCbuAv_ezPwow/note_3.0-zh-cn.png)         
          
 需要在项目工程的src/main/resources/rawfile目录下添加example.png，表示来电时的用户头像。
         
@@ -409,7 +409,7 @@ export default struct CallComponent {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/B0a6-Z9UQ0Kd7w5rAVQkAA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/UPcyLb_lRtOcXr2hP0pLIA/note_3.0-zh-cn.png)         
          
 示例代码提供的页面效果仅供开发参考，不代表最终效果。
         
@@ -501,7 +501,7 @@ push-type: 10
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/XodM68wkRtGC8bXwy5Xw2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/49FvNG-LRdy0voAk7I9rmQ/note_3.0-zh-cn.png)       
        
         
 -          

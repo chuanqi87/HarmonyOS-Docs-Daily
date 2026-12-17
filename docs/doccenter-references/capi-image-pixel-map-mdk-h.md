@@ -403,6 +403,10 @@ IMAGE_RESULT_ERR_SHAMEM_DATA_ABNORMAL：共享内存数据错误。
   
  
  
+参考：
+ 
+[OH_PixelMap_CreatePixelMapWithStride()](#oh_pixelmap_createpixelmapwithstride)
+ 
   
 []()[]()
 #### [h2]OH_PixelMap_CreateAlphaPixelMap()

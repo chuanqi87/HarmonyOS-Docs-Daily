@@ -68,7 +68,9 @@
 导入运动健康服务功能模块。
        
 ```typescript
-import { healthService, healthStore } from '@kit.HealthServiceKit';
+import { healthStore, healthService } from '@kit.HealthServiceKit';
+import { common } from '@kit.AbilityKit';
+import { BusinessError, Callback } from '@kit.BasicServicesKit';
 ```
       
       
@@ -76,8 +78,8 @@ import { healthService, healthStore } from '@kit.HealthServiceKit';
 配置运动。
        
 ```typescript
-function config() {
-  let workoutOptions = {
+private async config(): Promise<void> {
+  const workoutOptions: healthService.workout.WorkoutConfig = {
     linkageType: healthService.workout.LinkageType.ACTIVITY_LINK,
     sportType: healthStore.exerciseSequenceHelper.running.EXERCISE_TYPE.id,
     activityGoals: [
@@ -87,10 +89,12 @@ function config() {
       }
     ]
   };
+  this.showResult1 = 'config begin';
   try {
-    healthService.workout.config(workoutOptions);
+    await healthService.workout.config(workoutOptions);
+    this.showResult1 = 'config success';
   } catch (err) {
-    // 异常场景处理
+    this.showResult1 = JSON.stringify(err as BusinessError);
   }
 }
 ```
@@ -100,11 +104,13 @@ function config() {
 开启运动。
        
 ```typescript
-function start() {
+private async start(): Promise<void> {
+  this.showResult1 = 'start begin';
   try {
-    let startResult = healthService.workout.start();
+    const startResult = await healthService.workout.start();
+    this.showResult1 = JSON.stringify(startResult);
   } catch (err) {
-    // 异常场景处理
+    this.showResult1 = JSON.stringify(err as BusinessError);
   }
 }
 ```
@@ -113,20 +119,30 @@ function start() {
 -        
 暂停/恢复运动。
        
+暂停运动。
+       
 ```typescript
-function pause() { // 暂停运动
+private async pause(): Promise<void> {
+  this.showResult1 = 'pause begin';
   try {
-    healthService.workout.pause();
+    await healthService.workout.pause();
+    this.showResult1 = 'pause success';
   } catch (err) {
-    // 异常场景处理
+    this.showResult1 = JSON.stringify(err as BusinessError);
   }
 }
-
-function resume() { // 恢复运动
+```
+       
+恢复运动。
+       
+```typescript
+private async resume(): Promise<void> {
+  this.showResult1 = 'resume begin';
   try {
-    healthService.workout.resume();
+    await healthService.workout.resume();
+    this.showResult1 = 'resume success';
   } catch (err) {
-    // 异常场景处理
+    this.showResult1 = JSON.stringify(err as BusinessError);
   }
 }
 ```
@@ -136,15 +152,13 @@ function resume() { // 恢复运动
 订阅数据，可以实时获取运动数据，并对获取的运动数据进行处理。
        
 ```typescript
-function onData() {
-  const callback = (sampleReals) => {
-    // 运动数据回调处理流程
-  };
-
+private async onData(): Promise<void> {
+  this.showResult1 = 'onData begin';
   try {
-    healthService.workout.onData(undefined, callback);
+    await healthService.workout.onData(undefined, this.dataCallback);
+    this.showResult1 = 'onData success';
   } catch (err) {
-    // 异常场景处理
+    this.showResult1 = JSON.stringify(err as BusinessError);
   }
 }
 ```
@@ -154,18 +168,20 @@ function onData() {
 下发融合数据（根据需求调整调用时机）。
        
 ```typescript
-function sendData() {
-  let sampleReal = {
-    dataType: healthStore.healthDataTypes.WORKOUT_REALTIME,
+private async sendData(): Promise<void> {
+  this.showResult1 = 'sendData begin';
+  const sampleReal: healthService.SampleReal = {
+    dataType: healthStore.healthDataTypes.WORKOUT,
     time: new Date().getTime(),
     fields: {
+      avgShotSpeed: 10
     }
   };
-
   try {
-    healthService.workout.sendData([sampleReal]);
-  } catch(err) {
-   // 异常场景处理
+    await healthService.workout.sendData([sampleReal]);
+    this.showResult1 = 'sendData success';
+  } catch (err) {
+    this.showResult1 = JSON.stringify(err as BusinessError);
   }
 }
 ```
@@ -175,15 +191,13 @@ function sendData() {
 解订阅数据（根据需求调整调用时机）。
        
 ```typescript
-function offData() {
-  const callback = (sampleReals) => {
-    // 运动数据回调处理流程
-  };
-
+private async offData(): Promise<void> {
+  this.showResult1 = 'offData begin';
   try {
-    healthService.workout.offData(undefined, callback);
-  } catch (e) {
-    // 异常场景处理
+    await healthService.workout.offData(undefined, this.dataCallback);
+    this.showResult1 = 'offData success';
+  } catch (err) {
+    this.showResult1 = JSON.stringify(err as BusinessError);
   }
 }
 ```
@@ -193,26 +207,35 @@ function offData() {
 保存锻炼记录。
        
 ```typescript
-function saveData() {
-  let healthSequence = {
-    dataType: healthStore.healthDataTypes.WORKOUT_REALTIME,
-    // insertDataSource插入数据源接口返回的DataSourceId
+private async saveData(): Promise<void> {
+  const sequence: healthStore.exerciseSequenceHelper.running.Model = {
+    dataType: healthStore.exerciseSequenceHelper.DATA_TYPE,
     dataSourceId: 'xxx',
     localDate: '09/26/2023',
-    startTime: 1695740400000,  // 2023-9-26 23:00:00
-    endTime: 1695769200000,   // 2023-9-27 7:00:00
+    startTime: 1695740400000,
+    endTime: 1695769200000,
     timeZone: '+0800',
     modifiedTime: 1695769200000,
-    exerciseType: healthStore.exerciseSequenceHelper.running.EXERCISE_TYPE,
-    duration: 1800000,
     summaries: {
-    }
-  }
-
+      distance: {
+        totalDistance: 0
+      },
+      calorie: {
+        totalCalories: 0
+      },
+      speed: {
+        avg: 1,
+        max: 1.2
+      }
+    },
+    exerciseType: healthStore.exerciseSequenceHelper.running.EXERCISE_TYPE
+  };
+  this.showResult1 = 'saveData begin';
   try {
-    healthStore.saveData(healthSequence);
+    await healthStore.saveData(sequence);
+    this.showResult1 = 'saveData success';
   } catch (err) {
-    // 异常处理流程
+    this.showResult1 = JSON.stringify(err as BusinessError);
   }
 }
 ```
@@ -221,29 +244,27 @@ function saveData() {
 -        
 读取锻炼记录。
        
-```typescript
-function readData() {
+```TypeScript
+private async readData(): Promise<void> {
   const startTime = 1698040800000; // 2023-10-23 14:00:00
   const endTime = 1698042600000; // 2023-10-23 14:30:00
 
-  const sequenceReadRequest = {
+  const sequenceReadRequest: healthStore.ExerciseSequenceReadRequest = {
     startTime: startTime,
     endTime: endTime,
-    exerciseType: healthStore.exerciseSequenceHelper.running.EXERCISE_TYPE,
+    exerciseType:healthStore.exerciseSequenceHelper.running.EXERCISE_TYPE,
     count: 1,
     sortOrder: healthStore.SortOrder.DESC,
     readOptions: {
     }
   };
 
-  const callback = (samplePoints) => {
-    // 锻炼记录数据回调处理流程
-  };
-
+  this.showResult1 = 'readData begin';
   try {
-    healthStore.readData(sequenceReadRequest, callback);
+    const samplePoints = await healthStore.readData<healthStore.ExerciseSequence>(sequenceReadRequest);
+    this.showResult1 = JSON.stringify(samplePoints);
   } catch (err) {
-    // 异常处理流程
+    this.showResult1 = JSON.stringify(err as BusinessError);
   }
 }
 ```
@@ -253,11 +274,13 @@ function readData() {
 停止运动。
        
 ```typescript
-function stop() {
+private async stop(): Promise<void> {
+  this.showResult1 = 'stop begin';
   try {
-    healthService.workout.stop();
+    await healthService.workout.stop();
+    this.showResult1 = 'stop success';
   } catch (err) {
-    // 异常场景处理
+    this.showResult1 = JSON.stringify(err as BusinessError);
   }
 }
 ```

@@ -9,7 +9,7 @@ HarmonyOS提供丰富的一站式媒体业务开放能力，开发者能够在�
 []()[]()
 #### 媒体系统架构
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/l6IaN0zvR8i4uJLpZolAHQ/zh-cn_image_0000002821757463.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Y0HABELzRW-4Cavly1mHAA/zh-cn_image_0000002806145878.png)
  
 媒体系统架构提供用户视觉、听觉信息的处理能力，例如音视频信息的采集、编码存储、解码播放等。操作系统实现中，根据不同的媒体信息处理内容，将媒体划分为不同的模块，包括音频、视频、图片等。
  
@@ -978,7 +978,7 @@ Media Kit
  | 视频转码  | 
 - ArkTS API参考：[AVTranscoder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avtranscoder)
  
-- 开发指南：[使用AVTranscoder实现视频转码(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcodering)
+- 开发指南：[使用AVTranscoder实现视频转码(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcoding)
  
 - 开发指南：[创建异步线程执行AVTranscoder视频转码(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avtranscoder-practice)
   

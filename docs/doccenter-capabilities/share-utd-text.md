@@ -14,7 +14,7 @@
 - 
 目标应用接收时，可便捷地处理文本内容。例如：将文字分享给备忘录，可新增一条备忘录内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/P2J6Fe_gQOqmdcYeQM4HkQ/zh-cn_image_0000002821758221.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/doT86AB3SzydvXgdGmUvzw/zh-cn_image_0000002834386401.png)
   
 
   

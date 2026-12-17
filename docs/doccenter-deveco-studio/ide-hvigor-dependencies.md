@@ -109,7 +109,7 @@
  
 对比步骤2和3的构建日志，您会发现，步骤2会打印HAR相关的日志，如下图红框所示，步骤3并没有任何关于HAR的日志打印。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/NoqOjpxkR7iSD2uv9T73jw/zh-cn_image_0000002779407316.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/fpB0RzVMTWWGJY1XuKIWVA/zh-cn_image_0000002792863594.png)
  
 以上仅仅是日志的差异，为了确保编译正常，不建议将依赖项配置在工程级oh-package.json5中，下文将通过表格说明编译时具体的处理逻辑和可能造成的异常结果。
  
@@ -125,7 +125,7 @@
 - 依赖项的自身配置：依赖项自身的resources/workers/runtimeOnly/UIAbilities/ExtensionAbilities/C++编译产物/路由表等。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2NpxFVK5TkyKkxZ5rv-kJA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/EjjWUgG_T-6soBFEMX359Q/note_3.0-zh-cn.png) 
 
 
 - 下表的devDependencies指工程级和模块级oh-package.json5中的devDependencies。
@@ -337,7 +337,7 @@ devDependencies
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/BCXnLnp7SmOP9YIbp_NnWA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/u8f6QHr8QeWzUaoJ5NB5XA/note_3.0-zh-cn.png) 
 
 依赖包提供方和集成方都需要配置该字段。
  

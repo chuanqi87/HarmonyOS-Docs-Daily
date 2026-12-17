@@ -19,13 +19,13 @@ Share Kit推出碰一碰分享，支持用户通过碰一碰发起跨端分享�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/o6woKwn4QuajdcQJRZ5Gdw/zh-cn_image_0000002793038278.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ZAtLoZh3RrGq0aevhG9jxQ/zh-cn_image_0000002805986706.gif)
  
   
 []()[]()
 #### 业务流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/tRSgH3qMS9q69aMUhC2jLw/zh-cn_image_0000002793038284.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/9tUoXMJnQq-SiTibxfbv2Q/zh-cn_image_0000002805986712.png)
  
 流程说明：
  
@@ -53,7 +53,7 @@ Share Kit推出碰一碰分享，支持用户通过碰一碰发起跨端分享�
 
 手机应用发起碰一碰分享时，双端设备需要在亮屏、且解锁的状态下并且都已开启华为分享服务（系统默认开启），设备顶部轻碰即可触发。如果用户已手动关闭华为分享服务开关，轻碰事件触发时，用户会接收到系统通知提示开启。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/FDojYxVmQ0eN3C9wwS9zrQ/zh-cn_image_0000002792878314.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/1V3FD855SuqexMTkcOrzWA/zh-cn_image_0000002834466395.png)
  
 Share Kit的处理机制：
  

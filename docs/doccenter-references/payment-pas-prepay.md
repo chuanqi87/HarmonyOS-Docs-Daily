@@ -67,11 +67,11 @@ Request Body
   
  | appId  | 是  | String  | 应用ID。获取方式请参见[AppID管理及关联](https://developer.huawei.com/consumer/cn/doc/pay-docs/hwzf-appidguanli-0000001757041165)。 
  
- | mercOrderNo  | 是  | String  | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最小长度为1，最大长度46。 
+ | mercOrderNo  | 是  | String  | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最小长度为1，最大长度为46。 
  
- | mercNo  | 是  | String  | 商户号。最大长度12。 
+ | mercNo  | 是  | String  | 商户号。最大长度为12。 
  
- | tradeSummary  | 是  | String  | 交易的摘要。格式建议：“商户应用名称-商品描述”。最大长度128。 
+ | tradeSummary  | 是  | String  | 交易的摘要。格式建议：“商户应用名称-商品描述”。最大长度为128。 
  
  | totalAmount  | 是  | Long  | 订单金额，必须为大于0的整数值，单位：分。 
  
@@ -95,7 +95,7 @@ CNY （默认，当前仅支持该币种单位）
  
  | callbackUrl  | 是  | String  | 回调通知地址，通知URL必须为外网环境可直接访问的URL，要求为https地址。具体要求参考[通知回调接口说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-rest-overview#通知回调接口说明)。最大长度为512。 
  
- | payload  | 否  | String  | 商户预留信息，在查询和回调通知时会原样返回。最大长度255。 
+ | payload  | 否  | String  | 商户预留信息，在查询和回调通知时会原样返回。最大长度为255。 
  
  | expireTime  | 否  | String  | 
 交易过期时间。此时间必须为准确的UTC时间。
@@ -176,7 +176,7 @@ Response Body
  
  | prepayId  | 是  | String  | 预支付ID。有效期10分钟。 
  
- | mercOrderNo  | 否  | String  | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最小长度为1，最大长度46。 
+ | mercOrderNo  | 否  | String  | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最小长度为1，最大长度为46。 
   
  
  

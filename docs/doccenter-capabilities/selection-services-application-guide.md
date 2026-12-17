@@ -59,7 +59,7 @@
 ├── module.json5                             # 配置文件
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/vdLeEbObSv-XjcYbcIVwUQ/zh-cn_image_0000002793037438.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/UU92YFz_TdCe5fDjT_tNtw/zh-cn_image_0000002834385537.png)
       
       
 -        
@@ -172,11 +172,11 @@ class SelectionExtAbility extends SelectionExtensionAbility {
 export default SelectionExtAbility;
 ```
        
-上述代码中，划词扩展被拉起时会触发[onConnect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionextensionability#onconnect)回调，可以在该回调中监听划词事件，完成划词窗口的创建、窗口内容的设定、窗口的移动、窗口的显示和隐藏等操作；当划词扩展退出时会触发[onDisconnect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionextensionability#ondisconnect)回调，可以在该回调中完成窗口销毁的操作。详细内容可参见下面第4步。
+上述代码中，划词扩展被拉起时会触发[onConnect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionextensionability#onconnect)回调，可以在该回调中监听划词事件，完成划词窗口的创建、窗口内容的设定、窗口的移动、窗口的显示和隐藏等操作；当划词扩展退出时会触发[onDisconnect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionextensionability#ondisconnect)回调，可以在该回调中完成窗口销毁的操作。详细内容可参见下面第4步。
       
       
 -        
-在划词扩展被拉起时，可以提前创建划词窗口（但不调用[show](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionmanager#show)接口），以缩短用户在第一次划词时的响应延迟。同时，可以在[onConnect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionextensionability#onconnect)中监听划词事件，执行后续的弹窗操作。通过监听[selectionCompleted](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionmanager#selectionmanageronselectioncompleted)获取[SelectionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionmanager#selectioninfo)其中包含了划词操作的起始和结束坐标等信息。通过调用[getSelectionContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionmanager#getselectioncontent)接口获取划词内容。
+在划词扩展被拉起时，可以提前创建划词窗口（但不调用[show()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionmanager#show)接口），以缩短用户在第一次划词时的响应延迟。同时，可以在[onConnect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionextensionability#onconnect)中监听划词事件，执行后续的弹窗操作。通过监听[selectionCompleted()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionmanager#selectionmanageronselectioncompleted)获取[SelectionInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionmanager#selectioninfo)其中包含了划词操作的起始和结束坐标等信息。通过调用[getSelectionContent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-selectioninput-selectionmanager#getselectioncontent)接口获取划词内容。
        
 ```TypeScript
 import { selectionManager, PanelInfo, PanelType, SelectionExtensionAbility } from '@kit.BasicServicesKit';

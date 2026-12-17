@@ -247,12 +247,11 @@ tokenizer.save_pretrained(OUTPUT_DIR)
     "layer_strategy": {
         "model.layers.0.self_attn.q_proj": {
             "type": "<class 'torch.nn.modules.linear.Linear'>",
-            "quant_strategy": "XXX",  ### 基模量化策略
-            ### 新增外挂LoRA，追加以下内容
+            "quant_strategy": "XXX",
             "lora": {
-                "rank": 32,  ### LoRA秩大小，与adapter配置中的r一致
-                "quant_strategy": "Quant_INT16-8",  ### LoRA分支量化策略
-                "float_b": true  ### lora_B保持浮点
+                "rank": 32,
+                "quant_strategy": "Quant_INT16-8",
+                "float_b": true
             }
         }
     }
@@ -411,7 +410,7 @@ model.eval()
 torch.save(model.state_dict(), OUTPUT_PTH)
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xK2mCpf5TWu2xq7ewzFj_g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ojKZvMNEQKK1z1hwo3jnGQ/note_3.0-zh-cn.png) 
  
 optimize_model注入lora结构后，lora_A量化插槽的scale为占位值，必须执行float-b校准收集，否则lora_A量化等价于将lora路径压零。
   

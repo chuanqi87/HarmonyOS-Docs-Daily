@@ -21,7 +21,7 @@
 - [多个列表间的组件复用](#多个列表间的组件复用)
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/LUcW5s1aRXaI82A377gY7g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/_yCVQNfLTXeSKvCHrRFIGA/note_3.0-zh-cn.png) 
  
 本文以列表相关场景为例介绍，但实际只要发生了自定义组件的销毁和再创建，都可以考虑使用组件复用。包括以下情形：
   
@@ -53,7 +53,7 @@
 - [列表项内子组件可拆分组合](#列表项内子组件可拆分组合)
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Mi9C8ZfxSt-FisIKqjGhmg/zh-cn_image_0000002821756121.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/wXRrzbJjTkqyMGxKAb9iaQ/zh-cn_image_0000002834464281.png)
  
   
 []()[]()
@@ -61,7 +61,7 @@
 
 ArkUI提供了[@Reusable装饰器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-reusable)以实现自定义组件的复用，其原理如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/L_vclE7qS3a_edh9wv3PUw/zh-cn_image_0000002793036186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/0lALJADjToWG28a1CPumtA/zh-cn_image_0000002806144528.png)
  
 
 - 标记了@Reusable的自定义组件listItem列表项，在滑动出屏幕一定范围后，从组件树上被移除，组件的对象实例被放入CustomNode虚拟结点（与自定义组件一一对应的自定义结点）。
@@ -124,7 +124,7 @@ struct ReusableComponent {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/PFjYFG07Q8OVZBRDkhgKTQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5CrMmXJiQbW3XLV_ZD7Tzg/caution_3.0-zh-cn.png) 
  
 
 - @Reusable修饰的组件需要布局在同一个父自定义组件（后文简称“父组件”）下才能实现缓存复用。
@@ -144,7 +144,7 @@ struct ReusableComponent {
 
 这种场景下，列表中的每一项都是由相同类型的元素和布局构成，列表项组件可以作为复用逻辑的基本单位。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/RspgN0uURAGbM1LFYIl7dw/zh-cn_image_0000002792876218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/_GbEK1YfT-KgmEkL-C_xog/zh-cn_image_0000002834384287.png)
  
 实现步骤：
  
@@ -206,7 +206,7 @@ struct ItemView {
 
 这种场景下，列表中会有多种类型的列表项，如下图包含了文本、单图、多图等三种列表项，其布局、组成元素存在一定差异，可以将每种类型的列表项分别作为复用单位。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/QfaKN5wjT7ij8LXC36eJqQ/zh-cn_image_0000002821836123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/o5jTwuGFSB2tn5S9UztviQ/zh-cn_image_0000002805984596.png)
  
 在滑动的过程中，不同类型的列表项将分别回收进入各自的缓存池，当需要复用时，根据类型找到对应视图缓存进行显示。
  
@@ -276,11 +276,11 @@ struct ThreeImageTypeItemView {
 
 这种情况下，列表项也具有多种结构类型。通过观察可知，列表项内部子组件都是纵向分布排列，相同之处是顶部的文本标题、底部的发布时间，而不同之处是中间的区域部分：有单图、多图、视频三种情况。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/cPoFgtuITDapGceqlTq-dA/zh-cn_image_0000002821756123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/KCq88pBKRiK7o3B4mGICWw/zh-cn_image_0000002834464283.png)
  
 因此，可以创建五种复用子组件，通过子组件的选择组合，实现不同类型的列表项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/IuDewS4QRK-Byh99RO1qGw/zh-cn_image_0000002793036188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ksz3bQ1gRpOynSDiXpThNg/zh-cn_image_0000002806144530.png)
  
 实现步骤：
  
@@ -294,7 +294,7 @@ struct ThreeImageTypeItemView {
 - 在列表的LazyForEach()中，根据业务逻辑进行条件选择，分别调用相应类型的@Builder函数。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/qeY8Ha7aSg6IkK3uW8ZYRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/bZ6wVHE-Qoyx-_oXfxWOng/note_3.0-zh-cn.png) 
  
 使用 @Builder 而非直接嵌套子组件的原因如下:
  
@@ -502,7 +502,7 @@ struct MiddleVideoView {
 
 应用开发有这种场景：在不同的标题页面中展示数据，每一页面下实现了一个列表，这样在页面切换时，列表与列表之间如果存在结构相同的列表项，就有组件复用的优化可能。例如下图，News、Hot等页签下，绘制了类型相同的列表项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/GADkSTUsTLKWpqdl4Rvwiw/zh-cn_image_0000002792876220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/glT2VgnTR6y5tPlV0QBYsg/zh-cn_image_0000002834384289.png)
  
   
 []()[]()
@@ -512,7 +512,7 @@ struct MiddleVideoView {
  
 此时可以自定义一个全局的复用缓存池NodePool，利用[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode)的节点复用能力，根据页面状态创建、回收、复用子组件，实现这种跨页面多个列表间的组件复用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/EhLTuewWTKeK2ZNJ_D2EQA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/OgbSp5j3TTmzL_NZWmeIoQ/note_3.0-zh-cn.png) 
  
 为什么不使用Tabs+List，而是用Swiper+List组件实现？
  
@@ -520,7 +520,7 @@ struct MiddleVideoView {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/m4tk93x1SW61RH97AS_F9Q/zh-cn_image_0000002821836125.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/3A7Lf5oEQlyvBOt7uHVPSw/zh-cn_image_0000002805984598.png)
  
 在需要布局自定义组件的位置，使用[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)占位，然后继承[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)实现NodeItem结点类，其内部需要持有[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode)实例以实现结点的创建和复用，同时需要持有视图相应的数据对象以更新界面显示。
  
@@ -649,7 +649,7 @@ export class NodePool {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ExwOHgOGSXKmC0-PRASUPw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/am4zqeeLQeGbYJb0AbGpJg/caution_3.0-zh-cn.png) 
   
 
 - getNode()方法中，如果找到的NodeItem父结点不为空（说明未完全下树），需要继续遍历查找下一个有效的NodeItem对象。
@@ -762,9 +762,9 @@ export struct TabContentView {
  
 当组件数量较多，集中预创建本身也耗时较长，容易导致主线程阻塞。ArkUI中提供了[onIdle()接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-framecallback#onidle12)，会返回每一帧帧尾的空闲时间，可以将组件预创建分布到每一帧帧尾的空闲时间中执行，这样预创建过程就被平摊在多个周期里执行，避免集中运行的耗时影响，进而优化应用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/gbTUVWmUQS-FzVO25rOdXw/zh-cn_image_0000002821756125.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/4LnFZiaoT0K3roNE8TXyjw/zh-cn_image_0000002834464285.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/adR47jK8QdC3OtaSOopxpA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/QFBkbSONSeOyDvzQ31n4Sw/caution_3.0-zh-cn.png) 
  
 
 - 需要根据业务准确预估组件预创建耗时，同时将业务逻辑颗粒度拆小，以便能够分到多个onIdle()时机中完成。例如，单个组件预创建耗时在2ms左右，帧尾空闲时间只有1ms，那么就不能在当前帧进行预创建，而是延迟到下一帧中执行。

@@ -11,7 +11,7 @@
  
 当长列表上下滑动时，频繁的子组件创建和测量会大量消耗计算资源，容易造成滑动卡顿。图片等资源的短时集中请求会造成明显的页面滑动白块，影响用户体验。
  
-ScrollComponents作为高性能滑动解决方案，主要解决组件复用问题，支持通过少量的代码实现高性能滑动场景开发，同时开发者无需关注复用池管理和其他性能优化方案的交互细节。可以参考[快速开始](https://gitcode.com/openharmony-sig/scroll_components/blob/master/README_zh.md#快速开始)进行安装配置与快速上手。ScrollComponents三方库提供了下列功能特性：
+ScrollComponents作为高性能滑动解决方案，主要解决组件复用问题，支持通过少量的代码实现高性能滑动场景开发，同时开发者无需关注复用池管理和其他性能优化方案的交互细节。可以参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)快速开始章节进行安装配置与快速上手。ScrollComponents三方库提供了下列功能特性：
  
 
 - 支持List，WaterFlow，Grid 三种常见复杂页面的流畅滑动
@@ -45,7 +45,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 如下图所示，当节点从可视区域移除时，NodeAdapter会通知视图管理器回收组件，经NodeFactory处理后，组件最终被存入复用池。当需要创建节点时，NodeAdapter通知视图管理器开始创建，NodeFactory会从复用池请求复用节点，获取节点后经过一系列更新和组件拼接，最后由NodeAdapter将节点添加到可视区域。
  
 图1 RecyclerView整体流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Bff705ZtRGikhhmugA7Srw/zh-cn_image_0000002356692034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Aro5eQbXTQOtZxHHjYA6bQ/zh-cn_image_0000002835546803.png)
  
 []()[]()
 #### [h2]开发流程
@@ -80,9 +80,9 @@ class MyListManager extends ListManager {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/eZHadP9EQZyDRMWz2f7k7Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/9HqKJkopT5OaSzJcYIEYJw/note_3.0-zh-cn.png) 
 
-如果开发者希望通过ScrollComponents快速创建长列表，并利用懒加载、预创建等功能来提升滑动效率，而不涉及组件复用，那么可以直接使用ScrollComponents库中提供的ListManager来创建长列表视图管理器。具体的使用方法和配置选项，可以参考[快速开始](https://gitcode.com/openharmony-sig/scroll_components/blob/master/README_zh.md#快速开始)。
+如果开发者希望通过ScrollComponents快速创建长列表，并利用懒加载、预创建等功能来提升滑动效率，而不涉及组件复用，那么可以直接使用ScrollComponents库中提供的ListManager来创建长列表视图管理器。具体的使用方法和配置选项，可以参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)通过ListManager实现网格视图章节。
  
 
  
@@ -121,9 +121,9 @@ this.myListManager.setViewStyle({ space: 10, scroller: this.listScroller })
 
 - 设置数据源渲染组件
 
-- 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供基于懒加载的数据增删改查功能，开发者无需担心LazyForEach的使用限制，无需定义DataSource，引入即可使用。懒加载接口可参考：[基于NodeAdapter为视图管理器提供懒加载能力](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)。
+- 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供基于懒加载的数据增删改查功能，开发者无需担心LazyForEach的使用限制，无需定义DataSource，引入即可使用。懒加载接口可参考：基于[LazyNodeAdapter 类](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)为视图管理器提供懒加载能力。
 
-- 通过视图管理器的registerNodeItem方法注册item子节点模板时，需要传入模板名称和子节点的@Builder构造函数。
+- 通过视图管理器的registerNodeItem()方法注册item子节点模板时，需要传入模板名称和子节点的@Builder构造函数。
 
 - ScrollComponents提供了视图占位组件RecyclerView，RecyclerView通过绑定视图容器实例即可渲染长列表。
 ```screen
@@ -190,7 +190,7 @@ export class SameItemViewModel {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Ve6HXu5mQ-yIV0BsVfwg5w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/VClY4Kz9T3ScGMrEsQAydg/note_3.0-zh-cn.png) 
 
 1. 在注册子节点模板的方法registerNodeItem()中，目前仅支持使用全局builder函数。
  
@@ -239,12 +239,12 @@ function easyBlogItemContainerBuilder($$: Params): void {
  
 
 - 列表项内子组件可拆分组合
-如果复用的ListItem组件结构基本相同，但存在部分差异，例如头部和尾部组件展示相同，而中间内容可能渲染Text组件或Image组件，通常需要定义两个不同的@Builder函数来实现复用。然而，在这种场景下，ScrollComponents提供了PartReuse功能，确保组件复用的实现，只需定义一个@Builder函数。具体可参考[列表项内子组件可拆分](https://gitcode.com/openharmony-sig/scroll_components/blob/master/README_zh.md#列表项内子组件可拆分)。
+如果复用的ListItem组件结构基本相同，但存在部分差异，例如头部和尾部组件展示相同，而中间内容可能渲染Text组件或Image组件，通常需要定义两个不同的@Builder函数来实现复用。然而，在这种场景下，ScrollComponents提供了PartReuse功能，确保组件复用的实现，只需定义一个@Builder函数。具体可参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)列表项内子组件可拆分章节。
  
 当组件即将被销毁时，会从视图容器中移除并进入item复用池。当组件即将被创建时，会从item复用池中获取item节点。如果item节点与目标节点类型存在差异，会先将差异部分，即PartReuse中的组件回收到对应的组件复用池，然后从对应的组件复用池中取出目标组件所需的差异组件，并与item节点拼接，形成目标组件，再进入视图容器中。
  
 图2 可拆分组件复用创建流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Uzc7llk-TeGfpP9aroaZAQ/zh-cn_image_0000002390372089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ZdbrPLHNSaWjmGQrPAeJ0Q/zh-cn_image_0000002806947180.png)
 ```screen
 import { ListManager, type NodeItem, PartReuse, RecyclerView, } from '@hadss/scroll_components';
 
@@ -331,9 +331,9 @@ function gridImageViewContainerBuilder($$: Params): void {
 开发者可以参考下图所示的日志打印内容，以检验是否成功复用，“generateItem reuse” 表示复用。
  
 图3 日志效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/JYE1g1-XQ56QVVBFRj-Ojw/zh-cn_image_0000002356851962.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/BTUoAHyoT_mbgz4B38Vi3g/zh-cn_image_0000002806947184.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Nzlp-Le3QHKNI0hySKTF_Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/zGpHsUs7TKmpZQkffCXzZA/note_3.0-zh-cn.png) 
 
 日志默认是关闭的，若需开启日志，应在ListManager的初始化方法中设置Config参数，将debug设为true。
  
@@ -433,7 +433,7 @@ function hotVideoBlogItemContainerBuilder($$: Params): void {
 在分组场景中，通常会设置Group的header和footer，用于展示组内统一的头部和尾部信息。
  
 图4 商品分类列表展示效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ATir9Ng_QqiVO0ibTxR1jA/zh-cn_image_0000002390452013.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/0Lf-rI0EQW-kbJKozaPWFA/zh-cn_image_0000002807107090.gif)
  
 []()[]()
 #### [h2]开发步骤
@@ -586,7 +586,7 @@ function goodsFooterBuilderPublic(args: [Resource, number]): void {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/uzETVVJzSRaHInU-mWOlIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/_YSuCXYURb-UBKTjviX8Xw/note_3.0-zh-cn.png) 
 
 header目前支持使用headerComponent属性的写法，且goodsHeaderBuilderPublic只支持全局builder。footer的写法与header相同。
  
@@ -646,7 +646,7 @@ function goodItemContainerBuilder($$: ParamsGoods): void {
  
  
 图5 Tabs组件子页面跨页面复用效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ySMjSZ3CQUu3mSnk3V1MnA/zh-cn_image_0000002356692062.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/fyi_jKhcTYq-Q8zRAKa9QQ/zh-cn_image_0000002835386823.gif)
  
 []()[]()
 #### [h2]开发步骤
@@ -756,7 +756,7 @@ struct CustomListPage {
  
  
 图6 加速首屏渲染效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/pJ4zai1wS2GamcsOAv165Q/zh-cn_image_0000002390372125.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/QOqwe6ZmSkimBxwQTou76Q/zh-cn_image_0000002807107096.gif)
  
 []()[]()
 #### [h2]开发步骤
@@ -795,12 +795,12 @@ aboutToAppear(): void {
 @Reusable：在网络请求期间，主线程有大段空闲时间，请求结束后首屏组件的绘帧耗时较长。
  
 图7 @Reusable测试结果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/2pPiEtP6TYG5G5thWhVFqg/zh-cn_image_0000002356852002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/MEx4UdA5TTOQU4g0BWv0_A/zh-cn_image_0000002835386837.png)
  
 在ScrollComponents中，网络请求期间主线程空闲时间较少，请求结束后首屏组件的绘帧耗时较短。
  
 图8 ScrollComponents测试结果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/2etpy_TRQeaRkhW2uDwNDg/zh-cn_image_0000002390452049.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/86eIffMuQSSyPcvZfNCAiA/zh-cn_image_0000002807107088.png)
   
 
 表1 ScrollComponents与@Reusable性能时延数据对比
@@ -846,7 +846,7 @@ ScrollComponents
 下拉刷新是提升用户体验的关键功能，它既要确保数据无缝加载，又要保持流畅的交互效果。建议采用懒加载方式刷新数据，以避免媒体资源加载导致的UI渲染阻塞。实现逻辑可参考[实现下拉刷新上拉加载更多](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-refresh#示例6实现下拉刷新上拉加载更多)。
  
 图9 下拉刷新效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_uXjKOA0QB-DEWv8cLa26A/zh-cn_image_0000002356692086.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/lU-e0LSbRsGncRcFJJzw2A/zh-cn_image_0000002835546799.gif)
  
  
 []()[]()
@@ -928,7 +928,7 @@ export class DifferentItemViewModel {
 在开发涉及大量数据的长列表页面时，需要通过分页请求来加载数据。结合ScrollComponents提供的懒加载功能，可以实现加载更多数据的效果。
  
 图10 上拉加载效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/xpvbe0iiQMulqaKRRHf8_g/zh-cn_image_0000002390372141.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Xqq5U9GNQq21aRFF9sPl9Q/zh-cn_image_0000002835546807.gif)
  
 []()[]()
 #### [h2]开发步骤
@@ -1047,7 +1047,7 @@ export class DifferentItemViewModel {
 以下介绍具体的使用：
  
 图11 无限滑动效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/8hlNMFY7RpCHYlu6x2EvnA/zh-cn_image_0000002356852014.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/U4ov_jZXRtmmvylG5pTu5g/zh-cn_image_0000002835546811.gif)
  
 []()[]()
 #### [h2]开发步骤
@@ -1176,7 +1176,7 @@ public registerPrefetch(): void {
 @Component
 struct CombineItemListPage {
   // ...
-  initView() {
+  public initView(): void {
     this.myListManager.setViewStyle({ space: 10, scroller: this.scroller })
     // ...
       .onScrollIndex((start: number, end: number) => {
@@ -1188,7 +1188,7 @@ struct CombineItemListPage {
         if (end > 0) {
           this.myListManager.visibleAreaChanged(start, end);
         }
-      })
+      });
   }
   // ...
 }
@@ -1248,7 +1248,7 @@ struct ObservedImage {
 侧滑菜单在许多应用中十分常见。例如，在通讯类应用中，通常会为消息列表提供侧滑删除功能，即用户可以通过向左滑动列表中的某一项，然后点击删除按钮来删除消息。
  
 图12 侧滑删除效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/RHhLn9aoRWiYni6-d0I2Ug/zh-cn_image_0000002390452057.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Iayx-ceHTRGjy6cjkzBDqg/zh-cn_image_0000002835386829.gif)
  
  
 []()[]()
@@ -1395,7 +1395,7 @@ function groupItemActionEndBuilder(args: [number, GoodsDataModel, ListItemGroupM
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Fy6v5iofSOehK7KG1NO7BA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/82xCQcvkTjCZ1Cy4ocRxww/note_3.0-zh-cn.png) 
 
 swipeAction目前仅支持builderComponent属性的写法，且GroupItemActionEnd只能是全局builder。end和start的写法相同。
  
@@ -1416,7 +1416,7 @@ swipeAction目前仅支持builderComponent属性的写法，且GroupItemActionEn
 List组件作为整个首页长列表的容器，通过ListItem对不同模块进行视图界面的定制，常用于门户首页、商城首页等多类型视图展示的列表信息流场景。多类型列表项场景（List+ListHeaderView）参考：[多类型列表项场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-list-flow#多类型列表项场景)。
  
 图13 ListHeaderView滑动效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/PcMp-zbsTCuAOi41f30NKg/zh-cn_image_0000002356692098.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/7XRaOwiORjOmkyu34-yOTA/zh-cn_image_0000002835546801.gif)
  
  
 []()[]()
@@ -1482,7 +1482,7 @@ export function listHeaderViewBuilder() {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/_wtNwFyTRtO4ud1_vRibWQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/zaIfS1iRQaq-efaavyKZiA/note_3.0-zh-cn.png) 
 
 在ArkUI中，可通过List内部包含HeaderView+ForEach实现。HeaderView支持添加多种类型组件以实现与List同步滑动的效果，ForEach展示具体的Item。
  
@@ -1501,7 +1501,7 @@ ScrollComponents中采用了FrameNode实现并自动管理数据源，可通过S
 Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长列表Tabs吸顶功能参考：[Tabs吸顶场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-list-flow#tabs吸顶场景)
  
 图14 Tabs的TabBar吸顶效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/rB1UGQSoS8StU6vSfM9Uwg/zh-cn_image_0000002390372145.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/8-aovmO-R3unn8DiFcHy1w/zh-cn_image_0000002835386831.gif)
  
  
 []()[]()
@@ -1614,7 +1614,7 @@ struct TabsCeilingListPage {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/xGPJUCg_QTaMYt6flW7sfQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/NmTfnJRhQIaCE5PxB4WnHA/note_3.0-zh-cn.png) 
 
 存在的问题：当Tabs设置为吸顶时，nestedScroll属性设置不生效。
  
@@ -1635,7 +1635,7 @@ struct TabsCeilingListPage {
 本案例实现商品分类选择页面列表头部分类吸顶效果，如下图所示。
  
 图15 分组布局组头吸顶效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/S9jBhb49SSqtmUac_6KQ0A/zh-cn_image_0000002356852018.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/J-L6gbvGTKydiNU--ZRIMw/zh-cn_image_0000002835386839.gif)
  
  
 []()[]()
@@ -1717,12 +1717,12 @@ initView(): void {
 []()[]()
 #### [h2]场景描述
 
-通过选择左侧的一级列表，右侧的二级列表数据将相应更新，常用于商品分类选择、编辑风格等二级类别选择页面。长列表二级联动功能参考：[常见列表流开发实践：二级联动场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-list-flow#二级联动场景)。
+通过选择左侧的一级列表，右侧的二级列表数据将相应更新，常用于商品分类选择、编辑风格等二级类别选择页面。长列表二级联动功能参考：[二级联动场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-list-flow#二级联动场景)。
  
 本场景以商品分类列表页面为例，分别使用List组件展示左侧分类导航和右侧导航内容。进入页面后，点击左侧分类导航，右侧将展示对应的分类详情列表数据；滑动右侧列表内容时，列表标题将吸顶显示，同时左侧对应的导航内容高亮显示。
  
 图16 长列表二级联动效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Dl2OXVsaTmGPvsqs9WKM6A/zh-cn_image_0000002390452065.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Weli0Io7QsuIabt6o_jgGg/zh-cn_image_0000002806947186.gif)
  
  
 []()[]()
@@ -1828,7 +1828,7 @@ public listChange(index: number, isGoods: boolean): void {
 当设备在横屏和竖屏之间切换，或折叠屏在小屏、中屏和大屏状态之间切换时，长列表的显示列数将根据当前屏幕宽度进行调整，以展示更合适大小的Item。
  
 图17 动态切换列数效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/GZqPm6eFQemdC4gC5mL9WA/zh-cn_image_0000002356692102.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/iXnGPot0R7e47CmQxZe2Hg/zh-cn_image_0000002807107092.gif)
  
  
 []()[]()
@@ -1883,7 +1883,7 @@ struct SameItemListPage {
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/qPe58_K7TL62G-zWOASuwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/3Tcu9pVnT96VAX1rUunusQ/note_3.0-zh-cn.png) 
 
 在Item高度一致的情况下，推荐使用动态改变列数的场景。当Item大小不一致时，动态设置显示的列数，当前行的高度将以最高的Item为准，这可能导致部分空白区域的出现。此时，需要开发者自行选择合适的布局方案。
  
@@ -1901,7 +1901,7 @@ struct SameItemListPage {
 通过设置[fadingEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#fadingedge14)属性来实现边缘渐隐效果，效果如图所示。
  
 图18 边缘渐隐效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/EjHQsoIDQgeRcURQI62tQg/zh-cn_image_0000002390372153.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/GKZDTPTeTT-6lBvRuvnJOQ/zh-cn_image_0000002806947182.gif)
  
  
 []()[]()

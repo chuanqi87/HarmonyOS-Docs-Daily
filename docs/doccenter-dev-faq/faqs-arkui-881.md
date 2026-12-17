@@ -13,7 +13,7 @@
 - 颜色卡在半透明色，视觉上颜色断层。
 
 - 渐变延迟（约1秒后才恢复）。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/SpERDnOeS96GF2VdgyPUcw/zh-cn_image_0000002658918851.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/UuFahtRmSdyDxcVsRipoAg/zh-cn_image_0000002658918851.png)
  
 
  
@@ -26,7 +26,7 @@
 
 - [onDidScroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#ondidscroll12)为滚动事件回调，Scroll滚动时触发。返回当前帧滚动的偏移量和当前滚动状态。
 
-- 滚动事件的回调函数在滚动过程中会被频繁触发，因此应避免在该回调函数中执行耗时操作，以防止应用出现卡顿和丢帧的问题。具体内容请参考[主线程耗时操作优化指导-高频回调场景](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#section10112623611)。
+- 滚动事件的回调函数在滚动过程中会被频繁触发，因此应避免在该回调函数中执行耗时操作，以防止应用出现卡顿和丢帧的问题。具体内容请参考[主线程耗时操作优化指导-高频回调场景](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#高频回调场景)。
 
  
  
@@ -35,7 +35,7 @@
 
 
 - 使用DevEco Testing-实用工具-UIViewer查看布局实现，确认滚动页面基于Scroll组件实现。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/bljVEvPZRS6jTw4eTMBn0g/zh-cn_image_0000002628399636.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/t_b8xqXBRdq9ubLOa2yndA/zh-cn_image_0000002628399636.png)
  
 
 - 排查代码中关于顶部固定区域透明度变化的相关事件是否在onWillScroll回调函数中执行。
@@ -281,4 +281,4 @@ export function StackDemoBuilder() {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/smM0_hWOSresjdk9S4oNmg/zh-cn_image_0000002658798903.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ga3EAUQKRL2DeFn7McRiVw/zh-cn_image_0000002658798903.png)

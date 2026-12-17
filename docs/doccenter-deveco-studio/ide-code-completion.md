@@ -11,15 +11,15 @@
  
 自动补全功能默认按最短路径进行排序，如仅需按照最近使用过的类、方法、字段和关键字等名称提供补全内容排序，可以在File > Settings（macOS为DevEco Studio > Preferences/Settings） > Editor > General > Code Completion 中勾选“Sort suggestions by recently used”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/H_LHcRUIS4OeSGKl8csKRA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/myVmuhPKR1OV7GwF2o9Ppg/note_3.0-zh-cn.png) 
 
 若已勾选代码补全按最近使用排序但未生效，请检查Code Completion页面，确保“Sort suggestions alphabetically”已取消勾选。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/CL7LOdDWSrGtzzSdMZpjxQ/zh-cn_image_0000002808887075.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/pQvGSwxCTByeNz6oyO8i8g/zh-cn_image_0000002793023770.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/YQ_sLSJuSUWPigC_F5GMkg/zh-cn_image_0000002779407432.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/dOLtmsGTSkqaMo0m4QseWg/zh-cn_image_0000002821823721.gif)
  
  
 []()[]()
@@ -27,7 +27,7 @@
 
 DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生成子类中的方法，提升开发效率。将光标放于子类定义位置，使用快捷键Ctrl+O（macOS为Control+O），或右键单击Generate...，选择Override Methods，指定需要覆写的对象（方法、变量等），点击OK将自动生成该对象的覆写代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/nKi1GDJvQZ-zPEJQKG0Wqg/zh-cn_image_0000002808887069.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/TpUij4AlSg2XFS1HkbhFxw/zh-cn_image_0000002793023766.png)
  
  
 []()[]()
@@ -37,7 +37,7 @@ DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生
  
 在类中使用快捷键Alt+Insert（macOS为Command+N），或单击鼠标右键选择Generate...，在弹窗中选择Constructor，选择一个或多个需要生成构造函数的参数，点击OK。若选择Select None，则生成不带参数的构造器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/SraCLGI5S66-La3Ztu33Zg/zh-cn_image_0000002779567406.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/3TXlNAPMTOWCBglhHI85Bw/zh-cn_image_0000002821823717.gif)
  
  
 []()[]()
@@ -47,7 +47,7 @@ DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生
  
 将光标放置在当前类中，单击右键选择Generate...>Getter and Setter，或者使用快捷键Alt+Insert（macOS为Command+N），在菜单中选择Getter and Setter，快速生成get()和set()方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/vMzQJ_tVSUCzn8JYSG224w/zh-cn_image_0000002779567412.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/pl4SDottSie8QKCyh7trMw/zh-cn_image_0000002793023768.gif)
  
  
 []()[]()
@@ -57,4 +57,4 @@ DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生
  
 在HSP或HAR模块内的文件编辑界面，单击右键选择Generate...>Declarations，或者使用快捷键Alt+Insert（macOS为Command+N），在菜单中选择Declarations，按住快捷键Ctrl并选择需要声明的变量名、方法名、接口名、类名等，即可在模块的Index.ets文件中批量生成相应的声明信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Dc_vRKMdTleWJh8rUXmr9A/zh-cn_image_0000002808766991.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Gnf4GOWSSxOopSfjI0A13Q/zh-cn_image_0000002821823719.gif)

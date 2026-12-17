@@ -4,7 +4,7 @@
 # marquee
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/OmN-ivmuQJWpKB8q78JYVw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/4xQ8oFybTSCD29ubPhv2Mw/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
  
@@ -184,4 +184,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/fUd3qxQYSMC064qr0nFsPQ/zh-cn_image_0000002792879496.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/QHbUcbmhQAWGu2aM_DJPkg/zh-cn_image_0000002805987874.gif)

@@ -41,7 +41,7 @@
      
 该接口比onVisibleAreaChange性能更优，支持通过设置计算周期减少检测频率，适用于组件数量多、层级深的场景，可显著降低性能消耗。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/7n_t2HU1S9KHOrF61odloA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/zW4A5SV4ROOihv_v_jc9gA/note_3.0-zh-cn.png)       
        
 该能力从API version 17开始支持。
       
@@ -260,7 +260,7 @@ struct ExposureTrackingPage {
      
 使用[onVisibleAreaChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-visible-area-change-event#onvisibleareachange)监听组件可见面积占比的精细变化，当可见比例接近预设阈值时触发回调，根据可见比例的变化加载或释放资源。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/KQG-MCtVQtCwzPVKfXkHQQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/8N-8pNlMT26yPX-Ebsmi2g/note_3.0-zh-cn.png)       
        
 该能力从API version 9开始支持。
        
@@ -419,7 +419,7 @@ struct Index {
 - ABOUT_TO_RENDER_OUT：组件已从渲染树移除，下一帧不再渲染。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/kV1natCiRF-CNWmjwL93AA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/dDWQ3CmZS_6CRHhmJC9dGg/note_3.0-zh-cn.png)       
        
 该能力从API version 20开始支持。
       
@@ -429,7 +429,7 @@ struct Index {
      
 以下示例将一个被观测的Column组件置于Tabs、Navigation和Swiper的嵌套布局中，无论切换Tab页、页面跳转或Swiper页，均能准确感知组件是否显示于屏幕上。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/K0etaDGxSIWPVkvuZi_5vQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/av3oz0kTThCKt0ABjksNCQ/note_3.0-zh-cn.png)       
        
 鉴于on('nodeRenderState')接口的特点，不建议将其用于列表项这种划出屏幕区域外节点就会被回收下树的场景。
       
@@ -570,7 +570,7 @@ export function PageTwoBuilder(name: string) {
 }
 ```
      
-在resources/base/profile中创建route_map.json文件，并添加以下配置信息。
+在resources/base/profile中创建router_map.json文件，并添加以下配置信息。
      
 ```json
 {
@@ -587,10 +587,10 @@ export function PageTwoBuilder(name: string) {
 }
 ```
      
-在module.json5配置文件的module标签中定义routerMap字段，指向路由表配置文件route_map.json。
+在module.json5配置文件的module标签中定义routerMap字段，指向路由表配置文件router_map.json。
      
 ```json
-"routerMap": "$profile:route_map"
+"routerMap": "$profile:router_map"
 ```
     
     

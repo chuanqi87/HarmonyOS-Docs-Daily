@@ -6,20 +6,20 @@
 
 请参考“ [元服务开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-dev-preparation) ”章节，创建元服务、使用DevEco Studio创建元服务工程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/LIj6vv2JTdO5AaGxLDsFCg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/3Bh_eeQHQpedaUv748pJ8g/note_3.0-zh-cn.png) 
  
-如需申请获取您的手机号、获取收货地址权限，则需按照以下步骤完成权限申请，否则可跳过本章节。
+如需申请获取您的手机号、获取收货地址、获取用户风险等级权限，则需按照以下步骤完成权限申请，否则可跳过本章节。
   
 
   
 []()[]()
 #### 申请前自检
 
-申请权限前请参考表1，了解账号权限支持的能力和使用条件，并根据表2、表3完成自检，确认您的设备类型、开发者类型等是否符合申请条件，不符合条件的申请将被驳回。
+申请权限前请参考表1，了解账号权限支持的能力和使用条件，并根据表2、表3、表4完成自检，确认您的设备类型、开发者类型等是否符合申请条件，不符合条件的申请将被驳回。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/uroWUgmxTcSleGiNE-cSrA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/4y_yU7CBR_uApcp9PFyo_Q/note_3.0-zh-cn.png) 
  
-获取您的手机号、获取收货地址权限，仅支持企业开发者申请，不支持个人开发者申请。
+获取您的手机号、获取收货地址、获取用户风险等级权限，仅支持企业开发者申请，不支持个人开发者申请。
   
 
  
@@ -32,6 +32,8 @@
  | 获取您的手机号  | 支持元服务获取华为账号绑定的手机号或用户选择的其他手机号。  | 企业开发者  | Phone、Tablet、PC/2in1 
  
  | 获取收货地址  | 支持元服务获取用户的地址，地址可以用做收货或者发货。  | 企业开发者  | Phone、Tablet、PC/2in1 
+ 
+ | 获取用户风险等级  | 支持元服务获取用户风险等级，风控恶意账号，提升自身安全等级。  | 企业开发者  | Phone、Tablet、PC/2in1 
   
  
  
@@ -67,21 +69,37 @@
   
  
  
+表4 获取用户风险等级权限申请自检表
+  
+
+
+ | 序号  | 自检项内容 
+  
+ | 1  | 开发者必须为企业开发者。 
+ 
+ | 2  | 元服务是否上架应用市场，如不上架需要说明原因。 
+ 
+ | 3  | 若元服务近期存在违规记录，则不予审批或有权收回权限。 
+ 
+ | 4  | 若用户举报或发现开发者不合理的使用，华为有权收回权限。 
+  
+ 
+ 
   
 []()[]()
 #### 申请步骤
 
 
 - 
-[]()[]()在 AppGallery Connect（简称AGC）的[APP与元服务](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/myApp)中，选择并点击需要申请对应权限的元服务。
+[]()[]()在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择需要申请对应权限的元服务。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ot5IcmVsRGWP0-2moPW-JA/zh-cn_image_0000002825338337.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/2KUOx2b3RrS9p_KsBIKauw/zh-cn_image_0000002805988650.png)
   
 
 - 
-[]()[]()选择左侧导航栏的“基础服务 -> 项目设置”，在“开放能力管理”中，选择想要申请的账号权限，并点击“申请”。
+[]()[]()在“开放能力管理”中，选择想要申请的账号权限，并点击“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/1HcCGCf2R8WAx_85TjTLHA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/nPJLZOmJRaeg0gXKBeafLg/note_3.0-zh-cn.png) 
  
 权限申请入口目前仅对企业开发者开放，个人开发者不可见。
   
@@ -89,15 +107,15 @@
   
 图示仅为示例，请以实际页面显示为准。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/-gnOLkb-Smi8kBw6OCNDLw/zh-cn_image_0000002797058340.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/l8VzDomrTmS2OJsnNOZKlg/zh-cn_image_0000002834468341.png)
   
 
 - 
 []()[]()点击申请后，请根据元服务实际情况填写“申请原因”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/p4LTIrkjS7erjW5_adCcrg/zh-cn_image_0000002796898402.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/jmQNiXSbRRS6IJ-_20zcJA/zh-cn_image_0000002806148586.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/uO9GNb9oQNm7cpd7XwuHMg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Flz6aZbUQyCDc8nDgFAggg/note_3.0-zh-cn.png) 
  
 申请原因填写模板：
   
@@ -107,7 +125,7 @@
   
 
 - 
-[]()[]()使用场景：说明权限使用场景，例如在XXX场景下，需要使用XX能力。使用场景参见表4 使用场景类型，若为其他场景，请按实际类型填写。
+[]()[]()使用场景：说明权限使用场景，例如在XXX场景下，需要使用XX能力。使用场景参见表5 使用场景类型，若为其他场景，请按实际类型填写。
   
 
 - 
@@ -117,7 +135,7 @@
   
 
   
-表4 使用场景类型
+表5 使用场景类型
    
 
 
@@ -177,7 +195,7 @@
 - 
 []()[]()提交申请成功后，自动跳转到互动中心，提示等待审核。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/vzPE6FeoTXCjWHqi2YdHWw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/WxY3SMiWT0aKdkMs03Dbnw/note_3.0-zh-cn.png) 
  
 3个工作日内审核结果会通过站内消息的形式发送到[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)，请注意查收。
   
@@ -187,12 +205,18 @@
 - 
 []()[]()权限申请通过后最迟在25小时后生效。
   
-（可选） 您可通过修改元服务工程 > app.json5中的versionCode触发权限生效。
+（可选） 您可通过修改元服务工程app.json5中的versionCode触发权限生效。
   
 图1 修改前
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/OK9OILVWREOskRmXf1qVGA/zh-cn_image_0000002825418361.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/awnoz4kjQVGDJ5O05KE8pg/zh-cn_image_0000002834388345.png)
   
 图2 修改后
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/eKI68Qh2TUS5-vNOtDjGwg/zh-cn_image_0000002825338339.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/a8EBVsNBQlSbXrEHIXfQQg/zh-cn_image_0000002805988652.png)
+  
+
+- 
+[]()[]()权限申请结果及失败原因请在HarmonyOS 开发者中心的[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage/application)中查看。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/tFZhttkiR9-5zCsX7LgOZA/zh-cn_image_0000002834468343.png)

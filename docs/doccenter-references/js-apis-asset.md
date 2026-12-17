@@ -6,7 +6,7 @@
     
 关键资产存储服务提供了用户短敏感数据的安全存储及管理能力。其中，短敏感数据可以是密码类（账号/密码）、Token类（应用凭据）、其他关键明文（如银行卡号）等长度较短的用户敏感数据。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/oICabfCySWG1D74HLdcGtQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/qol3Wz1TTtK_q3_oWUzyRg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 11 开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -861,7 +861,7 @@ asset.batchUpdate(srcAttrs, destAttrs).then((res: asset.BatchResult) => {
      
 preQuery(query: AssetMap): Promise<Uint8Array>
      
-查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.query](#assetquery)和[asset.postQuery](#assetpostquery)接口。使用Promise异步回调。
+查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.query()](#assetquery)和[asset.postQuery()](#assetpostquery)接口。使用Promise异步回调。
      
 元服务API： 从API version 14开始，该接口支持在元服务中使用。
      
@@ -959,7 +959,7 @@ asset.preQuery(query).then((challenge: Uint8Array) => {
      
 preQuerySync(query: AssetMap): Uint8Array
      
-查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.querySync](#assetquerysync12)、[asset.postQuerySync](#assetpostquerysync12)。使用同步方式返回结果。
+查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.querySync()](#assetquerysync12)、[asset.postQuerySync()](#assetpostquerysync12)。使用同步方式返回结果。
      
 元服务API： 从API version 14开始，该接口支持在元服务中使用。
      
@@ -1056,7 +1056,7 @@ console.info(`Succeeded in pre-querying with sync, the challenge is: `, challeng
      
 query(query: AssetMap): Promise<Array<AssetMap>>
      
-查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuery](#assetprequery)接口，在本函数后调用[asset.postQuery](#assetpostquery)接口，开发步骤请参考[开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-js-query-auth)。使用Promise异步回调。
+查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuery()](#assetprequery)接口，在本函数后调用[asset.postQuery()](#assetpostquery)接口，开发步骤请参考[开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-js-query-auth)。使用Promise异步回调。
      
 如果未查询到符合条件的关键资产，将抛出“未找到关键资产”的异常，而非返回空的查询结果列表。
      
@@ -1159,7 +1159,7 @@ asset.query(query).then((res: Array<asset.AssetMap>) => {
      
 querySync(query: AssetMap): Array<AssetMap>
      
-查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuerySync](#assetprequerysync12)，在本函数后调用[asset.postQuerySync](#assetpostquerysync12)，开发步骤请参考[开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-js-query-auth)。使用同步方式返回结果。
+查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuerySync()](#assetprequerysync12)，在本函数后调用[asset.postQuerySync()](#assetpostquerysync12)，开发步骤请参考[开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-js-query-auth)。使用同步方式返回结果。
      
 如果未查询到符合条件的关键资产，将抛出“未找到关键资产”的异常，而非返回空的查询结果列表。
      
@@ -1261,7 +1261,7 @@ console.info(`Succeeded in querying Asset.`);
      
 postQuery(handle: AssetMap): Promise<void>
      
-查询的后置处理，用于需要用户认证的关键资产（与[asset.preQuery](#assetprequery)函数成对出现）。使用Promise异步回调。
+查询的后置处理，用于需要用户认证的关键资产（与[asset.preQuery()](#assetprequery)函数成对出现）。使用Promise异步回调。
      
 元服务API： 从API version 14开始，该接口支持在元服务中使用。
      
@@ -1273,7 +1273,7 @@ postQuery(handle: AssetMap): Promise<void>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | handle          | [AssetMap](#assetmap)          | 是          | 待处理的查询句柄，包含[asset.preQuery](#assetprequery)执行成功返回的挑战值。        
+          | handle          | [AssetMap](#assetmap)          | 是          | 待处理的查询句柄，包含[asset.preQuery()](#assetprequery)执行成功返回的挑战值。        
              
      
      
@@ -1338,7 +1338,7 @@ asset.postQuery(handle).then(() => {
      
 postQuerySync(handle: AssetMap): void
      
-查询的后置处理，用于需要用户认证的关键资产。需与[asset.preQuerySync](#assetprequerysync12)函数成对出现。使用同步方式返回结果。
+查询的后置处理，用于需要用户认证的关键资产。需与[asset.preQuerySync()](#assetprequerysync12)函数成对出现。使用同步方式返回结果。
      
 元服务API： 从API version 14开始，该接口支持在元服务中使用。
      
@@ -1350,7 +1350,7 @@ postQuerySync(handle: AssetMap): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | handle          | [AssetMap](#assetmap)          | 是          | 待处理的查询句柄，包含[asset.preQuerySync](#assetprequerysync12)执行成功返回的挑战值。        
+          | handle          | [AssetMap](#assetmap)          | 是          | 待处理的查询句柄，包含[asset.preQuerySync()](#assetprequerysync12)执行成功返回的挑战值。        
              
      
      
@@ -1494,7 +1494,7 @@ asset.querySyncResult(query).then((res: asset.SyncResult) => {
      
 系统能力： SystemCapability.Security.Asset
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ErkoIaTCSxiLwMM82amyOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/y7RZqXUeRxmmVqf2y4v52Q/note_3.0-zh-cn.png)       
        
 以下为Tag类型的全量枚举值，每个接口可传的Tag枚举及对应的Value取值范围不同，详见[各个场景的开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/asset-store-kit-overview)。
       
@@ -1950,7 +1950,7 @@ type AssetMap = Map<Tag, Value>
      []()[]()     
 #### BatchResult
      
-[batchAdd](#assetbatchadd)、[batchUpdate](#assetbatchupdate)和[batchRemove](#assetbatchremove)批量操作的结果。
+[batchAdd()](#assetbatchadd)、[batchUpdate()](#assetbatchupdate)和[batchRemove()](#assetbatchremove)批量操作的结果。
      
 起始版本： 26.0.0
      

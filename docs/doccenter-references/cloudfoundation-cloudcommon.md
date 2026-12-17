@@ -55,9 +55,9 @@ init(options?: CloudOptions): void
  
 示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/K8meriYTSEC5nVHW_EOzdQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/-BnzBYigQh-zlGE4dFZ9aA/note_3.0-zh-cn.png) 
  
-云函数业务免鉴权，开发云函数无需获取用户凭据。开发云存储或云数据库业务则需要获取用户凭据。获取用户凭据有两种方式，以下代码仅以通过AGC认证服务SDK获取为例，完整代码可参考[AuthProvider.getAccessToken](#getaccesstoken)方法的“方式一”示例。
+云函数业务免鉴权，开发云函数无需获取用户凭据。开发云存储或云数据库业务则需要获取用户凭据。获取用户凭据有两种方式，以下代码仅以通过认证服务SDK获取为例，完整代码可参考[AuthProvider.getAccessToken](#getaccesstoken)方法的“方式一”示例。
   
 
  
@@ -138,7 +138,7 @@ cloudCommon.init({
 []()[]()
 #### AuthProvider
 
-认证提供方。开发者可以使用[AGC认证服务SDK](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/agc-help-auth-introduction-0000002271496181)获取AuthProvider，或者使用华为账号服务的[获取用户级凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-user-token)接口自定义AuthProvider。
+认证提供方。开发者可以使用[认证服务SDK](https://developer.huawei.com/consumer/cn/doc/doccenter-operations/agc-help-auth-introduction-0000002271496181)获取AuthProvider，或者使用华为账号服务的[获取用户级凭证](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-user-token)接口自定义AuthProvider。
  
 模型约束： 此接口仅可在Stage模型下使用。
  
@@ -180,7 +180,7 @@ getAccessToken(isForceRefresh: boolean): Promise<string>
 
  | 类型  | 说明 
   
- | Promise<string>  | Promise对象，返回用户凭据（该用户凭据可使用AGC认证服务SDK或华为账号服务的获取用户级凭证接口生成）。 
+ | Promise<string>  | Promise对象，返回用户凭据（该用户凭据可使用认证服务SDK或华为账号服务的获取用户级凭证接口生成）。 
   
  
  
@@ -188,7 +188,7 @@ getAccessToken(isForceRefresh: boolean): Promise<string>
  
 
 - 
-（推荐）方式一：使用AGC认证服务SDK获取AuthProvider（SDK会主动调用getAccessToken方法，无需开发者操作）
+（推荐）方式一：使用认证服务SDK获取AuthProvider（SDK会主动调用getAccessToken方法，无需开发者操作）
   
 
 - 在应用级（一般为entry目录下）“oh-package.json5”文件里面添加认证服务SDK依赖。

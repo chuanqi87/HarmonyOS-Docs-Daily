@@ -80,6 +80,8 @@ Request Body
  
 说明：华为流量场景发券时，该参数必传。
   
+ 
+ | appendInfo  | 否  | [CouponBatchAppendInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#couponbatchappendinfo)  | 附加信息。 
   
  
  

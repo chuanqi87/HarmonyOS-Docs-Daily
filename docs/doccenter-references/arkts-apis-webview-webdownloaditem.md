@@ -6,7 +6,7 @@
     
 WebDownloadItem是ArkWeb框架中用于表示和管理单个下载任务的类。通过[WebDownloadDelegate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webdownloaddelegate)的回调参数，应用可以获取到WebDownloadItem实例，进而对下载任务进行查询和控制，包括启动下载到指定路径、查询下载进度和状态、暂停/恢复/取消任务、序列化失败任务以便后续恢复等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/vBBc4Qp3StaD4pXoSJXyIQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/4NRqNvnpQ9yHz6jYPdiTLQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -26,7 +26,7 @@ WebDownloadItem是ArkWeb框架中用于表示和管理单个下载任务的类�
        
        
 -         
-当前WebDownloadItem支持的下载文件路径（包含文件名）最长长度为255字节。
+当前WebDownloadItem支持的下载文件路径（包含文件名）最长长度为255字节，详情请参考[系统文件管理器支持的最长文件名说明](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-local-file-manager-10)。
        
       
      
@@ -197,7 +197,7 @@ getPercentComplete(): number
                
           | 类型          | 说明        
                       
-          | number          | 下载完成的进度，100代表下载完成，-1代表进度未知。        
+          | number          | 下载的进度，100代表下载完成，-1代表进度未知。        
              
      
      
@@ -1226,7 +1226,7 @@ start(downloadPath: string): void
      
 开始下载到指定目录，参数为下载文件的磁盘存储路径（包含文件名）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/mwOdim3xSvOzY73NBRrwLw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5q7t0lGzSZKGBJQda9Uskw/note_3.0-zh-cn.png)       
        
 该接口应在WebDownloadDelegate的onBeforeDownload回调中使用。若在WebDownloadDelegate的onBeforeDownload中未调用start('xxx')，则下载任务将保持在PENDING状态。处于PENDING状态的下载会将文件下载到临时目录，临时文件会在WebDownloadItem.start指定目标路径后被重命名为目标路径，未下载完成的部分会在WebDownloadItem.start指定目标路径后直接下载到目标路径。如果在调用WebDownloadItem.start之前不希望下载到临时文件路径，可以先通过WebDownloadItem.cancel取消当前下载任务，随后通过WebDownloadManager.resumeDownload恢复被取消的下载任务。
       

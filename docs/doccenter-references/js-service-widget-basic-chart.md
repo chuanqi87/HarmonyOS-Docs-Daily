@@ -6,7 +6,7 @@
 
 图表组件，用于呈现线形图、柱状图、量规图、进度类圆形图表、加载类圆形图表、占比类圆形图表界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/rTgmRrBkTzGCFdIemm1iAg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ACbl7Kv2R8ivAoWqKrP_4Q/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -474,7 +474,7 @@ margin和topPoint/bottomPoint/headPoint同时使用时，有概率出现point正
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/5I-MnH39TBKaL8h7VQONWA/zh-cn_image_0000002821839641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/wJDqibcIQxS2_sZjIn8anQ/zh-cn_image_0000002834467799.png)
   
 
 - 
@@ -544,7 +544,7 @@ margin和topPoint/bottomPoint/headPoint同时使用时，有概率出现point正
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/mEf9J54qTjOEYqk5R5MKGA/zh-cn_image_0000002821759643.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/vaRpT7VjTemlo17vTkCovA/zh-cn_image_0000002806148046.png)
   
 
 - 
@@ -576,4 +576,4 @@ margin和topPoint/bottomPoint/headPoint同时使用时，有概率出现point正
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_-IzcJ00RFCwZIxK5DJ_5A/zh-cn_image_0000002793039710.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/fSjcmvy_TSmq03lGpr4pSg/zh-cn_image_0000002834387801.png)

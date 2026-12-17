@@ -23,7 +23,7 @@
  
 扫描工具app_check_tool.jar需要从SDK路径下的toolchains目录中获取。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/fdYYArJ7RRach1ugdJueew/zh-cn_image_0000002793037512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/w1p_HzhYRt2F5tixnSXoqA/zh-cn_image_0000002834385623.png)
  
   
 []()[]()

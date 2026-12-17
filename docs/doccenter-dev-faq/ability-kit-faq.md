@@ -19,7 +19,7 @@
 - [PC端应用关闭拦截与回调处理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0004)
  
  
-- [Emitter与EventHub事件通信机制常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0005)
+- [事件通信使用与订阅注册常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0005)
  
  
 - [字体设置与效果常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/ability-kit-faq-0006)

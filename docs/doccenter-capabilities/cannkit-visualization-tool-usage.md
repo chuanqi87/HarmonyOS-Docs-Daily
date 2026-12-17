@@ -9,7 +9,7 @@
 
 [Netron](https://github.com/lutzroeder/netron/tags)是一个神经网络模型可视化工具，支持许多主流AI框架模型的可视化。[Netron](https://github.com/lutzroeder/netron/tags) 5.1.6版本开始支持.om模型可视化。如下图所示，使用Netron工具加载.om模型后，可以展示模型的拓扑结构、图、节点的信息等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Q6jJT0RVQZa2nb7FqT8cdw/zh-cn_image_0000002792878434.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/V-br-zMTRf2WyeXkXvsi7Q/zh-cn_image_0000002805986832.png)
  
   
 []()[]()
@@ -89,16 +89,16 @@
 - 
 点击子图节点，在右侧查找"ATTRIBUTES->subgraph"，点击"subgraph"的属性值。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ypU1UsFwReSMj6_xdXQSdQ/zh-cn_image_0000002821838341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/wKIaI_9OT7Klokamb7Eo3A/zh-cn_image_0000002834466515.png)
   
 
 - 
 查看子图节点的NODE PROPERTIES、ATTRIBUTES、INPUTS和OUTPUTS等信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/49BoNNm4RhyALmw83KUOqQ/zh-cn_image_0000002821758343.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/_L9cWPb1TwmE0QFyIME-WQ/zh-cn_image_0000002806146764.png)
   
 
 - 
 点击左上角箭头，返回主图。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/D8gaI6gcSdGilSKObvRf1Q/zh-cn_image_0000002793038406.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Zja3MQrTRaCQK3V_Tw06LA/zh-cn_image_0000002834386525.png)

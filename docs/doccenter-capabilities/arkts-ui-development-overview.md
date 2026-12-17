@@ -95,7 +95,7 @@ ArkTS是优选的主力应用开发语言，围绕应用开发在[TypeScript](ht
      
 图1 整体架构图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/0frtITLnQ3GWuBeEvl5BPw/zh-cn_image_0000002793036164.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/mFFlfmYbSn6Py35WRM-fVA/zh-cn_image_0000002806144506.png)
      
       
 -        
@@ -246,7 +246,7 @@ ArkTS是优选的主力应用开发语言，围绕应用开发在[TypeScript](ht
           | 无障碍与适老化          | 介绍了无障碍和适老化的使用场景和使用方法。          |           
 - [支持无障碍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-universal-attributes-accessibility)
           
-[支持适老化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-support-for-aging-adaptation)
+- [支持适老化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-support-for-aging-adaptation)
                  
         
           | 主题设置          | 介绍了应用级和页面级的主题设置能力。          |           

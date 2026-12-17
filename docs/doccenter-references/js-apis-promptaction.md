@@ -6,7 +6,7 @@
     
 创建并显示即时反馈、对话框和操作菜单，适用于系统通知、交互确认、菜单选择等场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/mBelYX7QSTOq78Jd9ApAwQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/FF87zBWQSMy00QUZeUEapQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -39,7 +39,7 @@ openToast(options: ShowToastOptions): Promise<number>
      
 显示即时反馈并通过Promise返回其id。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/pigrqjPaSL-paHZZbitAjQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Lw8BKv33T3ObRkLqkg8W4Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -140,7 +140,7 @@ struct toastExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/TtbXLNghSByg1V023SHFAg/zh-cn_image_0000002821838531.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/xIRLdPBRSs6gOxTPUZiIAw/zh-cn_image_0000002834466711.gif)
     
     
      []()[]()     
@@ -150,7 +150,7 @@ closeToast(toastId: number): void
      
 关闭即时反馈。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/EhT4b6glRFmPZQeZLqpkQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/lmJ7e9DIQBuc-CtQnrDdbw/note_3.0-zh-cn.png)       
        
 直接使用closeToast可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用UIContext中的getPromptAction方法获取到PromptAction对象，再通过该对象调用[closeToast](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#closetoast18)实现。
       
@@ -247,7 +247,7 @@ Toast的选项。
           
 不同alignment下，Toast位置对齐效果，如下图所示。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/NMoLkneIQqWrRefppZes_w/zh-cn_image_0000002821758533.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/flM64JfERbSfvfZeBEvAFQ/zh-cn_image_0000002806146956.png)
           
 Toast的文本显示默认自左向右，不支持其他对齐方式。
           
@@ -1959,7 +1959,7 @@ showToast(options: ShowToastOptions): void
      
 创建并显示即时反馈。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/xMKglOLQQQiBp4tJVe_AjA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/uVxsXgs_Rjyh5ISwB3jV6Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1995,7 +1995,7 @@ Toast样式单一，不支持内容的自定义，具体支持能力请参考[Sh
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/URjUZzGlRgeSCcunzwwr1g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/PVpX-ZYuRx-b9H9PT4dCNQ/note_3.0-zh-cn.png)       
        
 当返回100001错误码时，可能出现了UI上下文不明确的问题，对此可以使用UIContext中的接口进行替换，详细说明可参考[使用UI上下文接口操作界面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface)。
       
@@ -2043,11 +2043,11 @@ struct toastExample {
      
 API version 11及之前Toast样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/JGPJuSKGQc2_Nji7NJN7nA/zh-cn_image_0000002793038596.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/dMHOBTMgSOqfdkxydl9fpw/zh-cn_image_0000002834386719.gif)
      
 API version 12及之后Toast样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/1ROMlsMxTSah3ZwPtuDgQA/zh-cn_image_0000002792878626.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/l741ITi_Tyeog99-NxEwgw/zh-cn_image_0000002805987028.gif)
     
     
      []()[]()     
@@ -2057,7 +2057,7 @@ showDialog(options: ShowDialogOptions): Promise<ShowDialogSuccessResponse>
      
 创建并显示对话框，对话框通过Promise返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/mx-VhIaCTfOT7wDtHpvOMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/BkA8s3UvSBClk1UKOAc1XA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2136,7 +2136,7 @@ promptAction.showDialog({
   })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/LvBANXPJTT6N16rue98JGQ/zh-cn_image_0000002821838533.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/sQG-LzAZQa-H8aZ8ygbKCw/zh-cn_image_0000002834466713.gif)
     
     
      []()[]()     
@@ -2146,7 +2146,7 @@ showDialog(options: ShowDialogOptions, callback: AsyncCallback<ShowDialogSuccess
      
 创建并显示对话框，对话框响应结果使用callback异步回调返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/aikV7QeQTPu2NR7-3h26-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/T1jJrF8PQgCd_GEbxO7oZA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2224,7 +2224,7 @@ try {
 };
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/UBq5oyt4Rs6Z7LTywGLXhw/zh-cn_image_0000002821758535.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/WiOMFX6hSrSPBsg0AQxArw/zh-cn_image_0000002806146958.gif)
      
 当弹窗的showInSubWindow属性为true时，弹窗可显示在窗口外。
      
@@ -2262,7 +2262,7 @@ try {
 };
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/G71eCHhERsGb6BRkzk3xJQ/zh-cn_image_0000002793038598.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/fWRoKLQuSE2EXXTLSn0SYQ/zh-cn_image_0000002834386721.jpg)
      
 从API version 19开始，该示例通过调用[ShowDialogOptions](#showdialogoptions)中的onDidAppear、onDidDisappear、onWillAppear和onWillDisappear属性展示了弹窗生命周期的相关接口的使用方法。
      
@@ -2325,7 +2325,7 @@ struct DialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/0z0ztnajQl-haewN5TUepw/zh-cn_image_0000002792878628.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Ue0a63pgQGm-daCWvDlsSQ/zh-cn_image_0000002805987030.gif)
     
     
      []()[]()     
@@ -2335,7 +2335,7 @@ showActionMenu(options: ActionMenuOptions, callback: AsyncCallback<ActionMenuSuc
      
 创建并显示操作菜单，菜单响应结果使用callback异步回调返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/qeGJOwTQRQqNrrVSfNSPsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/2Cu647NXTZinWbTt8HD9Hg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2412,7 +2412,7 @@ try {
 };
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/h35K9417SDCpCCiC8Jkq7w/zh-cn_image_0000002821838535.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/l3WmfTfiTU-utePsehrfRw/zh-cn_image_0000002834466715.gif)
      
 示例：2
      
@@ -2487,7 +2487,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/lq2gERSVQP6DlPxfaGTs3w/zh-cn_image_0000002821758537.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/mMmgAFSyR6Cz340mOuJaGg/zh-cn_image_0000002806146960.gif)
     
     
      []()[]()     
@@ -2497,7 +2497,7 @@ showActionMenu(options: ActionMenuOptions): Promise<ActionMenuSuccessResponse>
      
 创建并显示操作菜单，菜单响应后通过Promise返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/nYE_Ih6vT6a0O1kPzQC-_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/tI-w50jAQXqVou3Xy5zEyA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2575,7 +2575,7 @@ promptAction.showActionMenu({
   })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/oG7qat0vREuUANku5xxSxg/zh-cn_image_0000002793038600.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/zer0qGEvTUuCU6JLr1hT-Q/zh-cn_image_0000002834386723.gif)
     
     
      []()[]()     
@@ -2587,7 +2587,7 @@ openCustomDialog(options: CustomDialogOptions): Promise<number>
      
 弹窗宽度在设备竖屏时默认为 所在窗口宽度 - 左右margin（16vp，设备为2in1时为40vp），最大默认宽度为400vp。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/FmYUlyFiRQ-T2_Rsxlqb9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/qld4x97JTBmuI1gBi4zTkg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2720,7 +2720,7 @@ struct Index {
      
 该示例定义了弹窗样式，如宽度、高度、背景色、阴影等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/DPiMk9ARSVmI3HajfIFquQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/wIAU5-0qTGCCcYqHKSTE4g/note_3.0-zh-cn.png)       
        
 直接使用openCustomDialog可能导致实例不明确的问题，建议使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getPromptAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getpromptaction)获取[PromptAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction)对象，再通过此对象调用替代方法[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialog12-1)。
       
@@ -2801,11 +2801,11 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/lkGzzja-T9qeF1kTnGMVYQ/zh-cn_image_0000002792878630.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8r5t6am8TkiwWcAOdh6vbQ/zh-cn_image_0000002805987032.gif)
      
 该示例实现了一个页面内的弹窗。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/X_6-xtoxTxi8LzDv0LyTDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZUWNXEvdRzy7s0TpnJF8Cg/note_3.0-zh-cn.png)       
        
 直接使用openCustomDialog可能导致实例不明确的问题，建议使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getPromptAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getpromptaction)获取[PromptAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction)对象，再通过此对象调用替代方法[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialog12-1)。
       
@@ -2893,7 +2893,7 @@ struct Next {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/1VzUxVUwSV-W2qzF439GEw/zh-cn_image_0000002821838537.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/0qECtygQTBe_9wJkkbGfpA/zh-cn_image_0000002834466717.gif)
     
     
      []()[]()     
@@ -2903,7 +2903,7 @@ closeCustomDialog(dialogId: number): void
      
 关闭自定义弹窗。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/UJB21J-dSC-0dthKKApcXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/S8jq5LJDT9SyLoSds5Uz7g/note_3.0-zh-cn.png)       
        
         
 -          

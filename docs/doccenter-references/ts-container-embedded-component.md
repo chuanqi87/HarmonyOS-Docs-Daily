@@ -8,7 +8,7 @@ EmbeddedComponent用于支持在当前页面嵌入本应用内或满足跨应用
     
 通常用于有进程隔离诉求的模块化开发场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/pFITRL9PT_WsZ10NTy84Zg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/n1NuBcpORfS3hhW-GLe0LQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -111,7 +111,7 @@ EmbeddedComponent(loader: import('../api/@ohos.app.ability.Want').default, type:
      
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/60tAzkYlSouAkX30UNNcWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/0kvbwtolS12IF4lgfI4B2A/note_3.0-zh-cn.png)       
        
 EmbeddedComponent组件宽高默认值和最小值均为10vp。不支持如下与宽高相关的属性：“constraintSize”、“aspectRatio”、“layoutWeight”、“flexBasis”、“flexGrow”和“flexShrink”。
       
@@ -133,7 +133,7 @@ onTerminated(callback: import('../api/@ohos.base').Callback<TerminationInfo>)
      
 被拉起的EmbeddedUIExtensionAbility通过调用[terminateSelfWithResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiextensioncontentsession#terminateselfwithresult)或者[terminateSelf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiextensioncontentsession#terminateself)正常退出时，触发本回调函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/yutjivb_SoWM_wCh-dglgg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Xd3ofBFmTAyC9Fko2h8vXg/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -153,7 +153,7 @@ onTerminated(callback: import('../api/@ohos.base').Callback<TerminationInfo>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/cBX3CT9fQpKlwbqfiD2I_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/40qx_NVJQJ-T0sOSlFGF8g/note_3.0-zh-cn.png)       
        
         
 - 若EmbeddedUIExtensionAbility通过调用terminateSelfWithResult退出，其携带的信息会传给回调函数的入参；
@@ -171,7 +171,7 @@ onError(callback: import('../api/@ohos.base').ErrorCallback)
      
 被拉起的EmbeddedUIExtensionAbility在运行过程中发生异常时触发本回调。可通过回调参数中的code、name和message获取错误信息并做处理，业务错误码详细介绍请参见[UIExtension错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-uiextension)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ekxMIwo9TiCWxXPMKaq3DA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/iTvgHbR7Q3-1sMxWmddZKw/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -191,7 +191,7 @@ onError(callback: import('../api/@ohos.base').ErrorCallback)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/II-i3ihVSM2oAblnTT7_eQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/uA_Op4ObSgOv2xuSfOn32A/note_3.0-zh-cn.png)       
        
 如下情形会触发本回调：
        
@@ -217,7 +217,7 @@ onDrawReady(callback: Callback<void>)
      
 被拉起的[EmbeddedUIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-embeddeduiextensionability#embeddeduiextensionability)绘制第一帧时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/w_E8va-OQD2jfPDdS8hbqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/EwRK8MjnQC6rQna89lmlHw/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -547,4 +547,4 @@ struct Extension {
 -        
 示例图如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/bruJPYb_QjueP9jjy2p6Gg/zh-cn_image_0000002821759187.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/L1yA-z3TTfyFUs2d5TGRXg/zh-cn_image_0000002806147598.png)

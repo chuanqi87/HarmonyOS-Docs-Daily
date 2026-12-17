@@ -14,7 +14,7 @@
     
 播放状态变化示意图：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wSuv_caWRaK0tGREwx2aDQ/zh-cn_image_0000002821837583.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/aSh21NfrQzeayIcK3G9rkA/zh-cn_image_0000002834465751.png)
     
      []()[]()     
 #### 开发建议

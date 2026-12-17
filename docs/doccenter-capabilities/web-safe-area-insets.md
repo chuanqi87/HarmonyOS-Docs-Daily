@@ -129,7 +129,7 @@ viewport-fit用于设置网页在可视窗口中的布局方式，是<meta name=
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ToQkwKr-QN6fIx7XmdgnGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Rk45ux2QRWesbCjYqMSN1Q/note_3.0-zh-cn.png)       
        
 Web组件当前还不支持开启沉浸式效果时将网页内容限制在安全区域内。因此，当设置viewport-fit=contain时，表现与cover一致，网页内容完全填充Web组件区域。
       
@@ -143,7 +143,7 @@ safe-area-inset-*是一组CSS环境变量，定义了安全区域与Web可视窗
      
 图1 safe-area-inset-*示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/AXnCB-AsT824dWoZXAqKXw/zh-cn_image_0000002793037138.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/2vKXv08TS8qAjNU9F2bCOw/zh-cn_image_0000002806145480.png)
      
 当设置viewport-fit=cover时，ArkWeb内核将持续监测Web组件及系统非安全区域的位置与尺寸，根据两者的重叠部分计算网页在四个方向上需避让的具体距离，并设置给环境变量safe-area-inset-*。在矩形显示器（如普通PC/2in1设备的屏幕）上，这些值为零。在非矩形显示器（如圆形表盘或移动设备屏幕）上，safe-area-inset-*所界定的内矩形区域即为安全区域，网页内容在该区域内可完整显示，避免被非矩形显示区域裁剪。
      
@@ -169,7 +169,7 @@ min(env(safe-area-inset-left), 50px)
 max(env(safe-area-inset-bottom), 30px)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Q5jA5cg6TzWAStaJuNdTHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/ps9sleQVR4OL91KvIruCqA/note_3.0-zh-cn.png)       
        
 使用env(safe-area-inset-*)进行避让时需要设置viewport-fit=cover。viewport-fit=contain时，env(safe-area-inset-*)值为0。
       
@@ -183,7 +183,7 @@ Web组件启用沉浸式效果时，渲染内容可能与非安全区域重叠�
      
 图2 Web组件开启沉浸式效果时网页元素被非安全区域遮挡
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/n_5O4Y3KRXqtEuThBTFsVA/zh-cn_image_0000002792877168.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/fK33lyf4Rhi31ZqM64jk-g/zh-cn_image_0000002834385237.png)
      
 ```html
 <!-- index.html -->
@@ -265,4 +265,4 @@ Web组件启用沉浸式效果时，渲染内容可能与非安全区域重叠�
      
 图3 Web组件开启沉浸式效果时网页元素避让非安全区域
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/u3NAGfDNQuW94ch1D4_y6w/zh-cn_image_0000002821837075.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Vw5i6SOCR4CpaeQ-Ud4niQ/zh-cn_image_0000002805985548.png)

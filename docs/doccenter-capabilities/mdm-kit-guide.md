@@ -7,7 +7,7 @@
      []()[]()     
 #### 功能介绍
      
-MDM Kit为[MDM应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-term#mdm应用)提供设备管理能力，包括企业设备管理与事件监听、应用管理、禁用管理、安全管理、设备设置、设备控制、设备信息获取、硬件外设管理、系统管理、网络通信管理等，具体API接口说明详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/mdm-arkts)。
+MDM Kit为[MDM应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-term#mdm应用)提供设备管理能力，包括企业设备管理与事件监听、应用管理、限制类策略管理、安全管理、设备设置、设备控制、设备信息获取、硬件外设管理、系统管理、网络通信管理等。
      
 设备管理应用：具备[企业设备管理扩展能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-admin)的应用。
     
@@ -75,7 +75,7 @@ MDM功能开发与调试。
 ],
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/nDiR6pH1TcWDhYCe1jFcvg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/svdV-uCCS_KxHVlQHYjKQg/note_3.0-zh-cn.png)       
        
 所需要申请的权限请参考具体接口，这里提供了[admin权限管理](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-adminmanager)的链接，可基于该文档查看MDM Kit内其他API文档。
        
@@ -89,7 +89,7 @@ MDM功能开发与调试。
      
       
 -        
-导包。MDM Kit目前包含应用管理、通信管理、安全管理、限制策略、系统管理、设备设置和查询、设备控制等多种类型的API，请根据业务需求导入使用。以下为导入adminManager和restrictions的示例。
+导包。MDM Kit目前包含应用管理、通信管理、安全管理、限制类策略管理、系统管理、设备设置和查询、设备控制等多种类型的API，请根据业务需求导入使用。以下为导入adminManager和restrictions的示例。
        
 ```TypeScript
 import { adminManager, restrictions } from '@kit.MDMKit';
@@ -138,7 +138,7 @@ hdc shell edm enable-admin -n 包名 -a 企业设备管理扩展能力类名 -t 
 hdc shell edm disable-admin -n 包名
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/CHKPrJF4T7GrOWbm5lZoug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/VklZeEgFTfGKAYD3-13PBw/note_3.0-zh-cn.png)       
        
 MDM应用必须在首用户（账户ID为100）下安装才能正常激活。
        

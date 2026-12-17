@@ -19,7 +19,7 @@ Tensor的形状，比如(10, )或者(1024, 1024)或者(2, 3, 4)等。如形状(3
  
 形式：(i1, i2, …, in)，其中i1到in均为正整数。
  
-说明： 由于AI Core算子编译器限制，不支持传入shape中含0的tensor(空tensor)，开发者在构造输入时需要避免传入空tensor。
+**说明：**由于AI Core算子编译器限制，不支持传入shape中含0的tensor(空tensor)，开发者在构造输入时需要避免传入空tensor。
   
  
  | 数据类型(dtype)  | 

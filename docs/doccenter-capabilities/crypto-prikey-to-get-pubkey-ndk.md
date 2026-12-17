@@ -23,19 +23,19 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoAsymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)，指定字符串参数'RSA1024|PRIMES_2'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（OH_CryptoAsymKeyGenerator）。
+调用[OH_CryptoAsymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)，指定字符串参数'RSA1024|PRIMES_2'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（OH_CryptoAsymKeyGenerator）。
       
       
 -        
-调用[OH_CryptoAsymKeyGenerator_Convert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert)，传入私钥数据，生成非对称密钥对象（OH_CryptoKeyPair）。
+调用[OH_CryptoAsymKeyGenerator_Convert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert)，传入私钥数据，生成非对称密钥对象（OH_CryptoKeyPair）。
       
       
 -        
-调用[OH_CryptoKeyPair_GetPubKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_getpubkey)获取公钥对象 (OH_CryptoPubKey)。
+调用[OH_CryptoKeyPair_GetPubKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_getpubkey)获取公钥对象 (OH_CryptoPubKey)。
       
       
 -        
-调用[OH_CryptoPubKey_Encode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptopubkey_encode)获取公钥对象的二进制数据。
+调用[OH_CryptoPubKey_Encode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptopubkey_encode)获取公钥对象的二进制数据。
       
       
 -        
@@ -81,7 +81,7 @@ static OH_Crypto_ErrCode ConvertPrikeyToKeyPair(OH_CryptoAsymKeyGenerator *ctx, 
     return ret;
 }
 
-OH_Crypto_ErrCode doTestGetPubkeyFromPrikey()
+OH_Crypto_ErrCode DoTestGetPubkeyFromPrikey()
 {
     OH_CryptoAsymKeyGenerator *ctx = nullptr;
     OH_CryptoKeyPair *keyPair = nullptr;

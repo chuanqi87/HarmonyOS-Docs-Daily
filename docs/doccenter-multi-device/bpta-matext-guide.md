@@ -37,18 +37,18 @@
  | 
 Mate XT
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/DniT3ilyTs6sQgTqCX0T6g/zh-cn_image_0000002616066325.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/X9sP0ryCSfC976R0jwfjJA/zh-cn_image_0000002807107720.png)
   
  
  | 
 Mate XT 2
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/pvHmclsBTEGa9LhPXz-5fg/zh-cn_image_0000002747424571.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/5i24XCupTd6E3NK_Nq38cw/zh-cn_image_0000002835547423.jpg)
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/sJlVw21SRJSOcxBfsYj7SQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/AL7DKiXBRcq0mlfiREs5gA/note_3.0-zh-cn.png) 
 
 本文聚焦于三折叠应用的体验提升开发指导。如需多设备开发的基础通用能力指导，请参考“[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)”系列文章。
  
@@ -82,7 +82,7 @@ Mate XTs
    | 
 分辨率(vp)(向下取整)：350*776
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/A2_-OjgOShKqRIsksKRJRw/zh-cn_image_0000002718418234.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/zt-0g4LUSv-sG7sCxaTElw/zh-cn_image_0000002806947800.png)
   
  
  | 
@@ -98,7 +98,7 @@ Mate XTs
    | 
 分辨率(vp)(向下取整)：712*776
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ObaDPvYRQZ2uXe2I6clHZA/zh-cn_image_0000002718258306.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/ytuCOTqoSeKI0oFcRjHqXQ/zh-cn_image_0000002835387473.png)
   
  
  | 
@@ -114,7 +114,7 @@ Mate XTs
    | 
 分辨率(vp)(向下取整)：1107*776
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/3GK6pdnsSjmF4QgsCYOpGg/zh-cn_image_0000002747938241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/iqAtSCM1SgahllEE6_-rDw/zh-cn_image_0000002835387453.png)
   
  
  | 
@@ -132,7 +132,7 @@ Mate XT 2
    | 
 分辨率(vp)(向下取整)：380*814
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/isyJCOPaSsuDyGaTJQwqYw/zh-cn_image_0000002747858189.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/2wT1VM1qRjy9HVMGCzOYbA/zh-cn_image_0000002806947830.png)
   
  
  | 
@@ -148,7 +148,7 @@ Mate XT 2
    | 
 分辨率(vp)(向下取整)：378*744
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/1x2EfNttQmOxsOG4G3OWow/zh-cn_image_0000002718418266.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/VH1zSMSnQCGfhL4wtRoRMg/zh-cn_image_0000002806947814.png)
   
  
  | 
@@ -164,7 +164,7 @@ Mate XT 2
    | 
 分辨率(vp)(向下取整)：709*744
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/pT-fhtmvSti6mg5TFC9yKw/zh-cn_image_0000002718258340.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/8Mz6OIoXQriHW5ifSnJREw/zh-cn_image_0000002807107694.png)
   
  
  | 
@@ -180,7 +180,7 @@ Mate XT 2
    | 
 分辨率(vp)(向下取整)：682*744
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/76RYqKo7TMqFEEJQ9Oy6yQ/zh-cn_image_0000002747938271.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Sl-Gl0WMSN-VHCw5X20NEg/zh-cn_image_0000002807107704.png)
   
  
  | 
@@ -196,7 +196,7 @@ Mate XT 2
    | 
 分辨率(vp)(向下取整)：1061*744
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/OHeD6E3MSYGuvuZKuCIeoA/zh-cn_image_0000002747858197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/orEcIsjzRyuhfXWYk-2eUQ/zh-cn_image_0000002835387483.png)
   
  
  | 
@@ -236,7 +236,7 @@ Mate XTs
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Q4V5BEkpRFSwiUM-X4MyLg/zh-cn_image_0000002718418276.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/17IJ4P3JQzmE0ITdDjd5eQ/zh-cn_image_0000002835547451.png)
   
  
  | 
@@ -264,7 +264,7 @@ Mate XTs
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/VljeBeSeTHqAM_yFwGeaow/zh-cn_image_0000002718258346.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/eagwV8AlTS-58fz0zJCfIQ/zh-cn_image_0000002807107726.png)
   
  
  | 
@@ -292,7 +292,7 @@ Mate XTs
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/gpnuaapCTrSnOHzpKaOwWw/zh-cn_image_0000002747938279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/YlpyrTjsQVaGm9v-FA10YA/zh-cn_image_0000002835387497.png)
   
  
  | 
@@ -322,7 +322,7 @@ Mate XT 2
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/vqp61KqWSmmCi4FRYnyJDg/zh-cn_image_0000002747858199.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/oyPSvN9ET02Whh1M2X8MLQ/zh-cn_image_0000002835547467.png)
   
  
  | 
@@ -350,7 +350,7 @@ Mate XT 2
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/sATakPm7TT2y7lXJ5CAIEg/zh-cn_image_0000002718418278.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Q0rNIxqyQOepyZlxRNUjWg/zh-cn_image_0000002835387491.png)
   
  
  | 
@@ -378,7 +378,7 @@ Mate XT 2
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ffukcQ6hRPacYF6s2A-Xlg/zh-cn_image_0000002718258348.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/KXcFcl4tTb-Vk_nh_OjWAg/zh-cn_image_0000002806947826.png)
   
  
  | 
@@ -406,7 +406,7 @@ Mate XT 2
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/gTq8gyx_Tt2dJ63A7fD0Eg/zh-cn_image_0000002747938281.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Q9e5WPvTSmqjbtL4N01npg/zh-cn_image_0000002806947790.png)
   
  
  | 
@@ -434,7 +434,7 @@ Mate XT 2
    | 
 90度
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vrpy__tKTAGDl7LU2ojciw/zh-cn_image_0000002747858253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/YMsiqKCVRKygvkCGCgs10A/zh-cn_image_0000002835387461.png)
   
  
  | 
@@ -459,7 +459,7 @@ Mate XT 2
  
 相机预览流旋转角度=(镜头安装角度+屏幕旋转角度)%360，在设备状态改变后（如横竖屏旋转）需要重置相机预览流，更多相机硬件差异和开发详情可参考[相机硬件差异](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-camera)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/1oFdkkdfTjKvvcGb2_V3Fw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/9-nk8L4vSs2YScm246VIwA/note_3.0-zh-cn.png) 
 
 Mate XTs的双屏态（M态）及Mate XT 2的RM态下，前置相机功能可用，但由于设备开合角度和用户位置的限制，成像效果或使用体验可能不理想，因此不推荐在该状态下使用前置相机。
  
@@ -488,7 +488,7 @@ FOLD_STATUS_EXPANDED
    | 
 FOLD_DISPLAY_MODE_FULL
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/qHFAAd9zTCKr9Gim3S46SA/zh-cn_image_0000002585466708.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/xjT7XjUuQRuyLxieSkWHJQ/zh-cn_image_0000002835387485.png)
   
  
  | 
@@ -496,7 +496,7 @@ FOLD_STATUS_FOLDED
    | 
 FOLD_DISPLAY_MODE_MAIN
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/CdCJB1-9SHGqE2qg9axDUg/zh-cn_image_0000002585626644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/FLEJRZrmSOSNT5xXWzeIHQ/zh-cn_image_0000002835387465.png)
   
  
  | 
@@ -504,7 +504,7 @@ FOLD_STATUS_HALF_FOLDED
    | 
 FOLD_DISPLAY_MODE_FULL
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/m-EXNaviSWSoBUz49oaH5w/zh-cn_image_0000002615986359.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/2XwZ5b2WRQKs5d21dnzrdQ/zh-cn_image_0000002807107742.png)
   
  
  | 
@@ -514,7 +514,7 @@ FOLD_DISPLAY_MODE_FULL
    | 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/qzFazW5UTYixqEXaCYe9hg/zh-cn_image_0000002616066455.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/6gGVCOvLSduJlby3ieEqxg/zh-cn_image_0000002806947806.png)
   
  
  | 
@@ -522,7 +522,7 @@ FOLD_STATUS_EXPANDED_WITH_SECOND_HALF_FOLDED
    | 
 FOLD_DISPLAY_MODE_FULL
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/n28RRTrLQ7Orh4t6rpyqbA/zh-cn_image_0000002585466714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/hu4Sou_5S3GFaldy3l4cDA/zh-cn_image_0000002807107712.png)
   
  
  | 
@@ -530,7 +530,7 @@ FOLD_STATUS_FOLDED_WITH_SECOND_EXPANDED
    | 
 FOLD_DISPLAY_MODE_MAIN
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/DpgYypSOQWCOwF5ttCuwPg/zh-cn_image_0000002585626650.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/7skxjsrtSUK_bqSg7umuNw/zh-cn_image_0000002807107692.png)
   
  
  | 
@@ -538,7 +538,7 @@ FOLD_STATUS_FOLDED_WITH_SECOND_HALF_FOLDED
    | 
 FOLD_DISPLAY_MODE_MAIN
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/baUzLh62QTyhpqcvZ-gqIw/zh-cn_image_0000002615986365.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/MnU4yJAaT0G9LCJ5yd-3nA/zh-cn_image_0000002835387467.png)
   
  
  | 
@@ -546,7 +546,7 @@ FOLD_STATUS_HALF_FOLDED_WITH_SECOND_EXPANDED
    | 
 FOLD_DISPLAY_MODE_FULL
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8nAY5O1QTd-x8ZrIYtGoeg/zh-cn_image_0000002616066461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/dw2US0mYTCC-KlSxEP-W0Q/zh-cn_image_0000002806947782.png)
   
  
  | 
@@ -554,12 +554,12 @@ FOLD_STATUS_HALF_FOLDED_WITH_SECOND_HALF_FOLDED
    | 
 FOLD_DISPLAY_MODE_FULL
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/AnReQSs0Q76GIuxcNfl59A/zh-cn_image_0000002585466720.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/bAggzNrTTyS_f81BRBUsEw/zh-cn_image_0000002806947774.png)
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/yY1bWJ08T9Wbm7G-CHNToQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/3bEiNdgURDi6-bQHIFRigA/note_3.0-zh-cn.png) 
 
 
 - 布局适配应优先基于响应式断点，而非设备折叠状态。统一通过横纵向[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)判断页面布局，确保在不同屏幕状态下实现一致的响应式表现。切勿直接以设备折叠状态作为布局判断依据，避免因设备差异导致显示异常（如Pura X的FOLD_STATUS_EXPANDED状态对应的是展开态，为直板机布局；而三折叠的FOLD_STATUS_EXPANDED状态对应的是双屏态，应为大方形屏布局）。
@@ -581,13 +581,13 @@ FOLD_DISPLAY_MODE_FULL
  
 
 - 智感握姿：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，自适应调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Vn4APy-yRKWxTgReoNMJzg/zh-cn_image_0000002585626656.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/zkUVrfnhQWunb3xYmjFzew/zh-cn_image_0000002835547445.png)
  
 通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
  
 
 - 跟手弹框：为了减少用户操作路径过长的情况，在双屏态和三屏态可通过跟手弹窗进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/51cXWHtVT9WnKld1iB9txQ/zh-cn_image_0000002615986371.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/4DkB6soDS-KRvuov9N6IVw/zh-cn_image_0000002835547419.png)
  
 构建UI布局时，可通过条件表达式判断：当横向断点为sm时，使用普通居中弹框；否则，使用跟手弹框[PopoverDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-dialog#popoverdialog14)，提升大屏设备的操作效率。
  
@@ -595,7 +595,7 @@ FOLD_DISPLAY_MODE_FULL
 - 跟手半模态：在单屏态，半模态窗口通常从屏幕底部弹出；在双屏态，建议窗口居中显示；而在三屏态，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
 使用[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手弹窗。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/AfSGSHXqSkCPxMjWBbFykA/zh-cn_image_0000002616066471.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/k3WQwO4VTZWo8GX_9YcAaQ/zh-cn_image_0000002835387449.png)
  
 
  
@@ -605,9 +605,9 @@ FOLD_DISPLAY_MODE_FULL
 
 Mate XT系列在双屏态下可切换至悬停态。悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。悬停态的实现方案可参考[折叠屏悬停态](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-folded-hover)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/d1nFOMTmQs-55mEQxBmjow/zh-cn_image_0000002585466742.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/GP62TmgeSsS9Pi7lLcaLTg/zh-cn_image_0000002835547429.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/7QTAYAwSSsqNotVzJK95wg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/OB-0PiL6Qr6qhng5KqYz8g/note_3.0-zh-cn.png) 
 
 由于硬件形态存在差异，Mate XT 2不支持悬停态。
  
@@ -625,7 +625,7 @@ Mate XT系列在双屏态下可切换至悬停态。悬停态支持设备平稳�
 
 三折叠设备具备单屏、双屏、三屏三种形态，借助[HdsTabs (底部页签)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件的[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#barfloatingstyle)属性实现悬浮导航栏，可适配各类形态切换场景，充分释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，适配双屏态和三屏态的分区操作，同时保障单屏、双屏、三屏形态下交互逻辑统一，降低用户切换成本，有效提升操作效率与使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/5GJDwWVVSmCVQuBo8ZXg7w/zh-cn_image_0000002585626678.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/X3JMCmHCQLmEs6t4MygkBA/zh-cn_image_0000002835387487.png)
  
  
 []()[]()
@@ -633,7 +633,7 @@ Mate XT系列在双屏态下可切换至悬停态。悬停态支持设备平稳�
 
 三折叠设备具备单屏、双屏、三屏三种形态，为避免视频播放画面在形态切换时出现拉伸、裁剪、显示比例错乱等问题，可采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，充分利用大屏开阔视野，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-diff#section1452572513130)章节。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/MsAMmL3xQPeX42aeRgAaOQ/zh-cn_image_0000002615986397.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/9vIKE1y2QPuHruhNuQ7KdQ/zh-cn_image_0000002835387481.gif)
  
  
 []()[]()
@@ -643,7 +643,7 @@ Mate XT系列在双屏态下可切换至悬停态。悬停态支持设备平稳�
  
 Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输，开盒即用，适用于全局批注、提笔速记及按键遥控等功能场景，实现流畅自然的书写与交互体验。系统提供的[Pen Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pen-introduction)能力，可助力开发者灵活接入手写套件、全局取色、一笔成形等接口，提升书写交互的扩展性与创作效率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/QzOE4l_nTQeWut-PefoE6A/zh-cn_image_0000002616066493.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zL6jvr8cTeW8ZO9AtOID4A/zh-cn_image_0000002806947794.png)
  
  
 []()[]()
@@ -657,7 +657,7 @@ Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输
 - 键盘快捷键：应用需支持常用快捷键响应，提升用户操作效率。开发方案请参考[交互归一](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section088812013815)进行适配。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/K5Aeext6SSGd4NNiwE4DJg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/v6qrAt1UQ_-yTCxV-b00sw/note_3.0-zh-cn.png) 
 
 外接键盘时，系统默认提供ESC按键事件，若应用未监听ESC事件，则返回上一页。onKeyEvent事件是默认冒泡的，在其回调方法中，若按键事件已完成处理，建议返回true完成事件消费，避免事件继续向上冒泡，造成上层节点重复响应，导致按键事件被触发多次。
  
@@ -669,7 +669,7 @@ Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输
 
 三折叠设备接入键盘与应用程序进行间接交互时，建议将页面中可操作元素设置为可获焦状态，并配置获焦视觉效果，清晰指示当前焦点位置，以保证交互体验。开发方案请参考[焦点事件](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section168661941154220)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/TBxPgCYRSqulWqQkm2xnng/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/50fJwCmaRRKW8B-zuM2JFw/note_3.0-zh-cn.png) 
 
 通常情况下，三折叠设备以触控交互为主，可通过[交互归一](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section088812013815)完成基础适配；当外接键鼠时，可额外适配鼠标悬浮效果、键盘快捷键及焦点导航，完善多输入方式的操作体验。
  
@@ -681,7 +681,7 @@ Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输
 
 [全景多窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-window-intro#全景多窗)旨在帮助用户高效处理多个任务。通过全景多窗，用户可以突破物理屏幕局限，在同一屏幕内并行运行多款应用，实现应用间快捷切换，提升操作效率。以Mate XTs产品为例，该产品三屏态横屏状态下拥有更大的显示视野，具备更强的信息展示与内容承载能力。可依托全景多窗能力，充分利用大屏空间优势，最高支持三个窗口同屏并行运行，助力用户一边浏览资讯、一边编辑内容、一边沟通办公，多任务同步处理、互不冲突，实现办公、娱乐、日常操作一站式协同。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/FWAE6gNJS2CczXCYMB7xbg/zh-cn_image_0000002585466754.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/JhZg1U0tQ6-hfzRwDTnaRw/zh-cn_image_0000002806947798.png)
  
  
 []()[]()
@@ -699,7 +699,7 @@ Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输
  
 解决方案：UX布局应依据窗口尺寸与窗口形状判断，而非物理设备类型。同一套UX布局需在不同设备的相同尺寸窗口下保持一致：三折叠三屏态与平板布局保持一致，双屏态与双折叠展开态布局保持一致，单屏态与直板机布局保持一致。建议使用断点方案替代设备形态接口，实现统一的UX布局判断逻辑，详细说明可参考[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/PkVqCtycTp-XWE3SdkcGmw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/wOq0SN0pSnmNr2H69u8ESw/note_3.0-zh-cn.png) 
 
 三折叠不同折叠状态下展示的页面布局，统一使用一多横向断点进行判断。下列方式不推荐作为判断UX布局的条件：
  
@@ -755,11 +755,11 @@ Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输
  | 
 效果图(充电口朝下)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/DOSqbRZcS_SK0I_zia_AJA/zh-cn_image_0000002585626692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/FlCa_mh-QvCgerWyjwjq3g/zh-cn_image_0000002835387459.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/OtVigWmwR1KwHaIOlWbdbA/zh-cn_image_0000002615986407.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/KNJcTMPVSYuaGVSYJfy29g/zh-cn_image_0000002806947818.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/7w9WtDMuSrOQZwhBL2ELuA/zh-cn_image_0000002616066501.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/26GksEJkTZWbtfb_b3dBFg/zh-cn_image_0000002806947784.png)
   
  
  | 

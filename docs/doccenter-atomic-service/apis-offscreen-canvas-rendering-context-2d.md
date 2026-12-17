@@ -954,7 +954,7 @@ OffscreenCanvasRenderingContext2D.getTransform(): Object
  
 返回一个DOMMatrix对象。变换矩阵的描述如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/QWE36N5lTR-HL4cpKuZ7hQ/zh-cn_image_0000002796999636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/QZ9674i5QfWsNLF4vwKnqg/zh-cn_image_0000002835422959.png)
  
 示例：
  
@@ -1477,7 +1477,7 @@ OffscreenCanvasRenderingContext2D.setTransform(number a, number b, number c, num
  
 使用矩阵重新设置（覆盖）当前变换。变换矩阵的描述如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/1Pht_GpqT56IcIGRR3wyHA/zh-cn_image_0000002796999636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/vEuXSnisRGKzNV_1zO5LDw/zh-cn_image_0000002835422959.png)
  
 起始版本： 2.0.6
  
@@ -1635,7 +1635,7 @@ OffscreenCanvasRenderingContext2D.transform(number scaleX, number skewX, number 
  
 叠加变换矩阵。变换矩阵的描述如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ywMEjMnHT7yaVkrd-cAlDw/zh-cn_image_0000002825599543.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/8fwhDN60QwWg5RFqDtAs7w/zh-cn_image_0000002835582941.jpg)
  
 起始版本： 2.0.6
  

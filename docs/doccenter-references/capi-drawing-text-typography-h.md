@@ -303,7 +303,7 @@
  
  | [void OH_Drawing_DestroyFontParser(OH_Drawing_FontParser* parser)](#oh_drawing_destroyfontparser)  | 释放字体解析对象占用的内存。 
  
- | [char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser, size_t* num)](#oh_drawing_fontparsergetsystemfontlist)  | 获取系统字体名称列表，此接口仅在Phone、PC/2in1设备上支持。 
+ | [char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser, size_t* num)](#oh_drawing_fontparsergetsystemfontlist)  | 获取系统预置的风格字体名称列表，此接口仅在Phone、PC/2in1设备上支持。 
  
  | [void OH_Drawing_DestroySystemFontList(char** fontList, size_t num)](#oh_drawing_destroysystemfontlist)  | 释放系统字体名称列表占用的内存。 
  
@@ -3789,7 +3789,7 @@ void OH_Drawing_SetTypographyTextEllipsisModal(OH_Drawing_TypographyStyle* style
  
 该接口仅支持省略号样式为ELLIPSIS_MODAL_HEAD、ELLIPSIS_MODAL_MIDDLE、ELLIPSIS_MODAL_TAIL，具体可见[OH_Drawing_EllipsisModal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-text-typography-h#oh_drawing_ellipsismodal)枚举。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/HWxBIB5qQjOxKBPJ8WPalw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ejvBlt9WTfWCfWYaWPYDsA/note_3.0-zh-cn.png) 
  
 从API version 24开始，推荐使用[OH_Drawing_SetTypographyStyleAttributeInt](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-text-typography-h#oh_drawing_settypographystyleattributeint)接口设置省略号样式，以支持更多省略号样式的枚举值。
   
@@ -4225,7 +4225,7 @@ char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser,
  
 描述
  
-获取系统字体名称列表。不再需要该列表时，请使用[OH_Drawing_DestroySystemFontList](#oh_drawing_destroysystemfontlist)释放内存。此接口仅在Phone、PC/2in1设备上支持。
+获取系统预置的风格字体名称列表。不再需要该列表时，请使用[OH_Drawing_DestroySystemFontList](#oh_drawing_destroysystemfontlist)释放内存。此接口仅在Phone、PC/2in1设备上支持。
  
 系统能力： SystemCapability.Graphic.Graphic2D.NativeDrawing
  
@@ -4239,7 +4239,7 @@ char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser,
   
  | [OH_Drawing_FontParser](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-oh-drawing-fontparser)* fontParser  | 指向字体解析对象[OH_Drawing_FontParser](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-oh-drawing-fontparser)的指针，由[OH_Drawing_CreateFontParser](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-text-typography-h#oh_drawing_createfontparser)获取。 
  
- | size_t* num  | 返回获取到的系统字体名称数量。 
+ | size_t* num  | 返回获取到的字体名称数量。 
   
  
  
@@ -4249,7 +4249,7 @@ char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser,
 
  | 类型  | 说明 
   
- | char**  | 返回获取到的系统字体列表。 
+ | char**  | 返回获取到的字体名称列表。 
   
  
  

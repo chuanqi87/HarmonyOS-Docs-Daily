@@ -15,7 +15,7 @@
 import healthStore from '@hms.health.store';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/0XmdIwl2RJWGza0AJM62yQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/VUWkKdQwR5CkAr3_nV0Q8A/note_3.0-zh-cn.png) 
  
 此模块为healthStore子模块，需通过healthStore.healthFields方式使用。
   
@@ -203,7 +203,7 @@ type ExerciseHeartRateSummary = QuantitySummary
 
  | 名称  | 类型  | 必填  | 说明 
   
- | trainingLoad  | number  | 是  | 有氧训练负荷和有氧训练负荷的总和。 
+ | trainingLoad  | number  | 是  | 有氧训练负荷和无氧训练负荷的总和。 
  
  | aerobic  | number  | 是  | 有氧训练负荷。 
  
@@ -249,7 +249,7 @@ type ExerciseHeartRateSummary = QuantitySummary
 
  | 名称  | 类型  | 必填  | 说明 
   
- | totalCalories  | number  | 是  | 运动消耗总热量，包含基础代谢和活动那个消耗，单位：cal，取值范围：(0, ∞)。 
+ | totalCalories  | number  | 是  | 运动消耗总热量，包含基础代谢和活动消耗，单位：cal，取值范围：(0, ∞)。 
  
  | activeCalories  | number  | 否  | 运动主动消耗的热量，单位：cal，取值范围：(0, ∞)。 
   
@@ -375,7 +375,7 @@ type CadenceSummary = QuantitySummary
 
 type AnalogPowerSummary = Omit<QuantitySummary, 'max'>
  
-模拟功率统计数据字段列表，继承自统计基类数据字段列表中min以外字段。
+模拟功率统计数据字段列表，继承自统计基类数据字段列表中max以外字段。
  
 系统能力： SystemCapability.Health.HealthStore.Lite
  

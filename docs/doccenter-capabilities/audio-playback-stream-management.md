@@ -49,7 +49,7 @@ import { audio } from '@kit.AudioKit';
      
 如下为音频流管理调用关系图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/3IiTEA7BRKaiNs-DxYi0UQ/zh-cn_image_0000002793037530.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/q8uP2MOxT4mih93yZ9p0hA/zh-cn_image_0000002834385641.png)
      
 在进行应用开发的过程中，开发者需要先调用[getStreamManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiomanager#getstreammanager9)创建AudioStreamManager实例，进而通过该实例管理音频流。
      
@@ -97,7 +97,7 @@ console.info('Succeeded in using off function.');
 -        
 （可选）使用[getCurrentAudioRendererInfoArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiostreammanager#getcurrentaudiorendererinfoarray9)获取所有音频播放流的信息。该接口可获取音频播放流唯一ID、音频渲染器信息以及音频播放设备信息。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/p_mm604pS5e5ne9RP65NlQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/pDnHiCnKRQqzMiY01Ox9tQ/note_3.0-zh-cn.png)         
          
 对所有音频流状态进行监听的应用需要[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions) ohos.permission.USE_BLUETOOTH，否则无法获得实际的设备名称和设备地址信息，查询到的设备名称和设备地址（蓝牙设备的相关属性）将为空字符串。
         

@@ -25,7 +25,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/NxB8tjnBRi2X9PYJrw9a0w/zh-cn_image_0000002792877394.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/tTEaITPSRy-SfPNAcGTAJg/zh-cn_image_0000002805985774.png)
      
 流程说明：
      
@@ -57,7 +57,7 @@
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/GsAqP5tPS5KXxmIIThub4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/dsFcrhdFR3-THvg6icCg-w/note_3.0-zh-cn.png)       
        
 在开发准备过程中，需要申请权限：ohos.permission.QUERY_AUDIT_EVENT。只允许清单内的企业类应用申请该权限，申请方式请参考：[企业类应用可用权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-enterprise-apps)。
       
@@ -85,7 +85,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so ${dsm-lib})
 -        
 开发者应用调用[HMS_SecurityAudit_AcquireAllClientsInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-capi-securityaudit#hms_securityaudit_acquireallclientsinfo)接口，获取全量安全审计通知类客户端信息。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/vfOAzggzS46LjffBfv9MHg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/gvUAQ646SzyWvbaSPOYG2A/note_3.0-zh-cn.png)         
          
 开发者应用根据通知类客户端信息进行业务处理后，需要释放查询接口出入参的内存。
         

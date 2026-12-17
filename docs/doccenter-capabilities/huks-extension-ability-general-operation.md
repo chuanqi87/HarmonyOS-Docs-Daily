@@ -25,9 +25,9 @@ HUKS在密钥管理扩展场景下提供一组“通用操作”接口，覆盖�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/E2XUbVHcT2mWnEub1N0Gng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/o2NssJeXTQ6hmBiB3lPItw/note_3.0-zh-cn.png)       
        
-是否需要PIN认证取决于propertyId和密钥管理扩展的实现。查询设备信息等操作通常不需要；涉及密钥属性或敏感信息时，通常需要先完成PIN认证。
+是否需要PIN码认证取决于propertyId和密钥管理扩展的实现。查询设备信息等操作通常不需要；涉及密钥属性或敏感信息时，通常需要先完成PIN码认证。
       
      
     
@@ -51,11 +51,11 @@ ArkTS接口
       
       
 -        
-调用[openResource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoopenresource)打开资源。
+调用[openResource()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptoopenresource)打开资源。
       
       
 -        
-操作执行完后，调用[closeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptocloseresource)关闭资源。
+操作执行完后，调用[closeResource()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptocloseresource)关闭资源。
       
      
      
@@ -71,15 +71,15 @@ target_link_libraries(entry PUBLIC libhuks_ndk.z.so libhuks_external_crypto.z.so
       
       
 -        
-通过证书管理系统能力提供的[openAuthorizeDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenauthorizedialog22)获取[keyUri](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certreference22)，并将其作为resourceId。
+通过证书管理能力提供的[openAuthorizeDialog()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenauthorizedialog22)获取[keyUri](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certreference22)，并将其作为resourceId。
       
       
 -        
-初始化参数集：通过[OH_Huks_InitExternalCryptoParamSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_initexternalcryptoparamset)、[OH_Huks_AddExternalCryptoParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_addexternalcryptoparams)、[OH_Huks_BuildExternalCryptoParamSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_buildexternalcryptoparamset)构造参数集paramSet。
+初始化参数集：通过[OH_Huks_InitExternalCryptoParamSet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_initexternalcryptoparamset)、[OH_Huks_AddExternalCryptoParams()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_addexternalcryptoparams)、[OH_Huks_BuildExternalCryptoParamSet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_buildexternalcryptoparamset)构造参数集paramSet。
       
       
 -        
-调用[OH_Huks_OpenResource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_openresource)打开资源。
+调用[OH_Huks_OpenResource()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_openresource)打开资源。
       
      
     
@@ -234,7 +234,7 @@ static napi_value CloseResource(napi_env env, napi_callback_info info)
      []()[]()     
 #### 获取资源ID
      
-在密钥管理扩展场景下，资源ID用于标识密钥管理扩展服务中的具体资源（如UKey设备、容器、密钥等）。从API版本26.0.0开始，应用可通过[getResourceId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetresourceid)获取资源ID，并使用该资源ID执行密钥生成与导入导出、通用查询、PIN码认证及清除PIN码认证状态等后续操作。
+在密钥管理扩展场景下，资源ID用于标识密钥管理扩展中的具体资源（如UKey设备、容器、密钥等）。从API版本26.0.0开始，应用可通过[getResourceId()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetresourceid)获取资源ID，并使用该资源ID执行密钥生成与导入导出、通用查询、PIN码认证及清除PIN码认证状态等后续操作。
     
     
      []()[]()     
@@ -242,11 +242,11 @@ static napi_value CloseResource(napi_env env, napi_callback_info info)
      
 执行具体的密钥管理扩展操作前需先获取resourceId，用于标识要操作的密钥管理扩展资源。resourceId长度为1-1024字节，可通过以下两种路径获取：
      
-证书管理服务获取
+证书管理能力获取
      
 适用于浏览器双向SSL认证等需要用户选择证书的场景。
      
-通过[openAuthorizeDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenauthorizedialog22)（由证书管理提供）展示证书列表，由用户选择证书。返回的[keyUri](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certreference22)即为resourceId，每个证书链对应1个resourceId。
+通过[openAuthorizeDialog()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenauthorizedialog22)（由证书管理能力提供）展示证书列表，由用户选择证书。返回的[keyUri](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certreference22)即为resourceId，每个证书链对应1个resourceId。
      
 通过getResourceId接口获取
      
@@ -269,14 +269,14 @@ static napi_value CloseResource(napi_env env, napi_callback_info info)
         
 - 通过[HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)传入CryptoExtensionAbility名称。
         
-- 通过[HUKS_EXT_CRYPTO_TAG_BUNDLE_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)传入应用包名，包名长度为7-127。
+- 通过[HUKS_EXT_CRYPTO_TAG_BUNDLE_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)传入应用包名，包名长度为7-127字节。
         
 - 通过[HUKS_EXT_CRYPTO_TAG_RESOURCE_INFO](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)传入厂商自定义的资源信息。
        
       
       
 -        
-调用[getResourceId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetresourceid)获取resourceId。
+调用[getResourceId()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetresourceid)获取resourceId。
       
      
     
@@ -324,13 +324,13 @@ async function getResourceId(): Promise<string> {
      []()[]()     
 #### 查询
      
-从API版本22开始，huksExternalCrypto提供查询[getProperty](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetproperty)接口。从密钥管理扩展服务中获取通用属性信息，完成属性查询操作。
+从API版本22开始，huksExternalCrypto提供查询[getProperty()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetproperty)接口。从密钥管理扩展中获取通用属性信息，完成属性查询操作。
     
     
      []()[]()     
 #### [h2]规格说明
      
-打开密钥管理扩展服务中的资源后，可调用该接口获取属性信息，由密钥管理扩展服务（即[CryptoExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability)）实现方提供具体的propertyId。
+打开密钥管理扩展中的资源后，可调用该接口获取属性信息，由密钥管理扩展（即[CryptoExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability)）实现方提供具体的propertyId。
      
       
 -        
@@ -342,7 +342,7 @@ propertyId需要与密钥管理扩展约定调用规则，长度为1-100字节�
       
       
 -        
-输出参数通过[HUKS_EXT_CRYPTO_TAG_EXTRA_DATA](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)携带，应用可以提取查询的属性数据，并按照和密钥管理扩展服务实现方的约定，解析数据。
+输出参数通过[HUKS_EXT_CRYPTO_TAG_EXTRA_DATA](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptotag)携带，应用可以提取查询的属性数据，并按照和密钥管理扩展实现方的约定，解析数据。
       
      
     
@@ -362,7 +362,7 @@ ArkTS接口
       
       
 -        
-调用[getProperty](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetproperty)获取属性信息。
+调用[getProperty()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogetproperty)获取属性信息。
       
      
      
@@ -378,23 +378,23 @@ target_link_libraries(entry PUBLIC libhuks_ndk.z.so libhuks_external_crypto.z.so
       
       
 -        
-构造resourceId和propertyId，先调用[OH_Huks_OpenResource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_openresource)打开资源。
+构造resourceId和propertyId，先调用[OH_Huks_OpenResource()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_openresource)打开资源。
       
       
 -        
-初始化参数集：通过[OH_Huks_InitExternalCryptoParamSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_initexternalcryptoparamset)、[OH_Huks_AddExternalCryptoParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_addexternalcryptoparams)、[OH_Huks_BuildExternalCryptoParamSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_buildexternalcryptoparamset)构造参数集paramSet。
+初始化参数集：通过[OH_Huks_InitExternalCryptoParamSet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_initexternalcryptoparamset)、[OH_Huks_AddExternalCryptoParams()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_addexternalcryptoparams)、[OH_Huks_BuildExternalCryptoParamSet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_buildexternalcryptoparamset)构造参数集paramSet。
       
       
 -        
-调用[OH_Huks_GetProperty](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_getproperty)获取属性信息。
+调用[OH_Huks_GetProperty()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_getproperty)获取属性信息。
       
       
 -        
-调用[OH_Huks_GetExternalCryptoParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_getexternalcryptoparam)从输出参数集中提取结果。
+调用[OH_Huks_GetExternalCryptoParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_getexternalcryptoparam)从输出参数集中提取结果。
       
       
 -        
-调用[OH_Huks_FreeExternalCryptoParamSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_freeexternalcryptoparamset)释放参数集资源。
+调用[OH_Huks_FreeExternalCryptoParamSet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-external-crypto-api-h#oh_huks_freeexternalcryptoparamset)释放参数集资源。
       
      
     
@@ -515,13 +515,13 @@ static napi_value GetProperty(napi_env env, napi_callback_info info)
      []()[]()     
 #### 属性设置
      
-从API版本22开始，huksExternalCrypto提供设置属性[setProperty](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptosetproperty)的接口。
+从API版本26.0.0开始，huksExternalCrypto提供设置属性[setProperty()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptosetproperty)的接口。
     
     
      []()[]()     
 #### [h2]规格说明
      
-打开密钥管理扩展服务中的资源后，可调用该接口设置指定资源的属性值，由密钥管理扩展服务（即[CryptoExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability)）实现方提供具体的propertyId。
+打开密钥管理扩展中的资源后，可调用该接口设置指定资源的属性值，由密钥管理扩展（即[CryptoExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability)）实现方提供具体的propertyId。
      
       
 -        
@@ -547,7 +547,7 @@ propertyId需要与密钥管理扩展约定调用规则，长度为1-100字节�
       
       
 -        
-调用[setProperty](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptosetproperty)设置属性值。
+调用[setProperty()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptosetproperty)设置属性值。
       
      
     
@@ -577,7 +577,7 @@ async function setProperty(resourceId: string, propertyId: string): Promise<void
      []()[]()     
 #### 获取错误信息
      
-从API版本26.0.0开始，huksExternalCrypto提供[getErrorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogeterrorinfo)接口，用于获取最近一次密钥管理扩展操作的详细错误信息。
+从API版本26.0.0开始，huksExternalCrypto提供[getErrorInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogeterrorinfo)接口，用于获取最近一次密钥管理扩展操作的详细错误信息。
      
 该错误信息由密钥管理扩展（[CryptoExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoextensionability)）返回，可用于辅助定位问题。
     
@@ -585,7 +585,7 @@ async function setProperty(resourceId: string, propertyId: string): Promise<void
      []()[]()     
 #### [h2]规格说明
      
-getErrorInfo接口返回值类型为[HuksExternalErrorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalerrorinfo)，其中errno字段为密钥管理扩展服务写入的详细错误码，errorDesc为密钥管理扩展服务写入的详细错误信息，最大长度为256字节，超出部分截断后返回。
+getErrorInfo接口返回值类型为[HuksExternalErrorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalerrorinfo)，其中errno字段为密钥管理扩展写入的详细错误码，errorDesc为密钥管理扩展写入的详细错误信息，最大长度为256字节，超出部分截断后返回。
      
 错误信息更新规则：
      
@@ -599,7 +599,7 @@ getErrorInfo接口返回值类型为[HuksExternalErrorInfo](https://developer.hu
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/dWXj-darRd66yR3lF-GdSg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/BEodECVmR_K4N8EiOxUVtQ/caution_3.0-zh-cn.png)       
        
         
 - 此接口仅返回密钥管理扩展的详细错误信息，HUKS内部错误通过接口异常抛出。
@@ -623,7 +623,7 @@ getErrorInfo接口返回值类型为[HuksExternalErrorInfo](https://developer.hu
       
       
 -        
-操作失败后，调用[getErrorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogeterrorinfo)获取Extension错误信息。
+操作失败后，调用[getErrorInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huksexternalcrypto#huksexternalcryptogeterrorinfo)获取密钥管理扩展错误信息。
       
      
     

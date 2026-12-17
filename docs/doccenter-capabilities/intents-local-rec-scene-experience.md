@@ -9,7 +9,7 @@
 
 华为意图框架位置感知推荐能力主要支持室内位置推荐、室外近场位置推荐、跨域位置推荐等高确定性场景，结合华为智慧决策能力，在小艺建议入口推荐更贴心、更及时、更满足用户诉求的场景卡片。场景示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/u7GsyVBpQO6pSpJXOlJrwA/zh-cn_image_0000002821838357.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/3itadIdlTFWa3ll_2bqk9g/zh-cn_image_0000002834466531.png)
   
 
 
@@ -53,4 +53,4 @@
  
 卡片模板参考：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/6XX7wokrQLuJa2jA2GsjHg/zh-cn_image_0000002821758359.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/5GaBKXCJRhuV7dxHU2qdOg/zh-cn_image_0000002806146780.png)

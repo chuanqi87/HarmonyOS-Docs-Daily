@@ -8,7 +8,7 @@ ChipGroupV2组件提供操作块群组容器，支持单选或多选、自定义
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以更灵活地控制组件的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/oQEPLpojTuqGmG5iT_7-2w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/mNby4E-fSIKaP4GW4SNjRg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -106,7 +106,7 @@ ChipV2的style属性，如颜色、大小等，参考[ChipGroupV2ItemStyle](#chi
           
 值为undefined时，按默认值处理。
           
-图标填充色（[fillColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-chipv2#chipv2imageiconconfig)和[activatedFillColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-chipv2#chipv2imageiconconfig)）的设置与对应的字体颜色保持一致：未选中状态下fillColor与[fontColor](#chipgroupv2itemstyleconfig)保持一致，选中状态下activatedFillColor与[selectedFontColor](#chipgroupv2itemstyleconfig)保持一致。如果需要设置不同的颜色，可以在传入items时使用[prefixSymbolIcon](#chipgroupv2itemconfig)和[suffixSymbolIcon](#chipgroupv2itemconfig)。
+图标填充色（[fillColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-chipv2#chipv2imageiconconfig)和[activatedFillColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-chipv2#chipv2imageiconconfig)）的设置与对应的文字颜色保持一致：未选中状态下fillColor与[fontColor](#chipgroupv2itemstyleconfig)保持一致，选中状态下activatedFillColor与[selectedFontColor](#chipgroupv2itemstyleconfig)保持一致。如果需要设置不同的颜色，可以在传入items时使用[prefixSymbolIcon](#chipgroupv2itemconfig)和[suffixSymbolIcon](#chipgroupv2itemconfig)。
                  
         
           | selectedIndexes          | Array<number>          | 否          | @Param          |           
@@ -230,7 +230,7 @@ ChipGroupV2Item定义了ChipGroupV2组件中的单个操作块项。
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
           | prefixIcon          | [ChipV2PrefixImageIcon](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-chipv2#chipv2prefiximageicon)          | 否          | 是          |           
-前缀图标属性，用于在ChipV2文本前显示Image图标。当需要在ChipV2左侧显示图标标识时设置此属性。
+前缀Image图标属性，用于在ChipV2文本前显示Image图标。当需要在ChipV2左侧显示图标标识时设置此属性。
           
 默认值：没有前缀Image图标。
           
@@ -256,7 +256,7 @@ ChipV2文本属性。
                  
         
           | suffixIcon          | [ChipV2SuffixImageIcon](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-arkui-advanced-chipv2#chipv2suffiximageicon)          | 否          | 是          |           
-后缀图标属性，用于在ChipV2文本后显示Image图标。设置该属性时，allowClose属性将不生效。
+后缀Image图标属性，用于在ChipV2文本后显示Image图标。设置该属性时，allowClose属性将不生效。
           
 默认值：不显示后缀Image图标。
           
@@ -333,7 +333,7 @@ ChipV2文本属性。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/LEYrPd9CQ4CcRcQ7Pd6l0A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/CzcPXaaLRVmBO_fOfCe0zQ/note_3.0-zh-cn.png)       
        
         
 - 如果需要在显示后缀图标（suffixIcon或suffixSymbolIcon）的同时支持关闭功能，建议在suffixIcon或suffixSymbolIcon的点击事件中实现删除逻辑，或使用其他交互方式替代。
@@ -373,7 +373,7 @@ ChipGroupV2Item的构造函数。
      []()[]()     
 #### ChipGroupV2ItemConfig
      
-ChipGroupV2ItemConfig定义每个ChipV2的非通用属性配置。
+ChipGroupV2ItemConfig定义每个ChipV2的特定属性配置。
      
 起始版本： 26.0.0
      
@@ -1307,7 +1307,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/vx3qCfTWRo63Izxk3z_BSg/zh-cn_image_0000002793039348.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/e7iD2iu1TYOXWdhVlvZT6w/zh-cn_image_0000002834387447.png)
     
     
      []()[]()     
@@ -1407,7 +1407,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/TNP4wZojQ5K4eq5y_QZ3xw/zh-cn_image_0000002792879376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/dejA87QBRZCHVEDzK17IJw/zh-cn_image_0000002805987758.png)
     
     
      []()[]()     
@@ -1511,7 +1511,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/3O9-Oos1So2q0cVMt6-zgg/zh-cn_image_0000002821839283.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/BwIHBNbBTRKZ7zi4eSZoRQ/zh-cn_image_0000002834467447.png)
     
     
      []()[]()     
@@ -1590,7 +1590,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/M037epvYRd-RAlrSYLQY7w/zh-cn_image_0000002821759283.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/SWnRuv-dQ523-NuiiEv3wA/zh-cn_image_0000002806147692.gif)
     
     
      []()[]()     
@@ -1683,4 +1683,4 @@ struct Index {
      
 该示例配图为高算力设备强档效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/FMpMn6f6TnqUc-k-LNuy4w/zh-cn_image_0000002793039350.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ShdxMotpS0S2zuvi6Mc_oA/zh-cn_image_0000002834387449.png)

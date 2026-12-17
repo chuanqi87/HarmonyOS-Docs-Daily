@@ -262,7 +262,7 @@ codescanner D:\MyApplication --compileCommandsDir D:\MyApplication\.idea\.deveco
 
  
 
-- 禁用CPP规则。
+- 禁用CPP规则。此参数与指定检测时执行的规则参数同时存在，将会检测两者的真子集。
 ```bash
 codescanner D:\MyApplication -f html --no-cpp
 ```
@@ -270,7 +270,7 @@ codescanner D:\MyApplication -f html --no-cpp
 
  
 
-- 禁用ArkTS规则。
+- 禁用ArkTS规则。此参数与指定检测时执行的规则参数同时存在，将会检测两者的真子集。
 ```bash
 codescanner D:\MyApplication --compileCommandsDir D:\MyApplication\.idea\.deveco\cxx -f html --no-arkts
 ```

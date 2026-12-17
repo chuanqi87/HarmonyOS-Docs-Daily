@@ -44,9 +44,9 @@
  | 
 首页（地图展示页）
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/nb_ungYNTFyZ4__UpF9O9Q/zh-cn_image_0000002318967316.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/pLFJOdTWTeaA7v5GnTOTbg/zh-cn_image_0000002835387425.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/5PJjCVHFRSilUYm22Z5bQg/zh-cn_image_0000002353005921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/0fYAk4UTRAGFe8cdEmImrA/zh-cn_image_0000002807107672.png)
   
  
  | 
@@ -54,7 +54,7 @@
    | 
 不涉及
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/DStrqWP0QtOBhbsvhehrog/zh-cn_image_0000002319127156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/BbVpye9pSgq49fL-qgNxzA/zh-cn_image_0000002806947758.png)
   
   
  
@@ -85,7 +85,7 @@
 []()[]()
 #### [h2]实现方案
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/JPoaLw9LSEmiZYJyNE365w/zh-cn_image_0000002353086117.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/H6RT5GeBRRS_b-_0wK2-8Q/zh-cn_image_0000002806947760.jpg)
  
 
  
@@ -107,11 +107,11 @@
 - 交互设计：采用半模态转场实现操作按钮唤起。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/hbQ244S7SeuJ_KS8RlllZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/tWnvp8m9T7SsGcjw1-GjdA/note_3.0-zh-cn.png) 
 
 沉浸式地图展示，开发者可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。
  
-操作按钮的拉起，开发者可以参考[半模态转场](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition)。
+操作按钮的唤起，开发者可以参考[半模态转场](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition)。
  
 
  
@@ -127,7 +127,7 @@
 - 布局优化：针对圆形屏幕特性进行UX适配。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/RbAkUzgqTD2lPgD3xN9jQw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/gcilUhnsSp6YpNXxFaKaWA/note_3.0-zh-cn.png) 
 
 智能穿戴设备界面开发具体可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)。
  
@@ -150,7 +150,7 @@
 地图点击（目的地标记）：
  
 图1 地图点击操作时序图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/4fQdB1I7S-iIsgIWUFCHig/zh-cn_image_0000002318967344.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/x6RKydOhSmS726g4REfkYA/zh-cn_image_0000002835387427.jpg)
  
 开发步骤如下：
  
@@ -331,7 +331,7 @@ async drawRoute(mapController: map.MapComponentController | undefined, steps: Ar
 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/k5gR-qspTZKuwr3MEAQ3nA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/CE199NpfQ4OGpZ07LVSqGQ/note_3.0-zh-cn.png) 
 
 地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-config-agc)。
  
@@ -344,7 +344,7 @@ async drawRoute(mapController: map.MapComponentController | undefined, steps: Ar
 智能穿戴设备协同导航系统通过设备间通信协议实现双端数据同步，各类消息通过头部TAG标志位进行区分，具体消息类型定义如下表所示：
   
 
-表2 消息实体类消息类型表
+表2 消息实体类型表
  | 
 消息类型
    | 
@@ -374,7 +374,7 @@ TAG标志位取值
    | 
 2及以上
    | 
-用于信号，包括手机侧告知手表侧导航已开启、手表侧告知手机侧导航结束等。
+用于通知，包括手机侧告知手表侧导航已开启、手表侧告知手机侧导航结束等。
   
   
  
@@ -419,7 +419,7 @@ private onMsgCallback: Callback<wearEngine.P2pMessage> = (data: wearEngine.P2pMe
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/HM7iXCnTRdmCoO4CgnnGcA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/4zahXHKoQlG8u-dtOUWqqg/note_3.0-zh-cn.png) 
 
 手机手表互联通信的具体实现，详情可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)与[应用间消息通信](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/p2p_communication)。
  
@@ -462,9 +462,9 @@ notifyMessage() {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/bnqFW5GCRbuD387AVetBIA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/y_yKZixKRT6I5beCBAFjaw/note_3.0-zh-cn.png) 
 
-消息通知依赖wearengine服务，详情可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)与[穿戴设备模板化通知](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/device_notification)。
+消息通知依赖Wearengine服务，详情可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)与[穿戴设备模板化通知](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/device_notification)。
  
 
  
@@ -472,7 +472,7 @@ notifyMessage() {
 []()[]()
 #### [h2]振感提示
 
-在导航过程中，智能穿戴设备需要使用振动向开发者提供振感提示。
+在导航过程中，智能穿戴设备需通过振动反馈机制向用户提供振动提示。
  
 ```typescript
 // Vibration Tools Class
@@ -504,7 +504,7 @@ export class VibratorUtil {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/PVXkblNUTWi3zQ95xuGT3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/3SyR2hu5TEirDOZ-aUr3nA/note_3.0-zh-cn.png) 
 
 使用振动需要进行权限申请，详情可参考[振动开发指导(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/vibrator-guidelines)。
  

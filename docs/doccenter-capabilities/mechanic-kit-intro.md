@@ -6,7 +6,7 @@
 
 Mechanic Kit 是机械体设备控制器提供的API集合。从API version 20起，应用可使用Mechanic Kit控制机械体设备。Mechanic Kit 提供了完整的三方机械体设备配件集成方案，满足手机与云台等设备间的交互需求。
  
-Mechanic Kit 通过 mechanicManager 模块，实现设备连接管理、目标追踪和状态监控，支持精准控制，帮助开发者构建高质量的设备交互应用。
+Mechanic Kit 通过 mechanicManager 模块，实现设备连接管理、目标追踪，帮助开发者构建高质量的设备交互应用。
  
 Mechanic Kit 通过 mechanicManager 模块支持对连接的机械体设备进行控制和交互，包括连接管理、控制和监控。
   
@@ -71,7 +71,7 @@ Mechanic Kit为开发者提供全面的机械体设备操控能力，核心功�
 []()[]()
 #### 运作机制
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/20phJEmtRg2gR0HmX59P7w/zh-cn_image_0000002792877502.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/y6eLoploRT-ztLNHIwk3dA/zh-cn_image_0000002806145824.png)
  
 图注：灰色代表暂未支持。
  
@@ -97,7 +97,7 @@ Mechanic Kit为开发者提供全面的机械体设备操控能力，核心功�
 - 硬件限制：操作范围受限于机械体设备的运动限位。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/S7tqxAKETfyTKIvm2EnGGA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/52ygoVgPRDudHlrla-2U7Q/note_3.0-zh-cn.png) 
  
 请在调用接口前完成条件检查，避免功能异常。
   

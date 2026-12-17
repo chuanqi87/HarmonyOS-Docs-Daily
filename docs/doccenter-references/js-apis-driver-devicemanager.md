@@ -16,9 +16,9 @@
     
 本模块的外设访问能力需要多个 API 组合完成，典型调用流程为：查询设备 → 绑定设备获取通信对象 → 通过通信对象与驱动交互 → 解绑设备释放资源。设备绑定的生命周期视图如下：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8so4R9_CSB-vZMGQzl6J6g/zh-cn_image_0000002792879886.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Ak2ho-geQ-uN47zV4yyH8A/zh-cn_image_0000002806148476.png)
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/XUZY6E1MSUOnl_HiSr5mMQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/xRArw51XTJqz9qII_kUsHA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。调用本模块接口需要申请权限 ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER（查询/绑定/解绑）或 ohos.permission.ACCESS_DDK_DRIVERS（新版本的绑定/解绑接口）。
      
@@ -242,7 +242,7 @@ bindDevice(deviceId: number, onDisconnect: AsyncCallback<number>, callback: Asyn
      
 需要调用[deviceManager.queryDevices()](#devicemanagerquerydevices)获取设备信息列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/OwUlFh1uS7OaRH9-IGfUZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/piNbXczETdq7AguqwySWUg/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 19开始废弃。建议使用[deviceManager.bindDriverWithDeviceId](#devicemanagerbinddriverwithdeviceid19)替代。
       
@@ -320,7 +320,7 @@ bindDeviceDriver(deviceId: number, onDisconnect: AsyncCallback<number>, callback
      
 需要调用[deviceManager.queryDevices()](#devicemanagerquerydevices)获取设备信息列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/wyAYqs--Sy2TEmW0AkY7-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/CcyhmjKHRKmZwXx0VYQ_-g/note_3.0-zh-cn.png)       
        
 从API version 11开始支持，从API version 19开始废弃。建议使用[deviceManager.bindDriverWithDeviceId](#devicemanagerbinddriverwithdeviceid19)替代。
       
@@ -392,7 +392,7 @@ bindDevice(deviceId: number, onDisconnect: AsyncCallback<number>): Promise<{devi
      
 需要调用[deviceManager.queryDevices](#devicemanagerquerydevices)获取设备信息列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/7sApnc3VSIOWLhwj3lek_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/k-gDibuGR5G4neLqyUO_9w/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 19开始废弃。建议使用[deviceManager.bindDriverWithDeviceId](#devicemanagerbinddriverwithdeviceid19)替代。
       
@@ -471,7 +471,7 @@ bindDeviceDriver(deviceId: number, onDisconnect: AsyncCallback<number>): Promise
      
 需要调用[deviceManager.queryDevices](#devicemanagerquerydevices)获取设备信息列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/7y0AvxqjQJKkaXdNLQTxXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/wK-Iswj7Q8CV57tWW7fE5Q/note_3.0-zh-cn.png)       
        
 从API version 11开始支持，从API version 19开始废弃。建议使用[deviceManager.bindDriverWithDeviceId](#devicemanagerbinddriverwithdeviceid19)替代。
       
@@ -548,7 +548,7 @@ unbindDevice(deviceId: number, callback: AsyncCallback<number>): void
      
 解除设备绑定。必须先通过bindDevice接口绑定设备。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/fjyMNjkKTGywdZyZudSJgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/900xDhl5T6q9zJ2KeAjqXA/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 19开始废弃。建议使用[deviceManager.unbindDriverWithDeviceId](#devicemanagerunbinddriverwithdeviceid19)替代。
       
@@ -614,7 +614,7 @@ unbindDevice(deviceId: number): Promise<number>
      
 解除设备绑定。必须先通过bindDevice接口绑定设备。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/dGatK4n8SZ2TmJB6jkKsPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Fpm1Lbc7RLKem1tzQbnb7Q/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 19开始废弃。建议使用[deviceManager.unbindDriverWithDeviceId](#devicemanagerunbinddriverwithdeviceid19)替代。
       

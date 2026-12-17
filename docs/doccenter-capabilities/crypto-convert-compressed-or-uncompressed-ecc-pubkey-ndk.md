@@ -24,30 +24,20 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 #### 指定非压缩公钥数据转换为压缩公钥数据
      
       
--        
-指定uint8_t类型的ECC非压缩公钥数据，封装成[Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob)。
-       
-公钥和私钥可单独传入，此处示例传入非压缩公钥。
+- 指定uint8_t类型的ECC非压缩公钥数据，封装成[Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob)。此处示例传入非压缩公钥。
       
+- 调用[OH_CryptoAsymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)，指定字符串参数'ECC_BrainPoolP256r1'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（OH_CryptoAsymKeyGenerator）。
       
--        
-调用[OH_CryptoAsymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)，指定字符串参数'ECC_BrainPoolP256r1'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（OH_CryptoAsymKeyGenerator）。
+- 调用[OH_CryptoAsymKeyGenerator_Convert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert)，传入封装后的[Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob)，生成非对称密钥对象（OH_CryptoKeyPair）。
       
-      
--        
-调用[OH_CryptoAsymKeyGenerator_Convert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert)，传入封装后的[Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob)，生成非对称密钥对象（OH_CryptoKeyPair）。
-      
-      
--        
-调用[OH_CryptoPubKey_Encode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptopubkey_encode)，设置参数为'X509|COMPRESSED'，获取压缩公钥数据的字节流。
-      
+- 调用[OH_CryptoPubKey_Encode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptopubkey_encode)，设置参数为'X509|COMPRESSED'，获取压缩公钥数据的字节流。
      
      
 ```
 #include "CryptoArchitectureKit/crypto_common.h"
 #include "CryptoArchitectureKit/crypto_asym_key.h"
 
-OH_Crypto_ErrCode doTestEccDataConvert()
+OH_Crypto_ErrCode DoTestEccDataConvert()
 {
     OH_CryptoAsymKeyGenerator *generator = nullptr;
     OH_CryptoKeyPair *keyPair = nullptr;

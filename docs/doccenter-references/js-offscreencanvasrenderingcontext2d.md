@@ -4,7 +4,7 @@
 # OffscreenCanvasRenderingContext2D对象
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/2O_nIZmnQfWApkXISLucsg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Sb3nsQb7QD-bXdZce9wQJw/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -104,7 +104,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Gjc_uvgXTjqGkSYCwSG74g/zh-cn_image_0000002792879542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/5YE3hK15T4WkYKTGcryxfw/zh-cn_image_0000002805987918.png)
  
   
 []()[]()
@@ -199,7 +199,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/QxB5bsHMSqWPfZ-zFJcf6A/zh-cn_image_0000002821839447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/u__MCihxRjmqU6Z39yPwYg/zh-cn_image_0000002834467607.png)
  
   
 []()[]()
@@ -288,7 +288,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/No100UOaRsyGmLm9T1_oug/zh-cn_image_0000002821759447.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/5AKvSmO8Taum1mDL402z5A/zh-cn_image_0000002806147856.png)
  
   
 []()[]()
@@ -360,4 +360,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/P-aMcc6mTT67r-HP_L-S4g/zh-cn_image_0000002793039516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/jDcFs5K0T5aN6WXYOLsI4A/zh-cn_image_0000002834387609.png)

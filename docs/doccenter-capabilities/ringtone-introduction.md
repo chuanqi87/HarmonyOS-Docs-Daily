@@ -26,7 +26,7 @@ Ringtone Kit支持将音视频文件设置成多种铃声类型，满足各类�
 
  
 铃声设置组件效果图：
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/RShehMUAQlK7XgxU5TZGTw/zh-cn_image_0000002792877690.jpg)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/tkCYvwR9Q5WYHXdSiPQi9Q/zh-cn_image_0000002805986084.jpg)
   
 []()[]()
 #### 约束与限制

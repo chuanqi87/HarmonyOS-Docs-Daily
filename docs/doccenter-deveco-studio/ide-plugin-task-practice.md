@@ -53,11 +53,11 @@ export default {
  
 点击ReBuild Project构建工程，构建窗口输出日志如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/IZG9hbAuRje54cyfPBJjlA/zh-cn_image_0000002808886469.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/bBGM-RlaQuqvEblhtP6MuQ/zh-cn_image_0000002821822799.png)
  
 执行Sync时，也会触发下载操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/zxC6gmw0T0Cn9z79Zl_Hww/zh-cn_image_0000002779566802.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/vnKpgDGOQ5-et2ijW8qbmQ/zh-cn_image_0000002793022852.png)
  
  
 []()[]()
@@ -121,11 +121,11 @@ export default {
  
 改造之后，Sync流程不会触发下载操作：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/v7esA8oVQvGfH5Zmi_5HQw/zh-cn_image_0000002779406818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/VfsTCur7QxGLfXTJdGEJMg/zh-cn_image_0000002821822801.png)
  
 用户的业务逻辑在任务执行阶段执行：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/sNgpR2lCRrOnCsaYGFapfg/zh-cn_image_0000002779406824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/_G-gRWjfTv29hK1TE_H93Q/zh-cn_image_0000002821822807.png)
  
 还可以进一步利用任务的增量机制优化增量构建场景，请参考下文介绍。
  
@@ -195,7 +195,7 @@ export default {
  
 点击ReBuild Project构建工程，构建窗口输出日志如下，端到端全量构建约15s。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/KhPGV5VoSm2IY-DZ23nfwQ/zh-cn_image_0000002808886463.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/MKpLeO2CREKoTPuWGVjn7w/zh-cn_image_0000002792862894.png)
  
  
 []()[]()
@@ -211,7 +211,7 @@ export default {
 - 影响：每次构建都执行自定义任务，影响开发效率。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/17aiDOYrSZ2LOOSzoQoy7w/zh-cn_image_0000002779406826.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/uRNodrJYTLOYbdwWf4HmKw/zh-cn_image_0000002821822803.png)
  
 
 - 问题二：串行构建
@@ -221,7 +221,7 @@ export default {
 - 影响：构建总耗时是多个任务耗时总和，构建时间长，且无法充分利用CPU。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/VCvtragZR8mIOWOCdsBlVg/zh-cn_image_0000002808766379.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/pCTOvTXeTDqFySiQoe-IGw/zh-cn_image_0000002792862892.png)
  
 
  
@@ -306,7 +306,7 @@ export default {
  
 无代码变更时，重复构建，结果如下，自定义任务显示为“UP-TO-DATE”状态，表示任务被跳过。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/eC97O574QhCENPcOLXd9gA/zh-cn_image_0000002779566798.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3RSjbnQsQgm0vdljdKiWvg/zh-cn_image_0000002793022856.png)
  
 
 - 优化二：并行执行
@@ -415,11 +415,11 @@ export default {
  
 
 - 通过Build Analyzer观察，CustomTask0和CustomTask1呈并行执行状态。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/uClENF1mT9ObryTN-HqsTg/zh-cn_image_0000002808886467.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/U57YQK67SQSNHiZjGJPP4g/zh-cn_image_0000002792862886.png)
  
 
 - 编译构建耗时也得到优化，从一开始的端到端全量构建15s降到10s左右。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/caua1BJ6Sae1ukQaB8sm3A/zh-cn_image_0000002808766387.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Jeqrxv-aSruiCWNuwTl5nA/zh-cn_image_0000002793022860.png)
  
 
  

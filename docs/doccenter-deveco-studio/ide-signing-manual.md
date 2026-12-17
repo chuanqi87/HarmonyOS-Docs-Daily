@@ -35,7 +35,7 @@ DevEco Studio 6.1.0 Beta2及以上版本
 - 在Generate Key and CSR界面，可以单击Select an existing key选择已有的密钥库文件（存储有密钥的.p12文件），若没有密钥库文件则进行填写。下面以新创建密钥库文件为例进行说明。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/RlcdTpFLSC2EnZZDSNhCjA/zh-cn_image_0000002779566768.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/g7ZTiUzmS9GqptGkNuZRtw/zh-cn_image_0000002792862780.png)
  
 
 
@@ -71,7 +71,7 @@ DevEco Studio 6.1.0 Beta2及以上版本
 - Country code(XX)：选填，[国家码](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-appendix-countrycode-0000002236201362)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ew4x3-oeQS2NswOH3w0HPg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/uZHuUX-NR6Saqqg59M-ujQ/note_3.0-zh-cn.png) 
 
 First and last name、Organizational unit、Organization、City or locality、State or province填写要求小于64个字符，不可使用双引号（"）、斜杠（\）、反引号（`）。
  
@@ -79,7 +79,7 @@ First and last name、Organizational unit、Organization、City or locality、St
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/fmEn9jiAQqiAuj5DRRfRdg/zh-cn_image_0000002808886433.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/3VMWHP4JRC2j2Zth6wK51A/zh-cn_image_0000002821822683.png)
  
 
 
@@ -93,7 +93,7 @@ First and last name、Organizational unit、Organization、City or locality、St
 - Select file save path：设置CSR文件存储路径。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/yRfBdBzrT3uE-n1pUD9oRQ/zh-cn_image_0000002779566776.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/vPEPez3FSDGS74pKlgvceQ/zh-cn_image_0000002792862784.png)
  
 
 
@@ -101,7 +101,7 @@ First and last name、Organizational unit、Organization、City or locality、St
 - 创建CSR文件成功，可以在存储路径下获取生成的密钥库文件（.p12）、证书请求文件（.csr）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/EWmSMkv9SLqSXXPO3YoRtw/zh-cn_image_0000002779566774.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/l4VlFiSPQYqFtARRqUhiQA/zh-cn_image_0000002793022740.png)
  
 
 
@@ -115,7 +115,7 @@ DevEco Studio 6.1.0 Beta2以下版本
 - 在主菜单栏单击Build > Generate Key and CSR。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/zXOGynM6RTC-uP_Dkfj9vQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/SfAbMCjQSDuKMSRD146u6A/note_3.0-zh-cn.png) 
 
 如果本地已有对应的密钥，无需新生成密钥，可以在Generate Key界面中单击下方的Skip跳过密钥生成过程，直接使用已有密钥生成证书请求文件。
  
@@ -127,7 +127,7 @@ DevEco Studio 6.1.0 Beta2以下版本
 - 在Key store file中，可以单击Choose Existing选择已有的密钥库文件（存储有密钥的.p12文件）；如果没有密钥库文件，单击New进行创建。下面以新创建密钥库文件为例进行说明。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/1rLmNuK5SI-ieWlRWQ_ZdQ/zh-cn_image_0000002808766353.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Nsz3OeLMTZykMH438iSFww/zh-cn_image_0000002793022744.png)
  
 
 
@@ -143,7 +143,7 @@ DevEco Studio 6.1.0 Beta2以下版本
 - Confirm password：再次输入密钥库密码。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/e4OBk0CXRfW1S6KIu6TeZw/zh-cn_image_0000002808766355.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/jhK9OYYFQgWLX7fpddRSXg/zh-cn_image_0000002821742683.png)
  
 
 
@@ -173,13 +173,13 @@ DevEco Studio 6.1.0 Beta2以下版本
 - Country code(XX)：选填，[国家码](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-appendix-countrycode-0000002236201362)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/2B4tJclYReOqu8wJEEx5uA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/g6foRofMTa-xYumIG6_cMQ/note_3.0-zh-cn.png) 
 
 First and last name、Organizational unit、Organization、City or locality、State or province要求：字符长度为（0，64），且不可使用双引号（"）、斜杠（\）、反引号（`）。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/mA9OkdnqQ8qYd0TNtZLOCw/zh-cn_image_0000002779566778.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/E99Ub--MR4ag4wv3poi7Dw/zh-cn_image_0000002793022748.png)
  
 
 
@@ -187,7 +187,7 @@ First and last name、Organizational unit、Organization、City or locality、St
 - 在Generate Key and CSR界面，设置CSR文件存储路径和CSR文件名。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/iOovORbyRUyMVEgzlALqrw/zh-cn_image_0000002808886435.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/KND13cWkSaePYquNhD27FQ/zh-cn_image_0000002821822685.png)
  
 
 
@@ -195,7 +195,7 @@ First and last name、Organizational unit、Organization、City or locality、St
 - 单击Finish，创建CSR文件成功，可以在存储路径下获取生成的密钥库文件（.p12）、证书请求文件（.csr）和material文件夹（存放密码加密材料等）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/RutbTRXjRzmgK8bL-BrkeA/zh-cn_image_0000002779406798.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/BnMkG4zBS_KLtI_l8YKxwg/zh-cn_image_0000002793022752.png)
  
 
 
@@ -207,7 +207,7 @@ First and last name、Organizational unit、Organization、City or locality、St
 
  
 使用上述生成的证书请求文件（.csr），在AGC中申请和下载调试证书，将生成的证书保存至本地，供申请调试Profile文件使用，具体请参考[申请调试证书](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-cert-0000002283256797)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/eUE1-egjQNuj6CwV4JPs4A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/js6XY2X8Rf6v4vENPH8q2Q/note_3.0-zh-cn.png) 
 
 如您未在AGC中注册该应用，申请前需要在AGC中注册，具体请参考[创建HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-create-app-0000002247955506)。
  
@@ -221,7 +221,7 @@ First and last name、Organizational unit、Organization、City or locality、St
 - （可选）如需使用ACL权限，在AGC中[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138)。同时，在DevEco Studio配置文件中添加权限信息。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/HI9kt88BSQaSx_14lz7vsw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/fIK3WmpPRPK7FZY1yAm8BQ/note_3.0-zh-cn.png) 
 
 
 - 若应用因特殊场景要求使用受限开放权限，请务必在此步骤进行申请，否则应用将在审核时被驳回。受限开放权限可申请的特殊场景请参考[受限开放权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions)。
@@ -243,7 +243,7 @@ First and last name、Organizational unit、Organization、City or locality、St
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/S51zuNN9ReelYpsJUecdaA/zh-cn_image_0000002808766359.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/FYdv_tgCRmONCWPXyPzx8A/zh-cn_image_0000002821742693.png)
  
 
 
@@ -273,7 +273,7 @@ First and last name、Organizational unit、Organization、City or locality、St
 - Certpath file：选择[申请调试证书](#section294112511046)中生成的数字证书文件，文件后缀为.cer。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/F7An6NceQRGMStdiSTLSWA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/QlAjlbYdRlivuQdv2-vaxw/note_3.0-zh-cn.png) 
 
 
 - Store file、Profile file、Certpath file三个字段支持配置相对路径，以项目根目录为起点，配置文件所在位置的路径名称。
@@ -283,16 +283,16 @@ First and last name、Organizational unit、Organization、City or locality、St
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/f9znKb34RIaoEsGjieHI5Q/zh-cn_image_0000002779406792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/nlS49xImTL-p5pKiPviyfg/zh-cn_image_0000002821742689.png)
  
 
 - 
 配置完成后查看签名信息。
  
-方式一：配置完成后，将鼠标悬停在Provisioning Profile: DevEco Manage Profile后![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/RcM0GvaHTPueU0ZZ85gATw/zh-cn_image_0000002779406790.png)，可查看证书有效期、包名（bundle name）、企业名称（common name）、ACL权限（acl）、开放能力（capability）相关信息。
+方式一：配置完成后，将鼠标悬停在Provisioning Profile: DevEco Manage Profile后![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/pInn0QuLSdCAU6gRBfcOyA/zh-cn_image_0000002792862776.png)，可查看证书有效期、包名（bundle name）、企业名称（common name）、ACL权限（acl）、开放能力（capability）相关信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/_iuuNcMFQnqaH6Hi7RYfGw/zh-cn_image_0000002779406800.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Qj4hVgvoQ1SQFUq0VVt-1A/zh-cn_image_0000002792862772.png)
  
 方式二：26.0.1之前版本，进入工程级build-profile.json5文件，在“signingConfigs”下查看到配置成功的签名信息。从26.0.1版本开始，根据${default}所在的签名文件（build-profile.json5/sign-config.json5）进行查看。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/XmivB_O6Sv6tTgoKWSrLPg/zh-cn_image_0000002779566766.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/XpKJZ9Y_Szmj50R_xjyvyA/zh-cn_image_0000002821742681.png)

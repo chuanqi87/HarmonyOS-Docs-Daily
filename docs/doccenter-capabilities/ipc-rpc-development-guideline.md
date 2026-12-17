@@ -13,7 +13,7 @@ IPC/RPC的主要工作是跨进程建立对象通信的连接（客户端进程�
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/qyC53FZSS2STZ-ocBc14EA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/lEOEOUN1RK6pHUv64Z2v-A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -25,7 +25,7 @@ IPC/RPC的主要工作是跨进程建立对象通信的连接（客户端进程�
         
         
 -          
-从API version 20开始，在2in1设备上，开发者可使用AppServiceExtensionAbility组件，为应用提供后台服务能力。三方应用可[connectAppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#connectappserviceextensionability20)连接AppServiceExtensionAbility，通过返回的代理对象和[AppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-appserviceextensionability)进行通信从而达到三方和三方应用通信的目的。详细开发步骤参考[AppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-service-extension-ability#连接一个后台服务)。
+从API version 20开始，在2in1设备上，开发者可使用AppServiceExtensionAbility组件，为应用提供后台服务能力。三方应用可[connectAppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#connectappserviceextensionability20)连接AppServiceExtensionAbility，通过返回的代理对象和[AppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-appserviceextensionability)进行通信从而达到三方应用和三方应用通信的目的。详细开发步骤参考[AppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-service-extension-ability#连接一个后台服务)。
         
         
 -          
@@ -65,7 +65,7 @@ IPC/RPC的主要工作是跨进程建立对象通信的连接（客户端进程�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/oKolpFP0TT-2aQ9_yLLhIg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Oq-apSvvTu6AI-XZzxAq7Q/note_3.0-zh-cn.png)       
        
         
 - 在本文档的示例中，通过this.getUIContext().getHostContext()来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
@@ -388,7 +388,7 @@ async function sendString(promptAction: PromptAction) : Promise <void> {
      []()[]()     
 #### 完整示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/EgQo1drUQ72gYHrr0GFNPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/HP2sdsyoTjCtySu4FvxBww/note_3.0-zh-cn.png)       
        
         
 - 以下完整示例涉及到ServiceExtensionAbility，需要使用full-SDK。参考示例前，请先阅读对应示例的ReadMe进行相应的配置后，再进行编译。

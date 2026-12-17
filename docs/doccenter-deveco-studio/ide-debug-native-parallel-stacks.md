@@ -4,13 +4,13 @@
 # 堆栈可视化
  
 
-在native调试窗口中，点击Layout Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/I6FZcvnWRbKU7Stc1pciIg/zh-cn_image_0000002779407004.png)，勾选Parallel Stacks，打开并行栈视图。
+在native调试窗口中，点击Layout Settings![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/XLMHgmkLQmeEx0HFcUh3iw/zh-cn_image_0000002821823051.png)，勾选Parallel Stacks，打开并行栈视图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/W7uRVjrNQjGvdUbFeWQsGw/zh-cn_image_0000002779407006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/RtQtQ7jySOKeJ7a2tEgfrQ/zh-cn_image_0000002821743049.png)
  
 在程序停下时，并行栈视图可以同时展示多个线程的调用栈信息，合并重复调用栈，帮助您更好地理解程序的并发执行情况，以及发现潜在的多线程问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/2JzE0atKSQ6v43TJz-nCBA/zh-cn_image_0000002779566982.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/X7DJ_RLMQSaTT3YmniNpJw/zh-cn_image_0000002821823047.png)
  
 []()[]()
 #### 调用栈跳转
@@ -23,4 +23,4 @@
 
 在多个线程合并的位置处悬停鼠标，可以显示这些线程的具体信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/vVGxswOkQLeH_SruGiTidA/zh-cn_image_0000002779566984.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/eSsk8SlaQNaK2mO8zNgTaQ/zh-cn_image_0000002793023100.png)

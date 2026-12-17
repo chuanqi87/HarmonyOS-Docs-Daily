@@ -35,7 +35,7 @@ OHOS_APP_PLUGIN
    | 
 string
    | 
-AppPlugin插件ID
+AppPlugin插件ID。
   
  
  | 
@@ -43,7 +43,7 @@ OHOS_HAP_PLUGIN
    | 
 string
    | 
-HapPlugin插件ID
+HapPlugin插件ID。
   
  
  | 
@@ -51,7 +51,7 @@ OHOS_HSP_PLUGIN
    | 
 string
    | 
-HspPlugin插件ID
+HspPlugin插件ID。
   
  
  | 
@@ -59,7 +59,7 @@ OHOS_HAR_PLUGIN
    | 
 string
    | 
-HarPlugin插件ID
+HarPlugin插件ID。
   
   
  
@@ -98,7 +98,7 @@ getProjectName: () => string
  | 
 string
    | 
-工程名称
+工程名称。
   
   
  
@@ -143,7 +143,7 @@ getProjectPath: () => string
  | 
 string
    | 
-工程路径
+工程路径。
   
   
  
@@ -188,7 +188,7 @@ getBuildRootPath: () => string
  | 
 string
    | 
-构建根路径
+构建根路径。
   
   
  
@@ -233,7 +233,7 @@ getBuildProductOutputPath: () => string
  | 
 string
    | 
-当前product构建的打包输出路径
+当前product构建的打包输出路径。
   
   
  
@@ -278,7 +278,7 @@ getCurrentProduct: () => Product
  | 
 [Product](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-api#section1553414254713)
    | 
-当前构建指定的product对象
+当前构建指定的product对象。
   
   
  
@@ -322,7 +322,7 @@ getBuildMode: () => string
  | 
 string
    | 
-当前构建指定的BuildMode
+当前构建指定的BuildMode。
   
   
  
@@ -367,7 +367,7 @@ getAppJsonOpt: () => AppJson.AppOptObj
  | 
 [AppJson.AppOptObj](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-configuration-file)
    | 
-当前构建的app.json5文件中内容的obj对象
+当前构建的app.json5文件中内容的obj对象。
   
   
  
@@ -420,12 +420,12 @@ appJsonOpt
    | 
 是
    | 
-设置当前构建的app.json5文件中内容的obj对象
+设置当前构建的app.json5文件中内容的obj对象。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/CW3oZiKyTFO2Yhvo1J0D3g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/V6vc0S5FTO668JJ5-Q92sw/note_3.0-zh-cn.png) 
 
 setAppJsonOpt会进行schema校验，如果传入的对象不符合校验规则则会抛出异常。
  
@@ -478,7 +478,7 @@ getBuildProfileOpt: () => ProjectBuildProfile.ProjectProfileOpt
  | 
 [ProjectBuildProfile.ProjectProfileOpt](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-build-profile-app)
    | 
-当前构建的根目录下build-profile.json5文件中内容的obj对象
+当前构建的根目录下build-profile.json5文件中内容的obj对象。
   
   
  
@@ -530,13 +530,13 @@ buildProfileOpt
    | 
 是
    | 
-当前构建的根目录下build-profile.json5文件中内容的obj对象
+当前构建的根目录下build-profile.json5文件中内容的obj对象。
   
   
  
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ALuUVLuYSc2j_3RbV1GpWA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/odfgMQOaRVmLNQLysmBBag/note_3.0-zh-cn.png) 
 
 
 - setBuildProfileOpt会进行schema校验，如果传入的对象不符合校验规则则会抛出异常。
@@ -581,9 +581,9 @@ getOhpmDependencyInfo: () => Record<string, OhpmDependencyInfo> | object
  
 获取工程下的依赖信息，包括dependencies和dynamicDependencies中的har和hsp。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/EFpyK3urQLigTMzTvvOK9Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/XL35gC9BRXKAXhyFcALmAQ/note_3.0-zh-cn.png) 
 
-在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmDependencyInfoV2](#section1897251184819)接口替代。
+在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmDependencyInfoV2()](#section1897251184819)接口替代。
  
 
  
@@ -602,7 +602,7 @@ getOhpmDependencyInfo: () => Record<string, OhpmDependencyInfo> | object
  | 
 Record<string, [OhpmDependencyInfo](#section5282354105510)> | object
    | 
-工程下的依赖信息
+工程下的依赖信息。
   
   
  
@@ -659,12 +659,12 @@ getOhpmDependencyInfoV2: () => Record<string, OhpmDependencyInfo>
  | 
 Record<string, [OhpmDependencyInfo](#section5282354105510)>
    | 
-工程下的依赖信息
+工程下的依赖信息。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/8UeLhk4AR5aZIEEsCT-G9w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/sSek8ETIROitmH52Olwmew/note_3.0-zh-cn.png) 
 
 通过该接口获取依赖信息，需要在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)完成之后执行，在此之前调用会报错。
  
@@ -722,12 +722,12 @@ getAllDependencyInfo: () => Record<string, OhpmDependencyInfo>
  | 
 Record<string, [OhpmDependencyInfo](#section5282354105510)>
    | 
-工程下所有的依赖信息
+工程下所有的依赖信息。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Jv0Sg2CRSj2VKmGeBBwF_A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/OuW5cdpoRp-lUlyZwSsJAA/note_3.0-zh-cn.png) 
 
 通过该接口获取完整的依赖信息，需要在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)完成之后执行，在此之前调用会报错。
  
@@ -772,9 +772,9 @@ getOhpmRemoteHspDependencyInfo: (isSigned: boolean | undefined) => Record<string
  
 获取工程下的hsp包依赖信息，包括dependencies和dynamicDependencies中的hsp包依赖。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/R9hPazzeQBys3TPKAcY-Fw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/zo8esvTMQ6-ry5I5yCt1cA/note_3.0-zh-cn.png) 
 
-在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmRemoteHspDependencyInfoV2](#section1697717782918)接口替代。
+在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmRemoteHspDependencyInfoV2()](#section1697717782918)接口替代。
  
 
  
@@ -801,7 +801,7 @@ boolean | undefined
    | 
 否
    | 
-是否获取签名的hsp包路径，默认为false
+是否获取签名的hsp包路径，默认为false。
   
   
  
@@ -819,7 +819,7 @@ boolean | undefined
  | 
 Record<string, [OhpmDependencyInfo](#section5282354105510)>
    | 
-工程下的hsp包依赖信息
+工程下的hsp包依赖信息。
   
   
  
@@ -917,7 +917,7 @@ boolean | undefined
    | 
 否
    | 
-是否获取签名的hsp包路径，默认为false
+是否获取签名的hsp包路径，默认为false。
   
   
  
@@ -935,12 +935,12 @@ boolean | undefined
  | 
 Record<string, [OhpmDependencyInfo](#section5282354105510)>
    | 
-工程下的hsp包依赖信息
+工程下的hsp包依赖信息。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/qffkocIeR2-lbR0APaPkDg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/t2QWsyp8RvSEQBOFGFaP3g/note_3.0-zh-cn.png) 
 
 通过该接口获取依赖信息，需要在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)完成之后执行，在此之前调用会报错。
  
@@ -1007,7 +1007,7 @@ getDependenciesOpt: () => any
  | 
 any
    | 
-工程级别下oh-package.json5中的dependencies信息
+工程级别下oh-package.json5中的dependencies信息。
   
   
  
@@ -1072,7 +1072,7 @@ any
    | 
 是
    | 
-设置当前工程下oh-package.json5中dependencies依赖
+设置当前工程下oh-package.json5中dependencies依赖。
   
   
  
@@ -1130,7 +1130,7 @@ getDevDependenciesOpt: () => any
  | 
 any
    | 
-获取工程级别下oh-package.json5中devDependencies信息
+获取工程级别下oh-package.json5中devDependencies信息。
   
   
  
@@ -1195,7 +1195,7 @@ any
    | 
 是
    | 
-设置当前工程下oh-package.json5中的devDependencies依赖
+设置当前工程下oh-package.json5中的devDependencies依赖。
   
   
  
@@ -1253,7 +1253,7 @@ getDynamicDependenciesOpt: () => any
  | 
 any
    | 
-获取工程级别下oh-package.json5中DynamicDependencies信息
+获取工程级别下oh-package.json5中DynamicDependencies信息。
   
   
  
@@ -1318,7 +1318,7 @@ any
    | 
 是
    | 
-设置当前工程下oh-package.json5中dynamicDependencies依赖
+设置当前工程下oh-package.json5中dynamicDependencies依赖。
   
   
  
@@ -1376,7 +1376,7 @@ getOverrides: () => any
  | 
 any
    | 
-获取工程下oh-package.json5中配置的overrides字段
+获取工程下oh-package.json5中配置的overrides字段。
   
   
  
@@ -1432,7 +1432,7 @@ any
    | 
 是
    | 
-设置工程下oh-package.json5中的overrides字段
+设置工程下oh-package.json5中的overrides字段。
   
   
  
@@ -1488,7 +1488,7 @@ getSdkDetails: () => SdkDetails
  | 
 [SdkDetails](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-api#section1463642114714)
    | 
-SDK相关的信息
+SDK相关的信息。
   
   
  
@@ -1554,7 +1554,7 @@ isDebugLineEnable: () => Boolean
  | 
 Boolean
    | 
-是否启用debugLine
+是否启用debugLine。
   
   
  
@@ -1604,7 +1604,7 @@ getAllModuleNameHash: () => string
  | 
 string
    | 
-工程名和所有模块名拼接结果的哈希值
+工程名和所有模块名拼接结果的哈希值。
   
   
  
@@ -1654,7 +1654,7 @@ getFastBuildApp: () => boolean
  | 
 boolean
    | 
-工程级build-profile.json5中fastBuildApp字段的值
+工程级build-profile.json5中fastBuildApp字段的值。
   
   
  
@@ -1704,7 +1704,7 @@ getAppWithSignedPkg: () => boolean
  | 
 boolean
    | 
-工程级build-profile.json5中appWithSignedPkg字段的值
+工程级build-profile.json5中appWithSignedPkg字段的值。
   
   
  
@@ -1735,7 +1735,7 @@ export default {
 []()[]()
 #### OhosHapContext
 
-hap模块Plugin提供的上下文接口，在hap模块的hvigor节点中可通过getContext方法传入OhosPluginId.OHOS_HAP_PLUGIN获取该接口，接口中主要包含了hap模块中module、target信息。
+hap模块Plugin提供的上下文接口，在hap模块的hvigor节点中可通过getContext()方法传入OhosPluginId.OHOS_HAP_PLUGIN获取该接口，接口中主要包含了hap模块中module、target信息。
  
  
 []()[]()
@@ -1766,7 +1766,7 @@ getModuleName: () => string
  | 
 string
    | 
-模块名称
+模块名称。
   
   
  
@@ -1815,7 +1815,7 @@ getModulePath: () => string
  | 
 string
    | 
-模块路径
+模块路径。
   
   
  
@@ -1864,7 +1864,7 @@ getModuleType: () => string
  | 
 string
    | 
-模块类型
+模块类型。
   
   
  
@@ -1913,7 +1913,7 @@ getBuildProductRootPath: () => string
  | 
 string
    | 
-模块基于product构建根路径
+模块基于product构建根路径。
   
   
  
@@ -1970,7 +1970,7 @@ callback
    | 
 是
    | 
-入参类型为Target，返回类型为void的函数
+入参类型为Target，返回类型为void的函数。
   
   
  
@@ -2024,7 +2024,7 @@ getBuildMode: () => string
  | 
 string
    | 
-当前构建指定的BuildMode
+当前构建指定的BuildMode。
   
   
  
@@ -2073,7 +2073,7 @@ getModuleJsonOpt: () => ModuleJson.ModuleOptObj
  | 
 [ModuleJson.ModuleOptObj](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)
    | 
-当前模块的module.json5文件中内容的obj对象
+当前模块的module.json5文件中内容的obj对象。
   
   
  
@@ -2130,12 +2130,12 @@ moduleJsonOpt
    | 
 是
    | 
-设置当前模块的module.json5文件中的obj对象
+设置当前模块的module.json5文件中的obj对象。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/y1hOKRmGTeOadJKpupgXAA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/eRFiKPUlTqqFVqc7Zpub3g/note_3.0-zh-cn.png) 
 
 setModuleJsonOpt会进行schema校验，如果传入的对象不符合校验规则会抛出异常。
  
@@ -2187,7 +2187,7 @@ getBuildProfileOpt: () => ModuleBuildProfile.ModuleBuildOpt
  | 
 [ModuleBuildProfile.ModuleBuildOpt](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-build-profile)
    | 
-当前模块的build-profile.json5文件中内容的obj对象
+当前模块的build-profile.json5文件中内容的obj对象。
   
   
  
@@ -2244,13 +2244,13 @@ buildProfileOpt
    | 
 是
    | 
-当前模块的build-profile.json5文件中内容的obj对象
+当前模块的build-profile.json5文件中内容的obj对象。
   
   
  
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/pWgQhwJMQiWYWaN-a_4Rbw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/bSySq_y3TCmN-RhoX1GucA/note_3.0-zh-cn.png) 
 
 setBuildProfileOpt会进行schema校验，如果传入的对象不符合校验规则会抛出异常。
  
@@ -2304,7 +2304,7 @@ getVersion: () => string
  | 
 string
    | 
-模块oh-package.json5中配置的版本号
+模块oh-package.json5中配置的版本号。
   
   
  
@@ -2378,7 +2378,7 @@ string
    | 
 是
    | 
-修改模块oh-package.json5中的版本号
+修改模块oh-package.json5中的版本号。
   
   
  
@@ -2432,9 +2432,9 @@ getOhpmDependencyInfo: () => Record<string, OhpmDependencyInfo>
  
 获取模块的依赖信息，包括dependencies和dynamicDependencies中的har和hsp。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zb7akjV8Td2JLz8tQVx7Pg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ZgX7Fs5fTSSe03iIwfa9GA/note_3.0-zh-cn.png) 
 
-在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmDependencyInfoV2](#section1135681818322)接口替代。
+在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmDependencyInfoV2()](#section1135681818322)接口替代。
  
 
  
@@ -2520,12 +2520,12 @@ getOhpmDependencyInfoV2: () => Record<string, OhpmDependencyInfo>
  | 
 Record<string, [OhpmDependencyInfo](#section5282354105510)>
    | 
-模块的依赖信息
+模块的依赖信息。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/JCvXvBumTN-mmgPWS7g09w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/C8n0f7ZvQbG--B7yhjSKEg/note_3.0-zh-cn.png) 
 
 通过该接口获取依赖信息，需要在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)完成之后执行，在此之前调用会报错。
  
@@ -2588,12 +2588,12 @@ getAllDependencyInfo: () => Record<string, OhpmDependencyInfo>
  | 
 Record<string, [OhpmDependencyInfo](#section5282354105510)>
    | 
-模块所有的依赖信息
+模块所有的依赖信息。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/L4nFL2aBTc2vs8mm4nD_sQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/P-NdkqfHSg6DOSfZG5lSPw/note_3.0-zh-cn.png) 
 
 通过该接口获取完整的依赖信息，需要在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)完成之后执行，在此之前调用会报错。
  
@@ -2642,9 +2642,9 @@ getOhpmRemoteHspDependencyInfo: (isSigned: boolean | undefined) => Record<string
  
 获取模块的hsp包依赖信息，包括dependencies和dynamicDependencies中的hsp包依赖。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/XBReAzyeS_K_uAwT7cMEXQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WBSxJQA-R-CqR-L4D-ihXA/note_3.0-zh-cn.png) 
 
-在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmRemoteHspDependencyInfoV2](#section648452110518)接口替代。
+在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmRemoteHspDependencyInfoV2()](#section648452110518)接口替代。
  
 
  
@@ -2671,7 +2671,7 @@ boolean | undefined
    | 
 否
    | 
-是否获取签名的hsp包路径，默认为false
+是否获取签名的hsp包路径，默认为false。
   
   
  
@@ -2689,7 +2689,7 @@ boolean | undefined
  | 
 Record<string, [OhpmDependencyInfo](#section5282354105510)>
    | 
-模块下的hsp包依赖信息
+模块下的hsp包依赖信息。
   
   
  
@@ -2779,7 +2779,7 @@ boolean | undefined
    | 
 否
    | 
-是否获取签名的hsp包路径，默认为false
+是否获取签名的hsp包路径，默认为false。
   
   
  
@@ -2797,12 +2797,12 @@ boolean | undefined
  | 
 Record<string, [OhpmDependencyInfo](#section5282354105510)>
    | 
-模块下的hsp包依赖信息
+模块下的hsp包依赖信息。
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/61ooVKB5Qtekaqz7aUIzUw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/-9mkTEQGR5G9BmFg95P7Gg/note_3.0-zh-cn.png) 
 
 通过该接口获取依赖信息，需要在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-life-cycle#section746253616316)完成之后执行，在此之前调用会报错。
  
@@ -2848,37 +2848,37 @@ export default {
 []()[]()
 #### [h2]getDependenciesOpt
 
-与OhosAppContext中的[getDependenciesOpt](#section1085223315215)方法一致，请参考上文中getDependenciesOpt接口描述。
+与OhosAppContext中的[getDependenciesOpt()](#section1085223315215)方法一致，请参考上文中getDependenciesOpt()方法描述。
  
  
 []()[]()
 #### [h2]setDependenciesOpt
 
-与OhosAppContext中的[setDependenciesOpt](#section18789410129)方法一致，请参考上文中setDependenciesOpt接口描述。
+与OhosAppContext中的[setDependenciesOpt()](#section18789410129)方法一致，请参考上文中setDependenciesOpt()方法描述。
  
  
 []()[]()
 #### [h2]getDevDependenciesOpt
 
-与OhosAppContext中的[getDevDependenciesOpt](#section192992531393)方法一致，请参考上文中getDevDependenciesOpt接口描述。
+与OhosAppContext中的[getDevDependenciesOpt()](#section192992531393)方法一致，请参考上文中getDevDependenciesOpt()方法描述。
  
  
 []()[]()
 #### [h2]setDevDependenciesOpt
 
-与OhosAppContext中的[setDevDependenciesOpt](#section8534132541914)方法一致，请参考上文中setDevDependenciesOpt接口描述。
+与OhosAppContext中的[setDevDependenciesOpt()](#section8534132541914)方法一致，请参考上文中setDevDependenciesOpt()方法描述。
  
  
 []()[]()
 #### [h2]getDynamicDependenciesOpt
 
-与OhosAppContext中的[getDynamicDependenciesOpt](#section3891011201117)方法一致，请参考上文中getDynamicDependenciesOpt接口描述。
+与OhosAppContext中的[getDynamicDependenciesOpt()](#section3891011201117)方法一致，请参考上文中getDynamicDependenciesOpt()方法描述。
  
  
 []()[]()
 #### [h2]setDynamicDependenciesOpt
 
-与OhosAppContext中的[setDynamicDependenciesOpt](#section2756613192210)方法一致，请参考上文中setDynamicDependenciesOpt接口描述。
+与OhosAppContext中的[setDynamicDependenciesOpt()](#section2756613192210)方法一致，请参考上文中setDynamicDependenciesOpt()方法描述。
  
  
 []()[]()
@@ -3008,7 +3008,7 @@ string
    | 
 是
    | 
-Rollup插件路径
+Rollup插件路径。
   
   
  
@@ -3078,7 +3078,7 @@ getTargetArtifactNames: () => Map<string, string>
  | 
 Map<string, string>
    | 
-target和对应的artifactName值
+target和对应的artifactName值。
   
   
  
@@ -3142,7 +3142,7 @@ string
    | 
 是
    | 
-模块指定target
+模块指定target。
   
   
  
@@ -3160,7 +3160,7 @@ string
  | 
 string | undefined
    | 
-指定target的产物名称，不存在则返回undefined
+指定target的产物名称，不存在则返回undefined。
   
   
  
@@ -3195,19 +3195,19 @@ export default {
 []()[]()
 #### OhosHspContext
 
-Hsp模块上下文接口信息与OhosHapContext一致，请参考上文中OhosHapContext接口描述。
+Hsp模块上下文接口信息与OhosHapContext一致，请参考上文中OhosHapContext的接口描述。
  
  
 []()[]()
 #### OhosHarContext
 
-Har模块上下文接口信息与OhosHapContext一致，请参考上文中OhosHapContext接口描述。
+Har模块上下文接口信息与OhosHapContext一致，请参考上文中OhosHapContext的接口描述。
  
  
 []()[]()
 #### OhpmDependencyInfo
 
-工程中配置的依赖相关的信息，可以通过[getOhpmDependencyInfo](#section19083223370)、[getAllDependencyInfo](#section11559101173916)等方法来获取本对象。
+工程中配置的依赖相关的信息，可以通过[getOhpmDependencyInfo()](#section19083223370)、[getAllDependencyInfo()](#section11559101173916)等方法来获取本对象。
   
 
 

@@ -24,15 +24,15 @@ Share Kit提供的[SampleCode示例工程](https://gitcode.com/harmonyos_samples
     
 图1 手机分享面板效果图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/lSoYcKhHTSeLPtKkGMxEpQ/zh-cn_image_0000002821758215.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7OXPLl_pRuWfGrbD3iFDyg/zh-cn_image_0000002834386395.png)
     
 图2 手机碰一碰跨端发起华为分享效果图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Az-l9pnTQP-PP41g7H3ctQ/zh-cn_image_0000002793038278.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/HxDe6DrPSxeT3l9JrbPzew/zh-cn_image_0000002805986706.gif)
     
 图3 手机与PC/2in1设备碰一碰分享效果图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ChKyydbNSsuFbQ2G14EN3A/zh-cn_image_0000002792878308.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/TtADxIiwR9iBAkOU0JCP_Q/zh-cn_image_0000002834466389.gif)
     
      []()[]()     
 #### 基本概念
@@ -67,9 +67,15 @@ Share Kit提供的[SampleCode示例工程](https://gitcode.com/harmonyos_samples
        
 通过HarmonyOS的包管理服务获取支持分享内容的目标应用。支持2种跳转方式：
        
-1、跳转目标应用内UIAbility组件。
+        
+-          
+跳转目标应用内UIAbility组件。
+        
+        
+-          
+跳转目标应用提供的ExtensionAbility组件（以下称为“分享详情页”）。
+        
        
-2、跳转目标应用提供的ExtensionAbility组件（以下称为“分享详情页”）。
        
 应用组件需通过在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中配置UIAbility组件和ExtensionAbility组件的描述信息，以声明支持分享的能力。
       
@@ -87,7 +93,7 @@ Share Kit提供的[SampleCode示例工程](https://gitcode.com/harmonyos_samples
      
 图4 分享运行机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/bAyCKkfZSiCXtJ-uFs-4uQ/zh-cn_image_0000002821838215.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/nk0aMj2aQN2vfOTr1RqG4w/zh-cn_image_0000002806146636.png)
      
       
                
@@ -118,31 +124,25 @@ Share Kit提供的[SampleCode示例工程](https://gitcode.com/harmonyos_samples
 #### 约束与限制
      
       
--        
-设备限制
-       
+               
+          | 能力          | 支持设备        
+                      
+          | 系统分享          | 支持Phone、Tablet和PC/2in1设备，并在TV设备上支持部分功能（仅支持分享到周边设备，不支持系统操作及分享给其他应用）。        
         
-                   
-            | 能力            | 是否支持手机            | 是否支持平板            | 是否支持PC/2in1            | 是否支持TV          
-                            
-            | 系统分享            | 支持            | 支持            | 支持            | 部分支持（仅支持分享到周边设备，不支持系统操作及分享给其他应用）          
-          
-            | 碰一碰分享            | 支持            | 支持            | 支持            | 不支持          
-          
-            | 隔空传送            | 支持            | 支持            | 支持            | 不支持          
-                 
-       
-      
-      
--        
-使用限制
-       
+          | 碰一碰分享          | 支持Phone和PC/2in1设备，并从6.1.0(23)版本开始支持Tablet设备。        
         
+          | 隔空传送          | 支持Phone、Tablet和PC/2in1设备。        
+             
+     
+    
+    
+     []()[]()     
+#### [h2]使用限制
+     
+      
 - 宿主应用和目标应用定义数据类型须遵照[UDMF](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/unified-data-definition-overview)（统一数据管理框架）定义的[UTD](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uniform-data-type-descriptors)（统一类型描述符）规范。目标应用需要在应用配置文件中，配置支持的类型。如支持全部图片类型，可声明为：general.image。
-        
-- 宿主应用单次分享可配置[分享数据描述信息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#shareddata)总量不能超过200KB，且分享条目总量不能超过500条。
-       
       
+- 宿主应用单次分享可配置[SharedData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-system-share#shareddata)总量不能超过[Want字段的约束限制](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want#约束限制)（包含Want数据本身），且分享条目总量不能超过500条。
      
     
     

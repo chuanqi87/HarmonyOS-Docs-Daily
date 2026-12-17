@@ -9,7 +9,7 @@
      
 当应用需要获取用户发票抬头时，可使用Account Kit提供的发票助手能力，打开发票抬头选择页面，帮助用户快速选择或管理发票抬头。以下对Account Kit提供的发票助手能力进行介绍，获取发票抬头功能还可使用场景化控件[选择发票抬头Button](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-button-invoice-title)进行实现。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/YeKYpHO_SCa--H3SIPPZOg/zh-cn_image_0000002792877860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Fg6-Cj9bRTSbqIyX6T4KEw/zh-cn_image_0000002834465939.png)
     
     
      []()[]()     
@@ -21,7 +21,7 @@ Wearable、TV设备暂不支持使用获取发票抬头功能。
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/8w5nQta6Tpe9NZEUSzu4og/zh-cn_image_0000002821837767.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/FMMNWDWPSTmsmv8zSQB-0g/zh-cn_image_0000002806146188.png)
      
 流程说明：
      
@@ -49,7 +49,7 @@ Wearable、TV设备暂不支持使用获取发票抬头功能。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/UJp-C47LRJKIY__KjNPzlw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Bwc1i2taQeyC2wjaWUgSaw/caution_3.0-zh-cn.png)       
        
 上述接口需在页面或自定义组件生命周期内调用。
       

@@ -8,7 +8,7 @@ WithEnv组件用于为子组件树设置局部环境变量作用域。开发者�
     
 起始版本： 26.0.0
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/CzWdR1NHRsmjRJOSNvy6OA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2Khr9m9_Sgm1dCOKwQSweA/note_3.0-zh-cn.png)      
       
        
 - 此接口仅可在Stage模型下使用。
@@ -57,7 +57,7 @@ env<T>(key: WritableSystemEnvKey<T>, value: T)
      
 设置作用域内的系统环境变量。当前正式支持的系统环境变量键为WritableEnvKey.FONT_SCALE、WritableEnvKey.DIRECTION。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/V6BtseyIT92kcgxInwJzoQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/lJfIdschTOuzuYTo3ahbGw/note_3.0-zh-cn.png)       
        
         
 - WithEnv.env(WritableEnvKey.FONT_SCALE, value)用于为尾随闭包里的作用域内组件提供局部字体缩放比例，value为number类型，表示字体缩放倍数。设置的value小于0时按0处理。
@@ -177,7 +177,7 @@ struct WithEnvExample1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/iC3HP0ZMSNGwXdS2JFmETA/zh-cn_image_0000002792879440.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/L5dGlrMyTPCO2cv8ieN6kw/zh-cn_image_0000002805987822.png)
     
     
      []()[]()     
@@ -229,4 +229,4 @@ struct WithEnvExample2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BRUA31DsTyK1kBY_8DbebA/zh-cn_image_0000002821839349.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/5wquKQOeSruIDF1jFOpTQA/zh-cn_image_0000002834467511.gif)

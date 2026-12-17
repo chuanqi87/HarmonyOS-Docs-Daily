@@ -6,7 +6,7 @@
 
 Agent Framework Kit（智能体框架服务）提供了拉起指定智能体的能力。
  
-应用在[小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html?isInFrame=true&lang=zh_CN#/)上线智能体后，向用户提供应用+智能体组合的服务，让用户可以在适当的场景下通过Agent Framework Kit的UI控件能力主动拉起智能体。配置智能体请参考[开发Agent](https://developer.huawei.com/consumer/cn/doc/service/developing-intelligent-agents-0000002435989592)。
+应用在[小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html?isInFrame=true&lang=zh_CN#/)上线智能体后，向用户提供应用+智能体组合的服务，让用户可以在适当的场景下通过Agent Framework Kit的UI控件能力主动拉起智能体。配置智能体请参考[开发Agent](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/quickstart-0000002762985731)。
  
 起始版本： 6.0.0(20)
   
@@ -40,7 +40,7 @@ Agent功能组件，可以实现拉起智能体功能。
  | 名称  | 类型  | 只读  | 必填  | 装饰器类型  | 说明 
   
  | agentId  | string  | 是  | 是  | -  | 
-Agent ID，Agent的唯一标识，[开发Agent](https://developer.huawei.com/consumer/cn/doc/service/developing-intelligent-agents-0000002435989592)时获取。智能体创建成功后，可在智能体配置页面的网址链接中获取。
+Agent ID，Agent的唯一标识，[开发Agent](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/quickstart-0000002762985731)时获取。智能体创建成功后，可在智能体配置页面的网址链接中获取。
  
 长度限制：1~64个字符。
   
@@ -53,7 +53,7 @@ Agent ID，Agent的唯一标识，[开发Agent](https://developer.huawei.com/con
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Znbf0iBRQO2A-g6YWdzIlA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/l1A-gygESWSp33ZNWMjUPQ/note_3.0-zh-cn.png) 
  
  该组件的所有参数均为初始化配置项，仅在组件实例化时生效，运行过程中修改参数值无法实现动态更新，若需调整参数请重新初始化组件。
   
@@ -158,7 +158,7 @@ isAgentSupport(context: common.UIAbilityContext, agentId: string): Promise<boole
  | context  | [common.UIAbilityContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-common#uiabilitycontext)  | 是  | 当前上下文环境。 
  
  | agentId  | string  | 是  | 
-Agent ID，Agent的唯一标识，[开发Agent](https://developer.huawei.com/consumer/cn/doc/service/developing-intelligent-agents-0000002435989592)时获取。
+Agent ID，Agent的唯一标识，[开发Agent](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/quickstart-0000002762985731)时获取。
  
 长度限制：1~64个字符。
   

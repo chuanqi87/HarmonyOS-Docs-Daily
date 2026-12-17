@@ -11,7 +11,7 @@
  
 基于[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder)录制格式化音频（ArkTS）实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/J4SwNwPIQT6QhakWJsZYxA/zh-cn_image_0000002524061074.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/IfGaTQjuTaihoVoIG7WcTg/zh-cn_image_0000002806946826.gif)
  
 本文的主要内容如下：
  
@@ -30,7 +30,7 @@
 [Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder)提供了开始录制、暂停录制、恢复录制、停止录制、释放资源等功能。其整个开发流程可以概括为：AVRecorder实例创建、采集回调注册（各类事件监听）、音频采集参数配置、采集的开始、暂停、恢复、停止以及资源的释放等。其中，事件监听主要包括音频焦点中断事件监听和音频录制流状态监听。在创建完实例后，开发者可以调用相关方法使得音频录制流进入对应的状态。如果在某个状态下调用不合适的方法，则可能导致不可预期的错误，所以开发过程中应该严格遵循状态机要求，如只能在paused状态下调用[resume](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#resume9)()接口。
  
 图1 录制状态变化示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/3LsOmNisQIOviJ6s54DZ-Q/zh-cn_image_0000002555220983.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/s2ibWELpTXueSnsrb3_6Cw/zh-cn_image_0000002807106736.png)
  
  
  

@@ -43,7 +43,7 @@
      
 图1 关系型数据库运作机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/jRCMfMQDTsaPLFFleIH-ug/zh-cn_image_0000002821756057.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/i8oH2xM-Tbqfw0jbQJeiAg/zh-cn_image_0000002834464217.jpg)
     
     
      []()[]()     
@@ -292,7 +292,7 @@ relationalStore.getRdbStore(context, STORE_CONFIG, async (err, store) => {
 });
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/WfcvPBBaTlG6T_r2uRiENQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/en-3d08MRseIpQ3uL7FEKQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -339,7 +339,7 @@ if (store !== undefined) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/K6Shhs-LQ-SuiNmS4yQ2xg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Sxgq30HiSGO1Qu_XIjrggA/note_3.0-zh-cn.png)         
          
 关系型数据库没有显式的flush操作实现持久化，数据插入即保存在持久化文件。
         
@@ -425,7 +425,7 @@ if (store !== undefined) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/HRO9oHLIThSrYqivjsBREg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/YInZa2BQQ0qvSIXakhpKOw/note_3.0-zh-cn.png)         
          
 当应用完成查询数据操作，不再使用结果集（ResultSet）时，请及时调用close方法关闭结果集，释放系统为其分配的内存。
         

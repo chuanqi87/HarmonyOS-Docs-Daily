@@ -15,27 +15,27 @@
      
       
 -        
-调用[cryptoFramework.createAsyKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（AsyKeyGenerator）。
+调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（AsyKeyGenerator）。
        
 生成RSA非对称密钥时，默认素数为2，此处省略了参数PRIMES_2。
       
       
 -        
-调用[AsyKeyGenerator.convertKeySync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkeysync12-1)，传入私钥的二进制数据，生成非对称密钥对象（KeyPair）。
+调用[AsyKeyGenerator.convertKeySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#convertkeysync12-1)，传入私钥的二进制数据，生成非对称密钥对象（KeyPair）。
        
 KeyPair对象中包括公钥PubKey、私钥PriKey。
       
       
 -        
-调用[PubKey.getEncoded](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencoded)获取KeyPair中公钥对象的二进制数据。
+调用[PubKey.getEncoded()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencoded)获取KeyPair中公钥对象的二进制数据。
       
       
 -        
-调用[PriKey.getPubKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getpubkey23)从私钥中获取公钥对象为PubKey。
+调用[PriKey.getPubKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getpubkey23)从私钥中获取公钥对象为PubKey。
       
       
 -        
-调用[PubKey.getEncoded](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencoded)获取PubKey对象的二进制数据。
+调用[PubKey.getEncoded()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getencoded)获取PubKey对象的二进制数据。
       
       
 -        
@@ -45,10 +45,11 @@ KeyPair对象中包括公钥PubKey、私钥PriKey。
      
       
 -        
-以异步方式生成RSA密钥对为例（调用方法[getPubKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getpubkey23)）：
+以异步方式生成RSA密钥对为例（调用方法[getPubKey()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getpubkey23)）：
        
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 import { buffer } from '@kit.ArkTS';
 
 function compareUint8Array(a: Uint8Array, b: Uint8Array): boolean {
@@ -109,18 +110,21 @@ async function prikeyGetPubKeyAsync() {
     console.info('pk1 bin data: ' + pkBlob.data);
     let ret: boolean = compareUint8Array(pkBlob.data, expectPkdata);
     console.info('result: ' + ret);
-  } catch (e) {
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
     console.error(`get pubkey from prikey failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
       
       
 -        
-以同步方式生成RSA密钥对为例（调用方法[getPubKeySync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getpubkeysync23)）：
+以同步方式生成RSA密钥对为例（调用方法[getPubKeySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getpubkeysync23)）：
        
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 import { buffer } from '@kit.ArkTS';
 
 function compareUint8Array(a: Uint8Array, b: Uint8Array): boolean {
@@ -181,8 +185,10 @@ function generateAsyKey() {
     console.info('pk1 bin data: ' + pkBlob.data);
     let ret: boolean = compareUint8Array(pkBlob.data, expectPkdata);
     console.info('result: ' + ret);
-  } catch (e) {
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
     console.error(`get pubkey from prikey failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

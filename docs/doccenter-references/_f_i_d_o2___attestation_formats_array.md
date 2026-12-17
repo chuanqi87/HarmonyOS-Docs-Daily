@@ -27,9 +27,9 @@
 
  | 名称  | 描述 
   
- | uint32_t [attestationFormatsNum](#attestationformatsnum)  | 认证凭据的附加参数列表长度。取值范围：[0, 10]。 
+ | uint32_t [attestationFormatsNum](#attestationformatsnum)  | 认证器证明语句格式列表长度。取值范围：[0, 10]。 
  
- | char ** [attestationFormats](#attestationformats)  | 认证凭据的附加参数列表。 
+ | char ** [attestationFormats](#attestationformats)  | 认证器证明语句格式列表。 
   
  
  
@@ -47,7 +47,7 @@ char** FIDO2_AttestationFormatsArray::attestationFormats
  
 描述
  
-认证凭据的附加参数列表。
+认证器证明语句格式列表。
  
   
 []()[]()
@@ -59,4 +59,4 @@ uint32_t FIDO2_AttestationFormatsArray::attestationFormatsNum
  
 描述
  
-认证凭据的附加参数列表长度。
+认证器证明语句格式列表长度。

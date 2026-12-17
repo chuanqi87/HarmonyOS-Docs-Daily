@@ -11,7 +11,7 @@
      
 UIAbility的生命周期示意图如下所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/8oNZvgBcQ8S6So1kK_lf6g/zh-cn_image_0000002821836005.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/-hBxj9jJSn-cFm9u_z8bPg/zh-cn_image_0000002805984478.png)
      
 以下是UIAbility启动到前台和后台两种场景说明，以及生命周期回调流程讲解。
      
@@ -47,7 +47,7 @@ UIAbility启动到后台，对应流程图参见下图。
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/cQ4A_cHAS-iVMJnPmbFFZQ/zh-cn_image_0000002821756005.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/_NI2u_9zQeqvpPXTV1Yh2w/zh-cn_image_0000002834464165.png)
       
      
     
@@ -55,7 +55,7 @@ UIAbility启动到后台，对应流程图参见下图。
      []()[]()     
 #### 生命周期回调
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/iIp7JtztS7KDxVAeLF0t9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/fFPtxHiuSfuU-nGdnGJ2uQ/note_3.0-zh-cn.png)       
        
         
 - 生命周期回调是在应用主线程执行，为了确保应用性能，建议在生命周期回调中，仅执行必要的轻量级操作。对于耗时任务，推荐采用异步处理或交由子线程执行，避免阻塞主线程。
@@ -92,7 +92,7 @@ export default class EntryAbility extends UIAbility {
      
 在onWindowStageCreate()回调中通过[loadContent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#loadcontent9)方法设置应用要加载的页面，并根据需要调用[on('windowStageEvent')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#onwindowstageevent9)方法订阅WindowStage生命周期状态（[WindowStageEventType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#windowstageeventtype9)）变化事件（获焦/失焦、切到前台/切到后台、前台可交互/前台不可交互）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/lsVuOCciS0KZZF7OVlv9Zg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/w7ZnM4z3Rj2YRYMSsillGg/note_3.0-zh-cn.png)       
        
         
 - 不同开发场景下WindowStage生命周期状态（[WindowStageEventType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#windowstageeventtype9)）变化事件的时序可能存在差异，具体请见[窗口生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-lifecycle)。
@@ -284,7 +284,7 @@ export default class EntryAbility extends UIAbility {
      
 例如，开发者调用[terminateSelf()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)方法通知系统停止当前UIAbility实例时，系统会触发onDestroy()回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/hzQUkal3SBaI-PaybPK5tw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/DtMiKH8WRHe3ssN-wlWXvg/note_3.0-zh-cn.png)       
        
         
 - 从API version 13开始，用户在最近任务列表中使用一键清理来关闭应用，对于无实况窗的应用将不会触发onDestroy()回调，而是会直接终止进程；对于有实况窗的应用会继续触发onDestroy()回调。如果最近任务列表中的最后一个应用在前台运行，无论是否显示实况窗，都会触发onDestroy()回调。
@@ -344,7 +344,7 @@ export default class EntryAbility extends UIAbility {
      
 建议在[onCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#oncreate)生命周期回调中调用[setOnNewWantSkipScenarios()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#setonnewwantskipscenarios20)接口，通过位运算将上述三种场景的标志位组合后作为参数传入，设置在这些场景下不触发onNewWant()回调，使应用再次启动时直接切至前台。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/bYE8W3h4RRC2D8U4xhiboA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/fR5x2bT_RuWZRPefYLHgZA/note_3.0-zh-cn.png)       
        
         
 - 设置setOnNewWantSkipScenarios()后，在上述三种场景下系统不会触发onNewWant()回调。

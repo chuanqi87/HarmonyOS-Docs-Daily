@@ -17,7 +17,7 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
      
 其中，ToggleType为切换类型，包括Button、Checkbox和Switch，isOn为切换按钮的状态。
      
-API version 11开始，Checkbox默认样式由圆角方形变为圆形。
+从API version 11开始，Checkbox默认样式由圆角方形变为圆形。
      
 接口调用有以下两种形式：
      
@@ -32,14 +32,14 @@ Toggle({ type: ToggleType.Checkbox, isOn: false }).id('toggle1') // 请开发者
 Toggle({ type: ToggleType.Checkbox, isOn: true }).id('toggle2') // 请开发者替换为实际的id
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Q4YyAec-TXmP25uY7_OaXQ/zh-cn_image_0000002792876748.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/OATfRm3tSlC6q_dRMTkHXg/zh-cn_image_0000002834384819.png)
        
 ```TypeScript
 Toggle({ type: ToggleType.Switch, isOn: false }).id('toggle3') // 请开发者替换为实际的id
 Toggle({ type: ToggleType.Switch, isOn: true }).id('toggle4') // 请开发者替换为实际的id
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/5stlU7P3QD-6pX63XZyaWw/zh-cn_image_0000002821836653.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TzddSovxSAeC69_pqa5BnA/zh-cn_image_0000002805985126.png)
       
       
 -        
@@ -61,7 +61,7 @@ Toggle({ type: ToggleType.Button, isOn: true }) {
 }.width(100).id('toggle6') // 请开发者替换为实际的id
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/eRT30KmNR7uN_WNXImV-rQ/zh-cn_image_0000002821756655.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/CU3wYLNgQ2G4Y2_flpkK6Q/zh-cn_image_0000002834464813.png)
       
      
     
@@ -90,7 +90,7 @@ Toggle({ type: ToggleType.Button, isOn: true }) {
     // ···
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/-EVht0QuTyuGzh7bcGmerQ/zh-cn_image_0000002793036718.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/x6Sw3lIJRF6wPFImkV4zYg/zh-cn_image_0000002806145064.png)
       
       
 -        
@@ -105,7 +105,7 @@ Toggle({ type: ToggleType.Switch, isOn: true })
   // ···
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/xGfWRxaQRd6Ko6ceye40LA/zh-cn_image_0000002792876750.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/BSJtPZUDQ6eSOQ9XDlxVWQ/zh-cn_image_0000002834384821.png)
       
      
     
@@ -180,4 +180,4 @@ export struct ToggleSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/tbE7HTZzSFyTaEHNHHaedA/zh-cn_image_0000002821836655.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/eMQv7D0kT5qUcsGQIMstIA/zh-cn_image_0000002805985128.gif)

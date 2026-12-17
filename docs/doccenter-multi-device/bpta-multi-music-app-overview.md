@@ -10,7 +10,7 @@
  
 本文将介绍如何在音乐播放类应用的实际开发过程中实现“一次开发，多端部署”。收听音乐是大众最受欢迎的日常娱乐方式之一，而音乐播放应用是其核心载体。多设备音乐播放案例围绕首页、歌单详情页和全屏播放页等核心页面展开，覆盖了用户从音乐浏览、歌单查看到沉浸式播放的完整音乐欣赏链路。文章重点介绍关键布局能力及对应实现。当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和智能穿戴。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/UcZd5k_XShmhtyS5y_2otQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/oH9SIfXKQtSS_BBNWWiNMg/note_3.0-zh-cn.png) 
 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -31,7 +31,7 @@
 
 应用的UX设计可参考[音乐听书](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples1-0000001957369849#section12973333171715)的多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/oStt1vOXRiGauy_CTCbbDw/zh-cn_image_0000002622170035.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-rrJhwk3R1uRztycC0Oh5w/zh-cn_image_0000002806948356.png)
  
 
  
@@ -183,13 +183,13 @@ lg、xl
  | 
 首页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Jipap6tdRcmK6kAS_f6YHA/zh-cn_image_0000002591610428.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/8UYNQlIOT-qf3DJ4ul6rOg/zh-cn_image_0000002835547999.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/izP5erElQX6uG6qv-FCBOg/zh-cn_image_0000002591770356.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/8GCcxqgcQO2mTA4tzTAuGQ/zh-cn_image_0000002806948360.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/rSbPRD48QweFEwsVP0VUzQ/zh-cn_image_0000002622249893.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/kuBtcoYRQtaXn4oWk6QPvQ/zh-cn_image_0000002807108270.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/_ZLM9CXTSreI7PiWsnVatg/zh-cn_image_0000002622170037.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/MHvUlbwiRAOKw80T0NLIGw/zh-cn_image_0000002835547993.png)
   
   
  
@@ -279,13 +279,13 @@ lg、xl
  | 
 列表页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/lnVBqTDkREOZxWgVV-FRuQ/zh-cn_image_0000002591610430.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/ecR0QoS6Q8OMVa9VsA1ehA/zh-cn_image_0000002807108266.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/YBgB4S2NRfqmsFqX2v612w/zh-cn_image_0000002591770358.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/f9ccbzKqQi-WJPe1iM3P5A/zh-cn_image_0000002835388017.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/WCU2GcylQy-aQSad---RKg/zh-cn_image_0000002622249895.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/O-uglHJOREq-1ROBv8eXSw/zh-cn_image_0000002835388021.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/iKOb44O-RIaN8LFljRq0vw/zh-cn_image_0000002622170039.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qLFM1dPOSNaWu_tBisgyAQ/zh-cn_image_0000002835388025.png)
   
   
  
@@ -371,21 +371,21 @@ lg、xl
  | 
 播放页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/WNtOc37VQUy6fAxoQ5uaMQ/zh-cn_image_0000002591610432.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/0hfUoJ7GS_eAG23LYnuQbA/zh-cn_image_0000002807108268.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/RrFe_zzwRzSvHsOU5P3Z2w/zh-cn_image_0000002591770360.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Dpxj46cdRIaSGQ3abqJvyg/zh-cn_image_0000002806948368.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/0dMJhwtXTGOdAuNhMUYfpg/zh-cn_image_0000002622249897.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ypDsAiukRgaSMx1b5E6mQQ/zh-cn_image_0000002835388029.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/qei1CFTDSP6T8_6NLGwHTg/zh-cn_image_0000002622170041.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/IGr0G90VSvKtHsJwunCrSg/zh-cn_image_0000002806948358.png)
   
  
  | 
 歌词页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/y4EhprTsQgi3f-B6eWfh3w/zh-cn_image_0000002591610434.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/dbihhWI-Sq2O39PUvGoZVA/zh-cn_image_0000002835388015.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/_HMqH5S5TRua3nEeXVYP6w/zh-cn_image_0000002591770362.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1OdKVFpkRq-xm-etfMyN_w/zh-cn_image_0000002806948364.png)
    |     |    
   
  
@@ -460,7 +460,7 @@ lg、xl
  
 效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/fngowNAMTbiocJfeRxDyTA/zh-cn_image_0000002622249901.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/4_R6NHeXQ6KNWkEGrs0g4A/zh-cn_image_0000002807108278.png)
  
 界面开发
  
@@ -534,7 +534,7 @@ lg、xl
  
 效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Y6Dr6z3sRcuHEqPwgJbcPg/zh-cn_image_0000002622170043.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/W4NhJ_lnTUSLU_kMvlA3Kg/zh-cn_image_0000002835547995.png)
  
 界面开发
  
@@ -606,7 +606,7 @@ lg、xl
  
 效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/wwosekjLRgepTSSWsRXReQ/zh-cn_image_0000002591610438.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/nISDHJfeQiKdfZqxF21-XA/zh-cn_image_0000002806948366.png)
  
 界面开发
  
@@ -660,7 +660,7 @@ lg、xl
  
 效果图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ngr9R2l4Rp6FEFLIf-bz7Q/zh-cn_image_0000002591770364.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/-23fTGCwSfaH6152nAyUjg/zh-cn_image_0000002806948362.png)
  
 界面开发
  
@@ -712,7 +712,7 @@ lg、xl
 
 穿戴首页通过[ArcSwiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-arcswiper)实现首页与歌单列表的横向切换，并在首页显示当前播放的音乐以方便用户操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/sEuARNCdQG2MCss3hskimg/zh-cn_image_0000002622249905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/qnCnjSt0Rmyp2lOi-U94sQ/zh-cn_image_0000002835548009.png)
  
 实现方案如下表：
   
@@ -758,7 +758,7 @@ lg、xl
 
 穿戴列表页主要展示歌曲列表内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/50liqxpUQtGb6efOxv3xZw/zh-cn_image_0000002622170045.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/-iozfTYIQe6DxQxDC2W4fA/zh-cn_image_0000002835547991.png)
  
 实现方案如下表：
   
@@ -788,7 +788,7 @@ lg、xl
 
 穿戴播放页划分为三个区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/LyhB321qSKWoB3tu3QMrjQ/zh-cn_image_0000002591610440.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/_PSKKh9zREi4AVj8JPl1fw/zh-cn_image_0000002807108280.png)
  
 实现方案如下表：
   

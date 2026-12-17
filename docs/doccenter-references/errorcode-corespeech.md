@@ -4,7 +4,7 @@
 # ArkTS API错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/sgaYGLNaTU6olD0lslSZsw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/cgjkrWKvR2WQkFFB0dVICw/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -359,13 +359,19 @@ Create engine failed.
      
 可能原因
      
-1.引擎服务异常。
+      
+-        
+引擎不存在、引擎资源不存在或者资源异常。
+      
+      
+-        
+文本转语音功能设置为在线模式，目前文本转语音功能只支持离线模式。
+      
      
-2.引擎资源加载异常。
      
 处理步骤
      
-建议稍后尝试。
+检查文本转语音模式中[CreateEngineParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/hms-ai-texttospeech#texttospeechcreateengine).createEngineParams的参数设置，如果在线参数设置正常建议稍后尝试。
     
     
      []()[]()     

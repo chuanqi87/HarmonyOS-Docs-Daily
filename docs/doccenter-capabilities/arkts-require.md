@@ -6,7 +6,7 @@
     
 [@Require](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-require-dynamic#require)是校验@Prop、@State、@Provide、@BuilderParam、@Param和普通变量（无状态装饰器修饰的变量）是否需要构造传参的一个装饰器。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/vjSxQYFbROOM6vQFfpkebg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/vZqjuDW-QP-fQ0SSOxrfOw/note_3.0-zh-cn.png)      
       
 从API version 11开始对@Prop/@BuilderParam进行校验。
       
@@ -155,7 +155,7 @@ struct ParentPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/_zuEUh-UQL6e-hhA2sBHCQ/zh-cn_image_0000002821756169.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/dhIZFX5HS5WwYg_h8X4XYg/zh-cn_image_0000002834464329.gif)
      
 从API version 18开始，使用@Require装饰@State、@Prop、@Provide装饰的状态变量，可以在无本地初始值的情况下直接在组件内使用，不会编译报错。
      

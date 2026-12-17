@@ -19,7 +19,7 @@
      
 图1 延迟任务实现原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/v_O1WCjRSbWVdmcovPYP5Q/zh-cn_image_0000002821757103.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/S_8hnyh4TYyfp8YSyBcOfQ/zh-cn_image_0000002834465257.png)
      
 应用调用延迟任务接口添加、删除、查询延迟任务，延迟任务管理模块会根据任务设置的条件（通过[WorkInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-resourceschedule-workscheduler#workinfo)参数设置，包括网络类型、充电类型、存储状态等）和系统状态（包括内存、功耗、设备温度、用户使用习惯等）统一决策调度时机。
      
@@ -270,7 +270,7 @@ try {
      
 延迟任务申请成功之后，需要等到条件满足后才可以执行延迟任务回调，为了快速验证延迟任务回调功能是否正确，可以通过以下[hidumper命令](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper)手动触发延迟任务执行回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/lsiZ3FZwQFOOJ5k04p3-Bw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/y4GRYMRdR_WESv9nZ7HefA/note_3.0-zh-cn.png)       
        
         
 - -s 1904：指向WorkScheduler系统服务发送命令（1904为该服务ID）。

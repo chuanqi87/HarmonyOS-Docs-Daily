@@ -141,7 +141,7 @@
 []()[]()
 #### 交互方式
 
-画中画窗口提供以下交互方式：
+画中画窗口在Phone（非自由多窗模式）和Tablet（非自由多窗模式、非电脑模式）设备上，提供以下交互方式，不同设备类型具体交互效果可见[基础方式](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/pip-0000001927422624#section2068718562490)：
  
 
 - 
@@ -157,7 +157,7 @@
   
 
 - 
-拖拽缩放画中画窗口：可以拖拽画中画窗口四边以及四个对角缩放画中画窗口大小，窗口尺寸不能超过默认最大档与最小档，当拖拽过程中画中画窗口超过窗口尺寸限制以及超出屏幕尺寸，会触发回弹效果。
+拖拽缩放画中画窗口：可以拖拽画中画窗口四边以及四个对角缩放画中画窗口大小，窗口尺寸不能超过默认最大尺寸与最小尺寸，当拖拽过程中画中画窗口超过窗口尺寸限制以及超出屏幕尺寸，会触发回弹效果。
   
 
 - 
@@ -177,9 +177,15 @@
   
 
  
+  
+[]()[]()
+#### 视觉规格
+
+不同设备类型具体窗口尺寸规格可见画中画[视觉规格](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/pip-0000001927422624#section136001042009)。
+ 
 图1 不同场景下画中画控制层的不同呈现
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/2B1LdmigRWe9ZiQA0XabzA/zh-cn_image_0000002793037068.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/j9vGhRDqT--UKpwhV4D26A/zh-cn_image_0000002806145410.png)
  
   
 []()[]()
@@ -193,7 +199,7 @@
   
 图2 视频播放场景配置控制层可选控件
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/RWnHrjCET92_jbAdaoHggg/zh-cn_image_0000002792877098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/mITft-drQ46pkVwUMMEOLg/zh-cn_image_0000002834385167.png)
   
 
 - 
@@ -201,19 +207,19 @@
   
 图3 视频通话场景配置控制层可选控件
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/JZck66XnRwqgxgTOj9mEDw/zh-cn_image_0000002821837005.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/hs4GynXmR5aeDkr-Z0Esaw/zh-cn_image_0000002805985476.png)
   
-若不配置，视频通话模版默认不存在任何按钮，点击画中画窗口即可启动还原（见下图左，未配置任何控件的操作示意图）。下图右为配置控件的操作示意图。
+若不配置，视频通话模板默认不存在任何按钮，点击画中画窗口即可启动还原（见下图左，未配置任何控件的操作示意图）。下图右为配置控件的操作示意图。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/mopmOS26SnK1FwU0GnrTYg/zh-cn_image_0000002821757007.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/kas7_aI1ROufit869-ys7A/zh-cn_image_0000002793037070.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/fUc0wPvbQDStC5KEC6YNtg/zh-cn_image_0000002834465161.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/X-MkPkMMQeyQw974O_0PfQ/zh-cn_image_0000002806145412.gif)
   
 
 - 
-视频会议场景可通过配置[VideoMeetingControlGroup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pipwindow#videomeetingcontrolgroup12)来显示可选的控制层控件。示意图如下所示。若不配置，视频会议模版默认不存在任何按钮，点击画中画窗口即可启动还原（与视频通话模版操作示意图一致）。
+视频会议场景可通过配置[VideoMeetingControlGroup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pipwindow#videomeetingcontrolgroup12)来显示可选的控制层控件。示意图如下所示。若不配置，视频会议模板默认不存在任何按钮，点击画中画窗口即可启动还原（与视频通话模板操作示意图一致）。
   
 图4 视频会议场景配置控制层可选控件
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/vbTDfkenTLyE0A73WSVSeQ/zh-cn_image_0000002792877100.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/bP_WAVVZSHSrFP7CV3Z6Ig/zh-cn_image_0000002834385169.png)
   
 
 - 
@@ -221,7 +227,7 @@
   
 图5 直播场景配置控制层可选控件
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/DsyozcYNR-itOImaNk2TbQ/zh-cn_image_0000002821837007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/VRUsW4rGRlCdl4wI9AltQw/zh-cn_image_0000002805985478.png)
   
 
  
@@ -231,7 +237,7 @@
 
 在使用[create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pipwindow#pipwindowcreate)接口创建画中画时，可通过在[PiPConfiguration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pipwindow#pipconfiguration)中传入customUIController来显示自定义UI。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/6dDMZPXDRV6neJFrIoHw7g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cJ3-laYYR2iUy5dIvUwWig/note_3.0-zh-cn.png) 
  
 自定义显示的UI无法响应交互事件。
   
@@ -239,7 +245,7 @@
  
 图6 在画中画内容上方显示自定义UI
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/TVdzCBahQnSgY3-cugVwTg/zh-cn_image_0000002821757009.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/PfzDgF3wTHC5Cjh3pXc6hg/zh-cn_image_0000002834465163.png)
  
   
 []()[]()
@@ -251,8 +257,8 @@
  
 图7 更新控件功能状态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/j8hyAbk8TgyF5nB71raPbA/zh-cn_image_0000002793037072.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/DQ4OWKvDQI2I4_DhH_2vHw/zh-cn_image_0000002806145414.gif)
  
 图8 设置控件使能状态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/fbVV0I4oRz-ssRPlu_K9cw/zh-cn_image_0000002792877102.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ajy6tJJeRCWQ_C_tiq2Ypg/zh-cn_image_0000002834385171.gif)

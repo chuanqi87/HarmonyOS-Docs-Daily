@@ -4,7 +4,7 @@
 # ArkGuard字节码混淆开启指南
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Hzam2I3DTTC2tu9X5Lflfg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/2kVVuF_ASu-pa6xh7FiRnQ/caution_3.0-zh-cn.png) 
  
 为了避免后续修改代码影响现网问题分析定位，建议开发者在版本发布时，本地备份build/default/cache/default/default@XXXCompileArkTS/esmodule/release/obfuscation 路径下的全部内容； 有条件的可以直接备份release目录。
   
@@ -50,7 +50,7 @@
 -enable-bytecode-obfuscation-debugging  #控制是否输出调试信息，开启后会生成混淆日志，默认不开启。
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/PVF_tTJkStCWFeSGJk2pog/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/8x4bnKaVQ22bvf1mOo-2JQ/caution_3.0-zh-cn.png) 
   
 为保证声明与字节码中的实现一致，在使用方模块开启混淆时，ArkGuard不会对HAR包内的abc再次执行名称混淆；字节码混淆仅在构建该HAR模块时执行一次。应用代码中对HAR接口的引用仍可能按使用方规则参与处理，需结合导出名收集、consumer-rules等保证正确性，详见[HAP包混淆建议](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/bytecode-obfuscation-practice#hap包混淆建议)。
   
@@ -84,7 +84,7 @@
   
   混淆选项的配置推荐参考[混淆选项配置指导](#混淆选项配置指导)，混淆过程中涉及的所有配置文件的详情介绍请参考[三种混淆配置文件](#三种混淆配置文件)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/MwN6ng8EQayAIWhoyyiO8g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/eEbZ7vjcSwm39kGUqic3yw/note_3.0-zh-cn.png) 
   
 新建工程默认关闭混淆功能。如果开发者希望开启混淆，需要将模块的build-profile.json5文件中的ruleOptions.enable字段的值设置为true。同时需要将混淆规则配置文件obfuscation-rules.txt的-enable-bytecode-obfuscation、-enable-bytecode-obfuscation-debugging选项按需启用；此外，混淆规则配置文件中默认开启了四项推荐的混淆选项：-enable-property-obfuscation、-enable-toplevel-obfuscation、-enable-filename-obfuscation和-enable-export-obfuscation，开发者可以根据需要进一步修改混淆配置。
   
@@ -96,7 +96,7 @@
   
   字节码混淆当前仅支持release编译，不支持debug编译。即开启混淆开关后，若为release编译则会进行混淆，若为debug编译则不会进行混淆。开发者可参考[指定构建模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-compilation-options-customizing-guide#section192461528194916)查看和修改构建模式。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/rtg8CgfuR06eRdL9_ofSPQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/n3sp7CYPTvW8boZP5wcMtA/caution_3.0-zh-cn.png) 
   
 release编译与debug编译的区别并不只包含混淆，若需要明确应用行为差异是否由于混淆，应该通过开启或关闭混淆开关排查，而不是仅通过切换release或debug编译来区分。
   
@@ -138,7 +138,7 @@ obfuscation.txt
   
   不同于以上两种开发者可自行修改的配置文件，obfuscation.txt是在编译构建HAR或HSP时根据consumer-rules.txt和依赖模块的混淆规则文件自动生成的文件，它作为一种编译产物存在于发布的HAR或HSP包中，用于在其他应用使用该发布包时应用相应的混淆规则。obfuscation.txt内容的生成逻辑请参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/bytecode-obfuscation#混淆规则合并策略)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/RSpq6tvDQUKNqKNv7V0eMQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/G6uKkwMiSvGIgb_-oMuWqQ/note_3.0-zh-cn.png) 
   
 针对三方库中obfuscation.txt文件，只有在模块的oh-package.json5文件中依赖三方库时，三方库中的obfuscation.txt文件才会生效；如果在工程的oh-package.json5文件中进行依赖，则三方库的obfuscation.txt文件不会生效。
   
@@ -275,7 +275,7 @@ console.info(obj002.dynamicName + ''); // 使用点语法静态访问属性
 - 配置信息文件：config.json，该文件记录了混淆的配置项和白名单列表。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Kesa7qW4RkiWhqGwkNqlSg/zh-cn_image_0000002792876192.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/WRz2GWzbTB2f6C11eGJusQ/zh-cn_image_0000002834384261.png)
  
   
 []()[]()
@@ -285,4 +285,4 @@ console.info(obj002.dynamicName + ''); // 使用点语法静态访问属性
  
 反混淆工具需要使用应用编译过程中生成的sourceMaps.json文件以及混淆名称映射文件nameCache.json文件，因此请本地备份它们；为方便问题定位，建议备份release目录。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/eAEUD-yfQVqhwXctwo0tNg/zh-cn_image_0000002821836097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iG6EH7EUQQWrRYCse9K_TQ/zh-cn_image_0000002805984570.png)

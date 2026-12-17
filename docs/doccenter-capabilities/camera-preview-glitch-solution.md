@@ -17,7 +17,7 @@
 
 在计算机图形学和图像处理中，stride通常指的是在内存中存储多维数组（如图像或纹理）时，行与行之间的字节间隔，即每一行的起始地址与下一行的起始地址之间的距离，在本文中stride指的是图像的一行数据在内存中实际占用的字节数，出于内存对齐和提高读取效率的考虑，通常大于图像的宽度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/nF0JScZcRVue0R7GI2JkJQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Vvz_36HWRCGSrdEC5I9mOA/note_3.0-zh-cn.png) 
  
 stride在不同的平台底层上报的值不同，开发者需根据实际业务获取stride后做处理适配。在本文中通过预览流帧数据的返回值image.Component.rowStride获取stride。
   
@@ -27,7 +27,7 @@ stride在不同的平台底层上报的值不同，开发者需根据实际业�
  
 图 1 需正确处理stride
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/yeHObTW8R3m4bHZrSHxhiw/zh-cn_image_0000002821837549.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Elk6FAKVRueqE456EkoibQ/zh-cn_image_0000002834465717.png)
  
 如果开发者根据width和height数据去处理像素数据，即把0x00-0x09地址的数据当做像素去处理，就会出现解析了错误的像素数据的问题，并且使用了无效的像素0x03，0x07，会导致图片无法正常显示导致“相机花屏”现象。因此，要根据stride值处理预览数据流，去除无效的像素后送显，才能获取正确的预览流图像。
  
@@ -257,7 +257,7 @@ onImageArrival(receiver: image.ImageReceiver): void {
 
  | （反例）未处理 stride  | （正例）处理 stride 的方案一  | （正例）处理 stride 的方案二 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/hqoDl7aVRLOL4y-jaiM0hg/zh-cn_image_0000002821757551.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/swRmdyKuQn26bnKhPWEsvw/zh-cn_image_0000002793037614.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/QS9d-27sSba6Vhpi5KS_tA/zh-cn_image_0000002792877644.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/eQxk5qR2QbaS5JhWhnZuhQ/zh-cn_image_0000002806145966.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/4m964-SQTp2bfQntSegrEw/zh-cn_image_0000002834385727.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/409GwKooQ4KIcXrixgBkSg/zh-cn_image_0000002805986036.gif) 
   
  
  

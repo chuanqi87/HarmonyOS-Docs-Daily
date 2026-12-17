@@ -18,7 +18,7 @@
 - 页面转场：页面跳转动画，Navigation默认提供了页面切换的转场动画，也支持开发者自定义转场动画。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/t9e6O6tYSfGwPiNCiFVHQw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/TrCTlBXERMqEl9S44amWUQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -423,7 +423,7 @@ this.pageStack.getIndexByName('pageOne');
      
 NavPathStack提供了[setInterception](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#setinterception12)方法，用于设置Navigation页面跳转拦截回调。该方法需要传入一个[NavigationInterception](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navigationinterception12)对象，该对象包含多个回调函数，如willShow、didShow等，不同回调函数的调用时机不同，可根据业务需要选择拦截时机。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/HHboCiT4RVumPVozvKBLRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/FNrXeri-Q8WM8YFH20y4Yg/note_3.0-zh-cn.png)       
        
         
 - 无论是哪个回调，在进入回调时路由栈都已经发生了变化。
@@ -804,4 +804,4 @@ router_map.json中配置全局路由表，导航控制器NavPathStack可根据�
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/OhY3LOPbSYWxBPxIeFNRng/zh-cn_image_0000002821836375.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/lH4IT_QJQe2jvjKnBEP9qg/zh-cn_image_0000002805984848.gif)

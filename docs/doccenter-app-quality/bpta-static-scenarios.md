@@ -55,11 +55,11 @@ sensor.off(sensor.SensorId.ACCELEROMETER);
  
 
 - 开机后，桌面静置。连接Wi-Fi后，lottie动效异常，导致UI和RS空跑。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/TnziuWKVTdy5CufRVe-YPA/zh-cn_image_0000002194011528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/x57CrdqGRFefUeIyhBsRGw/zh-cn_image_0000002835547475.png)
  
 
 - 应用静置界面时，应用以120 fps响应vsync事件但无实际显示，导致应用进程和RS负载较高。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/VPlTs1LsTP6tnJ297RbA8g/zh-cn_image_0000002229451821.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/OHM4zzyZT9G-7ZizfO1RIQ/zh-cn_image_0000002806947836.png)
  
 
  
@@ -68,8 +68,8 @@ sensor.off(sensor.SensorId.ACCELEROMETER);
 
 
 - 查看日志：在控制台输入top指令，可直接获取进程负载。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/XNbzVbP_SxqZWBsigf63MQ/zh-cn_image_0000002193851952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/uCEmyKzdTIGvRb4iUrO94g/zh-cn_image_0000002806947838.png)
  
 
 - 抓取trace：通过trace中的进程耗时和绝对耗时，计算进程负载。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/1PL4kOYNSvS08Q4pl1ckiA/zh-cn_image_0000002229337329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/aM5Vz5ZpTl-T3F2PKzBjuw/zh-cn_image_0000002835387505.png)

@@ -181,7 +181,7 @@
 需要注意的是，返回指针所指向的OH_AVFormat实例的生命周期需要由开发者通过调用[OH_AVFormat_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avformat-h#oh_avformat_destroy)接口释放。
                  
         
-          | [OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)](#oh_videoencoder_isvalid)          | -          | 在编码器实例存在的情况下，检查当前编码器服务是否有效。        
+          | [OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)](#oh_videoencoder_isvalid)          | -          | 检查当前编解码器实例是否有效。        
         
           | [OH_AVErrCode OH_VideoEncoder_QueryInputBuffer(struct OH_AVCodec *codec, uint32_t *index, int64_t timeoutUs)](#oh_videoencoder_queryinputbuffer)          | -          |           
 查询下一个可用输入缓冲区的索引。
@@ -411,7 +411,7 @@ OH_AVErrCode OH_VideoEncoder_CreatePrimaryWithPreproc(const char *mime, OH_AVCod
                
           | 参数项          | 描述        
                       
-          | const char *mime          | MIME类型字符串，不可为NULL。必须是支持的类型。        
+          | const char *mime          | MIME类型字符串，不可为NULL。必须是支持的类型。请参阅[AVCODEC_MIME_TYPE变量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-base-h#变量)。        
         
           | [OH_AVCodec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-codecbase-oh-avcodec) **codec          | 双指针，用于接收创建的编码器实例，不可为NULL。创建成功后需通过[OH_VideoEncoder_Destroy](#oh_videoencoder_destroy)销毁。        
              
@@ -757,17 +757,17 @@ VIDEO_ENCODER_BITRATE_MODE
         
           | 超出范围          | 超出范围          | 不支持的模式          | AV_ERR_INVALID_VAL          | 异常值均报错        
         
-          | 正常值          | 正常值          | \          | AV_ERR_INVALID_VAL          | Bitrate 与 Quality 冲突        
+          | 正常值          | 正常值          | \          | AV_ERR_INVALID_VAL          | Bitrate与Quality冲突        
         
           | 正常值          | \          | \          | AV_ERR_OK          | 使能默认码控模式        
         
-          | 正常值          | \          | BITRATE_MODE_VBR、BITRATE_MODE_CBR          | AV_ERR_OK          | -        
+          | 正常值          | \          | BITRATE_MODE_VBR、BITRATE_MODE_CBR          | AV_ERR_OK          | \        
         
           | 正常值          | \          | BITRATE_MODE_CQ          | AV_ERR_INVALID_VAL          | Bitrate 与 CQ 模式冲突        
         
           | \          | 正常值          | \          | AV_ERR_OK          | 使能 CQ 模式        
         
-          | \          | 正常值          | BITRATE_MODE_CQ          | AV_ERR_OK          | -        
+          | \          | 正常值          | BITRATE_MODE_CQ          | AV_ERR_OK          | \        
         
           | \          | 正常值          | BITRATE_MODE_VBR、BITRATE_MODE_CBR          | AV_ERR_INVALID_VAL          | Quality 与 VBR、CBR 模式冲突        
         
@@ -1577,7 +1577,7 @@ OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)
      
 描述
      
-在编码器实例存在的情况下，检查当前编码器服务是否有效。
+检查当前编解码器实例是否有效。
      
 系统能力： SystemCapability.Multimedia.Media.VideoEncoder
      
@@ -1591,7 +1591,7 @@ OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)
                       
           | [OH_AVCodec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-codecbase-oh-avcodec) *codec          | 指向视频编码实例的指针。        
         
-          | bool *isValid          | 输出参数，指向布尔类型的指针。只有当接口返回AV_ERR_OK时，该值表示编码器服务的有效性（true为有效，false为无效）。建议开发者将isValid初始化为false。        
+          | bool *isValid          | 输出参数，指向布尔类型的指针。只有当接口返回AV_ERR_OK时，该值表示编码器实例的有效性（true为有效，false为无效）。建议开发者将isValid初始化为false。        
              
      
      

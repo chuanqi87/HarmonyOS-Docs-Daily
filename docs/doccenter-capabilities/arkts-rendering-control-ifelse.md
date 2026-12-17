@@ -6,7 +6,7 @@
     
 ArkTS提供了渲染控制能力。条件渲染可根据应用状态，使用if、else和else if渲染相应的UI内容。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/px6NNgpNTOij3RHi6fCRTA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/6i79TRmGRAGJy_YQWhJ-XQ/note_3.0-zh-cn.png)      
       
 从API version 9开始，该接口支持在ArkTS卡片中使用。
      
@@ -57,7 +57,7 @@ if和else if后的条件语句可以使用状态变量或常规变量（状态�
       
      
      
-条件可以包含Typescript表达式。构建函数中的表达式不得更改应用程序状态。
+条件可以包含TypeScript表达式。构建函数中的表达式不得更改应用程序状态。
     
     
      []()[]()     
@@ -96,7 +96,7 @@ struct IfExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Y745IYShT2q6zFDGm8NwBg/zh-cn_image_0000002793036388.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/LXyy1KwEQ7S1_mGaee0GQA/zh-cn_image_0000002806144732.gif)
      
 if语句的每个分支都包含一个构建函数。此类构建函数必须创建一个或多个子组件。在初始渲染时，if语句会执行构建函数，并将生成的子组件添加到其父组件中。
      
@@ -163,7 +163,7 @@ struct MainView {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/rst6ggKHQG2JRi8olxwhBg/zh-cn_image_0000002792876420.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/YnTQHJsiTeWLMXC8F-Q7lw/zh-cn_image_0000002834384491.gif)
      
 初次渲染：创建CounterView子组件（label为 'CounterView #positive'），其状态变量counter初始值为0。
      
@@ -177,7 +177,7 @@ struct MainView {
 - 创建新的CounterView子组件（label为 'CounterView #negative'），其状态变量counter初始值为0。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/u7EmDiQDTGy6TzH3L-Pemg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/NS5YHy9tQt-it0vRQmEjyQ/note_3.0-zh-cn.png)       
        
 CounterView（label为 'CounterView #positive'）和CounterView（label为 'CounterView #negative'）是同一自定义组件的两个不同实例。if分支的更改，不会更新现有子组件，也不会保留状态。
       
@@ -230,7 +230,7 @@ struct KeepMainView {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_UGENbmdS9OB7iT5lgRWpA/zh-cn_image_0000002821836325.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/UCCX7pCqRW2Jwuoiv2oYMg/zh-cn_image_0000002805984798.gif)
      
 此处，@State counter变量归父组件所有。因此，当KeepCounterView组件实例被删除时，该变量不会被销毁。KeepCounterView组件通过[@Link](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-link)装饰器引用状态。状态必须从子级移动到其父级（或父级的父级），以避免在条件内容或重复内容被销毁时丢失状态。
     
@@ -290,4 +290,4 @@ struct NestedIf {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/65kVFJqCT9-3ZAAAS9kFyA/zh-cn_image_0000002821756325.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/KoHBBT_OQR6UXGugyPJj2w/zh-cn_image_0000002834464485.gif)

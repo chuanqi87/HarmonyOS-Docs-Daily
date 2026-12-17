@@ -7,7 +7,7 @@
 []()[]()
 #### 功能介绍
 
-IAP服务器API返回结果以及服务端关键事件通知返回的是JSON Web Signature （JWS）格式的数据。JWS保证数据在传输过程中的完整性，防止数据被篡改。
+IAP服务器API返回结果以及服务端关键事件通知返回的是JSON Web Signature （JWS）格式的数据。JWS表示的是使用基于JSON的数据结构、通过数字签名或消息认证码（MACs）来保护的内容，保证数据在传输过程中的完整性，防止数据被篡改。
  
   
 []()[]()
@@ -75,7 +75,7 @@ Signature（签名）
 []()[]()
 #### JWS解码和验签示例
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/fsVFILUyQMGaGRcUaqx7tw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/P-fONzeDTAODa24uws8dSw/note_3.0-zh-cn.png) 
  
 以下示例代码仅以Java语言为例，Python、PHP、JS、Golang语言示例代码可通过在 [IAP Kit-Sample-ServerDemo](https://gitcode.com/HarmonyOS_Samples/iapkit-sample-serverdemo) 中切换代码分支查看。
   

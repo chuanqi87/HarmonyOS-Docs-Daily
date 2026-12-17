@@ -6,7 +6,7 @@
     
 该模块提供文件数据安全等级的相关功能：向应用程序提供查询、设置文件数据安全等级的ArkTS接口。该功能可以帮助应用实现对不同安全等级文件的分级管理和访问控制，解决数据安全管控的需求，提升应用的数据安全合规性。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/hbkOUEH_TWa5B_gApsZnhg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Z9JMXSS3RWaK7bsrmEVG3g/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -260,7 +260,13 @@ securityLabel.setSecurityLabelSync(filePath, "s0");
      
 getSecurityLabel(path:string):Promise<string>
      
-获取文件或目录的数据安全等级。若未设置过数据安全等级则默认返回“s3”。使用Promise异步回调。
+获取文件或目录的数据安全等级。若未设置过数据安全等级或指定的文件或目录不存在则默认返回“s3”。使用Promise异步回调。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/9nDOJW88QAeLWmzL9Qj5Zg/note_3.0-zh-cn.png)       
+       
+指定路径的文件或目录不存在时，本接口不会抛出异常。建议在[fileIo.access](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioaccess) /[fileIo.accessSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioaccesssync)为真的条件语句内使用该函数。
+      
+     
      
 系统能力：SystemCapability.FileManagement.File.FileIO
      
@@ -328,7 +334,13 @@ securityLabel.getSecurityLabel(filePath).then((type: string) => {
      
 getSecurityLabel(path:string, callback:AsyncCallback<string>): void
      
-获取文件或目录的数据安全等级。若未设置过数据安全等级则默认返回“s3”。使用callback异步回调。
+获取文件或目录的数据安全等级。若未设置过数据安全等级或指定的文件或目录不存在则默认返回“s3”。使用callback异步回调。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/quyc8J0FTkOSammbRdZy9w/note_3.0-zh-cn.png)       
+       
+指定路径的文件或目录不存在时，本接口不会抛出异常。建议在[fileIo.access](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioaccess) /[fileIo.accessSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioaccesssync)为真的条件语句内使用该函数。
+      
+     
      
 系统能力：SystemCapability.FileManagement.File.FileIO
      
@@ -390,7 +402,13 @@ securityLabel.getSecurityLabel(filePath, (err: BusinessError, type: string) => {
      
 getSecurityLabelSync(path:string):string
      
-以同步方法获取文件或目录的数据安全等级。若未设置过数据安全等级则默认返回“s3”。
+以同步方法获取文件或目录的数据安全等级。若未设置过数据安全等级或指定的文件或目录不存在则默认返回“s3”。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/ZSGhIEr1QsCKjlYpQvztRg/note_3.0-zh-cn.png)       
+       
+指定路径的文件或目录不存在时，本接口不会抛出异常。建议在[fileIo.access](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioaccess) /[fileIo.accessSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioaccesssync)为真的条件语句内使用该函数。
+      
+     
      
 系统能力：SystemCapability.FileManagement.File.FileIO
      

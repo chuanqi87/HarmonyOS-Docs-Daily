@@ -62,13 +62,13 @@ enableControlCenter(videoSession: camera.VideoSession, enable: boolean): void {
 -        
 使能相机控制器后，可以在状态栏看到新增的视频效果图标。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/0HcIBLjMTgOijZtKF_8dnw/zh-cn_image_0000002821837537.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/PS1BSoGmSWKQSwKyGHwE0g/zh-cn_image_0000002834465705.png)
       
       
 -        
 点击视频效果图标，在弹出的二级页面中，用户可调节控制器支持的效果，如图所示为美颜和背景虚化。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/t7hdqxcVRqyOMWBXRiV37w/zh-cn_image_0000002821757539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/DEuvoTc6TxmpHWCTNphBmg/zh-cn_image_0000002806145954.png)
       
      
     

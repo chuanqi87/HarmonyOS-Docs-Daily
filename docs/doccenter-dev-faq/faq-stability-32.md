@@ -58,7 +58,7 @@ Tid:61389, Name:com.hx.example
  
 
 - 使用HiSmartPerf工具抓取该过程的Trace信息，观察到处理onAreaChange接口时间达到16s，远远超过一般的耗时（us级）。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/t27tpujaSUWzdFkVk6TpSg/zh-cn_image_0000002658794247.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jdqcWl2fQaiepIvMxFz0Bg/zh-cn_image_0000002658794247.png)
  
 
  
@@ -72,4 +72,4 @@ Tid:61389, Name:com.hx.example
 []()[]()
 #### 修改建议
 
-将[onAreaChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-area-change-event#onareachange)接口中的耗时业务放到子线程处理，参考文档[使用多线程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#section32971936174416)。
+将[onAreaChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-area-change-event#onareachange)接口中的耗时业务放到子线程处理，参考文档[使用多线程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#使用多线程能力)。

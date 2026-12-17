@@ -6,7 +6,7 @@
     
 UIContext实例对象，用于提供与当前UI实例关联的上下文能力，支持获取UI相关控制器、管理弹窗与动画、查询节点和窗口信息、进行像素单位转换等，适用于在指定UI实例中管理页面、组件和交互行为的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/yBW8loFfTHmxEQhulL05MQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/5fBKhBlhQKShaxeeq8Q6eg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -75,7 +75,7 @@ constructor()
      
 构造UIContext对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/ZEItBCeOS1SR-OjNJTx1sA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/EBplQjAESn2asryrigsH2A/note_3.0-zh-cn.png)       
        
 通过构造函数创建的UIContext对象指向不明确的UI上下文，即不指向任何UI实例。该UIContext对应实例的唯一标识ID为-1。
       
@@ -165,7 +165,7 @@ static getCallingScopeUIContext(): UIContext | undefined
      
 获取当前[调用作用域](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#基本概念)的UIContext，调用作用域不明确时返回undefined。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/f_BWtiE1RFeo6AJeDg8NVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Jek4vkCfQ0ChjGHCToTOuQ/note_3.0-zh-cn.png)       
        
 返回的UIContext对象可能指向一个已销毁的UI实例，通常在由已销毁的实例抛出异步任务时出现。建议通过[isAvailable](#isavailable20)接口判断其有效性。
       
@@ -391,7 +391,7 @@ static resolveUIContext(): ResolvedUIContext
      
 使用优先级策略获取带有解析策略的UIContext实例对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Hjh1FwQkRWmxPqlC2fSeiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/77r_2vMeQy6go2J2MO-1LQ/note_3.0-zh-cn.png)       
        
 按照预定义的优先级顺序解析并返回UIContext实例和UIContext的解析策略。
        
@@ -535,7 +535,7 @@ struct UIContextCompare {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/yKgXs7LXSGiyTNSbsCj2aw/zh-cn_image_0000002793038570.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/1cN3A8MAQViXZkjhHQ2Ynw/zh-cn_image_0000002834386693.gif)
     
     
      []()[]()     
@@ -1033,7 +1033,7 @@ struct AnimateToImmediatelyExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/fdPkEhE9SfeGZaC6Wza15w/zh-cn_image_0000002792878600.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/C4uHHwhxTtiqRdXJlA3aDw/zh-cn_image_0000002805987002.gif)
     
     
      []()[]()     
@@ -1049,7 +1049,7 @@ animateTo(value: AnimateParam, event: () => void): void
      
 模型约束： 此接口仅可在Stage模型下使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/IURPLehoQrSsKR2j41YWTA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/dvGlFtBITS2Rv01nWfJMIQ/note_3.0-zh-cn.png)       
        
         
 - 不推荐在aboutToAppear、aboutToDisappear中调用动画。
@@ -1315,7 +1315,7 @@ getFrameNodeById(id: string): FrameNode | null
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/E7HZTF2rQVOop3SgTayApg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Bdc8Gy_SR9i2pJV5SqNkuQ/note_3.0-zh-cn.png)       
        
 getFrameNodeById通过遍历查询对应id的节点，性能较差。推荐使用[getAttachedFrameNodeById](#getattachedframenodebyid12)。
       
@@ -1359,7 +1359,7 @@ getAttachedFrameNodeById(id: string): FrameNode | null
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/w5p32SJ4QiiIsxYLaayG0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/MzlyLtQBRYGWoImXxTDkTg/note_3.0-zh-cn.png)       
        
 getAttachedFrameNodeById仅能查询上屏节点。
       
@@ -1607,7 +1607,7 @@ showAlertDialog(options: AlertDialogParamWithConfirm | AlertDialogParamWithButto
      
 显示警告弹窗组件，可设置文本内容与响应回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/6Wl52YFgS0yrb9I3MY4Axg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/JYCkArMCSR6KRXB1c2TaKQ/note_3.0-zh-cn.png)       
        
 不支持在输入法类型窗口中使用子窗（[showInSubWindow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-alert-dialog-box#alertdialogparam对象说明) 为true）的showAlertDialog，详情见输入法框架的约束与限制说明[createPanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodengine#createpanel10-1)。
       
@@ -1666,7 +1666,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/16oJgdI3RRChSNedbr4DJg/zh-cn_image_0000002821838507.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/iWQo6OauSL6SVNCIvXecWQ/zh-cn_image_0000002834466685.gif)
     
     
      []()[]()     
@@ -1746,7 +1746,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/xAcNmNpJQ8eQJLSLMLZ5Bg/zh-cn_image_0000002821758509.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/moU1IwytRXmyuip-fWnlRQ/zh-cn_image_0000002806146930.gif)
     
     
      []()[]()     
@@ -1756,7 +1756,7 @@ showDatePickerDialog(options: DatePickerDialogOptions): void
      
 定义日期滑动选择器弹窗并弹出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/pLP_x3jjQGOoq7n7bhL5SQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/3PghumGDR5SOkbNw4rIJyg/note_3.0-zh-cn.png)       
        
 不支持在输入法类型窗口中使用子窗（showInSubwindow为true）的showDatePickerDialog，详情见输入法框架的约束与限制说明[createPanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodengine#createpanel10-1)。
       
@@ -1833,7 +1833,7 @@ struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/wE0adJBDSRmnldCxD90qyg/zh-cn_image_0000002793038572.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/CdUryEqzQJ-Z__IO1yBZYQ/zh-cn_image_0000002834386695.gif)
     
     
      []()[]()     
@@ -1843,7 +1843,7 @@ showTimePickerDialog(options: TimePickerDialogOptions): void
      
 定义时间滑动选择器弹窗并弹出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Q4_C_yN1QJK5quPdlXwigw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/yHtHLeBNS4iMF90f1QD81Q/note_3.0-zh-cn.png)       
        
 不支持在输入法类型窗口中使用子窗（showInSubwindow为true）的showTimePickerDialog，详情见输入法框架的约束与限制说明[createPanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodengine#createpanel10-1)。
       
@@ -1920,7 +1920,7 @@ showTextPickerDialog(options: TextPickerDialogOptions): void
      
 定义文本滑动选择器弹窗并弹出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/SF1XDe9NSzeqJh3-Og7wJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/CQW1Xd4QQQSmPZGtzgukwg/note_3.0-zh-cn.png)       
        
 不支持在输入法类型窗口中使用子窗（showInSubwindow为true）的showTextPickerDialog，详情见输入法框架的约束与限制说明[createPanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodengine#createpanel10-1)。
       
@@ -1999,7 +1999,7 @@ struct TextPickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/fKag_OJDTEGU4o-s2PFMZA/zh-cn_image_0000002792878602.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/2A_euSMyRcCJJ9s4EaDitw/zh-cn_image_0000002805987004.gif)
     
     
      []()[]()     
@@ -2009,7 +2009,7 @@ showTextPickerDialog(style: TextPickerDialogOptions|TextPickerDialogOptionsExt):
      
 定义文本滑动选择器弹窗并弹出，相比API version 11，新增了TextPickerDialogOptionsExt参数支持。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/-lwzm_I9TT-g60ZZOSHmLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/AmcRKz9gS9C1fq3TciBsDQ/note_3.0-zh-cn.png)       
        
 不支持在输入法类型窗口中使用子窗（showInSubwindow为true）的showTextPickerDialog，详情见输入法框架的约束与限制说明[createPanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethodengine#createpanel10-1)。
       
@@ -2260,7 +2260,7 @@ setKeyboardAvoidMode(value: KeyboardAvoidMode): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ifXT2XuTT_OOApH8GlCl8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/DyJRCZunQAqH2hfvXDB66g/note_3.0-zh-cn.png)       
        
 KeyboardAvoidMode.RESIZE模式会压缩页面大小，页面中设置百分比宽高的组件会跟随页面压缩，而直接设置宽高的组件会按设置的固定大小布局。设置KeyboardAvoidMode的RESIZE模式时，expandSafeArea([SafeAreaType.KEYBOARD],[SafeAreaEdge.BOTTOM])不生效。
        
@@ -2297,7 +2297,7 @@ getKeyboardAvoidMode(): KeyboardAvoidMode
      
 获取虚拟键盘弹出时，页面的避让模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/u4IHqxhBSimt94-ToqUNNA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/7e4m_nxCTJefFbNNcD6h1A/note_3.0-zh-cn.png)       
        
 从API version 18开始，getKeyboardAvoidMode接口返回KeyboardAvoidMode枚举值，为整数类型。API version 18之前版本，getKeyboardAvoidMode接口返回字符串类型。
       
@@ -2954,7 +2954,7 @@ vp2px(value : number) : number
      
 像素密度：当前窗口生效的像素密度值，即虚拟屏幕的密度[VirtualScreenConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#virtualscreenconfig16).density。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/oQLK0qq2QwO9AGh6UhtJJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/TEX_EwghTZakpbpic7RsOg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3040,7 +3040,7 @@ px2vp(value : number) : number
      
 像素密度：当前窗口生效的像素密度值，即虚拟屏幕的密度[VirtualScreenConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#virtualscreenconfig16).density。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/ZtcbkF2zQ1mPFhlKKV_LPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/qpz4_flKRre7G4tQDz8fMA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3128,7 +3128,7 @@ fp2px(value : number) : number
      
 字体缩放比例：系统设置的字体缩放系数，对应 [Configuration.fontScale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#configuration)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/opA32VYbTxGQd5dQCy3u4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Tutnq6VSRdq5k1dNKmxgtg/note_3.0-zh-cn.png)       
        
 应在windowStage.[loadContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#loadcontent9)完成后调用getUIContext，确保UIContext已初始化；否则本接口无法返回准确结果。
       
@@ -3208,7 +3208,7 @@ px2fp(value : number) : number
      
 字体缩放比例：系统设置的字体缩放系数，对应 [Configuration.fontScale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#configuration)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/eHePYM9NSLmnuZN6wLAfog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/In1lNVr8SzmQgA4wyvbaLg/note_3.0-zh-cn.png)       
        
 应在windowStage.[loadContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#loadcontent9)完成后调用getUIContext，确保UIContext已初始化；否则本接口无法返回准确结果。
       
@@ -3284,7 +3284,7 @@ lpx2px(value : number) : number
      
 转换公式为：px值 = lpx值 × 实际屏幕宽度与逻辑宽度（通过[designWidth](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#pages标签)配置）的比值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Dtj852R6TpmXhnnrK_DT1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/jIF6Sz29RPuGgXp672bToA/note_3.0-zh-cn.png)       
        
 应在windowStage.[loadContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#loadcontent9)完成后调用getUIContext，确保UIContext已初始化；否则本接口无法返回准确结果。
       
@@ -3360,7 +3360,7 @@ px2lpx(value : number) : number
      
 转换公式为：lpx值 = px值 ÷ 实际屏幕宽度与逻辑宽度（通过[designWidth](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#pages标签)配置）的比值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/0wRM0V0aR_2qMp1V1zkfmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/fgPIG7zlSDi0u8hZ3wmXqQ/note_3.0-zh-cn.png)       
        
 应在windowStage.[loadContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#loadcontent9)完成后调用getUIContext，确保UIContext已初始化；否则本接口无法返回准确结果。
       
@@ -3492,7 +3492,7 @@ getWindowId(): number | undefined
      
 获取当前应用实例所属的窗口ID。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/ZjveVNTaS4qOON4PlxvXxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/353WBzmOTiGeTSPWPzq7xQ/note_3.0-zh-cn.png)       
        
 若UIContext位于主应用程序进程中的[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiextensionability)内，则返回主应用程序的顶层窗口ID。
       
@@ -3864,7 +3864,7 @@ openBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>, sheetOpti
      
 创建并弹出以bindSheetContent作为内容的半模态页面，使用Promise异步回调。通过该接口弹出的半模态页面样式完全按照bindSheetContent中设置的样式显示。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/zSHm0PGfQBGa5VmPVc_D0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/1Cqc5Y42T567HduVop3MfA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3926,7 +3926,7 @@ openBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>, sheetOpti
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-bindsheet)错误码。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-bindsheet)。
      
       
                
@@ -4043,7 +4043,7 @@ updateBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>, sheetOp
      
 更新bindSheetContent对应的半模态页面的样式，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/FPJpBQmMTMmgQIHjdPgO9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/VTak_5EeT_6MYPjYxO_Mhw/note_3.0-zh-cn.png)       
        
 不支持更新SheetOptions.UIContext、SheetOptions.mode、回调函数。
       
@@ -4095,7 +4095,7 @@ updateBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>, sheetOp
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-bindsheet)错误码。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-bindsheet)。
      
       
                
@@ -4206,7 +4206,7 @@ closeBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>): Promise
      
 关闭bindSheetContent对应的半模态页面，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/T4qCo14LSE6tRH6yxw5fgg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/KsYXQn4aTO6QF8Kiiprh_A/note_3.0-zh-cn.png)       
        
 使用此接口关闭半模态页面时，不会触发shouldDismiss回调。
       
@@ -4240,7 +4240,7 @@ closeBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>): Promise
      
 错误码：
      
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-bindsheet)错误码。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-bindsheet)。
      
       
                
@@ -4439,7 +4439,7 @@ bindTabsToScrollable(tabsController: TabsController, scroller: Scroller): void
      
 绑定Tabs组件和可滚动容器组件（支持[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)），当滑动可滚动容器组件时，会触发所有与其绑定的Tabs组件的TabBar的显示和隐藏动效，上滑隐藏，下滑显示。一个TabsController可与多个Scroller绑定，一个Scroller也可与多个TabsController绑定。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/w0knRatVTFCqgx2hrEiBhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/r_9E_fr-QVSKLKXoSpdrLg/note_3.0-zh-cn.png)       
        
 当多个可滚动容器组件绑定了同一个Tabs组件时，只要滑动任意一个可滚动容器组件，就会触发TabBar的显示或隐藏。且当任意一个可滚动容器组件滑动到底部时，会立即触发TabBar的显示动效。因此不建议同时触发多个可滚动容器组件的滑动。
       
@@ -4560,7 +4560,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/QNe_5DkTQCWKG3P9eBMPbg/zh-cn_image_0000002821838509.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/UHHs1WfsQCm3Z-g7SWmoSQ/zh-cn_image_0000002834466689.gif)
     
     
      []()[]()     
@@ -4741,7 +4741,7 @@ static createUIContextWithoutWindow(context: common.UIAbilityContext | common.Ex
      
 创建一个不依赖窗口的UI实例，并返回其UI上下文。该接口所创建的UI实例是单例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/6Qf-duymTRqDHOyfCGKIcQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/PkoZ5g2_Q4Sw7IkkGszeUg/note_3.0-zh-cn.png)       
        
 返回的UI上下文只可用于创建[自定义节点](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-node)，不能执行其他UI操作。
       
@@ -5020,7 +5020,7 @@ static setResourceManagerCacheMaxCountForHSP(count: number): void
      
 设置HSP资源管理对象缓存个数上限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/L5Vt8i3bSBi-8yw--oH2iA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ZrCYW3SxShyhArpnp7RvzQ/note_3.0-zh-cn.png)       
        
 如果缓存上限设置得太大，有内存开销过大的风险，建议合理配置。
       
@@ -5364,7 +5364,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/06U6Cce5RcKcpwLLi-Bycw/zh-cn_image_0000002821758511.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/zwtOSMKBTdKOkfdMqRk62w/zh-cn_image_0000002806146932.gif)
     
     
      []()[]()     
@@ -5377,8 +5377,6 @@ getPageRootNode(): FrameNode | null
 元服务API： 从API version 24开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
-     
-模型约束： 此接口可在Stage模型和FA模型下使用。
      
 返回值：
      
@@ -5535,7 +5533,7 @@ export struct PageThree {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/HRt9TdV-QDSSC0STiNGwLQ/zh-cn_image_0000002793038574.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MkjsVYXQSDKgSIEgTyhIUg/zh-cn_image_0000002834386697.jpg)
     
     
      []()[]()     
@@ -5640,7 +5638,7 @@ addLocalInputEventMonitor(eventMask: number, listener: InputEventListener): Inpu
      
 注册本地输入事件监听器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/yopDrMyOR8iWvgsGh8X09w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/yVDfxG1iSOKN4M3uSeV8Aw/note_3.0-zh-cn.png)       
        
         
 - 请勿在回调中执行耗时操作（如复杂计算或网络请求），否则可能导致应用卡顿。
@@ -5732,7 +5730,7 @@ removeLocalInputEventMonitor(monitor: InputEventMonitor): void
      
 移除本地输入事件监听器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/P5RNEdOySQylHY0XxiLCkg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/cNFkt3ncRNODWEdtZs01YQ/note_3.0-zh-cn.png)       
        
         
 - 只能移除通过[addLocalInputEventMonitor](#addlocalinputeventmonitor)返回的InputEventMonitor对象。

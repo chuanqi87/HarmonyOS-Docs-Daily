@@ -4,7 +4,7 @@
 # image
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/l-RYd7xESwqhYL5C76Wz-A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/RReL3N4OQJGdEmaNgfRdaA/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -101,7 +101,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/Q1VKTOm6SPGVBLBscpbMLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fxR12tLdQZ-MyWGrbZoUuA/note_3.0-zh-cn.png) 
  
  使用svg图片资源时：
   
@@ -214,4 +214,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/XAL9hbbqTaC_6WQkfzFbog/zh-cn_image_0000002821839397.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/_wlzm6YGTyWjlZi-QbdZlw/zh-cn_image_0000002834467559.gif)

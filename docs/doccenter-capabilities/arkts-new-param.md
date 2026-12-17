@@ -8,7 +8,7 @@
     
 @Param不仅可以接受组件外部输入，还可以接受@Local的同步变化。在阅读本文档前，建议提前阅读：[@Local](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-local)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/CGfduUkvQTu-lzCaPjI1WA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/7qFHy6wWQRWi0OXec5oJGQ/note_3.0-zh-cn.png)      
       
 从API version 12开始，在@ComponentV2装饰的自定义组件中支持使用@Param装饰器。
       
@@ -41,7 +41,7 @@
       
       
 -        
-@Param支持对基本类型（如number、boolean、string、Object、class）、内嵌类型（如[Array](#装饰array类型变量)、[Set](#装饰set类型变量)、[Map](#装饰map类型变量)、[Date](#装饰date类型变量)），以及null、undefined和[联合类型](#联合类型)进行观测。
+@Param支持对基本类型（如number、boolean、string）、对象类型（如Object、class）、内嵌类型（如[Array](#装饰array类型变量)、[Set](#装饰set类型变量)、[Map](#装饰map类型变量)、[Date](#装饰date类型变量)），以及null、undefined和[联合类型](#联合类型)进行观测。
       
       
 -        
@@ -128,7 +128,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ZncVgFN0TGCF89MpQXwKMg/zh-cn_image_0000002793036296.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/DAHHX1eLQiGWawYlRxfm6g/zh-cn_image_0000002806144640.gif)
      
 在上面的示例中，@State仅能在初始化时接收info的引用，改变info之后无法同步。@Prop虽然能够进行单向同步，但是对于较复杂的类型来说，深拷贝性能较差。@Link能够接受传入的引用进行双向同步，但它必须要求数据源也是状态变量，因此无法接受info中的成员属性region。@ObjectLink能够接受类成员属性，但是要求该属性类型必须为@Observed装饰的类。装饰器的不同限制使得父子组件之间的传值规则复杂、不易使用。因此推出@Param装饰器，表示组件从外部传入的状态。
     
@@ -146,7 +146,7 @@ struct Child {
         
           | 同步类型          | 由父到子单向同步。        
         
-          | 允许装饰的变量类型          | Object、class、string、number、boolean、enum等基本类型以及Array、Date、Map、Set等内嵌类型。支持null、undefined以及联合类型。        
+          | 允许装饰的变量类型          | string、number、boolean、enum等基本类型，Object、class等对象类型，以及Array、Date、Map、Set等内嵌类型。支持null、undefined以及联合类型。        
         
           | 被装饰变量的初始值          | 允许本地初始化，若不在本地初始化，则需要和[@Require](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-require)装饰器一起使用，要求必须从外部传入初始化。        
              
@@ -240,7 +240,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Wj6OC5HHRIy5z80sdy79Sg/zh-cn_image_0000002792876328.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/BHuItVFASpKoOJYibW6PeQ/zh-cn_image_0000002834384397.gif)
       
       
 -        
@@ -323,7 +323,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Zk3kWhMqSSub0FVTKpLR0w/zh-cn_image_0000002821836233.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/nfNn4CyeRT6E6pV3_JUytA/zh-cn_image_0000002805984706.gif)
       
       
 -        
@@ -408,7 +408,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/sBeUbx6ZTv2JeWX5X2apJA/zh-cn_image_0000002821756233.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/crd8yMtnTtiF7Hkthcgx0Q/zh-cn_image_0000002834464393.gif)
       
       
 -        
@@ -526,7 +526,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/tXFU02ztQ6OgQsRi7GJzzg/zh-cn_image_0000002793036298.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/fDqwjxDUS9mxysIszxBgEg/zh-cn_image_0000002806144642.gif)
       
       
 -        
@@ -754,7 +754,7 @@ struct SubComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/dPgYOz8sTPOYS620Tm5Dig/zh-cn_image_0000002792876330.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/JRnqbFCES0SfNwIARfPYNw/zh-cn_image_0000002834384399.gif)
     
     
      []()[]()     
@@ -827,7 +827,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/1v7656oJSYGl2D6s7tGNtg/zh-cn_image_0000002821836235.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/K0DkqOuARDitxpxZIhlLVQ/zh-cn_image_0000002805984708.gif)
     
     
      []()[]()     
@@ -896,7 +896,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/IT2NsGmrT7G21tO_xKkVxA/zh-cn_image_0000002821756235.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/w2O_TBg_R7KbOEGAp38qkg/zh-cn_image_0000002834464395.gif)
     
     
      []()[]()     
@@ -979,7 +979,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Cs-y5iYpSNyG5tHFzIkdVw/zh-cn_image_0000002793036300.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/g-9GmfC6RK2-Bq4Oc0fkFw/zh-cn_image_0000002806144644.gif)
     
     
      []()[]()     
@@ -1052,7 +1052,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/u-evaYKuT0OeJu8R0P3PZw/zh-cn_image_0000002792876332.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/PAvEvNyqR1Wm6hAoYjDfbg/zh-cn_image_0000002834384401.gif)
     
     
      []()[]()     
@@ -1096,4 +1096,4 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/5K-sTCJASSa9JYBkDQtI8Q/zh-cn_image_0000002821836237.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ZKgTWSVbRVuC6rmQjBJSow/zh-cn_image_0000002805984710.gif)

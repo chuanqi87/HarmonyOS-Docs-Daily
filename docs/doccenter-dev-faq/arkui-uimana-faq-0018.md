@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0018)
 
 []()[]()  
-# ArkUI页面路由跳转常见问题
+# ArkUI页面路由常见问题
  
 
 Q：HAP如何跳转到HAR模块页面？HAR模块内页面如何跳至HAP模块页面？
@@ -345,9 +345,9 @@ struct NavPageTwo {
   
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/VVbZd86BRmq2UHvZ8O9YAA/zh-cn_image_0000002795488023.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/dMOye7nkQgypfGm35_UJgA/zh-cn_image_0000002795488023.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/OVGH8haQRVaoYspIiz5wFw/zh-cn_image_0000002765929648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ETH2yIJdSCKhoBo7lcUtbg/zh-cn_image_0000002765929648.png)
   
  
  | 
@@ -421,10 +421,6 @@ struct NavIndex {
   }
 }
 ```
- 
-效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SA_-5Q0FSpKAISVkSWN-iA/zh-cn_image_0000002795328639.png)
  
 
  
@@ -695,10 +691,6 @@ resources/base/profile/main_pages.json配置如下：
   ]
 }
 ```
- 
-效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/w68SrbLpRSKhOfKKYhbBSg/zh-cn_image_0000002795485233.png)
  
 
  
@@ -1012,7 +1004,7 @@ const pathStack = RouterModule.getRouterStatic();
  
 新增工程项目后，此时存在一个entry类型的HAP包（作为拉起方），再新增一个feature类型的HAP（被拉起方）。参考不同类型[HAP](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hap-package)的说明。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/SdcZySRzQCSIZj23shER8Q/zh-cn_image_0000002766086698.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/g7I3xyDKRTOJ36VjgdO3BA/zh-cn_image_0000002766086698.png)
  
 
 - 拉起方（entry模块）的示例代码如下，请根据实际的HAP信息更新want参数：
@@ -1130,7 +1122,7 @@ struct NavDesPage {
 - 按照方案的描述修改被拉起方的UIAbility文件（示例中为TargetAbility.ets）的onNewWant方法（若UIAbility文件无此方法，则参照背景知识中介绍自行增加onNewWant即可）。
 
 - 分别编译target模块和entry模块，再运行entry模块即可。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ca5qVfJ-RvmAoMNncnx8Sw/zh-cn_image_0000002766086704.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/M4g2DMgBQ0OLDqT1kDpldA/zh-cn_image_0000002766086704.png)
  
 
  
@@ -1152,3 +1144,207 @@ const pathStack = RouterModule.getRouterStatic();
       pathStack.pushPath(pathInfo);
     }
 ```
+ 
+Q：使用Navigation进行页面跳转或返回时，页面出现白屏现象，该如何解决？
+ 
+场景一：打开应用并加载Navigation页面时，页面显示白屏。
+ 
+场景二：执行pop或clear返回操作时，页面显示白屏。
+ 
+场景三：点击跳转后，目标页面显示白屏。
+ 
+场景四：在平板的分栏模式下，点击左侧导航区域进行跳转后，右侧页面显示白屏。
+ 
+场景五：使用预览器调试时，Navigation跳转到子页面，子页面显示白屏。
+ 
+A：排查是否设置了Navigation的[hideNavBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#hidenavbar9)属性为true。设置为true时，隐藏Navigation的导航页，包括标题栏、内容区和工具栏。如果此时路由栈中存在NavDestination页面，则直接显示栈顶NavDestination页面，反之显示空白。
+ 
+场景一和场景二：
+ 
+排查是否设置了Navigation的[hideNavBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#hidenavbar9)属性为true。设置为true时，隐藏Navigation的导航页，包括标题栏、内容区和工具栏。如果此时路由栈中存在NavDestination页面，则直接显示栈顶NavDestination页面，反之显示空白。
+ 
+有以下两种解决方案可供参考：
+ 
+
+- 设置hideNavBar属性为false。
+
+- 在Navigation所在页面的aboutToAppear函数中跳转NavDestination子页，并使用[setInterception](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#setinterception12)设置路由拦截，当通过执行pop/clear操作导致回到NavBar时，跳转至指定NavDestination子页。
+
+ 
+HideNavBarPage页面代码如下，Entry页面需在resources/base/profile/main_pages.json配置，参考[pages标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#pages标签)。NavDesOne页面代码和路由表配置见下文的系统路由表的2、3点。
+ 
+```ts
+@Entry
+@Component
+struct HideNavBarPage {
+  pathStack: NavPathStack = new NavPathStack(); // 导航控制器对象
+
+  aboutToAppear(): void {
+    // 进入主页面时直接 push 一个子页面，这个子页面就作为 APP 的主页面
+    this.pathStack.pushPathByName('NavDesOne', undefined, false); // 注意关闭转场动画效果
+    // 使用路由拦截功能
+    this.pathStack.setInterception({
+      willShow: (from: NavDestinationContext | NavBar, to: NavDestinationContext | NavBar,
+        operation: NavigationOperation, isAnimated: boolean) => {
+        console.info(`${from} ${to} ${operation} ${isAnimated}`);
+        // 如果要返回到主页面，就 push 名为 NavDesOne 的子页面
+        if (to == 'navBar') {
+          // 注意关闭转场动画效果，NavDesOne需自行创建并配置
+          this.pathStack.pushPathByName('NavDesOne', undefined, false);
+        }
+      }
+    });
+  }
+
+  build() {
+    Navigation(this.pathStack) {
+    }
+    .hideNavBar(true) // NavBar页面不显示
+    .height('100%').width('100%');
+  }
+}
+```
+ 
+场景三和场景四：
+ 
+排查路由表配置是否正常，可参考[系统路由表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-cross-package#系统路由表)和[自定义路由表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-cross-package#自定义路由表)。
+ 
+
+- 系统路由表：
+
+- 检查是否在entry模块的src/main/module.json5引用路由表。
+```json
+"routerMap": "$profile:route_map",
+```
+ 
+
+- 检查使用[pushPath](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#pushpath10)等方法跳转时，入参的页面名称需和系统路由表src/main/resources/base/profile/route_map.json中配置的名称一致，特别注意大小写。
+```json
+{
+  "routerMap": [
+    {
+      "name": "NavDesOne",
+      "pageSourceFile": "src/main/ets/pages/NavDesOne.ets",
+      "buildFunction": "NavDesBuilder"
+    }
+  ]
+}
+```
+ 
+RouterMapDemo页面代码如下，Entry页面需在resources/base/profile/main_pages.json配置，参考[pages标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#pages标签)。
+ 
+```ts
+@Entry
+@Component
+struct RouterMapDemo {
+  pathStack: NavPathStack = new NavPathStack(); // 导航控制器对象
+
+  build() {
+    // 根节点使用Navigation组件
+    Navigation(this.pathStack) { // 将导航控制器对象和Navigation绑定
+      Column({ space: 24 }) {
+        Text('这是Navigation根页面');
+        Button('跳转NavDestination子页')
+          .onClick(() => {
+            // 通过name（需要和路由表route_map设置的name保持一致）指定子页
+            this.pathStack.pushPath({ name: 'NavDesOne' }, true);
+          });
+      }.width('100%').height('100%');
+    }
+    .hideToolBar(true) // 隐藏工具栏
+    .height('100%').width('100%');
+  }
+}
+```
+ 
+
+- 检查子页面的根节点是否使用NavDestination包裹。子页NavDesOne代码如下：
+```ts
+@Builder
+export function NavDesBuilder() {
+  NavDesOne();
+}
+
+@Component
+struct NavDesOne {
+  pathStack: NavPathStack = new NavPathStack(); // 导航控制器对象
+
+  build() {
+    NavDestination() {
+      Column({ space: 24 }) {
+        Text('Hello World').fontSize(36);
+      }.width('100%').height('100%').justifyContent(FlexAlign.Center);
+    }
+    .onReady((ctx: NavDestinationContext) => {
+      // 通过NavDestination上下文信息获取到导航控制器对象
+      // Navigation及其所有子页的pathStack需保证为同一个
+      this.pathStack = ctx.pathStack;
+    });
+  }
+}
+```
+ 
+
+ 
+
+ 
+
+- 自定义路由表：
+
+- 检查是否使用[navDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navdestination10)注册路由表。
+
+- 检查使用[pushPath](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#pushpath10)等方法跳转时，入参的页面名称需和自定义路由表中配置的名称一致，特别注意大小写。
+
+- 检查自定义路由表的函数是否用[@Builder](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-builder)装饰。
+
+- 检查子页面的根节点是否使用NavDestination包裹。NavDesMapDemo代码如下，Entry页面需在resources/base/profile/main_pages.json配置，参考[pages标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#pages标签)。NavDesOne代码见上文系统路由表第3点。
+
+ 
+```ts
+import { NavDesBuilder } from './NavDesOne'; // 静态import导入页面
+
+@Entry
+@Component
+struct NavDesMapDemo {
+  pathStack: NavPathStack = new NavPathStack(); // 导航控制器对象
+
+  build() {
+    // 根节点使用Navigation组件
+    Navigation(this.pathStack) { // 将导航控制器对象和Navigation绑定
+      Column({ space: 24 }) {
+        Text('这是Navigation根页面');
+        Button('跳转NavDestination子页')
+          .onClick(() => {
+            // 通过name（需要和自定义路由表设置的name保持一致）指定子页
+            this.pathStack.pushPath({ name: 'NavDesOne' }, true);
+          });
+      };
+    }
+    .navDestination(this.pageMap) // 注册路由表
+    .hideToolBar(true) // 隐藏工具栏
+    .height('100%').width('100%');
+  }
+
+  // 自定义路由表：根据子页名称寻址
+  @Builder
+  pageMap(name: string) {
+    if (name === 'NavDesOne') {
+      NavDesBuilder();
+    }
+  }
+}
+```
+ 
+
+ 
+场景五：
+ 
+预览器不支持Navigation路由跳转，建议使用模拟器或真机进行调试。
+ 
+Q：跳转HAR包页面显示白屏，如何处理？
+ 
+A：按照上述方案排查，并确认在需要引入三方库的模块的oh-package.json5中设置三方包依赖。参考[引用及管理共享包](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-har-import)。
+ 
+Q：跳转HSP包页面显示白屏，如何处理？
+ 
+A：按照上述场景三和场景四的方案排查路由表配置，并确认在HAP模块的oh-package.json5中声明HSP依赖。系统路由表方式下，需在HSP模块的module.json5中配置routerMap字段引用路由表，并在路由表中声明页面名称、源文件路径和Builder函数。若使用自定义路由表方式，需在HSP中导出Builder函数，在HAP中导入并通过[navDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navdestination10)注册。参考[Navigation跨包路由](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-cross-package)。

@@ -35,7 +35,7 @@ GPU模板支持的泳道包括：Counters、ArkTS Callstack、Callstack、CPU Co
 - 创建GPU分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)。
 
 
-GPU分析任务支持在录制前单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/SSvGvNhNQXeTf0nByAjmAg/zh-cn_image_0000002779406850.png)指定要录制的泳道。单击工具控制栏中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/pGEurZ6ASNiuBDCvMwl2aw/zh-cn_image_0000002808766409.png)按钮，可以设置采样时间间隔（Sampling Interval），可设置范围为1ms~1000ms，默认为10ms。
+GPU分析任务支持在录制前单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/777t3KjCT7mO2-I3Ev03sg/zh-cn_image_0000002792862856.png)指定要录制的泳道。单击工具控制栏中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/GwMcX7BbSA25PvFGAALbfQ/zh-cn_image_0000002821742765.png)按钮，可以设置采样时间间隔（Sampling Interval），可设置范围为1ms~1000ms，默认为10ms。
  
 
 
@@ -43,7 +43,7 @@ GPU分析任务支持在录制前单击![image](https://contentcenter-vali-drcn.
 - Counters泳道显示当前设备GPU的使用率。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/FZIp24TVRV-Rcpxj6PziOg/zh-cn_image_0000002779566824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/bQDWdHdPSB-75kCv47cvHQ/zh-cn_image_0000002821822767.png)
  
 
 
@@ -51,7 +51,7 @@ GPU分析任务支持在录制前单击![image](https://contentcenter-vali-drcn.
 - 将Counters泳道展开，子泳道显示GPU各项活动信息，包括counters_gather、GPU执行命令的频率、GPU执行命令的持续时间等。除counters_gather外，其他子泳道信息可参考[GPU Counters](https://developer.huawei.com/consumer/cn/doc/Tools-Guides/gpu-counters-0000001886127538)。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/FvuWBOrhRI2OZEh1jOuLVQ/zh-cn_image_0000002808886489.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ZhQNstNKTIKjiZ9PkWt7sA/zh-cn_image_0000002821742767.png)
  
 
 
@@ -59,7 +59,7 @@ GPU分析任务支持在录制前单击![image](https://contentcenter-vali-drcn.
 - counters_gather子泳道显示线程对各CPU核心的占用情况。单击运行状态的时间片段，显示线程在该时间片段的起始时间、持续时长、运行状态、频率、线程优先级、所属进程、所属线程、上一运行状态、下一运行状态，并且支持跳转到上个或者下个线程运行状态。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/4kOOljSnRG2yYBSFmVZyMQ/zh-cn_image_0000002779566828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/TnwqKcCVQJiNsa5SXV898g/zh-cn_image_0000002792862860.png)
  
 
 
@@ -67,4 +67,4 @@ GPU分析任务支持在录制前单击![image](https://contentcenter-vali-drcn.
 - 框选counters_gather子泳道，可查看此时间段内的统计信息，包括线程状态统计信息、CPU单线程使用情况、线程中的中载重载数据统计。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/pYBe66dhT5eeAO5OWn-hEw/zh-cn_image_0000002808886491.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/J7ddnED6RH27z4FJknlXTw/zh-cn_image_0000002792862862.png)

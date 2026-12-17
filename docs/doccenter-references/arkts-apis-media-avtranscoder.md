@@ -6,9 +6,9 @@
     
 视频转码管理类，用于视频转码。在调用AVTranscoder的方法前，需要先通过[createAVTranscoder()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-f#mediacreateavtranscoder12)构建一个AVTranscoder实例。
     
-视频转码demo可参考：[视频转码开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcodering)
+视频转码demo可参考：[视频转码开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avtranscoder-for-transcoding)
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/GSSNpEerTlS9WUVFznCfvw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/-ISWroSQTKqcL5nVJeZTtw/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -71,7 +71,7 @@ addWatermark(watermark: image.PixelMap, config: WatermarkConfiguration): Promise
      
 为视频转码添加水印。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/5aPquqzUSo2rWLKJXQUoYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/jR_Ih_5aQ1ywMvsFAxf71w/note_3.0-zh-cn.png)       
        
         
 - 应用最多可以添加5个水印。

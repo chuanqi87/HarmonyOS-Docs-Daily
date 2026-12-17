@@ -44,3 +44,9 @@ Profile类型
 [企业应用发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-enterprise-profile-0000002248181282)
    | 
 用于企业应用发布场景。发布企业应用时，需要使用企业应用发布Profile手动签名后，才能编译构建正式发布包。
+  
+ 
+ | 
+[Developer ID发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-developerid-profile-0000002765044148)
+   | 
+用于鸿蒙PC应用开发者自分发场景。对于不通过华为应用市场分发，而是由网站或者开源社区等渠道分发到鸿蒙PC的应用，需要使用Developer ID发布Profile签名后，才能编译构建正式发布包。

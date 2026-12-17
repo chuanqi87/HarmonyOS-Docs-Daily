@@ -4,7 +4,7 @@
 # ArkTS API错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/TMRnHofJS9mOsRiUo333Kw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ow0r6GucRK2hpvOI44FgIg/note_3.0-zh-cn.png) 
  
 以下仅介绍本模块特有错误码，通用错误码请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
   
@@ -23,17 +23,31 @@ Internal error.
  
 可能原因
  
-1、当前应用运行在隐私空间或其它子空间中。
- 
-2、系统服务错误或其它内部错误。
+
+- 
+当前应用运行在隐私空间或其它子空间中。
+  
+
+- 
+系统服务错误、数据库访问错误或其它内部错误。
+  
+
  
 处理步骤
  
-1、切换到主空间后重试。
- 
-2、重启设备后重试。
- 
-3、若重启后仍无法解决，请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+
+- 
+切换到主空间后重试。
+  
+
+- 
+重启设备后重试。
+  
+
+- 
+若重启后仍无法解决，请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
+  
+
  
   
 []()[]()
@@ -49,9 +63,15 @@ The user has not authorized the application to access this interface.
  
 可能原因
  
-1、应用未向用户请求授权。
- 
-2、用户拒绝了授权申请。
+
+- 
+应用未向用户请求授权。
+  
+
+- 
+用户拒绝了授权申请。
+  
+
  
 处理步骤
  
@@ -115,9 +135,15 @@ The strategy name is already existed.
  
 处理步骤
  
-1、先调用策略查询接口[queryGuardStrategies](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-guardservice#queryguardstrategies)获取应用名下有哪些策略。
- 
-2、将本次调用使用的策略名称更换成不重复的策略名称。
+
+- 
+先调用策略查询接口[queryGuardStrategies](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-guardservice#queryguardstrategies)获取应用名下有哪些策略。
+  
+
+- 
+将本次调用使用的策略名称更换成不重复的策略名称。
+  
+
  
   
 []()[]()
@@ -133,15 +159,27 @@ Nonexistent strategy.
  
 可能原因
  
-1、试图修改、删除、启用、停止不存在的策略。
- 
-2、调用查询策略运行数据接口[queryGuardStrategyData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-guardservice#queryguardstrategydata)查询不存在策略的数据。
+
+- 
+试图修改、删除、启用、停止不存在的策略。
+  
+
+- 
+调用查询策略运行数据接口[queryGuardStrategyData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-guardservice#queryguardstrategydata)查询不存在策略的数据。
+  
+
  
 处理步骤
  
-1、先调用策略查询接口[queryGuardStrategies](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-guardservice#queryguardstrategies)获取应用名下有哪些策略，判断策略是否存在。
- 
-2、调用策略添加接口[addGuardStrategy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-guardservice#addguardstrategy)添加相应的策略后再执行操作。
+
+- 
+先调用策略查询接口[queryGuardStrategies](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-guardservice#queryguardstrategies)获取应用名下有哪些策略，判断策略是否存在。
+  
+
+- 
+调用策略添加接口[addGuardStrategy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/screentimeguard-guardservice#addguardstrategy)添加相应的策略后再执行操作。
+  
+
  
   
 []()[]()
@@ -177,9 +215,15 @@ This strategy has not been started yet.
  
 可能原因
  
-1、试图停止的管控策略已不在执行中。
- 
-2、试图查询不在执行中的管控策略运行数据。
+
+- 
+试图停止的管控策略已不在执行中。
+  
+
+- 
+试图查询不在执行中的管控策略运行数据。
+  
+
  
 处理步骤
  
@@ -195,25 +239,47 @@ Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 
  
 错误描述
  
-1、必填参数为空。
- 
-2、参数类型不正确。
- 
-3、参数校验失败。
+
+- 
+必填参数为空。
+  
+
+- 
+参数类型不正确。
+  
+
+- 
+参数校验失败。
+  
+
  
 可能原因
  
-1、必选参数没有传入。
- 
-2、参数类型错误 (Type Error)。
- 
-3、参数数量错误 (Argument Count Error)。
- 
-4、空参数错误 (Null Argument Error)。
- 
-5、参数格式错误 (Format Error)。
- 
-6、参数值范围错误 (Value Range Error)。
+
+- 
+必选参数没有传入。
+  
+
+- 
+参数类型错误 (Type Error)。
+  
+
+- 
+参数数量错误 (Argument Count Error)。
+  
+
+- 
+空参数错误 (Null Argument Error)。
+  
+
+- 
+参数格式错误 (Format Error)。
+  
+
+- 
+参数值范围错误 (Value Range Error)。
+  
+
  
 处理步骤
  

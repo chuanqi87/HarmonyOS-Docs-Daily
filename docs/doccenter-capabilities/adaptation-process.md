@@ -8,7 +8,7 @@
  
 图1 适配流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/AYsTxxmuQtywfy61Lskm8w/zh-cn_image_0000002821837113.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/XVS2IdXkTIOVqKbGGsa6Cw/zh-cn_image_0000002805985586.png)
   
 []()[]()
 #### 适配准备阶段
@@ -23,7 +23,7 @@
 
 在适配准备工作完成后，进入应用适配阶段。开发者需要在HarmonyOS应用的代码中，实现“BackupExtensionAbility”，使应用接入到“备份恢复框架”中，完成应用数据的转换和迁移。更多适配指导可参考：[应用数据迁移适配指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-data-migration-adaptation)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/JtRplhHtQcG4weWsT14u_g/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/wr54rCqqRKam9iM8Z37JTQ/caution_3.0-zh-cn.png) 
  
 应用的“BackupExtensionAbility”执行完后，“备份恢复框架”会清空备份恢复目录，开发者请在应用的“BackupExtensionAbility”执行结束前，完成所有所需数据的转换和迁移。
   
@@ -31,7 +31,7 @@
  
 后续HarmonyOS应用通过访问HarmonyOS应用沙箱获取应用的数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Irc-IUQeRiCUIkAP_vkMrg/zh-cn_image_0000002821757115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/fchu19atQx2WIi_tbUdY1w/zh-cn_image_0000002834465269.png)
  
 备份恢复目录如下表中所示：
   
@@ -75,7 +75,7 @@ HarmonyOS NEXT Developer Beta1之前版本，开发者可以通过系统内置�
 
 HarmonyOS应用适配成功后，在进行端到端验证之前，需要将HarmonyOS应用上架到华为应用市场。HarmonyOS应用上架指导请参考：[发布HarmonyOS应用指导](https://developer.huawei.com/consumer/cn/doc/app/agc-help-releaseharmony-0000001933963166)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/satZ0qa7RZOJoRcHPzQOLw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/LJcMU43KRP6MD0Xm5OWsZg/caution_3.0-zh-cn.png) 
  
 HarmonyOS应用上架应用市场的时候，需要配置HarmonyOS应用和APK应用映射关系。HarmonyOS应用关联APK应用指导请参考：[关联APK应用](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-associate-android-app-overview-0000002351878886)。
   

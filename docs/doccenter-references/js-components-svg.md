@@ -6,7 +6,7 @@
 
 基础容器，主要作为svg的根节点使用，也可以在svg中嵌套使用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/MmB-ndMDSYCC8f7aNigP7g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/m4WizMdUQQa2gdJS5g655g/note_3.0-zh-cn.png) 
  
 
 - 
@@ -77,4 +77,4 @@ svg父组件或者svg组件需要定义宽高值，否则不进行绘制。
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/uPR4VyfDQS2xVnMfee-TMA/zh-cn_image_0000002821759449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/KDgYowGZRfK04vMjbXQn3w/zh-cn_image_0000002806147858.png)

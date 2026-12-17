@@ -4,7 +4,7 @@
 # 快速开始
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/zIqAwTBwRXqf880lv6M_MA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/OC9Tp42nSAeQdKss0_3tsQ/note_3.0-zh-cn.png) 
 
 ohpm-repo私仓不允许在Linux或macOS系统中使用root用户启动，请使用普通用户安装运行。
  
@@ -17,7 +17,7 @@ ohpm-repo私仓不允许在Linux或macOS系统中使用root用户启动，请使
 - 
 ohpm-repo依赖于Node运行，请提前安装Node.js，并完成环境变量的配置。具体安装请参考[Node.js官方网站](https://nodejs.org/download/release/latest/)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/I2949_E2R6WJR5Mc_3CQhQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/3NakaxlxRXaAFggEhcdt3Q/note_3.0-zh-cn.png) 
 
 ohpm-repo和Node.js的配套版本如下：
  
@@ -37,7 +37,7 @@ ohpm-repo和Node.js的配套版本如下：
 - 
 解压ohpm-repo私仓工具包。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/j4OnU1OOTMC5z_VqA1SQIg/zh-cn_image_0000002779405068.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/lCOAg5PdTEmjMj4w-PSWiw/zh-cn_image_0000002821823405.png)
  
 
 - 
@@ -48,7 +48,7 @@ ohpm-repo -v
 ```
  
 终端输出版本号（如：2.0.0），则表示安装包解压无问题。如有报错，请参考[常见问题FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-faq)解决。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/clAFQAMxQ0mEuf08NfyBqQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/zx13NeRpRdmuQ-mYM7CJog/caution_3.0-zh-cn.png) 
 
 针对Linux和Mac系统，建议使用bash或zsh作为命令行界面。如果使用其他类型shell，写入ohpm-repo部署根目录[deploy_root](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_deploy_root)的环境变量时，默认写入.bashrc文件中。
  
@@ -59,7 +59,7 @@ ohpm-repo -v
 - 
 在启动ohpm-repo前，需要先按照如下方式完成配置修改：进入ohpm-repo解压目录的conf目录内，打开config.yaml[配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/gLKSmWJmSYeyccTC8pU5Jw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/9ipoJ6pLTWKKC1xFul_G3Q/note_3.0-zh-cn.png) 
 
 ohpm-repo成功启动后修改配置文件方法：
  
@@ -109,7 +109,7 @@ file storage，sftp storage， custom storage
 - 
 检查是否配置了[store.config.server](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_store)，用于指定ohpm-repo仓库内容的下载地址、不配置取默认值，详情见：[server: 仓库内容的下载地址](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_li922300957171146)。如果[listen](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_listen)的host为0.0.0.0，且本机存在多个网络接口，那么该值必须配置，建议手动修改host为本机指定的ip/域名，例如listen为0.0.0.0:8088，故server需配置为http://<指定部署机器的ip/域名>:8088。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/urK-kQvxS0242HvgGKE2Zg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/sbN7DROVSOy4W_66u02Dsw/note_3.0-zh-cn.png) 
 
 
 - 如果为ohpm-repo服务配置了反向代理服务器，则该地址需要填写为反向代理服务器的地址。
@@ -131,7 +131,7 @@ ohpm-repo install
  
 结果实例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/AXLPmkTkQ3KtCsaKoGXmBA/zh-cn_image_0000002779405076.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/lOv2x9a1Skur2FGFVNQr_w/zh-cn_image_0000002821743409.png)
  
 
 - 
@@ -157,9 +157,9 @@ ohpm-repo start
  
 启动成功，将会出现以下日志信息：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/nZGLvdE4SkGDi2QgYeoD0Q/zh-cn_image_0000002779565034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/saczSm4wTfeuU59y1JG_fw/zh-cn_image_0000002821743389.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/X9af5v26TbyMszibHPrYOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/0iOuEZS3SbWzAsyspfGevA/note_3.0-zh-cn.png) 
 
 ohpm-repo首次启动时，默认创建一个管理员账号，账号名称：admin，密码：12345Qq!。该账号在首次登录时，需要修改其密码，请修改密码后，重新登录该账号。
  
@@ -182,7 +182,7 @@ ohpm install
 ohpm install @ohos/lottie --registry <配置的ohpm-repo私仓服务地址>/repos/ohpm
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/OJpvcbVDTBaSvzAQnjbB_A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/yqymYy3VRWmqw5ABJYKIAA/note_3.0-zh-cn.png) 
 
 <配置的ohpm-repo私仓服务地址>：配置文件中[store.config.server](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_store)的地址信息，例如：[store.config.server](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_store):为http://127.0.0.1:8088，故registry为：http://127.0.0.1:8088/repos/ohpm。如果[store.config.server](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-configuration#zh-cn_topic_0000001745376470_store)没有配置，取默认值。
  
@@ -194,7 +194,7 @@ ohpm install @ohos/lottie --registry <配置的ohpm-repo私仓服务地址>/repo
 
 三方库包含静态共享包HAR和动态共享包HSP，可以通过ohpm命令行工具和使用Web页面两种方式发布。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ud_XXw_lQJif6QkwIHLXBQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/l6wzCncpQrua-EyjKFVqYw/note_3.0-zh-cn.png) 
 
 从ohpm命令行工具1.3.0版本和ohpm-repo私仓1.1.0版本开始，支持动态共享包HSP包以.tgz文件形式发布到ohpm-repo，之前版本仅支持发布以.har文件形式的静态共享包。
  
@@ -210,7 +210,7 @@ ohpm install @ohos/lottie --registry <配置的ohpm-repo私仓服务地址>/repo
 ssh-keygen -m PEM -t RSA -b 4096 -f <your_key_path>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/3r-WVLU1SuWcUJR6wQFDyw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/wQ7pWALXQEWHgURSwmFLlQ/note_3.0-zh-cn.png) 
 
 
 - <your_key_path>：配置公钥和私钥的名称和存放路径，仅包含名称时，以当前命令行工作路径为存储目录。
@@ -226,7 +226,7 @@ ssh-keygen -m PEM -t RSA -b 4096 -f <your_key_path>
 ssh-keygen -m PEM -t RSA -b 4096 -f D:\path\my_key_path
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/LsW5Qhq2QWKxoeUMaEbUIA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/4Lbc_IsoQQW5uuHgu6xxXA/note_3.0-zh-cn.png) 
 
 公钥和私钥存储在D盘的path目录下，公钥和私钥名称分别为my_key_path.pub和my_key_path。
  
@@ -236,7 +236,7 @@ ssh-keygen -m PEM -t RSA -b 4096 -f D:\path\my_key_path
 
 
 - 登录ohpm-repo私仓管理地址，单击主页右上角的个人中心 > 认证管理，新增公钥，将公钥文件（<your_key_path>.pub）的内容粘贴到公钥输入框中。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/_Mkb8-HqQjeR3XDjDVjqKw/zh-cn_image_0000002779405062.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/gIB3b2AiQq29nqiDc2dYCQ/zh-cn_image_0000002821743393.png)
  
 
  
@@ -252,7 +252,7 @@ ohpm config set key_path <your_key_path>
 
 
 - 登录ohpm-repo私仓管理地址，单击主页右上角的个人中心，复制发布码。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/OMwEX90HRa6YF-v6G9CtnQ/zh-cn_image_0000002779565048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/AfGkxqcfTaK8g1ujriXRqQ/zh-cn_image_0000002792863498.png)
  
 
  
@@ -304,7 +304,7 @@ ohpm publish demo.tgz --publish_registry <ohpm-repo私仓管理地址>/repos/ohp
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/35orxc-WSSuDnmn56txhNA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/BdWnp2q5SceT7-4XG68MiA/note_3.0-zh-cn.png) 
 
 
 - 开发HAR包和HSP包，HSP生成.tgz包和.tgz格式共享包转换为.har格式等更详细内容请参考：[开发及引用共享包](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-creating-har-api9)。
@@ -328,10 +328,10 @@ ohpm publish demo.tgz --publish_registry <ohpm-repo私仓管理地址>/repos/ohp
 
 在Web页面用管理员账号登录ohpm-repo私仓管理地址，在个人中心 > 仓库管理中，点击管理三方包 > 上传三方包，包的后缀名必须为.har或者.tgz。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/TPvnu6xmTpOLJpjKPojnfg/zh-cn_image_0000002779565040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/DsNwRZ6KSfW5bA9p4lkuYg/zh-cn_image_0000002792863484.png)
  
 
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/OoXZYTycTc2u5ZL6bYwtAQ/zh-cn_image_0000002808884711.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fWsf622CTiWk35zluJUsVg/zh-cn_image_0000002821823409.png)

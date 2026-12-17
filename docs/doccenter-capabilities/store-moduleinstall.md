@@ -7,7 +7,7 @@
  
  
  
-- [产品特性按需分发(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall_arkts)
+- [产品特性按需分发(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall-arkts)
  
  
-- [产品特性按需分发(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall_c)
+- [产品特性按需分发(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall-c)

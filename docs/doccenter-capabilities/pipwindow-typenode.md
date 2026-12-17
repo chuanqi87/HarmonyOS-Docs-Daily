@@ -4,7 +4,7 @@
 # 使用typeNode实现画中画功能开发 (ArkTS)
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/edYf2OmDTlKnl6sB7WCszQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/WBJqTb3dQjSuUyIqHGF8Rw/note_3.0-zh-cn.png) 
  
 
 - 从API version 12开始，支持使用typeNode实现画中画功能开发。
@@ -12,7 +12,7 @@
   
 
  
-该方式适用于任意需要接入画中画功能的场景。下文将结合实际开发场景，通过示例说明各场景下的实现步骤，以及相关场景中typeNode与页面的管理方法。
+该方式适用于需要接入画中画功能的场景。下文将结合实际开发场景，通过示例说明各场景下的实现步骤，以及相关场景中typeNode与页面的管理方法。
   
 []()[]()
 #### 约束与限制
@@ -31,7 +31,7 @@ contentNode支持XComponentType.SURFACE类型，且创建typeNode时必须指定
   
 
 - 
-设备限制：支持在Phone、Tablet、PC/2in1、TV、Car设备使用typeNode实现画中画。
+设备限制：支持在Phone、Tablet、TV设备上使用typenode实现画中画；API version 20开始，新增支持在PC/2in1设备上使用typenode实现画中画；从API version 21开始，新增支持在Car设备上使用typenode实现画中画。
   
 
  
@@ -152,7 +152,7 @@ export class PipManager {
 typeNode作为自由节点，不添加到布局中。适用于简单的画中画场景，节点只在画中画中显示，无需额外的管理。
   
  通过主窗口获取UIContext，然后使用typeNode.[createNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#createnodexcomponent12-1)接口创建typeNode节点。
-    
+     
 ```TypeScript
 export default class EntryAbility extends UIAbility {
   // ...
@@ -165,7 +165,7 @@ export default class EntryAbility extends UIAbility {
       // 通过主窗口UIContext创建typeNode节点
       PipManager.getInstance().makeTypeNode(ctx);
 ```
-    
+     
 ```TypeScript
 makeTypeNode(ctx: UIContext): void {
   if (this.xComponent === null || this.xComponent === undefined) {
@@ -759,8 +759,8 @@ stopPip(): void {
  
 应用使用typeNode自由节点（不添加到布局）实现画中画功能示例代码对应的示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/JvO5AhR2TUGpavj8gnO5ag/zh-cn_image_0000002821837009.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/a3uNTSjWS0q3zz956nPXcg/zh-cn_image_0000002805985480.gif)
  
 应用将typeNode 添加到布局中（使用Router导航、Navigation导航、单界面Ability）实现画中画功能示例代码对应的示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/L2ruLwxZSm-xThb5KcV_Rw/zh-cn_image_0000002793037072.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/m9YQJRSNRRChIlgmkw-Gdw/zh-cn_image_0000002806145414.gif)

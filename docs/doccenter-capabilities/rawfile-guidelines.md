@@ -55,7 +55,7 @@
      
 1. 创建工程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Awo4MU31SV-07HQ7_fYCtg/zh-cn_image_0000002793038506.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/F6LRzKNrQsCT2Wzr5SVVCA/zh-cn_image_0000002834386625.png)
      
 2. 添加依赖
      

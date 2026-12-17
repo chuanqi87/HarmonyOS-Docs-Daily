@@ -29,7 +29,7 @@
 
 以将图库中的图片转换为MP4文件为例，本场景展示使用图片和编解码的基础能力来实现图片合成视频的功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/zDtT1ZyuTGqM58lQ1BRueg/zh-cn_image_0000002770178894.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/lZtqiNmaR6iFCebFdVQ69A/zh-cn_image_0000002835387281.gif)
  
 
  
@@ -39,7 +39,7 @@
 
 [Image Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-overview)中的[Interface (PixelMap)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)是用于读取或写入图像数据以及获取图像信息的图像像素类。在图片合成视频的过程中，首先将图片解码为PixelMap，然后使用[Buffer模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-encoding#buffer模式)编码，将PixelMap中保存的图像数据复制到编码器的输入buffer中，未压缩的YUV输出成已压缩的视频码流H.264，编码完成后封装成视频文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/19RN0ovsRF-m6_vN9rR3ag/zh-cn_image_0000002497593680.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/aYu3hbqbTeaeh27nPJLZXw/zh-cn_image_0000002835547243.png)
  
 如果需要使用[Surface模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-encoding#surface模式)编码，将图片解码成PixelMap后，需要先从编码器的NativeWindow申请buffer，然后将PixelMap中保存的图像数据复制到申请的buffer中并提交buffer，编码完成后再封装为视频文件，具体实现可以参考[NativeWindow开发指导 (C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-window-guidelines)。
  

@@ -31,4 +31,4 @@ ohpm-repo stop
  
 结果示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/2jQid-1ASD60HInh3_JpVg/zh-cn_image_0000002808884917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/cs5INDCbS7mCKp2F8pJskA/zh-cn_image_0000002821743449.png)

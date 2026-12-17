@@ -4,7 +4,7 @@
 # ATC参数
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/C0b1qz0rTOerHfI1xc8Hww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/wMlpjsZgRfKmKD7iyi7FhQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -54,7 +54,15 @@
 - 当mode为0或3时，该参数必选，可以指定Caffe或TensorFlow或ONNX或MindSpore。
  
 - 当原始模型格式为TensorFlow的CheckPoint、SavedModel、TFLite时，推荐使用[tf2onnx](https://github.com/onnx/tensorflow-onnx)工具转换成ONNX模型后使用。
-   | 是  | 不涉及 
+   | 
+是
+ 
+说明：
+ 
+- 当mode为1时，该参数可选。
+ 
+- 当mode为0或3时，该参数必选。
+   | 不涉及 
  
  | --weight  | 权值文件路径。当原始模型是Caffe时需要指定。当原始模型是其他框架时不需要指定。  | 否  | 不涉及 
  
@@ -222,7 +230,7 @@ input_name必须是转换前的网络模型中的节点名称。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/dbu8kHLFR6CvEYBMtnewhg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/vNBBexjvSVCj-sI1oOHo_Q/note_3.0-zh-cn.png) 
  
 当前只支持下表列出的情况。
   

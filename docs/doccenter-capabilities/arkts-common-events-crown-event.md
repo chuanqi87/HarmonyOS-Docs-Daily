@@ -16,7 +16,7 @@
     
 其中，event参数提供表冠事件的时间戳、旋转角速度、旋转角度和[表冠动作](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-appendix-enums#crownaction18)信息。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Px9VmVdYTjmU9-IF3oKBeQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/QrqfW2plRWm-9jjCw_1l4w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -117,4 +117,4 @@ struct Index {
 }
 ```
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/IPGk6t4jSMKZKLh0aFf84w/zh-cn_image_0000002821756739.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/jVYp-8NCSFO_oUL6Lqld3A/zh-cn_image_0000002834464897.gif)

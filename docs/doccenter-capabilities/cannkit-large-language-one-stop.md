@@ -75,7 +75,7 @@ JSON格式数据集，使用“text”字段作为prompt关键字
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/yVexYgGoSgi7EqqunkK4eQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/9Y8qAxwZSp-EHKCw8YXl5Q/note_3.0-zh-cn.png) 
  
 
 - 
@@ -212,13 +212,14 @@ num_samples: 256
 #### 数据样本格式示例
 
 ```json
-{
-    "text": " prompt1 , ..."
-},
-{
-    "text": " prompt2 , ..."
-},
-...
+[
+    {
+        "text": "prompt1, ..."
+    },
+    {
+        "text": "prompt2, ..."
+    }
+]
 ```
  
   
@@ -242,9 +243,11 @@ bash run.sh stage1
 输出：[dopt_config.json](#dopt_configjson量化配置文件说明)，修改量化配置：
   
 ```json
-Quant_INT8-4_ECO       decode层策略
-Quant_INT8-4_ECO       lm_head层策略
-Quant_Embed_MinMax     embedding层策略
+{
+    "decode": "Quant_INT8-4_ECO",
+    "lm_head": "Quant_INT8-4_ECO",
+    "embedding": "Quant_Embed_MinMax"
+}
 ```
   
 
@@ -368,7 +371,7 @@ python -u \
             "quant_strategy": "Quant_INT8-4_ECO",
             "weight": {
                 "bit": 4,
-                "group_size": 64
+                "group_size": 128
             }
         }
     }
@@ -381,7 +384,7 @@ python -u \
 
 量化完成后，开发者可进行量化仿真推理，通过对比量化模型与原始浮点模型的输出结果，来评估量化模型精度是否满足要求。量化仿真推理工程可参考[qwen2模型量化仿真推理demo](#qwen2模型量化仿真推理demo)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/4SREP4X7RsWPlsLHJuL5aw/zh-cn_image_0000002821758291.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/g06k2f97TMOgaOa6UNnShQ/zh-cn_image_0000002834386473.jpg)
  
   
 []()[]()

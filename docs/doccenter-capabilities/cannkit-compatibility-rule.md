@@ -8,7 +8,7 @@
  
 图1 Ascend C API层次结构
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/hYCMr5ibQ6aKBbidLyKeDw/zh-cn_image_0000002793038392.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/4ZhUaPJ9QMCSJ6GYLZt9PQ/zh-cn_image_0000002834386511.png)
  
 表1 Ascend C API兼容策略
   

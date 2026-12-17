@@ -1,21 +1,21 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-sensor-use)
 
 []()[]()  
-# 传感器资源合理使用 
+# 传感器资源合理使用
  
 
 应用退至后台时，禁止使用传感器资源。若有正常业务需求，申请后台长时任务后，可在锁屏状态下获取传感器信息。
- 
+  
 []()[]()
 #### 约束
 
 应用退至后台时，禁止使用传感器资源。若有正常业务需求，申请后台长时任务后，可在锁屏状态下获取传感器信息。
  
- 
+  
 []()[]()
 #### 示例
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { sensor } from '@kit.SensorServiceKit';
 import { BusinessError } from '@kit.BasicServicesKit';

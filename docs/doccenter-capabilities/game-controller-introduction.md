@@ -29,7 +29,7 @@ Game Controller Kit支持的能力包括：
 []()[]()
 #### [h2]支持的设备
 
-支持Phone、PC/2in1、Tablet、TV
+Phone、PC/2in1、Tablet、TV
  
   
 []()[]()

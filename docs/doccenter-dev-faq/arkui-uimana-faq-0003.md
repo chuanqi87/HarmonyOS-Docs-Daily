@@ -402,7 +402,7 @@ struct ReversalIndex {
  
 Q：图片可以进行镜面翻转吗？
  
-A：请参考[使用PixelMap完成图像变换](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-transformation#示例代码)。
+A：请参考[使用PixelMap完成图像变换](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-transformation)。
  
 Q：如何给点击事件添加动画效果，以提升用户的使用体验？
  
@@ -1365,7 +1365,7 @@ struct PageOne {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/uHlYhmhgQCSdTsv6bqv3NA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/3TOEIOzcSzaysf3VTkM8TA/note_3.0-zh-cn.png) 
 
 此方案点击暂停时动画不会立即停止，而会等当前的动画执行完毕，可能会存在体验问题。
  

@@ -5,7 +5,7 @@
  
 
 ```c
-typedef struct {...} OH_VBucket
+typedef struct OH_VBucket {...} OH_VBucket
 ```
   
 []()[]()

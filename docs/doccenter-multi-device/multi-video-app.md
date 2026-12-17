@@ -13,7 +13,7 @@
  
 目前该应用已适配设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智慧屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Air2RlUiRoKEBIIH7l7nww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/E-aIz4b5SCKuCA1eiMwlmw/note_3.0-zh-cn.png) 
 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -35,7 +35,7 @@
 
 长视频应用的UX设计可参考影音娱乐类多设备响应式设计指南的[长视频](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples1-0000001957369849#section10309114311327)章节，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ZjYmV6UeTgaFkoAUa2p-Jw/zh-cn_image_0000002579786808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/xPSO1gAGTfeNT9P81OXQFg/zh-cn_image_0000002807107764.png)
  
  
 []()[]()
@@ -168,13 +168,13 @@ lg、xl
  | 
 推荐页-精选页Tab
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/v08Em6W3SIiUhKbOHwKjzQ/zh-cn_image_0000002610066693.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/yKhjnSl5T7Smly9oHDNCVw/zh-cn_image_0000002835387463.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/yKMyV0XPR_uzMShuvYjRkw/zh-cn_image_0000002610146811.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/U7bL9H4zTHaOOhlWWl_5og/zh-cn_image_0000002835547421.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ZxDs_3NCQ_2mI0dO1uG7-w/zh-cn_image_0000002579626932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/mrJhNznLQeS6LHpZlFJ86g/zh-cn_image_0000002807107702.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/GumYy2QSRnKnZ22IV-i42Q/zh-cn_image_0000002579786836.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/2ufUAAmNRh2_BU9XIXnKmw/zh-cn_image_0000002806947834.png)
   
   
  
@@ -260,13 +260,13 @@ lg、xl
  | 
 推荐页-社区页Tab
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/lmCCZxtZSRS4RmBrcdGQFQ/zh-cn_image_0000002610066725.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/56MsLd9MS0ueNOGRW_dyIw/zh-cn_image_0000002806947816.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/i3vwrXYHRF67shlHVXV-8Q/zh-cn_image_0000002610146833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/ujDK0qkESyik3WSeWIpd2Q/zh-cn_image_0000002807107718.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/0KmY9KSuTgesEx9pUM8oZg/zh-cn_image_0000002579626950.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/JHQfscIuTM2TmLbBeCd2LQ/zh-cn_image_0000002835387435.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/RoF8hCwfQ9W5QgkNsPhqYA/zh-cn_image_0000002579786850.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/oW7bwqkxRKmdwRZ_UDqqww/zh-cn_image_0000002835547411.png)
   
   
  
@@ -290,13 +290,13 @@ lg、xl
  | 
 推荐页-视频页Tab
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/aLW3BRHqQCW0ZVjdNlcd8Q/zh-cn_image_0000002610066735.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/pm3YJEGmTH-SqRyk9oLZPQ/zh-cn_image_0000002835547455.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/M7NF0T3iSqeLTgqheIj54g/zh-cn_image_0000002610146847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/QBn2CvGbSu-wUXYhh9B0Dw/zh-cn_image_0000002806947844.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Jla349qXSSmfDX11iSg2CQ/zh-cn_image_0000002579626962.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/wrpZD6ebSwOHEP7g6Cg_nQ/zh-cn_image_0000002806947788.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ZGk9WUKRRcu5fOUjUJ0v5Q/zh-cn_image_0000002579786866.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/jBg_DlSHQvi8fKEwAz75sA/zh-cn_image_0000002807107748.png)
   
   
  
@@ -328,11 +328,11 @@ lg、xl
  | 
 推荐页-热播视频长按预览
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/hDnLoSlJTLCVaIBMiQymgA/zh-cn_image_0000002590254374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/3zKg1Q_jRTqX-J8lFsZM8A/zh-cn_image_0000002807107728.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/MqqSJEFiQuyHrVKW1RU8qw/zh-cn_image_0000002590254500.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/1yDRjpc-Rnar3qtvgYKDog/zh-cn_image_0000002835387447.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/BxPGilPHSIis-OwMnnR6xg/zh-cn_image_0000002590259482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/x7TM9mtmSvq7mgW6Iwl9Gw/zh-cn_image_0000002835547433.png)
   
   
  
@@ -356,9 +356,9 @@ lg、xl
  | 
 推荐页-热播视频区域缩放
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/em2JZ_rbTyqtPM4NUJniLA/zh-cn_image_0000002579786880.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/IR9YfV8JSjelsKLhWAfjvA/zh-cn_image_0000002835547413.gif)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/A5mzIdggRi6A36Iqj4gYhg/zh-cn_image_0000002610066767.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/s8IvwDrSSYKhsO3y4Aw6Kg/zh-cn_image_0000002807107752.gif)
   
   
  
@@ -387,37 +387,37 @@ lg、xl
  | 
 搜索页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/o41CsCRlTAmk14RfXOJJIQ/zh-cn_image_0000002610146875.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/n-7U0Hc3Sl-F1Ks3mmPe2g/zh-cn_image_0000002806947824.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5seP2eA2RhCIvH8kEEBO1g/zh-cn_image_0000002579626996.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/IWoea_EmT6m8aF5lGWC5YA/zh-cn_image_0000002835547465.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/3N6G0-3bQNeXNVYKB9fOUw/zh-cn_image_0000002579786898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2F6TiWGpT1u6GVWAsuGW0Q/zh-cn_image_0000002806947852.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/NjZr-LA9Qw2c9jdADO71Nw/zh-cn_image_0000002610066779.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/5NQQjoPfTuWreGvYQ80Lqw/zh-cn_image_0000002835387519.png)
   
  
  | 
 搜索页-智能提示
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/7yTElYKaRlqXcLMVP9TuJw/zh-cn_image_0000002610146883.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/3FnOnJ8ZRQSwBo4YGbaHiA/zh-cn_image_0000002835547439.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/unc35ydqTsW9Zzt_T6hnIg/zh-cn_image_0000002579627002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/_WlEvI53TBqSpEHQvIQR9w/zh-cn_image_0000002835547427.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/j9GzmMQDRxiECdCT8xWR2Q/zh-cn_image_0000002579786906.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/QCXMoexsS_aGLll23J-xdg/zh-cn_image_0000002835387499.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/a1MdmRqGS6OFGmEaP09MKw/zh-cn_image_0000002610066789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/3ga_-cFcQVmXzYWWE7_7MA/zh-cn_image_0000002807107770.png)
   
  
  | 
 搜索页-搜索结果
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/GhQRQtepTgCjAHPu3K1g1g/zh-cn_image_0000002610146887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/yEUu-ll8R5uvV6VKfc8EmQ/zh-cn_image_0000002835547481.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/wN76M_aGTqusN85Sug7lIw/zh-cn_image_0000002579627006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2Ga_pffkSU6T9hTLjSeGYA/zh-cn_image_0000002835387495.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/6ongd5erRwKPlXCaGTs7pQ/zh-cn_image_0000002579786912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/efXZR-hLRpeuE5Q5ioWyEA/zh-cn_image_0000002806947792.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/6z-dxlh6QYaQQQgZkEeyOw/zh-cn_image_0000002610066797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/DFhxd4-JRFKUJFD5m2FWyQ/zh-cn_image_0000002806947840.png)
   
   
  
@@ -509,13 +509,13 @@ lg、xl
  | 
 视频详情页-边看边评
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/KJ4bvAiYRc6DgxmDwoRK0A/zh-cn_image_0000002610146897.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/8gsc5d4VRrilRiRyR5Hv6Q/zh-cn_image_0000002807107760.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/YsipTV8WQpKW1uERc4sNEg/zh-cn_image_0000002579627014.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/zLy5RqOhROaZISWoqEKOTA/zh-cn_image_0000002807107722.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/kJXiYG83R0SVF9L5AcfTPw/zh-cn_image_0000002579786922.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/dnk-wHjGRxiAcXd9M6wvZQ/zh-cn_image_0000002835547431.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/zXFrAthmQamudr7ITCQcEg/zh-cn_image_0000002610066807.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/sYTcpJ9USoCRG2eVGPy_9g/zh-cn_image_0000002835547477.png)
   
   
  
@@ -602,25 +602,25 @@ lg、xl
  | 
 视频详情页-全屏播放
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/G0IpI6WjRN6zUTkGTxlzPg/zh-cn_image_0000002610146905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/-RHvwXZUSxioljPACQ2PVQ/zh-cn_image_0000002835547461.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/oyCCsYMYQpW4dAXqCyYvBg/zh-cn_image_0000002579627020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/f0wetu6lSe-1Aegje0JwfA/zh-cn_image_0000002806947770.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/nDP8TE8LTRmhce7eqEl8Jg/zh-cn_image_0000002579786928.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/8kCAcviXT7OhtOvncVgPXg/zh-cn_image_0000002835547489.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/gfvmdgZlSqaIYfJbD4i-Iw/zh-cn_image_0000002610066813.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lbXwIgoASMuvLy8cLLwxQA/zh-cn_image_0000002807107714.png)
   
  
  | 
 视频详情页-选集
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/7pPrCO4lS628WQMXbTZPaw/zh-cn_image_0000002610146911.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/qnGHBBC8QTmaEIzjkDsMFQ/zh-cn_image_0000002835387451.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ObJO9FlFQhefimzNEHIx3A/zh-cn_image_0000002579627024.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/E9_O1GtESjCDmJ4iA4SKlA/zh-cn_image_0000002806947808.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/BplztRJpSEG7-TjPnAACfg/zh-cn_image_0000002579786930.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Z9usWb8UQ9q0H6SPdUn68A/zh-cn_image_0000002835547415.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/B4VGVYOVRieqfsXB934kiQ/zh-cn_image_0000002610066815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/mYo8mtYPSem7LMg3qWk9Gw/zh-cn_image_0000002807107732.png)
   
   
  
@@ -675,9 +675,9 @@ lg、xl
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/G9LuTQsCQN-ls3-rDmCsmA/zh-cn_image_0000002610146917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Px8MfbxYQQW-2jS_N4KX7w/zh-cn_image_0000002835387511.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ZhnJ4Q8mShyCKgqpJIz9yw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/4Toc2ut_SQu9aZ_NwfToUg/note_3.0-zh-cn.png) 
 
 更多悬停态页面的开发方式，请参考[折叠屏悬停态](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-folded-hover)。
  
@@ -720,7 +720,7 @@ lg、xl
 
 电脑端推荐页与移动端功能定位一致，按照功能设计划分为6个区域，效果图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Ud7ME74XSKeYJJTpExJPhw/zh-cn_image_0000002579627030.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/wrrUrrOyRQWl8WWPNRK5Bg/zh-cn_image_0000002806947772.png)
  
  
 界面开发
@@ -781,11 +781,11 @@ Banner图
  
 
 - []()[]()社区页签沉浸式设计
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/X3E1_leFQzOVW3UdnuIVHA/zh-cn_image_0000002579786936.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/NT8CAOvqQqWClsPcbKcFOw/zh-cn_image_0000002835547471.png)
  
 
 - []()[]()Banner图创新排版
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/BUfJwItiRBWDndfRI_iNfw/zh-cn_image_0000002610066823.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/nXgdJ7RTRcOO1GzJ2HeKVw/zh-cn_image_0000002835547437.png)
  
 
  
@@ -806,13 +806,13 @@ Banner图
  | 
 热播视频区域长按预览
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/i3mGPXIvR7W2VkLREWuQXQ/zh-cn_image_0000002620776565.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/xzo6fT31Q4qVfryd07TU4g/zh-cn_image_0000002806947828.png)
   
  
  | 
 热播视频区域缩放控制
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/gakVAHLHS36GS3Ay8wjXwQ/zh-cn_image_0000002579627032.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/BkL2cX97Qyy6I9jPmTIFJg/zh-cn_image_0000002835387457.gif)
   
   
  
@@ -827,19 +827,19 @@ Banner图
  | 
 搜索页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/j2CK24s0SUi-rO6BDhsFNg/zh-cn_image_0000002579786940.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/XlYKtXgeQLmliaAGKHaf1w/zh-cn_image_0000002835547417.png)
   
  
  | 
 搜索页-智能提示
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/-tPHMZB6Q9uZJxs-Yzf-jA/zh-cn_image_0000002610066825.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/P8H21uY_RDepqsxytgpkHA/zh-cn_image_0000002806947822.png)
   
  
  | 
 搜索页-搜索结果
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/8kzBlpwaQp6ydYT3pKLCEQ/zh-cn_image_0000002610146925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/tZiSyg79QXKT0aOQ_A_GwA/zh-cn_image_0000002807107738.png)
   
   
  
@@ -906,7 +906,7 @@ Banner图
  
 边看边评页按照功能设计划分为5个区域，效果图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/CqpcqGF_QtWjueJ1uB2hBA/zh-cn_image_0000002579627036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/gad7nmfvRc6LC-0vw2Zfgw/zh-cn_image_0000002807107746.png)
  
 界面开发
  
@@ -970,13 +970,13 @@ Banner图
  | 
 视频详情页-全屏播放
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/QjpUBdOLTWqpcDVgW8afWw/zh-cn_image_0000002579786944.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/WRlRO3eKRweYrYC67AvrAw/zh-cn_image_0000002835387475.png)
   
  
  | 
 视频详情页-选集
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/aDpzBQqrRpydQI0GLcYYfA/zh-cn_image_0000002610066827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/okxSW6yjSEOdJ1qIZyxLaw/zh-cn_image_0000002807107756.png)
   
   
  
@@ -1043,7 +1043,7 @@ Banner图
 智慧屏端推荐页与移动端功能定位一致，按照功能设计划分为6个区域，效果图如下所示。
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/k9XzwvvUTJWYbWar2KkyDw/zh-cn_image_0000002610146927.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/3xi3ADE9TmCrTCoiT2Vygw/zh-cn_image_0000002806947848.png)
  
 界面开发
  
@@ -1117,13 +1117,13 @@ Banner图
  | 
 搜索页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/rwHSm4q4T7mX-j44-QGwRw/zh-cn_image_0000002579627038.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/21BKCh6kRw2kwP0wklDfxg/zh-cn_image_0000002835387513.png)
   
  
  | 
 搜索页-搜索结果
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/_jn8b_GdS3unZ3-K4ws02Q/zh-cn_image_0000002579786946.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/DCCx7nV0QxaHruLOd_5zSw/zh-cn_image_0000002835387501.png)
   
   
  
@@ -1195,19 +1195,19 @@ Banner图
  | 
 视频详情页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/asPFPzQsSF-EyEx5m5XnNQ/zh-cn_image_0000002610066831.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/BKP56W54TgKG3B1Wn2VSew/zh-cn_image_0000002807107698.png)
   
  
  | 
 视频详情页-全屏播放
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/T8x1ApgyRqK7jVqemjUY1A/zh-cn_image_0000002610146933.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/O8cpQPg0R_OAf21imJnfzQ/zh-cn_image_0000002835387469.png)
   
  
  | 
 视频详情页-选集
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/kvwpS-ydTumglXhRW_sBcg/zh-cn_image_0000002579627044.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/fwpw0jcKTMaYBBm2o86VJA/zh-cn_image_0000002835547447.png)
   
   
  

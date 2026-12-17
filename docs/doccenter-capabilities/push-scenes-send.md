@@ -103,7 +103,7 @@ push-type: 0
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/xvi3JPZVTMevNVVIT-q97Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/v1s3Ds0GSxKcXWvHQauK6w/note_3.0-zh-cn.png)       
        
 Push Kit提供了基于Java语言的服务端示例代码（包括申请鉴权令牌、发送通知消息、卡片刷新消息等功能），方便您参考使用，详情请参见[示例代码](https://gitcode.com/HarmonyOS_Samples/push-kit_-sample-code_-server-demo_-java)。
       
@@ -113,7 +113,7 @@ Push Kit提供了基于Java语言的服务端示例代码（包括申请鉴权�
      []()[]()     
 #### AppGallery Connect在线推送通知消息
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/7XQlcs-tRRm9yX9DQIhOdg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/03Je6CeTR2utQ9EeNLTWOA/note_3.0-zh-cn.png)       
        
 当前仅支持配置Alert消息。
       
@@ -123,13 +123,13 @@ Push Kit提供了基于Java语言的服务端示例代码（包括申请鉴权�
 -        
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“开发与服务”，在项目列表中选择对应的项目，左侧导航栏选择“项目设置”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/z0JvaF6DTvWWzeSkgE6v2A/zh-cn_image_0000002821758165.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/R_LWQ2bWT_-3niYSe8GLXg/zh-cn_image_0000002834386345.png)
       
       
 -        
 在项目列表中找到您的项目，通过“增长 > 推送服务 > 推送通知（V3 Beta）”导航到“推送通知（V3 Beta）”页签。在该页签下点击“添加推送通知”新建推送任务。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ekt93R1KSdWcsW77BzO16g/zh-cn_image_0000002793038228.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Vv5yctsaR1GdBdkVcgLv9g/zh-cn_image_0000002805986656.png)
       
       
 -        
@@ -139,7 +139,7 @@ Push Kit提供了基于Java语言的服务端示例代码（包括申请鉴权�
 -          
 配置推送任务
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/yb2GYwv5S6mGrW3KWxz8-g/zh-cn_image_0000002792878258.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/WBFmLLy5SCGZzhRmlBBn3Q/zh-cn_image_0000002834466339.png)
          
           
                        
@@ -157,7 +157,7 @@ Push Kit提供了基于Java语言的服务端示例代码（包括申请鉴权�
 -          
 配置推送内容-通用参数
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/mO4iUadORoeCz6v8nupYGg/zh-cn_image_0000002821838165.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/oxxaoD8fTwaKqW7ZOJQECQ/zh-cn_image_0000002806146586.png)
          
           
                        
@@ -207,7 +207,7 @@ true：测试消息 （默认值）
 -          
 配置推送内容-发送目标设备
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/3599n84NRiKFGIEcMdAHgg/zh-cn_image_0000002821758167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/XVWvoFLxSOqCXZj6b2MFMA/zh-cn_image_0000002834386347.png)
          
           
                        
@@ -227,7 +227,7 @@ true：测试消息 （默认值）
 -          
 配置推送内容-消息内容
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/3bj6Dbw3Rmu0YZyLB8GvYQ/zh-cn_image_0000002793038230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/Dp4J6ND0S5Cnu0GTNdyP2w/zh-cn_image_0000002805986658.png)
          
           
                        
@@ -291,8 +291,8 @@ true：测试消息 （默认值）
 -        
 当您完成上述步骤后，点击右上方“提交”按钮即可推送消息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-vwEKBOwRm2hQgri1d9pcg/zh-cn_image_0000002792878260.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/smlhJ8qeSK2lUjOcBs0wEA/zh-cn_image_0000002834466341.png)
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/kC23JVJBTSy5OdBP53PERQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/OzJF15meQFSW58zyioXkaA/note_3.0-zh-cn.png)         
          
 预览效果仅供参考，请以客户端实际效果为准。

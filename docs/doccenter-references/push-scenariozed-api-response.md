@@ -75,7 +75,7 @@
      []()[]()     
 #### 业务响应码
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/ppUCty50QR2bJABwLQ_Exw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BDawze9-QdiWSuQxXaMQPA/note_3.0-zh-cn.png)       
        
 通过业务响应码定位问题之前，请优先检查[消息推送接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-struct)URL（https://push-api.cloud.huawei.com/v3/[projectId]/messages:send）是否正确：
        
@@ -179,7 +179,7 @@ noPushTypeRight：请开通请求头中push-type对应场景的权益，语音�
 -        
 noRight：请检查生成Push Token的应用是否属于请求url中projectId对应的项目，即确保请求URL（https://push-api.cloud.huawei.com/v3/[projectId]/messages:send）中的projectId与[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站中该应用所属的“项目ID”一致。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/GUE68CIzQJSUsuUYn9uskw/zh-cn_image_0000002793039928.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/9DcVap34TGaz1cQJIL63TQ/zh-cn_image_0000002834468299.png)
       
       
 -        
@@ -497,7 +497,7 @@ noPushTypeRight：请开通请求头中对应push-type场景的权益，语音�
 -        
 noRight：请检查生成Push Token的应用是否属于请求url中projectId对应的项目，即确保请求URL（https://push-api.cloud.huawei.com/v3/[projectId]/messages:send）中的projectId与[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站中该应用所属的“项目ID”一致。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/PtxY1qR3TmCWBIzXC_u-ZQ/zh-cn_image_0000002792879954.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/QljZSeMSTOOWtXCXHXBdbw/zh-cn_image_0000002806148542.png)
        
 若终端设备升级至HarmonyOS NEXT版本后，需重新生成对应的Push Token（建议您在应用启动时调用getToken接口，若设备的Push Token发生变化，及时上报到您的应用服务器更新Push Token）。并使用[请求体参数说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param)、V3版本的请求URL（https://push-api.cloud.huawei.com/v3/[projectId]/messages:send）发送REST API请求。
       

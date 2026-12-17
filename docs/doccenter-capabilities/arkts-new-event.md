@@ -8,7 +8,7 @@
     
 @Event主要配合@Param实现数据的双向同步。在阅读本文档前，建议提前阅读：[@Param](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-param)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/3yimJJxuRTOIOY6qwJRCeQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/qeFJCgdoR6Sk_Z6l8m9JFg/note_3.0-zh-cn.png)      
       
 从API version 12开始，在@ComponentV2装饰的自定义组件中支持使用@Event装饰器。
       
@@ -147,7 +147,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/MRZm33maTpeUgjysnvW0Kw/zh-cn_image_0000002792876334.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/lHd_Y_b8SmyErYNeMjI89g/zh-cn_image_0000002834384405.gif)
      
 值得注意的是，使用@Event修改父组件的值是立刻生效的，但从父组件将变化同步回子组件的过程是异步的，即在调用完@Event的方法后，子组件内的值不会立刻变化。这是因为@Event将子组件值实际的变化能力交由父组件处理，在父组件实际决定如何处理后，将最终值在渲染之前同步回子组件。
      
@@ -195,7 +195,7 @@ struct Index2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/dt9_hu3FSfySkIb64vXWyA/zh-cn_image_0000002821836239.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/mYoY8HC4QQ2bN8Ox5_keZA/zh-cn_image_0000002805984712.gif)
      
 在上面的示例中，点击文字触发@Event函数事件改变子组件的值，打印出的日志为：
      

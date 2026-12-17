@@ -1042,7 +1042,7 @@ close_cb：处理该句柄的函数，用来进行内存管理等操作。
      
 Tips：在[libuv官方文档](http://libuv.org/)中，有个经验法则需要在此提示一下。原文翻译：如果 uv_foo_t 类型的句柄具有 uv_foo_start() 函数，则从调用该函数的那一刻起，它就处于活动状态。 同样，uv_foo_stop()再次停用句柄。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Jq5N16ekSqKCrGQSo9bkZg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/AOfDiuK1QziQSW8TQMlF_A/caution_3.0-zh-cn.png)       
        
         
 -          
@@ -1337,7 +1337,7 @@ handle：线程间通信句柄。
      
 返回：成功，返回0。失败，返回错误码。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/f92MRdq2RyaHVCnSgATcAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/n4H00-1fT0ifI8bK54sp-A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1351,7 +1351,7 @@ uv_async_t的执行顺序严格按照uv_async_init的顺序，而非通过uv_asy
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/X0t1AbaNRpGq36FzIovYCA/zh-cn_image_0000002792879962.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/qoOYA0UJTqGHJBpK5XJXpw/zh-cn_image_0000002806148550.jpg)
      
 示例代码：
      
@@ -1446,7 +1446,7 @@ work_cb：提交给工作线程的任务。
      
 after_work_cb：loop所在线程要执行的回调函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/p4n4OAsQQWiRv3rrHDdTOA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/PWLcYMlySwu7hlBsLiE35Q/caution_3.0-zh-cn.png)       
        
 work_cb与after_work_cb的执行有一个时序问题，只有work_cb执行完，通过uv_async_send(loop->wq_async)触发fd事件，loop所在线程在下一次迭代中才会执行after_work_cb。只有执行到after_work_cb时，与之相关的uv_work_t生命周期才算结束。
       
@@ -1456,7 +1456,7 @@ work_cb与after_work_cb的执行有一个时序问题，只有work_cb执行完�
      
 下图为原生libuv的线程池工作流程，图中流程已简化，默认句柄的pending标志为1，worker线程个数不代表线程池中线程的真实数量。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/r1xXCA7qRGetb-DI_VIK1A/zh-cn_image_0000002821839865.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/vT4ULWAXSuuXwfqwEVO0rQ/zh-cn_image_0000002834388311.jpg)
      
 2. 异步任务提交注意事项
      
@@ -1478,7 +1478,7 @@ work_cb与after_work_cb的执行有一个时序问题，只有work_cb执行完�
      
 另外，在应用主线程中，所有的异步任务尽管最终都是通过libuv得到执行的。但是在当前系统中，libuv的线程池已经对接到了FFRT中，任何抛向libuv的异步任务都会在FFRT的线程中得到调度。应用主线程的回调函数也通过PostTask接口插入到eventhandler的队列上。这就意味着FFRT线程上的异步任务完成后不再通过uv_async_send的方式触发主线程的回调。过程如下图:
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/BeFGESDcRn2ZRpAH61L2_A/zh-cn_image_0000002821759867.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/izZSIOFbTK6VGJnS6ZHQYw/zh-cn_image_0000002805988618.jpg)
      
 我们总结了五种类型的请求任务是直接可以按照正常用法在应用主循环中生效的：
      

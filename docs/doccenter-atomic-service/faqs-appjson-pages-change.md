@@ -10,7 +10,7 @@
  
 编译报错如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/iktExUlMTGOfjwkYZFxHcw/zh-cn_image_0000002825599531.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/sdZicUJATNiBtuKVlhzXXQ/zh-cn_image_0000002835582929.png)
  
 解决措施：
  

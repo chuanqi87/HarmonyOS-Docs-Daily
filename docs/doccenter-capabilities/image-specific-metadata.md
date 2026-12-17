@@ -33,7 +33,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/RrfZzxIDSja5lZr71i7plw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/OalvCmTZSZq2Xxybi23-BQ/caution_3.0-zh-cn.png)       
        
 HeifsMetadata自API version 23起可用，其中heifsCanvasWidth、heifsCanvasHeight、heifsUnclampedDelayTime三个属性为API版本26.0.0新增。
       
@@ -143,15 +143,7 @@ async readImageMetadataByType(imageSource: image.ImageSource | undefined) : Prom
 确认imageSource的异步方法已经执行完成，不再使用该变量后，可按需手动调用下面方法释放。
        
 ```TypeScript
-async release() {
-  try {
-    await this.pixelMap?.release();
-  } catch (error) {
-    console.error(`Failed to release PixelMap: ${error}.`);
-  } finally {
-    this.pixelMap = undefined;
-  }
-
+async release_imageSource() {
   try {
     await this.imageSource?.release();
   } catch (error) {

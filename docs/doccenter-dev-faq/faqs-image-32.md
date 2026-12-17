@@ -90,7 +90,7 @@ struct Index {
  
 
  
-更多[图像变换示例效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-transformation#示例代码)。
+更多[图像变换示例效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-transformation)。
  
  
 []()[]()

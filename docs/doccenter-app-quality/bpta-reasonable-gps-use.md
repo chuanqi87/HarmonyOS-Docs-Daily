@@ -1,21 +1,21 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-gps-use)
 
 []()[]()  
-# GPS资源合理使用 
+# GPS资源合理使用
  
 
 未申请长时任务的应用退到后台时，禁止使用定位服务。
- 
+  
 []()[]()
 #### 约束
 
 未申请长时任务的应用退到后台后，系统会强制停止其定位请求。
  
- 
+  
 []()[]()
 #### 示例
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { geoLocationManager } from '@kit.LocationKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';

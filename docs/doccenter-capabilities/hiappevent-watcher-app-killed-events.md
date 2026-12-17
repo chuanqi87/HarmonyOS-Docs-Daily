@@ -19,7 +19,7 @@ HiAppEvent提供接口用于订阅应用终止事件。
 - [订阅应用终止事件（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-app-killed-events-ndk)
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ZgsPsCGbSpOuW7bFdOGgNQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/qnwpz6nrQ4uMKG3Ltpr_Aw/note_3.0-zh-cn.png) 
  
 应用终止事件支持在[应用分身](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-clone)场景下使用 HiAppEvent 进行订阅，支持在元服务场景下使用 HiAppEvent 进行订阅，从 API version 22 开始支持在[输入法应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/inputmethod-application-guide)场景下使用 HiAppEvent 进行订阅。
   
@@ -55,6 +55,18 @@ HiAppEvent提供接口用于订阅应用终止事件。
 应用版本信息。
  
 说明：从API version 24开始支持该参数。
+  
+ 
+ | calling_pid  | string  | 
+发起终止操作的进程ID。
+ 
+说明：从API版本26.0.1开始支持该参数。
+  
+ 
+ | calling_process_name  | string  | 
+发起终止操作的进程名称。
+ 
+说明：从API版本26.0.1开始支持该参数。
   
  
  | last_exit_detail_info  | string  | 
@@ -128,6 +140,18 @@ HiAppEvent提供接口用于订阅应用终止事件。
  | PermissionUpdate  | 应用权限更新。 
  
  | aaForceStop  | 通过aa命令强制停止应用。 
+ 
+ | signalKill  | 
+应用收到SIGKILL等信号被终止。
+ 
+说明：从API版本26.0.1开始支持该参数。
+  
+ 
+ | signalExit  | 
+应用进程通过exit()系统调用主动退出。
+ 
+说明：从API版本26.0.1开始支持该参数。
+  
  
  | ThreadBlock6S  | 应用主线程卡死超时。 
  

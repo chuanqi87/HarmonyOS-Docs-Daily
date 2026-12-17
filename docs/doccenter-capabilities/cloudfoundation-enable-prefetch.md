@@ -8,14 +8,14 @@
  
 
 - 
-登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，点击“开发与服务”。
+登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入“应用管理”页面。
   
 
 - 
-在项目列表中点击您的项目，在项目下的应用列表中选择需要开通预加载的HarmonyOS应用/元服务。
+在左上角的应用列表中选择需要开通预加载的HarmonyOS应用/元服务。
   
 
 - 
-在左侧导航栏选择“云开发（Serverless）> 预加载”，进入预加载页面，点击“立即开通”。
+在左侧导航栏选择“开放能力配置 > 预加载”，进入预加载页面，点击“立即开通”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/rAi0sq-vQIiPxxAP5rEhRg/zh-cn_image_0000002793037920.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/vskofyW2Sq23kFqa-89i7w/zh-cn_image_0000002834466029.png)

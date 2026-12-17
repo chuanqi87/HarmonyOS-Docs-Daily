@@ -155,12 +155,6 @@ struct Index {
  
 
  
-效果：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/j7tNPwJlQjaPB6wDOUhABA/zh-cn_image_0000002764286444.png)
- 
-
- 
  
 方案二：使用全局时间戳手动检测
  
@@ -392,7 +386,7 @@ struct Index {
         .height(48)
         .backgroundColor('#00B578')
         .onClick(() => {
-          router.pushUrl({ url: 'pages/TestPage' });
+          this.getUIContext().getRouter().pushUrl({ url: 'pages/TestPage' });
         })
     }
     .width('100%')
@@ -405,7 +399,7 @@ struct Index {
 
 - TestPage.ets：通过@StorageLink绑定globalClickCount和lastActiveTime；每500ms定时器刷新倒计时显示；展示全局点击次数，验证跨页面空闲检测一致性。
 ```ts
-import { router } from '@kit.ArkUI';
+import { Router, UIContext } from '@kit.ArkUI';
 
 @Entry
 @Component
@@ -468,6 +462,8 @@ struct TestPage {
         .height(48)
         .backgroundColor('#FF8800')
         .onClick(() => {
+          let uiContext: UIContext = this.getUIContext();
+          let router: Router = uiContext.getRouter();
           router.back();
         })
     }

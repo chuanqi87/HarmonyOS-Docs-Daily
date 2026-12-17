@@ -8,6 +8,8 @@ ArkTS是HarmonyOS应用开发的官方高级语言。
     
 ArkTS在[TypeScript](https://www.typescriptlang.org/)（简称TS）生态基础上做了进一步扩展，保持了TS的基本风格，同时通过规范定义强化开发期静态检查和分析，提升代码健壮性，并实现更好的程序执行稳定性和性能。对比标准TS的差异可以参考[从TypeScript到ArkTS的适配规则](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/typescript-to-arkts-migration-guide)。ArkTS同时也支持与TS/JavaScript（简称JS）高效互操作。
     
+ArkTS基础语法提供了语言核心概念的详细讲解，包括基础知识、基本运算符、字符串、集合类型、控制语句、函数、枚举、类、接口、错误处理、类型、泛型、并发编程、高级运算符、模块系统和注解等内容，帮助开发者全面掌握ArkTS语言特性，建议从[基础知识](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide-basics)开始学习。
+    
 ArkTS基础类库和容器类库增强了语言的基础功能，提供包括[高精度数学库Decimal](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkts-decimal)、[Buffer与FastBuffer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/buffer)、[XML概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/xml-overview)和多种容器库等能力，协助开发者简化开发工作，提升开发效率。
     
 针对TS/JS并发能力支持有限的问题，ArkTS对并发编程API和能力进行了增强，提供了[TaskPool](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/taskpool-introduction)和[Worker](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-introduction)两种并发API供开发者选择。另外，ArkTS进一步提出了Sendable的概念来支持对象在并发实例间的引用传递，提升ArkTS对象在并发实例间的通信性能。

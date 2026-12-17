@@ -104,10 +104,6 @@ struct Index55 {
 }
 ```
  
-效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/EeXSXef1TIiAUtSx5rJ8kw/zh-cn_image_0000002766076806.png)
- 
 Q：如何解决弹出多个弹窗，无法关闭的问题？问题代码如下：
  
 ```ts
@@ -122,14 +118,6 @@ closeDialog() {
   }
 }
 ```
- 
-问题效果预览：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/iQEGHK0oT1KDoSYucliPkA/zh-cn_image_0000002795315663.png)
- 
-效果预览：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/fBPK2N-SSX6VhX8xGC0WSA/zh-cn_image_0000002795475457.png)
  
 A：弹窗关闭的代码有误，“DialogUtils.contentNode = null”关闭一个弹窗就清空了，后面调用就都是null，所以关不掉。方案如下：用个数组存储每个弹窗的contentNode，每关闭一个pop()一个，并将数组最后一个值赋值给contentNode，关闭的就是上一个弹窗的contentNode。完整示例如下：
 
@@ -362,10 +350,6 @@ struct Index {
 }
 ```
  
-问题效果如下：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/5IjziEKqQieD8980kfjMtw/zh-cn_image_0000002765917346.png)
- 
 A：由于系统级弹窗的模态化窗口级别较高，不可与CustomDialog或openCustomDialog同时弹出，因此禁止直接弹出子窗口或其他弹窗，必须按照先后顺序展示。
  
 若使用了系统级别弹窗，不能在requestEnableNotification接口回调中进行调用CustomDialog或openCustomDialog，打开自定义弹窗的代码需要在requestEnableNotification回调结束后调用。代码修复如下：
@@ -448,10 +432,6 @@ struct Index {
 }
 ```
  
-效果预览：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/-ilRQnTwSfuSaG1GSIusjw/zh-cn_image_0000002795475973.png)
- 
 Q：点击Web内组件同时弹出alert弹窗和系统弹窗，拉起alert弹窗时，Web进程会阻塞等待应用恢复如何规避？
  
-A：可以给[AlertDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-alert-dialog-box#alertdialogparam对象说明)设置LevelMode属性（弹窗显示层级模式），设置[LevelMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-promptaction#levelmode15)：LevelMode.EMBEDDED，会将分享弹窗和alert弹窗都显示出来，也不会卡死。
+A：可以给[AlertDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-alert-dialog-box#alertdialogparam对象说明)设置LevelMode属性（弹窗显示层级模式），设置[LevelMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-promptaction#levelmode15枚举说明)：LevelMode.EMBEDDED，会将分享弹窗和alert弹窗都显示出来，也不会卡死。

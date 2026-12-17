@@ -24,10 +24,10 @@
 
 - 在DevEco Studio底部切换到Log页签。
 
-- 点击左侧工具栏中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/GH11yaDwQAGYmhdvZiXP5A/zh-cn_image_0000002779407448.png)，即可开始录屏。
+- 点击左侧工具栏中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/cuqkf37uQxKoODgUc8gNkA/zh-cn_image_0000002821743803.png)，即可开始录屏。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/BsPHOXaoT9euH1OVPsAPBQ/zh-cn_image_0000002779567430.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/s-Ec0Jl_R7GYMxWroWsi-Q/zh-cn_image_0000002793023860.png)
  
 
 
@@ -35,7 +35,7 @@
 - 录屏时，需要先选择录屏文件的保存路径，开发者可使用默认路径或[设置自定义路径](#section89111791511)。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ghE_v79STzaapdGG5c-VnA/zh-cn_image_0000002779407454.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ehflIhcTTRqYEh6KP7vf7Q/zh-cn_image_0000002821823811.png)
  
 
 
@@ -43,7 +43,7 @@
 - 路径选择完毕后，点击Start Recording开始录屏。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WApOwY98SBe7uA_PQ8EA6w/zh-cn_image_0000002779407446.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/bZPEWdqWSo6mRHd0l3bzxw/zh-cn_image_0000002821823813.png)
  
 
 
@@ -51,7 +51,7 @@
 - 录制完操作流程之后，点击Stop Recording结束录屏。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/nbMvbIDcT8qetBYuSW-qlg/zh-cn_image_0000002808766999.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/k2B2i3T_S76RObHh52wt3g/zh-cn_image_0000002821743807.png)
  
 
 
@@ -59,7 +59,7 @@
 - 结束录屏后，录屏文件将会保存到之前选择的路径下，可以选择调用系统播放器播放视频文件或打开文件所在的文件夹。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/CNvJ5_mDTeSN6JVIqGb-JA/zh-cn_image_0000002779407452.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/dkejAWdaQt2OOOX7KX8zQw/zh-cn_image_0000002792863900.png)
  
 
 
@@ -73,7 +73,7 @@
 - 点击DevEco Studio底部Log页签，选择HiLog > Settings > Record Screen选项。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/rR7oQnXRTcaaq8qBawY0Zw/zh-cn_image_0000002779567422.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/rghoTZRASjKYtmgm5xEVYQ/zh-cn_image_0000002793023866.png)
  
 
 
@@ -81,7 +81,7 @@
 - 在弹出的界面选择自定义路径，当设置好路径并勾选“Use the selected path and auto-generated file name as defaults and don't ask again”选项后，录屏时将自动使用此时设置的路径以及以录屏时的时间戳构造的文件名作为录屏文件的保存地址及文件名。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/F38MC6keRjq2B6VA6DJZbA/zh-cn_image_0000002808887081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/HmnvmTISROuG6ZeVmrFCwA/zh-cn_image_0000002821823817.png)
  
 
 
@@ -123,7 +123,7 @@ hdc shell mediatool query test.mp4 -u
  
 
 - 如果查询的结果中包含uri字段，则返回值第三行对应的录屏文件路径不允许直接下载。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/RZCRgOoqR_28f0had8ZawA/zh-cn_image_0000002808767007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/64C7R514SCKMA9e-1Rqayw/zh-cn_image_0000002821823819.png)
  
 需要再执行如下命令，指定该uri，将录屏文件复制到有下载权限的路径中（如/data/local/tmp）。
  
@@ -133,13 +133,13 @@ hdc shell mediatool recv "file://media/Photo/2/VID_1736853237_001/test.mp4" /dat
  
 命令返回值第二行即为录屏文件路径{RecordFile}。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/rXiW8JU7SLOR088wSo1Qxw/zh-cn_image_0000002779567432.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/6gw_NPCvQQipNQb8xu3qIg/zh-cn_image_0000002792863906.png)
  
 
  
 
 - 如果查询结果不包含uri字段，则返回值第二行即为录屏文件路径{RecordFile}。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/-Ut-ZnvrRTS79HMwxWDIYA/zh-cn_image_0000002779567428.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/6XmPVbOHTY65FEvPqndGrA/zh-cn_image_0000002793023864.png)
  
 
  

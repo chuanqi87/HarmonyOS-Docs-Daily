@@ -67,7 +67,7 @@ API版本9以及未使用setRestartWant指定UIAbility的场景，会拉起最�
      
 应用恢复状态标识会在状态保存接口主动或者被动调用时设置。在应用正常退出或者应用异常退出重启后，该状态会被清理。正常退出目前包括用户按后退键退出以及用户清理最近任务。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/K4paNOaCQ0Sn10SOJPGCOQ/zh-cn_image_0000002792877528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/z9kMESyTStKoLgVt8Rb_Sw/zh-cn_image_0000002805985918.png)
     
     
      []()[]()     
@@ -75,7 +75,7 @@ API版本9以及未使用setRestartWant指定UIAbility的场景，会拉起最�
      
 API版本10开始支持应用卡死时的状态保存。JsError故障时，onSaveState接口在主线程进行回调。对于AppFreeze故障，主线程可能处于卡死的状态，onSaveState会在非主线程进行回调。其主要流程如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/HFbR6_4iQb6HlkfoZ-jI2Q/zh-cn_image_0000002821837435.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/rc6d7hd2Req_y9IyZ3BE0Q/zh-cn_image_0000002834465601.png)
      
 由于卡死时的回调不在JS线程上执行，onSaveState回调中的代码建议不要使用import进来的Native动态库，禁止访问主线程创建的thread_local对象。
     
@@ -101,7 +101,7 @@ API版本10开始支持应用卡死时的状态保存。JsError故障时，onSav
      
 下图中并没有标记faultLogger的调用时机，开发者可以根据应用启动时传入的[LastExitReason](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilityconstant#lastexitreason)来决定是否调用faultLogger查询上次的故障信息。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/gVBCIPMMQPyF7XvrLC7SKg/zh-cn_image_0000002821757437.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/s9BSJqpAT62EHO7oAXFtSg/zh-cn_image_0000002806145852.png)
      
 这里建议应用开发者使用errorManager对应用的异常进行处理，处理完成后开发者可以选择调用状态保存接口并主动重启应用。
      

@@ -91,7 +91,7 @@ options: 可选配置，请参考[表hstack命令行配置](#table25697717185)�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ffvAylO5RfuexqdsMyb5tA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/1c1L5b7zTCWuLBKqChsdQA/note_3.0-zh-cn.png) 
 
 
 - crash文件/文件归档目录与crash堆栈必须且只能提供一项。
@@ -113,7 +113,7 @@ options: 可选配置，请参考[表hstack命令行配置](#table25697717185)�
 - hstack工具在Command Line Tools的bin目录下，需要[将bin目录配置到PATH变量中](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-commandline-get#section17776863449)。
 
 - 如果需要对C++文件产生的异常进行解析，则需要将SDK中的native\llvm\bin目录配置到环境变量中，变量名设置为“ADDR2LINE_PATH”，示例如下。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/7ZKXll4qR_2PF5GXY9Gujw/zh-cn_image_0000002779566858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/XSuVCgPbQLKziE5mgFBU2w/zh-cn_image_0000002821822831.png)
  
 
  
@@ -125,7 +125,7 @@ options: 可选配置，请参考[表hstack命令行配置](#table25697717185)�
 - 将应用产生的crash文件归档到crashDir目录下（或者-c指定一条crash堆栈），关于堆栈的获取方式请参考[崩溃检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fault-detection-overview)。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/BPoDAytoRsmFtuMiADQFZA/zh-cn_image_0000002779406880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/YofV13WcQCmXSdlg8wcGSw/zh-cn_image_0000002821742827.png)
  
 
 
@@ -135,7 +135,7 @@ options: 可选配置，请参考[表hstack命令行配置](#table25697717185)�
 - 使用-s指定工程对应sourceMap文件归档目录（可选，与shared object文件归档目录至少提供一项）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/3va2_6QcT82pcAyHB0OTlA/zh-cn_image_0000002808886523.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/jbTPuIckSuymMk4pB6-eIw/zh-cn_image_0000002821742835.png)
  
 
 
@@ -143,7 +143,7 @@ options: 可选配置，请参考[表hstack命令行配置](#table25697717185)�
 - 使用--so指定shared object文件归档目录（可选，与sourceMap归档目录至少提供一项）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2hT9qTKhRy-hG7jPQi1QJg/zh-cn_image_0000002808766441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/PYK6C1KVTyuPjPwHa1Plng/zh-cn_image_0000002793022888.png)
  
 
 
@@ -151,7 +151,7 @@ options: 可选配置，请参考[表hstack命令行配置](#table25697717185)�
 - 使用-n指定nameCache文件归档目录（可选）。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Va1mEKQyQEOwuIG-XHDKzA/zh-cn_image_0000002779566860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/44j1gHM1T4-CZOcOYvca4A/zh-cn_image_0000002821822841.png)
  
 
 
@@ -166,13 +166,13 @@ hstack -i D:\crashDir -o D:\outputDir -s D:\sourcemapDir --so D:\soDir -n D:\nam
 hstack -c "at anonymous (entry|entry|1.0.0|src/main/ets/pages/Index.ts:401:1)" -o D:\outputDir\out.txt -s D:\sourcemapDir --so D:\soDir -n D:\nameCacheDir
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/qWMEUDqMT_CooYQ8fQq93A/zh-cn_image_0000002779566856.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Q-DlLvUcSWWO6aXhp3lBjA/zh-cn_image_0000002808766439.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/CkNOYYZ7SVegcPj_neGmyQ/zh-cn_image_0000002793022898.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/XS1tsiGgTO-4CyLivsP4CA/zh-cn_image_0000002821822835.png)
  
 
  
 如果是指定crash文件归档目录，解析完成后，outputDir目录下会生成对应的解析结果，文件以原始crash文件名加“_”前缀进行命名。crash堆栈中的C++日志以及ArkTS日志均已解析为源码对应的文件路径以及行列号，结果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/wgDCKI6WTv-1pIKa-TihEw/zh-cn_image_0000002779406882.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/yBUt1PVcTvS8FiqkFL84oQ/zh-cn_image_0000002793022892.png)
  
 在构建Release应用时，so文件是默认不包含符号表信息的，如果需要在构建Release应用时生成包含符号表的so文件，需要在工程的模块级build-profile.json5文件的buildOption属性中，配置如下信息：
  

@@ -29,14 +29,14 @@
  
 图1 默认情况下进入视频全屏播放效果
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/O4n7Rh5eRe2tTW6syL2Mmw/zh-cn_image_0000002651587052.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/gxtoM-EDTLi9atQUAED1PQ/zh-cn_image_0000002806947730.gif)
  
  
 []()[]()
 #### [h2]实现原理
 
 图2 Web页面适配全屏播放视频流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/5XhHyQXyRVCHH4JR6eDxhg/zh-cn_image_0000002229335673.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/UAWFeUt7TkyKG-dqh4aJ2w/zh-cn_image_0000002835387397.png)
  
 全屏播放视频首先需要Web页面做沉浸式展示，才能保证在进入全屏显示后，视频能够在非安全区展示。具体实现可以参考[开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-develop-apply-immersive-effects)。
  
@@ -53,7 +53,7 @@
 
  
 图3 Web页面适配全屏播放效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/3sdn-PTLRUyBuFKmseDhCQ/zh-cn_image_0000002681626841.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/JqF4uHnUTRioQu5C3UidzQ/zh-cn_image_0000002835387393.gif)
  
  
 []()[]()
@@ -185,7 +185,7 @@ onBackPress(): boolean | void {
 长按复制视频链接经常被应用于社交分享的场景，用户在应用内看到感兴趣的视频内容希望分享给周边的人，通过长按希望分享的视频选中“复制视频链接地址”选项，可以帮助用户快捷准确地获取到视频的链接地址。
  
 图4 长按复制视频链接地址效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/zSwcWf2YTG-Hppg3xcOADw/zh-cn_image_0000002651427152.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/deyqHvr8TdOFBng0Oh6nTA/zh-cn_image_0000002807107644.gif)
  
  
 []()[]()
@@ -368,7 +368,7 @@ export function copyLink(uri: string) {
 #### [h2]实现原理
 
 图5 长按下载视频整体适配流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/vv7BfENUQfS0s2LndogzcA/zh-cn_image_0000002194009868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/OPmQkMUcQhGMyhWFss9HyA/zh-cn_image_0000002806947732.png)
  
 长按视频区域后，可通过在[onContextMenuShow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#oncontextmenushow9)接口中事件参数的[getSourceUrl()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-webcontextmenuparam#getsourceurl9)方法获取到视频链接地址。
  
@@ -387,7 +387,7 @@ export function copyLink(uri: string) {
 通过Web组件关联的WebviewController调用[startDownload()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#startdownload11)并传入视频链接地址触发下载。
  
 图6 长按下载视频效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/uKz9ZpKpROOt2mfJ4lFnJg/zh-cn_image_0000002681786659.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/7IOhAqE6Tvm-_zpd161KSw/zh-cn_image_0000002807107650.gif)
  
  
 []()[]()

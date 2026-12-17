@@ -6,7 +6,7 @@
     
 提供自绘制渲染节点RenderNode，支持开发者通过C API进行开发，完成自定义绘制需求。RenderNode还支持渲染节点树管理（添加、删除、查询子节点）、背景色与不透明度等视觉属性设置、变换（缩放、旋转、平移、变换矩阵）、阴影、边框、遮罩与裁剪、模糊效果等能力，适用于在Stage模型下进行自定义渲染与节点树管理的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/BjJOG3o1Sc-kzh0jBoL1zQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dGG5sIF5QHqq3JKt72iMxA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -2171,7 +2171,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/JF_9QQKURE6lqOaMST74Tg/zh-cn_image_0000002821838565.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/D4PYRaOSTLS62XXAsbAoSw/zh-cn_image_0000002834466745.jpg)
     
     
      []()[]()     
@@ -2271,7 +2271,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/6NYU4ntpTgyP6XZDOLRQ2g/zh-cn_image_0000002821758567.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/AbS8MS73SOCeiikaCCTpeQ/zh-cn_image_0000002806146990.jpg)
     
     
      []()[]()     
@@ -2283,7 +2283,7 @@ draw(context: DrawContext): void
      
 该接口的[DrawContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-graphics#drawcontext)中的Canvas是用于记录指令的临时Canvas，并非节点的真实Canvas。使用请参见[调整自定义绘制Canvas的变换矩阵](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-rendernode#调整自定义绘制canvas的变换矩阵)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/rxUZCDHDS2iBe0Xe8_GAyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/a96hn4vHTJeI3KnVzi1smQ/note_3.0-zh-cn.png)       
        
 RenderNode初始化时，会调用两次draw方法。第一次调用是在首次创建FrameNode时触发Render流程，第二次调用是在首次设置modifier时触发绘制。后续绘制流程皆由modifier触发。
       
@@ -3189,7 +3189,7 @@ set markNodeGroup(isNodeGroup: boolean)
      
 标记是否优先绘制节点及其子节点。若设置为true，则透明度等属性将在节点绘制完毕后再进行合成，适用于多个半透明节点重叠且需要正确合成透明度效果的场景。设置效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/o9BkxzaSTrGxv3hdvardbQ/zh-cn_image_0000002793038630.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/4tRt5jCcSBmBknhGIbrz-g/zh-cn_image_0000002834386753.png)
      
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
@@ -3493,7 +3493,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/gUI6BruaQ8GbpEB0CnqI_Q/zh-cn_image_0000002792878660.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-G4m7q0ISWKW_dA0a0dwZA/zh-cn_image_0000002805987062.gif)
     
     
      []()[]()     
@@ -3627,7 +3627,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/43K7RnU9RMqCu7BCEl6MkA/zh-cn_image_0000002821838567.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ZUgQoL1qTBuzfqpHXNUPBA/zh-cn_image_0000002834466747.png)
     
     
      []()[]()     
@@ -3761,7 +3761,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/NJAk0l7qTo2Dtp16xr-JGg/zh-cn_image_0000002821758569.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/RAmjh0J5R4SXlDmOUAo4sA/zh-cn_image_0000002806146992.png)
     
     
      []()[]()     
@@ -3894,4 +3894,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/1g7D7HtUQa6tItmIo8CRAw/zh-cn_image_0000002793038632.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/NNlSI3pERkmKNE-Lt1pg4Q/zh-cn_image_0000002834386755.png)

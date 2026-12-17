@@ -12,7 +12,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
 - start window icon：启动页图标。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/C86UFcvoSbCpQ1ts_e_Ggw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/dWlA-0EuRQWBd5oCJ31YPg/note_3.0-zh-cn.png) 
 
 
 - 当前Image Asset功能支持为Phone、Tablet、2in1应用生成单层、圆角图标。
@@ -26,7 +26,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
 - 在工程中选中模块或文件，右键单击New > Image Asset，进入图标配置页面。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/btN7SsfpTsCH0r_KCvJxRw/zh-cn_image_0000002808766149.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/HAqAzyZ2RJqBdhNxk3qH8w/zh-cn_image_0000002793022664.png)
  
 
 
@@ -52,7 +52,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/kGUgnTAARUGx3AUJSU38Gw/zh-cn_image_0000002808766145.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Evm6DFfpQGezOTYc89w35Q/zh-cn_image_0000002792862696.png)
  
 
 - Background Layer：分层图标资源背景层。请配置下列字段信息：
@@ -70,7 +70,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Z0gtKYcARRCugYuBew1IRg/zh-cn_image_0000002779566570.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/QzpsNVEmTjWfFvgqA_8K3g/zh-cn_image_0000002821822603.png)
  
 
 
@@ -94,7 +94,7 @@ icon.png为桌面图标，icon_start window.png为启动页图标，Size为图�
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/RVfB0yKIQnSbvgoE1KvyRQ/zh-cn_image_0000002808886229.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/T9l5DNAiSferKG_vN6BLAw/zh-cn_image_0000002821742609.png)
  
 
 
@@ -102,7 +102,7 @@ icon.png为桌面图标，icon_start window.png为启动页图标，Size为图�
 - 如需配置桌面或设置页面出现的应用图标，可将module.json5文件中icon字段修改为新生成的图标名称；如需修改启动页的icon图标，可将module.json5文件中startWindowIcon字段修改为新生成的图标名称。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/QkfhsawvQeWbYb6os3clDQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/k-0Fd5U8T2idzwxsNgUPSQ/note_3.0-zh-cn.png) 
 
 
 - 当上述字段配置了新生成的图标名称后，系统会根据当前设备状态优先从相匹配的限定词目录，即步骤3生成的不同尺寸的图标文件中寻找资源。具体请参考[资源匹配](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/resource-categories-and-access)。

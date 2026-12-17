@@ -34,9 +34,15 @@ DRM Kit提供MediaKeySystem实现DRM证书管理、DRM许可证管理功能，�
 -        
 在CMake脚本中链接动态库。
        
-```txt
-target_link_libraries(PUBLIC libnative_drm.so)
+```cmake
+target_link_libraries(sample PUBLIC libnative_drm.so)
 ```
+       
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/XVydGFvyTR2P_RvRQ2lNHw/note_3.0-zh-cn.png)         
+         
+上述“sample”字样仅为示例，此处由调用者根据实际工程目录自定义。
+        
+       
       
       
 -        

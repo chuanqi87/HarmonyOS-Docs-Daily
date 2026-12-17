@@ -13,7 +13,7 @@ HarmonyOS JSVM-API（详细参考：[JSVM-API简介](https://developer.huawei.co
 
 - [JS对象长期被JS持有导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-jsvm-oom-js-object-held-by-js-object)：JS引擎通过GC机制保证JS代码执行结束后释放JS对象所占用的内存，若想在JS代码执行过程中及时释放内存，需依靠开发者对JS对象生命周期的管理。本文通过两种场景分析JS对象内存占用过高导致引擎OOM的问题，并通过堆快照文件展示这类情况的堆内存特征。
 
- 
+  
 []()[]()
 #### JSVM-API JS引擎堆内存简介
 
@@ -21,39 +21,23 @@ JSVM-API引入开源项目V8 JavaScript engine（以下简称V8）作为底层JS
   
 
 
- | 
-区域
-   | 
-用途
+ | 区域  | 用途 
   
-  
- | 
-代码空间
-   | 
-存储编译后的字节码与机器码
-  
+ | 代码空间  | 存储编译后的字节码与机器码 
  
- | 
-堆空间
-   | 
-动态分配对象（内存管理的核心区域）
-  
+ | 堆空间  | 动态分配对象（内存管理的核心区域） 
  
- | 
-栈空间
-   | 
-存储函数调用与原始类型
-  
+ | 栈空间  | 存储函数调用与原始类型 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/bW2ja3fXT1C-iKzOu2tFyw/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/KLQOhe7GS0CeB20h0F7jOA/note_3.0-zh-cn.png) 
+ 
 堆空间存放JS源码中创建的对象，是内存泄漏问题的高发区域。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]V8堆内存管理（分代模型）
 
@@ -83,7 +67,7 @@ V8的堆内存管理基于分代假说：大多数对象的生命周期较短。
 - 子区域划分：老生代进一步细分为多个空间，如Old Pointer Space存放包含指针的对象、Old Data Space存放仅包含原始数据的对象、Large Object Space存放体积超过1MB的大对象、Code Space存放JIT编译后的代码、Map Space存放对象布局结构信息。
 
  
- 
+  
 []()[]()
 #### [h2]垃圾回收算法
 
@@ -91,7 +75,7 @@ V8会在满足特定条件时触发垃圾回收，回收已结束生命周期的
  
 V8提供调整GC的参数与配置，可结合业务对内存或性能进行激进优化。
  
- 
+  
 []()[]()
 #### OOM
 
@@ -99,7 +83,7 @@ V8提供调整GC的参数与配置，可结合业务对内存或性能进行激�
  
 这类内存问题通常使用堆导出技术导出堆内存快照，让开发者能够看到OOM时的堆内存使用情况，辅助定位OOM问题。
  
- 
+  
 []()[]()
 #### [h2]堆内存快照
 
@@ -109,8 +93,6 @@ heapsnapshot格式：业界标准的JS堆内存快照格式，可直接导入Chr
  
 rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙推出了rawheap格式。可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)解析为heapsnapshot文件。
  
-
- 
 JSVM堆内存快照导出方法：
  
 
@@ -119,8 +101,6 @@ JSVM堆内存快照导出方法：
 - 参考[导出rawheap格式内存快照](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-threshold-callback)，通过JSVM-API [OH_JSVM_TakeRawHeapSnapshot()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_takerawheapsnapshot)，导出rawheap格式内存快照。
 
 - 参考[查询虚拟机堆内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询虚拟机堆内存)，使用命令[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper) --jsvm pid [--raw]导出内存快照。其中--jsvm表示执行jsvm堆dump，pid为应用进程ID，--raw为非必选参数，表示导出rawheap格式文件，如果使用了该选项，可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)将rawheap格式文件转换为heapsnapshot格式文件。不使用该选项，默认导出heapsnapshot格式文件。
-
- 
 
  
 堆内存快照分析方法：

@@ -6,7 +6,7 @@
     
 本模块作为ArkGraphics 3D基础模块，提供SceneResourceParameters、SceneNodeParameters等通用数据类型。同时提供glTF模型加载，场景元素、资源创建等基础方法。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/8gHbMqJESoyfO8Bhy0AZwA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/cVeOSDlgQ1yC21cf45Mb-Q/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 12开始支持，后续版本的新增接口，采用上角标标记接口的起始版本。
@@ -1207,7 +1207,9 @@ PCF（Percentage Closer Filtering，百分比邻近过滤）软阴影配置类�
           
 取值范围：>= 0。
           
-- 设置为0时，将不进行PCF采样，无阴影效果。
+- 设置为0时，不进行PCF采样，无阴影效果。
+          
+- 设置为负数时为无效赋值，本次设置不生效，属性保留当前值不变。
           
 - 设置为undefined时，恢复默认值5.0进行渲染。
                  
@@ -1219,9 +1221,11 @@ PCF（Percentage Closer Filtering，百分比邻近过滤）软阴影配置类�
           
 取值范围：0 ~ 64。
           
-- 超出此范围的值会被自动限制到最近的有效边界值（例如65实际按64处理）。
+- 设置为0时，不进行PCF采样，无阴影效果。
           
-- 设置为0时，将不进行PCF采样，无阴影效果。
+- 设置为负数时为无效赋值，本次设置不生效，属性保留当前值不变（例如传入-16，属性值和渲染效果仍保持设置前的状态）。
+          
+- 设置大于64的值不会被拒绝，属性按实际传入值保存（例如传入65可设置成功），但渲染时按上限64计算，阴影效果与设置为64时一致。
           
 - 设置为undefined时，恢复默认值16进行渲染。
                  

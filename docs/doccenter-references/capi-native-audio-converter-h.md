@@ -209,7 +209,7 @@ OH_AudioConverter_Result OH_AudioConverter_Create(const OH_AudioConverter_Format
  
 创建音频格式转换器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/HoQ5H9qGSseq_HaOqaym8g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/x_-RRqlnSyylEuyhtbjzrg/note_3.0-zh-cn.png) 
  
 
 - 此函数创建的转换器实例必须通过[OH_AudioConverter_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-converter-h#oh_audioconverter_destroy)的显式方式销毁。
@@ -281,6 +281,8 @@ AUDIOCONVERTER_SUCCESS：创建音频格式转换器成功，可以正常执行�
  AUDIOCONVERTER_ERROR_INVALID_PARAM：函数输入参数无效，需要检查传入的音频格式转换器指针是否非nullptr。
  
  AUDIOCONVERTER_ERROR_UNSUPPORTED_FORMAT：音频输入/输出格式组合不支持，输入或输出格式超出允许范围，需要检查配置的音频格式。
+ 
+ AUDIOCONVERTER_ERROR_MEMORY_ALLOC_FAILED：创建音频格式转换器内存分配失败。
  
  AUDIOCONVERTER_ERROR_SYSTEM：系统错误，需要检查是否使用已销毁的音频格式转换器执行格式转换。
   

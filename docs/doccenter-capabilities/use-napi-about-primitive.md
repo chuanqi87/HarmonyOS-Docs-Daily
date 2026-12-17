@@ -37,7 +37,7 @@
  
  | napi_coerce_to_string  | 将给定的ArkTS value强转成ArkTS string。 
  
- | napi_get_boolean  | 将给定的C boolean值，获取ArkTS boolean值。 
+ | napi_get_boolean  | 根据给定的C boolean值，获取等价的ArkTS boolean值。 
  
  | napi_get_value_bool  | 根据给定的ArkTS boolean值，获取等价的C/C++布尔值。 
  

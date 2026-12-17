@@ -11,15 +11,15 @@
                
           | 项目          | 尺寸规范          | 示例        
                       
-          | 卡面logo          | 128×128px，背景要求透明，底图要求128px直径白色圆形，logo居于中心位置。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/74dTw4f5SRiVn7Q78Tb_2w/zh-cn_image_0000002821838235.png)        
+          | 卡面logo          | 128×128px，背景要求透明，底图要求128px直径白色圆形，logo居于中心位置。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-0KBDcndR7e_2pG-LR60qA/zh-cn_image_0000002806146656.png)        
         
           | 卡面背景          | 1312×820px，方形直角，请勿切圆角，图片的边框不要有白边。          | 见卡面logo的示例        
         
           | 卡面（logo+背景）          | 将卡面logo和卡面背景按照示例进行组合。1312×820px，方形直角，请勿切圆角，图片的边框不要有白边；logo居于背景左上角，与背景左边和上边间距均为96px。          | 见卡面logo的示例        
         
-          | 添加入口          | 尺寸要求256×256px，背景要求白色，方形直角，请勿切圆角，logo居于中心位置。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/s6xKI3z7RCOPzFRMigByHQ/zh-cn_image_0000002821758237.png)        
+          | 添加入口          | 尺寸要求256×256px，背景要求白色，方形直角，请勿切圆角，logo居于中心位置。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/9cA_MMjuTMCWpt2mTcFrqA/zh-cn_image_0000002834386417.png)        
         
-          | 车主App logo          | 特殊情况下（比如春节等节日、重大宣传目的等）车主App logo会附加宣传元素，请提供不附带宣传元素的原始的logo图片。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Xz2lkNOZQJmia342TVNpGg/zh-cn_image_0000002793038300.png)        
+          | 车主App logo          | 特殊情况下（比如春节等节日、重大宣传目的等）车主App logo会附加宣传元素，请提供不附带宣传元素的原始的logo图片。          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/TzGc7kjdRiCzeepPaacKZA/zh-cn_image_0000002805986728.png)        
              
      
     
@@ -41,55 +41,55 @@
 -        
 登录[AGC](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)，点击“开发与服务”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/HW2EoHrOTDq_6_rvE_BqYQ/zh-cn_image_0000002792878330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/2tqEUO_XTzaO7eACsVRUMA/zh-cn_image_0000002834466411.png)
       
       
 -        
 选择车主App所在的项目。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/zDySqLk2RmmlNG4VG0gINQ/zh-cn_image_0000002821838237.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/s-1j1O7VR7ax1A3NF7V_6A/zh-cn_image_0000002806146658.png)
       
       
 -        
 选择车主App对应的HarmonyOS应用，将会展示如下应用信息，其中Client ID和Client Secret会用于DK服务器向华为钱包服务器发起https请求时[获取AccessToken](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wallet-rest-api-public#获取accesstoken)。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/7uTXinZHQzqqpv8FodQedQ/zh-cn_image_0000002821758239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/KFiwnuYQQ2i7B3hFja431w/zh-cn_image_0000002834386419.png)
       
       
 -        
 选择“开放能力管理”，找到“华为钱包”，勾选并保存。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/JtFBYcscRpeg3LF1rhPtOg/zh-cn_image_0000002793038302.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/V58uu-FCRj6NWxN7gw1V1g/zh-cn_image_0000002805986730.png)
       
       
 -        
 在车主App应用界面左侧的功能菜单中选择“钱包服务”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Pn9JQOyAQoSt2v5QvekWuQ/zh-cn_image_0000002792878332.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/LjkisOSRSkWUiF2BUiG5HA/zh-cn_image_0000002834466413.png)
       
       
 -        
 点击“申请服务”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/BJ5ElBAHSJK3PJ3AajVTDg/zh-cn_image_0000002821838239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/QJnqnET_RZ-Eqt6WAEDWUg/zh-cn_image_0000002806146660.png)
       
       
 -        
 选择“产品接入华为钱包服务”，然后点击“点击申请”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/C0Hg4d5cQX2HAQRiYajDJg/zh-cn_image_0000002821758241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/jRvWX8P_T8206LnI-YAkdw/zh-cn_image_0000002834386421.png)
       
       
 -        
 选择接入版本，点击“老版本”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/V6TGl7U-SgyKYxn-XhDeaQ/zh-cn_image_0000002793038304.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/t1nQMQICRD-fVixHzYmv9g/zh-cn_image_0000002805986732.png)
       
       
 -        
 配置Wallet Kit服务参数。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/jQoGGl7sQmKHCmJEerzfNg/zh-cn_image_0000002792878334.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/tvmsd7ulSdOki6Aa9-N6zA/zh-cn_image_0000002834466415.png)
        
         
                    
@@ -125,7 +125,7 @@ XX车钥匙-测试环境
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/-BIqnFwWSCaFQoX6COpotQ/zh-cn_image_0000002821838241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/ZCT_lYJnQ_O1zi4cNA2JZA/zh-cn_image_0000002806146662.png)
      
       
                

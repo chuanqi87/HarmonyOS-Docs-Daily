@@ -33,7 +33,7 @@
 -        
 导入Network Boost Kit模块。
        
-```typescript
+```TypeScript
 import { netHandover } from '@kit.NetworkBoostKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -42,7 +42,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 通过订阅的方式监听连接迁移信息。
        
-```typescript
+```TypeScript
 try {
   netHandover.on('handoverChange', (info: netHandover.HandoverInfo) => {
     if (info.handoverStart) {
@@ -53,8 +53,10 @@ try {
       console.info('handover complete');
     }
   });
+  // ...
 } catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```
       
@@ -62,10 +64,13 @@ try {
 -        
 当应用业务流程结束，取消订阅连接迁移变化信息。
        
-```typescript
+```TypeScript
 try {
   netHandover.off('handoverChange');
+  // ...
 } catch (err) {
-  console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  const error: BusinessError = err as BusinessError;
+  console.error(`Failed to unregister handoverChange callback, code is ${error.code}, message is ${error.message}`);
+  // ...
 }
 ```

@@ -17,7 +17,7 @@ UI Generator用于快速生成可编译、可运行的HarmonyOS UI工程，支�
 
 
 - 在DevEco Studio菜单栏，点击File > Settings...（macOS为DevEco Studio > Preferences/Settings）> Plugins，在Installed列表中找到UI Generator插件，点击Enable启用。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/D8CqbRbGTwOMdzELIwnRcw/zh-cn_image_0000002808767119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/VFcfZPMFRhm4LU2mWWTb7Q/zh-cn_image_0000002793023884.png)
  
 
 - 单击OK并关闭设置窗口，插件启用成功。
@@ -59,11 +59,11 @@ Git Bash工具存放路径。若本地已下载安装Git Bash，插件将自动�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/1O4BpWX4SXeIFQJ6D900bg/zh-cn_image_0000002779407564.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/pExKFYqFTb-hBWyehNNEWQ/zh-cn_image_0000002821823833.png)
  
 
 - 选择将要生成的XML页面（可在搜索框进行搜索），勾选后点击向右箭头将选中的XML导入至右侧。点击Next开始生成。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/bEimknVjRxWnjz2rsU9VNw/zh-cn_image_0000002808767117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/tUEM9TEwTlm8t5tAOC9WjA/zh-cn_image_0000002793023880.png)
  
 
 - 配置输出工程待配置项，点击Finish进行生成。 
@@ -89,20 +89,20 @@ Compatible SDK
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ld8R1MTuSoikGmLisyQUOA/zh-cn_image_0000002779407566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/2tOP7SvvQ4C4kKOYlCnlmA/zh-cn_image_0000002792863924.png)
  
 
 - （可选）如果所选XML无有效根节点，需要选择根节点信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/xo07g9cfQIWewrLTzhRVHQ/zh-cn_image_0000002808887203.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/FpslKYL3S6eojOKGSCDwLw/zh-cn_image_0000002821743827.png)
  
 
 - 点击Finish，在弹窗中点击确认，打开新工程。
 生成的页面位于entry > src > main > ets > pages目录下，可以点击Previewer查看页面预览效果。不支持生成的组件、属性会以注释的形式给出，方便后续定位修改。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/WgCoK9v-SrOl2OnoxhWRjA/zh-cn_image_0000002808887205.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/QECWRpHmSOCbobdyzLSWkA/zh-cn_image_0000002821823835.png)
  
 
 - 生成的新工程内的entry > src > main > resources目录包含文本、图像、颜色资源。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/PxnCQn5KRMy2hczpvaR5Uw/zh-cn_image_0000002779567540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BkrmqXxSQD-0oCHADqJg3g/zh-cn_image_0000002793023882.png)
  
 更多操作指导，请参考视频课程：[毕方HarmonyOS UI代码生成工具](https://developer.huawei.com/consumer/cn/training/course/live/C101731322888995220)。

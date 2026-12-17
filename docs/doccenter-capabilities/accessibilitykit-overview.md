@@ -11,7 +11,7 @@ Accessibility（信息无障碍）指的是确保任何人在任何情况下都�
  
 所以，无论是开发新的应用，还是对已有应用的更新，都应该考虑到无障碍需求，让应用能够被更多的人所使用。Accessibility Kit（无障碍服务）则为应用更好的适配无障碍，开放了必要的能力，如为组件添加无障碍焦点、无障碍朗读文本等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ZnKlPYBRQGmrJsbAdy490w/zh-cn_image_0000002793036114.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/zTelsZQNQ-e7OVAyIq_zVQ/zh-cn_image_0000002806144456.png)
  
 
 - 
@@ -41,7 +41,7 @@ Accessibility（信息无障碍）指的是确保任何人在任何情况下都�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/GVQ_jDfpSfOTbGsrcvTTvg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/-5ss1Im7TwCiWWf-7AFOZA/note_3.0-zh-cn.png) 
  
 Accessibility Kit目前仅支持上述无障碍状态查询和无障碍事件发送能力，不支持通过无障碍节点查询获取界面节点及屏幕内容信息。
   

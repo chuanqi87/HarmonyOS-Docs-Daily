@@ -4,11 +4,11 @@
 # @system.cipher (加密算法)
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/gDsTGtZ5SNmOkhov_uNaKg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/UDY_0f_YS76BjNGEiLU65A/note_3.0-zh-cn.png) 
  
-本模块首批接口从API version 3开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+本模块首批接口从API版本3开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
-从API version 9开始废弃，建议使用[@ohos.security.cryptoFramework的Cipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cipher)替代。
+从API版本9开始废弃，建议使用[@ohos.security.cryptoFramework的Cipher](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cipher)替代。
   
 
   

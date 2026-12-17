@@ -22,15 +22,15 @@ A：
  
 
 - 将移植后的Curl的so库放到Native工程的entry/libs/目录下，并将移植后生成的、包含头文件的include目录放到entry/src/main/cpp目录下。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/KQmX_0AHSG-XK8XKupsJiA/zh-cn_image_0000002802039455.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/htkAUiNbSU6UU8fPP2Y0hA/zh-cn_image_0000002802039455.png)
  
 
 - 在CMakeLists.txt文件中链接Curl对应的so库。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/0cuQsMxITYyLqmm_TVIFtA/zh-cn_image_0000002772839700.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/3l43tPqlQ62QmV93jHf24w/zh-cn_image_0000002772839700.png)
  
 
 - 在Native侧.cpp文件中通过引入头文件curl.h来使用Curl的相关能力。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/SJbBX-TSRK6JyRtjNBA-Sw/zh-cn_image_0000002772679724.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/yQmmE3h_RgOw_S2N_4OCnw/zh-cn_image_0000002772679724.png)
  
 
  
@@ -78,7 +78,7 @@ struct LoadSoLibrary {
 - Native侧使用dlopen动态加载so库。需要调用liba.so中的add函数。
 
 - 将liba.so文件放到libs/arm64-v8a/路径下。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/tqH1WgbeQNenA3Peeps6GA/zh-cn_image_0000002802119551.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-Ny8Ye2xSH-GwM2CmJGpyg/zh-cn_image_0000002802119551.png)
  
 
 - 需要在ArkTS侧传递so库路径信息到Native侧。
@@ -152,11 +152,11 @@ A：解决措施：在ArkTS中引用三方库so需要具备以下三个文件：
  
 
 - 将so文件移动到libs文件夹下对应架构的目录。如果在纯ArkTS工程中，还需将编译三方库时生成的libc++\_xxx.so移动到该目录。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/35w98m8TRzWT3B3nxCoB_w/zh-cn_image_0000002802039461.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hRKswGIZQB-z1STwoyuD8g/zh-cn_image_0000002802039461.png)
  
 
 - 在src/main/cpp/types目录下创建新目录，并将Index.d.ts和oh-package.json5文件移动到该目录下。
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Vz-9BGmoT0KwoFs-SVAkkQ/zh-cn_image_0000002772839704.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/9WDIU1c-R3u8rxmaZcntmg/zh-cn_image_0000002772839704.png)
  
 
 - 在模块级的oh-package.json5文件中声明该 so 库的根目录路径。
@@ -200,7 +200,7 @@ struct Index {
  
 运行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/LqaqFmbmSuWh7632XlBW0w/zh-cn_image_0000002772679730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/-fIy01zKT26DAyGEmXm25Q/zh-cn_image_0000002772679730.png)
  
 参考链接：[在ArkTS侧引用三方so库](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/integrate-third-party-dlls#在arkts侧引用三方so库)。
  
@@ -354,3 +354,15 @@ static napi_value SubSobyDlOpenSo(napi_env env, napi_callback_info info) {
     return result;
 }
 ```
+ 
+
+ 
+
+ 
+Q：so库先被Native侧dlopen加载后，ArkTS侧import该so返回undefined如何解决？
+ 
+A：该问题是由于违反了NAPI模块注册规则，即注册的模块事先被dlopen。对于被dlopen的so，无法给moduleManager传递足够的信息拼接查找key，导致下一次import同模块时查找不到。ArkTS侧import该so返回undefined，模块无法使用。
+ 
+解决措施：模块需对外导出固定名称为napi_onLoad的函数，在该函数内调用注册函数。napi_onLoad函数只会在ArkTS代码的import语句中被主动调用，从而避免dlopen时提前触发模块的注册。
+ 
+参考链接：[dlopen与模块注册](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-guidelines)。

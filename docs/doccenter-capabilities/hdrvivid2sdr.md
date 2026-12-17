@@ -6,7 +6,7 @@
 
 在视频分享或者编辑场景时，开发者有时需要将HDR Vivid视频转换为SDR视频，可以调用AVCodec能力实现该功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/HWHc0-WCTECBaDhmm00g-A/zh-cn_image_0000002792877586.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/hp19zwtaSjGkrQarZ-UOQw/zh-cn_image_0000002805985976.png)
   
 []()[]()
 #### 限制约束
@@ -47,7 +47,7 @@ target_link_libraries(sample PUBLIC libnative_media_vdec.so)
 target_link_libraries(sample PUBLIC libnative_media_core.so)
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/71-dQCAMTwOlRxPcp3xx4Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/wsKLxnM7QoO0AizO8Qj2cg/note_3.0-zh-cn.png) 
  
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
   
@@ -78,7 +78,7 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
   
 如果判断为HDR Vivid视频，则继续执行以下步骤。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/3vaYR-tZSweeFQfl2dGORw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pzZzKaiHR0ak1W4jAOylmA/note_3.0-zh-cn.png) 
   
 如果输入源非HDR Vivid视频，会通过回调函数[OH_AVCodecOnError()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-base-h#oh_avcodeconerror)报告错误码[AV_ERR_VIDEO_UNSUPPORTED_COLOR_SPACE_CONVERSION](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-averrors-h#oh_averrcode)。
   
@@ -112,7 +112,7 @@ const char *name = OH_AVCapability_GetName(capability);
 OH_AVCodec *videoDec = OH_VideoDecoder_CreateByName(name);
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ZFG8Ij-JT6CMWwjpbLR7oA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/N4BHbRVsTEGU6Mn-ttaN-A/note_3.0-zh-cn.png) 
   
 由于目前仅硬件解码器支持该能力，因此必须根据解码器name进行创建。
   
@@ -160,7 +160,7 @@ if (ret != AV_ERR_OK) {
 OH_AVFormat_Destroy(format);
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/zsJ_mMD0RRG_nUZABYTBPg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/JxfZ45JVQVC-SU5NRmxsRQ/note_3.0-zh-cn.png) 
   
 通过配置OH_MD_KEY_VIDEO_DECODER_OUTPUT_COLOR_SPACE，支持在解码后输出SDR图像，目前输入仅支持为HDR Vivid的码流，输出仅支持配置为OH_COLORSPACE_BT709_LIMIT。
   

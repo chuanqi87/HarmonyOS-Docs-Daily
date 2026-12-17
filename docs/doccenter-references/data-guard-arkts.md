@@ -10,7 +10,7 @@
 - [fileGuard (文件分级管控)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/dataguard-fileguard)
  
  
-- [recoveryKey（企业恢复密钥）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/dataguard-recoverykey)
+- [recoveryKey (企业恢复密钥)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/dataguard-recoverykey)
  
  
 - [encryptedUsbManager (加密U盘管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/dataguard-encryptedusbmanager)

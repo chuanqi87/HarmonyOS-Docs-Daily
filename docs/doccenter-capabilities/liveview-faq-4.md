@@ -9,7 +9,7 @@
      
 当indicatorType=INDICATOR_TYPE_OVERLAY时，图标区域为64*56vp，图片较宽时会按比例进行缩放。应用需要自己修改图片大小和样式来达到想要的效果。
      
-理想效果图 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/VNow-Rn2RIGGy1tGNxhWdw/zh-cn_image_0000002793038074.png)
+理想效果图 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/fjIc2eUzS7y657v0dKVE8g/zh-cn_image_0000002805986502.png)
     
     
      []()[]()     

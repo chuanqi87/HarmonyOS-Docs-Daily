@@ -8,7 +8,7 @@ WebDownloadManager是ArkWeb框架下Web组件下载任务的静态管理类，�
  
 WebDownloadManager与[WebDownloadDelegate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webdownloaddelegate)、[WebDownloadItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webdownloaditem)配合使用：WebDownloadManager负责下载任务的生命周期管理和委托设置，WebDownloadDelegate负责向应用层报告下载进度和状态变更事件，WebDownloadItem代表单个下载任务实体，支持暂停、恢复、取消等操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/1SkWYP-yQwGQc9HWbPCuhw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/tRoZ-7Y7QDW8qwHnZf8H-w/note_3.0-zh-cn.png) 
  
 
 - 
@@ -41,10 +41,10 @@ static setDownloadDelegate(delegate: WebDownloadDelegate): void
  
 设置接收从WebDownloadManager触发的下载进度的委托。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/C9keTxodTw-I7jhOYqm90g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/0XoI77HjQSm4OiKOAf-B_Q/note_3.0-zh-cn.png) 
  
 
-- 在调用本接口前，若尚未创建Web组件且未执行[initializeWebEngine](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#initializewebengine)方法，必须先调用该方法完成Web内核初始化，否则接口调用无效。
+- 在调用本接口前，若Web内核尚未初始化（即未创建Web组件且未调用[initializeWebEngine](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#initializewebengine)），必须先调用[initializeWebEngine](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#initializewebengine)完成初始化，否则接口调用无效。
 
   
 
@@ -158,12 +158,16 @@ static resumeDownload(webDownloadItem: WebDownloadItem): void
  
 恢复一个失败的下载任务，需通过[WebDownloadItem.deserialize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webdownloaditem#deserialize11)方法获取反序列化后的对象，仅适用于之前失败的下载任务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/am5E7p1bQtis8aWI04oZTg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/68rca9y6Siu1jqWaodgMog/note_3.0-zh-cn.png) 
  
 
-- 在调用本接口前，若尚未创建Web组件且未执行initializeWebEngine方法完成Web内核初始化，必须先调用initializeWebEngine方法进行初始化，否则接口调用无效。
+- 
+在调用本接口前，若Web内核尚未初始化（即未创建Web组件且未调用[initializeWebEngine](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#initializewebengine)），必须先调用[initializeWebEngine](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#initializewebengine)完成初始化，否则接口调用无效。
+  
 
-- 必须先调用[setDownloadDelegate](#setdownloaddelegate11)设置下载委托，否则会抛出错误码17100018。
+- 
+必须先调用[setDownloadDelegate](#setdownloaddelegate11)设置下载委托，否则会抛出错误码17100018。
+  
 
   
 

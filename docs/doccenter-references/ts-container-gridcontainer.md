@@ -6,7 +6,7 @@
 
 纵向排布栅格布局容器，仅在栅格布局场景中使用。栅格布局通过将容器宽度划分为指定列数，实现响应式布局，子组件可占用不同的列数和偏移量。适用于响应式页面布局、多栏目内容展示、仪表盘布局等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/1qJLM_n6S8qKYlNpP1CANg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/w-u0A0k0ST6JvD2g6cQWbA/note_3.0-zh-cn.png) 
  
  从API version 9开始，该组件不再维护，推荐使用新组件[GridCol](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridcol)、[GridRow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow)。
   
@@ -31,7 +31,7 @@ GridContainer(value?: GridContainerOptions)
  
 创建纵向排布栅格布局容器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/-s6FSvReTdGHTo_GLi7XLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/TWNJ_5VVSne1TnC9hrBblg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。建议使用[GridCol](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridcol#接口)或[GridRow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow#接口)替代。
   
@@ -55,7 +55,7 @@ GridContainer(value?: GridContainerOptions)
 
 栅格布局容器配置参数对象，用于设置GridContainer组件的列数、设备宽度类型、列间距和两侧间距。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/yFqV3W1QQauWLaZP1ogefw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/B2kshoafSNeGWosxOZV_ug/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。建议使用[GridColOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridcol#gridcoloptions对象说明)或[GridRowOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow#gridrowoptions对象说明)替代。
   
@@ -91,7 +91,7 @@ GridContainer(value?: GridContainerOptions)
 
 设备宽度类型枚举，用于在栅格布局中区分不同宽度的设备类型，实现响应式布局。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/SPYsz7BRRQmNrwAmqrSaaw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/tYZY5iDZRyajHc4jzoQNSg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。建议使用[GridColColumnOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridcol#gridcolcolumnoption)或[GridRowColumnOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow#gridrowcolumnoption)替代。
   
@@ -205,4 +205,4 @@ struct GridContainerExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LpXTdIfcSgmLp78AZ_cSsQ/zh-cn_image_0000002821759369.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/BxLaoGjiQeuUW0fQnhl0kw/zh-cn_image_0000002806147780.gif)

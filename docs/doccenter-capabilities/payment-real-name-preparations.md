@@ -11,13 +11,13 @@
      
 开发者可登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，在“开发者管理 > ID、证书和Profile > APP ID > 开放能力管理 ”页签下找到“鸿蒙支付服务”中开启身份验证服务相关权限开关。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/KXSEOyirTdepHl0jhR0wOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ZDbs6VHRTRysheurfWGpoA/note_3.0-zh-cn.png)       
        
 开启身份验证服务相关权限开关时，开发者需签署一份“开发者协议”，开发者同意协议并提交申请资料后需要等待审核（审核周期一般在1-3个工作日）通过后才能使用相关服务。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cHIvOz4wRB249P3RVUscrw/zh-cn_image_0000002821838115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/1FxR8rB-QTyW2qaqyh8WYA/zh-cn_image_0000002806146536.png)
     
     
      []()[]()     
@@ -25,11 +25,11 @@
      
 开发者可登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，在“鸿蒙支付服务 > 身份验证服务”菜单中的“公钥管理”页签下完成开发者证书的上传以及华为公钥证书下载。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/fklDvEdVRO6A9ajJVRj6NQ/zh-cn_image_0000002821758117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/C99jpCACSPSZ5E_dt8GYsg/zh-cn_image_0000002834386295.png)
      
 证书使用如图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/DA9DM6-fTcuLQZxJ0yDJ0A/zh-cn_image_0000002793038180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Tp1ja3zASWuXCFHayHLbzQ/zh-cn_image_0000002805986608.png)
      
 证书说明如下：
      
@@ -67,7 +67,7 @@
      []()[]()     
 #### [h2]SM2公私钥对生成示例代码参考
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Gc2mehYqQtmfhp8OYhMG2A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rt0ICpiySsWuh8hx3UueIw/caution_3.0-zh-cn.png)       
        
         
 - 只支持ASN.1格式的SM2公私钥对（以下示例代码为服务端生成示例）。如需在应用端生成ASN.1格式SM2公私钥对（公钥91字节，私钥51字节）可参考：

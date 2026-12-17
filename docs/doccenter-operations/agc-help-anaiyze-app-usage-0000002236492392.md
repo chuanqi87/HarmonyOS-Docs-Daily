@@ -15,12 +15,12 @@
 []()[]()
 #### [h2]报表概览
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/XdsXV-CVSWGOxfAm74NNcQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/wcDQ3S4vS0yndAbVktc2bw/note_3.0-zh-cn.png) 
 
 
 - 下载安装数据包括应用市场、游戏中心等华为应用客户端下载的数据。
 
-- 下载安装报表仅支持查看2024年8月30号以后的数据。
+- 下载安装报表仅支持查看2024年8月30日以后的数据。
 
  
 
@@ -31,15 +31,15 @@
 - 选择目标应用后，左侧导航栏选择“分析 > 分发分析 > 下载安装”。
 []()[]()“下载安装”报表默认展示当前应用的“有效曝光次数”、“详情页转化率”、“新下载成功次数”、“更新下载成功次数”、“卸载次数 ”等重点指标概览数据和环比值、图表及详细报表数据，并提供表格下载功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/1tfxrt_pTiupVd4aOEsVbg/zh-cn_image_0000002748609143.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/aVmc9xP5Txy5w8mhqRmDVA/zh-cn_image_0000002818956325.png)
  
 
-- 点击“展示依据”，选择“应用版本”、“机型”、“国家/地区”、“省份”、“城市”，下方列表将展示对应维度的详细报表数据。
+- 点击“展示依据”，选择选择“应用版本”、“机型”、“国家/地区”、“省份”、“城市”，下方列表将展示对应维度的详细报表数据。
 
 - 在“添加过滤器”中，选择一个或多个过滤条件后，点击“确定”即可刷新视图。
 
 - 点击“国家/地区”，可选择不同国家或地区查看对应的数据。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/vfE6jU7zSn-DwjpAXPMYPw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_GwFYl_jQpWShCDubh5wiA/note_3.0-zh-cn.png) 
 
 当您在“选择国家及地区”中勾选“中国”时，支持选择不同省市查看对应的数据。
  
@@ -165,7 +165,7 @@ ICON点击次数/有效曝光。
 []()[]()
 #### [h2]报表概览
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/YM23h818SBKa0fkIe_FyXQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/oRLEF8q_TlaDpvjhuyopMQ/note_3.0-zh-cn.png) 
 
 “游戏新增与留存”报表只支持游戏类的HarmonyOS应用。
  
@@ -177,7 +177,7 @@ ICON点击次数/有效曝光。
 - 选择目标应用后，左侧导航栏选择“分析 > 分发分析 > 游戏新增与留存”。
 []()[]()“游戏新增与留存”报表支持按账号或设备维度展示统计数据，下文以选择“账号维度统计数据”为例进行说明。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/lQl86XDoRgep-meatmgEGQ/zh-cn_image_0000002748529069.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/-wdiViYJSWOkqdRk_JXUGQ/zh-cn_image_0000002818836417.png)
  
 
 - 选择“账号维度统计数据”，报表展示“活跃账号数”、“新注册账号数”等指标概览、图表及详细数据。
@@ -289,7 +289,7 @@ ICON点击次数/有效曝光。
 
 “核心数据”模块支持按账号或设备维度展示统计数据，下图以“账号维度统计”且“按天”查询为例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/uaPiuVY7QZOTtnfsT8e4dA/zh-cn_image_0000002748609137.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/uEQDh_pHRMqFwcoelV7SjQ/zh-cn_image_0000002818836407.png)
  
 
 - 选择“账号维度统计”，报表展示“新增用户数”、“活跃用户数”等指标概览、图表及详细数据。 
@@ -455,7 +455,7 @@ ICON点击次数/有效曝光。
  
 
 - 点击“展示依据”，选择“应用版本”、“机型”、“国家/地区”、“省份”、“城市”或“API版本”，下方列表将展示对应维度的详细报表数据。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Z-CXyJYXQTqo5ZH1CbgOcA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/GHuXdV15SIiiLLVnToGthg/note_3.0-zh-cn.png) 
 
 
 - 选择“账号维度统计”时，不支持按照“机型”或“API版本”展示数据。
@@ -469,7 +469,7 @@ ICON点击次数/有效曝光。
 - 在“添加过滤器”中，选择一个或多个过滤条件后，点击“确定”即可刷新视图。
 
 - 点击“国家/地区”，可选择不同国家或地区查看对应的数据。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/BNn558FOQ32K1q6Thdk4wQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/KqXewjRgReGbY_KRO3t4kw/note_3.0-zh-cn.png) 
 
 当您在“选择国家及地区”中勾选“中国”时，支持选择不同省市查看对应的数据。
  
@@ -483,7 +483,7 @@ ICON点击次数/有效曝光。
 - 点击“API版本”，可选择不同的API版本查看对应的数据，目前仅支持在2026年6月1日之后的日期范围内进行筛选。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9v8PS9JRTJ2qWHcW55P0zg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/GtPKWCkRQ2WADra6MjIOdQ/note_3.0-zh-cn.png) 
 
 选择“账号维度统计”时，不支持按照“机型”或“API版本”添加过滤器。
  
@@ -505,7 +505,7 @@ ICON点击次数/有效曝光。
 
 “新增留存”模块支持按账号或设备维度展示统计数据，下图以“设备维度统计”为例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/6IbjEMzrR8eFfl-9M3KBrw/zh-cn_image_0000002719089164.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/DmRxcNbZQq24L-85q35fRw/zh-cn_image_0000002796734650.png)
  
 
 - 选择“设备维度统计”，报表上方展示新增设备留存率的数据统计图；报表下方按日维度展示当天新增设备以及第1、2、3、4、5、6、7、14、30天新增留存明细，包括新增设备留存数和新增设备留存率。
@@ -515,7 +515,7 @@ ICON点击次数/有效曝光。
 - 在“添加过滤器”中，选择一个或多个过滤条件后，点击“确定”即可刷新视图。
 
 - 点击“国家/地区”，可选择不同国家或地区查看对应的数据。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/cv68GgY2QF2E3anylhMHAA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/1mm1gopXT_asDo1ywG2I5Q/note_3.0-zh-cn.png) 
 
 当您在“选择国家及地区”中勾选“中国”时，支持选择不同省市查看对应的数据。
  
@@ -527,7 +527,7 @@ ICON点击次数/有效曝光。
 - 点击“API版本”，可选择不同的API版本查看对应的数据，目前仅支持在2026年6月1日之后的日期范围内进行筛选。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/yXoJMxn8SwmOP07ghV_mVg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/mVpf3PxxTeaf-HPaC5BH2Q/note_3.0-zh-cn.png) 
 
 选择“账号维度统计”时，不支持按照“API版本”添加过滤器。
  
@@ -545,7 +545,7 @@ ICON点击次数/有效曝光。
 
 “活跃留存”模块支持按账号或设备维度展示统计数据，下图以“设备维度统计”为例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/LXt1XavWSdqcRA0dqqz9cA/zh-cn_image_0000002719089158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ZPrTf8tXS7OH60dmc1KDHA/zh-cn_image_0000002796734840.png)
  
 
 - 选择“设备维度统计”，报表上方展示活跃设备留存率的数据统计图；报表下方按日维度展示当天活跃设备以及第1、2、3、4、5、6、7、14、30天活跃留存明细，包括活跃设备留存数和活跃设备留存率。
@@ -555,7 +555,7 @@ ICON点击次数/有效曝光。
 - 在“添加过滤器”中，选择一个或多个过滤条件后，点击“确定”即可刷新视图。
 
 - 点击“国家/地区”，可选择不同国家或地区查看对应的数据。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/lbrAvxOMRm-FC-PoqHQxow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/E01_8d0GQUKNshjZLGhGYg/note_3.0-zh-cn.png) 
 
 当您在“选择国家及地区”中勾选“中国”时，支持选择不同省市查看对应的数据。
  
@@ -567,7 +567,7 @@ ICON点击次数/有效曝光。
 - 点击“API版本”，可选择不同的API版本查看对应的数据，目前仅支持在2026年6月1日之后的日期范围内进行筛选。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/pGhG_hI1Q6m_wGL_iB-d6Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/WrVaDcuEQxeEMC17F1IxeQ/note_3.0-zh-cn.png) 
 
 选择“账号维度统计”时，不支持按照“API版本”添加过滤器。
  
@@ -597,17 +597,17 @@ ICON点击次数/有效曝光。
 
 “启动”模块展示“启动次数明细”和“启动时段分布明细”的指标数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/jHEL95KrQei4GjHXOWNgiA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/Jpap2NnDSOinGx-dLJ6ztQ/note_3.0-zh-cn.png) 
 
 用户打开应用一次就会上报一次，不涉及打开应用的时长。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/--2Ag19qQzizyRliNpWgyw/zh-cn_image_0000002719089156.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/i-QM4bG7TCCn84CWT26zGA/zh-cn_image_0000002748609149.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Vv7nK8S9RTKCQjqGHe4lLw/zh-cn_image_0000002818836425.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/MnR-ABhZTeC3j1UdqW1YMg/zh-cn_image_0000002818956335.png)
  
 
 - “启动次数明细”表示启动应用的次数所对应的启动人数明细，包括启动应用1/2/3/4/5/6/7/8-12/12+次的用户数和百分比数据、启动应用的总次数、人均启动应用的次数。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/QV6L2txJS8OxsukpN1TdNg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/6CdsqymkSseMFEdtE3M21Q/note_3.0-zh-cn.png) 
 
 “1次”列的百分比数据表示：启动应用1次的用户数占启动应用1/2/3/4/5/6/7/8-12/12+次的总用户数的比率。
  
@@ -615,7 +615,7 @@ ICON点击次数/有效曝光。
  
 
 - “启动时段分布明细”表示时间段内启动次数的分布情况明细，包括每个时间段启动应用的次数和百分比数据。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/RxNdbCiETc668C09PTZNNA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/lTR2VbWbSJSbxaSSXKqwrQ/note_3.0-zh-cn.png) 
 
 “[00:00 02:00]”列的百分比数据表示：在[00:00 02:00]时段启动应用的次数占全天24小时启动应用总次数的比率。
  
@@ -649,11 +649,11 @@ ICON点击次数/有效曝光。
 
 “访问时长”模块展示“访问时长明细”的指标数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/IxHLAjeGSnCiZGaNy2fuZw/zh-cn_image_0000002718929248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/pnLmyddCTn2qYcep4e8bGQ/zh-cn_image_0000002818956327.png)
  
 
 - “访问时长明细”包括应用访问时长在0-3s/4-10s/11-30s/31-60s/1-3min/3-10min/10-30min/30+min内的设备数和百分比数据、访问总时长、人均访问时长。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/8-4e4-5HSf2hKHzRdwS9ug/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/TULke4D7TViwJuMy-hdZig/note_3.0-zh-cn.png) 
 
 “0-3s”列的百分比数据表示：应用访问时长在0-3s内的设备数占当天访问应用的总设备数的比率。
  

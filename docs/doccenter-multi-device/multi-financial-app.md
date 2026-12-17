@@ -11,7 +11,7 @@
  
 当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/SoqQMnSkSPyPXep6EP6vKQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/3raNv1aVSU2Ln_WIv5aa9A/note_3.0-zh-cn.png) 
 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -35,7 +35,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/y_ezGidCRaSx-d4DTLA64w/zh-cn_image_0000002619248557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/BjQ2jc1GTuqV4hS2DojWqQ/zh-cn_image_0000002806948382.png)
  
  
 []()[]()
@@ -167,11 +167,11 @@ lg、xl
  | 
 首页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/5OLXd0RWR22tkPM8dCR2TQ/zh-cn_image_0000002610026097.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/fmKFrqSwQ6W1tnzl9Q2Ztg/zh-cn_image_0000002835388041.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Q4AZ3PLkTAGqo-zN1X4VqA/zh-cn_image_0000002579426302.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/jj2-c_x-Swe-Jw676kRfVQ/zh-cn_image_0000002807108272.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/zNGT0jxpRxe4KN3QLwJExA/zh-cn_image_0000002609946193.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/yvsZ1M-kQwiM41gPX6-dOA/zh-cn_image_0000002806948370.png)
   
   
  
@@ -261,11 +261,11 @@ lg、xl
  | 
 账户总览页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/V5yX4r-HS66_53OgEEsJ8g/zh-cn_image_0000002579586208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/XzRIfhIeR1-aqox0DJpBpw/zh-cn_image_0000002806948384.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ltNjfqvUQL2I-itnjBCiYA/zh-cn_image_0000002610026099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/iytBrAfMTB-hfLIJLKVM6g/zh-cn_image_0000002806948386.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/y603SwEYRa6kYl0EGb4r2w/zh-cn_image_0000002579426304.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/45LLtWYvQeu3luH2cMoPvQ/zh-cn_image_0000002807108284.png)
   
   
  
@@ -373,11 +373,11 @@ lg、xl
  | 
 理财详情页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Fl5KZkTDQOG6RmmjM34ZHw/zh-cn_image_0000002609946195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/aBwfq0nyRgKGCr0ENSgPgQ/zh-cn_image_0000002807108286.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/RXfMcX1gSROZ_XoQBT8tdQ/zh-cn_image_0000002579586210.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4j0U6WL-RqWbo4eUnHo-Rw/zh-cn_image_0000002835547997.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/uZoMLZ_MR3ybLlI74_yVjQ/zh-cn_image_0000002610026101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/MbW0uNOKRsKFvAVHfs3K1g/zh-cn_image_0000002835388023.png)
   
   
  
@@ -471,11 +471,11 @@ lg、xl
  | 
 购买页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/jqCpLYoyRlCBVBarD4UdeQ/zh-cn_image_0000002579426306.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/uwbLEDuDRmWHPkWXtnYuzA/zh-cn_image_0000002835388039.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/7llJ2gQ2RdCySVphYXRvnA/zh-cn_image_0000002609946197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/DBfRtujDTXOvWwK5UgO1lg/zh-cn_image_0000002806948380.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/P0EKrIdCRnycdEo_s0s37Q/zh-cn_image_0000002579586212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/U1xdNF2_TAmA3LkWbvEmEA/zh-cn_image_0000002835388027.png)
   
   
  
@@ -560,7 +560,7 @@ lg、xl
 
 银行理财应用首页主要承担业务入口、消息公告、卡片内容和财富推荐的聚合展示。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/NDr6Ic9HRdC63Dd5bxgdyg/zh-cn_image_0000002610026103.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/A76UaGCNT5qb85c8Lakebw/zh-cn_image_0000002835388035.png)
  
 界面开发
  
@@ -632,7 +632,7 @@ lg、xl
 
 账户总览页用于展示用户总资产、昨日收益概览，及活期、投资、负债等资产模块的分区信息。根据功能设计，应用账户总览页相关内容划分为6个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/NL9DRN4OQqak1N5Ai9yliA/zh-cn_image_0000002579426308.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Mjs1KALlToenyf5Su4Bq8A/zh-cn_image_0000002835388043.png)
  
 界面开发
  
@@ -696,7 +696,7 @@ lg、xl
 
 理财详情页用于展示单个理财产品的关键信息、交易时间线及产品亮点，并提供“关注/买入”的底部操作入口。根据功能设计，将理财详情页相关内容划分为5个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/TQ_b8IERTTucuHoqB7omFw/zh-cn_image_0000002609946203.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/4NrJYhhURSiMdAjpj2DKfg/zh-cn_image_0000002835388033.png)
  
 界面开发
  
@@ -756,7 +756,7 @@ lg、xl
 
 购买页用于完成理财产品的申购确认，用户在此确认金额、选择付款方式并核对产品信息。根据功能设计，将购买页相关内容划分为6个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/kXKA0z6TRYS9hrPrKrPMhg/zh-cn_image_0000002579586218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/4lPmp1FnScq5xKefWkumWw/zh-cn_image_0000002835388045.png)
  
 界面开发
  

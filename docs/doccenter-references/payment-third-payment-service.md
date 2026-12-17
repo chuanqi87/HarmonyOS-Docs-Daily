@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-third-payment-service)
 
 []()[]()  
-# thirdPaymentService(三方支付服务)
+# thirdPaymentService (三方支付服务)
  
 
 本模块提供直接通过依赖包拉起第三方支付方式收银台能力。

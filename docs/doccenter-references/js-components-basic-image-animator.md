@@ -4,7 +4,7 @@
 # image-animator
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/E5bwQf6wRDejsy9fLmPZHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ug8OP1NJSiGsG2MXt_EBjg/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -260,4 +260,4 @@ export default {
 };
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/9ckuOaAkSiSSBK4tQFxnEQ/zh-cn_image_0000002821759399.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/2QnSOFDTT3S_Nrp5VYPkmQ/zh-cn_image_0000002806147806.gif)

@@ -91,7 +91,7 @@ test(a2);
 
 下图为应用编译的简要流程图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/7URL2xZsSqeHZ4mBno8iRg/zh-cn_image_0000002821756091.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ig4Yr3w2TSSIoZxvX6-HXg/zh-cn_image_0000002834464251.png)
  
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[ArkGuard混淆开启指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-guide)，从而在编译打包的过程中自动对源码进行混淆处理。
  

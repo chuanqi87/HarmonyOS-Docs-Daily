@@ -11,11 +11,11 @@ LLM Engine是其在大语言模型场景下的具体应用，提供的LLM计算�
      []()[]()     
 #### CANN LM Engine 组件
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/lYL0gHSfSmOLLjIIuq9Bgw/zh-cn_image_0000002821838329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/TKgLnBSmR_67jeykZ8mKlQ/zh-cn_image_0000002834466503.png)
      
       
 -        
-CANN LM Engine：CANN LM Engine为大模型业务提供基于[计算加速服务和标准化API接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cannkit-llm-engine)的端到端计算链路加速封装。
+CANN LM Engine：CANN LM Engine为大模型业务提供基于计算加速服务和[标准化API接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/cannkit-llm-engine)的端到端计算链路加速封装。
       
       
 -        
@@ -47,7 +47,7 @@ CANN LLM Engine基于CANN硬件加速能力，提供高性能，低功耗的运�
      
 开发者可通过本指南按照如下pipeline的顺序完成LLM模型在CANN硬件环境上的集成：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/rTnZ7C7gRJCK8JJyoiTfZQ/zh-cn_image_0000002821758331.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/5SKlfpvIQmmKlHQQx4eGMA/zh-cn_image_0000002806146750.png)
      
       
 -        
@@ -63,4 +63,4 @@ LLM模型量化，输入是用户原始模型，输出是量化后权重和量�
       
       
 -        
-基于CANN LLMEngine集成LLM模型。
+基于CANN LLM Engine集成LLM模型。

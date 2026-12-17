@@ -7,9 +7,9 @@
 []()[]()
 #### 获取Client ID和APP ID
 
-在 AppGallery Connect（简称AGC）的[开发与服务](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/myProject)中，选择对应的项目和对应的应用，在“常规 > 应用”下，找到应用的Client ID和APP ID。
+在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，在“基础信息 > 基本信息”下，找到Client ID和APP ID。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/pxhlvGRbSau15BuciI6gHA/zh-cn_image_0000002793037818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/USP2xnRNQlqjZzu3K5-ucg/zh-cn_image_0000002805986244.png)
  
   
 []()[]()
@@ -23,7 +23,7 @@
 
 在工程中entry模块的module.json5文件中，新增metadata，配置name为client_id，value为上一步获取的Client ID的值，如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/v_ccyeS3Tl-LNbjVSJlRXQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/QlYVv_6zSJKtrzO0cGmUEA/note_3.0-zh-cn.png) 
  
 1.若工程中存在多个模块，需要在"type"为"entry"模块中的module.json5文件配置应用的Client ID。
   

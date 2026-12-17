@@ -6,7 +6,7 @@
 
 该模块主要提供电池状态和充放电状态的查询接口。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/vbcWuIdEQrW8P3yHIYWbjw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/d4w-VzrpQnq0ekaxRTSg2w/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -38,14 +38,14 @@ import {batteryInfo} from '@kit.BasicServicesKit';
   
  
  | chargingStatus  | [BatteryChargeState](#batterychargestate)  | 是  | 
-表示当前设备电池的充电状态。
+表示当前设备电池的充电状态。返回枚举值以外的值表示获取当前设备电池的充电状态失败。
  
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
   
  
- | healthStatus  | [BatteryHealthState](#batteryhealthstate)  | 是  | 表示当前设备电池的健康状态。 
+ | healthStatus  | [BatteryHealthState](#batteryhealthstate)  | 是  | 表示当前设备电池的健康状态。返回枚举值以外的值表示获取当前设备电池的健康状态失败。 
  
- | pluggedType  | [BatteryPluggedType](#batterypluggedtype)  | 是  | 表示当前设备连接的充电器类型。 
+ | pluggedType  | [BatteryPluggedType](#batterypluggedtype)  | 是  | 表示当前设备连接的充电器类型。返回枚举值以外的值表示获取当前设备连接的充电器类型失败。 
  
  | voltage  | number  | 是  | 表示当前设备电池的电压，单位微伏。 
  
@@ -53,7 +53,7 @@ import {batteryInfo} from '@kit.BasicServicesKit';
  
  | batteryTemperature  | number  | 是  | 表示当前设备电池的温度，单位0.1摄氏度。 
  
- | isBatteryPresent7+  | boolean  | 是  | 表示当前设备是否支持电池或者电池是否在位。true表示支持电池或电池在位，false表示不支持电池或电池不在位，默认为true。 
+ | isBatteryPresent7+  | boolean  | 是  | 表示当前设备是否支持电池或者电池是否在位。true表示支持电池或电池在位，false表示不支持电池或电池不在位。 
  
  | batteryCapacityLevel9+  | [BatteryCapacityLevel](#batterycapacitylevel9)  | 是  | 表示当前设备电池电量的等级。 
  

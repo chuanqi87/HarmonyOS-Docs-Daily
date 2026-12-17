@@ -424,7 +424,7 @@ class C extends A {}
 
 let arr: Array<A> = [];
 
-let originMenusMap:Map<string, C> = new Map(arr.map(item => [item.str, (item instanceof C) ? item: null]));
+let originMenusMap: Map<string, C> = new Map(arr.map(item => [item.str, (item instanceof C) ? item: null]));
 ```
  
 建议改法
@@ -801,7 +801,7 @@ export default Test;
 // app.ets
 import test from './test';
 
-let option = { id: '', type: 0 };
+let option: test.I = { id: '', type: 0 };
 test.foo('', option);
 ```
  
@@ -1410,7 +1410,7 @@ console.info(t.createController()!.value);
 
 ArkTS不支持globalThis。一方面无法为globalThis添加静态类型，只能通过查找方式访问其属性，导致额外性能开销。另一方面，无法为globalThis的属性标记类型，无法保证操作的安全性和高性能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/AUG3RfitSXqWXe3_wOzcHg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/EBdCin-2ROe9PiUX9Jp51w/note_3.0-zh-cn.png) 
  
 
 - 
@@ -1804,7 +1804,7 @@ class Test {
  
  ​ 方式(ii) prop?: A
  
- ​ 方式三(iii) prop: A | undefined = undefined
+ ​ 方式(iii) prop: A | undefined = undefined
  
 
 - 从性能角度看，null类型仅用于编译期的类型检查，不会影响虚拟机性能。而undefined | A被视为联合类型，运行时可能产生额外开销。

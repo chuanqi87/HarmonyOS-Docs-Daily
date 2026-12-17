@@ -6,7 +6,7 @@
     
 本模块提供申请后台任务的接口。当应用退至后台时，开发者可以通过本模块接口为应用申请短时、长时任务，避免应用进程被终止或挂起。开发指导请参考[长时任务开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task)、[短时任务开发指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/transient-task)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/WMAj8ICFQsqrMahLOhnaRQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/X0VxYa0dQ2GVSParvHV8mA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -27,7 +27,7 @@ requestSuspendDelay(reason: string, callback: Callback<void>): DelaySuspendInfo
      
 申请短时任务。适用于应用即将退至后台、需要短暂延迟挂起以便完成关键操作（如保存数据、上传进度等）等场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Xm-qP-pyRe6vbhJ6k494DA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/ilDzt-udRaClR5lkg3E6Gw/note_3.0-zh-cn.png)       
        
 短时任务的申请和使用过程中的约束与限制请参考[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/transient-task#约束与限制)。
       
@@ -2519,6 +2519,12 @@ export default class EntryAbility extends UIAbility {
           
 起始版本： 26.0.1
                  
+        
+          | SYSTEM_CANCEL_USB_ALREADY_OCCUPIED          | 17          |           
+申请USB类型长时任务，但是USB设备已经被占用。
+          
+起始版本： 26.0.1
+                 
              
      
     
@@ -2651,7 +2657,7 @@ export default class EntryAbility extends UIAbility {
                  
         
           | SYSTEM_SUSPEND_BLUETOOTH_DATA_NOT_EXIST          | 14          |           
-申请BLUETOOTH_INTERACTION类型长时任务，但是一段时间没有蓝牙数据流。
+申请BLUETOOTH_INTERACTION类型长时任务，但是一段时间没有蓝牙数据流且应用负载高。
           
 起始版本： 26.0.0
           
@@ -2700,6 +2706,14 @@ export default class EntryAbility extends UIAbility {
         
           | SYSTEM_SUSPEND_USB_NOT_USED          | 20          |           
 申请USB类型长时任务，但是未使用USB设备。
+          
+起始版本： 26.0.1
+          
+模型约束： 此接口仅可在Stage模型下使用。
+                 
+        
+          | SYSTEM_SUSPEND_USB_ALREADY_OCCUPIED          | 21          |           
+申请USB类型长时任务，但是USB设备已经被占用。
           
 起始版本： 26.0.1
           

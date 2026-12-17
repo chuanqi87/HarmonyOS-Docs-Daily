@@ -259,7 +259,7 @@ SUBSCRIBE_LIVE_VIEW暂不对外开放使用。
      
 该枚举定义了FunctionalButton的认证类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/aC7zuIAHT2CMkz-nUeb6CA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/dWL5Vkt2RpGlK2mb4dbxHA/note_3.0-zh-cn.png)       
        
 从5.0.0(12)开始新增此接口，功能不可用，从6.0.2(22)开始废弃，无替代接口。
       
@@ -287,7 +287,7 @@ SUBSCRIBE_LIVE_VIEW暂不对外开放使用。
      
 该接口定义了FunctionalButton组件的实名信息校验对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/v0vxaz7xTImcwSkiw8GDWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/bGwgOsV5TDWg8bo-iauVLg/note_3.0-zh-cn.png)       
        
 从5.0.0(12)开始支持，从6.0.2(22)开始废弃，无替代接口。
       
@@ -963,7 +963,7 @@ key为权限名称，value为权限是否开启，true表示开启权限，false
      
 在调用此接口前，应用需要先调用[requestPermissionsFromUser](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-abilityaccessctrl#requestpermissionsfromuser9)，如果用户在首次弹窗授权时已授权，调用当前接口将无法拉起弹窗。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/j5O4e9EbTw-mzJHfbtpkFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/XptCmNfmRpWg0rUL6bLMIQ/note_3.0-zh-cn.png)       
        
 仅支持UIAbility/UIExtensionAbility。
       
@@ -993,7 +993,7 @@ key为权限名称，value为权限是否开启，true表示开启权限，false
      
 该接口定义请求订阅消息的返回体。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/QbMFApnjTHSMT9gX3l_YEw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/C9IbhhIqS4ms4MR1b-_OcA/note_3.0-zh-cn.png)       
        
 仅提供给元服务使用，非元服务应用调用[onRequestSubscribeMessage](#onrequestsubscribemessage)接口返回[10008](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-scenario-fusion#section10008-调用方非元服务)错误码。
       
@@ -1023,7 +1023,7 @@ key为权限名称，value为权限是否开启，true表示开启权限，false
      
 该接口定义分享的参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/uS2xU96bSmSrWZCUYyV7bg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/QHQCLx9NQgyM8jYmJF0H0w/note_3.0-zh-cn.png)       
        
 仅提供给元服务使用，非元服务应用调用[onShare](#onshare)接口返回[10008](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-scenario-fusion#section10008-调用方非元服务)错误码。
       
@@ -1417,7 +1417,7 @@ struct Index {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ebt97Pv7Sniht6FhvGK2yQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/DscFNZNpTRqiD4OsCiAHyw/note_3.0-zh-cn.png)       
        
 “bundleName”为包名，“abilityName”为Ability名称。
       
@@ -2594,7 +2594,7 @@ onRequestSubscribeMessage(callback: AsyncCallback<RequestSubscribeMessageResult>
      
 注册FunctionalButton组件为服务动态授权码按钮的点击事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/odAi7I8aRX2hkUOKpxT5tw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/D47Z4BYMR92a804QYIbBEA/note_3.0-zh-cn.png)       
        
 该接口在元服务中可正常使用，非元服务应用调用此接口返回[10008](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-scenario-fusion#section10008-调用方非元服务)错误码。
       
@@ -2697,7 +2697,7 @@ onShare(callback: AsyncCallback<void>): FunctionalButtonController
      
 注册FunctionalButton组件为分享按钮的点击事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Ey-ZdWMBRe6_Bm7CxdAyMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Ju0LkF4IQX2i19Az2RsJfg/note_3.0-zh-cn.png)       
        
 该接口在元服务中可正常使用，非元服务应用调用此接口返回[10008](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-scenario-fusion#section10008-调用方非元服务)错误码。
       
@@ -2809,7 +2809,7 @@ onFeedback(callback: AsyncCallback<void>): FunctionalButtonController
      
 注册FunctionalButton组件为反馈按钮的点击事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/UeUTjlR9TOy5EGB5GGGn_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/C9xvVHeeSdS7oCljKb-WKg/note_3.0-zh-cn.png)       
        
 该接口在元服务中可正常使用，非元服务应用调用此接口返回[10008](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-scenario-fusion#section10008-调用方非元服务)错误码。
       
@@ -4512,4 +4512,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/-lXILTh4R3Wm0upm9-IDuA/zh-cn_image_0000002821839859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/I_Z3aGtHS4-jg7kCPFdESw/zh-cn_image_0000002834388305.png)

@@ -6,7 +6,7 @@
     
 弹出框是一种模态窗口，用于临时展示用户需关注的信息或待处理的操作，同时保持当前上下文环境。用户必须完成交互才能退出该模式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/j779p4JqRnCj8QZwtodHBw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/_VJxi8O0Ssa60oI2TsvnCw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -519,7 +519,7 @@ CustomContentDialog({controller: CustomDialogController, contentBuilder: () => v
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/PERmqH-ySryjHlJhzikFWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/goWinpt1QhqpVKkLRoharQ/note_3.0-zh-cn.png)       
        
 当弹框高度不足时，触发全局滚动的规格为contentBuilder被压缩，压缩至小于100vp时启动全局滚动。
        
@@ -641,7 +641,7 @@ false：按钮不是默认焦点。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/USZXV92jRm-PuAM1FodbBg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/V6-usRZ4RXaqwlWUUwRC1Q/note_3.0-zh-cn.png)       
        
 buttonStyle和role优先级高于fontColor和background。当buttonStyle和role设置的是默认值时，fontColor和background生效。
        
@@ -657,7 +657,7 @@ buttonStyle和role优先级高于fontColor和background。当buttonStyle和role�
      
 继承自[CustomPopupOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-popup#custompopupoptions8类型说明)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/rqrYwkw4Tj-T9KugiWg6Lw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/BQadcWIRRuClUUpV1MaaDw/note_3.0-zh-cn.png)       
        
 radius默认值为32vp。
       
@@ -732,7 +732,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/6d1976SNTnSwkjZ7yoYaGQ/zh-cn_image_0000002792879338.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/FvzWQkzpSNK4PNghxcSZLQ/zh-cn_image_0000002805987720.png)
     
     
      []()[]()     
@@ -801,7 +801,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/PLHcHA8WQsa5p1sFhJding/zh-cn_image_0000002821839243.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/t7ijWy2rQ0uXJzuuInKViw/zh-cn_image_0000002834467409.png)
     
     
      []()[]()     
@@ -866,7 +866,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/3gIac4F-QJi4KcM0nWEOPQ/zh-cn_image_0000002821759243.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_HcNn8gYTOyWW4j60uBUQg/zh-cn_image_0000002806147654.png)
     
     
      []()[]()     
@@ -923,7 +923,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/uFry_KPHTuiLzrQyrQs84w/zh-cn_image_0000002793039310.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/UBeIU8KAS_i-3oDqpkCPvQ/zh-cn_image_0000002834387411.png)
     
     
      []()[]()     
@@ -966,7 +966,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-aZK5g1bTxKZLzJTBwn6kw/zh-cn_image_0000002792879340.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/IXEHN5rNTEmPqcF8LGxzAw/zh-cn_image_0000002805987722.gif)
     
     
      []()[]()     
@@ -1025,7 +1025,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/8FeWA30cQ_yhULGGjuLdnQ/zh-cn_image_0000002821839245.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Want-A0yQPu8qLgbeZgW5g/zh-cn_image_0000002834467411.png)
     
     
      []()[]()     
@@ -1069,7 +1069,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/piFJy3KvRlWTjKKvSzXr-A/zh-cn_image_0000002821759245.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/tKPhA7NBRsynlxp-3jxe7A/zh-cn_image_0000002806147656.png)
     
     
      []()[]()     
@@ -1130,7 +1130,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/MU99ot9JSzmsaISveLDCIQ/zh-cn_image_0000002793039312.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ZEKldkCnStCuMRnKGbWE_A/zh-cn_image_0000002834387413.png)
     
     
      []()[]()     
@@ -1193,7 +1193,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/VRWYp--rTv2jfbhq0jWGdg/zh-cn_image_0000002792879342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/SlS9q1ixRN-KyUIQdSGUEg/zh-cn_image_0000002805987724.png)
     
     
      []()[]()     
@@ -1247,4 +1247,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/WV4aYSGUT6CTgEHa4_Aqag/zh-cn_image_0000002821839247.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/e_yud8UqSQidjCrrcGWKhg/zh-cn_image_0000002834467413.png)

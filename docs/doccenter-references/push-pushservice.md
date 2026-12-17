@@ -12,7 +12,7 @@
     
 Push Token是Push Kit为应用分配的推送令牌，每台设备上每个应用的Push Token具有唯一性。开发者获取Push Token后需上报到应用服务器，用于向终端设备推送消息，Push Cloud将根据消息体中携带的Push Token，将消息下发至目标设备的目标应用。推送消息流程图如下。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/wisKcou8RiKV5YX15kUcEQ/zh-cn_image_0000002821759851.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-pQ8jDuMQNuAKrSKtNnd9w/zh-cn_image_0000002805988602.png)
     
 若应用服务器未及时更新Push Token，将影响消息的正常推送。
     
@@ -50,7 +50,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
     
 开发者调用[bindAppProfileId](#pushservicebindappprofileid)接口建立应用内账号与Push Token的绑定关系，并在推送消息时指定Push Token及目标账号（参见[profileId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#notification)参数），Push Kit会校验应用内当前登录账号与推送目标账号是否一致，仅当二者匹配时，消息才会展示。
     
-开发者也可以通过以下方式解决上述问题：Push Kit支持在应用内退出账号时调用deleteToken接口删除Push Token，避免因更新不及时导致消息无法正常推送，在应用内登录或切换账号时调用getToken接口重新申请Push Token。新Push Token需及时上报给应用服务器。
+开发者也可以通过以下方式解决上述问题：Push Kit支持在应用内退出账号时调用deleteToken接口删除Push Token，在应用内登录或切换账号时调用getToken接口重新申请Push Token。新Push Token需及时上报给应用服务器，避免因更新不及时导致消息无法正常推送。
     
      
 - 消息接收
@@ -78,7 +78,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
     
 接收消息流程图如下：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/7Q_zBQTDStGSwnZpUI43aA/zh-cn_image_0000002793039922.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/LA9foFQYTfm-6WfY2K1CcA/zh-cn_image_0000002834468293.png)
     
 模型约束： 此接口仅可在Stage模型下使用。
     
@@ -1285,7 +1285,7 @@ on(type: 'distributedMessageReceive', callee: Callee, callback: DistributedMessa
      
 注册分布式消息接收事件监听，使用callback异步回调。应用需要在UIAbility的onCreate()方法进行注册，每个应用只能注册一次。该UIAbility对应action为action.ohos.push.distribute.listener。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/9oQojLwARvmJnqTF144UBg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/J9kR1EsjTZqe8rBx__dAdg/note_3.0-zh-cn.png)       
        
 若调用接收场景化消息接口（[pushService.receiveMessage](#pushservicereceivemessage)）和注册分布式消息事件在同一个UIAbility中，则action.ohos.push.distribute.listener和action.ohos.push.listener定义在同一个actions数组中，否则分别定义在对应UIAbility中的actions中。
       
@@ -1383,7 +1383,7 @@ off(type: 'distributedMessageReceive', callback?: DistributedMessageCallback): v
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | type          | string          | 是          | 监听事件，固定为'distributedMessageReceive'即分布式消息接收事件。        
+          | type          | string          | 是          | 监听事件，固定为'distributedMessageReceive'，即分布式消息接收事件。        
         
           | callback          | [DistributedMessageCallback](#distributedmessagecallback)          | 否          |           
 回调函数，用于取消注册distributedMessageReceive监听事件。取消注册后，应用无法在该callback方法中接收分布式消息。

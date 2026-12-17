@@ -29,7 +29,7 @@ FA模型不支持单元测试。
 
 错误信息
  
-The XXX plugin was not found when initializing the YYY module
+The XXX plugin was not found when initializing the YYY module.
  
 错误描述
  
@@ -78,9 +78,9 @@ import { hvigor } from '@ohos/hvigor';
 console.log(hvigor.getParameter().getWorkspaceDir())
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/JZE4TnXvT3im1A8fvT-bIQ/zh-cn_image_0000002779406954.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Kzs_hgm3TKqny_oxV_Obwg/zh-cn_image_0000002793023112.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/xMHLBK_AT3Gfn1A8qHTfSA/zh-cn_image_0000002808766507.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/R0rfTY3lQWO_9tSmXJ2t1w/zh-cn_image_0000002793023130.png)
  
 
 - 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node_modules下，请删除这个node_modules。
@@ -88,7 +88,7 @@ console.log(hvigor.getParameter().getWorkspaceDir())
 console.log(require.resolve('@ohos/hvigor'));
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/_kIWJFnWRkKzmIi837WmEQ/zh-cn_image_0000002779566938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/TYoaQSkvSQaY4zvbqoCHzw/zh-cn_image_0000002793023122.png)
  
 
  
@@ -121,9 +121,9 @@ import { hvigor } from '@ohos/hvigor';
 console.log(hvigor.getParameter().getWorkspaceDir())
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0TPwoNL_RS213GC2lShFYA/zh-cn_image_0000002808766515.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/vjq2JBemTHirsY9Qx-leEg/zh-cn_image_0000002821823071.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/0WWv7eDkRKmhG6Gs34pPxA/zh-cn_image_0000002808886589.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/tjOn-KkkTFef4tok605bpw/zh-cn_image_0000002792863152.png)
  
 
 - 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node_modules下，请删除这个node_modules。
@@ -131,7 +131,7 @@ console.log(hvigor.getParameter().getWorkspaceDir())
 console.log(require.resolve('@ohos/hvigor'));
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/VR3EWon2Rr2j4HZIm0jlXw/zh-cn_image_0000002808886593.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/eB_mu7GnTlafAEuIvYV8mA/zh-cn_image_0000002821823067.png)
  
 
  
@@ -601,7 +601,7 @@ Failed to execute function 'XXX' of the custom plugin whose pluginId is 'YYY': Z
 处理步骤
  
 
-- 根据报错信息ZZZ检查自定义插件YYY的函数XXX中的代码。ZZZ包含'The root node is not yet available for build'或'The hvigorConfig is not yet available for build'，检查以下内容：
+- 根据报错信息ZZZ检查自定义插件YYY的函数XXX中的代码。ZZZ包含“The root node is not yet available for build”或“The hvigorConfig is not yet available for build”，检查以下内容：
 
 - 如果hvigor-config.json5的dependencies包含@ohos/hvigor或@ohos/hvigor-ohos-plugin，请将它们移除。
 
@@ -613,9 +613,9 @@ import { hvigor } from '@ohos/hvigor';
 console.log(hvigor.getParameter().getWorkspaceDir())
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/wzBafG1LQ5Gt8y_8basusw/zh-cn_image_0000002808766509.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/R4Skp3C1R_akRjZ_kkpRbA/zh-cn_image_0000002821823077.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/t-GorctVQNiA32-MM5mhZw/zh-cn_image_0000002808886591.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/FQ_NMNX9Sz243SZfJedvzg/zh-cn_image_0000002821823075.png)
  
 
 - 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node_modules下，请删除这个node_modules。
@@ -623,7 +623,7 @@ console.log(hvigor.getParameter().getWorkspaceDir())
 console.log(require.resolve('@ohos/hvigor'));
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/rPfFA2naSNipg_SxzLTIAA/zh-cn_image_0000002779406958.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/-G-IUBbxT9Sk6dcyqDFkeA/zh-cn_image_0000002821743063.png)
  
 
  
@@ -674,7 +674,7 @@ hvigorfile.ts文件YYY及其依赖的文件代码执行报错。
 处理步骤
  
 
-- 根据报错信息XXX检查hvigorfile.ts文件YYY的代码。XXX包含'The root node is not yet available for build'或'The hvigorConfig is not yet available for build'，检查以下内容：
+- 根据报错信息XXX检查hvigorfile.ts文件YYY的代码。XXX包含“The root node is not yet available for build”或“The hvigorConfig is not yet available for build”，检查以下内容：
 
 - 如果hvigor-config.json5的dependencies包含@ohos/hvigor或@ohos/hvigor-ohos-plugin，请将它们移除。
 
@@ -686,9 +686,9 @@ import { hvigor } from '@ohos/hvigor';
 console.log(hvigor.getParameter().getWorkspaceDir())
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/gwBzDEffRLyUKO_R8gmoRQ/zh-cn_image_0000002808766511.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/aFM7NcCZR8Gx1RfMxlgRjw/zh-cn_image_0000002793023120.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/1fxuF8liRciANCo4vDNhsQ/zh-cn_image_0000002779566936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ICzwQIQDRuKRtVtuYg2fag/zh-cn_image_0000002821823061.png)
  
 
 - 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node_modules下，请删除这个node_modules。
@@ -696,7 +696,7 @@ console.log(hvigor.getParameter().getWorkspaceDir())
 console.log(require.resolve('@ohos/hvigor'));
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/ytOfYbs0QBCA2-SJjcqrvQ/zh-cn_image_0000002808886595.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/A3zNvghCSrGuv3XJ0XHIIQ/zh-cn_image_0000002793023126.png)
  
 
  
@@ -706,7 +706,7 @@ console.log(require.resolve('@ohos/hvigor'));
  
  
 []()[]()
-#### 00302038 getAllDependencyInfo接口必须在依赖收集完成后调用
+#### 00302038 getAllDependencyInfo()接口必须在依赖收集完成后调用
 
 错误信息
  
@@ -714,11 +714,11 @@ console.log(require.resolve('@ohos/hvigor'));
  
 错误描述
  
-依赖信息在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)完成更新，因此getAllDependencyInfo接口需要在taskGraphResolved及之后的生命周期hook中调用。
+依赖信息在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)完成更新，因此getAllDependencyInfo()接口需要在taskGraphResolved及之后的生命周期hook中调用。
  
 可能原因
  
-getAllDependencyInfo接口在taskGraphResolved之前的阶段调用。
+getAllDependencyInfo()接口在taskGraphResolved之前的阶段调用。
  
 处理步骤
  
@@ -762,7 +762,7 @@ hvigorfile.ts脚本执行失败。
  
  
 []()[]()
-#### 00302041 getOhpmDependencyInfoV2接口必须在依赖收集完成后调用
+#### 00302041 getOhpmDependencyInfoV2()接口必须在依赖收集完成后调用
 
 错误信息
  
@@ -770,11 +770,11 @@ hvigorfile.ts脚本执行失败。
  
 错误描述
  
-依赖信息在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)完成更新，因此getOhpmDependencyInfoV2接口需要在taskGraphResolved及之后的生命周期hook中调用。
+依赖信息在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)完成更新，因此getOhpmDependencyInfoV2()接口需要在taskGraphResolved及之后的生命周期hook中调用。
  
 可能原因
  
-getOhpmDependencyInfoV2接口在taskGraphResolved之前的阶段调用。
+getOhpmDependencyInfoV2()接口在taskGraphResolved之前的阶段调用。
  
 处理步骤
  
@@ -782,7 +782,7 @@ getOhpmDependencyInfoV2接口在taskGraphResolved之前的阶段调用。
  
  
 []()[]()
-#### 00302042 getOhpmRemoteHspDependencyInfoV2接口必须在依赖收集完成后调用
+#### 00302042 getOhpmRemoteHspDependencyInfoV2()接口必须在依赖收集完成后调用
 
 错误信息
  
@@ -790,11 +790,11 @@ getOhpmDependencyInfoV2接口在taskGraphResolved之前的阶段调用。
  
 错误描述
  
-依赖信息在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)完成更新，因此getOhpmRemoteHspDependencyInfoV2接口需要在taskGraphResolved及之后的生命周期hook中调用。
+依赖信息在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-life-cycle#section746253616316)完成更新，因此getOhpmRemoteHspDependencyInfoV2()接口需要在taskGraphResolved及之后的生命周期hook中调用。
  
 可能原因
  
-getOhpmRemoteHspDependencyInfoV2接口在taskGraphResolved之前的阶段调用。
+getOhpmRemoteHspDependencyInfoV2()接口在taskGraphResolved之前的阶段调用。
  
 处理步骤
  

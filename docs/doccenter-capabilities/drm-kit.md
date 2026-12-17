@@ -20,3 +20,6 @@
  
  
 - [基于AVCodec播放DRM节目(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-avcodec-integration)
+ 
+ 
+- [DRM Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/drm-glossary)

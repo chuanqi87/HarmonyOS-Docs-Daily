@@ -31,7 +31,7 @@ salt：盐值。
         
         
 -          
-info：可选的上下文与应用相关信息，可为空，用于扩展短密钥。
+info：可选的上下文与应用相关信息，可以传空，但不可不传，用于扩展短密钥。
         
         
 -          
@@ -41,11 +41,11 @@ keySize：目标密钥的字节长度，需要为正整数。
       
       
 -        
-调用[cryptoFramework.createKdf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatekdf11)，指定字符串参数'HKDF|SHA256|EXTRACT_AND_EXPAND'，创建密钥派生算法为HKDF、HMAC函数摘要算法为SHA256、模式为提取和扩展的密钥派生函数对象（Kdf）。
+调用[cryptoFramework.createKdf()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatekdf11)，指定字符串参数'HKDF|SHA256|EXTRACT_AND_EXPAND'，创建密钥派生算法为HKDF、HMAC函数摘要算法为SHA256、模式为提取和扩展的密钥派生函数对象（Kdf）。
       
       
 -        
-输入HKDFSpec对象，调用[Kdf.generateSecret](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatesecret11)进行密钥派生。
+输入HKDFSpec对象，调用[Kdf.generateSecret()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatesecret11)进行密钥派生。
        
 Kdf.generateSecret的多种调用形式如表所示。
        
@@ -90,6 +90,7 @@ async function kdfAwait() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -103,24 +104,26 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { buffer } from '@kit.ArkTS';
 
-function kdfPromise() {
-  let keyData = new Uint8Array(buffer.from('012345678901234567890123456789', 'utf-8').buffer);
-  let saltData = new Uint8Array(buffer.from('0123456789', 'utf-8').buffer);
-  let infoData = new Uint8Array(buffer.from('infostring', 'utf-8').buffer);
-  let spec: cryptoFramework.HKDFSpec = {
-    algName: 'HKDF',
-    key: keyData,
-    salt: saltData,
-    info: infoData,
-    keySize: 32
-  };
-  let kdf = cryptoFramework.createKdf('HKDF|SHA256|EXTRACT_AND_EXPAND');
-  let kdfPromise = kdf.generateSecret(spec);
-  kdfPromise.then((secret) => {
+async function kdfPromise() {
+  try {
+    let keyData = new Uint8Array(buffer.from('012345678901234567890123456789', 'utf-8').buffer);
+    let saltData = new Uint8Array(buffer.from('0123456789', 'utf-8').buffer);
+    let infoData = new Uint8Array(buffer.from('infostring', 'utf-8').buffer);
+    let spec: cryptoFramework.HKDFSpec = {
+      algName: 'HKDF',
+      key: keyData,
+      salt: saltData,
+      info: infoData,
+      keySize: 32
+    };
+    let kdf = cryptoFramework.createKdf('HKDF|SHA256|EXTRACT_AND_EXPAND');
+    let secret = await kdf.generateSecret(spec);
     console.info('key derivation output: ' + secret.data);
-  }).catch((error: BusinessError) => {
-    console.error(`key derivation failed: errCode: ${error.code}, message: ${error.message}`);
-  });
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
+    console.error(`key derivation failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
+  }
 }
 ```
       
@@ -151,6 +154,7 @@ function kdfSync() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```

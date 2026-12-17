@@ -61,7 +61,7 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
  
 业务关联如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/8d-vjZEiQMmCk_bl3GKVsA/zh-cn_image_0000002797058332.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/OUPdLamXRG-GMB3cH3QrAw/zh-cn_image_0000002834468333.jpg)
  
   
 []()[]()

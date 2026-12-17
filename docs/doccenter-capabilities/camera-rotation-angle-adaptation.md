@@ -8,7 +8,7 @@
     
 屏幕处于不同的屏幕状态时，原始图像需旋转不同的角度，以确保图像在合适的方向显示，效果如图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/_xSJc2PbS0CKpZ07MDYgiw/zh-cn_image_0000002793037602.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/qLL66VRRQeu4uHOlboWyEg/zh-cn_image_0000002834385713.png)
     
 本开发指导将指导开发者在预览、拍照、录像等不同场景下，如何适配相机的旋转角度。
     
@@ -478,7 +478,7 @@ enablePhysicalCameraOrientation(cameraInput: camera.CameraInput) {
 - 屏幕旋转角度 = 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 0
           
 - 图像预览旋转角度 = 0°+90° = 90°
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/uQZ7bIqTRmypZo2yI0JvYg/zh-cn_image_0000002792877632.png)          | 出图与最终成像有90度夹角，布局宽高与图像宽高交换。        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/6D_tFdYuRJC72w9Vn3_M8w/zh-cn_image_0000002805986024.png)          | 出图与最终成像有90度夹角，布局宽高与图像宽高交换。        
         
           |           
 设备条件：
@@ -494,7 +494,7 @@ enablePhysicalCameraOrientation(cameraInput: camera.CameraInput) {
 - 屏幕旋转角度 = 270°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性) = 3
           
 - 图像预览旋转角度 = 270°+90° = 360° = 0°
-                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Psj7MOYISpaJ9z23I6Vq7g/zh-cn_image_0000002821837539.png)          | 出图与最终成像有0度夹角，布局与图像宽高比一致。        
+                   | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/hm0EfFaPS4yMj1nAFVltow/zh-cn_image_0000002834465707.png)          | 出图与最终成像有0度夹角，布局与图像宽高比一致。        
              
      
      
@@ -736,7 +736,7 @@ async function updatePixelMap(pixelMap: image.PixelMap): Promise<void> {
 -        
 根据上一步的比例计算XComponent宽高，可参考[指定XComponent的大小，防止旋转后图像拉伸变形](#指定xcomponent的大小防止旋转后图像拉伸变形)，将mConfigRatio应用于布局宽高的计算。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wdqL4HK7Rluj53sNLlxM2Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/d2PkcnJGT3WZwty6Q4LLZg/note_3.0-zh-cn.png)         
          
 在适配折叠屏设备时，每次折叠屏镜头变化都需要重新获取屏幕比例。
         

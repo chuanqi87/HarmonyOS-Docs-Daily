@@ -11,7 +11,7 @@
  
 若您开发HSP或HAR，为了下游集成使用软件的开发者快速、准确地了解HSP或HAR处理个人数据的情况，建议您在项目工程中创建pac.json5配置文件，在文件中声明处理的个人数据类型、使用目的等信息。文件在编译构建时会合入软件包，隐私保护信息将随软件包同步传递给下游的开发者。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/YoN4lax8SZakR5teOBO-OA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/AgyoxDXvTP2gC9j2lYKCRg/note_3.0-zh-cn.png) 
 
 支持版本：DevEco Studio 6.0.0 Beta2及以上版本。
  
@@ -23,13 +23,13 @@
 
 
 - 开发App情况下，选中AppScope目录新建pac.json5文件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/-SqOno-dT02kIAYirhLfeQ/zh-cn_image_0000002808766437.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/PpE7Ah_BSgyF3YATERrxaQ/zh-cn_image_0000002821742919.png)
  
 
  
 
 - 开发HSP或HAR情况下，选中HSP或HAR模块目录新建pac.json5文件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/QfsbYeeKSk-qMdPk_asNxw/zh-cn_image_0000002779406878.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/FVpRZsUFTjiY7K_sEPk5Fw/zh-cn_image_0000002821742921.png)
  
 
  
@@ -94,7 +94,7 @@ pac.json5隐私清单配置文件包括以下字段。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/HVMhxvD5TnSh12jpYRVRnw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/3Yu_4U5dQXC-IKnU28cMVg/note_3.0-zh-cn.png) 
 
 dataProcess和specialAPIs不能同时为空。
  

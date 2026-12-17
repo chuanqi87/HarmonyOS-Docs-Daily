@@ -78,15 +78,15 @@
  | [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Create(const char *algoName, OH_CryptoAsymKeyGenerator **ctx)](#oh_cryptoasymkeygenerator_create)  | 
 根据给定的算法名称创建非对称密钥生成器。
  
- 注意：创建的资源必须通过[OH_CryptoAsymKeyGenerator_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_destroy)销毁。
+ 注意：创建的资源必须通过[OH_CryptoAsymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_destroy)销毁。
   
  
- | [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *ctx, OH_CryptoKeyPair **keyCtx)](#oh_cryptoasymkeygenerator_generate)  | 生成非对称密钥对。注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)销毁keyCtx内存。 
+ | [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *ctx, OH_CryptoKeyPair **keyCtx)](#oh_cryptoasymkeygenerator_generate)  | 生成非对称密钥对。注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)销毁keyCtx内存。 
  
  | [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator *ctx, Crypto_EncodingType type, Crypto_DataBlob *pubKeyData, Crypto_DataBlob *priKeyData, OH_CryptoKeyPair **keyCtx)](#oh_cryptoasymkeygenerator_convert)  | 
 将非对称密钥数据转换为密钥对。
  
-注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)销毁keyCtx内存。
+注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)销毁keyCtx内存。
   
  
  | [const char *OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator *ctx)](#oh_cryptoasymkeygenerator_getalgoname)  | 获取非对称密钥生成器的算法名称。 
@@ -102,21 +102,21 @@
  | [OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingType type, const char *encodingStandard, Crypto_DataBlob *out)](#oh_cryptopubkey_encode)  | 
 对公钥进行编码。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
   
  
  | [OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey *key, CryptoAsymKey_ParamType item, Crypto_DataBlob *value)](#oh_cryptopubkey_getparam)  | 
 获取公钥的指定参数。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
   
  
- | [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword)  | 设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法设置密码。 
+ | [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword)  | 设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法设置密码。 
  
  | [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncodingParams **ctx)](#oh_cryptoprivkeyencodingparams_create)  | 
 创建私钥编码参数。
  
- 注意：创建的资源必须通过[OH_CryptoPrivKeyEncodingParams_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoprivkeyencodingparams_destroy)销毁。
+ 注意：创建的资源必须通过[OH_CryptoPrivKeyEncodingParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoprivkeyencodingparams_destroy)销毁。
   
  
  | [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams *ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob *value)](#oh_cryptoprivkeyencodingparams_setparam)  | 设置私钥编码参数。 
@@ -126,31 +126,31 @@
  | [OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey *key, Crypto_EncodingType type, const char *encodingStandard, OH_CryptoPrivKeyEncodingParams *params, Crypto_DataBlob *out)](#oh_cryptoprivkey_encode)  | 
 对私钥进行编码。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
   
  
  | [OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey *key, CryptoAsymKey_ParamType item, Crypto_DataBlob *value)](#oh_cryptoprivkey_getparam)  | 
 获取私钥的指定参数。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
   
  
  | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char *curveName, OH_CryptoAsymKeySpec **spec)](#oh_cryptoasymkeyspec_geneccommonparamsspec)  | 
 生成EC通用参数规格。
  
- 注意：使用完成后必须通过[OH_CryptoAsymKeySpec_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁spec内存。
+ 注意：使用完成后必须通过[OH_CryptoAsymKeySpec_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁spec内存。
   
  
  | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen, OH_CryptoAsymKeySpec **spec)](#oh_cryptoasymkeyspec_gendhcommonparamsspec)  | 
 生成DH通用参数规格。
  
- 注意：使用完成后必须通过[OH_CryptoAsymKeySpec_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁spec内存。
+ 注意：使用完成后必须通过[OH_CryptoAsymKeySpec_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁spec内存。
   
  
  | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_Create(const char *algoName, CryptoAsymKeySpec_Type type, OH_CryptoAsymKeySpec **spec)](#oh_cryptoasymkeyspec_create)  | 
 根据给定的算法名称和规格类型创建非对称密钥规格。
  
- 注意：创建的资源必须通过[OH_CryptoAsymKeySpec_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁。
+ 注意：创建的资源必须通过[OH_CryptoAsymKeySpec_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁。
   
  
  | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec *spec, CryptoAsymKey_ParamType type, Crypto_DataBlob *value)](#oh_cryptoasymkeyspec_setparam)  | 设置非对称密钥规格的指定参数。 
@@ -160,7 +160,7 @@
  | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec *spec, CryptoAsymKey_ParamType type, Crypto_DataBlob *value)](#oh_cryptoasymkeyspec_getparam)  | 
 获取非对称密钥规格的指定参数。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
   
  
  | [void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec *spec)](#oh_cryptoasymkeyspec_destroy)  | 销毁非对称密钥规格。 
@@ -168,13 +168,13 @@
  | [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec *keySpec, OH_CryptoAsymKeyGeneratorWithSpec **generator)](#oh_cryptoasymkeygeneratorwithspec_create)  | 
 根据非对称密钥规格创建密钥生成器。
  
- 注意：创建的资源必须通过[OH_CryptoAsymKeyGeneratorWithSpec_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygeneratorwithspec_destroy)销毁。
+ 注意：创建的资源必须通过[OH_CryptoAsymKeyGeneratorWithSpec_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygeneratorwithspec_destroy)销毁。
   
  
  | [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyGeneratorWithSpec *generator, OH_CryptoKeyPair **keyPair)](#oh_cryptoasymkeygeneratorwithspec_genkeypair)  | 
 根据非对称密钥规格生成密钥对。
  
- 注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)释放keyPair内存。
+ 注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)释放keyPair内存。
   
  
  | [void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec *generator)](#oh_cryptoasymkeygeneratorwithspec_destroy)  | 销毁根据规格创建的非对称密钥生成器。 
@@ -182,13 +182,13 @@
  | [OH_Crypto_ErrCode OH_CryptoEcPoint_Create(const char *curveName, Crypto_DataBlob *ecKeyData, OH_CryptoEcPoint **point)](#oh_cryptoecpoint_create)  | 
 创建椭圆曲线点。
  
- 注意：创建的资源必须通过[OH_CryptoEcPoint_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_destroy)销毁。
+ 注意：创建的资源必须通过[OH_CryptoEcPoint_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_destroy)销毁。
   
  
  | [OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)](#oh_cryptoecpoint_getcoordinate)  | 
 获取椭圆曲线点的x和y坐标。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放x和y内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放x和y内存。
   
  
  | [OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)](#oh_cryptoecpoint_setcoordinate)  | 设置椭圆曲线点的x和y坐标。 
@@ -196,7 +196,7 @@
  | [OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint *point, const char *format, Crypto_DataBlob *out)](#oh_cryptoecpoint_encode)  | 
 将椭圆曲线点编码为指定格式。
  
- 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+ 注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
   
  
  | [void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint *point)](#oh_cryptoecpoint_destroy)  | 销毁椭圆曲线点。 
@@ -331,7 +331,7 @@ enum CryptoPrivKeyEncoding_ParamType
   
  | CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR = 0  | 表示密码字符串。 
  
- | CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1  | 对称加密算法名称，通过[OH_CryptoPrivKeyEncodingParams_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoprivkeyencodingparams_setparam)设置。取值："DES-EDE3-CBC"、"AES-128-CBC"、"AES-192-CBC"、"AES-256-CBC"。 
+ | CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR = 1  | 对称加密算法名称，通过[OH_CryptoPrivKeyEncodingParams_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoprivkeyencodingparams_setparam)设置。取值："DES-EDE3-CBC"、"AES-128-CBC"、"AES-192-CBC"、"AES-256-CBC"。 
   
  
  
@@ -379,7 +379,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Create(const char *algoName, OH_Cryp
  
 根据给定的算法名称创建非对称密钥生成器。
  
-注意：创建的资源必须通过[OH_CryptoAsymKeyGenerator_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_destroy)销毁。
+注意：创建的资源必须通过[OH_CryptoAsymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_destroy)销毁。
  
 起始版本： 12
  
@@ -392,19 +392,19 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Create(const char *algoName, OH_Cryp
  | const char *algoName  | 
 [in] 非对称密钥算法名称，不能为NULL。取值如下：
  
-- 从API version 12开始支持RSA系列："RSA512"、"RSA768"、"RSA1024"、"RSA2048"、"RSA3072"、"RSA4096"、"RSA8192"。支持多素数格式，示例："RSA1024|PRIMES_3"、"RSA4096|PRIMES_4"、"RSA8192|PRIMES_5"。
+- 从API版本12开始支持RSA系列："RSA512"、"RSA768"、"RSA1024"、"RSA2048"、"RSA3072"、"RSA4096"、"RSA8192"。支持多素数格式，示例："RSA1024|PRIMES_3"、"RSA4096|PRIMES_4"、"RSA8192|PRIMES_5"。
  
-- 从API version 12开始支持ECC系列："ECC224"、"ECC256"、"ECC384"、"ECC521"。
+- 从API版本12开始支持ECC系列："ECC224"、"ECC256"、"ECC384"、"ECC521"。
  
-- 从API version 12开始支持ECC BrainPool系列："ECC_BrainPoolP160r1"、"ECC_BrainPoolP160t1"、"ECC_BrainPoolP192r1"、"ECC_BrainPoolP192t1"、"ECC_BrainPoolP224r1"、"ECC_BrainPoolP224t1"、"ECC_BrainPoolP256r1"、"ECC_BrainPoolP256t1"、"ECC_BrainPoolP320r1"、"ECC_BrainPoolP320t1"、"ECC_BrainPoolP384r1"、"ECC_BrainPoolP384t1"、"ECC_BrainPoolP512r1"、"ECC_BrainPoolP512t1"。
+- 从API版本12开始支持ECC BrainPool系列："ECC_BrainPoolP160r1"、"ECC_BrainPoolP160t1"、"ECC_BrainPoolP192r1"、"ECC_BrainPoolP192t1"、"ECC_BrainPoolP224r1"、"ECC_BrainPoolP224t1"、"ECC_BrainPoolP256r1"、"ECC_BrainPoolP256t1"、"ECC_BrainPoolP320r1"、"ECC_BrainPoolP320t1"、"ECC_BrainPoolP384r1"、"ECC_BrainPoolP384t1"、"ECC_BrainPoolP512r1"、"ECC_BrainPoolP512t1"。
  
-- 从API version 12开始支持"SM2_256"、"Ed25519"、"X25519"。
+- 从API版本12开始支持"SM2_256"、"Ed25519"、"X25519"。
  
-- 从API version 12开始支持DSA系列："DSA1024"、"DSA2048"、"DSA3072"。
+- 从API版本12开始支持DSA系列："DSA1024"、"DSA2048"、"DSA3072"。
  
-- 从API version 12开始支持DH系列："DH_modp1536"、"DH_modp2048"、"DH_modp3072"、"DH_modp4096"、"DH_modp6144"、"DH_modp8192"、"DH_ffdhe2048"、"DH_ffdhe3072"、"DH_ffdhe4096"、"DH_ffdhe6144"、"DH_ffdhe8192"。
+- 从API版本12开始支持DH系列："DH_modp1536"、"DH_modp2048"、"DH_modp3072"、"DH_modp4096"、"DH_modp6144"、"DH_modp8192"、"DH_ffdhe2048"、"DH_ffdhe3072"、"DH_ffdhe4096"、"DH_ffdhe6144"、"DH_ffdhe8192"。
  
-- 从API version 14开始支持"ECC_Secp256k1"。
+- 从API版本14开始支持"ECC_Secp256k1"。
  
 - 从API版本26.0.0开始支持"ECC192"。
   
@@ -435,9 +435,9 @@ CRYPTO_OPERTION_ERROR：密码操作失败。
  
 参考：
  
-[OH_CryptoAsymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate) 生成非对称密钥对。
+[OH_CryptoAsymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate) 生成非对称密钥对。
  
-[OH_CryptoAsymKeyGenerator_Convert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert) 将非对称密钥数据转换为密钥对。
+[OH_CryptoAsymKeyGenerator_Convert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert) 将非对称密钥数据转换为密钥对。
  
   
 []()[]()
@@ -451,7 +451,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *
  
 生成非对称密钥对。
  
-注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)销毁keyCtx内存。
+注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)销毁keyCtx内存。
  
 起始版本： 12
  
@@ -499,7 +499,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator *c
  
 将非对称密钥数据转换为密钥对。
  
-注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)销毁keyCtx内存。
+注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)销毁keyCtx内存。
  
 起始版本： 12
  
@@ -717,7 +717,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingTy
  
 对公钥进行编码。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
  
 起始版本： 12
  
@@ -731,7 +731,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingTy
  
  | [Crypto_EncodingType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#crypto_encodingtype) type  | [in] 编码类型。 
  
- | const char *encodingStandard  | [in] 编码标准，支持"X509"。不能为NULL。 
+ | const char *encodingStandard  | [in] 编码标准，支持"X509"或"PKCS1"。只有RSA密钥才支持"PKCS1"。 
  
  | [Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob) *out  | [out] 指向用于存储编码结果的Crypto_DataBlob结构体的指针。不能为NULL。调用前需将out初始化为{0}，不要预分配out->data内存。 
   
@@ -769,7 +769,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey *key, CryptoAsymKey_P
  
 获取公钥的指定参数。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
  
 起始版本： 12
  
@@ -817,7 +817,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerato
  
 描述
  
-设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法设置密码。
+设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法设置密码。
  
 起始版本： 20
  
@@ -867,7 +867,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncoding
  
 创建私钥编码参数。
  
-注意：创建的资源必须通过[OH_CryptoPrivKeyEncodingParams_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoprivkeyencodingparams_destroy)销毁。
+注意：创建的资源必须通过[OH_CryptoPrivKeyEncodingParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoprivkeyencodingparams_destroy)销毁。
  
 起始版本： 20
  
@@ -903,7 +903,7 @@ CRYPTO_OPERTION_ERROR：密码操作失败。
  
 参考：
  
-[OH_CryptoPrivKeyEncodingParams_SetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoprivkeyencodingparams_setparam) 设置私钥编码参数。
+[OH_CryptoPrivKeyEncodingParams_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoprivkeyencodingparams_setparam) 设置私钥编码参数。
  
   
 []()[]()
@@ -989,7 +989,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey *key, Crypto_Encoding
  
 对私钥进行编码。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
  
 起始版本： 20
  
@@ -1043,7 +1043,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey *key, CryptoAsymKey
  
 获取私钥的指定参数。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
  
 起始版本： 20
  
@@ -1093,7 +1093,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char *curveNa
  
 生成EC通用参数规格。
  
-注意：使用完成后必须通过[OH_CryptoAsymKeySpec_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁spec内存。
+注意：使用完成后必须通过[OH_CryptoAsymKeySpec_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁spec内存。
  
 起始版本： 20
  
@@ -1141,7 +1141,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen
  
 生成DH通用参数规格。
  
-注意：使用完成后必须通过[OH_CryptoAsymKeySpec_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁spec内存。
+注意：使用完成后必须通过[OH_CryptoAsymKeySpec_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁spec内存。
  
 起始版本： 20
  
@@ -1191,7 +1191,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_Create(const char *algoName, CryptoAsymKe
  
 根据给定的算法名称和规格类型创建非对称密钥规格。
  
-注意：创建的资源必须通过[OH_CryptoAsymKeySpec_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁。
+注意：创建的资源必须通过[OH_CryptoAsymKeySpec_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_destroy)销毁。
  
 起始版本： 20
  
@@ -1204,7 +1204,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_Create(const char *algoName, CryptoAsymKe
  | const char *algoName  | 
 [in] 非对称密钥规格算法名称，不能为NULL。取值如下：
  
-- 从API version 20开始支持"RSA"、"ECC"、"DSA"、"SM2"、"Ed25519"、"X25519"、"DH"。
+- 从API版本20开始支持"RSA"、"ECC"、"DSA"、"SM2"、"Ed25519"、"X25519"、"DH"。
   
  
  | [CryptoAsymKeySpec_Type](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#cryptoasymkeyspec_type) type  | [in] 非对称密钥规格类型。 
@@ -1339,7 +1339,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec *spec, Cryp
  
 获取非对称密钥规格的指定参数。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放value内存。
  
 起始版本： 20
  
@@ -1413,7 +1413,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec 
  
 根据非对称密钥规格创建密钥生成器。
  
-注意：创建的资源必须通过[OH_CryptoAsymKeyGeneratorWithSpec_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygeneratorwithspec_destroy)销毁。
+注意：创建的资源必须通过[OH_CryptoAsymKeyGeneratorWithSpec_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygeneratorwithspec_destroy)销毁。
  
 起始版本： 20
  
@@ -1451,7 +1451,7 @@ CRYPTO_OPERTION_ERROR：创建生成器失败。
  
 参考：
  
-[OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygeneratorwithspec_genkeypair) 根据非对称密钥规格生成密钥对。
+[OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygeneratorwithspec_genkeypair) 根据非对称密钥规格生成密钥对。
  
   
 []()[]()
@@ -1465,7 +1465,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyG
  
 根据非对称密钥规格生成密钥对。
  
-注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)释放keyPair内存。
+注意：使用完成后必须通过[OH_CryptoKeyPair_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptokeypair_destroy)释放keyPair内存。
  
 起始版本： 20
  
@@ -1537,7 +1537,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_Create(const char *curveName, Crypto_DataBlob
  
 创建椭圆曲线点。
  
-注意：创建的资源必须通过[OH_CryptoEcPoint_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_destroy)销毁。
+注意：创建的资源必须通过[OH_CryptoEcPoint_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_destroy)销毁。
  
 起始版本： 20
  
@@ -1577,9 +1577,9 @@ CRYPTO_OPERTION_ERROR：创建EC点失败。可能的原因：点数据格式不
  
 参考：
  
-[OH_CryptoEcPoint_GetCoordinate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_getcoordinate) 获取椭圆曲线点的x和y坐标。
+[OH_CryptoEcPoint_GetCoordinate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_getcoordinate) 获取椭圆曲线点的x和y坐标。
  
-[OH_CryptoEcPoint_SetCoordinate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_setcoordinate) 设置椭圆曲线点的x和y坐标。
+[OH_CryptoEcPoint_SetCoordinate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_setcoordinate) 设置椭圆曲线点的x和y坐标。
  
   
 []()[]()
@@ -1593,7 +1593,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto
  
 获取椭圆曲线点的x和y坐标。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放x和y内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放x和y内存。
  
 起始版本： 20
  
@@ -1681,7 +1681,7 @@ CRYPTO_OPERTION_ERROR：密码操作失败。
  
 参考：
  
-[OH_CryptoEcPoint_Encode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_encode) 将椭圆曲线点编码为指定格式。
+[OH_CryptoEcPoint_Encode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoecpoint_encode) 将椭圆曲线点编码为指定格式。
  
   
 []()[]()
@@ -1695,7 +1695,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint *point, const char *f
  
 将椭圆曲线点编码为指定格式。
  
-注意：使用完成后必须通过[OH_Crypto_FreeDataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)释放out内存。
  
 起始版本： 20
  

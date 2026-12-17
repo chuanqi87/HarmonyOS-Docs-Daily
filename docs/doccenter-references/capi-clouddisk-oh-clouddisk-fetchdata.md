@@ -44,7 +44,7 @@ typedef struct OH_CloudDisk_FetchData {...} OH_CloudDisk_FetchData
   
  
  | uint64_t totalSize  | 
-云端文件总大小，以字节为单位。
+云端文件总大小，以字节为单位。由首次调用[OH_CloudDisk_Execute()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-cloud-disk-manager-h#oh_clouddisk_execute)回传时决定，后续回传需保持一致。
  
 起始版本： 26.0.1
   

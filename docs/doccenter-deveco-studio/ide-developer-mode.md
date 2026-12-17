@@ -37,7 +37,7 @@ HarmonyOS系统上的“设置”包含开发者选项的界面，用于辅助Ha
  
 
 - 无线调试：通过Wi-Fi进行设备连接从而实现设备的调测，在开启无线调试后，可以查看设备的IP地址和端口，通过[DevEco Studio或hdc命令](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-device#section9315596477)进行设备连接。使用过程中需要确保您的设备与计算机在同一个Wi-Fi网络中，初次连接需要进行设备授权确认。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/J5rqftdER7OkAtLKZv4pwg/zh-cn_image_0000002808766771.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/nj0AG59nQ52b7V-tPYRLWA/zh-cn_image_0000002821743427.png)
  
 
 - 清除受信任设备：针对之前授权过的所有计算机，撤销USB/无线调试的访问权限。
@@ -58,11 +58,11 @@ DFX稳定性配置选项包括：
  
 
 - 意图框架调试：方便开发者在设备上验证意图框架，可以关闭部分校验机制并直接显示最近使用的意图。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/pRalssw5Qu6oTnWcEynm6g/zh-cn_image_0000002808886849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/xvEo80n4TwygJLnNJvi0IQ/zh-cn_image_0000002792863522.png)
  
 
 - 显示刷新频率：刷新频率是指显示器每秒钟更新画面的次数，可在屏幕左上方显示刷新率档位和RenderService实时帧率，更好地了解设备性能和屏幕表现，从而进行针对性的优化或调整。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/k1TV52SGTKmJqRAYZYpWeQ/zh-cn_image_0000002808886847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/U4StACr0S_m6jwDvgXmY4A/zh-cn_image_0000002821823441.png)
  
 
 - 关闭充电：连接USB后默认充电，如果开发者希望不充电，需手动打开开关，插拔USB后可恢复默认充电状态。
@@ -83,7 +83,7 @@ DFX稳定性配置选项包括：
 - 显示触摸操作：开启开关后，当用户触摸屏幕时, 会有一个小圆点跟随手指移动，显示用户的触摸动作。
 
 - 指针位置：开启指针位置后，屏幕上会出现十字准线，可以显示指针（点按）位置。屏幕上方会显示一个条形，用于跟踪十字准线的坐标。移动指针时，该条形中的坐标会跟踪十字准线位置，且屏幕上会绘制出指针路径。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/3WZaRwDJQNihNINUbqNbeg/zh-cn_image_0000002808766763.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/oOII3YF3SNa8CKquvF3usw/zh-cn_image_0000002792863500.png)
  
 
  
@@ -93,17 +93,17 @@ DFX稳定性配置选项包括：
 
 
 - 显示布局边界：开启后可以显示应用的裁剪边界、外边距和设备上的其他界面结构，方便开发者查看控件布局、空白空隙及控件重叠等问题。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/4Z2wJi2vQLe7ywm-p_uNng/zh-cn_image_0000002779567176.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/2ryqSoYiRg6ac_KA7hQbYw/zh-cn_image_0000002792863504.png)
  
 
  
 
 - 显示重绘刷新区域：当点击、滚动屏幕或者系统自动刷新使得屏幕上的某块区域重新绘制时，该区域突出显示。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/he1r-5hfRH6wUUcB7y9aig/zh-cn_image_0000002808766759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/BTG7qNU9TWegP2zJuPg2HQ/zh-cn_image_0000002821823423.png)
  
 
 - 缓存是否命中检测：在一些属性动画的场景下，您可以使用renderGroup缓存提升属性动画性能；开启选项后，检测缓存未命中的场景，通过颜色标识。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/I3icYrkdS4KuhKcSaQwcjg/zh-cn_image_0000002779567180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/pq9FJP76SK6jIUsYtHL_2A/zh-cn_image_0000002821743425.png)
  
 
 - 过度绘制检测：显示设备上的颜色编码，以便可视化相同像素在同一帧中绘制的次数，可视化会显示应用可能在哪里进行了不必要的渲染。过度绘制的程度可以通过颜色来表示。

@@ -1,10 +1,10 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-ringtone)
 
 []()[]()  
-# ArkTS API 错误码
+# ArkTS API错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/auh_ZilkQdCb9a11RORVFQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/AKo69Wf4T4GVwobZA_hz_A/note_3.0-zh-cn.png) 
  
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
   

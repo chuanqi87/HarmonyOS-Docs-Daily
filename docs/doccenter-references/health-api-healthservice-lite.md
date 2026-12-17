@@ -364,7 +364,7 @@ start(): StartResult
  
 开启运动联动。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/RAh7SGOSTz2gaHWSf1zlOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Ox0tMoKrQtCm6VzKXdKKPw/note_3.0-zh-cn.png) 
  
 该接口调用前，需先使用[config](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#workoutconfig)方法进行联动配置。
   
@@ -412,7 +412,6 @@ start(): StartResult
  
 ```javascript
 import healthService from '@hms.health.service';
-import healthStore from '@hms.health.store';
 
 try {
   healthService.workout.start();
@@ -429,7 +428,7 @@ pause(): void
  
 暂停运动联动。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/NJKXnFJxR2CeER4yb-JYwQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/xloVJT2NQWiPMngjM4tAWA/note_3.0-zh-cn.png) 
  
 该接口调用前，需先使用[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#start)方法确保运动联动已经开启。
   
@@ -479,7 +478,7 @@ resume(): void
  
 恢复运动联动。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/ppCF2jNvSxK3H1fZpfUgRA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/zgeaEdqTRja9yAnqmCWy3A/note_3.0-zh-cn.png) 
  
 该接口调用前，需先使用[pause](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#pause)方法暂停运动联动。
   
@@ -529,7 +528,7 @@ stop(): void
  
 停止联动。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/GRwFRQnaTuy4MnmVG19ZQw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/V1O9JXh4R7mBHMAkfZ72JQ/note_3.0-zh-cn.png) 
  
 该接口调用前，需先使用[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#start)方法确保联动已经开启，上述接口调用后，当前运动联动被停止，其他运动可开启联动。
   
@@ -577,7 +576,7 @@ onData(dataType: undefined, listener: Callback<SampleReal[]>): void
  
 订阅所有类型的数据，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/nyvbo_NURYqZYnDH3vLEWg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/pHFjeMI7SzK1ZSTZo-VbAw/note_3.0-zh-cn.png) 
  
 该接口调用前，需先使用[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#start)方法确保联动已经开启。
   
@@ -646,7 +645,7 @@ onData(listener: Callback<SampleReal[]>): void
  
 订阅所有类型的数据，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ygn36pipQ_qTYIYyBtO4Gg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/C4gjjUkYTLG0TYmAHwv0MQ/note_3.0-zh-cn.png) 
  
 该接口调用前，需先使用[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#start)方法确保联动已经开启。
   
@@ -709,7 +708,7 @@ offData(dataType: undefined, listener?: Callback<SampleReal[]>): void
  
 取消订阅所有类型的数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/26QyYuuHQK29ETmJ8KaFMg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/AYmRH7QHQEioCRpsa0IFPw/note_3.0-zh-cn.png) 
  
 该接口调用前，需先使用[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#start)方法确保联动已经开启。
   
@@ -776,7 +775,7 @@ offData(listener?: Callback<SampleReal[]>): void
  
 取消订阅所有类型的数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/_NCjxUCOT1-0n24qXP0vTA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/77bSsPPPTd2CV0KdcpVB5g/note_3.0-zh-cn.png) 
  
 该接口调用前，需先使用[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#start)方法确保联动已经开启。
   
@@ -837,7 +836,7 @@ sendData(sampleReal: SampleReal[]): void
  
 下发融合运动数据到联动设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/UuYsbZspTyKQ0WnXo7PcBg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/TDOksd-ZRR-wBixvZnTKFQ/note_3.0-zh-cn.png) 
  
 该接口调用前，需先使用[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthservice-lite#start)方法确保联动已经开启。
   
@@ -1149,7 +1148,7 @@ try {
   healthService.workout.unload(path, (result) => {
     switch (result.operationCode) {
       case healthService.workout.DynamicLibErrorCode.OPERATION_SUCCESS:
-        // 加载成功处理流程
+        // 卸载成功处理流程
         break;
       case healthService.workout.DynamicLibErrorCode.FILE_NOT_FOUND:
         // so文件未找到处理流程

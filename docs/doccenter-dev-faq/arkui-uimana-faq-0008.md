@@ -1,16 +1,14 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/arkui-uimana-faq-0008)
 
 []()[]()  
-# Text组件常见问题
+# Text组件渲染布局与交互问题排查
  
 
 Q：HarmonyOS中的Text控件无法手动设置isSelected参数，导致无法判断文字是否被选中。如何实现文字多选框效果？
  
-A：
+A：方案一：动态变量控制样式：
  
-
-- 方案一：动态变量控制样式：
-[]()[]()具体操作步骤如下：
+具体操作步骤如下：
  
 
 - 新建布尔类型状态控制变量isSelect，用true和false控制该Text组件是否被点击；
@@ -64,9 +62,9 @@ struct Selected {
 }
 ```
  
-
-- 方案二：attributeModifier动态属性设置多态样式：
-[]()[]()具体操作步骤如下：
+方案二：attributeModifier动态属性设置多态样式：
+ 
+具体操作步骤如下：
  
 
 - 通过创建继承动态属性attributeModifier的类，设置Text组件的多态样式属性。
@@ -168,14 +166,12 @@ struct TextMultiSelect {
 }
 ```
  
-
-- 方案三：其他多选框实现：
+方案三：其他多选框实现：
+ 
 
 - 若要实现更标准的切换选框，推荐使用[Toggle组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-switch)：Toggle组件提供状态按钮样式、勾选框样式和开关样式，一般用于两种状态之间的切换。
 
 - 若要实现更标准的多选框，推荐使用[Checkbox组件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-checkbox)：Checkbox提供多选框组件，通常用于某选项的打开或关闭。
-
- 
 
  
 Q：html字符串中包含em标签，使用Text组件如何加强对于文本的渲染？
@@ -185,11 +181,7 @@ A：具体步骤如下：
 
 - 创建方法heightLightWord，使用正则表达式对html字符串进行解析，返回包含content和light字段的数组。
 
-- 使用ForEach遍历数组，根据light字段设置文本的渲染样式。
-
- 
-示例代码如下：
- 
+- 使用ForEach遍历数组，根据light字段设置文本的渲染样式。示例代码如下：
 ```ts
 interface isHeightLight {
   content: string,
@@ -260,6 +252,8 @@ struct IndexOfPage {
 }
 ```
  
+
+ 
 Q：父容器的宽高固定，而Text文本内容长度不确定，当文本过长时，会超出父容器的高度。问题代码如下：
  
 ```ts
@@ -326,6 +320,8 @@ struct MeasureTextPage {
   }
 }
 ```
+ 
+
  
 
 - 方案二：使用TextArea代替Text组件，当TextArea的文本内容超过组件范围时会自动生成滑动条。
@@ -404,8 +400,7 @@ TextInput({ placeholder: '请输入内容' })
 ```
  
 
- 
-完整示例代码如下：
+- 完整示例代码如下：
 ```ts
 @Entry
 @Component
@@ -460,6 +455,7 @@ export struct TextInfiniteLength {
 }
 ```
  
+
  
 Q：如何实现点击文字填充“横线”，“横线”可换行。
  
@@ -471,8 +467,6 @@ A：实现方式如下：
 - 通过点击事件触发数据填充，动态修改文本内容。
 
 - 利用decoration属性设置下划线效果。
-
- 
 ```ts
 import display from '@ohos.display';
 import window from '@ohos.window';
@@ -580,12 +574,12 @@ struct DynamicTextFill {
 }
 ```
  
+
+ 
 Q：当Text组件与其他组件堆叠出现时，Text的文字内容需获取其他组件的宽高数据，如何进行缩进避让？
  
-A：
+A：方案一：问题描述提到组件堆叠，则可用Stack布局，通过设置缩进，为文本标签留下空间，示例代码如下：
  
-
-- 方案一：问题描述提到组件堆叠，则可用Stack布局，通过设置缩进，为文本标签留下空间，示例代码如下：
 ```ts
 @Entry
 @Component
@@ -610,8 +604,8 @@ struct ExampleOne {
 }
 ```
  
-
-- 方案二：获取其他组件宽度并设置Text组件的缩进避让。
+方案二：获取其他组件宽度并设置Text组件的缩进避让。
+ 
 
 - 在通过RelativeContainer相对布局，实现标题Row组件和内容Text组件的相同位置显示，但此时两个组件内容会有重叠遮挡。
 
@@ -691,5 +685,106 @@ struct ExampleTwo {
 }
 ```
  
+方案三：可以使用ContainerSpan组件，作为设置Text组件的缩进避让的替代方案，可参考官方文档[通过attributemodifier设置背景样式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-containerspan#示例2通过attributemodifier设置背景样式)。可在组件内使用Span、ImageSpan组件。但此方法不支持通用属性和通用事件，有一定局限性。
+ 
+Q：如何获取Text组件每行显示的内容，并判断是否使用了换行符？
+ 
+A：通过调用getLayoutManager接口可以获取Text组件中每行显示的内容。将第i行文本的结束索引endIndex与第i+1行文本的起始索引startIndex进行对比，如果两者不相等，则表明该文本是通过换行符实现换行的。
+ 
+示例代码如下：
+ 
+```ts
+import { util } from '@kit.ArkTS';
 
-- 方案三：可以使用ContainerSpan组件，作为设置Text组件的缩进避让的替代方案，可参考官方文档[通过attributemodifier设置背景样式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-containerspan#示例2通过attributemodifier设置背景样式)。可在组件内使用Span、ImageSpan组件。但此方法不支持通用属性和通用事件，有一定局限性。
+@Entry
+@Component
+struct TextPage3 {
+  private controller: TextController = new TextController();
+  textStr: string = '你好，开发者\n欢迎使用HarmonyOS';
+
+  build() {
+    Scroll() {
+      Column() {
+        Text(this.textStr, { controller: this.controller })
+          .fontSize(20)
+          .onClick(() => {
+            let layoutManager: LayoutManager = this.controller.getLayoutManager();
+            let lineCount = layoutManager.getLineCount();
+            for (let i = 0; i < lineCount - 1; i++) {
+              if (layoutManager.getLineMetrics(i + 1).startIndex !==
+              layoutManager.getLineMetrics(i).endIndex) {
+                // 获取第i行的endIndex与第i+1行的startIndex相比较，如果不相同，则说明此文本存在换行行为
+                console.info(util.format("第%s行存在使用换行符进行换行的行为", i + 1));
+              } else {
+                console.info(util.format("第%s行不存在使用换行符进行换行的行为", i + 1));
+              }
+            }
+          })
+          .margin({ bottom: 20, top: 10 })
+      }
+      .margin({ top: 100, left: 8, right: 8 })
+    }
+  }
+}
+```
+ 
+Q：Text组件绑定了bindPopup和bindMenu，想要长按显示bindMenu，点击显示bindPopup，该如何实现？
+ 
+A：使用组合手势中的互斥手势[GestureMode.Exclusive](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-combined-gestures#gesturemode枚举说明)来实现长按手势[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)触发弹出bindMenu，点击手势[TapGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-tapgesture)触发弹出bindPopup。
+ 
+```ts
+@Entry
+@Component
+struct GestureGroupDemo {
+  @State isMenu: boolean = false;
+  @State isPopup: boolean = false;
+
+  @Builder
+  bindMenuBuilder() {
+    Row() {
+      Text('MenuContent');
+    }.backgroundColor(Color.Pink);
+  }
+
+  @Builder
+  bindPopupBuilder() {
+    Row() {
+      Text('PopupContent');
+    }.backgroundColor(Color.Orange);
+  }
+
+  build() {
+    RelativeContainer() {
+      Button('长按或者点击')
+        .alignRules({
+          center: { anchor: '__container__', align: VerticalAlign.Center },
+          middle: { anchor: '__container__', align: HorizontalAlign.Center }
+        })
+        .fontSize(28)
+        .gesture(
+          GestureGroup(GestureMode.Exclusive,
+            LongPressGesture({ repeat: true })
+              .onAction(() => {
+                this.isPopup = false;
+                this.isMenu = true;
+              }),
+            TapGesture({ count: 1, fingers: 1 })
+              .onAction(() => {
+                this.isMenu = false;
+                this.isPopup = !this.isPopup;
+              }))
+        )
+        .bindContextMenu(this.isMenu, this.bindMenuBuilder())
+        .bindPopup(this.isPopup, {
+          builder: this.bindPopupBuilder(), onStateChange: (e) => {
+            if (!e.isVisible) {
+              this.isPopup = false;
+            }
+          },
+        });
+    }
+    .width('100%')
+    .height('100%');
+  }
+}
+```

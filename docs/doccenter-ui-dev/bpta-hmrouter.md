@@ -7,7 +7,7 @@
 []()[]()
 #### 概述
 
-HMRouter是HarmonyOS上页面跳转的场景解决方案，主要解决页面间相互跳转的问题，开发者可以参考[HMRouter使用说明](https://gitcode.com/HarmonyOS_Samples/HMRouter/blob/master/README.md#hmrouter使用说明)进行安装配置与快速上手，本文主要以实际开发中的各项场景为例，介绍HMRouter路由框架的使用。HMRouter路由框架提供了下列功能特性：
+HMRouter是HarmonyOS上页面跳转的场景解决方案，主要解决页面间相互跳转的问题，开发者可以参考[基于HMRouter的页面跳转](https://gitcode.com/HarmonyOS_Samples/HMRouter)HMRouter使用说明章节进行安装配置与快速上手，本文主要以实际开发中的各项场景为例，介绍HMRouter路由框架的使用。HMRouter路由框架提供了下列功能特性：
  
 
 - 使用自定义注解实现路由跳转。
@@ -102,7 +102,7 @@ HMRouterMgr.to('MainPage')
  
  
 图1 返回指定页面示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/3ya_jCzWSTCoY4_c2W3f5g/zh-cn_image_0000002505304640.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/51PctrRmRDKuNhChMlR1Kw/zh-cn_image_0000002835547223.png)
  
 []()[]()
 #### [h2]应用未登录，点击跳转登录页的校验场景
@@ -149,7 +149,7 @@ export class LoginCheckInterceptor implements IHMInterceptor {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/DskiohU_SvO11407T2Yx4Q/zh-cn_image_0000002229450657.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/T7DbXaHLQp2dLS3N6Lqatw/zh-cn_image_0000002807107516.gif)
  
  
 []()[]()
@@ -272,7 +272,7 @@ export struct PayDialogContent {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/-Qss64lGQDq5hNXwb8xgiA/zh-cn_image_0000002193850796.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/jmKlkE_xTlKwJIge_cYNUA/zh-cn_image_0000002835387263.gif)
  
 
  
@@ -321,7 +321,7 @@ export class ExitAppLifecycle implements IHMLifecycle {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/4yEQ-o0GTz2Y0o56Hsw27g/zh-cn_image_0000002193850804.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/14Yy9nqSQoSBhW7rh7eTSQ/zh-cn_image_0000002806947600.gif)
  
 
  
@@ -432,7 +432,7 @@ HMRouterMgr.to('ProductContent')
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ElygNaOYQQqpqIMH1qhnoA/zh-cn_image_0000002194010372.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Mc4hl0O3RgmW7LUNd_P63A/zh-cn_image_0000002835547225.gif)
  
 
  
@@ -535,7 +535,7 @@ export struct CommentInput {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/JfZ8cSRCT-CNn_bnG78d-Q/zh-cn_image_0000002194010392.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/J6BTl5b_RLuHD4taTj_FZA/zh-cn_image_0000002835547227.gif)
  
 
  
@@ -596,7 +596,7 @@ export class LiveInteractiveAnimator implements IHMAnimator {
  
 运行效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/NBSJsPsyRl2NKnGXNsEFSw/zh-cn_image_0000002194010388.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/DxH7l07gQ5Whg-3c2sPbCw/zh-cn_image_0000002807107518.gif)
  
 
  
@@ -645,7 +645,7 @@ export class ExampleLifecycle implements IHMLifecycle {
  
  
 图2 数据请求预加载流程
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/h2hHX0LHStWEHIwBmSFxbA/zh-cn_image_0000002428190130.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/2MdCt_3PQGKYma-IZb-uqQ/zh-cn_image_0000002835547221.png)
  
 []()[]()
 #### [h2]页面重开数据恢复
@@ -723,7 +723,7 @@ export struct CommentInput {
  
  
 图3 页面重开数据恢复流程
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/tOqsnRVRSUiT74IPfF1Hfw/zh-cn_image_0000002461709833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/SIENabvoSHC-vEvmKTXFjQ/zh-cn_image_0000002835387257.png)
  
 []()[]()
 #### 维测场景
@@ -760,7 +760,7 @@ export class PageDurationLifecycle implements IHMLifecycle {
  
  
 图4 页面埋点日志记录
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/DpCuoOBCQc2hND0A8yDBwg/zh-cn_image_0000002194010384.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/UbIvn173SoCFvDWwkZTtRg/zh-cn_image_0000002807107512.png)
  
  
 []()[]()

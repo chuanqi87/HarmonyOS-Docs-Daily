@@ -4,7 +4,7 @@
 # menu
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_gQlkfDeR5qmezlIxFUffg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/PtPInGQlT4S_TOPn25E-Vw/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -47,7 +47,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/HbehT9pERBeyK5qY1aoTzQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/b1wca6abTdOZDaA7XdDkjA/note_3.0-zh-cn.png) 
  
  不支持focusable、disabled属性。
   
@@ -150,4 +150,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fBcQ6RFTSgaHXIBqPzQmdA/zh-cn_image_0000002821839401.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/WO6j4wHXQUOtd94WyzEaMQ/zh-cn_image_0000002834467563.png)

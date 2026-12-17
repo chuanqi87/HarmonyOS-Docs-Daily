@@ -10,7 +10,7 @@
  
 示例工程中包含一个模块entry，将entry模块交付到构建产物default中，模块定制两种不同的编译模式debug、release，将两种构建模式均绑定到构建产物default中。工程示例图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/9HYYT9CSRaGuZPLkcTCU1g/zh-cn_image_0000002779566440.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/8t2xuXzNTRe6Gnr0F58FAA/zh-cn_image_0000002793022496.png)
  
 []()[]()
 #### 工程级build-profile.json5示例
@@ -18,7 +18,6 @@
 ```json5
 {
   "app": {
-    "signingConfigs": [],
     "products": [
       {
         "name": "default",
@@ -145,7 +144,7 @@ hvigorw --mode project -p product=default -p buildMode=debug assembleApp
  
 编译产物示例如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ZLjlj3AXR-ajDRWq0kCOFg/zh-cn_image_0000002810973119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/KucL3jhDRrK98UkLMKNyRg/zh-cn_image_0000002792862530.png)
  
 示例2：构建APP时，构建产物为default，指定构建模式为release，可执行如下命令：
  
@@ -155,7 +154,7 @@ hvigorw --mode project -p product=default -p buildMode=release assembleApp
  
 编译产物示例如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/XsAa9QU-RWSEe22U3C2ylQ/zh-cn_image_0000002810973251.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/0lvXvDyhRdO6tacvlwN5MQ/zh-cn_image_0000002821742441.png)
  
  
 []()[]()
@@ -163,4 +162,4 @@ hvigorw --mode project -p product=default -p buildMode=release assembleApp
 
 在DevEco Studio界面进行可视化配置，Product选择default，Build Mode选择debug后，点击Build -> Build Hap(s)/APP(s) -> Build APP(s) ，打包出产物为default、构建模式为debug的APP包。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/hVa3obygQV2Oi0YxzVuAQQ/zh-cn_image_0000002811091183.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Ne5A6LGjRjuq7ikLokSWvw/zh-cn_image_0000002821742443.png)

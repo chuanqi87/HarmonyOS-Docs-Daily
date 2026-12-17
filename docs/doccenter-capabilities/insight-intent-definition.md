@@ -39,7 +39,7 @@
      []()[]()     
 #### 创建自定义意图
      
-当现有标准意图定义无法覆盖应用的功能时，开发者可以自定义意图。系统入口需要解析开发者定义的意图描述和参数规范，意图匹配用户语义后，触发意图执行。自定义意图的属性通过[IntentDecoratorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-insightintentdecorator#intentdecoratorinfo)及其子类定义，需要包含如下要素：
+从API版本20开始，支持创建自定义意图。当现有标准意图定义无法覆盖应用的功能时，开发者可以自定义意图。系统入口需要解析开发者定义的意图描述和参数规范，意图匹配用户语义后，触发意图执行。自定义意图的属性通过[IntentDecoratorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-insightintentdecorator#intentdecoratorinfo)及其子类定义，需要包含如下要素：
      
       
 - 大语言模型描述：自然语言描述意图功能，供系统入口解析语义。该描述应尽可能的精确并全面，涵盖该意图提供的能力范围，包括功能定义、约束限制等。

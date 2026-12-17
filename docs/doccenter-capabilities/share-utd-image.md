@@ -14,7 +14,7 @@
 - 
 目标应用接收时，可便捷的处理图片内容。例如：将一张图片分享给畅连，发送给畅连好友。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/csW5GdiyRqek5ZWbCePfJg/zh-cn_image_0000002792878312.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/eGfV5vHTSPeiaL2APlrTbA/zh-cn_image_0000002834466393.png)
   
 
   
@@ -53,7 +53,7 @@ let shareData: systemShare.SharedData = new systemShare.SharedData({
 });
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/ckvYxrkTQMK1zntt146Vlw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/cD_lqyp9T-KNTs5iblx_qA/note_3.0-zh-cn.png) 
   
 沙箱路径可通过[fileUri.getUriFromPath](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fileuri#fileurigeturifrompath)方法获取文件URI。
   

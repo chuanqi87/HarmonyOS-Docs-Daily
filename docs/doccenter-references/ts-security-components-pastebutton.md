@@ -6,7 +6,7 @@
     
 安全控件的粘贴控件。用户点击粘贴控件，应用可以临时获取读取剪贴板权限。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/nrtSIjkJSViVJ38Q9OGTbQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/zH5b1iWMQ1qbxsINVhsV0Q/note_3.0-zh-cn.png)      
       
 该组件从API version 10开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -109,7 +109,7 @@ buttonType: ButtonType.Capsule
      
 用于设置粘贴控件的图标、文本、按钮类型等属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/mrAkdLFvSHK1mBDQCeMzsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/GXqLmhKsQvWRMHXX8UPasA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -382,4 +382,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/9wCrFa-nRbqJFTLGWjgzaQ/zh-cn_image_0000002793039316.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/xLwpbTy0RKWc3TkY0-XIzw/zh-cn_image_0000002834387417.png)

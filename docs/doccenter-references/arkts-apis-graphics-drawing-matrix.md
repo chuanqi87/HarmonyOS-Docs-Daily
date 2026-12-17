@@ -8,15 +8,15 @@
     
 表示为3×3的矩阵，如下图所示：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/L_yf3y8pRhCYpi8M_W8Q9A/zh-cn_image_0000002793039870.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/L-ZoRWvPQHywyWlKOmKsYA/zh-cn_image_0000002834468243.png)
     
 矩阵中的元素从左到右，从上到下分别表示水平缩放因子、水平倾斜系数、水平位移系数、垂直倾斜系数、垂直缩放因子、垂直位移系数、x轴透视系数、y轴透视系数、透视缩放因子。
     
 设(x1, y1)为源坐标点，(x2, y2)为源坐标点通过矩阵变换后的坐标点，则两个坐标点的关系如下：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Eg8ZALKkQsu0R2yDs4Hbcg/zh-cn_image_0000002792879896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/cYF94SlKQdGFoVD-WfEWog/zh-cn_image_0000002806148486.png)
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/2ktUSVmuRHmhVWS89j6RkQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/AusPwk-JSsClsX_6_gsr3w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -1274,7 +1274,7 @@ mapRect(dst: common2D.Rect, src: common2D.Rect): boolean
      
 将目标矩形设置为源矩形通过矩阵变换后的图形的外接矩形。如下图所示，蓝色矩形为源矩形，假设黄色矩形为源矩形通过矩阵变换形成的图形，此时黄色矩形的边不与坐标轴平行，无法使用矩形对象表示，因此，将目标矩形设置为黄色矩形的外接矩形，即黑色矩形。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/XNE5jmjASSGfvpDS4ZEjEg/zh-cn_image_0000002821839801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Mrx3NwxXQXaDes23R3sIPA/zh-cn_image_0000002834388247.png)
      
 系统能力： SystemCapability.Graphics.Drawing
      

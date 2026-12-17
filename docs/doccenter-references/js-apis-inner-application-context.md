@@ -6,7 +6,7 @@
     
 Context是Stage模型的上下文基类，主要用于访问特定应用程序的资源，以及执行应用级操作的回调。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/QjfqQQfBRpmd9Bn4Q5CU2w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/PUoKP92XRRuX3EfD0xMisg/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -23,17 +23,17 @@ Context是Stage模型的上下文基类，主要用于访问特定应用程序�
 -        
 不同类型Context的继承关系如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/_iL15AbRT0OY7FQdAd7_6w/zh-cn_image_0000002821758483.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/wbEnbq7XQkKmZYQNLyBxHw/zh-cn_image_0000002806146904.png)
       
       
 -        
 不同类型Context的持有关系如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/yMYAZVseQdKGlxe54P1dLw/zh-cn_image_0000002793038546.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_LwTTPW9R7yJRs0lIXnnog/zh-cn_image_0000002834386665.png)
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dGnlynrJTv-aeyo1BSrZ5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/7w-CGffDS1W8mfj0VQrbPQ/note_3.0-zh-cn.png)       
        
 [UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)是指UI实例上下文，用于关联窗口与UI页面。与本文档中的应用上下文Context无直接关联，不存在继承或持有关系。
       
@@ -165,7 +165,7 @@ createModuleContext(moduleName: string): Context
      
 根据模块名创建上下文。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/8heu4QxvR3W9yzJnH0945w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/E5S3bB7ZRG2NJdgRLvJgVg/note_3.0-zh-cn.png)       
        
         
 -          

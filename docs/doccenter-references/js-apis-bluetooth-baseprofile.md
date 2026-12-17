@@ -6,7 +6,7 @@
     
 本模块提供不同的蓝牙技术协议的基础公共方法，为[A2DP](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#a2dp)、[HFP](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#hfp)、[PAN](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#pan)等蓝牙[Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#profile)提供连接状态查询、连接状态订阅与取消订阅等公共能力，适用于需要在应用中统一管理多种蓝牙Profile连接状态的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/rpGtmyjHTguO1T1fWUP56A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/pq6UXnxLTT-bL6SoIydr6Q/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -59,7 +59,7 @@ type ProfileConnectionState = constant.ProfileConnectionState
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | deviceId          | string          | 否          | 否          | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 否          | 否          | 对端设备地址，例如："11:22:33:44:55:66"。        
         
           | state          | [ProfileConnectionState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bluetooth-constant#profileconnectionstate)          | 否          | 否          | Profile连接状态。        
         
@@ -223,7 +223,7 @@ getConnectionState(deviceId: string): ProfileConnectionState
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | deviceId          | string          | 是          | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。        
+          | deviceId          | string          | 是          | 对端设备地址，例如："11:22:33:44:55:66"。        
              
      
      
@@ -269,7 +269,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 
 try {
     let a2dpSrc = a2dp.createA2dpSrcProfile(); // 以a2dp举例
-    let ret = a2dpSrc.getConnectionState('XX:XX:XX:XX:XX:XX');
+    let ret = a2dpSrc.getConnectionState('11:22:33:44:55:66');
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
 }

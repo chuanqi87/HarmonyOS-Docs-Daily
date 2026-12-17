@@ -11,7 +11,7 @@
 
 - [JS对象长期被JS持有导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkweb-oom-js-object-held-by-js-object)：ArkWeb V8引擎通过GC机制保证JS代码执行结束后释放JS对象所占内存，若想在JS代码执行过程中及时释放内存，则需依靠开发者对JS对象生命周期的管理。本文通过两种场景分析JS对象内存占用过高导致引擎OOM的问题，并通过堆快照文件展示这类情况的堆内存特征。
 
- 
+  
 []()[]()
 #### ArkWeb V8引擎堆内存简介
 
@@ -19,39 +19,23 @@ V8 JavaScript engine（以下简称V8）作为底层JS引擎，其内存划分�
   
 
 
- | 
-区域
-   | 
-用途
+ | 区域  | 用途 
   
-  
- | 
-代码空间
-   | 
-存储编译后的字节码与机器码
-  
+ | 代码空间  | 存储编译后的字节码与机器码 
  
- | 
-堆空间
-   | 
-动态分配对象（内存管理的核心区域）
-  
+ | 堆空间  | 动态分配对象（内存管理的核心区域） 
  
- | 
-栈空间
-   | 
-存储函数调用与原始类型
-  
+ | 栈空间  | 存储函数调用与原始类型 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/y0CKoSMuQc-Ey70y5jc5ng/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/WRWuyb4ZSLaKEoA_reujrg/note_3.0-zh-cn.png) 
+ 
 堆空间存放JS源码中创建的对象，是内存泄漏问题的高发区域。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]V8堆内存管理（分代模型）
 
@@ -81,7 +65,7 @@ V8的堆内存管理基于分代假说：大多数对象的生命周期较短。
 - 子区域划分：老生代进一步细分为多个空间，如Old Pointer Space存放包含指针的对象、Old Data Space存放仅包含原始数据的对象、Large Object Space存放体积超过1MB的大对象、Code Space存放JIT编译后的代码、Map Space存放对象布局结构信息。
 
  
- 
+  
 []()[]()
 #### [h2]垃圾回收算法
 
@@ -89,7 +73,7 @@ V8会在满足特定条件时触发GC（垃圾回收）。GC会回收生命周�
  
 V8提供了调整GC的参数与配置，可结合业务对内存/性能进行激进优化。
  
- 
+  
 []()[]()
 #### V8 OOM
 
@@ -97,7 +81,7 @@ V8提供了调整GC的参数与配置，可结合业务对内存/性能进行激
  
 这类内存问题通常使用堆导出技术获取堆内存快照，帮助开发者查看OOM时的堆内存使用情况，以便定位OOM问题。
  
- 
+  
 []()[]()
 #### [h2]堆内存快照
 
@@ -107,13 +91,9 @@ heapsnapshot格式：业界标准的JS堆内存快照格式，可直接导入Chr
  
 rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙推出了rawheap格式。可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)解析为heapsnapshot文件。
  
-
- 
 ArkWeb堆内存快照导出方法：
  
 参考[查询虚拟机堆内存](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper#查询虚拟机堆内存)，使用命令[hidumper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidumper) --arkweb-js pid [--raw]导出内存快照。其中--arkweb-js表示执行arkweb js堆dump，pid为应用进程ID，--raw为非必选参数，表示导出rawheap格式文件，如果使用了该选项，可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)将rawheap格式文件转换为heapsnapshot格式文件。不使用该选项，默认导出heapsnapshot格式文件。
- 
-
  
 堆内存快照分析方法：
  

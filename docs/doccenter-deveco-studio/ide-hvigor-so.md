@@ -42,7 +42,7 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/gMM91yKKREWsnU8h-000WQ/zh-cn_image_0000002808886613.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/zp-a5GnOTLKeDDHg7CEJCg/zh-cn_image_0000002792863076.png)
  
 在工程的CMakeLists.txt脚本中声明链接：
  
@@ -53,6 +53,6 @@ add_library(entry SHARED napi_init.cpp)
 target_link_libraries(entry PUBLIC curl::curl)
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/8VBT_A7bRemWaOmM7Z5joQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/rBaF7PlXR3ucFsHKqrWrag/note_3.0-zh-cn.png) 
 
 对于本地模块，HAR仅暴露本模块构建的so库，HSP暴露本模块构建及所依赖的so库。

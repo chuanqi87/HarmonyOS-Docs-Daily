@@ -11,7 +11,7 @@
      
 SystemCapability，下文统一简称为SysCap，用于标识一组实现特定开放能力的API集合，如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/u0wz5yWtRN2Z8v5sDewg-g/zh-cn_image_0000002792878566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/rk2ethNWTdCU6GTO2ZUbng/zh-cn_image_0000002805986966.png)
      
 以名为SystemCapability.Communication.Bluetooth.Core的蓝牙SysCap为例，它代表了一组蓝牙能力相关的API，包括：
      
@@ -37,8 +37,6 @@ SystemCapability，下文统一简称为SysCap，用于标识一组实现特定�
      []()[]()     
 #### SysCap的用途
      
-SysCap的用途：
-     
       
 -        
 首要职责：隔离不同设备类型之间的开放能力差异。
@@ -55,7 +53,7 @@ SysCap的用途：
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/T6TBWBa5RnuwlIXXobxvmQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/tV_5IOSySxCZt9oj6C6dxw/caution_3.0-zh-cn.png)       
        
 同一设备类型下不同的产品型号，软硬件规格可能不一致，所以需要开发者通过canIUse和能力查询接口判断，以达到先查询后使用的目的。例如部分手机不支持POI功能，所以需要开发者先使用canIUse判断SystemCapability.Location.Location.Core在手机上是否可调用，接着还需使用[geoLocationManager.isPoiServiceSupported](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-geolocationmanager#geolocationmanagerispoiservicesupported20)查询系统（即软件）是否支持POI服务，全部支持之后开发者才可正常使用POI相关接口。详情请参见[SysCap适配应用开发](#syscap适配应用开发)。
       
@@ -67,7 +65,7 @@ SysCap的用途：
      
 SysCap与SDK、Kit形成结构化、层级化结构，如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/mefWTISlReeXIyWp5RU4Rw/zh-cn_image_0000002821838473.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/0asa1Fz6TCK1ZYHC0-B-xw/zh-cn_image_0000002834466649.png)
      
       
 -        
@@ -87,7 +85,7 @@ SDK由多个功能独立的Kit组成；
      
 以Tablet设备为例，如果开发者在.ets文件上导入以“a”开头的某个模块的具体内容（例如：接口、类、函数、变量、对象等），DevEco Studio会联想出所有支持在Tablet上可用的某个模块的具体内容，如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/TCZM6nX2Rdes5XrhPAyKYA/zh-cn_image_0000002821758475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/3G3Kr8azSxKrTviPGhsSYw/zh-cn_image_0000002806146896.png)
     
     
      []()[]()     
@@ -99,19 +97,19 @@ SDK的“device-define”文件夹可在DevEco Studio左侧项目栏的“外部
      
 如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/PiHoecRZSUCP4sMrqd5O3Q/zh-cn_image_0000002793038538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/f5Ou2mJMTbiTITPQJq7cXw/zh-cn_image_0000002834386657.png)
      
 开发者在DevEco Studio创建工程时，需要选择应用的设备类型Device type：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/tw-JIcfaRHKWl-DVS8MH0g/zh-cn_image_0000002792878568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ToOSqqViQwqUHKuoJAQozA/zh-cn_image_0000002805986968.png)
      
 也可在新建工程后，通过修改module.json5文件中的[deviceTypes](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#devicetypes标签)指定应用支持的设备类型：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/rzRws1KcTauLWrm3l8PL1Q/zh-cn_image_0000002821838475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/K2I6eGfSRbuunAgtTSyXsw/zh-cn_image_0000002834466651.png)
      
 DevEco Studio自动识别项目中的设备类型，定位SDK“device-define”下对应的SysCap集合，进而提取该设备支持的API，用于智能提示与自动联想，助力开发者精准、高效地调用所需接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/bRp-ywW4SUWnQCMl8Zkekw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/dhbeP-4kSpqWyWdzNLI7Fg/caution_3.0-zh-cn.png)       
        
 当设备类型为多个时，此时DevEco Studio识别的SysCap集合是这几个设备类型的并集。
       
@@ -175,7 +173,7 @@ if (result) {
      
 使用系统侧的isXXXAvailable()、isXXXSupported()、canMakeXXX()等接口判断API是否可用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/KfldlC_hQ5yedtlZTtC9jQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ModRBot7QwKdumfDsq6_aw/note_3.0-zh-cn.png)       
        
 并不是所有API都会有能力查询接口，若需要验证的API没有能力查询接口，可通过主动监听或错误码异常处理来判断API是否可用。
       
@@ -303,7 +301,7 @@ media.createAVScreenCaptureRecorder().then((captureRecorder: media.AVScreenCaptu
      
 单设备应用开发时，DevEco Studio只识别到一种设备类型，适配开发过程如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/-Zg4yAMPR3adILRrQV9pPQ/zh-cn_image_0000002821758477.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/3HpO5bPNQaKmh0yPqsuAww/zh-cn_image_0000002806146898.png)
      
       
 -        
@@ -321,7 +319,7 @@ media.createAVScreenCaptureRecorder().then((captureRecorder: media.AVScreenCaptu
      
 多设备应用开发时，DevEco Studio需同时识别多种设备类型，适配开发过程如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/qQh1OgFBTMWf7UecC334Yg/zh-cn_image_0000002793038540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/ARwqXRzwRcqxpF1GKl9CyQ/zh-cn_image_0000002834386659.png)
      
       
 -        

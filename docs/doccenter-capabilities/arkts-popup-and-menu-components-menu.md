@@ -27,7 +27,7 @@ Button('click for Menu')
   ])
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/rXZ780rpTxOR7Oq9XIBrsA/zh-cn_image_0000002793036746.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/VzWrgQb5TCyzhffBE1jMeA/zh-cn_image_0000002806145092.png)
     
     
      []()[]()     
@@ -132,7 +132,7 @@ Button('click for Menu')
   .bindMenu(this.MyMenu)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/zzlXOrpOTleMG_Rd8pmQ6Q/zh-cn_image_0000002792876778.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/pZBiTh5ARQ2fkC7XlBJ07g/zh-cn_image_0000002834384849.png)
     
     
      []()[]()     
@@ -191,7 +191,7 @@ Button('click for Menu')
      
 从API version 18起，菜单支持中轴避让功能。从API version 20开始，在2in1设备上默认启用（仅在窗口处于瀑布模式时产生避让）。开发者可通过[ContextMenuOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-menu#contextmenuoptions10)中的enableHoverMode属性，控制菜单是否启用中轴避让。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ilQ2-Q_5SBOnzVpn00nuDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/TlxapaUmT3OsQE7ecHIfxQ/note_3.0-zh-cn.png)       
        
         
 - 如果菜单的点击位置在中轴区域，则菜单不会避让。
@@ -273,7 +273,7 @@ export struct SupportAvoidCentralAxisMenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/BIOGoR_FQS-QIL8rLETQyQ/zh-cn_image_0000002821836683.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/wzHI_KjzRviun13RwwSl8g/zh-cn_image_0000002805985156.gif)
     
     
      []()[]()     
@@ -315,7 +315,7 @@ export struct EventTransSubWindowMenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/pTY0UJDSTr--P04c3a8R0Q/zh-cn_image_0000002821756685.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/d8Y2qTCQTxKHTrMsVOunjQ/zh-cn_image_0000002834464843.gif)
     
     
      []()[]()     
@@ -323,7 +323,7 @@ export struct EventTransSubWindowMenuExample {
      
 菜单从API version 20开始支持基于绑定组件在指定位置弹出。通过设置水平与垂直偏移量，控制菜单相对于绑定组件左上角的弹出位置。与单独使用offset接口不同，此方法可使菜单覆盖显示在绑定组件上。需要指定弹出位置时，可使用[ContextMenuOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-menu#contextmenuoptions10)的anchorPosition属性进行设置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ye3t2Q22Thy5mVS8J6BLHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/NRYUgme6QtWDr-NC8sMJhQ/note_3.0-zh-cn.png)       
        
         
 - 当菜单处于预览状态时，设定的定位偏移量将无法生效。
@@ -382,4 +382,4 @@ export struct BindComponentMenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/dbY00cBpRu2fjNYL-8M20w/zh-cn_image_0000002793036748.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/A4SFw9sLRLCz9428fFQixA/zh-cn_image_0000002806145094.gif)

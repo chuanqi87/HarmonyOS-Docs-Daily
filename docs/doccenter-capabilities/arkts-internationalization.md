@@ -21,7 +21,7 @@
                
           | 镜像前          | 镜像后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/miB3UeqYRDy1RSJBz_GeYA/zh-cn_image_0000002821756851.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/CxSKMEJQRyaEHRywxCZRug/zh-cn_image_0000002793036914.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/cUEuWp2KSX63jP9Z5-YKlg/zh-cn_image_0000002834465005.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/kju0rMb3QjaYBh69BLxVnQ/zh-cn_image_0000002806145256.png)        
              
      
      
@@ -204,7 +204,7 @@ struct CustomizeCanvasComponentDrawing {
                
           | 镜像前          | 镜像后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/XZrTu0WqQ_CiM6cTlACb0A/zh-cn_image_0000002792876944.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Pj4gCa9cQa6kupQsKOcL_g/zh-cn_image_0000002821836847.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/5M1ZKdZOTGmn_yDo_iUx3w/zh-cn_image_0000002834385013.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/MPR6jZj7T7OPD8qy0wDe7g/zh-cn_image_0000002805985320.jpg)        
              
      
     
@@ -218,7 +218,7 @@ struct CustomizeCanvasComponentDrawing {
      
 在LTR与RTL文本混排时，如一个英文句子中包含阿拉伯语的单词或短语，显示顺序将变得复杂。下图为数字和维吾尔语混合时对应的字符逻辑顺序。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/2aAmJE5JSLCWv3tjwn4wqg/zh-cn_image_0000002821756853.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/h9r4BAXSQ1Wg2XUGYSzKvg/zh-cn_image_0000002834465007.png)
      
 此时，文本渲染引擎会采用名为“双向算法”或“Unicode双向算法”（Unicode Bidirectional Algorithm）的方法来确定字符的显示顺序。下图展示了LTR与RTL文本混合时对应的字符显示顺序，确定字符方向的基本原则如下：
      
@@ -236,4 +236,4 @@ struct CustomizeCanvasComponentDrawing {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/aG4Ch8G9RLGN3r8s1KPCrA/zh-cn_image_0000002793036916.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/lZom8viqStGTu65-71b70w/zh-cn_image_0000002806145258.png)

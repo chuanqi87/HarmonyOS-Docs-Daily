@@ -71,7 +71,7 @@ E_PERMISSION = 201
  
 
 
- | 名称  | 函数 
+ | 名称  | 描述 
   
  | 
 int32_t [HMS_HandWrite_GetPredictPoint](#hms_handwrite_getpredictpoint)(const [HandWrite_HistoricalPoint](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-handwrite-struct-historicalpoint)* event,
@@ -79,7 +79,7 @@ int32_t [HMS_HandWrite_GetPredictPoint](#hms_handwrite_getpredictpoint)(const [H
 int32_t size, float *predictPointX, float *predictPointY)
    | 此接口用于获取预测点。 
  
- | int32_t [HMS_HandWrite_SetRefreshDelayOff](#hms_handwrite_setrefreshdelayoff)(const char* xcomponentId, const bool enable)  | 此接口用于提升手写笔书写时延。 
+ | int32_t [HMS_HandWrite_SetRefreshDelayOff](#hms_handwrite_setrefreshdelayoff)(const char* xcomponentId, const bool enable)  | 此接口用于降低手写笔书写时延。 
   
  
  
@@ -170,7 +170,9 @@ int32_t HMS_HandWrite_SetRefreshDelayOff(const char* xcomponentId, const bool en
  
 描述
  
-此接口用于笔记类应用提升手写笔书写时延。
+此接口用于笔记类应用降低手写笔书写时延。
+ 
+需要权限： ohos.permission.STYLUS_FRAME_BOOST
  
 起始版本： 26.0.0
   

@@ -6,7 +6,7 @@
 
 BitVector是一种线性数据结构，底层基于数组实现。BitVector中存储元素为bit值，能存储和处理bit级别的操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/yZO90C-HT6eXdRVcq9o0lA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/NLUGwo2YQQSJRw_bufMR_A/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -195,7 +195,7 @@ has(element: number, fromIndex: number, toIndex: number): boolean
  
  | fromIndex  | number  | 是  | 范围起始索引，包含本索引值。fromIndex < 0或者fromIndex >= toIndex时，则会抛出错误。 
  
- | toIndex  | number  | 是  | 范围终止索引，不包含本索引值。toIndex < 0或者toIndex >= length时，则会抛出错误。 
+ | toIndex  | number  | 是  | 范围终止索引，包含本索引值。toIndex < 0或者toIndex > length时，则会抛出错误。 
   
  
  
@@ -816,7 +816,7 @@ while (!temp.done) {
  
 返回一个迭代器，迭代器的每一项都是一个 JavaScript 对象，并返回该对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/yIC_h_obQ2Cp3AF9p1D1AA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/MjmBkcxpTIqjRG5MbypmrQ/note_3.0-zh-cn.png) 
  
 本接口不支持在.ets文件中使用。
   

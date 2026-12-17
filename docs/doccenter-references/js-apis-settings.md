@@ -6,7 +6,7 @@
     
 本模块提供访问设置数据项的能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/uZMTeMKAT9GoZRhI0XkmMw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/81bWhSDWTRibseG3E23WHA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -1329,6 +1329,12 @@ registerKeyObserver(context: Context, name: string, domainName: string, observer
      
 系统能力：SystemCapability.Applications.Settings.Core
      
+需要权限：
+     
+      
+- 监听USER_SECURITY域需要权限ohos.permission.MANAGE_SECURE_SETTINGS，该权限仅系统应用可用。
+     
+     
 参数：
      
       
@@ -1404,6 +1410,12 @@ unregisterKeyObserver(context: Context, name: string, domainName: string): boole
 模型约束：此接口仅可在Stage模型下使用。
      
 系统能力：SystemCapability.Applications.Settings.Core
+     
+需要权限：
+     
+      
+- 监听USER_SECURITY域需要权限ohos.permission.MANAGE_SECURE_SETTINGS，该权限仅系统应用可用。
+     
      
 参数：
      
@@ -1538,7 +1550,7 @@ enableAirplaneMode(enable: boolean, callback: AsyncCallback<void>): void
      
 启用或禁用飞行模式。使用callback异步回调（暂不支持）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/XawrGtVQSqirJUt8dUbb_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/MCdrvTV2QnGz4FDEEDLu1w/note_3.0-zh-cn.png)       
        
 从 API version 7开始支持，从API version 26.0.0开始废弃，此接口不再提供替代接口。
       
@@ -1579,7 +1591,7 @@ enableAirplaneMode(enable: boolean): Promise<void>
      
 启用或禁用飞行模式。使用Promise异步回调（暂不支持）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/d9ncSBDuTWyU68TVKSI1Tg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/KAINF79jQSCMeqLqmoFPQA/note_3.0-zh-cn.png)       
        
 从 API version 7开始支持，从API version 26.0.0开始废弃，此接口不再提供替代接口。
       
@@ -1626,7 +1638,7 @@ canShowFloating(callback: AsyncCallback<boolean>): void
      
 检查应用是否能够以悬浮窗形式显示。使用callback异步回调（暂不支持）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/McyiTocmQOeVLY4LKQJD5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/MgGmp1ZkRbmZqfbvXYx7fQ/note_3.0-zh-cn.png)       
        
 从 API version 7开始支持，从API version 26.0.0开始废弃，此接口不再提供替代接口。
       
@@ -1668,7 +1680,7 @@ canShowFloating(): Promise<boolean>
      
 检查应用是否能够以悬浮窗形式显示。使用Promise异步回调（暂不支持）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/lO_Sp5K5Q2G7ZpzLc9dT9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/vgECECXiRUKe9AGts71nWQ/note_3.0-zh-cn.png)       
        
 从 API version 7开始支持，从API version 26.0.0开始废弃，此接口不再提供替代接口。
       
@@ -1706,7 +1718,7 @@ getUriSync(name: string): string
      
 获取数据项的URI（暂不支持）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/eO1oghdpQdqhtYOEdetGGQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/hWV9HW2YShOUzCZuLEkitg/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 26.0.0开始废弃，此接口不再提供替代接口。
       
@@ -1755,7 +1767,7 @@ getURI(name: string, callback: AsyncCallback<object>): void
      
 获取数据项的URI。使用callback异步回调（暂不支持）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/9Blby1HbTUudMEfIedJpXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/0ZM_vrrFQpWUIBPzwJyIQg/note_3.0-zh-cn.png)       
        
 从 API version 7开始支持，从API version 9开始废弃，此接口不再提供替代接口。
       
@@ -1797,7 +1809,7 @@ getURI(name: string): Promise<object>
      
 获取数据项的URI。使用Promise异步回调（暂不支持）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/FoJoI3QMTcesFHDsJn-aWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Kpm6-Uj3QCShZBNNeuEMZw/note_3.0-zh-cn.png)       
        
 从 API version 7开始支持，从API version 9开始废弃，此接口不再提供替代接口。
       
@@ -1847,7 +1859,7 @@ getValue(dataAbilityHelper: DataAbilityHelper, name: string, callback: AsyncCall
      
 获取数据库中DEVICE_SHARED域指定数据项的值。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/IDUNrLeiRWKgyNPy7X_-Cw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/RMeNJpOyQwe_2O_l8c8oqQ/note_3.0-zh-cn.png)       
        
 从 API version 7开始支持，从API version 9开始废弃，建议使用[getValue()](#settingsgetvalue10)替代。
       
@@ -1901,7 +1913,7 @@ getValue(dataAbilityHelper: DataAbilityHelper, name: string): Promise<object>
      
 获取数据库中DEVICE_SHARED域指定数据项的值。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/qHSsQGMMR3uECYjUrmP1-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/kJtzpGBrQ9Cz6NZKZw3LMA/note_3.0-zh-cn.png)       
        
 从 API version 7开始支持，从API version 9开始废弃，建议使用[getValue()](#settingsgetvalue10-1)替代。
       
@@ -1959,7 +1971,7 @@ getValueSync(dataAbilityHelper: DataAbilityHelper, name: string, defValue: strin
      
 获取数据项的值。此方法相较getValue为同步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/cHAKqV38QqG4HpZ1EUX_iw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/XPua9B2SQ4m3tquDLvW69w/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃，建议使用[getValueSync()](#settingsgetvaluesync10)替代。
       
@@ -2024,7 +2036,7 @@ setValueSync(dataAbilityHelper: DataAbilityHelper, name: string, value: string):
 - 如果数据库中不存在该数据项，setValueSync方法将向数据库中插入该数据项。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/NQP7GwvcQ8eHAPqab67IkQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/nqbDZUy-TXKCCYAq3vg-Ww/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 9开始废弃，建议使用[setValueSync()](#settingssetvaluesync10)替代。
       

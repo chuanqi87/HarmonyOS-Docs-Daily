@@ -9,11 +9,11 @@
      
 对于拥有自定义前端的第三方框架（如JSON、XML、DOM树等），需将特定的DSL转换为ArkUI的声明式描述。如下图描述了JSON定义的前端框架和ArkUI声明式描述的对应关系。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/yZd9zhZMTW-f7VRFRlTd4Q/zh-cn_image_0000002792876912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/J_xPYgq7Ss2vzBkpSksNXA/zh-cn_image_0000002834384981.png)
      
 上述转换过程需要依赖额外的数据驱动，绑定至[Builder](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-builder)中，较为复杂且性能欠佳。这类框架通常依赖于ArkUI的布局、事件处理、基础的节点操作和自定义能力。大部分组件通过自定义实现，但需结合使用部分系统组件以实现混合显示，如下图示例既使用了[FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode)的自定义方法进行绘制，又使用了系统组件[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)及其子组件[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)，通过[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode)的方式将其挂载到根节点的FrameNode上混合显示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/wIX64V7GRbOxkSTnjSdzGg/zh-cn_image_0000002821836815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/tvirBRPKT7qK6GBdlIN7eg/zh-cn_image_0000002805985288.png)
      
 [FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode)的设计初衷正是为了解决上述转换问题。FrameNode表示组件树中的实体节点，与自定义占位容器组件[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)相配合，实现在占位容器内构建一棵自定义的节点树。该节点树支持动态操作，如节点的增加、修改和删除。基础的FrameNode具备设置通用属性和事件回调的功能，同时提供完整的自定义能力，涵盖自定义测量、布局和绘制等方面。
      
@@ -25,7 +25,7 @@
      
 FrameNode提供了节点创建和删除的能力。可以通过FrameNode的构造函数创建自定义FrameNode节点，通过构造函数创建的节点对应一个实体的节点。同时，可以通过FrameNode中的[dispose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#dispose12)接口来实现与实体节点的绑定关系的解除。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/LL_QPYaiTzmQizkhWwu9Iw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/hSQuqjGrR-eXzwK9EyZY8A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -55,7 +55,7 @@ FrameNode提供了节点创建和删除的能力。可以通过FrameNode的构�
      
 FrameNode提供了[getRenderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getrendernode)接口，用于获取FrameNode中的RenderNode。可以通过对获取到的RenderNode对象进行操作，动态修改FrameNode上绘制相关的属性，具体可修改的属性参考[RenderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode)的接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/l9GM9D6HSF6ukIevJMJeDQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/uQ05iqDnRn2tKI_ZU9vT8A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -75,7 +75,7 @@ BuilderNode中调用[getFrameNode](https://developer.huawei.com/consumer/cn/doc/
      
 FrameNode提供了节点的增、删、查、改的能力，能够修改非代理节点的子树结构。可以对所有FrameNode的节点的父子节点做出查询操作，并返回查询结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/0gMYP47LTc-jMpDaxyuSPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Hh1hf-8jSW-s2kRgA1c9_w/note_3.0-zh-cn.png)       
        
 对节点进行增、删、改操作的时候，会对非法操作抛出异常信息。
        
@@ -395,7 +395,7 @@ struct Index {
      
 使用[moveTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#moveto18)接口可以将FrameNode节点移动到新的父节点下，从而按需改变节点树结构。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/27o4LIYzRxqsrdAK6IA5gA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/kPgwFBVCSTK7bGvv-a-WUA/note_3.0-zh-cn.png)       
        
 当前FrameNode如果不可修改，抛出异常信息。
        
@@ -467,7 +467,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/it5S0Hf3TFiPUXHwst-2Iw/zh-cn_image_0000002821756819.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qz7WUc_zTjGeJqkKOVPSWQ/zh-cn_image_0000002834464975.gif)
     
     
      []()[]()     
@@ -475,7 +475,7 @@ struct Index {
      
 FrameNode提供了[commonAttribute](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#commonattribute12)和[commonEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#commonevent12)两个对象用于设置节点的[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)和[设置事件回调](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-uicommonevent)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/LkHAhIHiQi64PvGPysUAGA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/1tSPteHfQ3SqmDKgIEXzYg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -683,7 +683,7 @@ struct Index {
      
 [setNeedsLayout](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#setneedslayout12)可以将当前节点标记，在下一帧触发重新布局。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/fq7dzM8bQRWBOGMZPQlw6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/f6zTRkU0S2S0gfMwo7xRlA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -870,7 +870,7 @@ FrameNode提供了查询接口用于返回实体节点的基础信息。具体�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/S-IQRur0T2iWcATiY9uEYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/5ONJL8rISSuSitfrAbTbzQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -906,7 +906,7 @@ FrameNode提供了查询节点相对窗口、父组件以及屏幕位置偏移�
      
 [getPositionToWindow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getpositiontowindow12)，[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getpositiontoparent12)，[getPositionToScreen](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getpositiontoscreen12)三个接口获取到的位置信息关系如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/B3C7kfa7SN2mwTlG-H2h-g/zh-cn_image_0000002793036882.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/VMA8_UEFTOiORXPvJlpXoA/zh-cn_image_0000002806145226.png)
      
 ```TypeScript
 import { NodeController, FrameNode, UIContext } from '@kit.ArkUI';
@@ -1365,7 +1365,7 @@ struct Index {
      
 使用[dispose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#dispose12)接口可以立即解除当前FrameNode对象对实体FrameNode节点的引用关系。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/MkBGz3JKSJ2YCACTVkyaKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/s8rEOgGkThajgiSTJSNXDg/note_3.0-zh-cn.png)       
        
 在调用dispose方法后，FrameNode对象不再对应任何实际的FrameNode节点。此时，若尝试调用以下查询接口：[getMeasuredSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getmeasuredsize12)、[getLayoutPosition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getlayoutposition12)、[getUserConfigBorderWidth](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getuserconfigborderwidth12)、[getUserConfigPadding](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getuserconfigpadding12)、[getUserConfigMargin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getuserconfigmargin12)、[getUserConfigSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getuserconfigsize12)，将导致应用程序触发[jscrash](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-stability-guide#jscrash)。
        
@@ -1442,7 +1442,7 @@ class MyNodeController extends NodeController {
   // 销毁所有自定义节点
   disposeFrameNode(): void {
     if (this.rootNode !== null && this.builderNode !== null) {
-      hilog.info(0x0000, `${TEST_TAG} disposeFrameNode`, 'isCLicked');
+      hilog.info(0x0000, `${TEST_TAG} disposeFrameNode`, 'isClicked');
       this.rootNode.removeChild(this.builderNode.getFrameNode());
       this.builderNode.dispose();
 
@@ -1557,7 +1557,7 @@ struct Index {
      
 提供[NodeAdapter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#nodeadapter12)对象替代ArkTS侧的[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)功能，提供自定义节点的数据懒加载功能，实现按需迭代数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/SUk-C0uXRLOzvFi7gonoqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Q9B8vpiGTaCuHZUTmMlnNQ/note_3.0-zh-cn.png)       
        
 入参不能为负数，入参为负数时不做处理。
       
@@ -2065,7 +2065,7 @@ struct Index {
      
 通过[concatMatrix](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#concatmatrix12)可以调整自定义绘制画布的变换矩阵。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/JT8F0G86QvqWcjXq712OGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/_Ke3KP8YSx-XVXMay1EnDQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2215,7 +2215,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/tRYVoW5KQzuCzIptmFQv_g/zh-cn_image_0000002792876914.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/WV5oLa0wTLy9QUYBTZAnFw/zh-cn_image_0000002834384983.png)
     
     
      []()[]()     
@@ -2317,7 +2317,7 @@ struct ListNodeTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/TlOGW9B_Tg-f0FLlHRMe1g/zh-cn_image_0000002821836817.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/D8wI4ospS1WMW13tK8oEAA/zh-cn_image_0000002805985290.png)
     
     
      []()[]()     
@@ -2390,4 +2390,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/HjFvYZ_BRAexsUnJKXGq-w/zh-cn_image_0000002821756821.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/ts4JY_4vSDmf4_KZSSb84Q/zh-cn_image_0000002834464977.png)

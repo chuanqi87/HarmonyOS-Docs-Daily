@@ -35,6 +35,7 @@ app
             └── appWithSignedPkg
             └── enableIncrementalSoCompress
             └── deduplicateSo
+            └── installerMode
         └── debuggable
         └── generateSharedTgz
         └── resOptions
@@ -240,7 +241,7 @@ multiProjects
 
 - true：支持。
 
-- false（缺省默认值）：不支持。
+- false（默认值）：不支持。
 
   
   
@@ -849,8 +850,8 @@ products字段示例：
       "name": "default",
       "signingConfig": "default",
       "bundleName": "com.example.myapplication",
-      "compatibleSdkVersion": "26.0.0",
-      "targetSdkVersion": "26.0.0",
+      "compatibleSdkVersion": "26.0.1",
+      "targetSdkVersion": "26.0.1",
       "runtimeOS": "HarmonyOS",
       "arkTSVersion": "1.1",
       "bundleType": "app",
@@ -1065,7 +1066,7 @@ nativeCompiler
 
 - Original：原有的OpenHarmony Native编译器。
 
-- BiSheng（缺省默认值）：使用[毕昇编译器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/bisheng-compiler)进行Native编译。
+- BiSheng（默认值）：使用[毕昇编译器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/bisheng-compiler)进行Native编译。
 
   
  
@@ -1091,7 +1092,7 @@ preloadSystemSo
 
 - true：收集。
 
-- false（缺省默认值）：不收集。
+- false（默认值）：不收集。
 
  
  说明： 
@@ -1141,7 +1142,7 @@ buildAppSkipSignHap
 
 - true：跳过，即不生成签名HAP。
 
-- false（缺省默认值）：不跳过，即生成签名HAP。
+- false（默认值）：不跳过，即生成签名HAP。
 
  
 编译构建APP时，无需生成签名HAP，可将此参数修改为true，从而提升编译构建性能。
@@ -1159,7 +1160,7 @@ fastBuildApp
 
 - true：不生成HAP/HSP产物，直接生成APP产物，可加快构建速度。
 
-- false（缺省默认值）：生成HAP/HSP产物，同时生成APP产物。
+- false（默认值）：生成HAP/HSP产物，同时生成APP产物。
 
  
  说明： 
@@ -1183,7 +1184,7 @@ enableSourceCodeCheck
 是否检查HAP/HSP/HAR包（不包括未开启混淆的源码HAR）产物中的源码文件，如果检查，当产物中存在源码文件时，编译时会进行Warning提示。
  
 
-- true（缺省默认值）：检查。
+- true（默认值）：检查。
 
 - false：不检查。
 
@@ -1221,7 +1222,7 @@ deduplicateHar
 
  
 
-- false（缺省默认值）：不去除，HAR会打包到每个HAP/HSP中。
+- false（默认值）：不去除，HAR会打包到每个HAP/HSP中。
 
  
  说明： 
@@ -1261,7 +1262,7 @@ appWithSignedPkg
 
 - true：除了默认的app包之外，额外生成产物名称带all的app包，包里的hap和hsp都是签名的包。
 
-- false（缺省默认值）：只生成默认的app包，包里的hap和hsp都是未签名的包。
+- false（默认值）：只生成默认的app包，包里的hap和hsp都是未签名的包。
 
  
  说明： 
@@ -1281,7 +1282,7 @@ enableIncrementalSoCompress
 构建HAP/HSP时，如果工程中包含大量so并开启了压缩so体积的配置开关（module.json5的compressNativeLibs或hvigor-config.json5的ohos.pack.compressLevel），可以开启此开关复用上一次构建已经压缩好的so，加快打包速度。
  
 
-- true（缺省默认值）：开启增量压缩，如果so包内容未改变，HAP/HSP将会复用已经压缩好的so包。
+- true（默认值）：开启增量压缩，如果so包内容未改变，HAP/HSP将会复用已经压缩好的so包。
 
 - false：不开启增量压缩，每次构建对所有so重新进行压缩。
 
@@ -1299,7 +1300,39 @@ deduplicateSo
 
 - true：去除，so文件只保留一份，并且随机打包在HAP或HSP中。
 
-- false（缺省默认值）：不去除。
+- false（默认值）：不去除。
+
+  
+ 
+ | 
+installerMode
+   | 
+布尔值
+   | 
+可选
+   | 
+构建APP时，是否产出[本地安装应用包](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)。
+ 
+
+- true：产出本地安装应用包，包内为Contents目录结构，不支持上架应用市场。
+
+- false（默认值）：产出上架APP包。
+
+ 
+ 说明： 
+
+
+- 仅PC/2in1设备支持本地安装应用。
+
+ 
+
+- 一次构建中，本地安装应用包与上架APP包只能产出一个。
+
+- 本地安装应用不支持配置fastBuildApp、buildAppSkipSignHap、appWithSignedPkg、ohos.align.deviceTypes。
+
+- 本地安装应用仅支持app.json5的bundleType配置为app。
+
+ 
 
   
   
@@ -1406,7 +1439,7 @@ includeAppScopeRes
 编译HSP时，是否将AppScope目录下的资源打包到产物中。
  
 
-- true（缺省默认值）：打包。
+- true（默认值）：打包。
 
 - false：不打包。
 
@@ -1483,7 +1516,7 @@ enable
 是否将src/main/ets目录下的资源文件（.ets/.ts/.js以外的其他文件）打包到产物中。
  
 
-- true（缺省默认值）：打包。
+- true（默认值）：打包。
 
 - false：不打包。
 
@@ -1525,7 +1558,7 @@ excludes
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ZP0UR5yqR4ygthGJsq-hdg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/R8VKOYhhQ3a8VVW113jG1w/caution_3.0-zh-cn.png) 
 
 
 - 模块的src/main/ets目录下，编译时仅处理.ets/.ts/.js文件，其他文件会被当作资源文件打包进产物中，不会进行混淆或加密，如需过滤请配置excludes字段。
@@ -1654,7 +1687,7 @@ enableOverride
 
 - true：允许。
 
-- false（缺省默认值）：不允许。
+- false（默认值）：不允许。
 
   
   
@@ -1720,7 +1753,7 @@ autoLazyImport
 
 - true：添加。
 
-- false（缺省默认值）：不添加。
+- false（默认值）：不添加。
 
  
  说明： 
@@ -1752,7 +1785,7 @@ reExportCheckMode
 针对以下场景，编译时是否进行拦截报错：使用lazy import导入的变量，在同文件中被再次导出。
  
 
-- noCheck（缺省默认值）：不检查，不报错。
+- noCheck（默认值）：不检查，不报错。
 
 - compatible：兼容模式，报Warning。
 
@@ -1772,7 +1805,7 @@ branchElimination
 
 - true：启用（将导致使用"ApplyChanges"功能时，对const声明的常量的值进行的修改可能不生效）。
 
-- false（缺省默认值）：不启用。
+- false（默认值）：不启用。
 
  
  说明： 
@@ -1802,7 +1835,7 @@ skipOhModulesLint
 
 - true：跳过。
 
-- false（缺省默认值）：不跳过。
+- false（默认值）：不跳过。
 
   
  
@@ -1861,7 +1894,7 @@ targetESVersion
 
 - ES2017
 
-- ES2021（缺省默认值）。
+- ES2021（默认值）。
 
   
  
@@ -1891,7 +1924,7 @@ tsImportSoCheck
 在.ts文件导入.so文件中的符号，编译时是否对导入的符号进行类型解析。
  
 
-- false（缺省默认值）：不解析，导入的符号在使用时默认是any类型，可能会导致编译失败。
+- false（默认值）：不解析，导入的符号在使用时默认是any类型，可能会导致编译失败。
 
 - true：解析，.ts文件可以获取到符号的准确类型并且编译成功。
 
@@ -1985,7 +2018,7 @@ enable
 
 - true：启用。
 
-- false（缺省默认值）：不启用。
+- false（默认值）：不启用。
 
  
  说明： 
@@ -2073,7 +2106,7 @@ noExternalImportByPath
  
  说明： 
 
-当工程级build-profile.json5中useNormalizedOHMUrl配置为true时，noExternalImportByPath缺省默认值为true；当useNormalizedOHMUrl配置为false时，noExternalImportByPath缺省默认值为false。
+当工程级build-profile.json5中useNormalizedOHMUrl配置为true时，noExternalImportByPath默认值为true；当useNormalizedOHMUrl配置为false时，noExternalImportByPath默认值为false。
  
 
   
@@ -2090,7 +2123,7 @@ useNormalizedOHMUrl
 
 - true：使用标准化的OHMUrl格式。
 
-- false（缺省默认值）：不使用标准化的OHMUrl格式。
+- false（默认值）：不使用标准化的OHMUrl格式。
 
  
  说明： 
@@ -2124,7 +2157,7 @@ caseSensitiveCheck
 
 - true：严格校验。
 
-- false（缺省默认值）：不严格校验。
+- false（默认值）：不严格校验。
 
   
  
@@ -2140,7 +2173,7 @@ duplicateDependencyCheck
 
 - true：如果本地HSP模块依赖了相同的HAR（包括本地/远程、直接/间接），则编译报错。（注意：当依赖链中存在远程HSP，则该远程HSP及其依赖链不参与校验）。
 
-- false（缺省默认值）：不启用校验。
+- false（默认值）：不启用校验。
 
   
  
@@ -2156,7 +2189,7 @@ harLocalDependencyCheck
 
 - true：如果oh-package.json5中的dependencies、dynamicDependencies存在本地依赖，则编译报错。
 
-- false（缺省默认值）：不启用校验。
+- false（默认值）：不启用校验。
 
  
  说明： 
@@ -2178,7 +2211,7 @@ enableStrictCheckOHModule
 
 - true：严格校验，如果参数类型是undefined/null，报Error错误。
 
-- false（缺省默认值）：不严格校验，如果参数类型是undefined/null，报Warning告警。
+- false（默认值）：不严格校验，如果参数类型是undefined/null，报Warning告警。
 
   
  
@@ -2216,7 +2249,7 @@ strictCheckerOnly
 
 - false：对.ets文件执行两次语法检查，一次非严格语法检查和一次严格语法检查，两次语法检查结果合并输出。
 
-- true（缺省默认值）：对.ets文件仅执行一次严格语法检查，跳过非严格语法检查，可以减少端到端编译时间，提升编译性能。
+- true（默认值）：对.ets文件仅执行一次严格语法检查，跳过非严格语法检查，可以减少端到端编译时间，提升编译性能。
 
  
  说明： 
@@ -2236,7 +2269,7 @@ apiCompatibilityCheck
 设置ArkTS API兼容性检测级别。
  
 
-- warn（缺省默认值）：如果调用的ArkTS API 的起始版本高于工程的compatibleSdkVersion，构建时会报Warning告警。
+- warn（默认值）：如果调用的ArkTS API 的起始版本高于工程的compatibleSdkVersion，构建时会报Warning告警。
 
 - error：如果调用的ArkTS API 的起始版本高于工程的compatibleSdkVersion，构建时会报Error错误。
 
@@ -2305,7 +2338,7 @@ removePermissions字段示例：
 "buildOption": {
   "removePermissions": [
     {
-      "name": "ohos.permission.ABILITY_BACKGROUND_COMMUNICATION"
+      "name": "ohos.permission.USE_BLUETOOTH"
     },
     {
       "name": "ohos.permission.ACCELEROMETER"

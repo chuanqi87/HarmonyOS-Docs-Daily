@@ -23,7 +23,7 @@ DevEco Profiler提供实时监控（Realtime Monitor）能力，可以实时监�
  
 界面左侧为实时数据展示区域，该区域的数据显示了每一项监测内容的瞬时值，并通过饼图或者仪表盘的形式让您更加直观地观察到各项数据的使用占比以及具体数值。界面右侧则是各项数据随着时间推移的变化趋势，通过不同的图像形式（直方图、柱状图、折线图等）来更加清晰的展示某一项资源在一段时间范围内的变化趋势，以帮助您快速判断性能热点区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/e39HQhBkRDSOwZpcZu7bvw/zh-cn_image_0000002792001038.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/IYmHtkyITfeWUIt-NLKzRg/zh-cn_image_0000002798751192.png)
  
  
 []()[]()
@@ -34,7 +34,7 @@ DevEco Profiler提供实时监控（Realtime Monitor）能力，可以实时监�
 
 - Memory泳道：左侧饼图展示了当前时刻应用/元服务的内存占用、其他进程的内存占用以及未使用的内存。右侧的泳道图则展示了时间窗内的整体内存使用情况，其中绿色的部分代表系统中其他进程的内存占用，蓝色部分则展示了当前应用/元服务的内存占用情况。
 
-- FPS泳道：左侧仪表盘展示了当前设备屏幕的帧率瞬时值，红色、黄色、绿色区域则代表当前屏幕帧率是否达标理想状态。右侧柱状图则展示了每一次采集设备帧率时的数值。
+- FPS泳道：左侧仪表盘展示了当前设备屏幕的帧率瞬时值，红色、黄色、绿色区域则代表当前屏幕帧率是否达到理想状态。右侧柱状图则展示了每一次采集设备帧率时的数值。
 
 - GPU泳道：左侧仪表盘展示了当前设备GPU使用率的瞬时值，右侧泳道则展示了时间窗内的整体GPU使用率。
 
@@ -47,13 +47,13 @@ DevEco Profiler提供实时监控（Realtime Monitor）能力，可以实时监�
  
 
 - 启停控制
-点击会话区实时监控页面上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Fl2ID-ntTnWUYNikfUmH3w/zh-cn_image_0000002820680999.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/eTGUZbx8TGGucbAYomPX3A/zh-cn_image_0000002820721007.png)按钮来即时控制实时监控界面的录制状态。
+点击会话区实时监控页面上的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/XqLvFqYDTVaw-Gjus0qUIw/zh-cn_image_0000002798591270.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/3GSHcIKJR72Ut2r9tO8www/zh-cn_image_0000002827031159.png)按钮来即时控制实时监控界面的录制状态。
  
 
 - 详细数据展示
 将鼠标悬浮于所关心的泳道数据上时，界面上会出现当前时间点的时间标线以及含有当前时间点上泳道详细数据的Tooltips。更进一步，当您将鼠标悬浮于时间轴之上时，实时监控页面内的所有泳道均会以Tooltips展示出该时刻的数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/E-IDSL84TySYdqEyOcu2sg/zh-cn_image_0000002820681003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/PUw9j2-XQ9WYJR9qz95A3w/zh-cn_image_0000002798591272.png)
  
 
  
@@ -73,17 +73,17 @@ DevEco Profiler提供实时监控（Realtime Monitor）能力，可以实时监�
 - 通过如下两种方式打开Profiler：
 方式一：在鸿蒙电脑DevEco Studio图标右键，选择调优打开DevEco Profiler。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/xyH4rVKWQG2LCtaZ8T9hJw/zh-cn_image_0000002791841064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/p_TLH5LUTxW9nEWrV3wXgQ/zh-cn_image_0000002827191113.png)
  
 方式二：打开DevEco Studio后，在菜单栏点击运行 > 调优。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/9dfQC2V9RTaRp20ltypKxg/zh-cn_image_0000002820721011.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/hzuysf4qQ36M64NOU-KfZA/zh-cn_image_0000002798591278.png)
  
 
 - 选择待调优的设备、应用或进程，以及选择实时监控的模板后，点击右下角立即开始录制，或点击打开文件，导入历史数据。
 录制时若设备不止有一个主进程，还存在Extension或者Render进程，那么您需要再手动选择一个您想要监控的进程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/G1CfEfB4Qli5874l4OGH6Q/zh-cn_image_0000002792001040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/gP9jAMIQR22V3VuxK0oGxw/zh-cn_image_0000002798751190.png)
  
 
-- 在[数据区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-profiler-data#section8296319104115)点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/zbTBey3ZQCylKpzGTVh--g/zh-cn_image_0000002791841068.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/FAv34V-ASfeYgospixkdZA/zh-cn_image_0000002791841066.png)，开启/停止会话录制。
+- 在[数据区](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-profiler-data#section8296319104115)点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/xx4zRYqOQzSFX2GY1w_btA/zh-cn_image_0000002827191119.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/KlQ_UgiCTh2MJypLVKUXKw/zh-cn_image_0000002798751194.png)，开启/停止会话录制。

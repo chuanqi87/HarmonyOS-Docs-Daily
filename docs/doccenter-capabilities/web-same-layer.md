@@ -55,7 +55,7 @@ ArkWeb同层渲染特性主要提供两种能力：同层标签生命周期和�
      
 图1 同层渲染整体架构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/fOYta_VZSqqtmSBeRRw38g/zh-cn_image_0000002821837083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/FXtszFPSRVChT4qHBgw4vQ/zh-cn_image_0000002805985556.png)
     
     
      []()[]()     
@@ -231,11 +231,11 @@ Web组件：仅支持一层同层渲染嵌套，不支持多层同层渲染嵌�
        
 图2 未使用Stack包裹，TextInput的位置错位
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/4kVsHXXqT2SBge2vUqFzJQ/zh-cn_image_0000002821757085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/seQXjsHdT8aX4AGT8OktoA/zh-cn_image_0000002834465239.png)
        
 图3 使用Stack包裹，TextInput的位置正常
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/YczHKXgzQG2_dpIFfSPpVA/zh-cn_image_0000002793037148.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/gvFHOVvkRN2rOo44AW77WQ/zh-cn_image_0000002806145490.png)
       
      
     
@@ -247,7 +247,7 @@ Web组件：仅支持一层同层渲染嵌套，不支持多层同层渲染嵌�
      
 图4 同层渲染输入框
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/IPA-i_OlSV6vphLf3QKijg/zh-cn_image_0000002792877178.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/bp7PoeoMSI2xx1j64eNUcg/zh-cn_image_0000002834385247.png)
      
       
 -        
@@ -1221,7 +1221,7 @@ export class AVPlayerDemo {
 -        
 实现效果：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/0F6dnTgHTeeu422ahdXKuw/zh-cn_image_0000002821837085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/hiaa3wGbRb2Dn3mv1G0lIA/zh-cn_image_0000002805985558.png)
       
      
     
@@ -1534,11 +1534,11 @@ struct Page{
        
 未设置arkwebnativestyle的display属性：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/lWAWnB3eQkiAuX-qekZIFQ/zh-cn_image_0000002821757087.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/f3c6pjkxT8SDfrCompZaTQ/zh-cn_image_0000002834465241.png)
        
 设置arkwebnativestyle的display属性：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/tLXFOjEYRF6ReLuA8KUkGQ/zh-cn_image_0000002793037150.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Wvvj2fg6TW2v-KwwRZGFHA/zh-cn_image_0000002806145492.png)
       
      
     
@@ -1641,7 +1641,7 @@ class MyNodeController extends NodeController {
 @Component
 struct ImageComponent {
   @Prop params: Params
-  private imageOne: Resource = $rawfile('demo.PNG');
+  private imageOne: Resource = $rawfile('demo.png');
   @State src: Resource = this.imageOne
   build() {
     Column(){
@@ -1776,7 +1776,7 @@ struct Page{
     
     
      []()[]()     
-#### [h2]同层渲染组件被拉伸该如何解决？
+#### [h2]同层渲染组件被拉伸的解决方法
      
       
 -        
@@ -1824,13 +1824,13 @@ function textInputBuilder(params:Params) {
     
     
      []()[]()     
-#### [h2]如何将同层渲染组件捕获到的事件透传到Web前端？
+#### [h2]将同层渲染组件捕获到的事件透传到Web前端的方法
      
 同层渲染手势事件通过[setGestureEventResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-eventresult#setgestureeventresult14)设置手势事件消费结果，可以选择系统组件侧或ArkWeb侧消费手势事件。如果要实现系统组件侧和ArkWeb侧同时消费手势事件，可以在[setGestureEventResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-eventresult#setgestureeventresult14)中将stopPropagation设置为false，即系统组件侧消费的同时可以将手势事件向上冒泡给ArkWeb。
     
     
      []()[]()     
-#### [h2]同层渲染页面显示该插件不支持该如何解决？
+#### [h2]同层渲染页面显示该插件不支持的解决方法
      
       
 -        
@@ -1855,7 +1855,7 @@ Web({src: $rawfile('test2.html'), controller: this.browserTabController})
     
     
      []()[]()     
-#### [h2]涉及界面交互的ArkUI组件（如TextInput等）光标与输入框错位该如何解决？
+#### [h2]涉及界面交互的ArkUI组件（如TextInput等）光标与输入框错位的解决方法
      
 首先，需使用Stack包裹同层组件容器和BuilderNode。其次，同层组件容器NodeContainer应与同层标签的位置绑定。示例如下：
      

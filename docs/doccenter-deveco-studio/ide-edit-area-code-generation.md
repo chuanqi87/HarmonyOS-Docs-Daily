@@ -18,7 +18,7 @@ CodeGenie提供Inline Edit能力，支持在ArkTS文件的编辑窗口中通过�
 
 
 - 若未选中代码片段，在代码编辑区域右键选择CodeGenie > Inline Chat（或使用快捷键Alt+I，macOS中为Command+I）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ezbDzXlERd6jL4ZwehiAnQ/zh-cn_image_0000002779567050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/NcXseHaCTfm2E17MwCSsrQ/zh-cn_image_0000002821743187.png)
  
 
 - 若选中一段代码，点击Inline Chat（或使用快捷键Alt+I，macOS中为Command+I）浮框，如未出现浮框，请参考如下操作启用。
@@ -32,7 +32,7 @@ CodeGenie提供Inline Edit能力，支持在ArkTS文件的编辑窗口中通过�
 - 在DevEco Studio 6.1.0 Beta2之前版本，如未出现浮框，可在File > Settings > CodeGenie > Code Generation（macOS中为DevEco Studio > Preferences/Settings > CodeGenie > Code Generation）中取消勾选Hide  Inline Chat Overlay选项。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/OoZoxz2ASQu7mUxXe7xogw/zh-cn_image_0000002779407074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gfXjDhf3TSqfaS8Sia3vDQ/zh-cn_image_0000002821743189.png)
  
 
  
@@ -42,7 +42,7 @@ CodeGenie提供Inline Edit能力，支持在ArkTS文件的编辑窗口中通过�
 - 选择在CodeGenie中已配置的三方模型，或者使用内置模型。三方模型配置具体请参考[模型（Model）配置](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-agent-model)。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/v265I6UVRFKDYXHygxaR-Q/zh-cn_image_0000002808766631.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/asZRmVIbS3eePsNOqnGcdg/zh-cn_image_0000002792863280.png)
  
 
 
@@ -53,11 +53,11 @@ CodeGenie提供Inline Edit能力，支持在ArkTS文件的编辑窗口中通过�
 快捷指令的具体操作如下：
 
 - 未选中代码片段，在对话框中输入"/"，在键盘输入回车或点击发送，对当前代码文件开始分析。点击Stop Generation，中断本轮代码生成过程。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/hOy1bW1YSSy4XRYoTtrNoQ/zh-cn_image_0000002779407070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/gqIr8QLmSby4MPXr1ThlZw/zh-cn_image_0000002792863278.png)
  
 
 - 选中一段代码，在对话框中输入"/"，选择Parameter Validation（参数校验）、Code Explanation（代码注释）、Code Optimization（代码优化），可输入或不输入功能描述，在键盘输入回车或点击发送后等待生成，分析报告和参数校验等结果跟模型有关。点击Stop Generation，中断本轮代码生成过程。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Y01T-f4fQnysejLX8rvIoA/zh-cn_image_0000002779567052.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/wQyWQnHgSSeCMNHEB0iT4g/zh-cn_image_0000002821823187.png)
  
 
  
@@ -76,11 +76,11 @@ CodeGenie提供Inline Edit能力，支持在ArkTS文件的编辑窗口中通过�
 - 红色区域：删除的代码内容。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/J31qEqdbS7OlAtT-TCGJ0A/zh-cn_image_0000002779407072.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/nD--AfplQ0-vvi5R7qmKlQ/zh-cn_image_0000002821823191.png)
 
 - 点击Inline Chat对话框中Accept All（或使用快捷键Alt+Enter），接受当前生成的全部内容；
 
-- 点击Inline Chat对话框中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/QwqXbJ6HSaSp34_bUy_dSg/zh-cn_image_0000002808886711.png)刷新按钮/Regenerate，将根据当前描述重新生成代码片段；
+- 点击Inline Chat对话框中![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/w8p_yjFQSFGnWM4gk8KatQ/zh-cn_image_0000002821743191.png)刷新按钮/Regenerate，将根据当前描述重新生成代码片段；
 
 - 点击编辑区中Accept（或使用快捷键Shift+Ctrl+Y，macOS上为Shift+Command+Y），分段逐一接受并保留生成内容；
 

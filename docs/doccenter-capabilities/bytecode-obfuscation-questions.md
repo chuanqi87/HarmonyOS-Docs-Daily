@@ -31,7 +31,7 @@ json文件
 
  目录差异
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Ro9bn9mtSjCo1yfMHwyGzw/zh-cn_image_0000002821756097.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/6oJx5_BHRFKp3xilMid0pA/zh-cn_image_0000002793036162.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/YWkq_yoXTuy9A1edMDZjIQ/zh-cn_image_0000002834464257.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/lACAqeBmQH-GlHdndqAgsw/zh-cn_image_0000002806144504.png)
  
 字节码混淆后，obfuscation目录中多了obf、origin文件夹和config.json文件，具体详见[混淆效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/bytecode-obfuscation-guide#查看混淆效果)。
  
@@ -266,7 +266,7 @@ callargs2 0x2e, v2, v3
 - 混淆名称映射表及系统API白名单目录：build/default/[...]/release/obfuscation。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/K6vPD4oqRH-nsKS72EpmKQ/zh-cn_image_0000002792876192.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/jjPtprQ5RSuOtnI3WnqJog/zh-cn_image_0000002834384261.png)
  
 
 - 名称映射表文件：nameCache.json，该文件记录了字节码名称混淆的映射关系。
@@ -576,7 +576,7 @@ city1
  
 HSP需要将给其他模块用的方法配置到白名单中。因为主模块里也需要配置相同的白名单，所以推荐将HSP配置了白名单的混淆文件（假设名称为hsp-white-list.txt）添加到依赖它的模块的混淆配置项里，即下图files字段里。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/zYzaTMZXQh-EJetiois01g/zh-cn_image_0000002792876194.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/2gU1bcXkRLmCAaMqcmP_Ow/zh-cn_image_0000002834384263.png)
  
 案例一：动态导入某个类，类定义的地方被混淆，导入类名时却没有混淆，导致报错
  
@@ -705,7 +705,7 @@ declare a2 {
  
 ```txt
 Error message: is not callable
-Stacktrace: Cannot get SourceMap info, dump raw stack: at anonymous (ads_service|@hw-ads/ohos-ads-model|1.0.1|src/main/ets/annotations/FieldType.ts:6:1。
+Stacktrace: Cannot get SourceMap info, dump raw stack: at anonymous (ads_service|@hw-ads/ohos-ads-model|1.0.1|src/main/ets/annotations/FieldType.ts:6:1
 ```
  
 ```js
@@ -753,7 +753,7 @@ person["myAge"] = 20;
 ```
  
 ```TypeScript
-// file.ts
+// ExportInterface.ts
 // 混淆后
 const person = {
     myAge: 18
@@ -775,11 +775,11 @@ person["m"] = 20;
 []()[]()
 #### [h2]开启-enable-filename-obfuscation选项后，可能会出现的问题
 
-案例一：报错为Error Failed to get a resolved OhmUrl for 'D:code/MyApplication/f12/library1/pages/d.ets' imported by 'undefined'
+案例一：报错为Error Failed to get a resolved OhmUrl for 'D:/code/MyApplication/f12/library1/pages/d.ets' imported by 'undefined'
  
 工程的目录结构如下图所示，模块library1的外层还有目录"directory"，开启文件名混淆后，"directory" 被混淆为f12，导致路径找不到。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/kBQDtgfqR963RvjW5AdGQQ/zh-cn_image_0000002821836099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OdCr5AI6SZuIGfjy9P1Xpw/zh-cn_image_0000002805984572.png)
  
 解决方案：
  

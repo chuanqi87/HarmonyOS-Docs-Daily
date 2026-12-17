@@ -875,7 +875,7 @@ Request Body
  
  | requestBody  | serialNumber  | String  | 是  | 车钥匙卡片在华为钱包云服务器中的卡号，回调时以便发卡方根据此值识别具体的卡券记录。 
  
- | requestBody  | transPublicKey  | String  | 是  | 用于加密返回的对称秘钥，用于对返回的数据做数字信封。 
+ | requestBody  | transPublicKey  | String  | 是  | 对称密钥，用于对返回的数据做数字信封。 
  
  | requestBody  | userDeviceId  | String  | 是  | 用户在当前设备上的唯一标识。 
  
@@ -1007,7 +1007,7 @@ Request Header
  
  | sign  | 是  | String  | 对整个消息体的签名值。 
  
- | signVersion  | 否  | String  | 本次签名使用的秘钥版本号，默认值为0。 
+ | signVersion  | 否  | String  | 本次签名使用的密钥版本号，默认值为0。 
  
  | version  | 是  | String  | 接口版本号，固定值：'V2'。 
   

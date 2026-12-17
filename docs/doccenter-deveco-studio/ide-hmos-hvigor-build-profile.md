@@ -216,7 +216,7 @@ showInServiceCenter
 
 - true：显示。
 
-- false（缺省默认值）：不显示。
+- false（默认值）：不显示。
 
   
  
@@ -1082,7 +1082,7 @@ launchType
 
 - standard：同multiton，建议使用multiton替代。
 
-- singleton（缺省默认值）：单实例模式，仅第一次启动创建新实例。
+- singleton（默认值）：单实例模式，仅第一次启动创建新实例。
 
 - specified：指定实例模式，运行时由开发者决定是否创建新实例。
 
@@ -1366,7 +1366,7 @@ includeAppScopeRes
 编译HSP时，是否将AppScope目录下的资源打包到产物中。
  
 
-- true（缺省默认值）：打包。
+- true（默认值）：打包。
 
 - false：不打包。
 
@@ -1432,7 +1432,7 @@ enable
 新建工程或模块时，默认配置enable字段并且值为false，即默认不打包ets目录下的资源文件。
  
 
-- true（缺省默认值）：打包。
+- true（默认值）：打包。
 
 - false：不打包。
 
@@ -1474,7 +1474,7 @@ excludes
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/PXLH-BDJT3u3tZI17yAuqw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/hOOJe2wiTfiHP4GH1raJhA/caution_3.0-zh-cn.png) 
 
 
 - 模块的src/main/ets目录下，编译时仅处理.ets/.ts/.js文件，其他文件会被当作资源文件打包进产物中，不会进行混淆或加密，如需过滤请配置excludes字段。
@@ -1726,7 +1726,7 @@ enableOverride
 
 - true：允许。
 
-- false（缺省默认值）：不允许。
+- false（默认值）：不允许。
 
   
   
@@ -1804,7 +1804,7 @@ integratedHsp
 
 - true：是。
 
-- false（缺省默认值）：否。
+- false（默认值）：否。
 
  
  说明： 
@@ -1848,7 +1848,7 @@ branchElimination
 
 - true：启用（将导致使用"ApplyChanges"功能时，对const声明的常量的值进行的修改可能不生效）。
 
-- false（缺省默认值）：不启用。
+- false（默认值）：不启用。
 
  
  说明： 
@@ -1886,7 +1886,7 @@ byteCodeHar
 
 - 从API 12开始支持。
 
-- 当工程级build-profile.json5中useNormalizedOHMUrl配置为true时，byteCodeHar缺省默认值为true；当useNormalizedOHMUrl配置为false时，byteCodeHar缺省默认值为false。
+- 当工程级build-profile.json5中useNormalizedOHMUrl配置为true时，byteCodeHar默认值为true；当useNormalizedOHMUrl配置为false时，byteCodeHar默认值为false。
 
  
 
@@ -1904,7 +1904,7 @@ bundledDependencies
 
 - true：支持。
 
-- false（缺省默认值）：不支持。
+- false（默认值）：不支持。
 
  
  说明： 
@@ -1968,7 +1968,7 @@ autoLazyImport
 
 - true：添加。
 
-- false（缺省默认值）：不添加。
+- false（默认值）：不添加。
 
  
  说明： 
@@ -2002,7 +2002,7 @@ reExportCheckMode
 针对以下场景，编译时是否进行拦截报错：使用lazy import导入的变量，在同文件中被再次导出。
  
 
-- noCheck（缺省默认值）：不检查，不报错。
+- noCheck（默认值）：不检查，不报错。
 
 - compatible：兼容模式，报Warning。
 
@@ -2022,7 +2022,7 @@ skipOhModulesLint
 
 - true：跳过。
 
-- false（缺省默认值）：不跳过。
+- false（默认值）：不跳过。
 
   
  
@@ -2147,7 +2147,7 @@ bundledDeclare
 
 - true：生成。
 
-- false（缺省默认值）：不生成。
+- false（默认值）：不生成。
 
  
  说明： 
@@ -2169,7 +2169,7 @@ bundledAllDependencies
 
 - true：打包。
 
-- false（缺省默认值）：不打包。
+- false（默认值）：不打包。
 
   
   
@@ -2261,7 +2261,7 @@ enable
 
 - true：启用。
 
-- false（缺省默认值）：不启用。
+- false（默认值）：不启用。
 
  
  说明： 
@@ -2307,7 +2307,7 @@ transitiveDeps
 
 - true：收集。
 
-- false（缺省默认值）：不收集。
+- false（默认值）：不收集。
 
   
   
@@ -2513,7 +2513,7 @@ removePermissions字段示例：
 "buildOption": {
   "removePermissions": [
     {
-      "name": "ohos.permission.ABILITY_BACKGROUND_COMMUNICATION"
+      "name": "ohos.permission.USE_BLUETOOTH"
     },
     {
       "name": "ohos.permission.ACCELEROMETER"

@@ -25,7 +25,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/K4toLTk2QyyfniASItLBww/zh-cn_image_0000002821757297.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/5Tj_OeNRQz2YMHGwD89_fw/zh-cn_image_0000002806145702.jpg)
     
     
      []()[]()     
@@ -49,7 +49,7 @@
      
 如图表示使用人脸进行交易认证对应的UI界面示例，当用户确认交易信息内容后，则会拉起系统人脸认证界面完成对应生物特征认证交易。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/RTNIAPG1S6OTAb-JjGrAPw/zh-cn_image_0000002793037360.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/xT9mkQSwSi66qTiZKC8sLA/zh-cn_image_0000002834385459.png)
     
     
      []()[]()     

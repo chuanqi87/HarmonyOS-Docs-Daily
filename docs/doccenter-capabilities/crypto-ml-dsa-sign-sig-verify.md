@@ -10,25 +10,25 @@
     
      
 -       
-调用[cryptoFramework.createAsyKeyGenerator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair-1)，生成非对称密钥算法为ML-DSA的密钥对（KeyPair）。
+调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair-1)，生成非对称密钥算法为ML-DSA的密钥对（KeyPair）。
      
      
 -       
-调用[cryptoFramework.createSign](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesign)，指定字符串参数'ML-DSA'，创建非对称密钥类型为ML-DSA的Sign实例，用于完成签名操作。
+调用[cryptoFramework.createSign()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesign)，指定字符串参数'ML-DSA'，创建非对称密钥类型为ML-DSA的Sign实例，用于完成签名操作。
      
      
 -       
-（可选）调用[Sign.setSignSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#setsignspec)，设置ML-DSA签名参数，如确定性签名（ML_DSA_DETERMINISTIC_BOOL）、外部μ哈希模式（ML_DSA_MU_BOOL）或上下文字符串（ML_DSA_CONTEXT_UINT8ARR），当设置外部μ哈希模式（ML_DSA_MU_BOOL）为true时，上下文字符串（ML_DSA_CONTEXT_UINT8ARR）无效。
+（可选）调用[Sign.setSignSpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#setsignspec)，设置ML-DSA签名参数，如确定性签名（ML_DSA_DETERMINISTIC_BOOL）、外部μ哈希模式（ML_DSA_MU_BOOL）或上下文字符串（ML_DSA_CONTEXT_UINT8ARR），当设置外部μ哈希模式（ML_DSA_MU_BOOL）为true时，上下文字符串（ML_DSA_CONTEXT_UINT8ARR）无效。
      
      
 -       
-调用[Sign.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-3)，使用私钥（PriKey）初始化Sign实例。
+调用[Sign.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-3)，使用私钥（PriKey）初始化Sign实例。
       
 ML-DSA签名算法不支持update接口。
      
      
 -       
-调用[Sign.sign](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#sign-1)，生成数据签名。
+调用[Sign.sign()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#sign-1)，生成数据签名。
      
     
     
@@ -36,21 +36,21 @@ ML-DSA签名算法不支持update接口。
     
      
 -       
-调用[cryptoFramework.createVerify](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateverify)，指定字符串参数'ML-DSA'，创建非对称密钥类型为ML-DSA的Verify实例，用于完成验签操作。
+调用[cryptoFramework.createVerify()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateverify)，指定字符串参数'ML-DSA'，创建非对称密钥类型为ML-DSA的Verify实例，用于完成验签操作。
      
      
 -       
-（可选）调用[Verify.setVerifySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#setverifyspec)，设置ML-DSA验签参数，如外部μ哈希模式（ML_DSA_MU_BOOL）或上下文字符串（ML_DSA_CONTEXT_UINT8ARR）。验签的参数应当与签名的参数保持一致，验签时无需设置确定性签名（ML_DSA_DETERMINISTIC_BOOL）。
+（可选）调用[Verify.setVerifySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#setverifyspec)，设置ML-DSA验签参数，如外部μ哈希模式（ML_DSA_MU_BOOL）或上下文字符串（ML_DSA_CONTEXT_UINT8ARR）。验签的参数应当与签名的参数保持一致，验签时无需设置确定性签名（ML_DSA_DETERMINISTIC_BOOL）。
      
      
 -       
-调用[Verify.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-5)，使用公钥（PubKey）初始化Verify实例。
+调用[Verify.init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#init-5)，使用公钥（PubKey）初始化Verify实例。
       
 ML-DSA验签算法不支持update接口。
      
      
 -       
-调用[Verify.verify](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#verify-1)，对数据进行验签。
+调用[Verify.verify()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#verify-1)，对数据进行验签。
      
     
     

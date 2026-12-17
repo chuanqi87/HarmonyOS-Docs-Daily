@@ -16,7 +16,7 @@
  
 应用采用分层架构设计，分为三层：UI层、业务逻辑层、原生播放层，如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iefGyFLUSVWPRnf1vODcdg/zh-cn_image_0000002723216979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/a6_HbjnYQpa20ltWyfrimg/zh-cn_image_0000002835388181.png)
  
 UI层：负责界面展示和用户交互，包括播放器页面、章节列表、歌词显示、控制按钮等组件。
  
@@ -48,7 +48,7 @@ UI层：负责界面展示和用户交互，包括播放器页面、章节列表
  
 音频播放是听书场景的基础功能，支持播放控制、进度拖拽跳转、设置倍速等操作，播放效果图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/q-zMz4pcTYelNnKfssSpVg/zh-cn_image_0000002723336889.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/XpcbprsRQQSMHsMQw7Am3g/zh-cn_image_0000002806948526.gif)
  
 []()[]()
 #### [h2]实现原理
@@ -239,7 +239,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 在音频跳转时，需要同步刷新内容页面，使页面的内容与音频播放的内容保持一致，效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/t_9fP1pjSDK7Ev0yCX-Vxg/zh-cn_image_0000002693697414.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/zWWnC-YsScKbOJli7xJpVg/zh-cn_image_0000002835388179.gif)
  
  
 []()[]()
@@ -1012,7 +1012,7 @@ public async stopCasting(): Promise<void> {
  
 用户在应用内播放后，上滑结束应用进程，再进入播控中心，点击播放键正常拉起应用播放。冷启动效果如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/EnxMyJCtTb69dDI9S5hXQg/zh-cn_image_0000002693537546.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/mlyQLsIqRjKx6FaqVOt0eg/zh-cn_image_0000002806948524.gif)
  
 []()[]()
 #### [h2]实现原理

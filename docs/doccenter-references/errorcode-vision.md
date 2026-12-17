@@ -4,7 +4,7 @@
 # ArkTS API错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/KLrgbGfjSb2nxZ5qZtxnvw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/3E37FPQEQ5aJiQlROMYzSg/note_3.0-zh-cn.png) 
  
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
   
@@ -184,9 +184,18 @@ The service is abnormal.
 可能原因
  
 
-- 底层能力绑定失败。
+- 当前设备不支持AI识图功能。
+
+- 系统内存不足,内存操作失误。
+
+- 开发者无法处理的系统内部错误，包括但不限于IPC跨进程通信失败、识图服务异常等。
 
  
 处理步骤
  
-请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)方式获取技术支持。
+
+- 调用[getImageAnalyzerSupportTypes](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-image-common#getimageanalyzersupporttypes12)查看设备是否支持AI识图功能。
+
+- 请重新尝试调用，或者重启手机。
+
+- 若以上方式未能有效解决问题，请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)方式获取技术支持。

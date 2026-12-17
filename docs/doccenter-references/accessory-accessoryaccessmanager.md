@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/accessory-accessoryaccessmanager)
 
 []()[]()   
-# accessoryAccessManager（配件接入管理）
+# accessoryAccessManager (配件接入管理)
    
     
 配件接入管理模块面向华为生态合作配件设备及其生态应用提供关联唤醒、系统服务关联、按需调度和安全授信管理等能力。

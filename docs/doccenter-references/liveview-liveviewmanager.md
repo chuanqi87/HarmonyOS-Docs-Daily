@@ -1250,7 +1250,7 @@ async function buildWantAgent(): Promise<Want> {
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/CecPl34XRMmJZPm_bOy2bw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/BBI_25GST8KA8NUQS2ZMsA/note_3.0-zh-cn.png)       
        
         
 - 经、纬度传入值不允许同时为0。
@@ -1718,7 +1718,7 @@ UPLOAD：文件上传、DOWNLOAD：文件下载、IMPORT：资源导入、EXPORT
      
 辅助区元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/XrAGsIL4Tvm5U_hWU0hB2Q/zh-cn_image_0000002792879932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/HXBoowlvRCalnzTHH85iYg/zh-cn_image_0000002806148522.png)
      
       
 - 1 实况卡片辅助区类型，对应type字段:       
@@ -2068,7 +2068,7 @@ UPLOAD：文件上传、DOWNLOAD：文件下载、IMPORT：资源导入、EXPORT
      
 卡片元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/WeGRzjJyTsGgWUsEFblEuA/zh-cn_image_0000002821839837.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/koIWHFfYTCS1dHaCZQPiIA/zh-cn_image_0000002834388283.png)
      
       
 - 1 进度百分比，对应progress字段。
@@ -2146,7 +2146,7 @@ UPLOAD：文件上传、DOWNLOAD：文件下载、IMPORT：资源导入、EXPORT
      
 卡片元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ywoESMzoR8uKzSLDBp_0_A/zh-cn_image_0000002821759839.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/b2yLgyzxQ9K2a8zxaE2PSQ/zh-cn_image_0000002805988590.png)
      
       
 - 1 扩展区标题，对应title字段。
@@ -2210,7 +2210,7 @@ UPLOAD：文件上传、DOWNLOAD：文件下载、IMPORT：资源导入、EXPORT
      
 卡片元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/i9zMMuwsS1eQKq3BaTskqA/zh-cn_image_0000002793039910.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/JPV79TlgTqyQ6pdTnw9W5g/zh-cn_image_0000002834468281.png)
      
       
 - 1 左侧文本标题，对应firstTitle字段。
@@ -2348,7 +2348,7 @@ UPLOAD：文件上传、DOWNLOAD：文件下载、IMPORT：资源导入、EXPORT
      
 卡片元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ss6DMuSvTSeCqP01v7Qh-g/zh-cn_image_0000002792879934.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/AnzstWV3Qey-0HlBTEG4xA/zh-cn_image_0000002806148524.png)
      
       
 - 1 左侧主队名称，对应hostName字段。
@@ -2480,7 +2480,7 @@ UPLOAD：文件上传、DOWNLOAD：文件下载、IMPORT：资源导入、EXPORT
      
 卡片元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/WAFzxM0-Rz6KEt-Vs-MA1A/zh-cn_image_0000002821839839.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/jaWj-B4KQ427b-fVsomC5Q/zh-cn_image_0000002834388285.png)
      
       
 - 1 当前导航方向，对应currentNavigationIcon字段。
@@ -2582,7 +2582,7 @@ UPLOAD：文件上传、DOWNLOAD：文件下载、IMPORT：资源导入、EXPORT
      
 胶囊元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/GIh7lilxTaG8aNKygT6Seg/zh-cn_image_0000002821759841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/_GStEct6QTCvsq3Yj97enA/zh-cn_image_0000002805988592.png)
      
       
 - 1 实况胶囊类型，对应type字段。
@@ -2698,7 +2698,7 @@ isContentDisplayed与isTailIconDisplayed均为false时，实况胶囊的副文�
      
 胶囊元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Bn_0qXo2QMSu_IKljN1ZAw/zh-cn_image_0000002793039912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/J6q5uwQqQx2ER0I9HcyLPg/zh-cn_image_0000002834468283.png)
      
       
 - 1 实况胶囊主文本，对应title字段。
@@ -2740,7 +2740,7 @@ isContentDisplayed与isTailIconDisplayed均为false时，实况胶囊的副文�
      
 胶囊元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/9Arz99bPQAybc-6QiKAXFQ/zh-cn_image_0000002792879936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/KHmskyiBSru81raprAH9Zw/zh-cn_image_0000002806148526.png)
      
       
 - 1 实况胶囊副文本，对应content字段。
@@ -2790,7 +2790,7 @@ isContentDisplayed与isTailIconDisplayed均为false时，实况胶囊的副文�
      
 胶囊元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/GfO33raxRqqgdP4X4ffNbA/zh-cn_image_0000002821839841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/orcj8YXRTPKmybUhnxjy7g/zh-cn_image_0000002834388287.png)
      
       
 - 1 进度值显示数值占比或百分比，由indeterminate字段控制：       
@@ -2844,7 +2844,7 @@ isContentDisplayed与isTailIconDisplayed均为false时，实况胶囊的副文�
      
 外屏元素对应的API字段：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Gkrvn-QgTEu65TAKD5JyxQ/zh-cn_image_0000002821759843.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/lVLBwcNRRg-Rxf6B2ygDsg/zh-cn_image_0000002805988594.png)
      
       
 - 1 外屏标题，对应title字段。
@@ -3232,7 +3232,7 @@ isContentDisplayed与isTailIconDisplayed均为false时，实况胶囊的副文�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Y4Y7ZkM3QC6YUB4xywysmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4NEpxNUoSYuKCYP9l-djOg/note_3.0-zh-cn.png)       
        
 扩展区支持强调型和均衡型两种子样式，两种子样式区别在于左右文本标题和内容字号大小不同，均衡型左右文本标题字号缩小，内容字号增大，展示效果更均衡。详细模板设计样式请参考：[实况窗设计指南>通用卡片模板>模板类型>左右文本模板](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/system-features-live-view-0000001955186861#section1511241615274)。
       

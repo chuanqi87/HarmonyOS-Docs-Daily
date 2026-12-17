@@ -23,7 +23,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Dvjdc-BLT9mtEKcgExt0Hw/zh-cn_image_0000002229451385.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/XyA48f2-RESKGvs1eROJxg/zh-cn_image_0000002807107758.gif)
  
  
 []()[]()
@@ -84,7 +84,7 @@
  | 
 图片文字识别、抠取与HDR Vivid图片的展示
    | 
-图片浏览页支持选定图片的目标抠取、复制图上文字信息获取，参与创作编辑，自动识别HDR模式并展示高亮
+图片浏览页支持对选定图片进行主体抠取、文字提取与复制、创作编辑，以及自动识别HDR模式并展示高亮
    | 
 使用Image组件的智能识别能力，实现OCR文字识别与抠图
   
@@ -125,13 +125,13 @@
 []()[]()
 #### [h2]关键点说明
 
-使用系统Picker能力，可以免申请权限读写权限'READ_IMAGEVIDEO'和'WRITE_IMAGEVIDEO'，给开发者提供了极大的便利。
+使用系统Picker能力，开发者无需申请'READ_IMAGEVIDEO'和'WRITE_IMAGEVIDEO'权限，给开发者提供了极大的便利。
  
  
 []()[]()
 #### [h2]关键代码
 
-首先在使用前，需要先创建PhotoViewPicker实例。
+在使用前，需要先创建PhotoViewPicker实例。
  
 ```screen
 const photoViewPicker = new photoAccessHelper.PhotoViewPicker();
@@ -176,7 +176,7 @@ photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessH
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/uwf4_ibfQi6INxi_9bmrQw/zh-cn_image_0000002229336901.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/VMZbCETZSluQcrWq5aJtpA/zh-cn_image_0000002806947846.gif)
  
  
 []()[]()
@@ -265,7 +265,7 @@ static createPixelMap(uri: string): ImageInfo | undefined {
 
 （1）相机初始化后，可设置Moving Photo属性，默认关闭。当前场景中，若设置为开启，可点击Moving Photo按钮切换状态。
  
-（2）获取拍摄的最新图片，需要在拍摄完成后等待30秒，然后才能获取到最新图片。
+（2）需要在拍摄完成后等待30秒，才能获取到最新图片。
  
 （3）使用MovingPhotoView视图预览Moving Photo图片，长按可播放。
  
@@ -432,9 +432,9 @@ build() {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/4cufrAMyQjyNn603tSqk3w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/m2Q5eK1xS_W0QN6vGV218A/note_3.0-zh-cn.png) 
 
-本章节只介绍主干流程的关键代码，要实现自定义相机还需要其他配置，可详细关注封装模块CameraService文件，Moving Photo的使用可查看相关Api使用：[@ohos.multimedia.movingphotoview (动态照片)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-movingphotoview)。
+本章节只介绍主干流程的关键代码，要实现自定义相机还需要其他配置，可详细关注封装模块CameraService文件，Moving Photo的使用可查看相关API使用：[@ohos.multimedia.movingphotoview (动态照片)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-movingphotoview)。
  
 
  
@@ -448,7 +448,7 @@ build() {
 
 跨端相册获取新的图片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/9fAzVEr1RwOCiPqrYu1NXw/zh-cn_image_0000002730181338.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/FzpKPnG0QmK28TtzTCk4EQ/zh-cn_image_0000002835387509.gif)
  
 
  
@@ -458,7 +458,7 @@ build() {
 []()[]()
 #### [h2]子场景描述
 
-通过跨设备互通组件，实现跨端相册访问和跨端相机拍照，从其他设备获取新的图像内容，提高设备间图像传输的快捷性和便利性。
+通过跨设备互通组件，实现跨端相册访问和跨端相机拍照，从其他设备获取新的图像内容，提升设备间图像传输的快捷性和便利性。
  
  
 []()[]()
@@ -466,7 +466,7 @@ build() {
 
 （1）使用跨设备互通组件需要连接网络并登录相同账号。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/oHpsxrB0T_2-mHgdC3tUdQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Fa3YF1UkRQmYPPloxvfaDw/caution_3.0-zh-cn.png) 
 
 当前跨设备互通能力仅支持“重”设备调用“轻”设备，其中“重”设备指重量较大、便携性较差的设备，“轻”设备指重量较轻、便携性较好的设备。设备间可跨端调用关系如下说明：
  
@@ -560,7 +560,7 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 
 自由流转，接续编辑图文内容的功能已启用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/GsBoRGNwTVi4e4pWlOgIzg/zh-cn_image_0000002730021622.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/76JIJFsyQhWKGELHiYqSBA/zh-cn_image_0000002835547479.gif)
  
 
  
@@ -690,7 +690,7 @@ private getAssetInfo(append: ImageInfo): commonType.Asset | undefined {
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/f-8gNkfZSgSjvArNuov-iw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/LBU-R8qySSKGZt9ZFGeKRw/note_3.0-zh-cn.png) 
 
 这部分代码写在EntryAbility中，而不是Page页中。使用AppStorage进行数据的持续保存和双向绑定，当数据变化时更新视图。
  
@@ -776,7 +776,7 @@ private restoreDistributedObject(want: Want, launchParam: AbilityConstant.Launch
 }
 ```
  
-图片的流转需要借助分布式文件系统，发送侧需将文件拷贝到分布式目录下，接受侧再从分布式目录拷贝到本地沙箱使用。
+图片的流转需要借助分布式文件系统，发送侧需将文件拷贝到分布式目录下，接收侧再从分布式目录拷贝到本地沙箱使用。
  
 ```screen
 static copyFileToDestination(sourceUri: string, destination: string): void {

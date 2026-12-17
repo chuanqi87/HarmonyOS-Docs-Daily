@@ -15,7 +15,7 @@
 
 启动后，缓存本次冷启动过程中的截图，检测启动过程中的广告页面和加载完成页面。广告页面通过使用真实应用训练的广告检测AI模型进行检测，页面加载检测逻辑参考[点击操作完成快](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-quick-completion-for-click-0404)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Hd_neg4YSKSiVpDjWIEpBA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/DEn8yzeaRGqJTWT--btGXQ/note_3.0-zh-cn.png) 
 
 如果首页内容加载需要网络请求，请确保网络连接已开启。
  
@@ -27,4 +27,4 @@
 
 以首帧页面铺满屏幕作为开始时刻，冷启动完成时延等于应用首页加载完成耗时减去广告时间。若冷启动完成时延小于等于1100ms，则检测通过；若大于1100ms，小于等于6300ms，则检测告警；若大于6300ms，则检测失败。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/cTGQgplCTN6yLC_UF5qtaw/zh-cn_image_0000002779407366.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Gq4YqNqYTv-LvthdbpO6MA/zh-cn_image_0000002793023962.png)

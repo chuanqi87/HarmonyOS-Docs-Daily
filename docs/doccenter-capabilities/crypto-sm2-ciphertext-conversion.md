@@ -16,7 +16,7 @@
      
      
 -       
-调用[genCipherTextBySpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#genciphertextbyspec12)，将SM2CipherTextSpec对象传入，生成符合国密标准的ASN.1格式的SM2密文。
+调用[genCipherTextBySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#genciphertextbyspec12)，将SM2CipherTextSpec对象传入，生成符合国密标准的ASN.1格式的SM2密文。
      
      
 -       
@@ -43,6 +43,7 @@ function testGenCipherTextBySpec() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -55,7 +56,7 @@ function testGenCipherTextBySpec() {
      
      
 -       
-调用[getCipherTextSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getciphertextspec12)，从标准密文中，获取具体的SM2密文参数。
+调用[getCipherTextSpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#getciphertextspec12)，从标准密文中，获取具体的SM2密文参数。
      
      
 -       
@@ -85,6 +86,7 @@ function testGetCipherTextSpec() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```

@@ -108,8 +108,8 @@ export { alias };
 
 // 直接导出MyClass08
 export class MyClass08 {
-  exampleName: 'jack'
-  exampleAge: 100
+  exampleName = 'jack';
+  exampleAge = 100;
 }
 ```
   
@@ -147,7 +147,7 @@ let jsonProp = jsonData.jsonProperty; // jsonProperty应该被保留
 
 class JsonTest {
   prop1: string = '';
-  prop2: number = 0
+  prop2: number = 0;
 }
 
 let obj = new JsonTest();
@@ -340,7 +340,7 @@ async function func2() {
 - 
 对于API version 19及之前版本，使用[Navigation跨包路由](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-cross-package)进行路由跳转时，传递给动态路由的路径应被保留。动态路由提供系统路由表和自定义路由表两种方式：
   
- 若采用自定义路由表进行跳转，配置白名单的方式与第二种动态引用场景一致。
+ 若采用自定义路由表进行跳转，配置白名单的方式与第二种动态导入场景一致。
   
  若采用系统路由表进行跳转，则需将模块下resources/base/profile/route_map.json文件中pageSourceFile字段对应的路径添加到白名单中。
   
@@ -488,7 +488,7 @@ filepath仅支持相对路径，./和../为相对于混淆配置文件所在目�
  
 模块级oh_modules和工程级oh_modules在DevEco Studio中的目录结构如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/EaXClc25TcS3ECVN1psXxw/zh-cn_image_0000002793036156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/z24YorWwRAiW-LWiEjoUJg/zh-cn_image_0000002806144498.png)
  
 使用该选项时，需要注意以下事项：
  
@@ -497,7 +497,7 @@ filepath仅支持相对路径，./和../为相对于混淆配置文件所在目�
 
 - 该功能不影响文件名混淆-enable-filename-obfuscation的功能。
 
-- 使用-keep规则保留某个文件时，该文件中的代码不会被混淆，但是在其他文件中引用该文件中的属性名称时，仍然可能被混淆，此时可参考[-keep规则常见案例](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-questions#跨文件调用某属性该属性在一个文件中保留在另一个文件中被混淆)来解决。
+- 使用-keep选项保留某个文件时，该文件中的代码不会被混淆，但是在其他文件中引用该文件中的属性名称时，仍然可能被混淆，此时可参考[-keep选项常见案例](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-questions#跨文件调用某属性该属性在一个文件中保留在另一个文件中被混淆)来解决。
 
  
   

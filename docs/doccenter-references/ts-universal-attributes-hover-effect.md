@@ -6,7 +6,7 @@
 
 设置组件的鼠标悬浮态显示效果，用于在鼠标指针悬停到组件上时呈现视觉反馈，帮助用户识别当前交互区域并提升界面交互体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/NqokKFB8TUy4Y67ihr8W2g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/OGCGIdb-SCW34CGTS7WA9w/note_3.0-zh-cn.png) 
  
 从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -96,4 +96,4 @@ struct HoverExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/o5IrJ5GZTTizCCnawzXmrw/zh-cn_image_0000002793038728.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/OvUvlFxdRXub2DLQE1Jl-A/zh-cn_image_0000002834386847.gif)

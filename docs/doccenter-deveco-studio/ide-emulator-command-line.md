@@ -31,7 +31,7 @@ export PATH={DevEco Studio安装目录}/tools/emulator:$PATH
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/FSlJjq37SmSnAQ9CNlT03w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/YFIWZXlxRA-Sw1p5XB0yqA/note_3.0-zh-cn.png) 
 
 
 - 如果模拟器名称或路径中包含特殊字符、空格等，需要对名称或路径添加引号。
@@ -350,6 +350,8 @@ Emulator -create {模拟器名称} -deviceType {模拟器类型} -osVersion {模
 -screenProfile
    | 
 可选参数，指定模拟器的设备型号，如"Mate 70 Pro"，支持的设备型号可通过[screenProfileList命令](#section3480544193216)查询。如果不指定，默认使用当前产品类型最新的设备型号。
+ 
+仅支持Phone、Foldable、WideFold、TripleFold、Tablet、2in1、2in1 Foldable、Car类型。
  
 如同时设置了-screen参数，以-screen参数为准。
   
@@ -757,7 +759,7 @@ Emulator -start "my Emulator" -instancePath D:\Emulator -imageRoot D:\Sdk
 Emulator -hvd "my Emulator" -path D:\Emulator -imageRoot D:\Sdk
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/zj_veUPlRBGiZFpy5_bq5g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/mucm7CY_TdWivVRuYM4_hA/note_3.0-zh-cn.png) 
 
 如果在DevEco Studio中使用模拟器时需要登录开发者账号，那么该版本的模拟器无法通过命令行启动，请在DevEco Studio界面上启动。
  
@@ -1182,7 +1184,9 @@ Emulator -instance {模拟器名称} -foldedState {折叠开合状态}
 
 - 阔折叠设备（Pura X Max除外）：open | close
 
-- 折叠2in1设备：open | vertical-open | half-open | close
+- 折叠2in1设备（MateBook Fold S除外）：open | vertical-open | half-open | close
+
+- MateBook Fold S：open | vertical-open | half-open | magnetic | close
 
 - 三折叠Mate XT设备：single | double | triple | left-folded-right-half-folded | left-half-folded-right-expanded | left-expanded-right-folded | left-half-folded-right-folded | left-expanded-right-half-folded | left-half-folded-right-half-folded
 
@@ -1524,7 +1528,7 @@ Emulator -instance {模拟器名称} -uiLayout {-i/-a}
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/bpkNWJBsS2qwwy9zuO8BRA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/fFhOfa19RPGC_wzG2RhGWQ/note_3.0-zh-cn.png) 
 
 多屏场景下暂不支持使用该命令。
  
@@ -1588,7 +1592,7 @@ Emulator -instance {模拟器名称} -click {控件ID/屏幕坐标}
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/eLAWFSQEQ1yD9TdgP-OrqA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ydL5h016SKCa8KT8Ksdp3Q/note_3.0-zh-cn.png) 
 
 多屏场景下暂不支持使用该命令。
  
@@ -1635,7 +1639,7 @@ Emulator -instance {模拟器名称} -slide {起点坐标} {终点坐标}
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/rFHu3m_nRZiTpLOfUJlsIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/xkhPuvlQSVqJz4HMADQHcA/note_3.0-zh-cn.png) 
 
 多屏场景下暂不支持使用该命令。
  
@@ -1681,7 +1685,7 @@ Emulator -instance {模拟器名称} -fill {控件ID} {输入内容}
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/uw9MC7bkRUCOvW_Yc6ntiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/qWLmb-BNTbq5lhf9PVCijA/note_3.0-zh-cn.png) 
 
 多屏场景下暂不支持使用该命令。
  

@@ -13,7 +13,7 @@
  
 下文将从UX设计、工程管理、移动端页面和电脑端页面四个角度，介绍“一多”设置应用在开发过程中的最佳实践。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/2m57S6PhQACw-6b5Ng8RiQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Lp9Rm4RdQgKLu30jOq4Whw/note_3.0-zh-cn.png) 
 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
  
@@ -33,7 +33,7 @@
 
 设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/2G4aSSlLRkq1mexzbBlRsA/zh-cn_image_0000002579408634.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Swq7BxnzTmSd46gvg7-Dcg/zh-cn_image_0000002807108154.png)
  
  
 []()[]()
@@ -144,11 +144,11 @@ lg、xl
  | 
 首页
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ho-B5MpbR_u1CMXLtbmeAQ/zh-cn_image_0000002579568552.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/RHWsb5o9QySayko42VsXWg/zh-cn_image_0000002835547881.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/TPAwT9U_QPS3h5hXuSTl9Q/zh-cn_image_0000002610008431.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/BSn4BQ-4S_C785mNCgEo3w/zh-cn_image_0000002807108152.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/i2IQrSqeTSOSZWKeTVVAuQ/zh-cn_image_0000002609928539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/MWg60TivR9GZvVxNrBl8aQ/zh-cn_image_0000002807108156.png)
   
   
  
@@ -243,7 +243,7 @@ WLAN列表
 
 设置应用导航与详情页主要展示列表按钮及对应详情页，点击导航按钮实现详情页跳转。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/hVie6vb3TJ-IDRsqP6XKzQ/zh-cn_image_0000002579408636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/9QGEkuSdSdiXHzXFgm6etA/zh-cn_image_0000002835547883.png)
  
 界面开发
  

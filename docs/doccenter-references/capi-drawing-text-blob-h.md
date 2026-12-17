@@ -561,6 +561,16 @@ textBlobBuilder、font任意一个为NULL或者count小于等于0时返回OH_DRA
   
  
  
+返回：
+  
+
+
+ | 类型  | 说明 
+  
+ | [OH_Drawing_RunBuffer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-drawing-oh-drawing-runbuffer)*  | 返回一个指针，指针指向创建的文本位置信息。 
+  
+ 
+ 
   
 []()[]()
 #### [h2]OH_Drawing_TextBlobBuilderMake()

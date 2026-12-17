@@ -33,7 +33,7 @@
 -        
 导入Network Boost Kit模块。
        
-```typescript
+```TypeScript
 import { netQuality } from '@kit.NetworkBoostKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
@@ -42,7 +42,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 调用reportQoe接口将应用传输体验信息通知给系统。
        
-```typescript
+```TypeScript
 try{
   let serviceType: netQuality.ServiceType = 'shortVideo';
   let qoeType: netQuality.BadQoeCause = 'serverErr';
@@ -51,7 +51,9 @@ try{
     qoeType
   };
   netQuality.reportQoe(appQoE);
+  // ...
 } catch (err) {
   console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+  // ...
 }
 ```

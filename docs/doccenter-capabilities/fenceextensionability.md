@@ -15,7 +15,7 @@
 
 在开通定位服务前，请先参考“[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)”创建项目和应用工程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/P59RDUSVQLec2yB9ac27Wg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ual3idaMRk2Gl-PYwU_14w/note_3.0-zh-cn.png) 
  
 从HarmonyOS NEXT Developer Beta2起，开发者无需配置公钥指纹和Client ID。
   
@@ -27,25 +27,25 @@
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”。 
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ePxSWSC5T0CnX1kmOkqNCQ/zh-cn_image_0000002793038082.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/6r7PKbyTS6m5MvUqBkRpug/zh-cn_image_0000002805986510.png)
   
 
 - 
 在项目列表中找到您的项目，在项目下的应用列表中选择需要配置定位服务参数的应用。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/i_QO-az_T9Gl-xEYSDdvAA/zh-cn_image_0000002792878112.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/2Q0i5kWpRsKFB1fsJAkX3w/zh-cn_image_0000002834466193.png)
   
 
 - 
 在左侧导航栏选择“定位服务”，并点击收藏。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/VS4tCA_pSxS0HtA_5rViQw/zh-cn_image_0000002821838019.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/1_1r4u2aTWWdMngVJ-ll8w/zh-cn_image_0000002806146440.png)
   
 
 - 
 在左侧导航栏选择“构建 > 定位服务”。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/98oITB8IT1OttMzKYFqloA/zh-cn_image_0000002821758021.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/gTFTj-1xS-G0nL5OB3ZOhg/zh-cn_image_0000002834386199.png)
   
 
  
@@ -61,13 +61,13 @@
 - 
 开发者首先需要在AGC（AppGallery Connect）平台定位服务选择右侧“添加围栏组触发”开始创建地理围栏。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/JV8IbpfJQsW87Cx9bnz-ZQ/zh-cn_image_0000002793038084.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/SG6Mx4GLRwm3wZBncg46lQ/zh-cn_image_0000002805986512.png)
   
 
 - 
 可以根据商圈、景点等类别，配置围栏组下发围栏策略。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/a4HQG-8dR_WX8cjhpnP1bQ/zh-cn_image_0000002792878114.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/9tixfpOSRQyeeVV_vNemPQ/zh-cn_image_0000002834466195.png)
   
 
 - 

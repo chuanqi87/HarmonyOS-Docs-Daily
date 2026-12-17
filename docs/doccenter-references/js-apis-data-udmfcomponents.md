@@ -16,7 +16,7 @@
 - 内容推荐卡片
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/frtd1NEdQnyiJmU2rg6z3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/bhvC3FRnTtWhwX_UeXWb5w/note_3.0-zh-cn.png) 
  
 该组件从API version 20开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -166,4 +166,4 @@ struct Index {
 
 本例效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/rBNE6SrLRQSbmymnilnYoA/zh-cn_image_0000002821838483.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/smAxxeyKQeaBhux4-8HdxA/zh-cn_image_0000002834466659.jpeg)

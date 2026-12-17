@@ -88,7 +88,7 @@ inline std::shared_ptr<ArkUITextNode> CreatePercentWidthItem()
      
 SetSize()同时写入宽和高，适合固定尺寸组件；SetPercentWidth()通过入参常量PERCENT_WIDTH_VALUE配置组件宽度为父容器宽度的30%；SetAspectRatio()通过配置固定宽高比，从显式设置的组件高度自动推导对应的宽度。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/supfVwG0T1KL5Psuq6nAxw/zh-cn_image_0000002821756887.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/5bcCE2IiRsyMvMdezwUNqg/zh-cn_image_0000002834465041.jpg)
      
 通常，还需要通过padding和margin控制内外边距、调节组件尺寸，以实现良好的间距效果。
      
@@ -174,7 +174,7 @@ inline std::shared_ptr<ArkUITextNode> CreateMarginItem(const std::string &text, 
      
 内边距padding用于控制组件内容区与边缘之间的留白，外边距margin用于控制组件与父容器边缘的留白间距。如果需要按父容器比例设置间距，则可使用[ArkUI_NodeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#arkui_nodetype)中NODE_PADDING_PERCENT和NODE_MARGIN_PERCENT对应的方法。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/-p5lYqN5TXS6qq_-cyA5Ig/zh-cn_image_0000002793036950.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/iDw_P5p4RwyVDPiqEgDFKQ/zh-cn_image_0000002806145292.jpg)
     
     
      []()[]()     
@@ -221,7 +221,7 @@ inline std::shared_ptr<ArkUITextNode> CreateOffsetItem()
      
 可以看到两种效果：position直接给出目标位置，offset则保留原有占位关系，再向目标方向偏移。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/av332TAJQ9CUzwee7hR7Nw/zh-cn_image_0000002792876980.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/e6yaEX_TR5eIici53hCdng/zh-cn_image_0000002834385049.jpg)
     
     
      []()[]()     
@@ -283,4 +283,4 @@ void SetBorderStyle(
      
 当组件已经具备尺寸和间距后，可以继续叠加这些边框属性，构建轮廓和视觉分隔的效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/tK9PyAhbRMyvyZwVikfswA/zh-cn_image_0000002821836885.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/m-JmxElCS_Gk-vL6Szv4xw/zh-cn_image_0000002805985356.jpg)

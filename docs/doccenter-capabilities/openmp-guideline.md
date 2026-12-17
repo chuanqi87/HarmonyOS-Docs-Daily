@@ -21,7 +21,7 @@ HarmonyOS NDK中提供了OpenMP的动态库和静态库文件，支持开发者�
 
 OpenMP库的引入可以通过静态链接和动态链接两种方式实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/_gCS-uSFQI2wQ1dwBoA9ew/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/DD_worW-RM21tyl_iGlJxA/caution_3.0-zh-cn.png) 
  
 [OMPT(OpenMP Tools Interface)](https://www.openmp.org/spec-html/5.0/openmpsu15.html#x25-240001.5.1)工具目前仅支持静态链接时使用。
   
@@ -162,10 +162,10 @@ struct Index {
 
 运行前请检查设备连接并配置好[Signature](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto?docScope=all)信息。直接点击右上角运行按钮，应用启动后设备进入“Hello OpenMP”界面，点击“Hello OpenMP”标签，打开DevEco Studio下方“Log”查看页面，即可看到并行打印的“Hello OpenMP！”消息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/W94q99ZCRmixHz6q4oVRug/zh-cn_image_0000002821838441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Cmggr0_iSMGRDoCU_tQtlQ/zh-cn_image_0000002834466617.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/M6qS-A1_RkKF-RI0JQil1w/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/qpMyjez9Tma7AVuwJhOkIw/caution_3.0-zh-cn.png) 
  
 OpenMP程序运行时，HiLog中会输出“dlopen_impl load library header failed for libarcher.so”的报错信息（如下图）。该报错信息中提到的libarcher.so，在OpenMP程序开启Tsan检测时才需要使用。目前HarmonyOS未支持OpenMP程序的Tsan检测能力，因此该错误信息可忽略，不影响程序正常运行。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/htquSR7EQq6vnCWXvvZ5YQ/zh-cn_image_0000002821758443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/GoG7z4dDT7-GO_ykr4XxtQ/zh-cn_image_0000002806146864.png)

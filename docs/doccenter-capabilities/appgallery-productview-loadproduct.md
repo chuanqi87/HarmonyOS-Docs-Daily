@@ -9,7 +9,7 @@
      
 通过应用内调用[loadProduct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-productviewmanager#productviewmanagerloadproduct)接口或者在网页嵌入跳转链接的方式，用户可直接进入应用详情页，简化应用下载流程，增加应用的下载量和用户活跃度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/7vN7ovrBQQS2TBSmSBt8TQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/g9R8B2T7T7OUPeeU7ZlfOQ/note_3.0-zh-cn.png)       
        
 应用内打开应用市场App，通过应用市场下载推荐应用，推荐使用loadProduct方式；Web页面打开应用市场App，推荐使用[App Linking](#app-linking方式)链接方式。
       
@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/573J04LASjeXSWflmmTHWw/zh-cn_image_0000002792877880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/99LXLMr7R0et2J_qhzctnQ/zh-cn_image_0000002834465959.png)
      
       
 -        

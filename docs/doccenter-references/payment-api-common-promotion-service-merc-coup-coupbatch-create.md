@@ -108,6 +108,8 @@ Request Body
   
  
  | notifyConfig  | 否  | [NotifyConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#notifyconfig)  | 批次操作事件通知商户的appId和Url。当sendEntrance为华为流量场景发券时，该参数必传。 
+ 
+ | appendInfo  | 否  | [CouponBatchAppendInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#couponbatchappendinfo)  | 附加信息。 
   
  
  

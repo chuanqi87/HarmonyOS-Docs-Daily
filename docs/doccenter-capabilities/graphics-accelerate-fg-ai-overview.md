@@ -8,4 +8,4 @@
  
 AI超帧主要利用了设备上的NPU执行模型推理，大幅降低GPU上的负载从而降低渲染的功耗。此外，AI超帧相比传统超帧算法在大幅运动和非线性运动场景的预测效果上也有明显优势。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_7p7b225RCacy_Ce-CXuaQ/zh-cn_image_0000002821837717.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/9U6fqbHrS7qFGD3rEUZ_sw/zh-cn_image_0000002834465887.png)

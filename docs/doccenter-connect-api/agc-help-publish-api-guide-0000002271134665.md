@@ -32,7 +32,7 @@
 - [发布应用](#section111mcpsimp)
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/EzkTd6z_TkSU_UaAOBZD8g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BqdC4kQTRJKH6SijwSzwVA/note_3.0-zh-cn.png)      
       
 为了帮助您更好的开发，我们提供了[Publishing API示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-demo-0000002238448026)。您可以参考Demo工程中的示例代码编写您的应用程序。
      
@@ -58,22 +58,24 @@
       
 - 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入“应用管理”页面。
       
-- 左侧导航栏选择“分发 > 版本信息 > 准备提交”。
+- 左侧导航栏选择“分发 > 应用上架 > 版本信息 > 准备提交”。
       
 - 在页面右侧查看“发布国家或地区”是否已选择了应用需要发布的国家或地区。如果没有选择，需要手动选择。       
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/a_CACFNkRjCOaOxV17gcSw/zh-cn_image_0000002718929206.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Tj1w_BJ1TnS_nMHO_hGF2A/zh-cn_image_0000002827530555.png)
 
       
-- 在“内容分级”栏点击“设置”，在弹出窗口中选择“填写调查问卷”。       
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/DMjLTXeZSgOR82O7i2kyCw/zh-cn_image_0000002761655155.png)
+- 在“内容分级”栏点击“设置”，在弹出窗口中选择“填写问卷”。       
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/HaSPrL3XSH-Mj9ngRt5SQA/zh-cn_image_0000002799095986.png)
 
       
 - 填写各项内容的相关问卷，完成后点击“验证”。       
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/E2ZWXQ94T1SaSDMuwxC6aw/zh-cn_image_0000002718929208.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/atG4HoFvRO-BKUOpl3hAGA/zh-cn_image_0000002818954759.png)
 
       
 - 修改完成后点击“提交”。       
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/1Coyh84pRbufFdvlZ_Lg_Q/zh-cn_image_0000002748529031.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/5VzASPltR2Wl9uSudE4_xQ/zh-cn_image_0000002799115718.png)
+       
+
 
      
     
@@ -81,7 +83,7 @@
      []()[]()     
 #### 配置应用信息
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/f_2EZpIpTMG2MllYV_XGGQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/p7HvHKnFSLSCR0RaLNRWZg/caution_3.0-zh-cn.png)       
        
 调用Publishing API前请确认已经[获取服务端授权](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-connect-api-obtain-server-auth-0000002271134661)。
       
@@ -237,13 +239,13 @@ public static void getAppInfo(String domain, String clientId, String token, Stri
 - 左侧导航栏选择“分发 > 更多服务 > 协议服务”，点击“新建协议”。
          
 - 选择协议类型为“隐私政策”，填写协议名称后，点击“下一步”。          
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Dj7FCAvfRhi8U3e5hCSLsA/zh-cn_image_0000002733329426.png)
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/l3dO0VqSRjutGColmm5iHw/zh-cn_image_0000002818834841.png)
 
          
 - 根据应用真实信息填写模板，具体请参见[管理隐私声明](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-privacy-policy-overview-0000002316881805)。
          
-- 按F12打开浏览器调试工具，选择“网络”页签，点击“保存”按钮。搜索agreement，红框中内容即为隐私政策协议相关参数。          
-[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/jsKIGyAvQZCFNJVydNx4Zg/zh-cn_image_0000002762888925.png)
+- 按F12打开浏览器调试工具，选择“网络”页签，点击“保存”按钮。搜索agreement，“请求荷载”中的内容即为隐私政策协议相关参数。          
+[]()[]()![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/kLdmoNfkTrWvYyT7xhnnkg/zh-cn_image_0000002789795368.png)
 
         
        

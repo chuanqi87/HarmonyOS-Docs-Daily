@@ -77,7 +77,7 @@ Static Widget：静态服务卡片。form_config.json文件中isDynamic参数配
  
 
 - 选择卡片模板，单击确认。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/4vEwaxnZQlW4bTamgjThYg/zh-cn_image_0000002792005748.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/1sgLqgycTCO6fx_uZfktqA/zh-cn_image_0000002827030947.png)
  
 
 - 在界面中配置卡片的基本信息，包括：
@@ -99,7 +99,7 @@ Static Widget：静态服务卡片。form_config.json文件中isDynamic参数配
 - 模块名：卡片所属的模块。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/PZIwlyY3T8en7AcdMsEXsA/zh-cn_image_0000002820685769.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Ir4bLNahSwW8ZkJXMImyTQ/zh-cn_image_0000002798750974.png)
  
 
 - 单击确认完成卡片的创建。创建完成后，工具会自动创建出服务卡片的布局文件，并在form_config.json文件中写入服务卡片的属性字段，关于各字段的说明请参考[配置文件说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration)。

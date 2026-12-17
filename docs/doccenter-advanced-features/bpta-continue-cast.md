@@ -13,7 +13,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/m8csj_TqQPe_XcNNztYSsw/zh-cn_image_0000002591861418.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/C6NLa3P2SHWQBq-g6Lzmow/zh-cn_image_0000002835548109.gif)
  
 HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等过程繁琐的开发难点，应用在接入时仅需关注数据的传输和恢复，参考如下章节完成开发：
  
@@ -26,7 +26,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 - [应用接续数据迁移](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-data)：文件以及数据量较大的场景如何完成接续。
 
-- [常见接续最佳实践](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-continue-progess)：长列表浏览、web页面浏览和媒体浏览三个场景如何完成接续。
+- [常见接续场景案例](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-continue-progess)：长列表浏览、web页面浏览和媒体浏览三个场景如何完成接续。
 
  
  
@@ -59,7 +59,7 @@ HarmonyOS NEXT Developer Preview0及以上版本的设备。
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/J2WFiMadRp-bVlGIMRdm2g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/CuVc9sW9T7akdQ6RFBgN5g/note_3.0-zh-cn.png) 
 
 
 - 自API12起，无需申请ohos.permission.DISTRIBUTED_DATASYNC权限。
@@ -289,7 +289,7 @@ CAD编辑界面，编辑内容同步。
 []()[]()
 #### 运作机制
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/lej4J1i0ShOzhKCK8IIYEw/zh-cn_image_0000002610187449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/H5VP423MSoOWTcNYNtHUMw/zh-cn_image_0000002807108378.png)
  
 
 - 在源端，通过[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#uiability)的onContinue()回调，开发者可以保存待接续的业务数据。
@@ -316,14 +316,14 @@ CAD编辑界面，编辑内容同步。
   
   
  | 
-onContinue(wantParam : {[key: string]: Object}): OnContinueResult
+onContinue(wantParam: {[key: string]: Object}): OnContinueResult
    | 
 接续源端在该回调中保存迁移所需数据，并返回是否同意迁移：
  
 
 - AGREE：同意迁移。
 
-- REJECT：拒绝迁移，如应用在onContinue中发生异常，可直接返回REJECT。。
+- REJECT：拒绝迁移，如应用在onContinue中发生异常，可直接返回REJECT。
 
 - MISMATCH：版本不匹配，接续源端应用可以在onContinue中获取到迁移对端应用的版本号，进行协商后，如果版本不匹配导致无法迁移，可以返回该错误。
 
@@ -383,7 +383,7 @@ onNewWant(want: Want, launchParams: AbilityConstant.LaunchParam): void;
  
 
 - 保存迁移数据：开发者可以将要迁移的数据通过键值对的方式保存在wantParam中。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/paj5ADj-QpOjKHkt7YepIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/U20fKJ0qTvKhaBB-3Phs8Q/note_3.0-zh-cn.png) 
 
 如果迁移过程中的兼容性问题对于应用迁移体验影响较小或无影响，可以跳过该步骤。
  
@@ -465,9 +465,9 @@ export default class EntryAbility extends UIAbility {
 
 在Stage模型中，应用在不同启动模式下将调用不同的接口，以恢复数据、加载界面。不同情况下的函数调用如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/hDFL4NcST9qTkZ26nsUPvg/zh-cn_image_0000002579667558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/v_HYvnN0R-WdZSW2sIB_eQ/zh-cn_image_0000002807108376.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/4RHb88GqSTiKyG5JydozZQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/poX0u02LRLKM7e6xskpWKg/note_3.0-zh-cn.png) 
 
 
 - 在应用迁移启动时，无论是冷启动还是热启动，都会在执行完onCreate()/onNewWant()后，触发onWindowStageRestore()生命周期函数，不执行onWindowStageCreate()生命周期函数。
@@ -522,7 +522,7 @@ export default class EntryAbility extends UIAbility {
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/j35eua21TyOIqpJPZvqgTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fGyJNpT1SRimIlnvN7yHHA/note_3.0-zh-cn.png) 
 
 接口restoreWindowStage(this.storage)必须在同步接口方法中执行，如果在异步回调中执行，可能会导致应用迁移后页面加载失败。
  
@@ -536,9 +536,9 @@ export default class EntryAbility extends UIAbility {
 []()[]()
 #### [h2]支持同应用中不同Ability跨端迁移
 
-一般情况下，跨端迁移的双端是同Ability之间，但有些应用在不同设备类型下的同一个业务Ability名称不同（即异Ability），为了支持该场景下的两个Ability之间能够完成迁移，可以通过在module.json5文件的abilities标签中配置迁移类型continueType进行关联。 需要迁移的两个Ability的continueType字段取值必须保持一致，示例如下：
+一般情况下，跨端迁移的双端是同Ability之间，但有些应用在不同设备类型下的同一个业务Ability名称不同（即异Ability），为了支持该场景下的两个Ability之间能够完成迁移，可以通过在module.json5文件的abilities标签中配置迁移类型continueType进行关联。需要迁移的两个Ability的continueType字段取值必须保持一致，示例如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Ee5RW2eqSJq6_y3meRdRMQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/TJaR8zJJTkGmlEdZ6bHLbA/note_3.0-zh-cn.png) 
 
 
 - continueType在本应用中要保证唯一，字符串以字母、数字和下划线组成，最大长度127个字节，不支持中文。
@@ -594,7 +594,7 @@ export default class EntryAbility extends UIAbility {
 - continueBundleName字段：分别添加对端应用的BundleName。
 
 - continueType字段：必须保持一致。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/OOuFglA2RO2d19vIR46Uuw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/S4vNnuUQTBiDC423qQA_UA/note_3.0-zh-cn.png) 
 
 
 - continueType在本应用中要保证唯一，字符串以字母、数字和下划线组成，最大长度127个字节，不支持中文。
@@ -650,11 +650,11 @@ export default class EntryAbility extends UIAbility {
 []()[]()
 #### [h2]支持同应用不同BundleName的Ability跨端迁移（适用于不同开发者）
 
-某款应用在不同类型的设备上，可能会由不同的开发者发布。在这种场景下，如果该应用需要支持跨端迁移，则需要在[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)平台申请“接续服务” 。
+某款应用在不同类型的设备上，可能会由不同的开发者发布。在这种场景下，如果该应用需要支持跨端迁移，则需要在[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)平台申请“接续服务”。
  
-下面以同一应用对应2个开发者为例进行介绍操作步骤。假设手机应用A与PC应用B分别属于不同开发者，应用A的APP ID 为 AppId_A，应用B的APP ID为AppId_B。
+下面以同一应用对应2个开发者为例进行介绍操作步骤。假设手机应用A与电脑应用B分别属于不同开发者，应用A的APP ID为AppId_A，应用B的APP ID为AppId_B。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/vj01cvOrTqim1LBuhiTTcQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/wxcYBHQRRYS-gIDwjG-1lg/note_3.0-zh-cn.png) 
 
 操作步骤中的界面截图在不同版本中可能存在差异，请以实际网站效果为准。
  
@@ -666,7 +666,7 @@ export default class EntryAbility extends UIAbility {
 - 为应用A申请接续服务。
 
 - 进入A应用详情页找到接续服务，点击“申请”。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/wwAQ0nb6Tw-fewAVYeg2IQ/zh-cn_image_0000002579827480.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/lAUe8G0vTsah-354WfOPcQ/zh-cn_image_0000002807108370.png)
  
 
 - 在“新建业务申请”页面填写如下字段，填写完成后点击“提交”。
@@ -697,11 +697,11 @@ AppID配置次序建议如下：
  | 
 移动端
    | 
-TV端/PC端
+TV端/电脑端
    | 
 ① TV版A应用AppID
  
-② PC版A应用AppID
+② 电脑版A应用AppID
  
 ③ 移动版A应用AppID
   
@@ -709,9 +709,9 @@ TV端/PC端
  | 
 TV端
    | 
-PC端/移动端
+电脑端/移动端
    | 
-① PC版A应用AppID
+① 电脑版A应用AppID
  
 ② TV版A应用AppID
  
@@ -719,32 +719,32 @@ PC端/移动端
   
  
  | 
-PC端
+电脑端
    | 
 TV端/移动端
    | 
 ① TV版A应用AppID
  
-② PC版A应用AppID
+② 电脑版A应用AppID
  
 ③ 移动版A应用AppID
   
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SkDLkuaUR5yLeiA_KVptmw/zh-cn_image_0000002610107361.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/m38wcRE0S5eeHyjDv1cygA/zh-cn_image_0000002835548103.png)
  
 
 - 进入互动中心页面，可看到申请已提交的消息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/XetsYhMSSfC-9CnsVp5lJQ/zh-cn_image_0000002610187451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/bwz4kzlfSRCVSLqzBHEqXQ/zh-cn_image_0000002807108372.png)
  
 
 - 返回“开放能力接入”页面，原“申请”按钮变为“申请中”。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/jwtBMiZlTG2UArWv2EnT4Q/zh-cn_image_0000002579667560.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/GM8x-HoPR5a7IxOik72tqA/zh-cn_image_0000002835548101.png)
  
 
 - 申请审批通过后，互动中心会发送通知消息给您。“申请中”按钮会变为“申请”，同时对应的能力开关会为您自动开启。至此，您的应用已成功接入接续服务能力。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/P9eRhy83TXqZB7O-n3SQlg/zh-cn_image_0000002579827482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/CrzraireRfiZIhiD0t0NGA/zh-cn_image_0000002835548105.png)
  
 
  
@@ -831,9 +831,9 @@ launchParam.launchReason
  | 
 第一次启动请求
    | 
-onCreate (冷启动)
+onCreate(冷启动)
  
-或 onNewWant (热启动)
+或onNewWant(热启动)
    | 
 AbilityConstant.LaunchReason.PREPARE_CONTINUATION
   
@@ -848,7 +848,7 @@ AbilityConstant.LaunchReason.CONTINUATION
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/L5fSTOnnTVOv-CubYM9oFg/zh-cn_image_0000002610107363.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/NRznBmmLTSKt17yUZRO3Ow/zh-cn_image_0000002807108374.png)
  
 如果没有配置快速启动，则触发迁移时只会收到一次启动请求：
   
@@ -865,9 +865,9 @@ launchParam.launchReason
  | 
 一次启动请求
    | 
-onCreate (冷启动)
+onCreate(冷启动)
  
-或 onNewWant (热启动)
+或onNewWant(热启动)
    | 
 AbilityConstant.LaunchReason.CONTINUATION
   
@@ -962,7 +962,7 @@ AbilityConstant.ContinueState.INACTIVE
 private setContinueEnabled(isOn: boolean): void {
   const state = isOn ? AbilityConstant.ContinueState.ACTIVE : AbilityConstant.ContinueState.INACTIVE;
   this.context.setMissionContinueState(state, (result) => {
-    hilog.info(0x0000, `setMissionContinueState ${state} result: `, JSON.stringify(result));
+    hilog.info(0x0000, 'testTag', '%{public}s', `setMissionContinueState ${state} result:${JSON.stringify(result)}`);
   });
 }
 ```
@@ -1041,7 +1041,7 @@ onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
 
 支持应用动态选择是否进行页面栈恢复（默认进行页面栈信息恢复）。如果应用不想使用系统默认恢复的页面栈，则可以设置不进行页面栈迁移，而需要在onWindowStageRestore()设置迁移后进入的页面，参数定义见[Params](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-wantconstant#params)中的SUPPORT_CONTINUE_PAGE_STACK_KEY。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/JBUzKlc1RnuiWkvXirAh9Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/_hJxs7srTNCXoxWhQZVEEQ/note_3.0-zh-cn.png) 
 
 
 - 当前仅支持router路由的页面栈信息自动恢复，暂不支持navigation路由的页面栈自动恢复。
@@ -1168,7 +1168,7 @@ hidumper -s 4700 -a "buscenter -l remote_device_info"
  
 执行完成后，RemoteDeviceInfo中列出的设备即为已成功与当前设备组网的设备。如下图所示，该设备已与两台其他设备成功组网。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/S1QDRSSITI2svwBnwgB2FA/zh-cn_image_0000002610187453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/5odqRRubSNeSGhRJY10FcA/zh-cn_image_0000002835548107.png)
  
 
  

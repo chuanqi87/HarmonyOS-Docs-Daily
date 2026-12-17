@@ -120,7 +120,7 @@ Response Body
         
           | mercNo          | 否          | String          | 解约商户号。        
         
-          | mercContractCode          | 否          | String          | 商户签约协议号。开发者请求签约时传入的签约协议号，由商户生成，商户需保证字段唯一性。最大长度64。        
+          | mercContractCode          | 否          | String          | 商户签约协议号。开发者请求签约时传入的签约协议号，由商户生成，商户需保证字段唯一性。最大长度为64。        
         
           | planId          | 否          | String          | 协议模板ID。该模板ID是商户在向华为支付[提交代扣权限申请](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-password-free-pay-overview)时由华为支付生成。        
              

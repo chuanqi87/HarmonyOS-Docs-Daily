@@ -6,7 +6,7 @@
     
 本模块基于zlib库开发，提供文件压缩和解压缩能力。采用DEFLATE算法，支持zlib、deflate和gzip格式的数据处理。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/7zy7Jjz3Tp6AhXaLQNCYiQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/xT0absrkQtKHF0g0Yztdyg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -27,7 +27,7 @@ zipFile(inFile: string, outFile: string, options: Options): Promise<void>
      
 压缩接口，压缩完成后返回执行结果。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/3Hwi-i5qTN2e4ByE2OMyLg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Sw89lERySeypoTI7KqeBlA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[zlib.compressFile](#zlibcompressfile9)替代。
       
@@ -88,7 +88,7 @@ unzipFile(inFile:string, outFile:string, options: Options): Promise<void>
      
 解压文件，解压完成后返回执行结果。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/9WxcOMOmROetMtIi89wj7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/uR1zAp5kQ7yN0rczjeTA7g/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃。建议使用[zlib.decompressFile](#zlibdecompressfile9)替代。
        
@@ -151,7 +151,7 @@ compressFile(inFile: string, outFile: string, options: Options, callback: AsyncC
      
 压缩文件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/o0nwW6yNTqqA9AlPujpAeQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/j_QT4zVYTl63SlErEbBzkg/note_3.0-zh-cn.png)       
        
 为了避免路径穿越，从API version 13开始，inFile和outFile传入的参数不允许包含“../”，否则会返回900001、900002错误码。
       
@@ -230,7 +230,7 @@ compressFile(inFile: string, outFile: string, options: Options): Promise<void>
      
 压缩文件，压缩的结果使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/QgJduRTkSN6FnEE0RtHZeg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/exLu2hw7Semyf9e9RdkMDw/note_3.0-zh-cn.png)       
        
 为了避免路径穿越，从API version 13开始，inFile和outFile传入的参数不允许包含“../”，否则会返回900001、900002错误码。
       
@@ -315,7 +315,7 @@ decompressFile(inFile: string, outFile: string, options: Options, callback: Asyn
      
 解压文件，解压的结果使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Dj1rj3WUScWGIOYUnbTDww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/mqwmtMd7TCuLiy4ob-m54A/note_3.0-zh-cn.png)       
        
 为了避免路径穿越，从API version 13开始，inFile和outFile传入的参数不允许包含“../”，否则会返回900001、900002错误码。
        
@@ -401,7 +401,7 @@ decompressFile(inFile: string, outFile: string, options?: Options): Promise<void
      
 解压文件。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/vjqSn9NSSb-3e2nvCnr87Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BOO4u8Y_TX-WOwbLVRA5EA/note_3.0-zh-cn.png)       
        
 为了避免路径穿越，从API version 13开始，inFile和outFile传入的参数不允许包含“../”，否则会返回900001、900002错误码。
        
@@ -492,7 +492,7 @@ decompressFile(inFile: string, outFile: string, callback: AsyncCallback<void>): 
      
 解压文件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/KWRP03tuSp257MzkPBw7Xg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/MeX8d1SQThmitvZ0bA5-Ig/note_3.0-zh-cn.png)       
        
 为了避免路径穿越，从API version 13开始，inFile和outFile传入的参数不允许包含“../”，否则会返回900001、900002错误码。
        
@@ -1551,7 +1551,7 @@ uncompress(dest:ArrayBuffer, source: ArrayBuffer, sourceLen?: number): Promise<Z
      
 将压缩后的数据解压缩为原始的未压缩形式。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/PGWhpwCDT1OSI8_cLqvdZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/W7MLw3OcTNm9GhzZrdvgXw/note_3.0-zh-cn.png)       
        
 与[uncompress2](#uncompress212)相比，本接口返回ZipOutputInfo，包含结果状态和目标缓冲区总大小；uncompress2返回DecompressionOutputInfo，额外包含源数据长度信息，适用于需要同时获取源数据长度的场景。
       
@@ -2088,7 +2088,7 @@ inflateResetKeep(strm: ZStream): Promise<ReturnStatus>
      
 重置解压缩流的状态，以保留分配的霍夫曼解码树和预设字典。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/_gZzfZdlSx6-kq4c5m3hUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/1WJOmUZ0RCyGCPTbm6WWjg/note_3.0-zh-cn.png)       
        
 与[inflateReset](#inflatereset12)和[inflateReset2](#inflatereset212)相比：本接口保留霍夫曼解码树和预设字典，适用于需要保持相同解压配置的场景；inflateReset完全重置解压流；inflateReset2可设置窗口大小并指定数据格式。
       
@@ -4638,7 +4638,7 @@ deflateReset(strm: ZStream): Promise<ReturnStatus>
      
 这个函数相当于先调用deflateEnd再调用deflateInit，但是并不会释放和重新分配内部压缩状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/BMlRb4JOSBav14Z9_kehpQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/34HPRHWdR9602BQQnMjKVw/note_3.0-zh-cn.png)       
        
 与[deflateResetKeep](#deflateresetkeep12)相比，本接口完全重置压缩流，不保留任何参数；deflateResetKeep保留压缩参数和字典，适用于需要保持相同压缩配置重新压缩的场景。
       
@@ -4731,7 +4731,7 @@ deflateResetKeep(strm: ZStream): Promise<ReturnStatus>
      
 重置初始化的deflate压缩流，但保留其设置的压缩参数和字典。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/eV5nLXEIRK6aAVjIC2ZVKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/iFeAyl2_STyikjZAOKVf9w/note_3.0-zh-cn.png)       
        
 与[deflateReset](#deflatereset12)相比，本接口保留压缩参数和字典，适用于需要保持相同压缩配置重新压缩的场景；deflateReset完全重置压缩流，不保留任何参数。
       
@@ -5247,7 +5247,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
      []()[]()     
 #### ErrorCode(deprecated)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/IEL2xmExRhCue4f5FH7d2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/o1vQ9ISMQ1CbEAXbPHvhZg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，暂无替代接口。
       
@@ -5934,9 +5934,9 @@ async function gzeofDemo(pathDir: string) {
   await gzip.gzopen(path, "wb");
   let writeBufferWithData = new ArrayBuffer(16);
   let uint8View = new Uint8Array(writeBufferWithData);
-  for (let i = 0; i < uint8View.length; i++) {
-    uint8View[i] = i;
-  }
+  uint8View.forEach((value: number, index: number) => {
+    uint8View[index] = index;
+  });
   let writeNum = await gzip.gzwrite(writeBufferWithData, 16)
   await gzip.gzclose();
   await gzip.gzopen(path, "rb");
@@ -6440,7 +6440,7 @@ gzfwrite(buf: ArrayBuffer, size: number, nitems: number): Promise<number>
      
 将大小为size，数量为nitems的数据块从buf压缩并写入文件。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Ggg6ExRjTEGW0FnToNbqxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/19uqh-e7Q5ueENwVAZzIow/note_3.0-zh-cn.png)       
        
 与[gzwrite](#gzwrite12)相比，本接口按数据块写入，适用于写入固定大小的数据块；gzwrite直接指定写入字节数，适用于写入任意长度的数据。
       
@@ -6548,7 +6548,7 @@ gzfread(buf: ArrayBuffer, size: number, nitems: number): Promise<number>
      
 从gzip压缩文件中解压缩并读取数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/DpV43x9pTYShijtpUrsF_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ggMXuSkMSVCIN2TJi9LaCA/note_3.0-zh-cn.png)       
        
 与[gzread](#gzread12)相比，本接口按数据块读取，适用于读取固定大小的数据块；gzread读取缓冲区大小的数据，适用于读取任意长度数据。
       
@@ -6808,7 +6808,7 @@ gzwrite(buf: ArrayBuffer, len: number): Promise<number>
      
 将buf中的len长度的未压缩字节进行压缩并将其写入文件。使用Promise异步回调。注意：此方法只能在gzopen的写模式（"w"或"wb"）下使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/8sFk3k-8Rqeby7IxklWVzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/on3VQYv-RXe5BR9SR6T4hw/note_3.0-zh-cn.png)       
        
 与[gzfwrite](#gzfwrite12)相比，本接口直接指定写入字节数，适用于写入任意长度的数据；gzfwrite按数据块写入，适用于写入固定大小的数据块。
       
@@ -7349,7 +7349,7 @@ gzread(buf: ArrayBuffer): Promise<number>
      
 从文件中读取未压缩字节并将其解压缩到buf中，读取字节数由buf缓冲区长度决定。使用Promise异步回调。注意：此方法只能在gzopen的读模式（"r"或"rb"）下使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/y_gbjlUiSKKkjk0ulYMDCg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/hTF8pjLQRrGY681g-T1YUg/note_3.0-zh-cn.png)       
        
 与[gzfread](#gzfread12)相比，本接口读取缓冲区大小的数据，适用于读取任意长度数据；gzfread按数据块读取，适用于读取固定大小的数据块。
       

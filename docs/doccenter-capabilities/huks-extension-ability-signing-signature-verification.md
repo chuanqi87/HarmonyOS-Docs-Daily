@@ -4,12 +4,12 @@
 # 签名/验签
    
     
-在密钥管理扩展场景下，完成密钥管理扩展PIN认证后，应用可通过resourceId操作对应密钥执行签名/验签操作。该能力通过HUKS提供的三段式接口实现，应用指定相应的算法参数即可（包括算法类型，目的，填充，摘要等）。
+从API版本22开始，在密钥管理扩展场景下，完成密钥管理扩展PIN码认证后，应用可通过resourceId操作对应密钥执行签名/验签操作。该能力通过HUKS提供的三段式接口实现，应用指定相应的算法参数即可（包括算法类型，目的，填充，摘要等）。
     
      []()[]()     
 #### 三段式接口说明
      
-签名/验签操作通过HUKS的三段式接口实现，通过指定[HUKS_TAG_KEY_CLASS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#hukstag)为[HUKS_KEY_CLASS_EXTENSION](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#hukskeyclasstype22)，表示指定密钥由密钥管理扩展服务中的密钥。
+签名/验签操作通过HUKS的三段式接口实现，通过指定[HUKS_TAG_KEY_CLASS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#hukstag)为[HUKS_KEY_CLASS_EXTENSION](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#hukskeyclasstype22)，表示指定密钥由密钥管理扩展管理。
      
 具体使用可参考[签名验签示例](#签名验签示例)。
      
@@ -17,15 +17,15 @@
                
           | 步骤          | 接口          | 说明        
                       
-          | 1          | [initSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksinitsession9)          | 初始化密钥会话，返回会话handle。        
+          | 1          | [initSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksinitsession9)          | 初始化密钥会话，返回会话handle。        
         
-          | 2          | [updateSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksupdatesession9)          | （可选）传入分段数据，执行中间密码运算。        
+          | 2          | [updateSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksupdatesession9)          | （可选）传入分段数据，执行中间密码运算。        
         
-          | 3          | [finishSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksfinishsession9)          | 结束会话，返回最终结果（签名/验签结果）。        
+          | 3          | [finishSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksfinishsession9)          | 结束会话，返回最终结果（签名/验签结果）。        
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ZqwM1v5xR1uP09WHnFnnFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/gQf2TXOvQN-Qcu6xfckiRQ/note_3.0-zh-cn.png)       
        
         
 - 通过[HUKS_TAG_KEY_CLASS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#hukstag)指定密钥类别为[HUKS_KEY_CLASS_EXTENSION](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#hukskeyclasstype22)，表示该密钥由外部密钥管理扩展管理。
@@ -34,7 +34,7 @@
         
 - finishSession完成后会释放会话句柄。
         
-- 签名/验签是否需要PIN认证取决于密钥用途：私钥签名需要PIN认证，公钥验签无需。
+- 签名/验签是否需要PIN码认证取决于密钥用途：私钥签名需要PIN码认证，公钥验签无需。
        
       
      
@@ -85,7 +85,7 @@ ArkTS接口
       
       
 -        
-参考[PIN码访问控制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-extension-ability-pin-authentication-management)完成PIN认证。
+参考[PIN码访问控制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-extension-ability-pin-authentication-management)完成PIN码认证。
       
       
 -        
@@ -93,15 +93,15 @@ ArkTS接口
       
       
 -        
-调用[initSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksinitsession9)初始化密钥会话，不传入inData，获取sessionHandle。
+调用[initSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksinitsession9)初始化密钥会话，不传入inData，获取sessionHandle。
       
       
 -        
-（可选）调用[updateSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksupdatesession9)更新密钥会话，inData传入明文数据。
+（可选）调用[updateSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksupdatesession9)更新密钥会话，inData传入明文数据。
       
       
 -        
-调用[finishSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksfinishsession9)结束会话，inData传入明文数据，从返回值的outData中获取signature。
+调用[finishSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksfinishsession9)结束会话，inData传入明文数据，从返回值的outData中获取signature。
       
       
 -        
@@ -121,15 +121,15 @@ ArkTS接口
       
       
 -        
-调用[initSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksinitsession9)初始化密钥会话，不传入inData，获取sessionHandle。
+调用[initSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksinitsession9)初始化密钥会话，不传入inData，获取sessionHandle。
       
       
 -        
-（可选）调用[updateSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksupdatesession9)更新会话，inData传入明文数据。
+（可选）调用[updateSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksupdatesession9)更新会话，inData传入明文数据。
       
       
 -        
-调用[finishSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksfinishsession9)结束会话，inData传入签名。
+调用[finishSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksfinishsession9)结束会话，inData传入签名。
       
       
 -        
@@ -143,7 +143,7 @@ C++接口
      
       
 -        
-通过证书管理系统能力提供的[openAuthorizeDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenauthorizedialog22)获取[keyUri](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certreference22)作为resourceId，并作为密钥别名，打开资源后完成PIN码认证，可参考[打开关闭资源](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-extension-ability-general-operation#打开关闭资源)。
+通过证书管理能力提供的[openAuthorizeDialog()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenauthorizedialog22)获取[keyUri](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certreference22)作为resourceId，并作为密钥别名，打开资源后完成PIN码认证，可参考[打开关闭资源](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-extension-ability-general-operation#打开关闭资源)。
       
       
 -        
@@ -151,15 +151,15 @@ C++接口
       
       
 -        
-调用[OH_Huks_InitParamSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-param-h#oh_huks_initparamset)指定算法参数配置，并指定KeyClass参数，tag为[OH_HUKS_TAG_KEY_CLASS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-type-h#oh_huks_tag)，值为[OH_HUKS_KEY_CLASS_EXTENSION](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-type-h#oh_huks_keyclasstype)。
+调用[OH_Huks_InitParamSet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-param-h#oh_huks_initparamset)指定算法参数配置，并指定KeyClass参数，tag为[OH_HUKS_TAG_KEY_CLASS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-type-h#oh_huks_tag)，值为[OH_HUKS_KEY_CLASS_EXTENSION](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-type-h#oh_huks_keyclasstype)。
       
       
 -        
-调用[OH_Huks_InitSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_initsession)初始化密钥会话，并获取会话的句柄handle。
+调用[OH_Huks_InitSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_initsession)初始化密钥会话，并获取会话的句柄handle。
       
       
 -        
-调用[OH_Huks_FinishSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_finishsession)结束密钥会话，获取签名signature。
+调用[OH_Huks_FinishSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_finishsession)结束密钥会话，获取签名signature。
       
      
      
@@ -167,7 +167,7 @@ C++接口
      
       
 -        
-通过证书管理系统能力提供的[openAuthorizeDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenauthorizedialog22)获取[keyUri](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certreference22)作为resourceId，并作为密钥别名，然后打开资源，可参考[打开关闭资源](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-extension-ability-general-operation#打开关闭资源)。
+通过证书管理能力提供的[openAuthorizeDialog()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certificatemanagerdialogopenauthorizedialog22)获取[keyUri](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-certmanagerdialog#certreference22)作为resourceId，并作为密钥别名，然后打开资源，可参考[打开关闭资源](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-extension-ability-general-operation#打开关闭资源)。
       
       
 -        
@@ -175,19 +175,19 @@ C++接口
       
       
 -        
-调用[OH_Huks_InitParamSet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-param-h#oh_huks_initparamset)指定算法参数配置，并指定KeyClass参数，tag为[OH_HUKS_TAG_KEY_CLASS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-type-h#oh_huks_tag)，值为[OH_HUKS_KEY_CLASS_EXTENSION](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-type-h#oh_huks_keyclasstype)。
+调用[OH_Huks_InitParamSet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-param-h#oh_huks_initparamset)指定算法参数配置，并指定KeyClass参数，tag为[OH_HUKS_TAG_KEY_CLASS](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-type-h#oh_huks_tag)，值为[OH_HUKS_KEY_CLASS_EXTENSION](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-type-h#oh_huks_keyclasstype)。
       
       
 -        
-调用[OH_Huks_InitSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_initsession)初始化密钥会话，并获取会话的句柄handle。
+调用[OH_Huks_InitSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_initsession)初始化密钥会话，并获取会话的句柄handle。
       
       
 -        
-调用[OH_Huks_UpdateSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_updatesession)更新密钥会话。
+调用[OH_Huks_UpdateSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_updatesession)更新密钥会话。
       
       
 -        
-调用[OH_Huks_FinishSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_finishsession)结束密钥会话，验证签名。
+调用[OH_Huks_FinishSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-huks-api-h#oh_huks_finishsession)结束密钥会话，验证签名。
       
      
     

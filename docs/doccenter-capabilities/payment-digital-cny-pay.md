@@ -4,7 +4,7 @@
 # 数字人民币支付场景
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/-afUY6JyTOmR7wyCa2nU7A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/_xIK6uhXRQ2iHCegPHdEkQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -29,7 +29,7 @@
      
 数字人民币收银台展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/7SBtiR33SgKRYJJtrXBnqQ/zh-cn_image_0000002792878214.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Dj-WKd_FRNKRgZasdND_0Q/zh-cn_image_0000002834466295.png)
     
     
      []()[]()     
@@ -57,7 +57,7 @@
      
 开发者接入数字人民币支付服务，可以快速实现应用的数字人民币支付能力。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YCByiOYoSISriX10AQpWOw/zh-cn_image_0000002821838121.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/vGA7KfiSTLqmmbLyjMQQAQ/zh-cn_image_0000002806146542.png)
      
       
 -        
@@ -113,7 +113,7 @@ Payment Kit客户端展示支付结果页。
      []()[]()     
 #### 接口说明
      
-接口返回值返回形式为Promise。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-ecnypaymentservice)。
+接口返回值返回形式为Promise。具体API说明详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-ecnypaymentservice)。
      
       
                
@@ -201,7 +201,7 @@ struct Index {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/PnhpXRAtQaGH8_ERKp2Rtw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/jz502iBAT3G-i2O9q_yKCg/note_3.0-zh-cn.png)       
        
         
 -          

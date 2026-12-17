@@ -9,7 +9,7 @@
 
 开发者可以调用此接口来查询所有通过华为支付方式支付且已成功创建交易订单的订单详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/_QarNlosQDS8oBD7w5tWnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/J8tjkRg7RCyFiCTbuWtV6w/note_3.0-zh-cn.png) 
  
 resultCode返回“000000”表示查询支付订单成功，不代表支付订单成功，订单状态需根据orderStatus字段判断。
   
@@ -134,7 +134,7 @@ Response Body
  
  | sysTransOrderNo  | 否  | String  | 华为支付系统订单号。 
  
- | mercOrderNo  | 是  | String  | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最大长度46。 
+ | mercOrderNo  | 是  | String  | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最大长度为46。 
  
  | orderStatus  | 是  | String  | 
 订单状态。

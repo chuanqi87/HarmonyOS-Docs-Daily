@@ -1,25 +1,25 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-system-use)
 
 []()[]()  
-# 后台系统资源合理使用 
+# 后台系统资源合理使用
  
 
 无长时任务的应用退至后台后，应释放对应资源，避免阻止系统休眠。
- 
+  
 []()[]()
 #### 约束
 
 接口runningLock.create的type参数BACKGROUND类型已废弃，不建议使用。如果确实需要使用，后台运行时必须主动释放锁。
  
- 
+  
 []()[]()
 #### 示例
 
- 
+  
 []()[]()
 #### [h2]应用直接持锁
 
-```screen
+```TypeScript
 import { runningLock } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -39,17 +39,17 @@ runningLock.create('running_lock_test', runningLock.RunningLockType.BACKGROUND_U
   });
 ```
  
+有关RunningLock开发相关接口的使用，详情可以参考[@ohos.runningLock (RunningLock锁)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-runninglock)。
  
-有关RunningLock开发相关接口的使用，详情可以参考[RunningLock锁](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-runninglock)。
- 
+  
 []()[]()
 #### [h2]系统帮助应用持锁
 
 使用音频资源时，系统会为应用持锁。如果不释放音频资源，会导致系统持锁不释放。因此，应用在后台应主动释放音频资源。
  
-可参考[合理使用音频资源](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-audio-use)。
+可参考[音频资源合理使用](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-reasonable-audio-use)。
  
-```screen
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { audio } from '@kit.AudioKit';
 import { BusinessError } from '@kit.BasicServicesKit';

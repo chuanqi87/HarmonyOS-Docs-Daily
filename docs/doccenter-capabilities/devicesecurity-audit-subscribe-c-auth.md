@@ -61,7 +61,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Km8o9JYuQo2CV2xuxKnaYw/zh-cn_image_0000002821837299.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ryDBiYwgRZuzfatLB8Xzwg/zh-cn_image_0000002834465455.png)
      
 流程说明：
      
@@ -97,7 +97,7 @@
 -        
 当业务结束时，开发者可以删除步骤1中创建的实例。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/lszZRDA0RbmKMswb2wsD6A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/kLJ4k1oDSiCPRTA1c5mPDg/note_3.0-zh-cn.png)         
          
 支持先设置过滤条件再订阅事件。
          
@@ -161,7 +161,7 @@
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Y4bsryOXRK-TBtxAR3fedg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/8b3yMK65SFSwauck_N-A7g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -270,7 +270,7 @@ if (client == nullptr) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/3kFIdymZQe254Cel46bS7A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ISbDf2IyTXqZiGqiuqOEwg/note_3.0-zh-cn.png)         
          
 配置对象在传入[HMS_SecurityAudit_NewAuthClientWithConfiguration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-capi-securityaudit#hms_securityaudit_newauthclientwithconfiguration)后，客户端会接管该对象的所有权，开发者无需再调用[HMS_SecurityAudit_DestroyAuthClientConfiguration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-capi-securityaudit#hms_securityaudit_destroyauthclientconfiguration)销毁配置对象。
         

@@ -6,7 +6,7 @@
     
 本模块提供企业设备设置能力，支持设置和获取设备息屏时间、系统时间、电源策略、护眼模式、默认输入法、壁纸、隐藏设置项等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ba5v2GvBSF-K9U6QuTdQEQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9cFklCeFRuensXcbe6xxeQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -31,7 +31,7 @@ setValue(admin: Want, item: string, value: string): void
      
 设置设备策略。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/IEPrIEuiRZeQrsZoSJ7kvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/bT3E93RWTCaPQzNq2BECNg/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则。
       
@@ -333,7 +333,7 @@ setHomeWallpaper(admin: Want, fd: number): Promise<void>
      
 设置桌面壁纸，折叠屏设备只支持设置单屏壁纸，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/8mHkaJGVTw6eszZxYyPk1Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/H1N9v-qUShOkofpIKT0zwg/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则。
       
@@ -422,7 +422,7 @@ setUnlockWallpaper(admin: Want, fd: number): Promise<void>
      
 设置锁屏壁纸，折叠屏设备只支持设置单屏壁纸，使用Promise异步回调。企业设备管理应用可通过此接口统一设置企业设备的锁屏壁纸，用于企业形象展示或安全管控等场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/SBicAfJGSa6bSQUw7dbkpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/7nJn_BvSQCSNEs6w6HlTyQ/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则。
       
@@ -633,9 +633,7 @@ accountId可以通过[getOsAccountLocalId](https://developer.huawei.com/consumer
           
 当item为[SettingsItem.DEVICE_NAME](#settingsitem24)时，返回当前用户的设备名称，查询非当前用户的设备名称返回9200012错误码。
           
-当item为[SettingsItem.FLOATING_NAVIGATION](#settingsitem24)时，返回指定用户的三键导航的开关状态。
-          
-当item为[SettingsItem.FLOATING_NAVIGATION](#settingsitem24)时，该接口在Phone和Tablet设备中可正常调用，在其他设备中返回801错误码。
+当item为[SettingsItem.FLOATING_NAVIGATION](#settingsitem24)时，返回指定用户的三键导航的开关状态。该特性在Phone和Tablet设备中可正常调用，在其他设备中返回801错误码。
                  
              
      
@@ -928,7 +926,7 @@ setSwitchStatus(admin: Want, key: SwitchKey, status: SwitchStatus): void
      
 设置开关的状态。支持设置星闪、蓝牙、Wi-Fi、NFC的状态为开启或关闭，设置完毕后，用户可以手动开关。支持设置蓝牙、NFC的状态为强制开启，设置完毕后，用户不可以手动开关。若已经通过[setDisallowedPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionssetdisallowedpolicydeprecated) 接口禁用了某个开关，则通过本接口设置这个开关的状态会抛出错误码203，需通过[setDisallowedPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-enterprise-restrictions#restrictionssetdisallowedpolicydeprecated) 接口解除该开关禁用策略。当设备有多个MDM应用时，各MDM应用设置开关状态不存在冲突，最后设置的策略生效。开启（用户可手动开启、关闭）、关闭（用户可手动开启、关闭）、强制开启（用户不可手动关闭）三个状态可以随意切换，也不存在冲突。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/dM-FRt-zQXG-N6In4I7nog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/SBbiNudaTNGaEwsj8ZybVA/note_3.0-zh-cn.png)       
        
 在多个MDM应用场景下，遵循[配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/mdm-kit-multi-mdm#规则3配置)规则。
       

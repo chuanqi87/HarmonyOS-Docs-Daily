@@ -9,45 +9,59 @@
 本文结合HWASan（Hardware-assisted AddressSanitizer）、ASan（AddressSanitizer）和GWP-ASan（GWP-ASan Will Provide Allocation SANity）典型案例，介绍内存释放后访问的日志特征与定位方法，具体包括：
  
 
-- [HWASan堆内存释放后访问](#section6313643164617)
+- [HWASan堆内存释放后访问](#hwasan堆内存释放后访问)
 
-- [ASan堆内存释放后访问](#section9625174510509)
+- [ASan堆内存释放后访问](#asan堆内存释放后访问)
 
-- [GWP-ASan堆内存释放后访问](#section198186274546)
+- [GWP-ASan堆内存释放后访问](#gwp-asan堆内存释放后访问)
 
-- [HWASan局部变量在代码块返回后被访问](#section96190175307)
+- [HWASan局部变量在代码块返回后被访问](#hwasan局部变量在代码块返回后被访问)
 
-- [ASan局部变量在代码块返回后被访问](#section152491045244)
+- [ASan局部变量在代码块返回后被访问](#asan局部变量在代码块返回后被访问)
 
-- [HWASan局部变量在函数返回后被访问](#section183181832195814)
+- [HWASan局部变量在函数返回后被访问](#hwasan局部变量在函数返回后被访问)
 
- 
+  
 []()[]()
 #### HWASan堆内存释放后访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 堆内存释放后访问的本质是内存生命周期管理错误。堆内存已释放，但程序仍持有指向该内存的指针，并继续通过该指针进行读写。应用[开启HWASan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hwasan#section38898177587)检测能力后，运行时会对指针标签和内存标签进行校验。一旦检测到程序访问已经释放的堆内存，HWASan会报告use-after-free异常。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
 此类问题通常有以下几种可能：
  
-1. 释放后直接继续使用指针。
- 
-2. 多个指针指向同一块内存，其中一个释放后另一个继续访问。
- 
-3. 对象所有权不清晰导致提前释放。
- 
-4. 异步回调中访问已经释放的对象。
- 
-5. 引用计数或智能指针使用错误。
- 
-6. 多线程竞争导致访问释放并发发生。
+
+- 
+释放后直接继续使用指针。
+  
+
+- 
+多个指针指向同一块内存，其中一个释放后另一个继续访问。
+  
+
+- 
+对象所有权不清晰导致提前释放。
+  
+
+- 
+异步回调中访问已经释放的对象。
+  
+
+- 
+引用计数或智能指针使用错误。
+  
+
+- 
+多线程竞争导致访问释放并发发生。
+  
+
  
 问题分析步骤如下：
  
@@ -61,18 +75,17 @@
 - 若步骤1~3仍无法定位根因，且发现分配栈/释放栈和报错栈没有关联，可以查看是否存在环形缓冲区（ringbuffer）满了的情况。HWASan依赖ringbuffer记录分配栈，在高频malloc()/free()的场景下，ringbuffer可能已写满并覆盖历史记录。建议修改ringbuffer上限大小并重新复现压测。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
- 
 此类问题通常可通过use-after-free确认故障类型。重点关注报错栈和释放栈，结合代码还原内存对象生命周期。
  
+  
 []()[]()
 #### [h2]案例分析
 
 案例一：堆内存释放后直接访问
- 
  
 问题现象
  
@@ -81,9 +94,9 @@
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 ```screen
 Module name:xxxx
 Version:1.0.1
@@ -117,9 +130,9 @@ hwasan_dev_note_heap_rb_distance: 1023000 1023000
 Thread: T0 0x005c00002000 stack: [0x007e56ee2000,0x007e576e1000) sz: 8384512 tls: [0x005b15864cb0,0x005b158653ab) rb:(1023000/1023000/1023000) records(1407139/o:0) tid: 8815
 Searched 1031802 records, find 1 with same addr 0x000100585aa0
 ```
- 
+  
 证据1：日志中明确给出use-after-free，可初步确认该问题属于堆内存释放后访问。READ of size 4表明线程8815对异常地址执行了4字节读操作，且分配、释放和报错栈均发生在线程8815，是一个同线程下的释放后访问问题。
- 
+  
 ```screen
 Reason:use-after-free
 ==appspawn==8815==ERROR: HWAddressSanitizer: tag-mismatch on address 0x000100585aa0 at pc 0x005bc94cb204
@@ -131,35 +144,29 @@ freed by thread 8815 here:
 ...
 previously allocated by thread 8815 here:
 ```
- 
+  
 证据2：日志显示异常地址所在区域为small unallocated heap chunk，说明程序访问该地址时，对应堆内存已经处于释放状态，可进一步确认该问题属于堆内存释放后访问。
- 
+  
 ```screen
 [0x000100585aa0,0x000100585ac0) is a small unallocated heap chunk; size: 32 offset: 0, Allocated By 8815
 ```
- 
+  
 
-
-
-- 分析报错栈、释放栈和分配栈，定位对应的业务代码。
-
-
+- 
+分析报错栈、释放栈和分配栈，定位对应的业务代码。
+  
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/sMIwt8H3QCSabhuL1T09kg/zh-cn_image_0000002729491381.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/0nK3BakESbG5KRRNWr_pjg/zh-cn_image_0000002835662831.png)
+  
 1号位置对应分配栈，通过new int(42)申请堆内存；2号位置对应释放栈，通过delete ptr释放堆内存；3号位置对应报错栈，通过*ptr读取堆内存。
- 
+  
 
-
-
-- 还原内存对象生命周期，确认问题根因。
-
-
+- 
+还原内存对象生命周期，确认问题根因。
+  
 结合三个栈可以还原该内存的生命周期：程序先通过new int(42)申请堆内存，并将地址保存到ptr中，随后通过delete ptr释放该内存。内存释放后，ptr仍保留原地址并成为悬空指针，后续代码继续通过*ptr访问已经释放的内存，最终触发use-after-free异常。
- 
-
-
+  
 
  
 问题结论与总结
@@ -175,9 +182,9 @@ previously allocated by thread 8815 here:
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 ```screen
 Module name:com.example.myapplication
 Version:1.0.0
@@ -212,9 +219,9 @@ previously allocated by thread 13222 here:
     #3 0x5bbbf351e8  (/system/lib64/module/arkcompiler/stub.an+0xe8b1e8)
     #4 0x5bbb527dac  (/system/lib64/module/arkcompiler/stub.an+0x47ddac)
 ```
- 
+  
 证据1：日志中明确给出use-after-free，可初步确认该问题属于堆内存释放后访问。WRITE of size 1表明线程13222对异常地址执行了1字节写操作，且内存分配、释放和异常访问均发生在线程13222。
- 
+  
 ```screen
 Reason:use-after-free
 ==appspawn==13222==ERROR: HWAddressSanitizer: tag-mismatch on address 0x000201510400 at pc 0x005bbecc3148
@@ -227,35 +234,29 @@ freed by thread 13222 here:
 previously allocated by thread 13222 here:
 ...
 ```
- 
+  
 证据2：日志显示异常地址所在区域为small unallocated heap chunk，说明程序执行写操作时，该堆内存已经处于释放状态，可进一步确认该问题属于堆内存释放后访问。
- 
+  
 ```screen
 [0x000201510400,0x000201510440) is a small unallocated heap chunk; size: 64 offset: 0, Allocated By 13222
 ```
- 
+  
 
-
-
-- 分析报错栈、释放栈和分配栈，定位对应的业务代码。
-
-
+- 
+分析报错栈、释放栈和分配栈，定位对应的业务代码。
+  
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/soRMe7rhStiO6JDaiyIFYA/zh-cn_image_0000002699892008.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ATaxx4KoTbm-6GfpWJBJgQ/zh-cn_image_0000002835942833.png)
+  
 1号位置对应报错栈，通过ptr[0] = 42写入堆内存；2号位置对应分配栈，通过new char[50]申请堆内存；3号位置提交异步任务；4号位置对应释放栈，通过delete[] buffer释放堆内存。
- 
+  
 
-
-
-- 还原内存对象生命周期，确认问题根因。
-
-
+- 
+还原内存对象生命周期，确认问题根因。
+  
 程序首先通过new char[50]为buffer申请50字节堆内存，并将其地址保存到async->data中。随后通过uv_async_send()提交异步任务，但主流程没有等待异步回调执行完成，而是继续执行delete[] buffer释放该内存。本案例中，异步回调在内存释放后才开始执行，回调函数从handle->data中获取已经失效的地址，并通过ptr[0] = 42继续写入，最终触发HWASan的use-after-free异常。
- 
-
-
+  
 
  
 问题结论与总结
@@ -266,28 +267,39 @@ previously allocated by thread 13222 here:
  
 此类释放后访问问题常见修复方案如下：
  
-1. 使用智能指针管理生命周期。
+
+- 
+使用智能指针管理生命周期。
+  
+
+- 
+实现一个delete析构器来保证指针的重置。
+  
+
+- 
+访问前判断对象是否有效。
+  
+
+- 
+多线程访问加锁或引用计数保护。
+  
+
  
-2. 实现一个delete析构器来保证指针的重置。
- 
-3. 访问前判断对象是否有效。
- 
-4. 多线程访问加锁或引用计数保护。
- 
+  
 []()[]()
 #### ASan堆内存释放后访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 堆内存释放后访问的本质是内存生命周期管理错误。堆内存已释放，但程序仍持有指向该内存的指针，并继续通过该指针进行读写。当应用[开启ASan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-asan#section111599216114)检测能力后，内存释放时会将对应区域标记为不可访问状态，并通过影子内存（Shadow Memory）记录内存的可访问状态。一旦检测到程序访问已经释放的堆内存，ASan会报告heap-use-after-free异常。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
-此类问题的常见原因与[HWASan堆内存释放后访问](#section6313643164617)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于ASan，问题分析步骤如下：
+此类问题的常见原因与[HWASan堆内存释放后访问](#HWASan堆内存释放后访问)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于ASan，问题分析步骤如下：
  
 
 - 查看ASan故障日志，确认故障类型。重点关注是否包含关键字heap-use-after-free，若存在则可确认是堆内存释放后访问。
@@ -299,13 +311,13 @@ previously allocated by thread 13222 here:
 - 结合ASan Shadow信息辅助确认。ASan日志中的Shadow bytes可辅助判断异常地址所处内存状态。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 此类问题通常可通过heap-use-after-free确认故障类型。重点关注报错栈和释放栈，结合代码还原内存对象生命周期。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
@@ -318,9 +330,9 @@ previously allocated by thread 13222 here:
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 ```screen
 Module name:xxxx
 Version:1.0.1
@@ -345,7 +357,7 @@ previously allocated by thread T0 (xample.dfx_test) here:
     #1 0x7b530579f4  (/data/storage/el1/bundle/libs/arm64/libentry.so+0x2579f4) (BuildId: 6e3d4674182d9620a90dd40754f2a4923bf00313)
     #2 0x7a33328070  (/system/lib64/platformsdk/libace_napi.z.so+0x68070) (BuildId: 1c8eca94c70551effe8255c9acf481a8)
 
-SUMMARY: AddressSanitizer: heap-use-after-free (/data/storage/el1/bundle/libs/arm64/libentry.so+0x257adc) (BuildId: 6e3d4674182d9620a90dd40754f2a4923bf00313) 
+SUMMARY: AddressSanitizer: heap-use-after-free (/data/storage/el1/bundle/libs/arm64/libentry.so+0x257adc) (BuildId: 6e3d4674182d9620a90dd40754f2a4923bf00313)
 Shadow bytes around the buggy address:
   0x001b90705410: fa fa fa fa fa fa fa fa fa fa fa fa fa fa 00 00
   0x001b90705420: fa fa 00 00 fa fa 00 00 fa fa 00 00 fa fa 00 00
@@ -360,7 +372,7 @@ Shadow bytes around the buggy address:
   0x001b907054b0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
 Shadow byte legend (one shadow byte represents 8 application bytes):
   Addressable:           00
-  Partially addressable: 01 02 03 04 05 06 07 
+  Partially addressable: 01 02 03 04 05 06 07
   Heap left redzone:       fa
   Freed heap region:       fd
   Stack left redzone:      f1
@@ -378,9 +390,9 @@ Shadow byte legend (one shadow byte represents 8 application bytes):
   Left alloca redzone:     ca
   Right alloca redzone:    cb
 ```
- 
+  
 证据1：日志中明确给出heap-use-after-free，可确认该问题属于堆内存释放后访问。READ of size 4表明线程T0对异常地址0x005b2e4c5f30执行了4字节读操作。内存分配、释放和异常访问均发生在线程T0。
- 
+  
 ```screen
 Reason:heap-use-after-free
 ==appspawn==12615==ERROR: AddressSanitizer: heap-use-after-free on address 0x005b2e4c5f30 at pc 0x007b53057ae0 bp 0x007e6395c170 sp 0x007e6395c168
@@ -392,35 +404,29 @@ freed by thread T0 (xample.dfx_test) here:
 previously allocated by thread T0 (xample.dfx_test) here:
 ...
 ```
- 
+  
 
-
-
-- 分析报错栈、释放栈和分配栈，定位对应的业务代码。
-
-
+- 
+分析报错栈、释放栈和分配栈，定位对应的业务代码。
+  
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/NCBKJmKaQuO4n3UXE3VdzA/zh-cn_image_0000002729611335.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/q2NBInJvQBajscgdSGxWHw/zh-cn_image_0000002807502840.png)
+  
 1号位置对应分配栈，通过new int(42)申请堆内存；2号位置对应释放栈，通过delete ptr释放堆内存；3号位置对应报错栈，通过*ptr读取堆内存。
- 
+  
 
-
-
-- 还原内存对象生命周期，确认问题根因。
-
-
+- 
+还原内存对象生命周期，确认问题根因。
+  
 结合上述三个堆栈，可以还原该内存的生命周期：程序首先通过new int(42)申请堆内存，并将地址保存到ptr中，随后通过delete ptr释放该内存。内存释放后，ptr成为悬空指针，后续代码继续通过*ptr访问已经释放的内存，最终触发ASan的heap-use-after-free异常。
- 
+  
 
-
-
-- 结合ASan Shadow信息辅助确认。
-
-
+- 
+结合ASan Shadow信息辅助确认。
+  
 证据2：ASan日志中异常地址对应的Shadow byte为fd。根据Shadow byte legend，fd表示Freed heap region，说明该地址对应的堆内存已释放。此外，基于指针与Shadow内存1:8的对齐映射关系，本案例中申请的4字节int变量小于8字节，因此在Shadow内存中仅且恰好占用1个fd标记。结合上述信息，可进一步确认该问题属于堆内存释放后访问，且释放的内存大小在8字节以内。
- 
+  
 ```screen
 Shadow bytes around the buggy address:
   ...
@@ -430,9 +436,7 @@ Shadow bytes around the buggy address:
 Shadow byte legend (one shadow byte represents 8 application bytes):
 Freed heap region:       fd
 ```
- 
-
-
+  
 
  
 问题结论与总结
@@ -448,9 +452,9 @@ Freed heap region:       fd
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 ```screen
 Module name:com.example.myapplication
 Version:1.0.0
@@ -475,7 +479,7 @@ previously allocated by thread T0 (e.myapplication) here:
     #1 0x7b877cfd70  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xcfd70) (BuildId: 2e4bb9e372cca4f8c8748dc4c7656a43eafb3547)
     #2 0x7a69ef010c  (/system/lib64/platformsdk/libace_napi.z.so+0x7010c) (BuildId: 226dc0ffc65e2899a5e810b4acb58e65)
 
-SUMMARY: AddressSanitizer: heap-use-after-free (/data/storage/el1/bundle/libs/arm64/libentry.so+0xdab14) (BuildId: 2e4bb9e372cca4f8c8748dc4c7656a43eafb3547) 
+SUMMARY: AddressSanitizer: heap-use-after-free (/data/storage/el1/bundle/libs/arm64/libentry.so+0xdab14) (BuildId: 2e4bb9e372cca4f8c8748dc4c7656a43eafb3547)
 Shadow bytes around the buggy address:
   0x001ba1e22c10: fd fd fd fd fa fa fa fa fd fd fd fd fd fd fd fd
   0x001ba1e22c20: fa fa fa fa fd fd fd fd fd fd fd fd fa fa fa fa
@@ -490,7 +494,7 @@ Shadow bytes around the buggy address:
   0x001ba1e22cb0: fa fa fa fa fd fd fd fd fd fd fd fd fa fa fa fa
 Shadow byte legend (one shadow byte represents 8 application bytes):
   Addressable:           00
-  Partially addressable: 01 02 03 04 05 06 07 
+  Partially addressable: 01 02 03 04 05 06 07
   Heap left redzone:       fa
   Freed heap region:       fd
   Stack left redzone:      f1
@@ -508,9 +512,9 @@ Shadow byte legend (one shadow byte represents 8 application bytes):
   Left alloca redzone:     ca
   Right alloca redzone:    cb
 ```
- 
+  
 证据1：日志中明确给出heap-use-after-free，可确认该问题属于堆内存释放后访问。WRITE of size 1表明线程T0对异常地址执行了1字节写操作，且内存分配、释放和异常访问均发生在线程T0。
- 
+  
 ```screen
 Reason:heap-use-after-free
 ==appspawn==21855==ERROR: AddressSanitizer: heap-use-after-free on address 0x005d688b7520 at pc 0x007b877dab18 bp 0x007e4d273ff0 sp 0x007e4d273fe8
@@ -522,43 +526,35 @@ freed by thread T0 (e.myapplication) here:
 previously allocated by thread T0 (e.myapplication) here:
 ...
 ```
- 
+  
 
-
-
-- 分析报错栈、释放栈和分配栈，定位对应的业务代码。
-
-
+- 
+分析报错栈、释放栈和分配栈，定位对应的业务代码。
+  
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/MsUZhvWNTOSNV46a-8kmpg/zh-cn_image_0000002699732126.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/HBVpoW1JSqauUpKJMUJiOw/zh-cn_image_0000002807782832.png)
+  
 1号位置对应报错栈，通过ptr[0] = 42写入堆内存；2号位置对应分配栈，通过new char[50]申请堆内存；3号位置提交异步任务；4号位置对应释放栈，通过delete[] buffer释放堆内存。
- 
+  
 
-
-
-- 还原内存对象生命周期，确认问题根因。
-
-
+- 
+还原内存对象生命周期，确认问题根因。
+  
 程序首先通过new char[50]为buffer申请50字节堆内存，并将其地址保存到async->data中。随后通过uv_async_send()提交异步任务，但主流程未等待异步回调执行完成，继续执行delete[] buffer释放该内存。本案例中，异步回调在内存释放后才执行，从handle->data中获取已经失效的地址，并通过ptr[0] = 42继续写入，最终触发ASan的heap-use-after-free异常。
- 
+  
 
-
-
-- 结合ASan Shadow信息辅助确认。
-
-
+- 
+结合ASan Shadow信息辅助确认。
+  
 证据2：同上一个案例一样，Shadow Byte中的fd表示对应堆内存已释放。本案例中释放的内存大小为50字节，因此在Shadow内存中表现为连续多个fd标记，可进一步确认该问题属于堆内存释放后访问。
- 
+  
 ```screen
 Shadow bytes around the buggy address:
   0x001ba1e22c50: fa fa fa fa fd fd fd fd fd fd fd fd fa fa fa fa
 =>0x001ba1e22c60:[fd]fd fd fd fd fd fd fa fa fa fa fa fd fd fd fd
 ```
- 
-
-
+  
 
  
 问题结论与总结
@@ -569,29 +565,39 @@ Shadow bytes around the buggy address:
  
 此类问题常见修复方案如下：
  
-1. 使用智能指针管理生命周期。
+
+- 
+使用智能指针管理生命周期。
+  
+
+- 
+实现一个delete析构器来保证指针的重置。
+  
+
+- 
+访问前判断对象是否有效。
+  
+
+- 
+多线程访问加锁或引用计数保护。
+  
+
  
-2. 实现一个delete析构器来保证指针的重置。
- 
-3. 访问前判断对象是否有效。
- 
-4. 多线程访问加锁或引用计数保护。
- 
- 
+  
 []()[]()
 #### GWP-ASan堆内存释放后访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
-堆内存释放后访问的本质是内存生命周期管理错误。堆内存已释放，但程序仍持有指向该内存的指针，并继续通过该指针进行读写。当应用[GWP-ASan使能](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection#section2735718353)后，GWP-ASan会对部分堆内存分配进行采样，并将采样对象放入受保护的内存区域。当程序访问已经释放的采样对象时，GWP-ASan会报告Use After Free异常。
+堆内存释放后访问的本质是内存生命周期管理错误。堆内存已释放，但程序仍持有指向该内存的指针，并继续通过该指针进行读写。当应用[GWP-ASan使能](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection#gwp-asan使能)后，GWP-ASan会对部分堆内存分配进行采样，并将采样对象放入受保护的内存区域。当程序访问已经释放的采样对象时，GWP-ASan会报告Use After Free异常。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
-此类问题的常见原因与[HWASan堆内存释放后访问](#section6313643164617)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于GWP-ASan，问题分析步骤如下：
+此类问题的常见原因与[HWASan堆内存释放后访问](#HWASan堆内存释放后访问)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于GWP-ASan，问题分析步骤如下：
  
 
 - 查看GWP-ASan故障日志，确认故障类型。重点关注是否包含关键字Use After Free，若存在则可确认是堆内存释放后访问。
@@ -601,18 +607,17 @@ Shadow bytes around the buggy address:
 - 结合报错栈、释放栈和分配栈，还原内存对象生命周期，确认问题根因。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 此类问题通常可通过Use After Free确认故障类型。重点关注报错栈和释放栈，结合代码还原内存对象生命周期。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
 案例一：堆内存释放后直接访问
- 
  
 问题现象
  
@@ -621,10 +626,11 @@ Shadow bytes around the buggy address:
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：日志中明确给出Use After Free，可确认该问题属于堆内存释放后访问。异常地址0x5afbce5000位于一块1024字节的内存区域起始位置，异常访问、内存释放和内存分配均发生在线程52565。
+  
 ```screen
 Module name:xxx
 Version:1.0.0
@@ -655,30 +661,23 @@ Use After Free at 0x5afbce5000 (0 bytes into a 1024-byte allocation at 0x5afbce5
 #7 0x5af198fda8 (/system/lib64/module/arkcompiler/stub.an+0x485da8)
 * End GWP-ASan report *
 ```
- 
- 
+  
 
-
-
-- 分析报错栈、释放栈和分配栈，定位对应的业务代码。
-
-
+- 
+分析报错栈、释放栈和分配栈，定位对应的业务代码。
+  
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/GSM8uOopSqysb5pgM2sEkg/zh-cn_image_0000002729491383.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Z-LgLCPhQrSreubqcgIBpQ/zh-cn_image_0000002835662833.png)
+  
 1号位置对应分配栈，通过malloc(1024)申请1024字节堆内存；2号位置对应释放栈，通过free(ptr)释放该内存；3号位置对应报错栈，通过ptr[0] = 1再次访问已经释放的内存。
- 
+  
 
-
-
-- 还原内存对象生命周期，确认问题根因。
-
-
+- 
+还原内存对象生命周期，确认问题根因。
+  
 根据解析出的栈可以确认，初始化ptr时malloc了一个1024字节的内存并交由ptr指针管理，随后调用free释放了该内存。但是，在内存释放后，业务代码又通过ptr指针访问了该已释放的内存空间，从而触发了GWP-ASan的Use After Free异常。
- 
-
-
+  
 
  
 问题结论与总结
@@ -694,10 +693,11 @@ Use After Free at 0x5afbce5000 (0 bytes into a 1024-byte allocation at 0x5afbce5
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：日志中明确给出Use After Free，可确认该问题属于堆内存释放后访问。日志显示异常地址0x5ab7f93fc0位于一块50字节的堆内存区域起始位置，内存分配、释放和异常访问均发生在线程34817。
+  
 ```screen
 Module name:com.example.myapplication
 Version:1.0.0
@@ -728,30 +728,23 @@ Use After Free at 0x5ab7f93fc0 (0 bytes into a 50-byte allocation at 0x5ab7f93fc
  #7 0x5aaf68c1e8  (/system/lib64/module/arkcompiler/stub.an+0xe8b1e8)
 *** End GWP-ASan report ***
 ```
- 
- 
+  
 
-
-
-- 分析报错栈、释放栈和分配栈，定位对应的业务代码。
-
-
+- 
+分析报错栈、释放栈和分配栈，定位对应的业务代码。
+  
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ER1bVIvmRb6MS65r_cQ8yA/zh-cn_image_0000002699892010.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/eDgXMhzHS-Cud_790PmqIA/zh-cn_image_0000002835942835.png)
+  
 1号位置通过new char[UAF_ALLOC_SIZE]申请50字节堆内存，2号位置提交异步任务，3号位置通过delete[]释放堆内存，4号位置对应报错栈，在异步回调中通过ctx->freed_ptrs[i][0] = 42再次访问已经释放的内存。
- 
+  
 
-
-
-- 分析报错栈、释放栈、分配栈，还原内存对象生命周期，确认问题根因。
-
-
+- 
+分析报错栈、释放栈、分配栈，还原内存对象生命周期，确认问题根因。
+  
 程序首先为ctx->freed_ptrs[i]申请50字节堆内存，并将相关上下文保存到async->data中。随后通过uv_async_send()提交异步任务，但主流程未等待异步回调执行完成，继续通过delete[] ctx->freed_ptrs[i]释放这些内存。本案例中，异步回调在内存释放后才执行，随后通过ctx->freed_ptrs[i][0] = 42继续访问已经释放的内存，最终触发GWP-ASan的Use After Free异常。
- 
-
-
+  
 
  
 问题结论与总结
@@ -762,45 +755,62 @@ Use After Free at 0x5ab7f93fc0 (0 bytes into a 50-byte allocation at 0x5ab7f93fc
  
 此类问题常见修复方案如下：
  
-1. 使用智能指针管理生命周期。
+
+- 
+使用智能指针管理生命周期。
+  
+
+- 
+实现一个delete析构器来保证指针的重置。
+  
+
+- 
+访问前判断对象是否有效。
+  
+
+- 
+多线程访问加锁或引用计数保护。
+  
+
  
-2. 实现一个delete析构器来保证指针的重置。
- 
-3. 访问前判断对象是否有效。
- 
-4. 多线程访问加锁或引用计数保护。
- 
+  
 []()[]()
 #### HWASan局部变量在代码块返回后被访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 局部变量在代码块返回后被访问，属于内存释放后访问的一种细分场景。此类问题本质上是：程序在代码块内定义一个局部变量，将其地址保存在代码块外的对象中，在退出该代码块后，对保存的地址进行解引用，导致非法访问。当应用[开启HWASan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hwasan#section38898177587)检测能力后，运行时会对指针和内存标签进行校验。一旦检测到程序通过失效指针访问生命周期已经结束的栈对象，HWASan会报告stack tag-mismatch异常。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
 此类问题通常有以下几种可能：
  
-1. 将代码块内对象的地址赋值给函数内地址对象，在代码块返回后，对保存的地址解引用。
- 
-2. 将代码块内对象的地址赋值给全局地址对象，在代码块返回后，对保存的地址解引用。
- 
-3. 将代码块内对象的地址赋值给堆中的地址对象，在代码块返回后，对保存的地址解引用。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BTtDPB3WSpqWvKvscYvmlg/note_3.0-zh-cn.png) 
 
+- 
+将代码块内对象的地址赋值给函数内地址对象，在代码块返回后，对保存的地址解引用。
+  
+
+- 
+将代码块内对象的地址赋值给全局地址对象，在代码块返回后，对保存的地址解引用。
+  
+
+- 
+将代码块内对象的地址赋值给堆中的地址对象，在代码块返回后，对保存的地址解引用。
+  
+说明
+  
 当前集成的Clang版本为15.0，默认未开启检测局部变量在代码块返回后被访问类型异常。
- 
+  
 本章节案例需要在应用的CMakeLists.txt中增加定义-mllvm -hwasan-use-after-scope，参考：
- 
-set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -g  -fno-omit-frame-pointer -mllvm -hwasan-use-after-scope")
- 
+  
+set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasan-use-after-scope")
+  
 set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasan-use-after-scope")
- 
+  
 
  
 问题分析步骤如下：
@@ -815,13 +825,13 @@ set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasan-us
 - 结合触发异常位置和异常访问对象，分析控制流路径。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 此类问题通常可通过stack tag-mismatch确认故障类型。优先分析业务侧调用栈帧代码。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
@@ -834,10 +844,11 @@ set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasan-us
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：根据字段Reason:stack tag-mismatch和字段ERROR: HWAddressSanitizer: tag-mismatch，可以确认是局部变量在代码块/函数返回后被访问。
+  
 ```screen
 Module name:com.example.dfx_test
 Version:1.0.1
@@ -856,32 +867,28 @@ Previously allocated frames:
   record_addr:0x5a95cbc458 record:0xd3f005abe7301d0  (/data/storage/el1/bundle/libs/arm64/libentry.so+0x2f01d0) (BuildId: ba730004c176bffdb10c8e510527cb70c544f362)
   record_addr:0x5a95cbc450 record:0x151b005abe53c340  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xfc340) (BuildId: ba730004c176bffdb10c8e510527cb70c544f362)
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，定位到具体业务代码行。
-
-
+- 
+分析报错栈，定位到具体业务代码行。
+  
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，完成调用栈#0的符号解析，定位到具体业务代码行如下：
- 
+  
 ```screen
 ==appspawn==16130==ERROR: HWAddressSanitizer: tag-mismatch on address 0x007f8600d250 at pc 0x005abe7302a0
 READ of size 4 at 0x007f8600d250 tags: 8b/00 (ptr/mem) in thread 16130
     #0 TriggerStackUseAfterScope(napi_env__*, napi_callback_info__*) at (G:/2D-DFXDemo-master/2D-DFXDemo-master/dfx_test/entry/src/main/cpp/common/xsan/XsanTest.cpp:163)
     #1 0x5a983a7c90  (/system/lib64/platformsdk/libace_napi.z.so+0x67c90) (BuildId: 76bc1ed675edcc5f429a976d6c9b955d)
 ```
- 
+  
 解析结果表明，XsanTest.cpp:163行代码触发访问异常。
- 
+  
 
-
-
-- 分析分配栈，确认异常访问对象。
-
-
+- 
+分析分配栈，确认异常访问对象。
+  
 在分析HWASan栈变量异常访问时，可结合Previously allocated frames中的开栈历史定位异常地址所属的函数栈帧。关键日志如下：
+  
 ```screen
 Cause: stack tag-mismatch
 Address 0x007f8600d250 is located in stack of thread 16130
@@ -890,18 +897,15 @@ Previously allocated frames:
   record_addr:0x5a95cbc458 record:0x0d3f005abe7301d0  (TriggerStackUseAfterScope(napi_env__*, napi_callback_info__*) at (G:/2D-DFXDemo-master/2D-DFXDemo-master/dfx_test/entry/src/main/cpp/common/xsan/XsanTest.cpp:153))
   record_addr:0x5a95cbc450 record:0x151b005abe53c340  (Init(napi_env__*, napi_value__*) at (G:/2D-DFXDemo-master/2D-DFXDemo-master/dfx_test/entry/src/main/cpp/napi_init.cpp:8038))
 ```
- 
- 
+  
 本案例中，首先截取报错地址0x007f8600d250的后5位，得到栈内相对偏移0x0d250；随后在Previously allocated frames列表中自上而下比较各record中的高5位栈指针偏移，找到第一个大于目标偏移的记录。本案例匹配到0x0d3f0，对应record:0x0d3f005abe7301d0。解析该record对应的函数符号后，定位到TriggerStackUseAfterScope()，说明异常的栈对象在该函数中定义。
- 
+  
 
-
-
-- 分析控制流路径，如下图所示：
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/UIizERdPR0OaIuvKZfyOjg/zh-cn_image_0000002729611337.png)
- 
+- 
+分析控制流路径，如下图所示：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BJWimrhbSpi9RaG8wtW3mg/zh-cn_image_0000002807502842.png)
+  
 
 - 定义函数内局部指针ptr。
 
@@ -911,9 +915,7 @@ Previously allocated frames:
 
 - 离开代码块后，local对象生命周期结束，ptr仍保存原地址。此时继续通过ptr解引用访问原local对象的内存，最终触发异常。
 
- 
-
-
+  
 
  
 问题结论与总结
@@ -922,7 +924,6 @@ Previously allocated frames:
  
 案例二：局部栈地址逃逸至全局指针
  
- 
 问题现象
  
 应用运行过程中触发HWASan检测，应用闪退并生成HWASan故障日志。
@@ -930,10 +931,11 @@ Previously allocated frames:
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：根据字段Reason:stack tag-mismatch和字段ERROR: HWAddressSanitizer: tag-mismatch，可以确认是局部变量在代码块/函数返回后被访问。
+  
 ```screen
 Module name:com.example.myapplication
 Version:1.0.0
@@ -955,16 +957,13 @@ Previously allocated frames:
   record_addr:0x5abd2f43d0 record:0xfdf3005ae14f6a98  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xb6a98) (BuildId: 7227991c2d807faa9d3b6cc9fb12e36c33809a79)
 Searched 110585 records, find 0 with same addr 0x007e91bf5c74
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，定位到具体业务代码行。
-
-
+- 
+分析报错栈，定位到具体业务代码行。
+  
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，完成调用栈#0的符号解析，定位到具体业务代码行：
- 
+  
 ```screen
 ==appspawn==17842==ERROR: HWAddressSanitizer: tag-mismatch on address 0x007e91bf5c74 at pc 0x005ae14f67ec
 READ of size 4 at 0x007e91bf5c74 tags: 7c/00 (ptr/mem) in thread 17842
@@ -972,32 +971,28 @@ READ of size 4 at 0x007e91bf5c74 tags: 7c/00 (ptr/mem) in thread 17842
     #1 InjectStackUseAfterScope(napi_env__*, napi_callback_info__*) at (C:/Users/Desktop/C/entry/src/main/cpp/napi_init.cpp:387)
     #2 0x5ac617010c  (/system/lib64/platformsdk/libace_napi.z.so+0x7010c) (BuildId: 226dc0ffc65e2899a5e810b4acb58e65)
 ```
- 
+  
 解析结果表明，napi_init.cpp:383行代码触发异常。
- 
+  
 
-
-
-- 分析分配栈，确认异常访问对象。
-
-
+- 
+分析分配栈，确认异常访问对象。
+  
 按照案例一中的开栈记录分析方法，本案例匹配到业务地址libentry.so+0xb6728。通过llvm-addr2line解析：
- 
+  
 ```screen
 llvm-addr2line -Cfpie libentry.so 0xb6728
 stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
 ```
- 
+  
 解析结果定位到napi_init.cpp:378，对应stackUseAfterScope()函数的开栈位置，说明异常的栈对象在该函数中定义。
- 
+  
 
-
-
-- 分析控制流路径，如下图所示：
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/wvElwodVTgqbyQz-gBCXLg/zh-cn_image_0000002699732128.png)
- 
+- 
+分析控制流路径，如下图所示：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/oSXn3u98S66js0IYMak6ag/zh-cn_image_0000002807782834.png)
+  
 
 - 定义全局指针gp。
 
@@ -1007,9 +1002,7 @@ stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
 
 - 离开代码块后，x对象生命周期结束，但gp仍保存原地址。在代码块外继续通过gp访问原x对象的内存，最终触发异常。
 
- 
-
-
+  
 
  
 问题结论与总结
@@ -1025,10 +1018,11 @@ stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：根据字段Reason:stack tag-mismatch和字段ERROR: HWAddressSanitizer: tag-mismatch，可以确认是局部变量在代码块/函数返回后被访问。
+  
 ```screen
 Module name:com.example.myapplication
 Version:1.0.0
@@ -1048,16 +1042,13 @@ Previously allocated frames:
   record_addr:0x5a76579b28 record:0xe7ca005a9a8f6728  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xb6728) (BuildId: 8d87f2817f6214700df8eaa59edf0b36b4bd3bcf)
   record_addr:0x5a76579b20 record:0xf18d005a9a8ff9cc  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xbf9cc) (BuildId: 8d87f2817f6214700df8eaa59edf0b36b4bd3bcf)
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，定位到具体业务代码行。
-
-
+- 
+分析报错栈，定位到具体业务代码行。
+  
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，完成调用栈#0的符号解析，定位到具体业务代码行：
- 
+  
 ```screen
 ==appspawn==13787==ERROR: HWAddressSanitizer: tag-mismatch on address 0x007e979e7c74 at pc 0x005a9a8f6804
 READ of size 4 at 0x007e979e7c74 tags: 65/00 (ptr/mem) in thread 13787
@@ -1065,32 +1056,28 @@ READ of size 4 at 0x007e979e7c74 tags: 65/00 (ptr/mem) in thread 13787
     #1 InjectStackUseAfterScope(napi_env__*, napi_callback_info__*) at (C:/Users/Desktop/C/entry/src/main/cpp/napi_init.cpp:389)
     #2 0x5a802b010c  (/system/lib64/platformsdk/libace_napi.z.so+0x7010c) (BuildId: 226dc0ffc65e2899a5e810b4acb58e65)
 ```
- 
+  
 解析结果表明，napi_init.cpp:384行代码触发异常。
- 
+  
 
-
-
-- 分析分配栈，确认异常访问对象。
-
-
+- 
+分析分配栈，确认异常访问对象。
+  
 按照案例一中的开栈记录分析方法，本案例匹配到业务地址libentry.so+0xb6728。通过llvm-addr2line解析：
- 
+  
 ```screen
 llvm-addr2line -Cfpie libentry.so 0xb6728
 stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
 ```
- 
+  
 解析结果定位到napi_init.cpp:378，对应stackUseAfterScope()函数的开栈位置，说明异常的栈对象在该函数中定义。
- 
+  
 
-
-
-- 分析控制流路径，如下图所示：
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/daYk3TC0RyaTRexERg9t2A/zh-cn_image_0000002729491385.png)
- 
+- 
+分析控制流路径，如下图所示：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/YS2RWJcpT3S4HRtMrtsw_w/zh-cn_image_0000002835662835.png)
+  
 
 - 定义指针heapP，并通过new int[100]申请堆内存。
 
@@ -1100,9 +1087,7 @@ stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
 
 - 离开代码块后，x对象生命周期结束，但heapP仍保存原x对象的地址。在代码块外继续通过heapP访问该地址，最终触发异常。
 
- 
-
-
+  
 
  
 问题结论与总结
@@ -1113,20 +1098,21 @@ stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
  
 此类问题的修复原则是保证指针的使用范围不超过其指向对象的生命周期。建议避免将局部对象地址保存到作用域外继续使用；若后续流程仅需要对象中的数据，可在局部对象生命周期结束前将数据复制到生命周期更长的对象中；若后续仍需要通过地址访问对象，应调整对象的存储位置和生命周期，确保对象在整个访问期间始终有效。
  
+  
 []()[]()
 #### ASan局部变量在代码块返回后被访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 局部变量在代码块返回后被访问，属于内存释放后访问的一种细分场景。此类问题本质上是：程序在代码块内定义一个局部变量，将其地址保存在代码块外的对象中，在退出该代码块后，对保存的地址进行解引用，导致非法访问。当应用[开启ASan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-asan#section111599216114)检测能力后，ASan会通过Shadow Memory记录栈内存的可访问状态。当局部对象生命周期结束后，ASan会将对应内存区域标记为不可访问状态。一旦程序继续访问该区域，ASan会报告stack-use-after-scope异常。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
-此类问题的常见原因和[HWASan局部变量在代码块返回后被访问](#section96190175307)一致，不再赘述。对于ASan，问题分析步骤如下：
+此类问题的常见原因和[HWASan局部变量在代码块返回后被访问](#HWASan局部变量在代码块返回后被访问)一致，不再赘述。对于ASan，问题分析步骤如下：
  
 
 - 查看ASan故障日志，确认故障类型。重点关注是否包含关键字stack-use-after-scope，若存在则可确认属于局部变量在代码块返回后被访问。
@@ -1138,18 +1124,17 @@ stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
 - 结合触发异常位置和异常访问对象，分析控制流路径。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 此类问题通常可通过stack-use-after-scope确认故障类型。优先分析业务侧调用栈帧代码。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
 案例一：局部栈地址逃逸至函数作用域指针
- 
  
 问题现象
  
@@ -1158,10 +1143,11 @@ stackUseAfterScope() at .../entry/src/main/cpp/napi_init.cpp:378
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：根据字段Reason:stack-use-after-scope和ERROR: AddressSanitizer: stack-use-after-scope，可以确认该问题属于局部变量在代码块返回后被访问。
+  
 ```screen
 Module name:com.example.dfx_test
 Version:1.0.1
@@ -1183,18 +1169,15 @@ Address 0x007eb11c5140 is located in stack of thread T0 (xample.dfx_test) at off
 This frame has 2 object(s):
 [32, 432) 'local' (line 157) <== Memory access at offset 32 is inside this variable
 [496, 504) 'resultValue' (line 165)
-SUMMARY: AddressSanitizer: stack-use-after-scope (/data/storage/el1/bundle/libs/arm64/libentry.so+0x558a4) (BuildId: 0d123cf983620aabe17337ef99fa0f85e9107521) 
+SUMMARY: AddressSanitizer: stack-use-after-scope (/data/storage/el1/bundle/libs/arm64/libentry.so+0x558a4) (BuildId: 0d123cf983620aabe17337ef99fa0f85e9107521)
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，确认触发异常位置。
-
-
+- 
+分析报错栈，确认触发异常位置。
+  
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，完成调用栈#0的符号解析，定位到具体业务代码行：
- 
+  
 ```screen
 ==appspawn==8891==ERROR: AddressSanitizer: stack-use-after-scope on address 0x007eb11c5140 at pc 0x007bb094730c bp 0x007eb11c5110 sp 0x007eb11c5108
 READ of size 4 at 0x007eb11c5140 thread T0 (xample.dfx_test)
@@ -1203,15 +1186,13 @@ READ of size 4 at 0x007eb11c5140 thread T0 (xample.dfx_test)
 #2 0x7eb39029f4  (/system/lib64/module/arkcompiler/stub.an+0xe179f4)
 #3 0x7eb2f56900  (/system/lib64/module/arkcompiler/stub.an+0x46b900)
 ```
- 
+  
 解析结果表明，XsanTest.cpp:162行代码触发异常访问。
- 
+  
 
-
-
-- 分析分配栈，确认异常访问对象。
-
-
+- 
+分析分配栈，确认异常访问对象。
+  
 ```screen
 Address 0x007eb11c5140 is located in stack of thread T0 (xample.dfx_test) at offset 32 in frame
 #0 TriggerStackUseAfterScope(napi_env__*, napi_callback_info__*) at (G:/2D-DFXDemo-master/2D-DFXDemo-master/dfx_test/entry/src/main/cpp/common/xsan/XsanTest.cpp:152)
@@ -1220,17 +1201,15 @@ This frame has 2 object(s):
 [32, 432) 'local' (line 157) <== Memory access at offset 32 is inside this variable
 [496, 504) 'resultValue' (line 165)
 ```
- 
+  
 日志显示异常地址位于当前函数栈帧偏移32的位置，该位置对应局部数组local，其定义位置为XsanTest.cpp:157。由此可以确认本次异常访问的对象为local。
- 
+  
 
-
-
-- 分析控制流路径，如下图所示：
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/9Pny6NdSSi2nqFFf2kjUPw/zh-cn_image_0000002699892012.png)
- 
+- 
+分析控制流路径，如下图所示：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/P7FcXly4SGCbnnWLSPrx5A/zh-cn_image_0000002835942837.png)
+  
 
 - 定义函数内局部指针对象ptr。
 
@@ -1240,9 +1219,7 @@ This frame has 2 object(s):
 
 - 离开代码块后，local生命周期结束，但ptr仍保存原地址。程序继续通过ptr访问原local对象的内存，最终触发异常。
 
- 
-
-
+  
 
  
 问题结论与总结
@@ -1253,24 +1230,31 @@ TriggerStackUseAfterScope()将代码块内局部数组local的地址保存到函
  
 此类问题的修复原则是保证指针的使用范围不超过其指向对象的生命周期。避免将局部对象的地址保存到作用域外继续使用；若后续仅需要对象中的数据，可在局部对象生命周期结束前将数据复制到生命周期更长的对象中；若需要继续通过地址访问对象，应调整对象的存储位置和生命周期，确保对象在整个访问期间始终有效。
  
+  
 []()[]()
 #### HWASan局部变量在函数返回后被访问
 
- 
+  
 []()[]()
 #### [h2]根因描述
 
 局部变量在函数返回后被访问，属于释放后访问的一种细分场景。此类问题本质上是：程序在函数内定义一个局部变量，将其地址保存在函数外的对象中，在退出该函数后，对保存的地址进行解引用，导致局部变量在函数返回后被访问。当应用[开启HWASan](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hwasan#section38898177587)检测能力后，运行时会对指针和内存标签进行校验。一旦检测到程序通过失效指针访问生命周期已经结束的局部栈对象，HWASan会报告stack tag-mismatch异常。
  
- 
+  
 []()[]()
 #### [h2]问题分析思路
 
 此类问题通常有以下几种可能：
  
-1. 将函数内对象的地址赋值给全局地址对象，在函数返回后，对保存的地址解引用。
- 
-2. 将函数内对象的地址赋值给堆中的地址对象，在函数返回后，对保存的地址解引用。
+
+- 
+将函数内对象的地址赋值给全局地址对象，在函数返回后，对保存的地址解引用。
+  
+
+- 
+将函数内对象的地址赋值给堆中的地址对象，在函数返回后，对保存的地址解引用。
+  
+
  
 问题分析步骤如下：
  
@@ -1284,13 +1268,13 @@ TriggerStackUseAfterScope()将代码块内局部数组local的地址保存到函
 - 结合触发异常位置和异常访问对象，分析控制流路径。
 
  
- 
+  
 []()[]()
 #### [h2]关键字
 
 此类问题通常可通过stack tag-mismatch确认故障类型。优先分析业务侧调用栈帧代码。
  
- 
+  
 []()[]()
 #### [h2]案例分析
 
@@ -1303,10 +1287,11 @@ TriggerStackUseAfterScope()将代码块内局部数组local的地址保存到函
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：根据字段Reason:stack tag-mismatch和字段ERROR: HWAddressSanitizer: tag-mismatch，可以确认是局部变量在代码块/函数返回后被访问。
+  
 ```screen
 Module name:com.example.dfx_test
 Version:1.0.1
@@ -1326,31 +1311,26 @@ record_addr:0x59feb689c0 record:0x7e37006439324400  (/data/storage/el1/bundle/li
 record_addr:0x59feb689b8 record:0x7e3f0064393244c0  (/data/storage/el1/bundle/libs/arm64/libentry.so+0x2e44c0) (BuildId: d6ebc1eaa4f97a70f8594308b76c3aa7daa9af72)
 record_addr:0x59feb689b0 record:0x861b00643913bbac  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xfbbac) (BuildId: d6ebc1eaa4f97a70f8594308b76c3aa7daa9af72)
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，确认触发异常位置。
-
-
+- 
+分析报错栈，确认触发异常位置。
+  
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，完成调用栈#0的符号解析，定位到具体业务代码行：
- 
+  
 ```screen
 ==appspawn==9344==ERROR: HWAddressSanitizer: tag-mismatch on address 0x007fa9b7e350 at pc 0x006439324550
 WRITE of size 1 at 0x007fa9b7e350 tags: 38/00 (ptr/mem) in thread 9344
 #0 TriggerStackUseAfterReturn(napi_env__*, napi_callback_info__*) at (G:/2D-DFXDemo-master/2D-DFXDemo-master/dfx_test/entry/src/main/cpp/common/xsan/XsanTest.cpp:186)
 #1 0x6317227c90  (/system/lib64/platformsdk/libace_napi.z.so+0x67c90) (BuildId: 76bc1ed675edcc5f429a976d6c9b955d)
 ```
- 
+  
 解析结果表明，异常访问发生在TriggerStackUseAfterReturn()函数的XsanTest.cpp:186行。
- 
+  
 
-
-
-- 分析分配栈，确认异常访问对象。
-
-
+- 
+分析分配栈，确认异常访问对象。
+  
 ```screen
 Cause: stack tag-mismatch
 Address 0x007fa9b7e350 is located in stack of thread 9344
@@ -1359,17 +1339,15 @@ Previously allocated frames:
 record_addr:0x59feb689c0 record:0x7e37006439324400  (LeafFuncOfTriggerStackUseAfterReturn() at (G:/2D-DFXDemo-master/2D-DFXDemo-master/dfx_test/entry/src/main/cpp/common/xsan/XsanTest.cpp:176))
 record_addr:0x59feb689b8 record:0x7e3f0064393244c0  (TriggerStackUseAfterReturn(napi_env__*, napi_callback_info__*) at (G:/2D-DFXDemo-master/2D-DFXDemo-master/dfx_test/entry/src/main/cpp/common/xsan/XsanTest.cpp:184))
 ```
- 
+  
 说明：踩写的内存地址0x007fa9b7e350，该栈对象在LeafFuncOfTriggerStackUseAfterReturn()中定义。
- 
+  
 
-
-
-- 分析控制流路径，如下图所示：
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/VK6Wds1YTZmV2rBQHV3khQ/zh-cn_image_0000002729611339.png)
- 
+- 
+分析控制流路径，如下图所示：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/oNSAnBF2T_qgE53hEtOHJA/zh-cn_image_0000002807502844.png)
+  
 
 - TriggerStackUseAfterReturn()调用LeafFuncOfTriggerStackUseAfterReturn()。
 
@@ -1379,9 +1357,7 @@ record_addr:0x59feb689b8 record:0x7e3f0064393244c0  (TriggerStackUseAfterReturn(
 
 - LeafFuncOfTriggerStackUseAfterReturn()返回后，local_buffer生命周期结束，但g_ptr仍保存原地址。TriggerStackUseAfterReturn()继续通过g_ptr访问原local_buffer所在的栈内存，最终触发异常。
 
- 
-
-
+  
 
  
 问题结论与总结
@@ -1397,10 +1373,11 @@ record_addr:0x59feb689b8 record:0x7e3f0064393244c0  (TriggerStackUseAfterReturn(
 问题分析
  
 
-- 查看日志内容，确认故障类型。
-
-
+- 
+查看日志内容，确认故障类型。
+  
 证据1：根据字段Reason:stack tag-mismatch和字段ERROR: HWAddressSanitizer: tag-mismatch，可以确认是局部变量在代码块/函数返回后被访问。
+  
 ```screen
 Module name:com.example.myapplication
 Version:1.0.0
@@ -1424,16 +1401,13 @@ Previously allocated frames:
   record_addr:0x59ec538160 record:0x72f300640b8b6da0  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xb6da0) (BuildId: 0e5868d2ef93f14bc169442f3d39d4bb4dc7e3b8)
 Searched 109570 records, find 0 with same addr 0x007e82b6aaa4
 ```
- 
- 
+  
 
-
-
-- 分析报错栈，定位到具体业务代码行。
-
-
+- 
+分析报错栈，定位到具体业务代码行。
+  
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，完成调用栈#0的符号解析，定位到具体业务代码行：
- 
+  
 ```screen
 ==appspawn==58020==ERROR: HWAddressSanitizer: tag-mismatch on address 0x007e82b6aaa4 at pc 0x00640b8b69b4
 READ of size 4 at 0x007e82b6aaa4 tags: 2f/00 (ptr/mem) in thread 58020
@@ -1441,32 +1415,28 @@ READ of size 4 at 0x007e82b6aaa4 tags: 2f/00 (ptr/mem) in thread 58020
     #1 InjectStackUseAfterReturn(napi_env__*, napi_callback_info__*) at (C:/Users/Desktop/C/entry/src/main/cpp/napi_init.cpp:361)
     #2 0x59f827010c  (/system/lib64/platformsdk/libace_napi.z.so+0x7010c) (BuildId: 226dc0ffc65e2899a5e810b4acb58e65)
 ```
- 
+  
 解析结果表明，异常访问发生在StackUseAfterReturn()函数的napi_init.cpp:356行。
- 
+  
 
-
-
-- 分析分配栈，确认异常访问对象。
-
-
+- 
+分析分配栈，确认异常访问对象。
+  
 解析Previously allocated frames中的开栈记录，本案例匹配到业务地址libentry.so+0xb682c。通过llvm-addr2line解析：
- 
+  
 ```screen
 llvm-addr2line -Cfpie libentry.so 0xb682c
 FunctionThatEscapesLocalObject() at .../entry/src/main/cpp/napi_init.cpp:348
 ```
- 
+  
 解析结果定位到FunctionThatEscapesLocalObject()的开栈位置，说明异常的栈对象在该函数中定义。
- 
+  
 
-
-
-- 分析控制流路径，如下图所示：
-
-
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/FFIvsNlIRF2y6-AQz9faQw/zh-cn_image_0000002699732130.png)
- 
+- 
+分析控制流路径，如下图所示：
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qYBXADMfTRevW-RqSptOmA/zh-cn_image_0000002807782836.png)
+  
 
 - 在StackUseAfterReturn()中定义局部指针ptr，并通过new int申请堆内存，使ptr初始指向该堆对象。
 
@@ -1476,9 +1446,7 @@ FunctionThatEscapesLocalObject() at .../entry/src/main/cpp/napi_init.cpp:348
 
 - FunctionThatEscapesLocalObject()返回后，local生命周期结束，但ptr仍保存原地址。随后StackUseAfterReturn()继续通过*ptr访问原local对象的内存，最终触发异常。
 
- 
-
-
+  
 
  
 问题结论与总结

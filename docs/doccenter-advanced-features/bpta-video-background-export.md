@@ -9,7 +9,7 @@
 
 视频编辑类的应用在完成视频编辑导出视频时，如果应用切换到后台，或者锁屏、熄屏后，系统将冻结应用进程，导致视频导出暂停，影响用户体验和导出效率。为解决这一问题，系统提供了[长时任务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task)机制和[Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/live-view-kit-guide)，使应用能够在后台持续执行视频导出，并通过实况窗向用户实时展示进度。本文旨在介绍如何基于系统能力实现完整的后台视频导出方案，通过使用长时任务和实况窗功能来实现视频的后台导出，当视频导出开始后，应用在切屏、锁屏、灭屏情况下依然可以在后台持续导出视频。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/PXWqaEHVRcaC4aB1XVgZFA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ijIXSEXQQJKJBqOJIe_rqA/note_3.0-zh-cn.png) 
 
 本文以后台导出作为案例场景，其实现思路和部分关键源代码也适用于实现素材传输、云端上传、下载等长耗时数据处理任务的后台执行功能的场景。
  
@@ -31,7 +31,7 @@
 
 下图展示了正常导出流程中各模块的完整交互：用户点击导出后，应用依次完成草稿持久化、实况窗创建、长时任务启动、C++ Native管线逐帧解码-合成-编码与进度回调，最终将视频写入系统相册并结束实况窗和后台任务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/2Y_wwgCyRHyIy3N18u6Smg/zh-cn_image_0000002729556591.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nPakPUeBTkmNN2QBHGwYWQ/zh-cn_image_0000002835547549.png)
  
  
 []()[]()
@@ -49,7 +49,7 @@
 
 视频导出通过NativeExportUtil调用C++ Native模块，Native层内部使用[音视频编解码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-video-codec)完成视频解封装、硬件解码、OpenGL ES水印合成、硬件编码和封装的全流程。ArkTS层只需打开输入输出文件获取文件描述符，将水印参数和旋转角度传入，通过回调函数接收进度和完成通知。支持通过nativeexport.cancelExport()随时取消正在执行的导出任务。视频导出流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/w9ha3VWGQ2GZdUUQb9cRpg/zh-cn_image_0000002699677372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hxfI7T3YTF2djFxpWYSigA/zh-cn_image_0000002806947914.png)
  
 关键接口：
  
@@ -128,7 +128,7 @@ static cancelExport(): void {
 
 [Background Tasks Kit（后台任务开发服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/background-task-overview)提供了ContinuousTaskRequest机制，应用通过声明MODE_SPECIAL_SCENARIO_PROCESSING模式和SUBMODE_MEDIA_PROCESS_NORMAL_NOTIFICATION子模式，向系统申请特殊场景的后台长时任务。该任务允许应用在后台持续运行，同时系统会在通知栏展示任务状态。后台任务管理流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/SE42JlAOTHy1hpeBeqdjnw/zh-cn_image_0000002729436643.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/I_HnxGaWTZ65rfZlyvLbdQ/zh-cn_image_0000002807107830.png)
  
 
  
@@ -147,7 +147,7 @@ static cancelExport(): void {
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/f_iWQGBoQOOEzHh6V8qpdg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/uyZyjCHURIe7AJgpxxx7xw/note_3.0-zh-cn.png) 
 
 后台长时任务接入需遵循[Background Tasks Kit接入规范](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/bgtask-design-formula)。
  
@@ -327,7 +327,7 @@ async onDestroy(): Promise<void> {
 
 实况窗的生命周期分为三个阶段：创建（startLiveView）、更新（updateLiveView）和结束（stopLiveView）。导出开始时创建实况窗并显示初始进度，Native管线每回调一次进度就更新实况窗内容，导出完成或失败时更新为最终状态并结束实况窗。实况窗管理流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rrN1JI5YTD-XQNTv9qMWXg/zh-cn_image_0000002699837266.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/3ouy5LyJQdCCxpQlyM7kww/zh-cn_image_0000002835387577.png)
  
 
  

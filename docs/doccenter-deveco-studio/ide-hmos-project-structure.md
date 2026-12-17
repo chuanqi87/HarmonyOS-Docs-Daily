@@ -9,7 +9,7 @@
 
 工程目录结构如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Hf_LQzX4Tfy39RlwTJqw3Q/zh-cn_image_0000002792000970.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/TBAQpiCrSwKzg4EUAuY54g/zh-cn_image_0000002798751076.png)
  
 
 - AppScope > app.json5：应用/元服务的全局配置信息。
@@ -97,7 +97,7 @@ rawfile
 
 工程目录结构如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/f4RdcHsDQ5ykKhGnGyU1Hw/zh-cn_image_0000002791840998.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/xpI7iylsQ9--goz4uxdkJQ/zh-cn_image_0000002798591160.png)
  
 
 - entry：应用/元服务模块，编译构建生成一个HAP。

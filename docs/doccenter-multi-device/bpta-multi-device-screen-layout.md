@@ -51,11 +51,11 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nj0jdMwuTmiw-OZOGXOifA/zh-cn_image_0000002743971815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/elFtsyFvRpmQgufButUshw/zh-cn_image_0000002807108518.png)
  
 上图清晰地展示了各个设备在不同屏幕形态下的断点，这为本文后续的深入探讨提供了坚实的基础。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/GVKClHccQgSWmEXQ_4A-lQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/YtBS1QCJQea_iNjN1squrg/note_3.0-zh-cn.png) 
 
 
 - 根据屏幕形态区分不同场景下的布局，均基于断点结合响应式布局与自适应布局实现，详情可参考[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)。
@@ -71,7 +71,7 @@
 
 超大屏横屏设备横向分辨率通常超过1440vp，具备更强的多任务处理能力，可同时展示多个应用或复杂布局，提升工作效率。典型设备应用开发参考[电脑应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-pc-guide)等。适用于文档处理、数据分析、编程开发、内容创作等生产力场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/luWW0PNjRfq10XuPIODlpg/zh-cn_image_0000002321148150.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/VVerbXd_QFKUcheAmgAyig/zh-cn_image_0000002807108494.png)
  
  
 []()[]()
@@ -109,7 +109,7 @@
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/NiwrxSvcTFyvjzkdFwdBEQ/zh-cn_image_0000002714532878.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/rMcOd-rcSge3C2maurCenw/zh-cn_image_0000002807108536.png)
  
 
 - 网格
@@ -119,7 +119,7 @@
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/AJ6_kl1DTO6bGv8S0sU_AA/zh-cn_image_0000002321307946.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/WTaLdCnhTpeOMIuV-atPEA/zh-cn_image_0000002835548249.png)
  
 
 - 列表
@@ -129,7 +129,7 @@
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/zU-hLrKWQcW2WjATmBLhaw/zh-cn_image_0000002355146809.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/n977It-yQ_G3eNCvBhXNQA/zh-cn_image_0000002835548263.png)
  
 
 - 三分栏
@@ -139,7 +139,7 @@
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ztgYSfc4Qiib5Vtjdxi-NA/zh-cn_image_0000002321148158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/tpE6LpzYThuWC7l1KMipSQ/zh-cn_image_0000002807108532.png)
  
 
  
@@ -153,7 +153,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/mL_9WsE9SpinYieiOMs9pg/zh-cn_image_0000002577262247.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/LK0ldmRVSmea6qv-0RshaQ/zh-cn_image_0000002806948616.png)
  
  
 []()[]()
@@ -212,7 +212,7 @@ Pura X Max（展开态横向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Q8v9ooeERwKp_N6ubgTDtA/zh-cn_image_0000002744131779.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/48RTrjmsRWCllWowEjWz4g/zh-cn_image_0000002806948632.png)
  
 
  
@@ -224,7 +224,7 @@ Pura X Max（展开态横向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/LyU0AzLHQlmHAcjuhxOdpw/zh-cn_image_0000002355146833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/3mZwZNYpQaSQslMlDLhKEg/zh-cn_image_0000002807108506.png)
  
 
 - 轮播图
@@ -234,7 +234,7 @@ Pura X Max（展开态横向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/u0pdKFobTYOI86tIS_McIQ/zh-cn_image_0000002714372914.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/USuwQR4aTPmrRw9-OBCj4g/zh-cn_image_0000002806948602.png)
  
 
 - 网格
@@ -244,7 +244,7 @@ Pura X Max（展开态横向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Z38PpDspRgKi4fDUGz9lXQ/zh-cn_image_0000002743971817.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/toitZZ7iQCeBDZpf_i3tsw/zh-cn_image_0000002835388277.png)
  
 
 - 列表
@@ -254,7 +254,7 @@ Pura X Max（展开态横向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/yxueibyZTumItgkbJ_peOg/zh-cn_image_0000002714532880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/-115JpueRmSGIRsvvXPA5A/zh-cn_image_0000002835388245.png)
  
 
 - 侧边栏
@@ -264,7 +264,7 @@ Pura X Max（展开态横向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/54cXtqOzShe8Wbwak3ucyg/zh-cn_image_0000002355146849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/gXLuocC_Sdq8xYkxA9m0Gw/zh-cn_image_0000002807108540.png)
  
 
  
@@ -277,7 +277,7 @@ Pura X Max（展开态横向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/sDPuQcO6QJabCjMAvCqsGQ/zh-cn_image_0000002744131781.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/DkUDza2jRAi89ydPXYo-bA/zh-cn_image_0000002807108502.png)
  
 
 - 插图和文字组合布局
@@ -287,7 +287,7 @@ Pura X Max（展开态横向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/qudqHxRZQw2t2J5R86mZHQ/zh-cn_image_0000002355266693.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/3o_HigmRSI6fPFfWZ690Sg/zh-cn_image_0000002807108508.png)
  
 
  
@@ -301,7 +301,7 @@ Pura X Max（展开态横向）
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/ajw7ezmvQIyGCqqsJmbH3A/zh-cn_image_0000002546822098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/jEsi1iFoTMGrc3tE2CnVWg/zh-cn_image_0000002835548261.png)
  
  
 []()[]()
@@ -347,7 +347,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/nzilYaJ3QJ6DzpZ9hSNgSQ/zh-cn_image_0000002714533084.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/xYldjCikQDeIyacm6ydjew/zh-cn_image_0000002807108516.png)
  
 
 - 轮播图
@@ -357,7 +357,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/zcMj7pB8RxegW3cyMYvcKg/zh-cn_image_0000002744131967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/S_iBIl9rStymsBKY29_q-Q/zh-cn_image_0000002835548257.png)
  
 
 - 列表
@@ -367,7 +367,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/zqZ_gLZhSOm9rn_qA6Uq9Q/zh-cn_image_0000002714373112.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/VADD5xW8TziR21qo3JxnFQ/zh-cn_image_0000002835388253.png)
  
 
 - 网格
@@ -377,7 +377,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/CyRnvwlJRgagzoyWUIkxSA/zh-cn_image_0000002743972013.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/JhdNdMNfTjyq84RZuOwLcg/zh-cn_image_0000002807108512.png)
  
 
  
@@ -389,7 +389,7 @@ Pura X Max（展开态竖向）
  
 此类屏幕非常适合多任务处理、内容分屏展示以及创作类应用，能够显著提升用户的操作效率与交互体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kCyT0UVTQjG_vZPh-BUygg/zh-cn_image_0000002355146881.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/iASP5NfpTeiSGwnkO34rlw/zh-cn_image_0000002807108500.png)
  
  
 []()[]()
@@ -430,7 +430,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/SF4YfhATSeKeOT_vl5SSTQ/zh-cn_image_0000002321148206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/nmQLrFpKRlK61utPTO75lQ/zh-cn_image_0000002807108520.png)
  
 
 - 瀑布流
@@ -440,7 +440,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/aROjqaxlTaeIFBmVucq4Rg/zh-cn_image_0000002355266729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/tFf_M6NMRO2mo4qqTAFgSQ/zh-cn_image_0000002806948630.png)
  
 
 - 网格
@@ -450,7 +450,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ktqzMzrnSJqCpOR7CR9-Dw/zh-cn_image_0000002321308006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/FmlsTYQxT2iC718Tno39Gg/zh-cn_image_0000002807108522.png)
  
 
 - 列表
@@ -460,7 +460,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Vvp4jxU9SoW627-YdEc4aQ/zh-cn_image_0000002355146889.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/1TA7djyeS0-X3yGwyjtB6Q/zh-cn_image_0000002806948626.png)
  
 
 - 双栏
@@ -470,7 +470,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/MmD_IzKoTfKNeorQ1yt2yA/zh-cn_image_0000002744293955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/qxGJFe78SIu3DTYScimgaA/zh-cn_image_0000002835548247.png)
  
 
 - 侧边栏
@@ -480,7 +480,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/M15vKC2rReqvSUA9LWG-nQ/zh-cn_image_0000002355266749.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/pwDalijcQ0-34nVoMVFsCA/zh-cn_image_0000002835388293.png)
  
 
 - 插图和文字组合布局
@@ -490,7 +490,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/NXCfZ8WoSZCLMm-n1wPFyQ/zh-cn_image_0000002321308038.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/M1s8O5HQRwuPxEJgOsarPg/zh-cn_image_0000002807108534.png)
  
 
  
@@ -521,7 +521,7 @@ Pura X Max（展开态竖向）
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/LlNjBxhOTTKdPyL1CeDkLw/zh-cn_image_0000002714376816.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/vl4teuxXQqCiPV-s0iRkGQ/zh-cn_image_0000002807108524.png)
  
  
 []()[]()
@@ -535,7 +535,7 @@ Pura X Max（展开态竖向）
  
 实现原理：通过[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)组件实现。设置列数（columnsTemplate）属性为3，即可呈现网格的多列效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Jb-tw_IJRbatdLJN1bDpUw/zh-cn_image_0000002714535860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7XtOilRCTPiB2CEOh5u_4w/zh-cn_image_0000002835548227.png)
  
 
 - 瀑布流
@@ -543,7 +543,7 @@ Pura X Max（展开态竖向）
  
 实现原理：通过[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)组件实现。修改列数（columnsTemplate）属性为2，即可呈现瀑布流的多列效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/IgEC_0PxTpyxdde8qeNFRg/zh-cn_image_0000002744294759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/LPHhsJFeQF-ee_5ZO1ASxw/zh-cn_image_0000002835388295.png)
  
 
 - 轮播图
@@ -551,7 +551,7 @@ Pura X Max（展开态竖向）
  
 实现原理：通过[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)组件实现。设置nextMargin后边距和prevMargin前边距，露出前后banner的一部分。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/f0iip7sPSRCajj0YIFXFFg/zh-cn_image_0000002714375906.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/TvFW9hDUSqafw8g3-WYrUw/zh-cn_image_0000002806948612.png)
  
 
 - 沉浸式浏览（滑动隐藏）
@@ -559,12 +559,12 @@ Pura X Max（展开态竖向）
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/l50Aa9AQTEmJxBKVfUGdZA/zh-cn_image_0000002744134791.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Q42vTielSR63bW99teyw2w/zh-cn_image_0000002835548231.gif)
  
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/GOsXbHzFSMiXtzRaHuyFoQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/2sjgft29QzeQEKbSqsrHvQ/note_3.0-zh-cn.png) 
 
 阔形屏上其他的推荐布局可参考直板机竖屏-[布局设计与实现](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-layout#section104661835195816)。
  
@@ -577,7 +577,7 @@ Pura X Max（展开态竖向）
  
 这种屏幕形态特别适合社交应用、新闻阅读、即时通讯、短视频播放等高频交互场景。由于高度适应移动设备的使用习惯，开发者在设计界面时能够更容易地实现内容的垂直排列和层次展示。此外，直板机竖屏在响应式布局中表现出良好的兼容性，能够灵活适应不同分辨率和设备尺寸，在多设备协同开发中发挥着承上启下的重要作用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/L9swDS-zQq2lG5dWtnYJBA/zh-cn_image_0000002714535862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2tYFxgnGRuOoDClE0On--g/zh-cn_image_0000002835548233.png)
  
  
 []()[]()
@@ -625,7 +625,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/bcdD3clPRmWLLM9HZKo5dQ/zh-cn_image_0000002321148234.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/iteyxO-4Tx-WytVAuJO60g/zh-cn_image_0000002835548241.jpg)
  
 
 - 瀑布流
@@ -635,7 +635,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/FExX472iTAOYuwKnxlZToQ/zh-cn_image_0000002355266757.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/KrPEnfg-Qh-t-uiVN5clzw/zh-cn_image_0000002835388273.jpg)
  
 
 - 插图和文字组合布局
@@ -645,7 +645,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/WP96iCcWSz61QCmqVPdkBA/zh-cn_image_0000002321308050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Dn6wx-SQTreyZWimBE3MqQ/zh-cn_image_0000002835548223.png)
  
 
 - 单栏
@@ -655,7 +655,7 @@ Pura X Max（展开态竖向）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/OuuZd6v2R_6TohDliJ8fjw/zh-cn_image_0000002355146929.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/op-HQP5GSuODpzo14VKhbQ/zh-cn_image_0000002835388289.png)
  
 
  
@@ -667,7 +667,7 @@ Pura X Max（展开态竖向）
  
 在这些设备上，当用户从竖屏切换到横屏模式时，界面布局会自动调整以适应新的屏幕方向，提供更加沉浸的观看体验或更适合阅读和编辑的工作环境。例如，观看电影或电视剧时，横屏模式可以最大化屏幕宽度的使用，减少黑边，增加画面比例；而在编辑文档或电子表格时，横向布局允许同时查看更多的列数据或文本内容，从而提高工作效率。通过这种方式，直板机横屏不仅增加了设备的实用性，也为用户提供了更加灵活多样的使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zcMNAOhHTjqZK-8tSJkMpA/zh-cn_image_0000002744294917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/78tty8NsSH-fPxtdxuvLbw/zh-cn_image_0000002806948618.png)
  
  
 []()[]()
@@ -713,7 +713,7 @@ Pura X Max（折叠态横屏）
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/EisGvTZnQ2yHeWJ7N97S_g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4pdi4HyZRC2SkhlStnmgwA/note_3.0-zh-cn.png) 
 
 部分直板机、小折叠屏机型横屏/反向横屏时横向断点会落入lg，如Pura70 Pro/Ultra、Pocket 2 系列、nova Flip/Filp S和Mate 70 Air等机型。横向断点根据设备实际窗口宽度（vp）进行取值，开发者可在应用全屏时通过window模块的[getWindowProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#getwindowproperties9)()接口获取窗口的宽高属性及横向断点定义进行验证。
  
@@ -733,7 +733,7 @@ Pura X Max（折叠态横屏）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/iPhxHn8xRhq9X5EldO-1Bg/zh-cn_image_0000002355266777.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/alfm6QCpQlaklpAwHiCOkA/zh-cn_image_0000002806948614.png)
  
 
 - 插图与文字组合布局
@@ -743,7 +743,7 @@ Pura X Max（折叠态横屏）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Q26KOtSFRcyBL_YMJlY-CA/zh-cn_image_0000002321308074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/c6pzzHN4TiG49XPbbDVfYw/zh-cn_image_0000002807108514.png)
  
 
 - 双栏
@@ -753,11 +753,11 @@ Pura X Max（折叠态横屏）
  
 参考设计图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/aVUsBys9QT6bARwlFqfJgw/zh-cn_image_0000002355146953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ZMoW2zZuQC69fkz18vxukw/zh-cn_image_0000002835548235.png)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/vTeaIrK6QJyleVJlfijbzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/kcKp3px8S46DbPyIfJkKLQ/note_3.0-zh-cn.png) 
 
 直板机横屏的页面设计实现可参考[多设备长视频界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-video-app)。
  
@@ -773,7 +773,7 @@ Pura X Max（折叠态横屏）
  
 由于1:1的屏幕比例和小尺寸屏幕，带来了一定的基础功能适配工作。在实际适配时，主要考虑如何充分利用屏幕空间，提供最佳的用户体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/R_2lwWBEQy-Dd-bWHaIzcA/zh-cn_image_0000002552883100.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/rK-E7TnZTBqgIEL3rk690Q/zh-cn_image_0000002835548225.png)
  
  
 []()[]()
@@ -807,7 +807,7 @@ Pura X（折叠态）
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/_p3SUfCuTWeIqvRd2wLwbQ/zh-cn_image_0000002355266801.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/9YaFZYpdTTm2iHCA15tKdw/zh-cn_image_0000002806948588.gif)
  
 
 - 短视频播放页面完整显示，侧边控件支持滑动显示，侧边控件支持滑动
@@ -815,7 +815,7 @@ Pura X（折叠态）
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/mbMm5lsURNiN221wizsrWw/zh-cn_image_0000002445121925.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/pZaY_KbXSDutXVBV7N5Few/zh-cn_image_0000002835548245.gif)
  
 实现原理：使用Stack组件控制页面内容显示层级，背景图片上下沉浸，且互相不影响交互事件。[Z序控制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-stack-layout#z序控制)从下到上分别是背景图片（视频）区、底部页签区、短视频描述区、侧边控件区、顶部页签区。顶部和底部页签设置内边距padding为topAvoidHeight或bottomAvoidHeight，避让系统规避区。侧边控件区使用Scroll组件自动控制滑动，使用[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)组件和[displayPriority](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#displaypriority)属性控制侧边控件区上下两侧的留白，容器高度足够时上下留白，容器高度不足时自动隐藏。
  
@@ -892,7 +892,7 @@ Stack({ alignContent: Alignment.BottomEnd }) {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/8Zu6kwhLQhul2zsPTv1ksw/zh-cn_image_0000002321308094.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/mGp5LuAwTyuLM6WIK0SdLQ/zh-cn_image_0000002835548243.gif)
  
 实现原理：弹框内容区使用scroll组件包裹，且使用[constraintSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#constraintsize)约束其高度最大不超过父组件的90%，避免弹框内容截断。
  
@@ -915,7 +915,7 @@ Scroll() {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/bGGZbRyARweyaSzgChBYvw/zh-cn_image_0000002445161793.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/cyqjw7-QRYuXUXgSJyCRqg/zh-cn_image_0000002807108510.gif)
  
 实现原理：监听滚动行为，滚动时动态调整页面组件的高度和透明度，达到视觉上逐渐显示和隐藏的效果。具体为以下步骤：
  
@@ -1099,7 +1099,7 @@ Tabs() {
  
 轻量级交互：在同一应用程序中，智能穿戴设备应利用其便携性，作为大型屏幕设备的补充和扩展，而不是替代。具体设计时，应考虑智能手表的屏幕尺寸和使用环境，进行简洁界面的定制，确保使用过程顺畅和操作便捷。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/YI8XVGcJQm-UeJufP2aHzw/zh-cn_image_0000002321148278.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/rYAS7g0RRGqTu-RYFDjmag/zh-cn_image_0000002835548259.png)
  
  
 []()[]()
@@ -1121,7 +1121,7 @@ Tabs() {
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/VEcn-c4tShSA1-Rl8_Vqeg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/zmPE9GJESxqGiUquCLo45Q/note_3.0-zh-cn.png) 
 
 由于手表等圆形屏幕设备在屏幕形态和使用场景上的独特性，其交互方式和界面设计与普通设备有显著区别。为了确保用户体验的连贯性和功能的全面适配，建议在开发过程中专门为圆形屏幕设备进行界面和逻辑设计，并独立创建一个 HAP（HarmonyOS Ability Package）包进行发布和安装。
  
@@ -1137,11 +1137,11 @@ Tabs() {
  
 当显示的内容量超过单屏范围时，为确保用户能够方便、完整地查看所有信息，建议采用横向切屏和垂直切屏的布局策略。通过横向切屏，内容可沿水平方向分布，用户可通过左右滑动浏览额外信息，特别适用于内容宽度较大的情况。此外，垂直切屏允许信息在垂直方向扩展，用户可通过上下滚动访问更多信息，非常适合展示长列表或详细说明。综合应用这两种切屏方法，不仅可有效避免因内容拥挤而引起的视觉混乱，还可提升界面的美观度和用户交互体验，确保每部分内容都能清晰、有序地展示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/SS5YORpURdqd33pfK-opgA/zh-cn_image_0000002355266833.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/QXpb7wTWTSiMd5B9n3I1sg/zh-cn_image_0000002835548237.png)
  
 横向切屏，把更多内容切换至下一屏进行独立布置，以防止内容平铺导致的圆形屏幕边缘的信息丢失。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/jRty-0M3TfOCJRmVolu4TA/zh-cn_image_0000002321308130.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/oWUJW8XHQyu7yhw6wIqHWw/zh-cn_image_0000002807108496.png)
  
 垂直切屏，拓展了手表上下信息承载的空间，增强了信息展示的连贯性。
  
@@ -1199,7 +1199,7 @@ ArkUI为圆形屏幕提供了部分弧形组件，建议开发者优先使用这
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/lx5iOjHlQt-6Nji6dHkMsA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/IILMgSg-TUOZydjz3uXnJw/note_3.0-zh-cn.png) 
 
 弧形组件从API version 18开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
  
@@ -1224,11 +1224,11 @@ build() {
  
 内容通常需要居中，保证在圆表屏幕下能够正常显示，示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/B8fGeRRPQJifH4ZRQ7OPpA/zh-cn_image_0000002494502253.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/bi3sjujWSS6B5XyvXb3tAQ/zh-cn_image_0000002835548239.png)
  
 智能手表页面设计通常包含上下滑动或左右滑动实现页面切换的场景，建议使用手表特有组件ArcSwiper组件，实现手表上页面滑动切换的效果，效果示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/fkQiX8F-S5isxRipfGppbg/zh-cn_image_0000002461462726.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/-4Gq1OIFSV6F6eWdcZfhSg/zh-cn_image_0000002835548251.gif)
  
 ```screen
 ArcSwiper() {

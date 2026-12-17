@@ -37,9 +37,10 @@
 -        
 在DevEco Studio中，新建一个ArkTS应用工程，编辑工程中的“entry > src > main > ets > entryability > EntryAbility.ets”文件，导入依赖模块，示例代码如下：
        
-```ts
-import { BusinessError, deviceInfo } from '@kit.BasicServicesKit';
+```TypeScript
+import { BusinessError } from '@kit.BasicServicesKit';
 import { hiAppEvent, hilog } from '@kit.PerformanceAnalysisKit';
+import { deviceInfo } from '@kit.BasicServicesKit';
 ```
       
       

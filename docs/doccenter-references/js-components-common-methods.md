@@ -4,7 +4,7 @@
 # 通用方法
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/O_afLy3SQT-Csv2GPmYc1w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/QtUyc8OsRYytW6pj224nnw/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -307,7 +307,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QuryKXEqQbOan1AkFMUWBA/zh-cn_image_0000002793039448.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/pxt1OWB5SxKhTwxeLF4fRg/zh-cn_image_0000002834387541.gif)
  
   
 []()[]()
