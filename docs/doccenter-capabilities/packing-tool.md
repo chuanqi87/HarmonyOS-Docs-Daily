@@ -333,7 +333,7 @@ pkgSdkInfo.json（构建产物中依赖的HAR的基本信息，包括模块名�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/OdNkzeLDT-WAR74cS-znqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/GoJjOkUGRFmvuPphlVBkwg/note_3.0-zh-cn.png)       
        
         
 - module.json文件为DevEco Studio编译构建产物，其中的字段与配置文件的对应关系，请参考[表1 module.json与配置文件属性的对照表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/packing-tool)。
@@ -343,7 +343,7 @@ pkgSdkInfo.json（构建产物中依赖的HAR的基本信息，包括模块名�
      
 打包APP时的压缩规则： 打包APP时，对release模式的HAP、HSP包会进行压缩，对debug模式的HAP、HSP包不会压缩。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/36i8JpPDTsOAMWwQ6r_--g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/U6oqMSNjRNqCCW2kbJmrxg/note_3.0-zh-cn.png)       
        
 若HAP或HSP中已压缩的so文件，在打包APP时再次压缩，将不会有明显体积缩减。
       
@@ -607,7 +607,7 @@ versionCode和minAPIVersion均须为[0, 2147483647]范围内的整数，不接�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ZWASgYXNSNKlQ02CKTwj1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/BTxGFGPRT36giFbgxyCKTQ/note_3.0-zh-cn.png)       
        
         
 - module.json文件为DevEco Studio编译构建产物，其中的字段与配置文件的对应关系，请参考[表1 module.json与配置文件属性的对照表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/packing-tool)。
@@ -709,7 +709,7 @@ false：不执行so文件去重。
      
 HQF包适用于[增量调试](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-incremental-debugging)场景。开发者可以使用打包工具的jar包对应用进行打包，通过传入打包选项、文件路径，生成所需的HQF包。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/-iHP2ImWS-qY39mZ-39wug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/50W6uqgCQOSSnRHT_UniTQ/note_3.0-zh-cn.png)       
        
         
 - HQF包不支持上架应用市场，仅用于增量调试。
@@ -863,7 +863,7 @@ java -jar app_packing_tool.jar --mode packageNormalize --hsp-list 1.hsp,2.hsp --
      
 apiReleaseType/bundleTypes/installationFree/deliveryWithInstall参数，并在指定目录生成修改后的同名HAP或HSP，以及一个general_record.json文件，用于记录所有HAP、HSP原有的参数名称和moduleName。上述设置的参数应符合正确打包规范，否则会在指定目录生成HAP或HSP失败，指定目录不会有文件生成。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/YWWj6wAqQ2CTX9ru0n-tzQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/5eWYRUnvSUSGkVtvGM9zjQ/note_3.0-zh-cn.png)       
        
         
 - 从API version 20开始支持通用归一化指令。
@@ -997,7 +997,7 @@ java -jar app_packing_tool.jar --mode res --entrycard-path <path> --pack-info-pa
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/r5Kd0Jr6RDe1QEitulf9gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/8G-sY6USSWCiq96SbgSLmg/note_3.0-zh-cn.png)       
        
         
 - module.json文件为DevEco Studio编译构建产物，其中的字段与配置文件的对应关系，请参考[表1 module.json与配置文件属性的对照表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/packing-tool)。
@@ -1007,7 +1007,7 @@ java -jar app_packing_tool.jar --mode res --entrycard-path <path> --pack-info-pa
      
 打包App时的压缩规则： 打包App时，对release模式的HAP、HSP包会进行压缩，对debug模式的HAP、HSP包不会压缩。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/7rCNV9EoQTixn-DLNvNO5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/2mIq09BpSg-X7WGRoLOzLg/note_3.0-zh-cn.png)       
        
 若HAP或HSP中已压缩的so文件，在打包APP时再次压缩，将不会有明显体积缩减。
       
@@ -2146,7 +2146,7 @@ Check shared App mode invalid.
 -        
 存在两个以上的[HSP包](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/in-app-hsp)。例如下图使用DevEco Studio构建App时，工程中包含了两个HSP包library和library1，此时打包APP包失败。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/jzCifZDaQvOs032AeR3kTA/zh-cn_image_0000002806145864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/pDYn5mMlRIyh1BQ7qOsd4w/zh-cn_image_0000002838484335.png)
       
       
 -        

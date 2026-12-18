@@ -12,7 +12,7 @@ PhotoSession继承自[Session](https://developer.huawei.com/consumer/cn/doc/docc
     
 在创建拍照模式会话前，需要通过[getSupportedSceneModes](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#getsupportedscenemodes11)接口获取当前相机支持的模式来确定是否支持拍照模式的会话。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/kLpfCMhFRY2h6TBttK1uzw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ufmAY8cCRSC40y4-UHZ93g/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -153,7 +153,7 @@ on(type: 'error', callback: ErrorCallback): void
      
 监听普通拍照会话的错误事件，通过注册回调函数获取结果。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/-kAhSBC5T9KHyH2joSM80A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Ak8muHfPQQWPeDhf-7Cy8A/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -229,7 +229,7 @@ on(type: 'focusStateChange', callback: AsyncCallback<FocusState>): void
      
 监听相机聚焦的状态变化，通过注册回调函数获取结果。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/a_A3YjNJQ8WAvwCtJPYYQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/OeOVFYXMSJ6NilGwqnM9Ig/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -265,7 +265,9 @@ function callback(err: BusinessError, focusState: camera.FocusState): void {
 }
 
 function registerFocusStateChange(photoSession: camera.PhotoSession): void {
-  photoSession.on('focusStateChange', callback);
+  if (photoSession.getFocusMode() == camera.FocusMode.FOCUS_MODE_AUTO) {
+    photoSession.on('focusStateChange', callback);
+  }
 }
 ```
     
@@ -309,7 +311,7 @@ on(type: 'smoothZoomInfoAvailable', callback: AsyncCallback<SmoothZoomInfo>): vo
      
 监听相机平滑变焦的状态变化，通过注册回调函数获取结果。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/XyCI2A4PSVmzQkiOzDahlg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/73P3vOBjTxmTJMRIYGo2Pw/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -391,7 +393,7 @@ on(type: 'autoDeviceSwitchStatusChange', callback: AsyncCallback<AutoDeviceSwitc
      
 可以先通过[isAutoDeviceSwitchSupported](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-autodeviceswitchquery#isautodeviceswitchsupported13)获取当前设备是否支持自动切换镜头。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/gHu2IpHVTtWdGPOzs4LUfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/K8Dm_Zb_TWGYWy6Zau6wsg/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -477,7 +479,7 @@ on(type: 'systemPressureLevelChange', callback: AsyncCallback<SystemPressureLeve
      
 监听系统压力状态变化，通过注册回调函数获取结果。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/94U9mHqEQTCC9_miE2kNuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/jqJU-jEURPOh-RpONLonlw/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       

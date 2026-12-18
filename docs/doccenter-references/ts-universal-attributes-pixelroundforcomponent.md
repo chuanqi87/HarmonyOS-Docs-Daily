@@ -6,7 +6,7 @@
 
 组件级像素取整的目标是将像素取整功能作为组件的属性，从而在组件层面实现系统像素取整的开启或关闭。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/G4DXBNiNR6aDTkHte__U5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/hgnGTkJEQ_2rii6nrpDBog/note_3.0-zh-cn.png) 
  
 
 - 
@@ -27,7 +27,7 @@ pixelRound(value: PixelRoundPolicy): T
  
 指定当前组件在指定方向上的像素取整对齐方式，使用后组件边界坐标将按指定策略取整，从而避免因浮点数绘制产生的视觉异常（如1px缝隙、组件重叠、分割线消失）。从API version 12开始，某方向不设置时默认在该方向进行四舍五入取整。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/uuaQ0_84T7qG7wfqtGXZ-w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/LeuQs147R7aG4N5bU5SRCg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -125,7 +125,7 @@ pixelRound(value: PixelRoundPolicy): T
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/DtDuGiWqQy6yBOdRfOD_3g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/6EIske-IQ-eEv7fwZBWkVg/note_3.0-zh-cn.png) 
  
 常见问题的解决方法请参考[常见问题](#常见问题)章节。
   
@@ -226,8 +226,8 @@ struct PixelRoundExample {
  
 图1 使用pixelRound指导布局效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/9m9aWZ0kRUeTTF0JY72_pw/zh-cn_image_0000002834386803.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/wDP-HEzhTYqJDvgb236APg/zh-cn_image_0000002810365576.png)
  
 图2 不使用pixelRound指导布局效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/FRf7bHY6RkaGTPzJfdt__A/zh-cn_image_0000002805987112.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/6tyxTdXYSdmfoMkPa6L7DQ/zh-cn_image_0000002838525475.png)

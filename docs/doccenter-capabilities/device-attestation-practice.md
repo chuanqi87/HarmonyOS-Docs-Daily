@@ -6,7 +6,7 @@
     
 本文档提供了验证应用请求真实性的集成设计方案实践。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/e0W88G5IQZSN9FovKl-HCg/zh-cn_image_0000002834385483.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/pTy9abjIRXmVOOOk_uO3sQ/zh-cn_image_0000002810364270.png)
     
      []()[]()     
 #### 创建密钥确立可信凭证流程
@@ -81,7 +81,7 @@
 -        
 使用应用私钥对业务请求进行签名：调用Universal Keystore Kit签名接口使用指定的应用私钥对业务请求数据进行签名。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/IXgoQpgwTASotildN-ckUQ/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/4zJbRvr5Qua2pa3ucII7Bg/caution_3.0-zh-cn.png)         
          
 需要对“Challenge+业务请求数据”进行签名。
         
@@ -115,6 +115,6 @@
        
 应用按照流程图的1.3~1.8流程进行创建密钥确立可信凭证处理，处理成功后再重试2.1~2.6的业务流程。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/zINZWlMuTPeQmA_TNO0mIQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/9CK_n5vGTN2wTmOQIRy7TA/note_3.0-zh-cn.png)         
          
 应用可能会基于服务器数据库容量的考虑，会删除长时间不使用的应用公钥记录，此时会触发步骤7。

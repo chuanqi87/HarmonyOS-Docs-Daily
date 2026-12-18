@@ -41,7 +41,7 @@ struct RotationTest {
      
 布局切换的旋转屏动画，会对同步旋转的窗口与应用视图做大小和位置的过渡。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ux4yJA8UR2WpH3gOVf_08w/zh-cn_image_0000002806145190.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/MklktND0QYmx8x8wFVpzCg/zh-cn_image_0000002810523726.gif)
     
     
      []()[]()     
@@ -146,4 +146,4 @@ const TAG: string = 'EntryAbility';
      
 透明度变化的旋转屏动画，会对窗口做大小和位置的过渡，并同时对应用视图做切换过渡，且为消失隐藏的应用视图做渐隐效果，对新出现的视图做渐显的效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/VQVDMRAYQWyF3cXSAMiaaw/zh-cn_image_0000002834384947.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/GIN1v3a-REyuspEiCrwidQ/zh-cn_image_0000002838483659.gif)

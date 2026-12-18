@@ -43,7 +43,7 @@ const DOMAIN_NUMBER: number = 0xFF00;
       
       
 -        
-调用CommonEvent中的[unsubscribe()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-commoneventmanager#commoneventmanagerunsubscribe)方法取消订阅某事件。
+调用CommonEventManager中的[unsubscribe()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-commoneventmanager#commoneventmanagerunsubscribe)方法取消订阅某事件。
        
 ```TypeScript
 // subscriberCustom为订阅事件时创建的订阅者对象

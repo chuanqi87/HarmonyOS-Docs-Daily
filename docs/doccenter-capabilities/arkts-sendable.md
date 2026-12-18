@@ -10,7 +10,7 @@ ArkTS提供了Sendable对象类型，它是一种可在ArkTS并发实例间安�
     
 Sendable对象可共享，跨线程前后指向同一个JS对象。如果Sendable对象通过调用Napi接口与一个Native对象绑定，当共享传递Sendable对象时，其绑定的Native对象也会一并共享传递。通信过程如下图所示：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/hkNtE0jHQdiMnKTl2VVgUQ/zh-cn_image_0000002805984548.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/_CxXaeiYRhSBYANI245M1g/zh-cn_image_0000002810363022.png)
     
 与其它ArkTS数据对象不同，符合Sendable协议的数据对象在运行时应为类型固定的对象。
     
@@ -39,7 +39,7 @@ Sendable协议定义了ArkTS的可共享对象体系及其规格约束。符合S
      []()[]()     
 #### [h2]Sendable class
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/JV_YMOpqRJCE050oFj1c9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/gqX4Ld1MQW6ybHtKUdWzrA/note_3.0-zh-cn.png)       
        
 从API version 11开始，支持使用@Sendable装饰器校验Sendable class。
       
@@ -61,11 +61,11 @@ Sendable class需同时满足以下两个规则：
      []()[]()     
 #### [h2]Sendable function
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/u-AXiZNUShWwl1dWFV6eAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/nbrkAtqyRMuvqcl0Y--nNw/note_3.0-zh-cn.png)       
        
         
 -          
-针对API version 12的工程，开发者使用@Sendable装饰器校验Sendable function时，需在工程中配置"compatibleSdkVersionStage": "beta3"，否则其Sendable特性将不生效。参考[build-profile.json5配置文件说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-hvigor-build-profile-V5)。
+针对API version 12的工程，开发者使用@Sendable装饰器校验Sendable function时，需在工程中配置"compatibleSdkVersionStage": "beta3"，否则其Sendable特性将不生效。参考[工程级build-profile.json5文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-build-profile-app)。
         
         
 -          
@@ -169,7 +169,7 @@ ArkTS语言标准库中定义的[SendableLruCache](https://developer.huawei.com/
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/xHEAhcHYR1CDO-uUHrQJ2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/s7XNh-NURlWpMO9gDq3NNg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -255,7 +255,7 @@ struct enumusage {
      
 SharedHeap与LocalHeap关系图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Uv64_DPOTnudIjWAmf18iw/zh-cn_image_0000002834464235.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/UfJwwtjKTPyJlLYEOJppkw/zh-cn_image_0000002838522921.png)
      
 各个并发实例的LocalHeap是隔离的。SharedHeap是进程级别的堆，可以被所有并发实例共享，但SharedHeap不能引用LocalHeap中的对象。
     

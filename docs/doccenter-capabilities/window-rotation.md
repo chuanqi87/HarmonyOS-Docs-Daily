@@ -33,7 +33,7 @@
      
 不同旋转策略之间的差异及设备相关差异性可见[旋转策略及设备差异性](#旋转策略及设备差异性)。不同应用场景的旋转策略呈现与限制可见[旋转接口的行为限制](#旋转接口的行为限制)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/hfJNTUVuQUaUFruvunCYyw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/p5ED7oT4RXWyqA0M-yICfA/note_3.0-zh-cn.png)       
        
 本文档中出现的"类直板机形态"和"类平板形态"主要针对折叠屏设备。折叠屏设备在不同形态下，屏幕宽高比和可用尺寸会发生变化，从而影响系统对旋转策略的判断：
        
@@ -113,7 +113,7 @@
      
 这4种方向类型通常用于设置应用固定在设备的一个方向显示，如游戏类应用。不论用户如何握持设备，应用的显示方向均不会变化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/xdssy4H0SM2wZNQ2fqrmhw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/1LiZJCBdRdOz_nKXAa1rVg/note_3.0-zh-cn.png)       
        
 旋转策略的[Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#orientation9)与屏幕属性的[Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10)是不同的概念，尤其是四个方向代表的名称都一样，代表的含义是有所区别的。区别差异请参考[窗口方向](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-direction)。
       
@@ -157,7 +157,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/QvW2EBquSh2yrgAbpd8LBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/W_MH0LNmTxWNf2YaKyxdfA/note_3.0-zh-cn.png)       
        
 “AUTO_ROTATION_RESTRICTED”和“AUTO_ROTATION_UNSPECIFIED”两个旋转策略在功能上非常相似，都支持受到旋转锁定开关控制自动旋转。但在不同的产品上，这两个旋转策略还是有一些区别。
        
@@ -197,7 +197,7 @@
      
 这4种方向类型受系统旋转锁定开关控制，同时支持根据重力传感器实现自动旋转。针对搭载HarmonyOS 7.0.0及以上版本的设备，新增支持根据智感传感器实现自动旋转（支持智感传感器的设备，可通过设置>系统>智感旋转开启智感旋转开关）。它们与“AUTO_ROTATION_RESTRICTED”的区别在于，这4种方向类型在应用设置时，会立即临时将应用旋转到指定方向。例如，用户竖屏握持手机且应用竖屏显示，当应用设置旋转策略为调整“USER_ROTATION_LANDSCAPE”时，应用会立刻旋转到横屏显示。这4种类型通常用于视频类应用在小窗播放进入全屏播放时使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/zs1ZWYcpSKe4X4lJJWd60Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/sCm3LoFGTZ-prcPALNAaKg/note_3.0-zh-cn.png)       
        
 “USER_ROTATION_PORTRAIT_INVERTED”是比较特殊的临时方向类型，在不同的设备上有差异。
        
@@ -253,3 +253,11 @@
 - [setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9-1)接口仅在支持传感器旋转的设备（如手机、平板）上生效；在无传感器的设备上（如TV）或传感器旋转被禁用的设备上（如PC模式）可正常调用，但应用显示方向不会变化，详见[旋转接口的行为限制](#旋转接口的行为限制)。
       
 - 不同设备形态（直板机/类直板机形态、平板/类平板形态、折叠机折叠态/展开态）下可旋转的方向存在差异，详见[旋转策略及设备差异性](#旋转策略及设备差异性)。
+     
+    
+    
+     []()[]()     
+#### 相关资源
+     
+      
+- [窗口智感旋转Skill](https://matrix.HarmonyOS.cn/#/skillSquare/details?id=6ad57cd06165890296d71d0b)

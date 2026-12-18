@@ -8,7 +8,7 @@
     
 使用[getSearchIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfviewmanage#getsearchindex)方法获取当前高亮的索引，可以使用[clearSearch](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfviewmanage#clearsearch)方法清除所有搜索结果。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/dFhege47SqCOADIYwcse5w/zh-cn_image_0000002805986628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/i-X1jcJGSaqbJi4njmoP4A/zh-cn_image_0000002838524995.png)
     
      []()[]()     
 #### 接口说明

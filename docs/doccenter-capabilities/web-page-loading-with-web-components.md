@@ -73,7 +73,7 @@ struct WebComponent {
        
 图1 资源文件路径
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/kLqyxnwuT962ldVdyqFqaQ/zh-cn_image_0000002805985532.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/3Fog-L30QB2YtctHSHZxiw/zh-cn_image_0000002838523907.png)
       
       
 -        

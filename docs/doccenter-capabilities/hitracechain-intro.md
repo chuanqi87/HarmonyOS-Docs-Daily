@@ -41,7 +41,7 @@ parentSpanId：父分支标识，属于HiTraceId的一部分，用于标识当�
 -        
 信息记录：对于启用HiTraceChain的业务流程，其输出的各类信息中（包括HiTraceMeter打点、应用事件、hilog日志等）都会记录该跟踪标识，开发者可以通过HiTraceId将这些信息关联起来，从而实现端到端的调用链跟踪。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/BApOTqOtSSO-qp73VRFX2g/zh-cn_image_0000002806145850.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/iETwtuRNTki4zK0nlQX7UA/zh-cn_image_0000002838484321.png)
       
      
     

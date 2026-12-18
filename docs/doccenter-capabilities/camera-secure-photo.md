@@ -18,13 +18,13 @@
 - 解析安全数据流每帧安全图像，在服务器侧完成安全图像的签名验证。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/zZjonzIXQoidRrjAjcbQPQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nKpYjHdPSOWzLtfdxVKZCw/note_3.0-zh-cn.png) 
  
 当前文档主要说明通过Camera Kit完成的步骤，证明会话相关步骤需通过Device Security Kit完成，具体可参考[可信应用服务-安全摄像头](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-taas-securecamera)。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/vy_WW1u8TgicgAGwgQb-7w/zh-cn_image_0000002806145964.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/-FS-UX6rTii8R4AyaLizOw/zh-cn_image_0000002838484435.png)
   
 []()[]()
 #### 开发步骤
@@ -103,7 +103,7 @@ getSupportedOutputCapability(cameraManager: camera.CameraManager, secureCamera: 
 - 
 一路是安全数据流，用于安全服务校验，安全数据流需要通过[image.createImageReceiver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-f#imagecreateimagereceiver11)创建图像接收类[ImageReceiver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagereceiver)，再通过其[getReceivingSurfaceId](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagereceiver#getreceivingsurfaceid9)方法获取surfaceId。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/7UjyTiqPRB-YVpgpkO_arg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/EYn-y_lkSnC4z9aQHMUSIA/note_3.0-zh-cn.png) 
   
 安全数据流没有单独的数据类型，同属于预览流，输出能力与预览流保持一致，创建ImageReceiver仅支持JPEG格式。
   

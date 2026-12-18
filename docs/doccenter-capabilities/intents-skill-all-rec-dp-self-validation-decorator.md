@@ -17,19 +17,19 @@
 - 
 登录[华为开发者联盟](https://developer.huawei.com/consumer/cn/) ，选择“管理中心 > 生态服务 > 智慧服务 > 小艺开放平台”，在管理中心找到小艺开放平台。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/kx4CTtm-SwaJHx1SjcWkTg/zh-cn_image_0000002834466547.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/p4piw-oLQwiuWfOc0yUlxw/zh-cn_image_0000002810525326.png)
   
 
 - 
 点击“立即体验”按钮，进入项目管理页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/jmkg3yt4T1iA1hIzexQbJg/zh-cn_image_0000002806146794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ynFUZvTVSjG2MfkP8sY66A/zh-cn_image_0000002838485259.png)
   
 
 - 
 在资源库中点击“意图框架”页签，即可到达意图注册配置操作入口。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/xlYKdcxwQjezf7MHYpv_ow/zh-cn_image_0000002834386555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/u-0j4Gp8SA-cPGAvUyBmyw/zh-cn_image_0000002810365332.png)
   
 
   
@@ -37,13 +37,13 @@
 - 
 点击“注册意图”，新增意图集。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/qkIhO8LERQquM3ssceAGSg/zh-cn_image_0000002805986864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/1Y8i0ea2TW-wkD1zRvvLHg/zh-cn_image_0000002838525231.png)
   
 
 - 
 填写意图注册信息，点击“创建”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/YtxGPSGGTNCrHzIl_nzhiQ/zh-cn_image_0000002834466549.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/eI3jzOWLSHeDmiWB_MBlXw/zh-cn_image_0000002810525328.png)
    
 
 
@@ -61,7 +61,7 @@
 - 
 编辑意图集基本信息并保存。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/hYqVd9qzSnmAy5N501nHZQ/zh-cn_image_0000002806146796.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/AP2gzMGSRbicQsLpq0e0Ig/zh-cn_image_0000002838485261.png)
    
 
 
@@ -99,19 +99,19 @@
 - 
 切换至意图页签，点击“添加”，进行添加意图。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/6mTrvYhFTPezgFPTym603w/zh-cn_image_0000002834386557.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_aGRGEHXTfu-9jAX_kTIiw/zh-cn_image_0000002810365334.png)
   
 
 - 
 选择自定义意图并填入意图信息（根据接入方案进行填入），填写完成后点击“确定”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/e5vAt81bTmSSipD4SLztyA/zh-cn_image_0000002805986866.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Mf8KN1FvQKiZ7pZmCvj2Ig/zh-cn_image_0000002838525233.png)
   
 
 - 
 展开已创建的意图，新增自定义意图输入参数和自定义意图输出参数，新增完毕后点击“保存”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/EoSRDJReSHOjbMqomufxMA/zh-cn_image_0000002834466551.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/rVHxMmn4TkGyZtF6N-CFoA/zh-cn_image_0000002810525330.png)
   
 
   
@@ -131,31 +131,31 @@
 - 
 切换至测试页签，点击“编辑用户组”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/rjChoFYvQYiHyp9kZeUHxQ/zh-cn_image_0000002806146798.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/bDy7ztlJRASFCXL1RVWSIg/zh-cn_image_0000002838485263.png)
   
 
 - 
 点击“新增用户组”，填写用户组名称，填写完成后点击“确定”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/QADfh_etRXy1Edye3rYCqw/zh-cn_image_0000002834386559.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/evB7VXX2REaw0bc9BXYQVA/zh-cn_image_0000002810365336.png)
   
 
 - 
 选择已新增好的用户组，点击“管理用户”进入。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/n9x03zk2QaalVJbwBBlgbQ/zh-cn_image_0000002805986868.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/nDr3yVgdTOe_8-cs-7zDuQ/zh-cn_image_0000002838525235.png)
   
 
 - 
 点击“邀请用户”，填写测试用户的账号信息，账号类型支持选址邮箱或手机号码，填入后点击“确定”（测试用户须为该项目团队下的成员）。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/tFYQdUD-SKKNHY5TelfgTg/zh-cn_image_0000002834466553.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/iu-tSAO8TUO62-DBP8rzUw/zh-cn_image_0000002810525332.png)
   
 
 - 
 返回测试页签，选择所创建的真机测试用户组进行保存，点击开始测试准备，开发者即可通过HarmonyOS 6.0.0(20)版本及以上的设备在小艺进行端到端测试。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/5P2DFkfhQOSIQYDEv5cTmA/zh-cn_image_0000002806146800.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/wIzQNWa5T2CasOd8WvUfzg/zh-cn_image_0000002838485265.png)
   
 
   

@@ -6,7 +6,7 @@
     
 跨设备互通提供相机、扫描以及图库（图片和视频）的跨设备调用能力，TV、Tablet或PC/2in1设备可以调用Phone的相机、扫描、图库等功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/C1ne_OLxRKKSHscVGrqJgw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/U_vtEEYXQAOdCUVPamfFxA/note_3.0-zh-cn.png)      
       
 本章节以拍照为例展开介绍，扫描、图库功能的使用与拍照类似。
      
@@ -16,7 +16,7 @@
     
 如果同一组网下有多台Phone或Tablet设备，用户可以选择不同的设备进行拍摄。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/9eqDsmM8RLWzc7ndAagE-g/zh-cn_image_0000002834385519.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Ipd_oMuOTd2cm3LAfrPMfA/zh-cn_image_0000002810364306.gif)
     
      []()[]()     
 #### 运作机制
@@ -29,7 +29,7 @@
        
 a. 通过系统的分布式协同框架，同账号下的本端设备（PC/2in1设备/Tablet）与远端设备（Phone/Tablet）自动建立连接。系统将自动完成设备的发现、连接、认证等流程，通过[HMS_ServiceCollaboration_GetCollaborationDeviceInfos](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-capi-module#hms_servicecollaboration_getcollaborationdeviceinfos)接口提供可用的具有相机、扫描和图库能力的远端设备信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/1zxecKD0SquFf0IH5J9Stw/zh-cn_image_0000002805985834.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/9b9wSmLQTF6kXFs-k-E_wQ/zh-cn_image_0000002838524207.png)
        
 b. 通过[HMS_ServiceCollaboration_StartCollaboration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-capi-module#hms_servicecollaboration_startcollaboration)或者[HMS_ServiceCollaboration_StartCollaborationV2](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-capi-module#hms_servicecollaboration_startcollaborationv2)拉起对应跨设备互通能力，通过[HMS_ServiceCollaboration_StopCollaboration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-capi-module#hms_servicecollaboration_stopcollaboration)终止跨设备互通能力。分布式协同框架会将远端拍摄状态信息实时回传到应用侧，应用侧会根据错误码做相关提示。
        
@@ -39,7 +39,7 @@ b. 通过[HMS_ServiceCollaboration_StartCollaboration](https://developer.huawei.
                    
             | 对端设备拍摄中            | 图片导入中            | 协同失败            | 本端WLAN未开启            | 双端WLAN或者蓝牙未开启          
                             
-            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/RdkTv1l7TDSX6Dlyv6Xhhw/zh-cn_image_0000002834385521.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/SWnPLKFXT-q21-KiyXpi5g/zh-cn_image_0000002805985832.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/6MLqnEewTxafkX16I-7XZw/zh-cn_image_0000002834465515.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/M53f1_RVSJKKmBBy0zmgfQ/zh-cn_image_0000002806145766.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/xjE81sbFTSefsZuS0-_fqQ/zh-cn_image_0000002834385523.png)          
+            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/_RshZoOuS_WGjzPUtm6zHw/zh-cn_image_0000002810364308.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/UIQv3l8PQoGHmKGXuOdS-Q/zh-cn_image_0000002838524205.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nFWX3mFwT1uk6lVKQigMbw/zh-cn_image_0000002810524304.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/pzxQ-kkJTjWYDeh4soHqFg/zh-cn_image_0000002838484237.png)            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/AJCD89AiTuaRfw5fBDJHJA/zh-cn_image_0000002810364310.png)          
                  
        
       

@@ -33,7 +33,7 @@ AudioRenderer是音频渲染器，用于播放PCM（Pulse Code Modulation）音�
      
 图1 AudioRenderer状态变化示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Lx8bmHoFSTWl4vX7UkPEkQ/zh-cn_image_0000002834385639.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/hmtpuc-cSMO7vK_srosFRA/zh-cn_image_0000002810364424.png)
     
     
      []()[]()     
@@ -89,7 +89,7 @@ let audioRendererOptions: audio.AudioRendererOptions = {
 -          
 API version 12开始该方法支持返回回调结果，系统可以根据开发者返回的值来决定此次回调中的数据是否播放。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/4I-h5OAdTGe6F_gGwg2noQ/caution_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pE-vNahDTHuQj1a16OUN6Q/caution_3.0-zh-cn.png)           
            
             
 - 能填满回调所需长度数据的情况下，返回audio.AudioDataCallbackResult.VALID，系统会取用完整长度的数据缓冲进行播放。请不要在未填满数据的情况下返回audio.AudioDataCallbackResult.VALID，否则会导致杂音、卡顿等现象。
@@ -143,7 +143,7 @@ class Options {
 -          
 API version 11该方法不支持返回回调结果，系统默认回调中的数据均为有效数据。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/bCgVYnfUR7qX0UaWj4116w/caution_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/M2wyUW48QHaD0I4qkagz9w/caution_3.0-zh-cn.png)           
            
             
 - 开发者应避免在主线程中注册回调，以免被其他业务阻塞导致响应回调不及时造成卡顿。建议使用独立的异步线程池处理回调。

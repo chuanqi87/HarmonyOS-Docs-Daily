@@ -41,7 +41,7 @@ HarmonyOS系统为开发者提供了丰富的动画能力，在实际开发过�
  
 图 1 合理使用动画
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/iE5_xpUDTkmX0XxQbMdLUw/zh-cn_image_0000002806145214.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/P7txo0BoRf2Hd8gHN9lmmg/zh-cn_image_0000002810523750.png)
  
   
 []()[]()
@@ -57,7 +57,7 @@ HarmonyOS系统为开发者提供了丰富的动画能力，在实际开发过�
  
 图 2 点击特征动效示意
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/z48YC03ySmaG6M77LuZ8Eg/zh-cn_image_0000002834384971.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/WUQ6Wd1_QGiiRZbhPYK2Xg/zh-cn_image_0000002838483685.gif)
  
 转场动效
  
@@ -67,7 +67,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
  
 图 3 转场动效示意
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/UAjPcJKNRUWTK-7qv8cxPQ/zh-cn_image_0000002805985278.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/AvDTioEOQyunB2-H2QUnzQ/zh-cn_image_0000002810363756.gif)
  
 手势动效
  
@@ -87,7 +87,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
  
 图 4 手势动效示意
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ZdNVw-GZRGCGNiqYsfyMkA/zh-cn_image_0000002834464965.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/B1l2X1diQ4GxG1tlb_P8YA/zh-cn_image_0000002838523655.gif)
  
 微动效
  
@@ -95,7 +95,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
  
 图 5 微动效示意
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/EAdDScZXShmGjjQUjX0Mug/zh-cn_image_0000002806145216.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/jno_jYglSxSZsyg9Xvu0IA/zh-cn_image_0000002810523752.gif)
  
 插画动效
  
@@ -105,7 +105,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
  
 图 6 插画动效示意
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Y5LplLDRSOGu9R8H-_nnfw/zh-cn_image_0000002834384973.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Ygdn4tW9TCemrVb-uxTKLA/zh-cn_image_0000002838483687.gif)
  
   
 []()[]()
@@ -159,7 +159,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
   
 图 7  使用显式动画实现水波纹动效
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Gg1hjgabRaSZp4euZODVig/zh-cn_image_0000002805985280.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/twFUy0U-Sa-Q5ZOWbtaoCw/zh-cn_image_0000002810363758.gif)
   
 
 - 
@@ -296,7 +296,7 @@ Button() {
   
 图 8  使用关键帧动画实现左右移动提示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Lq2DFq7rR2-jgVNaJDF7bA/zh-cn_image_0000002834464967.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/PLxvQQcgS82bvEXfKcacJw/zh-cn_image_0000002838523657.gif)
   
 
 - 
@@ -379,7 +379,7 @@ Button($r('app.string.login_in'))
   
 图 9  使用属性动画实现手势动效
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/kUZBdOdqTVCSMoIkyji2vA/zh-cn_image_0000002806145218.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/MQqpq9XfS1WiQHR0mgp04A/zh-cn_image_0000002810523754.gif)
   
 
 - 
@@ -586,7 +586,7 @@ Column() {
  
 图 10 同一界面多个按钮同时缩放示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/TMSKpKfcTVGTQGvslPL09w/zh-cn_image_0000002834384975.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/YiMZwh72TyeVtrQl4LGXMQ/zh-cn_image_0000002838483689.gif)
  
 自定义动画
  
@@ -885,7 +885,7 @@ export struct ExplicitAnimateTo {
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/XqK_hFWkSIuaI3q03AWpdw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/dF4tPMRUS6eqyOH1xW-BvQ/note_3.0-zh-cn.png) 
  
 表格中的对应关系仅供参考，开发者可以自行发掘更多的替代关系。
   
@@ -897,7 +897,7 @@ export struct ExplicitAnimateTo {
  
 图 11 同一界面多个图片同时缩放并位移示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/4HVch-mLQN-wJdp-uAMyqg/zh-cn_image_0000002805985282.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Xty-CSg1RzeSz-PL9MiYkQ/zh-cn_image_0000002810363760.gif)
  
 改变布局属性
  
@@ -1127,7 +1127,7 @@ export struct ImageAnimation {
 []()[]()
 #### [h2]参数相同时使用同一个animateTo
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/8KusMIvhSB-8w_cPq6luAw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/m9OfKNebQsCF6UyYU0tqmQ/note_3.0-zh-cn.png) 
  
 建议开发者优先使用[Code Linter代码检查](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)，重点关注[@performance/hp-arkui-combine-same-arg-animateto](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-combine-same-arg-animateto)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
   
@@ -1145,7 +1145,7 @@ export struct ImageAnimation {
  
 图 12 多个相同组件同时修改多个属性示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/OEsMBVxWS8K8ZKImEhA0nw/zh-cn_image_0000002834464969.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_rGwmQs0SL6WW8ySEVAr2g/zh-cn_image_0000002838523659.gif)
  
 代码实现
  
@@ -1372,7 +1372,7 @@ export struct MultipleProperties {
  
 图 13 多个相同组件修改多个属性示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/fHtJk06GRUmeONTb4Jq85w/zh-cn_image_0000002806145220.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/9AtPmo7ISy-nQ4P8EmIVWA/zh-cn_image_0000002810523756.gif)
  
 在多个animateTo之间更新状态变量
  
@@ -1380,7 +1380,7 @@ export struct MultipleProperties {
  
 图 14 多个animateTo之间更新状态变量更新流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/WU4GDJZ1SQabPmcSPjIGgQ/zh-cn_image_0000002834384977.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/vHXBeU9BTuSFotM1jkZ8iw/zh-cn_image_0000002838483691.png)
  
 在第一个animateTo前，重新设置了w属性，所以Row组件需要更新一次。在第一个animateTo的动画闭包中，改变了w属性，所以Row组件又需要更新一次并对比产生宽高动画。第二个animateTo前，重新设置了color属性，所以Row组件又需要更新一次。在第二个animateTo的动画闭包中，改变了color属性，所以Row组件再更新一次并产生了背景色动画。Row组件总共更新了4次属性。
  
@@ -1469,7 +1469,7 @@ export struct UpdateMultipleProperties {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/-bThMijeRF2YgSKqjZ9wpQ/zh-cn_image_0000002805985284.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/5I7zsY2BRry8JD24UJ1n1w/zh-cn_image_0000002810363762.png)
  
  在第一个animateTo之前，重新设置了w和color属性，所以Row需要更新一次。在第一个animateTo的动画闭包中，改变了w属性，所以Row组件需要更新一次并对比产生宽高动画。在第二个animateTo之前，由于没有执行额外的语句，不存在需要更新的脏状态变量和脏节点，无需更新。在第二个animateTo的动画闭包中，改变了color属性，所以Row组件再更新一次并产生了背景色动画。Row组件总共更新了3次属性。
  
@@ -1555,7 +1555,7 @@ export struct UpdateMultipleProperties {
   
 图 16  animateTo之前使用原始状态更新流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/mkhrnSCIQP-ViQC5dFchEQ/zh-cn_image_0000002834464971.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/nbs5HGgpTYaKdFhwGghp5g/zh-cn_image_0000002838523661.png)
   
 在第一个animateTo之前，不存在需要更新的脏状态变量和脏节点，无需更新。在第一个animateTo的动画闭包中，改变了w属性，所以Row组件需要更新一次并对比产生宽高动画。在第二个animateTo之前，由于也没有执行额外的语句，不存在需要更新的脏状态变量和脏节点，无需更新。在第二个animateTo的动画闭包中，改变了color属性，所以Row组件再更新一次并产生了背景色动画。Row组件总共更新了2次属性。
   
@@ -1675,7 +1675,7 @@ renderGroup是组件通用方法，它代表了渲染绘制的一个组合。其
  
 图 17 组件渲染流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/kfJitczaRdqbT_r8ImoeXg/zh-cn_image_0000002806145222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/2BwasyZKTrS90P6mrRARNw/zh-cn_image_0000002810523758.png)
  
 在进行缓存更新时，需要满足以下三个条件：
  
@@ -1697,9 +1697,9 @@ renderGroup是组件通用方法，它代表了渲染绘制的一个组合。其
  
 具体缓存管理流程图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/D-8jqjhsQ2WtzStYJg9zAA/zh-cn_image_0000002834384979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hNWRSXUfTiCtcaRYhhqXxg/zh-cn_image_0000002838483693.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/dHBa4pdWS9m2tGhw1oTNHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/dVvq75tiQD-xYULyBgLHZA/note_3.0-zh-cn.png) 
  
 为了能使renderGroup功能生效，组件存在以下约束。
   
@@ -1717,7 +1717,7 @@ renderGroup是组件通用方法，它代表了渲染绘制的一个组合。其
  
 图 18 renderGroup案例实现图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/TEcSdSzCSI2kFHoblZgwZg/zh-cn_image_0000002805985286.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/WA_ebbpoS8y9qroogUcKuA/zh-cn_image_0000002810363764.gif)
  
 代码实现
  

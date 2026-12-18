@@ -13,19 +13,19 @@
 []()[]()
 #### [h2]HAP基础任务流程图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4tRgvmacTIy__VeP1sK8KQ/zh-cn_image_0000002827190991.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ZJhHmIWdRbm9TBcgxlmkcA/zh-cn_image_0000002810327026.png)
  
  
 []()[]()
 #### [h2]HSP基础任务流程图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/cvtNtmaESVudtvawQsdK_g/zh-cn_image_0000002827031037.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/WO2QW2zER9Svw-mfHFwKuQ/zh-cn_image_0000002810327028.png)
  
  
 []()[]()
 #### [h2]HAR基础任务流程图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/01B-k_IrRImqXfCxL2PPQg/zh-cn_image_0000002798591148.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/hfYiTCe0RrGGENVU4hL0gw/zh-cn_image_0000002810167040.png)
  
  
 []()[]()
@@ -39,7 +39,7 @@ hvigorw taskTree
  
 获取任务树时会根据工程中的模块，将模块中注册的任务以下图形式输出：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/fLm6hSPEQ76COhC4gUf3UQ/zh-cn_image_0000002798591150.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/9zpiFlm6TiixbWHspR4nuQ/zh-cn_image_0000002810167042.png)
  
 执行顺序举例说明：如图所示，assembleHap依赖SignHap，SignHap依赖于PackageHap；则任务执行顺序则为PackageHap->SignHap->assembleHap。
  
@@ -206,7 +206,7 @@ Other
 
 - PreviewCompileResource   预览场景下，调用restool编译资源。
 
-- []()[]()ProcessLibs   收集hap和har依赖中的.so文件。
+- ProcessLibs   收集hap和har依赖中的.so文件。
 
  
  

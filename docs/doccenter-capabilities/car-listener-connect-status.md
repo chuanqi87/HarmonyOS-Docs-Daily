@@ -9,7 +9,7 @@
      
 生态应用可以通过监听智慧出行连接状态接口获取连接信息，适配HiCar业务（如：应用流转）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/8c4Z41KaTiuuykHD0gxN8w/zh-cn_image_0000002834465557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/v_MrboZGQySROHwgwFk8hQ/zh-cn_image_0000002810524346.png)
     
     
      []()[]()     
@@ -31,7 +31,7 @@
      []()[]()     
 #### 开发流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/E-aoiC_QSHu2Jg8XmlBrig/zh-cn_image_0000002806145808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/vfF0fDd2TMGOUTcz5IDTXA/zh-cn_image_0000002838484279.png)
     
     
      []()[]()     

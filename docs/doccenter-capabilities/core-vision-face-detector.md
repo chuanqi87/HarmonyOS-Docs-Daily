@@ -11,7 +11,7 @@
      
 效果如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/lziV5O_rTC-4JqGxsjhOtQ/zh-cn_image_0000002834466517.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/cKOmHcJoQkeHjJJ3KDnQTA/zh-cn_image_0000002810525298.png)
     
     
      []()[]()     
@@ -19,7 +19,7 @@
      
 以下方图片指示坐标系辅助表示人脸朝向。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/CvgkIO6KRFOaGIVKlJ_X2g/zh-cn_image_0000002806146766.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/crQCO3dpRE28vJdSy4FD9A/zh-cn_image_0000002838485231.png)
     
     
      []()[]()     

@@ -6,7 +6,7 @@
     
 提供统一的密码算法库加解密接口，以屏蔽底层硬件和算法库。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7tlWqikhQCGogKm3vKNzRg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/AQPB3c6QTpOW2nw7K3ygxw/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API版本9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -139,7 +139,7 @@ API版本9-11：此接口仅可在Stage模型下使用。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/HZ59tyCoQWSz2RBdSz73Cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/McuXp6yXTVOJEtgKDKcaDQ/note_3.0-zh-cn.png)       
        
 Uint8Array类型数据表示8位无符号整数的数组。
       
@@ -153,7 +153,7 @@ Uint8Array类型数据表示8位无符号整数的数组。
      
 适用于需要iv等参数的对称加解密模式（对于无iv等参数的模式如ECB模式，无需构造，在[init()](#init-1)中传入null即可）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/tppBu70ZT9CgmjzMp2NInQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/-pGfLNVFSIOm_N2pzlLt2g/note_3.0-zh-cn.png)       
        
 iv（Initialization Vector，初始化向量）是用于对称加密模式（如 CBC/CTR/OFB/CFB/GCM/CCM/ChaCha20-Poly1305）中引入随机性或唯一性的字节序列，保证相同明文在相同密钥下产生不同密文。
       
@@ -187,7 +187,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Bl_zmMUdRZKMoBvEDQkdHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/CBY35qCbS4qglTkK1Ej9QQ/note_3.0-zh-cn.png)       
        
 由于[init()](#init-1)的params参数是ParamsSpec类型（父类），而实际需要传入具体的子类对象（如[IvParamsSpec](#ivparamsspec)），因此在构造子类对象时应设置其父类ParamsSpec的algName参数，使算法库在init()时知道传入的是哪种子类对象。
       
@@ -227,7 +227,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/swrZBhxoSvKB1PT3cRfNOw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/qk85HwoPQlCgE0J-2DiQKQ/note_3.0-zh-cn.png)       
        
 传入[init()](#init-1)方法前需要指定其algName属性（来源于父类[ParamsSpec](#paramsspec)）。
       
@@ -267,7 +267,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/AiKdRLftTSqVrZvf7nemdA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/e2vNQ5ktT2qzyYM5IBDTYA/note_3.0-zh-cn.png)       
        
         
 - 传入[init()](#init-1)方法前需要指定其algName属性（来源于父类[ParamsSpec](#paramsspec)）。
@@ -311,7 +311,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/awwxj8LsTwu2wmKqE17BYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/awgjNmu-Qqiapjx858nX0g/note_3.0-zh-cn.png)       
        
 传入[init()](#init-1)方法前需要指定其algName属性（来源于父类[ParamsSpec](#paramsspec)）。
       
@@ -341,7 +341,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/2Wc0fr--QtunBjiaXhO93A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/MQkszoEIQEGHTX_BWSSP6g/note_3.0-zh-cn.png)       
        
 传入[init()](#init-1)方法前需要指定其algName属性（来源于父类[ParamsSpec](#paramsspec)）。
        
@@ -357,7 +357,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
      
 适用于[AES算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-encryption-decryption#aes)的CCM/GCM分组模式、SM4算法的GCM模式和ChaCha20算法的Poly1305模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/8QYIIES1T1aQLwXeyaeEGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Ctqbbw_FT5ODcPZRV_8eRg/note_3.0-zh-cn.png)       
        
 在使用AeadParamsSpec加密时：
        
@@ -1761,7 +1761,7 @@ SystemCapability.Security.CryptoFramework.Signature
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/IDBd2C6LSZ2WW1DXIr5NlA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/AZG5sPivSkGrxbprZlF2jw/note_3.0-zh-cn.png)       
        
 password是原始密码。如果使用string类型，需直接传入用于密钥派生的数据，而不是HexString或Base64等字符串类型，并确保该字符串为UTF-8编码，否则派生结果会有差异。
       
@@ -1791,7 +1791,7 @@ password是原始密码。如果使用string类型，需直接传入用于密钥
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/9Uv0dQFXS6mogeq4NCorpQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Lurydzu3RVqXKhDq4nbnfg/note_3.0-zh-cn.png)       
        
 key指的是用户输入的最初的密钥材料。根据模式的不同info与salt可以传空，但是不可不传。
        
@@ -1831,7 +1831,7 @@ key指的是用户输入的最初的密钥材料。根据模式的不同info与s
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/pMcDQPP9SwGsyNg1IkuY5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/RnZXqQOMQtOepwAkX0JbMw/note_3.0-zh-cn.png)       
        
 passphrase指的是原始密码，如果使用string类型，需要直接传入用于密钥派生的数据，而不是HexString、Base64等字符串类型，同时需要确保该字符串为UTF-8编码，否则派生结果会有差异。
       
@@ -1859,7 +1859,7 @@ passphrase指的是原始密码，如果使用string类型，需要直接传入�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/JG4hLghfSsOp6Jv8Ch2X2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/mf6lheT_RL2hWVi5BUDZVg/note_3.0-zh-cn.png)       
        
 key指的是用户输入的最初的密钥材料。
       
@@ -1889,7 +1889,7 @@ SM2密文参数，使用SM2密文格式转换函数进行格式转换时，需�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/I10wZa5dQFun_NHLF4dN9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Mgtk-Q6uRdGXEPHOYKYc1Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1927,7 +1927,7 @@ RSA私钥编码参数，使用获取私钥字符串时，可以添加此参数�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/BHcks1b3R7y2V7HasY7b-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/B2J7FGiTTPeM-D7OT4ibOA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1959,7 +1959,7 @@ cipherName是必选参数，指定编码用到的算法。当前仅支持AES-128
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/oo50638HS2CDcvQmbiCXxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/iGJyToYRRAKIwSlnwobjGg/note_3.0-zh-cn.png)       
        
 algName是必选参数，表示消息认证码算法。
       
@@ -1983,7 +1983,7 @@ algName是必选参数，表示消息认证码算法。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/vzLrEIs1R-OjYY6-pK4trw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/HU9nH99pTrykTTOn_nZycQ/note_3.0-zh-cn.png)       
        
 mdName是必选参数，表示HMAC摘要算法。
       
@@ -2007,7 +2007,7 @@ mdName是必选参数，表示HMAC摘要算法。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/5Eyh1YWpTZCa6JtbK2yZjw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/r6EljbdZReSKmLqzZB6WJg/note_3.0-zh-cn.png)       
        
 cipherName是必选参数，表示CMAC对称加密算法。
       
@@ -2019,7 +2019,7 @@ cipherName是必选参数，表示CMAC对称加密算法。
      
 包含（r、s）的ECC/SM2签名数据的对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/0eAl-2JSSQO4SVQcI7C2Ww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/CSZEkDXoTgmNnXgrjZIWNA/note_3.0-zh-cn.png)       
        
 r和s的长度各为256位。
       
@@ -2079,7 +2079,7 @@ getEncoded(): DataBlob
      
 同步方法，获取密钥数据的字节流。密钥可以是对称密钥、公钥或私钥。公钥格式需符合ASN.1语法、X.509规范和DER编码；私钥格式需符合ASN.1语法、PKCS #8规范和DER编码。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Wp8dXVYfSwKuB66TcTH8hA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Gxv8-hDBSfmGmxeV8LaWwQ/note_3.0-zh-cn.png)       
        
 RSA算法使用密钥参数生成私钥时，私钥对象支持getEncoded。
       
@@ -2383,7 +2383,7 @@ getEncodedDer(format: string): DataBlob
      
 支持根据指定的密钥格式（如规范、压缩状态等），获取符合ASN.1语法和DER编码的公钥数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/-oZ3gmNyTeKOpRSiSxoXOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/FbOTwW7yQFGEchqhQprg0Q/note_3.0-zh-cn.png)       
        
 本接口和[Key.getEncoded()](#getencoded)的区别是：
        
@@ -2884,7 +2884,7 @@ getEncodedDer(format: string): DataBlob
      
 支持根据指定的密钥格式（如采用哪个规范），获取满足ASN.1语法、DER编码的私钥数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/3VzFbSgIQIaUk9kRRYDpnQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/jcEj4Z8tTuSbStKVZGCQrg/note_3.0-zh-cn.png)       
        
 本接口和[Key.getEncoded()](#getencoded)的区别是：
        
@@ -3556,7 +3556,7 @@ function eccGetKeyDataTest() {
      
 可以通过非对称密钥生成器[AsyKeyGenerator](#asykeygenerator)、[AsyKeyGeneratorBySpec](#asykeygeneratorbyspec10)来生成。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/KdU2tJHwRbWZ3eUrped2LA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/CP66-EjbQmKMe9NiX_2G1g/note_3.0-zh-cn.png)       
        
 KeyPair对象中的pubKey对象和priKey对象是KeyPair对象的成员。当KeyPair对象超出作用域时，其内部的pubKey对象和priKey对象将被析构。
        
@@ -3706,7 +3706,7 @@ generateSymKey(callback: AsyncCallback<SymKey>): void
      
 目前使用OpenSSL的RAND_priv_bytes()作为底层能力生成随机密钥。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/C4DAHZ2LQrmpyKe72-KhCg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/kIjN7a1TRAO-r27LMWDBlA/note_3.0-zh-cn.png)       
        
 对于HMAC算法的对称密钥，如果在创建对称密钥生成器时指定了具体哈希算法（如"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如256位的密钥数据）。如果未指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKey()](#convertkey)方式生成对称密钥数据。
       
@@ -3838,7 +3838,7 @@ generateSymKeySync(): SymKey
      
 目前使用OpenSSL的RAND_priv_bytes()作为底层能力生成随机密钥。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/JGuo6Cr2R-e8JmLG0t67QQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Txd7ScPmRaCxCWDDLkJ5TA/note_3.0-zh-cn.png)       
        
 对于HMAC算法的对称密钥，如果已经在创建对称密钥生成器时指定了具体哈希算法（如指定"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如指定"HMAC|SHA256"会随机生成256位的密钥数据）。
        
@@ -3907,7 +3907,7 @@ convertKey(key: DataBlob, callback: AsyncCallback<SymKey>): void
      
 将指定数据转换为对称密钥。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/pie4UWXcReygxPtoQC2Tlg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/xSfrjc0DS1mTaPerLTB3ng/note_3.0-zh-cn.png)       
        
 对于HMAC算法的对称密钥，如果已经在创建对称密钥生成器时指定了具体哈希算法（如指定"HMAC|SHA256"），则需要传入与哈希长度一致的二进制密钥数据（如传入SHA256对应256位的密钥数据）。
        
@@ -4093,7 +4093,7 @@ convertKeySync(key: DataBlob): SymKey
      
 将指定数据转换为对称密钥。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/qybmanjHTNahsdvupTejiw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/f9yKrhIpQoaHUZKKAOBJhg/note_3.0-zh-cn.png)       
        
 对于HMAC算法的对称密钥，如果在创建对称密钥生成器时指定了具体哈希算法（如"HMAC|SHA256"），则需要传入与哈希长度一致的二进制密钥数据（如SHA256对应的256位密钥数据）。如果在创建对称密钥生成器时未指定具体哈希算法，如仅指定"HMAC"，则支持传入长度在1到4096字节范围内的任意二进制密钥数据。
       
@@ -4894,7 +4894,7 @@ convertPemKey(pubKey: string | null, priKey: string | null): Promise<KeyPair>
      
 解析密钥数据，生成非对称密钥对象。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/_VECLmUWQKOjip4o68B5ng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/b31UQv8HSRGCoToTpbI6Nw/note_3.0-zh-cn.png)       
        
         
 - 当调用convertPemKey方法将外来字符串数据转换为算法库非对称密钥对象时，公钥应满足ASN.1语法、X.509规范、PEM编码格式，私钥应满足ASN.1语法、PKCS #8规范、PEM编码格式。
@@ -5014,7 +5014,7 @@ convertPemKey(pubKey: string | null, priKey: string | null, password: string): P
      
 解析密钥数据，生成非对称密钥对象。支持加密的私钥，同步传入私钥口令解密私钥。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/qmGrY7_IRPWhZRfOGuW9PQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/VKyiOrUBTLi1vb6az3hUdQ/note_3.0-zh-cn.png)       
        
         
 - 当调用convertPemKey方法将外来字符串数据转换为算法库非对称密钥对象时，公钥应满足ASN.1语法、X.509规范、PEM编码格式，私钥应满足ASN.1语法、PKCS #8规范、PEM编码格式。
@@ -5128,7 +5128,7 @@ convertPemKeySync(pubKey: string | null, priKey: string | null): KeyPair
      
 同步获取指定数据，生成非对称密钥。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/oIHxT5LOSjeg_T2Bt_goHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/C7AHlwNbTlGueIgd2fZZRA/note_3.0-zh-cn.png)       
        
 convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey()](#convertpemkey12)接口说明。
       
@@ -5247,7 +5247,7 @@ convertPemKeySync(pubKey: string | null, priKey: string | null, password: string
      
 解析密钥数据，生成非对称密钥对象。支持加密的私钥，同步传入私钥口令解密私钥。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/uCCUMLavQb6UB14SnmVaJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/9Lyr_q70TtCqDnp6-cq3YA/note_3.0-zh-cn.png)       
        
 convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey()](#convertpemkey18)接口说明。
       
@@ -6428,7 +6428,7 @@ static convertPoint(curveName: string, encodedPoint: Uint8Array): Point
      
 根据椭圆曲线的曲线名，即相应的NID（Name Identifier），将指定的点数据转换为Point对象。当前支持压缩/非压缩格式的点数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/FqsxU12lRT6XtZzuMmUbOQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Jk7MgHJBTjO0s0ZCW4-Ofw/note_3.0-zh-cn.png)       
        
 根据RFC5480规范中第2.2节的描述：
        
@@ -6690,7 +6690,7 @@ ffdhe8192：400 bits。
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
-  let DHCommonParamsSpec = cryptoFramework.DHKeyUtil.genDHCommonParamsSpec(2048);
+  let dhCommonParamsSpec = cryptoFramework.DHKeyUtil.genDHCommonParamsSpec(2048);
   console.info('genDHCommonParamsSpec result: success.');
 } catch (err) {
   let e: BusinessError = err as BusinessError;
@@ -6896,7 +6896,7 @@ createCipher(transformation: string): Cipher
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/a3e2n0HfT7KleJJvHvW_MQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/CTEzFrlvRH-hYRaepAaLvQ/note_3.0-zh-cn.png)       
        
 目前对称加解密中，PKCS #5和PKCS #7的实现相同，其padding长度和分组长度保持一致。在3DES中均按8字节填充，在AES中均按16字节填充。另有NoPadding表示不填充。
        
@@ -7380,7 +7380,7 @@ update(data: DataBlob, callback: AsyncCallback<DataBlob>): void
      
 必须在对[Cipher](#cipher)实例使用[init()](#init-1)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/cz1TbDEcTX-9hAs1fvK2Yg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/SxL-vuGWTnWT00XK2FQr2A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -7480,7 +7480,7 @@ update(data: DataBlob): Promise<DataBlob>
      
 必须在对[Cipher](#cipher)实例使用[init()](#init-1)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/IJKefjoFQp-2MTvDqdkp_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/_Mu-auvxSq20BrJgQ_qb_A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -7724,7 +7724,7 @@ doFinal(data: DataBlob | null, callback: AsyncCallback<DataBlob>): void
      
 （2）在RSA、SM2非对称加解密中，doFinal加/解密本次传入的数据，使用callback异步回调函数获取加密或者解密数据。如果数据量较大，可以多次调用doFinal，拼接结果得到完整的明文/密文。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/tjfD4A0NQKG2pPot8-yZMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Ka6yRcOhS_qJKCaH34R1og/note_3.0-zh-cn.png)       
        
         
 -          
@@ -7975,7 +7975,7 @@ authTag需要填入解密时的[GcmParamsSpec](#gcmparamsspec)或[CcmParamsSpec]
      
 （2）在RSA和SM2非对称加解密中，使用doFinal方法加解密传入的数据，并使用Promise异步回调获取加密或解密结果。如果数据量较大，可以多次调用doFinal，拼接结果以获得完整的明文或密文。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/JPYGwu2JRyGjFttH50d_lA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/TgABtXAxRuyi-EK14927oQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -8775,7 +8775,7 @@ update(data: DataBlob, callback: AsyncCallback<void>): void
      
 必须在对[Sign](#sign)实例使用[init()](#init-2)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/OsxEakTsSIy9gIwD15zcsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/I2ExZJnNTsqcGGPqrsZ0gQ/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用update（即[init()](#init-2)完成后直接调用[sign()](#sign-1)）或多次调用update。
        
@@ -8853,7 +8853,7 @@ update(data: DataBlob): Promise<void>
      
 在使用本函数前，必须先使用[init()](#init-3)方法对[Sign](#sign)实例进行初始化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/kuxfY7NbTQedqY7DFaZJvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/YpH3yZ0kS02LyaHxdLrxmA/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用update（即[init()](#init-3)完成后直接调用[sign()](#sign-2)）或多次调用update。
        
@@ -8939,7 +8939,7 @@ updateSync(data: DataBlob): void
      
 必须在对[Sign](#sign)实例使用[initSync()](#initsync12-1)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/7T2P8fObRnm1yws2mOORSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/deSFQyseSZCqM0OPn-cS2A/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用updateSync（即[initSync()](#initsync12-1)完成后直接调用[signSync()](#signsync12)）或多次调用updateSync。
        
@@ -9122,6 +9122,86 @@ Parameter check failed.
           | 17630001          | Crypto operation error.        
              
      
+     
+示例：
+     
+此外，更多签名验签的完整示例可参考[签名验签开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-rsa-sign-sig-verify)。
+     
+```ts
+import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+import { buffer } from '@kit.ArkTS';
+
+function signByCallback() {
+  let inputUpdate: cryptoFramework.DataBlob =
+    { data: new Uint8Array(buffer.from('This is Sign test plan1', 'utf-8').buffer) };
+  let inputVerify: cryptoFramework.DataBlob =
+    { data: new Uint8Array(buffer.from('This is Sign test plan2', 'utf-8').buffer) };
+  let pkData =
+    new Uint8Array([48, 129, 159, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 3, 129, 141, 0, 48, 129, 137,
+      2, 129, 129, 0, 214, 179, 23, 198, 183, 139, 148, 8, 173, 74, 56, 160, 15, 248, 244, 166, 209, 250, 142, 74, 216,
+      58, 117, 215, 178, 247, 254, 39, 180, 227, 85, 201, 59, 133, 209, 221, 26, 9, 116, 31, 172, 151, 252, 185, 123,
+      20, 25, 7, 92, 129, 5, 196, 239, 214, 126, 254, 154, 188, 239, 144, 161, 171, 65, 42, 31, 214, 93, 115, 247, 69,
+      94, 143, 54, 51, 25, 49, 146, 204, 205, 165, 20, 120, 35, 184, 190, 65, 106, 12, 214, 176, 57, 125, 235, 51, 88,
+      135, 76, 73, 109, 112, 147, 138, 198, 252, 5, 20, 245, 51, 7, 32, 108, 89, 125, 204, 50, 189, 88, 254, 255, 146,
+      244, 244, 149, 79, 54, 216, 45, 89, 2, 3, 1, 0, 1]);
+  let skData =
+    new Uint8Array([48, 130, 2, 120, 2, 1, 0, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 4, 130, 2, 98, 48,
+      130, 2, 94, 2, 1, 0, 2, 129, 129, 0, 214, 179, 23, 198, 183, 139, 148, 8, 173, 74, 56, 160, 15, 248, 244, 166,
+      209, 250, 142, 74, 216, 58, 117, 215, 178, 247, 254, 39, 180, 227, 85, 201, 59, 133, 209, 221, 26, 9, 116, 31,
+      172, 151, 252, 185, 123, 20, 25, 7, 92, 129, 5, 196, 239, 214, 126, 254, 154, 188, 239, 144, 161, 171, 65, 42, 31,
+      214, 93, 115, 247, 69, 94, 143, 54, 51, 25, 49, 146, 204, 205, 165, 20, 120, 35, 184, 190, 65, 106, 12, 214, 176,
+      57, 125, 235, 51, 88, 135, 76, 73, 109, 112, 147, 138, 198, 252, 5, 20, 245, 51, 7, 32, 108, 89, 125, 204, 50,
+      189, 88, 254, 255, 146, 244, 244, 149, 79, 54, 216, 45, 89, 2, 3, 1, 0, 1, 2, 129, 129, 0, 152, 111, 145, 203, 10,
+      88, 116, 163, 112, 126, 9, 20, 68, 34, 235, 121, 98, 14, 182, 102, 151, 125, 114, 91, 210, 122, 215, 29, 212, 5,
+      176, 203, 238, 146, 5, 190, 41, 21, 91, 56, 125, 239, 111, 133, 53, 200, 192, 56, 132, 202, 42, 145, 120, 3, 224,
+      40, 223, 46, 148, 29, 41, 92, 17, 40, 12, 72, 165, 69, 192, 211, 142, 233, 81, 202, 177, 235, 156, 27, 179, 48,
+      18, 85, 154, 101, 193, 45, 218, 91, 24, 143, 196, 248, 16, 83, 177, 198, 136, 77, 111, 134, 60, 219, 95, 246, 23,
+      5, 45, 14, 83, 29, 137, 248, 159, 28, 132, 142, 205, 99, 226, 213, 84, 232, 57, 130, 156, 81, 191, 237, 2, 65, 0,
+      255, 158, 212, 13, 43, 132, 244, 135, 148, 161, 232, 219, 20, 81, 196, 102, 103, 44, 110, 71, 100, 62, 73, 200,
+      32, 138, 114, 209, 171, 150, 179, 92, 198, 5, 190, 218, 79, 227, 227, 37, 32, 57, 159, 252, 107, 211, 139, 198,
+      202, 248, 137, 143, 186, 205, 106, 81, 85, 207, 134, 148, 110, 204, 243, 27, 2, 65, 0, 215, 4, 181, 121, 57, 224,
+      170, 168, 183, 159, 152, 8, 74, 233, 80, 244, 146, 81, 48, 159, 194, 199, 36, 187, 6, 181, 182, 223, 115, 133,
+      151, 171, 78, 219, 90, 161, 248, 69, 6, 207, 173, 3, 81, 161, 2, 60, 238, 204, 177, 12, 138, 17, 220, 179, 71,
+      113, 200, 248, 159, 153, 252, 150, 180, 155, 2, 65, 0, 190, 202, 185, 211, 170, 171, 238, 40, 84, 84, 21, 13, 144,
+      57, 7, 178, 183, 71, 126, 120, 98, 229, 235, 4, 40, 229, 173, 149, 185, 209, 29, 199, 29, 54, 164, 161, 38, 8, 30,
+      62, 83, 179, 47, 42, 165, 0, 156, 207, 160, 39, 169, 229, 81, 180, 136, 170, 116, 182, 20, 233, 45, 90, 100, 9, 2,
+      65, 0, 152, 255, 47, 198, 15, 201, 238, 133, 89, 11, 133, 153, 184, 252, 37, 239, 177, 65, 118, 80, 231, 190, 222,
+      66, 250, 118, 72, 166, 221, 67, 156, 245, 119, 138, 28, 6, 142, 107, 71, 122, 116, 200, 156, 199, 237, 152, 191,
+      239, 4, 184, 64, 114, 143, 81, 62, 48, 23, 233, 217, 95, 47, 221, 104, 171, 2, 64, 30, 219, 1, 230, 241, 70, 246,
+      243, 121, 174, 67, 66, 11, 99, 202, 17, 52, 234, 78, 29, 3, 57, 51, 123, 149, 86, 64, 192, 73, 199, 108, 101, 55,
+      232, 41, 114, 153, 237, 253, 52, 205, 148, 45, 86, 186, 241, 182, 183, 42, 77, 252, 195, 29, 158, 173, 3, 182,
+      207, 254, 61, 71, 184, 167, 184]);
+  let pubKeyBlob: cryptoFramework.DataBlob = { data: pkData };
+  let priKeyBlob: cryptoFramework.DataBlob = { data: skData };
+  let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
+  let signer = cryptoFramework.createSign('RSA1024|PKCS1|SHA256');
+  rsaGenerator.convertKey(pubKeyBlob, priKeyBlob, (err, keyPair) => {
+    if (err) {
+      console.error(`convertKey failed: errCode: ${err.code}, errMsg: ${err.message}`);
+      return;
+    }
+    signer.init(keyPair.priKey, err => {
+      if (err) {
+        console.error(`init failed: errCode: ${err.code}, errMsg: ${err.message}`);
+        return;
+      }
+      signer.update(inputUpdate, err => {
+        if (err) {
+          console.error(`update failed: errCode: ${err.code}, errMsg: ${err.message}`);
+          return;
+        }
+        signer.sign(inputVerify, (err, signData) => {
+          if (err) {
+            console.error(`sign failed: errCode: ${err.code}, errMsg: ${err.message}`);
+            return;
+          }
+          console.info('sign output = ' + signData.data);
+        });
+      });
+    });
+  });
+}
+```
     
     
      []()[]()     
@@ -9262,150 +9342,6 @@ Parameter check failed.
                  
              
      
-    
-    
-     []()[]()     
-#### [h2]signSync12+
-     
-signSync(data: DataBlob | null): DataBlob
-     
-对数据进行签名，通过同步方式返回签名结果。
-     
-元服务API： 从API版本12开始，该接口支持在元服务中使用。
-     
-系统能力： SystemCapability.Security.CryptoFramework.Signature
-     
-参数：
-     
-      
-               
-          | 参数名          | 类型          | 必填          | 说明        
-                      
-          | data          | [DataBlob](#datablob) | null          | 是          | 传入的消息。        
-             
-     
-     
-返回值：
-     
-      
-               
-          | 类型          | 说明        
-                      
-          | [DataBlob](#datablob)          | 返回签名结果。        
-             
-     
-     
-错误码：
-     
-以下错误码的详细介绍请参见[cryptoFramework错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-crypto-framework)。
-     
-      
-               
-          | 错误码ID          | 错误信息        
-                      
-          | 401          |           
-[Sync] Invalid parameters. Possible causes:
-          
-1. Mandatory parameters are left unspecified;
-          
-2. Incorrect parameter types;
-          
-3. Parameter verification failed.
-                 
-        
-          | 17620001          | Memory operation failed.        
-        
-          | 17620002          | Failed to obtain the native object or convert parameters.        
-        
-          | 17630001          | Crypto operation error.        
-        
-          | 17620003          |           
-Parameter check failed.
-          
-适用版本：26.0.0+
-                 
-             
-     
-     
-示例：
-     
-此外，更多签名验签的完整示例可参考[签名验签开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-rsa-sign-sig-verify)。
-     
-```ts
-import { cryptoFramework } from '@kit.CryptoArchitectureKit';
-import { buffer } from '@kit.ArkTS';
-
-function signByCallback() {
-  let inputUpdate: cryptoFramework.DataBlob =
-    { data: new Uint8Array(buffer.from('This is Sign test plan1', 'utf-8').buffer) };
-  let inputVerify: cryptoFramework.DataBlob =
-    { data: new Uint8Array(buffer.from('This is Sign test plan2', 'utf-8').buffer) };
-  let pkData =
-    new Uint8Array([48, 129, 159, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 3, 129, 141, 0, 48, 129, 137,
-      2, 129, 129, 0, 214, 179, 23, 198, 183, 139, 148, 8, 173, 74, 56, 160, 15, 248, 244, 166, 209, 250, 142, 74, 216,
-      58, 117, 215, 178, 247, 254, 39, 180, 227, 85, 201, 59, 133, 209, 221, 26, 9, 116, 31, 172, 151, 252, 185, 123,
-      20, 25, 7, 92, 129, 5, 196, 239, 214, 126, 254, 154, 188, 239, 144, 161, 171, 65, 42, 31, 214, 93, 115, 247, 69,
-      94, 143, 54, 51, 25, 49, 146, 204, 205, 165, 20, 120, 35, 184, 190, 65, 106, 12, 214, 176, 57, 125, 235, 51, 88,
-      135, 76, 73, 109, 112, 147, 138, 198, 252, 5, 20, 245, 51, 7, 32, 108, 89, 125, 204, 50, 189, 88, 254, 255, 146,
-      244, 244, 149, 79, 54, 216, 45, 89, 2, 3, 1, 0, 1]);
-  let skData =
-    new Uint8Array([48, 130, 2, 120, 2, 1, 0, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 4, 130, 2, 98, 48,
-      130, 2, 94, 2, 1, 0, 2, 129, 129, 0, 214, 179, 23, 198, 183, 139, 148, 8, 173, 74, 56, 160, 15, 248, 244, 166,
-      209, 250, 142, 74, 216, 58, 117, 215, 178, 247, 254, 39, 180, 227, 85, 201, 59, 133, 209, 221, 26, 9, 116, 31,
-      172, 151, 252, 185, 123, 20, 25, 7, 92, 129, 5, 196, 239, 214, 126, 254, 154, 188, 239, 144, 161, 171, 65, 42, 31,
-      214, 93, 115, 247, 69, 94, 143, 54, 51, 25, 49, 146, 204, 205, 165, 20, 120, 35, 184, 190, 65, 106, 12, 214, 176,
-      57, 125, 235, 51, 88, 135, 76, 73, 109, 112, 147, 138, 198, 252, 5, 20, 245, 51, 7, 32, 108, 89, 125, 204, 50,
-      189, 88, 254, 255, 146, 244, 244, 149, 79, 54, 216, 45, 89, 2, 3, 1, 0, 1, 2, 129, 129, 0, 152, 111, 145, 203, 10,
-      88, 116, 163, 112, 126, 9, 20, 68, 34, 235, 121, 98, 14, 182, 102, 151, 125, 114, 91, 210, 122, 215, 29, 212, 5,
-      176, 203, 238, 146, 5, 190, 41, 21, 91, 56, 125, 239, 111, 133, 53, 200, 192, 56, 132, 202, 42, 145, 120, 3, 224,
-      40, 223, 46, 148, 29, 41, 92, 17, 40, 12, 72, 165, 69, 192, 211, 142, 233, 81, 202, 177, 235, 156, 27, 179, 48,
-      18, 85, 154, 101, 193, 45, 218, 91, 24, 143, 196, 248, 16, 83, 177, 198, 136, 77, 111, 134, 60, 219, 95, 246, 23,
-      5, 45, 14, 83, 29, 137, 248, 159, 28, 132, 142, 205, 99, 226, 213, 84, 232, 57, 130, 156, 81, 191, 237, 2, 65, 0,
-      255, 158, 212, 13, 43, 132, 244, 135, 148, 161, 232, 219, 20, 81, 196, 102, 103, 44, 110, 71, 100, 62, 73, 200,
-      32, 138, 114, 209, 171, 150, 179, 92, 198, 5, 190, 218, 79, 227, 227, 37, 32, 57, 159, 252, 107, 211, 139, 198,
-      202, 248, 137, 143, 186, 205, 106, 81, 85, 207, 134, 148, 110, 204, 243, 27, 2, 65, 0, 215, 4, 181, 121, 57, 224,
-      170, 168, 183, 159, 152, 8, 74, 233, 80, 244, 146, 81, 48, 159, 194, 199, 36, 187, 6, 181, 182, 223, 115, 133,
-      151, 171, 78, 219, 90, 161, 248, 69, 6, 207, 173, 3, 81, 161, 2, 60, 238, 204, 177, 12, 138, 17, 220, 179, 71,
-      113, 200, 248, 159, 153, 252, 150, 180, 155, 2, 65, 0, 190, 202, 185, 211, 170, 171, 238, 40, 84, 84, 21, 13, 144,
-      57, 7, 178, 183, 71, 126, 120, 98, 229, 235, 4, 40, 229, 173, 149, 185, 209, 29, 199, 29, 54, 164, 161, 38, 8, 30,
-      62, 83, 179, 47, 42, 165, 0, 156, 207, 160, 39, 169, 229, 81, 180, 136, 170, 116, 182, 20, 233, 45, 90, 100, 9, 2,
-      65, 0, 152, 255, 47, 198, 15, 201, 238, 133, 89, 11, 133, 153, 184, 252, 37, 239, 177, 65, 118, 80, 231, 190, 222,
-      66, 250, 118, 72, 166, 221, 67, 156, 245, 119, 138, 28, 6, 142, 107, 71, 122, 116, 200, 156, 199, 237, 152, 191,
-      239, 4, 184, 64, 114, 143, 81, 62, 48, 23, 233, 217, 95, 47, 221, 104, 171, 2, 64, 30, 219, 1, 230, 241, 70, 246,
-      243, 121, 174, 67, 66, 11, 99, 202, 17, 52, 234, 78, 29, 3, 57, 51, 123, 149, 86, 64, 192, 73, 199, 108, 101, 55,
-      232, 41, 114, 153, 237, 253, 52, 205, 148, 45, 86, 186, 241, 182, 183, 42, 77, 252, 195, 29, 158, 173, 3, 182,
-      207, 254, 61, 71, 184, 167, 184]);
-  let pubKeyBlob: cryptoFramework.DataBlob = { data: pkData };
-  let priKeyBlob: cryptoFramework.DataBlob = { data: skData };
-  let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
-  let signer = cryptoFramework.createSign('RSA1024|PKCS1|SHA256');
-  rsaGenerator.convertKey(pubKeyBlob, priKeyBlob, (err, keyPair) => {
-    if (err) {
-      console.error(`convertKey failed: errCode: ${err.code}, errMsg: ${err.message}`);
-      return;
-    }
-    signer.init(keyPair.priKey, err => {
-      if (err) {
-        console.error(`init failed: errCode: ${err.code}, errMsg: ${err.message}`);
-        return;
-      }
-      signer.update(inputUpdate, err => {
-        if (err) {
-          console.error(`update failed: errCode: ${err.code}, errMsg: ${err.message}`);
-          return;
-        }
-        signer.sign(inputVerify, (err, signData) => {
-          if (err) {
-            console.error(`sign failed: errCode: ${err.code}, errMsg: ${err.message}`);
-            return;
-          }
-          console.info('sign output = ' + signData.data);
-        });
-      });
-    });
-  });
-}
-```
      
 示例：
      
@@ -9478,6 +9414,70 @@ async function signByPromise() {
   }
 }
 ```
+    
+    
+     []()[]()     
+#### [h2]signSync12+
+     
+signSync(data: DataBlob | null): DataBlob
+     
+对数据进行签名，通过同步方式返回签名结果。
+     
+元服务API： 从API版本12开始，该接口支持在元服务中使用。
+     
+系统能力： SystemCapability.Security.CryptoFramework.Signature
+     
+参数：
+     
+      
+               
+          | 参数名          | 类型          | 必填          | 说明        
+                      
+          | data          | [DataBlob](#datablob) | null          | 是          | 传入的消息。        
+             
+     
+     
+返回值：
+     
+      
+               
+          | 类型          | 说明        
+                      
+          | [DataBlob](#datablob)          | 返回签名结果。        
+             
+     
+     
+错误码：
+     
+以下错误码的详细介绍请参见[cryptoFramework错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-crypto-framework)。
+     
+      
+               
+          | 错误码ID          | 错误信息        
+                      
+          | 401          |           
+[Sync] Invalid parameters. Possible causes:
+          
+1. Mandatory parameters are left unspecified;
+          
+2. Incorrect parameter types;
+          
+3. Parameter verification failed.
+                 
+        
+          | 17620001          | Memory operation failed.        
+        
+          | 17620002          | Failed to obtain the native object or convert parameters.        
+        
+          | 17630001          | Crypto operation error.        
+        
+          | 17620003          |           
+Parameter check failed.
+          
+适用版本：26.0.0+
+                 
+             
+     
      
 示例：
      
@@ -10187,7 +10187,7 @@ update(data: DataBlob, callback: AsyncCallback<void>): void
      
 必须在对[Verify](#verify)实例使用[init()](#init-4)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/N_Dnjo04RnWRWfEY80NyxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/OJ253PbkT-2JFlyY2GO16g/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用update（即[init()](#init-4)完成后直接调用[verify()](#verify-1)）或多次调用update。
        
@@ -10265,7 +10265,7 @@ update(data: DataBlob): Promise<void>
      
 必须在对[Verify](#verify)实例使用[init()](#init-5)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/yaxU_5liRXW5UYY4ua7tIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/9doTirBmSDSg_SwkoqkhNQ/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用update（即[init()](#init-5)完成后直接调用[verify()](#verify-2)）或多次调用update。
        
@@ -10351,7 +10351,7 @@ updateSync(data: DataBlob): void
      
 必须在对[Verify](#verify)实例使用[initSync()](#initsync12-2)初始化后，才能使用本函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/EOew1F7UQUC7hsq8K6tFAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/vRaQVhcpR6qo2JvxO5ofJQ/note_3.0-zh-cn.png)       
        
 根据数据量，可以不调用updateSync（即[initSync()](#initsync12-2)完成后直接调用[verifySync()](#verifysync12)）或多次调用updateSync。
        
@@ -10538,6 +10538,96 @@ Parameter check failed.
           | 17630001          | Crypto operation error.        
              
      
+     
+示例：
+     
+此外，更多签名验签的完整示例可参考[签名验签开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-rsa-sign-sig-verify)。
+     
+```ts
+import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+import { buffer } from '@kit.ArkTS';
+
+function verifyByCallback() {
+  let inputUpdate: cryptoFramework.DataBlob =
+    { data: new Uint8Array(buffer.from('This is Sign test plan1', 'utf-8').buffer) };
+  let inputVerify: cryptoFramework.DataBlob =
+    { data: new Uint8Array(buffer.from('This is Sign test plan2', 'utf-8').buffer) };
+  // 根据密钥数据生成的密钥和输入的验签数据，这部分代码Verify与Sign中保持一致，保证验签通过。
+  let pkData =
+    new Uint8Array([48, 129, 159, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 3, 129, 141, 0, 48, 129, 137,
+      2, 129, 129, 0, 214, 179, 23, 198, 183, 139, 148, 8, 173, 74, 56, 160, 15, 248, 244, 166, 209, 250, 142, 74, 216,
+      58, 117, 215, 178, 247, 254, 39, 180, 227, 85, 201, 59, 133, 209, 221, 26, 9, 116, 31, 172, 151, 252, 185, 123,
+      20, 25, 7, 92, 129, 5, 196, 239, 214, 126, 254, 154, 188, 239, 144, 161, 171, 65, 42, 31, 214, 93, 115, 247, 69,
+      94, 143, 54, 51, 25, 49, 146, 204, 205, 165, 20, 120, 35, 184, 190, 65, 106, 12, 214, 176, 57, 125, 235, 51, 88,
+      135, 76, 73, 109, 112, 147, 138, 198, 252, 5, 20, 245, 51, 7, 32, 108, 89, 125, 204, 50, 189, 88, 254, 255, 146,
+      244, 244, 149, 79, 54, 216, 45, 89, 2, 3, 1, 0, 1]);
+  let skData =
+    new Uint8Array([48, 130, 2, 120, 2, 1, 0, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 4, 130, 2, 98, 48,
+      130, 2, 94, 2, 1, 0, 2, 129, 129, 0, 214, 179, 23, 198, 183, 139, 148, 8, 173, 74, 56, 160, 15, 248, 244, 166,
+      209, 250, 142, 74, 216, 58, 117, 215, 178, 247, 254, 39, 180, 227, 85, 201, 59, 133, 209, 221, 26, 9, 116, 31,
+      172, 151, 252, 185, 123, 20, 25, 7, 92, 129, 5, 196, 239, 214, 126, 254, 154, 188, 239, 144, 161, 171, 65, 42, 31,
+      214, 93, 115, 247, 69, 94, 143, 54, 51, 25, 49, 146, 204, 205, 165, 20, 120, 35, 184, 190, 65, 106, 12, 214, 176,
+      57, 125, 235, 51, 88, 135, 76, 73, 109, 112, 147, 138, 198, 252, 5, 20, 245, 51, 7, 32, 108, 89, 125, 204, 50,
+      189, 88, 254, 255, 146, 244, 244, 149, 79, 54, 216, 45, 89, 2, 3, 1, 0, 1, 2, 129, 129, 0, 152, 111, 145, 203, 10,
+      88, 116, 163, 112, 126, 9, 20, 68, 34, 235, 121, 98, 14, 182, 102, 151, 125, 114, 91, 210, 122, 215, 29, 212, 5,
+      176, 203, 238, 146, 5, 190, 41, 21, 91, 56, 125, 239, 111, 133, 53, 200, 192, 56, 132, 202, 42, 145, 120, 3, 224,
+      40, 223, 46, 148, 29, 41, 92, 17, 40, 12, 72, 165, 69, 192, 211, 142, 233, 81, 202, 177, 235, 156, 27, 179, 48,
+      18, 85, 154, 101, 193, 45, 218, 91, 24, 143, 196, 248, 16, 83, 177, 198, 136, 77, 111, 134, 60, 219, 95, 246, 23,
+      5, 45, 14, 83, 29, 137, 248, 159, 28, 132, 142, 205, 99, 226, 213, 84, 232, 57, 130, 156, 81, 191, 237, 2, 65, 0,
+      255, 158, 212, 13, 43, 132, 244, 135, 148, 161, 232, 219, 20, 81, 196, 102, 103, 44, 110, 71, 100, 62, 73, 200,
+      32, 138, 114, 209, 171, 150, 179, 92, 198, 5, 190, 218, 79, 227, 227, 37, 32, 57, 159, 252, 107, 211, 139, 198,
+      202, 248, 137, 143, 186, 205, 106, 81, 85, 207, 134, 148, 110, 204, 243, 27, 2, 65, 0, 215, 4, 181, 121, 57, 224,
+      170, 168, 183, 159, 152, 8, 74, 233, 80, 244, 146, 81, 48, 159, 194, 199, 36, 187, 6, 181, 182, 223, 115, 133,
+      151, 171, 78, 219, 90, 161, 248, 69, 6, 207, 173, 3, 81, 161, 2, 60, 238, 204, 177, 12, 138, 17, 220, 179, 71,
+      113, 200, 248, 159, 153, 252, 150, 180, 155, 2, 65, 0, 190, 202, 185, 211, 170, 171, 238, 40, 84, 84, 21, 13, 144,
+      57, 7, 178, 183, 71, 126, 120, 98, 229, 235, 4, 40, 229, 173, 149, 185, 209, 29, 199, 29, 54, 164, 161, 38, 8, 30,
+      62, 83, 179, 47, 42, 165, 0, 156, 207, 160, 39, 169, 229, 81, 180, 136, 170, 116, 182, 20, 233, 45, 90, 100, 9, 2,
+      65, 0, 152, 255, 47, 198, 15, 201, 238, 133, 89, 11, 133, 153, 184, 252, 37, 239, 177, 65, 118, 80, 231, 190, 222,
+      66, 250, 118, 72, 166, 221, 67, 156, 245, 119, 138, 28, 6, 142, 107, 71, 122, 116, 200, 156, 199, 237, 152, 191,
+      239, 4, 184, 64, 114, 143, 81, 62, 48, 23, 233, 217, 95, 47, 221, 104, 171, 2, 64, 30, 219, 1, 230, 241, 70, 246,
+      243, 121, 174, 67, 66, 11, 99, 202, 17, 52, 234, 78, 29, 3, 57, 51, 123, 149, 86, 64, 192, 73, 199, 108, 101, 55,
+      232, 41, 114, 153, 237, 253, 52, 205, 148, 45, 86, 186, 241, 182, 183, 42, 77, 252, 195, 29, 158, 173, 3, 182,
+      207, 254, 61, 71, 184, 167, 184]);
+  let pubKeyBlob: cryptoFramework.DataBlob = { data: pkData };
+  let priKeyBlob: cryptoFramework.DataBlob = { data: skData };
+  // 该数据取自Sign中的signData.data。
+  let signMessageBlob: cryptoFramework.DataBlob = {
+    data: new Uint8Array([9, 68, 164, 161, 230, 155, 255, 153, 10, 12, 14, 22, 146, 115, 209, 167, 223, 133, 89, 173,
+      50, 249, 176, 104, 10, 251, 219, 104, 117, 196, 105, 65, 249, 139, 119, 41, 15, 171, 191, 11, 177, 177, 1, 119,
+      130, 142, 87, 183, 32, 220, 226, 28, 38, 73, 222, 172, 153, 26, 87, 58, 188, 42, 150, 67, 94, 214, 147, 64, 202,
+      87, 155, 125, 254, 112, 95, 176, 255, 207, 106, 43, 228, 153, 131, 240, 120, 88, 253, 179, 207, 207, 110, 223,
+      173, 15, 113, 11, 183, 122, 237, 205, 206, 123, 246, 33, 167, 169, 251, 237, 199, 26, 220, 152, 190, 117, 131, 74,
+      232, 50, 39, 172, 232, 178, 112, 73, 251, 235, 131, 209])
+  }
+  let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
+  let verifier = cryptoFramework.createVerify('RSA1024|PKCS1|SHA256');
+  rsaGenerator.convertKey(pubKeyBlob, priKeyBlob, (err, keyPair) => {
+    if (err) {
+      console.error(`convertKey failed: errCode: ${err.code}, errMsg: ${err.message}`);
+      return;
+    }
+    verifier.init(keyPair.pubKey, err => {
+      if (err) {
+        console.error(`init failed: errCode: ${err.code}, errMsg: ${err.message}`);
+        return;
+      }
+      verifier.update(inputUpdate, err => {
+        if (err) {
+          console.error(`update failed: errCode: ${err.code}, errMsg: ${err.message}`);
+          return;
+        }
+        verifier.verify(inputVerify, signMessageBlob, (err, res) => {
+          if (err) {
+            console.error(`verify failed: errCode: ${err.code}, errMsg: ${err.message}`);
+            return;
+          }
+          console.info('verify result = ' + res);
+        });
+      });
+    });
+  });
+}
+```
     
     
      []()[]()     
@@ -10682,162 +10772,6 @@ Parameter check failed.
                  
              
      
-    
-    
-     []()[]()     
-#### [h2]verifySync12+
-     
-verifySync(data: DataBlob | null, signatureData: DataBlob): boolean
-     
-对数据进行验签，通过同步方式返回验签结果。
-     
-元服务API： 从API版本12开始，该接口支持在元服务中使用。
-     
-系统能力： SystemCapability.Security.CryptoFramework.Signature
-     
-参数：
-     
-      
-               
-          | 参数名          | 类型          | 必填          | 说明        
-                      
-          | data          | [DataBlob](#datablob) | null          | 是          | 传入的消息。        
-        
-          | signatureData          | [DataBlob](#datablob)          | 是          | 签名数据。        
-             
-     
-     
-返回值：
-     
-      
-               
-          | 类型          | 说明        
-                      
-          | boolean          | 同步返回值，表示验签是否通过。true为通过，false为不通过。        
-             
-     
-     
-错误码：
-     
-以下错误码的详细介绍请参见[cryptoFramework错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-crypto-framework)。
-     
-      
-               
-          | 错误码ID          | 错误信息        
-                      
-          | 401          |           
-[Sync] Invalid parameters. Possible causes:
-          
-1. Mandatory parameters are left unspecified;
-          
-2. Incorrect parameter types;
-          
-3. Parameter verification failed.
-                 
-        
-          | 17620001          | Memory operation failed.        
-        
-          | 17620002          | Failed to obtain the native object or convert parameters.        
-        
-          | 17630001          | Crypto operation error.        
-        
-          | 17620003          |           
-Parameter check failed.
-          
-适用版本：26.0.0+
-                 
-             
-     
-     
-示例：
-     
-此外，更多签名验签的完整示例可参考[签名验签开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-rsa-sign-sig-verify)。
-     
-```ts
-import { cryptoFramework } from '@kit.CryptoArchitectureKit';
-import { buffer } from '@kit.ArkTS';
-
-function verifyByCallback() {
-  let inputUpdate: cryptoFramework.DataBlob =
-    { data: new Uint8Array(buffer.from('This is Sign test plan1', 'utf-8').buffer) };
-  let inputVerify: cryptoFramework.DataBlob =
-    { data: new Uint8Array(buffer.from('This is Sign test plan2', 'utf-8').buffer) };
-  // 根据密钥数据生成的密钥和输入的验签数据，这部分代码Verify与Sign中保持一致，保证验签通过。
-  let pkData =
-    new Uint8Array([48, 129, 159, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 3, 129, 141, 0, 48, 129, 137,
-      2, 129, 129, 0, 214, 179, 23, 198, 183, 139, 148, 8, 173, 74, 56, 160, 15, 248, 244, 166, 209, 250, 142, 74, 216,
-      58, 117, 215, 178, 247, 254, 39, 180, 227, 85, 201, 59, 133, 209, 221, 26, 9, 116, 31, 172, 151, 252, 185, 123,
-      20, 25, 7, 92, 129, 5, 196, 239, 214, 126, 254, 154, 188, 239, 144, 161, 171, 65, 42, 31, 214, 93, 115, 247, 69,
-      94, 143, 54, 51, 25, 49, 146, 204, 205, 165, 20, 120, 35, 184, 190, 65, 106, 12, 214, 176, 57, 125, 235, 51, 88,
-      135, 76, 73, 109, 112, 147, 138, 198, 252, 5, 20, 245, 51, 7, 32, 108, 89, 125, 204, 50, 189, 88, 254, 255, 146,
-      244, 244, 149, 79, 54, 216, 45, 89, 2, 3, 1, 0, 1]);
-  let skData =
-    new Uint8Array([48, 130, 2, 120, 2, 1, 0, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 4, 130, 2, 98, 48,
-      130, 2, 94, 2, 1, 0, 2, 129, 129, 0, 214, 179, 23, 198, 183, 139, 148, 8, 173, 74, 56, 160, 15, 248, 244, 166,
-      209, 250, 142, 74, 216, 58, 117, 215, 178, 247, 254, 39, 180, 227, 85, 201, 59, 133, 209, 221, 26, 9, 116, 31,
-      172, 151, 252, 185, 123, 20, 25, 7, 92, 129, 5, 196, 239, 214, 126, 254, 154, 188, 239, 144, 161, 171, 65, 42, 31,
-      214, 93, 115, 247, 69, 94, 143, 54, 51, 25, 49, 146, 204, 205, 165, 20, 120, 35, 184, 190, 65, 106, 12, 214, 176,
-      57, 125, 235, 51, 88, 135, 76, 73, 109, 112, 147, 138, 198, 252, 5, 20, 245, 51, 7, 32, 108, 89, 125, 204, 50,
-      189, 88, 254, 255, 146, 244, 244, 149, 79, 54, 216, 45, 89, 2, 3, 1, 0, 1, 2, 129, 129, 0, 152, 111, 145, 203, 10,
-      88, 116, 163, 112, 126, 9, 20, 68, 34, 235, 121, 98, 14, 182, 102, 151, 125, 114, 91, 210, 122, 215, 29, 212, 5,
-      176, 203, 238, 146, 5, 190, 41, 21, 91, 56, 125, 239, 111, 133, 53, 200, 192, 56, 132, 202, 42, 145, 120, 3, 224,
-      40, 223, 46, 148, 29, 41, 92, 17, 40, 12, 72, 165, 69, 192, 211, 142, 233, 81, 202, 177, 235, 156, 27, 179, 48,
-      18, 85, 154, 101, 193, 45, 218, 91, 24, 143, 196, 248, 16, 83, 177, 198, 136, 77, 111, 134, 60, 219, 95, 246, 23,
-      5, 45, 14, 83, 29, 137, 248, 159, 28, 132, 142, 205, 99, 226, 213, 84, 232, 57, 130, 156, 81, 191, 237, 2, 65, 0,
-      255, 158, 212, 13, 43, 132, 244, 135, 148, 161, 232, 219, 20, 81, 196, 102, 103, 44, 110, 71, 100, 62, 73, 200,
-      32, 138, 114, 209, 171, 150, 179, 92, 198, 5, 190, 218, 79, 227, 227, 37, 32, 57, 159, 252, 107, 211, 139, 198,
-      202, 248, 137, 143, 186, 205, 106, 81, 85, 207, 134, 148, 110, 204, 243, 27, 2, 65, 0, 215, 4, 181, 121, 57, 224,
-      170, 168, 183, 159, 152, 8, 74, 233, 80, 244, 146, 81, 48, 159, 194, 199, 36, 187, 6, 181, 182, 223, 115, 133,
-      151, 171, 78, 219, 90, 161, 248, 69, 6, 207, 173, 3, 81, 161, 2, 60, 238, 204, 177, 12, 138, 17, 220, 179, 71,
-      113, 200, 248, 159, 153, 252, 150, 180, 155, 2, 65, 0, 190, 202, 185, 211, 170, 171, 238, 40, 84, 84, 21, 13, 144,
-      57, 7, 178, 183, 71, 126, 120, 98, 229, 235, 4, 40, 229, 173, 149, 185, 209, 29, 199, 29, 54, 164, 161, 38, 8, 30,
-      62, 83, 179, 47, 42, 165, 0, 156, 207, 160, 39, 169, 229, 81, 180, 136, 170, 116, 182, 20, 233, 45, 90, 100, 9, 2,
-      65, 0, 152, 255, 47, 198, 15, 201, 238, 133, 89, 11, 133, 153, 184, 252, 37, 239, 177, 65, 118, 80, 231, 190, 222,
-      66, 250, 118, 72, 166, 221, 67, 156, 245, 119, 138, 28, 6, 142, 107, 71, 122, 116, 200, 156, 199, 237, 152, 191,
-      239, 4, 184, 64, 114, 143, 81, 62, 48, 23, 233, 217, 95, 47, 221, 104, 171, 2, 64, 30, 219, 1, 230, 241, 70, 246,
-      243, 121, 174, 67, 66, 11, 99, 202, 17, 52, 234, 78, 29, 3, 57, 51, 123, 149, 86, 64, 192, 73, 199, 108, 101, 55,
-      232, 41, 114, 153, 237, 253, 52, 205, 148, 45, 86, 186, 241, 182, 183, 42, 77, 252, 195, 29, 158, 173, 3, 182,
-      207, 254, 61, 71, 184, 167, 184]);
-  let pubKeyBlob: cryptoFramework.DataBlob = { data: pkData };
-  let priKeyBlob: cryptoFramework.DataBlob = { data: skData };
-  // 该数据取自Sign中的signData.data。
-  let signMessageBlob: cryptoFramework.DataBlob = {
-    data: new Uint8Array([9, 68, 164, 161, 230, 155, 255, 153, 10, 12, 14, 22, 146, 115, 209, 167, 223, 133, 89, 173,
-      50, 249, 176, 104, 10, 251, 219, 104, 117, 196, 105, 65, 249, 139, 119, 41, 15, 171, 191, 11, 177, 177, 1, 119,
-      130, 142, 87, 183, 32, 220, 226, 28, 38, 73, 222, 172, 153, 26, 87, 58, 188, 42, 150, 67, 94, 214, 147, 64, 202,
-      87, 155, 125, 254, 112, 95, 176, 255, 207, 106, 43, 228, 153, 131, 240, 120, 88, 253, 179, 207, 207, 110, 223,
-      173, 15, 113, 11, 183, 122, 237, 205, 206, 123, 246, 33, 167, 169, 251, 237, 199, 26, 220, 152, 190, 117, 131, 74,
-      232, 50, 39, 172, 232, 178, 112, 73, 251, 235, 131, 209])
-  }
-  let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
-  let verifier = cryptoFramework.createVerify('RSA1024|PKCS1|SHA256');
-  rsaGenerator.convertKey(pubKeyBlob, priKeyBlob, (err, keyPair) => {
-    if (err) {
-      console.error(`convertKey failed: errCode: ${err.code}, errMsg: ${err.message}`);
-      return;
-    }
-    verifier.init(keyPair.pubKey, err => {
-      if (err) {
-        console.error(`init failed: errCode: ${err.code}, errMsg: ${err.message}`);
-        return;
-      }
-      verifier.update(inputUpdate, err => {
-        if (err) {
-          console.error(`update failed: errCode: ${err.code}, errMsg: ${err.message}`);
-          return;
-        }
-        verifier.verify(inputVerify, signMessageBlob, (err, res) => {
-          if (err) {
-            console.error(`verify failed: errCode: ${err.code}, errMsg: ${err.message}`);
-            return;
-          }
-          console.info('verify result = ' + res);
-        });
-      });
-    });
-  });
-}
-```
      
 示例：
      
@@ -10920,6 +10854,72 @@ async function verifyByPromise() {
   }
 }
 ```
+    
+    
+     []()[]()     
+#### [h2]verifySync12+
+     
+verifySync(data: DataBlob | null, signatureData: DataBlob): boolean
+     
+对数据进行验签，通过同步方式返回验签结果。
+     
+元服务API： 从API版本12开始，该接口支持在元服务中使用。
+     
+系统能力： SystemCapability.Security.CryptoFramework.Signature
+     
+参数：
+     
+      
+               
+          | 参数名          | 类型          | 必填          | 说明        
+                      
+          | data          | [DataBlob](#datablob) | null          | 是          | 传入的消息。        
+        
+          | signatureData          | [DataBlob](#datablob)          | 是          | 签名数据。        
+             
+     
+     
+返回值：
+     
+      
+               
+          | 类型          | 说明        
+                      
+          | boolean          | 同步返回值，表示验签是否通过。true为通过，false为不通过。        
+             
+     
+     
+错误码：
+     
+以下错误码的详细介绍请参见[cryptoFramework错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-crypto-framework)。
+     
+      
+               
+          | 错误码ID          | 错误信息        
+                      
+          | 401          |           
+[Sync] Invalid parameters. Possible causes:
+          
+1. Mandatory parameters are left unspecified;
+          
+2. Incorrect parameter types;
+          
+3. Parameter verification failed.
+                 
+        
+          | 17620001          | Memory operation failed.        
+        
+          | 17620002          | Failed to obtain the native object or convert parameters.        
+        
+          | 17630001          | Crypto operation error.        
+        
+          | 17620003          |           
+Parameter check failed.
+          
+适用版本：26.0.0+
+                 
+             
+     
      
 示例：
      
@@ -11011,7 +11011,7 @@ recover(signatureData: DataBlob): Promise<DataBlob | null>
      
 对数据进行签名恢复原始数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/cpXMKuI7RIexofoapw_2Uw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/19mKLekOTMGK5KsrwZ62Og/note_3.0-zh-cn.png)       
        
         
 - 目前仅RSA支持。
@@ -11161,7 +11161,7 @@ recoverSync(signatureData: DataBlob): DataBlob | null
      
 对数据进行签名恢复原始数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/3bttezJ2QTyLvlUta6U7aQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/reEz7vvHTOCoMCal3CSfaw/note_3.0-zh-cn.png)       
        
         
 - 目前仅RSA支持。
@@ -12028,7 +12028,7 @@ update(input: DataBlob, callback: AsyncCallback<void>): void
      
 传入消息进行Md更新摘要状态。使用callback异步回调。update和digest为两段式接口，需要成组使用。其中digest必选，update可选。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/grD2nUJUQimUIpcEfPUUxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/WZo0GenJSYCKGGYp4qUvYA/note_3.0-zh-cn.png)       
        
 Md算法多次调用update更新的代码示例详见开发指导[分段摘要算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-message-digest#分段摘要算法)。
       
@@ -12096,7 +12096,7 @@ update(input: DataBlob): Promise<void>
      
 传入消息进行Md更新摘要状态。使用Promise异步回调。update和digest为两段式接口，需要成组使用。其中digest必选，update可选。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/6DHjCoLfRNKo0ysPLIoN1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/B4i-EKWkQI2JXUbiF5wgVw/note_3.0-zh-cn.png)       
        
 Md算法多次调用update更新的代码示例详见开发指导[分段摘要算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-message-digest#分段摘要算法)。
       
@@ -12168,7 +12168,7 @@ updateSync(input: DataBlob): void
      
 传入消息进行Md更新摘要状态，通过同步方式更新。updateSync和digestSync为两段式接口，需要成组使用。其中digestSync必选，updateSync可选。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/jrkxcH4_SUO4WJ63Rz02Sg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/wN23TTa9TYG9PKMVRkut1A/note_3.0-zh-cn.png)       
        
 Md算法多次调用updateSync更新的代码示例详见开发指导[分段摘要算法](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-message-digest#分段摘要算法)。
       
@@ -12847,7 +12847,7 @@ init(key: SymKey, callback: AsyncCallback<void>): void
      
 使用对称密钥初始化Mac计算。使用callback异步回调。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/X6BEeuNRQHOOAfTfcahrrw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Ceig0QyLTm6OQvtEOB4F2Q/note_3.0-zh-cn.png)       
        
 建议通过[HMAC密钥生成规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#hmac)创建对称密钥生成器，调用[generateSymKey()](#generatesymkey)随机生成对称密钥或调用[convertKey()](#convertkey)传入与密钥规格长度一致的二进制密钥数据生成密钥。
        
@@ -13017,7 +13017,7 @@ update(input: DataBlob, callback: AsyncCallback<void>): void
      
 传入消息进行Mac更新消息认证码状态。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/ERPX9v6zQo6QBD32e8os4g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ZwCTEuwuTb6xGq9pcHJzrQ/note_3.0-zh-cn.png)       
        
 HMAC算法多次调用update更新的代码示例详见[消息认证码计算](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-compute-hmac#分段hmac)。
       
@@ -13077,7 +13077,7 @@ update(input: DataBlob): Promise<void>
      
 传入消息进行Mac更新消息认证码状态。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nAtaRrfJRyWSUW8Dyum8qQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/MmhmePCdRtytDJIKtFT6ew/note_3.0-zh-cn.png)       
        
 HMAC算法多次调用update更新的代码示例详见[消息认证码计算](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-compute-hmac#分段hmac)。
       
@@ -13145,7 +13145,7 @@ updateSync(input: DataBlob): void
      
 传入消息进行Mac更新消息认证码状态，通过同步方式获取结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/m_CLoNmVTXajy5qfd3D0bg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/144PRgnATaafpwqEvX5TjA/note_3.0-zh-cn.png)       
        
 HMAC算法多次调用updateSync更新的代码示例详见[消息认证码计算](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-compute-hmac#分段hmac)。
       
@@ -14940,7 +14940,7 @@ encapsulateSync(pubKey: PubKey, ikme: Uint8Array | null): KemEncapResult
      
 以同步方式基于传入的公钥进行密钥封装。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/CekBHeyNRMG_xvV0YqxSew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/lbcrwA4RRIC4PJuFQTqHEg/note_3.0-zh-cn.png)       
        
 建议优先使用异步接口[encapsulate()](#encapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
       
@@ -15102,7 +15102,7 @@ decapsulateSync(priKey: PriKey, wrappedKey: Uint8Array): Uint8Array
      
 以同步方式基于传入的私钥和封装的密钥进行密钥解封装。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/hTKo33NdRsGbHluhQKQn2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/A_fex9qQSpev2xVzdNPnZQ/note_3.0-zh-cn.png)       
        
 建议优先使用异步接口[decapsulate()](#decapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
       

@@ -6,7 +6,7 @@
     
 从API 24版本开始，HarmonyOS提供了基于调用点缓存的快速属性访问接口。通过为每个调用点创建napi_callsite_info句柄，在重复访问相同键名属性时，可以缓存对象的结构信息，从而加速属性访问，显著提升属性访问性能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/wp08-YTnRCeeSGHnk6N92w/caution_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/3Fs6i0ZcQiWCYKRynzmvZg/caution_3.0-zh-cn.png)      
       
        
 - 每个不同的调用点应创建独立的napi_callsite_info句柄，同一句柄可在多次调用中复用。
@@ -62,7 +62,7 @@ napi_delete_callsite_info(env, set_info);
        
 
       
-- 缓存未命中：如果缓存有效但没有命中，由于额外的检查和回退开销，性能相比普通属性访问接口降低10-100%。
+- 缓存未命中：如果缓存有效但没有命中，由于额外的检查和回退开销，性能相比普通属性访问接口降低10%~100%。
      
      
 适用场景：

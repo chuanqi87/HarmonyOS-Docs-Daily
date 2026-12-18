@@ -185,7 +185,7 @@
  
 图1 不同场景下画中画控制层的不同呈现
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/j9vGhRDqT--UKpwhV4D26A/zh-cn_image_0000002806145410.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/_F0X16mDT9mx43kKcmNQiA/zh-cn_image_0000002838483881.png)
  
   
 []()[]()
@@ -199,7 +199,7 @@
   
 图2 视频播放场景配置控制层可选控件
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/mITft-drQ46pkVwUMMEOLg/zh-cn_image_0000002834385167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/jZXvfXuZTJG8RT5lqLrP9A/zh-cn_image_0000002810363954.png)
   
 
 - 
@@ -207,11 +207,11 @@
   
 图3 视频通话场景配置控制层可选控件
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/hs4GynXmR5aeDkr-Z0Esaw/zh-cn_image_0000002805985476.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/QvtQjTV5RUKEtmCGcsUhPw/zh-cn_image_0000002838523851.png)
   
 若不配置，视频通话模板默认不存在任何按钮，点击画中画窗口即可启动还原（见下图左，未配置任何控件的操作示意图）。下图右为配置控件的操作示意图。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/fUc0wPvbQDStC5KEC6YNtg/zh-cn_image_0000002834465161.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/X-MkPkMMQeyQw974O_0PfQ/zh-cn_image_0000002806145412.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/VDq-el2qSsmDyk_R9ZpG6g/zh-cn_image_0000002810523950.gif) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/5xKHFKZhTjyO-eDG_pUN-w/zh-cn_image_0000002838483883.gif)
   
 
 - 
@@ -219,7 +219,7 @@
   
 图4 视频会议场景配置控制层可选控件
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/bP_WAVVZSHSrFP7CV3Z6Ig/zh-cn_image_0000002834385169.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Z__9kXpUR5yWTmIb6f_MSg/zh-cn_image_0000002810363956.png)
   
 
 - 
@@ -227,7 +227,7 @@
   
 图5 直播场景配置控制层可选控件
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/VRUsW4rGRlCdl4wI9AltQw/zh-cn_image_0000002805985478.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/vCta4u59SNWtAHGKkE7hDg/zh-cn_image_0000002838523853.png)
   
 
  
@@ -237,7 +237,7 @@
 
 在使用[create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pipwindow#pipwindowcreate)接口创建画中画时，可通过在[PiPConfiguration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pipwindow#pipconfiguration)中传入customUIController来显示自定义UI。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cJ3-laYYR2iUy5dIvUwWig/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ix2pzpS7QtOuQkLQ521UDA/note_3.0-zh-cn.png) 
  
 自定义显示的UI无法响应交互事件。
   
@@ -245,7 +245,7 @@
  
 图6 在画中画内容上方显示自定义UI
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/PfzDgF3wTHC5Cjh3pXc6hg/zh-cn_image_0000002834465163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/-JMKE9SqQFG0MMqVKK3kgg/zh-cn_image_0000002810523952.png)
  
   
 []()[]()
@@ -257,8 +257,8 @@
  
 图7 更新控件功能状态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/DQ4OWKvDQI2I4_DhH_2vHw/zh-cn_image_0000002806145414.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/i4iV7Q6cTkKsK4itqQp0Uw/zh-cn_image_0000002838483885.gif)
  
 图8 设置控件使能状态
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ajy6tJJeRCWQ_C_tiq2Ypg/zh-cn_image_0000002834385171.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/R4E_OqTLTo-JBF_iyLRkbg/zh-cn_image_0000002810363958.gif)

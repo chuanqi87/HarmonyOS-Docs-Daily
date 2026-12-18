@@ -23,7 +23,7 @@ RenderNode提供了节点创建和删除的能力。可以通过RenderNode的构
      
 RenderNode提供了节点的增、删、查、改的能力，能够修改节点的子树结构；可以对所有RenderNode的节点的父子节点做出查询操作，并返回查询结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/L4pVELcyTDOBYblb-oW66Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/aIZSXZpaQDOgDaKxipyW3Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -121,7 +121,7 @@ export struct OperationNodeTree {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/nJOZZerXRxe3m8NRE7W0Ng/zh-cn_image_0000002806145228.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/HPV4gP3fQES3lQWovva3LA/zh-cn_image_0000002810523764.png)
     
     
      []()[]()     
@@ -129,7 +129,7 @@ export struct OperationNodeTree {
      
 RenderNode中可以设置渲染相关的属性，包括：[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#backgroundcolor)，[clipToFrame](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#cliptoframe)，[opacity](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#opacity)，[size](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#size)，[position](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#position)，[frame](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#frame)，[pivot](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#pivot)，[scale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#scale)，[translation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#translation)，[rotation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#rotation)，[transform](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#transform)，[shadowColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#shadowcolor)，[shadowOffset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#shadowoffset)，[shadowAlpha](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#shadowalpha)，[shadowElevation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#shadowelevation)，[shadowRadius](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#shadowradius)，[borderStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#borderstyle12)，[borderWidth](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#borderwidth12)，[borderColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#bordercolor12)，[borderRadius](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#borderradius12)，[shapeMask](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#shapemask12)，[shapeClip](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#shapeclip12)，[markNodeGroup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#marknodegroup12)等。具体属性支持范围参考[RenderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode)接口说明。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/lNC-GyUySDiV2hROTYH7EQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/1KhswuATSf-Ks4PMHitWvA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -352,7 +352,7 @@ export struct RenderingProperties {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/AAkNd83BQrWIMoKEDENR1A/zh-cn_image_0000002834384985.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/I0qZYXwaTYGJOMq1GCc8TQ/zh-cn_image_0000002838483699.gif)
     
     
      []()[]()     
@@ -360,7 +360,7 @@ export struct RenderingProperties {
      
 通过重写RenderNode中的[draw](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#draw)方法，可以自定义RenderNode的绘制内容，通过[invalidate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode#invalidate)接口可以主动触发节点的重新绘制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/qsNQCywXRF64oJhgABR8EQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/xR2F6C_wTzqpo6u5LgmCzw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -466,7 +466,7 @@ export struct CustomDraw {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/d6JPXFWUQGybzbQeJJ4o4w/zh-cn_image_0000002805985292.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ftYk1X-TQqWy2WJ1W3KAog/zh-cn_image_0000002810363772.gif)
     
     
      []()[]()     
@@ -476,7 +476,7 @@ export struct CustomDraw {
      
 通过[concatMatrix](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#concatmatrix12)可以调整自定义绘制Canvas的变换矩阵。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/D5akvFqWSvWHH3IgTaIgdA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/mZVEJ8bXRq6wkcIraeAWJg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -632,7 +632,7 @@ export struct CustomDrawCanvas {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/asjEKJjOR7Ci-5qQEkBP4g/zh-cn_image_0000002834464979.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/q381cmDqQjCl73Aq9UWvlg/zh-cn_image_0000002838523669.png)
      
 Node-API调用示例：
      
@@ -806,7 +806,7 @@ export struct CustomDrawCanvasNative {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/J1_ryUeJRMiV7OUOqyrZNw/zh-cn_image_0000002806145230.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/WxeUQP63SQWysEDDg26A-w/zh-cn_image_0000002810523766.png)
     
     
      []()[]()     
@@ -863,7 +863,7 @@ export struct SetLabel {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/GMiDXOZfS26Gm30QmGGRdw/zh-cn_image_0000002834384987.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/b1oLjo5PT2eThcJ0LWcwSA/zh-cn_image_0000002838483701.png)
     
     
      []()[]()     
@@ -943,4 +943,4 @@ export struct CheckRenderNodeDisposed {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/NCF9syRCTkOYRx2BcuiYkA/zh-cn_image_0000002805985294.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/T2MpyAa7SCey4trXmPy8bg/zh-cn_image_0000002810363774.gif)

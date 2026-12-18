@@ -6,7 +6,7 @@
     
 提供下拉选择菜单，让用户在多个选项间选择。Select组件支持设置选项图标、自定义样式、分割线等，适用于需要在有限空间内展示多个选项供用户选择的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/6JNuGbtBRVSS3m-T_QPtdg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/8L62OKxVTHi32renGARKog/note_3.0-zh-cn.png)      
       
 该组件从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -279,7 +279,7 @@ menuItemContentModifier(modifier: ContentModifier<MenuItemConfiguration>)
      
 定制Select下拉菜单项内容区的方法。在应用了menuItemContentModifier后，下拉菜单的内容将完全由开发者自定义，此时为Select组件设置的分割线、选项颜色及下拉菜单的字体颜色等属性将不再生效。适用于下拉菜单项需要展示图文混排、多行文本、复杂图标或内置控件等复杂布局的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/1Ua4Z9o2RYOEP-HzEfw-vw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/tfSv2PBRQ02Qe9K9qGd59w/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -313,7 +313,7 @@ menuItemContentModifier(modifier: Optional<ContentModifier<MenuItemConfiguration
      
 定制Select下拉菜单项内容区的方法。与[menuItemContentModifier](#menuitemcontentmodifier12)12+相比，modifier参数新增了对undefined类型的支持。在应用了menuItemContentModifier后，下拉菜单的内容将完全由开发者自定义，此时为Select组件设置的分割线、选项颜色及下拉菜单的字体颜色等属性将不再生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/cXZ7IjC-Rny2Kxhkc_WPZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/WdbnGlykTYKF52hC6kCulg/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1217,7 +1217,7 @@ menuBackgroundColor(value: ResourceColor)
      
 设置下拉菜单的背景色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/J8E4TJxBRlmXIlG2JC1T6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/F6c8u8wCRluwFY1CGTIAPg/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1279,7 +1279,7 @@ menuBackgroundBlurStyle(value: BlurStyle)
      
 设置下拉菜单的背景模糊材质。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/85YtCazzRVSjlFiC7v_-oQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/8LfR7fzOTf-Qa-wcdvmDSw/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1425,7 +1425,7 @@ textModifier(modifier: Optional<TextModifier>)
      
 定制Select按钮文本样式的方法，在应用了textModifier之后，Select按钮的文本样式将完全由开发者自定义。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/pkGpONQtShWqnqYkmmhCBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/wz2rGYQSRqaNTNjc9nK5JA/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1459,7 +1459,7 @@ arrowModifier(modifier: Optional<SymbolGlyphModifier>)
      
 定制Select按钮下拉箭头图标样式的方法，在应用arrowModifier之后，Select按钮下拉箭头的图标样式将完全由开发者自定义。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/M239hVuLTDSNWl0H3eZ7sg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/iO5ADynzQpyUHkg-ygbOrw/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1495,7 +1495,7 @@ optionTextModifier(modifier: Optional<TextModifier>)
      
 如果[optionFont](#optionfont)与optionTextModifier的font属性同时设置，则优先使用[optionFont](#optionfont)设置下拉菜单未选中项的文本样式；[optionFont](#optionfont)中缺省的属性将设置为对应的默认值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/xFnbfLtwSBi17EMf9BzRYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/4dJ_nqzARreqOJCc092obg/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1531,7 +1531,7 @@ selectedOptionTextModifier(modifier: Optional<[TextModifier](https://developer.h
      
 如果[selectedOptionFont](#selectedoptionfont)与selectedOptionTextModifier的font属性同时设置，则优先使用[selectedOptionFont](#selectedoptionfont)设置下拉菜单选中项的文本样式；若未设置[selectedOptionFont](#selectedoptionfont)，则优先使用[optionFont](#optionfont)设置下拉菜单选中项的文本样式。其中[selectedOptionFont](#selectedoptionfont)或者[optionFont](#optionfont)缺省的属性将设置为对应的默认值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/0pQQ27UxSkiFI3RgCkR-Iw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-Hz91xX4SGm9yBXEeqn0fA/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -2010,7 +2010,7 @@ struct SelectExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/p2ujTnEbQMyGegd3XBhCdw/zh-cn_image_0000002805987364.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/C0O7HcS8TDqU_6dLj1wu2w/zh-cn_image_0000002838525725.png)
     
     
      []()[]()     
@@ -2073,7 +2073,7 @@ struct SelectExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/DrHvgVXTQXWmYVh-W7CkbQ/zh-cn_image_0000002834467051.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/6Ec5zZ4MQTGYpTwpDPOPIw/zh-cn_image_0000002810525822.png)
     
     
      []()[]()     
@@ -2165,7 +2165,7 @@ struct SelectExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/B6oIHWG1TlGxveet_FMx0A/zh-cn_image_0000002806147298.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ZPpZy6JxRjWw31zkXgvU0w/zh-cn_image_0000002838485755.png)
     
     
      []()[]()     
@@ -2224,7 +2224,7 @@ struct SelectExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/5Knv3LN4RK69ormPefPQkA/zh-cn_image_0000002834387055.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/z_1fsdSoQYuNwQw4rEMfNg/zh-cn_image_0000002810365828.png)
     
     
      []()[]()     
@@ -2273,7 +2273,7 @@ struct SelectExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/wZqEnec-TKKitI64AIUgsQ/zh-cn_image_0000002805987366.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/UUq_IQMXROSEFQ7GsmK6Mg/zh-cn_image_0000002838525727.png)
     
     
      []()[]()     
@@ -2350,7 +2350,7 @@ struct SelectExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/uikHlso7SJiRfurld_8ghQ/zh-cn_image_0000002834467053.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/bXmtY90WRfCAP9prMzMMyQ/zh-cn_image_0000002810525824.png)
     
     
      []()[]()     
@@ -2429,7 +2429,7 @@ struct SelectExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/pCq4j9IGQnalz8Ap0qr-fA/zh-cn_image_0000002806147300.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/IavmvRYnR4O2SUmRBzGZEg/zh-cn_image_0000002838485757.png)
     
     
      []()[]()     
@@ -2465,7 +2465,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/RYAypWNeQzapB_LLWc6crw/zh-cn_image_0000002834387057.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/o80uC5SWTxqkY-htCMJuUw/zh-cn_image_0000002810365830.png)
     
     
      []()[]()     
@@ -2522,7 +2522,7 @@ struct SelectExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/WmeKAz_6R2ek8rPCH2m00A/zh-cn_image_0000002805987368.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/c6FRat2ORh6JpZj--NNdJw/zh-cn_image_0000002838525729.png)
     
     
      []()[]()     
@@ -2604,7 +2604,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/e3zROPqIQdSiWNaziBkQ-w/zh-cn_image_0000002834467055.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/sUi0LvnMR4-f7srNq4gd9Q/zh-cn_image_0000002810525826.gif)
     
     
      []()[]()     
@@ -2656,8 +2656,8 @@ struct Index {
      
 未设置系统材质时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/VTNT9NDnT6KYfNx2k8s7ZQ/zh-cn_image_0000002806147302.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/XowerakaRLGElzKO9r_waw/zh-cn_image_0000002838485759.gif)
      
 设置系统材质后：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/KVZpzP4vTAKPZFox5lHgKw/zh-cn_image_0000002834387059.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/jnGHl-D2TW687FCLkAZV3A/zh-cn_image_0000002810365832.gif)

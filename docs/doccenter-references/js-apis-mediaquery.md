@@ -6,7 +6,7 @@
     
 提供根据不同媒体类型定义不同的样式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/ElvmEzCBSQKhyuhiKgeAPQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/uQllhNCxQl29xEo6sHPT9w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -39,7 +39,7 @@ matchMediaSync(condition: string): MediaQueryListener
      
 设置媒体查询的查询条件，并返回对应的监听句柄。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/6CCV8a9HQvKvNXyT9iNujQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NGlG5ve1Tieb2chWuTFYrA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -109,7 +109,7 @@ on(type: 'change', callback: Callback<MediaQueryResult>): void
      
 通过句柄向对应的查询条件注册回调，当媒体属性发生变更时会触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/GgZnbDY9SOaoTcPNSg9Byg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/WmD7_k9sQK-aSxQM0pFmbA/note_3.0-zh-cn.png)       
        
 注册的回调中不允许进一步调用on或off。
       
@@ -210,7 +210,7 @@ listener.off('change', onPortrait) // 注销回调
      []()[]()     
 #### [h2]示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Jt4gB-N9SLKNoQD6j2uGaw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/abaCXPSGQXiOr8eyuJsm8w/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getMediaQuery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getmediaquery)方法获取当前UI上下文关联的[MediaQuery](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-mediaquery)对象。
       
@@ -256,4 +256,4 @@ struct MediaQueryExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/PRCWtA-sQw2Qo_p2Yqz9LQ/zh-cn_image_0000002805987026.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/yf4A-N6FTQaSem7fn_GaKg/zh-cn_image_0000002838525389.png)

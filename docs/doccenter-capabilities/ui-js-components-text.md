@@ -30,7 +30,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/xrk7ZEfDTRuyUv-MQSX-kg/zh-cn_image_0000002834465079.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/SG6QZc-bQMSodTJBGuGIBQ/zh-cn_image_0000002810523868.png)
     
     
      []()[]()     
@@ -67,7 +67,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/J7M7lsJCSha7vTKbafUPZA/zh-cn_image_0000002806145330.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/vcc7Sn7oRniSPZK9MYW01w/zh-cn_image_0000002838483801.png)
       
       
 -        
@@ -101,7 +101,7 @@ text{
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/DRrzJ_DCSa2v_60PMcmQaQ/zh-cn_image_0000002834385087.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/q2f02WKUQd6OYvMy54v0CA/zh-cn_image_0000002810363874.png)
       
       
 -        
@@ -135,7 +135,7 @@ text{
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/gIYv6WuTRYqiNgOkCMixPw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/TndDZTvuTHSpr91-mV73Fg/note_3.0-zh-cn.png)         
          
           
 - text-overflow样式需配合max-lines样式使用，在设置了最大行数的情况下才会生效。
@@ -145,7 +145,7 @@ text{
         
        
        
-​ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/UGeW0qd_T7WLAoJCEVS03g/zh-cn_image_0000002805985394.png)
+​ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/2heg5MSeRWWCJewFNa08nw/zh-cn_image_0000002838523771.png)
       
       
 -        
@@ -166,9 +166,9 @@ text组件支持[span](https://developer.huawei.com/consumer/cn/doc/doccenter-re
 </div>
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/irwMQ3_iT12Jf29psmoufw/zh-cn_image_0000002834465081.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/xylSjVQvSbCq7COZv6JaVw/zh-cn_image_0000002810523870.png)
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/hlPBPDG2TeKgN6k-EJ8oyg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/nXf3XDFxTl27oeMUPduRJw/note_3.0-zh-cn.png)         
          
           
 -            
@@ -241,4 +241,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/DCJHHevVTaOtTS9N5N7gMw/zh-cn_image_0000002806145332.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/V3_noVYQR3OjVipyYt24eQ/zh-cn_image_0000002838483803.gif)

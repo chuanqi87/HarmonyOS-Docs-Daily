@@ -1663,7 +1663,7 @@ typedef void(* Rcp_OnHeaderReceiveCallbackFunc) (void *usrObject, Rcp_Headers *h
   
  | usrObject  | 用户定义的对象。 
  
- | headers  | 接收到的请求头，指向[Rcp_Headers](#rcp_headers)的指针。 
+ | headers  | 接收到的响应头，指向[Rcp_Headers](#rcp_headers)的指针。 
   
  
  
@@ -2831,9 +2831,9 @@ enum Rcp_ContentType
   
  | RCP_CONTENT_TYPE_STRING  | 文本。 
  
- | RCP_CONTENT_TYPE_FORM  | 表格。 
+ | RCP_CONTENT_TYPE_FORM  | 表单。 
  
- | RCP_CONTENT_TYPE_MULTIPARTFORM  | 多部分表格。 
+ | RCP_CONTENT_TYPE_MULTIPARTFORM  | 多部分表单。 
  
  | RCP_CONTENT_TYPE_GETCALLBACK  | 回调函数。 
   
@@ -3801,7 +3801,7 @@ uint32_t HMS_Rcp_GetDefaultSession (Rcp_Session ** session)
  
 返回：
  
-设置成功时返回0，权限不足时返回[201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section201-权限校验失败)，输入参数为空指针时返回[1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)，遇到内存问题时返回[1007900027](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900027-内存不足)。
+获取成功时返回0，权限不足时返回[201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section201-权限校验失败)，输入参数为空指针时返回[1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)，遇到内存问题时返回[1007900027](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900027-内存不足)。
  
   
 []()[]()
@@ -3933,7 +3933,7 @@ void HMS_Rcp_DestroyRequestCookieEntries (Rcp_RequestCookieEntry * cookieEntry)
  
 描述
  
-销毁从[HMS_Rcp_GetRequestCookieValue](#hms_rcp_getrequestcookievalue)获取的所有与请求Cookie相关的键值对。
+销毁从[HMS_Rcp_GetRequestCookieEntries](#hms_rcp_getrequestcookieentries)获取的所有与请求Cookie相关的键值对。
  
 起始版本： 5.0.0(12)
  
@@ -4743,7 +4743,7 @@ uint32_t HMS_Rcp_SetRequestGetDataCallback (Rcp_Request * request, Rcp_OnGetData
 
  | 名称  | 描述 
   
- | request  | 需要设置响应回调的请求。指向[Rcp_Request](#rcp_request)的指针。 
+ | request  | 需要设置获取数据回调的请求。指向[Rcp_Request](#rcp_request)的指针。 
  
  | getDataCallback  | 需要设置获取数据的回调函数。 
   

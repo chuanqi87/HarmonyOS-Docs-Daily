@@ -12,13 +12,13 @@
 - 
 app日志提示“"state":65”
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ZcDp8TeqSBC5wC9gc5bh5A/zh-cn_image_0000002805986384.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/H8FAmEFZTSGk6g0gbwGsTg/zh-cn_image_0000002838524749.png)
   
 
 - 
 upload进程的日志提示“404 Not Found”（通过设置“No filters”模式、过滤“C01C50”关键字查找）
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ngnmRD_ESzO3PxBYstInHQ/zh-cn_image_0000002806146314.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3sVYO8KnQ7qUbRJyXv5C8Q/zh-cn_image_0000002838484781.png)
   
 
  

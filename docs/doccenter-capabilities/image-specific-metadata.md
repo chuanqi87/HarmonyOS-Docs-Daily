@@ -33,7 +33,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/OalvCmTZSZq2Xxybi23-BQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/W5KpDLNoSIqlRAVIFTWT0g/caution_3.0-zh-cn.png)       
        
 HeifsMetadata自API version 23起可用，其中heifsCanvasWidth、heifsCanvasHeight、heifsUnclampedDelayTime三个属性为API版本26.0.0新增。
       
@@ -65,7 +65,7 @@ HeifsMetadata自API version 23起可用，其中heifsCanvasWidth、heifsCanvasHe
      []()[]()     
 #### 开发步骤
      
-获取图片专有元数据相关API的详细介绍请参见[ImageSource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource)和[Metadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-metadata)。
+获取图片专有元数据相关API的详细介绍请参见[ImageSource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource)和[ImageMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-i#imagemetadata23)。
      
       
 -        

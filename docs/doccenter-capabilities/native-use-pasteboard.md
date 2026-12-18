@@ -91,10 +91,10 @@
 -        
 添加动态链接库。
        
-```CMake
+```Text
 # CMakeLists.txt中添加以下lib
-libudmf.so
-libpasteboard.so
+target_link_libraries(entry PUBLIC libudmf.so
+    PUBLIC libpasteboard.so)
 ```
       
       

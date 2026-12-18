@@ -6,7 +6,7 @@
     
 点击事件用于监听组件被点击时触发的交互行为，开发者可通过该事件获取点击位置、触发来源等点击事件信息，并可在支持的接口中设置点击手势移动阈值，适用于处理组件点击响应、区分触发来源和控制点击识别范围的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/q_VSBBYhRSWeX5kM7j75eQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/03YFJsyNS3qSf79DwsqYHA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -43,7 +43,7 @@ onClick(event: Callback<ClickEvent>, distanceThreshold: number): T
      
 卡片能力： 从API version 12开始，该接口支持在ArkTS卡片中使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/gKpdOTw3SGapAuj1KhqgwA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/IZpou_uPQGamEWz0SXTI2Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -91,7 +91,7 @@ onClick(event: Callback<ClickEvent>, distanceThreshold: number): T
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/yyJyCq9VSiOM7sokOvH9AQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/FwlFdQ_NQayNQTKAj3dlAg/note_3.0-zh-cn.png)       
        
 如果执行滑动操作，但滑动距离未超过点击事件移动阈值，并且抬手时手指在组件热区范围内，也会触发点击事件。
       
@@ -119,7 +119,7 @@ onClick(event: (event: ClickEvent) => void): T
      
 卡片能力： 从API version 9开始，该接口支持在ArkTS卡片中使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/ILM_n8-FQmapDAoI_Q0JLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/FjEExAUVR-uuy-YVGDamOA/note_3.0-zh-cn.png)       
        
 从API version 9开始，使用卡片能力时存在以下限制：
        
@@ -172,7 +172,7 @@ onClick(event: (event: ClickEvent) => void): T
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
           | x          | number          | 否          | 否          |           
-点击位置在以被点击元素为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的X坐标。onClick的[distanceThreshold](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click#onclick12)设置后，点击位置为抬手点。触发事件的是键盘或手柄时，点击位置为被点击元素的中心点。
+点击位置在以被点击元素为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的X坐标。onClick的[distanceThreshold](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click#onclick12)设置后，点击位置为抬手点。触发事件的是键盘或手柄时，点击位置为被点击元素的中心点。
           
 单位：vp
           
@@ -182,7 +182,7 @@ onClick(event: (event: ClickEvent) => void): T
                  
         
           | y          | number          | 否          | 否          |           
-点击位置在以被点击元素为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的Y坐标。onClick的distanceThreshold设置后，点击位置为抬手点。触发事件的是键盘或手柄时，点击位置为被点击元素的中心点。
+点击位置在以被点击元素为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的Y坐标。onClick的distanceThreshold设置后，点击位置为抬手点。触发事件的是键盘或手柄时，点击位置为被点击元素的中心点。
           
 单位：vp
           
@@ -519,7 +519,7 @@ getModifierKeyState?(keys: Array<string>): boolean
      
 获取修饰键按压状态，可用于在手势事件处理中判断Ctrl、Alt、Shift修饰键是否被按下，以处理组合键交互逻辑。报错信息请参考以下错误码。支持修饰键'Ctrl'|'Alt'|'Shift'。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/We3NGfcoRkievRrlgnKODQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/k6ss-KiPRHyMj7O5NNqXAw/note_3.0-zh-cn.png)       
        
 此接口不支持在手写笔场景下使用。
       
@@ -639,7 +639,7 @@ struct ClickExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hSuUpx7pRaeuWreUpm49-Q/zh-cn_image_0000002834386765.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/cGZ4b1qDS560Vao06WQiZA/zh-cn_image_0000002810365538.gif)
     
     
      []()[]()     
@@ -677,4 +677,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/sAN4EJQ9T5ah5_1N0fgqhA/zh-cn_image_0000002834466755.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/P4W9IKsGS_KnxrJmXaMisA/zh-cn_image_0000002810525530.gif)

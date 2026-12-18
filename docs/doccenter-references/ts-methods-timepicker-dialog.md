@@ -6,7 +6,7 @@
     
 以24小时的时间区间创建时间滑动选择器，展示在弹窗上。适用于需要用户选择时间的场景，如设置闹钟、日程安排、预约时间等。该组件提供直观的时间选择交互，支持12小时制和24小时制切换，并可自定义样式和布局，帮助应用快速实现时间选择功能，提升用户体验。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/nOQ_W2rxQ3q5lfWU4RuOwQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/VZm6y8DRTZShYpnrQ4JwgQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -39,7 +39,7 @@ static show(options?: TimePickerDialogOptions)
      
 定义时间滑动选择器弹窗并弹出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/SNHmSaSKR-uw8062jlL5Dw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/1Davg9J3SEGujivvHBnM7g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 18开始废弃，建议使用[showTimePickerDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#showtimepickerdialog)替代。showTimePickerDialog需先获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例后再进行调用。
        
@@ -483,7 +483,7 @@ minute: 默认为"2-digit"，设置minute是否按照2位数字显示，如果�
      []()[]()     
 #### 示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/RBDyfgByTtqALASJlhM9Dw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/lsElxKooSlW55F_AqDufqA/note_3.0-zh-cn.png)       
        
 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[showTimePickerDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#showtimepickerdialog)来明确UI的执行上下文。
       
@@ -558,7 +558,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/MimteFG1Q3ydUswB4mGFew/zh-cn_image_0000002834467397.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/J9BcG_oSS-eWM3grft4_GA/zh-cn_image_0000002810526166.gif)
     
     
      []()[]()     
@@ -619,7 +619,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jVEmMOtRTYa8X5T-O_taPg/zh-cn_image_0000002806147642.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/hHbm_t9jTz2suQ9jnhLW6Q/zh-cn_image_0000002838486099.png)
     
     
      []()[]()     
@@ -677,7 +677,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/dClLF6ZuRvW57X38zBLGyA/zh-cn_image_0000002834387399.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/WK59lImLSey_khIxK3O8ug/zh-cn_image_0000002810366172.gif)
     
     
      []()[]()     
@@ -714,7 +714,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ZQ6r3EVKQ_-hKmkP2LqGGQ/zh-cn_image_0000002805987710.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/RZxLaRmVQjS_imTBXxdRWg/zh-cn_image_0000002838526071.png)
     
     
      []()[]()     
@@ -750,7 +750,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/1yuM0FSYRcyK4cwvk4gDZg/zh-cn_image_0000002834467399.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ojjZtF6qRJOu0bMWlZtahQ/zh-cn_image_0000002810526168.png)
     
     
      []()[]()     
@@ -788,7 +788,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ILqSLT0mQdmjlkhNJNy-Cw/zh-cn_image_0000002806147644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/WdQFHtBdTsKRb7LCpeuoOw/zh-cn_image_0000002838486101.png)
     
     
      []()[]()     
@@ -827,7 +827,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/EgakJIIeSBa4rEG9gAxGoA/zh-cn_image_0000002834387401.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/H-8LFRtoT1iwGmVBErtzNw/zh-cn_image_0000002810366174.png)
     
     
      []()[]()     
@@ -866,7 +866,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/ftpNWS3iT4ijBdDtx0xvuQ/zh-cn_image_0000002805987712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/FwlHIY2ASOCBS8CgV7Iyvw/zh-cn_image_0000002838526073.png)
     
     
      []()[]()     
@@ -904,7 +904,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/MWMSpMm3RwOg05MgeqCkzA/zh-cn_image_0000002834467401.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/IPpVP1ZLRryrrCnJYIFgQA/zh-cn_image_0000002810526170.gif)
     
     
      []()[]()     
@@ -941,7 +941,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ZY81MoHiTdS2E-sujHFIQQ/zh-cn_image_0000002806147646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/i81mPV9VRQya1pLGORZ5oA/zh-cn_image_0000002838486103.png)
     
     
      []()[]()     
@@ -979,7 +979,7 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/6k6aUnZLQYqQpDsSXZBbGA/zh-cn_image_0000002834387403.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/aD6EAasaQvaJQr_xag3M6A/zh-cn_image_0000002810366176.png)
     
     
      []()[]()     
@@ -1016,4 +1016,4 @@ struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/7mueK4ngQZqUXrXO6Rz2bQ/zh-cn_image_0000002805987714.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ADdDAWNITS64kSaMRsMhXg/zh-cn_image_0000002838526075.gif)

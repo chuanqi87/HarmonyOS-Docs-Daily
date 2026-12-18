@@ -6,7 +6,7 @@
 
 设置组件的前景色。与背景色相对应，前景色会影响绘制组件内容的颜色。主要影响文字的颜色、形状绘制组件（如Circle、Rect、Path等）的填充色。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/DXCww7dVTDC_-tZxlyCofA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/HL5Vlkg7R3-SvGBoPpTCoQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -113,7 +113,7 @@ struct ForegroundColorExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/V6IA7EDFR4CQT-niEksk4Q/zh-cn_image_0000002805987130.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Mh9Zyz7CRpGGm4yIwDKs8A/zh-cn_image_0000002838525493.png)
  
   
 []()[]()
@@ -139,7 +139,7 @@ struct ColoringStrategyExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Vv3U7WlPRtWB4hcuecnkew/zh-cn_image_0000002834466815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/1XsjpzebSs69n_iRboRm1A/zh-cn_image_0000002810525590.png)
  
   
 []()[]()
@@ -162,4 +162,4 @@ struct ForegroundColorInherit {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ohbO7h2XR-CTpTu1vBQdXA/zh-cn_image_0000002806147062.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/2OkQsQIEQhOQC5TIJ5iOpQ/zh-cn_image_0000002838485523.png)

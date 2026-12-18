@@ -39,9 +39,13 @@
       
       
 -        
+为确保应用正常接收消息，建议在发送通知前调用[requestEnableNotification](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-notificationmanager#notificationmanagerrequestenablenotification10-1)()方法，提示用户允许接收通知。详细操作请参见Notification Kit的[请求通知授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/notification-enable)章节。
+      
+      
+-        
 应用服务端调用REST API推送角标刷新消息，消息详情可参见[场景化消息API接口功能介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-intro)。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/mAeunh67QDij7sLcMNzT_w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/R8T9lttZRmqrBJUM0yIF5A/note_3.0-zh-cn.png)         
          
           
 -            
@@ -61,7 +65,7 @@
        
 请求示例如下：
        
-```json5
+```http
 // Request URL
 POST "https://push-api.cloud.huawei.com/v3/[projectId]/messages:send"
 

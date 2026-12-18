@@ -51,7 +51,7 @@ entry:
             jsoncpp:    //  放置jsoncpp关联三方库的文件夹
         - types:
             libentry:
-                - index.d.ts
+                - Index.d.ts
         - CMakeLists.txt
         - napi_init.cpp
         ets:
@@ -128,9 +128,9 @@ static void OutputFreezeEventExtraParams(Json::Value params, Json::FastWriter wr
     OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.memory=%{public}s", memory.c_str());
     OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.external_log=%{public}s", externalLog.c_str());
     OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.log_over_limit=%{public}d", logOverLimit);
-    OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.event_handler_3s.size=%{public}s",
+    OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.event_handler_size_3s=%{public}s",
         handleSize3s.c_str());
-    OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.event_handler_6s.size=%{public}s",
+    OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.event_handler_size_6s=%{public}s",
         handleSize6s.c_str());
     OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent eventInfo.params.external_callback_log=%{public}s",
         externalCallbackLog.c_str());
@@ -404,7 +404,7 @@ Button('AppFreeze')
       
       
 -        
-点击DevEco Studio界面中的运行按钮，运行应用工程，然后在应用界面中点击按钮“appFreeze”，触发一次应用冻屏事件。
+点击DevEco Studio界面中的运行按钮，运行应用工程，然后在应用界面中点击按钮“AppFreeze”，触发一次应用冻屏事件。
       
      
     
@@ -432,8 +432,8 @@ HiAppEvent eventInfo.params.uuid=a78a23b20f3dd9730f18a5cfa2304deac1104ac4086755c
 HiAppEvent eventInfo.params.exception={"message":"App main thread is not response!","name":"THREAD_BLOCK_6S"}
 HiAppEvent eventInfo.params.hilog.size=6
 HiAppEvent eventInfo.params.event_handler.size=16
-HiAppEvent eventInfo.params.event_handler_3s.size=15
-HiAppEvent eventInfo.params.event_handler_6s.size=16
+HiAppEvent eventInfo.params.event_handler_size_3s=15
+HiAppEvent eventInfo.params.event_handler_size_6s=16
 HiAppEvent eventInfo.params.peer_binder.size=0
 HiAppEvent eventInfo.params.threads.size=28
 HiAppEvent eventInfo.params.memory={"pss":0,"rss":0,"sys_avail_mem":1326520,"sys_free_mem":940588,"sys_total_mem":1992340,"vm_heap_total_size":"9961472","vm_heap_used_size":"7596424","vss":0}

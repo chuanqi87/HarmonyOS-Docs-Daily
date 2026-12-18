@@ -25,13 +25,13 @@
 -        
 将Symbol图标资源（TTF文件，设计规范参见[图标设计文档](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/system-icons-0000001929854962#section26702397263)）与动效参数资源（JSON文件）放入entry/src/main/resources/rawfile目录下，可在此目录下新建子目录。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/RRzp64pdSPaJHMleMSe8aA/zh-cn_image_0000002834385403.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/JXhu19sxRm-Gsvi6AHKbcw/zh-cn_image_0000002810364190.png)
       
       
 -        
 多语言场景，在entry/src/main/resources目录中对应语言目录下的string.json文件中配置对应的Symbol图标Unicode值。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/3DYDBiqZSxq6dC7gzx3RHQ/zh-cn_image_0000002805985714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/W0xka0SpSVWPTtoYuLLo_A/zh-cn_image_0000002838524087.png)
        
 ```json
 {
@@ -82,4 +82,4 @@ struct Index {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/rlZai9uqTNO89bZrJfaxsA/zh-cn_image_0000002834465397.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Xq2siWDvR02TOJxmNN2bkw/zh-cn_image_0000002810524186.png)

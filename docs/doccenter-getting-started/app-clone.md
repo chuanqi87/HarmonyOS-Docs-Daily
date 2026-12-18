@@ -20,7 +20,7 @@
  
 以下图片展示了应用分身的效果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/_MskQf7_Qv-aTc3xaOJxXA/zh-cn_image_0000002806144392.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/d7NBn7nyR7K5Z0I8J0TJkw/zh-cn_image_0000002810522926.png)
   
 []()[]()
 #### 约束与限制
@@ -57,20 +57,20 @@
 - 
 首先将已配置好的工程编译打包安装到设备上。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/_yp-J9VCRveRHLoalLvU1Q/zh-cn_image_0000002834384151.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/sO7HrVvXRTetW56sYQkYdQ/zh-cn_image_0000002838482861.png)
   
 
 - 
 然后打开设置>系统>应用分身，点击“创建分身”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/4UJdZCPXRAW2Opf0n60K6Q/zh-cn_image_0000002805984460.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/tNndUACHSRu7ZilP6E-1rg/zh-cn_image_0000002810362934.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/HWUoO81gTgK7OxW1WhUuzQ/zh-cn_image_0000002834464147.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/7aJ9hL4cQqeD-bTYazu-nw/zh-cn_image_0000002838522833.png)
   
 
 - 
 返回桌面，检查创建是否成功。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/RwXHtSXmSVqk5z5IntPpRw/zh-cn_image_0000002806144392.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/KqKTppoKSbqtOulxkytMCw/zh-cn_image_0000002810522926.png)
   
 图中的三个应用的进程、运行、数据、通知等，都是彼此独立的。

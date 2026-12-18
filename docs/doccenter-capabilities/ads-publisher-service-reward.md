@@ -9,7 +9,7 @@
 
 激励广告是一种全屏幕的视频广告，用户可以选择点击观看，以换取相应奖励。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/uJyazrmvTEyHlwpDBlDbtA/zh-cn_image_0000002834465949.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/_qhhONY8SlO4pZfh26A0cw/zh-cn_image_0000002810524732.png)
  
   
 []()[]()
@@ -63,7 +63,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
   
 如何获取OAID参见[获取OAID信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/oaid-service)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/5VK6TiLoSICAYo9ooG-96Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/7bBaYPnyTpGniQhwuEs9hQ/note_3.0-zh-cn.png) 
   
 使用以下示例中提供的测试广告位时，必须先获取OAID信息。
   
@@ -389,7 +389,7 @@ struct Index {
 
 服务端验证回调是指鲸鸿动能平台发送给媒体服务器的网址请求，其中带有特定的查询参数，用来通知媒体服务器某位用户因为与激励视频广告互动而应予以奖励，从而规避欺骗的行为。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/LKkboIomQEO__BFuXmqauA/zh-cn_image_0000002806146198.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Ow3RM6r-TfW8f2zKX-Hjyw/zh-cn_image_0000002838484665.png)
  
   
 []()[]()
@@ -409,7 +409,7 @@ struct Index {
 []()[]()
 #### [h2]校验服务端验证回调
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/xpK3fTIwTR6_9orms2DBrw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/uuKgJvNxTFecQIj-cCNvoQ/note_3.0-zh-cn.png) 
  
 App上架至华为应用市场（AppGallery）时间超过12小时才可以收到回调。
   
@@ -421,7 +421,7 @@ App上架至华为应用市场（AppGallery）时间超过12小时才可以收�
   
 您在[鲸鸿动能媒体服务平台](https://developer.huawei.com/consumer/cn/service/ads/publisher/html/index.html?lang=zh)上申请激励视频广告位时选择“媒体管理（点击媒体名）> 新增展示位 > 选择激励视频（点击下一步，进入编辑页面）”，设置奖励类型和奖励数量，并点击“高级设置”，设置服务器端验证的URL。如下图：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/BAkcMuOxTJ60UNQBPk3GKA/zh-cn_image_0000002834385957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Koqj2M49RhW4GL8bqjVR_w/zh-cn_image_0000002810364738.png)
   
 
 - 
@@ -443,7 +443,7 @@ const adDisplayOptions: advertising.AdDisplayOptions = {
 };
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/EZVR6kzaSlST3eEmgA9zug/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/HQg3IabGQsKrDSFEEPBdVg/note_3.0-zh-cn.png) 
   
 如果没有设置customData和userId，不影响发放奖励事件上报但是服务端验证的参数中没有这两个字段。如果设置customData和userId，必须在展示广告之前设置并且URLEncode之后，长度不超过1024个字符，否则影响服务端验证。
   
@@ -560,11 +560,11 @@ public static String bytesToHexString(byte[] bytes) {
   
 a. 在[鲸鸿动能媒体服务平台](https://developer.huawei.com/consumer/cn/service/ads/publisher/html/index.html?lang=zh)上查看对应的账户信息时选择“账户”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/XNWSpM1FR-2Rst6vngEd3Q/zh-cn_image_0000002805986268.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/FVr98cAmRo2ERMGgtmkthw/zh-cn_image_0000002838524635.png)
   
 通过点击上图所示的“获取密钥”按钮弹出如下所示的弹框，获取“开发者ID”和“密钥”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/SpTljGyBQ6K-iJWLfpt5aA/zh-cn_image_0000002834465951.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/uCiO0frHRuWsd0Dq4aSm9g/zh-cn_image_0000002810524734.png)
   
 b. 您根据应用分发区域不同，需要使用对应站点的接口URL去获取公钥列表，不同站点对应的接口URL如下所示：
   

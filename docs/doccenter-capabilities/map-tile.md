@@ -17,7 +17,7 @@
      
 从6.1.1(24)开始，支持高层级复用低层级瓦片的规则。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/4HPhbL0bTreZbSMvGTOg6A/zh-cn_image_0000002834466245.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/IdyQ7g-8Rte9DFZbq9Ef7A/zh-cn_image_0000002810525026.jpg)
     
     
      []()[]()     

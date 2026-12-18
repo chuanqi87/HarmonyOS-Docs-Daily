@@ -13,7 +13,7 @@ Neural Network Runtime作为AI推理引擎和加速芯片的桥梁，为AI推理
      
 图1 Add单算子网络示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/zPJLiwTvS96c1pg5sYCNWA/zh-cn_image_0000002805986894.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CajWs2VlSHqrN6USp_k-SA/zh-cn_image_0000002838525259.png)
     
     
      []()[]()     
@@ -809,7 +809,7 @@ Output index: 11, value is: 22.000000.
        
 如果在调测环境下，Neural Network Runtime对接的HDI服务支持模型缓存功能，执行完 nnrt_example, 可以在 /data/local/tmp 目录下找到生成的缓存文件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/uCAEe8UPQ-2UeuS9ufIiiA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/q6OGG6NiQrSizgpMgTsRGA/note_3.0-zh-cn.png)         
          
 模型的IR需要传递到硬件驱动层，由HDI服务将统一的IR图，编译成硬件专用的计算图，编译的过程非常耗时。Neural Network Runtime支持计算图缓存的特性，可以将HDI服务编译生成的计算图，缓存到设备存储中。当下一次在同一个加速芯片上编译同一个模型时，通过指定缓存的路径，Neural Network Runtime可以直接加载缓存文件中的计算图，减少编译消耗的时间。
         

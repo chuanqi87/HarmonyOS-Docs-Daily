@@ -47,9 +47,9 @@ Background Tasks Kit提供了规范内受约束的后台任务，包括短时任
  
   
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/b0muAG1kTESbNKdRXUAz2Q/zh-cn_image_0000002834385263.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/GAC7PDbKRZyJ9ra8_m0Gsw/zh-cn_image_0000002810364050.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/lKudt2kkQrGmCEGAgx9O_A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/o7tlGT6USGyztK0DWeRUUQ/note_3.0-zh-cn.png) 
  
 
 - 

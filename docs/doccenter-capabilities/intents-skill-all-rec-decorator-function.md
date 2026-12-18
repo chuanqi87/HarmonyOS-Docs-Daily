@@ -32,8 +32,8 @@
 
 - 
 装饰器添加位置：在目标执行函数上添加@InsightIntentFunctionMethod装饰器，以及在目标执行函数所属Class上添加@InsightIntentFunction进行意图声明，且仅支持在静态方法上使用。
-   
-```typescript
+    
+```TypeScript
 import { insightIntent, InsightIntentFunction, InsightIntentFunctionMethod } from '@kit.AbilityKit';
 
 @InsightIntentFunction()
@@ -66,7 +66,7 @@ export class PurchaseMovie {
   })
   static executePurchaseMovieIntent(cinema: string, film: string, time: string): insightIntent.ExecuteResult {
     const data: insightIntent.ExecuteResult = {
-      code: 0, // 意图执行成功时code必须为0
+      code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
       result: {
         orderNumber: 'XXXXXX',
         resultDesc: `电影票${film}购买成功`
@@ -111,31 +111,31 @@ export class PurchaseMovie {
 - 
 打开CodeGenie插件：在DevEco Studio右侧边栏点击CodeGenie或输入快捷键Alt/Option+U，可以进入DevEco CodeGenie。若使用非最新版本的DevEco Studio，可通过[下载中心](https://developer.huawei.com/consumer/cn/download/deveco-codegenie)获取并使用相关功能，具体请参考[插件获取及安装](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-codegenie#section18337533718)。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/aYb4IG-gQNGgvWPnZTKgRw/zh-cn_image_0000002834466541.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/nyqUy3U4T_OpzXCxRjzZbA/zh-cn_image_0000002810525322.png)
   
 
 - 
 框选想要接入意图框架功能的代码。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/fye5YPXsTNWPqNlgRdcl9Q/zh-cn_image_0000002806146790.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ZgaZOCiLRjqqyIHMenv3Ug/zh-cn_image_0000002838485255.png)
   
 
 - 
 在选中的代码块上右键CodeGenie > Insight Intent，选择适合的装饰器。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/PcitpWx-T3ipOQl-gJXJBg/zh-cn_image_0000002834386551.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/aMG_i4DzSAiwRQiUN_larQ/zh-cn_image_0000002810365328.png)
   
 
 - 
 在DevEco CodeGenie对话框中对意图定义，功能，参数等进行描述。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Agl7roFaQ3OZxImaTuXLKQ/zh-cn_image_0000002805986860.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/1FrJabNST4eF0qTCDTiu5Q/zh-cn_image_0000002838525227.png)
   
 
 - 
 回车或者点击发送按钮，即可生成对应的装饰器内容。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/WtQUAV13RlKevvbITPA_Sw/zh-cn_image_0000002834466543.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/M2xaHZAEQYSIYyAOO_EZ-w/zh-cn_image_0000002810525324.png)
   
 
 - 
@@ -145,8 +145,8 @@ export class PurchaseMovie {
   
 插入前：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/3RuO9auuRjKmB-BTWQNWBQ/zh-cn_image_0000002806146792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/-1ZQoR_TTJKUKroXZrpzPQ/zh-cn_image_0000002838485257.png)
   
 插入后：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/uhRB59FnSeiHt_xDz-oPqA/zh-cn_image_0000002834386553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/NmpAJOk4RYKW8X74OiDXkA/zh-cn_image_0000002810365330.png)

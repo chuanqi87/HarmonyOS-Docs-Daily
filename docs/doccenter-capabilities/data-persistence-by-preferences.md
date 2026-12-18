@@ -19,7 +19,7 @@
      
 图1 用户首选项运作机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/N8R2KCx6RZeWL_Kha_RRmw/zh-cn_image_0000002805984530.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/1AGFQshjRFyZ6LqV5CIxJg/zh-cn_image_0000002810363004.jpg)
     
     
      []()[]()     
@@ -158,8 +158,6 @@ Logger.info('Is gskv supported on this platform: ' + isGskvSupported);
 -        
 获取Preferences实例。
        
-针对默认的XML存储模式，使用getPreferencesSync()方法获取Preferences实例。
-       
 context的定义如下：
        
 ```TypeScript
@@ -169,37 +167,15 @@ const context = EntryAbility.getContext();
 针对默认的XML存储模式，使用getPreferencesSync()方法获取Preferences实例。
        
 ```TypeScript
-import { UIAbility } from '@kit.AbilityKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { window } from '@kit.ArkUI';
-
-let dataPreferences: preferences.Preferences | null = null;
-
-class EntryAbility extends UIAbility {
-  onWindowStageCreate(windowStage: window.WindowStage) {
-    let options: preferences.Options = { name: 'myStore' };
-    dataPreferences = preferences.getPreferencesSync(context, options);
-  }
-}
+let options: preferences.Options = { name: 'myStore' };
+dataPreferences = preferences.getPreferencesSync(context, options);
 ```
-       
-针对GSKV存储模式，使用getPreferencesSync()方法获取Preferences实例。
        
 若希望使用GSKV存储模式且当前平台支持该模式，可以通过以下方式获取GSKV存储模式的Preferences实例。需要注意的是，当选择某一存储模式后，不允许再对存储模式进行切换。
        
 ```TypeScript
-import { UIAbility } from '@kit.AbilityKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-import { window } from '@kit.ArkUI';
-
-let dataPreferences: preferences.Preferences | null = null;
-
-class EntryAbility extends UIAbility {
-  onWindowStageCreate(windowStage: window.WindowStage) {
-    let options: preferences.Options = { name: 'myStore', storageType: preferences.StorageType.GSKV };
-    dataPreferences = preferences.getPreferencesSync(context, options);
-  }
-}
+let options: preferences.Options = { name: 'myStore', storageType: preferences.StorageType.GSKV };
+dataPreferences = preferences.getPreferencesSync(context, options);
 ```
       
       
@@ -212,7 +188,7 @@ class EntryAbility extends UIAbility {
        
 针对GSKV存储模式，在写入数据后，数据会实时持久化到文件中。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/0w_PRRFeSC6yU4AiLbACpQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/aKlCQf9LQuGjosqZ47JbNg/note_3.0-zh-cn.png)         
          
 当对应的键已经存在时，putSync()方法会覆盖其值。可以使用hasSync()方法检查是否存在对应键值对。
         
@@ -336,7 +312,7 @@ dataPreferences.put('startup', 'manual', (err: BusinessError) => {
        
 使用deletePreferences()方法从内存中移除指定文件对应的Preferences实例及其数据。若该Preferences存在对应的持久化文件，则一并删除，包括指定文件及其备份文件、损坏文件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/kBt6WTHSQVqGhwV_b2Tgig/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/JPfwf5ONQheyOmgr5S1E_g/note_3.0-zh-cn.png)         
          
           
 -            

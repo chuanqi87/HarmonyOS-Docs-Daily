@@ -4,7 +4,7 @@
 # canvas组件
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/HPyEQSOiSBy2JEuKu0e3yA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/87pjYwSOSr2XDd5pUxsHIg/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -153,4 +153,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/kchV6P28SRKK72HfzzO8bQ/zh-cn_image_0000002806147820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/zmpNh72zQ2y-xu-zNhlDAw/zh-cn_image_0000002838486275.png)

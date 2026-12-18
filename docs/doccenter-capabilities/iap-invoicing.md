@@ -15,17 +15,17 @@
 -        
 选择“手机设置 > 华为账号 > 付款与账单 > 发票中心”，点击“开发票”，在需要开发票的订单后，点击“下一步”，进入“开发票”页面。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/cSvladCkT--y7j0bTFmFPw/zh-cn_image_0000002806146384.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/_T_l9OafS-i5vfYM1P56EA/zh-cn_image_0000002834386143.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/wMAe2DtqRMCIiXliSK5LHg/zh-cn_image_0000002838484851.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rgfKJBKYQlKo8KrlDXpR0Q/zh-cn_image_0000002810364924.png)
       
       
 -        
 在“开发票”页面，选择发票类型、抬头类型，输入发票抬头、税号和电子邮箱，然后提交开发票申请，提交后等待即可。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/u26n2mbUR_SZyd9RNiUbOA/zh-cn_image_0000002805986456.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/w6Mu18vAT5WSfxX55Vf29g/zh-cn_image_0000002838524823.png)
        
 用户提交开发票申请后，返回“发票中心”页面，在“我的发票”中查看所有订单的开发票状态。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/6B3lXw9FThOzFNy36-L7zQ/zh-cn_image_0000002834466139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/pgQMbn-DRCOz0gb1IR4dFg/zh-cn_image_0000002810524920.png)
       
      
     

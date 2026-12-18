@@ -188,7 +188,7 @@ this.promptAction.closePopup(this.contentNode)
   });
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/jOxYTlYOTAKeKzsABDd3rQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/nRLbOO1vTWa39vRfys92rw/note_3.0-zh-cn.png)       
        
 由于[updatePopup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#updatepopup18)和[closePopup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#closepopup18)依赖content来更新或者关闭指定的气泡，开发者需自行维护传入的content。
       
@@ -348,4 +348,4 @@ export struct OpenPopup {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/3GriCXWpQMWSr8VqMOnTTg/zh-cn_image_0000002805985162.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/xQiPPqmESkydTWTlyAdj2w/zh-cn_image_0000002810363638.gif)

@@ -47,7 +47,7 @@
  
 图1 密码保险箱功能架构图  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/xHHPYKYkSSO3FcRYRhLghQ/zh-cn_image_0000002805985724.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ytkVl4-iSbGCmATmDuUzcg/zh-cn_image_0000002838524097.png)
  
   
 []()[]()

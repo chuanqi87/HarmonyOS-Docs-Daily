@@ -9,13 +9,13 @@
      []()[]()     
 #### 通知消息被频控的可能原因
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/CIkIxcIKQ5C0G0DfUVczPQ/zh-cn_image_0000002806146598.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/q4YGVbvjQF2Dgy_pI-D6sQ/zh-cn_image_0000002838485065.png)
      
 具体规则如下：
      
 调测阶段，每个项目每个自然日最多可推送1000条测试消息（非设备级，所有设备共用1000条），且不受场景化消息频控限制（即不区分通知消息类别、不区分场景化消息类别）。发送测试消息需设置[testMessage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#pushoptions)为true。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/JpMwa3FxR96aREI4Gfov9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/7DcZLhLmS6unU24inJPD_g/note_3.0-zh-cn.png)       
        
 若消息数量超出1000条频次限制，Push Kit将向您的回执服务器返回256结果码。（1000条为REST API请求成功总数，非成功到达端侧的消息总数）
       
@@ -43,7 +43,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/1VQMkdrtQ7mO9chZ6ViAMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/UnJP3RomTImzS3IEaxvAow/note_3.0-zh-cn.png)       
        
 系统会根据使用场景和流量进行管控，不合理的使用场景系统会进行频控，Push Kit将向您的回执服务器返回102结果码。
        

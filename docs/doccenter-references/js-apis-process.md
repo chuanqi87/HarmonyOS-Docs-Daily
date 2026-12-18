@@ -6,9 +6,11 @@
 
 获取进程相关的信息，提供进程管理的相关功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/iqBZsCQnR7KpUlAA5G3FYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ZNPUmRTCTJO2qRpEgcaTTg/note_3.0-zh-cn.png) 
  
-本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+
+- 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+
   
 
   
@@ -227,7 +229,7 @@ kill(signal: number, pid: number): boolean
  
 发送信号到指定进程，结束该进程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/H0Otf5k6T1GbT3fCCKIgrA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/NSV0FJpUTXWIepyEcuNrzg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[kill9+](#kill9)替代。
   
@@ -274,7 +276,7 @@ exit(code: number): void
  
 请谨慎使用此接口。调用此接口后应用将退出。如果输入参数非0，可能会导致数据丢失或出现未定义的运行异常。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Gd4dIP8qSRmvEdMuSnrZEA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/us9-RKDoRXWtdU_VtUMEaQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[exit9+](#exit9)替代。
   
@@ -306,7 +308,7 @@ getUidForName(v: string): number
  
 根据指定的用户名，从系统的用户数据库中获取该用户的uid。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/WCbIci_9SfWilYJSsMgVeg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/YX3P5DvGR-K7-FEJXdBCNw/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃，建议使用[getUidForName9+](#getuidforname9)替代。
   
@@ -348,7 +350,7 @@ getThreadPriority(v: number): number
  
 根据指定的tid获取线程优先级，优先级顺序取决于当前操作系统。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/zVZGFilsQA-J4uSUI6dR2w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/KWzhgOv7QFmjmWegjBrR5Q/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃，建议使用[getThreadPriority9+](#getthreadpriority9)替代。
   
@@ -391,7 +393,7 @@ isAppUid(v: number): boolean
  
 判断uid是否属于应用程序。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/6FkyJSDoTAi0w2jUObfAwg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/cZUlajmQRwO8w7FC-f521Q/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃，建议使用[isAppUid9+](#isappuid9)替代。
   
@@ -435,7 +437,7 @@ getSystemConfig(name: number): number
  
 获取系统配置信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/lPB1AIXcRDeRmwkRRVOPww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/s00jKS9IRHmr-Dc9ME0HaA/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃，建议使用[getSystemConfig9+](#getsystemconfig9)替代。
   
@@ -478,7 +480,7 @@ getEnvironmentVar(name: string): string
  
 获取环境变量名对应的值。如果环境变量不存在，返回undefined。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/0AsM2TkRRuy93RPZRHt3QQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/lu5OpnZVRHOuIJqtbB_yWw/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃，建议使用[getEnvironmentVar9+](#getenvironmentvar9)替代。
   

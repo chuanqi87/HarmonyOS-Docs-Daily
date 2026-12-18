@@ -6,7 +6,7 @@
 
 多边形绘制组件。该组件通过设置顶点坐标列表来定义多边形的形状，支持填充颜色、边框样式等属性配置。组件采用二维坐标系统，按照顶点顺序依次连接形成封闭多边形区域。适用于绘制三角形、四边形、五边形等自定义多边形形状，以及实现图表、图标等需要多边形元素的可视化场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/qE7SLGpZTsKAdzZmq-kOjg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Gw_1iXuhQIGFDVo5qqEgJw/note_3.0-zh-cn.png) 
  
  该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -77,7 +77,7 @@ Polygon(options?: PolygonOptions)
 
 用于描述Polygon组件绘制属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/84yhyD_CRvuERJPj0HThdw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/fYDt5EjyQG2gf6ap7kDzzw/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -204,7 +204,7 @@ struct PolygonExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/uh3U2bMtTA6XMYs-iwwYtg/zh-cn_image_0000002806147590.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/jDuQJClWQbKAoNJg8fP14g/zh-cn_image_0000002838486047.png)
  
   
 []()[]()
@@ -237,7 +237,7 @@ struct PolygonTypeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/2yYRpgarQAWibAeGSSIF4A/zh-cn_image_0000002834387347.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/vQGIfZRrT9KnTFkzOnFiwQ/zh-cn_image_0000002810366120.png)
  
   
 []()[]()
@@ -282,4 +282,4 @@ struct PolygonModifierDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/JBEAt92nR868wJSJFASKsw/zh-cn_image_0000002805987658.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/ZrhGrYP7TNuXg1thHyjpCA/zh-cn_image_0000002838526019.png)

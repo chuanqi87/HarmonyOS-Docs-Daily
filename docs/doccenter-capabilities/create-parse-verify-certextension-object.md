@@ -19,7 +19,7 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-解析证书扩展域段数据，调用[cert.createCertExtension()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatecertextension10)创建证书扩展域段对象。
+解析证书扩展域段数据，调用[cert.createCertExtension()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatecertextension10-1)创建证书扩展域段对象。
       
       
 -        

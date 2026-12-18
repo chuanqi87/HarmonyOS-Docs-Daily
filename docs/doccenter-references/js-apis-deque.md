@@ -18,11 +18,17 @@ Deque和[Queue](https://developer.huawei.com/consumer/cn/doc/doccenter-reference
 - T：Type，类型
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/4eNdWpYqQOGaTZ4h1ADaYg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Q3M0xo8fTL6n7pHfqYQjew/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 容器类使用静态语言实现，限制了内部存储方式和所支持的属性，不支持自定义属性和方法。
+  
+
   
 
   

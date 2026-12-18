@@ -93,7 +93,7 @@ HTTP METHOD方式为GET的接口请求，请求URL如涉及参数拼接，拼接
        
 具体可参考[示例代码](https://gitcode.com/HarmonyOS_Samples/paymentkit-sample-code-serverdemo-java)引入华为支付提供[Maven依赖（pay-java）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-server-connect#集成maven依赖)中SignStringUtil.java类的signString方法，排序拼接结果示例如下：
        
-```json
+```http
 "allocationType=DELAY_ORDER_ALLOCATION&callbackUrl=https://www.xxxxxx.com/hw/pay/callback&currency=CNY&mercNo=xxxxxx&mercOrderNo=xxxxxx&totalAmount=2&tradeSummary=杂志报刊"
 ```
       
@@ -137,7 +137,7 @@ GET请求：GET https://petalpay-developer.cloud.huawei.com.cn/api/v2/aggr/trans
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/O27wnD1lRLSr0qkKxjEdUA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/UptxLaklTySawY39ALMKoA/caution_3.0-zh-cn.png)       
        
 字段值设置为null时，字段可不参与签名，设置为空字符时，则必须参与签名。
       
@@ -944,7 +944,7 @@ class SignProgram
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Egtsyb4uS3OpQBoCcy4d_Q/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Ud5VzU4_R6Si6b653P07ig/caution_3.0-zh-cn.png)       
        
 因业务发展需要，接口字段可能发生变动，建议验签功能实现可扩展——即“先对回调通知的请求体进行验签处理，再转换成业务对象处理”，以确保在字段有变化时也可以正常验签。
       

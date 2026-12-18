@@ -194,7 +194,7 @@ onFormEvent(formId: string, message: string) {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/lxig2_H0Sq6lkcGFTXMP1Q/zh-cn_image_0000002806144716.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/5XTQPiOzTjKWf7cZ-P-eow/zh-cn_image_0000002810523248.gif)
     
     
      []()[]()     
@@ -279,7 +279,7 @@ struct ShareWidgetCard {
   // 仅组件内部使用的变量迁移为@Local
   @Local title: string = 'Default title';
   // 需跨组件共享的变量迁移为@Provider，系统按变量名匹配updateForm数据
-  // updateForm推送key为'detail'的数据后，会自动更新此处@Provider，并同步给后代组件中@Consumer
+  // updateForm推送key为'detail'的数据后，会自动更新此处@Provider，并同步给子组件中@Consumer
   @Provider() detail: string = 'Default detail';
 
   build() {
@@ -316,7 +316,7 @@ struct ShareWidgetCard {
 @ComponentV2
 struct ChildComp {
   // 子组件通过@Consumer同步@Provider提供的数据
-  // @Consumer与祖先组件中同名变量的@Provider自动建立连接，无需手动传参
+  // @Consumer与父组件中同名变量的@Provider自动建立连接，无需手动传参
   @Consumer() detail: string = 'Default detail for Consumer';
 
   build() {
@@ -327,4 +327,4 @@ struct ChildComp {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/oGQnE3SFRACc1O6n6Qq-bw/zh-cn_image_0000002834384475.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/wjQbuyMIS0iZZG2n6MGcpg/zh-cn_image_0000002838483183.gif)

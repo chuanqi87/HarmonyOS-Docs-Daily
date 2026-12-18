@@ -31,7 +31,7 @@
      
 通过Live View Kit创建实况窗，Push Kit更新与结束实况窗
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/MikokMZNT12Xo8pZo1y7FQ/zh-cn_image_0000002806146580.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/TAPewKIiTMSKeon3KKmNfQ/zh-cn_image_0000002838485047.png)
      
       
 -        
@@ -49,7 +49,7 @@
      
 通过Push Kit创建、更新、结束实况窗
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/MrgtXG-yReqR1Ae2SB0Ckw/zh-cn_image_0000002834386341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/uwJ7HTjOTsC4RlwzTUTfTA/zh-cn_image_0000002810365120.png)
      
       
 -        
@@ -67,9 +67,9 @@
      
 实况窗更新效果示例图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/M7hhvk1JRwOyInUBm4YOHA/zh-cn_image_0000002805986652.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/DXax7I0wR4SNITv6y4hM_A/zh-cn_image_0000002838525019.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/vJJMKj4-T5uGpxJgcbdOqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/MUKOaW0FSzm2EMAX61l7TQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -97,7 +97,7 @@
      
 推送实况窗消息前您需要开通对应的场景权益，可参见[开通实况窗权益](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/liveview-formal-authority)完成权益的申请。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/YJkb2g-rQ6GtSHFXWuHiPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/TAxBzdH0Q3KbcCRIPnTJ5A/note_3.0-zh-cn.png)       
        
 必须要开通实况窗权益才可以通过Push Kit推送实况窗消息，无法通过添加白名单设备的方式进行调试。
       
@@ -342,6 +342,6 @@ push-type: 7
 - type：实况窗布局类型，有进度可视化类、强调文本类等。详情请参见[type](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#notificationdata)。
         
 - token：Push Token，可参见[获取Push Token](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-get-token)获取。         
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/llAFdyszRk2lfKTKBZdJ_Q/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4OfaGPnzRMmLiXDsRUeqBQ/note_3.0-zh-cn.png)           
            
 若发送的activityId对应的实况窗不存在（更新或结束实况窗的场景中），将限制使用该activityId发送实况窗消息24小时。

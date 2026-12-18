@@ -33,7 +33,7 @@ C：Channels，特征图通道，例如彩色RGB图像的Channels为3。
  
 如下图所示，以一张格式为RGB的图片为例，NCHW中，C排列在外层，实际存储的是“RRRRRRGGGGGGBBBBBB”，即同一通道的所有像素值顺序存储在一起；而NHWC中C排列在最内层，实际存储的则是“RGBRGBRGBRGBRGBRGB”，即多个通道的同一位置的像素值顺序存储在一起。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/scFmOtAXSDSZoBZxeCxBHA/zh-cn_image_0000002834466499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/gRzDtuPUQYqxJ8GnV2dmow/zh-cn_image_0000002810525280.png)
  
 尽管存储的数据相同，但不同的存储顺序会导致数据的访问特性不一致，因此即便进行同样的运算，相应的计算性能也会不同。
  
@@ -47,7 +47,7 @@ C1=(C+C0-1)/C0。如果结果不整除，向上取整。
  
 NHWC/NCHW -> NC1HWC0的转换过程为：将数据在C维度进行分割，变成C1份NHWC0/NC0HW，再将C1份NHWC0/NC0HW在内存中连续排列成NC1HWC0，其格式转换示意图如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/04lV7tZRQzO2UwRzuBgtBw/zh-cn_image_0000002806146746.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/HYsME0HWQkGKbLOODfqeTg/zh-cn_image_0000002838485213.png)
  
 
 - 
@@ -73,7 +73,7 @@ Tensor.reshape([N, C1, C0, H, W]).transpose([0, 1, 3, 4, 2])
 
 FRACTAL_NZ是分形格式，如Feature Map的数据存储，在cube单元计算时，输出矩阵的数据格式为NW1H1H0W0。整个矩阵被分为（H1*W1）个分形，按照column major排布，形状如N字形；每个分形内部有（H0*W0）个元素，按照row major排布，形状如z字形。考虑到数据排布格式，将NW1H1H0W0数据格式称为Nz（大N小z）格式。其中，H0，W0表示一个分形的大小，示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/5GbWMUcKRGyZvFcFUUobgA/zh-cn_image_0000002834386509.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/haD1pVTrT3yHMctITcAoNg/zh-cn_image_0000002810365286.png)
  
 ND –> FRACTAL_NZ的变换过程为：
  
@@ -89,7 +89,7 @@ FRACTAL_Z是用于定义卷积权重的数据格式，由FT Matrix（FT：Filter
  
 数据有两层Tiling，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/xHueH0IYTjKUCVgeEmM7RA/zh-cn_image_0000002805986818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/cQQOu3fPTkmyIWn-aEPniw/zh-cn_image_0000002838525185.png)
  
 第一层与Cube的Size相关，数据按照列的方向连续（小n）；第二层与矩阵的Size相关，数据按照行的方向连续（大Z）。
  

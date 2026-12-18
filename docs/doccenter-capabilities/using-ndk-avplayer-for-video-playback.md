@@ -12,7 +12,7 @@
     
 播放状态变化示意图：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/J3lWNrruQxiswyZZcO-ufA/zh-cn_image_0000002834465751.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/UMqZIDrOSoaSjNqgP1lYzw/zh-cn_image_0000002810524538.png)
     
 状态的详细说明请参考[AVPlayerState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avplayer-base-h#avplayerstate)。当播放处于AV_PREPARED/AV_PLAYING/AV_PAUSED/AV_COMPLETED状态时，播放引擎处于工作状态，这需要占用系统较多的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源利用。
     

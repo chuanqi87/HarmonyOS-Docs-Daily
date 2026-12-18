@@ -10,7 +10,7 @@
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以通过该组件更灵活地控制树视图的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4h1FKmcYSF-HpXa7HnMuLQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/-OvZHwbrQmO2mvJBzkatDg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -1083,7 +1083,7 @@ struct TreeViewV2Demo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/za0pXZLER4eohGe4LhPsKw/zh-cn_image_0000002834467505.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/amNvx5D5SQ2gcLPt2vwwdg/zh-cn_image_0000002810526274.png)
     
     
      []()[]()     
@@ -1300,4 +1300,4 @@ struct TreeViewV2Demo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/t_7oniM5R5u1kErw7ARdFg/zh-cn_image_0000002806147752.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/gBahsZYDTIiPG9WbAip_Rg/zh-cn_image_0000002838486207.png)

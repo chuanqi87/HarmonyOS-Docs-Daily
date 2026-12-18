@@ -6,7 +6,7 @@
 
 现象描述
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/K90KgggJQ4mFFK1mbo0PMg/zh-cn_image_0000002834386381.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Gyb_ixkuTkeqrJuL9PVgrA/zh-cn_image_0000002810365160.jpg)
  
 解决措施
  

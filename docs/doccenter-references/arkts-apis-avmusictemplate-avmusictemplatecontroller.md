@@ -6,7 +6,7 @@
     
 音频模板控制器，可以获得音频模板控制器唯一的标识，用于与接入音频模板的媒体应用数据交互。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/8DpP8x80QyGQzeMs4omm-A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/KSbTJz2PSMuEUpPCnkMCLw/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 23开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -97,7 +97,7 @@ export class ControllerManager {
   public async queryMainTabs(): Promise<avMusicTemplate.MediaTab[]> {
     let tabs: avMusicTemplate.MediaTab[] = [];
     if (!this.controller) {
-      console.info(TAG, 'queryMainTabs: controller is undefined')
+      console.error(TAG, 'queryMainTabs: controller is undefined')
       return tabs;
     }
     try {
@@ -1328,7 +1328,7 @@ export class ControllerManager {
       let dialogInfo: avMusicTemplate.DialogInfo | undefined =
         await this.controller?.requestDialogInfo(actionType, actionInfo);
       if (!dialogInfo?.dialogId || dialogInfo?.dialogId === '') {
-        console.info(TAG, 'requestDialogInfo fail')
+        console.error(TAG, 'requestDialogInfo fail')
         return undefined;
       }
       console.info('Succeeded in requesting dialog info.');
@@ -1417,7 +1417,7 @@ export class ControllerManager {
       let dialogInfo: avMusicTemplate.DialogInfo | undefined =
         await this.controller?.handleMemberPurchase(memberPurchaseInfo);
       if (!dialogInfo?.dialogId || dialogInfo?.dialogId === '') {
-        console.info(TAG, 'handleMemberPurchase fail')
+        console.error(TAG, 'handleMemberPurchase fail')
         return undefined;
       }
       console.info('Succeeded in handling member purchase.');

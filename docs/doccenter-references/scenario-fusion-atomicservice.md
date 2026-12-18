@@ -84,7 +84,7 @@ import { atomicService } from '@kit.ScenarioFusionKit';
  | osFullName  | string  | 否  | 是  | 系统版本。 
  
  | fontSizeSetting  | number  | 否  | 是  | 
-显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/kCJkR4zbTIeJNPlcf7StHA/zh-cn_image_0000002834468301.png)
+显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/2D360WFrQv2rpxFn_BI9Gg/zh-cn_image_0000002810527062.png)
  
 该参数为浮点数，受[densityDPI](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#display)范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的[densityDPI](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#display)。
   
@@ -256,7 +256,7 @@ type SystemInfoType = 'brand' | 'deviceModel' | 'screenWidth' | 'screenHeight' |
  | 'osFullName'  | 系统版本。 
  
  | 'fontSizeSetting'  | 
-显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/eULDCBG5S-OZedKTBtwplA/zh-cn_image_0000002806148544.png)
+显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/YfpsVWLLSy6GNLUq9bgIcg/zh-cn_image_0000002838486995.png)
  
 该参数为浮点数，受[densityDPI](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#display)范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的[densityDPI](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#display)。
   
@@ -319,7 +319,7 @@ getSystemInfoSync(properties?: Array<SystemInfoType>): SystemInfo
  
 调用该方法获取设备、网络状态、屏幕、语言、主题等系统信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Ls8MDPEESOe5nXq_NSkoCg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/_SS_gBNNRt6XFwgOPOX5cg/note_3.0-zh-cn.png) 
  
 在多线程中调用getSystemInfoSync接口时，请勿获取theme、windowWidth、windowHeight、statusBarHeight和screenSafeArea的信息，可能会引发空指针问题导致程序异常终止。
   
@@ -412,7 +412,7 @@ getSystemInfo(properties?: Array<SystemInfoType>): Promise<SystemInfo>
  
 调用该方法获取设备、网络状态、屏幕、语言、主题等系统信息，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/h2MvDZPQSByzj6VfVaMWiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Oo87EqmlRSW4MLGUohwFSw/note_3.0-zh-cn.png) 
  
 在多线程中调用getSystemInfo接口时，请勿获取theme、windowWidth、windowHeight、statusBarHeight和screenSafeArea的信息，可能会引发空指针问题导致程序异常终止。
   

@@ -10,9 +10,9 @@
  
 您的应用可以读取已安装应用证书凭据的证书链，及使用对应私钥进行签名，但不能读取私钥数据（保护私钥数据的安全）。应用证书凭据的公私钥对存储在[Universal Keystore Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-overview)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/3fLWMqoEQbulOl29cU7o2Q/zh-cn_image_0000002834465431.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/HfWbDI0OTYe8U3QqWoCNHg/zh-cn_image_0000002810524220.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/I9TzkUlHT5K3NrO94DNPmA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/z1VmmGaNTRqbvYivjZmBlA/note_3.0-zh-cn.png) 
  
 本开发指导需使用API版本11及以上版本SDK。
   
@@ -55,7 +55,7 @@ import { util } from '@kit.ArkTS';
   
 installPrivateCertificate接口还需要输入证书凭据别名，用于区分不同的应用证书凭据。如果应用使用相同的别名再次安装应用证书凭据，证书管理服务将覆盖并更新已安装的应用证书凭据数据。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/L75QY3zsRRueoO3UKZWlDA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/4-GFyRKWRBep8n76qUzZPA/note_3.0-zh-cn.png) 
   
 应用证书凭据功能当前仅支持RSA、ECC及SM2算法类型的证书和私钥。
   
@@ -95,7 +95,7 @@ installPrivateCertificate接口当前只支持P12格式的密钥库文件。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/oaLTfkVISa6WTXGvD5P5Kw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/glBcztZqTiCMc-v8oNrJkg/note_3.0-zh-cn.png) 
   
 签名、验签操作支持的参数组合，详见HUKS声明的[签名/验签介绍及算法规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-signing-signature-verification-overview)中RSA、ECC及SM2的描述。
   

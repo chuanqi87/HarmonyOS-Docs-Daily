@@ -69,9 +69,9 @@
                
           | 参数          | 是否必选          | 参数类型          | 描述        
                       
-          | purchaseOrderId          | 是          | String          | 具体一笔订单中对应的购买订单号ID。最大长度256。        
+          | purchaseOrderId          | 是          | String          | 该订阅最新一笔订单对应的购买订单号ID。最大长度256。        
         
-          | purchaseToken          | 是          | String          | 商品的购买Token，发起购买和查询订单信息均会返回。最大长度256。        
+          | purchaseToken          | 是          | String          | 该订阅最新一笔订单的购买Token，发起购买和查询订单信息均会返回。最大长度256。        
              
      
     
@@ -81,7 +81,7 @@
      
 更多语言及详细的代码示例，请参考[IAP Kit-Sample-ServerDemo](https://gitcode.com/HarmonyOS_Samples/iapkit-sample-serverdemo)。
      
-```json
+```http
 POST /subscription/harmony/v1/application/subscription/status/query
 Content-Type: application/json;charset=UTF-8
 Authorization: Bearer ***.***.***
@@ -306,7 +306,7 @@ Accept: application/json
      []()[]()     
 #### 响应示例
      
-```json
+```http
 HTTP/1.2 200 OK
 Content-Type: application/json;charset=UTF-8
 {

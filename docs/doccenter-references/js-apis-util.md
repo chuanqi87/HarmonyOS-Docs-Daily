@@ -6,9 +6,11 @@
     
 该模块主要提供常用的工具函数，实现字符串编解码（[TextEncoder](#textencoder)，[TextDecoder](#textdecoder)）、有理数运算（[RationalNumber8+](#rationalnumber8)）、缓冲区管理（[LRUCache9+](#lrucache9)）、范围判断（[ScopeHelper9+](#scopehelper9)）、Base64编解码（[Base64Helper9+](#base64helper9)）、内置对象类型检查（[types8+](#types8)）、对方法进行插桩和替换（[Aspect11+](#aspect11)）、虚拟机维测能力（[ArkTSVM23+](#arktsvm23)）、二进制流解码（[StringDecoder12+](#stringdecoder12)）、堆内存阈值配置（[HeapMemoryThreshold24+](#heapmemorythreshold24)）等功能。此外还提供获取对象Hash值（[util.getHash12+](#utilgethash12)）、获取主线程栈追踪信息（[util.getMainThreadStackTrace20+](#utilgetmainthreadstacktrace20)）等工具函数。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/J5W6Jc3bT8O6RljHqDyHGA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/nNeo-i2AROaW6FAGpmlG6w/note_3.0-zh-cn.png)      
       
-本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+       
+- 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+      
      
     
     
@@ -220,7 +222,7 @@ callbackWrapper(original: Function): (err: Object, value: Object)=>void
      
 对异步函数进行回调化处理，回调中第一个参数是拒绝原因（如果Promise已解决，则为null），第二个参数是已解决的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/6xvuQqt0QU6JJ5AlNMc0-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/2Bm8rVv7TUW5fE7x-DYFKg/note_3.0-zh-cn.png)       
        
 该接口要求参数original必须是异步函数类型。如果传入的参数不是异步函数，不会进行拦截，但是会输出错误信息："callbackWrapper: The type of Parameter must be AsyncFunction"。
        
@@ -474,7 +476,7 @@ printf(format: string, ...args: Object[]): string
      
 通过式样化字符串对输入的内容按特定格式输出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/uRRZWUeZTz6SBN2ARAqTnA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/VOY7B_zJTde5F3zigmxKKw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[util.format9+](#utilformat9)替代。
       
@@ -520,7 +522,7 @@ getErrorString(errno: number): string
      
 获取系统错误码对应的详细信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/BoYUannfTwKeJKjIY5kVEw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/GezYT1qlQ-OlC4LJwnCSLg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[util.errnoToString9+](#utilerrnotostring9)替代。
       
@@ -565,7 +567,7 @@ promiseWrapper(original: (err: Object, value: Object) => void): Object
      
 接收一个采用“错误优先”回调模式的函数，即以(err, value) => callback作为最后一个参数，并返回其Promise函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/NzW11SKoTG-QmuUVZnYUcQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/VW4gvrRiRgiqEL0tGy1tmg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，此接口不可用，建议使用[util.promisify9+](#utilpromisify9)替代。
       
@@ -765,7 +767,7 @@ static getAllVMHeapMemoryInfo(): Promise<HeapMemoryInfo[]>
      
 接口获取到的堆包含两种类型：local堆，即应用进程中每个ArkTS线程独有的虚拟机堆；shared堆，即应用进程中所有ArkTS线程共享的虚拟机堆。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/7J3ZK3w0Q1m68NlESoJhwg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Otv9dlM7SRaPRwOZTQP_og/note_3.0-zh-cn.png)       
        
 此接口在执行时会暂停所有VM线程运行以获取内存信息。由于需要等待所有VM线程暂停，高负载场景下调用此接口的耗时可能较高。
       
@@ -1491,7 +1493,7 @@ decodeToString(input: Uint8Array, options?: DecodeToStringOptions): string
      
 将输入参数解码后输出对应文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/gov3C8QJS1y66vU5iI_H9g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/V18RWihfRjqpLnHQ4dnpsQ/note_3.0-zh-cn.png)       
        
 该接口会正常解析值为\0的字节，将其转换为Unicode字符\u0000（空字符），不会导致解码中断或错误。
       
@@ -1568,7 +1570,7 @@ decodeWithStream(input: Uint8Array, options?: DecodeWithStreamOptions): string
      
 将输入参数解码后输出对应文本。当input是一个空数组时，返回undefined。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/A1F_FjxyRBWjEUNI8VfTlw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/oSXtnBuaQYCJO00SrtQrBA/note_3.0-zh-cn.png)       
        
 从API version 9开始支持，从API version 12开始废弃，建议使用[decodeToString12+](#decodetostring12)替代。
       
@@ -1632,7 +1634,7 @@ constructor(encoding?: string, options?: { fatal?: boolean; ignoreBOM?: boolean 
      
 TextDecoder的构造函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/FkI6jj4nQgGwpxgJb7pxsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/wVOe2A1rQqyRjiLA8YVqTw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[create9+](#create9)替代。
       
@@ -1678,7 +1680,7 @@ decode(input: Uint8Array, options?: { stream?: false }): string
      
 通过输入参数解码后输出对应文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/wc3e-TYHSP-xu_oxrVyysg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/hFTExy8DQSmoSI6d_vwoBg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[decodeToString12+](#decodetostring12)替代。
       
@@ -1971,7 +1973,7 @@ encodeInto(input: string, dest: Uint8Array): { read: number; written: number }
      
 将生成的utf-8编码文本写入dest数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/YyImvuKEQZyX6CukhigbKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/NgfguAvKTxOTYrAwwTmYeQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[encodeIntoUint8Array9+](#encodeintouint8array9)替代。
       
@@ -2020,7 +2022,7 @@ encode(input?: string): Uint8Array
      
 将输入字符串编码后输出对应的Uint8Array字节数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/rdsFk9cBT962UaM7sLKu9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/P868iVVaT7GKT9GcHAPE-Q/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[encodeInto9+](#encodeinto9)替代。
       
@@ -2089,7 +2091,7 @@ static parseRationalNumber(numerator: number,denominator: number): RationalNumbe
      
 创建具有给定分子和分母的RationalNumber实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/-rawIPMoSOCCE464dWmgZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/QWSW3LdST4ebe2INJl2ldA/note_3.0-zh-cn.png)       
        
 该接口要求参数numerator和denominator必须是整数类型。如果传入的参数是小数类型，不会进行拦截，但是会输出错误信息："parseRationalNumber: The type of Parameter must be integer"。
       
@@ -2135,7 +2137,7 @@ static createRationalFromString(rationalString: string): RationalNumber
      
 使用给定的字符串创建RationalNumber对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/g7LsJqIZQiK0vtHzw1jAog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ZT2QxGWCRg6CxSQJQSFoZg/note_3.0-zh-cn.png)       
        
 该接口要求参数rationalString是字符串格式。如果传入的参数是小数类型字符串格式，不会进行拦截，但是会输出错误信息："createRationalFromString: The type of Parameter must be integer string"。
       
@@ -2313,7 +2315,7 @@ static getCommonFactor(number1: number, number2: number): number
      
 获取两个整数的最大公约数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/02keFLdGS1ikVamPtGdsBg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/dNA0MuocSXO0flihoOkE6g/note_3.0-zh-cn.png)       
        
 该接口要求参数number1和number2必须是整数类型。如果传入的参数是小数类型，不会进行拦截，但是会输出错误信息："getCommonFactor: The type of Parameter must be integer"。
       
@@ -2601,7 +2603,7 @@ constructor(numerator: number,denominator: number)
      
 RationalNumber的构造函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/vQcrC1nNSla-tV0bRrBX6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/n-lmrQzUQnKhQaYuW1hOYg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[parseRationalNumber9+](#parserationalnumber9)替代。
       
@@ -2635,7 +2637,7 @@ compareTo(another: RationalNumber): number​
      
 比较当前的RationalNumber对象与给定的对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/IjrOpC7xQCGYHCPYKXNOsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/1Zh66yAzRtOrxoEd2McBLw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[compare9+](#compare9)替代。
       
@@ -2681,7 +2683,7 @@ static getCommonDivisor(number1: number,number2: number): number
      
 获取两个指定整数的最大公约数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/rv8GO5LjRvaQL0rQtmCkqA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/w0kAYmNsQSKS27-kV2HseQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[getCommonFactor9+](#getcommonfactor9)替代。
       
@@ -3319,7 +3321,7 @@ afterRemoval(isEvict: boolean, key: K, value: V, newValue: V): void
      
 删除值后执行后续操作，这些操作由开发者自行实现。本接口会在删除操作时被调用，如[get9+](#get9)、[put9+](#put9)、[remove9+](#remove9)、[clear9+](#clear9)、[updateCapacity9+](#updatecapacity9)接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/g7ZFa5o6TtKL2Y8XCHQD3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/jqu-1ctZRbqccTgRHRXE7w/note_3.0-zh-cn.png)       
        
 若此回调方法在[clear9+](#clear9)、[updateCapacity9+](#updatecapacity9)接口调用之后触发执行，传入的key和value参数类型为MapIterator，可参照示例二进行后续操作。
       
@@ -5233,7 +5235,7 @@ console.info("result = " + result);
 // 输出结果：result = true
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/TqoLB_xPRD2hySJt-pCHqw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/PbMiYfr2SwWZRG-ie0zXTw/note_3.0-zh-cn.png)       
        
 该接口无法对AsyncGenerator Function进行有效判断，建议通过获取函数的constructor.name属性与'AsyncGeneratorFunction'做判等的方式替代。
        
@@ -5277,7 +5279,7 @@ isBooleanObject(value: Object): boolean
      
 检查value是否为Boolean对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/vYrfNXTUS-a17bO1AW_k2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/63e6AzsGT7yj9f0ARxcUQw/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 14开始废弃。没有替代接口。
       
@@ -5324,7 +5326,7 @@ isBoxedPrimitive(value: Object): boolean
      
 检查value是否为Boolean、Number、String或Symbol对象类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/0ERfrU4RQmWJas2TAMKsDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/w7TfwFQMRvePROUqElNieA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 14开始废弃，没有替代接口。
       
@@ -5655,7 +5657,7 @@ console.info("result = " + result);
 // 输出结果：result = true
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/MTPfPW8nRey9gdnJwX3xsQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/xFMq1A8NTj-hX0t8W_gIew/note_3.0-zh-cn.png)       
        
 该接口无法对AsyncGenerator Function进行有效判断，建议通过获取函数的constructor.name属性与'AsyncGeneratorFunction'做判等的方式替代。
       
@@ -5983,7 +5985,7 @@ isNumberObject(value: Object): boolean
      
 检查value是否为Number对象类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/o8J-GZALQoar8-lrlfI1rg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/0DbnvWk1TOq8uuvxwxy5cg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 14开始废弃，没有替代接口。
       
@@ -6241,7 +6243,7 @@ isStringObject(value: Object): boolean
      
 检查value是否为String对象类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/bJ2Ejd8_Q5q_F8B6VgQF5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/rhLLql1GThqryd12BnwLtQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 14开始废弃，没有替代接口。
       
@@ -6288,7 +6290,7 @@ isSymbolObject(value: Object): boolean
      
 检查value是否为Symbol对象类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Rm5IYTs9Q_qoy0Pb-yzWcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/KltHluqoS4eRRoLgYqOKCA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 14开始废弃，没有替代接口。
       
@@ -6803,7 +6805,7 @@ console.info("result = " + result);
      
 AutoFinalizer是一个接口类，用于在ArkTS对象释放时提供回调。通过实现回调接口，开发者可自定义对象被回收时自动触发的资源清理逻辑。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/uYuqNub_QleDINlwALO3sg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/N-OmRd1_RMqCBHxoj3p-QA/note_3.0-zh-cn.png)       
        
 AutoFinalizer<T>需要和AutoFinalizerCleaner<T>一起使用，只实现该接口类没有任何功能。
       
@@ -6882,7 +6884,7 @@ const device = new DeviceManageViewModel("test");
      []()[]()     
 #### LruBuffer(deprecated)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/-C2HLbirQEyhgxxrbs5CyQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/j_qZvfuIQWShdO3Y1QRB3g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache9+](#lrucache9)替代。
       
@@ -6923,7 +6925,7 @@ constructor(capacity?: number)
      
 构造函数用于创建一个新的LruBuffer实例，默认容量为64。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/kB4oc1N-TxKp42EzZg6Stg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/t9PqjvJORjqH4LvZOQy88A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.constructor9+](#constructor9-3)替代。
       
@@ -6955,7 +6957,7 @@ updateCapacity(newCapacity: number): void
      
 将缓冲区容量更新为指定容量，如果newCapacity小于或等于0，则抛出异常。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/BLCQ7e14RzyJtolqzEHVPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/ZzWTo4V4SaeEnQ5aXPdXgQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.updateCapacity9+](#updatecapacity9)替代。
       
@@ -6988,7 +6990,7 @@ toString(): string
      
 返回对象的字符串表示形式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/tTUXq8nDTq2UNQDyMM4uAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/COGZFZ_ORZG9tl18f_LZOw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.toString9+](#tostring9)替代。
       
@@ -7026,7 +7028,7 @@ getCapacity(): number
      
 获取当前缓冲区的容量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/sMp4HlFZRlSkKHoeK5LoYg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/tO9KxHXuQim7F4J5SdZXBg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.getCapacity9+](#getcapacity9)替代。
       
@@ -7061,7 +7063,7 @@ clear(): void
      
 清除当前缓冲区中的键值对，后续调用[afterRemoval](#afterremoval9)方法执行操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/WONwfINkSwuOLTDOQFm1AA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/7gOps5d4S8aPLDgjCetYWQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.clear9+](#clear9)替代。
       
@@ -7086,7 +7088,7 @@ getCreateCount(): number
      
 获取createDefault()返回值的次数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Q_AFD3G2QSOtejfC4yB-fA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/CEh1APZRQDC3S65MUGa7FA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.getCreateCount9+](#getcreatecount9)替代。
       
@@ -7122,7 +7124,7 @@ getMissCount(): number
      
 获取查询值不匹配的次数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/JhJOTuttT1OSURW6vbTFxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/7oGgF8p8SlKY8RARsWZEoA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.getMissCount9+](#getmisscount9)替代。
       
@@ -7159,7 +7161,7 @@ getRemovalCount(): number
      
 获取从缓冲区中逐出值的次数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/LvmV--yeSk2YhVecZ-CKJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/QT9pxfLgRWW-9Y2x0deb6A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.getRemovalCount9+](#getremovalcount9)替代。
       
@@ -7197,7 +7199,7 @@ getMatchCount(): number
      
 获取查询值匹配成功的次数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/15P2KjyOQk6j98nJf74Uog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Q-McrQDPQMCZKnJs-KER2g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.getMatchCount9+](#getmatchcount9)替代。
       
@@ -7234,7 +7236,7 @@ getPutCount(): number
      
 获取将值添加到缓冲区的次数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/g5oQunZfQsOUXnZO67Yj0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/2LUoWejpSO6D53BgvbLWfQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.getPutCount9+](#getputcount9)替代。
       
@@ -7270,7 +7272,7 @@ isEmpty(): boolean
      
 检查当前缓冲区是否为空。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/yCtX5YGLRP6YdlpqH3ZV5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/5P68Y7h8QIah9kf5MymKZA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.isEmpty9+](#isempty9)替代。
       
@@ -7306,7 +7308,7 @@ get(key: K): V | undefined
      
 返回键对应的值。当键不在缓冲区中时，返回undefined。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/B9qmL0iiQZegKQXsELP0IQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/jTtV8XLSS-W0Jy2TBnDH7A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.get9+](#get9)替代。
       
@@ -7352,7 +7354,7 @@ put(key: K,value: V): V
      
 将键值对添加到缓冲区。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Ohp3f1rmQ1ajG8BZZ2VAAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/u-6Um2PcQpej4Uf_-b8UWA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.put9+](#put9)替代。
       
@@ -7399,7 +7401,7 @@ values(): V[]
      
 获取当前缓冲区中所有值从最近访问到最近最少访问的顺序列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/_S5Kr63TSDGo-u2sL03HLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/XcSPI6N7T4aMUHTcLciUEA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.values9+](#values9)替代。
       
@@ -7437,7 +7439,7 @@ keys(): K[]
      
 获取当前缓冲区中所有键从最近访问到最近最少访问的升序列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/tOqQSY7DR6ezSVosGswNAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/NMW6askYRyueLLmkH7ktbw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.keys9+](#keys9)替代。
       
@@ -7473,7 +7475,7 @@ remove(key: K): V | undefined
      
 删除当前缓冲区中指定的键及其关联的值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/GxqXiNgcTCKTF7VstJ0EvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/1GNF5phrQf-kupxE0cA1lg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.remove9+](#remove9)替代。
       
@@ -7519,7 +7521,7 @@ afterRemoval(isEvict: boolean,key: K,value: V,newValue: V): void
      
 删除值后执行后续操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/A_Apy0l0RPyPlB7ZSaYWkQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LM0AvX5vQ_q1m-jsZlWQ2A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.afterRemoval9+](#afterremoval9)替代。
       
@@ -7576,7 +7578,7 @@ contains(key: K): boolean
      
 检查当前缓冲区是否包含指定的键。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/jhnaRmMlQhe1AuU8kkYgFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/F6h-7zdvSMuSczmZfzUIbw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.contains9+](#contains9)替代。
       
@@ -7622,7 +7624,7 @@ createDefault(key: K): V
      
 当缓冲区中未匹配到指定键时，执行后续处理逻辑，参数表示未匹配到的键，返回与该键关联的值，默认返回undefined。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/7qwhKUFKR8iEq3I_cojRUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/pBBb5YqQTrqwPwqbSQfplA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.createDefault9+](#createdefault9)替代。
       
@@ -7665,7 +7667,7 @@ entries(): IterableIterator<[K, V]>
      
 允许迭代包含在这个对象中的所有键值对。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/luE3yoj9TO63K7SEvURREw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/E6lEjdXRTcq9MFd_M8SU6A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.entries9+](#entries9)替代。
       
@@ -7699,7 +7701,7 @@ let result = pro.entries();
      
 返回一个键值对形式的二维数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/tdU96IUYQaCDmsOpXeY1hA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/yHDh-zSKTrajbQwHkRTETw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache.[Symbol.iterator]9+](#symboliterator9)替代。
       
@@ -7729,7 +7731,7 @@ let result = pro[Symbol.iterator]();
      []()[]()     
 #### Scope(deprecated)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/JlfI_tfyRMONlOmn550Ypg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/LT2Kui9oQeK61zfix0iB5Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper9+](#scopehelper9)替代。
       
@@ -7743,7 +7745,7 @@ constructor(lowerObj: ScopeType, upperObj: ScopeType)
      
 创建指定下限和上限的作用域实例，并返回一个Scope对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/HMJemSbFQ7aEFhrhIiOQaw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/qPoOZyUqTAyfQ24Rz28MBQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.constructor9+](#constructor9-4)替代。
       
@@ -7801,7 +7803,7 @@ toString(): string
      
 该字符串化方法返回一个包含当前范围的字符串表示形式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/WBjBe6XNTSep1HQxhhHF2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/j7BqVLT4QzaWUu525GCaTw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.toString9+](#tostring9-1)替代。
       
@@ -7858,7 +7860,7 @@ intersect(range: Scope): Scope
      
 获取给定范围和当前范围的交集。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/N6R8CiPMTsWM7QLkuSq4Sw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/GGbzvuO5S2GS9GrY0cJKaA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.intersect9+](#intersect9)替代。
       
@@ -7928,7 +7930,7 @@ intersect(lowerObj:ScopeType,upperObj:ScopeType):Scope
      
 获取当前范围与给定下限和上限范围的交集。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/zJE6wZ54Q0Og8_ySHHTFWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/25p8zZ8qRACE75Q3UvIr6g/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.intersect9+](#intersect9-1)替代。
       
@@ -7999,7 +8001,7 @@ getUpper(): ScopeType
      
 获取当前范围的上限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/Jr132psITbaKG2D-MOdybg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/yer8iLiBS4K6VO9qrvyKpQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.getUpper9+](#getupper9)替代。
       
@@ -8056,7 +8058,7 @@ getLower(): ScopeType
      
 获取当前范围的下限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/La-JTKasSmWzGtqYphJ25g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/muzXD3cFT9CI8bgg90Bjdg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.getLower9+](#getlower9)替代。
       
@@ -8113,7 +8115,7 @@ expand(lowerObj: ScopeType,upperObj: ScopeType): Scope
      
 创建并返回包括当前范围和给定下限和上限的并集。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/1eJNz7v-QaqoLKKLXpHIsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/7bnZlOVVS2iwLCpKsKEN6A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.expand9+](#expand9)替代。
       
@@ -8184,7 +8186,7 @@ expand(range: Scope): Scope
      
 创建并返回包括当前范围和给定范围的并集。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Kqx-1KizS12OBG3bHTx5Kw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/pvBBNY7VQR25LhgnLa4oyQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.expand9+](#expand9-1)替代。
       
@@ -8254,7 +8256,7 @@ expand(value: ScopeType): Scope
      
 创建并返回包括当前范围和给定值的并集。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Y3DgDqjGRhWmggJ6U1A-oA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/dNYKPhXZTfK53Eq1EDpQuw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.expand9+](#expand9-2)替代。
       
@@ -8322,7 +8324,7 @@ contains(value: ScopeType): boolean
      
 检查给定value是否包含在当前范围内。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/eoVI94CLS0WX2e5j8lHKww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/DKlYkT0MSSyyfZJk6_HMag/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.contains9+](#contains9-1)替代。
       
@@ -8390,7 +8392,7 @@ contains(range: Scope): boolean
      
 检查给定range是否在当前范围内。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/5LXHpjJhQpeZ05Vhk3ZvSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/8WMYhsqZTIyrYY81l0szFg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.contains9+](#contains9-2)替代。
       
@@ -8460,7 +8462,7 @@ clamp(value: ScopeType): ScopeType
      
 将给定值限定到当前范围内。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/RltJg0hAQgKeP0YGgBjtag/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/FQHZJOJLT1iYSy3y67KZwg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper.clamp9+](#clamp9)替代。
       
@@ -8524,7 +8526,7 @@ console.info("result = " + result);
      []()[]()     
 #### Base64(deprecated)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/2ptfkZDYQI6DUj4kZ7AuHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/R_dDlpvxSWWuu0zC2twsgg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[Base64Helper9+](#base64helper9)替代。
       
@@ -8538,7 +8540,7 @@ constructor()
      
 Base64的构造函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/cJZE_R5DS1WLaBV3d41PpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Jjg5Miq1R6eOasjZB36ZjA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[Base64Helper.constructor9+](#constructor9-5)替代。
       
@@ -8560,7 +8562,7 @@ encodeSync(src: Uint8Array): Uint8Array
      
 将输入的Uint8Array字节数组进行Base64编码，返回编码后的Uint8Array数组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Eo4uQbAORZaWtTWjDQLUrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/iOHxb5g3QLu3CseA4-Ry_w/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[Base64Helper.encodeSync9+](#encodesync9)替代。
       
@@ -8606,7 +8608,7 @@ encodeToStringSync(src: Uint8Array): string
      
 将输入的Uint8Array字节数组进行Base64编码，返回编码后的字符串结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/WkLYkCERQMuzd95K0aqqNA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/bBoN_hJsQYunf13ymmlPQw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[Base64Helper.encodeToStringSync9+](#encodetostringsync9)替代。
       
@@ -8652,7 +8654,7 @@ decodeSync(src: Uint8Array | string): Uint8Array
      
 通过输入参数解码后输出对应文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/TyYhSfRMRHiC8dAxBkCh2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/3_SIoh6iQcOVScwQTjCrPA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[Base64Helper.decodeSync9+](#decodesync9)替代。
       
@@ -8698,7 +8700,7 @@ encode(src: Uint8Array): Promise<Uint8Array>
      
 通过输入参数异步编码后输出对应文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ajS9IXmeT6ebwpb7aw9Z2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/i5z1dtNEQee9K-K9oiHO1Q/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[Base64Helper.encode9+](#encode9)替代。
       
@@ -8745,7 +8747,7 @@ encodeToString(src: Uint8Array): Promise<string>
      
 通过输入参数异步编码后输出对应文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/_B72faOIRYalqVbfgHNLYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/BoWooOrEQN-Y8Z39DzQnAg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[Base64Helper.encodeToString9+](#encodetostring9)替代。
       
@@ -8792,7 +8794,7 @@ decode(src: Uint8Array | string): Promise<Uint8Array>
      
 将输入参数异步解码后输出对应文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/lwWJMUrRRdSl0m4kpzGiSA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/7QDVqSRVS9OgHQfi_w0vAA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[Base64Helper.decode9+](#decode9)替代。
       

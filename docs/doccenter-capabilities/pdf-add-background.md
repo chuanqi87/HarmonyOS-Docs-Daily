@@ -6,7 +6,7 @@
     
 对指定页面添加背景图片或背景颜色，并设置大小、旋转、透明度和位置等属性，支持图片格式：PNG、BMP、JPEG。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/wr3UlQ9nTSSW0JVAwT8l0w/zh-cn_image_0000002806146556.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/46aIVGWqS2KqUyfDtqeC9g/zh-cn_image_0000002838485023.png)
     
      []()[]()     
 #### 接口说明
@@ -21,7 +21,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Z5JjvAS9RC-HXA3YI74urQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-eMEcASKSBSg-xrnFv74Hw/caution_3.0-zh-cn.png)       
        
 [addBackground](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfservice#addbackground)方法属于耗时业务，需要遍历每一页去添加背景，添加页面较多时建议放到线程里去处理。
       

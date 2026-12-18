@@ -6,7 +6,7 @@
     
 本模块为应用程序提供网络防火墙能力。应用程序可以对机器进行防火墙规则设置和查询。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/k1176OBZTiyVn-7PRuBhFg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/WloECRtgSNiRvRk5aVN_Fg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 15开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -27,7 +27,7 @@ setNetFirewallPolicy(userId: number, policy: NetFirewallPolicy): Promise<void>
      
 设置系统用户ID的防火墙策略，包含防火墙开关状态，默认的出站/入站行为（允许/阻止）。支持不同的系统用户ID配置不同的防火墙策略。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/UJ-5nFAaSGSFJZVbPeI8eA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/TS7NJ8FaTGKuWMWXAd780g/note_3.0-zh-cn.png)       
        
 同一系统用户下，多应用调用该接口下发策略，会以最新下发的策略为准。
       
@@ -174,14 +174,14 @@ addNetFirewallRule(rule: NetFirewallRule): Promise<number>
      
 添加系统用户ID的防火墙规则，目前支持的规则类型有：IP、Domain、DNS。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/OD-kQkIyQmSfN150AsCd4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/ezRaQlvXRIGf__n5ga2iTw/note_3.0-zh-cn.png)       
        
         
 -          
-防火墙规则优先级说明（[setNetFirewallPolicy](#netfirewallsetnetfirewallpolicy)和[addNetFirewallRule](#netfirewalladdnetfirewallrule)无调用顺序要求）：
+防火墙规则优先级说明（[setNetFirewallPolicy()](#netfirewallsetnetfirewallpolicy)和[addNetFirewallRule()](#netfirewalladdnetfirewallrule)无调用顺序要求）：
          
           
-- 调用[setNetFirewallPolicy](#netfirewallsetnetfirewallpolicy)设置默认策略为阻止，调用[addNetFirewallRule](#netfirewalladdnetfirewallrule)新增显式规则，规则优先级由高到低为：           
+- 调用[setNetFirewallPolicy()](#netfirewallsetnetfirewallpolicy)设置默认策略为阻止，调用[addNetFirewallRule()](#netfirewalladdnetfirewallrule)新增显式规则，规则优先级由高到低为：           
             
 - 显式阻止规则
             
@@ -191,7 +191,7 @@ addNetFirewallRule(rule: NetFirewallRule): Promise<number>
            
 
           
-- 调用[setNetFirewallPolicy](#netfirewallsetnetfirewallpolicy)设置默认策略为允许，调用[addNetFirewallRule](#netfirewalladdnetfirewallrule)新增显式规则，规则优先级由高到低为：           
+- 调用[setNetFirewallPolicy()](#netfirewallsetnetfirewallpolicy)设置默认策略为允许，调用[addNetFirewallRule()](#netfirewalladdnetfirewallrule)新增显式规则，规则优先级由高到低为：           
             
 - 显式允许规则
             
@@ -933,9 +933,9 @@ netFirewall.getNetFirewallRule(100, 1).then((rule: netFirewall.NetFirewallRule) 
      
 枚举类型，防火墙规则排序方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/JY_QTkpuSE6j7bVNlGElDA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/TvDwECbtQXyk2j_WrhgBoA/note_3.0-zh-cn.png)       
        
-[getNetFirewallRules](#netfirewallgetnetfirewallrules)接口，仅支持ORDER_BY_RULE_NAME字段。
+[getNetFirewallRules()](#netfirewallgetnetfirewallrules)接口，仅支持ORDER_BY_RULE_NAME字段。
       
      
      
@@ -1065,9 +1065,9 @@ IPv6：前缀。
      
 防火墙规则DNS信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/OZnLu8bOS-S9h9Gd3Xd-PQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/CC8Iat6-RKChyVVusAkkPQ/note_3.0-zh-cn.png)       
        
-当[addNetFirewallRule](#netfirewalladdnetfirewallrule)的入参rule.type配置为RULE_DNS时，该字段不能为空。
+当[addNetFirewallRule()](#netfirewalladdnetfirewallrule)的入参rule.type配置为RULE_DNS时，该字段不能为空。
       
      
      

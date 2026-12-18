@@ -15,7 +15,7 @@
      
 图1 全场景通知去重流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/9bV61OYuSVyKZX7BUf8j9g/zh-cn_image_0000002834466265.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/N-25WBX-Qyix54C0JgFTlA/zh-cn_image_0000002810525046.png)
     
     
      []()[]()     

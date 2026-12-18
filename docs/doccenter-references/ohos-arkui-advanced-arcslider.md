@@ -6,7 +6,7 @@
 
 弧形滑动条组件，通常用于在圆形屏幕的穿戴设备中快速调节设置值，如音量调节、亮度调节等应用场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/x5qD8kE7QYePqqPK3CqzAw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-E0awZ4hRJyQuldYpaQf1A/note_3.0-zh-cn.png) 
  
 
 - 该组件从API version 18开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -746,4 +746,4 @@ struct ArcSliderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/wGMVodHaQ66jB_QOPS1FpA/zh-cn_image_0000002834467063.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/tJlY83I3QyOC-hu9U0d5Jg/zh-cn_image_0000002810525834.gif)

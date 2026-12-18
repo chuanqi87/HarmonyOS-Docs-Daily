@@ -23,7 +23,7 @@ getDeviceToken(): Promise<string>
  
 获取本设备的DeviceToken。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/2wgU7I4xRH-pViVp759kVA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/todd8KFyRteDVSdt8bJwKg/caution_3.0-zh-cn.png) 
  
 该接口涉及端云协同，需要联网等耗时操作，因此不要在UI线程中执行，避免阻塞UI线程。
   
@@ -55,7 +55,7 @@ getDeviceToken(): Promise<string>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-deviceverify#section201-权限校验失败)  | has no permission. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-deviceverify#section201-权限校验失败)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [1003300005](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-devicesecurity-deviceverify#section1003300005-内部异常)  | 
 internal error. Possible causes: 1. IPC communication failed; 

@@ -1,64 +1,64 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-well-known-symbols)
 
-[]()[]()  
+[]()[]()   
 # 使用JSVM-API接口进行Well-known symbols相关开发
- 
- 
-[]()[]()
+   
+    
+     []()[]()     
 #### 简介
-
-JSVM-API中Well-known symbols相关接口可以通过不同API直接获取对应的11个Well-known symbols。
- 
-  
-[]()[]()
+     
+从API版本18开始，支持通过[OH_JSVM_GetSymbolToStringTag](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_getsymboltostringtag)等接口直接获取对应的11个JavaScript内建符号（Well-known symbols）。
+    
+    
+     []()[]()     
 #### 基本概念
-
+     
 在JSVM-API中，Well-known symbols相关接口能够给用户提供快速获取对应的11个Well-known symbols的能力。
- 
-  
-[]()[]()
+    
+    
+     []()[]()     
 #### 接口说明
- 
-
-
- | 接口  | 功能说明 
-  
- | OH_JSVM_GetSymbolToStringTag  | 等价于JS中的Symbol.toStringTag。 
- 
- | OH_JSVM_GetSymbolToPrimitive  | 等价于JS中的Symbol.toPrimitive。 
- 
- | OH_JSVM_GetSymbolSplit  | 等价于JS中的Symbol.split。 
- 
- | OH_JSVM_GetSymbolSearch  | 等价于JS中的Symbol.search。 
- 
- | OH_JSVM_GetSymbolReplace  | 等价于JS中的Symbol.replace。 
- 
- | OH_JSVM_GetSymbolMatch  | 等价于JS中的Symbol.match。 
- 
- | OH_JSVM_GetSymbolIsConcatSpreadable  | 等价于JS中的Symbol.isConcatSpreadable。 
- 
- | OH_JSVM_GetSymbolHasInstance  | 等价于JS中的Symbol.hasInstance。 
- 
- | OH_JSVM_GetSymbolUnscopables  | 等价于JS中的Symbol.unscopables。 
- 
- | OH_JSVM_GetSymbolAsyncIterator  | 等价于JS中的Symbol.asyncIterator。 
- 
- | OH_JSVM_GetSymbolIterator  | 等价于JS中的Symbol.iterator。 
-  
- 
- 
-  
-[]()[]()
+     
+      
+               
+          | 接口          | 功能说明        
+                      
+          | OH_JSVM_GetSymbolToStringTag          | 等价于JS中的Symbol.toStringTag。        
+        
+          | OH_JSVM_GetSymbolToPrimitive          | 等价于JS中的Symbol.toPrimitive。        
+        
+          | OH_JSVM_GetSymbolSplit          | 等价于JS中的Symbol.split。        
+        
+          | OH_JSVM_GetSymbolSearch          | 等价于JS中的Symbol.search。        
+        
+          | OH_JSVM_GetSymbolReplace          | 等价于JS中的Symbol.replace。        
+        
+          | OH_JSVM_GetSymbolMatch          | 等价于JS中的Symbol.match。        
+        
+          | OH_JSVM_GetSymbolIsConcatSpreadable          | 等价于JS中的Symbol.isConcatSpreadable。        
+        
+          | OH_JSVM_GetSymbolHasInstance          | 等价于JS中的Symbol.hasInstance。        
+        
+          | OH_JSVM_GetSymbolUnscopables          | 等价于JS中的Symbol.unscopables。        
+        
+          | OH_JSVM_GetSymbolAsyncIterator          | 等价于JS中的Symbol.asyncIterator。        
+        
+          | OH_JSVM_GetSymbolIterator          | 等价于JS中的Symbol.iterator。        
+             
+     
+    
+    
+     []()[]()     
 #### 使用示例
-
+     
 参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-process)中的JSVM-API接口开发流程，本文仅展示接口对应的C++代码。
- 
-  
-[]()[]()
+    
+    
+     []()[]()     
 #### [h2]使用接口获取Well-known symbols（以OH_JSVM_GetSymbolToStringTag为例）
-
+     
 cpp部分代码：
- 
+     
 ```cpp
 #include <string>
 
@@ -100,9 +100,9 @@ static JSVM_PropertyDescriptor descriptor[] = {
 // 样例测试JS
 const char *srcCallNative = R"JS(wellKnownSymbols();)JS";
 ```
- 
+     
 预期输出：
- 
+     
 ```txt
 JSVM OH_JSVM_GetSymbolToStringTag result is correct : 1
 ```

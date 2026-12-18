@@ -19,7 +19,7 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
 - 在工程目录选中对应的模块，单击鼠标右键，选择新建 > Ability 。
 
 - 设置Ability名称，单击确认完成创建。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/C3PdhDIGRxmNXHDcC598BA/zh-cn_image_0000002798591290.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/dTiWCcgVSuaWr3ulNAgPBw/zh-cn_image_0000002810167120.png)
  
 
  
@@ -35,8 +35,8 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
 - InputMethod：用于提供输入法功能业务的能力。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/dQSUedPaS7q0ak7ayGV9OQ/zh-cn_image_0000002827191133.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/YYbe0Cb2R5-dLTqywQyjvw/zh-cn_image_0000002810327108.png)
  
 
 - 设置Ability名称，单击确认完成Extension Ability创建。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/CHdnFiZXStO4ydl4xWhedg/zh-cn_image_0000002798751208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qFBfj3rXSzGlywGHpRBF0w/zh-cn_image_0000002838447053.png)

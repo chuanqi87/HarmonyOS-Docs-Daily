@@ -11,7 +11,7 @@ VPN，即虚拟专用网络（Virtual Private Network），是在公用网络上
      
 HarmonyOS为开发者提供了用于创建VPN的API解决方案。当前提供三方VPN能力主要用于创建虚拟网卡及配置VPN路由信息，连接隧道过程及内部连接的协议需要应用内部自行实现。本文将指导您如何开发自己的VPN客户端。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tT33M2VaS6Sc0zcAiUJuiQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/sqFc7B0jR8Wo9w6TAsEHrg/note_3.0-zh-cn.png)       
        
         
 - 为了保证应用的运行效率，所有API调用都是异步的，对于异步调用的API均提供了Promise的方式，以下示例均采用Promise方式，更多方式可以查阅[@ohos.net.vpnExtension (VPN增强管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-vpnextension)。
@@ -67,7 +67,7 @@ HarmonyOS为开发者提供了用于创建VPN的API解决方案。当前提供�
 ],
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/C2AMFx_SRoyyQ1Z8tSzn3A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/JVKocdJoRIGJCCkrLx9_MQ/caution_3.0-zh-cn.png)       
        
 如果DevEco Studio工具提示不能识别"type": "vpn"，需要您手动在SDK的toolchains\modulecheck\module.json文件中，给extensionAbilities对应的type枚举添加"vpn"定义，并清除build缓存和重启DevEco Studio工具。
       
@@ -78,11 +78,11 @@ HarmonyOS为开发者提供了用于创建VPN的API解决方案。当前提供�
       
 - 建立一个VPN的网络隧道，以UDP隧道为例（参考本文下方VPN Demo示例工程文件[napi_init](https://gitcode.com/openharmony/applications_app_samples/blob/master/code/DocsSample/NetWork_Kit/NetWorkKit_NetManager/VPNControl_Case/entry/src/main/cpp/napi_init.cpp)的UdpConnect()方法）；
       
-- 通过VpnConnection.[protect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-vpnextension#protect)保护前一步建立的UDP隧道；
+- 通过VpnConnection.[protect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-vpnextension#protect)保护前一步建立的UDP隧道；
       
 - 构建VPN Config参数，参考[VPN Config参数说明](#vpn-config参数说明)；
       
-- 通过VpnConnection.[create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-vpnextension#create)建立VPN网络连接；
+- 通过VpnConnection.[create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-vpnextension#create)建立VPN网络连接；
       
 - 处理虚拟网卡的数据，如：读写操作。
      
@@ -144,7 +144,7 @@ struct StartVpn {
 }
 ```
      
-如果您的VPN应用未获取用户信任，系统将弹出VPN连接的授权对话框，当获取用户授权后，系统将自动调用并启动您实现的VPN Extension Ability的[onCreate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-vpnextensionability#vpnextensionabilityoncreate)方法将被调用。
+如果您的VPN应用未获取用户信任，系统将弹出VPN连接的授权对话框，当获取用户授权后，系统将自动调用并启动您实现的VPN Extension Ability的[onCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-vpnextensionability#vpnextensionabilityoncreate)方法将被调用。
      
 目前系统仅支持启动一个VPN连接服务，当VPN已经启动时应用新调用启动接口会收到系统拒绝错误，此时建议您的应用可以提醒用户先断开当前已经激活的VPN应用连接。
     
@@ -215,7 +215,7 @@ struct StopVpn {
 }
 ```
      
-stopVpnExtensionAbility后，您的VPN Extension Ability的[onDestroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-vpnextensionability#vpnextensionabilityondestroy)方法将被调用，您可在此时destroy vpn连接。
+stopVpnExtensionAbility后，您的VPN Extension Ability的[onDestroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-vpnextensionability#vpnextensionabilityondestroy)方法将被调用，您可在此时destroy vpn连接。
      
 ```TypeScript
 private context = this.getUIContext().getHostContext() as common.VpnExtensionContext;

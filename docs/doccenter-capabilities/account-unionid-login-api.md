@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/vbmhcVdfQSyMal2w2AmGjg/zh-cn_image_0000002806146180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/PxYvLRgyQlSJVE10nzLDGQ/zh-cn_image_0000002838484649.png)
      
 流程说明：
      
@@ -67,7 +67,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/iVIoARzkS029ql5YIbbWdA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/v5p8p2IJTU2n628JXTt22g/caution_3.0-zh-cn.png)       
        
 上述接口需在页面或自定义组件生命周期内调用。
       
@@ -200,7 +200,7 @@ Access Token过期处理
        
 由于Access Token的有效期仅为60分钟，当Access Token失效或者即将失效时（可通过[REST API错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-get-token-info#错误码)判断），可以使用Refresh Token（有效期180天）通过[刷新用户级凭证接口](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/account-api-obtain-refresh-token#接口原型)向华为账号服务器请求获取新的Access Token。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/KrPYexE5STiEpKvfiW5JKg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/vu57164iTPS6gqU4vpICpg/note_3.0-zh-cn.png)         
          
           
 -            

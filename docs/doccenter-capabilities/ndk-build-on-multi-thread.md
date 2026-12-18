@@ -99,7 +99,7 @@ auto node = multiThreadNodeAPI->createNode(ARKUI_NODE_COLUMN);
      
 使用多线程[createNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativenodeapi-1#createnode)接口创建的UI组件初始为Free状态，且可以在Free和Attached两种状态间进行转换，使用其他方式创建的UI组件初始为Attached状态且状态不可转换。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/u8zf7nGvTGySve7ZsODkmA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/xgm0f7Q6SdCBqRE0asuK3Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -325,7 +325,7 @@ auto node = multiThreadNodeAPI->createNode(ARKUI_NODE_COLUMN);
      
 点击CreateNodeTree按钮触发在多个非UI线程并行创建Button组件，之后在UI线程将创建完成的Button组件挂载到UI主树上，使组件显示在页面上。点击DisposeNodeTree按钮将已创建的组件从UI主树上卸载并销毁，清空页面。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VXWZFtIbRKK3JoxNW4yx3g/zh-cn_image_0000002834465055.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/kq3IItVjS9qDgwUzPr50Iw/zh-cn_image_0000002810523844.gif)
      
 示例主要展示了如何获取和使用多线程NDK接口，并使用[OH_ArkUI_PostAsyncUITask](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_postasyncuitask)、[OH_ArkUI_PostUITask](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_postuitask)和[OH_ArkUI_PostUITaskAndWait](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_postuitaskandwait)等接口将组件创建和属性设置等任务分发到多线程并行执行。
      

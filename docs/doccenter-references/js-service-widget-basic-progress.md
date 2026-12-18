@@ -6,7 +6,7 @@
 
 进度条，用于显示内容加载或操作的处理进度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Lf1FDhgcSq-FRExuov5ZSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/lwlrSpIMTRGHSaM3LYaS8w/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -207,4 +207,4 @@ type=arc
  
 4*4卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/J3VX03ExQayETeaIcQDewg/zh-cn_image_0000002834467803.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/9LgGvehVSA6IzHt0ZVJ_pg/zh-cn_image_0000002810526570.png)

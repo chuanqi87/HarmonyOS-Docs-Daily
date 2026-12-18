@@ -15,13 +15,13 @@
 -        
 将蒙层背景色设置在页面上：pop页面的时候蒙层没有马上消失，而是等内容下滑退出后才消失。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/MerJfukMQN2D8ViB6x_C2g/zh-cn_image_0000002834465143.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/L7ftTcqZRSCFwaIhhrmHIw/zh-cn_image_0000002810523932.gif)
       
       
 -        
 将蒙层背景色设置在内容区域：蒙层一起从上向下退出。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/4V1269nZSyGm0yT_Mv43kg/zh-cn_image_0000002806145394.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/9DNNwzxqSU64EgQ9nUWwCA/zh-cn_image_0000002838483865.gif)
       
      
      
@@ -71,7 +71,7 @@ export struct DialogNavDestination {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/v_2LaWFWSx-Qb9aY3qRlyw/zh-cn_image_0000002834385151.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/1SD7Zc1FQECOEipgCotqOw/zh-cn_image_0000002810363938.gif)
     
     
      []()[]()     

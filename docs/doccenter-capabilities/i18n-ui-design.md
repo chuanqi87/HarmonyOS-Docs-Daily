@@ -4,12 +4,12 @@
 # 国际化界面设计
  
 
-一套有效的国际化界面布局设计规则，既可以树立产品在国际化设计中产品调性，还可以保证操作的一致性，遵循以下设计规则可有效提升应用全球化质量。
+一套有效的国际化界面布局设计规则，既能塑造产品在国际化设计中的调性，又能保证操作的一致性。遵循以下设计规则，可有效提升应用的全球化质量。
   
 []()[]()
 #### 界面空间预留与灵活布局
 
-不同语言的译文长度存在较大差异，翻译可能造成界面文本长度增加。为了确保界面字符串翻译成其他语言后不被截断，最佳做法是使用灵活的动态布局，即UI控件根据文本内容长度动态调整，重新排版。若无法保证灵活布局，则应预留足够的文本空间。以英文为基础，相对于原始英语字符串，翻译需要预留的空间参考如表1。
+不同语言的译文长度存在较大差异，翻译可能造成界面文本长度增加。为了确保界面字符串翻译成其他语言后不被截断，最佳做法是使用灵活的动态布局，即UI控件根据文本内容长度动态调整，重新排版。若无法保证灵活布局，则应预留足够的文本空间。以英文为基准，相对于原始英文字符串，翻译所需预留的空间可参考表1。
  
 表1 界面预留空间参考表
   
@@ -57,20 +57,20 @@ UI元素镜像。带有方向性的UI元素控件和图标，遵循镜像规则�
  
 图1 一般布局示例（英文）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Mj-18l-4TTiekTmAdg4duQ/zh-cn_image_0000002834465365.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/xbPICYPGS-iUUiYyoO2KyQ/zh-cn_image_0000002810524154.png)
  
 图2 镜像布局示例（阿拉伯文）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/J0DHQ-2KQ1WidAg_VT2LvA/zh-cn_image_0000002806145616.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/EscPOAODTkiWgV2In58W2Q/zh-cn_image_0000002838484087.png)
  
 图3 一般图标资源
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/vZtTwqF7Q6utGU5x-3uKaQ/zh-cn_image_0000002834385373.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/GoVMzAfvTruhj7MFRTjXPQ/zh-cn_image_0000002810364160.png)
  
 图4 RTL语言系统下提供的图标资源
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/k2YnyQNLT0uOjXt9wI6LpA/zh-cn_image_0000002805985684.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/BMXiXtBSQTS7su7pyZIvag/zh-cn_image_0000002838524057.png)
  
 图5 RTL语言下提供的镜像控件
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/x-9UMptpTxuZytxML9ADxA/zh-cn_image_0000002834465367.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/2pwNLGyUSIutgeu29uZWsA/zh-cn_image_0000002810524156.png)

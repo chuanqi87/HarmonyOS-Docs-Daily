@@ -25,7 +25,7 @@
  
 配置内容示例如下：
  
-```json
+```http
 {
   "app": {
     "bundleName": "com.huawei.******.******.demo"
@@ -41,7 +41,7 @@
  
 配置内容示例如下：
  
-```json
+```http
 {
     "module": {
         "metadata": [
@@ -68,4 +68,4 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sfDNKpGxQqCk2j2gHpQfDw/zh-cn_image_0000002834466289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Rasgl_rNRfSpigLPY8ju6w/zh-cn_image_0000002810525070.png)

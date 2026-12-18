@@ -782,7 +782,7 @@ const char *OH_GetDistributionOSVersion(void)
  | const char*  | 
 ISV发行版系统版本号。
  
- 如果没有指定ISV，它将返回与[OH_GetOSFullName](#oh_getosfullname)相同的值。
+ 如果没有指定ISV，它将返回与[OH_GetOSFullName()](#oh_getosfullname)相同的值。
   
   
  
@@ -810,7 +810,7 @@ int OH_GetDistributionOSApiVersion(void)
  | int  | 
 ISV发行版系统API版本。
  
- 如果没有指定ISV，它将返回与[OH_GetSdkApiVersion](#oh_getsdkapiversion)相同的值。
+ 如果没有指定ISV，它将返回与[OH_GetSdkApiVersion()](#oh_getsdkapiversion)相同的值。
   
   
  
@@ -838,4 +838,4 @@ const char *OH_GetDistributionOSReleaseType(void)
  | const char*  | 
 ISV发行版系统类型。
  
- 如果没有指定ISV，它将返回与[OH_GetOsReleaseType](#oh_getosreleasetype)相同的值。
+ 如果没有指定ISV，它将返回与[OH_GetOsReleaseType()](#oh_getosreleasetype)相同的值。

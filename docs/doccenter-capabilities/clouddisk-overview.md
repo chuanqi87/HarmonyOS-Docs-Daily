@@ -4,7 +4,7 @@
 # 网盘服务底座概述
    
     
-网盘服务底座为网盘接入方应用提供云端文件在本地文件系统中的映射能力。应用将网盘目录注册为同步根后，即可通过网盘服务底座的开放API（[oh_cloud_disk_manager.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-cloud-disk-manager-h)）将云端文件以占位符文件形式映射到本地，本地仅保留文件名、逻辑大小、修改时间等元数据，真实内容按需下载。
+从API版本21开始，网盘服务底座为网盘接入方应用提供云端文件在本地文件系统中的映射能力。应用将网盘目录注册为同步根后，即可通过网盘服务底座的开放API（[oh_cloud_disk_manager.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-cloud-disk-manager-h)）将云端文件以占位符文件形式映射到本地，本地仅保留文件名、逻辑大小、修改时间等元数据，真实内容按需下载。
     
 作为系统级平台能力，网盘服务底座提供同步根管理、文件变更监听与同步状态管理、占位符文件生命周期管理、按需水合/脱水等能力，帮助网盘接入方应用快速接入文件管理器，同时保障用户侧体验的一致性及数据的可靠性。
     
@@ -32,7 +32,7 @@
        
 
       
-- 占位符文件机制：云端文件以占位符形式映射到本地，本地仅保留元数据、不落盘实体数据，实现大容量网盘在端侧的轻量呈现。       
+- 占位符文件机制（从API版本26.0.1开始支持）：云端文件以占位符形式映射到本地，本地仅保留元数据、不落盘实体数据，实现大容量网盘在端侧的轻量呈现。       
         
 - 创建占位符：应用注册同步根后，可在同步根下创建占位符文件映射云端文件，并设置创建时间、修改时间等元数据，不占用实际磁盘空间。
         
@@ -42,7 +42,7 @@
        
 
       
-- 按需水合与脱水：云端文件实体按需上下行，避免全量下载占用本地空间。       
+- 按需水合与脱水（从API版本26.0.1开始支持）：云端文件实体按需上下行，避免全量下载占用本地空间。       
         
 - 水合：将占位符文件按需下载为普通文件，支持取消水合。
         
@@ -113,4 +113,4 @@
 - 内核文件系统：负责文件目录树访问、文件增删改查与占位符文件处理，为占位符文件提供受保护的文件系统语义。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/6PmWoELJQ9i2J9djtTQijw/zh-cn_image_0000002806145534.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/J4Ac__m7RsuBM-QEeyy8tw/zh-cn_image_0000002838484005.png)

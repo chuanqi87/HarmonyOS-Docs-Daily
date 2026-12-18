@@ -11,7 +11,7 @@
      
 在接入消耗型/非消耗型商品购买能力前，需要提前[配置商品信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-config-product)。用户在应用内购买时，应用拉起IAP Kit的收银台，收银台处会展示商品名称、商品价格等信息，用户根据需求完成商品购买。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/pdBSyBPXRNO7SLjJRL5Nmg/zh-cn_image_0000002834466115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/vnir7qxPRwOVtW2eG_7Jnw/zh-cn_image_0000002810524898.png)
     
     
      []()[]()     
@@ -21,7 +21,7 @@
      
 可以针对用户群体、优惠地域进行自定义选择，支持开发者进行个性化的优惠活动配置。开发者可以在发起购买前，查询该商品的优惠活动信息，在最终发起购买时，将优惠活动信息传递到华为应用内支付，最终将优惠活动信息展示给用户。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/cannkEY6SWmUN3NggKx2jg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/nzAiEybUQViNehBTkeNv5w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -45,13 +45,13 @@
      []()[]()     
 #### 业务流程
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/LOslkRU8SmmwTAMvH3wrfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5k7YVk8_QieRec9vMfQPKg/note_3.0-zh-cn.png)       
        
 如下业务流程对于单机应用同样适用。在单机应用中，应用服务器和应用客户端的交互放在应用客户端完成，应用服务器和IAP服务器交互的部分可不处理。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/DM6gG4djQ-Gfxlf1ioFzig/zh-cn_image_0000002806146364.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/1r-WG36zT76i1BLwPbk7Qg/zh-cn_image_0000002838484831.png)
      
 展示商品
      
@@ -119,7 +119,7 @@ IAP服务器返回订单信息[jwsPurchaseOrder](https://developer.huawei.com/co
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/1S3gMS17RPWunZIjPsBvwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/UiBVmqx-TeW1-uhkvMBl8A/note_3.0-zh-cn.png)       
        
 如果购买失败，请参见[权益发放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-delivering-products)处理，及时发放权益。
       
@@ -145,7 +145,7 @@ IAP服务器返回订单信息[jwsPurchaseOrder](https://developer.huawei.com/co
        
 应用成功执行此步骤后，IAP服务器会将相应商品标记为已发货状态。对于消耗型商品，IAP服务器会将相应商品重新设置为可购买状态，用户即可再次购买该商品。对于非消耗型商品，用户购买后永久拥有，无法再次购买该商品。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/wgzsoCFUSf2SpPkhBAUYkA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/zp0u0xKWQFSJgc0k0x-uaA/note_3.0-zh-cn.png)         
          
 此步骤也可放到应用服务器处理。应用服务器可通过请求服务端[订单确认发货](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-confirm-purchase-for-order)接口来确认发货，完成购买流程。
          
@@ -169,7 +169,7 @@ IAP服务器返回订单信息[jwsPurchaseOrder](https://developer.huawei.com/co
        
 在使用应用内支付之前，应用客户端需要向IAP Kit发送[queryEnvironmentStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapqueryenvironmentstatus)请求，以此判断用户当前登录的华为账号所在的服务地是否在IAP Kit支持结算的国家/地区中。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/F4E3y3kFSU2olbQGCG5RFg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/k3daKqdSRte8kLJCbgtL4g/note_3.0-zh-cn.png)         
          
 当前IAP Kit支持结算的国家/地区仅有中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
         
@@ -222,7 +222,7 @@ import Logger from '../common/Logger';
        
 当接口请求成功时，IAP Kit将返回商品信息[Product](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#product)的列表。 应用可以使用[Product](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#product)包含的商品价格、名称和描述等信息，向用户展示可供购买的商品列表。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/SRiKJ93VRtWKzXsULfRzWA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/bCzjZ_U_TRuJ4rdUN-491w/note_3.0-zh-cn.png)         
          
 [queryProducts](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapqueryproducts)每次只能查询一种商品类型的商品，每次最多查询200个商品，否则请求将报错。
         
@@ -262,7 +262,7 @@ import Logger from '../common/Logger';
      
 如需单次购买多个商品（仅消耗型商品），可在PurchaseParameter中拼接quantity参数，quantity取值范围1~10。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/w62tcDwaTPa_BVus5wmPWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/KqUebnK8STqRZpnM0J2rqQ/note_3.0-zh-cn.png)       
        
 开发过程中易出现频繁调用接口的现象，建议控制接口调用频度，具体可参见[1001860004 接口访问过频](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-iap#section1001860004-接口访问过频)。
       
@@ -308,7 +308,7 @@ import Logger from '../common/Logger';
      
 【结果1：购买成功】
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/9HQx9H2zTI6nHR1rYSpmng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/S6AN_2IQT2ysOvWu8w_WSQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -346,7 +346,7 @@ import Logger from '../common/Logger';
        
 应用成功执行此步骤后，IAP服务器会将相应商品标记为已发货状态。对于消耗型商品，IAP服务器会将相应商品重新设置为可购买状态，用户即可再次购买该商品。对于非消耗型商品，用户购买后永久拥有，无法再次购买该商品。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/i5mV8kKcS6-djIJHRBljSQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/VjGmZFweS8mlm6UQJ0aAKA/note_3.0-zh-cn.png)         
          
 JWSUtil为自定义类，可参见[示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-dev-guide#示例代码)。
         

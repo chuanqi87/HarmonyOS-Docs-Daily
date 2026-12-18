@@ -17,7 +17,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
      
       
 -        
-调用[OH_CryptoAsymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)、[OH_CryptoAsymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，生成RSA密钥类型为RSA2048、素数个数为2的非对称密钥对（keyPair）。keyPair对象中包括公钥PubKey、私钥PriKey。
+调用[OH_CryptoAsymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)、[OH_CryptoAsymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)，生成RSA密钥类型为RSA1024、素数个数为2的非对称密钥对（keyPair）。keyPair对象中包括公钥PubKey、私钥PriKey。
        
 如何生成RSA非对称密钥对，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#rsa)和[随机生成非对称密钥对(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-asym-key-pair-randomly-ndk)理解。参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
       

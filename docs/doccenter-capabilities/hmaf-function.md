@@ -11,19 +11,19 @@
 -        
 Function组件分为图标组件和按钮组件，无标题时默认显示图标组件，有标题时默认显示按钮组件。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/GnM0Vb93S8KxJH-E2W9-3g/zh-cn_image_0000002805986774.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/neOelZN9QUuKikaChu-4wA/zh-cn_image_0000002838525141.png)
       
       
 -        
 Function图标组件效果：综合型入口。不带用户意图，可作为应用内智能体主入口。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/nrkVENMDTIKdUUEGAKqVpg/zh-cn_image_0000002834466457.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/xRCFaYitQY2DN9S9wjlimw/zh-cn_image_0000002810525238.png)
       
       
 -        
 Function按钮组件：允许应用自定义功能描述的组件。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/OyYzCp8GRAiJ2Sqf-1ocpA/zh-cn_image_0000002806146704.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/JUIk2NBCSJCkRBE6tQ1BQA/zh-cn_image_0000002838485171.png)
       
      
     

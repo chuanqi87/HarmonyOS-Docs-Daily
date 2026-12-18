@@ -117,7 +117,7 @@ enterkeyhint属性用于指定移动设备虚拟键盘上回车键的显示方�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/OG6Ooa1IRw2xTulx6cotxA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Dnyr30QEQRCWITzJTGIQOg/note_3.0-zh-cn.png)       
        
 点击网页输入框时，屏幕下方将弹出系统默认的软键盘，用户可以进行文字输入。
        
@@ -252,11 +252,11 @@ ArkWeb组件将跟随ArkUI重新布局，效果如图1和图2所示。
        
 图1 Web组件网页默认软键盘避让模式
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/mlNcqW1TRO-YVA2Gsw39lg/zh-cn_image_0000002834465207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/CQTgITeBSziv8nxYyYT_RQ/zh-cn_image_0000002810523996.png)
        
 图2 Web组件网页跟随ArkUI软键盘避让模式
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Lb_rvahNSBiw0tTZmYpStg/zh-cn_image_0000002806145458.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/_jFNXwThRVGGscORQZyg1g/zh-cn_image_0000002838483929.png)
       
       
 -        
@@ -270,7 +270,7 @@ ArkWeb组件将跟随ArkUI重新布局，效果如图1和图2所示。
 - OVERLAYS_CONTENT：不调整任何视口的大小，获焦input元素没有滚动到可视区域的行为。
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/XN7GMz6jTN-YR3IcN1509Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/SzBLfF5aTP2hjHaq_5zPHw/note_3.0-zh-cn.png)         
          
 可视视口指用户正在看到的网站的区域，该区域的宽度等于移动设备的浏览器窗口的宽度。
          
@@ -307,7 +307,7 @@ ArkWeb组件根据避让模式进行避让，效果见图3。
        
 图3 Web组件网页自身软键盘避让模式
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/8VpcGqX5RR-oBHf5udx59Q/zh-cn_image_0000002834385215.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/HZV3AhqxT4qlGz49USmNWQ/zh-cn_image_0000002810364002.png)
       
       
 -        
@@ -537,12 +537,12 @@ ArkWeb自定义键盘的示例效果如图4、图5和图6所示。
      
 图4 ArkWeb自定义键盘数字键盘
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/6zndlY7BRxGSEFtNqA6KJA/zh-cn_image_0000002805985524.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/rWPk7pmfTGarOIzrlr4L8w/zh-cn_image_0000002838523899.png)
      
 图5 ArkWeb自定义键盘字母键盘
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/4gawt2uKT-G3gayIeL8a1Q/zh-cn_image_0000002834465209.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/sx_BeN0DQh6-ZcIaayJH9g/zh-cn_image_0000002810523998.png)
      
 图6 ArkWeb自定义键盘符号键盘
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/hmOnEo7vTGWhWyPlU7bPVw/zh-cn_image_0000002806145460.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/m63nwyikQKaeDXA6_TlvjA/zh-cn_image_0000002838483931.png)

@@ -13,7 +13,7 @@ NDK接口支持监听UI组件自身状态变化和用户交互事件。
      
 首先，可使用[addNodeEventReceiver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativenodeapi-1#addnodeeventreceiver)函数添加组件事件的监听器，该监听器会监听该组件上发生的所有事件，例如：点击事件、焦点事件。然后，使用[registerNodeEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativenodeapi-1#registernodeevent)函数声明组件需要监听的事件，NDK接口支持的事件范围可以查询[ArkUI_NodeEventType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#arkui_nodeeventtype)枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/T0eZzQ3wQ7a1VN2VEehTfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/wq4STfo1QXWkWuFWtLn1jg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -291,6 +291,7 @@ protected:
                     auto type = OH_ArkUI_UIInputEvent_GetAction(uiInputEvent);
                     onTouch_(type, x, y);
                 }
+                break;
             }
             case NODE_EVENT_ON_DISAPPEAR: {
                 if (onDisappear_) {
@@ -559,7 +560,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libace_ndk.z.so libhilog_ndk
      
 可使用[OH_ArkUI_UnregisterDrawCallbackOnNodeHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_unregisterdrawcallbackonnodehandle)取消绘制送显完成的回调方法注册。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/RrivgqcOTn2JqleBNIVSKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/MZTO57hpTOCxkvvhRnXlhA/note_3.0-zh-cn.png)       
        
 [OH_ArkUI_RegisterLayoutCallbackOnNodeHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_registerlayoutcallbackonnodehandle)和[OH_ArkUI_RegisterDrawCallbackOnNodeHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_registerdrawcallbackonnodehandle)能够监听组件的布局完成或者绘制送显完成事件触发，但只能传递一个函数指针，多次调用使用最后一次的函数指针进行回调。
       
@@ -713,7 +714,7 @@ std::shared_ptr<ArkUIBaseNode> CreateTextListExample()
      
 ArkUI开发框架在NDK接口提供了以组件为注册单位的系统深浅色变更事件。开发者可使用[OH_ArkUI_RegisterSystemColorModeChangeEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#oh_arkui_registersystemcolormodechangeevent)注册回调函数，当系统深浅色发生变更时，会通知注册在组件上的回调，从而实现NDK侧的深浅色变更事件监听。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/wmic9BPDTGiwkB798Vun8w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/idUciLX5TYO2Z96flEgOEQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -743,10 +744,10 @@ void onColorModeChange(ArkUI_SystemColorMode colorMode, void *userData)
     ColorModeInfo* info = static_cast<ColorModeInfo*>(userData);
     if (colorMode == ARKUI_SYSTEM_COLOR_MODE_LIGHT) {
         OH_LOG_Print(LOG_APP, LOG_INFO, LOG_PRINT_DOMAIN, "[Sample_NdkAddInteractionEvent]",
-                     "NdkAddInteractionEvent_Light mode: ", info->lightMsg);
+                     "NdkAddInteractionEvent_Light mode: %{public}s", info->lightMsg);
     } else if (colorMode == ARKUI_SYSTEM_COLOR_MODE_DARK) {
         OH_LOG_Print(LOG_APP, LOG_INFO, LOG_PRINT_DOMAIN, "[Sample_NdkAddInteractionEvent]",
-                     "NdkAddInteractionEvent_Dark mode: ", info->darkMsg);
+                     "NdkAddInteractionEvent_Dark mode: %{public}s", info->darkMsg);
     }
 }
 

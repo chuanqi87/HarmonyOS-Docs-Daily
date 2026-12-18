@@ -19,7 +19,7 @@
 - 
 使用官网提供的可信的根CA证书对证书链合法性进行校验。（[根CA证书下载地址](https://pki.consumer.huawei.com/ca/cer/Huawei_CBG_ECC_Device_Attestation_Root_CA.cer)）
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/kPd4CYjXQYCY2FhqIwp1eA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lsulkSpHS_qJJb-JCWA6YA/note_3.0-zh-cn.png) 
  
 请勿在应用服务器中使用子CA证书对密钥证明证书链进行校验，子CA证书可能会因为有效期结束、证书被吊销等发生变化。
   
@@ -47,9 +47,9 @@
  
 密钥证明证书格式说明：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ujBCjBLGQx6HZCI84cwUHg/zh-cn_image_0000002805985792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/1geR8GUlQHG6zHibwbYxBA/zh-cn_image_0000002838524165.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/AzjyrfK8T9yR57olXBPtnw/zh-cn_image_0000002834465475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/4s_oS7OqR7SsEt9bVWB9Bg/zh-cn_image_0000002810524264.png)
  
 密钥证明扩展域段为Asn.1 DER标准编码格式，数据结构定义如下：
  
@@ -390,7 +390,7 @@ public class ParseAttestation {
 
 您的应用服务器对密钥证明证书链校验通过后，把密钥证明证书中的应用公钥保存到服务器中（“对密钥证明证书链进行校验”的样例代码中已包含公钥保存的示例代码），以便对后续的业务请求进行验证。在保存应用公钥前应确保公钥的唯一性，应用服务器中不应该存在多个相同的应用公钥。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/fgm55qBhT0Co57DYd1sUsQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/E1Xqb5xkQTGyB-yrFKJNnQ/note_3.0-zh-cn.png) 
  
 实现建议：在免密登录/支付等应用场景，需要为应用中的每个登录用户生成唯一的密钥对，并在应用服务器对用户与应用公钥进行关联。
   

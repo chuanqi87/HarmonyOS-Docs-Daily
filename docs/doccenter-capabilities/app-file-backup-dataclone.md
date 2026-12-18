@@ -23,13 +23,13 @@
 - 
 打开数据克隆应用，一部设备选择“这是新设备”，作为数据恢复侧，另一部设备选择“这是旧设备”，作为数据备份侧，按照提示连接两部设备。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Pfggi6xGRXCoZyU3d9L2dw/zh-cn_image_0000002805985582.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/qGP4qvE_Tnu4pITnKf5uPQ/zh-cn_image_0000002838523955.png)
   
 
 - 
 在选择数据页面，点击应用及数据，勾选待测试应用。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/0dwqpP54Tt6RK_kDQpmTVg/zh-cn_image_0000002834465265.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/BS0Fwh_0TmKCdJzFKhOOxA/zh-cn_image_0000002810524054.png)
   
 
 - 
@@ -65,7 +65,7 @@
  
 克隆结束后，迁移结果显示“仅克隆应用，不迁移数据”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/uZypI_kKROq2tbrJUkG1OA/zh-cn_image_0000002806145516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YUX2A8yxRjywThO2AbSAnQ/zh-cn_image_0000002838483987.png)
  
 可能原因
  
@@ -83,7 +83,7 @@ onBackup/onBackupEx未按照规范实现。
  
 克隆结束后，迁移结果显示“应用数据恢复失败”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/LjX34oj2RqiNPpKIPCvxtw/zh-cn_image_0000002834385273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/G_WYiixKRD-E88HsjTDHFA/zh-cn_image_0000002810364060.png)
  
 可能原因
  

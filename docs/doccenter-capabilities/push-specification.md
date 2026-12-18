@@ -4,9 +4,9 @@
 # 学习Push Kit接入规范
  
 
-为维护华为通知生态秩序，保障用户合法权益和良好的使用体验，根据现行法律法规及[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/start/agreement-0000001052728169)、[《华为APIs使用协议》](https://developer.huawei.com/consumer/cn/doc/20209)、[《华为推送服务使用协议》](https://developer.huawei.com/consumer/cn/doc/app/20213)、[《应用审核指南》](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50104)、[《元服务审核指南》](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50129)，特制定本规范。
+为维护华为通知生态秩序，保障用户合法权益和良好的使用体验，根据现行法律法规及[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-service-0000002765328539)、[《华为APIs使用协议》](https://developer.huawei.com/consumer/cn/doc/20209)、[《华为推送服务使用协议》](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-pushkit-0000002765488443)、[《应用审核指南》](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50104)、[《元服务审核指南》](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50129)，特制定本规范。
  
-所有发布上架到华为应用市场且使用推送通知行为的HarmonyOS应用、联运应用及元服务（以下简称应用）应当遵守本规范，若开发者的行为违反本规范或[《华为应用市场联运服务协议》](https://developer.huawei.com/consumer/cn/doc/app/20204)，华为有权根据本规范和[《华为应用市场联运违规处罚规定》](https://developer.huawei.com/consumer/cn/doc/app/20204)对开发者进行处罚。
+所有发布上架到华为应用市场且使用推送通知行为的HarmonyOS应用、联运应用及元服务（以下简称应用）应当遵守本规范，若开发者的行为违反本规范或[《华为应用市场联运服务协议》](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-20204-0000002735809104)，华为有权根据本规范和[《华为应用市场联运违规处罚规定》](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-20204-0000002735809104)对开发者进行处罚。
   
 []()[]()
 #### Push Kit使用基本原则
@@ -95,7 +95,7 @@ HarmonyOS应用的推送消息，需通过华为官方的消息推送平台下�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/n-GSMsZNRa2yGJZG8K-JBQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Fw8xzvb9T4GhBlVjJFCoZg/note_3.0-zh-cn.png) 
  
 Wearable、TV不支持此通知样式。
   
@@ -137,7 +137,7 @@ Wearable、TV不支持此通知样式。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/OsE5xAhvTT2QpDYvZ3qPbQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/wdKo6GTFQWGeAT637Jr2Jw/note_3.0-zh-cn.png) 
  
 Wearable、Car不支持此通知样式。
   
@@ -157,7 +157,7 @@ Wearable、Car不支持此通知样式。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/_X4nrdXDQTO6euk5q5OGMw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/5ce3LOevQWm7fQw-X9G58Q/note_3.0-zh-cn.png) 
  
 Wearable不支持此通知样式。
   

@@ -21,7 +21,7 @@
 []()[]()
 #### 应用布局
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/nvkzcHdpR2eCLxNA0Rk-9A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/O5S747fRT_SyG0OxgWnaaQ/note_3.0-zh-cn.png) 
 
 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
  
@@ -42,7 +42,7 @@
 - 首页->服务->最优站点，基于位置提供最佳充电位置服务。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/1lRdU7k1SJ6OcMeACznEGg/zh-cn_image_0000002780096428.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Ox52pX5wRWWZZDAmMii_MA/zh-cn_image_0000002780096428.png)
   
   
  
@@ -117,7 +117,7 @@
 公共能力层：本实践将“应用路由”、“基础工具”、“DFX”等基础公共模块打包为HAR包被上层业务组件引用，其中路由管理划分到公共组件。
  
 图1 软件视图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/lUZRbqQnRV-frA2I34dj_Q/zh-cn_image_0000002809456067.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/pys_t4-ZS1Ch-Y2HReL-9Q/zh-cn_image_0000002809456067.png)
  
  
 []()[]()
@@ -126,7 +126,7 @@
 根据本应用功能的模块以及依赖，分解对基础服务以及三方的依赖，逻辑视图如下：
  
 图2 逻辑视图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/-mcLHBmIQtCG2a8MtI5lrA/zh-cn_image_0000002780136410.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/aK19pNDRSsqoDBOQ-aCJbQ/zh-cn_image_0000002838424611.png)
  
  
 []()[]()
@@ -146,7 +146,7 @@
  
 扫码充电是汽车类行业的基础能力。应用充电服务，提供最优站点列表以及路径规划。常见页面路径：首页->服务->扫码充电，功能入口如下图所示：
 图3 扫码充电功能入口
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/jiIFUrZ5Su-nG_N2aFx-YQ/zh-cn_image_0000002809335963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/jg3P64C5T7eZhiiXKBqebA/zh-cn_image_0000002809335963.png)
  
  
 方案设计
@@ -188,7 +188,7 @@ customScan (自定义界面扫码)
 提供最优站点列表以及路径规划。常见页面路径：首页→服务→最优站点，功能页面如下图所示：
  
 图4 最优充电站点功能页面
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/cRMwWKZiRyKVr3l3oP8_lA/zh-cn_image_0000002780096422.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ml1sKyxHTSOUIPqxtAbEig/zh-cn_image_0000002780096422.png)
  
 方案设计
  
@@ -209,7 +209,7 @@ customScan (自定义界面扫码)
 #### 行业创新设计
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/JbMrmxriRJCiL2d4yLpDIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9P9x3XyyTnCokuWfn2aWIw/note_3.0-zh-cn.png) 
 
 结合HarmonyOS生态，针对行业的创新场景设计，开发者可以参考行业创新设计方案，实现创新场景代码。
  
@@ -228,12 +228,12 @@ customScan (自定义界面扫码)
 利用元服务免安装能力，导航元服务（相应元服务已上架）内嵌展示在应用内。在用户没有安装导航应用情况下，也能正常打开地图导航功能，实现导航能力。
  
 图5 元服务内嵌效果示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6m5BsDC6RHiLlbS5naSaew/zh-cn_image_0000002809335957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/o02-VDb0TxamKIhg-ajzXA/zh-cn_image_0000002809335957.png)
  
 []()[]()
 #### 应用框架代码
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/aAHNETw_TPqy03lKSDkTnw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/n-YoUFEHTdmAcrn6QwSxeQ/note_3.0-zh-cn.png) 
 
 本篇代码非应用的全量代码，只包括应用的部分框架代码。
  
@@ -280,7 +280,7 @@ customScan (自定义界面扫码)
 整个框架代码结构分为5个HAR包，所有的HAR在同一个IDE工程中维护开发。
  
 图6 Entry集成的HAR列表
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/brk2DEsqSY-I3E-jx-GYMg/zh-cn_image_0000002780136412.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Q8qceOYmStGify-5p_Lm-w/zh-cn_image_0000002780136412.png)
  
 5个HAR分别为buyingCar，explore，mine，service，shoppingMall。
  

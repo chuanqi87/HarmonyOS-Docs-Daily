@@ -41,7 +41,7 @@ struct AnimatablePropertyExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/piO9h-8gQmyXOq-TmST-_A/zh-cn_image_0000002805985240.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/hLoLD1JuSmC6cqqlu4UYJA/zh-cn_image_0000002810363718.gif)
     
     
      []()[]()     
@@ -187,4 +187,4 @@ struct AnimatedShape {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/lHZzwOuyTBuC6epb7KRFnA/zh-cn_image_0000002834464927.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/G6y0eR7eQyqsAyyP5vUVfA/zh-cn_image_0000002838523617.gif)

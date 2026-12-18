@@ -20,7 +20,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/6xIGplGUQY2g62GbB48VnA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/5rF_kCKmQ0ackhiv8gxbQA/note_3.0-zh-cn.png)      
       
 standard是multiton的曾用名，效果与多实例模式一致。
      
@@ -35,9 +35,9 @@ singleton启动模式为单实例模式，也是默认情况下的启动模式�
      
 图1 单实例模式演示效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/kGBlS76KQf6aE1Sbz8IdGA/zh-cn_image_0000002806144412.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/1wDxHVgxS-CBNCu4L9gHnA/zh-cn_image_0000002810522946.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ncBWsi70T9i-TUVmueYfBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/lCG5NAozQS61SybOuBQjIA/note_3.0-zh-cn.png)       
        
 应用的UIAbility实例已创建，该UIAbility配置为单实例模式，再次调用[startAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#startability)方法启动该UIAbility实例。由于启动的还是原来的UIAbility实例，并未重新创建一个新的UIAbility实例，此时只会进入该UIAbility的[onNewWant()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onnewwant)回调，不会进入其[onCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#oncreate)和[onWindowStageCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onwindowstagecreate)生命周期回调。如果已经创建的实例仍在启动过程中，调用startAbility()方法启动该实例，将收到错误码16000082。
       
@@ -69,7 +69,7 @@ multiton启动模式为多实例模式，每次调用[startAbility()](https://de
      
 图2 多实例模式演示效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/LopdytTLTUCzTX_76ZnrnQ/zh-cn_image_0000002834384171.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/4amq1Fi2Tnq_CQtUJP6fkw/zh-cn_image_0000002838482881.gif)
      
 multiton启动模式的开发使用，在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中的launchType字段配置为multiton即可。
      
@@ -97,7 +97,7 @@ specified启动模式为指定实例模式，针对一些特殊场景使用（�
      
 图3 指定实例启动模式原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/4sNYxXyvQki57ZRYaHlk8A/zh-cn_image_0000002805984480.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/e30L4uQKT26jMFDCJFoi3A/zh-cn_image_0000002810362954.png)
      
 假设应用有两个[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability)实例，即EntryAbility和SpecifiedAbility。EntryAbility以specified模式启动SpecifiedAbility。基本原理如下：
      
@@ -117,7 +117,7 @@ specified启动模式为指定实例模式，针对一些特殊场景使用（�
      
 图4 指定实例模式演示效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/cG4_wWd6RBO6SCrk6IO1uA/zh-cn_image_0000002834464167.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Nl9ZanVoR6eLDFHIBUaZDg/zh-cn_image_0000002838522853.gif)
      
       
 -        
@@ -242,7 +242,7 @@ export default class MyAbilityStage extends AbilityStage {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/B7wR_x0rRdSj5TE9ftEQvQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/2RPdjKwARXek6rFb6u9VNg/note_3.0-zh-cn.png)         
          
           
 - 当应用的UIAbility实例已经被创建，并且配置为指定实例模式时，如果再次调用[startAbility()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#startability)方法启动该UIAbility实例，且[AbilityStage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitystage)的[onAcceptWant()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitystage#onacceptwant)回调匹配到一个已创建的UIAbility实例，则系统会启动原来的UIAbility实例，并且不会重新创建一个新的UIAbility实例。此时，该UIAbility实例的onNewWant()回调会被触发，而不会触发onCreate()和onWindowStageCreate()生命周期回调。

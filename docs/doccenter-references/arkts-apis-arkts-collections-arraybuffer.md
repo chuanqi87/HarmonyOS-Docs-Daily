@@ -6,11 +6,17 @@
 
 ArkTS TypedArray（[Int8Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-int8array)、[Uint8Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-uint8array)、[Int16Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-int16array)、[Uint16Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-uint16array)、[Int32Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-int32array)、[Uint32Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-uint32array)、[Uint8ClampedArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-uint8clampedarray)、[Float32Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-float32array)）的底层数据结构。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Uh-ut-tiQJi5vA66CEyuQw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/KApiNdr0RxaZchBxVHrVjw/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+  
+
   
 
  

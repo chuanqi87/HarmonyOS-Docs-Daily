@@ -4,7 +4,7 @@
 # animate
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/dXg7yGEuT5Gfp2GAuHptkA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/-2eSnjf_QUWQ0tHU3-vEww/note_3.0-zh-cn.png) 
  
 该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -103,7 +103,7 @@ spline：自定义贝塞尔曲线，spline点定义在keyTimes属性中，每个
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/y6UmkU0wSJqs3c4YglC6XA/zh-cn_image_0000002834387623.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/_uS0AQgzTLGVicZX2gSeKA/zh-cn_image_0000002810366396.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -117,7 +117,7 @@ spline：自定义贝塞尔曲线，spline点定义在keyTimes属性中，每个
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/xGK5dwsBT4mM-ClAl9SwiQ/zh-cn_image_0000002834387541.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/_9c8VFPLQNePFBHauuza3Q/zh-cn_image_0000002810366314.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -130,7 +130,7 @@ spline：自定义贝塞尔曲线，spline点定义在keyTimes属性中，每个
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/F6JKI4XBQ5mOaYSnn4vT9g/zh-cn_image_0000002805987934.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/H2X-aLHATjizP4XeIU7DzQ/zh-cn_image_0000002838526295.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -162,4 +162,4 @@ spline：自定义贝塞尔曲线，spline点定义在keyTimes属性中，每个
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/aOJtcyOiTrm8kDshQoGnLA/zh-cn_image_0000002834467623.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Y61KqA5sR4iCiCso1iXxag/zh-cn_image_0000002810526392.gif)

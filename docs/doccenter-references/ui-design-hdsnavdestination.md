@@ -8,7 +8,7 @@
  
 起始版本： 5.1.0(18)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/AgZp8dpmS9isYeUGAW0Qtg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/Ro-yu4AQSDiAaN13LkGAVQ/note_3.0-zh-cn.png) 
  
 
 - HdsNavDestination组件推荐配合HdsNavigation使用，作为HdsNavigation目的页面的根节点。如果单独使用HdsNavDestination，只能作为普通容器组件，不具备路由相关属性能力。
@@ -23,7 +23,7 @@
 []()[]()
 #### 导入模块
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ymcznNK4Th6ZYZFA6cmfAA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/l_EF6NQqRiSsBDVzkWoVQA/note_3.0-zh-cn.png) 
  
 
 - HdsNavDestinationAttribute是用于配置HdsNavDestination组件属性的关键接口。6.0.1(21)及之前版本，导入HdsNavDestination组件后需要开发者手动导入HdsNavDestinationAttribute，否则会编译报错。从6.0.2(22)版本开始，编译工具链识别到导入HdsNavDestination组件后，会自动导入HdsNavDestinationAttribute，无需开发者手动导入。
@@ -249,7 +249,7 @@ toolbarConfiguration(toolbarParam: Array<ToolbarItem> | CustomBuilder, options?:
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/549UpO1YQISEsHlCqiWl-w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/N1vRymZgRPKA84YnFp5Qvw/note_3.0-zh-cn.png) 
  
 不支持通过SymbolGlyphModifier对象的fontSize属性修改图标大小、effectStrategy属性修改动效、symbolEffect属性修改动效类型。
   
@@ -331,7 +331,7 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Uqq6Zef3TAWd_BaVuWPijQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/6KXMIKdYQD-uS9EUC4j37w/note_3.0-zh-cn.png) 
  
 组件设置LayoutSafeArea之后生效的条件为：
   
@@ -493,7 +493,7 @@ bindToNestedScrollable(scrollers: Array<NestedScrollInfo>)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/D2zDdxLvSHG2WFHxMfn6qQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QXDvwrmlRe2rrA6LFhb09w/note_3.0-zh-cn.png) 
  
 当多个可滚动容器组件绑定了同一个导航组件时，滚动任何一个容器都会触发标题栏显示或隐藏效果。且当任何一个可滚动容器组件滑动到底部或顶部位置时，会立即触发标题栏显示动效。
   
@@ -901,7 +901,7 @@ onNewParam(callback: Optional<Callback<ESObject>>)
  
 当之前存在于栈中的HdsNavDestination页面通过[launchMode.MOVE_TO_TOP_SINGLETON](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#launchmode12枚举说明)或[launchMode.POP_TO_SINGLETON](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#launchmode12枚举说明)移动到栈顶时，触发该回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/gvv7ZWnYSa-FkfQWpiQhnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/CF3ziFz4T4iVgPfrk7B6bg/note_3.0-zh-cn.png) 
  
 [replacePath](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#replacepath12)、[replaceDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#replacedestination18)不会触发该回调。
   
@@ -1050,6 +1050,6 @@ struct PageOne {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/a1rgvlr_TcCSPjjjDO5j9w/zh-cn_image_0000002834467901.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jvdlC44VSFujetQz6NZ4tg/zh-cn_image_0000002810526664.gif)
  
 HdsNavDestination更多示例可以参考HdsNavigation[示例](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsnavigation#示例)。

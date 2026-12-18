@@ -9,7 +9,7 @@
 
 当前习惯推荐可在小艺建议入口分发，在不同垂域中，填充功能详细参数或内容的逻辑不同，主要典型场景可分为常用接续、常用复访、常用推新三类。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/2zmfVZI8T66foB_sGgS59Q/zh-cn_image_0000002805986842.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/2SYL9lywRcOlQV_8Ojm9Fg/zh-cn_image_0000002838525209.png)
  
 以常看视频续播为例，系统预测当前用户使用华为视频的播放视频功能概率较高，会选择用户最近观看且还没看完的视频内容来补充功能细节，在小艺建议中以模板卡形式推荐展示，用户点击卡片后，实现一步跳转进应用的视频播放页。
  
@@ -21,4 +21,4 @@
  
 以下为播放歌曲-习惯推荐的卡片示例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/x9rOEVQJSOaOd_74RlSjXQ/zh-cn_image_0000002834466525.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/_BZYVj2RR963B_SGHb-2Aw/zh-cn_image_0000002810525306.png)

@@ -36,7 +36,7 @@ toolbar-item{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/SJs0zs71SSmV1vRBaAM4OQ/zh-cn_image_0000002805985414.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Rl0cF3ToQHGCgV1nEugiCA/zh-cn_image_0000002838523791.gif)
     
     
      []()[]()     
@@ -73,7 +73,7 @@ toolbar-item{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/X1ohGa3rSjqMPfF_JJsVug/zh-cn_image_0000002834465101.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/DdOHlAkGTkGPFq2hdYw1qg/zh-cn_image_0000002810523890.gif)
     
     
      []()[]()     
@@ -108,7 +108,7 @@ toolbar-item{
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/f6V_PSnAT5y5IbCGBEPbLg/zh-cn_image_0000002806145352.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/pwVMOYBBR5-JeNu-k8w-Zw/zh-cn_image_0000002838483823.png)
     
     
      []()[]()     
@@ -160,9 +160,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SRnKIY45RbirWHKqdS5wig/zh-cn_image_0000002834385109.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/9iUXhCHVTnae9owbU4rqwQ/zh-cn_image_0000002810363896.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/FZdQuYZhSTSanozF8eFCIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/fTal2yYUSfGUzrjLdxvMNg/note_3.0-zh-cn.png)       
        
 toolbar组件不支持添加事件和方法，但其子组件toolbar-item支持。
       
@@ -219,4 +219,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/lIpmoBgGQ-WF7NmwRnthmQ/zh-cn_image_0000002805985416.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/uT539-U-Ro6ssuHqJObpjg/zh-cn_image_0000002838523793.gif)

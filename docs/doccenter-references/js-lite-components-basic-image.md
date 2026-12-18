@@ -6,7 +6,7 @@
 
 图片组件，用来渲染展示图片。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/3MxCidouQy-ZtP_lvSFkGQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/MKnnzX0SSs6pqFd9kChHnw/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -158,4 +158,4 @@ left|top确定元素的偏移位置。
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/_674QSS8RpWFsYS48nIPGw/zh-cn_image_0000002834467779.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/BHdXERHcSwmAobXykT9dbA/zh-cn_image_0000002810526546.png)

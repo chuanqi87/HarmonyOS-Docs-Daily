@@ -53,13 +53,13 @@
 - 
 在左侧导航栏选择“开放能力配置 > 预加载”，进入预加载页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/5rmYb1tPShO1LwPvcztN-w/zh-cn_image_0000002806146302.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/zDpUtPgTS4CbCGtriQf2aw/zh-cn_image_0000002838484769.png)
   
 
 - 
 根据实际需要，在“周期性预加载”、“安装预加载”或者“跳链安装预加载”区域，“数据来源”选择“云函数”，然后点击“函数名称”后的“修改”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/tyfOd3ozR_e1c8TpdGHW7w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/jK5H1kl9Qfaw1ncsFDHpQg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -73,19 +73,19 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ysPZ9UkiQNyiynUtQYwBVA/zh-cn_image_0000002834386061.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/c0iOD26DRniViA40RoIUwA/zh-cn_image_0000002810364842.png)
   
 
 - 
 以“周期性预加载”为例，在“函数名称”下拉框选择实现周期性预加载的函数名称。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/yUjALQ8SQ3mAoEmdO8VsKA/zh-cn_image_0000002805986374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/1o_ydlD2Tm6Njn3jsgdCkg/zh-cn_image_0000002838524739.png)
   
 
 - 
 点击“保存”完成周期性预加载配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/dhBtpbm4RX6jfAUlkX75rw/zh-cn_image_0000002834466055.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/MCGPY6P5TOCd_ndWUPy9Ng/zh-cn_image_0000002810524838.png)
   
 
 - 
@@ -95,7 +95,7 @@
 - 
 （可选）若后续需要修改绑定的云函数，只需点击“函数名称”后的“修改”进行更新。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/zdL9C6Q5R0Ct8UkwFw7LkQ/zh-cn_image_0000002806146304.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Mj8NGoHcQ8iFWOCnB8gxnA/zh-cn_image_0000002838484771.png)
   
 
  
@@ -125,13 +125,13 @@
 - 
 在左侧导航栏选择“开放能力配置 > 预加载”，进入预加载页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/VHu3Sl-NQkqzJc1NmmF2nQ/zh-cn_image_0000002806146302.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/c1q3kFYLQ3SYtm9yduWq7Q/zh-cn_image_0000002838484769.png)
   
 
 - 
 根据实际需要，在“周期性预加载”、“安装预加载”或者“跳链安装预加载”区域，“数据来源”选择“开发者服务器”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/bltmLawOQY-BLQ_0SDdIfA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/DvT3pnrtQKa5uGjb5Ennzg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -145,13 +145,13 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/vpei-6MHQAuERTm1ZmlW2g/zh-cn_image_0000002834386063.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/cet3k3oQQdCrJtUBhS6XEA/zh-cn_image_0000002810364844.png)
   
 
 - 
 点击“下载地址”后的“修改”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/9T8iUKNBTWCQVgaBAW8wNw/zh-cn_image_0000002805986376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/jiWqk2u7TOa3qEcbe4gJyg/zh-cn_image_0000002838524741.png)
   
 
 - 
@@ -177,11 +177,11 @@ IP地址：须填写准确的IP地址，确保没有输入错误。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/fcmab05HQV-V8eo6XtbwuA/zh-cn_image_0000002834466057.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/RBDYCJsuTXSmpbZLb-Y59g/zh-cn_image_0000002810524840.png)
   
 后续HarmonyOS 开发者中心会周期性地向该处配置的开发者服务器（即下载地址）发起一个HTTP GET请求，其中包含的query参数请参考[开发者服务器接口规范](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-prefetch-cloud-interdev#开发者服务器接口规范)，获取到数据后会将整个HTTP body缓存在本地。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/MJQyRMc-Sf6xoIyX9C7ZlA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/kqMz_EJKRVqYGHzvTL_e3A/note_3.0-zh-cn.png) 
  
 
 - 
@@ -203,4 +203,4 @@ IP地址：须填写准确的IP地址，确保没有输入错误。
 - 
 （可选）若后续需要修改下载地址，只需点击“下载地址”后的“修改”进行更新。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/VayYdVNMSS-fx9lThqjCEQ/zh-cn_image_0000002806146306.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/hvXQ0EfMTy2Tc7iJCGLqIg/zh-cn_image_0000002838484773.png)

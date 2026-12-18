@@ -83,4 +83,4 @@ A2A通信：连接建立后，客户端和服务端通过标准化的接口进�
      
 图1 智能体架构示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/mYt0Y1KkQ6u1Ac9fgWiixQ/zh-cn_image_0000002834384213.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/PHRLcP7rS8m7AMvKb5DxuQ/zh-cn_image_0000002838482923.png)

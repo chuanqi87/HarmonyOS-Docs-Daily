@@ -6,7 +6,7 @@
     
 FAST Kit提供Segment Map用于查询维护区间信息，实现数据序列区间段的快速更新和快速查询。线段表（Segment Map）是一种用于高效处理区间段信息的数据结构，适用于需要频繁对数据序列的某个区间段进行统计或修改的场景。其典型操作包括单点修改、区间修改、区间查询等。
     
-线段表有多种实现方式，其中最常见的是使用二分树的方案，也被称为线段树（Segment Tree）。与直接遍历区间相比，线段表能将许多区间操作的时间复杂度从 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Hrow-1xAQPyp2Wre4dwd8A/zh-cn_image_0000002806145782.png) 优化至![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/VnJ776wwQm6DVXcQxYXO6A/zh-cn_image_0000002834385539.png)，在处理大规模数据时优势显著，为构建高性能、响应迅速的应用程序提供数据结构基础。
+线段表有多种实现方式，其中最常见的是使用二分树的方案，也被称为线段树（Segment Tree）。与直接遍历区间相比，线段表能将许多区间操作的时间复杂度从 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/GLB09FBqTRe2HoPkVmpoQA/zh-cn_image_0000002838484253.png) 优化至![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/T8oC1oAuTgq-H3m8SDNU2A/zh-cn_image_0000002810364326.png)，在处理大规模数据时优势显著，为构建高性能、响应迅速的应用程序提供数据结构基础。
     
      []()[]()     
 #### 接口说明
@@ -27,7 +27,7 @@ FAST Kit提供Segment Map用于查询维护区间信息，实现数据序列区�
         
           | FAST_EXPORT [FAST_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#fast_errorcode-1) [HMS_FAST_SegmentMap_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#hms_fast_segmentmap_create) ([FAST_SegmentMapHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#fast_segmentmaphandle) *handle, size_t size, const int32_t *array, [FAST_SegmentMapConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#fast_segmentmapconfig) *config)          | 创建线段表。        
         
-          | FAST_EXPORT void [HMS_FAST_SegmentMap_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#hms_fast_segmentmap_destroy) ([FAST_SegmentMapHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#fast_segmentmaphandle) handle)          | 销毁线段表实例，释放内存，再次调用为未定义行为。        
+          | FAST_EXPORT void [HMS_FAST_SegmentMap_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#hms_fast_segmentmap_destroy) ([FAST_SegmentMapHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#fast_segmentmaphandle) handle)          | 销毁线段表实例。        
         
           | FAST_EXPORT [FAST_ErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#fast_errorcode-1) [HMS_FAST_SegmentMap_Update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#hms_fast_segmentmap_update) ([FAST_SegmentMapHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/fast-kit-fast#fast_segmentmaphandle) handle, size_t left, size_t right, int32_t value)          | 更新线段表的区间，根据配置按照赋值、加法、减法等操作更新。        
         

@@ -6,7 +6,7 @@
     
 Refresh是提供下拉刷新交互的容器组件，适用于列表数据刷新、页面内容更新等需要用户触发数据更新的场景。它支持自定义刷新区域显示内容和文本、设置下拉偏移量和跟手系数、控制最大下拉距离等，可灵活适配不同应用的下拉刷新需求，提供一致且流畅的刷新体验。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/ZgHrAmPVSpa7WAN2poa5Aw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/XHQNgZvOSvajCEBY9_pI9A/note_3.0-zh-cn.png)      
       
        
 -         
@@ -161,7 +161,7 @@ promptText设置有效时，[refreshOffset](#refreshoffset12)属性默认值为9
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/QUjDXrQFS1y2gRye-PH67Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Zz57SfhNRiC8Zmw6u6Hg9g/note_3.0-zh-cn.png)       
        
         
 - 当未设置builder或refreshingContent时，是通过更新子组件的[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate)属性实现的下拉位移效果。下拉位移过程中不会触发子组件的[onAreaChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-area-change-event#onareachange)事件。子组件设置[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate)属性时不会生效。
@@ -467,7 +467,7 @@ onOffsetChange(callback: Callback<number>)
      
 下拉距离发生变化时触发回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/ba4GsPFSQIO30dEI2q4p0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/8JpShHdzRwO8QBslG444vw/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -599,7 +599,7 @@ struct RefreshExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/2NMx54ADRWmQCflteN4WCA/zh-cn_image_0000002834386977.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/IBHRkzRBS2WJijwinTVf2A/zh-cn_image_0000002810365750.gif)
     
     
      []()[]()     
@@ -661,7 +661,7 @@ struct RefreshExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/tESI8OUpST-4O-7fBdlf-g/zh-cn_image_0000002805987288.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/4T4FypIfTretRqzDHmixUQ/zh-cn_image_0000002838525649.gif)
     
     
      []()[]()     
@@ -735,7 +735,7 @@ struct RefreshExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/DqPVRwP8SC-t8TjOTX_7GQ/zh-cn_image_0000002834466975.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/6VLlx6TaQ8yNXT0ZY7rnwA/zh-cn_image_0000002810525746.gif)
     
     
      []()[]()     
@@ -831,7 +831,7 @@ struct RefreshExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ES0ptAM3RZy3rftcK73V0w/zh-cn_image_0000002806147222.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/C6ZtYoOQSZeWolXHHbjZAQ/zh-cn_image_0000002838485679.gif)
     
     
      []()[]()     
@@ -919,7 +919,7 @@ struct RefreshExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/90ky1vD_TISYMaGuSm4oCw/zh-cn_image_0000002834386979.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/6pnlsgFNQFmnuZcBBiQcHQ/zh-cn_image_0000002810365752.gif)
     
     
      []()[]()     
@@ -1021,7 +1021,7 @@ struct ListRefreshLoad {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/of6pVd6zRnW7xCC9t5QNRQ/zh-cn_image_0000002805987290.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/gyVBRDXxRWmI00kiLlXkWQ/zh-cn_image_0000002838525651.gif)
     
     
      []()[]()     
@@ -1083,7 +1083,7 @@ struct RefreshExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/NHlwliRCRIiOneZTeM5vCQ/zh-cn_image_0000002834466977.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/dsOMZZ89RWi5t4Ge2LHeBw/zh-cn_image_0000002810525748.gif)
     
     
      []()[]()     
@@ -1154,7 +1154,7 @@ struct RefreshExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/LLYTEEw0QIKLNGMDA8BVlw/zh-cn_image_0000002806147224.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/GlAnE0dpRtWzVqo13fWyiw/zh-cn_image_0000002838485681.gif)
     
     
      []()[]()     
@@ -1220,7 +1220,7 @@ struct RefreshExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/9dpRiW44Rka37Q6ZsufibQ/zh-cn_image_0000002834386981.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/SXLwN3dpQpW8PllkLG69eA/zh-cn_image_0000002810365754.gif)
     
     
      []()[]()     
@@ -1325,4 +1325,4 @@ struct RefreshExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/UQIIflKwTNOADut5XV7XNA/zh-cn_image_0000002805987292.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/_pMg3wGnROiH7ihsrWu1zg/zh-cn_image_0000002838525653.gif)

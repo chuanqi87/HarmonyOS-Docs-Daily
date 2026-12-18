@@ -55,7 +55,7 @@
  
  | [int32_t OH_DisplaySoloist_Stop(OH_DisplaySoloist* displaySoloist)](#oh_displaysoloist_stop)  | -  | 用于停止请求VSync信号，并停止调用回调函数callback；同时会使通过[OH_DisplaySoloist_SetExpectedFrameRateRange](#oh_displaysoloist_setexpectedframeraterange)设置的期望帧率范围失效。停止后可再次调用[OH_DisplaySoloist_Start](#oh_displaysoloist_start)重新启动。与[OH_DisplaySoloist_Start](#oh_displaysoloist_start)成对使用，且必须在[OH_DisplaySoloist_Start](#oh_displaysoloist_start)之后调用。 
  
- | [int32_t OH_DisplaySoloist_SetExpectedFrameRateRange(OH_DisplaySoloist* displaySoloist, DisplaySoloist_ExpectedRateRange* range)](#oh_displaysoloist_setexpectedframeraterange)  | -  | 设置VSync期望帧率范围，设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法或传入DisplaySoloist_ExpectedRateRange(0, 0, 0)时，将跟随应用当前运行的帧率。建议在调用[OH_DisplaySoloist_Start](#oh_displaysoloist_start)前设置，以便立即生效；调用[OH_DisplaySoloist_Start](#oh_displaysoloist_start)之后设置也可以生效但可能存在延迟。 
+ | [int32_t OH_DisplaySoloist_SetExpectedFrameRateRange(OH_DisplaySoloist* displaySoloist, DisplaySoloist_ExpectedRateRange* range)](#oh_displaysoloist_setexpectedframeraterange)  | -  | 设置VSync期望帧率范围，设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法时，将跟随应用当前运行的帧率。建议在调用[OH_DisplaySoloist_Start](#oh_displaysoloist_start)前设置，以便立即生效；调用[OH_DisplaySoloist_Start](#oh_displaysoloist_start)之后设置也可以生效但可能存在延迟。 
   
  
  
@@ -193,7 +193,7 @@ int32_t OH_DisplaySoloist_Start(OH_DisplaySoloist* displaySoloist, OH_DisplaySol
 
  | 类型  | 说明 
   
- | int32_t  | 返回值为0表示执行成功；-1表示执行失败，可能原因是传入错误的displaySoloist或callback。 
+ | int32_t  | 返回值为0表示执行成功；-1表示执行失败，可能原因是传入错误的displaySoloist。 
   
  
  
@@ -241,7 +241,7 @@ int32_t OH_DisplaySoloist_SetExpectedFrameRateRange(OH_DisplaySoloist* displaySo
  
 描述
  
-设置VSync期望帧率范围，设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法或传入DisplaySoloist_ExpectedRateRange(0, 0, 0)时，将跟随应用当前运行的帧率。建议在调用[OH_DisplaySoloist_Start](#oh_displaysoloist_start)前设置，以便立即生效；调用[OH_DisplaySoloist_Start](#oh_displaysoloist_start)之后设置也可以生效但可能存在延迟。
+设置VSync期望帧率范围，设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法时，将跟随应用当前运行的帧率。建议在调用[OH_DisplaySoloist_Start](#oh_displaysoloist_start)前设置，以便立即生效；调用[OH_DisplaySoloist_Start](#oh_displaysoloist_start)之后设置也可以生效但可能存在延迟。
  
 起始版本： 12
  

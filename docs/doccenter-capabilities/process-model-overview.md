@@ -43,9 +43,9 @@ Render进程：应用中的Web组件运行时，系统会为之分配一个Rende
      
 图1 基本进程类型
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/EPqWteK6ROutyuqVnBlfYQ/zh-cn_image_0000002806144422.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/6jICSnicR9al9Lxm28qi4g/zh-cn_image_0000002810522956.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Ma1iGkumROyFyDO59vkN-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/JaAyMYkYQuqDoJEwEmyPIQ/note_3.0-zh-cn.png)       
        
         
 - 进程名称的命名无固定规则，而且与进程类型也不存在直接关联，不能用于业务逻辑的判断。例如，开发者开发了一款应用com.example.myapplication，其中有一个输入法组件[InputMethodExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inputmethod-extension-ability)，输入法组件是运行在独立进程中的，通常情况下其进程名是为“com.example.myapplication:input”。但这并不是固定的，该进程名对应的进程不一定是输入法进程，输入法进程也不一定是该进程名。
@@ -83,4 +83,4 @@ Render进程：应用中的Web组件运行时，系统会为之分配一个Rende
      
 图2 独立进程配置和子进程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ba-G9xkxTzWIMW0vyotjVA/zh-cn_image_0000002834384181.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/QOXiMRj_Sguu3ArKNLJMaQ/zh-cn_image_0000002838482891.png)

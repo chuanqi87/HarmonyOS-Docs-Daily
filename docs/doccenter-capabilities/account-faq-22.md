@@ -34,7 +34,7 @@ Profile文件无效。
 -       
 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，在“基础信息 > 基本信息”下，找到Client ID和APP ID。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/6anLnbf7T0mSrwgnN2hOgw/zh-cn_image_0000002805986244.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/qIkEx95RR2OmIIrczn2ykA/zh-cn_image_0000002838524611.png)
       
        
 -         

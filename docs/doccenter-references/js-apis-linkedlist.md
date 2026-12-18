@@ -10,7 +10,7 @@ LinkedList和[List](https://developer.huawei.com/consumer/cn/doc/doccenter-refer
  
 LinkedList和[ArrayList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arraylist)相比，LinkedList插入数据效率高于ArrayList，而ArrayList查询效率高于LinkedList。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/8LuIQ6yaTySUT3rn45tJDQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/UHEHo_b7TqmFfItLG5TVFw/caution_3.0-zh-cn.png) 
  
 在LinkedList中使用[index]的方式获取元素可能导致结果不可预测，推荐使用get()方法。
   
@@ -24,11 +24,17 @@ LinkedList和[ArrayList](https://developer.huawei.com/consumer/cn/doc/doccenter-
 - T： Type，泛型类型参数，可以是任意类型
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/RcTg0fx8T9Kgw217_w8bIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/iJ2h8_NSR5ymqkzaGt7vgg/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+  
+
   
 
   

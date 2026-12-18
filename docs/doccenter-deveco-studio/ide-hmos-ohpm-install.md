@@ -18,7 +18,7 @@ ohpm install [options] <har file>
 alias: i
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/RmzFEO0_RQWhozYCVRgONQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/UCP5AhrFQY6VZTH9ETVoBA/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -391,10 +391,10 @@ install completed in 0s 362ms
  
  
 []()[]()
-#### oh_modules 
+#### oh_modules
 
- 
 同一项目下所有 Module 的依赖都会被统一安装在项目根目录下的 oh_modules 目录中，同时会在项目各 Module 根目录下的 oh_modules 中生成该 Module 的直接依赖的软链接，这些软链接会指向项目根目录下 oh_modules 中的 .ohpm 目录下依赖实际存储目录。
+ 
  
 []()[]()
 #### target_path
@@ -444,6 +444,6 @@ ohpm install指定target_path时依赖配置优先级说明：
  
 4、overrides中的依赖版本优先级高于<target_path>/moduleName/oh-package.json5中对应的依赖版本。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/cOeB4VhyQFqYwVi9PeNswA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/hfHynhu4TkO0uy3AE781Ng/caution_3.0-zh-cn.png) 
 
 仅当<target_path>/dependencyMap.json5中targetName的值不为空且不等于'default'时，<project_root>/moduleName目录下生成的lock文件名才会变更为：oh-package-targetName-lock.json5。

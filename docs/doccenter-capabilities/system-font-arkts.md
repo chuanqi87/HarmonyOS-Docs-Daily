@@ -77,7 +77,7 @@ for (let i = 0; i < fontConfig.fallbackGroups.length; i++) {
      
 以下打印的示例为应用设备系统对应的部分系统字体配置信息情况，不同设备系统配置信息可能不同，此处仅示意。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/MwOyInmeTdWAai6pRTnS3A/zh-cn_image_0000002805986154.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/FsUgUiD2So6WC4dSB-Zw0A/zh-cn_image_0000002838524523.png)
     
     
      []()[]()     
@@ -162,4 +162,4 @@ let paragraph = paragraphBuilder.build();
      
 效果展示如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/KdF4No1zQKuE5xGQvgyJlA/zh-cn_image_0000002834465837.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Yo5DVIjSTTubgcha5J69UA/zh-cn_image_0000002810524622.png)

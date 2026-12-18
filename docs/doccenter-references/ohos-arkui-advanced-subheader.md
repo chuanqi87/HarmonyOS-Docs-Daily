@@ -6,7 +6,7 @@
 
 子标题，用于列表项或内容项顶部，将该列表或内容划分为一个区块，子标题名称用来概括该区块内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/OxilZS27SYaAOg7gKigx6Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/OURub4xQTB-bGnGhCDezDw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -37,7 +37,7 @@ import { SubHeader } from '@kit.ArkUI';
 
 无
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/m3GUeTnRTSmYJxZ3rqothA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/qA5qDh0bQpmrwc7hv4b37g/note_3.0-zh-cn.png) 
  
 不支持设置文本相关。
   
@@ -509,7 +509,7 @@ struct SubHeaderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/dEtVfGdoTb6gDFZAibAoiw/zh-cn_image_0000002805987806.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/x0vCS-IyTGy0Vut-lWpQKA/zh-cn_image_0000002838526167.png)
  
   
 []()[]()
@@ -541,7 +541,7 @@ struct SubHeaderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/PSqowsL7RlmOxTn_6gOcvw/zh-cn_image_0000002834467495.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/IfqsAXNTQCKZTZplaRob2w/zh-cn_image_0000002810526264.png)
  
   
 []()[]()
@@ -591,7 +591,7 @@ struct SubHeaderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/EKuEo98UTeuwso48CLhDIA/zh-cn_image_0000002806147740.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/U25TtELCSIOHlPB-ocVlFQ/zh-cn_image_0000002838486197.png)
  
   
 []()[]()
@@ -627,7 +627,7 @@ struct SubHeaderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/qEZh_4qyTei6i5oY5R2C_w/zh-cn_image_0000002834387497.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/OjjfFOUVR_SQhF7oNDSXVg/zh-cn_image_0000002810366270.gif)
  
   
 []()[]()
@@ -687,7 +687,7 @@ struct SubHeaderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/PZt-gwkTT0OxuN7KCeuffw/zh-cn_image_0000002805987808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/uAJfyV6SSL2O8oQzoKv-LQ/zh-cn_image_0000002838526169.png)
  
   
 []()[]()
@@ -733,7 +733,7 @@ struct SubHeaderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/-hQTv0y7R--vAOHFVraOvg/zh-cn_image_0000002834467497.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/7KjS30YWTQa1P2-COyZ-tA/zh-cn_image_0000002810526266.png)
  
   
 []()[]()
@@ -774,7 +774,7 @@ struct SubHeaderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/zuLMEWFMRJqygrpWz9BVuw/zh-cn_image_0000002806147742.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/1YmrsOXmRz-n3-U-4zfGjQ/zh-cn_image_0000002838486199.png)
  
   
 []()[]()
@@ -848,7 +848,7 @@ struct SubHeaderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/oexm5BNGT0-Ago9jdaZf9Q/zh-cn_image_0000002834387499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/sWOjJzZnT8-7udFnyK7wXg/zh-cn_image_0000002810366272.png)
  
   
 []()[]()
@@ -884,7 +884,7 @@ struct SubHeaderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/iA-e7fgVTCifNJghA53vxQ/zh-cn_image_0000002805987810.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/GaSac0vNQA6sPfzMyygPtw/zh-cn_image_0000002838526171.png)
  
   
 []()[]()
@@ -924,4 +924,4 @@ struct SubHeaderExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/yzbG7LwtQriSoJRCIeI3CA/zh-cn_image_0000002834467499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ujOF1JWIQLOvHtstfZsaJQ/zh-cn_image_0000002810526268.png)

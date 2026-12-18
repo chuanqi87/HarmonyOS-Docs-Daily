@@ -1791,6 +1791,7 @@ acceptCollaboration(acceptParameters: Record<string, object>): Promise<void>
 import { gameNearbyTransfer } from '@kit.GameServiceKit';
 import { AbilityConstant, UIAbility } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 export default class EntryAbility extends UIAbility {
   // 协同回调

@@ -4,7 +4,7 @@
 # AR Engine错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/42KZRCUCRZuF-a8zSIrJ_g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/MZ3TjDF3SOWeh4pW8lmnyQ/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
       
@@ -245,11 +245,11 @@ The number of images added exceeds the maximum.
      
 可能原因
      
-将图像到跟踪图像数据库超出了最大数量限制。
+将图像添加到跟踪图像数据库超出了最大数量限制。
      
 处理步骤
      
-排查应用在添加图像到跟踪图像数据库是否超过最大数量限制。
+排查应用在添加图像到跟踪图像数据库时是否超过最大数量限制。
      
       
 -        

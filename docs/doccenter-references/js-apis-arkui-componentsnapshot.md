@@ -10,7 +10,7 @@
     
 组件截图典型使用场景（如长截图）及最佳实践请参考[使用组件截图](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-uicontext-component-snapshot)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/P0xhAH1NSYuliz2n9TsgMQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/94Fk-ukoSJW2e31VcxBfgw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -51,7 +51,7 @@ get(id: string, callback: AsyncCallback<image.PixelMap>, options?: SnapshotOptio
      
 获取已加载的组件的截图，传入组件的[组件标识](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id)，找到对应组件进行截图。通过回调返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/6MlbFQ7xTF-F87_6MlLOtg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/7P2FYCUPRZCzLtsCu6h_9Q/note_3.0-zh-cn.png)       
        
         
 -          
@@ -101,7 +101,7 @@ get(id: string, callback: AsyncCallback<image.PixelMap>, options?: SnapshotOptio
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/oy0Ho0wiS_yNSFM8EsSH0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/_54khYt7SvqUiA7Wry3D8Q/note_3.0-zh-cn.png)       
        
 直接使用componentSnapshot可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getComponentSnapshot](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getcomponentsnapshot12)获取绑定实例的componentSnapshot。
       
@@ -150,7 +150,7 @@ struct SnapshotExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/c7_gBaRoS7-cMaOjcDBAZA/zh-cn_image_0000002834466661.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/_upz1DosR3CsUPnlxmPP5g/zh-cn_image_0000002810525440.gif)
     
     
      []()[]()     
@@ -160,7 +160,7 @@ get(id: string, options?: SnapshotOptions): Promise<image.PixelMap>
      
 获取已加载的组件的截图，传入组件的[组件标识](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id)，找到对应组件进行截图。通过Promise返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/xXKjvSW-RnCJd5jcIeHD8w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/amEBJny3TEKZ2B23S6mjJg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -218,7 +218,7 @@ get(id: string, options?: SnapshotOptions): Promise<image.PixelMap>
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/oWNnpYlhTvquxkZPw_OATQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/11OLlOfWTBGyPGW-f7g1IA/note_3.0-zh-cn.png)       
        
 直接使用componentSnapshot可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getComponentSnapshot](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getcomponentsnapshot12)获取绑定实例的componentSnapshot。
       
@@ -266,7 +266,7 @@ struct SnapshotExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/zX2ti63TQr28Pbnx6x7xjw/zh-cn_image_0000002834466661.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/vqpxVVXTSX6Uho183biEew/zh-cn_image_0000002810525440.gif)
     
     
      []()[]()     
@@ -276,7 +276,7 @@ createFromBuilder(builder: CustomBuilder, callback: AsyncCallback<image.PixelMap
      
 在应用后台渲染CustomBuilder自定义组件，并输出其截图。通过回调返回结果并支持在回调中获取离屏组件绘制区域坐标和大小。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/zeqDY8BcRO203ab2FRRwmg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/s_AXoZooRZiu71T5486jDQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -366,7 +366,7 @@ An image component in builder is not ready for taking a snapshot. The check for 
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/fRX2PeO2RHCTnkGoEcjM0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/4KUsgT3eQUWRvj5fxj0sYg/note_3.0-zh-cn.png)       
        
 直接使用componentSnapshot可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getComponentSnapshot](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getcomponentsnapshot12)获取绑定实例的componentSnapshot。
       
@@ -434,7 +434,7 @@ struct OffscreenSnapshotExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/1YwdfgA1SHOXx4i0KY1pLA/zh-cn_image_0000002806146908.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/0rLd3F01R5GMozag6lQV2A/zh-cn_image_0000002838485373.gif)
     
     
      []()[]()     
@@ -444,7 +444,7 @@ createFromBuilder(builder: CustomBuilder, delay?: number, checkImageStatus?: boo
      
 在应用后台渲染CustomBuilder自定义组件，并输出其截图。通过Promise返回结果，支持获取离屏组件绘制区域的坐标和大小。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/tmNX4XUGSJ2YE9uwMgPKfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/JXFNyfg1Rf6OKvCx3as6aA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -540,7 +540,7 @@ An image component in builder is not ready for taking a snapshot. The check for 
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/hbqDvWGGRV6QEqfjcSiMTQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/_XTSlFX0TGqf9XeUMvBECw/note_3.0-zh-cn.png)       
        
 直接使用componentSnapshot可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getComponentSnapshot](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getcomponentsnapshot12)获取绑定实例的componentSnapshot。
       
@@ -606,7 +606,7 @@ struct OffscreenSnapshotExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/lRNHGUJMTNmXHWq3E02dKw/zh-cn_image_0000002806146908.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Bj0ttV9LSoOLtqRe_WYU1g/zh-cn_image_0000002838485373.gif)
     
     
      []()[]()     
@@ -616,7 +616,7 @@ getSync(id: string, options?: SnapshotOptions): image.PixelMap
      
 获取已加载的组件的截图，传入组件的[组件标识](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id)，找到对应组件进行截图。同步等待截图完成返回[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/aQRj2hNETSGYo3l68MMQbQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/J-iJI5KBTLSMEdICT9KQHQ/note_3.0-zh-cn.png)       
        
 截图会获取最近一帧的绘制内容。如果在组件触发更新的同时调用截图，更新的渲染内容不会被截取到，截图会返回上一帧的绘制内容。
       
@@ -670,7 +670,7 @@ Unsupported color space or dynamic range mode in snapshot options.
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/APWi0XN2Rg-3ed0so-EPkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/pXA0CVrrRmOJsn2n_8jJ4Q/note_3.0-zh-cn.png)       
        
 直接使用componentSnapshot可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题。建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getComponentSnapshot](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getcomponentsnapshot12)获取绑定实例的componentSnapshot。
       
@@ -718,7 +718,7 @@ struct SnapshotExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/1VRiwQuwT8WSbUUFuMb-ig/zh-cn_image_0000002834466661.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/8LMnie4mSeaRbMTOWaYETg/zh-cn_image_0000002810525440.gif)
     
     
      []()[]()     
@@ -907,7 +907,7 @@ struct SnapshotColorModeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/es8D3skeTbCVeilZ7P400g/zh-cn_image_0000002834466661.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/QJIDv1wfRPeQAeDJMjnzpA/zh-cn_image_0000002810525440.gif)
     
     
      []()[]()     
@@ -1015,7 +1015,7 @@ struct SnapshotDynamicRangeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/jSNRvyGZSV-FTlALOiUNgA/zh-cn_image_0000002834466661.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/DqRG-5hHSL2drtzlassy6A/zh-cn_image_0000002810525440.gif)
     
     
      []()[]()     
@@ -1141,7 +1141,7 @@ type SnapshotRegionType = SnapshotRegion | LocalizedSnapshotRegion
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/KdzEG-bEQt25PInwnYiIFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/qdIMaAzJRvyb9deFGMkLGA/note_3.0-zh-cn.png)       
        
 直接使用componentSnapshot可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getComponentSnapshot](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getcomponentsnapshot12)获取绑定实例的componentSnapshot。
       
@@ -1208,4 +1208,4 @@ struct SnapshotExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/wrEaIf89RGaZedjD0HWKIw/zh-cn_image_0000002834386669.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/dxM0VGWsTpO4I_jPVr2hbg/zh-cn_image_0000002810365446.gif)

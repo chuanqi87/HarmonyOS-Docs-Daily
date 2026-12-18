@@ -90,7 +90,7 @@ message set after Welcome
       
 - [@Watch](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-watch)的监听函数是否执行。
       
-- 如果状态变量为复杂类型且需要观察其属性的赋值变化，开发者还可以通过[getTarget](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-gettarget)来判断当前变量是否可观察。
+- 如果状态变量为对象类型或内置类型（Array、Map、Set、Date）且需要观察其属性的赋值变化，开发者还可以通过[getTarget](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-gettarget)来判断当前变量是否可观察。
       
 - 使用DevEco Studio的Profiler工具观察此次赋值是否有状态变量变化的上报，具体使用方法见[状态管理Profiler调优能力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-inspector-profiler#状态管理profiler调优能力)。
      
@@ -165,7 +165,7 @@ struct Child {
 -        
 ArkUI State泳道没有状态变量变化的上报信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/JhOO0p75TqqLGv26t2qduA/zh-cn_image_0000002806144730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/G-O7WMnvQWCoURHUATXMag/zh-cn_image_0000002810523264.png)
       
      
      
@@ -242,7 +242,7 @@ struct InnerDisplay {
 -        
 ArkUI State泳道有状态变量变化的上报信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Ez7ELkhrQKmPPTmaBgLnZw/zh-cn_image_0000002834384489.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/XLWcUO9JSk2CpcrfEcvpAw/zh-cn_image_0000002838483197.png)
       
      
      
@@ -322,7 +322,7 @@ struct ObservabilityV2Page {
      
 基于上面的示例，观察ArkUI State泳道，有两次状态变量的变化上报，即this.info.value和this.info.numberArr。count不是@Trace装饰的，所以不会被观察到变化，也不会在Profiler上报状态变量的变化。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/gTXtkd46QESj65x7VZPp8Q/zh-cn_image_0000002805984796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/KVy4cqzEQMqGLYdCxJnzaw/zh-cn_image_0000002810363270.png)
     
     
      []()[]()     

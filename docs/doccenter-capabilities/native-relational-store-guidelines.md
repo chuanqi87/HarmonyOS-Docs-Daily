@@ -238,7 +238,7 @@ if (store_ == NULL) {
     return;
 }
 if (errCode != OH_Rdb_ErrCode::RDB_OK) {
-    OH_LOG_ERROR(LOG_APP, "Create attachStore failed, errCode: %{public}d", errCode);
+    OH_LOG_ERROR(LOG_APP, "Create store failed, errCode: %{public}d", errCode);
     OH_Rdb_DestroyConfig(config);
     OH_Rdb_CloseStore(store_);
     return;
@@ -292,7 +292,7 @@ valueBucket->destroy(valueBucket);
 valueBucket2->destroy(valueBucket2);
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/5xFr9cUGSSauovlfzhxC7A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/7AaRkKuTSLCGQ2E2UeziYQ/note_3.0-zh-cn.png)         
          
 关系型数据库没有显式的flush操作实现持久化，数据插入即保存在持久化文件。
         
@@ -573,7 +573,7 @@ int ret = OH_RdbTrans_Execute(trans, transCreateTableSql, nullptr, &execResult);
     
 // 创建OH_Data_Values实例
 OH_Data_Values *values = OH_Values_Create();
-ret = OH_Values_PutInt(values, 1); // The value of id is 1
+ret = OH_Values_PutInt(values, 1); // The value of data1 is 1
 ret = OH_Values_PutInt(values, 2); // The value of data2 is 2
 ret = OH_Values_PutReal(values, 1.1); // The value of data3 is 1.1
 ret = OH_Values_PutText(values, "1"); // The value of data4 is 1
@@ -641,7 +641,7 @@ if (transUpdatePredicates == NULL) {
 }
 auto targetValue = OH_Rdb_CreateValueObject();
 int64_t two = 2;
-targetValue->putInt64(targetValue, &two, 1); // The value of id is 1
+targetValue->putInt64(targetValue, &two, 1); // The value of data2 is 2
 transUpdatePredicates->equalTo(transUpdatePredicates, "data2", targetValue);
 
 int64_t updateRows = -1;
@@ -778,6 +778,7 @@ OH_LOG_INFO(LOG_APP, "Insert data result: %{public}d", rowId);
 valueBucket->destroy(valueBucket);
 OH_Rdb_CloseStore(attachStore);
 // ...
+int errCode = 0;
 // 附加数据库
 size_t attachedNumber = 0;
 // The maximum waiting time allowed for attaching databases is 10
@@ -796,8 +797,8 @@ if (predicates == NULL) {
     return;
 }
 char *colName[] = {};
-int len = sizeof(colName) / sizeof(colName[0]);
-OH_Cursor *cursor = OH_Rdb_Query(store_, predicates, colName, len);
+int colLen = sizeof(colName) / sizeof(colName[0]);
+OH_Cursor *cursor = OH_Rdb_Query(store_, predicates, colName, colLen);
 if (cursor == NULL) {
     OH_LOG_ERROR(LOG_APP, "Query failed.");
     // The maximum waiting time allowed for detaching databases is 10

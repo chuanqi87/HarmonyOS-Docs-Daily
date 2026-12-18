@@ -29,7 +29,7 @@
 - 终点时间：视频内容开始播放，画面首次变化的时间。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/WbtlIGz_R4GuIkIVdyiQag/zh-cn_image_0000002806145990.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/qTOxBtlvQWeR3MGfUh6mSw/zh-cn_image_0000002838484461.gif)
  
   
 []()[]()
@@ -77,7 +77,7 @@
  
 图 1 流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/86L1TqnHTgWqT8VXCD3ePQ/zh-cn_image_0000002834385751.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/3nXufqtlTCGAFA-QDhX00g/zh-cn_image_0000002810364534.png)
  
 
 - 
@@ -87,7 +87,7 @@
 - 
 使用LazyForEach进行数据懒加载，设置cachedCount属性指定缓存数量，搭配组件复用能力。冷启动时创建并初始化AVPlayer到prepared阶段。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/kH6XgFVeQ16G1mnTbu4yFQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/PHHv3BnuSXG2JvaGGQqevw/note_3.0-zh-cn.png) 
  
 在滚动容器中使用了LazyForEach，框架会根据滚动容器可视区域按需创建组件，当组件滑出可视区域外时，框架会进行组件销毁回收以降低内存占用，详情参考[《LazyForEach》](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-lazyforeach)。
   
@@ -101,7 +101,7 @@
  
 图 2 异步加载示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/OBKjNVAvTnKQM69-KONWUw/zh-cn_image_0000002805986060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/nO8b8gF3TD-SiAtMAAByCA/zh-cn_image_0000002838524431.png)
  
 在缓存池中有多个播放器实例，播放视频A时，提前预加载视频B并进入prepare状态；切换短视频时，可以立即播放已预加载的视频B，减少切换时间。手势上下滑动的时候，在动画开始时就更新当前索引值，最终实现短视频快速切换，综合起播时间≤230ms。
  

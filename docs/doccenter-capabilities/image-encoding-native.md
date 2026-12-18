@@ -4,7 +4,7 @@
 # 图片编码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/UyLmtsJbSXuiaY5aYle1qA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/kOktIsb9QbqYP5TGUgQfbQ/note_3.0-zh-cn.png)      
       
 当前开发指导使用的接口为[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image)模块下的C API，可完成图片编解码，图片接收器，处理图像数据等功能。这部分API在API version 11之前发布，在后续的版本不再增加新功能，不再推荐使用。
       
@@ -45,11 +45,11 @@
      
 如下为图片编码调用关系图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/tztlbWWCRw6DS77PYNoFUQ/zh-cn_image_0000002805986046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/NL8UEXZ7TEeJ1sfSk48lew/zh-cn_image_0000002838524417.png)
     
     
      []()[]()     
-#### [h2]在 CMake 脚本中链接动态库
+#### [h2]在CMake脚本中链接动态库
      
 ```cmake
 target_link_libraries(entry PUBLIC libace_napi.z.so)
@@ -111,7 +111,7 @@ ImagePacker_Native* nativePacker = OH_ImagePacker_InitNative(env, packer);
 -          
 编码参数：包括编码格式与编码质量。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/MHf1FUyxQfeFZTOepFxpyQ/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/EVTiqFr_Q1ygTEXNuPCNqQ/note_3.0-zh-cn.png)           
            
 根据MIME标准，标准编码格式为image/jpeg。当使用image编码时，编码参数中的编码格式format设置为image/jpeg，image编码后的文件扩展名可设为.jpg或.jpeg，可在支持image/jpeg解码的平台上使用。
           

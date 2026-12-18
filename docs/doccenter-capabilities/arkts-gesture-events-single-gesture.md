@@ -116,15 +116,11 @@ export struct Tap {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/_yUDFlKzQcuVm-lRoh_cfw/zh-cn_image_0000002834464901.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/tAPX90a1S3W8_3wOotnZRA/zh-cn_image_0000002838523589.gif)
     
     
      []()[]()     
 #### 长按手势（LongPressGesture）
-     
-```ts
-LongPressGesture(value?:{fingers?:number, repeat?:boolean, duration?:number})
-```
      
 长按手势用于触发长按手势事件，参数定义参考[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)。
      
@@ -173,7 +169,7 @@ export struct LongPress {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/hkK8klH2SsaiyxqFcEVClA/zh-cn_image_0000002806145152.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/EzkY-V5oSz2S54LM96Tbmg/zh-cn_image_0000002810523688.gif)
     
     
      []()[]()     
@@ -183,7 +179,7 @@ export struct LongPress {
 PanGesture(value?: { fingers?: number; direction?: PanDirection; distance?: number } | PanGestureOptions)
 ```
      
-滑动手势用于触发滑动手势事件，滑动达到最小滑动距离（默认值为5vp）时滑动手势识别成功，参数定义参考[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)。
+滑动手势用于触发滑动手势事件，滑动达到最小滑动距离（手写笔默认值：8vp，其余输入源默认值：5vp）时滑动手势识别成功，参数定义参考[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)。
      
 以下以实现一个简单的音量控制为例，可以通过滑动手势的回调函数处理多种不同的输入情况下的音量值增减的逻辑。
      
@@ -282,9 +278,9 @@ export struct VolumeControlDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YHNDpxhNSRyBfUHcO0xIMA/zh-cn_image_0000002834384909.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/cdivGs6cSfCOgFL02KtTHQ/zh-cn_image_0000002838483621.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/QDTwfpqGS2WCl0VDPS0Zqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/zsqxza7-TFGNgjFs18IUMg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -368,7 +364,7 @@ export struct Pinch {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/LXTgbofORoaxel1xw8SoCg/zh-cn_image_0000002805985216.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/G2e2bYvaSm6Y2YMBsoBTng/zh-cn_image_0000002810363694.gif)
     
     
      []()[]()     
@@ -435,7 +431,7 @@ export struct Rotation {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/oMZGBYaIRoiTkp1WJLUQ8Q/zh-cn_image_0000002834464903.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/WGxfppYcSvWlPhp5UjXqRA/zh-cn_image_0000002838523591.gif)
     
     
      []()[]()     
@@ -445,7 +441,7 @@ export struct Rotation {
 SwipeGesture(value?: { fingers?: number; direction?: SwipeDirection; speed?: number })
 ```
      
-快滑手势用于触发快滑事件，当滑动速度大于100vp/s时可以识别成功，参数定义参考[SwipeGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-swipegesture)。
+快滑手势用于触发快滑事件，当滑动速度达到100vp/s时可以识别成功，参数定义参考[SwipeGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-swipegesture)。
      
 以在Column组件上绑定快滑手势实现组件的旋转为例：
      
@@ -494,8 +490,8 @@ export struct Swipe {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/oqWaMRQbQ5aotzPuNZ2zoQ/zh-cn_image_0000002806145154.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/58XcnN5fSo-IbYu-sK7nbg/zh-cn_image_0000002810523690.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/zqtm45lUTO-qRjfioMQTOQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/xzxd6R3JQxak7i0bhP7zsg/note_3.0-zh-cn.png)       
        
 当SwipeGesture和PanGesture同时绑定时，若二者是以默认方式或者互斥方式进行绑定时，会发生竞争。SwipeGesture的触发条件为滑动速度达到100vp/s，PanGesture的触发条件为滑动距离达到5vp，先达到触发条件的手势触发。可以通过修改SwipeGesture和PanGesture的参数以达到不同的效果。

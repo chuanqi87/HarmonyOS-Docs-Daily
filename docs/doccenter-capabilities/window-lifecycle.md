@@ -11,7 +11,7 @@
      
 Stage模型下，一个UIAbility对应一个WindowStage，一个WindowStage对应一个应用主窗（MainWindow），UIAbility、WindowStage和应用主窗三者之间的关系如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/7Z7ng5WAS0WGZx38fABGBA/zh-cn_image_0000002805985500.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/c8E_RDJBSgKhjYUlnz0MGQ/zh-cn_image_0000002838523875.png)
      
 每个UIAbility实例都会与一个WindowStage实例绑定。WindowStage是应用进程内的窗口管理器，负责管理主窗口的生命周期和显示逻辑。主窗口是ArkUI的绘制区域，可以加载不同的ArkUI页面，为用户提供交互界面。
      
@@ -61,7 +61,7 @@ Stage模型下主窗口的生命周期状态包括前台状态（SHOWN）、前�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/qOPBoVaNTAa5GonArFfcTQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/p41tbbtaTGWyQEcMMa7uYA/note_3.0-zh-cn.png)       
        
 RESUMED和PAUSED状态分别在窗口切换至前台和切换至后台时触发。但是在一些场景下，RESUMED和PAUSED状态触发会有差异。
        
@@ -71,7 +71,7 @@ RESUMED和PAUSED状态分别在窗口切换至前台和切换至后台时触发�
      
 应用主窗口生命周期事件流转关系如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ENaFtDDdTsmOyPdATKIlKA/zh-cn_image_0000002834465185.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/tCzQUT5-QuS5F4tf88pUww/zh-cn_image_0000002810523974.png)
     
     
      []()[]()     

@@ -29,7 +29,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/dN12sMJPTYi8S7pdfKS0HA/zh-cn_image_0000002806145810.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/zew9vLc4QXaPsIN2N4DXBQ/zh-cn_image_0000002838484281.png)
      
       
 - 获取SpatialAudioManager： 调用[getSpatialAudioManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-car-service-audio-control#autoaudiogetspatialaudiomanager)()获取到SpatialAudioManager对象。

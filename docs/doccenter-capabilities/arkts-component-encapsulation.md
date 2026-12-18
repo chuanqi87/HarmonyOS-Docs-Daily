@@ -29,7 +29,7 @@
 
 在开发不同的业务功能时，可能需要使用相同样式的组件。例如，登录页面的登录按钮与购物页面的结算按钮，二者在同一应用中且表示确认操作，可能会采用相同的UI样式。这时可以抽取按钮Button组件的公共样式，封装后实现全局复用。下图是一个在默认态、按压态两种不同情况下的Button按钮。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/zb-z2GCASxyNFVOF1Gguvw/zh-cn_image_0000002806144550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_qtvhbTsR8CrPDlfZMx5ag/zh-cn_image_0000002810523084.png)
  
   
 []()[]()
@@ -101,7 +101,7 @@ struct AttributeStylePage {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/8cVzdtm_RV2RMWGKBwBuWA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/zwj6EfHzQf-6UR1tmaj9kQ/note_3.0-zh-cn.png) 
  
 AttributeModifier应用在系统组件上，暂不支持修改自定义组件的属性。
  
@@ -123,7 +123,7 @@ AttributeModifier实例可以跨文件导出复用，支持多态样式下的属
 
 应用开发中，除了UI样式，布局、逻辑等也可能需要复用，这时可以考虑将相同功能或样式的UI内容封装成一个自定义组件。例如，下图是一个包含图片文字的自定义组件，由Image组件和Text组件纵向排列实现，其中Image和Text的样式可由使用方修改。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/YTjeYfY2QPiAOxFeLNK8HQ/zh-cn_image_0000002834384309.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/2-MwkrY8QCCYFYj2Pm1DQA/zh-cn_image_0000002838483019.png)
  
   
 []()[]()
@@ -251,7 +251,7 @@ struct CommonComponent {
 
 如下图所示，团队A实现了一个组件工厂类，其中封装了多个组件。业务团队B在不同的开发场景下，希望通过组件名从工厂类实例中获取对应的组件。例如，当B团队向实例中传入参数"TextInput"或"Radio"，可以分别获取TextInput或Radio组件模板。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/7bqIUCaKQUq4JS1LnTHTEA/zh-cn_image_0000002805984618.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/MnGRoppYQEuFaip1x0Gq4w/zh-cn_image_0000002810363092.png)
  
   
 []()[]()
@@ -368,7 +368,7 @@ struct ComponentFactory {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/taIZ0v2lQhevn53r4Kqg_Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ZkTI-sVYTPO2hOQWtJ27vg/note_3.0-zh-cn.png) 
  
 使用wrapBuilder方法有以下限制：
   

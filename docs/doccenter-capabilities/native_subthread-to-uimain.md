@@ -21,7 +21,7 @@
 - [基于libuv异步库的uv_async_send()方法实现](#基于libuv异步库的uv_async_send方法)
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/FTOwc5KGSlCgcPIsvMSwiA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/inloSvk5Q82d3wF26xOxLA/note_3.0-zh-cn.png) 
  
 推荐开发者使用线程安全函数作为Native侧子线程与UI主线程的通信手段。
  
@@ -53,7 +53,7 @@ HarmonyOS Node-API提供了一系列[线程安全函数](https://developer.huawe
  
 调用流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/zaATs1tKTMaxm-WewXi0bw/zh-cn_image_0000002805986958.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/uwioEfi7Tp2XJATUbAlqYg/zh-cn_image_0000002838525323.png)
  
 首先ArkTS侧会传递一个回调函数到Native侧，然后在Native侧创建一个线程安全函数，此线程安全函数会绑定一个回调函数（通过napi_call_threadsafe_function()调用线程安全函数时，会触发该回调函数），接着需要保存后续需要用到的上下文信息及参数，然后拆分子线程（子线程绑定了要用到的上下文信息及参数）。
  
@@ -81,7 +81,7 @@ libuv库提供了一个函数uv_async_send()，用于在非阻塞事件循环中
  
 调用流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/zbxLwiZmTWyGbxGiiP4mkw/zh-cn_image_0000002834466641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/j4AsTsXpRROZLkMNQdglkw/zh-cn_image_0000002810525420.png)
  
 首先ArkTS侧会传递一个回调函数到Native侧，Native侧接收到后会保存后续需要用到的上下文信息及参数，接着通过napi_get_uv_event_loop()接口获取主线程Loop，该Loop会在主线程中执行，然后初始化async句柄并绑定后续需要在主线程调用的回调函数，运行Loop。接着拆分子线程（子线程绑定了要用到的上下文信息及参数）。
  
@@ -109,7 +109,7 @@ Native侧子线程分配到系统资源之后在子线程中调用uv_async_send(
 
 本节将以分别使用线程安全函数和libuv异步库实现以下操作，在Native侧拆分子线程执行业务逻辑，子线程业务逻辑完成之后回到主线程执行ArkTS侧传入的ArkTS回调函数，从而完成了对ArkTS端变量值的加30操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/yRVV4Z8FTVS-BG0w1RZ2lg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/qcFUUz6yTtyJD9uS_ErfmA/note_3.0-zh-cn.png) 
  
 从ArkTS侧传递给Native侧的函数引用，其生命周期仅限于它所在的作用域内。若要确保在超出该作用域后仍能继续使用这个函数引用，需要采取适当的方法来延长其生命周期。可以通过调用napi_create_reference()接口为ArkTS对象创建一个引用(reference)。这样可以避免对象因垃圾回收机制而被提前释放，从而有效地延长它的生命周期。然而，在创建引用之后，务必牢记要在不再需要该引用时，调用napi_delete_reference()来释放引用，以防止内存泄漏问题的发生。
   
@@ -231,13 +231,13 @@ static void ThreadSafeCallJs(napi_env env, napi_value js_callBack, void *context
  
 结果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/mYGrnS-wQ9i5Mr7K4dmFnQ/zh-cn_image_0000002806146888.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/GH8VpfH5S-SooKcIMNvr3Q/zh-cn_image_0000002838485353.png)
  
   
 []()[]()
 #### [h2]基于libuv异步库的uv_async_send方法实现
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/vyNaRyXaTAu13mrHeWLslQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/pxdC4tuyT3uRNJMbaa_6rw/note_3.0-zh-cn.png) 
  
 使用libuv异步库需要在CMakeLists.txt文件中添加libuv.so依赖，并在使用libuv接口的代码文件中引用其头文件uv.h，例如这里我们在napi_init文件中引用。
   
@@ -372,7 +372,7 @@ void async_handler(uv_async_t *handle) {
  
 结果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KQcfxNoaQw6STOVkGSZDKg/zh-cn_image_0000002834386649.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-vRPTp4XRCGJOeUvf_ciJw/zh-cn_image_0000002810365426.png)
  
   
 []()[]()

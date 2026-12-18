@@ -6,9 +6,11 @@
 
 本模块提供将XML文本转换为JavaScript对象的解析能力，适用于XML配置文件解析、XML格式网络数据处理、数据迁移与格式转换等场景。转换过程中，XML的各类组件（声明、指令、元素、属性、文本、CDATA、注释和Doctype等）会按照ConvertOptions中配置的键名映射为JavaScript对象的属性，形成层级嵌套的对象结构，简化了XML数据的处理流程，支持通过ConvertOptions自定义键名映射实现灵活的输出结构。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7vXWahuJQZO6ECvZ32Y4hQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/iUbLmkMEQSuw0_1jDfjbCg/note_3.0-zh-cn.png) 
  
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+
+- 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+
   
 
   
@@ -33,7 +35,7 @@ fastConvertToJSObject(xml: string, options?: ConvertOptions) : Object
  
 将XML文本转换为Object类型对象，适用于XML配置文件解析、数据报文处理等场景。该方法将XML文本解析为层级嵌套结构，各XML组件按ConvertOptions中配置的键名映射为对象的属性。当单元素文本内容超过10M时，建议使用[largeConvertToJSObject23+](#largeconverttojsobject23)替代。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/xkEkKePdQp-RJ689U3RKYg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/BEAJ1TBURqKWkG5oH5TDHA/note_3.0-zh-cn.png) 
  
 该接口无法满足解析单元素文本内容超过10M的XML文件，当单元素文本内容超过10M时，会输出异常日志信息并返回一个仅包含XML声明的基础Object对象。如需解析单元素文本内容超过10M的XML文本，建议使用[largeConvertToJSObject23+](#largeconverttojsobject23)替代。
   
@@ -41,7 +43,7 @@ fastConvertToJSObject(xml: string, options?: ConvertOptions) : Object
   
 
  
-元服务API：从API version 14开始，该接口支持在元服务中使用。
+元服务API： 从API version 14开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -127,7 +129,7 @@ largeConvertToJSObject(xml: string, options?: ConvertOptions): Object
  
 将XML文本转换为Object类型对象，适用于XML日志文件、数据报文等大型XML解析场景。此方法支持解析单元素大小超过10M的大型XML文本，针对大文本场景进行了优化，可有效避免单元素文本过大导致的解析异常。当[fastConvertToJSObject14+](#fastconverttojsobject14)因单元素文本内容超过10M无法正常解析时，可使用本方法作为替代方案。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PUPbSmTfRgaqO1N_pnJFuQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/2AITVNj6SlCzMkUOzZBG7Q/note_3.0-zh-cn.png) 
  
 当传入的XML文本无法正确解析为Object类型对象时，输出异常日志信息并返回一个仅包含XML声明的基础Object对象。
   
@@ -135,7 +137,7 @@ largeConvertToJSObject(xml: string, options?: ConvertOptions): Object
   
 
  
-元服务API：从API version 23开始，该接口支持在元服务中使用。
+元服务API： 从API version 23开始，该接口支持在元服务中使用。
  
 模型约束： 此接口仅可在Stage模型下使用。
  
@@ -231,7 +233,7 @@ convertToJSObject(xml: string, options?: ConvertOptions) : Object
  
 将XML文本转换为Object类型对象，适用于XML配置文件解析、数据格式转换等场景。该方法将XML文本解析为层级嵌套结构，各XML组件按ConvertOptions中配置的键名映射为对象的属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/5Ig0wvbtTv-MhMSkSg40yQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/RL55hVHFQPG6Jk5DZLxIzg/note_3.0-zh-cn.png) 
  
 从API version 9开始支持，从API version 14开始废弃。建议使用[fastConvertToJSObject14+](#fastconverttojsobject14)替代。
   
@@ -239,7 +241,7 @@ convertToJSObject(xml: string, options?: ConvertOptions) : Object
   
 
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -326,7 +328,7 @@ convert(xml: string, options?: ConvertOptions) : Object
  
 将XML文本转换为Object类型对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/3bNS-8ZZQXWI6hTIIOwQRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/83toNFuGQOCJjRAkAK0X3A/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[fastConvertToJSObject14+](#fastconverttojsobject14)替代。
   
@@ -398,13 +400,13 @@ console.info(result);
 
 转换选项，用于自定义XML到JavaScript对象的转换行为，如控制是否修剪空白字符、是否忽略特定组件（声明、指令、属性、注释、CDATA、Doctype和文本等），以及指定输出对象中各类型组件的属性键名称。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/BS5qi-MVSsOyUx0XwONClw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/0Y3WN3RQTPaiVBVAPMcOuw/note_3.0-zh-cn.png) 
  
 各键属性（declarationKey、instructionKey等）的取值应唯一，不可与其他键属性值重复，否则输出对象可能出现键名冲突。
   
 
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
   

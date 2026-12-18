@@ -13,7 +13,7 @@
      
 开发前需按[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/nearlink-preparations-guide)完成权限声明与运行时申请，并确保设备已开启星闪（参见[开发准备 > 查询星闪开关状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/nearlink-preparations-guide#查询星闪开关状态)）；端口UUID必须为自定义UUID（参见[星闪常见问题 > 标准UUID与自定义UUID有什么区别](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/nearlink-faq-guide#标准uuid与自定义uuid有什么区别)），发送端与接收端UUID必须相同。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/mZwcKzY9Q3uaWXK2SVfwKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/f_YDIXc3SO2UrN19FqWZFA/note_3.0-zh-cn.png)       
        
         
 - 端口通道不保证链路加密。如需加密数据传输，需先进行配对流程，通过[startPairing()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-remote-device#startpairing)接口发起。
@@ -143,7 +143,7 @@ try {
 -        
 通过设备地址和UUID向远端设备发数据。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ZPIVD5-hT_-9oyvrQYyP9g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/3Hc8TED9TJ-3rhWApRQFHg/note_3.0-zh-cn.png)         
          
 连续多次调用writeData可能导致发送队列拥塞而发送失败。建议通过setInterval设置数据发送时间间隔，推荐间隔为10ms（参见[星闪常见问题 > 连续调用writeData为什么会发送失败](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/nearlink-faq-guide#连续调用writedata为什么会发送失败)）。
         
@@ -194,7 +194,7 @@ try {
       
       
 -        
-销毁端口。数据传输完成后，应用销毁端口，释放端口通道及相关资源。
+数据传输完成后，应用销毁端口通道，释放端口通道及相关资源。
        
 ```TypeScript
 try {

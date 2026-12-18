@@ -6,7 +6,7 @@
     
 用于对组件进行旋转、平移、缩放、矩阵变换等操作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/-Dfs5_gTTUWEPysVAp8skw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/TAbQpDj5Sb2wfpNubmTuCg/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -19,7 +19,7 @@ rotate(value: RotateOptions): T
      
 设置组件旋转。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/tsr6cyreQKCIYhgDbgvGxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/gtYFETJOQWOtiV_OOqmnZQ/note_3.0-zh-cn.png)       
        
 当组件同时设置了rotate和scale属性时，centerX和centerY的取值会发生冲突，此时centerX和centerY的值以属性链中后设置的属性值为准。
       
@@ -38,7 +38,7 @@ rotate(value: RotateOptions): T
           | 参数名          | 类型          | 必填          | 说明        
                       
           | value          | [RotateOptions](#rotateoptions对象说明)          | 是          |           
-可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。
+可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。
           
 旋转轴和旋转中心点都基于坐标系设定，组件发生位移时，坐标系不会随之移动。
           
@@ -58,7 +58,7 @@ perspective: 0
           
 centerX、centerY、centerZ的单位为vp，perspective的单位为px
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/O8Uz8lfITHK1NFQsj7h0HA/zh-cn_image_0000002805985512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/cn60Q_FWSJifbxYff9t2Sw/zh-cn_image_0000002838523887.png)
                  
              
      
@@ -96,7 +96,7 @@ rotate(options: Optional<RotateOptions>): T
           | 参数名          | 类型          | 必填          | 说明        
                       
           | options          | [Optional](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-custom-property#optionalt)<[RotateOptions](#rotateoptions对象说明)>          | 是          |           
-可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，（x, y, z）指定一个矢量，作为旋转轴。
+可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中进行旋转（坐标系如下图所示）。其中，（x, y, z）指定一个矢量，作为旋转轴。
           
 旋转轴和旋转中心点都基于坐标系设定，组件发生位移时，坐标系不会随之移动。
           
@@ -116,7 +116,7 @@ perspective: 0
           
 centerX、centerY、centerZ的单位为vp，perspective的单位为px
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/9pLduTtMTSCpN3RGqC4oLA/zh-cn_image_0000002805985512.png)。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/_zvBEVTCRJq-aNJSMLcwJg/zh-cn_image_0000002838523887.png)。
           
 当options的值为undefined时，恢复为无旋转效果。
                  
@@ -156,9 +156,9 @@ rotate(options: Optional<RotateOptions | RotateAngleOptions>): T
           | 参数名          | 类型          | 必填          | 说明        
                       
           | options          | [Optional](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-custom-property#optionalt)<[RotateOptions](#rotateoptions对象说明) | [RotateAngleOptions](#rotateangleoptions20对象说明)>          | 是          |           
-RotateOptions可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。
+RotateOptions可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。
           
-旋转轴和旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。
+旋转轴和旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)设定，组件发生位移时，坐标系不会随之移动。
           
 默认值：在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。
           
@@ -174,9 +174,9 @@ perspective: 0
           
 }
           
-RotateAngleOptions可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(angleX, angleY, angleZ)指定三个轴方向上的旋转角。
+RotateAngleOptions可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中进行旋转（坐标系如下图所示）。其中，(angleX, angleY, angleZ)指定三个轴方向上的旋转角。
           
-旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。
+旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)设定，组件发生位移时，坐标系不会随之移动。
           
 默认值：
           
@@ -198,7 +198,7 @@ perspective: 0
           
 }
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/i7NabAVwTPynUJx9-d0R4Q/zh-cn_image_0000002805985512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/l0_W0LioTM-BZFnXMV5O0A/zh-cn_image_0000002838523887.png)
           
 当options的值为undefined时，恢复为无旋转效果。
                  
@@ -236,7 +236,7 @@ translate(value: TranslateOptions): T
           | 参数名          | 类型          | 必填          | 说明        
                       
           | value          | [TranslateOptions](#translateoptions对象说明)          | 是          |           
-可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中进行移动（坐标系如下图所示）。其中，x、y、z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。
+可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中进行移动（坐标系如下图所示）。其中，x、y、z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。
           
 默认值：
           
@@ -252,13 +252,13 @@ z: 0
           
 单位：vp
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/SrHbEL2OSSShe3b6KU9geg/zh-cn_image_0000002805985512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/xfyUnsIcSPetF3df_BgqdQ/zh-cn_image_0000002838523887.png)
           
 说明：
           
 z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ZlFNpeiQQmq4Nx83WBDaOw/zh-cn_image_0000002806147048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/fYXjMcE6SqGcVbtkXEKLFQ/zh-cn_image_0000002838485509.png)
                  
              
      
@@ -296,7 +296,7 @@ translate(translate: Optional<TranslateOptions>): T
           | 参数名          | 类型          | 必填          | 说明        
                       
           | translate          | [Optional](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-custom-property#optionalt)<[TranslateOptions](#translateoptions对象说明)>          | 是          |           
-可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中进行移动（坐标系如下图所示）。其中，x，y，z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。
+可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中进行移动（坐标系如下图所示）。其中，x，y，z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。
           
 默认值：
           
@@ -312,13 +312,13 @@ z: 0
           
 单位：vp
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/QKDQYXf1Ru-4ivG_BKXaww/zh-cn_image_0000002805985512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/CQh72w7OTbacV1VjGar56A/zh-cn_image_0000002838523887.png)
           
 说明：
           
 z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ZdMptig4QW2GjUFZv_b2Kw/zh-cn_image_0000002806147048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/No7kiMNxTpS2xDtbriBaQw/zh-cn_image_0000002838485509.png)
           
 当translate的值为undefined时，恢复为无平移效果。
                  
@@ -573,7 +573,7 @@ type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
      
 组件旋转参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/V25vGgWKQWOfV1Yx1MC9rg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/qUkOzPcbTbmfk23qDPrEYQ/note_3.0-zh-cn.png)       
        
 当组件同时设置了[rotate](#rotate)和[scale](#scale)属性时，centerX和centerY的取值会发生冲突，此时centerX和centerY的值以属性链中后设置的属性值为准。
       
@@ -642,7 +642,7 @@ z轴锚点，即3D旋转中心点的z轴分量。
           | perspective10+          | number          | 否          | 是          |           
 相机放置的z轴坐标。取值范围：(-∞, +∞)。数值大小表示视距，即相机到z=0平面的距离。取值的正负决定了相机观察的方向。当perspective=0，系统会自动计算适合的相机z轴位置，计算得到的z轴位置为负数。
           
-旋转轴和旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。
+旋转轴和旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)设定，组件发生位移时，坐标系不会随之移动。
           
 默认值：0
           
@@ -661,7 +661,7 @@ z轴锚点，即3D旋转中心点的z轴分量。
      
 指定各轴旋转角的旋转参数选项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/evpnUFlIQXukBvcl391HAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/f7UkLoU-RBegyDN32410zw/note_3.0-zh-cn.png)       
        
 当组件同时设置了[rotate](#rotate)和[scale](#scale)属性时，centerX和centerY的取值会发生冲突，此时centerX和centerY的值以属性链中后设置的属性值为准。
       
@@ -736,7 +736,7 @@ z轴锚点，即3D旋转中心点的z轴分量。
           | perspective          | number          | 否          | 是          |           
 相机放置的z轴坐标。数值大小表示视距，即相机到z=0平面的距离。取值的正负决定了相机观察的方向。当perspective=0，系统会自动计算相机z轴位置，计算得到的z轴位置为负数。
           
-旋转轴和旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。
+旋转轴和旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)设定，组件发生位移时，坐标系不会随之移动。
           
 默认值：0
           
@@ -827,7 +827,7 @@ z轴的平移距离。z轴方向移动时由于观察点位置不变，z的值�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/v6QT5_drRgiy8yPc0ue-ZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/SLPKSopxRJqoricL69NQOg/note_3.0-zh-cn.png)       
        
 当组件同时设置了[rotate](#rotate)和[scale](#scale)属性时，centerX和centerY的取值会发生冲突，此时centerX和centerY的值以属性链中后设置的属性值为准。
       
@@ -891,7 +891,7 @@ struct TransformExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ceGYUrH0R7yYjtyQ93B_pQ/zh-cn_image_0000002834386809.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-FvnZmNZSTuMPR_08D088Q/zh-cn_image_0000002810365582.png)
     
     
      []()[]()     
@@ -937,7 +937,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/C55_9ichRHa3OK57Q_o2ZQ/zh-cn_image_0000002805987118.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ZgEdUqD6SmKLmYO7JeBQCA/zh-cn_image_0000002838525481.gif)
     
     
      []()[]()     
@@ -1013,7 +1013,7 @@ struct MatrixExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2NNk_aFfS7SuZWR5uaSQIA/zh-cn_image_0000002834466803.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/AdPJjUrlTG2AfleNGsW_Zg/zh-cn_image_0000002810525578.png)
     
     
      []()[]()     
@@ -1053,7 +1053,7 @@ struct Transform3DExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/tUDya6zeS_iZRmv0NVIxDQ/zh-cn_image_0000002806147050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ikJvBrF8SFiNOhgUPX_bAQ/zh-cn_image_0000002838485511.png)
     
     
      []()[]()     
@@ -1096,4 +1096,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/qn98_7v3ROiMSbk-190Zrg/zh-cn_image_0000002834386811.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ry8q02VVQkWZFUB-IdIgVQ/zh-cn_image_0000002810365584.png)

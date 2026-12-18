@@ -408,6 +408,12 @@
    | 
 如果多个animateTo之间存在状态更新，会导致执行下一个animateTo之前又存在需要更新的脏节点，可能造成冗余更新。因此不建议在两次animateTo之间进行状态变量更新。
   
+ 
+ | 
+@performance/suggest-use-socket-in-async-thread
+   | 
+使用Socket连接时，建议在异步线程或子线程中进行，在UI主线程进行耗时过长影响性能。
+  
   
  
  

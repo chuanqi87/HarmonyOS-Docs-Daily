@@ -39,7 +39,7 @@ DDK（Driver Development Kit）是HarmonyOS基于扩展外设框架，为开发�
      
 图1 UsbDdk调用原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Tb48ymZHQJ2F4qTdqotMqA/zh-cn_image_0000002834385571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/YJxfVFmnTVuAr-IlyQfx3A/zh-cn_image_0000002810364358.png)
     
     
      []()[]()     
@@ -51,7 +51,7 @@ UsbDdk开放API支持USB接口非标外设扩展驱动开发场景。
       
       
 -        
-UsbDdk开放API仅允许DriverExtensionAbility生命周期内使用。
+UsbDdk开放API仅允许在DriverExtensionAbility生命周期内使用。
       
       
 -        
@@ -248,7 +248,6 @@ int32_t ret = OH_Usb_SendControlWriteRequest(g_interfaceHandle, &strDescSetup, t
 使用 usb_ddk_api.h 的OH_Usb_CreateDeviceMemMap接口创建内存映射缓冲区devMmap，并使用OH_Usb_SendPipeRequest发送请求。
        
 ```
-// 占用接口，同时也会卸载内核键盘驱动
 // 创建用于存放数据的缓冲区
 int32_t ret = OH_Usb_CreateDeviceMemMap(g_devHandle, bufferLen, &devMmap);
 ```

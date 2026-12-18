@@ -6,7 +6,7 @@
 
 调用Screen Time Guard Kit相关能力之前，需要确保已获取ACL权限："ohos.permission.MANAGE_SCREEN_TIME_GUARD"，该权限允许应用调用屏幕时间守护相关接口，进行屏幕使用限制、应用访问控制、管控使用时间等操作。具体申请和配置过程如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/bbwp8icbQmm88ybcVX-76w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/5vbsLwCyRkiepUhcsvum0Q/note_3.0-zh-cn.png) 
  
 该权限申请入口目前仅对企业开发者开放，个人开发者不可见。
   
@@ -20,7 +20,7 @@
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)，点击“开发与服务”，在项目列表中找到对应的项目，并点击选择您需要申请ACL权限的应用。在“项目设置”页面，选择“ACL权限”页签，开始为应用申请ACL权限。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/2cQUxmdzT9qFJX32XDiD8g/zh-cn_image_0000002805986692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/plNDvbSrQ6ub9g0CylllAw/zh-cn_image_0000002838525059.png)
   
 
 - 
@@ -30,19 +30,19 @@
 - 
 根据实际业务需求填写使用场景并提交，审批时间为3个工作日。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/YOqi9bXbRq-m5xOmdfp-2g/zh-cn_image_0000002834466375.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/kjNzgGfWTbK0TRBr5wZvvg/zh-cn_image_0000002810525156.png)
   
 
 - 
 权限申请通过后，在申请profile文件时，在“申请权限”栏选中“受限ACL权限（HarmonyOS API9及以上）”选项，点击“查看”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/rB0-m8HuQAS7dSeQfrMOww/zh-cn_image_0000002806146622.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/jjWfU9U8STmioiIflpAlFQ/zh-cn_image_0000002838485089.png)
   
 
 - 
 在弹出的“选择受限ACL权限”窗口可以看到已申请的权限，勾选后点击确定。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/cbtQCDvpTEOGsMgyUC_tWg/zh-cn_image_0000002834386383.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/B1I5WGeWScKj_kZeSgxfyA/zh-cn_image_0000002810365162.png)
   
 
 - 

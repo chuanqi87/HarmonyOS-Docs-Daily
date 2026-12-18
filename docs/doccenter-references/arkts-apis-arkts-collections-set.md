@@ -6,11 +6,17 @@
     
 一种存储唯一值的非线性数据结构，能够高效地进行元素存在性检测和去重操作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/IzKl-h7rToeI4Vj4XniDEg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/SLTJuVVxQumsgMV2g1WLWw/note_3.0-zh-cn.png)      
       
+       
+-         
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-      
+       
+       
+-         
 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+       
+      
      
     
     
@@ -620,7 +626,7 @@ mySet.add(obj);
      
 返回一个迭代器，迭代器包含Set中的所有元素。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/iY_RmvCoQuiZoarr8mHuMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/yI_YYZRMSaK5a20D4mzN-g/note_3.0-zh-cn.png)       
        
 本接口不支持在.ets文件中使用。
       

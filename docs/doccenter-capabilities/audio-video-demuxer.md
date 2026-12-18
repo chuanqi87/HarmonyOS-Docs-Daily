@@ -37,7 +37,7 @@
      
 详细的API说明参考[AVDemuxer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avdemuxer)和[AVSource](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avsource)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/VMEkmIAxSJy5uwdHDzvEzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/_R2N5DmNQy-KmhpKiQah-g/note_3.0-zh-cn.png)       
        
         
 - 调用解封装能力解析网络播放路径，需要[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)：ohos.permission.INTERNET。
@@ -54,15 +54,15 @@
 #### [h2]在CMake脚本中链接动态库
      
 ```cmake
-target_link_libraries(sample PUBLIC libnative_media_codecbase.so)
-target_link_libraries(sample PUBLIC libnative_media_avdemuxer.so)
-target_link_libraries(sample PUBLIC libnative_media_avsource.so)
-target_link_libraries(sample PUBLIC libnative_media_core.so)
+target_link_libraries(player PUBLIC libnative_media_codecbase.so)
+target_link_libraries(player PUBLIC libnative_media_avdemuxer.so)
+target_link_libraries(player PUBLIC libnative_media_avsource.so)
+target_link_libraries(player PUBLIC libnative_media_core.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/7A1EdXUFTyaBrT1NIJwHTQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/59z4er3VSA681A8aUuTBsQ/note_3.0-zh-cn.png)       
        
-上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
+上述player字样仅为示例，此处由开发者根据实际工程目录自定义。
       
      
      
@@ -103,14 +103,14 @@ fd方式下offset（文件起始偏移）、fileSize（文件大小）需与待�
        
        
 ```
-// 为uri资源文件创建source资源实例（可选）。使用网络URI前需先在module.json5中申请Internet权限。
+// 为URI资源文件创建source资源实例（可选）。使用网络URI前需先在module.json5中申请Internet权限。
 source_ = OH_AVSource_CreateWithURI(const_cast<char *>(info.source.inputUri.c_str()));
 CHECK_AND_RETURN_RET_LOG(source_ != nullptr, AVCODEC_SAMPLE_ERR_ERROR,
     "Create demuxer source failed, uri: %{public}s", info.source.inputUri.c_str());
 ```
        
 ```
-// 为自定义数据源创建source资源实例（可选）。使用该方式前，需要先实现AVSourceReadAt接口函数实现。
+// 为自定义数据源创建source资源实例（可选）。使用该方式前，需要先实现AVSourceReadAt接口函数。
 g_filePath = info.source.inputFilePath;
 struct stat fileStatus {};
 CHECK_AND_RETURN_RET_LOG(stat(g_filePath.c_str(), &fileStatus) == 0, AVCODEC_SAMPLE_ERR_ERROR,
@@ -122,8 +122,8 @@ CHECK_AND_RETURN_RET_LOG(source_ != nullptr, AVCODEC_SAMPLE_ERR_ERROR,
 ```
        
 ```
-// fd由应用侧打开后传入。offset（文件起始偏移）、fileSize（文件大小）需与待解封装文件匹配：
-// fd指向单个资源文件时，offset为0、fileSize为资源文件大小；
+// fd由应用侧打开后传入。offset（文件起始偏移）、fileSize（文件大小）需与待解封装文件匹配。
+// fd指向单个资源文件时，offset为0、fileSize为资源文件大小。
 // fd指向多个连续拼接的资源文件时（如多个mp3二进制拼接），offset、fileSize按实际偏移和大小设置。
 source_ = OH_AVSource_CreateWithFD(info.source.inputFd, info.source.inputFileOffset,
     info.source.inputFileSize);
@@ -256,7 +256,7 @@ int32_t Demuxer::GetMediaKeySystemInfo(DRM_MediaKeySystemInfo &mediaKeySystemInf
        
 获取文件用户自定义属性（可选，若用户无需获取自定义属性，可跳过此步）。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/e64_qtJ0TM2-OHb19vPzrw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/7yOJ5vqwSR26ZARkp_OKxQ/caution_3.0-zh-cn.png)         
          
           
 - customKey需与封装时写入的key完全一致（含完整命名层级）。例如，封装时写入key为“com.openharmony.custom.meta.abc.efg”，获取时必须使用完整key，截断使用“com.openharmony.custom.meta.abc”会失败。
@@ -489,7 +489,7 @@ int32_t Demuxer::Seek(int64_t positionMs, OH_AVSeekMode mode)
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/cSFEGaN4SKaDNUHMy9QCnA/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/9lE2xXyvQZCNroWD308Hog/caution_3.0-zh-cn.png)         
          
           
 -            
@@ -612,7 +612,7 @@ int32_t Demuxer::Release()
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Yd-7wzvGSlGdM2X9iJFjFg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/--gwXh9vQRuiDzl3sFbsZg/note_3.0-zh-cn.png)         
          
           
 -            
@@ -644,7 +644,7 @@ fd由应用侧管理，不由解封装模块关闭。
      []()[]()     
 #### [h2]文件级别属性支持范围
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/zuSHGq0qS16wTPW75s-zUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/LQCcCG94TZWdkGMN7tnCCQ/note_3.0-zh-cn.png)       
        
         
 - 正常解封装时才可以获取对应属性数据，如果文件信息错误或缺失，将导致解封装异常，无法获取数据。
@@ -698,7 +698,7 @@ fd由应用侧管理，不由解封装模块关闭。
      []()[]()     
 #### [h2]轨道级别属性支持范围
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/guCfn5yFSVCFcQYUK7niMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/LFxr5rrkTCinPPCw3-0Xlg/note_3.0-zh-cn.png)       
        
 正常解封装时才可以获取对应属性数据；如果文件信息错误或缺失，将导致解封装异常，无法获取数据。
        

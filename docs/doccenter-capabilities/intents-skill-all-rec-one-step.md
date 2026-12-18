@@ -106,7 +106,7 @@
   
 
  
-```typescript
+```TypeScript
 import { insightIntent, InsightIntentExecutor } from '@kit.AbilityKit';
 import { window } from '@kit.ArkUI';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -135,7 +135,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         break;
     }
     const data: insightIntent.ExecuteResult = {
-      code: -1,
+      code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
       result: {
         message: 'unknown intent'
       }
@@ -153,7 +153,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
     return new Promise((resolve, reject) => {
       if (typeof param?.pageId !== 'string') {
         const data: insightIntent.ExecuteResult = {
-          code: -1,
+          code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
           result: {
             message: 'pageId type error'
           }
@@ -164,7 +164,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
       pageLoader.loadContent('pages/' + pageId)
         .then(() => {
           const data: insightIntent.ExecuteResult = {
-            code: 0,
+            code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute success'
             }
@@ -174,7 +174,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         .catch((err: BusinessError) => {
           console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
           const data: insightIntent.ExecuteResult = {
-            code: -2,
+            code: -2, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute failed'
             }

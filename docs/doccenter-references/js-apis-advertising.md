@@ -6,7 +6,7 @@
     
 本模块提供广告操作能力，包括请求广告、展示广告。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/jH4Zja3eRf-ffZ4tiqt6sg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/V5SiJCwGTn-aLT-vs6MMUg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -65,7 +65,7 @@ Parameter error. Possible causes:
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/mPG6o9FURL6W5P-CJZUIVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/V9apOBh-Qiqvnawzt6OYXA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -902,7 +902,7 @@ onStatusChanged(status: string, ad: Advertisement, data: string)
           
 - onMediaComplete：广告播放完成。
           
-- onMediaCountDown：广告倒计时。
+- onMediaCountdown：广告倒计时。
           
 - onMediaError：广告播放失败。
           
@@ -976,8 +976,8 @@ const adInteractionListener: advertising.AdInteractionListener = {
       case 'onMediaComplete':
         hilog.info(0x0000, 'testTag', 'Status is onMediaComplete');
         break;
-      case 'onMediaCountDown':
-        hilog.info(0x0000, 'testTag', 'Status is onMediaCountDown');
+      case 'onMediaCountdown':
+        hilog.info(0x0000, 'testTag', 'Status is onMediaCountdown');
         break;
       case 'onMediaError':
         hilog.info(0x0000, 'testTag', 'Status is onMediaError');

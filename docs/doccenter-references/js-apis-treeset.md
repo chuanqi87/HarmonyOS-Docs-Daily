@@ -16,11 +16,17 @@ TreeSet和[HashSet](https://developer.huawei.com/consumer/cn/doc/doccenter-refer
 - T：Type，表示TreeSet中元素的类型。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/B0_4m-ZgR1ixOKA7QrRJMA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/OQTyd3AvS5m8K5azvY1DsQ/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+  
+
   
 
   
@@ -736,7 +742,7 @@ forEach(callbackFn: (value?: T, key?: T, set?: TreeSet<T>) => void, thisArg?: Ob
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/eSSpQxD4QCSS4qyKQsdKfw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/kDDCHVQVQgKvAEAj-7325A/note_3.0-zh-cn.png) 
  
 不建议使用thisArg参数。ArkTS中，箭头函数的this由外层上下文决定，thisArg无法改变回调函数中的this；普通函数中则不允许使用this。因此该参数实际不生效。如需在回调函数中访问外部对象，建议直接在箭头函数中引用。
   

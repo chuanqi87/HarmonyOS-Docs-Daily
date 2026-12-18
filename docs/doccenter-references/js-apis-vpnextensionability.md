@@ -6,7 +6,7 @@
     
 VpnExtensionAbility模块提供三方VPN相关能力，提供三方VPN创建、销毁等生命周期回调。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/pU_fNCJjQY-6rw8rUqdKuA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/etnlJSV4SCKWxO1efg7uUQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -49,9 +49,9 @@ onCreate(want: Want): void
      
 在启动三方VPN进行初始化时回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/iAZCCgI8TM-UamaBflCNzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/TTuX1v0YT0KjdDzbGc2sRA/note_3.0-zh-cn.png)       
        
-建议配对调用[onDestroy](#vpnextensionabilityondestroy)监听三方VPN的销毁，执行资源清理等操作。
+建议配对调用[onDestroy()](#vpnextensionabilityondestroy)监听三方VPN的销毁，执行资源清理等操作。
       
      
      

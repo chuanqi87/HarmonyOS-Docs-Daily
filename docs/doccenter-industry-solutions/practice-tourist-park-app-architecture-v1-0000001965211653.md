@@ -21,7 +21,7 @@
 []()[]()
 #### 应用布局
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/qm-4O7I4QBeMMS4buhT4HQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/jb5pBQBYQJyzHzVFz9q6Wg/note_3.0-zh-cn.png) 
 
 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
  
@@ -38,7 +38,7 @@
 - 首页页面上部是园区海报图，中间是功能入口和园区公告列表。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/_pEmQ3JWS2qR6dNL_GhRLw/zh-cn_image_0000002793251612.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/IDMbNeW1S1KnCcT3xfHzIQ/zh-cn_image_0000002838039677.png) 
   
   
  
@@ -97,15 +97,13 @@
  
 产品定制层：本应用只涉及手机端，设计为一个HAP，包含页面框架、导航、手机独有资源等。
  
-基础特性层：“游园”、“我的” 等功能模块打包为HAR包，被上层产品组件
- 
-引用。
+基础特性层：“游园”、“我的”等功能模块打包为HAR包，被上层产品组件引用。
  
 公共能力层：本应用将“基础工具”、“DFX”等基础公共模块打包为HAR包被上层业务组件引用，其中路由管理划分到公共组件。
  
 图1 软件视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/2m9lvIvDScmdFCxcOMsiIw/zh-cn_image_0000002793252182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/EsXRs6MOSdyb1ZKktMfKxg/zh-cn_image_0000002809961948.png)
  
  
 []()[]()
@@ -115,7 +113,7 @@
  
 图2 逻辑视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/VJYlh-H0Q56XyKwEKE-qMQ/zh-cn_image_0000002821892499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/grFOqPSMRY2wcxbJC6ibzQ/zh-cn_image_0000002809802138.png)
  
  
 []()[]()
@@ -143,12 +141,12 @@
  
 
 - 使用[Map Kit（地图服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-kit-guide)实现标记园区区域、标记项目点、路径规划和导航能力。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/BbA7KZImSBmOo4SqLERIKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/B17397LpT-2kBxgpNDEomA/note_3.0-zh-cn.png) 
 
 
-- 需要在 HarmonyOS 开发者中心或 DevEco Studio 中开通地图服务并配置应用 ID 后才能正常显示地图；
+- 需要在HarmonyOS开发者中心或DevEco Studio中开通地图服务并配置应用ID后才能正常显示地图；
 
-- 无法加载地图可能原因：无网络；未完成基本准备工作及指纹配置；未配置 Client ID；地图权限未开通；应用身份校验失败。
+- 无法加载地图可能原因：无网络；未完成基本准备工作及指纹配置；未配置Client ID；地图权限未开通；应用身份校验失败。
 
  
 
@@ -165,7 +163,7 @@
 []()[]()
 #### 应用框架代码
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/q4K7aNCuScSmgS8QbYajYw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/m3vBGEBBQmCq9ErTA2sCtA/note_3.0-zh-cn.png) 
 
 本篇代码非应用的全量代码，只包括应用的部分框架代码。
  
@@ -180,9 +178,9 @@
 软件要求
  
 
-- DevEco Studio 版本：26.0.0.821及以上。
+- DevEco Studio版本：26.0.0.821及以上。
 
-- HarmonyOS SDK/API 版本：26.0.0及以上。
+- HarmonyOS SDK/API版本：26.0.0及以上。
 
  
 硬件要求
@@ -190,7 +188,7 @@
 
 - 设备类型：华为手机。
 
-- HarmonyOS 系统：7.0.0及以上。
+- HarmonyOS系统：7.0.0及以上。
 
  
 环境搭建
@@ -271,14 +269,14 @@ features层的HAR分别为AccountCenter，home，MapService，ParkService，Pers
 []()[]()
 #### [h2]园区地图代码实现
 
-地图页使用 Map Kit 的 MapComponent 组件显示景区地图，通过 mapOptions 设置地图中心点与缩放层级，并在地图初始化回调中获取地图控制器。
+地图页使用Map Kit的MapComponent组件显示景区地图，通过mapOptions设置地图中心点与缩放层级，并在地图初始化回调中获取地图控制器。
  
 ```ts
 // Initialize the map with the MapComponent
 MapComponent({ mapOptions: this.mapOption, mapCallback: this.callback });
 ```
  
-地图初始化完成后，在回调中获取地图控制器，通过 setPadding 设置地图内容边距以避开顶部悬浮区域，创建带标题与简介的初始标记，并注册标记点击事件，点击标记时弹出底部导航面板。
+地图初始化完成后，在回调中获取地图控制器，通过setPadding设置地图内容边距以避开顶部悬浮区域，创建带标题与简介的初始标记，并注册标记点击事件，点击标记时弹出底部导航面板。
  
 ```ts
 // Callback invoked when the map is initialized
@@ -382,7 +380,7 @@ async addBasicPoints() {
 }
 ```
  
-点击标记后弹出底部导航面板，点击开始导航按钮后通过 Want 拉起华为地图应用，携带目的地经纬度与名称发起导航。
+点击标记后弹出底部导航面板，点击开始导航按钮后通过Want拉起华为地图应用，携带目的地经纬度与名称发起导航。
  
 ```ts
 .onClick(() => {
@@ -402,7 +400,7 @@ async addBasicPoints() {
 })
 ```
  
-点击路线管理按钮时，使用 Map Kit 的 navi 接口发起驾车路径规划，将返回的路线坐标点按比例抽稀后绘制为地图折线。
+点击路线管理按钮时，使用Map Kit的navi接口发起驾车路径规划，将返回的路线坐标点按比例抽稀后绘制为地图折线。
  
 ```ts
 async getRoutes() {

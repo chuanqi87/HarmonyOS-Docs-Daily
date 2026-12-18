@@ -4,7 +4,7 @@
 # stack
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/HxD6i24jTz-zmlB7jEAEAQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/UJo9LxeKQLGl7RPQLyXqfg/note_3.0-zh-cn.png) 
  
 从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -91,4 +91,4 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/PWftp2DdTlCQ4WF1oy2iAw/zh-cn_image_0000002834387555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/KOSRZy5TSq-sOPA_H3wD6Q/zh-cn_image_0000002810366328.png)

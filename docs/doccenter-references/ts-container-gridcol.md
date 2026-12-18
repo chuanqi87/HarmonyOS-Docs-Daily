@@ -6,7 +6,7 @@
 
 栅格布局系统中的列组件，必须作为栅格容器组件([GridRow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow))的子组件使用。适用于响应式布局、多设备适配等需要动态调整列宽的场景。支持响应式断点配置、跨列布局、偏移和排序功能。使用GridCol组件可以快速实现响应式布局，简化多设备适配的开发工作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/fd-KuPn8Q7-BPkc8SjIYAw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ZQ13zALRQRKYBew-LV0csg/note_3.0-zh-cn.png) 
  
 该组件从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -297,4 +297,4 @@ struct GridColExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/DftT22jQRxWbl-i26C9LrQ/zh-cn_image_0000002806147158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/OiQqQfwlRXGuarhK_aGEuA/zh-cn_image_0000002838485619.png)

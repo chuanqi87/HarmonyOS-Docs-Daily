@@ -4,7 +4,7 @@
 # ArkTS API错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/vwlL5jsfRR-ZxqGoQ9g4wg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/W7ZafwK8QBW1lUJbeFgfwg/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码。若返回通用错误码，请参考[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)处理。
      
@@ -99,11 +99,35 @@ Server error.
      
 可能原因
      
+      
+-        
+真机场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是签名方式错误。
+      
+      
+-        
+模拟器场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是未注册模拟器调试凭据。
+      
+      
+-        
 云函数服务器出现异常，或认证失败。
+      
+     
      
 处理步骤
      
+      
+-        
+请确认应用的签名方式正确。当前Cloud Foundation Kit支持[关联注册应用进行自动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto#section6333421192714)和[手动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-manual)两种方式。
+      
+      
+-        
+请参考[使用模拟器调试](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-emulator)进行排查。
+      
+      
+-        
 请结合错误信息，参考[云函数服务器侧错误码](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/errorcode-nodejs-0000001733038624)进行排查。
+      
+     
     
     
      []()[]()     
@@ -195,10 +219,30 @@ Server error.
      
 可能原因
      
+      
+-        
+真机场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是签名方式错误。
+      
+      
+-        
+模拟器场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是未注册模拟器调试凭据。
+      
+      
+-        
 云存储客户端请求的服务器侧文件不存在，服务器侧安全规则配置不正确，或认证失败等。
+      
+     
      
 处理步骤
      
+      
+-        
+请确认应用的签名方式正确。当前Cloud Foundation Kit支持[关联注册应用进行自动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto#section6333421192714)和[手动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-manual)两种方式。
+      
+      
+-        
+请参考[使用模拟器调试](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-emulator)进行排查。
+      
       
 -        
 请参考[云存储模块常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-faq-1)进行排查。
@@ -363,11 +407,35 @@ Server error.
      
 可能原因
      
+      
+-        
+真机场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是签名方式错误。
+      
+      
+-        
+模拟器场景下，如错误信息中包含“hmos auth app doesn't have permission”，可能是未注册模拟器调试凭据。
+      
+      
+-        
 云数据库服务器出现异常，或认证失败。
+      
+     
      
 处理步骤
      
+      
+-        
+请确认应用的签名方式正确。当前Cloud Foundation Kit支持[关联注册应用进行自动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto#section6333421192714)和[手动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-manual)两种方式。
+      
+      
+-        
+请参考[使用模拟器调试](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cloudfoundation-emulator)进行排查。
+      
+      
+-        
 请结合错误信息，参考[云数据库服务器侧错误码](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-clouddb-error-code-0000001117436042)进行排查。
+      
+     
     
     
      []()[]()     

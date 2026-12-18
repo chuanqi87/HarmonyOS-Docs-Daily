@@ -6,7 +6,7 @@
     
 提供获取组件绘制区域坐标和大小的能力，适用于在组件布局完成后查询组件实际绘制区域信息的场景，帮助开发者获取组件尺寸、位置等布局结果。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/5ZMFs63GQW6qIIoi3gvS9w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Y6D0mvOrTw-AGpdr-Adgkw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -39,7 +39,7 @@ getRectangleById(id: string): ComponentInfo
      
 根据组件ID获取组件实例对象，通过组件实例对象将获取的坐标位置和大小同步返回给开发者。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/J7acERJ2QxCEVmwsjyBMGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/KOfRjxjfRbiF2YATZ2o2ig/note_3.0-zh-cn.png)       
        
         
 -          
@@ -408,4 +408,4 @@ struct Utils {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/VeZBZdX1Rjir6JTUt4tHOw/zh-cn_image_0000002805986980.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/q0PGc3jvSfSq6-7F-GNCVw/zh-cn_image_0000002838525345.gif)

@@ -9,7 +9,7 @@
      []()[]()     
 #### 接口说明
      
-具体参数、返回值、错误码等描述，请参考对应的[userAuth.getUserAuthInstance](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetuserauthinstance10)。
+具体参数、返回值、错误码等描述，请参考对应的[userAuth.getUserAuthInstance()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetuserauthinstance10)。
      
       
                
@@ -43,7 +43,7 @@
      
 认证控件的样式如图所示，通过[WidgetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#widgetparam10)配置对应参数。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/p9FHMT7nRj-poTreZC0_Yg/zh-cn_image_0000002834465479.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/a9LMxrdlRRW1K_Otk8tFeA/zh-cn_image_0000002810524268.png)
      
       
 -        
@@ -111,7 +111,7 @@
       
       
 -        
-指定用户认证相关参数[AuthParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#authparam10)（包括挑战值、认证类型[UserAuthType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthtype8)列表和认证等级[AuthTrustLevel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#authtrustlevel8)）、配置认证控件界面[WidgetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#widgetparam10)，调用[getUserAuthInstance](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetuserauthinstance10)获取认证对象。
+指定用户认证相关参数[AuthParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#authparam10)（包括挑战值、认证类型[UserAuthType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthtype8)列表和认证等级[AuthTrustLevel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#authtrustlevel8)）、配置认证控件界面[WidgetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#widgetparam10)，调用[getUserAuthInstance()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetuserauthinstance10)获取认证对象。
       
       
 -        
@@ -119,7 +119,7 @@
       
       
 -        
-调用[UserAuthInstance.start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#start10)接口发起认证，通过[IAuthCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#iauthcallback10)回调返回认证结果[UserAuthResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthresult10)。当认证成功时返回认证通过类型（[UserAuthType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthtype8)）和令牌信息（AuthToken）。
+调用[UserAuthInstance.start()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#start10)接口发起认证，通过[IAuthCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#iauthcallback10)回调返回认证结果[UserAuthResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthresult10)。当认证成功时返回认证通过类型（[UserAuthType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthtype8)）和令牌信息（AuthToken）。
       
      
      
@@ -281,7 +281,7 @@ initiatingUserAuthentication3() {
      
 以模应用弹窗方式拉起身份认证控件对用户进行身份认证：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/hi-iKpkQSK6nxcZ3dM_00g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/lp62tsvtRUKX1mPIDjwVbA/note_3.0-zh-cn.png)       
        
 在PC/2in1设备上，应用如果使用模应用弹窗方式发起认证（即配置用户界面参数[widgetParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#widgetparam10)时传入了有效的uiContext），收到认证结果后，若需弹出其他窗口，应先获取控件弹窗释放的标志消息，通过[on('authTip')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#onauthtip20)接口订阅控件释放消息（authTipInfo.tipCode = UserAuthTipCode.WIDGET_RELEASED）。
       

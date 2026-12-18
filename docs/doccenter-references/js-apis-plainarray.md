@@ -18,11 +18,17 @@ PlainArray和[LightWeightMap](https://developer.huawei.com/consumer/cn/doc/docce
 - T：Type，泛型类型参数，可以是任意类型
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/1txcGfc4RB2hqlkAZTDgWA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/kskwEX9iR32XjZs6Om51EA/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+  
+
   
 
   

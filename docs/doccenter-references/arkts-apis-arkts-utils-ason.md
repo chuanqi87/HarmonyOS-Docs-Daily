@@ -6,11 +6,17 @@
     
 为支持将JSON字符串解析为共享数据，即[Sendable支持的数据类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable#sendable支持的数据类型)，ArkTS语言基础库新增了ASON工具。ASON工具支持解析JSON字符串并生成共享数据，用于跨并发实例引用传递，同时也支持将共享数据转换为JSON字符串。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/94YKWdKpTuCWZVCixtgnVA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cetMFCLAQFWQpjkfd-7qfQ/note_3.0-zh-cn.png)      
       
+       
+-         
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-      
+       
+       
+-         
 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+       
+      
      
     
     
@@ -228,7 +234,7 @@ stringify(value: Object | null | undefined): string
      
 该方法将ArkTS对象数据转换为JSON字符串，额外支持Map和Set相关类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/pGr9d56qS9O7XxBMr7SQqA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/GRDJvRcZQqWz5STtud1X8Q/note_3.0-zh-cn.png)       
        
 从API 18开始参数修改为Object类型，API 18之前参数只支持ISendable类型（除[Int8Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-int8array)、[Uint8Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-uint8array)、[Int16Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-int16array)、[Uint16Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-uint16array)、[Int32Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-int32array)、[Uint32Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-uint32array)、[Uint8ClampedArray](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-uint8clampedarray)、[Float32Array](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-float32array)外）。
       

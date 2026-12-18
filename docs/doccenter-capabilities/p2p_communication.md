@@ -8,7 +8,7 @@
     
 收发点对点消息前，需要确保应用已在开发者联盟申请获取设备基础信息权限（参见[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)），否则接口将调用失败。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/AXm-VmNhQd-LbF_ZSQTV-Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/tOCMt_vnRmqkEBhHhSAlgQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -29,7 +29,7 @@
      []()[]()     
 #### 手机侧应用检测穿戴设备侧应用是否安装
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/W74X-UAuT42V40CB7gaaKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/8wVk9S7cSCqBOH1PkKA0bQ/note_3.0-zh-cn.png)       
        
 该接口的调用需要在开发者联盟申请设备基础信息权限（请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)）。
       
@@ -77,7 +77,7 @@ p2pClient.isRemoteAppInstalled(targetDevice.randomId, remoteBundleName).then((is
      []()[]()     
 #### 手机侧应用获取穿戴设备侧应用的版本号
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ngaorySiSIOS7Wy-jOfbpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Z0db3AUOT96CbP4mjwnhDg/note_3.0-zh-cn.png)       
        
 该接口的调用需要在开发者联盟申请设备基础信息权限（请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)）。
       
@@ -124,7 +124,7 @@ p2pClient.getRemoteAppVersion(targetDevice.randomId, remoteBundleName).then((ver
      []()[]()     
 #### 手机侧应用拉起设备侧应用
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/vQ0ca5ANT7yLXLOhXjhBBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/hjLYyoWAQIen0GK5lvMEqw/note_3.0-zh-cn.png)       
        
 该接口的调用需要在开发者联盟申请设备基础信息权限（请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)）。
       
@@ -173,7 +173,7 @@ p2pClient.startRemoteApp(targetDevice.randomId, remoteBundleName).then((p2pResul
      []()[]()     
 #### 手机侧应用发送点对点消息或文件到穿戴设备侧应用
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/yOcg_oWXRYO4YUQGMcNRLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Dl1d9Cg3Sqe7R2j6lWkuMA/note_3.0-zh-cn.png)       
        
 该接口的调用需要在开发者联盟申请设备基础信息权限（请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)）。
        
@@ -209,7 +209,7 @@ import { util } from '@kit.ArkTS';
       
       
 -        
-构造需要发送的消息[P2pMessage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#p2pmessage)。
+构造需要发送的消息[P2pMessage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#p2pmessage)，如返回异常请参考[P2pResultCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/wearengine_api#p2presultcode)。
       
       
 -        
@@ -475,7 +475,7 @@ if (p2pfile) {
      []()[]()     
 #### 订阅接收穿戴设备侧应用发过来的消息
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/-FZecqgGRuy-rX3Yi5zxJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/46-GK9UcQAODD-1BtQPQqg/note_3.0-zh-cn.png)       
        
 该接口的调用需要在开发者联盟申请设备基础信息权限（请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)）。
        

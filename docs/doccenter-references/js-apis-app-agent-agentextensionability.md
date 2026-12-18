@@ -8,7 +8,7 @@ AgentExtensionAbility继承自[ExtensionAbility](https://developer.huawei.com/co
     
 本文将AgentExtensionAbility组件提供方称为服务端，将AgentExtensionAbility组件使用方称为客户端。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/duPDm-TIT0GCUSAafTgLNw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/aRAvZkV9R1iksV0GEVxjzQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 24开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -31,7 +31,7 @@ import { AgentExtensionAbility } from '@kit.AbilityKit';
      
 图1 AgentExtensionAbility生命周期
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Xkm_0-AdQ0q_3puOVPGy3g/zh-cn_image_0000002805986972.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/D4LjYGjWTiSeqpZgsnaWKw/zh-cn_image_0000002838525337.png)
      
       
 -        

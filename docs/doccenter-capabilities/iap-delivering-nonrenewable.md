@@ -25,7 +25,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/lmfkbSRlTK6bg8f1zh14pw/zh-cn_image_0000002834386129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/-EzONWEAQDOw12fGjY30KQ/zh-cn_image_0000002810364910.png)
      
       
 -        
@@ -59,7 +59,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
 -        
 发货成功后应用客户端向IAP Kit发送[finishPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapfinishpurchase)请求，以此通知IAP服务器更新商品的发货状态，完成购买流程。应用成功执行[finishPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapfinishpurchase)之后，IAP服务器会将相应商品标记为已发货状态。此步骤也可放到应用服务器处理。应用服务器可通过请求服务端[订单确认发货](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-confirm-purchase-for-order)接口来确认发货，完成购买流程。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/3ts3cbe4TUmPgRkpvNzXFg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/GKLtuhhGQaWZ-8T9YrfP9A/note_3.0-zh-cn.png)         
          
           
 -            
@@ -95,7 +95,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
        
 建议先检查此笔订单权益的发放状态，未发放则发放权益，成功后记录[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload)等信息，用于后续检查权益发放状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/jjE99MnEQuOOKKKnJLCF3w/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/l43xdD-9RbGaztl7j_st8Q/caution_3.0-zh-cn.png)         
          
 如果开发者在[发起购买](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-integrate-nonrenewable#发起购买)时支持非续期订阅商品的批量购买，则需要在发货时校验下单的商品数量和[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload).quantity是否一致，避免造成漏发、多发的情况。
         
@@ -109,7 +109,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
        
 请求成功后，IAP服务器会将相应商品标记为已发货状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/hkMB-6vZS56X3swf4oed2Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/coK8mRTfTmu5WRFzQ3XZkA/note_3.0-zh-cn.png)         
          
 JWSUtil为自定义类，可参见[示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-dev-guide#示例代码)。
         

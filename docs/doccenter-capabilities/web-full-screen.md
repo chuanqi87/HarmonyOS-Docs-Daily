@@ -12,7 +12,7 @@ Web组件引用第三方H5页面加载的视频，当单击视频全屏时，视
              
          | 图1 退出全屏模式         | 图2 非沉浸式全屏模式         | 图3 沉浸式全屏模式       
                    
-         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/w3xrk-BaQf-TIUqyVlEA2A/zh-cn_image_0000002834385235.png)         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/wnS1Nv-4RlCJ_sEm6D6ujA/zh-cn_image_0000002805985546.png)         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/WbfX1zWTR8SNI69JgM8i9Q/zh-cn_image_0000002834465229.png)       
+         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/yPUCuneISxGm0EHgeHUt-w/zh-cn_image_0000002810364022.png)         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/JaFCUI8fSkCJIih4IAmrsQ/zh-cn_image_0000002838523919.png)         | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/dn5oYU4rTACLh150B2u7xw/zh-cn_image_0000002810524018.png)       
            
     
     

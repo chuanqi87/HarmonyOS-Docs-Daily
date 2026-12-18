@@ -45,11 +45,11 @@
  
 
 - 
-简单类型：对于简单类型的变量，可以直接将@State替换为@Local。
+简单类型（string，number和boolean）：对于简单类型的变量，可以直接将@State替换为@Local。
   
 
 - 
-复杂类型：V1中的@State可以观察复杂对象的第一层属性变化，而V2中的@Local只能观察对象自身的变化。如果需要追踪对象内部的属性变化，可以结合使用@ObservedV2和@Trace。
+复杂类型（对象类型和内置类型）：V1中的@State可以观察复杂对象的第一层属性变化，而V2中的@Local只能观察对象自身的变化。如果需要追踪对象内部的属性变化，可以结合使用@ObservedV2和@Trace。
   
 
 - 
@@ -59,9 +59,9 @@
  
 示例
  
-简单类型
+简单类型（string，number和boolean）
  
-对于简单类型变量，V1的@State可以直接替换为V2的@Local。
+对于简单类型（string，number和boolean）变量，V1的@State可以直接替换为V2的@Local。
  
 V1：
  
@@ -109,9 +109,9 @@ struct Child {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/iABapqwyTvadb4XZZF1fRA/zh-cn_image_0000002834384457.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/JqDR0wwkSW6qULjB_GytoA/zh-cn_image_0000002838483165.png)
  
-复杂类型
+复杂类型（对象类型和内置类型）
  
 V1的@State能够观察复杂对象的第一层属性变化，但V2的@Local无法观察对象内部变化。为了解决这个问题，需要在类上添加@ObservedV2，并在需要观察的属性上添加@Trace。这样，框架就能追踪对象内部的属性变化。
  
@@ -182,7 +182,7 @@ struct Example {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/LrNwDQHfSOiH423aSQQhug/zh-cn_image_0000002805984764.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/L2w8F_j9Tza39h7T9cLyLA/zh-cn_image_0000002810363238.gif)
  
 外部初始化状态变量
  
@@ -244,7 +244,7 @@ struct Parent {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/lqEvkYnOTzihrNkxyqPfTA/zh-cn_image_0000002834464451.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/SvH4Sl_7SZOikE_sO-5X5w/zh-cn_image_0000002838523137.png)
  
   
 []()[]()
@@ -256,11 +256,11 @@ struct Parent {
  
 
 - 
-简单类型：对于简单类型的参数，将@Prop替换为@Param。
+简单类型（string，number和boolean）：对于简单类型的参数，将@Prop替换为@Param。
   
 
 - 
-复杂类型：如果传递的是复杂对象且需要严格的单向数据绑定，需要深拷贝对象，防止子组件修改父组件的数据。
+复杂类型（对象类型和内置类型）：如果传递的是复杂对象且需要严格的单向数据绑定，需要深拷贝对象，防止子组件修改父组件的数据。
   
 
 - 
@@ -270,9 +270,9 @@ struct Parent {
  
 示例
  
-简单类型
+简单类型（string，number和boolean）
  
-对于简单类型变量，V1的@Prop可以直接替换为V2的@Param。
+对于简单类型（string，number和boolean）变量，V1的@Prop可以直接替换为V2的@Param。
  
 V1实现：
  
@@ -330,11 +330,11 @@ struct Parent {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/R8UoBENiT3Wx00oasYeLsA/zh-cn_image_0000002806144700.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/rgL1hYrlQfWcK04fZEYcdg/zh-cn_image_0000002810523232.png)
  
-复杂类型的单向数据传递
+复杂类型（对象类型和内置类型）的单向数据传递
  
-在V2中，传递复杂类型时，如果希望实现严格的单向数据绑定，防止子组件修改父组件的数据，需要在使用@Param传递复杂对象时进行深拷贝以避免传递对象的引用。
+在V2中，传递对象类型和内置类型（Array、Map、Set、Date）时，如果希望实现严格的单向数据绑定，防止子组件修改父组件的数据，需要在使用@Param传递复杂对象时进行深拷贝以避免传递对象的引用。
  
 V1实现：
  
@@ -468,7 +468,7 @@ struct Parent {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/2UW_gPNTR0ynknrzcc4trg/zh-cn_image_0000002834384459.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/s3DORG2lTmKGlSZjnB5B3w/zh-cn_image_0000002838483167.gif)
  
 子组件修改变量
  
@@ -548,7 +548,7 @@ struct Parent {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ndB16uTmTCmsoRYFZOKW0A/zh-cn_image_0000002805984766.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/CopnrwqMQwSZSKtEVnPhMg/zh-cn_image_0000002810363240.gif)
  
 在V1中，子组件可以修改@Prop的变量，且只会在本地更新，不会同步回父组件。父组件数据源更新时，会通知子组件更新，并覆写子组件本地@Prop的值。
  
@@ -675,7 +675,7 @@ struct Parent {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/rD3toeI8Q1iSQ8vr7ar6pQ/zh-cn_image_0000002834464453.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/dXvuNc9pT5uWEkaimg7xYw/zh-cn_image_0000002838523139.gif)
  
   
 []()[]()
@@ -776,7 +776,7 @@ struct Parent {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/qwAe6ICYT2mEm2i3trr7Og/zh-cn_image_0000002806144702.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/DqjO_-FeSu-RDZW1eKPjXA/zh-cn_image_0000002810523234.gif)
  
   
 []()[]()
@@ -908,7 +908,7 @@ struct Parent {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/q245EcnhRR-4upVSiKSYrw/zh-cn_image_0000002834384461.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ryeiaR7uRAu2reQV6rA-gA/zh-cn_image_0000002838483169.gif)
  
   
 []()[]()
@@ -1022,7 +1022,7 @@ struct Parent {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/UCPh0O4PSTeEwBmFRXmxOw/zh-cn_image_0000002805984768.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/G7CY-m8RTbeUvRiPBGK8YA/zh-cn_image_0000002810363242.png)
  
 V1的@Consume不支持本地初始化，V2支持
  
@@ -1086,7 +1086,7 @@ struct Parent {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/L2guAczRSQuV_E-dRUg1NQ/zh-cn_image_0000002834464455.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/K8nZiOyaSzGahJksT_Fp5A/zh-cn_image_0000002838523141.png)
  
 V1的@Provide可以从父组件初始化，V2不支持
  
@@ -1163,7 +1163,7 @@ struct Child {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/SdUlxRwGSISw3l5RY2pLUA/zh-cn_image_0000002806144704.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/BJ7ezf5xQFObq-XhnpyXfw/zh-cn_image_0000002810523236.png)
  
 V1的@Provide默认不支持重载，V2默认支持
  
@@ -1253,7 +1253,7 @@ struct Child {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/KAAumnjSSsGxblU-cBHW9w/zh-cn_image_0000002834384463.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Kxm1_4RWT3utNXNQ1ASN1g/zh-cn_image_0000002838483171.png)
  
   
 []()[]()
@@ -1352,7 +1352,7 @@ struct MonitorExample {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/DTH0_gV5TwCe3eC3KiMLYw/zh-cn_image_0000002805984770.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/C3NFjsRIQ4aLm0_ITN6rrQ/zh-cn_image_0000002810363244.gif)
  
 多变量监听
  
@@ -1457,7 +1457,7 @@ struct MonitorExample {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/9VKtIcZpR1mJceo1zmXy6A/zh-cn_image_0000002834464457.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/T3Sy23IiS4acRw6EB3U7dQ/zh-cn_image_0000002838523143.gif)
  
   
 []()[]()
@@ -1538,7 +1538,7 @@ struct Index {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/bR8EffiKQ1isLJISccaXPQ/zh-cn_image_0000002806144706.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/G3RwUx9nQYOK42lMFprHuQ/zh-cn_image_0000002810523238.gif)
  
   
 []()[]()
@@ -1546,7 +1546,7 @@ struct Index {
 
 状态管理V1中，推荐使用[$$](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-two-way-sync)实现系统组件的双向绑定；在状态管理V2中，推荐使用[!!](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-binding)语法糖统一处理双向绑定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/u0YCJ-LLThW0ixg4bBKdlA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/FFROaItpTqaAEOUVhO_Bbg/note_3.0-zh-cn.png) 
  
 !!语法从API version 12开始支持。
   
@@ -1614,4 +1614,4 @@ struct TextInputExampleV2 {
  
 示例效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/_gj6ipqHTzyQ1TucXtHe5Q/zh-cn_image_0000002834384465.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/FqfBQTzBQBK26LZnDsTiIA/zh-cn_image_0000002838483173.gif)

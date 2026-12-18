@@ -90,7 +90,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 });
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/aplxjUndSAOW0FkEnfmQbQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/NnbfNa3qSymGQ9nE0svqkA/note_3.0-zh-cn.png) 
   
 抓取采样栈有内存开销，影响功耗性能，只建议开发者在本地调试时使用自定义参数功能。
   
@@ -100,7 +100,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
   
 
 - 
-工程中添加“entry > src > main > ets  > works> worker.ets”文件，构造一个死循环，接收到主线程的消息后触发CPU高负载事件，完整示例代码如下：
+工程中添加“entry > src > main > ets  > workers> worker.ets”文件，构造一个死循环，接收到主线程的消息后触发CPU高负载事件，完整示例代码如下：
     
 ```TypeScript
 import { worker } from '@kit.ArkTS';
@@ -125,11 +125,12 @@ function eatCpu(): void {
 import { worker } from '@kit.ArkTS';
    
 export default class CpuTester {
-  private workerInstance: worker.ThreadWorker = new worker.ThreadWorker('entry/ets/workers/worker.ets');
+  private workerInstances: Array<worker.ThreadWorker> = [];
   start(threadNum: number) {
     for (let index = 0; index < threadNum; index++) {
-      this.workerInstance = new worker.ThreadWorker('entry/ets/workers/worker.ets');
-      this.workerInstance.postMessage('msg');
+      let workerInstance = new worker.ThreadWorker('entry/ets/workers/worker.ets');
+      this.workerInstances.push(workerInstance);
+      workerInstance.postMessage('msg');
     }
   }
 }
@@ -165,7 +166,7 @@ Button('CPU加压')
 - 
 点击DevEco Studio界面中的运行按钮，运行应用工程，然后在应用界面中点击“CPU加压”按钮，触发CPU高负载事件。应用保持在前台且屏幕处于亮屏状态，五到十分钟之后可以在Log窗口看到对系统事件数据的处理日志：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/wQASTrAORCSq135IFcCXSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/8o1_PlxFRTeUsupDtrLpoQ/note_3.0-zh-cn.png) 
   
 默认状态下，CPU高负载事件[抓取次数存在限制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/power-detection#约束和限制)。
   

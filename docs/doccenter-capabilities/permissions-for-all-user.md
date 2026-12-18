@@ -45,7 +45,7 @@
      
 允许应用读取开放匿名设备标识符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/wSCU0omvQLW2RlWhpsRDiQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/fzCmsOoYQtCe3cBOgcD7Dg/caution_3.0-zh-cn.png)       
        
 在申请此权限时，是否弹窗向用户请求授权，取决于“要求应用请求关联”的开关状态。
        
@@ -77,9 +77,11 @@
      
 授权方式：用户授权（user_grant）
      
-支持设备：Phone | PC/2in1 | Tablet | TV | Wearable
+支持设备：Phone | PC/2in1 | Tablet | TV | Wearable | Car
      
 起始版本：7
+     
+变更信息：从API版本26.0.1开始，增加支持在设备类型Car上申请。
     
     
      []()[]()     
@@ -215,9 +217,11 @@
      
 授权方式：用户授权（user_grant）
      
-支持设备：Phone | PC/2in1 | Tablet | TV | Wearable
+支持设备：Phone | PC/2in1 | Tablet | TV | Wearable | Car
      
 起始版本：7
+     
+变更信息：从API版本26.0.1开始，增加支持在设备类型Car上申请。
     
     
      []()[]()     
@@ -237,7 +241,7 @@
      
 允许应用访问公共目录下Download目录及子目录。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/DJ2xIopaTmKXotJqlKLmLw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/aZhkw-odRaiArQ6dreuhFA/note_3.0-zh-cn.png)       
        
 该权限级别发生变更，为保证兼容性，在当前版本请继续采用[受限权限申请方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)申请使用该权限。
       
@@ -259,7 +263,7 @@
      
 允许应用访问公共目录下的Documents目录及子目录。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/vl_vK6N3R9O724qCWX1GOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/YRSxXTXwQ_CM3XX1_rgjKQ/note_3.0-zh-cn.png)       
        
 该权限级别发生变更，为保证兼容性，在当前版本请继续采用[受限权限申请方式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)申请使用该权限。
       

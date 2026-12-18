@@ -4,7 +4,7 @@
 # refresh
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/sKYFAA0MQCSdd067SDow7w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/1X_rH9jSTBqyEsK5Ku6-mA/note_3.0-zh-cn.png) 
  
 从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -204,4 +204,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/lGH6Ci76SY66tQmlpETYhA/zh-cn_image_0000002806147800.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/U7m5gcinTRGU93lQ9V3QdQ/zh-cn_image_0000002838486255.gif)

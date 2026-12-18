@@ -6,7 +6,7 @@
 
 基础容器，用作页面结构的根节点或将内容进行分组。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Fkh6noe0SxacqBz45uH_Eg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/zeTu9BwPSvuFPrdGIw_y4g/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -194,7 +194,7 @@ Flex样式
   
  2*4卡片
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/79o00I1hTtaFj4DqjG5IYA/zh-cn_image_0000002806148042.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/hDtzkiM9Q_C5oz2Uqkbtig/zh-cn_image_0000002838486495.png)
   
 
 - 
@@ -246,4 +246,4 @@ Flex Wrap样式
   
 4*4卡片
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/0PuTJwW5TZibyaKCk7F0LA/zh-cn_image_0000002834387797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/UKH1gDP4SAqfuiKKU1E9Og/zh-cn_image_0000002810366568.png)

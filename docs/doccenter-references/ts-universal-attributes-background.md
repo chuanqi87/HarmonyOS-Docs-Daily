@@ -6,7 +6,7 @@
     
 设置组件的背景样式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/rL7Q6ZXOT_6LglVL2ZLlmQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Hl6Al6bPRCe30566bXixnA/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -19,7 +19,7 @@ background(content: CustomBuilder | ResourceColor, options?: BackgroundOptions):
      
 设置组件背景。从API version 20开始，content参数新增了对[ResourceColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#resourcecolor)类型的支持，并新增了背景向父组件的安全区扩展的能力。当仅需设置背景色且不需要安全区扩展时，推荐使用[backgroundColor](#backgroundcolor)；当需要背景色同时扩展到安全区时，可使用background(content: ResourceColor)配合ignoresLayoutSafeAreaEdges属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/iBpu1T7EScuNl3xnSkEM5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/xMp8uULkRLG3DW0GnlP1kQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -73,7 +73,7 @@ align?: [Alignment](https://developer.huawei.com/consumer/cn/doc/doccenter-refer
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/gV5A0TjgQc22lkpxKy_nwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/N_yFueouSwuhy8mx59FVDQ/note_3.0-zh-cn.png)       
        
         
 - 自定义背景渲染存在延迟，不能响应事件。该属性不支持嵌套使用。
@@ -131,7 +131,7 @@ background配置选项。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/r4Z3vKn4S22rMcrve-6skg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/dCEw3z_jTJG7AsgJP705ew/note_3.0-zh-cn.png)       
        
 Shape, RowSplit, ColumnSplit, SideBarContainer, Stepper, List, Grid, WaterFlow, Scroll, Refresh, Swiper, Tabs组件的clip属性默认值为true，子组件的背景扩展会被裁剪。
       
@@ -145,7 +145,7 @@ backgroundColor(value: ResourceColor): T
      
 设置组件背景色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/fVwmosf4RfGnb5tFgTw2qg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ftsji0hKSvSJ-rAb-AMcrQ/note_3.0-zh-cn.png)       
        
 同时设置background、backgroundColor、backgroundImage时，三者叠加显示规则如下：若background为ResourceColor类型，或设置ignoresLayoutSafeAreaEdges属性，则background位于最底层；其他情况下，background位于最上层。
       
@@ -217,7 +217,7 @@ backgroundColor(color: Optional<ResourceColor>): T
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/pyDYCe4aSXydpcnf774xKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/szG7UdXjSYiri75Y_ZW2VQ/note_3.0-zh-cn.png)       
        
 当通过[backgroundBlurStyle](#backgroundblurstyle9)中的inactiveColor指定背景色时，不建议再通过backgroundColor设置背景色。
       
@@ -231,7 +231,7 @@ backgroundColor(color: Optional<ResourceColor | ColorMetrics>): T
      
 设置组件背景色。与[backgroundColor](#backgroundcolor18)相比，color参数新增了对[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-graphics#colormetrics12)类型的支持。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/oXNrfg60QUiHOx_Ty_XDMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/I1zvWFg9RpmKIdN4Yf5x1A/note_3.0-zh-cn.png)       
        
 当通过[backgroundBlurStyle](#backgroundblurstyle9)中的inactiveColor指定背景色时，不建议再通过backgroundColor设置背景色。
       
@@ -319,7 +319,7 @@ backgroundImage(src: ResourceStr | PixelMap, options?: BackgroundImageOptions): 
      
 设置组件的背景图片。与[backgroundImage](#backgroundimage)相比，增加了设置图片同步或异步加载方式的能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/2qn4sGrfTOGx5u5XNJ_8qw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/uGS7zAQdT5mqGrTSs7PRcg/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -609,7 +609,7 @@ backgroundBlurStyle(value: BlurStyle, options?: BackgroundBlurStyleOptions): T
      
 为当前组件提供一种背景材质模糊能力，通过枚举值的方式封装了不同的模糊半径、蒙版颜色、蒙版透明度、饱和度、亮度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Y7d4tkdSSLessJ3kxc1YVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/hYaua3DdQLyW0XsqyDY_pQ/note_3.0-zh-cn.png)       
        
 backgroundBlurStyle、[backdropBlur](#backdropblur)和[backgroundEffect](#backgroundeffect11)均为背景模糊接口，提供不同级别的模糊自定义能力：backgroundBlurStyle通过枚举值快速设置预定义模糊样式；backdropBlur支持自定义模糊半径和灰阶参数；backgroundEffect支持自定义模糊半径、亮度、饱和度和颜色等更多参数。同一组件上同时设置多个背景模糊接口时，仅最后一个设置的接口生效，之前的模糊效果会被覆盖。
       
@@ -693,7 +693,7 @@ backgroundBlurStyle(style: Optional<BlurStyle>, options?: BackgroundBlurStyleOpt
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/K6-8DDctSVypoW3K_d0-4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/0CkROQrMSiWpZUuszj142Q/note_3.0-zh-cn.png)       
        
 当通过backgroundBlurStyle中的inactiveColor指定背景色时，不建议再通过[backgroundColor](#backgroundcolor)设置背景色。
       
@@ -751,7 +751,7 @@ backgroundBlurStyle(style: Optional<BlurStyle>, options?: BackgroundBlurStyleOpt
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/xE51mNAYQ5-8_Wx2hhqhwA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/34e-aBocQmq__HlCTVxeRg/note_3.0-zh-cn.png)       
        
 当通过backgroundBlurStyle中的inactiveColor指定背景色时，不建议再通过[backgroundColor](#backgroundcolor)设置背景色。
       
@@ -853,7 +853,7 @@ backdropBlur(radius: Optional<number>, options?: BlurOptions): T
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/QM3ZlEz1RfOs2x0UClUqlg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/Yn6H66JzTLmpmj3LPVf5kQ/note_3.0-zh-cn.png)       
        
 backgroundBlurStyle、blur和backdropBlur为实时模糊接口，会每帧进行实时渲染，性能负载较高。当模糊内容和模糊半径都不需要变化时，建议使用静态模糊接口[blur](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#blur)。
       
@@ -915,7 +915,7 @@ backdropBlur(radius: Optional<number>, options?: BlurOptions, sysOptions?: Syste
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bCNJ3kdpR6GA__lx7KAKoQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/92d6MaYyQq2wm0pVR6Qj8Q/note_3.0-zh-cn.png)       
        
 backgroundBlurStyle、blur和backdropBlur为实时接口，每帧执行实时渲染，性能负载较大。当模糊内容与模糊半径均无需变动时，推荐采用静态模糊接口[blur](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#blur)。最佳实践请参考对比动态模糊与静态模糊中的[使用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-dynamic-vs-static-blur-examples#使用场景)。
       
@@ -929,7 +929,7 @@ backgroundEffect(options: BackgroundEffectOptions): T
      
 设置组件背景属性，以实时渲染方式处理，包括背景模糊半径、亮度、饱和度和颜色等参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/aj1WYdnFRMyPTbPi1EpZxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/SvSxgybUQKSMrnHysDBe-Q/note_3.0-zh-cn.png)       
        
 backgroundEffect为实时接口，每帧对模糊效果执行实时渲染，性能负载较大。当组件背景模糊效果无需变动时，推荐采用静态模糊接口[blur](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#blur)实现模糊效果。
       
@@ -1007,7 +1007,7 @@ backgroundEffect(options: Optional<BackgroundEffectOptions>, sysOptions?: System
      
 设置组件背景属性，包括背景模糊半径、亮度、饱和度和颜色等参数。与[backgroundEffect18+](#backgroundeffect18)相比，新增了sysOptions参数，即支持系统自适应调节参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/DWlmpf4jTNO1NwZ-p_bLfw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/5JhxKdL_Sp2sb32Xh452hw/note_3.0-zh-cn.png)       
        
 backgroundEffect为实时接口，每帧对模糊效果执行实时渲染，性能负载较大。当组件背景模糊效果无需变动时，推荐采用静态模糊接口[blur](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#blur)实现模糊效果。最佳实践请参考：对比动态模糊与静态模糊中的[使用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-dynamic-vs-static-blur-examples#使用场景)。
       
@@ -1319,7 +1319,7 @@ backgroundBrightness(options: Optional<BackgroundBrightnessOptions>): T
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/cG1ynX9uTzC4krUf4trH-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/LWQvtoA5QQCxscITFg7Knw/note_3.0-zh-cn.png)       
        
 对于组件背景内容，每个像素自身的亮度（灰阶值）的计算公式为：
        
@@ -1411,7 +1411,7 @@ struct BackgroundExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/RbaBnf9lQAWWWw3PEu27eg/zh-cn_image_0000002805987086.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/GlGA4QV0QsiqkuFYa0hg1w/zh-cn_image_0000002838525449.png)
     
     
      []()[]()     
@@ -1444,7 +1444,7 @@ struct BackgroundBlurStyleDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/vgn9_oMSRmCjB3HDY31Pnw/zh-cn_image_0000002834466771.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/dX6gszUWRuOVh170Wew63w/zh-cn_image_0000002810525546.png)
     
     
      []()[]()     
@@ -1481,7 +1481,7 @@ struct BackgroundExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/cXp4E1hPShGWYRy6Uel4FA/zh-cn_image_0000002806147018.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Eb7Rjw7HTh6JodD-rKhmcg/zh-cn_image_0000002838485479.png)
     
     
      []()[]()     
@@ -1518,15 +1518,15 @@ struct BackgroundBrightnessDemo {
      
 rate和lightUpDegree参数值为0.5,0.5：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/3PBUFl_RSASwtmXngRuWxg/zh-cn_image_0000002834386779.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/tV7iz8vFSlKbLfVbGt02Yw/zh-cn_image_0000002810365552.png)
      
 修改rate和lightUpDegree参数值为0.5,-0.1：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/s1JBCa3oSZiOcjzBWpIzfQ/zh-cn_image_0000002805987088.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/4YFE9OHETU-rKFDAlB9rCw/zh-cn_image_0000002838525451.png)
      
 去掉backgroundBrightness的设置，效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/iomRG5yoRmC1FUDf1cqRuw/zh-cn_image_0000002834466773.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/lOpJx8TIT-GXReY355e-Vw/zh-cn_image_0000002810525548.png)
     
     
      []()[]()     
@@ -1570,7 +1570,7 @@ struct BlurEffectsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/KWJTyEkyTpaFXzA9NQeWdA/zh-cn_image_0000002806147020.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/w43Bc94tRCeGDFRfxScQwg/zh-cn_image_0000002838485481.png)
     
     
      []()[]()     
@@ -1672,7 +1672,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/z9jU1fJZTdC7V2bUUtL2bg/zh-cn_image_0000002834386781.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/IhBCGGYiTU-vzVBfAMmKAQ/zh-cn_image_0000002810365554.jpeg)
     
     
      []()[]()     
@@ -1731,7 +1731,7 @@ struct BackgroundBlur {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BcA8eF10RWaO6UpWjOl-_A/zh-cn_image_0000002805987090.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/4PcZmkIRRRmyiTJpIVaSTQ/zh-cn_image_0000002838525453.png)
     
     
      []()[]()     
@@ -1760,7 +1760,7 @@ struct P3BackgroundDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/kn9K5UrMQoCG3zbHsrrdWg/zh-cn_image_0000002834466775.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/0w9iGswNS4m82hEjjsce4g/zh-cn_image_0000002810525550.png)
     
     
      []()[]()     
@@ -1815,4 +1815,4 @@ struct BackgroundExtension {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/vY0m56aDTOyQmpo3yPsi-Q/zh-cn_image_0000002806147022.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/L0hQEMfiQci3GMoRVDmRdQ/zh-cn_image_0000002838485483.png)

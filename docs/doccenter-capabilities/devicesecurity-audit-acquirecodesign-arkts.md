@@ -4,7 +4,7 @@
 # 代码签名信息查询场景
    
     
-从6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
+从API版本6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
     
      []()[]()     
 #### 场景介绍
@@ -25,7 +25,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SWqSvOiqT9iz-3qSigORQw/zh-cn_image_0000002834385463.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/oNaa4kWQRl6157HA4IQF5Q/zh-cn_image_0000002810364250.png)
      
 流程说明：
      
@@ -57,7 +57,7 @@
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/cJmw1-8NT3m6Ii1mI5IJog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/uI0We6y8TMaljWIFwnje-g/note_3.0-zh-cn.png)       
        
 在开发准备过程中，需要申请权限：ohos.permission.QUERY_AUDIT_EVENT，只允许清单内的企业类应用申请该权限，申请方式请参考：[企业类应用可用权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-enterprise-apps)。
       

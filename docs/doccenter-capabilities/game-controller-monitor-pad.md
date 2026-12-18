@@ -4,7 +4,7 @@
 # 监听游戏手柄的轴和按键事件（C/C++）
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3oVFv-ClTga8jBMUzH4I4w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Cdu9e712S7KkKDZ7cv_vmQ/note_3.0-zh-cn.png)      
       
 须先完成[监听设备上下线](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/game-controller-monitor-device)功能的开发后，才能进行游戏手柄轴事件和按键事件的监听注册。
      
@@ -21,7 +21,7 @@
      
 Game Controller Kit支持的手柄键位参考图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3wHri8G8RSqlUBuh5f90lw/zh-cn_image_0000002806146320.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/m_ieOzL_R8SWaIx38dRw9w/zh-cn_image_0000002838484787.png)
     
     
      []()[]()     
@@ -261,7 +261,7 @@ void GamePad::OnButtonEvent(const struct GamePad_ButtonEvent *buttonEvent, const
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/uaxvna0pRI6MlLpkaKVnHQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/6HJ8B1jCTZCyDROuWY8isQ/note_3.0-zh-cn.png)       
        
 非标准按键的按键值请参见[KeyCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-keycode#keycode)。
       

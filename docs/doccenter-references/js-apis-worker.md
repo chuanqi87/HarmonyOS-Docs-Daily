@@ -12,9 +12,11 @@ Worker的上下文环境和UI线程的上下文环境是独立的，Worker线程
     
 请查看[Worker注意事项](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-introduction)，了解Worker使用过程中的相关注意点。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/_t1Ya3BeT0afpaQLDMJGwg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Bc7QzsX5RcycDy8Q641XOA/note_3.0-zh-cn.png)      
       
-本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+       
+- 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+      
      
     
     
@@ -38,13 +40,13 @@ import { worker } from '@kit.ArkTS';
           | workerPort9+          | [ThreadWorkerGlobalScope](#threadworkerglobalscope9)          | 是          |           
 Worker线程用于与宿主线程通信的对象。
           
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
                  
         
           | parentPort(deprecated)          | [DedicatedWorkerGlobalScope](#dedicatedworkerglobalscopedeprecated)          | 是          |           
 Worker线程用于与宿主线程通信的对象。
           
-说明：从API version 7开始支持，从API version 9开始废弃，建议使用[workerPort](#常量)替代。
+说明： 从API version 7开始支持，从API version 9开始废弃，建议使用[workerPort](#常量)替代。
                  
              
      
@@ -108,37 +110,37 @@ Worker线程的优先级枚举，各优先级对应关系请参考[QoS等级定�
           | HIGH          | 0          |           
 适用于打开文档等用户触发并且可以看到进展的任务，任务在几秒钟之内完成。对应QOS_USER_INITIATED。
           
-元服务API：从API version 18开始，该接口支持在元服务中使用。
+元服务API： 从API version 18开始，该接口支持在元服务中使用。
                  
         
           | MEDIUM          | 1          |           
 任务完成需要几秒钟。是[ThreadWorkerPriority](#threadworkerpriority18)的默认值。对应QOS_DEFAULT。
           
-元服务API：从API version 18开始，该接口支持在元服务中使用。
+元服务API： 从API version 18开始，该接口支持在元服务中使用。
                  
         
           | LOW          | 2          |           
 适用于下载等不需要立即看到响应效果的任务，任务完成需要几秒到几分钟。对应QOS_UTILITY。
           
-元服务API：从API version 18开始，该接口支持在元服务中使用。
+元服务API： 从API version 18开始，该接口支持在元服务中使用。
                  
         
           | IDLE          | 3          |           
 适用于数据同步等用户不可见的后台任务，任务完成需要几分钟甚至几小时。对应QOS_BACKGROUND。
           
-元服务API：从API version 18开始，该接口支持在元服务中使用。
+元服务API： 从API version 18开始，该接口支持在元服务中使用。
                  
         
           | DEADLINE20+          | 4          |           
 适用于页面加载等越快越好的关键任务，任务几乎是瞬间完成的。对应QOS_DEADLINE_REQUEST。
           
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
                  
         
           | VIP20+          | 5          |           
 适用于UI线程、动画渲染等用户交互任务，任务是即时的。对应QOS_USER_INTERACTIVE。
           
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
                  
              
      
@@ -168,7 +170,7 @@ Worker线程的优先级枚举，各优先级对应关系请参考[QoS等级定�
           
 - 10200005：The called API is not supported in the worker thread.
           
-元服务API：从API version 11开始，该属性支持在元服务中使用。
+元服务API： 从API version 11开始，该属性支持在元服务中使用。
                  
         
           | onerror9+          | (err: [ErrorEvent](#errorevent)) => void          | 否          | 是          |           
@@ -180,7 +182,7 @@ Worker线程的优先级枚举，各优先级对应关系请参考[QoS等级定�
           
 - 10200005：The called API is not supported in the worker thread.
           
-元服务API：从API version 11开始，该属性支持在元服务中使用。
+元服务API： 从API version 11开始，该属性支持在元服务中使用。
                  
         
           | onAllErrors18+          | [ErrorCallback](#errorcallback18)          | 否          | 是          |           
@@ -192,7 +194,7 @@ Worker线程的优先级枚举，各优先级对应关系请参考[QoS等级定�
           
 - 10200005：The called API is not supported in the worker thread.
           
-元服务API：从API version 18开始，该属性支持在元服务中使用。
+元服务API： 从API version 18开始，该属性支持在元服务中使用。
                  
         
           | onmessage9+          | (event: [MessageEvents](#messageevents9)) => void          | 否          | 是          |           
@@ -204,7 +206,7 @@ Worker线程的优先级枚举，各优先级对应关系请参考[QoS等级定�
           
 - 10200005：The called API is not supported in the worker thread.
           
-元服务API：从API version 11开始，该属性支持在元服务中使用。
+元服务API： 从API version 11开始，该属性支持在元服务中使用。
                  
         
           | onmessageerror9+          | (event: [MessageEvents](#messageevents9)) => void          | 否          | 是          |           
@@ -216,14 +218,14 @@ Worker线程的优先级枚举，各优先级对应关系请参考[QoS等级定�
           
 - 10200005：The called API is not supported in the worker thread.
           
-元服务API：从API version 11开始，该属性支持在元服务中使用。
+元服务API： 从API version 11开始，该属性支持在元服务中使用。
                  
              
      
      
 使用Worker模块时，API version 18及之后的版本建议在宿主线程中注册onAllErrors回调，以捕获Worker线程生命周期内的各种异常。API version 18之前的版本应注册onerror回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/7XbGXnvBTueyw41Nlj_S0A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/r4AxPgc0QFWAxKrBCNj_ow/caution_3.0-zh-cn.png)       
        
 onerror接口仅能捕获onmessage回调中的同步异常，捕获异常后，Worker线程将进入销毁流程，无法继续使用。
       
@@ -273,7 +275,7 @@ constructor(scriptURL: string, options?: WorkerOptions)
      
 ThreadWorker构造函数。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -329,7 +331,7 @@ postMessage(message: Object, transfer: ArrayBuffer[]): void
      
 系统能力： SystemCapability.Utils.Lang
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 参数：
      
@@ -440,7 +442,7 @@ postMessage(message: Object, options?: PostMessageOptions): void
      
 宿主线程可以通过转移对象所有权或拷贝数据的方式向Worker线程发送消息。在传递[Sendable对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable)时，使用拷贝数据的方式。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -497,7 +499,7 @@ postMessageWithSharedSendable(message: Object, transfer?: ArrayBuffer[]): void
      
 宿主线程向Worker线程发送消息，消息中的[Sendable对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable)通过引用传递，非Sendable对象通过拷贝数据的方式传递。
      
-元服务API：从API version 12开始，该接口支持在元服务中使用。
+元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1361,13 +1363,13 @@ Worker线程用于与宿主线程通信的类。ThreadWorkerGlobalScope类继承
           | onmessage9+          | (this: [ThreadWorkerGlobalScope](#threadworkerglobalscope9), ev: [MessageEvents](#messageevents9)) => void          | 否          | 是          |           
 回调函数。表示Worker线程收到来自其宿主线程通过[postMessage](#postmessage9-1)或[postMessageWithSharedSendable](#postmessagewithsharedsendable12)接口发送的消息时被调用的事件处理程序，处理程序在Worker线程中执行。其中this指调用者对象本身[ThreadWorkerGlobalScope](#threadworkerglobalscope9)，ev类型为[MessageEvents](#messageevents9)，表示收到的宿主线程发送的消息数据。默认值为undefined。
           
-元服务API：从API version 11开始，该属性支持在元服务中使用。
+元服务API： 从API version 11开始，该属性支持在元服务中使用。
                  
         
           | onmessageerror9+          | (this: [ThreadWorkerGlobalScope](#threadworkerglobalscope9), ev: [MessageEvents](#messageevents9)) => void          | 否          | 是          |           
 回调函数。表示当Worker线程的Worker对象接收到一条无法被反序列化的消息时被调用的事件处理程序，处理程序在Worker线程中执行。其中this指调用者对象本身[ThreadWorkerGlobalScope](#threadworkerglobalscope9)，ev类型为[MessageEvents](#messageevents9)，表示收到的消息数据。默认值为undefined。
           
-元服务API：从API version 11开始，该属性支持在元服务中使用。
+元服务API： 从API version 11开始，该属性支持在元服务中使用。
                  
              
      
@@ -1507,7 +1509,7 @@ postMessageWithSharedSendable(message: Object, transfer?: ArrayBuffer[]): void
      
 Worker线程向宿主线程发送消息，消息中的[Sendable对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable)通过引用传递，非Sendable对象通过拷贝数据的方式传递。
      
-元服务API：从API version 12开始，该接口支持在元服务中使用。
+元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1604,9 +1606,9 @@ Worker线程调用宿主线程上注册的对象的指定方法，此调用对Wo
           | timeout          | number          | 是          |           
 表示从Worker线程发起调用开始到在主线程中执行目标方法的最大等待时间，单位为ms，取整数，取值范围为[1-5000]ms。超出范围的，则表示本次调用等待时间为5000ms。
           
-API version 21 之前，在debug模式下受此参数设置的最大等待时间限制。
+API version 21之前，在debug模式下受此参数设置的最大等待时间限制。
           
-从API version 21 开始，在debug模式下不受此参数设置的最大等待时间限制，可一直等待。
+从API version 21开始，在debug模式下不受此参数设置的最大等待时间限制，可一直等待。
                  
         
           | args          | Object[]          | 否          | 注册对象上所调用方法的参数数组。        
@@ -1742,7 +1744,7 @@ postMessageAtFront?(message: Object, priority: Priority, transfer?: ArrayBuffer[
      
 Worker线程向宿主线程发送插队消息，消息中的[Sendable对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable)通过引用传递，非Sendable对象通过拷贝数据的方式传递。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/AmXiladATLy8bfHythtJoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/7xfL4snCSfeHkUbK4u3jRA/note_3.0-zh-cn.png)       
        
         
 - 如果是Worker线程向宿主线程发送插队的消息，消息能够插队并且按优先级进行发送。
@@ -1754,11 +1756,11 @@ Worker线程向宿主线程发送插队消息，消息中的[Sendable对象](htt
       
      
      
-起始版本：26.0.0
+起始版本： 26.0.0
      
-模型约束：此接口仅可在Stage模型下使用。
+模型约束： 此接口仅可在Stage模型下使用。
      
-元服务API：从API版本26.0.0开始，该接口支持在元服务中使用。
+元服务API： 从API版本26.0.0开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -2030,7 +2032,7 @@ type ErrorCallback = (err: ErrorEvent) => void
      
 使用以下方法前，均需先构造Worker实例，Worker类继承[EventTarget](#eventtargetdeprecated)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/K0-qXw4mRL6FiW1O5G7o5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Ju8K4Y-oTOCZGrBJYsJSJg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker](#threadworker9)替代。
       
@@ -2049,25 +2051,25 @@ type ErrorCallback = (err: ErrorEvent) => void
           | onexit(deprecated)          | (code: number) => void          | 否          | 是          |           
 回调函数。表示Worker销毁时被调用的事件处理程序，处理程序在宿主线程中执行。其中回调函数中code类型为number，异常退出为1，正常退出为0。默认值为undefined。
           
-说明：从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.onexit](#属性)替代。
+说明： 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.onexit](#属性)替代。
                  
         
           | onerror(deprecated)          | (err: [ErrorEvent](#errorevent)) => void          | 否          | 是          |           
 回调函数。表示Worker在执行过程中发生异常被调用的事件处理程序，处理程序在宿主线程中执行。其中回调函数中err类型为[ErrorEvent](#errorevent)，表示收到的异常数据。默认值为undefined。
           
-说明：从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.onerror](#属性)替代。
+说明： 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.onerror](#属性)替代。
                  
         
           | onmessage(deprecated)          | (event: [MessageEvent](#messageeventt)) => void          | 否          | 是          |           
 回调函数。表示宿主线程接收到来自其创建的Worker通过workerPort.postMessage接口发送的消息时被调用的事件处理程序，处理程序在宿主线程中执行。其中回调函数中event类型为[MessageEvent](#messageeventt)，表示收到的Worker消息数据。默认值为undefined。
           
-说明：从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.onmessage](#属性)替代。
+说明： 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.onmessage](#属性)替代。
                  
         
           | onmessageerror(deprecated)          | (event: [MessageEvent](#messageeventt)) => void          | 否          | 是          |           
 回调函数。表示当Worker对象接收到一条无法被序列化的消息时被调用的事件处理程序，处理程序在宿主线程中执行。其中回调函数中event类型为[MessageEvent](#messageeventt)，表示收到的Worker消息数据。默认值为undefined。
           
-说明：从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.onmessageerror](#属性)替代。
+说明： 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.onmessageerror](#属性)替代。
                  
              
      
@@ -2080,7 +2082,7 @@ constructor(scriptURL: string, options?: WorkerOptions)
      
 Worker构造函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/4NtZ-p8qRo-BEqk7s4WiSw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/jVxa2J6JRT6m1eiRZfvVjQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.constructor9+](#constructor9)替代。
       
@@ -2120,7 +2122,7 @@ postMessage(message: Object, transfer: ArrayBuffer[]): void
      
 宿主线程通过转移对象所有权的方式向Worker线程发送消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/1SEuz772T5O3Ex8Q99_Z5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/NIQUwBXvTieabRQwun2e8Q/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.postMessage9+](#postmessage9)替代。
       
@@ -2160,7 +2162,7 @@ postMessage(message: Object, options?: PostMessageOptions): void
      
 宿主线程通过转移对象所有权或者拷贝数据的方式向Worker线程发送消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/xrNV9_pGT6ywpRYsgyvtlQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/7VBmkdTIQ7SJj4GEbhpRHQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.postMessage9+](#postmessage9-1)替代。
       
@@ -2206,7 +2208,7 @@ on(type: string, listener: EventListener): void
      
 向Worker添加一个事件监听，该接口与[addEventListener(deprecated)](#addeventlistenerdeprecated)接口功能一致。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/l37xvGkWRg6YLRtKMoJeOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/cW-HACSwSx6ayybH2tweIA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.on9+](#on9)替代。
       
@@ -2246,7 +2248,7 @@ once(type: string, listener: EventListener): void
      
 向Worker添加一个事件监听，该事件监听只执行一次，执行完后会自动删除。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Bo__U__HQzq2e7zacoTPEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/IVn5Jk1iTTu97JR1pFf9IQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.once9+](#once9)替代。
       
@@ -2286,7 +2288,7 @@ off(type: string, listener?: EventListener): void
      
 移除类型为type的事件监听，该接口与[removeEventListener(deprecated)](#removeeventlistenerdeprecated)接口功能一致。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/aNi2BkH1QdmIXCfyKYDkYg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/m9g6BCBBQGCQebiqqQNcbA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.off9+](#off9)替代。
       
@@ -2325,7 +2327,7 @@ terminate(): void
      
 销毁Worker线程，终止Worker接收消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/l9o2cf4gSz6eTsf8sfQ51g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/PQAsBChzSG2U71nkCmpnPQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorker.terminate9+](#terminate9)替代。
       
@@ -2347,7 +2349,7 @@ workerInstance.terminate();
      []()[]()     
 #### EventTarget(deprecated)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/cWcdMDjcR6ukNM9FlkYAXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/_MWetgjwRPGux2xXO7LjdQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[WorkerEventTarget9+](#workereventtarget9)替代。
       
@@ -2361,7 +2363,7 @@ addEventListener(type: string, listener: EventListener): void
      
 向Worker添加一个事件监听，该接口与[on(deprecated)](#ondeprecated)接口功能一致。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/q26fHHV3RrKNcwiGrumYfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/vCXgHfY8RMa7Odh3jwrtFg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[addEventListener9+](#addeventlistener9)替代。
       
@@ -2402,7 +2404,7 @@ removeEventListener(type: string, callback?: EventListener): void
      
 移除Worker的事件监听，该接口与[off(deprecated)](#offdeprecated)接口功能一致。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/JHQbxMhSTnqNmtsSyJN1MA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/oosHwyN9RFmrNCe7YcqVmg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[removeEventListener9+](#removeeventlistener9)替代。
       
@@ -2445,7 +2447,7 @@ dispatchEvent(event: Event): boolean
      
 分发Worker实例上已注册的事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/7ZL4nMzETxCyNaCRKl8otw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/IcvtuF9NTCSNdLhv1PFgtA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[dispatchEvent9+](#dispatchevent9)替代。
       
@@ -2524,7 +2526,7 @@ removeAllListener(): void
      
 移除Worker所有的事件监听。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/s5gk-zSoQGWcw-5C8ixIfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/iyqeYLIiSU6206HmCw-B5w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[removeAllListener9+](#removealllistener9)替代。
       
@@ -2553,7 +2555,7 @@ workerPort.removeAllListener();
      
 Worker线程用于与宿主线程通信的类。DedicatedWorkerGlobalScope类继承[WorkerGlobalScope](#workerglobalscopedeprecated)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/mdV42NYiSeKLvvaJIsN0gg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/8loT_JYMSNOg_RSs-pjHQA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorkerGlobalScope9+](#threadworkerglobalscope9)替代。
       
@@ -2572,13 +2574,13 @@ Worker线程用于与宿主线程通信的类。DedicatedWorkerGlobalScope类继
           | onmessage(deprecated)          | (this: [DedicatedWorkerGlobalScope](#dedicatedworkerglobalscopedeprecated), ev: [MessageEvent](#messageeventt)) => void          | 否          | 是          |           
 回调函数，表示Worker线程收到来自其宿主线程通过postMessage接口发送的消息时被调用的事件处理程序，处理程序在Worker线程中执行。其中this指调用者对象本身[DedicatedWorkerGlobalScope](#dedicatedworkerglobalscopedeprecated)，ev类型为[MessageEvent](#messageeventt)，表示收到的Worker消息数据。默认值为undefined。
           
-说明：从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorkerGlobalScope.onmessage](#属性-2)替代。
+说明： 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorkerGlobalScope.onmessage](#属性-2)替代。
                  
         
           | onmessageerror(deprecated)          | (this: [DedicatedWorkerGlobalScope](#dedicatedworkerglobalscopedeprecated), ev: [MessageEvent](#messageeventt)) => void          | 否          | 是          |           
 回调函数，表示当Worker对象接收到一条无法被反序列化的消息时被调用的事件处理程序，处理程序在Worker线程中执行。其中this指调用者对象本身[DedicatedWorkerGlobalScope](#dedicatedworkerglobalscopedeprecated)，ev类型为[MessageEvent](#messageeventt)，表示收到的Worker消息数据。默认值为undefined。
           
-说明：从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorkerGlobalScope.onmessageerror](#属性-2)替代。
+说明： 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorkerGlobalScope.onmessageerror](#属性-2)替代。
                  
              
      
@@ -2591,7 +2593,7 @@ postMessage(messageObject: Object, transfer: Transferable[]): void
      
 Worker线程通过转移对象所有权的方式向宿主线程发送消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/nyKoBpJJS8yDxk4pHxonOQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/izGqqF5qSxuyo4VxDzHGzg/note_3.0-zh-cn.png)       
        
 此接口暂不支持使用，从API version 9开始废弃，建议使用[ThreadWorkerGlobalScope9+.postMessage9+](#postmessage9-2)替代。
       
@@ -2619,7 +2621,7 @@ postMessage(messageObject: Object, transfer: ArrayBuffer[]): void
      
 Worker线程通过转移对象所有权的方式向宿主线程发送消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/oEi_pLWDSKOriemliqQ3HQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/CTPIudTmRcOM5sCXyQozGw/note_3.0-zh-cn.png)       
        
 postMessage接口从API version 9开始支持，从API version 9开始废弃，建议使用[ThreadWorkerGlobalScope9+.postMessage9+](#postmessage9-2)替代。
       
@@ -2674,7 +2676,7 @@ postMessage(messageObject: Object, options?: PostMessageOptions): void
      
 Worker线程通过转移对象所有权或者拷贝数据的方式向宿主线程发送消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/1KQsAdXWRf-dQprDtrz_Qg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/eZA6qRM-TPeMVea-yo_v-w/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorkerGlobalScope9+.postMessage9+](#postmessage9-3)替代。
       
@@ -2729,7 +2731,7 @@ close(): void
      
 销毁Worker线程，终止Worker接收消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/orh6aiwPSoq3SjzumG0o0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/1AdcVxB5Rj-hQh1Ea3DvOg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[ThreadWorkerGlobalScope9+.close9+](#close9)替代。
       
@@ -2763,7 +2765,7 @@ parentPort.onmessage = (): void => {
      
 明确数据传递过程中需要转移所有权的对象，这些对象必须是ArrayBuffer，在发送方的上下文中将变为不可用，仅在接收方可用。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -2801,7 +2803,7 @@ parentPort.onmessage = (): void => {
      
 事件监听类用于处理事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/z8ceFqoQSbGTld51_-Lczw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/MRO_2N0zRQW9V1jIDgG0yA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[WorkerEventListener9+](#workereventlistener9)替代。
       
@@ -2813,7 +2815,7 @@ parentPort.onmessage = (): void => {
      
 (evt: Event): void | Promise<void>
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/xHkPiuWVQcKKtkmr767otQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/t_DGhGfCQUekhMMBfAulIQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[(event: Event)](#event-event9)替代。
       
@@ -2859,7 +2861,7 @@ workerInstance.addEventListener("alert", ()=>{
      
 错误事件类用于表示Worker执行过程中出现异常的详细信息，该类继承[Event](#event)。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -2903,7 +2905,7 @@ workerInstance.addEventListener("alert", ()=>{
      
 Worker线程自身的运行环境，WorkerGlobalScope类继承[EventTarget](#eventtargetdeprecated)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/yvUFZigfQRCEvF695a9qBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/0FAgCfpaRWaGGtAk39HRoQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[GlobalScope9+](#globalscope9)替代。
       
@@ -2929,11 +2931,11 @@ Worker线程自身的运行环境，WorkerGlobalScope类继承[EventTarget](#eve
      
 表示发送消息时的优先级。
      
-起始版本：26.0.0
+起始版本： 26.0.0
      
-模型约束：此接口仅可在Stage模型下使用。
+模型约束： 此接口仅可在Stage模型下使用。
      
-元服务API：从API版本26.0.0开始，该接口支持在元服务中使用。
+元服务API： 从API版本26.0.0开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -2963,7 +2965,7 @@ Worker线程自身的运行环境，WorkerGlobalScope类继承[EventTarget](#eve
      
 特例：传递通过自定义class创建出来的object时，不会发生序列化错误，但是自定义class的属性（如Function）无法通过序列化传递。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/nAZwJ1UAR4Ci5kneut5j-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Nk81Nd_gSLCboweZLmMmHA/note_3.0-zh-cn.png)       
        
 以API version 9的FA工程为例。
       
@@ -3024,7 +3026,7 @@ Actor并发模型的交互原理：各个Actor并发地处理宿主线程任务�
      []()[]()     
 #### 完整示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/qllqMmqkSTW_VgDrzE4dtQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/F1nzYE5PTMeFpnxdMVoQEg/note_3.0-zh-cn.png)       
        
 API version 8及之前的版本仅支持FA模型，如需使用，注意更换构造Worker的接口和创建Worker线程中与宿主线程通信的对象的两个方法。
       

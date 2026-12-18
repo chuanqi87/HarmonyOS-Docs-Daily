@@ -6,7 +6,7 @@
 
 路径对象，支持通过对象的接口进行路径的描述和组合，并通过Canvas的stroke接口或者fill接口进行绘制。Path2D支持复用路径、组合多个路径、基于SVG路径字符串创建路径等功能，适用于需要多次绘制相同路径、动态组合复杂图形或基于SVG路径数据绘制图形的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/tet1A-CkR1yyYFAnpnAnew/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/fA-4gJLyRR-z4mfJjKmu-A/note_3.0-zh-cn.png) 
  
  本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -246,7 +246,7 @@ struct AddPath {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/cOLSD4SWQRySpfeoP-Vtsg/zh-cn_image_0000002834467299.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/9s97kEa5TkyzfkJJeQoIzg/zh-cn_image_0000002810526068.png)
  
   
 []()[]()
@@ -293,7 +293,7 @@ struct ClosePath {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/tp3htijKQt6gNwrAG1OAwQ/zh-cn_image_0000002806147544.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/oE9mGSDtSy-SjBOlHaYq4g/zh-cn_image_0000002838486001.png)
  
   
 []()[]()
@@ -333,7 +333,7 @@ API version 18之前，设置NaN或Infinity时，整条路径不显示；设置n
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3JltNRK1RJuh4GjKpsRk_Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/VZSvZZ_0R3iulMnrA6XZXA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -378,7 +378,7 @@ struct MoveTo {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/0EiiyA-4TrSwMot2nSf_tA/zh-cn_image_0000002834387301.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ut4bzrWRRQSvF5GWhCALrw/zh-cn_image_0000002810366074.png)
  
   
 []()[]()
@@ -450,7 +450,7 @@ struct LineTo {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/9sU3ukLaQT2ryR_E3beFEA/zh-cn_image_0000002805987612.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/dP-2Y8mxRfOy0-JDIRVhGg/zh-cn_image_0000002838525973.png)
  
   
 []()[]()
@@ -551,7 +551,7 @@ struct BezierCurveTo {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/TrHU_s3fQyWJ2hMQ2toxNA/zh-cn_image_0000002834467301.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/QVWUN3jdQ5ON_XcebvYJAg/zh-cn_image_0000002810526070.png)
  
   
 []()[]()
@@ -636,7 +636,7 @@ struct QuadraticCurveTo {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/kGo5Y5N7S5abj2kwmiwdBQ/zh-cn_image_0000002806147546.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/xCQBXEG0T-ubFOI23AJOFw/zh-cn_image_0000002838486003.png)
  
   
 []()[]()
@@ -738,7 +738,7 @@ struct Arc {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/k0u6UMj4QxuE3j05iEUEJw/zh-cn_image_0000002834387303.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/fA6wt1j3SaGR1hBft_Y-Yw/zh-cn_image_0000002810366076.png)
  
   
 []()[]()
@@ -831,7 +831,7 @@ struct ArcTo {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/iswTzW8BRIWew8f10NkL5A/zh-cn_image_0000002805987614.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/wEvyrQ2yRH203FydCWuVJg/zh-cn_image_0000002838525975.png)
  
   
 []()[]()
@@ -949,7 +949,7 @@ struct CanvasExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ZdiNOyV_R_-apNfVCMb-5g/zh-cn_image_0000002834467303.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/gBdC44uwSX23Cys6NhEXrg/zh-cn_image_0000002810526072.png)
  
   
 []()[]()
@@ -959,7 +959,7 @@ rect(x: number, y: number, w: number, h: number): void
  
 创建矩形路径。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/P-x1tOpGSR-vAyoNtlSztA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/iOqDIrGFQfqnJFYQlBXSSw/note_3.0-zh-cn.png) 
  
 如需创建圆角矩形路径，请使用[roundRect](#roundrect20)方法。
   
@@ -1043,7 +1043,7 @@ struct CanvasExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ddnkechISYm_OCIkYEzASg/zh-cn_image_0000002806147548.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/yqwNaocuRu66kaxyB0a2sw/zh-cn_image_0000002838486005.png)
  
   
 []()[]()
@@ -1236,4 +1236,4 @@ struct CanvasExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/SRBG3HMQTim4b_3A3tfeow/zh-cn_image_0000002834387305.jpeg)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/0uMbgb1vTduTWL6dhuSXJA/zh-cn_image_0000002810366078.jpeg)

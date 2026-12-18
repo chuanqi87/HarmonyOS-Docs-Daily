@@ -125,7 +125,7 @@ import { nearlinkConstant } from '@kit.ConnectivityKit';
  
  | DEVICE_KARAOKE_MICROPHONE  | 0x000701  | 卡拉OK麦克风。 
  
- | DEVICE_LAPEL_MICROPHONE  | 0x000702  | 佩戴式话筒。 
+ | DEVICE_LAPEL_MICROPHONE  | 0x000702  | 领夹式话筒。 
  
  | DEVICE_WEARABLE_AUDIO  | 0x000800  | 穿戴音频设备。 
  
@@ -143,7 +143,7 @@ import { nearlinkConstant } from '@kit.ConnectivityKit';
  
  | DEVICE_SMART_CUP  | 0x000902  | 智能杯。 
  
- | DEVICE_INTELLIGENT_SHAVER  | 0x000903  | 智能剃刀。 
+ | DEVICE_INTELLIGENT_SHAVER  | 0x000903  | 智能剃须刀。 
  
  | DEVICE_HVAC  | 0x000A00  | 通用暖通空调。 
  

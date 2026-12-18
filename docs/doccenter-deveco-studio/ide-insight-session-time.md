@@ -21,12 +21,12 @@ Time模板支持的泳道包括：User Trace、ArkTS Callstack、Callstack、Ene
 - 构建应用前请参考[模块级build-profile.json5文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile)，增加strip字段并赋值为false，不移除当前模块.so文件中的符号表、调试信息。采集函数栈解析符号需要附带符号表信息，无符号表信息可能采集不到函数名称，或ArkTS Callstack泳道无法关联到Native调用栈，因此请按照下图进行配置。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/IkvWA-wgSQ2AdW18P86eKQ/zh-cn_image_0000002792863940.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/3BZcl1_7T8u0Xaf9jJQ-2w/zh-cn_image_0000002792863940.png)
  
 
 
 
-- 创建Time任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)。Time分析任务支持在录制前单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/DKroQaKbS5GoiQdSzSRhKw/zh-cn_image_0000002792863946.png)指定要录制的泳道：
+- 创建Time任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/deep-recording)。Time分析任务支持在录制前单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/YuTuSpa6SCqu-kovNpt2lA/zh-cn_image_0000002792863946.png)指定要录制的泳道：
 
 
 
@@ -51,10 +51,10 @@ Callstack基于采样模式采集数据，默认采样间隔是500微秒。耗�
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Id_EB3lATf6tzN_ss7ZRpg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/y_ZicwLEQ76d6_pfPedhnQ/note_3.0-zh-cn.png) 
 
 
-- 单击任意泳道名称后方的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/xhI3FlA0TTO9QsN4d_GF2A/zh-cn_image_0000002793023894.png)可将其置顶。
+- 单击任意泳道名称后方的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/5nQoADmnSaqtlLHX6HiYxQ/zh-cn_image_0000002793023894.png)可将其置顶。
 
 - Release版本的so库构建时，默认优化等级为-O2，编译器会对代码进行函数内联、寄存器分配、指令重排等优化，可能导致函数调用栈缺失、局部变量被优化、运行时序与源码不一致，从而造成录制数据不完整。可以在CMakeLists.txt中配置编译优化等级为-O0，采集完整的数据。
 
@@ -71,27 +71,27 @@ Callstack基于采样模式采集数据，默认采样间隔是500微秒。耗�
 - 在调用树中，“Weight”字段表示当前函数的总执行时间，“Self”字段表示函数自身的执行时间，两者之差为当前函数所调用的子函数执行时间之和，“Average Duration”字段表示函数自身的平均执行时间，“Category”字段表示函数调用类型。
 
 - 打开页面下方的Flame Chart开关，函数调用栈将以火焰图的形式展示，横轴表示函数的执行时长，纵轴表示调用栈的深度。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/WjYqZh-lRca8OnsGzSBjGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/noAnJfLHSK6QaMO2w5koAg/note_3.0-zh-cn.png) 
 
 
 - 火焰图条块支持搜索，搜索结果不匹配的条块会被置灰。
 
-- “Ctrl+鼠标滚轮”的操作，或单击该区域右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ttsK6oWaRYux_4R4dwGgDA/zh-cn_image_0000002821823843.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/WLZPmY8yRS-zjmJePeLy4g/zh-cn_image_0000002792863932.png)可放大和缩小火焰图的时间轴比例，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Q66fFxsqSUq0GHxWNQ4CLQ/zh-cn_image_0000002793023904.png)可恢复时间轴比例为初始状态。
+- “Ctrl+鼠标滚轮”的操作，或单击该区域右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/NTZWQqnYSxWsS7qPnSeTPw/zh-cn_image_0000002821823843.png)、![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/qFnBSNhXR_Se66ih5ffK4A/zh-cn_image_0000002792863932.png)可放大和缩小火焰图的时间轴比例，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mSBbKt5ZQq6a7TEwzy9hhA/zh-cn_image_0000002793023904.png)可恢复时间轴比例为初始状态。
 
 - “Shift+鼠标滚轮”的操作可左右横向调整可视区间，单独操作滚轮可上下纵向调整可视区间。
 
-- 选中节点，单击该区域右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rKHdjWNvSuaK-x3Av6a4Qw/zh-cn_image_0000002792863944.png)，点击添加面包屑。添加面包屑后，该节点成为根节点，耗时占比为100%，子节点的耗时占比相对于该节点重新计算。
+- 选中节点，单击该区域右上角的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/wgagwsLhTHyJtUM2RbxiEw/zh-cn_image_0000002792863944.png)，点击添加面包屑。添加面包屑后，该节点成为根节点，耗时占比为100%，子节点的耗时占比相对于该节点重新计算。
 
-- 在火焰图中选中任一节点，使用“Alt+鼠标左键”可将该节点左置底并将其占比放大到100%，其上从属节点按同比例放大显示。
-
- 
+- 在火焰图中选中任一节点，使用“Alt+鼠标左键”可将该节点置底并将其占比放大到100%，其上从属节点按同比例放大显示。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/9wITCQilTza3P65DA6RBDA/zh-cn_image_0000002821743839.png)
+
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/myt3XmmSTCmTwoexwZp-eQ/zh-cn_image_0000002821743839.png)
  
 
 - 在ArkTS Callstack子泳道或Callstack子泳道上点击Unfold CallStack按钮，可以在泳道图区域将函数调用栈以冰锥图的形式展示，调用栈的先后顺序与实际调用时序保持一致。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cR3yFbQtT_-1rcSeFktHjg/zh-cn_image_0000002793023896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Gu10IUIUQOmDMlagngInCw/zh-cn_image_0000002793023896.png)
  
 
  
@@ -105,13 +105,13 @@ Callstack基于采样模式采集数据，默认采样间隔是500微秒。耗�
 - Summary区域展示框选时段内，所有Native线程的CPU占用率的峰值、谷值、平均值。
 
 - Callstack区域展示框选时段内，所有Native线程的函数热点。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/C454pEUKQwONR7GZIsEUBQ/zh-cn_image_0000002821743843.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/3MYo_QecSLiKZeuT8LWuJg/zh-cn_image_0000002821743843.png)
  
 
  
 
 - 将鼠标悬浮到节点，显示以此节点为根节点，点击添加面包屑。添加面包屑后，该节点成为根节点，耗时占比为100%，子节点的耗时占比相对于该节点重新计算。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/HiWozjldR_6pBYARHOOPwQ/zh-cn_image_0000002821823851.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/VJMvYQzAQg-0WCmBhHNsiA/zh-cn_image_0000002821823851.png)
  
 
  
@@ -127,7 +127,7 @@ Callstack基于采样模式采集数据，默认采样间隔是500微秒。耗�
 - Bottom UP页签显示函数列表，展开任一函数节点可查看其调用方及每个调用方的耗时。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/b0GqhwdtRNO0tpg6PdpTwQ/zh-cn_image_0000002821823853.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/K3Uq1n_sTYWzgADhn3LVXg/zh-cn_image_0000002821823853.png)
  
 
 
@@ -135,7 +135,7 @@ Callstack基于采样模式采集数据，默认采样间隔是500微秒。耗�
 - （可选）在详情区中双击需要优化的节点（例如耗时超过预期），可快速跳转至对应工程源码，为开发者节省定位代码路径的时间。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/-f15vVizRmGmSc8UeJYGhg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/xZsEIDfTR4OjUKN742RYCA/note_3.0-zh-cn.png) 
 
 
 - Release应用暂不支持跳转到用户侧Native代码。
@@ -153,7 +153,7 @@ Callstack基于采样模式采集数据，默认采样间隔是500微秒。耗�
 []()[]()
 #### 多实例函数热点分析
 
-在应用开发过程中，可能存在一些耗时操作，则需要引入Worker线程或者TaskPool任务池来协同处理。这些线程也可能会像主线程一样存在性能问题，所以需要同时对这些子线程进行性能调优。其中，主线程以及每一个Work线程或者TaskPool工作线程，都会对应一个方舟实例，通过连接这些方舟实例，开启性能采样，从而可以获取更全面的采样信息。
+在应用开发过程中，可能存在一些耗时操作，则需要引入Worker线程或者TaskPool任务池来协同处理。这些线程也可能会像主线程一样存在性能问题，所以需要同时对这些子线程进行性能调优。其中，主线程以及每一个Worker线程或者TaskPool工作线程，都会对应一个方舟实例，通过连接这些方舟实例，开启性能采样，从而可以获取更全面的采样信息。
  
 
 - ArkTS Callstack父泳道内可以看到被选择进程的CPU使用率，框选后展示此时段内录制到的所有方舟实例的函数调用栈信息。
@@ -161,7 +161,7 @@ Callstack基于采样模式采集数据，默认采样间隔是500微秒。耗�
 - ArkTS Callstack子泳道框选后展示此时段内录制到的该方舟实例的函数调用栈信息。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/oHSZRy6qRRGrkMU1oKOqsw/zh-cn_image_0000002793023898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/psftqnXwQEKnxsa8iX3NiQ/zh-cn_image_0000002793023898.png)
  
  
 []()[]()
@@ -171,11 +171,11 @@ DevEco Profiler提供离线符号解析能力，基于携带符号表信息的so
  
 对于有so库路径和偏移地址的采样数据，如图所示，通过导入对应的携带符号表信息的so库进行解析，补充release so库中缺失的符号表信息（包括系统so库，用户自编译的so库，三方库）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/O-e0EIIHSF6lfqP28Wg8IA/zh-cn_image_0000002793023890.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/NthOh_gAQHeUbnafKf_Xnw/zh-cn_image_0000002793023890.png)
  
-您可以通过点击工具栏![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/N9PS4zHSRl-j5_BdGOxTnw/zh-cn_image_0000002821743841.png)按钮，导入包含debug信息的so库。
+您可以通过点击工具栏![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3rg47JCzSYGADoWU1-3rxg/zh-cn_image_0000002821743841.png)按钮，导入包含debug信息的so库。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/hV86HDjmTuqT_liwwLfSww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/QJRWZzjoRRWiXzSq5LTUDg/note_3.0-zh-cn.png) 
 
 
 - 离线导入携带符号表信息的so库，需要严格保证与Release版本的so库保持同一优化等级（如-O1, -O2, -O3等）。可以在CMakeLists.txt文件中查看或配置编译优化等级。
@@ -185,7 +185,7 @@ DevEco Profiler提供离线符号解析能力，基于携带符号表信息的so
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/EYfCuDKITTis0Nip3jyFmg/zh-cn_image_0000002821823847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/kv5ZUv1oRvyDl03xg8k5ZQ/zh-cn_image_0000002821823847.png)
  
  
 []()[]()
@@ -195,7 +195,7 @@ DevEco Profiler提供离线符号解析能力，基于携带符号表信息的so
  
 单击User Trace泳道的“options”下拉列表，可以设置子泳道是按照Task Name维度还是Thread ID维度显示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/2U8j-ugwSvGcG4mh5pLysw/zh-cn_image_0000002821823845.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/v7kS6rYbQCmA_70eux5ieQ/zh-cn_image_0000002821823845.png)
  
 展开User Trace泳道，在子泳道上长按鼠标左键并拖拽，框选要展示分析的时间段，获取该时间段内的用户打点信息。
 
@@ -205,8 +205,8 @@ DevEco Profiler提供离线符号解析能力，基于携带符号表信息的so
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/orbhppgkSFOXDBKIWVNrww/zh-cn_image_0000002821743847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/jEf8it-PTPSPB6ptON_yGg/zh-cn_image_0000002821743847.png)
  
 单击User Trace子泳道中的任意一个任务块，Details区域将展示该任务块的详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_EEB53jbS0mejg6jrRHpXA/zh-cn_image_0000002792863942.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/rJhbsUx8Sx6y_6CryiAhgQ/zh-cn_image_0000002792863942.png)

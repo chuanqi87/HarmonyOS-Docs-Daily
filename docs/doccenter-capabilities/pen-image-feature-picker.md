@@ -11,7 +11,7 @@
      
 在应用中拉起全局取色，效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/U9pmQ5ioREqqSFqZcMzc_Q/zh-cn_image_0000002805985884.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/igYLMXffTou8Vg-F5ANm6w/zh-cn_image_0000002838524257.png)
      
 支持获取当前屏幕上选中位置的色值和色域空间。
     

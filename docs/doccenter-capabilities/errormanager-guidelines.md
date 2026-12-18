@@ -61,6 +61,20 @@
 - 注销监听器时可以监听进程中所有线程的异常，建议在进程回收时调用off接口，否则可能造成应用崩溃。
                  
         
+          | on(type: 'unhandledRejection', observer: UnhandledRejectionObserver): void          |           
+注册被拒绝Promise监听器。注册后可以捕获到当前线程中未被捕获到的Promise rejection。
+          
+说明：从API version 12开始，支持该接口。
+                 
+        
+          | off(type: 'unhandledRejection', observer?: UnhandledRejectionObserver): void          |           
+以callback的形式解除注册监听。
+          
+说明：
+          
+- 从API version 12开始，支持该接口。
+                 
+        
           | on(type: 'loopObserver', timeout: number, observer: LoopObserver): void          |           
 注册主线程消息处理耗时监听器，当系统监测到应用主线程事件处理超时时会回调该监听。
           
@@ -145,7 +159,7 @@
      []()[]()     
 #### 开发示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/PhYaBitZS1G0lv5fFSipVw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/ttwvFn2OQ7Wzpg5iAxvxWA/caution_3.0-zh-cn.png)       
        
 建议在异常回调函数处理的最后，增加同步退出操作，以避免多次异常回调。
       
@@ -155,7 +169,7 @@
      []()[]()     
 #### [h2]单线程监听场景
      
-引入头文件。
+导入依赖模块。
      
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -207,7 +221,7 @@ Button('单线程监听场景').onClick(()=>{
      []()[]()     
 #### [h2]进程监听异常场景
      
-引入头文件。
+导入依赖模块。
      
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -253,7 +267,7 @@ Button('进程监听异常场景').onClick(()=>{
      []()[]()     
 #### [h2]进程监听promise异常场景
      
-引入头文件。
+导入依赖模块。
      
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -307,7 +321,7 @@ Button('进程监听promise异常场景').onClick(()=>{
      []()[]()     
 #### [h2]主线程监听freeze
      
-引入头文件。
+导入依赖模块。
      
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -351,7 +365,7 @@ Button('主线程监听freeze').onClick(()=>{
      []()[]()     
 #### [h2]主线程监听消息处理耗时
      
-引入头文件。
+导入依赖模块。
      
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -397,7 +411,7 @@ Button('主线程监听消息处理耗时').onClick(()=>{
      []()[]()     
 #### [h2]进程promise监听注册被拒绝
      
-引入头文件。
+导入依赖模块。
      
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -527,7 +541,7 @@ export function setSecondErrorHandler() {
 }
 ```
      
-引入头文件。
+导入依赖模块。
      
 ```TypeScript
 import { setFirstErrorHandler } from './FirstErrorHandler';
@@ -620,7 +634,7 @@ export function setSecondFreezeHandler() {
 }
 ```
      
-引入头文件。
+导入依赖模块。
      
 ```TypeScript
 import { setFirstFreezeHandler } from './FirstFreezeHandler';

@@ -15,7 +15,7 @@
 import { healthStore } from '@kit.HealthServiceKit';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/6jtb2O0QT0C7c6S6HZABTg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/84A3Mpa0Qemf9rBT8NhCzA/note_3.0-zh-cn.png) 
  
 此模块为healthStore子模块，需通过healthStore.exerciseSequenceHelper方式使用。
   
@@ -3093,7 +3093,7 @@ type DetailFields = healthFields.WalkingDetail
  
   
 []()[]()
-#### OutdoorSnowboard
+#### outdoorSnowboard
 
 户外单板滑雪数据类型常量及数据模型。
  
@@ -3189,7 +3189,7 @@ type DetailFields = healthFields.OutdoorSnowboardDetail
  
   
 []()[]()
-#### OutdoorSkiing
+#### outdoorSkiing
 
 户外双板滑雪数据类型常量及数据模型。
  
@@ -3285,7 +3285,7 @@ type DetailFields = healthFields.OutdoorSkiingDetail
  
   
 []()[]()
-#### IndoorSnowboard
+#### indoorSnowboard
 
 室内单板滑雪数据类型常量及数据模型。
  
@@ -3381,7 +3381,7 @@ type DetailFields = healthFields.IndoorSnowboardDetail
  
   
 []()[]()
-#### IndoorSkiing
+#### indoorSkiing
 
 室内双板滑雪数据类型常量及数据模型。
  
@@ -3477,7 +3477,7 @@ type DetailFields = healthFields.IndoorSkiingDetail
  
   
 []()[]()
-#### CrossCountrySkiing
+#### crossCountrySkiing
 
 越野滑雪数据类型常量及数据模型。
  
@@ -3573,7 +3573,7 @@ type DetailFields = healthFields.CrossCountrySkiingDetail
  
   
 []()[]()
-#### SkiMountaineering
+#### skiMountaineering
 
 滑雪登山数据类型常量及数据模型。
  
@@ -3669,7 +3669,7 @@ type DetailFields = healthFields.SkiMountaineeringDetail
  
   
 []()[]()
-#### Padel
+#### padel
 
 笼式网球数据类型常量及数据模型。
  
@@ -3765,7 +3765,7 @@ type DetailFields = healthFields.PadelDetail
  
   
 []()[]()
-#### Pilates
+#### pilates
 
 普拉提数据类型常量及数据模型。
  
@@ -3861,7 +3861,7 @@ type DetailFields = healthFields.PilatesDetail
  
   
 []()[]()
-#### FreeTraining
+#### freeTraining
 
 自由训练数据类型常量及数据模型。
  
@@ -3957,7 +3957,7 @@ type DetailFields = healthFields.FreeTrainingDetail
  
   
 []()[]()
-#### StrengthTraining
+#### strengthTraining
 
 力量训练数据类型常量及数据模型。
  

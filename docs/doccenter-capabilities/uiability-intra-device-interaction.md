@@ -100,7 +100,7 @@ export default class FuncAbilityA extends UIAbility {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/K7WL3hQdRdegT3TBx8cqng/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/5nUNVT_pRjalN3ZS7GsvpA/note_3.0-zh-cn.png)         
          
 在被拉起的FuncAbility中，可以通过获取传递过来的[want](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want)参数的parameters来获取拉起方[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability)的PID、Bundle Name等信息。
         
@@ -142,7 +142,7 @@ struct FuncAbilityAPage {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/_WbvhJn3TxeAJ0XCXtT_Ng/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/iDBODCdVSQmRo4BXG7bXTw/note_3.0-zh-cn.png)         
          
 调用terminateSelf()方法停止当前UIAbility实例时，默认会保留该实例的快照（Snapshot），即在最近任务列表中仍然能查看到该实例对应的任务。如不需要保留该实例的快照，可以在其对应UIAbility的[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中，将[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)的removeMissionAfterTerminate字段配置为true。
         
@@ -491,7 +491,7 @@ export default class ColdStartAbility extends UIAbility {
      
 图1 目标UIAbility热启动
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/rGJwdkKGRYCIHaIne1eTOQ/zh-cn_image_0000002806144414.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/gWt3-tHyQwuH1T0wqFzNfA/zh-cn_image_0000002810522948.png)
      
 开发步骤如下所示。
      
@@ -676,6 +676,6 @@ export struct PageOne {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/59X829voSoe0FuKJzf2zdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/_58-qCzqQ2aMSCQj7mLkSQ/note_3.0-zh-cn.png)       
        
 当被调用方[UIAbility组件启动模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-launch-type)设置为multiton启动模式时，每次启动都会创建一个新的实例，那么onNewWant()回调就不会被用到。

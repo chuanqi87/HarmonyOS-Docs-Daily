@@ -4,7 +4,7 @@
 # 星闪错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/BKgatg0rRC-wxVkI7EgPkA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/3tlWMWUSRUSR3_JEOMg79Q/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -251,7 +251,7 @@ Coordinated Devices Set Management not supported.
      
 处理步骤
      
-如需使用合作设备集合管理功能，请使用支持星闪合作设备集合管理特性的设备，例如支持星闪音频的部分手机、平板等。也可通过查询设备能力接口确认设备是否支持该特性，或请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
+如需使用合作设备集合管理功能，请使用支持星闪合作设备集合管理功能的设备，例如支持星闪音频的部分手机、平板等。也可通过查询设备能力接口确认设备是否支持该功能，或请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
     
     
      []()[]()     

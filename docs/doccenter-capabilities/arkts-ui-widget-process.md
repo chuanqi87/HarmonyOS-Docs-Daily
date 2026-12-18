@@ -8,7 +8,7 @@
     
 图1 卡片进程模型
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Wdlhc9yyTYqKZ9BEB66utQ/zh-cn_image_0000002806145550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bOIYt8AOSu6Nxr5UAdJWYQ/zh-cn_image_0000002838484021.png)
     
      
 - 卡片使用方进程：显示卡片的宿主进程，例如桌面进程。

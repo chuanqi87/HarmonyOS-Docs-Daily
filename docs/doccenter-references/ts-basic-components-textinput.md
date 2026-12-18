@@ -6,7 +6,7 @@
     
 单行文本输入框组件，用于接收用户的单行文本输入。支持多种输入类型（如文本、密码、邮箱、数字等）、自定义样式（字体、颜色、下划线、装饰线等）、输入过滤、密码输入模式、自动填充等功能，适用于登录注册、搜索、表单填写等多种场景。能够解决文本输入验证、格式化、安全输入等常见需求，简化开发流程、提升用户体验并增强数据安全性。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/sLODMgQoT0y1eUrg766RSg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/a4kJfu1KQ92vRqA8pA4gvw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -87,7 +87,7 @@ TextInput初始化参数。
      
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)，还支持以下属性：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/D8ffPQ-gR4OlrBpCD0I4Bg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/tMmyhYm1SfWmUYyG1wgcog/note_3.0-zh-cn.png)       
        
 默认情况下，通用属性[padding](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#padding)的默认值为
        
@@ -147,7 +147,7 @@ type(value: InputType)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/DMK_erecSASRvo_n3GqHIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/PNofGhmfRNuoEIyjfl3j5w/note_3.0-zh-cn.png)       
        
 密码填充服务需要密码相关的[输入框类型](#inputtype枚举说明)(如InputType.Password、InputType.NUMBER_PASSWORD、InputType.NEW_PASSWORD、InputType.USER_NAME)。如何使用密码填充服务参考[快速适配](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/passwordvault-quick-adaptation)。
        
@@ -185,7 +185,7 @@ placeholderFont(value?: Font)
      
 设置placeholder文本样式，包括字体大小、字体粗细、字体族、字体风格。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/U1C5RvnRTMK0fu9NA7Gwzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/85tbWFHjSJCcl-g-vj6ibw/note_3.0-zh-cn.png)       
        
 可以使用[loadFontSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-text#loadfontsync)注册自定义字体。
       
@@ -255,7 +255,7 @@ caretColor(value: ResourceColor)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/dN_ZgDeTTCmQgeioFO3JaQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/nE-i1pz8T6qHy9qV2Ez73Q/note_3.0-zh-cn.png)       
        
 从API version 12开始，此接口支持设置文本手柄颜色，光标和文本手柄颜色保持一致。
       
@@ -391,7 +391,7 @@ fontFamily(value: ResourceStr)
      
 设置字体列表。未通过该接口设置时，默认字体为'HarmonyOS Sans'。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/HxytyLBaT3iqAyX6FQ5H5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ei0H0C7OSV-EtYufzMNHww/note_3.0-zh-cn.png)       
        
 推荐使用[loadFontSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-text#loadfontsync)注册自定义字体。
       
@@ -557,7 +557,7 @@ Alignment.BottomStart、Alignment.Bottom、Alignment.BottomEnd：内容底部对
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/XKjqz4AtSQOTD8DVW2TnJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/jl5KaXyDSg2TZ-xYuSj3PA/note_3.0-zh-cn.png)       
        
 textAlign只能调整文本整体的布局，不影响字符的显示顺序。若需要调整字符的显示顺序，请参考[镜像状态字符对齐](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-internationalization#镜像状态字符对齐)。
       
@@ -639,7 +639,7 @@ caretStyle(value: CaretStyle)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/PcQWfjamQnqIN6rBWyPztA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/B9rGF0-ISE6IfOKpHZZy7g/note_3.0-zh-cn.png)       
        
 当同时设置caretColor属性和caretStyle属性中的color参数时，遵循后设置生效原则。
        
@@ -767,7 +767,7 @@ true表示开启，false表示不开启。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/B_9DwoHHTpq-t1IOekxdUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/xekbHZ5DRTe-Zt-qryZTMA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -939,7 +939,7 @@ customKeyboard(value: CustomBuilder | ComponentContent | undefined, options?: Ke
      
 从API version 23开始，自定义键盘可以通过[setCustomKeyboardContinueFeature](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#setcustomkeyboardcontinuefeature23)开启接续，在切换至其他自定义键盘时，会直接切换，不会触发键盘关闭和拉起动画。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/cFlct7ntQe26keeVjbutig/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/5ape7BmGTUaCc5S-1qDRTA/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1139,7 +1139,7 @@ showCounter(value: boolean, options?: InputCounterOptions)
      
 [示例5（设置计数器）](#示例5设置计数器)展示了设置showCounter的效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/bOoqNH2YSNGafn0UWWXcAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/3RTICysuSiaEOLIv6Xabqw/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1231,7 +1231,7 @@ lineHeight(value: number | string | Resource)
      
 设置值不大于0时，不限制文本行高，自适应字体大小，number类型时单位为fp。string类型支持number类型取值的字符串形式，可以附带单位，例如"10"、"10fp"。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/ESM1z9xsR2SxxEMkBlmTvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/lKPYGQRGST-p9VUXz7bS3w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1299,7 +1299,7 @@ thicknessScale: 1.0
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/JoOM6T-STmqNG8uaHZl5tQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/J6DHGcTmTS2o3qz2RtS47A/note_3.0-zh-cn.png)       
        
 当文字的下边缘轮廓与装饰线位置相交时，会触发下划线避让规则，下划线将在这些字符处避让文字。常见“gjyqp”等英文字符。
        
@@ -1379,7 +1379,7 @@ Font Feature当前支持的属性参见[fontFeature](https://developer.huawei.co
      
 更多Font Feature能力介绍可参考[font-feature-settings property](https://www.w3.org/TR/css-fonts-3/#font-feature-settings-prop)和[OpenType Features](https://sparanoid.com/lab/opentype-features/)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/g5FkPiAKTLKvPu4D3x1HLg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/PaQZ0332SOeUeNkOQV6EOw/note_3.0-zh-cn.png)       
        
 设置[密码模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-text-input#密码模式)时，不支持通过fontFeature设置文本样式。
       
@@ -1409,7 +1409,7 @@ wordBreak(value: WordBreak)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/lsa6OttLRt20iCJlTqphZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/P-tnuu1kT8-xSgqjxsM3Qw/note_3.0-zh-cn.png)       
        
 组件不支持clip属性设置，设置该属性任意枚举值对组件文本截断无影响。
       
@@ -1443,7 +1443,7 @@ textOverflow(value: TextOverflow)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ICZ0LvBLSFe_Z4fZWFiDXw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/XMB7YBKIQBCSyqGqX9IqjA/note_3.0-zh-cn.png)       
        
 TextInput组件不支持设置TextOverflow.MARQUEE模式，当设置为TextOverflow.MARQUEE模式时，[内联模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-text-input#内联模式)非编辑态下显示为TextOverflow.Ellipsis，内联模式编辑态下以及非内联模式下显示为TextOverflow.Clip。
        
@@ -1573,7 +1573,7 @@ heightAdaptivePolicy(value: TextHeightAdaptivePolicy)
      
 组件设置为非内联输入风格时，设置文本自适应高度(TextHeightAdaptivePolicy)的三种方式效果一样，即在minFontSize和maxFontSize的范围内缩小字体以显示更多文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/p7FE1JYaQpap7z9qNaT1BA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/4ccw99-ZT8alquEnWuuqvw/note_3.0-zh-cn.png)       
        
 组件设置为内联输入风格，编辑态与非编辑态存在字体大小不一致情况。
       
@@ -1719,7 +1719,7 @@ true表示开启输入预上屏，false表示不开启输入预上屏。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/upuZGaCdTJmb5g-KTS_BeA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/dsz2g2eWQ7eSEvC00718xw/note_3.0-zh-cn.png)       
        
 “预上屏”描述的是一种文字暂存状态。需要在输入法中开启预上屏功能，在输入文本过程中，未确认输入候选词时，文本框中显示标记文本。例如，通过拼音输入中文时，未确定候选词之前，在输入框中显示拼音字母，该状态称为文字预上屏。
       
@@ -2111,7 +2111,7 @@ compressLeadingPunctuation(enabled: Optional<boolean>)
      
 设置是否开启行首标点符号压缩。未通过该接口设置时，默认不开启行首标点符号压缩。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/H6oFSRIcQGqnwbpliu6Xtw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/QXK_gs6YQQ-lZGizuHzalw/note_3.0-zh-cn.png)       
        
         
 - 支持压缩的标点符号，请参考[ParagraphStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-text#paragraphstyle)的行首压缩的标点范围。
@@ -2211,7 +2211,7 @@ shaderStyle(shader: ShaderStyle | undefined)
      
 设置文本着色器效果，如线性渐变、径向渐变效果等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/4qrSWsslQyyRq7vEj1OEYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nunku3HuRkekX9QrZd4RtQ/note_3.0-zh-cn.png)       
        
 当同时设置shaderStyle和[strokeWidth](#strokewidth20)时，shaderStyle不生效。
        
@@ -2833,7 +2833,7 @@ onChange(callback: EditableTextOnChangeCallback)
      
 在本回调中，若执行了光标操作，需要开发者在预上屏场景下依据previewText参数调整光标逻辑，以适应预上屏场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ItikiCrbQwK0No3tk4TUuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/0l2w1fmgTTSKeL4nTlRRsQ/note_3.0-zh-cn.png)       
        
 onWillChange和onChange形成will/did时序模式：
        
@@ -2893,7 +2893,7 @@ onEditChanged(callback: (isEditing: boolean) => void)
      
 输入状态变化时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Z2s02V42SqCpZq-UhabgGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Ce3GpqvBQiGw-L_ZUHLzPQ/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 8开始废弃。建议使用[onEditChange](#oneditchange8)替代。
       
@@ -2967,7 +2967,7 @@ onWillCopy(callback: Callback<string, boolean>)
      
 在进行复制操作前，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/1tajyZDBSj2h9awhM52MQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/cQK2pkHyRMW05xChgAFccQ/note_3.0-zh-cn.png)       
        
 onWillCopy和onCopy形成will/did时序模式：
        
@@ -3031,7 +3031,7 @@ onWillCut(callback: Callback<string, boolean>)
      
 起始版本： 26.0.0
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/jGdLbiFuQLSujuDpJztVJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/GTkpD1KqRR6ncx5KGrVHsA/note_3.0-zh-cn.png)       
        
 onWillCut和onCut形成will/did时序模式：
        
@@ -3139,7 +3139,7 @@ onSecurityStateChange(callback: Callback<boolean>)
      
 密码显隐状态切换时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/5zAfWNenRZKsy5R-6N5UuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/R-oL7jxXTi6iSVc8Muxemg/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -3173,7 +3173,7 @@ onWillInsert(callback: Callback<InsertValue, boolean>)
      
 在将要输入时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/BA0hfKuLSBSUTPEJxs_kFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/u4UpJu0CSI-4rc--UR7Uaw/note_3.0-zh-cn.png)       
        
 onWillInsert和onDidInsert形成will/did时序模式：
        
@@ -3247,7 +3247,7 @@ onWillDelete(callback: Callback<DeleteValue, boolean>)
      
 在将要删除时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/JitKxmr5QMGpmR_9zfUkJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/nh1_XpAGS2m4k_gBlteILQ/note_3.0-zh-cn.png)       
        
         
 - 点击清除按钮不触发onWillDelete回调。
@@ -3297,7 +3297,7 @@ onDidDelete(callback: Callback<DeleteValue>)
      
 在删除完成时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/lfa6pyzbTW6A92gofTrkdw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/yqUWDdHxThWHDlpM9bOJjA/note_3.0-zh-cn.png)       
        
         
 - 点击清除按钮不触发onDidDelete回调。
@@ -3343,7 +3343,7 @@ onWillChange(callback: Callback<EditableTextChangeValue, boolean>)
      
 在文本内容将要发生变化时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/9BbnJIDBQ3SdwINmD9zMRA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/eZCYzBZUTheF7dwxSyesrw/note_3.0-zh-cn.png)       
        
         
 - onWillChange的回调时序晚于onWillInsert、onWillDelete，早于onDidInsert、onDidDelete。
@@ -3393,7 +3393,7 @@ onWillAttachIME(callback: Callback<IMEClient>)
      
 IMEClient仅在onWillAttachIME执行期间有效，不可进行异步调用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SGNn1k0GRMik5eXgGncABw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/74ZTdjl9QI-HYsxfRAjs9w/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -3503,7 +3503,7 @@ setTextSelection(selectionStart: number, selectionEnd: number, options?: Selecti
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/pH09SnlMTBehxwKvYC_Wcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/0o3IILuqQH2NwSkeosN2Cg/note_3.0-zh-cn.png)       
        
 如果selectionStart或selectionEnd被赋值为undefined时，当作0处理。
        
@@ -3782,7 +3782,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/8epCYghnQAeoIZG4vFS-8w/zh-cn_image_0000002805987412.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/o4YiIKq_Rl6FdTfXNvUtAw/zh-cn_image_0000002838525773.gif)
     
     
      []()[]()     
@@ -3886,7 +3886,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/MzQHXkjYQ0aJSwoWbA2Nlg/zh-cn_image_0000002834467099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/wYDrpvUXRmy12IZeHN3kXw/zh-cn_image_0000002810525870.png)
     
     
      []()[]()     
@@ -3959,7 +3959,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ZymAVnm1QqGU7AmIOABA9A/zh-cn_image_0000002806147346.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/B0NMVg79Soifm2EwogIc8A/zh-cn_image_0000002838485803.gif)
     
     
      []()[]()     
@@ -3997,7 +3997,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Dn_6cZg2TF2VNwO6CJZkaw/zh-cn_image_0000002834387103.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/cFrPy5r6SxGyVkuFlDmpnQ/zh-cn_image_0000002810365876.png)
     
     
      []()[]()     
@@ -4034,7 +4034,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/2nXdh_c1QyGSamHOXscwXA/zh-cn_image_0000002805987414.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/13Pamq3rQ9Cgw68jze_Ppw/zh-cn_image_0000002838525775.jpg)
     
     
      []()[]()     
@@ -4185,7 +4185,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/VGsxbkWfTN26cwSwj0dxKw/zh-cn_image_0000002834467101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Oapm4A7WSxqAzzCueQ9xYg/zh-cn_image_0000002810525872.png)
     
     
      []()[]()     
@@ -4247,7 +4247,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/9dUe-bMVT8agLmlBBQLhaQ/zh-cn_image_0000002806147348.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/khO6DD6YQ7KUMc063lC-9Q/zh-cn_image_0000002838485805.png)
     
     
      []()[]()     
@@ -4297,7 +4297,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/3ixY7r4yTburDVwC7peLeA/zh-cn_image_0000002834387105.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/UXIGaOohRz6TvuwiuAXTQQ/zh-cn_image_0000002810365878.png)
     
     
      []()[]()     
@@ -4330,7 +4330,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/bF0fSyasQYeOlnr-Ubn5WA/zh-cn_image_0000002805987416.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/uaptRaMJSt6suD-mywc5tQ/zh-cn_image_0000002838525777.png)
     
     
      []()[]()     
@@ -4403,7 +4403,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/YJtxscfFSbqi0p72fwxbFw/zh-cn_image_0000002834467103.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/JqfoQfGJRUeI5uZXE7jihg/zh-cn_image_0000002810525874.gif)
     
     
      []()[]()     
@@ -4457,7 +4457,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/w4f5Bk5_SfiYnIr-kUFMyQ/zh-cn_image_0000002806147350.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/H-QoYRYuQfWEaSfqO69GxA/zh-cn_image_0000002838485807.png)
     
     
      []()[]()     
@@ -4503,7 +4503,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/tTuhZSZXSJOwa9tmxH5SDQ/zh-cn_image_0000002834387107.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/mrig7Ul-T2uRzvJoY0wtIg/zh-cn_image_0000002810365880.gif)
     
     
      []()[]()     
@@ -4571,7 +4571,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/4sXtZJjYTEKkYMaKXtUSdg/zh-cn_image_0000002805987418.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/46B-sB29QNehwbw_PTQUSA/zh-cn_image_0000002838525779.png)
     
     
      []()[]()     
@@ -4659,7 +4659,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/wmzUCeuZToGtN6HdQYn-RQ/zh-cn_image_0000002834467105.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/XRjjF2YLSk6hfNGqdvPytA/zh-cn_image_0000002810525876.png)
     
     
      []()[]()     
@@ -4690,7 +4690,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Eegi3SxKTTiJBxlddxrcLQ/zh-cn_image_0000002806147352.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/oXJ7zdz-S0yDQRYRZPxH6A/zh-cn_image_0000002838485809.jpg)
     
     
      []()[]()     
@@ -4760,7 +4760,7 @@ struct EllipsisModeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/3LfZqjkyTJSF5fWnOvUysQ/zh-cn_image_0000002834387109.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/xcIt6uaVSbWLeNi26XEFJw/zh-cn_image_0000002810365882.gif)
     
     
      []()[]()     
@@ -4883,7 +4883,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/hrIbQTljRzGXT4ZgGBgbsw/zh-cn_image_0000002805987420.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/LLAg-eQRS4KPrAvuyzUoVQ/zh-cn_image_0000002838525781.png)
     
     
      []()[]()     
@@ -4947,7 +4947,7 @@ struct TextInputExample {
                
           | 系统字体缩放倍数为2倍          | 系统字体缩放倍数为3.2倍        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/_WZRyc4mTsqjhKkr_JcSVg/zh-cn_image_0000002834467107.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/kFiOGZzOS76zsLDMz7kCdw/zh-cn_image_0000002806147354.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Yt-WdhvoR8SS7Ef5Yycirw/zh-cn_image_0000002810525878.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/zrGgmm-lS1m3aKsPqiIvMw/zh-cn_image_0000002838485811.png)        
              
      
     
@@ -4991,7 +4991,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/QUK2hqz3QO6PMsEeX_uatQ/zh-cn_image_0000002834387111.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/5tiA3rYeTW6ngPsIy1XyGw/zh-cn_image_0000002810365884.png)
     
     
      []()[]()     
@@ -5041,7 +5041,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/SB9XHUNYQ_SXIctZ8r1tlg/zh-cn_image_0000002805987422.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/1aEmTXwAQ-65WQTq0Pluxg/zh-cn_image_0000002838525783.png)
     
     
      []()[]()     
@@ -5070,7 +5070,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/83TGwCYKTOmDTsUEoyJm8g/zh-cn_image_0000002834467109.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/80YMePuCQz6jCGZDPmAehQ/zh-cn_image_0000002810525880.png)
     
     
      []()[]()     
@@ -5109,7 +5109,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/dYzh3g24S6yqBpx87WyYnA/zh-cn_image_0000002806147356.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/P0TCiPAeQROY2uxSU4P5lg/zh-cn_image_0000002838485813.gif)
     
     
      []()[]()     
@@ -5178,7 +5178,7 @@ struct TextInputExample  {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/fjlbGvcOSTqJCMB6guL7eQ/zh-cn_image_0000002834387113.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/1-ZrujQgQeCVxUu3GG2Kww/zh-cn_image_0000002810365886.jpg)
     
     
      []()[]()     
@@ -5238,7 +5238,7 @@ struct TextInputBarStateDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MGPfWTzZSriKb3WZqdXZIQ/zh-cn_image_0000002805987424.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/PawULTB_RZ2T88gwnIhqmQ/zh-cn_image_0000002838525785.gif)
     
     
      []()[]()     
@@ -5291,7 +5291,7 @@ struct PunctuationDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/z58ZhyG1TXqQs_2_8gJoqw/zh-cn_image_0000002834467113.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/-VfJVk8DR9eFmVwKlCPTcw/zh-cn_image_0000002810525882.gif)
     
     
      []()[]()     
@@ -5360,7 +5360,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/hktcgfgfSPu2HNVc6caCsQ/zh-cn_image_0000002806147358.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/m3GUdvqcTe-eCYg5brk4jg/zh-cn_image_0000002838485815.gif)
     
     
      []()[]()     
@@ -5389,7 +5389,7 @@ struct TextInputTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/pY-sjC4tRnidL-T8tcCMiA/zh-cn_image_0000002834387115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ZA6-umSNQ7KZMGlgNoBpAA/zh-cn_image_0000002810365888.png)
     
     
      []()[]()     
@@ -5418,7 +5418,7 @@ struct Page {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/SeWwcPufQ4SUMyN_VZZb8g/zh-cn_image_0000002805987426.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/8koR802NTa6hUxP-rRgvmw/zh-cn_image_0000002838525787.gif)
     
     
      []()[]()     
@@ -5468,7 +5468,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/jly7zC2wQoOVG6P5Bjv4ZA/zh-cn_image_0000002834467115.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/HE4dwz65T-SV1uP1ftPXlg/zh-cn_image_0000002810525884.png)
     
     
      []()[]()     
@@ -5500,7 +5500,7 @@ struct TextInputExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/bEY3chwBQo-SKtMTB-5kAQ/zh-cn_image_0000002806147360.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/RiYsg_4GSYW-2Byx8Xel8A/zh-cn_image_0000002838485817.gif)
     
     
      []()[]()     
@@ -5545,11 +5545,11 @@ struct TextExample {
      
 不开启孤字优化：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/gcIrlGCCRfy2eELD6BLfzA/zh-cn_image_0000002834387117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/2CYKSJXJSxyMQMT7nD2Yeg/zh-cn_image_0000002810365890.png)
      
 开启孤字优化：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/mYTzOtOrSaWM6FlZStEy8A/zh-cn_image_0000002805987428.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/MEq0_cccQJCjwTDFFySO4A/zh-cn_image_0000002838525789.png)
     
     
      []()[]()     
@@ -5621,7 +5621,7 @@ struct ShaderColorStyle {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/sGb2cztlT5OqCutudTic6w/zh-cn_image_0000002834467117.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/XawFYIv4SMKqheQybWARIQ/zh-cn_image_0000002810525886.png)
     
     
      []()[]()     
@@ -5652,4 +5652,4 @@ struct Demo34 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/txOM0oNtR9GostFD2N0jzA/zh-cn_image_0000002806147362.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/_MNjELu1TvusEXAKnqtG0w/zh-cn_image_0000002838485819.gif)

@@ -23,7 +23,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/oI-oLB-BRMuVsxjcp7GviQ/zh-cn_image_0000002805985762.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hHfqhXzsSAKPlesOdTx_tg/zh-cn_image_0000002838524135.jpg)
      
 数字盾开通时，需由应用服务器、应用客户端、Universal Keystore Kit和Device Security Kit共同协作完成。流程如下：
      
@@ -69,7 +69,7 @@
      
 下图为开通数字盾服务时对应的TUI（Trusted User Interface）界面示例，其中密码长度、对应TUI应用图标以及当前应用场景说明均由开发者调用接口时传入，当设置盾密码长度不符合要求、密码强度低、两次密码设置不一致时，均会有对应失败报错提醒。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/BEzTIJgjTUKexw1knp14Vw/zh-cn_image_0000002834465445.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/seGwtYj7QAewEahw_uzjRg/zh-cn_image_0000002810524234.png)
     
     
      []()[]()     
@@ -133,7 +133,7 @@ async getSystemSecurityLevel(): Promise<trustedAuthentication.SecurityLevel> {
 -        
 使用指定的会话密钥别名及指定密钥属性集合完成密钥生成，详细使用指导可参考密钥管理服务提供的[密钥生成开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-key-generation-arkts)。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/IGrGOjXRQFqQmX8IQhYqdA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/cHbzEf7rTHGzZg50Z4VABw/note_3.0-zh-cn.png)         
          
 1、创建密钥时指定密钥属性集合中身份认证类型tag: huks.HuksTag.HUKS_TAG_USER_AUTH_TYPE时，必须要包括huks.HuksUserAuthType.HUKS_USER_AUTH_TYPE_TUI_PIN认证方式，其余认证类型（如人脸或指纹）可以根据业务需要进行定制配置。
          
@@ -198,7 +198,7 @@ async getSystemSecurityLevel(): Promise<trustedAuthentication.SecurityLevel> {
 -        
 调用设置密码接口，发起数字盾密码创建申请。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/JfngE3vtTOyLlPflaYwYHg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/y3_oQHbvTPmOAKQc7NGLbw/note_3.0-zh-cn.png)         
          
 开通数字盾的安全等级需与第4步生成密钥的安全等级保持一致，依据第3步获取的最高安全等级进行选择。
          
@@ -246,7 +246,7 @@ async SetPwd(challenge: Uint8Array, assetName: string): Promise<trustedAuthentic
 -        
 参考密钥管理服务提供的[签名/验签指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-signing-signature-verification-arkts)，使用第6步获取的authToken完成认证签名操作（initSession已在第5步完成），并结束会话。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/VRuBrZfAREee_SIQsspIeg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/n4xS36_HQXypPcPYrboH2w/note_3.0-zh-cn.png)         
          
           
 - 数字盾签名场景为保障端到端安全性，应用服务器需在验签时感知authToken解析出的认证信息，因此签名时必须选择携带认证信息的签名类型（HUKS_KEY_PURPOSE_SIGN且HUKS_TAG_KEY_SECURE_SIGN_TYPE为HUKS_SECURE_SIGN_WITH_AUTHINFO）。该类型签名会在原始待签名数据之前自动附加41字节的认证信息后，再进行签名操作。
@@ -312,7 +312,7 @@ async SetPwd(challenge: Uint8Array, assetName: string): Promise<trustedAuthentic
      
 SE安全级别密钥支持以下HUKS接口：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/1cYWIvPATrurV7zrOaLqrw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/71FXe3IUTwynecmkCj7oyA/note_3.0-zh-cn.png)       
        
 只有生成密钥、安全导入密钥、加密导入密钥时需要指定SE安全级别，其他使用密钥接口无需指定。
       
@@ -370,7 +370,7 @@ SM4算法规格
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_p81tnFiSniq-3h022SZ8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/4WcmLqjXRl-rnQzwnz9XgQ/note_3.0-zh-cn.png)       
        
 SE安全级别密钥不支持AES、RSA、ECC算法。不支持SM4的CFB和OFB模式。
       

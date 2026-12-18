@@ -10,7 +10,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
  
 系统入口、意图框架、鸿蒙生态的关系如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Quy14Ik6SLaGFDAqTsAoNQ/zh-cn_image_0000002834466521.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/wq1ginFcQAGLBlllW6MDZg/zh-cn_image_0000002810525302.png)
   
 []()[]()
 #### Intents Kit优势
@@ -39,7 +39,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
   
  
  
-为了满足更细粒度的分发诉求，每类特性类别下提供多个具体特性，具体特性的分发系统入口、开发依赖见[各垂域的智慧分发特性列表](https://developer.huawei.com/consumer/cn/doc/service/intents-ai-distribution-characteristic-0000001901922213#section2656133582215)。具体特性开发依赖的意图相关字段见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)。
+为了满足更细粒度的分发诉求，每类特性类别下提供多个具体特性，具体特性的分发系统入口、开发依赖见[各垂域的智慧分发特性列表](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-ai-distribution-characteristic-0000002733287140#section2656133582215)。具体特性开发依赖的意图相关字段见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)。
  
   
 []()[]()
@@ -47,7 +47,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
 
 HarmonyOS、应用/元服务的交互中，意图运行方式分为意图调用和意图共享：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/1LqJSyYsSQSQkgVP6IkbXA/zh-cn_image_0000002806146770.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/JhvkX8djQm-qlwD182xalw/zh-cn_image_0000002838485235.png)
   
 
 
@@ -85,9 +85,9 @@ HarmonyOS、应用/元服务的交互中，意图运行方式分为意图调用�
 
  | 特性  | 支持的设备 
   
- | 意图共享、意图调用  | Phone、Tablet、PC/2in1 
+ | 意图共享、意图调用  | Phone、PC/2in1、Tablet 
  
- | 可视可说  | Phone、Tablet、PC/2in1、TV、Wearable 
+ | 可视可说  | Phone、PC/2in1、Tablet、TV、Wearable、Car 
   
  
  
@@ -95,7 +95,7 @@ HarmonyOS、应用/元服务的交互中，意图运行方式分为意图调用�
 []()[]()
 #### [h2]支持的国家/地区
 
-仅适用于中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+Intents Kit仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
  
   
 []()[]()

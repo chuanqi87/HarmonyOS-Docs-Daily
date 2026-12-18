@@ -4,7 +4,7 @@
 # 使用ImagePacker完成多图对象编码
    
     
-图片编码指将[Picture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-picture)对象编码成不同格式的图片文件（当前仅支持编码为JPEG 和 HEIF 格式），用于后续处理，如保存、传输等。
+图片编码指将[Picture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-picture)对象编码成不同格式的图片文件（当前仅支持编码为JPEG和HEIF格式），用于后续处理，如保存、传输等。
     
      []()[]()     
 #### 开发步骤
@@ -28,7 +28,7 @@ import { resourceManager } from '@kit.LocalizationKit';
 -        
 设置编码选项[PackingOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-i#packingoption)。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/o93DDX9ORRqY3E73qFi7-Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/ZQcXgr6UQxuzLHVgMujGbw/note_3.0-zh-cn.png)         
          
 这里以编码成jpeg图片为例。编码的目标格式format遵循MIME标准定义，因此PackingOption.format应设置为image/jpeg，编码后的文件扩展名可设为.jpg或.jpeg。
         
@@ -47,7 +47,7 @@ let packOpts: image.PackingOption = {
 -        
 封装函数，传入picture，使用[packing](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagepacker#packing13)接口编码到ArrayBuffer，或使用[packToFile](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagepacker#packtofile11-2)接口编码到文件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/JXdkrW3HQsuB_W__Tpz-kQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/1k858m3RQEefJI3kKgR6Hw/note_3.0-zh-cn.png)         
          
 在进行编码前，需要先通过解码获取picture，可参考[使用ImageSource完成多图对象解码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-picture-decoding)。
         

@@ -8,7 +8,7 @@
     
 密钥导入的方式包含明文导入和安全导入两种方式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/7f1KFO5rSySgfLiwnzZgdw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/8ohwWYU0QTWUQX3oJCN-EA/note_3.0-zh-cn.png)      
       
 使用现有密钥别名作为导入的密钥别名会把现有密钥覆盖。
      
@@ -29,7 +29,7 @@
 -        
 不推荐使用该方式导入的密钥类型：对称密钥、非对称密钥对。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/SrSDBTeHQvm_M9fHqv2lzw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Elufw-NZQCeGGPBSMerYfw/note_3.0-zh-cn.png)         
          
 轻量级智能穿戴只支持明文导入，不支持安全导入。
         
@@ -49,7 +49,7 @@
      
 下图为安全导入密钥开发时序图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7CCZSktXQLGuJ4_CUup4WA/zh-cn_image_0000002834385479.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/NonTDKBgRVG8T4QAjvl9Pg/zh-cn_image_0000002810364266.png)
      
 根据开发流程，在安全导入密钥过程中，需要依次调用HUKS的能力包括：
      
@@ -67,7 +67,7 @@
      
 导出密钥接口返回的[公钥明文材料是按照X.509格式封装](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-concepts#公钥材料格式)，导入加密密钥接口中的密钥材料需满足LengthData-Data的格式封装，形如：[(Lengthpart1Datapart1)……(LengthpartnDatapartn)]。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/mCnClfUQR1akY3M8OnPfqw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/zPVdIfk7RvqgpItdMsD2Kw/note_3.0-zh-cn.png)       
        
         
 - 安全导入密钥时，协商算法支持ECDH和X25519，协商后的Shared_Key使用AES-GCM算法加密Caller_Kek。对应算法套件定义见[HuksUnwrapSuite](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-huks#huksunwrapsuite9)。
@@ -141,7 +141,7 @@
      
 下图为数字信封导入密钥开发时序图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/zcWTqZAtS6eWjDa1n23VFQ/zh-cn_image_0000002805985790.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/IUu6mUSfS_y99fqLeVN6mw/zh-cn_image_0000002838524163.png)
      
 根据业务流程，导入数字信封时需要调用HUKS的能力。
      
@@ -159,7 +159,7 @@
      
 导出密钥接口返回的[公钥材料格式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/huks-concepts#公钥材料格式)按照X.509格式封装，导入加密密钥接口返回的密钥材料按照LengthData-Data的格式封装，分别是[(LengthEncSm4DataEncSm4)(LengthEncImpKeyDataEncImpKey)]。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/tSxLfCUwQOqNxijr8xvHNw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/b9exGAbkTI2VqCDjcofLKA/note_3.0-zh-cn.png)       
        
 仅手机、平板、PC/2in1设备、TV、智能穿戴支持数字信封导入。
       
@@ -171,7 +171,7 @@
      
 以下为密钥导入支持的规格说明。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/2-TuQfh-RZuYYhAh8CRABQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/7kj-2TKcTf-RAc3qRyOGzQ/note_3.0-zh-cn.png)       
        
 导入RSA密钥时，公钥必须大于或者等于65537。
        

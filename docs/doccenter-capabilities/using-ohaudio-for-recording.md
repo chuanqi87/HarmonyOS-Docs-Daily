@@ -10,7 +10,7 @@ OHAudio是系统在API version 10中引入的一套C API，此API在设计上实
     
 OHAudio音频录制状态变化示意图：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/pG9GL2yGQ3i9X9S1ramd6w/zh-cn_image_0000002805985950.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/EF2tZXHzTK2O3_INFCL95A/zh-cn_image_0000002838524323.png)
     
      []()[]()     
 #### 使用入门
@@ -186,7 +186,7 @@ OH_AudioStreamBuilder_GenerateCapturer(builder, &audioCapturer);
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/3Vdego8eTjeHR1z0nG-C2Q/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/BDh6eki8SnGJb4g0ufSZIA/caution_3.0-zh-cn.png)         
          
 音频流控制接口执行会有耗时（例如OH_AudioCapturer_Stop接口单次执行普遍超过50ms），应避免在主线程中直接调用，以免造成界面显示卡顿。
         
@@ -212,7 +212,7 @@ OH_AudioStreamBuilder_Destroy(builder);
      
 开发流程与普通录制（[实现音频录制](#实现音频录制)）场景一致，仅需要在步骤1创建音频录制构造器时，调用[OH_AudioStreamBuilder_SetLatencyMode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setlatencymode)设置低时延模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/4FFUHXqkSNK-xKlISTJRpQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ieK84sdkR-K0VT3aByZQbw/caution_3.0-zh-cn.png)       
        
         
 - 当音频录制场景[OH_AudioStream_SourceType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostream-base-h#oh_audiostream_sourcetype)为AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION时，不支持主动设置低时延模式，系统会根据设备的能力，决策输入的音频通路。
@@ -280,7 +280,7 @@ OH_AudioStream_Result unsetResult = OH_AudioCapturer_SetMuteHint(audioCapturer, 
      
 从API version 12开始不再推荐使用[OH_AudioCapturer_Callbacks](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiocapturer-callbacks-struct)的方式设置音频回调函数。若必须使用，请通过下面任意一种方式完成初始化，再配置回调函数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/FKuVbrX8TNGYL_Udigq2Yw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/JWKB6SgAQyq1nC2fMfSXGA/caution_3.0-zh-cn.png)       
        
 必须完成OH_AudioCapturer_Callbacks结构体的初始化。未初始化的回调字段可能包含随机地址，系统触发回调时可能将其误当作回调函数执行，产生野指针并导致进程崩溃。
       

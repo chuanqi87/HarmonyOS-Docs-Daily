@@ -9,7 +9,7 @@
      []()[]()     
 #### 接口说明
      
-具体参数、返回值、错误码等描述，请参考对应的[userAuth.getAuthLockState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetauthlockstate22)。
+具体参数、返回值、错误码等描述，请参考对应的[userAuth.getAuthLockState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetauthlockstate22)。
      
       
                
@@ -29,7 +29,7 @@
       
       
 -        
-指定认证类型（[UserAuthType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthtype8)），并调用[getAuthLockState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetauthlockstate22)接口查询指定认证类型的认证冻结状态。
+指定认证类型（[UserAuthType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthtype8)），并调用[getAuthLockState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetauthlockstate22)接口查询指定认证类型的认证冻结状态。
       
      
      

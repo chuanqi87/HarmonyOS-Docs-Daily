@@ -13,7 +13,7 @@
 
 在获取到相机支持的输出流能力后，开始创建录像流，开发流程如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/rK0asspPSaiOC64GY0F66A/zh-cn_image_0000002806145968.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/pz4IycDpQN2aK8cdnnqnKw/zh-cn_image_0000002838484439.png)
  
   
 []()[]()
@@ -343,7 +343,7 @@ NDKCamera::NDKCamera(char* previewId, char* videoId)
     if (ret == CAMERA_OK) {
         OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Stop success ");
     } else {
-        OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %d ", ret);
+        OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %{public}d.", ret);
     }
 
     // 释放相机输入流。
@@ -351,7 +351,7 @@ NDKCamera::NDKCamera(char* previewId, char* videoId)
     if (ret == CAMERA_OK) {
         OH_LOG_INFO(LOG_APP, "OH_CameraInput_Close success ");
     } else {
-        OH_LOG_ERROR(LOG_APP, "OH_CameraInput_Close failed. %d ", ret);
+        OH_LOG_ERROR(LOG_APP, "OH_CameraInput_Close failed. %{public}d.", ret);
     }
 
     // 释放预览输出流。
@@ -359,7 +359,7 @@ NDKCamera::NDKCamera(char* previewId, char* videoId)
     if (ret == CAMERA_OK) {
         OH_LOG_INFO(LOG_APP, "OH_PreviewOutput_Release success ");
     } else {
-        OH_LOG_ERROR(LOG_APP, "OH_PreviewOutput_Release failed. %d ", ret);
+        OH_LOG_ERROR(LOG_APP, "OH_PreviewOutput_Release failed. %{public}d.", ret);
     }
 
     // 释放录像输出流。
@@ -367,7 +367,7 @@ NDKCamera::NDKCamera(char* previewId, char* videoId)
     if (ret == CAMERA_OK) {
         OH_LOG_INFO(LOG_APP, "OH_VideoOutput_Release success ");
     } else {
-        OH_LOG_ERROR(LOG_APP, "OH_VideoOutput_Release failed. %d ", ret);
+        OH_LOG_ERROR(LOG_APP, "OH_VideoOutput_Release failed. %{public}d.", ret);
     }
 
     // 释放会话。
@@ -375,7 +375,7 @@ NDKCamera::NDKCamera(char* previewId, char* videoId)
     if (ret == CAMERA_OK) {
         OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Release success ");
     } else {
-        OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Release failed. %d ", ret);
+        OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Release failed. %{public}d.", ret);
     }
 
     // 资源释放。
@@ -407,4 +407,4 @@ NDKCamera::NDKCamera(char* previewId, char* videoId)
 #### 示例代码
 
 
-- 录像示例代码请参考[NDKPhotoVideoSample(C/C++)](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/CameraKit/NDKPhotoVideoSample)。
+- 录像示例代码请参考[NDKPhotoVideoSample(C/C++)](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/Media/Camera/NDKPhotoVideoSample)。

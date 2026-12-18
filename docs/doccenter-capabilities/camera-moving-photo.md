@@ -23,7 +23,7 @@
      
 详细的API说明请参考[@ohos.multimedia.camera (相机管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/lu13pV12QvKcE1HuSJ7oTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/LXenBPImR3m4fWCskDwUaw/note_3.0-zh-cn.png)       
        
         
 - 拍摄动态照片需要麦克风权限ohos.permission.MICROPHONE，权限申请和校验的方式请参考[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-preparation)。否则拍摄的照片没有声音。
@@ -39,6 +39,7 @@
 import { camera } from '@kit.CameraKit';
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
 import { BusinessError } from '@kit.BasicServicesKit';
+import { image } from '@kit.ImageKit';
 ```
       
       
@@ -70,7 +71,7 @@ getPhotoOutput(cameraManager: camera.CameraManager,
 -        
 查询当前设备当前模式是否支持动态照片能力。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-k9IBO6ORLmBC-dK7YQIdA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/icuAwAR8QY-1dNTFaoRe-A/note_3.0-zh-cn.png)         
          
 查询是否支持动态照片前需要先完成相机会话配置、提交和启动会话，详细开发步骤请参考[会话管理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-session-management)。
         
@@ -98,7 +99,7 @@ isMovingPhotoSupported(): boolean {
 -        
 使能动态照片拍照能力。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ZBcZz8zBQoS8H6xZFNkNRg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/OV7TVutFTFSAh0ACj2fPJQ/note_3.0-zh-cn.png)         
          
 使能动态照片前需要使能[分段式拍照](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-deferred-capture)能力。
         

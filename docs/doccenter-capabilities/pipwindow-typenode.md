@@ -4,7 +4,7 @@
 # 使用typeNode实现画中画功能开发 (ArkTS)
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/WBJqTb3dQjSuUyIqHGF8Rw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/7wohlPVdRhOHIjCeAKtP7Q/note_3.0-zh-cn.png) 
  
 
 - 从API version 12开始，支持使用typeNode实现画中画功能开发。
@@ -759,8 +759,8 @@ stopPip(): void {
  
 应用使用typeNode自由节点（不添加到布局）实现画中画功能示例代码对应的示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/a3uNTSjWS0q3zz956nPXcg/zh-cn_image_0000002805985480.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/uZ1u-Hz-S-CKnLt4GM5eaw/zh-cn_image_0000002838523855.gif)
  
 应用将typeNode 添加到布局中（使用Router导航、Navigation导航、单界面Ability）实现画中画功能示例代码对应的示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/m9YQJRSNRRChIlgmkw-Gdw/zh-cn_image_0000002806145414.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/eHWSfNvQQ7eZ_MGfoE8DAQ/zh-cn_image_0000002838483885.gif)

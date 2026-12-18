@@ -4,7 +4,7 @@
 # Interfaces (其他)
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/sws3vhsbRjujebeZlntVtg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Vv2Z4No3SNWtR0fFHSbGhQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -236,7 +236,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
                  
         
           | url          | string          | 否          | 否          |           
-录制输出URL：fd://xx (fd number) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/JjuQJZUkRxiWHgTBJFcTSA/zh-cn_image_0000002834388237.png)，必要参数。
+录制输出URL：fd://xx (fd number) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/2HXBSbMHTZO099wRnTN8Qw/zh-cn_image_0000002810367000.png)，必要参数。
           
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
                  
@@ -552,13 +552,25 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
                  
         
           | videoFrameWidth          | number          | 否          | 是          |           
-输出视频帧的宽，单位为像素（px），支持范围[240, 3840]。默认设置为源视频帧的宽。
+输出视频帧的宽，单位为像素（px）。
+          
+在API版本26.0.1之前，取值范围为[240, 3840]。
+          
+在API版本26.0.1及之后，取值范围为[240, 设备最大编码宽度]。
+          
+默认设置为源视频帧的宽。
           
 元服务API： 从API version 22开始，该接口支持在元服务中使用。
                  
         
           | videoFrameHeight          | number          | 否          | 是          |           
-输出视频帧的高，单位为像素（px），支持范围[240, 2160]。默认设置为源视频帧的高。
+输出视频帧的高，单位为像素（px）。
+          
+在API版本26.0.1之前，取值范围为[240, 2160]。
+          
+在API版本26.0.1及之后，取值范围为[240, 设备最大编码高度]。
+          
+默认设置为源视频帧的高。
           
 元服务API： 从API version 22开始，该接口支持在元服务中使用。
                  
@@ -1223,7 +1235,7 @@ true表示允许，false表示不允许。默认是false。
      []()[]()     
 #### AudioRecorderConfig(deprecated)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/2ZExYS4rQuqzT8ryDw7A0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/pmu67YmwSMy5eMiaEAgQIw/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 9开始废弃，建议使用[AVRecorderConfig](#avrecorderconfig9)替代。
       
@@ -1278,7 +1290,7 @@ true表示允许，false表示不允许。默认是false。
           | uri          | string          | 否          | 否          |           
 音频输出URI：fd://xx (fd number)
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-bf0kY6WQuGPaMuGgAhqgw/zh-cn_image_0000002834388237.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Wes5Sgs3RpeOo3rusYHVRQ/zh-cn_image_0000002810367000.png)
           
 文件需要由调用者创建，并赋予适当的权限。
           

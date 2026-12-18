@@ -19,7 +19,7 @@
      
 领券场景展示效果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Q0UrMODBTYGCpUq10nPCKA/zh-cn_image_0000002834386311.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/FGrelYK1QZC5cISoNOkHmg/zh-cn_image_0000002810365090.png)
     
     
      []()[]()     
@@ -41,7 +41,7 @@
      
 关于领券场景的业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Twm_SNAVSJ6fbTBcJiAfVQ/zh-cn_image_0000002805986622.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/EvgwXu63Ra2D7C70eDWCGQ/zh-cn_image_0000002838524989.png)
      
       
 -        

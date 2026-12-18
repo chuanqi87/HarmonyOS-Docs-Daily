@@ -6,7 +6,7 @@
 
 设置组件的浮层，可用于在当前组件上叠加遮罩文本、自定义组件或ComponentContent，并支持基于当前组件进行定位，适用于提示信息展示、水印等需要在组件上方叠加内容的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/PFisegm-SRapLeLQF2YR5g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9HrXcaQKQp-gfqhY75o8Vw/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -19,7 +19,7 @@ overlay(value: string | CustomBuilder | ComponentContent, options?: OverlayOptio
  
 在当前组件上，增加遮罩文本、叠加自定义组件或将[ComponentContent](#componentcontent12)作为该组件的浮层。浮层的定位同样基于当前组件进行计算。浮层不通过组件树进行渲染，[getRectangleById](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-componentutils#getrectanglebyid)等获取组件信息的接口不支持获取浮层中的组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/UXRqgV7KTfqPGsAAkpCrXw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/rQsBHHc0TbKr1b1-8ldiEg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -81,7 +81,7 @@ offset?: {x?: number, y?: number}
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/vRm0VXDQQL-80cOd7ZNZGg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/xCmO_dniQ1K7UkMbgb07Hg/note_3.0-zh-cn.png) 
  
  overlay节点不支持[onAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide#onappear)和[onDisAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide#ondisappear)等和节点挂载/卸载相关的事件。
   
@@ -91,7 +91,7 @@ offset?: {x?: number, y?: number}
 []()[]()
 #### OverlayOptions12+
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ovpsle-qTxSegAmMnokrBw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/5-NGBSDzQ3KWHQkqgRp_jw/note_3.0-zh-cn.png) 
  
  为规范匿名对象的定义，API version 12修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -129,7 +129,7 @@ offset?: {x?: number, y?: number}
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/qSMbYq46TSmRkulBxoQq3Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/jttq-uwTQxSDwZ4YNfOjgA/note_3.0-zh-cn.png) 
  
 align和offset都设置时，定位效果叠加：浮层相对于组件方位定位后，再基于当前位置的左上角进行偏移。
   
@@ -139,7 +139,7 @@ align和offset都设置时，定位效果叠加：浮层相对于组件方位定
 []()[]()
 #### OverlayOffset12+
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/RIt3n77HQyuvSG72mkFc_g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/e2iVo5PPTgywyBkLuvZf8w/note_3.0-zh-cn.png) 
  
  为规范匿名对象的定义，API version 12修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -240,7 +240,7 @@ struct OverlayExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/J3xZ3Ib6TUG1WSeaQJDgig/zh-cn_image_0000002834386783.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ZQtdJgp4R-K31Lykl7Kf1g/zh-cn_image_0000002810365556.png)
  
   
 []()[]()
@@ -278,7 +278,7 @@ struct OverlayExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/lLFRo5tsTj-QLTDh1vTC_Q/zh-cn_image_0000002805987092.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/DN16nQv2QauwiH7ca_t5xQ/zh-cn_image_0000002838525455.png)
  
   
 []()[]()
@@ -339,4 +339,4 @@ struct OverlayContentPage {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/KyEO4cAnR22BXsJIbL2Nmw/zh-cn_image_0000002834466777.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/BNGIRgiKSzKvcp6md1a4hw/zh-cn_image_0000002810525552.gif)

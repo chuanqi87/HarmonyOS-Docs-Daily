@@ -21,7 +21,7 @@ Web组件提供了两种可配置的渲染模式，能够根据不同的容器�
      
 图一 异步渲染模式场景
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/pLgxWGgUQWygcvArb6ebpg/zh-cn_image_0000002834385207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/yLA-fLTfQYWgL2EOaTgoEg/zh-cn_image_0000002810363994.png)
     
     
      []()[]()     
@@ -41,7 +41,7 @@ Web组件提供了两种可配置的渲染模式，能够根据不同的容器�
      
 图二 同步渲染模式场景
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Bb4txfuEToiYHrqYcmRRaQ/zh-cn_image_0000002805985516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/9gEEjOBqSSWHiHr2o1P-cQ/zh-cn_image_0000002838523891.png)
     
     
      []()[]()     

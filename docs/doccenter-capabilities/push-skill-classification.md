@@ -67,4 +67,4 @@
 - 
 准备材料并申请通知消息自分类权益：根据推荐结果准备相应材料，在[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站提交申请，详情见[申请步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-apply-right#申请步骤)。下图为金融应用的示例，描述场景然后通过Skill名称触发调用，AI返回相应推荐结果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/bs0sqZN2Ri2V3mOp73phXg/zh-cn_image_0000002834466351.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/TlrFB3RiRR-AzgNDMOl83g/zh-cn_image_0000002810525132.png)

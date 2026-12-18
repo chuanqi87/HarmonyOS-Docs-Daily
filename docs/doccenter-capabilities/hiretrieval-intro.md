@@ -13,7 +13,7 @@
  
 当被圈选的设备发生对应故障后，系统可以精准采集故障日志并上报到云端平台，供开发者查阅，方便开发者解决问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/UWCv_HKXSzabce6hs0TfBg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/jzGlhz3FTG-oPDFdobiX6g/note_3.0-zh-cn.png) 
  
 此功能会在采集故障日志时降低性能表现并增加功耗。
   
@@ -37,7 +37,7 @@
 []()[]()
 #### [h2]整体架构
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5--9fMGoQFC7a6hsmfpHyQ/zh-cn_image_0000002834385611.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/IxyrNmOgR5qZ3U6P7nPJRw/zh-cn_image_0000002810364396.png)
  
   
 []()[]()

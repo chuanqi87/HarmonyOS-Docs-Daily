@@ -32,14 +32,14 @@ Toggle({ type: ToggleType.Checkbox, isOn: false }).id('toggle1') // 请开发者
 Toggle({ type: ToggleType.Checkbox, isOn: true }).id('toggle2') // 请开发者替换为实际的id
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/OATfRm3tSlC6q_dRMTkHXg/zh-cn_image_0000002834384819.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/8DvIINg_R1C3o3zlXs4UCA/zh-cn_image_0000002838483529.png)
        
 ```TypeScript
 Toggle({ type: ToggleType.Switch, isOn: false }).id('toggle3') // 请开发者替换为实际的id
 Toggle({ type: ToggleType.Switch, isOn: true }).id('toggle4') // 请开发者替换为实际的id
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TzddSovxSAeC69_pqa5BnA/zh-cn_image_0000002805985126.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/xBC5YF2KS76IBiwY4ww1Rw/zh-cn_image_0000002810363602.png)
       
       
 -        
@@ -61,7 +61,7 @@ Toggle({ type: ToggleType.Button, isOn: true }) {
 }.width(100).id('toggle6') // 请开发者替换为实际的id
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/CU3wYLNgQ2G4Y2_flpkK6Q/zh-cn_image_0000002834464813.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Ig0yrYOmQFiMwEHDNUAToQ/zh-cn_image_0000002838523501.png)
       
      
     
@@ -90,7 +90,7 @@ Toggle({ type: ToggleType.Button, isOn: true }) {
     // ···
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/x6Sw3lIJRF6wPFImkV4zYg/zh-cn_image_0000002806145064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/yIxSGPTDTBaTmyi4VknjPg/zh-cn_image_0000002810523598.png)
       
       
 -        
@@ -105,7 +105,7 @@ Toggle({ type: ToggleType.Switch, isOn: true })
   // ···
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/BSJtPZUDQ6eSOQ9XDlxVWQ/zh-cn_image_0000002834384821.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/9hDpC8AUS_OsttFzPZS7eQ/zh-cn_image_0000002838483531.png)
       
      
     
@@ -180,4 +180,4 @@ export struct ToggleSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/eMQv7D0kT5qUcsGQIMstIA/zh-cn_image_0000002805985128.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/dDaqy7OUQji3giMb3-MPNw/zh-cn_image_0000002810363604.gif)

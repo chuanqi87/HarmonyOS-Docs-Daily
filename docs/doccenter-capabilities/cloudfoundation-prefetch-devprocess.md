@@ -6,7 +6,7 @@
 
 开发预加载，总体流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/-VesfZH3QAmQ7ANVsbmBpw/zh-cn_image_0000002834466053.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/HIZktCtYRhW2K963nUpK5Q/zh-cn_image_0000002810524836.png)
  
 
 - 

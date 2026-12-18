@@ -6,7 +6,7 @@
     
 通过bindSheet属性为组件绑定半模态页面，支持底部、居中、跟手、侧边、全屏等多种弹窗样式，在组件插入时可通过设置自定义或默认的内置高度确定半模态大小（侧边弹窗和全屏弹窗不支持自定义高度）。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ZEAuuOzmSnaJrkhJrH1OpQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/fsZAkz74Rx6ZjJKFonuN7w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -31,7 +31,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
      
 给组件绑定半模态页面，通过isShow参数控制半模态页面的显示与隐藏，builder参数配置半模态页面的内容，options参数配置半模态页面的可选属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/8FoPDGdhTGuh0Ea9EpBtEQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/w86duZtCSFenDwnAd4Hm7A/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -75,7 +75,7 @@ false：隐藏半模态页面。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/GCGsQQmtQAamr-3xyHOBrw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/fucUviOvS4WTyWSsfxsGWg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1247,7 +1247,7 @@ DismissReason.SLIDE_DOWN生效半模态底部弹窗形态和居中弹窗形态�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/4suEXc1bQUSlv8N_DUNTnQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/PgluQvxcTom7qjkmlT6HTA/note_3.0-zh-cn.png)       
        
 设置POPUP_SHEET避让方式时，半模态只避让由面板内的文本框组件拉起的软键盘场景，其他场景半模态无需避让。
       
@@ -1355,7 +1355,7 @@ struct SheetTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/lpgpohplTauiP987ZXNaXw/zh-cn_image_0000002806147116.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/dMKh-jW7S1CMZzO0m7pk0Q/zh-cn_image_0000002838485577.gif)
     
     
      []()[]()     
@@ -1414,7 +1414,7 @@ struct SheetTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/FLb8NL5DT_q6sD2d5_NB-w/zh-cn_image_0000002834386877.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ezR-HNttT8S9Dy0aPATF9Q/zh-cn_image_0000002810365650.gif)
     
     
      []()[]()     
@@ -1472,11 +1472,11 @@ struct SheetTransitionExample {
      
 从左至右显示语言模式示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/8FUI2ShTTnmEYZVCjirDpg/zh-cn_image_0000002805987186.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/KkQb_BTMRaa5fDKnQsmgmg/zh-cn_image_0000002838525549.png)
      
 从右至左显示语言模式示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/uOz6h5MrQymuRQ1MF8TkpA/zh-cn_image_0000002834466873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/4gANQQTeSVyRh8L49_SkdA/zh-cn_image_0000002810525646.png)
     
     
      []()[]()     
@@ -1532,7 +1532,7 @@ struct BindSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/FxI7brNiQXC7I-1mlQ7ZJQ/zh-cn_image_0000002806147118.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/SHOX5VCIR_-T_fCb5_TwKg/zh-cn_image_0000002838485579.gif)
     
     
      []()[]()     
@@ -1587,11 +1587,11 @@ struct Index {
      
 跟手触发挡位切换时，松手才触发面板内容高度刷新。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/Z2n4bpW7Tum0kdNghUC4jw/zh-cn_image_0000002834386879.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Aa4_5NLSSoGj1Z6U038YLw/zh-cn_image_0000002810365652.gif)
      
 跟手触发挡位切换时，跟手时期就会触发面板内容高度刷新。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/8c_UfutFRXCw79cNnWu19g/zh-cn_image_0000002805987188.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/JA8wXVA6TF-NY3iC6RhbMw/zh-cn_image_0000002838525551.gif)
     
     
      []()[]()     
@@ -1709,7 +1709,7 @@ struct ListenKeyboardHeightChange {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/bsxyrKOrRD-fTQ1Z8ouIkg/zh-cn_image_0000002834466875.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/_d_RSgA5TUardBTczi_d-w/zh-cn_image_0000002810525648.gif)
     
     
      []()[]()     
@@ -1764,11 +1764,11 @@ struct SheetTransitionExample {
      
 从左至右显示语言模式示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/XEmbf_znQeGAShIc-Ej2Hg/zh-cn_image_0000002806147120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/uecZzKm4Rz-FMjlYOG3l3w/zh-cn_image_0000002838485581.png)
      
 从右至左显示语言模式示例图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/dd5FqrhoSdWLMA2pxRpGMw/zh-cn_image_0000002834386881.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/JOS828SCRDi7ixdb8rnXxQ/zh-cn_image_0000002810365654.png)
     
     
      []()[]()     
@@ -1873,7 +1873,7 @@ struct SheetSideExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/xzbprOJFSD-U0tltUEcXuQ/zh-cn_image_0000002805987190.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/nro1BVoVRqyADY-IeSO-Xg/zh-cn_image_0000002838525553.gif)
     
     
      []()[]()     
@@ -1937,7 +1937,7 @@ struct ContentCoverExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/_Zl9DOHGRguf5q9iehTzTA/zh-cn_image_0000002834466877.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZnWIZDB9S02_s5iNY_nNCA/zh-cn_image_0000002810525650.gif)
     
     
      []()[]()     
@@ -2002,7 +2002,7 @@ struct SheetMaterialExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/F-VR20rWSya71Rnkbd7Z1Q/zh-cn_image_0000002806147122.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/N0wcDUCZQUCLycuk3lSu_Q/zh-cn_image_0000002838485583.jpg)
     
     
      []()[]()     
@@ -2073,7 +2073,7 @@ struct SheetMaterialExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/JH-dQLF3RPupDu3kwJ1fuA/zh-cn_image_0000002834386883.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/LshPOvsPQTSCgaaWDxq8KA/zh-cn_image_0000002810365656.jpg)
     
     
      []()[]()     
@@ -2161,4 +2161,4 @@ struct SheetMaterialExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/5RFBHf_9QK69ralrRsifBg/zh-cn_image_0000002805987192.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ia1BM5JQQWGvebv_P7vFKw/zh-cn_image_0000002838525555.gif)

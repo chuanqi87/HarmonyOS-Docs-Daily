@@ -247,6 +247,7 @@ public offReceiveData(callback?: Callback<Uint8Array>): void
 import { buffer } from '@kit.ArkTS';
 import { confidentialSpace } from '@kit.ConfidentialSpaceKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError }  from '@kit.BasicServicesKit';
 
 const TAG = 'ConfidentialSpace';
 
@@ -321,6 +322,7 @@ public onReceiveDataError(callback: ErrorCallback<BusinessError<DataAppErrorInfo
 ```typescript
 import { confidentialSpace } from '@kit.ConfidentialSpaceKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError }  from '@kit.BasicServicesKit';
 
 const TAG = 'ConfidentialSpace';
 
@@ -374,6 +376,7 @@ public offReceiveDataError(callback?: ErrorCallback<BusinessError<DataAppErrorIn
 ```typescript
 import { confidentialSpace } from '@kit.ConfidentialSpaceKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BusinessError }  from '@kit.BasicServicesKit';
 
 const TAG = 'ConfidentialSpace';
 

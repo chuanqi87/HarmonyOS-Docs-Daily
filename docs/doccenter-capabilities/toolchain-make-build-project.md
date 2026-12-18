@@ -62,7 +62,7 @@ owner@ubuntu:/mnt/e/make-makefile/bzip2-1.0.6$
   
 通过分析源库的Makefile文件可知，以下几个内容需要进行重新配置：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/nMj2Kb3QRv2Np6AMlNoyuQ/zh-cn_image_0000002834386641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/xbywtXWRS9qqsUyYUMyyPw/zh-cn_image_0000002810365418.png)
   
 a. 编译命令配置。
   

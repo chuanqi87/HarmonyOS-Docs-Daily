@@ -6,7 +6,7 @@
     
 画布绘制组件[CanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-canvasrenderingcontext2d)和[OffscreenCanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-offscreencanvasrenderingcontext2d)的通用属性。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/zeW3tTz1Spamxh0uKRu-sA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/stYYoSxRSsm96Mp3VYqQ7w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -113,7 +113,7 @@ struct FillStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/7agYaMfJRn2_Q4711PMn0A/zh-cn_image_0000002805987616.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/LcV8JWKtRD6KrabnN3BFpQ/zh-cn_image_0000002838525977.png)
     
     
      []()[]()     
@@ -175,7 +175,7 @@ struct LineWidthExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/t5vW4pfqSI6akwWulKGpkg/zh-cn_image_0000002834467305.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/rZf_4HAcSgWM5vuCg-svBg/zh-cn_image_0000002810526074.png)
     
     
      []()[]()     
@@ -273,7 +273,7 @@ struct StrokeStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/yixAgcSPQVSzBI_UKzdDiw/zh-cn_image_0000002806147550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/_xtP0gJHTLelHl6QYUASZA/zh-cn_image_0000002838486007.png)
     
     
      []()[]()     
@@ -335,7 +335,7 @@ struct LineCapExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/eoZXMqWCSQKPSTu2xqCT4Q/zh-cn_image_0000002834387307.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/8eEvU2P3S-OslPzROjDE4g/zh-cn_image_0000002810366080.png)
     
     
      []()[]()     
@@ -398,7 +398,7 @@ struct LineJoinExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ATOGcuD_R1G5vS-h0MrmrQ/zh-cn_image_0000002805987618.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/69SuKWweTBal2FDTtf8nLA/zh-cn_image_0000002838525979.png)
     
     
      []()[]()     
@@ -465,7 +465,7 @@ struct MiterLimit {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/TZXxVjnGT5y5ZHl4yiID-Q/zh-cn_image_0000002834467307.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/VrR32KrnSyyqzpu_Yie89w/zh-cn_image_0000002810526076.png)
     
     
      []()[]()     
@@ -545,7 +545,7 @@ struct FontDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/bbsnRI1ZS1u2ZzLfrQV8VA/zh-cn_image_0000002806147552.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/H-F_ZqE8S-6jS4vTzz_Vhw/zh-cn_image_0000002838486009.jpeg)
     
     
      []()[]()     
@@ -624,7 +624,7 @@ struct CanvasExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DSpGSnDFT02h35jxGKqO6g/zh-cn_image_0000002834387309.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/d8jg_b8ZRU-P_UgdhQndAA/zh-cn_image_0000002810366082.png)
     
     
      []()[]()     
@@ -701,7 +701,7 @@ struct TextBaseline {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/HAVsa6qJQtqdTEqKXQst3w/zh-cn_image_0000002805987620.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/wP-qq2xJTi-ii3bWL9xKkw/zh-cn_image_0000002838525981.jpg)
     
     
      []()[]()     
@@ -766,7 +766,7 @@ struct GlobalAlpha {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/07IUqCZUTWuTfjDTOctaIQ/zh-cn_image_0000002834467309.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/SIzU_9EQQ5GEP3rbjEL_0g/zh-cn_image_0000002810526078.png)
     
     
      []()[]()     
@@ -830,7 +830,7 @@ struct LineDashOffset {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/6J_l8WtoT6WZHyxEsyoy6A/zh-cn_image_0000002806147554.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/qhzJqmfVRaCmbqtFC_jtsA/zh-cn_image_0000002838486011.png)
     
     
      []()[]()     
@@ -1050,7 +1050,7 @@ struct GlobalCompositeOperation {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/MEF9wKGHQe-G7FBO-lc9ug/zh-cn_image_0000002834387311.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/X862hONaSZakwOQPvUhRvQ/zh-cn_image_0000002810366084.png)
     
     
      []()[]()     
@@ -1114,7 +1114,7 @@ struct ShadowBlur {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/qEPtFvehSMatWy5x6Hk2fQ/zh-cn_image_0000002805987622.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/azR20jEUSWW9GkSp08VDpQ/zh-cn_image_0000002838525983.jpg)
     
     
      []()[]()     
@@ -1174,7 +1174,7 @@ struct ShadowColor {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/JCaUj2JsS1mBCPuZA02H2A/zh-cn_image_0000002834467311.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/GjWPNhqoRIe86LLPqdhvSA/zh-cn_image_0000002810526080.jpg)
     
     
      []()[]()     
@@ -1239,7 +1239,7 @@ struct ShadowOffsetX {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/RcwgZoNXSze6xFVngkpoDA/zh-cn_image_0000002806147556.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/rKWxfwOWRYmaNQFVh0yAqQ/zh-cn_image_0000002838486013.png)
     
     
      []()[]()     
@@ -1304,7 +1304,7 @@ struct ShadowOffsetY {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/A7Kq8I5EToq45EfhB9eW7w/zh-cn_image_0000002834387313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/w1Dn5iWkSuGlupoXa6cQkw/zh-cn_image_0000002810366086.png)
     
     
      []()[]()     
@@ -1336,7 +1336,7 @@ false：绘制图片时不启用图像平滑度调整。
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/m8ALEaORTl6ZemSGtAJFsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/BXzV8vVnQVaoyckqOsUyDA/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -1374,7 +1374,7 @@ struct ImageSmoothingEnabled {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Wn50rqA-QB2FYUw3HyL-zQ/zh-cn_image_0000002805987624.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/gMQC___VTMyHVBXeryVz_w/zh-cn_image_0000002838525985.png)
     
     
      []()[]()     
@@ -1402,7 +1402,7 @@ imageSmoothingEnabled为true时，用于设置图像平滑度，此属性为只�
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/whfuGxR1RnmdJwnL8i5SUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/hy8bol_ZT8uevFHq9RacNg/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -1443,7 +1443,7 @@ imageSmoothingEnabled为true时，用于设置图像平滑度，此属性为只�
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/3AztHQ56Qb6v8hhATKS6HQ/zh-cn_image_0000002834467313.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/shUOERiNQkWQOlH9Ty3hWA/zh-cn_image_0000002810526082.jpeg)
     
     
      []()[]()     
@@ -1507,7 +1507,7 @@ imageSmoothingEnabled为true时，用于设置图像平滑度，此属性为只�
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/IGJFYAXvSqC1SLvbONsrcQ/zh-cn_image_0000002806147558.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/25PrVNoqTTKh9gJ8vMG3rQ/zh-cn_image_0000002838486015.jpeg)
     
     
      []()[]()     
@@ -1555,7 +1555,7 @@ imageSmoothingEnabled为true时，用于设置图像平滑度，此属性为只�
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/pVgBokR5TL22NYHtoV2CoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/PRfzxmSXQfeApYYtmxed4g/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -1624,7 +1624,7 @@ imageSmoothingEnabled为true时，用于设置图像平滑度，此属性为只�
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7vfyIaD3TxCadndHHo47rw/zh-cn_image_0000002834387315.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/UqgcIiadSaOc1IEiHoUBng/zh-cn_image_0000002810366088.jpeg)
     
     
      []()[]()     
@@ -1710,7 +1710,7 @@ imageSmoothingEnabled为true时，用于设置图像平滑度，此属性为只�
   }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KwgZAioISc-p1BJM1fpN7w/zh-cn_image_0000002805987626.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/9gc_-O8CTUOlEoEZT8dk1Q/zh-cn_image_0000002838525987.jpeg)
     
     
      []()[]()     
@@ -1790,7 +1790,7 @@ struct AntialiasDemoOff {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/35at6f6lRvKcN5M26fW4bQ/zh-cn_image_0000002834467315.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/bDQ2V8mDSae8fXkzBf4Gnw/zh-cn_image_0000002810526084.jpeg)
     
     
      []()[]()     

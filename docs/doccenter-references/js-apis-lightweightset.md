@@ -18,11 +18,17 @@ LightWeightSet和[HashSet](https://developer.huawei.com/consumer/cn/doc/doccente
  
 T：Type，表示LightWeightSet中存储元素的类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Srsrio4dTsOsNQQZrYL1hg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Fbn5Ue6zT5ujb1U9fhCGFA/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+  
+
   
 
   
@@ -1007,7 +1013,7 @@ equal(obj: Object): boolean
  
 判断此容器与obj的构成元素是否相同。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/UOoUp46MTAuGAeSlDDPSgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/rXeTi2BzSzuJO6l-Cjf_Vw/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 12开始废弃。无替代接口。
   

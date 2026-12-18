@@ -65,4 +65,4 @@ struct EdgeFlowLightVisualComponent {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/fdhuU-2GQ6C1UFDuRgPKrA/zh-cn_image_0000002806145650.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/NFcLK31tQIW0uDb2Or113A/zh-cn_image_0000002838484121.gif)

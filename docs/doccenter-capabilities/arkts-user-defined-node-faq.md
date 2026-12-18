@@ -43,7 +43,7 @@
      
       
 -        
-跳转至pageOneTmp页面后返回，通过指令触发GC，继续操作设备后可以看到aboutToDisappear回调。根节点相关的引用关系和解决方案：
+跳转至PageOneTmp页面后返回，通过指令触发GC，继续操作设备后可以看到aboutToDisappear回调。根节点相关的引用关系和解决方案：
        
         
 - NodeContent对根节点的引用关系：需要触发NodeContent对象的回收，或主动调用removeFrameNode接口。
@@ -55,7 +55,7 @@
       
       
 -        
-跳转至pageTwoTmp页面后返回，可以直接看到aboutToDisappear回调。根节点相关的引用关系以及解决方案：
+跳转至PageTwoTmp页面后返回，可以直接看到aboutToDisappear回调。根节点相关的引用关系以及解决方案：
        
         
 - NodeContent对根节点的引用关系：通过NodeContent的removeFrameNode接口解除引用关系。
@@ -65,7 +65,7 @@
       
       
 -        
-跳转至pageThreeTmp页面后返回，可以直接看到aboutToDisappear回调。根节点相关的引用关系以及解决方案：
+跳转至PageThreeTmp页面后返回，可以直接看到aboutToDisappear回调。根节点相关的引用关系以及解决方案：
        
         
 - 根节点的父节点对其的引用关系：由于父节点为FrameNode对象对应的节点，可以直接通过FrameNode的removeChild方法解除引用关系。
@@ -123,11 +123,11 @@ struct NavigationExample {
   @Builder
   pageMap(name: string) {
     if (name === 'NavDestinationTitle1') {
-      pageOneTmp();
+      PageOneTmp();
     } else if (name === 'NavDestinationTitle2') {
-      pageTwoTmp();
+      PageTwoTmp();
     } else if (name === 'NavDestinationTitle3') {
-      pageThreeTmp();
+      PageThreeTmp();
     }
   }
 
@@ -179,13 +179,13 @@ struct NavigationExample {
 }
 
 @Component
-export struct pageOneTmp {
+export struct PageOneTmp {
   @Consume('pageInfos') pageInfos: NavPathStack;
   private builderNode: BuilderNode<[]> = new BuilderNode(this.getUIContext());
   private content: NodeContent = new NodeContent();
 
   aboutToAppear(): void {
-    console.info('pageOneTmp', 'aboutToAppear')
+    console.info('PageOneTmp', 'aboutToAppear')
     this.builderNode.build(wrapBuilder(builderNodeBuilder));
     if (this.builderNode.getFrameNode()) {
       this.content.addFrameNode(this.builderNode.getFrameNode());
@@ -195,13 +195,13 @@ export struct pageOneTmp {
   }
 
   aboutToDisappear(): void {
-    console.info('pageOneTmp', 'aboutToDisappear')
+    console.info('PageOneTmp', 'aboutToDisappear')
   }
 
   build() {
     NavDestination() {
       Column() {
-        Text('pageOneTmp')
+        Text('PageOneTmp')
         ContentSlot(this.content)
       }.width('100%').height('100%')
     }.title('NavDestinationTitle1')
@@ -214,13 +214,13 @@ export struct pageOneTmp {
 }
 
 @Component
-export struct pageTwoTmp {
+export struct PageTwoTmp {
   @Consume('pageInfos') pageInfos: NavPathStack;
   private builderNode: BuilderNode<[]> = new BuilderNode(this.getUIContext());
   private content: NodeContent = new NodeContent();
 
   aboutToAppear(): void {
-    console.info('pageTwoTmp', 'aboutToAppear')
+    console.info('PageTwoTmp', 'aboutToAppear')
     this.builderNode!.build(wrapBuilder(builderNodeBuilder));
     if (this.builderNode!.getFrameNode()) {
       // 将BuilderNode的根节点挂载至NodeContent对象中。
@@ -231,7 +231,7 @@ export struct pageTwoTmp {
   }
 
   aboutToDisappear(): void {
-    console.info('pageTwoTmp', 'aboutToDisappear')
+    console.info('PageTwoTmp', 'aboutToDisappear')
     if (this.builderNode?.getFrameNode()) {
       // 将BuilderNode的根节点从NodeContent对象中移除。
       // 需要在BuilderNode的dispose操作之前执行，否则无法获得该BuilderNode的根节点。
@@ -243,7 +243,7 @@ export struct pageTwoTmp {
   build() {
     NavDestination() {
       Column() {
-        Text('pageTwoTmp')
+        Text('PageTwoTmp')
         ContentSlot(this.content)
       }.width('100%').height('100%')
     }.title('NavDestinationTitle2')
@@ -256,14 +256,14 @@ export struct pageTwoTmp {
 }
 
 @Component
-export struct pageThreeTmp {
+export struct PageThreeTmp {
   @Consume('pageInfos') pageInfos: NavPathStack;
   private builderNode: BuilderNode<[]> = new BuilderNode(this.getUIContext());
   private content: NodeContent = new NodeContent();
   private rootNode: FrameNode = new FrameNode(this.getUIContext());
 
   aboutToAppear(): void {
-    console.info('pageThreeTmp', 'aboutToAppear');
+    console.info('PageThreeTmp', 'aboutToAppear');
     this.builderNode!.build(wrapBuilder(builderNodeBuilder));
     if (this.builderNode!.getFrameNode()) {
       this.content.addFrameNode(this.rootNode);
@@ -275,7 +275,7 @@ export struct pageThreeTmp {
   }
 
   aboutToDisappear(): void {
-    console.info('pageThreeTmp', 'aboutToDisappear');
+    console.info('PageThreeTmp', 'aboutToDisappear');
     if (this.builderNode?.getFrameNode()) {
       // 将BuilderNode的根节点从FrameNode对象对应的节点中移除。
       // 需要在BuilderNode的dispose操作以及FrameNode对象dispose之前执行，否则无法获得他们对应的节点。
@@ -287,7 +287,7 @@ export struct pageThreeTmp {
   build() {
     NavDestination() {
       Column() {
-        Text('pageThreeTmp')
+        Text('PageThreeTmp')
         ContentSlot(this.content)
       }.width('100%').height('100%')
     }.title('NavDestinationTitle3')
@@ -313,13 +313,13 @@ export struct pageThreeTmp {
       
 - 使用[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode)创建自定义节点，创建的前端BuilderNode对象默认持有后端节点的强引用，而后端节点可能通过某些路径（如事件回调、全局缓存）反过来引用前端BuilderNode对象，因此形成了前后端循环引用，前端对象无法被回收，后端节点也因为被前端对象持有强引用而无法释放，导致内存泄漏。
       
-- BuilderNode会持有[build](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#build)函数传递的参数对象，如果传递给BuilderNode的参数对象也引用了BuilderNode对象，会产生前端对象的循环引用。从API version 24版本开始，该循环引用会被自动释放。
+- BuilderNode会持有[build](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#build)函数传递的参数对象，如果传递给BuilderNode的参数对象也引用了BuilderNode对象，会产生前端对象的循环引用。从API version 24开始，该循环引用会被自动释放。
      
      
 解决措施
      
       
-- 步骤一：如果传递给BuilderNode的参数持有了BuilderNode对象，当不再需要一个BuilderNode节点时，使用[update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#update)接口更新参数，解除参数对象对BuilderNode的引用。从API version 24版本开始，步骤一可被省略。
+- 步骤一：如果传递给BuilderNode的参数持有了BuilderNode对象，当不再需要一个BuilderNode节点时，使用[update](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#update)接口更新参数，解除参数对象对BuilderNode的引用。从API version 24开始，步骤一可被省略。
       
 - 步骤二：当不再需要一个BuilderNode节点时，将此BuilderNode节点从组件树上移除，并调用[dispose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#dispose12)接口，立即释放前端BuilderNode对象对于后端节点的强引用，解除前后端的引用关系。
      

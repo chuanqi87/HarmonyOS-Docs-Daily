@@ -121,4 +121,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ZTGNWll4TnabDp0UCxE8ag/zh-cn_image_0000002834465065.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/1raX7AGTRHeeRLVTtl8vZw/zh-cn_image_0000002810523854.gif)

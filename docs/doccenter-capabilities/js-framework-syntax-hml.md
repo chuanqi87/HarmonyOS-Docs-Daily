@@ -49,7 +49,7 @@ export default {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/isZdFjpvT2yaFbinAF-z8w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/HoSbstAJQB662CbMY7tLjw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -63,7 +63,7 @@ hml文件中的js表达式不支持ES6语法。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/wo1WHqKGSryIqMcHnydiQg/zh-cn_image_0000002805985370.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/HW5di1uzQ2y-Df3LWpuxyw/zh-cn_image_0000002838523747.png)
     
     
      []()[]()     
@@ -153,7 +153,7 @@ export default {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Tg7wEMGMTb2-465H_jQIuA/zh-cn_image_0000002834465057.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ONnqQLQ_Q86O1LsjKk37XQ/zh-cn_image_0000002810523846.gif)
     
     
      []()[]()     
@@ -169,7 +169,7 @@ export default {
 -        
 绑定并阻止冒泡事件向上冒泡：grab:{event}.bubble。grab:{event}等价于grab:{event}.bubble。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/__0koclmTf6Je1Bv2P_vrw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/j8R4xgL2QrmC4ifY6b58zw/note_3.0-zh-cn.png)         
          
 冒泡事件是指多个组件嵌套时，组件之间会有层次关系，当这些组件注册了相同的事件时，这个事件会首先运行在该元素上的处理程序，然后运行其父元素上的处理程序，一直向上到其他祖先上的处理程序。如果当一个组件触发了这个事件，它会首先触发该组件的回调函数，然后触发其父元素上的回调函数，然后触发其他祖先上的处理程序。
          
@@ -213,7 +213,7 @@ export default {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ZIS89nwOS6maHya-JCf7Yg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/bKAyFR12QP-s1u13tpMNng/note_3.0-zh-cn.png)       
        
 采用旧写法（onclick）的事件绑定在最小API版本6以下时采用不冒泡处理，在最小API版本为6及6以上时采用冒泡处理。
       
@@ -318,7 +318,7 @@ for="(i, v) in array"：其中元素索引为i，元素变量为v，遍历数组
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/RWz_N_tdQKm3eTqWYy4SEA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/MGG8_SmiT5OK5xah_gTZmA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -336,7 +336,7 @@ tid不支持表达式。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/JO32q2JXTxKVxf0qGV8FiQ/zh-cn_image_0000002806145308.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/vr16eeU7Rt6el5d44tGSEg/zh-cn_image_0000002838483779.gif)
     
     
      []()[]()     
@@ -384,7 +384,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/QTkCaHJ1TLWK8rQVBU3TSw/zh-cn_image_0000002834385065.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/a-d7cw_BTl2JOmmq_Y0FFQ/zh-cn_image_0000002810363852.gif)
      
 优化渲染：show方法。当show为true时，节点正常渲染；当为false时，仅仅设置display样式为none。
      
@@ -421,13 +421,13 @@ export default {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/8d9VJ6pIRkO8zqVegH31AA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/JnHN8P0WRf2qhjNNnPuRsw/note_3.0-zh-cn.png)       
        
 禁止在同一个元素上同时设置for和if属性。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Bsjb18BdRaidtthdUsCmjg/zh-cn_image_0000002805985372.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/KkWtiE3FScuT2nm0ylDoEQ/zh-cn_image_0000002838523749.gif)
     
     
      []()[]()     
@@ -463,7 +463,7 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/nVXcsjTkSyK4U_0kOwDxxg/zh-cn_image_0000002834465059.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/P-UdYKJRQmSJUni9Fn6yKA/zh-cn_image_0000002810523848.png)
     
     
      []()[]()     

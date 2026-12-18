@@ -25,7 +25,7 @@
      
 下图展示的是元气样式下的萌宠模块表盘。其中，卡片中展示的 “Hello World” 即为该2x2卡片当前所配置的展示信息，开发者可参照此示例理解卡片信息与表盘样式的呈现效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/xbOuMRj2Tqe7EfNCfkVpbQ/zh-cn_image_0000002834465579.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/aaH198lCSaaDEnvvhoyj3g/zh-cn_image_0000002810524368.png)
     
     
      []()[]()     
@@ -33,7 +33,7 @@
      
 应用调用相关接口后，通过跨进程访问穿戴设备的大桌面服务。大桌面服务根据传入的表盘配置完成表盘创建、卡片绑定和预览图渲染，最终将表盘添加到穿戴设备。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/efa3ff6DTJKopC6AjnufVw/zh-cn_image_0000002806145830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/c_PYfqR3RtewlOoFys31EQ/zh-cn_image_0000002838484301.png)
      
       
 - 检查当前设备是否支持表盘能力。

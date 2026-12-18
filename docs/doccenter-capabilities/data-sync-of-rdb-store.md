@@ -33,7 +33,7 @@
      []()[]()     
 #### [h2]数据跨设备同步机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/4lCJN-VPT3yT0gAuoy1iQw/zh-cn_image_0000002806144466.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/qydgsVo4SqiDGbGCdsQyFg/zh-cn_image_0000002810523000.jpg)
      
 业务将数据写入关系型数据库后，向数据管理服务发起同步请求。
      
@@ -69,7 +69,7 @@
      
 需要注意的是，该模式下不支持对其他设备同步过来的数据进行修改。这一限制旨在保障数据一致性与同步逻辑的稳定性。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/A18ZP7zHRQaK6kvdy-zPSg/zh-cn_image_0000002834384225.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/sZymVFoJQbyd_U7NBefp5w/zh-cn_image_0000002838482935.jpg)
      
 单版本表模式
      
@@ -77,7 +77,7 @@
      
 使用单版本表模式跨设备同步，需要配置schema文件，指定所需同步列以及解冲突列；单版本表模式同步数据支持修改对端设备同步过来的数据。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ql6j8hEuQeCzXJ0bHyN7xw/zh-cn_image_0000002805984534.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/-impTMbOSeGikam-N-ldCw/zh-cn_image_0000002810363008.jpg)
     
     
      []()[]()     
@@ -143,7 +143,7 @@
      []()[]()     
 #### 使用多设备协同表模式进行数据同步
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/_h_FAfKuTCKO_J_tuXBwzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/20M7IQWrRwmCFgcNoAnzRA/note_3.0-zh-cn.png)       
        
 数据只允许向数据安全标签不高于对端设备安全等级的设备同步数据，具体规则可见[跨设备同步访问控制机制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/access-control-by-device-and-data-level#跨设备同步访问控制机制)。
       

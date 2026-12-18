@@ -91,7 +91,7 @@ Camera_OutputCapability* NDKCamera::GetSupportedFullCameraOutputCapability(Camer
     Camera_ErrorCode ret = OH_CameraManager_GetSupportedFullCameraOutputCapabilityWithSceneMode(cameraManager, &camera,
         Camera_SceneMode::NORMAL_PHOTO, &cameraOutputCapability);
     if (cameraOutputCapability == nullptr || ret != CAMERA_OK) {
-        OH_LOG_ERROR(LOG_APP, "OH_CameraManager_GetSupportedCameraOutputCapability failed.");
+        OH_LOG_ERROR(LOG_APP, "OH_CameraManager_GetSupportedFullCameraOutputCapabilityWithSceneMode failed.");
         return cameraOutputCapability;
     }
     // ...
@@ -105,7 +105,7 @@ Camera_OutputCapability* NDKCamera::GetSupportedFullCameraOutputCapability(Camer
        
 通过[OH_CameraManager_CreatePhotoOutputWithoutSurface()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-camera-manager-h#oh_cameramanager_createphotooutputwithoutsurface)方法创建拍照输出流。
        
-可以通过[OH_CameraManager_GetSupportedFullCameraOutputCapabilityWithSceneMode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-camera-manager-h#oh_cameramanager_getsupportedfullcameraoutputcapabilitywithscenemode)获取相机在指定模式下支持的完整输出能力cameraOutputCapability，参考步骤2。在cameraOutputCapability的photoProfiles中选择支持YUV格式的profile，作为创建拍照输出流的参数photoProfile。
+可以通过[OH_CameraManager_GetSupportedFullCameraOutputCapabilityWithSceneMode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-camera-manager-h#oh_cameramanager_getsupportedfullcameraoutputcapabilitywithscenemode)获取相机在指定模式下支持的完整输出能力cameraOutputCapability，参考步骤4。在cameraOutputCapability的photoProfiles中选择支持YUV格式的profile，作为创建拍照输出流的参数photoProfile。
        
 ```
 Camera_ErrorCode NDKCamera::CreatePhotoOutputWithoutSurfaceId()
@@ -129,7 +129,7 @@ Camera_ErrorCode NDKCamera::CreatePhotoOutputWithoutSurfaceId()
 -        
 注册单段式(PhotoAvailable)或分段式(PhotoAssetAvailable)拍照回调，若应用希望快速得到回图，推荐使用[分段式拍照(PhotoAssetAvailable)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-camera-deferred-capture)回调。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/Bfb6GtxgSXiXJgNCNbaOyA/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/i64VP2jcS5qiJxwWmfrq0A/caution_3.0-zh-cn.png)         
          
 如果已经注册了PhotoAssetAvailable回调，并且在Session开始之后又注册了PhotoAvailable回调，PhotoAssetAvailable和PhotoAvailable同时注册会导致流被重启，仅PhotoAssetAvailable生效。
         

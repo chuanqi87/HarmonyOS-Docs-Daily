@@ -153,7 +153,7 @@ export const leak: () => void;
       
       
 -        
-编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，在build下增加OnClick功能，并调用Leak接口的示例代码：
+编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，在build下增加onClick功能，并调用Leak接口的示例代码：
        
 ```TypeScript
 Button(this.message)

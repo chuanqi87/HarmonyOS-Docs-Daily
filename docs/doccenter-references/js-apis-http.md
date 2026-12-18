@@ -6,7 +6,7 @@
     
 本模块提供HTTP数据请求能力。应用可以通过HTTP发起一个数据请求，支持常见的GET、POST、OPTIONS、HEAD、PUT、DELETE、PATCH、TRACE、CONNECT方法。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/mRVi7pMSRsOnk_BXldfViw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/AbiQEOgjQlGdGOkQ6rzLPQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -23,7 +23,7 @@ import { http } from '@kit.NetworkKit';
      []()[]()     
 #### 完整示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/X_knpKlxSN6cT6QQHvARZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/2M43XryCShOHDH1oo5480g/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -152,7 +152,7 @@ httpRequest.request(// 填写HTTP请求的URL地址，可以带参数也可以�
   });
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/9hteq0ZRTQq9IvAGsNrdsQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/4VbD6eUPTUybFKKj7vEOXA/note_3.0-zh-cn.png)       
        
 console.info()输出的数据中包含换行符会将换行符渲染为换行进行显示。
        
@@ -168,7 +168,7 @@ createHttp(): HttpRequest
      
 创建一个HTTP请求，里面包括发起请求、中断请求、订阅/取消订阅HTTP Response Header事件。当发起多个HTTP请求时，需为每个HTTP请求创建对应HttpRequest对象。每一个HttpRequest对象对应一个HTTP请求。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/v0Uwbyv5Q6Wx8trWyRVw1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/KfZj-A7gQE-47FPhs0RYyQ/note_3.0-zh-cn.png)       
        
 当该请求使用完毕时，需调用destroy方法释放资源，否则会出现内存泄露问题。
       
@@ -201,6 +201,14 @@ let httpRequest = http.createHttp();
 #### HttpRequest
      
 HTTP请求任务。在调用HttpRequest的方法前，需要先通过[createHttp()](#httpcreatehttp)创建一个任务。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/qadnNPYeSwahHrfNMIBA6Q/note_3.0-zh-cn.png)       
+       
+不建议开发者自行实现、继承或重写HttpRequest，也不建议用自定义对象替换[createHttp()](#httpcreatehttp)返回的实例，否则该对象的行为不再由系统实现保证。
+       
+若开发者用自定义类实现HttpRequest接口，或重写其中部分方法后作为HttpRequest使用，在升级SDK后需要补充实现新增的成员，否则会出现编译报错。
+      
+     
     
     
      []()[]()     
@@ -210,9 +218,9 @@ request(url: string, callback: AsyncCallback<HttpResponse>): void
      
 根据URL地址，发起HTTP网络请求，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/cV8tpd4RSuKV8iyoG2tGRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RluxTjlKRi-Pza2PmHX33A/note_3.0-zh-cn.png)       
        
-(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream](#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
+(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream()](#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
        
 (2) 如需传入cookies，请开发者自行在参数options中添加。
        
@@ -232,7 +240,7 @@ request(url: string, callback: AsyncCallback<HttpResponse>): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | url          | string          | 是          | 发起网络请求的URL地址。示例：[https://www.test.com](https://www.test.com)        
+          | url          | string          | 是          | 发起网络请求的URL地址。示例：https://www.test.com        
         
           | callback          | AsyncCallback<[HttpResponse](#httpresponse)>          | 是          | 回调函数。        
              
@@ -357,9 +365,9 @@ request(url: string, options: HttpRequestOptions, callback: AsyncCallback<HttpRe
      
 根据URL地址和相关配置项，发起HTTP网络请求，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/TrpYiQSKRP6xG26VeEnGxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/F-_5LC69SzGkb77w-K674g/note_3.0-zh-cn.png)       
        
-(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream](#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
+(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream()](#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
        
 (2) 如需传入cookies，请开发者自行在参数options中添加。
        
@@ -531,9 +539,9 @@ request(url: string, options? : HttpRequestOptions): Promise<HttpResponse>
      
 根据URL地址，发起HTTP网络请求，使用Promise方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/3JkjiLSXTEyU3AuSs-Cj6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/o-9vCZhVQ6qMpCUb-8xcvw/note_3.0-zh-cn.png)       
        
-(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream](#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
+(1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream()](#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
        
 (2) 如需传入cookies，请开发者自行在参数options中添加。
        
@@ -1170,7 +1178,7 @@ requestSync(url: string, options?: HttpRequestOptions): HttpResponse
      
 根据URL地址、相关配置项（可选），发起HTTP网络请求，同步返回响应结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/Ax1jClYpQ3CSp1ib-Uqqqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/rcUrVxbFQd2uY4WqN3g0Rg/note_3.0-zh-cn.png)       
        
 (1) 此接口仅支持接收50MB以内的数据，如果需要接收超过50MB的数据，则需主动在[HttpRequestOptions](#httprequestoptions)的maxLimit中进行设置。
        
@@ -1179,6 +1187,8 @@ requestSync(url: string, options?: HttpRequestOptions): HttpResponse
 (3) 若URL包含中文或其他语言，需先调用encodeURL(URL)编码，再发起请求。
        
 (4) 此接口为同步接口，会阻塞当前线程直到返回HTTP请求响应结果或错误码。
+       
+(5) 本接口从API版本26.0.0开始支持。若开发者自行实现或重写了HttpRequest，在升级SDK后需要补充实现本接口，否则会出现编译报错。
       
      
      
@@ -1340,7 +1350,7 @@ enableAutoCookie(enable: boolean): void
      
 设置是否自动携带和共享Cookie，用于在同一个HttpRequest实例的多次请求之间自动复用服务端下发的Cookie。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/VKrUp5Y2QeqRe2SrUe4JFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/mZvQkmxESkGRp5tC21k2Fg/note_3.0-zh-cn.png)       
        
 (1) 默认值为false，表示默认不自动携带Cookie。
        
@@ -1351,6 +1361,8 @@ enableAutoCookie(enable: boolean): void
 (4) 关于重定向场景的Cookie处理：通过header字段手动配置的Cookie在发生重定向时不会自动发送给重定向后的目标主机，仅服务端通过Set-Cookie下发的Cookie会根据域名规则自动携带。
        
 (5) 关于跨域Cookie携带规则：Cookie的自动携带仅在相同域名或相同子域名之间生效，不同域名之间不支持Cookie的自动携带。
+       
+(6) 本接口从API版本26.0.0开始支持。若开发者自行实现或重写了HttpRequest，在升级SDK后需要补充实现本接口，否则会出现编译报错。
       
      
      
@@ -1404,7 +1416,7 @@ on(type: "headerReceive", callback: AsyncCallback<Object>): void
      
 订阅HTTP Response Header 事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/moi-n-FzRfqgJ3CAGCuD4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/6L3Oftu_RM27wMB6DSBwlg/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 8开始废弃，建议使用[on("headersReceive")](#onheadersreceive8)替代。
       
@@ -1444,7 +1456,7 @@ off(type: "headerReceive", callback?: AsyncCallback<Object>): void
      
 取消订阅HTTP Response Header事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/spJdcmykT1uHXUq1sh1r2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/d4K2lH7eRdGhZGI5yf9-1A/note_3.0-zh-cn.png)       
        
 从API version 6开始支持，从API version 8开始废弃，建议使用[off("headersReceive")](#offheadersreceive8)替代。
       
@@ -2556,25 +2568,25 @@ HTTP请求根据响应头中content-type类型返回对应的响应格式内容�
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | dnsTiming          | number          | 否          | 否          | 从[request](#request)请求到DNS解析完成耗时。单位为毫秒(ms)。        
+          | dnsTiming          | number          | 否          | 否          | 从[request()](#request)请求到DNS解析完成耗时。单位为毫秒(ms)。        
         
-          | tcpTiming          | number          | 否          | 否          | 从[request](#request)请求到TCP连接完成耗时。单位为毫秒(ms)。        
+          | tcpTiming          | number          | 否          | 否          | 从[request()](#request)请求到TCP连接完成耗时。单位为毫秒(ms)。        
         
-          | tlsTiming          | number          | 否          | 否          | 从[request](#request)请求到TLS连接完成耗时。单位为毫秒(ms)。        
+          | tlsTiming          | number          | 否          | 否          | 从[request()](#request)请求到TLS连接完成耗时。单位为毫秒(ms)。        
         
-          | firstSendTiming          | number          | 否          | 否          | 从[request](#request)请求到开始发送第一个字节的耗时。单位为毫秒(ms)。        
+          | firstSendTiming          | number          | 否          | 否          | 从[request()](#request)请求到开始发送第一个字节的耗时。单位为毫秒(ms)。        
         
-          | firstReceiveTiming          | number          | 否          | 否          | 从[request](#request)请求到接收第一个字节的耗时。单位为毫秒(ms)。        
+          | firstReceiveTiming          | number          | 否          | 否          | 从[request()](#request)请求到接收第一个字节的耗时。单位为毫秒(ms)。        
         
-          | totalFinishTiming          | number          | 否          | 否          | 从[request](#request)请求到完成请求的耗时。单位为毫秒(ms)。        
+          | totalFinishTiming          | number          | 否          | 否          | 从[request()](#request)请求到完成请求的耗时。单位为毫秒(ms)。        
         
-          | redirectTiming          | number          | 否          | 否          | 从[request](#request)请求到完成所有重定向步骤的耗时。单位为毫秒(ms)。        
+          | redirectTiming          | number          | 否          | 否          | 从[request()](#request)请求到完成所有重定向步骤的耗时。单位为毫秒(ms)。        
         
-          | responseHeaderTiming          | number          | 否          | 否          | 从[request](#request)请求到header解析完成的耗时。单位为毫秒(ms)。        
+          | responseHeaderTiming          | number          | 否          | 否          | 从[request()](#request)请求到header解析完成的耗时。单位为毫秒(ms)。        
         
-          | responseBodyTiming          | number          | 否          | 否          | 从[request](#request)请求到body解析完成的耗时。单位为毫秒(ms)。        
+          | responseBodyTiming          | number          | 否          | 否          | 从[request()](#request)请求到body解析完成的耗时。单位为毫秒(ms)。        
         
-          | totalTiming          | number          | 否          | 否          | 从[request](#request)请求回调到应用程序的耗时。单位为毫秒(ms)。        
+          | totalTiming          | number          | 否          | 否          | 从[request()](#request)请求回调到应用程序的耗时。单位为毫秒(ms)。        
              
      
     
@@ -2592,7 +2604,7 @@ HTTP请求交互的详细信息。
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | networkProtocolName          | string          | 否          | 否          | [request](#request)请求过程中的HTTP协议版本，如'HTTP/1.0'，'HTTP/1.1'，'HTTP/2'，'HTTP/2 over TLS'，'HTTP/3'，'Unknown/Non-HTTP'等。        
+          | networkProtocolName          | string          | 否          | 否          | [request()](#request)请求过程中的HTTP协议版本，如'HTTP/1.0'，'HTTP/1.1'，'HTTP/2'，'HTTP/2 over TLS'，'HTTP/3'，'Unknown/Non-HTTP'等。        
         
           | tlsVersion          | [TlsVersion](#tlsversion18)          | 否          | 是          | request请求过程中的TLS协议版本。只有当使用TLS协议时返回相应的TLS版本。        
         
@@ -2693,7 +2705,7 @@ HTTP请求交互的详细信息。
           | filePath          | string          | 否          | 是          |           
 此参数将文件路径指向的文件内容设置为表单数据，如果未指定data内容，则必须设置filePath。
           
-说明：需传入文件管理模块支持的格式，可以通过文件管理的[access](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioaccess)接口，验证文件是否存在且可访问。
+说明：需传入文件管理模块支持的格式，可以通过文件管理的[access()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioaccess)接口，验证文件是否存在且可访问。
                  
              
      
@@ -2704,7 +2716,7 @@ HTTP请求交互的详细信息。
      
 createHttpResponseCache(cacheSize?: number): HttpResponseCache
      
-创建一个HttpResponseCache对象，可用于存储HTTP请求的响应数据。对象中可调用[flush](#flush9)与[delete](#delete9)方法，cacheSize指定缓存大小。
+创建一个HttpResponseCache对象，可用于存储HTTP请求的响应数据。对象中可调用[flush()](#flush9)与[delete()](#delete9)方法，cacheSize指定缓存大小。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
@@ -3742,7 +3754,7 @@ HTTP拦截器的类型枚举。
      []()[]()     
 #### HttpRequestContext22+
      
-HTTP请求上下文数据。该对象实例在拦截器的[interceptorHandle](#interceptorhandle22)方法中作为参数传入，开发者可以通过该对象获取和修改HTTP请求的相关信息。
+HTTP请求上下文数据。该对象实例在拦截器的[interceptorHandle()](#interceptorhandle22)方法中作为参数传入，开发者可以通过该对象获取和修改HTTP请求的相关信息。
      
 元服务API： 从API version 22开始，该接口支持在元服务中使用。
      
@@ -3886,7 +3898,7 @@ addChain(chain: HttpInterceptor[]): boolean
      
 向HTTP客户端添加拦截器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/isu-VtUeR7a4nIgwhAvXkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/FA8jstPtRkyJ_GvtiAPwEA/note_3.0-zh-cn.png)       
        
 拦截器链中不能包含相同类型的拦截器实例。如果传入相同类型的拦截器，会抛出错误码2300802（Duplicated interceptor type in the chain）。
       
@@ -3995,7 +4007,7 @@ getChain(): HttpInterceptor[]
                
           | 类型          | 说明        
                       
-          | [HttpInterceptor](#httpinterceptor22)[]          | 返回通过[addChain](#addchain22)方法添加的所有拦截器实例。        
+          | [HttpInterceptor](#httpinterceptor22)[]          | 返回通过[addChain()](#addchain22)方法添加的所有拦截器实例。        
              
      
      
@@ -4043,13 +4055,13 @@ apply(httpRequest: HttpRequest): boolean
      
 将拦截器链附加到目标HTTP请求。每个HTTP请求实例只能附加一个拦截器链。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Vs-d563ATNCQAmpcRWoPlQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/toBNVP30TkOjHYjXSMy2bw/note_3.0-zh-cn.png)       
        
 将拦截器链附加到[HttpRequest](#httprequest)实例后，当该实例发起HTTP请求时，会触发已附加的拦截器链中相应类型的拦截器。
        
 更多使用HTTP请求触发拦截器功能，可以参考[HTTP拦截器功能代码示例](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/http-request#http拦截器)。
        
-HTTP拦截器相关能力仅支持[HttpRequest.request](#request)接口，目前暂不支持[HttpRequest.requestInStream](#requestinstream10)(流式传输)接口。
+HTTP拦截器相关能力仅支持[HttpRequest.request()](#request)接口，目前暂不支持[HttpRequest.requestInStream()](#requestinstream10)(流式传输)接口。
       
      
      
@@ -4166,7 +4178,7 @@ type PathPreference = 'auto' | 'primaryCellular' | 'secondaryCellular'
      
 HTTP请求指定特定网络的类型枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/pLv4Rnb8SlOfHRWvjJJcyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/x69or6_ZQL69taCoX0VzmA/note_3.0-zh-cn.png)       
        
 推荐在网络并发等场景下使用。
        

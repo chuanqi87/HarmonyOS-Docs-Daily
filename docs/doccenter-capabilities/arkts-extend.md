@@ -6,7 +6,7 @@
     
 在前文的示例中，可以使用[@Styles](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-style)复用样式，在@Styles的基础上，我们提供了[@Extend](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-decorator-extend#extend)，用于扩展组件样式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ASYXlGpDTMWuMasRV1_fVg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/SZvsf8-rTx6xZWLuXjHF1g/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。
       
@@ -156,7 +156,7 @@ struct FancyUse {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Z-2Vt-KsTZe-fleUwRwiWA/zh-cn_image_0000002806144574.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/r3_-1I5CTfyyo8ZjXAul0A/zh-cn_image_0000002810523106.gif)
       
      
     
@@ -168,7 +168,7 @@ struct FancyUse {
 -        
 和@Styles不同，@Extend仅支持在全局定义，不支持在组件内部定义。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Lj460garTtmcsXSjo0opOw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/r0OrtJvCSUGAPMZ2gT5Tjg/note_3.0-zh-cn.png)         
          
 仅限在当前文件内使用，不支持导出。
          
@@ -339,7 +339,7 @@ struct FancyUse {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/K1esNGyEQBGulV62WNTZjw/zh-cn_image_0000002834384331.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/-_HIANMnR0CX_bQIQ6skkw/zh-cn_image_0000002838483041.png)
      
 使用@Extend将样式组合复用，示例如下。
      

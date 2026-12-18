@@ -31,7 +31,7 @@ json文件
 
  目录差异
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/YWkq_yoXTuy9A1edMDZjIQ/zh-cn_image_0000002834464257.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/lACAqeBmQH-GlHdndqAgsw/zh-cn_image_0000002806144504.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/8c4bH__rSceoFLAX6rFS2w/zh-cn_image_0000002838522943.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/n1u-naUUQ_i6_mKTnsR8sw/zh-cn_image_0000002810523038.png)
  
 字节码混淆后，obfuscation目录中多了obf、origin文件夹和config.json文件，具体详见[混淆效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/bytecode-obfuscation-guide#查看混淆效果)。
  
@@ -266,7 +266,7 @@ callargs2 0x2e, v2, v3
 - 混淆名称映射表及系统API白名单目录：build/default/[...]/release/obfuscation。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/jjPtprQ5RSuOtnI3WnqJog/zh-cn_image_0000002834384261.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/5T_pP7E_T9qWBfoEGvL9QQ/zh-cn_image_0000002838482971.png)
  
 
 - 名称映射表文件：nameCache.json，该文件记录了字节码名称混淆的映射关系。
@@ -576,7 +576,7 @@ city1
  
 HSP需要将给其他模块用的方法配置到白名单中。因为主模块里也需要配置相同的白名单，所以推荐将HSP配置了白名单的混淆文件（假设名称为hsp-white-list.txt）添加到依赖它的模块的混淆配置项里，即下图files字段里。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/2gU1bcXkRLmCAaMqcmP_Ow/zh-cn_image_0000002834384263.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/1x9fSUHTRdyT6e98kbV49w/zh-cn_image_0000002838482973.png)
  
 案例一：动态导入某个类，类定义的地方被混淆，导入类名时却没有混淆，导致报错
  
@@ -779,7 +779,7 @@ person["m"] = 20;
  
 工程的目录结构如下图所示，模块library1的外层还有目录"directory"，开启文件名混淆后，"directory" 被混淆为f12，导致路径找不到。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OdCr5AI6SZuIGfjy9P1Xpw/zh-cn_image_0000002805984572.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/0uvDsUNxRBKWmJqO9SnS2Q/zh-cn_image_0000002810363046.png)
  
 解决方案：
  

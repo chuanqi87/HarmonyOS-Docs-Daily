@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Zuz7OMoAQwC6iBeEYKZUZA/zh-cn_image_0000002834386101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/C-tUD6MwSEaUv2JwCKz56w/zh-cn_image_0000002810364882.png)
      
       
 -        
@@ -79,7 +79,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/dn-bSozqS3q3KNTXFs10lQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/rHFNYbb9TzS84Ll5IJOPxg/note_3.0-zh-cn.png)       
        
 Mali系列GPU不支持采集GPU性能信息，调用订阅和查询设备状态信息接口时无法获取设备GPU性能信息。
       
@@ -152,7 +152,7 @@ target_link_libraries(entry PUBLIC libgame_performance.z.so)
      
 导入相关模块后，需先调用[HMS_GamePerformance_Init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-game-performance#hms_gameperformance_init)接口对游戏场景感知进行初始化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/AzRO7VItSB26Xb7lPT4zEQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/6Z3VlLflSyyt6_-HO2LxFw/note_3.0-zh-cn.png)       
        
 HMS_GamePerformance_Init接口是调用其他接口的前提，如果未初始化或初始化失败，将无法调用其他接口。
       
@@ -242,7 +242,7 @@ static void onThermalLevelChanged(GamePerformance_DeviceInfo *deviceInfo, void *
 // 注册回调
 void registerCallback() {
     // 按需订阅设备信息类型
-    int size = 2; // 订阅的设备信息类型的数量，即下文array数组的长度
+    int size = 3; // 订阅的设备信息类型的数量，即下文array数组的长度
     GamePerformance_DeviceInfoType **array =
         (GamePerformance_DeviceInfoType **)malloc(sizeof(GamePerformance_DeviceInfoType *) * size);
     if (array == NULL) {
@@ -250,11 +250,13 @@ void registerCallback() {
     }
     array[0] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
     array[1] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
-    if (!array[0] || !array[1]) {
+    array[2] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
+    if (!array[0] || !array[1] || !array[2]) {
         // 异常处理
     }
     *(array[0]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_GPU;
     *(array[1]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_THERMAL;
+    *(array[2]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_CPU;
     void *userData = (void *)"mydata"; // 用户自定义任意类型，callback透传返回
     GamePerformance_ErrorCode ret =
         HMS_GamePerformance_RegisterThermalLevelChangedCallback(array, size, onThermalLevelChanged, userData);
@@ -560,6 +562,6 @@ HMS_GamePerformance_DestroyThermalInfo(&thermalInfo);
 HMS_GamePerformance_DestroyThermalInfoQueryParameters(&parameters);
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/FOD0tcC5S2yqbNJDNl_UdA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/D10KCklmTgevu6euJmbmPg/note_3.0-zh-cn.png)       
        
 查询温度变化趋势需要历史数据作为计算依据，调用[HMS_GamePerformance_QueryThermalInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-game-performance#hms_gameperformance_querythermalinfo)接口时请保证设备已启动至少一分钟，否则会返回1010300003错误。

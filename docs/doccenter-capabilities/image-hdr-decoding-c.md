@@ -57,7 +57,7 @@ HDR图片解码主要包含以下流程：
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/kRJccs4hQLeexhu08yNXXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ccJUDQ0FQm-Bo1YvyWrAmw/note_3.0-zh-cn.png)       
        
 HDR解码结果受图片格式、图片元数据、设备能力、解码参数和内存类型等因素影响。源图为HDR图片时，解码结果不一定始终为HDR；当设备或参数不满足条件时，可能回退为SDR结果。
       
@@ -117,7 +117,7 @@ target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so libpixel
 -        
 定义HDR图片解码相关类，用于保存ImageSource、PixelMap、Picture和解码结果信息。
        
-```C
+```
 class ImageHdrColorSpaceNative {
 public:
     OH_ImageSourceNative *source = nullptr;

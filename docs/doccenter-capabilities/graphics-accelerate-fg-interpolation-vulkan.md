@@ -9,7 +9,7 @@
      
 基于Vulkan图形API平台，超帧内插模式的主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/pq3gt3xyS_i-ek3X10rKjA/zh-cn_image_0000002805986200.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/DDctKMgGQl2BukAIf4JSVw/zh-cn_image_0000002838524569.png)
      
       
 -        

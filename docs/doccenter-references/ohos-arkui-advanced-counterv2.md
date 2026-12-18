@@ -8,7 +8,7 @@ CounterV2组件用于精确调节数值，包含列表型、紧凑型、数值�
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以通过该组件更灵活地控制CounterV2的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/18G1_Z5bT92zauUl_TZcsw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/tsJLbkSgSAamZ5P6KyV6xg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -375,7 +375,7 @@ CounterV2InlineStyleOptions定义了数值内联型CounterV2的属性和事件�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/FL0M7TUmRoi5F1boIxMv_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/JLX7jAdvQQCg1yjUyqBc0w/note_3.0-zh-cn.png)       
        
         
 - min应小于等于max。若min大于max，则按max处理。
@@ -662,7 +662,7 @@ struct ListCounterExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/0OHzWv3nRRSUXIZrbpLEsw/zh-cn_image_0000002834387507.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/MocWgPmNR4OgFS4yYAQ0rg/zh-cn_image_0000002810366280.gif)
     
     
      []()[]()     
@@ -698,7 +698,7 @@ struct CompactCounterExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/SBNCy7u5TEGtM4r12HSjzw/zh-cn_image_0000002805987818.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/g_q7HFtxQBC_r2vW9US8Ww/zh-cn_image_0000002838526179.gif)
     
     
      []()[]()     
@@ -737,7 +737,7 @@ struct NumberStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/fLdmL36GQVSmP-gDAf3ZzQ/zh-cn_image_0000002834467507.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/gcaMZyYdQZaeOtUHH2JPMA/zh-cn_image_0000002810526276.gif)
     
     
      []()[]()     
@@ -772,7 +772,7 @@ struct DateStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/2zQpylYQREaX1cdeojs-Tg/zh-cn_image_0000002806147754.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ecvigy36TUyN_n19K6DC6A/zh-cn_image_0000002838486209.gif)
     
     
      []()[]()     
@@ -862,4 +862,4 @@ struct CounterPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/a4miAXtMSjqq85Wbjzx0Yg/zh-cn_image_0000002834387509.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/eaUpwFN3TJum908bTgsRCA/zh-cn_image_0000002810366282.png)

@@ -11,7 +11,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/ODU-ZxvYQbWI3fa7HxRWuA/zh-cn_image_0000002805986210.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/p6fy-PYhSZSkMdCdfrpZrw/zh-cn_image_0000002838524579.png)
      
       
 -        
@@ -103,7 +103,7 @@
        
 在ets目录下新建extensionability文件夹及AssetAccelExtAbility.ets文件，导入assetDownloadManager模块、AssetAccelerationExtensionAbility模块及相关模块，同时新增AssetAccelExtAbility类继承AssetAccelerationExtensionAbility。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ABCzq7VgRn6fZpJMJs6w8Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/TQpg_LTsSVu9YtqO2IyP3w/note_3.0-zh-cn.png)         
          
 针对AssetAccelerationExtensionAbility接口调用限制，详细请参考API中的[约束限制](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/graphics-accelerate-extensionability#约束限制)。
         
@@ -125,7 +125,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 -          
 游戏实现[onDownloadWithAppControl](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/graphics-accelerate-extensionability#ondownloadwithappcontrol)方法，调用应用自身下载器下载资源包。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/MGEh_cO8TCmx1LREPyHZFA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/mVqzWS83S5ujirnbDheu_A/note_3.0-zh-cn.png)           
            
 若接口需要使用common.Context类型的上下文，可以从this.context中获取类型为common.ExtensionContext的上下文对象。
           

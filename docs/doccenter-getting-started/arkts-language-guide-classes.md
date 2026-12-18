@@ -89,7 +89,7 @@ console.info(`${user.getInfo()}`);
  
 方法与独立函数的差异
  
-方法依附于类，可通过this访问实例状态和私有成员；独立函数不依附类，无法访问实例状态。方法还支持访问修饰符控制可见性。
+方法依附于类，可通过this访问实例状态和私有成员；独立函数不依附类，无法访问实例状态。方法还支持用访问控制修饰符限定可见性。
  
 ```TypeScript
 // 独立函数：不依附于类
@@ -1121,7 +1121,7 @@ let sbResult: string = sb.append('Hello').append(', ').append('World').toString(
 console.info(`${sbResult}`); // 'Hello, World'
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/JMA4jtxOQpO_abPzJyrVow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/LpsEotAcTQaNeH54lzMQjQ/note_3.0-zh-cn.png) 
  
 this作为参数类型（如sameAs(other: this)）同样不支持，使用显式类名作为参数类型替代。
   
@@ -1131,7 +1131,7 @@ this作为参数类型（如sameAs(other: this)）同样不支持，使用显式
 []()[]()
 #### 类的访问控制
 
-访问修饰符控制类成员的可访问性，保护内部数据：public、private、protected控制可见性，readonly控制可写性，二者可正交组合覆盖常见封装需求（如public readonly表示外部只读、private readonly表示内部只读）。
+访问控制修饰符控制类成员的可访问性，保护内部数据。public、private、protected控制可见性，readonly控制可写性，两类可自由组合，覆盖常见封装需求（如public readonly表示外部只读、private readonly表示内部只读）。
  
   
 []()[]()
@@ -1471,7 +1471,7 @@ console.info(`${point1.x} ${point1.y}`);  // 0 0
 console.info(`${point2.x} ${point2.y}`);  // 10 0
 console.info(`${point3.x} ${point3.y}`);  // 10 20
 
-class Color {
+class RGBColor {
   public red: number;
   public green: number;
   public blue: number;
@@ -1492,11 +1492,11 @@ class Color {
   }
 }
 
-let color1: Color = new Color('#FF0000');
-let color2: Color = new Color(255, 128, 0);
+let color1: RGBColor = new RGBColor('#FF0000');
+let color2: RGBColor = new RGBColor(255, 128, 0);
 ```
  
-参数属性：ArkTS不支持在构造函数参数前添加访问修饰符来自动声明属性（参数属性语法），需显式声明属性并在构造函数中赋值。
+参数属性：ArkTS不支持在构造函数参数前添加访问控制修饰符来自动声明属性（参数属性语法）。需显式声明属性并在构造函数中赋值。
  
 ```TypeScript
 class ExplicitPoint {

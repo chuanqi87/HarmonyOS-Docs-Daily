@@ -17,19 +17,19 @@
      
 图1 单栏（NavigationMode.Stack）效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/9kZ65MZSQ5yhthXMgxkPNg/zh-cn_image_0000002834384543.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/5AznqSilTYqfDzbGkOGVgA/zh-cn_image_0000002838483253.png)
      
 图2 分栏（NavigationMode.Split）效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/GvyiRJBtQcil3G-rLyLKlg/zh-cn_image_0000002805984850.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/3OPDDB0tRCGoIT4zlj0EEg/zh-cn_image_0000002810363326.png)
      
 图3 自适应（NavigationMode.Auto）效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/OnIYx63qTV6DVw_RjJ7AMw/zh-cn_image_0000002834464537.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ve_ddq-GTJaD-C16HbsDlQ/zh-cn_image_0000002838523225.gif)
      
 图4 根据高宽比自适应（NavigationMode.AUTO_WITH_ASPECT_RATIO）效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Cm1kzLkIRpWPQA0lkjKR3g/zh-cn_image_0000002806144786.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XMyqPdXwR5uylnQi1hwZaw/zh-cn_image_0000002810523322.gif)
     
     
      []()[]()     
@@ -41,21 +41,21 @@ NavBarPosition.Start
      
 图5 系统语言为LTR时NavBarPosition.Start效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/wSUFxWTjQhaInO-0UmRqUg/zh-cn_image_0000002834384545.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/Rvyou0mHQGiZRKn4ZVyeaQ/zh-cn_image_0000002838483255.png)
      
 图6 系统语言为RTL时NavBarPosition.Start效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/zly7iqnpTDOEgBb07SaouQ/zh-cn_image_0000002805984852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/iNJOAR_SRI6cOtDRtHD50w/zh-cn_image_0000002810363328.png)
      
 NavBarPosition.End
      
 图7 系统语言为LTR时NavBarPosition.End效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/4IK9rsOFTemh4dKE12CLsw/zh-cn_image_0000002834464539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/7tY9hR6vTR2YddRD27zG2A/zh-cn_image_0000002838523227.png)
      
 图8 系统语言为RTL时NavBarPosition.End效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/qI7yvQ5HRYSr1jANxWZWkQ/zh-cn_image_0000002806144788.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/UazyMdXtTuaHr1aH2iu8pw/zh-cn_image_0000002810523324.png)
     
     
      []()[]()     
@@ -65,11 +65,11 @@ NavBarPosition.End
      
 图9 enableDragBar为false效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Hcoqq9TDQ7SeYoSSphubug/zh-cn_image_0000002834384547.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/4YxNVHPTQyyBdQw_lCmLBA/zh-cn_image_0000002838483257.png)
      
 图10 enableDragBar为true
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/rRo1y2UXRsuE0oKpNFlIsw/zh-cn_image_0000002805984854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/nxIi2N8sRNOv4M02eJyfZg/zh-cn_image_0000002810363330.png)
     
     
      []()[]()     
@@ -256,4 +256,4 @@ struct Index {
      
 图11 运行效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/qPqOSGP6REqw2lt1zV8KWw/zh-cn_image_0000002834464541.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LnNOKLjSQvmTj8N4hzdSIw/zh-cn_image_0000002838523229.gif)

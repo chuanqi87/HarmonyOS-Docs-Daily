@@ -6,7 +6,7 @@
 
 基础容器，用作页面结构的根节点或将内容进行分组。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/22j5fROqQpSGDVc6U5vt4w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/_FsllR_1RNG839P-_r4EBQ/note_3.0-zh-cn.png) 
  
 该组件从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -226,7 +226,7 @@ Flex样式
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/n90pv3fSTbiXcnE5E7Cylg/zh-cn_image_0000002806148022.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/EK0WBAnNTqKoz2yDxTTzUg/zh-cn_image_0000002838486475.png)
   
 
 - 
@@ -276,4 +276,4 @@ Flex Wrap样式
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/geCHqoJaS7ioczMPCk08bA/zh-cn_image_0000002834387777.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/M1-7Y-lCTUiQgi4IKAECNg/zh-cn_image_0000002810366548.png)

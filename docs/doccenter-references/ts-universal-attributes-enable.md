@@ -6,7 +6,7 @@
 
 禁用控制用于设置组件是否可交互。组件可交互状态下可以响应[点击事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click)、[触摸事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch)、[拖拽事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop)、[按键事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-key)、[焦点事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-focus-event)、[鼠标事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-mouse-key)、[轴事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-axis)、[悬浮事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-hover)、[无障碍悬浮事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-accessibility-hover-event)、[手势事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-gesture-settings)、[焦点轴事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-focus-axis)和[表冠事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-crown)；组件不可交互状态下不响应上述操作，适用于需要临时阻止用户交互的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/oZVYQiWqSv-YYicOSvtnrw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ra6VR2WHQfS2p282XXCayg/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -74,4 +74,4 @@ struct EnabledExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Kc0ZSdMJRYy56Ytgq9cucg/zh-cn_image_0000002834466821.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/fWsEDN_XS5azr7Je65o9Sw/zh-cn_image_0000002810525596.gif)

@@ -9,7 +9,7 @@
 
 开发者可以通过该接口完成对账单离线表单文件的下载。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/uq8OzD1cQ9O7Ahct1KfgkA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/NEx9EEmVTCq5J3ulHY9pbg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -95,7 +95,7 @@ Request Query
 []()[]()
 #### 请求示例
 
-```json
+```http
 GET /api/v1/partner/bill/trade-bill/downloadInfo?billDate=20221010 HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151520201971407","time":1684135220018,"authId":"120291744647139***","headerSign":"qnZUnn7I+tI1HTaOEV3jJAPbTVYpV+j/KWs********************e/VDQ2LXeZFqtk/wU2A14dsRr1bZxIhSA+85LSmZd3YkzZwJlmZpgXA0oHptyUM=","bodySign":"lpFEmBEE4Ds5SgmW5oKq7VXVmVZg8YRwK1LZe/9L6I/yJ/fr1Pe1RaX+********************eoFGxFyzqYAFHwCTqwmJKQzK9GM2xCp60RM="}
@@ -139,7 +139,7 @@ Response Body
 []()[]()
 #### 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

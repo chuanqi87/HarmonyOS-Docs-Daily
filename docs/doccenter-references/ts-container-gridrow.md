@@ -10,7 +10,7 @@
     
 支持根据设备尺寸和断点动态调整列数与间距，实现响应式布局。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/jec42NzbT-S5sDdg-KDszg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/81_7UqwFTBKpNXb9kZg7sA/note_3.0-zh-cn.png)      
       
 该组件从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -398,7 +398,7 @@ columns: {md:4, lg:8} // 等于配置 columns: {xs:4, sm:4, md:4, lg:8, xl:8, xx
      
 栅格元素排列方向。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/0OrTsBTnQOWO8XFLPBSGSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/dL6j9kwzQv2CqK-A1XMa1A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -420,7 +420,7 @@ columns: {md:4, lg:8} // 等于配置 columns: {xs:4, sm:4, md:4, lg:8, xl:8, xx
 -          
 例：Item1: GridCol({ span: 6 })， Item2: GridCol({ span: 8, offset:11 })。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ExKeiRq4QGWLcmP78ucIOg/zh-cn_image_0000002834466913.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/F5iCCxYBQMW16leb0WNOGQ/zh-cn_image_0000002810525686.png)
         
        
       
@@ -498,7 +498,7 @@ onBreakpointChange(callback: (breakpoints: string) => void)
      
 断点发生变化时触发回调。回调函数接收到的breakpoints参数表示当前断点值（取值为"xs"、"sm"、"md"、"lg"、"xl"、"xxl"），开发者可在回调中根据断点值执行相应的UI布局调整或业务逻辑处理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/IvXXgXeIRFumN-bV05wf9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/zXGSs6dQRx6oJ4wirCmCOQ/note_3.0-zh-cn.png)       
        
         
 - 当[断点参照物](#breakpointsreference枚举说明)设置为BreakpointsReference.ComponentSize时，不要在onBreakpointChange回调中动态修改GridRow组件的[padding](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#padding)或[margin](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#margin)属性值，否则可能导致组件尺寸计算循环触发、布局抖动或渲染性能下降。
@@ -564,7 +564,7 @@ struct GridRowExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ZV2NI7UIQeW2hWIeDdORyg/zh-cn_image_0000002806147158.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/qqJKDidUQm6EQLL7vTfJJg/zh-cn_image_0000002838485619.png)
     
     
      []()[]()     
@@ -634,4 +634,4 @@ struct GridRowExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/QBHEyxshReSQak4gFH3d-g/zh-cn_image_0000002834386919.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/19usCGxNS9qfCUWRXvVENA/zh-cn_image_0000002810365692.png)

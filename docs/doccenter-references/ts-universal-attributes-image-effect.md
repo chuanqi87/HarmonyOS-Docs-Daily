@@ -6,7 +6,7 @@
 
 设置组件的模糊、阴影、球面效果以及设置图像效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/s5Xzsr_PR0uic4K0KLaheQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/yT8Y2CkKQN-fLCiQgfqjvQ/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -1099,7 +1099,7 @@ renderGroup(isGroup: Optional<boolean>): T
  
 设置是否组成节点组。节点组表示当前组件和子组件组成的子树先在离屏画布中渲染，再与父组件融合绘制。设置为节点组后，系统会缓存绘制结果，提升性能。但如果节点组内的组件频繁更新，缓存失效，可能导致性能下降。此外，设置为节点组后，当前组件的不透明度不为1时，绘制效果可能有差异。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/E-bmh6RKQDe-f31sDVRV7Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/LhYbKm0vT_iG1PfvT9Dn3A/note_3.0-zh-cn.png) 
  
 与[freeze](#freeze12)不同，renderGroup在缓存绘制结果后仍允许内部属性更新（更新时缓存失效），适用于组件需要动态更新的场景；freeze则完全停止内部属性更新，适用于组件内容稳定不需要更新的场景。
   
@@ -1923,7 +1923,7 @@ API版本26.0.0之前，设置小于0的值时，按值为0处理，此时不绘
 
 混合模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/cAeSzVE5TlaieR0QLRqO4g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/kOz4GEshS1u4rCS5wpR6rA/note_3.0-zh-cn.png) 
  
  blendMode枚举中，s表示源像素，d表示目标像素，sa表示源像素透明度，da表示目标像素透明度，r表示混合后像素，ra表示混合后像素透明度。
   
@@ -2111,7 +2111,7 @@ type FractionStop = [ number, number ]
 
 定义背景图选项。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/ibEurvSsRiaPnA_OzG4ZVg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/tJp6liUbTVOIYzYwa-qtRw/note_3.0-zh-cn.png) 
  
  背景图片的同步加载可能会带来潜在性能问题，详情可见[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#image-1)中说明。
   
@@ -2151,7 +2151,7 @@ freeze(value: boolean): T
  
 设置当前控件和子控件是否整体离屏渲染绘制后重复绘制缓存，不再进行内部属性更新。当freeze设置为true时，组件属性更新将被冻结；若需恢复属性更新，需先将freeze设置为false。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/9PsTfPRBRI-hRDp_reyI-Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/4WtWqshWQIyGVgydetan8g/note_3.0-zh-cn.png) 
  
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -2197,7 +2197,7 @@ freeze(freeze: Optional<boolean>): T
  
 设置当前控件和子控件是否整体离屏渲染绘制后重复绘制缓存，不再进行内部属性更新。当freeze设置为true时，组件属性更新将被冻结；若需恢复属性更新，需先将freeze设置为false。与[freeze](#freeze12)相比，freeze参数新增了对undefined类型的支持。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/E0Tn0ktbQGqoqgahqrzL1A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/CFyNhz2mTquHIMlrV_XM7Q/note_3.0-zh-cn.png) 
  
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -2245,7 +2245,7 @@ systemMaterial(material: SystemUiMaterial | undefined): T
  
 设置组件的系统材质。不同系统材质对应不同的属性影响效果，该接口可以影响背景色[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)、边框颜色[borderColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#bordercolor)、边框宽度[borderWidth](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#borderwidth)、阴影[shadow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-image-effect#shadow)、材质层滤镜[materialFilter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-filter-effect#materialfilter23)效果，影响的属性与设备材质等级相关，参考[ImmersiveMaterial](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uimaterial#immersivematerial)。使用示例请参考[示例1（设置沉浸式系统材质）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uimaterial#示例1设置沉浸式系统材质)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/d5XphMpvQaWNji9b75VC4w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/504VohwqQS-Kz8bh-Iw6Fw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -2477,7 +2477,7 @@ struct ImageEffectsExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/OKH2BRekR8ys-egL0sufNQ/zh-cn_image_0000002805987120.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Glgcj7gXR92jqxGMnDszeQ/zh-cn_image_0000002838525483.png)
  
   
 []()[]()
@@ -2509,7 +2509,7 @@ struct LinearGradientBlurExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NH3sKrUCR8C1vq_gbUX6Nw/zh-cn_image_0000002834466805.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/pHSbNPGATb2BqkHEZQ8ilQ/zh-cn_image_0000002810525580.png)
  
   
 []()[]()
@@ -2564,7 +2564,7 @@ struct RenderGroupExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/_GfOd2rgRkygGyVlb-Lm1w/zh-cn_image_0000002806147052.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/WB5IUKxQSBemy5JIVKxtGA/zh-cn_image_0000002838485513.png)
  
   
 []()[]()
@@ -2609,7 +2609,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/WgQaXSiMSnuyhiuWFFmIDQ/zh-cn_image_0000002834386813.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Rqo2ZDmmQwughUC5px3-Pg/zh-cn_image_0000002810365586.png)
  
   
 []()[]()
@@ -2651,7 +2651,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/qPdYs606SEqctSlr4SqQ6Q/zh-cn_image_0000002805987122.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/RnSEKco0TwOb0Qn4vAajjQ/zh-cn_image_0000002838525485.png)
  
   
 []()[]()
@@ -2749,7 +2749,7 @@ struct UseShadowBatchingExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/VZRVQ5mxRsaDGWwEDe0E4g/zh-cn_image_0000002834466807.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/X5m1KhFFTDivSWcAzpNUFQ/zh-cn_image_0000002810525582.png)
  
   
 []()[]()
@@ -2784,11 +2784,11 @@ struct SphericalEffectExample {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/86AZn3j3TVm3spwcNyhGyA/zh-cn_image_0000002806147054.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/8pyuhPYUQG-cqKSWmo5wow/zh-cn_image_0000002838485515.png)
  
 去掉sphericalEffect的设置，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/MaAk1mQoT1iXg-5xpxAfxw/zh-cn_image_0000002834386815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/KR94DCOhQ1qXQovoX6IqUg/zh-cn_image_0000002810365588.png)
  
   
 []()[]()
@@ -2817,15 +2817,15 @@ struct LightUpExample {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/P19NE_kBTIa6u-oFXfELQg/zh-cn_image_0000002805987124.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/pQGZHaDjQguGBf6AiAbW3w/zh-cn_image_0000002838525487.png)
  
 修改lightUpEffect参数值为0.2：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/cuqGC7JVTVmQO0lu9OvUVw/zh-cn_image_0000002834466809.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/il7Hl8uhT3eJ4nfvcCjJIg/zh-cn_image_0000002810525584.png)
  
 去掉lightUpEffect的设置，效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/HHEqEve_Smu6fDkuYV_qdQ/zh-cn_image_0000002806147056.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/7ThXihBFQciRJcmaXwmAug/zh-cn_image_0000002838485517.png)
  
   
 []()[]()
@@ -2860,11 +2860,11 @@ struct PixelStretchExample {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/TM0Ycn--R9CujzrKJvV2MA/zh-cn_image_0000002834386817.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/L9Ub0MUNTNmR1qauSenhFA/zh-cn_image_0000002810365590.png)
  
 去掉pixelStretchEffect的设置，原图效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/0EwbdgTJTES1tWjVpWxe7w/zh-cn_image_0000002805987126.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/nZgiHd-URN66vhTj6icgRg/zh-cn_image_0000002838525489.png)
  
   
 []()[]()
@@ -2896,7 +2896,7 @@ struct Index {
  
 效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/sluLhEarSAeJNNFLNXTW_A/zh-cn_image_0000002834466811.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/gsYZIxvqQtGCw1f3sMTr3w/zh-cn_image_0000002810525586.png)
  
   
 []()[]()
@@ -2962,4 +2962,4 @@ struct DoubleSided {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/TpMhMle4S_SX69fcvY9QFg/zh-cn_image_0000002806147058.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/uErHJAG2SjqfC194UCqb0w/zh-cn_image_0000002838485519.gif)

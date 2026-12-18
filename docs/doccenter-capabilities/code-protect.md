@@ -4,7 +4,7 @@
 # 应用加密
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/LiII9tYBQD6Ou33kxSBcUw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/A0YBL9gRQRWpFD9HDkgkNg/caution_3.0-zh-cn.png) 
  
 应用加密特性可以有效提高应用代码文件逆向分析的难度，但应用代码防逆向是一个持续攻防对抗的过程，如对代码文件保护有更高的要求，需要结合其他安全加固措施，进一步提高逆向分析应用的难度。
   
@@ -15,7 +15,7 @@
 
 为了保护应用代码安全，保护开发者的核心资产，HarmonyOS提供了端到端的应用代码保护机制，该机制以系统安全为基础，构建内核级应用生命周期内的代码安全保护能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/GkPptnEpQJmxCDDX3RaZSw/zh-cn_image_0000002805985738.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/4S_1aKGERXmywf6fBe7zng/zh-cn_image_0000002838524111.png)
  
 开发者向应用市场提交上架申请，上传应用包后可[选择是否加密](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-app-choose-pkg-0000002278981434)。
  
@@ -53,7 +53,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/wisW4tVgSBKx4AiPDg3o8Q/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/9S0kCVEBSwqBhGGLtgk_bQ/caution_3.0-zh-cn.png) 
  
 应用加密后的影响已经进行过系统级的优化，在部分优化后的版本上应用加密前后的性能与包体大小几乎无变化。
   
@@ -71,7 +71,7 @@
 
 应用加密特性在应用上架时加密，应用运行时按需解密。安全增强的同时，确保开发者、消费者无感的安全体验，避免应用开发者适配工作，保障用户无感的纯净安全体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/D9emGGDMTDWod8LEJzeZLg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Q4RFwgm0TUGqKty0q5yzLw/caution_3.0-zh-cn.png) 
  
 当前ArkTS卡片服务对应的widgets.abc文件暂不支持加密服务。
   
@@ -117,7 +117,7 @@ A1：应用加密特性可以有效提高应用代码文件逆向分析的难度
 - 
 Q2：如果不使用代码加密能力，还能采取什么手段来保护应用代码资产？
   
-A2：使能混淆能力、使能三方安全加固能力等，请参考[应用资产保护设计-保护应用代码场景](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-app-asset-protection-design#section24320461547)。
+A2：使能混淆能力、使能三方安全加固能力等，请参考[应用资产保护设计-保护应用代码场景](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-app-asset-protection-design#保护应用代码场景)。
   
 
 - 

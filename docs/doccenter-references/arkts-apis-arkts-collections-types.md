@@ -4,11 +4,17 @@
 # Types
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/4q2UeSL0Q4GCmF2RSXH-cg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/MH5-A9l2Q1ya4ZrwXQ6ExQ/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+  
+
   
 
   
@@ -149,9 +155,9 @@ ArkTS Array断言函数类型，被Array类的[retainAll](https://developer.huaw
  
 起始版本： 26.0.1
  
-模型约束：此类型仅可在Stage模型下使用。
+模型约束： 此类型仅可在Stage模型下使用。
  
-元服务API：从API版本26.0.1开始，该接口支持在元服务中使用。
+元服务API： 从API版本26.0.1开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  

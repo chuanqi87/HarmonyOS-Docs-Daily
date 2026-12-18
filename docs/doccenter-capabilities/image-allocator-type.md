@@ -73,7 +73,7 @@ DMA_ALLOC允许GPU直接访问解码后数据，减少了内存复制带来的�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/gWj-DwG9T8Gtf0ahnlTH9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/fU8LDClhRviM2wmwNxKBdw/note_3.0-zh-cn.png)       
        
 开发者在使用DMA_ALLOC时，必须关注stride（步幅）与图片宽度的差异，并在数据读取、解析、送显前进行对齐处理。
       
@@ -113,7 +113,7 @@ stride（步幅）描述了图片在内存中每一行像素数据的存储宽�
 - 当stride值大于等于图片宽度时，系统会自动补齐填充数据（padding）。
      
      
-stride的值可以通过[getImageInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#getimageinfo-1) 接口获取。
+stride的值可以通过[getImageInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#getimageinfo-1)接口获取。
      
       
 -        
@@ -205,7 +205,7 @@ JPEG等格式的图片在硬件解码时，解码器可直接输出YUV格式数�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/vqPAJuNhSq-ydTMyACkOPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/AIuk-O9ATNm_QtZZvhvLVA/note_3.0-zh-cn.png)       
        
         
 - SVG格式和TIFF格式的图片不支持解码为YUV像素格式。

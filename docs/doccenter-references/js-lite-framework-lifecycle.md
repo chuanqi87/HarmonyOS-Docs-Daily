@@ -27,7 +27,7 @@
 
 在页面JS文件中可以定义如下页面生命周期函数：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/aQ0qeT_eRdWdp5kxDCGXfw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/FzWsC7KoRom-GRpSSac4sw/note_3.0-zh-cn.png) 
  
 请注意不要在生命周期函数中执行复杂耗时操作，以避免影响页面切换性能。
   
@@ -65,4 +65,4 @@
 - 页面从后台运行恢复到前台：onShow()
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/FaOYC9_vS6inPnAfEjPD5g/zh-cn_image_0000002806147948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/qM8L7P9wSdW7kmFOnDMpMA/zh-cn_image_0000002838486401.png)

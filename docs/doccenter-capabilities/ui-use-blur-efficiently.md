@@ -41,7 +41,7 @@
 []()[]()
 #### [h2]系统渲染工作流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/8JRtfffFQIi8SNN3ELXwMA/zh-cn_image_0000002805985268.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/UjLyU13hSkeX97Fkm8duZw/zh-cn_image_0000002810363746.png)
  
 RenderService (RS) ：系统渲染服务进程，接收来自于其他系统服务进程（如桌面进程）及用户进程（如应用）的自渲染图层及ArkUI控件绘制指令，进行统一的组合以及渲染控制。其渲染动作会调用CPU/GPU等通用计算器件进行。
  
@@ -49,7 +49,7 @@ RenderService (RS) ：系统渲染服务进程，接收来自于其他系统服�
 []()[]()
 #### [h2]RS模糊缓存工作流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/j8zmSVHHQFuQIXfFfyH3CQ/zh-cn_image_0000002834464955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/tDHxV1A7RTSFw9cHKYSZqA/zh-cn_image_0000002838523645.png)
  
 RenderThread (RT) ：渲染线程，RS进程划分为主线程和RT线程，RT线程负责接收各种渲染参数，渲染各种图像效果并上屏。
  
@@ -71,7 +71,7 @@ RenderThread (RT) ：渲染线程，RS进程划分为主线程和RT线程，RT�
  
 效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/uxcBliT3Qy-5VeCA3aW8pQ/zh-cn_image_0000002806145206.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Hg_n2IW4RWCUNICpSrxlMg/zh-cn_image_0000002810523742.png)
  
   
 []()[]()
@@ -81,11 +81,11 @@ RenderThread (RT) ：渲染线程，RS进程划分为主线程和RT线程，RT�
  
 （1）方式1：直接设置AdaptiveColor.AVERAGE取色。此方式需要RS在CPU计算阶段，先用GPU绘制一遍取色区域，然后再计算区域平均颜色值。优点：开发方式简单，适合轻负载应用使用。缺点：性能较低。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/BS75MwxATpuQryXuWqemmA/zh-cn_image_0000002834384963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/_2y0KOaqSIyRD4YxPwEOTQ/zh-cn_image_0000002838483677.png)
  
 （2）方式2：创建ColorPicker取色。此方式先使用EffectKit接口创建ColorPicker进行取色，再赋值给模糊参数中的color属性。优点：由于绘制取色区域的过程在应用层进行，所以性能有所提升，适合静态模糊场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/GAFjcReRSqOC_LspdSHnyQ/zh-cn_image_0000002805985270.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/lIOoLBcqQamX9bH2EyubYQ/zh-cn_image_0000002810363748.png)
  
   
 []()[]()
@@ -208,9 +208,9 @@ export struct ColorPickerMode {
  
 测试使用两种取色方式绘制背景模糊效果的单帧渲染耗时，最终使用DevEco Studio内置的Profiler中的帧率分析工具Frame抓取绘制背景模糊时的性能差异。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/hjvDxnI3S--N9jkceQudWA/zh-cn_image_0000002834464957.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/ZyyDocUDTsqKY9-0eXfF0w/zh-cn_image_0000002838523647.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/L04gSNNpReqpWxGVijj1GA/zh-cn_image_0000002806145208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/FBzSb5gPQFajXEyb_WProw/zh-cn_image_0000002810523744.png)
  
 如上图所示，通过RenderFrame（执行GPU绘制）标签可以看出，使用ColorPicker取色的单帧平均耗时为5.650ms；而直接设置背景模糊的接口参数为AdaptiveColor.Average的单帧平均耗时为9.400ms。
  
@@ -224,7 +224,7 @@ export struct ColorPickerMode {
 
 如果需要在背景模糊场景使用混合模式，需要结合实际场景选择合适的混合模式，才能得到预期的效果。以下是同一场景下使用两种不同的方式实现的效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/M11EStjNQcm9b8D0lDIXwA/zh-cn_image_0000002834384965.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/a1Ca3VLmRMydhntoHgkSyQ/zh-cn_image_0000002838483679.png)
  
   
 []()[]()
@@ -238,7 +238,7 @@ BlendMode的类型有两种：一种是FAST类型，另一种是OFFSCREEN类型�
  
 两种类型的差异见下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/03jUWKbAQtWsIsfKH7k5Sw/zh-cn_image_0000002805985272.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/J1GzbcD8S2OHXycSaN6O7w/zh-cn_image_0000002810363750.png)
  
   
 []()[]()
@@ -248,7 +248,7 @@ BlendMode的类型有两种：一种是FAST类型，另一种是OFFSCREEN类型�
  
 预期效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/wHf8hBrGQ-SEnWq8bnNklg/zh-cn_image_0000002834464959.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/dN83dYPSTYyY8Dj95Jdw6g/zh-cn_image_0000002838523649.png)
  
 设置blendMode为FAST类型使各个图层的效果按顺序进行混合，所以可以实现预期的效果。
  
@@ -298,7 +298,7 @@ export struct FastMode {
  
 如果使用OFFSCREEN方式，将得到非预期的效果：背景模糊对背景图片进行模糊，而后与地图的图层进行效果混合。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/dS9IhFaLTvWN0pnyWEjQ8w/zh-cn_image_0000002806145210.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/InC6vu18TwqQlmaLkUCwYg/zh-cn_image_0000002810523746.png)
  
 设置blendMode为OFFSCREEN类型会创建离屏画布，而模糊处理过程需要对背景进行截图，当离屏画布未完成绘制回到屏幕上时，模糊流程已经进行了背景的截图并绘制，所以混合后的效果非预期。
  

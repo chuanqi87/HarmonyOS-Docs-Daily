@@ -19,7 +19,7 @@
  
 在菜单配置文件中，开发者可以定义应用注册的右键菜单项及其响应行为，用于声明当前HAP的右键菜单配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/XbvUtcouTGugoDJV8c6WhQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/yyvr642sR1a8rl5-wh2c3Q/note_3.0-zh-cn.png) 
  
 仅支持在entry类型模块中配置。
   
@@ -311,4 +311,4 @@ resources/base/profile路径下的menu.json配置文件示例如下：
  
 效果图如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/yN13sUduSViR4bwfSslJHA/zh-cn_image_0000002834384153.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/NEwZqmEiSzat2RRK-fFklg/zh-cn_image_0000002838482863.png)

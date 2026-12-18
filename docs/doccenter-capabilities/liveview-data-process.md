@@ -24,7 +24,7 @@
 - 
 在“是否已启用”栏勾选“中国”，并在“是否设为默认”栏将中国设置为默认数据处理位置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/8ycnNd8KRzGNTaahcISWTA/zh-cn_image_0000002806146412.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/OJq5MUGESeWzpn90Q-w94w/zh-cn_image_0000002838484879.png)
   
 
 - 
@@ -32,6 +32,6 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/8zQktaLNR1KVQ5VaUDJ_WQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/V-ELh4zVSU6RAFcSQP0Upg/note_3.0-zh-cn.png) 
  
 如果设置的数据处理位置与开发者的服务器位置不一致，或者设置的数据处理位置与应用所服务的用户所在地不一致，都会导致推送消息无法下发。

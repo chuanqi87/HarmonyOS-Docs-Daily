@@ -6,7 +6,7 @@
     
 PDF Kit支持对指定页面添加、删除页眉页脚。页眉页脚信息包含文字、日期和页码等相关内容，并可设置字体大小、颜色和间距等相关样式，具体属性参考[HeaderFooterInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfservice#headerfooterinfo)。如下图：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/nCwBEUDVRTea1Ix0aa1JEQ/zh-cn_image_0000002805986626.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/2buHs8emTSOglonP_RQkbA/zh-cn_image_0000002838524993.png)
     
      []()[]()     
 #### 接口说明
@@ -21,7 +21,7 @@ PDF Kit支持对指定页面添加、删除页眉页脚。页眉页脚信息包�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/u_DPYtFtTyu_GrtgG5woeA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/7njY1Hm6Tgagb2_7uGKmKQ/caution_3.0-zh-cn.png)       
        
 [addHeaderFooter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfservice#addheaderfooter)方法属于耗时业务，需要遍历每一页去添加页眉页脚，添加页面较多时建议放到线程里去处理。
       

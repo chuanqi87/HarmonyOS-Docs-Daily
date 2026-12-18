@@ -23,7 +23,7 @@ MDM应用进程模型继承于普通应用[进程模型](https://developer.huawe
      
 图1 MDM应用进程模型
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/hC8A1MdLTx-ZQKOmlWotTg/zh-cn_image_0000002834465543.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/wGXCMGpHQOW8lGAf-B7TKg/zh-cn_image_0000002810524332.png)
     
     
      []()[]()     
@@ -33,19 +33,19 @@ Admin组件被激活后有独立的进程，支持系统状态变更回调。与
      
 图2 MDM应用处于前台并且已经激活时
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VPZB5-_CQfWjSAF2PFw8vw/zh-cn_image_0000002806145794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/dbWMGuOXQZqEKqUT37MXvQ/zh-cn_image_0000002838484265.png)
      
 图3 存在MDM应用的前台进程和EnterpriseAdmin进程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Zw2Ojq-CRSe4cYuH63g4Vg/zh-cn_image_0000002834385551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/TprlToeBSvWR-lwDU7AOKA/zh-cn_image_0000002810364338.png)
      
 图4 应用主进程停止时，EnterpriseAdmin进程仍然运行
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/OLu2g51USoSHttVNgQVCJA/zh-cn_image_0000002805985862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/l_GBz8cuQkO31j-au0wLEQ/zh-cn_image_0000002838524235.png)
      
 图5 EnterpriseAdmin进程支持系统事件回调
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sGJkcEm4THa9Cqff0SQtZQ/zh-cn_image_0000002834465545.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/gLCrH-G6Rk-aQ01M9vOKkA/zh-cn_image_0000002810524334.png)
      
       
 - onAdminEnabled：当MDM应用的Admin组件被激活时的事件回调。
@@ -81,7 +81,7 @@ Admin组件有不同的激活方式，可以通过不同的接口，例如[admin
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YJwkcLgmThmD-wwZg1TQOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/a_AxMg1CSeiEDbm-2T477g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -109,4 +109,4 @@ MDM管控接口使用[ACL授权](https://developer.huawei.com/consumer/cn/doc/do
      
 图6 EDM服务校验逻辑
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/TNkhOk7DSC2EQGgUUQG5tA/zh-cn_image_0000002806145796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/JZeFveeRSomomYzu3ictEw/zh-cn_image_0000002838484267.png)

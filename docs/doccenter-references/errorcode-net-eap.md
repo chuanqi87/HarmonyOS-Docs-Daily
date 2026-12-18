@@ -4,7 +4,7 @@
 # 扩展认证错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-e4qyHb1TLmVnJfRJbywkw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/FnTFQEagTiGrkRL3ReFOyQ/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)说明文档。
      
@@ -239,15 +239,17 @@ EAP报文处理异常，如报文解析失败、数据格式错误，通过日�
 -        
 回调函数异常，如回调未正确实现或抛出未捕获异常，通过日志关键词过滤replyCustomEapData进行定位分析。
       
+      
+-        
+通信失败，如socket通信异常、连接断开。此原因常见于[startEthEap()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-eap#eapstartetheap)和[logOffEthEap()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-eap#eaplogoffetheap)接口，通过日志关键词过滤startEap或stopEap检查命令是否正常下发。
+      
      
-     
-5.通信失败，如socket通信异常、连接断开。此原因常见于[startEthEap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-eap#eapstartetheap)和[logOffEthEap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-eap#eaplogoffetheap)接口，通过日志关键词过滤startEap或stopEap检查命令是否正常下发。
      
 处理步骤
      
       
 -        
-查看系统日志定位具体异常原因，通过日志关键词过滤supplicant定位EAP报文处理异常，通过日志关键词过滤replyCustomEapData定位回调函数异常；对于[startEthEap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-eap#eapstartetheap)和[logOffEthEap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-eap#eaplogoffetheap)接口触发的通信异常，可通过日志关键词过滤startEap或stopEap进行定位。
+查看系统日志定位具体异常原因，通过日志关键词过滤supplicant定位EAP报文处理异常，通过日志关键词过滤replyCustomEapData定位回调函数异常；对于[startEthEap()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-eap#eapstartetheap)和[logOffEthEap()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-eap#eaplogoffetheap)接口触发的通信异常，可通过日志关键词过滤startEap或stopEap进行定位。
       
       
 -        

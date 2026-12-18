@@ -98,7 +98,7 @@ OH_Drawing_DestroyTypography(typography);
      []()[]()     
 #### [h2]效果展示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/gaE81DLlTBqwqPpBeHMQLQ/zh-cn_image_0000002806146108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/jrWw98NFQ8OkaJmdC8Q7tQ/zh-cn_image_0000002838484577.png)
     
     
      []()[]()     
@@ -185,7 +185,7 @@ OH_Drawing_DestroyTypography(typography);
                
           | BREAK_ALL          | BREAK_WORD        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/V7WgvhsKSrOour1pMIdD9Q/zh-cn_image_0000002834385867.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/1xhKJbcEQHWi51BgCZculQ/zh-cn_image_0000002805986178.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/ojRTHfyGSeCZWwD5jNrWXg/zh-cn_image_0000002810364650.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/H0l7ecuHTJGhPe7WpmpS8w/zh-cn_image_0000002838524547.jpg)        
              
      
      
@@ -193,7 +193,7 @@ OH_Drawing_DestroyTypography(typography);
                
           | BREAK_HYPHEN（locale：未设置）          | BREAK_HYPHEN（locale：en-gb）          | BREAK_HYPHEN（locale：en-us）        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/a-zaDS5tQHSIP3nNlwGhQg/zh-cn_image_0000002834465861.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/hJvI2P07SJCmg6V0-aMh9g/zh-cn_image_0000002806146110.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/0aPgnbP0Qzqvqr5W5E3iJw/zh-cn_image_0000002834385869.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/XgY4dj9rTDi4agTjloce7A/zh-cn_image_0000002810524646.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/yaXRejuyQEyPc_pLabiIyA/zh-cn_image_0000002838484579.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/8Nz6JOLQRR2lmAFgYWSxMw/zh-cn_image_0000002810364652.jpg)        
              
      
     
@@ -349,7 +349,7 @@ OH_Drawing_DestroyTypographyHandler(handler);
 OH_Drawing_DestroyTypography(typography);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/JkuVqVENQ1-Y2afmLuBzjQ/zh-cn_image_0000002805986180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Ykmz-vUvThKe7MXZ9Ntjgg/zh-cn_image_0000002838524549.png)
     
     
      []()[]()     
@@ -427,7 +427,7 @@ OH_Drawing_DestroyTypographyHandler(handler);
 OH_Drawing_DestroyTypography(typography);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/HZM9tdZTQECmjVjgg4ukAA/zh-cn_image_0000002834465863.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/1L70ZledRJO5E5aORW95aA/zh-cn_image_0000002810524648.png)
     
     
      []()[]()     
@@ -506,7 +506,7 @@ OH_Drawing_DestroyTypographyHandler(handler);
 OH_Drawing_DestroyTypography(typography);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/pbPkrL2bRreZSrzYNbxwXg/zh-cn_image_0000002806146112.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/yd0vkkToRGGDZl_VTzC7Og/zh-cn_image_0000002838484581.png)
     
     
      []()[]()     
@@ -598,7 +598,7 @@ OH_Drawing_DestroyTypographyHandler(handler);
 OH_Drawing_DestroyTypography(typography);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Ktb5Y6LqQay_NylwMxrUJg/zh-cn_image_0000002834385871.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/juFY0rPoTaS0Sl1kWq_4tQ/zh-cn_image_0000002810364654.png)
     
     
      []()[]()     
@@ -684,7 +684,7 @@ OH_Drawing_DestroyTypography(typographyWithPlaceholder);
 OH_Drawing_DestroyTypography(typographyNoPlaceholder);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Qj6j2wddRuuR1nsg7791Nw/zh-cn_image_0000002805986182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/uBdgNLR-TE2m3PcE6FDZFw/zh-cn_image_0000002838524551.png)
     
     
      []()[]()     
@@ -764,9 +764,9 @@ OH_Drawing_DestroyTypography(typographyWithoutAutoSpace);
                
           | 段落样式设置（自动间距）          | 示意效果        
                       
-          | 不使能自动间距          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/lAVV_uotTIikENVEo3ig4Q/zh-cn_image_0000002834465865.png)        
+          | 不使能自动间距          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/pg04XbmoQpSTSKsbo5czew/zh-cn_image_0000002810524650.png)        
         
-          | 使能自动间距          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/B7Iw62D4SDCEbYiolZE6mA/zh-cn_image_0000002806146114.png)        
+          | 使能自动间距          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/blqBD6YQSRaC1TJpoSVZ2Q/zh-cn_image_0000002838484583.png)        
              
      
     
@@ -830,7 +830,7 @@ OH_Drawing_DestroyTypographyHandler(handler);
 OH_Drawing_DestroyTypography(typography);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/uV38ezENRoGRBw1F2maqNA/zh-cn_image_0000002834385873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/5Egbi1F9Thy8s85s8qqTow/zh-cn_image_0000002810364656.png)
     
     
      []()[]()     
@@ -881,7 +881,7 @@ OH_Drawing_DestroyTypography(typography);
      
 效果如下（黑框仅为展示文本绘制区域，实际不绘制）：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/C4LoscPjSRue_ZOaW5ehYA/zh-cn_image_0000002834465847.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/VbQkUEpJSt6Yyurds1xhPg/zh-cn_image_0000002810524632.jpg)
     
     
      []()[]()     
@@ -936,7 +936,7 @@ OH_Drawing_DestroyTypographyHandler(handler);
 OH_Drawing_DestroyTypography(typography);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/WDYXDZgHT02tvfEyhontmg/zh-cn_image_0000002834385855.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/nkA5VxUAReykDQoc3yYzPQ/zh-cn_image_0000002810364638.jpg)
     
     
      []()[]()     
@@ -996,9 +996,9 @@ OH_Drawing_DestroyTypography(typography);
                
           | 高对比度设置          | 示意效果        
                       
-          | 不开启高对比度          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/n-k8qbObQCyJRMso6Lx-tw/zh-cn_image_0000002805986184.png)        
+          | 不开启高对比度          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/dcI25w7vQkqQdJDSy5GDIw/zh-cn_image_0000002838524553.png)        
         
-          | 开启高对比度          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/5dCR58vSRFaC9EzrjZ552A/zh-cn_image_0000002834465867.png)        
+          | 开启高对比度          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/VgveBP7ASbqUgOpFrFtaLA/zh-cn_image_0000002810524652.png)        
              
      
     
@@ -1062,9 +1062,9 @@ OH_Drawing_DestroyTypography(typography);
                
           | 行高上限值          | 行高下限值          | 示意效果（黑框仅为展示文本绘制区域，实际不绘制）        
                       
-          | 65          | 65          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/olnaBIHUTlGgRwJDAIPXWw/zh-cn_image_0000002834385857.png)        
+          | 65          | 65          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/isCHN3czTiubFBv5pwI5Kg/zh-cn_image_0000002810364640.png)        
         
-          | 200          | 200          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/H9aHQG8NQsOEFaQ8PWG3Xw/zh-cn_image_0000002805986168.png)        
+          | 200          | 200          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Opk8H9YzTpqSONuo5nyhBA/zh-cn_image_0000002838524537.png)        
              
      
      
@@ -1121,9 +1121,9 @@ OH_Drawing_DestroyTypography(typography);
                
           | 行高缩放样式          | 示意效果（黑框仅为展示文本绘制区域，实际不绘制）        
                       
-          | TEXT_LINE_HEIGHT_BY_FONT_SIZE          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/f57-Mx1zRl2MEsKCVGZebg/zh-cn_image_0000002834465851.png)        
+          | TEXT_LINE_HEIGHT_BY_FONT_SIZE          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/6y5Hcv9nRiSeaGzXIYiDzQ/zh-cn_image_0000002810524636.png)        
         
-          | TEXT_LINE_HEIGHT_BY_FONT_HEIGHT          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/3q6kRkvqQVCbrqMGbNkeTA/zh-cn_image_0000002806146100.png)        
+          | TEXT_LINE_HEIGHT_BY_FONT_HEIGHT          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Bg1Z7NivTaG57qJRCQgP_Q/zh-cn_image_0000002838484569.png)        
              
      
     
@@ -1177,11 +1177,11 @@ OH_Drawing_DestroyTypography(typography);
                
           | 行间距          | 上升部下降部开关          | 示意效果（黑框仅为展示文本绘制区域，实际不绘制）        
                       
-          | 0          | TEXT_HEIGHT_ALL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Jzp3wvH8S929c7KPO23P0w/zh-cn_image_0000002806146116.png)        
+          | 0          | TEXT_HEIGHT_ALL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/d_YAr2C6TkWJfagD_gtKTg/zh-cn_image_0000002838484585.png)        
         
-          | 100          | TEXT_HEIGHT_ALL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/X6y6MFNiT9yJwWbVTBoVIQ/zh-cn_image_0000002805986170.png)        
+          | 100          | TEXT_HEIGHT_ALL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/eCVTmbIxSqmGWTec0T-szA/zh-cn_image_0000002838524539.png)        
         
-          | 100          | TEXT_HEIGHT_DISABLE_ALL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/BGbcYEXWRSSwErgmc-3r5A/zh-cn_image_0000002834385859.png)        
+          | 100          | TEXT_HEIGHT_DISABLE_ALL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/_CZvMGgiRSO7GHzc8HWJaA/zh-cn_image_0000002810364642.png)        
              
      
     
@@ -1209,15 +1209,15 @@ OH_Drawing_SetTypographyTextEllipsis(typoStyle, "...");
                
           | 省略号模式          | 效果        
                       
-          | ELLIPSIS_MODAL_TAIL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/C_GC1J2JRMmeh8-a1Dv7Ug/zh-cn_image_0000002834385875.png)        
+          | ELLIPSIS_MODAL_TAIL          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/uV9XmFeiQp2hOW2lWwRC-w/zh-cn_image_0000002810364658.png)        
         
-          | ELLIPSIS_MODAL_HEAD          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ViauyTdfQ0mLvQ76N9uZ1Q/zh-cn_image_0000002805986186.png)        
+          | ELLIPSIS_MODAL_HEAD          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/IoiRJ8uSTgivPqejbMLcAw/zh-cn_image_0000002838524555.png)        
         
-          | ELLIPSIS_MODAL_MIDDLE          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/a4t3VuAKREqsv1jHoKFe1Q/zh-cn_image_0000002834465869.png)        
+          | ELLIPSIS_MODAL_MIDDLE          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/6jTJhefUTOCDjRsOmif8VA/zh-cn_image_0000002810524654.png)        
         
-          | ELLIPSIS_MODAL_MULTILINE_HEAD          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/z5EX6lk-T-q9hyGwvaJkNg/zh-cn_image_0000002806146118.png)        
+          | ELLIPSIS_MODAL_MULTILINE_HEAD          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/hmMzEPDXQXmyQBX9L47ILg/zh-cn_image_0000002838484587.png)        
         
-          | ELLIPSIS_MODAL_MULTILINE_MIDDLE          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/xq7UpsAIRyaLirq-wxMtfg/zh-cn_image_0000002834385877.png)        
+          | ELLIPSIS_MODAL_MULTILINE_MIDDLE          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/JiUpcCOTTeOb4VCGhLWRAg/zh-cn_image_0000002810364660.png)        
              
      
     
@@ -1240,11 +1240,11 @@ OH_Drawing_SetTypographyTextBreakStrategy(typoStyle, BREAK_STRATEGY_BALANCED);
                
           | 换行方式          | 效果        
                       
-          | GREEDY          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/yhRTWyNDSsWjLAbEQcFudA/zh-cn_image_0000002805986188.png)        
+          | GREEDY          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/M7HdgNCOTBegxAO-4MGpVg/zh-cn_image_0000002838524557.png)        
         
-          | HIGH_QUALITY          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/2aTOLsfSRlu8v7fKUrRx-Q/zh-cn_image_0000002834465871.png)        
+          | HIGH_QUALITY          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/8IfNgi9ORdGSjpnj9ZU9Aw/zh-cn_image_0000002810524656.png)        
         
-          | BALANCED          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/iXoVoxk4QHuy16EkZ0aiHg/zh-cn_image_0000002806146120.png)        
+          | BALANCED          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/nw_XcFo5SVu4lp1_bvSwvQ/zh-cn_image_0000002838484589.png)        
              
      
     
@@ -1271,9 +1271,9 @@ if (errorCode != OH_DRAWING_SUCCESS) {
                
           | 是否开启行首标点压缩          | 效果        
                       
-          | 关闭行首标点压缩          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/QTNQ_uoERKapix8MNHQAUg/zh-cn_image_0000002834385879.png)        
+          | 关闭行首标点压缩          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/vuUK8UL7TtSAEZz_DX5xvQ/zh-cn_image_0000002810364662.png)        
         
-          | 开启行首标点压缩          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/zcxcUUvcSUahrsk9qGUHzw/zh-cn_image_0000002805986190.png)        
+          | 开启行首标点压缩          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/zthU6lIjRJS-ESIV2-fZXw/zh-cn_image_0000002838524559.png)        
              
      
     
@@ -1387,4 +1387,4 @@ OH_Drawing_DestroyTextShadow(shadow);
 OH_Drawing_DestroyTextShadow(shadowCopy);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/CsQ-C4ShSzCN4Y4CKp4L6A/zh-cn_image_0000002834465873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/hhgIhA6CQ-mVOchnPVjGNg/zh-cn_image_0000002810524658.png)

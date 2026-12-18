@@ -11,7 +11,7 @@ Transferable对象，也称为NativeBinding对象，是指绑定C++对象的JS�
      
 如果C++实现能够确保线程安全性，则NativeBinding对象的C++部分支持跨线程共享。NativeBinding对象跨线程传输后，只需重新创建JS壳即可桥接到同一个C++对象上，实现C++对象的共享。通信过程如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Kq5-YvmCS6qcAb0Md_atVg/zh-cn_image_0000002806144480.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/RtJthy68RpW8IHVDcrdXnQ/zh-cn_image_0000002810523014.png)
      
 常见的共享模式NativeBinding对象包括：应用上下文（[ApplicationContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-applicationcontext)）等Context类型对象。这些上下文对象封装了应用程序组件的上下文信息，提供了访问系统服务和资源的能力，使得应用程序组件可以与系统进行交互。获取Context信息的方法可以参考[获取上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/application-context-stage)。跨线程共享使用上下文的示例可参考[使用TaskPool进行频繁数据库操作](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/batch-database-operations-guide#使用taskpool进行频繁数据库操作)。
     
@@ -21,7 +21,7 @@ Transferable对象，也称为NativeBinding对象，是指绑定C++对象的JS�
      
 如果C++实现包含数据且无法保证线程安全性，则NativeBinding对象的C++部分需要采用转移方式传输。NativeBinding对象跨线程传输后，重新创建JS壳可桥接到C++对象上，但需移除原JS壳与C++对象的绑定关系。通信过程如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/TFh74ACYQV6q5KFjhvS3bg/zh-cn_image_0000002834384239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Y3qt9deyRvaoluhBuIMDqQ/zh-cn_image_0000002838482949.png)
      
 常见的转移模式NativeBinding对象包括[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)对象，它可以读取或写入图像数据，获取图像信息，常用于显示图片。
      

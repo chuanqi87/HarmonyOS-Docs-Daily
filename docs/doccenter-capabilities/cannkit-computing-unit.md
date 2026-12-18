@@ -15,7 +15,7 @@ Scalar负责各类型的标量数据运算和程序的流程控制。功能上�
  
 图1 Scalar对指令和数据的访问
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/1RA6CNEERzefyUvwuDU7HQ/zh-cn_image_0000002805986792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/YEJr6YNDQHWTZWIe2BWmlQ/zh-cn_image_0000002838525159.png)
  
 ALU需要的代码段和数据段（栈空间）都来自于GM。ICache用于缓存代码段，缓存大小与硬件规格相关，比如为16K或32K，以2K为单位加载；DCache用于缓存数据段，大小也与硬件规格相关，比如为16K，以cacheline(64Byte)为单位加载。
  
@@ -29,7 +29,7 @@ Vector负责执行向量运算。向量计算单元执行向量指令，类似�
  
 图2 向量运算
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/KDUoI_IVQEmBgh8iGfUxew/zh-cn_image_0000002834466475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/K-txj53lRo-BuIvlMd-AnQ/zh-cn_image_0000002810525256.png)
  
 Vector所有计算的源数据以及目标数据都要求存储在Unified Buffer中，Vector指令的首地址和操作长度有对齐要求，通常要求32字节对齐，具体对齐要求参考[API的约束描述](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/SIMD-API/basic_api/memory_vector_compute/data_move/DataCopy_GMAndUB_continuous.md)。
  
@@ -41,4 +41,4 @@ Cube计算单元负责执行矩阵运算。Cube一次执行可以完成A矩阵(M
  
 图3 矩阵运算
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/RhOHHN41RCyGbOhlnULbNA/zh-cn_image_0000002806146722.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/s1O8ecDQTWWQdrAAzHooKQ/zh-cn_image_0000002838485189.png)

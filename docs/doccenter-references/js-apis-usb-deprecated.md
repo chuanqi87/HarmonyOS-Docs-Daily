@@ -6,7 +6,7 @@
 
 本模块主要提供管理USB设备的相关功能，包括查询USB设备列表、批量数据传输、控制命令传输、权限控制等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/PCLJNlEAQraKUs8dDk2C6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/gZeRwTwpQbijTaSCKbkUug/note_3.0-zh-cn.png) 
  
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -45,7 +45,7 @@ getDevices(): Array<Readonly<USBDevice>>
  
 ```js
 let devicesList = usb.getDevices();
-console.info(`devicesList = ${devicesList}`);
+console.info(`devicesList = ${JSON.stringify(devicesList)}`);
 // devicesList  返回的数据结构
 // 此处提供一个简单的示例，如下
 /*

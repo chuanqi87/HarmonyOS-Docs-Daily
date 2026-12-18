@@ -15,7 +15,7 @@
      
 图1 主题字体的切换和使用
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/EpB489yRRjeXk68W2WkBdQ/zh-cn_image_0000002834385841.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/KmPtewfeQy6-SDJUnGgLaQ/zh-cn_image_0000002810364624.jpg)
      
 针对主题字体的切换使用，应用方应确保订阅主题字体变更事件，当接收到字体变更事件后，由应用方主动调用页面刷新才能实现主题字体的切换，否则主题字体只能在重启应用后才生效。
     
@@ -62,7 +62,7 @@ let fontCollection = text.FontCollection.getGlobalInstance();
 -        
 创建段落样式，并使用字体集实例构造段落生成器ParagraphBuilder实例，用于生成段落。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/cB7NGzj-Qjy9U0kK4lEgvg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/t-q-olwEQ3eYXlDq6UPs9w/note_3.0-zh-cn.png)         
          
 在生成段落对象设置段落样式入参时，不能指定fontFamilies属性，否则系统会优先使用指定字体而非主题字体。
          
@@ -199,8 +199,8 @@ export default class EntryAbility extends UIAbility {
      
 图2 主题字体1的效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/xk68F75MSSWAn9itCuQDZw/zh-cn_image_0000002805986152.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/O4aNA23uReGmjtRkxEHT1g/zh-cn_image_0000002838524521.png)
      
 图3 主题字体2的效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/kAdWJiR_TjiQeNbdKNbLzg/zh-cn_image_0000002834465835.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/l3jfIi6USKqdwHyBabjCWw/zh-cn_image_0000002810524620.png)

@@ -8,7 +8,7 @@
     
 @Monitor提供了对V2状态变量的监听。在阅读本文档前，建议提前阅读：[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)，[@ObservedV2和@Trace](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)，[@Local](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-local)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/uhTkWWu5TpGCJcsf6lA1XA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/-wPvrgMjQR-I9LwzK2umlg/note_3.0-zh-cn.png)      
       
 @Monitor装饰器从API version 12开始支持。
       
@@ -132,7 +132,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Njp--eKyTEO0MLWKnXV1tg/zh-cn_image_0000002834384421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/-hb9A7-tSruNXdUr3W3Udw/zh-cn_image_0000002838483129.png)
      
 上述代码中，点击"change info name"更改info中的name属性或点击"change info age"更改age时，均会触发info注册的@Watch回调。点击"change numArr[2]"更改numArr中的第3个元素或点击"change numArr[3]"更改第4个元素时，均会触发numArr注册的@Watch回调。在这两个回调中，由于无法获取数据更改前的值，在业务逻辑更加复杂的场景下，无法准确知道是哪一个属性或元素发生了改变从而触发了@Watch事件，这不便于开发者对变量的更改进行准确监听。因此推出@Monitor装饰器实现对对象、数组中某一单个属性或数组项变化的监听，并且能够获取到变化之前的值。
     
@@ -160,7 +160,7 @@ API版本26.0.0之前，参数为字符串类型的对象属性名。
      []()[]()     
 #### [h2]语法
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/kHwGr2uFRny-lNPkOt28Og/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/fnWcKyFXQyWQDAZSNolUGQ/note_3.0-zh-cn.png)       
        
 为简化说明，下文将传入MonitorDecoratorOptions的@Monitor调用称为使用配置项的@Monitor。将未传入MonitorDecoratorOptions的@Monitor调用称为未使用配置项的@Monitor。
       
@@ -260,7 +260,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/p_Dtv39ERTiq3rkr5yPR_w/zh-cn_image_0000002805984728.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/IzwfY7CiT7aQaPlHnK-THw/zh-cn_image_0000002810363202.png)
       
       
 -        
@@ -317,7 +317,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/JFFvhzwSQi6HF7A4XwbVdg/zh-cn_image_0000002834464415.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/FKUt54sqSr2TwIwgNmDx9Q/zh-cn_image_0000002838523101.gif)
       
      
     
@@ -402,7 +402,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/HaO5oMjsSfOzuZXKGPh3ZQ/zh-cn_image_0000002806144664.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/iovihXh6Tny4RB_Tn8Nxhg/zh-cn_image_0000002810523196.png)
       
       
 -        
@@ -446,7 +446,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/DCVv0KqtQsiCob2WtaphdA/zh-cn_image_0000002834384423.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/IzVg2Kk1RjabgNRQU_AYHg/zh-cn_image_0000002838483131.png)
       
       
 -        
@@ -502,7 +502,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ZnZ4d1WgRxehwv2Nf-8vuw/zh-cn_image_0000002805984730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/BfnlreucRIeDJOLfh5opdw/zh-cn_image_0000002810363204.png)
       
      
     
@@ -627,7 +627,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Y35fFV4qQHirr9d27o6tPw/zh-cn_image_0000002834464417.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/0MhYaPDXSAm-pi7gG2SBAg/zh-cn_image_0000002838523103.png)
       
       
 -        
@@ -703,7 +703,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/GeYy3rrTQOO-UP75IWiTQQ/zh-cn_image_0000002806144666.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/msU2PCNcSA-uVRJ35_osdQ/zh-cn_image_0000002810523198.png)
       
       
 -        
@@ -753,7 +753,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/EH8RyeztTxecCP-54QZzMA/zh-cn_image_0000002834384425.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/lXCZVzd0Q0GPTuInlWWrUg/zh-cn_image_0000002838483133.png)
       
      
      
@@ -882,7 +882,7 @@ struct MonitorWildcardObject {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/-i9DXR7WSLyviZo2ZR-UaA/zh-cn_image_0000002805984732.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Biz5fqcFTzitL986LKT5UQ/zh-cn_image_0000002810363206.gif)
     
     
      []()[]()     
@@ -985,7 +985,7 @@ struct MonitorWildcardNestedObject {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Rvb3k90GQNu0w_5EeIzitg/zh-cn_image_0000002834464419.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/INBkpSJtTQKiBegi7Kld2Q/zh-cn_image_0000002838523105.png)
      
 当使用配置项的@Monitor监听的变量在可访问和不可访问之间切换时，都会触发@Monitor回调。
     
@@ -1139,7 +1139,7 @@ struct MonitorWildcardArray {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/xhR-cokhRP-hwhNPb2x76A/zh-cn_image_0000002806144668.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/3wn2dxC3R3epZPG-ZES1Tw/zh-cn_image_0000002810523200.png)
     
     
      []()[]()     
@@ -1213,7 +1213,7 @@ struct MonitorWildcardDate {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/PJEL6Ni9SketXTEzxPGI0w/zh-cn_image_0000002834384427.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/8hmifGtxRviRqf1oB6Ocsg/zh-cn_image_0000002838483135.png)
     
     
      []()[]()     
@@ -1338,7 +1338,7 @@ struct MonitorWildcardMap {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/rQ8QL3UdSNaI7Q64DAABSw/zh-cn_image_0000002805984734.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/sgNC7MXYT0ioEtqtYafrKg/zh-cn_image_0000002810363208.gif)
     
     
      []()[]()     
@@ -1436,7 +1436,7 @@ struct MonitorWildcardSet {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/pee9ro68SsSB55pBtIrg7w/zh-cn_image_0000002834464421.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/5zW1fhzIQrq4V_BSCvZyjQ/zh-cn_image_0000002838523107.png)
     
     
      []()[]()     
@@ -1485,7 +1485,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/t4GJqyRGQhCR2pV2pO19QA/zh-cn_image_0000002806144670.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/f5l0L1eSRAa-iedK8axMZg/zh-cn_image_0000002810523202.png)
       
       
 -        
@@ -1545,7 +1545,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/WkgQj3ePQviJydVZQOLZBw/zh-cn_image_0000002834384429.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/5OfMmSkTSR6DNeyWVAnysA/zh-cn_image_0000002838483137.png)
       
       
 -        
@@ -1646,7 +1646,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Ud6doTLIR5mYLEVqze9C2A/zh-cn_image_0000002805984736.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/PJqITyG-S8Oy-vdoT96z1w/zh-cn_image_0000002810363210.png)
       
       
 -        
@@ -1882,7 +1882,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/yPOXQhWCRtCGVtUv-HaPyg/zh-cn_image_0000002834464423.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/kkB4rTMdRi2BbO9MBkZ4og/zh-cn_image_0000002838523109.gif)
     
     
      []()[]()     
@@ -1980,7 +1980,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/4KsYiR-UR8C_vB2QLqcPTw/zh-cn_image_0000002806144672.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/LJkJqP2XReqHh-INnjrNjA/zh-cn_image_0000002810523204.gif)
      
 在上面的例子中，可以通过创建和销毁Child组件来观察定义在自定义组件中的@Monitor的生效和失效时机。推荐按如下顺序进行操作：
      
@@ -2047,7 +2047,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/hEgLsl7CTb-5LzH_SMCQ0A/zh-cn_image_0000002834384431.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/bLp5i3ZCRbejUKx6DfEx7w/zh-cn_image_0000002838483139.png)
      
 上面的例子中，@Monitor会在info创建完成后生效，这个时机晚于类的constructor，早于自定义组件的aboutToAppear。当界面加载完成后，点击“change message”，修改message变量。此时日志输出信息如下：
      
@@ -2149,7 +2149,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Dlk1pbZ0RwyXey6RwhW5mg/zh-cn_image_0000002805984738.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/gZtsH6zYRKeAAXo7Va2J3w/zh-cn_image_0000002810363212.gif)
      
 在上面的例子中，当点击“change showFlag”切换if组件的条件时，Child组件会被销毁。此时，点击“change number”修改age的值时，可以通过日志观察到InfoWrapper中定义的@Monitor回调仍然被触发了。这是因为此时自定义组件Child虽然执行了aboutToDisappear，但是其成员变量infoWrapper还没有被立刻回收，当变量发生变化时，依然能够调用到infoWrapper中定义的onInfoAgeChange方法，所以从现象上看@Monitor回调仍会被触发。
      
@@ -2249,7 +2249,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/SSJkL-csSVWgJanrcAW2SQ/zh-cn_image_0000002834464425.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/MV3twTrvROqZYHx6_Sp0YA/zh-cn_image_0000002838523111.gif)
       
       
 -        
@@ -2345,7 +2345,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/fnjzij1nSWu5yPBu8tLU3g/zh-cn_image_0000002806144674.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/m1Pz5gXxTwKhOwiGw3IJOA/zh-cn_image_0000002810523206.gif)
       
      
     
@@ -2394,7 +2394,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/A9au9lI3ROyqQWoZDFx7TQ/zh-cn_image_0000002834384433.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/iLKXQ8ScTcSDiyUhwQeDeg/zh-cn_image_0000002838483141.png)
      
 上面的代码中，当点击按钮同时更改状态变量age和非状态变量name时，会输出以下日志：
      
@@ -2451,7 +2451,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/s30wFmeBTd-H8kbM4t4nYw/zh-cn_image_0000002805984740.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/UZYrhtiwQoWexQZ3KytqaA/zh-cn_image_0000002810363214.png)
      
 【反例2】
      
@@ -2536,7 +2536,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/L3ocw0SYTKy1W07n_b3AXw/zh-cn_image_0000002834464427.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/_QkqYe0vQG6u8S6WfsO0XQ/zh-cn_image_0000002838523113.png)
      
 或直接监听状态变量本身：
      
@@ -2572,7 +2572,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/k927BwnSTQiRx_zuJ1n1nA/zh-cn_image_0000002806144676.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/y_AeS-urSQ6K1v4LJhg7Bg/zh-cn_image_0000002810523208.png)
     
     
      []()[]()     
@@ -2636,4 +2636,4 @@ struct Page {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/8TDd7Gj4TDqgWrFOv09rRw/zh-cn_image_0000002834384435.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ajM7MdsXRsic1aA9b-lijg/zh-cn_image_0000002838483143.gif)

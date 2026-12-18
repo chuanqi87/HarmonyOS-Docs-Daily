@@ -7,7 +7,7 @@
 []()[]()
 #### DevEco Studio集成开发环境
 
-华为鸿蒙电脑HUAWEI DevEco Studio（以下简称鸿蒙电脑DevEco Studio或DevEco Studio）是基于毕方技术平台构建的HarmonyOS应用集成开发环境，提供代码编辑、编译构建、代码调试、性能调优、多设备预览等能力，并集成Al Agent工具，帮助你高效开发HarmonyOS应用。
+华为鸿蒙电脑HUAWEI DevEco Studio（以下简称鸿蒙电脑DevEco Studio或DevEco Studio）是基于毕方技术平台构建的HarmonyOS应用集成开发环境，提供代码编辑、编译构建、代码调试、性能调优、多设备预览等能力，并集成AI Agent工具，帮助你高效开发HarmonyOS应用。
  
 
 - [代码编辑](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-code-edit)：为ArkTS、JS和C/C++编程语言提供代码智能补全、代码重构等能力，帮助开发者高效编码。
@@ -22,7 +22,7 @@
 
 - 依赖管理：ohpm是DevEco Studio默认的包管理工具，可以使用ohpm安装、更新、删除和管理HAR、HSP或模块之间的依赖关系，帮助开发者简化了代码的共享、分发和依赖管理。
 
-- Al Agent：集成[DevEco Code](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-overview)工具，覆盖代码生成、问题修复、编译构建、功能验证等开发旅程，通过自然语言快速开发HarmonyOS应用。
+- AI Agent：集成[DevEco Code](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-overview)工具，覆盖代码生成、问题修复、编译构建、功能验证等开发旅程，通过自然语言快速开发HarmonyOS应用。
 
  
  
@@ -192,11 +192,11 @@ ArkUI 界面检查器暂不支持查看窗口交互事件。
  
 
    | 
-暂不支持User Events用户交互事件。
+从DevEco Studio 26.0.1 Beta2版本开始，支持User Events用户交互事件。
   
  
  | 
-暂不支持Lost Frames泳道数据展示。
+从DevEco Studio 26.0.1 Beta2版本开始，支持Lost Frames泳道数据展示。
   
  
  | 
@@ -214,7 +214,7 @@ ArkUI 界面检查器暂不支持查看窗口交互事件。
  
 
    | 
-暂不支持ArkTS Callstack泳道数据展示。
+从DevEco Studio 26.0.1 Beta2版本开始，支持ArkTS Callstack泳道数据展示。
   
  
  | 
@@ -295,4 +295,4 @@ API变更助手
 []()[]()
 #### 文档声明
 
-HUAWEI DevEco Studio使用指南配套DevEco Studio最新版本。如使用DevEco Studio其它版本，可能存在文档与产品功能界面、操作不一致的情况，请以实际功能界面为准。
+HUAWEI DevEco Studio使用指南配套DevEco Studio最新版本。如使用DevEco Studio其他版本，可能存在文档与产品功能界面、操作不一致的情况，请以实际功能界面为准。

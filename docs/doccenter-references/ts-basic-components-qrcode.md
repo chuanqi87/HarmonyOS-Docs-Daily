@@ -6,7 +6,7 @@
 
 QRCode组件用于显示单个二维码，支持自定义二维码颜色、背景颜色及内容不透明度，适用于需要展示二维码以供扫描获取字符串信息的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/cQQOC3FzRv6XJpRMFYheJw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/FCmTFXW_S_Ch-Fl_aPRIGg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -195,7 +195,7 @@ struct QRCodeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/dPYP60sGS4eEZlo674VEKw/zh-cn_image_0000002834387273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/MrNT3OuhTjOyiF3FD-hkdg/zh-cn_image_0000002810366046.png)
  
   
 []()[]()
@@ -223,4 +223,4 @@ struct QRCodeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/N-YatFLTRB2zF1odt1jxQQ/zh-cn_image_0000002805987584.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/G1829J1CRJ2Zl6FS_Xz4lw/zh-cn_image_0000002838525945.png)

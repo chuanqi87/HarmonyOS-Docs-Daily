@@ -6,7 +6,7 @@
     
 [@CustomEnv](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-env-property#customenv)可用于获取自定义环境变量。开发者可通过[WithEnv](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-with-env)组件的[.customEnv](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-with-env#customenv)接口设置自定义环境变量，在子组件中通过[@CustomEnv](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-env-property#customenv)装饰器读取相同[CustomEnvKey<S>](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-env-property#customenvkeys)对应的变量值。该机制实现了组件树间的数据透传，使父子组件能基于环境变量进行联动，同时保持代码解耦。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ZduU_c0TTPSvRp0NxOIp0A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ofjX29UYRbKcliDB_ywgPA/note_3.0-zh-cn.png)      
       
 从API版本26.0.0开始，[@CustomEnv](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-env-property#customenv)支持在[@Component](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#component)和[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)中使用。
       
@@ -87,13 +87,13 @@
 API版本26.0.0之后支持[SystemProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-env-system-property#env支持参数)|[SystemEnvKey<T>](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-env-system-property#env支持参数)类型参数。
                  
         
-          | 使用形式          | @CustomEnv为装饰器，可声明在@Component或@ComponentV2中，开发者通过WithEnv的customEnv接口设置的环境变量          |           
+          | 使用形式          | @CustomEnv为装饰器，可声明在@Component或@ComponentV2中，读取开发者通过WithEnv的customEnv接口设置的环境变量          |           
 @Env为装饰器，可声明在@Component或@ComponentV2中，直接读取系统环境变量。
           
 API版本26.0.0之后，开发者可通过WithEnv的env接口设置[SystemEnvKey<T>](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-env-system-property#env支持参数)类型参数的系统环境变量。
                  
         
-          | 值的来源          | 初始化给定默认值或通过WithEnv组件的.customEnv()方法设置。          | 通过WithEnv的env接口设置的系统环境变量。        
+          | 值的来源          | 初始化给定默认值或通过WithEnv组件的.customEnv()方法设置。          | 由框架根据当前窗口状态自动提供的系统环境变量；API版本26.0.0之后，WritableEnvKey.FONT_SCALE和WritableEnvKey.DIRECTION可通过WithEnv的env接口设置。        
         
           | 是否有响应式能力          | 有，当WithEnv设置的值变化时，会通知@CustomEnv装饰的变量更新，并通知关联组件刷新。          | 有，当系统环境变量变化时，会通知@Env装饰的变量更新，并通知关联组件刷新。        
              
@@ -149,7 +149,7 @@ struct Index {
 ```
      
       
-- @CustomEnv装饰的变量为只读属性，不允许开发者进行赋值操作，否则会有编译报错。
+- @CustomEnv装饰的变量为只读特性，不允许开发者进行赋值操作，否则会有编译报错。
      
      
 ```ts
@@ -211,7 +211,7 @@ struct Child {
 ```
      
       
-- @CustomEnv不会向上查找@Component/@ComponentV2中相同Key的@CustomEnv设置的值。
+- @CustomEnv不会向上查找@Component/@ComponentV2中相同key的@CustomEnv设置的值。
      
      
 ```ts
@@ -267,7 +267,7 @@ struct Child {
      
 流程图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ueiJlJZaQ-20jM_mCgGDCg/zh-cn_image_0000002806144768.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/j9T-mwZ-RLCCaAbULBs5gw/zh-cn_image_0000002810523304.png)
     
     
      []()[]()     
@@ -298,7 +298,7 @@ struct CustomValue {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/z7Hjo-foSXu9ntsfkHAnTw/zh-cn_image_0000002834384527.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/VB17EuTDTzG2aXXRdEnbwg/zh-cn_image_0000002838483237.png)
     
     
      []()[]()     
@@ -339,7 +339,7 @@ struct ClassIndex {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/u4lk_0edQ7ypZYzCpOej7w/zh-cn_image_0000002805984834.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/RL0fGnX7S4uRYSBMtAULqg/zh-cn_image_0000002810363310.png)
     
     
      []()[]()     
@@ -375,7 +375,7 @@ struct DefaultChild {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/FyZxqrzsQBWPpb8vr4r7Jg/zh-cn_image_0000002834464521.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/sX4xgd6wSRavDgGrE2Bm3Q/zh-cn_image_0000002838523209.png)
     
     
      []()[]()     
@@ -422,7 +422,7 @@ struct NearChild {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ujfaaxf5RmyAsHYKTpNTnA/zh-cn_image_0000002806144770.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/e6W-gt4tTZSenjw1dIF_aw/zh-cn_image_0000002810523306.png)
     
     
      []()[]()     
@@ -470,7 +470,7 @@ struct UpdateChild {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/NPkvq9ibQz64UkPo5V5tgw/zh-cn_image_0000002834384529.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/vif1jUKuSDOl6BRnb-leig/zh-cn_image_0000002838483239.gif)
     
     
      []()[]()     
@@ -532,7 +532,7 @@ struct WatchChild {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/TFvyuC0dTci5GYmaMKeA5g/zh-cn_image_0000002805984836.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/tM15M-fgSIS2bg0E-ogAAw/zh-cn_image_0000002810363312.png)
      
 当@CustomEnv装饰的变量内部属性发生变化时，也会触发回调。
      
@@ -583,7 +583,7 @@ struct Child {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/btTHlEFFQoi7MNk2B0cRWQ/zh-cn_image_0000002834464523.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/XOGPxObfSZyCAWRD0S_oaw/zh-cn_image_0000002838523211.png)
      
 在@ComponentV2中，可通过@Monitor监听@CustomEnv装饰变量的变化。需要注意的是，仅当@CustomEnv装饰的变量被整体赋值时才会触发@Monitor监听回调，其内部属性的变化不会触发回调。
      
@@ -642,7 +642,7 @@ struct MonitorChild {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/rU_m2suRRFyeCA0kJZdGuQ/zh-cn_image_0000002806144772.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/IEbBLXxVRM22ONq2yZZONg/zh-cn_image_0000002810523308.gif)
     
     
      []()[]()     
@@ -727,7 +727,7 @@ struct FreezeChild {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/mJGbnvAmSt6zCFaZg4GoUw/zh-cn_image_0000002834384531.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_XLc76SNTj6FKZ5wQOUGJA/zh-cn_image_0000002838483241.gif)
     
     
      []()[]()     
@@ -790,7 +790,7 @@ struct FruitPage {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/jA0iZD67R3mUlmGoWLodNw/zh-cn_image_0000002805984838.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/mVKcqB9ZQDi1Yl2TFQLcEQ/zh-cn_image_0000002810363314.gif)
     
     
      []()[]()     
@@ -845,7 +845,7 @@ struct DatePickerExample {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/nW7BzOYCQciUfk2shHLZRg/zh-cn_image_0000002834464525.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/VUcdRb4CSOSYx1M3M70p9Q/zh-cn_image_0000002838523213.gif)
     
     
      []()[]()     
@@ -907,7 +907,7 @@ struct MapSample {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/XUyji82VT4Or2HTwCO2J_Q/zh-cn_image_0000002806144774.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/GrQpSklMSTuZnXwILPvz0g/zh-cn_image_0000002810523310.gif)
     
     
      []()[]()     
@@ -962,7 +962,7 @@ struct SetSample {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/XEkmFsDNRM-lKKs3W7AQLw/zh-cn_image_0000002834384533.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/80dvfwh0Q06UeUzVX-nl7A/zh-cn_image_0000002838483243.gif)
     
     
      []()[]()     
@@ -1017,7 +1017,7 @@ struct PageTwoChild {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Uwu1nMnITxywd6utunukcQ/zh-cn_image_0000002805984840.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_VfYdlKRSkqF-hokCaBY3g/zh-cn_image_0000002810363316.png)
      
       
 - @CustomEnv装饰的变量传递给V2时，遵循V2只有@Param可以接收外部变量的规则。
@@ -1066,7 +1066,7 @@ struct PageOneChild {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Mq4o1mWdSJ6Gy4WkdY9qSw/zh-cn_image_0000002834464527.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/9mChNkfDRWOvNeufGmwM8A/zh-cn_image_0000002838523215.gif)
      
       
 - @CustomEnv提供状态管理V2的观察能力，当@CustomEnv装饰的变量的类型被@Observed装饰时，需要调用[enableV2Compatibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#enablev2compatibility19)使其具有观察类属性的能力，否则将无法观察类属性的变化。
@@ -1117,4 +1117,4 @@ struct ComponentPageChild {
      
 运行效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/wLS_uLt-STebWYEP7Bw_Fw/zh-cn_image_0000002806144776.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/UMaEC-u_RGSd9-nW-uT84A/zh-cn_image_0000002810523312.gif)

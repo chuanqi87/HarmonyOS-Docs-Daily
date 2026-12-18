@@ -6,7 +6,7 @@
     
 半屏嵌入式启动元服务组件，当被拉起方未授权嵌入式运行元服务时，宿主将使用跳出式拉起元服务。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/rlaUYoGdTeaU7Cge6-_fHw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/_DSwH__SRnWZ1o_CaJdd-A/note_3.0-zh-cn.png)      
       
 该组件从API version 18开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -59,7 +59,7 @@ HalfScreenLaunchComponent({ content: Callback<void>, appId: string, options?: At
         
           | onError          | [ErrorCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-base#errorcallback)          | 否          | -          | 被拉起的元服务在运行过程中发生异常时触发本回调。        
         
-          | onTerminated          | [Callback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-base#callback)<[TerminationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-embedded-component#terminationinfo)>          | 否          | -          | 被拉起的嵌入式运行元服务通过点击元服务退出按钮、手势侧滑、调用[terminateSelfWithResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateselfwithresult)或者[terminateSelf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)正常退出时，触发本回调。        
+          | onTerminated          | [Callback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-base#callback)<[TerminationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-embedded-component#terminationinfo)>          | 否          | -          | 被拉起的嵌入式运行元服务通过点击元服务退出按钮、手势侧滑、调用[terminateSelfWithResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateselfwithresult)或者[terminateSelf()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)正常退出时，触发本回调。        
         
           | onReceive20+          | [Callback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-base#callback)<Record<string, Object>>          | 否          | -          |           
 被拉起的嵌入式运行元服务通过[@ohos.window (窗口)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window)调用相关API时，触发本回调。
@@ -69,12 +69,12 @@ HalfScreenLaunchComponent({ content: Callback<void>, appId: string, options?: At
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/AHqDmzL6RAukf5qGBchvcw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/2KQ9NXjATpGeoDa5jucKaQ/note_3.0-zh-cn.png)       
        
         
-- 若元服务通过调用[terminateSelfWithResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateselfwithresult)退出，该方法携带的信息会传给回调函数的入参；
+- 若元服务通过调用[terminateSelfWithResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateselfwithresult)退出，该方法携带的信息会传给回调函数的入参；
         
-- 若元服务通过调用[terminateSelf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)退出，上述回调函数的入参中，"code"取默认值"0"，"want"为"undefined"。
+- 若元服务通过调用[terminateSelf()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)退出，上述回调函数的入参中，"code"取默认值"0"，"want"为"undefined"。
        
       
      
@@ -85,7 +85,7 @@ HalfScreenLaunchComponent({ content: Callback<void>, appId: string, options?: At
      
 该示例展示如何嵌入式拉起手机充值服务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/lAOv5NNRQxajvM7ilSb8HA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/z0qs2tSCRtqyPWxGeTH1dA/note_3.0-zh-cn.png)       
        
 由于嵌入式元服务运行在独立进程，其崩溃异常不会直接暴露在宿主的日志中。本地调试时可通过以下方式查看真实报错栈：
        

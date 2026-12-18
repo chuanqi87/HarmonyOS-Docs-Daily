@@ -37,7 +37,7 @@
      
 详细的API说明请参考[native_avmuxer.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avmuxer-h)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/61UghtsYT_ueURflrSnXVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/S7hfzMKETl-HKOBNA4cU1w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -56,9 +56,15 @@
 #### [h2]在 CMake 脚本中链接动态库
      
 ```cmake
-target_link_libraries(sample PUBLIC libnative_media_avmuxer.so)
-target_link_libraries(sample PUBLIC libnative_media_core.so)
+target_link_libraries(recorder PUBLIC libnative_media_avmuxer.so)
+target_link_libraries(recorder PUBLIC libnative_media_core.so)
 ```
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/pDozJ5eIRo6TnwGEsOHE-w/note_3.0-zh-cn.png)       
+       
+上述recorder字样仅为示例，此处由开发者根据实际工程目录自定义。
+      
+     
      
 示例代码引用了示例工程中自定义的工具宏与数据结构（如CHECK_AND_RETURN_RET_LOG、AVCODEC_SAMPLE_ERR_*、AVCODEC_SAMPLE_LOG*、SampleInfo等），不属于SDK的接口，完整定义请参见示例工程，移植时需自行实现或替换。
     
@@ -130,7 +136,7 @@ int32_t Muxer::SetRotation()
        
 用户自定义的key必须以"com.openharmony."为开头。值类型可以为int32_t、float、string，从API version 20开始增加支持uint8_t*。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/uUypxrDFSdSsli99y3scZQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/MqLyg8eYRgSHc6xWsFfdTg/note_3.0-zh-cn.png)         
          
 已定义的key必须在OH_AVMuxer_Start()前设置，用户自定义的key可以在OH_AVMuxer_Stop()前设置。
         
@@ -219,7 +225,7 @@ int32_t Muxer::AddAudioTrack(SampleInfo &sampleInfo)
 -        
 添加视频轨。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/2rZnBcirQ8ag4DSKymBRzA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/xbVDVjh5Q2WaxMpKgYDcwg/note_3.0-zh-cn.png)         
          
           
 - 当开发者需要设置色彩信息时，必须保证OH_MD_KEY_COLOR_PRIMARIES、OH_MD_KEY_TRANSFER_CHARACTERISTICS、OH_MD_KEY_MATRIX_COEFFICIENTS三个key设置的值都在其各自的参数范围内，系统才会识别这是有效色彩信息数据。参数设置范围可参考[OH_ColorPrimary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-base-h#oh_colorprimary)、[OH_TransferCharacteristic](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-base-h#oh_transfercharacteristic)和[OH_MatrixCoefficient](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-base-h#oh_matrixcoefficient)。
@@ -301,7 +307,7 @@ int32_t Muxer::AddVideoTrack(SampleInfo &sampleInfo)
 -        
 添加辅助轨。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/bck5TL5ESdeBtPeFtto45A/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/grE14CcLThWlh-wOGamXoA/note_3.0-zh-cn.png)         
          
 设置OH_MD_KEY_TRACK_TYPE时，值为MEDIA_TYPE_AUXILIARY代表添加辅助轨。
          
@@ -451,9 +457,10 @@ void Recorder::AudioEncOutputThread()
         CHECK_AND_CONTINUE_LOG(bufferInfo != nullptr, "Buffer queue is empty, continue");
 
         audioEncContext_->outputFrameCount++;
-        AVCODEC_SAMPLE_LOGW(
+        AVCODEC_SAMPLE_LOGI(
             "Audio Out buffer count: %{public}u, size: %{public}d, flag: %{public}u, pts: %{public}" PRId64,
-            audioEncContext_->outputFrameCount, bufferInfo->attr.size, bufferInfo->attr.flags, bufferInfo->attr.pts);
+            audioEncContext_->outputFrameCount.load(), bufferInfo->attr.size, bufferInfo->attr.flags,
+            bufferInfo->attr.pts);
         const bool isEosBuffer = (bufferInfo->attr.flags & AVCODEC_BUFFER_FLAGS_EOS) != 0;
         int32_t writeRet = AVCODEC_SAMPLE_ERR_OK;
         if (!isEosBuffer && bufferInfo->attr.size > 0) {
@@ -560,7 +567,7 @@ flv格式不支持调用OH_AVMuxer_SetRotation()设置旋转角度，调用将�
        
 用户自定义的key必须以"com.openharmony."为开头。值类型为string。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Oepncbx2QlWKIO2vO8RH6w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Iuhctgf3TJuMRYFeJDrwTA/note_3.0-zh-cn.png)         
          
           
 - 已定义的key必须在OH_AVMuxer_Start()前设置，用户自定义的key可以在OH_AVMuxer_Stop()前设置。
@@ -596,7 +603,7 @@ OH_AVFormat_Destroy(format); // 销毁。
        
 添加AAC音频轨
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/rhPqLIvwQvKZzAyQNY9BLA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/hMvUn1WqTSGB4wZZMUajIA/note_3.0-zh-cn.png)         
          
 音频编解码类型为HE-AAC（AAC_PROFILE_HE或AAC_PROFILE_HE_V2）时，仅支持采样率大于等于16000Hz。
         
@@ -637,7 +644,7 @@ if (ret != AV_ERR_OK || audioTrackId < 0) {
 -        
 添加视频轨（仅支持添加一个视频轨）。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/zYVGAW8kQo6QwaBDCblBIQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/KjIDgp-pQZmhyK_yUt4m8A/note_3.0-zh-cn.png)         
          
 当开发者需要设置色彩信息时，必须保证OH_MD_KEY_COLOR_PRIMARIES、OH_MD_KEY_TRANSFER_CHARACTERISTICS、OH_MD_KEY_MATRIX_COEFFICIENTS三个key设置的值都在其各自的参数范围内，系统才会识别这是有效色彩信息数据。参数设置范围可参考[OH_ColorPrimary](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-base-h#oh_colorprimary)、[OH_TransferCharacteristic](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-base-h#oh_transfercharacteristic)和[OH_MatrixCoefficient](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-base-h#oh_matrixcoefficient)。
         

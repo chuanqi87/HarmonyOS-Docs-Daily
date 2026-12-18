@@ -6,11 +6,11 @@
     
 给第三方应用提供webSocket客户端和服务端服务器，实现客户端与服务端的双向连接。
     
-客户端：使用WebSocket建立服务器与客户端的双向连接，需要先通过[createWebSocket](#websocketcreatewebsocket)方法创建[WebSocket](#websocket)对象，然后通过[connect](#connect)方法连接到服务器。当连接成功后，客户端会收到[open](#onopen)事件的回调，之后客户端就可以通过[send](#send)方法与服务器进行通信。当服务器发信息给客户端时，客户端会收到[message](#onmessage)事件的回调。当客户端想要取消此连接时，通过调用[close](#close)方法主动断开连接后，客户端会收到[close](#onclose)事件的回调。若在上述任一过程中发生错误，客户端会收到[error](#onerror)事件的回调。
+客户端：使用WebSocket建立服务器与客户端的双向连接，需要先通过[createWebSocket()](#websocketcreatewebsocket)方法创建[WebSocket](#websocket)对象，然后通过[connect()](#connect)方法连接到服务器。当连接成功后，客户端会收到[open](#onopen)事件的回调，之后客户端就可以通过[send()](#send)方法与服务器进行通信。当服务器发信息给客户端时，客户端会收到[message](#onmessage)事件的回调。当客户端想要取消此连接时，通过调用[close()](#close)方法主动断开连接后，客户端会收到[close](#onclose)事件的回调。若在上述任一过程中发生错误，客户端会收到[error](#onerror)事件的回调。
     
-服务端：（从API version 23开始支持全设备使用，之前仅支持TV设备使用）使用WebSocket建立服务器与客户端的双向连接，需要先通过[createWebSocketServer](#websocketcreatewebsocketserver19)方法创建[WebSocketServer](#websocketserver19)对象，然后通过[start](#start19)方法启动服务器，监听客户端的申请建链的消息。当连接成功后，服务端会收到[connect](#onconnect19)事件的回调，之后服务端可以通过[send](#send19)方法与客户端进行通信，或者通过[listAllConnections](#listallconnections19)方法列举出当前与服务端建链的所有客户端信息。当客户端给服务端发消息时，服务端会收到[messageReceive](#onmessagereceive19)事件回调。当服务端想断开与某个客户端的连接时，可以通过调用[close](#close19)方法主动断开与某个客户端的连接，之后服务端会收到[close](#onclose19)事件的回调。当服务端想停止service时，可以调用[stop](#stop19)方法。若在上述任一过程中发生错误，服务端会收到[error](#onerror19)事件的回调。
+服务端：（从API version 23开始支持全设备使用，之前仅支持TV设备使用）使用WebSocket建立服务器与客户端的双向连接，需要先通过[createWebSocketServer()](#websocketcreatewebsocketserver19)方法创建[WebSocketServer](#websocketserver19)对象，然后通过[start()](#start19)方法启动服务器，监听客户端的申请建链的消息。当连接成功后，服务端会收到[connect](#onconnect19)事件的回调，之后服务端可以通过[send()](#send19)方法与客户端进行通信，或者通过[listAllConnections()](#listallconnections19)方法列举出当前与服务端建链的所有客户端信息。当客户端给服务端发消息时，服务端会收到[messageReceive](#onmessagereceive19)事件回调。当服务端想断开与某个客户端的连接时，可以通过调用[close()](#close19)方法主动断开与某个客户端的连接，之后服务端会收到[close](#onclose19)事件的回调。当服务端想停止service时，可以调用[stop()](#stop19)方法。若在上述任一过程中发生错误，服务端会收到[error](#onerror19)事件的回调。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/9JcE0dq4RceuM1M4JC116g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/twlJZi11TMCEYUAjSgzBrQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -55,7 +55,7 @@ let ws: webSocket.WebSocket = webSocket.createWebSocket();
      []()[]()     
 #### WebSocket
      
-在调用WebSocket的方法前，需要先通过[webSocket.createWebSocket](#websocketcreatewebsocket)创建一个WebSocket。
+在调用WebSocket的方法前，需要先通过[webSocket.createWebSocket()](#websocketcreatewebsocket)创建一个WebSocket。
     
     
      []()[]()     
@@ -65,7 +65,7 @@ connect(url: string, callback: AsyncCallback<boolean>): void
      
 根据URL地址，建立一个WebSocket连接，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/-_EIOYphRsSYarbAcbfBsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/MEYMh9XqTXmOyHKUDjVGjA/note_3.0-zh-cn.png)       
        
 callback中返回的boolean值仅表示连接请求创建是否成功。如需感知WebSocket是否连接成功，需要在调用该接口前调用[on('open')](#onopen)订阅open事件。
       
@@ -77,7 +77,7 @@ callback中返回的boolean值仅表示连接请求创建是否成功。如需�
      
 系统能力：SystemCapability.Communication.NetStack
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/U6qjJMxXSEqMi291mrPURg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/5ysrk1h7Sz6NZPuL8NyzMg/caution_3.0-zh-cn.png)       
        
 URL地址长度不能超过1024个字符，否则会连接失败。从API version 15开始，URL地址长度限制由1024修改为2048。从API version 26开始，URL地址长度限制由2048修改为8196。
       
@@ -164,7 +164,7 @@ connect(url: string, options: WebSocketRequestOptions, callback: AsyncCallback<b
      
 根据URL地址，建立一个WebSocket连接，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/vuuGWKTQS_2T8O4XwRVokg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/d7_QRcLdQbeft3ehgw00_Q/note_3.0-zh-cn.png)       
        
 callback中返回的boolean值仅表示连接请求创建是否成功。如需感知WebSocket是否连接成功，需要在调用该接口前调用[on('open')](#onopen)订阅open事件。
       
@@ -176,7 +176,7 @@ callback中返回的boolean值仅表示连接请求创建是否成功。如需�
      
 系统能力：SystemCapability.Communication.NetStack
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Cg97UlGyRpiqZN0Z2JVUQA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/qr04uvuWTi6yFUjgX7EKbw/caution_3.0-zh-cn.png)       
        
 URL地址长度不能超过1024个字符，否则会连接失败。从API version 15开始，URL地址长度限制由1024修改为2048。从API version 26开始，URL地址长度限制由2048修改为8196。
       
@@ -289,7 +289,7 @@ connect(url: string, options?: WebSocketRequestOptions): Promise<boolean>
      
 根据URL地址和header，建立一个WebSocket连接。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/kob0gpPqQm2MDa1lZOO_cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/f8kvEPA-TdWLPzB4H2Yr6g/note_3.0-zh-cn.png)       
        
 callback中返回的boolean值仅表示连接请求创建是否成功。如需感知WebSocket是否连接成功，需要在调用该接口前调用[on('open')](#onopen)订阅open事件。
       
@@ -301,7 +301,7 @@ callback中返回的boolean值仅表示连接请求创建是否成功。如需�
      
 系统能力：SystemCapability.Communication.NetStack
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/oeAUE0hmTpuoFmKxX0_qSA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/7RRT9E4vQge-8M2LhaKaAA/caution_3.0-zh-cn.png)       
        
 URL地址长度不能超过1024个字符，否则会连接失败。从API version 15开始，URL地址长度限制由1024修改为2048。从API version 26开始，URL地址长度限制由2048修改为8196。
       
@@ -463,7 +463,7 @@ ws.on('open', (err: BusinessError, value: Object) => {
 });
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/JBdBSmWpRUKLtMh2IG57fQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ZZ8rSOyWSqeKfV6e-VBFAg/note_3.0-zh-cn.png)       
        
 send接口必须在监听到open事件后才可以调用。
       
@@ -552,7 +552,7 @@ ws.on('open', (err: BusinessError, value: Object) => {
 });
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/HaMAAnNBTCOMf5Mlrxr_Qw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/grgGGLa1SRmLJMn2frtItA/note_3.0-zh-cn.png)       
        
 send接口必须在监听到open事件后才可以调用。
       
@@ -747,7 +747,7 @@ promise.then((value: boolean) => {
      
 on(type: 'open', callback: AsyncCallback<Object>): void
      
-订阅WebSocket的打开事件，使用callback异步回调。该事件用于指示WebSocket是否连接成功。该接口需要在调用[connect](#connect)发起连接请求前调用。
+订阅WebSocket的打开事件，使用callback异步回调。该事件用于指示WebSocket是否连接成功。该接口需要在调用[connect()](#connect)发起连接请求前调用。
      
 元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
@@ -789,7 +789,7 @@ off(type: 'open', callback?: AsyncCallback<Object>): void
      
 取消订阅WebSocket的打开事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/vaPM5CMWTn6Kq8fY03S3RA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/a9El7LSTTRSM46g8v9211g/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -836,7 +836,7 @@ ws.off('open', callback1);
      
 on(type: 'openInfo', callback: AsyncCallback<WebSocketOpenInfo>): void
      
-订阅WebSocket的打开信息事件，使用callback异步回调。该事件用于获取WebSocket连接成功后的详细信息。该接口需要在调用[connect](#connect)发起连接请求前调用。
+订阅WebSocket的打开信息事件，使用callback异步回调。该事件用于获取WebSocket连接成功后的详细信息。该接口需要在调用[connect()](#connect)发起连接请求前调用。
      
 起始版本： 26.0.0
      
@@ -880,7 +880,7 @@ off(type: 'openInfo', callback?: AsyncCallback<WebSocketOpenInfo>): void
      
 取消订阅WebSocket的打开信息事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/jtYzmEACSn6JGBVD6JN3jQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/GJpQ4fNLQX6B9n3TbDJ1fA/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -931,7 +931,7 @@ on(type: 'message', callback: AsyncCallback<string | ArrayBuffer>): void
      
 订阅WebSocket的接收服务器消息事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/5uCthNmzSyaGa0MtS7MVZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/b9ScJAm5ThiUYBf7-h6W2Q/note_3.0-zh-cn.png)       
        
 AsyncCallback中的数据可以是字符串（API version 6开始支持）或ArrayBuffer（API version 8开始支持）。
       
@@ -973,7 +973,7 @@ off(type: 'message', callback?: AsyncCallback<string | ArrayBuffer>): void
      
 取消订阅WebSocket的接收服务器消息事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sLkWdYgKRIi3eR5NQYd98w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/O5zKD7RVT9OUPc1-3YvNQA/note_3.0-zh-cn.png)       
        
 AsyncCallback中的数据可以是字符串(API 6)或ArrayBuffer(API 8)。
        
@@ -1054,7 +1054,7 @@ off(type: 'close', callback?: AsyncCallback<CloseResult>): void
      
 取消订阅WebSocket的关闭事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Pw97Cs95TRaLkKzCCJe0Vw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/kj5VkdepQOeiNjdvR2Ikog/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -1135,7 +1135,7 @@ off(type: 'error', callback?: ErrorCallback): void
      
 取消订阅WebSocket的Error事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/KtsK7kFwT8CuvaCTECG3fA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/vwCRLcHVSLClMKzpyyhsRQ/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -1207,7 +1207,7 @@ off(type: 'dataEnd', callback?: Callback<void>): void
      
 取消订阅WebSocket的数据接收结束事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/wUyvqVxJQ7eZrrgU7J0V_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/_J0_M8A5Rp2hw_gPW22bBQ/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -1277,7 +1277,7 @@ off(type: 'headerReceive', callback?: Callback<ResponseHeaders>): void
      
 取消订阅HTTP Response Header事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/5Hgrn2-ETjucS3vssYQwyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/xDpo6wsVQ-qOC0np0DMZiA/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -1314,7 +1314,7 @@ createWebSocketServer(): WebSocketServer
      
 创建一个WebSocketServer对象，包括启动服务、发送数据、关闭连接、列出客户端信息、停止服务，订阅/取消订阅webSocket连接的连接事件、接收到客户端消息事件、关闭事件和错误事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/MpsHnp9OSAiw6Kvv-r__gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/YFwnxZmRT16JHcZx3t6o5g/note_3.0-zh-cn.png)       
        
 从API version 23开始支持全设备使用，之前仅支持TV设备使用。
       
@@ -1342,7 +1342,7 @@ let ws: webSocket.WebSocketServer = webSocket.createWebSocketServer();
      []()[]()     
 #### WebSocketServer19+
      
-在调用WebSocketServer方法前，需要先通过[webSocket.createWebSocketServer](#websocketcreatewebsocketserver19)创建一个WebSocketServer。
+在调用WebSocketServer方法前，需要先通过[webSocket.createWebSocketServer()](#websocketcreatewebsocketserver19)创建一个WebSocketServer。
     
     
      []()[]()     
@@ -1352,7 +1352,7 @@ start(config: WebSocketServerConfig): Promise<boolean>
      
 配置config参数，启动服务端service。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/3ksbdVNiR4uzc2sRyry8KQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/A-wS3nybS5WGb0OUPL1pqg/note_3.0-zh-cn.png)       
        
 在多次调用该接口时，应避免监听同一端口。
       
@@ -1441,7 +1441,7 @@ send(data: string | ArrayBuffer, connection: WebSocketConnection): Promise<boole
      
 通过WebSocket连接发送数据。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/BSdGUe7xQKaIndmMZGblWQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/y3UivPvjRV6CQPNW7clX3g/note_3.0-zh-cn.png)       
        
 send接口必须在监听到connect事件后才可以调用。
       
@@ -1538,7 +1538,7 @@ listAllConnections(): WebSocketConnection[]
      
 系统能力：SystemCapability.Communication.NetStack
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/WFIUGx8jSYmOOCqqb3NTwQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/7kL_KMvyQuCpUISTNfFrsQ/note_3.0-zh-cn.png)       
        
 该接口为异步调用，返回结果需通过await关键字等待异步操作完成，以确保正确获取到所有客户端连接信息。
       
@@ -1803,7 +1803,7 @@ off(type: 'connect', callback?: Callback<WebSocketConnection>): void
      
 取消订阅WebSocketServer的连接事件（客户端与服务端建链成功），使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/mQnp_wl7S-e9dq2CnlGLGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/JYi434LDQQuWs67UnssLRg/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -1879,7 +1879,7 @@ off(type: 'messageReceive', callback?: Callback<WebSocketMessage>): void
      
 取消订阅WebSocketServer的接收到客户端消息事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/mE-9OtmySY2JFkAsqmkviw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Bfl3W4eUSmqJJM0qmD1hQg/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -1961,7 +1961,7 @@ off(type: 'close', callback?: ClientConnectionCloseCallback): void
      
 取消订阅WebSocketServer的关闭事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/4JXH9RxWScifXs7027lIbQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/5eTEysE4QOCcZPbaEXTclg/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -2037,7 +2037,7 @@ off(type: 'error', callback?: ErrorCallback): void
      
 取消订阅WebSocketServer的Error事件，使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/uinZDpz8SlSMn0gK9WHyng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/mlXKmQMXSHqExsu_pthRKw/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -2110,9 +2110,9 @@ localServer.off('error');
           | supportOriginPort          | boolean          | 否          | 是          |           
 Origin是WebSocket握手请求中的HTTP请求头字段，用于标识请求来源，服务端可据此进行来源校验。该参数用于控制Origin字段是否携带自定义端口号。默认值为false。设置为true时：
           
-- 调用[connect](#connect)接口后，若其第一个参数url中指定的协议为ws，且显式指定的端口号不是80，则Origin字段中会携带对应的端口；其他情况不携带端口号。
+- 调用[connect()](#connect)接口后，若其第一个参数url中指定的协议为ws，且显式指定的端口号不是80，则Origin字段中会携带对应的端口；其他情况不携带端口号。
           
-- 调用[connect](#connect)接口后，若其第一个参数url中指定的协议为wss，且显式指定的端口号不是443，则Origin字段中会携带对应的端口号；其他情况不携带端口号。
+- 调用[connect()](#connect)接口后，若其第一个参数url中指定的协议为wss，且显式指定的端口号不是443，则Origin字段中会携带对应的端口号；其他情况不携带端口号。
           
 设置为false时，Origin字段不会携带端口号。
           

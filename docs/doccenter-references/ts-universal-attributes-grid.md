@@ -6,7 +6,7 @@
 
 栅格设置可以为布局提供规律性的结构，解决多尺寸多设备的动态布局问题，保证不同设备上各个模块的布局一致性，适用于响应式布局开发、多设备UI适配、跨设备布局统一等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/wtzaVPwhTNWvhQcYaA82gw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/YfjdwIXdQ1uF9bO9Ou155w/note_3.0-zh-cn.png) 
  
 
 - 
@@ -115,7 +115,7 @@ lg?: number | { span: number, offset: number }
 
 设置不同设备类型下的栅格配置。gridSpan和gridOffset用于设置默认占用列数和偏移列数，仅在useSizeType未配置对应尺寸时生效。示例中useSizeType配置了sm尺寸的值（span: 2, offset: 1），若要在其他未配置的尺寸下实现相同的栅格效果，可通过gridSpan和gridOffset设置默认值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/iuFBYo8qTZeTwX2k7T4G4Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Mj1NafR9TrCl-KmHQU2I6A/note_3.0-zh-cn.png) 
  
 本示例展示的是已废弃接口的用法。建议使用新组件[GridCol](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridcol)、[GridRow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-gridrow)来实现栅格布局。
   
@@ -202,16 +202,16 @@ struct GridContainerExample1 {
  
 图1 设备宽度为SM
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/maTkb3VWQXGN18XfhZaVQw/zh-cn_image_0000002834387537.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/OQj4-6i2RzW20QlnEYPAHQ/zh-cn_image_0000002810366310.png)
  
 图2 设备宽度为MD
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/s8HRbZ_3QPaBV5xayCe64A/zh-cn_image_0000002805987848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Xe0JarGlRUCwGt8mBnzvYw/zh-cn_image_0000002838526209.png)
  
 图3 设备宽度为LG
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/coug8nzgSrq92sVt_7hVvQ/zh-cn_image_0000002834467537.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/1ySGZbF-RSu-0vSllI_o-g/zh-cn_image_0000002810526306.png)
  
 图4 单独设置gridSpan和gridOffset在特定屏幕大小下的效果与useSizeType效果一致
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/fA2ynxs6Qdaar5sEEx4M_Q/zh-cn_image_0000002806147784.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Qk5qQHLVRpG2KRa44J9SAQ/zh-cn_image_0000002838486239.png)

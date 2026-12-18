@@ -51,6 +51,8 @@
      []()[]()     
 #### 接口定义
      
+从API版本26.0.0开始，新增[applyHoveredAttribute](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#applyhoveredattribute)接口。
+     
 ```TypeScript
 declare interface AttributeModifier<T> {
 
@@ -64,10 +66,12 @@ declare interface AttributeModifier<T> {
 
   applySelectedAttribute?(instance: T): void;
 
+  applyHoveredAttribute?(instance: T): void;
+
 }
 ```
      
-AttributeModifier是一个接口，开发者需要实现其中的applyXxxAttribute方法来实现对应场景的属性设置。Xxx表示多态的场景，支持默认态（Normal）、按压态（Pressed）、焦点态（Focused）、禁用态（Disabled）、选择态（Selected）。T是组件的属性类型，开发者可以在回调中获取到属性对象，通过该对象设置属性。
+AttributeModifier是一个接口，开发者需要实现其中的applyXxxAttribute方法来实现对应场景的属性设置。Xxx表示多态的场景，支持默认态（Normal）、按压态（Pressed）、焦点态（Focused）、禁用态（Disabled）、选择态（Selected）、悬浮态（Hovered）。T是组件的属性类型，开发者可以在回调中获取到属性对象，通过该对象设置属性。
      
 ```TypeScript
 declare class CommonMethod<T> {
@@ -159,7 +163,7 @@ struct Button1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Q4PdR7o1TzeFpztE1k0AJQ/zh-cn_image_0000002834385009.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/yPjAfrCcS2KBwx_7Lfst5A/zh-cn_image_0000002838483723.gif)
      
 ```TypeScript
 export class MyButtonModifier implements AttributeModifier<ButtonAttribute> {
@@ -213,7 +217,7 @@ struct Button2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/kBzk4qxCSia_DCIP4in-GA/zh-cn_image_0000002805985316.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/TerKVLNFSpma2HwoBd8rdw/zh-cn_image_0000002810363796.gif)
      
 当一个组件上多次使用applyNormalAttribute设置不同的Modifier实例时，每次状态变量刷新均会按顺序执行这些实例的方法属性设置，遵循属性覆盖原则，即后设置的属性生效。
      
@@ -284,7 +288,7 @@ struct Button3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/USKVyqfJT4WZ6VPFOjZK_A/zh-cn_image_0000002834465003.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/37Bkf4vpR2ynTIaLjsJf3g/zh-cn_image_0000002838523693.gif)
     
     
      []()[]()     
@@ -332,7 +336,7 @@ struct Button4 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/2Xrh4pQeSlaywklsvohtKA/zh-cn_image_0000002806145254.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/mDHMg4MQTCiiLyKKKBcbOQ/zh-cn_image_0000002810523792.gif)
     
     
      []()[]()     

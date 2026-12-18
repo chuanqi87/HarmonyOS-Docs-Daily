@@ -6,7 +6,7 @@
 
 堆叠容器，子组件按照顺序依次入栈，后一个子组件覆盖前一个子组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/cL0xELbTR5q_1Fc1GuEmrg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/yI11FRqrSG618aY_qtQ9jQ/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -82,4 +82,4 @@
  
 4×4卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/j1nn2-PISH-z0msbE2IrBQ/zh-cn_image_0000002834467797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Oo86yHH_SaCQJOPbCFc4Sg/zh-cn_image_0000002810526564.png)

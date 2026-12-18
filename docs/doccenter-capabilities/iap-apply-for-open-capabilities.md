@@ -29,18 +29,18 @@
 -        
 进入“开放能力管理”页签，点击“开放能力申请”，找到“应用内购买服务”，点击“嵌入式收银台”对应的“申请”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/-UMj474eSE-dw-TJthblcw/zh-cn_image_0000002805986432.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ZkJK79XqRJiqx4FuWxrZAQ/zh-cn_image_0000002838524799.png)
       
       
 -        
 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用介绍、使用场景，然后点击“提交”按钮。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/g-axUa_WQ3CMDINuJtVgxA/zh-cn_image_0000002834466113.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/s3RsYbHxTQOoYWgS9klZTg/zh-cn_image_0000002810524896.png)
        
 返回“开放能力管理”页面，原“申请”变为“申请中”，5个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Mo8NfHzPS0-vqf0p1HD9GA/zh-cn_image_0000002806146362.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/k7eKrIYhTgClTrmv1sptmg/zh-cn_image_0000002838484829.png)
        
 申请通过后，互动中心会发送通知给开发者，同时“申请中”会变为置灰显示的“申请”，至此，应用已成功开启嵌入式收银台开放能力。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/l-rR60g-RDWnWKsbUNgJzQ/zh-cn_image_0000002834386121.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/u1sEDsNGQ8Sj_uQifD9dGg/zh-cn_image_0000002810364902.png)

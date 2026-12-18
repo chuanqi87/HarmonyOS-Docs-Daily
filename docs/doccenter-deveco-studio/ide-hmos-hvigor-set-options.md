@@ -954,7 +954,7 @@ ohos.processLib.optimization
    | 
 布尔值
    | 
-是否启用[ProcessLibs任务](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-task-process#li671313965913)性能优化，启用后可以减少ProcessLibs任务中so增量判定的耗时。
+是否启用[ProcessLibs任务](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-task-process#section185256319556)性能优化，启用后可以减少ProcessLibs任务中so增量判定的耗时。
  
 
 - true：启用。

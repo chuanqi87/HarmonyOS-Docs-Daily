@@ -606,67 +606,67 @@ struct SystemMaterialPage {
      
 ULTRA_THIN样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/2g6YwAxXQICr3vLnRSS_7A/zh-cn_image_0000002806146934.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/DFA7t8DIQ4iljSA-C49cPQ/zh-cn_image_0000002838485399.jpg)
      
 THIN样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/TvG26NpAQe6PDbQH0A90yA/zh-cn_image_0000002834386699.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/XInhRv-tRvSmodcnWp9vVA/zh-cn_image_0000002810365472.jpg)
      
 REGULAR样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Qfd_ekTWRgGk3inXxAK-OA/zh-cn_image_0000002805987008.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/eASWc-h2RdSHHJLi5zqmDg/zh-cn_image_0000002838525371.jpg)
      
 THICK样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/K-DuxEaERoGa3iHt4OKkGQ/zh-cn_image_0000002834466693.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/dNKq7ohFSS2s5qOgFqyogQ/zh-cn_image_0000002810525468.jpg)
      
 ULTRA_THICK样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/hGQSKLG_TBeyv6UTOqQ53Q/zh-cn_image_0000002806146938.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/sbSu3TqZRwaaPvrJg2_Mug/zh-cn_image_0000002838485401.jpg)
      
 在支持沉浸式材质的中算力设备上表现：
      
 ULTRA_THIN样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/zWUIufLNRgyZxDU2VF72fw/zh-cn_image_0000002834386701.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/n9apQdYDTdS9tQtoOoHRTQ/zh-cn_image_0000002810365474.jpg)
      
 THIN样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/CqQj-6iGQheLom9YWYPdEQ/zh-cn_image_0000002805987010.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/DbVFShDiRFmhG-iBYhk7PQ/zh-cn_image_0000002838525373.jpg)
      
 REGULAR样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/7_jYCe5fTU2mFN6fbWuLXA/zh-cn_image_0000002834466695.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/kHt64OatT-eIw7me8CMN2A/zh-cn_image_0000002810525470.jpg)
      
 THICK样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/hcWLg1qlSeegJHwIUk4CxQ/zh-cn_image_0000002806146940.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/BCgJ2JROQVKa8BsDDNA35A/zh-cn_image_0000002838485403.jpg)
      
 ULTRA_THICK样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/3ga-VQNlTCepUVs0UuBWEg/zh-cn_image_0000002834386703.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/hT1HXJ9RS4e9K4syjbta-g/zh-cn_image_0000002810365476.jpg)
      
 在支持沉浸式材质的高算力设备上表现：
      
 ULTRA_THIN样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Aran4agrSsqO_sycbIuGiw/zh-cn_image_0000002805987012.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/rB0vBU6BQyytNKig6BEUuw/zh-cn_image_0000002838525375.jpg)
      
 THIN样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/UtHODOEBSYi9Rf4Tg-26qQ/zh-cn_image_0000002834466697.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/53MWvuo-T3OaKJkMdiGhoQ/zh-cn_image_0000002810525472.jpg)
      
 REGULAR样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/h1_kabecQzGS-u2-2T54eg/zh-cn_image_0000002806146942.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/cFmKHQnPS--VKgImhRU9NA/zh-cn_image_0000002838485405.jpg)
      
 THICK样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/PSdQOACqRUaI0FKZlKSUaA/zh-cn_image_0000002834386705.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/GWRNSp4USPGu8Rqg3hol2A/zh-cn_image_0000002810365478.jpg)
      
 ULTRA_THICK样式：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/REveOMjxQFezYER0Hejhjg/zh-cn_image_0000002805987014.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/qNVFhROURBGifln4FLXefg/zh-cn_image_0000002838525377.jpg)
     
     
      []()[]()     
@@ -742,15 +742,15 @@ struct MaterialInfoPage {
      
 在支持沉浸式材质的高算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/K7aMSBxPSGSZmrPKWaL6QA/zh-cn_image_0000002834466699.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/F4wGn0GLT3WBlLPWjW1yjw/zh-cn_image_0000002810525474.jpg)
      
 在支持沉浸式材质的中算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/GgwC-XnNSe606H30JtsfFA/zh-cn_image_0000002806146944.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/wRZGV17mQruu-rO4aVmLFg/zh-cn_image_0000002838485407.jpg)
      
 在支持沉浸式材质的低算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/hNL6G0FrQbm53a_tNykExA/zh-cn_image_0000002834386707.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/lmIJr3-sR8iMD7ikJ6STkw/zh-cn_image_0000002810365480.jpg)
     
     
      []()[]()     
@@ -798,15 +798,15 @@ struct Index {
      
 在支持沉浸式材质的高算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/kFyVqu-ORAe3jGU5S_Mk5Q/zh-cn_image_0000002805987016.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/2MMynyptRRaAKHFHLrnDrA/zh-cn_image_0000002838525379.gif)
      
 在支持沉浸式材质的中算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/HdZ888QxSK6Y4qzHlroi9g/zh-cn_image_0000002834466701.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/RsiYNNwsSuueZydqsG6CyA/zh-cn_image_0000002810525476.gif)
      
 在支持沉浸式材质的低算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Mrw9xmaXS3-cO4hU4xsZMA/zh-cn_image_0000002806146946.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/PmyvT6krTBCtTiMq0R6hzg/zh-cn_image_0000002838485409.gif)
     
     
      []()[]()     
@@ -885,15 +885,15 @@ struct NavigationTitleMaterialDemo {
      
 在支持沉浸式材质的高算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/SBbxwE83QAGkkzXG0GeKfw/zh-cn_image_0000002834386709.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/KI5qF96WSe-H4vqiz-5I9g/zh-cn_image_0000002810365482.gif)
      
 在支持沉浸式材质的中算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/oqDDd1gyROqvcicEQzYvSA/zh-cn_image_0000002805987018.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/GTWHTlawQQqfJbL1jE3SNQ/zh-cn_image_0000002838525381.gif)
      
 在支持沉浸式材质的低算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/CulG00EXS-G-DwsipjWw5A/zh-cn_image_0000002834466703.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VUrx-0EMQqqKeEyIAmmu2A/zh-cn_image_0000002810525478.gif)
     
     
      []()[]()     
@@ -997,16 +997,16 @@ struct NavigationTitleMaterialDemo {
      
 在支持沉浸式材质的高算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/277Q7IvkSTetrmQmN6BYXA/zh-cn_image_0000002806146948.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PmHxbkEST1WokbQ4E5T7mQ/zh-cn_image_0000002838485411.jpg)
      
 在支持沉浸式材质的中算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/DOj92dExSca2HwQUpielsQ/zh-cn_image_0000002834386711.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/2t8tTlW7TviqbF0HNZCDLA/zh-cn_image_0000002810365484.jpg)
      
 在支持沉浸式材质的低算力设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/--m7k5twTwGlbCcg3VKJLQ/zh-cn_image_0000002805987020.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/jl-YDb3NTMarib9GFWsuIA/zh-cn_image_0000002838525383.jpg)
      
 在不支持沉浸式材质的设备上表现：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/tEaYP2WNQcWFHBbjSHbkhA/zh-cn_image_0000002834466705.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/cvNfqPLeRRm3QcEwhOI3Jw/zh-cn_image_0000002810525480.jpg)

@@ -19,7 +19,7 @@ Marker有默认风格，同时也支持自定义。由于内容丰富，以下�
      
 6.1.1(24)开始，支持监听Marker长按事件。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/S3hDksH1SIenaSqivpNSmQ/zh-cn_image_0000002805986542.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/aXEqqP5RQg6r9Y33lcdi0g/zh-cn_image_0000002838524909.jpg)
     
     
      []()[]()     
@@ -127,7 +127,7 @@ struct MapMarkerDemo {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Gq7ZEhInQJulDKx7LsiFWA/zh-cn_image_0000002834466225.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/5am6AZVkRYynSYrIcgEKiQ/zh-cn_image_0000002810525006.jpg)
       
       
 -        
@@ -169,7 +169,7 @@ let markerOptions: mapCommon.MarkerOptions = {
 this.marker = await this.mapController.addMarker(markerOptions);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/b6qIMFivQTiZFN3-B3LVzQ/zh-cn_image_0000002806146472.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/Sc1zAeEWROSpCPCYRaKoBQ/zh-cn_image_0000002838484939.jpg)
     
     
      []()[]()     
@@ -212,11 +212,11 @@ console.info(`isAnnotationVisible is: ` + isAnnotationVisible);
      
 图1 隐藏Marker文字之前
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Xg7TSMp_RoKm4ZTVVyzN_g/zh-cn_image_0000002834386231.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/9-Vid-3TRh6vwYU4kpqTPQ/zh-cn_image_0000002810365012.jpg)
      
 图2 隐藏Marker文字之后
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/gxklpScATwmjDt4Zqlmxzw/zh-cn_image_0000002805986544.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/W1oKvWQ9QBaicQciEmlv3w/zh-cn_image_0000002838524911.jpg)
     
     
      []()[]()     
@@ -255,7 +255,7 @@ let markerOptions: mapCommon.MarkerOptions = {
 this.marker = await this.mapController.addMarker(markerOptions);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/K43hkwSdSO2VnEUWJ7WAzQ/zh-cn_image_0000002834466227.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/gsVupW_0QYac_s4vreD1cw/zh-cn_image_0000002810525008.gif)
     
     
      []()[]()     
@@ -351,7 +351,7 @@ this.marker.setInfoWindowAnchor(1, 1);
 this.marker.setInfoWindowVisible(true);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/MpbWJRzsTBuJvVqFwtCdOg/zh-cn_image_0000002806146474.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/JWKBbs3WTiWDNcsNTZvdlg/zh-cn_image_0000002838484941.jpg)
     
     
      []()[]()     
@@ -440,7 +440,7 @@ struct MapMarkerDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/9J3IX6inSzSCptvpQE4xaQ/zh-cn_image_0000002834386233.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/cEWWDS-2Qz6LQlRgTrCJIQ/zh-cn_image_0000002810365014.jpg)
     
     
      []()[]()     
@@ -553,7 +553,7 @@ struct MapMarkerDemo {
      
 展示效果如图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/29LBD5bUQreFqGBYzYGiuQ/zh-cn_image_0000002805986546.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/IWo3eyraS3ueYv6sdzplIQ/zh-cn_image_0000002838524913.gif)
     
     
      []()[]()     
@@ -662,7 +662,7 @@ struct MapMarkerDemo {
      
 展示效果如图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/y8QIc1HfQ3eoBS4ijIWbdQ/zh-cn_image_0000002834466229.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/tdyaElfBT3Kzni_xTxVlFw/zh-cn_image_0000002810525010.gif)
     
     
      []()[]()     
@@ -740,4 +740,4 @@ struct MapMarkerDemo {
      
 展示效果如图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/8BiCpAHORKqKX1LNI3U5Uw/zh-cn_image_0000002806146476.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/VVLstgiIRnuIkoeFhwNETQ/zh-cn_image_0000002838484943.jpg)

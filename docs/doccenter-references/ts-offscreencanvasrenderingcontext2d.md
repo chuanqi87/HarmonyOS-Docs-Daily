@@ -6,7 +6,7 @@
     
 使用OffscreenCanvasRenderingContext2D在Canvas上进行离屏绘制，绘制对象可以是形状、文本、图片等。离屏绘制是指将需要绘制的内容先绘制在缓冲区，然后将其转换成图片，一次性绘制到Canvas上。离屏绘制使用CPU进行绘制，绘制速度较慢，对绘制速度有要求的场景应避免使用离屏绘制。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/eUupKNXsSw6xK3Iq7AM7rg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/GW_LzwbHQr6T5_UBhKyItg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -202,7 +202,7 @@ struct ToDataURL {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/9dNnpIM1ThmFHTrI22dq0g/zh-cn_image_0000002834387299.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/m2B_kq3QTB2-0nJhi0QalA/zh-cn_image_0000002810366072.png)
     
     
      []()[]()     
@@ -265,4 +265,4 @@ struct PutImageData {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/gKGrhME9S8a5BWSS2a0Rog/zh-cn_image_0000002805987610.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Afe6KLaDSrWLIOvAODZO9A/zh-cn_image_0000002838525971.png)

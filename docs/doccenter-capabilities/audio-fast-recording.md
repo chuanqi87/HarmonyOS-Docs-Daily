@@ -105,18 +105,17 @@ OH_AudioStreamBuilder_SetLatencyMode(builder, latencyMode);
 设置数据回调函数示例：
      
 ```
-int32_t MyOnReadData_Legacy(
+void MyOnReadData(
     OH_AudioCapturer* capturer,
     void* userData,
-    void* buffer,
-    int32_t length)
+    void* audioData,
+    int32_t audioDataSize)
 {
-    // 从buffer中取出length长度的录音数据。
-    return 0;
+    // 从audioData中取出audioDataSize字节的录音数据。
 }
 // ...
     // 配置读入音频数据回调函数。
-    OH_AudioCapturer_OnReadDataCallback readDataCb = MyOnReadData_NewAPI;
+    OH_AudioCapturer_OnReadDataCallback readDataCb = MyOnReadData;
     OH_AudioStreamBuilder_SetCapturerReadDataCallback(builder, readDataCb, nullptr);
 ```
      
@@ -144,6 +143,6 @@ int32_t MyOnReadData_Legacy(
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/bH1ysVA0Qc66QD3U5fo7Xg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/0zDBY8S4SW26mUemDeVG6Q/caution_3.0-zh-cn.png)         
          
 音频流控制接口执行会有耗时（例如OH_AudioCapturer_Stop接口单次执行普遍超过50ms），应避免在主线程中直接调用，以免造成界面显示卡顿。

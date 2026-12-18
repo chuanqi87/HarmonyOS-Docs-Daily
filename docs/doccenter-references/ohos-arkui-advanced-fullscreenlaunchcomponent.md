@@ -6,7 +6,7 @@
     
 全屏启动元服务组件，当提供方授权使用方嵌入式运行元服务时，使用方全屏嵌入式运行元服务；未授权时，使用方跳出式拉起元服务。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/SRgBTLVJSFyrnUPriAm-HQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/TmmlasUnQFqvEz4BTEBq6g/note_3.0-zh-cn.png)      
       
 该组件从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -70,7 +70,7 @@ FullScreenLaunchComponent({ content: Callback<void>, appId: string, options?: At
                  
         
           | onTerminated18+          | [Callback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-base#callback)<[TerminationInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-embedded-component#terminationinfo)>          | 否          | -          |           
-被拉起的嵌入式运行元服务通过点击元服务退出按钮、手势侧滑、调用[terminateSelfWithResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateselfwithresult)或者[terminateSelf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)正常退出时，触发本回调函数。
+被拉起的嵌入式运行元服务通过点击元服务退出按钮、手势侧滑、调用[terminateSelfWithResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateselfwithresult)或者[terminateSelf()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)正常退出时，触发本回调函数。
           
 元服务API： 从API version 18开始，该接口支持在元服务中使用。
                  
@@ -83,14 +83,14 @@ FullScreenLaunchComponent({ content: Callback<void>, appId: string, options?: At
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/niAWfdDbRNqSqpxTryvXpQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/7YnOy2BdQn6RKkaGdqit0g/note_3.0-zh-cn.png)       
        
         
-- 若元服务通过调用[terminateSelfWithResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateselfwithresult)退出，其携带的信息会传给回调函数的入参；
+- 若元服务通过调用[terminateSelfWithResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateselfwithresult)退出，其携带的信息会传给回调函数的入参；
         
-- 若元服务通过调用[terminateSelf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)退出，上述回调函数的入参中，"code"取默认值"0"，"want"为"undefined"；
+- 若元服务通过调用[terminateSelf()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#terminateself)退出，上述回调函数的入参中，"code"取默认值"0"，"want"为"undefined"；
         
-- 从API版本26.0.0开始，元服务通过手势侧滑退出触发onTerminated回调。
+- 从API版本26.0.0开始，元服务通过手势侧滑退出触发onTerminated()回调。
        
       
      
@@ -103,7 +103,7 @@ FullScreenLaunchComponent({ content: Callback<void>, appId: string, options?: At
      
 FullScreenLaunchComponent组件需要由使用方调用。在提供方完成本地的安装后，即可在使用方应用或者元服务中全屏嵌入式拉起提供方的元服务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/G1poX_wNScCpskSiYs216A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/zaJyd1WdR0qNU-nPRpKg7g/note_3.0-zh-cn.png)       
        
 由于嵌入式元服务运行在独立进程，其崩溃异常不会直接暴露在宿主的日志中。本地调试时可通过以下方式查看真实报错栈：
        

@@ -15,7 +15,7 @@ RichEditor是支持图文混排和文本交互式编辑的组件，通常用于�
      
 下图展示了组件元素的构成。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/eDcFupX-Rg-7pZ-UtwcdTA/zh-cn_image_0000002805985034.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/-6im-ZDHRYu1b36wFV3yiQ/zh-cn_image_0000002810363510.jpg)
      
 组件的元素构成包括：
      
@@ -92,7 +92,7 @@ struct CreateRichEditor {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/a_3d422CR6ueO9FPd65-vQ/zh-cn_image_0000002834464721.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Z3py_o8fRVWD4gUotRmmTw/zh-cn_image_0000002838523409.gif)
     
     
      []()[]()     
@@ -141,7 +141,7 @@ struct CreateRichEditor {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/3q71KhQXQlaKRLLNmKveDw/zh-cn_image_0000002806144972.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/3KJK8mOXSjam9T5llhqv3w/zh-cn_image_0000002810523506.gif)
     
     
      []()[]()     
@@ -199,7 +199,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Iybs2PTqQ0qWotexH6ui5A/zh-cn_image_0000002834384729.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/2zECxnSvTYuOQ7pyGBevaQ/zh-cn_image_0000002838483439.gif)
     
     
      []()[]()     
@@ -250,7 +250,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/MH3LQIDwQiOm5ZqA5If1cw/zh-cn_image_0000002805985036.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/gGQRHI6zR06aJZnNHXFepw/zh-cn_image_0000002810363512.gif)
     
     
      []()[]()     
@@ -320,7 +320,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/dYdbRenAQd27SG4MLpapZg/zh-cn_image_0000002834464723.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/oURFeUBCQxSyNu2UUcg6LA/zh-cn_image_0000002838523411.gif)
     
     
      []()[]()     
@@ -372,7 +372,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/IG0l9opZQpO4lz0J2BAAsg/zh-cn_image_0000002806144974.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/48_JH42QTRWfGI9HGUw0rA/zh-cn_image_0000002810523508.gif)
     
     
      []()[]()     
@@ -440,7 +440,7 @@ struct GetGraphicInfoInComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/f-ySSn2-TBi8N_2_U8eM2w/zh-cn_image_0000002834384731.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/j_gwwFT2RTy0XBMv2nqOHQ/zh-cn_image_0000002838483441.gif)
     
     
      []()[]()     
@@ -479,7 +479,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/EOnxcWVqRuqVrc0JVIR1fw/zh-cn_image_0000002805985038.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/4Te4PRlDRd6CNuuT1Bj7BA/zh-cn_image_0000002810363514.gif)
     
     
      []()[]()     
@@ -507,7 +507,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Bj5_rhjLT8GpKEjlRVl96w/zh-cn_image_0000002834464725.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/cHyJB31WR22D11THltYRBw/zh-cn_image_0000002838523413.gif)
     
     
      []()[]()     
@@ -584,7 +584,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/UJlwuvOsS8qanzeqSPW_Ig/zh-cn_image_0000002806144976.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/QgHGm2b4ToGhwWMDELAcaw/zh-cn_image_0000002810523510.gif)
     
     
      []()[]()     
@@ -656,7 +656,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/zdHOSpK3RFu1vG91o1DUkw/zh-cn_image_0000002834384733.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Utw_cdRfRG2rIIA3jYFxEg/zh-cn_image_0000002838483443.gif)
     
     
      []()[]()     
@@ -859,7 +859,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/dNNy0_LRSaSU2p8QKI82SQ/zh-cn_image_0000002805985040.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/dgtV9Y0GQNKEb5h7zEkB_Q/zh-cn_image_0000002810363516.gif)
      
 更多事件使用请参考[RichEditor事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#事件)。
     
@@ -906,7 +906,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/BqTNdBHNTO2SkqvdBNW7TQ/zh-cn_image_0000002834464727.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/dUcYQAmnQyyt3phaVTKz0Q/zh-cn_image_0000002838523415.gif)
     
     
      []()[]()     
@@ -958,7 +958,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/U89xhszZSdKYErvcnWJ-Ww/zh-cn_image_0000002806144978.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/LYrpgWkWSXiUMIaRKDjBjQ/zh-cn_image_0000002810523512.gif)
     
     
      []()[]()     
@@ -1005,7 +1005,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/PMTdQ0dXRW-k3Dt29pQvJw/zh-cn_image_0000002834384735.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/uLAZWyNAQEWQbJEApyKnfg/zh-cn_image_0000002838483445.gif)
     
     
      []()[]()     
@@ -1107,7 +1107,7 @@ struct PrepareMenu {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/HTzNh0veQ3yNUq4ncJIwSw/zh-cn_image_0000002805985042.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/yCOtA4GNRBSW_eeD7IPBJg/zh-cn_image_0000002810363518.gif)
     
     
      []()[]()     
@@ -1165,7 +1165,7 @@ struct DisableSystemServiceMenu {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/_AZCHB_oQh6T_qY4ATx5SQ/zh-cn_image_0000002834464729.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/R5eMaunUR2yTqn5rLx_EJA/zh-cn_image_0000002838523417.gif)
      
 通过[disableMenuItems](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-textmenucontroller#disablemenuitems20)可以屏蔽富文本选择菜单内指定的系统服务菜单项。
      
@@ -1218,7 +1218,7 @@ struct DisableMenuItem {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/l37T0gMsQZClq-H16ypRrA/zh-cn_image_0000002806144980.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/tiQFJzDJTuSR32VqmbfRaw/zh-cn_image_0000002810523514.gif)
     
     
      []()[]()     
@@ -1301,7 +1301,7 @@ SystemMenu() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/QEJctHSxSuawJ7rvU68QqQ/zh-cn_image_0000002834384737.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/s0NqbJY3TzmaemyEdUrVPg/zh-cn_image_0000002838483447.gif)
     
     
      []()[]()     
@@ -1348,7 +1348,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/AZy-Mab-SnOjKFhsfF3UCw/zh-cn_image_0000002805985044.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/L-Huq-CGT-6NlidD3Rnwew/zh-cn_image_0000002810363520.gif)
     
     
      []()[]()     
@@ -1414,7 +1414,7 @@ struct SetUserPresetTextStyles {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ZU6gU7dRRrmmnw0rMMCvjw/zh-cn_image_0000002834464731.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/CojO0wgCQUSfhqxlWGRfHA/zh-cn_image_0000002838523419.gif)
     
     
      []()[]()     
@@ -1455,7 +1455,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/zLRBqZMeSmGYaNGuieyGsw/zh-cn_image_0000002806144982.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/pz6I0qwFTj-4LlM0kXufKA/zh-cn_image_0000002810523516.jpg)
      
 通过[DecorationOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#decorationoptions20)中的enableMultiType设置多装饰线，比如同时设置下划线和中划线。
      
@@ -1507,7 +1507,7 @@ Button($r('app.string.Demo_SetStyledStringButton'))
   })
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/6skYMN9PSrSl6T3-RyaVzw/zh-cn_image_0000002834384739.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/d_N_gqXwRrykX9-rPAeVyw/zh-cn_image_0000002838483449.jpg)
     
     
      []()[]()     
@@ -1554,7 +1554,7 @@ build() {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/o8EiZ1AiSiSE_ZvHDgeGJw/zh-cn_image_0000002805985046.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/WZPgiD72SsegZFekjoj5EQ/zh-cn_image_0000002810363522.jpg)
     
     
      []()[]()     
@@ -1605,7 +1605,7 @@ struct EnableAutoSpacing {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/XWC5OVqHQ76nU9CopEkg7g/zh-cn_image_0000002834464733.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/fKuLHr2JRoiHrAjHz_gQuA/zh-cn_image_0000002838523421.gif)
     
     
      []()[]()     

@@ -65,7 +65,7 @@ try {
      
 应用需要为用户创建数字身份时，可以使用数字身份服务创建及使用与用户DID关联的密钥、导入用户DID文档等信息至设备。创建数字身份后，应用可基于用户DID标识为用户颁发凭证，并使用用户DID密钥对数据签名授权。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/DkHDzvMBR0aSEIJnSKJ80g/zh-cn_image_0000002834465469.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/CjpQ1VEATI-BIWTDFoITGw/zh-cn_image_0000002810524258.png)
      
 流程说明：
      
@@ -87,7 +87,7 @@ try {
      
 应用为用户颁发数字身份凭证（例如教师凭证等），可以使用数字身份服务将数字身份凭证导入至设备安全存储，用于后续便携出示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/32Pnmy-KQR2x6crzZOLegA/zh-cn_image_0000002806145720.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/M-yZuQ1mRFy8-2gY1YXN_w/zh-cn_image_0000002838484191.png)
      
 流程说明：
      
@@ -105,7 +105,7 @@ try {
      
 应用作为验证方，需要请求用户的数字身份凭证用于验证用户身份或者发放相应权益时，可以使用数字身份服务请求获取用户凭证，用户确认出示的凭证及披露的属性字段后，数字身份服务会将凭证出示到验证方应用。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/b41kNabCSA2D65LX5wJuhg/zh-cn_image_0000002834385477.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/dMEYZWItTL6kqh8XbYNMnQ/zh-cn_image_0000002810364264.png)
      
 流程说明：
      
@@ -157,14 +157,20 @@ try {
      
       
 -        
-导入DID模块，构造密钥生成请求。
+导入DID模块。
        
 ```typescript
 import { did } from '@kit.OnlineAuthenticationKit';
 import { buffer } from '@kit.ArkTS';
 import { common } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit'; // 这些导入did等相关模块的函数放在文件最开头，后续的示例代码不再一一展示写出
-
+```
+      
+      
+-        
+构造密钥生成请求，调用generateKey接口生成DID密钥。
+       
+```typescript
 // 以下获取context的代码要放进UI组件类中调用，通用的获取方法，后续的示例代码不再一一展示写出
 let context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
 
@@ -377,7 +383,9 @@ async function importDigitalCredential() {
        "proofValue": "XXXXXXXX"
    }
 }
-
+```
+       
+```typescript
 // VC格式2
 // 注：仅支持解析以下列出字段，若多传不可识别的字段，默认不解析，但是会正常存储，也会作为VC的一部分组装进后续的VP中。不同的VC格式会走向不同的默克尔根计算方式，请根据实际需要选择。
 {
@@ -550,7 +558,9 @@ async function getDigitalCredential() {
     "proofValue": "XXXXXXXX"
     }
 }
-
+```
+     
+```typescript
 // VP格式2
 {
     "@context": [

@@ -11,7 +11,7 @@
      
 startAbilityByType接口中type字段为navigation，支持路线规划、导航、位置搜索三种意图场景，对应的wantParam参数如下：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/toJzSCNNRoWlsVuhsCmsCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/gcDCct3CQaKjQRW0Mt1x4Q/note_3.0-zh-cn.png)       
        
 本文中的经纬度均采用GCJ-02坐标系统。
       
@@ -187,7 +187,7 @@ struct Index {
        
 效果示例图：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/wsel5quVTn-c0tYVt0cm-A/zh-cn_image_0000002834384195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/4CFSakZuQR-sNJOsrpUsYg/zh-cn_image_0000002838482905.png)
       
      
     

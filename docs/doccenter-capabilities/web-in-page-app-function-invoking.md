@@ -74,7 +74,7 @@ struct WebComponent {
      
 应用侧使用[registerJavaScriptProxy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#registerjavascriptproxy)接口注册。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/r-Fc1vwhSAm3GlrVQ1rdJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/HC6ANRxAQNmXE2KEHe1L6Q/note_3.0-zh-cn.png)       
        
         
 - 使用[registerJavaScriptProxy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webviewcontroller#registerjavascriptproxy)接口注册后，在下次加载或者重新加载后生效。
@@ -964,4 +964,4 @@ struct Index {
        
 使用[复杂类型使用方法](#复杂类型使用方法)中应用侧和前端页面之间传递Array作为示例，调试结果如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/7FIOeD6FSV23BG_kK0jH0A/zh-cn_image_0000002806145454.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/QQocE0ZKRii9leX1HB_sVg/zh-cn_image_0000002838483925.png)

@@ -6,7 +6,7 @@
     
 拖拽事件是指在用户界面中，当用户拖动某个对象（如文件、控件或元素）时触发的一系列事件。这些事件允许开发者自定义拖拽行为，实现诸如拖放、调整位置等功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Ze96-NviSESRxcEqwaVNBA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/2lJOMwGITlyQ5k54b1hElg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -36,7 +36,7 @@ ArkUI框架对以下组件实现了默认的拖拽能力，支持对数据的拖
     
 Text、TextInput、TextArea、Hyperlink、Image、RichEditor和Web组件的draggable属性默认为true，默认支持拖出能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/FBHZute9QyGKgiccUAcGcA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/tKyKohBjSmGPePu825ZYpw/note_3.0-zh-cn.png)      
       
 Text组件需配合[copyOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#copyoption9)一起使用，设置copyOption为CopyOptions.InApp或者CopyOptions.LocalDevice。
      
@@ -59,7 +59,7 @@ onDragStart(event: (event: DragEvent, extraParams?: string) => CustomBuilder | D
      
 文本类组件[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)、[Search](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-search)、[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)、[TextArea](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textarea)、[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)对选中的文本内容进行拖拽时，不支持自定义预览图。当onDragStart与菜单预览一起使用或使用了默认支持拖拽能力的组件时，预览及菜单项上的自定义内容不支持拖拽。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Ba8URwI3STyQKE6kTBCQOQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/iQ0ov6J2RJeIfhD78jyGjQ/note_3.0-zh-cn.png)       
        
 从API version 13开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -347,7 +347,7 @@ onPreDrag(callback: Callback<PreDragStatus>): T
      
 绑定此事件的组件，当处于手势拖拽发起前的不同阶段时，触发回调。拖拽发起前的各阶段可参考[PreDragStatus](#predragstatus12枚举说明)。此接口不支持在鼠标拖拽中触发。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/7UHCxgUNTDijaGFXmAUgYg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ZBev8ElzSWmp588tlpMaLA/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1127,7 +1127,7 @@ getX(): number
      
 当前拖拽点相对于窗口左上角的x轴坐标，单位为vp。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/YThgSZ6VS5SlCGzPQwMiRA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/qJRvg6h4SvqVNZ8ns9nZmw/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 10开始废弃，建议使用[getWindowX](#getwindowx10)替代。
       
@@ -1157,7 +1157,7 @@ getY(): number
      
 当前拖拽点相对于窗口左上角的y轴坐标，单位为vp。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/O-x64_zBT3CNnmwcczeS-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/gCozyHUsSkG5zRapGHbhTA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 10开始废弃，建议使用[getWindowY](#getwindowy10)替代。
       
@@ -1368,7 +1368,7 @@ getGlobalDisplayY(): number
                  
         
           | PREPARING_FOR_DRAG_DETECTION18+          | 7          |           
-拖拽准备完成，可发起拖拽阶段。（按下350ms时触发）
+拖拽准备阶段，该阶段正在为拖拽检测做准备。（按下350ms时触发）
           
 元服务API： 从API version 18开始，该接口支持在元服务中使用。
                  
@@ -1755,7 +1755,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fDWSmXohSmSslgVq06R7cQ/zh-cn_image_0000002805987074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Ry_2eL7YQbGH8k7czqcVeA/zh-cn_image_0000002838525437.png)
     
     
      []()[]()     
@@ -1842,7 +1842,7 @@ struct DropAnimationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/-wx3f3kGTMGlgtgAx9Wrzg/zh-cn_image_0000002834466759.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/-EfdYC1gTiygLLd8feQn1A/zh-cn_image_0000002810525534.gif)
     
     
      []()[]()     
@@ -2147,7 +2147,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/QZb4Cs91TIG18voqT_cdXA/zh-cn_image_0000002806147006.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/TG6Px2pGSgqoQGwcdQgc0g/zh-cn_image_0000002838485467.png)
     
     
      []()[]()     
@@ -2232,7 +2232,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/jmCYMaKhSCSf8khGs8D9Ug/zh-cn_image_0000002834386767.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/k3y_mpjZQqW2DDoKpl__ew/zh-cn_image_0000002810365540.png)
     
     
      []()[]()     
@@ -2318,7 +2318,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/hmBzhTC3TU2S7KZWCXUSMA/zh-cn_image_0000002805987076.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/bjteWxWAQEys9ih3GBGXjw/zh-cn_image_0000002838525439.gif)
     
     
      []()[]()     
@@ -2475,7 +2475,7 @@ struct VideoExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/NCaBpKIfRdmDH-6KFkdIog/zh-cn_image_0000002834466761.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/LvrWDPcoT_eJV6NnuuOkAQ/zh-cn_image_0000002810525536.gif)
     
     
      []()[]()     
@@ -2603,4 +2603,4 @@ struct DragEventAutoHideSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/aGQKVlOhQhShi00FXwC4sw/zh-cn_image_0000002806147008.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/KotcluYdRgCGqvW_ECXt-w/zh-cn_image_0000002838485469.gif)

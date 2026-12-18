@@ -9,7 +9,7 @@
      
 用户退款完成后，华为支付服务器调用此接口向开发者的服务器发送退款关键事件通知。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/yllkgNghSY2t6ZS0hMn4Ig/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7lNFoRsjReWRI5YHvGxe0g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -139,7 +139,7 @@ CNY （默认，当前仅支持该币种单位）
      []()[]()     
 #### 请求示例
      
-```json
+```http
 POST /hw/pay/callback HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -192,7 +192,7 @@ Response Body
      []()[]()     
 #### 响应示例
      
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

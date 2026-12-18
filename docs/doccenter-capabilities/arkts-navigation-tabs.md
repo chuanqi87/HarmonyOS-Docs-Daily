@@ -31,9 +31,9 @@
 
 Tabs组件的页面组成包含两个部分，分别是[TabContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent)和[TabBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#tabbar)。TabContent是内容页，tabBar是导航页签栏，页面结构如下图所示，根据不同的导航类型，布局会有区别，可以分为底部导航、顶部导航、侧边导航，其导航栏分别位于底部、顶部和侧边。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/QE3-9NdLRZ6ci-L6JbcOtw/zh-cn_image_0000002806144860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/8hP3HWxPSJiRGmHfGjIpdg/zh-cn_image_0000002810523394.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/MCisZp6IRj-lYdfKYD7aVQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/z_mc-rBmT_2fl2MKoSA29A/note_3.0-zh-cn.png) 
  
 
 - 
@@ -49,7 +49,7 @@ TabContent组件不支持设置通用高度属性，其高度由Tabs父组件高
  
 Tabs使用花括号包裹TabContent，如图，其中TabContent显示相应的内容页。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/RHr3_cy4RJ2Y7H-ALBNv3g/zh-cn_image_0000002834384617.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/LGk7OXquQOCheZJG0qG0Wg/zh-cn_image_0000002838483327.png)
  
 每一个TabContent对应的内容需要有一个页签，可以通过TabContent的tabBar属性进行配置。在如下TabContent组件上设置tabBar属性，可以设置其对应页签中的内容，tabBar作为内容的页签。
  
@@ -109,7 +109,7 @@ Tabs() {
  
  图3 底部导航栏
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/lOn5cuKRQaKLTNc-di1Ehw/zh-cn_image_0000002805984924.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/oFexgj4cRrCy17PbKPKxmw/zh-cn_image_0000002810363400.gif)
  
 导航栏位置使用Tabs的[barPosition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#tabsoptions15)属性进行设置。默认情况下，导航栏位于顶部，此时，barPosition为BarPosition.Start。设置为底部导航时，需要将barPosition设置为BarPosition.End。
  
@@ -130,7 +130,7 @@ Tabs({ barPosition: BarPosition.End }) {
  
  图4 顶部导航栏
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/SanBxi_BRDOSnli6Dr_Ylw/zh-cn_image_0000002834464611.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/BibrDkUgSBWPntHYBgatQg/zh-cn_image_0000002838523299.gif)
  
 ```TypeScript
 Tabs({ barPosition: BarPosition.Start }) {
@@ -147,7 +147,7 @@ Tabs({ barPosition: BarPosition.Start }) {
  
  图5 侧边导航栏
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/7I8qDqD_Qt2QBEdqGML1LQ/zh-cn_image_0000002806144862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/vmQYv0iDSTmirzE0uwYNrQ/zh-cn_image_0000002810523396.png)
  
 实现侧边导航栏需要将Tabs的[vertical](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#vertical)属性设置为true，vertical默认值为false，表明内容页和导航栏垂直方向排列。
  
@@ -162,7 +162,7 @@ Tabs({ barPosition: BarPosition.Start }) {
   .barHeight(200)
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/P780u11PRcaecr1kEBGXtg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/ERwiyAcgQqyxeloFgoN5oA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -188,13 +188,13 @@ vertical为true时，tabbar的高度默认为实际内容的高度，需要设�
 
 当页签数量不足，无法铺满屏幕宽度或高度，或者铺满后影响到UI美观时，Tabs提供了自定义导航条页签对齐方式的API。例如，在应用的二级导航中，如果页签较少，可以考虑将页签居左对齐。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/yqDIZXu1TrypTsfMSsSbXg/zh-cn_image_0000002834384619.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/s9Vp42uFRE-lQVN7pUvmtQ/zh-cn_image_0000002838483329.png)
  
 实现原理
  
 通过[barModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#tabsoptions15)属性设置tabBar的align参数，可以实现页签对齐布局效果。类似于文本对齐，开发者可以自行设置居中、居上、居下、居左或者居右对齐。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/aVYUF14GQKKJlDrvKdTBoA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/-cWroJeVRZaOFHwROk2qPg/note_3.0-zh-cn.png) 
  
 
 - 只有在TabBar的barMode为BarMode.Scrollable时，这些设置才会生效。除此之外，还可以通过barModifier参数设置一系列的通用属性，具体参考：[TabsOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#tabsoptions15)。
@@ -239,7 +239,7 @@ export default struct InTabsComponent {
 
 对于底部导航栏，通常用于应用主页面的功能区分。为了更好的用户体验，开发者通常会自定义页签样式。开发者可以使用Tabs组件提供的定制页签样式的API，将页签自定义为图标加文字标题的形式，并且在选中和非选中的状态下，提供不同的样式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/lFFE5KAjQMaPv1-hAulwTQ/zh-cn_image_0000002805984926.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/aBz9upKXT467N3DQAnHWug/zh-cn_image_0000002810363402.gif)
  
 实现原理
  
@@ -314,7 +314,7 @@ Tabs({
 
 在一些二级导航栏页面中，二级页签的内容上方通常会放置一些banner位或其他优先级较高的内容，并且在向上滑动时会退出显示区域。为了提供更好的用户体验，建议在上划的过程中，导航条能够吸附在顶部，便于用户进行内容切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/iU1wIeuURnyrWS3cWXCPxQ/zh-cn_image_0000002834464613.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/dLhiEFFkRju5lI77l2gTpA/zh-cn_image_0000002838523301.gif)
  
 实现原理
  
@@ -386,7 +386,7 @@ Tabs({
   
   底部导航栏覆盖在内容上方，并具有毛玻璃效果。
   
-  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/HElORlSnT96HDAOHhemS5w/zh-cn_image_0000002806144864.gif)
+  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Ug1guOvXSfS_IKEDsqZdWQ/zh-cn_image_0000002810523398.gif)
   
 
 - 
@@ -424,7 +424,7 @@ export default struct OutTabComponent {
   
   底层导航栏图标可超出导航条范围。
   
-  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/-7XFZ_MmR66pbhyLAz9D4w/zh-cn_image_0000002834384621.gif)
+  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/qguLCj_gR4ScAHuIQJVcIw/zh-cn_image_0000002838483331.gif)
   
 
 - 
@@ -439,7 +439,7 @@ Tabs({controller: this.subController}){
   
   顶部导航栏页签靠近两侧会模糊化。
   
-  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/bPjRkhRaRySBvv0mz90Wpw/zh-cn_image_0000002805984928.gif)
+  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/v1gk6JZyR5-CE71vkdl5Vw/zh-cn_image_0000002810363404.gif)
   
 
 - 
@@ -471,11 +471,11 @@ export default struct InTabComponent {
   
   顶部导航栏位置向左下偏移，并且呈现半透明效果。
   
-  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/MfcsSi9JS8aLLZVLloTfeQ/zh-cn_image_0000002834464615.jpg)
+  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/aapSqH3BTcidDh5WmyReeg/zh-cn_image_0000002838523303.jpg)
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/gcLwYqSlTR2c90YLJhrLyw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/bIENrWvvRQedz5lCqh-EhA/note_3.0-zh-cn.png) 
  
 在以下情况下，该设置无法生效：当显示内容过长时，通常会将其置于可滚动容器组件中，并在向上滑动时隐藏TabBar，向下滑动时显示。此时，会使用[bindTabsToScrollable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#bindtabstoscrollable13)或[bindTabsToNestedScrollable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#bindtabstonestedscrollable13)等接口将Tabs组件与可滚动容器组件绑定。由于TabBar的控制与滚动组件联动，通过setTabBarOpacity接口设置的TabBar偏移量和不透明度将不再生效。
   
@@ -493,7 +493,7 @@ Tabs组件在用户交互方面提供了丰富的特性，其中与滑动动作�
 
 当内容分类较为固定且不具有拓展性时，例如底部导航内容分类一般固定，分类数量一般在3-5个，此时使用固定导航栏。固定导航栏不可滚动，无法被拖拽滚动，内容均分tabBar的宽度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/jNJP2h96TIaUXuSspvj3CQ/zh-cn_image_0000002806144866.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/G5oucXGfQe6jmmSIhk3H7g/zh-cn_image_0000002810523400.gif)
  
 Tabs的[barMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#barmode10)属性用于控制导航栏是否可以滚动，默认值为BarMode.Fixed。
  
@@ -511,13 +511,13 @@ Tabs({ barPosition: BarPosition.End }) {
 
 在应用开发中，开发者经常遇到多层Tabs嵌套使用的场景。如果父子Tabs组件均需滑动切换时，开发者需要对父子Tabs的滑动切换行为进行约束，以避免冲突。通常做法是，让滑动操作优先切换子Tabs页签，当子Tabs页签切换到最后一个后，再触发父Tabs的页签切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/m56d95RFTZKQ2yKDJvuqgw/zh-cn_image_0000002834384623.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/j7yFJSgDQkqRqicVXYxTVA/zh-cn_image_0000002838483333.gif)
  
 实现原理
  
 可以通过[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)结合[TabsController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#tabscontroller)的changeIndex()方法实现双层Tabs的切换。具体操作为：开启子Tabs的滑动切换功能，同时关闭父Tabs的滑动切换。在子Tabs的第一个或者最后一个页面上添加PanGesture事件处理函数，用于判断滑动方向，并根据滑动方向使用TabsController的changeIndex()方法切换到父Tabs的相应页签。这样一来，子Tabs的中间页签滑动时，仅会触发子Tabs页签的切换，而最后一个页签的滑动则会通过changeIndex()方法间接触发父Tabs页签的切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/Dw6TjCNLQLmQGhi6GXlzAw/zh-cn_image_0000002805984930.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/9iIpHzvtSI21BE3R3Toa-g/zh-cn_image_0000002810363406.png)
  
 开发步骤
  
@@ -611,7 +611,7 @@ Tabs({
 
 可滚动页签栏通常设置在顶部或侧边导航栏，当内容分类较多，屏幕显示区域无法完全展示所有分类页签时，该页签栏允许用户通过滚动来访问隐藏的页签内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/NG34zLKeSq26f1_7HTU9Og/zh-cn_image_0000002834464617.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/6rkK8Hq8QUO7_xGVUNQUeA/zh-cn_image_0000002838523305.gif)
  
 实现原理
  
@@ -693,7 +693,7 @@ build() {
 
 Tabs组件的TabContent默认在首次切换到该标签页时加载。如果TabContent中的内容或初始化逻辑较为复杂，加载速度较慢，则会影响标签页切换的流畅性，进而影响用户体验。此时，如果应用能在切换前预加载相应的标签页，将显著提升使用流畅度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/sf9JIi8PTeysCheEhMILnQ/zh-cn_image_0000002806144868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/HQ47QQOzSQGYKu8ChlckuQ/zh-cn_image_0000002810523402.png)
  
 实现原理
  
@@ -742,7 +742,7 @@ export default struct InTabsComponent {
 
 在不使用自定义导航栏时，默认的Tabs会实现切换逻辑。在使用了自定义导航栏后，默认的Tabs仅实现滑动内容页和点击页签时内容页的切换逻辑，页签切换逻辑需要自行实现。即用户滑动内容页和点击页签时，页签栏需要同步切换至内容页对应的页签。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/nJWaJAIDQeyHLhJLUmDkIA/zh-cn_image_0000002834384625.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/izgtWsMuQHmlW9uGOobNvA/zh-cn_image_0000002838483335.gif)
  
 从API version 18开始，支持使用Tabs提供的[onSelected](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#onselected18)事件方法，监听索引index的变化，并将选中元素的index值传递给selectIndex，实现页签的切换。
  
@@ -808,7 +808,7 @@ export struct ContentPageNoAndTabLinkage {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/x6SxNrI6ScyEGbb8kS6yJQ/zh-cn_image_0000002805984932.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/1OiAceIhR1Wcp3ULcyFZCg/zh-cn_image_0000002810363408.gif)
  
 若希望不滑动内容页和点击页签也能实现内容页和页签的切换，可以将currentIndex传给Tabs的index参数，通过改变currentIndex来实现跳转至指定索引值对应的TabContent内容。也可以使用[TabsController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#tabscontroller)，TabsController是Tabs组件的控制器，用于控制Tabs组件进行内容页切换。通过TabsController的changeIndex方法来实现跳转至指定索引值对应的TabContent内容。
  
@@ -858,7 +858,7 @@ export struct ContentPageNoAndTabLinkage {
                 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/NQsozhueTiuJqdlcnf2ApA/zh-cn_image_0000002834464619.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/WqkZsg9LSnqhzGddcBjmyQ/zh-cn_image_0000002838523307.gif)
  
 开发者可以通过Tabs组件的[onContentWillChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#oncontentwillchange12)接口，设置自定义拦截回调函数。拦截回调函数在下一个页面即将展示时被调用，如果回调返回true，新页面可以展示；如果回调返回false，新页面不会展示，仍显示原来页面。
  
@@ -875,7 +875,7 @@ Tabs({ barPosition: BarPosition.End, index: this.currentIndex, controller: this.
 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/BBWVVAMnS6yAlcUqNDGsMQ/zh-cn_image_0000002806144870.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/TsjT0MzrRjOH5r3yJT_H1w/zh-cn_image_0000002810523404.gif)
  
   
 []()[]()
@@ -883,13 +883,13 @@ Tabs({ barPosition: BarPosition.End, index: this.currentIndex, controller: this.
 
 在日常的应用开发中，经常需要实现用户自定义选择频道的功能。通常，这些自定义选择的频道会通过Tabs组件来展示，因此需要动态地更新Tabs的页签。本示例设计了一对父子组件来演示这一功能。父组件负责显示页签及其内容，并在页签栏的最右侧设置一个“更多”按钮。点击此按钮会弹出一个窗口，供用户选择需要显示的页签。该弹窗内容由子组件提供，关闭弹窗后，父组件的页签将被更新。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ClCyUUFARSCD2Usk-1ySEA/zh-cn_image_0000002834384627.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/46GFBskdQBOgm_pP3SuT4w/zh-cn_image_0000002838483337.gif)
  
 实现原理
  
 定义selectTabsViewModel对象，其中的数组allTabs表示所有可选择页签，数组selectedTabs表示选中的需要显示的页签，并通过[@Link](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-link)绑定到父组件InTabComponent和子组件SelectTabsComponent中。子组件SelectTabsComponent作为一个弹窗用于选择需要显示的页签。选择完成后，关闭弹窗并更新 selectTabsViewModel对象中的选中页签数组 selectedTabs，以触发父组件InTabComponent的页签更新。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/X5DZSdGYSO2taI2fK-MxtA/zh-cn_image_0000002805984934.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/Dh3Av6XeRUOi8VnUjYGsqw/zh-cn_image_0000002810363410.png)
  
 开发步骤
  
@@ -1050,7 +1050,7 @@ export default struct SelectTabsComponent {
 
 从API version 19开始，开发者可以通过[cachedMaxCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#cachedmaxcount19)接口，设置子组件的最大缓存个数和缓存模式。默认情况下Tabs创建时会一次性预加载所有TabContent，而且已加载的页面不会释放，可能会带来性能内存问题。此时可以设置[cachedMaxCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#cachedmaxcount19)属性控制缓存的页面数量，设置此属性后不会进行页面预加载，使用懒加载机制(仅切换到页面时才加载)，当切换页面时根据所设置的[TabsCacheMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#tabscachemode19枚举说明)决定保留缓存或者释放页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/LLI6ViJzSyW4RLy00Whg-g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/XY5Vu5HDQiiBsBX6mnxW6g/note_3.0-zh-cn.png) 
  
 
 - 
@@ -1068,7 +1068,7 @@ TabsCacheMode枚举值为CACHE_LATEST_SWITCHED时，缓存当前显示的子组�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/-td5hcm6RVmU7x1pOnHqng/zh-cn_image_0000002834464621.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/RrRQn4uITmmNgWVBPEd5Jg/zh-cn_image_0000002838523309.gif)
  
 ```TypeScript
 // 如需作为页面入口，请取消@Entry的注释并删除export关键字
@@ -1133,25 +1133,25 @@ struct MyComponent {
 - 
 如图所示，使用默认翻页动画，CACHE_BOTH_SIDE模式，n设置为2，点击TabBar切换到yellow页，TabContent1~3被缓存。再切换到red页，TabContent1、2释放，TabContent3~5被缓存。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/o8B4PVx6QYysu-WpXKGs8A/zh-cn_image_0000002806144872.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/WQTOTdhJTIifEiq8_OlLIQ/zh-cn_image_0000002810523406.png)
   
 
 - 
 如图所示，使用默认翻页动画，CACHE_LATEST_SWITCHED模式，n设置为2，点击TabBar切换到yellow页，TabContent1、3被缓存，TabContent2释放。再切换到red页，TabContent1、3、5被缓存，TabContent4释放。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/nRxWpCF_SHOyVSa29tFHeg/zh-cn_image_0000002834384629.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/C_y_HoagQkGVWgNDMhMyzQ/zh-cn_image_0000002838483339.png)
   
 
 - 
 如图所示，关闭翻页动画，CACHE_BOTH_SIDE模式，n设置为2，点击TabBar切换到yellow页，TabContent1、3被缓存。再切换到red页，TabContent3、5被缓存，TabContent1释放。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/BuR323YoQ86ZhjgsjR6uZA/zh-cn_image_0000002805984936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/iBB44lXES3KtPdc811r1GQ/zh-cn_image_0000002810363412.png)
   
 
 - 
 如图所示，关闭翻页动画，CACHE_LATEST_SWITCHED模式，n设置为2，点击TabBar切换到yellow页，TabContent1、3被缓存。再切换到red页，TabContent1、3、5被缓存。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/xkm0Ur49SVunlCh6R1nKgQ/zh-cn_image_0000002834464623.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/lG4rhp78SKu4KVLESSGJlA/zh-cn_image_0000002838523311.png)
   
 
  
@@ -1165,15 +1165,15 @@ struct MyComponent {
 
 Tabs 自带的页签切换动画为平移动画。若开发者需实现更高级的动画效果，可通过Tabs提供的API实现自定义动画。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ltZphN9hQo2dRHH2AScvPw/zh-cn_image_0000002806144874.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/1B7MvY4rT1mNQEfOrEYLdA/zh-cn_image_0000002810523408.gif)
  
 实现原理
  
 使用[customContentTransition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#customcontenttransition11)()函数来自定义Tabs页面的切换动画。本场景采用属性动画实现，开发者可以定义由@State修饰的可动画属性，并在build()方法中将这些属性绑定到对应的页签上。这里，淡入淡出动画选用了TabContent的尺寸属性scale和透明度属性opacity作为生成动画属性。然后，在[customContentTransition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#customcontenttransition11)()函数中，设置动画的起始帧和结束帧对应的可动画属性值，系统将自动补全中间帧从而生成动画。关于属性动画详情可参考：[实现属性动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-attribute-animation-apis)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/lajDYYGiTAauxw30K2nrvQ/zh-cn_image_0000002834384631.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/8Lastn55QO2tjT7O39hLfw/zh-cn_image_0000002838483341.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/i1W2k0nORx-lj9Fknre4Bg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/fxeef-bCTwKQy26g17g0RA/note_3.0-zh-cn.png) 
  
 
 - 使用自定义切换动画时，Tabs组件的默认切换动画将被禁用，且页面将无法通过手势滑动切换。
@@ -1293,7 +1293,7 @@ Tabs({
 
 在自定义页签样式中，页签的选中和非选中状态显示样式不同时，页签的样式依赖于Tabs组件的切换动作。这种情况下，需要实现Tabs页签的联动，页签切换时，页签样式自动变更。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ySH6XursTPGWHsZ4ENNtwA/zh-cn_image_0000002805984938.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/l7vsjYEwSoWnhT8eo3b4cg/zh-cn_image_0000002810363414.gif)
  
 实现原理
  
@@ -1347,13 +1347,13 @@ export default struct OutTabsComponent {
 
 在适老化大字体场景下，底部页签提供大字体弹窗显示内容。当组件识别到大字体时，基于设置的文字和图标等内容，构建长按提示弹窗。当用户长按弹窗后，滑动到下一个页签位置时，使用新页签的弹窗提示内容替换上一个页签提示内容，抬手关闭弹窗并切换到对应TabContent内容页。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/J_w2l8B6SKSF2oRJJENyJw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/tzr3GF6DSTa2jeyCrjG3kA/note_3.0-zh-cn.png) 
  
 弹窗只适用于底部页签[BottomTabBarStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#bottomtabbarstyle9)。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ec-8nUTmT6KzeriUsztPmQ/zh-cn_image_0000002834464625.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/NFTS-e2bQyup_4-UX_hGMA/zh-cn_image_0000002838523313.gif)
  
 ```TypeScript
 // 如需作为页面入口，请取消@Entry的注释并删除export关键字
@@ -1403,7 +1403,7 @@ export struct AgeFriendlyTabs {
 
 Tabs页面不支持懒加载。 若要实现页面懒加载效果，可以通过自定义TabBar与[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-looping)组件结合[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)来实现页面的懒加载和释放。在使用Tabs组件时，仅保留TabBar，TabContent部分留空，用Swiper组件替代TabContent以显示内容。定义一个数值属性currentIndex，利用[TabsController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#tabscontroller)、[SwiperController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#swipercontroller)及onchange函数，使其同时绑定Tabs组件和Swiper组件，从而实现联动。这是因为Swiper组件内支持LazyForEach组件，而原生Tabs组件不支持。在Swiper中利用LazyForEach显示内容，以实现Tabs的懒加载效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/rmZs81ZbTqebt-gesLcA2Q/zh-cn_image_0000002806144876.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/6vlAscijTAO2L6q7OM0e-w/zh-cn_image_0000002810523410.png)
  
 详情请参见[页面懒加载和释放](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs#示例13页面懒加载和释放)。
  

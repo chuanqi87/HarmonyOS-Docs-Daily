@@ -6,7 +6,7 @@
 
 针对音视频类应用，播控中心提供系统级设备切换、投播能力选择入口，提供音视频发声设备统一投播组件。应用通过接入统一投播组件，可以实现在应用内及系统播控中心，将应用音视频资源通过Cast+协议/DLNA协议投播到远端设备。应用需先按自检要求接入[基础播控](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/basic-playback-control)，才可正常接入音视频投播组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/y8OXUAXQQxyc_z_BEMXqpw/zh-cn_image_0000002834385695.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/NhzldP-LSTqUIxYM9NSK9w/zh-cn_image_0000002805986004.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/nFmQ8j6VSiKzW427sp4-nQ/zh-cn_image_0000002810364480.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/8zH0JOUESvS8Yo0A44MwjA/zh-cn_image_0000002838524377.png)
   
 []()[]()
 #### 基础投播能力
@@ -15,7 +15,7 @@
 []()[]()
 #### [h2]Cast+协议音视频投播/DLNA协议音视频投播
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/LMJTCGz1Qy-ybvA099GikQ/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/L1T5UCaUSjqvEhYEPbXfTw/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放可投播的音视频资源，点击投播至3.1以上的TV设备/DLNA协议的设备，查看投播功能是否正常可用，且在应用内及系统播控中心内能控制远端投播。
   
@@ -51,7 +51,7 @@
 []()[]()
 #### [h2]DRM数字加密视频投播
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/mD6inH48RuS3NNHbayzIVA/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/gxml7qGPTby72-hOPXRmAg/notice_3.0-zh-cn.png) 
  
 自验证关注点： 播放可投播的DRM数字加密视频资源，点击投播至3.1以上的TV设备，或支持DRM硬件解码的大屏设备，查看投播功能是否正常可用。
   
@@ -65,7 +65,7 @@
 []()[]()
 #### [h2]镜像投屏自动切换资源投播
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ayftz89WTviwY02-Jn3SYg/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/V4c0dlJRQWuFGrNPjLX3NA/notice_3.0-zh-cn.png) 
  
 自验证关注点： 在控制中心发起无线投屏后，在应用内播放可投播的音视频资源，查看是否自动切换为资源投播模式（Cast+协议音视频投播/DLNA协议音视频投播）。
   

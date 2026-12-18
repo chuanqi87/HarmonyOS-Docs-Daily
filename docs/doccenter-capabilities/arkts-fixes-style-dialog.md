@@ -108,7 +108,7 @@ export struct ShowActionMenuExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/VgTeZ6WyT8KYzoqBOOBNNQ/zh-cn_image_0000002805985144.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/OAazWzjYQcWdGnRUL_ipvQ/zh-cn_image_0000002810363620.gif)
     
     
      []()[]()     
@@ -174,7 +174,7 @@ export struct ShowDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/KL4XFvgtSkWW0yE_2pP5-A/zh-cn_image_0000002834464831.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/QsEIHYsfTVWU-m0-lLty0A/zh-cn_image_0000002838523519.gif)
     
     
      []()[]()     
@@ -237,13 +237,13 @@ export struct CalendarDialog {
       .padding({ left: 12, right: 12 })
     }
     // ...
-    // 请将$r('app.string.CustomDialog_calender')替换为实际资源文件，在本示例中该资源文件的value值为"日历选择器弹窗"
-    .title($r('app.string.CustomDialog_calender'))
+    // 请将$r('app.string.CustomDialog_calendar')替换为实际资源文件，在本示例中该资源文件的value值为"日历选择器弹窗"
+    .title($r('app.string.CustomDialog_calendar'))
   }
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/JTogpNzQRrWxc1YCNQYsEQ/zh-cn_image_0000002806145082.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/T2PY3Nf-Rh-4DCHvP-pFvg/zh-cn_image_0000002810523616.gif)
     
     
      []()[]()     
@@ -293,7 +293,7 @@ export struct DatePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/E2aNyPyYTNSTra7R4rZTFQ/zh-cn_image_0000002834384839.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/VKEJRW5TSCGoPTr5q3kp0A/zh-cn_image_0000002838483549.gif)
      
 该示例通过配置textStyle、selectedTextStyle、acceptButtonStyle、cancelButtonStyle实现了自定义文本以及按钮样式。
      
@@ -336,7 +336,7 @@ export struct DatePickerCustomDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/aTqOcxq_Q4SWW0z6oh7mxQ/zh-cn_image_0000002805985146.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Ndk7YEhgRtOYeoWnxCkv6w/zh-cn_image_0000002810363622.gif)
     
     
      []()[]()     
@@ -391,7 +391,7 @@ export struct TimePickerDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/hjoYkB00RYq3MdIHM9YEQw/zh-cn_image_0000002834464833.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/GOccF8qETVeoVgVNkOC3UA/zh-cn_image_0000002838523521.gif)
     
     
      []()[]()     
@@ -447,7 +447,7 @@ export struct TextPickerCNDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ij3-4VprR2uKUQKYL0bBng/zh-cn_image_0000002806145084.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/T0YbLxhVQGyrX88znKu5Hg/zh-cn_image_0000002810523618.gif)
     
     
      []()[]()     
@@ -533,7 +533,7 @@ export struct showActionSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ZZv5FskLS3WpijwGfOs0lw/zh-cn_image_0000002834384841.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/eNw1usN5RtSFyYsVgSxz1A/zh-cn_image_0000002838483551.gif)
     
     
      []()[]()     
@@ -612,4 +612,4 @@ export struct showAlertDialogExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/lWfcTBZlQ12f1VdtgxOtxQ/zh-cn_image_0000002805985148.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/-RPf9m75SM2xmYepacz-eQ/zh-cn_image_0000002810363624.gif)

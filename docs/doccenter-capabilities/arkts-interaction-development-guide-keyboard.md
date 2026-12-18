@@ -6,7 +6,7 @@
     
 物理按键产生的按键事件为非指向性事件，与触摸等指向性事件不同，其事件并没有坐标位置信息，所以其会按照一定次序向获焦组件进行派发，大多数文字输入场景下，按键事件都会优先派发给输入法进行处理，以便其处理文字的联想和候选词，应用可以通过[onKeyPreIme](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-key#onkeypreime12)提前感知事件。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/stM_wyXtRYieQ6O2QfZPxg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/5LH5AxbeTU2xDUDoWVynrg/note_3.0-zh-cn.png)      
       
 一些系统按键产生的事件并不会传递给UI组件，如电源键。
      
@@ -15,7 +15,7 @@
      []()[]()     
 #### 按键事件数据流
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/GZrqL4SJTruuEIwHSjeetQ/zh-cn_image_0000002834384899.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/yvA_l3sGSVmhyJPvcmdfOw/zh-cn_image_0000002838483611.png)
      
 按键事件由外设键盘等设备触发，经驱动和多模处理转换后发送给当前获焦的窗口，窗口获取到事件后，会尝试分发三次事件。三次分发的优先顺序如下，一旦事件被消费，则跳过后续分发流程。
      
@@ -103,7 +103,7 @@ struct KeyEventExample {
      
 上述示例中给组件Button和其父容器Column绑定onKeyEvent。应用打开页面加载后，组件树上第一个可获焦的非容器组件自动获焦，设置Button为当前页面的默认焦点，由于Button是Column的子节点，Button获焦也同时意味着Column获焦。获焦机制见[支持焦点处理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-events-focus-event)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/YnvU8CVyQPyoULKsPA4uuw/zh-cn_image_0000002805985206.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/OGZDQLBaS-ug-VQb5BJ_RA/zh-cn_image_0000002810363684.gif)
      
 打开应用后，依次在键盘上按这些按键：空格、回车、左Ctrl、左Shift、字母A、字母Z。
      
@@ -176,7 +176,7 @@ struct KeyEventPreventBubble {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/2obJg0NER-a30yi-mCUrlA/zh-cn_image_0000002834464893.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/iq3KjQWqTD6eAnfjKJsWgA/zh-cn_image_0000002838523581.gif)
      
 使用onKeyPreIme屏蔽在输入框中使用方向左键。
      
@@ -210,7 +210,7 @@ struct PreImeEventExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/p19Bi2D3S_WM782us7lEkg/zh-cn_image_0000002806145144.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/wFgjm_9GTlm8mvjSy5Updw/zh-cn_image_0000002810523680.gif)
      
 使用onKeyEventDispatch分发按键事件到子组件，子组件使用onKeyEvent。
      
@@ -265,7 +265,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/LXE49AkKRZ-JG69lgD3YhA/zh-cn_image_0000002834384901.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/SNEVtWYgTzmthjiNMr0IBQ/zh-cn_image_0000002838483613.png)
      
 使用onKeyPreIme实现回车提交（建议使用物理键盘）。
      
@@ -312,8 +312,8 @@ struct TextAreaDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/PLlL3XUGTay-rD7yaWTPYw/zh-cn_image_0000002805985208.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/xuyDXGjaQxmQtTBDLJuVpw/zh-cn_image_0000002810363686.png)
      
 在输入框中输入内容后回车。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/-C8ss5f7Rp--ieBDLfFZMg/zh-cn_image_0000002834464895.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/205SiZWRSmi36AGSgZnBbQ/zh-cn_image_0000002838523583.png)

@@ -6,7 +6,7 @@
     
 弧形列表由沿弧形排列的一系列列表项组成，适用于圆形屏幕设备。适合连续、多行呈现同类数据，例如图片和文本。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/fHsTRZk2SgCeu4KEhGJVPQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/AcNdirIxQ7WWzTmBSCIE6w/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 18开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -19,7 +19,7 @@
      []()[]()     
 #### 导入模块
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/9-F3Nsy2Rr-DFcb4b16wWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/gbPU4sdvQdakd_lHlLf41A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -51,7 +51,7 @@ import { ArcList } from '@kit.ArkUI';
      
 仅支持[ArcListItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-arclistitem)和[自定义组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components)。自定义组件在ArcList下使用时，请使用ArcListItem作为自定义组件的顶层组件，请勿直接给自定义组件设置属性和事件方法，因为ArcList通过ArcListItem管理子组件的布局和事件处理，直接设置可能导致部分功能无法正常生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Z7i9hRCkSYymoLBCPW7c5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Y2fgTCAgQaG1tOc1Fh66xw/note_3.0-zh-cn.png)       
        
 ArcList的子组件索引值计算规则：
        
@@ -595,7 +595,7 @@ onWillScroll(handler: Optional<OnWillScrollCallback>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/zBFkwKPkSx6J7sQ8G5KVYw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/fyKBSPeFRB6X4xL8J9KuZQ/note_3.0-zh-cn.png)       
        
 调用[scrollEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolledge)和不带动画的[scrollToIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolltoindex)时，不触发onWillScroll。
       
@@ -767,4 +767,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/E7Gjo-WKQra6x-3WfEzUSQ/zh-cn_image_0000002806147178.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/HccfVKNHQV6Zn7s-hDZtgQ/zh-cn_image_0000002838485637.png)

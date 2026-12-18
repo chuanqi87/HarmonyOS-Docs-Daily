@@ -7,7 +7,7 @@
      []()[]()     
 #### 场景介绍
      
-从6.0.0(20) 开始，新增提供统一的安全审计数据多客户端订阅/取消订阅、添加/删除过滤条件、阻断接口，应用可以获取设备上的安全审计数据（如下表），并按需进行订阅、过滤与阻断，以支撑审计相关业务。
+从API版本6.0.0(20) 开始，新增提供统一的安全审计数据多客户端订阅/取消订阅、添加/删除过滤条件、阻断接口，应用可以获取设备上的安全审计数据（如下表），并按需进行订阅、过滤与阻断，以支撑审计相关业务。
      
       
                
@@ -61,7 +61,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ryDBiYwgRZuzfatLB8Xzwg/zh-cn_image_0000002834465455.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/fudYMn7LTsCwFIA4CTlWcw/zh-cn_image_0000002810524244.png)
      
 流程说明：
      
@@ -97,7 +97,7 @@
 -        
 当业务结束时，开发者可以删除步骤1中创建的实例。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/kLJ4k1oDSiCPRTA1c5mPDg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/V8qdRiyfQk2KA4loMC2TPQ/note_3.0-zh-cn.png)         
          
 支持先设置过滤条件再订阅事件。
          
@@ -161,7 +161,7 @@
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/8b3yMK65SFSwauck_N-A7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/MURzvrlOT4qzVjuxRWazqw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -270,7 +270,7 @@ if (client == nullptr) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ISbDf2IyTXqZiGqiuqOEwg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/gFjSaviJR1GhlPWHHh9sOg/note_3.0-zh-cn.png)         
          
 配置对象在传入[HMS_SecurityAudit_NewAuthClientWithConfiguration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-capi-securityaudit#hms_securityaudit_newauthclientwithconfiguration)后，客户端会接管该对象的所有权，开发者无需再调用[HMS_SecurityAudit_DestroyAuthClientConfiguration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-capi-securityaudit#hms_securityaudit_destroyauthclientconfiguration)销毁配置对象。
         

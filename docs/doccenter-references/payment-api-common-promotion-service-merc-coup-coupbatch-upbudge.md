@@ -79,7 +79,7 @@ Request Body
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/tdUnk164Scywhsqg1y8LKA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/EXN_hK5sSneStgrZOHkMKw/note_3.0-zh-cn.png) 
  
 以下几种情况会报错：
   
@@ -107,7 +107,7 @@ currentMaxCouponsByDay、targetMaxCouponsByDay一个为空，一个有值。
 []()[]()
 #### 请求示例
 
-```json
+```http
 POST /api/merchantgrow/v1/merchantcoupon/couponbatch/update/budget HTTP/1.1
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bKyECwrVGwwExHtdWTnKc4WvEpfjLzpzKE2/+KYaq1*********************8r6X46b7491N1jKg/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSpVV0HwRQCzdGAz53wDkCRLiAEVGDD*********************Pj10iUIFeaszpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
 Content-Type: application/json
@@ -163,7 +163,7 @@ Response Body
 []()[]()
 #### 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

@@ -7,7 +7,7 @@
 []()[]()
 #### 概述
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/eu0e2zdWQmWmhn25uSmT1g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/4yIKKZQ4RSOgWKZgquNoGA/note_3.0-zh-cn.png) 
  
 本文档中使用“->”表示变量的传递，比如“V1->V2”，表示V1状态变量向V2状态变量传递。
   
@@ -91,11 +91,11 @@ V2装饰器不能和[@Observed](https://developer.huawei.com/consumer/cn/doc/doc
   
 
 - 
-V1->V2传递状态变量只支持简单类型，不允许传复杂类型的状态变量。比如传递@Observed装饰的class、装饰器修饰的built-in类型（Array、Map、Set、Date），编译报错。
+V1->V2传递状态变量只支持简单类型（string，number和boolean），不允许传对象类型和内置类型（Array、Map、Set、Date）的状态变量。比如传递@Observed装饰的class、装饰器修饰的built-in类型（Array、Map、Set、Date），编译报错。
   
 
 - 
-V2->V1可以传简单类型状态变量和普通class。如果传递@ObservedV2装饰的class、装饰器修饰的built-in类型（Array、Map、Set、Date），编译报错。
+V2->V1可以传简单类型（string，number和boolean）状态变量和普通class。如果传递@ObservedV2装饰的class、装饰器修饰的built-in类型（Array、Map、Set、Date），编译报错。
   
 
 - 
@@ -369,7 +369,7 @@ struct IndexFour {
  
 V2装饰器不能和@Observed一起使用，V1传递@Observed装饰的class类给V2自定义组件时，不直接用@Param接收数据，如下图所示先定义V1BridgeComponent组件作为桥接层。在桥接层监听V1组件的数据，同步到V2定义的单例数据。V1组件直接使用V1BridgeComponent，在V1BridgeComponent中引入V2自定义组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/zVmLiIQRQUeXZl7sJet1og/zh-cn_image_0000002805984782.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/aPdotbcgRYCByx4ETvUAxw/zh-cn_image_0000002810363256.png)
  
 具体实现可参考以下示例代码：
  
@@ -753,7 +753,7 @@ V1使用装饰器接收数据时，仅可通过@State、@Prop、@Provide接收�
   
 
 - 
-V1使用装饰器接收数据时，不支持内置类型的数据，否则编译报错。
+V1使用装饰器接收数据时，不支持内置类型（Array、Map、Set、Date）的数据，否则编译报错。
   
 
  
@@ -899,10 +899,10 @@ struct IndexNine {
 []()[]()
 #### [h2]传递普通内置类型
 
-V2->V1传递内置类型，V2定义内置类型的装饰器和V1接收内置类型的装饰器是互斥的。
+V2->V1传递内置类型（Array、Map、Set、Date），V2定义内置类型的装饰器和V1接收内置类型的装饰器是互斥的。
  
 
-- V1使用装饰器接收数据时，内置类型不支持在V2中用装饰器修饰。
+- V1使用装饰器接收数据时，内置类型（Array、Map、Set、Date）不支持在V2中用装饰器修饰。
 
 - V1可以不使用装饰器接收数据，接收过来的变量在V1定义组件内也会是普通变量，在V2中可以用装饰器修饰。
 

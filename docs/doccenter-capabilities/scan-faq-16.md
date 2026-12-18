@@ -12,4 +12,4 @@
  
 点击按钮拉起默认界面扫码或自定义界面扫码后，将按钮置灰，说明正在拉起扫码功能，以“默认界面扫码”按钮为例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e8nNhjv6TTaYnZcJiGOMNw/zh-cn_image_0000002834385779.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/tquRYdG6SZSeokje3XrVQw/zh-cn_image_0000002810364562.png)

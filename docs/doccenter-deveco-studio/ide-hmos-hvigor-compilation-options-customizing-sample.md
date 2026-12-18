@@ -10,7 +10,7 @@
  
 示例工程中包含一个模块entry，将entry模块交付到构建产物default中，模块定制两种不同的编译模式debug、release，将两种构建模式均绑定到构建产物default中。工程示例图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/thkscC8HT3m0ObdSfMtcCw/zh-cn_image_0000002827191163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/xnLr5hXDTIWf9GYHyegi8Q/zh-cn_image_0000002810327234.png)
  
 []()[]()
 #### 工程级build-profile.json5示例
@@ -145,7 +145,7 @@ hvigorw --mode project -p product=default -p buildMode=debug assembleApp
  
 编译产物示例如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/AfsFFkZNRbqP3w4vSBbGfQ/zh-cn_image_0000002798591322.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/dTrcyDh2TTqa-lL9FkXFQw/zh-cn_image_0000002838367165.png)
  
 示例2：构建APP时，构建产物为default，指定构建模式为release，可执行如下命令：
  
@@ -155,7 +155,7 @@ hvigorw --mode project -p product=default -p buildMode=release assembleApp
  
 编译产物示例如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/9QbDk9YeQ9eL542jXihO9w/zh-cn_image_0000002827031211.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/AdUhDBw3Q4OXE3xATUhiIg/zh-cn_image_0000002810167248.png)
  
  
 []()[]()
@@ -163,4 +163,4 @@ hvigorw --mode project -p product=default -p buildMode=release assembleApp
 
 在鸿蒙电脑DevEco Studio界面进行可视化配置，Product选择default，构建模式选择debug后，点击构建 > 编译App(s) ，打包出产物为default、构建模式为debug的APP包。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ul6SH0YsSbusF4kcG6Zs5A/zh-cn_image_0000002798751238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/tPik29ESRm6CTE4zUJSe5w/zh-cn_image_0000002838447173.png)

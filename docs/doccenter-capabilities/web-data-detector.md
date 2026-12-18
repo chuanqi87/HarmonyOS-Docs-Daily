@@ -84,13 +84,13 @@ struct Index {
      
 点击实体文本，弹出对应的操作菜单，如下图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/GirJi_dfT9qn8usMP6C1fw/zh-cn_image_0000002834385243.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/3YTFVxKFR3y3OK5znZWS2g/zh-cn_image_0000002810364030.gif)
      
 鼠标右键点击、鼠标拖拽将触发超链接的默认行为。
      
 接口[dataDetectorConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#datadetectorconfig20)未被使用，或其参数[TextDataDetectorConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-text-common#textdatadetectorconfig11对象说明)的enablePreviewMenu设置为false时，长按、拖拽将触发超链接的默认行为，如下图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3WeT7XLkQH6ubZXuQVPQOg/zh-cn_image_0000002805985554.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/4r9bBCOURbmqYcrPtJMWxQ/zh-cn_image_0000002838523927.gif)
      
 页面文本元素的计算样式存在user-select:none时，实体菜单中“选择文本”的选项无效，但在[copyOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#copyoptions11)不为CopyOptions.None时，仍可以复制实体文本。
     
@@ -114,7 +114,7 @@ controller: this.webController
      
 在[copyOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#copyoptions11)不为CopyOptions.None时，长按被高亮的实体文本，会弹出预览菜单，如下图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/b2qCcJSgQ4WlRvUUIqq26w/zh-cn_image_0000002834465237.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/LlC9oQCDT1eBuh1JflqBEg/zh-cn_image_0000002810524026.gif)
      
 通过[bindSelectionMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#bindselectionmenu13)绑定的[自定义菜单](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-menu#自定义菜单)与分词长按预览菜单互不影响。长按被高亮的分词超链接不会弹出自定义超链接菜单，长按普通超链接也不会弹出分词预览菜单。
     
@@ -134,6 +134,6 @@ controller: this.webController
 - 不处于“全选”操作状态下的文本。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/q8rusB3mRXCi3sNEzhML_Q/zh-cn_image_0000002806145488.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Jc6C0iuPQWegMISYo22Zfw/zh-cn_image_0000002838483959.gif)
      
 AI菜单项的出现与是否选中高亮的实体文本无关，只要满足上述条件，AI菜单项就会显示。

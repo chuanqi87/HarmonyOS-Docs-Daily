@@ -61,7 +61,7 @@ DDK（Driver Development Kit）是HarmonyOS基于扩展外设框架，为开发�
      
 图1 USBSerialDDK调用原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/eG_WRYYfQaC9am2EFqFqzA/zh-cn_image_0000002834385571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/L2AoiJq4RLy9-uf6OppPog/zh-cn_image_0000002810364358.png)
     
     
      []()[]()     
@@ -73,7 +73,7 @@ USBSerialDDK开放API支持USB串口接口非标外设扩展驱动开发场景�
       
       
 -        
-USBSerialDDK开放API使用范围内仅允许DriverExtensionAbility生命周期内使用。
+USBSerialDDK开放API使用范围内仅允许在DriverExtensionAbility生命周期内使用。
       
       
 -        

@@ -14,7 +14,7 @@ NativeWindow是本地平台化窗口，表示图形队列的生产者端，主�
       
 - 通过NativeWindow提供的Native API接口申请图形Buffer，并将生成的图形内容写入图形Buffer，最终提交Buffer到图形队列。
       
-- 在适配EGL层的eglswapbuffer接口时，进行申请和提交Buffer。
+- 在适配EGL层的eglSwapBuffers接口时，进行申请和提交Buffer。
      
     
     

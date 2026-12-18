@@ -8,7 +8,7 @@
     
 推荐使用[Navigation组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-architecture)作为应用路由框架。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/qw-mF8rUQVeegMg0J2glSw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/UXyDZ8I_SIaAZco-Q7Fp_Q/note_3.0-zh-cn.png)      
       
        
 -         
@@ -45,7 +45,7 @@ pushUrl(options: RouterOptions): Promise<void>
      
 跳转到应用内的指定页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/VzZcV2MkScixXNMF0PhP0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3ecXQnK6SiWROTB8YP7uaA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -87,7 +87,7 @@ pushUrl(options: RouterOptions): Promise<void>
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/hCSj_QLwSbuHoOeisCVV4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/JzCTQnSLSTCZo-FOq4PFbA/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -150,7 +150,7 @@ pushUrl(options: RouterOptions, callback: AsyncCallback<void>): void
      
 跳转到应用内的指定页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/a9WFhtAaSKmMKIkq3et5tA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/m0CZwmhZQ96XeKeO4Ka2OA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -188,7 +188,7 @@ pushUrl(options: RouterOptions, callback: AsyncCallback<void>): void
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/-UXDxR2uRCWN1M4wT71Osg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/SxNcpV2iQ4SBKSvelK6kdA/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -249,7 +249,7 @@ pushUrl(options: RouterOptions, mode: RouterMode): Promise<void>
      
 跳转到应用内的指定页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Fb7-fw6ZR26R0FO1L-NZZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/W1hwJ9XVR-iEAYhkCgf-SQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -293,7 +293,7 @@ pushUrl(options: RouterOptions, mode: RouterMode): Promise<void>
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/10zM5IAdTTGoevCBzUUz3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/A9quJAQCTvWE2QYmvy5Icw/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -356,7 +356,7 @@ pushUrl(options: RouterOptions, mode: RouterMode, callback: AsyncCallback<void>)
      
 跳转到应用内的指定页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/5_Uz6fstThmmWIH_i51cOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/pITltKzbSs6ynxMr_OtAgg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -396,7 +396,7 @@ pushUrl(options: RouterOptions, mode: RouterMode, callback: AsyncCallback<void>)
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/mSaKFRCNTA6lCdMTuP7Xww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/UmSOwEwFQUq9pmx5o8C6lQ/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -457,7 +457,7 @@ replaceUrl(options: RouterOptions): Promise<void>
      
 用应用内的某个页面替换当前页面，并销毁被替换的页面。不支持设置页面转场动效，如需设置，推荐使用[Navigation组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-architecture)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/1cBubsC7RXCLUtVVSOj5_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/lbxVjVDcSKWmb12nxojzMQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -499,7 +499,7 @@ replaceUrl(options: RouterOptions): Promise<void>
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/XbD6REwLSLmkwFjRwxG-IQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/dgibFp6SSEmYNuPq-R7dsw/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -550,7 +550,7 @@ replaceUrl(options: RouterOptions, callback: AsyncCallback<void>): void
      
 用应用内的某个页面替换当前页面，并销毁被替换的页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/DWBeqvqlQNaLndpvFhL6lA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/9ramxJm_Q4KnDSjL1nIDbw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -588,7 +588,7 @@ replaceUrl(options: RouterOptions, callback: AsyncCallback<void>): void
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/WRYYSIbsRnquA2ON-xcJEA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/810gsh3KR5mFDH4CdQqdnw/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -637,7 +637,7 @@ replaceUrl(options: RouterOptions, mode: RouterMode): Promise<void>
      
 用应用内的某个页面替换当前页面，并销毁被替换的页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/gANcpCQoRtWYOlOMaAYiGg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/e6LW0rjuTs-1iAepAp27gA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -681,7 +681,7 @@ replaceUrl(options: RouterOptions, mode: RouterMode): Promise<void>
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/q-pAXbcaTFaULfPrysFRWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/wuFZqbKuQmKD_fYc-PPEaQ/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -732,7 +732,7 @@ replaceUrl(options: RouterOptions, mode: RouterMode, callback: AsyncCallback<voi
      
 用应用内的某个页面替换当前页面，并销毁被替换的页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/0ZEIyANqQ4KzjOmJ4OYDWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/S546uN4eR5iekQ6c26D9VA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -772,7 +772,7 @@ replaceUrl(options: RouterOptions, mode: RouterMode, callback: AsyncCallback<voi
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/WdJ1NngySre_K4np4a-QyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/xBdulgpAQFOA6RFC5PHHCA/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -821,7 +821,7 @@ pushNamedRoute(options: NamedRouterOptions): Promise<void>
      
 跳转到指定的命名路由页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/7tmDh_ogQ6-Ci2bujlRYtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Wsrt5X-wSr6ns76gl_rUvw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -865,7 +865,7 @@ pushNamedRoute(options: NamedRouterOptions): Promise<void>
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/iq7nwa7pRfqeGBMzBL5GTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/B00K7OkgRAao867QD8QfeA/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -930,7 +930,7 @@ pushNamedRoute(options: NamedRouterOptions, callback: AsyncCallback<void>): void
      
 跳转到指定的命名路由页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/GF_dsxQSTiqZFtbXLNRniQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ZuDG-6AFRtWx3OXwPM-KJg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -970,7 +970,7 @@ pushNamedRoute(options: NamedRouterOptions, callback: AsyncCallback<void>): void
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/AOR7DNjaSEWDXxv7LnTmNQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/sdK6yxKoQTC3VZvulTFUPQ/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -1031,7 +1031,7 @@ pushNamedRoute(options: NamedRouterOptions, mode: RouterMode): Promise<void>
      
 跳转到指定的命名路由页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/yDeEVU4_Q8qXETUSUvb_1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/cyrfLhQfQjim_zXhxNPR9A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1077,7 +1077,7 @@ pushNamedRoute(options: NamedRouterOptions, mode: RouterMode): Promise<void>
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/bMo38CMdSOKuVeQ7BevD2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Cx5AOxi3R7y0ltFAfTrjOQ/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -1140,7 +1140,7 @@ pushNamedRoute(options: NamedRouterOptions, mode: RouterMode, callback: AsyncCal
      
 跳转到指定的命名路由页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/PQKNWwLASyqR9iUkJ8_G_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/1kh1VrM5RXqFfERRQRCyNQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1182,7 +1182,7 @@ pushNamedRoute(options: NamedRouterOptions, mode: RouterMode, callback: AsyncCal
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/cQ9WYpOIRDqdh23fBE0CMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ocSpHw_hQfOihcqTiv2HjA/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -1243,7 +1243,7 @@ replaceNamedRoute(options: NamedRouterOptions): Promise<void>
      
 用指定的命名路由页面替换当前页面，并销毁被替换的页面。不支持设置页面转场动效，如需设置，推荐使用[Navigation组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-architecture)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Q3sWTgDvSi-elXr-vpObfw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/H16NRnptRxWe0Q-VLoiDzg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1287,7 +1287,7 @@ replaceNamedRoute(options: NamedRouterOptions): Promise<void>
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/6qffg-KcTl6DI31kxL073w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/nVTiYC4ARlq4SZKUMSau0w/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -1338,7 +1338,7 @@ replaceNamedRoute(options: NamedRouterOptions, callback: AsyncCallback<void>): v
      
 用指定的命名路由页面替换当前页面，并销毁被替换的页面。不支持设置页面转场动效，如需设置，推荐使用[Navigation组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-architecture)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Fs9ZwnuZRt2Dck4F3z5dFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/C5BQMo3IQluiqPvey2J5qg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1378,7 +1378,7 @@ replaceNamedRoute(options: NamedRouterOptions, callback: AsyncCallback<void>): v
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KG4AS8c8Q6mKDYcyLPGfKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/zwJaBEpHQI-jpn-jAWCf3A/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -1427,7 +1427,7 @@ replaceNamedRoute(options: NamedRouterOptions, mode: RouterMode): Promise<void>
      
 用指定的命名路由页面替换当前页面，并销毁被替换的页面。不支持设置页面转场动效，如需设置，推荐使用[Navigation组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-architecture)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/EfbN5nPvTKi3BbPEUJ-SKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/mZzi7R_ITCC3Z5cII3Vw8A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1473,7 +1473,7 @@ replaceNamedRoute(options: NamedRouterOptions, mode: RouterMode): Promise<void>
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/oUhIiNjQRaGrGeWH0dc3mQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/BpZrQ9MCTTSXUwp4NndFPg/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -1524,7 +1524,7 @@ replaceNamedRoute(options: NamedRouterOptions, mode: RouterMode, callback: Async
      
 用指定的命名路由页面替换当前页面，并销毁被替换的页面。不支持设置页面转场动效，如需设置，推荐使用[Navigation组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-architecture)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/-4JkDJvnT4CL9-Ky0Ec2lw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/AmsAqio9TT6_JF6cmj-3QQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1566,7 +1566,7 @@ replaceNamedRoute(options: NamedRouterOptions, mode: RouterMode, callback: Async
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)、[页面路由错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-router)和[接口调用异常错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-internal)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/Q2OknaY8RJqa4qReeb2tTQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/RcpPtMeMTLKaZ2nVM9uTVw/note_3.0-zh-cn.png)       
        
 该接口返回的以下错误码均为string类型。
       
@@ -1615,7 +1615,7 @@ back(options?: RouterOptions ): void
      
 返回上一页面或指定的页面，会删除当前页面与指定页面之间的所有页面。如果此前调用了[showAlertBeforeBackPage](#routershowalertbeforebackpagedeprecated)开启了返回询问对话框，则在执行返回操作时会先弹出确认对话框，用户确认后才执行返回；用户取消则不执行返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/R99oiDHMSoC1qcHfAG5JfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/vsqTLnO4QQe9f2SlDyq2oQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1657,7 +1657,7 @@ back(index: number, params?: Object): void;
      
 返回指定的页面，会删除当前页面与指定页面之间的所有页面。如果此前调用了[showAlertBeforeBackPage](#routershowalertbeforebackpagedeprecated)开启了返回询问对话框，则在执行返回操作时会先弹出确认对话框，用户确认后才执行返回；用户取消则不执行返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/X66vmb4OT2maikK8HiSKsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/UcbFsZ74QjaBVpHnTZD7kQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1713,7 +1713,7 @@ clear(): void
      
 清空页面栈中的所有历史页面，仅保留当前页面作为栈顶页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/UPW0_uWMQM68_CEpGDuVHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/h-fvrKl4SPixGtRcpa8jyQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1745,7 +1745,7 @@ getLength(): string
      
 获取当前在页面栈内的页面数量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ubTUmnDJR1mfyvP65pGVPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/l79I6gIgSx6wNDW0lf3zlg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1788,7 +1788,7 @@ getState(): RouterState
      
 获取栈顶页面的状态信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/GPs8qG6UQoSSGPL9FhN_ng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/44qOd-6iQxirhYYQbHYBvA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1833,7 +1833,7 @@ getStateByIndex(index: number): RouterState | undefined
      
 通过索引值获取对应页面的状态信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/rTZYjJmkQvS-lESoU-xaqw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/268CNrpHTX6KEzeMTpRXoA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1893,7 +1893,7 @@ getStateByUrl(url: string): Array<RouterState>
      
 通过url获取对应页面的状态信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/EHmMN--VSAqDOvHlHx6bBA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ZIaWgL4KTeSpcmVIQvKwDA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1997,7 +1997,7 @@ showAlertBeforeBackPage(options: EnableAlertOptions): void
      
 开启页面返回询问对话框。调用此方法后，执行[back](#routerbackdeprecated)返回页面时将弹出确认对话框，用户确认后才执行页面返回操作。适用于需要防止用户误操作返回导致数据丢失的场景，例如用户正在填写表单、编辑文档或进行支付操作时，弹出确认对话框以避免意外退出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Na-gI15mSUOFFXo-kZPbNQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/z-NOv2iYTCKivdbscxxgYg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2079,7 +2079,7 @@ hideAlertBeforeBackPage(): void
      
 禁用页面返回询问对话框。调用此方法后，将关闭由[showAlertBeforeBackPage](#routershowalertbeforebackpagedeprecated)开启的返回询问对话框，[back](#routerbackdeprecated)操作将不再弹出确认对话框，直接执行页面返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/eR2AUT9RTpC16iiR62HaOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/x-qXaNGgT7i6Ig6N5jSfjQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2111,7 +2111,7 @@ getParams(): Object
      
 获取发起跳转的页面往当前页传入的参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/1sBGSffRTqGNiWXFPESPVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/R3nLZSXBSPeeSqY6_vFMQg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2195,7 +2195,7 @@ params参数只能传递可序列化的参数，不能传递方法和接口返�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Gn5E0AMkTwCeewhfcq7lcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ymupjyuWTt25jWS-gy6uIA/note_3.0-zh-cn.png)       
        
 页面路由栈支持的最大Page数量为32。
       
@@ -2318,7 +2318,7 @@ export default {
      []()[]()     
 #### [h2]基于TS扩展的声明式开发范式
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/HBJLbXr7TAKFZsRz9piQ_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/1LIxPnN6R5SNa4TawJYfiQ/note_3.0-zh-cn.png)       
        
 直接使用router可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[getRouter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getrouter)获取绑定实例的router。
       
@@ -2449,7 +2449,7 @@ push(options: RouterOptions): void
      
 跳转到应用内的指定页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/m1qbzitbTBCJKDZR1oJgCA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ZVut1YD9QyWoCSnVsYC_kA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[pushUrl(options: router.RouterOptions)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-router#pushurl)替代。
       
@@ -2502,7 +2502,7 @@ replace(options: RouterOptions): void
      
 用应用内的某个页面替换当前页面，并销毁被替换的页面。不支持设置页面转场动效，如需设置，推荐使用[Navigation组件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-navigation-architecture)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/DSIao_ZvTD69Y9qnpNsktA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/wSyj0x7fQ5qCRfzs5SDE1A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[replaceUrl(options: router.RouterOptions)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-router#replaceurl)替代。
       
@@ -2545,7 +2545,7 @@ enableAlertBeforeBackPage(options: EnableAlertOptions): void
      
 开启页面返回询问对话框。调用此方法后，执行[back](#routerbackdeprecated)返回页面时将弹出确认对话框，用户确认后才执行页面返回操作；用户取消则不执行返回。适用于需要防止用户误操作返回导致数据丢失的场景，例如用户正在填写表单、编辑文档或进行支付操作时，弹出确认对话框以避免意外退出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/WCv-iBG_RaC2vBcGmUz_5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/n5D8DsZSRlCMU5R0LngIgw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[showAlertBeforeBackPage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-router#showalertbeforebackpage)替代。
       
@@ -2579,7 +2579,7 @@ disableAlertBeforeBackPage(): void
      
 禁用页面返回询问对话框。调用此方法后，将关闭由[enableAlertBeforeBackPage](#routerenablealertbeforebackpagedeprecated)开启的返回询问对话框，[back](#routerbackdeprecated)操作将不再弹出确认对话框，直接执行页面返回。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/yAcvfwhdRbC7ayIfz1jSWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/f2NsDlwNSe-wCNI9ekMJ4A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 9开始废弃，建议使用[hideAlertBeforeBackPage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-router#hidealertbeforebackpage)替代。
       
@@ -2807,4 +2807,4 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/LCbb-OuCSMGkelpn6cjpCA/zh-cn_image_0000002806146962.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/jZC3xJAQTeWAjrlQyYDiEQ/zh-cn_image_0000002838485425.gif)

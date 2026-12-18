@@ -6,7 +6,7 @@
     
 AVSessionController控制器可查看会话ID，并可完成对会话发送命令及事件，获取会话元数据，播放状态信息等操作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/GZS5p9HVRkKQ5uBcGY18Ew/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/GKVjLhaiRHun8szzrVhAaA/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -677,6 +677,16 @@ sendAVKeyEvent(event: KeyEvent): Promise<void>
              
      
      
+返回值：
+     
+      
+               
+          | 类型          | 说明        
+                      
+          | Promise<void>          | Promise对象，无返回结果。        
+             
+     
+     
 错误码：
      
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)和[媒体会话管理错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-avsession)。
@@ -696,16 +706,6 @@ sendAVKeyEvent(event: KeyEvent): Promise<void>
           | 600105          | Invalid session command.        
         
           | 600106          | The session is not activated.        
-             
-     
-     
-返回值：
-     
-      
-               
-          | 类型          | 说明        
-                      
-          | Promise<void>          | Promise对象。当事件发送成功，无返回结果，否则返回错误对象。        
              
      
      
@@ -1209,7 +1209,7 @@ sendControlCommand(command: AVControlCommand): Promise<void>
      
 通过控制器发送命令到其对应的会话。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/W_lR0tnPRl29rsT7MRG9FA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/XJobTOLrQ3qWMTb5pB0ECg/note_3.0-zh-cn.png)       
        
 媒体控制方在使用sendControlCommand命令前，需要确保控制对应的媒体会话注册了对应的监听，注册媒体会话相关监听的方法请参见接口[on('play')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onplay10)、[on('pause')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onpause10)等。
       
@@ -1280,7 +1280,7 @@ sendControlCommand(command: AVControlCommand, callback: AsyncCallback<void>): vo
      
 通过会话控制器发送命令到其对应的会话。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/vg1OLf-AQqGB3VNo1tgWTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/Vu4Cpna4QnWPsiqpv3M8hQ/note_3.0-zh-cn.png)       
        
 媒体控制方在使用sendControlCommand命令前，需要确保控制对应的媒体会话注册了对应的监听，注册媒体会话相关监听的方法请参见接口[on('play')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onplay10)、[on('pause')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-avsession#onpause10)等。
       
@@ -1361,7 +1361,7 @@ sendCommonCommand(command: string, args: {[key: string]: Object}): Promise<void>
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/DQuD4kGsTDGL9Nln2KaaAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/hAZ02VxvSAa_QD6D9kzUNQ/note_3.0-zh-cn.png)       
        
 参数args支持的数据类型有：字符串、数字、布尔、对象、数组和文件描述符等，详细介绍请参见[@ohos.app.ability.Want (Want)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want)。
       
@@ -1434,7 +1434,7 @@ sendCommonCommand(command: string, args: {[key: string]: Object}, callback: Asyn
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/uFxurEHSRNOwEcPIfmjQ-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/_CdZpWDKRqmUzj1jPTxkGg/note_3.0-zh-cn.png)       
        
 参数args支持的数据类型有：字符串、数字、布尔、对象、数组和文件描述符等，详细介绍请参见[@ohos.app.ability.Want (Want)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-want)。
       
@@ -1826,8 +1826,12 @@ isDesktopLyricEnabled(): Promise<boolean>
              
      
      
+示例：
+     
 ```ts
-avcontroller.isDesktopLyricEnabled();
+avcontroller.isDesktopLyricEnabled().then((enabled: boolean) => {
+  console.info(`Succeeded in getting whether the desktop lyric feature is enabled, enabled: ${enabled}`);
+});
 ```
     
     
@@ -2571,7 +2575,7 @@ Array<keyof CallMetadata> 表示关注Array中的字段变化。
 'all'表示关注通话元数据所有字段变化。
                  
         
-          | callback          | Callback<[CallMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-i#callmetadata11)>          | 是          | 回调函数，参数callmetadata是变化后的通话元数据。        
+          | callback          | Callback<[CallMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-i#callmetadata11)>          | 是          | 回调函数，参数为变化后的通话元数据。        
              
      
      
@@ -2624,7 +2628,7 @@ off(type: 'callMetadataChange', callback?: Callback<CallMetadata>): void
           | type          | string          | 是          | 需要取消的监听事件类型，当前支持的事件类型为'callMetadataChange'。        
         
           | callback          | Callback<[CallMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-i#callmetadata11)>          | 否          |           
-回调函数，参数calldata是变化后的通话元数据。
+回调函数，参数为变化后的通话元数据。
           
 该参数为可选参数，若不填写该参数，则认为取消所有相关会话的事件监听。
                  
@@ -3651,7 +3655,7 @@ avcontroller.off('customDataChange');
      []()[]()     
 #### getAVPlaybackStateSync10+
      
-getAVPlaybackStateSync(): AVPlaybackState;
+getAVPlaybackStateSync(): AVPlaybackState
      
 使用同步方法获取当前会话的播放状态。
      

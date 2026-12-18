@@ -663,7 +663,7 @@ extraData数据获取请参考[示例代码](https://gitcode.com/HarmonyOS_Sampl
      
 实况窗请求示例请见[创建实况窗消息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-example#创建实况窗消息)和[更新实况窗消息](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-example#更新实况窗消息)。端云API参数关联关系参考[端云API关系说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/liveview-api-map)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/StjzbFjPQXygV2e-V3natA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/b8jbfup2R-69qn03uAYYMw/note_3.0-zh-cn.png)       
        
 为了确保用户看到内容的时效性，请您确保对实况窗内容进行及时更新。系统将在实况窗超过2小时未更新时，隐藏实况窗在状态栏胶囊和锁屏的展示，保留通知中心展示；超过4小时未更新，系统会认为实况窗结束，并从各个展示入口清除该实况窗。
       
@@ -1259,7 +1259,7 @@ Wearable设备不支持该特性，携带该字段的消息将不会展示。
      []()[]()     
 #### [h2]Extend
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/Bh0pV6_PS7GuM2_tr4Iegg/zh-cn_image_0000002806148536.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/5Pty1hCmT-q9Yhm0_jLHlQ/zh-cn_image_0000002838486987.png)
      
       
 - 1 实况卡片辅助区类型，对应type字段：       
@@ -1339,7 +1339,7 @@ Wearable设备不支持该特性，携带该字段的消息将不会展示。
      []()[]()     
 #### [h2]Game
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/SpJtV2AHTqyWwNWMAKhxsg/zh-cn_image_0000002834388297.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/XM45UgSUQk-dU1w2Flxa8w/zh-cn_image_0000002810367060.png)
      
       
 - 1 左侧队伍名称，对应host中的[name](#team)字段。
@@ -1451,7 +1451,7 @@ Wearable设备不支持该特性，携带该字段的消息将不会展示。
                
           | 图示          | 说明        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/RH8qmy0_RKeRqX1ZjyueWg/zh-cn_image_0000002805988604.png)          |           
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/sLQ8vJ_iRSuoqssi1eoBPA/zh-cn_image_0000002838526959.png)          |           
 定义实况胶囊基本属性的基类：
           
 · 1 胶囊布局类型，对应type字段。
@@ -1465,7 +1465,7 @@ Wearable设备不支持该特性，携带该字段的消息将不会展示。
 · 5 实况胶囊尾部图标是否展示，对应isTailIconDisplayed字段。
                  
         
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/wzbtqA2SQKWQD8R5CUMzcw/zh-cn_image_0000002834468295.png)          |           
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/09G8EqbiQECPtryJ6nfQ_Q/zh-cn_image_0000002810527056.png)          |           
 type为1时展示该内容：
           
 · 1 胶囊状态主文本，对应title字段。
@@ -1473,7 +1473,7 @@ type为1时展示该内容：
 · 2 胶囊内容，对应content字段。
                  
         
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/fyw2dy1kS96lSKN3pH0-eg/zh-cn_image_0000002806148538.png)          |           
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/9BoXFTTgSgGB2CXdqZ0k8A/zh-cn_image_0000002838486989.png)          |           
 type为2时展示该内容：
           
 · 1 胶囊内容，对应content字段。
@@ -1485,7 +1485,7 @@ type为2时展示该内容：
 · 4 胶囊计时器是否暂停，对应capsuleTimer中的[pause](#capsuletimer)字段。
                  
         
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Ob8WyyiEQiCL1yXtTkqgtA/zh-cn_image_0000002834388299.png)          |           
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Vo_1Ih2OSNqUvN8CikvFeQ/zh-cn_image_0000002810367062.png)          |           
 type为3时展示该内容：
           
 · 1 进度最大值，对应progress中的[max](#progress)字段。
@@ -1659,7 +1659,7 @@ false：数值占比。
      []()[]()     
 #### [h2]SingleTextBlock
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/0e55BLgKTTuzhCsYGrXwvg/zh-cn_image_0000002805988606.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/zaAxYyRmQEqPwmd6ndPJ4g/zh-cn_image_0000002838526961.png)
      
       
 - 1 辅助标记文本，对应firstLine字段。
@@ -1687,7 +1687,7 @@ false：数值占比。
      []()[]()     
 #### [h2]FirstTextBlock
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/hezOzrbhSQK6kPLy79l2Mg/zh-cn_image_0000002834468297.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/jE2dVgXtTqKMNDuK8e02Ow/zh-cn_image_0000002810527058.png)
      
       
 - 1 左侧首行文本，对应firstLine字段。
@@ -1715,7 +1715,7 @@ false：数值占比。
      []()[]()     
 #### [h2]LastTextBlock
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/V3ymGMZVQ-KMC_wucVq52Q/zh-cn_image_0000002806148540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4bTTwhZFTS6eAW8hOONSAA/zh-cn_image_0000002838486991.png)
      
       
 - 3 右侧首行文本，对应firstLine字段。
@@ -1753,7 +1753,7 @@ false：数值占比。
      []()[]()     
 #### [h2]RichProgress
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/8V98nSJaTuaHVMEFrLl7Sw/zh-cn_image_0000002834388301.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/gym14ascTdO2kcwBLEyW3Q/zh-cn_image_0000002810367064.png)
      
       
 - 1 进度百分比，对应progress字段。
@@ -1853,7 +1853,7 @@ true：暂停，计时器暂停时，胶囊会显示暂停的那一秒。
      []()[]()     
 #### [h2]ExternalData
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/DXLfN_L0TIih4SSpj1K_lw/zh-cn_image_0000002805988608.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Gng9xBDHTam2uGxJaW50PA/zh-cn_image_0000002838526963.png)
      
       
 - 1 自定义的外屏通知标题，对应title字段。

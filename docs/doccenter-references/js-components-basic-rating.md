@@ -4,7 +4,7 @@
 # rating
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/rHab5RM9T6eH8za2YW7Drw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-YANZS5aSZW-zGlS97B-NQ/note_3.0-zh-cn.png) 
  
 从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -87,7 +87,7 @@ false：在rtl文字方向下不自动翻转图源。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/N_QJIm18Qb-gN9v2nrbfcQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/zwKHYNrqTsKZfT4Yt4wO6g/note_3.0-zh-cn.png) 
  
 star-background，star-secondary，star-foreground三个星级图源必须全部设置，否则默认的星级颜色为灰色，以此提示图源设置错误。
   
@@ -149,4 +149,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/wZa5to82RvGUiQchd8Vmfg/zh-cn_image_0000002834387569.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/gzHnwSyFSleqkDu5Dp7LFw/zh-cn_image_0000002810366342.png)

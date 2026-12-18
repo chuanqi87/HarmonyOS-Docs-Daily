@@ -11,7 +11,7 @@
      
 设置地图元素的显示顺序，按照从低到高排列，即后面的地图元素会压盖前面的地图元素。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/MqewDoriTqCwHBjkiDXZbg/zh-cn_image_0000002805986562.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/LZLni8zVTOGsZMmm7FUQ7A/zh-cn_image_0000002838524929.jpg)
      
 表1 地图元素类型压盖顺序
      

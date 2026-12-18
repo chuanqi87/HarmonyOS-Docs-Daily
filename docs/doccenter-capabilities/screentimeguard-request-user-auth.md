@@ -7,19 +7,19 @@
      []()[]()     
 #### 场景介绍
      
-Screen Time Guard Kit支持对用户设备的时间管理和应用限制，因此在功能启用前，必须获得用户的明确授权。应用可以调用请求用户授权接口，系统会弹出授权请求界面，明确告知用户功能的作用和必要性，并在用户允许之后，才可正常访问。如果用户未同意授权，则无法再提供相关管控能力，此时如果继续调用管控相关接口，会抛出用户未授权使用的错误码。
+Screen Time Guard Kit支持对用户设备的时间管理和应用限制，因此在功能启用前，必须获得用户的明确授权。应用可以调用请求用户授权接口，系统将弹出授权请求界面，向用户说明功能的作用和必要性。用户授权后，方可正常使用相关功能。如果用户未同意授权，则无法再提供相关管控能力，此时如果继续调用管控相关接口，会抛出用户未授权使用的错误码。
     
     
      []()[]()     
 #### 用户体验设计
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/O0evP8F0S2qpg7vnnlhLIw/zh-cn_image_0000002805986694.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Prr1uFvrRNmCLGiNE8x3Tg/zh-cn_image_0000002838525061.png)
     
     
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Gwvx4_jvSDCuKXR4vP95Sg/zh-cn_image_0000002834466377.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/I_aQcw-zTjSCYqcZv0eXEw/zh-cn_image_0000002810525158.png)
      
 流程说明：
      
@@ -55,7 +55,7 @@ Screen Time Guard Kit支持对用户设备的时间管理和应用限制，因�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/LrpJOHCGRnGKRzx1wRko2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/RwP5ZcRfSb6LvE2xOhzmDg/note_3.0-zh-cn.png)       
        
 若需更改授权应用配置信息，需要[取消用户授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/screentimeguard-revoke-user-auth)后，重新调用接口请求用户授权，同时设置授权应用相关配置。
       

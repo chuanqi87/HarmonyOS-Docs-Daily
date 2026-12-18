@@ -5,11 +5,11 @@
  
 
 []()[]()
-#### Native Leaks泳道录制捕获的泄露数据减少或丢失
+#### Native Leaks泳道录制捕获的泄漏数据减少或丢失
 
 问题现象
  
-应用生命周期中，使用Allocation模板在当前会话录制ArkTS Snapshot泳道后，未重启应用在后续会话直接录制Native Leaks泳道，可能会导致捕获的泄露数据减少或丢失问题。
+应用生命周期中，使用Allocation模板在当前会话录制ArkTS Snapshot泳道后，未重启应用在后续会话直接录制Native Leaks泳道，可能会导致捕获的泄漏数据减少或丢失问题。
  
 解决措施
  
@@ -21,9 +21,9 @@
 
 问题现象
  
-使用Allocation模板录制时，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/gmPCuDRnSDyzZ7ktblGEaQ/zh-cn_image_0000002824684387.png)开启启动模式后，单击任务窗口左上角的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/IRbMA1rrR3iasx-5034YYQ/zh-cn_image_0000002796204356.png)或左侧的任务列表中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/tfKMMhO7TpqLElRaBT8dAg/zh-cn_image_0000002796044412.png)，启动录制。当前仅能录制Memory泳道数据，不录制其它泳道数据；以及重启应用后，应用的进程号不变。
+使用Allocation模板录制时，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/xs47CMBqT--WH3Y2npSkmQ/zh-cn_image_0000002824684387.png)开启启动模式后，单击任务窗口左上角的 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/cxzxgiltTaqmnMrL-CEkPw/zh-cn_image_0000002796204356.png)或左侧的任务列表中的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/d5PaBOS8T_eX9J0j3lWw1A/zh-cn_image_0000002796044412.png)，启动录制。当前仅能录制Memory泳道数据，不录制其它泳道数据；以及重启应用后，应用的进程号不变。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ZF--0a7mSRudGACh4PyDWQ/zh-cn_image_0000002824564397.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/E94raOBfSXqPdeUEupsoGg/zh-cn_image_0000002824564397.png)
  
 可能原因
  

@@ -4,7 +4,7 @@
 # ArkTS错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Fn5Ozhm8RNCCGRNEbCzTXA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/OnAFGlisRTuKtcSJ8l3Hlg/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -299,7 +299,7 @@ Profile文件无效。
 -        
 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，在“基础信息 > 基本信息”下，找到Client ID和APP ID。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/hcCyAl2yTMSPuhPQiGbH4w/zh-cn_image_0000002805986244.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/iFP88DQfTwaM01Xr0QGBpw/zh-cn_image_0000002838524611.png)
        
         
 -          

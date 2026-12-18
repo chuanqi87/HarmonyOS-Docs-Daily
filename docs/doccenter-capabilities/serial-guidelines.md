@@ -145,7 +145,7 @@ SDK版本配置：
                
           | 接口名          | 描述        
                       
-          | [SerialPort.getSerialPortList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-busmanager-serial#serialgetserialportlist)(): Promise<[SerialPort](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-busmanager-serial#serialport)[]>          | 查询串口设备列表，返回[SerialPort](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-busmanager-serial#serialport)对象数组。使用Promise异步回调。        
+          | [serial.getSerialPortList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-busmanager-serial#serialgetserialportlist)(): Promise<[SerialPort](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-busmanager-serial#serialport)[]>          | 查询串口设备列表，返回[SerialPort](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-busmanager-serial#serialport)对象数组。使用Promise异步回调。        
         
           | [SerialPort.open](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-busmanager-serial#open)(config?: [SerialConfigs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-busmanager-serial#serialconfigs)): Promise<void>          | 打开串口设备。首次打开时系统会弹窗请求用户授权访问目标串口，用户拒绝则抛出35700007错误码。授权在USB虚拟串口拔出、系统切换用户、整机重启后失效，需重新授权。使用Promise异步回调。        
         
@@ -205,7 +205,7 @@ SDK版本配置：
      []()[]()     
 #### [h2]开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Bf8X6oJXSH-jIlr7yIireg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/tjbKFbkIQZu6fcgGauTARg/note_3.0-zh-cn.png)       
        
 以下示例代码只是串口通信的必要流程，需要放入具体的方法中执行。
       
@@ -440,7 +440,7 @@ try {
       
       
 -        
-注销数据接收回调和关闭串口设备。
+关闭串口设备。
        
 ```TypeScript
 try {

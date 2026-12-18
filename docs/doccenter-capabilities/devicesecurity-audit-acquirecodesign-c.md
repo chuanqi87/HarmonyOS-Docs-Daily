@@ -4,7 +4,7 @@
 # 代码签名信息查询场景（C/C++）
    
     
-从6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
+从API版本6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
     
      []()[]()     
 #### 场景介绍
@@ -25,7 +25,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/qGGbybvlQimzYzjTV4pMYg/zh-cn_image_0000002834385463.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/2kcIPtzYREig718FBUwR6g/zh-cn_image_0000002810364250.png)
      
 流程说明：
      

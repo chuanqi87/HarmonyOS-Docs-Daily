@@ -6,7 +6,7 @@
 
 渐变对象，可通过addColorStop方法设置多个颜色断点，实现平滑的颜色过渡，适用于Canvas填充和描边等场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/J_SZ8jroTiGR56v-9YWjFw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/iueKF9PnSa-p2aBDTG9MIQ/note_3.0-zh-cn.png) 
  
  本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -80,7 +80,7 @@ struct AddColorStop {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-qILSRVnSBW7nyJQq3XhOw/zh-cn_image_0000002834467283.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/HvzsJBZUTE-yljwsQdWCeA/zh-cn_image_0000002810526052.png)
  
   
 []()[]()
@@ -134,7 +134,7 @@ addColorStop(offset: number, color: string | ColorMetrics): void
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/pjdzacPXQeqafQGw-HDufg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/GBHjETtzQNu-JsrRMsAijg/note_3.0-zh-cn.png) 
  
 仅[CanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-canvasrenderingcontext2d)对象的[fillStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-property#fillstyle)和[strokeStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-property#strokestyle)属性支持设置广色域的CanvasGradient对象。使用HDR颜色时，需将Canvas组件所在窗口的色域模式通过[setWindowColorSpace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowcolorspace9)方法设置为广色域模式WIDE_GAMUT。不满足上述条件时，广色域颜色设置将无法正常生效。
   
@@ -196,4 +196,4 @@ struct AddColorStop {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/tIhF7ou3QOaQ6iueqP5dgQ/zh-cn_image_0000002806147528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/6nzpuDyORGeLf7xa-Xpb8g/zh-cn_image_0000002838485985.png)

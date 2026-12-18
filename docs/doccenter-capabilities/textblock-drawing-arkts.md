@@ -62,7 +62,7 @@ const textBlob = drawing.TextBlob.makeFromString('Hello world', font, drawing.Te
 canvas.drawTextBlob(textBlob, VALUE_200, VALUE_300);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/qTu5VuWQRZyDxKlzLIH3zg/zh-cn_image_0000002805986134.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Oq4h6OlBTqmfJYN75-lJwg/zh-cn_image_0000002838524503.jpg)
     
     
      []()[]()     
@@ -101,7 +101,7 @@ canvas.drawTextBlob(textBlob, VALUE_200, VALUE_300);
 canvas.detachPen();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/HClHDNVaSEi_PpwnaJXfTw/zh-cn_image_0000002834465817.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-sykOd4NTNK-4R_Ef8kkcg/zh-cn_image_0000002810524602.jpg)
     
     
      []()[]()     
@@ -145,7 +145,7 @@ canvas.drawTextBlob(textBlob, VALUE_200, VALUE_300);
 canvas.detachBrush();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/jKMPAzCjQhufphOwt1DDDg/zh-cn_image_0000002806146066.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/fiEknmUWREK9Ojua_aKBKw/zh-cn_image_0000002838484535.png)
     
     
      []()[]()     
@@ -179,7 +179,7 @@ canvas.drawTextBlob(textBlob, VALUE_100, VALUE_300);
 canvas.detachBrush();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Q63NDWI9SyubrLgimrCO3w/zh-cn_image_0000002834385825.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Ld0XQo0SRNOgoIewAlCn-w/zh-cn_image_0000002810364608.jpg)
     
     
      []()[]()     
@@ -206,11 +206,11 @@ canvas.drawTextBlob(textBlob, VALUE_200, VALUE_300);
                
           | 未跟随主题字体的效果图          | 跟随主题字体的效果图（不同主题字体显示效果不同，此处仅示意）        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/R1x3zbJfTf631I6jjLFPbw/zh-cn_image_0000002805986136.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/PQBjjKESTmiZ3YI2UDNMTA/zh-cn_image_0000002834465819.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/LhN54ahMRiCP53I5sHni_Q/zh-cn_image_0000002838524505.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/SEnGyXxlTAugEda9G6D3QQ/zh-cn_image_0000002810524604.jpg)        
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Xow-MuwPTkyeplw9ktfDww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hO8XaXS2QgGdxApsjq5EdQ/note_3.0-zh-cn.png)       
        
 需要在应用入口文件（默认工程中为EntryAbility.ets）中复写onConfigurationUpdate函数，以响应切换主题字体的操作，确保切换后页面能够及时刷新并生效。具体实现可参考[使用主题字体（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/theme-font-arkts)。
       
@@ -243,7 +243,7 @@ for (let s of text) {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/mYsZAFywRCib3QEnpnjrhQ/zh-cn_image_0000002806146068.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/-RjYtnKJTUGVzQB-zxy8pQ/zh-cn_image_0000002838484537.jpg)
      
 进阶场景：绘制带字体特征的字符。
      
@@ -268,9 +268,9 @@ for (let s of text) {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/SVVpxu2oS1qmZDB2zYlapw/zh-cn_image_0000002834385827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/E8rlBEpvTfuLlekNyBHacA/zh-cn_image_0000002810364610.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/hIFGnCiITYmaTptkOHPWfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/cUAUOvbYQtiWHhVeDni4LA/note_3.0-zh-cn.png)       
        
 如果 drawSingleCharacterWithFeatures 与 measureSingleCharacter 混合使用，或者 drawSingleCharacter 与 measureSingleCharacterWithFeatures 混合使用，字体绘制可能会重叠。
       
@@ -284,7 +284,7 @@ for (let s of text) {
      
 当需要注意字符覆盖范围、或需要在一段文本中混用多种语言时，即可使用本节介绍的支持字体回退的接口。[单字绘制](#单字绘制)也具备字体回退能力，适用于逐字符渲染场景；本节介绍的是字块创建、字形转换与文本宽度测量场景下的字体回退接口。详细的API介绍请参考[TextBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-textblob)和[Font](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-font)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/EvzsvZ1FQGO3VsP9vnKW8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/FHmJDfr5R-WSpAms_VOxLw/note_3.0-zh-cn.png)       
        
 从API版本26.0.1开始，新增字体回退功能。
       
@@ -321,7 +321,7 @@ for (let textBlob of textBlobs) {
                
           | 使用不回退接口makeFromString()的效果图          | 使用回退接口makeFromStringWithFallback()的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/0YIsTiuIRxGfFPApVNwwsA/zh-cn_image_0000002805986138.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/z9E1KnuSRAqviraa2o2nIA/zh-cn_image_0000002834465821.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/L60_qWF4T2mcyEwywjBW9w/zh-cn_image_0000002838524507.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/CgC_ehk0Q6WNkzNkP-jieQ/zh-cn_image_0000002810524606.png)        
              
      
      
@@ -359,7 +359,7 @@ for (let textBlob of textBlobs) {
                
           | 使用不回退接口makeFromPosText()的效果图          | 使用回退接口makeFromPosTextWithFallback()的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/CLleJhC8QkSueY3s7-vnzw/zh-cn_image_0000002806146070.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/QVSPYPxMR0ycrjmCibrPzg/zh-cn_image_0000002834385829.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NuM8dsVDRsORkVtHQtRqUA/zh-cn_image_0000002838484539.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/-1VxK6VKTKi6hGsYkSJcAQ/zh-cn_image_0000002810364612.png)        
              
      
     
@@ -407,7 +407,7 @@ for (let info of fallbackInfos) {
                
           | 使用不回退接口textToGlyphs()的效果图          | 使用回退接口textToGlyphsWithFallback()的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/G5AzTD4yR92dBvu13SxL_Q/zh-cn_image_0000002805986140.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ctlFgzSTT_Win5umDpahRQ/zh-cn_image_0000002834465823.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/FJzQiKawTKm4b0V3XuIK3w/zh-cn_image_0000002838524509.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/3xI7H-PyRu2-E9XG6Nwsow/zh-cn_image_0000002810524608.png)        
              
      
      

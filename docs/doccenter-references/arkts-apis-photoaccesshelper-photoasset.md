@@ -6,7 +6,7 @@
     
 提供封装文件属性的方法。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/h-VyUNGbT4eD3XiN--Q8MQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/jF8i6HC9RuKjzshrLn2BgQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -240,11 +240,31 @@ Permission denied.
 适用版本：10
                  
         
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. The number of parameters exceeds the maximum limit.
+          
+2. The member parameter must be a string.
+                 
         
-          | 14000001          | Invalid display name.        
+          | 14000001          |           
+Display name invalid. Possible causes:
+          
+1. Title is invalid.
+          
+2. Cannot modify displayName for burst photos.
+          
+3. Invalid displayName.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+1. IPC call failed, possible causes: (1) Server internal error. (2) Database operation failed. Please retry and check logs.
+          
+2. Database update failed, possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -336,11 +356,31 @@ Permission denied.
 适用版本：10
                  
         
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. The number of parameters exceeds the maximum limit.
+          
+2. The member parameter must be a string.
+                 
         
-          | 14000001          | Invalid display name.        
+          | 14000001          |           
+Display name invalid. Possible causes:
+          
+1. Title is invalid.
+          
+2. Cannot modify displayName for burst photos.
+          
+3. Invalid displayName.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+1. IPC call failed, possible causes: (1) Server internal error. (2) Database operation failed. Please retry and check logs.
+          
+2. Database update failed, possible causes: (1) Database exception. (2) IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -386,7 +426,7 @@ close(fd: number, callback: AsyncCallback<void>): void
      
 关闭当前文件。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/0_hvi9_uSBask5fYvydMFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/rM8iTKAlRFO2sfGTlXHkYA/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 11开始废弃，建议使用[fileIo.close](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioclose-1)替代。
       
@@ -462,7 +502,7 @@ close(fd: number): Promise<void>
      
 关闭当前文件。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/tmRl0cU_RcWwsHHHaa2bVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/EkyChlMpRBi1-nFxbo6Ccw/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 11开始废弃，建议使用[fileIo.close](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioclose)替代。
       
@@ -731,9 +771,27 @@ getThumbnail(size?: image.Size): Promise<image.PixelMap>
         
           | 13900012          | Permission denied.        
         
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit, maximum 2 parameters.
+          
+2. Invalid parameter type.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+1. Invalid number of parameters, expected 0 to 2 parameters.
+          
+2. The PhotoAsset object is not a valid PhotoAsset.
+          
+3. The size parameter is not a valid image.Size object, please check if width and height are valid numbers.
+          
+4. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.
+          
+5. Failed to query the thumbnail, possible causes: (1) Thumbnail does not exist. (2) Database exception. Please retry and check logs.
+                 
              
      
      
@@ -857,7 +915,7 @@ getReadOnlyFd(callback: AsyncCallback<number>): void
      
 使用完毕后调用close释放文件描述符。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/jpcD0vDKSu-FKV71zTg0UA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/g3WhaCRAS8GKRqywea2cfw/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 11开始废弃，建议使用[fileIo.open](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioopen-1)替代。
       
@@ -935,7 +993,7 @@ getReadOnlyFd(): Promise<number>
      
 返回的文件描述符在使用完毕后需要调用close进行释放。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/pNEb5XkMQq2WwQkOsdb3SA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/UMNdiZf3S_a0MYhQFl1_FQ/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 11开始废弃，建议使用[fileIo.open](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#fileioopen)替代。
       

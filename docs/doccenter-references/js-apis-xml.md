@@ -22,9 +22,11 @@
 - [XmlSAXParser24+](#xmlsaxparser24)：适用于流式解析XML文本的场景，当XML文本较大，其他解析方式会消耗较多内存，建议采用流式解析。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/xjSFtP3FTwiHVAWy6EswSA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/TefW1Zc1RbyCtYViRZmcSw/note_3.0-zh-cn.png)      
       
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+       
+- 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+      
      
     
     
@@ -49,13 +51,13 @@ constructor(buffer: ArrayBuffer | DataView, encoding?: string)
      
 构造并返回一个XmlSerializer对象，用于将XML信息写入指定的ArrayBuffer或DataView内存中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/1E6gur-LRg6ZqoebCI4X7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/8bPo2Nd4ROOmQ5oCXkBNOw/note_3.0-zh-cn.png)       
        
 buffer是开发者根据需要自定义大小的缓冲区，用于临时存储生成的XML文本。在使用过程中必须确保缓冲区足以容纳生成的文本内容。
       
      
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -86,7 +88,7 @@ setAttributes(name: string, value: string): void
      
 添加元素的属性和属性值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/XsRFhpWLQv6WUFsBjZIMrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/zqLs75FeTxelqgJ8ePfTNQ/note_3.0-zh-cn.png)       
        
 该接口必须在[startElement](#startelement)之后调用，用于为当前已开启的元素设置属性。在元素开始标记写入之前调用此接口将产生无效XML。
        
@@ -94,7 +96,7 @@ setAttributes(name: string, value: string): void
       
      
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -133,13 +135,13 @@ addEmptyElement(name: string): void
      
 添加一个空元素。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/fYpNxuwHStSjHsq_Jet_Pg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/oWB_g4jYThCF2_v3HPFgYg/note_3.0-zh-cn.png)       
        
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的元素名称。
       
      
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -174,7 +176,7 @@ setDeclaration(): void
      
 设置带有编码信息的文件声明，调用后将在XML文本中生成<?xml version="1.0" encoding="utf-8"?>格式的声明。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -200,7 +202,7 @@ startElement(name: string): void
      
 根据给定名称添加元素开始标记。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-BcYTORKRmKA_iCTd4qjiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ADzMxE3mTSOw8YllKDlQMA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -214,7 +216,7 @@ startElement(name: string): void
       
      
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -252,13 +254,13 @@ endElement(): void
      
 添加元素结束标记。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/tQC1d9xQSRGirZ7gBfhpQQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/84LmZLqsTgeKkyL3Ra9z0w/note_3.0-zh-cn.png)       
        
 调用该接口前必须先调用[startElement](#startelement)接口写入元素开始标记。
       
      
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -286,7 +288,7 @@ setNamespace(prefix: string, namespace: string): void
      
 添加当前元素标记的命名空间，适用于需要在同一XML文档中区分来自不同词汇表或模式的元素的场景，如混合使用多个XML标准的文档。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/dUgipHngTuKGvd5J1gDTiA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/6a6oJCgFQ4y63wACw0Cagg/note_3.0-zh-cn.png)       
        
 该接口应在[startElement](#startelement)之前调用，为即将开启的元素设置命名空间前缀。调用顺序：先调用setNamespace设置命名空间，再调用startElement开启元素。
        
@@ -294,7 +296,7 @@ setNamespace(prefix: string, namespace: string): void
       
      
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -334,7 +336,7 @@ setComment(text: string): void
      
 添加注释内容，所生成的注释结构为：<!-- + 注释内容 + -->。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -369,13 +371,13 @@ setCDATA(text: string): void
      
 提供在CDATA标签中添加数据的能力，适用于XML内容中包含特殊字符（如<、&等）需要原样保留而不被XML解析器处理的场景。所生成的CDATA标签结构为：<![CDATA[ + 所添加的数据 + ]]>。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/6vUBL8ZTQtKYqj38GokC2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Eil1km1kTVaG1fVADPC4zA/note_3.0-zh-cn.png)       
        
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许在CDATA标签中添加包含"]]>"字符串的数据。
       
      
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -410,7 +412,7 @@ setText(text: string): void
      
 添加标签值，标签值将作为当前元素的文本内容，写入元素的开始标记与结束标记之间。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -448,7 +450,7 @@ setDocType(text: string): void
      
 添加文档类型，调用后将在XML文本中生成<!DOCTYPE ...>格式的文档类型声明。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -481,7 +483,7 @@ console.info(result); // <!DOCTYPE root SYSTEM "http://www.test.org/test.dtd">
      
 XmlDynamicSerializer类用于动态生成XML字符串。当无法确定XML内容长度时，推荐使用该类。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/vpihE9z6QsiIKPgBL3SALA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/MIpVDd4GRoKokyu5u-QS3A/note_3.0-zh-cn.png)       
        
 使用该类构造的对象无需自行创建ArrayBuffer，程序动态扩容，可以不断添加XML元素，最终序列化结果字符串长度上限为100000。
       
@@ -495,7 +497,7 @@ constructor(encoding?: string)
      
 构造并返回一个XmlDynamicSerializer对象，该对象支持动态扩容生成XML字符串，无需预先指定缓存大小。
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -535,7 +537,7 @@ getOutput(): ArrayBuffer
      
 返回XML字符串的ArrayBuffer。
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -572,7 +574,7 @@ setAttributes(name: string, value: string): void
      
 写入元素的属性和属性值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ICnE8PxLQ7O_kNoI1Osw3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/VG6l9hbfSFqtsoVxhnTV3A/note_3.0-zh-cn.png)       
        
 该接口必须在[startElement20+](#startelement20)之后调用，用于为当前已开启的元素设置属性。
        
@@ -580,7 +582,7 @@ setAttributes(name: string, value: string): void
       
      
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -635,13 +637,13 @@ addEmptyElement(name: string): void
      
 写入一个空元素。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/QIGeIXsRTZ2FJE7vVnuZjQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Dm9ukO-aSlaERD_HJ1Kyow/note_3.0-zh-cn.png)       
        
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许添加数字开头的元素名称。
       
      
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -690,7 +692,7 @@ setDeclaration(): void
      
 编写带有编码的文件声明，调用后将在XML文本中生成<?xml version="1.0" encoding="utf-8"?>格式的声明。
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -729,7 +731,7 @@ startElement(name: string): void
      
 写入元素开始标记。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/rLCw4OJER2qgqcBWDD7rWg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/0W60yXwLRIWgPl831OuvqA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -743,7 +745,7 @@ startElement(name: string): void
       
      
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -794,13 +796,13 @@ endElement(): void
      
 写入元素结束标记。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/peXEhqCCSl-ks1dtq5qEkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/d3ZbWA3DTu2N7BoC_sZKxQ/note_3.0-zh-cn.png)       
        
 调用该接口前必须先调用[startElement20+](#startelement20)接口写入元素开始标记。
       
      
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -841,7 +843,7 @@ setNamespace(prefix: string, namespace: string): void
      
 写入当前元素标记的命名空间。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/eB-us_WvSNSBUjel8eiD4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/g9KpFRIJT060mK4DyEJuew/note_3.0-zh-cn.png)       
        
 该接口应在[startElement20+](#startelement20)之前调用，为即将开启的元素设置命名空间前缀。调用顺序：先调用setNamespace设置命名空间，再调用startElement开启元素。
        
@@ -849,7 +851,7 @@ setNamespace(prefix: string, namespace: string): void
       
      
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -902,7 +904,7 @@ setComment(text: string): void
      
 写入注释内容，所生成的注释结构为：<!-- + 注释内容 + -->。
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -951,13 +953,13 @@ setCdata(text: string): void
      
 提供在CDATA标签中添加数据的能力，所生成的CDATA标签结构为：<![CDATA[ + 所添加的数据 + ]]>。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/xt5NKB4EQx6_CwsCY5CVpA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/931ZEM6BTK-aj4-uCcxwlg/note_3.0-zh-cn.png)       
        
 该接口对所添加数据不做标准XML校验处理，请确保所添加的数据符合标准XML规范。例如不允许在CDATA标签中添加包含"]]>"字符串的数据。
       
      
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1006,13 +1008,13 @@ setText(text: string): void
      
 写入标签值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/XUVZcOnUSSO6JKj9NtOO2Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/CyfyOkLzQoayXSOmQggRxg/note_3.0-zh-cn.png)       
        
 该接口必须在[startElement20+](#startelement20)之后、[endElement20+](#endelement20)之前调用，用于设置当前元素的文本内容。
       
      
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1064,7 +1066,7 @@ setDocType(text: string): void
      
 写入文档类型。
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1119,7 +1121,7 @@ constructor(buffer: ArrayBuffer | DataView, encoding?: string)
      
 构造并返回一个XmlPullParser对象。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1154,7 +1156,7 @@ parseXml(option: ParseOptions): void
      
 解析XML，调用后将根据ParseOptions中配置的回调函数触发相应的解析事件，通过回调函数传递标签、属性、文本等解析信息。
      
-元服务API：从API version 14开始，该接口支持在元服务中使用。
+元服务API： 从API version 14开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1203,13 +1205,13 @@ parse(option: ParseOptions): void
      
 该接口用于根据指定的解析选项解析XML文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/SO4qd7-dQOCyJym_dZTkYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/QDARmclYQQSd2LEbR3UWSQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 14开始废弃，建议使用[parseXml14+](#parsexml14)替代。
       
      
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1263,7 +1265,7 @@ type AttributeWithTagCb = (tagName: string, key: string, value: string) => boole
      
 ParseOptions中attributeWithTagCallbackFunction的回调方法，三个字符串参数都是由XML解析器在解析过程中自动提取的，开发者无法直接自定义这些值。开发者只能在回调函数中通过返回值来决定如何处理这些已存在的属性。
      
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1306,37 +1308,37 @@ XML解析选项，用于配置XmlPullParser的解析行为。开发者可通过s
           | supportDoctype          | boolean          | 否          | 是          |           
 是否解析文档类型，false表示不解析文档类型，true表示解析文档类型，默认值为false。
           
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
                  
         
           | ignoreNameSpace          | boolean          | 否          | 是          |           
 是否忽略命名空间，忽略命名空间后，将不会对其进行解析。true表示忽略命名空间，false表示不忽略命名空间，默认值为false。
           
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
                  
         
           | tagValueCallbackFunction          | (name: string, value: string) => boolean          | 否          | 是          |           
 解析开始标签、标签值和结束标签，返回true表示继续解析，返回false表示停止解析，默认值为undefined，表示不解析。
           
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
                  
         
           | attributeValueCallbackFunction          | (name: string, value: string) => boolean          | 否          | 是          |           
 解析属性和属性值，返回true表示继续解析，返回false表示停止解析，默认值为undefined，表示不解析。
           
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
                  
         
           | tokenValueCallbackFunction          | (eventType: [EventType](#eventtype), value: [ParseInfo](#parseinfo)) => boolean          | 否          | 是          |           
 解析元素事件类型([EventType](#eventtype))和[ParseInfo](#parseinfo)属性，默认值为undefined，表示不解析。
           
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
                  
         
           | attributeWithTagCallbackFunction20+          | [AttributeWithTagCb](#attributewithtagcb20)          | 否          | 是          |           
 解析标签名称、属性名称及属性的值，默认值为undefined，表示不执行解析。
           
-元服务API：从API version 20开始，该接口支持在元服务中使用。
+元服务API： 从API version 20开始，该接口支持在元服务中使用。
                  
              
      
@@ -1355,7 +1357,7 @@ getColumnNumber(): number
      
 获取当前列号，从1开始计数。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1397,13 +1399,13 @@ getDepth(): number
      
 获取元素的当前深度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/vLbDafPnRwqknoMWKMBsdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/4dgmf5yzSu21tvAJRkbUyg/note_3.0-zh-cn.png)       
        
 标签内的空白事件深度与标签的深度保持一致。
       
      
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1449,7 +1451,7 @@ getLineNumber(): number
      
 获取当前行号，从1开始。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1491,7 +1493,7 @@ getName(): string
      
 获取当前元素名称。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1533,7 +1535,7 @@ getNamespace(): string
      
 获取当前元素的命名空间。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1579,7 +1581,7 @@ getPrefix(): string
      
 获取当前元素的命名空间前缀。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1625,7 +1627,7 @@ getText(): string
      
 获取当前事件的文本内容。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1667,7 +1669,7 @@ isEmptyElementTag(): boolean
      
 判断当前元素是否为空元素。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1713,7 +1715,7 @@ isWhitespace(): boolean
      
 判断当前事件是否只包含空格字符。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1759,7 +1761,7 @@ getAttributeCount(): number
      
 获取当前开始标记的属性数量。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1799,7 +1801,7 @@ console.info(str);
      
 事件类型枚举，定义了XmlPullParser在解析XML过程中可能触发的各类事件。解析时事件按START_DOCUMENT→START_TAG→TEXT/CDSECT→END_TAG→END_DOCUMENT等顺序依次触发，开发者可通过tokenValueCallbackFunction回调接收对应事件。
      
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1837,7 +1839,7 @@ console.info(str);
      
 XmlSAXParser类用于以流式方式解析XML文本。适用于需要边读取边处理的场景，支持从[stream.Readable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-stream#readable) 流中读取XML数据并进行解析。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/V3Hx4Z_ZSvSBhUhDeoj-xQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/I8hEevoOR0Gk4QBl8ae3Pg/note_3.0-zh-cn.png)       
        
         
 - 本接口采用流式解析的方式，理论上可以解析任意大小的XML文本。但考虑到实际性能表现，建议单次解析的数据大小不超过300MB，以避免解析时间过长影响使用体验。
@@ -1853,7 +1855,7 @@ constructor(inputStream: stream.Readable, encoding?: string)
      
 构造并返回一个XmlSAXParser对象，用于以SAX方式从可读流中流式解析XML文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/_DiRbdlJSIOeP3lDRwP41Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/8mNbvrvLTTemd_gDxvZRqA/note_3.0-zh-cn.png)       
        
         
 - inputStream参数必须传入继承自[Readable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-stream#readable)且实现[doRead](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-stream#doread)的类。可以传入其他模块中满足该条件的类，如[ReadStream](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#readstream12)。
@@ -1861,7 +1863,7 @@ constructor(inputStream: stream.Readable, encoding?: string)
       
      
      
-元服务API：从API version 24开始，该接口支持在元服务中使用。
+元服务API： 从API version 24开始，该接口支持在元服务中使用。
      
 模型约束： 此接口仅可在Stage模型下使用。
      
@@ -1905,7 +1907,7 @@ parse(xmlSAXHandler: XmlSAXHandler): void
      
 使用SAX（Simple API for XML）方式解析XML数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/i3PWls-vQv-AYnIqEEMsPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/E7bJAHKlT_uB_avW_IXlpQ/note_3.0-zh-cn.png)       
        
         
 - 在调用parse函数后，用户可以通过控制流的方式来控制解析进度。任意数据块被推入后，解析器会解析相应的进度。具体流控制方式详见[@ohos.util.stream (数据流基类stream)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-stream)。
@@ -1917,7 +1919,7 @@ parse(xmlSAXHandler: XmlSAXHandler): void
       
      
      
-元服务API：从API version 24开始，该接口支持在元服务中使用。
+元服务API： 从API version 24开始，该接口支持在元服务中使用。
      
 模型约束： 此接口仅可在Stage模型下使用。
      
@@ -1981,7 +1983,7 @@ startDocument(): void
      
 当解析器在XML文本开始解析时触发的回调函数。该回调函数需要开发者自行实现。具体使用示例可见[characters24+](#characters24)。
      
-元服务API：从API version 24开始，该接口支持在元服务中使用。
+元服务API： 从API version 24开始，该接口支持在元服务中使用。
      
 模型约束： 此接口仅可在Stage模型下使用。
      
@@ -1995,13 +1997,13 @@ endDocument(): void
      
 当解析器在XML文本结束解析时触发的回调函数。该回调函数需要开发者自行实现。具体使用示例可见[characters24+](#characters24)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/s5Y4IN_QQNeFrOcOMfeXlw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/zwmGidcqTRO1AgP76yLrvA/note_3.0-zh-cn.png)       
        
 当可读流结束时触发此回调。在stream中调用push()，传入null值，从而触发该回调。
       
      
      
-元服务API：从API version 24开始，该接口支持在元服务中使用。
+元服务API： 从API version 24开始，该接口支持在元服务中使用。
      
 模型约束： 此接口仅可在Stage模型下使用。
      
@@ -2015,7 +2017,7 @@ startElement(elementName: string, namespaceURI: string | undefined, qName: strin
      
 当解析器遇到XML元素的开始标签时触发的回调函数。该回调函数需要开发者自行实现。具体使用示例可见[characters24+](#characters24)。
      
-元服务API：从API version 24开始，该接口支持在元服务中使用。
+元服务API： 从API version 24开始，该接口支持在元服务中使用。
      
 模型约束： 此接口仅可在Stage模型下使用。
      
@@ -2045,7 +2047,7 @@ endElement(elementName: string, namespaceURI: string | undefined, qName: string 
      
 当解析器遇到XML元素的结束标签时触发的回调函数。该回调函数需要开发者自行实现。具体使用示例可见[characters24+](#characters24)。
      
-元服务API：从API version 24开始，该接口支持在元服务中使用。
+元服务API： 从API version 24开始，该接口支持在元服务中使用。
      
 模型约束： 此接口仅可在Stage模型下使用。
      
@@ -2073,7 +2075,7 @@ characters(content: string): void
      
 当解析器在XML元素内部遇到文本内容时调用的回调函数。该回调函数需要开发者自行实现。
      
-元服务API：从API version 24开始，该接口支持在元服务中使用。
+元服务API： 从API version 24开始，该接口支持在元服务中使用。
      
 模型约束： 此接口仅可在Stage模型下使用。
      

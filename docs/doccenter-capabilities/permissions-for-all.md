@@ -1070,3 +1070,19 @@
 支持设备：Phone | PC/2in1 | Tablet | Car | TV
  
 起始版本：26.0.1
+ 
+  
+[]()[]()
+#### ohos.permission.DCAS_OTA_PERMISSION
+
+允许应用接入端侧模型部署态管理。
+ 
+获取该权限后，应用可接入端侧模型部署态管理能力，完成模型的快速下载和更新。
+ 
+权限级别：normal
+ 
+授权方式：系统授权（system_grant）
+ 
+支持设备：General
+ 
+起始版本：26.0.0

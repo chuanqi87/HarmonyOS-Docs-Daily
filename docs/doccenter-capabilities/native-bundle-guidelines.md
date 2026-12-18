@@ -43,7 +43,7 @@
      
 1. 创建工程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/EI4XRQHfToeIRVGq4Sixkw/zh-cn_image_0000002834386625.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/JYBe9uf4RrWwAOnmP8Xqyw/zh-cn_image_0000002810365402.png)
      
 2. 添加依赖
      

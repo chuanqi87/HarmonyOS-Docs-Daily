@@ -19,7 +19,7 @@ AudioCapturer是音频采集器，用于录制PCM（Pulse Code Modulation）音�
      
 图1 AudioCapturer状态变化示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Ilkfg7PXR7-Glyw0EtNofg/zh-cn_image_0000002834465633.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/AMJS9iFASjOrVhOhoYuB_w/zh-cn_image_0000002810524422.png)
     
     
      []()[]()     
@@ -33,7 +33,7 @@ AudioCapturer是音频采集器，用于录制PCM（Pulse Code Modulation）音�
 -        
 配置音频采集参数并创建AudioCapturer实例，音频采集参数的详细信息可以查看[AudioCapturerOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-i#audiocaptureroptions8)。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/fZMglRH6T1SBcsXDN-ib4Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/BrdA6RnmTC-LtgO7BAB1Ig/note_3.0-zh-cn.png)         
          
 当设置Mic音频源（即[SourceType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#sourcetype8)为SOURCE_TYPE_MIC、SOURCE_TYPE_VOICE_RECOGNITION、SOURCE_TYPE_VOICE_COMMUNICATION、SOURCE_TYPE_VOICE_MESSAGE、SOURCE_TYPE_LIVE（从API version 20开始支持））时，需要申请麦克风权限ohos.permission.MICROPHONE，申请方式参考：[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)。
         
@@ -77,7 +77,7 @@ let audioCapturerOptions: audio.AudioCapturerOptions = {
 -        
 调用[on('readData')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiocapturer#onreaddata11)方法，订阅监听音频数据读入回调。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Fc3SxGhTTCyZqFsUcCLfkQ/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/CGnGmC68SbuMhAbSqpFPlA/caution_3.0-zh-cn.png)         
          
           
 - 主线程阻塞风险：录音流会持续产生音频数据，对回调响应的及时性要求较高。ArkTS应用的主线程通常负责UI刷新、用户交互和部分业务回调，如果在主线程中执行同步文件读写、复杂计算、频繁日志打印等耗时任务，会导致主线程无法及时处理录音数据回调。对于AudioCapturer，readData回调执行不及时会影响音频缓冲区流转，可能造成录音数据缺失、卡顿或杂音。因此，应该避免在主线程中注册回调，以免被其他业务阻塞导致响应回调不及时造成卡顿。录音数据回调中只做必要的轻量处理，例如复制数据、更新少量状态，然后尽快返回。文件保存、编码、网络传输等耗时处理应按业务需要投递到异步任务或Worker中执行。

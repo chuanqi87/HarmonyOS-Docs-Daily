@@ -29,7 +29,7 @@ FFRT提供开发者队列级和任务级超时维测机制，用来监控用户�
 - 当任务发生超时，FFRT打印告警日志并调用进程级回调函数。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/lGBCZqcySUqyVge2u7Z4Vw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/0T2RtVImTJ69PZ3ko-bt9g/caution_3.0-zh-cn.png) 
  
 任务超时时执行的回调函数进程范围内唯一，需要在任务提交之前由业务方配置到FFRT中，不支持在提交任务或任务超时检测过程中配置。
   
@@ -386,7 +386,7 @@ ffrt_queue_t queue_handle;
 
 // 如有需要，设置指定QoS等级
 ffrt_queue_attr_set_qos(&queue_attr, static_cast<ffrt_qos_t>(ffrt_qos_inherit));
-// 如有需要，设置超时时间(ms)
+// 如有需要，设置超时时间(us)
 ffrt_queue_attr_set_timeout(&queue_attr, 10000);
 // 如有需要，设置超时回调
 int x = 0;
@@ -792,7 +792,7 @@ FFRT C API已集成在NDK中，在DevEco Studio中可以直接使用对应的接
 
 FFRT的部署依赖FFRT动态库libffrt.so和一组头文件，其中动态库仅导出C接口，C++接口调用C接口，并基于头文件的方式将API中的C++元素编译到用户的动态库中，从而保证了ABI兼容性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/jfpOwYwjTaqwnJIXqrhHmw/zh-cn_image_0000002806145792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4RNWGzecQW6RhqrBM1qoHQ/zh-cn_image_0000002838484263.png)
  
 如果要使用FFRT C++ API，需要使用FFRT C++接口三方库[@ppd/ffrt](https://ohpm.openharmony.cn/#/cn/detail/@ppd%2Fffrt)，该三方库是由FFRT官方维护的FFRT C++ API库。
  

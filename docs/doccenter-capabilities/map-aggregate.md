@@ -43,7 +43,7 @@
      
 5.0.3(15)开始，支持聚合标记点击事件监听功能。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0Px1g-hlSCCE2-oRFNGWGA/zh-cn_image_0000002805986560.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/IO1uOds9TKWcME8roBZPLA/zh-cn_image_0000002838524927.jpg)
     
     
      []()[]()     

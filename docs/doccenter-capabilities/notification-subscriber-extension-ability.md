@@ -49,4 +49,4 @@
      []()[]()     
 #### 运作机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/u2GINP3nTIqfeXCRF1VBcw/zh-cn_image_0000002806146512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/-R4LVFy6Qy6QgiZ6xFYjmw/zh-cn_image_0000002838484979.png)

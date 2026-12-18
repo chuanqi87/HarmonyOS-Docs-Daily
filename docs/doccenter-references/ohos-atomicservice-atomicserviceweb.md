@@ -6,7 +6,7 @@
     
 为开发者提供满足定制化诉求的Web高阶组件，屏蔽原生Web组件中无需关注的接口，并提供JS扩展能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Et-WzNfGQAKoqKxEgT7hHA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/mqavFEpTSb2QKtT8DVO5RQ/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -207,11 +207,11 @@ setCustomUserAgent(userAgent: string): void
      
 设置自定义用户代理，会覆盖系统的用户代理。
      
-建议在onControllerAttached回调事件中设置User-Agent，设置方式请参考示例。不建议将User-Agent设置在onLoadIntercept回调事件中，在部分场景下可能出现设置失败。
+建议在onControllerAttached()回调事件中设置User-Agent，设置方式请参考示例。不建议将User-Agent设置在onLoadIntercept()回调事件中，在部分场景下可能出现设置失败。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/drk1uJyGQXO14VfV-4Yp2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/7ymipWIpSH6_pMeNXgADuA/note_3.0-zh-cn.png)       
        
-当Web组件src设置了url，且未在onControllerAttached回调事件中设置User-Agent，再调用setCustomUserAgent方法时，可能会出现加载的页面与实际设置User-Agent不符的异常现象。
+当Web组件src设置了url，且未在onControllerAttached()回调事件中设置User-Agent，再调用setCustomUserAgent()方法时，可能会出现加载的页面与实际设置User-Agent不符的异常现象。
       
      
      
@@ -225,7 +225,7 @@ setCustomUserAgent(userAgent: string): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | userAgent          | string          | 是          | 用户自定义代理信息。建议先使用[getUserAgent](#getuseragent)获取当前默认用户代理，在此基础上追加自定义用户代理信息。        
+          | userAgent          | string          | 是          | 用户自定义代理信息。建议先使用[getUserAgent()](#getuseragent)获取当前默认用户代理，在此基础上追加自定义用户代理信息。        
              
      
      
@@ -273,7 +273,7 @@ refresh(): void
      
 forward(): void
      
-按照历史栈，前进一个页面。可结合[accessForward](#accessforward)一起使用。
+按照历史栈，前进一个页面。可结合[accessForward()](#accessforward)一起使用。
      
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
@@ -297,7 +297,7 @@ forward(): void
      
 backward(): void
      
-按照历史栈，后退一个页面。可结合[accessBackward](#accessbackward)一起使用。
+按照历史栈，后退一个页面。可结合[accessBackward()](#accessbackward)一起使用。
      
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
@@ -321,7 +321,7 @@ backward(): void
      
 accessForward(): boolean
      
-当前页面是否可前进，即当前页面是否有前进历史记录。可结合[forward](#forward)一起使用，先通过此方法判断是否可前进，再调用forward执行前进操作。
+当前页面是否可前进，即当前页面是否有前进历史记录。可结合[forward()](#forward)一起使用，先通过此方法判断是否可前进，再调用forward()执行前进操作。
      
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
@@ -355,7 +355,7 @@ accessForward(): boolean
      
 accessBackward(): boolean
      
-当前页面是否可后退，即当前页面是否有返回历史记录。可结合[backward](#backward)一起使用，先通过此方法判断是否可后退，再调用backward执行后退操作。
+当前页面是否可后退，即当前页面是否有返回历史记录。可结合[backward()](#backward)一起使用，先通过此方法判断是否可后退，再调用backward()执行后退操作。
      
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
      

@@ -6,7 +6,7 @@
 
 设置组件的颜色渐变效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/pAd4tuGaQDizHkyAwKYZuQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/9tvTcTqmQQid5yu9e5Q1Vw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -107,7 +107,7 @@ linearGradient(options: Optional<LinearGradientOptions>): T
 
 线性渐变的参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/HwaUR5rXTJyJN0eoB5VAJA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/N_Q3FsS-TPqspFDSXAqPUg/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -253,7 +253,7 @@ sweepGradient(options: Optional<SweepGradientOptions>): T
 
 角度渐变参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/44YfoZqORdSoWjVkvgRttw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/bxB_WAD2RS6S7tebaga6Ww/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -343,7 +343,7 @@ false：渐变效果仅在指定范围内显示一次。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/5yLX3SxIRPeO1QKReBxOEQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/NQErU8GtTGGu4oCHIbd3tQ/note_3.0-zh-cn.png) 
  
  metricsColors参数的约束：
   
@@ -431,7 +431,7 @@ radialGradient(options: Optional<RadialGradientOptions>): T
 
 径向渐变参数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Kfjofl_EQ2igNswWVOSj9w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/5OASY1HcQtaaCiJG-UBe8Q/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -493,7 +493,7 @@ false：渐变效果仅在指定范围内显示一次。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/z6ojT44QSTOHQR2JLIoW1Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/_ySZ1KsgQo2gOv-_W4HxYg/note_3.0-zh-cn.png) 
  
  colors参数的约束：
   
@@ -542,7 +542,7 @@ struct ColorGradientExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rvolQ3jvRx-8fu-MPtdnhA/zh-cn_image_0000002834466813.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/C_N1WuTrSiyKtLrD5uwIdg/zh-cn_image_0000002810525588.png)
  
   
 []()[]()
@@ -607,7 +607,7 @@ struct ColorGradientExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/lAY4xuRkQwOSdvZorY1tog/zh-cn_image_0000002806147060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Mwi5H7L_Sq2EhojCI2mzjg/zh-cn_image_0000002838485521.png)
  
   
 []()[]()
@@ -648,4 +648,4 @@ struct ColorGradientExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/hQeOiSbDSte6eulFGUeOBg/zh-cn_image_0000002834386821.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/fGnN5KnjQnSr-oGB26VLaA/zh-cn_image_0000002810365594.png)

@@ -215,11 +215,11 @@ OH_Drawing_PenLineCapStyle线帽样式可选分类对应如下：
                        
               | 线帽样式              | 说明              | 示意图            
                                   
-              | LINE_FLAT_CAP              | 没有线帽样式，线条头尾端点处横切。              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/693RiBPyQOiPC7SNMFI2Jw/zh-cn_image_0000002834465795.jpg)            
+              | LINE_FLAT_CAP              | 没有线帽样式，线条头尾端点处横切。              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/wLDA6kS1Sw2ILJJ1Qkaaww/zh-cn_image_0000002810524582.jpg)            
             
-              | LINE_SQUARE_CAP              | 线帽的样式为方框，线条的头尾端点处多出一个方框，方框宽度和线段一样宽，高度是线段宽度的一半。              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/jqzJ7CkhQjGPBGJqt5IvXQ/zh-cn_image_0000002806146044.jpg)            
+              | LINE_SQUARE_CAP              | 线帽的样式为方框，线条的头尾端点处多出一个方框，方框宽度和线段一样宽，高度是线段宽度的一半。              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/q9MQMdnxTxa-QNOOTvm_YA/zh-cn_image_0000002838484515.jpg)            
             
-              | LINE_ROUND_CAP              | 线帽的样式为圆弧，线条的头尾端点处多出一个半圆弧，半圆的直径与线段宽度一致。              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/UrJyIij4QFa9xZnYSV7Cvw/zh-cn_image_0000002834385805.jpg)            
+              | LINE_ROUND_CAP              | 线帽的样式为圆弧，线条的头尾端点处多出一个半圆弧，半圆的直径与线段宽度一致。              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/akQzicO3SLCxYk2GPPWJ0A/zh-cn_image_0000002810364588.jpg)            
                      
          
         
@@ -238,11 +238,11 @@ OH_Drawing_PenLineJoinStyle转角样式可选分类对应如下：
                        
               | 转角样式              | 说明              | 示意图            
                                   
-              | LINE_MITER_JOIN              | 转角类型为尖角              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/KLZKRcH7QOOgWko0RbOntg/zh-cn_image_0000002834465805.png)            
+              | LINE_MITER_JOIN              | 转角类型为尖角              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/HnUBlBrfQOO3u4tXO_5k0g/zh-cn_image_0000002810524590.png)            
             
-              | LINE_ROUND_JOIN              | 转角类型为圆角              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/uw-mICTwSaeQIeZw-ivN1g/zh-cn_image_0000002806146054.png)            
+              | LINE_ROUND_JOIN              | 转角类型为圆角              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/TZ330drbRQKA7gxHDkWq9g/zh-cn_image_0000002838484523.png)            
             
-              | LINE_BEVEL_JOIN              | 转角类型为平角              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/CADXLZcGTOCOKFdrR-SEhw/zh-cn_image_0000002834385813.png)            
+              | LINE_BEVEL_JOIN              | 转角类型为平角              | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/6R3ZYUI9Sv651_11eR0fjw/zh-cn_image_0000002810364596.png)            
                      
          
         

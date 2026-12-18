@@ -69,7 +69,7 @@ struct Index {
       
 这个路径可以利用DevEco Studio查看。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/qEY8nj24QUenUS_ivVz6YA/zh-cn_image_0000002834385261.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/m8wrc0ncRLa0QK6JvgUjPA/zh-cn_image_0000002810364048.png)
      
      
 -       

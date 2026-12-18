@@ -102,7 +102,7 @@ struct SubscribeSpaceEventPage {
       if (error) {
         hilog.error(DOMAIN, TAG, `error info:${error?.code}, err message:${error?.message}`);
       } else {
-        hilog.info(DOMAIN, TAG, `event: ${data.event},currentWorkSpaceId: ${data.currentWorkspaceId}`);
+        hilog.info(DOMAIN, TAG, `event: ${data.event}, currentWorkSpaceId: ${data.currentWorkspaceId}`);
         // 处理事件
       }
     };

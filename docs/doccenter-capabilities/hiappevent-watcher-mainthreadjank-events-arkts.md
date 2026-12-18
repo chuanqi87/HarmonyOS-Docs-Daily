@@ -139,7 +139,7 @@ Button('timeOut350')
        
 编辑工程中的“entry > src > main > ets > pages> Index.ets”文件，本示例中设置一个customSample的Button控件，在onClick中实现自定义设置采样栈参数代码，示例代码如下：
        
-引入头文件。
+导入依赖模块。
        
 ```TypeScript
 import { hiAppEvent, hilog } from '@kit.PerformanceAnalysisKit';
@@ -148,25 +148,27 @@ import { hiAppEvent, hilog } from '@kit.PerformanceAnalysisKit';
 自定义设置采样栈参数。
        
 ```TypeScript
-Button("customSample", { stateEffect:true, type: ButtonType.Capsule})
-  .width('75%')
-  .height(50)
-  .margin(15)
-  .fontSize(20)
-  .fontWeight(FontWeight.Bold)
+Button('customSample')
+  .type(ButtonType.Capsule)
+  .margin({
+    top: 20
+  })
+  .backgroundColor('#0D9FFB')
+  .width('80%')
+  .height('5%')
   .onClick(() => {
-    // 在按钮点击函数中进行事件打点，以记录按钮点击事件
+  // 在按钮点击函数中进行事件打点，以记录按钮点击事件
     let params: Record<string, hiAppEvent.ParamType> = {
       // 事件类型定义， 0-默认值，1-只采样栈 2-只收集trace
-      "log_type": "1",
+      'log_type': '1',
       // 超时时间 & 采样间隔
-      "sample_interval": "100",
+      'sample_interval': '100',
       // 忽略启动开始时间
-      "ignore_startup_time": "11",
+      'ignore_startup_time': '11',
       // 采样次数
-      "sample_count": "21",
+      'sample_count': '21',
       // 事件上报次数定义
-      "report_times_per_app": "3"
+      'report_times_per_app': '3'
     };
     hiAppEvent.setEventConfig(hiAppEvent.event.MAIN_THREAD_JANK, params).then(() => {
       hilog.info(0x0000, 'testTag', `HiAppEvent success to set event params.`)
@@ -200,7 +202,7 @@ Button('timeOut150')
        
 编辑工程中的“entry > src > main > ets > pages> Index.ets”文件，添加按钮并在其onClick函数触发主线程超时采集trace功能，具体如下：
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/vmYZkkGZTcyUMKEAIEQgWw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/yjoBKqW9TNy0Zbsg7WGR6Q/caution_3.0-zh-cn.png)         
          
 启动主线程超时检测抓取trace的功能的前提是开发者使用[nolog版本](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#nolog版本)并且关闭开发者模式。
         
@@ -226,7 +228,7 @@ Button('timeOut500')
 -        
 点击DevEco Studio界面中的运行按钮，运行应用工程。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/FVeqA6qHTeWncJcQpt34Bg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/Np7YlbnnQc2XpE2WtAjmKw/caution_3.0-zh-cn.png)         
          
 默认情况下，由于应用启动过程本身较为耗时，系统将在应用启动10s后再进行测试，开始主线程超时事件检测；
          
@@ -251,20 +253,20 @@ Button('timeOut500')
 主线程超时事件采样栈示例：
        
 ```text
- HiAppEvent eventInfo.domain=OS
- HiAppEvent eventInfo.name=MAIN_THREAD_JANK
- HiAppEvent eventInfo.eventType=1
- HiAppEvent eventInfo.params.time=1717593620518
- HiAppEvent eventInfo.params.bundle_version=1.0.0
- HiAppEvent eventInfo.params.bundle_name=com.example.main_thread_jank
- HiAppEvent eventInfo.params.pid=40986
- HiAppEvent eventInfo.params.uid=20020150
- HiAppEvent eventInfo.params.begin_time=1717593620016
- HiAppEvent eventInfo.params.end_time=1717593620518
- HiAppEvent eventInfo.params.external_log=["/data/storage/el2/log/watchdog/MAIN_THREAD_JANK_20240613211739_40986.XXX"]
- HiAppEvent eventInfo.params.log_over_limit=false
- HiAppEvent eventInfo.params.app_start_jiffies_time=XXXX
- HiAppEvent eventInfo.params.heaviest_stack=XXXX
+HiAppEvent eventInfo.domain=OS
+HiAppEvent eventInfo.name=MAIN_THREAD_JANK
+HiAppEvent eventInfo.eventType=1
+HiAppEvent eventInfo.params.time=1717593620518
+HiAppEvent eventInfo.params.bundle_version=1.0.0
+HiAppEvent eventInfo.params.bundle_name=com.example.main_thread_jank
+HiAppEvent eventInfo.params.pid=40986
+HiAppEvent eventInfo.params.uid=20020150
+HiAppEvent eventInfo.params.begin_time=1717593620016
+HiAppEvent eventInfo.params.end_time=1717593620518
+HiAppEvent eventInfo.params.external_log=["/data/storage/el2/log/watchdog/MAIN_THREAD_JANK_20240613211739_40986.XXX"]
+HiAppEvent eventInfo.params.log_over_limit=false
+HiAppEvent eventInfo.params.app_start_jiffies_time=XXXX
+HiAppEvent eventInfo.params.heaviest_stack=XXXX
 ```
        
 主线程超时事件采样trace，与采样栈的结果大致相同，不同的地方：

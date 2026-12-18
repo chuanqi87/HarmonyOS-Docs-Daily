@@ -30,7 +30,7 @@
 - 
 在“选择回执”页面，选择需要更换证书的回执，点击“修改”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/wa8F3LrWQsGWWogpCXeEmQ/zh-cn_image_0000002834386359.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Q-RdX7giRgGfN3VFDiZmfg/zh-cn_image_0000002810365138.png)
   
 
 - 
@@ -64,7 +64,7 @@
 - 
 在“回执配置”页面，点击“设置备用证书”，填入新证书信息。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/HBp0NYXlTaOlssapAmYmgA/zh-cn_image_0000002805986670.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/E96BFcc-Qj-S7RP9B9hb5Q/zh-cn_image_0000002838525037.png)
   
 
 - 
@@ -78,7 +78,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/6ltdTPDzSIuO7VPKIbBDmg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/XISnjz3PRY2Pf5Pyp8SiOQ/note_3.0-zh-cn.png) 
  
 如何获取回执服务器证书的CA信息？
   

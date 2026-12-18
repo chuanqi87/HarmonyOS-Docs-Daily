@@ -9,7 +9,7 @@
      
 线性布局（LinearLayout）是开发中最常用的布局，通过线性容器[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)和[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)构建。线性布局是其他布局的基础，其子元素在线性方向上（水平方向和垂直方向）依次排列。线性布局的排列方向由所选容器组件决定，Row容器内子元素按照水平方向排列，Column容器内子元素按照垂直方向排列。根据不同的排列方向，开发者可选择使用Row或Column容器创建线性布局。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/yIwdIkwiRXWCD4KAsJAMMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/bH4yC20vRgusx3T2oXEzSQ/note_3.0-zh-cn.png)       
        
 在复杂界面中使用多组件嵌套时，若布局组件的嵌套层数过深或嵌套的组件数量过多，将会产生额外开销。建议通过移除冗余节点、利用布局边界减少布局计算、合理采用渲染控制语法及布局组件方法来优化性能。最佳实践请参考[布局优化指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-optimization-guidance)。
       
@@ -17,11 +17,11 @@
      
 图1 Column容器内子元素排列示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/6oc47_Q9ScKoSCiQL0F5mA/zh-cn_image_0000002806144794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/kKuvb3UuQ8qK0oFKgZTr9A/zh-cn_image_0000002810523330.png)
      
 图2 Row容器内子元素排列示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/gL0il0RwQlKSR4loROrGHQ/zh-cn_image_0000002834384553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/plvLzk2uSvSaN7Kts60mIg/zh-cn_image_0000002838483263.png)
     
     
      []()[]()     
@@ -61,7 +61,7 @@
      
 图3 Column容器内排列方向的间距图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/vR-j93NVR-yXv80G3ZU9-A/zh-cn_image_0000002805984860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/L0fPA7WaTQSxUDn1bfzccw/zh-cn_image_0000002810363336.png)
      
 ```TypeScript
 Column({ space: 20 }) {
@@ -72,7 +72,7 @@ Column({ space: 20 }) {
 }.width('100%')
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/7Yv6xGEWT2GRtKLsb7V_NA/zh-cn_image_0000002834464547.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/NwtfNqBIR028v2yAC6cGoA/zh-cn_image_0000002838523235.png)
     
     
      []()[]()     
@@ -80,7 +80,7 @@ Column({ space: 20 }) {
      
 图4 Row容器内排列方向的间距图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Sl5Wh8mKQo62NGzhGNgS5w/zh-cn_image_0000002806144798.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/qsLJi9YmTPyZEwFrPnMxcw/zh-cn_image_0000002810523332.png)
      
 ```TypeScript
 Row({ space: 35 }) {
@@ -91,7 +91,7 @@ Row({ space: 35 }) {
 }.width('90%')
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/4o3OYwioQ52ORSK_nQYY4g/zh-cn_image_0000002834384555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/OQQ-0xsPT9qTe4NYLgdsLw/zh-cn_image_0000002838483265.png)
     
     
      []()[]()     
@@ -105,7 +105,7 @@ Row({ space: 35 }) {
      
 图5 Column容器内子元素在垂直方向上的排列图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/cZH4U6bqT2elt0m9syS3jw/zh-cn_image_0000002805984862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/F-lGB1bgR8K7g_QDN-oSqQ/zh-cn_image_0000002810363338.png)
      
       
 -        
@@ -124,7 +124,7 @@ Column({}) {
 }.width('100%').height(300).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.Start)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/X8d4TaYcQza8bXGTH6Piaw/zh-cn_image_0000002834464549.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/7-xdYN5YS2-UKRMbxZEHsQ/zh-cn_image_0000002838523237.png)
       
       
 -        
@@ -143,7 +143,7 @@ Column({}) {
 }.width('100%').height(300).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.Center)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/s_7UVtSGTICIFoC_GMllgQ/zh-cn_image_0000002806144800.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/L-lmRY6OR7mpPoE2qWa3nw/zh-cn_image_0000002810523334.png)
       
       
 -        
@@ -162,7 +162,7 @@ Column({}) {
 }.width('100%').height(300).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.End)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/VoNLcO1eTZWnbxW742G8iA/zh-cn_image_0000002834384557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/tPgtRhxSQ32P3DWPX6BJ0w/zh-cn_image_0000002838483267.png)
       
       
 -        
@@ -181,7 +181,7 @@ Column({}) {
 }.width('100%').height(300).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.SpaceBetween)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/AqPhCVWPTgKY2xtRtl8JVA/zh-cn_image_0000002805984864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/gkHPLzzoRi2AUGSa4ymzfg/zh-cn_image_0000002810363340.png)
       
       
 -        
@@ -200,7 +200,7 @@ Column({}) {
 }.width('100%').height(300).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.SpaceAround)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/P0OTPTGYTG-sRJiLBwuvDQ/zh-cn_image_0000002834464551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/P9zzjdhfTliEIDt25XVp4w/zh-cn_image_0000002838523239.png)
       
       
 -        
@@ -219,7 +219,7 @@ Column({}) {
 }.width('100%').height(300).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.SpaceEvenly)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/yCij-rEySmu-IAJAYiYQvQ/zh-cn_image_0000002806144802.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/2tvCzzdvQqOlaMzCQ-AWTw/zh-cn_image_0000002810523336.png)
       
      
     
@@ -229,7 +229,7 @@ Column({}) {
      
 图6 Row容器内子元素在水平方向上的排列图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/x2TKxDRzS7-lwzRP_wGwnw/zh-cn_image_0000002834384559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/3hyz35a7Q1iD6iUQbrusLg/zh-cn_image_0000002838483269.png)
      
       
 -        
@@ -248,7 +248,7 @@ Row({}) {
 }.width('100%').height(200).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.Start)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/oRiEsBFTSHqiRkpQAIEQ7Q/zh-cn_image_0000002805984866.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/03R7iGTkSoSk_YPVcLtSMA/zh-cn_image_0000002810363342.png)
       
       
 -        
@@ -267,7 +267,7 @@ Row({}) {
 }.width('100%').height(200).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.Center)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/aJSZwrnBQkyIec-l7zc67Q/zh-cn_image_0000002834464553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/BNYLKnJ5SDKbToh8cb2XSg/zh-cn_image_0000002838523241.png)
       
       
 -        
@@ -286,7 +286,7 @@ Row({}) {
 }.width('100%').height(200).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.End)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/f2tFMS3jQJCeEDcBuJq5_A/zh-cn_image_0000002806144804.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/VCdXd3z9Sq6uyVUbZD8mhQ/zh-cn_image_0000002810523338.png)
       
       
 -        
@@ -305,7 +305,7 @@ Row({}) {
 }.width('100%').height(200).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.SpaceBetween)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/jLRs1d74SS2ErO2I-zmuzA/zh-cn_image_0000002834384561.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Se-eaj7XRuiZ8e7ysG_fgQ/zh-cn_image_0000002838483271.png)
       
       
 -        
@@ -324,7 +324,7 @@ Row({}) {
 }.width('100%').height(200).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.SpaceAround)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/FJde8emOQnGxDrWYrF1HEQ/zh-cn_image_0000002805984868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/04JsMXhbRiK3ZdOK3PuIyA/zh-cn_image_0000002810363344.png)
       
       
 -        
@@ -343,7 +343,7 @@ Row({}) {
 }.width('100%').height(200).backgroundColor('rgb(242,242,242)').justifyContent(FlexAlign.SpaceEvenly)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/mWLc1PC5S4GNvgLYP84mYA/zh-cn_image_0000002834464555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/zsD91nhNQe6d6pFZmnUqOQ/zh-cn_image_0000002838523243.png)
       
      
     
@@ -361,7 +361,7 @@ Row({}) {
      
 图7 Column容器内子元素在水平方向上的排列图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Tk4gt1L5QzqkRdXpCv01Cg/zh-cn_image_0000002806144806.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/fOzKW34NS-69m7jK800-bw/zh-cn_image_0000002810523340.png)
      
       
 -        
@@ -380,7 +380,7 @@ Column({}) {
 }.width('100%').alignItems(HorizontalAlign.Start).backgroundColor('rgb(242,242,242)')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/FWbrv7tZR2eLgZQDSnQdwA/zh-cn_image_0000002834384563.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/jxgxAxJjR1eV7v_7t3Kj_w/zh-cn_image_0000002838483273.png)
       
       
 -        
@@ -399,7 +399,7 @@ Column({}) {
 }.width('100%').alignItems(HorizontalAlign.Center).backgroundColor('rgb(242,242,242)')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/6iyGmUQjQyeCR3Eoaxe_ew/zh-cn_image_0000002805984870.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/yAfk92R2RkK8zG4IVzI5mQ/zh-cn_image_0000002810363346.png)
       
       
 -        
@@ -418,7 +418,7 @@ Column({}) {
 }.width('100%').alignItems(HorizontalAlign.End).backgroundColor('rgb(242,242,242)')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/PzN9QHogQbG6XCGK6KjRpg/zh-cn_image_0000002834464557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/G6m6EdN3RFO1bLemWRALxQ/zh-cn_image_0000002838523245.png)
       
      
     
@@ -428,7 +428,7 @@ Column({}) {
      
 图8 Row容器内子元素在垂直方向上的排列图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ep94UEdKTiei342e0BxG6A/zh-cn_image_0000002806144808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/jDUF6hZ8TG-GbJFGmrQNqg/zh-cn_image_0000002810523342.png)
      
       
 -        
@@ -447,7 +447,7 @@ Row({}) {
 }.width('100%').height(200).alignItems(VerticalAlign.Top).backgroundColor('rgb(242,242,242)')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/WwsYLkCTQXugy3IYiBnSyA/zh-cn_image_0000002834384565.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/qz80Y849QP6yO7h048mN6A/zh-cn_image_0000002838483275.png)
       
       
 -        
@@ -466,7 +466,7 @@ Row({}) {
 }.width('100%').height(200).alignItems(VerticalAlign.Center).backgroundColor('rgb(242,242,242)')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/AkCNvaA2TyiMHL7LXsl0Ng/zh-cn_image_0000002805984872.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/_TLEJM2LSsmxY_CQlyPCCg/zh-cn_image_0000002810363348.png)
       
       
 -        
@@ -485,7 +485,7 @@ Row({}) {
 }.width('100%').height(200).alignItems(VerticalAlign.Bottom).backgroundColor('rgb(242,242,242)')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/OEEgzpbKSAek4LQHumI5uw/zh-cn_image_0000002834464559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Z7WQ1wzvSY6JFJAxc0rkHg/zh-cn_image_0000002838523247.png)
       
      
     
@@ -513,11 +513,11 @@ struct BlankExample {
      
 图9 竖屏（自适应屏幕窄边）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ef7Qvf7ZRAWwhCj2QULj5A/zh-cn_image_0000002806144810.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ysWJCC3XQ0SzXIK88ZJ_Lw/zh-cn_image_0000002810523344.png)
      
 图10 横屏（自适应屏幕宽边）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/gj3rcTYQTiGNStcEY04YuA/zh-cn_image_0000002834384567.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ifHtpYpnRGar4-AT3n_69g/zh-cn_image_0000002838483277.png)
     
     
      []()[]()     
@@ -578,11 +578,11 @@ struct LayoutWeightExample {
        
 图11 横屏
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/AuYJt8odTHi27NbRdyYQEg/zh-cn_image_0000002805984874.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/sg70_CjvScCZi8LZryq_tg/zh-cn_image_0000002810363350.png)
        
 图12 竖屏
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/O2utQQpWQvWCLr3UgRFKXQ/zh-cn_image_0000002834464561.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/aWSJdI0RQFyajR6ufZEROw/zh-cn_image_0000002838523249.png)
       
       
 -        
@@ -617,11 +617,11 @@ struct WidthExample {
        
 图13 横屏
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/H27-ZMXVQO2pUNufqNEnEw/zh-cn_image_0000002806144812.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/bnVztAU2RoKuFOftER9Q7A/zh-cn_image_0000002810523346.png)
        
 图14 竖屏
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/rMDkWo0DQwK7TLqs5Fe9Lw/zh-cn_image_0000002834384569.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Rl_97nobQQ-4s8m6kaAtPg/zh-cn_image_0000002838483279.png)
       
      
     
@@ -675,7 +675,7 @@ struct ScrollVerticalExample {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/nFhL_nCJTUOW12quiEdE_A/zh-cn_image_0000002805984876.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/YeH3p7JmSmWOSzPZksJDjQ/zh-cn_image_0000002810363352.gif)
        
 水平方向布局中使用Scroll组件：
        
@@ -713,4 +713,4 @@ struct ScrollHorizontalExample {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/peSR8kMRTWins0wF49oDvA/zh-cn_image_0000002834464563.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/gyqT2L6HSo2o9Cj9jCZxfA/zh-cn_image_0000002838523251.gif)

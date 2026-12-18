@@ -19,7 +19,7 @@
  
 推送各元素的定义：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/wyFvhEa6TvGiH1SfzUcMnw/zh-cn_image_0000002834466353.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/zzLeAfphSSWiHQPb_kSQ0w/zh-cn_image_0000002810525134.png)
  
 
 - 
@@ -321,6 +321,6 @@
  
 [《互联网新闻信息服务管理规定》](http://www.cac.gov.cn/2017-05/02/c_1120902760.htm)
  
-本管理细则根据法律法规要求、[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/start/agreement-0000001052728169)、[《华为APIs使用协议》](https://developer.huawei.com/consumer/cn/doc/20209)、[《华为推送服务使用协议》](https://developer.huawei.com/consumer/cn/doc/app/20213)、[《应用审核指南》](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50104)、[《元服务审核指南》](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50129)和平台体验要求制定。
+本管理细则根据法律法规要求、[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-service-0000002765328539)、[《华为APIs使用协议》](https://developer.huawei.com/consumer/cn/doc/20209)、[《华为推送服务使用协议》](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-pushkit-0000002765488443)、[《应用审核指南》](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50104)、[《元服务审核指南》](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50129)和平台体验要求制定。
  
 对第三方网站的内容，华为不承担任何责任。

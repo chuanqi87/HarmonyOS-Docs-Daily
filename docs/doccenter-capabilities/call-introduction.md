@@ -53,7 +53,7 @@ Call Service Kit（通话服务）是HarmonyOS为开发者提供的应用内通�
        
 业务流程如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/_KxxDxU0R7GkY4wwtfVSxQ/zh-cn_image_0000002834386019.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XNaxRTGfRa2IDUSZi3YolQ/zh-cn_image_0000002810364800.jpg)
       
       
 -        
@@ -75,11 +75,11 @@ Call Service Kit（通话服务）是HarmonyOS为开发者提供的应用内通�
                
           | 能力          | 支持设备        
                       
-          | 来电场景          | Phone、Tablet、PC/2in1、Wearable。        
+          | 来电场景          | Phone、Tablet、PC/2in1、Car、Wearable。        
         
-          | 去电场景          | Phone、Tablet、PC/2in1、Wearable。        
+          | 去电场景          | Phone、Tablet、PC/2in1、Car、Wearable。        
         
-          | 外设VoIP通话控制          | Phone、Tablet、PC/2in1、Wearable。        
+          | 外设VoIP通话控制          | Phone、Tablet、PC/2in1、Car、Wearable。        
         
           | 企业联系人信息来去电页面显示          | Phone、Tablet、PC/2in1、Wearable。        
         

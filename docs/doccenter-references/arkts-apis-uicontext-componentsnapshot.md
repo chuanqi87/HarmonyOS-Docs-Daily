@@ -6,7 +6,7 @@
     
 提供获取组件截图的能力，包括已加载组件和未加载组件的截图，适用于需要获取组件渲染结果用于展示或后续处理的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/7HQiAU04S--29OpNEpSgiA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/EQ5hMqfcTNmJDFQDEHPnlQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -39,7 +39,7 @@ get(id: string, callback: AsyncCallback<image.PixelMap>, options?: componentSnap
      
 获取已加载的组件的截图，传入组件的[组件标识](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id)，找到对应组件进行截图，适用于生成组件预览图、保存或分享局部UI截图等场景。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/4ZmQjKxoSKan9Khq6P6FQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/DIHT2x74Sz63z8XtrzQzbw/note_3.0-zh-cn.png)       
        
 截图会获取最近一帧的绘制内容。如果在组件触发更新的同时调用截图，更新的渲染内容不会被截取到，截图会返回上一帧的绘制内容。
       
@@ -130,7 +130,7 @@ struct SnapshotExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/LN6Gq_XxTV67mWIi_Z_MaQ/zh-cn_image_0000002805986988.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/jZdS9_CEStyTnCMLb__ifQ/zh-cn_image_0000002838525351.gif)
     
     
      []()[]()     
@@ -140,7 +140,7 @@ get(id: string, options?: componentSnapshot.SnapshotOptions): Promise<image.Pixe
      
 获取已加载的组件的截图，传入组件的[组件标识](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id)，找到对应组件进行截图，适用于生成组件预览图、保存或分享局部UI截图等场景。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/_FnUEe-4QXmL3jDDi5OaYg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/6g4iTURrQueCpcrGm6z2NQ/note_3.0-zh-cn.png)       
        
 截图会获取最近一帧的绘制内容。如果在组件触发更新的同时调用截图，更新的渲染内容不会被截取到，截图会返回上一帧的绘制内容。
       
@@ -248,7 +248,7 @@ createFromBuilder(builder: CustomBuilder, callback: AsyncCallback<image.PixelMap
      
 传入[CustomBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#custombuilder8)自定义组件，系统对其进行离屏构建后进行截图，适用于生成未上屏组件预览图、分享卡片或导出临时构建组件图片等场景。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ozrQZCmHQAWWe0dfJSTD0A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/2NHobfoNQJuMzO047Czhuw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -402,7 +402,7 @@ createFromBuilder(builder: CustomBuilder, delay?: number, checkImageStatus?: boo
      
 传入[CustomBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#custombuilder8)自定义组件，系统对其进行离屏构建后进行截图，适用于生成未上屏组件预览图、分享卡片或导出临时构建组件图片等场景。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/eQZGc3sWRDa5Rw1mWtSN5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/K3mVKB5HSsiJzoUz4MqikQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -564,7 +564,7 @@ getSync(id: string, options?: componentSnapshot.SnapshotOptions): image.PixelMap
      
 获取已加载的组件的截图，传入组件的[组件标识](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-component-id)，找到对应组件进行截图，同步等待截图完成返回[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)，适用于需要即时获取截图结果且对性能要求不高的场景。本方法会阻塞主线程，请谨慎使用。接口的最大等待时间为3s，如果3s后未返回将会抛出异常。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Jh-8C7ChTl2hiqpBeCs09A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/fR9fOvbDSQqANPBU89QUeA/note_3.0-zh-cn.png)       
        
 截图会获取最近一帧的绘制内容。如果在组件触发更新的同时调用截图，更新的渲染内容不会被截取到，截图会返回上一帧的绘制内容。
       
@@ -671,7 +671,7 @@ getWithUniqueId(uniqueId: number, options?: componentSnapshot.SnapshotOptions): 
      
 获取已加载的组件的截图，传入组件的uniqueId，找到对应组件进行截图，适用于通过FrameNode等节点对象管理组件并需要按节点唯一ID生成组件截图的场景。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/8r6wjKjSRDC8qzjD_uY21w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/WavwO4vZRpeYii7pE7ke2g/note_3.0-zh-cn.png)       
        
 截图会获取最近一帧的绘制内容。如果在组件触发更新的同时调用截图，更新的渲染内容不会被截取到，截图会返回上一帧的绘制内容。
       
@@ -798,7 +798,7 @@ getSyncWithUniqueId(uniqueId: number, options?: componentSnapshot.SnapshotOption
      
 获取已加载的组件的截图，传入组件的uniqueId，找到对应组件进行截图，适用于通过FrameNode等节点对象管理组件且需要同步获取组件截图的场景。同步等待截图完成返回[PixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-pixelmap)。本方法会阻塞主线程，请谨慎使用；如无同步获取截图的强诉求，建议使用[getWithUniqueId](#getwithuniqueid15)异步获取截图。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/H5XOnJBcSF6MHz_AUGUq3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Jf0wmfbITMWukxDwTwpZRQ/note_3.0-zh-cn.png)       
        
 截图会获取最近一帧的绘制内容。如果在组件触发更新的同时调用截图，更新的渲染内容不会被截取到，截图会返回上一帧的绘制内容。
       

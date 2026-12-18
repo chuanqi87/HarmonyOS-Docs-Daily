@@ -6,7 +6,7 @@
     
 PhotoAccessHelper提供图片和视频资源的访问管理能力，支持获取、创建、删除媒体资产，管理相册，监听资产变化等操作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/_fyJUDKIT2mja5nPJmlj0w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_v_HOfWCQE-vJp0mJjkyFA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -166,9 +166,37 @@ Permission denied.
 适用版本：10-19
                  
         
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.
+          
+2. The number of arguments is invalid.
+          
+3. The argument list is empty.
+          
+4. The object is not a valid instance.
+          
+5. PhotoAccessHelper object is not a valid instance obtained through the proper API.
+          
+6. The callback parameter type does not match, expected AsyncCallback.
+          
+7. Invalid fetchColumns: contains unknown column name.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+1.The FetchOptions parameter is invalid, the predicates property is not a valid data predicates object.
+          
+2.The predicates in FetchOptions contain invalid content or operations, please check if the predicates are valid.
+          
+3.The fetchColumns in FetchOptions contain invalid column names, please refer to PhotoKeys for valid column names.
+          
+4.Database query failed, possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs.
+          
+5.Query returned an empty result set.
+                 
              
      
      
@@ -347,9 +375,49 @@ Permission denied.
 适用版本：10
                  
         
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.
+          
+2. The number of arguments is invalid.
+          
+3. The argument list is empty.
+          
+4. The object is not a valid instance.
+          
+5. PhotoAccessHelper object is not a valid instance obtained through the proper API.
+          
+6. The callback parameter type does not match, expected AsyncCallback.
+          
+7. Failed to get the photoType parameter, please check the parameter type.
+          
+8. The photoType parameter is not a valid number type.
+          
+9. Invalid file type, must be IMAGE or VIDEO.
+          
+10. Failed to parse the extension parameter, please check if it is a valid string.
+          
+11. Failed to get the options parameter type, please check if it is an object.
+          
+12. Failed to parse CreateOptions, please check the options parameter.
+          
+13. Server returned an invalid argument error.
+          
+14. Failed to get the photoType parameter.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+1. The photoType parameter is not a valid PhotoType enum value, must be IMAGE or VIDEO.
+          
+2. The extension parameter is not a valid string, please check if it is a valid file extension.
+          
+3. The options parameter is invalid, please check if it is a valid CreateOptions object.
+          
+4. Failed to create the asset, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -1240,7 +1308,7 @@ showAssetsCreationDialog(srcFileUris: Array<string>, photoCreationConfigs: Array
      
 弹框需显示应用名称，但无法直接获取。因此，调用此接口时，开发者需确保[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中的abilities标签已配置label和icon项。需要注意的是，图标不受abilities标签中的icon项影响，不支持修改。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/_16u61wKSmSMUSfBfG_H5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/z6Dl_t67SheuMda42v25zA/note_3.0-zh-cn.png)       
        
         
 - 当传入URI为沙箱路径时，可正常保存图片/视频，但无界面预览。
@@ -1355,7 +1423,7 @@ showAssetsCreationDialogEx(srcFileUris: Array<string>, creationSettings: Array<C
      
 调用接口显示保存确认弹窗。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/q49NHIjhS-um5N6RFODCRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rtw6Wg-NQPaigG61sB1DJQ/note_3.0-zh-cn.png)       
        
         
 - 与showAssetsCreationDialog的区别：showAssetsCreationDialogEx使用CreationSetting配置，showAssetsCreationDialog使用PhotoCreationConfig配置。
@@ -1455,7 +1523,7 @@ showSingleAssetCreationDialogEx(srcFileUri: string, creationSetting: CreationSet
      
 针对单个图片/视频调用接口显示保存确认弹窗。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/e83xKAXaRLCD1IbVPabTAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZfpXbywQSxOxYkanmsym_Q/note_3.0-zh-cn.png)       
        
         
 - 与showAssetsCreationDialog的区别：showSingleAssetCreationDialogEx仅支持保存单个资产，showAssetsCreationDialog支持批量保存图片（最多100张）。如需保存单个资产且控制图片显示方式，可使用showSingleAssetCreationDialogEx。
@@ -1566,7 +1634,7 @@ createAssetWithShortTermPermission(photoCreationConfig: PhotoCreationConfig): Pr
      
 在用户"同意"后的5分钟之内，同一个应用再次调用接口，支持无需弹框确认自动返回已授权的uri给应用，支持应用保存图片/视频。退出应用会结束授权，再次进入需要重新弹出弹框进行确认授权。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/RogW6VWLQLaTrNmUYyu7cw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/cVN9IZoGS32A0ScAKOfT6g/note_3.0-zh-cn.png)       
        
 与createAssetWithShortTermPermissionEx的区别：createAssetWithShortTermPermission使用PhotoCreationConfig配置；createAssetWithShortTermPermissionEx使用CreationSetting配置。
       
@@ -1672,7 +1740,7 @@ createAssetWithShortTermPermissionEx(creationSetting: CreationSetting): Promise<
      
 应用调用该接口后，系统会首次拉起保存确认弹框。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/0IyKYZT1RgWzFC30Z6FTlA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dYdHfwBJSdWElVNNC-5Sug/note_3.0-zh-cn.png)       
        
         
 - 与createAssetWithShortTermPermission的区别：createAssetWithShortTermPermissionEx使用CreationSetting配置，createAssetWithShortTermPermission使用PhotoCreationConfig配置。
@@ -1732,7 +1800,7 @@ requestPhotoUrisReadPermission(srcFileUris: Array<string>): Promise<Array<string
      
 从HarmonyOS 3.1/4.0进入HarmonyOS 5.0时，调用接口给未授权的URI进行授权，返回已创建并授予保存权限的URI列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/eyWDnrRaQQWqSy94Lig4oQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/-J_lQeTJQR6P00nDvWG6mg/note_3.0-zh-cn.png)       
        
 与requestPhotoUrisReadPermissionEx的区别：requestPhotoUrisReadPermission仅返回已授权的URI列表；requestPhotoUrisReadPermissionEx返回RequestReadPermissionResult，包含已授权URI列表和无效URI列表，便于开发者识别无效URI。从API版本23开始，优先使用requestPhotoUrisReadPermissionEx以获得更完整的授权结果。
       
@@ -2365,7 +2433,7 @@ createDeleteRequest(uriList: Array<string>, callback: AsyncCallback<void>): void
      
 创建一个弹出框来删除照片，删除的文件进入到回收站，使用callback方式返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/pWF5aGpxRsa2e4PffOAF1g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/1h8891CfTcGnqw8An5JmBw/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 11开始废弃。建议使用[MediaAssetChangeRequest.deleteAssets](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-mediaassetchangerequest#deleteassets11-1)替代。
       
@@ -2453,7 +2521,7 @@ createDeleteRequest(uriList: Array<string>): Promise<void>
      
 创建一个弹出框来删除照片，删除的文件进入到回收站，使用Promise方式返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/CvO3NmrWQ8GQWY2cJTFxvg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/TSE-NmkGQRS45Tuq5oWm9w/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，从API version 11开始废弃。建议使用[MediaAssetChangeRequest.deleteAssets](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-mediaassetchangerequest#deleteassets11-1)替代。
       

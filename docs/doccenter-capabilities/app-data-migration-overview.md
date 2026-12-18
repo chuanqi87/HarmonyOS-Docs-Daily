@@ -11,7 +11,7 @@
  
 如下图所示，应用需要的数据，包含云端服务器中的数据，本地应用沙箱中的数据和本地公共媒体库中的数据。为了应用的数据可以继承，开发者需要保证云端数据定义兼容APK应用和HarmonyOS应用，确保系统升级后同一账号下的数据可识别。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/FlGH7aQwSqGBOEd_mxdy8Q/zh-cn_image_0000002834465267.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/diA-6uS2SRiaH4-ZXCZ9fA/zh-cn_image_0000002810524056.png)
  
   
 []()[]()
@@ -59,7 +59,7 @@
  
 后续HarmonyOS应用通过访问HarmonyOS应用沙箱获取应用的数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/40t7bYS-T6WZBoX9kFcV7g/zh-cn_image_0000002806145518.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/svw6qg3KR0yjsPn1pTQ2pA/zh-cn_image_0000002838483989.png)
  
   
 []()[]()
@@ -67,4 +67,4 @@
 
 公共媒体库中的数据，在终端设备从HarmonyOS升级到HarmonyOS NEXT后，会整体搬迁直接继承。应用可以使用HarmonyOS NEXT提供的API，访问公共媒体库中的数据。媒体库的使用指导可以参考：[媒体文件管理服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/photoaccesshelper-overview)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/dXISODFJT7esZHgfK3Zcxg/zh-cn_image_0000002834385275.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/uMyoOAMIQlqeL-PG-Mc3Dg/zh-cn_image_0000002810364062.png)

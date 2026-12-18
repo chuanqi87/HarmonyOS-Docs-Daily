@@ -10,7 +10,7 @@
  
 界面效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/MsyZTZwFRZCkqOk-6dBOuw/zh-cn_image_0000002806146008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Lzf0q6gfSiqD5IWJMQfajQ/zh-cn_image_0000002838484479.png)
   
 []()[]()
 #### 开发步骤
@@ -109,7 +109,7 @@ struct AlbumPage {
   @State Width: string = '100%';
   @State Height: string = '100%';
   @State isShowAlbum: boolean = false;
-  @State fontColor: string = '#182431222'
+  @State fontColor: string = '#82431222'
   @State selectedFontColor: string = '#007DFF'
   @State currentIndex: number = 0
   private controller: TabsController = new TabsController();
@@ -124,7 +124,7 @@ struct AlbumPage {
   private onAlbumClick(albumInfo: AlbumInfo): boolean {
     this.isShowAlbum = false;
     if (albumInfo?.uri) {
-      //  根据相册url更新宫格页内容。
+      // 根据相册url更新宫格页内容。
       this.pickerController.setData(DataType.SET_ALBUM_URI, albumInfo.uri);
     }
     return true;

@@ -45,7 +45,7 @@
 -        
 新建一个工程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/PagpffGPTUeGLshyj--Cnw/zh-cn_image_0000002806145820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/mx_DxastREiqpsSiwG69sg/zh-cn_image_0000002838484291.png)
       
       
 -        
@@ -100,7 +100,7 @@ try {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/OcE0M8xuQxCPZkdiDUnlLA/zh-cn_image_0000002834385577.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/tbugsj-4RdSMppvx7ebIRg/zh-cn_image_0000002810364364.png)
        
 该传感器支持的最小采样周期为5000000纳秒，最大采样周期是200000000纳秒。不同传感器支持的采样周期范围也不同，interval应该设置在传感器支持范围内，大于最大值时以最大值上报数据，小于最小值时以最小值上报数据。设置数值越小数据上报越频繁，其功耗越大。
        
@@ -168,7 +168,7 @@ try {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/O5XIq0SqTxKlepsysHNjtQ/zh-cn_image_0000002805985888.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/thFxI7JWQ6OAbdRfO5QNsQ/zh-cn_image_0000002838524261.png)
        
 通过once()接口，实现对传感器的一次监听。
        
@@ -184,7 +184,7 @@ try {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/rI3W8hbnS3K5Wl6GswVNlg/zh-cn_image_0000002834465571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/dQ9iCmtIS3y5z5G3yhhVXg/zh-cn_image_0000002810524360.png)
       
       
 -        

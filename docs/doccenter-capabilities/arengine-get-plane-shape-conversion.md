@@ -8,4 +8,4 @@ AR Engine可以识别位于平面上时物体的形状，当前包括矩形和�
  
 图1 目标语义示意图 (左图为矩形检测，右图为圆形检测）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/6Oqf1xPeTk2EscGSMi4ebQ/zh-cn_image_0000002834465777.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/y81w_pINTLab5xFvwVOWiA/zh-cn_image_0000002810524564.jpg)

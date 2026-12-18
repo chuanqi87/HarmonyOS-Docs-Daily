@@ -17,7 +17,7 @@
 - VPN透明代理：将需要代理的应用流量无感知地引流到本地或远程代理服务。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/AYSilE4-TM6P9PMfbQmL3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/7Q_raWHvS4i4Zs1iDQyV3Q/note_3.0-zh-cn.png)       
        
 从API版本26.0.0开始支持网络流量重定向能力。
        
@@ -85,7 +85,7 @@ libnet_trafficfilter.so
 -        
 在源文件中编写调用该API的代码，实现重定向器的创建。
        
-使用[OH_TrafficFilter_CreateRedirector](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_createredirector)接口创建流量重定向实例。group_id用于标识重定向器分组，priority控制规则优先级。
+使用[OH_TrafficFilter_CreateRedirector()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_createredirector)接口创建流量重定向实例。group_id用于标识重定向器分组，priority控制规则优先级。
        
 ```
 // 流量重定向器创建：解析JS入参并调用OH_TrafficFilter_CreateRedirector创建实例
@@ -173,7 +173,7 @@ static napi_value CreateRedirectorNapi(napi_env env, napi_callback_info info)
 -        
 添加重定向规则。规则中可配置源/目的IP、端口、接口、UID范围以及代理服务器地址。
        
-使用[OH_TrafficFilter_AddRedirectRule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_addredirectrule)接口向重定向器添加规则。OH_TrafficFilter_RedirectRule中protocol固定为TCP，hookPoint（Netfilter钩子点）仅支持PREROUTING和OUTPUT，proxy_ip与proxy_port指定代理服务器地址。
+使用[OH_TrafficFilter_AddRedirectRule()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_addredirectrule)接口向重定向器添加规则。OH_TrafficFilter_RedirectRule中protocol固定为TCP，hookPoint（Netfilter钩子点）仅支持PREROUTING和OUTPUT，proxy_ip与proxy_port指定代理服务器地址。
        
 ```
 // 添加重定向规则：解析JSON字符串并调用系统API将规则加入重定向器
@@ -229,9 +229,9 @@ static napi_value AddRedirectRuleNapi(napi_env env, napi_callback_info info)
 测试完成后，建议先清除规则，再销毁重定向器，释放相关资源。
        
         
-- 使用[OH_TrafficFilter_ClearRedirectRule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_clearredirectrule)清除所有重定向规则。
+- 使用[OH_TrafficFilter_ClearRedirectRule()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_clearredirectrule)清除所有重定向规则。
         
-- 使用[OH_TrafficFilter_DestroyRedirector](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_destroyredirector)销毁重定向器。
+- 使用[OH_TrafficFilter_DestroyRedirector()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_destroyredirector)销毁重定向器。
        
        
 ```
@@ -321,7 +321,7 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
      []()[]()     
 #### [h2]查询连接所属进程
      
-[OH_TrafficFilter_QueryProcess](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_queryprocess) 可根据五元组（源IP、目的IP、源端口、目的端口、协议）查询发起该连接的进程信息，常用于在重定向前识别流量归属。
+[OH_TrafficFilter_QueryProcess()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_queryprocess) 可根据五元组（源IP、目的IP、源端口、目的端口、协议）查询发起该连接的进程信息，常用于在重定向前识别流量归属。
      
 ```
 // 查询连接所属进程：根据五元组信息查询发起该连接的进程

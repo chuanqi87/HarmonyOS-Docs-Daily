@@ -157,7 +157,7 @@ import { advertising } from '@kit.ConnectivityKit';
      []()[]()     
 #### TxPowerMode
      
-表示广播发送模式，为枚举值。
+表示广播发射功率模式，为枚举值。
      
 起始版本： 26.0.0
      
@@ -233,7 +233,7 @@ startAdvertising(advertisingParams: AdvertisingParams): Promise<number>
                
           | 类型          | 说明        
                       
-          | Promise<number>          | Promise对象，返回本次开启的广播ID。广播ID是随机分配的唯一标识值，范围[0, 255]，与[advertising.stopAdvertising](#advertisingstopadvertising)参数及[AdvertisingStateChangeInfo](#advertisingstatechangeinfo).advertisingId一致，可用于区分本次广播实例。        
+          | Promise<number>          | Promise对象，返回本次启动的广播ID。广播ID是随机分配的唯一标识值，范围[0, 255]，与[advertising.stopAdvertising](#advertisingstopadvertising)参数及[AdvertisingStateChangeInfo](#advertisingstatechangeinfo).advertisingId一致，可用于区分本次广播实例。        
              
      
      

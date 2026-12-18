@@ -13,7 +13,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/8yw7gKevRrygwdUwjcwQkQ/zh-cn_image_0000002834386389.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/cgtg-4g1RbiqUTh_JdtnmA/zh-cn_image_0000002810365168.png)
      
 流程说明：
      
@@ -31,7 +31,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/hXAff-25R-ieAWq91xsZzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/pZEgRqDvT0Ge5yAWempKCw/note_3.0-zh-cn.png)       
        
         
 - 待更新管控策略的策略名需和当前已有的策略一致，否则会抛出策略不存在错误。

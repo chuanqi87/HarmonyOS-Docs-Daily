@@ -51,7 +51,7 @@ entry:
             jsoncpp:    //  放置jsoncpp关联三方库的文件夹
         - types:
             libentry:
-              - index.d.ts
+              - Index.d.ts
         - CMakeLists.txt
         - napi_init.cpp
       ets:
@@ -108,7 +108,7 @@ target_include_directories(entry PRIVATE ${DEST_DIR}/jsoncpp-1.9.6/include/json)
        
 ```
 // 定义一个变量，用来缓存创建的观察者的指针。
-static HiAppEvent_Watcher *systeMainThreadJankEventWatcher;
+static HiAppEvent_Watcher *systemMainThreadJankEventWatcher;
 
 static void HandleMainThreadJankEventInfo(const struct HiAppEvent_AppEventInfo &appEventInfos)
 {
@@ -161,15 +161,15 @@ static napi_value RegisterMainThreadJankWatcher(napi_env env, napi_callback_info
 {
     OH_LOG_INFO(LogType::LOG_APP, "HiAppEvent MainThreadJank RegisterMainThreadJankWatcher");
     // 开发者自定义观察者名称，系统根据不同的名称来识别不同的观察者。
-    systeMainThreadJankEventWatcher = OH_HiAppEvent_CreateWatcher("MainThreadJankReceiverWatcher");
+    systemMainThreadJankEventWatcher = OH_HiAppEvent_CreateWatcher("MainThreadJankReceiverWatcher");
     // 设置订阅的事件为EVENT_MAIN_THREAD_JANK。
     const char *names[] = {EVENT_MAIN_THREAD_JANK};
     // 开发者订阅感兴趣的事件，此处订阅了系统事件。
-    OH_HiAppEvent_SetAppEventFilter(systeMainThreadJankEventWatcher, DOMAIN_OS, 0, names, 1);
+    OH_HiAppEvent_SetAppEventFilter(systemMainThreadJankEventWatcher, DOMAIN_OS, 0, names, 1);
     // 开发者设置已实现的回调函数，观察者接收到事件后会立即触发OnMainThreadJankReceive回调。
-    OH_HiAppEvent_SetWatcherOnReceive(systeMainThreadJankEventWatcher, OnMainThreadJankReceive);
+    OH_HiAppEvent_SetWatcherOnReceive(systemMainThreadJankEventWatcher, OnMainThreadJankReceive);
     // 使观察者开始监听订阅的事件。
-    OH_HiAppEvent_AddWatcher(systeMainThreadJankEventWatcher);
+    OH_HiAppEvent_AddWatcher(systemMainThreadJankEventWatcher);
     return {};
 }
 ```
@@ -265,7 +265,7 @@ Button('timeOut350')
   HiAppEvent eventInfo.params.log_over_limit=0
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/n7sd6d-9S6S9c7npdb1yFg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ACfGF2yOSqKv989BwQiEYg/note_3.0-zh-cn.png)         
          
 主线程超时事件具体规格可参考：[主线程超时事件默认时间规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/apptask-timeout-guidelines#检测原理) 和 [主线程超时事件日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/apptask-timeout-guidelines#日志规格)。
         
@@ -282,11 +282,10 @@ Button('timeOut350')
 移除事件观察者：
        
 ```
-static napi_value RemoveWatcher(napi_env env, napi_callback_info info)
+static napi_value RemoveMainThreadJankWatcher(napi_env env, napi_callback_info info)
 {
     // 使观察者停止监听事件
-    // ...
-    OH_HiAppEvent_RemoveWatcher(systeMainThreadJankEventWatcher);
+    OH_HiAppEvent_RemoveWatcher(systemMainThreadJankEventWatcher);
     return {};
 }
 ```
@@ -296,12 +295,11 @@ static napi_value RemoveWatcher(napi_env env, napi_callback_info info)
 销毁事件观察者：
        
 ```
-static napi_value DestroyWatcher(napi_env env, napi_callback_info info)
+static napi_value DestroyMainThreadJankWatcher(napi_env env, napi_callback_info info)
 {
-    // 销毁创建的观察者，并置eventWatcher为nullptr。
-    // ...
-    OH_HiAppEvent_DestroyWatcher(systeMainThreadJankEventWatcher);
-    systeMainThreadJankEventWatcher = nullptr;
+    // 销毁创建的观察者，并置systemMainThreadJankEventWatcher为nullptr。
+    OH_HiAppEvent_DestroyWatcher(systemMainThreadJankEventWatcher);
+    systemMainThreadJankEventWatcher = nullptr;
     return {};
 }
 ```

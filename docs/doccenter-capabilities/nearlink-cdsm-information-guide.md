@@ -21,7 +21,7 @@
                
           | 接口名          | 描述        
                       
-          | createCdsmClient(address: string): CdsmClient          | 创建合作设备集合客户端实例。        
+          | createCdsmClient(address: string): CdsmClient          | 创建CDSM客户端实例。        
         
           | getCdsmInfo(): CdsmInfo          | 主动查询合作设备集合里所有成员设备的信息。        
         
@@ -56,7 +56,7 @@ let deviceAddress: string;
       
       
 -        
-创建合作设备集合客户端实例。
+创建CDSM客户端实例。
        
 ```TypeScript
 try {

@@ -4,7 +4,7 @@
 # 请求UI绘制帧率
    
     
-如果开发者需要以独立的帧率绘制更新操作UI界面时，可以通过DisplaySync来实现。应用中绘制内容的帧率可以使用DisplaySync实例来控制，具体请查阅[@ohos.graphics.displaySync (可变帧率)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-displaysync)。
+如果开发者需要以独立的帧率绘制、更新或操作UI界面时，可以通过DisplaySync来实现。应用中绘制内容的帧率可以使用DisplaySync实例来控制，具体请查阅[@ohos.graphics.displaySync (可变帧率)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-displaysync)。
     
      []()[]()     
 #### 开发步骤
@@ -62,14 +62,14 @@ doSomeRenderSecond() {
 -        
 通过DisplaySync实例设置帧率和注册订阅函数。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ky68uVMYRCCNCOTP6MJ4mA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/rY1IXyOKQC6STJ_XPD7_9A/note_3.0-zh-cn.png)         
          
 订阅函数运行于UI主线程，故涉及UI线程的耗时操作不应运行于订阅函数中，以免影响性能。
         
        
        
 ```TypeScript
-CreateDisplaySyncSlow() {
+createDisplaySyncSlow() {
   let range: ExpectedFrameRateRange = {
     expected: 30,
     min: 0,
@@ -109,10 +109,10 @@ Button('Start')
   .fontColor(Color.White)
   .onClick((): void => {
     if (this.backDisplaySyncSlow == undefined) {
-      this.CreateDisplaySyncSlow();
+      this.createDisplaySyncSlow();
     }
     if (this.backDisplaySyncFast == undefined) {
-      this.CreateDisplaySyncFast();
+      this.createDisplaySyncFast();
     }
     if (this.backDisplaySyncSlow) {
       this.backDisplaySyncSlow.start();
@@ -126,7 +126,7 @@ Button('Start')
   .shadow(ShadowStyle.OUTER_DEFAULT_LG)
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/x17MeUExRcy1zC25sP0QJQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/NGWLJq6gSf-AXPwvX4yM2Q/note_3.0-zh-cn.png)         
          
 创建的DisplaySync实例在start使能后需要在aboutToDisappear函数中进行stop操作并置空，避免内存泄漏问题。
         

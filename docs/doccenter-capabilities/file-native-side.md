@@ -35,7 +35,7 @@
 
 图 1 ArkTS侧获取沙箱路径传递给Native侧访问文件示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/xTenM4IwSEm46nF_URs7iA/zh-cn_image_0000002805985602.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/-8v1jXyETSWRY4MM4Nskqw/zh-cn_image_0000002838523975.png)
  
 实现方案
  
@@ -146,9 +146,9 @@ FileAccess.transferSandboxPath(this.sandboxFilesDir, content);
  
 图 2 ArkTS侧传递沙箱路径到Native侧方案效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/p6NnoN_wRw6MbmHWh-6DZA/zh-cn_image_0000002834465285.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/G4hiWPk9Rqmmb-TnT6nWQQ/zh-cn_image_0000002810524074.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/COXvsLzBRlWCWDxsQRprIQ/zh-cn_image_0000002806145536.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/HkNIuFAQTFuN0hH8Ta5kMA/zh-cn_image_0000002838484007.png)
  
   
 []()[]()
@@ -156,7 +156,7 @@ FileAccess.transferSandboxPath(this.sandboxFilesDir, content);
 
 图 3 Native侧直接拼接沙箱路径访问文件示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/025npoWlQKizE4se6nbm2w/zh-cn_image_0000002834385293.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/up22Y9X9S-SqLfRDFm22Sw/zh-cn_image_0000002810364080.png)
  
 实现方案
  
@@ -267,9 +267,9 @@ FileAccess.splicePath(content);
  
 图 4 Native侧拼接沙箱路径方案效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/81rdfikbR6aNPlqdwSqtGA/zh-cn_image_0000002805985604.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/arTCLMBeRNO0c91Tyrc70A/zh-cn_image_0000002838523977.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/w7ECIptPQPquDPjTVo5X3Q/zh-cn_image_0000002834465287.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/BsjcQZDmQP6KnXAJmXpVng/zh-cn_image_0000002810524076.png)
  
   
 []()[]()
@@ -293,7 +293,7 @@ ArkTS侧通过文件picker在公共目录下创建文件，并传递文件描述
  
 图 7 Native侧写入公共目录文件场景示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/gsTLZPFARL2kFQzIVj3Xpg/zh-cn_image_0000002806145538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/poN7c4YDSB-jlCx-ywxNLA/zh-cn_image_0000002838484009.png)
  
 实现方案
  
@@ -434,9 +434,9 @@ async function WriteFileByPicker(contents: string): Promise<string> {
  
 图 8 Native侧写公共目录文件场景方案效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/-jmXI8gKRNeONEY7FNdy4w/zh-cn_image_0000002834385295.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/1eeGVUyxSmW7YTMSwi91gg/zh-cn_image_0000002810364082.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vXVmCqQJRyOX3vwnNfrOXw/zh-cn_image_0000002805985606.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/QbOkifvTSwOBuYzG5v0UKw/zh-cn_image_0000002838523979.png)
  
   
 []()[]()
@@ -448,7 +448,7 @@ ArkTS侧通过文件picker选择文件，并传递文件描述符到Native侧，
  
 图 9 Native侧读取公共目录文件场景示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/cIGstU9GRsaCoN6qk5VHig/zh-cn_image_0000002834465289.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/pAXjYZKxRB6HARWiCnV-AQ/zh-cn_image_0000002810524078.png)
  
 实现方案
  
@@ -578,9 +578,9 @@ async function ReadFileByPicker(): Promise<string> {
  
 图 10 Native侧读公共目录文件场景方案效果展示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ACSvGKDLRJSpSzmr-msR8g/zh-cn_image_0000002806145540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Vh8m57trQZuD0Kkm1b9ksQ/zh-cn_image_0000002838484011.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/7KtWX_VvRfKo6cx_MV_LBA/zh-cn_image_0000002834385297.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/SIG5zJ9HQz2sGyoAVWUFpQ/zh-cn_image_0000002810364084.png)
  
   
 []()[]()

@@ -21,7 +21,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/cCIpqX1-TUOVhn3LzWXYtQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/o6i2ZaZdQcG9jcIpBmdq1g/note_3.0-zh-cn.png)       
        
 应用冻屏事件支持在[应用分身](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-clone)场景下使用 HiAppEvent 进行订阅，支持在元服务场景下使用HiAppEvent 进行订阅，从 API version 22 开始支持在[输入法应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/inputmethod-application-guide)场景下使用 HiAppEvent 进行订阅。
       
@@ -67,12 +67,14 @@
      
 参数设置示例
      
-导入头文件。
+编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，导入依赖模块。示例代码如下：
      
 ```TypeScript
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hiAppEvent, hilog } from '@kit.PerformanceAnalysisKit';
 ```
+     
+编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，设置页面切换日志参数。示例代码如下：
      
 ```TypeScript
 let policy: hiAppEvent.EventPolicy = {
@@ -310,13 +312,13 @@ Js帧frame字段说明
           | sys_total_mem          | number          | 总内存大小，单位KB。对应[Appfreeze日志](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines#日志头部信息)中Device Memory(kB)字段的Total。        
         
           | vm_heap_total_size          | number          |           
-主虚拟机总堆内存大小，单位KB。
+主虚拟机总堆内存大小，单位为byte。
           
 说明：从API version 22开始支持。
                  
         
           | vm_heap_used_size          | number          |           
-主虚拟机的生命周期过程中，持续统计存活对象的大小，单位KB。
+主虚拟机的生命周期过程中，持续统计存活对象的大小，单位为byte。
           
 说明：从API version 22开始支持。
                  
@@ -325,7 +327,7 @@ Js帧frame字段说明
     
     
      []()[]()     
-#### 应用冻屏规格自定义参数设置
+#### 应用冻屏事件自定义参数设置
     
     
      []()[]()     

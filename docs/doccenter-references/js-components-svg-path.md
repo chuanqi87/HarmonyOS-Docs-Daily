@@ -4,7 +4,7 @@
 # path
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/3Qblmkw7QaCOT0PO572-mg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/0QfTmMLTT9e_TshIsc9PCw/note_3.0-zh-cn.png) 
  
 该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -78,4 +78,4 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/zOO7rntOQ8Kdsj7Fj5G7xA/zh-cn_image_0000002806147860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/CtniQeg9RPm5CX4voPEJZw/zh-cn_image_0000002838486313.png)

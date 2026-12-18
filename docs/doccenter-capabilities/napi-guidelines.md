@@ -156,7 +156,7 @@ if (status != napi_ok) {
  
 使用uv_queue_work方法，不会走Node-API框架，此时需要开发者自己合理使用napi_handle_scope来管理napi_value的生命周期。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/C4kZoZQBS1aPeLiyws9M5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/JYvONLSVQwGCJWsarjlChw/note_3.0-zh-cn.png) 
  
 本规则旨在强调napi_value生命周期情况，若只想往JS线程抛任务，不推荐使用uv_queue_work方法。如有抛任务的需要，请使用[napi_threadsafe_function系列](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-thread-safety)接口。
   
@@ -298,7 +298,7 @@ napi_create_arraybuffer等同于JS代码中的new ArrayBuffer(size)，其生成�
  
 基准性能测试结果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/WbV4AlkAQ_K33K2FOPrg_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/91w4VpR4QGCuPUnQHXJIag/note_3.0-zh-cn.png) 
  
 以下数据为千次循环写入累计数据，为更好的体现出差异，已对设备核心频率进行限制。
   
@@ -397,11 +397,11 @@ extern "C" __attribute__((constructor)) void RegisterModule()
  
 图一
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/_Zrf6dIQQDqNmjx9tN41Qw/zh-cn_image_0000002805986918.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/_dArrB98T-K7WJTVBQNo0A/zh-cn_image_0000002838525283.png)
  
 图二
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/qJ0gDwq9Rpqmu6OSFaCVQA/zh-cn_image_0000002834466601.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/HIo82i8oTkCtbD7wehqQFQ/zh-cn_image_0000002810525380.png)
  
 正确示例：
  

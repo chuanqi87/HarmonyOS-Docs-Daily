@@ -65,7 +65,7 @@ await customScan.release();
 
 customScan模块的扫码全流程包含：初始化（init()）、启动相机流扫码（start()）、暂停相机流（stop()）、释放资源（release()），状态图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/LWyC-rbxT1Oa4qvquUzoig/zh-cn_image_0000002834388239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/X5vi5qM_QdOTVJhqMuwUXw/zh-cn_image_0000002810367002.png)
  
 状态说明
   
@@ -117,7 +117,7 @@ import { customScan } from '@kit.ScanKit';
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/GNGqiWRYSEubfR3Ps6z9Mg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/DX6jJd8aRqKLeU_pTG85tg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -385,7 +385,7 @@ start(viewControl: ViewControl): Promise<Array<scanBarcode.ScanResult>>
  
 启动扫码相机流获取扫码结果。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/XjUYH13ZQaG7TrSBwSY0Xg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ixx8RVimQBq8VVwjFpIKPQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -528,7 +528,7 @@ start(viewControl: ViewControl, callback: AsyncCallback<Array<scanBarcode.ScanRe
  
 启动扫码相机流获取扫码结果、相机预览流（YUV-图像格式NV21基于4:2:0采样）。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/KgCJ5Es3Q0SUAeI7A_2deQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/sO23Qc_RTvqvPwBvmD1myw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -685,7 +685,7 @@ getFlashLightStatus(): boolean
  
 获取当前相机闪光灯状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/T_RMm7DLTv-Hv2NZmGnxng/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/BuSmqc17Tleur59l3MI8uw/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后，stop()接口之前使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -757,7 +757,7 @@ openFlashLight(): void
  
 开启相机闪光灯。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/KLjnfN7bQiuoPxyWjF6kxw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Y2RDKQQCRxihsk8NgwT7_A/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后，stop()接口之前使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -819,7 +819,7 @@ closeFlashLight(): void
  
 关闭相机闪光灯。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/nAEGARy4TjOAUn8kD5LCkg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/bKypbYfbRF-MkRTv8dzaxQ/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后，stop()接口之前使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -881,7 +881,7 @@ setZoom(zoomValue: number): void
  
 设置变焦比。变焦精度最高为小数点后两位，如果设置超过支持的精度范围，则只保留精度范围内数值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/hBOxzIO2QOGGbXkmPotKmQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/s1iU_jqXSXq7J42zYtOLAA/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后，stop()接口之前使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -942,7 +942,7 @@ getZoom(): number
  
 获取当前的变焦比。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/EhPrpKW_RoWmkEIJRVpV5w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/mqIrXT1rQcGNBaQ7VBma9Q/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后，stop()接口之前使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -1001,7 +1001,7 @@ setFocusPoint(point: scanBarcode.Point): void
  
 设置相机焦点，焦点应在0-1坐标系内，该坐标系左上角为{0，0}，右下角为{1，1}。此坐标系是以设备充电口在右侧时的横向设备方向为基准的，例如应用的预览界面布局以设备充电口在下侧时的竖向方向为基准，布局宽高为{w，h}，且触碰点为{x，y}，则转换后的坐标点为{y/h，1-x/w}。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/C-qxTMldTP-Dw9jdYPuyqw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/GjIIMLbpTNGmYwR17OMo8w/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后，stop()接口之前使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -1061,7 +1061,7 @@ resetFocus(): void
  
 设置连续自动对焦模式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/QW2cFzmPTr2RYNDGS1cCVQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/cemYeEYMQKeS2uJvbxjPIQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -1117,7 +1117,7 @@ on(type: 'lightingFlash', callback: AsyncCallback<boolean>): void
  
 订阅环境亮度变化事件，当环境暗、亮状态变化时返回闪光灯开启或关闭提示。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/fv2R7fj3TIePGokC1aEYcg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9jOvPJC5QK-T0t6MSC56fQ/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后，stop()接口之前使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -1187,7 +1187,7 @@ off(type: 'lightingFlash', callback?: AsyncCallback<boolean>): void
  
 注销环境亮度变化事件。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/f6UJK9bGSMywPxwtqlhYaA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/mBqT6muTRl2-Cw4SMJpHZw/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -1257,7 +1257,7 @@ rescan(): void
  
 触发一次重新扫码。调用后，会重新检测预览画面中的码图，识别成功后会触发start()接口传入的callback回调返回新的扫码结果。适用于扫码结果不是预期结果或连续扫码场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/3E-oGOFtStetTOg7MgO0Tw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/H3e8-pUbSHi5IzrX1y74ig/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后，stop()接口之前使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -1364,7 +1364,7 @@ setAutoZoomEnabled(enabled: boolean): void
  
 设置自动变焦能力的开启和关闭。未调用时默认开启自动变焦。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/AyASEObsSLS1NK0oiSz0Dw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/1O9r1tumRkuw2Fz7dW2Pfw/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后，stop()接口之前使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -1422,7 +1422,7 @@ stop(): Promise<void>
  
 暂停扫码相机流。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/O5QrXP3wQzq6uZEk6FbHKg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/1gZvhSLUQO-kQPJe7j_u3w/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -1486,7 +1486,7 @@ stop(callback: AsyncCallback<void>): void
  
 暂停扫码相机流。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ZZj4L4DTQrasLCk4IlOUPA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/yidHCSTxSaSzbmcT1ystkA/note_3.0-zh-cn.png) 
  
 本接口必须在启动相机流start()接口后使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -1552,7 +1552,7 @@ release(): Promise<void>
  
 释放扫码相机流。使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/b7RVzxXaSV-9JigPz4p_2g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/VG3r7ne7QIWl6VM9V2p7-A/note_3.0-zh-cn.png) 
  
 本接口建议在启动相机流start()接口且暂停相机流stop()接口后使用，未启动相机流调用会抛出错误码1000500001。
   
@@ -1616,7 +1616,7 @@ release(callback: AsyncCallback<void>): void
  
 释放扫码相机流。使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/eZ6sfvb6St-ySeBUxDKz0A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/llJbByX0RzieDsWg7DPxyw/note_3.0-zh-cn.png) 
  
 本接口建议在启动相机流start()接口且暂停相机流stop()接口后使用，未启动相机流调用会抛出错误码1000500001。
   

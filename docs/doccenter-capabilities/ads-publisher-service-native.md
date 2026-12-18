@@ -9,7 +9,7 @@
 
 原生广告是与应用内容融于一体的广告，通过“和谐”的内容呈现广告信息，在不破坏用户体验的前提下，为用户提供有价值的信息，展示形式包含图片和视频，支持您自由定制界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/oTJp2FSaQBSrUEisnuGkFg/zh-cn_image_0000002805986266.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/VEkt62uMQ0aE68salBMdDQ/zh-cn_image_0000002838524633.png)
  
   
 []()[]()
@@ -87,7 +87,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
   
 如何获取OAID参见[获取OAID信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/oaid-service)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/tS-vH1E1Tm--LKNKRFQO3w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/CaO18NmtS8uvHaizac3mXA/note_3.0-zh-cn.png) 
   
 使用以下示例中提供的测试广告位时，必须先获取OAID信息。
   

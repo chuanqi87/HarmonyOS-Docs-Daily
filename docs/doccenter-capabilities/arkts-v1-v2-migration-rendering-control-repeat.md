@@ -369,7 +369,7 @@ export struct MyComponent {
      
 运行后界面如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/MDmpmsWRRLuVDobiuda-EQ/zh-cn_image_0000002806144712.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/AnQ2OAyuQMCtKmg3I6Lk_A/zh-cn_image_0000002810523244.gif)
     
     
      []()[]()     
@@ -601,7 +601,7 @@ export struct MyComponent {
      
 运行后界面如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/f-iWBlMgQDm9-Euuq_5PxA/zh-cn_image_0000002834384471.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/y_DrabxiTqeQxqNzLT8r8g/zh-cn_image_0000002838483179.gif)
     
     
      []()[]()     
@@ -744,7 +744,7 @@ export struct MyComponent {
      
 运行后界面如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/9v3l35IpSFGnBb6w-GlVIQ/zh-cn_image_0000002805984778.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/DsSIKwKoQEC8oDuWEUQ-bA/zh-cn_image_0000002810363252.gif)
     
     
      []()[]()     
@@ -901,7 +901,7 @@ export struct ChildComponent {
      
 运行后界面如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/TFOQKAGrSHujzkyhavqTLg/zh-cn_image_0000002834464465.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Z6V8InVKSiW6DcOk80HnRA/zh-cn_image_0000002838523151.gif)
     
     
      []()[]()     
@@ -1042,7 +1042,7 @@ export struct ChildComponent {
      
 运行后界面如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/rDEJt6D-SgSfwe0xw8-2hg/zh-cn_image_0000002806144714.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/ozmcn80jTqywGNef0lULog/zh-cn_image_0000002810523246.gif)
     
     
      []()[]()     
@@ -1177,7 +1177,7 @@ export struct Parent {
      
 运行后界面如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/5qZ4DfpLThGkLytz2WsyjA/zh-cn_image_0000002834384473.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/5eLUW_KoQje2w_2wWZ1cIg/zh-cn_image_0000002838483181.gif)
     
     
      []()[]()     
@@ -1409,7 +1409,7 @@ export struct ChildComponent {
      
 运行后界面如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/svpyJsgaTg2aWQdO6IULZQ/zh-cn_image_0000002805984780.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/0PsLzHYzTbu1J7XzlFrpPw/zh-cn_image_0000002810363254.gif)
     
     
      []()[]()     
@@ -1745,7 +1745,7 @@ export struct ChildComponentB {
      
 运行后界面如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/1USXU-2tTgyaWHE2Rmzy8Q/zh-cn_image_0000002834464467.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/SPg9HZxYTGyb4WOjvAAeMg/zh-cn_image_0000002838523153.gif)
     
     
      []()[]()     

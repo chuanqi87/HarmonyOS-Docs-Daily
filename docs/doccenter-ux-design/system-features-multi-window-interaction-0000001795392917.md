@@ -220,52 +220,6 @@ PIP&分屏互换
 平板上的应用需要针对 3:2 的横向大悬浮窗进行适配，适配规则如下：
      
 
-     
-侧边导航的适配
-     
-      
-- 应用全屏显示时有侧边导航的，3:2 的横向悬浮窗也保持侧边导航。切换至竖向悬浮窗时，导航在悬浮窗内的底部显示。
-      
-- 应用全屏显示时是底部导航的，3:2 的横向悬浮窗也保持底部导航。       
-[]()[]()
-
-     
-    
-    
-     
-             
-         |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/A5_XthBuSLGC5sEsQC687A/zh-cn_image_0000001749117800.png)
-               
-       
-         |          
-3:2 的横向悬浮窗保持侧边导航的示例
-               
-           
-    
-    
-     
-             
-         |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/jmOcIuobQr2KzqtXj-OkiQ/zh-cn_image_0000001796077517.png)
-               
-       
-         |          
-竖向悬浮窗底部导航的示例
-               
-           
-    
-    
-     
-             
-         |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/526MqiA5RSilVMggcOBOqQ/zh-cn_image_0000001749276684.png)
-               
-       
-         |          
-应用全屏显示时是底部导航的，在 3:2 的横向悬浮窗保持底部导航的示例
-               
-           
     
     
 分栏的适配
@@ -275,7 +229,7 @@ PIP&分屏互换
      
              
          |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/FeA5GGlWQ7il2-EIVhl3jg/zh-cn_image_0000001749276088.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/gtE6hxn-QPKHyGqSmxxe2g/zh-cn_image_0000001749276088.png)
                
        
          |          
@@ -287,7 +241,7 @@ PIP&分屏互换
      
              
          |          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rFBcG3YmT9ay8HxPG03YyA/zh-cn_image_0000001796195965.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/SkaqXX3AThWX7xFqt9Ok3w/zh-cn_image_0000001796195965.png)
                
        
          |          
@@ -310,11 +264,11 @@ PIP&分屏互换
       
                
           |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/AZ-yNxWNSZSasI3WsGtD7g/zh-cn_image_0000001748474148.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/YC1L2e0MRTO3KDAJ_MpzMg/zh-cn_image_0000001748474148.png)
           
 应用悬浮窗
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/NWpqOo3HRrqpMPt6hDvIAA/zh-cn_image_0000001795513885.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/et6sgwD8TJaHO7ZJ59ruHQ/zh-cn_image_0000001795513885.png)
           
 任务悬浮窗
                  
@@ -384,7 +338,7 @@ PIP&分屏互换
       
                
           |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/astUSHOwR2WhPFOP9Kv3tA/zh-cn_image_0000001795513889.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/iNS9Ee8aStOOTdhN6iDMKA/zh-cn_image_0000001795513889.png)
           
 左右分屏
                    |           
@@ -403,7 +357,7 @@ PIP&分屏互换
      
 支持直板机横屏的应用，需要按照横屏布局进行适配显示。以下为参考示例。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/tIXSiiKQTNqjnW0F8Mn_zw/zh-cn_image_0000001795392953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/k0Kgl8NgSFWBwIIgFbYWUQ/zh-cn_image_0000001795392953.png)
      
 图库的上下分屏适配示例
     
@@ -422,9 +376,9 @@ PIP&分屏互换
       
                
           |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/mxOrmpBLSrKfnEhQdMDYKg/zh-cn_image_0000001748474160.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3iBqNbWTRYGs1IBdZX5cKw/zh-cn_image_0000001748474160.png)
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ySpc9XV5QouLWB8CJQLwNg/zh-cn_image_0000001795513893.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/XirNlRDMSdyOnRQIo3Xyfg/zh-cn_image_0000001795513893.png)
                  
         
           |           
@@ -451,7 +405,7 @@ PIP&分屏互换
 - 应用内 Dock 触发
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/hP9qEJf_Qc-XepX3g_s_xQ/zh-cn_image_0000001748633048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/CM_3baStSkW19P2lfScCiQ/zh-cn_image_0000001748633048.png)
      
 通过分屏进行两个应用任务并行的示例
      

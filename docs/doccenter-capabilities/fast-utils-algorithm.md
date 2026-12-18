@@ -237,7 +237,55 @@ int main() {
 -        
 检查返回值确认操作是否成功。
        
-```cpp
+```
+#include "FASTKit/fast_utils_algorithm.h"
+#include <cstdio>
+
+int main() {
+    const char* arr[] = {"file10.txt", "file2.txt", "file1.txt", "file20.txt", "file3.txt"};
+    size_t length = sizeof(arr) / sizeof(arr[0]);
+    
+    HMS_FAST_SortData data = {sizeof(char*), length, const_cast<char**>(arr)};
+    
+    // 升序排序
+    FAST_ErrorCode ret = HMS_FAST_Algo_NaturalSort(&data, 1);
+    if (ret != FAST_ERROR_CODE_SUCCESS) {
+        printf("Natural sort failed with error code: %d\n", ret);
+        return -1;
+    }
+    
+    // 排序后：file1.txt, file2.txt, file3.txt, file10.txt, file20.txt
+    for (size_t i = 0; i < length; i++) {
+        printf("%s\n", arr[i]);
+    }
+    
+    return 0;
+}
+```
+      
+     
+    
+    
+     []()[]()     
+#### [h2]自然语言排序使用步骤
+     
+      
+-        
+构造HMS_FAST_SortData结构体（注意sizeOf必须为sizeof(char*)）。
+      
+      
+-        
+指定排序方向（ascend：非零为升序，零为降序）。
+      
+      
+-        
+调用HMS_FAST_Algo_NaturalSort进行自然语言排序。
+      
+      
+-        
+检查返回值确认排序是否成功。
+       
+```
 #include "FASTKit/fast_utils_algorithm.h"
 #include <cstdio>
 

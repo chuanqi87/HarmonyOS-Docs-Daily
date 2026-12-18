@@ -41,7 +41,7 @@
      []()[]()     
 #### [h2]业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/uz99TRGJTcabhUk9L4CiIw/zh-cn_image_0000002834386123.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/FBRbj15XSiK1clDhFr20bg/zh-cn_image_0000002810364904.png)
      
       
 -        
@@ -75,7 +75,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
 -        
 发货成功后应用客户端向IAP Kit发送[finishPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapfinishpurchase)请求，以此通知IAP服务器更新商品的发货状态，完成购买流程。应用成功执行[finishPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapfinishpurchase)之后，IAP服务器会将相应商品标记为已发货状态。此步骤也可放到应用服务器处理。应用服务器可通过请求服务端[订单确认发货](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-confirm-purchase-for-order)接口来确认发货，完成购买流程。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/KWF7w-m3TreAePFkLfDfpA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/NpubN-CMSrqGKlya-Q6D6A/note_3.0-zh-cn.png)         
          
           
 -            
@@ -111,7 +111,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
        
 建议先检查此笔订单权益的发放状态，未发放则发放权益，成功后记录[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload)等信息，用于后续检查权益发放状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PmSlFbhQQn-1RdIV90IUtg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/M5GFrNqCSpmY2toNSDtBsQ/caution_3.0-zh-cn.png)         
          
 如果开发者在[发起购买](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-integrate-purchase#发起购买)时支持消耗型商品的批量购买，则需要在发货时校验下单的商品数量和[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload).quantity是否一致，避免造成漏发、多发的情况。
         
@@ -125,7 +125,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
        
 请求成功后，IAP服务器会将相应商品标记为已发货状态。对于消耗型商品，IAP服务器会将相应商品重新设置为可购买状态，用户即可再次购买该商品。对于非消耗型商品，用户购买后永久拥有，无法再次购买该商品。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/DApfml-kQcuOBvPRqDcepg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/EfDO3ntKSCqhGEJIe3FcwQ/note_3.0-zh-cn.png)         
          
 JWSUtil为自定义类，可参见[示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-dev-guide#示例代码)。
         
@@ -228,7 +228,7 @@ import { FinishStatus, PurchaseData, PurchaseOrderPayload } from '../common/IapD
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/qvS3nv1XQDuJkW6tiMopug/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vcYTHO9uQ_-9dY27RnSBdg/caution_3.0-zh-cn.png)       
        
 为了在卸载重装、更换设备安装等场景下保障用户权益，需要在应用首次打开时，应用客户端向IAP Kit发起[queryPurchases](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapquerypurchases)请求，查询用户已购非消耗型商品，完成权益恢复。
       
@@ -260,7 +260,7 @@ import { FinishStatus, PurchaseData, PurchaseOrderPayload } from '../common/IapD
        
 请求成功后，IAP服务器会将相应商品标记为已发货。对于非消耗型商品，用户购买后永久拥有，无法再次购买该商品。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/LeqaH35ISk-HchDbqTiRIg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/UgCTQT7iRGuC2xZVFkCniQ/note_3.0-zh-cn.png)         
          
 JWSUtil为自定义类，可参见[示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-dev-guide#示例代码)。
         

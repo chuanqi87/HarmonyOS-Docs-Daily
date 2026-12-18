@@ -15,7 +15,7 @@
      
 通用收银台混合支付页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/jVdxQqWQR6yxBLqqQQVvJw/zh-cn_image_0000002805986614.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ytMKKVEVQWSnsKJ3Y3MkXg/zh-cn_image_0000002838524981.png)
     
     
      []()[]()     
@@ -53,7 +53,7 @@
      
 混合支付模式，收银台上用户可选择华为支付或三方支付方式支付。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/kwTbjFasQRGwxkSPLLU-RQ/zh-cn_image_0000002834466297.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Epb8FHbfRg-2rnZ_ZKbDGg/zh-cn_image_0000002810525078.png)
      
       
 -        
@@ -284,7 +284,7 @@ struct Index {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/edjyeRg_RcWQWffbCS3p5Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/3a97YkGkTnahmKqQ8vsr1g/note_3.0-zh-cn.png)       
        
         
 -          

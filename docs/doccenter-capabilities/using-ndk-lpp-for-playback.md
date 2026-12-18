@@ -6,7 +6,7 @@
     
 从API version 20开始，使用LPP（low power player）播放器可以通过低功耗实现从媒体源到渲染的视频通路能力。本指南通过播放本地视频的示例，讲解如何使用LowPowerPlayer播放视频。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/xvuel-KpTmSlrGbZY8hNpQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/JXBsL8OVR1Sy-NJmyEipLQ/note_3.0-zh-cn.png)      
       
 LowPowerPlayer播放器不支持纯视频和纯音频播放。纯音频低功耗播放请参考[低功耗音频播放](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/power-saving-for-playback)。
      
@@ -16,7 +16,7 @@ LowPowerPlayer播放器不支持纯视频和纯音频播放。纯音频低功耗
     
 图1 播放状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/O5l4yjdwTN6q0Vx_jgrsyw/zh-cn_image_0000002806146000.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/LlakdXQuRo2IJ3l73af7BA/zh-cn_image_0000002838484471.png)
     
 播放流程包含：创建（created）、初始化（initialized）、就绪（ready）、解码（decoding）和渲染（rendering）五个阶段。
     
@@ -71,7 +71,7 @@ LowPowerPlayer播放器不支持纯视频和纯音频播放。纯音频低功耗
        
 [OH_LowPowerVideoSinkCallback_SetRenderStartListener](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-lowpower-video-sink-h#oh_lowpowervideosinkcallback_setrenderstartlistener)：视频开始渲染。
        
-[OH_LowPowerVideoSink_SetTargetStartFrame](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-lowpower-video-sink-h#oh_lowpowervideosink_settargetstartframe)：到达目标帧。
+[OH_LowPowerVideoSink_SetTargetStartFrame](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-lowpower-video-sink-h#oh_lowpowervideosink_settargetstartframe)：设置目标渲染帧。
        
 [OH_LowPowerVideoSinkCallback_SetStreamChangedListener](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-lowpower-video-sink-h#oh_lowpowervideosinkcallback_setstreamchangedlistener)：视频流切换。
        

@@ -8,7 +8,7 @@
     
 在阅读本文档前，建议提前阅读：[@Observed](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-observed-and-objectlink)、[@ObservedV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/QBBpBo2nTtWAN6JNf2ma4Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/zrzKyY09TQCZ3nvMsum6UA/note_3.0-zh-cn.png)      
       
 从API version 12开始，开发者可以使用UIUtils中的getTarget接口获取状态管理框架代理前的原始对象。
      
@@ -102,7 +102,7 @@ struct GetTargetObject {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/v79iM_mjRA-biFWavu6dJg/zh-cn_image_0000002834384447.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/kZOBoU1lTFqW9Mx-LSGkIA/zh-cn_image_0000002838483155.gif)
       
      
     
@@ -166,7 +166,7 @@ struct GetTargetNoChange {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/40V47_O_RGa5BsPXglEoBA/zh-cn_image_0000002805984754.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zEITNpQORTiu0TcRStG7og/zh-cn_image_0000002810363228.png)
      
 使用UIUtils.getTarget接口可以获取代理前的原始对象。
      
@@ -227,7 +227,7 @@ struct GetTargetAgent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/u-qSv5F-QrydnrJHZrGN9w/zh-cn_image_0000002834464441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qIXUn77xRGmZelYj1p6-oQ/zh-cn_image_0000002838523127.png)
     
     
      []()[]()     
@@ -268,7 +268,7 @@ struct GetAgentObject {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/MNDkahvKTjOqWApn4grBDw/zh-cn_image_0000002806144690.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/mvOOPODAT1-lwRBbT81uFg/zh-cn_image_0000002810523222.png)
      
 使用UIUtils.getTarget接口可以获取代理前的原始对象。
      
@@ -320,7 +320,7 @@ struct GetBeforeAgent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/fsdae3nkSo6E6HZrr933dA/zh-cn_image_0000002834384449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/LduG1plSSEW5G6kJHVPbJQ/zh-cn_image_0000002838483157.png)
      
 状态管理V2装饰器会为装饰的变量生成getter和setter方法，同时为原有变量名添加"__ob_"的前缀。出于性能考虑，getTarget接口不会对V2装饰器生成的前缀进行处理，因此向getTarget接口传入@ObservedV2装饰的类对象实例时，返回的对象依旧为对象本身，且被@Trace装饰的属性名仍有"__ob_"前缀。
      

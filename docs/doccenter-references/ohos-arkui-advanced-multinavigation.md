@@ -6,7 +6,7 @@
     
 MultiNavigation用于在大尺寸设备上分栏显示、进行路由跳转。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/LPjagp1EQHSxmfMh2VMXYg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/e-yNpYzGS6qh6d-snjGmbQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -51,7 +51,7 @@ MultiNavigation({navDestination: NavDestinationBuildFunction, multiStack: MultiN
      
 MultiNavigation组件遵循默认的左起右清栈规则：从主页触发详情页加载时，会清除栈中已有的所有详情页，确保仅展示最新加载的详情页。然而，若在右侧的详情页上再次执行详情页加载操作，系统将不会执行清栈动作。效果可参见[示例](#示例)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/cbQfAp98RCmw-0NRue5JUA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/CQlIjUycTSiql7PElFps0w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -423,7 +423,7 @@ pop(animated?: boolean): NavPathInfo | undefined
      
 弹出路由栈栈顶元素。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/netq32WQSZ6P73rPwsyqJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/TyN8s5poSJye4U1lQX3KqQ/note_3.0-zh-cn.png)       
        
 当调用[keepBottomPage](#keepbottompage)接口并设置为true时，会保留栈底页面。
       
@@ -469,7 +469,7 @@ pop(result?: Object, animated?: boolean): NavPathInfo | undefined
      
 弹出路由栈栈顶元素，并触发onPop回调传入页面处理结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Vy9x2F2pS6OYlLuVgE6WXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/x4pJB3q8Qc2lOtj2146AkQ/note_3.0-zh-cn.png)       
        
 当调用[keepBottomPage](#keepbottompage)接口并设置为true时，会保留栈底页面。
       
@@ -685,7 +685,7 @@ moveToTop(name: string, animated?: boolean): number
      
 将由栈底开始第一个名为name的NavDestination页面移到栈顶。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/InVxRNJfQEaiFW0kTtubew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ueM00s9sQmmiASV_fb3Kvw/note_3.0-zh-cn.png)       
        
 根据找到的第一个名为name的页面的不同，MultiNavigation会进行不同的处理：
        
@@ -745,7 +745,7 @@ moveIndexToTop(index: number, animated?: boolean): void
      
 将指定index的NavDestination页面移到栈顶。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/JR8CVJHoQP2MehM0rbyR0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/PupvmL9CRKeMYu68vFEC0w/note_3.0-zh-cn.png)       
        
 根据指定的index找到的页面不同，MultiNavigation会进行不同的处理：
        
@@ -797,7 +797,7 @@ clear(animated?: boolean): void
      
 清除栈中所有页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/tMinr-3gTrSdNyMfIxIaBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/gmhif-KVTZuARbRYJC9itg/note_3.0-zh-cn.png)       
        
 当调用[keepBottomPage](#keepbottompage)接口并设置为true时，会保留栈底页面。
       
@@ -989,7 +989,7 @@ disableAnimation(disable: boolean): void
      
 关闭（true）或打开（false）当前MultiNavigation中所有转场动画。适用于需要提升页面切换性能或实现自定义转场效果的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/z_SHTZXoR2iJUDl3J1_Zng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/q0FEuX7fS9G8dTrR7RLnpg/note_3.0-zh-cn.png)       
        
 此配置会影响以下栈操作方法的动画效果：pushPath、pushPathByName、replacePath、replacePathByName、pop、popToName、popToIndex、moveToTop、moveIndexToTop、clear。配置立即生效，在MultiNavigation生命周期内持续有效。建议在批量栈操作前调用disableAnimation(true)关闭动画以提升性能，操作完成后调用disableAnimation(false)恢复动画。
       
@@ -1101,7 +1101,7 @@ keepBottomPage(keepBottom: boolean): void
      
 设置在调用pop和clear接口时是否保留栈底页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/t6C6QDHoTliiGYBU4KtJ-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Ni5X64tISFuzptMcLmLjmw/note_3.0-zh-cn.png)       
        
 MultiNavigation将主页也当作了NavDestination页面入栈，所以调用pop或clear接口时会将栈底页面也出栈。
        
@@ -1139,7 +1139,7 @@ setPlaceholderPage(info: NavPathInfo): void
      
 设置占位页面。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7RVqweGaTDmry1pTbOSxdg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/nzyruap_Ra2o1hsH_6nOQA/note_3.0-zh-cn.png)       
        
 占位页面为特殊页面类型，当应用设置后，在一些大屏设备上会和主页默认形成左右分栏的效果，即左边主页，右边占位页。
        
@@ -2128,12 +2128,12 @@ export struct PagePlaceholder {
      
 分栏效果演示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/YLIcL0XWTl26YwQZBlS36w/zh-cn_image_0000002805987310.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Ea6Ye9iEQia3GAy3zaZJ1w/zh-cn_image_0000002838525671.gif)
      
 主页跳转详情页效果演示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/_IToGjnQTDStJt5eOEEyew/zh-cn_image_0000002834466997.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/UKrPaud9TAiwg2_hfmDacQ/zh-cn_image_0000002810525768.gif)
      
 全屏类型页面效果演示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/lBDeZJHPTsioRVA_kCslaQ/zh-cn_image_0000002806147244.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/RQEky3JiSuilCczfGUtUGA/zh-cn_image_0000002838485701.gif)

@@ -43,7 +43,7 @@
 []()[]()
 #### 状态变量变化自动触发UI更新
 
-状态管理框架检测到状态变化时会触发UI更新， 状态变量变化包含观察的对象属性或观察到的数组（或其他内置类型）项的变化：
+状态管理框架检测到状态变化时会触发UI更新， 状态变量变化包含观察的对象属性或观察到的数组（或其他内置类型：Array、Map、Set、Date）项的变化：
  
 
 - 对于V1，具有一层观察能力，可观察第一层对象属性的变化、第一层数据项的变化；
@@ -175,7 +175,7 @@ Button('Change state variable')
 
 如下图所示，展示V1和V2组件状态变量更新差异的流程图，相比V1状态管理，V2状态管理在状态变量变化时，会异步标脏组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/xlM4zF3cTUCc7yEnjYwWUg/zh-cn_image_0000002834464333.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/fKL8lzAESAajTgULu-TmKQ/zh-cn_image_0000002838523019.png)
  
   
 []()[]()

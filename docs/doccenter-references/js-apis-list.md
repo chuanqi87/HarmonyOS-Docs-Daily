@@ -8,7 +8,7 @@ List底层通过单向链表实现，每个节点有一个指向后一个元素�
  
 List和[LinkedList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-linkedlist)相比，LinkedList是双向链表，可以快速地在头尾进行增删，而List是单向链表，不支持双向操作。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/TR_joEf8QqWNxUhGjQjgyQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/wjVnSJT0SeaxQLU1uo4qpA/caution_3.0-zh-cn.png) 
  
 在List中使用[index]的方式获取元素可能导致未定义结果，推荐使用get()方法。
   
@@ -22,11 +22,17 @@ List和[LinkedList](https://developer.huawei.com/consumer/cn/doc/doccenter-refer
 - T：Type，泛型类型参数，可以是任意类型
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/y-Zn-8spT765c35NbdhlZA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/RAdsiqqJT1q3X9AteTiNsg/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+  
+
   
 
   

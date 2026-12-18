@@ -4,7 +4,7 @@
 # line
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ONmOEs5ATMG7I6rYzNWJ1A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/atDMk_edQMWMOP_nahO6xA/note_3.0-zh-cn.png) 
  
 该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -67,4 +67,4 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/TwFTtcAkQM6C4bzN1hSa7A/zh-cn_image_0000002834387613.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/hUuEHBzCToe2CdRITzOhFA/zh-cn_image_0000002810366386.png)

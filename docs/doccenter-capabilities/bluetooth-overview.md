@@ -33,7 +33,7 @@
 
 在蓝牙服务开发过程中，涉及两种维度的地址类型定义。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/P0WBQeZ7SZmECBAJQqoVqA/zh-cn_image_0000002834385489.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/M1_fyAlATIuyoa6f_7icmQ/zh-cn_image_0000002810364276.png)
  
 图1 蓝牙设备地址类型
  

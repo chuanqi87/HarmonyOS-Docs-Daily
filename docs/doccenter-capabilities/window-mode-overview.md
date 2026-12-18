@@ -33,7 +33,7 @@
      
 窗口模式通过[WindowStatusType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-e#windowstatustype11)枚举来描述，该枚举定义了应用窗口在不同场景下的显示状态。开发者可以根据应用需求选择合适的窗口模式，或动态监听窗口模式变化以进行相应的适配处理。下文将详细介绍各个窗口模式的特点、窗口模式变化的感知以及窗口模式策略的配置方式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/AUb6T3LhSRad2glO9I7aEg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ke50NPyoSfOcartK9CLswg/note_3.0-zh-cn.png)       
        
 除了非[自由窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/freeform-window-overview#自由窗口)状态下固定支持主窗口的FULL_SCREEN模式外，其他各种窗口模式需提前配置相应的支持策略后才可触发。
       
@@ -133,7 +133,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/OcXp9LmHQfS0GcvrFPwQ9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/sisF1rV6TtmlarLNu9hgBA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -339,7 +339,7 @@ MAXIMIZE模式仅在[自由窗口](https://developer.huawei.com/consumer/cn/doc/
        
 用户触发：包含通过悬浮窗手势触发、通知消息启动应用、侧边Dock启动应用、顶部横条切换等方式。详细内容可见[智慧多窗简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-window-intro)中“悬浮窗的触发及恢复方式”章节。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/NFb1_2CnRRe6_y67mlARww/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/R7HIAzZARQ2qZrSvpB63DA/note_3.0-zh-cn.png)         
          
 更多关于智慧多窗悬浮窗的信息，请参考[智慧多窗简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-window-intro)。
         
@@ -353,7 +353,7 @@ MAXIMIZE模式仅在[自由窗口](https://developer.huawei.com/consumer/cn/doc/
      
 分屏模式是指应用窗口占据屏幕的某个部分，与另一个窗口同时显示的状态。当前支持应用内分屏及应用间分屏。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/0EfaZFVjT0m1aNYfvKd5RQ/zh-cn_image_0000002834465165.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/6tJeu-7oRAKxc2YCGrssKQ/zh-cn_image_0000002810523954.png)
      
 特点：
      
@@ -431,7 +431,7 @@ MAXIMIZE模式仅在[自由窗口](https://developer.huawei.com/consumer/cn/doc/
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/JBREF3bqT4Ob1-SQVQymvw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/rU-j8qH1QR6xVETnFmGpiQ/note_3.0-zh-cn.png)       
        
         
 -          

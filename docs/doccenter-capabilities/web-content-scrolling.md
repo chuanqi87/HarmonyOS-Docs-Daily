@@ -95,7 +95,7 @@ window.scrollTo(0, 500); // 滚动到某个固定像素位置（如：500px）
      []()[]()     
 #### 点击状态栏回顶
      
-当Web页面处于非顶部状态或向下抛滑时，此时若需返回Web页面顶部，可以使用[backToTop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#backtotop22)方法，开启后通过点击状态栏，打断抛滑并将Web页面滚动到页面顶部。
+从API版本22开始，当Web页面处于非顶部状态或向下抛滑时，此时若需返回Web页面顶部，可以使用[backToTop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#backtotop22)方法，开启后通过点击状态栏，打断抛滑并将Web页面滚动到页面顶部。
      
       
 -        
@@ -160,4 +160,4 @@ struct WebComponent {
 -        
 效果展示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/d67Z9lccQZyccJX2mwy9Kg/zh-cn_image_0000002805985522.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/leqUN5BJTL-QCrQW2p-Opw/zh-cn_image_0000002838523897.gif)

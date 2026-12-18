@@ -6,7 +6,7 @@
 
 当组件获得焦点时，获焦组件触发该事件，用于在焦点切换时灵活控制软键盘的显示与隐藏。系统会根据该事件回调函数返回值，判断是否需要键盘。主要适用于键盘接续场景，帮助开发者避免键盘频繁收起和拉起，优化用户交互体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Nm1nHpArQm21hllPD2VaFQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/3Uoild_4Rxat9Y-Mdrx98g/note_3.0-zh-cn.png) 
  
 
 - 
@@ -135,4 +135,4 @@ struct Index {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/2cWaoMtOQO2Q8jP_NPT7Ig/zh-cn_image_0000002834466765.gif)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/vxby9t-IRq2dzlsaIfz_qg/zh-cn_image_0000002810525540.gif)

@@ -17,7 +17,7 @@ ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内
      []()[]()     
 #### [h2]实现原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/7V5Y7I1kSzS2CinESD-xeA/zh-cn_image_0000002806145558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/oxYJMxHkSPaGfjxvsRYUcw/zh-cn_image_0000002838484029.png)
      
       
 - 长按卡片弹出菜单，此时桌面通过[formConfigAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#配置文件字段说明)字段判断卡片是否支持卡片编辑能力来决定是否显示编辑按钮。
@@ -688,7 +688,7 @@ export class FormData {
 -        
 运行效果如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/SFw2SFacTCK156PufVwVew/zh-cn_image_0000002834385315.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/T7FhEuJKSsyMpLKWghJxvA/zh-cn_image_0000002810364102.gif)
       
      
     
@@ -700,7 +700,7 @@ export class FormData {
      []()[]()     
 #### [h2]实现原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/RJ9x31J6Sf6IZalkU6B48w/zh-cn_image_0000002805985626.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/JakfnAQlSfW95rlJ54ilMw/zh-cn_image_0000002838523999.png)
      
       
 - 长按卡片弹出菜单。桌面通过[formConfigAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#配置文件字段说明)字段判断卡片是否支持卡片编辑能力来决定是否显示编辑按钮。
@@ -1094,4 +1094,4 @@ export class PreferencesUtil {
 -        
 运行效果如下：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/NVtVhAGWQGultXPvPYu9ow/zh-cn_image_0000002834465309.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/iZDo_R9oSYqXdVhot51x-w/zh-cn_image_0000002810524098.gif)

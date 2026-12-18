@@ -1,64 +1,66 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-class)
 
-[]()[]()  
+[]()[]()   
 # 使用JSVM-API接口进行class相关开发
- 
- 
-[]()[]()
+   
+    
+     []()[]()     
 #### 简介
-
+     
 使用JSVM-API接口进行class相关开发，处理JavaScript中的类，例如定义类、构造实例等。
- 
-  
-[]()[]()
+     
+从API版本18开始，支持通过[OH_JSVM_DefineClassWithOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_defineclasswithoptions)定义带选项的JavaScript类。
+    
+    
+     []()[]()     
 #### 基本概念
-
+     
 在使用JSVM-API接口进行class相关开发时，需要理解以下基本概念：
- 
-
+     
+      
 - 类：类是用于创建对象的模板。它提供了一种封装数据和行为的方式，以便于对数据进行处理和操作。类在JavaScript中是建立在原型（prototype）的基础上的，并且还引入了一些类独有的语法和语义。
-
+      
 - 实例：实例是通过类创建具体的对象。类定义了对象的结构和行为，而实例则是类的具体表现。通过实例化类，我们可以访问类中定义的属性和方法，并且每个实例都具有自己的属性值。
-
- 
-  
-[]()[]()
+     
+    
+    
+     []()[]()     
 #### 接口说明
- 
-
-
- | 接口  | 功能说明 
-  
- | OH_JSVM_NewInstance  | 通过给定的构造函数，创建一个实例。 
- 
- | OH_JSVM_GetNewTarget  | 获取函数的元属性new.target。 
- 
- | OH_JSVM_DefineClass  | 用于在JavaScript中定义一个类，并与对应的C类进行封装和交互。它提供了创建类的构造函数、定义属性和方法的能力，支持C和JavaScript之间的数据交互。 
- 
- | OH_JSVM_Wrap  | 在JavaScript对象中封装原生实例。稍后可以使用OH_JSVM_Unwrap()解包原生实例。 
- 
- | OH_JSVM_Unwrap  | 解包先前封装在JavaScript对象中的原生实例。 
- 
- | OH_JSVM_RemoveWrap  | 解包先前封装在JavaScript对象中的原生实例，并释放封装。 
- 
- | OH_JSVM_DefineClassWithOptions  | 定义一个具有给定类名、构造函数、属性和回调处理程序、父类的JavaScript类，并根据传入的DefineClassOptions决定是否需要为所定义的Class设置属性代理、预留internal-field槽位、为class作为函数进行调用时设置函数回调。 
-  
- 
- 
-  
-[]()[]()
+     
+      
+               
+          | 接口          | 功能说明        
+                      
+          | OH_JSVM_NewInstance          | 通过给定的构造函数，创建一个实例。        
+        
+          | OH_JSVM_GetNewTarget          | 获取函数的元属性new.target。        
+        
+          | OH_JSVM_DefineClass          | 用于在JavaScript中定义一个类，并与对应的C类进行封装和交互。它提供了创建类的构造函数、定义属性和方法的能力，支持C和JavaScript之间的数据交互。        
+        
+          | OH_JSVM_Wrap          | 在JavaScript对象中封装原生实例。稍后可以使用OH_JSVM_Unwrap()解包原生实例。        
+        
+          | OH_JSVM_Unwrap          | 解包先前封装在JavaScript对象中的原生实例。        
+        
+          | OH_JSVM_RemoveWrap          | 解包先前封装在JavaScript对象中的原生实例，并释放封装。        
+        
+          | OH_JSVM_DefineClassWithOptions          | 定义一个具有给定类名、构造函数、属性和回调处理程序、父类的JavaScript类，并根据传入的DefineClassOptions决定是否需要为所定义的Class设置属性代理、预留internal-field槽位、为class作为函数进行调用时设置函数回调。        
+             
+     
+    
+    
+     []()[]()     
 #### 使用示例
-
+     
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-process)，本文仅对接口对应C++相关代码进行展示。
- 
-  
-[]()[]()
+    
+    
+     []()[]()     
 #### [h2]OH_JSVM_NewInstance
-
+     
 通过给定的构造函数，构建一个实例。
- 
+     
 cpp部分代码
- 
+     
 ```
 #include <string>
 // ...
@@ -105,9 +107,9 @@ static JSVM_PropertyDescriptor descriptor[] = {
     {"newInstance", nullptr, method++, nullptr, nullptr, nullptr, JSVM_DEFAULT},
 };
 ```
- 
+     
 样例JS
- 
+     
 ```
 const char *srcCallNative = R"JS(
    function Fruit(name) {
@@ -116,29 +118,29 @@ const char *srcCallNative = R"JS(
    newInstance(Fruit, "apple");
 )JS";
 ```
- 
+     
 执行结果
- 
+     
 在LOG中输出下面的结果：
- 
+     
 ```
 NewInstance:{"name":"apple"}
 ```
- 
-  
-[]()[]()
+    
+    
+     []()[]()     
 #### [h2]OH_JSVM_GetNewTarget
-
+     
 用于获取函数的元属性new.target值。在JavaScript中，new.target是一个特殊的元属性，用于检测函数或构造函数是否是通过 'new' 运算符被调用的。
- 
-  
-[]()[]()
+    
+    
+     []()[]()     
 #### [h2]OH_JSVM_DefineClass
-
+     
 用于在JavaScript中定义一个类，并与对应的C类进行封装和交互。它提供了创建类的构造函数、定义属性和方法的能力，以及在C和JavaScript之间进行数据交互的支持。
- 
+     
 cpp部分代码
- 
+     
 ```
 #include <string>
 // ...
@@ -216,19 +218,19 @@ static JSVM_PropertyDescriptor descriptor[] = {
     {"defineClass", nullptr, method++, nullptr, nullptr, nullptr, JSVM_DEFAULT},
 };
 ```
- 
+     
 样例JS
- 
+     
 ```
 const char *srcCallNative = R"JS(
     defineClass();
 )JS";
 ```
- 
+     
 执行结果
- 
+     
 在LOG中输出下面的结果：
- 
+     
 ```
 Create Instance
 
@@ -242,27 +244,27 @@ NAPI MyObject::New newTarget == nullptr
 
 NewInstance:{"name":"lilei"}
 ```
- 
-  
-[]()[]()
+    
+    
+     []()[]()     
 #### [h2]OH_JSVM_Wrap
-
+     
 在JavaScript对象中封装原生实例。稍后可以使用OH_JSVM_Unwrap()解包原生实例。
- 
-  
-[]()[]()
+    
+    
+     []()[]()     
 #### [h2]OH_JSVM_Unwrap
-
+     
 解包JavaScript对象中先前封装的原生实例
- 
-  
-[]()[]()
+    
+    
+     []()[]()     
 #### [h2]OH_JSVM_RemoveWrap
-
+     
 解包先前封装在JavaScript对象中的原生实例并释放封装
- 
+     
 cpp部分代码
- 
+     
 ```
 #include <string>
 // ...
@@ -342,9 +344,9 @@ static JSVM_PropertyDescriptor descriptor[] = {
     {"removeWrap", nullptr, method+1, nullptr, nullptr, nullptr, JSVM_DEFAULT},
 };
 ```
- 
+     
 样例JS
- 
+     
 ```
 const char *srcCallNative = R"JS(
     class Obj {};
@@ -352,11 +354,11 @@ const char *srcCallNative = R"JS(
     removeWrap(new Obj());
 )JS";
 ```
- 
+     
 执行结果
- 
+     
 在LOG中输出下面的结果：
- 
+     
 ```
 JSVM wrap
 
@@ -370,27 +372,27 @@ JSVM OH_JSVM_RemoveWrap success
 
 JSVM deref_item
 ```
- 
-  
-[]()[]()
+    
+    
+     []()[]()     
 #### [h2]OH_JSVM_DefineClassWithOptions
- 
+     
 Note:
-  
+     
 传入的父类class必须是通过OH_JSVM_DefineClass系列接口创建出来的，否则被视为无效参数，返回JSVM_INVALID_ARG错误码。
- 
+     
 目前支持以下的DefineClassOptions：
-  
-
+     
+      
 - JSVM_DEFINE_CLASS_NORMAL: 按正常模式创建Class。默认缺省状态为JSVM_DEFINE_CLASS_NORMAL状态。
-
+      
 - JSVM_DEFINE_CLASS_WITH_COUNT: 为所创建的Class预留inter-field槽位。
-
+      
 - JSVM_DEFINE_CLASS_WITH_PROPERTY_HANDLER: 为所创建的Class设置监听拦截属性以及设置作为函数调用时回调函数。
-
- 
+     
+     
 cpp部分代码
- 
+     
 ```
 #include <string>
 #include <memory>
@@ -558,17 +560,17 @@ static JSVM_PropertyDescriptor descriptor[] = {
     {"testDefineClassWithOptions", nullptr, method++, nullptr, nullptr, nullptr, JSVM_DEFAULT},
 };
 ```
- 
+     
 样例JS
- 
+     
 ```
 const char *srcCallNative = R"JS(testDefineClassWithOptions();)JS";
 ```
- 
+     
 执行结果
- 
+     
 在LOG中输出下面的结果：
- 
+     
 ```
 Run OH_JSVM_DefineClassWithOptions: Success
 ```

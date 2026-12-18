@@ -20,3 +20,6 @@
  
  
 - [@ohos.multimodalAwareness.userStatus (用户状态感知)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-userstatus)
+ 
+ 
+- [@ohos.multimodalAwareness.carAwareness (车辆感知)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-carawareness)

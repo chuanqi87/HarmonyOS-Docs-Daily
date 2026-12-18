@@ -37,16 +37,16 @@
 
 - 通过上架企业私有应用商店（企业MDM应用）在企业内部进行统一分发安装。
 
-- 在搭载鸿蒙电脑专业版、企业版的PC/2in1设备上，[开启离线应用安装开关](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section104506073517)后本地直接安装。
+- 在搭载鸿蒙电脑专业版、企业版的PC/2in1设备上，[开启离线应用安装开关](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section151381643102911)后本地直接安装。
 
-- 设备注册纳管到华为HEM平台，在首次开机时通过[HEM平台批量部署](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section104506073517)。
+- 设备注册纳管到华为HEM平台，在首次开机时通过[HEM平台批量部署](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section151381643102911)。
 
 - 企业应用无法上架华为应用市场进行公开或非公开发布。
 
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/6u4OPsjnQDm36j3651W6yA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/gasaxuuNRq6twoKIy2ZbHA/caution_3.0-zh-cn.png) 
  
 
 - 企业应用仅支持在搭载了[鸿蒙电脑专业版](https://qingyun.huawei.com/harmonyos-computer/harmonyos-enterprise/)、[企业版的“擎云”系列](https://qingyun.huawei.com/products-and-solutions/)设备上分发安装。
@@ -66,7 +66,7 @@
  
 企业类应用可参考[声明权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions)，申请以下权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/hOTBPptdQ7yq6sJrU7P32Q/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/VU9tQvSRRim73lVfHJTnog/caution_3.0-zh-cn.png) 
  
 以下权限不支持自动签名，因此在调试和发布阶段，均需参照[手动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-manual)的步骤，完成手动签名。
   

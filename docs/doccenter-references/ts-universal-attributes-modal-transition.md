@@ -6,7 +6,7 @@
     
 通过bindContentCover属性为组件绑定全屏模态页面，在模态页面显示和隐藏时可通过设置转场参数（ModalTransition或TransitionEffect）显示过渡动效。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/augz2wJwQx2tPcDD4xIlLg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/H8Hp0JPaTmmv_IaS8Bj2EQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -35,7 +35,7 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, type?: ModalTransition
      
 给组件绑定全屏模态页面，通过isShow参数控制模态页面的显示与隐藏。模态页面内容自定义，显示方式可设置无动画转场、上下切换转场以及透明度渐变转场。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/gN1jrhcFTg2FpdITggSaqw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/wf_l4FwqR0OWaAsm1iz7Dw/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -101,7 +101,7 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, options?: ContentCover
      
 给组件绑定全屏模态页面，通过isShow参数控制模态页面的显示与隐藏。模态页面内容与转场方式均可自定义设置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/2PzukNG9SXakw972v-wlfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/XDersvSVRAusBTU-rGe70w/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -325,7 +325,7 @@ struct ModalTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/TEqQlZNHQ0aJIEVO0V-sbQ/zh-cn_image_0000002805987182.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/N-R4jbW3Qz-wO1mRyhjonA/zh-cn_image_0000002838525545.gif)
     
     
      []()[]()     
@@ -441,7 +441,7 @@ struct ModalTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/8-eA41r1TjWNUzvcZbqLAw/zh-cn_image_0000002834466869.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/A8mmefaIQaifRnTgmkdCbQ/zh-cn_image_0000002810525642.gif)
     
     
      []()[]()     
@@ -541,7 +541,7 @@ struct ModalTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/OeY7JvWkT_eMwJmoIXWHUQ/zh-cn_image_0000002806147114.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/fHqubw8HTFSLQAQnXfvTtQ/zh-cn_image_0000002838485575.gif)
     
     
      []()[]()     
@@ -642,7 +642,7 @@ struct ModalTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/kCkjc0ZWTQWtfvbdrciDEg/zh-cn_image_0000002834386875.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/hP0AlYt9RMKQfjJqKf0E4w/zh-cn_image_0000002810365648.gif)
     
     
      []()[]()     
@@ -762,7 +762,7 @@ struct ModalTransitionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/WjWdua-hRNmrk2J-IVmH7w/zh-cn_image_0000002805987184.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/aABI1JhTSASGKfZnFEfYxg/zh-cn_image_0000002838525547.gif)
     
     
      []()[]()     
@@ -827,4 +827,4 @@ struct SafeAreaController {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/oRzl2MyNRUG3i9xLM33mKw/zh-cn_image_0000002834466871.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/TG_DTHqKT7i89HGXf5gbZg/zh-cn_image_0000002810525644.png)

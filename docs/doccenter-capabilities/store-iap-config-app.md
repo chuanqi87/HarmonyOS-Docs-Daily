@@ -31,7 +31,7 @@
 - 
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)平台，在“开发与服务”中选择目标项目，通过“项目设置 > 常规 > 应用”获取目标应用的Client ID。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/rSivllFoQ2-ndobbCh_KPA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Z3j5fYvwRIuoehKbJumEXg/note_3.0-zh-cn.png) 
   
 
 - 
@@ -45,7 +45,7 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/s6yi7knaQHWNnGwnEZv-bQ/zh-cn_image_0000002834465953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/oTDfNsazR7SlWffpAE8DWQ/zh-cn_image_0000002810524736.png)
   
 
 - 

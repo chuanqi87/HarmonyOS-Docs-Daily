@@ -10,7 +10,7 @@
     
 在阅读本文档前，建议开发者对状态管理基本观察能力有基本的了解。建议提前阅读：[@State](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/WMilDCszRTS3uJbBvMCCrg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/yiNpSyLoRoiLppX16b6W8w/note_3.0-zh-cn.png)      
       
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
       
@@ -199,7 +199,7 @@ struct CountModifier {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/XfvUdhDyTG-WsRu42-LB5A/zh-cn_image_0000002834384371.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/RpgVaqrMQLOZzQ6RnDSwSg/zh-cn_image_0000002838483081.gif)
      
 处理步骤：
      
@@ -306,7 +306,7 @@ BasketModifier组件的Button.onClick向BasketModifier shopBasket中添加条目
      
 效果图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/rq9L9FPWQ4a18to20IBpEA/zh-cn_image_0000002805984680.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/YVMD9wUfR0Wb1_Jvc4m-Wg/zh-cn_image_0000002810363154.gif)
     
     
      []()[]()     
@@ -427,7 +427,7 @@ struct ChildComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/_xcbxUR8RV-mhNnDHlqXbg/zh-cn_image_0000002834464367.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/95nyA2V8R0Wq4WU_hjW4MQ/zh-cn_image_0000002838523053.gif)
      
 处理步骤如下：
      
@@ -506,7 +506,7 @@ struct UsePropertyName {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ClEv7N6HQqecPSOqMAk1gw/zh-cn_image_0000002806144616.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/z_plX4M-RNmRVbNPgr1k5w/zh-cn_image_0000002810523148.gif)
      
 处理步骤如下：
      

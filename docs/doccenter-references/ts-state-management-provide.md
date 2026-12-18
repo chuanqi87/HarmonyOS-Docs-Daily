@@ -8,7 +8,7 @@
     
 开发指南参考：[@Provide装饰器和@Consume装饰器：与后代组件双向同步](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-provide-and-consume)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Ghbmh4eKSNCxKNUjyeWJPg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/7LCGoJsWQUK3A8MY2PoAQQ/note_3.0-zh-cn.png)      
       
 本装饰器从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -57,7 +57,7 @@ value缺省时别名为变量名，不允许重写。若此时定义同名@Provi
      []()[]()     
 #### ProvideOptions11+
      
-ProvideOptions是@Provide的选项。允许在同一组件树上通过allowOverride重写同名的@Provide，适用于子组件需要覆盖父组件同名@Provide值的场景，提高了跨层级状态管理的灵活性。具体例子可见[@Provide支持allowOverride参数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-provide-and-consume#provide支持allowoverride参数)。
+ProvideOptions是@Provide的选项。允许在同一组件树上通过allowOverride重写同名的@Provide，适用于子组件需要重写父组件同名@Provide值的场景，提高了跨层级状态管理的灵活性。具体例子可见[@Provide支持allowOverride参数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-provide-and-consume#provide支持allowoverride参数)。
      
 卡片能力： 从API version 11开始，该接口支持在ArkTS卡片中使用。
      

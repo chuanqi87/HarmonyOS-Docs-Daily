@@ -12,7 +12,7 @@ PersistenceV2提供状态变量持久化能力，开发者可以通过connect或
     
 在阅读本文档前，建议提前阅读：[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)，[@ObservedV2和@Trace](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)，配合阅读：[PersistenceV2-API文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#persistencev2)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/rRfGwAPCQGS7YV3vD4dxyg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/92ar3o_AR0KgT7k1tS5A4A/note_3.0-zh-cn.png)      
       
 PersistenceV2从API version 12开始支持。
       
@@ -41,7 +41,7 @@ PersistenceV2继承自[AppStorageV2](https://developer.huawei.com/consumer/cn/do
      
       
 - globalConnect：创建或获取存储的数据。       
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/M-3XorbQTsG3ED348_VHzQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/hY-Chf7oR_yhykNP9U2Srw/note_3.0-zh-cn.png)         
          
           
 -            
@@ -183,7 +183,7 @@ struct Page1 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/vFDCmMFkSAi_arIJleqkOA/zh-cn_image_0000002834464433.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/V59NbuPsQnOSLPa1YtYtKw/zh-cn_image_0000002838523119.gif)
        
         
 - globalConnect在持久化多个相同[集合类型](#globalconnect支持的集合类型)时，需要提供不同的key来区分持久化数据。
@@ -289,7 +289,7 @@ struct Comp {
 }
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/y6sNxssOSt2VRSfDauAO3w/zh-cn_image_0000002806144682.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/aFsmk_NrRWqwcD8ArbMrBg/zh-cn_image_0000002810523214.gif)
          
 如下为globalConnect支持Date类型的持久化示例：
          
@@ -323,7 +323,7 @@ struct Page1 {
 }
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/idjIxSdOTUqQAmK8Xd67oQ/zh-cn_image_0000002834384441.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/LoxTaqEnRT2w_3QLeE5ubQ/zh-cn_image_0000002838483149.gif)
          
 如下为globalConnect支持Number类型作为class子属性的持久化示例：
          
@@ -364,7 +364,7 @@ struct Page1 {
 }
 ```
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/enKHJ6VORKutzgdhCSOK_A/zh-cn_image_0000002805984748.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/GH6PptKOQmGRmkT7_A2f-w/zh-cn_image_0000002810363222.png)
         
        
       
@@ -440,7 +440,7 @@ struct Page1 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/3dHEu0wOTl2gGSMCB_EFaw/zh-cn_image_0000002834464435.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/0qlyCNO4Rm2F2Tj6MmKS-w/zh-cn_image_0000002838523121.png)
       
       
 -        
@@ -743,7 +743,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/RiINq7UpTGKMrrqPNnmfeA/zh-cn_image_0000002806144684.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/nJrkSHFYR5SRRyednDl6IA/zh-cn_image_0000002810523216.gif)
     
     
      []()[]()     
@@ -935,7 +935,7 @@ struct Page2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/UMc88f_vQt2sgxUAb6Va1w/zh-cn_image_0000002834384443.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/eP3OJ3l_Qla6_NrSqAYcrA/zh-cn_image_0000002838483151.gif)
     
     
      []()[]()     
@@ -1100,7 +1100,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/KVc9NV8iSIeiw5IXk4ZDAw/zh-cn_image_0000002805984750.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/xv1bm4MOSVieggwwJqvogA/zh-cn_image_0000002810363224.gif)
     
     
      []()[]()     
@@ -1214,7 +1214,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/v2uTa0P2T1GyAYxUd_En2Q/zh-cn_image_0000002834464437.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/8rsIVY2dTZOhXH4xet_8Rg/zh-cn_image_0000002838523123.png)
      
 ```TypeScript
 // 模块2
@@ -1274,7 +1274,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/uMmw8mfmSneUuXA_kVs4OQ/zh-cn_image_0000002806144686.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/gqDGsQkTT3WTbhRwjm1lUQ/zh-cn_image_0000002810523218.png)
      
 当开发者对newModule使用不同启动方式会有以下现象：
      
@@ -1364,7 +1364,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/nhYHljNnQUSVuTOAPOvf9w/zh-cn_image_0000002834384445.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Ue7xg13BR8SNItFqD8INQA/zh-cn_image_0000002838483153.gif)
      
 起始时，SampleChild中的childInfo变量类型为SampleInfo，正常存储后，将childInfo变量的类型切换为number，并赋值为1，之后再次启动程序，此时会由于存储数据的结构与当前数据的结构不一致，导致数据反序列化失败。此时会通过notifyOnError中写入的回调，将磁盘中存储的旧的序列化数据打印出来。即在Error日志中显示：
      
@@ -1442,7 +1442,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/IclIUuMkSHiYgtMkMytZ5Q/zh-cn_image_0000002805984752.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/5OtiOGTGQ7GUUeBt0SuMSw/zh-cn_image_0000002810363226.gif)
      
 ```TypeScript
 // 迁移到globalConnect
@@ -1526,7 +1526,7 @@ struct Page1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/59Tc6ohiTl2Dfd4hjnk1tw/zh-cn_image_0000002834464439.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/G7sHtQpNQmucM_gEm52aww/zh-cn_image_0000002838523125.gif)
      
 connect向globalConnect迁移，需要将key绑定的value赋值给globalConnect进行存储，之后当自定义组件使用globalConnect连接时，globalConnect绑定的数据即为之前使用connect保存的数据，开发者可以自定义move函数，并将其放在合适位置迁移即可。
     
@@ -1586,11 +1586,11 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/lOM_SaJWTF6YbdpcJCP03w/zh-cn_image_0000002806144688.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/SU61cSewRQeAprC-WvZNXg/zh-cn_image_0000002810523220.png)
      
 下表将结合样例，说明在变更数据结构时会触发notifyOnError的情形。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/8lArBdDqSjGq8KD965Xzcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ei5Jbg37R-CLcw5Y2jyT1A/note_3.0-zh-cn.png)       
        
         
 -          

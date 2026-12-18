@@ -22,9 +22,11 @@ URL是统一资源定位符，本模块提供了常用的工具函数，实现�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/p20cjYhiTLiC8B6xVCYcVA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/GgqiKay2Sz2ZVAkEp1sHxQ/note_3.0-zh-cn.png) 
  
-本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+
+- 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+
   
 
   
@@ -49,7 +51,7 @@ constructor(init?: string[][] | Record<string, string> | string | URLParams)
  
 URLParams的构造函数，用于创建URL参数对象，适用于需要解析、构造或操作URL查询参数的场景。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -100,7 +102,7 @@ append(name: string, value: string): void
  
 将新的键值对插入到查询字符串。与[set](#set9)方法不同，append不会替换已存在的键名对应的值，而是追加一个新的键值对，允许同一键名存在多个值。如需替换已有键值，请使用set方法。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -135,7 +137,7 @@ delete(name: string): void
  
 删除指定名称的所有键值对。如果指定名称不存在，则不做任何操作。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -168,7 +170,7 @@ getAll(name: string): string[]
  
 获取指定名称的所有键对应值的集合。若查找一个不存在的键值对名称时返回值为空数组。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -211,7 +213,7 @@ entries(): IterableIterator<[string, string]>
  
 返回一个迭代器，迭代器的每一项都是一个Array。Array的第一项是name，Array的第二项是value。该方法与[Symbol.iterator]行为一致，均返回键值对的迭代器。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -248,7 +250,7 @@ forEach(callbackFn: (value: string, key: string, searchParams: URLParams) => voi
  
 通过回调函数按照插入顺序遍历URLParams实例对象上的键值对。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -297,13 +299,13 @@ get(name: string): string | null
  
 获取指定名称对应的第一个值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/B2zXbn7XQ3ysEdHXNFgR4A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/EwsE0xj7SF-bxbl3lAoY6w/note_3.0-zh-cn.png) 
  
 若查找一个不存在的键值对名称时返回值为undefined。
   
 
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -344,7 +346,7 @@ has(name: string): boolean
  
 判断一个指定的键名对应的值是否存在。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -389,7 +391,7 @@ set(name: string, value: string): void
  
 如果存在名称为name的键值对，请将第一个键值对的值设置为value并删除所有其他值。如果不存在该键名，则将键值对附加到查询字符串。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -421,7 +423,7 @@ sort(): void
  
 对包含在此对象中的所有键值对进行排序，适用于URL规范化场景（如URL签名、缓存键生成等需要参数顺序一致的场景）。排序顺序是根据键的Unicode代码点。该方法使用稳定的排序算法（保留具有相等键的键值对之间的相对顺序）。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -441,7 +443,7 @@ keys(): IterableIterator<string>
  
 返回一个包含所有键值对的name的迭代器。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -478,7 +480,7 @@ values(): IterableIterator<string>
  
 返回一个包含所有键值对的value的迭代器。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -515,7 +517,7 @@ for (let value of values) {
  
 返回一个迭代器，迭代器的每一项都是一个Array。Array的第一项是name，Array的第二项是value。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -552,7 +554,7 @@ toString(): string
  
 返回序列化为字符串的搜索参数，必要时对字符进行百分比编码。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -595,25 +597,25 @@ console.info(params.toString()); // Output 'fod=1&bard=2&fod=3'
 
  | 名称  | 类型  | 只读  | 可选  | 说明 
   
- | hash  | string  | 否  | 否  | 获取和设置URL的片段部分。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | hash  | string  | 否  | 否  | 获取和设置URL的片段部分。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
- | host  | string  | 否  | 否  | 获取和设置URL的主机部分。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | host  | string  | 否  | 否  | 获取和设置URL的主机部分。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
- | hostname  | string  | 否  | 否  | 获取和设置URL的主机名部分，不带端口。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | hostname  | string  | 否  | 否  | 获取和设置URL的主机名部分，不带端口。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
- | href  | string  | 否  | 否  | 获取和设置序列化的URL。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | href  | string  | 否  | 否  | 获取和设置序列化的URL。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
- | origin  | string  | 是  | 否  | 获取URL源的只读序列化。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | origin  | string  | 是  | 否  | 获取URL源的只读序列化。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
- | password  | string  | 否  | 否  | 获取和设置URL的密码部分。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | password  | string  | 否  | 否  | 获取和设置URL的密码部分。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
- | pathname  | string  | 否  | 否  | 获取和设置URL的路径部分。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | pathname  | string  | 否  | 否  | 获取和设置URL的路径部分。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
- | port  | string  | 否  | 否  | 获取和设置URL的端口部分。当port为当前protocol的默认端口时，port将被解析为空字符串。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | port  | string  | 否  | 否  | 获取和设置URL的端口部分。当port为当前protocol的默认端口时，port将被解析为空字符串。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
- | protocol  | string  | 否  | 否  | 获取和设置URL的协议部分。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | protocol  | string  | 否  | 否  | 获取和设置URL的协议部分。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
- | search  | string  | 否  | 否  | 获取和设置URL的序列化查询部分。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | search  | string  | 否  | 否  | 获取和设置URL的序列化查询部分。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
  | searchParams(deprecated)  | [URLSearchParams](#urlsearchparamsdeprecated)  | 是  | 否  | 
 获取URLSearchParams对象，用于访问URL查询参数。
@@ -621,13 +623,13 @@ console.info(params.toString()); // Output 'fod=1&bard=2&fod=3'
 - 说明： 此属性从API version 7开始支持，从API version 9开始废弃。建议使用params9+替代。
   
  
- | params9+  | [URLParams](#urlparams9)  | 是  | 否  | 获取URLParams对象，用于访问URL查询参数。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | params9+  | [URLParams](#urlparams9)  | 是  | 否  | 获取URLParams对象，用于访问URL查询参数。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
  
- | username  | string  | 否  | 否  | 获取和设置URL的用户名部分。元服务API：从API version 11开始，该接口支持在元服务中使用。 
+ | username  | string  | 否  | 否  | 获取和设置URL的用户名部分。元服务API： 从API version 11开始，该接口支持在元服务中使用。 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/xWUCaKTMQJqMY5N0RFvYzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/CwpFdOFgRBGPW9cowdogrg/note_3.0-zh-cn.png) 
  
 在解析URL字符串时，如果入参中的port内容是当前protocol的默认端口，那么port将被解析为空字符串。默认端口为：
   
@@ -678,7 +680,7 @@ constructor(url: string, base?: string | URL)
  
 URL的构造函数。与[parseURL](#parseurl9)方法功能相同，但parseURL为静态工厂方法，推荐使用parseURL来创建URL对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/PEvE9kUgQlGAIKZ_YR1neQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/3rQtARbJQMyk-Ys40JbuOQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[parseURL9+](#parseurl9)替代。
   
@@ -735,7 +737,7 @@ constructor()
  
 URL的无参构造函数，不建议直接调用。请使用[parseURL](#parseurl9)方法创建URL对象。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -747,7 +749,7 @@ static parseURL(url: string, base?: string | URL): URL
  
 解析URL字符串，返回解析后的URL对象。该对象包含协议、主机、端口、路径和查询参数等URL组成部分。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -787,7 +789,7 @@ static parseURL(url: string, base?: string | URL): URL
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/vehXMyMCTg6_33KIy8CH_A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MoMQbcLTThq86fa2Wz3gRw/note_3.0-zh-cn.png) 
  
 当入参url是相对URL时，调用该接口解析后的URL并不是简单地将入参url和base直接拼接。url内容为相对路径格式时，会相对于base的当前目录进行解析，包括base中path字段最后一个斜杠前的所有路径片段，但不包括其后的部分（参照示例中url1）。url内容为指向根目录的格式时，会相对于 base 的原始地址（origin）进行解析（参照示例中url2）。
   
@@ -830,7 +832,7 @@ toString(): string
  
 将解析过后的URL转化为字符串，返回值与URL的href属性值相同。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -859,7 +861,7 @@ toJSON(): string
  
 将解析过后的URL转化为JSON字符串。
  
-元服务API：从API version 11开始，该接口支持在元服务中使用。
+元服务API： 从API version 11开始，该接口支持在元服务中使用。
  
 系统能力： SystemCapability.Utils.Lang
  
@@ -888,7 +890,7 @@ let result = urlObject.toJSON();
 
 URLSearchParams接口定义了一些处理URL查询字符串的实用方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/gVU5QCLlQt2SPiS7ebs-oA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/zb-yFTiTTUKqm20Eo4X_lA/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams](#urlparams9)替代。
   
@@ -902,7 +904,7 @@ constructor(init?: string[][] | Record<string, string> | string | URLSearchParam
  
 URLSearchParams的构造函数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/WjnTvoDaT86a2JHalgZ8nQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/S2V_frNcRoORz5OE3KhgIw/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.constructor9+](#constructor9)替代。
   
@@ -950,7 +952,7 @@ append(name: string, value: string): void
  
 将新的键值对插入到查询字符串。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/RPkFLU9aTr6xRz1My5E38g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/EN_do-hMRqK0g33CmtftFA/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.append9+](#append9)替代。
   
@@ -986,7 +988,7 @@ delete(name: string): void
  
 删除指定名称的键值对。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/YgjdhZchQiydEp3IduELdg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/2ucYUfYoRV2_agNDR4Hz7w/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.delete9+](#delete9)替代。
   
@@ -1020,7 +1022,7 @@ getAll(name: string): string[]
  
 获取指定名称的所有键对应值的集合。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/9oNfhPwbSVqzg_RPZbadWA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/kE47qw29SGy-FlICE_BuWA/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.getAll9+](#getall9)替代。
   
@@ -1065,7 +1067,7 @@ entries(): IterableIterator<[string, string]>
  
 返回一个迭代器，迭代器的每一项都是一个Array。Array的第一项是name，Array的第二项是value。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/cHt3v1PFQeyn2f9bX7-QyQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Ypn4ThqdRwCnTK_0lOHgOQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.entries9+](#entries9)替代。
   
@@ -1103,7 +1105,7 @@ forEach(callbackFn: (value: string, key: string, searchParams: URLSearchParams) 
  
 通过回调函数来遍历URLSearchParams实例对象上的键值对。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/vPlimLnWRvumVlE1Dqzv1w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/knNompWqTnuJijg9xUK91w/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.forEach9+](#foreach9)替代。
   
@@ -1154,7 +1156,7 @@ get(name: string): string | null
  
 获取指定名称对应的第一个值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/A5wCPPufTMiXVV0VZ6KUUg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/1785zbFTTAuKOkOgSePLUA/note_3.0-zh-cn.png) 
  
 若查找一个不存在的键值对名称时返回值为undefined。从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.get9+](#get9)替代。
   
@@ -1199,7 +1201,7 @@ has(name: string): boolean
  
 判断一个指定的键名对应的值是否存在。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/HMZRT_-STK6kvORW5x1zZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/OxyN8thQSLq0CA0zDWbPBA/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.has9+](#has9)替代。
   
@@ -1243,7 +1245,7 @@ set(name: string, value: string): void
  
 将与name关联的URLSearchParams对象中的值设置为value。如果存在名称为name的键值对，请将第一个键值对的值设置为value并删除所有其他值。如果不是，则将键值对附加到查询字符串。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/PNQslz_cRb65VeQZFKMOew/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/sxEzxtZzSnCHuH6mJA_7UQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.set9+](#set9)替代。
   
@@ -1279,7 +1281,7 @@ sort(): void
  
 对包含在此对象中的所有键值对进行排序。排序顺序是根据键的Unicode代码点。该方法使用稳定的排序算法 （即，将保留具有相等键的键值对之间的相对顺序）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/HJ-D8q2gQwaHmKvM_09AWQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/BBknR8W4QGG7l1q_w26UTA/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.sort9+](#sort9)替代。
   
@@ -1303,7 +1305,7 @@ keys(): IterableIterator<string>
  
 返回一个所有键值对的name的迭代器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/kHmO_QXZTXGtq3DIco2vWw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/IId0resSRSyfkIHUfkzDmQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.keys9+](#keys9)替代。
   
@@ -1341,7 +1343,7 @@ values(): IterableIterator<string>
  
 返回一个所有键值对的value的迭代器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/USui5qCPSZaQjJQdBRBv6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/173l-zWRQ6mLWwKkKjonxQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.values9+](#values9)替代。
   
@@ -1379,7 +1381,7 @@ for (let value of values) {
  
 返回一个迭代器，迭代器的每一项都是一个Array。Array的第一项是name，Array的第二项是value。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ZvlxD5mPS8mK-H-pvWj8Cw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/lecy7jWCRKe93YOga2wBVg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.[Symbol.iterator]9+](#symboliterator9)替代。
   
@@ -1417,7 +1419,7 @@ toString(): string
  
 返回序列化为字符串的搜索参数，必要时对字符进行百分比编码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Pr07CIDySmKTncTVRAK2Qw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/6QegLAo9QlKSqIjoBnNVJQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃，建议使用[URLParams.toString9+](#tostring9)替代。
   

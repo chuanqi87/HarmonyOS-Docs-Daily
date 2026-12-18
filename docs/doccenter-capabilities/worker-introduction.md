@@ -11,7 +11,7 @@ Worker的主要作用是为应用程序提供一个多线程的运行环境，�
      
 图1 Worker运作机制示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/LMkPvKv8TB27_Jd2apcR5A/zh-cn_image_0000002805984540.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/VWJkVCG9SLCvlIYvhYOKQQ/zh-cn_image_0000002810363014.png)
      
 创建Worker的线程称为宿主线程（不局限于主线程，Worker线程也支持创建Worker子线程）。Worker子线程（或Actor线程、工作线程）是Worker自身运行的线程。每个Worker子线程和宿主线程拥有独立的实例，包含独立执行环境、对象、代码段等。因此，启动每个Worker存在一定的内存开销，需要限制Worker子线程的数量。Worker子线程和宿主线程通过消息传递机制通信，利用序列化、引用传递或转移所有权的机制完成命令和数据的交互。
     
@@ -114,7 +114,7 @@ const workerInstance4: worker.ThreadWorker = new worker.ThreadWorker('../../work
      
 例如，下表第二行第四列表示entry模块可以通过写法一加载应用内hsp模块内的Worker线程文件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/56zHFyojT1qoeCBPqR5tqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/1G9qcbGASH6--irEmjGPLw/note_3.0-zh-cn.png)       
        
         
 -          

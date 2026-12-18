@@ -89,6 +89,19 @@ NDK接口仅支持Record级别的延迟复制粘贴。
      
       
 -        
+添加动态链接库。
+       
+```Text
+# CMakeLists.txt中添加以下lib
+target_link_libraries(entry PUBLIC libace_napi.z.so
+    PUBLIC libudmf.so
+    PUBLIC libpasteboard.so
+    PUBLIC libhilog_ndk.z.so
+    PUBLIC ability_access_control.so)
+```
+      
+      
+-        
 引用头文件。
        
 ```

@@ -6,7 +6,7 @@
     
 多选框群组，用于控制多选框全选或取消全选状态。适用于需要批量管理多个Checkbox选择状态的场景，如列表项批量选择、表单全选等，可简化用户操作，提升交互体验。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/WAyNt66TSAOWGl7MRC0orA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/0AWjir77RRe1se1Ry4kwaQ/note_3.0-zh-cn.png)      
       
 该组件从API version 8开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -417,7 +417,7 @@ contentModifier(modifier: Optional<ContentModifier<CheckBoxGroupConfiguration>>)
      
 定制CheckboxGroup内容区的方法。设置该属性时，其他属性设置会失效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/e-X-FLi2TkC9TyyEujZ-wA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/UtKPu3lfR9WLP6UEt4ZRQQ/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -668,7 +668,7 @@ struct CheckboxExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/4_Q0CO88THK2uGYVu-yL9A/zh-cn_image_0000002834387031.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/XfuyeF1jT5exeS26p9uwrw/zh-cn_image_0000002810365804.gif)
     
     
      []()[]()     
@@ -749,7 +749,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3gXwDgyWQ_Cpg7P0nFKI_g/zh-cn_image_0000002805987342.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/olGw0Zy6S-S_JiErl_ymIA/zh-cn_image_0000002838525703.gif)
     
     
      []()[]()     
@@ -873,7 +873,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Gz0YmTWtTTaalexHc-keVQ/zh-cn_image_0000002834467029.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/HQapWUz9R-aO9zaUcDTmYA/zh-cn_image_0000002810525800.gif)
     
     
      []()[]()     
@@ -1033,4 +1033,4 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/X8pjxf5hQfaNI94O97_cpg/zh-cn_image_0000002806147276.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/yC0rC73nRj2URKSE-G5wuA/zh-cn_image_0000002838485733.gif)

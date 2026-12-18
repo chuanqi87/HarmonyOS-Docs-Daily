@@ -15,7 +15,7 @@
      
 华为支付签约页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/X7K68BI9Qu2FYpyFskJ5eA/zh-cn_image_0000002834386301.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/gb6ztDPFSyWJU4LHDu76rA/zh-cn_image_0000002810365080.png)
     
     
      []()[]()     
@@ -23,7 +23,7 @@
      
 开发者通过接入Payment Kit 签约代扣能力，在获取用户签约授权的前提下，可以向用户的华为支付账户发起支付扣款，无需用户输入支付密码就可以优先使用签约的支付方式完成扣款。具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/r9xz-wtpR1SPlaMXsAP_EQ/zh-cn_image_0000002805986612.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/LPFpZ-29SB6c0rDx8RWgZQ/zh-cn_image_0000002838524979.png)
      
       
 -        
@@ -225,7 +225,7 @@ struct Index {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/aHonSr3CQKmxXj7AGKAfww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/WiFpSVAPRhCr0CvdHiCKdg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -245,7 +245,7 @@ struct Index {
      
 支付成功后华为支付服务器会调用开发者提供的回调接口，将签约信息返回给开发者服务器，回调详细信息按商户模式请参见[签约结果回调通知](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-withhold-sign-notify)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/aVl_YQmCS8G9QmvFrHufUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ph3_1jvAS6eJGS39L0Uz9A/note_3.0-zh-cn.png)       
        
 回调接口是开发者调用预签约时的入参字段callbackUrl或签约模板配置的回调地址。
       

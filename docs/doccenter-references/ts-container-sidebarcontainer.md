@@ -6,7 +6,7 @@
     
 提供侧边栏可以显示和隐藏的容器，通过子组件定义侧边栏和内容区，第一个子组件表示侧边栏，第二个子组件表示内容区。支持侧边栏导航布局场景，通过控制按钮或手势切换侧边栏显隐，可提升应用导航效率。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/iN12afg4QqWfkNOrCtTbUw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/_xaHEQI_SkKoLtMX9ZEbkw/note_3.0-zh-cn.png)      
       
 该组件从API version 8开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
      
@@ -17,7 +17,7 @@
      
 可以包含子组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/lb_4rtolS3u-uehqOrJWOQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/aOLe7zv6QZiV1IyTyNN9vw/note_3.0-zh-cn.png)       
        
         
 - 子组件类型：系统组件和自定义组件，不支持渲染控制类型（[if/else](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-ifelse)、[ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)和[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)）。
@@ -209,7 +209,7 @@ false：不显示控制按钮
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/V4aSg8g-Qb6QNrGiPL1wbQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/hWa0ACPiQvWR6b5N8F5ORA/note_3.0-zh-cn.png)       
        
 通过控制按钮切换侧边栏的显隐会触发侧边栏的显示/隐藏动画。
       
@@ -579,7 +579,7 @@ showSideBarWithGesture(value: boolean)
      
 设置是否支持通过手势滑动来显示或隐藏侧边栏。未通过该接口设置时，不支持通过手势滑动显示或隐藏侧边栏。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/wYfXdmHAQ7KN-T8VNXECHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/2ZPGHgJrReqoG4h3ZvT6yw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -719,7 +719,7 @@ API version 9及之前版本：32vp
      
 设置侧边栏控制按钮的图标。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/je8xPhwKSu6puVkXqXkNMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/y7F2MI_FRhi5k0vyLdusTw/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -781,7 +781,7 @@ API version 9及之前版本：32vp
      
 设置分割线的样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/nFkWzOiHRD2ETYOMNnE8ww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/0p928pq0Qhm0Mk2RiLffwA/note_3.0-zh-cn.png)       
        
 针对侧边栏子组件设置[width](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#width)，[height](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#height)时，宽高都不生效。
        
@@ -959,4 +959,4 @@ struct SideBarContainerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/pwfb-P7gTUWezNxWzD_0dg/zh-cn_image_0000002834386921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/KCbjMyDjRw2Xi0tl-htKrw/zh-cn_image_0000002810365694.png)

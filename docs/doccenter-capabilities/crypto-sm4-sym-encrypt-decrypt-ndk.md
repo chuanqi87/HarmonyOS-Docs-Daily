@@ -61,7 +61,7 @@ ECB模式无需设置额外加密参数，创建空的参数对象传入即可�
       
       
 -        
-调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
+调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)、[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)释放申请的内存，销毁对称密钥、Cipher实例和Params。
       
      
      
@@ -218,7 +218,7 @@ end:
       
       
 -        
-调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
+调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)、[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)释放申请的内存，销毁对称密钥、Cipher实例和Params。
       
      
      
@@ -403,7 +403,7 @@ end:
       
       
 -        
-调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
+调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)、[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)释放申请的内存，销毁对称密钥、Cipher实例和Params。
       
      
      
@@ -609,7 +609,7 @@ end:
 -          
 建议开发者对每次update的结果都判断是否为null，并在结果不为null时取出其中的数据进行拼接，形成完整的密文。因为在不同的模式下，update的结果可能会受到不同影响。
          
-1）比如ECB和CBC模式，始终以分组作为基本单位来加密，并输出本次update产生的加密分组结果。即当本次update操作凑满一个分组就输出密文，没有凑满则此次update输出null，将未加密的数据与下次输入的数据拼接凑分组再输出。等到最后doFinal的时候，将未加密的数据，根据指定的填充模式进行填充，再输出剩余加密结果。解密过程中的update同理。
+1）比如ECB和CBC模式，始终以分组作为基本单位来加密，并输出本次update产生的加密分组结果。即当本次update操作凑满一个分组就输出密文，没有凑满则此次update输出null，将未加密的数据与下次输入的数据拼接凑分组再输出。等到最后final的时候，将未加密的数据，根据指定的填充模式进行填充，再输出剩余加密结果。解密过程中的update同理。
          
 2）对于流加密模式（比如CTR和OFB模式），通常密文长度和明文长度相等。
         
@@ -622,7 +622,7 @@ end:
         
 - 由于已使用update传入数据，此处data传入null。
         
-- doFinal输出结果可能为null，在访问具体数据前，需要先判断结果是否为null，避免产生异常。
+- final输出结果可能为null，在访问具体数据前，需要先判断结果是否为null，避免产生异常。
        
       
       
@@ -633,7 +633,7 @@ end:
       
       
 -        
-调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
+调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)、[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)释放申请的内存，销毁对称密钥、Cipher实例和Params。
       
      
      
@@ -658,7 +658,6 @@ end:
 #include "CryptoArchitectureKit/crypto_common.h"
 #include "CryptoArchitectureKit/crypto_sym_cipher.h"
 
-#define OH_CRYPTO_GCM_TAG_LEN 16
 #define OH_CRYPTO_MAX_TEST_DATA_LEN 128
 
 // 参数赋值函数

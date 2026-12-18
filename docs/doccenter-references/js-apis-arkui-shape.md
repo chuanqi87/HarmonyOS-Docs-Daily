@@ -6,7 +6,7 @@
 
 @ohos.arkui.shape模块提供了CircleShape、EllipseShape、PathShape、RectShape等多种形状定义，用于在[clipShape](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sharp-clipping#clipshape12)和[maskShape](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sharp-clipping#maskshape12)接口中传入对应的形状，实现对组件的裁剪和遮罩效果。适用于需要将组件裁剪为圆形、椭圆、矩形等特定形状，或通过形状遮罩实现视觉效果的场景，如头像裁剪、图标遮罩等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/eesoKkAzThm3Px7grTqiRg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/bCbZNKx5SBa5zwRDD4Fe4A/note_3.0-zh-cn.png) 
  
 
 - 
@@ -147,7 +147,7 @@ commands(commands: string): PathShape
  
 设置路径的绘制指令，用于定义PathShape的绘制路径。指令遵循SVG路径数据格式，具体支持的绘制命令请参考[commands](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-drawing-components-path#commands)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/NZFz-mNbQ0qgENvxH7NB2Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/P4QhLBAATSa3F5nkS_IB5A/note_3.0-zh-cn.png) 
  
 
 - 必须设置commands（可通过构造函数PathShapeOptions.commands或本方法设置），PathShape才能在clipShape/maskShape接口中产生可见的裁剪或遮罩效果。
@@ -207,7 +207,7 @@ constructor(options?: RectShapeOptions | RoundRectShapeOptions)
  
 创建RectShape对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/3CrMphc6QlCIHYlvXhsC9A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/p68t6j_TQOamEibIexLJkQ/note_3.0-zh-cn.png) 
  
 
 - 构造函数参数中的radius/radiusWidth/radiusHeight与radius()/radiusWidth()/radiusHeight()方法设置的是同一属性。
@@ -601,7 +601,7 @@ size(size: SizeOptions): T
  
 设置形状的大小，同时设置宽度和高度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/UlyaiZ03SQKoU_m-ccheRw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/kYkSXTjhRvOoXPSqzEvJ7A/note_3.0-zh-cn.png) 
  
 
 - size()等同于同时调用width()和height()设置宽高。
@@ -665,7 +665,7 @@ offset(offset: Position): T
  
 设置相对于组件布局位置的坐标偏移。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/rH8JFYULSWyR-7r_zvvcpg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/obKBSpyET2yIgO55hCbJbQ/note_3.0-zh-cn.png) 
  
 
 - offset()设置相对偏移，position()设置绝对位置，两者定位机制不同。
@@ -814,4 +814,4 @@ struct ShapeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/paFius2gTF2tT5zcJnLe_g/zh-cn_image_0000002805986986.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/t9XU-W9eQJqnPFopXy-4Tg/zh-cn_image_0000002838525349.png)

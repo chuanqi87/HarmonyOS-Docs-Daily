@@ -55,7 +55,7 @@
         
           | [HMS_AREngine_ARFaceGeometry_GetTexCoordSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arfacegeometry_gettexcoordsize)          | 获取人脸Mesh中纹理坐标的大小。        
         
-          | [HMS_AREngine_ARFaceGeometry_GetTriangleCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arfacegeometry_gettrianglecount)          | 获取人脸Mesh中三角形的大小。        
+          | [HMS_AREngine_ARFaceGeometry_GetTriangleCount](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arfacegeometry_gettrianglecount)          | 获取人脸Mesh中三角形的数量。        
         
           | [HMS_AREngine_ARFaceGeometry_GetTriangleLabelsSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arfacegeometry_gettrianglelabelssize)          | 获取人脸Mesh中三角形标签的大小。        
         
@@ -163,7 +163,7 @@ struct ARFace {
      
 ```cpp
 // 创建AR会话。
-HMS_AREngine_ARSession_Create_Human_Perception(nullptr, nullptr, &arSession);
+HMS_AREngine_ARSession_Create_Human_Perception(nullptr, nullptr, &mArSession);
 AREngine_ARConfig *arConfig = nullptr;
 // 创建AR会话配置器。
 HMS_AREngine_ARConfig_Create(mArSession, &arConfig);
@@ -265,7 +265,7 @@ HMS_AREngine_ARFaceGeometry_GetVerticesSize(session, firstFace, &meshVerticesSiz
 LOGD("HMS_AREngine_ARFaceGeometry_GetVerticesSize size=%{public}d", meshVerticesSize);
 const float *meshVertices = nullptr;
 auto ret = HMS_AREngine_ARFaceGeometry_AcquireVertices(session, firstFace, &meshVertices);
-LOGD("HMS_AREngine_ARSceneMesh_AcquireVertexList result=%{public}d", ret);
+LOGD("HMS_AREngine_ARFaceGeometry_AcquireVertices result=%{public}d", ret);
 ```
       
       

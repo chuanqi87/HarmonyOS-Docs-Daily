@@ -18,7 +18,7 @@
 - 方法二：鼠标移到工程目录顶部，单击鼠标右键，选择新建 > 模块，开始创建新模块，此时该模块将创建在工程根目录下。
 
 - 方法三：在工程根目录下创建一个新的文件夹，可在该目录下单击鼠标右键，选择新建 > 模块，开始创建新模块，此时模块将创建在该文件目录下，方便开发者对模块进行分类管理。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/35EXkX0vQKusavCoTo2WrA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/uCzv74Q1QDi8HbNYj6U8fg/note_3.0-zh-cn.png) 
 
 当前暂不支持在AppScope、hvigor、oh_modules、build、以点开头的目录（如：.hvigor、.idea）下通过单击鼠标右键创建模块。
  
@@ -32,7 +32,7 @@
 - 模块名：新增模块的名称，模块名不可与工程名称或工程中其他模块名称相同。
 
 - 模块类型：仅Empty Ability模板存在，可以选择Feature和Entry类型。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/CrAk8SqhTzaCpqTTXgWiGA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Ddm_5ZQIROir0HV2HROgsQ/note_3.0-zh-cn.png) 
 
 同一工程通过新增模块仅支持创建一个Entry模块。如需构建Entry类型模块，可在module.json5文件中修改相应module下的type字段。
  
@@ -52,7 +52,7 @@
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/mhfv5lCFQQKziFmBn_ajRQ/zh-cn_image_0000002798591190.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/IUeqIs4ZTcS7XIq_v0f9Sg/zh-cn_image_0000002838446989.png)
  
 
 - 单击确认，等待创建完成后，可以在工程目录中查看和编辑新增的模块。工程中所包含模块的信息可以在[build-profile.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app)中modules字段进行配置。

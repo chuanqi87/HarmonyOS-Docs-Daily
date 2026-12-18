@@ -64,7 +64,7 @@ export struct CustomKeyboard {
  
 图 1
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7RpFAwKbQIiDIAsBEIjyzg/zh-cn_image_0000002834464763.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/QzzVh9GxQ1W-wGqzsdMrMg/zh-cn_image_0000002838523451.gif)
  
 ```ts
 @Component
@@ -115,7 +115,7 @@ export struct NumberKeyboard {
  
 图 2
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/v08Y4WTgRkuTxCiKsdpb7Q/zh-cn_image_0000002806145014.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/oj4DVe3QQn6Fh8qDadj1GQ/zh-cn_image_0000002810523548.gif)
  
 代码示例如下：
  
@@ -302,7 +302,7 @@ export struct CustomKeyboard {
  
 图 3
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/-SDrVTRFTGKxP8cmRim1Ww/zh-cn_image_0000002834384771.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/9PdfkVBUR_iAmJ6zlhBx6g/zh-cn_image_0000002838483481.gif)
  
 以英文键盘为例，监听EnglishButton的onClick事件，修改状态变量。
  
@@ -351,7 +351,7 @@ export struct TextInputComponent {
  
 图 4
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/RFOo7SfFSzSTZ45Cqe23YA/zh-cn_image_0000002805985078.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ZGcKqv-JRMm18Pgg28B6qA/zh-cn_image_0000002810363554.gif)
  
 获取光标位置：
  
@@ -389,7 +389,7 @@ onChange(value: string) {
  
 图 5
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/cLXmRU2mReu7-dj5L-EZIw/zh-cn_image_0000002834464765.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/4XG8uPPmQuO6gOVvQmWhYg/zh-cn_image_0000002838523453.gif)
  
 ```ts
 onInput(value: string | Resource): string {
@@ -416,7 +416,7 @@ Tab栏点击“123”、“ABC”按钮，this.isCustomKeyboardAttach为true，T
  
 图 6
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/zAAvN6aJQVWepobDJO_yfw/zh-cn_image_0000002806145016.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/bRMPSTovRX2xJQfjF9PdyA/zh-cn_image_0000002810523550.gif)
  
 ```ts
 TextInput({
@@ -440,7 +440,7 @@ TextInput({
  
 图 7
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/XO85RbCSTM-DDQAnz9vWaw/zh-cn_image_0000002834384773.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/JgitCv34Ta6qF5N5ZNWZkg/zh-cn_image_0000002838483483.gif)
  
 ```ts
 TextInput({
@@ -462,7 +462,7 @@ TextInput({
  
 图 8
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/XAiOBgVbQ7SDBcF1eXxL3w/zh-cn_image_0000002805985080.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/k1Fjo8mvRISoV6joGwhLNQ/zh-cn_image_0000002810363556.gif)
  
 监听自定义键盘布局的[onAreaChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-component-area-change-event#onareachange)生命周期，通过newValue.height获取自定义键盘弹出时的高度，根据实际业务场景计算布局避让高度avoidHeight。
  

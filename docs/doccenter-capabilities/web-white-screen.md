@@ -133,7 +133,7 @@ struct WebComponent {
        
 （3）网络里面是否有资源加载时间特别长等。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/mjayHfCiR2-dYXD4tZcWuQ/zh-cn_image_0000002805985572.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/_lbDGgH9T1u3fk7h1TCiAg/zh-cn_image_0000002838523945.png)
       
       
 -        
@@ -522,7 +522,7 @@ css样式height: <number> vh和Web组件大小自适应页面布局存在计算�
      
 下面说明一下Web组件网络加载过程中的关键日志，正常情况下一个Web组件的加载过程应该包含这些关键节点：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/M7QJ4mezSzmjVKjmUT6Sxw/zh-cn_image_0000002834465255.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4ynZqgZ3TVqN_iN2pKDb7Q/zh-cn_image_0000002810524044.png)
      
       
                

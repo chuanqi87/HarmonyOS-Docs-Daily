@@ -9,6 +9,12 @@
 
 HiAppEvent模块提供应用事件打点功能。为应用提供事件打点功能，记录故障、统计、安全、用户行为等运行过程中上报的事件。通过事件信息，可以分析应用程序的运行状态。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/rxOvUDSMTWKqxTKWUbdfDg/caution_3.0-zh-cn.png) 
+ 
+本模块的部分接口涉及I/O操作，调用耗时与设备I/O性能相关，在部分设备上可能耗时较长。为避免阻塞主线程、造成应用卡顿，建议在子线程中调用相关接口。
+  
+
+ 
 系统能力： SystemCapability.HiviewDFX.HiAppEvent
  
 起始版本： 8

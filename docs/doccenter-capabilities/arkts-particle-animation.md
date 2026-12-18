@@ -38,7 +38,7 @@ struct ParticleExample {
 }
 ```
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/nq7L1LH2TFakeUH1ePcGBQ/zh-cn_image_0000002806145192.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/FR_WyuCFSuy_90xISHmlxA/zh-cn_image_0000002810523728.gif)
     
      []()[]()     
 #### 实现粒子发射器
@@ -60,7 +60,7 @@ Particle(...).width(300).height(300).emitter(this.emitterProperties) // 动态�
 // ...
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/OVSjD31mRHaeMYC7G7n3Dg/zh-cn_image_0000002834384949.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/eAmIRGUzRqyX7qQgPjBh3w/zh-cn_image_0000002838483661.gif)
     
     
      []()[]()     
@@ -77,7 +77,7 @@ color: {
 // ...
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/KYgOiDOSQ1SBdY5yU3NGkA/zh-cn_image_0000002805985256.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Eca4sBfERY-b3FM25VYScg/zh-cn_image_0000002810363734.gif)
     
     
      []()[]()     
@@ -103,7 +103,7 @@ color: {
 // ...
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/MKqGxqQ8T6KFsS5hzimMfQ/zh-cn_image_0000002834464943.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/2B7zgDSGTZW4bCDQxIYM8Q/zh-cn_image_0000002838523633.gif)
     
     
      []()[]()     
@@ -160,4 +160,4 @@ Particle({ particles: [
 // ...
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/JYZCshvaS3eDRs85hAdUJQ/zh-cn_image_0000002806145194.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/FYw4fli6Sxmz7JInYt2MZQ/zh-cn_image_0000002810523730.gif)

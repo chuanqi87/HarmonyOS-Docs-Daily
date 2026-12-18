@@ -29,9 +29,9 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
      
 不开启该功能时，ArkWeb内核的播放架构如下所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QpKDBGwmQxuDT-8qTrkTgA/zh-cn_image_0000002834385233.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/EeqKTcT8Rg-UY0fFabJmpg/zh-cn_image_0000002810364020.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/BbZMxXwySgGa8dfQiPNYBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/fIzsvbRQSE2wmrLLZj_MwA/note_3.0-zh-cn.png)       
        
         
 - 上图中1表示ArkWeb内核创建WebMediaPlayer来播放网页中的媒体资源。
@@ -43,9 +43,9 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
      
 开启该功能后，ArkWeb内核的播放架构如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uj2g5jJ2TkOZ2CGxsCQWLQ/zh-cn_image_0000002805985542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/3zKxWdqWQuePmay9IRk50A/zh-cn_image_0000002838523917.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/QrH2F8s6TFGO8mUnlCpErA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/1bSOAWelToaNkc_-Qgk5lg/note_3.0-zh-cn.png)       
        
         
 - 上图中1表示ArkWeb内核创建WebMediaPlayer来播放网页中的媒体资源。
@@ -59,9 +59,9 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
      []()[]()     
 #### [h2]ArkWeb内核与应用的交互
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/SJGitJejRlWur92On8aE6w/zh-cn_image_0000002834465227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/jUki1FSQRwq9QyDI9WdlGw/zh-cn_image_0000002810524016.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/e2KCjE88S7SU3SlezuQtVA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/HpErhb0zRrCpQ34Kh47c5w/note_3.0-zh-cn.png)       
        
         
 - 上图中1的详细说明见[开启接管网页媒体播放](#开启接管网页媒体播放)。

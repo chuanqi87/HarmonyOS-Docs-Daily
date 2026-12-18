@@ -25,7 +25,7 @@
      []()[]()     
 #### 接口说明
      
-详细的接口说明请参考[Preferences接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-preferences)。
+以下是部分接口信息，详细的接口说明请参考[Preferences接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-preferences)。
      
       
                

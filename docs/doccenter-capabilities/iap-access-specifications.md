@@ -19,7 +19,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/aTNHoz2BQtq9iW5x0El5PQ/zh-cn_image_0000002834386119.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/gtOF5DvyTzeUkAuHqY8LbA/zh-cn_image_0000002810364900.png)
  
   
 []()[]()

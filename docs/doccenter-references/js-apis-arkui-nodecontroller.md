@@ -6,7 +6,7 @@
     
 NodeController用于管理自定义节点的创建、显示、更新等操作，并负责将自定义节点挂载到[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)上，适用于需要在页面中动态创建、更新、复用自定义节点的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Sg6TH-m2RHOElsnBMQs4yQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/2NmrUjg6TMmBX-v8eALWLQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -51,7 +51,7 @@ abstract makeNode(uiContext : UIContext): FrameNode | null
      
 或者可以通过NodeController的rebuild()方法触发回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ikyXRI_hRgiSl4DpmJfshA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Z8DXfAdFREKEpIWFkX5E4A/note_3.0-zh-cn.png)       
        
 [NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)不支持跨实例复用。如果出现跨实例复用[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)，传入[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)的[NodeController](#nodecontroller-1)触发[makeNode](#makenode)回调方法时，入参中的[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)对象可能为undefined，此时需要开发者判断该对象是否为undefined，防止后续使用此入参时出现[UIContext无效的JS异常](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-wrong-uicontext-debug#定位uicontext错误问题)。
       
@@ -89,7 +89,7 @@ aboutToAppear?(): void
      
 当NodeController绑定的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)挂载至主节点树时触发此回调。该回调为异步回调，实际执行时机晚于挂载动作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/l4iDutkkQz6GIjJGETv1HA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/4w6Eu_UMSDW78JhZLmoCWw/note_3.0-zh-cn.png)       
        
 回调时机参考[onAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide#onappear)。
       
@@ -107,7 +107,7 @@ aboutToDisappear?(): void
      
 当NodeController绑定的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)从主节点树卸载时触发此回调。该回调为同步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/HTLy4oTMSxC-3VLXT4MgXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/lR5BlDX-SUe9BBt-Vrmwhg/note_3.0-zh-cn.png)       
        
 回调时机参考[onDisAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide#ondisappear)。
       
@@ -125,7 +125,7 @@ onAttach?(): void
      
 当NodeController绑定的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)挂载至主节点树时触发此回调。与[aboutToAppear](#abouttoappear)在同一时机触发（均为NodeContainer挂载至主节点树时），区别在于onAttach为同步回调，aboutToAppear为异步回调，因此onAttach会先于aboutToAppear执行。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/l1ptOTL7RYyBKRMM2nEpDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/dF7OfLfIRkCmkeXa7RKzkw/note_3.0-zh-cn.png)       
        
 回调时机参考[onAttach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide#onattach12)。
       
@@ -143,7 +143,7 @@ onDetach?(): void
      
 当NodeController绑定的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)从主节点树卸载时触发此回调。与[aboutToDisappear](#abouttodisappear)在同一时机触发（均为NodeContainer从主节点树卸载时），两者均为同步回调，框架在卸载流程中先触发onDetach、再触发aboutToDisappear，因此onDetach会先于aboutToDisappear执行。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/b97D6nATRay-TpjxMp34pQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/0hy1QsWfSFu5AgpGLlmvFA/note_3.0-zh-cn.png)       
        
 回调时机参考[onDetach](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide#ondetach12)。
       
@@ -297,7 +297,7 @@ rebuild(): void
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/T6XMZsuZTRqrMxhbLjhCxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/E4rTuhjJTx29IkZQ8RTNww/note_3.0-zh-cn.png)       
        
 由于rebuild方法为应用主动调用的方法，且该操作与UI相关，需要开发者自行保证调用该接口时UI上下文有效，即与绑定的NodeContainer保持UI上下文一致。
        
@@ -383,7 +383,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/x4M_-qnGQlGGx-O6ZLRfTQ/zh-cn_image_0000002834386751.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Ivg7a3SZRA6pwg44pqmlQA/zh-cn_image_0000002810365524.jpg)
     
     
      []()[]()     
@@ -485,4 +485,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/AwTB1m3CRqmdEupDhdcjBQ/zh-cn_image_0000002805987060.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/thVAvB-sSKWeCKololtCtw/zh-cn_image_0000002838525423.jpg)

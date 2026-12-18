@@ -1,58 +1,62 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-execute-tasks)
 
-[]()[]()  
+[]()[]()   
 # 使用JSVM-API接口进行任务队列相关开发
- 
- 
-[]()[]()
+   
+    
+     []()[]()     
 #### 简介
-
+     
 在虚拟机内启动任务队列，检查队列中是否有待处理的微任务。任务队列可由外部事件循环执行。
- 
-  
-[]()[]()
+     
+从API版本18开始，支持通过[OH_JSVM_SetMicrotaskPolicy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_setmicrotaskpolicy)设置虚拟机实例的微任务执行策略。
+    
+    
+     []()[]()     
 #### 基本概念
-
-
+     
+      
 - 任务队列：用于管理异步任务的调度和执行，确保任务按顺序处理。
-
+      
 - 微任务：微任务是一种任务调度机制，主要用于处理那些需要尽快执行的较小任务，它们通常具有较高的优先级。
-
- 
-  
-[]()[]()
+     
+    
+    
+     []()[]()     
 #### 接口说明
- 
-
-
- | 接口  | 功能说明 
-  
- | OH_JSVM_PumpMessageLoop  | 启动任务队列的运行 
- 
- | OH_JSVM_PerformMicrotaskCheckpoint  | 执行任务队列里的微任务 
- 
- | OH_JSVM_SetMicrotaskPolicy  | 设置微任务执行策略 
-  
- 
- 
-  
-[]()[]()
+     
+      
+               
+          | 接口          | 功能说明        
+                      
+          | OH_JSVM_PumpMessageLoop          | 启动任务队列的运行        
+        
+          | OH_JSVM_PerformMicrotaskCheckpoint          | 执行任务队列里的微任务        
+        
+          | OH_JSVM_SetMicrotaskPolicy          | 设置微任务执行策略        
+             
+     
+    
+    
+     []()[]()     
 #### 使用示例
-
+     
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-process)，本文仅展示接口对应的C++相关代码。
- 
-权限要求：Wasm字节码需要应用拥有JIT权限才能执行，可参考[JSVM 申请JIT权限指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-apply-jit-profile)申请对应权限。
- 
-运行限制：当前 JSVM 版本在坚盾守护模式下将禁用 WebAssembly 全部功能模块。开发者需针对此限制进行应用兼容性评估，具体技术规范详见[JSVM 坚盾守护模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-secure-shield-mode)。
- 
-  
-[]()[]()
+     
+权限要求：示例中的WebAssembly.instantiate在API版本26.0.0之前需应用申请JIT权限（ohos.permission.kernel.ALLOW_EXECUTABLE_FORT_MEMORY），无该权限时Promise会被reject；API版本26.0.0起jitless场景下可经解释器执行。申请流程可参考[JSVM申请JIT权限指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-apply-jit-profile)。
+     
+运行限制：坚盾守护模式下WebAssembly的可用性随版本变化，具体技术规范详见[JSVM坚盾守护模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-secure-shield-mode)。
+     
+C接口侧（OH_JSVM_CompileWasmModule 等）的版本化行为与错误码，请参见[使用JSVM-API接口进行WebAssembly模块相关开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-jsvm-about-wasm)。
+    
+    
+     []()[]()     
 #### [h2]OH_JSVM_PumpMessageLoop & OH_JSVM_PerformMicrotaskCheckpoint
-
-启动任务队列，执行任务。
- 
+     
+启动任务队列，执行微任务。
+     
 cpp部分代码：
- 
+     
 ```
 #include <chrono>
 #include <cstring>
@@ -61,7 +65,7 @@ cpp部分代码：
 // 待执行的js代码
 static const char *STR_TASK = R"JS(
     // wasm 字节码 (以add 模块为例)
-    // 以下 wasmBuffer 对应的 wasm 字节码文本格式如下所示，只包含了一个函数 add
+    // 以下 wasmBytes 对应的 wasm 字节码文本格式如下所示，只包含了一个函数 add
     // (module
     //   (func $add (param $lhs i32) (param $rhs i32) (result i32)
     //     local.get $lhs
@@ -160,30 +164,32 @@ static int32_t TestJSVM()
     return 0;
 }
 ```
- 
-预期输出结果：
- 
+     
+预期输出结果（已申请JIT权限，或API版本26.0.0起jitless场景）：
+     
 ```txt
 JSVM API TEST: Called with instance [object Object]
 JSVM API TEST: Called Finally
 ```
- 
-  
-[]()[]()
+     
+未申请JIT权限时（API版本26.0.0之前）Promise被reject，then回调不执行，仅打印 Called Finally。示例未处理该rejection，实际工程需自行添加 .catch() 分支捕获失败原因。
+    
+    
+     []()[]()     
 #### [h2]OH_JSVM_SetMicrotaskPolicy
-
-修改微任务执行策略，通过该接口，用户可以将策略设置为 JSVM_MicrotaskPolicy::JSVM_MICROTASK_EXPLICIT 或 JSVM_MicrotaskPolicy::JSVM_MICROTASK_AUTO。默认模式下，微任务的执行策略为 JSVM_MicrotaskPolicy::JSVM_MICROTASK_AUTO。
- 
+     
+设置微任务执行策略，通过该接口，用户可以将策略设置为JSVM_MicrotaskPolicy::JSVM_MICROTASK_EXPLICIT或JSVM_MicrotaskPolicy::JSVM_MICROTASK_AUTO。默认模式下，微任务的执行策略为JSVM_MicrotaskPolicy::JSVM_MICROTASK_AUTO。
+     
 微任务策略：
- 
-
+     
+      
 - JSVM_MicrotaskPolicy::JSVM_MICROTASK_EXPLICIT ： 微任务在用户调用 OH_JSVM_PerformMicrotaskCheckpoint 后执行
-
+      
 - JSVM_MicrotaskPolicy::JSVM_MICROTASK_AUTO： 微任务在 JS 调用栈为空时自动执行
-
- 
+     
+     
 cpp 部分代码
- 
+     
 ```cpp
 // OH_JSVM_SetMicrotaskPolicy的样例方法
 static int SetMicrotaskPolicy(JSVM_VM vm, JSVM_Env env) {
@@ -268,9 +274,9 @@ static int32_t TestJSVM() {
     return 0;
 }
 ```
- 
+     
 预期输出结果：
- 
+     
 ```txt
 Policy :JSVM_MICROTASK_AUTO, evaluateMicrotask : 1
 Policy: JSVM_MICROTASK_EXPLICIT, evaluateMicrotask before calling OH_JSVM_PerformMicrotaskCheckpoint: 0

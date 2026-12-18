@@ -4,7 +4,7 @@
 # popup
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/pPP-lg86S0eI4kmibceqZg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Lbt7hq_sS1utcBQB5SA3HA/note_3.0-zh-cn.png) 
  
 从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -63,7 +63,7 @@ popup相对于目标元素的位置。可选值为：
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/MzEXTSV0SH-3F98ADdAw0A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/O4Lo7oy-QvWvDmZ-RpRqdA/note_3.0-zh-cn.png) 
  
 
 - 不支持focusable属性。
@@ -81,11 +81,11 @@ popup相对于目标元素的位置。可选值为：
 
  | 名称  | 类型  | 默认值  | 必填  | 描述 
   
- | mask-color  | <color>  | -  | 否  | 遮罩层的颜色，默认值为全透明。 
+ | mask-color  | <color>  | transparent  | 否  | 遮罩层的颜色，默认值为全透明。 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/W1xUpGCsR4mS6caQKKaiiQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Ooad9BvKQgCWTBX5wYzbyg/note_3.0-zh-cn.png) 
  
 
 - 不支持position相关样式。
@@ -123,7 +123,7 @@ popup相对于目标元素的位置。可选值为：
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/wzsOv10MTeK_7FgQSzL5fg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/UMbY8a90Ssyg7pLV8-wgwg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -202,4 +202,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/fR4Q0p-XQUy0F-cYze-l8A/zh-cn_image_0000002834467553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/fph9db8FSIKUoszExnlq1g/zh-cn_image_0000002810526322.png)

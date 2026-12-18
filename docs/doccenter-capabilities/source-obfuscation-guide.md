@@ -57,7 +57,7 @@
   
   混淆过程中涉及的所有配置文件详情，请参阅[混淆配置文件](#混淆配置文件)。首次适配混淆时，建议参照[配置混淆选项](#配置混淆选项)章节进行配置并执行混淆。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/u1ct-GW5R4aRZpRfkNmUnA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/YqqvanH0Rfufu6u9Y86FhA/note_3.0-zh-cn.png) 
   
 
 - 在DevEco Studio 5.0.3.600之前，新建工程默认开启源码混淆，自动对API 10及以上版本的Stage模型进行混淆。
@@ -81,7 +81,7 @@
   
   源码混淆仅支持release编译，不支持debug编译。开启混淆开关后，release编译会进行混淆，debug编译则不会。开发者可参考[指定构建模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-compilation-options-customizing-guide#section192461528194916)查看和修改构建模式。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/mN5_uEErStaio3NzhZAIaA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/_WbZkJaMR3SrISHaMRP6Og/caution_3.0-zh-cn.png) 
   
 release编译支持混淆，而debug编译不支持混淆。若要明确应用行为差异是否由混淆引起，应通过开启或关闭混淆开关进行排查，而不是仅通过切换编译模式。
   
@@ -133,7 +133,7 @@ build-profile.json5配置示例：
 },
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/ceJ9xHI5Tby6Uge7EUimwQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/_K3Ul25LSVmvSJGLDliADA/note_3.0-zh-cn.png) 
   
 如果在consumer-rules.txt文件中配置了[ArkGuard混淆配置选项](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-rule-options)，可能会对依赖了HAR或HSP的主模块产生影响。因此，建议仅在该文件中配置[ArkGuard混淆保留选项](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options)。
   
@@ -145,7 +145,7 @@ obfuscation.txt
   
   不同于以上两种开发者可自行修改的配置文件，obfuscation.txt是在编译构建HAR或HSP时根据consumer-rules.txt和依赖模块的混淆规则文件自动生成的文件，它作为一种编译产物存在于发布的HAR或HSP包中。在其他应用依赖该发布包时，会合并其中的混淆规则应用于当前编译流程。obfuscation.txt内容的生成及合并逻辑请参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation#混淆规则合并策略)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/7uYPIhbcTrKOxsfmflHdzQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/z8v3bAE7QYeo2xsgeRDdJw/note_3.0-zh-cn.png) 
   
 针对三方库中obfuscation.txt文件，只有在模块的oh-package.json5文件中依赖三方库时，三方库中的obfuscation.txt文件才会生效。如果在工程的oh-package.json5文件中进行依赖，则三方库的obfuscation.txt文件不会生效。
   
@@ -263,7 +263,7 @@ console.info(obj002.dynamicPropertyName);// 使用点语法静态访问属性，
 - 系统API白名单文件：systemApiCache.json，该文件记录了SDK中的接口与属性名称，工程源码中与其重名的元素不会被混淆。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/RrT1Imf4SCC9wGt0Yz9WwA/zh-cn_image_0000002834384257.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/uZSFT5OqRtiBevIYPsXZ-Q/zh-cn_image_0000002838482967.png)
   
 
  
@@ -279,4 +279,4 @@ console.info(obj002.dynamicPropertyName);// 使用点语法静态访问属性，
  
 源代码映射信息文件：sourceMaps.map，该文件记录了压缩/转换后的代码到原始源代码之间的映射关系。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/05BnmpaxTBCKfwr1l4KUfg/zh-cn_image_0000002805984566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hrmW2GDNQuiPTweyfbaYKA/zh-cn_image_0000002810363040.png)

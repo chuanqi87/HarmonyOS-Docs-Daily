@@ -21,7 +21,7 @@ Progress(options: {value: number, total?: number, type?: ProgressType})
 Progress({ value: 24, total: 100, type: ProgressType.Linear }) // 创建一个进度总长为100，当前进度值为24的线性进度条
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/26XZTwgsT72eqC618MiMrQ/zh-cn_image_0000002805985132.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/9YSN6TY0RPiONGqGhs7QBw/zh-cn_image_0000002810363608.png)
     
     
      []()[]()     
@@ -33,7 +33,7 @@ Progress有5种可选类型，通过[ProgressType](https://developer.huawei.com/
 -        
 线性样式进度条（默认类型）
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/4BgeixeuRS6dKiTSr_D8fA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/GxzSTNxyRB2RGgEicxiRfA/note_3.0-zh-cn.png)         
          
 从API version 9开始，组件高度大于宽度时，自适应垂直显示；组件高度等于宽度时，保持水平显示。
         
@@ -44,7 +44,7 @@ Progress({ value: 20, total: 100, type: ProgressType.Linear }).width(200).height
 Progress({ value: 20, total: 100, type: ProgressType.Linear }).width(50).height(200)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/QMOWlK6KQgWEJn5LNNSQgA/zh-cn_image_0000002834464819.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/GsTZf7KFT56q_FCJ0_HdyQ/zh-cn_image_0000002838523507.png)
       
       
 -        
@@ -59,7 +59,7 @@ Progress({ value: 40, total: 150, type: ProgressType.Ring }).width(100).height(1
   .style({ strokeWidth: 15})    // 设置strokeWidth进度条宽度为15vp
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/h0Py8VsRSSehON0t6zvzOA/zh-cn_image_0000002806145070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/gStSwxpaTKShGHIBN0ae2g/zh-cn_image_0000002810523604.png)
       
       
 -        
@@ -77,7 +77,7 @@ Progress({ value: 20, total: 150, type: ProgressType.ScaleRing }).width(100).hei
   .style({ strokeWidth: 15, scaleCount: 20, scaleWidth: 3 })    // 设置环形有刻度进度条宽度15vp，总刻度数为20，刻度宽度为3vp
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/stgnZ_y8ST-CSovL-d_gzg/zh-cn_image_0000002834384827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/DElpDj8PQweEY-r_DeEqzw/zh-cn_image_0000002838483537.png)
       
       
 -        
@@ -90,13 +90,13 @@ Progress({ value: 10, total: 150, type: ProgressType.Eclipse }).width(100).heigh
 Progress({ value: 20, total: 150, type: ProgressType.Eclipse }).color(Color.Grey).width(100).height(100)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/lIaubMe9SLWquVg9ubmqNA/zh-cn_image_0000002805985134.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/nDgNgm_PT8-hy1gIa8JHYQ/zh-cn_image_0000002810363610.png)
       
       
 -        
 胶囊样式进度条
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/E8Oh8Yp6Tbin--fiwuepfw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/8YQVcaikQYWoEuvjmuPzTQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -120,7 +120,7 @@ Progress({ value: 20, total: 150, type: ProgressType.Capsule }).width(50).height
 Progress({ value: 50, total: 150, type: ProgressType.Capsule }).width(50).height(100).color(Color.Blue).backgroundColor(Color.Black)
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/kVMbgRL6Q8yZc_TE5F00QQ/zh-cn_image_0000002834464821.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/g-CgF3xGRcij9L4K2UbJ8w/zh-cn_image_0000002838523509.png)
       
      
     
@@ -154,4 +154,4 @@ struct ProgressCase1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/X_LF_MVKQ8210AZHbBj6wA/zh-cn_image_0000002806145072.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/UBuLW1e5Qdi1hlURoUH1Dg/zh-cn_image_0000002810523606.gif)

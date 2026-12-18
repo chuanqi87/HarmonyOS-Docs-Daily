@@ -23,7 +23,7 @@
      
 查询需要用户认证的关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Wi_L36tWSxqVIyrm_Bk3og/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/NxeCoTWzQNaYfoCIEOa4zw/caution_3.0-zh-cn.png)       
        
 下表中“ALIAS”和名称包含“DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
       
@@ -227,7 +227,7 @@ postQuery()参数列表
      []()[]()     
 #### 代码示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/uMDWT-3nTqGQgOL3iYjSqw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/5LjG7P7pQTaVgXMzGYCxmQ/note_3.0-zh-cn.png)       
        
 本模块提供了异步和同步两套接口，以下为异步接口的使用示例，同步接口详见[@ohos.security.asset (关键资产存储服务)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset)。
        
@@ -235,7 +235,7 @@ postQuery()参数列表
       
      
      
-查询别名是demo_alias且需要用户认证的关键资产。示例中引入的@ohos.userIAM.userAuth用法详见userAuth文档中的[start()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#start10)接口。
+查询别名是user_auth_asset且需要用户认证的关键资产。示例中引入的@ohos.userIAM.userAuth用法详见userAuth文档中的[start()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#start10)接口。
      
       
 -        
@@ -342,7 +342,7 @@ export async function queryUserAuthAsset(): Promise<string> {
         // 解析secret。
         let secret: Uint8Array = res[i].get(asset.Tag.SECRET) as Uint8Array;
         // 将Uint8Array转换为string类型。
-        let secretStr: string = arrayToString(secret);
+        let secretStr: string = arrayToString(secret); // 密文变量不在示例代码中使用，实际情况中请根据业务需求使用。
       }
       // step4. 关键资产明文查询成功后，需要调用asset.postQuery进行查询的后置处理。
       postQueryAsset(challenge);

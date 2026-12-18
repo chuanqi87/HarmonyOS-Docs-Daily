@@ -23,7 +23,7 @@ console.info('res = ' + res);
      
 规避方案：暂无。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/oguyyf2bS5C39tFLyTnqtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/FyOY-YAZRRKirwybuYrVGg/note_3.0-zh-cn.png)       
        
 正则匹配\b（单词边界）遇到某些ASCII编码之外的字符时，会将其当成ASCII字符来处理，从而将不是单词边界匹配识别成单词边界。
       
@@ -292,7 +292,7 @@ import { errorManager } from '@kit.AbilityKit';
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/qBadg8NDSh-r3DUh7-Jebg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/bJ2oUi4nRcmirboAFxdcQQ/caution_3.0-zh-cn.png)       
        
 注意必须在Async函数内部，外部无法捕获Async函数内部的异常，外部只能通过errorManager.on()监听。
       
@@ -308,7 +308,7 @@ import { errorManager } from '@kit.AbilityKit';
      
 然后点击DevEco Studio下方HiLog选项卡，输入过滤条件“Throw error:”，即可查看到Async函数内产生的异常信息。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/2D5m1TPAQFCF-qQKO06KKg/zh-cn_image_0000002806144496.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/bU9xNIMRRXGlNaBu_Shi0A/zh-cn_image_0000002810523030.png)
     
     
      []()[]()     
@@ -382,7 +382,7 @@ let res = arr3.map(x => x).flat();
     
     
      []()[]()     
-#### [h2]Proxy的handler对象中key类型与ECMAScript规范定义不一致
+#### Proxy的handler对象中key类型与ECMAScript规范定义不一致
      
 在Proxy对象的handler函数中，对于数字类型的key，ArkTS当前实现是采用保持数字类型不变，但是按照ECMAScript规范，应当转为string类型。
      
@@ -468,7 +468,7 @@ let res = arr3.map(x => x).flat();
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/KcJ2woStQ7iSGPuniPF4ew/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/VhgpQ3BGSvqlz71FS4vXzQ/note_3.0-zh-cn.png)       
        
 上述demo中部分语法，如 "3 in px", "delete px[2]", "Reflect.deleteProperty"，在ets文件中不可用。
       
@@ -476,7 +476,7 @@ let res = arr3.map(x => x).flat();
     
     
      []()[]()     
-#### [h2]JSON.stringify()接口的replacer函数中数组索引的key类型与ECMAScript规范定义不一致
+#### JSON.stringify()接口的replacer函数中数组索引的key类型与ECMAScript规范定义不一致
      
 JSON.stringify()接口的replacer函数中，对于数组索引key的类型，ArkTS当前实现是采用保持数字类型不变，但是按照ECMAScript规范，应当转为string类型。
      

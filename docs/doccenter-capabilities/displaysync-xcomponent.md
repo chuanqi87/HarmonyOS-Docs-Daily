@@ -27,7 +27,7 @@
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Jl9sgAOURdKXQQPxiM4DUQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/QfC0FjQRRyuTUIHDxJS6_g/note_3.0-zh-cn.png)       
        
 本范例是通过Drawing在Native侧实现图形的绘制，并将其呈现在NativeWindow上，具体可参考[使用Drawing实现图形绘制与显示](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/graphic-drawing-overview)。
       
@@ -155,7 +155,7 @@ static void TestCallback(OH_NativeXComponent *component, uint64_t timestamp, uin
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/_X0J4FvRSLKYnrdeNBLfQA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/WPWoTOAEQbG_wDZZzWHDTA/note_3.0-zh-cn.png)         
          
           
 - Callback回调函数运行于UI主线程，故涉及UI线程的耗时操作不应运行于回调函数中，以免影响性能。
@@ -197,7 +197,7 @@ napi_value SampleXComponent::NapiUnregister(napi_env env, napi_callback_info inf
       
       
 -        
-TS层注册和取消注册每帧回调。
+ArkTS层注册和取消注册每帧回调。
        
 ```TypeScript
 Row() {

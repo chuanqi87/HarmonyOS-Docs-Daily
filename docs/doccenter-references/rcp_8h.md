@@ -269,8 +269,6 @@
  
  | typedef size_t(* [Rcp_OnDataReceiveCallbackFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-overview#rcp_ondatareceivecallbackfunc)) (void *usrObject, const char *data)  | 接收到响应正文时调用的回调函数。 
  
- | typedef size_t(* [Rcp_OnBinaryReceiveCallbackFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-overview#rcp_onbinaryreceivecallbackfunc)) (void *usrObject, [Rcp_Buffer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/_rcp___buffer) *buffer)  | 接收到响应正文时调用的回调函数（二进制数据）。 
- 
  | typedef void (* [Rcp_OnStatusCodeReceiveCallbackFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-overview#rcp_onstatuscodereceivecallbackfunc))(void *usrObject, uint32_t statusCode)  | 接收到响应状态码时调用的回调函数。 
  
  | typedef void(* [Rcp_OnProgressCallbackFunc](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-overview#rcp_onprogresscallbackfunc)) (void *usrObject, uint64_t totalSize, uint64_t transferredSize)  | 请求/响应数据传输过程中调用的回调函数。 

@@ -13,7 +13,7 @@
      
 可以通过[TextController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#textcontroller11)提供的[setStyledString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#setstyledstring12)方法，将属性字符串附加到文本组件，并推荐在[onPageShow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#onpageshow)或者文本组件的[onAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide#onappear)回调中触发绑定。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/rxIoyDO_TMSaBxR8VyFoqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/vwTL3D25QH-QVoN8VbDAEg/note_3.0-zh-cn.png)       
        
 在[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-new-lifecycle#abouttoappear)中调用setStyledString方法时，由于该方法运行阶段组件尚未完成创建并成功挂载节点树，因此无法在页面初始化时显示属性字符串。
        
@@ -54,7 +54,7 @@ struct styled_string_demo1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/kKzNMFaBRE-F4wY4bAB79g/zh-cn_image_0000002834464741.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/wUCM14XyR9yUi5HdDp59iA/zh-cn_image_0000002838523429.png)
     
     
      []()[]()     
@@ -116,7 +116,7 @@ struct styled_string_demo2 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/-3mld3LgSoaUoQ0MkCkGhw/zh-cn_image_0000002806144992.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/PFhBN7RARISGlSLWp_dlTQ/zh-cn_image_0000002810523526.png)
       
       
 -        
@@ -159,7 +159,7 @@ struct styled_string_demo3 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/lhAIbJwwQTGLwShOw1eqEg/zh-cn_image_0000002834384749.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/yR_o3FSVS9qTJx9I_8eFRA/zh-cn_image_0000002838483459.png)
       
       
 -        
@@ -225,7 +225,7 @@ struct styled_string_demo4 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/bwsk7crjSr6ChSD0J57-Kw/zh-cn_image_0000002805985056.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/97D8eeYPSa2LTGfPul3ijw/zh-cn_image_0000002810363532.jpg)
       
       
 -        
@@ -265,7 +265,7 @@ struct styled_string_demo5 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/c7Nv2r0GRuqWyiKQXmVNqQ/zh-cn_image_0000002834464743.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/JUy_l9aHQa-WK2m7WGBhdA/zh-cn_image_0000002838523431.png)
       
       
 -        
@@ -306,7 +306,7 @@ struct styled_string_demo6 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/2kBVQEPPRF6izxMAK7iHyA/zh-cn_image_0000002806144994.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/xYDwtMPiTgGsik9mA80ZHg/zh-cn_image_0000002810523528.png)
       
       
 -        
@@ -345,7 +345,7 @@ struct styled_string_demo7 {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/BoVv8CG8SxOIViIDz2RL5A/zh-cn_image_0000002834384751.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/XOCe7jQBS1u8pWa6s6mbAQ/zh-cn_image_0000002838483461.png)
       
      
     
@@ -355,7 +355,7 @@ struct styled_string_demo7 {
      
 可通过[ParagraphStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#paragraphstyle)设置段落样式布局。下图显示了如何分割文本中的段落，段落之间以换行符\n分隔。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Nb8aKCMpRQybGDEAxr4CMg/zh-cn_image_0000002805985058.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/4ArB1Yh9TI2JOsjaXVw3JQ/zh-cn_image_0000002810363534.png)
      
 以下代码示例展示了如何创建ParagraphStyle并应用。如果将ParagraphStyle附加到段落开头、末尾或之间的任何位置，均会应用样式，非段落区间内则不会应用样式。
      
@@ -423,7 +423,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5fBxPgdTRGW8mPjIP3REMA/zh-cn_image_0000002834464745.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/GVMBezUpRTON-MAyjIWXmQ/zh-cn_image_0000002838523433.png)
      
 除了可以在创建属性字符串时就预设样式，也可以后续通过[replaceStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#replacestyle)清空原样式替换新样式，同时需要在附加的文本组件controller上主动触发更新绑定的属性字符串。
      
@@ -511,7 +511,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/sRQfq_sOSOCktgdnDss__w/zh-cn_image_0000002806144996.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/KPnUf_wbTM6Z3IuoUnp-pQ/zh-cn_image_0000002810523530.gif)
     
     
      []()[]()     
@@ -731,7 +731,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/55cbFQgpTe6qaUugkEHutQ/zh-cn_image_0000002834384753.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/fhF8FOz7QHS0sjKenYoy9Q/zh-cn_image_0000002838483463.png)
       
      
     
@@ -743,7 +743,7 @@ struct Index {
      
 以下示例展示了如何将图片和文本附加到同一个[MutableStyledString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#mutablestyledstring)对象上，并实现图文混排。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/mNHhUFwlTKupeJsmV03Fow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/DCchrxF2StedfPiXc0qSGQ/note_3.0-zh-cn.png)       
        
 属性字符串的构造函数[constructor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#constructor)中，当入参value的类型为ImageAttachment或CustomSpan时，styles参数不生效。需要设置styles时，通过[setStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#setstyle)、[insertStyledString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#insertstyledstring)等方法实现。
       
@@ -923,7 +923,7 @@ struct StyledStringImageAttachment {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/wYYKUBCbSHW44Ji3UYQl9g/zh-cn_image_0000002805985060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/k92T82hNQ-KGxwOfmX_SBA/zh-cn_image_0000002810363536.png)
     
     
      []()[]()     
@@ -1084,7 +1084,7 @@ struct StyledStringGestureStyle {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/9BG3mRZaSFCggMkWV0aTnw/zh-cn_image_0000002834464747.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/y6T4NDozRdmvjw2vPgT7uA/zh-cn_image_0000002838523435.gif)
     
     
      []()[]()     
@@ -1184,7 +1184,7 @@ struct StyledStringHtml {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/e3GfALH4SsCQbCM8Qn-QYA/zh-cn_image_0000002806144998.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/G3eSPNzNTzefWK3e0AefqQ/zh-cn_image_0000002810523532.gif)
      
       
 -        
@@ -1259,7 +1259,7 @@ struct HtmlSpanStringDemo {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/6ooLG2hmT6-yE-OfGQl1Kg/zh-cn_image_0000002834384755.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/u270OA_yRiGWvNdMDxUJ0A/zh-cn_image_0000002838483465.gif)
       
      
     
@@ -1432,4 +1432,4 @@ struct StyledStringSceneExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/2tDG3vm9Sm2EwdYQuzCFEA/zh-cn_image_0000002805985062.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/T8QMOabvTnG1hEH6Jke-_g/zh-cn_image_0000002810363538.png)

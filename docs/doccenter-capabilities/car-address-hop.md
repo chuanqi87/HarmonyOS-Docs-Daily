@@ -11,7 +11,7 @@
 
 碰一碰地址流转：用户在手机地址文本页面与车机中控屏指定区域碰一碰后，将手机上的地址数据流转至车机的地图应用，发起地址搜索。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/NtTMUSw8THWHetqyhjHDvg/zh-cn_image_0000002834465555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/lekr5KNiQ1OrkTYmP5De8g/zh-cn_image_0000002810524344.png)
  
   
 []()[]()

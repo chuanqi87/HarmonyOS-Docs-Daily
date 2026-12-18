@@ -8,7 +8,7 @@
     
 在阅读本文档前，建议提前阅读：[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)。常见问题请参考[组件内状态变量常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq-inner-component)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/6f1P6INnTPuqKBYeQw47ug/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/dIZwhis5R4qorTkFlRFxTg/note_3.0-zh-cn.png)      
       
 从API version 12开始，在@ComponentV2装饰的自定义组件中支持使用@Local装饰器。
       
@@ -37,7 +37,7 @@
       
       
 -        
-@Local的观测能力仅限于被装饰的变量本身。当装饰简单类型时，能够观测到对变量的赋值；当装饰对象类型时，仅能观测到对对象整体的赋值；当装饰数组类型时，能观测到数组整体以及数组元素项的变化；当装饰Array、Set、Map、Date等内置类型时，可以观测到通过API调用带来的变化。详见[观察变化](#观察变化)。
+@Local的观测能力仅限于被装饰的变量本身。当装饰简单类型（string，number和boolean）时，能够观测到对变量的赋值；当装饰对象类型时，仅能观测到对对象整体的赋值；当装饰数组类型时，能观测到数组整体以及数组元素项的变化；当装饰Array、Set、Map、Date等内置类型时，可以观测到通过API调用带来的变化。详见[观察变化](#观察变化)。
       
       
 -        
@@ -206,7 +206,7 @@ struct Index {
       
       
 -        
-当装饰简单类型数组时，可以观察到数组整体或数组项的变化。
+当装饰简单类型（string，number和boolean）数组时，可以观察到数组整体或数组项的变化。
        
 ```TypeScript
 @Entry
@@ -308,7 +308,7 @@ struct Index {
       
       
 -        
-当装饰内置类型时，可以观察到变量整体赋值及API调用带来的变化。
+当装饰内置类型（Array、Map、Set、Date）时，可以观察到变量整体赋值及API调用带来的变化。
        
         
                    
@@ -441,7 +441,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ioQ885RLTgWdJBf39n7m0A/zh-cn_image_0000002806144636.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/e0uGLom1SPyOZYPypu0J3A/zh-cn_image_0000002810523168.gif)
     
     
      []()[]()     
@@ -507,7 +507,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/kWkTYoCMRlaAnYa6DZG5gQ/zh-cn_image_0000002834384393.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/z--ggOy6TlyTKeW-pmYLAg/zh-cn_image_0000002838483103.gif)
     
     
      []()[]()     
@@ -565,7 +565,7 @@ struct DatePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Dh_HOYkmRYGfyIl8KYGuVQ/zh-cn_image_0000002805984702.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/9bkZJghxT1a6Cw4sM6HEMA/zh-cn_image_0000002810363176.gif)
     
     
      []()[]()     
@@ -630,7 +630,7 @@ struct MapSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/UFAL2052R2qbHvzzhL8n8Q/zh-cn_image_0000002834464389.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/RiQMqSOJT8KdVuzpPHHcdQ/zh-cn_image_0000002838523075.gif)
     
     
      []()[]()     
@@ -688,7 +688,7 @@ struct SetSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7G4MamwKTam2ps0Rruc8oQ/zh-cn_image_0000002806144638.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UgdtvzlqT4aBbuGTSX2csw/zh-cn_image_0000002810523170.gif)
     
     
      []()[]()     
@@ -728,7 +728,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/-jw2K8iPSvCtf3SE5kyLnA/zh-cn_image_0000002834384395.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/wQQ-MDi6Sm6MO3ExG41DFA/zh-cn_image_0000002838483105.gif)
     
     
      []()[]()     
@@ -778,7 +778,7 @@ struct Index {
      
 上述代码中，开发者预期的动画效果是：绿色矩形从长宽100变为200，字符串从Hello World变为Hello ArkUI。但由于当前animateTo与V2的刷新机制不兼容，执行动画前的额外修改未生效，实际显示的动画效果是：绿色矩形从长宽50变为200，字符串从Hello变为Hello ArkUI。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/8u4YJUjlT6qsW5NdBj7P_g/zh-cn_image_0000002805984704.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/KMHU2iuwSkSfobTCTuWbFQ/zh-cn_image_0000002810363178.gif)
      
 从API version 22开始，可以使用[applySync接口](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-applysync-flushupdates-flushuiupdates)实现预期的显示效果。
      
@@ -824,4 +824,4 @@ struct Index {
      
 原理为使用applySync接口同步刷新闭包函数内的状态变量变化，再执行原来的动画达成预期的效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PNlMloqZTQqYp91gqInZuA/zh-cn_image_0000002834464391.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/dcihRZhaQPupJpGfyDUsFQ/zh-cn_image_0000002838523077.gif)

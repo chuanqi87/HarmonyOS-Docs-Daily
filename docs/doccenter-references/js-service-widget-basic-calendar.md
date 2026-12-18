@@ -6,7 +6,7 @@
 
 日历组件，用于呈现日历界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/fI4YthTkR7qJ_tYC1JFDLQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/mxsJOpcaSaGYlQSIGLcuSw/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -262,4 +262,4 @@ calendardata示例：
  
 4*4卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/aTCWhEtuQBeUm7-F0Jmjxg/zh-cn_image_0000002805988108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/AvKO7Z6XRzmJ4DVvfOGmfQ/zh-cn_image_0000002838526469.png)

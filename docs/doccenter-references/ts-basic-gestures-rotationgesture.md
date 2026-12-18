@@ -6,7 +6,7 @@
 
 用于触发旋转手势，最少需要2指，最多5指，最小角度变化为1度，适用于需要识别用户多指旋转操作并实现旋转类交互的场景。该手势不支持通过触控板双指旋转操作触发。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/FK3oqMFVQDa_-xIRXe18DA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/q5ZRJH5iQq-vk_ZOeYOJjQ/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -83,7 +83,7 @@ RotationGesture(options?: RotationGestureHandlerOptions)
 []()[]()
 #### 事件
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Df1hZLXPSoaUFvBH4KfZXw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/yd5fdetzRvaxqb0ymSxD7A/note_3.0-zh-cn.png) 
  
  在[GestureEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-gesture-common#gestureevent对象说明)的fingerList元素中，手指索引编号与位置相对应，即fingerList[index]的id为index。对于先按下但未参与当前手势触发的手指，fingerList中对应的位置为undefined。建议优先使用fingerInfos。
   
@@ -249,4 +249,4 @@ struct RotationGestureExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/tt1h9fpIS-GyWoyopNW5iQ/zh-cn_image_0000002834386897.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/lESRnTp0QtyIlszQOzH9yg/zh-cn_image_0000002810365670.png)

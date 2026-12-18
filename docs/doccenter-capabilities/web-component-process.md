@@ -6,7 +6,7 @@
     
 ArkWeb是多进程模型，分为应用进程、Web渲染进程、Web GPU进程、Web孵化进程和Foundation进程。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/iSW9bVR5SBORK4rQV_1UYw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/vk9IdT5vTEeLag4A0ya2Zw/note_3.0-zh-cn.png)      
       
 Web内核对内存大小的申请无限制约束。
      
@@ -14,7 +14,7 @@ Web内核对内存大小的申请无限制约束。
     
 图1 ArkWeb进程模型图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/reIIQNR5QLKOZH01-EnVNw/zh-cn_image_0000002834465197.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/14jcHF3tQzKd6N-yxC_SpQ/zh-cn_image_0000002810523986.png)
     
      
 -       

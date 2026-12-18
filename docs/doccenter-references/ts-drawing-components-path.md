@@ -6,7 +6,7 @@
 
 路径绘制组件，根据绘制路径生成封闭的自定义形状，支持通过SVG路径描述规范定义复杂的几何形状。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/j_nM7ahlSTewIjbhsA3kMw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/7mYzf-92Q4qm5pR3Qs8nnw/note_3.0-zh-cn.png) 
  
 该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -93,7 +93,7 @@ Path组件绘制属性的配置对象。
 
 用于描述Path组件绘制属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/1Jo6Yiz3RdeYzU1_ePaB6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/jDSblLShRMqw7XTjLAwA0A/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -362,7 +362,7 @@ struct PathExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/lD3zst9FRlO66RWD6EiBXQ/zh-cn_image_0000002834467347.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/qWJf8cp9QSWtMHv607DbCw/zh-cn_image_0000002810526116.png)
  
   
 []()[]()
@@ -401,7 +401,7 @@ struct PathTypeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/W7oWAgGzTsOv9q1zitaVpA/zh-cn_image_0000002806147592.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/lRvw74rrRVu0l6A1B2uzpQ/zh-cn_image_0000002838486049.png)
  
   
 []()[]()
@@ -444,4 +444,4 @@ struct PathModifierDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/mrnxWfgDRGKpkkNzid4aiQ/zh-cn_image_0000002834387349.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/UCBZgdIlTxiP2qsnzuo85g/zh-cn_image_0000002810366122.png)

@@ -31,7 +31,7 @@
      
 从API version 23开始，DNS解析支持中文转码，支持中文域名与ASCII编码之间的相互转换。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/4LRJjZ8kT1KLbR_60x5Dsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/IDNKci-sT8O7bE7NGzo_Cg/note_3.0-zh-cn.png)       
        
 在本文档的示例中，资源文件中hostName需修改成一个实际的中文域名。
       
@@ -79,7 +79,7 @@ getAddressName(isChange: boolean) {
   this.ipResult = '';
   connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
     if (netHandle.netId === 0) {
-      // 当前没有已连接的网络时，netHandler的netId为0，属于异常场景。可根据实际情况添加处理机制。
+      // 当前没有已连接的网络时，netHandle的netId为0，属于异常场景。可根据实际情况添加处理机制。
       return;
     }
     if (isChange) {

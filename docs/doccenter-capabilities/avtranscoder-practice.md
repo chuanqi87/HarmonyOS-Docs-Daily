@@ -93,13 +93,13 @@
        
 计算过程：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Q_Up_RcEQwuD5Elfu8hUEw/zh-cn_image_0000002806145982.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/5TBL9IKMQJaW_Ty-mgwU8A/zh-cn_image_0000002838484453.png)
        
 分辨率和帧率的系数由以下经验公式计算可得。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/bkKEXZqIRrOB2kymDfJsWA/zh-cn_image_0000002834385743.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/S1dp0qZuT_y1ZXPWyRLsVw/zh-cn_image_0000002810364526.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/hlTe1a2CTtC2ayt3hVqLsQ/zh-cn_image_0000002805986052.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/A8gTPKKKSH-9infV8_XyCw/zh-cn_image_0000002838524423.png)
        
 上述计算帧率的公式y=clip(0.5, 2, x)表示：如果x∈[0.5, 2.0]，取y=x；如果x＜0.5，取y=0.5；如果x＞2.0，取y=2.0。
       

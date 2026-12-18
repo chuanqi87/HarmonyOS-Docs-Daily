@@ -186,12 +186,12 @@ OH_PixelmapNative_Release(pixelMapNative);
                    
             | 图像处理            | 绘制效果          
                             
-            | 原始图像            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/w_aHkYwhTPmtqve9OqsAUg/zh-cn_image_0000002834465875.png)          
+            | 原始图像            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/PU4kok8ZTpK9z0z3HVYtGQ/zh-cn_image_0000002810524660.png)          
           
-            | 添加模糊效果            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/9IoIhTm4QUCqoBWvvVjwAA/zh-cn_image_0000002806146124.png)          
+            | 添加模糊效果            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/e6J5Pne1RuCrE39GbRKzCQ/zh-cn_image_0000002838484593.png)          
           
-            | 添加提亮效果            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/HXejGw_CRLyY6uQVpTfG6Q/zh-cn_image_0000002834385883.png)          
+            | 添加提亮效果            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/tISAE4sKTg2lp_C3cY8C1w/zh-cn_image_0000002810364666.png)          
           
-            | 添加灰度效果            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/2AHDHqVrSpmSfNMQ90xLHQ/zh-cn_image_0000002805986194.png)          
+            | 添加灰度效果            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/9NObFDRzTB2ChR0sPuJpzw/zh-cn_image_0000002838524563.png)          
           
-            | 添加反色效果            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/OfU-htkMSResqpiSVDLgNw/zh-cn_image_0000002834465877.png)
+            | 添加反色效果            | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/xQmibW-iSSKmBBMm0iKp_A/zh-cn_image_0000002810524662.png)

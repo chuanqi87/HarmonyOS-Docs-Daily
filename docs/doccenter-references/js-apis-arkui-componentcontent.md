@@ -10,7 +10,7 @@ ComponentContent表示组件内容的实体封装，其对象支持在非UI组�
     
 ReactiveComponentContent表示组件内容的实体封装，其对象支持在非UI组件中创建与传递。它支持响应式数据自动更新、完整的生命周期管理和组件复用，适用于长列表等需要高性能渲染的场景。其底层使用了ReactiveBuilderNode，具体使用规格参考[ReactiveBuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#reactivebuildernode22)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/r9QVsU2jTWeXedHaXNSnyg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/p_RDKzh7QL6EQgYBjKiQGg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -188,7 +188,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/j66SG6LyQECULt-7QUC0hw/zh-cn_image_0000002805987044.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/tkTzvmYRSHqL3fTkTNHHyA/zh-cn_image_0000002838525407.gif)
     
     
      []()[]()     
@@ -264,7 +264,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Eiop_NTISSKIaCroeObvCw/zh-cn_image_0000002834466729.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/kY5Di8RQRNiRVfjHC3Ch1A/zh-cn_image_0000002810525504.gif)
     
     
      []()[]()     
@@ -476,7 +476,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/u69JFGRrTM60FtLbhqlgiw/zh-cn_image_0000002806146974.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/WJ8VqACNSMC3-0eg8qVJ1w/zh-cn_image_0000002838485437.gif)
      
 从API版本26.0.0开始，ComponentContent中的自定义组件支持V2组件复用。
      
@@ -660,7 +660,7 @@ dispose(): void
      
 立即释放当前ComponentContent对象对[基本概念：实体节点](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-node#基本概念)的引用关系。关于ComponentContent的解绑场景请参见[解除实体节点引用关系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode#解除实体节点引用关系)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/J9zrlZYrSJqL_-CtMYjxWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4rLYvgZcSXmTKltevVd2JA/note_3.0-zh-cn.png)       
        
 当ComponentContent对象调用dispose之后，会与后端实体节点解除引用关系。调用dispose后再次调用该对象的其他接口可能会出现crash或返回默认值，建议在操作节点前通过[isDisposed](#isdisposed20)接口检查其有效性。若前端对象ComponentContent无法释放，容易导致内存泄漏。建议在不再需要操作该ComponentContent对象时，开发者主动调用dispose释放后端节点，以减少引用关系的复杂性，降低内存泄漏的风险。
       
@@ -732,7 +732,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/_jrv6NemQMawhitY1t1rrA/zh-cn_image_0000002834386737.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/tZvjKnSGTOCwr30Or0HCHg/zh-cn_image_0000002810365510.gif)
     
     
      []()[]()     
@@ -746,7 +746,7 @@ updateConfiguration(): void
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/wMUzfr9qRNqF7BP5jikKbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/g6eIoH95S9O0eijmKpVeHA/note_3.0-zh-cn.png)       
        
 updateConfiguration接口用于通知对象更新当前的系统环境变化。
       
@@ -852,7 +852,7 @@ struct FrameNodeTypeTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/YhR-a7bSQPmd0-bdpBJWAA/zh-cn_image_0000002805987046.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/qYS3JqzfRvOlamjjJyYK9Q/zh-cn_image_0000002838525409.gif)
     
     
      []()[]()     
@@ -950,7 +950,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Atg4_rueRBCAGU_d5HQAoA/zh-cn_image_0000002834466731.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/FBW8-ULdQuOptM5eA_9oew/zh-cn_image_0000002810525506.gif)
     
     
      []()[]()     
@@ -960,7 +960,7 @@ inheritFreezeOptions(enabled: boolean): void
      
 设置当前ComponentContent对象是否继承父组件中自定义组件的冻结策略。冻结策略用于控制组件在不活跃状态下是否暂停状态刷新。如果设置继承状态为false，则ComponentContent对象的冻结策略为false。适用于多页面导航（Navigation）等需要对不活跃组件进行冻结管理的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/NsimZN3LQ3enzEn5O-WNng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/CKG4UAk6TVeIb-0YZK65pA/note_3.0-zh-cn.png)       
        
 ComponentContent设置inheritFreezeOptions为true，且父组件为自定义组件、BuilderNode、ComponentContent、ReactiveBuilderNode或ReactiveComponentContent时，会继承父组件的冻结策略。当子组件为自定义组件时，ComponentContent的冻结策略不会传递给该子组件。
       
@@ -1172,7 +1172,7 @@ struct TextBuilder {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ZASl_ZloSM2cOODPNwGOvA/zh-cn_image_0000002806146976.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/pdTg48bXRYKyCvAitKpu9Q/zh-cn_image_0000002838485439.gif)
     
     
      []()[]()     
@@ -1274,7 +1274,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_CaR5LDlQA6NQly2LHsf8A/zh-cn_image_0000002805987044.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Ut_YqNEXQMOW8I0sf4-rfA/zh-cn_image_0000002838525407.gif)
     
     
      []()[]()     
@@ -1490,7 +1490,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/6NEBic4xQDeQIjkzEcVoGA/zh-cn_image_0000002806146974.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/aXiigjLaTOeImcyR5MA-eg/zh-cn_image_0000002838485437.gif)
      
 从API版本26.0.0开始，ReactiveComponentContent中的自定义组件支持V2组件复用。
      
@@ -1674,7 +1674,7 @@ dispose(): void
      
 立即释放当前ReactiveComponentContent对象对[实体节点](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-node#基本概念)的引用关系。关于ReactiveComponentContent的解绑场景请参见[解除实体节点引用关系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode#解除实体节点引用关系)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/T2e-cpolTRKIW-M74cNbCg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/8OhEKg4aQqOtllxo3XJIuw/note_3.0-zh-cn.png)       
        
 ReactiveComponentContent对象调用dispose接口后，会与后端实体节点解除引用关系。调用dispose后再次调用该对象的其他接口可能会出现crash或返回默认值，建议在操作节点前通过[isDisposed](#isdisposed22)接口检查其有效性。若前端ReactiveComponentContent对象无法释放，容易导致内存泄漏。建议开发者在不需要操作该ReactiveComponentContent对象时，主动调用dispose释放后端节点，以减少引用关系的复杂性，降低内存泄漏风险。
       
@@ -1788,7 +1788,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/SohkXTwoTHe5QyYNYsCwmw/zh-cn_image_0000002834386739.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/9RMgGRijTBenml610vGmQA/zh-cn_image_0000002810365512.gif)
     
     
      []()[]()     
@@ -1908,7 +1908,7 @@ struct FrameNodeTypeTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/XuK7HYbgQbKCylkULWO5bw/zh-cn_image_0000002805987046.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bP76YX-jQROi8E74cQGJKA/zh-cn_image_0000002838525409.gif)
     
     
      []()[]()     
@@ -2034,7 +2034,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/SU-7e5LfT2O1Gw6CcV4r1g/zh-cn_image_0000002805987048.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/qDqDb8-wSq628OgdM7La_g/zh-cn_image_0000002838525411.gif)
     
     
      []()[]()     
@@ -2044,7 +2044,7 @@ inheritFreezeOptions(enabled: boolean): void
      
 设置当前ReactiveComponentContent对象是否继承父组件中自定义组件的冻结策略[ComponentOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-parameter#componentoptions)。冻结策略用于控制组件在不活跃状态下是否暂停状态刷新。如果设置继承状态为false，则ReactiveComponentContent对象的冻结策略为false。适用于多页面导航（Navigation）等需要对不活跃组件进行冻结管理的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/A167Fw-mRxCQhkT95PL_Gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/9aOPdrtpQriAQHlR3oXbrg/note_3.0-zh-cn.png)       
        
 ReactiveComponentContent设置inheritFreezeOptions为true，且父组件为自定义组件、BuilderNode、ComponentContent、ReactiveBuilderNode或ReactiveComponentContent时，会继承父组件的冻结策略。当子组件为自定义组件时，ReactiveComponentContent的冻结策略不会传递给该子组件。
       
@@ -2252,7 +2252,7 @@ struct TextBuilder {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/6Q60zL0_TJulN-6xIUearw/zh-cn_image_0000002834466733.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/-9rp_TpQTQSF8NRx-PZ5YQ/zh-cn_image_0000002810525508.gif)
     
     
      []()[]()     
@@ -2404,4 +2404,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/KvjcOoV8QNy8LI1WjGGdKQ/zh-cn_image_0000002806146978.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/kMLaEiaRTPu07t0hXZVngA/zh-cn_image_0000002838485441.gif)

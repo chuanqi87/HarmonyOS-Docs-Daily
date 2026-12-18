@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/luKkx9boQ0KI6VTJ8d4eGg/zh-cn_image_0000002834386095.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/4m6bCZOITZ-iTQ4gbLpkAw/zh-cn_image_0000002810364876.png)
      
       
 -        
@@ -59,7 +59,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ULv9UVQUS6-VlhmwHdFpnA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/7RY-yqonSYyPOzVYcKi4SA/note_3.0-zh-cn.png)       
        
 Mali系列GPU不支持采集GPU性能信息，调用订阅和查询设备状态信息接口时无法获取设备GPU性能信息。
       
@@ -111,7 +111,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
      
 导入相关模块后，需先调用[init()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-gameperformance#gameperformanceinit)接口对游戏场景感知进行初始化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/knwA5ExbRhifirhHGnP8kw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/SQ_uBc6OQ_C_6ddW1xOH1g/note_3.0-zh-cn.png)       
        
 init接口是调用其他接口的前提，如果未初始化或初始化失败，将无法调用其他接口。
       
@@ -284,6 +284,6 @@ try {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tm8-2dOZRGWwwxdG2rBk4Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/bdM5YIHfS1yxN9swpLzwoQ/note_3.0-zh-cn.png)       
        
 查询温度变化趋势需要历史数据作为计算依据，调用该接口时请保证设备已启动至少一分钟，否则会返回1010300003错误。

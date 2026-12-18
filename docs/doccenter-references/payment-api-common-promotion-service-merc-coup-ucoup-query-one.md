@@ -71,7 +71,7 @@ Request Path
 []()[]()
 #### 请求示例
 
-```json
+```http
 GET /api/merchantgrow/v1/merchantcoupon/coupondetail/query/appid/{appId}/user/{openId}/batchno/{batchNo}/coupon/{couponCode}  HTTP/1.1
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bKyECwrVGwwExHtdWTnKc4WvEpfjLzpzKE2/+KYaq1j*********************XSeR8r6X46b7491N1jKg/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSpVV0HwRQCzdGAz53wDkCRLiAEVGDDu6E6KxPAHE0TIkTxHMcUWx*********************szpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
 Content-Type: application/json
@@ -119,7 +119,7 @@ Response Body
 []()[]()
 #### 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

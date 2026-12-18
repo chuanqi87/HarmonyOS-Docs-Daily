@@ -8,9 +8,9 @@
     
 该接口无需用户授权，仅需要确保应用已申请消息通知权限（参见[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)），否则接口将调用失败。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/KHvxIM14Rwi9maizRJGw0Q/zh-cn_image_0000002805985896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/oYZ5YdJhQ8aZ-WMTVk-ehQ/zh-cn_image_0000002838524269.png)
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/qU-adXXBTaS5mLLvh0tjXw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/YauH-oBPS9q0kP6lkDub9A/note_3.0-zh-cn.png)      
       
        
 -         
@@ -49,7 +49,7 @@
      []()[]()     
 #### 向穿戴设备侧发送通知
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/pXBWMvK7S9CmXWYf2hR4AA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/C3c8zwSdTIq4Hn4oOLhKrA/note_3.0-zh-cn.png)       
        
 该接口的调用需要在开发者联盟申请消息通知权限（请参考[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_apply)）。
       

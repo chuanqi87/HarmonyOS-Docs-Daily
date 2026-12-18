@@ -15,13 +15,13 @@
 - 五元组：显示五个控制按钮，如播控中心二级界面会使用五元组进行显示。如下图所示，五元组从左到右显示的位置分别称为4号位、2号位、1号位、3号位、5号位。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/qJq1fXOpTEmxGBPDVRHODQ/zh-cn_image_0000002806145938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/WQ54kwjrQWO3TGIF2hZXEw/zh-cn_image_0000002838484409.png)
  
 
 - 三元组：显示三个控制按钮，如播控中心一级界面会使用三元组进行显示。如下图所示，三元组从左到右显示的位置分别称为2号位、1号位、3号位。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/W3AFeLKiRyWqY0EBBqBNlw/zh-cn_image_0000002834385697.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/aFEBWxMsSTagQ361QR8Zpw/zh-cn_image_0000002810364482.png)
  
 播控中心根据应用设置的[AVSessionType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-t#avsessiontype10)会话类型（本文提到的会话类型均指应用设置的AVSessionType）决定三元组/五元组控制按钮的显示：
  

@@ -6,7 +6,7 @@
     
 为画布绘制组件[CanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-canvasrenderingcontext2d)和[OffscreenCanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-offscreencanvasrenderingcontext2d)提供绘制能力的通用方法。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/2O08A23TTcumc2AgxNAqqA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/tNjDiORgQ8aB6rNvSBqb4Q/note_3.0-zh-cn.png)      
       
        
 -         
@@ -103,7 +103,7 @@ struct FillRect {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/S9zlFAU0R-6sTlenIT3aIg/zh-cn_image_0000002806147560.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/RvTuggexRo6WSqdptBxpaQ/zh-cn_image_0000002838486017.jpg)
     
     
      []()[]()     
@@ -189,7 +189,7 @@ struct StrokeRect {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/4655S7MHSfSPiBCJILqmOA/zh-cn_image_0000002834387317.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/O2nB4rbZTI-jgh8exVCQpA/zh-cn_image_0000002810366090.png)
     
     
      []()[]()     
@@ -277,7 +277,7 @@ struct ClearRect {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/37byhJj2Tkmc1d2tgU7iGQ/zh-cn_image_0000002805987628.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/iZIbLiUMTOyYg-sup42Sww/zh-cn_image_0000002838525989.png)
     
     
      []()[]()     
@@ -364,7 +364,7 @@ struct FillText {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/JXgotb61Ts-8s46QNQaH6g/zh-cn_image_0000002834467317.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/4Om9dy2dQlOn38QdwfmhXQ/zh-cn_image_0000002810526086.png)
     
     
      []()[]()     
@@ -451,7 +451,7 @@ struct StrokeText {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/B3N6sMljRPGv56yol8qkew/zh-cn_image_0000002806147562.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/8ogSgkmoQO6IM8UTdKh2Ow/zh-cn_image_0000002838486019.png)
     
     
      []()[]()     
@@ -523,7 +523,7 @@ struct MeasureText {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/761gSd_pSZWy7LkWwITZIQ/zh-cn_image_0000002834387319.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/uU1K5IhIT2e3tsAbGBJIbQ/zh-cn_image_0000002810366092.jpg)
     
     
      []()[]()     
@@ -574,7 +574,7 @@ struct Stroke {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Pepwz0Z8TXe1y5cyvBtpmg/zh-cn_image_0000002805987630.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/yWDRbVvKRKG-WRqwyCa1Lw/zh-cn_image_0000002838525991.png)
     
     
      []()[]()     
@@ -640,7 +640,7 @@ struct Stroke {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/wwoScmyDTl-7s1T-T91Fbw/zh-cn_image_0000002834467319.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/u_ISiNw1SAW9VGzoWHJ8CQ/zh-cn_image_0000002810526088.png)
     
     
      []()[]()     
@@ -691,7 +691,7 @@ struct BeginPath {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/zf1AjC6WTLGY3qbF1EtVDQ/zh-cn_image_0000002806147564.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ynqZXFWgRcyZlklGwUHh3w/zh-cn_image_0000002838486021.jpg)
     
     
      []()[]()     
@@ -731,7 +731,7 @@ API版本18之前，设置NaN或Infinity时，整条路径不显示；设置null
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/5dMj6OsVRbWn9pY1kD9m4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/WvAlgyitRI6Nuj_cLyHkZg/note_3.0-zh-cn.png)       
        
 API版本18之前，若未执行moveTo接口或moveTo接口传入无效参数，路径以(0,0)为起点。
        
@@ -772,7 +772,7 @@ struct MoveTo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ErU_JB53QG6k4gbP2_a7hw/zh-cn_image_0000002834387321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/cP7_VBpUTqiLANygLwG6kw/zh-cn_image_0000002810366094.png)
     
     
      []()[]()     
@@ -845,7 +845,7 @@ struct LineTo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ww0hv3v0Rb2SgTEo02ZTcQ/zh-cn_image_0000002805987632.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pXiG58GIT8CuzEVEKjRt_A/zh-cn_image_0000002838525993.png)
     
     
      []()[]()     
@@ -896,7 +896,7 @@ struct ClosePath {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/mLuzunKVSJGDl2qo_DDtTw/zh-cn_image_0000002834467321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/aJbPNpRtRf-i8n8BcQ72rg/zh-cn_image_0000002810526090.png)
     
     
      []()[]()     
@@ -956,7 +956,7 @@ createPattern(image: ImageBitmap, repetition: string | null): CanvasPattern | nu
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/4OWkKULwRISLcq8XTMVC0Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/HPfCktTZSQi7fqNMNHevSA/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -994,7 +994,7 @@ struct CreatePattern {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/HBIjoROvS7SzIgvDsMioKQ/zh-cn_image_0000002806147566.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/NLh8Mn9gSY-wP4OWfoa2qA/zh-cn_image_0000002838486023.jpg)
     
     
      []()[]()     
@@ -1120,7 +1120,7 @@ struct BezierCurveTo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/n7oNHYJkQzSxQ7T6NIb8Cw/zh-cn_image_0000002834387323.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/6ufzgo2sR5q75BF6AlQRSw/zh-cn_image_0000002810366096.png)
     
     
      []()[]()     
@@ -1229,7 +1229,7 @@ struct QuadraticCurveTo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/iIFyhmdlSvu7SV0qepvrfQ/zh-cn_image_0000002805987634.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/czxkG0jbT5WGlDplulhKBA/zh-cn_image_0000002838525995.png)
     
     
      []()[]()     
@@ -1333,7 +1333,7 @@ struct Arc {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/MvyqjPzBQVCyiGLjJdlJXw/zh-cn_image_0000002834467323.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/T99M8FHcScGqrPaiZVZuXQ/zh-cn_image_0000002810526092.jpeg)
     
     
      []()[]()     
@@ -1457,7 +1457,7 @@ struct ArcTo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/vlPo-DLQTQ-RmyTL-3CN6g/zh-cn_image_0000002806147568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/U9VxeEy_T5qwmDQb8JoVHg/zh-cn_image_0000002838486025.png)
      
 此示例中，arcTo()创建的圆弧为黑色，圆弧的两条切线为灰色。控制点为红色，起始点为绿色。
      
@@ -1585,7 +1585,7 @@ struct CanvasExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/i8UxHb3BTV6E69CqCuSzBA/zh-cn_image_0000002834387325.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/xQgm3GawRUW_ywlvLoLITQ/zh-cn_image_0000002810366098.jpeg)
     
     
      []()[]()     
@@ -1672,7 +1672,7 @@ struct CanvasExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/WnX-3tzdRf67IEssjgJWbQ/zh-cn_image_0000002805987636.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sKSIi0_6Q-OFuPQxJ-A6xw/zh-cn_image_0000002838525997.jpeg)
     
     
      []()[]()     
@@ -1857,7 +1857,7 @@ struct CanvasExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/11FwjAFUQjWe7yjMLmRXMQ/zh-cn_image_0000002834387305.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/KSGD7DGXRdmf7j1Jfh1s5A/zh-cn_image_0000002810366078.jpeg)
     
     
      []()[]()     
@@ -1923,7 +1923,7 @@ struct Fill {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Uc_XhlujQ4eWigLm67TXHA/zh-cn_image_0000002834467325.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/qFpg1kO8Q9ytDXnTWMW43w/zh-cn_image_0000002810526094.png)
     
     
      []()[]()     
@@ -2003,7 +2003,7 @@ struct Fill {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/lmwFIHM5Qj2j09zmjvR-ZQ/zh-cn_image_0000002806147570.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Nlj9aKKwTdOxVAPsvB7P1A/zh-cn_image_0000002838486027.jpg)
     
     
      []()[]()     
@@ -2071,7 +2071,7 @@ struct Clip {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/zYluwXoxRumLk094FRMvRA/zh-cn_image_0000002834387327.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/XZWtTll6QM6ETEcGE5X-_Q/zh-cn_image_0000002810366100.png)
     
     
      []()[]()     
@@ -2151,7 +2151,7 @@ struct Clip {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/LJGnEWTHTraP9yv30-xHOA/zh-cn_image_0000002805987638.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/faNO2yuqR2ij_Qu4HhKhnQ/zh-cn_image_0000002838525999.jpg)
     
     
      []()[]()     
@@ -2200,7 +2200,7 @@ struct Reset {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/qkw_NcfhSTKqclg2TeOk-g/zh-cn_image_0000002834467327.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Ngd4P0CuTbi4cJClM-q11Q/zh-cn_image_0000002810526096.png)
     
     
      []()[]()     
@@ -2257,7 +2257,7 @@ struct SaveLayer {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/8WCVEgawRVO6yQQuKogNBA/zh-cn_image_0000002806147572.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/vOHPyqNyS8ulDN7wxxEz1g/zh-cn_image_0000002838486029.png)
     
     
      []()[]()     
@@ -2322,7 +2322,7 @@ struct ResetTransform {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/kNa2jeelT0CTyTJpzIHn3Q/zh-cn_image_0000002834387329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ouvhRBjhRiy-UjGd75DXSg/zh-cn_image_0000002810366102.png)
     
     
      []()[]()     
@@ -2385,7 +2385,7 @@ struct Rotate {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Hdvd38orSMKHHosICnrh8A/zh-cn_image_0000002805987640.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/5dCRgZL6QH-rc9Js62d3Xg/zh-cn_image_0000002838526001.png)
     
     
      []()[]()     
@@ -2454,7 +2454,7 @@ struct Scale {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/5tHHcuJSSUSsUQzakpmKXg/zh-cn_image_0000002834467329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/b-RMWmEhQAqju01tjPT-mg/zh-cn_image_0000002810526098.png)
     
     
      []()[]()     
@@ -2470,7 +2470,7 @@ transform方法对应一个变换矩阵，当需要对一个图形进行变换�
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/J0J5f_xnSSKZsr6RETeMlA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/762ccUYGS4WrdMAcp-YWBA/note_3.0-zh-cn.png)       
        
 图形中各个点变换后的坐标可通过下方坐标计算公式计算。
        
@@ -2573,7 +2573,7 @@ struct Transform {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/HxVOmBsGTo22omGRjan7QA/zh-cn_image_0000002806147574.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/kslVKGG0TF2OIMmzRM4-AA/zh-cn_image_0000002838486031.jpg)
     
     
      []()[]()     
@@ -2589,7 +2589,7 @@ setTransform方法使用的参数和transform()方法相同，但setTransform()�
      
 系统能力： SystemCapability.ArkUI.ArkUI.Full
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/QvrQSrsHQCODXcWCloR6gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Rer9xDygStqprppTK2YpLQ/note_3.0-zh-cn.png)       
        
 图形中各个点变换后的坐标可通过下方坐标计算公式计算。
        
@@ -2689,7 +2689,7 @@ struct SetTransform {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/6jwwNI4aSNOb2dbLss-__A/zh-cn_image_0000002834387331.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/K742mQeKRFKto2EmafqNfg/zh-cn_image_0000002810366104.png)
     
     
      []()[]()     
@@ -2768,7 +2768,7 @@ setTransform(transform?: Matrix2D): void
  }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/IT_08zfVQcqGehBEKAteng/zh-cn_image_0000002805987642.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/M0incggZRwyI9vUgLQk7VQ/zh-cn_image_0000002838526003.jpeg)
     
     
      []()[]()     
@@ -2844,7 +2844,7 @@ struct TransFormDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Jr2IbrdLTJmbps-DOLsmXg/zh-cn_image_0000002834467331.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/VvDZIKgjRO2rOB7RieMI-Q/zh-cn_image_0000002810526100.png)
     
     
      []()[]()     
@@ -2916,7 +2916,7 @@ struct Translate {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/RvZ0zkdGS6OsJDUdkb6FJA/zh-cn_image_0000002806147576.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/k4-KF9ysQ7-kWJEYljwAUw/zh-cn_image_0000002838486033.png)
     
     
      []()[]()     
@@ -2964,7 +2964,7 @@ drawImage(image: ImageBitmap | PixelMap, dx: number, dy: number): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/x7ptGcjXRCqHtT40CBwwxQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/qO56ox3PRamIJ_OKo86tiw/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -3000,7 +3000,7 @@ struct DrawImage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Vor6fby6TIiGSi5uvrdZ9g/zh-cn_image_0000002834387333.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/z9BnQe1cQPeZYAwEGRA9GQ/zh-cn_image_0000002810366106.png)
     
     
      []()[]()     
@@ -3064,7 +3064,7 @@ drawImage(image: ImageBitmap | PixelMap, dx: number, dy: number, dw: number, dh:
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/tgD5i_G_SbWdAY97t0tl5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/nVmi78gXQbK4aVHPe3y-jA/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -3100,7 +3100,7 @@ struct DrawImage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/-a7Sn8RPTWSYRT77cj9xlA/zh-cn_image_0000002805987644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/zOA46ejTQ0619j5lNXqhEA/zh-cn_image_0000002838526005.png)
     
     
      []()[]()     
@@ -3204,7 +3204,7 @@ image类型为PixelMap时，API版本18前，默认单位：px；API版本18及�
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/X4MTRlTMQvuwbGwA3ZFy2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/2ROPOibkQI2GMQnmbee0gg/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -3240,7 +3240,7 @@ struct DrawImage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/4iNGPyGPQOqDaM1V5JzBTw/zh-cn_image_0000002834467333.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/0LAQ7SlERBKlEklf6vx9ng/zh-cn_image_0000002810526102.png)
     
     
      []()[]()     
@@ -3392,7 +3392,7 @@ getPixelMap(sx: number, sy: number, sw: number, sh: number): PixelMap
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/9Y92XgkjSy2Og15mG7ry_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/ms92wJM3QT-_NZvVcw1ZFw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3438,7 +3438,7 @@ struct GetPixelMap {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/4-89JfdvTjSzAPYhhmZbFg/zh-cn_image_0000002806147578.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/VjemjiQrR4SpGPl1Tc8ukw/zh-cn_image_0000002838486035.png)
     
     
      []()[]()     
@@ -3534,7 +3534,7 @@ getImageData(sx: number, sy: number, sw: number, sh: number): ImageData
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/xUqSCXrgQPmgmP7NbZRDJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/8AfGGiVyRla2jCud3STS7g/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -3572,7 +3572,7 @@ struct GetImageData {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IZ12G39NSFGZDAsWCHXILQ/zh-cn_image_0000002806147536.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/4sRa-28rSBSYhtu5J_Wjsg/zh-cn_image_0000002838485993.png)
     
     
      []()[]()     
@@ -3656,7 +3656,7 @@ struct PutImageData {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/2w1IThgIRqi_ADfVU38auw/zh-cn_image_0000002834387335.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Vn54aS0CTj-ctOSLgPJAaA/zh-cn_image_0000002810366108.png)
     
     
      []()[]()     
@@ -3772,7 +3772,7 @@ struct PutImageData {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/P6W31t-MTcuIOvpX5SbNVg/zh-cn_image_0000002805987646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/MbgB2N7gTfaimEY6H4O41g/zh-cn_image_0000002838526007.png)
     
     
      []()[]()     
@@ -3836,7 +3836,7 @@ struct SetLineDash {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/6Fupwp9nRXSH02SDv-K9TQ/zh-cn_image_0000002834467335.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Jj_4JyBbRjSooeEkeHQGtA/zh-cn_image_0000002810526104.png)
     
     
      []()[]()     
@@ -3898,7 +3898,7 @@ struct TransferFromImageBitmap {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/UkIOw5qJS-a19i9Md81CIQ/zh-cn_image_0000002806147580.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/E-DsSqF9RkOwwlJDKWAnpw/zh-cn_image_0000002838486037.jpg)
     
     
      []()[]()     
@@ -3970,7 +3970,7 @@ struct OffscreenCanvasGetLineDash {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/UHtekWohSzWXtdPBW7dZBQ/zh-cn_image_0000002834387337.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ii7_BSZVRrK0fJwDPOHhYw/zh-cn_image_0000002810366110.png)
     
     
      []()[]()     
@@ -3980,7 +3980,7 @@ restore(): void
      
 对保存的绘图上下文进行恢复。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/e031RuiLThW2MNYDMVInaw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/2cVIwfcaR-autTafGzfv4A/note_3.0-zh-cn.png)       
        
 当restore()次数未超出save()次数时，从栈中弹出存储的绘制状态并恢复CanvasRenderingContext2D对象的属性、剪切路径和变换矩阵的值。
        
@@ -4030,7 +4030,7 @@ struct CanvasExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/2K2H2XVLT6W67TRuk38TLA/zh-cn_image_0000002805987648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/fLLU0rJnSz2Hr6ZqdBQW4g/zh-cn_image_0000002838526009.png)
     
     
      []()[]()     
@@ -4080,7 +4080,7 @@ struct CanvasExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/VRY9BIMrTBOQcCIhncLRHw/zh-cn_image_0000002805987648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/yPAVB7qsS2axEfBpew2_Kw/zh-cn_image_0000002838526009.png)
     
     
      []()[]()     
@@ -4181,7 +4181,7 @@ struct CreateLinearGradient {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/pTZIWvzcQxmO5ywLaHJC5A/zh-cn_image_0000002834467337.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/R3lyIwBiTsaOouuIGVO3FA/zh-cn_image_0000002810526106.png)
     
     
      []()[]()     
@@ -4298,7 +4298,7 @@ struct CreateRadialGradient {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/HT6s0H0JSCCa_p82EOhPPw/zh-cn_image_0000002806147582.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/HTSypdtcSFyvRP7nBLJ7MQ/zh-cn_image_0000002838486039.png)
     
     
      []()[]()     
@@ -4391,7 +4391,7 @@ struct OffscreenCanvasConicGradientPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/1r2XIk4rQ1-CG4WTRKATpw/zh-cn_image_0000002834387339.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/AY7aZUbyRZayPsH5b60_lw/zh-cn_image_0000002810366112.png)
     
     
      []()[]()     
@@ -4468,7 +4468,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/O6dwB2KqTOqS9IdELWXozA/zh-cn_image_0000002805987650.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/SgWRJ8UyScCqtEyCGJ_j2g/zh-cn_image_0000002838526011.png)
     
     
      []()[]()     

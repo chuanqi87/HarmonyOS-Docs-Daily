@@ -11,7 +11,7 @@
      
 图1 静态图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/zaJqn1whTfyxELAsO8nHWg/zh-cn_image_0000002806146494.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/-vvuxz2RQ_inG6_WNqMvOQ/zh-cn_image_0000002838484961.jpg)
     
     
      []()[]()     
@@ -149,4 +149,4 @@ struct MapStaticDiagramDemo {
        
 图2 调用getMapImage方法获取静态图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/7S-gcwe-Saq1iech-nVJ_g/zh-cn_image_0000002834386253.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/dm_nulFrSv2_1osllXVwEA/zh-cn_image_0000002810365034.jpg)

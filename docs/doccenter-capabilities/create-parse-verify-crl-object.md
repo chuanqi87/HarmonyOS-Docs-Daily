@@ -20,7 +20,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
       
       
 -        
-基于已有的CRL数据，调用[cert.createX509CRL()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509crl11)创建X.509证书吊销列表的对象。
+基于已有的CRL数据，调用[cert.createX509CRL()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509crl11-1)创建X.509证书吊销列表的对象。
       
       
 -        
@@ -40,7 +40,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
       
       
 -        
-基于已有的X.509证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert)创建证书对象。
+基于已有的X.509证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert-1)创建证书对象。
       
       
 -        
@@ -105,7 +105,7 @@ async function crlSample() {
     // 签名验证成功。
     console.info('verify result: success.');
 
-    // 使用certFramework的createX509Cert()方法创建一个X509Cert实例。
+    // 使用cert的createX509Cert()方法创建一个X509Cert实例。
     let certBlob: cert.EncodingBlob = {
       data: textEncoder.encodeInto(certData),
       encodingFormat: cert.EncodingFormat.FORMAT_PEM

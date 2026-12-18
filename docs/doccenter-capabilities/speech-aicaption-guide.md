@@ -11,7 +11,7 @@ AI字幕控件应用广泛，例如在用户不熟悉音频源语言或者静音
      
 本章节将向您介绍如何使用AI字幕组件[AICaptionComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/speech-aicaptioncomponent)和[AICaptionController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/speech-aicaptioncomponent#aicaptioncontroller)展示AI字幕，效果如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/YH15MWxtQFm3HSJD_tH7GA/zh-cn_image_0000002806146824.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/uL1_vwRgTAa-zDDxayHLfg/zh-cn_image_0000002838485289.jpg)
     
     
      []()[]()     

@@ -8,13 +8,13 @@
     
 以下是OE客户端和服务端交互流程：客户端依赖服务端的OE Extension执行文档的嵌入与编辑操作；服务端则负责OE Extension的统一注册与管理。在运行时，服务端依据客户端请求，动态启动相应的OE Extension实例，以响应文档处理需求。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/LY_xUY4hTKuBU8aoN4HiVw/zh-cn_image_0000002805985578.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/oh2a5rFsQp6OpPb8MHXzzQ/zh-cn_image_0000002838523951.jpg)
     
 下图为应用间内容嵌入与协同编辑开发时序图。
     
 客户端和服务端开发步骤详见：[客户端应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-client-guidelines)和[服务端应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-server-guidelines)。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/zZCUZMjBTxeaPyp0oOtDkw/zh-cn_image_0000002834465261.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ELTAhJ99REWYunYzNslNTQ/zh-cn_image_0000002810524050.jpg)
     
      
 - 创建[OE文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe文档)：客户端创建OE文档有三种方式：基于[OEID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oeid)创建OE文档，基于文件创建OE文档，基于[OE格式文件](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/content-embed-kit-terminology#oe格式文件)加载OE文档。

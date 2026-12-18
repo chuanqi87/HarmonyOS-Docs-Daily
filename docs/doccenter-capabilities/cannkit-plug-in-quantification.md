@@ -15,9 +15,9 @@
 
 PTQ和QAT是两种量化参数优化策略，PTQ使用推理工程即可完成量化校准，QAT需要结合训练工程来进行量化感知训练。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/xJDc8rA8Tge1AbiZQ8ZRhQ/zh-cn_image_0000002805986782.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/REj0dacLRnexMR6OIbDrbQ/zh-cn_image_0000002838525149.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/2PxUz8SiTfainlm69ovSjA/zh-cn_image_0000002834466465.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/JLyL73_FS1C7R-GTwtCw2A/zh-cn_image_0000002810525246.gif)
  
   
 []()[]()
@@ -48,7 +48,7 @@ def get_quant_model(model, dopt_config):
  
 量化配置文件配置样例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/XaDPj3_dQHmVcWxcLgY50g/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/wRq-5RB1QPq5Sj6eR6emTQ/caution_3.0-zh-cn.png) 
  
 group_size仅在weight_algo中含“group”时可配置，否则不要配置。group_size需能被该层输入通道数整除，否则量化结构构建时报错。
   
@@ -149,7 +149,7 @@ False
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/LBrFVOCuRXGKnv4HWoBcLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/iBnOfHG1RZ28SIzcL1DBAA/note_3.0-zh-cn.png) 
  
 weight_algo为group_min_max、omni_group_min_max时，权重量化器仅支持Linear层；Conv2d等4D权重算子请将weight_algo配置为min_max或omni_min_max，或将该层quant_strategy配置为float，否则量化结构构建或前向推理时会报错。
   

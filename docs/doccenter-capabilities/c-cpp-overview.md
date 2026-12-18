@@ -19,7 +19,7 @@ HarmonyOS NDK提供业界标准库[libc标准库](https://developer.huawei.com/c
      
 两个库使用不同的C++命名空间。libc++.so使用__h，libc++_shared.so使用__n1。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/EzqlmJ2XT7644LXri2S31Q/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Y2F06G9YS0ef56GbHZBF4g/caution_3.0-zh-cn.png)       
        
 系统和应用的C++标准库不能混用。Native API接口只能是C接口，用于隔离C++运行环境。如果HAR包中的libc++_shared.so版本不同于应用，可能导致不兼容问题。解决方法是使用相同SDK版本更新HAR包。
       
@@ -65,7 +65,7 @@ app ns：应用启动时创建的ns，它的搜索路径一般是应用的安装
 - app ns能访问ndk ns的全部so，不能访问default ns的so。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/XA6WSAfEQaSUBnLChYtBTA/zh-cn_image_0000002806146844.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/-JLZIgwJSySi5MyClo6RXg/zh-cn_image_0000002838485309.png)
     
     
      []()[]()     
@@ -82,7 +82,7 @@ SET(CMAKE_BUILD_WITH_INSTALL_RPATH TRUE)
 SET(CMAKE_INSTALL_RPATH "\${ORIGIN}/module")
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/fWNJZWDTS0-r3Rgd7RcvyA/zh-cn_image_0000002834386605.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/XBZeXlhSQ3epm87NwPjfpw/zh-cn_image_0000002810365382.png)
     
     
      []()[]()     

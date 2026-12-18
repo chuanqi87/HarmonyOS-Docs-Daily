@@ -13,19 +13,19 @@
 -        
 碰一碰导航流转：用户在手机地图的指定页面中（地图选点页面、规划路线页面、驾车导航页面），与车机中控屏指定区域碰一碰后，将手机上的导航数据流转至车机。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/hHC-3PrNRwuomIJMCBXU9Q/zh-cn_image_0000002834465553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/v2w-78lpS1aEji7opccvNQ/zh-cn_image_0000002810524342.png)
       
       
 -        
 上车导航自动流转：用户使用手机地图应用发起驾车导航后上车，手机上的导航数据会自动流转至车机。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/gBDk92uLSOizJgazXx_HRw/zh-cn_image_0000002806145804.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/fm2LQpZISeC5_rF7KYXBDA/zh-cn_image_0000002838484275.png)
       
       
 -        
 车内导航自动流转：用户在车内，使用手机地图应用发起驾车导航，手机上的导航数据会自动流转至车机。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/kyRoTVLeT2OrBur35DvO3g/zh-cn_image_0000002834385561.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/VE89ZJ5sTVeVn7wp8hcDOw/zh-cn_image_0000002810364348.png)
       
      
     
@@ -69,7 +69,7 @@ SmartMobilityEvent事件名（eventName）取值如下：
      []()[]()     
 #### 开发流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ypGNfcjOT02zaK1gfYKIIA/zh-cn_image_0000002805985872.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/J4YS939tRPmFnkxLbbNt6A/zh-cn_image_0000002838524245.png)
     
     
      []()[]()     

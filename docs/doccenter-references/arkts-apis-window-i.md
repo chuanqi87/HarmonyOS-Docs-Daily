@@ -4,7 +4,7 @@
 # Interfaces (其他)
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/273sy-gwTtifC_z0A5Wn9Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/cJ_TZCzYQMSt7IM843gq_g/note_3.0-zh-cn.png)      
       
        
 -         
@@ -221,7 +221,7 @@ HarmonyOS各设备不支持此能力。
      
 窗口矩形区域。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/z1JaFo70RieT8HkP85fy6g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/hHv-TiiKRZSN95MAT7hM6Q/note_3.0-zh-cn.png)       
        
 与[RectInVP](#rectinvp23)相比，Rect使用像素（px）作为单位，适用于需要精确控制像素的场景；RectInVP使用虚拟像素作为单位，能够自动适配不同屏幕密度，更推荐在大多数UI场景中使用。
       
@@ -299,11 +299,11 @@ HarmonyOS各设备不支持此能力。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/b9MV9nYQQFeqZHvvlXzt3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/_R73e7psREGX8HATt-AFgA/note_3.0-zh-cn.png)       
        
 示意图展示了leftRect、topRect、rightRect、bottomRect的含义。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/z81-kSOEQe6t_A4FuYXjqg/zh-cn_image_0000002834466751.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/XusXJENkTD21346ctRntNA/zh-cn_image_0000002810525526.png)
       
      
     
@@ -725,7 +725,7 @@ HarmonyOS各设备不支持此能力。
      
 系统能力： SystemCapability.Window.SessionManager
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/z4ILYn0mRJ-IStqYfctrsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/IR6EeDIeRqyrUfIA8j9gfw/note_3.0-zh-cn.png)       
        
 针对maxWidth、maxHeight、minWidth、minHeight属性：
        

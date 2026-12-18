@@ -9,7 +9,7 @@
 
 WebGL的全称为Web Graphics Library（网页图形库），主要用于交互式渲染2D图形。目前HarmonyOS中使用的WebGL是基于OpenGL裁剪的OpenGL ES，可以在HTML5的Canvas元素对象中使用，无需使用插件，支持跨平台。WebGL程序是由JavaScript代码组成的，其中使用的API可以利用用户设备提供的GPU硬件完成图形渲染和加速。更多信息请参考[WebGL™标准](https://registry.khronos.org/webgl/specs/latest/1.0/)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/VzlY_J2BSlGq249hCL1Uvg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/3QFe5cwWQRGIAlgRkQSy2g/note_3.0-zh-cn.png) 
  
 目前该功能仅支持使用兼容JS的类Web开发范式开发。
   
@@ -435,4 +435,4 @@ export { drawScene };
  
 最终实现效果示意如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/3p224JDtTvGZFrZScXj-_g/zh-cn_image_0000002834385139.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/px504qEpRM23d0Th_bzjlQ/zh-cn_image_0000002810363926.png)

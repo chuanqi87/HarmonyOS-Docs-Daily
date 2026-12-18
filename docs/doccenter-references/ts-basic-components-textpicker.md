@@ -6,7 +6,7 @@
     
 滑动选择文本、图片或图文混排内容的组件，用户可以按需创建单列数据选择器、多列非联动数据选择器和多列联动数据选择器，适用于需要用户从预设选项中选择数据的场景，如日期选择、地区选择、配置项设置等。组件支持循环滚动、自定义文本样式、分割线样式、渐隐效果、选择项高度调整、触控反馈、表冠灵敏度设置等特性，提供流畅的滑动交互体验和灵活的数据展示方式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/jSSH08gRTLSW3nfFFUJRIA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/vn0Lw5iHSb2uBOfR_BkImA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -395,7 +395,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/LZPzbYyJRmerMdgStwZjuQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Ow9grpopSvGRt3ZbUMeuVA/note_3.0-zh-cn.png)       
        
 若选中项向上或向下的可视项数低于两项则无对应边缘项。
       
@@ -445,7 +445,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9y0jb5wtS6uHUpaoXRHO7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/XmqVLF2yQ_OONBofkEmjTw/note_3.0-zh-cn.png)       
        
 若选中项向上或向下的可视项数低于两项则无对应边缘项。
       
@@ -501,7 +501,7 @@ overflow: TextOverflow.Clip
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/8Os9HEiCS6iLieC3nxuL9g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Y-Auu_DhTU2TGGXYC2W8gg/note_3.0-zh-cn.png)       
        
 若选中项向上或向下的可视项数低于两项则无对应边缘项。
       
@@ -551,7 +551,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/e0EchNnoRKyFIrRKTYN5sw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/dqhoHecdTv64Pd-0KPtCfQ/note_3.0-zh-cn.png)       
        
 若选中项向上或向下可视项数低于一项则无对应待选项。
       
@@ -601,7 +601,7 @@ weight: FontWeight.Regular
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ie4dSWslQCWcAMKSvg-HkQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/JcO7s2enT5-Gg2ma_TgW1Q/note_3.0-zh-cn.png)       
        
 若选中项向上或向下可视项数低于一项则无对应待选项。
       
@@ -657,7 +657,7 @@ overflow: TextOverflow.Clip
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/GUEliaK7T4ifcF7G07SJ_g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/GXnAmxkbR22PB3IHroI8Pw/note_3.0-zh-cn.png)       
        
 若选中项向上或向下可视项数低于一项则无对应待选项。
       
@@ -1237,7 +1237,7 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/W2gXvyAyQTazW12Wceo9vA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/OuiNKIbDQl-DknA1_jElPg/note_3.0-zh-cn.png)       
        
 用于圆形屏幕的穿戴设备。组件响应[表冠事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-crown)，需要先获取焦点。
       
@@ -1357,7 +1357,7 @@ onScrollStop(callback: TextPickerScrollStopCallback)
      
 手指拖动选项列触发的滑动，手指离开屏幕且滑动停止时会触发该事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/J-oWrxLoTV2z2y0_ClOzrw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/yJDG7PkvQ5e9vmisF0XKoA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1397,7 +1397,7 @@ onScrollStop(callback: Optional<TextPickerScrollStopCallback>)
      
 手指拖动选项列触发的滑动，手指离开屏幕且滑动停止时会触发该事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/NJFBKchjTz2OW_AXdGcgdg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/6QkCG_OHT2KndtvpBFJMRA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1439,7 +1439,7 @@ onEnterSelectedArea(callback: TextPickerEnterSelectedAreaCallback)
      
 滑动TextPicker过程中，选项进入分割线区域内（当前列的滑动距离超过选中项高度的一半）时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/R9KUljw5S1WlU1hruP9OVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/BS4TsoeJS3O1xO2h90A8CQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1485,7 +1485,7 @@ onAccept(callback: (value: string, index: number) => void)
      
 点击弹窗中的“确定”按钮时触发该回调。该事件仅在[文本滑动选择器弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-textpicker-dialog)中生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/kJDqGdIpRniOLYiIfxwgVA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/EN_i0XKUQ62aY8LZbUa1dw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 10开始废弃。此接口已完全移除，无替代接口。
       
@@ -1513,7 +1513,7 @@ onCancel(callback: () => void)
      
 点击弹窗中的“取消”按钮时触发该回调。该事件仅在[文本滑动选择器弹窗](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-textpicker-dialog)中生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Vm-LsDyGTyKYjMgij_3HdA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/35nAElANTGmcZPdau7jfbg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 10开始废弃。此接口已完全移除，无替代接口。
       
@@ -1799,7 +1799,7 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/VWBK3fFFRdiH9r3KlIqbOw/zh-cn_image_0000002805987352.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/fWqqRy0-S86w9BQ40wO5cw/zh-cn_image_0000002838525713.png)
     
     
      []()[]()     
@@ -1839,7 +1839,7 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/Re1RKx6AQ12-GRRxSP9K0w/zh-cn_image_0000002834467039.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/mlVgxtMmRDGEtFDnyiti_w/zh-cn_image_0000002810525810.gif)
     
     
      []()[]()     
@@ -1873,7 +1873,7 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Si7weKT7S-mj2AR4sDF17g/zh-cn_image_0000002806147286.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/ZzmGhiieQv2XLf1HYUtidA/zh-cn_image_0000002838485743.gif)
     
     
      []()[]()     
@@ -1912,7 +1912,7 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/zYNlAefBS4S2e_T37R_j1w/zh-cn_image_0000002834387043.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/1lgdi8O9SCa_Lzju7HnAZw/zh-cn_image_0000002810365816.gif)
     
     
      []()[]()     
@@ -1946,7 +1946,7 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/EiSexFIhRUytXHV5jj6-pQ/zh-cn_image_0000002805987354.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/xdRngUMISL6OaskUT0zysQ/zh-cn_image_0000002838525715.gif)
     
     
      []()[]()     
@@ -1977,7 +1977,7 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Uajg8bCeSl6AyvR13iq9sw/zh-cn_image_0000002834467041.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/7wVdx-WTSu2nxUq8oO1NOQ/zh-cn_image_0000002810525812.png)
     
     
      []()[]()     
@@ -2019,7 +2019,7 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/OebITLuTSx6ilNYogJuXuQ/zh-cn_image_0000002806147288.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/9l35F7C0TJeTG60JVB2_zw/zh-cn_image_0000002838485745.gif)
     
     
      []()[]()     
@@ -2049,7 +2049,7 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/qCYp2i9TSSeeoFbAMTo3sA/zh-cn_image_0000002834387045.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LQFAjxKgQK6FhUcekDpn3g/zh-cn_image_0000002810365818.png)
     
     
      []()[]()     
@@ -2088,7 +2088,7 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/JeIK7WgCQGa6E_IQV0hCxg/zh-cn_image_0000002805987356.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/fdOGvrXsQ9yXHTynQs0m9w/zh-cn_image_0000002838525717.jpeg)
     
     
      []()[]()     
@@ -2152,7 +2152,7 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/p96lu0saQnSXHQ694UHUiw/zh-cn_image_0000002834467043.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/MdNCV6iHSMi5OKQj-4mwyQ/zh-cn_image_0000002810525814.gif)
     
     
      []()[]()     
@@ -2202,4 +2202,4 @@ struct TextPickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/PxsAfgg_QyqVGag6GJSvbA/zh-cn_image_0000002806147290.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/v3Y5LozSTLO0QjcLJeB76w/zh-cn_image_0000002838485747.gif)

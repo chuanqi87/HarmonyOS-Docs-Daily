@@ -31,7 +31,7 @@ target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so libpixel
      
 解码接口使用示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/n787vBseRV28-T6EoPpzqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/dHgxBsxvRxa25sBTInJc2g/note_3.0-zh-cn.png)       
        
 部分接口（如：[OH_ImageSourceNative_GetSupportedFormats](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-source-native-h#oh_imagesourcenative_getsupportedformats)）在API version 20以后才支持，需要开发者在进行开发时选择合适的API版本。
       
@@ -259,7 +259,7 @@ napi_value GetImageProperty(napi_env env, napi_callback_info info)
         OH_LOG_ERROR(LOG_APP, "GetImageProperty napi_get_cb_info failed!");
         return GetJsResult(env, IMAGE_BAD_PARAMETER);
     }
-    // 修改指定属性键的值。
+    // 获取指定属性键的值。
     char key[MAX_STRING_LENGTH] = {0};
     size_t keySize = 0;
     if (napi_get_value_string_utf8(env, argValue[0], key, sizeof(key), &keySize) != napi_ok) {

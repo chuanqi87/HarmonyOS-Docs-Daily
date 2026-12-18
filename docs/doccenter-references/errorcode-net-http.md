@@ -4,7 +4,7 @@
 # HTTP错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/myRDL3laTdGi4N1XUTrVrg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/dRY1YTPpTcOrSiNQumuqyw/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)说明文档。
      
@@ -335,7 +335,7 @@ Failed to write the received data to the disk or application.
       
       
 -        
-调用[request](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#request)接口下载超过大小限制（API version 23之前限制为5MB，API version 23及之后的版本，限制为50MB），且未在[HttpRequestOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#httprequestoptions)中设置maxLimit参数。
+调用[request()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#request)接口下载超过大小限制（API version 23之前限制为5MB，API version 23及之后的版本，限制为50MB），且未在[HttpRequestOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#httprequestoptions)中设置maxLimit参数。
       
       
 -        
@@ -343,7 +343,7 @@ Failed to write the received data to the disk or application.
       
       
 -        
-上一次请求数据未接收完毕便调用[destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#destroy)销毁导致接收数据不完整。
+上一次请求数据未接收完毕便调用[destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#destroy)销毁导致接收数据不完整。
       
      
      
@@ -355,7 +355,7 @@ Failed to write the received data to the disk or application.
       
       
 -        
-若需下载超过5MB的数据，请在[HttpRequestOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#httprequestoptions)中设置合适的maxLimit参数，或改用[requestInStream](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#requestinstream10)接口发起流式请求。
+若需下载超过5MB的数据，请在[HttpRequestOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#httprequestoptions)中设置合适的maxLimit参数，或改用[requestInStream()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#requestinstream10)接口发起流式请求。
       
       
 -        
@@ -363,7 +363,7 @@ Failed to write the received data to the disk or application.
       
       
 -        
-确保请求完成后再调用[destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#destroy)方法。
+确保请求完成后再调用[destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#destroy)方法。
       
       
 -        
@@ -463,7 +463,7 @@ TCP连接超时（connectTimeout默认60000ms）。
       
       
 -        
-调用[connection.addCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，导致域名解析到过期或错误的IP地址，连接无法建立。
+调用[connection.addCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，导致域名解析到过期或错误的IP地址，连接无法建立。
       
      
      
@@ -483,7 +483,7 @@ TCP连接超时（connectTimeout默认60000ms）。
       
       
 -        
-检查是否通过[connection.addCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，若设置的IP地址已过期或错误，调用[removeCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionremovecustomdnsrule11)或[clearCustomDnsRules](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionclearcustomdnsrules11)清除规则后重试。
+检查是否通过[connection.addCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，若设置的IP地址已过期或错误，调用[removeCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionremovecustomdnsrule11)或[clearCustomDnsRules()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionclearcustomdnsrules11)清除规则后重试。
       
       
 -        
@@ -579,7 +579,7 @@ Failed to receive data from the peer.
       
       
 -        
-调用[connection.addCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，但规则中IP地址已失效，导致向错误的地址发送请求后无法接收响应。
+调用[connection.addCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，但规则中IP地址已失效，导致向错误的地址发送请求后无法接收响应。
       
      
      
@@ -599,7 +599,7 @@ Failed to receive data from the peer.
       
       
 -        
-检查是否通过[connection.addCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，若设置的IP地址已过期或错误，调用[removeCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionremovecustomdnsrule11)或[clearCustomDnsRules](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionclearcustomdnsrules11)清除规则后重试，确保域名解析到正确的IP地址。
+检查是否通过[connection.addCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，若设置的IP地址已过期或错误，调用[removeCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionremovecustomdnsrule11)或[clearCustomDnsRules()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectionclearcustomdnsrules11)清除规则后重试，确保域名解析到正确的IP地址。
       
       
 -        

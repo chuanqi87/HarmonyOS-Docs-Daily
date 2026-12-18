@@ -6,7 +6,7 @@
     
 该模块基于[Sendable](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable)对象，提供相册管理功能，包括创建相册和访问、修改相册中的媒体数据。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/1frqZV-IS9ueYNy3243GnQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/5EDDTZa-Rqmc3rF1nxEjPg/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -325,11 +325,15 @@ API10-17，非法字符包括：. .. \ / : * ? " ' ` < > | { } [ ]
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
         
-          | 201          | Permission denied.        
+          | 201          | Permission verification failed. The application does not have the permission required to call the API.        
         
-          | 14000011          | Internal system error.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -924,11 +928,11 @@ getThumbnail(size?: image.Size): Promise<image.PixelMap>
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
+          | 201          | Permission verification failed. The application does not have the permission required to call the API.        
         
-          | 201          | Permission denied.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
         
-          | 14000011          | Internal system error.        
+          | 14000011          | MediaLibrary inner fail.        
              
      
      

@@ -8,7 +8,7 @@
     
 游戏近场快传支持已安装游戏的玩家间传输游戏内资源包，节省玩家下载资源包所需的流量和时间。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Ku-GRLlTQfSIq4FxrsRpqg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ufouRGhiR8emL-BEmzYHaQ/note_3.0-zh-cn.png)      
       
 请确保在使用近场快传传输资源包时接收端游戏未在前台运行，否则将无法进行传输。
      
@@ -17,7 +17,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/2YrxRBK1Sfi26f4fACI-2Q/zh-cn_image_0000002834466095.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/NgXgxSIuSUO0ozGKvSVJ-w/zh-cn_image_0000002810524878.png)
      
       
 -        
@@ -37,7 +37,7 @@
 -        
 发送端近场快传服务向游戏发送建链成功connectNotify事件回调。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/GTIUANkVRDGAVabvOdanrA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/_AVLwYrSRJeMXDfDp1BnqQ/note_3.0-zh-cn.png)         
          
 仅发送端有建链成功connectNotify事件回调，接收端收到[onCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#oncreate)或[onNewWant()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onnewwant)回调即代表建链成功。
         
@@ -95,7 +95,7 @@
 -        
 处理传输完成的资源文件后，可调用[destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-nearbytransfer#gamenearbytransferdestroy)销毁服务。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/dx8nJk0dTIaxpM0bqG4Skw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/DL48ncbKRFayfWg4mfRJEA/note_3.0-zh-cn.png)         
          
           
 -            
@@ -212,7 +212,7 @@ function registerCallback() {
 }
 
 function connectNotifyCallBack(callback: gameNearbyTransfer.ConnectNotification) {
-  // 连接状态回调，接收端收到建链成功回调后，在此处调用sendPackageInfo接口发送自身文件信息，如版本信息、包信息
+  // 连接状态回调，发送端收到建链成功回调后，在此处调用sendPackageInfo接口发送自身文件信息，如版本信息、包信息
   hilog.info(0x0000, 'nearby', `connectNotify. State: ${callback.connectState}`);
 }
 

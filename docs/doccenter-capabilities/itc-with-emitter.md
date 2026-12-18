@@ -17,7 +17,7 @@ Emitter用于同一进程内相同线程或不同线程间的事件处理，事�
      
 Emitter通过维护一个内部事件队列，来进行任务分发。应用需要先订阅某个事件并设置好该事件的回调方法，当应用程序发布事件后，就会往队列里面插入一个事件。任务队列会串行执行队列里面的任务，执行任务时会调用该任务订阅者的回调方法进行事件处理。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/UXQaVmj3SBSDLJ81Tocomw/zh-cn_image_0000002806145778.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Ys7subBXTzKEBxu4WRg1Dg/zh-cn_image_0000002838484249.png)
     
     
      []()[]()     
@@ -66,10 +66,11 @@ let event: emitter.InnerEvent = {
 };
 // 定义一个事件的回调处理函数，当收到对应的事件后执行回调函数
 let callback: Callback<emitter.EventData> = (eventData: emitter.EventData) => {
-  this.messageOn = eventData.data!.content
+  if (eventData.data) {
+    this.messageOn = eventData.data.content
+  }
   console.info(`eventData: ${JSON.stringify(eventData)}`);
 }
-// ···
 // 收到eventId为1的事件后执行回调函数
 emitter.on(event, callback);
 ```
@@ -86,7 +87,7 @@ emitter.once(event, callback);
        
 发送事件使用emit接口进行发送，设置要发送的事件以及要传递的参数。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/-2FbWxxLSz2ewhCBEDFBmQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/jQ8uuF5ORMmxyWfhC7-dcw/note_3.0-zh-cn.png)         
          
           
 - emit接口支持跨线程传输数据对象，需要遵循数据跨线程传输的规格约束，详见[线程间通信对象](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/serializable-overview)。目前不支持使用[@State装饰器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state)、[@Observed装饰器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-observed-and-objectlink)等装饰器修饰的复杂类型数据。
@@ -119,7 +120,7 @@ emitter.emit(event, eventData);
 -        
 取消事件订阅。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/M0MRgA_HTpCHUoNtZyrJfw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/QWRVE-9yToeZDkwFtzTUpg/note_3.0-zh-cn.png)         
          
           
 - 当不需要订阅某个事件时，需要及时取消订阅避免造成内存泄漏。

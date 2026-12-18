@@ -9,7 +9,7 @@ svg组件还可以绘制文本。
 []()[]()
 #### 文本
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/N5bkWZgEQPWTleETdF-M6g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/gigclJkLS4i1k8tncbAkUQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -41,7 +41,7 @@ svg组件还可以绘制文本。
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/V23NjU78SBOisEMBN1-zFQ/zh-cn_image_0000002806145372.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/L62gYnGuTI6TS2FeAQ3ceg/zh-cn_image_0000002838483843.png)
  
   
 []()[]()
@@ -63,4 +63,4 @@ textpath文本内容沿着属性path中的路径绘制文本。
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/PfmT0y17QbS-t28zFFktkQ/zh-cn_image_0000002834385129.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/0mUhRSEaRaGnydC2IRo2Ig/zh-cn_image_0000002810363916.png)

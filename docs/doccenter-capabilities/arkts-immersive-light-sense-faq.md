@@ -172,7 +172,7 @@ struct MaterialScopeAdaptExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/THsKtdf-Sei_d619CGqeew/zh-cn_image_0000002834384871.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/9ki0gQt5TDeP48Idj2egOA/zh-cn_image_0000002838483583.jpg)
     
     
      []()[]()     
@@ -340,7 +340,7 @@ Column() {
      
 为[materialColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uimaterial#immersiveoptions)传入带有透明度的颜色值。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/JEHId106TNiKad5fWz-rJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/r6UnSfbQT7GnfS1e5wmZVQ/note_3.0-zh-cn.png)       
        
 [materialColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uimaterial#immersiveoptions)参数对所有档位的算力设备均生效。在高算力和中算力设备上，该参数为材质滤镜再混合一层纯色效果；在低算力设备上，该参数作为背景色[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)属性值。
       
@@ -539,19 +539,19 @@ Column() {
 -        
 Checkbox可视区域为40*40的圆形，材质渲染区域为40*40的矩形。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Y6rMRmtAS0ahVcr5NDeVaw/zh-cn_image_0000002805985178.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/pCpyzmjpRoKG08s2iyhzMw/zh-cn_image_0000002810363656.jpg)
       
       
 -        
 Text组件可视区域为文本内容，材质渲染区域为100*40的矩形。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/UQaC78FnSTWuOCc6UwgIEQ/zh-cn_image_0000002834464865.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GegAHIttQrq86CCiO7OkeQ/zh-cn_image_0000002838523553.jpg)
       
       
 -        
 Progress组件可视区域为胶囊形，材质渲染区域为100*40的矩形。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/PoMpuXT7S-aGd64SlYQGrQ/zh-cn_image_0000002806145116.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-DEUgHz8T9OzAvAqPE32mQ/zh-cn_image_0000002810523650.jpg)
       
      
      
@@ -563,7 +563,7 @@ Progress组件可视区域为胶囊形，材质渲染区域为100*40的矩形。
      
 通过[width](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#width)、[height](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#height)、[borderRadius](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#borderradius)接口控制组件可视区域与材质渲染区域一致。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/4xhbGa5lSbCXvPLn7ZjHIg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8Xie1JKYQTmLmA2y7_VllA/note_3.0-zh-cn.png)       
        
 Text组件无法给文本内容设置沉浸式系统材质。
       
@@ -633,7 +633,7 @@ Row() {
      
 同时给组件设置沉浸式系统材质和背景色，材质效果被遮盖。例如TextArea组件设置背景色后，会遮盖材质效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/LCHReP95SCqtPEixDG9UKQ/zh-cn_image_0000002834384873.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/qb5S1SrSQlSR4p4D0uMhPg/zh-cn_image_0000002838483585.jpg)
      
 可能原因
      
@@ -643,7 +643,7 @@ Row() {
      
 不建议同时使用沉浸式系统材质和背景色[backgroundColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#backgroundcolor)接口。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/cWdXe6roSgaP1HwttceOFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/8TFwjSDEQ5WtI-PjRguUXw/note_3.0-zh-cn.png)       
        
 沉浸式系统材质无法绘制在内容层。
       

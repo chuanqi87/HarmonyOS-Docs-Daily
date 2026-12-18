@@ -6,7 +6,7 @@
     
 Web组件提供了在新窗口打开页面的能力，开发者可以通过[multiWindowAccess()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#multiwindowaccess9)接口来设置是否允许网页在新窗口打开。当有新窗口打开时，应用侧会在[onWindowNew()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onwindownew9)接口或[onWindowNewExt()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onwindownewext23)接口中收到Web组件新窗口事件。开发者需要在此接口事件中新建窗口来处理Web组件的窗口请求。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/eM2PnOy5RuKQ-ByW3Z5S6g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ZZaOKf6uQm-D6AqDpjRZbg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -34,7 +34,7 @@ Web组件提供了在新窗口打开页面的能力，开发者可以通过[mult
     
 在下面的本地示例中，当用户点击“新窗口中打开网页”按钮时，应用会在onWindowNew()接口收到Web组件的新窗口事件。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/5V4cJAhGRy-u-QMKqyTzxQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/rsP5WBj4RmWJ9TY2VwgUBQ/note_3.0-zh-cn.png)      
       
        
 - 网页要求用户创建新的窗口时触发回调[OnWindowNewEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-i#onwindownewevent12)，该回调函数中isUserTrigger参数返回true代表用户触发，false代表非用户触发。
@@ -139,4 +139,4 @@ window.html页面代码。
     
 图1 新窗口中打开页面效果图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/M0PLPknvSraRLAKsdzUvKg/zh-cn_image_0000002806145450.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/_rlAFKOlRgSnHCRdFNY2xw/zh-cn_image_0000002838483921.png)

@@ -13,11 +13,11 @@ Enterprise Space Kit（企业数字空间服务）为企业[MDM](https://develop
  
 空间互传： 企业数字空间专属应用，支持跨空间文件共享。企业可自主管控数据流转，保障数据安全，实现高效共创。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/pU_knCrdQpiyWPad8gWEMw/zh-cn_image_0000002805986388.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Z6pT5IMLSpO5dR1kJVh-qQ/zh-cn_image_0000002838524753.gif)
  
 空间切换： 通过四指横滑、快捷键等多种便捷方式在两个空间之间丝滑切换，切换时身份、网络、数据整体切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/JmxYhq2vTDuT2dlwS0R6BA/zh-cn_image_0000002834466069.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/vGWYvUoRSx6rtTrFRUrItw/zh-cn_image_0000002810524852.gif)
  
 空间开启： 企业可通过HEM或MDM开启企业数字空间。HEM开启的具体操作步骤请参考[PC企业版配置](https://developer.huawei.com/business/cn/doc/HEM/hem_user-guide_add-reseller_management-devices-ot-0000002307766441#section1177603005511)。
  

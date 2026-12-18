@@ -83,7 +83,7 @@
  
 选择路线图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/5cY7HcueTfiV565BpDfi4Q/zh-cn_image_0000002834384763.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ayDJ9sJ2SpOZIJEVoxxs9A/zh-cn_image_0000002838483473.png)
  
 从上图可以看出，在简单场景中通常使用[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)+[Span](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-span)组件，因为其使用简便且能满足需求，可以优先考虑。相比之下，[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)+[addTextSpan()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#addtextspan)较为复杂，适用于更复杂的场景。而[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)/[RichEditor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor)+[StyledString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#styledstring)属性字符串的使用虽然更为复杂，但其兼容性更高，功能更丰富，可以根据具体场景自定义组件，适用范围更广。以下将详细介绍几种常见属性字符串的应用案例。
  
@@ -97,7 +97,7 @@
 
 在社交和聊天等应用平台中，常见的文本元素包括@昵称、#话题和https链接等高亮显示的内容。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sYKzs4X_RAit_9J1jdWKew/zh-cn_image_0000002805985070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/NwxqVmwNRniT1TH7HhxwJQ/zh-cn_image_0000002810363546.png)
  
   
 []()[]()
@@ -105,7 +105,7 @@
 
 只需对文中的@昵称和#话题等文字设置高亮样式，并添加点击跳转事件，点击后跳转至相应的话题详情页面或用户详情页面。选择的方案如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/H_NPiuZJTL2b3gXvNsjUrA/zh-cn_image_0000002834464757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iBpWM2mBTvGaozyU4F7IqA/zh-cn_image_0000002838523445.png)
  
 可以通过属性字符串[StyledString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#styledstring)中的[TextStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#textstyle)属性设置样式，并通过[GestureStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#gesturestyle)属性实现点击事件。
  
@@ -212,7 +212,7 @@ static handleStyledString(styledStrings: MutableStyledString[]): TextController 
 
 文本中的自定义emoji表情通常使用类似[哈哈]这样的字符进行传输，但在显示时会被替换为本地或网络图片。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/XhIQhUYZR9WYe3FM-rBM6A/zh-cn_image_0000002806145008.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/TuIlWk2BRP-jjtTZO3c04w/zh-cn_image_0000002810523542.png)
  
   
 []()[]()
@@ -220,7 +220,7 @@ static handleStyledString(styledStrings: MutableStyledString[]): TextController 
 
 文本中显示为表情图片，需要调整其样式设置，而无需编辑文本信息。以下是可选方案：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ooRkKSEJQd6MqE_deEiEWA/zh-cn_image_0000002834384765.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/_6biZiibQ42kuyyXSt87JA/zh-cn_image_0000002838483475.png)
  
 可以先获取输入字符对应的图片，然后通过属性字符串[StyledString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#styledstring)的[ImageAttachment](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#imageattachment)属性加载图片，并使用[UserDataSpan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#userdataspan)属性存储自定义扩展信息。
  
@@ -299,7 +299,7 @@ static handleStyledString(styledStrings: MutableStyledString[]): TextController 
 
 文中包含小图标与文本的组合，点击可跳转至详情页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/2_KX8iM5SZiklqrjkx5w8A/zh-cn_image_0000002805985072.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/RrOtxhQ2RtKjFpBpF52XSA/zh-cn_image_0000002810363548.png)
  
   
 []()[]()
@@ -307,7 +307,7 @@ static handleStyledString(styledStrings: MutableStyledString[]): TextController 
 
 文本中包含一个系统小图标和一段高亮显示的文字，点击可跳转至详情页面。选择方案如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/-f5ac-B2T16P17LSjNUoAw/zh-cn_image_0000002834464759.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/2cRDL0GrQGKD0g2O0yu0og/zh-cn_image_0000002838523447.png)
  
 需要自定义一个包含系统图标的超链接文本，可以通过属性字符串[StyledString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#styledstring)中的[ImageAttachment](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#imageattachment)属性来加载系统图片，并通过[TextStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#textstyle)属性设置来调整字体样式，点击事件则可以通过[GestureStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#gesturestyle)属性来实现。
  
@@ -440,7 +440,7 @@ static handleStyledString(styledStrings: MutableStyledString[]): TextController 
 
 文中包含自定义的小图标与文本的组合。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/LKLlrTV6S8q7A_g7m_IJBA/zh-cn_image_0000002806145010.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/955GHIVISu64QmRnK6j41A/zh-cn_image_0000002810523544.png)
  
   
 []()[]()
@@ -448,7 +448,7 @@ static handleStyledString(styledStrings: MutableStyledString[]): TextController 
 
 文本中包含一个小图标、文字和背景颜色的复杂样式。以下是选择方案：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/qluKDNrGRUG5C7OoID9fCQ/zh-cn_image_0000002834384767.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/A5TjzUL-QVyUol518OkHnw/zh-cn_image_0000002838483477.png)
  
 需要通过属性字符串[StyledString](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#styledstring)属性中的自定义[CustomSpan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-styled-string#customspan)来进行绘制。
  

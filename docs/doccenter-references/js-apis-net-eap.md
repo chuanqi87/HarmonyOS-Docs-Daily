@@ -6,7 +6,7 @@
     
 该模块提供了第三方客户端接入802.1X认证（一种基于端口的网络接入控制协议）流程的机制，支撑客户端的定制认证等功能，同时提供以太网802.1X EAP配置管理、认证控制和认证状态监听功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/DW-9vDmMQiaM4fh08oGlOA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/lMq-J4mHQlqSBniW2tzp0g/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 20开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -183,7 +183,7 @@ replyCustomEapData(result: CustomResult, data: EapData): void
      
 该接口用于通知系统已完成该步定制化处理。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/kJ8k5TP3T2Kzt6vMRaR1Ug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/711gBEFERyiY2cQTnHpPPw/note_3.0-zh-cn.png)       
        
         
 - 若用于处理收EAP数据包(rx)时的callback，传给系统的EAP数据需要剥离服务器添加的定制部分。
@@ -388,7 +388,7 @@ setEthEapConfig(config: EthEapConfig): void
      
 设置以太网802.1X认证配置，配置将加密并持久化保存。
      
-多次调用本接口时，若config参数中任意字段发生变化，会触发一次自动认证流程。如果802.1X功能或自动认证已禁用，则保存配置并停止自动认证；如果当前认证由企业应用通过[eap.startEthEap](#eapstartetheap)发起，则仅保存配置，不触发自动认证，企业应用仍保留认证控制权。认证结果通过[eap.onStateChange](#eaponstatechange)注册的回调返回，本接口调用返回不代表认证成功。
+多次调用本接口时，若config参数中任意字段发生变化，会触发一次自动认证流程。如果802.1X功能或自动认证已禁用，则保存配置并停止自动认证；如果当前认证由企业应用通过[eap.startEthEap()](#eapstartetheap)发起，则仅保存配置，不触发自动认证，企业应用仍保留认证控制权。认证结果通过[eap.onStateChange()](#eaponstatechange)注册的回调返回，本接口调用返回不代表认证成功。
      
 起始版本： 26.0.1
      
@@ -753,7 +753,7 @@ connect(action: EthEapConnectAction): Promise<void>
      
 手动触发或断开以太网802.1X认证。使用Promise异步回调。
      
-当action为ACTION_CONNECT时，使用已保存的802.1X认证配置重新触发认证；未保存802.1X认证配置时，操作失败。认证结果通过[eap.onStateChange](#eaponstatechange)注册的回调返回。若当前认证由企业应用通过eap.startEthEap发起，则本接口不生效，仍保持原有认证。
+当action为ACTION_CONNECT时，使用已保存的802.1X认证配置重新触发认证；未保存802.1X认证配置时，操作失败。认证结果通过[eap.onStateChange()](#eaponstatechange)注册的回调返回。若当前认证由企业应用通过eap.startEthEap发起，则本接口不生效，仍保持原有认证。
      
 当action为ACTION_DISCONNECT时，停止自动认证及重试，退出当前以太网802.1X认证，并将认证状态重置为[STATE_IDLE](#etheapstate)。
      
@@ -979,7 +979,7 @@ EAP信息。
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | profile          | [EthEapProfile](#etheapprofile)          | 否          | 否          | EAP配置信息。通过[eap.setEthEapConfig](#eapsetetheapconfig)设置时，password、certPassword传入空字符串或certEntry传入空数组表示保留原值；通过[eap.getEthEapConfig](#eapgetetheapconfig)获取时，password、certPassword返回空字符串，certEntry返回空数组。        
+          | profile          | [EthEapProfile](#etheapprofile)          | 否          | 否          | EAP配置信息。通过[eap.setEthEapConfig()](#eapsetetheapconfig)设置时，password、certPassword传入空字符串或certEntry传入空数组表示保留原值；通过[eap.getEthEapConfig()](#eapgetetheapconfig)获取时，password、certPassword返回空字符串，certEntry返回空数组。        
         
           | enabled          | boolean          | 否          | 否          | 是否启用802.1X功能。true表示启用，false表示禁用。        
         
@@ -1021,7 +1021,7 @@ EAP信息。
      []()[]()     
 #### EthEapStateInfo
      
-以太网802.1X认证状态信息，可通过[eap.getEthEapStateInfo](#eapgetetheapstateinfo)获取，也可通过[eap.onStateChange](#eaponstatechange)注册的回调返回。
+以太网802.1X认证状态信息，可通过[eap.getEthEapStateInfo()](#eapgetetheapstateinfo)获取，也可通过[eap.onStateChange()](#eaponstatechange)注册的回调返回。
      
 起始版本： 26.0.1
      
@@ -1045,7 +1045,7 @@ EAP信息。
      []()[]()     
 #### EthEapConnectAction
      
-以太网802.1X认证操作枚举，用于[eap.connect](#eapconnect)。
+以太网802.1X认证操作枚举，用于[eap.connect()](#eapconnect)。
      
 起始版本： 26.0.1
      

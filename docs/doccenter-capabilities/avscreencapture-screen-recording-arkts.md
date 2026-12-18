@@ -33,7 +33,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/rJRvW77fTaCOKNLK22ybOw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/cDCDzyB6QveQ-OYERI6AUg/note_3.0-zh-cn.png) 
  
 在进行屏幕录制开发前需要申请相应权限：麦克风权限（ohos.permission.MICROPHONE）、后台长时任务权限（ohos.permission.KEEP_BACKGROUND_RUNNING）。其他权限可根据需要申请，例如：若需访问公共目录，则应申请公共目录的读写权限。
  
@@ -51,7 +51,7 @@ HarmonyOS提供了用于实现录屏功能的ArkTS接口，能够支持屏幕录
  
 案例展示图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/3w2Xby0KQX2iH8o91UlWiQ/zh-cn_image_0000002834385759.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/6uxcxQejSGS60dnNl24zgg/zh-cn_image_0000002810364542.gif)
  
   
 []()[]()
@@ -59,7 +59,7 @@ HarmonyOS提供了用于实现录屏功能的ArkTS接口，能够支持屏幕录
 
 调用流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/bkAunJ41SUyWFPE4z5sIFQ/zh-cn_image_0000002805986070.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/OMhgI5p-Qw2V8kDMzCZcgA/zh-cn_image_0000002838524439.png)
  
 当点击录制按钮时，会调用异步方法进行屏幕录制。关键过程如下：
  
@@ -77,7 +77,7 @@ HarmonyOS提供了用于实现录屏功能的ArkTS接口，能够支持屏幕录
  
 当点击停止按钮时，同样系统会调用异步方法来停止录制。等到异步任务被调度后，将调用stopRecording()方法停止屏幕录制，随后关闭文件fd。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/b9IwhqTQQ0i4OUtSxY4QvA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/QHA6ObjWR1OyLQk8xDo2lg/note_3.0-zh-cn.png) 
  
 EventLoop事件循环是ArkTS异步编程模型的核心（单线程+任务队列），其在JS/TS的基础上结合了HarmonyOS的UI框架和任务调度特性，主要用于管理代码执行顺序、处理异步操作（如网络请求、定时器、用户交互、I/O）以及更新UI等。
   
@@ -272,7 +272,7 @@ public async stopRecording() {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/VGox7wyQQZmqygd_8v7JYw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vC_abd8OSO6NtWOqD95EiA/note_3.0-zh-cn.png) 
  
 除了通过主动点击按钮调用stopRecording()来停止录屏外，还可以通过点击录屏胶囊中的结束按钮来停止录制。该方案主要依赖于回调函数实现，当用户点击胶囊中的停止按钮时，录屏对象实例screenCapture会触发SCREENCAPTURE_STATE_STOPPED_BY_USER的回调，通知应用录屏已停止，无需开发者主动调用stopRecording()方法。在C/C++方法中，对应的回调是OH_SCREEN_CAPTURE_STATE_STOPPED_BY_USER。
   

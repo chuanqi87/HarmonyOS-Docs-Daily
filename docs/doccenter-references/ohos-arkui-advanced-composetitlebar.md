@@ -6,7 +6,7 @@
 
 一种普通标题栏，支持设置标题、头像（可选）和副标题（可选），可用于一级页面、二级及其以上界面配置返回键。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/PXbcm4FvQQmun_0EGhVwTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/lS81f7znTf-jAsREx-EYcA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -65,7 +65,7 @@ ComposeTitleBar({item?: ComposeTitleBarMenuItem, title: ResourceStr, subtitle?: 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kt-iRcD6R7WzJN3u8r-1yA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/covV4rzSRoiKihz7d9r8bw/note_3.0-zh-cn.png) 
  
 入参对象不可为undefined，即ComposeTitleBar(undefined)。
   
@@ -244,7 +244,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/eAuVPTTNRliwACLoMeNXbA/zh-cn_image_0000002806147696.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Nl8ydZZxSpexlu5vTqsOOA/zh-cn_image_0000002838486153.png)
  
   
 []()[]()
@@ -341,7 +341,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/PRgD8Z1rRIK_nt5vCvOYPw/zh-cn_image_0000002834387453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/cfO-WmNjQIeLm3UdnqPk-w/zh-cn_image_0000002810366226.png)
  
   
 []()[]()
@@ -425,4 +425,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/31EnO0DpTj67YRoZrYdkew/zh-cn_image_0000002805987764.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/xIEZEBjnQeSlj5Npme2dtg/zh-cn_image_0000002838526125.png)

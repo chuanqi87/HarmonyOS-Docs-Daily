@@ -23,7 +23,7 @@ value用于标识实际的owner tag。
      
 tag构成图示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rv7VHeRWQaOvO8LROydaEw/zh-cn_image_0000002805986916.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/bJbiVpWHTqCJMsKHxe3rqA/zh-cn_image_0000002838525281.png)
     
     
      []()[]()     
@@ -281,7 +281,7 @@ int main()
      
 上述代码中的good_write函数会打开一个文件并写入一些字符串，而bad_close函数中也会打开一个文件同时包含double-close问题，这两个线程同时运行执行情况如下图。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/W3c1ggbPSZSHq-x1PTp2RA/zh-cn_image_0000002834466599.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/aaHiYj9cQ9m28m6mN_nSXQ/zh-cn_image_0000002810525378.png)
      
 由于每次open返回的文件描述符（fd）是顺序分配的，进入主函数后第一个可用的fd是43。在bad_close 函数中，第一次open返回的fd也是43。关闭之后，43变成可用的fd。在good_write函数中，open返回了第一个可用的fd，即43。然而，由于bad_close函数中存在重复关闭问题，错误地关闭了另一个线程中打开的文件，导致写入失败。
      

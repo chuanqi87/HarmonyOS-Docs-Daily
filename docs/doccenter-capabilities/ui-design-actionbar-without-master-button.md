@@ -11,7 +11,7 @@
      
 [HdsActionBar (操作栏)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsactionbar)组件支持多个按钮的样式。当应用开发者需要多个按钮并且没有主按钮，没有展开和收缩的动效时，可以通过设置左按钮和右按钮配置样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/7bZ1NXCXRBKZrc6U-ZXu_g/zh-cn_image_0000002805985712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/01DrLE0NTyeq9dCgp14OIQ/zh-cn_image_0000002838524085.png)
     
     
      []()[]()     

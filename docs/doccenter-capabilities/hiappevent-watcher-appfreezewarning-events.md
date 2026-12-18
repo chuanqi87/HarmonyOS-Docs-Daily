@@ -21,7 +21,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/4wYSJQJHT4uHejyUQtS6Cg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/5-qMrbi8TUyPoagYN_7qTQ/note_3.0-zh-cn.png) 
  
 应用冻屏告警事件支持在[应用分身](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-clone)场景、元服务场景、[输入法应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/inputmethod-application-guide)场景下使用 HiAppEvent 进行订阅。
   
@@ -65,7 +65,7 @@
  
  | exception  | object  | 异常信息，详见[exception字段说明](#exception字段说明)。 
  
- | hilog  | string[]  | 日志信息。当生成应用无响应事件日志时，从hilog缓冲区中获取最多1000行故障进程日志信息。 
+ | hilog  | string[]  | 日志信息。当生成应用冻屏告警事件时，从hilog缓冲区中获取最多1000行故障进程日志信息。 
  
  | event_handler  | string[]  | 主线程未处理消息。 
  
@@ -151,7 +151,7 @@ Native帧frames字段说明
  
 详细说明请参见[调用栈帧内容说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/cppcrash-guidelines#一般故障场景日志规格)。
  
-Js帧frames字段说明
+JS帧frames字段说明
   
 
 
@@ -189,6 +189,6 @@ Js帧frames字段说明
  
  | sys_total_mem  | number  | 总内存大小，单位为KB。 
  
- | vm_heap_total_size  | number  | 主虚拟机总堆内存大小，单位为KB。 
+ | vm_heap_total_size  | number  | 主虚拟机总堆内存大小，单位为byte。 
  
- | vm_heap_used_size  | number  | 主虚拟机的生命周期过程中，持续统计存活对象的大小，单位为KB。
+ | vm_heap_used_size  | number  | 主虚拟机的生命周期过程中，持续统计存活对象的大小，单位为byte。

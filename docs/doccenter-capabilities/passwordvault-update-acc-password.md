@@ -6,7 +6,7 @@
 
 应用界面触发账号密码自动保存时，若密码保险箱中已存在同应用下与本次使用账号相同的账号，则弹出密码更新提示框，用户点击更新按钮，即可更新密码保险箱内对应账号的密码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/CNnPPsQ4Truqu3FDb32JBw/zh-cn_image_0000002805985726.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/SfDxYyAPRkuXZruSBhNuew/zh-cn_image_0000002838524099.png)
  
 应用触发修改密码或使用已经保存过的账号手动登录时，均会触发密码更新功能。
  
@@ -17,7 +17,7 @@
 []()[]()
 #### 修改账号密码
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/GsvavuEmSJ2CGkgGISOPVw/zh-cn_image_0000002834465409.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/WjsOOZSoS8OvZ0Z_7NlUrw/zh-cn_image_0000002810524198.png)
  
 示例代码如下：
  

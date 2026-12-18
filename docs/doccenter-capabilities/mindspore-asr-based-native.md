@@ -887,7 +887,7 @@ com.samples.mindsporelitecdemoasr successfully launched...
                
           | 初始页面          | 点击识别示例音频按钮后        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/DS2NWoQ5Q0WCvR_L5Fl7dQ/zh-cn_image_0000002834466575.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/1OLlgbp3SmOYG4ezw4wpcA/zh-cn_image_0000002806146822.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ztU_ebcXQFyEYZaXpAQC7g/zh-cn_image_0000002810525354.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Ixy5PPIdS8WlLHOUyg9PCQ/zh-cn_image_0000002838485287.png)        
              
      
     

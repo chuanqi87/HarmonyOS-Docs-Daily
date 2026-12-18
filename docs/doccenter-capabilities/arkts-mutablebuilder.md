@@ -6,7 +6,7 @@
     
 当在一个自定义组件内使用多个全局[@Builder](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-builder)函数实现UI的不同效果时，代码维护将变得非常困难，且页面不够整洁。此时，可以使用[wrapBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-wrapbuilder)封装全局@Builder。但是wrapBuilder不支持动态切换@Builder，引入[mutableBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-mutablebuilder)实现全局@Builder的动态切换。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/y7lSYmAzSnaka6pAZBeK_g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/1LGCOgAzThK2kDqkvj_ciA/note_3.0-zh-cn.png)      
       
 从API version 22开始，开发者可以使用mutableBuilder实现全局@Builder的动态切换。
       
@@ -72,7 +72,7 @@ declare class MutableBuilder<Args extends Object[]> extends WrappedBuilder<Args>
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Rjsu4OonTt2wNpldhTTvOA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/puUBPfnzRkq9cbCEUxcZpw/note_3.0-zh-cn.png)       
        
 模板参数Args extends Object[]需要匹配@Builder函数参数的类型。
       
@@ -233,7 +233,7 @@ struct MyApp {
      
 点击Button，可将textBuilder动态更改为buttonBuilder，如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/J8wMvcBuQUqZL6X0X_jlqA/zh-cn_image_0000002806144572.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/sXfLW5jvQ6aguAPeiaEsBw/zh-cn_image_0000002810523104.gif)
     
     
      []()[]()     
@@ -339,6 +339,6 @@ struct MyApp {
      
 点击Click to change按钮，可将textBuilder动态切换为buttonBuilder，this.message将自动加B，界面会显示initB按钮。点击initB按钮，buttonBuilder中的p.value将自动加b，如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/w2YMS-2eT5aP61iWUV0HuQ/zh-cn_image_0000002834384329.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/MY9bsdFySb6E0icF2tgHBw/zh-cn_image_0000002838483039.gif)
      
 点击Click to change按钮将textBuilder动态切换为buttonBuilder时，@Monitor将监听到全局@Builder的变化，并打印日志Builder changed. is buttonBuilder: true。

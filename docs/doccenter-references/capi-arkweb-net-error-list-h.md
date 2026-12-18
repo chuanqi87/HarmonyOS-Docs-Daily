@@ -61,7 +61,7 @@ enum ArkWeb_NetError
   
  | ARKWEB_NET_OK = 0  | 正常。 
  
- | ARKWEB_ERR_IO_PENDING = -1  | 异步IO操作尚未完成。这通常并不表示致命错误。通常，这个错误将作为通知生成，以等待某个外部通知，表明IO操作最终已完成。 
+ | ARKWEB_ERR_IO_PENDING = -1  | 异步IO操作尚未完成。该错误通常不表示致命错误。一般仅作为通知产生，用于提示需等待外部通知，以确认IO操作最终完成。 
  
  | ARKWEB_ERR_FAILED = -2  | 发生了通用故障。 
  

@@ -27,7 +27,7 @@
  
 广告跳转的流程图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/SwkYg_2nTPGgxIfzxk4HBA/zh-cn_image_0000002834384207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/dH5invL6RLSprZRF3xQsrw/zh-cn_image_0000002838482917.png)
  
 跳转过程基于App Linking能力，分为几种情况：
  
@@ -77,7 +77,7 @@
 - 参考[Web页面开发与部署](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/social-sharing-redirection#web页面开发与部署可选)完成部署与配置。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/1Tw8ojjqR0mst30K5B0uZw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/q6S_h4cKQ5mU3DejNhqLMw/note_3.0-zh-cn.png) 
  
 如果广告载体方（如视频应用）希望在自身应用内直接打开商城应用的商品详情Web页面，可以在调用[openLink()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-uiabilitycontext#openlink12)接口时，将参数appLinkingOnly设置为true。这样当无法拉起商城应用时，系统不会自动跳转到浏览器打开Web页面，而是通过失败回调返回结果。
   

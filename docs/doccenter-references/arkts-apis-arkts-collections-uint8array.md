@@ -6,11 +6,17 @@
     
 一种线性数据结构，底层基于[ArrayBuffer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-arraybuffer)实现。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Il1-4VegSSmnTnnaoch4hg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/IzcaM8EYQRiTxesp1S1RtQ/note_3.0-zh-cn.png)      
       
+       
+-         
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-      
+       
+       
+-         
 本模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+       
+      
      
     
     
@@ -573,7 +579,7 @@ copyWithin(target: number, start: number, end?: number): Uint8Array
                
           | 类型          | 说明        
                       
-          | Uint8Array          | 修改后的ArkTS Uint8Array。（原地修改，返回原对象引用）        
+          | Uint8Array          | 修改后的ArkTS Uint8Array（原地修改，返回原对象引用）。        
              
      
      
@@ -1985,7 +1991,7 @@ for (const value of iterator) {
      
 返回一个迭代器对象，用于遍历ArkTS Uint8Array中的每个元素值。迭代器遍历期间不能使用会改变ArkTS Uint8Array数组内容的方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/dWXnL5enRZuVcO4fnx1DGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/XVEri2-xQqSBOR_0MZXNYw/note_3.0-zh-cn.png)       
        
 本接口不支持在.ets文件中使用（和本文中其他迭代器方法不同，其他迭代器方法没有此限制）。
       

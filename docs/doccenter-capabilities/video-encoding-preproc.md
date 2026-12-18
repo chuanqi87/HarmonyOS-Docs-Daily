@@ -133,7 +133,7 @@
         
           | 3          | 值为0.00：丢帧功能被关闭。        
         
-          | 4          | 合法正值：设置为大于0且小于原始帧率的正数时，将按设定帧率进行丢帧。        
+          | 4          | 合法正值：设置为大于0且小于原始帧率的值时，将按设定帧率进行丢帧。        
         
           | 5          | 非法值：设置为负数或大于等于原始帧率的值时，返回AV_ERR_INVALID_VAL。        
         
@@ -366,7 +366,7 @@ void AdjustDownsampling(OH_AVCodec *enc, int newWidth, int newHeight)
      []()[]()     
 #### GetInputDescription查询
      
-启用前处理后，可通过GetInputDescription查询预处理后的实际输入信息及配置参数：
+启用前处理后，开发者可通过GetInputDescription查询前处理生效后的实际输入信息和配置参数：
      
 ```
 OH_AVFormat *inputDesc = OH_VideoEncoder_GetInputDescription(encoder);
@@ -381,4 +381,5 @@ if (inputDesc != nullptr) {
         OH_MD_KEY_VIDEO_ENCODER_PREPROC_DOWNSAMPLING_WIDTH, &dsWidth)) {
     }
 }
+OH_AVFormat_Destroy(inputDesc);
 ```

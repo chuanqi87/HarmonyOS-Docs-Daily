@@ -6,7 +6,7 @@
     
 信息标记容器组件，可以附加在单个组件上用于信息提醒。支持数字、字符串和圆点三种标记形式，可自定义标记样式（文本颜色、大小、标记颜色和大小）和显示位置。适用于需要提示用户有新消息或未读消息的场景，例如未读消息计数、新功能提示等，帮助用户快速识别和关注重要信息，提升用户体验。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/pk-LNmQrTK6CIRINQu149A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/YiRuMzIMQjeVhdA8bnACKA/note_3.0-zh-cn.png)      
       
 该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -17,7 +17,7 @@
      
 支持单个子组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/4mjzTVZQTBW7DDhqh1b8WQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Q2Id2wDIRQCtJzZ9N_jUYQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -371,7 +371,7 @@ true表示避让，false表示不避让。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/FC_ypdFHSv-6tox0prx8aQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/fUio_qxcTpiAfdhecS9JiQ/note_3.0-zh-cn.png)       
        
 当borderWidth大于0且borderColor与badgeColor颜色不一致时，先绘制角标，再绘制描边。由于边缘像素经过抗锯齿处理，抗锯齿产生半透明像素，四角会出现 badgeColor 颜色的描边线。如需实现相关场景，建议使用[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件设置[outline](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-outline#outline)代替Badge组件。
       
@@ -552,7 +552,7 @@ struct BadgeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ws2y9Y7FReanAa2kde2xpg/zh-cn_image_0000002806147500.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/K1EUpFOmTiWRiHJa9OYhVQ/zh-cn_image_0000002838485957.png)
     
     
      []()[]()     
@@ -591,7 +591,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/5Tp8Ggb5SQuG-Z4IaBuSeg/zh-cn_image_0000002834387257.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/t33hNhtkRSe7d0rkfOyj4A/zh-cn_image_0000002810366030.gif)
     
     
      []()[]()     
@@ -643,4 +643,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/2NK9v-GfQReXW3Gs-EFXgg/zh-cn_image_0000002805987568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/wn6ooqijST6BPc-eW8jqaA/zh-cn_image_0000002838525929.png)

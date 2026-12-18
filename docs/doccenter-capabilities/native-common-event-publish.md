@@ -81,57 +81,81 @@ target_link_libraries(entry PUBLIC
        
 ```
 // 创建并添加公共事件属性附加信息
+static bool CheckRetAndDestroy(CommonEvent_Parameters *param, int32_t ret, const char *apiName)
+{
+    if (ret != COMMONEVENT_ERR_OK) {
+        OH_LOG_Print(LOG_APP, LOG_ERROR, 1, "CES_TEST", "%{public}s failed, ret <%{public}d>.", apiName, ret);
+        OH_CommonEvent_DestroyParameters(param);
+        return true;
+    }
+    return false;
+}
+
 CommonEvent_Parameters *CreateParameters()
 {
     int32_t ret = -1;
     // 创建公共事件附加信息
     CommonEvent_Parameters *param = OH_CommonEvent_CreateParameters();
+    if (param == nullptr) {
+        OH_LOG_Print(LOG_APP, LOG_ERROR, 1, "CES_TEST", "OH_CommonEvent_CreateParameters failed, param is null.");
+        return nullptr;
+    }
 
     // 设置int类型附加信息和key
     ret = OH_CommonEvent_SetIntToParameters(param, "intKey", PARAM_INT_VALUE1);
+    if (CheckRetAndDestroy(param, ret, "OH_CommonEvent_SetIntToParameters")) { return nullptr; }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetIntToParameters ret <%{public}d>.", ret);
 
     // 设置int数组类型附加信息和key
     int intArray[] = {PARAM_INT_VALUE2, PARAM_INT_VALUE3, PARAM_INT_VALUE4};
     size_t arraySize = sizeof(intArray) / sizeof(intArray[0]);
     ret = OH_CommonEvent_SetIntArrayToParameters(param, "intArrayKey", intArray, arraySize);
+    if (CheckRetAndDestroy(param, ret, "OH_CommonEvent_SetIntArrayToParameters")) { return nullptr; }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetIntArrayToParameters ret <%{public}d>.", ret);
 
     // 设置long类型附加信息和key
     ret = OH_CommonEvent_SetLongToParameters(param, "longKey", PARAM_LONG_VALUE1);
+    if (CheckRetAndDestroy(param, ret, "OH_CommonEvent_SetLongToParameters")) { return nullptr; }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetLongToParameters ret <%{public}d>.", ret);
 
     // 设置long数组类型附加信息和key
     long longArray[] = {PARAM_LONG_VALUE1, PARAM_LONG_VALUE3, PARAM_LONG_VALUE2};
     ret = OH_CommonEvent_SetLongArrayToParameters(param, "longArrayKey", longArray, arraySize);
+    if (CheckRetAndDestroy(param, ret, "OH_CommonEvent_SetLongArrayToParameters")) { return nullptr; }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetLongArrayToParameters ret <%{public}d>.", ret);
 
     // 设置double类型附加信息和key
     ret = OH_CommonEvent_SetDoubleToParameters(param, "doubleKey", PARAM_DOUBLE_VALUE1);
+    if (CheckRetAndDestroy(param, ret, "OH_CommonEvent_SetDoubleToParameters")) { return nullptr; }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetDoubleToParameters ret <%{public}d>.", ret);
 
     // 设置double数组类型附加信息和key
     double doubleArray[] = {PARAM_DOUBLE_VALUE1, PARAM_DOUBLE_VALUE2, PARAM_DOUBLE_VALUE3};
     ret = OH_CommonEvent_SetDoubleArrayToParameters(param, "doubleArrayKey", doubleArray, arraySize);
+    if (CheckRetAndDestroy(param, ret, "OH_CommonEvent_SetDoubleArrayToParameters")) { return nullptr; }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetDoubleArrayToParameters ret <%{public}d>.", ret);
 
     // 设置boolean类型附加信息和key
     ret = OH_CommonEvent_SetBoolToParameters(param, "boolKey", true);
+    if (CheckRetAndDestroy(param, ret, "OH_CommonEvent_SetBoolToParameters")) { return nullptr; }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetBoolToParameters ret <%{public}d>.", ret);
 
     // 设置boolean数组类型附加信息和key
     bool boolArray[] = {true, false, true};
     ret = OH_CommonEvent_SetBoolArrayToParameters(param, "boolArrayKey", boolArray, arraySize);
+    if (CheckRetAndDestroy(param, ret, "OH_CommonEvent_SetBoolArrayToParameters")) { return nullptr; }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetBoolArrayToParameters ret <%{public}d>.", ret);
 
     // 设置char类型附加信息和key
     ret = OH_CommonEvent_SetCharToParameters(param, "charKey", 'A');
+    if (CheckRetAndDestroy(param, ret, "OH_CommonEvent_SetCharToParameters")) { return nullptr; }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetCharToParameters ret <%{public}d>.", ret);
 
     // 设置char数组类型附加信息和key
     const char *value = "Char Array";
     size_t valueLength = strlen(value);
     ret = OH_CommonEvent_SetCharArrayToParameters(param, "charArrayKey", value, valueLength);
+    if (CheckRetAndDestroy(param, ret, "OH_CommonEvent_SetCharArrayToParameters")) { return nullptr; }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetCharArrayToParameters ret <%{public}d>.", ret);
     return param;
 }
@@ -163,6 +187,13 @@ void SetPublishInfo(const char *bundleName, const char *permissions[], int32_t n
 
     // 设置公共事件附加信息
     CommonEvent_Parameters *param = CreateParameters();
+    if (param == nullptr) {
+        OH_LOG_Print(LOG_APP, LOG_ERROR, 1, "CES_TEST", "CreateParameters failed, param is null.");
+        if (info != nullptr) {
+            OH_CommonEvent_DestroyPublishInfo(info);
+        }
+        return;
+    }
     ret = OH_CommonEvent_SetPublishInfoParameters(info, param);
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetPublishInfoParameters ret <%{public}d>.", ret);
 }
@@ -176,7 +207,7 @@ void SetPublishInfo(const char *bundleName, const char *permissions[], int32_t n
 -          
 通过[OH_CommonEvent_Publish](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-commonevent-h#oh_commonevent_publish)发布不携带信息的公共事件。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/k2CdJ6M6Rgi7_Ux7tNdumA/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/hbH1yR6OQqy1uG55w3YvXQ/note_3.0-zh-cn.png)           
            
 不携带信息的公共事件，只能发布为无序公共事件。
           
@@ -197,7 +228,7 @@ void Publish(const char *event)
 ```
 void PublishWithInfo(const char *event, CommonEvent_PublishInfo *info)
 {
-    // 创建时带入公共事件属性对象
+    // 发布时带入公共事件属性对象
     int32_t ret = OH_CommonEvent_PublishWithInfo(event, info);
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_PublishWithInfo ret <%{public}d>.", ret);
 }

@@ -60,7 +60,7 @@
 当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。
        
         
-- 当待验签的数据较短时，可以在init完成后直接调用verify。
+- 当待验证的数据较短时，可以在init完成后直接调用verify。
         
 - 当数据量较大时，可以多次调用update，即[分段签名验签](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-rsa-sign-sig-verify#使用rsa密钥对pkcs1模式分段签名验签)。
        
@@ -207,7 +207,7 @@ function main() {
       
       
 -        
-调用[cryptoFramework.createSign()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesign)，指定字符串参数'RSA1024|PKCS1|SHA256|OnlySign'，创建非对称密钥类型为RSA1024、填充模式为PKCS1、摘要算法为SHA256的Sign实例，用于完成签名操作。
+调用[cryptoFramework.createSign()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesign)，指定字符串参数'RSA1024|PKCS1|SHA256|OnlySign'，创建非对称密钥类型为RSA1024、填充模式为PKCS1、摘要算法为SHA256、签名模式为OnlySign的Sign实例，用于完成签名操作。
       
       
 -        
@@ -359,7 +359,7 @@ function main() {
       
       
 -        
-调用[cryptoFramework.createSign()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesign)，指定字符串参数'RSA1024|PKCS1|NoHash|OnlySign'，创建非对称密钥类型为RSA1024、填充模式为PKCS1、签名模式为OnlySign的Sign实例，用于完成仅签名操作。
+调用[cryptoFramework.createSign()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreatesign)，指定字符串参数'RSA1024|PKCS1|NoHash|OnlySign'，创建非对称密钥类型为RSA1024、填充模式为PKCS1、摘要算法为NoHash、签名模式为OnlySign的Sign实例，用于完成仅签名操作。
       
       
 -        
@@ -396,7 +396,6 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-// 完整的明文被拆分为input1和input2
 let input1: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from('This is Sign test plan1', 'utf-8').buffer) };
 
 async function signMessagePromise(priKey: cryptoFramework.PriKey) {
@@ -445,7 +444,6 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { buffer } from '@kit.ArkTS';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-// 完整的明文被拆分为input1和input2
 let input1: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from('This is Sign test plan1', 'utf-8').buffer) };
 
 function signMessageSync(priKey: cryptoFramework.PriKey) {
@@ -693,7 +691,7 @@ function rsaSignatureBySegment() {
      
       
 -        
-调用[cryptoFramework.createAsyKeyGeneratorBySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygeneratorbyspec10)、[AsyKeyGeneratorBySpec.generateKeyPair()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair10)，指定密钥参数，生成RSA非对称密钥对（KeyPair）。
+调用[cryptoFramework.createAsyKeyGeneratorBySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#cryptoframeworkcreateasykeygeneratorbyspec10)、[AsyKeyGeneratorBySpec.generateKeyPair()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#generatekeypair10)，指定密钥参数，生成RSA非对称密钥对象（KeyPair）。
        
 如何生成RSA非对称密钥，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#rsa)和[指定密钥参数生成非对称密钥对](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-asym-key-pair-from-key-spec)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
       
@@ -731,7 +729,7 @@ function rsaSignatureBySegment() {
       
       
 -        
-调用[Verify.setVerifySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#setverifyspec10)，设置签名参数。需要与签名时设置的保持一致。
+调用[Verify.setVerifySpec()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#setverifyspec10)，设置验签参数。需要与签名时设置的保持一致。
       
       
 -        

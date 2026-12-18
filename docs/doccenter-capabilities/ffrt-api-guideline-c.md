@@ -674,7 +674,7 @@ FFRT_C_API void ffrt_submit_f(ffrt_function_t func, void* arg, const ffrt_deps_t
  
 ffrt_submit_f接口是ffrt_submit_base接口的简化包装形式。当任务不需要销毁回调函数时，接口内部将任务函数及其参数包装成通用任务结构，再调用ffrt_submit_base接口提交任务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/NAnrdRp8Qh-RbAUQkB2JwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/J9Hi0KkZRBi37tBodfpiUg/note_3.0-zh-cn.png) 
  
 从API version 20开始，支持该接口。
   
@@ -786,7 +786,7 @@ FFRT_C_API ffrt_task_handle_t ffrt_submit_h_f(ffrt_function_t func, void* arg, c
  
 相比于ffrt_submit_f接口，增加了任务句柄的返回值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/SdVH-1pCR2u6864f5wt9kw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/z_w2y4aYR8-dECn6V_LFDw/note_3.0-zh-cn.png) 
  
 从API version 20开始，支持该接口。
   
@@ -1073,7 +1073,7 @@ typedef struct {
  
 描述
  
-用于配置队列的属性，如 QoS、超时时间、回调函数和最大并发数。
+用于配置队列的属性，如QoS、超时时间、回调函数和最大并发数。
  
 方法
  
@@ -1317,7 +1317,7 @@ void ffrt_queue_attr_set_thread_mode(ffrt_queue_attr_t* attr, bool mode);
 - 设置队列中的任务是以协程模式还是以线程模式运行。默认以协程模式运行。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/JlUcg8N2Sf2c1JNvlQ17mQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/4NsnUAPYT1-LR1BbU0iHQw/note_3.0-zh-cn.png) 
  
 从API version 20开始，支持该接口。
   
@@ -1347,7 +1347,7 @@ bool ffrt_queue_attr_get_thread_mode(const ffrt_queue_attr_t* attr);
 - 获取队列中的任务是以协程模式还是以线程模式运行。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/P__8INUmT6-K3tECLV0HUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/RArc5D1yRUWXtDF4tfd-6w/note_3.0-zh-cn.png) 
  
 从API version 20开始，支持该接口。
   
@@ -1489,7 +1489,7 @@ void ffrt_queue_submit_f(ffrt_queue_t queue, ffrt_function_t func, void* arg, co
 - 当任务不需要销毁回调函数时，提交任务到队列中。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Ergr-TAaTVWJSNrsiy592w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/qfUo1QGgQjKErJawImyYtg/note_3.0-zh-cn.png) 
  
 从API version 20开始，支持该接口。
   
@@ -1553,7 +1553,7 @@ ffrt_task_handle_t ffrt_queue_submit_h_f(ffrt_queue_t queue, ffrt_function_t fun
 - 当任务不需要销毁回调函数时，提交任务到队列中，并返回任务句柄。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/633osp9kTFuJMTRNM0eyRg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/i0lDOpgISZeFWpwYwR1PVA/note_3.0-zh-cn.png) 
  
 从API version 20开始，支持该接口。
   
@@ -1568,7 +1568,7 @@ void ffrt_queue_wait(ffrt_task_handle_t handle);
 参数
  
 
-- ffrt_task_handle_t：任务句柄。
+- handle：任务句柄。
 
  
 描述
@@ -1586,7 +1586,7 @@ int ffrt_queue_cancel(ffrt_task_handle_t handle);
 参数
  
 
-- ffrt_task_handle_t：任务句柄。
+- handle：任务句柄。
 
  
 返回值
@@ -2108,7 +2108,7 @@ FFRT_C_API int ffrt_rwlock_init(ffrt_rwlock_t* rwlock, const ffrt_rwlockattr_t* 
 - 初始化读写锁。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/mBB9YC9PRqGf7YM108dH9Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/BdZ-2xQYRa66hlErRTCSOg/note_3.0-zh-cn.png) 
  
 从API version 18开始，支持该接口。
   
@@ -2138,7 +2138,7 @@ FFRT_C_API int ffrt_rwlock_wrlock(ffrt_rwlock_t* rwlock);
 - 对指定读写锁加写锁操作。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Z0VZq_KpT4GRrUsBB2T_DA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/gIxihfcwT6SNaJiNK36bUg/note_3.0-zh-cn.png) 
  
 从API version 18开始，支持该接口。
   
@@ -2168,7 +2168,7 @@ FFRT_C_API int ffrt_rwlock_rdlock(ffrt_rwlock_t* rwlock);
 - 对指定读写锁加读锁操作。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/inAXM3AXSVij4zzlIsTIbA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/kxO_vvIFQgq5bAXdnwErCw/note_3.0-zh-cn.png) 
  
 从API version 18开始，支持该接口。
   
@@ -2198,7 +2198,7 @@ FFRT_C_API int ffrt_rwlock_trywrlock(ffrt_rwlock_t* rwlock);
 - 对指定的读写锁进行尝试加写锁操作。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/RZehewZ2QYajsQ5CG9PNIQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/fQhVHxoJQv6DYtQNAGZz4g/note_3.0-zh-cn.png) 
  
 从API version 18开始，支持该接口。
   
@@ -2228,7 +2228,7 @@ FFRT_C_API int ffrt_rwlock_tryrdlock(ffrt_rwlock_t* rwlock);
 - 对指定的读写锁进行尝试加读锁操作。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/0jqDj39zTCGPCMGGcMXsuw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/1CDgo-0pQ0KlJd14jtGlZw/note_3.0-zh-cn.png) 
  
 从API version 18开始，支持该接口。
   
@@ -2258,7 +2258,7 @@ FFRT_C_API int ffrt_rwlock_unlock(ffrt_rwlock_t* rwlock);
 - 对指定的读写锁进行解锁操作。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/b9DILBYzSNCI43VJxANRnw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/icvv4kenR2SbdXvnrL21ug/note_3.0-zh-cn.png) 
  
 从API version 18开始，支持该接口。
   
@@ -2288,7 +2288,7 @@ FFRT_C_API int ffrt_rwlock_destroy(ffrt_rwlock_t* rwlock);
 - 对指定的读写锁进行销毁操作。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/wxYVVCXVSNeOgK8CpUJYbg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/EdVm_79wRa-LBLSsBPWkKw/note_3.0-zh-cn.png) 
  
 从API version 18开始，支持该接口。
   
@@ -2380,9 +2380,9 @@ int ffrt_cond_destroy(ffrt_cond_t* cond);
 
 - 该功能能够避免传统的pthread_cond_t在条件不满足时陷入内核的问题，在使用得当的条件下将会有更好的性能。
 
-- 注意：C API 中的ffrt_cond_t需要用户调用ffrt_cond_init和ffrt_cond_destroy显式创建和销毁，而C++ API 中依赖构造和析构自动完成。
+- 注意：C API中的ffrt_cond_t需要用户调用ffrt_cond_init和ffrt_cond_destroy显式创建和销毁，而C++ API中依赖构造和析构自动完成。
 
-- 注意：C API 中的ffrt_cond_t对象的置空和销毁由用户完成，对同一个ffrt_cond_t仅能调用一次ffrt_cond_destroy，重复对同一个ffrt_cond_t调用ffrt_cond_destroy，其行为是未定义的。
+- 注意：C API中的ffrt_cond_t对象的置空和销毁由用户完成，对同一个ffrt_cond_t仅能调用一次ffrt_cond_destroy，重复对同一个ffrt_cond_t调用ffrt_cond_destroy，其行为是未定义的。
 
 - 注意：在ffrt_cond_destroy之后再对ffrt_cond_t进行访问，其行为是未定义的。
 
@@ -2554,6 +2554,7 @@ FFRT_C_API int ffrt_cond_timedwait(ffrt_cond_t* cond, ffrt_mutex_t* mutex, const
 #include "ffrt/sleep.h"
 #include "ffrt/cpp/task.h"
 
+// 将毫秒级的相对超时时间转换为绝对超时时间点，供ffrt_cond_timedwait限时等待使用
 struct timespec timeoutms_to_tm(int timeout_ms) {
     struct timespec ts;
     clock_gettime(CLOCK_REALTIME, &ts);
@@ -2571,25 +2572,32 @@ int main()
     int a = 0;
     ffrt_cond_t cond;
     ffrt_mutex_t lock_;
+    // 初始化条件变量和互斥锁，必需
     ffrt_cond_init(&cond, nullptr);
     ffrt_mutex_init(&lock_, nullptr);
 
+    // 提交3个等待任务，任务内调用ffrt_cond_timedwait限时等待条件变量
     for (int i = 0; i < 3; i++) {
         ffrt::submit([&]() {
             int timeout = 2000;
+            // 计算限时等待的绝对超时时间点
             struct timespec tm = timeoutms_to_tm(timeout);
+            // 加锁后才能调用ffrt_cond_timedwait，等待期间互斥锁会被自动释放
             ffrt_mutex_lock(&lock_);
             auto start = std::chrono::high_resolution_clock::now();
+            // 限时等待条件变量，超时前收到广播通知会被提前唤醒
             ffrt_cond_timedwait(&cond, &lock_, &tm);
             auto end = std::chrono::high_resolution_clock::now();
             a = 123;
             ffrt_mutex_unlock(&lock_);
+            // 计算并打印ffrt_cond_timedwait实际等待的时长
             std::chrono::duration<double, std::milli> elapsed = end - start;
             double t = elapsed.count();
             std::cout << "ffrt_cond_timedwait " << t << " ms" << std::endl;
             }, {}, {});
     }
 
+    // 提交通知任务：延时1秒后加锁，修改共享变量并广播条件变量，唤醒所有等待的任务
     ffrt::submit([&]() {
         ffrt_usleep(1000 * 1000);
         ffrt_mutex_lock(&lock_);
@@ -2597,7 +2605,9 @@ int main()
         ffrt_cond_broadcast(&cond);
         ffrt_mutex_unlock(&lock_);
         }, {}, {});
+    // 等待所有任务执行完成
     ffrt::wait();
+    // 销毁条件变量和互斥锁，必需
     ffrt_cond_destroy(&cond);
     ffrt_mutex_destroy(&lock_);
     return 0;
@@ -3272,7 +3282,7 @@ FFRT_C_API int ffrt_fiber_init(ffrt_fiber_t* fiber, void(*func)(void*), void* ar
 返回值
  
 
-- 初始化成功返回ffrt_success，否则返回ffrt_error。
+- 初始化成功返回ffrt_success，否则返回ffrt_error_inval。
 
 - 返回错误的常见原因是stack_size不满足最小栈空间限制（不同平台存在差异），建议设置栈空间大小为4KB或以上。
 
@@ -3283,7 +3293,7 @@ FFRT_C_API int ffrt_fiber_init(ffrt_fiber_t* fiber, void(*func)(void*), void* ar
 - 该函数用于初始化纤程，需要传入启动纤程的函数指针和入参，以及运行时使用的栈空间，纤程不管理任何的内存，栈的生命周期由调用方管理。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/62ClFrOhTCGKKKH0qhbjdg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/-dzB7yU_TtOzs7wTT7h0HQ/note_3.0-zh-cn.png) 
  
 从API version 20开始，支持该接口。
   
@@ -3313,6 +3323,6 @@ FFRT_C_API void ffrt_fiber_switch(ffrt_fiber_t* from, ffrt_fiber_t* to);
 - 注意：本接口不校验from、to的有效性，调用方需自行校验地址有效性，否则会导致该进程崩溃。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/FqcIx8pgSQyijpS5eqAxMQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/KnMyLnYhSWu8LltIpu-oEg/note_3.0-zh-cn.png) 
  
 从API version 20开始，支持该接口。

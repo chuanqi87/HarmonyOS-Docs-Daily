@@ -63,19 +63,19 @@ Surface模式视频解码播放是通过调用系统AVCodec模块的能力实现
 - 
 创建解码输入和输出子线程，启动解码播放流程。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/IYPDX5T4Rh2QQ8mzhzUHsw/zh-cn_image_0000002834465659.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/G631ugpfQn2jmDP4J2IE4g/zh-cn_image_0000002810524448.png)
   
 
 - 
 输入子线程通过[OH_AVCodecCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-codecbase-oh-avcodeccallback)中的OnNeedInputBuffer异步回调函数指针获取可用的AVBuffer后，从解封装器中读取视频数据提交给解码器；实现向解码器输入待解码的视频数据。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/gRiRuscGRM67Dzd_-yN9zw/zh-cn_image_0000002806145910.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/MAuCDqgRTpKjZp-kYpFzHg/zh-cn_image_0000002838484381.png)
   
 
 - 
 解码输出子线程通过OnNeedOutputBuffer拿到解码后的帧数据，进行[音画同步](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-video-synchronization)处理后，通知解码器在Surface上完成渲染。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/qp6JeCUTROmwBxJ64l3VKQ/zh-cn_image_0000002834385669.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/znwibrz2SyyDKUngrMQfMA/zh-cn_image_0000002810364454.png)
   
 
  
@@ -257,13 +257,13 @@ int32_t VideoDecoder::RenderOutputBuffer(uint32_t bufferIndex, bool render)
 - 
 UI组件调整尺寸和位置，实现全屏页面布局。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/Q0WPUlVERIKnilg4nw6AyA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/xKRCgYMCTbav7CWNBR95lQ/note_3.0-zh-cn.png) 
  
 在Native侧可通过[OH_NativeWindow_NativeWindowSetScalingModeV2()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-external-window-h#oh_nativewindow_nativewindowsetscalingmodev2)接口设置XComponent的画面渲染缩放模式，通过设置[OHScalingModeV2](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-external-window-h#ohscalingmodev2)参数可选择按视频比例缩放画面播放或拉伸缩放以匹配视频窗口大小。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/4ygzXnrTTgq8RQJdCrNY2w/zh-cn_image_0000002805985978.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/BNrKDdFBR2i_H9hKigTtPg/zh-cn_image_0000002838524351.png)
   
 
  
@@ -334,7 +334,7 @@ XComponent({
 
 暂停播放通过阻塞输入和输出子线程实现。阻塞后输入子线程停止提交数据到解码器，输出子线程停止向Surface提供视频帧数据，达到暂停播放的效果。继续播放则是取消输入和输出子线程的阻塞状态，从而恢复播放状态。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/ybSra_oTR7OVviMAyqDDJw/zh-cn_image_0000002834465661.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/-H9cu7XkRWqo4emCSiZo-g/zh-cn_image_0000002810524450.png)
  
   
 []()[]()
@@ -416,7 +416,7 @@ int32_t Player::Resume()
 - 
 使用解封装器的[OH_AVDemuxer_SeekToTime()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avdemuxer-h#oh_avdemuxer_seektotime)方法，跳转到指定时间的上一个关键帧。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/dhiaXR6RQkm61COMtRzgQA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/jW6Si2tGR4qHWDYFq9efnQ/note_3.0-zh-cn.png) 
  
 
 - 关键帧（I帧）：是视频编码中的重要组成部分，它是一个完整的图像帧，能够独立解码。除I帧外还有前向预测帧（P帧）和双向预测帧（B帧）。
@@ -446,13 +446,13 @@ int32_t Player::Resume()
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/2rRobAwoRsiG33TAYH5etg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/aET4aF1ySoGsBAWB01diTQ/note_3.0-zh-cn.png) 
  
 除跳转到指定时间的上一个关键帧外，也可以选择其它跳转模式（例如跳转到下一个关键帧），具体可参考[OH_AVSeekMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-base-h#oh_avseekmode)。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/SzXbv-MKT3WqQevg8WtObw/zh-cn_image_0000002806145912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/lwrqrYBRS7aHhR3_pgUBDg/zh-cn_image_0000002838484383.png)
  
   
 []()[]()
@@ -515,7 +515,7 @@ ret = videoDecoder_->PushInputBuffer(bufferInfo);
 CHECK_AND_BREAK_LOG(ret == MEDIA_ERR_OK, "Push data failed, thread out");
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/XheCU8uHT8KwJ6vtOkjXMg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/unr38plkRQ64dmmuHUxErQ/note_3.0-zh-cn.png) 
  
 PPS：图像参数集 (Picture Parameter Set)，包含了一帧或多帧图像的公共编码参数。
  
@@ -549,7 +549,7 @@ SPS：序列参数集 (Sequence Parameter Set)，包含了一整个视频序列�
 - 从解封装器中拿到首帧数据，实现循环播放。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/W-S108ZJQ8KTOrt9i1xEmw/zh-cn_image_0000002834385671.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/SRuhmJK3QDWFpjrlepnveQ/zh-cn_image_0000002810364456.png)
  
   
 []()[]()
@@ -618,7 +618,7 @@ isAudioWaitSeek_.store(false);
 
 先设置音频播放速度，音频帧渲染速度变化后，视频帧根据[音画同步](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-video-synchronization)功能，进行同步追帧，实现倍速播放效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/DI3wXm-PQYS-aogWb7Iqxw/zh-cn_image_0000002805985980.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KkhNjNQ-SCGXstUGei8UqQ/zh-cn_image_0000002838524353.png)
  
   
 []()[]()
@@ -693,7 +693,7 @@ if (waitTimeUs > 0) {
 - 使用切换后的视频重新创建解码资源和解码子线程，具体请参考视频播放章节的[实现原理](#视频播放实现原理)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/VRCLcAxcRQCGvKykOXRrMw/zh-cn_image_0000002834465663.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/A-tdRFrPTQG5PZCb3MYcXw/zh-cn_image_0000002810524452.png)
  
   
 []()[]()

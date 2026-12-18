@@ -318,8 +318,10 @@ want：目标意图，指定结果的接收方。
 -        
 在支持EmbeddedUIExtensionAbility的设备上启动应用；
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/323vy8n8SOik5rJ2E6MdLg/zh-cn_image_0000002805985350.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/qGOzvIKYTyWWRNMxMqM-UQ/zh-cn_image_0000002810363830.jpg)
       
       
 -        
 点击terminateSelfWithResult按钮，提供方内容消失，页面显示onTerminated信息。
+       
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/e1NSPNohQ3qF9JA25DaIQw/zh-cn_image_0000002838523727.jpg)

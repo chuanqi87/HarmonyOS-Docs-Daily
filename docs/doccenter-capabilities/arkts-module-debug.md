@@ -79,7 +79,7 @@ Fault thread info:
 ...
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/N99MnEs1SZKsTimJ3vv0UA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/wr4aSTTcRo-q3taiP7VtCg/caution_3.0-zh-cn.png) 
  
 模块加载链路调试最多打印64KB内容，对于嵌套深度较大的场景，CppCrash和JsCrash会省略掉中间的栈。
   
@@ -202,7 +202,7 @@ hdc shell param set persist.ark.properties 0x000105c
  
 使用HiSmartPerf抓取trace：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/7MKvRf4pSL-lqEglgR5j2A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/7YNxyQvqSEadhKJnXr0v_Q/note_3.0-zh-cn.png) 
  
 HiSmartPerf工具是一个独立的性能调优工具，用于采集测试时间段内系统、CPU和GPU的性能数据。通过可视化界面进行直观的呈现，便于开发者分析所开发应用运行时的性能表现和原因，以此为基础进行深入的性能优化，以使应用运行更加流畅。
   
@@ -216,7 +216,7 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
   
 打开HiSmartPerf工具，进入游戏性能分析的CPU Trace页面。虽然标题是游戏性能分析，但分析场景并不仅限于游戏场景。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/t0ZJDym5RRWJqLJxotfTNw/zh-cn_image_0000002834384249.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-1GpBHuSQQqjcFrDvsPkKg/zh-cn_image_0000002838482959.png)
   
 
 - 
@@ -224,13 +224,13 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
   
 采集完成后将提示文件回传，当文件较大时请耐心等待。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ZAcJK4YYTAechN13uv6YtQ/zh-cn_image_0000002805984558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/i7QcubjdTH-u-BrleOsCLA/zh-cn_image_0000002810363032.png)
   
 
 - 
 打开trace文件并选择需要查看的应用
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/Tp06yn_eT9uENWLtkdpzzw/zh-cn_image_0000002834464245.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MHiBMaX6SNKUD22BvaCRow/zh-cn_image_0000002838522931.png)
   
 
  
@@ -240,12 +240,12 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
 
 实例化的文件以及so在SourceTextModule::Instantiate下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Mi0vI9QnQwyePilLLLupzQ/zh-cn_image_0000002806144492.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/CGvLSai8RF2uwHz0DY_JRw/zh-cn_image_0000002810523026.png)
  
 执行的文件以及so在SourceTextModule::Evaluate下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/mA-liE8xRfW_WE99agX7fQ/zh-cn_image_0000002834384251.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/i6qn4bHrQ9yvd_T9EdQRKA/zh-cn_image_0000002838482961.png)
  
 选中需要分析的区域，会在下方生成表格。可以根据表格数据对耗时长的文件进行性能优化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/-c7cQ0CfTsSrdOOuAIvA6A/zh-cn_image_0000002805984560.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/WREon4skSXSgtUUoGCtspA/zh-cn_image_0000002810363034.png)

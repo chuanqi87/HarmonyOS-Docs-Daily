@@ -57,19 +57,19 @@
 - 
 选择目标应用后，左侧导航栏选择“推广运营 > 增长运营 > App Linking > 聚合链接”，选择“链接前缀”页签，点击“添加链接前缀”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/cNl_oTzBQxOqElvfmM1OAA/zh-cn_image_0000002806146240.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/l512lRnwTzCdOtT6j3gZ6A/zh-cn_image_0000002838484707.png)
   
 
 - 
 在HarmonyOS 开发者中心提供的免费域名（例如中国站点的域名：drcn.agconnect.link）前再设置一个前缀字符串，前缀字符串仅支持小写字母和数字，且必须确保此前缀唯一。设置完成后点击“下一步”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/E4sJLLniSgyvW3Mcgr1qFw/zh-cn_image_0000002834385999.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/IONmn4CYStm_kuxBu3m4-Q/zh-cn_image_0000002810364780.png)
   
 
 - 
 等待域名地址验证通过后，页面将显示完整域名。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/jN3axRIoQU6pTnsBcy1X8A/zh-cn_image_0000002805986312.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/MPlaiS-ORoeiduNnb9HYcA/zh-cn_image_0000002838524677.png)
   
 
  
@@ -87,13 +87,13 @@
 - 
 选择目标应用后，左侧导航栏选择“推广运营 > 增长运营 > App Linking > 聚合链接”，选择“网址允许清单”页签，点击“添加允许清单规则”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/LZpDQZLsSfOiSXtQ04VS8Q/zh-cn_image_0000002834465993.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/1okcwu8vR7OhzauJGwB2RA/zh-cn_image_0000002810524776.png)
   
 
 - 
 使用正则表达式设置允许清单规则，设置完成后点击右上角的“发布”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/bDhZJriJTAK2AoxRbsSxXA/zh-cn_image_0000002806146242.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/tcEfWPr8SeKWc4mcQ6qvlQ/zh-cn_image_0000002838484709.png)
   
 
  
@@ -111,13 +111,13 @@
 - 
 选择目标应用后，左侧导航栏选择“推广运营 > 增长运营 > App Linking > 聚合链接”，选择“聚合链接”页签，点击“创建聚合链接”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/5d7KQAl8QYCuAzVLaXxxcw/zh-cn_image_0000002834386001.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/KyYmrVDMT0S-eyzZs_K_IQ/zh-cn_image_0000002810364782.png)
   
 
 - 
 设置短链接，完成后点击“下一步”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SuXM7OA2RD-JwWT8LCoUvA/zh-cn_image_0000002805986314.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/bHfaksciSf-vI_eWROsQQg/zh-cn_image_0000002838524679.png)
    
 
 
@@ -137,7 +137,7 @@
 - 
 设置深度链接，完成后点击“下一步”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RiYUqHWZRxOr_1IfVXiRRw/zh-cn_image_0000002834465995.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/Hj1Oj4aRRZ6SrK2FsqFEyw/zh-cn_image_0000002810524778.png)
    
 
 
@@ -161,7 +161,7 @@
 - 
 设置聚合链接在HarmonyOS系统的链接行为，完成后点击“下一步”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/XqPEDt3ESeaablHwHaEwSw/zh-cn_image_0000002806146244.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/0NbIHaHKR-ikZ-QYHZaChA/zh-cn_image_0000002838484711.png)
    
 
 
@@ -185,7 +185,7 @@
 - 
 （可选）在“设置跟踪参数”页面，设置广告跟踪参数，可用于广告、流量跟踪。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Hb_BLxiRSAiQFZihyXlsaw/zh-cn_image_0000002834386003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/HDcftbhFQmmoy0QRIIkqHw/zh-cn_image_0000002810364784.png)
    
 
 
@@ -203,13 +203,13 @@
 - 
 （可选）设置社交分享标识，可用于社交软件之间的分享，设置完成后点击“下一步”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/PRYvVpAzSF6dVvcmWzIhOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/HqyNCLmbRHSoI-vpYckltw/note_3.0-zh-cn.png) 
  
 设置了社交分享标识参数后，可通过[社交分享标识说明](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-applinking-socialdescription-0000001055261926)了解设置效果。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/c3Ef_scpT0WXFmfnowuHJA/zh-cn_image_0000002805986316.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ZoPjIq_7Qm2hYFZvMiUBdA/zh-cn_image_0000002838524681.png)
    
 
 
@@ -227,7 +227,7 @@
 - 
 （可选）设置预览页，可以将用户引导至合适的目标位置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/10XFhpBESHKDCOPWr8yC0A/zh-cn_image_0000002834465997.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/q6TXVxSKR4avq_JyFuwuTw/zh-cn_image_0000002810524780.png)
    
 
 
@@ -261,11 +261,11 @@
 - 
 点击网址中的二维码图标，或对应操作栏下方的“二维码下载”，可以下载该聚合链接的二维码图片。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/sHoHOJaQRwS5Zk-h_RW3Qg/zh-cn_image_0000002806146246.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/I5BCTGFSSF-bvgbW2alxMQ/zh-cn_image_0000002838484713.png)
   
  点击对应操作栏下方的“链接详情”，可以查看该聚合链接的详情，包括深度链接地址、HarmonyOS应用包名、短链接地址等。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/SxFdQtcuTWO0sAWXQ8Ul8A/zh-cn_image_0000002834386005.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ghwR_fV1TES35EBy84xgGQ/zh-cn_image_0000002810364786.png)
   
 
   
@@ -305,17 +305,17 @@
 - 
 单条归档：在聚合链接列表，选择待归档聚合链接对应“操作”列下方的“归档”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/DeNZ0N-6TheTSfXfkXeJUw/zh-cn_image_0000002805986318.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/afanjm2JRSChN9kNBB_hyw/zh-cn_image_0000002838524683.png)
   
 
 - 
 批量归档：在列表，勾选多条待归档，选择右上角“批量操作”的下拉选项中的“归档”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/IZhNYHUdS6y9oDrWNN0V8w/zh-cn_image_0000002834465999.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/zZx5Bm5hQs6Z4zpnkZAyfg/zh-cn_image_0000002810524782.png)
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/1wDSMvQOTzOSF7WnfGU4zg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/C4nuWpvYQLCjGP_BQJ6E-Q/note_3.0-zh-cn.png) 
  
 可以通过时间筛选，选择查看“7天内已归档”的聚合链接。还可以点击“操作”列下方的“撤销归档”，将已归档的聚合链接恢复原状。
   
@@ -347,7 +347,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/kZ4CE1cdR2a_OrKYrJg37A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ifWwlc1NSQOjgOI8t2H91w/note_3.0-zh-cn.png) 
  
 skills标签下默认包含一个skill对象，用于标识应用入口。应用跳转链接不能在该skill对象中配置，需要创建独立的skill对象。
   

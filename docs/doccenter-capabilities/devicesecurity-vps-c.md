@@ -27,11 +27,11 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/FY6doZ4cTHyhrYVS5ieoJQ/zh-cn_image_0000002805985780.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ip61aD14QB2U7yaRjQ0m2w/zh-cn_image_0000002838524153.png)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Xv2YWHDSS8O2lkv_bY8D-A/zh-cn_image_0000002834465463.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/sYtJCZh7SKqskler-eQGgA/zh-cn_image_0000002810524252.png)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/IS0nHTUFSiOB_3ZIhxBtww/zh-cn_image_0000002806145714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/dkXaKcIjTAeOdaQU3PNYIQ/zh-cn_image_0000002838484185.png)
      
 流程说明：
      
@@ -87,7 +87,7 @@ SecurityAntivirus_ErrCode HMS_SecurityAntivirus_QueryPreinstalledAntivirus
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/eCzd9bbkTBefeje-p7gt8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/kQC8YjxTRh2kflXZfHGynQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -158,7 +158,7 @@ printf("HMS_SecurityAntivirus_UnregisterAntivirus ret = %d \n", ret);
 -        
 零信任应用执行接口调用，查询当前所有在HarmonyOS安全防护服务中注册的三方EDR应用信息，需要ohos.permission.MANAGE_ANTIVIRUS权限。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/OCMKe9RLTF-K7nKqaHV3VQ/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/87JMexsRRzqozVdWL7p0TQ/caution_3.0-zh-cn.png)         
          
 零信任应用在根据应用进程信息进行业务处理后，需要释放查询接口出入参的内存。
         
@@ -175,7 +175,7 @@ printf("HMS_SecurityAntivirus_QueryAntivirus ret = %d \n", ret);
 -        
 MDM应用执行接口调用，实现HarmonyOS安全防护服务的启停，需要ohos.permission.MANAGE_PREINSTALLED_ANTIVIRUS权限。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/GbE135b9SoO9n2Jzbz0mLw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/TLNYqN5JQXqdqik6Bkl_ZQ/caution_3.0-zh-cn.png)         
          
 MDM应用在根据应用进程信息进行业务处理后，需要释放查询接口出入参的内存。
         

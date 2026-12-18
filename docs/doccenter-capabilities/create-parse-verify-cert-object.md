@@ -19,7 +19,7 @@ import { cert } from '@kit.DeviceCertificateKit';
       
       
 -        
-基于已有的X.509证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert)创建证书对象。
+基于已有的X.509证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cert#certcreatex509cert-1)创建证书对象。
       
       
 -        

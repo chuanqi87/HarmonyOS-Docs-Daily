@@ -353,7 +353,7 @@ const char *SRC_CALL_NATIVE = R"JS(
  
 预期输出结果（ISO-8859-1编码不支持中文，传入中文字符会导致乱码）：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/qHyxGDW1RzmTUn08HyJGlw/zh-cn_image_0000002806146852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ojuNFCGfRL-S4sjXie5tAw/zh-cn_image_0000002838485317.png)
  
 注意事项：getValueStringLatin1(arg)入参arg必须为字符串类型，否则接口调用会失败。
  

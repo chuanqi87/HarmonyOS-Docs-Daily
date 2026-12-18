@@ -505,7 +505,7 @@ console.info(`${strContainer.getValue()}`); // 'Hello'
 []()[]()
 #### [h2]接口作为类的类型约束
 
-接口可用作泛型参数的约束（如<T extends Comparable<T>>），限制类型参数必须实现指定接口，从而在泛型代码中安全调用接口成员。
+接口可用作类型参数的约束（如<T extends EquatableComparable<T>>），限制类型参数必须实现指定接口，从而在泛型代码中安全调用接口成员。
  
 ```TypeScript
 interface EquatableComparable<T> {

@@ -6,7 +6,7 @@
     
 如果开发者需要获取应用程序运行设备的环境参数（如多语言、深浅色模式等）以进行不同的场景判断，可以使用Environment设备环境查询。
     
-Environment是ArkUI框架在应用程序启动时创建的单例对象，为[AppStorage](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-appstorage)提供应用程序运行状态的属性。所有属性都是不可变的简单类型。
+Environment是ArkUI框架在应用程序启动时创建的单例对象，为[AppStorage](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-appstorage)提供应用程序运行状态的属性。所有属性都是不可变的简单类型（string，number和boolean）。
     
 Environment提供了读取系统环境变量并将其值写入AppStorage的功能。开发者需要通过AppStorage获取环境变量的值。详细信息请参阅 [Environment 内置参数](#environment内置参数)。
     
@@ -113,7 +113,7 @@ Environment.envProp('languageCode', 'en');
      
 设备环境到Component的更新链：Environment --> AppStorage --> Component。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/FG9HZ1xgSMCY_rpwTqB9nQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/0vI3dH0XRIWkydNJrHy_jQ/note_3.0-zh-cn.png)       
        
 应用无法修改环境变量参数，因此使用@StorageProp获取。这样即使在组件内修改，也不会同步回AppStorage中，影响其他组件处获取环境变量的结果。
       
@@ -143,7 +143,7 @@ struct UiEnvironment {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/rJTegV-NTROuSbawmbYMmA/zh-cn_image_0000002834464387.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/GH5-FAuySia011cxFGzRWQ/zh-cn_image_0000002838523073.png)
     
     
      []()[]()     

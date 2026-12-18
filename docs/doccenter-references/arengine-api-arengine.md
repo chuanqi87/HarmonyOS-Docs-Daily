@@ -141,7 +141,7 @@ import { arEngine } from '@kit.AREngine';
 -        
 分辨率：
        
-以640*480为基准，按比例计算。如：选取图像分辨率为320*240，以基准分辨率计算其比值为0.5，对应评价Fit。
+以640*480为基准，按比例计算。如：选取图像分辨率为480*360，以基准分辨率计算其比值为0.5625，对应评价Fit。
        
         
                    
@@ -151,7 +151,7 @@ import { arEngine } from '@kit.AREngine';
           
             | (0.2, 0.3]            | Bad          
           
-            | (0.35, 0.45]            | Unfit          
+            | (0.3, 0.45]            | Unfit          
           
             | (0.45, 0.7]            | Fit          
           
@@ -1045,7 +1045,7 @@ deserialize(buffer: ArrayBuffer): Promise<void>
      
 将增强图像数据库数据反序列化为一个新的增强图像数据库对象。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/4wqlIdfRRLmJzswINLRZQg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/1TvVGb2dRbSbCZSooj9PMw/note_3.0-zh-cn.png)       
        
 这个操作是耗时的，建议在后台线程中运行。
       
@@ -1947,7 +1947,7 @@ detachAnchor(anchor: ARAnchor): void
      
 停止追踪并解绑锚点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/m6mo5fySQiepX4FUghWkOw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/1xplF4N9TDKOltDppURFZA/note_3.0-zh-cn.png)       
        
 由于此函数并没有释放锚点[ARAnchor](#aranchor)，开发者需要通过调用[ARAnchor.release](#aranchorrelease)来释放锚点。
       
@@ -2432,7 +2432,7 @@ detach(): void
      
 停止追踪并解绑锚点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/sM0jkL-tQTi-v3XPyV-84A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/h7vW4BJqQjy0fJUgo46cng/note_3.0-zh-cn.png)       
        
 这个函数不会释放锚点，开发者需要通过调用[ARAnchor.release](#aranchorrelease)方法来释放锚点。
       
@@ -2620,7 +2620,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceBlendShapes: arEngine.ARBlendShapes = face.getBlendShapes();
   faceBlendShapes.getData();
@@ -2673,7 +2673,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceBlendShapes: arEngine.ARBlendShapes = face.getBlendShapes();
   faceBlendShapes.getTypes();
@@ -2726,7 +2726,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceBlendShapes: arEngine.ARBlendShapes = face.getBlendShapes();
   faceBlendShapes.release();
@@ -2801,7 +2801,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceLandmark: arEngine.ARLandmark = face.getLandmark();
   faceLandmark.getVertices2D();
@@ -2854,7 +2854,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceLandmark: arEngine.ARLandmark = face.getLandmark();
   faceLandmark.getVertices3D();
@@ -2907,7 +2907,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceLandmark: arEngine.ARLandmark = face.getLandmark();
   await faceLandmark.release();
@@ -3128,7 +3128,7 @@ if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
   let frame: arEngine.ARFrame = arSession.getFrame();
   let camera: arEngine.ARCamera = frame.getCamera();
-  camera.getProjectionMatrix(0, 1);
+  camera.getProjectionMatrix(0.1, 1);
 }
 ```
     
@@ -3246,7 +3246,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   face.getGeometry();
 }
@@ -3298,7 +3298,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   face.getBlendShapes();
 }
@@ -3350,7 +3350,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   face.getLandmark();
 }
@@ -4202,7 +4202,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceGeometry: arEngine.ARGeometry = face.getGeometry();
   faceGeometry.getVertices();
@@ -4255,7 +4255,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceGeometry: arEngine.ARGeometry = face.getGeometry();
   faceGeometry.getTexCoord();
@@ -4308,7 +4308,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceGeometry: arEngine.ARGeometry = face.getGeometry();
   faceGeometry.getIndices();
@@ -4361,7 +4361,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceGeometry: arEngine.ARGeometry = face.getGeometry();
   faceGeometry.getTriangleLabels();
@@ -4414,7 +4414,7 @@ import { arEngine, arViewController } from '@kit.AREngine';
 let ret :boolean = arViewController.isARTypeSupported(arEngine.ARFeatureType.ARENGINE_FEATURE_TYPE_FACE);
 if (ret) {
   // arSession创建参考ARSession.getFrame接口示例代码
-  let trackables: Array<arEngine.ARTrackable> = session.getAllTrackables(arEngine.ARTrackableType.FACE);
+  let trackables: Array<arEngine.ARTrackable> = arSession.getAllTrackables(arEngine.ARTrackableType.FACE);
   let face: arEngine.ARFace = trackables[0] as arEngine.ARFace;
   let faceGeometry: arEngine.ARGeometry = face.getGeometry();
   await faceGeometry.release();

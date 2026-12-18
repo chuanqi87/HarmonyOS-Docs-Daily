@@ -11,7 +11,7 @@
      
 该示例主要演示了如何通过全局[animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativeanimateapi-1#animateto)接口添加属性动画。NDK接口开发的UI界面挂载到ArkTS主页面的完整流程可参考[接入ArkTS页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-access-the-arkts-page)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Gn9hNMJ2SJSodBBXR2yjMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/oz0v8A-vTzeMm8gHMo4KKA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -140,7 +140,7 @@ update->callback = [](void *user) {
 animateApi->animateTo(context, option, update, completeCallback);
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/OYqmfnkKQwO33TGyynIPFQ/zh-cn_image_0000002806145298.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/TQAt2NrrRAqiRqjAAIWCMw/zh-cn_image_0000002838483769.gif)
       
      
     
@@ -290,7 +290,7 @@ void OnButtonShowClicked(ArkUI_NodeEvent *event)
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/nPL-FN7oQPWuJ8pByEdf0g/zh-cn_image_0000002834385055.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WBYVGOAuSJWiYpf-iFsw7Q/zh-cn_image_0000002810363842.gif)
       
      
     
@@ -450,7 +450,7 @@ void OnImageTransitionClicked(ArkUI_NodeEvent *event)
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/bBCBMnxoRCCuPd26CbISvA/zh-cn_image_0000002805985362.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/y4MyE81GSpqM01I8ZUOIjg/zh-cn_image_0000002838523739.gif)
       
      
     
@@ -472,7 +472,7 @@ auto textNode = std::make_shared<ArkUITextNode>();
 textNode->SetTextContent("这是关键帧动画");
 // 设置宽度为120，NUM_120 = 120
 textNode->SetWidth(NUM_120);
-// 设置高度为120，NUM_120 = 120
+// 设置高度为50，NUM_50 = 50
 textNode->SetHeight(NUM_50);
 // 创建Button，后续创建的关键帧动画作用在Button组件上
 auto button = std::make_shared<ArkUIButtonNode>();
@@ -555,7 +555,7 @@ auto onTouch = [](ArkUI_NodeEvent *event) {
         auto delay = OH_ArkUI_KeyframeAnimateOption_GetDelay(option);
         auto iter = OH_ArkUI_KeyframeAnimateOption_GetIterations(option);
         auto expected = OH_ArkUI_KeyframeAnimateOption_GetExpectedFrameRate(option); // 获取关键帧动画参数的期望帧率
-        auto dur0 = OH_ArkUI_KeyframeAnimateOption_GetDuration(option, NUM_1); // NUM_1 = 1
+        auto dur0 = OH_ArkUI_KeyframeAnimateOption_GetDuration(option, NUM_0);
         auto dur1 = OH_ArkUI_KeyframeAnimateOption_GetDuration(option, NUM_1);
         auto curves = OH_ArkUI_KeyframeAnimateOption_GetCurve(option, NUM_1); // 获取关键帧动画某段状态动画曲线
         g_keyframe_text->KeyframeAnimatetoToString(dur0, dur1, delay, iter, *expected);
@@ -569,7 +569,7 @@ column->AddChild(textNode);
 column->AddChild(button);
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/f2AljQL4S2SoDhRxfq4TsA/zh-cn_image_0000002834465049.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/2K6CHGJKSKiS31MdTdfdMQ/zh-cn_image_0000002810523838.gif)
     
     
      []()[]()     
@@ -789,4 +789,4 @@ std::shared_ptr<ArkUIBaseNode> CreateAnimator()
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ZSBrAGfuRY6xsypUv_kWtA/zh-cn_image_0000002806145300.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/1J142gsLRdKXPhWNcwt8eQ/zh-cn_image_0000002838483771.gif)

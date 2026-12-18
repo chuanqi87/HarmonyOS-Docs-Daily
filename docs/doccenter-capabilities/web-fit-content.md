@@ -27,7 +27,7 @@ Web布局跟随系统：
                
           | 图一 Web布局跟随系统          | 图二 Web布局跟随系统实机效果        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/oojaY-2ERVuHQNeXYhwE5w/zh-cn_image_0000002834465201.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/2GlGfhpDRLC0vHWUJB3mRg/zh-cn_image_0000002806145452.gif)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/MaSTzXLwS_yzOHQ-p1U9zA/zh-cn_image_0000002810523990.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/4sbLa3nzTvKNTVi1-cKtmA/zh-cn_image_0000002838483923.gif)        
              
      
      
@@ -39,7 +39,7 @@ Web组件大小自适应页面内容布局：
                
           | 图三 Web组件大小自适应页面内容布局          | 图四 Web组件大小自适应页面内容布局实机效果        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/eG5tXvqlRZe6MxKcqc1cgQ/zh-cn_image_0000002834385209.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/bztL6FSgQsSFAwkvFM8RQg/zh-cn_image_0000002805985518.gif)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/JBrnulfSRj2_MKNv4M6ucQ/zh-cn_image_0000002810363996.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/XBzOnYQZRhuNYsZDBy01PQ/zh-cn_image_0000002838523893.gif)        
              
      
     

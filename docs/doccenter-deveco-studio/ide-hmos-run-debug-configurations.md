@@ -31,13 +31,13 @@
 []()[]()
 #### 设置调试代码类型
 
-点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/QdXImFJfQMqe_XjmwfW7ig/zh-cn_image_0000002798591116.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/s_CuJEDgQK6-cYdIz8FSuA/zh-cn_image_0000002798591118.png)按钮打开配置界面。
+点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/_tlEocN0S3SoB-rc9aeNag/zh-cn_image_0000002838366893.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/LrdmxZu5TGmwWZ_pkKwejQ/zh-cn_image_0000002810166980.png)按钮打开配置界面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/hR9d7_GAQiCrlR-rPoewjA/zh-cn_image_0000002798751040.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/7mc0oQU_TKKaO5NfH7U2rg/zh-cn_image_0000002838446899.png)
  
 在配置界面中点击调试器选项并设置调试类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/wrEoAFKhRXK7LTQ_S_lQBg/zh-cn_image_0000002827190963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/HvR2lCCTS8K1zKsQmY0I5Q/zh-cn_image_0000002838446903.png)
  
 工程调试类型默认为Detect Automatically，关于各调试类型的说明如下表所示：    
 
@@ -95,9 +95,9 @@ DevEco Studio支持当代码无变化时，不进行推包安装。即根据模�
  
 设置方法如下：
  
-点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/5VVwPYt6TL-PvOpAyapA5w/zh-cn_image_0000002827030997.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/icHMAkhDRIyYC_8M9khEYA/zh-cn_image_0000002798591124.png)按钮打开配置界面。在配置界面通用中设置指定模块的HAP安装方式，勾选保留应用数据，则表示采用覆盖安装方式，保留应用/元服务缓存数据。
+点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/orqNwpfGQIOB6MgVGMEr6A/zh-cn_image_0000002810166984.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/gQifPic3SG-7apgOFzupfw/zh-cn_image_0000002810166964.png)按钮打开配置界面。在配置界面通用中设置指定模块的HAP安装方式，勾选保留应用数据，则表示采用覆盖安装方式，保留应用/元服务缓存数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/T5B6o_5PQjCZuv_HPHHzMg/zh-cn_image_0000002798591108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/EC3Ps_meQuah1TP7CKrCfQ/zh-cn_image_0000002810326964.png)
  
  
 []()[]()
@@ -105,7 +105,7 @@ DevEco Studio支持当代码无变化时，不进行推包安装。即根据模�
 
 如果未进行自定义，将按默认配置安装和运行应用。如果开发者需要对应用安装、运行等流程增加参数配置，可在安装参数和启动参数下进行配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/4AsslJb9TPKAUFuR5TkRyg/zh-cn_image_0000002798751038.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/NCedOckwRaqYw8XTm6IPVg/zh-cn_image_0000002810166974.png)
  
 
 - 安装参数
@@ -119,7 +119,7 @@ DevEco Studio支持当代码无变化时，不进行推包安装。即根据模�
 - 启动参数
 
 - 启动：指定在安装应用后启动的Ability。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/XAukIVi8QqGNj8UMOsQxmw/zh-cn_image_0000002798591110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ELqluYLVQymf7uxVTOBUxg/zh-cn_image_0000002810326952.png)
  
 
 - 空：只安装不启动任何Ability。
@@ -127,13 +127,13 @@ DevEco Studio支持当代码无变化时，不进行推包安装。即根据模�
 - 默认 Ability：默认的EntryAbility，即module.json5文件中配置了“skills”属性的第一个ability；若无配置“skills”属性的ability，则取“mainElement”指定的ability（该ability需存在于“abilities”数组内）；若“mainElement”未指定，则取“abilities”数组内的第一个ability。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/nDhsLqk6R1uLUCOVvju0aQ/zh-cn_image_0000002827031003.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ygII8-w9QT-gwsf7RrMchg/zh-cn_image_0000002838366903.png)
  
 
 - 指定 Ability：工程中的UIAbility或ExtensionAbility。
 可以在工程中添加UIAbility或ExtensionAbility，详细请参阅[UIAbility开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability)或[ExtensionAbility开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/extensionability-overview)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/iNBvyepqT3aHmZelYWJSbw/zh-cn_image_0000002798751028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/LnmN6T6bQQqm9FBbilr4CQ/zh-cn_image_0000002838366889.png)
  
 
  
@@ -149,16 +149,16 @@ DevEco Studio支持当代码无变化时，不进行推包安装。即根据模�
 
 如果开发者需要配置和管理应用开发环境，以及控制应用程序的行为，可配置环境变量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/uFlnIud8RRm3OijTA9hIug/zh-cn_image_0000002827031007.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/a2Rc9_A7Q0KpOgym6V8Rkg/zh-cn_image_0000002810326970.png)
  
-点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/BnGggU-3Sny4GQmlMoJSEQ/zh-cn_image_0000002827031009.png)按钮，新增一行配置项。当前支持以下配置项：
+点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/F68YKl9hQDmA39jVAdCNFQ/zh-cn_image_0000002838366891.png)按钮，新增一行配置项。当前支持以下配置项：
  
 
 - ASAN_OPTIONS：在运行时配置ASan的行为，包括设置检测级别、输出格式、内存错误报告的详细程度等，具体可配置的value请参见[配置参数](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection#section1496994494018)。若开发者未配置log_exe_name、abort_on_error，DevEco Studio将自动填充。ASAN_OPTIONS是应用级别的，只在entry和feature模块中配置生效，HAR/HSP模块配置不生效。
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/VJm0aUmMTDafbyCgo43FAw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/3n8ZhQLySPOagOU-HXHtGQ/note_3.0-zh-cn.png) 
 
 当配置环境变量后，保留应用数据覆盖安装不生效。
  
@@ -177,9 +177,9 @@ DevEco Studio支持当代码无变化时，不进行推包安装。即根据模�
  
 设置方法如下：
  
-点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/LoBF9Q-sSqKZ-gNVlIzKaA/zh-cn_image_0000002798591120.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/mPFADEE-SOuMNS1has5LRw/zh-cn_image_0000002798751030.png)按钮打开配置界面。在配置界面通用中，勾选多包推送，选择多个模块。
+点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/tDIDPh7iQMuelO-cso4UKg/zh-cn_image_0000002838446915.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/_V7p6jdTRpu0h-4xbYc8kQ/zh-cn_image_0000002838366905.png)按钮打开配置界面。在配置界面通用中，勾选多包推送，选择多个模块。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/s2X8zVKsSay5you0W8nWNg/zh-cn_image_0000002827190953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/CyB9qt-3QgqB-WQj4iJE4w/zh-cn_image_0000002838446907.png)
  
  
 []()[]()
@@ -189,12 +189,12 @@ DevEco Studio支持当代码无变化时，不进行推包安装。即根据模�
  
 设置方法如下：
  
-点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/DcHfjeShRdC9y_OWbd3_qQ/zh-cn_image_0000002827190965.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Gp2gJtmtTo-rQpSY5zw7hA/zh-cn_image_0000002827030999.png)按钮打开配置界面。在配置界面通用中，勾选自动依赖。
+点击编辑器上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/jTaMkNHRTpOovQgtmw0fDw/zh-cn_image_0000002810166966.png)按钮，在菜单中点击Application并选择相应模块，点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/1D9YG2A7Tw6v4qBp_X4MIw/zh-cn_image_0000002838446901.png)按钮打开配置界面。在配置界面通用中，勾选自动依赖。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/umaslWwGRoy2ncw-tgfJMA/zh-cn_image_0000002798751026.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/E_q7J1f9TbGuL9YWUe3lOw/zh-cn_image_0000002810326950.png)
  
-在前置任务中，可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/MGmpkcE6RMmqkQmFTZVFyw/zh-cn_image_0000002827190959.png)添加应用启动前的任务，也可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/682y_IcUSvCSIvlD-04kug/zh-cn_image_0000002827031011.png)移除任务。
+在前置任务中，可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/SwrLBkv9RliJTusjDlEv7g/zh-cn_image_0000002838366899.png)添加应用启动前的任务，也可以点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/BedUvSdsRFKnwyO9SWSjwg/zh-cn_image_0000002838446913.png)移除任务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/1Cbj5XYlSEyNy7ruH3048Q/zh-cn_image_0000002798751034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/9S2MXhA6SzyQuMqwutDgHQ/zh-cn_image_0000002810166962.png)
  
 在勾选自动依赖后，可以同时勾选多包推送，从而达到推送所有包的效果。

@@ -8,7 +8,7 @@
  
 该能力常用于图片编辑中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/NtwfRNE4RkeZQAKcdDlfLg/zh-cn_image_0000002834465727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/RUW9dgnITlOkrfNVX0TdWg/zh-cn_image_0000002810524514.png)
   
 []()[]()
 #### 规格说明

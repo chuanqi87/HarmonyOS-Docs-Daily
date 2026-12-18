@@ -145,7 +145,7 @@ Web组件在加载URL前会触发[onLoadIntercept](https://developer.huawei.com/
  
 图 1 基于onLoadIntercept()的请求拦截流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/DhxCKfDaRS2U9bxp1sKCTQ/zh-cn_image_0000002834465217.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/KX9g3l-dTmiZQwn4X5bMpw/zh-cn_image_0000002810524006.png)
  
   
 []()[]()
@@ -157,7 +157,7 @@ Web组件在加载URL前会触发[onLoadIntercept](https://developer.huawei.com/
  
 图 2 请求重定向
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/-UhzcixrTTiU3HrcXW40Ww/zh-cn_image_0000002806145468.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nPtNVQ8yTgCHmGZn1kCiUA/zh-cn_image_0000002838483939.png)
  
 实现原理
  
@@ -257,7 +257,7 @@ Web组件在加载URL前会触发[onLoadIntercept](https://developer.huawei.com/
  
 图 3 页面白名单配置
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/V_zY8kF1R6atoOILPVDWPw/zh-cn_image_0000002834385225.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Iw2-16IbSJmi7oEMCx7XAw/zh-cn_image_0000002810364012.png)
  
 实现原理
  
@@ -400,7 +400,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](https://developer.huawe
  
 图 4 基于onInterceptRequest()的请求拦截流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/BRctQtSKS7Kv9AKcqw38Cg/zh-cn_image_0000002805985534.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/eQwQIfkdSRKPWNocFWv_oQ/zh-cn_image_0000002838523909.png)
  
   
 []()[]()
@@ -412,7 +412,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](https://developer.huawe
  
 图 5 本地资源替换
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/WWAcZ6C8RvWEs-_f1HKw_Q/zh-cn_image_0000002834465219.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/SqQKbUNrSKiSyyScY6FijQ/zh-cn_image_0000002810524008.png)
  
 实现原理
  
@@ -584,11 +584,11 @@ Web组件在加载URL之前会触发[onInterceptRequest](https://developer.huawe
  
 图 6 Wi-Fi网络环境下加载图片资源
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/P4yc6XHsRhupXfIS_3XZ-A/zh-cn_image_0000002806145470.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/5IV_KRHRS4W_m7u8vGYzyQ/zh-cn_image_0000002838483941.png)
  
 图 7 非Wi-Fi网络环境下加载本地占位图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/p80nE8sdQJ-zYZWcNPEU6A/zh-cn_image_0000002834385227.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/rha06iYgR-G0_P70HRzLrw/zh-cn_image_0000002810364014.png)
  
 实现原理
  
@@ -727,7 +727,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](https://developer.huawe
  
 图 8 基于WebSchemeHandler的请求拦截流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/tEhYYohqRpC17Bub68ohAA/zh-cn_image_0000002805985536.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/83DE1y-_TO-7hxuWqLzNJg/zh-cn_image_0000002838523911.png)
  
   
 []()[]()
@@ -739,7 +739,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](https://developer.huawe
  
 图 9 配置公共请求头
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/OMMfuWZYR5W7XY5Aaq3Gbg/zh-cn_image_0000002834465221.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/V5FKWZ0ZT5CJZK_QxOFdYQ/zh-cn_image_0000002810524010.png)
  
 实现原理
  

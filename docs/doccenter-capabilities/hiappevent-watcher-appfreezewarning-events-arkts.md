@@ -105,7 +105,7 @@ hiAppEvent.addWatcher({
       
       
 -        
-编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，新增按钮触发冻屏告警事件。示例代码如下：
+编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，新增按钮触发应用冻屏告警事件。示例代码如下：
        
 ```TypeScript
 Button("appFreezeWarning")

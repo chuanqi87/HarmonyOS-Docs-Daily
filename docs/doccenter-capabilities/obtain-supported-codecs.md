@@ -23,7 +23,7 @@ target_link_libraries(sample PUBLIC libnative_media_vdec.so)
 target_link_libraries(sample PUBLIC libnative_media_acodec.so)
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/GRnW6DPeT1G_3XYtoZ4Fmw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Q-QNHn6URuuAsTHy1i0UbQ/note_3.0-zh-cn.png)         
          
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
         
@@ -654,7 +654,7 @@ bool isSupported = OH_AVCapability_AreProfileAndLevelSupported(capability, AVC_P
      
 根据视频高度计算最大视频宽度的公式如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/sNmfVZWFRgGwfGKiCdWHXg/zh-cn_image_0000002805985962.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/DyQzh4D7Siq6OfJyTnOFPw/zh-cn_image_0000002838524335.png)
      
 MaxMBsPerFrameLevelLimits表示协议限定的编解码器最大每帧宏块数，MaxMBsPerFrameSubmit表示编解码器上报的最大每帧宏块数，实际生效的每帧最大宏块数（MaxMBsPerFrame）取这两者的最小值。在此基础上，结合给定的视频高度（height）以及单个宏块的宽和高（MBWidth和MBHeight，通常为16），即可推算得出该高度下所支持的最大视频宽度（maxWidth）。
      
@@ -774,7 +774,7 @@ if (ret != AV_ERR_OK || widthRange.maxVal <= 0) {
      
 根据视频的宽度和高度，计算最大帧率的公式如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/0xLxITXkRQimo83h5TH_Iw/zh-cn_image_0000002834465645.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/bVyzhh0rQQWSblf3B9rxUA/zh-cn_image_0000002810524434.png)
      
 MaxMBsPerSecondLevelLimits表示协议限定的编解码器最大每秒宏块数，MaxMBsPerSecondSubmit表示编解码器上报的最大每秒宏块数，实际能力取这两者的最小值。
      

@@ -27,7 +27,7 @@
 
 用户浏览视频列表时自动播放视频，在用户滑动视频列表时自动切换至首个完全可见的视频播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ZC94IYnpQMi-6IWYtOYWew/zh-cn_image_0000002834465743.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/qZz_T5JUQeKKLXb7XujeBg/zh-cn_image_0000002810524530.gif)
  
   
 []()[]()
@@ -37,7 +37,7 @@
  
 逻辑如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/xmk1bBRlSkOPpZAtFPUahQ/zh-cn_image_0000002806145992.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qloVoChaR1KPAEZIUzqTOg/zh-cn_image_0000002838484463.png)
  
   
 []()[]()
@@ -280,7 +280,7 @@ XComponent({
 
 视频播放无缝转场是影音娱乐类应用中的典型场景之一，如视频列表中自动播放的热门视频，点击当前播放视频跳转至视频详情页后继续播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/t5_CSlAPT6yoEIEJOaxRoQ/zh-cn_image_0000002834385753.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/O5V9dE2mTiuJpKUmifG0Rg/zh-cn_image_0000002810364536.gif)
  
   
 []()[]()
@@ -294,7 +294,7 @@ XComponent({
  
 逻辑如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/fMJzfZv8STu0vqHGLVZR5Q/zh-cn_image_0000002805986064.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/cM1WgHFsQfyewFaTmFTWRw/zh-cn_image_0000002838524433.png)
  
   
 []()[]()

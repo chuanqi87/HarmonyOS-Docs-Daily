@@ -11,7 +11,7 @@ ArkUI支持在前端使用ArkTS语言创建命令式节点，即[FrameNode](http
      
 针对上述场景，ArkUI提供命令式节点跨语言属性设置功能，即使用ArkTS语言创建的命令式节点，可以在Native侧进行属性设置。使用C语言创建的节点，可以在ArkTS侧进行属性设置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/cQg8m3WfTmG2kOSx-FVifQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/_BYloXuDQTSxdCNAjjeKkw/note_3.0-zh-cn.png)       
        
 下述示例中，需要先进行Native侧配置，请参考[接入ArkTS页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-access-the-arkts-page)完成。
       
@@ -808,7 +808,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libace_ndk.z.so hilog_ndk.z.
 -        
 运行程序，在示例主页面点击CrossLanguage按钮进入跨语言属性设置页面，在ArkTS侧点击setCrossLanguageOptions按钮，设置当前attributeSetting为true，在Native侧点击按钮，设置ArkTS侧Scroll组件滚动条的颜色和粗细属性。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/bvnbXOsSRpqSC0_Mj3i8Rg/zh-cn_image_0000002834384995.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/EpwDesg1SIao_x-0UyBSCw/zh-cn_image_0000002838483709.gif)
       
      
     

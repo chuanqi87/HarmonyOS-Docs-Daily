@@ -108,7 +108,7 @@ struct LinearGradientDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9mcgKl2CQ2iV_Ho8rzV8qQ/zh-cn_image_0000002834384955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/_p6ZS3awTjaWkvyBN4JEtg/zh-cn_image_0000002838483667.png)
     
     
      []()[]()     
@@ -223,7 +223,7 @@ struct SweepGradientDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/JeUUzIJYTrOtKRtWTEvD4A/zh-cn_image_0000002805985262.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/XGV8-oe6TCq4YL2p3-UI7Q/zh-cn_image_0000002810363740.png)
     
     
      []()[]()     
@@ -332,4 +332,4 @@ struct RadialGradientDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/MC_WsHzCR5-FxUSt7gnZig/zh-cn_image_0000002834464949.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/G2TMkiN_S4-vrn_uCBlXUw/zh-cn_image_0000002838523639.png)

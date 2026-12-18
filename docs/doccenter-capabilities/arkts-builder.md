@@ -22,7 +22,7 @@ ArkUI提供轻量的UI元素复用机制[@Builder](https://developer.huawei.com/
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/dNAesB_xS5a4eAugZXNqeg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3BRTv-SVTy67d8NUNbLp5A/note_3.0-zh-cn.png)      
       
 从API version 7开始支持。
       
@@ -352,13 +352,13 @@ struct PrivateBuilder {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/JmlPQIKGTiybqCcEEuQFbg/zh-cn_image_0000002834464305.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/RQnPScAxRxO__phXTV_9ww/zh-cn_image_0000002838522991.gif)
     
     
      []()[]()     
 #### [h2]使用全局自定义构建函数
      
-创建全局的@Builder函数，并在Column中通过overBuilder()方式调用。传递参数时，可以使用对象字面量形式，无论是简单类型还是复杂类型，值的任何变化都会触发UI界面的刷新。
+创建全局的@Builder函数，并在Column中通过overBuilder()方式调用。传递参数时，可以使用对象字面量形式，被字面量引用的状态变量的变化会触发@Builder函数内UI界面的刷新。
      
 ```TypeScript
 class ChildTmp {
@@ -450,7 +450,7 @@ struct ParentDemo {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/FkD6wyirRheVTbMFKTKD-A/zh-cn_image_0000002806144552.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/YnM1gtVQRzy54wxpWef5AQ/zh-cn_image_0000002810523086.gif)
     
     
      []()[]()     
@@ -510,7 +510,7 @@ struct ParentSample {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/y-pzrWR4S06EJfEMKr7qzQ/zh-cn_image_0000002834384311.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/n3hSy5MKSC6Avo9cHZ3XOA/zh-cn_image_0000002838483021.gif)
     
     
      []()[]()     
@@ -577,7 +577,7 @@ struct customBuilderDemo {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/plzY_O_YR2qdEGuZWpeGXQ/zh-cn_image_0000002805984620.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/WCKakTOhSfqNsJEBbJg7GA/zh-cn_image_0000002810363094.gif)
     
     
      []()[]()     
@@ -723,7 +723,7 @@ struct ParentExample {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/1kNP6_thRJG_pzzv4mbHEQ/zh-cn_image_0000002834464307.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/WRY4WguPR8KV_UB5B_y6Rw/zh-cn_image_0000002838522993.gif)
     
     
      []()[]()     
@@ -825,7 +825,7 @@ struct ParentPage {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/Ef_yt1lORCeZ1_xDI9ATbg/zh-cn_image_0000002806144554.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/YkTIRUK3SUePPj4gbWqHYw/zh-cn_image_0000002810523088.gif)
      
 当通过引用传递方式向@Builder传递参数时，若参数为[@Local](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-local)装饰的对象，对该对象进行整体赋值会触发@Builder中UI刷新。
      
@@ -915,7 +915,7 @@ struct ParentLocalPage {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/KH6Wo72IROuI2xVCRvs7yQ/zh-cn_image_0000002834384313.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/weiZqDQYToKy5HkS_JgvZw/zh-cn_image_0000002838483023.gif)
     
     
      []()[]()     
@@ -1021,7 +1021,7 @@ struct ReusableChildTwoPage {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/9wbS4XDxQiy4uEMvHTH6eg/zh-cn_image_0000002805984622.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/aeMqrEkBSDGnL6zGB5uAzA/zh-cn_image_0000002810363096.gif)
     
     
      []()[]()     
@@ -1145,7 +1145,7 @@ struct Single {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/T0yyeb4SRLqQsp4f48MikQ/zh-cn_image_0000002834464309.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/VEI95pEZQ-ySWe1ydg-lrQ/zh-cn_image_0000002838522995.gif)
     
     
      []()[]()     
@@ -1677,7 +1677,7 @@ struct BackGround2 {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/BmgtF1doToej9gOZoo4J1A/zh-cn_image_0000002806144556.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Ve2MaATgTWGlpp06YxROGg/zh-cn_image_0000002810523090.gif)
     
     
      []()[]()     
@@ -1785,7 +1785,7 @@ struct MakeBindingTest2 {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/sOW8PHU5R0yYmrUKRFu5lg/zh-cn_image_0000002834384315.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/4-XEq8ZdQk-V4LdCwbydUg/zh-cn_image_0000002838483025.gif)
     
     
      []()[]()     
@@ -1952,7 +1952,7 @@ struct ParentMod2 {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Ila0Xz1bTJCvq-mNQ2bjAQ/zh-cn_image_0000002805984624.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/97pwVRB3ReCoh89k6-fQ4w/zh-cn_image_0000002810363098.gif)
     
     
      []()[]()     
@@ -2034,4 +2034,4 @@ struct Child2 {
      
 示例效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/b-MJp_nzQ1ONpll-FhfEZQ/zh-cn_image_0000002834464311.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CpwsSqdnQem4H53KSDVA9Q/zh-cn_image_0000002838522997.gif)

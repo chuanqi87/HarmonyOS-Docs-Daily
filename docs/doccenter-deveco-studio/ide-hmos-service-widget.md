@@ -57,7 +57,7 @@ ArkTS
  
  
 []()[]()
-#### 使用约束
+#### 约束与限制
 
 
 - 每个module最多可以配置16张服务卡片。
@@ -77,7 +77,7 @@ Static Widget：静态服务卡片。form_config.json文件中isDynamic参数配
  
 
 - 选择卡片模板，单击确认。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/1sgLqgycTCO6fx_uZfktqA/zh-cn_image_0000002827030947.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/R15kSXH3RF2OEEbu_1kw4A/zh-cn_image_0000002838366857.png)
  
 
 - 在界面中配置卡片的基本信息，包括：
@@ -99,7 +99,7 @@ Static Widget：静态服务卡片。form_config.json文件中isDynamic参数配
 - 模块名：卡片所属的模块。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Ir4bLNahSwW8ZkJXMImyTQ/zh-cn_image_0000002798750974.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/qZBL8hOdTdiygXml6741AA/zh-cn_image_0000002810166936.png)
  
 
 - 单击确认完成卡片的创建。创建完成后，工具会自动创建出服务卡片的布局文件，并在form_config.json文件中写入服务卡片的属性字段，关于各字段的说明请参考[配置文件说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration)。

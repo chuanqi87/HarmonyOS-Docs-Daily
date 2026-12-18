@@ -16,7 +16,7 @@ SoundPool当前支持播放解码后1MB以下的音频资源，解码后大小�
     
 在应用开发过程中，开发者应通过监听方法检查当前播放状态并按照一定顺序调用接口，执行对应操作，否则系统可能会抛出异常或生成其他未定义的行为。具体顺序可参考下列开发步骤及对应说明。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/XODJ6bXBSKy6UnKX5gOjYA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/CGjziwIKT3OsggH_P4C5pQ/note_3.0-zh-cn.png)      
       
 使用SoundPool播放短音频时，涉及音频焦点管控策略的问题，请参考[音频焦点指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-playback-concurrency)。
      
@@ -87,7 +87,7 @@ this.soundPool!.on('error', (error: BusinessError) => {
 当系统加载完毕音频资源文件的时候，会通过loadComplete回调，通知用户资源加载完成，请在收到回调之后，再进行后续的play操作。
        
 ```TypeScript
-let context = this.getUIContext().getHostContext();;
+let context = this.getUIContext().getHostContext();
 let fileDescriptor = await context!.resourceManager.getRawFd('test.ogg');
 this.soundId = await this.soundPool!.load(fileDescriptor.fd, fileDescriptor.offset, fileDescriptor.length);
 console.info(`load soundPool soundId: ${this.soundId}`)

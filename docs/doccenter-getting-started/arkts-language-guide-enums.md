@@ -197,7 +197,7 @@ console.info(`${dir}`);  // 0
 []()[]()
 #### 枚举的使用场景
 
-使用枚举替代魔术字符串/数值，提升代码可读性和可维护性。
+使用枚举替代魔术字符串/数字，提升代码可读性和可维护性。
  
 ```TypeScript
 // 反例：使用魔术字符串
@@ -232,7 +232,7 @@ function getStatusLabelEnum(status: OrderStatus): string {
   }
 }
 
-// 反例：使用魔术数值
+// 反例：使用魔术数字
 function getErrorCode(code: number): string {
   if (code === 404) {
     return 'Not Found';

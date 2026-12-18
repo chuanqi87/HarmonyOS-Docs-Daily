@@ -8,7 +8,7 @@
     
 在阅读本文档之前，建议开发者对状态管理基本观察能力有基本的了解。建议提前阅读：[@State](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/z0UxgVWzRrGXANDJND6yaA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/V8EWZC88T3uZgWOr2vBTBQ/note_3.0-zh-cn.png)      
       
 从API version 11开始，该装饰器支持在ArkTS卡片中使用。
       
@@ -82,9 +82,9 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/KsPGPli5RT2oYI2IS6GvSQ/zh-cn_image_0000002834384373.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Riy7TSwoRFCDBx5iCO3nYg/zh-cn_image_0000002838483083.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yfMbc4VyTz-6hrP1_i_ahA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/qZUdoiTOQYmfPYsR1kAy0A/note_3.0-zh-cn.png)       
        
 当UI刷新时，会执行组件的属性设置方法，利用这一机制可以通过观察getFontSize方法是否被调用来判断当前组件是否刷新。
       
@@ -135,7 +135,7 @@ Component 2 render
      
 当一个class对象是状态变量时，@Track装饰的属性发生变化，该属性关联的UI触发更新。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ebP9-sqvQjepjDdGSH-nZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/g-FKOoxPTfewlsIX9ODwJQ/note_3.0-zh-cn.png)       
        
 当class对象中没有一个属性被标记@Track，行为与原先保持不变。@Track没有深度观测的功能。
       
@@ -220,7 +220,7 @@ struct AddLog {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/Q5bVSBlbRsOh4vdJHYrPHg/zh-cn_image_0000002805984682.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/9lmW3R-GTmCJCsCULmmmsg/zh-cn_image_0000002810363156.gif)
      
 在上面的示例中：
      
@@ -323,7 +323,7 @@ struct AddLog {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/qasG-rMHQyqwNilSyawbEg/zh-cn_image_0000002834464369.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/bxljhsZ5SyOvUBIN8ljVbA/zh-cn_image_0000002838523055.gif)
      
 处理步骤：
      

@@ -31,7 +31,7 @@
      
 当系统资源充足时，系统将应用加载到特定阶段，提升启动速度。当前支持预加载到三种阶段。开发者可以根据应用冷启动各阶段耗时情况，选择其中的一种。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/jurxRB8aSxqAu2S1q8RuVA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/70XGMKyBSEu-DAQEYvtdEQ/note_3.0-zh-cn.png)       
        
 在应用预加载过程中不会显示任何界面，因此在预加载的任何阶段不应包含与界面显示、界面交互或依赖用户可见的相关操作，同时应确保用户正式启动应用后，所有功能正常运行且体验不受影响。
       
@@ -51,7 +51,7 @@ windowStageCreated：[WindowStage](https://developer.huawei.com/consumer/cn/doc/
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ovGqsCkjQsmxKiK0wRHTRQ/zh-cn_image_0000002805984496.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/h0Jin-fpQFanP6dsBRsmmg/zh-cn_image_0000002810362970.png)
     
     
      []()[]()     
@@ -61,7 +61,7 @@ windowStageCreated：[WindowStage](https://developer.huawei.com/consumer/cn/doc/
      
 当应用被预加载后，开发者可以在[AbilityStage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitystage)的[onCreate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitystage#oncreate)生命周期回调中，通过调用[application.getAppPreloadType()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-application#applicationgetapppreloadtype22)获取当前进程的预加载类型（返回值为[AppPreloadType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-application#apppreloadtype22)）。从而判断本次启动是否由预加载触发，并明确应用当前正处于哪一个预加载阶段。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/5yJr8g_nThKmf0lZT8mGcQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/xzSiYiJYQmq411LoOMfUng/note_3.0-zh-cn.png)       
        
         
 - 只有在进程首次执行[AbilityStage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitystage)的[onCreate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitystage#oncreate)完成之前调用[application.getAppPreloadType()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-application#applicationgetapppreloadtype22)接口，才可以返回真实的预加载类型。
@@ -130,7 +130,7 @@ export default class MyAbilityStage extends AbilityStage {
        
 用户点击应用启动到前台时，系统会依次触发UIAbility.onNewWant()、UIAbility.onForeground()生命周期回调，走完前台启动流程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/-kAn5CvZTb6pHy2xJe3D1w/zh-cn_image_0000002834464183.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/lY6xWYF5STaF1LgN4n018A/zh-cn_image_0000002838522869.png)
       
       
 -        
@@ -142,7 +142,7 @@ export default class MyAbilityStage extends AbilityStage {
        
 用户点击应用启动到前台时，系统会依次触发UIAbility.onNewWant()、UIAbility.onForeground()生命周期回调，走完前台启动流程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/GRYHQ8zsTBmT8EM0Qjsh4w/zh-cn_image_0000002806144430.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/nGynZ7TdR8e-WK-G8pFg6A/zh-cn_image_0000002810522964.png)
       
      
     

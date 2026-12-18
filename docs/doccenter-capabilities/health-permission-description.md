@@ -7,9 +7,9 @@
      []()[]()     
 #### 开放数据总览
      
-当前提供如下Health Service Kit数据，开发者可申请对应数据权限进行应用开发。开放等级中，![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/RVWh5xlFSp6f6DPTrkZP4g/zh-cn_image_0000002806146352.png)表示该数据权限为高阶数据，暂不对个人开发者开放。如需使用，请使用企业账号重新注册并申请权限；![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/HFo5z9JoRzCaCO_hUE0B9A/zh-cn_image_0000002834386111.png)表示该数据权限为基础数据，个人及企业开发者均可申请查询/使用。
+当前提供如下Health Service Kit数据，开发者可申请对应数据权限进行应用开发。开放等级中，![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/QThrxNrwQzWg3HQ0uINRpg/zh-cn_image_0000002838484819.png)表示该数据权限为高阶数据，暂不对个人开发者开放。如需使用，请使用企业账号重新注册并申请权限；![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Eu0XT69dQE6LtMI3YMWUyw/zh-cn_image_0000002810364892.png)表示该数据权限为基础数据，个人及企业开发者均可申请查询/使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/NnekULIoRlyuQ_klc7ffAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/yWXpg9ZFTyiQBLN7_2wffA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -29,23 +29,23 @@
                
           | 数据子类          | 数据项          | 开放等级          | 数据及时性          | 支持读          | 支持写        
                       
-          | [日常活动](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-daily-activities)          | 步数、热量、距离等日常活动数据          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/wEWz_QjJR4astpbyCkGbSg/zh-cn_image_0000002834386111.png)          | 小时级          | Y          | Y        
+          | [日常活动](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-daily-activities)          | 步数、热量、距离等日常活动数据          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/lmzVaza_Tj6T0L17byNKeg/zh-cn_image_0000002810364892.png)          | 小时级          | Y          | Y        
         
-          | [心率](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-heart-rate)          | 动态心率、静息心率、心率变异性          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/jswXHZbGSXiGIs40j5rWxA/zh-cn_image_0000002806146352.png)          | 小时级          | Y          | Y        
+          | [心率](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-heart-rate)          | 动态心率、静息心率、心率变异性          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/BluM1mKhT9uXvSxlTxut8Q/zh-cn_image_0000002838484819.png)          | 小时级          | Y          | Y        
         
-          | [血氧](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-blood-oxygen)          | 瞬时血氧饱和度          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/9v1HfgZITt2imPt5ooD3oQ/zh-cn_image_0000002806146352.png)          | 小时级          | Y          | Y        
+          | [血氧](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-blood-oxygen)          | 瞬时血氧饱和度          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/fCyRqJJQTUun63STjQVTEA/zh-cn_image_0000002838484819.png)          | 小时级          | Y          | Y        
         
-          | [压力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-stress)          | 压力得分          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/2BwSumzsT0mlzXd44z98kg/zh-cn_image_0000002806146352.png)          | 小时级          | Y          | Y        
+          | [压力](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-stress)          | 压力得分          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/N4jQlkpbTVuWdLZUamO5Bw/zh-cn_image_0000002838484819.png)          | 小时级          | Y          | Y        
         
-          | [体温](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-body-temperature)          | 体温、皮肤体温          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/PrHls35qSTGYvvAorBD0Ng/zh-cn_image_0000002806146352.png)          | 分钟级          | Y          | Y        
+          | [体温](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-body-temperature)          | 体温、皮肤体温          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Q8J5pHFeTlOb2PNPEy45Iw/zh-cn_image_0000002838484819.png)          | 分钟级          | Y          | Y        
         
-          | [血压](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-blood-pressure)          | 收缩压、舒张压、脉搏等          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/4aj2WdhISBWT5-QfA70Qng/zh-cn_image_0000002806146352.png)          | 分钟级          | Y          | Y        
+          | [血压](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-blood-pressure)          | 收缩压、舒张压、脉搏等          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Ew1X-hppSveVSGUTebH2HQ/zh-cn_image_0000002838484819.png)          | 分钟级          | Y          | Y        
         
-          | [体重](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-weight)          | 体重、体脂、BMI等          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/uaPLcUXrSj2zoxlqP7EOZg/zh-cn_image_0000002806146352.png)          | 分钟级          | Y          | Y        
+          | [体重](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-weight)          | 体重、体脂、BMI等          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/vH5mFKOdTZKxQjond8yfbw/zh-cn_image_0000002838484819.png)          | 分钟级          | Y          | Y        
         
-          | [身高](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-height)          | 身高          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/fOYtL2nBS0St8ZYbclKvsw/zh-cn_image_0000002806146352.png)          | 分钟级          | Y          | Y        
+          | [身高](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-height)          | 身高          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/p_RxViPwSICZ-HqWDlJ1jw/zh-cn_image_0000002838484819.png)          | 分钟级          | Y          | Y        
         
-          | [情绪](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-emotion)          | 情绪数据          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/3_PwuF4WRueVmKBmp5Bcuw/zh-cn_image_0000002806146352.png)          | 小时级          | Y          | Y        
+          | [情绪](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-emotion)          | 情绪数据          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/emT9nsFwStGSgcP6Qsw1lg/zh-cn_image_0000002838484819.png)          | 小时级          | Y          | Y        
              
      
      
@@ -55,11 +55,11 @@
                
           | 数据子类          | 数据项          | 开放等级          | 数据及时性          | 支持读          | 支持写        
                       
-          | [睡眠](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-sleeprecord)          | 睡眠分期采样数据、睡眠记录          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/C9TuK9kyQXuy1s7X2bp5NA/zh-cn_image_0000002806146352.png)          | 分钟级          | Y          | Y        
+          | [睡眠](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-sleeprecord)          | 睡眠分期采样数据、睡眠记录          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/hjlwIMG8TZ2CTcj1ljTylw/zh-cn_image_0000002838484819.png)          | 分钟级          | Y          | Y        
         
-          | [生理周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-menstrualcycle)          | 月经量、痛经程度、身体状况、心情、皮肤状态、排卵检测结果、阴道斑点          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/-RcmB9wnTgOtQgQ06NPfxw/zh-cn_image_0000002806146352.png)          | 小时级          | Y          | N        
+          | [生理周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-menstrualcycle)          | 月经量、痛经程度、身体状况、心情、皮肤状态、排卵检测结果、阴道斑点          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/M5kAhek6QbSLm8XLXg0Z9w/zh-cn_image_0000002838484819.png)          | 小时级          | Y          | N        
         
-          | [锻炼记录数据](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-exercisesequence-summary)          | 跑步、骑行、健走、跳绳、跑步机等运动和健身类型          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/y-ctlf8VQpa_BnoTPfjBeg/zh-cn_image_0000002834386111.png)          | 分钟级          | Y          | Y        
+          | [锻炼记录数据](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-exercisesequence-summary)          | 跑步、骑行、健走、跳绳、跑步机等运动和健身类型          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/WFEhj1o0So-Usr8IawEz9Q/zh-cn_image_0000002810364892.png)          | 分钟级          | Y          | Y        
              
      
     
@@ -119,7 +119,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/JYIJWnP2TQ68oW78IP35qQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/hFZfxuuRRdSjqqp92tpZPQ/note_3.0-zh-cn.png)       
        
         
 -          

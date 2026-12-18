@@ -9,7 +9,7 @@
      
 任务执行超时指要监控的业务代码逻辑执行时长超过业务逻辑预期时间。本文面向开发者介绍HiCollie模块对外提供函数执行时间超长的检测能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/BqTDDn-uRu-iasZmWxZ18w/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/kX-GjvijS2WWAgR9cQ6_Kw/caution_3.0-zh-cn.png)       
        
 当开发者通过DevEco Studio的Debug按钮安装并启动应用时，会自动关闭当前工程的超时检测机制。避免调试过程出现超时检测影响开发者调试。
       
@@ -70,7 +70,7 @@ entry:
       cpp:
         types:
           libentry:
-            - index.d.ts
+            - Index.d.ts
         - CMakeLists.txt
         - napi_init.cpp
       ets:
@@ -154,7 +154,7 @@ export const TestHiCollieTimerNdk: () => void;
 -        
 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件。
        
-引入调用C接口的头文件。
+导入依赖模块。
        
 ```TypeScript
 import testNapi from 'libentry.so';

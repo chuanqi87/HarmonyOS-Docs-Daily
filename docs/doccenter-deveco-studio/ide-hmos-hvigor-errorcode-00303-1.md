@@ -1599,6 +1599,30 @@ module.json5文件中找不到mainElement字段。
  
  
 []()[]()
+#### 00303095 installerMode不支持OpenHarmony工程
+
+错误信息
+ 
+installerMode is not supported when the runtimeOS of the product is OpenHarmony. At file: XXX.
+ 
+错误描述
+ 
+installerMode不支持OpenHarmony工程。
+ 
+可能原因
+ 
+product的runtimeOS配置为OpenHarmony，同时开启了buildOption.packOptions.installerMode。
+ 
+处理步骤
+ 
+
+- 若需要构建本地安装应用包，将runtimeOS改为HarmonyOS。
+
+- 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
+ 
+ 
+[]()[]()
 #### 00303096 mock-config.json5文件中的路径无效
 
 错误信息
@@ -1616,6 +1640,36 @@ XXX is a invalid path. At file: YYY.
 处理步骤
  
 确保在mock-config.json5文件中配置的路径正确且存在。
+ 
+ 
+[]()[]()
+#### 00303097 HAP/HSP模块的deviceTypes必须仅包含2in1
+
+错误信息
+ 
+When installerMode is set to true, the deviceTypes of each HAP/HSP module must be set to ["2in1"] only. Invalid modules: XXX.
+ 
+错误描述
+ 
+当installerMode为true时，该配置用于构建本地安装应用包，此时所有HAP/HSP模块的deviceTypes必须仅包含2in1，不允许包含其他设备类型。
+ 
+可能原因
+ 
+
+- 模块的module.json5中，deviceTypes未包含2in1，或包含其他设备类型。
+
+- 模块级build-profile.json5中，targets的config.deviceType未包含2in1，或包含其他设备类型。
+
+ 
+处理步骤
+ 
+
+- 若需要构建本地安装应用包，参照XXX，将各模块module.json5的deviceTypes改为["2in1"]。
+
+- 若需要构建本地安装应用包，将targets中的config.deviceType改为["2in1"]。
+
+- 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
  
  
 []()[]()

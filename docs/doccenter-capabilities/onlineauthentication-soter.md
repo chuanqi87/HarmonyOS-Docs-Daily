@@ -68,7 +68,7 @@ SOTER服务会将匿名化的指纹ID和面容ID等个人信息返回至应用�
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/BujHo9bUQLe_ywuSbm__1g/zh-cn_image_0000002834465467.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ajSb3tkMRt-YUmOo4Ek3dw/zh-cn_image_0000002810524256.png)
      
 生成应用密钥流程说明：
      
@@ -150,7 +150,7 @@ let keyAlias: string = 'keyAlias'; // 开发者自定义密钥别名
 
 // 生成应用密钥
 try {
-  let appSecureKey: Promise<Uint8Array> = soter.generateAppSecureKey(keyType);
+  let appSecureKey: Uint8Array = await soter.generateAppSecureKey(keyType);
   // ...
 } catch (error) {
   const err = error as BusinessError;
@@ -159,7 +159,7 @@ try {
 }
 // 生成authKey
 try {
-  let authKey: Promise<soter.SignedResult> = soter.generateAuthKey(keyAlias, keyType);
+  let authKey: soter.SignedResult = await soter.generateAuthKey(keyAlias, keyType);
 } catch (error) {
   const err = error as BusinessError;
   console.error(`Failed to generate auth key. Code is ${err.code}, message is ${err.message}`);
@@ -223,7 +223,7 @@ try {
 ```TypeScript
 let keyAlias: string = 'keyAlias'; // 开发者自定义密钥别名
 try {
-  soter.deleteAuthKey(keyAlias);
+  await soter.deleteAuthKey(keyAlias);
   // ...
 } catch (error) {
   const err = error as BusinessError;

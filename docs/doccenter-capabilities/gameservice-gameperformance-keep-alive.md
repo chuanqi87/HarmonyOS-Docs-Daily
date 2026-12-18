@@ -9,7 +9,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/mTEgdvo4Qui3Rwn3BzqHkw/zh-cn_image_0000002806146342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/uf9h1pFHTW2Kcv6bmja6fg/zh-cn_image_0000002838484809.png)
      
       
 -        
@@ -118,7 +118,7 @@ try {
 hdc shell hidumper -s 66006 -a "<命令参数>"
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/v2PI-KXdRuaxs0bOL2NZ4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/kWutAwO7QXKSP5QadI5clA/note_3.0-zh-cn.png)       
        
 “-a”后的命令参数需要用引号包裹。
       
@@ -136,7 +136,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
      "enterSceneId": 1,
      "templateId": 0,
      "maxKeepAliveTime": 300,
-     "keys": ["key1", "key2"],
+     "keys": ["key1"],
      "enterTitle": {"zh": "游戏运行中", "en": "Game Running"},
      "enterDesc": {"zh": "正在%key1%", "en": "%key1% in progress"},
      "exitTitle": {"zh": "游戏已退出", "en": "Game Exited"},
@@ -228,7 +228,7 @@ hdc shell hidumper -s 66006 -a "-se keepLiveTemplate com.game.test -f config.jso
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/xlMPxRJKQNWyoIQv88p6xw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/IzNR0TidSTCoZIf2s4w8Uw/note_3.0-zh-cn.png)         
          
           
 -            
@@ -322,7 +322,7 @@ hdc shell hidumper -s 66006 -a "-sr keepLiveTemplate com.game.test"
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/5dSQf_FBSVe9LP32BgdQsA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/eYmyMAFPQfSnJjYSvRcOIg/note_3.0-zh-cn.png)         
          
           
 -            
@@ -385,7 +385,7 @@ hdc shell hidumper -s 66006 -a "-sd keepLiveTemplate com.game.test"
     "en": "%key1% finding a match ...",
     "zh": "%key1%开始匹配，请稍后..."
   },
-  "enterSceneId": "0",
+  "enterSceneId": 0,
   "enterTitle": {
     "en": "Matching",
     "zh": "正在匹配中"
@@ -420,7 +420,7 @@ hdc shell hidumper -s 66006 -a "-sd keepLiveTemplate com.game.test"
   "enterDesc": {
     "zh": "%39%"
   },
-  "enterSceneId": "7",
+  "enterSceneId": 7,
   "enterTitle": {
     "zh": "复活中"
   },
@@ -446,10 +446,10 @@ hdc shell hidumper -s 66006 -a "-sd keepLiveTemplate com.game.test"
 ```json
 {
   "enterDesc": {
-    "en": "%key1% in game1...",
+    "en": "%key1% in game...",
     "zh": "%key1%正在对局中，请继续..."
   },
-  "enterSceneId": "3",
+  "enterSceneId": 3,
   "enterTitle": {
     "en": "In game",
     "zh": "正在对局中"
@@ -481,7 +481,7 @@ hdc shell hidumper -s 66006 -a "-sd keepLiveTemplate com.game.test"
     "en": "%key1% downloading...",
     "zh": "%key1%正在下载中，请稍后..."
   },
-  "enterSceneId": "4",
+  "enterSceneId": 4,
   "enterTitle": {
     "en": "Downloading",
     "zh": "资源下载中"

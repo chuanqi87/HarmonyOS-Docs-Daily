@@ -6,7 +6,7 @@
 
 核函数（Kernel）是在设备侧并行执行的C/C++函数。它由主机端代码调用，调用时被实例化为多份并行副本，分别调度到多个AI Core上运行（每个AI Core被抽象为一个Block）。这些Block利用AI Core的计算能力，协同完成某一算子的计算。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/DOphmYbxSYOObhM4EAw-DQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/kySLf5AcR6K7LUfI-HvfhA/note_3.0-zh-cn.png) 
  
 Kirin9050/Kirin9020/Kirin9030/KirinX90系列处理器暂不支持通过<<<>>>调用核函数。
   
@@ -41,7 +41,7 @@ extern "C" __global__ __aicore__ void add_custom(__gm__ uint8_t* x, __gm__ uint8
   
 图1 核函数（device侧执行）、host侧执行函数、device侧执行函数（除核函数之外的）调用关系
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Xmwn2hrHQra-x8m7QczRRA/zh-cn_image_0000002806146724.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ByL9APNNQgu5SoJZv6dUzw/zh-cn_image_0000002838485191.png)
   
 
 - 

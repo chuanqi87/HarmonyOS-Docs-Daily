@@ -6,7 +6,7 @@
 
 堆叠容器，子组件按照顺序依次入栈，后一个子组件覆盖前一个子组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/48U9sB9VSE2KYQoNDMt2QA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/UnF7F2PFQNilXgC1upRZ7A/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -129,7 +129,7 @@ left|top确定元素的偏移位置。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/4P1XQhQEQ4mS_UxmAefm5A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Yvp-aU7aS3quUq56wapfBw/note_3.0-zh-cn.png) 
  
 由于绝对定位不支持设置百分比，所以也不支持在stack组件的子组件上设置margin。
   
@@ -179,4 +179,4 @@ left|top确定元素的偏移位置。
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/AcOxTi8wRe-ahGbEPWPk3A/zh-cn_image_0000002834467777.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/p_sqpDKTQsmVcTYb-0dw9A/zh-cn_image_0000002810526544.png)

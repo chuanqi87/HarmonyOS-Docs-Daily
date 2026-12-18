@@ -6,7 +6,7 @@
     
 光标滑动或手写笔在屏幕上悬浮移动扫过组件时触发，用于监听鼠标或手写笔进入、退出组件以及在组件上方悬浮移动等交互状态，适用于根据悬浮状态更新组件样式、展示位置信息等交互反馈场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_RdQ2ibtQ_C7XDeO5FRJrg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Rjqdw8R8QxSfoFzEsQ1ktQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -100,7 +100,7 @@ onHoverMove(event: Callback<HoverEvent>): T
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
           | x15+          | number          | 否          | 是          |           
-鼠标光标或手写笔位置在以当前组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的X坐标。
+鼠标光标或手写笔位置在以当前组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的X坐标。
           
 单位：vp
           
@@ -110,7 +110,7 @@ onHoverMove(event: Callback<HoverEvent>): T
                  
         
           | y15+          | number          | 否          | 是          |           
-鼠标光标或手写笔位置在以当前组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的Y坐标。
+鼠标光标或手写笔位置在以当前组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的Y坐标。
           
 单位：vp
           
@@ -235,11 +235,11 @@ struct HoverEventExample {
      
 未悬浮时的文本内容与背景颜色：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/-bGPBc7fR2-Vfc6AIkgKGQ/zh-cn_image_0000002805987078.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/I9au9hJ6TTuj87bA6s46Bg/zh-cn_image_0000002838525441.png)
      
 手写笔悬浮时改变文本内容与背景颜色：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/RilfoD-HSJuLwqaGYTyBbA/zh-cn_image_0000002834466763.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/zhWj1pOjRHCJl2E5sS76jg/zh-cn_image_0000002810525538.png)
     
     
      []()[]()     
@@ -274,4 +274,4 @@ struct OnHoverMoveEventExample {
      
 手写笔悬浮在Button组件上时，UI不断刷新笔尖的位置信息：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/wHTv3RWlQ0e65WeuihPtQg/zh-cn_image_0000002806147010.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/AaUvQeGaQvyNZxMaJc_ngQ/zh-cn_image_0000002838485471.png)

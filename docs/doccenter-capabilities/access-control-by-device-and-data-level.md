@@ -77,7 +77,7 @@
      
 具体接口及功能，可见[分布式键值数据库](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributedkvstore)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/TCMxcJXcR_SA1KVRrFEFZA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/L27hXa-5RqOc2YHVDeUbNQ/note_3.0-zh-cn.png)       
        
 在单设备使用场景下，KV数据库支持修改securityLevel开库参数进行安全等级升级。数据库安全等级升级操作需要注意以下几点：
        
@@ -112,7 +112,7 @@ export class KvInterface {
 ```
      
 ```TypeScript
-public CreateKvManager = (() => {
+public createKvManager = (() => {
   Logger.info('CreateKvManager start');
   if (typeof (kvManager) === 'undefined') {
     const kvManagerConfig: distributedKVStore.KVManagerConfig = {
@@ -133,7 +133,7 @@ public CreateKvManager = (() => {
 ```
      
 ```TypeScript
-public GetKvStore = (() => {
+public getKvStore = (() => {
   Logger.info('GetKvStore start');
   if (kvManager === undefined) {
     Logger.info('KvManager not initialized');

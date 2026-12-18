@@ -4,7 +4,7 @@
 # video
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/B8WKkgO5QAqK-JcE69KrNA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/yU4pnnAbSuOb9Pqc5V0Ruw/note_3.0-zh-cn.png) 
  
 
 - 从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -121,7 +121,7 @@ false：关闭自动播放。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/NOgOb8GtTpuRjwOS-GkRxw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Oh3h-fPXThOObFZkRMFLgA/note_3.0-zh-cn.png) 
  
  在attached组件生命周期回调后，可以调用上述组件方法。
   
@@ -199,4 +199,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/csUYyUc3R127-6OHLTytAA/zh-cn_image_0000002834467573.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_PqVUDDiQ1qi0ORwqC-6VQ/zh-cn_image_0000002810526342.gif)

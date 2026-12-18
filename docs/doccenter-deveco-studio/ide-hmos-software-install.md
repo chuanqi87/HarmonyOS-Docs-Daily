@@ -12,7 +12,7 @@
 
 - 操作系统：HarmonyOS 7.0及以上
 
-- 设备型号：MateBook Pro、MateBook Fold 非凡大师、HUAWEI MateBook 14 鸿蒙版、HUAWEI MateBook Fold 非凡大师 麒麟X90、MateBook Pro S、MatePad Edge、MateBook Fold S
+- 设备型号：MateBook Pro、MateBook Fold 非凡大师、HUAWEI MateBook 14 鸿蒙版、HUAWEI MateBook Fold 非凡大师 麒麟X90、MateBook Pro S、MatePad Edge、MateBook Fold S、华为擎云HM940、华为擎云HM740
 
 - 内存：16 GB及以上
 
@@ -27,8 +27,8 @@
 
 
 - 打开应用市场，点击我的 > 应用尝鲜，查找DevEco Studio点击安装按钮。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/mnEATvByTc6ZnjoZM8l1AA/zh-cn_image_0000002798591074.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/jOuUZUjmT7-aXeojWGg8uw/zh-cn_image_0000002810326940.png)
  
 
 - 点击鸿蒙电脑左下角应用中心，出现如下图标即为安装成功。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/NhtMQcq-TEqfCr5dfAShrA/zh-cn_image_0000002827190919.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/bW_5SYkZRwCxgvDBfRGuQQ/zh-cn_image_0000002838446885.png)

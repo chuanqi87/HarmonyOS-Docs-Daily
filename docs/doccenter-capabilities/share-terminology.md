@@ -53,7 +53,7 @@
      
 点击分享方式可跳转"分享详情页"。"分享详情页"由应用提供，用来完成分享数据的接收。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/9mtV4R0wRvWrsjnM_g7NXQ/zh-cn_image_0000002806146654.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/F_vDH878TIi-TLIB5dHyIA/zh-cn_image_0000002838485121.png)
     
     
      []()[]()     

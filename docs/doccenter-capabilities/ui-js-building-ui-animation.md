@@ -72,7 +72,7 @@ rotate：将指定组件沿横轴或纵轴或中心点旋转指定的角度。
      
 图1 静态动画效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/xWXoObRrSi-yUq_cTOJ4Pw/zh-cn_image_0000002834385071.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/eU2y-i-nRNKKj7rtt4tWlA/zh-cn_image_0000002810363858.png)
     
     
      []()[]()     
@@ -184,4 +184,4 @@ export default {
      
 图2 连续动画效果图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/bYurbcQUQCOSrkwGyIN8ow/zh-cn_image_0000002805985378.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/bo6reaWSRYqsv446kVKh1g/zh-cn_image_0000002838523755.gif)

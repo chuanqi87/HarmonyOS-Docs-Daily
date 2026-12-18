@@ -33,7 +33,7 @@ Text() {
 }.textVerticalAlign(TextVerticalAlign.CENTER)
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/jpPvToEtTVmRUm2AebiybQ/zh-cn_image_0000002834464749.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/uDy_GQm4S5OnZMBCkH0QqQ/zh-cn_image_0000002838523437.png)
     
     
      []()[]()     
@@ -223,4 +223,4 @@ struct styled_string_demo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/hBr2IfbBRmGDY-CFjP2oEg/zh-cn_image_0000002806145000.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/6n8DztLaQJKzscpqbwmDng/zh-cn_image_0000002810523534.png)

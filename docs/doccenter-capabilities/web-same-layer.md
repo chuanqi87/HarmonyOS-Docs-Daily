@@ -55,7 +55,7 @@ ArkWeb同层渲染特性主要提供两种能力：同层标签生命周期和�
      
 图1 同层渲染整体架构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/FXtszFPSRVChT4qHBgw4vQ/zh-cn_image_0000002805985556.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/_rxzHJyQTfylM7FJn2Bagg/zh-cn_image_0000002838523929.png)
     
     
      []()[]()     
@@ -231,11 +231,11 @@ Web组件：仅支持一层同层渲染嵌套，不支持多层同层渲染嵌�
        
 图2 未使用Stack包裹，TextInput的位置错位
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/seQXjsHdT8aX4AGT8OktoA/zh-cn_image_0000002834465239.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/isSQjRUZRbm2FspT2upbXw/zh-cn_image_0000002810524028.png)
        
 图3 使用Stack包裹，TextInput的位置正常
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/gvFHOVvkRN2rOo44AW77WQ/zh-cn_image_0000002806145490.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/se3edVhfRXyBbewhyFbMqg/zh-cn_image_0000002838483961.png)
       
      
     
@@ -247,7 +247,7 @@ Web组件：仅支持一层同层渲染嵌套，不支持多层同层渲染嵌�
      
 图4 同层渲染输入框
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/bp7PoeoMSI2xx1j64eNUcg/zh-cn_image_0000002834385247.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/nYmSyySwQ4e0Z4zUdeXcXw/zh-cn_image_0000002810364034.png)
      
       
 -        
@@ -1221,7 +1221,7 @@ export class AVPlayerDemo {
 -        
 实现效果：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/hiaa3wGbRb2Dn3mv1G0lIA/zh-cn_image_0000002805985558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/PulQYpc9T7mHq1gGjupYBQ/zh-cn_image_0000002838523931.png)
       
      
     
@@ -1534,11 +1534,11 @@ struct Page{
        
 未设置arkwebnativestyle的display属性：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/f3c6pjkxT8SDfrCompZaTQ/zh-cn_image_0000002834465241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/iymqILHvR5qrHmyqG_XMJw/zh-cn_image_0000002810524030.png)
        
 设置arkwebnativestyle的display属性：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Wvvj2fg6TW2v-KwwRZGFHA/zh-cn_image_0000002806145492.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Ei38fwLXQx6aPWB4sDzbQg/zh-cn_image_0000002838483963.png)
       
      
     

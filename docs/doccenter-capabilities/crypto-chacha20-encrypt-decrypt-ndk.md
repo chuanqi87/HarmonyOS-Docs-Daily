@@ -51,7 +51,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 -        
 调用[OH_CryptoSymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取加密后的数据。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/zyDZqbtBS6qRRYCPN77WXA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/QYRif1roSWaJDNAB1w-lww/note_3.0-zh-cn.png)         
          
 由于已使用update传入数据，此处data传入null。
          
@@ -61,7 +61,7 @@ final输出结果可能为null，在访问具体数据前，需要先判断结�
       
       
 -        
-调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
+调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)、[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)释放申请的内存，销毁对称密钥、Cipher实例和Params。
       
      
      
@@ -248,7 +248,7 @@ end:
 -        
 调用[OH_CryptoSymCipher_Final()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_final)，获取加密后的数据。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Ivh21AA5Tx2vq7hzS5wa5Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/gMveEpU6R6OFgmNsIbfqfA/note_3.0-zh-cn.png)         
          
 由于已使用update传入数据，此处data传入null。
          
@@ -262,7 +262,7 @@ final输出结果可能为null，在访问具体数据前，需要先判断结�
       
       
 -        
-调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
+调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)、[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-common-h#oh_crypto_freedatablob)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)释放申请的内存，销毁对称密钥、Cipher实例和Params。
       
      
      

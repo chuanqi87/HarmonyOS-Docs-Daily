@@ -89,17 +89,17 @@ ID兼容类型。
      
 起始版本： 4.0.0(10)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/zHxyt9ZvSwmqHmotksH-9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/iGUjJ3yaROm2FHhyfludIA/note_3.0-zh-cn.png)       
        
 gamePlayerId、teamPlayerId、thirdOpenId的参数值要求如下：
        
         
 -          
-若是互通场景，teamPlayerId和thirdOpenId必须为空，需要传入gamePlayerId。
+若是互通场景：必须传入gamePlayerId值；teamPlayerId和thirdOpenId必须同时保持空对象，且不能传入空串或任何默认值。
         
         
 -          
-若是绑定场景，gamePlayerId必须为空，需要传入teamPlayerId和thirdOpenId。
+若是绑定场景：必须同时传入teamPlayerId值和thirdOpenId值；gamePlayerId必须保持空对象，且不能传入空串或任何默认值。
         
        
       
@@ -171,7 +171,7 @@ gamePlayerId、teamPlayerId、thirdOpenId的参数值要求如下：
      
 起始版本： 5.0.0(12)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/479KIt4sR0G6be9AmTDQGA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/GKWl9bg8SUaHAlJM2mUJBA/note_3.0-zh-cn.png)       
        
 华为账号合规校验时，无需传isRealName、isAdult、ageRange参数。
       
@@ -388,7 +388,7 @@ gamePlayerId、teamPlayerId、thirdOpenId的参数值要求如下：
           
 - 若登录过程中出现异常，则返回“official_account”。
           
-“official_account”表示目前无法返回具体的账号名，建议从开发者提供的账号中选择其中一个登录。
+“official_account”表示目前无法返回具体的账号标识符，建议从开发者提供的账号中选择其中一个登录。
           
 建议最大长度19个字符，超出的文字将以省略号进行展示。
                  
@@ -420,7 +420,7 @@ gamePlayerId、teamPlayerId、thirdOpenId的参数值要求如下：
           
 - 若登录过程中出现异常，则返回“official_account”。
           
-“official_account”表示目前无法返回具体的账号名，建议从开发者提供的账号中选择其中一个登录。
+“official_account”表示目前无法返回具体的账号标识符，建议从开发者提供的账号中选择其中一个登录。
           
 最大长度为32个字符。
           
@@ -1188,7 +1188,7 @@ bindPlayer(context: common.UIAbilityContext, thirdOpenId: string, teamPlayerId: 
           | teamPlayerId          | string          | 是          |           
 玩家华为账号对应的teamPlayerId。
           
-最大长度128个字符。
+最大长度256个字符。
                  
              
      

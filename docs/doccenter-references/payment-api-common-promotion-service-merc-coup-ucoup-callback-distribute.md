@@ -99,7 +99,7 @@ Request Body
 []()[]()
 #### 请求示例
 
-```json
+```http
 POST /opengw/merc/v1/transactions/result HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -153,7 +153,7 @@ Response Body
 []()[]()
 #### 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

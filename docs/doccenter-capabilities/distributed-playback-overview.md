@@ -47,7 +47,7 @@ HarmonyOS提供了统一的应用内音视频投播功能设计，通过使用�
 []()[]()
 #### 运作机制
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/RVZpd-ALSzWEBaNZsdNfig/zh-cn_image_0000002834465677.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/6F8aHkgWRSa8x-KnN7VepA/zh-cn_image_0000002810524466.png)
  
 
 - 

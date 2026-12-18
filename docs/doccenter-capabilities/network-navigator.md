@@ -7,7 +7,7 @@
 []()[]()
 #### 网络领航员功能简介
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Xkn8XGpNT22U1aMKJaNB_g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/K93ppCIJTwCms-ol324dLg/note_3.0-zh-cn.png) 
  
 网络领航员功能从API version 20开始支持，目前只支持手机和平板。
   
@@ -31,29 +31,29 @@ App上线之前需要优化和验证App在各种网络场景的体验，例如�
  
 当您首次使用该功能时，可根据 [开启开发者选项](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-developer-mode#section530763213432) 指引先开启设备的开发者模式，然后点击设置 -> 系统 -> 开发者选项 -> 网络领航员即可进入网络领航员页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/rCBpwMbSST6aSRueBKF8Kg/zh-cn_image_0000002834465519.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/foMSXFkgRImtuJz8FS6Lsg/zh-cn_image_0000002810524308.png)
  
 网络领航员已预置如下常用网络模拟场景，您可以直接使用预置的网络模拟场景快速进行App使用体验测试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/3BDcvnRuR7-XdQKVzbRYSA/zh-cn_image_0000002806145770.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/z4Sz44UKQQ6Y0kD3UOVNjQ/zh-cn_image_0000002838484241.png)
  
 如何启用一个网络模拟场景
  
 在可用的网络模拟场景中点击任意一个您需要模拟的场景即可启用网络模拟。例如，点击进出电梯后，即可启用该模拟场景，并可查看已生效的网络模拟场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/QUawhykoT3iku27SuGo1iA/zh-cn_image_0000002834385527.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/zUjYnYWlSeyq4N97YzoZEg/zh-cn_image_0000002810364314.png)
  
 同时您可在设备实况窗中查看到网络模拟内容（以进出电梯为例）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/QPiMK-0MSMitNAtmjujIhw/zh-cn_image_0000002805985838.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/dzlqBgKmSNmNJdn2hgnANA/zh-cn_image_0000002838524211.png)
  
 如何停止一个网络模拟场景
  
-如果您需要停止网络模拟场景，可点击右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/at9byDn5QEWTNPvWIe9q4g/zh-cn_image_0000002834465521.png)，然后点击退出该网络模拟场景即可退出模拟。
+如果您需要停止网络模拟场景，可点击右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/eNooKQ8aRXe0WQoOrBW5qg/zh-cn_image_0000002810524310.png)，然后点击退出该网络模拟场景即可退出模拟。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/MhNwU-MxR0CFHuhpTOUr5g/zh-cn_image_0000002806145772.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/l0tJbizXT6aeZPsc9YbecQ/zh-cn_image_0000002838484243.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/wsSKiSaRTRaelqbHS6Zz1g/zh-cn_image_0000002834385529.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/72jtlQxQQUqdJ-A605tRkg/zh-cn_image_0000002810364316.png)
  
 预置的网络模拟场景使用前置条件及模拟场景阶段说明如下：
   
@@ -87,7 +87,7 @@ App上线之前需要优化和验证App在各种网络场景的体验，例如�
 
 当上述预置网络模拟场景无法满足您的开发需要时，您也可以在网络领航员页面通过点击底部的 添加自定义网络场景 来新增所需网络配置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/soqjDTExToGdFml3ytT_Pw/zh-cn_image_0000002805985840.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/8E9VBsLDRaeARbBzZmmkqQ/zh-cn_image_0000002838524213.png)
  
 参数的取值范围参考如下，输入参数取值后会自动添加单位。自定义场景的参数配置将应用于启动时的默认网络，建议在网络环境稳定时使用。
   
@@ -117,9 +117,9 @@ App上线之前需要优化和验证App在各种网络场景的体验，例如�
 
 当您使用网络领航员能力时，可以通过实况窗实时了解网络变化，同时您也可以点击实况窗查看该场景的详细介绍，点击蓝色字体可查看详细的网络参数和网络开发代码开发最佳实践
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/x3lx4wGtQnKQbh9o58OUqw/zh-cn_image_0000002834465523.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/shjAqX3lTpyCXOJMJKBoPA/zh-cn_image_0000002810524312.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/TNdEacNWQNqLIIug7OeHQQ/zh-cn_image_0000002806145774.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/zvV5fjjdSpWTJH7cbCj81g/zh-cn_image_0000002838484245.png)
  
   
 []()[]()

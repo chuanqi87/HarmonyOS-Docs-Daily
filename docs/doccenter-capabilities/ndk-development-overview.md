@@ -91,7 +91,7 @@ Clang/LLVM编译器使用知识
 - 
 build目录：放置预定义的toolchain脚本文件[hmos.toolchain.cmake](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/build-with-ndk-overview#hmostoolchaincmake简介)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/q-pi_aE8RiSaf_urdNP7iQ/zh-cn_image_0000002834386587.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/aKET-6pIQNqxsdYb7KTlAA/zh-cn_image_0000002810365364.png)
   
 CMake编译时需要读取该文件中的默认值，比如编译器架构、C++库链接方式等，因此在编译时会通过CMAKE_TOOLCHAIN_FILE指出该文件的路径，便于CMake在编译时定位到该文件。
   
@@ -111,7 +111,7 @@ CMake suite maintained and supported by Kitware (kitware.com/cmake).
 - 
 llvm文件夹：放置NDK提供的编译器
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-7-HYBiMQPum0jRJhAlSdA/zh-cn_image_0000002805986898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/WtfqGotbSP6Y6eeHj7P0OA/zh-cn_image_0000002838525263.png)
   
 
  

@@ -6,7 +6,7 @@
 
 添加文本样式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/2ofkt4NqSgmXlDt0k5kHsg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/kKR9s3GSRIOn2IkwMnsLig/note_3.0-zh-cn.png) 
  
 
 - 
@@ -112,7 +112,7 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/DDjnUb0lQvymZff2fmB2cA/zh-cn_image_0000002806147864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/tHg1rVz7TwiCrxKxsO9LQQ/zh-cn_image_0000002838486317.png)
  
 属性动画示例
  
@@ -150,7 +150,7 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/5t-LuJosR12QfPrY4ye4vA/zh-cn_image_0000002834387617.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Sq7MWSDVQxet-nQv4S08UQ/zh-cn_image_0000002810366390.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -167,7 +167,7 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/k4bp_jOiSNCGP85EoLYKXg/zh-cn_image_0000002805987928.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ly0m6WigSqamrwU0FLiL_Q/zh-cn_image_0000002838526289.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -183,7 +183,7 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/o3JRrUAQTnaPgPhPMoVv0Q/zh-cn_image_0000002834467617.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/VZYT2QwgSrCZy6_8kjlmMA/zh-cn_image_0000002810526386.gif)
  
 ```html
 <!-- xxx.hml -->
@@ -206,4 +206,4 @@
 </div>
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/H3fOQRajSc654-3vJuj3Gw/zh-cn_image_0000002806147866.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/hOSEGTaDRQmTwFryw7anOQ/zh-cn_image_0000002838486319.gif)

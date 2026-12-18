@@ -69,7 +69,7 @@
  
 开发者调用接口时，运作流程如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/C3SzKdw1SXOwYZncSv369w/zh-cn_image_0000002834465405.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/OMUOxKKBQNalyACAknjWFQ/zh-cn_image_0000002810524194.png)
  
 
 - 
@@ -115,7 +115,7 @@
  
 当控件样式不合法导致授权失败的情况发生时，请开发者检查设备日志，过滤关键字"SecurityComponentCheckFail"可以获取具体原因。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TZCjDctDRIGQbyJM53kqNQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Crrq5MX9RXWqNhnL46qI_w/note_3.0-zh-cn.png) 
  
 该关键字相关的日志可能出现在不同级别的日志上，建议在过滤该关键字时不要筛选日志级别。
   

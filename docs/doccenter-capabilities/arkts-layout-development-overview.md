@@ -29,7 +29,7 @@
      
 图1 常见页面结构图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/dsmiVd2eTeqtS3awPZLgBA/zh-cn_image_0000002805984858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/E2suSymvQACGbj-BamUEjQ/zh-cn_image_0000002810363334.png)
      
 为实现上述效果，开发者需要在页面中声明对应的元素。其中，Page表示页面的根节点，[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)/[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)等元素为系统组件。针对不同的页面结构，ArkUI提供了不同的布局组件来帮助开发者实现对应布局的效果，例如Row用于实现线性布局。
     
@@ -41,7 +41,7 @@
      
 图2 布局元素组成图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UE_h-VYvS9Ch3PNL__i0Ww/zh-cn_image_0000002834464545.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/LadJskkEQcaUl310kScLeA/zh-cn_image_0000002838523233.png)
      
       
 -        

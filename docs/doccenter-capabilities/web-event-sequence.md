@@ -19,7 +19,7 @@ Web页面保活可以参考[使用离线Web组件](https://developer.huawei.com/
      
 图1 Web组件网页正常加载过程中的回调事件
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/3-saO154SdSWlJ26nJbzGA/zh-cn_image_0000002806145448.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/DPD8EB1FTfe3nJzY9qdTSw/zh-cn_image_0000002838483919.png)
     
     
      []()[]()     

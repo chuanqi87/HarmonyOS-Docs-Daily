@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/EB16Dve9Qz2LbY7HkSHD0A/zh-cn_image_0000002834465443.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/yXh_bVmZTNGCpFGQQnAPpw/zh-cn_image_0000002810524232.jpg)
     
     
      []()[]()     
@@ -68,7 +68,7 @@ import { cert } from '@kit.DeviceCertificateKit';
 -        
 创建证明密钥和初始化证明会话。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/mJ_A1YDRTUK-vLQnMO5JVg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/3s_qMU9LQOmY8LtIGOAQFA/note_3.0-zh-cn.png)         
          
           
 -            

@@ -8,7 +8,7 @@
     
 在阅读@Prop文档前，建议开发者首先了解[@State](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state)的基本用法。常见问题请参考[状态管理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/sUrM-oYFTvyhHeMec6qSvQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/7fYY4XaaSbedJ2QagmZdzQ/note_3.0-zh-cn.png)      
       
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
       
@@ -83,7 +83,7 @@ API version 11及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
 初始化规则图示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/CkcNmxJtTcmAqA8rwdDvRQ/zh-cn_image_0000002834464341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/VmJcohhcSS68DJ-3n9Gw8A/zh-cn_image_0000002838523027.png)
     
     
      []()[]()     
@@ -97,7 +97,7 @@ API version 11及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
       
 -        
-当装饰支持类型，可以观察到赋值的变化。简单类型完整示例请参考[父组件@State到子组件@Prop简单数据类型同步](#父组件state到子组件prop简单数据类型同步)。
+当装饰支持类型，可以观察到赋值的变化。简单类型（string，number和boolean）完整示例请参考[父组件@State到子组件@Prop简单数据类型同步](#父组件state到子组件prop简单数据类型同步)。
        
 ```ts
 // 简单类型
@@ -112,7 +112,7 @@ this.title = new Model('Hi');
       
       
 -        
-当装饰的类型是Object或者class复杂类型时，可以观察到自身的赋值和第一层的属性的变化，属性即Object.keys(observedObject)返回的所有属性。复杂类型完整示例请参考[从父组件中的@State类对象属性到@Prop简单类型的同步](#从父组件中的state类对象属性到prop简单类型的同步)。
+当装饰的类型是Object或者class等对象类型时，可以观察到自身的赋值和第一层的属性的变化，属性即Object.keys(observedObject)返回的所有属性。对象类型完整示例请参考[从父组件中的@State类对象属性到@Prop对象类型的同步](#从父组件中的state类对象属性到prop对象类型的同步)。
        
 ```TypeScript
 // 定义嵌套类
@@ -232,7 +232,7 @@ this.title.push('3');
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/d2QjyadQQDWW_QxqzF2QcQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/kKk3oTUyTFi_Y_7Ih5bC_Q/note_3.0-zh-cn.png)       
        
 @Prop同步数据源依赖于数据源所在组件的刷新，而应用进入后台后无法触发刷新，因此应用进入后台后，@Prop无法从数据源更新。在此场景下，若需即时数据同步，推荐使用@Link代替。
       
@@ -524,7 +524,7 @@ this.arr的更改触发ForEach更新，this.arr更新的前后都有数值为3�
     
     
      []()[]()     
-#### [h2]从父组件中的@State类对象属性到@Prop简单类型的同步
+#### [h2]从父组件中的@State类对象属性到@Prop对象类型的同步
      
 如果图书馆有一本图书和两位用户，每位用户都可以将图书标记为已读，此标记行为不会影响其他用户。从代码角度讲，对@Prop图书对象的本地更改不会同步给图书馆组件中的@State图书对象。
      
@@ -708,7 +708,7 @@ class Book {
      
 @Observed装饰的类的实例会被不透明的代理对象包装，此代理可以检测到包装对象内的所有属性更改。如果发生这种情况，此时，代理通知@Prop，@Prop对象值被更新。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/bgLak0dyQLe7A3UJGEWEwQ/zh-cn_image_0000002806144590.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/h9L1lxO6Qm6CROt54fyK3A/zh-cn_image_0000002810523122.gif)
     
     
      []()[]()     
@@ -791,7 +791,7 @@ struct MainProgram {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/1i7IRi3aT_KVIVLm6ICvmQ/zh-cn_image_0000002834384347.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/qSM_ZWQ3RIiU5rgqiIW3mA/zh-cn_image_0000002838483057.gif)
     
     
      []()[]()     
@@ -903,7 +903,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/GOfChHNESYKhAOE1LHj78A/zh-cn_image_0000002805984656.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/M0drRch4SiOqPDGICtWhTQ/zh-cn_image_0000002810363130.gif)
     
     
      []()[]()     
@@ -976,7 +976,7 @@ struct Child {
      []()[]()     
 #### [h2]装饰Map类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/8EvLSO8FQUSyqGu8dwB9IQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/l1pWsZzIQuCmDGl9tRB7TA/note_3.0-zh-cn.png)       
        
 从API version 11开始，@Prop支持Map类型。
       
@@ -1038,7 +1038,7 @@ struct MapSample {
      []()[]()     
 #### [h2]装饰Set类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/9FExBG_wS2iCexN1rIdcsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Vw2Hjb-PQCilQbmu8BWKcQ/note_3.0-zh-cn.png)       
        
 从API version 11开始，@Prop支持Set类型。
       

@@ -6,7 +6,7 @@
 
 本模块主要由系统时间和系统时区功能组成。开发者可以设置、获取系统时间及系统时区。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/LTCc11NDTf-yBke8ykpsOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/LjBQDUjASmqi9Ns9TwStjA/note_3.0-zh-cn.png) 
  
 
 - 从API Version 9 开始，该模块接口不再维护，推荐使用新模块接口[@ohos.systemDateTime (系统时间、时区)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time)。
@@ -31,7 +31,7 @@ getCurrentTime(isNano: boolean, callback: AsyncCallback<number>): void
  
 获取自Unix纪元以来经过的时间，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/kA9VlqtWQH6TcTKxiDWAsw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/FeLldzVuTLComqLY_w4hAg/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegettime10)替代。
   
@@ -96,7 +96,7 @@ getCurrentTime(callback: AsyncCallback<number>): void
  
 获取自Unix纪元以来经过的时间，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/RcF3NsLJRI2fPW5L-1NmgQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZmljfqAsSuqzQA0b3CPvlw/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegettime10)替代。
   
@@ -153,7 +153,7 @@ getCurrentTime(isNano?: boolean): Promise<number>
  
 获取自Unix纪元以来经过的时间，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/F3liD9_wTJ6sSN8chfCtSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/c124pOGbRiCG_u8ozen8OQ/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegettime10)替代。
   
@@ -169,8 +169,6 @@ getCurrentTime(isNano?: boolean): Promise<number>
   
  | isNano  | boolean  | 否  | 
 返回结果是否为纳秒数，默认值为false。
- 
-默认值为false。
  
 - true：表示返回结果为纳秒数（ns）。 
  
@@ -226,7 +224,7 @@ getRealActiveTime(isNano: boolean, callback: AsyncCallback<number>): void
  
 获取自系统启动以来经过的时间，不包括深度睡眠时间，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/h68uD6-YSKWutqjz-7kNzw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/YBTpKqCgRXGsHLBv8dVcYg/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegetuptime10)替代。
   
@@ -291,7 +289,7 @@ getRealActiveTime(callback: AsyncCallback<number>): void
  
 获取自系统启动以来经过的时间，不包括深度睡眠时间，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/V_pZZLH6RLqf9uuxXB8VTQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/n2q8jVTWSPW_k_GB-fUnqA/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegetuptime10)替代。
   
@@ -348,7 +346,7 @@ getRealActiveTime(isNano?: boolean): Promise<number>
  
 获取自系统启动以来经过的时间，不包括深度睡眠时间，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Y4H7p8XGSpaHDElHv0HcPQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/8Lbl-9OiQbO8hX42ovsYbw/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegetuptime10)替代。
   
@@ -419,7 +417,7 @@ getRealTime(isNano: boolean, callback: AsyncCallback<number>): void
  
 获取自系统启动以来经过的时间，包括深度睡眠时间，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/OJ6jD6vTSI-ihzPZBJEFNw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/nrgKzSmkSMC_yaZkkxzYQA/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegetuptime10)替代。
   
@@ -484,7 +482,7 @@ getRealTime(callback: AsyncCallback<number>): void
  
 获取自系统启动以来经过的时间，包括深度睡眠时间，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/N5OppM1kTKyeviADw8B1ow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/HMgBYCpzRm-RMwWlW9wXtA/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegetuptime10)替代。
   
@@ -541,7 +539,7 @@ getRealTime(isNano?: boolean): Promise<number>
  
 获取自系统启动以来经过的时间，包括深度睡眠时间，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wroGacaaQE6JghBhxrC_4Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hqQCkXreRz263_o7b0SQ9g/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegetuptime10)替代。
   
@@ -557,8 +555,6 @@ getRealTime(isNano?: boolean): Promise<number>
   
  | isNano  | boolean  | 否  | 
 返回结果是否为纳秒数，默认值为false。
- 
-默认值为false。
  
 - true：表示返回结果为纳秒数（ns）。 
  
@@ -614,7 +610,7 @@ getDate(callback: AsyncCallback<Date>): void
  
 获取当前系统日期，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/3Ob__zzzSoCcvqpF_GLDtw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/DHmlHbD4Qtu_9iSfWGChEg/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用new Date()方法替代（详见“如何将时间格式的字符串string转换为Date对象“文档）。
   
@@ -671,7 +667,7 @@ getDate(): Promise<Date>
  
 获取当前系统日期，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/lOlaRrT6T8ybtVP7HBlAfw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/OsjzVzdiSqmhdE8kzk_kEw/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用new Date()方法替代（详见“如何将时间格式的字符串string转换为Date对象“文档）。
   
@@ -726,7 +722,7 @@ getTimezone(callback: AsyncCallback<string>): void
  
 获取系统时区，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/gnyZUHBaTbuP8xgoAuf_Pw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/2_s2XJDvS6WZwIYT7QeRYQ/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTimezone](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegettimezone)替代。
   
@@ -783,7 +779,7 @@ getTimezone(): Promise<string>
  
 获取系统时区，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/5_AQiIQwQ4OZ-KmUvXP2ww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/NNCqu53PQImOr_AhxbwJKg/note_3.0-zh-cn.png) 
  
 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTimezone](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-date-time#systemdatetimegettimezone-1)替代。
   
@@ -838,7 +834,7 @@ setTime(time : number, callback : AsyncCallback<void>) : void
  
 设置系统时间，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/mPUMu6jQQ7GCmGZyR2qsYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/KiNGVZ-mSvqI87YSItFSiA/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。
   
@@ -901,7 +897,7 @@ setTime(time : number) : Promise<void>
  
 设置系统时间，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/l7piKsUJTJu39Ir-ufe06A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/kduCiDLzT669sGK8Wp4s8w/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。
   
@@ -970,7 +966,7 @@ setDate(date: Date, callback: AsyncCallback<void>): void
  
 设置系统日期，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/jjqiKw4SSz-SCZIfr4j7yQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/61QIxJHqSQuXZV7wwQ47nQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。
   
@@ -1032,7 +1028,7 @@ setDate(date: Date): Promise<void>
  
 设置系统日期，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/czvc6WEOTluPEq3GgZE_cg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/amfq1CWzQ92xe3nPHo0SqQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。
   
@@ -1100,7 +1096,7 @@ setTimezone(timezone: string, callback: AsyncCallback<void>): void
  
 设置系统时区，使用callback异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/uC6oEAyiSo-EDVNIypB0WQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/TB7mABaNRLSAFE1ApewS7Q/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。
   
@@ -1161,7 +1157,7 @@ setTimezone(timezone: string): Promise<void>
  
 使用Promise异步回调设置系统时区。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/pWWrNEpYRSSLPUE1q_xbiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/oI8z9BfoS0KVRduWVV1anA/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 9开始废弃。
   

@@ -6,7 +6,7 @@
     
 用于显示列表选择项的弹窗组件。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/NeYkPSlbTjCeGUbxHU2SgQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Nbg4cK8qRZSP_WX7o9quuA/note_3.0-zh-cn.png)      
       
 从API version 8开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
       
@@ -589,7 +589,7 @@ type ImmersiveMode = import('../api/@ohos.promptAction').ImmersiveMode
      
 弹窗中按钮的样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/K11C7KEvQbKB3TiN1Ihfaw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/J1c5HLQTSiKO2wCpX44g1A/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -695,7 +695,7 @@ static show(value: ActionSheetOptions)
      
 定义列表弹窗并弹出。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/5OOWf9rjT1mJW6Bk76Of1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/HkzXIAdSTU-7qHVPYql0XQ/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 18开始废弃，建议使用[showActionSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#showactionsheet)替代。showActionSheet需先获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例后再进行调用。
        
@@ -721,7 +721,7 @@ static show(value: ActionSheetOptions)
      []()[]()     
 #### 示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Vxd-qJ56R4CkxwRZm2WDjw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/hLJ5tgq6T4uIkLetThMi2Q/note_3.0-zh-cn.png)       
        
 直接使用ActionSheet可能导致实例不明确的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[showActionSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#showactionsheet)调用绑定实例的ActionSheet.show()。
       
@@ -797,7 +797,7 @@ struct ActionSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/H09J_hhbTiqI3xpyEo-4sw/zh-cn_image_0000002805987686.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/D4nDtForT4K02nwx3IISIg/zh-cn_image_0000002838526047.gif)
     
     
      []()[]()     
@@ -871,7 +871,7 @@ struct ActionSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/OE9j6DWGTeannj-m6P1r6g/zh-cn_image_0000002834467375.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/WmI7xYujR3ycRfAiVI0nYw/zh-cn_image_0000002810526144.jpg)
     
     
      []()[]()     
@@ -935,7 +935,7 @@ struct ActionSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/LoEkwmVBT-COEosVUSQuaQ/zh-cn_image_0000002806147620.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/fhTQaRhfRqCGr6MbS9Bs_g/zh-cn_image_0000002838486077.gif)
     
     
      []()[]()     
@@ -1019,7 +1019,7 @@ struct ActionSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/1YErl8roSJmgpZ8azRpOgg/zh-cn_image_0000002834387377.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/IcPU3wDDRTq6dGpcsjpN6Q/zh-cn_image_0000002810366150.gif)
     
     
      []()[]()     
@@ -1093,7 +1093,7 @@ struct ActionSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/_yidLosnS-qhfUho8qGWUQ/zh-cn_image_0000002805987688.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/U0CGmItWT2yHd819FTc-8A/zh-cn_image_0000002838526049.gif)
     
     
      []()[]()     
@@ -1173,7 +1173,7 @@ struct Example1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/C75-DFXrSf2wGrlCLhDXoA/zh-cn_image_0000002834467377.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/er-b3ltqSryayG3TsW4avQ/zh-cn_image_0000002810526146.gif)
     
     
      []()[]()     
@@ -1235,7 +1235,7 @@ struct ActionSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/iYHV3qEdSbCAoIRk5p8mXA/zh-cn_image_0000002806147622.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/pcuopLIeQJG4p8qKGcgRbQ/zh-cn_image_0000002838486079.png)
     
     
      []()[]()     
@@ -1298,7 +1298,7 @@ struct ActionSheetExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/zwB9J4WKSIii7SzI4JJcfw/zh-cn_image_0000002834387379.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/VZIfl5tVTgWBxSSelKmW_A/zh-cn_image_0000002810366152.png)
     
     
      []()[]()     
@@ -1363,8 +1363,8 @@ struct ActionSheetExample {
      
 未设置系统材质时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/_LeXf2k-RCqIPG-tVHrCJQ/zh-cn_image_0000002805987690.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/UMGGhluSQbO4-KFklnJYGw/zh-cn_image_0000002838526051.gif)
      
 设置系统材质后：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/CnzsDUwbSvumNBGd0-29pw/zh-cn_image_0000002834467379.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/c-7p0c0bQvKdBTh2XfkbNg/zh-cn_image_0000002810526148.gif)

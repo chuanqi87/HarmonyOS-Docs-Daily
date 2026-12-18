@@ -4,7 +4,7 @@
 # 融合短距服务子系统错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Gb19S9xaReKw8NYT94dL9A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/891v4d_sSsaFpNxOSZDq4A/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -195,7 +195,7 @@ The parameter value does not meet specifications.
      
 错误信息
      
-Operation failed.
+Internal system error. For example, Internal object is invalid.
      
 错误描述
      

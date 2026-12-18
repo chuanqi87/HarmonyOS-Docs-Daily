@@ -33,7 +33,7 @@ DRM节目解密：支持的媒体协议：HLS、DASH；封装格式：MP4、TS�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WNchIDrSTlCBkRTKLlScdg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/lPiDjwdgTzyV3odVmNa0Mw/caution_3.0-zh-cn.png) 
  
 DRM证书管理、DRM许可证管理、DRM节目授权、DRM节目解密依赖对应的DRM解决方案的实现。应用开发者可以自行扩展支持的媒体协议、封装格式、视音频编码格式。
   
@@ -91,11 +91,11 @@ MediaKeySession用于许可证管理及媒体节目解密，生命周期由Media
 - 
 DRM信息（MediaKeySystemInfo）
   
-DRM节目加密的描述信息，包括DRM解决方案UUID及pssh数据等。
+DRM节目加密的描述信息，包括DRM解决方案UUID及PSSH数据等。
   
 
 - 
-pssh （Protection System Specific Header Box，内容保护系统专有头）
+PSSH （Protection System Specific Header Box，内容保护系统专有头）
   
 DRM解决方案用于描述DRM节目如何加密的数据。
   
@@ -119,7 +119,7 @@ DRM解决方案使用许可证实现对设备的DRM授权，一般许可证支�
   
 
 - 
-视音频数据帧加密信息（cencinfo）
+视音频数据帧加密信息（CencInfo）
   
 视音频数据帧加密的描述信息，包括加密算法及模式、KeyId、IV、subsample信息等。
   
@@ -133,7 +133,7 @@ DRM插件管理功能一般由DRM解决方案集成方实现。
  
 应用集成DRM Kit工作流程如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/sMH0bb5DQwi17sstY9UqEA/zh-cn_image_0000002805986038.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/14KlWayrQ4-b45dmNI-Y3Q/zh-cn_image_0000002838524409.png)
  
 工作流程主要包括：
  
@@ -147,11 +147,11 @@ DRM插件管理功能一般由DRM解决方案集成方实现。
   
 
 - 
-许可证获取：应用根据DRM事件中的pssh数据调用MediaKeySession的许可证相关接口完成DRM许可证的请求、处理。
+许可证获取：应用根据DRM事件中的PSSH数据调用MediaKeySession的许可证相关接口完成DRM许可证的请求、处理。
   
 
 - 
-DRM节目解密：应用将MediaKeySession设置到Media Kit或AVCodec Kit，用于支持DRM节目解密。采用AVCodec Kit时，可以设置视音频数据帧的cencinfo，并设置到AVBuffer中，在调用PushInputBuffer的时候实现视音频数据帧的解密、解码。
+DRM节目解密：应用将MediaKeySession设置到Media Kit或AVCodec Kit，用于支持DRM节目解密。采用AVCodec Kit时，可以设置视音频数据帧的CencInfo，并设置到AVBuffer中，在调用PushInputBuffer的时候实现视音频数据帧的解密、解码。
   
 
 - 

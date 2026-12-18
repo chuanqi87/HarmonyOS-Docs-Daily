@@ -39,7 +39,7 @@
      
 为了降低PartnerAgentExtensionAbility能力被三方应用滥用的风险，现通过基础访问模式的功能约束对应用进行安全管控。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/iXRSsLYjRdm6-cSdc-qGOQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Q-PM8WsgSVSlbyyeLAiP6Q/note_3.0-zh-cn.png)       
        
 严格遵从基础访问模式的功能约束。在此模式下，开发者应仅提供伙伴设备业务通知功能。系统会逐步增加基础访问模式的安全管控能力，包括但不限于：不允许申请长短时任务、不允许调用相机、不允许使用录音、不允许使用媒体、不允许使用定位、不允许使用联系人&通话、不允许使用WIFI、不允许使用NFC。因此未遵从此约定可能会导致功能异常。
       
@@ -255,7 +255,7 @@ EntryAbility.ets文件。
        
 EntryAbility中加载ets/pages/Index.ets绘制的页面，请求用户授予访问蓝牙权限。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/gg6XfYLJSPG-FxDBhmZWbg/zh-cn_image_0000002834385495.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/wvYC0MC9Sg2d-Tyi_rS0Dw/zh-cn_image_0000002810364282.jpg)
        
 ```TypeScript
 import { AbilityConstant, ConfigurationConstant, UIAbility, Want } from '@kit.AbilityKit';
@@ -314,7 +314,7 @@ Index.ets文件。
        
 调用注册设备等功能接口。Index.ets中输入要注册的设备蓝牙地址，注册输入的蓝牙设备，去注册输入的蓝牙设备、查询设备的绑定状态，获取本机绑定的设备列表等。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/RcE8hTCqQme1n_HirB5xug/zh-cn_image_0000002805985806.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/b-HCYIGnTCiEpXxIoillog/zh-cn_image_0000002838524179.jpg)
        
 ```TypeScript
 import { BusinessError } from '@kit.BasicServicesKit';

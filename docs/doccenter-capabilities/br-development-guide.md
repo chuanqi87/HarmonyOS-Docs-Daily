@@ -93,7 +93,7 @@ try {
      
 系统弹出对话框并提示应用“想要开启蓝牙”，如下图1。若用户同意授权，将开启蓝牙。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/OYyHGd1-RUCwayBcVqYJhQ/zh-cn_image_0000002805985800.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/rBIhgtMPSI2VHAqrw_vH0g/zh-cn_image_0000002838524173.png)
      
 图1 开启蓝牙对话框
      
@@ -118,7 +118,7 @@ try {
      
 系统弹出对话框并提示应用“想要关闭蓝牙”，如下图2。若用户同意授权，将关闭蓝牙。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/qY5flRwqRoGKhuanZOh9dw/zh-cn_image_0000002834465483.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/zlwSd7vlQ-qDtHIZL_K8Jw/zh-cn_image_0000002810524272.png)
      
 图2 关闭蓝牙对话框
      

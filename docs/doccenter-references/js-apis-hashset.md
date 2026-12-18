@@ -16,11 +16,17 @@ HashSet和[TreeSet](https://developer.huawei.com/consumer/cn/doc/doccenter-refer
 - T：Type，类型
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/6ZbvDnYlTy6r86lCMmJZfg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/6raQZfJeRtOa_qBpIxCYXQ/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+  
+
   
 
   
@@ -345,7 +351,7 @@ values(): IterableIterator<T>
  
 返回包含此HashSet中所有值的新迭代器对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/yX6Z8djaRUCT0L4i_JURRA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/gUMdpzz9TcGjhrfiwUAwYA/note_3.0-zh-cn.png) 
  
 不建议在values迭代过程中使用add、remove方法，因其可能导致迭代过程中的状态异常，建议使用for循环来进行安全的插入与删除操作。
   
@@ -475,7 +481,7 @@ entries(): IterableIterator<[T, T]>
  
 返回包含此HashSet中所有元素的新迭代器对象，每个元素以[value, value]形式返回。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/bUYRAXBPSVafx-OOkPxVKQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/a7nkA2KrRiqZjGzmwqEbSw/note_3.0-zh-cn.png) 
  
 不建议在entries迭代过程中使用add、remove方法，因其可能导致迭代过程中的状态异常，建议使用for循环来进行安全的插入与删除操作。
   

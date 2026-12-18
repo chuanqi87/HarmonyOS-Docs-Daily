@@ -10,7 +10,7 @@
     
 UDMF处理数据时，不会解析用户数据的内容，存储路径安全性较低，不建议传输个人敏感数据和隐私数据。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/j5kLlfmNReCccJi6HPHvmw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Gb9I_39WTzukOpOrItRchw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -144,7 +144,7 @@ type ValueType = number | string | boolean | image.PixelMap | Want | ArrayBuffer
      
 拖拽场景下的URI授权策略。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/kRUKoD6vQmGEbI9T3hVi0A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ER5On0pqRN-vyuT0ZR1PTg/note_3.0-zh-cn.png)       
        
 此授权策略仅在拖拽场景下生效，其他场景不生效。
       
@@ -1924,7 +1924,7 @@ UDMF中数据对象的唯一标识符，可通过[insertData](#unifieddatachanne
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | progress          | number          | 否          | 否          | 系统上报拖拽任务进度百分比。取值范围为[-1-100]的整数，其中-1时代表本次获取数据失败，100时表示本次获取数据完成。        
+          | progress          | number          | 否          | 否          | 系统上报拖拽任务进度百分比。取值范围为[-1, 100]的整数，其中-1时代表本次获取数据失败，100时表示本次获取数据完成。        
         
           | status          | [ListenerStatus](#listenerstatus15)          | 否          | 否          | 系统上报拖拽任务的状态码。        
              
@@ -1948,7 +1948,7 @@ type DataProgressListener = (progressInfo: ProgressInfo, data: UnifiedData | nul
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | progressInfo          | [ProgressInfo](#progressinfo15)          | 是          | 定义进度上报的进度信息，用于接收拖拽任务的进度状态和进度百分比。包含progress（进度百分比，取值范围[-1-100]）和status（任务状态码）两个字段，其中progress为-1表示获取数据失败，100表示获取数据完成。        
+          | progressInfo          | [ProgressInfo](#progressinfo15)          | 是          | 定义进度上报的进度信息，用于接收拖拽任务的进度状态和进度百分比。包含progress（进度百分比，取值范围[-1, 100]）和status（任务状态码）两个字段，其中progress为-1表示获取数据失败，100表示获取数据完成。        
         
           | data          | [UnifiedData](#unifieddata) | null          | 是          | 进度达到100时获取的数据，进度未到100时返回null。        
              
@@ -2942,7 +2942,6 @@ convertRecordsToEntries(data: UnifiedData): void
 示例：
      
 ```ts
-import { unifiedDataChannel } from '@kit.ArkData';
 import { uniformDataStruct, uniformTypeDescriptor } from '@kit.ArkData';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -2971,7 +2970,7 @@ unifiedData.properties.tag = 'records_to_entries_data_format';
 try {
   unifiedDataChannel.convertRecordsToEntries(unifiedData);
   let records: Array<unifiedDataChannel.UnifiedRecord> = unifiedData.getRecords();
-  console.info(`Records size is ${records.length}`); // After conversion, its length must be less than 1
+  console.info(`Records size is ${records.length}`); // 转换后，长度必须不小于1
   if (records.length == 1) {
     let plainTextObjRead: uniformDataStruct.PlainText =
       records[0].getEntry(uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) as uniformDataStruct.PlainText;

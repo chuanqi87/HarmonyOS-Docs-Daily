@@ -75,7 +75,7 @@ CDB（Command Descriptor Block）即命令描述块，是 SCSI协议中用于发
      
 图1 ScsiPeripheralDDK调用原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_l9cXD94Qu-944MZ_PFfUQ/zh-cn_image_0000002834385571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/4d46tazvQsaA6J8g6KgXAg/zh-cn_image_0000002810364358.png)
     
     
      []()[]()     

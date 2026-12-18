@@ -20,7 +20,7 @@
      
      
 -       
-滤波效果，如模糊效果等。
+滤波器效果，如模糊效果等。
      
     
     
@@ -63,7 +63,7 @@ function drawRenderNode(canvas: drawing.Canvas) {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/3n_mMsMiSTCrnxgqqqAY_g/zh-cn_image_0000002834385807.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/nV1cJOs4QmSpJdMU4hLczg/zh-cn_image_0000002810364590.png)
     
     
      []()[]()     
@@ -116,7 +116,7 @@ canvas.detachPen();
                
           | 原始图          | 设置虚线效果后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/sUyRGHZmSuuT2LpAyS8IBA/zh-cn_image_0000002805986118.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/oG6Y4yROTf6LiTU8DG0Umw/zh-cn_image_0000002834465799.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/_MAWHiPPTFuxOzlNDq-BfA/zh-cn_image_0000002838524487.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/k0aHOlGJQ9ebo-fi7SEO3Q/zh-cn_image_0000002810524586.jpg)        
              
      
     
@@ -192,7 +192,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/kswLJnWPTE6jYDNax5GQJA/zh-cn_image_0000002806146048.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/pHqYhwYcTA6ud8TpBRsaTg/zh-cn_image_0000002838484519.png)
     
     
      []()[]()     
@@ -227,7 +227,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sYNTf0qfTjuIzmjQtFaoOA/zh-cn_image_0000002834385809.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/9H63p9jtTTud92ItpdTn8g/zh-cn_image_0000002810364592.jpg)
     
     
      []()[]()     
@@ -262,7 +262,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/FpZhFk2fQ06sMrCHj_4w4A/zh-cn_image_0000002805986120.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aOpvyR0mT0Co9mbky94Pkw/zh-cn_image_0000002838524489.jpg)
     
     
      []()[]()     
@@ -364,7 +364,7 @@ canvas.detachBrush();
                
           | 原始图          | 设置5x4颜色矩阵的颜色滤波器后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ONxukCgAS6CV8_XHcz-63Q/zh-cn_image_0000002834465803.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/rR6vR5GiQR-5Rv-WP2FqoA/zh-cn_image_0000002806146052.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/NJC1WmX1QxmZB-1bpnvBog/zh-cn_image_0000002810524588.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/kpG6tMxgToSasUxLPt4iYQ/zh-cn_image_0000002838484521.jpg)        
              
      
     
@@ -386,7 +386,7 @@ canvas.detachBrush();
 -        
 具有模糊效果的图像滤波器。
        
-可通过createBlurImageFilter()接口实现，接口接受4个参数，sigmaX，sigmaY，cTileMode和imageFilter。sigmaX和sigmaY是模糊的标准差，cTileMode是平铺模式，imageFilter是输入的图像滤波器。
+可通过createBlurImageFilter()接口实现，接口接受4个参数，sigmaX，sigmaY，tileMode和imageFilter。sigmaX和sigmaY是模糊的标准差，tileMode是平铺模式，imageFilter是输入的图像滤波器。
        
 最终效果即为在输入的图像滤波器imageFilter的基础上进行模糊化处理，即滤波器效果可叠加，imageFilter可为空，imageFilter为空则只添加模糊效果。
       
@@ -423,7 +423,7 @@ canvas.detachPen();
                
           | 原始图          | 设置模糊效果后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/DOnpxDucRC2cNAwp5rKwTw/zh-cn_image_0000002834385811.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/zJl6GNhBTBeiACAVZucm4w/zh-cn_image_0000002805986122.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/9SfHZndGQp2wN5QhQHuqdw/zh-cn_image_0000002810364594.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Bpe-S3xbRwO8oEcwBebdnw/zh-cn_image_0000002838524491.jpg)        
              
      
     
@@ -478,7 +478,7 @@ canvas.detachPen();
                
           | 原始图          | 设置模糊效果后的效果图        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/BuLIAT5LThCbPcJOahJ6sg/zh-cn_image_0000002834385811.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/wrEVlryDQeutuPZdlvS09w/zh-cn_image_0000002805986122.jpg)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/qkx1fIsfQIiLY-NdkhMRjw/zh-cn_image_0000002810364594.jpg)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/JZLIEsPOQQGiKV7V7vUmxA/zh-cn_image_0000002838524491.jpg)        
              
      
     

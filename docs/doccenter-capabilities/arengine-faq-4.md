@@ -11,7 +11,7 @@
      
 图1 重复纹理的地板
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/t_Y56JBGS-65TXJ9Xdsjxw/zh-cn_image_0000002806146032.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5mq1yNHSQj-o4ya6rut2WA/zh-cn_image_0000002838484503.jpg)
     
     
      []()[]()     
@@ -25,8 +25,8 @@ AR Engine通过获取到的加速度计传感器和磁力计传感器的信息�
      
 建议应用对通过[HMS_AREngine_ARCamera_GetPose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arcamera_getpose)接口获取到的位姿数据，按照实际应用使用场景进行滤波，如步行导航场景，应用可以缓存多帧数据，通过多帧数据可以计算得到运动速度，如果检测到此速度明显高于步行速度，证明此时AR数据已经不可信，可以丢弃此数据或者重启AR算法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/S7ZuypiwSQa3Oo66bSI7yg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/2dCGtgtmSFeW93aC6s4rHQ/note_3.0-zh-cn.png)       
        
 计算运动速度：x,y,z为在t时刻的位姿数据的位移量。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rKjlw0EOR9aCMV58SgznBA/zh-cn_image_0000002834385793.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/4f3VFlHuTPu21r8Ihb2K2Q/zh-cn_image_0000002810364576.png)

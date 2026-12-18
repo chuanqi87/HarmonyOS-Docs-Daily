@@ -6,7 +6,7 @@
     
 作为子页面的根容器，用于显示[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)的内容区。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/c6kZFo3HRMGT7_IDuzi6pA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/zwUkjIdATcyXMyh6grQ_7A/note_3.0-zh-cn.png)      
       
        
 -         
@@ -39,7 +39,7 @@ NavDestination未设置主副标题并且没有返回键时，不显示标题栏
      []()[]()     
 #### 子组件
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/yxAadeQ-RTS0FDQQIuxgCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/oU9L9e6PSYaThKP8xly-SQ/note_3.0-zh-cn.png)       
        
         
 - 子组件类型：系统组件和自定义组件，支持渲染控制类型（[if/else](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-ifelse)、[ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)和[LazyForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-lazyforeach)）。
@@ -75,7 +75,7 @@ title(value: string | CustomBuilder | NavDestinationCommonTitle | NavDestination
      
 设置页面标题。字符串超长时，如果不设置副标题，先缩小再换行2行后以"..."截断。如果设置副标题，先缩小后以"..."截断。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/r5jpLlaeQkC-pu0SmrmP3A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/cmZWagU1QnuCvAMITaahKA/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -217,7 +217,7 @@ toolbarConfiguration(toolbarParam: Array<ToolbarItem> | CustomBuilder, options?:
      
 设置工具栏内容。未调用本接口时不显示工具栏。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/I0TSunRaQNCcEn6qAVLYFw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/7jZB5nXFSjOcgEdtL9guAw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -309,7 +309,7 @@ mode(value: NavDestinationMode)
      
 设置NavDestination类型，不支持动态修改。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/XjzMdguqSami-7nQ6k0C3Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/HQTLshEvTH-4P6HUqVIlqw/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -343,7 +343,7 @@ backButtonIcon(value: ResourceStr | PixelMap | SymbolGlyphModifier)
      
 设置标题栏返回键图标。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/GFDXNljjRMGggx8LcqvtUw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Tpd4NlLBTeeBBbhlNE0SiQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -381,7 +381,7 @@ backButtonIcon(icon: ResourceStr | PixelMap | SymbolGlyphModifier, accessibility
      
 设置标题栏返回键图标和无障碍播报内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/bRNbhT16QKGCmi-jplPGnw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/rb5m5h0SRFOmiRJsDwdMEQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -425,7 +425,7 @@ menus(value: Array<NavigationMenuItem> | CustomBuilder)
      
 设置页面右上角菜单。不设置时不显示菜单项。使用Array<[NavigationMenuItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navigationmenuitem)> 写法时，竖屏最多支持显示3个图标，横屏最多支持显示5个图标，多余的图标会被放入自动生成的更多图标。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/CyJaZ8zmT82s9l4IdDwutg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/91rjF4-tQWSFzAFvvUTsZA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -463,7 +463,7 @@ menus(items: Array<NavigationMenuItem> | CustomBuilder, options?: NavigationMenu
      
 设置页面右上角菜单。不设置时不显示菜单项。与[menus](#menus12)相比，新增菜单选项。使用Array<[NavigationMenuItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navigationmenuitem)> 写法时，竖屏最多支持显示3个图标，横屏最多支持显示5个图标，多余的图标会被放入自动生成的更多图标。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/L-xSjHcNRRW-JygVFHZH0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/YHN3-idaT8eor1cdpny5LQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -503,7 +503,7 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
      
 控制组件的布局，使其扩展到非安全区域。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/VDoKYcDZQVCqSN2O4fcDeQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Anqt9CvrQ6GaBNYPQ1sU0w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -561,7 +561,7 @@ systemBarStyle(style: Optional<SystemBarStyle>)
      
 当Navigation中显示当前NavDestination时，设置对应系统状态栏的样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/B5C1agCTS7W7TCQzfpUjtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/3j4-W_ZKRBqMDqqiimWVYQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -631,7 +631,7 @@ recoverable(recoverable: Optional<boolean>)
      
 配置NavDestination是否可恢复。如配置为可恢复，当应用进程异常退出并重新冷启动时，可自动创建该NavDestination。该功能需NavDestination对应的Navigation也配置了可恢复属性[recoverable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#recoverable14)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/QTPIohF_S3WQYUZmqhAE9Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/6LjrbUuKSdmiy1PV59HzcA/note_3.0-zh-cn.png)       
        
 该接口需要配合Navigation的[recoverable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#recoverable14)接口使用。
       
@@ -667,7 +667,7 @@ bindToScrollable(scrollers: Array<Scroller>)
      
 绑定NavDestination组件和可滚动容器组件（支持[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)），当滑动可滚动容器组件时，会触发所有与其绑定的NavDestination组件的标题栏和工具栏的显示和隐藏动效，上滑隐藏，下滑显示。一个NavDestination可与多个可滚动容器组件绑定，一个可滚动容器组件也可与多个NavDestination绑定。使用示例参见[示例1](#示例1标题栏工具栏与可滚动类组件联动)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/7_e1gwjsSLSukqeB7v79Fw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/URARaPAfT5uuU5J_0l3NHw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -709,7 +709,7 @@ bindToNestedScrollable(scrollInfos: Array<NestedScrollInfo>)
      
 绑定NavDestination组件和嵌套的可滚动容器组件（支持[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[WaterFlow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-waterflow)），当滑动父组件或子组件时，会触发所有与其绑定的NavDestination组件的标题栏和工具栏的显示和隐藏动效，上滑隐藏，下滑显示。一个NavDestination可与多个嵌套的可滚动容器组件绑定，嵌套的可滚动容器组件也可与多个NavDestination绑定。使用示例参见[示例1](#示例1标题栏工具栏与可滚动类组件联动)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ORTLTwaoTvSbPY8RzoQR-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/8RXKi_GET9mssAJ1M4Kwnw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -783,7 +783,7 @@ customTransition(delegate: NavDestinationTransitionDelegate)
      
 设置NavDestination自定义转场动画。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/QdnqTUQsS2usmY-cCgU53Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/IJWT5EsnRJWvWUe4WUVIKQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -821,7 +821,7 @@ preferredOrientation(orientation: Optional<Orientation>)
      
 设置NavDestination对应的显示方向。转场到该NavDestination后，系统也会将应用主窗口切到该显示方向。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/xDY00bbJQR-W7xfrDtfy_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/J83xIvUnSjylSRcPKzWaww/note_3.0-zh-cn.png)       
        
         
 -          
@@ -867,7 +867,7 @@ enableStatusBar(enabled: Optional<boolean>, animated?: boolean)
      
 设置进入该NavDestination后，显示或者隐藏系统的状态栏。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/2Bxle-2gQViWGwyuRqc6Ow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/LpxXnO0tSGqOlXgWSub74A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -931,7 +931,7 @@ enableNavigationIndicator(enabled: Optional<boolean>)
      
 设置进入该NavDestination后，显示或者隐藏系统的导航条。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/q6S0cErpRF6Fds8gPQ9N4g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/IaXAhbRfQKKHncnmWVCLjA/note_3.0-zh-cn.png)       
        
 该属性满足如下全部条件时才生效：
        
@@ -1061,7 +1061,7 @@ API version 13之前，默认无系统转场动画。从API version 13开始，�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/uGz3gL2WTk6dn0Sw2G9mMA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/lCS70O-GRvW5--lHB_ofZA/note_3.0-zh-cn.png)       
        
 设置系统转场动画，支持分别设置系统标题栏动画和内容动画。
        
@@ -1151,7 +1151,7 @@ onWillAppear(callback: Callback<void>)
      
 当该NavDestination挂载之前触发此回调。在该回调中允许修改路由栈，当前帧生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/wje4HFj7SXGvE7pDGllUoA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/0tVq5AwsS8yWC97YqPjZuQ/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1181,7 +1181,7 @@ onWillShow(callback: Callback<void>)
      
 当该NavDestination显示之前触发此回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ihmbnFfjSC2VJuJ5JQHpmg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/NN0ZdB9LSdeH6hHxCgFcZQ/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1211,7 +1211,7 @@ onWillHide(callback: Callback<void>)
      
 当该NavDestination隐藏之前触发此回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/i3B4qBqWQG2Uz17fxTUE-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/49fCDFjqQYO1m2774ujTSw/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1241,7 +1241,7 @@ onWillDisappear(callback: Callback<void>)
      
 当该NavDestination卸载之前触发的生命周期(有转场动画时，在转场动画开始之前触发)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Pycn9SuuQkCdAn9B1blBPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/8rGe_tc0RaufcEZPc8xOCQ/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1297,7 +1297,7 @@ onReady(callback: import('../api/@ohos.base').Callback<[NavDestinationContext](#
      
 当NavDestination即将构建子组件之前会触发此回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/JR5KZPyQTSSeCoAZ_7TWZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/IESOvZkDRrSxeKuLGCmgiw/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1383,7 +1383,7 @@ onResult(callback: Optional<Callback<ESObject>>)
      
 NavDestination返回时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/soQmNF2cTWennVNfYpxVZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/7HzmzUgGRciF98TEXL647A/note_3.0-zh-cn.png)       
        
 从API version 22开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -1413,7 +1413,7 @@ onActive(callback: Optional<Callback<NavDestinationActiveReason>>)
      
 NavDestination处于激活态（处于栈顶可操作，且上层无特殊组件遮挡）时，触发该回调。使用示例参见[示例5](#示例5navdestination的onactive与oninactive生命周期)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/CBiAxtklSpGKUw3D0oivOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/n0sNXrCST7SVrgkhye3g3w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1459,7 +1459,7 @@ onInactive(callback: Optional<Callback<NavDestinationActiveReason>>)
      
 NavDestination处于非激活态（处于非栈顶不可操作，或处于栈顶时上层有特殊组件遮挡）时，触发该回调。使用示例参见[示例5](#示例5navdestination的onactive与oninactive生命周期)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/gjvyhhngQIKcxGQhAO66eg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/bqGta3TERpGKTqtD4vinmw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1505,7 +1505,7 @@ onNewParam(callback: Optional<Callback<ESObject>>)
      
 当之前存在于栈中的NavDestination页面通过[launchMode.MOVE_TO_TOP_SINGLETON](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#launchmode12枚举说明)或[launchMode.POP_TO_SINGLETON](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#launchmode12枚举说明)移动到栈顶时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/xfkbDP5KQJuyxKC_9RqNWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/hgQw-bxGTPSkm-QcePLBUQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2053,7 +2053,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/3hh_-MYGSr-Af0N1l-t5Pw/zh-cn_image_0000002805987306.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/B24TIgbUT0ilXq3wb1giYg/zh-cn_image_0000002838525667.gif)
     
     
      []()[]()     
@@ -2196,7 +2196,7 @@ struct NavDest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/_sjA10g2Thi_67sa-KYDJw/zh-cn_image_0000002834466993.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ZGmQnwRLSdu7ZoUk_PeP1A/zh-cn_image_0000002810525764.gif)
     
     
      []()[]()     
@@ -2446,13 +2446,13 @@ struct HomeBody {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/DGLBjv6nQmqA4YCEuZspAg/zh-cn_image_0000002806147240.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/mD7zQRS7TZWSM0y1HgtFSw/zh-cn_image_0000002838485697.gif)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/XXrZ6LiOSgeoqRiqmYYO0g/zh-cn_image_0000002834386997.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/uN8wVmM1Q9aTGTphlU7zlA/zh-cn_image_0000002810365770.gif)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/z5uHPU2YQGqEWHbFSB2Y-A/zh-cn_image_0000002805987308.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/QBguXnQVSi21Jvhdxf-Wyg/zh-cn_image_0000002838525669.gif)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/YEfp8CpGQyW5S-tcDnwLRg/zh-cn_image_0000002834466995.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/Y0as8ZsUSaysDHNzSYW5pA/zh-cn_image_0000002810525766.gif)
     
     
      []()[]()     
@@ -2545,7 +2545,7 @@ struct ExamplePage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/aJ-HHRVaT6W68lvl_Z6KHQ/zh-cn_image_0000002806147242.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/TJOSXBF9SEafiPnI2fuwGw/zh-cn_image_0000002838485699.gif)
     
     
      []()[]()     
@@ -2764,6 +2764,6 @@ struct NavBody {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/otJ8JaWLTvKFnT1WvB-baA/zh-cn_image_0000002834386999.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/2BH2WHT5QbqLO42eja8TNw/zh-cn_image_0000002810365772.gif)
      
 NavDestination其他用法可参考[Navigation示例](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#示例)。

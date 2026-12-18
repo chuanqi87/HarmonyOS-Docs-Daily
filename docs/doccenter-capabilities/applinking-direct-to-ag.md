@@ -15,7 +15,7 @@
 
  | 华为分享打开场景  | 其他社交APP打开场景 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/l1Y94rJcSq2HPtLZuYxm_A/zh-cn_image_0000002805986308.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/F10jfJLcTsq3VHZ45XUsuQ/zh-cn_image_0000002834465989.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/E8aKnPjISOOEztf-8DyIFw/zh-cn_image_0000002838524673.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/l22xWT6jQQe41yaDV4UloA/zh-cn_image_0000002810524772.gif) 
   
  
  
@@ -77,19 +77,19 @@
 - 
 选择目标应用后，左侧导航栏选择“推广运营 > 增长运营 > App Linking > 应用链接”，点击“操作”列的“直达应用市场”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/gv7JO6PIQ66CErh2AIkBSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/vVh8cw8DSOuTonxpyzv-jw/note_3.0-zh-cn.png) 
   
 只有[在HarmonyOS 开发者中心创建关联的网址域名](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startupapp#在harmonyos-开发者中心为应用创建关联的网址域名)状态为“成功”时，才支持配置直达应用市场链接。
   
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/emQm6SRDQY6Q_Dzr3TXLEw/zh-cn_image_0000002806146238.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/kJZmzAHYQM--nopDfc-XEQ/zh-cn_image_0000002838484705.png)
   
 
 - 
 在配置页面，下拉选择与该域名关联的在架应用，为应用配置直达应用市场链接。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/o7s5gN0_SRqjAudhHSMZ5Q/zh-cn_image_0000002834385997.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/30rXkdUJSQKj4vv6DqwS9g/zh-cn_image_0000002810364778.png)
   
 
 - 
@@ -145,13 +145,13 @@
   
  如下图，“是否配置直达应用市场”显示“是”，表示链接配置成功。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/MNdnVDfkR3y9pqoIjxi-Tg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/JzFcUu_6QQudkWrC2cO36g/note_3.0-zh-cn.png) 
   
 链接配置成功后，一般需要24~48小时才能生效，请耐心等待。
   
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-Cyu51uMQOiR5J0zWoHtjg/zh-cn_image_0000002805986310.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/m2Z2zm0tSruthkF7Je8GYQ/zh-cn_image_0000002838524675.png)
   
 
   

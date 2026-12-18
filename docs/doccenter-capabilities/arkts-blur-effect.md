@@ -24,7 +24,7 @@
            
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/_88bCkvBTqmm9gf04Sir4w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/_Zzf1y7EREejVvleYxuGug/note_3.0-zh-cn.png)      
       
 以上接口均为实时模糊接口，每帧执行实时渲染，性能负载较大。当模糊内容与模糊半径均无需变动时，推荐采用静态模糊接口[blur](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#blur)。最佳实践请参考：对比动态模糊与静态模糊中的[使用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-dynamic-vs-static-blur-examples#使用场景)。
      
@@ -57,7 +57,7 @@ struct BlurEffectsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Z81dsH8aRGKL2TU8FJl1zw/zh-cn_image_0000002806145200.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/CLiY18r-QWeBvecC4jutCw/zh-cn_image_0000002810523736.png)
     
     
      []()[]()     
@@ -121,7 +121,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QPZrBICvQcuKozgVcGhhzQ/zh-cn_image_0000002834384957.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/jJ9UbfzeRBapkME9rxD_jA/zh-cn_image_0000002838483669.gif)
     
     
      []()[]()     
@@ -393,7 +393,7 @@ struct BackDropBlurStyleDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/54CiTPm6TuO9-QE1QSmtTg/zh-cn_image_0000002805985264.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/yYMTBfdmQeaZ4g4U6aDYlg/zh-cn_image_0000002810363742.png)
     
     
      []()[]()     
@@ -663,7 +663,7 @@ struct ForegroundBlurStyleDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/nhzE4pqhT72WVmO6JIK8yg/zh-cn_image_0000002834464951.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/uNgiJl1MRxuECLKuxXQ7zA/zh-cn_image_0000002838523641.png)
     
     
      []()[]()     
@@ -711,4 +711,4 @@ struct MotionBlurTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Loc2v4RnQeq2-zWt7bsE0Q/zh-cn_image_0000002806145202.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/HeLf4QBoRcGkwus9iav0lg/zh-cn_image_0000002810523738.gif)

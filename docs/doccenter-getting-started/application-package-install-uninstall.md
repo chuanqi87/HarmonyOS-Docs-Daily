@@ -13,13 +13,13 @@
      
 图1 应用程序包安装和卸载流程（开发者）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/vj0sMDRMR8qcwNuYJqN3dg/zh-cn_image_0000002834384149.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/B0kLr7HjQYy84XpksLr18w/zh-cn_image_0000002838482859.png)
      
 应用上架应用市场后，终端设备用户可在设备上通过应用市场安装应用。
      
 图2 应用程序包安装和卸载流程（终端设备用户）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/A-KS22F6Q0i9VVITkh_fMw/zh-cn_image_0000002805984458.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/mvgmI6D7Tt-yUGFAodOeQQ/zh-cn_image_0000002810362932.png)
     
     
      []()[]()     

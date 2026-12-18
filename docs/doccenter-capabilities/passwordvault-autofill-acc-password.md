@@ -35,7 +35,7 @@ TextInput组件的enableAutoFill属性的值为true（默认true）。
 []()[]()
 #### 登录
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/QM1mIkPcRaKmqnyB9u7EdQ/zh-cn_image_0000002806145660.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/HeWhCH3-TnC24lkvvBIbJQ/zh-cn_image_0000002838484131.png)
  
 示例代码如下：
  
@@ -135,7 +135,7 @@ function commonButtonStyles() {
 []()[]()
 #### 修改密码
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/G_7oejbSTNKdJNTBJVn14w/zh-cn_image_0000002834385417.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/jz4ofWWcQDm31bbHFWGjgQ/zh-cn_image_0000002810364204.png)
  
 示例代码如下：
  

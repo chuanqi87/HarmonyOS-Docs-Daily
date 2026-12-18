@@ -6,11 +6,17 @@
     
 该接口定义了支持数组连接操作的对象，并继承了ISendable接口，使其兼具高效数组拼接和跨线程传递能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/pSUhjyw_S6iFlkzmsLU-bw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ouWwFSigRZSz-JCpd1v-Bw/note_3.0-zh-cn.png)      
       
+       
+-         
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-      
+       
+       
+-         
 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+       
+      
      
     
     

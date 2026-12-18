@@ -69,7 +69,7 @@ NavDestination() {
  <a class="function_item" href="arkts://pages/toOriginPage">跳转到ArkTS页面</a>
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/pQn4y-8sTDa3vx3n-sEQSw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/8MuRa6RfRXqkn8vIgK7zUw/note_3.0-zh-cn.png) 
   
 开发者可以根据业务场景自行定义href，此处定义的href并不作为a标签跳转后的地址，而是会在ArkTS侧进行跳转拦截，当检测到该链接时执行自定义逻辑。
   
@@ -235,7 +235,7 @@ ArkWeb组件内部完成了对App Linking的自动适配，不需要开发者再
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/QeShXbVASZKX9MXsd5Oi-A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/uNjVoOLxSuq9ABlyIR1Caw/note_3.0-zh-cn.png) 
  
 
 - ArkWeb内核已完成对App Linking的自动适配，集成了ArkWeb内核的应用，在ArkWeb中访问目标应用的App Linking地址时，系统将在应用已安装时自动拉端，未安装时跳转到对应网页，ArkWeb的宿主应用无需特殊处理。
@@ -257,7 +257,7 @@ ArkWeb组件内部完成了对App Linking的自动适配，不需要开发者再
  
 图 1 Web页面打开效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/OqITQ9JaQXmlyIkVWFF-Zw/zh-cn_image_0000002805984520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/oQQ8wcdOTPOwJTSb_Ko1Tw/zh-cn_image_0000002810362994.png)
  
 因此，Deep Linking适用于需要在已安装的应用之间进行跳转，实现相对简单，但当无应用匹配时用户体验不佳。而App Linking适用于社交分享、广告引流等需要外部链接访问应用的场景，以及对安全性和用户体验要求较高的场景。AppLinking在Deep Linking的基础上增加了域名校验，提高了链接的安全性和可靠性，且无论应用是否安装，用户都能访问内容。
  

@@ -38,4 +38,4 @@ UI转换：将UI声明式范式语法转换为标准TS语法。
  
 ArkTS编译工具链参与构建HAP的流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/J8CKvqtdSTu6D0hz4ML2Hw/zh-cn_image_0000002834384255.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/7aUGnIuMTCm3ONQr88jfdQ/zh-cn_image_0000002838482965.png)

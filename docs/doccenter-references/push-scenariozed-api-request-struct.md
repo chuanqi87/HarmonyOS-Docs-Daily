@@ -25,7 +25,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Wk58TwFRSI6_uY3HZRUmbQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/rjxNHgGCR4WSoMT4fwxnEA/note_3.0-zh-cn.png)       
        
 [projectId] ：项目ID，登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”，在项目列表中选择对应的项目，左侧导航栏选择“项目设置”，在该页面中获取。
       
@@ -92,15 +92,15 @@ Bearer后面拼接空格，再拼接获取的鉴权信息。
           
 1：[FormUpdatePayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#formupdatepayload-卡片刷新消息) 卡片刷新消息
           
-2：[ExtensionPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#extensionpayload-语音播报消息)语音播报消息
+2：[ExtensionPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#extensionpayload-语音播报消息) 语音播报消息
           
-6：[BackgroundPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#backgroundpayload-后台消息)后台消息
+6：[BackgroundPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#backgroundpayload-后台消息) 后台消息
           
-7：[LiveViewPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#liveviewpayload-实况窗消息)实况窗消息
+7：[LiveViewPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#liveviewpayload-实况窗消息) 实况窗消息
           
 10：[VoIPCallPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#voipcallpayload-应用内通话消息) 应用内通话消息
           
-11：[MdmPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#mdmpayload-mdm消息)MDM消息
+11：[MdmPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#mdmpayload-mdm消息) MDM消息
                  
         
           | pushOptions          | 否          | Object          | 发送控制参数，详情请参见[pushOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#pushoptions)的定义。        

@@ -48,8 +48,8 @@
 导入运动健康服务功能模块。
        
 ```javascript
-import healthService from '@hms.health.service'
-import healthStore from '@hms.health.store'
+import healthService from '@hms.health.service';
+import healthStore from '@hms.health.store';
 ```
       
       
@@ -60,10 +60,9 @@ import healthStore from '@hms.health.store'
 getAuthorizations() {
     let queryAuthorizationRequest = {
         readDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
-        writeDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
-        scopes: ['https://www.huawei.com/healthkit/workout']
-    }
-    this.showResult1 = 'getAuthorizations begin'
+        writeDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY]
+    };
+    this.showResult1 = 'getAuthorizations begin';
     try {
         let queryAuthorizationResponse = healthStore.getAuthorizations(queryAuthorizationRequest);
         this.showResult1 = JSON.stringify(queryAuthorizationResponse);
@@ -79,12 +78,11 @@ getAuthorizations() {
        
 ```javascript
 requestAuthorizations() {
-    this.showResult1 = 'requestAuthorizations begin'
+    this.showResult1 = 'requestAuthorizations begin';
     let authorizationParameter = {
         readDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
-        writeDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY],
-        scopes: ['https://www.huawei.com/healthkit/workout']
-    }
+        writeDataTypes: [healthStore.healthDataTypes.WORKOUT_SUMMARY]
+    };
     try {
         let authorizationResponse = healthStore.requestAuthorizations(authorizationParameter);
         this.showResult1 = JSON.stringify(authorizationResponse);

@@ -106,4 +106,4 @@
     
 图1 自定义组件的效果
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/esXYC0WOTKKLERzRSRicSQ/zh-cn_image_0000002806145382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/WOSPcJprQnCAoE8gjiDM1g/zh-cn_image_0000002838483853.png)

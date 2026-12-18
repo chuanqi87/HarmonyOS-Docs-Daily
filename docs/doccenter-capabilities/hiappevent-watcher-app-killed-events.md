@@ -11,7 +11,7 @@
  
 应用终止是指应用程序被系统强制退出的一种现象。与应用崩溃不同，终止并非源于应用自身业务代码的异常，而是主要归因于系统基于资源管控策略而对应用实施的终止行为。
  
-HiAppEvent提供接口用于订阅应用终止事件。
+本文面向开发者介绍应用终止事件各字段的含义和规格。如需了解如何使用HiAppEvent接口订阅应用终止事件，请参考以下文档。目前提供ArkTS和C/C++两种接口，按需选择。
  
 
 - [订阅应用终止事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-app-killed-events-arkts)
@@ -19,7 +19,7 @@ HiAppEvent提供接口用于订阅应用终止事件。
 - [订阅应用终止事件（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-app-killed-events-ndk)
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/qnwpz6nrQ4uMKG3Ltpr_Aw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/6T-SQxl5RnKRp1SaLOS31w/note_3.0-zh-cn.png) 
  
 应用终止事件支持在[应用分身](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-clone)场景下使用 HiAppEvent 进行订阅，支持在元服务场景下使用 HiAppEvent 进行订阅，从 API version 22 开始支持在[输入法应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/inputmethod-application-guide)场景下使用 HiAppEvent 进行订阅。
   

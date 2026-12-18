@@ -43,7 +43,7 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/w_FMacfzRM2lj-Nhmk4skg/zh-cn_image_0000002834465647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/2GrurTNMSOeP6UinPfvkFA/zh-cn_image_0000002810524436.png)
     
     
      []()[]()     
@@ -55,7 +55,7 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
 target_link_libraries(sample PUBLIC libnative_media_acodec.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/2zEy6CdfRiir_gZU00o8jg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/KxLpYZMuQi2Sfu-hgpqOmg/note_3.0-zh-cn.png)       
        
 上述'sample'字样仅为示例，开发者需根据实际工程目录进行自定义。
       
@@ -180,11 +180,11 @@ int32_t AudioDecoder::SetDecryptionConfig()
        
 配置选项key值说明：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/oq25NpxATruoVP7IWPKNzw/zh-cn_image_0000002806145898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/MTBWifOgQaqkT-BMGj_cPA/zh-cn_image_0000002838484369.png)
        
 各音频解码类型参数范围说明：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/b8-ycOrCSmm2VT_wbgxaig/zh-cn_image_0000002834385657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/IdP8oKhZRbOIz7k2HFKPWg/zh-cn_image_0000002810364442.png)
        
 从API version 20开始，支持通过[OH_AVCapability_GetAudioSupportedSampleRateRanges](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcapability-h#oh_avcapability_getaudiosupportedsamplerateranges)接口进行采样率范围能力查询，以下几种音频解码类型支持对范围内的任意采样率进行解码：
        
@@ -570,7 +570,7 @@ int32_t AudioDecoder::Stop()
 -        
 调用OH_AudioCodec_Destroy()销毁解码器实例，释放资源。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/7XtiqNY8R2iWzIn1CKFFzw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/hvWv7iB0RbuV201xdTuMjA/note_3.0-zh-cn.png)         
          
 禁止重复销毁解码器。
         

@@ -11,7 +11,7 @@
      
 流程示意图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/KAJoOPt_QWindcOLPvHs4A/zh-cn_image_0000002806144440.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Iae2V57zQ1O4NDWzFAILEA/zh-cn_image_0000002810522974.png)
      
 例如：用户在图库App中选择编辑图片时，图库App可以通过startAbilityByType拉起图片编辑类应用扩展面板。用户可以从已实现PhotoEditorExtensionAbility应用中选择一款，并进行图片编辑。
     

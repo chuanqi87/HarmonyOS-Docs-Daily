@@ -6,7 +6,7 @@
 
 [Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件的子组件，用于统一管理多个[Span](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-span)、[ImageSpan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-imagespan)的背景色及圆角弧度，适用于需要为文本片段和图片组合设置统一背景样式的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/VfQ5QvmOTqyhNfzRMhj1yQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/H_qohm6qR0CbMD0GYAx7-Q/note_3.0-zh-cn.png) 
  
 
 - 
@@ -49,7 +49,7 @@ textBackgroundStyle(style: TextBackgroundStyle)
  
 设置文本背景样式。子组件在不设置该属性时，将继承此属性值。未通过该接口设置时，默认背景颜色为Color.Transparent，圆角弧度为0。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/0tlbKaaOQY24Myh4oixq0g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/wds2gPSpQzOcf6ixJQif4A/note_3.0-zh-cn.png) 
  
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -138,7 +138,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/TtzN8wkrQ1KmiI0p4Obc9w/zh-cn_image_0000002806147406.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/JHQVJkkoTB6967v01ttFyA/zh-cn_image_0000002838485863.png)
  
   
 []()[]()
@@ -178,4 +178,4 @@ struct ContainerSpanModifierExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/IqBAsP_aS_K0bf0TZOPBMQ/zh-cn_image_0000002834387163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/MKyFg3qoSeS6aJ0guPQyNA/zh-cn_image_0000002810365936.png)

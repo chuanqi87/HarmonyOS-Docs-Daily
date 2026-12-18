@@ -33,13 +33,13 @@ Notification Kit支持的能力主要包括：
 - 应用通知用户的能力默认关闭，开发者可拉起授权框，请求用户授权发布通知。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/QTSk1B1qQQurpj1KUyK-ZA/zh-cn_image_0000002805986578.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/q5pih_BKRyepGH7owrWmEQ/zh-cn_image_0000002838524945.png)
     
     
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/PmFS4Ya2T2ql5KH8QHwiOQ/zh-cn_image_0000002834466261.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/-o_2_rAjQB6obSBUQT6KPQ/zh-cn_image_0000002810525042.png)
      
 使用Notification Kit的主要业务流程如下：
      
@@ -61,7 +61,7 @@ Notification Kit支持的能力主要包括：
      []()[]()     
 #### 通知样式
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0kpITUzwSqeIYqQ4jhHJEQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/EF2JeIMSRb6oMaRm96y6Ow/note_3.0-zh-cn.png)       
        
 实际显示效果依赖设备能力和[通知中心](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/notification-glossary#notification-center通知中心)UI设计样式。
       
@@ -73,13 +73,13 @@ Notification Kit中常用的通知样式如下：
                
           | 类型          | 通知样式          | 规格描述        
                       
-          | [文本](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/text-notification)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/10k0IE0uTdu1SXaEH-QVtw/zh-cn_image_0000002806146508.png)          | 通知文本内容最多显示三行，超长后以“...”截断。        
+          | [文本](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/text-notification)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/QE0-TxbLQ0Sduu8hWibVfA/zh-cn_image_0000002838484975.png)          | 通知文本内容最多显示三行，超长后以“...”截断。        
         
-          | [多行文本](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/text-notification)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/uu8nUOt7Rjir7jgNHbl-4A/zh-cn_image_0000002834386267.png)          | 最多可显示三行内容，每行内容超长后以“...”截断。        
+          | [多行文本](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/text-notification)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/kt_94siRRtG33iNQCtBmzQ/zh-cn_image_0000002810365048.png)          | 最多可显示三行内容，每行内容超长后以“...”截断。        
         
-          | [通知角标](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/notification-badge)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/OfR8wgNhRwiuKBOTT3QpvQ/zh-cn_image_0000002805986580.png)          | 以数字的形式展示在右上角。        
+          | [通知角标](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/notification-badge)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/uN4eZPI7SnqFcx8EM7ODzA/zh-cn_image_0000002838524947.png)          | 以数字的形式展示在右上角。        
         
-          | [进度条](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/progress-bar-notification)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/_AiBUUGLR-y3C96zmeyX8Q/zh-cn_image_0000002834466263.png)          | 进度类通知。        
+          | [进度条](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/progress-bar-notification)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/UnY9IrQmTiOANdoul3Lfug/zh-cn_image_0000002810525044.png)          | 进度类通知。        
              
      
     

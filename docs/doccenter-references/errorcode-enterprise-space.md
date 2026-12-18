@@ -4,7 +4,7 @@
 # ArkTS API错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hOCjI7TqRYa4pc51sdQEnQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/grk8jHERRsGTJl6aYEevUQ/note_3.0-zh-cn.png) 
  
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。若您的问题仍无法解决，请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
   
@@ -86,7 +86,9 @@ Parameter error.
 
 - 必填参数为空或者参数类型错误。
 
-- 调用[setWorkspaceProfilePhoto](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/enterprisespace-spacemanager#setworkspaceprofilephoto)接口时，传入的photo参数不是合法的JSON字符串，或者JSON字符串总长度（UTF-8字节数）超过1MB；photo参数中的defaultImg字段不是可被系统图片组件成功解码的Base64图片数据，支持PNG、JPEG等常见格式；photo参数为纯Base64字符串、文件URI或本地路径，不是合法的JSON对象。
+- 调用[setWorkspaceProfilePhoto()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/enterprisespace-spacemanager#setworkspaceprofilephoto)时，传入的photo参数不是合法的JSON字符串，或者JSON字符串总长度（UTF-8字节数）超过1MB；photo参数中的defaultImg字段不是可被系统图片组件成功解码的Base64图片数据，支持PNG、JPEG等常见格式；photo参数为纯Base64字符串、文件URI或本地路径，不是合法的JSON对象。
+
+- 调用[setWorkspaceStatusBarIcon()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/enterprisespace-spacemanager#setworkspacestatusbaricon)时，传入的icon参数中white或black字段不是合法的PixelMap对象（如为null、undefined或已被释放的PixelMap），或者PixelMap的宽或高超过1024像素；PixelMap的像素数据为空或无法读取。
 
  
 处理步骤
@@ -94,7 +96,9 @@ Parameter error.
 
 - 确认必填参数已传入且参数类型正确。
 
-- 调用setWorkspaceProfilePhoto接口时，确认photo参数为合法的JSON字符串，且JSON字符串总长度（UTF-8字节数）不超过1MB；确认defaultImg字段为可被系统图片组件成功解码的Base64图片数据，支持PNG、JPEG等常见格式；确认传入的是JSON对象，而非纯Base64字符串、文件URI或本地路径。
+- 调用[setWorkspaceProfilePhoto()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/enterprisespace-spacemanager#setworkspaceprofilephoto)时，确认photo参数为合法的JSON字符串，且JSON字符串总长度（UTF-8字节数）不超过1MB；确认defaultImg字段为可被系统图片组件成功解码的Base64图片数据，支持PNG、JPEG等常见格式；确认传入的是JSON对象，而非纯Base64字符串、文件URI或本地路径。
+
+- 调用[setWorkspaceStatusBarIcon()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/enterprisespace-spacemanager#setworkspacestatusbaricon)时，确认icon参数中white和black字段均为合法的PixelMap对象，且PixelMap的宽和高均不超过1024像素；确认PixelMap的像素数据非空且可正常读取，必要时可先将图片缩放至1024像素以内再调用该方法。
 
  
   

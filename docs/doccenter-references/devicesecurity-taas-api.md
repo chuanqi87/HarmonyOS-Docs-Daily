@@ -1300,7 +1300,7 @@ tag为SECIMAGE_TAG_CROP_REGION，其值为[CropRegion](#cropregion)类型。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Ue2bxIVUSY6BpWGWERp54Q/zh-cn_image_0000002834387907.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/jLbUBY54QeqBVH0hBUQ39A/zh-cn_image_0000002810366678.jpg)
  
   
 []()[]()

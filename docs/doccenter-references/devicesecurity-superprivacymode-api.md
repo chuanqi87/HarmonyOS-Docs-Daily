@@ -495,7 +495,7 @@ offSuperPrivacyModeOrPolicyChange(callback?: Callback<SuperPrivacyPolicyInfo>): 
         
           | 1006200002          | Internal error.        
         
-          | 1006200005          | Super Privacy is not supported by the device.        
+          | 1006200005          | Not support super privacy.        
              
      
      

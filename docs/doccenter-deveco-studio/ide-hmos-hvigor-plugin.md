@@ -8,8 +8,6 @@ Hvigor允许开发者实现自己的插件，开发者可以定义自己的构�
  
 Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发插件、基于typescript项目开发。
  
-关于插件开发的具体实践请参考[定制hvigor插件开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-engineering-tools/bpta-custom-hvigor-plugin)。
- 
 []()[]()
 #### 基于hvigorfile脚本开发
 
@@ -19,7 +17,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
  
 若开发者需要创建新的构建脚本，推荐将这些脚本统一放在工程或模块的scripts目录下，以便与应用代码进行隔离，示例如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ntr4xytQQ5aL5dHPjEVzuw/zh-cn_image_0000002827190917.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/SQjCBnRzSn6prZJOjE4wEg/zh-cn_image_0000002838366871.png)
  
 以工程级hvigorfile.ts脚本为例，开发步骤如下。
  
@@ -76,7 +74,7 @@ export default {
 
 执行Hvigor命令时，在Hvigor生命周期配置阶段执行插件中的apply方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Enl60ygpSzu4GtOYdDJj1g/zh-cn_image_0000002798750990.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/MKHW9_cUQ5-1kNu8xTjwNQ/zh-cn_image_0000002810326936.png)
  
 
 
@@ -135,7 +133,7 @@ tsc --init
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/1MDmS_VKQkGoDMCZ_hUBwA/zh-cn_image_0000002827030963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/DGhJINeFTYuz9daxuHfOIQ/zh-cn_image_0000002838446883.png)
  
 
 
@@ -178,7 +176,7 @@ registry=https://repo.huaweicloud.com/repository/npm/
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/k6b4ze9dT6-P3ks1xX-r_Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/8rvT8M2SRJ-U5Kdqv7hLPA/note_3.0-zh-cn.png) 
 
 如果依赖配置在dependencies中，会导致使用插件时编译报错。
  
@@ -275,7 +273,7 @@ tsc
  
 如果编译时报以下错误，请检查初始化项目时是否[删除了verbatimModuleSyntax](#li88369101451)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/6vC5dvH8RkCWmp3D7YBx7Q/zh-cn_image_0000002798591072.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/z1Lj4rEWQnWoqWWIfG5Rlw/zh-cn_image_0000002810166950.png)
  
 
 

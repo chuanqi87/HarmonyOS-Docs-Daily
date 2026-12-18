@@ -11,7 +11,7 @@
 
 开发者可以通过在module.json5配置文件中[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)下的supportWindowMode属性增加“floating”字段或使用缺省值以声明应用支持悬浮窗。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/WLUksXWiT7CN4W8JGxdZ1w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/7JPFNfUtQ-S0ukS9ipaiHw/note_3.0-zh-cn.png) 
  
 supportWindowMode缺省值为["fullscreen", "split", "floating"]。
   
@@ -129,7 +129,7 @@ preferMultiWindowOrientation属性主要标识当前UIAbility组件多窗布局�
 
 开发者可以通过在module.json5配置文件中[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)下的supportWindowMode属性增加“split”字段或使用缺省值以声明应用支持分屏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/3uoKjhPNSBePhQLSW2UD6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/eBMjHjrsSlK6tJV8-AeWQg/note_3.0-zh-cn.png) 
  
 supportWindowMode缺省值为["fullscreen", "split", "floating"]。
   
@@ -375,23 +375,23 @@ struct Index {
  
 图1 启动左侧分屏
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/iW8SU61rQF6aWfJ8pqRTAw/zh-cn_image_0000002806145426.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/qw3wi6yjR46jKulACECylA/zh-cn_image_0000002838483897.gif)
  
 图2 启动右侧分屏
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/HWMeHmk_T8CoNDIAgWeB4w/zh-cn_image_0000002834385183.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/QoPp_X5tTWeceIAscO9JPg/zh-cn_image_0000002810363970.gif)
  
 图3 以左分屏占较大比例启动
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/MKloWEhDRouUgQXdcR_xZQ/zh-cn_image_0000002805985492.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/T5a02dxOQj28xSm2l-Om3A/zh-cn_image_0000002838523867.gif)
  
 图4 以右分屏占较大比例启动
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/X7loMvw8QB-YygMnwG02HQ/zh-cn_image_0000002834465177.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/bV9jehIlSwSfXrIzfJjLkg/zh-cn_image_0000002810523966.gif)
  
 图5 从二分屏拉起应用内分屏，形成三分屏
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/yrTsTO_pRBSb5nRlcowIdg/zh-cn_image_0000002806145428.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/TOM4ZkhKS7GesbovhuLvXA/zh-cn_image_0000002838483899.gif)
  
   
 []()[]()

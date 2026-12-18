@@ -190,4 +190,4 @@ struct WebComponent {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/TozEIZmyT-Gp945tbNOdJw/zh-cn_image_0000002806145472.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Wur0xaq8QqOYduIEHmcDXg/zh-cn_image_0000002838483943.gif)

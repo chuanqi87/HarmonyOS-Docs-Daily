@@ -6,7 +6,7 @@
     
 ImageSpan是[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)、[ContainerSpan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-containerspan)组件的子组件，用于在文本中显示行内图片，支持设置图片对齐方式、缩放类型、加载占位图和颜色滤镜等，适用于需要在文本段落中嵌入图片实现图文混排的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/XdT44MtsTMK0qAu7KkUutg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/tiCHwsfLTIOcws1Z6F6A3A/note_3.0-zh-cn.png)      
       
        
 -         
@@ -158,13 +158,13 @@ colorFilter(filter: ColorFilter | DrawingColorFilter)
           
 如果输入的滤镜矩阵为：
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ir3qEExjT22efcod0NSpYQ/zh-cn_image_0000002806147402.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/VT8L9X4ySneVD8_vcmFpug/zh-cn_image_0000002838485859.png)
           
 像素点为[R, G, B, A]，色值的范围[0, 255]
           
 则过滤后的颜色为 [R’, G’, B’, A’]
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/XwdLMHKwSfGaASGe44DGxg/zh-cn_image_0000002834387159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/BgXSKqeJQzOEDr5_StclZw/zh-cn_image_0000002810365932.png)
           
 2. 支持@ohos.graphics.drawing的ColorFilter类型作为入参。
           
@@ -449,7 +449,7 @@ struct SpanExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/JQ9A6z3bRrKaRpq7OlJCjw/zh-cn_image_0000002805987470.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/mvJ-mGQ2TciPK2mbVz19pA/zh-cn_image_0000002838525831.png)
     
     
      []()[]()     
@@ -480,7 +480,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/a99XzDHGR8KzK52dYlzmzQ/zh-cn_image_0000002834467159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/wIdyTbJ6Tda-r2bFoz1RlA/zh-cn_image_0000002810525928.png)
     
     
      []()[]()     
@@ -560,7 +560,7 @@ struct SpanExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/FJFnnbdDS0SXVyy11hXw3A/zh-cn_image_0000002806147404.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/LNbe7HapTS-GFX5ooxMRJQ/zh-cn_image_0000002838485861.png)
     
     
      []()[]()     
@@ -635,7 +635,7 @@ struct SpanExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/95j9br09RWGROcufHzhTDw/zh-cn_image_0000002834387161.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/JKXX3LjNTWSZTXAPJYokVA/zh-cn_image_0000002810365934.gif)
     
     
      []()[]()     
@@ -678,7 +678,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/IYL3m6kZQHazBc-v1cIkgA/zh-cn_image_0000002805987472.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Y1UF3uK7QGCinmCBCMDLdA/zh-cn_image_0000002838525833.png)
     
     
      []()[]()     
@@ -747,4 +747,4 @@ struct ImageSpanResizablePage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/I-LSV2-eRKqYmfF7RGP28Q/zh-cn_image_0000002834467161.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/EapQrTq2T2CKEAtxlZm1TA/zh-cn_image_0000002810525930.png)

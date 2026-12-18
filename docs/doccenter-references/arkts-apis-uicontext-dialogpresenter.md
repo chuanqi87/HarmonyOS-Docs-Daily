@@ -6,7 +6,7 @@
 
 提供统一的Dialog API，可创建并显示固定样式弹出框、自定义样式弹出框，并支持更新与关闭弹出框。适用于应用中需要弹出提示、确认、选择等弹出框交互的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/iItqrrZQQpWAqFunYMc1wA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JiP4LvkcTyqJNpHvC4UsBw/note_3.0-zh-cn.png) 
  
 以下API需先使用UIContext中的[getDialogPresenter()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getdialogpresenter)方法获取到DialogPresenter对象，再通过该对象调用对应方法。
   
@@ -121,7 +121,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Zq4GpfYmQdSjl8fVyAiYGw/zh-cn_image_0000002834466671.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/0DnN7YR7RsGJrRWanpYyIQ/zh-cn_image_0000002810525450.gif)
  
   
 []()[]()
@@ -272,7 +272,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/F6-nRHzUSpWiG-mJOTsk0w/zh-cn_image_0000002806146918.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/PiXlyXK_Rl2IXdAHI4x01Q/zh-cn_image_0000002838485383.gif)
  
   
 []()[]()
@@ -445,4 +445,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/aNx_-4BJQUaCcm76DrX7qQ/zh-cn_image_0000002834386681.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/42HdmN9DStWjgbRBnuKOPQ/zh-cn_image_0000002810365456.gif)

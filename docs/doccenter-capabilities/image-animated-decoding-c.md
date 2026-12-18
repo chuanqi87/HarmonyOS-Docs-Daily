@@ -27,7 +27,7 @@
      []()[]()     
 #### [h2]添加链接库
      
-在进行应用开发之前，开发者需要打开native工程的src/main/cpp/CMakeLists.txt，在target_link_libraries依赖中添加libimage_source.so、libpixelmap.so以及日志功能依赖的libhilog_ndk.z.so。
+在进行应用开发之前，开发者需要打开Native工程的src/main/cpp/CMakeLists.txt，在target_link_libraries依赖中添加libimage_source.so、libpixelmap.so以及日志功能依赖的libhilog_ndk.z.so。
      
 ```txt
 target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so libpixelmap.so)
@@ -72,7 +72,7 @@ target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so libpixel
 -        
 定义动图解码相关类，用于保存ImageSource实例、帧数和解码得到的PixelMap对象。
        
-```C
+```
 class ImageAnimatedNative {
 public:
     OH_ImageSourceNative *source = nullptr;

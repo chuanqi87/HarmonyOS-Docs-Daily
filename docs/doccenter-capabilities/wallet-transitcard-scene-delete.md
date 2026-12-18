@@ -11,7 +11,7 @@
      
 交通卡的删卡过程分为：卡片展示、生成删卡业务订单和发起删卡三个步骤，如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/2s5M0_WfRla34UOWjaxsBg/zh-cn_image_0000002806146668.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/E_NK3eNqSEC3rrTElfG07w/zh-cn_image_0000002838485135.png)
     
     
      []()[]()     

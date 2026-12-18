@@ -14,9 +14,9 @@
 - 
 点击运动健康服务对应的管理。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/3f9SfjhxRK6hDqmHGryS_w/zh-cn_image_0000002834466099.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/3WvjgIIoQcm0wTGCj4Bd3A/zh-cn_image_0000002810524882.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/bLBIu2z7RRagRJLYARKdFw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/p3wc7FF5SZaU3jHBs-nRrA/note_3.0-zh-cn.png) 
  
 
 - 暂不支持团队账号下的成员账号独立使用运动健康开发服务，详情请参见[团队账号](https://developer.huawei.com/consumer/cn/doc/start/team-account-guides-0000001053785552)。
@@ -28,13 +28,13 @@
 - 
 单击申请Health Service Kit服务，同意协议后，进入数据权限申请页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Yo_aG3ElQMOqKgpT3TQf8g/zh-cn_image_0000002806146348.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/iq6uHG4YSgqL9uiaavyhug/zh-cn_image_0000002838484815.png)
   
 
 - 
 产品类型选择HarmonyOS应用，并填写申请信息，勾选产品必需申请的数据权限。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/5B_pEwp0QK6GdXui9L-YKQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/aRXWqhIaSBGJK9wvS7at3Q/note_3.0-zh-cn.png) 
  
 
 - 
@@ -52,21 +52,21 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/OG9vtVLlT2uEDgs4fwN9Ng/zh-cn_image_0000002834386107.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/_yunZUoyRsex7V--xbCspw/zh-cn_image_0000002810364888.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/9LzRyVvBT4GDGxc7EkVXoQ/zh-cn_image_0000002805986420.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/AHuZqQc2TZiEHvAG9-geoQ/zh-cn_image_0000002838524787.png)
   
 
 - 
 为保障用户隐私和数据安全，运动健康服务需要开发者反馈相关材料和信息，以确保应用向用户请求数据权限是合理的。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/yRPw5Kf8SEG0j2jnlK7puw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/54FI-JLdTzWu_Sl9WZa6BQ/note_3.0-zh-cn.png) 
  
 请在提交材料前先阅读[申请运动健康被驳回的常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/health-faqs#申请运动健康被驳回的常见问题)，以避免在您的申请材料中出现同类问题。
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/o-ES_K9bQ_OIY-EwJiJrYw/zh-cn_image_0000002834466101.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/2ZCr5HFKTDa5WMnzjvTySg/zh-cn_image_0000002810524884.png)
   
 
 - 
@@ -82,7 +82,7 @@
 - 
 如果审批通过，即可进入“已开通测试权限”阶段，应用可调用相应的接口获取运动健康服务数据进行测试开发。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/gYnL0hquQEyuzExEUHeB0A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/8BuCB2o8R6GRYxcj8mL_0w/note_3.0-zh-cn.png) 
  
 
 - 
@@ -100,9 +100,9 @@
   
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/dWqlLm0iRLm1r--Y4vSg5A/zh-cn_image_0000002806146350.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/7-Abr3tYQkWDF5R09AdtDg/zh-cn_image_0000002838484817.png)
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/WUUC-72gQHGbVDXmdf_k2Q/zh-cn_image_0000002834386109.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/sAnygBAfQzuaxiEe5D2-zA/zh-cn_image_0000002810364890.png)
   
 
   
@@ -114,4 +114,4 @@
  
  若您的业务范围发生变动，需要修改相应的数据权限，您可以单击“管理”更新权限再次提交申请。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/a1fLXjQCSAiuBBiowhMCUg/zh-cn_image_0000002805986422.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/nSLcF-a1SoiqfpkEKmVjHA/zh-cn_image_0000002838524789.png)

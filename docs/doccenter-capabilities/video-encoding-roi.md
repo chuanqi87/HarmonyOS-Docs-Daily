@@ -51,7 +51,7 @@ ROI视频编码适用于因网络带宽限制导致码率不能满足视频画�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/a64FGGELQgWTIT_t2xpCfA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/mepFw9szQL6WRdkMPLi8pg/note_3.0-zh-cn.png)       
        
         
 - 直播和录像场景均使用Surface模式编码，区别仅在于ROI配置方式。使用[方式一：通过NativeBuffer元数据配置（推荐）](#方式一通过nativebuffer元数据配置推荐)，实现简单且与编码帧天然对齐。
@@ -121,7 +121,7 @@ ROI是一个矩形区域，Top,Left和Bottom,Right分别定义了ROI的区域在
      
 图1：ROI坐标和最大允许面积占比示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pVMEfBtUQq-hljjS45xoeA/zh-cn_image_0000002834385663.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/0o1LHTibQGOWQY1LretywQ/zh-cn_image_0000002810364448.png)
     
     
      []()[]()     
@@ -161,7 +161,7 @@ ROI是一个矩形区域，Top,Left和Bottom,Right分别定义了ROI的区域在
 - 方式二：允许配置空字符串，但因无法解析出有效ROI信息，编码时按照普通编码方式进行编码。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/TYsonMHuS0-alfx7sTn3Ug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/jVn-zku3R0ymcVX9IPbIRw/note_3.0-zh-cn.png)       
        
 因空字符串处理存在差异，应避免配置空字符串。如需关闭某一帧的ROI编码，可配置无位置信息的字符串，如"Clear"或";"等。
       
@@ -181,7 +181,7 @@ Surface模式下，相机将视频帧输出到OH_NativeImage的Surface上，开�
      
 图2：NativeBuffer元数据接口配置ROI流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/hBVmSXvHRcKfOENinhZ-VA/zh-cn_image_0000002805985972.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/JvqmUXY4TPqV1BXivkig6Q/zh-cn_image_0000002838524345.png)
      
 详细开发步骤如下：
      
@@ -213,7 +213,7 @@ add_library(recorder SHARED recorder/RecorderNative.cpp
 target_link_libraries(recorder PUBLIC ${BASE_LIBRARY} player)
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Lcu91BO5TBSi3oNdSBGM9Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Ck_1j5XwSkSejnH-UuFTNw/note_3.0-zh-cn.png)         
          
 上述'recorder','player'字样仅为示例，此处应由开发者根据具体的CMake工程目标名称进行替换。
         
@@ -239,7 +239,7 @@ if (ret == 0 && nativeBuffer != nullptr) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/uNRCJOXeQ0GISMwkmS8UkQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/QG4Y_-zKQLuhjYj3XbIyZA/note_3.0-zh-cn.png)         
          
 InBuffer是通过OH_NativeImage_AcquireNativeWindowBuffer从OH_NativeImage获取的相机帧，相机输出的ROI信息已写入该Buffer的元数据中。关于NativeImage的创建和帧接收机制，请参考开发指南视频编码中[Surface模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-encoding#surface模式)的相关说明。
         
@@ -252,39 +252,40 @@ InBuffer是通过OH_NativeImage_AcquireNativeWindowBuffer从OH_NativeImage获取
 提取的ROI原始字符串包含区域坐标信息，开发者需要通过OH_VideoMetadata_GetRoiCount、OH_VideoMetadata_ParseRoiString和OH_VideoMetadata_AppendRoiString接口解析原始ROI并追加DeltaQP参数，生成完整的ROI配置字符串（如"100,50-300,200=dqp:-6"）。
        
 ```
-if (currentRoiStr.empty()) {
-    return "";
-}
-uint32_t roiCount = 0;
-OH_AVErrCode roiRet = OH_VideoMetadata_GetRoiCount(currentRoiStr.c_str(), &roiCount);
-if (roiRet != AV_ERR_OK || roiCount == 0) {
-    return "";
-}
-std::vector<OH_AVFormat*> parsedFormats(roiCount, nullptr);
-uint32_t actualCount = 0;
-roiRet = OH_VideoMetadata_ParseRoiString(currentRoiStr.c_str(), parsedFormats.data(),
-                                         roiCount, &actualCount);
-if (roiRet != AV_ERR_OK || actualCount == 0) {
-    return "";
-}
-char *assembledStr = nullptr;
-for (uint32_t i = 0; i < actualCount; i++) {
-    if (parsedFormats[i] != nullptr) {
-        OH_AVFormat_SetIntValue(parsedFormats[i], OH_MD_KEY_VIDEO_METADATA_ROI_DELTA_QP,
-            ROI_DELTA_QP);
-        OH_VideoMetadata_AppendRoiString(&assembledStr, parsedFormats[i]);
-        OH_AVFormat_Destroy(parsedFormats[i]);
-        parsedFormats[i] = nullptr;
+std::string RenderThread::AssembleRoiString(const std::string &currentRoiStr)
+{
+    if (currentRoiStr.empty()) {
+        return ";";
     }
-}
-std::string result;
-if (assembledStr != nullptr) {
-    result = std::string(assembledStr);
+    uint32_t roiCount = 0;
+    OH_AVErrCode roiRet = OH_VideoMetadata_GetRoiCount(currentRoiStr.c_str(), &roiCount);
+    if (roiRet != AV_ERR_OK || roiCount == 0) {
+        return ";";
+    }
+    std::vector<OH_AVFormat*> parsedFormats(roiCount, nullptr);
+    uint32_t actualCount = 0;
+    roiRet = OH_VideoMetadata_ParseRoiString(currentRoiStr.c_str(), parsedFormats.data(),
+                                             roiCount, &actualCount);
+    if (roiRet != AV_ERR_OK || actualCount == 0) {
+        return ";";
+    }
+    char *assembledStr = nullptr;
+    for (uint32_t i = 0; i < actualCount; i++) {
+        if (parsedFormats[i] != nullptr) {
+            OH_AVFormat_SetIntValue(parsedFormats[i], OH_MD_KEY_VIDEO_METADATA_ROI_DELTA_QP,
+                ROI_DELTA_QP);
+            OH_VideoMetadata_AppendRoiString(&assembledStr, parsedFormats[i]);
+            OH_AVFormat_Destroy(parsedFormats[i]);
+            parsedFormats[i] = nullptr;
+        }
+    }
+    std::string result = assembledStr != nullptr ? assembledStr : ";";
     free(assembledStr);
+    return result;
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/wcuuHKg0QEuZ1R7TAESzoA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/mvqNk_IsT_CU8VNpH5gXmQ/note_3.0-zh-cn.png)         
          
 OH_VideoMetadata_AppendRoiString会在内部进行内存扩容，返回的C风格字符串需要开发者调用free()释放。
         
@@ -314,9 +315,9 @@ if (ret == 0 && encoderNativeBuffer != nullptr) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/H0VFVfk8R1SNfJrz0hFA7w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/mm8ajqavSF-Rxk0tJONmCQ/note_3.0-zh-cn.png)         
          
-当相机帧未检测到ROI区域时，assembledRoiStr为空字符串。方式一不支持空字符串，需写入无位置信息的字符串（如"Clear"或";"）。具体参考[生效机制说明](#生效机制说明)。
+当未能组装出有效ROI配置时，AssembleRoiString返回";"。将该值写入当前帧的NativeBuffer元数据后，编码器对该帧进行普通编码。具体参考[生效机制说明](#生效机制说明)。
         
        
       
@@ -366,7 +367,7 @@ void RenderThread::FlushAndCleanup(OHNativeWindowBuffer *InBuffer, int32_t fence
      
 图3：编码输入参数回调接口配置ROI流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/UvRrXHATSMy4xX4RSMFfdw/zh-cn_image_0000002834465655.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/EXHjXRebQKG1dhvPiCjmAw/zh-cn_image_0000002810524444.png)
      
 详细开发步骤如下：
      
@@ -425,7 +426,7 @@ if (roiPathType_ == ROI_PATH_METADATA_CALLBACK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/RlPXWKuRRRGP4P_qUQr-dw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/j1u4vrTXSmevugYKu4B8pg/note_3.0-zh-cn.png)         
          
 OH_VideoEncoder_RegisterParameterCallback必须在OH_VideoEncoder_Configure之前调用。回调注册后，编码器每接收一帧输入数据都会触发OnNeedInputParameter回调。
         
@@ -486,7 +487,7 @@ void VideoEncoder::ClearRoiQueue()
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/euz3crRrTlOu8fKEox2O9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/2ikOhx29TsuJJE74BVQo5g/note_3.0-zh-cn.png)       
        
 RoiQueue以PTS为键排序存储ROI条目。编码回调取出PTS最小的条目，保证帧与ROI的顺序一致性。如果队列为空，最多等待3ms再返回空字符串。队列会自动清理超过2秒的陈旧条目，防止无限增长。每帧均应把ROI字符串入队（包括空ROI字符串），空ROI字符串用于明确标识该帧未配置ROI区域；关闭ROI时调用ClearRoiQueue清空队列。
       
@@ -500,7 +501,7 @@ Buffer模式下，视频帧通过OH_VideoEncoder_PushInputBuffer送入编码器�
      
 图4：编码输入Buffer回调接口配置ROI流程图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eeuSbEtuQbO2_kOlkW2M8Q/zh-cn_image_0000002806145906.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/p53ZXEwAQ2W9TGNp0KPV1Q/zh-cn_image_0000002838484377.png)
      
 详细开发步骤如下：
      
@@ -557,7 +558,7 @@ void CodecCallback::OnNeedInputBuffer(OH_AVCodec *codec, uint32_t index, OH_AVBu
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/--AND1-9Tgu-w_FWi998Rw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mduH-S3mSuCFNmHqNSbNzQ/note_3.0-zh-cn.png)         
          
           
 - ROI配置完成后，还需向输入Buffer填充帧像素数据并通过OH_VideoEncoder_PushInputBuffer送入编码器，此处不展开，具体参考异步模式视频编码中[Buffer模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-encoding#buffer模式)相关说明。

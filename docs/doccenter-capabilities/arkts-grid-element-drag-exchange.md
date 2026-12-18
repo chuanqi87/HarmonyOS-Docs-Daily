@@ -11,7 +11,7 @@ Grid网格元素拖拽交换功能在应用中经常会被使用，如当编辑�
  
 Grid网格布局一般由[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)容器组件和子组件[GridItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-griditem)构建组成，Grid用于设置网格布局相关参数，GridItem定义子组件相关特征。网格布局中含有网格元素，当给Grid容器组件设置[editMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#editmode8)属性为true时，可开启Grid组件的编辑模式。首先，开启编辑模式。然后，给[GridItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-griditem)组件绑定长按（[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)）、拖拽（[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)）等手势。最后，需要添加动画属性[animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)，并设置相应的动画效果。最终，呈现出网格元素拖拽交换的动效过程，如下示意图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/sGXXd0dHToiHBeZLmy6dlQ/zh-cn_image_0000002806144914.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/we1pNXqaRJCD8ub_hhhO_w/zh-cn_image_0000002810523448.gif)
  
   
 []()[]()
@@ -31,7 +31,7 @@ Grid网格元素拖拽交换功能实现是通过[Grid](https://developer.huawei
 - 显式动画可以给元素拖拽交换的过程中，添加动画效果。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/kUF-s3eGRAGscc0jV4XjcA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/enl-nF5YRJyH6ITZTS45Ew/note_3.0-zh-cn.png) 
  
 Grid组件当前支持GridItem拖拽动画，通过给Grid容器组件设置[supportAnimation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#supportanimation8)为true，即可开启动画效果。但仅支持在滚动模式下（设置[rowsTemplate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#rowstemplate)、[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#columnstemplate)其中一个）支持动画。且仅在大小规则的Grid中支持拖拽动画，跨行或跨列场景不支持。因此，在跨行或跨列场景下，需要通过自定义Grid布局、自定义手势和显式动画来实现拖拽交换的效果。
   
@@ -63,7 +63,7 @@ Grid组件当前支持GridItem拖拽动画，通过给Grid容器组件设置[sup
  
 示意效果图如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/C3Iru9gCSOG8NqAx0QZYFA/zh-cn_image_0000002834384671.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Kkpd5LjwROmZRSVmbldMmg/zh-cn_image_0000002838483381.gif)
  
   
 []()[]()
@@ -146,9 +146,9 @@ changeIndex(index1: number, index2: number) {
  
 示意效果图如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/qc5t_QqNT_W8La4-Kg6FYA/zh-cn_image_0000002805984978.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/l90b4Q0WRaGICNa50i0ONw/zh-cn_image_0000002810363454.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/XLgBAF7xTCGGGBGF88wVTA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/S4_tJ0wYTZGpgWspeN83QA/note_3.0-zh-cn.png) 
  
 当前方案仅适用于页面包含一个较大网格元素的布局。
   
@@ -387,7 +387,7 @@ GridItem绑定组合手势：长按，拖拽。并在手势的回调函数中设
  
 示意效果图如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Z6aZWClMQqCeIoy04N_cTg/zh-cn_image_0000002834464665.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/lu2NdXKJSRSXusxpCrHmHg/zh-cn_image_0000002838523353.gif)
  
   
 []()[]()
@@ -613,7 +613,7 @@ GridItem绑定拖拽手势，并在手势的回调函数中设置显式动画。
  
 示意效果图如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/x_zxhN1YSo-b5PIdK2XfEw/zh-cn_image_0000002806144916.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/EnaL9_4cSrSsJ70rbSk5ng/zh-cn_image_0000002810523450.gif)
  
   
 []()[]()

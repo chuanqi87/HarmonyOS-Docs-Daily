@@ -8,7 +8,7 @@
     
 在阅读本文档前，建议阅读：[@Builder](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-builder)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/svAyTqawS7CGzUFW4PE1qw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/wE7WAVVSSsyjPsnjn3YGvw/note_3.0-zh-cn.png)      
       
 从API version 11开始支持。
       
@@ -57,7 +57,7 @@ declare class WrappedBuilder<Args extends Object[]> {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/EBmo6H-TT2mfD_v9zBzmiw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/FvKEjFZZSUiNWD6ed_-Mng/note_3.0-zh-cn.png)       
        
 模板参数Args extends Object[]需要匹配@Builder函数参数的类型。
       
@@ -118,7 +118,7 @@ struct TestIndex {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/N5e4hgRFRQOMKDDhu7U7kw/zh-cn_image_0000002834464321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Ao-zn7x6SYOWwV1XBQOkrg/zh-cn_image_0000002838523007.png)
     
     
      []()[]()     
@@ -168,7 +168,7 @@ struct IndexItem {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/dr6Blty3Qkm3OatsFZbg1Q/zh-cn_image_0000002806144570.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/hlMDJTZkQpqXqvni6FZghQ/zh-cn_image_0000002810523102.png)
     
     
      []()[]()     
@@ -215,7 +215,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/QWVZ3WtkSUiz5dR5BDf3QQ/zh-cn_image_0000002834384327.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/MIYfFlBuQvS9R4y5gRjRGQ/zh-cn_image_0000002838483037.png)
     
     
      []()[]()     
@@ -261,7 +261,7 @@ struct Parent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/DVygfOSyQeqJU5Vb71FMYQ/zh-cn_image_0000002805984636.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/mE-oSi-bSnC5XhU3kjqYpw/zh-cn_image_0000002810363110.gif)
     
     
      []()[]()     
@@ -317,4 +317,4 @@ struct TestBuilderIndex {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/UZbICdALTGeKKAC4-69htg/zh-cn_image_0000002834464323.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/X9xI42sES-OY0nhpEmyM9g/zh-cn_image_0000002838523009.png)

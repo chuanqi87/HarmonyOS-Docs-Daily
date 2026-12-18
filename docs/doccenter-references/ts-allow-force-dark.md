@@ -6,7 +6,7 @@
     
 设置组件是否使用反色能力，反色能力是在深浅色切换时自动对颜色值进行反色或变换，开发者可以通过主动设置不启用反色算法，以保持在深浅色切换时的原有逻辑。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/AKo64x04TruI1Zp-vRrDOQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/vSk3_h7eQAOCUEa-3tO7-w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -27,7 +27,7 @@ allowForceDark(value: boolean): T
      
 设置组件是否使用反色能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/goaeUiz1T7y4Bbumv5sgDQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/B9MwR_PER3-4ZAdiCQo1_w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -103,4 +103,4 @@ struct ComponentPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ipfUCrPJQx-hkeUMLjPk_Q/zh-cn_image_0000002834466781.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-QmItAhsTFqJB9ULyqpH5w/zh-cn_image_0000002810525556.png)

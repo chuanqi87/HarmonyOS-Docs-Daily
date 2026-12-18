@@ -6,7 +6,7 @@
     
 触摸事件由手指、手写笔或鼠标左键在组件上按下、滑动或抬起时触发，可用于获取触摸类型、触点位置、触点变化和历史点等信息，适用于处理点击、滑动、多指触控等交互场景，帮助应用根据用户触摸行为进行响应。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4HEZPQ9vTBmFowbsGmLxWw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/S8cq_IyuSmeR3Ur-rpKUsg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -180,7 +180,7 @@ getHistoricalPoints(): Array<HistoricalPoint>
                  
         
           | x          | number          | 否          | 否          |           
-触摸点在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的X坐标。
+触摸点在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的X坐标。
           
 单位：vp
           
@@ -188,7 +188,7 @@ getHistoricalPoints(): Array<HistoricalPoint>
                  
         
           | y          | number          | 否          | 否          |           
-触摸点在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的Y坐标。
+触摸点在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的Y坐标。
           
 单位：vp
           
@@ -372,6 +372,8 @@ getCurrentLocalPosition?(): Coordinate2D
           | size          | number          | 否          | 否          |           
 历史点对应触摸事件中手指与屏幕的触摸区域大小。
           
+单位：px
+          
 默认值：0
           
 取值范围：[0, +∞)
@@ -483,7 +485,7 @@ struct TouchExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IWUI2TmmR0mbX_sGUiPIrg/zh-cn_image_0000002806147000.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Dp9J6xfJQpS-MgP6XqEasQ/zh-cn_image_0000002838485461.gif)
     
     
      []()[]()     
@@ -520,4 +522,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/wzEm344DR5qO1Cn7_pFKPA/zh-cn_image_0000002834386761.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/9sCBMRT5QA68xHmV-ZFbuA/zh-cn_image_0000002810365534.gif)

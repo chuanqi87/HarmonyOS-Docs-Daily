@@ -9,7 +9,7 @@
 
 比如网络连接错误，或者其他警告信息，不能仅仅以颜色区分，需要实时告诉用户错误提示和改进方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/T0AwOnPfR-qHNIThKvbxCg/zh-cn_image_0000002834384219.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/51VXy9snTye5wLkxu3Kx7w/zh-cn_image_0000002838482929.png)
  
   
 []()[]()

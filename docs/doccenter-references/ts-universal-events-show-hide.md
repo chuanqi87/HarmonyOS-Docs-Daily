@@ -6,7 +6,7 @@
 
 挂载卸载事件指组件从组件树上挂载、卸载时触发的事件，可用于监听组件挂载与卸载过程中的生命周期变化，并在相应时机执行相关业务处理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/_HR5Wab2TAGmf2cgXt9mtA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/yIWZUC90QhiDYedkT6S1Cg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -19,7 +19,7 @@ onAttach(callback: Callback<void>): T
  
 组件挂载到组件树时触发此回调。由于以下说明中的限制，建议使用[onAppear](#onappear)替代此接口。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/w8F_yZ3FSDKokgUt4Pchiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/7JmGUkTSQOyHZswO-Jehmw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -101,7 +101,7 @@ onAppear(event: () => void): T
  
 组件挂载后触发此回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3sZ9EDyXT8GKzdadwfky4A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/FCtAKB5pTZWiahDRQAxj0A/note_3.0-zh-cn.png) 
  
 回调的调用时机有可能发生在组件布局渲染后。
   
@@ -210,4 +210,4 @@ struct AppearExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/lPBI-QygSdC9IgX3xhaUWQ/zh-cn_image_0000002834466767.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/mgYZ--SmQRScA6ql2zHinw/zh-cn_image_0000002810525542.gif)

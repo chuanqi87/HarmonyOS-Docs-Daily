@@ -41,7 +41,7 @@
  
 图1 同层渲染和非同层渲染区别
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/FtQirSiQTYiDkwQ-GkBy-Q/zh-cn_image_0000002834385249.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/KbVcL293Sa27m1TT-lsjlg/zh-cn_image_0000002810364036.png)
  
   
 []()[]()
@@ -51,7 +51,7 @@
  
 图2 页面效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/A9H7g_iJTOud8TTiOgKUkg/zh-cn_image_0000002805985560.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/UvafdycBRoOKsbhaIczDig/zh-cn_image_0000002838523933.png)
  
 提供承载的H5页面代码如下：
  
@@ -569,7 +569,7 @@ struct SearchComponent {
 
 **图3 **非同层渲染的Trace图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/kfzqdBhPQPCrwwAWc6ls_w/zh-cn_image_0000002834465243.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/M5O8CS-BTJy3d94x6YlpJw/zh-cn_image_0000002810524032.png)
  
 非同层渲染的分析：
  
@@ -585,7 +585,7 @@ struct SearchComponent {
 
 图4 同层渲染的Trace图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/NI_MA3V0SE-EaD_4xou-6A/zh-cn_image_0000002806145494.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/d6PFSoXwTrSqxnHex0YPwA/zh-cn_image_0000002838483965.png)
  
 同层渲染的分析：
  
@@ -601,7 +601,7 @@ struct SearchComponent {
 
 下表为各种方法完成原生组件加载（蓝线）前后几帧render_service侧的耗时对比（-1为完成前一帧，1为完成后一帧，以此类推）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/pKrjs1wrQO2_Yi3AKQyiJA/zh-cn_image_0000002834385251.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/2aBAVjWLTYuEe6e7u0XWDw/zh-cn_image_0000002810364038.png)
  
 从此表格可以看出，非同层渲染会导致render_service侧每帧耗时大幅提升，同层渲染相比起非同层渲染，并不影响render_service侧的每帧耗时。
  
@@ -617,7 +617,7 @@ struct SearchComponent {
 
 图5 非同层渲染滑动时单帧图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Ohgkdy9eQRyZndR7dnb2kg/zh-cn_image_0000002805985562.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/mhFBvZHaR8OZBSPmReCrVQ/zh-cn_image_0000002838523935.png)
  
 非同层渲染的分析：
  
@@ -633,7 +633,7 @@ struct SearchComponent {
 
 图6 同层渲染滑动时单帧图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IRGGSEkGSIu8KZdfQN6rvQ/zh-cn_image_0000002834465245.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/r1T7CLBQRoSJZ9fVK5U-Bw/zh-cn_image_0000002810524034.png)
  
 同层渲染的分析：
  

@@ -15,7 +15,7 @@ IME Kit提供输入法框架和输入法服务两类API。用于实现输入法�
      []()[]()     
 #### 框架原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/HsPzr6iPRhepnW9VLScUjw/zh-cn_image_0000002834385365.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/zvAOStfxSd2v8LUnazp-_Q/zh-cn_image_0000002810364152.png)
     
     
      []()[]()     

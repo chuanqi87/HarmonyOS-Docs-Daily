@@ -9,7 +9,7 @@
      
 用户签约完成后，华为支付服务器调用此接口向开发者的服务器发送签约关键事件通知。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/pTm4zuw9QaiDq12ubY7a3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/tc9KOZoER0mkSvlAQf9skw/note_3.0-zh-cn.png)       
        
 为保证回调请求的可靠性，系统具备重试机制，所以可能出现重发的通知。
       
@@ -107,7 +107,7 @@ Request Body
      []()[]()     
 #### 请求示例
      
-```json
+```http
 POST /hw/pay/callback HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -155,7 +155,7 @@ Response Body
      []()[]()     
 #### 响应示例
      
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

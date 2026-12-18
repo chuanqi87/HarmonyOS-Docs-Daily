@@ -30,7 +30,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/mXOYR3rpQ6ClZKWbUmkEKQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/zfXu1j-vRwK-v11h_sP4gg/note_3.0-zh-cn.png)      
       
 通过MP3音频编码流程生成的码流无法直接通过MP3音频解码流程进行解码。建议通过（PCM码流->MP3音频编码->封装->解封装->MP3音频解码）流程进行。
      
@@ -59,7 +59,7 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/bpAccq8hRVemJidQfLfzgQ/zh-cn_image_0000002806145896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/cCkCrn_cQFC2l0UlplG8wg/zh-cn_image_0000002838484367.png)
     
     
      []()[]()     
@@ -71,7 +71,7 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
 target_link_libraries(sample PUBLIC libnative_media_acodec.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/zovQ34lNT22bBprmoXKiZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/dUYdvE3qQluNbRhWcTcV-Q/note_3.0-zh-cn.png)       
        
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
       
@@ -153,7 +153,7 @@ int32_t AudioDecoder::CreateByName(const std::string &codecMime)
        
 示例中的CodecUserData为应用自定义的透传数据结构，用于在回调线程与消费线程之间传递buffer队列。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/vy5ireXgSUWrHvF_o2CsIw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/IaHLDmhIToCrKGayPGppxw/caution_3.0-zh-cn.png)         
          
 请勿在回调中调用解码器的相关接口或进行耗时操作。
         
@@ -255,7 +255,7 @@ void SampleCallback::OnNewOutputBuffer(OH_AVCodec *codec, uint32_t index, OH_AVB
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/62B_gXBBQ9ieAxIYDHIL2w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/1KjjrUiQTAuQGJAFE_MSZQ/note_3.0-zh-cn.png)         
          
 isDecFirstFrame分支内部调用OH_VideoDecoder_GetOutputDescription()，该接口声明于native_avcodec_videodecoder.h，属于视频解码库。示例中isDecFirstFrame分支与时域层级信息的获取（GetTemporalLayerID()）为视频解码场景的扩展逻辑，音频解码场景不会生效，可忽略。
         
@@ -338,11 +338,11 @@ int32_t AudioDecoder::SetDecryptionConfig()
        
 配置选项key值说明：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/MSCa2wYETSSqIM533aLPSA/zh-cn_image_0000002806145898.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/3Qy9E7GpS2uDBObFJe-WdQ/zh-cn_image_0000002838484369.png)
        
 各音频解码类型参数范围说明：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/1VtRf3pvRd-rskrTVUhBGg/zh-cn_image_0000002834385657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/pN6wpo33R6uHZO4nztrAlQ/zh-cn_image_0000002810364442.png)
        
 从API version 20开始，支持通过[OH_AVCapability_GetAudioSupportedSampleRateRanges](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcapability-h#oh_avcapability_getaudiosupportedsamplerateranges)接口进行采样率范围能力查询，以下几种音频解码类型支持对范围内的任意采样率进行解码：
        
@@ -696,7 +696,7 @@ int32_t AudioDecoder::Stop()
 -        
 调用OH_AudioCodec_Destroy()销毁解码器实例，释放资源。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/oWXQxRhwRXGUrAkRcr7-pA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/_z7c8-PSRByrtIaLzeJCrQ/note_3.0-zh-cn.png)         
          
 禁止重复销毁解码器。
         

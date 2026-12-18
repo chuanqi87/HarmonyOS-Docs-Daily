@@ -12,7 +12,7 @@ AVRecorder支持开发音视频录制，集成了音频捕获、音频编码、�
     
 图1 录制状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/AygPpa02TqKRHWG8y1k1mQ/zh-cn_image_0000002834465733.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Fbe_RPbLR-qOeq4-zKglJg/zh-cn_image_0000002810524520.png)
     
 状态的详细说明请参考[OH_AVRecorder_State](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder-base-h#oh_avrecorder_state)。
     
@@ -31,7 +31,7 @@ AVRecorder支持开发音视频录制，集成了音频捕获、音频编码、�
 - 当需要保存图片或视频文件至图库时，请优先使用[安全控件保存媒体资源](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/photoaccesshelper-savebutton)。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/RxzsTFB-RyayLfsBXJeBBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/DD0pbOZcQ1iCuTT6hKxrXg/note_3.0-zh-cn.png)       
        
 仅应用需要克隆、备份或同步用户公共目录的图片、视频类文件时，可申请ohos.permission.READ_IMAGEVIDEO、ohos.permission.WRITE_IMAGEVIDEO权限来读写图片、视频文件，申请方式请参考[申请受控权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)，通过AGC审核后才能使用。为避免应用的上架申请被驳回，开发者应优先使用Picker/控件等替代方案，仅少量符合[特殊场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionread_imagevideo)的应用被允许申请受限权限。
       
@@ -41,7 +41,7 @@ AVRecorder支持开发音视频录制，集成了音频捕获、音频编码、�
      []()[]()     
 #### 开发步骤及注意事项
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_tHT0TyYRNSdsDrErFK7QA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/SP5A5-7WTsKwsrZjP101TQ/note_3.0-zh-cn.png)       
        
 AVRecorder只负责视频数据的处理，需要与视频数据采集模块配合才能完成视频录制。视频数据采集模块需要通过Surface将视频数据传递给AVRecorder进行数据处理。当前常用的视频数据采集模块为相机模块，具体请参考[相机-录像](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-camera-recording)。
        
@@ -204,7 +204,7 @@ void OnUri(OH_AVRecorder *recorder, OH_MediaAsset *asset, void *userData)
 -        
 配置视频录制参数，调用OH_AVRecorder_Prepare()接口，此时进入prepared状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/kdJUP62KR3-148hYVFf4_g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/5FVnVGaSSP6-2BFnXlUNAw/note_3.0-zh-cn.png)         
          
 配置参数需要注意：
          

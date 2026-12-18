@@ -45,18 +45,18 @@
 - 
 点击“游戏启动加速服务”对应的“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/MmUgebrlSRCXFM3FdfCcTw/zh-cn_image_0000002806146150.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/oeR1TDccS7m75E8yIn2JdA/zh-cn_image_0000002838484619.png)
   
 
 - 
 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用介绍、使用场景、申请用途，然后点击“提交”按钮。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1jhzN8srQVapvFdIBQ6GZQ/zh-cn_image_0000002834385909.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/3Rc0k7ZxT32lxps-MyKFWQ/zh-cn_image_0000002810364692.png)
   
 返回“开放能力管理”页面，申请状态显示“审核中”，1~3个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/HB2ORRnoSgCCRCZSqKjF2w/zh-cn_image_0000002805986220.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/fbqEQN8eStqgZjikrtqZlQ/zh-cn_image_0000002838524589.png)
   
 申请通过后，互动中心会发送通知给您，同时申请状态显示“已通过”，至此，应用已成功开启游戏启动加速服务开放能力。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/DTyu0HUZTwiTw49NyVcSfg/zh-cn_image_0000002834465903.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/WF8BrhI5TaWpxe2b2IMGoQ/zh-cn_image_0000002810524688.png)

@@ -4,7 +4,7 @@
 # Socket错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/AZUT1yfaQ12ny5UH1th9oA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LR94qR_jRMCfR0mAJxfWEw/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)说明文档。
       
@@ -1121,11 +1121,11 @@ SSL对象为空。
      
       
 -        
-[TLSSocket.connect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#connect9)方法未调用。
+[TLSSocket.connect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#connect9)方法未调用。
       
       
 -        
-[TLSSocket.connect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#connect9)方法执行失败。
+[TLSSocket.connect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#connect9)方法执行失败。
       
       
 -        
@@ -1141,7 +1141,7 @@ TLSSocket未正确绑定（未调用bind方法），日志提示"tlsSocket is nu
      
       
 -        
-确保在调用其他方法前先成功调用[TLSSocket.connect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#connect9)方法。
+确保在调用其他方法前先成功调用[TLSSocket.connect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#connect9)方法。
       
       
 -        

@@ -19,11 +19,11 @@
                
           | 名称          | 描述        
                       
-          | OHOS::Sensors::OH_Vibrator_PlayVibration(int32_t duration, Vibrator_Attribute attribute)          | 控制马达在指定时间内持续振动。        
+          | int32_t OH_Vibrator_PlayVibration(int32_t duration, Vibrator_Attribute attribute)          | 控制马达在指定时间内持续振动。        
         
-          | OHOS::Sensors::OH_Vibrator_PlayVibrationCustom(Vibrator_FileDescription fileDescription, Vibrator_Attribute vibrateAttribute)          | 播放自定义振动序列。        
+          | int32_t OH_Vibrator_PlayVibrationCustom(Vibrator_FileDescription fileDescription, Vibrator_Attribute vibrateAttribute)          | 播放自定义振动序列。        
         
-          | OHOS::Sensors::OH_Vibrator_Cancel()          | 停止马达振动。        
+          | int32_t OH_Vibrator_Cancel()          | 停止马达振动。        
              
      
     
@@ -53,7 +53,7 @@
 -        
 新建一个Native C++工程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/e51mBJ2uSR-LiBgLn4rZBg/zh-cn_image_0000002834465573.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/PoWqhh53Qw-eVjO0Uh9nyw/zh-cn_image_0000002810524362.png)
       
       
 -        
@@ -158,7 +158,7 @@ static napi_value PlayVibrationCustom(napi_env env, napi_callback_info info)
     }
     // 获取rawfile的描述符RawFileDescriptor {fd, offset, length}
     RawFileDescriptor descriptor;
-    OH_ResourceManager_GetRawFileDescriptor(rawFile, descriptor);
+    OH_ResourceManager_GetRawFileDescriptorData(rawFile, &descriptor);
     Vibrator_FileDescription fileDescription = {
         .fd = descriptor.fd,
         .offset = descriptor.start,

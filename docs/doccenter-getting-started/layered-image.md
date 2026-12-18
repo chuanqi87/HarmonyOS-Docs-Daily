@@ -19,7 +19,7 @@
      
 效果图如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/PHajV9MOT8qkfW3Cglbbqg/zh-cn_image_0000002806144394.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CuCjEWzoT9aWIimBpymtbg/zh-cn_image_0000002810522928.png)
     
     
      []()[]()     
@@ -71,7 +71,7 @@ HAP中不包含UIAbility，系统将返回app.json5中的icon和label。
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/6fxPPhUoTgeOhRSiEjPZHg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/qlokUfLrRNi1dmHU8KyM-g/note_3.0-zh-cn.png)       
        
 在编译构建时，AppScope目录下的资源文件会合入到模块下相同路径的资源目录中，如果两个目录下存在重名文件，编译打包后AppScope目录下的资源文件会覆盖模块下的资源。
        
@@ -248,7 +248,7 @@ HAP中不包含UIAbility，系统将返回app.json5中的icon和label。
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/S1zXCy1HTo2teQuoHUlhtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/oIHoddufSBCqWxJkCCE1Mg/note_3.0-zh-cn.png)       
        
 DevEco Studio NEXT Beta1(5.0.3.814) 及之后的版本，创建应用时默认模板中包含分层图标的资源文件，不同版本生成的资源文件名称可能不同，文件名称支持手动修改。如果分层图标资源文件不存在则需要手动创建，文件名称需要符合资源命名规范，由数字、字母、点和下划线组成。
       
@@ -262,7 +262,7 @@ DevEco Studio NEXT Beta1(5.0.3.814) 及之后的版本，创建应用时默认�
      
 备用图标支持单层图标和分层图标，资源文件的准备和配置方式分别参考[配置单层图标和应用名称](#配置单层图标和应用名称)和[配置分层图标和应用名称](#配置分层图标和应用名称)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Ulsg7DdqRsWA5cGm7q1O-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/TvAk6dgjRA-vbt_x5IOaXQ/note_3.0-zh-cn.png)       
        
         
 -          

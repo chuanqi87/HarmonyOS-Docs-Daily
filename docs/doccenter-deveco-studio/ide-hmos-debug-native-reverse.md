@@ -21,9 +21,9 @@
 []()[]()
 #### 前提条件
 
-在文件 > 设置 > 扩展 >  C++调试界面，勾选开启反向调试后点击应用，开启C++反向调试开关。
+在文件 > 设置 > 扩展 > C++调试界面，勾选开启反向调试后点击应用，开启C++反向调试开关。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/b_upqzO4RMC9-cwNMY3MJw/zh-cn_image_0000002798751164.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/tChuBqLKSoCgZfISK2OFzQ/zh-cn_image_0000002838447009.png)
  
  
 []()[]()
@@ -33,23 +33,23 @@
 - 设置断点，进入调试模式。
 
 - 开启反向调试开关后，在调试器中会出现反向调试相关按钮。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/32wMxpqWTSWnidjQwh5xIQ/zh-cn_image_0000002827191085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/btxv-n1EQe-psvTdSXULaA/zh-cn_image_0000002838447007.png)
  
-需要查看历史调试信息时，点击“Open Reverse Mode”按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/7MoIdO0GTrKrFCPQp4QDeg/zh-cn_image_0000002798591244.png)进入反向调试模式，您可以在此模式下进行调试。
+需要查看历史调试信息时，点击“Open Reverse Mode”按钮![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/EPx4meXNSY-GdZegugyDzQ/zh-cn_image_0000002810167076.png)进入反向调试模式，您可以在此模式下进行调试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ZOCRrP4PTni2kWfttfHd3A/zh-cn_image_0000002827191095.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/s-VnX2-7QCCUMXRDDWqVXg/zh-cn_image_0000002838367001.png)
  
 其中，操作按钮说明如下：
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/nQ1uVeoDSJSI8H2QK0ZdvQ/zh-cn_image_0000002798751170.png)：退出反向调试模式。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/vVljt-2jTX6ri8wckTe6IA/zh-cn_image_0000002810327068.png)：退出反向调试模式。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/juxL4bDZQNiUYy9qCKRFiQ/zh-cn_image_0000002827031139.png)：切换当前高亮行到下一个历史断点，并显示断点相关信息。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/TrVDgcYIQuSO2oWmf6y9PQ/zh-cn_image_0000002810327066.png)：切换当前高亮行到下一个历史断点，并显示断点相关信息。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/toNSGDlTSsyvHT-wYjaEzQ/zh-cn_image_0000002798591254.png)：切换当前高亮行到上一个历史断点，并显示断点相关信息。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/an7NbLopQVy8J98BxP10pg/zh-cn_image_0000002810167082.png)：切换当前高亮行到上一个历史断点，并显示断点相关信息。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/-kldOoyqTcyoFBPk8giOzQ/zh-cn_image_0000002798751166.png)：切换当前高亮行到下一个历史行，并显示历史行相关信息。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/enZ2xaUuRAG6A4uvZZTyWA/zh-cn_image_0000002810167078.png)：切换当前高亮行到下一个历史行，并显示历史行相关信息。
 
-- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/7KQ8PvooQPuwjtC2wSOY1g/zh-cn_image_0000002798751162.png)：切换当前高亮行到上一个历史行，并显示历史行相关信息。
+- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/9yjrKBvMREGmscA7xCib9w/zh-cn_image_0000002810327064.png)：切换当前高亮行到上一个历史行，并显示历史行相关信息。
 
  
  
@@ -63,4 +63,4 @@
  
 图中的红点表示历史停留过的断点或行，点击跳转到对应断点或行，并显示相关栈帧信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/OZ0wb1wBT4e5BbHceyJjkg/zh-cn_image_0000002798591252.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/0nUyazseRxu3O5tYIJMRAw/zh-cn_image_0000002838447011.png)

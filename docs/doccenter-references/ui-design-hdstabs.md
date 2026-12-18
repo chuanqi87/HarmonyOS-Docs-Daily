@@ -13,7 +13,7 @@ HdsTabs组件是根视图容器，一般作为Page页面的根容器使用。Hds
      []()[]()     
 #### 导入模块
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/aMkRenMZRNqpaahuV39Hcg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/a6_6r-pmQWG2hNppedATuQ/note_3.0-zh-cn.png)       
        
         
 - HdsTabsAttribute是用于配置HdsTabs组件属性的关键接口。6.0.1(21)及之前版本，导入HdsTabs组件后需要开发者手动导入HdsTabsAttribute，否则会编译报错。从6.0.2(22)版本开始，编译工具链识别到导入HdsTabs组件后，会自动导入HdsTabsAttribute，无需开发者手动导入。
@@ -653,13 +653,21 @@ style：分割线的样式。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/CySkTkpUQdOoQKHc2kWqPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/D0aDQeKeTOGr991a5SsYDg/note_3.0-zh-cn.png)       
        
-1.依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
+        
+-          
+依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
+        
+        
+-          
+跟手滑动效果仅限支持滚动的通用接口的组件，其他类型组件由开发者自己实现。
+        
+        
+-          
+跟手滑动效果依赖HdsTabs控制器绑定需要设置的list滑动控制器。
+        
        
-2.跟手滑动效果仅限支持滚动的通用接口的组件，其他类型组件由开发者自己实现。
-       
-3.跟手滑动效果依赖HdsTabs控制器绑定需要设置的list滑动控制器。
       
      
     
@@ -693,13 +701,21 @@ barBackgroundStyle(backgroundStyle: Optional<HdsTabsBackgroundStyle>)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/I3mC7WpCTSuvnLdt-cTmeA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/KvoxjM2kSyeH2LcFz4isuw/note_3.0-zh-cn.png)       
        
-1.依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
+        
+-          
+依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
+        
+        
+-          
+TabBar叠加在TabContent之上，barOverlap设置为true。
+        
+        
+-          
+去掉TabBar节点默认设置的模糊值barBackgroundBlurStyle的值为BlurStyle.NONE。
+        
        
-2.TabBar叠加在TabContent之上，barOverlap设置为true。
-       
-3.去掉TabBar节点默认设置的模糊值barBackgroundBlurStyle的值为BlurStyle.NONE。
       
      
     
@@ -817,6 +833,8 @@ barFloatingStyle(barFloatingStyle?: Optional<HdsTabsFloatingStyle>)
 页签栏分档宽度。
           
 默认值：页签个数小于等于3时，且HdsTabs宽度小于600vp，页签栏宽度等于76vp*页签个数+8vp，当HdsTabs宽度大于等于600vp时，页签栏宽度等于80vp*页签个数+8vp。页签个数大于等于4时，页签栏最大宽度不超过328vp。
+          
+说明： 页签栏宽度等于页签节点宽度总和+24vp。
                  
         
           | barSideMargin          | [Length](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#length)          | 否          | 是          |           
@@ -1001,7 +1019,7 @@ false：不裁剪miniBarBuilder内容。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/lBZl0VDAQzyFMz3bPnVKJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/-FA0rDh0S-iIreuSDtUxkA/note_3.0-zh-cn.png)       
        
 迷你栏和页签栏处于左右布局场景时：
        
@@ -1811,7 +1829,7 @@ struct Index {
                
           | 常显          | 常隐          | 跟手        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ZOMPNQulR2qrQE17sab9Pg/zh-cn_image_0000002806148146.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/cb50sC8TQeSdlG-8JQRRGQ/zh-cn_image_0000002834387901.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Z3_bTevwSie4o_k_22DFjg/zh-cn_image_0000002805988210.gif)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/AfBSNycSQii1F4TQrtxeSw/zh-cn_image_0000002838486599.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/AvSF73tYRZ6widYcD97ywg/zh-cn_image_0000002810366672.gif)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/mxMCLFP3R_6Egp4jjPRx5g/zh-cn_image_0000002838526571.gif)        
              
      
     
@@ -1859,7 +1877,7 @@ struct Index {
      
 效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/VGjIOEbATcacmd7OTBpBDA/zh-cn_image_0000002834467905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Y5Y3f_59SiSD2-Py5hL64A/zh-cn_image_0000002810526668.png)
     
     
      []()[]()     
@@ -1910,7 +1928,7 @@ struct Index {
      
 效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ob5cEaxNRuekAlPlSVx84g/zh-cn_image_0000002806148148.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/BH9Wb0nlRG2XxvCcxH4vQg/zh-cn_image_0000002838486601.jpg)
     
     
      []()[]()     
@@ -1958,7 +1976,7 @@ struct Index {
      
 效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/sUHuqpjvRWyEeX38il6Hbg/zh-cn_image_0000002834387903.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/4YZXW24BRm631pdXpyov3Q/zh-cn_image_0000002810366674.jpg)
     
     
      []()[]()     
@@ -2046,4 +2064,4 @@ struct Index {
      
 效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/S1zzhJ2XTNiMzL-oQc-BnA/zh-cn_image_0000002805988212.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jGP9DSv5RIuCV32vNHFq3Q/zh-cn_image_0000002838526573.gif)

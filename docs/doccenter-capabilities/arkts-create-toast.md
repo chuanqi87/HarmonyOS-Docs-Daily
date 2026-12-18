@@ -8,7 +8,7 @@
     
 可以通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)中的[getPromptAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getpromptaction)方法获取当前UI上下文关联的[PromptAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction)对象，再通过该对象调用[showToast](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#showtoast)创建并显示文本提示框。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/m3EopECGSVSbBOs00YJUXQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/kbUgYEWHQ8CbVmyTPOmlxw/note_3.0-zh-cn.png)      
       
 为了安全考虑，例如Toast恶意遮挡其他页面，Toast只能显示在当前的UI实例中，应用退出后，不会单独显示在桌面上。
      
@@ -127,7 +127,7 @@ export struct DefaultAndTopToastExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ezs1aXntTS-Oli4Uj2eStw/zh-cn_image_0000002834384859.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/8UmS8Ve7QHeQAFHtgdWIyg/zh-cn_image_0000002838483571.gif)
     
     
      []()[]()     
@@ -170,7 +170,7 @@ export struct CreateToastExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/p5rj0BmbSXyeNjGAswnUBg/zh-cn_image_0000002805985166.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/6UUKKuB-Q0a9xameTneW9w/zh-cn_image_0000002810363642.gif)
     
     
      []()[]()     
@@ -232,4 +232,4 @@ export struct OpenCloseToastExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/OavmvcdeSiylF9rECyMBZw/zh-cn_image_0000002834464853.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/sltxOhEcSQ-dL4cv2DbbfA/zh-cn_image_0000002838523541.gif)

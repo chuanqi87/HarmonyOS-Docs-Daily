@@ -97,7 +97,7 @@ AVCodec支持的视频编码格式请参考[视频编码](https://developer.huaw
      
 图1 状态机调用关系示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Wj_G1sW8R-GDnQ1igiJjdw/zh-cn_image_0000002805985966.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/H21eQ-19T5WeCoqc6MS0lA/zh-cn_image_0000002838524339.png)
     
     
      []()[]()     
@@ -117,7 +117,7 @@ AVCodec支持的视频编码格式请参考[视频编码](https://developer.huaw
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/DLyBcmeOTW2LigRZArKHtw/zh-cn_image_0000002834465649.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/VubmU-oCRR6UoV26KFlocw/zh-cn_image_0000002810524438.png)
     
     
      []()[]()     
@@ -129,7 +129,7 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
 target_link_libraries(sample PUBLIC libnative_media_venc.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/nScHAkXjSvyGWn3UVnJsOw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/n70ChlFRR6CP7-ublL6gcg/note_3.0-zh-cn.png)       
        
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
       
@@ -372,7 +372,7 @@ if (ret != AV_ERR_OK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Hd6dXrWkQXeDF0tqb4A_2w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/QMBZD27IT8e4BEeICR4POg/note_3.0-zh-cn.png)         
          
 在回调函数中，对数据队列进行操作时，需要注意多线程同步的问题。
         
@@ -475,7 +475,7 @@ if (ret != AV_ERR_OK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Z_r42xk5RIqMYJyFAopigg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/EBJOeN1xSQWu1eIZfhzzKQ/caution_3.0-zh-cn.png)         
          
 配置非必须参数错误时，会返回AV_ERR_INVALID_VAL错误码。但OH_VideoEncoder_Configure()不会失败，而是使用默认值继续执行。
         
@@ -722,7 +722,7 @@ outQueue.Flush();
 -        
 调用OH_VideoEncoder_Destroy()销毁编码器实例，释放资源。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/KEJZJi89SqW8hguWXB4srQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/gPjDAgVkRp6r5Vz45ymdsA/note_3.0-zh-cn.png)         
          
           
 - 不能在回调函数中调用；
@@ -884,7 +884,7 @@ if (ret != AV_ERR_OK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/yCkVKMx5R9WLwaC3nWiQ9w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/YCvyVE-5T1eXO7vBc6UPZQ/note_3.0-zh-cn.png)         
          
 在回调函数中，对数据队列进行操作时，需要注意多线程同步的问题。
         
@@ -1067,7 +1067,7 @@ if (pushInputRet != AV_ERR_OK) {
        
 图3 NV12图像排布示意图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/12iblYuZQpyJpjwa2pH_ew/zh-cn_image_0000002806145900.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/0RKP_I_eQqSQmWmopFVnGg/zh-cn_image_0000002838484371.png)
        
 添加头文件。
        
@@ -1142,11 +1142,11 @@ src = nullptr;
        
 图4 YUVI420图像排布示意图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/go8vw5PMSQSHQke1H0D7Ew/zh-cn_image_0000002834385659.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/lYHpctW2RB2YQDA94hWPmA/zh-cn_image_0000002810364444.png)
        
 图5 RGBA1010102图像排布示意图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/p39kf0kKTsGnUJnIx83XSQ/zh-cn_image_0000002805985968.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/2hokf4aGSxSDN2-BWcCvxA/zh-cn_image_0000002838524341.png)
       
       
 -        

@@ -45,7 +45,7 @@ AudioLoopback是音频返听器，可将音频以更低时延的方式实时传�
      
 AudioLoopback状态变化示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/dJtDRZuZQ8SaaGpgdeLVrw/zh-cn_image_0000002805985952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/qKIweSJRQsuBaTOkehLQtA/zh-cn_image_0000002838524325.png)
      
 使用[on('statusChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioloopback#onstatuschange20)方法可以监听AudioLoopback的状态变化，每个状态对应值与说明见[AudioLoopbackStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#audioloopbackstatus20)。
     
@@ -59,7 +59,7 @@ AudioLoopback状态变化示意图
 -        
 查询返听能力并创建AudioLoopback实例。关于音频返听模式，请查看[AudioLoopbackMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#audioloopbackmode20)。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/PmfSAjHERref_VkfAJ6blA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/HTPPAoLARBaRQzy8rnBycg/note_3.0-zh-cn.png)         
          
 返听需要申请麦克风权限ohos.permission.MICROPHONE，申请方式参考：[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)。
         
@@ -92,7 +92,7 @@ let audioLoopback: audio.AudioLoopback | undefined = undefined;
 -        
 从API版本26.0.0开始，支持调用[getSupportedDevicePairs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioloopback#getsupporteddevicepairs)方法，查询当前支持返听的音频输入输出设备组合。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/9vIzkRdrS1K6rsgjS8g1zw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/-9qyDwCGTUGQqyd6hrSzEw/caution_3.0-zh-cn.png)         
          
           
 - 如果当前没有可用的返听输入输出设备组合，将返回空数组。
@@ -113,7 +113,7 @@ import { BusinessError } from '@kit.BasicServicesKit'; // 导入BusinessError。
 -        
 从API版本26.0.0开始，支持调用[getPreferredDevicePair](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioloopback#getpreferreddevicepair)方法，查询当前系统推荐的返听输入输出设备组合。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/iPka_0ICRHmI1nx_2rymRw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/deFEuJuaTyyOJxnbHY5qvA/caution_3.0-zh-cn.png)         
          
 如果当前没有可用的返听输入输出设备组合，将返回null。
         
@@ -130,7 +130,7 @@ import { BusinessError } from '@kit.BasicServicesKit'; // 导入BusinessError。
 -        
 调用[getStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioloopback#getstatus20)方法，查询当前返听状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/RMFVcsCgTPKYnxLM67OLyQ/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/uMWlk5w-SMmVY64eBiGsvg/caution_3.0-zh-cn.png)         
          
 音频返听状态受音频焦点、低时延管控、采集与播放设备等因素影响。
         
@@ -152,7 +152,7 @@ import { BusinessError } from '@kit.BasicServicesKit'; // 导入BusinessError。
 -        
 调用[setVolume](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioloopback#setvolume20)方法，设置音频返听音量。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/LK3wMKJmTkm4yeMPG3Wn4w/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/OIV7uwKXQbedOg04WvrYEg/caution_3.0-zh-cn.png)         
          
           
 - 在启用返听前设置音量，音量将在启用返听成功后生效。
@@ -181,7 +181,7 @@ import { BusinessError } from '@kit.BasicServicesKit'; // 导入BusinessError。
 -        
 从API版本26.0.0开始，支持调用[getVolume](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioloopback#getvolume)方法，查询当前返听音量。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/s1RNB2OIRU6KO67sWgI3Vw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/rBQjznnvSlCW4DiDZXO7bw/caution_3.0-zh-cn.png)         
          
 返回的音量范围为[0.0, 1.0]。
         
@@ -198,7 +198,7 @@ import { BusinessError } from '@kit.BasicServicesKit'; // 导入BusinessError。
 -        
 从API version 21开始，支持调用[setReverbPreset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioloopback#setreverbpreset21)方法，设置音频返听的混响模式。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Jv5-_8wSQjOq3BJxYNtZHQ/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/4oIVO3qNS2C0Ak3X9iVWWQ/caution_3.0-zh-cn.png)         
          
           
 - 在启用返听前设置混响模式，混响模式将在启用返听成功后生效。
@@ -233,7 +233,7 @@ import { BusinessError } from '@kit.BasicServicesKit'; // 导入BusinessError。
 -        
 从API version 21开始，支持调用[getReverbPreset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioloopback#getreverbpreset21)方法，查询当前的音频返听的混响模式。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/gk8Ml9oiTSyrbp1GgJuUWw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/nXa593-uTweoas9OFyOakw/caution_3.0-zh-cn.png)         
          
 若未设置混响模式，查询得到将是默认混响模式[THEATER](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#audioloopbackreverbpreset21)。
         
@@ -249,7 +249,7 @@ import { BusinessError } from '@kit.BasicServicesKit'; // 导入BusinessError。
 -        
 从API version 21开始，支持调用[setEqualizerPreset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioloopback#setequalizerpreset21)方法，设置音频返听的均衡器类型。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/MSZpAyAhQjeBbm_sqqhqvg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/KvRjYfWqSt6PcYjQ8LHZuw/caution_3.0-zh-cn.png)         
          
           
 - 在启用返听前设置均衡器类型，均衡器类型将在启用返听成功后生效。
@@ -284,7 +284,7 @@ import { BusinessError } from '@kit.BasicServicesKit'; // 导入BusinessError。
 -        
 从API version 21开始，支持调用[getEqualizerPreset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audioloopback#getequalizerpreset21)方法，查询当前的音频返听的均衡器类型。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/s_wr6rxESYeuD6FZiLTxiQ/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/IiKmXBV0Tx2OM_1kY83RPg/caution_3.0-zh-cn.png)         
          
 若未设置均衡器类型，查询得到将是默认均衡器类型[FULL](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#audioloopbackequalizerpreset21)。
         

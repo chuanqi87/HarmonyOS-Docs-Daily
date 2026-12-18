@@ -20,9 +20,9 @@
     
 如图所示，帧动画在动画过程中即可实时响应，而属性动画按最终状态响应。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/T_GjxiBMSnm0PbqfAEMBnw/zh-cn_image_0000002834384969.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/OharK0RPTLCxolkOScJq_g/zh-cn_image_0000002838483683.gif)
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/QTXn7uC9RPi6ORMnyIknMw/zh-cn_image_0000002805985276.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/vfVm-lopQviC7V1pMBswmA/zh-cn_image_0000002810363754.gif)
     
      []()[]()     
 #### 使用帧动画实现动画效果
@@ -275,4 +275,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Wsrusz-OTdCLkeWNANkYpA/zh-cn_image_0000002834464963.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Db9U1rzEQ7SmMfqDUYJFWg/zh-cn_image_0000002838523653.gif)

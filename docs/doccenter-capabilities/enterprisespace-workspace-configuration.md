@@ -13,7 +13,7 @@
      []()[]()     
 #### 场景介绍
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/37qQcW8DQwumXVlh77za0g/zh-cn_image_0000002834386077.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/0vPYIc7ZStWA5oJEwQOnpg/zh-cn_image_0000002810364858.jpg)
      
 Enterprise Space Kit为应用提供自定义工作空间显示属性的能力。企业可以设置工作空间的域信息、资料照片、本地名称和状态栏图标，以满足企业个性化定制需求。
     
@@ -198,7 +198,7 @@ struct WorkspaceConfigurationPage {
   async setWorkspaceStatusBarIcon() {
     const context: Context | undefined = this.getUIContext().getHostContext();
     if (!context) {
-      hilog.error(DOMAIN, TAG, 'get host context fail!');
+      hilog.error(DOMAIN, TAG, 'Get host context fail!');
       return;
     }
     const resourceMgr: resourceManager.ResourceManager = context.resourceManager;
@@ -249,7 +249,7 @@ struct WorkspaceConfigurationPage {
     const workspaceId: number = 100;
     const context: Context | undefined = this.getUIContext().getHostContext();
     if (!context) {
-      hilog.error(DOMAIN, TAG, 'get context fail!');
+      hilog.error(DOMAIN, TAG, 'Get context fail!');
       return;
     }
     const resourceMgr: resourceManager.ResourceManager = context.resourceManager;

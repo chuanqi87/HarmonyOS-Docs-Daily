@@ -9,7 +9,7 @@
      
 当开发者有事件想要通知到用户时，可通过应用/元服务的云侧服务器向智慧分发平台推送事件内容（意图共享）。系统通过智慧决策判断事件发生的条件，在满足条件时，向用户推荐事件提醒卡片，当用户点击卡片后，可跳转到应用/元服务的详情页查看事件详情（意图调用）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/MJ_rsuMZRquwNSK7enbv5w/zh-cn_image_0000002834386539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/hmwfOX6mReuSgGGORU8xzg/zh-cn_image_0000002810365316.png)
     
     
      []()[]()     
@@ -33,13 +33,13 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/KcuRwkjuTfiOX0V--eQvpA/zh-cn_image_0000002805986848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Axp8tMk0R8O9r5cHCPF2pQ/zh-cn_image_0000002838525215.png)
     
     
      []()[]()     
 #### 意图注册
      
-以还款待办事件提醒特性为例，首先要注册查看还款意图（ViewRepayment），详见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)。
+以还款待办事件提醒特性为例，首先要注册查看还款意图（ViewRepayment），详见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)。
      
 开发者需要编辑对应的意图配置insight_intent.json文件实现意图声明。insight_intent.json文件需要放置在任意一个module下面的指定目录：src/main/resources/base/profile/insight_intent.json，并且整个工程中只能存在一个insight_intent.json文件。
      
@@ -55,8 +55,7 @@
       "intentName": "ViewRepayment",
       // 意图所属的垂域
       "domain": "BankingDomain",
-      // 意图版本号
-      // 插件引用意图时会校验该版本号，只有和插件定义的版本号一致才能正常调用
+      // 意图版本号，起始值为1.0.1，用来标识不同版本的意图声明
       "intentVersion": "1.0.1",
       // 意图调用逻辑入口
       "srcEntry": "./ets/entryability/InsightIntentExecutorImpl.ets",
@@ -78,7 +77,7 @@
      []()[]()     
 #### 获取SID
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/OgVHwbT1RxGH7dzhUMdy5g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/-M0B6t_DSGKAX27KCdav5Q/note_3.0-zh-cn.png)       
        
 API文档参见：[意图框架API参考 > getSid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/intents-arkts-api-insightintent#getsid)。
       
@@ -139,7 +138,7 @@ struct GetSidPage {
      []()[]()     
 #### 端侧意图调用
      
-开发者需要自己实现InsightIntentExecutor，并在对应回调实现打开落地页（点击推荐卡片跳转的界面）的能力，ViewRepayment的意图调用字段定义见对应[垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)定义表。
+开发者需要自己实现InsightIntentExecutor，并在对应回调实现打开落地页（点击推荐卡片跳转的界面）的能力，ViewRepayment的意图调用字段定义见对应[垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)定义表。
      
 步骤如下：
      
@@ -159,7 +158,7 @@ struct GetSidPage {
 -        
 在对应的方法中传递意图参数（param），并拉起对应落地页（如还款页面）。
        
-```typescript
+```TypeScript
 import { insightIntent, InsightIntentExecutor } from '@kit.AbilityKit';
 import { window } from '@kit.ArkUI';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -187,7 +186,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         break;
     }
     const data: insightIntent.ExecuteResult = {
-      code: -1,
+      code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
       result: {
         message: 'unknown intent'
       }
@@ -210,7 +209,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
           const entityId: string = (typeof param.entityId === 'string') ? param.entityId : '';
           console.info(`Intent param, entityId: ${entityId}`);
           const data: insightIntent.ExecuteResult = {
-            code: 0,
+            code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute succeed'
             }
@@ -220,7 +219,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         .catch((err: BusinessError) => {
           console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
           const data: insightIntent.ExecuteResult = {
-            code: -1,
+            code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute failed'
             }

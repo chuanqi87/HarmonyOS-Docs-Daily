@@ -6,7 +6,7 @@
     
 为当前组件添加内容模糊效果。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/URmY3GkeSdmmkRccUfDNjg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/-YFIFjVuS9CJrEOxza-lrw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -31,7 +31,7 @@ foregroundBlurStyle(value: BlurStyle, options?: ForegroundBlurStyleOptions): T
      
 为当前组件提供内容模糊能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/9UJl1KQlQRqDZkeD15tH6w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/LvDG56IITQ-nxqXgJDVPzQ/note_3.0-zh-cn.png)       
        
 从API version 18开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -109,7 +109,7 @@ foregroundBlurStyle(style: Optional<BlurStyle>, options?: ForegroundBlurStyleOpt
      
 为当前组件提供内容模糊能力。与[foregroundBlurStyle18+](#foregroundblurstyle18)相比，新增了sysOptions参数，即支持系统自适应调节参数，系统可根据设备性能或显示策略等条件自动调节前景模糊的渲染效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/onSwIsv3QsqG1QXNa7096g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/jLW_BDrvRk-q0R-DsBA7Ag/note_3.0-zh-cn.png)       
        
 foregroundBlurStyle接口为实时模糊接口，每帧执行实时渲染，性能负载高于静态模糊接口。当模糊内容与模糊半径均无需变动时，推荐采用静态模糊接口[blur](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-effectkit#blur)。最佳实践请参考：对比动态模糊与静态模糊中的[使用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-dynamic-vs-static-blur-examples#使用场景)。
       
@@ -302,4 +302,4 @@ struct ForegroundBlurStyleDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/L6oUO5PTR4uDoGRBGiglgQ/zh-cn_image_0000002834466819.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/OOiSmQm4Tji4vSA0IrMU_Q/zh-cn_image_0000002810525594.png)

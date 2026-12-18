@@ -13,7 +13,7 @@ Vibrator属于控制类小器件，主要包含以下四个模块：Vibrator API
  
  图1 控制类小器件中的Vibrator
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/qslaEhzATLKQudElQaBhZA/zh-cn_image_0000002834385579.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/O3n4FyodTZ2mC9YBR14Yiw/zh-cn_image_0000002810364366.png)
  
 
 - 

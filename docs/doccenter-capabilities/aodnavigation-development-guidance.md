@@ -15,13 +15,13 @@
      
 接入熄屏导航能力的应用可在设备熄屏后，在设备熄屏界面实时展示行进路线、运动轨迹、里程及耗时等核心信息。应用可自定义显示的数据项，当前支持12种数据选项供灵活配置。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ccKosBh8QpS9Wb8tAhmnzg/zh-cn_image_0000002806145838.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/5yfcDtBwQ5SfQyhCDpWwZg/zh-cn_image_0000002838484309.png)
     
     
      []()[]()     
 #### [h2]开发流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/X5UWqOlzTHmgmqgWUyudNQ/zh-cn_image_0000002834385597.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/7UqBYrpzQJmNozCcEqzw_w/zh-cn_image_0000002810364382.png)
      
 流程说明：
      

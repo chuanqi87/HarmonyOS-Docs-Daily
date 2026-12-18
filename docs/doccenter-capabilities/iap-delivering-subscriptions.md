@@ -21,7 +21,7 @@
      []()[]()     
 #### [h2]业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Pj3J_RvmSQKj3RPrvSmW9Q/zh-cn_image_0000002834386127.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Jo1FaUqgSBqtvuo-k_KhZw/zh-cn_image_0000002810364908.png)
      
       
 -        
@@ -43,7 +43,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
 -        
 处理权益发放。检查[SubGroupStatusPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#subgroupstatuspayload).lastSubscriptionStatus.lastPurchaseOrder是否已发放权益，未发放则需发放相关权益，并记录对应的订单信息（[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload)）。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/3i7t1-6kRP6uyyPY-l8G-g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/TGpVNn6gSMGWJAl8rSLFzg/note_3.0-zh-cn.png)         
          
 建议单机应用将用户权益和订阅状态关联。如果订阅处于生效状态，始终为用户发放权益。
         
@@ -61,7 +61,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
 -        
 发放权益后应用客户端向IAP Kit发送[finishPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapfinishpurchase)请求，以此通知IAP服务器更新商品的发货状态，完成购买流程。应用成功执行[finishPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapfinishpurchase)之后，IAP服务器会将相应商品标记为已发货状态。此步骤也可放到应用服务器处理。应用服务器可通过请求服务端[订阅确认发货](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-confirm-purchase-for-sub)接口来确认发货，完成购买流程。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/kD-nTtPpSbmkYzv3JkW9PQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/7XfH24RRRU2-fjElVZAYRg/note_3.0-zh-cn.png)         
          
 对于自动续期订阅商品，如果不执行此步骤，会导致后续自动续期无法扣费 ，以及同一个订阅组不同自动续期订阅商品无法切换等问题。
         
@@ -101,7 +101,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
        
 可先检查此笔订单权益的发放状态，未发放则补充发放权益，成功后记录[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload)等信息，用于后续检查权益发放状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/nOTnEp0sS1-PG-C7UDqcsg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/q8cVEIcbSxS03AQgVqN3GQ/note_3.0-zh-cn.png)         
          
 建议单机应用将用户权益和订阅状态关联。如果订阅处于生效状态，始终为用户发放权益。
         
@@ -113,13 +113,13 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
        
 发起请求时，需在请求参数[FinishPurchaseParameter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#finishpurchaseparameter)中携带[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload)中的productType、purchaseToken、purchaseOrderId。请求成功后，IAP服务器会将相应商品标记为已发货。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/shuPkwO7ToG7b9AGhnUN7g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/aJu2gJQjQjCP18Io0MnBDg/note_3.0-zh-cn.png)         
          
 此步骤也可放到应用服务器处理。应用服务器可通过请求服务端[订阅确认发货](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-confirm-purchase-for-sub)接口来确认发货，完成购买流程。
         
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ZhpmSp4dSLu6-W_hSukdkA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/_eo99E3KRSKnT04mSqj5sA/note_3.0-zh-cn.png)         
          
 JWSUtil为自定义类，可参见[示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-dev-guide#示例代码)。
         
@@ -239,7 +239,7 @@ import {
      []()[]()     
 #### [h2]业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/BLSrbVsWQlOa4a9zDcgUZg/zh-cn_image_0000002805986440.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/9bWPoPqtTJqcD9l39m17xg/zh-cn_image_0000002838524807.png)
      
       
 -        
@@ -261,7 +261,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
 -        
 处理权益发放。检查[SubGroupStatusPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#subgroupstatuspayload).lastSubscriptionStatus.lastPurchaseOrder是否已发放权益，未发放则需发放相关权益，并记录对应的订单信息（[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload)）。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/FxvDEpmRQJmC7bYgx0tz3w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/DUYRGywuQIatvk2tPduIeg/note_3.0-zh-cn.png)         
          
 建议单机应用将用户权益和订阅状态关联。如果订阅处于生效状态，始终为用户发放权益。
         
@@ -279,7 +279,7 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
 -        
 发放权益后应用客户端向IAP Kit发送[finishPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapfinishpurchase)请求，以此通知IAP服务器更新商品的发货状态，完成购买流程。应用成功执行[finishPurchase](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#iapfinishpurchase)之后，IAP服务器会将相应商品标记为已发货状态。此步骤也可放到应用服务器处理。应用服务器可通过请求服务端[订阅确认发货](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-confirm-purchase-for-sub)接口来确认发货，完成购买流程。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Nohhi9TaSxamed_8iEZ1tw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/LDotJmJsRH-oaPk49q4gzw/note_3.0-zh-cn.png)         
          
 对于自动续期订阅商品，如果不执行此步骤，会导致后续自动续期无法扣费 ，以及同一个订阅组不同自动续期订阅商品无法切换等问题。
         
@@ -317,13 +317,13 @@ IAP Kit返回[PurchaseData](https://developer.huawei.com/consumer/cn/doc/doccent
        
 发起请求时，需在请求参数[FinishPurchaseParameter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-iap#finishpurchaseparameter)中携带[PurchaseOrderPayload](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-data-model#purchaseorderpayload)中的productType、purchaseToken、purchaseOrderId。请求成功后，IAP服务器会将相应商品标记为已发货。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/_vjaKFyoTSiDb9DbJ77Oow/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/HyX5KgtXTUqPHMqDkyn-qg/note_3.0-zh-cn.png)         
          
 此步骤也可放到应用服务器处理。应用服务器可通过请求服务端[订阅确认发货](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/iap-confirm-purchase-for-sub)接口来确认发货，完成购买流程。
         
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/rtQaCUytRra8sLPBxcPzPg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/FhXo0UXKS9aymdC_8v5BXA/note_3.0-zh-cn.png)         
          
 JWSUtil为自定义类，可参见[示例代码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/iap-dev-guide#示例代码)。
         

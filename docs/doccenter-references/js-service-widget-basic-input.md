@@ -6,7 +6,7 @@
 
 交互式组件，提供单选框功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/IXVLaNw5RnynfLSGdR3-Dg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/mES8GcTJQJei48ilaLYqTg/note_3.0-zh-cn.png) 
  
 从API version 8 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -93,4 +93,4 @@ input组件类型，当前仅支持radio类型：
  
 4*4卡片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SStILxlrTY-eIuFeJvNIXQ/zh-cn_image_0000002805988112.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/oHocZuN9T2qd9BXDsYhmsQ/zh-cn_image_0000002838526473.gif)

@@ -108,6 +108,7 @@ type为 'VoIP' 时，data取值样例（格式化后）：
   
 ```json5
 {
+    "callId": "18273**",
     "data": "extraData", // 详情参考VoIPCallPayload.extraData
     "header": {
         "token": "MA**"

@@ -19,7 +19,7 @@
        
 图1 卡片工程结构对比
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/JP3sqwipS7qpP0j0JDFWKA/zh-cn_image_0000002834465293.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/fzSEO_DtRO-5Ei10GvqalQ/zh-cn_image_0000002810524082.png)
       
       
 -        
@@ -59,11 +59,11 @@
      
 图2 ArkTS卡片实现原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/fzIUB7d4Qt6IZOq7QpHk7w/zh-cn_image_0000002806145544.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/gv8uxjb7QV2PnUGtOsT55Q/zh-cn_image_0000002838484015.png)
      
 图3 ArkTS卡片渲染服务运行原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/ShmSgE3WTH6Bx1Epb5UjgA/zh-cn_image_0000002834385301.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/LHlwUEC8TNqL82nPNqM3MA/zh-cn_image_0000002810364088.png)
      
 与JS卡片相比，ArkTS卡片支持在卡片中运行逻辑代码，为确保ArkTS卡片发生问题后不影响卡片使用方应用的使用，ArkTS卡片新增了卡片渲染服务用于运行卡片页面代码widget.abc，卡片渲染服务由卡片管理服务管理。卡片使用方的每个卡片组件都对应了卡片渲染服务里的一个渲染实例，同一卡片提供方的渲染实例运行在同一个ArkTS虚拟机运行环境中，不同卡片提供方的渲染实例运行在不同的ArkTS虚拟机运行环境中，通过ArkTS虚拟机运行环境隔离不同卡片提供方卡片之间的资源与状态。开发过程中需要注意的是globalThis对象的使用，相同卡片提供方的卡片globalThis对象是同一个，不同卡片提供方的卡片globalThis对象是不同的。
     
@@ -95,7 +95,7 @@ ArkTS卡片中提供了[postCardAction](https://developer.huawei.com/consumer/cn
      
 图4 ArkTS事件交互实现原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/u6hY93ajSj6owUSywZDq3g/zh-cn_image_0000002805985612.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/1Vi-wzLYTGa4o-yVCAc-LQ/zh-cn_image_0000002838523985.png)
      
 动态卡片事件的主要使用场景如下：
      

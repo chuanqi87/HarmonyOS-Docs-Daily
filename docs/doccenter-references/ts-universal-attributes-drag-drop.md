@@ -6,7 +6,7 @@
     
 组件提供了一些属性和接口，可用于配置组件对拖拽事件的响应行为，或影响系统对拖拽事件的处理方式，包括配置组件拖拽和落入行为、数据类型、预览图样式及交互效果。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/NgyTyDl_Q-ifuMkb7SOoPQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/qYh6zGzWQwCA27iW3LPRmg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -40,7 +40,7 @@ Text、TextInput、TextArea、Hyperlink、Image、RichEditor和Web组件的dragg
     
 其他支持拖出能力的组件需要开发者将draggable属性设置为true，并在[onDragStart](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-drag-drop#ondragstart)等接口中实现数据封装与传递，才能正确处理拖拽。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/opgpgbd_S8mIXJ7CG1TBfw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/06wSlP7eT2ixgnbAY4AZfA/note_3.0-zh-cn.png)      
       
 Text组件需配合[copyOption](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text#copyoption9)一起使用，设置copyOption为CopyOptions.InApp或者CopyOptions.LocalDevice。
      
@@ -155,7 +155,7 @@ dragPreview(preview: CustomBuilder | DragItemInfo | string, config?: PreviewConf
      
 自定义组件拖拽过程中的预览图，仅用于设置浮起效果或者禁用浮起效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/dyYMAP9DT6Keyr6lFcBEHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/y8NP6O-wSNermxbKnGtANQ/note_3.0-zh-cn.png)       
        
 该接口不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -201,7 +201,7 @@ dragPreviewOptions(value: DragPreviewOptions, options?: DragInteractionOptions):
      
 设置拖拽过程中预览图处理模式，数量角标的显示以及预览图浮起的交互模式。不支持onItemDragStart拖拽方式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/RZQqK28oRzOGHjPo3O_PMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/zNaWqBZMSK6D_DI1TuFOTg/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -616,7 +616,7 @@ struct ImageExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/zub_uPdxSKeg3QtWjpjnJA/zh-cn_image_0000002806147078.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/PgINSI8qTwSGhItk_dTPlw/zh-cn_image_0000002838485539.gif)
     
     
      []()[]()     
@@ -686,7 +686,7 @@ struct DragPreviewDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/H30aA5Z7Rvuh4RrHoNOUEA/zh-cn_image_0000002834386839.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/or0BDv2WQtqVkQDPtwqDsg/zh-cn_image_0000002810365612.gif)
     
     
      []()[]()     
@@ -736,7 +736,7 @@ struct DragPreviewOptionsDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/jXB5059lS8Waa2_-bknlYg/zh-cn_image_0000002805987148.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/HBrRGJCITKec84HKok9-Jg/zh-cn_image_0000002838525511.gif)
     
     
      []()[]()     
@@ -779,7 +779,7 @@ struct Example {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/CbtalIDrTtCY6B99fQ4REg/zh-cn_image_0000002834466835.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/q5lvC2S4RXevOrPyUq91Sg/zh-cn_image_0000002810525608.gif)
     
     
      []()[]()     
@@ -822,7 +822,7 @@ struct Example {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/100mZGCnQCqt0QzVUwjYcQ/zh-cn_image_0000002806147080.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/vEaC4RVaSwi4_hs65v3Rhg/zh-cn_image_0000002838485541.gif)
     
     
      []()[]()     
@@ -870,7 +870,7 @@ struct DragPreviewOptionsDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/WUfboyeJTSKrG6cjEHXKoQ/zh-cn_image_0000002834386841.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/5FC3oLfrSTSqTHpXFDX8mA/zh-cn_image_0000002810365614.gif)
     
     
      []()[]()     
@@ -1102,7 +1102,7 @@ struct ImageDrag {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/KGBcYMqUTJuCxPl8OqRD8Q/zh-cn_image_0000002805987150.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/-IhbaX_FRGCnVdi8H77h2w/zh-cn_image_0000002838525513.gif)
     
     
      []()[]()     
@@ -1260,11 +1260,11 @@ struct LiftingExampleDemo {
      
 自定义预览图用于浮起效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/YiVjR3IfSrCHro8vVtbhJg/zh-cn_image_0000002834466837.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/yeepTUU2TTiZGjv2ePFQRw/zh-cn_image_0000002810525610.gif)
      
 自定义预览图禁用浮起效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/VF-5m6BCTDeKKVl_uJNB3A/zh-cn_image_0000002806147082.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/5cbH_eApRN2ABaUmn_qaPw/zh-cn_image_0000002838485543.gif)
     
     
      []()[]()     
@@ -1353,7 +1353,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/pWd5-isdQ32DVVpS2rXahA/zh-cn_image_0000002834386843.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/aSUXVeeEQaaNcUOJHhV8qQ/zh-cn_image_0000002810365616.gif)
     
     
      []()[]()     
@@ -1442,7 +1442,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/XkAA1OwLQoCbe9AxQSQokw/zh-cn_image_0000002805987152.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VvzAEpPrQKKO8Zum4zCXtA/zh-cn_image_0000002838525515.gif)
     
     
      []()[]()     
@@ -1575,7 +1575,7 @@ struct CustomCard {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/T-DdGD1LQ-y7PuVQz6dVww/zh-cn_image_0000002834466839.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/0wjQuGxWRnaPfN6rJTpzqA/zh-cn_image_0000002810525612.gif)
     
     
      []()[]()     
@@ -1664,4 +1664,4 @@ struct DragPreviewMaterialDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/4DwmRfbsTLCaNzs3sLYKCg/zh-cn_image_0000002806147084.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/CiopBfayS3mCtSDr2E84SA/zh-cn_image_0000002838485545.gif)

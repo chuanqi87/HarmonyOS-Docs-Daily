@@ -11,15 +11,15 @@ UI Design Kit（UI设计套件）是华为提供的符合HarmonyOS Design System
  | 扩展组件  | 光影效果  | 多设备适配 
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/BUUI-D8dQHGEsxdmc-Hfpw/zh-cn_image_0000002834465369.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Ut0-sIXQTOeCW12qS1j43w/zh-cn_image_0000002810524158.png)
  
 多样化的组件样式
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/7y2r_CwVSa-XiNklZhtrLg/zh-cn_image_0000002806145620.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/QNGZ8HSdSLCyHEulU5hzWg/zh-cn_image_0000002838484091.png)
  
 丰富UI界面光影
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/jwpj_zg9SAqokZ8O6A6u5A/zh-cn_image_0000002834385377.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/xGG6G-JBQIGpipTvoifM_g/zh-cn_image_0000002810364164.png)
  
 全场景一致体验
   
@@ -38,13 +38,13 @@ UI Design Kit（UI设计套件）是华为提供的符合HarmonyOS Design System
  | 组件分类  | 组件描述 
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/NW1mhRYoT_2f2WXYKt1IYg/zh-cn_image_0000002805985688.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/C0sxG4NFTJ-k7mReTZ0Yug/zh-cn_image_0000002838524061.png)
  
 [组件导航（HdsNavigation/HdsNavDestination）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-navigation-dynamic-blur)
    | 提供HdsNavigation组件作为路由导航的根视图容器，HdsNavDestination作为子页面的根容器，实现灵活跳转操作；扩展标题栏交互，支持动态模糊与菜单气泡。 
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Cd48Rl6xTomAFxMgehFVKA/zh-cn_image_0000002834465371.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/rDU_Hq34Spaiy4ycZ1capA/zh-cn_image_0000002810524160.png)
  
 [侧边栏（HdsSideBar）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-sidebar-overlay-mode)与[侧边栏菜单（HdsSideMenu）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-side-menu)
    | 
@@ -54,13 +54,13 @@ UI Design Kit（UI设计套件）是华为提供的符合HarmonyOS Design System
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Za0tXh3oQGO6MM90_y38Pw/zh-cn_image_0000002806145622.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/DtGlCb6eQsWW3tONP76KMQ/zh-cn_image_0000002838484093.png)
  
 [底部页签（HdsTabs）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-hds-tabs-split-line)
    | 支持视图切换，提供分割线动态显隐、背景模糊、图标出血及半屏居中布局等增强样式。 
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/pW6iYmDXS2mPTXhinpCkyA/zh-cn_image_0000002834385379.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/eTpZ06PWSkiDfrRb9Bxk6A/zh-cn_image_0000002810364166.png)
  
 [即时操作（HdsSnackBar）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-snackbar-resident-notification)与[核心操作栏（HdsActionBar）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-actionbar-main-buttons)
    | 
@@ -70,19 +70,19 @@ UI Design Kit（UI设计套件）是华为提供的符合HarmonyOS Design System
   
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/PFVvG_8JQJSoItifAMIAqg/zh-cn_image_0000002805985690.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/0gGVdY9aRm-Q-CTlik2ZaA/zh-cn_image_0000002838524063.png)
  
 [列表（HdsListItem）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-set-hds-slide-horizon-listitem)
    | 封装高端卡片样式，内置横滑删除动效，适配多设备系统风格。 
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/boixtpyVSFW5xF1g8b6sGg/zh-cn_image_0000002834465373.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Ds3pWiUXR2-H4432n0ZBuQ/zh-cn_image_0000002810524162.png)
  
 [应用内多窗（MultiWindowEntryInAPP）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-multiwindowentryinapp)
    | 单应用多窗口入口，支持自定义图标、背板颜色与大小，实现多窗并行。 
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/WRDmwe7ZSeG5lmefX3iFIg/zh-cn_image_0000002806145624.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/y9jrdV3sTfC0AnfX3LdehQ/zh-cn_image_0000002838484095.png)
  
 [颜色选择器（HdsColorPicker）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-color-picker-favorites)
    | 提供颜色选择与收藏管理功能的组件，支持网格、光谱和滑块三种颜色选择模式。 
@@ -98,19 +98,19 @@ UI Design Kit（UI设计套件）是华为提供的符合HarmonyOS Design System
  | 光效功能  | 功能描述 
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/CmEDj_nITUOpgM8sRb2tjQ/zh-cn_image_0000002834385381.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/h6Y9hBF9Q2yckWpezbRVEQ/zh-cn_image_0000002810364168.png)
  
 [物理光感系统](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-visual-effect-point-light)
    | 提供点光源、边缘流光及背景流光。特有“自带背景双边流光”接口，完美适配胶囊组件与屏幕边缘发光场景。 
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/sHg2luBpSNypqoIhbs5GKQ/zh-cn_image_0000002805985692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/BFXcg31NRpW3fX7q3x_b6g/zh-cn_image_0000002838524065.png)
  
 [按压交互阴影](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-visual-effect-background-color)
    | 提供按压阴影接口，自动计算组件在按压交互时的背景色变化效果，增强触控真实感。 
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/8VMbqKFITb29ZfDC-RFvig/zh-cn_image_0000002834465375.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/zRAMl1L5RT207Qh4t7ULjg/zh-cn_image_0000002810524164.png)
  
 [沉浸光感材质](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-hds-component-material)
    | 提供HDS标题栏组件和底部页签组件的沉浸光感材质能力。提升组件层次感和空间感，带来更具沉浸式的视觉和交互反馈。 
@@ -126,13 +126,13 @@ UI Design Kit（UI设计套件）是华为提供的符合HarmonyOS Design System
  | 能力分类  | 能力说明 
   
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/yP9aJUKtQ3yODVszmnYxOg/zh-cn_image_0000002806145626.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/WjtQBCj3ThWZs2s7g4ygpw/zh-cn_image_0000002838484097.png)
  
 [应用图标处理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-layered-process)
    | 支持单层或分层图标的合成、剪切、缩放及描边，提供高效的批量处理能力。 
  
  | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Yi-UXBj3SQqvWiaRzZ1lCg/zh-cn_image_0000002834385383.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/kvYNWfeiRvGD1h3tSRXgGw/zh-cn_image_0000002810364170.png)
  
 [自定义 Symbol](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-design-custom-symbol-res-register)
    | 支持注册应用侧图标与动效资源，配合 ArkUI 组件展示，保持系统级视觉一致性。 

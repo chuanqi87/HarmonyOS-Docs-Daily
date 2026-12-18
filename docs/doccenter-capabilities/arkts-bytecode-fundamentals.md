@@ -56,7 +56,7 @@
       
 - 本文中所有采用代码形式描述的内容均遵循[ArkTS语法](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide-basics)。
       
-- 本文仅适用于版本号为12.0.6.0的方舟字节码（版本号为方舟编译器内部保留字段，开发者无需关注）。
+- 本文仅适用于版本号为12.0.6.0及之后的方舟字节码（版本号为方舟编译器内部保留字段，开发者无需关注）。
      
     
     
@@ -164,7 +164,7 @@ function foo1(): void {
      
 指令trystglobalbyname 0x3, b：将acc中的值存放到名称为b的全局变量上，不存在名称为b的全局变量时，抛出异常。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/aqQpVZ0mR3eYw0AzkNPB3w/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/eeR_LG88TQ6Sg1DIqLwhmQ/caution_3.0-zh-cn.png)       
        
 上述指令中出现的0x0，0x2，0x3是方舟运行时内部使用的保留数字，开发者无需关注。
       
@@ -188,7 +188,7 @@ function foo1(): void {
 - export：local export
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/a9G4We-FRmGhG-laIbSiMg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/vsmmL8OYTUm5GHZRLhzgNQ/caution_3.0-zh-cn.png)       
        
 模块相关的逻辑是编译器的内部实现，随着方舟编译器的后续演进，可能会出现新的涉及模块指令的场景；另一方面，现有的模块命名空间和模块变量指令的相关场景，也可能会随着需求演进和代码重构，不再涉及产生模块相关指令。
       
@@ -265,7 +265,7 @@ c;
 |xxx|xxx|xxx|xxx|   <-- 当前词法环境
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/w_WoJzI3TUyQSepGx0o0iQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/hmEFkYaaRJq7rv45RSL8-Q/caution_3.0-zh-cn.png)       
        
 lexical相关的逻辑是编译器的内部实现。随着方舟编译器的演进，可能会出现新的涉及lexical指令的场景。现有的lexical指令场景也可能会因需求演进和代码重构而不再涉及lexical的相关指令。
       
@@ -465,9 +465,17 @@ function foo3(a: number, b: number): void {}
         
           | IMM8_ID16_V8          | 8位操作码，8位立即数，16位id，8位寄存器。        
         
+          | IMM8_ID16_V8_V8          | 8位操作码，8位立即数，16位id，2个8位寄存器。        
+        
+          | IMM8_ID16_V8_V8_V8          | 8位操作码，8位立即数，16位id，3个8位寄存器。        
+        
+          | IMM8_ID16_V8_V8_V8_V8          | 8位操作码，8位立即数，16位id，4个8位寄存器。        
+        
           | IMM8_IMM16          | 8位操作码，8位立即数，16位立即数。        
         
           | IMM8_IMM8          | 8位操作码，2个8位立即数。        
+        
+          | IMM8_IMM8_ID16_V8          | 8位操作码，2个8位立即数，16位id，8位寄存器。        
         
           | IMM8_IMM8_V8          | 8位操作码，2个8位立即数，8位寄存器。        
         
@@ -486,6 +494,8 @@ function foo3(a: number, b: number): void {}
           | PREF_IMM16          | 16位前缀操作码，16位立即数。        
         
           | PREF_IMM16_ID16          | 16位前缀操作码，16位立即数，16位id。        
+        
+          | PREF_IMM16_ID16_V8          | 16位前缀操作码，16位立即数，16位id，8位寄存器。        
         
           | PREF_IMM16_V8          | 16位前缀操作码，16位立即数，8位寄存器。        
         
@@ -539,7 +549,7 @@ function foo3(a: number, b: number): void {}
 - vDD：8位寄存器索引。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ECoDMWp5R-W-ChsFJnx3Cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Kl5svnCUQxOZNlenN7pq4g/note_3.0-zh-cn.png)       
        
 下表中部分指令标注为"预留指令"，这些指令为字节码优化预留，当前版本功能未使能，暂不可用。
       
@@ -2017,6 +2027,84 @@ A：string id
 B：对象
                    | 为对象B定义一个键值为A的属性，并将acc中的值存放到其中。        
         
+          | 0xdd          | IMM8_ID16_V8          | callthis0withname RR, @AAAA, vBB          |           
+默认入参：acc：函数对象
+          
+R：方舟运行时内部使用的8位保留数字
+          
+A：string id
+          
+B：对象
+                   |           
+将this的值设置为B，不传递参数，调用acc中存放的函数对象，并将结果存放到acc中。当acc中存放的函数对象不可调用时，使用索引A对应的字符串作为函数名，抛出TypeError。
+          
+此指令自字节码版本24.0.0.0起支持。
+                 
+        
+          | 0xde          | IMM8_ID16_V8_V8          | callthis1withname RR, @AAAA, vBB, vCC          |           
+默认入参：acc：函数对象
+          
+R：方舟运行时内部使用的8位保留数字
+          
+A：string id
+          
+B：对象
+          
+C：参数
+                   |           
+将this的值设置为B，以C作为参数，调用acc中存放的函数对象，并将计算结果存放到acc中。当acc中存放的函数对象不可调用时，使用索引A对应的字符串作为函数名，抛出TypeError。
+          
+此指令自字节码版本24.0.0.0起支持。
+                 
+        
+          | 0xdf          | IMM8_ID16_V8_V8_V8          | callthis2withname RR, @AAAA, vBB, vCC, vDD          |           
+默认入参：acc：函数对象
+          
+R：方舟运行时内部使用的8位保留数字
+          
+A：string id
+          
+B：对象
+          
+C, D：参数
+                   |           
+将this的值设置为B，以C，D作为参数，调用acc中存放的函数对象，并将计算结果存放到acc中。当acc中存放的函数对象不可调用时，使用索引A对应的字符串作为函数名，抛出TypeError。
+          
+此指令自字节码版本24.0.0.0起支持。
+                 
+        
+          | 0xe0          | IMM8_ID16_V8_V8_V8_V8          | callthis3withname RR, @AAAA, vBB, vCC, vDD, vEE          |           
+默认入参：acc：函数对象
+          
+R：方舟运行时内部使用的8位保留数字
+          
+A：string id
+          
+B：对象
+          
+C, D, E：参数
+                   |           
+将this的值设置为B，以C, D, E作为参数，调用acc中存放的函数对象，并将计算结果存放到acc中。当acc中存放的函数对象不可调用时，使用索引A对应的字符串作为函数名，抛出TypeError。
+          
+此指令自字节码版本24.0.0.0起支持。
+                 
+        
+          | 0xe1          | IMM8_IMM8_ID16_V8          | callthisrangewithname RR, +AA, @BBBB, vCC          |           
+默认入参：acc：函数对象
+          
+R：方舟运行时内部使用的8位保留数字
+          
+A：参数数量
+          
+B：string id
+          
+C：对象；C + 1, ..., C + A：参数
+                   |           
+将this的值设置为C，以C + 1，...，C + A作为参数，调用acc中存放的函数对象，并将计算结果存放到acc中。当acc中存放的函数对象不可调用时，使用索引B对应的字符串作为函数名，抛出TypeError。
+          
+此指令自字节码版本24.0.0.0起支持。
+                 
+        
           | 0xfb          | PREF_NONE          | callruntime.notifyconcurrentresult          | 默认入参：acc：并发函数的返回值          |           
 将并发函数的返回值通知运行时。
           
@@ -2085,7 +2173,7 @@ B：literal id
         
           | 0x03fe          | PREF_NONE          | throw.deletesuperproperty          | -          | 抛出异常：删除父类的属性。        
         
-          | 0x04fb          | PREF_IMM_16_ID16          | callruntime.createprivateproperty +AAAA, @BBBB          |           
+          | 0x04fb          | PREF_IMM16_ID16          | callruntime.createprivateproperty +AAAA, @BBBB          |           
 A：要创建的符号数量
           
 B：literal id
@@ -2107,7 +2195,7 @@ B, ..., B + A - 1：参数
         
           | 0x04fe          | PREF_V8          | throw.constassignment vAA          | A：常量变量的名称          | 抛出异常：对常量变量进行赋值。        
         
-          | 0x05fb          | PREF_IMM8_IMM_16_IMM_16_V8          | callruntime.defineprivateproperty RR, +AAAA, +BBBB, vCC          |           
+          | 0x05fb          | PREF_IMM8_IMM16_IMM16_V8          | callruntime.defineprivateproperty RR, +AAAA, +BBBB, vCC          |           
 默认入参：acc：值
           
 A：词法环境层数
@@ -2255,7 +2343,7 @@ A：词法环境层级
 B：槽位号
                    | 将A个层次外的词法环境的B号槽位上的值存放到acc中。        
         
-          | 0x0dfb          | PREF_IMM4_IMM4          | callruntime.stsendablevar +A +B          |           
+          | 0x0dfb          | PREF_IMM4_IMM4          | callruntime.stsendablevar +A, +B          |           
 默认入参：acc：值
           
 A：共享词法环境层级
@@ -2273,7 +2361,7 @@ A：词法环境层级
 B：槽位号
                    | 将acc中的值存放到A个层次外的词法环境的B号槽位上。        
         
-          | 0x0efb          | PREF_IMM8_IMM8          | callruntime.stsendablevar +AA +BB          |           
+          | 0x0efb          | PREF_IMM8_IMM8          | callruntime.stsendablevar +AA, +BB          |           
 默认入参：acc：值
           
 A：共享词法环境层级
@@ -2285,7 +2373,7 @@ B：槽位号
         
           | 0x0efd          | PREF_IMM16          | wide.getmodulenamespace +AAAA          | A：模块索引          | 对第A个模块，执行[GetModuleNamespace](https://262.ecma-international.org/12.0/#sec-getmodulenamespace)，并将结果存放到acc中。        
         
-          | 0x0ffb          | PREF_IMM16_IMM16          | callruntime.widestsendablevar +AAAA +BBBB          |           
+          | 0x0ffb          | PREF_IMM16_IMM16          | callruntime.widestsendablevar +AAAA, +BBBB          |           
 默认入参：acc：值
           
 A：共享词法环境层级
@@ -2301,7 +2389,7 @@ B：槽位号
 A：槽位号
                    | 将acc中的值存放到槽位号为A的模块变量中。        
         
-          | 0x10fb          | PREF_IMM4_IMM4          | callruntime.ldsendablevar +A +B          |           
+          | 0x10fb          | PREF_IMM4_IMM4          | callruntime.ldsendablevar +A, +B          |           
 A：共享词法环境层级
           
 B：槽位号
@@ -2311,7 +2399,7 @@ B：槽位号
         
           | 0x10fd          | PREF_IMM16          | wide.ldlocalmodulevar +AAAA          | A：槽位号          | 将槽位号为A的局部模块变量存放到acc中。        
         
-          | 0x11fb          | PREF_IMM8_IMM8          | callruntime.ldsendablevar +AA + BB          |           
+          | 0x11fb          | PREF_IMM8_IMM8          | callruntime.ldsendablevar +AA, +BB          |           
 A：共享词法环境层级
           
 B：槽位号
@@ -2321,7 +2409,7 @@ B：槽位号
         
           | 0x11fd          | PREF_IMM16          | wide.ldexternalmodulevar +AAAA          | A：槽位号          | 将槽位号为A的外部模块变量存放到acc中。        
         
-          | 0x12fb          | PREF_IMM16_IMM16          | callruntime.wideldsendablevar +AAAA +BBBB          |           
+          | 0x12fb          | PREF_IMM16_IMM16          | callruntime.wideldsendablevar +AAAA, +BBBB          |           
 A：共享词法环境层级
           
 B：槽位号
@@ -2359,6 +2447,22 @@ A：补丁变量槽位号
 R：方舟运行时内部使用的8位保留数字
                    | 计算acc == false，并将计算结果存放到acc中。        
         
+          | 0x14fd          | PREF_IMM16_ID16_V8          | wide.callthisrangewithname +AAAA, @BBBB, vCC          |           
+默认入参：acc：函数对象
+          
+A：参数数量
+          
+B：string id
+          
+C：对象
+          
+C + 1, ..., C + A：参数
+                   |           
+将this的值设置为C，以C + 1，...，C + A作为参数，调用acc中存放的函数对象，并将计算结果存放到acc中。当acc中存放的函数对象不可调用时，使用索引B对应的字符串作为函数名，抛出TypeError。
+          
+此指令自字节码版本24.0.0.0起支持。
+                 
+        
           | 0x15fb          | PREF_IMM8          | callruntime.ldlazymodulevar +AA          | A：槽位号          | 将槽位号为A的外部模块变量存放到acc中。此指令仅适用于通过[lazy import](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-lazy-import)导入的模块变量。        
         
           | 0x16fb          | PREF_IMM16          | callruntime.wideldlazymodulevar +AAAA          | A：槽位号          | 将槽位号为A的外部模块变量存放到acc中。此指令仅适用于通过lazy import导入的模块变量。        
@@ -2366,6 +2470,26 @@ R：方舟运行时内部使用的8位保留数字
           | 0x17fb          | PREF_IMM8          | callruntime.ldlazysendablemodulevar +AA          | A：槽位号          | 将槽位号为A的外部模块变量存放到acc中。此指令仅适用于通过lazy import导入的模块变量且仅出现在sendable class和sendable function中。        
         
           | 0x18fb          | PREF_IMM16          | callruntime.wideldlazysendablemodulevar +AAAA          | A：槽位号          | 将槽位号为A的外部模块变量存放到acc中。此指令仅适用于通过lazy import导入的模块变量且仅出现在sendable class和sendable function中。        
+        
+          | 0x19fb          | PREF_V8          | callruntime.supercallforwardallargs vAA          | A：函数对象（当前函数）          |           
+以当前函数收到的全部实参作为参数，调用A所存函数对象的父类构造函数，并将结果存放到acc中。
+          
+此指令仅出现在派生类的默认构造函数中。
+          
+此指令自字节码版本13.0.1.0起支持。
+                 
+        
+          | 0x1afb          | PREF_IMM8          | callruntime.ldsendablelocalmodulevar +AA          | A：槽位号          |           
+将槽位号为A的局部模块变量存放到acc中。此指令仅出现在sendable class和sendable function中。
+          
+此指令自字节码版本13.0.1.0起支持。
+                 
+        
+          | 0x1bfb          | PREF_IMM16          | callruntime.wideldsendablelocalmodulevar +AAAA          | A：槽位号          |           
+将槽位号为A的局部模块变量存放到acc中。此指令仅出现在sendable class和sendable function中。
+          
+此指令自字节码版本13.0.1.0起支持。
+                 
         
           |           
 0x14fc

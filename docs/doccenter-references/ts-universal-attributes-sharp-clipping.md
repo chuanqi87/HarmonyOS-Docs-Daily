@@ -6,7 +6,7 @@
 
 用于对组件进行裁剪、遮罩处理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/wgNi0NVDS7qqn9xXMddwvw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/UEjzM5fnTXyi3-PrhztuNQ/note_3.0-zh-cn.png) 
  
 从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -103,7 +103,7 @@ clip(value: boolean | CircleAttribute | EllipseAttribute | PathAttribute | RectA
  
 按指定的形状对当前组件进行裁剪，或设置是否按照当前组件边缘轮廓进行裁剪。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/MdmARtSbRrWgcQ3dVRaFHw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/a9IQgZTTScCjLeAu6dKorw/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 12开始废弃，建议使用[clipShape](#clipshape12)替代。
   
@@ -151,7 +151,7 @@ clipShape(value: CircleShape | EllipseShape | PathShape | RectShape): T
  
 按指定的形状（形状中可包含位置信息）对当前组件进行裁剪，将组件超出形状范围外的区域裁剪掉使其不可见。与[maskShape](#maskshape12)不同，clipShape是将组件超出形状范围外的区域裁剪掉（不可见），而maskShape是在组件上叠加指定形状的遮罩覆盖层。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/rGgKW3grRQ-FtZcbo0D7KQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ug94eqetQVSEmL0cRSN39A/note_3.0-zh-cn.png) 
  
 不同的形状支持的属性范围不同，路径是一种形状，除此之外还有椭圆、矩形等形状。
   
@@ -201,7 +201,7 @@ clipShape(shape: Optional<CircleShape | EllipseShape | PathShape | RectShape>): 
  
 按指定的形状（形状中可包含位置信息）对当前组件进行裁剪。与[clipShape12+](#clipshape12)相比，新增了对undefined类型的支持。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/0yEOIpijRIeR5H60MOSxqQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/slam-BaqTt6eLYQPP2g97A/note_3.0-zh-cn.png) 
  
 不同的形状支持的属性范围不同，路径是一种形状，除此之外还有椭圆、矩形等形状。
   
@@ -421,7 +421,7 @@ mask(value: CircleAttribute | EllipseAttribute | PathAttribute | RectAttribute |
  
 为组件添加指定形状或可调节进度的遮罩。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/A6YSLTOZRf-iZ0RRtcFP4w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/A9UnI-YDTdizJKCae2UUYg/note_3.0-zh-cn.png) 
  
 从API version 7开始支持，从API version 12开始废弃，建议使用[maskShape](#maskshape12)替代。
   
@@ -461,7 +461,7 @@ maskShape(value: CircleShape | EllipseShape | PathShape | RectShape): T
  
 为组件添加指定形状的遮罩，在组件上叠加指定形状的覆盖层。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/EwQzZx1CRaC7tqPntOdx6A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/lfo2uvEcQySDnlgs2FwevQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -515,7 +515,7 @@ maskShape(shape: Optional<CircleShape | EllipseShape | PathShape | RectShape>): 
  
 为组件添加指定形状的遮罩，在组件上叠加指定形状的覆盖层。与[maskShape12+](#maskshape12)相比，新增了对undefined类型的支持。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/jcEE3w1TTnexV_8QFAxA6Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/pn_p_BEMQ1iGMNdWFispFg/note_3.0-zh-cn.png) 
  
 不同的形状支持的属性范围不同，路径是一种形状，除此之外还有椭圆、矩形等形状。
   
@@ -755,7 +755,7 @@ struct ClipAndMaskExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Gu_w48w4QHuY9AxviP5-6A/zh-cn_image_0000002834386819.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/s4iqvTOLTe--xVl_IVj5VQ/zh-cn_image_0000002810365592.png)
  
   
 []()[]()
@@ -826,4 +826,4 @@ struct ProgressMaskExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/kUmAhTrSRJm_UbmNXYn-Ow/zh-cn_image_0000002805987128.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/D4RHRhGhQriVCy7f2C2dyQ/zh-cn_image_0000002838525491.gif)

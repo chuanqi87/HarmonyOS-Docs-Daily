@@ -402,7 +402,7 @@ export struct ControlPanel {
        
 图1 HSP、HAR编译产物示意图
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/LGMatI2lQuiSEpE9y7-QGw/zh-cn_image_0000002834464535.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/O8PHebL4QomCNxMeonzOlQ/zh-cn_image_0000002838523223.png)
        
 在HAP的oh-package.json5配置文件中配置对HAR与HSP的依赖。
        
@@ -425,4 +425,4 @@ export struct ControlPanel {
        
 图2 Navigation跨包跳转示例
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/mtoqgLR2Tye3y62-JDsKng/zh-cn_image_0000002806144784.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/0yeodz-xS6y8J-Sqd7Mx6Q/zh-cn_image_0000002810523320.gif)

@@ -27,6 +27,8 @@ export declare class AttributeUpdater<T, C = Initializer<T>> implements Attribut
   get attribute(): T | undefined;
 
   public updateConstructorParams: C;
+
+  onComponentChanged(component: T): void
 }
 ```
      
@@ -90,7 +92,7 @@ struct updaterDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/PayHq7JMRsC5AfTUw3Pp9Q/zh-cn_image_0000002834385011.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/u4JCgpIhRXCmh91RyQjnHQ/zh-cn_image_0000002838483725.gif)
     
     
      []()[]()     
@@ -136,4 +138,4 @@ struct updaterDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/OjzlBUXVQWSQUwF3OQ3qIA/zh-cn_image_0000002805985318.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/3ynsLUYrRwGqoZXKR4oW7Q/zh-cn_image_0000002810363798.gif)

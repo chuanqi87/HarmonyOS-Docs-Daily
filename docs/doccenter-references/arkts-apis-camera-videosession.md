@@ -12,7 +12,7 @@ VideoSession继承自[Session](https://developer.huawei.com/consumer/cn/doc/docc
     
 默认的视频录制模式，适用于一般场景。支持720P、1080p等多种分辨率的录制，可选择不同帧率（如30fps、60fps）。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/HDbrjBZtRHClNCTMQZSvyg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/RdAJT0-KSZi14fvwGRHOOw/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -157,7 +157,7 @@ on(type: 'error', callback: ErrorCallback): void
      
 监听普通录像会话的错误事件，通过注册回调函数获取结果。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/xoDYfY58S1uwMWOxVBhFNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/_uG425t2SVqXE-7NRv322Q/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -233,7 +233,7 @@ on(type: 'focusStateChange', callback: AsyncCallback<FocusState>): void
      
 监听相机聚焦的状态变化，通过注册回调函数获取结果。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/HnjGST7PQ3mNx-r08WWx4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/7Z8hS0WPT46XHE5Jqm3Hqw/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -269,7 +269,9 @@ function callback(err: BusinessError, focusState: camera.FocusState): void {
 }
 
 function registerFocusStateChange(videoSession: camera.VideoSession): void {
-  videoSession.on('focusStateChange', callback);
+  if (videoSession.getFocusMode() == camera.FocusMode.FOCUS_MODE_AUTO) {
+    videoSession.on('focusStateChange', callback);
+  }
 }
 ```
     
@@ -313,7 +315,7 @@ on(type: 'smoothZoomInfoAvailable', callback: AsyncCallback<SmoothZoomInfo>): vo
      
 监听相机平滑变焦的状态变化，通过注册回调函数获取结果。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/2sd_iE6PQB-bMDI1h7hh9A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Wx7PeHxsSamx3DkktOX2nA/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -395,7 +397,7 @@ on(type: 'autoDeviceSwitchStatusChange', callback: AsyncCallback<AutoDeviceSwitc
      
 可以先通过[isAutoDeviceSwitchSupported](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-autodeviceswitchquery#isautodeviceswitchsupported13)获取当前设备是否支持自动切换镜头。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/lBLDiU3iSOSN7HWmZXC2Pw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/bRe2YOW3RmaMAOQJMtpiBw/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -481,7 +483,7 @@ setQualityPrioritization(quality : QualityPrioritization) : void;
      
 设置录像质量优先级。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/zknKcuQySDSVAPP_fTrYyg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ffqXtsDOT9GtW9HJ5PhLXw/note_3.0-zh-cn.png)       
        
         
 - 默认为高录像质量，设置为功耗平衡将降低录像质量以减少功耗。实际功耗收益因平台而异。
@@ -543,7 +545,7 @@ on(type: 'systemPressureLevelChange', callback: AsyncCallback<SystemPressureLeve
      
 监听系统压力状态变化，通过注册回调函数获取结果。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/p6lnmrrrSlyX-0_zHeJPmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/LIOqiK6MQvWkFFMgJ1xiFg/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -625,7 +627,7 @@ on(type: 'controlCenterEffectStatusChange', callback: AsyncCallback<ControlCente
      
 可以通过[isControlCenterSupported](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-controlcenterquery#iscontrolcentersupported20)接口查询是否支持相机控制器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-uPD1sLWSyeuVVwOCtU_Dg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/TJ4t13J3RwCQv1kNAGodZQ/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       

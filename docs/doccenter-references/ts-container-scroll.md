@@ -6,7 +6,7 @@
     
 可滚动的容器组件，当子组件的布局尺寸超过父组件的尺寸时，内容可以滚动。支持设置滚动方向、滚动条、边缘效果、嵌套滚动以及自由滚动缩放等能力，适用于内容超出显示区域或需要复杂滚动交互的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/OqJOAIgES2m18y-xKbY5wA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Uc6PFz1mSIWU61qjZmlCjg/note_3.0-zh-cn.png)      
       
        
 - 该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -337,7 +337,7 @@ enableScrollInteraction(value: boolean)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/8MKGtI26RJy_mj9zdALb0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/R7sfykhsSm-xyBpIqi8JnA/note_3.0-zh-cn.png)       
        
 组件无法通过鼠标按下拖动操作进行滚动。
       
@@ -519,7 +519,7 @@ Scroll组件内容的最小手势缩放比例。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/25KwGGrAR2Ca-s6pBUsN2g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/jmI1hqLbSdS-k2qyaoqScw/note_3.0-zh-cn.png)       
        
 当maxZoomScale和minZoomScale不同时为1时，Scroll组件会启用缩放手势。
       
@@ -657,7 +657,7 @@ FREE（自由滚动）模式下支持的能力：
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/_Ld82oVXStqacQJM0vEMNA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hxLnGULmSsixrEzal0W8aA/note_3.0-zh-cn.png)       
        
         
 - edgeEffect属性仅支持Spring和None边缘滑动效果。
@@ -737,7 +737,7 @@ FREE（自由滚动）模式下支持的能力：
      
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-events)和[滚动组件通用事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#事件)外，还支持以下事件：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/GmCUZRuLT2yr6oeK5z-UNA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/ma9FOGz4R9aPSZNy4joClA/note_3.0-zh-cn.png)       
        
 不支持滚动组件通用事件中的[onWillScroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#onwillscroll12)、[onDidScroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#ondidscroll12)事件。
       
@@ -813,7 +813,7 @@ onScroll(event: (xOffset: number, yOffset: number) => void)
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/UrMEeSczTPeqp20y_thOKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Cv50rN8ETsigI7eLRyfvYg/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 12开始废弃，建议使用[onWillScroll](#onwillscroll12)替代。
       
@@ -869,7 +869,7 @@ onWillScroll(handler: ScrollOnWillScrollCallback)
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/DrrFNOdKSvWO96U0vExXFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/KdoLO6RhSLCGfxbn5nkJAw/note_3.0-zh-cn.png)       
        
 滚动事件的回调函数在滚动过程中会被频繁触发，因此应避免在该回调函数中执行耗时操作，以防止应用出现卡顿和丢帧的问题。最佳实践请参考[主线程耗时操作优化指导-高频回调场景](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#section10112623611)。
       
@@ -989,7 +989,7 @@ onScrollEnd(event: () => void)
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/UnclkWQ3SzyjHfdUZuB9kg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/U_B8jckRTUypgF4voA8Xww/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[onScrollStop](#onscrollstop9)替代。
       
@@ -1179,7 +1179,7 @@ Scroll滚动时触发的回调。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/-I1cF9_8TnKdm8aj2yxrxA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/OnaXgUv_Rg2UefanBoe2jQ/note_3.0-zh-cn.png)       
        
 若通过[onScrollFrameBegin](#onscrollframebegin9)事件和[scrollBy](#scrollby9)方法实现容器嵌套滚动，需设置子滚动节点的EdgeEffect为None。如Scroll嵌套List滚动时，List组件的[edgeEffect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#edgeeffect)属性需设置为EdgeEffect.None。
       
@@ -1299,7 +1299,7 @@ Scroll每帧滚动前触发的回调。
      
 [OnScrollFrameBeginCallback](#onscrollframebegincallback18)返回的实际相对上一帧滚动偏移量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/OW-uhVVAQ2KPKspFufRczg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/pjZDkorYQQKTL-H_VYSkZQ/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API version 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -1355,7 +1355,7 @@ Scroll每帧缩放完成时触发的回调。
      
 可滚动容器组件的控制器，可以将此组件绑定至容器组件，然后通过它控制容器组件的滚动。同一个控制器不可以控制多个容器组件，目前支持绑定到ArcList、ArcScrollBar、List、Scroll、ScrollBar、Grid、WaterFlow上。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/BcvlNjtvRUu0sLiZUF4AqA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/E7COGrUxR0GJF0CftszaxA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1403,7 +1403,7 @@ scrollTo(options: ScrollOptions)
      
 滑动到指定位置，可用于目录跳转、返回顶部、搜索结果定位等场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/zh1Z67JkTbmkPRjEFqpRxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/eczLQf0kQSqdZ0kcM004mw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1549,7 +1549,7 @@ scrollPage(value: { next: boolean, direction?: Axis })
      
 滚动到下一页或者上一页。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/LElzdv_STaCoDhJ7pUKz8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/9jt3CJRqQc62VhfuGLrQZA/note_3.0-zh-cn.png)       
        
 从API version 7开始支持，从API version 9开始废弃，建议使用[scrollPage9+](#scrollpage9)替代。
       
@@ -1577,7 +1577,7 @@ currentOffset(): OffsetResult
      
 获取当前的滚动总偏移量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/NGwwZGAmQDyeKjKMqo6UJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/FS7w-FcITpm2l74hJSeWOQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1643,7 +1643,7 @@ scrollToIndex(value: number, smooth?: boolean, align?: ScrollAlign, options?: Sc
      
 开启smooth动画时，会对经过的所有item进行加载和布局计算。当大量加载item时会导致性能问题，开发者应先调用scrollToIndex不带动画跳转到目标附近位置，再调用scrollToIndex带动画滚动到目标位置，以优化性能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/JWEz8wUKT6aFy4Pwfcm1AA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/De1x7dViSjuCCh1lIEFiTQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1727,7 +1727,7 @@ scrollBy(dx: Length, dy: Length)
      
 滑动指定距离。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/m2NrP5XfT2mI8BIuN8o1_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/mvkUGaxfQ-2ZXBqK6pmwFg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1787,7 +1787,7 @@ isAtEnd(): boolean
      
 查询组件是否滚动到底部。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/F4XuQWMPT1KXaJ4UdnBuZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/z185SbMVS1C9aDjrbAPcdw/note_3.0-zh-cn.png)       
        
 支持ArcList、Scroll、List、Grid、WaterFlow组件。
       
@@ -1817,7 +1817,7 @@ getItemRect(index: number): RectResult
      
 获取子组件的大小及相对容器组件的位置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/lsPv0yAdSu2-Fil8RaSEWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Pqr10eCmRrOftxRrR3BqMw/note_3.0-zh-cn.png)       
        
 支持ArcList、Scroll、List、Grid、WaterFlow组件。
       
@@ -1839,7 +1839,7 @@ getItemRect(index: number): RectResult
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/RnjYXdoZQOCc97WNYvCGmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/k-XmXZZ7SjuQtsLwsa_xcQ/note_3.0-zh-cn.png)       
        
         
 - index必须是当前显示区域显示的子组件的索引值，否则视为非法值。
@@ -1885,7 +1885,7 @@ getItemIndex(x: number, y: number): number
      
 通过坐标获取子组件的索引。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/-N-i7dbgTYeptxMzkJALIw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/fCU813UhR1uuSWljsSM3Zw/note_3.0-zh-cn.png)       
        
 支持List、Grid、WaterFlow组件。
       
@@ -1909,7 +1909,7 @@ getItemIndex(x: number, y: number): number
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/_rYjmj7oRvmJ7Zma5vLMbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/IYxV1H51TH6WvUcVcsp5-g/note_3.0-zh-cn.png)       
        
 坐标未命中子组件时，返回-1。
       
@@ -1947,7 +1947,7 @@ contentSize(): SizeResult
      
 获取滚动组件内容总大小。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ehcIhzOvTzSkSYEbp4j3cg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/nLE3PssQTQylraBvlenLow/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2255,7 +2255,7 @@ getFrameNode(): FrameNode | undefined
      
 滚动到指定位置的参数选项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/FY5oAsYHTfqlrAMB2NRQTg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/McFQzM-dSKmqj-vxsAXCbg/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -2503,7 +2503,7 @@ struct ScrollExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/63sDHBeuS12MWqsUlINDMg/zh-cn_image_0000002834466949.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/_b87HL0uRtmcHf8cecNXvA/zh-cn_image_0000002810525720.gif)
     
     
      []()[]()     
@@ -2582,7 +2582,7 @@ struct NestedScroll {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/rCNX0toKQT6AMZsfb8jiKA/zh-cn_image_0000002806147194.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/wah6mkhHT6OmfRXqp0k6Xg/zh-cn_image_0000002838485653.gif)
     
     
      []()[]()     
@@ -2652,7 +2652,7 @@ struct StickyNestedScroll {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/zIGFokvSQSSeMAj-bnCs3g/zh-cn_image_0000002834386953.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/_UlXOG2JQzC8R00mOmlK2A/zh-cn_image_0000002810365726.gif)
     
     
      []()[]()     
@@ -2749,7 +2749,7 @@ struct NestedScroll {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/IZziBJPwTOORtL-lFlr8rg/zh-cn_image_0000002805987264.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/hl4y4u4NSu27fNb_bbTAPA/zh-cn_image_0000002838525625.gif)
     
     
      []()[]()     
@@ -2787,7 +2787,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/jEWsGcnKT-iC9Dn-xDxwdQ/zh-cn_image_0000002834466951.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/JFRkAzvvQpWXGEcAE1sbzA/zh-cn_image_0000002810525722.gif)
     
     
      []()[]()     
@@ -2874,7 +2874,7 @@ struct ListExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/2AtBUEAhR2CXIbGF_ZL0Ow/zh-cn_image_0000002806147196.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/CywB7U0wQkGYe0GLC1IQSg/zh-cn_image_0000002838485655.gif)
     
     
      []()[]()     
@@ -2916,7 +2916,7 @@ struct ScrollExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/4xY0wByASbKr3LwTnmxJFg/zh-cn_image_0000002834386955.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/hwZ736Y9R8aeMbguoWf0zA/zh-cn_image_0000002810365728.gif)
     
     
      []()[]()     
@@ -2954,7 +2954,7 @@ struct ScrollExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/sjrLDovFSu6VXEpFCVk0pg/zh-cn_image_0000002805987266.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/dNPIaaenRE2mgIwawNHhgA/zh-cn_image_0000002838525627.gif)
     
     
      []()[]()     
@@ -2990,7 +2990,7 @@ struct EnablePagingExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/z2ltLjCPTgOJ5y3td0AluA/zh-cn_image_0000002834466953.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/qh8r791USdyfh2lruC9FEg/zh-cn_image_0000002810525724.gif)
     
     
      []()[]()     
@@ -3055,7 +3055,7 @@ struct StickyNestedScroll {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ngJK5JKtSjCLGwAh_cClHQ/zh-cn_image_0000002806147200.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Tl842wk6Tt28KA5cYQe01w/zh-cn_image_0000002838485657.gif)
     
     
      []()[]()     
@@ -3093,7 +3093,7 @@ struct ScrollZoomExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/sLfu-3MdRdaPhqMfgQm4uA/zh-cn_image_0000002834386957.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/SVuFtia4Spq_k5cXpaQqOQ/zh-cn_image_0000002810365730.gif)
     
     
      []()[]()     
@@ -3170,7 +3170,7 @@ struct ScrollExample1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/TdOWZxk6QL6OcHa4MCG-5w/zh-cn_image_0000002805987268.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/ZtuE7b7GRsOSSIBACqsgyQ/zh-cn_image_0000002838525629.gif)
     
     
      []()[]()     

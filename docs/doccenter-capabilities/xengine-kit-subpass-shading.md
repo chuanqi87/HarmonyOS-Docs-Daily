@@ -10,11 +10,11 @@
  
 图1 Forward+读取过程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/sC_CMDJMR1es0f3q9uP9oA/zh-cn_image_0000002834385923.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/ANhlELekTGG8hngVi6NeqA/zh-cn_image_0000002810364706.png)
  
 图2 Subpass Shading读取过程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/N-RPZpQ7SwaeBd1uPt_KPA/zh-cn_image_0000002805986236.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/quvo-PQsSpeeC0Pk52OfKw/zh-cn_image_0000002838524603.png)
   
 []()[]()
 #### 约束与限制

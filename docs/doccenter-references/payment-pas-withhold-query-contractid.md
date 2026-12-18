@@ -81,7 +81,7 @@ Request Path
      []()[]()     
 #### 请求示例
      
-```json
+```http
 GET /api/v2/contract/sign/contracts/{contractId} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth:
@@ -148,7 +148,7 @@ Response Body
      []()[]()     
 #### 响应示例
      
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

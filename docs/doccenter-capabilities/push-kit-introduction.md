@@ -41,7 +41,7 @@ Push Kit通过提供系统级长连接，实现即使应用进程不存在，也
      
 推送消息指的是应用通过Push Kit发送的，在华为终端设备上显示的通知消息。显示场景主要包括通知中心、锁屏、横幅、桌面图标角标与通知图标。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/zxGTfrPJTSyKurvZV3iblw/zh-cn_image_0000002834386319.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/_ctzQczVQnqMXayWXjKh1Q/zh-cn_image_0000002810365098.jpg)
      
 有关各场景的详细说明请参见[通知提示场景](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/system-features-notification-0000001793074217#section162699204401)。
     
@@ -111,7 +111,7 @@ MDM消息用于设备管理场景，支持向终端设备下发管理指令。MD
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/sVy6zY37RX-yP6vcRfdfGw/zh-cn_image_0000002805986630.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/HyzUVHGqRTO70lCrT9A55A/zh-cn_image_0000002838524997.png)
      
 使用Push Kit的主要业务流程如下：
      
@@ -171,7 +171,7 @@ Push Kit致力于提供安全可靠的系统级消息发送通道，保障消息
      
 在终端设备网络条件良好且不拥堵情况下，Push Kit将使用智能推送策略以减少推送消息的时延。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0Ndf0OP8QXeMPXX6M4LOjQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/wYvwPxLdSqWbkEnNr-aoaQ/note_3.0-zh-cn.png)       
        
 为降低对用户的打扰，系统会学习用户的行为习惯，预测用户的睡眠时间，在用户睡眠期间实施消息管控。在此期间Push Kit将暂时缓存该时间段内收到的消息（应用内通话或category=VoIP的消息除外）。用户结束睡眠后，Push Kit会将消息重新投递到对应设备。
       
@@ -209,7 +209,7 @@ Push Kit致力于提供安全可靠的系统级消息发送通道，保障消息
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/LVbtsRlnRFWfmJFlsEei9w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/P5Vb13AXQwO1Px4pvYKu7w/note_3.0-zh-cn.png)       
        
 终端设备连接的推送服务器的IP是动态分配的，无法通过配置IP白名单方式放行。建议连接不受限的网络或放通以上端口。
       
@@ -227,7 +227,7 @@ Push Kit当前[支持的设备](#支持的设备)中Wearable设备支持的国�
      
 Push Kit相关能力支持Phone、Tablet、PC/2in1、Wearable、TV、Car设备。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/80d2lLaMQZOzlIVesf1tiw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/aqleK0aPQmWsaGSIIBM0Xg/note_3.0-zh-cn.png)       
        
 Wearable设备仅在有网且独立使用场景下支持，在连接手机场景下不支持。
       

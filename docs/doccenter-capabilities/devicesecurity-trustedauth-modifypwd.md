@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/k4kEXshQQQ2FnVcMQCtDqA/zh-cn_image_0000002806145696.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/tD-IDwDbRSq2-cR9LEyDTQ/zh-cn_image_0000002838484167.jpg)
     
     
      []()[]()     
@@ -43,11 +43,11 @@
      
 图1 旧密码认证
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/KcrvTr2tSiSiWEQT5-FV-w/zh-cn_image_0000002834385453.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/u76xtiO9S36vZOvGmLjdZg/zh-cn_image_0000002810364240.png)
      
 图2 新密码设置
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/xeIxhEgMROy8N_gdF3ogWw/zh-cn_image_0000002805985764.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/kZ_EEOHsTlGe52LZ2NHa0Q/zh-cn_image_0000002838524137.png)
     
     
      []()[]()     

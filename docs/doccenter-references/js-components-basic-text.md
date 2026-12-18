@@ -4,7 +4,7 @@
 # text
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/FsD38VjxRI2ufge97JVsXQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/LGrIIF_dSTaGEq9R9laCXw/note_3.0-zh-cn.png)      
       
        
 -         
@@ -181,7 +181,7 @@ normal7+：默认的行高。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/k3I-cQb7ToOCWVjPfRkLMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/h6ClUCN9RreicxNhNbAQQA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -286,4 +286,4 @@ text组件说明：不支持text内同时存在文本内容和span子组件，�
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/PstIOY7ERJqqQ2lRzhE3aQ/zh-cn_image_0000002834467571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/vcm92tmTQjq07jmQdmfv0A/zh-cn_image_0000002810526340.png)

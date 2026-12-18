@@ -1233,6 +1233,8 @@ FIDO2_ErrorCode HMS_FIDO2_authenticate (const FIDO2_CredentialRequestOptions opt
  
 起始版本： 6.0.0(20)
  
+资源释放： HMS_FIDO2_PublicKeyAssertionCredential_Destroy {publicKeyAssertionCredential}
+ 
 参数:
   
 
@@ -1315,6 +1317,8 @@ FIDO2_ErrorCode HMS_FIDO2_getClientCapability (FIDO2_CapabilityArray ** capabili
  
 起始版本： 6.0.0(20)
  
+资源释放： HMS_FIDO2_CapabilityArray_Destroy {capability}
+ 
 参数:
   
 
@@ -1342,6 +1346,8 @@ FIDO2_ErrorCode HMS_FIDO2_getPlatformAuthenticator (FIDO2_AuthenticatorMetadataA
 获取支持的平台身份认证器列表。
  
 起始版本： 6.0.0(20)
+ 
+资源释放： HMS_FIDO2_AuthenticatorMetadataArray_Destroy {authenticators}
  
 参数:
   
@@ -1492,6 +1498,8 @@ FIDO2_ErrorCode HMS_FIDO2_register (const FIDO2_CredentialCreationOptions option
 申请权限： ohos.permission.ACCESS_FIDO2_ONLINEAUTH
  
 起始版本： 6.0.0(20)
+ 
+资源释放： HMS_FIDO2_PublicKeyAttestationCredential_Destroy {publicKeyAttestationCredential}
  
 参数:
   

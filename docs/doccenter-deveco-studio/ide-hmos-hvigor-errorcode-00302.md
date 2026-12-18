@@ -212,7 +212,7 @@ File XXX exports an invalid plugin XXX with invalid order return XXX. Must retur
 
 错误信息
  
-File XXX exports an invalid plugin XXX  whose name XXX duplicate with other plugins. Please rename this plugin.
+File XXX exports an invalid plugin XXX whose name XXX duplicate with other plugins. Please rename this plugin.
  
 错误描述
  

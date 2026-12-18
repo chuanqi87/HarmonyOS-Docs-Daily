@@ -6,7 +6,7 @@
     
 鼠标事件用于监听组件上的鼠标点击、移动等交互，可获取鼠标按键、动作、坐标、历史点等事件信息，适用于需要处理鼠标交互、绘制轨迹、手势识别或优化输入响应体验的场景。在鼠标的单个动作触发多个事件时，事件的顺序是固定的，鼠标事件默认冒泡。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/lUzAIJKRRGW23UURNQjR9g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/-ZZZO5KIS1WDjMhTBOGydQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -68,7 +68,7 @@ onMouse(event: (event: MouseEvent) => void): T
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
           | x          | number          | 否          | 否          |           
-鼠标位置在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的X坐标。
+鼠标位置在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的X坐标。
           
 单位：vp
           
@@ -76,7 +76,7 @@ onMouse(event: (event: MouseEvent) => void): T
                  
         
           | y          | number          | 否          | 否          |           
-鼠标位置在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的Y坐标。
+鼠标位置在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的Y坐标。
           
 单位：vp
           
@@ -482,7 +482,7 @@ struct MouseEventExample {
      
 鼠标点击时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/a8jBkRwMRVuiSdYa16uCcQ/zh-cn_image_0000002805987070.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Dd2yIwFlR5uFrv3MPfS34Q/zh-cn_image_0000002838525433.gif)
     
     
      []()[]()     
@@ -567,4 +567,4 @@ struct GetCurrentLocalPositionExample {
      
 鼠标触发事件时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/X2v3sIYzTM6UUgCe-Spaig/zh-cn_image_0000002834466755.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/QLajoBEkR8C0rUOjfw9Hrg/zh-cn_image_0000002810525530.gif)

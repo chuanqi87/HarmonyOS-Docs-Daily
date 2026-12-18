@@ -9,7 +9,7 @@
 []()[]()
 #### 运作机制
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/8GPAhNAISlS47DXyN8QVog/zh-cn_image_0000002806145928.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/BaJPEvkqRLegE4ksbiR9FQ/zh-cn_image_0000002838484399.png)
  
 
 - 
@@ -79,7 +79,7 @@ UIAbility B（投屏内容）
 - 
 UIAbility A创建AVSession, 获取可用扩展屏投播设备并注册监听。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/cjoJjJAzT9-kddCcpytAXA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/lHXlTSWUQI-vOS9rPDy9GQ/note_3.0-zh-cn.png) 
   
 获取的屏幕信息CastDisplayInfo中包含屏幕ID，屏幕名称、状态以及分辨率宽度、高度基础属性，其中屏幕id 值同于[Display](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#display)的id，如需要获取更详细的信息可参考[Display获取设备信息说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetalldisplays9)。
   

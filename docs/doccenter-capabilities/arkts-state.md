@@ -10,7 +10,7 @@
     
 在阅读@State文档前，建议开发者对状态管理框架有基本的了解。建议提前阅读：[状态管理概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview)。常见问题请参考[状态管理常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-faq)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/TgJjGQqLTSKeGZDsOnbcuA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/G-phPJBARq-5DFI65YyVmg/note_3.0-zh-cn.png)      
       
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
       
@@ -81,7 +81,7 @@ API version 11及以上支持[Map](#装饰map类型变量)、[Set](#装饰set类
      
 图1 初始化规则图示
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/wOPpK7I7Rti1Jw__V09t6g/zh-cn_image_0000002834464337.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/CCNvbXkLT-6fzUQ8nWGNgw/zh-cn_image_0000002838523023.png)
     
     
      []()[]()     
@@ -259,7 +259,7 @@ struct Child {
      []()[]()     
 #### [h2]装饰简单类型的变量
      
-以下示例为@State装饰的简单类型，count被@State装饰成为状态变量，count的改变引起[Button](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-button)组件的刷新：
+以下示例为@State装饰的简单类型（string，number和boolean），count被@State装饰成为状态变量，count的改变引起[Button](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-button)组件的刷新：
      
       
 -        
@@ -293,7 +293,7 @@ struct MyComponent {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/FzTnU2-wTSKTiQ3oxLZmow/zh-cn_image_0000002806144586.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/BC51EAYYSM2oYCYCZuxQpQ/zh-cn_image_0000002810523118.gif)
     
     
      []()[]()     
@@ -362,7 +362,7 @@ struct MyComponent {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ORktj5-aTa2E8XNzztAkng/zh-cn_image_0000002834384343.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Kwvp0k7PSlOMFnauhD--kA/zh-cn_image_0000002838483053.gif)
     
     
      []()[]()     
@@ -435,13 +435,13 @@ struct ArraySample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/DIqcx0cUR52_bAJ_PboO2w/zh-cn_image_0000002805984652.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/SEz87FGHQ7q0Nfuca9VquQ/zh-cn_image_0000002810363126.gif)
     
     
      []()[]()     
 #### [h2]装饰Map类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ScUjrX6aTTO4_hhf-KjFCw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/kP-qvbMhTKaabPl2MdLNkQ/note_3.0-zh-cn.png)       
        
 从API version 11开始，@State支持Map类型。
       
@@ -506,13 +506,13 @@ struct MapSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/a9u7VMJHQJmfGz9cvHuJGQ/zh-cn_image_0000002834464339.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/UtGJIWvlQiWBzRX3FizpOA/zh-cn_image_0000002838523025.gif)
     
     
      []()[]()     
 #### [h2]装饰Set类型变量
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/hcGWkDD7R-KglkX7rmIycg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/bWtPWbP5RPaGIIybLiurqQ/note_3.0-zh-cn.png)       
        
 从API version 11开始，@State支持Set类型。
       
@@ -570,7 +570,7 @@ struct SetSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ZeA1NwMxSG6BmjgePbPRvA/zh-cn_image_0000002806144588.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/k3cfFpx3QYm7VoPN96F3jg/zh-cn_image_0000002810523120.gif)
     
     
      []()[]()     
@@ -628,7 +628,7 @@ struct DatePickerExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/bRODrg0XSJaNutdzJva7qw/zh-cn_image_0000002834384345.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/s1CdtyGlTn26aupRv1U0OA/zh-cn_image_0000002838483055.gif)
     
     
      []()[]()     
@@ -668,4 +668,4 @@ struct UnionTypeSample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/toy2iiUWTtuxf1CZvSrkTg/zh-cn_image_0000002805984654.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/viAq6Fo5S0qWlVI-ULXrHw/zh-cn_image_0000002810363128.gif)

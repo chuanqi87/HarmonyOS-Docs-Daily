@@ -6,7 +6,7 @@
     
 应用启动过程中的初始化流程可以提前进行快启初始化，快启启动的应用不再重复执行初始化流程，从而起到加速启动的作用。hyperSnapManager模块提供应用快启管理的能力，包括启用或禁用应用的快启功能、请求重新初始化应用快启、查询快启错误信息等。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/rQNZFHjhRnKhwFr2ujsN9Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/-9eMAGHmSmy2v8gL8LaRwA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 24开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -19,7 +19,7 @@
      
 图1 快启启动流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/FNtl7XlwQnGQKuXeyLddRA/zh-cn_image_0000002834466657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NBODKGthSMmmfRyt8geRlw/zh-cn_image_0000002810525436.png)
     
     
      []()[]()     
@@ -117,7 +117,7 @@ setHyperSnapEnabled(enableFlag: boolean): void
      
 启用或禁用应用的快启功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/x3i4TkdySb2mdD_Va13JLg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/JDV2eNG2QFSp_ObcFDxn1g/note_3.0-zh-cn.png)       
        
         
 - 当通过本接口启用应用快启功能时，系统最终会根据应用兼容性、资源可用性和系统策略来决定是否创建或使用快启。当通过本接口禁用快启功能时，可以保证系统不会创建快启。
@@ -227,7 +227,7 @@ getLastError(errType: HyperSnapErrorType): Promise<HyperSnapErrorInfo>
      
 获取指定场景下当前应用的最后一次快启错误信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/MXaJTrG3QX6PVhY2e7OVVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/NUFlT8IaRKmpAwrEygxnWA/note_3.0-zh-cn.png)       
        
         
 - 每个场景的错误信息独立存储，互不影响；该场景已存储的错误信息会在后续快启操作成功后被清除。

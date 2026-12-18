@@ -6,11 +6,17 @@
     
 一种线性数据结构，底层基于[ArrayBuffer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-arraybuffer)实现。且对元素数值有钳制，小于0的会被钳制为0，大于255的会被钳制为255，不同于Uint8Array的截断处理。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/7AhjFBURQKCko83SKaKGoQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/-vVh9RCHSVmSqh5DMoBuRg/note_3.0-zh-cn.png)      
       
+       
+-         
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-      
+       
+       
+-         
 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+       
+      
      
     
     
@@ -1929,7 +1935,7 @@ for (const value of iterator) {
      
 返回一个迭代器对象，用于遍历ArkTS Uint8ClampedArray中的每个元素值。迭代器遍历期间不能使用会改变ArkTS Uint8ClampedArray数组内容的方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/s2HnPVw5Qb2MclsHGD2_Hw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/6nUOXD0-TgqtJAhiEI2epw/note_3.0-zh-cn.png)       
        
 本接口不支持在.ets文件中使用。
       

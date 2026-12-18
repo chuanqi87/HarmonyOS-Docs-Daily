@@ -15,7 +15,7 @@
 import { healthService } from '@kit.HealthServiceKit';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/ogz6sIOrSz2FdeGNxsKgVA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/tc07iur1TJ6YzIpmVXT0FQ/note_3.0-zh-cn.png) 
  
 此模块为healthService子模块，需通过healthService.workout方式使用。
   
@@ -327,7 +327,7 @@ config(workoutConfig: WorkoutConfig): Promise<void>
  
 配置联动，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/KzlVMH8TSz6t1-RVj3A7_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/DqHuOzC1SEGi_hknqzHDJA/note_3.0-zh-cn.png) 
  
 该接口从API 19 Release开始，支持Wearable设备开发。
   
@@ -369,7 +369,7 @@ config(workoutConfig: WorkoutConfig): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 
  
@@ -405,7 +405,7 @@ start(): Promise<StartResult>
  
 开启联动，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/keYl790eRV2lGombv6b4Hw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/T-jsS-4oSTuOyuDanBmOWg/note_3.0-zh-cn.png) 
  
 该接口从API 19 Release开始，支持Wearable设备开发。
   
@@ -437,7 +437,7 @@ start(): Promise<StartResult>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [1009104001](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#section1009104001-联动已开启)  | Sport service busy. Workout is already started by other application. 
  
@@ -473,7 +473,7 @@ pause(): Promise<void>
  
 暂停联动，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/-VUarmCDTLimtQxN_vw2zA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Wg715a4IRKelJHFujrKT8w/note_3.0-zh-cn.png) 
  
 该接口从API 19 Release开始，支持Wearable设备开发。
   
@@ -505,7 +505,7 @@ pause(): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [1009104003](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#section1009104003-非法指令)  | Illegal command. Called when workout in ready, paused or stopped state. 
  
@@ -535,7 +535,7 @@ resume(): Promise<void>
  
 恢复联动，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/iHLs2KTkRHuPCJskhinMUQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/kM0qtFSqR52OjH4LoH7d0w/note_3.0-zh-cn.png) 
  
 该接口从API 19 Release开始，支持Wearable设备开发。
   
@@ -567,7 +567,7 @@ resume(): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [1009104003](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#section1009104003-非法指令)  | Illegal command. Called when workout in ready, sporting or stopped state. 
  
@@ -597,7 +597,7 @@ stop(): Promise<void>
  
 停止联动，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/skia3V_2SFeYhH6sYWJJjg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/j1VrfeAsQTu0ojwzC6ZC0A/note_3.0-zh-cn.png) 
  
 该接口从API 19 Release开始，支持Wearable设备开发。
   
@@ -629,7 +629,7 @@ stop(): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [1009104003](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#section1009104003-非法指令)  | Illegal command. Called when workout is not started. 
  
@@ -659,7 +659,7 @@ onData(dataType: healthStore.DataType, listener: Callback<SampleReal[]>): Promis
  
 注册指定联动运动数据监听，建议最多订阅三种类型的数据，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ke9O1RHTRhSZdGz9ktfcRg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/rsn3kQaiSye8jJhrBXJ6Iw/note_3.0-zh-cn.png) 
  
 该接口从API 19 Release开始，支持Wearable设备开发。
   
@@ -703,7 +703,7 @@ onData(dataType: healthStore.DataType, listener: Callback<SampleReal[]>): Promis
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types. 
   
@@ -736,7 +736,7 @@ onData(dataType: undefined, listener: Callback<SampleReal[]>): Promise<void>
  
 注册所有联动运动数据监听，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ilEzs591RviXwuOwvn1iVA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/3p8wqvHuSnCzOecGfE8rfQ/note_3.0-zh-cn.png) 
  
 该接口从API 19 Release开始，支持Wearable设备开发。
   
@@ -780,7 +780,7 @@ onData(dataType: undefined, listener: Callback<SampleReal[]>): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 
   
@@ -810,7 +810,7 @@ offData(dataType: healthStore.DataType, listener: Callback<SampleReal[]>): Promi
  
 取消指定联动运动数据的监听，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/-YqgyFDaTjiEqT4X9cIGLw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/MUNk5roBS6KZSq_Sr1QE_w/note_3.0-zh-cn.png) 
  
 该接口从API 19 Release开始，支持Wearable设备开发。
   
@@ -854,7 +854,7 @@ offData(dataType: healthStore.DataType, listener: Callback<SampleReal[]>): Promi
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed. 
   
@@ -884,7 +884,7 @@ offData(dataType: undefined, listener: Callback<SampleReal[]>): Promise<void>
  
 取消所有联动运动数据的监听，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gzr7yE5DTvW_t-7S7v2prw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/EYRvfvYbSGeoLEF2n_2z4Q/note_3.0-zh-cn.png) 
  
 该接口从API 19 Release开始，支持Wearable设备开发。
   
@@ -928,7 +928,7 @@ offData(dataType: undefined, listener: Callback<SampleReal[]>): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Parameter verification failed. 
   
@@ -958,7 +958,7 @@ onEvent(event: "*", listener: Callback<SampleEvent>): Promise<void>
  
 注册联动设备事件监听，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/j8ViDvFvRf66sIbH5ZgskQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/yNR1lzaRSmmzD5w5zPjyAQ/note_3.0-zh-cn.png) 
  
 上述接口调用前，需先使用[init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthstore#healthstoreinit)方法进行初始化。
   
@@ -1002,7 +1002,7 @@ onEvent(event: "*", listener: Callback<SampleEvent>): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 
   
@@ -1032,7 +1032,7 @@ offEvent(event: "*", listener: Callback<SampleEvent>): Promise<void>
  
 取消联动设备事件的监听，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/hxm750NmQm6wxT-cf6BvlQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/BiFnnY1sQRWIa7XhqCjzgg/note_3.0-zh-cn.png) 
  
 上述接口调用前，需先使用[init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthstore#healthstoreinit)方法进行初始化。
   
@@ -1076,7 +1076,7 @@ offEvent(event: "*", listener: Callback<SampleEvent>): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Parameter verification failed. 
   
@@ -1106,7 +1106,7 @@ readActivityReport(): Promise<ActivityReport>
  
 读取实时三环数据，需要DAILY_ACTIVITIES数据类型权限，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Gpby3cbnRpGhWraSXi_Ueg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/6AfbpmcWQpqhwXMVegQw-g/note_3.0-zh-cn.png) 
  
 该接口从API 19 Release开始，支持Wearable设备开发。
   
@@ -1140,7 +1140,7 @@ readActivityReport(): Promise<ActivityReport>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission denied. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [14500101](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#section14500101-服务异常)  | Service exception. 
   
@@ -1172,7 +1172,7 @@ sendData(sampleReal: SampleReal[]): Promise<void>
  
 下发融合运动数据到联动设备，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/rDXmVS8URSC0W6bh1sJeTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/kix-KrLPR2WcscUU3CF67A/note_3.0-zh-cn.png) 
  
 上述接口调用前，需先使用[init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthstore#healthstoreinit)方法进行初始化。
   
@@ -1214,7 +1214,7 @@ sendData(sampleReal: SampleReal[]): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types. 
   
@@ -1249,7 +1249,7 @@ sendEvent(event: SampleEvent): Promise<void>
  
 下发控制事件到联动设备，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/m4NNF_7KSbuXeXkKfNirtw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/S1trdulSRuKbNECjvBZghg/note_3.0-zh-cn.png) 
  
 上述接口调用前，需先使用[init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthstore#healthstoreinit)方法进行初始化。
   
@@ -1291,7 +1291,7 @@ sendEvent(event: SampleEvent): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 
   
@@ -1324,7 +1324,7 @@ getCurrentSportInfo(): Promise<SportInfo>
  
 获取运动状态，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/GZnWo4S3Sc2-eoECzVH-Tw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/kfKqks1VSq2JtNcXkEdSVA/note_3.0-zh-cn.png) 
  
 上述接口调用前，需先使用[init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthstore#healthstoreinit)方法进行初始化。
   
@@ -1354,7 +1354,7 @@ getCurrentSportInfo(): Promise<SportInfo>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. Require workout management permission.Refer to the development documentation for permission request. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
   
  
  

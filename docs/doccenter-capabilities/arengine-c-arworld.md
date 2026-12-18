@@ -27,7 +27,7 @@
         
           | [HMS_AREngine_ARSession_Configure](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arsession_configure)          | 配置[AREngine_ARSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_arsession)会话。        
         
-          | [HMS_AREngine_ARFrame_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arframe_create)          | 创建一个新的[AREngine_ARFrame](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_arframe)对象，将指针存储到中*outFrame。        
+          | [HMS_AREngine_ARFrame_Create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arframe_create)          | 创建一个新的[AREngine_ARFrame](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#arengine_arframe)对象，将指针存储到*outFrame中。        
         
           | [HMS_AREngine_ARSession_SetDisplayGeometry](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arsession_setdisplaygeometry)          | 设置显示的高和宽（以Pixel为单位）。该高度和宽度是显示视图的高度和宽度，如果不一致，会导致显示相机预览出错。        
         
@@ -301,7 +301,7 @@ CHECK(HMS_AREngine_ARCamera_GetViewMatrix(arSession, arCamera, viewMat->data(), 
 CHECK(HMS_AREngine_ARCamera_GetProjectionMatrix(arSession, arCamera, {0.1f, 100.f}, projectionMat->data(), 16));
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/PRYaxw1yR76sGau5kwk_iQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/v0btR7DxSHemymfZCck-4g/note_3.0-zh-cn.png)         
          
 这里直接获取相机的视图矩阵和相机的投影矩阵，是为了便于渲染。获取相机运动中的位姿变化，还可以调用[HMS_AREngine_ARCamera_GetPose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arcamera_getpose)函数配合[HMS_AREngine_ARPose_GetPoseRaw](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arpose_getposeraw)函数进行获取。详细可参考[获取设备当前位姿](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arengine-c-get-pose#获取设备当前位姿)。
         
@@ -374,7 +374,7 @@ for (int32_t i = 0; i < verticesSize; ++i) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Tu7V2IhsQFOf6h3Fgh0ZTQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/6J9j0L1gR1WNRb7uC9ZUYQ/note_3.0-zh-cn.png)         
          
 调用[HMS_AREngine_ARPlane_GetPolygon](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arplane_getpolygon)函数获取平面的二维顶点坐标数组格式为[x1，z1，x2，z2，...]。这些值均在平面局部坐标系的x-z平面中定义，须先调用[HMS_AREngine_ARPlane_GetCenterPose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arplane_getcenterpose)函数获取从平面的局部坐标系到世界坐标系转换的位姿数据，然后调用[HMS_AREngine_ARPose_GetMatrix](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arengine-capi-arengine#hms_arengine_arpose_getmatrix)函数将位姿数据转换成4X4的矩阵，该矩阵与局部坐标系的坐标点做乘法，可以得到局部坐标系到世界坐标系的转换。
         
@@ -451,7 +451,7 @@ CHECK(HMS_AREngine_ARHitResultList_Create(mArSession, &hitResultList));
 CHECK(HMS_AREngine_ARFrame_HitTest(mArSession, mArFrame, pixeLX, pixeLY, hitResultList));
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/JNnKzmxpTGiUFdS0-Iq8Yg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/kLJ53aw3St62Si9Jc9VJbg/note_3.0-zh-cn.png)         
          
 碰撞结果按照交点与设备的距离从近到远进行排序，存放在碰撞结果列表中。
         

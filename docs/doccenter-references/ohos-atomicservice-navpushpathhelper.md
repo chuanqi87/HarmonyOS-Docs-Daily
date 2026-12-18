@@ -6,7 +6,7 @@
     
 当跳转的目标[NavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination)在不同的hsp分包且未被主包依赖时，首次运行元服务只会下载安装主包。此时需要使用NavPushPathHelper先下载安装相应hsp分包，再将指定的[NavDestination](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination)页面信息入栈或替换当前栈顶页面，从而使[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)支持动态加载hsp分包后再跳转。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Giu3-JhESJiGfVOKqzRx0A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/NBEXL-D-SmK_7KerVEbGHg/note_3.0-zh-cn.png)      
       
 该组件从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -1023,4 +1023,4 @@ export struct PageTwo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/rU8oqPp_RqumvM7OsstdCw/zh-cn_image_0000002806147674.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/RxMlaWViTF-JaAD-e9De_g/zh-cn_image_0000002838486131.gif)

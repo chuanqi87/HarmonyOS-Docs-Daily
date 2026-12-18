@@ -382,7 +382,7 @@ struct CustomNode {
      []()[]()     
 #### 生命周期
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/R4RCktepRJ23FSZQFOesmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/1z8g9PBAS6mpd0Mo5Pq9Ig/note_3.0-zh-cn.png)       
        
 router页面的生命周期和Navigation页面的生命周期关系如下：
        
@@ -424,7 +424,7 @@ onPageHide(): void {
      
 其生命周期时序如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/0Y5eCwJcRESnN2UHBu8QBw/zh-cn_image_0000002834384551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/-mOnNVBlS7SNgFo2w0EUFQ/zh-cn_image_0000002838483261.png)
      
 Navigation作为路由容器，其生命周期承载在NavDestination组件上，以组件事件的形式开放。
      

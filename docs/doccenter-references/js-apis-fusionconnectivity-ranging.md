@@ -7,7 +7,7 @@
 本模块基于星闪技术，为应用提供设备测距功能，适用于智能防丢、近场找物、数字钥匙等需要获取设备间精确距离的场景。主要功能特性包括：
     
      
-- 支持近场链路星闪[HADM](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fusion-connectivity-terminology#hadm)测距类型，实现高精度距离测量。
+- 支持星闪[HADM](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fusion-connectivity-terminology#hadm)测距类型，实现高精度距离测量。
      
 - 支持主动测距模式，获取目标设备的距离、角度和信号强度信息。
      
@@ -47,7 +47,7 @@ isRangingSupported(): boolean
                
           | 类型          | 说明        
                       
-          | boolean          | 是否支持测距功能。true表示支持，false表示不支持。        
+          | boolean          | 是否支持测距特性。true表示支持，false表示不支持。        
              
      
      
@@ -69,12 +69,12 @@ try {
      
 getRangingCapability(): Promise<RangingCapabilitySupported>
      
-查询本端设备支持的测距能力，使用Promise异步回调。
+查询本端设备支持的测距能力类型，使用Promise异步回调。
      
       
 - 建议先使用[isRangingSupported](#rangingisrangingsupported)判断本端是否支持测距特性。仅在特性支持的情况下才能使用融合测距的功能。
       
-- 获取成功后，使用Promise异步返回测距类型是否支持。仅当[nearlinkHadm](#rangingcapabilitysupported)值为true，才可以使用[startRanging](#rangingstartranging)发起星闪[HADM](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fusion-connectivity-terminology#hadm)测距，或使用[startPassiveRanging](#rangingstartpassiveranging)启动被动测距。
+- 获取成功后，使用Promise异步返回测距能力类型是否支持。仅当[nearlinkHadm](#rangingcapabilitysupported)值为true，才可以使用[startRanging](#rangingstartranging)发起星闪[HADM](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fusion-connectivity-terminology#hadm)测距，或使用[startPassiveRanging](#rangingstartpassiveranging)启动被动测距。
      
      
 起始版本：26.0.0
@@ -91,7 +91,7 @@ getRangingCapability(): Promise<RangingCapabilitySupported>
                
           | 类型          | 说明        
                       
-          | Promise<[RangingCapabilitySupported](#rangingcapabilitysupported)>          | Promise对象，返回本端设备支持的测距类型。        
+          | Promise<[RangingCapabilitySupported](#rangingcapabilitysupported)>          | Promise对象，返回本端设备支持的测距能力类型。        
              
      
      
@@ -144,7 +144,7 @@ startRanging(params: RangingParams, callback: Callback<RangingResult>): void
         
 - 融合测距服务内部先尝试与目标设备建立连接，连接成功后进行配对和加密操作。配对时需要用户主动在设备上操作授权。如果用户拒绝授权或者超时未授权，本次测距将会停止，停止状态会通过[onRangingStateChange](#rangingonrangingstatechange)接口注册的callback通知，停止后需在应用侧主动调用[stopRanging](#rangingstopranging)接口停止测距并释放测距资源。
         
-- 连接完成后，测距服务会先查询目标设备是否支持对应的测距服务[UUID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#uuid)，确认服务支持后自动发起测距；如果在连接后，对端设备不支持测距服务[UUID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#uuid)，融合测距服务内部会主动断开与对端设备已建立的连接，并通过回调通知测距停止。
+- 连接完成后，测距服务会先查询目标设备是否支持对应的测距服务[UUID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#uuid)，确认服务支持后自动发起测距；如果在连接后，目标设备不支持测距服务[UUID](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/terminology#uuid)，融合测距服务内部会主动断开与目标设备已建立的连接，并通过回调通知测距停止。
        
 
      
@@ -155,10 +155,10 @@ startRanging(params: RangingParams, callback: Callback<RangingResult>): void
      
 起始版本：26.0.0
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/rcJsSxfCQaezFo69jLn7Rw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/IW1R1hKKSmaX8_TkzHI_xg/note_3.0-zh-cn.png)       
        
         
-- 使用测距接口前，需先通过[getRangingCapability](#ranginggetrangingcapability)确认设备支持对应的测距类型。
+- 使用测距接口前，需先通过[getRangingCapability](#ranginggetrangingcapability)确认设备支持对应的测距能力类型。
         
 - 使用星闪[HADM](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fusion-connectivity-terminology#hadm)测距时，本端设备在发起主动测距后，无法使用被动测距模式。如需使用被动测距，需先调用[stopRanging](#rangingstopranging)停止主动测距。
         
@@ -248,7 +248,7 @@ stopRanging(callback: Callback<RangingResult>, params?: RangingParams): void
      
 需与[startRanging](#rangingstartranging)配合使用，传入的callback必须与启动测距时的callback为同一引用对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/LKl-7yKZRZCKRHi8RRXbeQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/5HdvY86WRz-cv5LCLcOlNQ/note_3.0-zh-cn.png)       
        
         
 - 此方法同时释放测距占用的资源。为实现正确的资源管理，[startRanging](#rangingstartranging)测距启动后必须调用stopRanging停止测距，避免测距资源泄漏。
@@ -336,12 +336,12 @@ try {
      
 startPassiveRanging(capabilityType: RangingTypes): Promise<number>
      
-启动被动测距模式。本端设备将作为测距信标广播测距数据包，允许其他支持对应测距类型的主动测距设备发现本端设备。典型应用场景包括：本端设备作为被定位标签或防丢贴片、固定信标部署等，适用于本端需要被其他设备测量距离的场景。
+启动被动测距模式。本端设备将作为测距信标广播测距数据包，允许其他支持对应测距能力类型的主动测距设备发现本端设备。典型应用场景包括：本端设备作为被定位标签或防丢贴片、固定信标部署等，适用于本端需要被其他设备测量距离的场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/UW_Trtd8QBCdfep_8vwdEQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/jFeT-VoPQo6MIpIH79xyLg/note_3.0-zh-cn.png)       
        
         
-- 使用测距接口前，需先通过[getRangingCapability](#ranginggetrangingcapability)确认设备支持对应的测距类型。
+- 使用测距接口前，需先通过[getRangingCapability](#ranginggetrangingcapability)确认设备支持对应的测距能力类型。
         
 - 使用星闪[HADM](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fusion-connectivity-terminology#hadm)测距时，本端设备在发起被动测距后，无法使用主动测距模式。如需使用主动测距，需先调用[stopPassiveRanging](#rangingstoppassiveranging)停止被动测距。
         
@@ -433,9 +433,9 @@ try {
      
 stopPassiveRanging(handle: number, capabilityType: RangingTypes): void
      
-停止被动测距模式。根据指定的句柄和测距类型停止对应的被动测距广播，并清理相关资源。
+停止被动测距模式。根据指定的句柄和测距能力类型停止对应的被动测距广播，并清理相关资源。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/b0x0cNG5Qc-0RK2gT71ghA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/S0SBtQIFRqu9AiUE8Befvg/note_3.0-zh-cn.png)       
        
         
 - 只有[startPassiveRanging](#rangingstartpassiveranging)接口调用成功之后，才需要调用本接口停止被动测距广播。如果未调用过[startPassiveRanging](#rangingstartpassiveranging)直接调用[stopPassiveRanging](#rangingstoppassiveranging)，由于handle无效将抛出参数不符合规格错误34900054。为实现正确的资源管理，[startPassiveRanging](#rangingstartpassiveranging)启动被动测距后必须调用[stopPassiveRanging](#rangingstoppassiveranging)停止被动测距，避免测距资源泄漏。
@@ -516,7 +516,7 @@ onRangingStateChange(callback: Callback<RangingStateChangeInfo>): void
 - 被动测距场景：通过[stateInfo.handle](#rangingstatechangeinfo)标识发生状态变化的被动测距会话。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/v7HcFf6ZRZKmL-99mJIp4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ecV5JLBKS0OdODYRlHyjGw/note_3.0-zh-cn.png)       
        
         
 - 多次调用将注册多个回调，每个回调都会收到状态变化通知。
@@ -592,7 +592,7 @@ offRangingStateChange(callback?: Callback<RangingStateChangeInfo>): void
      
 注销测距状态变化回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/N2KSJbl5T9e6P9r-4aSohg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/XsqcIWdRTVqsxN3R0fRUsw/note_3.0-zh-cn.png)       
        
         
 - 该接口只有在[onRangingStateChange](#rangingonrangingstatechange)之后调用才会有效。
@@ -675,7 +675,7 @@ if (isRegistered) {
      []()[]()     
 #### RangingParams
      
-测距参数，用于指定主动测距的目标设备和测距类型。
+测距参数，用于指定主动测距的目标设备和测距能力类型。
      
 起始版本：26.0.0
      
@@ -749,7 +749,7 @@ if (isRegistered) {
      []()[]()     
 #### RangingCapabilitySupported
      
-描述设备支持的测距类型。
+描述设备支持的测距能力类型。
      
 起始版本：26.0.0
      

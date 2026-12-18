@@ -6,7 +6,7 @@
 
 组件的Z序，设置同一容器中兄弟组件的堆叠顺序。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/4dvAGzNBRf22TzyV3kYUCQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/el9a7-U1TiOvhmxWL6J1ww/note_3.0-zh-cn.png) 
  
  从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -84,11 +84,11 @@ struct ZIndexExample {
  
 Stack容器内子组件不设置zIndex时，默认按照声明顺序显示，后声明的组件会覆盖在先声明的组件上方。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/_lSOK_ouRLyOaxPPPKgJtQ/zh-cn_image_0000002806147024.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/V9ZYksgnTZaX4gQ_S0oItA/zh-cn_image_0000002838485485.png)
  
 Stack容器子组件设置zIndex后的效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/7kh-yj5pQwOmLXjnW-5wGw/zh-cn_image_0000002834386785.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Tmc4_rCfQCaYZtp8qiT8mw/zh-cn_image_0000002810365558.png)
  
   
 []()[]()
@@ -127,15 +127,15 @@ struct ZIndexExample {
  
 不点击Button修改zIndex值的效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/B733ZHGJR3255XAstmwPoA/zh-cn_image_0000002805987094.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ar50uS8MQRuoYxDdUoOQWA/zh-cn_image_0000002838525457.png)
  
 点击Button动态修改zIndex，使Text1和Text2的zIndex相等，因为在点击Button前的层级顺序上根据zIndex进行稳定排序，层级顺序不发生改变。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/TKngPSaUTW6GJwjyZVpi3Q/zh-cn_image_0000002834466779.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/WHTBFKK5QICHB7dwr6Ga-w/zh-cn_image_0000002810525554.png)
  
 点击Button动态修改zIndex，使Text2的zIndex大于Text1，层级顺序发生改变。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/KAMP4yqDSqeARRKKndDa6A/zh-cn_image_0000002806147026.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/SOLZHMpQQ7eXEeYtHHJ74Q/zh-cn_image_0000002838485487.png)
  
   
 []()[]()
@@ -173,4 +173,4 @@ struct ZIndexExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/TkV3CS5aTgG-ECvLJpMi8g/zh-cn_image_0000002834386787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/av0_yIbnReKpuLP4Zqa0SA/zh-cn_image_0000002810365560.png)

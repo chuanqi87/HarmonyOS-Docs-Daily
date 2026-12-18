@@ -224,7 +224,7 @@
           
 本接口通过[RenderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode)实现三方框架的接入，仅支持[ARKUI_NODE_CUSTOM](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#arkui_nodetype)接入无障碍服务，可以实现无障碍控件树获取能力。
           
-不支持多线程并发，由三方框架保证调用时的线程安全。
+不支持多线程并发，由三方框架保证调用时的线程安全，请确保在UI主线程调用此方法。
                  
         
           | [int32_t OH_ArkUI_Accessibility_BindExportTree(ArkUI_NodeHandle owner, int64_t bindId, ArkUI_NodeHandle exportedRoot)](#oh_arkui_accessibility_bindexporttree)          |           
@@ -619,7 +619,7 @@ ArkUI_AccessibilityElementInfo* OH_ArkUI_AddAndGetAccessibilityElementInfo(ArkUI
      
 在指定的list中增加element成员，并返回element结构。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/eGstKpkGTmSy5zgeJKQOoQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/iLhx4bNgQeK3N9WjUC9g1A/note_3.0-zh-cn.png)       
        
 该接口返回的ArkUI_AccessibilityElementInfo对象由传入的ArkUI_AccessibilityElementInfoList统一管理，生命周期与list绑定，不需要单独调用OH_ArkUI_DestoryAccessibilityElementInfo释放。
       
@@ -659,7 +659,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetElementId(ArkUI_AccessibilityElement
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置无障碍元素的唯一标识（elementId）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/d0n0UMRRThSWckQJVFKIZg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/e5uU0hv2TvSYepUDotmjvw/note_3.0-zh-cn.png)       
        
         
 - elementId是无障碍组件树中节点的唯一标识，用于无障碍服务定位和引用特定节点。无障碍服务查找节点信息、执行操作和移动焦点时均依赖此标识。
@@ -711,7 +711,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetParentId(ArkUI_AccessibilityElementI
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置父节点的无障碍编号（parentId）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/OqojM2eWRI2_c9A41TqzRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/vmm1QrmMSeKIaarhDLATHw/note_3.0-zh-cn.png)       
        
         
 - parentId用于构建无障碍组件树的层级关系，标识当前节点的父节点。无障碍服务在遍历节点树、查找兄弟节点时依赖父子关系。
@@ -763,7 +763,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetComponentType(ArkUI_AccessibilityEle
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置组件类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/HSXQbLj6SkGZP2vCKyfk8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/JaUJJjaITeCVK0VXAi_yCA/note_3.0-zh-cn.png)       
        
         
 - componentType用于标识无障碍节点的组件类型，如Button、Text、Image、List。
@@ -815,7 +815,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetContents(ArkUI_AccessibilityElementI
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置组件文本内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/cCzWhY8QR-CTdV5QywTprw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/cs_Q4i_dS8OrknNsco65ww/note_3.0-zh-cn.png)       
        
         
 - contents是组件的主要文本内容，无障碍辅助应用会将其作为主要播报内容朗读给用户。
@@ -873,7 +873,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetHintText(ArkUI_AccessibilityElementI
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置提示文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/FSw-VmknTKSv9i5W9L0zjQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/hK_wKu4mSBSDqiE8r-x0MA/note_3.0-zh-cn.png)       
        
         
 - hintText用于为组件提供辅助说明，通常用于可编辑组件的占位提示文本（例如输入框）。无障碍辅助应用在组件处于提示状态（isHint为true）时，会朗读hintText代替contents。例如，当输入框为空时显示的占位文本“请输入用户名”，应通过hintText传递。
@@ -925,7 +925,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetAccessibilityText(ArkUI_Accessibilit
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置无障碍专用的替代文本。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/eqgXfVSmS4SRX2Hx9MAx7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/IE_LoZ5hQZGmwFGF1fJbMw/note_3.0-zh-cn.png)       
        
         
 - accessibilityText是无障碍专用的替代文本，用于覆盖contents提供给无障碍辅助应用的内容。
@@ -979,7 +979,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetAccessibilityDescription(ArkUI_Acces
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置无障碍描述信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/i9m7VdS_TWSGs8EOSWS1yQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/B6XFnLvrS0C3kpgh5iYEXA/note_3.0-zh-cn.png)       
        
         
 - accessibilityDescription用于为组件提供额外的无障碍描述信息。
@@ -1031,7 +1031,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetChildNodeIds(ArkUI_AccessibilityElem
      
 设置[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)的子节点数量和子节点ID集合。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/1waUh5nNSbuHMfILffKhdA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/BlwY6JTMS_qz_OeYcFEfjA/note_3.0-zh-cn.png)       
        
         
 - childNodeIds用于构建无障碍组件树的父子关系，标识当前节点的所有直接子节点。无障碍服务通过childNodeIds遍历子节点来获取完整的无障碍树结构。
@@ -1087,7 +1087,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetOperationActions(ArkUI_Accessibility
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置组件支持的无障碍操作列表。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/P1xBj1BaR9qetkhYtLhjmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/pNTFRMKWTQueze_3k8qMrA/note_3.0-zh-cn.png)       
        
 operationActions用于设置组件支持的无障碍操作集合，每次调用本接口将替换之前设置的所有操作动作（覆盖式更新，非追加）；operationCount必须大于0，且operationActions数组中至少包含operationCount个有效元素。建议根据组件的交互属性注册对应的action类型：可点击组件应包含ARKUI_ACCESSIBILITY_NATIVE_ACTION_TYPE_CLICK，可长按组件应包含ARKUI_ACCESSIBILITY_NATIVE_ACTION_TYPE_LONG_CLICK。
       
@@ -1135,7 +1135,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetScreenRect(ArkUI_AccessibilityElemen
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置组件在屏幕上的矩形区域。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/x7WR9EXeT5OoQ4V3G3YK5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/DTQtjx_JQY2ab9Tv1sDxzA/note_3.0-zh-cn.png)       
        
         
 - screenRect定义了组件在屏幕上的位置和大小，以像素为单位。无障碍服务使用screenRect进行焦点高亮绘制、触摸目标定位和元素可见性判断。
@@ -1189,7 +1189,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetCheckable(ArkUI_AccessibilityElement
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置是否可勾选。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/gYNzZWpsQgmU-jZ7k8k6Uw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/s56XwLcKSgOangd7xXCaMw/note_3.0-zh-cn.png)       
        
         
 - 适用于具备可勾选语义的组件（例如ArkUI的[CheckBox](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-checkbox)、[Toggle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-toggle)、[Radio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-radio)）。
@@ -1241,7 +1241,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetChecked(ArkUI_AccessibilityElementIn
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置当前的勾选状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/voxBZwNsStumjsUVYc0V6w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/2H1CuwwITqWFsCHmRF6MSw/note_3.0-zh-cn.png)       
        
         
 - 无障碍辅助应用会根据checked状态播报“已勾选”或“未勾选”。本接口仅设置勾选状态，不会自动设置checkable属性。
@@ -1293,7 +1293,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetFocusable(ArkUI_AccessibilityElement
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置是否可聚焦。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/rp2edW7SSTmyFYKt2Xg4XQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/EMaZsMwnR1qTBwjiiPgtPg/note_3.0-zh-cn.png)       
        
         
 - 适用于可聚焦的交互组件（例如ArkUI的[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)、[Button](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-button)）。
@@ -1347,7 +1347,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetFocused(ArkUI_AccessibilityElementIn
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置是否已聚焦。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/o7zeym4tTWWEhFl32Qk6Dg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/O0f2iz_1Qwmx5Pp0qdbnEQ/note_3.0-zh-cn.png)       
        
         
 - 无障碍辅助应用在获焦时会播报当前焦点元素的信息。
@@ -1399,7 +1399,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetVisible(ArkUI_AccessibilityElementIn
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置组件是否在屏幕上可见。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/5lzaQutGRpGJJYnOJQ-Vxg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Wni9SmEySS223ZFnigoy2g/note_3.0-zh-cn.png)       
        
         
 - 无障碍辅助应用等辅助应用在遍历节点时，默认会跳过isVisible为false的节点，不会对这些节点聚焦或播报。对于因滚动而暂时不在可视区域的组件，建议设置isVisible为false。
@@ -1449,7 +1449,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetAccessibilityFocused(ArkUI_Accessibi
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置当前的无障碍辅助焦点状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/5Gsgv0AzT5GCzE9nEoswSA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/IglfOKh4SUywhRPqykwAjw/note_3.0-zh-cn.png)       
        
         
 - 当用户通过辅助应用的焦点移动操作浏览界面时，被聚焦的节点accessibilityFocused应为true。
@@ -1503,7 +1503,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetSelected(ArkUI_AccessibilityElementI
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置是否处于选中状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/-4QDEnIZSSu0qVrVKMIOlw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/j0pPqHcBSyq45xizmmhVhw/note_3.0-zh-cn.png)       
        
         
 - 适用于具备选中语义的组件（例如ArkUI的[Tab](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)、[ListItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-listitem)）。
@@ -1555,7 +1555,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetClickable(ArkUI_AccessibilityElement
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置是否支持点击操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/1yBmVvmCTuamKVF6Sho4wg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/xIdZAnc0QfKA9r8-ZMSDRA/note_3.0-zh-cn.png)       
        
         
 - 无障碍辅助应用会向用户提示该组件可点击，用户可通过辅助应用执行点击操作时，系统会通过[ArkUI_AccessibilityProviderCallbacks](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityprovidercallbacks)中的executeAccessibilityAction回调通知三方框架。
@@ -1607,7 +1607,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetLongClickable(ArkUI_AccessibilityEle
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置是否支持长按操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/7-66Cy73R82eSRjEw9vSzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/i8RVUGPBTx60ZMacLDuCTg/note_3.0-zh-cn.png)       
        
         
 - 无障碍辅助应用会向用户提示该组件支持长按，用户可通过辅助应用执行长按操作时，系统会通过[ArkUI_AccessibilityProviderCallbacks](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityprovidercallbacks)中的executeAccessibilityAction回调通知三方框架。
@@ -1659,7 +1659,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetEnabled(ArkUI_AccessibilityElementIn
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置组件是否处于启用状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/pLxEkYmwQXWX99O7pqqUsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/WIMyipz_RHereH8sz1iJgg/note_3.0-zh-cn.png)       
        
         
 - 当isEnabled为false时，无障碍辅助应用会播报“已禁用”或“不可用”，提示用户该组件当前不可交互。
@@ -1713,7 +1713,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetIsPassword(ArkUI_AccessibilityElemen
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置是否为密码输入框。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/NWNeIKPhRXmn1mWdanKXNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/kZg84jfXT3-4Z7sVrpGn_w/note_3.0-zh-cn.png)       
        
         
 - 当isPassword为true时，无障碍辅助应用不会朗读具体的密码字符内容，而是播报“密码框”或“已输入密码”等替代提示，以防止密码被朗读泄露。
@@ -1765,7 +1765,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetScrollable(ArkUI_AccessibilityElemen
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置是否支持滚动操作。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7UDLWH9rQeS70TJORiYJOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/r1YRSVPmSVW5FwU3EiM9xg/note_3.0-zh-cn.png)       
        
         
 - 适用于支持内容滚动的容器组件（例如ArkUI的[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)、[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)）。
@@ -1817,7 +1817,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetEditable(ArkUI_AccessibilityElementI
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置文本内容是否可编辑。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/imcHU-KpTQKwgeZ9Scfzsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/4a9a2sirRxOOz-glbZ5SmQ/note_3.0-zh-cn.png)       
        
         
 - editable表示该组件的文本内容是否可以被用户编辑，适用于[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)、[TextArea](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textarea)等可编辑文本组件。
@@ -1871,7 +1871,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetIsHint(ArkUI_AccessibilityElementInf
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置是否处于提示文本状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ZmK9bF2ARYODzj40VXdARw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/MRb2Jy16SZORpsviz7Bi2A/note_3.0-zh-cn.png)       
        
         
 - 当isHint为true时，无障碍辅助应用会朗读hintText（提示文本，通过[OH_ArkUI_AccessibilityElementInfoSetHintText](#oh_arkui_accessibilityelementinfosethinttext)设置）而非contents（主文本内容，通过[OH_ArkUI_AccessibilityElementInfoSetContents](#oh_arkui_accessibilityelementinfosetcontents)设置）。
@@ -1925,7 +1925,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetRangeInfo(ArkUI_AccessibilityElement
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置范围值信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/r7AVKu1ZQlegKh20err3ug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/djHhEAORQAiMFqGZmd92oA/note_3.0-zh-cn.png)       
        
         
 - rangeInfo用于设置具有连续范围值的组件的当前值、最小值和最大值，适用于在连续数值范围内取值的组件（例如[Slider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-slider)、[Rating](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-rating)、[Progress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-progress)）。
@@ -1981,7 +1981,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetGridInfo(ArkUI_AccessibilityElementI
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置网格信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/fPjMUiYjT2Cn4xu_E6ut6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/B5uarxzuS06rCQqHfk4Bdg/note_3.0-zh-cn.png)       
        
         
 - gridInfo用于设置网格类容器的行数、列数和选择模式，适用于[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)、[Select](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-select)、[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)等容器组件。
@@ -2035,7 +2035,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetGridItemInfo(ArkUI_AccessibilityElem
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置网格容器中子项的属性信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/p3Ak3eH-QEqbiSfkNKobXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/hwLxY7RfTp2ULkHJYTiGAg/note_3.0-zh-cn.png)       
        
         
 - gridItem用于设置[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)组件中每个子项的属性，包括是否为标题、是否被选中、所在行列下标及跨度信息。适用于网格/列表类容器的子项（例如ArkUI的[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Flex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex)、[Select](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-select)、[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)的子项）。
@@ -2089,7 +2089,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetSelectedTextStart(ArkUI_Accessibilit
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置选中文本的起始位置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/KyLCciEBTKOb6FwvEd7qMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/hIlS20jSQh66g8yBHeJ4yw/note_3.0-zh-cn.png)       
        
         
 - selectedTextStart用于文本类可编辑组件，标记当前选中文本的起始字符索引位置（从0开始计数）。
@@ -2145,7 +2145,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetSelectedTextEnd(ArkUI_AccessibilityE
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置选中文本的结束位置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/nk0UDA8QSS64LDxbtvM9tQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/tet7_bDzQjuBHwqgzprvkQ/note_3.0-zh-cn.png)       
        
         
 - selectedTextEnd用于文本类可编辑组件，标记当前选中文本的结束字符索引位置（从0开始计数）。
@@ -2199,7 +2199,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetCurrentItemIndex(ArkUI_Accessibility
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置当前获焦或高亮子项的位置索引。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/QhOblf51TQezdZAzV6BfSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Qj3svgCJR4aqkoZg789w5g/note_3.0-zh-cn.png)       
        
         
 - currentItemIndex用于[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Select](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-select)、[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)、[Tab](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)等容器类组件，表示当前获得焦点或处于激活状态的子项在容器中的位置索引（从0开始计数）。
@@ -2253,7 +2253,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetStartItemIndex(ArkUI_AccessibilityEl
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置当前屏幕可见区域中第一个元素的位置索引。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/swltnfkSSvmvlyJFXfGsFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/h9BhQMCGTUmQywkvfJhETA/note_3.0-zh-cn.png)       
        
         
 - startItemIndex用于[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Select](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-select)、[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)、[Tab](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)等可滚动容器组件，表示当前屏幕可见区域中第一个子项的位置索引（从0开始计数）。
@@ -2305,7 +2305,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetEndItemIndex(ArkUI_AccessibilityElem
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置当前屏幕可见区域中最后一个元素的位置索引。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/NIG1MhOQTkOgu5YtfwWAIg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/LH_9dgQnRl2q-agHoH5tEw/note_3.0-zh-cn.png)       
        
         
 - endItemIndex用于[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Select](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-select)、[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)、[Tab](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)等可滚动容器组件，表示当前屏幕可见区域中最后一个子项的位置索引（从0开始计数）。
@@ -2357,7 +2357,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetItemCount(ArkUI_AccessibilityElement
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置容器中子项的总数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/tzHYSyBMSfiNAL8nQBN_bw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/nJQ7WcVsS1eNM6Z1FQGkNQ/note_3.0-zh-cn.png)       
        
         
 - itemCount用于[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Select](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-select)、[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)、[Tab](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)等容器类组件，表示容器中子项的总数量。
@@ -2411,7 +2411,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetAccessibilityOffset(ArkUI_Accessibil
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置滚动偏移量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/FTlLZZzlQA-mNEYVmByFog/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/1C6ZCnvgTqWh6O1ixCIy9A/note_3.0-zh-cn.png)       
        
         
 - offset用于可滚动类容器组件（如[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)、[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)、[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)），表示内容区相对于元素顶部坐标的滚动像素偏移量。
@@ -2465,7 +2465,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetAccessibilityGroup(ArkUI_Accessibili
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置无障碍分组。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/tMCPPAlYTlKGSwWYd-rSpw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-UryuHnLRKGlgH8Y9U4a-A/note_3.0-zh-cn.png)       
        
         
 - accessibilityGroup表示是否将该组件及其所有子组件作为一个整体对待。
@@ -2519,7 +2519,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetAccessibilityLevel(ArkUI_Accessibili
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置无障碍重要性级别。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ku6pcAf1QsemvCpgl_n1pg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/mf7WKjATSaWGslVfI2Il5w/note_3.0-zh-cn.png)       
        
         
 - accessibilityLevel用于控制组件是否被无障碍辅助服务识别，影响无障碍节点树中该节点的可见性。
@@ -2581,7 +2581,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetZIndex(ArkUI_AccessibilityElementInf
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置组件的Z序。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/md5wT0ZaSJW6JExZOJGqxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/h3qefT-7RbmQ-GfXZWyiLg/note_3.0-zh-cn.png)       
        
         
 - zIndex用于控制元素在垂直于屏幕的Z轴上的层级位置。当多个组件在屏幕上重叠时，zIndex值较大的组件会覆盖zIndex值较小的组件。
@@ -2633,7 +2633,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetAccessibilityOpacity(ArkUI_Accessibi
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置透明度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/hVKeZYD7TGSCipCaj4z1LA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/PZEEuPCXQ0CeA6xUDkeUdg/note_3.0-zh-cn.png)       
        
         
 - opacity表示组件的透明度。此属性主要供UiTest自动化测试框架使用，用于识别组件的视觉透明状态。取值范围为0到1，其中1表示完全不透明，0表示完全透明。
@@ -2683,7 +2683,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetBackgroundColor(ArkUI_AccessibilityE
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置背景色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/skgFfVHJSBmfMpjLGEW5Nw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/53EE-9BqRfSojVLXxqjaKQ/note_3.0-zh-cn.png)       
        
         
 - backgroundColor表示组件的背景颜色。此属性主要供UiTest自动化测试框架使用，用于识别组件的视觉背景色。
@@ -2735,7 +2735,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetBackgroundImage(ArkUI_AccessibilityE
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置背景图片。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/6IN-FRMSQbaM_jU6i47v2A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/S5LBEDP_QvOdX-C9cyZz7Q/note_3.0-zh-cn.png)       
        
         
 - backgroundImage表示组件的背景图片资源。此属性主要供UiTest自动化测试框架使用，用于识别组件的视觉背景图。
@@ -2785,7 +2785,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetBlur(ArkUI_AccessibilityElementInfo*
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置模糊效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/vsKI5cZFRkmC0WO8fO5eeA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/k8cCgZUCSqWTXBUUyCTWUw/note_3.0-zh-cn.png)       
        
         
 - blur表示组件的模糊效果参数。此属性主要供UiTest自动化测试框架使用，用于识别组件的视觉模糊状态。
@@ -2835,7 +2835,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetHitTestBehavior(ArkUI_AccessibilityE
      
 为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置触摸测试的响应逻辑及节点阻塞规则。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/kqLcqvpxQL2vrV68oce5Gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/CpF9aynKTP-ed63lGXJ91g/note_3.0-zh-cn.png)       
        
         
 - hitTestBehavior用于控制组件在触摸测试过程中的响应行为，决定触摸事件是否可以穿透该组件。
@@ -3249,7 +3249,7 @@ int32_t OH_ArkUI_NativeModule_GetNativeAccessibilityProvider(ArkUI_NodeHandle* n
      
 本接口通过[RenderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-rendernode)实现三方框架的接入，仅支持[ARKUI_NODE_CUSTOM](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#arkui_nodetype)接入无障碍服务，可以实现无障碍控件树获取能力。
      
-不支持多线程并发，由三方框架保证调用时的线程安全。
+不支持多线程并发，由三方框架保证调用时的线程安全，请确保在UI主线程调用此方法。
      
 起始版本： 23
      

@@ -267,17 +267,17 @@ int OH_WebSocketClient_Destroy(struct WebSocket *client)
  
 
 - 
-调用[WebSocket_OnCloseCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-websocket-type-h#websocket_onclosecallback)订阅WebSocket连接关闭事件，并在该回调函数中调用[OH_WebSocketClient_Destroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-websocket-h#oh_websocketclient_destroy)方法。
+调用[WebSocket_OnCloseCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-websocket-type-h#websocket_onclosecallback)订阅WebSocket连接关闭事件，并在该回调函数中调用[OH_WebSocketClient_Destroy()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-websocket-h#oh_websocketclient_destroy)方法。
   
 
 - 
-调用[OH_WebSocketClient_Close](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-websocket-h#oh_websocketclient_close)关闭WebSocket连接。
+调用[OH_WebSocketClient_Close()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-websocket-h#oh_websocketclient_close)关闭WebSocket连接。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/tSPUENuRQ7qfVMgGK4_egA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Z10Q4Bo8TIOOt5x0F9h7zw/caution_3.0-zh-cn.png) 
  
-确保触发[WebSocket_OnCloseCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-websocket-type-h#websocket_onclosecallback)回调后再调用该接口，否则系统内存资源被释放后可能出现socket泄露以及连接未关闭的情况。
+确保触发[WebSocket_OnCloseCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-websocket-type-h#websocket_onclosecallback)回调后再调用该接口，否则系统内存资源被释放后可能出现socket泄漏以及连接未关闭的情况。
   
 
  

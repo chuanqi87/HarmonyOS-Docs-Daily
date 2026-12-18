@@ -6,7 +6,7 @@
 
 折线绘制组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/3a30JoqMRSSmgNWkY0wd4A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/645D1EZiSNudkktrEi3OcQ/note_3.0-zh-cn.png) 
  
  该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -85,7 +85,7 @@ Polyline绘制区域，用于设置Polyline组件的宽度和高度。当需要�
 
 用于描述Polyline组件绘制属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/MbI6l9pNTSCytiO_MYA2PQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/JiWjQ6tASiKsECHbFJJAHA/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -211,7 +211,7 @@ struct PolylineExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/kWrsWcCNQZeAuVhvhXN72Q/zh-cn_image_0000002834387345.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/3tlqGCCMQ8m5IaHyJPGucg/zh-cn_image_0000002810366118.png)
  
   
 []()[]()
@@ -247,7 +247,7 @@ struct PolylineTypeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/MRYKVSzQS3CO4GxHIvQx7Q/zh-cn_image_0000002805987656.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Z9ei0K0pSlqllPGh8yrztQ/zh-cn_image_0000002838526017.png)
  
   
 []()[]()
@@ -292,4 +292,4 @@ struct PolylineModifierDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/TM3GcR4sSDW7ge0zXsBLOQ/zh-cn_image_0000002834467345.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/kw3cvBLPRRek00n532hPew/zh-cn_image_0000002810526114.png)

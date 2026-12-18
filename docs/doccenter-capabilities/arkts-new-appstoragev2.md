@@ -10,7 +10,7 @@ AppStorageV2提供应用级全局共享状态变量的能力，开发者可以�
     
 在阅读本文档前，建议提前阅读：[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#componentv2)，[@ObservedV2和@Trace](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-observedv2-and-trace)，配合阅读：[AppStorageV2-API文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#appstoragev2)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/zRdf5PnOR3a2N8lE9-PUfw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/H66nkcmFT_eyOkPD5WdM0A/note_3.0-zh-cn.png)      
       
 AppStorageV2从API version 12开始支持。
      
@@ -33,7 +33,7 @@ AppStorageV2支持应用的[主线程](https://developer.huawei.com/consumer/cn/
 - connect：创建或获取存储的数据。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/5t8YGuP4RvmfRyfxAduCvA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/fOG_4CUBQLqgfdr85zpHMA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -63,7 +63,7 @@ key建议使用有意义的值，可由字母、数字、下划线组成，长�
 - remove：删除指定key的存储数据。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/Pgq7IVwtQ_anzvge_j7jNw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/pZQSUQ4QRyOxiNSfkzbYGg/note_3.0-zh-cn.png)       
        
 删除AppStorageV2中不存在的key会报警告。
       
@@ -217,7 +217,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/WqfN143eQP6WcudqJekZFg/zh-cn_image_0000002834384439.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/85d_BcMQTuSUf-JbVvKIkA/zh-cn_image_0000002838483147.gif)
     
     
      []()[]()     
@@ -372,4 +372,4 @@ struct PageTwo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ngrhMT3mSGaO_BsvJ9f7PQ/zh-cn_image_0000002805984746.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/rHrtDUlZTmSWRl9h0W5B-Q/zh-cn_image_0000002810363220.gif)

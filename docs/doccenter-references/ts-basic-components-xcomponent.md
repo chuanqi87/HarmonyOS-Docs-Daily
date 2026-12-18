@@ -6,7 +6,7 @@
     
 提供用于图形绘制和媒体数据写入的Surface，XComponent负责将其嵌入到视图中，支持应用自定义Surface位置和大小。同时支持AI图像分析、HDR视频亮度调节、防截屏录屏隐私保护、画布自绘制等能力，适用于视频播放、相机预览、游戏渲染、图像AI识别等需要高性能自绘制和媒体内容展示的场景。具体指南请参考[自定义渲染（XComponent）文档](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-xcomponent-guidelines)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/nOj4_jsoS92yNPnZeMZh5A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Xfq7uSPQR0-TUxsGQGC1IQ/note_3.0-zh-cn.png)      
       
 该组件从API version 8 开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -107,7 +107,7 @@ XComponent(value: {id: string, type: XComponentType, libraryname?: string, contr
      
 XComponent(value: {id: string, type: string, libraryname?: string, controller?: XComponentController})
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/XhAsaQbyT8uKvSeA0cKcdQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Q-wUYxjxRKGPvQ7oWXMzRg/note_3.0-zh-cn.png)       
        
 从 API version 8开始支持，从API version 12开始废弃。建议使用[XComponent(value: {id: string, type: XComponentType, libraryname?: string, controller?: XComponentController})](#xcomponent10)替代。
       
@@ -191,7 +191,7 @@ XComponent(value: {id: string, type: string, libraryname?: string, controller?: 
      
 除支持通用属性外，还支持以下属性：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/3D0dvI-VQdC07q33eT_xrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/0SfXmTcsTCKK5oZNCJ4UVw/note_3.0-zh-cn.png)       
        
 不支持foregroundColor、obscured和pixelStretchEffect属性。API version 17及之前，type为SURFACE类型时也不支持动态属性设置、自定义绘制、背景设置（backgroundColor除外）、图像效果（shadow除外）、maskShape和foregroundEffect属性。从API version 18开始，type为SURFACE类型时，不支持的动态属性包含：background、foregroundColor、animation、gesture、priorityGesture、parallelGesture、useEffect、renderGroup、flexGrow、direction、align、useSizeType、clip、geometryTransition、bindPopup、bindMenu、bindContextMenu、bindContentCover、bindSheet、stateStyles、restoreId、onVisibleAreaChange、accessibilityGroup、obscured、reuseId、accessibilityVirtualNode。
        
@@ -237,7 +237,7 @@ true：开启AI分析；false：关闭AI分析。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/154mrLP5SFyNEiQVzHoKrw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/QGrvXNfwQLaquQqgXrf61Q/note_3.0-zh-cn.png)       
        
 仅type为SURFACE或TEXTURE时该功能有效。
       
@@ -273,7 +273,7 @@ true：开启隐私图层模式；false：关闭隐私图层模式。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/A-38-FvyTEaeuTaLtkZarw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/G8ZLLyShReCg0yLytUFl0w/note_3.0-zh-cn.png)       
        
 仅type为SURFACE时有效。
        
@@ -289,7 +289,7 @@ hdrBrightness(brightness: number)
      
 用于调整组件播放HDR视频的亮度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Cxr3M03_TZyPbh8jPDilxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GSJ_u6Y6SSyToTGK9jv4IQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -349,7 +349,7 @@ hdrBrightness(brightness: number, type?: HdrType)
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wRe4BHzkRm-bt4DucmuXYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/eCId_T6yS2anbujKlko2Qw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -427,7 +427,7 @@ AI HDR类型，使用AI算法对非HDR内容进行智能动态范围扩展，实
      
 从API version 12开始，type为SURFACE或TEXTURE时，支持[通用事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-events)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/B7hTk2XWS3O1S-nxFx75FA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ub8z7J7fSd6Ansy2aKCXkg/note_3.0-zh-cn.png)       
        
 当配置libraryname参数时，[点击事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click)、[触摸事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch)、[挂载卸载事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-show-hide)、[按键事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-key)、[焦点事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-focus-event)、[鼠标事件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-mouse-key)仅响应C-API侧事件接口。
       
@@ -443,7 +443,7 @@ onLoad(callback: OnNativeLoadCallback)
      
 Native加载完成时回调事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ZJO86Vt9Sh2YwSmtr9TJtQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ofYtxQMbRhSUo5rb2Gx7Ew/note_3.0-zh-cn.png)       
        
 仅当XComponent设置了libraryname参数时，会触发该回调；当未设置libraryname参数时，请使用[onSurfaceCreated](#onsurfacecreated12)等相关回调。
       
@@ -559,7 +559,7 @@ getXComponentSurfaceId(): string
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/uiNblyqDQwSC7tLZn0Sbpg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/LWkj276wQ2SvsaC7lRpUyg/note_3.0-zh-cn.png)       
        
 使用自定义组件节点创建XComponent组件时，因为onLoad回调触发时机早于[onSurfaceCreated](#onsurfacecreated12)，所以在onLoad回调中调用[getXComponentSurfaceId](#getxcomponentsurfaceid9)获取surfaceId会失败，建议在[onSurfaceCreated](#onsurfacecreated12)回调中获取。
       
@@ -600,7 +600,7 @@ setXComponentSurfaceSize(value: {surfaceWidth: number, surfaceHeight: number}): 
      
 设置XComponent持有Surface的宽度和高度，仅XComponent类型为SURFACE("surface")或TEXTURE时有效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/F8H27fPXTPmxEXZ7daEqkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/cdVHFmdoRGKL5ppAov5afQ/note_3.0-zh-cn.png)       
        
 从 API version 9开始支持，从API version 12开始废弃。建议使用[setXComponentSurfaceRect](#setxcomponentsurfacerect12)替代。
       
@@ -666,7 +666,7 @@ setXComponentSurfaceRect(rect: SurfaceRect): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/J8Gx4_2fSPWkfnfkz8ASuw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/Oj_VxbtbQtCfg3JTYC0JiA/note_3.0-zh-cn.png)       
        
 rect参数中的offsetX/offsetY不设置或传入异常值时，Surface显示区域相对于XComponent左上角x/y轴的偏移效果默认按照居中显示。
        
@@ -724,7 +724,7 @@ onSurfaceCreated(surfaceId: string): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/KLhbBLlETa2t02-3nn94Gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/LLrBHbXRTWSYJ22Z7kQ06A/note_3.0-zh-cn.png)       
        
 仅当XComponent组件未设置libraryname参数时，会进行该回调。
       
@@ -756,7 +756,7 @@ onSurfaceChanged(surfaceId: string, rect: SurfaceRect): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/v38b73SgSGCKOzQADs4CJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/L-Ouzd5NSx-py4mC46-AIg/note_3.0-zh-cn.png)       
        
 仅当XComponent组件未设置libraryname参数时，会进行该回调。
       
@@ -786,7 +786,7 @@ onSurfaceDestroyed(surfaceId: string): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/QhOvTkW_QtykamLWhK2_TA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/2U1jGXgPQ0a-afLANUkhtA/note_3.0-zh-cn.png)       
        
 仅当XComponent组件未设置libraryname参数时，会进行该回调。
       
@@ -804,7 +804,7 @@ startImageAnalyzer(config: ImageAnalyzerConfig): Promise<void>
      
 若该方法尚未执行完毕，此时重复调用，则会触发错误回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/a9wV0YSIR5CWzoSumnYPAA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Ot085A16Q0aLupE_OjO-nA/note_3.0-zh-cn.png)       
        
 分析类型不支持动态修改。
        
@@ -862,7 +862,7 @@ stopImageAnalyzer(): void
      
 停止AI分析功能，仅XComponent类型为SURFACE或TEXTURE时有效，须先调用[enableAnalyzer](#enableanalyzer12)和[startImageAnalyzer](#startimageanalyzer12)启用AI分析能力。调用后AI分析展示的内容将被销毁。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/O3htr11sQxOJB0hGlbD0Wg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/BI6xc2IUTVKTWA5PYORiOg/note_3.0-zh-cn.png)       
        
 在startImageAnalyzer方法未返回结果时调用本方法，会触发其错误回调。
        
@@ -900,7 +900,7 @@ setXComponentSurfaceRotation(rotationOptions: SurfaceRotationOptions): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/fqXaffCvSoKi4sHIS9xnSg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/1M3CLAFmRum5UzH5FVj5Bg/note_3.0-zh-cn.png)       
        
 rotationOptions未配置时，默认XComponent持有Surface在屏幕旋转时不锁定方向，跟随屏幕进行旋转。
        
@@ -960,7 +960,7 @@ lockCanvas(): DrawingCanvas | null
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/frTTnnBSQMG-VEBsL-fvkA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/5YK4e1aPQg2Bm6QHM8bYeA/note_3.0-zh-cn.png)       
        
 如果当前XComponent状态无法获取画布对象则将返回null。原因通常为：
        
@@ -1006,7 +1006,7 @@ unlockCanvasAndPost(canvas: DrawingCanvas): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/trXKQMEBToKg2bmdoaxdPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Q4ThRd_hTbOQyi85T80Mbw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1036,7 +1036,7 @@ setXComponentSurfaceConfig(config: SurfaceConfig): void
      
 设置XComponent创建的Surface的选项，用于设置XComponent持有的Surface在渲染时是否需要被视为不透明。当Surface绘制内容完全不透明时，可设置为不透明以提升渲染性能；当绘制内容包含透明区域时，需保持非不透明以保证透明效果正确显示。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/YBFgkCYWTGKPuRHonwhhhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/rhwVN0imS3OtqobhNc2lTQ/note_3.0-zh-cn.png)       
        
 仅当XComponent组件类型为TEXTURE或SURFACE时，本接口生效。
       
@@ -1108,7 +1108,7 @@ true：锁定方向；false：不锁定方向。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/z97r7lBCQCWY8acOtLUF7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/T4YlrgmuS5SBTVlYtgUYbA/note_3.0-zh-cn.png)       
        
 surfaceWidth和surfaceHeight属性在未调用[setXComponentSurfaceRect](#setxcomponentsurfacerect12)也未设置[border](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-border#border)和[padding](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#padding)等属性时，其取值大小为XComponent组件的大小。
        
@@ -1156,7 +1156,7 @@ true表示需要被视为不透明，false表示不需要被视为不透明。
      
 使用enableAnalyzer属性开启图像AI分析功能。可通过XComponentController控制开始、停止图像AI分析。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/XjD1DF0TSKiDa3CqP6Zycg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/7XBLJoJ9QBmStYRkMyJv-w/note_3.0-zh-cn.png)       
        
 本示例画图逻辑具体实现（和nativeRender相关的函数实现）可以参考[自定义渲染（XComponent）开发示例](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-xcomponent-guidelines#开发示例)。
       
@@ -1284,7 +1284,7 @@ struct XComponentExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Ch2I4NxSQqul09U9J6WyOA/zh-cn_image_0000002806147596.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/KSVVM51sR0a0yGXp-wLwJA/zh-cn_image_0000002838486053.gif)
     
     
      []()[]()     
@@ -1292,7 +1292,7 @@ struct XComponentExample {
      
 通过setXComponentSurfaceRotation设置Surface在屏幕旋转过程中锁定方向，不跟随屏幕进行旋转。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/prtLWgB0Rr-dkirUkh_DoQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/SwXBSPggRrONibbqOMfHJg/note_3.0-zh-cn.png)       
        
 本示例画图逻辑具体实现（和nativeRender相关的函数实现）可以参考[自定义渲染（XComponent）开发示例](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-xcomponent-guidelines#开发示例)。
       
@@ -1405,7 +1405,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/0z4VXAGwSiqkBE-NKqO2tQ/zh-cn_image_0000002834387353.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/rbMtJGlXQHeiklmwxfTahA/zh-cn_image_0000002810366126.png)
     
     
      []()[]()     
@@ -1454,7 +1454,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8mGutj6USjeLUWdmcDFvkA/zh-cn_image_0000002805987664.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/-Gh_67fSQ2iG3XXdxUa1Sw/zh-cn_image_0000002838526025.jpeg)
     
     
      []()[]()     
@@ -1462,7 +1462,7 @@ struct Index {
      
 从API version 22开始，该示例通过调用[setXComponentSurfaceConfig](#setxcomponentsurfaceconfig22)接口设置XComponent持有的Surface在渲染时是否需要被视为不透明。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/KkBXyESDQU-fJ4u0gCw69A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/5t-7FsysSrSQnoqs8ZECFg/note_3.0-zh-cn.png)       
        
 本示例画图逻辑具体实现（和nativeRender相关的函数实现）可以参考[自定义渲染（XComponent）开发示例](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-xcomponent-guidelines#开发示例)。
       
@@ -1562,4 +1562,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/HpEVv4DmROqLSTemgyxOCA/zh-cn_image_0000002834467353.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/uBIAtGJcQnibwQXAMVvtyg/zh-cn_image_0000002810526122.jpeg)

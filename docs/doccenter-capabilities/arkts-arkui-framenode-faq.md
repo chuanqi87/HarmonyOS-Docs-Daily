@@ -13,7 +13,7 @@
      
 不规范地使用[FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode)后出现[JS Crash](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jscrash-guidelines)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/QbfIL8NPRYWumG9e4od0Qg/zh-cn_image_0000002806145402.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/U3woun3wTZO5vhUaok0ygA/zh-cn_image_0000002838483873.png)
      
 解决措施
      
@@ -21,7 +21,7 @@
      
 示例代码
      
-该示例演示了FrameNode抛出[dispose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#dispose12)相关异常的场景。运行示例代码后会出现JS Crash报错，参考下方的动图，跳转至具体的报错场景，发现报错的原因是调用dispose后不能调用[getMeasuredSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getmeasuredsize12)，在本示例中，删除dispose相关代码即可正常运行。
+该示例演示了FrameNode抛出[dispose](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#dispose12)相关异常的场景。运行示例代码后会出现JS Crash报错，参考下图中的故障日志，提示报错的原因是调用dispose后不能调用[getMeasuredSize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#getmeasuredsize12)，在本示例中，删除dispose相关代码即可正常运行。
      
 ```ts
 import { NodeController, FrameNode } from '@kit.ArkUI';
@@ -50,7 +50,7 @@ struct FrameNodeTypeTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/HdWoEz7EQsa44telnIGg8Q/zh-cn_image_0000002805985468.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/75c0PAAyQK6ZeZL4UWONwA/zh-cn_image_0000002838523843.png)
     
     
      []()[]()     
@@ -60,11 +60,11 @@ struct FrameNodeTypeTest {
      
 开发者对[ArkUI_NodeHandle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-node8h)执行[disposeNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativenodeapi-1#disposenode)前，未清理节点相关的资源对象（如回调、捕获引用等），导致节点下树后高概率发生程序崩溃，崩溃原因为释放后使用（Use After Free）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/bIbYFrzaQeC6GwD3Fo1hHA/zh-cn_image_0000002834465153.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/NbwNHepIT_SFI5jdAMcUWg/zh-cn_image_0000002810523942.png)
      
 下图为此类问题的典型故障日志，日志中的Reason:Signal字段为SIGSEGV(SEGV_MAPERR)，表示崩溃地址不固定，可能提示野指针或空指针解引用。此时崩溃栈内各个栈帧基本均为系统栈，如DetachFromMainTree、~FrameNode等系统函数，此类系统函数多与disposeNode接口和节点下树析构相关。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/NrVjAeocRjOfsSxjHH9C9g/zh-cn_image_0000002806145404.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/4k6IUSzwRgSjH7Fd2TFNdw/zh-cn_image_0000002838483875.png)
      
 解决措施
      

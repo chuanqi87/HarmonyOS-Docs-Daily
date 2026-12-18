@@ -104,7 +104,7 @@ await mediaKeySystem.processKeySystemResponse(provisionResponse);
       
       
 -        
-调用[createMediaKeySession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-drm-mediakeysystem#createmediakeysession)，创建MediaKeySession实例。
+调用[createMediaKeySession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-drm-mediakeysystem#createmediakeysession-1)，创建MediaKeySession实例。
        
 创建该DRM解决方案默认内容保护级别的MediaKeySession实例。
        

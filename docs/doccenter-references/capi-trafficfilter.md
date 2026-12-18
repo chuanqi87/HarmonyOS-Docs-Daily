@@ -32,4 +32,4 @@
  | [net_trafficfilter_type.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-type-h)  | 
 声明网络流量过滤与重定向功能所需的通用类型和错误码。该头文件定义了流量过滤与重定向功能中使用的IP地址、端口、MAC地址、接口、TCP标志位、连接跟踪等匹配条件结构体，报文过滤规则、重定向规则、NFQueue配置等配置结构体，报文描述符、报文处理决策、报文复制模式以及操作返回的错误码。
  
- 适用于调用[OH_TrafficFilter_CreateRedirector](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_createredirector)或[OH_TrafficFilter_CreatePacketController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_createpacketcontroller)等接口时构造参数和解析返回值。
+ 适用于调用[OH_TrafficFilter_CreateRedirector()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_createredirector)或[OH_TrafficFilter_CreatePacketController()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-net-trafficfilter-h#oh_trafficfilter_createpacketcontroller)等接口时构造参数和解析返回值。

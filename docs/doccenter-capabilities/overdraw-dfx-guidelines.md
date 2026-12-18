@@ -25,7 +25,7 @@
 param set debug.graphic.overdraw true
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/vHQPFaslQiG_s0KQYVOIsw/zh-cn_image_0000002834465785.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/EZNYTU9ETTajnuvSNkOVAA/zh-cn_image_0000002810524572.png)
   
 
 - 
@@ -35,7 +35,7 @@ param set debug.graphic.overdraw true
 param set debug.graphic.overdraw false
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/AO2RNsx9Q4GKGNanW0i3KA/zh-cn_image_0000002806146034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/P5p3cMOpTLuvg5__mjHGhg/zh-cn_image_0000002838484505.png)
   
 
 - 
@@ -47,7 +47,7 @@ true表示开启了过度绘制功能，false则表示未开启。
 param get debug.graphic.overdraw
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/-ZXwbMNxTQqlGd6h6G8PkA/zh-cn_image_0000002834385795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/nmyuUddFQEm2EedDy2fCMA/zh-cn_image_0000002810364578.png)
   
 
  
@@ -109,7 +109,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/pm70o4jARt-B1hKNr45Mag/zh-cn_image_0000002805986106.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/d3Et9LA2QeijbIWmd1Fisw/zh-cn_image_0000002838524475.png)
  
 编译安装后打开过度绘制调试功能，应用界面如上图所示。
  

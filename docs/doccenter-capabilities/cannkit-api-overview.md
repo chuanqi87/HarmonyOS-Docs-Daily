@@ -18,7 +18,7 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
  
 图1 AscendC编程类库API示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/9iDwYjZqQzCFliHOcmf1Cg/zh-cn_image_0000002834386495.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/L5ac2QkvT4yMAjCV94A6Iw/zh-cn_image_0000002810365272.png)
  
 对于基础API，主要分为以下几类：
  
@@ -64,4 +64,4 @@ Add(dst, src1, src2, n);
  
 图2 计算API几种计算方式的特点
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/jXyfoeLrTayATGIqQfCBIQ/zh-cn_image_0000002805986804.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ixy_ikeMSbeGnPMOGX2rHw/zh-cn_image_0000002838525171.png)

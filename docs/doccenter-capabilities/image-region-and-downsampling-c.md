@@ -31,7 +31,7 @@
      
 区域解码通过设置解码参数cropRegion，指定需要解码的矩形区域。解码器仅解码该区域的数据。参数详情请参考[Image_Region](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-image-nativemodule-image-region)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/jv6SRwEDTOG7Hf5AQoW0iA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/pLhAF-boSkWmk-d12NX35Q/note_3.0-zh-cn.png)       
        
 Native C版本区域解码需使用OH_DecodingOptions_SetCropRegion接口，而非SetDesiredRegion。SetDesiredRegion接口不生效。
       
@@ -116,7 +116,7 @@ napi_value DecodeRegion(napi_env env, napi_callback_info info)
      
       
 -        
-参考[图片开发指导(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-source-c)创建OH_ImageSourceNative实例。
+参考[使用Image_NativeModule完成图片解码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-source-c)创建OH_ImageSourceNative实例。
       
       
 -        
@@ -185,7 +185,7 @@ napi_value DownsampleDecode(napi_env env, napi_callback_info info)
      
       
 -        
-参考[图片开发指导(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-source-c)创建OH_ImageSourceNative实例。
+参考[使用Image_NativeModule完成图片解码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/image-source-c)创建OH_ImageSourceNative实例。
       
       
 -        
@@ -238,6 +238,6 @@ napi_value CombinedDecode(napi_env env, napi_callback_info info)
 #### 注意事项
      
       
-- 同时设置cropRegion和desiredSize时，建议设置cropAndScaleStrategy为IMAGE_CROP_AND_SCALE_STRATEGY_CROP_FIRST，以保证解码效果一致。
+- 同时设置cropRegion和desiredSize时，需要设置cropAndScaleStrategy参数，参数值推荐设置为IMAGE_CROP_AND_SCALE_STRATEGY_CROP_FIRST，以保证解码效果一致。
       
 - 对于原始像素内存超过2GB的图片，建议使用下采样解码避免内存溢出。

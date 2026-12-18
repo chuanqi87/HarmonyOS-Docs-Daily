@@ -14,21 +14,21 @@
 -       
 点击“Wear Engine”对应的“管理”。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/_HNoJbSdRcyOxBYIleHi1A/zh-cn_image_0000002834385583.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Opy3vxrATCWs4Alkd4dzNg/zh-cn_image_0000002810364370.png)
      
      
 -       
 点击“申请Wear Engine服务”，同意协议后，进入权限申请页面。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8yrL9JYiRRWF3Lu4UeSddw/zh-cn_image_0000002805985894.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/xQt3ltrxRo-Mlk10dpb63w/zh-cn_image_0000002838524267.png)
      
      
 -       
 点击“HarmonyOS应用”并选择产品后，勾选必需申请的权限（个人开发者当前只可申请设备基础信息、消息通知两个基本的权限）。
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/4B10xFUASfi2npuBWRdSZA/zh-cn_image_0000002834465577.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/_n9uZzCnSZCknfqpWlFEZA/zh-cn_image_0000002810524366.png)
       
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/4So86V5iSxGXjLYRMzmh0w/note_3.0-zh-cn.png)        
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/9KNyq9doTQWUWB0cqOKE9Q/note_3.0-zh-cn.png)        
         
          
 -           
@@ -152,7 +152,7 @@
 - 如果应用内提供了修改授权的功能，请提供修改授权的界面截图及界面操作路径的文字描述。可选。
       
       
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/49stfve9TkGAG9yG1vG4Qw/note_3.0-zh-cn.png)        
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/sbhR_l3HRaG-AOsx_5Szuw/note_3.0-zh-cn.png)        
         
          
 -           

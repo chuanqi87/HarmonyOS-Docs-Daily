@@ -10,7 +10,7 @@ OHAudio是系统在API version 10中引入的一套C API，此API在设计上实
     
 OHAudio音频播放状态变化示意图：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Duht5ow2TJ6mAmWV-pJxVg/zh-cn_image_0000002806145880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/NbqIekcsTAqXY2W9Pl7KAw/zh-cn_image_0000002838484351.png)
     
      []()[]()     
 #### 使用入门
@@ -124,7 +124,7 @@ OH_AudioStreamBuilder_SetRendererInfo(builder, AUDIOSTREAM_USAGE_MUSIC);
 -          
 从API version 12开始推荐使用[OH_AudioRenderer_OnWriteDataCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostream-base-h#oh_audiorenderer_onwritedatacallback)用于写入音频数据。
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/nAQBCpnDSoGwipNMFGwXfg/caution_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/LWv5J8BTSoeNUuaZqLdn0w/caution_3.0-zh-cn.png)           
            
             
 -              
@@ -232,7 +232,7 @@ OH_AudioRenderer* audioRenderer;
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/rF6ovrzdQZGOt0urC8wu8w/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/bkQyNUv1Sku33tuunwVPnA/caution_3.0-zh-cn.png)         
          
 音频流控制接口执行会有耗时（例如OH_AudioRenderer_Stop接口需要播完缓存，单次执行普遍超过50ms），应避免在主线程中直接调用，以免造成界面显示卡顿。
         
@@ -274,7 +274,7 @@ OH_AudioRenderer_SetVolume(audioRenderer, volume);
      
 开发流程与普通播放（[实现音频播放](#实现音频播放)）场景一致，仅需要在步骤1创建音频流构造器时，调用[OH_AudioStreamBuilder_SetLatencyMode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setlatencymode)设置低时延模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/gauFPHGWQx6nNZA146J1wg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/CXxXq5VCTtivgn8CSvAijQ/caution_3.0-zh-cn.png)       
        
         
 - 当音频播放场景[OH_AudioStream_Usage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostream-base-h#oh_audiostream_usage)为AUDIOSTREAM_USAGE_VOICE_COMMUNICATION和AUDIOSTREAM_USAGE_VIDEO_COMMUNICATION时，不支持主动设置低时延模式，系统会根据设备的能力，决策输出的音频通路。

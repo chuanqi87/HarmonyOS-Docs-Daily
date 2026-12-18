@@ -33,7 +33,7 @@ import { fileIo } from '@kit.CoreFileKit';
   
 HDR录像的输出格式需要设置成10bit的CAMERA_FORMAT_YCRCB_P010。具体参考[setColorSpace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-colormanagement#setcolorspace12)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/h_WKvKcBTsaND9m1HKoz-g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ySR_hQedQ1qwfrFLbZRVLg/note_3.0-zh-cn.png) 
   
 预览流与录像输出流的分辨率的宽高比要保持一致，如果设置XComponent组件中的Surface显示区域宽高比为1920:1080 = 16:9，则需要预览流中的分辨率的宽高比也为16:9，如分辨率选择640:360，或960:540，或1920:1080，以此类推。
   
@@ -155,9 +155,9 @@ setColorSpaceBeforeCommitConfig(session: camera.VideoSession, isHdr: boolean): v
   
 在创建预览输出、录像输出前执行步骤2获取配置项，提交会话配置前执行步骤6设置色彩空间，提交会话配置后执行步骤4设置视频防抖，其余流程按照正常录像流程开发。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/jO1pEgm0RT-ryqMfxWh_jA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/u3Plglf0RqqeY2kMG5k77Q/note_3.0-zh-cn.png) 
   
-如需在提交会话配置后，设置视频防抖模式和色彩空间，为避免相机输出流配置异常，请先通过[setVideoStabilizationMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-stabilization#setvideostabilizationmode11)方法4. 设置视频防抖后，再通过[setColorSpace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-colormanagement#setcolorspace12)方法完成6.设置色彩空间。
+如需在提交会话配置后，设置视频防抖模式和色彩空间，为避免相机输出流配置异常，请先通过[setVideoStabilizationMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-stabilization#setvideostabilizationmode11)方法4.设置视频防抖后，再通过[setColorSpace](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-colormanagement#setcolorspace12)方法完成6.设置色彩空间。
   
 
      

@@ -13,7 +13,7 @@
      
 图1 主轴为水平方向的Flex容器示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/-lhA1XuxQrK1gLXuoB6Hmg/zh-cn_image_0000002805984880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/aghJS1s0TUuv0wL0sPV6TA/zh-cn_image_0000002810363356.png)
     
     
      []()[]()     
@@ -37,7 +37,7 @@
      
 图2 弹性布局方向图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/v5AbNZ1dQDme7hIFPIf9Tw/zh-cn_image_0000002834464567.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2G_PB6DLTwW4dp0DEQvCjw/zh-cn_image_0000002838523255.png)
      
       
 -        
@@ -55,7 +55,7 @@ Flex({ direction: FlexDirection.Row }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/WENOYwwxREm6-XXeByc1og/zh-cn_image_0000002806144818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ISvmmEHTRCWODlcgPYtQtw/zh-cn_image_0000002810523352.png)
       
       
 -        
@@ -73,7 +73,7 @@ Flex({ direction: FlexDirection.RowReverse }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/4LrKAJQiRly_vYqdBW6n1Q/zh-cn_image_0000002834384575.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/XfxA6-v3TECZTysrU8CVzQ/zh-cn_image_0000002838483285.png)
       
       
 -        
@@ -91,7 +91,7 @@ Flex({ direction: FlexDirection.Column }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/L6n2UDPgTjGfQLu6y5WlNw/zh-cn_image_0000002805984882.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/8LTOSQ7oSNO-EZT2i0I33Q/zh-cn_image_0000002810363358.png)
       
       
 -        
@@ -109,7 +109,7 @@ Flex({ direction: FlexDirection.ColumnReverse }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/yTQc2TaeRsOrE8v_80Ge7w/zh-cn_image_0000002834464569.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/mO2C7kfWTa2vPeKYWR2kJA/zh-cn_image_0000002838523257.png)
       
      
     
@@ -134,7 +134,7 @@ Flex({ wrap: FlexWrap.NoWrap }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/294VCZRdSEy-BiisPIR9Yg/zh-cn_image_0000002806144820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/AYgaHxNfQJWDLrHe3o5wBQ/zh-cn_image_0000002810523354.png)
       
       
 -        
@@ -151,7 +151,7 @@ Flex({ wrap: FlexWrap.Wrap }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/l4k0JU2LS72DVijHW9bAKw/zh-cn_image_0000002834384577.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/iZhfoz_jTXO6gsYqKNSIlg/zh-cn_image_0000002838483287.png)
       
       
 -        
@@ -168,7 +168,7 @@ Flex({ wrap: FlexWrap.WrapReverse }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Slii7l7zQgKL3HB4Dd4KJA/zh-cn_image_0000002805984884.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/57ZWzNATS6-7gWFmSj69ig/zh-cn_image_0000002810363360.png)
       
      
     
@@ -178,7 +178,7 @@ Flex({ wrap: FlexWrap.WrapReverse }) {
      
 通过[justifyContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-flex#flexoptions对象说明)参数设置子元素在主轴方向的对齐方式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/pdZDKmYcRYWqlFhJ6Gqc6w/zh-cn_image_0000002834464571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/mc-yohesTn-e9Jt6z8eNGQ/zh-cn_image_0000002838523259.png)
      
       
 -        
@@ -195,7 +195,7 @@ Flex({ justifyContent: FlexAlign.Start }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/ZUD3PMVsRHm_u08Qch1lkw/zh-cn_image_0000002806144822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/vz0eBdY_SLCFovcOu98PsA/zh-cn_image_0000002810523356.png)
       
       
 -        
@@ -212,7 +212,7 @@ Flex({ justifyContent: FlexAlign.Center }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/rBXKt9ozQqGGMAJirZ6g0Q/zh-cn_image_0000002834384579.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/0CUIjwYyQvGjt_didwvOsA/zh-cn_image_0000002838483289.png)
       
       
 -        
@@ -229,7 +229,7 @@ Flex({ justifyContent: FlexAlign.End }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/PPE1sbc_QlSFIXmT3oXKSA/zh-cn_image_0000002805984886.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/PvFa8SoaQZir2yWAbk25pA/zh-cn_image_0000002810363362.png)
       
       
 -        
@@ -246,7 +246,7 @@ Flex({ justifyContent: FlexAlign.SpaceBetween }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/utHZT3cfSca_etnz5XR8lg/zh-cn_image_0000002834464573.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/zLcLSYH9SVK0DwVHbbN58w/zh-cn_image_0000002838523261.png)
       
       
 -        
@@ -263,7 +263,7 @@ Flex({ justifyContent: FlexAlign.SpaceAround }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Jzk8BxruQhqEXAqy1szSTQ/zh-cn_image_0000002806144824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Jk3fKCcfTRGz26IdQZLl8g/zh-cn_image_0000002810523358.png)
       
       
 -        
@@ -280,7 +280,7 @@ Flex({ justifyContent: FlexAlign.SpaceEvenly }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/fLjW37jlT9GjyMJ6ZttwLw/zh-cn_image_0000002834384581.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/jHvKCh1yT6iW7LygPsaM4w/zh-cn_image_0000002838483291.png)
       
      
     
@@ -311,7 +311,7 @@ Flex({ alignItems: ItemAlign.Auto }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Eo7Z_mfcRASL0c_YzF6u4A/zh-cn_image_0000002805984888.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/eMq_9BIpRiybpat_LnZAmw/zh-cn_image_0000002810363364.png)
       
       
 -        
@@ -328,7 +328,7 @@ Flex({ alignItems: ItemAlign.Start }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/dh81yKb2SdGyy_qTBjt72g/zh-cn_image_0000002834464575.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/WZL-m2tnRN6Wvhe08xkcZw/zh-cn_image_0000002838523263.png)
       
       
 -        
@@ -345,7 +345,7 @@ Flex({ alignItems: ItemAlign.Center }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/KUmd897zTqKsGjFmaNtPiQ/zh-cn_image_0000002806144826.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/mJcJyNehR8uxRj-5i_W5LQ/zh-cn_image_0000002810523360.png)
       
       
 -        
@@ -362,7 +362,7 @@ Flex({ alignItems: ItemAlign.End }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/MtwmZHj6RFGs06vEAUGcZg/zh-cn_image_0000002834384583.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/C8Ykg4HoQUu1h5gRl07cfg/zh-cn_image_0000002838483293.png)
       
       
 -        
@@ -379,7 +379,7 @@ Flex({ alignItems: ItemAlign.Stretch }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/G7J9o3o8RNyAGhyQ8eFXuQ/zh-cn_image_0000002805984890.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/sufD1wAlQIqnXhgI3W5O0Q/zh-cn_image_0000002810363366.png)
       
       
 -        
@@ -396,7 +396,7 @@ Flex({ alignItems: ItemAlign.Baseline }) {
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Hlem3dMlRSK7QbdHNEU0fw/zh-cn_image_0000002834464577.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/JUAJcirFTiWsqDbV4Fad9w/zh-cn_image_0000002838523265.png)
       
      
     
@@ -427,7 +427,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
 }.width('90%').height(220).backgroundColor('#AFEEEE')
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/EGYooq3kSKmBYQ1hKYg9lQ/zh-cn_image_0000002806144828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/WDDcTzwiSbahYoFHUzhGqw/zh-cn_image_0000002810523362.png)
      
 上例中，Flex容器中alignItems设置交叉轴子元素的对齐方式为居中，子元素自身设置了alignSelf属性的情况，覆盖父组件的alignItems值，表现为alignSelf的定义。
     
@@ -454,7 +454,7 @@ Flex({ justifyContent: FlexAlign.SpaceBetween, wrap: FlexWrap.Wrap, alignContent
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/zpl2WhEjR_6v1nwdRVhSXw/zh-cn_image_0000002834384585.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/SJx9tVPQQo-aX5lGPiNuWA/zh-cn_image_0000002838483295.png)
       
       
 -        
@@ -473,7 +473,7 @@ Flex({ justifyContent: FlexAlign.SpaceBetween, wrap: FlexWrap.Wrap, alignContent
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/cIGrdwvuSPaud8ZFyTk4GQ/zh-cn_image_0000002805984892.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/UYEdfpR-SGu4PVQVLSxn_Q/zh-cn_image_0000002810363368.png)
       
       
 -        
@@ -492,7 +492,7 @@ Flex({ justifyContent: FlexAlign.SpaceBetween, wrap: FlexWrap.Wrap, alignContent
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/o70taBmgQzSuy7pBRngvNA/zh-cn_image_0000002834464579.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Z3M3edvARHSCcT74PjchWg/zh-cn_image_0000002838523267.png)
       
       
 -        
@@ -511,7 +511,7 @@ Flex({ justifyContent: FlexAlign.SpaceBetween, wrap: FlexWrap.Wrap, alignContent
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_iR4rbTGTeWzIcdYClR4-A/zh-cn_image_0000002806144830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/D097ydM8QUCZ1b-xKb2ovA/zh-cn_image_0000002810523364.png)
       
       
 -        
@@ -530,7 +530,7 @@ Flex({ justifyContent: FlexAlign.SpaceBetween, wrap: FlexWrap.Wrap, alignContent
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/yD3-KQ8rR6iyooBDESjLkg/zh-cn_image_0000002834384587.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/WctYGRFJTsacl_bXOv5ySg/zh-cn_image_0000002838483297.png)
       
       
 -        
@@ -549,7 +549,7 @@ Flex({ justifyContent: FlexAlign.SpaceBetween, wrap: FlexWrap.Wrap, alignContent
 .backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/vqKUgLuGTJ-i5_48b3Q68g/zh-cn_image_0000002805984894.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/mGmHpoVhQyaFZHo9SlPqoA/zh-cn_image_0000002810363370.png)
       
      
     
@@ -588,7 +588,7 @@ Flex() {
 }.width('90%').height(120).padding(10).backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/eX2LXSL1SayLvqEyVNefTg/zh-cn_image_0000002834464581.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/111ALQlPTi22wsKEj2xZWQ/zh-cn_image_0000002838523269.png)
       
       
 -        
@@ -614,7 +614,7 @@ Flex() {
 }.width(360).height(120).padding(10).backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/fardfYmNS-ODPJ9Ddd8UMw/zh-cn_image_0000002806144832.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/W5JPFj4oT1-NLA5iGw2fVQ/zh-cn_image_0000002810523366.png)
        
 父容器宽度360vp，三个子元素原始宽度均为100vp，左右padding为20vp，总和320vp，剩余空间40vp根据flexGrow值的占比分配给子元素，未设置flexGrow的子元素不参与分配。
        
@@ -646,7 +646,7 @@ Flex({ direction: FlexDirection.Row }) {
 }.width(400).height(120).padding(10).backgroundColor('#AFEEEE')
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/hfe-mWpYTbKoueUQ4vv5DQ/zh-cn_image_0000002834384589.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/CdLBRspuTp6ohJF69XgOlQ/zh-cn_image_0000002838483299.png)
        
 父容器宽度400vp，三个子元素原始宽度为200vp，左右padding为20vp，父容器给子元素的布局空间为380vp，超出父容器空间220vp。
        
@@ -686,4 +686,4 @@ struct FlexExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/gkpZUnxOR-K07i7YJEmDjg/zh-cn_image_0000002805984896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/i6ounvl2TyO5RkX9ODWdQQ/zh-cn_image_0000002810363372.png)

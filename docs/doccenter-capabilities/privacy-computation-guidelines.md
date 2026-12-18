@@ -27,7 +27,7 @@
 - 发起端调用[getSearchResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-privacycomputation#privacycomputationgetsearchresult)解密结果密文，得到是否命中及匹配项的附加值。
      
      
-具体的协议开发步骤，参见[使用PSI协议进行隐私集合求交](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/privacy-computation-psi)和[使用PIR协议进行隐私信息检索](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/privacy-computation-pir)。
+本功能建议用于即时场景，不建议生成隐私目标和解密结果密文之间存在过长的时间间隔。具体的协议开发步骤，参见[使用PSI协议进行隐私集合求交](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/privacy-computation-psi)和[使用PIR协议进行隐私信息检索](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/privacy-computation-pir)。
     
     
      []()[]()     

@@ -6,7 +6,7 @@
     
 华为支付提供沙盒环境，开发者无需真实完成商户入网即可开始调试华为支付接入，模拟真实环境下华为支付交易过程，提前介入方案设计和开发联调，提升接入效率。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/EURBCtw8R4SneCpA-Ytr-g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/0PDdU2eJSgibeVdo7QzKfA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -83,7 +83,7 @@
      []()[]()     
 #### [h2]构建debug签名应用
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/9gOycxAXSGebf0JC7RX-AQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/S6g8ffATQUSR14B1rrCOtA/note_3.0-zh-cn.png)       
        
 开发者应用为debug模式，应用相关测试场景才能正常进入沙盒环境。
       
@@ -183,7 +183,7 @@ REST API请求说明：
 -        
 在满足沙盒验证条件（已获取[沙盒环境调试配置](#沙盒环境调试配置)）下，开发者可以使用沙盒环境配置调用[直连商户预下单](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-prepay)/[平台类商户/服务商预下单](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-agent-prepay)获取预支付ID（prepayId）构建[orderStr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#orderstr)请求[requestPayment](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-paymentservice#requestpayment)接口拉起Payment Kit支付收银台（开发步骤可参见[商户基础支付场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/payment-payment-process#开发步骤)）。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/VXLLp512TCirybL2wMpcgA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/QUdXS4xjT822kOtj4HB2vQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -193,7 +193,7 @@ REST API请求说明：
 -            
 使用沙盒环境时，构建的[orderStr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-model#orderstr)中需要传递沙盒环境标识sandbox_flag。示例如下：
            
-```json
+```http
 {"app_id":"101831***","merc_no":"101610000***","prepay_id":"12507011723580897591704***","timestamp":"1751361838042","noncestr":"6f18060eee669126b98e474407cc0682","sign":"OeS+xINxcEoClk+WlsLdnZqL0aIJ5qV734StxULDIgnwz8********************qURxBMzdT2NqdwNefGfrcB5kWVic0RuLz8wqrUPoQBrcl83VVzw59jmgrupitpHMD9sHDpja92H4AMP2SBOdFR2a58qexJves26iTO2f2hsSKFSUEUlHYEW/bgZmVv83GOTo4wIaIbN94gBjkou0kBInTqP2Ht0R9gzVCdB0pYLK+PM4nCY72TkeglyuYHjzD6GlqKMO3UZmuUoqYi8=","auth_id":"101610000031***","reserved":"{\"sandbox_flag\": true}"}
 ```
           

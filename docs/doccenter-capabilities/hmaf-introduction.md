@@ -17,7 +17,7 @@ Agent Framework Kit主要包含Function组件和A2A（Agent to Agent）协议模
 - 
 Agent Framework Kit 通过标准化组件，满足应用在不同场景、不同界面下的智能体入口诉求。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/NMNo4sTES0K5nJ1wd29d5Q/zh-cn_image_0000002806146702.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ksMNpyUFSmildb0meezJkw/zh-cn_image_0000002834386465.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CP0__sTjQvSS_BpeevbCqw/zh-cn_image_0000002838485169.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/_dO036gbSQ6juINoI8cnWA/zh-cn_image_0000002810365242.png)
  
 
 - 通过A2A模块，在应用中智能体可以作为客户端或服务端与其它应用中的智能体进行交互。例如，当一个应用内的智能体需要调用小艺智能体完成某项任务时，可以通过 A2A 协议发起请求，实现跨应用的智能体协作。同样地，当某个智能体需要向其他应用提供服务时，也可以通过 A2A 协议作为服务端响应请求，从而实现更丰富的智能体联动能力。

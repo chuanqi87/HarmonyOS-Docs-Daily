@@ -77,7 +77,7 @@ user_grant权限授权要基于用户可知可控的原则，需要应用在运�
      
 效果展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/rDWbUeJYSXubStLDtLdqVQ/zh-cn_image_0000002834465401.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/UCQ9TEI0THumRDrbpaVGpw/zh-cn_image_0000002810524190.png)
      
       
 -        

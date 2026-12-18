@@ -16,7 +16,7 @@ JSVM的内存占用包括Native内存占用(C/C++侧的内存占用)和底层的
 ```hdc
 hidumper --mem $(pidof dest_app)
 ```
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/Vzx58K3vTCugn5qiF5mpeA/zh-cn_image_0000002834386615.png)    
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/7RNa7-04Qo6rG0u6x7cutQ/zh-cn_image_0000002810365392.png)    
     
      []()[]()     
 #### Native内存泄漏定位
@@ -53,11 +53,11 @@ OH_JSVM_GetReferenceValue(env, reference, &result);
       
 -        
 使用Profiler的Allocation模块记录一段时间内的Native内存信息。
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/eunwA2XSQZ2A0Lm8TlHhEQ/zh-cn_image_0000002805986926.png)      
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/MbTohSHqTZ6TmZctmh6NKw/zh-cn_image_0000002838525291.png)      
       
 -        
 比较这段时间内"Created & Existing"的内存变化情况，如果存在占比较大且Count较大的未释放内存，则怀疑存在内存泄漏，展开进一步查看调用栈。
-       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/Q5IMRMYdTIWxuWaRGlk5pw/zh-cn_image_0000002834466609.png)      
+       ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/YDybgMW8TVmPXa41qvU8-w/zh-cn_image_0000002810525388.png)      
      
     
     
@@ -90,7 +90,7 @@ function createElements() {
 JSVM目前提供了OH_JSVM_OpenInspector开启inspector，参考[使用OH_JSVM_OpenInspector](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-debugger-cpuprofiler-heapsnapshot#使用-oh_jsvm_openinspector)，在此基础上可以[使用 Chrome inspect 页面进行调试](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jsvm-debugger-cpuprofiler-heapsnapshot#使用-chrome-inspect-页面进行调试)。
      
 通过使用DevTools工具，对目标场景内的堆内存进行快照（快照前先点击上方的垃圾回收按钮进行垃圾回收），利用快照对比功能，找到未释放的JS对象和其所在源码中的位置，进一步指导定位堆内存未释放的原因。
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/rxsfzihfTTG56gvCdj8dUg/zh-cn_image_0000002806146856.png)    
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ajs03n4pRTuOWTll4te1vA/zh-cn_image_0000002838485321.png)    
     
      []()[]()     
 #### [h2]通过 --heap-dump-on-oom 在OOM时自动导出堆转储
@@ -118,7 +118,7 @@ static int32_t TestJSVM()
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Y7rQXY9-Roiahc3hXXwQMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/nVbg-HovQrWiKWFF59hF7Q/note_3.0-zh-cn.png)       
        
         
 - --heap-dump-on-oom为开发调试参数，开启会带来一定的性能开销，仅建议在定位JS堆内存泄漏问题时临时开启，正式发布版本不建议携带该参数。

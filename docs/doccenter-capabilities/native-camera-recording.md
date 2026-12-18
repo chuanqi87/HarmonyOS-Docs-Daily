@@ -88,7 +88,7 @@ target_link_libraries(entry PUBLIC
        
 根据传入的SurfaceId，通过[OH_CameraManager_GetSupportedCameraOutputCapability](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-camera-manager-h#oh_cameramanager_getsupportedcameraoutputcapability)接口获取[Camera_OutputCapability](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-camera-camera-outputcapability)能力，可以通过[Camera_OutputCapability](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-camera-camera-outputcapability)中的videoProfiles，获取当前设备支持的录像输出流。然后，定义创建录像的参数，通过OH_CameraManager_CreateVideoOutput方法创建录像输出流。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/mD-2vhYlSFihcA0h0soEvQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/gu5VbVOkSSS7HLAuJO6h-A/note_3.0-zh-cn.png)         
          
           
 -            
@@ -135,7 +135,7 @@ Camera_ErrorCode NDKCamera::VideoOutputStart(void)
     if (ret == CAMERA_OK) {
         OH_LOG_INFO(LOG_APP, "OH_VideoOutput_Start success.");
     } else {
-        OH_LOG_ERROR(LOG_APP, "OH_VideoOutput_Start failed. %d ", ret);
+        OH_LOG_ERROR(LOG_APP, "OH_VideoOutput_Start failed. %{public}d.", ret);
     }
     return ret;
 }

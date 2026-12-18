@@ -10,7 +10,7 @@
     
 图1 录制状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/GwwCmNbuSYSbDlnX83ZC7A/zh-cn_image_0000002805986050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/wwIaj7EgSUGIGEAEDTWJtQ/zh-cn_image_0000002838524421.png)
     
 状态的详细说明请参考[AVRecorderState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-t#avrecorderstate9)。
     
@@ -25,7 +25,7 @@
 - 当需要读取和保存音频文件时，请优先使用[AudioViewPicker音频选择器对象](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-picker#audioviewpicker)。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/thOU4HSRT2SaTk8MHmqplw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/VkWWm_YUSYqFuKJ2sm5-SQ/note_3.0-zh-cn.png)       
        
 仅应用需要克隆、备份或同步用户公共目录的音频类文件时，可申请ohos.permission.READ_AUDIO、ohos.permission.WRITE_AUDIO权限来读写音频文件，申请方式请参考[申请受控权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)，通过AGC审核后才能使用。为避免应用的上架申请被驳回，开发者应优先使用Picker/控件等替代方案，仅少量符合[特殊场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionread_audio)的应用被允许申请受限权限。
       
@@ -55,7 +55,7 @@
 -        
 创建AVRecorder实例，实例创建完成进入idle状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/vuWSWNWSTQ62AJR3xZQNPg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/F4K7xtPcQqiouF8ws-8vOw/note_3.0-zh-cn.png)         
          
 需要在avRecorder完成赋值后，再进行剩余操作。
         
@@ -94,7 +94,7 @@ this.avRecorder?.on('error', (error: BusinessError) => {
 -        
 配置音频录制参数，调用[prepare](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#prepare9-1)接口，此时进入prepared状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/YY6nqgK6RCOFWBOb41a9iw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/XhcnGyEBQoidVQttMSusug/note_3.0-zh-cn.png)         
          
 配置参数需要注意：
          

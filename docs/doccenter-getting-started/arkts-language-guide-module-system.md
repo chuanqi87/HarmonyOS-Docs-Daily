@@ -149,7 +149,7 @@ let logger: Logger = new Logger();
 logger.info('module loaded');
 ```
      
-大型项目中，公共API通常优先使用命名导出，因为命名导出在代码检索、重构维护和接口约束方面具有明显优势。
+大型项目中，公开API通常优先使用命名导出，因为命名导出在代码检索、重构维护和接口约束方面具有明显优势。
     
     
      []()[]()     
@@ -203,7 +203,21 @@ console.info(`${user ? user.name : 'not found'}`);
      []()[]()     
 #### 静态导入
      
-通过import引入其他模块导出的绑定，在当前文件中使用其类型、函数或类，支持命名导入和整体导入。
+通过import引入其他模块导出的绑定，在当前文件中使用其类型、函数或类。静态导入支持以下几种形式：
+     
+      
+- 命名导入
+      
+- 重命名导入
+      
+- 默认导入
+      
+- 默认导入与命名导入组合
+      
+- 命名空间导入
+      
+- 副作用导入
+     
     
     
      []()[]()     
@@ -363,7 +377,7 @@ import * as module from '@kit.AbilityKit';
        
 其中，“module”为别名，可自定义，然后通过该名称调用模块的接口。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/tUK8XC-uTqKTu7ONLqw5SA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/dEN0P2kPQtOkATo0HBawzQ/note_3.0-zh-cn.png)         
          
 方式三可能会导入过多无需使用的模块，导致编译后的HAP包太大，占用过多资源，请谨慎使用。
         

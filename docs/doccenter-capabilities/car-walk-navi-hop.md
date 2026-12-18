@@ -11,7 +11,7 @@
      
 下车步行导航流转：用户下车前，车机地图应用导航还未结束，下车后可将车机上的导航数据流转至手机，发起步行导航。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/EU_m75lsQtq1vd5p1IegjA/zh-cn_image_0000002806145806.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/YSzhnYdGRwiHnqHN_qB_TQ/zh-cn_image_0000002838484277.png)
     
     
      []()[]()     
@@ -31,7 +31,7 @@
      []()[]()     
 #### 开发流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/EZr-6zHuTVS54vD_mZtmtQ/zh-cn_image_0000002834385563.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Tg-i_ORVQ_yyVTZBUyuxAw/zh-cn_image_0000002810364350.png)
     
     
      []()[]()     

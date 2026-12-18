@@ -13,7 +13,7 @@ JS卡片实现原理如图1所示。
  
 图1 JS卡片实现原理
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/pctqsddOSgGAsuW9KKol3g/zh-cn_image_0000002805985674.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/lE1FBXBlRKC5ibgryo8rZg/zh-cn_image_0000002838524047.png)
  
 卡片使用方包含以下模块：
  
@@ -67,6 +67,6 @@ JS卡片实现原理如图1所示。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Foc4p1q2R4-gn4hvtCaUEw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/bo_PbczdRBChVm9WVy1UtA/note_3.0-zh-cn.png) 
  
 实际开发时只需要作为卡片提供方进行卡片内容的开发，卡片使用方和卡片管理服务由系统自动处理。

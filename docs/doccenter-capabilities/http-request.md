@@ -7,9 +7,9 @@
      []()[]()     
 #### 场景介绍
      
-应用通过HTTP发起一个数据请求，支持常见的GET、POST、OPTIONS、HEAD、PUT、DELETE、TRACE、CONNECT方法。当前提供了2种HTTP请求方式，若请求发送或接收的数据量较少，可使用[HttpRequest.request](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#request)，若是大文件的上传或者下载，且关注数据发送和接收进度，可使用HTTP请求流式传输[HttpRequest.requestInStream](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#requestinstream10)。从API version 22开始，若是需要在“HTTP请求-响应”生命周期中的关键节点插入自定义逻辑，可以使用[HTTP拦截器](#http拦截器)。
+应用通过HTTP发起一个数据请求，支持常见的GET、POST、OPTIONS、HEAD、PUT、DELETE、TRACE、CONNECT方法。当前提供了2种HTTP请求方式，若请求发送或接收的数据量较少，可使用[HttpRequest.request()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#request)，若是大文件的上传或者下载，且关注数据发送和接收进度，可使用HTTP请求流式传输[HttpRequest.requestInStream()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-http#requestinstream10)。从API version 22开始，若是需要在“HTTP请求-响应”生命周期中的关键节点插入自定义逻辑，可以使用[HTTP拦截器](#http拦截器)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/oTZbCWBRTdeHxRf_4XiOuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/GasPWgFpQsK3jtW8scNmlg/note_3.0-zh-cn.png)       
        
 HTTP模块提供了标准的HTTP网络服务能力，Remote Communication Kit（远场通信服务）提供了场景化的网络服务能力，详见[Remote Communication Kit简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/remote-communication-introduction)，应用可根据自己的需要选择使用。
       
@@ -73,7 +73,7 @@ HTTP模块提供了标准的HTTP网络服务能力，Remote Communication Kit（
      []()[]()     
 #### 发起HTTP数据请求
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/AW1MZNaRQ9uXuOP47EwH5A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/BveHfXbqTEmn6PlpSL6tQw/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -756,7 +756,7 @@ struct Index {
 调试参考
      
       
-- 通过API校验指定证书是否可信：可参考[networkSecurity.certVerification](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-networksecurity#networksecuritycertverification)。
+- 通过API校验指定证书是否可信：可参考[networkSecurity.certVerification()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-networksecurity#networksecuritycertverification)。
       
 - 通过openssl命令校验域名服务器证书链是否被系统信任：hdc shell openssl s_client -connect 主机名:端口 -CApath /etc/security/certificates -brief。若出现Verification: OK说明证书链可信。将-brief替换为-trace -showcerts可以打印详细的TLS握手信息。
      
@@ -790,7 +790,7 @@ openssl s_client -servername www.example.com -connect www.example.com:443 \
      
 直接把证书原文件预置在APP中。目前支持crt和pem格式的证书文件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/SD_qn55gTiCbl7CPDhKtsg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/lqrAYOG_TriFLaGUsrfcVQ/caution_3.0-zh-cn.png)       
        
 当前ohos.net.http和Image组件的证书锁定，会匹配证书链上所有证书的哈希值，如果服务器更新了任意一本证书，都会导致校验失败。如果服务器出现了更新证书的情况，APP版本应当随之更新并推荐消费者尽快升级APP版本，否则可能导致联网失败。
       
@@ -956,7 +956,7 @@ JSON配置文件示例
      
 该配置用于控制HTTP请求是否允许以明文形式传输。以下为明文HTTP访问权限的配置示例（含应用、组件及域名级配置），以及各字段的详细含义说明。更多网络连接安全相关的配置可以参考[网络连接安全配置](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/network-connection-security-configuration#网络连接安全配置-1)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/7IJz_-cgSCKagJp-3qCQMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/nhrrXvpxRmGK-oMG0HlTsw/note_3.0-zh-cn.png)       
        
 配置优先级规则：组件配置（component-config）> 域名配置（domain-config）> 基础配置（base-config），优先级高的配置会覆盖优先级低的规则。
       

@@ -9,7 +9,7 @@
 
 用户支付完成后，华为支付服务器调用此接口向开发者的服务器发送支付关键事件通知。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/sGXl1M4FRVSbPprTyDwkrA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/mwXdPzEMSAWBCUVzsBQywg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -145,7 +145,7 @@ CNY （默认，当前仅支持该币种单位）
 []()[]()
 #### 请求示例
 
-```json
+```http
 POST /hw/pay/callback HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -200,7 +200,7 @@ Response Body
 []()[]()
 #### 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

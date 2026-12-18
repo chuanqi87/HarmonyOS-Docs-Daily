@@ -10,12 +10,12 @@
  
 点击左侧“转化事件管理”菜单，点击页面中“标准转化事件”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/dexhyb_nQ0WuK-zW4_M6HA/zh-cn_image_0000002834385975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9Xg6AocIS_yOOwc0T7UaUA/zh-cn_image_0000002810364756.png)
  
 查看[标准转化事件信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appgallery-attribution-appendix-triger#标准转化事件信息)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/vKRWAocpRzS_v5KEjmXWbA/zh-cn_image_0000002805986288.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Aykg6jNmS6OB8c7PRPZlHg/zh-cn_image_0000002838524653.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ufc2LVI9S5OCnle8PmBoFA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/nwD9MPhWRjWaRnGm75PPcw/note_3.0-zh-cn.png) 
  
 生效状态的监测平台角色只展示标准转化事件列表。

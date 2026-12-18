@@ -6,7 +6,7 @@
     
 该事件指组件显示的尺寸发生变化时触发的事件，可用于监听组件因布局变化导致的尺寸更新，获取变化前后的宽高信息，适用于需要根据组件实际绘制尺寸处理后续逻辑的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/AjyIqwLtTE-owuLInzdfHQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/oSCRcmisRaKYQ5ZGlnjZLQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -31,7 +31,7 @@ onSizeChange(event: SizeChangeCallback): T
      
 组件尺寸变化时触发该回调。仅会响应由布局变化所导致的组件尺寸发生变化时的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/nbZ0fe4sSyCKWu0HV-6fKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/CvxE8HORTySJ8tQr8H10MQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -131,4 +131,4 @@ struct AreaExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ysUuS4l0T7yivCYXxZd5vg/zh-cn_image_0000002805987084.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/lScBUFEgQmqevvfmb3Dk2A/zh-cn_image_0000002838525447.gif)

@@ -6,7 +6,7 @@
 
 为满足应用中灵活配置与管理弹出框的需求，本模块提供统一的Dialog类型声明能力，包括弹出框选项、按钮配置、工作表项以及弹出框控制器、对齐方式、状态等枚举。具体接口调用请使用UIContext中的[DialogPresenter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-dialogpresenter)对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ECAwGvbwQJmIzGowcr2xYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/6xlL6dlhR3mJmtdpUFa_lA/note_3.0-zh-cn.png) 
  
 弹出框的弹出、更新与关闭请通过UIContext中的[getDialogPresenter()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#getdialogpresenter)方法获取到[DialogPresenter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-dialogpresenter)对象后调用。
   
@@ -599,7 +599,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/9KOj5q6JStaQegTbqfdI6w/zh-cn_image_0000002834466663.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/7aiQlnGIQH-P-LHgE-7Yvg/zh-cn_image_0000002810525442.gif)
  
   
 []()[]()

@@ -11,7 +11,7 @@
      
 在查询关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Ki8s2wFAR_2njwPcr-hb0Q/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/eBjTbeASSaSVlv95ZSgoHw/caution_3.0-zh-cn.png)       
        
 下表中“ALIAS”和名称包含“DATA_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
        
@@ -117,13 +117,13 @@
      []()[]()     
 #### 约束和限制
      
-批量查询的关键资产需要通过IPC通道传输给业务。由于IPC缓冲区大小的限制，建议当查询超过40条关键资产时，进行分批查询，每次查询数量不超过40条。
+批量查询出的关键资产需要通过IPC通道传输给业务，受IPC缓冲区大小限制，查询超过40条关键资产时，建议进行分批查询，且每次查询数量不超过40条。
     
     
      []()[]()     
 #### 代码示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/zwGgLVu6Rc-RJmUuWfMsxA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ZWClRsKOSnGP92VDWoy2RA/note_3.0-zh-cn.png)       
        
 本模块提供了异步和同步两套接口，以下为异步接口的使用示例，同步接口详见[@ohos.security.asset (关键资产存储服务)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-asset)。
        
@@ -174,7 +174,7 @@ try {
       // 解析secret。
       let secret: Uint8Array = res[i].get(asset.Tag.SECRET) as Uint8Array;
       // 将Uint8Array转为string类型。
-      let secretStr: string = arrayToString(secret);
+      let secretStr: string = arrayToString(secret); // 密文变量不在示例代码中使用，实际情况中请根据业务需求使用。
     }
     // ...
   }).catch((err: BusinessError) => {

@@ -6,7 +6,7 @@
     
 ArkUI开发框架在NDK接口提供了自定义UI组件的能力，这些能力包括自定义测算，自定义布局和自定义绘制。开发者通过注册相关自定义回调事件接入ArkUI开发框架的布局渲染流程，这些事件需要使用[registerNodeCustomEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativenodeapi-1#registernodecustomevent)来进行声明，并通过[addNodeCustomEventReceiver](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativenodeapi-1#addnodecustomeventreceiver)函数添加组件自定义事件的监听器，在该监听器的回调函数中处理相关自定义测算，自定义布局和自定义绘制逻辑。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/VLgYhZI8TPq_BsyIl-a8gg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ckbLbQ_3QRCalzYi6pPA9w/note_3.0-zh-cn.png)      
       
        
 -         
@@ -39,7 +39,7 @@ ArkUI开发框架在NDK接口提供了自定义UI组件的能力，这些能力�
      
 图1 自定义容器组件
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vcNb-ZU8QnyEZmDfulZmBg/zh-cn_image_0000002834385057.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/n8CaTdJNQ7OdpDCIFt_n2g/zh-cn_image_0000002810363844.png)
      
       
 -        
@@ -298,7 +298,7 @@ namespace NativeModule {
      
 
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/7Jen8aS8StCQe_wO38qOnQ/zh-cn_image_0000002805985364.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ron0Wm1mTDqNMbsO0foywA/zh-cn_image_0000002838523741.png)
      
       
 -        
@@ -528,7 +528,7 @@ namespace NativeModule {
      
 图3 不规则网格布局效果
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/RoNGOo69QIWzUO9T0Pl02w/zh-cn_image_0000002834465051.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/XVgYIts9SqisjWKrVAquhw/zh-cn_image_0000002810523840.jpg)
      
       
 -        

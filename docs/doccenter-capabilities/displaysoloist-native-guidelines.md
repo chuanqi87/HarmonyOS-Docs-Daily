@@ -261,7 +261,7 @@ static void TestCallback(long long timestamp, long long targetTimestamp, void *d
        
 使用DisplaySoloist接口配置帧率和注册每帧回调函数。如果使用OH_DisplaySoloist_Create创建DisplaySoloist实例时传入的参数useExclusiveThread为true，则OH_DisplaySoloist_FrameCallback以独占线程方式执行，否则OH_DisplaySoloist_FrameCallback以共享线程方式执行。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/5QTb-DlZQXuGm3qJJuWN8Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/cfztofZeTImvWHzGOLuU9w/note_3.0-zh-cn.png)         
          
           
 - 实例在调用NapiRegister后，在不需要进行帧率控制时，应进行NapiUnregister操作，避免内存泄漏问题。
@@ -272,7 +272,7 @@ static void TestCallback(long long timestamp, long long targetTimestamp, void *d
        
        
 ```
-static std::unordered_map<std::string, OH_DisplaySoloist *> g_displaySync;
+static std::unordered_map<std::string, OH_DisplaySoloist *> g_displaySoloist;
 
 // ...
 
@@ -280,10 +280,10 @@ void ExecuteDisplaySoloist(std::string id, DisplaySoloist_ExpectedRateRange rang
                            OH_NativeXComponent *nativeXComponent)
 {
     OH_DisplaySoloist *nativeDisplaySoloist = nullptr;
-    if (g_displaySync.find(id) == g_displaySync.end()) {
-        g_displaySync[id] = OH_DisplaySoloist_Create(useExclusiveThread);
+    if (g_displaySoloist.find(id) == g_displaySoloist.end()) {
+        g_displaySoloist[id] = OH_DisplaySoloist_Create(useExclusiveThread);
     }
-    nativeDisplaySoloist = g_displaySync[id];
+    nativeDisplaySoloist = g_displaySoloist[id];
     OH_DisplaySoloist_SetExpectedFrameRateRange(nativeDisplaySoloist, &range);
     OH_DisplaySoloist_Start(nativeDisplaySoloist, TestCallback, nativeXComponent);
 }
@@ -337,15 +337,15 @@ napi_value SampleXComponent::NapiRegister(napi_env env, napi_callback_info info)
 napi_value SampleXComponent::NapiUnregister(napi_env env, napi_callback_info info)
 {
     // ...
-        OH_DisplaySoloist_Stop(g_displaySync[id]);
+        OH_DisplaySoloist_Stop(g_displaySoloist[id]);
         // ...
 }
 
 napi_value SampleXComponent::NapiDestroy(napi_env env, napi_callback_info info)
 {
     // ...
-        OH_DisplaySoloist_Destroy(g_displaySync[id]);
-        g_displaySync.erase(id);
+        OH_DisplaySoloist_Destroy(g_displaySoloist[id]);
+        g_displaySoloist.erase(id);
         // ...
 }
 

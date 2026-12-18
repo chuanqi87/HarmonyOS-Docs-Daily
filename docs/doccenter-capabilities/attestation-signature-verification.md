@@ -15,7 +15,7 @@
 
 图1 签名验签识别真实请求流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YaOnXZRVSyW8yNQPkSUjmg/zh-cn_image_0000002806145726.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/mdpzpceaRJ6wptyfGqlKIQ/zh-cn_image_0000002838484197.png)
  
   
 []()[]()
@@ -23,7 +23,7 @@
 
 使用保存在应用服务器中的应用公钥对业务请求进行验证，业务请求中不需要携带密钥证明证书链。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/hBi5SzChQ1uq-nJOE6OFng/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/OFbR7daSSjWiNC9pEd1Lxw/note_3.0-zh-cn.png) 
  
 华为服务器可能会限制来自特定应用的密钥证明请求流量，以避免单个应用的流量过大出现过载，从而导致其他应用处理失败，因此请勿在每次业务请求时都调用在线密钥证明接口对应用公钥和应用ID进行证明。
   

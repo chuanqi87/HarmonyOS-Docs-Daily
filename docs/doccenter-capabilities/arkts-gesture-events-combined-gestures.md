@@ -6,20 +6,6 @@
     
 组合手势由多种单一手势组合而成，通过在[GestureGroup](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-combined-gestures)中使用不同的[GestureMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-combined-gestures#gesturemode枚举说明)来声明该组合手势的类型，支持[顺序识别](#顺序识别)、[并行识别](#并行识别)和[互斥识别](#互斥识别)三种类型。
     
-```ts
-GestureGroup(mode:GestureMode, gesture:GestureType[])
-```
-    
-     
--       
-mode：为GestureMode枚举类。用于声明该组合手势的类型。
-     
-     
--       
-gesture：由多个手势组合而成的数组。用于声明该组合手势的各个手势。
-     
-    
-    
      []()[]()     
 #### 顺序识别
      
@@ -104,9 +90,9 @@ struct sequenceIdentification {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gb-8RKEkQTmdv_CkBxVVnQ/zh-cn_image_0000002834384911.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/OTGfgBGkRLKoAkQ3NZD90g/zh-cn_image_0000002838483623.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/GBjUdjrATfmjjFQHhmRBVw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/J2WRsbmwT3CHUnhb6olC9Q/note_3.0-zh-cn.png)       
        
 拖拽事件是一种典型的顺序识别组合手势事件，由长按手势事件和滑动手势事件组合而成。只有先长按达到长按手势事件预设置的时间后进行滑动才会触发拖拽事件。如果长按事件未达到或者长按后未进行滑动，拖拽事件均识别失败。
       
@@ -153,9 +139,9 @@ struct parallelRecognition {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/5milGnruReSVrfnuHCp3Ng/zh-cn_image_0000002805985218.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SaKR0JfrSOis4GABEL16dw/zh-cn_image_0000002810363696.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Dnem5WwyQ5OCZdUa697vHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/t79BO_sSS2qms_O7zGVC0g/note_3.0-zh-cn.png)       
        
         
 -          
@@ -218,9 +204,9 @@ struct MutualExclusion {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/AoBhblczTcmkSoA7ic0bTw/zh-cn_image_0000002834464905.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/YDG7iwKFSmC3Tb9hyt20Eg/zh-cn_image_0000002838523593.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/u9NNohcoTMmucVBnikkSqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/DvfCeLdHTXGDLmcWQuWsyg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -305,4 +291,4 @@ struct CombinedGestureDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/wCungwGPRkOqlbGR4JZodA/zh-cn_image_0000002806145156.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/NNHMVWTLTH6s5ZvOUsaLpA/zh-cn_image_0000002810523692.gif)

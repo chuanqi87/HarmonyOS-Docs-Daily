@@ -257,7 +257,7 @@ static void EnableInspector(JSVM_Env env) {
 -        
 Chrome浏览器中打开 chrome://inspect/#devices，勾选以下内容：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Pb8vyVP2S92j-sIBID0-qA/zh-cn_image_0000002834386613.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-oOLjis0Qo6l3jRPbfQb5Q/zh-cn_image_0000002810365390.png)
       
       
 -        
@@ -269,19 +269,19 @@ Chrome浏览器中打开 chrome://inspect/#devices，勾选以下内容：
 -        
 点击Port forwarding按钮，左侧输入开发者个人计算机侧端口，右侧输入端侧端口号，点击done。如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/9EpZxJ1NSeeDJ-IA0EP-BQ/zh-cn_image_0000002805986924.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vR1XeySkRaa1sLV-M99fzA/zh-cn_image_0000002838525289.png)
       
       
 -        
 点击Configure按钮，输入开发者个人计算机侧的端口号，如localhost:9227。如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/BG9XQAutTHWLdMjiEOMlhA/zh-cn_image_0000002834466607.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/eS2ruuQ1TXWDw9Cx9pv3Ww/zh-cn_image_0000002810525386.png)
       
       
 -        
 稍等片刻，会在target下出现调试的内容，点击inspect即可调试。如下图所示：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/GX3MgB23SOuldzxEvrCbEw/zh-cn_image_0000002806146854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ygOKbitETqCMiFt3_a_mkA/zh-cn_image_0000002838485319.png)
       
      
     

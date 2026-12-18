@@ -6,7 +6,7 @@
     
 文件检索结果集。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/La2aKf6qQIGX4xA3I3d9mg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/d6KYsQIGQUeTd6yzph5EmA/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -218,9 +218,19 @@ getFirstObject(callback: AsyncCallback<T>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit.
+          
+2. The object is not a valid instance.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -279,9 +289,19 @@ getFirstObject(): Promise<T>
                
           | 错误码ID          | 错误信息        
                       
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit.
+          
+2. The object is not a valid instance.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -337,9 +357,19 @@ getNextObject(callback: AsyncCallback<T>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit.
+          
+2. The object is not a valid instance.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -403,9 +433,19 @@ getNextObject(): Promise<T>
                
           | 错误码ID          | 错误信息        
                       
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit.
+          
+2. The object is not a valid instance.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -462,9 +502,19 @@ getLastObject(callback: AsyncCallback<T>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit.
+          
+2. The object is not a valid instance.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -523,9 +573,19 @@ getLastObject(): Promise<T>
                
           | 错误码ID          | 错误信息        
                       
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit.
+          
+2. The object is not a valid instance.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -581,9 +641,19 @@ getObjectByPosition(index: number, callback: AsyncCallback<T>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit.
+          
+2. The object is not a valid instance.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -652,9 +722,19 @@ getObjectByPosition(index: number): Promise<T>
                
           | 错误码ID          | 错误信息        
                       
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit.
+          
+2. The object is not a valid instance.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -712,9 +792,19 @@ getAllObjects(callback: AsyncCallback<Array<T>>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit.
+          
+2. The object is not a valid instance.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -773,9 +863,19 @@ getAllObjects(): Promise<Array<T>>
                
           | 错误码ID          | 错误信息        
                       
-          | 13900020          | Invalid argument.        
+          | 13900020          |           
+Invalid parameter. Possible causes:
+          
+1. Parameter count exceeds the limit.
+          
+2. The object is not a valid instance.
+                 
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.
+                 
              
      
      

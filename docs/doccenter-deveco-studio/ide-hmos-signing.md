@@ -8,7 +8,7 @@
  
 自动签名适用于大部分调试场景，但部分调试场景须使用手动签名，具体为跨设备调试、跨应用交互调试、断网情况下调试、多用户共同开发且需要共享密钥、kit需要配置指纹。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/laQ2mjNwRoy9F7T6AeW4Yw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/Mr6nSZWbTQCUxSEJOIb2AA/note_3.0-zh-cn.png) 
 
 使用自动签名前，请确保本地系统时间与北京时间（UTC/GMT +8.00）保持一致。如果不一致，将导致签名失败。
  
@@ -19,7 +19,7 @@
 
 
 - 连接[本地真机设备](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-run-device)后，开始签名。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/xKOZPSUhTh6hEQh50115ow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/VF_iTI8_RRW1VLUxOzZMBw/note_3.0-zh-cn.png) 
 
 如果同时连接多个设备，使用自动签名时，会同时将这多个设备的信息写到证书文件中。
  
@@ -39,9 +39,9 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/xx36B94bRVut-aJ6RnqcQw/zh-cn_image_0000002827031141.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/qk2IqEodTdudb-1EBDAaQw/zh-cn_image_0000002810327136.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/MxuCINqyTzmszLNwIm7vzQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/XpN1K_7lS1mM07Z7pTWRAQ/note_3.0-zh-cn.png) 
 
 
 - 在调试签名时，不会强制校验配置文件中添加的ACL权限。
@@ -53,13 +53,13 @@
  
 
 - 在菜单栏单击文件 > 项目结构 > ${default} > 签名配置，点击Team下拉框可以切换团队账号，点击生成签名文件按钮，即可完成签名。其中，default为产品的名称，与build-profile.json5文件中的[Products](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section45865492619)中"name"一致。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/hpZ4YHDLSmaMtcUhby4A2g/zh-cn_image_0000002827191089.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/xFzU_oDdQleclSzFcIMAMg/zh-cn_image_0000002838447075.png)
  
 
 - 签名完成后如下图所示。
 进入工程级build-profile.json5文件，在“signingConfigs”下查看配置成功的签名信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/26OUoMPzQa-vDeJm6NeHAg/zh-cn_image_0000002798591242.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/9EixpJAlScuIPM0Dqy43DA/zh-cn_image_0000002810167144.png)
  
 
  
@@ -91,12 +91,12 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 - 在菜单栏单击构建 > 生成密钥和证书请求文件。
 
 - 在生成密钥和证书请求文件界面，可以单击Keystore File后的文件图标选择已有的密钥库文件（存储有密钥的.p12文件）。若本地没有密钥库文件，单击新建进行创建。下面以新建密钥库文件为例进行说明。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/BMJss4IJTrOHFpXTUuUD_A/zh-cn_image_0000002798591248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/IL4nirA3ToKtt8Nc6YHTbw/zh-cn_image_0000002810167148.png)
  
 
 - 在创建密钥存储文件窗口中，填写密钥库信息后，单击确认。
 
-- Keystore file(*.p12)：填写p12文件名，仅允许包含字母、数字、下划线（_）、中划线（-）、句号（.）。
+- Keystore File(*.p12)：填写p12文件名，仅允许包含字母、数字、下划线（_）、中划线（-）、句号（.）。
 
 - Keystore File: 设置密钥库文件存储路径。
 
@@ -107,15 +107,15 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 - Key Alias：密钥的别名信息。请记住该别名，后续签名配置需要使用。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/aGULGdKeS9mFY0rgyUCmZw/zh-cn_image_0000002827031137.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/0DvoU1SKQ4qiq07UP_Rfkw/zh-cn_image_0000002838367065.png)
  
 
 - 在生成密钥和证书请求文件界面，确认信息后点击生成。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/9zZGaK5SR3y8P5lFkRWLog/zh-cn_image_0000002798751168.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Dmlf6aOCROq_UuWvohgZTQ/zh-cn_image_0000002810167150.png)
  
 
 - 创建CSR文件成功后，可以在存储路径下获取生成的密钥库文件（.p12）、证书请求文件（.csr）。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/AIijPFqdSeapGjzOBwrGiw/zh-cn_image_0000002798591250.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/rlhLmV_VTHyHwN6CeqmgZw/zh-cn_image_0000002838447077.png)
  
 
  
@@ -125,7 +125,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 
 使用[生成密钥和证书请求文件](#section462703710326)，在AGC中申请和下载调试证书，将生成的证书保存至本地，供申请调试Profile文件使用，具体请参考[申请调试证书](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-cert-0000002283256797)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/WBoXNIT_SXq6nWP3kirc-w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/OdWUf_UOSF62tGry27tGiw/note_3.0-zh-cn.png) 
 
 如您未在AGC中注册该应用，申请前需要在AGC中注册，具体请参考[创建HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-create-app-0000002247955506)。
  
@@ -137,7 +137,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 
 
 - （可选）如需使用ACL权限，在AGC中[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138)。同时，在DevEco Studio配置文件中添加权限信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/6mUOryLsQRG7DVRVRq5eHA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Ve4-l5FRSOOu0jMDydiFqw/note_3.0-zh-cn.png) 
 
 
 - 若应用因特殊场景要求使用受限开放权限，请务必在此步骤进行申请，否则应用将在审核时被驳回。受限开放权限可申请的特殊场景请参考[受限开放权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions)。
@@ -159,7 +159,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/GgWM88TKQQqRFHFe2zdqEA/zh-cn_image_0000002827031133.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/QPu55FcgR4mS5ICzIFLdIw/zh-cn_image_0000002810327132.png)
  
 
 - 使用[申请调试证书](#section1723711253433)，在AGC中申请和下载Profile，将生成的Profile保存至本地，供配置签名使用，具体请参考[申请调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)。
@@ -185,7 +185,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 - Certpath File：选择[申请调试证书和调试Profile文件](#section1723711253433)中生成的数字证书文件，文件后缀为.cer。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/9cpxyI6eR8O0kzJ5pyYrDA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/HDa7RX8XT7y3NlMapod3mA/note_3.0-zh-cn.png) 
 
 
 - Store file、Profile file、Certpath file三个字段支持配置相对路径，以项目根目录为起点，配置文件所在位置的路径名称。
@@ -195,7 +195,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/c6qs6nYfTdiqwVk6gN6hpg/zh-cn_image_0000002827031131.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/bvAfGNXoRg67uR97V52TQA/zh-cn_image_0000002838367063.png)
  
 
 - 签名完成后，进入工程级build-profile.json5文件，在“signingConfigs”下查看配置成功的签名信息。

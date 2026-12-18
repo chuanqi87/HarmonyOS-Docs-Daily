@@ -46,7 +46,7 @@ C/C++开发建议搭配[OH_AudioStreamBuilderStruct](https://developer.huawei.co
 启动接口为非阻塞接口。等待用户操作弹框和系统返回异步回调期间，应用不应通过循环等待、同步锁等待等方式阻塞当前线程。C API启动接口返回AUDIOSTREAM_SUCCESS仅表示启动请求提交成功，不能作为最终授权结果。
      
 系统弹框示意图：
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/oKMK28bgROW9FUZvAivs0A/zh-cn_image_0000002806145884.jpg)    
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bybGbehGTjuGxl-tgnkv_A/zh-cn_image_0000002838484355.jpg)    
     
      []()[]()     
 #### [h2]开发步骤及注意事项(ArkTS)
@@ -84,7 +84,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/i8_gxgTbRk2oiuu1Ul6Epg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/r98ZVhfmQNuGeoIse-TEqg/note_3.0-zh-cn.png)         
          
 内录启动时还会进行用户授权检查，部分设备会展示系统授权或隐私提示弹窗，授权结果通过requestPlaybackCaptureStart()回调返回。
         
@@ -116,7 +116,7 @@ private readDataCallback: Callback<ArrayBuffer> = (buffer: ArrayBuffer): void =>
 };
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/2I3d2CSbQyaUt9hiCUFDBg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/W8HzTouES3S2FrOiL9vuZg/caution_3.0-zh-cn.png)         
          
 readData回调中不建议执行耗时任务。若需要编码、网络发送或复杂算法处理，建议将PCM数据转交给独立任务处理，避免数据回调阻塞导致丢帧、卡顿或杂音。
         
@@ -130,7 +130,7 @@ readData回调中不建议执行耗时任务。若需要编码、网络发送或
        
 示例通过递增playbackCaptureRequestId标识每次启动请求。回调返回时同时校验采集器实例和请求ID，避免旧请求回调修改当前内录状态。等待授权期间，应用应继续处理其他业务，避免同步阻塞当前线程。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/GfIOhlkfTreNUE6F68C6OQ/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/y9euoD3CSpOtLCKHnRlM4g/caution_3.0-zh-cn.png)         
          
 内录采集器不能通过start()接口启动。调用requestPlaybackCaptureStart()后，只有收到STATE_SUCCESS时，应用才应认为内录已启动成功。
         
@@ -297,7 +297,7 @@ OH_AudioStream_Result playbackCaptureModeResult =
        
 生成OH_AudioCapturer后，构造器不再使用，需要立即调用OH_AudioStreamBuilder_Destroy()释放构造器资源。设置内录模式失败时也需要销毁构造器。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/EKhKgXu7StqyPtkJc1hJ0Q/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/0AEcCs1hRnOc7jhQZ_6dkg/caution_3.0-zh-cn.png)         
          
           
 - OH_AudioCapturer_RequestPlaybackCaptureStart()返回AUDIOSTREAM_SUCCESS仅表示启动请求提交成功。只有异步回调返回AUDIOSTREAM_PLAYBACKCAPTURE_START_STATE_SUCCESS时，才表示内录启动成功。

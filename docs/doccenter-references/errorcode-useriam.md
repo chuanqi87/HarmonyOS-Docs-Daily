@@ -6,7 +6,7 @@
     
 本文档介绍用户认证服务特有的错误码。帮助开发者定位和处理认证相关的异常情况。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/8o-yvuaBT428Djh_vedg0w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/_05qrDCuQt6ryZYfLAzmeg/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -158,7 +158,7 @@ The authentication type is not supported.
 可能原因
      
       
-- 传入的认证类型参数无效，例如调用[getAvailableStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetavailablestatus9)接口时传入的authType参数不在支持的范围内（PIN、FACE、FINGERPRINT等）。
+- 传入的认证类型参数无效，例如调用[getAvailableStatus()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetavailablestatus9)接口时传入的authType参数不在支持的范围内（PIN、FACE、FINGERPRINT等）。
       
 - 传入的认证类型参数在本设备上不支持，例如在没有部署指纹传感器的设备上发起指纹认证。
      
@@ -168,7 +168,7 @@ The authentication type is not supported.
       
 - 请检查传入的认证类型参数是否正确，确保参数值在支持的范围内。
       
-- 发起认证之前，调用[getAvailableStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetavailablestatus9)预先检查设备是否支持指定的认证类型，如果设备不支持某种认证类型，建议切换到其他支持的认证类型。
+- 发起认证之前，调用[getAvailableStatus()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetavailablestatus9)预先检查设备是否支持指定的认证类型，如果设备不支持某种认证类型，建议切换到其他支持的认证类型。
      
     
     
@@ -186,7 +186,7 @@ The authentication trust level is not supported.
 可能原因
      
       
-- 调用[getAvailableStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetavailablestatus9)或[getUserAuthInstance](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetuserauthinstance10)接口时，传入的authTrustLevel参数不在有效范围内（应为ATL1(10000)、ATL2(20000)、ATL3(30000)或ATL4(40000)）。
+- 调用[getAvailableStatus()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetavailablestatus9)或[getUserAuthInstance()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetuserauthinstance10)接口时，传入的authTrustLevel参数不在有效范围内（应为ATL1(10000)、ATL2(20000)、ATL3(30000)或ATL4(40000)）。
       
 - 当前设备的认证能力无法达到指定的认证信任等级，例如在2D人脸认证设备上发起ATL4等级的人脸认证。
       
@@ -298,7 +298,7 @@ Authentication is locked out.
       
 - 提示用户认证已锁定，需等待锁定解除后才能继续认证。
       
-- 可通过[getAuthLockState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetauthlockstate22)接口查询当前锁定状态，包括剩余锁定时间和剩余尝试次数。
+- 可通过[getAuthLockState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetauthlockstate22)接口查询当前锁定状态，包括剩余锁定时间和剩余尝试次数。
       
 - 如果是临时锁定，提示用户等待锁定时间到期后重新尝试。
       
@@ -322,7 +322,7 @@ The type of credential has not been enrolled.
 可能原因
      
       
-- 调用userAuth模块的[getAvailableStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetavailablestatus9)接口检查认证能力时，传入的authType参数为FACE或FINGERPRINT，但用户未在设备上录入人脸或指纹凭据。
+- 调用userAuth模块的[getAvailableStatus()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetavailablestatus9)接口检查认证能力时，传入的authType参数为FACE或FINGERPRINT，但用户未在设备上录入人脸或指纹凭据。
       
 - 调用start接口发起认证时，请求的认证类型对应的凭据未录入，如发起指纹认证但用户未录入指纹。
       
@@ -338,7 +338,7 @@ The type of credential has not been enrolled.
       
 - 如果用户未录入，引导用户前往系统设置录入相应凭据（人脸、指纹或PIN）。
       
-- 可通过[getEnrolledState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetenrolledstate12)接口查询凭据注册状态。
+- 可通过[getEnrolledState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetenrolledstate12)接口查询凭据注册状态。
       
 - 如果用户拒绝录入，建议切换到其他已录入的认证类型。
       

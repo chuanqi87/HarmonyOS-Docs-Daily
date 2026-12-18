@@ -71,7 +71,7 @@ USB串口配置管理中，波特率、数据位、校验位和停止位是串�
 
 开发者可以通过上述接口获取和设置串口的配置：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/7rMtLndMQW6CkSGPE2L_Hg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/qniH4JyZR3GoXw-OW9UxjQ/note_3.0-zh-cn.png) 
  
 以下示例代码只是获取和设置串口的配置的必要流程，需要放入具体的方法中执行。
   
@@ -92,7 +92,7 @@ import { buffer, JSON } from '@kit.ArkTS';
 获取设备列表。
     
 ```TypeScript
-// 获取连接主设备的USB设备列表
+// 获取连接主设备的串口设备列表
 let portList: serialManager.SerialPort[] = serialManager.getPortList();
 console.info(`usbSerial portList: ${portList}`);
 this.logInfo_ += '\n[INFO] usbSerial portList: ' + JSON.stringify(portList);
@@ -121,8 +121,8 @@ if (!serialManager.hasSerialRight(portId)) {
     console.info('serial device request right result: ' + result);
     this.logInfo_ += '\n[INFO] serial device request right result: ' + JSON.stringify(result);
   }).catch((error: BusinessError) => {
-    console.error(`usb device request right failed : code=${error.code}, message=${error.message}`);
-    this.logInfo_ += '\n[ERROR] usb device request right failed: code=' + error.code + ', message=' + error.message;
+    console.error(`serial device request right failed : code=${error.code}, message=${error.message}`);
+    this.logInfo_ += '\n[ERROR] serial device request right failed: code=' + error.code + ', message=' + error.message;
   });
 } else {
   console.info('serial device already request right');

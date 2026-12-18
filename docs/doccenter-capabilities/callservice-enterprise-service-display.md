@@ -21,7 +21,7 @@
 -        
 来去电时，通过对端手机号隐私查询对应的企业服务信息，方便企业员工快速了解通话号码相关的服务数据，同时保障用户号码隐私。例如在外卖骑手给客户打电话场景中，系统在多个同类型的企业应用中同时查询时，应用本身与其他应用之间无法知晓具体的查询内容，保证查询号码以及返回数据的隐私和安全。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/SVkuidCbQ6eS6WQh2vVjtg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/d3IuwLU6SNiwK9tDd7jmOw/note_3.0-zh-cn.png)         
          
 来去电页面仅展示第一条企业服务信息数据，对于多个应用里同时存在数据时，按照应用包名的字典序排序，展示首个查询结果。
         
@@ -63,13 +63,13 @@
 -        
 进入“项目设置 > 开放能力管理”页面，点击“企业服务信息展示”对应的“申请”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ooWYkwOdRdqnhCZwLW2nKw/zh-cn_image_0000002834386029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/p9ZjUQGgQTKz02zYWKqnpg/zh-cn_image_0000002810364810.png)
       
       
 -        
 请根据实际业务需求在弹框中填写对应信息，完成后，点击右上角“提交”，提交后将在3个工作日内完成审核，审核结果请在[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)查看。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ZZqMQ7NDTRWUFOeCKCZ-Ww/zh-cn_image_0000002805986342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ksUuUcw5RRWXeH775reSHw/zh-cn_image_0000002838524707.png)
       
      
     
@@ -79,7 +79,7 @@
      
 当企业服务信息展示能力申请成功后，需要重新[申请Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)。并且在DevEco Studio中替换新申请的调试Profile。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/N3kF-8DNSPuKriloEF0r8A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/lOYePgrvRSal4_bePuYSfg/note_3.0-zh-cn.png)       
        
 在应用正式发布前，需要替换成[发布Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-release-profile-0000002248341090)。
       
@@ -93,7 +93,7 @@
 -        
 在工程内创建一个ExtensionAbility类型的自定义组件并继承[CallerInfoQueryExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/callservicekit-callerinfoquery-extension-ability#callerinfoqueryextensionability)，完成[onQueryBusinessServiceData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/callservicekit-callerinfoquery-extension-ability#onquerybusinessservicedata)方法的复写。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Y5RH-kb_RUeslUwCF0qLGg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/zt-IJdJOT6-SB5FxS9oUlQ/note_3.0-zh-cn.png)         
          
 由于调用[onQueryBusinessServiceData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/callservicekit-callerinfoquery-extension-ability#onquerybusinessservicedata)方法时，系统先创建应用的AbilityStage实例，请勿在AbilityStage中添加过于复杂耗时的逻辑，避免调用超时。
         

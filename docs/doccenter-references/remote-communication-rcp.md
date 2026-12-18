@@ -2225,7 +2225,7 @@ cookie仓库标识。只能包含大写字母、小写字母和下划线。
 
  | 错误码ID  | 错误信息 
   
- | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. 
+ | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. The identifier is incorrect. 
   
  
  
@@ -2295,7 +2295,7 @@ expires应是符合[RFC 7231](https://www.rfc-editor.org/rfc/rfc7231.html)协议
 
  | 错误码ID  | 错误信息 
   
- | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. 
+ | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. The domain or expires is incorrect. 
  
  | [1007900999](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900999-内部错误)  | Internal Error. 
   
@@ -2475,7 +2475,7 @@ deleteCookies(cookies?: ResponseCookie | ResponseCookie[]): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. 
+ | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. The domain or expires is incorrect. 
  
  | [1007900999](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900999-内部错误)  | Internal Error. 
   
@@ -4406,7 +4406,7 @@ new (maxSize: number, pausePolicyOverride: ReceivingPausePolicy): INetworkOutput
 []()[]()
 #### INetworkOutputQueue
 
-INetworkOutputQueue是用读响应体的同步读队列。通过new [NetworkOutputQueue](#networkoutputqueue)()来构造。
+INetworkOutputQueue是用于读响应体的同步读队列。通过new [NetworkOutputQueue](#networkoutputqueue)()来构造。
  
 模型约束： 此接口仅可在Stage模型下使用。
  
@@ -4782,7 +4782,7 @@ type ServiceType = 'default' | 'background' | 'realtimeVoice' | 'realtimeVideo' 
  
  | 'upload'  | 表示上传服务类型，适用于上传资源服务。 
  
- | 'browser'  | 表示浏览器服务类型，适 用于浏览器中的网页加载和交互。 
+ | 'browser'  | 表示浏览器服务类型，适用于浏览器中的网页加载和交互。 
   
  
  
@@ -5479,7 +5479,7 @@ HTTP简单表单数据字段。
 
  | 类型  | 说明 
   
- | { [k: string]: [FormFieldValue](#formfieldvalue) | [FormFieldValue](#formfieldvalue)[] }  | 表示值的类型为一个或者多个多部分表单数据字段值，值的类型为[FormFieldValue](#formfieldvalue)或[FormFieldValue](#formfieldvalue)的数组，可取任意值。 
+ | { [k: string]: [FormFieldValue](#formfieldvalue) | [FormFieldValue](#formfieldvalue)[] }  | 表示值的类型为一个或者多个简单表单数据字段值，值的类型为[FormFieldValue](#formfieldvalue)或[FormFieldValue](#formfieldvalue)的数组，可取任意值。 
   
  
  
@@ -6134,7 +6134,7 @@ HTTP请求各阶段相关的时间信息的接口。
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/UkZ9pE1_SYWBGTUgUNOYcA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ICxG_l1tSvKBToXps2uYfg/note_3.0-zh-cn.png) 
  
 TimeInfo时间线：请求开始 （0时刻） -> nameLookupTimeMs（DNS解析）-> connectTimeMs（建立连接）-> tlsHandshakeTimeMs（TLS握手）-> preTransferTimeMs（请求业务数据发送到服务器的时间点） -> startTransferTimeMs（从服务器接收到首包数据的时间点），各时间节点所显示的时间均相对于0时刻，即从0时刻开始计时的时间。例如tlsHandshakeTimeMs为150.1ms，指从发起请求时间0开始，直到TLS握手结束所花费的时间为150.1ms。
   
@@ -8188,7 +8188,7 @@ set(key: ResponseCacheKey, response: CachedResponse, expirationPolicy?: Expirati
 
  | 错误码ID  | 错误信息 
   
- | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. 
+ | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. Reported in case parameter verification failed. 
  
  | [1007900985](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900985-文件系统io错误)  | File system IO error. 
   
@@ -8272,7 +8272,7 @@ get(key: ResponseCacheKey): Promise<ResponseCacheRecord>
 
  | 错误码ID  | 错误信息 
   
- | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. 
+ | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. Reported in case parameter verification failed. 
  
  | [1007900985](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900985-文件系统io错误)  | File system IO error. 
   
@@ -8449,7 +8449,7 @@ remove(key: ResponseCacheKey): Promise<boolean>
 
  | 错误码ID  | 错误信息 
   
- | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. 
+ | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. Reported in case parameter verification failed. 
  
  | [1007900985](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900985-文件系统io错误)  | File system IO error. 
   
@@ -8523,7 +8523,7 @@ removeMultiple(url: URLOrString, matchKind: URLMatchKind, method?: HttpMethod): 
 
  | 错误码ID  | 错误信息 
   
- | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. 
+ | [1007900401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900401-接口参数错误)  | Parameter error. Reported in case parameter verification failed. 
  
  | [1007900985](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-remote-communication#section1007900985-文件系统io错误)  | File system IO error. 
   

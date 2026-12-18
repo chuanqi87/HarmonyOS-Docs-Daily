@@ -11,7 +11,7 @@
      
 本章节将向您介绍如何使用朗读组件，效果如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/LjvivAQnRxyj6qYzIlavIQ/zh-cn_image_0000002834466577.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/KR0OoGYYTxOY5lGHfX4dFQ/zh-cn_image_0000002810525356.png)
     
     
      []()[]()     

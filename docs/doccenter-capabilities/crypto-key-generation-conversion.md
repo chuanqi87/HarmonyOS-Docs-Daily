@@ -81,7 +81,7 @@ DES（Data Encryption Standard）算法。
      
 基本特点：
      
-DES是一种分组加密算法，它将明文分成64位的块，然后对每个块进行加密操作。
+DES是一种分组密码算法，它将明文分成64位的块，然后对每个块进行加密操作。
      
 当前支持以字符串参数生成DES密钥，具体的“字符串参数”由“对称密钥算法”和“密钥长度”拼接而成，用于在创建对称密钥生成器时，指定密钥规格。
      
@@ -361,7 +361,7 @@ RSA（Rivest–Shamir–Adleman），当前支持使用字符串参数和密钥�
      
 以字符串参数生成RSA密钥，具体的“字符串参数”由“RSA密钥类型”和“素数个数”使用符号“|”拼接而成，用于在创建非对称密钥生成器时，指定密钥规格。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/AVH33kh5TFeVo1DNGyNfWw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/m5ncxQV_Q_mPRV--quRXDA/note_3.0-zh-cn.png)       
        
 生成RSA非对称密钥时，默认素数为2，PRIMES_2参数可省略。
       
@@ -403,7 +403,7 @@ RSA（Rivest–Shamir–Adleman），当前支持使用字符串参数和密钥�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/sMAiTxjjQEeDZD8mSly6WQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/KgMoZgOwSvuYLO7LhIEc2A/caution_3.0-zh-cn.png)       
        
 使用同步接口生成RSA2048、RSA3072、RSA4096和RSA8192非对称密钥会增加耗时。
        
@@ -481,7 +481,7 @@ ECC（Elliptic Curve Cryptography），是一种基于椭圆曲线数学的公�
      
 使用字符串参数生成
      
-以字符串参数生成ECC密钥，具体的“字符串参数”由“非对称密钥算法”和“密钥长度”拼接而成，用于在创建非对称密钥生成器时，指定密钥规格。
+以字符串参数生成ECC密钥，具体的“字符串参数”由“非对称密钥算法”和“密钥长度”拼接而成，对于BrainPool曲线和Secp256k1曲线，“字符串参数”由“非对称密钥算法”和“曲线名”使用连接符“_”拼接而成（如ECC_BrainPoolP160r1和ECC_Secp256k1），用于在创建非对称密钥生成器时，指定密钥规格。
      
       
                
@@ -529,7 +529,7 @@ ECC（Elliptic Curve Cryptography），是一种基于椭圆曲线数学的公�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/wLx4DBPvRbiRWBMP0ediEA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/1ukGtm-mSkCxxlhN79AoQQ/caution_3.0-zh-cn.png)       
        
 创建ECC非对称密钥生成器时，如果用于随机生成密钥，生成的ECC密钥规格与创建密钥生成器时指定的密钥规格一致。如果用于密钥转换，生成的ECC密钥规格与密钥转换时指定的密钥数据规格一致。
       
@@ -601,7 +601,7 @@ pk：公钥，是椭圆曲线上的一个点， pk = sk * g。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/1lmL7sF9TNOH3AU1Cxy6tg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/6BT3bW9CQqeDimbvI5dvUw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -619,7 +619,7 @@ g和pk为ECC曲线上的点，属于[Point](https://developer.huawei.com/consume
      
 从API版本11开始，支持使用曲线名来生成ECC公共密钥参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_a7wmup3SviXedOuc3Y69g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ChhNMYpvRTiyemH-xea6ZA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -657,7 +657,7 @@ DSA（Digital Signature Algorithm），是一种基于模运算和整数有限�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/CulzziEuR8CBh-Sfj6pJkQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/MBGb-A5dT7W8cZReHKbmkA/caution_3.0-zh-cn.png)       
        
 使用同步接口生成DSA2048、DSA3072非对称密钥或明文长度超过2048位会导致耗时增加。
        
@@ -723,7 +723,7 @@ pk：公钥，pk = (g ^ sk) mod p。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/66pxvyYDR0S2IORzKqLzFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/D5AGboZrQLOn2zq8ansDvg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -823,7 +823,7 @@ pk：公钥，是椭圆曲线上的一个点，pk = sk * g。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/rH2L2j3AS1qQsHqJebaSzw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/8jXKA60yQgmxNsbmcPpu7w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -839,9 +839,9 @@ g和pk为SM2曲线上的点，属于[Point](https://developer.huawei.com/consume
      
 使用曲线名生成密钥参数
      
-从API版本11开始，支持使用曲线名称生成SM2公钥参数。
+从API版本11开始，支持使用曲线名称生成SM2公共密钥参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/g9GR-hnAR-e1R4ialWLieg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/nFQREN_FTM2i_RlngEYI-A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -859,7 +859,7 @@ g和pk为SM2曲线上的点，属于[Point](https://developer.huawei.com/consume
      []()[]()     
 #### [h2]Ed25519
      
-Ed25519算法是基于EdDSA算法的数字签名算法，密钥长度为256位，采用Edwards曲线实现。该算法不支持加解密，主要用于数字签名和验证。
+Ed25519算法是基于EdDSA算法的数字签名算法，密钥长度为256位，采用Edwards曲线实现。该算法不支持加解密，主要用于数字签名和验签。
      
 当前支持使用字符串参数和密钥参数生成Ed25519密钥。
      
@@ -907,7 +907,7 @@ pk：公钥，一个 32 字节的值，从私钥派生而来。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ebClDPpWSTuk7h8KPAh4Gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xdDG2VxFSOCZJm2JcpvD7g/note_3.0-zh-cn.png)       
        
 Ed25519密钥参数没有公共参数，不支持通过公共参数生成密钥。
       
@@ -965,7 +965,7 @@ pk：公钥，一个 32 字节的值，从私钥派生而来。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/gquvBSXeR4C95q4wAy5-Rw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/y_7-u33ST9GI-mlJ3ImRvg/note_3.0-zh-cn.png)       
        
 X25519没有公共密钥参数，不支持通过公共参数生成密钥。
       
@@ -1011,7 +1011,7 @@ DH（Diffie–Hellman key exchange），是一种密钥协商算法，只涉及�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/4l5cwmyRQXiBJumDHPiNYw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/fr1LgTVkSEy6P26kSesaoQ/caution_3.0-zh-cn.png)       
        
 创建DH非对称密钥生成器时，如果用于随机生成密钥，生成的DH密钥规格与创建密钥生成器时指定的密钥规格一致；如果用于密钥转换，生成的DH密钥规格与密钥转换时指定的密钥数据规格一致。
       

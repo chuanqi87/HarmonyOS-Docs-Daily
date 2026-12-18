@@ -19,7 +19,7 @@ Scenario Fusion Kit提供服务号关注组件功能，调用该接口可以在�
 -        
 用户关注服务号失败，则会出现错误提示。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/hN3a-QbNQDiuddNmmyYMqQ/zh-cn_image_0000002834466357.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/6DIgxMwcSYeHn9qo37LQ-A/zh-cn_image_0000002806146604.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/nKQt-PubSbaVU7g1pB-1DQ/zh-cn_image_0000002810525138.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9O5AuEGdT_CKnYKqS5fJPA/zh-cn_image_0000002838485071.png)
       
      
     

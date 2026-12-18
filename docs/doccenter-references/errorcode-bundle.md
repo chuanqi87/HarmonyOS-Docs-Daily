@@ -4,7 +4,7 @@
 # 包管理子系统通用错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/zu6x5fwwTxyD7lO_M6aJEA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/38J9tvm0Sz-hu2VnZiUOow/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -329,7 +329,7 @@ hdc shell "bm dump -n com.xxx.demo |grep versionCode"
 -        
 新安装的应用查看版本，HAP或者HSP用DevEco Studio打开，查看里面module.json文件中的versionCode字段配置。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/rRbwRlw5SpSeogDvlkmK7g/zh-cn_image_0000002805986976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/suazt90RTFuFcq5SVWKmIA/zh-cn_image_0000002838525341.png)
       
      
     

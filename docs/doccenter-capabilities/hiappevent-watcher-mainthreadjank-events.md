@@ -21,7 +21,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/91f9Q2FKRti8ROkE-xH7rw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/0QEbt7GfRt671M5FdIUpMA/note_3.0-zh-cn.png)       
        
 主线程超时事件支持在[应用分身](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/app-clone)场景下使用 HiAppEvent 进行订阅，支持在元服务场景下使用HiAppEvent 进行订阅，从 API version 22 开始支持在[输入法应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/inputmethod-application-guide)场景下使用 HiAppEvent 进行订阅。
       
@@ -33,7 +33,7 @@
      
 详见[主线程超时检测原理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/apptask-timeout-guidelines#主线程超时检测)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/oSrQz5RTQbqer8Niwo-W2Q/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/mwcDwpj7Sr6hBiU48MIkvg/caution_3.0-zh-cn.png)       
        
 当开发者通过DevEco Studio的Debug按钮安装并启动应用时，会自动关闭当前工程的超时检测机制。避免调试过程出现超时检测影响开发者调试。
       
@@ -73,7 +73,7 @@ setEventConfig接口不提供主线程超时结束自动停止采样栈的功能
      
 主线程超时采样栈配置参数的定义。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/yxRut26MQQGMsiruYwPYRw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/EtMHBPIWT8iQdMi3wGtG0w/caution_3.0-zh-cn.png)       
        
 log_type参数为必选项。
        
@@ -153,7 +153,7 @@ sample_count说明：
 -        
 参数设置示例
        
-导入头文件。
+编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，导入依赖模块。示例代码如下：
        
 ```TypeScript
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -341,7 +341,7 @@ name为EVENT_MAIN_THREAD_JANK
      
 接口不提供主线程超时结束自动停止采样栈的功能，config参数作如下配置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/BtZTgDpfQfKvx0r4OWmApw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/6mFXFSZuTPu2fqhxyteiCg/caution_3.0-zh-cn.png)       
        
 MAIN_THREAD_JANK_PARAM_LOG_TYPE为必选配置项。
        
@@ -528,7 +528,7 @@ name为EVENT_MAIN_THREAD_JANK_V2
      
 从API version 22开始，name可以为EVENT_MAIN_THREAD_JANK_V2，接口提供主线程超时结束自动停止采样栈的功能，config参数作如下配置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/XgWaZ6iUQWiV6FGe26PZrA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/C0TaTXg6S5a9wuMiFeUUnA/caution_3.0-zh-cn.png)       
        
 配置项名称为相关预定义的宏。
        
@@ -575,7 +575,7 @@ MAIN_THREAD_JANK_PARAM_AUTO_STOP_SAMPLING为"true"或"false"，转换为布尔�
                  
         
           | MAIN_THREAD_JANK_PARAM_SAMPLE_COUNT          | const char*          | 否          |           
-主线程超时采样次数。系统检测到当前主线程执行任务时长达到可采样阈值时，系统检测到当前主线程执行任务超过采样限制后，开始周期性采集堆栈，每个间隔采集一次堆栈，共采集MAIN_THREAD_JANK_PARAM_SAMPLE_COUNT次。
+主线程超时采样次数。系统检测到当前主线程执行任务时长达到可采样阈值时，开始周期性采集堆栈，每个间隔采集一次堆栈，共采集MAIN_THREAD_JANK_PARAM_SAMPLE_COUNT次。
           
 默认值：10次。
           

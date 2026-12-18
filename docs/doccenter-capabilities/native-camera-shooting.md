@@ -7,7 +7,7 @@
      []()[]()     
 #### 概述
      
-拍照是相机的重要功能之一，拍照模块基于相机复杂的逻辑，为了保证用户拍出的照片质量，在中间步骤可以设置分辨率、闪光灯、焦距、照片质量及旋转角度等信息。
+从API版本21开始，支持拍照功能。拍照是相机的重要功能之一，拍照模块基于相机复杂的逻辑，为了保证用户拍出的照片质量，在中间步骤可以设置分辨率、闪光灯、焦距、照片质量及旋转角度等信息。
      
 目前相机开发有两种相机拍照方案，分别是相机[分段式拍照](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-camera-deferred-capture)和相机单段式拍照（本文将以单段式拍照为基础进行说明）。
      
@@ -124,7 +124,7 @@ Camera_ErrorCode NDKCamera::CreatePhotoOutputWithoutSurfaceId()
 -        
 注册单段式(PhotoAvailable)拍照回调，若应用希望快速得到回图，推荐使用[分段式拍照回调(PhotoAssetAvailable)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-camera-deferred-capture)。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/gW1ozkdTSJqElbXWkxIctw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/roy9_d2gReuhZeRR_YYCWA/caution_3.0-zh-cn.png)         
          
 如果已经注册了PhotoAssetAvailable回调，并且在Session开始之后又注册了PhotoAvailable回调，PhotoAssetAvailable和PhotoAvailable同时注册，会导致流被重启，仅PhotoAssetAvailable生效。
          
@@ -533,7 +533,7 @@ Camera_ErrorCode NDKCamera::TakePicture(int32_t degree)
      
 单段式拍照的体验主要由出图速度和最终图片质量衡量。因此，为满足开发者在不同场景下的差异化需求，对这两项指标的侧重也不同。例如，街头抓拍要求快速捕捉瞬间，而风景或人像拍摄则更追求极致的画质。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/1kHr9k66SvWuR33kCC5WCQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/HNX3_yP8SjqXLrGAfwvTnw/caution_3.0-zh-cn.png)       
        
 仅单段式拍照支持设置画质优先策略。若在分段式拍照中设置画质优先策略，该设置将无效。
       
@@ -739,7 +739,7 @@ void PhotoOutputOnFrameEnd(Camera_PhotoOutput *photoOutput, int32_t frameCount)
 ```
 void PhotoOutputOnError(Camera_PhotoOutput *photoOutput, Camera_ErrorCode errorCode)
 {
-    OH_LOG_INFO(LOG_APP, "PhotoOutput errorCode = %{public}d", errorCode);
+    OH_LOG_ERROR(LOG_APP, "PhotoOutput errorCode = %{public}d", errorCode);
 }
 ```
        

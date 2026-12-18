@@ -11,7 +11,7 @@
      
 应用使用[HdsListItemCard (列表卡片)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdslistitemcard)组件实现多设备上的系统列表样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/NUdfHKGWStK6bakCpk5l9g/zh-cn_image_0000002806145646.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/xIkeGLXpQj2qA5nDIyEnzg/zh-cn_image_0000002838484117.jpg)
     
     
      []()[]()     

@@ -12,7 +12,7 @@ SecureSession继承自[Session](https://developer.huawei.com/consumer/cn/doc/doc
     
 通过[createSession](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createsession11)接口传入[SceneMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#scenemode11)为SECURE_PHOTO模式创建一个安全模式的会话。该模式开放给人脸识别、银行等有安全诉求的应用，需要结合Device Security Kit使用，支持同时输出普通预览流和安全流的业务场景。请参考[安全相机开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-secure-photo)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/kYDsJlZ4Ry22KkJUqgs0hg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/QzQmYuyqQT61_7FxLAvh0Q/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -95,7 +95,7 @@ on(type: 'error', callback: ErrorCallback): void
      
 监听安全相机会话的错误事件，通过注册回调函数获取结果。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/7LOWmqZ0TWGGXV_lOtjCDQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/VJflYpg2Sha92dsBSaXLXA/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -171,7 +171,7 @@ on(type: 'focusStateChange', callback: AsyncCallback<FocusState>): void
      
 监听相机聚焦的状态变化，通过注册回调函数获取结果。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/wlSOvhrvQFiUinvnTkossg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/N-2w8X6LQ-y5QAh08U0gxg/note_3.0-zh-cn.png)       
        
 当前注册监听接口，不支持在on监听的回调方法里，调用off注销回调。
       
@@ -207,7 +207,9 @@ function callback(err: BusinessError, focusState: camera.FocusState): void {
 }
 
 function registerFocusStateChange(secureSession: camera.SecureSession): void {
-  secureSession.on('focusStateChange', callback);
+  if (secureSession.getFocusMode() == camera.FocusMode.FOCUS_MODE_AUTO) {
+    secureSession.on('focusStateChange', callback);
+  }
 }
 ```
     

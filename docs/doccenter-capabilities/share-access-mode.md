@@ -17,7 +17,7 @@
    | 
 直接使用系统分享面板
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/hE5wlFnrRhmbzGFMINqSLw/zh-cn_image_0000002806146638.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/TJnvYd7WSveluU1ObI4EjA/zh-cn_image_0000002838485105.png)
   
  
  | 半接模式  | 
@@ -27,7 +27,7 @@
    | 
 左侧为自开发分享面板，同时提供系统分享入口，用户点击时调用系统分享面板
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/7xg-_b_yRF-QquEHiYu58Q/zh-cn_image_0000002834386399.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/1v7gAnc_RnSUfwag6F6mxg/zh-cn_image_0000002810365178.png)
   
   
  
@@ -41,7 +41,7 @@
 []()[]()
 #### 半接模式示例代码片段
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/rT9VJx_4QZOzYIIuZPvzAg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/VveB_G_GQVWLX9oWpTK-Ew/note_3.0-zh-cn.png) 
  
 为了确保用户获得良好的分享体验，图标请使用HarmonyOS系统资源"$r('sys.symbol.share')"，文本使用"系统分享"，请勿自行更改。
   

@@ -22,7 +22,7 @@
           | 1          | [开通推送服务与接入准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-config-setting)          |           
 在开发应用前，请先参考[开通步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-config-setting#开通步骤)开通推送服务。其中配置签名信息时，请使用手动签名方式。
           
-DevEco Studio 6.0.0 Beta5版本开始，新增[自动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing#section18815157237)方式。
+DevEco Studio 6.0.0 Beta5版本开始，新增[自动签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto)方式。
                  
         
           | 2          | [申请通知消息自分类权益](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-apply-right#申请通知消息自分类权益)          |           
@@ -67,6 +67,6 @@ Push Kit支持的所有消息类型及使用场景可以参考[推送消息类�
 -        
 权益申请通过后，请参考对应消息类型的开发指南章节进行开发。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Xcu1wOadTla1iEUiEUwuNw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aeJGHg-8TKGQwQu7pf18oA/note_3.0-zh-cn.png)         
          
 如果您的项目之前已经基于HarmonyOS 3.x/4.x的系统接入过Push Kit，现在需要给HarmonyOS Next/5.x及之后的系统版本推送通知，客户端和服务端仍然需要按照上述开发流程重新进行开发。

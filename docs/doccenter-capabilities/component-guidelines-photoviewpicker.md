@@ -12,7 +12,7 @@
 
  | 宫格页  | 大图页 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/1Ww1kmolS1S9LgaDIS7l_g/zh-cn_image_0000002805986078.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/QTDrSvNLSSaOyZ_OQE2Q_Q/zh-cn_image_0000002834465759.jpg) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/g5JXpltqSTmXloOyOFmqQQ/zh-cn_image_0000002838524447.jpg)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/sZRk5y-sR3-Oo0BPdltPXA/zh-cn_image_0000002810524546.jpg) 
   
  
   
@@ -99,7 +99,7 @@ this.pickerOptions.isPhotoTakingSupported = true;
 - 
 勾选图片/视频，将上报图片URI供应用使用。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Bm3vKldUS7OltfEe0idLEA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/AIUS2n25RAy81jzrutDsPQ/note_3.0-zh-cn.png) 
   
 
 - 

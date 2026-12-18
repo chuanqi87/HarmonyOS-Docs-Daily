@@ -57,7 +57,7 @@ RequestPermission标签
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Fea17F35RUW3o3DZVwWFPQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/zRp0XK6tQcyEmtcYEoccQQ/note_3.0-zh-cn.png)         
          
           
 -            
@@ -77,7 +77,7 @@ bin文件声明的权限不能超过集成它的应用声明的权限，否则�
        
 例如，需要给bin文件声明权限ohos.permission.A、ohos.permission.B、ohos.permission.C，可以按照如下格式编写.permission节内容：
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kR3PIo8tSliojbgrqod1JA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/PJjBhL8WQly-gD_WCpUknQ/note_3.0-zh-cn.png)         
          
 下述json样例中的permission名称仅为示例，开发者在使用时，需要根据应用权限列表，配置真实可用的权限名。
         
@@ -137,7 +137,7 @@ bin文件中若存在.permission节，则要求.permission节内容是一个合�
      
 系统为应用内集成的bin文件提供了继承父进程权限的机制，bin文件可在其权限声明中增加继承权限“[ohos.permission.INHERIT_PARENT_PERMISSION](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all#ohospermissioninherit_parent_permission)”，在bin文件声明该权限后，其启动加载时可以获取到父进程的授权方式为system_grant，且权限级别为normal、system_basic、system_core的所有权限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/36sAA6tEQpaGllvmfTzdIA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/HzQEg5NjS6iJsijlvJSZOw/note_3.0-zh-cn.png)       
        
 [ohos.permission.INHERIT_PARENT_PERMISSION](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all#ohospermissioninherit_parent_permission)权限本身不会被子进程继承。
       
@@ -149,7 +149,7 @@ bin文件中若存在.permission节，则要求.permission节内容是一个合�
      
 bin文件被拉起后，如需使用受保护的系统能力，应独立声明自身所需的权限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ESAg6eO2TWmaGvMIODH4OQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/VCnF-ncnQfiXnTPGqZkHEg/note_3.0-zh-cn.png)       
        
 若bin文件运行时不需要使用受权限保护的系统能力，则bin文件无需声明权限，可跳过本小节。
       
@@ -193,7 +193,7 @@ objcopy --add-section .permission=module.json EXAMPLE EXAMPLE_OUT
        
 [Command Line Tools](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-commandline-get)内置了对objcopy命令的支持，开发者也可选用其他objcopy工具。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/UF5M7ArUTIqpQjsnNBEXWg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/mHpzY3mISv6p7QRESRZ_mA/note_3.0-zh-cn.png)         
          
 使用不同来源的objcopy工具可能导致bin文件结构被破坏（如Windows版本的llvm-objcopy工具），进而引发加载时出现预期外的问题。建议在执行objcopy操作后，比对文件大小等属性，确认与原始文件是否存在差异。
         
@@ -217,7 +217,7 @@ objcopy --add-section .permission=module.json EXAMPLE EXAMPLE_OUT
      
 例如，需要将HAP部署在abi类型为arm64-v8a的PC/2in1设备上时，bin文件EXAMPLE应放置在如下目录：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3tv3aUp2QAGCoM3td-fi3Q/zh-cn_image_0000002834464149.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/KRi7hZioQKOUfApYdar56A/zh-cn_image_0000002838522835.png)
      
 在[module.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)中配置[executablebinarypaths标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#executablebinarypaths标签)，用于声明HAP中包含的可执行bin文件。该标签配置bin文件的路径，为相对路径，必须以libs/{abi}/为前缀，其中{abi}为设备CPU架构类型（如arm64-v8a、x86_64、armeabi-v7a）：
      

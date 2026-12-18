@@ -15,7 +15,7 @@
      
 三方应用通过订阅故障事件和使能记录页面切换日志来获取故障发生时的页面切换日志信息，其实现原理如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/bzxxh-2CRjaHNnlYKlrgjQ/zh-cn_image_0000002806145846.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/1kX1AGy9SGOJh9xQ3NAe0g/zh-cn_image_0000002838484317.png)
      
 详细步骤如下：
      
@@ -114,7 +114,7 @@ page_switch-com.example.myapplication-1-1.log
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/qK18DRQHRK6fjSu8D9wpaw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/HQZMuRTwT_Wpq143bfetjw/note_3.0-zh-cn.png)         
          
 进程名：进程名需去除末尾:N后缀；进程名中包含:、/、- 字符时，对应字符统一替换为 _。
          
@@ -142,7 +142,7 @@ page_switch-com.example.myapplication-1-1-20260509142812417.log
                  
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/VcK7ubIfSBuPdGsHMMO_8Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/HCRt_peJQQGT_3bxFaugaQ/note_3.0-zh-cn.png)         
          
 进程名、实例索引、文件索引与页面切换日志文件名称里的说明相同。
          

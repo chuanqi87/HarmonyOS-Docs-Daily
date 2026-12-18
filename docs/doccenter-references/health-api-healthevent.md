@@ -15,7 +15,7 @@
 import { healthService } from '@kit.HealthServiceKit';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/F609ZWaTTW6NYCyHV3x9QA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/W0Gs09G_Re-3KNaXtetZBg/note_3.0-zh-cn.png) 
  
 此模块为healthService子模块，需通过healthService.healthEvent方式使用。
   
@@ -191,7 +191,7 @@ onEvent(eventList: HealthEvent[], option?: SubscribeOptions): Promise<void>
  
 订阅健康事件，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ZfPwVPrNROSF1ZcPSlP8YA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/0hjUhl7_RHaCkJme6hXzkA/note_3.0-zh-cn.png) 
  
 上述接口调用前，需先使用[init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthstore#healthstoreinit)方法进行初始化。
   
@@ -233,7 +233,7 @@ onEvent(eventList: HealthEvent[], option?: SubscribeOptions): Promise<void>
 
  | 错误码ID  | 错误信息 
   
- | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. 
+ | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)  | Permission verification failed. The application does not have the permission required to call the API. 
  
  | [1009100001](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#section1009100001-不支持的事件类型)  | Unsupported event types. 
  
@@ -263,7 +263,7 @@ offEvent(eventList: HealthEvent[]): Promise<void>
  
 取消订阅健康事件，使用Promise异步回调。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/9Hva6L6ySqy9uIjK2rFkkA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/_EK00zlxQgGspfeL1N4I5Q/note_3.0-zh-cn.png) 
  
 上述接口调用前，需先使用[init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/health-api-healthstore#healthstoreinit)方法进行初始化。
   

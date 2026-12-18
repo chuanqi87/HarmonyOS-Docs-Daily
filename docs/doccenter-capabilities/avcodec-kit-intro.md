@@ -93,7 +93,7 @@ sample：有相同时间属性的一组数据。
        
 视频编解码的逻辑如图所示。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/2uMjOpIOTL2SzPLRTN6oFQ/zh-cn_image_0000002834465643.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/t4eHoj8pTJeUF3v5a0tygg/zh-cn_image_0000002810524432.png)
        
 具体开发指导请参考[视频解码Surface模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-decoding#surface模式)、[视频编码Surface模式](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-encoding#surface模式)。
       
@@ -107,7 +107,7 @@ sample：有相同时间属性的一组数据。
        
 音频编解码逻辑如图所示。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/RmjOcdrdQ_6fIMBF_DgWbg/zh-cn_image_0000002806145894.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/41c4CBvSTK-GB3vEt26Wqg/zh-cn_image_0000002838484365.png)
        
 具体开发指导请参考[音频解码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-decoding)、[音频编码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-encoding)。
       
@@ -121,7 +121,7 @@ sample：有相同时间属性的一组数据。
        
 文件封装、解封装逻辑如图所示。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/v99VU2-bQzmmTkljDTx1kw/zh-cn_image_0000002834385653.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/9fUKReRWRQSF0cL-R3Ilnw/zh-cn_image_0000002810364438.png)
        
 具体开发指导请参考[媒体数据封装](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-video-muxer)和[媒体数据解封装](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-video-demuxer)。
       

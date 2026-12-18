@@ -15,13 +15,13 @@
      []()[]()     
 #### 约束与限制
      
-应用设备状态检测（DeviceVerify）能力不支持模拟器。支持设备：Phone、Tablet、PC/2in1、Wearable，从5.1.1(19)版本开始，新增支持TV设备。
+应用设备状态检测（DeviceVerify）能力不支持模拟器。支持设备：Phone、Tablet、PC/2in1、Wearable，新增支持设备：TV，从API版本26.0.1开始，新增支持设备：Car。
     
     
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KBb5PzjfSUayV3o2rqe55w/zh-cn_image_0000002834465439.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/0FVtajBnS2OKpcpzeDQkUg/zh-cn_image_0000002810524228.png)
      
 流程说明：
      
@@ -41,7 +41,7 @@ Device Security Kit返回DeviceToken。
 -        
 应用服务器发送DeviceVerify Rest请求到Device Security服务器，对该设备的标记状态（如是否已领取优惠券）进行查询（getDeviceStatus接口）和更新（setDeviceStatus接口）等操作。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/m-f5VUsbQqKJZqg3Q7pHKw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/FKtHJhtRTnmK_-GAi_sQNQ/note_3.0-zh-cn.png)         
          
 Device Security服务器为每个设备的每个应用提供了2个bit的状态存储和查询能力，这2个bit的具体含义由应用自行定义。
          
@@ -95,7 +95,7 @@ Device Security服务器返回DeviceVerify响应。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/w3l0mY96S-GZ4SCmOnhMRw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/9pAvRQApQIG5sm_kHrsIxA/caution_3.0-zh-cn.png)       
        
 当getDeviceToken接口由于网络不稳定或其他原因无法获取到DeviceToken时，应用需要考虑异常处理方案，避免出现应用依赖DeviceToken的基本功能不可用。例如应用重新调用getDeviceToken接口或采用其他风控因子进行判断。
       
@@ -109,7 +109,7 @@ Device Security服务器返回DeviceVerify响应。
      []()[]()     
 #### [h2]客户端开发
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/XqtU_WxoTl-Hyaqa6n_Ddg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/9tHITxNVTmyuBgxdbPSkZA/note_3.0-zh-cn.png)       
        
 请确保已打开[“应用设备状态检测”开关](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/devicesecurity-deviceverify-activateservice)并[申请调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-debug-profile-0000002248181278)。
       
@@ -153,7 +153,7 @@ function deviceTokenPromise(): Promise<String> {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/-qjRJmBVRtiKjhVhI1zUZQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/u44OopwERN-tIaa-m-gJfw/note_3.0-zh-cn.png)         
          
 deviceToken由Device Security Kit加密生成，每次调用生成Token均不一样，有效期1小时。
         
@@ -323,7 +323,7 @@ public class DeviceTokenServer {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/3HyyZ8fiSsmp5HCYMz3vng/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/dmZbxErhTauCV6U34KOEiA/note_3.0-zh-cn.png)       
        
         
 -          

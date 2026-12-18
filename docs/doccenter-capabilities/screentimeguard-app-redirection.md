@@ -13,13 +13,13 @@ Screen Time Guard Kit支持用户通过被管控应用拦截页跳转至当前�
 []()[]()
 #### 用户体验设计
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ah6FsLsJRTe_sQ-EwcEEEw/zh-cn_image_0000002834386391.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/T7FZsU48TCil8bsaEFstfw/zh-cn_image_0000002810365170.png)
  
   
 []()[]()
 #### 业务流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/MPbzPQ-IQdyRAtGf7eseEg/zh-cn_image_0000002806146634.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Tg-dlpv5StyMg8yWXEFGkw/zh-cn_image_0000002838485101.png)
  
 流程说明：
  
@@ -29,7 +29,7 @@ Screen Time Guard Kit支持用户通过被管控应用拦截页跳转至当前�
   
 
 - 
-用户点击拦截页面下方跳转按钮，健康使用设备查询被管控应用的token和对被管控应用生效的规则，将规则相关信息写入want自定义参数中。
+用户点击拦截页面下方跳转按钮，健康使用设备查询被管控应用的token以及对被管控应用生效的规则，并将这些规则信息写入want自定义参数中。
   
 
 - 

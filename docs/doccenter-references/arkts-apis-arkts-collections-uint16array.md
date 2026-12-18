@@ -6,11 +6,17 @@
 
 一种线性数据结构，底层基于[ArrayBuffer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-arkts-collections-arraybuffer)实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/YKR8E9dtQjCIQLTgSSCGBg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Iw7xoSHMSgmcieYiCvN3kA/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+  
+
   
 
  
@@ -1985,7 +1991,7 @@ for (const value of iterator) {
  
 返回一个迭代器，迭代器的每一项是Uint16Array中对应位置的元素值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/CWGYXOU1T8-UOMyRxMy0XQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/baOuOlVkSXmamcVCxVjeeQ/note_3.0-zh-cn.png) 
  
 本接口不支持在.ets文件中使用。
   

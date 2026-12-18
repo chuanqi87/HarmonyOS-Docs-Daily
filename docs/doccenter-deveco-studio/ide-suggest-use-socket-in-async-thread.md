@@ -94,6 +94,7 @@ struct SocketBadExample {
 #### 规则集
 
 ```screen
+plugin:@performance/recommended
 plugin:@performance/all
 ```
  

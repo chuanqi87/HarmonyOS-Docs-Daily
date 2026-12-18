@@ -206,7 +206,7 @@ export default class JsCardFormAbility extends FormExtensionAbility {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/14BJ_zFhR4iqfCcreci0XA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/b6z874cqSOisasP6d9oQMw/note_3.0-zh-cn.png)       
        
 FormExtensionAbility不能常驻后台，即在卡片生命周期回调函数中无法处理长时间的任务。
       
@@ -518,7 +518,7 @@ export default class JsCardFormAbility extends FormExtensionAbility {
      
 开发者可以使用类Web范式（HML+CSS+JSON）开发JS卡片页面。生成如下卡片页面，可以这样配置卡片页面文件：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/cKltOw0FTc-Q-iPI4Oe6BA/zh-cn_image_0000002834465357.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/xQ6MrWS7TAasdit5j36txA/zh-cn_image_0000002810524146.png)
      
       
 -        
@@ -754,7 +754,7 @@ JSON文件
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Po3LxEHbQFuzWapPR2QW_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/7iviWSdpTcGPsKdF_iLxVA/note_3.0-zh-cn.png)       
        
 "data"中JSON Value支持多级嵌套数据，在更新数据时，需要注意携带完整数据。
       

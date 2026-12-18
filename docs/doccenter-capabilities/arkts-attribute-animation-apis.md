@@ -6,7 +6,7 @@
     
 通过可动画属性改变引起UI上产生的连续视觉效果，即为属性动画。属性动画是最基础易懂的动画，ArkUI提供三种动画接口[animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)、[animation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-animatorproperty)和[keyframeAnimateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-keyframeanimateto)驱动组件属性按照动画曲线等动画参数进行连续的变化，产生属性动画。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/pFDZof2lQhu20mFBbs2Nhw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/-xOYdDLCS-ybFaHjJAG5qA/note_3.0-zh-cn.png)      
       
 本章节讨论的属性动画不是狭义的[属性动画 (animation)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-animatorproperty)，而是通过给定新的可动画属性终值，对属性产生动画的方式。
      
@@ -53,7 +53,7 @@ animateTo(value: AnimateParam, event: () => void): void
      
 [animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)接口参数中，value指定[AnimateParam对象](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-explicit-animation#animateparam对象说明)（包括时长、曲线等）event为动画的闭包函数，闭包内变量改变产生的属性动画将遵循相同的动画参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/pLgXa9TjSsyxCFs-a1VSjg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/8qYDk0JvR0S4uCd41eOotw/note_3.0-zh-cn.png)       
        
 直接使用animateTo可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-global-interface)的问题，建议使用[getUIContext()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-api#getuicontext)获取[UIContext](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext)实例，并使用[animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)调用绑定实例的animateTo。
       
@@ -114,7 +114,7 @@ struct attrAnimateToDemo2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/d_qY6p7jTVOznN6fbsY9Bg/zh-cn_image_0000002834464925.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/7QqZnc9ZQ8-jafZSsFwP8g/zh-cn_image_0000002838523615.gif)
     
     
      []()[]()     
@@ -179,7 +179,7 @@ struct attrAnimationDemo3 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/nVCKZBsJRY6UHBZmIxfYAQ/zh-cn_image_0000002806145176.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/M8QJJmHrSgCxw4yk9_RU_g/zh-cn_image_0000002810523712.gif)
     
     
      []()[]()     
@@ -258,9 +258,9 @@ struct KeyframeAnimateToDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-3fhJwPNQ9as49zIy5s9Yg/zh-cn_image_0000002834384933.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/lKMHh6aZRw-by_PbJ4mUGQ/zh-cn_image_0000002838483645.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/zGLf20FqSU-KkONy9tP8Rw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Vc0ktXgDThO_2cIesMyFQg/note_3.0-zh-cn.png)       
        
         
 -          

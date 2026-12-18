@@ -123,7 +123,7 @@ import('harlibrary').then((ns: ESObject) => {
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/JgwDjP9cRQKxymF0Eb6qkg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/D045dFUtQwOdhK-oSDfMhw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -765,11 +765,11 @@ import(packageName).then((ns: ESObject) => {
      
 当应用包含多个HAR包，HAR包之间的依赖关系比较复杂。在DevEco Studio中配置依赖关系时，可能会形成循环依赖。这时，如果HAR之间的依赖关系中仅有变量动态import，可以将HAR包之间直接依赖关系转移到HAP/HSP中配置，HAR包之间无需配置依赖关系，从而达到HAR包间依赖解耦的目的。如下示意图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/-C2vai8uTIyPVcR4xq822g/zh-cn_image_0000002834464241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/gl3I-r66QLugQJrCS_QU_w/zh-cn_image_0000002838522927.png)
      
 HAR之间的依赖关系转移至HAP/HSP后：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/R_I6XVHaQvixEtoWD_5RTA/zh-cn_image_0000002806144488.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/eViA6vcVQwqIE034sLProA/zh-cn_image_0000002810523022.png)
      
 使用限制
      
@@ -791,7 +791,7 @@ HAR之间的依赖关系转移至HAP/HSP后：
      
 下面的实例通过在单向依赖HAP->HAR1->HAR2->HAR3之上增加依赖HAR2->HAR1、HAR3->HAR1，形成了循环依赖。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/sac6mBnfRHCGQFPN610y4g/zh-cn_image_0000002834464241.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/aquGPmKcR2KMtKZ7jmwcLg/zh-cn_image_0000002838522927.png)
      
 ```TypeScript
 // HAP's src/main/ets/pages/Index.ets

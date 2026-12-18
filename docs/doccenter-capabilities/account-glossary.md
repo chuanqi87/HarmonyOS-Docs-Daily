@@ -55,7 +55,7 @@ OIDC（[OpenID Connect](https://openid.net/specs/openid-connect-core-1_0.html)�
 
   
 []()[]()
-#### [h2]permissions；数据或接口权限
+#### [h2]Permissions；数据或接口权限
 
 用于判断应用是否有权限调用Account Kit接口或获取用户数据。
  
@@ -75,7 +75,7 @@ OIDC（[OpenID Connect](https://openid.net/specs/openid-connect-core-1_0.html)�
 
   
 []()[]()
-#### [h2]scopes；应用需要访问的用户信息范围
+#### [h2]Scopes；应用需要访问的用户信息范围
 
 scope列表，用于获取用户数据。开发者向华为账号服务申请不同类型用户数据的标识，比如头像昵称（profile）、匿名手机号（quickLoginAnonymousPhone）等。
  
@@ -89,6 +89,6 @@ scope列表，用于获取用户数据。开发者向华为账号服务申请不
 
 华为账号用户同一开发者账号下的唯一标识。开发者有多个应用/元服务时，同一个开发者账号下的应用/元服务获取到用户的UnionID相同，UnionID严格区分大小写。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Pi6kt-29QBOSvvblyr74jA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/zIFgnlPfTuyDGtLsY4mWhA/note_3.0-zh-cn.png) 
  
 标识用户唯一性的应用/元服务必须是在同一个开发者账号下管理，一个应用/元服务转移到另外一个账号后，UnionID值也会变化。

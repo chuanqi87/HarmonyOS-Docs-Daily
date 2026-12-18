@@ -15,9 +15,7 @@
  
 窗口宽度 ≥ 840vp，建议使用侧边 Tab，侧边 Tab 的导航选项继承底部 Tab 。
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619214027.43232854655177609843019506566548:50001231000000:2800:6A2DD0FF797C06ECD6E0EBB98834CBB1C5C2BD3DC0526F53C82DB212FDA3FE8F.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/z2YBtxY_Swev5gr0iTGv7Q/zh-cn_image_0000001795698473.png)
  
 
  
@@ -29,7 +27,7 @@
  
 窗口宽度 ≥ 600vp，建议使用分栏布局。默认两栏宽度比例为 4:6，特定场景下可支持配置为 5:5 或 6:4
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619214028.93181758599155067459379261030342:50001231000000:2800:229F13D7098923FB5041AE19E95F49A6EF58EB912A883AB392644E19350B45D7.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/kIacmqMSTKyReTgSlWMW_w/zh-cn_image_0000001748539708.png)
  
 
  
@@ -49,7 +47,7 @@
  
 底部 Tab 可切换为侧边导航栏必须针对导航栏做一定的拓展，例如拓展导航的层级、增加导航的选项、增加高频功能等，若导航选项保持不变仅位置变化则使用侧边 Tab。
  
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619214028.19688116316395076141051702004088:50001231000000:2800:4A5384BA8655EC1B866037215D8C7CC7DFC8CA4411A53C0E2A2BFF4267FA3371.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/wPblqjSfTe6gdwHO63OaLA/zh-cn_image_0000001795579441.png)
  
 
  
@@ -64,11 +62,11 @@
 
 
  | 
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619214029.99591896775661652697934208522218:50001231000000:2800:4F7FAD9AEEEC12324FD9921C4584B37BA6B9EE9D6CF1D416C283DE05AF569211.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/cTimK3dkTWuhkD-wujK6SQ/zh-cn_image_0000001752125282.png)
  
 侧边导航栏显示
    | 
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619214029.59178330438358952209362706717358:50001231000000:2800:095E5FA60B54DA4EF6FB52FBCF77373060D1EE2AC34C9CEE5FD095BE2269B582.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/pjl58atDTOyn4NSQXipzxw/zh-cn_image_0000001751966946.png)
  
 侧边导航栏收起
   
@@ -84,10 +82,10 @@
 
 
  | 
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619214029.28729369140158512397000969138965:50001231000000:2800:100D0C585C4D33ACDB4CF674EE3CF8777A9CBD2E5DC0AB8261D9E00E5F5288C0.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/6yxywclVRfOsSGeRtdbRFQ/zh-cn_image_0000001798928113.png)
  
 窗口宽度 ≥ 840
    | 
-![image](https://communityfile-drcn.op.dbankcloud.cn/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20250619214030.58027729736961087401853917467044:50001231000000:2800:65C42154FA721F6E7080D5539C1C2872C37FD405BABE4E1E0BA8FD359B3DB162.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/6PeJCF6XRg-JHdzH7GFCmA/zh-cn_image_0000001795579445.png)
  
 窗口宽度 ≤ 840

@@ -189,6 +189,6 @@
                       
           | 默认场景          | 播放音乐（MUSIC）          | 播放视频（MOVIE）          | 默认为SHARE_MODE模式，不触发焦点策略。          | 音乐A与视频B并发播放。        
         
-          | 方案一（推荐）          | 播放音乐（MUSIC）          | 播放视频（MOVIE）          | 流A和流B均为SHARE_MODE模式，应用自行管控各流的行为。如图：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/LlgtUFubS1adtXXSxQZ1tQ/zh-cn_image_0000002805985946.png)          | 音乐A被视频B打断，视频B暂停，音乐A恢复。        
+          | 方案一（推荐）          | 播放音乐（MUSIC）          | 播放视频（MOVIE）          | 流A和流B均为SHARE_MODE模式，应用自行管控各流的行为。如图：![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/SbHhQvDFSKeErOa6RuLMBQ/zh-cn_image_0000002838524319.png)          | 音乐A被视频B打断，视频B暂停，音乐A恢复。        
         
           | 方案二          | 播放音乐（MUSIC）          | 播放视频（MOVIE）          | 流A或流B其中一个或都为INDEPENDENT_MODE模式，两条流由系统进行焦点决策。          | 音乐A被视频B打断，视频B暂停，音乐A不恢复。

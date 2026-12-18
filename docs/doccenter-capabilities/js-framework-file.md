@@ -11,11 +11,11 @@ JS FA应用的JS模块（entry/src/main/js/module）的典型开发目录结构�
      
 图1 目录结构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6FyEbYF3RR21STCIAsBNIQ/zh-cn_image_0000002806145306.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/fnw2zqX0TkO-eI_jQz-VGQ/zh-cn_image_0000002838483777.png)
      
 图2 [多实例](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/pageability-launch-type)资源共享目录结构
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/dDIv-4zrTLGJT8qQSg79bw/zh-cn_image_0000002834385063.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/27ebuLfVTtWARfSfNctZqw/zh-cn_image_0000002810363850.png)
      
 目录结构中文件分类如下：
      
@@ -57,7 +57,7 @@ share目录用于配置多个实例共享的资源内容，比如：share中的�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0Em8R_bJT-SakXHI0qaCKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/nQp7NHj-QpyqKPOl23UJww/note_3.0-zh-cn.png)       
        
         
 -          
@@ -103,7 +103,7 @@ CSS样式文件中通过url()函数创建<url>数据类型，如：url(/common/x
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/gl6u3PThTJqSMRcBip8Rww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/VHp1aY8nSYGEx1Pj5s3uoA/note_3.0-zh-cn.png)       
        
 当代码文件A需要引用代码文件B时：
        

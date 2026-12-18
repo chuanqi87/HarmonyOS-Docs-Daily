@@ -13,9 +13,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，鸿蒙电脑De
 []()[]()
 #### [h2]界面设置
 
-DevEco Studio支持界面配置构建模式，点击界面上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/7mBtISDkR5Cj0cCbSTClPA/zh-cn_image_0000002827191031.png)右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/nQax7GT9T4Waq7ruUXoMRA/zh-cn_image_0000002827031077.png)，选择Product配置：
+DevEco Studio支持界面配置构建模式，点击界面上方![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/s_9ZUj75T2qmtmYRE7InEQ/zh-cn_image_0000002810167060.png)右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/UqgMIyGfT2GFkklRu-zprw/zh-cn_image_0000002810327048.png)，选择Product配置：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/e9sYbe9vTCKvAdsvj5l7-w/zh-cn_image_0000002798591188.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5DDBkG_-Tpuax9daOVdjqw/zh-cn_image_0000002810327046.png)
  
 内置两个选项：debug和release。
  
@@ -27,7 +27,7 @@ DevEco Studio支持界面配置构建模式，点击界面上方![image](https:/
 - release：构建APP/HAP/HSP/HAR包，均使用release构建模式，buildOption中的debuggable默认为false。此时的构建产物会去掉大量的调试信息，只包含应用程序必要的代码和数据，以减小程序的体积，并且会对编译的字节码进行优化，提高程序的运行速度。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/b75h6ol-TDqlYcfANm8MBg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/rhK3VGJwS1GQTtgx369t8w/note_3.0-zh-cn.png) 
 
 DevEco Studio界面设置或命令行中指定的构建模式，只代表当前选择的buildMode的名称，最终编译产物是否是Debug应用取决于buildOption配置中的debuggable字段，构建模式使用的具体buildOption配置信息，请参见[模块级buildOption](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-build-profile#section1010733210421)。
  
@@ -367,4 +367,4 @@ buildOption
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/oBl78TA5Q12tnFT5Ue16mA/zh-cn_image_0000002798751104.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/uQdWcu_RQMqoDBQ3jyiZPQ/zh-cn_image_0000002838366983.png)

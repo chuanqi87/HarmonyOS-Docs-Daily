@@ -27,7 +27,7 @@
  
 图 1 缓冲区原理图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/WmxLoiG6TyGPC8FS3ua-MA/zh-cn_image_0000002834465747.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/4JEeWfscQtSY-lcZEqhuOg/zh-cn_image_0000002810524534.png)
  
 如上图所示：
  
@@ -63,7 +63,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/kJ_klf9aQ12E78OATHlY2w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/TOtBcU5oT7KLBfYx5EEbvw/note_3.0-zh-cn.png) 
  
 
 - 下载速率：单位时间（不小于500ms）内写入缓冲区的数据。（下载速率统计的最小周期是500ms，也就是最少要500ms统计一次）
@@ -93,7 +93,7 @@ AVPlayer的缓冲区工作原理如下：
  
 图 2 多码率流切换示例图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/FLVngCkRTh2K67noWC4OEA/zh-cn_image_0000002806145996.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/nbZDAKsqSLC5IYMu3HniVw/zh-cn_image_0000002838484467.png)
  
 如上图所示：
  
@@ -221,11 +221,11 @@ public async initAVPlayer(id: string, source: media.MediaSource, strategy: media
  
 图 3 视频卡顿率折线图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/DuIc_UsTRK64ZURnH0-DwQ/zh-cn_image_0000002834385757.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/YghtQmNESeaCCTi2A_NHJQ/zh-cn_image_0000002810364540.png)
  
 从实验数据可以看出，当媒体文件大小超过可设置的缓冲区最大值时，缓冲区越大，视频卡顿率越低，将缓冲区设置为最大值20MB，可最大程度减少视频卡顿。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/uKNRsI6kRlOviudpbRaF7Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/v46hq_kkS4-VrdTV0perbQ/note_3.0-zh-cn.png) 
  
 
 - 测试时，播放时间的长短需结合测试目标和场景综合判断，通常建议为3-5分钟。
@@ -255,7 +255,7 @@ AVPlayer当前默认支持HLS/DASH视频流的码率自适应调节，但此功�
  
 图 4 码率调整策略示例流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/zfikLOMJTwOMRCA7W2DlPg/zh-cn_image_0000002805986068.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/tIIF5xxPQUeBA5fNOOzC5g/zh-cn_image_0000002838524437.png)
  
 
 - 
@@ -404,7 +404,7 @@ private setCustomCallback(avPlayer: media.AVPlayer) {
 
 需要读取尚未缓存位置数据的情况，包括用户拖动进度条，以及部分特殊片源在播放过程中来回跳跃下载数据。当从缓冲区读取的数据量低于停止播放的水位线时，将暂停视频播放并开始缓冲数据，直至缓冲至起播水位线后才会恢复播放，此缓存时间即为卡顿时间。如果媒体文件大小不超过20MB，可根据其大小设置preferredBufferDuration。如果媒体文件大于20MB，设置preferredBufferDuration为20可最大限度地减少卡顿。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/lTNM9SKhSKajHJkgRgrzmQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/PaUOh2j5QZ2TDNCkWbNYJw/note_3.0-zh-cn.png) 
  
 缓冲区大小所占的是应用内存。假设同时创建10个视频实例，每个实例设置的缓冲区为20MB，此时缓冲区所占的应用内存为200MB，会对应用性能产生影响。如果根据媒体文件大小设置缓冲区，可以最大程度地降低设置缓冲区对应用性能带来的影响。
   
@@ -416,7 +416,7 @@ private setCustomCallback(avPlayer: media.AVPlayer) {
 
 在使用setBitrate()切换码率后，当前视频缓冲区的数据可能未完全消耗，并开始缓冲切换后码率的视频数据，导致缓冲区中同时存在两种码率的视频数据。当先前码率的视频数据消耗完毕后，才会消耗切换后码率的视频数据，对外表现为视频分辨率切换成功。为了降低这一问题带来的影响，可以在on('bufferingUpdate')回调的返回值中读取缓冲区剩余数据可播放时长，并考虑在其值较低时调用setBitrate()切换码率，确保先前码率的视频数据能够被快速消耗。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/6aLCTFNZRU6DJbTQsEnGyw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/7nYWO1SFTlC-UiBhO5hAUw/note_3.0-zh-cn.png) 
  
 缓冲区剩余数据可播放时长较少时，需要结合当前的网络情况下调为合适的码率。当码率下调不充分时，可能出现切换前码率的视频缓存数据耗尽，而切换后码率的视频缓存数据短时间内未能达到起播水位线的情况，最终导致切换过程中出现卡顿。
   

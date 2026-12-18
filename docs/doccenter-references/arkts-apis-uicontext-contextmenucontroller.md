@@ -6,7 +6,7 @@
 
 提供控制菜单关闭的能力。开发者可以通过此接口在特定场景下（如定时关闭、点击外部区域关闭等）主动关闭菜单。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ss1zEo73SbGZRakG4gTriA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/tUtPIiB9Tv2cMsKWYG6fxQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -91,4 +91,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/weyq2CuLQjWuFUp2DTr9Zg/zh-cn_image_0000002834466669.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/-kKx0rsgR_u_T_H6DmQuog/zh-cn_image_0000002810525448.gif)

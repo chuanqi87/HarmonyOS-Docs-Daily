@@ -97,7 +97,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 -        
 （可选）指定用户认证相关参数[AuthParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#authparam10)（使用上一步获取的challenge作为挑战值），调用[getUserAuthInstance](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetuserauthinstance10)获取认证对象。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/734sEXkNTVy5ZDtuM8r6mQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/tWHl_84PQvisecQLbmdxWA/note_3.0-zh-cn.png)         
          
           
 - 认证类型[UserAuthType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthtype8)仅支持传入PIN（锁屏口令认证），不支持人脸、指纹等其他类型。
@@ -129,7 +129,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/uoUKrzqBQPWN8-uMyfiClg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/1bqxPo3pT7W1979eQoed_w/note_3.0-zh-cn.png)       
        
 本指南的代码片段摘自[UsbKeyAuth示例工程](https://gitcode.com/openharmony/applications_app_samples/tree/master/code/DocsSample/MDMKit/UsbKeyAuth)。片段外的accountId、pluginInfo定义见[Constants.ets](https://gitcode.com/openharmony/applications_app_samples/blob/master/code/DocsSample/MDMKit/UsbKeyAuth/entry/src/main/ets/common/Constants.ets)，Logger、MAX_RETRIES、isRetryable、buildFailureMessage、resolveStringResource为日志与重试的辅助实现，定义见[UsbKeyAuthService.ets](https://gitcode.com/openharmony/applications_app_samples/blob/master/code/DocsSample/MDMKit/UsbKeyAuth/entry/src/main/ets/service/UsbKeyAuthService.ets)，实际开发中可自行替换；入参uiContext为当前页面的UI上下文（@kit.ArkUI的UIContext），用于解析认证控件的标题文案。
       
@@ -155,9 +155,9 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 - （可选）调用setUnlockPolicy配置设备解锁策略。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/0xY0HQbKTnyKJZaE1ueeZw/zh-cn_image_0000002834465547.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ATxyWJv7SG2FslKWg0Qv3w/zh-cn_image_0000002810524336.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/v4X8r0USRwqJsY1yqnEixA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/6PFZrm9QRY-7846HXM_uzg/note_3.0-zh-cn.png)       
        
         
 - authType仅支持PIN，authTrustLevel仅支持ATL4。
@@ -272,9 +272,9 @@ export async function bindUsbKey(uiContext: UIContext): Promise<string> {
 - （可选）调用setUnlockPolicy将设备解锁策略重置为系统内置认证方式。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/gz8D476zT_e-94nvaM41-A/zh-cn_image_0000002806145798.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/BgB8LtpVRBuxrnbapQCeKg/zh-cn_image_0000002838484269.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/u6QvJtkQRk2C6rWmulwT8w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/owfqaVEDR_ugvhjmAB53hA/note_3.0-zh-cn.png)       
        
         
 - authType仅支持PIN，authTrustLevel仅支持ATL4。

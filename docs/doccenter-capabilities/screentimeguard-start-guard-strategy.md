@@ -15,13 +15,13 @@
      []()[]()     
 #### 用户体验设计
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/e1shqk_rSwCY0Gg_DTNhcA/zh-cn_image_0000002834466383.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/aAS0K9OETKexVuKBQpQI5w/zh-cn_image_0000002810525164.png)
     
     
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jE13d_1HRzqjTNGqzmU5Rw/zh-cn_image_0000002806146630.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/onW3f4KfS9GL8lLR_JXgJg/zh-cn_image_0000002838485097.png)
      
 流程说明：
      
@@ -51,7 +51,7 @@
       
       
 -        
-策略启动后，系统时间被设置为不可修改，若管控发起应用在[请求用户授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/screentimeguard-request-user-auth#接口说明)时没有设置应用配置信息或应用配置为不可卸载，会被设置为不可卸载。
+策略启动后，系统时间被设置为不可修改。若管控发起应用在[请求用户授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/screentimeguard-request-user-auth#接口说明)时未设置应用配置信息或应用配置为不可卸载，则该应用将被设置为不可卸载。
       
       
 -        
@@ -77,7 +77,7 @@
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/_5gKHm0gSY2FZMtSaDCWKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/kGHJUfj5QcmQYVLxxfbkeg/note_3.0-zh-cn.png)       
        
         
 - startGuardStrategy接口支持应用指定策略的启用时间，如果设置的时间小于等于当前时间，直接生效；如果大于当前时间，等设置时间到达后生效。

@@ -18,7 +18,7 @@
       
 - 工具识别与统一处理：工具可以按注解识别出一批声明并统一处理。例如通过注解标记需要拦截的方法实现AOP（Aspect Oriented Programming，面向切面编程）插桩，统一完成日志记录、性能监控、权限校验。业务代码本身无需修改。
       
-- 生命周期可控：源码态注解是一类特殊形式的注解，其生命周期只在编译期，不会影响编译产物。从API version 24开始，开发者可通过ArkTS提供的Retention接口构造自定义源码态注解，详见[源码态注解](#源码态注解)。
+- 生命周期可控：源码态注解是一类特殊形式的注解，其生命周期只在编译时，不会影响编译产物。从API version 24开始，开发者可通过ArkTS提供的Retention接口构造用户自定义源码态注解，详见[源码态注解](#源码态注解)。
      
      
 注解是ArkTS的扩展特性，只能在.ets与.d.ets文件中声明和使用，在.ts文件中无法声明或使用。注解不是类型，不能作为类型使用，也不能对注解使用类型别名，否则会出现编译错误。
@@ -72,7 +72,7 @@ class MyClass1 {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/gTCTh_NSRJSvPBlGOMfezg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Vx6LSOgzTmqXJ6o2TRVtCw/caution_3.0-zh-cn.png)       
        
 应用开发中，在[release模式下构建](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-har#section19788284410)源码HAR，并同时[开启混淆](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation)时，由于编译产物为JS文件，而在JS中没有注解的实现机制，因此会在编译过程中被移除，导致无法通过注解实现AOP插桩。
        
@@ -256,7 +256,7 @@ class C {
 - 以上类型的数组
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/wNVJ-RfESGqnmJXHPVjGJw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/myIaDQh-Rau1XWW4Bgh-Sg/note_3.0-zh-cn.png)       
        
         
 - 如果使用其他类型用作注解字段的类型，则会发生编译错误。
@@ -280,7 +280,7 @@ class C {
 - 以上常量组成的数组
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/c3C5CLBaTqWuQfU9vKENIg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/OliC2MdDQ_OuiIfiaEoJ7A/note_3.0-zh-cn.png)       
        
 如果枚举值不能在编译时确定，会引发编译错误。
       
@@ -405,7 +405,7 @@ class C6 {}
      
 使用注解时，必须给所有没有默认值的字段赋值，否则会发生编译错误。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/kJ0dn_dRRxqiqUbOuYAAFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/kfi_SrPaT5WevUZ_NopBaw/note_3.0-zh-cn.png)       
        
 赋值应当与注解声明的类型一致，所赋的值与注解字段默认值的要求一样，只能使用常量表达式。
       
@@ -558,9 +558,9 @@ abstract class C {
      
 从API version 24开始，支持用户自定义源码态注解。
      
-源码态注解为一类特殊形式的注解。源码态注解的生命周期只在编译期，不会影响编译产物。
+源码态注解为一类特殊形式的注解。源码态注解的生命周期只在编译时，不会影响编译产物。
      
-开发者可以通过使用ArkTS提供的[Retention](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkts-lang#retention24)接口来构造自定义源码态注解。源码态注解有更广的使用范围，支持在以下声明上使用：
+开发者可以通过使用ArkTS提供的[Retention](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkts-lang#retention24)接口来构造用户自定义源码态注解。源码态注解有更广的使用范围，支持在以下声明上使用：
      
       
 - 类

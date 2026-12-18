@@ -108,7 +108,7 @@ struct Index {
      
 开发者可以在[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)中注册箭头函数，以此改变组件中的状态变量。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/kTrdaF1-SviU8srtDqjn_A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/tS_ZUPZeSw6rZA2CZo8aGQ/caution_3.0-zh-cn.png)       
        
 需要在[aboutToDisappear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttodisappear)中将注册的函数置空，以避免箭头函数捕获自定义组件的this实例，导致自定义组件无法被释放，从而造成内存泄漏。
       
@@ -282,13 +282,13 @@ struct Index {
     
     
      []()[]()     
-#### 复杂类型常量重复赋值给状态变量触发不必要的刷新
+#### 对象类型和内置类型常量重复赋值给状态变量触发不必要的刷新
     
     
      []()[]()     
 #### [h2]状态管理V1
      
-在状态管理V1中，会给被@Observed装饰的类对象以及使用状态变量装饰器如@State装饰的Class、Date、Map、Set、Array类型的对象添加一层代理，用于观测一层属性或API调用产生的变化。当复杂类型常量重复赋值给状态变量时，可能会由于加了代理而判断为新旧值不相等，导致不必要的刷新。
+在状态管理V1中，会给被@Observed装饰的类对象以及使用状态变量装饰器如@State装饰的Class、Date、Map、Set、Array类型的对象添加一层代理，用于观测一层属性或API调用产生的变化。当对象类型和内置类型（Array、Map、Set、Date）常量重复赋值给状态变量时，可能会由于加了代理而判断为新旧值不相等，导致不必要的刷新。
      
 ```TypeScript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -448,7 +448,7 @@ struct ConsumerChild {
      []()[]()     
 #### [h2]状态管理V2
      
-在状态管理V2中，会给使用状态变量装饰器如@Trace、@Local装饰的Date、Map、Set、Array添加一层代理用于观测API调用产生的变化。当复杂类型常量重复赋值给状态变量时，可能会由于加了代理而判断为新旧值不相等，导致不必要的刷新。
+在状态管理V2中，会给使用状态变量装饰器如@Trace、@Local装饰的Date、Map、Set、Array添加一层代理用于观测API调用产生的变化。当对象类型和内置类型（Array、Map、Set、Date）常量重复赋值给状态变量时，可能会由于加了代理而判断为新旧值不相等，导致不必要的刷新。
      
 ```TypeScript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -851,7 +851,7 @@ struct Index {
      
 直接操作状态变量，三次触发计算函数，运行[耗时](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-inspector-profiler#trace调试能力)结果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/8KicpUaYS6ezqQ0rpOmkHg/zh-cn_image_0000002805984788.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/-wGeka8-T4OtynNsxQQH6w/zh-cn_image_0000002810363262.png)
      
 【正例】
      
@@ -898,7 +898,7 @@ struct Index {
      
 使用临时变量取代状态变量的计算，三次触发计算函数，运行耗时结果如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/bHpvFACTR2y-08o_SKDLuQ/zh-cn_image_0000002834464475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/_fFvB71EQwewPEHvN6nptg/zh-cn_image_0000002838523161.png)
      
 【总结】
      
@@ -1059,7 +1059,7 @@ struct MyComponent {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/NobA_sp9RVmFkAdrLLQNeA/zh-cn_image_0000002806144724.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7_nfGjrbQyCJzRIfFy-IUg/zh-cn_image_0000002810523256.gif)
      
 可以观察到在点击更改message之后，图片“闪烁”了一下，同时输出了组件的onAppear日志，这说明组件进行了重建。这是因为在更改message之后，导致LazyForEach中这一项的key值发生了变化，使得LazyForEach在reloadData的时候将这一项ListItem进行了重建。Text组件仅仅更改显示的内容却发生了重建，而不是更新。而尽管Image组件没有需要重新绘制的内容，但是因为触发LazyForEach的重建，会使得同样位于ListItem下的Image组件重新创建。
      
@@ -1208,7 +1208,7 @@ struct ChildComponent {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/lV0UPxebSsefLrElulBFuQ/zh-cn_image_0000002834384483.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/4swrEnANTVSRh3Dt7edQlQ/zh-cn_image_0000002838483191.gif)
      
 可以观察到UI能够正常刷新，图片没有“闪烁”，且没有输出日志信息，说明没有对Text组件和Image组件进行重建。
      
@@ -1276,7 +1276,7 @@ struct Page {
      
 上述代码运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Vb6a9vlOQNegvkc6u8ielA/zh-cn_image_0000002805984790.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/7F2U2RE3SnKtA_KJjNKvAA/zh-cn_image_0000002810363264.gif)
      
 由于ForEach中生成的item是一个常量，因此当点击改变item中的内容时，没有办法观测到UI刷新，尽管日志表明item的值已改变（这体现在打印了“change font size”的日志）。因此，需要使用自定义组件，配合@ObjectLink来实现观测的能力。
      
@@ -1345,7 +1345,7 @@ struct Page {
      
 上述代码的运行效果如下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/r97LdnkoSgGpr_53DXLR6A/zh-cn_image_0000002834464477.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/PYp0MkZ-S_Ghk301D0WrdQ/zh-cn_image_0000002838523163.gif)
      
 使用@ObjectLink接受传入的item后，使得TextComponent组件内的textStyle变量具有了被观测的能力。在父组件更改styleList中的值时，由于@ObjectLink是引用传递，所以会观测到styleList每一个数据项的地址指向的对应item的fontSize的值被改变，因此触发UI的刷新。
      

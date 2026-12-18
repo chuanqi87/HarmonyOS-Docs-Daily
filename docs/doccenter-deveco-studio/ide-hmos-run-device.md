@@ -6,7 +6,7 @@
 
 鸿蒙电脑DevEco Studio允许开发者连接本地真机运行HarmonyOS应用/元服务，可以采用USB连接方式或者无线连接方式。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Cs6tq0j5R96mg0meQxde3A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/gr3FzafjRR6fEUBBqA5gvw/note_3.0-zh-cn.png) 
 
 Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
  
@@ -21,7 +21,7 @@ Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
 - 
 2in1设备需要确保关闭反向超级快充模式，在该模式下不支持通过USB调试设备。在2in1设备的通知中心查看提示并关闭。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wbs9MrO9T4WNHMxYEMmBMw/zh-cn_image_0000002827191067.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/W0sEq-vbSH2iBEC8T7ZZyg/zh-cn_image_0000002838366973.png)
  
 
 - 在设备运行应用/元服务需要根据[配置调试签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-signing)章节，提前对应用/元服务进行签名。
@@ -37,17 +37,17 @@ Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
 - 在设置 > 系统 > 开发者选项中，打开USB调试开关（确保设备已连接USB）。
 
 - 在真机设备中会弹出“允许USB调试”的弹框，单击允许。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/bCxmr0ykQz6Xg1pigEpfkw/zh-cn_image_0000002798751142.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/jzj718cwR2mp-fChrFHqwg/zh-cn_image_0000002810167052.png)
  
 
-- 在界面上方选择模块后，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/sMkJsMcoRleeCLvnZjdoaQ/zh-cn_image_0000002827031119.png)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/kRKud1LdSnKi55fJeV9OOQ/zh-cn_image_0000002798751146.png)
+- 在界面上方选择模块后，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/LY5K6tl4Qzu_K2mvj0074g/zh-cn_image_0000002810327042.png)。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Az6sdxfbSE6T_Q-S4_9hmQ/zh-cn_image_0000002838366975.png)
  
 
 - DevEco Studio启动HAP的编译构建和安装。安装成功后，设备会自动运行安装的HarmonyOS应用/元服务。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/3c19u-TFTuCQUant29IzAA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/v8LSCaeNSlWfMVlsjSsfNQ/note_3.0-zh-cn.png) 
 
 如果DevEco Studio无法识别到已连接的设备，可参考[真机设备识别常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/app-debugging-faq-0012)。
  
@@ -63,7 +63,7 @@ Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
 - 在设置 > 系统 > 开发者选项中，打开无线调试或通过WLAN调试（Wearable设备）开关，并获取设备端的IP地址和端口号。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/xGpoenoYQp6K4iFWLYCZyw/zh-cn_image_0000002798591222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/P-eqDDG1SBWf39PkzKT_Gg/zh-cn_image_0000002838366971.png)
  
 
 
@@ -87,7 +87,7 @@ Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
  
 退出后，DevEco Studio将停止发送亮屏指令，设备可正常进入休眠。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/RT-IapldTN2j7NEIueRkpw/zh-cn_image_0000002798751144.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Dz3_yZcjQciLhPxf6Rnr2g/zh-cn_image_0000002810167056.png)
  
 
 - 通过hdc连接，关于hdc工具的使用指导请参考[hdc](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hdc)。
@@ -100,10 +100,10 @@ hdc tconn 设备IP地址:端口号
 
 
 
-- 在界面上方选择模块后，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/DM_k0Tu0SkujKX-k1qxqaw/zh-cn_image_0000002827191069.png)。
+- 在界面上方选择模块后，单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/cOCGakIrRJOF2dn6h24zXw/zh-cn_image_0000002810327040.png)。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/PH6EWbIbSYO_uGU5cm1d-w/zh-cn_image_0000002798751140.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/-tnQsQR6SCOKelwFzw6fKA/zh-cn_image_0000002838446985.png)
  
 
 

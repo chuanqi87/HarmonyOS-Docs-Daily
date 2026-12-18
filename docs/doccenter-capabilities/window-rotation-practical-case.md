@@ -121,7 +121,7 @@ struct Index {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/x_05EFf8STypiELE9W0hiQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/qwVvwnexRBWMocsHjrRdQg/note_3.0-zh-cn.png)       
        
 在调用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9-1)接口之前，请确保已通过[getMainWindowSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#getmainwindowsync9)获取到有效的主窗口实例。
       
@@ -269,3 +269,10 @@ struct SpecificSceneSetOrientationIndex {
   }
 }
 ```
+    
+    
+     []()[]()     
+#### 相关资源
+     
+      
+- [窗口智感旋转Skill](https://matrix.HarmonyOS.cn/#/skillSquare/details?id=6ad57cd06165890296d71d0b)

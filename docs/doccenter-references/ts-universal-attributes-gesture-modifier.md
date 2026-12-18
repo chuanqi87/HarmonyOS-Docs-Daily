@@ -6,7 +6,7 @@
 
 动态设置组件绑定的手势，支持在属性设置时使用if/else语法，适用于需要根据组件状态或用户操作切换手势绑定的场景，可提升手势配置的灵活性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/A8vzygnPSy2VPvI1IJO21Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/W892zwDeTvW9PBCSB3L9kw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -27,7 +27,7 @@ gestureModifier(modifier: GestureModifier): T
  
 动态设置组件绑定的手势，适用于需要根据组件状态或用户操作动态切换手势绑定的场景。若在当次手势操作过程中触发了组件上的手势动态切换，该切换效果在当次手势结束（所有手指抬起）后的下一次手势操作中生效。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/ypslZvy9SIeBtRX1inXWvQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/mlWaluFWQjqtkbT4a3tt2w/note_3.0-zh-cn.png) 
  
  gestureModifier不支持自定义组件。
   
@@ -161,7 +161,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/5pSU-o4YRmGJrR-cTqwdAQ/zh-cn_image_0000002834466883.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Xcn4ss4KRZOH631iENZ_Vw/zh-cn_image_0000002810525656.png)
  
   
 []()[]()
@@ -241,4 +241,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/1jL0Ff7UQUe46aYTjkB8Sw/zh-cn_image_0000002806147128.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/xWOfOi7QSx-0wMHjuZ_M6g/zh-cn_image_0000002838485589.png)

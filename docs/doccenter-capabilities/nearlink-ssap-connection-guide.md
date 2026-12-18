@@ -23,7 +23,7 @@
      
 SSAP服务端是服务的承载方：创建服务并声明属性，接收和响应客户端的属性读写请求，并可通过[notifyPropertyChanged()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-ssap#notifypropertychanged)将属性变化推送给已开启通知的客户端。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ExVejCZ3SGKanYgcbrB0OQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/iqRkMj5-Q8Wo80f8liN9iA/note_3.0-zh-cn.png)       
        
 建立SSAP连接后，SSAP服务端广播会自动停止。后续如果服务端期望被客户端发现，可参见[发现星闪设备 > 发起星闪广播](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/nearlink-device-discovery-guide#发起星闪广播)，重新发起广播。
       
@@ -277,7 +277,7 @@ try {
       
       
 -        
-订阅连接状态变化事件。
+订阅连接状态变化事件。不再需要订阅事件时，调用[offConnectionStateChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-ssap#offconnectionstatechange)取消订阅。
        
 ```TypeScript
 try {
@@ -293,7 +293,7 @@ try {
       
       
 -        
-订阅属性变化事件。不再需要订阅事件时，调用[offConnectionStateChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-ssap#offconnectionstatechange)、[offPropertyChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-ssap#offpropertychange)取消订阅。
+订阅属性变化事件。不再需要订阅事件时，调用[offPropertyChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-nearlink-ssap#offpropertychange)取消订阅。
        
 ```TypeScript
 try {

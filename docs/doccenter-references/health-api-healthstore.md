@@ -6,7 +6,7 @@
     
 本模块提供运动健康数据服务。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/cPJy6RzITIyYm6yfYkbBPA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/iGN1hUqgR1GVnpMlqAUtuw/note_3.0-zh-cn.png)      
       
 针对系统能力SystemCapability.Health.HealthStore，请先使用[canIUse()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-syscap#caniuse)接口判断当前设备是否支持此syscap及对应接口。
      
@@ -1139,7 +1139,7 @@ init(context: common.Context): Promise<void>
      
 Health Service初始化接口，使用Promise异步回调，其他接口调用前需先初始化，仅首次调用需要。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/io9XfRheQPal5rZ5IFudAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/85zliEhtSDqF9k2Zx028cg/note_3.0-zh-cn.png)       
        
 该接口从API 19 Release开始，支持Wearable设备开发。
       
@@ -1208,7 +1208,7 @@ insertDataSource(dataSource: DataSourceBase): Promise<string>
      
 插入指定的数据源，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/_iT2LdArRMqs4PQe3BRRkQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/xPgmZVlqTD-v8jY_xmU8wg/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -1250,7 +1250,7 @@ insertDataSource(dataSource: DataSourceBase): Promise<string>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -1307,7 +1307,7 @@ readDataSource(request: DataSourceReadRequest): Promise<DataSource[]>
      
 读取数据源，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/NkCByD4JSYuRqSyZuYV6nA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/WL5X4z10TV2hGeQX3ewZfQ/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -1349,7 +1349,7 @@ readDataSource(request: DataSourceReadRequest): Promise<DataSource[]>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -1395,7 +1395,7 @@ updateDataSource(dataSource: DataSource): Promise<void>
      
 更新数据源，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/tYIj35x1RhK8AEgpMQ4atw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Qq75-qjDR0aKf2B0uZ_z8g/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -1437,7 +1437,7 @@ updateDataSource(dataSource: DataSource): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -1497,7 +1497,7 @@ saveData(sampleData: SamplePoint[] | SamplePoint): Promise<void>
      
 保存数据采样点，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/sM3c_DfpQbqUKfZttCGw-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/fRYUUv62TRO4pL3c7Zq92g/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -1539,7 +1539,7 @@ saveData(sampleData: SamplePoint[] | SamplePoint): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -1593,7 +1593,7 @@ saveData(exerciseSequence: ExerciseSequence[] | ExerciseSequence): Promise<void>
      
 保存锻炼记录数据，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/R5BlQAF2QvSjhDQ8vpDyTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/1yJ4r1hXR2-7R4D9hrqVLw/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -1633,7 +1633,7 @@ saveData(exerciseSequence: ExerciseSequence[] | ExerciseSequence): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -1733,7 +1733,7 @@ saveData(healthSequence: HealthSequence[] | HealthSequence): Promise<void>
      
 保存健康记录数据，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/6vy95ylvSrK06itWFNRLoQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/KqGS1J3NRJ6Nrblw7-nNUQ/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -1775,7 +1775,7 @@ saveData(healthSequence: HealthSequence[] | HealthSequence): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -1861,7 +1861,7 @@ readData<T extends SamplePoint>(request: SamplePointReadRequest): Promise<T[]>
      
 读取数据采样点，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/CGNa2hsnQPuvmTV_KNvfWA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ZaIUj2_fQHuiscPq4EQlVw/note_3.0-zh-cn.png)       
        
 该接口从API 19 Release开始，支持Wearable设备开发。
        
@@ -1903,7 +1903,7 @@ readData<T extends SamplePoint>(request: SamplePointReadRequest): Promise<T[]>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -1955,7 +1955,7 @@ readData<T extends ExerciseSequence>(request: ExerciseSequenceReadRequest): Prom
      
 读取锻炼记录数据，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/nWlxP87xRSmt1r1_W0OZRA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/IMmhmXANRGunFfDBgL7q8w/note_3.0-zh-cn.png)       
        
 该接口从API 19 Release开始，支持Wearable设备开发。
        
@@ -1997,7 +1997,7 @@ readData<T extends ExerciseSequence>(request: ExerciseSequenceReadRequest): Prom
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -2063,7 +2063,7 @@ readData<T extends HealthSequence>(request: HealthSequenceReadRequest): Promise<
      
 读取健康记录数据，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/NOFl-YfHR_KLOJDDyYBtHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Sn7lfymGQbi66HFBnV_l6w/note_3.0-zh-cn.png)       
        
 该接口从API 19 Release开始，支持Wearable设备开发。
        
@@ -2105,7 +2105,7 @@ readData<T extends HealthSequence>(request: HealthSequenceReadRequest): Promise<
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -2161,7 +2161,7 @@ deleteData(request: SamplePointDeleteRequest | SamplePointDeleteRequest[]): Prom
      
 删除数据采样点，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/-6oGUnlSQ0uTnCl-TcuJhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/z11obSy8ReWewmKCF-t7qA/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -2203,7 +2203,7 @@ deleteData(request: SamplePointDeleteRequest | SamplePointDeleteRequest[]): Prom
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -2249,7 +2249,7 @@ deleteData(request: ExerciseSequenceDeleteRequest | ExerciseSequenceDeleteReques
      
 删除锻炼记录数据，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/RDmqAVNEQFGAsBcBIuJshw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/lu-qW7CGSwCZE7UgmcauOg/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -2291,7 +2291,7 @@ deleteData(request: ExerciseSequenceDeleteRequest | ExerciseSequenceDeleteReques
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -2336,7 +2336,7 @@ deleteData(request: HealthSequenceDeleteRequest | HealthSequenceDeleteRequest[])
      
 删除健康记录数据，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/G4X-MNrMSTSgZ8rvvfRnaA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/_i3NlA5dRuWnHbugAzeAOA/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -2378,7 +2378,7 @@ deleteData(request: HealthSequenceDeleteRequest | HealthSequenceDeleteRequest[])
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -2423,7 +2423,7 @@ deleteData(samplePoint: SamplePoint | SamplePoint[]): Promise<void>
      
 删除指定数据采样点，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/aXthErULRGyibCEqk_Fqwg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/xtA85g7ZTHqwzjd85gXZ-g/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -2465,7 +2465,7 @@ deleteData(samplePoint: SamplePoint | SamplePoint[]): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -2514,7 +2514,7 @@ deleteData(exerciseSequence: ExerciseSequence | ExerciseSequence[]): Promise<voi
      
 删除指定锻炼记录数据，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/g6zXHbGiST2B3-cvGnor0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/MbSGmtXaQjGYMHate_dIww/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -2556,7 +2556,7 @@ deleteData(exerciseSequence: ExerciseSequence | ExerciseSequence[]): Promise<voi
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -2608,7 +2608,7 @@ deleteData(healthSequence: HealthSequence | HealthSequence[]): Promise<void>
      
 删除指定健康记录数据，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/lGY59zIFTp-IMHIN6L1-Uw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/S0VGhk52Qf2n5dK2UufmtA/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -2650,7 +2650,7 @@ deleteData(healthSequence: HealthSequence | HealthSequence[]): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -2699,7 +2699,7 @@ aggregateData<T extends AggregateResult>(request: AggregateRequest | AggregateRe
      
 聚合查询，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Hfs-35fMRW-a9rauCmDpwg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Sh4eJ1e_RRCVKOWSbTEylQ/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -2743,7 +2743,7 @@ aggregateData<T extends AggregateResult>(request: AggregateRequest | AggregateRe
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -2810,7 +2810,7 @@ requestAuthorizations(context: common.UIAbilityContext, request: AuthorizationRe
      
 用户授权，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/xOJTtCD5TBO1gsU7I7ehmw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/8rqo16x0RIOVDeho1oiNQA/note_3.0-zh-cn.png)       
        
 该接口从API 19 Release开始，支持Wearable设备开发。
        
@@ -2856,7 +2856,7 @@ requestAuthorizations(context: common.UIAbilityContext, request: AuthorizationRe
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
              
@@ -2900,7 +2900,7 @@ getAuthorizations(request: AuthorizationRequest): Promise<AuthorizationResponse>
      
 查询权限，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Usx-uu7SSHSGUS-4rNfloQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/pZmLZti1Q3qMycrgMbkHDg/note_3.0-zh-cn.png)       
        
 该接口从API 19 Release开始，支持Wearable设备开发。
        
@@ -2942,7 +2942,7 @@ getAuthorizations(request: AuthorizationRequest): Promise<AuthorizationResponse>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [401](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section401-参数检查失败)          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.        
         
@@ -2988,7 +2988,7 @@ cancelAuthorizations(): Promise<void>
      
 用户取消授权，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/UazAQ43BRMGy4awr7u7cKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/lYVng96RT3isLS8f7fHvgw/note_3.0-zh-cn.png)       
        
 该接口从API 19 Release开始，支持Wearable设备开发。
        
@@ -3022,7 +3022,7 @@ cancelAuthorizations(): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
              
      
      
@@ -3048,7 +3048,7 @@ syncAll(): Promise<void>
      
 用户主动触发云端数据同步，使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/-SZJtdDNQLKqJIb09Is9pQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/SuH0zHFaTi2hVdNwMs_I2Q/note_3.0-zh-cn.png)       
        
 上述接口调用前，需先使用[init](#healthstoreinit)方法进行初始化。
       
@@ -3080,7 +3080,7 @@ syncAll(): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
-          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed.        
+          | [201](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-healthservice#health-service-kit调用失败返回201)          | Permission verification failed. The application does not have the permission required to call the API.        
         
           | [801](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal#section801-该设备不支持此api)          | Capability not supported. Failed to call the API due to limited device capabilities.        
         
@@ -3120,7 +3120,7 @@ on(type: 'serviceDie', callback: Callback<void>): void
      
 订阅Health Service Kit进程销毁通知，使用Callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ZuIp0PRXSMK_UAVpokC1hQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/L_gdiUbETpea54CC3ApzEQ/note_3.0-zh-cn.png)       
        
 该接口从API 19 Release开始，支持Wearable设备开发。
        
@@ -3165,7 +3165,7 @@ off(type: 'serviceDie', callback?: Callback<void>): void
      
 取消订阅Health Service Kit进程销毁通知，使用Callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/OtUbFXDWReOp8pKH4voTHA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/m1kQvjwqQ9eW2E2bwKWscQ/note_3.0-zh-cn.png)       
        
 该接口从API 19 Release开始，支持Wearable设备开发。
        

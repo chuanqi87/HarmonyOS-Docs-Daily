@@ -49,7 +49,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
      
 图1：实时预览示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ORkAt5lVTmq4XubhxRbqrQ/zh-cn_image_0000002834465641.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Yywf9ZCrT9uBV3kpRqevlg/zh-cn_image_0000002810524430.png)
      
 开发者可以通过以下步骤来实现一个简单的均衡器效果节点实时预览功能。此处以均衡器效果为例演示实时预览流程，其他效果节点的详细说明请参考[音频效果(C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-suite-effects)。
      
@@ -152,7 +152,7 @@ OH_AudioSuiteEngine_ConnectNodes(inputNode, eqNode);
 OH_AudioSuiteEngine_ConnectNodes(eqNode, outputNode);
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/C4y8V8tfTRaPY-Bf9SnP1A/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/vQdsV92VRbKxfgamW3B-2A/caution_3.0-zh-cn.png)         
          
 离线编辑和实时预览在创建管线时有区别。
          
@@ -168,7 +168,7 @@ OH_AudioSuiteEngine_ConnectNodes(eqNode, outputNode);
 -        
 创建[OH_AudioRendererStruct](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiorendererstruct)实例，并在其AudioRendererOnWriteData()回调函数中调用[OHAudioSuite](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudiosuite)管线的[OH_AudioSuiteEngine_RenderFrame()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-suite-engine-h#oh_audiosuiteengine_renderframe)接口来处理数据。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/A8S4QapGTreWazKxzubL_Q/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/iH7japUwTGe2fvUTXEYyRg/caution_3.0-zh-cn.png)         
          
 [OH_AudioSuiteEngine_RenderFrame()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-suite-engine-h#oh_audiosuiteengine_renderframe)接口的处理时长和管线中连接的效果节点数量有关，需要注意接口处理时长，以避免实时预览卡顿。
         

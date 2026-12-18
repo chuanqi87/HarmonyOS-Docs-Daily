@@ -6,7 +6,7 @@
     
 在卡片页面中可以通过[postCardAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction#postcardaction-1)接口触发message事件拉起[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability)，通过[onFormEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability#formextensionabilityonformevent)接口回调通知，以完成点击卡片控件后传递消息给应用的功能，然后由FormExtensionAbility刷新卡片内容，下面是这种刷新方式的简单示例。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/h-7YBckMQ_SgNe0zrczXIQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/qFnGSyC0TGGHTXVeLFH2Lw/note_3.0-zh-cn.png)      
       
 本文主要介绍动态卡片的事件开发。对于静态卡片，请参见[FormLink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-formlink)。
      
@@ -127,4 +127,4 @@ export default class EntryFormAbility extends FormExtensionAbility {
                  
            | 初始状态           | 点击刷新         
                          
-           | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/aMjnncKlQ9OlG4RywOMdnA/zh-cn_image_0000002805985624.png)           | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/o49ALuw-Th24dvImWvSSaw/zh-cn_image_0000002834465307.png)
+           | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/b4MeNx75TKOFT2DVZ1mnHQ/zh-cn_image_0000002838523997.png)           | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/vOn9EPl_R66mM8Us4Qtr8A/zh-cn_image_0000002810524096.png)

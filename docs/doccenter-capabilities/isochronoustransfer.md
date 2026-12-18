@@ -77,7 +77,7 @@ HDC（HarmonyOS Device Connector）是为开发人员提供的用于调试的命
      
 主机（Host）连接设备（Device），通过usbSubmitTransfer接口进行数据传输。以下步骤描述了如何使用实时传输方式来传输数据：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/_VljeLo3RQquDY_cGp1pSA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/kvnR0vNzQMKmUjTzMBqnpw/note_3.0-zh-cn.png)       
        
 以下示例代码只是使用实时传输方式来传输数据的必要流程，需要放入具体的方法中执行。在实际调用时，设备开发者需要遵循设备相关协议进行调用，确保数据的正确传输和设备的兼容性。
       
@@ -226,7 +226,7 @@ try {
 } catch (error) {
   let errorObj: BusinessError = error as BusinessError;
   console.error(`connectDevice failed: code=${errorObj.code}, message=${errorObj.message}`);
-  this.logInfo_ += '\n[ERROR] connectDevice: code=' + errorObj.code + ', message=' + errorObj.message;
+  this.logInfo_ += '\n[ERROR] connectDevice failed: code=' + errorObj.code + ', message=' + errorObj.message;
   return
 }
 let usbConfigs: usbManager.USBConfiguration[] = usbDevice.configs;
@@ -293,7 +293,7 @@ try {
   return;
 }
 
-// 传输类型为“实时传输”时，需设置设备接口。设置成功返回0，注册失败返回其他错误码。
+// 传输类型为“实时传输”时，需设置设备接口。设置成功返回0，设置失败返回其他错误码。
 if (usbEndpoint.type === usbManager.UsbEndpointTransferType.TRANSFER_TYPE_ISOCHRONOUS) {
   try {
     let setInterfaceResult = usbManager.setInterface(devicePipe, usbInterface);

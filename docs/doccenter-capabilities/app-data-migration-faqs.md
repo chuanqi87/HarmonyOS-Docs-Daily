@@ -11,7 +11,7 @@
  
 在数据加载界面，应用数据迁移暂停。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/3R-hEhlMSNSSQBzMWVXbLg/zh-cn_image_0000002805985596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-6Wy7UGFQeWRNy_6horWtQ/zh-cn_image_0000002838523969.png)
  
 可能原因
  
@@ -21,7 +21,7 @@
  
 单击“稍后连接WLAN加载”按钮，进入桌面后连接网络，终端设备网络可用后，恢复应用数据迁移。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/cGrgk0cUSketB0xAWAPGzA/zh-cn_image_0000002834465279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/8G-KjRKgSDiANIvRJz7WYw/zh-cn_image_0000002810524068.png)
  
 问题现象2
  
@@ -29,7 +29,7 @@
  
 在应用加载界面，应用数据迁移暂停。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/CItzHRDBRCu8eUy_8KbaCw/zh-cn_image_0000002806145530.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/mLPaWYWsTVqEbH9SHAXNLw/zh-cn_image_0000002838484001.png)
  
 可能原因
  
@@ -39,7 +39,7 @@
  
 单击“稍后连接WLAN加载”按钮，进入桌面后连接网络，终端设备网络可用后，恢复应用数据迁移。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ltlBMM2ORealN-mVahC_Ww/zh-cn_image_0000002834385287.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3d-c06OURDipZqIhVrgrZA/zh-cn_image_0000002810364074.png)
  
   
 []()[]()
@@ -49,7 +49,7 @@
  
 应用数据迁移执行十五分钟后显示失败。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_7EVeh3mRnaKsNhchtUcCg/zh-cn_image_0000002806145528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Vhut4sOCQGaNmucN5tvFCQ/zh-cn_image_0000002838483999.png)
  
 可能原因
  
@@ -59,7 +59,7 @@
  
 请优化应用BackupExtensionAbility的代码实现，在十五分钟内完成应用数据迁移。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/csAR9JnUQiq7TNSO0i-YRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/cRzhACwaS3y0rkafIBrPJA/note_3.0-zh-cn.png) 
  
 已接入“数据迁移框架”的应用完成数据迁移后，才可以被消费者使用。尽可能快的完成应用数据迁移，可以带给消费者更好的体验。
   
@@ -73,7 +73,7 @@
  
 在迁移调试界面，输入应用包名后启动迁移按钮无法点亮。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/lq0yy-xuQiu65JkzLK6j_A/zh-cn_image_0000002805985598.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/YnB_XS8OSXuHO4UdcesaAw/zh-cn_image_0000002838523971.png)
  
 可能原因
  

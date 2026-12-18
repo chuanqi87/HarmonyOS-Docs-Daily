@@ -11,7 +11,7 @@
      
 来去电时，页面显示已安装企业应用的联系人信息，方便用户识别来去电人信息，快速回应，增强企业内部沟通效率。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/jUdwPiu0Q3aaMkPeAKnqqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/X3oXCdlCQca3XdQSgYArJQ/note_3.0-zh-cn.png)       
        
 来去电页面或横幅仅展示一个联系人信息，对于多个应用里存在相同联系人的情况，按照应用包名的字典序排序，展示首个查询结果。
       
@@ -45,11 +45,11 @@
      
 3.进入“项目设置 > 开放能力管理”页面，点击“企业来电显示”对应的“申请”。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/CmDgKS2nQ02jQaZIMt02ug/zh-cn_image_0000002834466021.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/gnJGIgzuTCeKm3JYomAxBg/zh-cn_image_0000002810524804.png)
      
 4.请根据实际业务需求在弹框中填写对应信息，完成后，点击右上角“提交”，提交后将在3个工作日内回复。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/dmHP-F8gTFy16UvjKM1LKg/zh-cn_image_0000002806146270.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/9ffwYBukRWmTuUVS3DRoJQ/zh-cn_image_0000002838484737.png)
     
     
      []()[]()     

@@ -6,7 +6,7 @@
 
 提供画布组件，用于自定义绘制图形。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/vH6yQlYLRR-6qraH_ZJrpA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/WeCnWicbShmDH8g-pNIThw/note_3.0-zh-cn.png) 
  
  该组件从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -29,7 +29,7 @@ Canvas(params: CanvasParams)
  
 使用CanvasParams创建不缓存指令的Canvas组件。创建Canvas组件时，最大面积不超过10000px*10000px，超过最大面积则无法正常创建。Canvas组件未设置固定尺寸时，默认扩展至其最大可用尺寸。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/kG1OWX6QRMiqWO1FR4c3-g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/WSJcFveqRy2GNuPabXEg4A/note_3.0-zh-cn.png) 
  
 
 - 
@@ -181,7 +181,7 @@ enableAnalyzer(enable: boolean)
  
 不能和[overlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-overlay#overlay)属性同时使用，两者同时设置时overlay中CustomBuilder属性将失效。该特性依赖设备能力，可通过[ImageAnalyzerController.getImageAnalyzerSupportTypes](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-image-common#getimageanalyzersupporttypes12)接口查询设备支持的分析类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/XxaslU_CSnqfw8qleZ8gbA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Dd6Y4aMpRG2s8pg9cbQq7A/note_3.0-zh-cn.png) 
  
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
   
@@ -313,7 +313,7 @@ struct CanvasExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/AHRiuwXiTm2l9qjgwe-NXg/zh-cn_image_0000002834467281.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/hlr9qY98QhGXHA7-BCiirw/zh-cn_image_0000002810526050.png)
  
   
 []()[]()
@@ -345,7 +345,7 @@ struct CanvasExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/O8uELVJtT4ut5__9X69OIw/zh-cn_image_0000002806147526.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/wQhGJQ3-R4iUs9mu3_3Dqg/zh-cn_image_0000002838485983.png)
  
   
 []()[]()
@@ -353,7 +353,7 @@ struct CanvasExample {
 
 该示例展示了如何使用[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置Canvas组件的[enableAnalyzer](#enableanalyzer12)属性和[onReady](#onready)方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/vX9KXPbxTpW5dTHKjsQ1OA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/VHDev94cSpuhOUteEJ84nw/note_3.0-zh-cn.png) 
  
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需启用相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
   
@@ -437,7 +437,7 @@ struct attributeDemo {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Apxt1mKwQ7qrn8g_UAj3Ig/zh-cn_image_0000002834387283.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jf5tunAQTYy9O_h3hQLF-Q/zh-cn_image_0000002810366056.png)
  
   
 []()[]()
@@ -487,4 +487,4 @@ struct CanvasExample {
 }
 ```
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/17LUM0E9RICm8irZ4aClkA/zh-cn_image_0000002805987594.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/SxGZnP75TyakH6bm_Gr7gQ/zh-cn_image_0000002838525955.png)

@@ -343,7 +343,7 @@ select的优先级高于excludes、pickFirsts等配置项。
 - 三方包（包括远程三方包及本地har包）的优先级高于本地依赖模块的优先级。
 
 - 按照广度优先的遍历方式来收集依赖，如下图，优先级顺序为current > library0 > library1 > library5 > library2 > library3 > library4。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2aTdZEG9QvKnLfpjSXwKbQ/zh-cn_image_0000002798750992.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2yKVlbp-Rd-rK1JCyXL27w/zh-cn_image_0000002838366873.png)
  
 
  
@@ -427,7 +427,7 @@ exclude
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Ag8fVWqhQH6QSwUJfOO7pA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/WnD5myPtTGOKzbEUvxJxjQ/note_3.0-zh-cn.png) 
 
 includePattern/excludePattern字段和include/exclude字段不能同时配置。
  

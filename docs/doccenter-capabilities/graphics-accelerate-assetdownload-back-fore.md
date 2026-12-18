@@ -9,7 +9,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/6NbnNqA8QYCxZcIz_PfKmQ/zh-cn_image_0000002806146142.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/4KlZnnBnQt2PYZMmldpDfg/zh-cn_image_0000002838484611.png)
      
       
 -        
@@ -99,7 +99,7 @@
        
 新建extensionability文件夹及AssetAccelExtAbility.ets文件，导入assetDownloadManager模块、AssetAccelerationExtensionAbility模块及相关模块，同时新增AssetAccelExtAbility类继承AssetAccelerationExtensionAbility。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/cSSG9HX_ThKbssi9YbK6gQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/bQ3GY0M7Sn-giNUGQF7FnA/note_3.0-zh-cn.png)         
          
 针对AssetAccelerationExtensionAbility接口调用限制，详细请参考API中的[约束限制](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/graphics-accelerate-extensionability#约束限制)。
         

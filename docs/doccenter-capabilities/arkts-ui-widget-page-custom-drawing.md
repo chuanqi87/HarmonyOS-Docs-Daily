@@ -91,4 +91,4 @@ struct CustomCanvasDrawingCard {
     
 运行效果如下图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/muxSiGitTw-aty4wu2OJjQ/zh-cn_image_0000002834385309.jpeg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/y98cgktKRgKW89BDBX_KPg/zh-cn_image_0000002810364096.jpeg)

@@ -8,7 +8,7 @@ PDF文档在预览时，可以对页面的矩形区域或文本设置高亮显�
     
 [setHighlightText](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfviewmanage#sethighlighttext)可以同时高亮多个不同的文本。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/eDOdUTsnRoWBZ7DDgGcIjg/zh-cn_image_0000002834466311.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/E4-iZ7h9QX6Gw2AynZJ2Uw/zh-cn_image_0000002810525092.png)
     
      []()[]()     
 #### 接口说明
@@ -21,7 +21,7 @@ PDF文档在预览时，可以对页面的矩形区域或文本设置高亮显�
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/62KUEBaiQ2-QIRUtfyUflg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/mQDsM6eTSQ2ImpraCRLugQ/caution_3.0-zh-cn.png)       
        
 [setHighlightText](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfviewmanage#sethighlighttext)和[searchKey](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfviewmanage#searchkey)功能互斥。
       

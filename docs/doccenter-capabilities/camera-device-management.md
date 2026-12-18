@@ -44,7 +44,7 @@ getCameraManagerFn(): camera.CameraManager | undefined {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/XRTW3hfqSEqfc6BoxCcTfw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/8Fa4sFXhTdesqq0vFOyI0Q/note_3.0-zh-cn.png)         
          
 如果获取对象失败，说明相机可能被占用或无法使用。如果被占用，须等到相机被释放后才能重新获取。
         
@@ -56,7 +56,7 @@ getCameraManagerFn(): camera.CameraManager | undefined {
        
 方法一：获取逻辑相机，通过[CameraManager](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager)中的[getSupportedCameras](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#getsupportedcameras)方法，获取当前设备支持的相机列表，列表中存储了设备支持的所有相机ID。若列表不为空，则说明列表中的每个ID都支持独立创建相机对象；否则，说明当前设备无可用相机，无法进行后续操作。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/8lHu0UysR_-H2qEJyAEWSA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/GlLGbxGfRHqu4jvvLDmUTA/note_3.0-zh-cn.png)         
          
 逻辑相机是系统定义的虚拟相机，由多个物理镜头组合而成。系统在内部完成物理镜头间的切换等处理，应用无需感知镜头变化，只需通过[getSupportedCameras](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#getsupportedcameras)获取相机列表时，根据[CameraPosition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#cameraposition)区分前置镜头与后置镜头即可。
         
@@ -106,7 +106,7 @@ getCameraDevicesFn(cameraManager: camera.CameraManager,
       console.info(`cameraId : ${cameraArray[index].cameraId}`);  // 获取相机ID。
       console.info(`cameraPosition : ${cameraArray[index].cameraPosition}`);  // 获取相机位置。
       console.info(`cameraType : ${cameraArray[index].cameraType}`);  // 获取相机类型。
-      console.info(`isLogicalCamera : ${cameraArray[index].isLogicalCamera}`);  // 获取相机连接类型。
+      console.info(`isLogicalCamera : ${cameraArray[index].isLogicalCamera}`);  // 是否是逻辑相机。
     }
     // 过滤掉逻辑相机，只保留物理相机。
     cameraArray = cameraArray.filter((item: camera.CameraDevice) => !item.isLogicalCamera);

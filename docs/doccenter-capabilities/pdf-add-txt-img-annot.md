@@ -22,7 +22,7 @@
      
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/znU0rhlHRy2UR0IdGOl5ZQ/zh-cn_image_0000002806146554.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/spAc9E7CSmCl4lo1kJtRxQ/zh-cn_image_0000002838485021.png)
     
      []()[]()     
 #### 接口说明

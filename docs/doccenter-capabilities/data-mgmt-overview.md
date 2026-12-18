@@ -37,7 +37,7 @@ ArkData（方舟数据管理）为开发者提供数据存储、数据管理和�
  
  图1 数据管理架构图  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/NJHXTmWtRHSogxpENHl58w/zh-cn_image_0000002805984528.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/daa9ERPkTaCt9GhfItAlhw/zh-cn_image_0000002810363002.jpg)
  
 
 - 

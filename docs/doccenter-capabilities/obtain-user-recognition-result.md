@@ -37,11 +37,11 @@
       
       
 -        
-调用[getUserRecognitionMgr](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetuserrecognitionmgr)获取实例。
+调用[getUserRecognitionMgr()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetuserrecognitionmgr)获取实例。
       
       
 -        
-调用[getUserRecognitionResult](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#getuserrecognitionresult)获取最新识别结果，或调用[onUserRecognitionChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#onuserrecognitionchange)订阅变化事件。
+调用[getUserRecognitionResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#getuserrecognitionresult)获取最新识别结果，或调用[onUserRecognitionChange()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#onuserrecognitionchange)订阅变化事件。
       
      
      

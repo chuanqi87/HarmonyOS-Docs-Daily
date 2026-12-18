@@ -22,11 +22,17 @@ K：Key，键
 - V：Value，值
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/F7Q-ZheHS-SHzEr8M407sw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/xfj9zNrFQUGrUtkc0vOXjw/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 容器类使用静态语言实现，限制了存储位置和属性，不支持自定义属性和方法。
+  
+
   
 
   
@@ -487,7 +493,7 @@ keys(): IterableIterator<K>
  
 返回新迭代器对象，包含此HashMap中所有的键。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/YPxLfwFMT8ap2wmlkMn99Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/uDo9gHYTTLGaQhNlNFtrSQ/note_3.0-zh-cn.png) 
  
 不建议在keys迭代过程中使用set、remove方法，因其可能导致迭代过程中的状态异常，建议使用for循环来进行安全的插入与删除操作。
   
@@ -541,7 +547,7 @@ values(): IterableIterator<V>
  
 返回新迭代器对象，包含此HashMap中所有键对应的值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/32C2hsgsR6qmAj6dz7aRIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/BX7Rt4MjRUKaUsbfCu6i-w/note_3.0-zh-cn.png) 
  
 不建议在values迭代过程中使用set、remove方法，因其可能导致迭代过程中的状态异常，建议使用for循环来进行安全的插入与删除操作。
   
@@ -650,7 +656,7 @@ forEach(callbackFn: (value?: V, key?: K, map?: HashMap<K, V>) => void, thisArg?:
  
 在遍历过程中对每个元素调用一次回调函数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/OXZ4MZNyQ8qw-GsM-heRbA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/QAePNfJWTWKPhdnIH8BdNQ/note_3.0-zh-cn.png) 
  
 不建议在forEach遍历过程中使用set、remove方法，因其可能导致迭代过程中的状态异常，如需在遍历中插入或删除元素，建议使用for循环来进行安全的插入与删除操作。
   
@@ -731,7 +737,7 @@ entries(): IterableIterator<[K, V]>
  
 返回此HashMap中包含的键值对的新迭代器对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/etACGSbWT6mOE0GxA8bgEQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/p2vHBjqgTXe7UvUf89ct7A/note_3.0-zh-cn.png) 
  
 不建议在entries迭代过程中使用set、remove方法，因其可能导致迭代过程中的状态异常，如需在遍历中插入或删除元素，建议使用for循环来进行安全的插入与删除操作。
   
@@ -798,7 +804,7 @@ for (let i = 0; i < 10; i++) {
  
 返回一个迭代器，迭代器的每一项都是一个包含键和值的数组[K, V]。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/NBByHNrJQ7-UeoQR42FWRQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/saKX8Jc8QRWo3kKpn-VvXQ/note_3.0-zh-cn.png) 
  
 不建议在Symbol.iterator迭代过程中使用set、remove方法，因其可能导致迭代过程中的状态异常，如需在遍历中插入或删除元素，建议使用for循环来进行安全的插入与删除操作。
   

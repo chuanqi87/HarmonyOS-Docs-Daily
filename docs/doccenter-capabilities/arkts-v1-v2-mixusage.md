@@ -9,7 +9,7 @@
      
 为了帮助开发者顺利地向状态管理V2迁移，从API version 19开始，减少了对状态管理V1和V2混用场景的约束。具体变更可参考[限制条件](#限制条件)。同时提供新的方法[enableV2Compatibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#enablev2compatibility19)和[makeV1Observed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#makev1observed19)来帮助开发者解决在迁移过程中遇到的混用问题。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/PD8biiTtRuie2Hj2Gvk-AQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/BSYyNFYHQ7mf2OxWzCOC_w/note_3.0-zh-cn.png)       
        
 本文档中使用“->”表示变量的传递，比如“V1->V2”，表示V1状态变量向V2状态变量传递。
       
@@ -43,7 +43,7 @@ V1中[@Link](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities
      
 [makeV1Observed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#makev1observed19)将不可观察的对象包装成状态管理V1可观察的对象，能力等同于@Observed，其返回值可初始化@ObjectLink。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/0DVYti4cRYC0nM8bcgwMEQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/K-SzXDF1Q12z23mlgM8EnA/note_3.0-zh-cn.png)       
        
 从API version 19开始，开发者可以使用UIUtils中的makeV1Observed接口将不可观察的对象包装成状态管理V1可观察的对象。
       
@@ -87,7 +87,7 @@ V1中[@Link](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities
      
 [enableV2Compatibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#enablev2compatibility19)将V1的状态变量使能V2的观察能力，即让V1状态变量可以在@ComponentV2中观察到变化。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/prjro5zyQnSRDHdWFGHACA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/VrBsPvhJTOiEx7MGhoGz1Q/note_3.0-zh-cn.png)       
        
 从API version 19开始，开发者可以使用UIUtils中的enableV2Compatibility接口将V1的状态变量兼容V2中使用。
       
@@ -127,7 +127,7 @@ enableV2Compatibility会递归遍历class的所有属性，Array/Set/Map的所�
      
       
 -        
-V1->V2传递复杂类型数据，需要调用enableV2Compatibility，否则无法实现V1和V2的数据联动，建议在V2组件的构造处调用，否则当变量被整体赋值时，需要再次手动调用enableV2Compatibility。
+V1->V2传递对象类型和内置类型（Array、Map、Set、Date）数据，需要调用enableV2Compatibility，否则无法实现V1和V2的数据联动，建议在V2组件的构造处调用，否则当变量被整体赋值时，需要再次手动调用enableV2Compatibility。
        
 ```ts
 // 建议用法，this.state = new ObservedClass()时无需再调用UIUtils.enableV2Compatibility，减少代码量
@@ -142,7 +142,7 @@ SubComponentV2({param: this.state})
       
       
 -        
-V2->V1传递复杂类型数据，在V2中优先声明成V1的状态变量数据，并调用UIUtils.enableV2Compatibility。因为在状态管理V1中，状态变量默认有观察第一层的能力，而状态管理V2仅有观察自身的能力，如果希望双方数据联动，则需要调用UIUtils.enableV2Compatibility(UIUtils.makeV1Observed())拉齐双方的观察能力。
+V2->V1传递对象类型和内置类型（Array、Map、Set、Date）数据，在V2中优先声明成V1的状态变量数据，并调用UIUtils.enableV2Compatibility。因为在状态管理V1中，状态变量默认有观察第一层的能力，而状态管理V2仅有观察自身的能力，如果希望双方数据联动，则需要调用UIUtils.enableV2Compatibility(UIUtils.makeV1Observed())拉齐双方的观察能力。
        
 ```ts
 // 建议用法
@@ -187,7 +187,7 @@ arr.push(UIUtils.makeV1Observed(new ArrayItem())); // 新增数据是V1的状态
      
 开发者在使用这两个接口混用V1V2时，可遵循下图逻辑。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/POvGtpNMTMa0cqaGDePZfQ/zh-cn_image_0000002834464469.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/RTfVEVB-QceharlQ9K-ySQ/zh-cn_image_0000002838523155.png)
     
     
      []()[]()     
@@ -244,7 +244,7 @@ struct CompV2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Up9I-jRzQuOPmT-MPbWgsA/zh-cn_image_0000002806144718.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/9Cu65TwRSZ-sk8_ix22ztg/zh-cn_image_0000002810523250.gif)
      
 @Observed+@Track装饰的class
      
@@ -324,7 +324,7 @@ struct CompV2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/DcPRSYraTX6Asl9f6TyiAQ/zh-cn_image_0000002834384477.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/1nwjVYMKSIyK2fz-pVF9Rg/zh-cn_image_0000002838483185.gif)
     
     
      []()[]()     
@@ -377,7 +377,7 @@ struct ArrayCompV2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/aPjCzQEMQRicpjTchxq9JA/zh-cn_image_0000002805984784.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/19g-fiFKS8W4RpTfyh1MpQ/zh-cn_image_0000002810363258.gif)
     
     
      []()[]()     
@@ -462,7 +462,7 @@ struct IndexPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/-3DClqnfS-iXfLmQX_y2Sg/zh-cn_image_0000002834464471.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ut1FlcOFTxWK35BZ5yU0_w/zh-cn_image_0000002838523157.gif)
     
     
      []()[]()     
@@ -606,7 +606,7 @@ struct NestedClassV2 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/U8A3Ugq2Sj6YhaE5aFIdUA/zh-cn_image_0000002806144720.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/ShmKO2YGSmCB9FZhiBh_ug/zh-cn_image_0000002810523252.gif)
      
 以上例子刷新行为可总结为：
      
@@ -683,7 +683,7 @@ struct CompV1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/MydsJoSIRo-cgoik4d0thw/zh-cn_image_0000002834384479.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/gtgTI1NbSt-JDRLkepThVg/zh-cn_image_0000002838483187.gif)
      
 @Observed+@Track装饰的class
      
@@ -751,7 +751,7 @@ struct CompV1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/EDcxoYXnS9KUQNbjwDVh2A/zh-cn_image_0000002805984786.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/bs9qrRn1ROubfuGQEjjW0g/zh-cn_image_0000002810363260.gif)
     
     
      []()[]()     
@@ -802,7 +802,7 @@ struct ArrayCompV1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/eznscFZLSh272G-3Voc9Mg/zh-cn_image_0000002834464473.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/oh-AcINzTaaFBEX-4soBJQ/zh-cn_image_0000002838523159.gif)
     
     
      []()[]()     
@@ -888,7 +888,7 @@ struct IndexPage {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/OYWSDRk5TFKnE0IHlov3wg/zh-cn_image_0000002806144722.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/0E3kYPq-SRCfTuSc_AG_QA/zh-cn_image_0000002810523254.gif)
     
     
      []()[]()     
@@ -1030,4 +1030,4 @@ struct NestedClassV1ObjectLinkArrayItem {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/OfOKNh27RN67vZ4ixI9JFw/zh-cn_image_0000002834384481.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/A9sOyLRwTDqvBydJXVq9PQ/zh-cn_image_0000002838483189.gif)

@@ -8,7 +8,7 @@
     
 按键事件触发的流程和具体时机参考[按键事件数据流](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-interaction-development-guide-keyboard#按键事件数据流)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/RISZsCxPQwmY4erJ8GCcGw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/EVFhiu5RSPWJLBI24nCLiQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -371,7 +371,7 @@ struct KeyEventExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/YcAcafuoTuypGtShXCjbAw/zh-cn_image_0000002834386763.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/a3Qcw1XSQGe7ozFa5Q2btA/zh-cn_image_0000002810365536.gif)
     
     
      []()[]()     
@@ -418,7 +418,7 @@ struct KeyEventExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Q1Z6-awqSH2YXaNWDPf5rg/zh-cn_image_0000002805987072.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/wbjnCdQ_TwGz4Va_u1OD9A/zh-cn_image_0000002838525435.gif)
     
     
      []()[]()     
@@ -460,7 +460,7 @@ struct PreImeEventExample {
      
 该示例使用stopPropagation阻止事件冒泡。即，通过在Button的onKeyEvent回调中加入event.stopPropagation()方法，达到“仅Button响应键盘事件，Column不响应”的效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/-zcJPaFeTuWPmawPs5iuHw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/kWWlE6tfQ7yOoQECrfdDIA/note_3.0-zh-cn.png)       
        
         
 - onKeyEvent事件默认是冒泡的。
@@ -527,4 +527,4 @@ struct KeyEventExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Q--EvCCDQUS-vixSjKbdMw/zh-cn_image_0000002834466757.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/GcYS_uI8R5yJ4GERLzcMVg/zh-cn_image_0000002810525532.gif)

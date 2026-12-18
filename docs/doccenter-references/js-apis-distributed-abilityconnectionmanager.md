@@ -8,7 +8,7 @@ abilityConnectionManager模块提供了应用协同接口管理能力。设备�
     
 多端协同的逻辑分层架构视图如下：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9WGQx-tgRuKEmzU3VRmEYA/zh-cn_image_0000002805988218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/PD5rRP9JT520GbFD33FoCQ/zh-cn_image_0000002838526579.png)
     
 逻辑分层架构视图的关键原理说明如下：
     
@@ -22,7 +22,7 @@ abilityConnectionManager模块提供了应用协同接口管理能力。设备�
 - 事件驱动通信：通过on/off注册机制监听连接状态（connect/disconnect）和数据接收（receiveMessage/receiveData）事件，实现异步解耦的协同通信。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/kzRagofnTOuEgP5NwpVUJQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/oeKkyYTYT529P1sfI5X8Aw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 18开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       

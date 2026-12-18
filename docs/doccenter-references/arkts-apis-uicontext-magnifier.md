@@ -6,7 +6,7 @@
 
 提供控制放大镜的显示与隐藏的能力，放大镜会对组件内容进行放大显示，便于查看组件细节。适用于非文本类组件（如图片）需要查看细节的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/IpK-Ym9LT92sAvG1VczQew/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/2NVXsr1EQzCoMHnYyivSCQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -35,7 +35,7 @@ bind(id: string): void
  
 绑定放大镜与指定id的组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/LMtMFXNTS76F1ZDcBseOUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/WSZm5Fz0SoqaRUJN2LlDuw/note_3.0-zh-cn.png) 
  
 使用前需先通过UIContext中的getMagnifier()方法获取Magnifier实例。
   
@@ -98,7 +98,7 @@ struct MagnifierExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Dm0NMEWaSseW7zhrv8iTZQ/zh-cn_image_0000002834466675.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/UxmiTkvKRyy91WF1MHzGgw/zh-cn_image_0000002810525454.png)
  
   
 []()[]()
@@ -108,7 +108,7 @@ show(x: number, y: number): void
  
 设置放大镜显示的组件内容相对于组件左上角的位置，设置成功后放大镜会对以该坐标点为中心的区域内容进行放大显示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/gLzlRQGVRjuOlKfAFzy2lQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/nIWbywpwS0yaEiTBZSdZHg/note_3.0-zh-cn.png) 
  
 
 - 
@@ -156,7 +156,7 @@ unbind(): void
  
 解除放大镜与当前组件的绑定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/DjxDu9T3SCWCZj-kWJGJ0w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/eNAEbjxfRwSpji05MyKJ6A/note_3.0-zh-cn.png) 
  
 使用前需先通过UIContext中的getMagnifier()方法获取Magnifier实例。
   

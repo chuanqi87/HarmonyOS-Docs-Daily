@@ -6,7 +6,7 @@
     
 动态布局容器组件，支持在运行时动态切换不同的布局算法，不改变子组件的状态。使用DynamicLayout可以提升布局灵活性，简化界面适配和多视图切换的开发流程。适用于响应式布局（适配不同屏幕尺寸）、多视图模式切换（如列表/网格/瀑布流切换）、用户自定义布局等场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/2ThBzLBVTGq0GIzjIT1zEg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Cb-JnLF7QdKX7EZhXiU1Dg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -65,7 +65,7 @@ DynamicLayout(algorithm: LayoutAlgorithm)
      
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-component-general-attributes)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/htpShpZGTBSxUxb4GXTS-A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/fD2UgHcXQ2uhkI0V5dW02w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -271,7 +271,7 @@ interface Product {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/VlhQGRrSR1m241R0r4rknQ/zh-cn_image_0000002834386915.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/u6SxJL0PQuGnlVVkrwh5kQ/zh-cn_image_0000002810365688.png)
     
     
      []()[]()     
@@ -279,7 +279,7 @@ interface Product {
      
 该示例通过改变[@Local](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-local)装饰的[LayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-layoutalgorithm#layoutalgorithm-1)类型变量，实现动态切换DynamicLayout组件布局算法的功能。示例展示如何切换布局算法为[RowLayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-layoutalgorithm#rowlayoutalgorithm)（水平线性布局）、[ColumnLayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-layoutalgorithm#columnlayoutalgorithm)（垂直线性布局）、[StackLayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-layoutalgorithm#stacklayoutalgorithm)（堆叠布局）和[GridLayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-layoutalgorithm#gridlayoutalgorithm)（网格布局）。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/_eWr4luwROe2olJLJ3tO-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/sSnRdhiLQ_-qhHddkjhOBA/note_3.0-zh-cn.png)       
        
 示例中预置的layoutGravity属性仅在Stack布局算法下生效，在Row/Column布局算法下该属性不生效。
       
@@ -396,7 +396,7 @@ struct LayoutSwitchExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8i5DgElFTnaqekigcgIK7g/zh-cn_image_0000002805987224.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/JavB2UyxRsSNRuWxqkPGqw/zh-cn_image_0000002838525587.gif)
     
     
      []()[]()     
@@ -468,4 +468,4 @@ struct PropertyChangeExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ABSbbWtNQ1GaBvK2Zu_yaA/zh-cn_image_0000002834466911.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/sXwngD_gS7ud5MJ5ayQXzg/zh-cn_image_0000002810525684.gif)

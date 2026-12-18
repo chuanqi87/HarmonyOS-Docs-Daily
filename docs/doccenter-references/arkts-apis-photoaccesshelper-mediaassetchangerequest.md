@@ -8,7 +8,7 @@ MediaAssetChangeRequest类实现了[MediaChangeRequest](https://developer.huawei
     
 资产变更请求。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/BnJO1M2bSvma3IFTSAt4Yg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/OK0Q40YAS5SNXYWI0CZT0w/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -216,11 +216,21 @@ static createVideoAssetRequest(context: Context, fileUri: string): MediaAssetCha
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
+          | 401          | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.        
         
           | 13900002          | The file corresponding to the URI is not in the app sandbox.        
         
-          | 14000011          | System inner fail.        
+          | 14000011          |           
+MediaLibrary inner fail. Possible causes:
+          
+1. The context parameter is invalid or not properly initialized, please pass a valid Context obtained from the application context.
+          
+2. IPC communication error, please retry.
+          
+3. System memory insufficient, please retry.
+          
+4. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.
+                 
              
      
      
@@ -484,7 +494,7 @@ getAsset(): PhotoAsset
      
 获取当前资产变更请求中的资产。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/d5tlACOiTOSBPegri17_uA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/U8UKa62xRh-VLZ9KHvhTCA/caution_3.0-zh-cn.png)       
        
 对于创建资产的变更请求，在调用接口[applyChanges](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-photoaccesshelper#applychanges11)的提交生效之前，该接口会返回null。
       
@@ -624,7 +634,7 @@ getWriteCacheHandler(): Promise<number>
      
 获取临时文件写句柄。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/GWWEHClBSEGnE73UMlIOtQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/KEsRll3XS7y5O8VJxXli4Q/caution_3.0-zh-cn.png)       
        
 对于同一个资产变更请求，不支持在成功获取临时文件写句柄后，重复调用该接口。
       
@@ -699,7 +709,7 @@ addResource(type: ResourceType, fileUri: string): void
      
 通过文件URI从应用沙箱添加资源，待添加资源的数据来源可参考[@ohos.file.fileuri (文件URI)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fileuri)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/hvF_7brYTiWyhdPvmFpMNw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/qGo15bnOReW3CXd0G2KkBw/caution_3.0-zh-cn.png)       
        
 对于同一个资产变更请求，成功添加资源后不支持重复调用该接口。对于动态照片，可调用两次该接口分别添加图片和视频资源。
       
@@ -769,7 +779,7 @@ addResource(type: ResourceType, data: ArrayBuffer): void
      
 通过ArrayBuffer数据添加资源。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/LkYrcbnoSrOzSJy1R-Du1A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/aQpvhViORGu7SY1nNo0haA/caution_3.0-zh-cn.png)       
        
 对于同一个资产变更请求，成功添加资源后不支持重复调用该接口。对于动态照片，可调用两次该接口分别添加图片和视频资源。
       
@@ -836,7 +846,7 @@ saveCameraPhoto(): void
      
 拍照场景下，使用该接口保存相机拍摄的照片资源。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/cCwhBW5vR5SKj9aXpYGhTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/qXjcmfwCTR2LkJWqLoZqlw/note_3.0-zh-cn.png)       
        
         
 - 非YUV拍摄模式下，照片资源保存的编码格式与[CameraFormat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#cameraformat)保持一致。
@@ -888,7 +898,7 @@ saveCameraPhoto(imageFileType: ImageFileType): void
      
 拍照场景下，使用该接口保存相机拍摄的照片资源。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/E8Ip5qqBTdKkWWeZs91_TA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/s2hhWbljQna0XscAf5UxuA/note_3.0-zh-cn.png)       
        
         
 - 非YUV拍摄模式下，照片资源保存的编码格式与[CameraFormat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-e#cameraformat)保持一致。
@@ -997,7 +1007,7 @@ setOrientation(orientation: number): void
      
 设置图片的显示旋转角度。本接口通过修改exif元数据实现对图片旋转角度的调整。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/9HzSjlBsR7ayeLN200yTBA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/W0tQwBMmTwKDdePVVF-fiA/note_3.0-zh-cn.png)       
        
         
 - bmp、gif、ico、svg图片本身不包含exif元数据信息，因此无法通过本接口调整旋转角度。

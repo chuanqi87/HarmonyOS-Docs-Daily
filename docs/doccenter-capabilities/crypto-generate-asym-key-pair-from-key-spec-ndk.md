@@ -35,7 +35,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 -        
 调用[OH_CryptoAsymKeySpec_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_setparam)，指定参数类型分别为CRYPTO_RSA_E_DATABLOB（pk）、CRYPTO_RSA_D_DATABLOB（sk）、CRYPTO_RSA_N_DATABLOB（n），依次传入封装后的[Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob)，设置参数对象（keySpec）。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wG_FR9wVR3a1q8yEjbURyQ/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/D7C_bT-kQjmLYmlcZIDnjA/caution_3.0-zh-cn.png)         
          
 pk、sk、n均要以大端模式输入，且必须为正数。
         
@@ -92,11 +92,11 @@ size_t RsaConvertHex(uint8_t* dest, size_t count, const char* src)
 
 struct RsaParams {
     Crypto_DataBlob nData;
-    Crypto_DataBlob eData;
-    Crypto_DataBlob dData;
+    Crypto_DataBlob pkData;
+    Crypto_DataBlob skData;
     uint8_t n[1024];
-    uint8_t e[20];
-    uint8_t d[1024];
+    uint8_t pk[20];
+    uint8_t sk[1024];
 };
 
 static void PrepareRsaParams(RsaParams *params)
@@ -107,8 +107,8 @@ static void PrepareRsaParams(RsaParams *params)
     "26e8932b65c5bd8c92049c210932b7afa7ac59c0e886ae5c1edb00d8ce2c57633db26bd6639bff73cee82be9275c402b4cf2a4"
     "388da8cf8c64eefe1c5a0f5ab8057c39fa5c0589c3e253f0960332300f94bea44877b588e1edbde97cf2360727a09b775262d"
     "7ee552b3319b9266f05a25";
-    std::string eStr = "010001";
-    std::string dStr = "6a7df2ca63ead4dda191d614b6b385e0d9056a3d6d5cfe07db1daabee022db08212d97613d3328e0267c"
+    std::string pkStr = "010001";
+    std::string skStr = "6a7df2ca63ead4dda191d614b6b385e0d9056a3d6d5cfe07db1daabee022db08212d97613d3328e0267c"
     "9dd23d787abde2afcb306aeb7dfce69246cc73f5c87fdf06030179a2114b767db1f083ff841c025d7dc00cd82435b9a90f6953"
     "69e94df23d2ce458bc3b3283ad8bba2b8fa1ba62e2dce9accff3799aae7c840016f3ba8e0048c0b6cc4339af7161003a5beb864"
     "a0164b2c1c9237b64bc87556994351b27506c33d4bcdfce0f9c491a7d6b0628c7c852be4f0a9c3132b2ed3a2c8881e9aab07e2"
@@ -116,12 +116,12 @@ static void PrepareRsaParams(RsaParams *params)
     "4f7cfce0c498147a9b1";
     
     size_t nLen = RsaConvertHex(params->n, nStr.size() / SPLIT_SIZE, nStr.c_str());
-    size_t eLen = RsaConvertHex(params->e, eStr.size() / SPLIT_SIZE, eStr.c_str());
-    size_t dLen = RsaConvertHex(params->d, dStr.size() / SPLIT_SIZE, dStr.c_str());
+    size_t pkLen = RsaConvertHex(params->pk, pkStr.size() / SPLIT_SIZE, pkStr.c_str());
+    size_t skLen = RsaConvertHex(params->sk, skStr.size() / SPLIT_SIZE, skStr.c_str());
     
     params->nData = {.data = params->n, .len = nLen};
-    params->eData = {.data = params->e, .len = eLen};
-    params->dData = {.data = params->d, .len = dLen};
+    params->pkData = {.data = params->pk, .len = pkLen};
+    params->skData = {.data = params->sk, .len = skLen};
 }
 
 static OH_Crypto_ErrCode CreateRsaKeySpec(RsaParams *params, OH_CryptoAsymKeySpec **keySpec)
@@ -131,13 +131,13 @@ static OH_Crypto_ErrCode CreateRsaKeySpec(RsaParams *params, OH_CryptoAsymKeySpe
         return ret;
     }
     
-    ret = OH_CryptoAsymKeySpec_SetParam(*keySpec, CRYPTO_RSA_E_DATABLOB, &params->eData);
+    ret = OH_CryptoAsymKeySpec_SetParam(*keySpec, CRYPTO_RSA_E_DATABLOB, &params->pkData);
     if (ret != CRYPTO_SUCCESS) {
         OH_CryptoAsymKeySpec_Destroy(*keySpec);
         return ret;
     }
     
-    ret = OH_CryptoAsymKeySpec_SetParam(*keySpec, CRYPTO_RSA_D_DATABLOB, &params->dData);
+    ret = OH_CryptoAsymKeySpec_SetParam(*keySpec, CRYPTO_RSA_D_DATABLOB, &params->skData);
     if (ret != CRYPTO_SUCCESS) {
         OH_CryptoAsymKeySpec_Destroy(*keySpec);
         return ret;
@@ -228,7 +228,7 @@ OH_Crypto_ErrCode DoTestRsaGenKeyPairBySpec()
 -        
 调用[OH_CryptoAsymKeySpec_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_setparam)，指定参数类型分别为CRYPTO_ECC_FP_P_DATABLOB（p）、CRYPTO_ECC_A_DATABLOB（a）、CRYPTO_ECC_B_DATABLOB（b）、CRYPTO_ECC_G_X_DATABLOB（gx）、CRYPTO_ECC_G_Y_DATABLOB（gy）、CRYPTO_ECC_N_DATABLOB（n）、CRYPTO_ECC_H_INT（h），依次传入封装后的[Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob)，设置到参数对象（keySpec）。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/Vsf9GihpSvqilCr9ec76WQ/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/IfgdFlPfSgWOjKM5ug6mRQ/caution_3.0-zh-cn.png)         
          
 p、a、b、gx、gy、n、h均要以大端模式输入，且必须为正数。
         
@@ -543,7 +543,7 @@ OH_Crypto_ErrCode DoTestEccGenKeyPairBySpec()
 -        
 调用[OH_CryptoAsymKeySpec_SetParam()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-crypto-asym-key-h#oh_cryptoasymkeyspec_setparam)，指定参数类型分别为CRYPTO_ECC_PK_X_DATABLOB（pkx）、CRYPTO_ECC_PK_Y_DATABLOB（pky）、CRYPTO_ECC_SK_DATABLOB（sk），依次传入封装后的[Crypto_DataBlob](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-cryptocommonapi-crypto-datablob)，设置到参数对象（keySpec）。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/-Pb-khnLRlmlxLH3selOug/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/fhZHSUz5RBGvjnvMayQS2w/caution_3.0-zh-cn.png)         
          
 pkx、pky、sk均要以大端模式输入，且必须为正数。
         

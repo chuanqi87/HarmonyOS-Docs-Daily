@@ -228,11 +228,11 @@ H5示例:
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/V5P5WGx8S6ekU-j-_oMtHw/zh-cn_image_0000002834385221.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/e1iV05dSQ2G-pn0cruE7LA/zh-cn_image_0000002810364008.gif)
      
 日志打印：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/wWbH29ZhS-uxREM8nr1FpA/zh-cn_image_0000002805985530.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/l_Rm3XvlQWCa_wq3yQd6_A/zh-cn_image_0000002838523905.png)
     
     
      []()[]()     
@@ -240,7 +240,7 @@ H5示例:
     
     
      []()[]()     
-#### [h2]为什么H5设置的拖拽事件没有触发？
+#### [h2]H5拖拽事件未触发的原因
      
 请检查相关CSS资源是否正常设置，因为有些网页UA做了判断，针对特定设备的UA才会进行CSS样式设置。可以考虑在Web组件设置自定义UA解决这种问题，例如：
      
@@ -268,7 +268,7 @@ struct Index {
     
     
      []()[]()     
-#### [h2]如何禁用Web组件拖拽能力
+#### [h2]禁用Web组件拖拽能力的方法
      
 在未进行特殊配置的情况下，Web组件默认支持拖拽功能。如果不需要拖拽功能，可以参考以下示例禁用拖拽。
      
@@ -344,7 +344,7 @@ H5示例1:
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/fM_5T4NiRJO-BwqPAzanhQ/zh-cn_image_0000002834465215.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/k5ctz8r9T0yeKvjK6iSh0A/zh-cn_image_0000002810524004.gif)
      
 html示例2:
      
@@ -381,7 +381,7 @@ html示例2:
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/zou7DK_STz6Db-d3H-qoiQ/zh-cn_image_0000002806145466.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/srVnv7YuQDqQKHN4dtX1wg/zh-cn_image_0000002838483937.gif)
      
 ArkTS示例:
      

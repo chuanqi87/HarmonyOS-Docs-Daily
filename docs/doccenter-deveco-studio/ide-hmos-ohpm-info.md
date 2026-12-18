@@ -17,7 +17,7 @@
 ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/PPSoPBKrQjSTAoJQg5NfLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/na4p6R3ARWOyjuo_OiVwFg/note_3.0-zh-cn.png) 
 
 
 - @group：三方库的命名空间，可选。
@@ -60,7 +60,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
 - 默认值：60000
 
-- 类型： number
+- 类型：number
 
 - 别名：ft
 
@@ -74,7 +74,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
 - 默认值：true
 
-- 类型： boolean
+- 类型：boolean
 
  
 可以在 info 命令后面配置 --strict_ssl true 参数，校验 https 证书；配置 --strict_ssl false 参数，不校验https证书。
@@ -127,7 +127,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
  
 可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log_level的级别。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/hO3IbwzKRaaNUFhXeo0HaA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/xWr_JBGFS7CQVNhnihh7rQ/note_3.0-zh-cn.png) 
 
 上述选项中配置的registry，fetch_timeout和strict_ssl，仅在执行当前info命令时生效，不会修改项目级或者用户级的配置文件。
  
@@ -148,7 +148,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
 - license：查看三方库的许可证。
 
-- author：查看三方库的作者， 包括name 字段、 email 、url字段。
+- author：查看三方库的作者， 包括name字段、 email 、url字段。
 
 - repository：查看三方库的源码地址。
 
@@ -158,7 +158,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/vwrg5iKGTeyweW9-iARQPg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/khfKO9HSTNOFxPre5Ylq2g/note_3.0-zh-cn.png) 
 
 
 - tags：展示三方库的所有tag列表，不支持在依赖名称后通过@拼接具体version或tag实现过滤，如'ohpm info @ohos/lottie tags'等同于'ohpm info @ohos/lottie@latest tags'、'ohpm info @ohos/lottie tags'等同于'ohpm info @ohos/lottie@1.0.0 tags'。

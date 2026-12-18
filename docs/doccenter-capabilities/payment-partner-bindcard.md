@@ -15,7 +15,7 @@
      
 引导用户绑卡页面展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/31Z6GR8IT-avqcckPuA5-w/zh-cn_image_0000002805986616.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/tmLrvRwFS1apwYmCs866iQ/zh-cn_image_0000002838524983.png)
     
     
      []()[]()     
@@ -37,7 +37,7 @@
      
 开发者接入引导用户绑卡，具体接入流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/9PnxaVuBShODfsHhT-y0EA/zh-cn_image_0000002834466299.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/eCuSj71hT06UVIChiyJRNw/zh-cn_image_0000002810525080.png)
      
 场景1：用户取消绑卡
      

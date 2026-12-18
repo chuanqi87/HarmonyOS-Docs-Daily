@@ -6,7 +6,7 @@
     
 自定义界面扫码能力提供了相机流控制接口，可根据自身需求自定义扫码界面，适用于对扫码界面有定制化需求的应用开发。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/vsI7YFECSDi3dG9UIgSs3Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/17UaFpmiQjCVH3CizoDa_A/note_3.0-zh-cn.png)      
       
 通过自定义界面扫码可以实现应用内的扫码功能，为了获得更好的应用体验，推荐同时[接入“扫码直达”服务](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scan-directservice)，应用可以同时支持系统扫码入口（控制中心扫一扫）和应用内扫码两种方式跳转到指定服务页面。
      
@@ -21,9 +21,9 @@
      
 扫码页面UX设计规范：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/4VUAkDUbTzWZBS3IrZyX5Q/zh-cn_image_0000002834465767.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/LQASe6k0TJ6jUT-pZUR3qw/zh-cn_image_0000002810524554.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/KkpTP5fvQI2MUkHhShg2Dg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/CrOaPCUFTAC79Jf09UW5JQ/note_3.0-zh-cn.png)       
        
 YUV（相机预览流图像数据）适合于扫码和识物的综合识别场景，开发者需要自己控制相机流，普通扫码场景无需关注。
       
@@ -55,7 +55,7 @@ YUV（相机预览流图像数据）适合于扫码和识物的综合识别场�
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/C4f3eeqmT8yc4Bie1Ll4pg/zh-cn_image_0000002806146016.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/1FjiN6ivSmKYiK8nYnS5tw/zh-cn_image_0000002838484487.png)
      
       
 -        
@@ -182,7 +182,7 @@ import { common, abilityAccessCtrl, PermissionRequestResult } from '@kit.Ability
 -        
 遵循[业务流程](#业务流程)完成自定义界面扫码功能。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/s3P-b4F9Q1uFAMe-AC5q5g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/r62kovB0SQCWW8pRteiF1Q/note_3.0-zh-cn.png)         
          
           
 -            
@@ -1149,7 +1149,7 @@ y = (top + bottom) / 2 + offsetY
         
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/4gVXlV2aQvaQhjYCi6c7lQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/MRTCo91eTUyXenoqT4rtIw/note_3.0-zh-cn.png)         
          
 从API版本5.0.2(14)开始，由于屏幕Display对象rotation和orientation属性变更，设备旋转不同角度后码图的位置需要重新适配。
          

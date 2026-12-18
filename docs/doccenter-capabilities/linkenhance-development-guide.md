@@ -19,7 +19,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
      
 两个设备的交互实现如下，在使用[linkEnhance](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-link-enhance)能力后，当两端同时发起连接时，会自动识别合并底层多余物理链路，减少实际物理链路的个数，减少蓝牙链路资源的消耗，增加可用连接数量。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7FZANplzSyW82wH3OQtS5Q/zh-cn_image_0000002806145740.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ylOWG9HpRkGH-Yi6owyZyw/zh-cn_image_0000002838484211.png)
     
     
      []()[]()     
@@ -169,7 +169,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 const TAG = 'TEST';
 // server端注册服务
 linkEnhanceStart(name: string) {
-  console.info(TAG + 'start server deviceId = ' + name);
+  console.info(TAG + 'start server name = ' + name);
   try {
   // 使用服务名构造Server
   let server: linkEnhance.Server = linkEnhance.createServer(name);
@@ -179,7 +179,7 @@ linkEnhanceStart(name: string) {
       console.info(TAG + 'serverOnCallback');
     });
     server.on('serverStopped', (reason: number): void => {
-      console.info(TAG, 'serverStopped, reason= ' + reason);
+      console.info(TAG + 'serverStopped, reason= ' + reason);
     });
     // 启动服务
     server.start();

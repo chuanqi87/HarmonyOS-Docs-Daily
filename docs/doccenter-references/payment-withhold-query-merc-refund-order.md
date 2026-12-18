@@ -9,7 +9,7 @@
 
 开发者可以调用该接口查询某笔退款订单详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/QkozQz3ySD2Gwt57t047sQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/dGKt3_mJQSmDDWZZSpYn4g/note_3.0-zh-cn.png) 
  
 resultCode返回“000000”表示查询退款订单成功，不代表退款成功，退款状态需根据refundOrderStatus字段判断。
   
@@ -93,7 +93,7 @@ Request Path
 []()[]()
 #### 请求示例
 
-```json
+```http
 GET /api/v1/aggr/transactions/refunds/merc-orders/{mercRefundOrderNo} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151501065647518","time":1684134066769,"authId":"120291744647139***","headerSign":"Xk8v3RllpGjzfhfKW79Tql********************pIvq22r1v6/Xi/fp9wn95kC59Rouun3cAAckpr62PSy2n6I32uJ9WjL8K4ZvwaE=","bodySign":"bo3c++ml4oNAeByL2K7dVZ0MUuvnb+TJ9jh3BhKQot9W47mVFdDEVO1******************HQqYHsjoyuXGw="}
@@ -169,7 +169,7 @@ CNY （默认，当前仅支持该币种单位）
 []()[]()
 #### 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

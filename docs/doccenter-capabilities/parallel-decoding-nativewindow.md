@@ -24,7 +24,7 @@ target_link_libraries(sample PUBLIC libnative_buffer.so)
 target_link_libraries(sample PUBLIC libnative_media_vdec.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/arLrOX1OTIOnkbQgoy7gFw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/pacFWrcTQpejrxfe7n6c_A/note_3.0-zh-cn.png)       
        
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
       
@@ -77,33 +77,33 @@ if (ret != AV_ERR_OK) {
 -        
 注册NativeImage的回调函数。
        
-注册OH_NativeImage的监听者OH_OnFrameAvailableListener，包括：
+注册OH_NativeImage的监听者[OH_OnFrameAvailableListener](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-nativeimage-oh-onframeavailablelistener)，包括：
        
         
-- context 用户自定义的上下文信息；
+- context：用户自定义的上下文信息。
         
-- onFrameAvailable 有buffer可获取触发时的回调函数。
+- onFrameAvailable：有buffer可获取触发时的回调函数。
        
        
 ```
 // onFrameAvailable实现。
-static void onFrameAvailable()
+static void OnFrameAvailable(void *context)
 {
-  OHNativeWindowBuffer *buffer = nullptr;
-  int fenceFd;
-  // 通过消费端的OH_NativeImage获取一个OHNativeWindowBuffer。
-  OH_NativeImage_AcquireNativeWindowBuffer(image, &buffer, &fenceFd);
-  // 通过OH_NativeImage实例将OHNativeWindowBuffer归还到buffer队列中。
-  OH_NativeImage_ReleaseNativeWindowBuffer(image, buffer, fenceFd);
-}
-
-static void context()
-{
-  // 开发者自定义的上下文信息。
+    OH_NativeImage *image = static_cast<OH_NativeImage *>(context);
+    OHNativeWindowBuffer *buffer = nullptr;
+    int fenceFd = -1;
+    int32_t ret = OH_NativeImage_AcquireNativeWindowBuffer(image, &buffer, &fenceFd);
+    if (ret != AV_ERR_OK) {
+        return;
+    }
+    ret = OH_NativeImage_ReleaseNativeWindowBuffer(image, buffer, fenceFd);
+    if (ret != AV_ERR_OK) {
+        // 异常处理。
+    }
 }
 
 // 设置回调监听者。
-OH_OnFrameAvailableListener listener = {&onFrameAvailable, &context};
+OH_OnFrameAvailableListener listener = {image, OnFrameAvailable};
 // 设置帧可用回调。
 ret = OH_NativeImage_SetOnFrameAvailableListener(image, listener);
 if (ret != AV_ERR_OK) {
@@ -111,7 +111,7 @@ if (ret != AV_ERR_OK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/o4cAkBbnQf2JlwZ13i_Ldw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/OhrNxBAJQoWEeVI-abq7Lg/note_3.0-zh-cn.png)         
          
 在此示例中，回调函数的实现仅仅是将buffer取出来并释放，开发者可以根据业务需求自行拓展。
         
@@ -150,16 +150,16 @@ if (ret != AV_ERR_OK) {
       
       
 -        
-设置surface。
+切换为业务实际surface。
        
 在应用业务真正的surface消费端创建成功后，可以调用OH_VideoDecoder_SetSurface接口，将解码输出重定向到新的surface上。
        
 本例中的nativeWindow，有两种方式获取：
        
         
-- 如果解码后直接显示，则从XComponent组件获取，获取方式请参考 [XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)；
+- 如果解码后直接显示，则从XComponent组件获取，获取方式请参考[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)；
         
-- 如果解码后接OpenGL后处理，则从NativeImage获取，获取方式请参考 [NativeImage](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-image-guidelines)。
+- 如果解码后接OpenGL后处理，则从NativeImage获取，获取方式请参考[NativeImage](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/native-image-guidelines)。
        
        
 ```

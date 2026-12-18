@@ -8,7 +8,7 @@
  
 在申请前，请审视是否符合受限权限的使用场景。为避免应用的上架申请被驳回，开发者应优先使用Picker/控件等替代方案，仅少量符合特殊场景的应用被允许申请受限权限。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/cHjV7WXhTxSXBxHFCK5fzg/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Cl-m6QTWSxmZ004530XS1A/caution_3.0-zh-cn.png) 
  
 受限权限（ACL权限）的不当使用会严重影响消费者使用体验，请在申请阶段如实填写业务使用场景并按要求提交相关举证材料。
   
@@ -19,7 +19,7 @@
 []()[]()
 #### 申请步骤
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/caCqQrVcSIeYvPo6L46LxA/zh-cn_image_0000002805985722.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/bx3rW9iASV2ztnQCd3H5Ww/zh-cn_image_0000002838524095.png)
  
 针对上图中的数字标注，补充说明如下：
  
@@ -35,7 +35,7 @@
 - 
 每个受限开放权限的介绍、可用场景及其建议方案均可参考[受限开放权限列表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/3OSYZIJZQA2kBTMZne9TUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/OQYC3RDcTnSP6euzyekQtw/note_3.0-zh-cn.png) 
  
 开发者必须查询[受限开放权限列表](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions)确认开发的应用是否符合使用场景，如果不符合要求，应用的上架申请将被驳回。
   
@@ -45,11 +45,11 @@
 - 
 在[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)侧申请Profile文件并同步申请使用相应受限权限。
   
-申请的Profile文件，将用于后续的应用签名信息配置。申请Profile的操作需在HarmonyOS开发者中心完成，详细步骤请参阅[申请ACL权限和创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1845215191112)。
+申请的Profile文件，将用于后续的应用签名信息配置。申请Profile的操作需在HarmonyOS开发者中心完成，详细步骤请参阅[申请ACL权限和创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section109611630104318)。
   
 应用因特殊场景要求使用受限开放权限，请务必在申请发布Profile“添加Profile页面”时，申请使用相应权限，否则应用将在审核时被驳回。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ZuDgF-73TSKAlnRsbmsdxQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/G03RSJLHSd2MvF_K8vTYyQ/caution_3.0-zh-cn.png) 
  
 
 - 请确保应用申请受限开放权限时提供的场景和功能信息准确。
@@ -59,12 +59,12 @@
   
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ZI1R2uNOSreulZfQ6ETJQg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/rjNOcZZ4Tn-K6EW-CQR7Pw/note_3.0-zh-cn.png) 
  
 
 - 在调试阶段，除下述方式外，还可以通过DevEco Studio自动签名完成申请。在自动签名的过程中，将由DevEco Studio完成向HarmonyOS开发者中心申请受限权限的步骤，开发者可直接使用，具体请参考[自动签名-操作步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto#section1172562862811)。
 
-- 在发布阶段，必须根据[申请ACL权限和创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1845215191112)完成受限权限的手动申请。
+- 在发布阶段，必须根据[申请ACL权限和创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section109611630104318)完成受限权限的手动申请。
 
   
 

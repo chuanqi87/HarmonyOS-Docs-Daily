@@ -17,6 +17,12 @@ HiAppEvent模块为应用开发者提供的事件订阅和事件打点函数定�
      
 参数列表：用于存储事件参数的链表，每个参数由参数名和参数值组成。
      
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Q-a3GFw5TXC3E1VFQNJNTA/caution_3.0-zh-cn.png)       
+       
+本模块的部分接口涉及I/O操作，调用耗时与设备I/O性能相关，在部分设备上可能耗时较长。为避免阻塞主线程、造成应用卡顿，建议在子线程中调用相关接口。
+      
+     
+     
 引用文件： <hiappevent/hiappevent.h>
      
 库： libhiappevent_ndk.z.so
@@ -141,7 +147,11 @@ HiAppEvent模块为应用开发者提供的事件订阅和事件打点函数定�
 注意：创建的事件观察者不再使用后，必须通过[OH_HiAppEvent_DestroyWatcher](#oh_hiappevent_destroywatcher)接口进行销毁。
                  
         
-          | [void OH_HiAppEvent_DestroyWatcher(HiAppEvent_Watcher* watcher)](#oh_hiappevent_destroywatcher)          | -          | 销毁已创建的事件观察者。注意：已创建的事件观察者不再使用后，需要将其销毁，释放内存，防止内存泄漏，销毁后需将对应指针置空。        
+          | [void OH_HiAppEvent_DestroyWatcher(HiAppEvent_Watcher* watcher)](#oh_hiappevent_destroywatcher)          | -          |           
+销毁已创建的事件观察者。注意：已创建的事件观察者不再使用后，需要将其销毁，释放内存，防止内存泄漏，销毁后需将对应指针置空。
+          
+注意：该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+                 
         
           | [int OH_HiAppEvent_SetTriggerCondition(HiAppEvent_Watcher* watcher, int row, int size, int timeOut)](#oh_hiappevent_settriggercondition)          | -          |           
 用于设置事件观察者[OH_HiAppEvent_OnTrigger](#oh_hiappevent_ontrigger)回调的触发条件。
@@ -159,19 +169,31 @@ HiAppEvent模块为应用开发者提供的事件订阅和事件打点函数定�
         
           | [int OH_HiAppEvent_SetWatcherOnReceive(HiAppEvent_Watcher* watcher, OH_HiAppEvent_OnReceive onReceive)](#oh_hiappevent_setwatcheronreceive)          | -          | 用于设置事件观察者onReceive回调函数的接口。当事件观察者监听到相应事件后，onReceive回调函数将被调用。        
         
-          | [int OH_HiAppEvent_TakeWatcherData(HiAppEvent_Watcher* watcher, uint32_t eventNum, OH_HiAppEvent_OnTake onTake)](#oh_hiappevent_takewatcherdata)          | -          | 用于获取事件观察者收到后保存的事件。        
+          | [int OH_HiAppEvent_TakeWatcherData(HiAppEvent_Watcher* watcher, uint32_t eventNum, OH_HiAppEvent_OnTake onTake)](#oh_hiappevent_takewatcherdata)          | -          |           
+用于获取事件观察者收到后保存的事件。
+          
+注意：该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+                 
         
           | [int OH_HiAppEvent_AddWatcher(HiAppEvent_Watcher* watcher)](#oh_hiappevent_addwatcher)          | -          |           
 添加事件观察者的接口，事件观察者开始监听系统消息。
           
-注意：OH_HiAppEvent_AddWatcher接口涉及I/O操作。在对性能敏感的业务场景中，开发者应根据实际需要确定该接口是在主线程还是在子线程中调用。
+注意：OH_HiAppEvent_AddWatcher接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
           
 订阅接口OH_HiAppEvent_AddWatcher传入的名称name是唯一的，相同的name，后一次调用会覆盖前一次的订阅。
                  
         
-          | [int OH_HiAppEvent_RemoveWatcher(HiAppEvent_Watcher* watcher)](#oh_hiappevent_removewatcher)          | -          | 移除事件观察者的接口，事件观察者停止监听系统消息。注意：该接口仅仅使事件观察者停止监听系统消息，并未销毁该事件观察者，该事件观察者依然常驻内存，直至调用[OH_HiAppEvent_DestroyWatcher](#oh_hiappevent_destroywatcher)接口，内存才会释放。        
+          | [int OH_HiAppEvent_RemoveWatcher(HiAppEvent_Watcher* watcher)](#oh_hiappevent_removewatcher)          | -          |           
+移除事件观察者的接口，事件观察者停止监听系统消息。注意：该接口仅仅使事件观察者停止监听系统消息，并未销毁该事件观察者，该事件观察者依然常驻内存，直至调用[OH_HiAppEvent_DestroyWatcher](#oh_hiappevent_destroywatcher)接口，内存才会释放。
+          
+注意：该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+                 
         
-          | [void OH_HiAppEvent_ClearData()](#oh_hiappevent_cleardata)          | -          | 清除所有事件观察者保存的所有事件。        
+          | [void OH_HiAppEvent_ClearData()](#oh_hiappevent_cleardata)          | -          |           
+清除所有事件观察者保存的所有事件。
+          
+注意：该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+                 
         
           | [HiAppEvent_Processor* OH_HiAppEvent_CreateProcessor(const char* name)](#oh_hiappevent_createprocessor)          | -          |           
 创建一个用于处理应用事件上报的处理者。
@@ -195,11 +217,19 @@ HiAppEvent模块为应用开发者提供的事件订阅和事件打点函数定�
         
           | [int OH_HiAppEvent_SetReportUserProperty(HiAppEvent_Processor* processor, const char* const * userPropertyNames, int size)](#oh_hiappevent_setreportuserproperty)          | -          | 设置处理者用户属性的接口。        
         
-          | [int64_t OH_HiAppEvent_AddProcessor(HiAppEvent_Processor* processor)](#oh_hiappevent_addprocessor)          | -          | 添加数据处理者的接口。开发者可添加数据处理者，用于提供事件上云功能。数据处理者的实现可预置在设备中，开发者可根据数据处理者的约束设置属性。注意：Processor的配置信息需要由数据处理者提供，目前设备内暂未预置可供交互的数据处理者，因此当前事件上云功能不可用。        
+          | [int64_t OH_HiAppEvent_AddProcessor(HiAppEvent_Processor* processor)](#oh_hiappevent_addprocessor)          | -          |           
+添加数据处理者的接口。开发者可添加数据处理者，用于提供事件上云功能。数据处理者的实现可预置在设备中，开发者可根据数据处理者的约束设置属性。注意：Processor的配置信息需要由数据处理者提供，目前设备内暂未预置可供交互的数据处理者，因此当前事件上云功能不可用。
+          
+注意：该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+                 
         
           | [void OH_HiAppEvent_DestroyProcessor(HiAppEvent_Processor* processor)](#oh_hiappevent_destroyprocessor)          | -          | 销毁已创建的数据处理者。注意：已创建的处理者不再使用后，需要将其销毁，释放内存，防止内存泄漏，销毁后需将对应指针置空。        
         
-          | [int OH_HiAppEvent_RemoveProcessor(int64_t processorId)](#oh_hiappevent_removeprocessor)          | -          | 移除数据处理者的接口，处理者停止上报事件。注意：该接口仅仅使处理者停止上报事件，并未销毁该处理者，该处理者依然常驻内存，直至调用[OH_HiAppEvent_DestroyProcessor](#oh_hiappevent_destroyprocessor)接口，内存才会释放。        
+          | [int OH_HiAppEvent_RemoveProcessor(int64_t processorId)](#oh_hiappevent_removeprocessor)          | -          |           
+移除数据处理者的接口，处理者停止上报事件。注意：该接口仅仅使处理者停止上报事件，并未销毁该处理者，该处理者依然常驻内存，直至调用[OH_HiAppEvent_DestroyProcessor](#oh_hiappevent_destroyprocessor)接口，内存才会释放。
+          
+注意：该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+                 
         
           | [HiAppEvent_Config* OH_HiAppEvent_CreateConfig(void)](#oh_hiappevent_createconfig)          | -          |           
 创建一个指向设置系统事件触发条件的配置对象的指针。
@@ -221,6 +251,8 @@ MAIN_THREAD_JANK（参数配置详见[主线程超时事件检测](https://devel
 MAIN_THREAD_JANK_V2（参数配置详见[主线程超时事件检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-mainthreadjank-events#oh_hiappevent_seteventconfig接口参数设置说明)）
           
 EVENT_APP_CRASH（参数配置详见[崩溃事件介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events#oh_hiappevent_seteventconfig接口参数设置说明)），从API version 24开始支持该事件。
+          
+注意：该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
                  
         
           | [int OH_HiAppEvent_ReportFrameworkMemAnomaly(enum OH_HiAppEvent_FrameworkType frameworkType, const char* frameworkVersion, const char* description)](#oh_hiappevent_reportframeworkmemanomaly)          | -          |           
@@ -233,6 +265,8 @@ EVENT_APP_CRASH（参数配置详见[崩溃事件介绍](https://developer.huawe
 1. 若开发者已经订阅了事件领域domain为“HIVIEWDFX”，且事件名称names为“FW_MEM_ANOMALY”的应用事件，则应用中将会收到应用框架内存占用异常信息的回调。
           
 2. 若开发者未订阅该应用事件，则应用中将不会收到应用框架内存占用异常信息的回调。
+          
+注意：该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
                  
         
           | [typedef void (*OH_HiAppEvent_ExternalLogCapacityReachedCallback)(OH_HiAppEvent_ExternalLog* externalLogArr, uint32_t arrLen)](#oh_hiappevent_externallogcapacityreachedcallback)          | OH_HiAppEvent_ExternalLogCapacityReachedCallback          |           
@@ -495,7 +529,7 @@ ParamList OH_HiAppEvent_CreateParamList(void)
      
 创建一个指向参数列表对象的指针。用于存储应用事件打点时需要携带的自定义参数。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/QQLAY6x_RzKzuHYJjMGx8g/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/2gsXfWV_Qdmn1oWbyIX65A/caution_3.0-zh-cn.png)       
        
 创建的指向参数列表对象的指针不再使用后，必须通过[OH_HiAppEvent_DestroyParamList](#oh_hiappevent_destroyparamlist)接口进行销毁。
       
@@ -1299,7 +1333,7 @@ HiAppEvent_Watcher* OH_HiAppEvent_CreateWatcher(const char* name)
      
 创建一个用于监听应用事件的事件观察者。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/do3Z8fHnTKqsTROJT3yGGg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/SEqgeXh6TaWwkFAxKESYww/caution_3.0-zh-cn.png)       
        
 创建的事件观察者不再使用后，必须通过[OH_HiAppEvent_DestroyWatcher](#oh_hiappevent_destroywatcher)接口进行销毁。
       
@@ -1338,6 +1372,12 @@ void OH_HiAppEvent_DestroyWatcher(HiAppEvent_Watcher* watcher)
 描述
      
 销毁已创建的事件观察者。注意：已创建的事件观察者不再使用后，需要将其销毁，释放内存，防止内存泄漏，销毁后需将对应指针置空。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/h3sEJTxwTd-biL6UZyhUzQ/caution_3.0-zh-cn.png)       
+       
+该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+      
+     
      
 起始版本： 12
      
@@ -1539,6 +1579,12 @@ int OH_HiAppEvent_TakeWatcherData(HiAppEvent_Watcher* watcher, uint32_t eventNum
      
 用于获取事件观察者收到后保存的事件。
      
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/0IV5c4MbSiqSrb1crX-zyg/caution_3.0-zh-cn.png)       
+       
+该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+      
+     
+     
 起始版本： 12
      
 参数：
@@ -1577,9 +1623,9 @@ int OH_HiAppEvent_AddWatcher(HiAppEvent_Watcher* watcher)
      
 添加事件观察者的接口，事件观察者开始监听系统消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/qYt4XMbGRjWBSQzcOJd82Q/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/PT5M-VlETaC77C2OCtjp6g/caution_3.0-zh-cn.png)       
        
-OH_HiAppEvent_AddWatcher接口涉及I/O操作。在对性能敏感的业务场景中，开发者应根据实际需要确定该接口是在主线程还是在子线程中调用。
+OH_HiAppEvent_AddWatcher接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
        
 订阅接口OH_HiAppEvent_AddWatcher传入的名称name是唯一的，相同的name，后一次调用会覆盖前一次的订阅。
       
@@ -1619,6 +1665,12 @@ int OH_HiAppEvent_RemoveWatcher(HiAppEvent_Watcher* watcher)
      
 移除事件观察者的接口，事件观察者停止监听系统消息。注意：该接口仅仅使事件观察者停止监听系统消息，并未销毁该事件观察者，该事件观察者依然常驻内存，直至调用[OH_HiAppEvent_DestroyWatcher](#oh_hiappevent_destroywatcher)接口，内存才会释放。
      
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/v8VjsyUUQCGWC4qHWC5YqQ/caution_3.0-zh-cn.png)       
+       
+该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+      
+     
+     
 起始版本： 12
      
 参数：
@@ -1653,6 +1705,12 @@ void OH_HiAppEvent_ClearData()
      
 清除所有事件观察者保存的所有事件。
      
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/4bGCuTJzTqSvEmzcUlMODg/caution_3.0-zh-cn.png)       
+       
+该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+      
+     
+     
 起始版本： 12
     
     
@@ -1667,7 +1725,7 @@ HiAppEvent_Processor* OH_HiAppEvent_CreateProcessor(const char* name)
      
 创建一个用于处理应用事件上报的处理者。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/SGkUAmaxR1S2vmnEzE_VHQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/yuBMZ9gPS5OW3y47OJrI3Q/caution_3.0-zh-cn.png)       
        
 创建的处理者不再使用后，必须通过[OH_HiAppEvent_DestroyProcessor](#oh_hiappevent_destroyprocessor)接口进行销毁。
       
@@ -2107,6 +2165,12 @@ int64_t OH_HiAppEvent_AddProcessor(HiAppEvent_Processor* processor)
      
 添加数据处理者的接口。开发者可添加数据处理者，用于提供事件上云功能。数据处理者的实现可预置在设备中，开发者可根据数据处理者的约束设置属性。注意：Processor的配置信息需要由数据处理者提供，目前设备内暂未预置可供交互的数据处理者，因此当前事件上云功能不可用。
      
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/x1ErgdduTaqbOamZh35E_w/caution_3.0-zh-cn.png)       
+       
+该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+      
+     
+     
 起始版本： 18
      
 参数：
@@ -2177,6 +2241,12 @@ int OH_HiAppEvent_RemoveProcessor(int64_t processorId)
      
 移除数据处理者的接口，处理者停止上报事件。注意：该接口仅仅使处理者停止上报事件，并未销毁该处理者，该处理者依然常驻内存，直至调用[OH_HiAppEvent_DestroyProcessor](#oh_hiappevent_destroyprocessor)接口，内存才会释放。
      
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/OXfSvEy7QgG2ElEqSVpQnw/caution_3.0-zh-cn.png)       
+       
+该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+      
+     
+     
 起始版本： 18
      
 参数：
@@ -2221,7 +2291,7 @@ HiAppEvent_Config* OH_HiAppEvent_CreateConfig(void)
      
 创建一个指向设置系统事件自定义规格的配置对象的指针。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/PhCrD5qxRg-69FMNfsc0Pw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/f3EMP8dpQWGy58qExqBqXA/caution_3.0-zh-cn.png)       
        
 创建的指向设置系统事件自定义规格的配置对象的指针不再使用后，必须通过[OH_HiAppEvent_DestroyConfig](#oh_hiappevent_destroyconfig)接口进行销毁。
       
@@ -2329,6 +2399,12 @@ MAIN_THREAD_JANK_V2（参数配置详见[主线程超时事件检测](https://de
      
 EVENT_APP_CRASH（参数配置详见[崩溃事件介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-crash-events#oh_hiappevent_seteventconfig接口参数设置说明)），从API version 24开始支持该事件。
      
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/pcrRVs_pQTmoPbsWzRK7tA/caution_3.0-zh-cn.png)       
+       
+该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+      
+     
+     
 起始版本： 15
      
 参数：
@@ -2379,6 +2455,12 @@ int OH_HiAppEvent_ReportFrameworkMemAnomaly(
 1. 若开发者已经订阅了事件领域domain为“HIVIEWDFX”，且事件名称names为“FW_MEM_ANOMALY”的应用事件，则应用中将会收到应用框架内存占用异常信息的回调。
      
 2. 若开发者未订阅该应用事件，则应用中将不会收到应用框架内存占用异常信息的回调。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/H5zSzVsGROytOD_MAYTjSA/caution_3.0-zh-cn.png)       
+       
+该接口涉及I/O操作，耗时可能较长。为避免阻塞主线程、造成应用卡顿，建议不要在主线程中调用该接口。
+      
+     
      
 起始版本： 26.0.0
      

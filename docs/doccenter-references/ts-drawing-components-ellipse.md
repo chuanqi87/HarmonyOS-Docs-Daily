@@ -6,7 +6,7 @@
 
 椭圆绘制组件。该组件通过设置宽度和高度属性绘制椭圆形状，在给定的矩形区域内渲染椭圆轮廓和填充区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/d92NMRItTMqGm7wrOytPmQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/4da5wWX7TiuY1rO8nrKWBw/note_3.0-zh-cn.png) 
  
  该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -87,7 +87,7 @@ Ellipse(options?: EllipseOptions)
 
 用于描述Ellipse组件绘制属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/zguufep3RFazXleB2FoIOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/4WqLWXhDQ_6R6E5ySRvbPg/note_3.0-zh-cn.png) 
  
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
   
@@ -176,7 +176,7 @@ struct EllipseExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/BeCGUd1EREGHxOES1gvYqg/zh-cn_image_0000002834467303.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/IwS6shjWQE6Ag1ikMiGeCg/zh-cn_image_0000002810526072.png)
  
   
 []()[]()
@@ -202,7 +202,7 @@ struct EllipseTypeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/t8ZyfpJ0ShGnvO4Sbkd-Zw/zh-cn_image_0000002805987652.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/jgX0vidBQye84fT3VH0X8g/zh-cn_image_0000002838526013.png)
  
   
 []()[]()
@@ -242,4 +242,4 @@ struct EllipseModifierDemo {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/KShkgwhtTyaHcreBvib70A/zh-cn_image_0000002834467341.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/4Ij7BDZpQx605Lhkw9qThw/zh-cn_image_0000002810526110.png)

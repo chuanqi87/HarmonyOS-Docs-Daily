@@ -6,7 +6,7 @@
     
 自定义组件的生命周期回调函数用于通知用户该自定义组件的生命周期，这些回调函数是私有的，在运行时由开发框架在特定的时间进行调用，不能从应用中主动调用。通过这些回调，开发者可以在组件创建时初始化数据和状态变量，在组件销毁时释放资源，在页面显示和隐藏时更新页面状态、刷新数据或暂停恢复任务，在组件复用时传递参数与更新状态等，从而实现组件的精细化管理。不要在多个窗口复用同一个自定义组件节点，其生命周期可能会紊乱。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/dFQe0JSdSRu8bnoxjfFGiw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/TWxyL2haSieQpIcsbW0_1A/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 7开始支持，后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -37,7 +37,7 @@ aboutToAppear?(): void
      
 aboutToAppear函数在创建自定义组件的新实例后，在其build()函数执行前调用。允许在aboutToAppear函数中改变[状态变量](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-glossary#state-variables状态变量)，更改将在后续执行build()函数中生效。实现[自定义布局](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-layout)的自定义组件的aboutToAppear生命周期在布局过程中触发。具体使用说明，详见[自定义组件生命周期指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-page-custom-components-lifecycle)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/YvjZcNuYRtqdBf3IIgf3Gg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/atvbadC1RfqgKLA4PaR67w/note_3.0-zh-cn.png)       
        
         
 - 在该回调函数内，建议仅执行当前节点组件的初始化逻辑，避免高耗时操作阻塞主线程。对于高耗时操作，推荐采用缓存或异步方案替代。最佳实践请参考[UI组件性能优化-避免在自定义组件的生命周期内执行高耗时操作](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-ui-component-performance-optimization#section18755173594714)。
@@ -75,7 +75,7 @@ aboutToDisappear?(): void
      
 aboutToDisappear函数在自定义组件析构销毁时执行。不允许在aboutToDisappear函数中改变状态变量，特别是@Link变量的修改可能会导致应用行为不稳定。具体使用说明，详见[自定义组件生命周期指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-page-custom-components-lifecycle)。不建议在aboutToDisappear函数调用后再触发例如[自定义弹窗的创建](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-methods-custom-dialog-box#open)等逻辑，这可能会因为组件树信息丢失导致应用行为异常，例如[@Consume](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-provide-and-consume)找不到对应的[@Provide](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-provide-and-consume)、弹窗内白屏不显示组件等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/952DlIA5RjuYN3oB9ibJeA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Q_eqODfYTrqAvaB7VDw4Mw/note_3.0-zh-cn.png)       
        
 在需要频繁创建和销毁组件的场景中，将会频繁调用该回调函数。最佳实践请参考[主线程耗时操作优化指导-组件生命周期回调](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#section418843713435)。
       
@@ -107,7 +107,7 @@ onPageHide?(): void
      
 router路由页面（即[@Entry](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-create-custom-components#entry)装饰的自定义组件）每次隐藏时触发一次，包括路由跳转、应用进入后台等场景。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/qq1RTt6gRLuY8McgCRn5-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/9Kk52K9jRtWnzyLHHtyr7w/note_3.0-zh-cn.png)       
        
 在该回调函数内，建议避免执行高耗时操作阻塞主线程造成卡顿。对于高耗时操作例如相机资源释放，推荐使用异步方案替代。最佳实践请参考[优化应用时延问题-延迟执行资源释放操作](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-latency-optimization-cases#section8783201923819)。
       
@@ -175,7 +175,7 @@ struct IndexComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/CmJdbsAvQze-myL0waO9lw/zh-cn_image_0000002805987742.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/VmZC9SATQLWPiR6_fBmomw/zh-cn_image_0000002838526103.gif)
     
     
      []()[]()     
@@ -300,7 +300,7 @@ aboutToReuse?(params: Record<string, Object | undefined | null>): void
      
 当一个可复用的自定义组件从复用缓存中重新加入到节点树时，触发aboutToReuse生命周期回调，并将组件的构造参数传递给该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ObCdwOFFQ4aaM1tl9gmrEA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/ssZd6Wf9TMimLOgl6dHxcA/note_3.0-zh-cn.png)       
        
         
 - [避免对@Link/@ObjectLink/@Prop等自动更新的状态变量，在aboutToReuse()中重复赋值](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-component_reuse#避免对linkobjectlinkprop等自动更新的状态变量在abouttoreuse中重复赋值)。
@@ -505,7 +505,7 @@ onWillApplyTheme?(theme: Theme): void
      
 onWillApplyTheme函数用于获取当前组件上下文的Theme对象，在创建自定义组件的新实例后、其build()函数执行之前调用。允许在onWillApplyTheme函数中改变状态变量，更改将在后续执行build()函数中生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/iuK-LFILTvWtKSIetQngAw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/q9BMnW8UTR-S-OgICe6Wuw/note_3.0-zh-cn.png)       
        
 从API version 18开始，该接口支持在状态管理V2组件中使用。
       
@@ -620,7 +620,7 @@ struct IndexComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ZZLXJfflQVKIzkci1u_L2Q/zh-cn_image_0000002834467431.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Wx-8Uex4Tjy8NhdUTfPK9g/zh-cn_image_0000002810526200.png)
      
 V2：
      
@@ -693,7 +693,7 @@ struct IndexComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/YLnmhAioTwyQ-Hks47V7Bg/zh-cn_image_0000002806147676.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/bRmqUNfTQDmm-IQdYXqUyQ/zh-cn_image_0000002838486133.png)
     
     
      []()[]()     

@@ -34,7 +34,7 @@
         
 - 当数据量较小时，可以在init完成后直接调用doFinal。
         
-- 当数据量较大时，可以多次调用update，即分段加解密，请参考[使用aes对称密钥gcm模式分段加解密](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-aes-sym-encrypt-decrypt#使用aes对称密钥gcm模式分段加解密)。
+- 当数据量较大时，可以多次调用update，即分段加解密，请参考[使用AES对称密钥（GCM模式）分段加解密](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-aes-sym-encrypt-decrypt#使用aes对称密钥gcm模式分段加解密)。
        
       
       
@@ -45,7 +45,7 @@
 -        
 读取[GcmParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#gcmparamsspec).authTag作为解密的认证信息。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/wRsAhTA8TkuiOLp4yHjcDg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/E2klevpTSmqDe4MnNgWemg/note_3.0-zh-cn.png)         
          
 在GCM模式下，一次加密流程中，将每次update和最后doFinal的结果拼接起来，会得到“密文 + authTag”，authTag为末尾的16字节。其余部分均为密文。如果doFinal的data参数传入null，则doFinal的结果就是authTag。
         
@@ -285,7 +285,7 @@ function main() {
        
 当前单次update没有长度限制，开发者可以根据数据量决定如何调用update。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/mBpArJrATDyz2c9yuZTTjQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/AQeNclbgSmeWVnB-Q-09oA/note_3.0-zh-cn.png)         
          
 CCM模式不支持分段加解密。
         
@@ -305,7 +305,7 @@ CCM模式不支持分段加解密。
 -        
 读取[CcmParamsSpec.authTag](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#ccmparamsspec)作为解密的认证信息。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/w-4aiEzgTx-rhyXOgUwA_w/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/JLKYQj56Ta-AApXtW3YVkA/note_3.0-zh-cn.png)         
          
 在CCM模式下，一次加密流程中，将每次update和最后doFinal的结果拼接起来，会得到“密文 + authTag”, authTag为末尾的12字节。其余部分均为密文。如果doFinal的data参数传入null，则doFinal的结果就是authTag。
         
@@ -519,7 +519,7 @@ function main() {
 -        
 调用[Cipher.doFinal()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#dofinal-1)获取加密后的数据。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Vo_ikvgjT6yOu3X9D9e3mQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/53XikkNoR8KJQZrE6mRfSw/note_3.0-zh-cn.png)         
          
 当前使用AeadParamsSpec参数，CCM模式下update与doFinal只能调用其中一个进行加密。且每个方法只能调用一次。
          
@@ -571,7 +571,7 @@ function genCcmAeadParamsSpec() {
   return aeadParamsSpec;
 }
 
-  let aeadParams = genCcmAeadParamsSpec();
+let aeadParams = genCcmAeadParamsSpec();
 
 // 加密消息
 async function encryptMessagePromise(symKey: cryptoFramework.SymKey, plainText: cryptoFramework.DataBlob) {
@@ -643,7 +643,7 @@ function genCcmAeadParamsSpec() {
   return aeadParamsSpec;
 }
 
-  let aeadParams = genCcmAeadParamsSpec();
+let aeadParams = genCcmAeadParamsSpec();
 
 // 加密消息
 function encryptMessage(symKey: cryptoFramework.SymKey, plainText: cryptoFramework.DataBlob) {
@@ -1098,7 +1098,7 @@ function aesECBSync() {
 -        
 读取[GcmParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#gcmparamsspec).authTag作为解密认证信息。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/w_T--FOzSbmuMpSXbRbbsw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/haDM7GuvRyq055knrMY3UQ/note_3.0-zh-cn.png)         
          
 在GCM模式下，一次加密流程中，将每次update和最后doFinal的结果拼接起来，会得到“密文 + authTag”，authTag为末尾的16字节。其余部分均为密文。如果doFinal的data参数传入null，则doFinal的结果就是authTag。
         
@@ -1372,11 +1372,11 @@ function main() {
      
 如何生成AES对称密钥，开发者可参考下文示例，并结合对称密钥生成和转换规格：[AES](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-generation-conversion#aes)和[随机生成对称密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-generate-sym-key-randomly)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/EiEQrDS1QDWodrbpyTKVww/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vUracgb2T2qLFmaDVe8R4g/note_3.0-zh-cn.png)       
        
-AES对称密钥（XTS模式）加解密时，对称密钥长度需要是标准AES密钥的2倍。且只支持创建AES-128、AES-256的cipher实例进行加解密。
+AES对称密钥（XTS模式）加解密时，对称密钥长度需要是标准AES密钥的2倍。且只支持创建AES128、AES256的Cipher实例进行加解密。
        
-示例代码中创建AES256的对称密钥，AES128的cipher实例进行加解密。
+示例代码中创建AES256的对称密钥，AES128的Cipher实例进行加解密。
       
      
      
@@ -1456,8 +1456,8 @@ async function decryptMessagePromise(symKey: cryptoFramework.SymKey, cipherText:
 
 export async function aesXTS() : Promise<string> {
   try {
-    let symGenerator = cryptoFramework.createSymKeyGenerator('AES256')
-    let symKey = await symGenerator.generateSymKey()
+    let symGenerator = cryptoFramework.createSymKeyGenerator('AES256');
+    let symKey = await symGenerator.generateSymKey();
     let message = 'This is a xts encrypt decrypt test';
     let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
     let encryptText = await encryptMessagePromise(symKey, plainText);
@@ -1522,8 +1522,8 @@ function decryptMessage(symKey: cryptoFramework.SymKey, cipherText: cryptoFramew
 
 export function aesXTS() : string {
   try {
-    let symGenerator = cryptoFramework.createSymKeyGenerator('AES256')
-    let symKey = symGenerator.generateSymKeySync()
+    let symGenerator = cryptoFramework.createSymKeyGenerator('AES256');
+    let symKey = symGenerator.generateSymKeySync();
     let message = 'This is a xts encrypt decrypt test';
     let plainText: cryptoFramework.DataBlob = { data: new Uint8Array(buffer.from(message, 'utf-8').buffer) };
     let encryptText = encryptMessage(symKey, plainText);

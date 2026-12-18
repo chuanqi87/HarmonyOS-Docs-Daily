@@ -25,7 +25,7 @@
      
 详细的API说明请参考[VideoDecoder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avcodec-videodecoder-h)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/S_ixj7S7QNGMM6UoJIL0_A/zh-cn_image_0000002806145908.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/wnWi-7MaRYm_KeSVKUrrZA/zh-cn_image_0000002838484379.png)
     
     
      []()[]()     
@@ -37,7 +37,7 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
 target_link_libraries(sample PUBLIC libnative_media_vdec.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/4J9tnqAtQryVw35O5HFPFQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/BjWLDvQ9QVuDrEflxzapog/note_3.0-zh-cn.png)       
        
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
       
@@ -154,7 +154,7 @@ if (ret != AV_ERR_OK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/V3M22hIdRUiMowM6hz-E8Q/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/cDnZHCLHTxmOR1z2ER8Cvw/caution_3.0-zh-cn.png)         
          
           
 - 要使能视频解码同步模式，必须将OH_MD_KEY_ENABLE_SYNC_MODE配置为1。
@@ -456,7 +456,7 @@ if (prepareRet != AV_ERR_OK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/OhcS00sJRMaFNK0bSlpm1A/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/t3dEwMJETyOQynTUEBalSg/caution_3.0-zh-cn.png)         
          
 解码器回到初始化的状态，调用OH_VideoDecoder_Configure接口重新配置解码器参数时，同步模式需要重新配置OH_MD_KEY_ENABLE_SYNC_MODE为1，否则为异步模式。
         
@@ -491,7 +491,7 @@ if (videoDec != nullptr) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/xUd5ZDUKQki4W1JJUN5uYg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ZsQFUOGFSy-jgFLNth5LUw/note_3.0-zh-cn.png)         
          
 执行该步骤之后，需要开发者将videoDec指向nullptr，防止野指针导致程序错误。
         
@@ -545,7 +545,7 @@ if (ret != AV_ERR_OK) {
 }
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/TVxxDTuXSiuC3IeLsZCnyg/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/eyMApCKHRjuxT0fMxhGqow/caution_3.0-zh-cn.png)         
          
           
 - 要使能视频解码同步模式，必须将OH_MD_KEY_ENABLE_SYNC_MODE配置为1。

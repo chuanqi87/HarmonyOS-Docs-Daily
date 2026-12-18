@@ -75,7 +75,7 @@ JSON格式数据集，使用“text”字段作为prompt关键字
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/9Y8qAxwZSp-EHKCw8YXl5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Mzsw-2TeTuSkqMpRLxy3Ug/note_3.0-zh-cn.png) 
  
 
 - 
@@ -384,7 +384,7 @@ python -u \
 
 量化完成后，开发者可进行量化仿真推理，通过对比量化模型与原始浮点模型的输出结果，来评估量化模型精度是否满足要求。量化仿真推理工程可参考[qwen2模型量化仿真推理demo](#qwen2模型量化仿真推理demo)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/g06k2f97TMOgaOa6UNnShQ/zh-cn_image_0000002834386473.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/PqynW_vkQo6AEjroGJDWmA/zh-cn_image_0000002810365250.jpg)
  
   
 []()[]()

@@ -380,7 +380,7 @@ type UrpcDestroy = () => void
 []()[]()
 #### UrpcInitConfiguration
 
-定义会话的配置参数，为开发者提供了对HTTP会话各个方面的详细控制。
+定义会话的配置参数，为开发者提供了对URPC会话各个方面的详细控制。
  
 模型约束： 此接口仅可在Stage模型下使用。
  

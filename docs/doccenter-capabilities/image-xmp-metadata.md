@@ -73,7 +73,7 @@ async readXMPMetadataFromImage(imageSource: image.ImageSource): Promise<image.XM
 -        
 编辑XMP元数据。
        
-使用XMP路径定位到目标标签后，调用对应的方法进行编辑。例如：通过[setValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-xmpmetadata#setvalue)设置标签值，通过[getTag](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-xmpmetadata#gettag)获取标签值，通过[removeTag](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-xmpmetadata#removetag)删除标签。
+使用XMP路径定位到目标标签后，调用对应的方法进行编辑。例如：通过[setValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-xmpmetadata#setvalue)设置标签值，通过[getTag](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-xmpmetadata#gettag)获取标签，通过[removeTag](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-xmpmetadata#removetag)删除标签。
        
 ```TypeScript
 async operateXMPMetadata(xmpMetadata: image.XMPMetadata): Promise<void> {
@@ -99,7 +99,7 @@ async operateXMPMetadata(xmpMetadata: image.XMPMetadata): Promise<void> {
        
 编辑后的XMPMetadata对象可通过[writeImageMetadata](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#writeimagemetadata23)写回图片文件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4CQH7NRzSPibUjcK6XndFw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CJrGy5BpRWuMbz-DMAuxUQ/caution_3.0-zh-cn.png)         
          
 DNG和TIFF格式的图片不支持将XMP元数据写回图片文件。
         
@@ -132,7 +132,7 @@ XMP路径由以下语法构件组合而成。在使用[getTag](https://developer
      
 使用":"将命名空间前缀和标签名分隔开，用于定位指定命名空间下的某个具体标签。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/pI72aidsQZqtJqFgJgRpJQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/MYMhfdiUSTeSL38N2OIVLQ/note_3.0-zh-cn.png)       
        
         
 - 使用标准命名空间（如xmp、dc、exif等）时，无需额外注册。Image Kit支持但不限于[常量](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-c#常量)中定义的标准命名空间。
@@ -165,7 +165,7 @@ async setAndGetBasicTag(xmpMetadata: image.XMPMetadata): Promise<void> {
      
 使用"[]"配合索引值定位数组中的元素，索引从1开始计数（1代表第一个元素），或使用"last()"访问最后一个元素。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/MMsEkQpITXOqt39sssO49A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/bGrcR8cUTGKvvzRDqdVqoA/caution_3.0-zh-cn.png)       
        
 在使用数组索引添加数组元素前，必须先确保已创建数组容器节点。使用setValue为数组路径设置UNORDERED_ARRAY、ORDERED_ARRAY、ALTERNATE_ARRAY或ALTERNATE_TEXT类型，即可创建数组容器。
       
@@ -219,7 +219,7 @@ async getArrayElements(xmpMetadata: image.XMPMetadata): Promise<void> {
      
 使用"/"指定结构体成员。当某个标签的类型是STRUCTURE时，可通过该语法访问其内部的子成员。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/wqVEgNPfTd6pKtXngxUG2Q/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/pJBOcO9vQ-G3TGj_H3b4KQ/caution_3.0-zh-cn.png)       
        
 在使用结构体成员路径添加子成员前，必须先创建结构体父节点。使用setValue为结构体路径设置STRUCTURE类型，即可创建结构体容器。
       
@@ -259,7 +259,7 @@ async createStructAndOperateMembers(xmpMetadata: image.XMPMetadata): Promise<voi
      
 使用"/?"指定限定符。限定符用于对主标签提供额外的修饰信息，也常用于访问多语言文本数组中元素的语言属性。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/GgCw8LVATo6VHzPNY6U5cA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/9WW95TQYRWytdkw3fyyH2w/caution_3.0-zh-cn.png)       
        
 在使用限定符路径添加限定符前，必须先创建主标签。使用setValue为主标签路径设置适当类型，即可创建主标签。
       
@@ -320,7 +320,7 @@ async setLanguageQualifier(xmpMetadata: image.XMPMetadata): Promise<void> {
      
 仅指定命名空间前缀，遍历该命名空间下所有标签。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/lZpTwSCIQ0S9DzmBT6ltpw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/DCrC7fqESfKlX0soGQPZCw/caution_3.0-zh-cn.png)       
        
 该语法仅适用于[enumerateTags](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-xmpmetadata#enumeratetags)和[getTags](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-xmpmetadata#gettags)接口的rootPath参数。
       

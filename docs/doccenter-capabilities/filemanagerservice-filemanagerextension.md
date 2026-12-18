@@ -15,7 +15,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/GkSRMGrUT3WxS1B0AoCYgQ/zh-cn_image_0000002805986390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/WoHLQzpjSu6fcGlgHAbNkA/zh-cn_image_0000002838524755.png)
     
     
      []()[]()     
@@ -41,17 +41,17 @@
         
           | [onDestroy](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#ondestroy)(): void          | FileManagerExtensionAbility销毁前回调。        
         
-          | [onObserveDir](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#onobservedir)(params: ObserveDirectoryParams): void          | 文件管理应用进入指定目录时回调。        
+          | [onObserveDir](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#onobservedir)(params: fileManagerService.ObserveDirectoryParams): void          | 文件管理应用进入指定目录时回调。        
         
-          | [onStopObservingDir](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#onstopobservingdir)(params: ObserveDirectoryParams): void          | 文件管理应用离开指定目录时回调。        
+          | [onStopObservingDir](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#onstopobservingdir)(params: fileManagerService.ObserveDirectoryParams): void          | 文件管理应用离开指定目录时回调。        
         
-          | [onQueryBadges](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#onquerybadges)(params: QueryBadgesParams): Promise<QueryBadgesResult>          | 文件管理应用查询指定目录下文件的角标。        
+          | [onQueryBadges](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#onquerybadges)(params: fileManagerService.QueryBadgesParams): Promise<fileManagerService.QueryBadgesResult>          | 文件管理应用查询指定目录下文件的角标。        
         
-          | [onQueryMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#onquerymenu)(params: QueryMenuParams): Promise<MenuConfig[]>          | 右键菜单时查询扩展菜单配置。        
+          | [onQueryMenu](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#onquerymenu)(params: fileManagerService.QueryMenuParams): Promise<fileManagerService.MenuConfig[]>          | 右键菜单时查询扩展菜单配置。        
         
-          | [onMenuAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#onmenuaction)(params: MenuActionParams): Promise<void>          | 菜单项点击处理。        
+          | [onMenuAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#onmenuaction)(params: fileManagerService.MenuActionParams): Promise<void>          | 菜单项点击处理。        
         
-          | [notifyBadgeChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#notifybadgechange)(params: BadgeChangeNotify): void          | 推送角标变更至文件管理器。        
+          | [notifyBadgeChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/filemanagerservice-arkts-extensionability#notifybadgechange)(params: fileManagerService.BadgeChangeNotify): void          | 推送角标变更至文件管理器。        
              
      
     

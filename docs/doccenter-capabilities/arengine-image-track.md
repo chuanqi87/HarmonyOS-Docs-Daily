@@ -202,7 +202,7 @@ struct ARImageByAdd {
   @State addFailedMessage: string[] = [];
   private imagePathArray: string[] = [];
   @State totalImageCounts: number = this.imagePathArray.length;
-  // 当destroy设置为true时，addImage函数用于判断是否继续添加图片。
+  // 当isProgramExits设置为true时，addImage函数用于判断是否继续添加图片。
   private isProgramExits: boolean = false;
   private isSaveDatabase: boolean = false;
 
@@ -440,14 +440,6 @@ class ARViewCallbackImpl extends arViewController.ARViewCallback {
     // ...
   }
 }
-
-const errcode: collections.Map<number, string> = new collections.Map<number, string>([
-  [0, 'success'],
-  [1, 'size not match'],
-  [2, 'too bright or too dark'],
-  [3, 'image color is relatively single'],
-  [4, 'other error']
-])
 ```
       
      
@@ -660,7 +652,7 @@ function readBuffer(context: Context): ArrayBuffer {
   let buf: ArrayBuffer;
   try {
     fileStat = fileIo.statSync(srcFile.fd);
-    // 读取源文件的内容并写入目标文件。
+    // 读取源文件内容到缓冲区。
     let readSize: number = 0;
     buf = new ArrayBuffer(fileStat.size);
     let readOptions: ReadOptions = {

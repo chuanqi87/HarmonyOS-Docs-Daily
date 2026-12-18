@@ -4,7 +4,7 @@
 # 媒体会话管理错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/BcAXkWE7SmmeX_5Xv_yzSA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/b93vMWodTQqqUL_Jhn5fVw/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -1113,7 +1113,7 @@ Initializing the audio renderer failed.
      
 错误描述
      
-AudioTrack初始化失败。
+音频渲染器初始化失败。
      
 可能原因
      
@@ -1133,7 +1133,7 @@ The audio renderer fails to write data.
      
 错误描述
      
-AudioTrack写操作失败。
+音频渲染器写操作失败。
      
 可能原因
      
@@ -1281,7 +1281,7 @@ DRM系统错误导致。
      
 处理步骤
      
-检查文件DRM格式，确保是支持该问题文件的DRM格式。
+检查文件的DRM格式，确保是支持该媒体文件的DRM格式。
     
     
      []()[]()     

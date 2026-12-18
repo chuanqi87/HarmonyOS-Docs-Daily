@@ -6,7 +6,7 @@
     
 可变帧率支持让开发者以指定帧率来运行UI业务，一般用于开发者自绘制UI，并且对于帧率有特定需求的场景，系统会根据设置的期望帧率、最小帧率和最大帧率来调整绘制频率，以满足不同场景的需求。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/3POiYP2_T3KMup4WXZP9qg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/PpTgIalrRr2jIKKMqfRV7Q/note_3.0-zh-cn.png)      
       
 本模块首批接口和数据定义从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -80,7 +80,7 @@ let backDisplaySync: displaySync.DisplaySync = displaySync.create();
      
 setExpectedFrameRateRange(rateRange: ExpectedFrameRateRange): void
      
-设置期望的帧率范围。设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法或传入ExpectedFrameRateRange(0, 0, 0)时将跟随应用当前运行的帧率。建议在调用[start](#start)前设置，以便立即生效；调用[start](#start)之后设置也可生效但可能存在延迟。
+设置期望的帧率范围。设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。未调用该方法时将跟随应用当前运行的帧率。建议在调用[start](#start)前设置，以便立即生效；调用[start](#start)之后设置也可生效但可能存在延迟。
      
 元服务API： 从API版本26.0.1开始，该接口支持在元服务中使用。
      
@@ -239,7 +239,7 @@ backDisplaySync?.on("frame", callback)
 backDisplaySync?.start()
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/zbu8wZ87S0q9tO40iUPOSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/QGs1PP2iRcOWJkOwTSw6kg/note_3.0-zh-cn.png)       
        
 start接口会将DisplaySync关联到UI上下文和窗口。若在非UI页面或异步回调中调用[start](#start)，可能获取到错误的UI上下文，导致[start](#start)功能异常，进而导致回调函数无法执行以及期望帧率范围无法生效。
        

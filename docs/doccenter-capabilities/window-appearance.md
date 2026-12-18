@@ -45,7 +45,7 @@
        
 掩码仅支持取值为整数0和整数1的二维数组输入，数组行数对应窗口高度，列数对应窗口宽度。整数0代表对应像素透明且不可交互，整数1代表对应像素不透明且可交互。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/X6sHqddrTZGqSp0Z0GWcUA/zh-cn_image_0000002806145442.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/nOOXMeyXSzihBr81ePMDcg/zh-cn_image_0000002838483913.png)
       
       
 -        
@@ -53,7 +53,7 @@
        
 掩码支持取值在[0, 255]范围的数组输入，数组长度等于窗口宽度乘以窗口高度。整数0代表对应像素透明且不可交互，整数255代表对应像素不透明且可交互，0~255之间代表对应像素部分透明且可交互。此接口性能优于[setWindowMask()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowmask12)，推荐使用。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/X80zKE_jRu6_b_PUsbixMA/zh-cn_image_0000002834385199.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TPmNgkb0TtO1vwsI6p-lJg/zh-cn_image_0000002810363986.png)
       
      
      
@@ -129,7 +129,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/XxOQ_PLaQuSYfOB2hnBq0A/zh-cn_image_0000002805985508.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/i5RcHHQDRwSNaB5V5ZZDdQ/zh-cn_image_0000002838523883.gif)
     
     
      []()[]()     
@@ -164,7 +164,7 @@ struct SliderDemo {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/C_B5kDfKSsGzdWze6Xm-bg/zh-cn_image_0000002834465193.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/DGW3KcmuSkys_lQS_bM0tg/zh-cn_image_0000002810523982.gif)
       
      
     
@@ -199,7 +199,7 @@ struct SliderDemo {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/5xO_qLq1Sj-yWcCYZrPqxQ/zh-cn_image_0000002806145444.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/1CD5OwJ5SnW42ceBSuiW-g/zh-cn_image_0000002838483915.gif)
       
      
     
@@ -229,7 +229,7 @@ struct SliderDemo {
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/BzXxqgldT7m6UUAjI3cs4w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/mUb2Tk85RY2JA8JigTzOZA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -243,7 +243,7 @@ struct SliderDemo {
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/6iaUGAcURWqx9owGQ50ANw/zh-cn_image_0000002834385201.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/QkYPr77qR0aEiYt7cpEOdQ/zh-cn_image_0000002810363988.gif)
      
 此处以使用[setWindowBackgroundColor()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowbackgroundcolor9)设置窗口内容区域背景色为例：
      

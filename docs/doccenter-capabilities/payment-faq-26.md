@@ -10,9 +10,9 @@
 - 
 商户应用管理员实名认证（在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console) 点击头像下拉框中的“去认证”，进入“实名认证”查询页面）需为[企业开发者](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-edrna-0000002752527889)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/xQFc1CC3Q0aPniUR9k1zew/zh-cn_image_0000002834386313.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7Wk9kLmYS72FAD_tcd0fcQ/zh-cn_image_0000002810365092.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Puo3Y8z1SY61YBurPCGOGQ/zh-cn_image_0000002805986624.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/z9hDyoaWSHe6hcro4si9qQ/zh-cn_image_0000002838524991.png)
   
 
 - 

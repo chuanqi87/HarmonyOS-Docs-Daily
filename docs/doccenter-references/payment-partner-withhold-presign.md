@@ -99,7 +99,7 @@ Request Body
      []()[]()     
 #### 请求示例
      
-```json
+```http
 POST /api/v1/partner/contract/presign/app HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bpzKE2/+KYaq1jDH/+VmefC29ZXpK54c*******************5DwKJH7rMv6SBj/z0UcN9QrxXSeR8r6X45JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6CzdGAz53wDkCRLiAEVGDDu6E6KxP*******************AHE0TIkTxHMcUWx7N6405QrcBimTcTN7pBpiRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
@@ -152,7 +152,7 @@ Response Body
      []()[]()     
 #### 响应示例
      
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

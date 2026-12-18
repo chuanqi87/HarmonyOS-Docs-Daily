@@ -80,7 +80,7 @@ let storeId: string = 'storeId';
 const context = EntryAbility.getContext();
 
 // ...
-  public CreateKvManager = (() => {
+  public createKvManager = (() => {
     Logger.info('CreateKvManager start');
     if (typeof (kvManager) === 'undefined') {
       const kvManagerConfig: distributedKVStore.KVManagerConfig = {
@@ -105,7 +105,7 @@ const context = EntryAbility.getContext();
 使用getKVStore()方法创建并获取键值数据库。示例代码如下所示：
        
 ```TypeScript
-public GetKvStore = (() => {
+public getKvStore = (() => {
   Logger.info('GetKvStore start');
   if (kvManager === undefined) {
     Logger.info('KvManager not initialized');
@@ -165,7 +165,7 @@ public GetKvStore = (() => {
 使用on()方法订阅分布式数据变化，如需关闭订阅分布式数据变化，调用[off('dataChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-distributedkvstore#offdatachange)关闭。示例代码如下所示：
        
 ```TypeScript
-public On = (() =>{
+public on = (() =>{
   Logger.info('On start');
   if(kvStore === undefined) {
     Logger.info('On: kvStore not initialized');
@@ -187,7 +187,7 @@ public On = (() =>{
 调用put()方法向键值数据库中插入数据。示例代码如下所示：
        
 ```TypeScript
-public Put = (() => {
+public put = (() => {
   Logger.info('Put start');
   if (kvStore === undefined) {
     Logger.info('Put: kvStore not initialized');
@@ -211,7 +211,7 @@ public Put = (() => {
 })
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/F0xJyHBjTaKhY8_Qxeu43Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/VF2Qt5lXSiGv8CnJtoxc9g/note_3.0-zh-cn.png)         
          
 当Key值存在时，put()方法会修改其值，否则新增一条数据。
         
@@ -222,7 +222,7 @@ public Put = (() => {
 调用get()方法获取指定键的值。示例代码如下所示：
        
 ```TypeScript
-public Get = (() => {
+public get = (() => {
   Logger.info('Get start');
   if (kvStore === undefined) {
     Logger.info('Get: kvStore not initialized');
@@ -249,7 +249,7 @@ public Get = (() => {
 调用delete()方法删除指定键值的数据。示例代码如下所示：
        
 ```TypeScript
-public Delete = (() => {
+public delete = (() => {
   Logger.info('DeleteData start');
   if (kvStore === undefined) {
     Logger.info('DeleteData: kvStore not initialized');
@@ -276,7 +276,7 @@ public Delete = (() => {
 调用closeKVStore()方法通过storeId的值关闭指定的分布式键值数据库。示例代码如下所示：
        
 ```TypeScript
-public CloseKVStore = (()=>{
+public closeKVStore = (()=>{
   Logger.info('CloseKVStore start');
   if (kvManager === undefined) {
     Logger.info('KvManager not initialized');
@@ -304,7 +304,7 @@ public CloseKVStore = (()=>{
 调用deleteKVStore()方法通过storeId的值删除指定的分布式键值数据库。示例代码如下所示：
        
 ```TypeScript
-public DeleteKvStore = (()=>{
+public deleteKVStore = (()=>{
   Logger.info('DeleteKvStore start');
   if (kvManager === undefined) {
     Logger.info('KvManager not initialized');

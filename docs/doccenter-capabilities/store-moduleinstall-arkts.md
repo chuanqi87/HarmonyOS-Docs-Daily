@@ -4,7 +4,7 @@
 # 产品特性按需分发(ArkTS)
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/GQls2-JpSGeClSOy7GQPOw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/jDAWrvSlQ-CI2AQ-PocpLw/note_3.0-zh-cn.png)      
       
 26.0.0版本开始，新增暂停下载任务接口，支持用户暂停下载任务。
      
@@ -25,7 +25,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/ArOodlRxSJmf8Hig8hitPQ/zh-cn_image_0000002834465963.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/XV-QSCCFQrG1ik5-XJ8GzA/zh-cn_image_0000002810524746.png)
      
       
 -        
@@ -614,7 +614,7 @@ export struct Index {
      
 运行结果效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/VoGBb4AGRyiJQdmUU5EEng/zh-cn_image_0000002806146212.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/FmPREAsIQHSa4WH6QdbyKQ/zh-cn_image_0000002838484679.gif)
     
     
      []()[]()     
@@ -638,7 +638,7 @@ hdc install entry.hap
 -        
 [访问设备沙箱路径](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-device-file-explorer#section48216711204)，在[应用el2级别加密数据目录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-sandbox-directory#应用沙箱路径和真实物理路径的对应关系)下，创建cache/moduleinstall/<ModuleName>目录（这里<ModuleName>是AModulelib），将模块调试包AModulelib.hsp上传至对应模块目录下（请确保模块调试包文件应有读写权限）。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/QxR-N4GsRsivWt8mQWL95w/zh-cn_image_0000002834385971.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/o3LEa4eWTXOi1bf9CvJesw/zh-cn_image_0000002810364752.png)
       
       
 -        

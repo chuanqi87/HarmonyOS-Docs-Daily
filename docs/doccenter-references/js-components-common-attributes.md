@@ -4,7 +4,7 @@
 # 通用属性
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/vdRCNYkLSGSyLFNNqPcyUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/QneWu16yRjCAzzOsSJ5jeQ/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -87,7 +87,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/0EP5bkqmQSC8FbBHzfoGGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/64obKhMHRPuQHKncMpp5zg/note_3.0-zh-cn.png) 
  
  属性和样式不能混用，不能在属性字段中进行样式设置。
   
@@ -165,7 +165,7 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/wFbzfMVbTpuJEnHrhnCcjQ/zh-cn_image_0000002805987850.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/dvhKGkKFS4ubXUI9B5fD8w/zh-cn_image_0000002838526211.gif)
  
   
 []()[]()
@@ -205,4 +205,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Edy2ssYSSrahrLfENleq9w/zh-cn_image_0000002834467539.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/l00F_9yhRC2Ks8_mws6YGA/zh-cn_image_0000002810526308.png)

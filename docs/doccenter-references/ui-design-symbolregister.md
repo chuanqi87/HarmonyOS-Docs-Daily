@@ -98,4 +98,4 @@ struct test {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/LIBkvVpuTOe0Ac9gT0Hktg/zh-cn_image_0000002806148136.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/gBj-UuY2Ru-aF5aA4JF4ug/zh-cn_image_0000002838486589.png)

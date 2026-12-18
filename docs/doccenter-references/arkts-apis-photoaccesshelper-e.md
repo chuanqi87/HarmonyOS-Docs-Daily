@@ -4,7 +4,7 @@
 # Enums
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/3LUx4M9jTuaWxZ0kt0iUrg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/v2ZRBjHOT1KqgXEqhMr3yw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -402,6 +402,14 @@ THUMB图片的宽高，值为width:height拼接而成的字符串。
           | IMAGE_RESOURCE          | 1          | 表示图片资源。        
         
           | VIDEO_RESOURCE          | 2          | 表示视频资源。        
+        
+          | PRIVATE_MOVING_PHOTO_RESOURCE          | 4          |           
+表示私有动态照片资源。
+          
+起始版本： 26.1.0
+          
+​模型约束： 此接口仅可在Stage模型下使用。
+                 
              
      
     
@@ -509,7 +517,7 @@ THUMB图片的宽高，值为width:height拼接而成的字符串。
      
 枚举，推荐的图片类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/zXLtzoF2RgmD0wkDSpj7Qg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/6GI6i2WETl-3V48-jqIp3A/note_3.0-zh-cn.png)       
        
         
 - 扫码应用中推荐二维码或条码类型的图片。
@@ -944,7 +952,7 @@ async function example() {
      
 表示设置拉起picker后的宫格列数档位的枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/vnxzwNF2T9qvEen4Luvd6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/fPCOcsI2Sq645Cyt_7qp-g/note_3.0-zh-cn.png)       
        
         
 - 大屏设备应用中使用紧密档位以显示更多图片。
@@ -986,7 +994,7 @@ async function example() {
      
 系统能力： SystemCapability.FileManagement.PhotoAccessHelper.Core
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/zmD01v5aTdu6WNko8jiSZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/XO_mpBBtSzmp6Ag3CAICzA/note_3.0-zh-cn.png)       
        
         
 - 在图片选择器中，用户可通过双指捏合手势调整宫格显示密度。

@@ -11,7 +11,7 @@ HdsVisualComponent组件承载复杂视效实现，应用开发者通过HdsVisua
 []()[]()
 #### 导入模块
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/vUVObVSxSDSiJ1HgWed5fw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/HqutnWr0SISR6ODkfHq36A/note_3.0-zh-cn.png) 
  
 
 - HdsVisualComponentAttribute是用于配置HdsVisualComponent组件属性的关键接口。6.0.1(21)及之前版本，导入HdsVisualComponent组件后需要开发者手动导入HdsVisualComponentAttribute，否则会编译报错。从6.0.2(22)版本开始，编译工具链识别到导入HdsVisualComponent组件后，会自动导入HdsVisualComponentAttribute，无需开发者手动导入。
@@ -342,4 +342,4 @@ struct EdgeFlowLightVisualComponent {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/3yEpocCqTMGLIAjovkoQ1A/zh-cn_image_0000002834387905.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/QXyrfC5bT-6GnzCYVZmjAw/zh-cn_image_0000002810366676.gif)

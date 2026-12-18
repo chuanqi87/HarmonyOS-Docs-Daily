@@ -232,7 +232,7 @@ console.info(`${stringContainer.getValue()}`); // 'World'
 []()[]()
 #### [h2]泛型类中的属性与方法
 
-泛型类的属性和方法可以使用类型参数，实现类型安全的容器和操作。例如GenericCollection<T>的add(item: T)确保只能添加T类型元素，get(index: number): T返回值自动推断为T类型，无需类型断言。
+泛型类的属性和方法可以使用类型参数，实现类型安全的容器和操作。例如GenericCollection<T>的add(item: T)确保只能添加T类型元素，get(index: number): T | undefined返回值自动推断为T | undefined类型（下标越界时返回undefined），无需类型断言。使用前需判空，或用??提供默认值。
  
 ```TypeScript
 class GenericCollection<T> {
@@ -685,7 +685,7 @@ class Product implements Serializable {
   }
 }
 
-// 约束泛型参数必须实现Serializable接口
+// 约束类型参数必须实现Serializable接口
 function saveToStorage<T extends Serializable>(entity: T): void {
   let serialized = entity.serialize();
   console.info(`Saving: ${serialized}`);
@@ -712,7 +712,7 @@ interface HasName {
   name: string;
 }
 
-// 约束泛型参数必须包含id属性
+// 约束类型参数必须包含id属性
 function findById<T extends HasId>(items: T[], id: number): T | null {
   for (let item of items) {
     if (item.id === id) {
@@ -722,7 +722,7 @@ function findById<T extends HasId>(items: T[], id: number): T | null {
   return null;
 }
 
-// 约束泛型参数必须包含name属性
+// 约束类型参数必须包含name属性
 function findByName<T extends HasName>(items: T[], name: string): T | null {
   for (let item of items) {
     if (item.name === name) {
@@ -758,7 +758,7 @@ console.info(`${userByName ? userByName.id : 0}`); // 2
 []()[]()
 #### [h2]通用数据结构
 
-泛型数据结构（队列、栈、链表等）适用于任意元素类型。
+通用数据结构（如队列）适用于任意元素类型。
  
 ```TypeScript
 // 通用队列数据结构
@@ -800,7 +800,7 @@ console.info(`${stringQueue.size()}`);    // 2
 []()[]()
 #### [h2]通用工具函数
 
-泛型工具函数如map、filter适用于任意类型的集合操作。
+通用工具函数如getFirst()、last()、shuffle()、unique()适用于任意类型的集合操作。
  
 ```TypeScript
 // 通用数组工具函数
@@ -972,7 +972,7 @@ console.info(`${userTable.render()}`);
  
   
 []()[]()
-#### [h2]接口请求封装
+#### [h2]网络请求封装
 
 泛型封装网络请求，统一处理不同接口的请求和响应类型。
  

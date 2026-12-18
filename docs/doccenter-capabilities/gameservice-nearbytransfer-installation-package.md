@@ -8,7 +8,7 @@
     
 当前版本近场快传提供免集成Game Service Kit实现安装包传输和集成Game Service Kit实现安装包传输两种方式。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/KcdKxRTKSjaM17wuYDcBMg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ANhnL6-uQgyoZ4tZLEUoXg/note_3.0-zh-cn.png)      
       
        
 - 付费游戏、测试游戏及内测游戏不支持使用近场快传传输安装包。
@@ -31,13 +31,13 @@
 -        
 发送端设备打开游戏后在任意游戏界面与接收端设备通过[碰一碰](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/knock-share-between-phones-overview)触发安装包传输。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/z2bHU1dQQyyuE01sjmtspQ/zh-cn_image_0000002806146344.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/-iIj6XCQQb6pjmtqvkS7hw/zh-cn_image_0000002838484811.png)
       
       
 -        
 若当前接收端已安装该游戏，则会打开该游戏。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Z1JVWs1mS8iUnZWOZoZgOg/zh-cn_image_0000002834386103.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/kEDBePfETwK7H4DlWgXS-g/zh-cn_image_0000002810364884.png)
       
      
     
@@ -51,7 +51,7 @@
      []()[]()     
 #### [h2]业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/anqrL4l0QtWjlHkB-ZaNYQ/zh-cn_image_0000002805986416.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/7mdJKbYeQaGfcuEyqb5fIg/zh-cn_image_0000002838524783.png)
      
       
 -        
@@ -107,7 +107,7 @@
         
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/XmQrEK9oR5SBMWeWKrlsXw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/QF9C0R5ZQ3CcBhL0KEomZw/note_3.0-zh-cn.png)         
          
           
 -            
@@ -206,7 +206,7 @@ private immersiveCallback = async (sharableTarget: harmonyShare.SharableTarget) 
 -        
 收到碰一碰/隔空传送分享事件回调后，调用[create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-nearbytransfer#gamenearbytransfercreate)接口创建安装包传输任务，然后注册[onRemoteInstallationInfoNotify()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-nearbytransfer#gamenearbytransferonremoteinstallationinfonotify)回调事件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Jyirw66_Sk-NKxaqWgBNCA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/5Zn2PAG8QnCb1BEeIpnunQ/note_3.0-zh-cn.png)         
          
 [create()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/gameservice-nearbytransfer#gamenearbytransfercreate)接口是调用其他接口的前提，如果未创建游戏近场快传服务或创建失败，将无法调用其他接口。
         

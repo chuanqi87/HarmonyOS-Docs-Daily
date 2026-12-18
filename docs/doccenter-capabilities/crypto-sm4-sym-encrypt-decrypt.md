@@ -443,7 +443,7 @@ function main() {
 -        
 读取[GcmParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#gcmparamsspec).authTag作为解密的认证信息。
        
-在GCM模式下，需要从加密后的数据中取出末尾16字节，作为解密时初始化的认证信息。示例中authTag恰好为16字节。
+在GCM模式下，加密时通过doFinal获取认证信息的authTag，解密时需要将该authTag设置到GcmParamsSpec中作为初始化参数。示例中authTag恰好为16字节。
       
      
      
@@ -705,7 +705,7 @@ function main() {
 -        
 读取[GcmParamsSpec](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-cryptoframework#gcmparamsspec).authTag作为解密的认证信息。
        
-在GCM模式下，需要从加密后的数据中取出末尾16字节，作为解密时初始化的认证信息。示例中authTag恰好为16字节。
+在GCM模式下，一次加密流程中，将每次update和最后doFinal的结果拼接起来，会得到“密文 + authTag”，authTag为末尾的16字节，其余部分均为密文。如果doFinal的data参数传入null，则doFinal的结果就是authTag，作为解密时初始化的认证信息。
       
      
      

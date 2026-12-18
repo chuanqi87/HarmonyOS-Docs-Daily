@@ -4,7 +4,7 @@
 # 基础类型定义
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/AuVLBwN0SGeZlyqEKiBoDw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/SxhhG3hjTaidM57jOWfFjQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 7开始支持，后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -51,7 +51,7 @@ filename：工程中resources/rawfile目录下的文件名称。
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/mxn73UkOSniJhDbwBoIXXA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/TzaXH-6AS_y6w1TB3o-Y7w/note_3.0-zh-cn.png)       
        
         
 -          
@@ -669,7 +669,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
      
 设置文本样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/l_LQYD35RPyAmN6tFbCnpg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Ky3h3wXsSVetP4VjqnM3Zg/note_3.0-zh-cn.png)       
        
 可以使用[loadFontSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-text#loadfontsync)注册自定义字体。
       
@@ -737,7 +737,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 单位：vp
                  
         
-          | position          | [Position](#position)          | 否          | 否          | 目标元素左上角在以父元素为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的位置。        
+          | position          | [Position](#position)          | 否          | 否          | 目标元素左上角在以父元素为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的位置。        
         
           | globalPosition          | [Position](#position)          | 否          | 否          | 目标元素左上角在当前窗口坐标系中的位置。        
              
@@ -875,7 +875,7 @@ y轴坐标。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/zESlUe7fRgaMAVvmAjl-sQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Qd666znmShWcfjjBtJISmQ/note_3.0-zh-cn.png)       
        
 在[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)、[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)、[RelativeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-relativecontainer)组件中，width、height设置auto表示自适应子组件。在[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件中，width设置auto表示自适应文本宽度。
       
@@ -1753,11 +1753,11 @@ type ResponsiveFillType = PresetFillType
      
 以水平方向Bias为例，其值为组件到左锚点的距离 Dstart与组件到水平方向锚点间总距离 Dstart + Dend的比值。镜像语言下，Dstart为组件到右锚点的距离。下图中Dwidth表示组件宽度。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/RJOHNCdAQQOxb_QB8nJeUQ/zh-cn_image_0000002806147758.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/kmn2aYjxTDyOxeCxdodk_Q/zh-cn_image_0000002838486213.png)
      
 竖直方向同理，其值为组件到上锚点的距离Dtop与组件到竖直方向锚点间总距离Dtop + Dbottom的比值。下图中Dheight表示组件高度。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/A3OA8X8sRtKqta4vtK4agQ/zh-cn_image_0000002834387513.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/_FSU1GI5Rym9pyjN3UYkBA/zh-cn_image_0000002810366286.png)
      
 卡片能力： 从API version 11开始，该接口支持在ArkTS卡片中使用。
      

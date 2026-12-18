@@ -493,7 +493,7 @@ export default class BackgroundAbility extends UIAbility {
      
 下图梳理了正常流程和异常流程的情况，其中绿色实线为正常流程，红色虚线为异常流程；[accessEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/accessory-accessoryaccessmanager#accessevent)参考[accessoryAccessManager (配件接入管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/accessory-accessoryaccessmanager)中相关说明。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/WzGb_Ld3SN6bJC9PodTLDw/zh-cn_image_0000002806145732.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/-xclQWyMS5-bfXP79G_B_Q/zh-cn_image_0000002838484203.png)
      
       
 -        

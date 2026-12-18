@@ -4,7 +4,7 @@
 # span
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/12ovLJlkRmWsJ3STE_EUmw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/VNiGfCItTNCRHUdRlpY0Ag/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -29,7 +29,7 @@
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-common-attributes)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/b-uVgwvxTdKhRyxlApAwDQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/HcXwaUh3TsikhEB-lFupgg/note_3.0-zh-cn.png) 
  
  不支持focusable和disabled属性。
   
@@ -109,4 +109,4 @@
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-iBB0DTHTr2m2FmM0HQOag/zh-cn_image_0000002834387571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/01hgQhz9S32xEaKHA5Bd2g/zh-cn_image_0000002810366344.png)

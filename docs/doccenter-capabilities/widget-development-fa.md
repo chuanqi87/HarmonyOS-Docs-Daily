@@ -246,7 +246,7 @@ export default obj;
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/vZIdOLBVRSKFKhlj838oLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/vTHmNOv6RNap26tpotnNmg/note_3.0-zh-cn.png)       
        
 FormAbility不能常驻后台，即在卡片生命周期回调函数中无法处理长时间的任务。
       
@@ -568,9 +568,9 @@ onUpdate(formId: string) {
      
 开发者可以使用类Web范式（HML+CSS+JSON）开发JS卡片页面。生成如下卡片页面，可以这样配置卡片页面文件：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/vSZaJnH2SaWYmtI62tLXPw/zh-cn_image_0000002806145608.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/mn7Bd-0RTHuYGN2ugkEpvg/zh-cn_image_0000002838484079.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/lCL1yxvlRWyR4i74I_48Rw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/vDdhP_JXQr-WUqMod8cEbQ/note_3.0-zh-cn.png)       
        
 FA模型当前仅支持JS扩展的类Web开发范式来实现卡片的UI。
       

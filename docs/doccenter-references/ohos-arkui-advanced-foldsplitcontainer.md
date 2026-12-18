@@ -6,7 +6,7 @@
     
 FoldSplitContainer分栏布局，实现折叠屏二分栏、三分栏在展开态（设备完全展开状态）、悬停态（设备半折叠状态）以及折叠态（设备完全折叠状态）的区域控制。适用于折叠屏应用的响应式布局适配场景，可帮助开发者实现多屏状态下的智能分栏布局，提升用户体验。折叠状态详情可参考[display.FoldStatus](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#foldstatus10)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Gf3wS2SRRE-gWNjOkvhT4Q/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/G9-cPmQHRbenKnrw6Wb4PQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -155,7 +155,7 @@ FoldSplitContainer({primary: Callback<void>, secondary: Callback<void>, extra?: 
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Y_kUpHgMTauBdRBUgiskhA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/HYxC-5-IT2K2yFRt9sLFHw/note_3.0-zh-cn.png)       
        
         
 - 在悬停状态下，设备存在避让区域（折痕附近的区域，该区域内容可能不可见或受限），布局计算时需考虑该区域的影响。
@@ -334,7 +334,7 @@ struct TwoColumns {
                
           | 折叠态          | 展开态          | 悬停态        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/XrOvLO7URZS8R39qLAgWAw/zh-cn_image_0000002805987780.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/LAYW7DX3Sg65MnBRGjOW_A/zh-cn_image_0000002834467469.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/u3tjdC89ROWeWwbCXuIepA/zh-cn_image_0000002806147714.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/INWQZ54SQCaT-TXMy9s8PQ/zh-cn_image_0000002838526141.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/xjQNJideS_Sg0SlZ8QpZhQ/zh-cn_image_0000002810526238.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Us5oWMTXTl6FxYA878XdAg/zh-cn_image_0000002838486171.png)        
              
      
     
@@ -407,7 +407,7 @@ struct ThreeColumns {
                
           | 折叠态          | 展开态          | 悬停态        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/xeZXM_jmSYOIgHlj39GFNw/zh-cn_image_0000002834387471.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/YigDjaOyRCODrXWFw-u_GQ/zh-cn_image_0000002805987782.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/tvyRQBVgS2y347HIpBJREA/zh-cn_image_0000002834467471.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/SyCHHkhpS2Kpr2T66DJxbQ/zh-cn_image_0000002810366244.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ORr8ZmEDTAeOMOboJdBLFg/zh-cn_image_0000002838526143.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/GduTP0AhRkSl0FXkcLawNw/zh-cn_image_0000002810526240.png)        
              
      
     
@@ -816,8 +816,8 @@ struct Index {
                
           | 折叠态          | 展开态          | 悬停态        
                       
-          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/a_cWydpZR0Cg_Nc_m04aFg/zh-cn_image_0000002806147716.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/LNiJnqdhR-m97JoKB4DBnA/zh-cn_image_0000002834387473.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/w8k3z1_0QzqkDKsy5hQ4ZQ/zh-cn_image_0000002805987784.png)        
+          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/zf11L_Q-RhyEOb5JSIX0BA/zh-cn_image_0000002838486173.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/5gsGIhq2RaiDWe7u1_J5gg/zh-cn_image_0000002810366246.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ofVcXbU8Q0CEDtaHInUs0g/zh-cn_image_0000002838526145.png)        
         
-          | -          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/x2lZjgGoQeGpG6p6cMteYQ/zh-cn_image_0000002834467473.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/9gw9_QwpSEGYw9p2dJzo3w/zh-cn_image_0000002806147718.png)        
+          | -          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/IiY4EYv2RT-1R7aAxWWP0Q/zh-cn_image_0000002810526242.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/2T3ZBgTvRXK-4yCzh35KlQ/zh-cn_image_0000002838486175.png)        
         
-          | -          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/VYoUblw3TkyncjHxj9WwfA/zh-cn_image_0000002834387475.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/F9IcTiSOSbaj6jswLnctEg/zh-cn_image_0000002805987786.png)
+          | -          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Px4V-NdSQWe1Tuh85RQsNw/zh-cn_image_0000002810366248.png)          | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/C8wh_mzFTMy1uYOUw-rWkQ/zh-cn_image_0000002838526147.png)

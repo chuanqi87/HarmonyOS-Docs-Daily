@@ -75,9 +75,9 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/-EOQKxfWS7-qHm7ihvAjsg/zh-cn_image_0000002806145380.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/wc32TWWGTN6jwVEEOsmLfA/zh-cn_image_0000002838483851.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/nlFyEkJZT32Qr5Q4L_VhPA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/7Ky23QFrSViaXQW2W0uCSw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -244,8 +244,8 @@ export default {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/F48C-0z5Qgexx7LMWRrq1w/zh-cn_image_0000002834385137.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/SR9m-HlLSGWJOX2wrfBn8Q/zh-cn_image_0000002810363924.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/SvpdMbiCQ8Gmu1ihmWNqsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/vii4I7idSNSgtqscCskgZw/note_3.0-zh-cn.png)       
        
 在调用[reset](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-animator#reset9)接口的过程中可以使用这个接口更新动画参数，入参与[createAnimator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#createanimator)一致。

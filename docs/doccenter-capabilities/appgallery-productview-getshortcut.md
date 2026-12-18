@@ -4,7 +4,7 @@
 # 查询应用内快捷方式
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/T0Q1Jk_mSk-mAgq9m4IrEw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/pldkLf0BS4WEjXFzl8p4IA/note_3.0-zh-cn.png)      
       
 6.1.1(24)版本开始，新增查询桌面快捷方式接口，支持用户查询桌面快捷方式。
      
@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Oy_TLIXxTVG9JEF_z1yd4w/zh-cn_image_0000002834385967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/mnQdu1fPRZOgpSUR5C9XxQ/zh-cn_image_0000002810364748.png)
      
       
 -        

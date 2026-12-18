@@ -78,7 +78,7 @@ struct WebComponent {
 -       
 被拦截后的页面
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Eq235e3QRNyHm6DnuT7h0w/zh-cn_image_0000002834385229.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/67vBBXURQwmAYLwrMjpV9g/zh-cn_image_0000002810364016.png)
      
     
     
@@ -182,4 +182,4 @@ struct WebComponent {
 -       
 被拦截后的页面
       
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/dnKoRwY7TpKWXmh9Wn283w/zh-cn_image_0000002805985538.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/tZFKJl7JRBS99paWoEfpKA/zh-cn_image_0000002838523913.png)

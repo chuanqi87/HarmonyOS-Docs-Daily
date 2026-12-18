@@ -36,19 +36,19 @@ http://user:password@proxy.proxyserver.com
  
 填写并勾选以上信息后，点击确认。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/rUZPa-7qQpSTQmxUNEKo6A/zh-cn_image_0000002827190903.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/c6Lku8xfT0e6Ok_XqsXxwQ/zh-cn_image_0000002838446869.png)
  
 
-- 代理配置完成后，点击底部![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/rDBof4K9QvmIxfpSPCxb1Q/zh-cn_image_0000002798750978.png)终端图标，可执行如下命令验证代理是否配置成功。执行结果如下图所示，则说明代理设置成功。
+- 代理配置完成后，点击底部![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/-VD5iTulQmSC6wRp7BQfQw/zh-cn_image_0000002810166938.png)终端图标，可执行如下命令验证代理是否配置成功。执行结果如下图所示，则说明代理设置成功。
 ```screen
 ohpm info @ohos/lottie
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/L8jwllWzSfmzY_In8eBetQ/zh-cn_image_0000002798591060.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/u8FCFBdgRf6HJIE79mPGKw/zh-cn_image_0000002838366859.png)
  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/hLna-HaoQVSTuB5GD-BmTA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/KaA5T1LWR8mjj6G28M_sYg/note_3.0-zh-cn.png) 
 
 ohpm默认校验registry仓库地址证书。如果环境检查中ohpm registry access出现'SELF_SIGNED_CERT_IN_CHAIN'或'UNABLE_TO_VERIFY_LEAF_SIGNATURE'等证书校验错误时，请查看[FAQ](https://developer.huawei.com/consumer/cn/doc/doccenter-tools-faq/development-environment-faq-0005)解决证书校验错误问题。
  
@@ -60,7 +60,7 @@ ohpm默认校验registry仓库地址证书。如果环境检查中ohpm registry 
 - 进入/storage/Users/currentUser/.ohpm，打开.ohpmrc文件。
 
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mDfR0nDWTYiRaEZeJym4_w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/MRrd0ERsSRelOzmtTcwCRA/note_3.0-zh-cn.png) 
 
 在文件配置前，若此路径下无.ohpmrc文件，完成OHPM代理设置后会自动生成；若此路径下存在.ohpmrc文件，完成OHPM代理设置后会生成新.ohpmrc文件，原文件以备份形式存在。
  
@@ -87,7 +87,7 @@ http_proxy=http://user:password@proxy.proxyserver.com:port
 https_proxy=http://user:password@proxy.proxyserver.com:port
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/QvPLhg_kQtCpqCPcdsGNjQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/sSwUsqfUReK30bzXuZ90wg/note_3.0-zh-cn.png) 
 
 如果password中存在特殊字符，如@、#、*等符号，可能导致配置不生效，建议将特殊字符替换为ASCII码，并在ASCII码前加百分号%。常用符号替换为ASCII码对照表如下：
  
@@ -131,4 +131,4 @@ ohpm info @ohos/lottie
  
 执行结果如下图所示，则说明代理设置成功。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/rQ8s1dUiQ4qtfLXjrC25UA/zh-cn_image_0000002827030949.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/JzIlYa0vSj2HJOJoR5H60A/zh-cn_image_0000002838446871.png)

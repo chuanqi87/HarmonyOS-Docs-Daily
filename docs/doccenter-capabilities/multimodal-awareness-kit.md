@@ -22,4 +22,7 @@
 - [元数据绑定开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/metadatabinding-guidelines)
  
  
+- [车辆感知开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/carawareness-guidelines)
+ 
+ 
 - [Multimodal Awareness Kit术语](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/stationary-glossary)

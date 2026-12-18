@@ -24,7 +24,7 @@
     
 图1 应用沙箱文件访问关系图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/u9nZBFtvSDuahSOCsoSGMg/zh-cn_image_0000002834465263.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/jFgo3kgXRZS_0w7QX5FCbA/zh-cn_image_0000002810524052.png)
     
      []()[]()     
 #### 应用沙箱目录与应用沙箱路径
@@ -47,7 +47,7 @@
      
 图2 应用沙箱路径（不同权限与角色的进程下可见的文件路径不同）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/YXV3JX_nSpCKw1BYGcEh7g/zh-cn_image_0000002806145514.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/uFm1uq-6TsW0cXhz7PoMKQ/zh-cn_image_0000002838483985.png)
     
     
      []()[]()     
@@ -61,9 +61,9 @@
      
 图3 应用文件目录结构图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/L0TFP4A4ScCE5RQ0uHni6w/zh-cn_image_0000002834385271.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/aHKPu7GqQvKC7Y3iQDwwHA/zh-cn_image_0000002810364058.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/vb9TdeAJSWSYmIVrhLdnvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/lBDzgjfWTfCeoHlju_FlLA/note_3.0-zh-cn.png)       
        
         
 - 禁止直接使用上图中四级目录之前的目录名组成的路径字符串，否则可能导致后续应用版本因应用文件路径变化导致不兼容问题。
@@ -123,7 +123,7 @@ EL5(Encryption Level 5):
 - 默认情况下不会生成EL5的相关目录，应用若需要使用EL5目录，则需要配置访问E类加密数据库的权限。具体配置方法详见[E类加密数据库的使用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/encrypted-estore-guidelines)。
        
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/hW1oLCquTcO_dpoUR50_uA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/55u72Ga-QdqciHdGD1I3FA/note_3.0-zh-cn.png)         
          
 应用如无特殊需要，应将数据存放在el2加密目录下，以尽可能保证数据安全。但是对于某些场景，一些应用文件需要在用户首次认证前就可被访问，例如时钟、闹铃、壁纸等，此时应用需要将这些文件存放到设备级加密区（el1）。
          

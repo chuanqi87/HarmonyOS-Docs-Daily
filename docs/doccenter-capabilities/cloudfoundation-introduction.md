@@ -47,7 +47,7 @@ DevEco Studio中还提供了[端云一体化开发](https://developer.huawei.com
 
 便捷操作云函数、云数据库、云存储、预加载服务，简化应用/元服务开发与运维相关的事务，快速构建应用/元服务的后端服务。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/bEveWdtrS2mLlu11sZIy8A/zh-cn_image_0000002834466023.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/uiZn7iG3RSOydjn1TN1h9A/zh-cn_image_0000002810524806.png)
  
   
 []()[]()
@@ -73,7 +73,7 @@ DevEco Studio中还提供了[端云一体化开发](https://developer.huawei.com
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ozoi9oyAREyOYhGCYy4jBw/zh-cn_image_0000002806146272.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/R2EdmounQIiXlR-cvvcC5Q/zh-cn_image_0000002838484739.png)
  
   
 []()[]()
@@ -83,7 +83,7 @@ DevEco Studio中还提供了[端云一体化开发](https://developer.huawei.com
  
 例如：可以将数据存储、身份验证、消息队列、推送通知、定时任务等功能切片通过云服务实现胶水层的链接、转换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ai7sjGn-TTS3D7_caWO-8Q/zh-cn_image_0000002834386031.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/duGTxkzcSNK4Kfp0ndfNFw/zh-cn_image_0000002810364812.png)
  
   
 []()[]()
@@ -93,7 +93,7 @@ DevEco Studio中还提供了[端云一体化开发](https://developer.huawei.com
  
 Cloud Foundation Kit能根据业务访问量快速自动扩容，规避业务高峰时系统异常的风险，度过业务流量高峰期，使应用从容应对诸如秒杀、节日活动等业务场景；并发量骤降时，弹性伸缩的特性亦支持自动缩容，释放闲置资源，避免浪费。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/po0M8XOlS16pO3ScKme0UQ/zh-cn_image_0000002805986344.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/oL_NqxSwTaSsL0bQlx8GmA/zh-cn_image_0000002838524709.png)
  
   
 []()[]()

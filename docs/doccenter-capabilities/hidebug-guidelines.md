@@ -428,7 +428,7 @@ ARM64架构函数栈帧的结构如下图所示：
      
 图1
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/aIpjE3c0SwyqEX4OXLl8eA/zh-cn_image_0000002834385609.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/qXbdiX3ZSJ2omtWnEF4jSg/zh-cn_image_0000002810364394.png)
      
 FP：栈顶指针，指向一个栈帧的顶部，当函数发生跳转时，会记录当时的栈的起始位置。
      
@@ -537,7 +537,7 @@ JS帧格式如下：
 4 表示调用函数所在的路径，文件及行列号。
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/hzkh-En9QA2KJ0pM781zlg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/aGT-Jn06T-OjQeaszOp3dQ/caution_3.0-zh-cn.png)       
        
 在使用Perf进行内核栈回溯采样时，采样栈深度小于50，且需借助帧指针（frame-pointer）。若采集的调用栈在三方库中中断，请检查对应的三方库是否开启帧指针功能。
       
@@ -793,7 +793,7 @@ HiDebug提供修改转储堆快照级别的接口。
      
 从API版本26.0.0开始，HiDebug提供异步上下文管理接口，用于在自定义异步任务场景中建立和解除异步调用链关系。通过这些接口，开发者可以在异步任务提交和完成时分别压入和弹出异步上下文，仅支持[hiprofiler](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiprofiler#async_type参数介绍)调优组件并参考[步骤二运行工程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hidebug-guidelines-ndk#步骤二运行工程)中使能配置参数来追踪完整的异步调用栈。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/egWgoyrYQE6TVPwHdfSfmw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/T6KFYMYaREK_5XzVhVW1Kw/caution_3.0-zh-cn.png)       
        
 该功能仅支持ARM64架构，且仅可在[debug版本应用](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/performance-analysis-kit-terminology#debug版本应用)中使用。
       

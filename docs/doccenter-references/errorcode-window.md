@@ -4,7 +4,7 @@
 # 窗口错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/nH8-mRADTtabABAE0pJ7xA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/2qOlROemTmO82GFpNSPQDA/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -1056,7 +1056,7 @@ Parameter error.
      
 错误信息
      
-API call timed out.
+Timeout.
      
 错误描述
      

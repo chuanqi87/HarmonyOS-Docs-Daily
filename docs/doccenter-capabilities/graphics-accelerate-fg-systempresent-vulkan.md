@@ -9,7 +9,7 @@
      
 基于Vulkan图形API平台，系统送显模式的主要业务流程如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/MiaL8PdYQSyAJg7dU03WVA/zh-cn_image_0000002805986204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/bULswHIlSWqoMFFydtcRSA/zh-cn_image_0000002838524573.png)
      
       
 -        

@@ -19,7 +19,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
      []()[]()     
 #### [h2]单设备场景（口令认证、指纹认证、人脸认证）
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/LkvlfwNbQ16P2YCLuvvS2A/zh-cn_image_0000002834465477.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/_rD4SNdAQLeUYf76_zAJnA/zh-cn_image_0000002810524266.png)
     
     
      []()[]()     
@@ -45,11 +45,11 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
      
 伴随设备无感认证，伴随设备需具有持续跟踪用户能力。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Lp6jp7tmT5i_UmWVdwgMcQ/zh-cn_image_0000002806145728.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/84AQfH4DQ02FEhFk38D0Qw/zh-cn_image_0000002838484199.png)
      
 伴随设备代理认证，伴随设备需具备独立认证用户身份的能力。如在多屏协同场景中，PC/2in1设备作为伴随设备，用户可通过PC/2in1设备完成本地人脸或指纹认证，当前该能力仅开放给系统应用。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/7BWu9qELR1aoRXE805UlVg/zh-cn_image_0000002834385485.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/71hE7hOcSaqOFAXtbOysUA/zh-cn_image_0000002810364272.png)
     
     
      []()[]()     
@@ -141,7 +141,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
      
 统一用户认证框架架构如下图所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/GammdfrKTJ2qNmLvdWtK-A/zh-cn_image_0000002805985796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/JOJnbdQXSNCqdI-942yIHw/zh-cn_image_0000002838524169.png)
      
 用户认证框架主要包括四个部分：
      

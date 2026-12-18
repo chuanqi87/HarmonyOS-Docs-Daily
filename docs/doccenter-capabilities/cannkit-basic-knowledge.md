@@ -4,7 +4,7 @@
 # 基础知识
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Xhc8lA7kS4SN6imHm07Nkg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/iwA666ceQKWwpSrIhQe4JQ/note_3.0-zh-cn.png) 
  
 本节内容为使用高阶API进行矩阵乘法的编程指导。使用高阶API进行实际的矩阵编程时，需要通过[Matmul](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/SIMD-API/adv_api/cube_compute/Matmul_Kernel/Matmul_usage.md)查看确认接口支持的产品型号。
   
@@ -29,7 +29,7 @@ bias为矩阵乘偏置，形状为[1, N]。对A*B结果矩阵的每一行都采�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/dcUT4IBHTKWxYl19SyWRHA/zh-cn_image_0000002834386499.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/9z2BZS_eQWadEhBHZGCfZQ/zh-cn_image_0000002810365276.png)
  
   
 []()[]()
@@ -91,7 +91,7 @@ CO1数据汇聚到CO2：CO1->CO2。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/vUFSQyV3TcK3l1RvCDj4lQ/zh-cn_image_0000002805986808.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/zHwaRU9mQgeFnrChP8YA_A/zh-cn_image_0000002838525175.png)
  
   
 []()[]()
@@ -113,7 +113,7 @@ ND –> NZ的变换过程为：
   
 如下图所示（W，H）大小的矩阵被分为（H1*W1）个分形，按照column major排布，形状如N字形；每个分形内部有（H0*W0）个元素，按照row major排布，形状如z字形。所以这种数据格式称为NZ（大N小Z）格式。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/kvGzWFKGR4KmldKUzz0LVw/zh-cn_image_0000002834466491.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/B8_HK6JaRsuVi2_fPD48xw/zh-cn_image_0000002810525272.png)
   
 下面我们再通过一个具体的例子来深入理解ND和NZ格式的数据排布区别。假设分形格式为2*2，如下图所示4*4的矩阵，ND和NZ格式存储两种情况下，数据在内存中的排布格式分别为：
   
@@ -121,7 +121,7 @@ ND：0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
   
 NZ：0, 1, 4, 5, 8, 9, 12, 13, 2, 3, 6, 7, 10, 11, 14, 15
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/rGGxkMZpRfqcdBfL5uPKqA/zh-cn_image_0000002806146738.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/-zD1ZGsjT0yCXCFuYe01Aw/zh-cn_image_0000002838485205.png)
   
 
  
@@ -151,7 +151,7 @@ NZ：0, 1, 4, 5, 8, 9, 12, 13, 2, 3, 6, 7, 10, 11, 14, 15
  
 比如，下图中共有8个核参与计算，将A矩阵沿着M轴划分为4块，将B矩阵沿着N轴切分为两块，单核上仅处理某一分块（比如图中绿色部分为core3上参与计算的数据）：SingleCoreM * K大小的A矩阵分块和SingleCoreN* K大小的B矩阵分块相乘得到SingleCoreM * SingleCoreN大小的C矩阵分块。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/W1GGEkGIRTGH1wI-YtB3Sg/zh-cn_image_0000002834386501.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/T1eitpWCQmiVmESy77t5IA/zh-cn_image_0000002810365278.png)
  
   
 []()[]()
@@ -173,7 +173,7 @@ NZ：0, 1, 4, 5, 8, 9, 12, 13, 2, 3, 6, 7, 10, 11, 14, 15
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/tnE7rPlTSKS_6byiZV9ihg/zh-cn_image_0000002805986810.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/D47GnsjTTKGFF-6mvK72Eg/zh-cn_image_0000002838525177.png)
  
 除了baseM, baseN, baseK外，还有一些常用的tiling参数，其含义如下。
  

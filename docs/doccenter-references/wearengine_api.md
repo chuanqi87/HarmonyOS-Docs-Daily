@@ -16,7 +16,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/X_Gxx5e4S_qE6jdAGWKWHQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/_SDYFY03Ty2fq86Bc59img/note_3.0-zh-cn.png)      
       
 针对系统能力SystemCapability.Health.WearEngine，请先使用[canIUse()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-syscap#caniuse)接口判断当前设备是否支持此syscap及对应接口。
      
@@ -3152,7 +3152,7 @@ try {
         
           | UNKNOWN_ERROR          | 203          | 未知错误。        
         
-          | COMMUNICATION_FAILURE          | 206          | 与设备侧应用通信失败。        
+          | COMMUNICATION_FAILURE          | 206          | 与设备侧应用通信失败，具体请参考[常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/wearengine_faq-6)。        
         
           | COMMUNICATION_SUCCESS          | 207          | 与设备侧应用通信成功。        
              
@@ -4271,11 +4271,7 @@ try {
     
     
      []()[]()     
-#### on/off订阅事件
-    
-    
-     []()[]()     
-#### [h2]wearEngine.on
+#### wearEngine.on('serviceDie')
      
 on(type: 'serviceDie', callback: Callback<void>): void
      
@@ -4335,7 +4331,7 @@ try {
     
     
      []()[]()     
-#### [h2]wearEngine.off
+#### wearEngine.off('serviceDie')
      
 off(type: 'serviceDie', callback?: Callback<void>): void
      

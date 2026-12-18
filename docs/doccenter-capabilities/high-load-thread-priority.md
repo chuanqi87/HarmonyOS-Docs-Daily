@@ -33,7 +33,7 @@
 
 下面是一个在高负载情况下，配置了不同QoS等级的两个关键线程完成相同计算任务所花时间的对比图，从界面的运行结果可以看到在高负载情况下，配置了高优先级的线程执行完计算所花的时间更少一些。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/S0G3HnmnSxmtFcYa_GoEcQ/zh-cn_image_0000002834465549.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Q70qWSioSTqmg8oOQUeamA/zh-cn_image_0000002810524338.gif)
  
 具体实现步骤如下：
  
@@ -179,7 +179,7 @@ static napi_value lowQoSCalculate(napi_env env, napi_callback_info info) {
  
 计算线程（线程id：39260）设置低QoS等级trace图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/KNmr8MPxTZWf08eX6BMCrw/zh-cn_image_0000002806145800.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/q13TXx-7QKqAFqX8EbPokA/zh-cn_image_0000002838484271.png)
  
 如上图所示，计算线程执行完计算任务耗时726.8ms。
  
@@ -216,11 +216,11 @@ static napi_value highQoSCalculate(napi_env env, napi_callback_info info) {
  
 计算线程（线程id：39204）设置高QoS等级trace图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/omzEFPOaQSezKssMOLGCmg/zh-cn_image_0000002834385557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/KlNV6U-VR5mr8_qSSJlJFg/zh-cn_image_0000002810364344.png)
  
 如上图所示，计算线程执行完计算任务耗时323.9ms。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/T7iHlZq_SwSzUeUsqOFbsw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/63eyGL1-Q4a7_fDSc3PlRA/note_3.0-zh-cn.png) 
  
 该示例只在高负载压力下有效。
  
@@ -244,7 +244,7 @@ static napi_value highQoSCalculate(napi_env env, napi_callback_info info) {
  
 通过上述对比可以发现，高负载压力下，高QoS优先级的线程可以更快的执行完计算任务。因此在实践中我们通过合理设置线程优先级，给关键线程以相对较高的QoS等级可以有效地避免关键线程被打断，从而保证应用程序的稳定性和响应性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/pj88Vx1oRFeH6hJWRi2xVA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/fSOQlshaS1aMwkw_bN8MvA/caution_3.0-zh-cn.png) 
  
 由于整机资源有限，若应用内部方法均设置高QoS等级，将导致资源相互抢占。此外，高QoS等级线程会相比低等级线程获取更多资源，过度提升线程QoS等级可能引起其他线程饥饿，从而影响整个系统的稳定运行。因此，线程QoS等级的设置需要结合具体应用场景和需求。
   

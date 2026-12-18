@@ -9,7 +9,7 @@
 
 如下图，插画信息有一定提示作用，插画和对应的功能介绍应该组合在一起，当焦点落到插画或者包含插画的符合控件时，需要朗读出对应的功能描述。建议插画和功能介绍作为一个组合使用一个焦点朗读。它可以借助“accessibilityGroup(true)”属性来实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/fYcRut2VSy6kSQwXBIzYEQ/zh-cn_image_0000002805984524.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/79iM_NCKTFKUcYjzZX-1rw/zh-cn_image_0000002810362998.png)
  
 ```TypeScript
 @Entry
@@ -67,7 +67,7 @@ export struct Rule_2_1_6_1 {
 - 
 建议朗读列表每一项的所有嵌套元素的组合信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gzcP6yhERHuWQb0mSlPAaQ/zh-cn_image_0000002834464211.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/CkaQuOSxTHKsxsdWGpCrWQ/zh-cn_image_0000002838522897.png)
   
 它可以借助“accessibilityGroup(true)”属性来实现：
     

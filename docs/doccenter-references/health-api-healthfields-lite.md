@@ -15,7 +15,7 @@
 import healthStore from '@hms.health.store';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/VUWkKdQwR5CkAr3_nV0Q8A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/aWKRLr3EQ6qxn9VizQoJlQ/note_3.0-zh-cn.png) 
  
 此模块为healthStore子模块，需通过healthStore.healthFields方式使用。
   
@@ -227,9 +227,9 @@ type ExerciseHeartRateSummary = QuantitySummary
 
  | 名称  | 类型  | 必填  | 说明 
   
- | aerobic  | number  | 是  | 有氧训练压力。 
+ | aerobic  | number  | 是  | 有氧训练压力, 取值范围：[0,5]。 
  
- | anaerobic  | number  | 是  | 无氧训练压力。 
+ | anaerobic  | number  | 是  | 无氧训练压力, 取值范围：[0,5]。 
   
  
  
@@ -373,9 +373,9 @@ type CadenceSummary = QuantitySummary
 []()[]()
 #### AnalogPowerSummary
 
-type AnalogPowerSummary = Omit<QuantitySummary, 'max'>
+type AnalogPowerSummary = Omit<QuantitySummary, 'max' | 'min'>
  
-模拟功率统计数据字段列表，继承自统计基类数据字段列表中max以外字段。
+模拟功率统计数据字段列表，继承自统计基类数据字段列表中max和min以外字段。
  
 系统能力： SystemCapability.Health.HealthStore.Lite
  
@@ -387,7 +387,7 @@ type AnalogPowerSummary = Omit<QuantitySummary, 'max'>
 
  | 类型  | 说明 
   
- | Omit<[QuantitySummary](#quantitysummary), 'max'>  | 统计基类数据字段列表max以外字段。 
+ | Omit<[QuantitySummary](#quantitysummary), 'max' | 'min'>  | 统计基类数据字段列表max和min以外字段。 
   
  
  
@@ -503,7 +503,7 @@ type AnalogPowerSummary = Omit<QuantitySummary, 'max'>
 
  | 名称  | 类型  | 必填  | 说明 
   
- | temperature  | number  | 是  | 温度，单位：℃。 
+ | temperature  | number  | 是  | 平均温度，单位：℃。 
   
  
  
@@ -589,27 +589,27 @@ type AnalogPowerSummary = Omit<QuantitySummary, 'max'>
  
  | turnRoundness  | number  | 是  | 弯形圆润度，取值范围：[0,100]。 
  
- | turnSymmetry  | number  | 是  | 弯形对称度，取值范围：[0,100]。 
+ | turnSymmetry  | number  | 是  | 弯形对称度，单位：%，取值范围：[0,100]。 
  
- | averageParallelism  | number  | 是  | 平均平行率，取值范围：[0,100]。 
+ | averageParallelism  | number  | 是  | 平均平行率，单位：%，取值范围：[0,100]。 
  
- | averageEdgingSync  | number  | 是  | 平均立刃同步率，取值范围：[0,100]。 
+ | averageEdgingSync  | number  | 是  | 平均立刃同步率，单位：%，取值范围：[0,100]。 
  
  | averageEdgeAngle  | number  | 是  | 平均立刃，单位：°，取值范围：[0,90]。 
  
  | maxEdgeAngle  | number  | 是  | 最大立刃，单位：°，取值范围：[0,90]。 
  
- | earlyMovementIndex  | number  | 是  | 提前移动指数，取值范围：[0,100]。 
+ | earlyMovementIndex  | number  | 是  | 提前移动指数，单位：%，取值范围：[0,100]。 
  
  | earlyWeightTransfer  | number  | 是  | 提前重心变化，取值范围：[0,100]。 
  
- | earlyEdging  | number  | 是  | 提前立刃启动动作在整个转弯周期中所占的时间比例，取值范围：[0,100]。 
+ | earlyEdging  | number  | 是  | 提前立刃启动动作在整个转弯周期中所占的时间比例，单位：%，取值范围：[0,100]。 
  
  | progressiveEdging  | number  | 是  | 渐进式立刃，单位：°/s，取值范围：[0,100]。 
  
  | outsideSkiPressureIndex  | number  | 是  | 外侧压感指数，单位：kg，取值范围：[0,100]。 
  
- | pressureSmoothnessIndex  | number  | 是  | 压力平滑指数，取值范围：[0,100]。 
+ | pressureSmoothnessIndex  | number  | 是  | 压力平滑指数，单位：%，取值范围：[0,100]。 
   
  
  
@@ -1569,7 +1569,7 @@ type SwingSpeedSummary = Omit<QuantitySummary, 'min'>
   
  | skiDuration  | [SkiDurationSummary](#skidurationsummary)  | 是  | 滑雪时长统计。 
  
- | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计。 
+ | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计，若未填写，默认为空。 
  
  | heartRateZone  | [HeartRateZonesSummary](#heartratezonessummary)  | 是  | 心率区间统计。 
  
@@ -1687,7 +1687,7 @@ type OutdoorSkiingDetail = OutdoorSnowboardDetail
   
  | skiDuration  | [SkiDurationSummary](#skidurationsummary)  | 是  | 滑雪时长统计。 
  
- | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计。 
+ | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计，若未填写，默认为空。 
  
  | heartRateZone  | [HeartRateZonesSummary](#heartratezonessummary)  | 是  | 心率区间统计。 
  
@@ -1793,7 +1793,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
  | 名称  | 类型  | 必填  | 说明 
   
- | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计。 
+ | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计，若未填写，默认为空。 
  
  | heartRateZone  | [HeartRateZonesSummary](#heartratezonessummary)  | 是  | 心率区间统计。 
  
@@ -1853,7 +1853,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
  | 名称  | 类型  | 必填  | 说明 
   
- | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计。 
+ | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计，若未填写，默认为空。 
  
  | heartRateZone  | [HeartRateZonesSummary](#heartratezonessummary)  | 是  | 心率区间统计。 
  
@@ -1915,7 +1915,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
  | 名称  | 类型  | 必填  | 说明 
   
- | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计。 
+ | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计，若未填写，默认为空。 
  
  | heartRateZone  | [HeartRateZonesSummary](#heartratezonessummary)  | 是  | 心率区间统计。 
  
@@ -1975,7 +1975,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
  | 名称  | 类型  | 必填  | 说明 
   
- | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计。 
+ | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计，若未填写，默认为空。 
  
  | heartRateZone  | [HeartRateZonesSummary](#heartratezonessummary)  | 是  | 心率区间统计。 
  
@@ -2025,7 +2025,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
  | 名称  | 类型  | 必填  | 说明 
   
- | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计。 
+ | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计，若未填写，默认为空。 
  
  | heartRateZone  | [HeartRateZonesSummary](#heartratezonessummary)  | 是  | 心率区间统计。 
  
@@ -2075,7 +2075,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
  | 名称  | 类型  | 必填  | 说明 
   
- | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计。 
+ | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计，若未填写，默认为空。 
  
  | heartRateZone  | [HeartRateZonesSummary](#heartratezonessummary)  | 是  | 心率区间统计。 
  
@@ -2141,7 +2141,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
  | 名称  | 类型  | 必填  | 说明 
   
- | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计。 
+ | exerciseHeartRate  | [ExerciseHeartRateSummary](#exerciseheartratesummary)  | 否  | 运动心率统计，若未填写，默认为空。 
  
  | heartRateZone  | [HeartRateZonesSummary](#heartratezonessummary)  | 是  | 心率区间统计。 
  

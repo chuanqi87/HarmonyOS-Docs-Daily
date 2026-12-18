@@ -12,7 +12,7 @@
     
 粘贴控件效果如图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/YXl_hV5XRwKgSVQSDsy7rQ/zh-cn_image_0000002806145656.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/7uDrpEmKTdK0yDMoq0c0YQ/zh-cn_image_0000002838484127.gif)
     
      []()[]()     
 #### 约束与限制

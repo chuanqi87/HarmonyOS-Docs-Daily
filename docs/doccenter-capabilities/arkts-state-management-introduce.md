@@ -64,7 +64,7 @@ struct Index {
 - 刷新所有的脏节点，更新UI的同时重新收集依赖。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/NVLst5vrSi2JallMGu0pqg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/sSw3C4KBSiqCL9eUVKijvw/note_3.0-zh-cn.png) 
  
 更新是以自定义组件为单位的。
   
@@ -94,7 +94,7 @@ struct Index {
 
 UI渲染的流程主要有以下几个步骤：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PKItvs3ySzmE-SqRHnWeEA/zh-cn_image_0000002806144580.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Acjtvr6wRZSKYmJ0u5132w/zh-cn_image_0000002810523112.png)
  
 
 - 事件触发状态变量发生改变，执行状态变量的set方法，将自定义组件和系统组件标脏，并请求一个刷新信号。
@@ -106,7 +106,7 @@ UI渲染的流程主要有以下几个步骤：
  
 同样以上述示例代码为例，使用DevEco Studio的[Profiler工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ui-inspector-profiler#状态管理profiler调优能力)，点击Button1，抓取状态变量的变化打点，trace如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Se-GdW8EQRuQU7NROi37oA/zh-cn_image_0000002834384337.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/YbqoXcBWSdu6UsMMr2sL6g/zh-cn_image_0000002838483047.png)
  
 对上图中的标记点进行逐一介绍：
  
@@ -128,7 +128,7 @@ UI渲染的流程主要有以下几个步骤：
  
 其中，状态管理的基本流程如图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/0zUqyp3ARj2parXFLQ2v3g/zh-cn_image_0000002805984646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/jZBkAY0FSfyGEc2j0hZqPw/zh-cn_image_0000002810363120.png)
  
 状态管理循环执行两大步骤：收集依赖和触发更新。收集状态变量与组件之间的依赖关系。当状态变量发生变化时，执行标脏，刷新对应的UI，同时更新依赖关系。
  

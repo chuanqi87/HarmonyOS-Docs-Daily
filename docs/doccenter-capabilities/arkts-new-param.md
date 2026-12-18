@@ -8,7 +8,7 @@
     
 @Param不仅可以接受组件外部输入，还可以接受@Local的同步变化。在阅读本文档前，建议提前阅读：[@Local](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-new-local)。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/7qFHy6wWQRWi0OXec5oJGQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/AsJYkoR2SI-f9fAjkPLUnA/note_3.0-zh-cn.png)      
       
 从API version 12开始，在@ComponentV2装饰的自定义组件中支持使用@Param装饰器。
       
@@ -45,7 +45,7 @@
       
       
 -        
-对于复杂类型如类对象，@Param会接受数据源的引用。在组件内可以修改类对象中的属性，该修改会同步到数据源。
+对于对象类型和内嵌类型（Array、Map、Set、Date），@Param会接受数据源的引用。在组件内可以修改类对象中的属性，该修改会同步到数据源。
       
       
 -        
@@ -128,7 +128,7 @@ struct Child {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/DAHHX1eLQiGWawYlRxfm6g/zh-cn_image_0000002806144640.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/pXkAHVcmSDy31Z_3UgCpBg/zh-cn_image_0000002810523172.gif)
      
 在上面的示例中，@State仅能在初始化时接收info的引用，改变info之后无法同步。@Prop虽然能够进行单向同步，但是对于较复杂的类型来说，深拷贝性能较差。@Link能够接受传入的引用进行双向同步，但它必须要求数据源也是状态变量，因此无法接受info中的成员属性region。@ObjectLink能够接受类成员属性，但是要求该属性类型必须为@Observed装饰的类。装饰器的不同限制使得父子组件之间的传值规则复杂、不易使用。因此推出@Param装饰器，表示组件从外部传入的状态。
     
@@ -240,7 +240,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/BHuItVFASpKoOJYibW6PeQ/zh-cn_image_0000002834384397.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Un3OxuGXQnCQghqTuaWDrQ/zh-cn_image_0000002838483107.gif)
       
       
 -        
@@ -323,11 +323,11 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/nfNn4CyeRT6E6pV3_JUytA/zh-cn_image_0000002805984706.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hmnmD5aZShG-bRgkMNySAA/zh-cn_image_0000002810363180.gif)
       
       
 -        
-装饰的变量为简单类型数组时，可观察数组整体或数组项变化。
+装饰的变量为简单类型（string，number和boolean）数组时，可观察数组整体或数组项变化。
        
 ```TypeScript
 @Entry
@@ -408,7 +408,7 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/crd8yMtnTtiF7Hkthcgx0Q/zh-cn_image_0000002834464393.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ZFdB5XhNSim20N5C0RI4gQ/zh-cn_image_0000002838523079.gif)
       
       
 -        
@@ -526,11 +526,11 @@ struct Child {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/fDqwjxDUS9mxysIszxBgEg/zh-cn_image_0000002806144642.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ovAdbVnTRIaM4JZwwHiD8g/zh-cn_image_0000002810523174.gif)
       
       
 -        
-装饰的变量为内置类型时，可观察变量整体赋值和API调用的变化。
+装饰的变量为内置类型（Array、Map、Set、Date）时，可观察变量整体赋值和API调用的变化。
        
         
                    
@@ -754,7 +754,7 @@ struct SubComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/JRnqbFCES0SfNwIARfPYNw/zh-cn_image_0000002834384399.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/c5-kyri-SpeJC9E0IriCqw/zh-cn_image_0000002838483109.gif)
     
     
      []()[]()     
@@ -827,7 +827,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/K0DkqOuARDitxpxZIhlLVQ/zh-cn_image_0000002805984708.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/DAkAG5zFTsWdg4GvFO8YDQ/zh-cn_image_0000002810363182.gif)
     
     
      []()[]()     
@@ -896,7 +896,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/w2O_TBg_R7KbOEGAp38qkg/zh-cn_image_0000002834464395.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/SGBOTwMGT9aPjlXm7t04Kw/zh-cn_image_0000002838523081.gif)
     
     
      []()[]()     
@@ -979,7 +979,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/g-9GmfC6RK2-Bq4Oc0fkFw/zh-cn_image_0000002806144644.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/3GYyAmc5R4OLA0d1cMsZuA/zh-cn_image_0000002810523176.gif)
     
     
      []()[]()     
@@ -1052,7 +1052,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/PAvEvNyqR1Wm6hAoYjDfbg/zh-cn_image_0000002834384401.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/6nWzAiaYRI-kzg1oCyKb5Q/zh-cn_image_0000002838483111.gif)
     
     
      []()[]()     
@@ -1096,4 +1096,4 @@ struct MyComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ZKgTWSVbRVuC6rmQjBJSow/zh-cn_image_0000002805984710.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JCD__qHERmSaPr2qj4prIg/zh-cn_image_0000002810363184.gif)

@@ -8,7 +8,7 @@ Web组件嵌套滚动的典型应用场景为，在页面中，多个独立区�
     
 Web组件嵌套滚动可通过[方案1：使用nestedScroll属性实现嵌套滚动](#使用nestedscroll属性实现嵌套滚动)或[方案2：滚动偏移量由滚动父组件统一派发](#滚动偏移量由滚动父组件统一派发)两个方案实现，方案的选择应取决于应用嵌套滚动的具体业务场景。如果只是简单的Web组件与其他父组件联动滚动建议通过方案1实现；如果应用需要自定义控制Web组件和其他滚动组件滚动，以及一些复杂场景建议使用方案2。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/avIdzKtDQ2W3o4XMhDGBug/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/4E_PNOV_QeG6gpJK0ZA5eA/note_3.0-zh-cn.png)      
       
 如果Web组件用到了全量展开的场景（layoutMode为WebLayoutMode.FIT_CONTENT），需要显式指明渲染模式(RenderMode.SYNC_RENDER)，详见[layoutMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-attributes#layoutmode11)。
      
@@ -103,7 +103,7 @@ struct NestedScroll {
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/qfN0L7UqTcuXnVVkeWRX1g/zh-cn_image_0000002806145456.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/U91IMtDmQzac5LxbCzn6_w/zh-cn_image_0000002838483927.gif)
     
     
      []()[]()     
@@ -374,7 +374,7 @@ struct Index {
 </html>
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Pow-rICqQJqqqiQe94Issw/zh-cn_image_0000002834385213.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/pvJnU9kvTvuchknOVigUFg/zh-cn_image_0000002810364000.gif)
     
     
      []()[]()     

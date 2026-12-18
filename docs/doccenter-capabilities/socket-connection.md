@@ -9,7 +9,7 @@
      
 Socket连接主要是通过Socket进行数据传输，支持TCP/UDP/Multicast/TLS协议。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/PfNnE2gMQaOL4t3lYBNF-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/m4XD4tjUSqKkaakenTB_fg/note_3.0-zh-cn.png)       
        
 应用退后台后，Socket可能会断开，当应用重新回到前台，发生通信失败时，需匹配错误码并重新创建新的TCP/UDP Socket。
       
@@ -55,7 +55,7 @@ Socket连接主要是通过Socket进行数据传输，支持TCP/UDP/Multicast/TL
 - 数据加密传输时，服务器侧通过TLS Socket Server进行加密数据传输。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/QxJQJPNaT-apHXTNW3MfXQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/mwiqIMqnSD2mVvOpJleNGA/note_3.0-zh-cn.png)       
        
 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage#获取uiability的上下文信息)。
       
@@ -657,7 +657,7 @@ let tlsSocket: socket.TLSSocket | null = socket.constructTLSSocketInstance();
       
       
 -        
-绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#connect9)接口建立连接。连接成功后，可调用[send](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#send9)接口发送数据。
+绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#connect9)接口建立连接。连接成功后，可调用[send()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#send9)接口发送数据。
        
 ```ts
 // 绑定本地IP地址和端口。
@@ -780,7 +780,7 @@ let tlsOneWaySocket: socket.TLSSocket = socket.constructTLSSocketInstance();  //
       
       
 -        
-绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#connect9)接口建立连接。连接成功后，可调用[send](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#send9)接口发送数据。
+绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#connect9)接口建立连接。连接成功后，可调用[send()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#send9)接口发送数据。
        
 ```ts
 // 绑定本地IP地址和端口。

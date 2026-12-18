@@ -39,7 +39,7 @@ pathRegex：路径正则，该字段在scheme存在时才有意义，表示域�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/0RYRG1eOTxOZrswkktpQsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/PGOcKwTzRNyWUGApg0KlDg/note_3.0-zh-cn.png)       
        
         
 - 通过浏览器拉起应用页面时，浏览器会将uri中scheme和host中的大写字母自动转化为小写字母，导致无法正确匹配应用。因此建议scheme和host中不要包含大写字母。
@@ -81,7 +81,7 @@ pathRegex：路径正则，该字段在scheme存在时才有意义，表示域�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/pNLkWHdiQsuAXT6h6hFHSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ukML-S3wSBe4XIr9frOQEQ/note_3.0-zh-cn.png)       
        
         
 - 三方应用组件配置的scheme不能与系统应用重复，否则会导致无法通过该uri拉起三方应用组件。
@@ -95,7 +95,7 @@ pathRegex：路径正则，该字段在scheme存在时才有意义，表示域�
      []()[]()     
 #### [h2]linkFeature标签说明
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/RHjPbkqlQuinyfAencrB6A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7KYWo22LRmuNtpCZqnC98Q/note_3.0-zh-cn.png)       
        
 同一Bundle中声明的linkFeature数量不能超过150个。
       
@@ -145,7 +145,7 @@ pathRegex：路径正则，该字段在scheme存在时才有意义，表示域�
 -        
 指定类型的应用被拉起时免跳转弹框：正常情况下，拉起指定类型的应用时，都会弹出确认是否打开应用的弹窗。如果您的应用有向其他应用提供登录/分享/支付的功能，可以在应用中声明对应的LinkFeature（取值参见下表）。应用通过上架审核后，当其他应用拉起您的应用时将不再弹窗提示。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/t4G2AaE8RJqoJX3xTuKqqg/zh-cn_image_0000002834384193.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/RxKDCcCPRuO6p1xc0BJ4QQ/zh-cn_image_0000002838482903.png)
        
         
                    
@@ -216,7 +216,7 @@ pathRegex：路径正则，该字段在scheme存在时才有意义，表示域�
      
 效果图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/5-Gx1VoBTm-rwX4y45PPxA/zh-cn_image_0000002805984502.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ICQnTK8sSQehw0njtoe87A/zh-cn_image_0000002810362976.png)
     
     
      []()[]()     

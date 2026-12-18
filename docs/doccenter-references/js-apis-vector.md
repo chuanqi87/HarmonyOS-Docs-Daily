@@ -16,11 +16,17 @@ Vector和[ArrayList](https://developer.huawei.com/consumer/cn/doc/doccenter-refe
 - T：Type，类型
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4p4VXaQHQCiRRgHlVxIDQQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/IWDFh722Sv-EYATV_Pnrgg/note_3.0-zh-cn.png) 
  
+
+- 
 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
+
+- 
 API version 9开始，该接口不再维护，推荐使用接口[ArrayList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arraylist)。
+  
+
   
 
   

@@ -53,7 +53,7 @@ UIAbility
      
 图1 应用跨设备连接运行机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/xt65TXJXR3WOcAVZ7-tX3A/zh-cn_image_0000002834465489.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ccW8-PfIQ9uGHqdFAasGog/zh-cn_image_0000002810524278.png)
     
     
      []()[]()     
@@ -66,6 +66,10 @@ UIAbility
       
 -        
 双端设备登录同账号的场景下，支持相同或不同bundleName的应用间协同；非同账号场景下，系统侧会校验应用AppID，仅支持相同AppID的应用间协同。
+      
+      
+-        
+从Phone等设备向Car设备发起协同连接时，默认连接Car设备中控屏所在用户空间的应用，不支持指定副驾屏、后排屏等其它用户空间的应用作为协同连接目标。
       
       
 -        

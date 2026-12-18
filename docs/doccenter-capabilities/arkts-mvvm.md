@@ -45,7 +45,7 @@ ArkUI的UI开发模式就属于MVVM模式，通过对MVVM概念的基本介绍�
      
 ArkUI的UI开发模式即是MVVM模式，而状态变量在MVVM模式中扮演着ViewModel的角色，向上刷新UI，向下更新数据，整体框架如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Tj7E3XeYQ0Sm-K0DS3UzmQ/zh-cn_image_0000002806144582.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Qjc-0OHeSB6-iE2C-3Eugw/zh-cn_image_0000002810523114.png)
     
     
      []()[]()     
@@ -180,7 +180,7 @@ struct StateIndex {
      
 效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/pfnsrf_WQJGW2A6AGttybg/zh-cn_image_0000002834384339.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/aWG3E6vbSpC0mP-JsBXhZA/zh-cn_image_0000002838483049.gif)
     
     
      []()[]()     
@@ -325,7 +325,7 @@ struct PropLinkIndex {
      
 效果图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/io82r4yIQkeIZQuGyvPz6Q/zh-cn_image_0000002805984648.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ehIjZ5TgQGmEM9gZKv4uVQ/zh-cn_image_0000002810363122.gif)
     
     
      []()[]()     
@@ -464,7 +464,7 @@ struct ForEachIndex {
      
 效果图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/r-nvIwymRQeQyboRCcldVQ/zh-cn_image_0000002834464335.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_rE8lZlVRtuV06ko0nJEhA/zh-cn_image_0000002838523021.gif)
     
     
      []()[]()     
@@ -615,7 +615,7 @@ struct BuilderIndex {
      
 效果图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Ok6URHfxTkOo3jFLZcGXYQ/zh-cn_image_0000002806144584.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/gBfuGyrJSfS3l11HFZZpAg/zh-cn_image_0000002810523116.gif)
     
     
      []()[]()     
@@ -647,7 +647,7 @@ Model层
      
 ViewModel层
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/FPh6uYOuTC2rjFo9ylXlWw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/jY_qNP_RRayU2LrC9X5fTw/caution_3.0-zh-cn.png)       
        
 ViewModel层不只是存放数据，它同时需要提供数据的服务及处理。
       
@@ -1030,4 +1030,4 @@ MVVM模式拆分后的代码结构更加清晰，模块职责更明确。新页�
      
 效果图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ATIW-wQBTpWpkOy0c-PocQ/zh-cn_image_0000002834384341.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ilmXkxiCTYKupWQqtStVwg/zh-cn_image_0000002838483051.gif)

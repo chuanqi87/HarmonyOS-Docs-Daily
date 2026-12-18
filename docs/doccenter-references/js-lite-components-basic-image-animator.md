@@ -6,7 +6,7 @@
 
 图片帧动画播放器。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/zQN9zMeQTQaWbo20jMOAMA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/KFG8Pl5BQICKPKrkuFlrzg/note_3.0-zh-cn.png) 
  
 该组件从API version 4 开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -328,4 +328,4 @@ export default {
 };
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Qgk1AZJgTWCQQvOCumHMUA/zh-cn_image_0000002806148026.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/agN7iUNoTC-Q9SIa9dSRdQ/zh-cn_image_0000002838486479.gif)

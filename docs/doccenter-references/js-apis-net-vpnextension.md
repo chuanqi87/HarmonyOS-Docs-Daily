@@ -6,7 +6,7 @@
     
 三方VPN管理模块，支持三方VPN的启动和停止功能。三方VPN是指由第三方提供的VPN服务，它们通常提供更多的功能和更广泛的网络连接选项，包括更多的安全和隐私功能，以及更全面的定制选项。当前提供三方VPN能力主要用于创建虚拟网卡及配置VPN路由信息，连接隧道过程及内部连接的协议需要应用内部自行实现。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/vHJDq19PRqSEonvkS-k90w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/aBisBfGGTnGaCeoeWNU-Tw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -324,7 +324,7 @@ let vpnObserver: vpnExtension.VpnObserver = vpnExtension.createVpnObserver();
      []()[]()     
 #### VpnObserver
      
-VPN观察者对象。用于监听VPN相关事件。在调用VpnObserver的方法前，需要先通过[vpnExtension.createVpnObserver](#vpnextensioncreatevpnobserver)创建VPN连接对象。
+VPN观察者对象。用于监听VPN相关事件。在调用VpnObserver的方法前，需要先通过[vpnExtension.createVpnObserver()](#vpnextensioncreatevpnobserver)创建VPN连接对象。
     
     
      []()[]()     
@@ -332,9 +332,9 @@ VPN观察者对象。用于监听VPN相关事件。在调用VpnObserver的方法
      
 onAuthorizationResult(callback: Callback<boolean>): void
      
-注册用户授权结果监听器。授权结果在调用[startVpnExtensionAbility](#vpnextensionstartvpnextensionability)弹出授权弹窗，用户点击弹窗后通知，仅接收当前VPN的结果。在不需要监听授权结果时可以调用[offAuthorizationResult](#offauthorizationresult)接口取消注册。
+注册用户授权结果监听器。授权结果在调用[startVpnExtensionAbility()](#vpnextensionstartvpnextensionability)弹出授权弹窗，用户点击弹窗后通知，仅接收当前VPN的结果。在不需要监听授权结果时可以调用[offAuthorizationResult()](#offauthorizationresult)接口取消注册。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/9_5YxcpHTdSUO2LnS6Us2A/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/sdecrlQWSeimHSrhL445kw/caution_3.0-zh-cn.png)       
        
 多次调用该接口时，仅最后一次传入的callback生效。
       
@@ -379,9 +379,9 @@ offAuthorizationResult(callback?: Callback<boolean>): void
      
 取消注册用户授权结果监听器。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/lPeF2sLqRgSpKPwn00OcUQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/7SyPVTP-QxeuvGFg67XJow/caution_3.0-zh-cn.png)       
        
-多次调用[onAuthorizationResult](#onauthorizationresult)注册监听时，若需取消授权结果监听，需要传最后一次调用时传入的callback，或者不传入参数。
+多次调用[onAuthorizationResult()](#onauthorizationresult)注册监听时，若需取消授权结果监听，需要传最后一次调用时传入的callback，或者不传入参数。
       
      
      
@@ -433,7 +433,7 @@ createVpnConnection(context: VpnExtensionContext): VpnConnection
      
 创建一个三方VPN连接对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/G78hh_FUSRmSVBBg4adx6w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/tHBsozWfQL6zAkmGYvj0FA/note_3.0-zh-cn.png)       
        
 调用createVpnConnection接口前，需要先调用startVpnExtensionAbility接口启用VPN功能。
       
@@ -506,7 +506,7 @@ create(config: VpnConfig): Promise<number>
      
 使用config创建一个VPN网络。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Qgryj0boSYabQ89FGu-cuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/GJPCBHX-Q06H0zP_6bGaSA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -657,7 +657,7 @@ protect(socketFd: number): Promise<void>
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | socketFd          | number          | 是          | 指定保护的 socketfd，该文件描述符通过[getSocketFd](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#getsocketfd10-1)获取。        
+          | socketFd          | number          | 是          | 指定保护的 socketfd，该文件描述符通过[getSocketFd()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-socket#getsocketfd10-1)获取。        
              
      
      
@@ -855,7 +855,7 @@ generateVpnId(): Promise<string>
      
 如需使用系统多VPN能力，需调用该接口生成vpnId，配置到VpnConfig中。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/97Bi2cs5RkCksaAi8_L4IQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/OwArV7UqQnKPvIgHD3QonA/caution_3.0-zh-cn.png)       
        
 当前系统多VPN能力仅支持IPv4。
       

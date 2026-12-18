@@ -4,7 +4,7 @@
 # button
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/t4A8naNgTPqpSqnHdmK_hw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/yQApKC0RShGmzPiciTxmZA/note_3.0-zh-cn.png) 
  
  从API version 4开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -27,7 +27,7 @@
 
  | 名称  | 类型  | 默认值  | 必填  | 描述 
   
- | type  | string  | -  | 否  | 
+ | type  | string  | capsule  | 否  | 
 不支持动态修改。默认展示为胶囊型按钮，与标准胶囊按钮不同的是，四边圆角可以通过border-radius分别指定。该属性可选值包括：
  
 - capsule：胶囊型按钮，带圆角按钮，有背景色和文本。
@@ -238,4 +238,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/pZNxNlgiTYCG1fXhRuis8Q/zh-cn_image_0000002834387557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/HBPGwqsgRT-VtHtpuJ5kbA/zh-cn_image_0000002810366330.png)

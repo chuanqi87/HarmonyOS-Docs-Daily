@@ -6,7 +6,7 @@
     
 图片接收类ImageReceiver用于获取组件SurfaceId，接收最新的图片和读取下一张图片，以及释放ImageReceiver实例。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/cE8wYMp5RhKTaGKj3Ta8Gw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/v41Up_HXSyeFlnpiVB_xuw/note_3.0-zh-cn.png)      
       
 Receiver作为消费者，需要有对应的生产者提供数据才能实现完整功能。常见的生产者是相机的拍照流或预览流。ImageReceiver只作为图片的接收方、消费者，在ImageReceiver设置的size、format等属性实际上并不会生效，图片createImageReceiver时传入的参数不产生实际影响。图片属性需要在发送方、生产者进行设置，如在使用[createpreviewoutput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createpreviewoutput)创建相机预览流时配置[profile](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-i#profile)。
      
@@ -112,7 +112,7 @@ function onImageArrival(receiver: image.ImageReceiver) {
      
 通过[image.Component](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-i#component9)解析图片的buffer数据。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/HiNTYDL5Qvm9lMk9G9MXsA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/bQQnx2AaQOmBoVv3a3wbJQ/caution_3.0-zh-cn.png)       
        
 需要确认图像的宽（width）是否与行距（rowStride）一致，如果不一致可参考以下方式一和方式二进行预处理。
       
@@ -122,11 +122,11 @@ function onImageArrival(receiver: image.ImageReceiver) {
      
 ```TypeScript
 // stride与width不一致。
-const dstBufferSize = width * height * 1.5
-const dstArr = new Uint8Array(dstBufferSize)
+const dstBufferSize = width * height * 1.5;
+const dstArr = new Uint8Array(dstBufferSize);
 for (let j = 0; j < height * 1.5; j++) {
-  const srcBuf = new Uint8Array(imgComponent.byteBuffer, j * stride, width)
-  dstArr.set(srcBuf, j * width)
+  const srcBuf = new Uint8Array(imgComponent.byteBuffer, j * stride, width);
+  dstArr.set(srcBuf, j * width);
 }
 let pixelMap = await image.createPixelMap(dstArr.buffer, {
   size: { height: height, width: width },

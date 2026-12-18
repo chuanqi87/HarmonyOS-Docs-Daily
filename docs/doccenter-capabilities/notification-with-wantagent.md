@@ -8,12 +8,12 @@
     
 携带了actionButtons的通知示意图如下。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/7DcXDSYbSl6Y2X_cerRcDA/zh-cn_image_0000002806146510.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BTzBcSYZTTKys8covdtSEw/zh-cn_image_0000002838484977.png)
     
      []()[]()     
 #### 运行机制
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/q-E6Xo9pSt26lvjFwgt0Ag/zh-cn_image_0000002834386269.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/8mn6wgeyTtScmVDcWOQBGQ/zh-cn_image_0000002810365050.png)
     
     
      []()[]()     
@@ -109,7 +109,6 @@ wantAgent.getWantAgent(wantAgentInfo, (err: BusinessError, data: WantAgent) => {
   hilog.info(DOMAIN_NUMBER, TAG, 'Succeeded in getting want agent.');
   wantAgentObj = data;
 
-  // ...
 });
 ```
       
@@ -117,7 +116,7 @@ wantAgent.getWantAgent(wantAgentInfo, (err: BusinessError, data: WantAgent) => {
 -        
 构造NotificationRequest对象，并发布携带WantAgent的通知。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Yedd6gzYSAq2PvGSbngB9g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/P5dEMKqHTQO99nhtj03GZw/note_3.0-zh-cn.png)         
          
           
 -            

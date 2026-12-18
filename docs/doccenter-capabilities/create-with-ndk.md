@@ -6,7 +6,7 @@
 
 下面通过DevEco Studio的NDK工程模板，来演示如何创建一个NDK工程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/MH_6a9OxSVasupmJgva_bA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/hFZ85YfaT9S2AiB--m8TXg/note_3.0-zh-cn.png) 
  
 不同DevEco Studio版本的向导界面、模板默认参数等会有所不同，请根据实际工程需要，创建工程或修改工程参数。
   
@@ -26,7 +26,7 @@
 - 
 根据工程创建向导，选择Native C++工程模板，然后单击Next。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/8MhTixBbQf2oxAp3GaxXIw/zh-cn_image_0000002834466581.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/SlgcYDDjSDOVtF4ASY34Pg/zh-cn_image_0000002810525360.png)
   
 
 - 
@@ -34,4 +34,4 @@
   
 在工程entry/src/main目录下会包含cpp目录，该目录文件的详细介绍请参见[C++工程目录结构](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-project-structure)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/5ySclpvfQDyNKcONrwzjqg/zh-cn_image_0000002806146828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/g5HOdTdqTIeY4DGATRMfLQ/zh-cn_image_0000002838485293.png)

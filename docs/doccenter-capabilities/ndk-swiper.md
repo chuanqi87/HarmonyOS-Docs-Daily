@@ -94,7 +94,7 @@ OH_ArkUI_SwiperIndicator_Dispose(swiperIndicatorStyle);
      
 显示效果如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/8bpWPPpZTjCmH-wRedArUw/zh-cn_image_0000002805985360.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/c4EnHCKzTpaELkQ70DnzmQ/zh-cn_image_0000002838523737.jpg)
     
     
      []()[]()     

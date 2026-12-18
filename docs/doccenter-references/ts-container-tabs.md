@@ -6,7 +6,7 @@
     
 通过页签进行内容视图切换的容器组件，每个页签对应一个内容视图。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/LymRK4wCSZOoEyVUPvQcxQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/nanvRErKTnul2yIbwp5Lng/note_3.0-zh-cn.png)      
       
        
 -         
@@ -25,7 +25,7 @@
      
 仅支持子组件[TabContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent)，以及渲染控制类型[if/else](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-ifelse)和[ForEach](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-rendering-control-foreach)，不建议自定义组件作为子组件。并且if/else和ForEach下也仅支持TabContent作为子组件，不建议自定义组件作为子组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ch3P2ssbTNOvm1ohIbVd0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/EYD9O4xQRUKBG-Pl8T2lSg/note_3.0-zh-cn.png)       
        
 Tabs子组件设置了通用属性[visibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-visibility#visibility)的值为None，或者设置值为Hidden时，对应子组件不显示，但依然会在视窗内占位。
        
@@ -537,7 +537,7 @@ animationMode(mode: Optional<AnimationMode>)
      
 设置点击TabBar页签或调用TabsController的changeIndex接口时切换TabContent的动画形式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/azC__pDQT0qoM-6Ln28vGA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/8P3CMo7HRv-QOoNrFbMmBQ/note_3.0-zh-cn.png)       
        
 此属性不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -711,7 +711,7 @@ barBackgroundBlurStyle(value: BlurStyle)
      
 设置TabBar的背景模糊材质。该接口也可以设置Tabs侧边页签栏的背景模糊样式，具体情况请参考[sidebarBackgroundBlurStyle](#sidebarbackgroundblurstyle)接口的说明。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/v-fFVB22Tvqsywc5iQv-gA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/PKWjScfiT-2w_BCmIeHVRQ/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -795,7 +795,7 @@ edgeEffect(edgeEffect: Optional<EdgeEffect>)
      
 设置边缘滑动效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/B1_9LqSlTYKt7oX3AUJYNw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/eK9_g8pfT22PMzkZEvGjrg/note_3.0-zh-cn.png)       
        
 从API version 17开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -943,7 +943,7 @@ barFloatingStyle(style: Optional<FloatingTabBarStyle>)
      
 设置TabBar悬浮样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/9wYUAuQFSCGiRRJN9OhsQA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/6azj0Fa_TiysWZbl98UsGQ/note_3.0-zh-cn.png)       
        
 悬浮样式可以让TabBar以悬浮的方式显示在Tabs的底部。仅当同时满足属性[barOverlap](#baroverlap10)为true，[vertical](#vertical)为false，[barPosition](#barposition9)为BarPosition.End时，该接口设置才有效。
       
@@ -1009,7 +1009,7 @@ sidebarPosition(position: Optional<BarPosition>)
      
 设置侧边页签栏的位置，未通过该接口设置时，侧边页签栏的位置默认为BarPosition.Start。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/bYX2eSJtRQ6vRC7kiNMCVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Bv7bzl9qRj-4r_I2IY3XPA/note_3.0-zh-cn.png)       
        
 侧边页签栏的位置不受[vertical](#vertical)和[barPosition](#barposition9)属性影响。BarPosition.Start表示侧边页签栏位于Tabs容器的起始侧，当语言方向为LTR时显示在左侧，RTL时显示在右侧；BarPosition.End表示侧边页签栏位于Tabs容器的结束侧，当语言方向为LTR时显示在右侧，RTL时显示在左侧。
       
@@ -1131,7 +1131,7 @@ sidebarSelectedIconColor(value: Optional<ResourceColor>)
      
 设置Tabs侧边页签栏中页签图标的选中态颜色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/h4hlyImQT4qv2gy2V2cuow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/mEi5YJQ2QbyeAXYIh09Bbg/note_3.0-zh-cn.png)       
        
 当页签样式为[BottomTabBarStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#bottomtabbarstyle9)时，其[iconStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#iconstyle12)属性中[TabBarIconStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#tabbariconstyle12对象说明)的selectedColor优先级高于sidebarSelectedIconColor。
       
@@ -1167,7 +1167,7 @@ sidebarSelectedTextColor(value: Optional<ResourceColor>)
      
 设置Tabs侧边页签栏中页签文本的选中态颜色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/MewaXZIKRMKmizHEBFWcBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/A7MtujweSjiUzROE-6hR_g/note_3.0-zh-cn.png)       
        
 当页签样式为[SubTabBarStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#subtabbarstyle9)或[BottomTabBarStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#bottomtabbarstyle9)时（二者作为[tabBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#tabbar18)参数互斥使用），其[labelStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#labelstyle10)属性中[LabelStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#labelstyle10对象说明)的selectedColor优先级高于sidebarSelectedTextColor。
       
@@ -1203,7 +1203,7 @@ sidebarUnselectedIconColor(value: Optional<ResourceColor>)
      
 设置Tabs侧边页签栏中页签图标的非选中态颜色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/gS9HozRTT_mjDUlvFoLr8g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/NMYetrrTQ9ejJ01zRKctsg/note_3.0-zh-cn.png)       
        
 当页签样式为[BottomTabBarStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#bottomtabbarstyle9)时，其[iconStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#iconstyle12)属性中[TabBarIconStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#tabbariconstyle12对象说明)的unselectedColor优先级高于sidebarUnselectedIconColor。
       
@@ -1239,7 +1239,7 @@ sidebarUnselectedTextColor(value: Optional<ResourceColor>)
      
 设置Tabs侧边页签栏中页签文本的非选中态颜色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/2-KgY21iTpWlaBLocLMuTw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/eEBUjOk7SOuFLFwPu0xY3A/note_3.0-zh-cn.png)       
        
 当页签样式为[SubTabBarStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#subtabbarstyle9)或[BottomTabBarStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#bottomtabbarstyle9)时（二者作为[tabBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#tabbar18)参数互斥使用），其[labelStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#labelstyle10)属性中[LabelStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabcontent#labelstyle10对象说明)的unselectedColor优先级高于sidebarUnselectedTextColor。
       
@@ -1305,7 +1305,7 @@ sidebarWidth(value: Optional<Length>)
      
 设置Tabs侧边页签栏的宽度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/P3igGjeOSviEAycqBpUhtw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/uZeRARrGTuWkshFm3wrm7g/note_3.0-zh-cn.png)       
        
         
 - sidebarWidth设置异常值或者undefined时，采用默认240vp的宽度。
@@ -1431,7 +1431,7 @@ sidebarBackgroundColor(value: Optional<ResourceColor>)
      
 设置Tabs侧边页签栏背景颜色。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/pg7t3kxeSnmiUmFT6BWV_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/yAzjpcbhRKaSAPw6HQAejw/note_3.0-zh-cn.png)       
        
         
 - sidebarBackgroundColor设置undefined时，恢复侧边页签栏默认背景颜色。
@@ -1467,7 +1467,7 @@ sidebarBackgroundBlurStyle(value: Optional<BlurStyle>)
      
 设置Tabs侧边页签栏背景模糊样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Ep9ZYk2_T4uwA0nqZikl0w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/NzV8mYmYSX2B8qDTZEfUWw/note_3.0-zh-cn.png)       
        
         
 - 不使用sidebarBackgroundBlurStyle接口或者sidebarBackgroundBlurStyle设置undefined时，没有模糊效果，相当于设置BlurStyle.NONE。
@@ -1503,7 +1503,7 @@ sidebarDivider(value: Optional<DividerStyle>)
      
 设置Tabs侧边页签栏与内容区之间的分割线样式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/XK4NqYaFTgewJ2oO6aQaSA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/86RXNO-0S5qpMW1QqQofHA/note_3.0-zh-cn.png)       
        
         
 - sidebarDivider属性的优先级高于Tabs的[divider](#divider10)属性。
@@ -1743,7 +1743,7 @@ Scrollable模式下不滚动时的页签排布方式。
      
 不同Tabs宽度下TabBar的宽度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/CS8PmOhWQn2WH9m2zpfzVg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/FVARgI1aQa6HVXkrF3MSzw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1913,7 +1913,7 @@ Tabs侧边页签栏搜索框的搜索过滤函数。
      
 Tabs侧边页签栏的搜索选项。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/84jqnwDERD21sHrTl5cUNg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/_xSrLGWSSj2PkP4ayKKDHQ/note_3.0-zh-cn.png)       
        
 页签默认搜索规则：在页签对应的文本信息中查找搜索输入框的内容（忽略大小写），如果能够找到，则认为页签匹配搜索条件，页签会显示；如果找不到则认为不匹配，页签不显示。
       
@@ -2227,7 +2227,7 @@ Tab页签切换后触发的事件。
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/cK4L97IpREOJjS9BZ0pRqQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/pXC63p0bSUmAzQYre-HZoA/note_3.0-zh-cn.png)       
        
 使用自定义页签时，在onChange事件中联动可能会导致滑动页面切换后才执行页签联动，引起自定义页签切换效果延迟。建议在[onAnimationStart](#onanimationstart11)中监听并刷新当前索引，以确保动效能够及时触发。具体实现可参考[示例3](#示例3自定义页签切换联动)。
       
@@ -2371,7 +2371,7 @@ customContentTransition(delegate: TabsCustomContentTransitionCallback)
 - 此属性不支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/xGO5fYeyQEqRuSz8EkLTyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/9pO5cYQ6SiWtUMFUf9tjpg/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -2425,7 +2425,7 @@ TabBar页签获焦后，通过键盘左右方向键等切换新页面时触发�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/t1faI1u6SRC9kAxNqfxhQw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/zB-gqASbQ_WOFA3HD2KVHA/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -2475,7 +2475,7 @@ onSelected(event: Callback<number>)
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/diMuxCpTTd2dUq-eO0jBbQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/8U_j2X-mSWGv_YB7XAvJdg/note_3.0-zh-cn.png)       
        
 onSelected回调中不可通过[TabsOptions](#tabsoptions15)的index设置当前显示页的索引，不可调用TabsController.changeIndex()方法。
       
@@ -2525,7 +2525,7 @@ onUnselected(event: Callback<number>)
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/2vCsyu15SWyM5bUc11EriQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/PYWyj6k3Qkqz5q3xhZH-pw/note_3.0-zh-cn.png)       
        
 onUnselected回调中不可通过TabsOptions的index设置当前显示页的索引，不可调用TabsController.changeIndex()方法。
       
@@ -2875,7 +2875,7 @@ type OnTabsContentDidScrollCallback = (selectedIndex: number, index: number, pos
      
 Tabs滑动时触发的回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/yciV1KexRY6dvC-EFV2Yvg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/KWyKj6qYTYWo79JDy4QLMg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -2969,7 +2969,7 @@ preloadItems(indices: Optional<Array<number>>): Promise<void>
      
 控制Tabs预加载指定子节点。调用该接口后会一次性加载所有指定的子节点，因此为了性能考虑，建议分批加载子节点。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/uLruCSHRRXeLcgHvEPpkKQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/YVMY5x1dREWB8PN97ch3xg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -3037,7 +3037,7 @@ setTabBarTranslate(translate: TranslateOptions): void
      
 设置TabBar的平移距离。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/PVociFOhQpesCwCeon1hYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/LZWz1mtrTcSH0sSjyN3yBg/note_3.0-zh-cn.png)       
        
 当使用[bindTabsToScrollable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#bindtabstoscrollable13)或[bindTabsToNestedScrollable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#bindtabstonestedscrollable13)等接口绑定了Tabs组件和可滚动容器组件后，在滑动可滚动容器组件时，会触发所有与其绑定的Tabs组件的TabBar的显示和隐藏动效，调用setTabBarTranslate接口设置的TabBar平移距离会失效。因此不建议同时使用bindTabsToScrollable、bindTabsToNestedScrollable和setTabBarTranslate接口。
       
@@ -3067,7 +3067,7 @@ setTabBarOpacity(opacity: number): void
      
 设置TabBar的不透明度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/cPwcVwOoSue06EPqNwa3FA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/cL9D7XN-QQGQBE8REpS7AA/note_3.0-zh-cn.png)       
        
 当使用[bindTabsToScrollable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#bindtabstoscrollable13)或[bindTabsToNestedScrollable](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#bindtabstonestedscrollable13)等接口绑定了Tabs组件和可滚动容器组件后，在滑动可滚动容器组件时，会触发所有与其绑定的Tabs组件的TabBar的显示和隐藏动效，调用setTabBarOpacity接口设置的TabBar不透明度会失效。因此不建议同时使用bindTabsToScrollable、bindTabsToNestedScrollable和setTabBarOpacity接口。
       
@@ -3199,7 +3199,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/xcDUUJTDS72BNDlJccgxUw/zh-cn_image_0000002834387001.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/MX74Z7BZThSgSLvZ6yPe2Q/zh-cn_image_0000002810365774.gif)
     
     
      []()[]()     
@@ -3319,7 +3319,7 @@ struct TabsExample6 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/tkQd0LFzTAW0ExPLmHrI5Q/zh-cn_image_0000002805987312.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/5bRrlBDoTkCCvsgxhsO27A/zh-cn_image_0000002838525673.gif)
     
     
      []()[]()     
@@ -3398,7 +3398,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/3WGAf2cHQ3y7shgupg3atg/zh-cn_image_0000002834466999.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/l1WpWS4USkOKOPgfyH1jZQ/zh-cn_image_0000002810525770.gif)
     
     
      []()[]()     
@@ -3510,7 +3510,7 @@ struct TabsDivider1 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/HCP0ZKm5SX-H46Q_fNeJ0Q/zh-cn_image_0000002806147246.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Pn7cZHeRTruftYcaaA-NVg/zh-cn_image_0000002838485703.gif)
     
     
      []()[]()     
@@ -3625,7 +3625,7 @@ struct TabsOpaque {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/_aeaPnQLSaCA-Wk5yKZY8A/zh-cn_image_0000002834387003.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/LLHOUr5sSoGA8greXJhlfg/zh-cn_image_0000002810365776.gif)
     
     
      []()[]()     
@@ -3679,7 +3679,7 @@ struct barHeightTest {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/FatsR-CSS4iA0G0CIqfLEw/zh-cn_image_0000002805987314.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/IX8KeTlrTRKwU1QRfbQzAA/zh-cn_image_0000002838525675.gif)
     
     
      []()[]()     
@@ -3786,7 +3786,7 @@ struct TabsExample5 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/R_u4GGI9S52tAtJ_-w3w_A/zh-cn_image_0000002834467001.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/WxAVNW_yS0u3QbNgjMIdlA/zh-cn_image_0000002810525772.gif)
     
     
      []()[]()     
@@ -3878,7 +3878,7 @@ struct TabsCustomAnimationExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/D94eWEskSnqqCN1AjPKC_A/zh-cn_image_0000002806147248.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/pQa2weSEQZ-j6l0k0alehw/zh-cn_image_0000002838485705.gif)
     
     
      []()[]()     
@@ -3972,7 +3972,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/2vnUqr7AQxmBpTFEAxFJqw/zh-cn_image_0000002834387005.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/3YmazPPkSpqFEtxNj9jkhg/zh-cn_image_0000002810365778.gif)
     
     
      []()[]()     
@@ -4145,7 +4145,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/VcbExay4Ra-ZXUbSJRrg2g/zh-cn_image_0000002805987316.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/Dc_OhE6MQnGi0mi_6I359w/zh-cn_image_0000002838525677.gif)
     
     
      []()[]()     
@@ -4278,7 +4278,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/7HewADdzRHWt1DgTlJwiWQ/zh-cn_image_0000002834467003.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/3p_leBoeRF-7yd9a9DR54A/zh-cn_image_0000002810525774.gif)
     
     
      []()[]()     
@@ -4388,7 +4388,7 @@ struct TabsSwiperExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/AXcdsp8jTt2GHGWQ9z3GrA/zh-cn_image_0000002806147250.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/RovmnulvS8KFqVr6IAamTA/zh-cn_image_0000002838485707.gif)
     
     
      []()[]()     
@@ -4464,7 +4464,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/6wr8qr2FTPKDYu4lLoM_1w/zh-cn_image_0000002834387007.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/3v2v90TgTiGXTyiSwBmdMA/zh-cn_image_0000002810365780.gif)
     
     
      []()[]()     
@@ -4558,7 +4558,7 @@ struct TabsBarModifierExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/aCqKBf4eQX-RfubV5ECx_Q/zh-cn_image_0000002805987318.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/1bdCN2ujR32KX_sPSkvOAg/zh-cn_image_0000002838525679.gif)
     
     
      []()[]()     
@@ -4665,7 +4665,7 @@ struct TabsBarModifierExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/tjU2FnjHQxGCjvHOIgmBEw/zh-cn_image_0000002834467005.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/NIm8QeV_QVK_4KfuwOcdMQ/zh-cn_image_0000002810525776.gif)
     
     
      []()[]()     
@@ -4745,7 +4745,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/kWvuMOOmTFK0gB5YO6i8xg/zh-cn_image_0000002806147252.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/vkCtPrCoQFCapnkJMgVSEQ/zh-cn_image_0000002838485709.gif)
     
     
      []()[]()     
@@ -4877,7 +4877,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/K8ie9dVcRviH6Tt_849LSw/zh-cn_image_0000002834387009.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/F_TnYyidT2W5agrfsTLRtQ/zh-cn_image_0000002810365782.png)
     
     
      []()[]()     
@@ -4936,7 +4936,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/iQEDIvMjQSqkXx_r4JcuVw/zh-cn_image_0000002805987320.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/_sOt3qFvROKIwBx_gZgbqQ/zh-cn_image_0000002838525681.gif)
     
     
      []()[]()     
@@ -5030,7 +5030,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/XDhkAdF5SDuUkg2Q-UWkmA/zh-cn_image_0000002834467007.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/4pfg35hMRdyVYWfABJYKjg/zh-cn_image_0000002810525778.gif)
     
     
      []()[]()     
@@ -5133,7 +5133,7 @@ struct TabsDidScrollExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Um396rvCQ6O8wtEUuQZXmA/zh-cn_image_0000002806147254.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/qrUVjc44QsGVokvPB9oDrw/zh-cn_image_0000002838485711.gif)
     
     
      []()[]()     
@@ -5203,7 +5203,7 @@ struct TabsExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/WTR0iR1mS9K7r1npVagKcA/zh-cn_image_0000002834387011.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/vgwucmawTiOUyKFQ4yHtcg/zh-cn_image_0000002810365784.gif)
     
     
      []()[]()     
@@ -5261,7 +5261,7 @@ struct TabsFloatingStyleExample {
      
 该示例配图为高算力设备强档效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/__uzSZaYTnCkdAOzPdHLYQ/zh-cn_image_0000002805987322.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bKWMb0LoTLO_n9lnnLnfGw/zh-cn_image_0000002838525683.gif)
     
     
      []()[]()     
@@ -5377,7 +5377,7 @@ struct TabsSidebarExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/sSEHGIHOT1C9BYY00T0gww/zh-cn_image_0000002834467009.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/wx51GdKcRwWy2fC88f_7og/zh-cn_image_0000002810525780.gif)
     
     
      []()[]()     
@@ -5447,7 +5447,7 @@ struct TabsSideBarDemo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/3zZQAINdQ3SCc6Oei8Dh5Q/zh-cn_image_0000002806147256.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/WaTcKXDuRLmYGiakST8rCA/zh-cn_image_0000002838485713.gif)
     
     
      []()[]()     
@@ -5527,7 +5527,7 @@ struct TabsSidebarContentStyleExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/5CcFvyyiRbyqFvlgvMyCcw/zh-cn_image_0000002834387013.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/pNs8-HCITGSFUaAa5hUS6g/zh-cn_image_0000002810365786.gif)
     
     
      []()[]()     
@@ -5596,7 +5596,7 @@ struct TabsSidebarDraggableExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/_nF_5DpRTF6aOCvaEhT9Ew/zh-cn_image_0000002805987324.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/xRvMKyIfS4yFXv5Nsu3VYg/zh-cn_image_0000002838525685.gif)
     
     
      []()[]()     
@@ -5673,4 +5673,4 @@ struct TabsSidebarBreakpointExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/28B1IvwrTYahRaHdv5KKYw/zh-cn_image_0000002834467011.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/yc9dMoHITmCd5h5TgQdQMg/zh-cn_image_0000002810525782.gif)

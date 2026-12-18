@@ -93,7 +93,7 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
 -        
 进入CPU Trace。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/hRkXBcIBQs6ZxgJqiIEAxg/zh-cn_image_0000002834465635.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/274bnWIWTIiEpMnH_7HVYw/zh-cn_image_0000002810524424.png)
        
 打开HiSmartPerf工具，进入游戏性能分析的CPU Trace页面。虽然标题是游戏性能分析，但分析场景并不仅限于游戏场景。
       
@@ -101,7 +101,7 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
 -        
 抓取配置。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/L38uzVmmRjCF_6YVuY2IJw/zh-cn_image_0000002806145886.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/dPeWMPxHT2mFB4HPHYrzig/zh-cn_image_0000002838484357.png)
        
 配置项主要有数据文件名、缓存容量、最大文件大小、数据项和采集时间。要抓取系统音频相关的数据项，需要勾选zaudio。采集时间可以按测试场景进行调节，需要注意，测试时长和勾选的数据项数量会影响文件大小，往往需要同步调节。
       
@@ -109,7 +109,7 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
 -        
 开始采集。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/8yMvYgrHRhCPOnrN6Kr3nw/zh-cn_image_0000002834385645.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Ufs4R1WNQVye1LxfNj3s4g/zh-cn_image_0000002810364430.png)
        
 采集完成后将提示文件回传，当文件较大时请耐心等待。
       
@@ -117,7 +117,7 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
 -        
 查看Trace。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/vlb4XtgGTQS2andEsGp2mw/zh-cn_image_0000002805985954.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/k8a17sV1RFKcjgET45Tx-Q/zh-cn_image_0000002838524327.png)
        
 采集时间内的cpu性能分析结果。
       
@@ -125,15 +125,15 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
 -        
 找到音频数据处理线程。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Tg5m7vK-TrqTR2PvfuJWLg/zh-cn_image_0000002834465637.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/waeGbBw6QAqjjrrUP7PClQ/zh-cn_image_0000002810524426.png)
        
 对于音频播放业务，可以通过OnWriteData搜索目标测试应用为系统输入播放数据的位置，进一步分析数据的生产来源的性能情况。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/NftwHQUxQbGvGF8kXXBGyQ/zh-cn_image_0000002806145888.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/NG-u7NeVQU6yNhcUEMT-LQ/zh-cn_image_0000002838484359.png)
        
 Runnable表示线程在等待调度，当存在由于过长的Runnable导致数据未能被及时写入的情况，包括应用自身的数据生产线程，则需要考虑接入音频工作组，以提升线程的优先级并保障CPU资源分配。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bqmO2GU1QKGGj05nxURlDg/zh-cn_image_0000002834385647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/sZdoFp1sTRCgYx_cnjDf-w/zh-cn_image_0000002810364432.png)
        
 在CPU Usage中可以查看每个任务的CPU占用情况。
        

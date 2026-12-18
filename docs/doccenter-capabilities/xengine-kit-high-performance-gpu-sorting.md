@@ -41,7 +41,7 @@ XEngine Kit高性能着色器(High Performance Shaders，HPS)特性提供GPU排�
 -        
 下面是以Vulkan应用程序渲染为例，说明使用高性能GPU排序的主要业务流程
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/6uwzgYsVT6OuBsM57e-vsw/zh-cn_image_0000002806146168.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/ml-Rg8b2T0C39seRg3MLQw/zh-cn_image_0000002838484637.jpg)
       
      
      

@@ -69,7 +69,7 @@
      
 虚拟像素 (virtual pixel) 是一台设备针对应用而言所具有的虚拟尺寸 (区别于屏幕硬件本身的像素单位)。vp 是灵活的单位，它可在任何屏幕上缩放以具有统一的尺寸体量。它提供了一种灵活的方式来适应不同屏幕密度的显示效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/49i-5_g0TdiB_OX__1QfaA/zh-cn_image_0000001748698576.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/e4-OYElXQiSujLDeSP8j8g/zh-cn_image_0000001748698576.png)
      
 使用虚拟像素，使 UI 元素在不同密度的设备上具有一致性大小视觉感受
     
@@ -120,7 +120,7 @@
     
 根据断点系统划分了几种不同的窗口形态范围。通过窗口的宽度及宽高比可以判断当前在哪个断点区间，并切换相对应的应用架构或布局以符合当前窗口交互特征。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Ez92xehQR7m88AvQ620v-g/zh-cn_image_0000002321861782.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/5WPIJl5BRT6nMzxb7fEksw/zh-cn_image_0000002321861782.png)
     
      []()[]()     
 #### 栅格系统
@@ -143,7 +143,7 @@ Columns (栅格)：
      
 Column 是内容的占位元素，其数量决定了内容的布局复杂度，Columns 的宽度在保证 Margins 和 Gutters 符合规范的情况下，根据实际窗口的宽度和 Columns 数量自动计算每一个 Columns 的宽度。不同的窗口容器尺寸匹配不同的 Columns 数量来辅助布局定位。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/7Xn6l4B1QIi1-bHo0boNOA/zh-cn_image_0000001748539692.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/hXrjXnyRQN-7lhIVWl8ymA/zh-cn_image_0000001748539692.jpg)
      
 
     
@@ -158,7 +158,7 @@ Column 是内容的占位元素，其数量决定了内容的布局复杂度，C
     
 840 <= 水平 vp 时：12 Columns 栅格；
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/zqS3uUXmTLWWPL6E6uQ_6A/zh-cn_image_0000002321705998.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/AVZZmfPDSRiim946Jb8LOg/zh-cn_image_0000002321705998.png)
     
 
     
@@ -174,9 +174,9 @@ Column 是内容的占位元素，其数量决定了内容的布局复杂度，C
 - margin=32vp，gutter=20vp，column=12
     
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/czXpPh9GRcWfc5Vaun2PyA/zh-cn_image_0000002321707114.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/dpxOx4HMQ7aXu36c84vgQQ/zh-cn_image_0000002321707114.png)
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/8WSqOzhdQV6OrK_I2GR-aw/zh-cn_image_0000002355625605.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/UmHjojVQTRCqCu1B9IrcLg/zh-cn_image_0000002355625605.png)
     
 栅格最大使用宽度：
     
@@ -195,13 +195,13 @@ Column 是内容的占位元素，其数量决定了内容的布局复杂度，C
      
 基于默认布局规则，手机上需避让顶部信号栏、底部导航条安全区、与两侧margin，有需要时预留键盘占据的空间，考虑安全区的嵌入后能最大化信息的展示效率，使用户感知到应用界面为一个整体。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Y5NAk7CiSfmHxP7-BzFYyw/zh-cn_image_0000002314145688.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/sfZNlaMnSbC2DkAWeJ3YGQ/zh-cn_image_0000002314145688.png)
      
 
      
 当屏幕中包含多个窗口时，如图示窗口高度比例2:1、1:1、与存在悬浮窗的场景，用户难以看清靠近边缘的内容，应考虑在窗口内居中放置主要内容，并避免过于紧凑的界面布局。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/_lcMZP1rRRylVpgblzhLQw/zh-cn_image_0000002318808696.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/BfJMepBMTwKenjmTV7erwQ/zh-cn_image_0000002318808696.png)
      
 
     
@@ -211,13 +211,13 @@ Column 是内容的占位元素，其数量决定了内容的布局复杂度，C
      
 除顶部信号栏与底部导航条以外，需避免将关键信息放置在折叠设备的转轴区（即折痕处），便于悬停态适配，详情请参阅[悬停态](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/foldable-0000002352875141#section183378919119)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/D9RLlfWXQC-g7yDB5OAkow/zh-cn_image_0000002348146349.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/e0ZYv8nnSciuuNFnEBHz-Q/zh-cn_image_0000002348146349.png)
      
 
      
 折叠设备呈展开态并存在多个窗口时，需考虑分屏布局，使关键信息易识别，核心操作易于使用。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/KtufADjfTBKjxEEwWGphjA/zh-cn_image_0000002352763377.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/inF4lBWsQIORMli4TY0UyQ/zh-cn_image_0000002352763377.png)
      
 
     
@@ -227,13 +227,13 @@ Column 是内容的占位元素，其数量决定了内容的布局复杂度，C
      
 平板基础布局需避让顶部信号栏、底部导航条安全区、与两侧margin（根据断点规则计算）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Qcl7aVT0S4-TEXHQI_1YLA/zh-cn_image_0000002352769325.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/jdtTYqCDRT-Qlsk8cQQw_w/zh-cn_image_0000002352769325.png)
      
 
      
 平板布局应额外考虑横排状态下窗口宽度比例1:2，1:1，与2:1分屏浏览的情况。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/j7XA4vpxQZSbpYI9SkFLRA/zh-cn_image_0000002318853572.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/AQlptKbmSJyWGMNQUwMxZA/zh-cn_image_0000002318853572.png)
      
 
     
@@ -243,9 +243,9 @@ Column 是内容的占位元素，其数量决定了内容的布局复杂度，C
      
 智能穿戴产品的信息布局需要根据设备为圆表或方表，以及当前应用的实际内容进行设计。避让水平屏幕边缘间距的同时，在不同的界面架构中，需要考量垂直布局额外进行避让，详情请见[间隔参数](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/spacing-parameters-0000002202912577)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Gz5rcYq2QWKFK215AM3KPQ/zh-cn_image_0000002314150244.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/J4lrKzU6R6-G5julM4ZbEw/zh-cn_image_0000002314150244.png)
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/59N4ZB2tRA6bjIP1IWSZtg/zh-cn_image_0000002354011893.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/U3pqQ5OnTPWFL2_dyiKw3w/zh-cn_image_0000002354011893.png)
      
 
     
@@ -259,115 +259,115 @@ Column 是内容的占位元素，其数量决定了内容的布局复杂度，C
                
           |           
 机型
-          |           
+                   |           
 尺寸px
-          |           
+                   |           
 尺寸vp
-        
+                 
         
           |           
 Mate 60
-          |           
+                   |           
 1216x2688
-          |           
+                   |           
 374x826
-        
+                 
         
           |           
 Mate 60 Pro
-          |           
+                   |           
 1260x2720
-          |           
+                   |           
 388x836
-        
+                 
         
           |           
 Mate 70
-          |           
+                   |           
 1216x2688
-          |           
+                   |           
 374x826
-        
+                 
         
           |           
 Mate 70 Pro
-          |           
+                   |           
 1316x2832
-          |           
+                   |           
 376x810
-        
+                 
         
           |           
 Mate 80 / Mate 80 Pro
-          |           
+                   |           
 1280x2832
-          |           
+                   |           
 366x809
-        
+                 
         
           |           
 Mate 80 Pro Max
-          |           
+                   |           
 1320x2848
-          |           
+                   |           
 377x814
-        
+                 
         
           |           
 Pura 70
-          |           
+                   |           
 1256x2760
-          |           
+                   |           
 372x818
-        
+                 
         
           |           
 Pura 70 Pro
-          |           
+                   |           
 1260x2844
-          |           
+                   |           
 373x843
-        
+                 
         
           |           
 Pura 80
-          |           
+                   |           
 1256x2760
-          |           
+                   |           
 359x789
-        
+                 
         
           |           
 Pura 80 Pro
-          |           
+                   |           
 1276x2848
-          |           
+                   |           
 365x814
-        
+                 
         
           |           
 Pura 90
-          |           
+                   |           
 1320x2856
-          |           
+                   |           
 377x816
-        
+                 
         
           |           
 Pura 90 Pro
-          |           
+                   |           
 1256x2760
-          |           
+                   |           
 359x789
-        
+                 
         
           |           
 Pura 90 Pro Max
-          |           
+                   |           
 1308x2880
-          |           
+                   |           
 374x823
-        
+                 
              
      
      
@@ -377,83 +377,83 @@ Pura 90 Pro Max
                
           |           
 机型
-          |           
+                   |           
 尺寸px
-          |           
+                   |           
 尺寸vp
-        
+                 
         
           |           
 Mate X5
-          |           
+                   |           
 1080x2504
-          |           
+                   |           
 346x802
-        
+                 
         
           |           
 Mate X5-展开
-          |           
+                   |           
 2224x2496
-          |           
+                   |           
 712x798
-        
+                 
         
           |           
 Mate X6
-          |           
+                   |           
 1080x2440
-          |           
+                   |           
 360x813
-        
+                 
         
           |           
 Mate X6-展开
-          |           
+                   |           
 2240x2440
-          |           
+                   |           
 747x813
-        
+                 
         
           |           
 Mate X7
-          |           
+                   |           
 1080x2444
-          |           
+                   |           
 360x815
-        
+                 
         
           |           
 Mate X7-展开
-          |           
+                   |           
 2210x2416
-          |           
+                   |           
 737x805
-        
+                 
         
           |           
 Mate XT/XTs
-          |           
+                   |           
 1008x2232
-          |           
+                   |           
 350x776
-        
+                 
         
           |           
 Mate XT/XTs-双折展开
-          |           
+                   |           
 2048x2232
-          |           
+                   |           
 712x776
-        
+                 
         
           |           
 Mate XT/XTs-三折展开
-          |           
+                   |           
 3184x2232
-          |           
+                   |           
 1108x776
-        
+                 
              
      
      
@@ -463,43 +463,43 @@ Mate XT/XTs-三折展开
                
           |           
 机型
-          |           
+                   |           
 尺寸px
-          |           
+                   |           
 尺寸vp
-        
+                 
         
           |           
 Pura X
-          |           
+                   |           
 980x980
-          |           
+                   |           
 326x326
-        
+                 
         
           |           
 Pura X-展开
-          |           
+                   |           
 1320x2120
-          |           
+                   |           
 440x706
-        
+                 
         
           |           
 Pura X Max
-          |           
+                   |           
 1264x1848
-          |           
+                   |           
 460x672
-        
+                 
         
           |           
 Pura X Max-展开
-          |           
+                   |           
 2584x1828
-          |           
+                   |           
 940x665
-        
+                 
              
      
      
@@ -509,35 +509,35 @@ Pura X Max-展开
                
           |           
 机型
-          |           
+                   |           
 尺寸px
-          |           
+                   |           
 尺寸vp
-        
+                 
         
           |           
 MatePad Mini
-          |           
+                   |           
 2560x1600
-          |           
+                   |           
 1078x674
-        
+                 
         
           |           
 MatePad
-          |           
+                   |           
 2560x1600
-          |           
+                   |           
 1280x800
-        
+                 
         
           |           
 MatePad Pro
-          |           
+                   |           
 2880x1920
-          |           
+                   |           
 1440x960
-        
+                 
              
      
      
@@ -547,35 +547,35 @@ MatePad Pro
                
           |           
 机型
-          |           
+                   |           
 尺寸px
-          |           
+                   |           
 尺寸vp
-        
+                 
         
           |           
 MateBook Pro
-          |           
+                   |           
 2080x3120
-          |           
+                   |           
 1094x1642
-        
+                 
         
           |           
 MateBook Fold
-          |           
+                   |           
 1648x2472
-          |           
+                   |           
 916x1374
-        
+                 
         
           |           
 MateBook Fold-展开
-          |           
+                   |           
 3296x2472
-          |           
+                   |           
 1832x1374
-        
+                 
              
      
      
@@ -585,23 +585,23 @@ MateBook Fold-展开
                
           |           
 机型
-          |           
+                   |           
 尺寸px
-          |           
+                   |           
 尺寸vp
-        
+                 
         
           |           
 圆表
-          |           
+                   |           
 466x466
-          |           
+                   |           
 233x233
-        
+                 
         
           |           
 方表
-          |           
+                   |           
 408x480
-          |           
+                   |           
 204x240

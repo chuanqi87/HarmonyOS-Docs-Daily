@@ -6,11 +6,17 @@
     
 一种基于键值对存储的非线性数据结构，能够高效地通过唯一键来存取对应的值。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/v5Ynow6bRsSQm3anZViehQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/5wkXAu2iQXyW_0qz0bDj4g/note_3.0-zh-cn.png)      
       
+       
+-         
 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-      
+       
+       
+-         
 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+       
+      
      
     
     
@@ -716,9 +722,9 @@ containsValue(value: V): boolean
      
 起始版本： 26.0.1
      
-模型约束：此接口仅可在Stage模型下使用。
+模型约束： 此接口仅可在Stage模型下使用。
      
-元服务API：从API版本26.0.1开始，该接口支持在元服务中使用。
+元服务API： 从API版本26.0.1开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -778,7 +784,7 @@ put(key: K, value: V): V | undefined
      
 将指定键与指定值关联到当前Map中。如果键已存在，则使用新值覆盖旧值并返回旧值；如果键不存在，则新增键值对并返回undefined。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/oAyUm5HrTxKzINuQu05eQQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/XUQZ4iIeTb2qFzZQf9qT3w/note_3.0-zh-cn.png)       
        
 返回undefined时无法直接区分是键不存在还是键存在但值为undefined，可在使用本接口前先使用[has](#has)接口判断键是否存在，进而区分返回的undefined所属情况。
       
@@ -786,9 +792,9 @@ put(key: K, value: V): V | undefined
      
 起始版本： 26.0.1
      
-模型约束：此接口仅可在Stage模型下使用。
+模型约束： 此接口仅可在Stage模型下使用。
      
-元服务API：从API版本26.0.1开始，该接口支持在元服务中使用。
+元服务API： 从API版本26.0.1开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -855,9 +861,9 @@ putAll(from: Map<K, V>): void
      
 起始版本： 26.0.1
      
-模型约束：此接口仅可在Stage模型下使用。
+模型约束： 此接口仅可在Stage模型下使用。
      
-元服务API：从API版本26.0.1开始，该接口支持在元服务中使用。
+元服务API： 从API版本26.0.1开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -915,9 +921,9 @@ putAll(from: ReadonlyMap<K, V>): void
      
 起始版本： 26.0.1
      
-模型约束：此接口仅可在Stage模型下使用。
+模型约束： 此接口仅可在Stage模型下使用。
      
-元服务API：从API版本26.0.1开始，该接口支持在元服务中使用。
+元服务API： 从API版本26.0.1开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -972,7 +978,7 @@ remove(key: K): V | undefined
      
 从该Map中删除指定键及其对应的值，并返回与该键关联的先前值。如果键不存在，则返回undefined。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/dALoKMNGSd6rD43BGpBlDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/OvW99zuUSFODZkjW-8VkSQ/note_3.0-zh-cn.png)       
        
 返回undefined时无法直接区分是键不存在还是键存在但值为undefined，可在使用本接口前先使用[has](#has)接口判断键是否存在，进而区分返回的undefined所属情况。
       
@@ -980,9 +986,9 @@ remove(key: K): V | undefined
      
 起始版本： 26.0.1
      
-模型约束：此接口仅可在Stage模型下使用。
+模型约束： 此接口仅可在Stage模型下使用。
      
-元服务API：从API版本26.0.1开始，该接口支持在元服务中使用。
+元服务API： 从API版本26.0.1开始，该接口支持在元服务中使用。
      
 系统能力： SystemCapability.Utils.Lang
      
@@ -1046,7 +1052,7 @@ console.info("myMap.remove(1) == undefined is " + (ret === undefined)); // true�
      
 返回一个迭代器，迭代器包含Map中每个元素的键值对。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/tdUJeB50Q32j9CEf7yhHFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/-zL4GW7QRKew0Db3qQZC0Q/note_3.0-zh-cn.png)       
        
 本接口不支持在.ets文件中使用。
       

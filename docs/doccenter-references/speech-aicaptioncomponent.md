@@ -104,7 +104,7 @@ struct Index {
  
 组件如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/KYVcHETYT8ml93qipKeIAQ/zh-cn_image_0000002806148548.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ARhExqU9S5a8EFMq7xMquA/zh-cn_image_0000002838486999.png)
  
   
 []()[]()
@@ -293,7 +293,7 @@ writeAudio(audioData: AudioData): void
 
  | 错误码ID  | 错误信息 
   
- | 401  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. 
+ | 401  | Parameter error. 
  
  | 1012900012  | Audio recognition failed. 
   
@@ -378,7 +378,7 @@ try {
  | data  | Uint8Array  | 否  | 否  | 
 音频数据。
  
-当前仅支持音频数据长度为640字节或1280字节。 建议每次发送音频调用间隔为20ms（传输音频长度为640字节）或40ms（传输音频长度为1280字节）。
+当前仅支持音频数据长度为640~1280个字节。 建议每次发送音频调用间隔为20ms（传输音频长度为640字节）或40ms（传输音频长度为1280字节）。
   
   
  

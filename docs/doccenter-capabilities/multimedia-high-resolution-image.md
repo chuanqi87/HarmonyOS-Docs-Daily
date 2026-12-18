@@ -225,7 +225,7 @@ function getImageMimeType(filePath: string): string {
 target_link_libraries(entry PUBLIC libimage_source.so libimage_common.so)
 ```
      
-```cpp
+```
 #include <cstdlib>
 #include <cstring>
 #include <multimedia/image_framework/image/image_source_native.h>
@@ -333,7 +333,7 @@ function isHighPixelImage(fd: number): boolean {
 target_link_libraries(entry PUBLIC libimage_source.so)
 ```
      
-```cpp
+```
 #include <cstdint>
 #include <multimedia/image_framework/image/image_common.h>
 #include <multimedia/image_framework/image/image_source_native.h>

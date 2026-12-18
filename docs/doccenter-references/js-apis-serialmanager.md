@@ -8,7 +8,7 @@
     
 典型使用流程：
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/c8xZ5rKhSZyRGpD5Y_2_IA/zh-cn_image_0000002806148162.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/QqsHD1jwTCGjH40W_kOJxw/zh-cn_image_0000002838486615.png)
     
 使用场景：
     
@@ -20,7 +20,7 @@
 - 串口外设数据交互：与串口外设进行数据通信，如打印机、扫描仪、调制解调器等设备的数据收发
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jLTtubq4RPqlQnAAKAEl1g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/0g08uDdGTQqTCAGwU4fxrw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 19开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -55,7 +55,7 @@ getPortList(): Readonly<SerialPort>[]
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/_OjO3MESTCaMdETodjvQsg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/MgdjaOTrRmOSywGTCzVQgA/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用getPortList接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -132,7 +132,7 @@ hasSerialRight(portId: number): boolean
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/g8SmFg0QRTSVyUhlINcqgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/o4eq_dZbSkK43DcT9rGuxw/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用hasSerialRight接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -217,7 +217,7 @@ requestSerialRight(portId: number): Promise<boolean>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/oy_jPkY7RJO9NJEhdsl2Rg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/QPRblF87SlS3GwBXJdgGDw/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用requestSerialRight接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -312,7 +312,7 @@ open(portId: number): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/BDVxoJKlTrWzx4JnxOtUTg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/PSbPebOLTA6WpAtnAtWuFw/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用open接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -425,7 +425,7 @@ getAttribute(portId: number): Readonly<SerialAttribute>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Jt7bOCGPQ-GdRK6Uf6ej-g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/8FcFkIfvTJugX66J-rSYUQ/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用getAttribute接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -543,7 +543,7 @@ setAttribute(portId: number, attribute: SerialAttribute): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/kvGILzRRSoqMArpFIto9Tw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/MbmyUUTNQouNEXDb3_WmXA/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用setAttribute接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -679,7 +679,7 @@ read(portId: number, buffer: Uint8Array, timeout?: number): Promise<number>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/RnhpozOfQ-69I0WMBAu7PQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/9vwCYNsjReimTLRHhV4yrA/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用read接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -812,7 +812,7 @@ readSync(portId: number, buffer: Uint8Array, timeout?: number): number
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/9tVv9MuETh6zzOHXSgL9xA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/rYBb2jyIRWmYHgClZeENeQ/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用readSync接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -943,7 +943,7 @@ write(portId: number, buffer: Uint8Array, timeout?: number): Promise<number>
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/6q-IgP-vQQO3Hz_g4L-aCQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/0fOV4NOwTi6BKgUA3UaSKA/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用write接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -1076,7 +1076,7 @@ writeSync(portId: number, buffer: Uint8Array, timeout?: number): number
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/GopOX_GQQ_KNL2v-SI_60A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/knP4_P6rRdu3IgqE4l52_w/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用writeSync接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -1197,7 +1197,7 @@ close(portId: number): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/aKjkIPv1SLSXZxr1FC6yzg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/SI01w3CrRn2CuFpcJRFegA/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用close接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       
@@ -1309,7 +1309,7 @@ cancelSerialRight(portId: number): void
      
 示例：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/vKe7Oap5QPOQ0WASdRjalw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/kG5Xv4i4RUul604eUYKGwg/note_3.0-zh-cn.png)       
        
 以下示例代码只是调用cancelSerialRight接口的必要流程，需要放入具体的方法中执行。实际调用时，设备开发者需要遵循设备相关协议进行调用。
       

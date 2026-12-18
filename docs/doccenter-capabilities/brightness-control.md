@@ -21,7 +21,7 @@
        
 开发者可根据当前页面的展示需求，对窗口亮度单独进行调节，以优化当前应用内的显示效果。可以通过调用[setWindowBrightness()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowbrightness9-1)接口设置主窗口的窗口亮度。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/I1tgJkqLQ9-rg6CeVEm31Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/0JW3c52GTRa3FzW-lGhvKA/note_3.0-zh-cn.png)         
          
 当使用[setWindowBrightness()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowbrightness9-1)接口设置主窗口的窗口亮度时：
          
@@ -55,7 +55,7 @@
      
 当窗口退到后台时，系统会自动释放该窗口持有的常亮锁。对于视频播放类应用，当音频流或视频流中断一段时间后，例如暂停、网络卡顿等场景，系统也会自动释放常亮锁。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/GkFsvoYCRFyOrvOXddPnZQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/O62NeRVkR-2t88AFrUE7Sg/note_3.0-zh-cn.png)       
        
 此类场景下长时间保持屏幕常亮，可能增加设备功耗并影响续航。建议结合业务需要合理控制常亮时长，以保障用户体验。
       
@@ -203,5 +203,191 @@ struct Index {
     .padding(20)
     .alignItems(HorizontalAlign.Start)
   }
+}
+```
+    
+    
+     []()[]()     
+#### 实践案例
+    
+    
+     []()[]()     
+#### [h2]视频播放页面亮度调节
+     
+视频播放场景，支持用户在视频页调节屏幕亮度，调整完亮度退出页面后其他页面仍为系统亮度，再次进入视频页，屏幕亮度会自动恢复成页面之前保存的亮度。
+     
+      
+-        
+维护页面与亮度的映射关系，初始化其他页面的亮度映射值。
+       
+```TypeScript
+private static brightnessMap: Map<string, number> =
+  new Map([[Constants.NAV_DESTINATION_DEFAULT, this.DEFAULT_BRIGHTNESS],
+    [Constants.NAV_DESTINATION_ITEM_PAY_CODE, this.MAX_BRIGHTNESS]]);
+```
+      
+      
+-        
+在视频播放器组件上添加滑动组件Slider。
+       
+```TypeScript
+build() {
+  Stack({ alignContent: Alignment.BottomStart }) {
+    this.videoContent()
+    this.videoControlsBar()
+  }
+  .width(Constants.FULL_PERCENT)
+  .aspectRatio(this.isSideBySide ? Constants.VIDEO_ASPECT_RATIO : undefined)
+  .height(this.isSideBySide ? undefined : this.videoHeight)
+}
+```
+      
+      
+-        
+通过滑动组件调节屏幕亮度，并将调节的亮度值缓存。
+       
+```TypeScript
+/**
+ * Video playback page brightness adjustment execution function
+ *
+ * @param brightness Brightness value
+ */
+public static updateVideoBrightness(brightness: number): void {
+  BrightnessUtil.setBrightness(brightness, Constants.SET_BRIGHTNESS_SLIDE);
+  BrightnessUtil.brightnessMap.set(Constants.NAV_DESTINATION_ITEM_VIDEO, brightness);
+}
+```
+      
+      
+-        
+返回首页，恢复屏幕默认亮度，重新进入视频播放页，恢复最后一次在视频播放页设置的亮度。
+       
+```TypeScript
+// Switch and listen to the routing page, and set the brightness of the cached page.
+private navDestinationUpdateCallBack: Callback<NavDestinationInfo> = (info: NavDestinationInfo): void => {
+  switch (info.state) {
+    case uiObserver.NavDestinationState.ON_SHOWN:
+      BrightnessUtil.setBrightness(info.name as string, Constants.SET_BRIGHTNESS_CLICK);
+      BrightnessUtil.setStateBarContentColor(info.name as string, '#FFFFFF');
+      break;
+    case uiObserver.NavDestinationState.ON_HIDDEN:
+    case uiObserver.NavDestinationState.ON_BACKPRESS:
+      BrightnessUtil.setBrightness(Constants.NAV_DESTINATION_DEFAULT, Constants.SET_BRIGHTNESS_CLICK);
+      BrightnessUtil.setStateBarContentColor(info.name as string, '#000000');
+      break;
+    default:
+      break;
+  }
+};
+
+public registerNavigationListener(): void {
+  uiObserver.on('navDestinationUpdate', this.navDestinationUpdateCallBack);
+}
+
+public unregisterNavigationListener(): void {
+  uiObserver.off('navDestinationUpdate', this.navDestinationUpdateCallBack);
+}
+```
+      
+     
+    
+    
+     []()[]()     
+#### [h2]视频播放时页面常亮设置
+     
+视频播放场景，在视频播放期间，即使用户没有屏幕交互操作，也希望保持屏幕常亮，直至视频播放完成或退出视频播放页。
+     
+      
+-        
+视频播放时保持屏幕常亮，暂停或退出页面，取消屏幕常亮。
+       
+```TypeScript
+Video({
+  src: $rawfile('video1.mp4'),
+  previewUri: $r('app.media.img_preview'),
+})
+  .loop(true)
+  .width(Constants.FULL_PERCENT)
+  .height(Constants.FULL_PERCENT)
+  .onStart(() => {
+    this.brightnessViewModel.setWindowKeepScreenState(true);
+  })
+  .onPause(() => {
+    this.brightnessViewModel.setWindowKeepScreenState(false);
+  })
+```
+      
+      
+-        
+使用[setWindowKeepScreenOn()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowkeepscreenon9)接口设置屏幕常亮。
+       
+```TypeScript
+/**
+ * Keep screen brightness
+ *
+ * @param isKeepOn true: keep; false: cancel keep
+ */
+public static setWindowKeepScreenState(isKeepOn: boolean): void {
+  try {
+    BrightnessUtil.windowClass?.setWindowKeepScreenOn(isKeepOn, (err: BusinessError) => {
+      const errCode: number = err.code;
+      if (errCode) {
+        hilog.error(0x0000, TAG, `Failed set window keep screen state, errorCode: ${err.code}`);
+        return;
+      }
+      hilog.info(0x0000, TAG, `Success set window keep screen state`);
+    });
+  } catch (err) {
+    hilog.error(0x0000, TAG, `Failed set window keep screen state, errorCode: ${err.code}`);
+  }
+}
+```
+      
+     
+    
+    
+     []()[]()     
+#### [h2]付款码页面高亮设置
+     
+一些包含支付功能的应用，用户进入付款码页面，应用自动设置屏幕最高亮度，退出付款码页面，恢复屏幕默认亮度。
+     
+      
+-        
+内存中维护一个页面与亮度的映射关系。
+       
+```TypeScript
+private static brightnessMap: Map<string, number> =
+  new Map([[Constants.NAV_DESTINATION_DEFAULT, this.DEFAULT_BRIGHTNESS],
+    [Constants.NAV_DESTINATION_ITEM_PAY_CODE, this.MAX_BRIGHTNESS]]);
+```
+      
+      
+-        
+监听页面切换事件，进入付款码页面，设置高亮，返回首页，恢复屏幕默认亮度。
+       
+```TypeScript
+// Switch and listen to the routing page, and set the brightness of the cached page.
+private navDestinationUpdateCallBack: Callback<NavDestinationInfo> = (info: NavDestinationInfo): void => {
+  switch (info.state) {
+    case uiObserver.NavDestinationState.ON_SHOWN:
+      BrightnessUtil.setBrightness(info.name as string, Constants.SET_BRIGHTNESS_CLICK);
+      BrightnessUtil.setStateBarContentColor(info.name as string, '#FFFFFF');
+      break;
+    case uiObserver.NavDestinationState.ON_HIDDEN:
+    case uiObserver.NavDestinationState.ON_BACKPRESS:
+      BrightnessUtil.setBrightness(Constants.NAV_DESTINATION_DEFAULT, Constants.SET_BRIGHTNESS_CLICK);
+      BrightnessUtil.setStateBarContentColor(info.name as string, '#000000');
+      break;
+    default:
+      break;
+  }
+};
+
+public registerNavigationListener(): void {
+  uiObserver.on('navDestinationUpdate', this.navDestinationUpdateCallBack);
+}
+
+public unregisterNavigationListener(): void {
+  uiObserver.off('navDestinationUpdate', this.navDestinationUpdateCallBack);
 }
 ```

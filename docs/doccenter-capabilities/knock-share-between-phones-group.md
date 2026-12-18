@@ -11,11 +11,11 @@
      
 图1 横屏应用示例
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/1zP7F7hYS1aPf-wSxZzqww/zh-cn_image_0000002805986718.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Odb-38E5QravAQrZJpycxw/zh-cn_image_0000002838525085.png)
      
 图2 竖屏应用示例
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/kCDU_c_JTTOiISXWON1eZQ/zh-cn_image_0000002834466401.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/U8oXoiRtS0mvP14K1DquXg/zh-cn_image_0000002810525182.png)
     
     
      []()[]()     

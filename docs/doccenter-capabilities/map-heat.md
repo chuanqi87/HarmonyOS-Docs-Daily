@@ -11,7 +11,7 @@
      
 6.0.0(20)开始，支持热力图功能。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/q3okPV4uREybMIfrPfUCJQ/zh-cn_image_0000002806146492.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VPZ50KZuSe-m9vwchQ-xgA/zh-cn_image_0000002838484959.jpg)
     
     
      []()[]()     

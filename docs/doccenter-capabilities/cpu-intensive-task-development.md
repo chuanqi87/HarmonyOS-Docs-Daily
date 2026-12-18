@@ -98,7 +98,7 @@ struct Index {
 -        
 DevEco Studio提供了Worker创建的模板，创建一个Worker线程，例如命名为“MyWorker1”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/c3BlrfKyRY6ofTjdEfWT2w/zh-cn_image_0000002806144482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/vRz2iHXyS3KeskUl-jAAxA/zh-cn_image_0000002810523016.png)
       
       
 -        

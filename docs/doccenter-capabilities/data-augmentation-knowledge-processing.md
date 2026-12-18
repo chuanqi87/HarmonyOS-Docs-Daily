@@ -501,7 +501,9 @@ FileParserHandler → SplitTextHandler → TextEmbeddingHandler → ImageEmbeddi
             | mailAnalysisProcess            | 是            |             
 邮件分析参数，用于设置邮件分析参数配置，配置对应字段后，对应的子字段内部的内容均为必填，不允许部分配置。
             
-典型示例形如："mailAnalysisProcess": { "outputTableName": "mail_ai_insights", "inputFields": { "subject": "subject", "content": "content", "received_date": "received_date" }, "outputFields": { "summary": "summary", "todo": "todo", "classification": "classification" } }
+典型示例形如：
+            
+"mailAnalysisProcess": { "outputTableName": "mail_ai_insights", "inputFields": { "subject": "subject", "content": "content", "received_date": "received_date" }, "outputFields": { "summary": "summary", "todo": "todo", "classification": "classification" } }
             
 字段说明
             
@@ -527,7 +529,9 @@ FileParserHandler → SplitTextHandler → TextEmbeddingHandler → ImageEmbeddi
             
 - 邮件摘要：摘要文本，例如：本周三下午3点召开项目进度同步会议，汇报各模块开发进度，明确问题与方向，了解模块推进情况，组织风险讨论，明确责任人及时限，安排下周工作计划，优化资源配置，确保资金合理使用。
             
-- 邮件待办：json字符串，例如{"todo_list":[{"content":"参加本周三下午3点的项目进度同步会议","end_time":"","start_time":"2026-04-19 15:00:00"}]}，时间格式YYYY-MM-DD HH:MM:SS(24小时制)，无时间时start_time或end_time为空字符串。如未提取到待办，则分析结果为空字符串。可能会提取出不止一个待办，即todo_list的元素数量超过1个。
+- 邮件待办：json字符串，例如
+            
+{"todo_list":[{"content":"参加本周三下午3点的项目进度同步会议", "end_time":"", "start_time":"2026-04-19 15:00:00"}]}，时间格式YYYY-MM-DD HH:MM:SS(24小时制)，无时间时start_time或end_time为空字符串。如未提取到待办，则分析结果为空字符串。可能会提取出不止一个待办，即todo_list的元素数量超过1个。
             
 - 邮件分类：分类结果必须是预定义类别的字符串之一：投诉、决策、审批、求助、待办、进展报告、其他。类别数量和种类均不支持自定义，但接口调用方可以自行选择在界面展示哪些类别。
                      
@@ -540,7 +544,7 @@ FileParserHandler → SplitTextHandler → TextEmbeddingHandler → ImageEmbeddi
        
 schema示例中inline_files列配置的type为Json，且其path字段为指向uri的路径表达式，那么知识加工会去数据库中的inline_files字段解析uri对应的值作为文件路径。插入数据的SQL语句inline_files列的值应配置为示例代码中所示的文件路径的对象数组形式。加工时会根据获取的文件路径进行知识构建。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/lOCNuteUT-G3aSmSOTXpww/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/v3q1I_3sSme7BojjsKvDvg/caution_3.0-zh-cn.png)         
          
           
 -            

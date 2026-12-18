@@ -4,7 +4,7 @@
 # 数字人民币支付场景
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/_xIK6uhXRQ2iHCegPHdEkQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/EnjJWLl5R2WR1mzkqk1OCg/note_3.0-zh-cn.png)      
       
        
 -         
@@ -29,7 +29,7 @@
      
 数字人民币收银台展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Dj-WKd_FRNKRgZasdND_0Q/zh-cn_image_0000002834466295.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/ylpD6lrTQB-YQSE3EN4qOQ/zh-cn_image_0000002810525076.png)
     
     
      []()[]()     
@@ -57,7 +57,7 @@
      
 开发者接入数字人民币支付服务，可以快速实现应用的数字人民币支付能力。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/vGA7KfiSTLqmmbLyjMQQAQ/zh-cn_image_0000002806146542.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/wX0qbNMcTA2cG4nugjy2rg/zh-cn_image_0000002838485009.png)
      
       
 -        
@@ -201,7 +201,7 @@ struct Index {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/jz502iBAT3G-i2O9q_yKCg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/X0allk2IS1G85vtQaqgltw/note_3.0-zh-cn.png)       
        
         
 -          

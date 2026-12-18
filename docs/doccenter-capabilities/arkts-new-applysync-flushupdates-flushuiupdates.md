@@ -6,7 +6,7 @@
     
 为了实现状态管理V2与[animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)等动效的同步刷新，开发者可以使用[applySync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#applysync22)、[flushUpdates](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#flushupdates22)或[flushUIUpdates](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-statemanagement#flushuiupdates22)接口。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/KiQTK557TWGsecgOa98n4A/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/18T0mO-yRWCglZtQ0qRBpw/note_3.0-zh-cn.png)      
       
 从API version 22开始，开发者可以使用UIUtils中的applySync、flushUpdates和flushUIUpdates接口实现状态管理V2的同步标脏。
      
@@ -80,7 +80,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/uKy0JCJxQ2W-PxELaUwVpA/zh-cn_image_0000002806144696.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Ni3-g1WNQ3WTEUWSqUvI1Q/zh-cn_image_0000002810523228.gif)
       
       
 -        
@@ -134,7 +134,7 @@ struct Index {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/R-XzmFtSToyTc2YYegRcxg/zh-cn_image_0000002806144696.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/xiODYGgUQ0KEk7mQg1TxKQ/zh-cn_image_0000002810523228.gif)
       
       
 -        
@@ -429,7 +429,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/R5MIQJYJRMmsjlb4G3RWGQ/zh-cn_image_0000002834384455.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/14OMjejISAiylz64NtBdjA/zh-cn_image_0000002838483163.gif)
     
     
      []()[]()     
@@ -505,4 +505,4 @@ struct PageBExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/gwGDzFhfQz6BfghGj31OaQ/zh-cn_image_0000002805984762.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/EhZ-Hyb9RZqNIzJ5z5-Czw/zh-cn_image_0000002810363236.gif)

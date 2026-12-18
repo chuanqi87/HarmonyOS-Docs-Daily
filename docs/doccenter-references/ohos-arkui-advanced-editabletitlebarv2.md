@@ -8,7 +8,7 @@
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以通过该组件更灵活地控制编辑型标题栏的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/AGOteREsSWqPvZpHNNDMEw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/dS1ZJL9iSoCeAnyzAGO5eA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -45,7 +45,7 @@ EditableTitleBarV2({leftIcon?: EditableLeftIconV2, title: ResourceStr | Editable
      
 编辑型标题栏，适用于多选界面或内容编辑界面，一般采取左叉右勾的形式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/015XOuHrRNumO-qoNsJahA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/rA95YZY2TlmlX1CC57bLxQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -991,7 +991,7 @@ struct EditableTitleBarV2Demo01 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/gKrlSRHaRGu7ZPI4DqSYNg/zh-cn_image_0000002834387461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/1tQP0zs1Sk-hxISqEK8A5A/zh-cn_image_0000002810366234.png)
     
     
      []()[]()     
@@ -1142,7 +1142,7 @@ struct EditableTitleBarV2Demo02 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/fCwD2PYJTV6x6g9UoSBGRQ/zh-cn_image_0000002805987772.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Rwfuo0PzSO2Iyldx2TSnLg/zh-cn_image_0000002838526133.png)
     
     
      []()[]()     
@@ -1225,7 +1225,7 @@ struct EditableTitleBarV2Demo03 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/yxPd6U3yQY6ShGKuqmcSEA/zh-cn_image_0000002834467461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/oCxEwY0LR9u1l1jDOGASOA/zh-cn_image_0000002810526230.png)
     
     
      []()[]()     
@@ -1263,7 +1263,7 @@ struct EditableTitleBarV2Demo04 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/H0TWSCffQUO8HedNys7o9A/zh-cn_image_0000002806147706.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/bCF2jFp4SIeLnb4ByC5adg/zh-cn_image_0000002838486163.png)
     
     
      []()[]()     
@@ -1325,7 +1325,7 @@ struct EditableTitleBarV2Demo05 {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/1UWKoz27QsSKOkObiFII6A/zh-cn_image_0000002834387463.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/-4Ckvu9zRDCLilnPWEpYOQ/zh-cn_image_0000002810366236.png)
     
     
      []()[]()     
@@ -1417,4 +1417,4 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/igzlKWDgSram-8Z61cyFrQ/zh-cn_image_0000002805987774.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/aa9RIUpSSRaZhzVg7O-3mw/zh-cn_image_0000002838526135.png)

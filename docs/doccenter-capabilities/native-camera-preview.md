@@ -112,7 +112,7 @@ Camera_ErrorCode NDKCamera::SessionStart(void)
     if (ret == CAMERA_OK) {
         OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Start success.");
     } else {
-        OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Start failed. %d ", ret);
+        OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Start failed. %{public}d.", ret);
     }
     return ret;
 }
@@ -129,7 +129,7 @@ Camera_ErrorCode NDKCamera::SessionStop(void)
     if (ret == CAMERA_OK) {
         OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Stop success.");
     } else {
-        OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %d ", ret);
+        OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %{public}d.", ret);
     }
     return ret;
 }
@@ -172,7 +172,7 @@ void PreviewOutputOnFrameEnd(Camera_PreviewOutput *previewOutput, int32_t frameC
 ```
 void PreviewOutputOnError(Camera_PreviewOutput *previewOutput, Camera_ErrorCode errorCode)
 {
-    OH_LOG_INFO(LOG_APP, "PreviewOutput errorCode = %{public}d", errorCode);
+    OH_LOG_ERROR(LOG_APP, "PreviewOutput errorCode = %{public}d", errorCode);
 }
 ```
        

@@ -22,7 +22,7 @@
 - 通过PhotoAsset对象，调用媒体库相关接口，读取或落盘图片。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/17BQXSroRh6W9bOusL3BpA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/7yrwHJdBQ4a-u_f_jEEstQ/note_3.0-zh-cn.png)      
       
        
 - 分段式拍照能力由设备和模式决定，不同的设备支持的模式各异，对应分段式能力也有所差异，因此应用在切换设备或模式后分段式能力可能会发生变化。
@@ -104,7 +104,7 @@ getPhotoOutput(cameraManager: camera.CameraManager,
 -        
 设置拍照photoAssetAvailable的回调。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ifuWBdE8Se6g4jc19ee7aw/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/3VOsmnDpRDuTM9udhijNOg/caution_3.0-zh-cn.png)         
          
 如果已经注册了photoAssetAvailable回调，并且在Session开始之后又注册了photoAvailable回调，photoAssetAvailable和photoAvailable同时注册，会导致流被重启，仅photoAssetAvailable生效。
          
@@ -162,7 +162,7 @@ async mediaLibRequestBuffer(photoAsset: photoAccessHelper.PhotoAsset, context: C
        
 落盘图片参考媒体库接口：[saveCameraPhoto](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-mediaassetchangerequest#savecameraphoto12)
        
-请求图片参考媒体库接口：[requestImageData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-mediaassetmanager#requestimagedata11) 和 [onDataPrepared](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-mediaassetdatahandler#ondataprepared11)
+请求图片参考媒体库接口：[requestImageData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-mediaassetmanager#requestimagedata11)和[onDataPrepared](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-mediaassetdatahandler#ondataprepared11)
       
       
 -        

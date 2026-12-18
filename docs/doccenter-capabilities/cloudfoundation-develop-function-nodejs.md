@@ -81,7 +81,7 @@ let env1 = context.env.env1;
  
 若环境变量未配置，则会返回环境变量为undefined。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/L2a8XvE7QEaDOqsn64ShuQ/zh-cn_image_0000002806146278.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/1lUOPI05T-aSjx6qWNmwVg/zh-cn_image_0000002838484745.png)
  
   
 []()[]()
@@ -120,7 +120,7 @@ try {
 
 示例函数如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/pBv3T6vvSqCK_CXi1uz3lA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/scRbf3SeQxS-CtbHfUSi_g/note_3.0-zh-cn.png) 
  
 示例代码中入口方法myHandler()的返回值类型仅供参考，开发者可以根据实际需要定义。
   
@@ -182,4 +182,4 @@ my-function.zip
  
 可通过npm工具的相关命令，安装与管理依赖。例如npm install xxx命令（执行路径无限制）可将依赖xxx自动安装到根目录的node_modules文件夹下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/h0uIVijpSBmWuiHU5rxx6Q/zh-cn_image_0000002834386037.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/xk9rnVGMSXm678LUCmsI_w/zh-cn_image_0000002810364818.png)

@@ -6,7 +6,7 @@
 
 AtomicServiceSearch为开发者提供满足定制化需求的功能，内容包括默认显示的搜索区、可自定义的选择区和功能区（最多两个）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/pWGsPbypQUqH-ZZI_ACc_Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/pnbX-SnCRn27eQ4QQGox3Q/note_3.0-zh-cn.png) 
  
 该组件从API version 18开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
   
@@ -151,7 +151,7 @@ AtomicServiceSearch中“搜索区”的可选属性。
  | pressedBackgroundColor  | [ResourceColor](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#resourcecolor)  | 否  | 是  | 设置组件按压态的背景色。默认值：$r('sys.color.ohos_id_color_click_effect')。 
  
  | searchButton  | [SearchButtonParams](#searchbuttonparams)  | 否  | 是  | 
-设置搜索框末尾搜索按钮。点击搜索按钮，触发onSubmit回调。默认值为undefined
+设置搜索框末尾搜索按钮。点击搜索按钮，触发onSubmit()回调。默认值为undefined
  
 -searchButtonValue: 搜索框末尾搜索按钮文本内容。
  
@@ -237,7 +237,7 @@ AtomicServiceSearch中“搜索区”的可选属性。
  | enablePreviewText  | boolean  | 否  | 是  | 
 是否开启输入预上屏。true表示开启输入预上屏。false表示不开启输入预上屏。默认值：true。 
  
- 需要配合开启输入法的预上屏功能。预上屏内容定义为文字暂存态，目前不支持文字拦截功能，因此该值为true时不触发onWillInsert、onDidInsert回调。
+ 需要配合开启输入法的预上屏功能。预上屏内容定义为文字暂存态，目前不支持文字拦截功能，因此该值为true时不触发onWillInsert()、onDidInsert()回调。
   
  
  | enableHapticFeedback  | boolean  | 否  | 是  | 是否开启触控反馈。true表示开启触控反馈。false表示不开启触控反馈。默认值：true。 
@@ -260,11 +260,11 @@ AtomicServiceSearch中“搜索区”的可选属性。
  
  | onWillInsert  | Callback<[InsertValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-text-common#insertvalue12对象说明), boolean>  | 否  | 是  | 在将要输入时，触发该回调。true表示将输入内容正常插入结果字符串，false表示不插入。默认值为undefined。当enablePreviewText为true时，不触发本回调。 
  
- | onDidInsert  | Callback<[InsertValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-text-common#insertvalue12对象说明)>  | 否  | 是  | 在输入完成时触发该回调，在onWillInsert之后触发。当onWillInsert返回false拦截插入操作时，该回调不触发。默认值为undefined。当enablePreviewText为true时，不触发本回调。 
+ | onDidInsert  | Callback<[InsertValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-text-common#insertvalue12对象说明)>  | 否  | 是  | 在输入完成时触发该回调，在onWillInsert()之后触发。当onWillInsert()返回false拦截插入操作时，该回调不触发。默认值为undefined。当enablePreviewText为true时，不触发本回调。 
  
  | onWillDelete  | Callback<[DeleteValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-text-common#deletevalue12对象说明), boolean>  | 否  | 是  | 在将要删除时，触发该回调。true表示正常删除，false表示不删除。默认值为undefined。 
  
- | onDidDelete  | Callback<[DeleteValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-text-common#deletevalue12对象说明)>  | 否  | 是  | 在删除完成时触发该回调，在onWillDelete之后触发。当onWillDelete返回false拦截删除操作时，该回调不触发。默认值为undefined。 
+ | onDidDelete  | Callback<[DeleteValue](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-text-common#deletevalue12对象说明)>  | 否  | 是  | 在删除完成时触发该回调，在onWillDelete()之后触发。当onWillDelete()返回false拦截删除操作时，该回调不触发。默认值为undefined。 
   
  
  
@@ -500,7 +500,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_WTjHJlmQe6Tjtbxdv-7Dg/zh-cn_image_0000002834467421.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/3Q6eKgO-R6ygIN5x2rHujw/zh-cn_image_0000002810526190.gif)
  
   
 []()[]()
@@ -549,7 +549,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/7Wai9LnXT0WNn09NIGqwMw/zh-cn_image_0000002806147666.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/YQPF2W-aTHO2PDyDthmiPg/zh-cn_image_0000002838486123.gif)
  
   
 []()[]()
@@ -617,17 +617,17 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/WLGdO66DQ4-CTKmHiHb30g/zh-cn_image_0000002834387423.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Lu0t-YGcTkmqJVTxHVviRw/zh-cn_image_0000002810366196.gif)
  
   
 []()[]()
 #### [h2]示例4（search回调事件）
 
-该示例通过onWillInsert、onDidInsert、onWillDelete、onDidDelete接口实现了插入和删除的功能。
+该示例通过onWillInsert()、onDidInsert()、onWillDelete()、onDidDelete()接口实现了插入和删除的功能。
  
-通过onSubmit接口实现了搜索区内容提交的功能。
+通过onSubmit()接口实现了搜索区内容提交的功能。
  
-通过onChange接口实现了监听搜索区内容变化的功能。
+通过onChange()接口实现了监听搜索区内容变化的功能。
  
 ```ts
 import { AtomicServiceSearch } from '@kit.ArkUI';
@@ -750,7 +750,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/DxHSrmWcRsipLcSi99I_CA/zh-cn_image_0000002805987734.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/O5Zpb7QPTjGmHthqzEHrYQ/zh-cn_image_0000002838526095.gif)
  
   
 []()[]()
@@ -873,7 +873,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/sS9D6AJ_QruGuL8Zq241VQ/zh-cn_image_0000002834467423.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BlsRwLL8RuG6TD02Lj6j2g/zh-cn_image_0000002810526192.gif)
  
   
 []()[]()
@@ -923,7 +923,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/oi_7C9qfR2Gw5NP1GeFa8A/zh-cn_image_0000002806147668.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/oW78UI2aSz2nes7gVTO06A/zh-cn_image_0000002838486125.gif)
  
   
 []()[]()
@@ -964,7 +964,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/QMoSgxpxR2S6cbyIuG9ILw/zh-cn_image_0000002834387425.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/HVA2acn4SU2Gc78GwGYyrg/zh-cn_image_0000002810366198.gif)
  
   
 []()[]()
@@ -1018,7 +1018,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ilgBMKMvSNOw2jxH1yAPww/zh-cn_image_0000002805987736.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/X3kUznm8SemzpPuxzEydyw/zh-cn_image_0000002838526097.png)
  
   
 []()[]()
@@ -1056,7 +1056,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/8XuMvxY6Sb2qz1EH1CYUjg/zh-cn_image_0000002834467425.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/pEa1BD0dQdOwgQDCk_z8yg/zh-cn_image_0000002810526194.png)
  
   
 []()[]()
@@ -1127,7 +1127,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/7JCXkamMRyeRwLP3SS1sLg/zh-cn_image_0000002806147670.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/N95_s7pIQj6mwSbVvcM2WQ/zh-cn_image_0000002838486127.gif)
  
   
 []()[]()
@@ -1166,7 +1166,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Vb5Q9svEQEaq6SfQfK7XjQ/zh-cn_image_0000002834387427.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/81_T-lkmSBmQazfaaEtX8Q/zh-cn_image_0000002810366200.png)
  
   
 []()[]()
@@ -1207,4 +1207,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Sy0GSuz-Sly52Xxq3Mtgdg/zh-cn_image_0000002805987738.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/xUOTndf0S-K7q86_72nENQ/zh-cn_image_0000002838526099.gif)

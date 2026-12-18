@@ -6,7 +6,7 @@
     
 本模块提供投播组件AVCastPicker，该组件提供设备发现连接的统一入口。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Bq627koVR8ySaozmZLvV1g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/77BLiByvQLOrnKWqciyDhg/note_3.0-zh-cn.png)      
       
        
 - 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -93,7 +93,7 @@ AVCastPicker({
 - 当colorMode设置为DARK、LIGHT时，使用对应模式的系统预设色值。
                  
         
-          | sessionType12+          | string          | 否          | @Prop          | 会话类型，有效值参考[AVSessionType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-t#avsessiontype10)。默认值为当前应用创建的AVSessionType。        
+          | sessionType12+          | string          | 否          | @Prop          | 会话类型，有效值参考[AVSessionType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-avsession-t#avsessiontype10)。默认值为'audio'。        
         
           | customPicker12+          | [CustomBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#custombuilder8)          | 否          | @Prop          | 自定义样式。建议使用自定义组件样式，可有效提升组件显示速度。        
         

@@ -4,11 +4,11 @@
 # 顶部窗口控制条避让适配智慧多窗
  
 
-顶部窗口控制条是应用窗口处于智慧多窗模式下，应用顶部的操作横条 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/pFHixrN5TUyydgo8Lt3ZVQ/zh-cn_image_0000002834465179.png) 。
+顶部窗口控制条是应用窗口处于智慧多窗模式下，应用顶部的操作横条 ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/-yN6qjglSXK0FWvB5n9Axw/zh-cn_image_0000002810523968.png) 。
  
 顶部窗口控制条示意图如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/HzAs1XpeQr-IvdRlmdp2Pw/zh-cn_image_0000002806145430.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Kf_Jh2-FTgekYJP8ZwKiJQ/zh-cn_image_0000002838483901.png)
  
 顶部横条的避让可通过以下两种方式适配：
  
@@ -18,7 +18,7 @@
   
 沉浸式布局是指应用布局不避让状态栏、导航栏以及智慧多窗顶部横条，这可能发生组件与顶部横条的重叠，导致文字遮挡、点击事件冲突等情况。非沉浸式布局是指布局避让状态栏、导航栏以及智慧多窗顶部横条，组件不会与其重叠。因此可设置isLayoutFullScreen值为false使窗口的布局为非沉浸式布局。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/i8fq4CSKSO2kK-6dgzengw/zh-cn_image_0000002834385187.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/tO7HWkQUQre5j4Xs9xPpXg/zh-cn_image_0000002810363974.png)
   
 示例：
   
@@ -133,7 +133,7 @@ struct Index {
   
 图1 设置窗口是否为沉浸式布局
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/O0nYV6C6RfS_aog0D3iwtQ/zh-cn_image_0000002805985496.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/dCZoXRihQ_WsgjCm5KEJFQ/zh-cn_image_0000002838523871.gif)
   
 
 - 
@@ -194,4 +194,4 @@ struct Index {
   
 图2 应用主动做布局避让
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Shp6nGrWSNeNz9HUtFhW-A/zh-cn_image_0000002834465181.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/10mEGHPNRnmNS0vCP2ZhMg/zh-cn_image_0000002810523970.gif)

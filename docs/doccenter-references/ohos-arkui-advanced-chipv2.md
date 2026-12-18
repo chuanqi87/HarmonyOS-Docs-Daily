@@ -8,7 +8,7 @@ ChipV2是提供丰富样式和交互能力的操作块组件，支持前缀图�
     
 该组件基于[状态管理（V2）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v2)实现，相较于[状态管理（V1）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-overview#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以更灵活地控制组件的数据和状态，实现更高效的用户界面刷新。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/oYrdG8CeRHSIdMjBoteGvA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/7D5x0cgoSS67X6hp-HtkoA/note_3.0-zh-cn.png)      
       
        
 -         
@@ -2255,7 +2255,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/DO8ksuv7RvOYHv2X76mkUA/zh-cn_image_0000002834387441.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/y2RsWSuER46sbdTPf57s8w/zh-cn_image_0000002810366214.png)
     
     
      []()[]()     
@@ -2322,7 +2322,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/aUrvm4AETnCKIBSo7qZ2DQ/zh-cn_image_0000002805987752.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/vGZNQcM6T3qT6sFqgoGIyQ/zh-cn_image_0000002838526113.gif)
     
     
      []()[]()     
@@ -2383,7 +2383,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4M9jMGvETFiHEqqd4geUeg/zh-cn_image_0000002834467441.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/7r98airsQaS8qwR4mp1DMg/zh-cn_image_0000002810526210.gif)
     
     
      []()[]()     
@@ -2428,7 +2428,7 @@ struct Index {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/xVrVW1xRSti_3VbyYLI79A/zh-cn_image_0000002806147686.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ErTufSn5SgyB_PnyxOB1EA/zh-cn_image_0000002838486143.gif)
     
     
      []()[]()     
@@ -2488,4 +2488,4 @@ struct Index {
      
 该示例配图为高算力设备强档效果。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/z44CvDWyRXCWRkUeTrPSZA/zh-cn_image_0000002834387443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/jqVZ7XDlQ8-6GSwJ-VYShw/zh-cn_image_0000002810366216.png)

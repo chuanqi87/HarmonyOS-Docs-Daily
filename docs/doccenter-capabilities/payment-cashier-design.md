@@ -11,7 +11,7 @@
  
 实现效果如下（具体实现可参见[示例代码](https://gitcode.com/HarmonyOS_Samples/paymentkit-samplecode-uxcodeproject-arkts)）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/L7DubEfQSmKAw209gh38Cg/zh-cn_image_0000002834386283.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/y46NVYsXSei_BMQMJ8HOmg/zh-cn_image_0000002810365064.png)
  
   
 []()[]()
@@ -165,7 +165,7 @@ export struct CashierComponent {
  
 运行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/8wuy1EecSuONOy0A9wRgjA/zh-cn_image_0000002834386283.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/lyOa__R9Q-myI3gjobMEmw/zh-cn_image_0000002810365064.png)
  
   
 []()[]()
@@ -254,7 +254,7 @@ export struct Amount {
  
 运行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/oZH1-hhMT7yaFE7m_7VhgA/zh-cn_image_0000002805986596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/f7mzLqcERUSYGx-J2NI8Yw/zh-cn_image_0000002838524963.png)
  
   
 []()[]()
@@ -517,7 +517,7 @@ select(paymentType: PaymentType) {
  
 运行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/rC98ko4IRlu1En9saYUKUA/zh-cn_image_0000002834466279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ZCK6Xb5tQ8e9GUFjxR2BFQ/zh-cn_image_0000002810525060.png)
  
   
 []()[]()
@@ -596,7 +596,7 @@ export struct ConfirmButton {
  
 运行结果：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/wkJYG-_XSx6yKWbQ8u0ClQ/zh-cn_image_0000002806146526.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/GklLvB8NTNqdV4NsPtyfVg/zh-cn_image_0000002838484993.png)
  
   
 []()[]()

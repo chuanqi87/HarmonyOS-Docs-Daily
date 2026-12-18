@@ -7,9 +7,9 @@
      []()[]()     
 #### 申请方式
      
-当前仅少量符合特殊场景的应用可在通过审批后，使用受限权限，其申请方式请参考：[申请使用受限权限（ACL权限）](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1845215191112)。
+当前仅少量符合特殊场景的应用可在通过审批后，使用受限权限，其申请方式请参考：[申请使用受限权限（ACL权限）](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section109611630104318)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/qDQpz6xnQVuZ0fzbWRQboQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rNJekNzNRP-Fzv_Y2LL5LQ/note_3.0-zh-cn.png)       
        
 受限权限（ACL权限）的不当使用会严重影响消费者使用体验，请在申请阶段如实填写业务使用场景并按要求提交相关举证材料。
        
@@ -33,7 +33,7 @@
 - 当前仅PC/2in1设备应用可申请此权限。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/b0-61pO8QzS_Ux7eSRS31w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/4H7a6yDcTNqmDoIhekcdRw/note_3.0-zh-cn.png)       
        
 应用基于悬浮窗提供的窗口界面，必须向用户提供退出窗口的方式。
       
@@ -43,7 +43,7 @@
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -73,7 +73,7 @@
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -103,7 +103,7 @@
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -131,9 +131,11 @@
      
 其他场景下的使用方案： 使用“AudioPicker”访问用户音频文件，使用方式请参考：[选择音频类文件（FilePicker）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/select-user-file#选择音频类文件)。
      
+申请主体要求：仅限完成实名认证的个人开发者账号、企业开发者账号。
+     
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -161,9 +163,11 @@
      
 其他场景下的使用方案： 使用“AudioPicker”保存用户音频文件，使用方式请参考：[保存音频类文件（FilePicker）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/save-user-file#保存音频类文件)。
      
+申请主体要求：仅限完成实名认证的个人开发者账号、企业开发者账号。
+     
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -219,9 +223,11 @@
       
      
      
+申请主体要求：仅限完成实名认证的个人开发者账号、企业开发者账号。
+     
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -239,7 +245,7 @@
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
      
 无需权限的建议方案： 使用安全控件或授权弹窗的方式，将用户指定的媒体资源保存到图库中，使用方式请参考：[保存媒体库资源](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/photoaccesshelper-savebutton)。
      
@@ -259,7 +265,7 @@
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
      
 权限级别：system_basic
      
@@ -285,7 +291,7 @@
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -311,7 +317,7 @@
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -331,7 +337,7 @@
 -        
 PC/2in1设备上的应用均可申请。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/gXdNe2KEQw2LMJpkA6qsOg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/eXZ0mIYYQDeIXbQTqhQb9A/note_3.0-zh-cn.png)         
          
           
 - 在PC/2in1设备上，应用首次申请剪贴板权限时，不会向用户弹窗申请，系统将默认授予“允许”。但用户可以在“设置 > 隐私与安全”的页面中修改授权方式。
@@ -375,7 +381,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
      
 权限级别：system_basic
      
@@ -391,7 +397,7 @@ PC/2in1设备上的应用均可申请。
      
 允许应用支持持久化访问文件Uri。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/SGp-TQ3jShaPFwkcLk3QlA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/E_H5V-LhR4ayxM7Mjnm9wQ/note_3.0-zh-cn.png)       
        
 在API版本12，该权限等级变更为normal。
        
@@ -415,7 +421,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：normal
      
@@ -437,7 +443,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -465,7 +471,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -495,7 +501,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -521,7 +527,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -547,7 +553,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -567,7 +573,7 @@ PC/2in1设备上的应用均可申请。
      
 当用于智能家居设备、智能穿戴设备等IOT智能设备联网时，可申请此权限。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -585,7 +591,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -609,7 +615,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -635,7 +641,7 @@ PC/2in1设备上的应用均可申请。
      
 以上两种场景因性能原因需要启用即时编译（JIT）提升脚本执行效率时，可申请此权限。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/YuFq8m-aTLuStSD5nO5LKg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/IhAGdiHORAm9uu9VJ2gGPw/caution_3.0-zh-cn.png)       
        
 使用该权限时，如果用户开启了坚盾守护模式，系统将禁止应用申请匿名可写可执行内存；应用需考虑该情况的适配，确保应用稳定运行、不会闪退。
       
@@ -649,7 +655,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -681,7 +687,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -701,7 +707,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -723,7 +729,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -743,7 +749,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -763,7 +769,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -793,7 +799,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -813,7 +819,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -835,7 +841,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -857,7 +863,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -877,7 +883,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -899,7 +905,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -921,7 +927,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -941,7 +947,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -967,7 +973,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -995,7 +1001,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -1019,7 +1025,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -1039,7 +1045,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1065,7 +1071,7 @@ PC/2in1设备上的应用均可申请。
      
 面向非标外设扩展增强能力开放场景。 申请要求：绑定应用和驱动应用所属必须是同一个主体； 场景举例：厂商私有非标HID外设增强能力开放场景。如：手写板快捷键定制、压感/绘图区域设置、扩展增强能力设置、鼠标灯光效果设置、鼠标扩展按键定制、DPI及X/Y轴等高阶能力设置，或Ukey等私有外设。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/uR_-qMf3T6uWrN3xfeP1hQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/UitsgzfCTV6F5dtA2AhCMQ/note_3.0-zh-cn.png)       
        
 申请方式请参考：[外设驱动访问权限申请指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/driverextensin-permission-request)。
       
@@ -1075,7 +1081,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1103,7 +1109,7 @@ PC/2in1设备上的应用均可申请。
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1149,7 +1155,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -1167,7 +1173,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 当元服务小游戏需要调整存储空间大小时可申请。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/pd29ooDbRtmeD7DHAu6wkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/jmu9-nr_TSWkeeDAog0I0w/note_3.0-zh-cn.png)       
        
 仅元服务小游戏可申请，申请方式请参考：[存储空间管理服务](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-minigame-acl-and-ability-0000002425276004#section17374114165216)。
       
@@ -1175,7 +1181,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1199,7 +1205,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1221,7 +1227,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -1235,7 +1241,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      []()[]()     
 #### ohos.permission.GET_ABILITY_INFO
      
-允许应用根据URI或者FileType查询Ability信息。
+允许应用根据URI（统一资源标识符）或者FileType（文件类型）查询系统中匹配的Ability组件信息，获取对应组件的名称、所属包名、权限配置等元数据。
      
 可申请此权限的特殊场景与功能：
      
@@ -1245,7 +1251,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -1265,9 +1271,11 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 应用需要通过通行密钥服务完成网页免密认证。
      
+申请主体要求： 仅限已完成实名认证的企业开发者账号。
+     
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -1303,7 +1311,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -1331,7 +1339,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1351,7 +1359,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1377,7 +1385,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -1405,7 +1413,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -1433,7 +1441,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -1455,7 +1463,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -1473,7 +1481,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
      
 权限级别：system_basic
      
@@ -1491,7 +1499,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
      
 权限级别：system_basic
      
@@ -1513,7 +1521,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1541,7 +1549,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1569,7 +1577,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1591,7 +1599,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1613,7 +1621,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1635,7 +1643,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 申请后立即通过。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1659,7 +1667,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -1687,7 +1695,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后，由用户在设置中手动开启即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后，由用户在设置中手动开启即可使用。
      
 权限级别：system_basic
      
@@ -1711,7 +1719,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -1739,7 +1747,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -1769,7 +1777,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后，由用户在设置中手动开启即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后，由用户在设置中手动开启即可使用。
      
 权限级别：system_basic
      
@@ -1795,7 +1803,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -1817,7 +1825,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -1845,7 +1853,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后，由用户在设置中手动开启即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后，由用户在设置中手动开启即可使用。
      
 权限级别：system_basic
      
@@ -1869,7 +1877,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -1897,7 +1905,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -1921,7 +1929,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -1945,7 +1953,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别: system_basic
      
@@ -1969,7 +1977,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别: system_basic
      
@@ -1995,7 +2003,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别: system_basic
      
@@ -2017,7 +2025,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别: system_basic
      
@@ -2041,7 +2049,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 应用发送携带自定义名称的BLE广播，周围设备扫描到该广播后，通过名称识别到是需要的设备，进而向该设备发起连接。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2065,7 +2073,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别: system_basic
      
@@ -2089,7 +2097,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2119,7 +2127,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2145,7 +2153,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2191,7 +2199,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2217,7 +2225,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后，由用户在设置中手动开启即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后，由用户在设置中手动开启即可使用。
      
 权限级别：system_basic
      
@@ -2255,7 +2263,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2285,7 +2293,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
      
 权限级别：system_basic
      
@@ -2311,7 +2319,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2343,7 +2351,7 @@ USB串口DDK API可用于开发以下类型的外设扩展驱动：
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -2367,7 +2375,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2389,9 +2397,11 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 应用提供游戏AI陪玩类的功能，需要在用户玩游戏时通过分析游戏应用截图来为用户提供辅助建议。
      
+申请主体要求： 仅面向在中国大陆注册且已完成实名认证的企业开发者账号。
+     
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -2431,7 +2441,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -2459,7 +2469,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2483,7 +2493,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明后即可使用。
      
 权限级别：system_basic
      
@@ -2509,7 +2519,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2523,7 +2533,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      []()[]()     
 #### ohos.permission.ALLOW_USE_BM
      
-允许应用在开发者模式下调用BM工具。
+允许应用通过Bundle Manager工具执行应用安装、卸载、更新等基础调试操作，以及清理缓存数据、执行快速修复等功能。
      
 可申请此权限的特殊场景与功能：
      
@@ -2533,7 +2543,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2559,9 +2569,11 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
 - 应用需具备给用户颁发数字凭证的资格。应用需为身份凭证颁发机构或具备至少一家身份凭证颁发机构的授权，可为用户导入真实的数字凭证，才可申请此权限。
      
      
+申请主体要求： 仅面向在中国大陆地区注册且已完成实名认证的企业开发者账号。
+     
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -2583,7 +2595,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -2605,7 +2617,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2627,7 +2639,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2679,7 +2691,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 与其他场景一致，需通过HarmonyOS开发者中心申请并获得授权后使用。
      
 权限级别：system_basic
      
@@ -2705,7 +2717,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -2733,7 +2745,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -2761,7 +2773,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -2789,7 +2801,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 本地安装应用不允许申请此权限。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 本地安装应用不允许申请此权限。
      
 权限级别：system_basic
      
@@ -2859,7 +2871,7 @@ PCIe设备驱动安装场景：政企办公电脑，应用为PCIe硬件设备厂
      
 申请后HarmonyOS开发者中心的审核时长： 预计3个工作日内反馈审核结果。
      
-本地安装应用的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
+[本地安装应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/local-app-install)的使用方式： 无需通过HarmonyOS开发者中心申请，在应用配置文件中声明并向用户申请授权后即可使用。
      
 权限级别：system_basic
      

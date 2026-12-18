@@ -53,7 +53,7 @@ PC端解析数据，生成泳道，展示获取到的调优数据。
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/tibYR-fLSr-EftGjmKLXyA/zh-cn_image_0000002834385629.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/EKvd5vTpS_aBpqmxV9BB3w/zh-cn_image_0000002810364414.png)
     
     
      []()[]()     
@@ -204,7 +204,7 @@ plugin_configs字段介绍：
      []()[]()     
 #### 使用调试证书签名的应用
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/2FSzGhsXTSaa0Oj0MyRRcQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/IO6v2omMRr-ZQOj4W5loTw/caution_3.0-zh-cn.png)       
        
 确认命令指定的应用是否为可调试应用，可执行hdc shell "bm dump -n bundlename | grep appProvisionType"查询，预期返回信息为"appProvisionType": "debug"。
       
@@ -234,7 +234,7 @@ hdc shell "bm dump -n com.example.myapplication | grep appProvisionType"
      
 获取堆内存分配的调用栈信息（通过malloc、mmap、calloc或realloc等基础库函数分配堆内存的调用栈），包括跨语言堆内存分配信息（如在ArkTS语言中调用napi分配native堆内存），还能展示内存泄漏未释放堆内存调用栈信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/mnGNDp0NSK-OD0OAf-au_w/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/udWEEyQZT4CzE3qSmsrotg/caution_3.0-zh-cn.png)       
        
 [应用加密](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/code-protect)后只能回native栈，不能回JS栈。
       
@@ -448,7 +448,7 @@ false：表示关闭NativeLeaks特性。
      
 开启fp回栈+跨语言回栈（其中绿色部分为js栈）：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/wVKaDuPCSViLTUZ9c7nttg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Uo0Wx7VkTRODD_tA1nVuVQ/note_3.0-zh-cn.png)       
        
 fp_unwind参数需要设置为true。
        
@@ -492,11 +492,11 @@ $ hiprofiler_cmd \
 CONFIG
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ag7c7v2USJyQmMr8xaRMtA/zh-cn_image_0000002805985938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/fXPkYiPsSQ2ei98j1fI0ag/zh-cn_image_0000002838524311.png)
      
 开启dwarf回栈和跨语言回栈（可以展示出native -> js ->native的栈）：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/aiVCdwUmSZefaAlYZZ671A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/a3T-qUmSTdqLMAK3WKOjpg/note_3.0-zh-cn.png)       
        
 fp_unwind参数需要设置为false。
        
@@ -540,11 +540,11 @@ $ hiprofiler_cmd \
 CONFIG
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/uSs3tnPEQX-Ks7881XcaVg/zh-cn_image_0000002834465621.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/oNMKyiTUSgimdUosJg_TxA/zh-cn_image_0000002810524410.png)
      
 开启统计模式，在此模式下，栈数据会周期性展示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/n7IKWtO6SxO5hGdGuBQLsA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/H_x6tR3oRVuWdBDuRCD1zg/note_3.0-zh-cn.png)       
        
 statistics_interval参数必须设置一个大于0的值，表示每隔多少秒进行一次统计。设置为10，表示每10秒进行一次统计。
       
@@ -587,11 +587,11 @@ $ hiprofiler_cmd \
 CONFIG
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/h4xm2o6PTaq8J-wozPDNzw/zh-cn_image_0000002806145872.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/eH-FW9d2R9CtMvVX7K9Kmg/zh-cn_image_0000002838484343.png)
      
 开启非统计模式，在此模式下，栈数据不会周期性展示：
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/vCKUl3yORMq-iuSKyJt1Fw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/2zzuYIIaR-q_8PT5FO9FeA/note_3.0-zh-cn.png)       
        
 statistics_interval必须设置为0或者不设置。
       
@@ -633,7 +633,7 @@ $ hiprofiler_cmd \
 CONFIG
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/3vduplowTBKjhpNmztRkow/zh-cn_image_0000002834385631.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Pt5hQP1kQHWLdT6totl7fg/zh-cn_image_0000002810364416.png)
     
     
      []()[]()     
@@ -703,7 +703,7 @@ CONFIG
      
 点击binder transaction右边的箭头，可以跳转到binder对端的进程或线程。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/E5vCvx5zSBGgz9jSFeD7Xg/zh-cn_image_0000002805985940.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/E33y2PXYTFWhVZsJOWgVWw/zh-cn_image_0000002838524313.png)
     
     
      []()[]()     
@@ -773,7 +773,7 @@ CONFIG
 - ZramTotal：Zram的总大小。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/EzbkK-pGQnuT-d_2Tr5xPg/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Sw3LoeHlTxiZ3WOlZxqkZA/caution_3.0-zh-cn.png)       
        
 Active和Inactive的区别在于内存空间中是否包含最近被使用过的数据。当物理内存不足，需要释放正在使用的内存空间时，会优先释放Inactive的内存空间。
       
@@ -842,11 +842,11 @@ CONFIG
      
 此命令读取系统的内存的基本统计信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler_data.htrace命令将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/KzHduSqST7ejH8PI6vGTKA/zh-cn_image_0000002834465623.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Sfe5rSqGROO-udUWGYzzgA/zh-cn_image_0000002810524412.png)
      
 通过DevEco Studio 的工具获得内存的数据：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/jLxsF1cnRIK5gIzxtDfFoA/zh-cn_image_0000002806145874.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/w8hGfA0mSLi5AevRB8CD2A/zh-cn_image_0000002838484345.png)
      
 通过DevEco->profiler->Allocation工具，选择Memory泳道，可以使用profiler的memory plugin功能。上图展示了框选时间段的进程smaps内存信息。
     
@@ -868,7 +868,7 @@ CONFIG
      
 结果分析
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/27hnS5a_Tie3XCgJPgyAdw/zh-cn_image_0000002834385633.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/A-huMyuuSpKwhME7pC8w5g/zh-cn_image_0000002810364418.png)
      
 通过DevEco->profiler->real time monitor工具，可以获取相关进程能耗数据。
     
@@ -964,7 +964,7 @@ CONFIG
      
 此命令读取cpu的基本统计信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler_data.htrace命令将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/pcntMFxbQauHsUxRG6rU6w/zh-cn_image_0000002805985942.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/MtbmUeH7ROCNac3Ig37TRA/zh-cn_image_0000002838524315.png)
     
     
      []()[]()     
@@ -1032,7 +1032,7 @@ CONFIG
      
 此命令读取disk io的基本统计信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler_data.htrace将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/RwqLy59_SVmKMuL6SItVzA/zh-cn_image_0000002834465625.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/KUbhuvqJTJa3q6yWIKMM3g/zh-cn_image_0000002810524414.png)
     
     
      []()[]()     
@@ -1060,7 +1060,7 @@ false：不报告帧率数据。
      
 该插件暂时不支持smartperf工具方式的trace数据解析，只支持DevEco Studio模式下的trace数据解析。如下图所示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yvAsISFeRa2FmnwKVVX35A/zh-cn_image_0000002806145876.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/OWP4K9pBSwGdsWVzP7dBJQ/zh-cn_image_0000002838484347.png)
     
     
      []()[]()     
@@ -1113,7 +1113,7 @@ CONFIG
      
 此命令示例抓取所有hisysevent订阅事件信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler_data.htrace将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/RH9erUFhSBKwoNL4R4dbWg/zh-cn_image_0000002834385635.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/SgyTZdR-S8SZi-Uqjbcp6Q/zh-cn_image_0000002810364420.png)
     
     
      []()[]()     
@@ -1135,7 +1135,7 @@ CONFIG
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/rDiEsnSeSU-5HcgTDM5CAA/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/L4HndOBsTgKFIIDS9tKeVg/caution_3.0-zh-cn.png)       
        
 startup_process_name和restart_process_name不能同时为空。
       
@@ -1194,7 +1194,7 @@ CONFIG
      
 此命令示例抓取整机网络数据信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler_data.htrace将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/kEEhq4srTyaafikMTyW_6w/zh-cn_image_0000002805985944.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/N4xK38jCTO65vXCGcGGtDw/zh-cn_image_0000002838524317.png)
     
     
      []()[]()     
@@ -1488,7 +1488,7 @@ LocalHandle对象内存录制功能要求被测应用在启动时替换加载维
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/UgzD8M8UREWUWdTatlTEOg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/aNLJY-7DSeWnAIjk9fTR7A/note_3.0-zh-cn.png)       
        
         
 -          
@@ -1570,7 +1570,7 @@ $ hiprofiler_cmd stop
      
 从API version 24开始支持使用文件缓存模式，可通过如下方式对com.example.insight_test_stage进程进行内存录制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/_oQ7uKydSHOYV6U4DJFSbQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/WI8UBZ9SRbqMbZb3t9l1cw/note_3.0-zh-cn.png)       
        
 使用文件缓存模式时，use_file_cache_mode必须设置为true。
       
@@ -1618,7 +1618,7 @@ CONFIG
      
 从API版本26.0.0开始支持抓取指定进程三合一维测日志，具体包含调用栈trace、堆快照rawheap、map映射文件，可配合[RES_ARK_GLOBAL_HANDLE](#抓取指定进程globalhandle对象的调用栈)和[RES_ARK_LOCAL_HANDLE](#抓取指定进程localhandle对象调用栈)使用。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/YxOfFU2tRfSLSpOLTbJXtA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/m9CXXfWOTQiD_7cG3Kwj2A/note_3.0-zh-cn.png)       
        
 抓取三合一维测日志，须在[native hook插件](#native-hook插件)配置中增加[restrace_tag参数](#restrace_tag参数介绍)为RES_COMPOSITE_HEAP。
        
@@ -1680,7 +1680,7 @@ CONFIG
      
 从API版本26.0.0开始支持NativeLeaks（采集不可达内存数据）特性。开启NativeLeaks特性后，在调优结束时会将调优期间未释放的堆内存分配信息生成不可达内存快照文件，保存至/data/local/tmp/memleak-native-orphansnapshot-<pid>.txt中。文件名中的pid为目标进程的进程ID，startup_mode为true时pid为0。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/O3tAHLhYQcSjD_GPFqkhdw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/SYk3E91USmWZuWu8-V4ofQ/note_3.0-zh-cn.png)       
        
 开启NativeLeaks特性，[native hook插件](#native-hook插件)的native_orphansnapshots_enable参数必须设置为true。
       
@@ -1730,7 +1730,7 @@ CONFIG
 - memleak-native-orphansnapshot-<pid>.txt：不可达内存快照文件，记录了调优期间未释放的堆内存分配地址和大小。该文件不包含调用栈信息，需与htrace文件配合使用，分析定位可疑泄漏点的调用栈信息。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/r2b7bb24RK2_zhtZE9NIjw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/d3qZaDqZStC9lQpT-o1tbA/caution_3.0-zh-cn.png)       
        
 开启NativeLeaks特性后每次调优开始时会自动清理/data/local/tmp/目录下上一次的memleak-native-orphansnapshot-*.txt快照文件，仅保留最新一份；文件内容格式为二进制，需要使用十六进制编辑器查看，其中数值为小端字节序编码。
       
@@ -1766,7 +1766,7 @@ C0 B7 E0 8F 5A 00 00 00 40 00 00 00 00 00 00 00
      
 使用hiprofiler_cmd命令时，显示Service not started。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/5oOdBtIQR6WcjXcpvot-dA/zh-cn_image_0000002834465627.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/QbH0ZtFzTrCX5OXGX1oOQA/zh-cn_image_0000002810524416.png)
      
 可能原因&解决方法
      

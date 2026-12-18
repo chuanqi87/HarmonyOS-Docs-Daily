@@ -105,7 +105,7 @@ target_link_libraries(ohosmain PUBLIC
 -        
 下面是基于Vulkan图形API平台集成动态漫反射全局光照的主要业务流程
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/nev_Xn0RTZG1EFBWj4WL6Q/zh-cn_image_0000002834385925.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-sG3Ty8VRrmlK9j7o6Npsw/zh-cn_image_0000002810364708.jpg)
       
      
      
@@ -371,7 +371,7 @@ target_link_libraries(nativerender PUBLIC
      
 下面是基于Vulkan图形API平台集成神经网络全局光照的主要业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/M5HOfjjuToem5_QRhCl9WQ/zh-cn_image_0000002805986238.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/MN0j42BaRQGdfIoZnZxAaw/zh-cn_image_0000002838524605.jpg)
      
       
 - 用户在进入游戏初始化场景时调用[HMS_XEG_EnumerateDeviceExtensionProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/xengine-kit-xengine#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性。检查返回列表中是否包含[XEG_RTGI_EXTENSION_NAME](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/xengine-kit-xengine#xeg_rtgi_extension_name)。若不包含，则当前设备不支持此特性，流程终止。

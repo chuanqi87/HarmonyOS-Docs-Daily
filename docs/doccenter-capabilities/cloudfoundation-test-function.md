@@ -4,7 +4,7 @@
 # 测试函数
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/nJN3OiuSRQCE0nAWccEWdA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/LK9GBPCuTeW1VeIDM5-Qtg/note_3.0-zh-cn.png) 
  
 下文以函数latest版本为例介绍测试方法。如果需要测试函数的已发布版本，可在已发布版本详情页面选择“函数代码”页签，参考方式二进行测试。
   
@@ -16,7 +16,7 @@
 - 
 方式一：函数列表中点击函数名称右侧“操作”列的“测试”，在右侧弹出的“测试函数”界面进行测试。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uKh90YpASO2412KGOOaXtg/zh-cn_image_0000002806146288.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/WstAkAh0RB6SEhj9Uui-NA/zh-cn_image_0000002838484755.png)
   
 
 - 
@@ -26,13 +26,13 @@
 - 
 在函数列表中点击已创建的函数名称，进入函数详情页面。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/5uAjWFrcRz2o-xFqYLUqDA/zh-cn_image_0000002834386047.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ItvKwAlwQ0Kfleb6Gw8LTQ/zh-cn_image_0000002810364828.png)
   
 
 - 
 选择“函数代码”页签，点击“测试函数”。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/zLxNt5NbRLWUD1QMoqEyEA/zh-cn_image_0000002805986360.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/3fhXNC9mQJe9a8Ht4D0knw/zh-cn_image_0000002838524725.png)
   
 
 - 
@@ -42,7 +42,7 @@
 - 
 使用默认测试事件：直接点击“测试”对函数进行测试。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/fAH3sutdQbuYfOHZf5yNgQ/zh-cn_image_0000002834466041.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/yhNvi_y_Qw6qtk3r3QZ9Pg/zh-cn_image_0000002810524824.png)
   
 
 - 
@@ -52,13 +52,13 @@
 - 
 在“事件”文本框中输入JSON格式的事件参数，点击“保存”。然后在“提示”弹出框中输入事件名称，配置完成后点击弹出框右下角的“确认”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/s_VyDeIqRNaNPmM1vGKd9g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/x_CBd515RTaZA8gg35yovg/note_3.0-zh-cn.png) 
  
 “事件”文本框内输入的JSON对象，对应的是触发器的event事件格式，会透传给函数。
   
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/RPFdZKuORZWZCI4q4RYOnQ/zh-cn_image_0000002806146290.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/jp3SwQsmS4q9gq-W5SEN5w/zh-cn_image_0000002838484757.png)
   
 
 - 
@@ -72,15 +72,15 @@
   
 
 - 
-在“测试函数”界面，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/sCRoKwsrS5-ImAj182TdSg/zh-cn_image_0000002834386049.png)展开已保存的测试事件列表，选择已配置的事件名称右侧的“加载”，然后点击“测试”，函数处理事件并返回测试结果。
+在“测试函数”界面，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/6HqQFj5kTG6_JuZFs3me4w/zh-cn_image_0000002810364830.png)展开已保存的测试事件列表，选择已配置的事件名称右侧的“加载”，然后点击“测试”，函数处理事件并返回测试结果。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/0cHJ67k8Sk2YJxt3JASNjA/zh-cn_image_0000002805986362.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/2ZJxPXrHRhe2OsCQL6pOow/zh-cn_image_0000002838524727.png)
   
 
 - 
 （可选）如果需要删除已添加的测试事件，可在测试事件列表中点击事件名称右侧的“删除”即可删除测试事件。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/iYlKC8w8QY2RLNfQ4XHFSg/zh-cn_image_0000002834466043.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/7bped6aYQpOlztX8zCaAtw/zh-cn_image_0000002810524826.png)
   
 
   
@@ -94,13 +94,13 @@
 - 
 执行结果：展示测试后获得的响应结果。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/T_WaUcmmSRiItdE7Py5Fgg/zh-cn_image_0000002806146292.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/MfvIAK0KRDq2Lu1Zl74h8g/zh-cn_image_0000002838484759.png)
   
 
 - 
 运行日志：展示函数运行过程中，通过logger API打印的日志，支持输出debug级别及以上日志（以下仅为日志输出示例）。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/xOiYWe3xRuGxJSogB_kZqQ/zh-cn_image_0000002834386051.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/64wHrbsATrqBfudmuCWM0A/zh-cn_image_0000002810364832.png)
   
 
 - 
@@ -114,7 +114,7 @@
 - 执行版本：该次调用测试的具体函数版本。
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/DSw5uYujShiYIca7TwI8rw/zh-cn_image_0000002805986364.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/ukkQa8bgTMeQjJBc8dPTng/zh-cn_image_0000002838524729.png)
   
 
   
@@ -122,17 +122,17 @@
 - 
 “代码输入类型”为“在线编辑”的函数，测试过程中，如果需要修改函数入口文件代码，可直接在“函数代码”页签的代码编辑器中修改，然后点击页面底部的“提交”。当界面提示更新函数成功时，则可以点击“测试函数”对更改后的代码进行测试。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/-Bs-KWjkQ0CWTHPkduKFRQ/zh-cn_image_0000002834466045.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/TFL8VsNKS4OavF8_NAkLjw/zh-cn_image_0000002810524828.png)
   
- “代码输入类型”为“.zip文件”的函数，测试过程中，如果需要修改函数代码文件，可在本地修改且打包完成后，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/kr0QfXAgRRmIlPZcp1EDPA/zh-cn_image_0000002806146294.png)重新上传函数部署包，然后点击页面底部的“提交”。当界面提示更新函数成功时，则可以点击“测试函数”对更改后的代码进行测试。
+ “代码输入类型”为“.zip文件”的函数，测试过程中，如果需要修改函数代码文件，可在本地修改且打包完成后，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/203mvkpSRbaLfFP93aIv9Q/zh-cn_image_0000002838484761.png)重新上传函数部署包，然后点击页面底部的“提交”。当界面提示更新函数成功时，则可以点击“测试函数”对更改后的代码进行测试。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/I2OeatkLSAOAtVVtiRjs5g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/4-LzmDC6QuKx-3md8Nu8nw/note_3.0-zh-cn.png) 
  
 如果代码更新量比较大，需要调整函数内存配置，可点击“内存配置”下拉框进行调整，然后再上传函数部署包。
   
 
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/au5phWGkTwi-FAdemY-ZkA/zh-cn_image_0000002834386053.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Gti4mptnSBOF1QoOmL5iGw/zh-cn_image_0000002810364834.png)
   
 
 - 

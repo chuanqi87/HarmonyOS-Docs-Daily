@@ -9,7 +9,7 @@
 
 在使用ArkUI开发中，我们通过布局组件和基础组件进行界面描述，这些描述会呈现出一个组件树的结构，基础组件在其中为叶子节点，布局组件则是中间节点，可以把这棵树称之为应用组件树。当用户执行交互（滑动，点击等行为）时会触发界面修改，界面的修改本质上是通过触发这棵组件树的重新渲染，来实现应用界面更新的过程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/9B_y-kaHT_OLnd4yflxKAA/zh-cn_image_0000002834464633.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/n3mGy7cnQ5m5T3IMPeptVQ/zh-cn_image_0000002838523321.jpg)
  
 应用界面更新的过程主要分为两个过程：数据处理过程和UI更新过程。
  
@@ -19,7 +19,7 @@
 - UI更新过程中则是对需要更新的元素进行更新操作，对应的元素会经历Build、Measure、Layout和Render等阶段。其中Build是执行组件创建和组件标脏（即标记需要更新的组件，当组件的属性状态发生变化时，框架会将其标记为"脏"状态，表示需要进行重新构建）的过程，Measure是对组件的宽高进行测量的阶段，Layout是对元素进行在屏幕上位置进行摆放的阶段，而Render则是根据测量和布局得到的大小位置等信息，进行提交绘制的过程。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/dEVBWwCiQ1uOjh1MFeVhAw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/_16Nhc48S7W316_TMiWllw/note_3.0-zh-cn.png) 
  
 在初次进入页面的时候，所有的组件都会参与到界面的渲染中（换句说法，初次渲染的时候，可以认为所有的组件都需要更新）。
   
@@ -41,11 +41,11 @@ UI更新过程包含组件标脏及布局计算。初始加载阶段，所有组
  
 一般来讲，如果一个组件设置了固定的宽高尺寸，那这个组件就是布局边界。其内部组件布局的变化，不会影响到此布局边界外部的布局情况，那么在查找的时候，只需要在布局边界内部判断哪些组件的布局会受到影响，可以避免在整棵树结构的查找过程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/AVZKCghUTKSE2X2g2XtLcw/zh-cn_image_0000002806144884.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/9jAQw4LHRHedxwRuU2sJ0Q/zh-cn_image_0000002810523418.jpg)
  
 确定实际的脏节点数组后，根据脏节点数组来拿到对应的脏节点对象，通过递归遍历children进行Measure过程，如果该对象布局参数没有发生变化，就会跳过对应的Measure阶段。当Measure执行完成后，进行layout阶段。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/A9aNui4GRYuIg11tOk9RTQ/zh-cn_image_0000002834384641.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/PAKqXMvZRkqX1tqZzKHzeA/zh-cn_image_0000002838483351.jpg)
  
 从以上的过程可以看出，影响UI更新过程的主要因素是参与更新的节点数量。
  
@@ -57,7 +57,7 @@ UI更新过程包含组件标脏及布局计算。初始加载阶段，所有组
 []()[]()
 #### 精简节点数
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/QCgD9EbJRZSB4CDHxyJEZA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/24YX5-0iQeaGQ30OleH8sw/note_3.0-zh-cn.png) 
  
 建议开发者优先使用[Code Linter扫描工具](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-arkui-remove-container-without-property](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-remove-container-without-property)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
   
@@ -105,13 +105,13 @@ UI更新过程包含组件标脏及布局计算。初始加载阶段，所有组
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/3Yn6gLVWQYuiwqma8QxRbg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Hf098VcrQ7aVu6ytByGh3Q/note_3.0-zh-cn.png) 
  
 以上数据来源均为版本DevEco Studio 4.0.3.415、SDK 4.0.10.9条件下测试得到，不同设备类型数据可能存在差异，测试数据旨在体现性能优化趋势，仅供参考。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/cdniRbA_QaG4d-uyBTIihw/zh-cn_image_0000002805984948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/coOKq3zlRjqRPJcBCqSsgQ/zh-cn_image_0000002810363424.png)
  
 根据以上数据对比发现，组件平铺和嵌套在相同组件个数的情况下，其性能差异不大，并且整体上趋势保持一致，随着组件数量增加呈现线性增长的劣化，由此可以得到结论，真正影响布局性能的因素是参与布局的节点数量。所以在进行布局时，应该尽量减少整体的节点数，来减少布局的性能劣化。
  
@@ -157,7 +157,7 @@ Row() {
  
 图 1 扁平化布局示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/epfE7BA4QYqlViDLNw3czQ/zh-cn_image_0000002834464635.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/puPHGMFwSZSeOvknEgB4mQ/zh-cn_image_0000002838523323.png)
  
 这种方式对于布局的影响主要体现在：
  
@@ -219,7 +219,7 @@ Column() {
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/cN2avn5uT2KV87E0M1zg5w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/8yf44FuPSgi3RMFZc6xRmw/note_3.0-zh-cn.png) 
  
 
 - 以上数据来源均为版本DevEco Studio 4.0.3.415、SDK 4.0.10.9条件下测试得到，不同设备类型数据可能存在差异，测试数据旨在体现性能优化趋势，仅供参考。
@@ -301,7 +301,7 @@ Column() {
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/vPji4MHgQo2GFFNxcM5X9Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/iS8S0DdKTFCL19OJgaNzew/note_3.0-zh-cn.png) 
  
 以上数据来源均为版本DevEco Studio 4.0.3.415、SDK 4.0.10.9条件下测试得到，不同设备类型数据可能存在差异，测试数据旨在体现性能优化趋势，仅供参考。
   
@@ -347,7 +347,7 @@ Column() {
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/fQrm9vMERmm52r_xNBh_oA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/KDilDXO-RUO9k8UwI-yeCA/note_3.0-zh-cn.png) 
  
 以上数据来源均为版本DevEco Studio 4.0.3.415、SDK 4.0.10.9条件下测试得到，不同设备类型数据可能存在差异，测试数据旨在体现性能优化趋势，仅供参考。
   
@@ -503,7 +503,7 @@ RelativeContainer是一种相对布局，通过描述各个内容组件间相互
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/-6jIOgofQqChI463FlywYA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/k_g4XbzMSz2A5fZdF-5vig/note_3.0-zh-cn.png) 
  
 以上数据来源均为版本DevEco Studio 4.0.3.415、SDK 4.0.10.9条件下测试得到，不同设备类型数据可能存在差异，测试数据旨在体现性能优化趋势，仅供参考。
   
@@ -535,7 +535,7 @@ RelativeContainer是一种相对布局，通过描述各个内容组件间相互
 
 在使用Scroll容器组件嵌套List组件加载长列表时，若不指定List的宽高尺寸，则默认全部加载。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/gY0mlQAXS9KzBGLfc8kX0A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/u_x1FAszRHipmaYStzCYcQ/note_3.0-zh-cn.png) 
  
 Scroll嵌套List时：
   
@@ -698,11 +698,11 @@ struct SetHeightTestPage {
  
 图 2 List宽高不固定
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QTdoICgES-Wg1LxR90RibQ/zh-cn_image_0000002806144886.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/x7qlgNF7T1mgcmV393V99Q/zh-cn_image_0000002810523420.png)
  
 图 3 List宽高固定
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/LUVRnHNgRlSADB_F4BlaYQ/zh-cn_image_0000002834384643.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/NMAkNfE5T7e0q76nfwjnCA/zh-cn_image_0000002838483353.png)
  
 表 9 不设置List宽高与设置宽高对比数据
   

@@ -71,9 +71,9 @@ init(context: common.BaseContext, readParams: ReaderParam): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
-          | 201          | Permission verification failed: The app lacks permission to keep running in the background. (Permission: ohos.permission.KEEP_BACKGROUND_RUNNING)        
+          | 201          | Permission denied. Interface caller does not have permission ohos.permission.KEEP_BACKGROUND_RUNNING.        
         
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
         
           | 1010600011          | Initialize failed.        
              
@@ -170,7 +170,7 @@ start(readInfoList: ReadInfo[], articleId?: string): Promise<void>
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
         
           | 1010600012          | The TextReader is not initialized.        
         
@@ -272,7 +272,7 @@ start(readInfoList: ReadInfo[], articleId: string | undefined, startParams: Star
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
         
           | 1010600012          | The TextReader is not initialized.        
         
@@ -409,7 +409,7 @@ resetParam(paramName: ResetParamType) : void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -857,7 +857,7 @@ queryReadState(id?: string): ReadState
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -910,7 +910,7 @@ setArticleContent(id: string, content?: string): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -960,7 +960,7 @@ setArticle(readInfo: ReadInfo): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1036,7 +1036,7 @@ loadMore(readInfos: ReadInfo[], isEnd: boolean): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1180,7 +1180,7 @@ queryReadStateByCategoryId(categoryId: string): ReadState
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1203,7 +1203,11 @@ on(type: 'setArticle', callback: Callback<string>): void
      
 注册设置文章回调函数，点击文章或者切换文章时，若目标文章内容为空（bodyInfo值为空）时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/cHrFPM4dSqixIY9wi_3KLQ/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -1233,7 +1237,7 @@ on(type: 'setArticle', callback: Callback<string>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1287,7 +1291,7 @@ off(type: 'setArticle', callback?: Callback<string>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1311,7 +1315,11 @@ on(type: 'clickArticle', callback: Callback<string>): void
      
 注册点击事件回调函数，点击标题时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/xN1vc-LTSDO3RY7QQ3qjCg/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -1343,7 +1351,7 @@ on(type: 'clickArticle', callback: Callback<string>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1397,7 +1405,7 @@ off(type: 'clickArticle', callback?: Callback<string>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1421,7 +1429,11 @@ on(type: 'clickAuthor', callback: Callback<string>): void
      
 注册点击事件回调函数，点击作者时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/hHPLrALEQkWgX4q2GI_-ew/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -1451,7 +1463,7 @@ on(type: 'clickAuthor', callback: Callback<string>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1505,7 +1517,7 @@ off(type: 'clickAuthor', callback?: Callback<string>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1529,7 +1541,11 @@ on(type: 'clickNotification', callback: Callback<string>): void
      
 注册点击事件回调函数，点击通知栏时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/y4erUM4mTLqI-c0VM4_ijw/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -1559,7 +1575,7 @@ on(type: 'clickNotification', callback: Callback<string>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1613,7 +1629,7 @@ off(type: 'clickNotification', callback?: Callback<string>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1637,7 +1653,11 @@ on(type: 'showPanel', callback: Callback<void>): void
      
 注册拉起播放面板回调函数，拉起播放面板时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/8vG8NQBhSbC0SCexDwjm7A/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -1667,7 +1687,7 @@ on(type: 'showPanel', callback: Callback<void>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1721,7 +1741,7 @@ off(type: 'showPanel', callback?: Callback<void>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1746,7 +1766,11 @@ on(type: 'hidePanel', callback: Callback<void>): void
      
 注册收回播放面板回调函数，收回播放面板时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/CtYctn52TSa2MFgVCsktqw/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -1776,7 +1800,7 @@ on(type: 'hidePanel', callback: Callback<void>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1830,7 +1854,7 @@ off(type: 'hidePanel', callback?: Callback<void>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1855,7 +1879,11 @@ on(type: 'stop', callback: Callback<void>): void
      
 注册停止回调函数，调用stop时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/-Nb2xctuTLW0zcTu91OvQw/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -1885,7 +1913,7 @@ on(type: 'stop', callback: Callback<void>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1939,7 +1967,7 @@ off(type: 'stop', callback?: Callback<void>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -1963,7 +1991,11 @@ on(type:'release', callback: Callback<void>): void
      
 注册释放回调函数，调用release时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mhm7jmZsQYGOX5XMI-V-dg/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -1993,7 +2025,7 @@ on(type:'release', callback: Callback<void>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2047,7 +2079,7 @@ off(type: 'release', callback?: Callback<void>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2071,7 +2103,11 @@ on(type: 'stateChange', callback: Callback<ReadState>): void
      
 注册状态变化回调函数，当前正在播放的文章状态变更时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/V-GjHaYiSQC6l0xZOGX8-w/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -2101,7 +2137,7 @@ on(type: 'stateChange', callback: Callback<ReadState>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2155,7 +2191,7 @@ off(type: 'stateChange', callback?: Callback<ReadState>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2179,7 +2215,11 @@ on(type: 'requestMore', callback: Callback<void>): void
      
 注册请求更多文章回调函数，拉到播放列表底端或播放到文章最后一篇，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ygv7QMC9SHeHcczv6YAiUw/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -2209,7 +2249,7 @@ on(type: 'requestMore', callback: Callback<void>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2235,7 +2275,11 @@ on(type: 'requestMore', callback: Callback<string>): void
      
 注册请求更多文章回调函数，拉到播放列表底端或播放到文章最后一篇，触发该回调执行，返回用户自定义参数。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/7VT9zH5ZQn6NX5_Zdn9-sA/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -2265,7 +2309,7 @@ on(type: 'requestMore', callback: Callback<string>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2317,7 +2361,7 @@ off(type: 'requestMore', callback?: Callback<void>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2369,7 +2413,7 @@ off(type: 'requestMore', callback: Callback<string>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2393,7 +2437,11 @@ on(type: 'eventNotification' , callback: Callback<NotificationEvent>): void
      
 注册播控中心状态回调函数，播控中心状态发生变化时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/W7aBipajRwaDbQ8sY0_JuA/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -2423,7 +2471,7 @@ on(type: 'eventNotification' , callback: Callback<NotificationEvent>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2477,7 +2525,7 @@ off(type: 'eventNotification', callback?: Callback<NotificationEvent>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2501,7 +2549,11 @@ on(type: 'eventPanel', callback: Callback<PanelEvent>): void
      
 注册播放面板状态回调函数，播放面板状态发生变化时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/YiuX2snpTZOa6S4LywxEqw/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -2531,7 +2583,7 @@ on(type: 'eventPanel', callback: Callback<PanelEvent>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2555,7 +2607,7 @@ try {
      
 off(type: 'eventPanel', callback?: Callback<PanelEvent>): void
      
-在on(type: 'eventPanel')函数调用之后使用，用于播放面板状态发生变化的回调函数。注销监听后，可以重新注册。使用callback异步回调。
+在on(type: 'eventPanel')函数调用之后使用，用于注销播放面板状态发生变化的回调函数。注销监听后，可以重新注册。使用callback异步回调。
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -2585,7 +2637,7 @@ off(type: 'eventPanel', callback?: Callback<PanelEvent>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2610,7 +2662,11 @@ on(type: 'eventReadList', callback: Callback<Array<ListEventState>>): void
      
 注册播报列表相关事件监听，点击播报列表图标时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/gJVHSuF2RGyY9RyXoVG5MQ/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -2640,7 +2696,7 @@ on(type: 'eventReadList', callback: Callback<Array<ListEventState>>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2696,7 +2752,7 @@ off(type: 'eventReadList', callback?: Callback<Array<ListEventState>>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2720,7 +2776,11 @@ on(type: 'readProgress', callback: Callback<ReadProgress>): void
      
 注册已播放时长相关事件监听，例如触发暂停、停止、播放完成、初始化ReaderParam设置的reportProgressPeriod的定时操作时，触发该回调执行。
      
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/lMK-Z7a2Rieb41_6f5cCSA/note_3.0-zh-cn.png)       
+       
+同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
+      
+     
      
 元服务API： 从版本5.0.3(15)开始，该接口支持在元服务中使用。
      
@@ -2750,7 +2810,7 @@ on(type: 'readProgress', callback: Callback<ReadProgress>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      
@@ -2804,7 +2864,7 @@ off(type: 'readProgress', callback?: Callback<ReadProgress>): void
                
           | 错误码ID          | 错误信息        
                       
-          | 401          | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.        
+          | 401          | Parameter error.        
              
      
      

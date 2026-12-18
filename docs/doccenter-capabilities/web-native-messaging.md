@@ -13,9 +13,9 @@
      
 浏览器扩展通过[WebExtensions runtime API](https://developer.mozilla.org/zh-CN/docs/Mozilla/Add-ons/WebExtensions/API/runtime)连接WebNativeMessagingExtensionAbility。连接建立后，扩展通过 runtime.Port 收发消息；应用则基于浏览器传递的文件描述符，调用文件 I/O接口完成消息收发。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/kvn4FbYdSliRCJ6uzzd5hg/zh-cn_image_0000002834465247.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/9obDLnHGSG6Na9pL0LcSnQ/zh-cn_image_0000002810524036.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/a_7QnR5JQ-yQwSIERqjNGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/KSvRDeEKQxevL-IoZ3YGlA/note_3.0-zh-cn.png)       
        
 本文将浏览器扩展调用WebExtension接口runtime.connectNative建立的连接称为NativeMessaging连接。
        
@@ -69,7 +69,7 @@ WebNativeMessagingExtensionAbility仅用于浏览器扩展与应用通信场景�
      []()[]()     
 #### [h2]整体流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/MXaoYKjCRu2cXluui-VeqA/zh-cn_image_0000002806145498.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vqAARL0PTmuhvla5X0iPFA/zh-cn_image_0000002838483969.png)
      
       
 - 流程：
@@ -89,7 +89,7 @@ WebNativeMessagingExtensionAbility仅用于浏览器扩展与应用通信场景�
 - 应用使用[WebNativeMessagingExtensionContext.startAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-web-webnativemessagingextensioncontext#startability)拉起本应用的UIAbility图形界面。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/I6N1HubFRd2TuBq0qVxSrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/1dfV06k4RGCiNnbBvMrkOw/note_3.0-zh-cn.png)       
        
 WebNativeMessagingExtensionAbility为单实例独立进程，多次调用connectNative接口仅拉起一个实例，同时触发多次onConnectNative回调，需要应用管理多会话场景。
       
@@ -159,7 +159,7 @@ NativeMessaging连接使用的具体格式，每个消息都使用JSON进行序�
      []()[]()     
 #### [h2]实现一个connectNative的扩展（应用开发者）
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/biDVmjAKSMKNf0wTfjGSTA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/fOOdvjaoSM6DqbgiZfTBwA/note_3.0-zh-cn.png)       
        
 需按w3c标准配置manifest.json和background.js实现通信。
        

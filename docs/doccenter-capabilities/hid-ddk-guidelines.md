@@ -27,7 +27,7 @@ HID（Human Interface Device），中文意思是“人机接口设备”。它�
 -        
 DDK
        
-DDK（Driver Development Kit）是HarmonyOS基于扩展外设框架，为开发者提供的驱动应用开发的工具包，可针对非标USB串口设备，开发对应的驱动。
+DDK（Driver Development Kit）是HarmonyOS基于扩展外设框架，为开发者提供的驱动应用开发的工具包，可针对非标USB设备，开发对应的驱动。
       
      
     
@@ -39,7 +39,7 @@ DDK（Driver Development Kit）是HarmonyOS基于扩展外设框架，为开发�
      
 图1 HidDdk调用原理
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/821RBwpKTe-4Bmi10xAZbA/zh-cn_image_0000002834385571.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/7Dlr0qjDSOuKQlm3eO5ggQ/zh-cn_image_0000002810364358.png)
     
     
      []()[]()     
@@ -482,6 +482,6 @@ DataParser::GetInstance().UpdateHid(hid);
 ```
 ret1 = OH_Hid_Release();
 if (ret1 != HID_DDK_SUCCESS) {
-    OH_LOG_ERROR(LOG_APP, "OH_Hid_Init() return failed: %{public}d", ret1);
+    OH_LOG_ERROR(LOG_APP, "OH_Hid_Release() return failed: %{public}d", ret1);
 }
 ```

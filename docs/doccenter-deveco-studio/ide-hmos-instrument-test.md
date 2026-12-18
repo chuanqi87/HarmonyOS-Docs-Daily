@@ -6,7 +6,7 @@
 
 鸿蒙电脑DevEco Studio支持应用/元服务测试框架，提供测试用例执行能力，提供用例编写基础接口，输出测试结果，支持用户开发简洁易用的自动化测试脚本，支持代码覆盖率统计。当前支持Instrument Test，测试用例存放在ohosTest测试目录下，需要运行在设备上。Instrument Test支持ArkTS/JS语言。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Vfhw-B43RNiox1R2cOfZlg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Xy3pG_6fSdy5aG-yrId4qA/note_3.0-zh-cn.png) 
 
 覆盖率测试不支持开启混淆。
  
@@ -17,7 +17,7 @@
 
 
 - 手动在ohosTest > ets > test文件夹下创建测试文件，文件名以.test.ets结尾，具体测试代码需要开发者根据业务逻辑进行开发，具体请参考[自动化测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/arkxtest-guidelines)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/K6gaU3_dQYW1jB_b1G0veg/zh-cn_image_0000002798591350.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/JN8a8WGCQSWboPTJnGtq2g/zh-cn_image_0000002810327190.jpg)
  
 
 - 在List.test.ets文件中添加创建的用例类，例如用例类abilityTest。
@@ -29,7 +29,7 @@ export default function testsuite() {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/sd03OvRwQRG5JGMTznFR-g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/zk1p8CFmRYOZxyFJavhPGg/note_3.0-zh-cn.png) 
 
 
 - 手动创建的工程或历史工程，ohosTest > ets > test文件夹下所有文件的文件名必须以.test.ets结尾。
@@ -57,21 +57,21 @@ export default function testsuite() {
  
 
 - 在工程目录中，单击右键 > 运行 '测试文件名称'，执行测试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/r4xi2InPRBu6uxzrp2bVnA/zh-cn_image_0000002827191171.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/lVoEAUx_SP-N24V18NrqrQ/zh-cn_image_0000002810167190.png)
  
 
 - 打开测试文件，单击测试套件左侧按钮。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/8sSiBvULQY-X-i6brvtX1g/zh-cn_image_0000002798751244.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/FHMSdfdeSzOBitXT_22QOg/zh-cn_image_0000002810327174.png)
  
 
-- 如果要根据自定义的配置执行Instrument Test，在[创建测试用例运行任务](#section1631610401035)后，点击DevEco Studio的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/VYVGF0gaROS3J3yb3yhhrw/zh-cn_image_0000002798751262.jpg)图标选择测试任务，然后单击右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/RCxeF3YtRoyTO5I9TiNhNA/zh-cn_image_0000002798751268.jpg)按钮执行Instrument Test。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/bdZZeFMLTQSnJ9u788WAOg/zh-cn_image_0000002827031237.png)
+- 如果要根据自定义的配置执行Instrument Test，在[创建测试用例运行任务](#section1631610401035)后，点击DevEco Studio的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/fiL0Uo5GRB6NuW3WrzgeRw/zh-cn_image_0000002838367121.jpg)图标选择测试任务，然后单击右侧的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/4enAOiGhQOWF7FXU5PJ9CQ/zh-cn_image_0000002810327192.jpg)按钮执行Instrument Test。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/x6VMqBmeT5ilYIioF8vDUg/zh-cn_image_0000002810327188.png)
  
 
  
 执行完测试任务后，查看测试结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Qs-JFn9mQ561rPj-VT8GPg/zh-cn_image_0000002798751242.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/FxeXpAwhRDyyvX5Y9Rz_Qg/zh-cn_image_0000002810167188.png)
  
  
 []()[]()
@@ -83,27 +83,27 @@ export default function testsuite() {
  
 
 - 方式一：在工程目录中，选中文件，单击右键 > 调试 '测试文件名称'，以调试模式执行测试任务。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/uSDLAHCdTWyBYH1Kc4MPxg/zh-cn_image_0000002798591324.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/D_U3UqnpQKOBoE-ljIYegA/zh-cn_image_0000002838367105.png)
  
 
-- 方式二：点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/riBh_8nGTwaOYNi2bBlCgg/zh-cn_image_0000002798591352.png)图标执行测试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ikTO-HZSTRS0cRdlo-iU3Q/zh-cn_image_0000002827031215.png)
+- 方式二：点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/gLcVlgwKRS6TrTkYuPEd6w/zh-cn_image_0000002838447135.png)图标执行测试。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/mFtPgSelQBG_9MKxIFeCfg/zh-cn_image_0000002838447115.png)
  
 
  
 在断点命中时，下方将出现调试器窗口。开发者可在该窗口中进行断点管理与基础调试能力的可视化操作，在断点命中时可查看当前线程的变量和堆栈信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/nMnkCnYvSrOsoWmc7xETtA/zh-cn_image_0000002827031213.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/yJU6rjWDRGaGoVJlOywcCw/zh-cn_image_0000002838447113.jpg)
  
 断点命中时，在调试窗口中将出现调试模式特有功能，如计算表达式、添加变量监视等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/XXYdUjUgREWxjaoBx1_91g/zh-cn_image_0000002827031231.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/t2ilGxZsTn-FFSK5PZmIwg/zh-cn_image_0000002838447127.jpg)
  
 在跳出所有断点后，测试结束，与运行模式相同，在测试窗口查看测试结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/6N_tc9PMQJqJgvAzlC863Q/zh-cn_image_0000002827191175.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/S3Mp0sXJS3SV9kVj7gyQ2w/zh-cn_image_0000002838447121.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/jq574mQmQAuzFl6R4qK9MQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/WqSf5X0QRsywSyitsUREeQ/note_3.0-zh-cn.png) 
 
 DevEco Studio支持设置调试代码类型，具体请参考[设置调试代码类型](#section386512457406)。
  
@@ -113,7 +113,7 @@ DevEco Studio支持设置调试代码类型，具体请参考[设置调试代码
 []()[]()
 #### [h2]覆盖率统计模式
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/r8G50qZIR4207ACjCPflKw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Lp9rzDyLSUGbqvqx_Q696A/note_3.0-zh-cn.png) 
 
 源码文件的命名不可为“test.ets”、“xx.test.ets”、“test.ts”和“xx.test.ts”，该命名的文件不会生成报告。
  
@@ -127,21 +127,21 @@ DevEco Studio支持设置调试代码类型，具体请参考[设置调试代码
  
 
 - 方式一：在工程目录中，选中文件，单击右键 > 使用覆盖率运行 '测试文件名称' ，执行测试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/HK7QwDiPQ7WA-p-mvmHkWg/zh-cn_image_0000002798751246.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/MoP8e69-S0q0tqL4iAtzfQ/zh-cn_image_0000002810327176.png)
  
 
-- 方式二：点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/52mXbQQ8Q3W5vCpEZNLqpA/zh-cn_image_0000002827031241.jpg)图标执行测试。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/hHXhU3AjSZC6bcUBoAi9WQ/zh-cn_image_0000002827031229.png)
+- 方式二：点击右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/V7u88Bm4ToSJs0s82B2yFw/zh-cn_image_0000002810167208.jpg)图标执行测试。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/xigPPiAhQ5mYFhb2Bhb2PQ/zh-cn_image_0000002838367117.png)
  
 
  
 启动测试后，进行编译构建，构建结束后自动拉起测试窗口，测试任务结束后，窗口中会打印测试报告的路径。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/G6GeQRBHSC69saYcMhmCJA/zh-cn_image_0000002827191191.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/6IVaAJf3QuGZBC-rdAPqXA/zh-cn_image_0000002810167206.png)
  
 在本地找到报告后鼠标右键快速查看，打开报告，查看ArkTS代码覆盖率详情。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/daBYQVKjQr6FWhn_mlKt3Q/zh-cn_image_0000002798751252.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/QTgXz1qZT6uT9qlRO7Vmsw/zh-cn_image_0000002810167196.png)
  
  
 []()[]()
@@ -150,12 +150,12 @@ DevEco Studio支持设置调试代码类型，具体请参考[设置调试代码
 默认情况下，测试用例可直接运行，如果需要自定义测试用例运行任务，可通过如下方法进行设置。
  
 
-- 点击编辑器顶部![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/wmhwY7Q0Qc-uAdL40gMTmg/zh-cn_image_0000002827191165.jpg)图标，选择管理配置进入配置管理界面。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/soST6vANS2-UkUE8MCvRHw/zh-cn_image_0000002827191185.png)
+- 点击编辑器顶部![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/LJtWXWSjQwSCA3XB4Udt7w/zh-cn_image_0000002810327170.jpg)图标，选择管理配置进入配置管理界面。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/JiGNApF8Tay0hkypqQDzMA/zh-cn_image_0000002838367119.png)
  
 
-- 在管理配置界面，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/nVmyMo2UQfSoP6oiSrXowg/zh-cn_image_0000002827191169.jpg)按钮，在弹出的下拉菜单中，点击Test，输入名称后点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/8Lu-OBvDQLGaeJR_SaTvkg/zh-cn_image_0000002827191179.png)图标打开配置面板。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Z9QB8Ga9S86lIOq4493S4A/zh-cn_image_0000002827191173.jpg)
+- 在管理配置界面，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/A43zja8WQNiuwpCK335VQg/zh-cn_image_0000002838367107.jpg)按钮，在弹出的下拉菜单中，点击Test，输入名称后点击右侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/bwiO_xmwT_WASq1sg41MPQ/zh-cn_image_0000002838367115.png)图标打开配置面板。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/UsFgHLxSSM2v5frrAIYgmw/zh-cn_image_0000002838447119.jpg)
  
 
 - 根据实际情况，配置Instrument Test的运行参数。
@@ -167,7 +167,7 @@ DevEco Studio支持设置调试代码类型，具体请参考[设置调试代码
 - 如果不涉及UI测试，勾选Only OhosTest Package，则只会推送OhosTest测试包到设备上，不会推送HAP/HSP包，可以缩短推包时间。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Ri0BIUiRSVWtE37hrFuZCQ/zh-cn_image_0000002798751250.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/_HfIwH1uQYyDFXuyH2y7Lg/zh-cn_image_0000002810167194.png)
  
 
  
@@ -177,11 +177,11 @@ DevEco Studio支持设置调试代码类型，具体请参考[设置调试代码
 
 
 - 在用例编写时，通过配置it的第二个入参，为每个用例添加过滤参数。此参数用于为测试用例添加标注，不添加则参数默认为0表示未被标注。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iDJwigkORte7LoDnPf6rMA/zh-cn_image_0000002827191167.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/52xZ1SIIT2mCg2xywkbsQA/zh-cn_image_0000002810327172.png)
  
 
 - 打开运行/调试配置窗口，在Test Args输入框中添加测试参数。例如将测试参数配置为level=1; size=medium。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/u52LDdGwSpqY1rCBR2B8sg/zh-cn_image_0000002798591338.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/b5tOBJNBRHqjAL0njYNSRA/zh-cn_image_0000002810167198.png)
  
  
 
@@ -223,7 +223,7 @@ testType
  
 
 - 完成以上配置后，在运行此项配置对应的测试任务时，只运行过滤后的测试用例。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/fie2xeoHRgKvcCoPUZAHbw/zh-cn_image_0000002798751240.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/7ANLyZNoSCCaFfiI1z8sow/zh-cn_image_0000002810167186.png)
  
 
  
@@ -233,7 +233,7 @@ testType
 
 打开测试配置窗口，点击调试器页签，设置调试类型。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/qY9AbpSHRTq_58e1xyY6kg/zh-cn_image_0000002798751248.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/0thHn3BwSGqeSZUdRCRS8A/zh-cn_image_0000002838367111.png)
  
 调试类型默认为Detect Automatically，关于各调试类型的说明如下表所示：
   
@@ -275,7 +275,7 @@ Dual(ArkTS/JS + Native)
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/cyF2M9QpSj-9EqTsWjqcSA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/16rSRe_ZS46o_N1-xKk4wQ/note_3.0-zh-cn.png) 
 
 调试C++代码时，当前模块及所有依赖的HSP模块的[Address Sanitizer配置](#section8352185341915)要保持一致，若不一致，可能无法进入C++代码的断点处。
  
@@ -289,14 +289,54 @@ Instrument Test针对C/C++方法提供ASan检测能力，关于ASan的介绍请�
  
 
 - 在运行/调试配置窗口，选择对应的Instrument Test，点击诊断页签，勾选Address Sanitizer选项，勾选后，测试包和源码包均开启ASan能力。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/dR4Ik79LQU6LtKSuwiXlyg/zh-cn_image_0000002798591344.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/QsuGKu-eSSWL4fYyQwEaZw/zh-cn_image_0000002838447129.png)
  
 
 - 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS_ENABLE_ASAN=ON”，表示以ASan模式编译so文件。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/_ZTc5kBoRuqmhmx93aJLWA/zh-cn_image_0000002827191177.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/UBttbRj4QNqWo4z5HMYMYA/zh-cn_image_0000002810327180.png)
  
 
 - 运行测试用例。
 
 - 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/ipYzQNGcQ7aZACB95a6NIA/zh-cn_image_0000002827191195.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4mmjzCzfT8isbWqi6qNw7w/zh-cn_image_0000002838367127.png)
+ 
+
+ 
+ 
+[]()[]()
+#### 使用命令行执行测试
+
+通过命令行方式执行Instrument Test，在工程根目录下执行命令：
+```screen
+hvigorw onDeviceTest -p module={moduleName} -p coverage={true|false} -p scope={suiteName}#{methodName} -p ohos-debug-asan={true|false} -p patch={patchPath} -p device={SN}
+```
+ 
+
+- module：执行测试的模块，默认为执行所有模块的用例。
+
+- coverage：是否生成覆盖率报告，默认为true，在<module-path>/.test/default/outputs/ohosTest/reports路径下生成两份报告，一份是html格式（index.html），一份是json格式（coverageReport.json），具体参考[查看覆盖率报告](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ui-test#section10394362109)。
+
+- scope：格式为{suiteName}#{methodName}或{suiteName}，分别表示测试用例级别和测试套件级别的测试，默认为执行当前模块的所有用例。
+
+- ohos-debug-asan：是否启用ASan检测，默认为false。
+ASan日志路径：<module-path>/.test/default/intermediates/ohosTest/coverage_data
+ 
+
+- patch：可选参数，指定代码补丁文件路径，用于统计增量代码覆盖率。仅支持绝对路径，后缀必须为.patch或.diff，可以通过git diff等命令生成。
+
+- device：可选参数，用于连接多个设备时指定某个设备进行测试。设备的SN号可以通过命令hdc list targets获取。缺省时会使用hdc list targets命令返回的第一个设备。
+
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/H9d3bEs0TDy-6emlAO9vWQ/note_3.0-zh-cn.png) 
+
+
+- 通过命令行执行测试时，不支持配置product，默认为default。
+
+- 多个module和scope之间用逗号隔开。
+
+ 
+
+ 
+ 
+测试结果文件：<module-path>/.test/default/intermediates/ohosTest/coverage_data/test_result.txt。

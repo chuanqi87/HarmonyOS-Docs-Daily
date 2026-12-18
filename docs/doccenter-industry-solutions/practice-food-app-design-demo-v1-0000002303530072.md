@@ -21,7 +21,7 @@
 []()[]()
 #### 应用布局
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/4KcXfYXgQ_Wm2xEM0tw6OA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/UG3soa-FT5eKe5BVeXUq_g/note_3.0-zh-cn.png) 
 
 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
  
@@ -38,7 +38,7 @@
 - 平板/PC等大屏设备上，底部页签自动转为侧边导航，内容区限宽显示。
 
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Q7ICTLbYSjK341WWswN6jg/zh-cn_image_0000002827364551.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/jwTCLoL8THeiSSL5VuiliQ/zh-cn_image_0000002827364551.png)
  
 
   
@@ -86,7 +86,7 @@
  | 
 我的
    | 
-账户、扫码点餐、卡券中心、收货地址、礼品卡、设置
+账户、扫码点餐、客服中心、意见反馈、设置
   
   
  
@@ -106,7 +106,7 @@
  
 图1 软件视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/cGb0fUpPTuudXztIoJkSWA/zh-cn_image_0000002827245103.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/MBrQX9SDS-6zosg_ExxnDw/zh-cn_image_0000002827245103.png)
  
 []()[]()
 #### [h2]逻辑视图设计
@@ -116,7 +116,7 @@
  
 图2 逻辑视图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/VbA5AymQSFegeNkqBQMxsw/zh-cn_image_0000002827601989.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/EcL08XI2S3imkCHaF0lXrA/zh-cn_image_0000002810305126.png)
  
 []()[]()
 #### 公共关键技术方案
@@ -141,7 +141,7 @@
  
 图3 点餐功能设计
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/_hrXgsxtQg2ZCjJTO-qRxw/zh-cn_image_0000002798645510.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/hEHaVGP4S523sy5db2zC2w/zh-cn_image_0000002798645510.png)
  
 方案设计
  
@@ -167,7 +167,7 @@
  
 图4 餐饮店地址选择功能设计
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/aMWBrU1ITJCH24Whsf6K1Q/zh-cn_image_0000002827245681.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ZM3VDOebSMqqPIDvPACz0g/zh-cn_image_0000002827245681.png)
  
 方案设计
  
@@ -185,7 +185,7 @@
 []()[]()
 #### 行业创新设计
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sV2R-lVQRDiIutXstS4nbA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/4M3XZZEtSVqT_VvdDPIvGQ/note_3.0-zh-cn.png) 
 
 结合HarmonyOS生态，针对行业的创新场景设计，开发者可以参考行业创新设计方案，实现创新场景代码。
  
@@ -211,7 +211,7 @@
 []()[]()
 #### 应用框架代码
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/V-GJ7C9pR3GMxKH74OwJUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/HkVuh3UnRHqZ8EWj6R6RFg/note_3.0-zh-cn.png) 
 
 本篇代码非元服务的全量代码，只包括元服务的部分框架代码。
  
@@ -242,6 +242,68 @@
 
 - 安装DevEco Studio，详情请参考[使用指南](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-tools-overview)。
 
+- 工程在module.json5中声明以下权限： 
+
+
+ | 
+权限
+   | 
+授权方式
+   | 
+用途
+  
+  
+ | 
+ohos.permission.LOCATION
+   | 
+user_grant
+   | 
+获取精准位置，匹配最近的门店
+  
+ 
+ | 
+ohos.permission.APPROXIMATELY_LOCATION
+   | 
+user_grant
+   | 
+获取模糊位置
+  
+ 
+ | 
+ohos.permission.INTERNET
+   | 
+system_grant
+   | 
+访问网络，加载地图等在线数据
+  
+ 
+ | 
+ohos.permission.GET_NETWORK_INFO
+   | 
+system_grant
+   | 
+获取设备网络状态
+  
+ 
+ | 
+ohos.permission.GYROSCOPE
+   | 
+system_grant
+   | 
+获取陀螺仪传感器数据
+  
+ 
+ | 
+ohos.permission.ACCELEROMETER
+   | 
+system_grant
+   | 
+获取加速度传感器数据
+  
+  
+ 
+ 
+
  
  
 []()[]()
@@ -253,7 +315,7 @@
  
 图5 features层集成的HAR列表
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/0giIHnnAS-e7bIceDKJAqg/zh-cn_image_0000002798646790.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/JFIz-6RSRDK72cqygqSlDw/zh-cn_image_0000002798646790.png)
  
 ```txt
 ├── common
@@ -294,12 +356,12 @@
 │   │       ├── PageAddAddress.ets         // 新增外卖地址
 │   │       └── PageTakeOut.ets            // 外卖地址列表
 │   ├── feature_map/src/main/ets/
-│   │   ├── utils                          // 工具类
-│   │   │   └── MapUtil.ets                // 地图工具类
 │   │   ├── model                          // 模型
 │   │   │   └── ShopModelData.ets          // 店铺数据
-│   │   └──pages                           // 页面
-│   │       └── PageShopList.ets           // 店铺选择页面
+│   │   ├── pages                          // 页面
+│   │   │   └── PageShopList.ets           // 店铺选择页面
+│   │   └── utils                          // 工具类
+│   │       └── MapUtil.ets                // 地图工具类
 │   ├── feature_mine/src/main/ets/
 │   │   ├── components                     // 组件
 │   │   │   └── MineComponent.ets          // 我的组件
@@ -487,6 +549,37 @@ aboutToAppear(): void {
       }
     }
   };
+}
+```
+ 
+点击门店列表项时，地图相机移动到对应门店位置：
+ 
+```ts
+.onClick(() => {
+  this.preChooseShop = detail.name;
+  let gcj02Position = MapUtil.convertToGcj02(detail.latitude, detail.longitude);
+  this.latitude = gcj02Position.latitude;
+  this.longitude = gcj02Position.longitude;
+  // Create a CameraUpdate object
+  let cameraPosition: mapCommon.CameraPosition = {
+    target: {
+      latitude: gcj02Position.latitude,
+      longitude: gcj02Position.longitude
+    },
+    zoom: 16
+  };
+  let cameraUpdate: map.CameraUpdate = map.newCameraPosition(cameraPosition);
+  // Move the camera
+  this.mapController?.animateCamera(cameraUpdate, 1000);
+  this.mapController?.moveCamera(cameraUpdate);
+});
+```
+ 
+为已选中的门店显示选中标记：
+ 
+```ts
+if (detail.name === this.preChooseShop) {
+  Image($r('app.media.ic_public_choose_new')).width(50).height(50).margin({ bottom: 10, right: 1 });
 }
 ```
  

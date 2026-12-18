@@ -7,7 +7,7 @@
      []()[]()     
 #### 场景介绍
      
-从5.0.0(12)开始，新增提供统一的安全审计数据单客户端订阅与取消订阅接口，应用可以获取设备上的安全审计数据（详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-securityaudit-api#notifyevent)），以支撑审计相关业务。
+从API版本5.0.0(12)开始，新增提供统一的安全审计数据单客户端订阅与取消订阅接口，应用可以获取设备上的安全审计数据（详见[API参考](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-securityaudit-api#notifyevent)），以支撑审计相关业务。
     
     
      []()[]()     
@@ -19,7 +19,7 @@
      []()[]()     
 #### 业务流程
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/0Fm6KNsQQGiBi-T0y75Yxw/zh-cn_image_0000002834385461.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/bAphs4AkQVWSQUavDXMnlg/zh-cn_image_0000002810364248.png)
      
 流程说明：
      
@@ -61,7 +61,7 @@ Device Security Kit调用回调函数通知应用。
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/_9clZS60SC-tE6NpzxAH-w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/twFtCq8WSau2kr5bOiA_EQ/note_3.0-zh-cn.png)       
        
         
 -          

@@ -4,7 +4,7 @@
 # ArkTS API错误码
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ow0r6GucRK2hpvOI44FgIg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/2qYGLHIeToiUzgvJ4GHi9w/note_3.0-zh-cn.png) 
  
 以下仅介绍本模块特有错误码，通用错误码请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
   
@@ -15,7 +15,7 @@
 
 错误信息
  
-Internal error.
+Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database.
  
 错误描述
  
@@ -235,7 +235,7 @@ This strategy has not been started yet.
 
 错误信息
  
-Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.
+Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.
  
 错误描述
  

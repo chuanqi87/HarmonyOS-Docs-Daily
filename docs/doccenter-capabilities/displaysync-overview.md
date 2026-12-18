@@ -26,7 +26,7 @@ HarmonyOS支持可变帧率能力，开发者通过使用可变帧率接口，�
 
 - 通过XComponent在Native侧申请独立的绘制帧率，用于游戏等自绘制内容的绘制，具体可见[请求自绘制内容绘制帧率](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/displaysync-xcomponent)。
 
-- 通过NativeVsync在Native侧申请独立的绘制帧率，用于非UI线程的绘制，具体可见[NativeDisplaySoloist开发指导 (C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/displaysoloist-native-guidelines)。
+- 通过DisplaySoloist在Native侧申请独立的绘制帧率，用于非UI线程的绘制，具体可见[NativeDisplaySoloist开发指导 (C/C++)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/displaysoloist-native-guidelines)。
 
  
   
@@ -37,7 +37,7 @@ HarmonyOS支持可变帧率能力，开发者通过使用可变帧率接口，�
  
 开发者通过设置有效的期望绘制帧率后，系统会收集设置的请求帧率，进行决策和分发，在渲染管线上进行分频，尽量能够满足开发者的期望帧率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/82fkfNuMSky4J-RtXfr0MQ/zh-cn_image_0000002805986104.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/tLMw9ulUTZ-NSA_sKCRGEg/zh-cn_image_0000002838524473.jpg)
  
 如上图所示，应用层的多种UI（动画组件、UI绘制、XComponent自绘制及非UI线程绘制）可以通过相对应的可变帧率接口（expectedFrameRateRange、displaySync、OH_NativeXComponent_SetExpectedFrameRateRange及DisplaySoloist）接入到控帧系统。控帧系统收集UI设置的期望绘制帧率，参与到框架层的整机刷新率决策；服务端根据决策出的刷新率结果进行绘制帧率分发，逐级传递到应用层的各类UI。同时，硬件层也会根据整机刷新率的决策结果，完成硬件器件的刷新率切换。
  

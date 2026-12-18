@@ -176,7 +176,7 @@ Button('AppFreeze')
       
       
 -        
-点击DevEco Studio界面中的运行按钮，运行应用工程，然后在应用界面中点击按钮“appFreeze”，触发一次应用冻屏事件。
+点击DevEco Studio界面中的运行按钮，运行应用工程，然后在应用界面中点击按钮“AppFreeze”，触发一次应用冻屏事件。
       
      
     

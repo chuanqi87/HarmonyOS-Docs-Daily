@@ -277,7 +277,7 @@ requestUserAuth(context: common.UIAbilityContext, appConfig: AppConfig): Promise
  
  | 1019000002  | The user has not authorized the application to access this interface. 
  
- | 1019000009  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. 
+ | 1019000009  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. 
  
  | 1019000010  | Capability is not supported on current device. function requestUserAuth can not work correctly due to limited device capabilities. 
   
@@ -1017,7 +1017,7 @@ startGuardStrategy(strategyName: string): Promise<void>
  
  | 801  | Capability not supported. function startGuardStrategy can not work correctly due to limited device capabilities. 
  
- | 1019000001  | Internal error. 
+ | 1019000001  | Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database. 
  
  | 1019000002  | The user has not authorized the application to access this interface. 
  
@@ -1096,7 +1096,7 @@ startGuardStrategy(strategyName: string, startDate: Date): Promise<void>
  
  | 1019000007  | The strategy is already being executed. 
  
- | 1019000009  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. 
+ | 1019000009  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. 
  
  | 1019000010  | Capability is not supported on current device. function startGuardStrategy can not work correctly due to limited device capabilities. 
   
@@ -1413,7 +1413,7 @@ queryGuardStrategyData(strategyName: string): Promise<GuardStrategyData>
   
  | 201  | Permission verification failed. The application does not have the permission required to call the API. 
  
- | 1019000001  | Internal error. 
+ | 1019000001  | Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database. 
  
  | 1019000002  | The user has not authorized the application to access this interface. 
  
@@ -1421,7 +1421,7 @@ queryGuardStrategyData(strategyName: string): Promise<GuardStrategyData>
  
  | 1019000008  | This strategy has not been started yet. 
  
- | 1019000009  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed. 
+ | 1019000009  | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. 
  
  | 1019000010  | Capability is not supported on current device. function queryGuardStrategyData can not work correctly due to limited device capabilities. 
  

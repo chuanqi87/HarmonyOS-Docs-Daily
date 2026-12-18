@@ -15,13 +15,13 @@
 -        
 文本提示可碰一碰分享至 HarmonyOS 5 及以上版本手机。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/VDv93CxaTh2lu1UGB8cC4A/zh-cn_image_0000002806146642.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/knGMRT_ESRuFgOcv3eWfbA/zh-cn_image_0000002838485109.png)
       
       
 -        
 动图提示可碰一碰分享。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8rllNH_4RTK72H1HapKHqQ/zh-cn_image_0000002834386403.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/kI_veOM_STWlJwhPOAc-9A/zh-cn_image_0000002810365182.png)
        
 Share Kit提供统一的动图资源文件以方便应用接入。
        
@@ -62,7 +62,7 @@ Share Kit提供统一的动图资源文件以方便应用接入。
           
 预览图：支持最小宽高比1:4，超出部分将被裁剪。
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/VwQQ0Yg5QFqmJU_0QhzRqA/zh-cn_image_0000002805986714.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/_VXSdOxhScWh-Cl2JmT1zw/zh-cn_image_0000002838525081.png)
                  
         
           | 沉浸式大卡布局          |           
@@ -88,7 +88,7 @@ Share Kit提供统一的动图资源文件以方便应用接入。
           
 4. 应用图标：无需配置，系统将默认获取应用图标用于显示在卡片底部。
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/WsngBPgLSvOn3hZEHtRnTQ/zh-cn_image_0000002834466397.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/5i1velsiScy_jgmxJJGagQ/zh-cn_image_0000002810525178.png)
                  
         
           | 白卡上下布局          |           
@@ -112,7 +112,7 @@ Share Kit提供统一的动图资源文件以方便应用接入。
           
 4. 应用图标：无需配置，系统将默认获取应用图标用于显示在卡片底部。
                    |           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/MJ0PyYJESqW3OakXvPGu7A/zh-cn_image_0000002806146644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Qgf2-dbESDqMcMkZ9BOvag/zh-cn_image_0000002838485111.png)
                  
              
      
@@ -223,11 +223,11 @@ export default struct Index {
           | 碰一碰发送端          |           
 若对端已登录华为账号，将展示接收端华为账号昵称和头像。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/NwySoZYwR8aQs9JZG8oYuw/zh-cn_image_0000002834386405.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/UyQ86FydRe6jB9oREGrtmw/zh-cn_image_0000002810365184.png)
                    |           
 若对端未登录华为账号，将展示接收端设备信息。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/MHNTTzyITGGS9vN5EvuPzg/zh-cn_image_0000002805986716.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/-sjD4GWCRg69MUHYAgJFfw/zh-cn_image_0000002838525083.png)
                  
         
           | 碰一碰接收端          |           
@@ -235,13 +235,13 @@ export default struct Index {
           
 说明： 若发送端为HarmonyOS NEXT 5.0.0.123 SP16之前的版本，则不会展示任何信息。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4PMArQhmT9WgIlvilHhHbg/zh-cn_image_0000002834466399.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/D-8DZYGOQzaqLdmRFn1JvA/zh-cn_image_0000002810525180.png)
                    |           
 若对端未登录华为账号，将展示发送端设备信息。
           
 说明： 若发送端为HarmonyOS NEXT 5.0.0.123 SP16之前的版本，则不会展示任何信息。
           
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/7h4uEzZeSW-QtwPMJo-G-g/zh-cn_image_0000002806146646.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/oKpUJBKlQnW9q2byrJhqiw/zh-cn_image_0000002838485113.png)
                  
              
      
@@ -356,7 +356,7 @@ export default struct Index {
      
 效果图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Mh0OHYluTfiA9KDn9cNjHA/zh-cn_image_0000002834386407.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/K0jmGVonRiuerWzFvH75UA/zh-cn_image_0000002810365186.png)
      
 示例代码：
      

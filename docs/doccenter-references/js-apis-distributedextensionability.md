@@ -24,7 +24,7 @@ DistributedExtensionAbility（分布式扩展能力）模块提供了面向多�
     
 协同Extension的核心类结构及其与上下文、自定义子类的关系如下图所示。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Y7uQo5KVTs-0kUr_ylhlxQ/zh-cn_image_0000002834467913.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/iR2o7gCeRne2kEnhNT3rIA/zh-cn_image_0000002810526676.png)
     
 如上图所示：
     
@@ -36,7 +36,7 @@ DistributedExtensionAbility（分布式扩展能力）模块提供了面向多�
     
 开发者通过继承 DistributedExtensionAbility 并实现 onCreate、onCollaborate、onDestroy 生命周期回调，即可获得多设备限定协同场景相应能力。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/HW5PPf60T9OgVCFNM1zzog/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/QvedxqyeR0eCV6AAM4qcRQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 20开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       

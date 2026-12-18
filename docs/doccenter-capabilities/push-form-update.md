@@ -11,7 +11,7 @@
      
 面对需要实时更新信息的应用卡片，Push Kit向开发者提供了卡片刷新服务。应用通过集成Push Kit后获取Push Token，基于Push Kit的系统级通道，便可以在合适场景向用户即时推送卡片内容，从而提升用户的感知度和活跃度。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/N1ZSyuwfSSKLWH8bxNQNUA/zh-cn_image_0000002805986648.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/T4F-nk-hT6eLzWyOFD0RfA/zh-cn_image_0000002838525015.png)
     
     
      []()[]()     
@@ -29,7 +29,7 @@
      
 应用每张卡片独占刷新上限限制，单张服务卡片刷新消息数量按[华为应用市场应用分类示例](https://developer.huawei.com/consumer/cn/doc/doccenter-distribution/classify-1)划分，具体频控规则请参考[ArkTS卡片Push刷新](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-update-by-push)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/enDfgmxsS8ShK4PmpfytgQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/CwU_7BIgQ2qEyYlr_lO79Q/note_3.0-zh-cn.png)       
        
 不论是测试消息还是正式消息，卡片刷新消息单次发送仅能携带一个Token。
       
@@ -275,19 +275,19 @@ push-type：1表示服务卡片刷新场景。
 -          
 moduleName：项目模块级别下的 src/main/module.json5 中的 module 标签下的name值。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/nnTEljoJQeS6Lp5YbwYNdw/zh-cn_image_0000002834466331.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/jk8mWuNHQE6NoeC6WsGsew/zh-cn_image_0000002810525112.png)
         
         
 -          
 abilityName：项目模块级别下的src/main/module.json5中的extensionAbilities标签下的服务卡片的ability名称。
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-zfQuKlTQ42piV3OiB8vYA/zh-cn_image_0000002806146578.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/pepLmgLcTH-KeYWC2o7OtQ/zh-cn_image_0000002838485045.png)
         
         
 -          
 formName：项目模块级别下的src/main/resources/base/profile/form_config.json中forms标签下服务卡片的名称。下图以卡片配置文件form_config为例：
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/3ZZ7jzfcTMW_tdH85lbdiw/zh-cn_image_0000002834386339.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/fNKK5mBBQ6uEH2p-I26Z4g/zh-cn_image_0000002810365118.png)
         
         
 -          
@@ -301,15 +301,15 @@ formId：服务卡片的实例ID，当卡片的[onAddForm](https://developer.hua
 -          
 formData：填写待刷新服务卡片的业务数据，该数据来源于项目模块级别下的src/main/ets/widget/pages/WidgetCard.ets文件下的声明式范式组件名称。下图以卡片页面文件WidgetCard为例：
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Ob2UdIVQQC23i4cY9I5nwg/zh-cn_image_0000002805986650.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Qc2-5r-CRk-lLwxFuF6seA/zh-cn_image_0000002838525017.png)
         
         
 -          
 images：待刷新服务卡片业务数据中的图片数据，其中keyName为您服务卡片中图片控件的key值，url为图片的地址，下图以卡片页面文件WidgetCard为例：
          
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/UPY2wMySSPqSCvIa9dHZjA/zh-cn_image_0000002834466333.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/FdtXyrhLToyyjiD84iOafw/zh-cn_image_0000002810525114.png)
          
-          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/yqHqGuYgRjuzjLE9bhCMFg/note_3.0-zh-cn.png)           
+          ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/H3HYzZbARoayBDMeNXNC0Q/note_3.0-zh-cn.png)           
            
 Push Kit禁止推送包含敏感信息的图片。
            

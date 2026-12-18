@@ -41,7 +41,7 @@ hdc shell
 bm dump -n com.example.myapplication | grep fingerprint
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/8AwKjqOvRVeYaGQ-aDFHsg/zh-cn_image_0000002806144404.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/CAbaxfROR06uYA8oOMHM0A/zh-cn_image_0000002810522938.png)
      
       
 -        
@@ -103,9 +103,9 @@ hdc shell
 bm dump -n com.example.myapplication | grep appIdentifier
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/GjhDYtIXQa-Y_KpusG2kVg/zh-cn_image_0000002834384163.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/MkT0VaRERfeCqMH7nfso0A/zh-cn_image_0000002838482873.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/es5QZ8Y3QIWQ_t5_SAamsw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/vpDEvhdwQd-oP_zfHfbpNg/note_3.0-zh-cn.png)       
        
 若因签名文件较旧等原因导致appIdentifier为空，可使用[appId](#什么是appid)作为应用的唯一标识。
       
@@ -153,7 +153,7 @@ hdc shell
 bm dump -n ohos.app.hap.myapplication |grep '"appId":'
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/xc-E7jkcQJ-AjMfkORpXag/zh-cn_image_0000002805984472.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/sqgMdeLDQjGa2ySnPG3JSA/zh-cn_image_0000002810362946.png)
     
     
      []()[]()     
@@ -177,7 +177,7 @@ hdc shell
 bm dump -n ohos.app.hap.myapplication |grep uid
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/mhF0Y7pASL6zb-CoAvG-7A/zh-cn_image_0000002834464159.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/jSelOohxRbuM4gvBZ6tNhQ/zh-cn_image_0000002838522845.png)
      
       
 - 可以调用[bundleManager.getBundleInfoForSelf](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-bundlemanager#bundlemanagergetbundleinfoforself)获取自身的BundleInfo应用包信息，示例代码可以参考[如何获取应用信息中的appId](#如何获取应用信息中的appid)，取值方式为bundleInfo.appInfo.uid。
@@ -195,7 +195,7 @@ HSP模块和HAR模块被调用时，主要的区别在Module2（HSP/HAR）模块
        
 如图所示，编译构建后，HAR模块被打包到各个模块之中，所以其入口模块仍然是HAP模块，napi_load_module_with_info中第2个参数的模块名称要填HAP模块中oh-package.json5中定义的依赖HAR的名称，而不是HAR模块的实际名称。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/CcGQmFgETJS3dUxTN7psiQ/zh-cn_image_0000002806144406.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/QoLvW57VSAqDckLOJGD1ag/zh-cn_image_0000002810522940.png)
       
       
 -        

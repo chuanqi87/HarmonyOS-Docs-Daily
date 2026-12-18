@@ -49,7 +49,7 @@
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/YoDFxv90SfGnJ0WsiUzbYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/bdgvKiSiRA2rdTMj8tr2Gw/note_3.0-zh-cn.png)       
        
 [projectId] ：项目ID，登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”，在项目列表中选择对应的项目，左侧导航栏选择“项目设置”，在该页面获取。
       
@@ -123,7 +123,7 @@ JWT方式
      []()[]()     
 #### 请求示例
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/PKR_WJptTk6vOltEc4P2XA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/XRNETDRRTgCBgdwDTAyeKA/note_3.0-zh-cn.png)       
        
 根据不同状态必传参数、选填参数发送请求。以外卖自取场景为例。
       
@@ -632,7 +632,7 @@ user close service.
      
 处理步骤
      
-请检查服务动态开关是否关闭，如关闭，需打开开关后再调用接口进行测试。服务动态开关设置路径：桌面主屏从左往右滑进入负一屏，点击头像进入“我的”，点击页面右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/wIKKg0FRQ_ammNRG3Pag0A/zh-cn_image_0000002805988610.png)，再点击“动态管理”，在“服务动态”列表找到对应的场景开关进行操作。
+请检查服务动态开关是否关闭，如关闭，需打开开关后再调用接口进行测试。服务动态开关设置路径：桌面主屏从左往右滑进入负一屏，点击头像进入“我的”，点击页面右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/NcgjqMazQAKQS1HsKjCrEQ/zh-cn_image_0000002838526965.png)，再点击“动态管理”，在“服务动态”列表找到对应的场景开关进行操作。
     
     
      []()[]()     
@@ -718,11 +718,11 @@ no authorization device.
      
       
 -        
-方式一：桌面主屏从左往右滑进入负一屏，点击头像进入“我的”，点击页面右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Ws0dnBoxQlGsSPtqhylWZA/zh-cn_image_0000002805988610.png)，再点击“设置 > 服务数据同步 > 本设备开关打开”，开启设备授权。
+方式一：桌面主屏从左往右滑进入负一屏，点击头像进入“我的”，点击页面右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/H-lL3ZpOTX-XtmfilPImxQ/zh-cn_image_0000002838526965.png)，再点击“设置 > 服务数据同步 > 本设备开关打开”，开启设备授权。
       
       
 -        
-方式二：打开任意元服务，点击页面右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/xQsFAQHSQaKO-LjWK_e0Vw/zh-cn_image_0000002805988610.png)，再点击“设置 > 服务数据同步 > 本设备开关打开”，开启设备授权。
+方式二：打开任意元服务，点击页面右上角![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/JvlxPX13QhaAyNMf3jg3XA/zh-cn_image_0000002838526965.png)，再点击“设置 > 服务数据同步 > 本设备开关打开”，开启设备授权。
       
      
     

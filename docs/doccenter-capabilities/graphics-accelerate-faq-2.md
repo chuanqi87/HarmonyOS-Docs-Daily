@@ -10,19 +10,19 @@
  
 Demo中运动角色出现头身分离等严重拖影现象，角色头部向右偏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/wnEPcRXhRkeEcSaopWRdSw/zh-cn_image_0000002806146156.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/tixO0mpDTvWnRhZD4kuHug/zh-cn_image_0000002838484625.png)
  
 原因分析
  
 通过抓帧查看模板缓冲中的模板值，发现头发区域模板值为0，身体区域模板值为0x80。由于角色头、身均属于运动目标区域，应该将所有运动物体区域的模板值第8位标记为1。错误的头部区域模板值导致超帧效果出现头身分离的严重拖影现象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/eNKNErz4RZGF3N4lx7ec9Q/zh-cn_image_0000002834385915.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/I7qoIUi4Q5G823UsyG0blA/zh-cn_image_0000002810364698.png)
  
 处理步骤
  
 基于分析结论，造成头身分离拖影现象的主要原因是运动区域模板值未统一标记为1xxx xxxx。因此将运动角色头发和面部区域的模板值统一改为0x80，保持和身体模板值一致，头身分离的拖影现象消失，效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/r4j4MKk7QUKE85E6wi9xLA/zh-cn_image_0000002805986226.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/2oXEdaTlR2q5gI5LeMGGrw/zh-cn_image_0000002838524595.png)
  
 代码示例
  
@@ -58,7 +58,7 @@ Shader "Standard_with_stencil"
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/vZVHUE0pQReknJVVDGclBA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/Sma0QX_wTGaPuBadVBIGSQ/note_3.0-zh-cn.png) 
  
 不同管线的Shader中需要配置模板值的Pass不同，如下：
   

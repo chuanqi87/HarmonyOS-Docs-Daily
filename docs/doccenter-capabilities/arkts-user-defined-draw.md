@@ -9,7 +9,7 @@
      
 当某些组件本身的绘制内容不满足需求时，可使用组件自定义绘制功能，在原有组件基础上部分绘制、或者全部自行绘制，以达到预期效果。例如：独特的按钮形状、文字和图像混合的图标等。NDK提供了自定义绘制节点的能力，通过自定义绘制事件，开发者可以实现基于NDK侧[ArkUI_NodeType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-h#arkui_nodetype)中ARKUI_NODE_CUSTOM类型节点的自绘制能力。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-VW5eJoiQsinaVEWRFltPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/toqkxKD1Q0SmzEGNw3AKEg/note_3.0-zh-cn.png)       
        
         
 - ArkTS的自定义绘制能力和示例请参考[自定义绘制修改器 (DrawModifier)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-extension-drawmodifier)。
@@ -23,7 +23,7 @@
      
 自定义绘制提供了五个绘制层级，从低到高依次为：内容背景层（drawBehind）、内容层（drawContent）、内容前景层（drawFront）、前景层（drawForeground）和浮层（drawOverlay）。开发者可以根据需求选择合适的层级进行绘制。自定义绘制层级图如下所示。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/QkNIaxA-SyS64L9yU_7y-w/zh-cn_image_0000002806145250.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/qLf8u6H8QUyoqK7SrlfqNg/zh-cn_image_0000002810523786.png)
      
 开发者可以通过注册相应的事件类型来实现不同层级的自定义绘制，不同层级对应的枚举如下，NDK接口支持的事件类型范围请参考[ArkUI_NodeCustomEventType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-node-node-attributes-custom-attributes-h#arkui_nodecustomeventtype)枚举值。
      
@@ -51,7 +51,7 @@
      
 以下场景基于[接入ArkTS页面](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-access-the-arkts-page)章节，创建前置工程。内容绘制的完整示例请参考[NativeDrawPageSample](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/ArkUISample/NativeType/NativeDrawPageSample)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/pU0M8J8_QiqMByXXhjc1nQ/zh-cn_image_0000002806145302.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/2oy_-Bx8T4mh-edkFEo54w/zh-cn_image_0000002838483773.jpg)
      
       
 -        
@@ -129,7 +129,7 @@ OH_Drawing_PathDestroy(path);
      
 以下示例创建了一个自定义绘制组件，实现自定义矩形绘制、自定义绘制内容前景层和内容背景层，并支持使用[自定义布局容器](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ndk-build-custom-components#自定义布局容器)进行布局排布。完整示例请参考[NativeNodeUtilsSample](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/ArkUISample/NativeType/NativeNodeUtilsSample)。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/InebVQx7QRGu3Mfh4A53Bw/zh-cn_image_0000002834385059.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/v27gA3bQSsKIW6j2TEVjvg/zh-cn_image_0000002810363846.jpg)
      
 图中深蓝矩形为drawFront内容前景层，浅蓝色矩形为drawContent内容层，白色矩形为drawBehind内容背景层。三层的叠加关系用于验证多层级绘制顺序是否符合预期。
      
@@ -428,11 +428,11 @@ napi_value DestroyNativeRoot(napi_env env, napi_callback_info info)
      
 未添加消息蒙层，没有前景层叠加星标装饰效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/7R-X4o-CQ32FQovQ3CrkTQ/zh-cn_image_0000002805985366.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/aRPmGdz3T66UhEd9mh_4LA/zh-cn_image_0000002838523743.jpg)
      
 添加消息蒙层，添加后有前景层叠加星标装饰效果：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/5LVa9-8qQ0ODNDNUl4gcPg/zh-cn_image_0000002834465053.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/GgV1_Mr2R1C-ZxUt-Xj2cQ/zh-cn_image_0000002810523842.jpg)
      
       
 -        

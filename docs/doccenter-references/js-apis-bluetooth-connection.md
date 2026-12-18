@@ -6,7 +6,7 @@
     
 connection模块提供了蓝牙设备的配对、连接、状态查询、设备扫描发现、扫描模式设置、电量信息获取及事件订阅等能力，适用于需要在应用中实现蓝牙设备发现、配对、连接和信息查询的场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/wBngAFwfTJm-UXl8NcCFIA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Cw5cymtdSUyxi4Yf1kdt2Q/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -1304,7 +1304,7 @@ setLocalName(name: string): void
      
 设置本机蓝牙设备名称，不能设置为空字符串。如果设为空字符串会失败。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Gx2CXNSBSy63IhCZ8VjBNA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/tvRqU_NCR2aGakyCCqSAiQ/note_3.0-zh-cn.png)       
        
 从API version 10开始支持，但出于安全与敏感信息等考虑，此接口从API version 12开始废弃，不再提供替代接口。若需要修改本机蓝牙设备名称，可在系统设置中进行修改。
       
@@ -2850,18 +2850,6 @@ disconnectAllowedProfiles(deviceId: string): Promise<void>
           | 错误码ID          | 错误信息        
                       
           | 201          | Permission denied.        
-        
-          | 202          |           
-Non-system applications are not allowed to use system APIs.
-          
-适用版本：11-24
-                 
-        
-          | 401          |           
-Invalid parameter. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.
-          
-适用版本：11-24
-                 
         
           | 801          | Capability not supported. Failed to call the API when the short-range chip is not inserted on 2in1 device.        
         

@@ -39,7 +39,7 @@ hvigorw GenerateBuildProfile
  
 执行完上述操作后，将在“${moduleName} / build / ${productName} / generated / profile / ${targetName} ”目录下生成BuildProfile.ets文件。示例如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1cptcz0tQYetB9KNGlSH_w/zh-cn_image_0000002798591376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/U8pRZzESTQKjTEYuKoGwDw/zh-cn_image_0000002810327196.png)
  
  
 []()[]()
@@ -51,7 +51,7 @@ import BuildProfile from '${packageName}/BuildProfile';
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/cWSwipPjQw6tndlOutyVIQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/DtDtNwwfQgWuJoCUucGVAw/note_3.0-zh-cn.png) 
 
 在HSP中使用import BuildProfile from 'BuildProfile'在跨包集成HSP的时候可能会产生编译错误，推荐使用import BuildProfile from '${packageName}/BuildProfile'。
  
@@ -243,7 +243,7 @@ hvigorw GenerateBuildProfile
  
 执行完上述操作后，将在模块根目录下生成BuildProfile.ets文件（该文件可放置在.gitignore文件中进行忽略）。示例如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/YZHhLu_CTOWetbeMTKYTMw/zh-cn_image_0000002827191217.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/AriM0O9pRteKmkE9ybnPmw/zh-cn_image_0000002810327198.png)
  
  
 []()[]()
@@ -262,7 +262,7 @@ const HAR_VERSION: string = BuildProfile.HAR_VERSION;
 ```
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/1Q8EZqFNQVqLEvoxzLJv1w/zh-cn_image_0000002827031269.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/4zSDlAxfQbW49tfGJmTBpw/zh-cn_image_0000002810167214.png)
  
 []()[]()
 #### [h2]默认参数

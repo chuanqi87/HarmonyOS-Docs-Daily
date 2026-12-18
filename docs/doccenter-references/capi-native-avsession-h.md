@@ -308,6 +308,8 @@ typedef AVSessionCallback_Result (*OH_AVSessionCallback_OutputDeviceChange)(OH_A
 设备变化的回调。
  
 起始版本： 23
+ 
+参数：
   
 
 

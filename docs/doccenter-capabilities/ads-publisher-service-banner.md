@@ -9,7 +9,7 @@
 
 横幅广告又名Banner广告，是在应用程序顶部、中部或底部占据一个位置的矩形图片，广告内容每隔一段时间会自动刷新。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Qdz66CeATOiVrKKC8dEJjg/zh-cn_image_0000002834385955.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/dYVGBJa_Q7ibhPVj1D3Eew/zh-cn_image_0000002810364736.png)
  
   
 []()[]()
@@ -53,7 +53,7 @@ import { abilityAccessCtrl, common, PermissionRequestResult } from '@kit.Ability
   
 如何获取OAID参考[获取OAID信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/oaid-service)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/TNsERODYRJScopx-SOG-xw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/1Ue8vI-hQmWZflrfkefRjQ/note_3.0-zh-cn.png) 
   
 使用以下示例中提供的测试广告位时，必须先获取OAID信息。
   

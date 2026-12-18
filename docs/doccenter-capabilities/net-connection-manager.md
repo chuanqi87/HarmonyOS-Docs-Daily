@@ -9,7 +9,7 @@
      
 网络连接管理提供管理网络的一些基础能力，包括Wi-Fi/蜂窝/Ethernet等多网络连接优先级管理、网络质量评估、订阅默认/指定网络连接状态变化、查询网络连接信息、DNS解析等功能。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/B0wkjkU1QBSgRrCAd0BiRg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/2TRfNJ6QQ5ujrRJZxAp2Bw/note_3.0-zh-cn.png)       
        
 为了保证应用的运行效率，大部分API调用都是异步的，对于异步调用的API，均提供了callback和Promise两种方式，以下示例均采用promise函数，更多方式可以查阅[@ohos.net.connection (网络连接管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection)。
       
@@ -74,7 +74,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
       
       
 -        
-调用[createNetConnection](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectioncreatenetconnection)方法，指定网络能力、网络类型和超时时间(可选，如不传入代表默认网络；创建不同于默认网络时可通过指定这些参数完成)，创建一个NetConnection对象。
+调用[createNetConnection()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectioncreatenetconnection)方法，指定网络能力、网络类型和超时时间(可选，如不传入代表默认网络；创建不同于默认网络时可通过指定这些参数完成)，创建一个NetConnection对象。
        
 ```TypeScript
 let netSpecifier: connection.NetSpecifier = {
@@ -346,7 +346,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 查询默认网络或指定网络连接信息代码示例
        
-通过调用[getDefaultNet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetdefaultnet)方法，获取默认的数据网络（NetHandle）；调用[getNetCapabilities](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetnetcapabilities)方法，获取该NetHandle对应网络的能力信息。能力信息包含了网络类型（蜂窝网络、Wi-Fi网络、以太网网络等）、网络具体能力等网络信息。也可以调用[getConnectionProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetconnectionproperties)方法，获取该NetHandle对应网络的连接信息。
+通过调用[getDefaultNet()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetdefaultnet)方法，获取默认的数据网络（NetHandle）；调用[getNetCapabilities()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetnetcapabilities)方法，获取该NetHandle对应网络的能力信息。能力信息包含了网络类型（蜂窝网络、Wi-Fi网络、以太网网络等）、网络具体能力等网络信息。也可以调用[getConnectionProperties()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetconnectionproperties)方法，获取该NetHandle对应网络的连接信息。
        
 ```TypeScript
 // 从@kit.NetworkKit中导入connection命名空间。
@@ -425,7 +425,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 -        
 查询所有网络连接信息代码示例
        
-通过调用[getAllNets](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetallnets)方法，获取所有处于连接状态的网络列表（Array<NetHandle>）。然后遍历获取到的NetHandle数组，分别调用[getNetCapabilities](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetnetcapabilities)方法，获取该NetHandle对应网络的能力信息，能力信息包含了网络类型（蜂窝网络、Wi-Fi网络、以太网网络等）、网络具体能力等网络信息。也可以调用[getConnectionProperties](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetconnectionproperties)方法，获取该NetHandle对应网络的连接信息。
+通过调用[getAllNets()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetallnets)方法，获取所有处于连接状态的网络列表（Array<NetHandle>）。然后遍历获取到的NetHandle数组，分别调用[getNetCapabilities()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetnetcapabilities)方法，获取该NetHandle对应网络的能力信息，能力信息包含了网络类型（蜂窝网络、Wi-Fi网络、以太网网络等）、网络具体能力等网络信息。也可以调用[getConnectionProperties()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetconnectionproperties)方法，获取该NetHandle对应网络的连接信息。
        
 ```TypeScript
 // 从@kit.NetworkKit中导入connection命名空间。
@@ -474,7 +474,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 -        
 代码示例
        
-调用[getDefaultNetSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetdefaultnetsync9)方法获取当前默认网络的netHandle。若netHandle有效，再调用[getNetCapabilitiesSync](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetnetcapabilitiessync10)方法获取该NetHandle对应网络的能力信息，并根据能力信息中networkCap数组的取值判断网络是否可用。
+调用[getDefaultNetSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetdefaultnetsync9)方法获取当前默认网络的netHandle。若netHandle有效，再调用[getNetCapabilitiesSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetnetcapabilitiessync10)方法获取该NetHandle对应网络的能力信息，并根据能力信息中networkCap数组的取值判断网络是否可用。
        
 NET_CAPABILITY_CHECKING_CONNECTIVITY：表示系统正在进行连通性校验，此时网络可用性尚不确定。
        
@@ -530,7 +530,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 -        
 代码示例
        
-调用[getAddressesByName](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetaddressesbyname)方法，使用默认网络解析主机名以获取所有IP地址。
+调用[getAddressesByName()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#connectiongetaddressesbyname)方法，使用默认网络解析主机名以获取所有IP地址。
        
 ```TypeScript
 // 从@kit.NetworkKit中导入connection命名空间。

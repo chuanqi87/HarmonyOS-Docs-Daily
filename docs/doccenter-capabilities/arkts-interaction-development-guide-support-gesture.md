@@ -23,7 +23,7 @@
         
           | [RotationGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-rotationgesture)          | 旋转（双指按下后旋转双指）          | 双指在触屏上旋转。        
         
-          | [SwipeGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-swipegesture)          | 快滑，与Pan的区别：swipe手势是以离手时的速度为判定条件；而pan是以位移距离为判定条件，跟手触发；          | 单指在触屏上快速滑动、双指在触控板上快速滑动、快速滑动鼠标滚轮。        
+          | [SwipeGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-swipegesture)          | 快滑，与PanGesture的区别：SwipeGesture是以离手时的速度为判定条件；而PanGesture是以位移距离为判定条件，跟手触发          | 单指在触屏上快速滑动、双指在触控板上快速滑动、快速滑动鼠标滚轮。        
              
      
     
@@ -51,19 +51,19 @@
      
 场景1:
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/DlKkrpZiR7ihBTv4yWaekg/zh-cn_image_0000002806145150.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/VvT5MQ-fQeuCM5nMk44buw/zh-cn_image_0000002810523686.png)
      
 Pan A与Pan B为相同阈值条件的滑动手势，Pan B为子组件上的，因此优先级高于父组件上的Pan A，Pan B优先响应成功；
      
 场景2:
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/eP3LWgg6QaivA6P9HPChqw/zh-cn_image_0000002834384907.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hstTTSJ6SBqpCSxNj9zZkQ/zh-cn_image_0000002838483619.png)
      
 Pan A与 Pan B为不同阈值条件的滑动手势，Pan B为子组件上的，优先级高于父组件上的Pan A，但由于Pan A的阈值小，因此在相同的报点序列情况下，Pan A会优先判定成功；但要注意的是，如果移动速度特别快，那么同一个报点的间距可能都可以使Pan A和Pan B成功，那么这时候就会是Pan B竞争成功，因为是B先处理报点。
      
 场景3:
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ufG-QKBZSP6k6pYgdPpSZw/zh-cn_image_0000002805985214.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/hF_VeUb_Twm5cq-_StxYbA/zh-cn_image_0000002810363692.png)
      
 以实际操作能够响应的手势为准；
      

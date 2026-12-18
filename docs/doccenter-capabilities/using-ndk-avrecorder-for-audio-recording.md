@@ -12,7 +12,7 @@ AVRecorder支持开发音频或视频单独录制，集成了音频捕获、音�
     
 图1 录制状态变化示意图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/i8JqfF0DS9ul5FcWCNaudg/zh-cn_image_0000002805986050.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/AQx93mwfTaClghmKxjTL4A/zh-cn_image_0000002838524421.png)
     
 状态的详细说明请参考[OH_AVRecorder_State](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder-base-h#oh_avrecorder_state)。
     
@@ -27,7 +27,7 @@ AVRecorder支持开发音频或视频单独录制，集成了音频捕获、音�
 - 当需要读取和保存音频文件时，请优先使用[AudioViewPicker音频选择器对象](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-picker#audioviewpicker)。
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/1tgt4avER8uLc9C67_XEkw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/zL-sVmfETIGPp5yEtZ4P7Q/note_3.0-zh-cn.png)       
        
 仅应用需要克隆、备份或同步用户公共目录的音频类文件时，可申请ohos.permission.READ_AUDIO、ohos.permission.WRITE_AUDIO权限来读写音频文件，申请方式请参考[申请受控权限](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/declare-permissions-in-acl)，通过AGC审核后才能使用。为避免应用的上架申请被驳回，开发者应优先使用Picker/控件等替代方案，仅少量符合[特殊场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/restricted-permissions#ohospermissionread_audio)的应用被允许申请受限权限。
       
@@ -159,7 +159,7 @@ static void OnError(OH_AVRecorder *recorder, int32_t errorCode, const char *erro
 -        
 配置音频录制参数，调用OH_AVRecorder_Prepare()接口，此时进入prepared状态。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/BuF-x5rxRnSNCc4Fy-fjVg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/cq53I49BQJWAoGjHNKDVUw/note_3.0-zh-cn.png)         
          
 配置参数需要注意：
          

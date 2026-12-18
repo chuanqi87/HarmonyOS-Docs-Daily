@@ -9,7 +9,7 @@
 
 用于设置接收商家券在华为流量场景发放成功后的通知地址。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ALwbye33QO2_l3jpWhdMFQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Dkp3qMJVR0CeQYRd7T5SrA/note_3.0-zh-cn.png) 
  
 在创建券批次时，通过NotifyConfig数据模型的notifyAppId、notifyUrl参数指定了回调通知配置；如果未调用过该接口进行配置，则以批次上的配置为准。调用该接口配置后，以该接口配置的为准。
   
@@ -77,7 +77,7 @@ Request Body
 []()[]()
 #### 请求示例
 
-```json
+```http
 POST /api/merchantgrow/v1/merchantcoupon/callback/address/manager HTTP/1.1
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELYgG4bKyECwrVGwwExHtdWTnKc4WvEpfjLzpzKE2/D*********************46b7491N1jKg/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSpVV0HwRQCzdGAz53wDkCRLiAEVGDDu6E6KxPAHE0TIkTxHMcUWx7N6405QrcBimTcT*********************piRT2aQDaqLGaxvta6J5UxIUmAp+wGdV/juGEvQ="}
 Content-Type: application/json
@@ -127,7 +127,7 @@ Response Body
 []()[]()
 #### 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

@@ -4,7 +4,7 @@
 # 编译错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/f4T-EGZyQT2E0-AO-nZ-hA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/fVjsShaOTzG3Hiv9BfaIUw/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -27,7 +27,7 @@
      
 处理步骤
      
-在struct内定义对应名称的监听函数即可。
+在struct内定义对应名称的回调函数即可。
     
     
      []()[]()     
@@ -139,7 +139,7 @@ The property 'xxx' must specify a type.
      
 错误描述
      
-@ObjectLink装饰的变量类型需要是在ets文件中定义的被@Observed装饰的类或者联合类型。
+@ObjectLink装饰的变量类型需要是被@Observed装饰的类或者通过makeV1Observed初始化的类。
      
 可能原因
      
@@ -239,11 +239,11 @@ The inner decorator 'xxx' cannot be used together with custom decorator.
      
 错误描述
      
-@State等内置组件装饰器不能和自定义装饰器一起使用。
+@State等状态变量装饰器不能和自定义装饰器一起使用。
      
 可能原因
      
-自定义装饰器与@State等内置组件装饰器一起装饰变量导致报错。
+自定义装饰器与@State等状态变量装饰器一起装饰变量导致报错。
      
 处理步骤
      
@@ -715,7 +715,7 @@ V2组件不可使用可选符号传入子组件定义的@Param装饰的变量。
      
 错误信息
      
-'@Required' decorated 'xxx' must be initialized through the component constructor.
+'@Require' decorated 'xxx' must be initialized through the component constructor.
      
 错误描述
      
@@ -799,7 +799,7 @@ In a struct decorated with '@ComponentV2', '@Require' can only be used with '@Pa
      
 错误描述
      
-V2组件中，@Require只能与特定装饰器一起使用。
+V2组件中，@Require只能与@Param装饰器一起使用。
      
 可能原因
      
@@ -807,7 +807,7 @@ V2组件中，@Require只能与特定装饰器一起使用。
      
 处理步骤
      
-添加特定装饰器与@Require一起搭配使用即可。
+添加@Param装饰器与@Require一起搭配使用即可。
     
     
      []()[]()     
@@ -1535,7 +1535,7 @@ The 'xxx' decorator can decorate only member variables of a class.
      
 错误信息
      
-A function can only be decorated by one of the '@AnimatedExtend', '@Builder', '@Extend', '@Styles', '@Concurrent' and '@Sendable''.
+A function can only be decorated by one of the '@AnimatedExtend', '@Builder', '@Extend', '@Styles', '@Concurrent' and '@Sendable'.
      
 错误描述
      

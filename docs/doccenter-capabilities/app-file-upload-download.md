@@ -6,7 +6,7 @@
     
 应用支持将文件上传到网络服务器，也支持从网络服务器下载资源文件到本地目录。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/RG-znvHzR_W-Z566CQg83w/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/BnM4NLqLQlWte21jdDYGeQ/note_3.0-zh-cn.png)      
       
 · 使用上传下载模块，优先推荐使用[request.agent.create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request#requestagentcreate10)创建上传下载任务。
       
@@ -23,7 +23,7 @@
      
 开发者可以使用上传下载模块（[ohos.request](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request)）的上传接口将本地文件上传。文件上传过程通过系统服务代理完成。在API version 12中，request.agent.create接口增加了设置代理地址的参数，支持设置自定义代理地址。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Q6iWNSsFSlWlJc8vRAVPRw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/YJ2e_qH2RqSZ4cCpIXAcHQ/note_3.0-zh-cn.png)       
        
 · 当前上传应用文件功能，request.uploadFile方式仅支持上传应用缓存文件路径（cacheDir）下的文件，request.agent方式支持上传用户公共文件和应用缓存文件路径下的文件。
       
@@ -149,7 +149,7 @@ async requestAgentUpload(fileName: string, callback: (progress: number, isSuccee
      
 开发者可以使用上传下载模块（[ohos.request](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request)）的下载接口将网络资源文件下载到应用文件目录。对已下载的网络资源应用文件，开发者可以使用基础文件IO接口（[ohos.file.fs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs)）对其进行访问，使用方式与[应用文件访问](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-file-access)一致。文件下载过程使用系统服务代理完成，在api12中request.agent.create接口增加了设置代理地址参数，支持用户设置自定义代理地址。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/AfBmtfwQS5O-9XjApUnMow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/76Cp0ompSWmvP_lws_d0GQ/note_3.0-zh-cn.png)       
        
 从API version 20开始支持下载网络资源文件到用户文件。
        
@@ -166,8 +166,8 @@ async requestDownloadFile(url: string, fileName: string, callback: (progress: nu
   context: common.UIAbilityContext) {
   // 获取应用文件路径
   // 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
-  let filesDir = context.cacheDir;
-  let filePath = filesDir + '/' + fileName;
+  let cacheDir = context.cacheDir;
+  let filePath = cacheDir + '/' + fileName;
   this.clearExistFile(filePath);
   try {
     await request.downloadFile(context, {
@@ -196,7 +196,7 @@ async requestAgentDownload(url: string, fileName: string, callback: (progress: n
   context: common.UIAbilityContext) {
   // 获取应用文件路径
   // 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
-  let filesDir = context.cacheDir;
+  let cacheDir = context.cacheDir;
 
   let config: request.agent.Config = {
     action: request.agent.Action.DOWNLOAD,
@@ -218,7 +218,7 @@ async requestAgentDownload(url: string, fileName: string, callback: (progress: n
     })
     task.on('completed', async () => {
       logger.info(TAG, `Request download completed`);
-      let filePath = filesDir + '/' + fileName;
+      let filePath = cacheDir + '/' + fileName;
       // 获取文件状态信息，其中包含大小
       let fileStat = fileIo.statSync(filePath);
       let fileSize = fileStat.size;
@@ -238,7 +238,7 @@ async requestAgentDownload(url: string, fileName: string, callback: (progress: n
      
 开发者可以使用[ohos.request](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request)的[request.agent.create](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request#requestagentcreate10)接口下载网络资源文件到指定的用户文件目录。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/V1ZqJ5yzQ0ao_9g4rZRKTQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/B62j_eWoQ-mhhw7AGLN7wA/note_3.0-zh-cn.png)       
        
 从API version 20开始支持下载网络资源文件到用户文件。
        
@@ -500,7 +500,7 @@ async speedLimitDownload(url: string, fileName: string, callback: (progress: num
   context: common.UIAbilityContext) {
   // 获取应用文件路径
   // 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
-  let filesDir = context.cacheDir;
+  let cacheDir = context.cacheDir;
 
   let config: request.agent.Config = {
     action: request.agent.Action.DOWNLOAD,
@@ -550,8 +550,7 @@ async speedLimitDownload(url: string, fileName: string, callback: (progress: num
     })
     task.on('completed', async () => {
       logger.info(TAG, `Request download completed`);
-      // 获取文件状态信息，其中包含大小
-      let filePath = filesDir + '/' + fileName;
+      let filePath = cacheDir + '/' + fileName;
       // 获取文件状态信息，其中包含大小
       let fileStat = fileIo.statSync(filePath);
       let fileSize = fileStat.size;
@@ -653,7 +652,7 @@ async wantAgentDownload(url: string, fileName: string, callback: (progress: numb
     return;
   }
 
-  let filesDir = context.cacheDir;
+  let cacheDir = context.cacheDir;
   // 创建下载任务配置，包含wantAgent参数
   let config: request.agent.Config = {
     action: request.agent.Action.DOWNLOAD,
@@ -682,12 +681,11 @@ async wantAgentDownload(url: string, fileName: string, callback: (progress: numb
         }
       });
       task.on('progress', async (progress) => {
-        logger.error(TAG, `Request download status ${progress.state}, downloaded ${progress.processed}`);
+        logger.info(TAG, `Request download status ${progress.state}, downloaded ${progress.processed}`);
       })
       task.on('completed', async (progress) => {
         logger.info(TAG, `Request download completed, ${JSON.stringify(progress)}`);
-        // 获取文件状态信息，其中包含大小
-        let filePath = filesDir + '/' + fileName;
+        let filePath = cacheDir + '/' + fileName;
         // 获取文件状态信息，其中包含大小
         let fileStat = fileIo.statSync(filePath);
         let fileSize = fileStat.size;

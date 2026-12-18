@@ -38,9 +38,9 @@ export class AVTranscoderDemo {
      
 详细的API说明请参考[AVTranscoder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avtranscoder)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/W3sWhJj-R2S4tf8TujNXKg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/DOEnPrGHQ7-VwdH1gMm79w/note_3.0-zh-cn.png)       
        
-如需对转码后的文件进行转发、上传、转存等处理，应用须收到complete事件后调用系统接口await avTranscoder.release()，以保证视频文件完整性。
+如需对转码后的文件进行转发、上传、转存等处理，应用须收到complete事件后调用avTranscoder.release()接口，以保证视频文件完整性。
       
      
     
@@ -107,7 +107,7 @@ getCurrentProgress(): number {
 -        
 设置源视频文件fd：设置属性fdSrc。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/3QlJVzOKSJORWHeyBay1yQ/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/9on0ljjUQIKHoSiNo-TIfQ/note_3.0-zh-cn.png)         
          
 下面代码示例中的fdSrc仅作示意使用，开发者需根据实际情况，确认资源有效性并设置：
          
@@ -177,7 +177,7 @@ try {
 -        
 设置目标视频文件fd：设置属性fdDst。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/4uTBRBKRS4e7MoSNFIkyEg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Jmqdgli0SAy7Ff9IWRQumA/note_3.0-zh-cn.png)         
          
 转码输出文件fd（即示例里fdDst），形式为number。需要调用基础文件操作接口（[@ohos.file.fs (文件管理)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs)）实现应用文件访问能力，获取方式参考[应用文件访问(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-file-access)。
         
@@ -194,7 +194,7 @@ this.avTranscoder.fdDst = file.fd;
 -        
 配置音视频转码参数，调用prepare()接口。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/tqeUEy_LRgu34_VRiJVflg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/HczdPcngRii0PpOrj4YoMQ/note_3.0-zh-cn.png)         
          
           
 - 写入配置参数时需要注意，prepare()接口的入参avConfig中仅设置转码相关的配置参数。
@@ -211,6 +211,7 @@ private avConfig: media.AVTranscoderConfig = {
   fileFormat: media.ContainerFormatType.CFT_MPEG_4, // 封装格式。
   videoBitrate: 200000, // 视频比特率。
   videoCodec: media.CodecMimeType.VIDEO_AVC, // 视频编码格式。
+// ...
 };
 ```
        

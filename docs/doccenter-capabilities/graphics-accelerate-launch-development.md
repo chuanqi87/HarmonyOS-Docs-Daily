@@ -7,7 +7,7 @@
      []()[]()     
 #### 业务流程
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/fc37oV7ZSsmOzNtOFY2npQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/AnvdazM3TImdS5dUgVIwUw/note_3.0-zh-cn.png)       
        
 如果开发者使用的是团结引擎1.8.1及以上版本，启动加速能力已内置到引擎中，无需按本章流程手动调用ArkTS接口。请参考[团结引擎启动加速能力文档](https://docs.unity.cn/cn/tuanjiemanual/Manual/openharmony-launch-acceleration-ability.html)完成集成。
        
@@ -15,7 +15,7 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/61WPiIYfQHSkc3HNczp33Q/zh-cn_image_0000002805986222.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/L8p4sWArQaiBaZ2cAzadIA/zh-cn_image_0000002838524591.png)
      
       
 -        
@@ -25,7 +25,7 @@
 -        
 游戏在onCreate生命周期中调用[setSupportedProcessCache](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-applicationcontext#applicationcontextsetsupportedprocesscache12)接口，设置游戏支持缓存后快速启动。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/98C4E_DQR8yYKTDsU93hog/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/uCiUvnUmSVCnqyQ8bInj0g/note_3.0-zh-cn.png)         
          
 部分机型不支持设置进程资源的缓存，因此在调用[setSupportedProcessCache](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-applicationcontext#applicationcontextsetsupportedprocesscache12)接口时需加try catch捕获异常。
         
@@ -39,7 +39,7 @@
 -        
 在onWindowStageWillDestroy生命周期中，游戏调用[isLaunchMirrorEnabled](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/graphics-accelerate-launchacceleration#islaunchmirrorenabled)接口向游戏启动加速服务查询游戏内存镜像功能是否开启。若已开启，ArkTS侧通知游戏引擎将当前场景切换至登录页，引擎完成场景切换后将结果回传ArkTS侧。若场景切换失败或超时，则调用[setSupportedProcessCache](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-inner-application-applicationcontext#applicationcontextsetsupportedprocesscache12)接口，取消游戏对缓存后快速启动的支持。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/I3ZiXPo6Q6K2wUz-jacn1g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/MhQ53fv5T5u2koG4zXlH-Q/note_3.0-zh-cn.png)         
          
 建议开发者切换场景时，将场景切换至游戏登录界面并设置最大超时时间5s。
         
@@ -57,7 +57,7 @@
 -        
 游戏根据是否存在内存镜像决定启动方式：若存在内存镜像，系统将此前换出至磁盘的游戏对象重新换入到内存，实现秒级启动；若不存在内存镜像，则按正常流程启动游戏。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/UEEg5sm8SdCR6M2ODJkUbw/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/vtdDOGATTf6CllbfJY7T6Q/note_3.0-zh-cn.png)         
          
 根据上架审核规则，建议游戏秒级启动时增加游戏健康公告闪屏，然后再进入内存镜像界面，详细操作可参考[Codelab](https://developer.huawei.com/consumer/cn/codelabsPortal/carddetails/tutorials_LaunchAcceleration-ArkTS)示例工程。
         
@@ -69,7 +69,7 @@
      []()[]()     
 #### 生命周期
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/EDxSJ0IXTWq8KiMnPIxkiA/zh-cn_image_0000002834465905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ga8qWU4PRsuc-TbhrU1HDQ/zh-cn_image_0000002810524690.png)
      
       
 -        
@@ -105,7 +105,7 @@
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qYqP4yElT2K2yWXgg7gkuQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/DLjOgJMbRi2u_KZsBdi65Q/note_3.0-zh-cn.png)       
        
 本节主要介绍秒级启动的核心流程，完整的开发步骤和注意事项请参见[Codelab开发指导](https://developer.huawei.com/consumer/cn/codelabsPortal/carddetails/tutorials_LaunchAcceleration-ArkTS)。
       
@@ -139,7 +139,7 @@ if (canIUse("SystemCapability.GraphicsGame.LaunchAcceleration")) { // 兼容性�
 -        
 游戏退出时，调用[isLaunchMirrorEnabled](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/graphics-accelerate-launchacceleration#islaunchmirrorenabled)接口，查询游戏内存镜像功能是否开启。若已开启，游戏先切换场景，游戏需在onWindowStageWillDestroy生命周期中进行场景切换，建议开发者将场景切换至游戏登录界面，并在onDestroy生命周期中取消游戏引擎的销毁步骤，系统在退出游戏前自动制作内存镜像，制作内存镜像大概需要4s。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/PZSHySZyS-WQS_70XEJ_-g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/DolqId-JRo2UwdzkZUrn6g/note_3.0-zh-cn.png)         
          
           
 -            

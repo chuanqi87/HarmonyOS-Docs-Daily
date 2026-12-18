@@ -10,9 +10,11 @@
  
 URI遵循RFC3986规范标准，不支持非标准场景解析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/N35gIz_pQXqOtpjAwu1yyA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/Gp0_855NStiZ3eehChPMvA/note_3.0-zh-cn.png) 
  
-本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+
+- 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+
   
 
   
@@ -414,7 +416,7 @@ normalize(): URI
  
 规范化此URI的路径，适用于处理包含点段（.或..）的路径场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/6vtYBKHwQoy916n2Fk6JLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/r5C8O9v3RJG8KSlq9lKU1w/note_3.0-zh-cn.png) 
  
 如果此URI是不透明的，或者其路径已经是规范形式，则返回该URI。否则将构造一个新的URI，该URI与当前URI相同，唯一的区别是其路径通过规范化当前URI的路径来计算，具体规则如下：
   
@@ -979,7 +981,7 @@ equals(other: URI): boolean
  
 判断此URI是否与其他URI对象相等。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/xn0W2tS_QACoB-aWJvr_zQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/68AP_RCeRo2DSIafelDORQ/note_3.0-zh-cn.png) 
  
 从 API version 8开始支持，从API version 9开始废弃。建议使用[equalsTo9+](#equalsto9)替代。
   

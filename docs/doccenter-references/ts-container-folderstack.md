@@ -6,7 +6,7 @@
     
 FolderStack继承自[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)（层叠布局）控件，新增了[折叠屏悬停](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-folded-hover)能力，通过在FolderStack的配置项[FolderStackOptions](#folderstackoptions18对象说明)的upperItems数组上设置子组件id，使相应子组件自动避让折叠屏折痕区后移到上半屏。FolderStack适用于双折叠设备的悬停态场景，如视频播放、视频会议等应用，实现视频画面自动移至上半屏、控制面板保留在下半屏的布局。该组件能解决双折叠设备适配问题，带来提升用户体验、简化开发者布局适配工作的收益。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ZW49KhlHR0G66atNz-SZJw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/bQI_v6bUTVe_j-Wc3mnp3Q/note_3.0-zh-cn.png)      
       
        
 -         
@@ -65,7 +65,7 @@ FolderStack(options?: FolderStackOptions)
      
 FolderStack悬停态配置项对象，用于描述悬停态状态下需要移到上半屏的子组件相关信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/0wQZCChAQCKugx8_4hm7LQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/6hAGdFBITw695nqhJ9aaSQ/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -97,7 +97,7 @@ FolderStack悬停态配置项对象，用于描述悬停态状态下需要移到
      []()[]()     
 #### 属性
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/YJRWlKdnTFeH635P2D-h-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/N_NYbTp_RLe6WR14NYDXLg/note_3.0-zh-cn.png)       
        
 设置offset和margin属性，可能会导致上下半屏遮挡折痕区，不建议使用。
       
@@ -113,7 +113,7 @@ alignContent(value: Alignment)
      
 设置子组件在容器内的对齐方式，调用后子组件按照指定的对齐方式在容器内排列。该属性与[align](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-location#align)同时设置时，后设置的属性生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Lw4JqS9QRo2tEG5rPMxFrA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/nynM3TjDRcOIxNr4rvymRQ/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -149,7 +149,7 @@ enableAnimation(value: boolean)
      
 设置是否使用默认动效，调用后启用或禁用FolderStack的默认悬停动画效果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/INpAPqlpSl2F0mbHU9cSuA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/iE6NWzdyTASgGxc-KHXSuw/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -187,7 +187,7 @@ autoHalfFold(value: boolean)
      
 典型使用场景：当用户在系统设置中关闭自动旋转功能后，希望在折叠屏设备半折叠状态下仍然能够根据折叠状态自动调整应用布局方向。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/fdn0ERfSTOS_o0BfT8mAeg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/foexzXWbR12Pl74db7ypOQ/note_3.0-zh-cn.png)       
        
 从API version 12开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -231,7 +231,7 @@ onFolderStateChange(callback: OnFoldStatusChangeCallback)
      
 典型使用场景：根据折叠状态调整应用布局，例如在展开状态下显示双栏布局，在半折叠状态下调整上半屏和下半屏的内容分布。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/BKfKzCEwQMeLjwOkvlzYKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/HBbsrY8wTdO7D7TWRUjgRg/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -263,7 +263,7 @@ onHoverStatusChange(handler: OnHoverStatusChangeCallback)
      
 典型使用场景：根据悬停状态调整应用布局和交互逻辑，例如在悬停模式下优化上半屏和下半屏的内容展示。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/5wOsPTatTRqZZbk9czAVhw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/BWxfdwJzRpKyqWKm8dwOkA/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -339,7 +339,7 @@ type OnFoldStatusChangeCallback = (event: OnFoldStatusChangeInfo) => void
      
 折叠状态改变时的信息，仅在横屏状态下生效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/zfHtyEw_SQCPBVEroOkkBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/vlJKuPOvQWO_zOXxBp80CA/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -491,11 +491,11 @@ struct Index {
      
 图1 横屏展开
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/4g8I9uWlTSi3v4oUj5rOuQ/zh-cn_image_0000002805987778.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/aNK73QXETEWLGMrq1uw6-A/zh-cn_image_0000002838526139.png)
      
 图2 横屏半折叠
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/xxzahieFR8WhSXbWG8-5MA/zh-cn_image_0000002834467467.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/tsQJkXi-SkiVUNwaEgKNjg/zh-cn_image_0000002810526236.png)
     
     
      []()[]()     
@@ -597,7 +597,7 @@ this appRotation:3
      
 this windowStatusType:1
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/92RXyQUXRAecG_a0FIh5oA/zh-cn_image_0000002806147712.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/wJgoLz6SQAKCYYZQjNhfaA/zh-cn_image_0000002838486169.png)
      
 图2 横屏半折叠
      
@@ -613,4 +613,4 @@ this appRotation:3
      
 this windowStatusType:1
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1JWYeQuvTuyT8Gwf-kOnNg/zh-cn_image_0000002834387469.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/dBK6GkW-ScWnuQXhzXrXtQ/zh-cn_image_0000002810366242.png)

@@ -15,16 +15,6 @@
  
   
 []()[]()
-#### M
-
-  
-[]()[]()
-#### [h2]Multi-provider sign-in；联合登录
-
-登录面板上同时展示华为账号登录和官方账号登录，支持玩家选择合适的游戏登录方式。
- 
-  
-[]()[]()
 #### I
 
   
@@ -32,6 +22,16 @@
 #### [h2]Interoperability；互通
 
 互通是统一化HarmonyOS 4及以下系统与HarmonyOS 5.0及以上系统的玩家标识，支持玩家使用华为账号登录新老系统的游戏，并且新老系统下的账号资产保持一致。
+ 
+  
+[]()[]()
+#### M
+
+  
+[]()[]()
+#### [h2]Multi-provider sign-in；联合登录
+
+登录面板上同时展示华为账号登录和官方账号登录，支持玩家选择合适的游戏登录方式。
  
   
 []()[]()
@@ -43,7 +43,7 @@
 
 不同系统的玩家标识。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/sJymLR7mRnePjVlw4lY97A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Ecsz6u5aTNWtcxnk9LSpwQ/note_3.0-zh-cn.png) 
  
 玩家标识严格区分大小写，例如gamePlayerId=xxx和gamePlayerId=XXX表示两个不同的玩家。
   

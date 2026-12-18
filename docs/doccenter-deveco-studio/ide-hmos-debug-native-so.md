@@ -8,4 +8,4 @@
  
 在Native调试期间，模块窗口会列出并显示有关应用使用的so信息。部分属性可按升序/降序来排序，部分属性支持过滤。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/0VgDfXjfSeKJ97cuv_dOEQ/zh-cn_image_0000002798591058.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/W3fNCH7PTTGWqTTysz3X0w/zh-cn_image_0000002810326924.png)

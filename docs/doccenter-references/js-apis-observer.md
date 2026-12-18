@@ -6,7 +6,7 @@
     
 本模块提供订阅管理功能，可以订阅/取消订阅的事件包括：网络状态变化、信号状态变化、通话状态变化、蜂窝数据链路连接状态、蜂窝数据业务的上下行数据流状态、SIM状态变化。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/dfRLkOhbSGKxLdw-o3kbXA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/gvadNj6ARFi23VLzLlixkw/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -326,7 +326,7 @@ off(type: 'networkStateChange', callback?: Callback<NetworkState>): void
      
 取消订阅网络状态变化事件，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/0WLXX8EmR564AkUYUnaLbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/ucxOQVJVSLKFhw4kYoh4iA/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -495,7 +495,7 @@ off(type: 'signalInfoChange', callback?: Callback<Array<SignalInformation>>): vo
      
 取消订阅信号状态变化事件，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/7OKmSTUqS_ujlKCm_TE4IQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/UyVSmQHjRpm-aNsCDTI7eQ/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -674,7 +674,7 @@ off(type: 'callStateChange', callback?: Callback<CallStateInfo>): void
      
 取消订阅通话状态变化事件，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/0H_kgFwJTNeRifJVnKwcvQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/twDrk5mLTTGNs95EeTZS5Q/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -808,7 +808,7 @@ off(type: 'callStateChangeEx', callback?: Callback<TelCallState>): void
      
 取消订阅通话状态变化拓展事件，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/QIq67dF8RguEsbgSapTY_A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/dkD9QoJcSWyLixC8Fiyquw/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -974,7 +974,7 @@ off(type: 'cellularDataConnectionStateChange', callback?: Callback<DataConnectio
      
 移除订阅蜂窝数据链路连接状态，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/VHcSYb4oQLSlqjv75p413Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/mCdFGmibSxeRPgj1E1IA_A/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -1143,7 +1143,7 @@ off(type: 'cellularDataFlowChange', callback?: Callback<DataFlowType>): void
      
 移除订阅蜂窝数据业务的上下行数据流状态，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/qd_w-0OfTFqrppATpX5xyQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/RxRo6EnMSkeSloYxnKca9A/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -1205,7 +1205,7 @@ on(type: 'simStateChange', callback: Callback<SimStateData>): void
      
 订阅SIM卡状态更改事件，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/56tZI4foQQeCa2QLdo3LyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/nDfJhcJnSB-UsBKSb3H5WQ/note_3.0-zh-cn.png)       
        
 此接口不包含SIM卡的激活状态，具体请参见[sim.isSimActive](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-sim#simissimactive7)接口。
       
@@ -1316,7 +1316,7 @@ off(type: 'simStateChange', callback?: Callback<SimStateData>): void
      
 移除订阅SIM卡状态更改事件，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/XwFLjcrYSby8zpnKMDfP2w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/IG9Wgj9_RjOHWtUam3RViA/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -1426,7 +1426,7 @@ off(type: 'iccAccountInfoChange', callback?: Callback<void>): void
      
 移除订阅卡账户变化事件，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/grHwf72QTt-nW_6Nxgnwhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/tsp1xMx5R_u7m6Su6gl13g/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       
@@ -1540,11 +1540,11 @@ onGetSimActiveState(slotId: number, callback: Callback<boolean>): void
 import { BusinessError } from '@kit.BasicServicesKit';
 import { sim } from '@kit.TelephonyKit';
 
-let sislotId = 0;
+let simslotId = 0;
 let simActiveState: Callback<boolean> = (isSimActive: boolean) => {
     console.info(`simActiveState slotId ${JSON.stringify(isSimActive)}`);
 }
-observer.onGetSimActiveState(sislotId, simActiveState);
+observer.onGetSimActiveState(simslotId, simActiveState);
 ```
     
     
@@ -1687,7 +1687,7 @@ offCCallStateChange(callback?: Callback<CCallStateInfo>): void
      
 取消订阅运营商通话状态变化事件并获取通话号码，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/5wX4-U8AQzyPjuxH2cYfjQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/D54LgKhcSCuD8l2ZrUxOBQ/note_3.0-zh-cn.png)       
        
 可以指定传入on中的callback取消一个订阅，也可以不指定callback清空所有订阅。
       

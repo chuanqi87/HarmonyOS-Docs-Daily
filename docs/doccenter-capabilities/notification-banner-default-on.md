@@ -33,36 +33,36 @@
 - 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)，选择“应用管理”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/6Z1aW-5xTrWg1X7xc02DsQ/zh-cn_image_0000002806146518.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/77pczOg_Qw2DNoPGazCrwA/zh-cn_image_0000002838484985.png)
   
 
 - 
 切换至正确的项目，在项目下的应用列表中选择需要申请通知横幅默开权益的应用。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/l4horWZBRd-k0wEjXY3axw/zh-cn_image_0000002834386277.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/3G6G47SDQCqLOPUQLcKG5g/zh-cn_image_0000002810365058.png)
   
 
 - 
 进入“开放能力管理”->“开放能力申请”页面，点击“通知横幅默开”的“申请”。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/bVK318MMTYS9ou1OteyI_A/zh-cn_image_0000002805986590.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/pVP4kq8-QnGo8EDiHODgDg/zh-cn_image_0000002838524957.png)
   
 
 - 
 在申请页面，请选择您的使用场景，并上传申请原因信息以及横幅通知的使用效果截图。然后点击“提交”按钮。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/kG1bo7ntSp2oSwCnN9dsOw/zh-cn_image_0000002834466273.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/j9hpf9vbSQqX2ojx2rZ0MA/zh-cn_image_0000002810525054.png)
   
 
 - 
 开发者可通过“开放能力管理”->“我的申请”获取通知横幅默开权益申请结果。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/7wH-WvFxRy-ab-uKca3dAA/zh-cn_image_0000002806146520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4iW4xvZVTpmI-03pIsS7oQ/zh-cn_image_0000002838484987.png)
   
 
 - 
 通知横幅默开权益申请通过后，须在“开发者管理”页签下左侧树形菜单的“ID、证书和Profile"->“Profile”菜单，点击“添加”重新生成Profile文件，并下载Profile文件到本地，然后在“[发布应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-publish-app)”时，须将该Profile打包到应用包中。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/laEUGYqcQi6o6AYqAkq9Zg/zh-cn_image_0000002834386279.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/jfNEgTEbQTq0kFMDSSfneg/zh-cn_image_0000002810365060.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/-a0FQXmCSdGm4Iui4U5N7w/zh-cn_image_0000002805986592.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/0b1R_WmzQ6Gd75usl62rbw/zh-cn_image_0000002838524959.png)

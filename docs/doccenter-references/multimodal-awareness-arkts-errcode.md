@@ -17,3 +17,6 @@
  
  
 - [用户状态感知错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-userstatus)
+ 
+ 
+- [车辆感知错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-carawareness)

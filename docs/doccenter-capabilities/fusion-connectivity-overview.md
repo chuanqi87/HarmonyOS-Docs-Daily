@@ -25,7 +25,7 @@
 []()[]()
 #### 系统框架
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Vz3EqVb5R2OaT640R1dvPg/zh-cn_image_0000002806145738.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/bxPhddoqTGq60hbJI6h3PA/zh-cn_image_0000002838484209.png)
  
   
 []()[]()

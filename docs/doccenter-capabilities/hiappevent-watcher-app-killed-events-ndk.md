@@ -49,7 +49,7 @@ entry:
             jsoncpp:    //  放置jsoncpp关联三方库的文件夹
         types:
             libentry:
-            - index.d.ts
+            - Index.d.ts
         - CMakeLists.txt
         - napi_init.cpp
         ets:
@@ -269,7 +269,7 @@ testNapi.leak();
   HiAppEvent eventInfo.params.last_exit_detail_info={"exit_msg":"","kill_reason":"RssThresholdKiller","pid":"17248","process_name":"com.example.dfx_test","process_state":"2","pss":"227764","rss":"227764","timestamp":"1792739581947","uid":"20020207"}
 ```
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/jKhxeRxLRl2pFacxJzTIww/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/tUNoF8UAStud4HWmbFOhPQ/note_3.0-zh-cn.png)         
          
 根据日志报错内容，可查看具体[应用终止事件介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-app-killed-events#事件字段说明)。
         

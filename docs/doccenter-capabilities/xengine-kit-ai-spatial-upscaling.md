@@ -77,7 +77,7 @@ Vulkan接口：
 -        
 下面是基于OpenGL ES图形API平台集成空域AI超分的主要业务流程
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/iy_mCWriT9qBdgb3Rrf3xg/zh-cn_image_0000002834385921.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/L1YVRfl6TtOIxNri4dFgqg/zh-cn_image_0000002810364704.jpg)
       
      
      
@@ -103,7 +103,7 @@ Vulkan接口：
 -        
 下面是基于Vulkan图形API平台集成空域AI超分的主要业务流程
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/y2wf7uZQTD6HPZVMYNAz-A/zh-cn_image_0000002805986234.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/jbq0YuwqQcCcxVKvIDWTLQ/zh-cn_image_0000002838524601.jpg)
       
      
      

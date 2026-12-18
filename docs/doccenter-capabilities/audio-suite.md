@@ -10,7 +10,7 @@
     
 图1：音频编创实现原理图
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/W1n-qDB3RHeOsy9Vxc1Ubg/zh-cn_image_0000002805985956.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/9kYcisvHTuK_ZUMmquXBtw/zh-cn_image_0000002838524329.png)
     
      []()[]()     
 #### 引擎
@@ -85,7 +85,7 @@
      
 图2：管线运行状态图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/YD46qG9MQxmFSyZEw5O2pw/zh-cn_image_0000002834465639.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/DOYgbdoQRrOHIkJ2kyt4ag/zh-cn_image_0000002810524428.png)
      
 状态的功能如下表所示。
      

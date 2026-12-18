@@ -15,7 +15,7 @@
      
 用户在华为钱包卡包可见的商家券样式（参考下图，商家自定义）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/g816QXUBSTCBdI76KlaXmA/zh-cn_image_0000002834386309.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/t2dIrRK6R_ep3u56kM6oEg/zh-cn_image_0000002810365088.png)
     
     
      []()[]()     
@@ -129,7 +129,7 @@
      
 如果系统对商家券Code无特殊要求，则使用随机Code模式（HWPAY_MODE），华为在代发商家券时，随机生成券码给用户发券，发券成功后会回调通知本次发券所使用的券码。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Z8LrZ70fQX-JmkFd-K4IEg/zh-cn_image_0000002805986620.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Ec49Su4TQBqzLbAeYgIhmw/zh-cn_image_0000002838524987.png)
      
 券批次管理
      
@@ -267,7 +267,7 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
      
 如果华为商家券系统中对商家券Code有特殊要求，希望华为流量场景代发券时使用自有券码，则在创建券批次时选用MERCHANT_UPLOAD模式，并把自有券码通过[上传券预存Code](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/payment-api-common-promotion-service-merc-coup-coupbatch-upload)接口同步到华为商家券系统。华为商家券系统在代发商家券时，随机选取已上传的券码给用户发券，发券成功后会回调通知本次发放所使用的券码。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-UDlNZeoSuCVaVdZHxKq8Q/zh-cn_image_0000002834466303.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WSzB6GfPQ0WyQRh2rbbLpQ/zh-cn_image_0000002810525084.png)
      
 券批次管理
      
@@ -355,7 +355,7 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
      
 如果系统对商家券Code有特殊要求，仅希望在华为流量场景中展示用户在自有应用中领取到的券，则使用商户平台发券和指定券Code（MERCHANT_API）模式，在调用“发放优惠券”接口时，把券码同步到华为商家券系统。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/WTEcct9OTBe8PVoOlj2piw/zh-cn_image_0000002806146550.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/dRbzicHlSK6Umqr11LfZQg/zh-cn_image_0000002838485017.png)
      
 券批次管理
      
@@ -433,7 +433,7 @@ Payment Kit服务端退券处理完后，把退券结果返回给商户服务端
      []()[]()     
 #### 开发步骤
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Cssn3RrASHaKJugXeZDqUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/U1jOxUIZSlaRRQsOdYxDPA/note_3.0-zh-cn.png)       
        
         
 -          

@@ -333,7 +333,7 @@ minWindowHeight：当前UIAbility组件支持的最小的窗口高度，单位�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Y-x3opu7QzGb2syg4QMr3w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/CZJnMY71SIyMs4r8tf7jNA/note_3.0-zh-cn.png)       
        
         
 -          
@@ -381,7 +381,7 @@ minWindowHeight：当前UIAbility组件支持的最小的窗口高度，单位�
      
 示意图中，windowRect为窗口尺寸，类型为[Rect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-i#rect7)；drawableRect为可绘制区域尺寸，类型为[Rect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-i#rect7)；decorHeight为标题栏高度，类型为number，单位为vp；density为本窗口所处屏幕的系统显示大小缩放系数，类型为number；w为窗口宽度，类型为number，单位为px；h为窗口高度，类型为number，单位为px。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/zWRBNf9zT7yh3NnkrI9yYg/zh-cn_image_0000002805985498.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/l7qlf5X5RLGxWfPu6-204g/zh-cn_image_0000002838523873.png)
      
 典型场景及对应方案如下：
      
@@ -407,7 +407,7 @@ minWindowHeight：当前UIAbility组件支持的最小的窗口高度，单位�
      
 如果应用希望在窗口内有更大的可绘制区域，可以通过隐藏标题栏，并适配窗口三键的位置和尺寸。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/s11F90jFRYOJMLeGdj98Pw/zh-cn_image_0000002834465183.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/dgE1OvuCQ12BKopE5vix8A/zh-cn_image_0000002810523972.png)
      
 典型场景及对应方案如下：
      
@@ -546,11 +546,11 @@ minWindowHeight：当前UIAbility组件支持的最小的窗口高度，单位�
      
 下图表示不隐藏标题栏时，应用最顶部的布局区域（粉色区域）只能在标题栏之下。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Q9OB1kvmTk-Ga_D-xP2riA/zh-cn_image_0000002806145434.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/tK6_o0RJSHG3IiaiezNypA/zh-cn_image_0000002838483905.png)
      
 下图表示隐藏标题栏时，避让窗口三键后，应用最顶部可用于布局的区域（粉色区域）。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/SMa8K3kwQD2T3Q7_URf7IQ/zh-cn_image_0000002834385191.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ljyP0OokQReQAaDJcQIbqA/zh-cn_image_0000002810363978.png)
     
     
      []()[]()     
@@ -574,7 +574,7 @@ minWindowHeight：当前UIAbility组件支持的最小的窗口高度，单位�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/j54qn-V0QmOdT1zXG1eUPQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/l8dlzdU6SS2haoqldDZVFg/note_3.0-zh-cn.png)       
        
 在进入全屏播放后，如果需要退出全屏播放，有以下两种方式：
        

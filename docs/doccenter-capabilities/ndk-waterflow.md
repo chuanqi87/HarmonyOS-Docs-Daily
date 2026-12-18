@@ -216,7 +216,7 @@ private:
      
 通过NodeAdapter复用FlowItem时，建议保持FlowItem及其直属子组件的节点结构稳定，并通过[setAttribute](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativenodeapi-1#setattribute)更新已有子组件的内容或样式。上述示例在复用FlowItem时，仅更新已有Text组件的文本内容。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/jQmOxQx1SPeoeQjdrlk5lg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/usEd3qkTS-es-9B8FABQUQ/note_3.0-zh-cn.png)       
        
 对于已经显示且设置固定尺寸的FlowItem，不建议在WaterFlow滚动过程中先调用[removeChild](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativenodeapi-1#removechild)移除其直属子组件，再调用[addChild](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-nativenodeapi-1#addchild)挂载新的直属子组件。该写法可能导致新挂载的子组件未及时参与布局，造成显示异常。
        
@@ -422,4 +422,4 @@ inline std::shared_ptr<ArkUIWaterflowNode> CreateWaterflowExample(napi_env env)
 #endif // MYAPPLICATION_CREATEWATERFLOWEXAMPLE_H
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/fBqY6Xj5Tp-E0jjXyjDYKQ/zh-cn_image_0000002806145294.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/HnEgDn9HSa-lST1g7VhH8A/zh-cn_image_0000002838483765.gif)

@@ -6,7 +6,7 @@
     
 以RSA、ECC、SM2为例，根据指定的非对称密钥二进制数据，生成非对称密钥对（KeyPair），即将外部或存储的二进制数据转换为算法库的密钥对象，该对象可用于后续的加解密等操作。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/KgHP9sJOROSOvue39G7aKA/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/AvntoMfGTO-ob2yLPnOR3Q/note_3.0-zh-cn.png)      
       
 针对非对称密钥的convertKey操作：
       
@@ -198,7 +198,7 @@ function convertEccAsyKeySync() {
     }
   } catch (err) {
     let e: BusinessError = err as BusinessError;
-    console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+    console.error(`convertKeySync failed: errCode: ${e.code}, message: ${e.message}`);
     // ...
   }
 }
@@ -355,7 +355,7 @@ function convertSM2AsyKeySync() {
     }
   } catch (err) {
     let e: BusinessError = err as BusinessError;
-    console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+    console.error(`convertKeySync failed: errCode: ${e.code}, message: ${e.message}`);
     // ...
   }
 }

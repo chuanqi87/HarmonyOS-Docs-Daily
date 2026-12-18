@@ -6,7 +6,7 @@
     
 多项式零点求解器（Polynomial Root Solver）用于计算一元多项式的实数根。其接收稀疏格式的多项式描述作为输入进行零点求解，适用于计算机辅助设计、信号处理、控制理论等需要高精度多项式根计算的场景。
     
-其相关定义如下：多项式![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/01MvORo9QXa3ACJYgAWJeg/zh-cn_image_0000002805985854.png)由稀疏格式的FAST_Poly结构体描述，其中coeff数组存储各项系数，pow数组存储对应指数，且需按指数升序排列。例如多项式![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/_z_fNYEvTourCkLqv9q9Ug/zh-cn_image_0000002834465537.png)可表示为coeff={1, -2, 3}，pow={0, 1, 2}。
+其相关定义如下：多项式![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/SgTWCLhFRxKi2QMeKb-v2Q/zh-cn_image_0000002838524227.png)由稀疏格式的FAST_Poly结构体描述，其中coeff数组存储各项系数，pow数组存储对应指数，且需按指数升序排列。例如多项式![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/N02dOWKTTBq425v1bliRFA/zh-cn_image_0000002810524326.png)可表示为coeff={1, -2, 3}，pow={0, 1, 2}。
     
      []()[]()     
 #### 接口说明

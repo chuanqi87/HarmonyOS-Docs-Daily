@@ -6,7 +6,7 @@
     
 轴事件是指当鼠标或触控板等带指针输入设备的指针位于组件区域内时，因操作滚轮、触控板双指沿特定方向（轴）滑动或触控板双指捏合时触发的事件。“轴”指二维坐标系中的方向，分为水平（X轴）和垂直（Y轴）。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/xSHlqpRSQzuwJdVdt1sklg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/IAJ-zTYFTr6qUN1hZ60j0g/note_3.0-zh-cn.png)      
       
        
 -         
@@ -78,7 +78,7 @@ onAxisEvent(event: Callback<AxisEvent>): T
                  
         
           | x          | number          | 否          | 否          |           
-鼠标光标以目标组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的X坐标。
+鼠标光标以目标组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的X坐标。
           
 单位：vp
           
@@ -86,7 +86,7 @@ onAxisEvent(event: Callback<AxisEvent>): T
                  
         
           | y          | number          | 否          | 否          |           
-鼠标光标以目标组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#组件坐标系)中的Y坐标。
+鼠标光标以目标组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui-glossary#component-coordinate-system组件坐标系)中的Y坐标。
           
 单位：vp
           
@@ -361,7 +361,7 @@ struct AxisEventExample {
      
 鼠标滚轮滚动时：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/-2vM3TH4TIK7FjURANvSjg/zh-cn_image_0000002806147002.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/M8JlJMFAQuu3btsc9R_jJA/zh-cn_image_0000002838485463.png)
     
     
      []()[]()     
@@ -399,4 +399,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7JGOuzzbRlWuQLyxPTXzrA/zh-cn_image_0000002834466755.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/abljkfHbQV-MQGZb-PYEkw/zh-cn_image_0000002810525530.gif)

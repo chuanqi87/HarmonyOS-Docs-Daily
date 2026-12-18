@@ -6,7 +6,7 @@
     
 本模块提供以太网连接管理能力，包括有线网络能力、获取有线网络的IP地址等信息。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/U3zSnaldQ9GwW-hk92HdKg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Unf2wo2_R2CuJzD5mAzkGQ/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -100,6 +100,6 @@ ethernet.getMacAddress().then((data: Array<ethernet.MacAddressInfo>) => {
                
           | 名称          | 类型          | 只读          | 可选          | 说明        
                       
-          | iface          | string          | 否          | 否          | 以太网网卡名称，如"eth0"。可通过[getMacAddress](#ethernetgetmacaddress14)获取。        
+          | iface          | string          | 否          | 否          | 以太网网卡名称，如"eth0"。可通过[getMacAddress()](#ethernetgetmacaddress14)获取。        
         
           | macAddress          | string          | 否          | 否          | 以太网网卡MAC地址信息，格式为"XX:XX:XX:XX:XX:XX"。

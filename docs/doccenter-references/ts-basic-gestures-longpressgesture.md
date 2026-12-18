@@ -6,7 +6,7 @@
 
 用于触发长按手势事件，触发长按手势的最少手指数为1，默认最短长按时间为500毫秒。可配置duration参数控制最短长按时长，适用于需要通过用户长按操作触发组件交互的场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/LAnArqK6QiaoHF1ggBBvHg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/WPbfB3d_QVaOV2vFAnBfrw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -37,7 +37,7 @@ LongPressGesture(value?: { fingers?: number; repeat?: boolean; duration?: number
  
 当长按触发时间达到或超过500毫秒时，系统优先响应拖拽事件而非长按事件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/EyOS6rfuQNqA_Q0VDgY1Tg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/2I9FwqGfQ9qX2nE8LPg3dg/note_3.0-zh-cn.png) 
  
 当长按过程中触发应用窗口退后台/销毁，手指/手写笔输入源切换（手写笔输入源切换包括手写笔悬浮状态场景），屏幕旋转时，长按手势会被取消。
   
@@ -105,7 +105,7 @@ LongPressGesture(options?: LongPressGestureHandlerOptions)
 []()[]()
 #### 事件
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/wbuzx6ifR-uOVlghCVIqGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ixf2SUhKQWug8l59rT9MnA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -250,4 +250,4 @@ struct LongPressGestureExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/jvZcfGmjTWWc9rh4Mga0Vw/zh-cn_image_0000002806147134.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/rceCqSJNRW239r5dPM5s4g/zh-cn_image_0000002838485595.gif)

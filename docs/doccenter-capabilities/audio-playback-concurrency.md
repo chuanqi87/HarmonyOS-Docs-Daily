@@ -173,7 +173,7 @@ InterruptForceType参数提示应用该焦点变化是否已由系统强制操�
        
 系统默认优先采用强制打断类型（INTERRUPT_FORCE），应用无法更改。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/EOgj_KOoS-KAuFhuYda72A/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/x5QPHYi8Rhyft51brIJbnQ/caution_3.0-zh-cn.png)         
          
 对于一些系统无法强制执行的操作（例如INTERRUPT_HINT_RESUME），会采用共享打断类型（INTERRUPT_SHARE）。
         
@@ -370,7 +370,7 @@ async function onAudioInterrupt(): Promise<void> {
      
 规格图例：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/nNVk35m9TQq1Gdfh4JilKA/zh-cn_image_0000002834465629.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/o_N5oi-VQF24YIaILS8toA/zh-cn_image_0000002810524418.png)
      
 推荐使用共享焦点模式（SHARE_MODE）。应用可按需自行管控各流的播放、暂停、恢复等操作，避免系统默认策略（如STOP）导致音频流无法恢复。
      

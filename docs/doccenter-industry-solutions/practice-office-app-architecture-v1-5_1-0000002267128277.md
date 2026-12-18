@@ -31,4 +31,4 @@
 - [即时通信](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/instantmessaging-0000002806023427)
  
  
-- [企业办公VPN场景解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/officenetwork-0000002795541942)
+- [企业办公VPN](https://developer.huawei.com/consumer/cn/doc/doccenter-industry-solutions/officenetwork-0000002795541942)

@@ -149,7 +149,7 @@ grid->SetColumnsTemplate("repeat(auto-fill, 100vp)");  // 自动填充100vp宽�
      
 如下图在前面创建的6行*4列的网格布局中放置了一些子组件，其中“0”占据2行4列，“1”占据2行2列，“2”占据1行2列，0和1之间有一行空行，模拟页面放置不同大小卡片和图标的场景。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/DImMglp8TPqtXDvDVfy_dw/zh-cn_image_0000002834385051.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/b3T867tDT-C2SkhEsW-xHA/zh-cn_image_0000002810363838.png)
      
 通过[OH_ArkUI_GridLayoutOptions_RegisterGetRectByIndexCallback](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-grid-h#oh_arkui_gridlayoutoptions_registergetrectbyindexcallback)给网格组件设置用于获取每一个子组件位置的回调函数，开发者可以在该回调中指定每一个子组件所在的起始行号、起始列号、占用行数和占用列数，即[ArkUI_GridItemRect](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkui-nativemodule-arkui-griditemrect)。上图布局可以通过如下代码实现。
      
@@ -190,7 +190,7 @@ grid->SetLayoutOptions(layoutOptions);
      
 如下图模拟了分组展示图片或文件的场景，其中作为分组名称的子组件占据一整行，其他子组件占据1行1列。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/5a1LKMrxTfisDFFztH_vng/zh-cn_image_0000002805985358.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Pzyh8vcTR4efW1IQUtIy4Q/zh-cn_image_0000002838523735.gif)
      
 纵向滚动的网格布局，只需要设置列数，无需设置行数。
      

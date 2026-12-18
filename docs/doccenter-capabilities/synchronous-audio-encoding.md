@@ -30,7 +30,7 @@
      
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ilKeO8rjReq2uqJDHt8GQw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/DMVH0fsZSGG6ahyJmzfiwA/note_3.0-zh-cn.png)      
       
        
 - AAC编码器默认采用的VBR可变码率模式，这可能导致与预期码率有偏差。
@@ -63,7 +63,7 @@
       
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/fHK1Hp2pRGeGxXkmai0W7Q/zh-cn_image_0000002834465647.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/WSK1O5NKR7acUUzgpZIozA/zh-cn_image_0000002810524436.png)
     
     
      []()[]()     
@@ -75,7 +75,7 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
 target_link_libraries(sample PUBLIC libnative_media_acodec.so)
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/jm8ARpnkQnG-E-_3z8agJA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/MPx8o7uDRMqwu-JmAfHGXQ/note_3.0-zh-cn.png)       
        
 上述'sample'字样仅为示例，此处由开发者根据实际工程目录自定义。
       
@@ -146,11 +146,11 @@ int32_t AudioEncoder::CreateByName(const std::string &codecMime)
        
 配置选项key值说明：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/XPFj-iFRRVGUFVVSFM20CA/zh-cn_image_0000002834385655.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ZMnNZP0yQ6Wj_XqYwXRFLw/zh-cn_image_0000002810364440.png)
        
 各音频编码类型参数范围说明：
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/AIAf-1OBSkWuadleBia-Rw/zh-cn_image_0000002805985964.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/gqAYXYyJQ-W5qkQOHKlkXw/zh-cn_image_0000002838524337.png)
        
 例如，对44100Hz采样率、2声道立体声、SAMPLE_S16LE采样格式的PCM音频，以32000bps的码率进行AAC编码的调用流程如下：
        
@@ -535,7 +535,7 @@ int32_t AudioEncoder::Stop()
 -        
 调用OH_AudioCodec_Destroy()销毁编码器实例，释放资源。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/q8jx_5MwSP2mOGcfKDwxKg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Mqdj2ANISmuchXqTJbS5GA/note_3.0-zh-cn.png)         
          
 禁止重复销毁编码器。
         

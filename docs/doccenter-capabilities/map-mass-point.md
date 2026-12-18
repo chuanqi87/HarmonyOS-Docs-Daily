@@ -11,7 +11,7 @@
      
 6.0.0(20)开始，支持海量点图层功能。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/7ZF9qLROQsiYlfyNuRpCTw/zh-cn_image_0000002834466247.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/74F2bBjzSRy5yRy1pPym4g/zh-cn_image_0000002810525028.jpg)
     
     
      []()[]()     

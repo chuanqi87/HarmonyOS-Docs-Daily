@@ -6,7 +6,7 @@
     
 应用可以通过[onInterceptRequest](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#oninterceptrequest9)拦截Web组件发起的网络请求，也可以通过SchemeHandler来拦截Web组件发起的网络请求。SchemeHandler提供了ArkTS与NDK两套接口。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/ya3PCmQqTiy_HkDE2Lc-2g/caution_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/eStSt0ozQxS1dCKwM7haYA/caution_3.0-zh-cn.png)      
       
        
 - onInterceptRequest接口中无法获取Post Data，如果想要获取Post Data需使用SchemeHandler机制来进行拦截。
@@ -45,7 +45,7 @@ NDK：[ArkWeb_OnRequestStop](https://developer.huawei.com/consumer/cn/doc/doccen
      
 ArkTS：[onRequestStop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webschemehandler#onrequeststop12)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/AleqlK1vQnOk8hUfM5Yanw/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/jw5W1ZXrQja50oG1F-F6XQ/caution_3.0-zh-cn.png)       
        
         
 - 需要在Web组件初始化之后设置SchemeHandler，否则会设置失败。
@@ -245,10 +245,10 @@ NDK：[arkweb_net_error_list.h](https://developer.huawei.com/consumer/cn/doc/doc
      
 ArkTS：[@ohos.web.netErrorList (ArkWeb网络协议栈错误列表)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-neterrorlist)。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/jZKyJ94xS9us1lmyR57dpQ/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/DBlFPEcZSLqfPDl25d6jkw/caution_3.0-zh-cn.png)       
        
         
-- ArkWeb不支持自定义错误码，请使用ArkWeb提供的错误码来结束请求。
+- ArkWeb不支持使用自定义错误码结束请求，结束请求请使用ArkWeb提供的网络错误码。如需为被拦截的请求携带自定义错误码，供应用侧识别业务错误，请参考[为被拦截的请求设置自定义错误码](#为被拦截的请求设置自定义错误码)。
        
       
      
@@ -310,7 +310,7 @@ this.schemeHandler.onRequestStart((request: webview.WebSchemeHandlerRequest, res
     // 调用didFinish通知Web组件被拦截的请求已经完成。
     resourceHandler.didFinish();
   } catch (error) {
-    console.error(`[schemeHandler] ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
+    console.error(`[schemeHandler] ErrorCode: ${(error as BusinessError).code}, Message: ${(error as BusinessError).message}`);
   }
   return true;
 })
@@ -320,7 +320,7 @@ this.schemeHandler.onRequestStart((request: webview.WebSchemeHandlerRequest, res
      
 当希望通过[OH_ArkWebResourceHandler_DidFailWithError](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkwebresourcehandler_didfailwitherror)或者[didFail(code: WebNetErrorList)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webresourcehandler#didfail12)结束当前请求时，需要在调用该接口之前通过[OH_ArkWebResourceHandler_DidReceiveResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkwebresourcehandler_didreceiveresponse)或者[didReceiveResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webresourcehandler#didreceiveresponse12)返回给Web内核一个响应头，否则无法结束请求。
      
-从API version 20开始，可以直接通过[OH_ArkWebResourceHandler_DidFailWithErrorV2](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkwebresourcehandler_didfailwitherrorv2)或者[didFail(code: WebNetErrorList, completeIfNoResponse: boolean)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webresourcehandler#didfail20)结束网络请求，不再依赖必须通过[OH_ArkWebResourceHandler_DidReceiveResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkwebresourcehandler_didreceiveresponse)或者[didReceiveResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webresourcehandler#didreceiveresponse12)返回给Web内核一个响应头。
+从API版本20开始，可以直接通过[OH_ArkWebResourceHandler_DidFailWithErrorV2](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkwebresourcehandler_didfailwitherrorv2)或者[didFail(code: WebNetErrorList, completeIfNoResponse: boolean)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webresourcehandler#didfail20)结束网络请求，不再依赖必须通过[OH_ArkWebResourceHandler_DidReceiveResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkwebresourcehandler_didreceiveresponse)或者[didReceiveResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webresourcehandler#didreceiveresponse12)返回给Web内核一个响应头。
      
 NDK示例：
      
@@ -339,6 +339,108 @@ this.schemeHandler.onRequestStart((request: webview.WebSchemeHandlerRequest, res
   resourceHandler.didFail(WebNetErrorList.ERR_CONNECTION_FAILED, true);
   return true;
 })
+```
+    
+    
+     []()[]()     
+#### [h2]为被拦截的请求设置自定义错误码
+     
+从API版本26.0.1开始，应用可以为被拦截的请求设置自定义错误码，用于向应用侧传递业务层的错误信息（例如服务器侧定义的业务错误码）。Web内核不会解析自定义错误码，当请求以网络错误码结束时，Web内核会通过[onErrorReceive](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-events#onerrorreceive)事件将自定义错误码直接透传给应用，应用可在该回调中通过[WebResourceError.getCustomErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-basic-components-web-webresourceerror#getcustomerrorcode)获取。
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/RGuDUlvTQ9uDXAkESHzDFg/caution_3.0-zh-cn.png)       
+       
+        
+- 自定义错误码本身不会结束请求，也不会触发onErrorReceive事件，结束请求仍需使用ArkWeb提供的网络错误码。
+       
+      
+     
+     
+在ArkTS中，通过[setCustomErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webschemehandlerresponse#setcustomerrorcode)为Response设置自定义错误码，通过[getCustomErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webschemehandlerresponse#getcustomerrorcode)获取当前Response的自定义错误码。将携带自定义错误码的Response通过[didReceiveResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webresourcehandler#didreceiveresponse12)传递给Web内核后，再调用[didFail](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webresourcehandler#didfail12)以网络错误码结束请求：
+     
+```ts
+this.schemeHandler.onRequestStart((request: webview.WebSchemeHandlerRequest, resourceHandler: webview.WebResourceHandler) => {
+  let response = new webview.WebSchemeHandlerResponse();
+  try {
+    // 为Response设置自定义错误码，Web内核不解析该错误码，仅通过onErrorReceive事件透传给应用。
+    response.setCustomErrorCode(1001);
+    // 获取当前Response的自定义错误码。
+    console.info("[schemeHandler] getCustomErrorCode:" + response.getCustomErrorCode());
+
+    // 将携带自定义错误码的Response传递给Web内核。
+    resourceHandler.didReceiveResponse(response);
+
+    // 使用网络错误码结束当前请求，Web内核触发onErrorReceive事件时将自定义错误码透传给应用。
+    resourceHandler.didFail(WebNetErrorList.ERR_FAILED);
+  } catch (error) {
+    console.error(`[schemeHandler] ErrorCode: ${(error as BusinessError).code}, Message: ${(error as BusinessError).message}`);
+  }
+  return true;
+})
+```
+     
+从API版本26.0.1开始，也可以直接调用[didFail(code: WebNetErrorList, completeIfNoResponse: boolean, customErrorCode: number)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-webview-webresourcehandler#didfail)结束请求并携带自定义错误码，completeIfNoResponse为true时无需先调用didReceiveResponse：
+     
+```ts
+this.schemeHandler.onRequestStart((request: webview.WebSchemeHandlerRequest, resourceHandler: webview.WebResourceHandler) => {
+  // 直接调用didFail结束请求，并携带自定义错误码1001。
+  resourceHandler.didFail(WebNetErrorList.ERR_FAILED, true, 1001);
+  return true;
+})
+```
+     
+在接收侧，通过onErrorReceive事件获取被透传的自定义错误码：
+     
+```ts
+Web({ src: 'https://www.example.com', controller: this.controller })
+  .onErrorReceive((event) => {
+    if (event) {
+      // 获取通过setCustomErrorCode设置、由Web内核透传的自定义错误码。
+      console.error('getCustomErrorCode:' + event.error.getCustomErrorCode());
+      // 获取网络错误码。
+      console.error('getErrorCode:' + event.error.getErrorCode());
+    }
+  })
+```
+     
+在NDK中，通过[OH_ArkWeb_CreateErrorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkweb_createerrorinfo)创建ArkWeb_ErrorInfo，调用[OH_ArkWebErrorInfo_SetCustomErrorCode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkweberrorinfo_setcustomerrorcode)设置自定义错误码，再通过[OH_ArkWebResourceHandler_DidFailWithErrorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkwebresourcehandler_didfailwitherrorinfo)结束请求并携带错误信息：
+     
+```
+  // 创建一个ArkWeb_ErrorInfo对象。
+  ArkWeb_ErrorInfo *errorInfo;
+  OH_ArkWeb_CreateErrorInfo(&errorInfo);
+
+  // 设置网络错误码，用于结束当前请求并触发onErrorReceive。
+  OH_ArkWebErrorInfo_SetErrorCode(errorInfo, ARKWEB_ERR_FAILED);
+  // 设置自定义错误码，Web内核不解析该错误码，仅通过onErrorReceive事件透传给应用。
+  OH_ArkWebErrorInfo_SetCustomErrorCode(errorInfo, 1001);
+  // 设置为true时，无需先调用OH_ArkWebResourceHandler_DidReceiveResponse。
+  OH_ArkWebErrorInfo_SetCompleteIfNoResponse(errorInfo, true);
+
+  // 结束当前请求并携带错误信息，Web内核触发onErrorReceive事件时将自定义错误码透传给应用。
+  OH_ArkWebResourceHandler_DidFailWithErrorInfo(resourceHandler, errorInfo);
+
+  // ArkWeb_ErrorInfo不再使用时需要销毁，避免内存泄漏。
+  OH_ArkWeb_DestroyErrorInfo(errorInfo);
+```
+     
+在NDK中，也可以通过[OH_ArkWebResponse_SetErrorInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkwebresponse_seterrorinfo)将携带自定义错误码的错误信息设置到Response，再通过[OH_ArkWebResourceHandler_DidReceiveResponse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#oh_arkwebresourcehandler_didreceiveresponse)传递给Web内核，最后使用网络错误码结束请求。注意所有权不会转移，需要确保errorInfo在[ArkWeb_OnRequestStop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-arkweb-scheme-handler-h#arkweb_onrequeststop)触发之前保持有效：
+     
+```
+  // 创建一个ArkWeb_Response对象。
+  ArkWeb_Response *response;
+  OH_ArkWeb_CreateResponse(&response);
+
+  // 将携带网络错误码与自定义错误码的错误信息设置到Response。
+  OH_ArkWebResponse_SetErrorInfo(response, errorInfo);
+
+  // 将Response传递给Web内核。
+  OH_ArkWebResourceHandler_DidReceiveResponse(resourceHandler, response);
+
+  // 使用网络错误码结束当前请求。
+  OH_ArkWebResourceHandler_DidFailWithError(resourceHandler, ARKWEB_ERR_FAILED);
+
+  // ArkWeb_Response不再使用时需要销毁，避免内存泄漏。
+  OH_ArkWeb_DestroyResponse(response);
 ```
     
     

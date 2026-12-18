@@ -33,7 +33,7 @@
 - 客户端通过Proxy与服务端通信：客户端在OnConnectCallback回调中收到服务端返回的Proxy对象后，通过该对象与服务端通信。当不再需要通信时，客户端可以通过Disconnect断开连接。连接断开后，系统会依次触发服务端的OnDisconnectFunc回调和OnDestroyFunc回调。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/qZuDkJ_GRKGlP8U5s82yUw/zh-cn_image_0000002805984522.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/_muRuGPNQ2SV1nA48vDWgg/zh-cn_image_0000002810362996.png)
      
 上述步骤中涉及的简写与完整接口名称的对应关系如下表所示：
      

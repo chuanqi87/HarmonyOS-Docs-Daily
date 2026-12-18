@@ -11,7 +11,7 @@
      
 [HdsSideBar (侧边栏)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdssidebar)提供可以显示和隐藏的侧边栏容器，通过子组件定义侧边栏和内容区，第一个子组件表示侧边栏，第二个子组件表示内容区，通过设置[sideBarContainerType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer#sidebarcontainertype枚举说明)的值为SideBarContainerType.Overlay，使得当前HdsSideBar为悬浮样式。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/8Ppa2E9qSl-HrAuv4j7i2g/zh-cn_image_0000002805985702.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/V8qHlWRpSXO2ell1K4texA/zh-cn_image_0000002838524075.png)
     
     
      []()[]()     
@@ -31,7 +31,7 @@ import { HdsSideBar } from '@kit.UIDesignKit';
        
 将图片资源，放到entry/src/main/resources/base/media下。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/XYoKKNXFQxWmB6fWtKCZyQ/zh-cn_image_0000002834465385.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/z2azjXbCTn6J_IOufWRUbw/zh-cn_image_0000002810524174.png)
       
       
 -        

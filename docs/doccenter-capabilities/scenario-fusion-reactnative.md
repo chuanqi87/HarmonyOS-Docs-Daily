@@ -4,7 +4,7 @@
 # React Native框架+H5接入智能填充
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/_sAQT52oQ--y738ISsyLSg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/mI80LrPcTkS_EIzfPIq4Kg/note_3.0-zh-cn.png) 
  
 目前仅支持已适配HarmonyOS的三方框架应用使用。
   
@@ -39,7 +39,7 @@ HarmonyOS版React Native环境搭建请参考官方文档[React Native环境搭�
 []()[]()
 #### React Native输入框效果图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/cG1NtrJOTZSN1KQFaq8eXg/zh-cn_image_0000002834386379.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/LWcpgwLhTe2UN7avU_iW7w/zh-cn_image_0000002810365158.png)
  
   
 []()[]()
@@ -123,7 +123,7 @@ export default RNTesterApp;
 []()[]()
 #### React Native框架中加载的H5页面效果图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/0kY6HqTaSr-AMaIQd4aDgQ/zh-cn_image_0000002805986690.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/vSYF1bzDS0uJIi7FdZz2kA/zh-cn_image_0000002838525057.png)
  
 React Native框架加载H5页面场景，通过给form表单的input输入框（form表单的子节点）配置[autocomplete](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scenario-fusion-mappingrelationship#h5-autocomplete和harmonyos的contenttype的映射关系)属性来支持智能填充，代码如下：
  

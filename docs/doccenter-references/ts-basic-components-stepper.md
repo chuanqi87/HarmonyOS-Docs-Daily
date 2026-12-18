@@ -6,7 +6,7 @@
     
 步骤导航器组件，适用于引导用户按照步骤完成任务的导航场景。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/55IDzkeeSemXL_QUlMPDHQ/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/lS9N1rDzReOvNS3-myi7iQ/note_3.0-zh-cn.png)      
       
        
 -         
@@ -33,7 +33,7 @@ Stepper(value?: { index?: number })
      
 创建步骤导航器组件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/YHyWkcKPRjejB4HCCLyrxw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/hkFPluR2RFaBMq7UEVcYMw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 22开始废弃，建议使用[index](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#index)替代。
       
@@ -79,7 +79,7 @@ onFinish(callback: () => void)
      
 步骤导航器最后一个[StepperItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem)的[nextLabel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem#nextlabeldeprecated)被点击时，并且[ItemState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem#itemstate枚举说明)属性为Normal时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/E5hpmH-qTcaXWbBiL1Yj6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/QS3fz0NjS0uYqAeCrD7AhA/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 22开始废弃，建议使用[onChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#onchange)替代。
       
@@ -107,7 +107,7 @@ onSkip(callback: () => void)
      
 当前显示的[StepperItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem)状态为ItemState.Skip时，[nextLabel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem#nextlabeldeprecated)被点击时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Bb9CEkArTXWeXnByNCXFhg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/_DA7cSXDR-msjiGB9pRx4A/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 22开始废弃，建议使用[onChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#onchange)替代。
       
@@ -135,7 +135,7 @@ onChange(callback: (prevIndex: number, index: number) => void)
      
 点击当前StepperItem的[prevLabel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem#prevlabeldeprecated)进行步骤切换时触发该回调；或点击当前StepperItem的[nextLabel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem#nextlabeldeprecated)，当前页面不为步骤导航器最后一个StepperItem且[ItemState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem#itemstate枚举说明)属性为Normal时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/mawx2_NDR2WJMbm4DNbrrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/MXIYAOCBQ3iVMU0uvkT4Tw/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 22开始废弃，建议使用[onChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#onchange)替代。
       
@@ -173,7 +173,7 @@ onNext(callback: (index: number, pendingIndex: number) => void)
      
 点击StepperItem的[nextLabel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem#nextlabeldeprecated)切换下一步骤时，当前页面不为步骤导航器最后一个StepperItem且[ItemState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem#itemstate枚举说明)属性为Normal时，触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/v3TXsokQSCyXaRpIj5_L0g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/1I2dOznFQcuS-s2xT9LKEg/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 22开始废弃，建议使用[onChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#onchange)替代。
       
@@ -203,7 +203,7 @@ onPrevious(callback: (index: number, pendingIndex: number) => void)
      
 点击StepperItem的[prevLabel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-stepperitem#prevlabeldeprecated)切换上一步骤时触发该回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/cWh0V1IdTFGsb5XGBKLe7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/zdJ1JYkWQGWqrnptBCoT7w/note_3.0-zh-cn.png)       
        
 从API version 8开始支持，从API version 22开始废弃，建议使用[onChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#onchange)替代。
       
@@ -333,7 +333,7 @@ struct StepperExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ZP7OhYASRbeRKpMm3AaRbw/zh-cn_image_0000002834387539.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/7NIK_LxyTEWA0_lD5Xc_vQ/zh-cn_image_0000002810366312.gif)
     
     
      []()[]()     

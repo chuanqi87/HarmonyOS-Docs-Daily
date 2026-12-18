@@ -6,7 +6,7 @@
     
 Video组件用于播放视频文件并控制其播放状态，支持播放、暂停、进度控制、倍速播放、全屏切换等功能。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/r_CYIHRZReOZ0DCSTLmRCw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/dpw6FSVCRZCeLsPP3eEReg/note_3.0-zh-cn.png)      
       
 该组件从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
       
@@ -285,7 +285,7 @@ true：开启静音；false：关闭静音。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/C6jqmEreTd6CSEmDCulq9g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/pW-59ZR0SwqfZhPEeDKJTQ/note_3.0-zh-cn.png)       
        
 Video组件在未设置静音的情况下，开始播放时会抢占音频焦点。如需静音播放不抢占音频焦点，应在开始播放前设置静音。
       
@@ -351,7 +351,7 @@ true：控制栏显示；false：控制栏不显示。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/r4BRXicwRvavdQcRiRzC7Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/g1CQwaIySxqvtXoX6Cyfng/note_3.0-zh-cn.png)       
        
 Video组件自带的控制栏样式无法自定义。如需自定义控制栏，可将controls属性设置为false并自行实现控制栏的样式或功能。参考[视频播放](https://gitcode.com/openharmony/applications_app_samples/tree/master/code/BasicFeature/Media/VideoPlay)。
       
@@ -427,7 +427,7 @@ enableAnalyzer(enable: boolean)
      
 不支持与[overlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-overlay#overlay)属性同时使用，两者同时设置时[overlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-overlay#overlay)中[CustomBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-types#custombuilder8)属性会失效。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/VNIk7F0QTv6TgEXpbdVWPw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/B_XhCTHhRJa733m21wkhCQ/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -459,7 +459,7 @@ true：开启AI分析功能；false：关闭AI分析功能。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/8j_25bpRQjW6rCV9qYntMQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/WxyIUuU8TfiU_wTi1ldnyw/note_3.0-zh-cn.png)       
        
 当前仅在使用自定义控制栏([controls](#controls)属性设置为false)时支持该功能。
        
@@ -475,7 +475,7 @@ analyzerConfig(config: ImageAnalyzerConfig)
      
 设置AI分析识别类型，包括主体识别、文字识别和对象查找等功能，支持[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置属性方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/FawZ472kT26cwVG-spUzrg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/-VTT2k5oSHyP395b57oJWQ/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -613,7 +613,7 @@ onError(event: VoidCallback | import('../api/@ohos.base').ErrorCallback)
      
 播放失败时触发该事件，支持[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置属性方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/PhSla6fbSKiilExikQv5LA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/sKv9KquwTua1DQgDfAqzuA/note_3.0-zh-cn.png)       
        
 从API version 20开始，该接口支持在[attributeModifier](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-attribute-modifier#attributemodifier)中调用。
       
@@ -773,7 +773,7 @@ onFullscreenChange(callback: Callback<FullscreenInfo>)
      
 用于描述当前视频是否进入全屏播放状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/5qVkShuMQj61JeGreZrAhA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/0e1KRljLQtmR0yHPR2KLPw/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -807,7 +807,7 @@ true：进入全屏播放状态；false：未进入全屏播放状态。
      
 用于描述当前视频的时长。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/GNTZJyIiThepkrJQ6Zb4kg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/JW3EwrEETUOrbMG_MIvDEw/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -841,7 +841,7 @@ true：进入全屏播放状态；false：未进入全屏播放状态。
      
 用于描述当前视频播放的进度。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/M28r6iSXSY2ZEKncwVHdVQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/PEqlC_ijQbiwiKHNYN4mkA/note_3.0-zh-cn.png)       
        
 为规范匿名对象的定义，API 18版本修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
       
@@ -993,7 +993,7 @@ setCurrentTime(value: number)
      
 指定视频播放的进度位置。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/HLupDmwBRPaA4AzxKmQVlg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/LSYD_wd9SU23otw8HqRWXQ/note_3.0-zh-cn.png)       
        
 如需从视频内的某一时间点开始播放，应关闭自动播放，在视频准备完成后先跳转再播放。
       
@@ -1051,7 +1051,7 @@ true：请求全屏播放；false：不请求全屏播放。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/cQvuImckSvaoRQKFpAhhrA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ad3enV64RvKHZf1TA7tgCg/note_3.0-zh-cn.png)       
        
 Video组件自带的全屏功能仅将视频内容设为全屏，显示默认控制器，无法显示自定义标题或控制器。如需其他功能，用户需自行实现全屏功能。
       
@@ -1077,7 +1077,7 @@ setCurrentTime(value: number, seekMode: SeekMode)
      
 指定视频播放的进度位置，并指定跳转模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/M1-7PpQRRp-2E3ywMyRdBQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/NQQ12QAtR4uJXiaBRPYZvA/note_3.0-zh-cn.png)       
        
 如需从视频内的某一时间点开始播放，应关闭自动播放，在视频准备完成后先跳转再播放。
       
@@ -1117,7 +1117,7 @@ setCurrentTime(value: number, seekMode: SeekMode)
      
 VideoControllerAsync是VideoController的异步版本，可以通过Promise获取部分播控命令的结果。不支持同时控制多个Video。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/D3eucjtYR1yoT1tvcXFFiQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/3CNfbam1Qz2mM-atTI4Whw/note_3.0-zh-cn.png)       
        
 VideoControllerAsync提供命令执行结果。与VideoController相比，[start](#start-1)、[pause](#pause-1)、[stop](#stop-1)、[reset](#reset)等播放控制命令为异步执行，请求后立即返回不阻塞当前线程，可通过Promise的then和catch方法处理命令执行结果。
       
@@ -1271,7 +1271,7 @@ requestFullscreen(value: boolean)
      
 请求全屏播放。未通过该接口设置时，默认不请求全屏播放。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/0dJN7er_Qf2uWHjeHm1qiw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/rO4Vx88uTRC9G6GB-L2c6w/note_3.0-zh-cn.png)       
        
 Video组件自带的全屏功能仅将视频内容设为全屏，显示默认控制器，无法显示自定义标题或控制器。如需其他功能，用户需自行实现全屏功能。
       
@@ -1323,7 +1323,7 @@ setCurrentTime(value: number, seekMode?: SeekMode)
      
 指定视频播放的进度位置，可以指定跳转模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/j2MOVGxYTyyonybMVuL6pQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/psDdtGmjTqWd94TVzB_zyQ/note_3.0-zh-cn.png)       
        
 如需从视频内的某一时间点开始播放，应关闭自动播放，在视频准备完成后先跳转再播放。
       
@@ -1529,7 +1529,7 @@ interface FullscreenObject {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/9-Bsx2x-TvGee4fkiLDHYw/zh-cn_image_0000002834467199.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/MZvBh_XQQJGuIz6kUD4pow/zh-cn_image_0000002810525968.gif)
     
     
      []()[]()     
@@ -1693,7 +1693,7 @@ struct VideoObject {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pfqv3iEmSj6mkI6nTyMd_w/zh-cn_image_0000002806147444.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/VF6jjBD4QxOCzE9HdsBl9g/zh-cn_image_0000002838485901.png)
     
     
      []()[]()     
@@ -1738,7 +1738,7 @@ struct VideoErrorComponent {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KdLlqff3RweWWzLXD9kgBg/zh-cn_image_0000002834387201.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/xRSL0vo4T2611LqwllDgEQ/zh-cn_image_0000002810365974.png)
     
     
      []()[]()     
@@ -1862,7 +1862,7 @@ interface FullscreenObject {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/dhrYO-RsTcOQ_C5xUwTM8Q/zh-cn_image_0000002805987512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/xXjw3nB6SPCp0AEmiCnepw/zh-cn_image_0000002838525873.png)
     
     
      []()[]()     

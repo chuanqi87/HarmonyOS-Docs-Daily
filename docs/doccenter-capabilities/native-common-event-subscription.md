@@ -71,19 +71,39 @@ target_link_libraries(entry PUBLIC
 通过[OH_CommonEvent_CreateSubscribeInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-oh-commonevent-h#oh_commonevent_createsubscribeinfo)创建订阅者信息。
        
 ```
+static bool CheckRetAndDestroySub(CommonEvent_SubscribeInfo *info, int32_t ret, const char *apiName)
+{
+    if (ret != COMMONEVENT_ERR_OK) {
+        OH_LOG_Print(LOG_APP, LOG_ERROR, 1, "CES_TEST", "%{public}s failed, ret <%{public}d>.", apiName, ret);
+        OH_CommonEvent_DestroySubscribeInfo(info);
+        return true;
+    }
+    return false;
+}
+
 CommonEvent_SubscribeInfo *CreateSubscribeInfo(const char *events[], int32_t eventsNum, const char *permission,
                                                const char *bundleName)
 {
     int32_t ret = -1;
     // 创建订阅者信息
     CommonEvent_SubscribeInfo *info = OH_CommonEvent_CreateSubscribeInfo(events, eventsNum);
+    if (info == nullptr) {
+        OH_LOG_Print(LOG_APP, LOG_ERROR, 1, "CES_TEST", "OH_CommonEvent_CreateSubscribeInfo failed, info is null.");
+        return nullptr;
+    }
 
     // 设置发布者权限
     ret = OH_CommonEvent_SetPublisherPermission(info, permission);
+    if (CheckRetAndDestroySub(info, ret, "OH_CommonEvent_SetPublisherPermission")) {
+        return nullptr;
+    }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetPublisherPermission ret <%{public}d>.", ret);
 
     // 设置发布者包名称
     ret = OH_CommonEvent_SetPublisherBundleName(info, bundleName);
+    if (CheckRetAndDestroySub(info, ret, "OH_CommonEvent_SetPublisherBundleName")) {
+        return nullptr;
+    }
     OH_LOG_Print(LOG_APP, LOG_INFO, 1, "CES_TEST", "OH_CommonEvent_SetPublisherBundleName ret <%{public}d>.", ret);
     return info;
 }
@@ -140,11 +160,11 @@ void GetParameters(const CommonEvent_RcvData *data)
 
     // 补充说明：除int类型外，还支持获取以下多种类型的公共事件附加信息，调用对应鸿蒙API即可：
     // - 基础数据类型：bool（OH_CommonEvent_GetBoolFromParameters）、long（OH_CommonEvent_GetLongFromParameters）、
-    // double（OH_CommonEvent_GetDoubleFromParameters）、char（OH_CommonEvent_GetCharFromParameters）
+    //   double（OH_CommonEvent_GetDoubleFromParameters）、char（OH_CommonEvent_GetCharFromParameters）
     // -
     // 数组数据类型：int数组（OH_CommonEvent_GetIntArrayFromParameters）、long数组（OH_CommonEvent_GetLongArrayFromParameters）、
-    // double数组（OH_CommonEvent_GetDoubleArrayFromParameters）、char数组（OH_CommonEvent_GetCharArrayFromParameters）、
-    // bool数组（OH_CommonEvent_GetBoolArrayFromParameters）
+    //   double数组（OH_CommonEvent_GetDoubleArrayFromParameters）、char数组（OH_CommonEvent_GetCharArrayFromParameters）、
+    //   bool数组（OH_CommonEvent_GetBoolArrayFromParameters）
     // 所有类型均支持通过OH_CommonEvent_HasKeyInParameters先校验键是否存在，避免获取失败
 }
 ```
@@ -187,7 +207,7 @@ void Subscribe(CommonEvent_Subscriber *subscriber)
        
 根据订阅者设置的优先级等级，优先将公共事件发送给优先级较高的订阅者，等待其成功接收该公共事件之后再将事件发送给优先级较低的订阅者。如果有多个订阅者具有相同的优先级，则他们将随机接收到公共事件。
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/QR2c_4EQTHGId0e7FJQNuA/caution_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/WTHhjtwCSYq741WNz49Odw/caution_3.0-zh-cn.png)         
          
 在订阅者收到公共事件之后，才能通过以下接口进一步处理有序公共事件。
         

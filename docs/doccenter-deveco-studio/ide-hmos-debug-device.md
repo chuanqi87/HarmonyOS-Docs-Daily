@@ -8,7 +8,7 @@
  
 HarmonyOS应用/元服务调试支持使用本机、真机设备、多设备预览器调试。接下来以使用真机设备为例进行说明，详细的调试流程如下图所示。关于本机和多设备预览器的调试请参考[使用本地真机运行应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-run-device)和[使用多设备预览器运行应用](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-run-previewer)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/KdxItztqTCKEK41vSV8M0w/zh-cn_image_0000002827191079.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/LrV8hXVzR9inOW2SLxY7XQ/zh-cn_image_0000002810167058.png)
  
 
 - [配置签名信息](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-signing)：使用真机设备进行调试前需要对HAP进行签名。

@@ -67,7 +67,7 @@ webview.WebStorage.getOrigins((error, origins) => {
 webview.WebStorage.deleteOrigin('https://example.com');
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/cMy4UB7eTLudzcoFkrAa6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/5s6A7_9bQfOkmDz3bVDpmQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -791,7 +791,7 @@ static deleteAllData(incognito?: boolean): void
           | 参数名          | 类型          | 必填          | 说明        
                       
           | incognito11+          | boolean          | 否          |           
-true表示删除所有隐私模式下内存中的web数据，false表示删除正常非隐私模式下被JavaScript存储API使用的所有存储数据，这包括Web SQL数据库和HTML5支持的Web存储API。
+是否删除隐私模式下内存中的Web数据。true表示删除所有隐私模式下内存中的Web数据，false表示删除正常非隐私模式下被JavaScript存储API使用的所有存储数据，这包括Web SQL数据库和HTML5支持的Web存储API。
           
 默认值：false。
           

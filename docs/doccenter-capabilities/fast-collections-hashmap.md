@@ -204,11 +204,11 @@ static napi_value RunHashmap(napi_env env, napi_callback_info info)
      
       
 -        
-内存管理：HashMap仅存储指针，不负责内存管理。调用者需要自行管理键和值指向的内存，确保在条目生命周期内内存有效。
+内存管理：Hashmap仅存储指针，不负责内存管理。调用者需要自行管理键和值指向的内存，确保在条目生命周期内内存有效。
       
       
 -        
-单线程场景：此HashMap专为单线程场景设计，不支持多线程并发访问。如需多线程支持，请使用[ConcurrentHashMap](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-ads-concurrent-hashmap)。
+单线程场景：此Hashmap专为单线程场景设计，不支持多线程并发访问。如需多线程支持，请使用[ConcurrentHashmap](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-ads-concurrent-hashmap)。
       
       
 -        
@@ -216,4 +216,4 @@ static napi_value RunHashmap(napi_env env, napi_callback_info info)
       
       
 -        
-回调函数：Traverse和EraseIf中的回调函数应在内部锁下执行，避免在回调中阻塞或重新进入HashMap API。
+回调函数：Traverse和EraseIf中的回调函数应在内部锁下执行，避免在回调中阻塞或重新进入Hashmap API。

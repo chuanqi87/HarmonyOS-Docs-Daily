@@ -13,7 +13,7 @@
      
 例如：华为阅读结合App Linking Kit延迟链接能力，实现了即使用户未安装应用，点击链接完成下载并首次打开时，仍能直接跳转至预设页面（如书籍详情页）。与传统方式（需先打开APP再手动定位内容）相比，操作步骤减少了43%。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/hqbncgxXTzCiutuSHXHN4g/zh-cn_image_0000002834465991.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/RIRwfxeHQ-OtXlLVFxqu5A/zh-cn_image_0000002810524774.gif)
     
     
      []()[]()     

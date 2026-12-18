@@ -9,7 +9,7 @@
      []()[]()     
 #### 接口说明
      
-具体参数、返回值、错误码等描述，请参考对应的[userAuth.getEnrolledState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetenrolledstate12)。
+具体参数、返回值、错误码等描述，请参考对应的[userAuth.getEnrolledState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetenrolledstate12)。
      
       
                
@@ -29,7 +29,7 @@
       
       
 -        
-指定认证类型（[UserAuthType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthtype8)），调用[getEnrolledState](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetenrolledstate12)接口查询用户注册凭据的状态。
+指定认证类型（[UserAuthType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthtype8)），调用[getEnrolledState()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-useriam-userauth#userauthgetenrolledstate12)接口查询用户注册凭据的状态。
       
      
      

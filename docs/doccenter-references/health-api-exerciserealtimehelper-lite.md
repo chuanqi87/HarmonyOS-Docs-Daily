@@ -15,7 +15,7 @@
 import healthStore  from '@hms.health.store';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/LAHyqfX1TnuFmBzfyvNlGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/fVe1lQ8gSZyRb7Xf8bY-qw/note_3.0-zh-cn.png) 
  
 此模块为healthStore子模块，需通过healthStore.exerciseRealtimeHelper方式使用。
   
@@ -249,7 +249,11 @@ import healthStore  from '@hms.health.store';
 起始版本： 26.0.1。
   
  
- | REALTIME_KEY_SKI_TRIP_TIMES  | string  | 是  | 滑雪趟数。 
+ | REALTIME_KEY_SKI_TRIP_TIMES  | string  | 是  | 
+滑雪趟数。
+ 
+起始版本： 26.0.1。
+  
  
  | REALTIME_KEY_SKIING_MAX_SLOPE_DEGREE  | string  | 是  | 
 滑雪最大坡度，单位：°。
@@ -345,7 +349,11 @@ import healthStore  from '@hms.health.store';
 起始版本： 26.0.1。
   
  
- | REALTIME_KEY_SKIING_SKIDDING  | string  | 是  | 滑雪搓雪次数。 
+ | REALTIME_KEY_SKIING_SKIDDING  | string  | 是  | 
+滑雪搓雪次数。
+ 
+起始版本： 26.0.1。
+  
  
  | REALTIME_KEY_SKIING_SKIDDING_RATIO  | string  | 是  | 
 滑雪搓雪占比，单位：%。

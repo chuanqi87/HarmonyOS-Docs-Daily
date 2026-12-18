@@ -6,7 +6,7 @@
     
 FullScreenLaunchComponent允许开发者以全屏方式拉起元服务，使得应用能够提供更友好的用户体验。
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/yoJ-eiCAST29pBzt8kNzQA/zh-cn_image_0000002806145286.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/uMa5ndWURWOCmVFVW8aVkA/zh-cn_image_0000002810523824.png)
     
      []()[]()     
 #### 基本概念
@@ -33,7 +33,7 @@ FullScreenLaunchComponent提供的一种全屏启动元服务的能力。需要�
      
 跳出式运行元服务是指，非组件化的方式拉起EmbeddableUIAbility，交互体验接近独立窗口。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/DRSlJM7GQSqEMgEoA_vJ_Q/zh-cn_image_0000002834385043.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/1zgCqtmpTTCOkaZ-VHOPPA/zh-cn_image_0000002838483757.png)
     
     
      []()[]()     

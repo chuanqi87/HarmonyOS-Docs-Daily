@@ -21,7 +21,7 @@ FFRT图依赖并发范式支持任务依赖和数据依赖两种方式构建任�
 []()[]()
 #### [h2]任务依赖
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/WzPJUHYvSV6S24mrLQKfgA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/IcGFq0-vRzm7kLhUFkaq9g/note_3.0-zh-cn.png) 
  
 当任务句柄出现在一个任务的in_deps中时，任务句柄对应的任务是该任务的前置任务；当任务句柄出现在一个任务的out_deps中时，任务句柄对应的任务是该任务的后继任务。
   
@@ -41,7 +41,7 @@ FFRT图依赖并发范式支持任务依赖和数据依赖两种方式构建任�
 []()[]()
 #### [h2]数据依赖
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/cAlF6T9gSA-8nPjQz0yhBQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/lAv7l5a_SQqxZF6r2ZFE8g/note_3.0-zh-cn.png) 
  
 当数据对象的签名出现在一个任务的in_deps中时，该任务称为数据对象的消费者任务，消费者任务执行不改变其输入数据对象的内容；
  
@@ -87,7 +87,7 @@ task4(OUT A);
 task5(OUT A);
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GiY_T9tHQ7KLdknJp4wfkQ/zh-cn_image_0000002834385547.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/BMwKNEQlTkekekf0jhk1mg/zh-cn_image_0000002810364334.png)
  
 为表述方便，本文中的数据流图均以圆圈表示Task，方块表示数据。
  
@@ -107,7 +107,7 @@ task5(OUT A);
 
 用户上传视频到流媒体平台，处理步骤包含：视频解析A、视频转码B、视频缩略图生成C、视频水印添加D和视频发布E，其中步骤B和步骤C可以并行执行。任务流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/-R_p5OJ4RuG2bkj5QfGx8A/zh-cn_image_0000002805985858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/2R5hyLkXTDyzlKFk9JcTWg/zh-cn_image_0000002838524231.png)
  
 借助FFRT提供的图依赖并发范式，可以描述任务依赖关系，同时并行化上述视频处理流程，代码如下所示：
  
@@ -193,7 +193,7 @@ int DependenceCExec()
 视频发布
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/z2_2a2IhQ8imAJ-suPJtKg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Wt8O31oKR5Ot6CMR8R_fDA/note_3.0-zh-cn.png) 
  
 ffrt_submit_h_f和ffrt_submit_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
   
@@ -279,7 +279,7 @@ Fibonacci(5) is 5
  
 示例中将fibonacci(x-1)和fibonacci(x-2)作为两个任务提交给FFRT，在两个任务完成之后将结果进行累加。虽然单个任务只是拆分成两个子任务，但是子任务又可以继续进行拆分，因此整个计算图的并行度是非常高的。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/1LazN0XvRFyC3iaT1r3aiw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/amgqZmI2S1GDRCyomNiZIQ/note_3.0-zh-cn.png) 
  
 ffrt_submit_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
   
@@ -287,7 +287,7 @@ ffrt_submit_f接口可以接收裸函数指针任务作为参数，如果任务�
  
 各个任务在FFRT内部形成了一棵调用树：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/sxNFqWJgQgu8n9h3IMcDXg/zh-cn_image_0000002834465541.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/MYq4pnxZRlCdmN75x4aMGQ/zh-cn_image_0000002810524330.png)
  
   
 []()[]()
@@ -315,7 +315,7 @@ ffrt_submit_f接口可以接收裸函数指针任务作为参数，如果任务�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/fIadNUZpQzWHsQOmonULcQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/fK8N0NEjThGXdaPmnOj82w/note_3.0-zh-cn.png) 
  
 
 - 如何使用FFRT C++ API详见：[FFRT C++接口三方库使用指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/ffrt-development-guideline#使用ffrt-c-api-1)。

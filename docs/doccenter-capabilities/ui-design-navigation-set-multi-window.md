@@ -95,4 +95,4 @@ struct MultiWindowEntryInAPPTest {
 }
 ```
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/4wC3QZKnQUeal5fDbKowGw/zh-cn_image_0000002806145634.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/d2aD2OwLRTOcqh0uaKpJGw/zh-cn_image_0000002838484105.jpg)

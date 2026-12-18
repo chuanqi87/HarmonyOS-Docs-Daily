@@ -47,7 +47,7 @@
 
 用户在横屏播放视频时可通过手势滑动调节屏幕亮度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/36pqa8epRJmQVaLGPoL6Yw/zh-cn_image_0000002834465735.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/o280GwtbRYuu7FKMWEZX5g/zh-cn_image_0000002810524522.gif)
  
   
 []()[]()
@@ -166,7 +166,7 @@ private processGesture(event: GestureEvent) {
 
 通过正确设置音频流类型、中断事件处理和自定义焦点策略，完成播放过程中的音频焦点管理。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Pz7ItSZYQFuVgYm97-Owuw/zh-cn_image_0000002806145984.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/98sNsr5xSr6uUywFtEQ4hQ/zh-cn_image_0000002838484455.gif)
  
   
 []()[]()
@@ -246,7 +246,7 @@ private setInterruptCallback() {
 
 应用从前台切到后台，再从后台切回前台时，能够保持原有进度继续播放原视频。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/RG0PVR-kTtC6GwdQADxQig/zh-cn_image_0000002834385745.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/dVS4ZgIKRfOR6H3ff7YEVg/zh-cn_image_0000002810364528.gif)
  
   
 []()[]()
@@ -322,7 +322,7 @@ private pausePlay() {
 
 视频弹幕发送与显示是影音娱乐类应用中的高频使用场景之一，如用户在播放视频、观看直播时可以发送弹幕，实时评论互动，增强用户参与度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rowvv2zeTEqr-TXJd1FUaQ/zh-cn_image_0000002805986054.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/eph4c_YcQgGltlEIG0L6PQ/zh-cn_image_0000002838524425.gif)
  
   
 []()[]()
@@ -391,7 +391,7 @@ private startAnimation() {
 
 视频截图是影音娱乐类应用中的典型场景之一，如用户可在观看视频时截取画面，并对截图的前后帧进行微调，避免所截图片与预期不符。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/FwpBckc5SayzqKujdlXzQg/zh-cn_image_0000002834465737.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/MW-Desg9Rwul9ccERkklAw/zh-cn_image_0000002810524524.gif)
  
   
 []()[]()
@@ -463,7 +463,7 @@ private async clickNextFrame() {
 
 应用在视频播放时，可以使用画中画能力将视频内容以小窗（画中画）模式呈现。切换为小窗（画中画）模式后，用户可以进行其他界面操作，提升使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/GIoWmIUVR4WQtCn2t6Uf8Q/zh-cn_image_0000002806145986.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/W0NPThXtQuGxwt93zm7N2g/zh-cn_image_0000002838484457.gif)
  
   
 []()[]()
@@ -471,7 +471,7 @@ private async clickNextFrame() {
 
 以[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)作为媒体流播放组件，通过[PiPWindow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-pipwindow#导入模块)模块实现画中画基础功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/wU2Du1mCQv-70W5yVyh7OA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/kXMjD3_cQjWZ_UUQp4-dPg/note_3.0-zh-cn.png) 
  
 
 - 仅支持以XComponent作为媒体流播放组件的界面进入画中画模式，XComponent的type必须为XComponentType.SURFACE。
@@ -592,7 +592,7 @@ destroyPipController() {
 
 通过播控中心，控制视频的播放、暂停和上下切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/IfdGNcReTH6ejEttIRgX4Q/zh-cn_image_0000002834385747.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/IE2SDQ45ROqJcGrrfzlyJg/zh-cn_image_0000002810364530.gif)
  
   
 []()[]()
@@ -759,7 +759,7 @@ public setAvSessionPlayState(playbackState: avSession.AVPlaybackState) {
 
 视频切换到后台播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/7kvhQ-ikTUewcgJ8tqFC4A/zh-cn_image_0000002805986056.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/-welBFmkSz29clHUmvMR0g/zh-cn_image_0000002838524427.gif)
  
   
 []()[]()
@@ -767,7 +767,7 @@ public setAvSessionPlayState(playbackState: avSession.AVPlaybackState) {
 
 首先需实现播控中心的接入，在此基础上申请后台运行权限并设置后台模式，同时为视频应用创建长时后台任务，从而实现视频在后台持续播放的功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/INOHZYbhQB2pVGr6Q6OwzA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/LgWblOLsT6qQfj4LTZZC_g/note_3.0-zh-cn.png) 
  
 后台播放的实现依赖于播控中心，建议开发者先完成[接入播控中心](#接入播控中心)章节的学习。
   
@@ -905,7 +905,7 @@ async unregisterSessionListener() {
 
 在播放列表或者窗口中显示视频的首帧。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/fLZQicqESKGlp3rBaziObA/zh-cn_image_0000002834465739.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/_crMXyEEQwyYGvQtTgPJQg/zh-cn_image_0000002810524526.gif)
  
   
 []()[]()
@@ -1001,9 +1001,9 @@ private async onInitialized() {
 
 用户播放视频时可以根据实际需求进行横竖屏切换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/UIgIyhS3TcGyxVuJmvKl6g/zh-cn_image_0000002806145988.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/9VD7lExpQlWo7w03jSvfLg/zh-cn_image_0000002838484459.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/fcBlIQLwTPeuHAW3D2LsVA/zh-cn_image_0000002834385749.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/dcSzFef-RsWAcZqQ8_usHQ/zh-cn_image_0000002810364532.png)
  
   
 []()[]()
@@ -1075,9 +1075,9 @@ this.windowUtil.setMainWindowOrientation(window.Orientation.USER_ROTATION_PORTRA
 
 用户在横竖屏切换后，视频保持原有进度继续播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/mFCyO6o5SNqQBua9z_pm9Q/zh-cn_image_0000002805986058.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/2TTj9PvAQKqtg9K7dSGojQ/zh-cn_image_0000002838524429.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/MxWWDZX3TrGMyKJehXxYpw/zh-cn_image_0000002834465741.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/SZWqkkYpT92ubulg3KZtNQ/zh-cn_image_0000002810524528.png)
  
   
 []()[]()

@@ -117,7 +117,7 @@ lldb-server
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/1k1LdvVcRxCBclA2oBxn2g/notice_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/q3ssSk1QRMyntlQhfRZndQ/notice_3.0-zh-cn.png) 
  
 签名校验机制
   
@@ -331,7 +331,7 @@ hdc file send \DevEco Studio\sdk\default\hms\native\lldb\aarch64-linux-ohos\lldb
 - 
 PC上准备lldb，如windows系统则使用lldb.exe, 稍后将使用lldb与OH设备上的lldb-server远程连接进行调试。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/S3hGUCRzSOKb4LCinMsWrg/zh-cn_image_0000002805986960.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/B2unbQ84QbezvcG1l6YFog/zh-cn_image_0000002838525325.png)
   
 
   
@@ -355,7 +355,7 @@ PC上准备lldb，如windows系统则使用lldb.exe, 稍后将使用lldb与OH设
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/2FQ4kdMtQ8-BxMVUUh1spA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/DCrxg6oxRk22iLkmNgDD0Q/note_3.0-zh-cn.png) 
  
 root镜像：使用hdc shell id命令查询到“uid=0(root)”，或执行hdc shell进入交互命令环境，提示符为“#”。
   
@@ -571,7 +571,7 @@ detach应用。
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/wNjhnu27RnGKWoOeFEacKg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/6XzdqcbXRl-7wrFLCtbRWQ/note_3.0-zh-cn.png) 
  
 步骤attach应用和设置断点可以调换顺序执行。
   
@@ -581,7 +581,7 @@ detach应用。
 []()[]()
 #### 使用指导-远程调试
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Ilef-oSpTnSleKF9EMAIdw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/MDwI7XQZScyEJoBg1LGnbA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -607,7 +607,7 @@ Windows，Linux x86_64和Mac远程调试步骤一致。
 []()[]()
 #### [h2]root镜像远程调试
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/aYmw-cxvSeC1aqpD5E9WMg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Luw1Mvi0RbKOJ5MC33W7hA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -731,7 +731,7 @@ hdc shell /data/local/tmp/debugserver/lldb-server p --server --listen "*:8080"
 []()[]()
 #### [h2]user镜像远程调试
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ta84evi3TvOLgVn8yjnKUA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/udvbGXZDRnSfY-BK3I7p0g/note_3.0-zh-cn.png) 
  
 
 - 

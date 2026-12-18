@@ -49,9 +49,9 @@ Push Kit支持多种场景化消息类型，其中部分场景化消息类型需
      
 分类方式示意图：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/fpQ7LcnJRluG6ZeUWkwDng/zh-cn_image_0000002834386325.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/eso21Cy6TZelCkRAS1b60A/zh-cn_image_0000002810365104.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/eKk8ws15RB6Ql8OHcYDSaQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/o6169ZkjTcO6uQTzzaitPQ/note_3.0-zh-cn.png)       
        
         
 -          
@@ -99,7 +99,7 @@ TV、Car设备不支持铃声和振动。
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/4A_4Tt7FS-mJ3d_8P5t7Nw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/odbCmQC8S52PJQu4gEqQdA/note_3.0-zh-cn.png)       
        
 随着应用的消息发送场景不断变化，Push Kit的分类标准也将不断演进和补充，请及时留意本文档最新的分类说明。
       
@@ -327,7 +327,7 @@ Wearable上静默通知，仅在通知中心展示消息。
      
 订阅流程示意图
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/eeNO9-p3RVSgScfvpm9yUg/zh-cn_image_0000002805986636.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/oZBZrfWLSMeJJ8nMsTl0vg/zh-cn_image_0000002838525003.png)
      
 资讯营销类-内容资讯
      
@@ -361,7 +361,7 @@ Wearable上静默通知，仅在通知中心展示消息。
      
 消息提醒方式：表示通知消息为资讯营销类。消息提醒方式为静默通知，仅在通知中心（更多通知）里展示消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/YpmucbLvS5eI61KDlpsdjQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/sz8q511hSNeaThj-ZTFVGA/note_3.0-zh-cn.png)       
        
 Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理中的设置为准）。
       
@@ -383,7 +383,7 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
      
 消息提醒方式：表示通知消息为资讯营销类。消息提醒方式为静默通知，仅在通知中心（更多通知）里展示消息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/qYGc_BgvSTSOpDOxEOmNPg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/8GcyiYW_Q3uHGgnp2nJaYA/note_3.0-zh-cn.png)       
        
 Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理中的设置为准）。
       
@@ -405,7 +405,7 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Du60me7VSpqsBnHp4N42_w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/5nH_klCuQmmGLZUpb-dZVw/note_3.0-zh-cn.png)       
        
         
 -          
@@ -495,7 +495,7 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
       
       
 -        
-应用遵守[《华为推送服务使用协议》](https://developer.huawei.com/consumer/cn/doc/app/20213)和相关规范，且未产生违规记录。
+应用遵守[《华为推送服务使用协议》](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-agreement-pushkit-0000002765488443)和相关规范，且未产生违规记录。
       
       
 -        
@@ -513,23 +513,23 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
 -        
 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“开发与服务”，在项目列表中找到您的项目，通过“增长 > 推送服务 > 配置”，在“配置”页签下选择需要申请自分类权益的应用，点击自分类权益后的“申请”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/L2krq-n5Q7eUl1PI5DfOhQ/zh-cn_image_0000002834466319.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/iXJoORYQRoOp1bsO8sL8-A/zh-cn_image_0000002810525100.png)
       
       
 -        
 选择消息发送类型，下一步补充消息示例（订阅消息类型需要额外补充场景说明和图片），备注可以补充说明此条消息的发送场景（可选），提交完成后可以通过“查看进展”按钮查看审批进展。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/cugRsTfhRRKjQMtBNn4g4g/zh-cn_image_0000002806146566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7YCtyzMURMyf45buIdkqtQ/zh-cn_image_0000002838485033.png)
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/kYTHPRyGTVGeYEluyL4y0Q/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/tWWd2qV-S7ushVY0pRaj3A/note_3.0-zh-cn.png)         
          
 若某消息类型已经申请通过，后续满足此类型的场景范围的消息无需重复申请。
         
        
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/G2UjFEORSxWkftncfDsXLw/zh-cn_image_0000002834386327.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fnHCd_vZTiywooJxS6xoMw/zh-cn_image_0000002810365106.png)
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/XeMEawiISY2Ls-dhiyKC0g/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/T9ShECFuTxWXQmpTkPjnEg/note_3.0-zh-cn.png)         
          
           
 -            
@@ -559,27 +559,27 @@ Wearable上为锁屏+铃声+振动（实际提醒方式以应用在通知管理�
        
 即时聊天：企业内部办公应用，同事间的点对点聊天消息、群聊天消息。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/kTGFg9vISl681yvsgbrjmw/zh-cn_image_0000002805986638.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/-Vk0NSkBTcyii3lOhmx1tg/zh-cn_image_0000002838525005.png)
       
       
 -        
 非首次申请时可以点击“新增类型”按钮跳转进行消息类型的申请。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/QPu4cOgdQfuwLw-DWQst0g/zh-cn_image_0000002834466321.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ngDR1G2iT6G8HuvIff7fGQ/zh-cn_image_0000002810525102.png)
       
       
 -        
 消息类型申请审核周期为3个工作日，您可以点击自分类权益后的“详情”查看已申请通过的消息类型。也可以通过“申请记录”查看申请过的消息类型。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/F3clQvWiTG-6D6gry0GizA/zh-cn_image_0000002806146568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/zWqt6HduT3GHmB5PsDgrSw/zh-cn_image_0000002838485035.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/6Anl_wi1Q7uT7s8DEPH6Vw/zh-cn_image_0000002834386329.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/oVGR8VGkTbKbeCWdA0SNyQ/zh-cn_image_0000002810365108.png)
        
 点击“申请记录”可以查看申请过的消息类型，对申请记录进行查看、编辑、删除等操作。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Zcd4_XO-TgeXGTr6alNJ_g/zh-cn_image_0000002805986640.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/-8ECa7WhQ8qzQqNXN_v8Qg/zh-cn_image_0000002838525007.png)
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/dZlYI4KbRPOXEi_ldFZv2A/zh-cn_image_0000002834466323.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/xiyT5-ODRHOt3SiAW4ju6g/zh-cn_image_0000002810525104.png)
       
       
 -        
@@ -611,13 +611,13 @@ category字段取值为大写的英文单词，且仅可填写在分类权益页
 -        
 在项目列表中找到您的项目，通过“项目设置 > 选择应用”，在“开放能力管理”页签下找到推送服务的“推送应用内通话消息”权益，点击“申请”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/MGGaQ_RbQ0KhxnR-_gc78Q/zh-cn_image_0000002806146570.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/wV861O74SUqAY1i3Ypy6GA/zh-cn_image_0000002838485037.png)
        
 进入申请页面，按照申请原因现有模板，补充应用信息，上传附件，点击“提交”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/IGND0v6mSSS4WTEQfYWaZg/zh-cn_image_0000002834386331.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/usbA3KZZR5-jYZuI7D4sgA/zh-cn_image_0000002810365110.png)
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/V0dRLYPdTY64wnkKniPNGA/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/h6XfGNM1R0G6SMY5zYLz1w/note_3.0-zh-cn.png)         
          
           
 -            
@@ -661,13 +661,13 @@ XXXX年XX月XX日
 -        
 申请提交之后，进入“互动中心”页面，审批进展会由智能助手通知，审核期限为3个工作日。如果退出互动中心页面，后续可以点击AGC平台右上角气泡图标再次进入。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_0xP3q-JTTi3tg1SNNsPHA/zh-cn_image_0000002805986642.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/AFfJ6JO6TZyp_bqTLcE17Q/zh-cn_image_0000002838525009.png)
       
       
 -        
 审核通过，权益立即生效，推送服务的“推送应用内通话消息”权益被勾选。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/hbfdlEDySCeYZe5W-hTtxw/zh-cn_image_0000002834466325.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/NmpnLYqNRW-joRbNtzHJ4A/zh-cn_image_0000002810525106.png)
       
      
     
@@ -689,7 +689,7 @@ XXXX年XX月XX日
       
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/AzDL9yZUSQG9yv9NrBO4Ug/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/uYqONwAgTSOes2AAFmFesg/note_3.0-zh-cn.png)       
        
         
 -          
@@ -713,13 +713,13 @@ XXXX年XX月XX日
 -        
 在项目列表中找到您的项目，通过“项目设置 > 选择应用”，在“开放能力管理”页签下找到推送服务的“推送语音播报消息”权益，点击“申请”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/0NG8IhApTAGdDCnswXIahA/zh-cn_image_0000002806146572.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/NscIndqvQyix7YdJLjSauw/zh-cn_image_0000002838485039.jpg)
        
 进入申请页面，按照申请原因现有模板，补充应用信息，上传附件，点击“提交”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/6MVBWBmYQHy47XHC8pAdSw/zh-cn_image_0000002834386333.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/QO7qL2BaQlGHv5tm6xEGhQ/zh-cn_image_0000002810365112.jpg)
        
-        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/LfayrkOWRWeSyXmVp5ltrg/note_3.0-zh-cn.png)         
+        ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/bdBMkZMGT-ehfQwymLDp2Q/note_3.0-zh-cn.png)         
          
 申请权益时，请在附件中上传语音消息通知界面截图或示意图或语音播报录像。
         
@@ -729,13 +729,13 @@ XXXX年XX月XX日
 -        
 申请提交之后，进入“互动中心”页面，审批进展会由智能助手通知，审核期限为3个工作日。如果退出互动中心页面，后续可以点击AGC平台右上角气泡图标再次进入。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/EXqsbeFRRY2WEzhZc0defg/zh-cn_image_0000002805986644.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/cR4tid2tSdeCCR39oY2xxw/zh-cn_image_0000002838525011.png)
       
       
 -        
 审核通过，权益立即生效，推送服务的“推送语音播报消息”权益被勾选。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/w-dW0cDoSE6e9PPv4T35wA/zh-cn_image_0000002834466327.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/_XUFT4q1SB6kkmyOuhbUQQ/zh-cn_image_0000002810525108.png)
       
      
     
@@ -767,11 +767,11 @@ MDM（Mobile Device Management）消息用于设备管理场景，支持向终�
 -        
 在应用列表中找到您的应用，通过“基础信息 > 开放能力管理”，在“开放能力申请”页签下找到推送服务的“推送MDM消息”权益，勾选并点击“保存”。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/DMXKjcd3RaqBVElMoRSdHg/zh-cn_image_0000002806146574.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/unPPHY_ISeWWWocsGOUtvA/zh-cn_image_0000002838485041.png)
        
 保存之后权益立即生效，“推送MDM消息”权益变为已勾选状态。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/FiS6j4h8TtuGptE6MLNHqQ/zh-cn_image_0000002834386335.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/fjg7Gvz6SXOfo5QDBanSbg/zh-cn_image_0000002810365114.png)
       
      
     
@@ -781,7 +781,7 @@ MDM（Mobile Device Management）消息用于设备管理场景，支持向终�
      
 当用户终端收到您发送的[通知消息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/push-send-alert)时，如果消息携带[sound](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#notification)字段，通知提示会播放该自定义铃声，否则播放系统默认铃声；如果消息同时携带[soundDuration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-scenariozed-api-request-param#notification)字段，则自定义铃声的时长受此字段控制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/zbuqwlooQva2CRpwK92bzA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/PDm0jxVKSvuZ4IqhmIl0xQ/note_3.0-zh-cn.png)       
        
 为进一步优化Push Kit自定义铃声功能使用体验，从2025年11月开始，自定义铃声功能不再作为权益管控项，权益不需要申请即可使用。
        

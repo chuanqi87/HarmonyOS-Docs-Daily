@@ -4,7 +4,7 @@
 # stepper
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/SFz5vqBPRBKUqvKrDsO0NQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/NSsjl2bJSPa1KH1xKVlMKA/note_3.0-zh-cn.png) 
  
  从API version 5开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
   
@@ -23,7 +23,7 @@
 
 仅支持<stepper-item>子组件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/MbATRPQESQKqE9d_Y010Ww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/h0bnkUB6Q4-RXbOzc4XtLA/note_3.0-zh-cn.png) 
  
  步骤导航器内的步骤顺序按照子组件<stepper-item>的顺序进行排序。
   
@@ -49,7 +49,7 @@
 
 支持[通用样式](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-common-styles)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/KDx47BPgR-urD0LsFhuRGw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/uAI3aJeHRYuCHM8hm57zAQ/note_3.0-zh-cn.png) 
  
  stepper组件默认占满父容器大小，建议父组件使用应用窗口大小（或者父组件为根节点）来优化体验。
   
@@ -233,4 +233,4 @@ export default {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Ekepr__3Q0qTbHkiG4y4aA/zh-cn_image_0000002805987866.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8DzavbZVTtGDxLEpSFg23Q/zh-cn_image_0000002838526227.gif)

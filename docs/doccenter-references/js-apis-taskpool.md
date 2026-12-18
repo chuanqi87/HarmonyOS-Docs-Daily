@@ -26,9 +26,11 @@
 - 周期任务：由[executePeriodically](#taskpoolexecuteperiodically12)执行的任务。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/9mzdozOgQdiN0b5krHpTEw/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/lSvfDllhSdSnbY_2cSKxJA/note_3.0-zh-cn.png)      
       
-本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+       
+- 本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+      
      
     
     
@@ -195,7 +197,7 @@ execute(task: Task, priority?: Priority): Promise<Object>
      
 将创建好的任务添加到taskpool的内部任务队列中，任务不会立即执行，而是等待分发到工作线程执行。当前模式支持设置任务优先级和通过cancel取消任务。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/JtFyp6t9RJebNKSde1OqHQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/siieYGiwSdSjv_KAjFd48w/note_3.0-zh-cn.png)       
        
         
 - 任务不能是任务组任务、串行队列任务或异步队列任务。
@@ -294,7 +296,7 @@ execute(task: Task, configs: Configs): Promise<Object>
      
 将创建好的任务添加到taskpool的内部任务队列中，任务不会立即执行，而是等待分发到工作线程执行。当前模式支持设置任务优先级、设置超时时间和通过cancel取消任务。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/lLQWRzAhRayaAaoly8pmUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/_AHsRfglQZmiJzlcOkzsjA/note_3.0-zh-cn.png)       
        
         
 - 不支持执行任务组任务。
@@ -485,7 +487,7 @@ execute<A extends Array<Object>, R>(task: GenericsTask<A, R>, configs: Configs):
      
 execute任务的类型校验与GenericsTask的构造类型相关联，参数类型和返回值类型需与new GenericsTask时指定的类型保持一致。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/KcxumTV3SImc1OrHag6JBw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/7fQah9PASn2uV0olXrCVfA/note_3.0-zh-cn.png)       
        
         
 - 不支持执行任务组任务。
@@ -676,7 +678,7 @@ execute(group: TaskGroup, configs: Configs): Promise<Object[]>
      
 configs配置里可以指定任务组执行的超时时间和优先级。指定的超时时间到了，但是任务组还未完成，则会抛出任务组超时的异常信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/yezniV4FQwSbKlhzKolYkg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/kIjiD4LmRDiKUJm98hD29g/note_3.0-zh-cn.png)       
        
         
 - 不支持任务组重复执行。
@@ -763,7 +765,7 @@ executeDelayed(delayTime: number, task: Task, priority?: Priority): Promise<Obje
      
 延时执行任务。当前执行模式可以设置任务优先级，可通过cancel取消任务。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/kkpn-YIaTtmQ5sXRClkiOw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/RpbwSF7lS7Sldis9CCuUyA/note_3.0-zh-cn.png)       
        
         
 - 该任务不能是任务组任务、串行队列任务、异步队列任务或周期任务。
@@ -785,7 +787,7 @@ executeDelayed(delayTime: number, task: Task, priority?: Priority): Promise<Obje
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | delayTime          | number          | 是          | 延时时间。单位：ms。delayTime值必须要大于等于0。        
+          | delayTime          | number          | 是          | 延时时间。单位：ms。建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。截断或回绕后为负数的值都会报错，回绕为非负数时按回绕后的值执行。        
         
           | task          | [Task](#task)          | 是          | 需要延时执行的任务。        
         
@@ -880,7 +882,7 @@ executeDelayed任务的类型校验与GenericsTask的构造类型相关联，参
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | delayTime          | number          | 是          | 延时时间。单位：ms。delayTime值必须要大于等于0。        
+          | delayTime          | number          | 是          | 延时时间。单位：ms。建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。截断或回绕后为负数的值都会报错，回绕为非负数时按回绕后的值执行。        
         
           | task          | [GenericsTask](#genericstask13)<A, R>          | 是          | 需要延时执行的泛型任务。        
         
@@ -946,7 +948,7 @@ executePeriodically(period: number, task: Task, priority?: Priority): void
      
 周期任务每隔period时长执行一次。当前执行模式支持设置任务优先级，可通过cancel取消任务。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/UdIyoZlaQROl4th0gKhywA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/q4umrV52Sky0W0ksgZeVuA/note_3.0-zh-cn.png)       
        
         
 - 周期任务不能是任务组任务、串行队列任务或异步队列任务。
@@ -968,7 +970,7 @@ executePeriodically(period: number, task: Task, priority?: Priority): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | period          | number          | 是          | 周期时长。单位：ms。period值必须要大于等于0。        
+          | period          | number          | 是          | 周期时长。单位：ms。建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。截断或回绕后为负数的值都会报错，回绕为非负数时按回绕后的值执行。        
         
           | task          | [Task](#task)          | 是          | 需要周期执行的任务。        
         
@@ -1061,7 +1063,7 @@ executePeriodically任务的类型校验与GenericsTask的构造类型相关联�
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | period          | number          | 是          | 周期时长。单位：ms。period值必须要大于等于0。        
+          | period          | number          | 是          | 周期时长。单位：ms。建议传入非负整数，若传入小数，会被向零截断。取值范围为[0, 2147483647]，超出int32范围时会溢出回绕。截断或回绕后为负数的值都会报错，回绕为非负数时按回绕后的值执行。        
         
           | task          | [GenericsTask](#genericstask13)<A, R>          | 是          | 需要周期执行的泛型任务。        
         
@@ -1535,7 +1537,7 @@ getTask(taskId: number, taskName?: string): Task | undefined
      
 通过taskId或taskId与taskName获取对应的Task实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/UbMVkD6NR7Wn0PYO1tE0_Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/eZnDLLa5Q46ODMPMQ8kgdA/note_3.0-zh-cn.png)       
        
         
 - 如果传入的taskId查询不到对应的Task实例，则会返回undefined；
@@ -1882,7 +1884,7 @@ function inspectStatus(arg: number): number {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Axh1oGcHS3W9HX4YTJSzmg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/-Btei_y7RNSF5F4NzZFetw/note_3.0-zh-cn.png)       
        
 isCanceled方法需要和taskpool.cancel方法搭配使用，如果不调用cancel方法，isCanceled方法默认返回false。
       
@@ -1930,7 +1932,7 @@ setTransferList(transfer?: ArrayBuffer[]): void
      
 设置任务的传输列表。使用该方法前需要先构造Task对象。不调用该接口，则传给任务的数据中的ArrayBuffer默认transfer转移。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/GcmtFqDRTnWccDQ7nWSZYA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/oyx6uf8aQG2sJa9enm26LA/note_3.0-zh-cn.png)       
        
         
 - 此接口与[setCloneList](#setclonelist11)互斥：同一个ArrayBuffer不能同时设置在transfer列表和clone列表中。
@@ -2013,7 +2015,7 @@ setCloneList(cloneList: Object[] | ArrayBuffer[]): void
      
 设置任务的拷贝列表。在使用该方法前，需先构造Task对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/mw-j0hRaRee6Bg673BkJFA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/m0-T55FtTjCbTpihJp3GUg/note_3.0-zh-cn.png)       
        
         
 - 此接口与[setTransferList](#settransferlist10)互斥：同一个ArrayBuffer不能同时设置在transfer列表和clone列表中。
@@ -2190,7 +2192,7 @@ static sendData(...args: Object[]): void
      
 任务执行过程中向宿主线程发送消息并触发回调。使用此方法前需构造Task。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/04VaDkRjRMeGzmzUScukAQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/GdWzK4FgS0qB_FldRYLvYw/note_3.0-zh-cn.png)       
        
         
 - 该接口应在taskpool的线程中调用。
@@ -2301,7 +2303,7 @@ onReceiveData(callback?: Function): void
      
 为任务注册回调函数，接收并处理任务池工作线程的数据。使用此方法前，需构造Task。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/qV-aLFqWSsuJL4yu2XxZ1w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/d8yG-dkFQcGLyDpT-fTPdA/note_3.0-zh-cn.png)       
        
         
 - 该方法与[sendData](#senddata11)配对使用。
@@ -3215,7 +3217,7 @@ constructor(name: string, priority?: Priority)
      
 SequenceRunner的构造函数。构造一个全局串行队列，如果名字相同，将返回同一个串行队列。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/kmjpr_P5TW-gb8DJvv7tbw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/DvL0WGj4Sf-zOdTmDvn6-A/note_3.0-zh-cn.png)       
        
         
 - 底层通过单例模式保证了：创建同名串行队列时，获取到同一个实例。
@@ -3255,7 +3257,7 @@ execute(task: Task): Promise<Object>
      
 执行串行任务。使用该方法前需先构造SequenceRunner。串行队列不能执行任务组任务、其他串行队列任务、异步队列任务、有依赖关系的任务和已执行的任务。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/rRJTX4ebR_e8RWjHZKK3BA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/SyHu0kglTTW52kzW9Iz6cA/note_3.0-zh-cn.png)       
        
         
 - 不支持加入存在依赖的任务。
@@ -3404,7 +3406,7 @@ constructor(name: string, runningCapacity: number, waitingCapacity?: number)
      
 AsyncRunner的构造函数用于构造一个全局异步队列。如果队列名称相同，将返回同一个异步队列实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/o_eCtsNkR2iaWRMOwSIZ7w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/kymwNbOMQvSRB2NhrxAvQQ/note_3.0-zh-cn.png)       
        
         
 - 底层通过单例模式确保创建同名的异步队列时，获取同一个实例。
@@ -3446,7 +3448,7 @@ execute(task: Task, priority?: Priority): Promise<Object>
      
 执行异步任务。使用该方法前需要先构造AsyncRunner。使用Promise异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/-gUQ8LyQSY2mbzTn0NwB6Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/wWTTfbr3S1mE5Eb2Q3ceOQ/note_3.0-zh-cn.png)       
        
         
 - 不支持执行任务组中的任务。
@@ -3706,7 +3708,7 @@ async function asyncRunner2() {
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/npA1saM7QkWyu3G700QHyA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/u_GU6xmRRR29Dg0I7rE8sg/note_3.0-zh-cn.png)       
        
 任务被取消后，有如下两种情况：
        

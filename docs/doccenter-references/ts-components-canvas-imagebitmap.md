@@ -6,7 +6,7 @@
     
 ImageBitmap对象可以存储canvas渲染的像素数据。从API version 11开始，当应用创建[Worker线程](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/worker-introduction)，支持使用postMessage将ImageBitmap实例传到Worker中进行绘制，并使用onmessage接收Worker线程发送的绘制结果进行显示。
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/PQa7Pag2QxmUKS1xhi5Zrg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/rcYFyp4iQpygqIZHl_H60Q/note_3.0-zh-cn.png)      
       
        
 -         
@@ -27,7 +27,7 @@ constructor(src: string)
      
 通过图片数据源创建ImageBitmap对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/FaC_sbDBRz-4NIiIbsNzuQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/nnAEUL53SwuTVEps8cD5jg/note_3.0-zh-cn.png)       
        
 使用完毕后应调用close()方法释放资源，避免图形资源泄漏。
       
@@ -69,7 +69,7 @@ constructor(data: PixelMap)
      
 通过PixelMap创建ImageBitmap对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/YkbSsrHhTL2TywkQ_YE1gw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/xiIQI6U_QWu1estY9l-QeA/note_3.0-zh-cn.png)       
        
 使用完毕后应调用close()方法释放资源，避免图形资源泄漏。
       
@@ -97,7 +97,7 @@ constructor(src: string, unit: LengthMetricsUnit)
      
 通过图片数据源创建ImageBitmap对象，支持使用unit配置ImageBitmap对象的单位模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ACetW8umT66cj1E3EKyGUg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/U7i_CzaxTvqMHuK7P1hKKQ/note_3.0-zh-cn.png)       
        
 使用完毕后应调用close()方法释放资源，避免图形资源泄漏。
       
@@ -149,7 +149,7 @@ constructor(data: PixelMap, unit: LengthMetricsUnit)
      
 通过PixelMap创建ImageBitmap对象，支持使用unit配置ImageBitmap对象的单位模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/xOXNvUFsREOcBYUganTb1A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/9miXzSlrSPiUkoFKiU4VUQ/note_3.0-zh-cn.png)       
        
 使用完毕后应调用close()方法释放资源，避免图形资源泄漏。
       
@@ -187,7 +187,7 @@ constructor(data: Resource, unit?: LengthMetricsUnit)
      
 通过Resource创建ImageBitmap对象，支持使用unit配置ImageBitmap对象的单位模式。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/zZZKW9o_S1iXoG44icFzJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/5R0m7iFhRL-3NvL3qAhEnw/note_3.0-zh-cn.png)       
        
 使用完毕后应调用close()方法释放资源，避免图形资源泄漏。
       
@@ -231,7 +231,7 @@ close(): void
      
 释放ImageBitmap对象相关联的所有图形资源，并将ImageBitmap对象的宽高置为0。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/p-UVQf53TJ2Kjtng8HjRYQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/PENDxPXoTzSkxO6mo5g4ig/note_3.0-zh-cn.png)       
        
         
 - 必须与[constructor()](#constructor)方法配对使用，创建ImageBitmap对象后，应在使用完毕时调用close()释放资源。未调用close()可能导致图形资源泄漏，影响应用性能。
@@ -285,7 +285,7 @@ ImageBitmap的高度。
      
 通过ImageBitmap加载本地图片。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/y5RRqG_xTNCQuSVC9wNAkg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/haGVctJyTuWAG8KSDkeSmQ/note_3.0-zh-cn.png)       
        
 此示例的资源不在src > main > resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需启用相关开关：模块的build-profile.json5中buildOption > resOptions > copyCodeResource > enable设置为true，详见resOptions中[copyCodeResource](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile#section754823013348)相关介绍。
       
@@ -318,7 +318,7 @@ struct ImageExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/3fWK3ybVQnKPeLypVS5Qig/zh-cn_image_0000002834387291.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/BtSYg82kQWq2K7EK3AxwmQ/zh-cn_image_0000002810366064.png)
     
     
      []()[]()     
@@ -326,7 +326,7 @@ struct ImageExample {
      
 通过PixelMap创建ImageBitmap对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/6UxBRdeFRUyeElWL18l5cA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/jTHhxJeNQ5KktmzkJgmUXg/note_3.0-zh-cn.png)       
        
 DevEco Studio的预览器不支持getPixelMap接口，不支持显示PixelMap绘制的内容。
       
@@ -361,7 +361,7 @@ struct Demo {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/VQJQz_QzQlSTeU_uYD_oaA/zh-cn_image_0000002805987602.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Quk_LbEGRIm9nb5crn7r8w/zh-cn_image_0000002838525963.png)
     
     
      []()[]()     
@@ -369,7 +369,7 @@ struct Demo {
      
 通过创建Worker线程，实现并发线程绘制。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/YR5LN4x3TMOqQ8sISPwwgg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/QC3YfJtGQZmLKa3e45GTQg/note_3.0-zh-cn.png)       
        
 DevEco Studio的预览器不支持显示在Worker线程中绘制的内容。
       
@@ -427,7 +427,7 @@ workerPort.onmessage = (e: MessageEvents) => {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/aAkErmwkRCGrjvOCLH9gxg/zh-cn_image_0000002834387291.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/aDX2xKKpRj-Ii3v3iQ_dtw/zh-cn_image_0000002810366064.png)
     
     
      []()[]()     
@@ -464,4 +464,4 @@ struct ImageBitmapResourceExample {
 }
 ```
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/tUe5m31MTBmgf-nYYJdjww/zh-cn_image_0000002834467291.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/713wFrJ3TxmODFpN5ShyCw/zh-cn_image_0000002810526060.png)

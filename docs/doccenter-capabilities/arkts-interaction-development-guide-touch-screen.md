@@ -4,7 +4,7 @@
 # 支持触屏输入事件
    
     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/0YufMYgBTn6jdg8WjDLpjQ/zh-cn_image_0000002834464885.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/rfAamvHbTFyWGMmlFbWdSA/zh-cn_image_0000002838523573.png)
     
 触屏设备是最常见的输入设备，几乎所有手持类终端设备都支持用户通过触控操作。触摸事件也是应用开发者最常处理的事件类型之一。
     
@@ -67,7 +67,7 @@ struct PreventBubbling {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/8hS0sK3DQ2i39Y6W0Y2dmQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/gf8NlTt7R56u-VUyjGgfpA/note_3.0-zh-cn.png)       
        
 对事件的冒泡进行控制不会影响手势对触摸事件的接收与处理，因此需要分别考虑这两者。
       
@@ -79,7 +79,7 @@ struct PreventBubbling {
      
 基础事件的上报频率与具体的输入设备类型有关，但一般频率都是非常高的，如触屏一般每5~7ms即上报一个点，而对于一些高精度鼠标，上报频率最高可达到每1ms上报一次。由于对输入事件的响应是为了UI界面的变化来产生对用户操作的响应，因此将如此之高的基础事件上报给应用，多数情况下是冗余的。为此系统会对两帧之间所收到的基础事件进行重采样，只在帧内上报一次给应用。重采样是针对每个触点单独进行的，不同触点会单独进行重采样。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/xi15c-UzR-GWF9U9y4ojHw/zh-cn_image_0000002806145136.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/0_TM4OdARs6fc7ik__BMqg/zh-cn_image_0000002810523670.png)
      
       
 - 按下时产生的事件会立即上报给应用；
@@ -91,7 +91,7 @@ struct PreventBubbling {
      
 重采样会合并同一个触点在同一帧内多次上报的move事件，并通过算法尽可能计算出一个合适的坐标上报给应用，因此经过重采样后的坐标信息，与底层设备真实上报的点会存在细微的差异，这些差异是有益的，经过重采样后的点通常具备更好的平滑性。
      
-重采样之前的所有原始点信息也都保留下来上报给了应用，如果需要直接处理它们，则可通过getHistoricalPoints(): Array来获取。
+重采样之前的所有原始点信息也都保留下来上报给了应用，如果需要直接处理它们，则可通过[getHistoricalPoints()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch#gethistoricalpoints10)来获取。
      
 以下是一个简单示例：
      
@@ -189,7 +189,7 @@ struct MultipleFingerInformation {
      
 以下是上面的示例在如下操作序列时产生的日志输出情况：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/2SHTBDjERhyBt14jr371OQ/zh-cn_image_0000002834384893.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/P0jgLqcuTRaSSqEqoalNIw/zh-cn_image_0000002838483605.png)
      
 按下手指① -> 按下手指② -> 按下手指③ -> 抬起手指② -> 抬起手指③ -> 按下手指③ -> 抬起手指① -> 抬起手指③
      
@@ -223,4 +223,4 @@ struct MultipleFingerInformation {
       
 - tiltY：触控笔在设备平面上的投影与设备平面Y轴的夹角。
       
-- rollAngle：触控笔与设备平面的夹角。
+- rollAngle：手写笔绕笔身长轴方向旋转的角度，类似于螺丝刀使用时旋转的角度。

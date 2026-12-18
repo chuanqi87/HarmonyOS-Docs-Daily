@@ -19,7 +19,7 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-ref
 
 [colorFilter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#colorfilter9)属性本质上是对像素的RGBA通道进行线性变换，该变换通常在渲染管线的片元着色阶段执行，最终影响渲染输出的颜色结果。ArkUI框架提供了4×5颜色矩阵和颜色滤波器两种方式来实现这种变换。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/U-wJYp24TfyXiDJsJXvkmQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/drhmtBzuTh2HSOGEKluMHQ/note_3.0-zh-cn.png) 
  
 渲染管线的片元着色阶段是计算机图形处理中的关键环节，负责计算屏幕上每个像素点的最终颜色。
   
@@ -35,7 +35,7 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-ref
  
 在图形学中，像素由RGBA（红色、绿色、蓝色以及透明度）四个通道组成。颜色转换矩阵的定义公式如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/3ehQSZK9RQeW6uvH2nPjvg/zh-cn_image_0000002805985098.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/PEm8opS7RAWQlOteLUEJGA/zh-cn_image_0000002810363574.png)
  
 其中：
  
@@ -57,13 +57,13 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-ref
 
  | 行 （Row）  | 决定输出的通道  | 计算公式 
   
- | Row 0  | 红色（Red'）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/78l5U-YSSEymjOuoylyx_A/zh-cn_image_0000002834464785.png) 
+ | Row 0  | 红色（Red'）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/_RJozN-2SvmuXIlmKVhlfA/zh-cn_image_0000002838523473.png) 
  
- | Row 1  | 绿色（Green'）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Vm7R_8vaTfiH0hJWlMX7lw/zh-cn_image_0000002806145036.png) 
+ | Row 1  | 绿色（Green'）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Nmdjb7iYQXmYynaSQvLRdg/zh-cn_image_0000002810523570.png) 
  
- | Row 2  | 蓝色（Blue'）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/yRJ8td6xTCadzIKnqRPRNw/zh-cn_image_0000002834384793.png) 
+ | Row 2  | 蓝色（Blue'）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/VLAgiVDvS5aj_eOrsg6TVA/zh-cn_image_0000002838483503.png) 
  
- | Row 3  | 透明度（Alpha'）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/siAZw1K9RFuZ5hFe_OFBpQ/zh-cn_image_0000002805985100.png) 
+ | Row 3  | 透明度（Alpha'）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/AclE-QsqT7C3YqGCAqNtYw/zh-cn_image_0000002810363576.png) 
   
  
  
@@ -159,7 +159,7 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-ref
 ];
   
  
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/uJ2xfpXtSD6Ivq8ZdNeYfA/zh-cn_image_0000002834464787.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/EoDQ4U3IQ4S1aXq1nQYbng/zh-cn_image_0000002806145038.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/zjdgu5MHSQm3VqZARWAeMg/zh-cn_image_0000002834384795.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/IUhX-4xKQ9Sw3cekSI7fVw/zh-cn_image_0000002805985102.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/BzPzWr3iS0yKDoHq5tExXA/zh-cn_image_0000002838523475.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/B6FHEQk0QBCx3z7dPjYNQA/zh-cn_image_0000002810523572.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/lgQR7aJgTduQMJeaaE_b_w/zh-cn_image_0000002838483505.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/pnuMVbH2RJ6lQxvJIWhzEg/zh-cn_image_0000002810363578.png) 
   
  
   
@@ -227,7 +227,7 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-ref
 ];
   
  
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/tYpBkUVqTu6Xkmj49VzLVw/zh-cn_image_0000002834464789.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/raxNV8Y5TqqR26EzeKGAAw/zh-cn_image_0000002806145040.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Ywl9Rh6sTrKNXxkb_oP-2w/zh-cn_image_0000002834384797.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/122jg9lbQ9WL3dORr14Q4Q/zh-cn_image_0000002838523477.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/SV4AGGDQQxSPCulOKVmc5g/zh-cn_image_0000002810523574.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/yTgpsU3-RxO6Rlv34TpD0Q/zh-cn_image_0000002838483507.png) 
   
  
   
@@ -285,7 +285,7 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-ref
 ];
   
  
- | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/lXHDubxsTlyzvCpI1OylMA/zh-cn_image_0000002805985104.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/_50tVbJbRm-W8EaOF-cA-g/zh-cn_image_0000002834464791.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/TdHmVYM_RmmMmUe2TbBZLQ/zh-cn_image_0000002806145042.png) 
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/wjzBoYAUS5W1x_KEeAudcw/zh-cn_image_0000002810363580.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ON3BgXmCR96EkoQ1CCz81A/zh-cn_image_0000002838523479.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/b7vVB1URSsC9CAZQoWicfg/zh-cn_image_0000002810523576.png) 
   
  
   
@@ -317,7 +317,7 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-ref
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/VDl-Ihw6TcmN47ZlBNXnFQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/O09VpVD4TouSIukxcFSzFQ/note_3.0-zh-cn.png) 
  
 在HarmonyOS开发中，ARGB和RGBA是两种不同的颜色通道顺序表示方式。
   
@@ -376,7 +376,7 @@ export const ORIGINAL_MATRIX: number[] = [
  
 效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/BBy8OT_RTpqQoAaivbBdyA/zh-cn_image_0000002834384799.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-EbsDIrvRQ-fNQf9WOxQ3w/zh-cn_image_0000002838483509.png)
  
   
 []()[]()
@@ -399,7 +399,7 @@ const RETRO_COLOR_MATRIX: number[] = [
 - 
 RGB三通道使用相同的权重系数（0.213, 0.715, 0.072），这是标准的灰度转换系数，源自ITU-R BT.709国际标准（高清视频色彩空间标准）中的亮度计算公式，具体公式如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/yQP3qORbSZWJ9T_5piRqLQ/zh-cn_image_0000002805985106.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/M_YIS70lQbq8YqCtDKY7WQ/zh-cn_image_0000002810363582.png)
   
 灰度图的特点是每个像素的R、G、B值相等，因此通过转换矩阵使R' = G' = B'时，图片颜色将失去色相，仅保留亮度。基于此原理，使用上述灰度值转换公式，将R'、G'、B'均设置为L即可实现复古灰度滤镜效果。
   
@@ -413,7 +413,7 @@ RGB三通道使用相同的权重系数（0.213, 0.715, 0.072），这是标准�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nm4psWp4Tyyr5HYS5udSog/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/eLfTTQJST5Cz8C1_fJklEg/note_3.0-zh-cn.png) 
  
 这里以一张纯色图片为例，展示灰度滤镜的实现：
  
@@ -431,13 +431,13 @@ A' = 0 * 255 + 0 * 255 + 0 * 0 + 1 * 255 + 0 * 255 = 255（透明度）。
  
 转换后的像素颜色分量（取整后）为：rgba(237, 237, 237, 255)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/owQg6mowSVGsh86qVHVXlg/zh-cn_image_0000002834464793.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/wQQAdBQDSlqqVNTd5sTAvQ/zh-cn_image_0000002838523481.jpg)
   
 
  
 效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Qyjgzv3vR-2ccy9_d5F87g/zh-cn_image_0000002806145044.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/JVlV7EhsRxWty4lR3IU-3A/zh-cn_image_0000002810523578.png)
  
   
 []()[]()
@@ -466,7 +466,7 @@ const REVERSE_COLOR_MATRIX: number[] = [
  
 效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/CR4UrbQXSka2lOURGARwvw/zh-cn_image_0000002834384801.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/QzlcPanmRCegY1FLOQ29sQ/zh-cn_image_0000002838483511.png)
  
   
 []()[]()
@@ -493,7 +493,7 @@ const ENHANCE_COLOR_MATRIX: number[] = [
 - 整体效果：饱和度提升约1.8倍，色彩更加鲜艳。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/tNyd_pg5SkWNrpYp1b0abw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/2OPQy4NpShKeBys2jBmD6g/note_3.0-zh-cn.png) 
  
 对角线魔数值取值说明：
   
@@ -501,7 +501,7 @@ const ENHANCE_COLOR_MATRIX: number[] = [
 - 
 核心算法：基于线性插值原理，在“灰度图像”与“原图”之间进行加权混合。公式为：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/bVUqKW6WSzimd08_iPMnQw/zh-cn_image_0000002805985108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/wOccptJnQySKOC8j3_h3lg/zh-cn_image_0000002810363584.png)
  
 其中，S表示饱和度系数，本例中S ≈ 1.8，即提升饱和度约80%；Gray表示像素的亮度值，基于ITU-R BT.709国际标准（高清视频色彩空间标准）中的亮度计算公式，具体公式见上文[实现复古灰度滤镜功能](#实现复古灰度滤镜功能)中的原理解析。
  
@@ -511,13 +511,13 @@ const ENHANCE_COLOR_MATRIX: number[] = [
 - 
 公式展开：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/MRGgVWatQWK9KlnRVpYsyA/zh-cn_image_0000002834464795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/kpOUPPxlSqCXphdL-fWMQg/zh-cn_image_0000002838523483.png)
  
 
 - 
 合并系数：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/olvwyosJQPeYPpMp8fjpNw/zh-cn_image_0000002806145046.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/hPQu3fm6RLCxLbaFIRUvDg/zh-cn_image_0000002810523580.png)
  
 
   
@@ -529,7 +529,7 @@ const ENHANCE_COLOR_MATRIX: number[] = [
  
 效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/CNPxi4CYSeScOLFixEvU6w/zh-cn_image_0000002834384803.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/EhfDm5sITaanpKK75HC-IQ/zh-cn_image_0000002838483513.png)
  
   
 []()[]()
@@ -563,7 +563,7 @@ const WHITENING_COLOR_FILTER =
  
 效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/wKC-LxSpSkG-6STCl12o3A/zh-cn_image_0000002805985110.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/noXOdb7sR9e8GFtPQnP1QA/zh-cn_image_0000002810363586.png)
  
   
 []()[]()

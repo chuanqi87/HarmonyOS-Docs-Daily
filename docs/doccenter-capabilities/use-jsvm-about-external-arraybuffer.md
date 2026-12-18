@@ -7,7 +7,7 @@
      []()[]()     
 #### 简介
      
-ArrayBuffer是JavaScript中的一种数据类型，用于表示通用的、固定长度的原始二进制数据缓冲区。提供了一种在JavaScript中有效地表示和操作原始二进制数据的方式。
+ArrayBuffer是JavaScript中的一种数据类型，用于表示通用的、固定长度的原始二进制数据缓冲区，提供了一种在JavaScript中有效地表示和操作原始二进制数据的方式。
      
 在某些场景下，如应用已有一块外部内存（如从文件映射、硬件缓冲区、或其他Native模块分配的内存），希望将其包装为JavaScript的ArrayBuffer对象，以便在JS层进行读写操作。从API版本26.0.0开始，JSVM-API提供了[OH_JSVM_CreateArrayBufferFromExternalMemory](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-jsvm-h#oh_jsvm_createarraybufferfromexternalmemory)接口来满足这类场景。
     
@@ -25,7 +25,7 @@ ArrayBuffer是JavaScript中的一种数据类型，用于表示通用的、固�
      []()[]()     
 #### 接口说明
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ICfAhy0XTxOO8bwbSuKS8Q/caution_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/p_fc-k2SQ8aHfs5xj08vAg/caution_3.0-zh-cn.png)       
        
 此接口是实验性接口，需定义JSVM_EXPERIMENTAL宏后方可使用。
       
@@ -120,7 +120,7 @@ JSVM_FinalizeArrayBuffer回调函数将会在关联的ArrayBuffer对象被回收
 #### 注意事项
      
       
-- 需开启实验性宏：在#include "ark_runtime/jsvm.h"和#include "ark_runtime/jsvm_types.h"前必须#define JSVM_EXPERIMENTAL，否则接口不可见。
+- 需开启实验性宏：必须在引入ark_runtime/jsvm.h或ark_runtime/jsvm_types.h之前#define JSVM_EXPERIMENTAL，否则接口及回调类型不可见（ark_runtime/jsvm.h已包含ark_runtime/jsvm_types.h，通常只需引入前者）。
       
 - 不保证零拷贝：copied输出参数的值取决于当前JSVM实现，可能随版本演进而变化。开发者不应在业务逻辑中依赖零拷贝行为，否则会产生未定义行为。
       

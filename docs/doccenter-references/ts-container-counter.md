@@ -6,7 +6,7 @@
 
 计数器组件，提供增加或减少的计数操作。适用于商品数量选择、参数调整等需要频繁修改数值的场景，帮助用户快速直观地调整数值。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/P5phlQ4rTPGETZM8ZYB7IA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/tJp8s7s9Q6KZispPowWkXA/note_3.0-zh-cn.png) 
  
 
 - 
@@ -198,4 +198,4 @@ struct CounterExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Y5DwIRxVRhCGITfZNr-1-g/zh-cn_image_0000002834467257.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/es1k7VqGT4SdUmBxclQ6yw/zh-cn_image_0000002810526026.gif)

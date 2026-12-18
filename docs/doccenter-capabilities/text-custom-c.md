@@ -205,4 +205,4 @@ OH_Drawing_DestroyRuns(runs);
      
 效果展示：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Stg386nuTcKPRxY9nIAJRw/zh-cn_image_0000002806146122.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/sae0qLTxQ1q8Wva3DypEfQ/zh-cn_image_0000002838484591.png)

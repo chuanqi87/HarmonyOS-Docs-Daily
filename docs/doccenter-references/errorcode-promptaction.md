@@ -4,7 +4,7 @@
 # 弹窗错误码
    
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/iTLf-_5mQnG2C4iHu9xD7g/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/plDi6MOyQRqNNpmeKiJcwA/note_3.0-zh-cn.png)      
       
 以下仅介绍本模块特有错误码，通用错误码请参考[通用错误码说明文档](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal)。
      
@@ -17,7 +17,7 @@
      
 The ComponentContent is incorrect.
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/seI3YT8KRmWY5U-U5e3Mfg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/K4L8Ypn8RLOdnfZ0IVHk6Q/note_3.0-zh-cn.png)       
        
 当接口是[openCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialog12)、[openCustomDialogWithController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#opencustomdialogwithcontroller18)、[closeCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#closecustomdialog12)和[updateCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#updatecustomdialog12)时，返回的错误信息为Dialog content error. The ComponentContent is incorrect.
       
@@ -71,7 +71,7 @@ The ComponentContent already exists.
      
 The ComponentContent cannot be found.
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/5zcsCVTwQhq9CoE0eG4qrg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/KEVQiDeGTj662a5sVnTarg/note_3.0-zh-cn.png)       
        
 当接口是[closeCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#closecustomdialog12)和[updateCustomDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-promptaction#updatecustomdialog12)时，返回的错误信息为Dialog content not found. The ComponentContent cannot be found.
       
@@ -159,13 +159,13 @@ The dialog cannot be opened due to node mount failure.
      
 可能原因
      
-弹出框内容节点挂载失败，无法挂载到节点树上正常渲染显示。
+当前页面存在系统弹出窗口，拦截弹出框内容节点挂载，无法挂载到节点树上正常渲染显示。
      
 处理步骤
      
       
 -        
-请确认弹出框内容能够正常渲染显示。
+等待用户关闭系统弹出窗口后重新尝试打开弹出框。
       
       
 -        

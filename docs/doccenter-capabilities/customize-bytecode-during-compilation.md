@@ -72,7 +72,7 @@ g++ --shared -o example.so example.cpp
   
 选项中配置的路径为步骤2生成的链接库文件在项目中的路径（这里是dll目录下）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/uzCKD1FbT1S89RSSzbH2BA/zh-cn_image_0000002805984564.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7aw0VAY7TdOW54Xnkk8ksA/zh-cn_image_0000002810363038.png)
   
 
 - 

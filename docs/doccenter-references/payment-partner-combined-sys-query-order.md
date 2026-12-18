@@ -9,7 +9,7 @@
 
 开发者可以调用此接口查询已经在华为支付创建成功的合单支付订单详细信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/GfUBRentQwCAI1OmDH1POA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/OzExBGTgSbOO4nfcYJX0Tw/note_3.0-zh-cn.png) 
  
 resultCode返回“000000”表示查询支付订单成功，不代表支付订单成功，订单状态需根据orderStatus字段判断。
   
@@ -75,7 +75,7 @@ request path
  
 请求示例
  
-```json
+```http
 GET /api/v2/partner/combined/transactions/orders/{combinedSysTransOrderNo} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth:
@@ -140,7 +140,7 @@ Response Body
 []()[]()
 #### 响应示例
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

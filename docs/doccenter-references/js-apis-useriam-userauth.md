@@ -20,7 +20,7 @@ userAuth模块是HarmonyOS系统中用于用户身份认证的核心模块，提
 - 敏感操作确认。
     
     
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/pfnKggumTHeP-6ueHK1Amg/note_3.0-zh-cn.png)      
+     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/fDaQKr7fTtuKriifM77yng/note_3.0-zh-cn.png)      
       
 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
      
@@ -77,7 +77,7 @@ userAuth模块是HarmonyOS系统中用于用户身份认证的核心模块，提
 - [UserRecognitionMgr](#userrecognitionmgr)：用户识别管理类，提供查询和订阅识别结果的能力。
      
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/NTlfgUkNSQ2GNQ_7FuJvyA/zh-cn_image_0000002805988216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/AxOo0HtzRC64IgQjvML4Kw/zh-cn_image_0000002838526577.png)
     
     
      []()[]()     
@@ -220,7 +220,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
      []()[]()     
 #### EnrolledState12+
      
-用户注册凭据的状态。该接口用于描述用户已注册的认证凭据（如人脸、指纹、伴随设备）的当前状态，包括凭据摘要和数量。应用可通过[getEnrolledState](#userauthgetenrolledstate12)接口查询凭据状态，用于检测用户凭据是否发生变化（如新增或删除指纹/人脸/伴随设备），以便做出相应的业务处理。
+用户注册凭据的状态。该接口用于描述用户已注册的认证凭据（如人脸、指纹、伴随设备）的当前状态，包括凭据摘要和数量。应用可通过[getEnrolledState()](#userauthgetenrolledstate12)接口查询凭据状态，用于检测用户凭据是否发生变化（如新增或删除指纹/人脸/伴随设备），以便做出相应的业务处理。
      
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
      
@@ -296,7 +296,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
      
 复用解锁认证结果。该接口用于配置认证结果复用的相关参数，包括复用模式和有效时长。通过合理配置认证结果复用，可以在保证安全性的前提下提升用户体验，避免用户频繁重复认证。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/guxNjhS7Seqg54NPl5hirQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/V7Hr9HERTEO7xqp28N2oLQ/note_3.0-zh-cn.png)       
        
 如果身份认证解锁（包括设备解锁）后，在有效时间内凭据发生了变化，身份认证的结果依然可以复用，认证结果中返回当前实际的EnrolledState。若复用认证结果时，之前认证时所使用的身份认证凭据已经被删除：
        
@@ -924,9 +924,9 @@ try {
      
 用于执行用户身份认证，并支持使用统一用户身份认证控件。该接口提供了完整的用户认证能力，包括订阅认证结果、订阅认证中间状态、启动认证和取消认证等操作。通过统一认证控件，可以为用户提供标准化的认证界面和一致的认证体验。
      
-使用以下接口前，需先通过[getUserAuthInstance](#userauthgetuserauthinstance10)方法获取UserAuthInstance对象。
+使用以下接口前，需先通过[getUserAuthInstance()](#userauthgetuserauthinstance10)方法获取UserAuthInstance对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/MvVLuqipSHu_ks4XtmrRhQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/pFYjhQ3MS8OLMIAE2FOUZg/note_3.0-zh-cn.png)       
        
 每个UserAuthInstance实例只能用于一次认证过程。若需要再次认证，必须重新获取UserAuthInstance实例。
       
@@ -940,7 +940,7 @@ on(type: 'result', callback: IAuthCallback): void
      
 订阅用户身份认证的最终结果。通过该接口获取到的是用户在认证控件完成身份认证交互后的最终身份认证结果。认证控件消失前，用户中间的认证不通过尝试并不会通过该接口返回，只有最终的认证结果（成功或最终失败）会通过此接口返回。如果需要感知整个认证过程中用户的每一次认证不通过尝试和中间状态，请通过[on('authTip')](#onauthtip20)接口订阅。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/It0qrZ-GT2SWvLPxwZug7A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/gHWfPW_vQTuErNRCWLgPXA/note_3.0-zh-cn.png)       
        
 在PC/2in1设备上，应用如果使用模应用弹窗方式发起认证（即配置用户界面参数[widgetParam](#widgetparam10)时传入了有效的uiContext），收到认证结果后，若需弹出其他窗口，应先获取控件弹窗释放的标志消息，通过[on('authTip')](#onauthtip20)接口订阅控件释放消息（authTipInfo.tipCode = UserAuthTipCode.WIDGET_RELEASED）。
       
@@ -1108,7 +1108,7 @@ off(type: 'result', callback?: IAuthCallback): void
      
 取消订阅用户身份认证的结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/mIsdeUynTsKApFlp0dw-hg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/EMIyK3J3R4mz7hzGNO4M1w/note_3.0-zh-cn.png)       
        
 需要使用已经成功订阅事件的[UserAuthInstance](#userauthinstance10)对象调用该接口进行取消订阅。
       
@@ -1204,7 +1204,7 @@ start(): void
      
 开始认证。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/iSqnUnftT5iNe5X0WNSXJg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/oRLbk4hcQvOSup3a5V-0OA/note_3.0-zh-cn.png)       
        
 每个UserAuthInstance只能进行一次认证，需要再次认证时，必须重新获取UserAuthInstance。
       
@@ -1336,7 +1336,7 @@ cancel(): void
      
 取消认证。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/tOJjYq8HRMa-zozpmejkZw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/J86SCLOVQU-PrFfifGAR2w/note_3.0-zh-cn.png)       
        
 此时UserAuthInstance必须是正在进行认证的对象。
       
@@ -1417,7 +1417,7 @@ on(type: 'authTip', callback: AuthTipCallback): void
      
 订阅身份认证过程中的提示信息。通过该接口可以获取到认证过程中控件的拉起和退出提示，以及认证过程中用户的每一次认证不通过尝试。使用callback异步回调。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/nAVqCrzHTQOFjzcC-0PCDw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/IfsBtpcmQKeP25zJg8_ymw/note_3.0-zh-cn.png)       
        
 在PC/2in1设备上，应用如果使用模应用弹窗方式发起认证（即配置用户界面参数[widgetParam](#widgetparam10)时传入了有效的uiContext），收到认证结果后，若需弹出其他窗口，应先获取控件弹窗释放的标志消息，通过[on('authTip')](#onauthtip20)接口订阅控件释放消息（authTipInfo.tipCode = UserAuthTipCode.WIDGET_RELEASED）。
       
@@ -1504,7 +1504,7 @@ off(type: 'authTip', callback?: AuthTipCallback): void
      
 取消订阅用户身份认证中间状态。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/YlDuDm3xRYuMVi-AxKVXRA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/etEfAtlxQoatakTunpGufA/note_3.0-zh-cn.png)       
        
 需要使用已经成功订阅事件的[UserAuthInstance](#userauthinstance10)对象调用该接口进行取消订阅。
       
@@ -1588,7 +1588,7 @@ getUserAuthInstance(authParam: AuthParam, widgetParam: WidgetParam): UserAuthIns
      
 获取[UserAuthInstance](#userauthinstance10)对象，执行用户身份认证，并支持使用统一用户身份认证控件。该接口用于创建一个用户认证实例，配置认证参数和界面参数后，可通过返回的实例对象启动认证、订阅认证结果等。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/O-QWFHSZQQCe4wN8IZGBMg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/zkPkz6NhTUyuKpIlzTuxAw/note_3.0-zh-cn.png)       
        
 每个UserAuthInstance只能进行一次认证，需要再次认证时，必须重新获取UserAuthInstance。认证完成后（无论成功或失败），该实例将无法再次使用。
       
@@ -1616,7 +1616,7 @@ getUserAuthInstance(authParam: AuthParam, widgetParam: WidgetParam): UserAuthIns
                
           | 类型          | 说明        
                       
-          | [UserAuthInstance](#userauthinstance10)          | 支持用户界面的认证器对象。获取实例后，需调用[on('result')](#onresult10-1)订阅认证结果，再调用[start](#start10)启动认证。认证完成后，可通过回调获取认证结果。        
+          | [UserAuthInstance](#userauthinstance10)          | 支持用户界面的认证器对象。获取实例后，需调用[on('result')](#onresult10-1)订阅认证结果，再调用[start()](#start10)启动认证。认证完成后，可通过回调获取认证结果。        
              
      
      
@@ -1774,9 +1774,9 @@ type UserRecognitionResultCallback = (result: UserRecognitionResult) => void
      []()[]()     
 #### UserRecognitionMgr
      
-提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr](#userauthgetuserrecognitionmgr)获取实例。
+提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr()](#userauthgetuserrecognitionmgr)获取实例。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/H29MitJISRWn7tEAJN8-Ow/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/XGL98mrsRYOPQcwRNYVUSw/note_3.0-zh-cn.png)       
        
 每次调用getUserRecognitionMgr返回新的UserRecognitionMgr实例。on和off需使用同一实例。
       
@@ -1928,7 +1928,7 @@ offUserRecognitionChange(callback?: UserRecognitionResultCallback): void
                
           | 参数名          | 类型          | 必填          | 说明        
                       
-          | callback          | [UserRecognitionResultCallback](#userrecognitionresultcallback)          | 否          | 要取消的回调。仅可取消通过本实例[onUserRecognitionChange](#onuserrecognitionchange)订阅的回调；不指定则取消本实例下所有已注册的回调。        
+          | callback          | [UserRecognitionResultCallback](#userrecognitionresultcallback)          | 否          | 要取消的回调。仅可取消通过本实例[onUserRecognitionChange()](#onuserrecognitionchange)订阅的回调；不指定则取消本实例下所有已注册的回调。        
              
      
      
@@ -2025,7 +2025,7 @@ if (mgr == null) {
      
 表示认证结果信息，用于描述认证结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/gKn94pPWQWK84N4FnQhh5w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/7qK1BVhiSPm83l9ONUGWKw/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 11 开始废弃，请使用[UserAuthResult](#userauthresult10)替代。
       
@@ -2053,7 +2053,7 @@ if (mgr == null) {
      
 表示认证过程中的提示信息，用于提供认证过程的反馈。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/y_GHSedkR1OsJbjp1OLT4A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/YNpLsvAATbqEsa7jy0_yBQ/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 11 开始废弃，请使用[AuthTipInfo](#authtipinfo20)替代。
       
@@ -2081,7 +2081,7 @@ type EventInfo = AuthResultInfo | TipInfo
      
 该类型为下表类型取值中的联合类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/HZyfq_QpQjukChlaXLBwKA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/5P13b4GATtm3mEBExgjcsQ/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 11 开始废弃，请使用[UserAuthResult](#userauthresult10)替代。
       
@@ -2109,7 +2109,7 @@ type AuthEventKey = 'result' | 'tip'
      
 该类型为下表类型取值中的联合类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/xlD-0Lz-TSK9vfVd55HpFg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/eP-ly4krSn6ZJ0cbNPqr3w/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 11 开始废弃。
       
@@ -2133,7 +2133,7 @@ type AuthEventKey = 'result' | 'tip'
      
 认证接口的异步回调对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/oiHpgDXDRgysXeXOJ0npSQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/AOQt6tsvTJ6QLf4fm3xrBA/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 11 开始废弃，请使用[IAuthCallback](#iauthcallback10)替代。
       
@@ -2147,7 +2147,7 @@ callback(result: EventInfo): void
      
 通过该回调获取认证结果信息或认证过程中的提示信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/isItv6OnSAOFe7_ITcCQSg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/DUqmJ3l6Rmm6BPlX-uVgTg/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 11 开始废弃，请使用[onResult](#onresult10)替代。
       
@@ -2218,7 +2218,7 @@ try {
      
 执行用户认证的对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ovZNdUThQGGpGhsM1d_klw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/bRHIJYHUSTa6wnXfqCyFYg/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 10 开始废弃，请使用[UserAuthInstance](#userauthinstance10)替代。
       
@@ -2232,7 +2232,7 @@ on: (name: AuthEventKey, callback: AuthEvent) => void
      
 订阅指定类型的用户认证事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/eSXt7mBATI-MQQRJUPnsMw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/fl9ViuZJTOKmJnlvmts9sQ/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 10 开始废弃，请使用[on('result')](#onresult10-1)替代。
        
@@ -2298,7 +2298,7 @@ try {
           // do others.
       }
     }
-  } as userAuth.AuthEvent);
+  });
   auth.start();
   console.info('auth start successfully.');
 } catch (error) {
@@ -2315,7 +2315,7 @@ off: (name: AuthEventKey) => void
      
 取消订阅特定类型的认证事件。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/FSEFQ9cIQPGqjvvYV92Jqg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/XILE1NmMTd2gq4ds9YV7yA/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 10 开始废弃，请使用[off('result')](#offresult10)替代。
        
@@ -2380,7 +2380,7 @@ start: () => void
      
 开始认证。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qtM6OfbCTBamQea0zto_PA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/6jzvb7AZTAux_O2T-9kPRA/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 10 开始废弃，请使用[start](#start10)替代。
        
@@ -2450,7 +2450,7 @@ cancel: () => void
      
 取消认证。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/G0NNFhRtQlCII3t-SZx3dA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/zA2VkMVzR3qDN1cMD4kYIw/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 10 开始废弃，请使用[cancel](#cancel10)替代。
        
@@ -2504,7 +2504,7 @@ getAuthInstance(challenge: Uint8Array, authType: UserAuthType, authTrustLevel: A
      
 获取AuthInstance对象，用于执行用户身份认证。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/fwmNGx1BSNyWAMrjNDBvLA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/-uRMNcFfRdWFORd5r4HS6g/note_3.0-zh-cn.png)       
        
 从 API version 9 开始支持，从 API version 10 开始废弃，请使用[getUserAuthInstance](#userauthgetuserauthinstance10)替代。
        
@@ -2607,7 +2607,7 @@ getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): void
              
      
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/nOpesJRJTquN4O18-JDsbA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/FeWGBWjQTieyedAmIzP8kA/note_3.0-zh-cn.png)       
        
 如果未注册对应执行器，系统不支持该认证能力，需返回12500005。
        
@@ -2616,10 +2616,8 @@ getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): void
 如果已注册对应执行器，功能未禁用，但用户未注册凭据时，需返回12500010。
        
 如果已注册对应执行器，功能未禁用，但密码过期时，需返回12500013。
-      
-     
-     
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/EKvVK4YURyWU22bZdmo-8Q/caution_3.0-zh-cn.png)       
+       
+注意：
        
 若用户注册的锁屏口令是4位PIN时，其认证可信等级为ATL3，调用该接口查询是否支持ATL4级别的密码认证时，需返回12500010。
       
@@ -2737,7 +2735,7 @@ try {
                  
         
           | LOCKED          | 12500009          |           
-认证器已锁定。表示认证器因连续多次认证不通过而进入冻结状态，用户需等待冻结解除或使用PIN解锁后才能继续认证。可通过[getAuthLockState](#userauthgetauthlockstate22)查询具体冻结状态。
+认证器已锁定。表示认证器因连续多次认证不通过而进入冻结状态，用户需等待冻结解除或使用PIN解锁后才能继续认证。可通过[getAuthLockState()](#userauthgetauthlockstate22)查询具体冻结状态。
           
 元服务API： 从API version 12开始，该接口支持在元服务中使用。
                  
@@ -2776,7 +2774,7 @@ constructor()
      
 创建认证器对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/gPIb-DkaS0WgFUv5GrPnyw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/pLlUt5ZiSzitBknNmaT5yg/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 9 开始废弃，请使用[getAuthInstance](#userauthgetauthinstancedeprecated)替代。
       
@@ -2800,7 +2798,7 @@ getVersion(): number
      
 获取认证器的版本信息。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Pgv_-POURFWgMs0HSYra7g/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/PYAO-G6vSbaRTae1gzBv7w/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 9 开始废弃。
       
@@ -2838,7 +2836,7 @@ getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): numb
      
 查询指定类型和等级的认证能力是否支持。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/IQYAMvNSTu2oYx8bQEyqLQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/9zL4PKc1SgGjhEpCh7BiRQ/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 9 开始废弃，请使用[getAvailableStatus](#userauthgetavailablestatus9)替代。
       
@@ -2892,7 +2890,7 @@ auth(challenge: Uint8Array, authType: UserAuthType, authTrustLevel: AuthTrustLev
      
 执行用户认证，使用回调函数返回结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/UYE9z0kcRzyjnFiyKAqt8Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/zOYlGaS2Txi6UJMA9szGgQ/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 9 开始废弃，请使用[start](#startdeprecated)代替。
       
@@ -2959,7 +2957,7 @@ cancelAuth(contextID: Uint8Array): number
      
 表示通过contextID取消本次认证。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/VIaOBwy3SfujpQuUrxwIKw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/SGLSbg-NS1iFoDzD1IUeJA/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 9 开始废弃，请使用[cancel](#canceldeprecated)代替。
       
@@ -3011,7 +3009,7 @@ if (cancelCode == userAuth.ResultCode.SUCCESS) {
      
 返回认证结果的回调对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/lYvVR_cyS3yJ9i8tkgezGw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/GgUB0rTlQP2JpIcMvrf_XQ/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 9 开始废弃，请使用[AuthEvent](#autheventdeprecated)代替。
       
@@ -3025,7 +3023,7 @@ onResult: (result: number, extraInfo: AuthResult) => void
      
 回调函数，返回认证结果。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/phB_mOzeQYGDpmeCKDW2cA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Fjf4j9VxT46I2kr51lKjUQ/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 9 开始废弃，请使用[callback](#callbackdeprecated)代替。
       
@@ -3084,7 +3082,7 @@ onAcquireInfo?: (module: number, acquire: number, extraInfo: any) => void
      
 回调函数，返回认证过程中的提示信息，非必须实现。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/rv9XSbCdTt2VI3FP3B3JgA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/LNgdqlyBSmOMuvsjz0m7BQ/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 9 开始废弃，请使用[callback](#callbackdeprecated)代替。
       
@@ -3142,7 +3140,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
      
 表示认证结果的对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/wE7OywsLS6W_isAoeCVC7A/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/8Wn1-og0ScmtUXUQAeqg5g/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 9 开始废弃，请使用[AuthResultInfo](#authresultinfodeprecated)代替。
       
@@ -3168,7 +3166,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
      
 表示返回码的枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/EHCsg1f-Q7GDw2w8RMWWRQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/VoTlHFfpQs6qSSJgA35IHg/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 9 开始废弃，请使用[UserAuthResultCode](#userauthresultcode9)代替。
       
@@ -3210,7 +3208,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
      
 表示人脸认证过程中提示码的枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/fXFBdxwgTs25twnfVpAS-Q/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/eEkc9OlLQaS9E6jgRGbRBw/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 11 开始废弃。
       
@@ -3252,7 +3250,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
      
 表示指纹认证过程中提示码的枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/b9CPXuXrTiCkWgWuDg54vw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/erZaaiG9R7qyGNO04Ni1xg/note_3.0-zh-cn.png)       
        
 从 API version 8 开始支持，从 API version 11 开始废弃。
       
@@ -3354,7 +3352,7 @@ type SecureLevel = string
      
 表示认证的安全级别。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/RrgYpkN-R8GhPNa6PwZWXg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/uLBQtfR8QRWQELFDP0z24w/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 8 开始废弃，请使用[AuthTrustLevel](#authtrustlevel8)替代。
       
@@ -3388,7 +3386,7 @@ type AuthType = string
      
 表示认证类型。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/0kCBO376RRqVa-vgJ6wH6w/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/Kmb1rjNqREi_rJbfbRWslw/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 8 开始废弃，请使用[UserAuthType](#userauthtype8)替代。
       
@@ -3418,7 +3416,7 @@ getAuthenticator(): Authenticator
      
 获取Authenticator对象，用于执行用户身份认证。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/u64s4kb3RxyTAFVGqWW_hA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/RFJJWzXXTeGd7Q4bk4toRw/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 8 开始废弃，请使用[getAuthInstance](#userauthgetauthinstancedeprecated)替代。
       
@@ -3450,7 +3448,7 @@ let authenticator = userAuth.getAuthenticator();
      
 认证器对象。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Zf22o4VnQ_yiCoKa4nAsfQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/foqVxF8jS0iD85l8UGhBWg/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 8 开始废弃，请使用[AuthInstance](#authinstancedeprecated)替代。
       
@@ -3464,7 +3462,7 @@ execute(type: AuthType, level: SecureLevel, callback: AsyncCallback<number>): vo
      
 执行用户认证，使用callback方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/1CnVXkcmTwyAdq7EYNLrDg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/EZ_eSm3PTSqukPLU3gfgtA/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 8 开始废弃，请使用[start](#startdeprecated)替代。
       
@@ -3521,7 +3519,7 @@ execute(type: AuthType, level: SecureLevel): Promise<number>
      
 执行用户认证，使用promise方式作为异步方法。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pRDiPW8_QMuw3osiqKJvDw/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/rKVMvMAvQH6uv-Rftbo3dQ/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 8 开始废弃，请使用[start](#startdeprecated)替代。
       
@@ -3584,7 +3582,7 @@ try {
      
 表示认证结果的枚举。
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/r36XZiJpQ7CR1T1dSDAnrQ/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Ytub5s4fTZC0J15E3ZHJRw/note_3.0-zh-cn.png)       
        
 从 API version 6 开始支持，从 API version 8 开始废弃，请使用[UserAuthResultCode](#userauthresultcode9)代替。
       
