@@ -3,47 +3,55 @@
 []()[]()  
 # 阅读器翻页
  
-
+ 
 []()[]()
 #### 概述
 
 在文本阅读器应用上，翻页时可以使用不同的效果展示页面变更，通常有以下翻页效果：
  
 
-- [上下翻页](#section1232510531285)：向上或向下的滑动效果，适合垂直滚动的文本阅读（如电子书、长篇文章）。
+- 
+[上下翻页](#上下翻页)：向上或向下的滑动效果，适合垂直滚动的文本阅读（如电子书、长篇文章）。
+  
 
-- [覆盖翻页](#section213018591812)：通过水平滑动使当前页面向左侧滑出显示下一页，上一页从左侧滑入覆盖当前页，形成连贯的过渡效果。
+- 
+[覆盖翻页](#覆盖翻页)：通过水平滑动使当前页面向左侧滑出显示下一页，上一页从左侧滑入覆盖当前页，形成连贯的过渡效果。
+  
 
-- [仿真翻页](#section3853128914)：模拟真实纸张的弯曲、翻折动作，例如页面边缘的弧形变形与阴影投影，实现沉浸式的体验效果。
+- 
+[仿真翻页](#仿真翻页)：模拟真实纸张的弯曲、翻折动作，例如页面边缘的弧形变形与阴影投影，实现沉浸式的体验效果。
+  
 
  
 本文主要对上述翻页效果的实现进行讲解，旨在帮助开发者了解常见翻页动效开发的流程及实现细节。
  
- 
+  
 []()[]()
 #### 上下翻页
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 上下翻页时，页面内容沿着垂直方向移动。当用户向上滑动时，当前页面内容向上滑出屏幕顶部，同时下一页内容从屏幕底部滑入；向下滑动则相反（当前页向下滑出，上一页从顶部滑入）。实现效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/EpSRmlI8SQuYrmafz-0jJw/zh-cn_image_0000002806947416.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/resEfQnxR1uPU0UAuiaZGw/zh-cn_image_0000002839206717.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 使用[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)组件作为容器组件，提供上下滑动的能力。使用[ListItem](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-listitem)组件存放每一页的内容。页面内容可以自行定义，本文使用Text组件展示文本内容。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 构建模拟数据。
-```typescript
+- 
+构建模拟数据。
+     
+```TypeScript
 // entry/src/main/ets/view/UpDownFlipPage.ets
 @Link currentPageNum: number;
 private data: BasicDataSource = new BasicDataSource([]);
@@ -55,10 +63,12 @@ aboutToAppear(): void {
   // ...
 }
 ```
- 
+  
 
-- 使用[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)组件实现上下翻页效果。
-```typescript
+- 
+使用[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)组件实现上下翻页效果。
+     
+```TypeScript
 // entry/src/main/ets/view/UpDownFlipPage.ets
 List({ initialIndex: this.currentPageNum - 1, scroller: this.scroller }) {
   LazyForEach(this.data, (item: string) => {
@@ -73,36 +83,38 @@ List({ initialIndex: this.currentPageNum - 1, scroller: this.scroller }) {
   this.currentPageNum = firstIndex + 1;
 })
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 覆盖翻页
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 覆盖翻页效果模拟卡片切换，新页面（上一页）从屏幕的左侧水平滑入，完全覆盖当前页面。当前页支持从屏幕另一侧滑出，滑出时显示下层新页面。在整个过程中页面没有弯曲或折叠效果，页面作为一个整体平面进行移动。效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/HYIljRXBQ7ekv9dPduPFeQ/zh-cn_image_0000002835547049.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/F9zPGiP8Q929mhK2nW_Pfg/zh-cn_image_0000002811006812.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 使用[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)堆叠容器，存放1、2、3三个页面，借助图形变换的[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate)平移属性，将上层页面向左平移屏幕宽度移至窗口左侧。使用[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)滑动手势事件判断手势滑动方向及平移距离，依据滑动方向及平移距离，执行1页面向右平移滑入屏幕，或2页面向左平移滑出屏幕。滑动手势结束后通过[显式动画 (animateTo)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-explicit-animation)完成页面平移至窗口边缘，并重新渲染1、2、3页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/vzg764dGTuaZv_B7UGhoHw/zh-cn_image_0000002807107324.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/hc4tBE28S9CusBKxIU9OCQ/zh-cn_image_0000002839126707.jpg)
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 使用Stack堆叠容器存放3个页面，并将上层页面向左平移至屏幕外。
-```typescript
+- 
+使用Stack堆叠容器存放3个页面，并将上层页面向左平移至屏幕外。
+     
+```TypeScript
 // entry/src/main/ets/view/CoverFlipPage.ets
 @Component
 export struct CoverFlipPage {
@@ -131,10 +143,12 @@ export struct CoverFlipPage {
   // ...
 }
 ```
- 
+  
 
-- 根据滑动手势事件获取平移的距离，修改状态变量offsetX刷新页面，控制页面移动。手势结束后调用自定义方法pageAnimateTo()方法执行显示动画，完成页面剩余滑动。
-```typescript
+- 
+根据滑动手势事件获取平移的距离，修改状态变量offsetX刷新页面，控制页面移动。手势结束后调用自定义方法pageAnimateTo()方法执行显示动画，完成页面剩余滑动。
+     
+```TypeScript
 // entry/src/main/ets/view/CoverFlipPage.ets
 .gesture(
   PanGesture(this.panOption)
@@ -150,10 +164,12 @@ export struct CoverFlipPage {
     })
 )
 ```
- 
+  
 
-- pageAnimateTo()方法中设置offsetX的结束值，手势向右时offsetX的值为屏幕宽度screenW，手势向左时offsetX的值为负的屏幕宽度-screenW。设置完成后animateTo()方法自动插入过渡动画。动画播放结束后，onFinish()完成回调方法中重置offsetX为0，执行自定义方法simulatePageContent()方法更新各内容页ReaderPage组件展示的数据。
-```typescript
+- 
+pageAnimateTo()方法中设置offsetX的结束值，手势向右时offsetX的值为屏幕宽度screenW，手势向左时offsetX的值为负的屏幕宽度-screenW。设置完成后animateTo方法自动插入过渡动画。动画播放结束后，onFinish()完成回调方法中重置offsetX为0，执行自定义方法simulatePageContent()方法更新各内容页ReaderPage组件展示的数据。
+     
+```TypeScript
 // entry/src/main/ets/view/CoverFlipPage.ets
 private pageAnimateTo(isClick: boolean, isLeft?: boolean) {
   this.getUIContext().animateTo({
@@ -174,22 +190,22 @@ private pageAnimateTo(isClick: boolean, isLeft?: boolean) {
   });
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 仿真翻页
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 仿真翻页效果模拟真实纸质书的翻页体验。用户拖动页面的角落（右上角或右下角），被拖动的页面会随着手指的移动而卷曲、折叠。在翻动过程中，可以看到当前页的背面（为当前页的翻转显示效果）以及被翻页覆盖的下一页内容逐渐显露出来。翻页轨迹遵循贝塞尔曲线，并伴有阴影效果增强立体感。翻页效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/9u96T1mKQWWEBjz798-Cjw/zh-cn_image_0000002835387081.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/djWDZoNeQ16HESfrRkPu_Q/zh-cn_image_0000002839206717.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -198,26 +214,36 @@ private pageAnimateTo(isClick: boolean, isLeft?: boolean) {
 仿真翻页绘制实现关键点
  
 
-- 仿真翻页控制点。仿真翻页可以看作下图三个区域组合而成。要绘制出其中曲线及直线，需要计算出一组特定的坐标点（参考下图），计算公式详见开发步骤。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/g4jYZFu8R4O8pz73s9mM3w/zh-cn_image_0000002807107326.png)
+- 
+仿真翻页控制点。仿真翻页可以看作下图三个区域组合而成。要绘制出其中曲线及直线，需要计算出一组特定的坐标点（参考下图），计算公式详见开发步骤。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/O68YaBVZQ4Ky4Do8jC8PGg/zh-cn_image_0000002811166798.png)
+  
 
-- 曲线绘制。为使用上述坐标点绘制出曲线，需要使用[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-drawing)的相关接口实现，如Path.[lineTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-path#lineto)连接线段；Path.[quadTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-path#quadto)实现二阶贝塞尔曲线；Canvas.[clipPath()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#clippath12)实现对画布裁剪等。
+- 
+曲线绘制。为使用上述坐标点绘制出曲线，需要使用[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-drawing)的相关接口实现，如Path.[lineTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-path#lineto)连接线段；Path.[quadTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-path#quadto)实现二阶贝塞尔曲线；Canvas.[clipPath()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#clippath12)实现对画布裁剪等。
+  
 
-- 内容绘制。仿真翻页绘制的内容来源于使用[@ohos.arkui.componentSnapshot (组件截图)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-componentsnapshot)的[componentSnapshot.getSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-componentsnapshot#componentsnapshotgetsync12)接口获取的组件截图pixelMap，然后使用[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-drawing)的Canvas.[drawPixelMapMesh()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#drawpixelmapmesh12)实现绘制。
+- 
+内容绘制。仿真翻页绘制的内容来源于使用[@ohos.arkui.componentSnapshot (组件截图)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-componentsnapshot)的[componentSnapshot.getSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-componentsnapshot#componentsnapshotgetsync12)接口获取的组件截图pixelMap，然后使用[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-drawing)的Canvas.[drawPixelMapMesh()](https://developer.huawei.ditamap)实现绘制。
+  
 
-- 阴影效果渲染。主要使用了[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-drawing)的[Class (ShaderEffect)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-shadereffect)着色器实现。通过为画刷设置着色器效果，并设置相关参数，完成了渐变阴影的绘制。
+- 
+阴影效果渲染。主要使用了[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-drawing)的[Class (ShaderEffect)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-shadereffect)着色器实现。通过为画刷设置着色器效果，并设置相关参数，完成了渐变阴影的绘制。
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 仿真翻页页面布局
-仿真翻页页面布局同覆盖翻页大体相同，屏幕区域保留当前页和下一页层叠，上一页向左移出屏幕。不同的是增加[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)组件，在滑动手势事件触发时显示，用于绘制仿真翻页效果，翻页效果结束时隐藏。
+- 
+仿真翻页页面布局
  
-```typescript
+仿真翻页页面布局同覆盖翻页大体相同，屏幕区域保留当前页和下一页层叠，上一页向左移出屏幕。不同的是增加NodeContainer组件，在滑动手势事件触发时显示，用于绘制仿真翻页效果，翻页效果结束时隐藏。
+     
+```TypeScript
 // entry/src/main/ets/view/EmulationFlipPage.ets
 Stack() {
   // Page area is the same as overlay page cover.
@@ -239,12 +265,14 @@ Stack() {
     .visibility(this.isNodeShow ? Visibility.Visible : Visibility.None)
 }
 ```
- 
+  
 
-- 滑动手势事件
-
-- 滑动手势事件触发时，记录首个点的横纵坐标，作为手势的起始位置，横坐标用于判断手势结束时页面的滑动方向，纵坐标用于判断手势的起始位置，上部、中部或下部，绘制仿真翻页时区分仿真翻页的类型。
-```typescript
+- 
+滑动手势事件
+  
+a. 滑动手势事件触发时，记录首个点的横纵坐标，作为手势的起始位置，横坐标用于判断手势结束时页面的滑动方向，纵坐标用于判断手势的起始位置，上部、中部或下部，绘制仿真翻页时区分仿真翻页的类型。
+      
+```TypeScript
 // entry/src/main/ets/view/EmulationFlipPage.ets
 build() {
   // ...
@@ -281,10 +309,10 @@ private initPanPositionX(tmpFingerInfo: FingerInfo): void {
   }
 }
 ```
- 
-
-- 在onActionUpdate回调中，当检测到第二个触摸点坐标时，与首个点横坐标进行比较。横坐标大于首个点，手势向右，截图上一页，用于绘制上一页的仿真翻页显示在屏幕中覆盖当前页；横坐标小于首个点，手势向左，截图当前页，用于绘制当前页仿真翻页效果露出下一页， 并隐藏当前页。设置NodeContainer组件为显示状态。
-```typescript
+  
+b. 在onActionUpdate回调中，当检测到第二个触摸点坐标时，与首个点横坐标进行比较。横坐标大于首个点，手势向右，截图上一页，用于绘制上一页的仿真翻页显示在屏幕中覆盖当前页；横坐标小于首个点，手势向左，截图当前页，用于绘制当前页仿真翻页效果露出下一页， 并隐藏当前页。设置NodeContainer组件为显示状态。
+      
+```TypeScript
 // entry/src/main/ets/view/EmulationFlipPage.ets
 build() {
   // ...
@@ -335,10 +363,10 @@ private firstDrawingInit(tmpFingerInfo: FingerInfo): void {
   this.isNodeShow = true;
 }
 ```
- 
-
-- 准备绘制需要的坐标数据，横纵坐标转换为px单位，用于仿真翻页绘制，使用AppStorage保存。比较当前横坐标与上一次的横坐标，判断当前手势的方向，用于手势释放判断页面自动翻页的方向。记录当前横坐标。调用newRectNode()方法更新NodeContainer组件。
-```typescript
+  
+c. 准备绘制需要的坐标数据，横纵坐标转换为px单位，用于仿真翻页绘制，使用AppStorage保存。比较当前横坐标与上一次的横坐标，判断当前手势的方向，用于手势释放判断页面自动翻页的方向。记录当前横坐标。调用newRectNode()方法更新NodeContainer组件。
+      
+```TypeScript
 // entry/src/main/ets/view/EmulationFlipPage.ets
 build() {
   // ...
@@ -379,14 +407,14 @@ private drawing(tmpFingerInfo: FingerInfo): void {
   this.newRectNode();
 }
 ```
- 
+  
 
- 
-
-- 仿真页面绘制
-
-- NodeContainer组件控制器清空所有节点，新增渲染节点，渲染节点用于仿真翻页的绘制。
-```typescript
+- 
+仿真页面绘制
+  
+a. NodeContainer组件控制器清空所有节点，新增渲染节点，渲染节点用于仿真翻页的绘制。
+     
+```TypeScript
 // entry/src/main/ets/view/EmulationFlipPage.ets
 newRectNode() {
   // Creates a RectRenderNode object.
@@ -396,10 +424,10 @@ newRectNode() {
   this.myNodeController.addNode(rectNode);
 }
 ```
- 
-
-- 在RenderNode进行绘制时，draw()方法会被调用。首先执行初始化init()方法。通过AppStorage获取触摸点的横纵坐标，并判断手势起始位置，计算仿真翻页需要的坐标点以及绘制阴影时需要的相关数值。通过手势触摸点计算页角点A，限制A点纵坐标的范围，从而限制书页的翻起程度。保存点A的纵坐标。各点的计算方法见代码。计算结束后判断当前区域是否还在屏幕区域内，保存判断结果。
-```typescript
+  
+b. 在RenderNode进行绘制时，draw()方法会被调用。首先执行初始化init()方法。通过AppStorage获取触摸点的横纵坐标，并判断手势起始位置，计算仿真翻页需要的坐标点以及绘制阴影时需要的相关数值。通过手势触摸点计算页角点A，限制A点纵坐标的范围，从而限制书页的翻起程度。保存点A的纵坐标。各点的计算方法见代码。计算结束后判断当前区域是否还在屏幕区域内，保存判断结果。
+      
+```TypeScript
 // entry/src/main/ets/viewmodel/PageNodeController.ets
 export class RectRenderNode extends RenderNode {
   // ...
@@ -520,20 +548,20 @@ function calcPointsXY(): void {
   }
 }
 ```
- 
-
-- 绘制下一页上的阴影。使用上一步计算的相关数值，配置绘制阴影所需的着色器shaderEffect，使用canvas及画刷绘制阴影。
-```screen
+  
+c. 绘制下一页上的阴影。使用上一步计算的相关数值，配置绘制阴影所需的着色器shaderEffect，使用canvas及画刷绘制阴影。
+       
+```TypeScript
 // entry/src/main/ets/viewmodel/PageNodeController.ets
 export class RectRenderNode extends RenderNode {
   // ...
   draw(context: DrawContext): void {
     const canvas = context.canvas;
 
-    // ...
+// ...
     // Draw the shadow shown on the next page.
     drawPathBShadow(canvas);
-    // ...
+// ...
   }
 }
 // ...
@@ -609,10 +637,10 @@ function drawShadow(canvas: drawing.Canvas, shaderEffect: drawing.ShaderEffect, 
   canvas.restore();
 }
 ```
- 
-
-- 绘制仿真翻页背面内容及阴影。首先根据计算出的绘制曲线依赖的点，规划出背面区域pathC ，使用clipPath()方法裁剪出该区域。为绘制区域设置旋转矩阵，实现将截图获取的页面pixelMap，旋转并翻转成需要的背页效果。最后绘制背页区域的阴影，此处阴影计算的算法同上一步。
-```typescript
+  
+d. 绘制仿真翻页背面内容及阴影。首先根据计算出的绘制曲线依赖的点，规划出背面区域pathC，使用clipPath()方法裁剪出该区域。为绘制区域设置旋转矩阵，实现将截图获取的页面pixelMap，旋转并翻转成需要的背页效果。最后绘制背页区域的阴影，此处阴影计算的算法同上一步。
+      
+```TypeScript
 // entry/src/main/ets/viewmodel/PageNodeController.ets
 export class RectRenderNode extends RenderNode {
   // ...
@@ -686,10 +714,10 @@ function drawPathC(canvas: drawing.Canvas): void {
   }
 }
 ```
- 
-
-- 绘制页面左侧文字区域及阴影。根据计算出的绘制曲线依赖的点，规划出背面区域pathA，裁剪出该区域。将截图保存的页面pixelMap绘制在该区域，并绘制该区域的阴影。完成仿真翻页的绘制。
-```typescript
+  
+e. 绘制页面左侧文字区域及阴影。根据计算出的绘制曲线依赖的点，规划出背面区域pathA，裁剪出该区域。将截图保存的页面pixelMap绘制在该区域，并绘制该区域的阴影。完成仿真翻页的绘制。
+      
+```TypeScript
 // entry/src/main/ets/viewmodel/PageNodeController.ets
 export class RectRenderNode extends RenderNode {
   // ...
@@ -771,12 +799,12 @@ function drawPathAContent(canvas: drawing.Canvas): void {
   }
 }
 ```
- 
+  
 
- 
-
-- 滑动手势结束。滑动手势结束后获取最后一次绘制的页角A点的纵坐标。判断当前手势的移动方向，设置自动绘制的步进值。使用定时器执行自动绘制。
-```typescript
+- 
+滑动手势结束。滑动手势结束后获取最后一次绘制的页角A点的纵坐标。判断当前手势的移动方向，设置自动绘制的步进值。使用定时器执行自动绘制。
+     
+```TypeScript
 // entry/src/main/ets/view/EmulationFlipPage.ets
 build() {
   // ...
@@ -827,12 +855,14 @@ private autoFlipPage(): void {
   }
 }
 ```
- 
+  
 
-- 自动绘制翻页动效
-
-- 根据最后手势的移动方向，页面需要自动向右侧还原，或向左侧翻页。根据上一步获取的步进值，计算新的触摸点，执行新的绘制。并使用定时器更新触摸点。
-```typescript
+- 
+自动绘制翻页动效
+  
+a. 根据最后手势的移动方向，页面需要自动向右侧还原，或向左侧翻页。根据上一步获取的步进值，计算新的触摸点，执行新的绘制。并使用定时器更新触摸点。
+      
+```TypeScript
 // entry/src/main/ets/view/EmulationFlipPage.ets
 private setTimer(xDiff: number, yDiff: number, drawNode: () => void) {
   // Automatically flip forward.
@@ -870,10 +900,10 @@ private setTimer(xDiff: number, yDiff: number, drawNode: () => void) {
   }
 }
 ```
- 
-
-- 定时器中增加绘制结束条件判断，页面向右侧还原时使用触摸的横纵坐标判断，页面向左翻页使用计算曲线关键点时判断绘制区域是否还在屏幕内存储的结果。执行finishLastGesture()结束绘制。
-```typescript
+  
+b. 定时器中增加绘制结束条件判断，页面向右侧还原时使用触摸的横纵坐标判断，页面向左翻页使用计算曲线关键点时判断绘制区域是否还在屏幕内存储的结果。执行finishLastGesture()结束绘制。
+      
+```TypeScript
 // entry/src/main/ets/view/EmulationFlipPage.ets
 private setTimer(xDiff: number, yDiff: number, drawNode: () => void) {
   // Automatically flip forward.
@@ -905,12 +935,12 @@ private setTimer(xDiff: number, yDiff: number, drawNode: () => void) {
   }
 }
 ```
- 
+  
 
- 
-
-- 动效结束更新内容页。判断动效结束后，清空定时器，根据页面初始移动方向及最后的手势移动方向更新页面内容，重新绘制页面。重置相关手势、绘制过程的状态变量。此时结束一次仿真翻页的绘制。
-```screen
+- 
+动效结束更新内容页。判断动效结束后，清空定时器，根据页面初始移动方向及最后的手势移动方向更新页面内容，重新绘制页面。重置相关手势、绘制过程的状态变量。此时结束一次仿真翻页的绘制。
+     
+```TypeScript
 // entry/src/main/ets/view/EmulationFlipPage.ets
 private finishLastGesture() {
   clearInterval(this.timeID);
@@ -941,15 +971,12 @@ private finishLastGesture() {
   this.pagePixelMap?.release();
 }
 ```
- 
+  
 
  
- 
-[]()[]()
-
- 
- 
+  
 []()[]()
 #### 示例代码
 
-[实现阅读器翻页效果](https://gitcode.com/harmonyos_samples/PageFlip)
+
+- [实现阅读器翻页效果](https://gitcode.com/harmonyos_samples/PageFlip)

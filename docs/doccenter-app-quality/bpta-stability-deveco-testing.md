@@ -6,7 +6,7 @@
 
 本文介绍DevEco Testing为HarmonyOS NEXT应用开发者提供的稳定性测试服务，涵盖稳定性基础质量测试和应用探索测试。稳定性基础质量测试依据HarmonyOS NEXT稳定性测试建议，提供应用稳定性基础检测能力，帮助开发者快速上手稳定性测试。应用探索测试采用基于专家经验的智能遍历方法，驱动测试高效执行，构建应用专属测试模型，帮助开发者有效识别应用故障。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/CaWNnrx6RheywqTsh4LY3w/zh-cn_image_0000002807503030.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/nbhc4icoRnOba_29BSonww/zh-cn_image_0000002810391148.png)
   
 []()[]()
 #### 稳定性基础质量测试
@@ -17,7 +17,7 @@
  
 进入DevEco Testing客户端，在左侧菜单栏选择“测试服务”，点击“稳定性基础质量测试”服务卡片，即进入任务创建界面。按需配置任务参数，点击创建任务即开始测试。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/SGHsja_cQO6YT58zhYRynw/zh-cn_image_0000002807783022.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/EYjlSxrHTv26flH-5enETQ/zh-cn_image_0000002810551150.png)
  
 任务名称：用于标识任务，工具会根据时间生成默认任务名，支持自定义修改。
  
@@ -33,7 +33,7 @@
  
 是否开启[配置HWASan](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-hwasan-detection#配置hwasan)时同步开启的MemDebug模式：打开开关以后，会打开被测应用的内存越界检测开关，可以辅助发现和定位内存越界类问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/L6mQkErNSFaWdJDiUkr-ag/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/qFFHf6wvTjWSpTqMD_hbdw/note_3.0-zh-cn.png) 
  
 稳定性基础质量测试最佳测试时长建议设置为8小时。
   
@@ -43,7 +43,7 @@
  
 创建任务后，将会跳转到执行页，进入测试环境初始化阶段。待测试环境初始化完成，待测应用被启动。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/7LjYTYKoQQqqnia8iTBpyA/zh-cn_image_0000002835663023.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/c8r6zruXQYK8Oeh59K2eoA/zh-cn_image_0000002838671085.png)
  
 测试过程中，在测试页面可以看到测试进度、检测状态、实时投屏及执行日志。
  
@@ -53,15 +53,15 @@
  
 任务信息中，可查看当前应用信息、任务执行时长及详细的环境参数（配置信息及环境信息），点击打开目录按钮支持导出HTML的报告文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vbMtvVRVQWiaY-fvLJsFvQ/zh-cn_image_0000002835943025.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/F-nO17bjTouYtALipP8gZQ/zh-cn_image_0000002810391144.png)
  
 测试概览中，包含结果统计及检测规则，可直观查看本次任务中，测试项检测结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/BxsWdmqSQ2KJ5TM8L_vnvQ/zh-cn_image_0000002807503032.png)检测不通过或检测异常的规则项，点击查看详情即可查看异常问题详情，包含检测项概览、测试截图、问题列表。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/FdNBzx6xSjuaSD4P2m_xdw/zh-cn_image_0000002838551065.png)检测不通过或检测异常的规则项，点击查看详情即可查看异常问题详情，包含检测项概览、测试截图、问题列表。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/c7NeVAmJTQ2jFsCRdXIzGA/zh-cn_image_0000002807783024.png)点击查看按钮，支持查看测试过程中的日志，用户可结合问题描述及日志详情进一步分析。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/hYBVlH_oTMCbDFJOWvHvUA/zh-cn_image_0000002838671079.png)点击查看按钮，支持查看测试过程中的日志，用户可结合问题描述及日志详情进一步分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/DS7t96-HRnKb1pIbo0fPow/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/9-SNLZ5tQuCpvbJC8fcykw/note_3.0-zh-cn.png) 
  
 更多测试服务详情，请前往DevEco Testing客户端->专项测试->稳定性基础质量测试->任务创建页->测试指南中查询。
   

@@ -97,7 +97,7 @@ build() {
  
 瀑布流组件加载流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/3-0LAjtkTrqC4jKkspoxhA/zh-cn_image_0000002807782518.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/1noEaxY0QSejCbU6M9p-eA/zh-cn_image_0000002810552702.png)
  
 示例如下：
  
@@ -149,7 +149,7 @@ Image组件异步加载，提前设定FlowItem高度，避免图片加载后高�
  
 图1 瀑布流页面卡片宽高计算逻辑示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/NN8aZFvDRnGGKiECNOm_AA/zh-cn_image_0000002835662519.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/TjRlWlIBQs-bxGbUZPQGjQ/zh-cn_image_0000002838672629.png)
  
 如上图所示，两列瀑布流卡片的宽度 = （屏幕宽度 - 2 * 组件外边距（margin） - 瀑布流组件内边距（gap））/ 2。
  
@@ -178,7 +178,7 @@ getTitleHeight(title: string): number {
  
 整体效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/S9XgZ1mbTNewxKLsPm-eFw/zh-cn_image_0000002835942521.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9fFYyMBKQY2V4SYAJ_tSgg/zh-cn_image_0000002838552615.png)
  
 下表为通过网络请求500条数据加载渲染，测试获得的数据（数据测试方式采用技术从左向右累加测试的）：
  

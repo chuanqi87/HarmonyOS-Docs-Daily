@@ -1,41 +1,39 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-content-creation)
 
 []()[]()  
-# AI辅助图文内容编创 
+# AI辅助图文内容编创
  
-
+ 
 []()[]()
 #### 概述
 
 本场景实现社交通讯类应用的图文内容编创流程，接入自由流转、服务互动等HarmonyOS特性能力。
  
- 
+  
 []()[]()
 #### 整体场景介绍
 
 图文编创流程主要通过Photo Picker选取本地图片，然后对图片进行智能处理，同时也可使用自定义相机拍摄动图，最后进行文字编创时可进行自由流转接续编辑和跨端获取相册或相机拍摄内容。
  
- 
+  
 []()[]()
 #### [h2]演示效果
 
 图文编创操作流程
  
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/MJyaAAaWQCSOa8vazhsT7g/zh-cn_image_0000002811006832.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/XyA48f2-RESKGvs1eROJxg/zh-cn_image_0000002807107758.gif)
- 
- 
+  
 []()[]()
 #### 场景适用说明
 
- 
+  
 []()[]()
 #### [h2]适用范围
 
 本场景适用于社交通讯类应用，图文内容编辑过程中接入HarmonyOS特性能力，提供详细技术实现方案，降低开发者学习成本，提高接入速度。
  
- 
+  
 []()[]()
 #### 场景优势
 
@@ -47,138 +45,100 @@
  
 （3）自由流转能力的接入，可无缝切换至其他设备，并同步最新编辑状态至新设备，用户可以灵活选择合适设备，实现接续编辑。
  
- 
+  
 []()[]()
 #### 场景分析
 
- 
+  
 []()[]()
 #### [h2]典型场景分析
  
 
 
- | 
-子场景名称
-   | 
-描述
-   | 
-实现方案
+ | 子场景名称  | 描述  | 实现方案 
   
+ | 图片视图选择  | 发布首页资源文件类型选择  | 使用Photo Picker能力实现图片选择 
  
- | 
-图片视图选择
-   | 
-发布首页资源文件类型选择
-   | 
-使用Photo Picker能力实现图片选择
-  
+ | 相机拍摄  | 自定义相机页面，可拍摄和预览Moving Photo图片  | 使用Camera相机组件能力自定义相机 
  
- | 
-相机拍摄
-   | 
-自定义相机页面，可拍摄和预览Moving Photo图片
-   | 
-使用Camera相机组件能力自定义相机
-  
+ | 图片文字识别、抠取与HDR Vivid图片的展示  | 图片浏览页支持对选定图片进行主体抠取、文字提取与复制、创作编辑，以及自动识别HDR模式并展示高亮  | 使用Image组件的智能识别能力，实现OCR文字识别与抠图 
  
- | 
-图片文字识别、抠取与HDR Vivid图片的展示
-   | 
-图片浏览页支持对选定图片进行主体抠取、文字提取与复制、创作编辑，以及自动识别HDR模式并展示高亮
-   | 
-使用Image组件的智能识别能力，实现OCR文字识别与抠图
-  
+ | 跨端相册选取  | 从其他设备的相册中选取图片，回传到本端设备  | 基于[CollaborationService（跨设备互通组件）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-collaborationservice) 
  
- | 
-跨端相册选取
-   | 
-从其他设备的相册中选取图片，回传到本端设备
-   | 
-基于[CollaborationService (跨设备互通组件)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/servicecollaboration-collaborationservice)
-  
- 
- | 
-编辑页流转接续
-   | 
-编创内容支持在多设备之间接续编辑。开发者可以在不同设备上继续编辑内容
-   | 
-基于Ability的自由流转能力，使用ArkData数据管理和分布式文件管理实现本地创作内容的多设备之间接续编辑
-  
+ | 编辑页流转接续  | 编创内容支持在多设备之间接续编辑。开发者可以在不同设备上继续编辑内容  | 基于Ability的自由流转能力，使用ArkData数据管理和分布式文件管理实现本地创作内容的多设备之间接续编辑 
   
  
  
- 
+  
 []()[]()
 #### 场景实现
 
- 
+  
 []()[]()
 #### Photo Picker的使用
 
- 
+  
 []()[]()
 #### [h2]子场景描述
 
 用户在首页点击进入发布流程时，将直接跳转到半模态窗口的Picker页面。该页面支持自定义，为开发者提供更多选择。
  
- 
+  
 []()[]()
 #### [h2]关键点说明
 
-使用系统Picker能力，开发者无需申请'READ_IMAGEVIDEO'和'WRITE_IMAGEVIDEO'权限，给开发者提供了极大的便利。
+使用系统Picker能力，开发者无需申请权限读写权限'READ_IMAGEVIDEO'和'WRITE_IMAGEVIDEO'，给开发者提供了极大的便利。
  
- 
+  
 []()[]()
 #### [h2]关键代码
 
 在使用前，需要先创建PhotoViewPicker实例。
  
-```screen
+```TypeScript
 const photoViewPicker = new photoAccessHelper.PhotoViewPicker();
 ```
  
 根据业务逻辑需要进行图片选择环节的属性设置，如设置可选择的媒体资源类型、资源数量上限。
  
-```screen
+```TypeScript
 const photoSelectOptions = new photoAccessHelper.PhotoSelectOptions();
 photoSelectOptions.MIMEType = photoAccessHelper.PhotoViewMIMETypes.IMAGE_TYPE;
 photoSelectOptions.maxSelectNumber = CommonConstants.LIMIT_PICKER_NUM - selectedNum;
 ```
  
 发起调用，获取图片。
-```screen
+ 
+```TypeScript
 photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessHelper.PhotoSelectResult) => {
   let uriArr = photoSelectResult.photoUris;
   callback(uriArr);
 }).catch((err: BusinessError) => {
   Logger.error(UIUtils.tag,
     `Invoke photoViewPicker.select failed, code is ${err.code}, message is ${err.message}`);
-  // ...
+    // ...
 });
 ```
  
- 
- 
+  
 []()[]()
-#### OCR文字识别、智能抠图与HDR Vivid的使用
+#### OCR文字识别、智能抠图与HDR vivid的使用
 
- 
+  
 []()[]()
 #### [h2]子场景描述
 
 选取图片后，可以浏览图片并长按物体实现目标抠取，同时可以识别图片中的文字以供后续文本编辑使用。如果图片采用HDR Vivid模式拍摄，将展示其效果。
  
- 
+  
 []()[]()
 #### [h2]演示效果
 
 长按图片可识别文字并实现物体抠图
  
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/3gmU65swRY6adG2Bt3jcog/zh-cn_image_0000002839126727.gif)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/VMZbCETZSluQcrWq5aJtpA/zh-cn_image_0000002806947846.gif)
- 
- 
+  
 []()[]()
 #### [h2]关键点说明
 
@@ -188,13 +148,13 @@ photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessH
  
 （3）抠图：长按图片中的物体，出现抠图效果，菜单中可复制与分享。
  
- 
+  
 []()[]()
 #### [h2]关键代码
 
 开启图片智能分析属性并设置图像的动态模式。
  
-```screen
+```TypeScript
 Image(item)
   .objectFit(ImageFit.Contain)
   .enableAnalyzer(true)
@@ -203,7 +163,7 @@ Image(item)
  
 设置图片解码选项，配合动态模式。
  
-```screen
+```TypeScript
 public static options: image.DecodingOptions = {
   index: 0,
   editable: false,
@@ -249,17 +209,17 @@ static createPixelMap(uri: string): ImageInfo | undefined {
 }
 ```
  
- 
+  
 []()[]()
 #### Moving Photo的拍摄与展示
 
- 
+  
 []()[]()
 #### 子场景描述
 
 在编辑图片页，增加一个自定义相机tab项，开发者可以根据自身需求，设置并拍摄多种模式的照片，用于内容展示。
  
- 
+  
 []()[]()
 #### [h2]关键点说明
 
@@ -271,13 +231,13 @@ static createPixelMap(uri: string): ImageInfo | undefined {
  
 （4）申请对应权限，同意后初始化相机。
  
- 
+  
 []()[]()
 #### [h2]关键代码
 
 申请对应权限。
  
-```screen
+```TypeScript
 private permissions: Permissions[] = [
   'ohos.permission.CAMERA',
   'ohos.permission.MICROPHONE',
@@ -297,7 +257,7 @@ private permissions: Permissions[] = [
  
 相机设置Moving Photo属性。
  
-```screen
+```TypeScript
 setEnableLivePhoto(isMovingPhoto: boolean): void {
   try {
     if (this.photoOutput?.isMovingPhotoSupported()) {
@@ -310,7 +270,8 @@ setEnableLivePhoto(isMovingPhoto: boolean): void {
 ```
  
 获取媒体库中最新图片地址与缩略图。
-```screen
+ 
+```TypeScript
 async getThumbnail(): Promise<void> {
   let requestId = ++this.thumbnailRequestId;
   try {
@@ -335,16 +296,15 @@ async getThumbnail(): Promise<void> {
 }
 ```
  
- 
 引入Moving Photo相关库。
  
-```screen
+```TypeScript
 import { MovingPhotoView, MovingPhotoViewController } from '@ohos.multimedia.movingphotoview';
 ```
  
 通过拍摄后获取的photoAccessHelper.PhotoAsset请求Moving Photo。
  
-```screen
+```TypeScript
   @StorageLink(CommonConstants.KEY_MOVING_DATA) src?: photoAccessHelper.MovingPhoto = undefined;
   @StorageLink(CommonConstants.KEY_IMAGE_INFO) imageInfoArr: ImageInfo[] = [];
   @State isMuted: boolean = false;
@@ -382,7 +342,7 @@ class MediaDataHandlerMovingPhoto implements photoAccessHelper.MediaAssetDataHan
  
 添加Moving Photo展示图。
  
-```screen
+```TypeScript
 build() {
   Flex({
     direction: new BreakpointType(
@@ -432,51 +392,47 @@ build() {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/m2Q5eK1xS_W0QN6vGV218A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/P2BGO-ZHRZmp2UWnGKQtTg/note_3.0-zh-cn.png) 
+ 
+本章节只介绍主干流程的关键代码，要实现自定义相机还需要其他配置，可详细关注封装模块CameraService文件，Moving Photo的使用可查看相关API说明：[@ohos.multimedia.movingphotoview（动态照片）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-movingphotoview)。
+  
 
-本章节只介绍主干流程的关键代码，要实现自定义相机还需要其他配置，可详细关注封装模块CameraService文件，Moving Photo的使用可查看相关API使用：[@ohos.multimedia.movingphotoview (动态照片)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-movingphotoview)。
  
-
- 
- 
+  
 []()[]()
 #### 跨设备互通组件的使用
 
- 
+  
 []()[]()
 #### [h2]演示效果
 
 跨端相册获取新的图片
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/FzpKPnG0QmK28TtzTCk4EQ/zh-cn_image_0000002835387509.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/_egNfxgmSJ-SZWnN5894ew/zh-cn_image_0000002811166818.gif)
  
-
- 
-
- 
- 
+  
 []()[]()
 #### [h2]子场景描述
 
 通过跨设备互通组件，实现跨端相册访问和跨端相机拍照，从其他设备获取新的图像内容，提升设备间图像传输的快捷性和便利性。
  
- 
+  
 []()[]()
 #### [h2]关键点说明
 
 （1）使用跨设备互通组件需要连接网络并登录相同账号。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Fa3YF1UkRQmYPPloxvfaDw/caution_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/9pFpfFr-QWyfkEnxgtnM8w/caution_3.0-zh-cn.png) 
+ 
 当前跨设备互通能力仅支持“重”设备调用“轻”设备，其中“重”设备指重量较大、便携性较差的设备，“轻”设备指重量较轻、便携性较好的设备。设备间可跨端调用关系如下说明：
- 
+  
 （1）平板可调用手机，但无法调用其他平板。
- 
+  
 （2）手机无法调用平板，也无法调用其他手机。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]关键代码
 
@@ -484,7 +440,7 @@ build() {
  
 使用createCollaborationServiceMenuItems定义设备列表选择器，显示组网内具有相机能力的设备列表。
  
-```screen
+```TypeScript
 import {
   CollaborationServiceFilter,
   CollaborationServiceStateDialog,
@@ -505,7 +461,7 @@ import {
  
 onState()方法的回调函数包含两个参数：stateCode表示业务完成状态，buffer表示成功返回的数据。
  
-```screen
+```TypeScript
 @Builder
 setCollaborationDialog() {
   CollaborationServiceStateDialog({
@@ -544,29 +500,25 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 }
 ```
  
- 
+  
 []()[]()
 #### 应用接续的实现
 
- 
+  
 []()[]()
 #### [h2]子场景描述
 
 使用Ability的自由流转能力，编辑内容可以流转到其他设备上进行接续编辑，方便用户在不同设备上编辑。
  
- 
+  
 []()[]()
 #### [h2]演示效果
 
 自由流转，接续编辑图文内容的功能已启用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/76JIJFsyQhWKGELHiYqSBA/zh-cn_image_0000002835547479.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/L0aoHjC8TnOZ9hsqaeyHOw/zh-cn_image_0000002839206739.gif)
  
-
- 
-
- 
- 
+  
 []()[]()
 #### [h2]关键点说明
 
@@ -581,7 +533,8 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 （4）在onContinue()回调中使用wantParam传输的数据应控制在100KB以内。对于大于100KB的数据，建议使用分布式数据对象或分布式文件系统，例如图片文件。
  
 打开应用接续开关，在module.json5文件里的module对象的abilities字段内设置"continuable"的值为true。
-```screen
+ 
+```JSON5
 "abilities": [
   {
     // ...
@@ -591,14 +544,13 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 ]
 ```
  
- 
- 
+  
 []()[]()
 #### [h2]关键代码
 
-应用接续可以按需迁移路由栈，也可选择动态配置，仅对特定页面开启接续，此处仅设置最后的图文编辑页面GraphicCreationPage开启接续能力。按需迁移路由栈的方法具体可参考[按需迁移页面栈](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#section1924112387418)。
+应用接续可以按需迁移路由栈，也可选择动态配置，仅对特定页面开启接续，此处仅设置最后的图文编辑页面GraphicCreationPage开启接续能力。按需迁移路由栈的方法具体可参考[按需迁移页面栈](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#按需迁移页面栈)。
  
-```screen
+```TypeScript
 onPageShow(): void {
   DataUtils.context.setMissionContinueState(AbilityConstant.ContinueState.ACTIVE, (result) => {
     Logger.info('setMissionContinueState ACTIVE result: ', `${result.code}`);
@@ -617,7 +569,7 @@ aboutToDisappear(): void {
  
 设置迁移加载指定页面。
  
-```screen
+```TypeScript
 onWindowStageRestore(windowStage: window.WindowStage) {
   windowStage.loadContent('pages/GraphicCreationPage', (err, data) => {
     // ...
@@ -625,8 +577,9 @@ onWindowStageRestore(windowStage: window.WindowStage) {
 }
 ```
  
-迁移端实现onContinue()接口，多图片自由流转，使用资产卡片数组的方式传递，与其他文本数据分装成一个数据对象。
-```screen
+迁移端实现onContinue接口，多图片自由流转，使用资产卡片数组的方式传递，与其他文本数据分装成一个数据对象。
+ 
+```TypeScript
 async onContinue(wantParam: Record<string, Object | undefined>): Promise<AbilityConstant.OnContinueResult> {
   try {
     // get distribute id
@@ -689,16 +642,15 @@ private getAssetInfo(append: ImageInfo): commonType.Asset | undefined {
 }
 ```
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/TCI-AuGHQCuqcYBJ_YjVEA/note_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/LBU-R8qySSKGZt9ZFGeKRw/note_3.0-zh-cn.png) 
-
 这部分代码写在EntryAbility中，而不是Page页中。使用AppStorage进行数据的持续保存和双向绑定，当数据变化时更新视图。
- 
+  
 
  
 接收端实现onCreate()接口和onNewWant()接口，onCreate()接口用于冷启动或多实例热启动，onNewWant()接口用于单实例热启动。仅在应用接续状态下，注册数据监听，恢复页面流转的数据。
  
-```screen
+```TypeScript
 onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
   DataUtils.context = this.context;
   // set circulation status INACTIVE
@@ -778,7 +730,7 @@ private restoreDistributedObject(want: Want, launchParam: AbilityConstant.Launch
  
 图片的流转需要借助分布式文件系统，发送侧需将文件拷贝到分布式目录下，接收侧再从分布式目录拷贝到本地沙箱使用。
  
-```screen
+```TypeScript
 static copyFileToDestination(sourceUri: string, destination: string): void {
   let file: fileIo.File | undefined = undefined;
   let destinationDistribute: fileIo.File | undefined = undefined;
@@ -822,7 +774,7 @@ static copyFileToDestination(sourceUri: string, destination: string): void {
 }
 ```
  
- 
+  
 []()[]()
 #### 示例代码
 

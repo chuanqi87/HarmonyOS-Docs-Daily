@@ -1,23 +1,23 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-live-form-development-practice)
 
 []()[]()  
-# 互动卡片 
+# 互动卡片
  
-
+ 
 []()[]()
 #### 概述
 
-场景动效类型互动卡片（本文后续简称为互动卡片），是一种支持动态动画和实时交互的卡片形态，区别于动态卡片，互动卡片能够在用户触发时展示流畅的帧动画、3D变换效果，并支持陀螺仪等传感器交互，还能将动效渲染区域扩展到卡片自身边界之外，营造“破框”效果。互动卡片包含非激活态和激活态两种状态：非激活态下，卡片与普通卡片行为一致，由FormExtensionAbility管理；激活态下，由LiveFormExtensionAbility加载动态UI页面展示动画和交互内容。详细信息请参考[场景动效类型互动卡片开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-sceneanimation-development)
+场景动效类型互动卡片（本文后续简称为互动卡片），是一种支持动态动画和实时交互的卡片形态，区别于动态卡片，互动卡片能够在用户触发时展示流畅的帧动画、3D变换效果，并支持陀螺仪等传感器交互，还能将动效渲染区域扩展到卡片自身边界之外，营造“破框”效果。互动卡片包含非激活态和激活态两种状态：非激活态下，卡片与普通卡片行为一致，由[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability#formextensionability)管理；激活态下，由[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)加载动态UI页面展示动画和交互内容。详细信息请参考[场景动效类型互动卡片开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-sceneanimation-development)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/owGSIow-SguDcTitH0VzSQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/tFzAf9ANRZ63PXRMzARrIw/note_3.0-zh-cn.png) 
+ 
+互动卡片（参考[互动卡片概述](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-overview)）包含趣味交互类型互动卡片和场景动效类型互动卡片两种类型，本文仅介绍场景动效类型互动卡片。
+  
+在阅读本文之前，建议先了解HarmonyOS卡片开发基础、ArkTS语法和[UIAbility组件生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-lifecycle)，并准备好DevEco Studio 6.1.0 Release及以上版本的开发环境（参考[下载与安装DevEco Studio](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-software-install)）。
+  
 
-互动卡片包含趣味交互类型互动卡片和场景动效类型互动卡片两种类型，本文仅介绍场景动效类型互动卡片。
  
-在阅读本文之前，建议先了解HarmonyOS卡片开发基础、ArkTS语法和[UIAbility组件生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-lifecycle)，并准备好DevEco Studio 6.1.0 Release及以上版本的开发环境。
- 
-
- 
- 
+  
 []()[]()
 #### 场景介绍
 
@@ -25,49 +25,19 @@
   
 
 
- | 
-卡片名称
-   | 
-用途
-   | 
-实现方式
+ | 卡片名称  | 用途  | 实现方式 
   
-  
- | 
-睡眠卡片
-   | 
-状态提醒
-   | 
-帧动画、点击切换
-  
+ | 睡眠卡片  | 状态提醒  | 帧动画、点击切换 
  
- | 
-快递卡片
-   | 
-动态呈现用户快递状态，当前演示状态为“运输中”
-   | 
-帧动画、陀螺仪交互
-  
+ | 快递卡片  | 动态呈现用户快递状态，当前演示状态为“运输中”  | 帧动画、陀螺仪交互 
  
- | 
-运动卡片
-   | 
-开始运动、结束运动
-   | 
-帧动画、点击交互
-  
+ | 运动卡片  | 开始运动、结束运动  | 帧动画、点击交互 
  
- | 
-音乐卡片
-   | 
-切歌、暂停等音频控制
-   | 
-Canvas自绘制、点击交互
-  
+ | 音乐卡片  | 切歌、暂停等音频控制  | Canvas自绘制、点击交互 
   
  
  
- 
+  
 []()[]()
 #### [h2]睡眠卡片
 
@@ -75,19 +45,15 @@ Canvas自绘制、点击交互
  
 点击。
  
-
- 
 体验及交互
  
 点击卡片触发憨憨起床动画，三叶草旋转，气球飘出卡片边界，憨憨从睡姿变为醒姿，动画结束后卡片状态更新为“按时起床”。
  
-
- 
 效果预览
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/r5QMOJp0RduPAwSqBmq-rg/zh-cn_image_0000002806948288.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/RaxP4z8aT3Sw6l3cvujGoA/zh-cn_image_0000002810427160.gif)
  
- 
+  
 []()[]()
 #### [h2]快递卡片
 
@@ -95,19 +61,15 @@ Canvas自绘制、点击交互
  
 点击、摇一摇。
  
-
- 
 体验及交互
  
 点击卡片或摇动设备激活卡片后，倾斜手机驱动憨憨沿路线跑动——向右倾斜憨憨向右移动并缩小（近→远透视），向左倾斜憨憨向左移动并放大（远→近透视）。
  
-
- 
 效果预览
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/00xTx0RkSSySQBIULnpyEw/zh-cn_image_0000002835547919.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/5my0EnqzRmOtOBt7U-Xrkg/zh-cn_image_0000002838587073.gif)
  
- 
+  
 []()[]()
 #### [h2]运动卡片
 
@@ -115,31 +77,35 @@ Canvas自绘制、点击交互
  
 点击。
  
-
- 
 体验及交互
  
 
-- 开始运动：点击“开始运动”触发憨憨拉伸运动动画。
+- 
+开始运动：点击“开始运动”触发憨憨拉伸运动动画。
+  
 
-- 结束运动：点击“结束运动”触发庆祝动画并显示卡路里计数，从0逐步增长到300kcal。
-
- 
+- 
+结束运动：点击“结束运动”触发庆祝动画并显示卡路里计数，从0逐步增长到300kcal。
+  
 
  
 效果预览
  
 
-- 开始运动
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Ec6dMio2SriEbrapoF6cGg/zh-cn_image_0000002835387935.gif)
+- 
+开始运动
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/0G7BaujhSzGUtUMdbK9mgA/zh-cn_image_0000002810587154.gif)
+  
 
-- 结束运动
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/DwwmT6XBQ7mGsYvfeXz50A/zh-cn_image_0000002835547921.gif)
+- 
+结束运动
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/SavZHMfaTqWCknVw9uHWSA/zh-cn_image_0000002838707089.gif)
+  
 
  
- 
+  
 []()[]()
 #### [h2]音乐卡片
 
@@ -147,51 +113,57 @@ Canvas自绘制、点击交互
  
 点击。
  
-
- 
 体验及交互
  
 
-- 播放：播放音乐时憨憨跳舞、专辑封面旋转。
+- 
+播放：播放音乐时憨憨跳舞、专辑封面旋转。
+  
 
-- 切歌：切歌时憨憨出框取专辑进行替换。
-
- 
+- 
+切歌：切歌时憨憨出框取专辑进行替换。
+  
 
  
 效果预览
  
 
-- 播放：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ms8zJvGfQ4WGJrXD3wljww/zh-cn_image_0000002807108188.gif)
+- 
+播放：
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ymUIRoePQXyauAOuzzu1ww/zh-cn_image_0000002810427162.gif)
+  
 
-- 切歌：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/E8slOpDIS7uQ8M0Ceie6UA/zh-cn_image_0000002807108194.gif)
+- 
+切歌：
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/JzMDFbWOQneHmEpRs_T74w/zh-cn_image_0000002838587075.gif)
+  
 
  
- 
+  
 []()[]()
 #### 整体方案
 
-互动卡片以动态卡片作为入口，通过form_config.json中的[sceneAnimationParams标签](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#sceneanimationparams标签)配置关联LiveFormExtensionAbility。用户触发激活（点击或摇一摇）后，系统根据sceneAnimationParams.abilityName激活对应的LiveFormExtensionAbility实例，调用[onLiveFormCreate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#onliveformcreate)方法加载动态UI页面，展示动画和交互内容。详见互动卡片[实现原理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-sceneanimation-development#实现原理)。
+互动卡片以动态卡片作为入口，通过form_config.json中的[sceneAnimationParams标签](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#sceneanimationparams标签)配置关联LiveFormExtensionAbility。用户触发激活（点击或摇一摇）后，系统根据sceneAnimationParams.abilityName激活对应的LiveFormExtensionAbility实例，触发[onLiveFormCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#onliveformcreate)生命周期加载动态UI页面，展示动画和交互内容。互动卡片的原理详见互动卡片[实现原理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-sceneanimation-development#实现原理)。
  
- 
+  
 []()[]()
 #### [h2]动态卡片创建
 
 [动态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#动态卡片)是互动卡片的入口，开发者需按照[创建ArkTS卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-creation)流程进行创建。
  
- 
+  
 []()[]()
 #### [h2]互动卡片配置及触发方法
 
 互动卡片的配置和触发涉及三个关键部分：
  
-1.  在module.json5的extensionAbilities中声明[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)，type设置为liveForm，声明为互动卡片。
+
+- 在module.json5的extensionAbilities中声明LiveFormExtensionAbility（参考[@ohos.app.form.LiveFormExtensionAbility (LiveFormExtensionAbility)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability)），type设置为liveForm，声明为互动卡片。
+
  
-```screen
+```TypeScript
 {
   "name": "DeliveryLiveCardAbility",
   "srcEntry": "./ets/livecardability/DeliveryLiveCardAbility.ets",
@@ -201,223 +173,119 @@ Canvas自绘制、点击交互
 ```
  
 
- 
-2. 在form_config.json中通过sceneAnimationParams.abilityName指定触发动画时激活的[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)名称。
- 
+- 
+在form_config.json中通过sceneAnimationParams.abilityName（参考[sceneAnimationParams标签](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#sceneanimationparams标签)），指定触发动画时激活的[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)名称。
+  
 
- 
-3. 触发方式
+- 
+触发方式
+  
+
  
 本文使用了互动卡片的两种触发方式：
  
 
-- 点击触发：用户点击卡片时，卡片通过[postCardAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction)(MESSAGE)发送requestOverflow消息到FormExtensionAbility，FormExtensionAbility调用[formProvider.requestOverflow](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderrequestoverflow20)激活互动卡片。
+- 
+点击触发：用户点击卡片时，卡片通过postCardAction(MESSAGE)（参考[postCardAction()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction)）发送requestOverflow消息到FormExtensionAbility，FormExtensionAbility调用[formProvider.requestOverflow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderrequestoverflow20)激活互动卡片。
+  
 
-- 摇一摇触发：在form_config.json中通过sceneAnimationParams.triggerTypes增加"shake"字段，系统自动监听摇动事件并激活LiveFormExtensionAbility。
+- 
+摇一摇触发：在form_config.json中通过sceneAnimationParams.triggerTypes增加"shake"字段（参考[sceneAnimationParams标签](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-configuration#sceneanimationparams标签)），系统自动监听摇动事件并触发FormExtensionAbility的onUpdateForm()回调，在回调中调用formProvider.requestOverflow()激活互动卡片。
+  
 
  
 摇一摇触发流程：
   
 
 
- | 
-步骤
-   | 
-操作
-   | 
-说明
+ | 步骤  | 操作  | 说明 
   
-  
- | 
-1
-   | 
-用户摇动设备
-   | 
-系统识别摇一摇事件
-  
+ | 1  | 用户摇动设备  | 系统识别摇一摇事件 
  
- | 
-2
-   | 
-查找sceneAnimationParams.triggerTypes配置的卡片
-   | 
-匹配支持的卡片
-  
+ | 2  | 查找sceneAnimationParams.triggerTypes配置的卡片  | 匹配支持的卡片 
  
- | 
-3
-   | 
-读取sceneAnimationParams.abilityName
-   | 
-获取LiveFormExtensionAbility名称
-  
+ | 3  | 读取sceneAnimationParams.abilityName  | 获取LiveFormExtensionAbility名称 
  
- | 
-4
-   | 
-触发FormExtensionAbility的onUpdateForm方法
-   | 
-系统将摇一摇事件发送给卡片
-  
+ | 4  | 触发FormExtensionAbility的onUpdateForm()回调  | 系统将摇一摇事件发送给卡片 
  
- | 
-5
-   | 
-调用requestOverflow请求激活互动卡片
-   | 
-FormExtensionAbility中主动拉起激活互动卡片
-  
+ | 5  | 调用requestOverflow()接口请求激活互动卡片  | FormExtensionAbility中主动拉起激活互动卡片 
  
- | 
-6
-   | 
-创建LiveFormExtensionAbility实例
-   | 
-系统自动创建
-  
+ | 6  | 创建LiveFormExtensionAbility实例  | 系统自动创建 
  
- | 
-7
-   | 
-调用onLiveFormCreate方法
-   | 
-加载动画UI
-  
+ | 7  | 触发onLiveFormCreate()生命周期  | 加载动画UI 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-SPIDdF2SmWnhckqLOibIg/note_3.0-zh-cn.png) 
-
-摇一摇激活互动卡片能力仅在HarmonyOS 7.0及以上版本触发。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/mbdD0OI5RaCY5wH5kCDiBQ/note_3.0-zh-cn.png) 
  
+摇一摇激活互动卡片能力仅在HarmonyOS 7.0 及以上版本触发。
+  
 
  
- 
+  
 []()[]()
 #### [h2]通信方式
 
-[动态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#动态卡片)、应用和互动卡片三者之间存在多种通信方式，不同通信方向使用不同的API和数据传递机制：
+[动态卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-form-overview#动态卡片)、应用和[互动卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform-overview)三者之间存在多种通信方式，不同通信方向使用不同的API和数据传递机制：
   
 
 
- | 
-通信方向
-   | 
-方式
-   | 
-核心API
-   | 
-说明
+ | 通信方向  | 方式  | 核心API  | 说明 
   
-  
- | 
-动态卡片 → 应用(EntryAbility)
-   | 
-页面跳转
-   | 
-[postCardAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction)(ROUTER)
-   | 
-点击卡片跳转到应用页面
-  
+ | 动态卡片 → 应用(EntryAbility)  | 页面跳转  | [postCardAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction#postcardaction-1)(ROUTER)  | 点击卡片跳转到应用页面 
  
- | 
-动态卡片 → 应用(EntryAbility)
-   | 
-方法调用
-   | 
-[postCardAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction)(CALL)
-   | 
-通过[Callee](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#callee)监听调用应用方法
-  
+ | 动态卡片 → 应用(EntryAbility)  | 方法调用  | [postCardAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction#postcardaction-1)(CALL)  | 通过[Callee](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#callee)监听调用应用方法 
  
- | 
-动态卡片 → FormExtensionAbility
-   | 
-发送消息
-   | 
-[postCardAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction)(MESSAGE)
-   | 
-通过[FormExtensionAbility.onFormEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability#formextensionabilityonformevent)接收处理消息
-  
+ | 动态卡片 → FormExtensionAbility  | 发送消息  | [postCardAction](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-postcardaction#postcardaction-1)(MESSAGE)  | 通过[FormExtensionAbility.onFormEvent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability#formextensionabilityonformevent)接收处理消息 
  
- | 
-应用 → 动态卡片
-   | 
-数据推送
-   | 
-[formProvider.updateForm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderupdateform) + [formBindingData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formbindingdata#formbindingdata)
-   | 
-键值对自动映射到[@LocalStorageProp](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-localstorage#localstorageprop)
-  
+ | 应用 → 动态卡片  | 数据推送  | [formProvider.updateForm()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderupdateform) + [FormBindingData](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formbindingdata#formbindingdata)  | 键值对自动映射到[@LocalStorageProp](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-localstorage#localstorageprop) 
  
- | 
-应用 → 互动卡片
-   | 
-数据持久化
-   | 
-[@ohos.data.preferences (用户首选项)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-preferences)/ [@ohos.data.relationalStore (关系型数据库)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-relationalstore) / 文件存储
-   | 
-跨进程通信，[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)读取
-  
+ | 应用 → 互动卡片  | 数据持久化  | [@ohos.data.preferences (用户首选项)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-preferences)/ [@ohos.data.relationalStore (关系型数据库)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-data-relationalstore) / 文件存储  | 跨进程通信，[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)读取 
  
- | 
-互动卡片内部
-   | 
-共享存储
-   | 
-[LocalStorage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-state-management#localstorage9)
-   | 
-同一进程内，[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)→ 互动卡片UI
-  
+ | 互动卡片内部  | 共享存储  | [LocalStorage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-state-management#localstorage9)  | 同一进程内，[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability) → 互动卡片UI 
  
- | 
-互动卡片 → 动态卡片
-   | 
-数据回推
-   | 
-[formProvider.updateForm](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderupdateform)
-   | 
-互动卡片状态变化回推到动态卡片
-  
+ | 互动卡片 → 动态卡片  | 数据回推  | [formProvider.updateForm()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formprovider#formproviderupdateform)  | 互动卡片状态变化回推到动态卡片 
   
  
  
 各卡片使用的通信方式如下：
  
-睡眠卡片：使用ROUTER跳转页面（CloverPage、SleepReport）、MESSAGE触发出框动画、formProvider.updateForm回推isSleep状态到动态卡片。LocalStorage在互动卡片内部传递formRect、borderRadius等初始数据。
+睡眠卡片：使用ROUTER跳转页面（CloverPage、SleepReport）、MESSAGE触发出框动画、formProvider.updateForm()方法回推isSleep状态到动态卡片。LocalStorage在互动卡片内部传递formRect、borderRadius等初始数据。
  
-音乐卡片：使用CALL调用播控方法（播放/暂停/切歌/收藏）、ROUTER跳转页面（MusicPage）、MESSAGE触发出框动画并携带triggerAction上下文。应用与互动卡片间通过RDB存储歌曲列表和收藏状态、文件存储触发动作上下文和当前歌曲，实现跨进程数据同步。应用在切歌、播放状态改变时，通过formProvider.updateForm将歌曲信息同步到所有动态卡片中。
+音乐卡片：使用CALL调用播控方法（播放/暂停/切歌/收藏）、ROUTER跳转页面（MusicPage）、MESSAGE触发出框动画并携带triggerAction上下文。应用与互动卡片间通过RDB存储歌曲列表和收藏状态、文件存储触发动作上下文和当前歌曲，实现跨进程数据同步。应用在切歌、播放状态改变时，通过formProvider.updateForm()方法将歌曲信息同步到所有动态卡片中。
  
-运动卡片：使用CALL调用运动控制方法（开始/结束/重置）、ROUTER跳转页面（ExercisePage）、MESSAGE触发出框动画。应用与互动卡片间通过文件存储持久化运动状态，互动卡片通过formProvider.updateForm回推卡路里数据到动态卡片。
+运动卡片：使用CALL调用运动控制方法（开始/结束/重置）、ROUTER跳转页面（ExercisePage）、MESSAGE触发出框动画。应用与互动卡片间通过文件存储持久化运动状态，互动卡片通过formProvider.updateForm()方法回推卡路里数据到动态卡片。
  
 快递卡片：使用ROUTER跳转页面（DeliveryPage）、MESSAGE触发出框动画。互动卡片内部通过LocalStorage传递formRect、borderRadius等初始数据。
  
- 
+  
 []()[]()
 #### 快递卡片详细开发步骤
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 以快递卡片为例，演示完整的互动卡片开发流程。快递卡片需要实现点击触发出框动画、陀螺仪交互驱动憨憨移动、摇一摇激活等功能。效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/hjcphxMZSMycIZg9_LTmcA/zh-cn_image_0000002807108190.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/JdHsPZuGQaKDkLOZvz_2BQ/zh-cn_image_0000002810587156.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 快递卡片涉及动态卡片UI、[LiveFormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#liveformextensionability)、数据通信、陀螺仪交互四个核心模块。动态卡片展示背景和憨憨；LiveFormExtensionAbility加载动画UI并传递卡片尺寸信息；通信机制实现点击触发动画和页面跳转；陀螺仪交互实现憨憨实时响应设备倾斜。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 配置卡片和Ability
  
 
-- 配置form_config.json：定义快递卡片基本信息、配置LiveFormExtensionAbility和摇一摇支持。
+- 
+配置form_config.json：定义快递卡片基本信息、配置LiveFormExtensionAbility和摇一摇支持。
+  
 ```json
 {
   "name": "DeliveryCard",
@@ -435,10 +303,12 @@ FormExtensionAbility中主动拉起激活互动卡片
   }
 }
 ```
- 
+  
 
-- 声明DeliveryLiveCardAbility：在module.json5中声明LiveFormExtensionAbility扩展能力。
-```screen
+- 
+声明DeliveryLiveCardAbility：在module.json5中声明LiveFormExtensionAbility扩展能力。
+     
+```TypeScript
 {
   "name": "DeliveryLiveCardAbility",
   "srcEntry": "./ets/livecardability/DeliveryLiveCardAbility.ets",
@@ -446,15 +316,14 @@ FormExtensionAbility中主动拉起激活互动卡片
   "exported": false
 },
 ```
- 
-
- 
+  
 
  
 实现动态卡片UI
  
 创建DeliveryCard页面：展示背景图片、憨憨图片，点击触发动画激活。
-```screen
+ 
+```TypeScript
 let storageUpdateCall = new LocalStorage();
 
 @Entry(storageUpdateCall)
@@ -518,13 +387,11 @@ struct DeliveryCard {
 }
 ```
  
- 
-
- 
 实现LiveFormExtensionAbility
  
-创建DeliveryLiveCardAbility：在onLiveFormCreate中存储卡片信息并加载动态UI。
-```screen
+创建DeliveryLiveCardAbility：在onLiveFormCreate()方法中存储卡片信息并加载动态UI。
+ 
+```TypeScript
 onLiveFormCreate(liveFormInfo: LiveFormInfo, session: UIExtensionContentSession): void {
   let storage: LocalStorage = new LocalStorage();
   storage.setOrCreate('context', this.context);
@@ -546,14 +413,13 @@ onLiveFormCreate(liveFormInfo: LiveFormInfo, session: UIExtensionContentSession)
 }
 ```
  
- 
-
- 
 实现互动卡片激活流程
  
 
-- 处理message类型消息：在FormExtensionAbility的onFormEvent中接收requestOverflow消息，激活互动卡片动画。
-```screen
+- 
+处理message类型消息：在FormExtensionAbility的onFormEvent()方法中接收requestOverflow消息，激活互动卡片动画。
+    
+```TypeScript
 onFormEvent(formId: string, message: string): void {
   try {
     const params: Record<string, Object> = JSON.parse(message);
@@ -579,10 +445,12 @@ onFormEvent(formId: string, message: string): void {
   }
 }
 ```
- 
+  
 
-- 请求激活互动卡片。
-```screen
+- 
+请求激活互动卡片。
+     
+```TypeScript
 private async requestOverflow(formId: string, widthRatio: number, heightRatio: number,
   duration: number): Promise<void> {
   try {
@@ -617,16 +485,16 @@ private async requestOverflow(formId: string, widthRatio: number, heightRatio: n
   }
 }
 ```
- 
-
- 
+  
 
  
 实现互动卡片动画UI
  
 
-- 创建DeliveryLiveCard页面。
-```screen
+- 
+创建DeliveryLiveCard页面。
+     
+```TypeScript
 @Entry({ useSharedStorage: true })
 @Component
 struct DeliveryLiveCard {
@@ -675,10 +543,12 @@ struct DeliveryLiveCard {
   // ...
 }
 ```
- 
+  
 
-- 订阅陀螺仪数据。
-```screen
+- 
+订阅陀螺仪数据。
+     
+```TypeScript
 subscribeGyroscope() {
   GyroscopeUtil.subscribe((data: GyroscopeData) => {
     this.gyroTranslateX = Math.max(-this.maxGyroValue, Math.min(this.maxGyroValue, data.y));
@@ -688,10 +558,12 @@ subscribeGyroscope() {
   });
 }
 ```
- 
+  
 
-- 更新憨憨位置。
-```screen
+- 
+更新憨憨位置。
+     
+```TypeScript
 private updateBallPosition(): void {
   const normalizedValue = this.accumulatedY;
   // ...
@@ -714,10 +586,12 @@ private updateBallPosition(): void {
   // ...
 }
 ```
- 
+  
 
-- 触发动画变化。
-```screen
+- 
+触发动画变化。
+     
+```TypeScript
 private animateBall(duration: number = 100): void {
   if (duration > 0) {
     this.getUIContext().animateTo({
@@ -733,16 +607,14 @@ private animateBall(duration: number = 100): void {
   }
 }
 ```
- 
+  
 
  
-
- 
- 
+  
 []()[]()
 #### 常见问题
 
- 
+  
 []()[]()
 #### [h2]互动卡片动画白屏
 
@@ -752,19 +624,25 @@ private animateBall(duration: number = 100): void {
  
 可能根因
  
-在[onLiveFormCreate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#onliveformcreate)中进行了异步操作后才调用[loadContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiextensioncontentsession#loadcontent)，导致UI加载时机错误。loadContent必须在onLiveFormCreate中同步调用，异步数据加载应在loadContent之后执行。
+在[onLiveFormCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-liveformextensionability#onliveformcreate)中进行了异步操作后才调用[loadContent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiextensioncontentsession#loadcontent)，导致UI加载时机错误。loadContent()必须在onLiveFormCreate()中同步调用，异步数据加载应在loadContent()之后执行。
  
 解决方案
  
-调整代码顺序，先同步调用loadContent加载UI，再执行异步数据获取操作：
+调整代码顺序，先同步调用loadContent()方法加载UI，再执行异步数据获取操作：
  
 
-- 在onLiveFormCreate中先创建LocalStorage并调用session.loadContent加载UI页面。
+- 
+在onLiveFormCreate中先创建LocalStorage并调用session.loadContent()方法加载UI页面。
+  
 
-- loadContent必须在onLiveFormCreate中同步调用，确保UI框架在正确时机加载页面。
+- 
+loadContent必须在onLiveFormCreate()方法中同步调用，确保UI框架在正确时机加载页面。
+  
 
-- 异步数据获取操作（如网络请求、数据库读取等）应在loadContent之后执行，避免阻塞UI加载。
-```screen
+- 
+异步数据获取操作（如网络请求、数据库读取等）应在loadContent()方法之后执行，避免阻塞UI加载。
+     
+```TypeScript
 onLiveFormCreate(liveFormInfo: LiveFormInfo, session: UIExtensionContentSession): void {
   let storage: LocalStorage = new LocalStorage();
   storage.setOrCreate('context', this.context);
@@ -797,10 +675,10 @@ onLiveFormCreate(liveFormInfo: LiveFormInfo, session: UIExtensionContentSession)
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]动画切换不平滑
 
@@ -816,7 +694,7 @@ onLiveFormCreate(liveFormInfo: LiveFormInfo, session: UIExtensionContentSession)
  
 优化动画参数配置，控制合理的过渡时间及位移距离：
  
-```screen
+```TypeScript
 private animateBall(duration: number = 100): void {
   if (duration > 0) {
     this.getUIContext().animateTo({
@@ -833,7 +711,7 @@ private animateBall(duration: number = 100): void {
 }
 ```
  
- 
+  
 []()[]()
 #### 示例代码
 

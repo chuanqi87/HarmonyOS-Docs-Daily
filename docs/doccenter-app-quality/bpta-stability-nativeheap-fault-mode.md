@@ -69,7 +69,7 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
 - 
 根据[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section94641340515)找到NativeHeap内存调用栈后，计算每份内存的Bytes/Count，筛选符合可疑size范围的内存调用栈，并通过调用栈进一步确认泄漏位置。每个内存调用栈申请的总内存Bytes与申请次数count，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Xwu4MU5kTlqfXOqag8F8kg/zh-cn_image_0000002835942905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/bZbQRJWzS1KXxV7YTrAHRg/zh-cn_image_0000002810391830.png)
   
 
  
@@ -197,7 +197,7 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
 - 
 找到内存申请异常的内存及其调用栈，如下图⑤处框选的内容。从框选的内容中可以看出这份内存栈共申请了6次，总共申请了2.25GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/JCbw8aD-Q6-L1uENS_XeLA/zh-cn_image_0000002807502912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/01yiWHP9STKNyJ-dZ3Fi0A/zh-cn_image_0000002838671771.png)
   
 
   
@@ -205,7 +205,7 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
 - 
 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/U8vqdx0PSHaVthtEqk6k2A/zh-cn_image_0000002807782904.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/tjVKfIHKRx-x81DYAPUOhg/zh-cn_image_0000002838551755.png)
   
 
  
@@ -217,19 +217,19 @@ LOGGER_MEMCHECK_SAMPLE_NMD_INFO
 - 
 录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/r-9ocJGhS820oQDgsZNibg/zh-cn_image_0000002835662905.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/8g2sgnqPQ8OoX8Rz8cy5cQ/zh-cn_image_0000002810551834.png)
   
 
 - 
 单击①处Call Trees按钮，单击②处筛选Created & Existing，可以找到异常申请的内存块和它的内存申请调用栈，内存申请调用栈如下图③处框中所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Sdbfe55ZQA2ch9kEklt8tw/zh-cn_image_0000002835942907.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Qd6877h0TQy4_EP2RuIqAw/zh-cn_image_0000002810551838.png)
   
 
 - 
 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/x4jWttocRnW0hleGtTV4Zw/zh-cn_image_0000002807502914.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hppYlRScQoG0v02ChpCv_g/zh-cn_image_0000002810391824.png)
   
 
  

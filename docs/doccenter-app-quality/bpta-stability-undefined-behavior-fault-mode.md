@@ -96,7 +96,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈获取详细代码位置。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/dr3J-l4NRoOmrnKFWPoxWA/zh-cn_image_0000002835662837.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/F3rucKcLQKSJyFOJmIwO0A/zh-cn_image_0000002838551433.png)
   
 ubsanTest.cpp第75行代码触发异常，结合代码确认为执行*pointer=42时触发的异常。对异常代码逐行解析如下：
   
@@ -193,7 +193,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jLrlMy21TfeQlDhHz_87Mw/zh-cn_image_0000002835942839.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/ZRsCOBwSTpOoJOUZxEp5Kg/zh-cn_image_0000002810391504.png)
   
 ubsanTest.cpp第109行代码触发异常，结合代码确认为执行pointer->i32=7时触发的异常。对异常代码逐行解析如下：
   
@@ -293,7 +293,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/-ayaOS8vT4W6KaaaGbiOzA/zh-cn_image_0000002807502846.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/qutd9YIJQHeAzUXen4L6DA/zh-cn_image_0000002810391502.png)
   
 ubsanTest.cpp第58行代码触发异常，结合代码确认为执行res+=2时触发的异常。对异常代码逐行解析如下：
   
@@ -393,7 +393,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pOU4cT7bSk256E_LMnVjxw/zh-cn_image_0000002807782838.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/1yGmeCmLQA-fMtiUShL1cQ/zh-cn_image_0000002838551431.png)
   
 ubsanTest.cpp第48行代码触发异常，结合代码确认为执行int32_t result=a+b时触发的异常。对异常代码逐行解析如下：
   
@@ -487,7 +487,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/4BRz980IThuMAMdy6Bf1vg/zh-cn_image_0000002835662839.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/eilWhQjtTza9MR7cbeDDjA/zh-cn_image_0000002810391500.png)
   
 ubsanTest.cpp第39行代码触发异常，结合代码确认为执行int m=static_cast<int>(n)时触发的异常。对异常代码逐行解析如下：
   
@@ -585,7 +585,7 @@ SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/ma
 - 
 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/yvtWsyUsT2ep2x2gswjgtA/zh-cn_image_0000002835942841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/9HIm4YnMTG61M1z7MKPAxA/zh-cn_image_0000002838551429.png)
   
 ubsanTest.cpp第17行代码触发异常，结合代码确认为执行sum/=i时触发的异常。对异常代码逐行解析如下：
   

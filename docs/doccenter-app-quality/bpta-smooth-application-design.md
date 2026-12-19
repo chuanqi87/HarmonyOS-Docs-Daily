@@ -45,7 +45,7 @@
  
 图1 感知流畅性示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/zu9Hed5AQFm8YnZIiaWuMQ/zh-cn_image_0000002835662325.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/lpAWx_xcSdidBFtYwgnkRQ/zh-cn_image_0000002810551960.png)
  
   
 []()[]()
@@ -81,7 +81,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ovjYDzv8SDmAljdpGnUwYQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3OneoxiHQD-4CylucHOzFg/note_3.0-zh-cn.png) 
  
 表格中名词解释：
   
@@ -119,7 +119,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/S_n3qnTzSQaHEPVpCq2VTg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/QGDw8KsETDKAun1W6BDsyA/note_3.0-zh-cn.png) 
  
 表格中名词解释：
   
@@ -131,7 +131,7 @@
  
 图2 应用启动优化前后对比图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/cPdhZyqrQxGfMAgmLYJUVw/zh-cn_image_0000002835942325.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/A8YAn3yBRAqceElnPs6R9g/zh-cn_image_0000002838671897.gif)
  
   
 []()[]()
@@ -353,7 +353,7 @@
  
 图3 最大连续丢帧数优化前后对比图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/kEpkTvxpS4eOdu_4xIGt6A/zh-cn_image_0000002807502334.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xPPUF1vDTyqmsPSo0eP_7g/zh-cn_image_0000002838671895.gif)
  
   
 []()[]()

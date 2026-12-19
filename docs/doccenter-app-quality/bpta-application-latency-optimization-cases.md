@@ -13,11 +13,11 @@
  
 图1 点击完成起止点示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/6RlTze0IS1qQFygPlkpXyw/zh-cn_image_0000002835942465.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/QrjOkJNUSH2i9-g4hkOUMA/zh-cn_image_0000002838671343.png)
  
 图2 页面转场过程解析
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/TE6yVrqXQDGzn9cZglvtYw/zh-cn_image_0000002807502472.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/oQkA9bXjSUeVEpIAPA0H7w/zh-cn_image_0000002810551412.png)
  
   
 []()[]()
@@ -35,13 +35,13 @@
  
 图3 留言箱列表界面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/FDvuyoxiT3W3Az2tiH8aeQ/zh-cn_image_0000002807782464.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/K_4j5vGhSvWtmI79kNv0RQ/zh-cn_image_0000002810551414.png)
  
 分解关系结构后，单个子项界面由6个构成元素组成，元素排列以线性风格为主，使用的组件包括Image、Badge和Text。
  
 图4 单个ListItem界面示意
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/3R_9f1lpTVyWDzaf7wNHQg/zh-cn_image_0000002835662465.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/6cwP8iYLSVKjNXg277Qu8w/zh-cn_image_0000002810551422.png)
  
 具体实现
  
@@ -57,11 +57,11 @@
  
 图5 Flex布局下的界面层级关系
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/NscgijQgQn2iaQHxZTMutA/zh-cn_image_0000002835942467.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/vMSzrZVbR9GI97ndkIlPUg/zh-cn_image_0000002810551410.png)
  
 图6 相对布局下的界面层级关系
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/DPmX7IRbTtanGagCwUCRdw/zh-cn_image_0000002807502474.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/mhMoxplvSOupVG33fTUh_w/zh-cn_image_0000002810551420.png)
  
 统计分析
  
@@ -408,11 +408,11 @@ struct PanGestureExample {
  
 利用Profiler工具分析得到的trace图，重点关注两个trace标签：DispatchTouchEvent表示点击事件，PanGesture表示事件响应。追踪流程从应用侧的DispatchTouchEvent（type=0，表示手指接触屏幕）标签开始，到PanGesture（事件响应）的变化，整个过程耗时145.1毫秒。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4BLPGa-wRsywO9zo6WFCEg/zh-cn_image_0000002807782466.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1F15wzW1RW6If3TlVfjz-w/zh-cn_image_0000002838671355.png)
  
 日志关注从应用接收TouchDown事件到pan识别的耗时，该过程耗时127ms。注：日志信息和trace图非同一时间获取，性能数据存在差异，提供的数值仅供参考。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/FwIBhberTyCEeE42OPaJ7w/zh-cn_image_0000002835662467.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/vTjy0mhkT_i8whRi1jha6w/zh-cn_image_0000002838551337.png)
  
 针对该组件，其拖动手势识别距离可以调整到更合适的数值，这里优化后，指定触发拖动手势事件的最小拖动距离为4vp，代码如下：
  
@@ -425,11 +425,11 @@ Button('修改PanGesture触发条件')
  
 同样采用Profiler工具分析trace图，得到对应耗时38.4ms
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/-VsblC6_TgyTP_R0lKaqoQ/zh-cn_image_0000002835942469.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/VvpPy9GRRTKWH8t_hRVdxQ/zh-cn_image_0000002838551345.png)
  
 对应日志过程耗时42ms。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/71ODtAYiSjqI7mDZ-IOYBw/zh-cn_image_0000002807502476.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/OK9ljnkOQjKlM-UxuvVBFg/zh-cn_image_0000002810551418.png)
  
 性能比对
  
@@ -471,7 +471,7 @@ Button('修改PanGesture触发条件')
  
 图7 场景实例图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/YsU2DabqTvG8c4itgC6FTQ/zh-cn_image_0000002807782468.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/hh1EhG6FQRaE0RD-VbyBgw/zh-cn_image_0000002838671353.png)
  
 具体实现
  
@@ -660,7 +660,7 @@ struct TabsPositiveExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Lu9XSlyYQc2X1B0sRETnCg/zh-cn_image_0000002835662469.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/NbFglOQ9RaiYjibcv-A-iw/zh-cn_image_0000002838671351.png)
  
 实验二：设置animationDuration为1000ms
  
@@ -691,7 +691,7 @@ struct TabsNegativeExample {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Anz666k7R6e1aw153wXXTQ/zh-cn_image_0000002835942471.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/pKQ4R1BbTlKDH-au8lCUcw/zh-cn_image_0000002838671345.png)
  
 表7 运行效果图
   
@@ -699,7 +699,7 @@ struct TabsNegativeExample {
 
  | 设置animationDuration为100ms  | 设置animationDuration为1000ms 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/4FyQbIP7QR-bj8iag8vkhQ/zh-cn_image_0000002807502478.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/jj0_r-g1TiugLtYaI_AqwA/zh-cn_image_0000002807782470.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/BKaYl9iWQRG2wnXZjNl-Ig/zh-cn_image_0000002810551426.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CEDr88SoSQCeC1EUIjhmDQ/zh-cn_image_0000002838671347.gif) 
   
  
  

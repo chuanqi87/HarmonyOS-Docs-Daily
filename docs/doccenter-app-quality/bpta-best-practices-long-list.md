@@ -55,11 +55,11 @@
  
 图1 10000条数据量下ForEach和LazyForEach最佳实践启动对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/E8WL92mDSJ2eg7IFDPzNow/zh-cn_image_0000002807502482.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/133gGx6vQCiiTzk8DHVpaQ/zh-cn_image_0000002838551353.gif)
  
 图2 10000条数据量下ForEach和LazyForEach最佳实践滑动对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/6A0GdSK-T5u5brbql6n_Yg/zh-cn_image_0000002807782474.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/-ZjFTp6JQjKFlABuAyHHoA/zh-cn_image_0000002838671381.gif)
  
   
 []()[]()
@@ -140,7 +140,7 @@ ForEach循环渲染的过程：
  
 图3 ForEach渲染过程示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/RDEU9e5qTWqjRgBRQJC31w/zh-cn_image_0000002835662475.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/0Y5EriKvTf2liXqlDr8g6A/zh-cn_image_0000002810391448.png)
  
 当列表数据量不大，一次性全量加载不会成为性能瓶颈时，可以直接使用ForEach。然而，当数据量较大且组件结构复杂时，ForEach会出现性能瓶颈。这是因为需要一次性加载所有列表数据，创建所有组件节点并完成组件树的构建，这在数据量大时会非常耗时，导致页面启动时间过长。此外，屏幕可视区外的组件虽然不会显示，但仍然会占用内存。在系统负载较高时，更容易出现性能问题，极端情况下可能导致应用异常退出。
  
@@ -170,7 +170,7 @@ LazyForEach会根据屏幕可视区按需加载数据。
  
 图4 LazyForEach渲染过程示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/eKfJJRDFTAyXCtw02zXI6g/zh-cn_image_0000002835942477.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/klzDtbBCSgyAAWguboo3lQ/zh-cn_image_0000002810551440.png)
  
 LazyForEach实现了按需加载，适用于列表数据量大、列表组件复杂的场景。它减少了页面首次启动时一次性加载数据的时间消耗，降低了内存峰值。然而，在长列表滑动过程中，由于需要根据用户的滑动行为不断加载新内容，会增加滑动时的计算量，从而影响性能。通过在滑动停止或达到某个阈值时才进行加载，可以减少不必要的计算和请求，提高性能，提升用户体验。在实现按需加载时，需要综合考虑性能和用户体验的平衡，合理优化加载逻辑和渲染方式，以提升整体性能表现。
  
@@ -288,7 +288,7 @@ export struct LazyForEachListPage {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/qIpgs80_SiKJcltBV5lHqQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/G4yO3bHeSo6eAtoxtj5d3Q/note_3.0-zh-cn.png) 
  
 LazyForEach的数据源需要实现IDataSource接口，具体实现可参考“HMOS世界”中的DiscoverView.ets代码。
   
@@ -332,7 +332,7 @@ LazyForEach的数据源需要实现IDataSource接口，具体实现可参考“H
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/DezbK9RxSm6d39wy0MtnBA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ruc8dxlHQLWwk0k2wkhlnA/note_3.0-zh-cn.png) 
  
 以上数据来源均为版本DevEco Studio 4.0.3.415、SDK 4.0.10.9条件下重复多次测试得到，不同设备类型数据可能存在差异，测试数据旨在体现性能优化趋势，仅供参考。
   
@@ -340,7 +340,7 @@ LazyForEach的数据源需要实现IDataSource接口，具体实现可参考“H
  
 图5 ForEach和LazyForEach在不同数据量下的指标对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/XvM32oPqT0uuEvujEnTfFA/zh-cn_image_0000002807502484.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Lzy8A9EMTbyAooGJ3Y1uhQ/zh-cn_image_0000002810391424.png)
  
 从测试数据可以看出：
  
@@ -366,7 +366,7 @@ LazyForEach的数据源需要实现IDataSource接口，具体实现可参考“H
 []()[]()
 #### [h2]原理介绍
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/kPe8_hIWQMyGZUOIcjtOIA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/0U9Kr0EFQ5qWMxCj5eyt2A/note_3.0-zh-cn.png) 
  
 建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)工具进行代码扫描，重点关注[@performance/hp-arkui-set-cache-count-for-lazyforeach-grid](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-arkui-set-cache-count-for-lazyforeach-grid)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
   
@@ -402,7 +402,7 @@ LazyForEach的数据源需要实现IDataSource接口，具体实现可参考“H
  
 图6 缓存作用区域与渲染过程示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/5sV6Yw-zQ-a3fdhWr2_Bpg/zh-cn_image_0000002807782476.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Pjq0ftceSk2Ie_LLkGFe6A/zh-cn_image_0000002838671389.png)
  
   
 []()[]()
@@ -472,11 +472,11 @@ export struct LazyForEachListPage {
  
 图7 10000条数据量下不同cachedCount对列表滑动帧率的影响
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/iHkw4TqZRTyqTanKDMsLRg/zh-cn_image_0000002835662477.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/CixIM4yaSHSHym6n5gJFFA/zh-cn_image_0000002810551458.png)
  
 在缓存设置中，建议将cachedCount设置为n/2（n为一屏显示的列表数）。实际开发中，应根据具体场景合理调整缓存数量。例如，如果列表项需要显示网络数据，而网络数据加载较慢，为了提升列表信息的浏览效率和浏览体验，可以将cachedCount设置为大于n/2。如果列表中需要加载大图或视频等占用较大内存的数据，为了减少内存占用，可以将cachedCount设置为小于n/2。因此，实际场景中需要不断尝试和验证，以找到合适的缓存数量，平衡用户体验和内存占用。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/A9p8caEtRU24S4ujRNF9yQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/-0-JdYeiS9exozOdKgcCLw/note_3.0-zh-cn.png) 
  
 测试数据仅限于示例程序，不同的应用程序设置的合适缓存数量不一致，需要针对应用程序测试得出具体的缓存数量。
   
@@ -512,7 +512,7 @@ LazyForEach懒加载可以通过使用Prefetcher来预取和预渲染数据。�
  
 图8 动态预加载渲染过程示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ARHPMgsTRFKEGATaaZkr7A/zh-cn_image_0000002835942479.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/0jiRyUVoTwiceL-FydJgTA/zh-cn_image_0000002838551359.png)
  
   
 []()[]()
@@ -674,7 +674,7 @@ export struct LazyForEachListPage {
 
  | cachedCount=5  | cachedCount=40  | 动态预加载 
   
- | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/bvWWbPreTJyYG7Na0LiYhw/zh-cn_image_0000002807502486.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/SqReKaujScS0LVddi3CqQQ/zh-cn_image_0000002807782478.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/iiLduCtzSfqvsZa_x01cjw/zh-cn_image_0000002835662479.gif) 
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/yzAmuo_SQcy8VaFCUbF6Mw/zh-cn_image_0000002838671385.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/LV_3qMq7RSOYxGKPoMdpzQ/zh-cn_image_0000002838551375.gif)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/MZCuZzv7Rpy7Md5E5B_8bQ/zh-cn_image_0000002810551452.gif) 
   
  
   
@@ -696,19 +696,19 @@ export struct LazyForEachListPage {
  
 图9 CPU占比trace图 （cachedCount=5）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/RFGZaF-YT526_nOmPd80qg/zh-cn_image_0000002835942481.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/0SUW8LLPToS8e-4qYJBz7Q/zh-cn_image_0000002810391426.png)
  
 当cachedCount设置为5时，CPU占比为3.96%。
  
 图10 CPU占比trace图（cachedCount=40）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/h4-I5TQlSQqmFu2OtfzqTg/zh-cn_image_0000002807502488.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/X-rskHTrQAC8HtpTfUZvDQ/zh-cn_image_0000002838551371.png)
  
 当cachedCount设置为40时，CPU占比为5.04%。
  
 图11 CPU占比trace图（动态预加载）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/yNqGz0MqSfGNppzKyQK8sA/zh-cn_image_0000002807782480.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/lnXB0tXQTrO6ZrnvNANllA/zh-cn_image_0000002810551436.png)
  
 动态预加载CPU占比为4.12%。
   
@@ -730,19 +730,19 @@ export struct LazyForEachListPage {
  
 图12 首屏加载时长trace图（cachedCount=5）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VXeXhlllTreHE4cl5WwBxQ/zh-cn_image_0000002835662481.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/5G-n0-TRRhKUQnJUZcU4-g/zh-cn_image_0000002810391434.png)
  
 当cachedCount设置为5时，首屏加载时长为530.4ms。
  
 图13 首屏加载时长trace图（cachedCount=40）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/P2c7vDBhS52PVKT67nh3hA/zh-cn_image_0000002835942483.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ZvEvtGurSuuuiiHdQusWUA/zh-cn_image_0000002838671365.png)
  
 当cachedCount设置为40时，首屏加载时长为1.8s。
  
 图14 首屏加载时长trace图（动态预加载）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/z0vUTrWfRnWY_41bJ6RzjQ/zh-cn_image_0000002807502490.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/U_fXvGwPS7ayNGc8cwnu5g/zh-cn_image_0000002810391436.png)
  
 动态预加载使首屏加载时长为545.5ms。
   
@@ -768,7 +768,7 @@ export struct LazyForEachListPage {
  
 当使用LazyForEach在线加载含有图片等大型资源时，建议采用动态预加载策略，以避免在弱网环境或快速滑动时出现空白块的问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/AbDbnlGeTlC6D0qgQH3dWg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/fX9nIynvQpKXh-KaQitxKA/note_3.0-zh-cn.png) 
  
 测试数据仅限于示例程序，不同设备特性和具体应用场景的多样性，所获得的性能数据存在差异，提供的数值仅供参考。
   
@@ -802,7 +802,7 @@ HarmonyOS应用框架支持组件复用。当复用组件从组件树中移除�
  
 图15 组件复用原理图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/gWIYxtoHTr2wKjoGb7NWDA/zh-cn_image_0000002807782482.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/87EVm4efR3KXPihEs0UOng/zh-cn_image_0000002838671367.png)
  
 组件复用生效的条件如下：
  
@@ -824,7 +824,7 @@ ForEach循环渲染会一次性加载所有数据，因此不支持组件复用�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/CmHtk2GnSE-IpI_JOBpzfg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/WkGt5bGUT3et9oZOZKqfSg/note_3.0-zh-cn.png) 
  
 名词介绍：
   
@@ -921,7 +921,7 @@ export struct ReusableArticleCardView {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/GhiGgnu_TzmZZSev-O9rSw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/0V3Ca8h1SXKRY4V2Ugf7-w/note_3.0-zh-cn.png) 
  
 无需对@Prop修饰的变量进行赋值，因为这些变量是由父组件传递给子组件的。如果在子组件中重新赋值这些变量，会导致重用的组件的内容重新触发状态刷新，从而降低组件的复用性能。相反，只需要在aboutToReuse()方法中对onCollected和onLiked这两个函数进行重新赋值。
   
@@ -971,7 +971,7 @@ export struct LazyForEachListPage {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/OrqVrHiESqutG2BoYs19MA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/v0ztf_GOSMGiCfJ28_lgwQ/note_3.0-zh-cn.png) 
  
 需要注意的是复用组件中有@Builder自定义构建函数时，状态变量推荐使用[按引用传递参数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-builder#按引用传递参数)。@Builder装饰的函数默认按值传递，当传递的参数为状态变量时，状态变量的改变不会引起@Builder方法内的UI刷新。
   
@@ -987,17 +987,17 @@ export struct LazyForEachListPage {
  
 图16 未进行组件复用（均匀丢帧）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/qXahb_tzT42SUSNZHT5VXw/zh-cn_image_0000002835662483.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ErmZ1NSXTnqXrTQNBVqhJA/zh-cn_image_0000002838671377.png)
  
 从图中可以看见，泳道中红色和绿色间隔出现，其中红色区域表示丢帧，绿色表示正常，对红色丢帧区域进行耗时分析：
  
 图17 丢帧耗时分析
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/IK9P7zv2S26wdkXhzzqARA/zh-cn_image_0000002835942485.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Y7KPjhpER2Ob45N8A0xl7A/zh-cn_image_0000002810551432.png)
  
 图18 对丢帧部分的放大分析（整体耗时13.430ms）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/H57ezKkJTpSRDqGkTukRRw/zh-cn_image_0000002807502492.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/yc27ZMDUQEerXTiGHYxVNg/zh-cn_image_0000002810551446.png)
  
 图中红色区域出现丢帧，缓存区中的最上面一个ListItem渲染时，BuildLazyItem操作耗时10.277ms，导致本帧总体耗时13.430ms，超过11.1ms而丢帧。
  
@@ -1007,13 +1007,13 @@ export struct LazyForEachListPage {
  
 图19 组件复用后（无丢帧）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ZpDxOoj3S-2hpA4SSv64SQ/zh-cn_image_0000002807782484.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/xU4q-0JcRxuIk3RtFvyZ-A/zh-cn_image_0000002810551434.png)
  
 上图显示列表快速滑动15.8秒，泳道全绿表示无丢帧，丢帧率为0%。放大分析某帧，如下图所示：
  
 图20 组件复用后某帧耗时分析
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/QpLMj8fzRqa5D5xJOWoLYg/zh-cn_image_0000002835662485.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/3QxP_PtMTFurrFUpsqY2eA/zh-cn_image_0000002838671369.png)
  
 BuildLazyItem的耗时为0.749ms，远低于未进行复用时的10.277ms。复用前后的耗时数据如下表所示：
  
@@ -1035,7 +1035,7 @@ BuildLazyItem的耗时为0.749ms，远低于未进行复用时的10.277ms。复�
  
 从图19可以看出，列表滑动时（15.8秒的区间段内）都是绿色，丢帧率为0%，没有出现图16中“规律且重复”的红色丢帧情况。这是因为List列表开启了组件复用功能，不会执行BuildLazyItem这个耗时操作（耗时10.277毫秒）。后续创建新组件节点时，会直接复用缓存区中的节点（耗时0.97毫秒），从而大幅减少了组件重新创建的时间。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/WWZXq8EkR2i_YmmwEFYZHQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Fu8pG3IfQl-97aAIlsKPTA/note_3.0-zh-cn.png) 
  
 以上数据来源为版本DevEco Studio 4.0.3.415、SDK 4.0.10.9条件下测试得到，不同设备类型的数据会有所不同，测试数据用于体现性能优化趋势，仅供参考。
   
@@ -1055,7 +1055,7 @@ BuildLazyItem的耗时为0.749ms，远低于未进行复用时的10.277ms。复�
  
 图21 布局优化前后的层级变化
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/L59GFa_9Q8OzVZhwyWmjng/zh-cn_image_0000002835942487.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/EuxCRQHgRMKNLDFsPugQng/zh-cn_image_0000002838551351.png)
  
   
 []()[]()
@@ -1150,7 +1150,7 @@ struct ArticleCardView {
  
 图22 额外嵌套后的布局层级
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/eMjFPRlMTzi_Hjc2udVJHQ/zh-cn_image_0000002807502494.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/0yGWpBI3TFmdqa7-blmIRA/zh-cn_image_0000002838551367.png)
  
 快速滑动10000条数据后，得到布局嵌套层级对列表性能的影响对比，如下所示：
  
@@ -1192,7 +1192,7 @@ struct ArticleCardView {
  
 需要指出的是，ForEach、LazyForEach、缓存列表项、组件复用和布局优化是在本地模拟10000条数据，通过控制变量的方法对ForEach和LazyForEach进行压力测试得出的数据结论。动态预加载则是在弱网和快速滑动状态下加载数据测试得出的结论。当使用网络数据探讨LazyForEach如何进行网络数据加载和优化时，可以采用动态预加载技术。动态预加载通过将预取和预渲染分离，并在滑动过程中实时更新列表项、预取数据和预渲染数据，从而在弱网和快速滑动场景中显著减少滑动过程中出现的白块现象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/skpDRUKiTTmpc2UbZvUDTw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/151JHus0RpylzZJB3cItCA/note_3.0-zh-cn.png) 
  
 以上数据来源为DevEco Studio 4.0.3.415、SDK 4.0.10.9测试得到。不同设备类型数据可能有差异，测试数据仅体现性能优化趋势，仅供参考。
   

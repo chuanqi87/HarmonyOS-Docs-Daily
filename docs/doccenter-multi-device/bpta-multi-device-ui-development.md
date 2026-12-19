@@ -49,7 +49,7 @@
 - [多设备图片美化界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-picture-app)
  
  
-- [多设备游戏界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi_game)
+- [多设备游戏界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-game)
  
  
 - [多设备设置界面](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-settings-application-page)

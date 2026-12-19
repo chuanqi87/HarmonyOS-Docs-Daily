@@ -123,7 +123,7 @@ ArkTS引用导致Native泄漏
  
 分析整体流程图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/3C6jELu4Stmya7PDGcil5A/zh-cn_image_0000002835662725.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/p5cX3EsUTZWRGlj8mATDgg/zh-cn_image_0000002838671143.jpg)
  
   
 []()[]()
@@ -139,9 +139,9 @@ ArkTS引用导致Native泄漏
  
 初步判断：使用Allocation统计模式录制内存上涨过程，观察Memory泳道中的Native Heap曲线，呈现出典型的“阶梯式增长”，确认存在Native内存泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/-UWMSM_PR1esi-PSa_PguQ/zh-cn_image_0000002835942727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/FcD5FBN3SYGju-sjEQjQxw/zh-cn_image_0000002838671147.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/xWxp90fZQcyvtPWcrXqrUQ/zh-cn_image_0000002807502734.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9I3RoB8ESbKEbLtnOmmbtg/zh-cn_image_0000002810551220.png)
  
 分析流程
  
@@ -151,19 +151,19 @@ ArkTS引用导致Native泄漏
 - 
 基于DevEco Studio Profiler插件的Allocation模板分析堆内存分配、释放的信息，memory mapping信息，调用栈信息。这些信息中包括已释放内存和未释放内存。操作步骤如下：启动应用进程，选择Profiler工具 → 选择设备与应用进程 → 选择Allocation模板 → 创建Session → 配置录制选项。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/4PNAfn0TQdi0XctlSmNRZg/zh-cn_image_0000002807782726.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/0vQH4AXAR4u5MhZBFbNEqw/zh-cn_image_0000002838551123.png)
   
 
 - 
 录制Native Leaks需要关闭统计模式，同时开启录制异步栈（便于追溯到业务代码）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/e1SefYx3RRaJkrHSCNt8xg/zh-cn_image_0000002835662727.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Dz5ozE2IQo2-H0BUQHUzAw/zh-cn_image_0000002810391206.png)
   
 
 - 
 点击按钮启动录制并复现问题场景。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/s3ZGuevxT466nHv758Yrmw/zh-cn_image_0000002835942729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/TDC9RKStSxSvo9v6KpTO4A/zh-cn_image_0000002810551212.png)
   
 
  
@@ -173,19 +173,19 @@ ArkTS引用导致Native泄漏
 - 
 查看Native Leaks泳道，泳道中“X”表示检测点存在泄漏对象。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/zIqige6QTziCfOzINP30bA/zh-cn_image_0000002807502736.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/NwYYzSmfRVCg6ovP9ftKpg/zh-cn_image_0000002810391202.png)
   
 
 - 
 点击“X”，底部详情区域点击任意一行调用栈帧，查看泄漏对象详情。Symbol Name显示格式：线程名（内存地址）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/IiiDBAVNSW2nZ9gQenrU2w/zh-cn_image_0000002807782728.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/bEVzJ-PRRSWFd9B4LGqlsQ/zh-cn_image_0000002810391198.png)
   
 
 - 
 根据调用栈分析相关代码（双击跳转源码），排查内存未释放原因。可以看到业务代码malloc中进行了缓存操作，但未添加free方法释放内存。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/qiZAXhcDSXmUaQwX-XPUxg/zh-cn_image_0000002835662729.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/ys4sPviQQ4KwqHxlfND-IQ/zh-cn_image_0000002838551125.png)
   
 
  
@@ -215,7 +215,7 @@ ArkTS引用导致Native泄漏
 - Native Leaks未检测到异常泄漏对象，泄露问题已修复。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/t3jSjnnOS8Cu90vORbdDpg/zh-cn_image_0000002835942731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/IMaN1qUCTAmAK6WL7l_HLA/zh-cn_image_0000002838551121.png)
   
 
  
@@ -229,9 +229,9 @@ ArkTS引用导致Native泄漏
  
 初步判断：使用Allocation统计模式录制内存上涨过程，观察Memory泳道中的Native Heap曲线，呈现出典型的“阶梯式增长”，确认存在Native内存泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/M0ShRUICS4CzpFLxUPFDbA/zh-cn_image_0000002807502738.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/AkHyXy7WQSGk7sjbunbsQQ/zh-cn_image_0000002810391200.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/4JJjZPe4Ry2fmj2mh3k4hw/zh-cn_image_0000002807782730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/yIn2Wx9sRbaKXh__FqwXdA/zh-cn_image_0000002810391214.png)
  
 分析流程
  
@@ -241,19 +241,19 @@ ArkTS引用导致Native泄漏
 - 
 基于DevEco Studio Profiler插件的Allocation模板分析堆内存分配、释放的信息，memory mapping信息，调用栈信息。这些信息中包括已释放内存和未释放内存。操作步骤如下：启动应用进程，选择Profiler工具 → 选择设备与应用进程 → 选择Allocation模板 → 创建Session → 配置录制选项。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/BS3fS9yJRQy2x2EdjxFOxw/zh-cn_image_0000002835662731.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/w8RuGtILSl2Pe0ltoUkobA/zh-cn_image_0000002838551133.png)
   
 
 - 
 开启统计模式，同时开启录制异步栈（方便追溯到业务代码）。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/4tkZMWxLRDy_bcI1tOg07A/zh-cn_image_0000002835942733.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/23ACnW-XS9eqGiYdi3RgWw/zh-cn_image_0000002810551222.png)
   
 
 - 
 点击按钮启动录制并复现问题场景。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/-qtR5IFLRkOEqNTKyMsoEg/zh-cn_image_0000002807502740.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/liTjJNJrTI6HU2bfyHvFDw/zh-cn_image_0000002810391210.png)
   
 
  
@@ -275,13 +275,13 @@ ArkTS引用导致Native泄漏
 - Created & Released：在框选范围的起点之后分配的，且在框选范围的终点之前已经释放的内存数据。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/60TFIjnqSPeSO23jUpw-7g/zh-cn_image_0000002807782732.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/5UgXIRidS62WvtuzrjSJ1w/zh-cn_image_0000002838551137.png)
   
 
 - 
 切换到“Call Trees”页签，该部分数据展示了详细的内存分配栈信息。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/tbdoNxfSQfW6LnaSmyFEtQ/zh-cn_image_0000002835662733.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/uCOhu1lXSCSNTtwjVek-rA/zh-cn_image_0000002838551135.png)
   
 
  
@@ -293,7 +293,7 @@ ArkTS引用导致Native泄漏
 - Category中亮色代表开发者调用栈，其中绿色代表ArkTS栈帧，橙色代表Native栈帧；灰色代表系统调用栈。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/SP0EbX8lTHeEWVeFHBDkkw/zh-cn_image_0000002835942735.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/NExiIj3YTrGwPaBnG5kIkQ/zh-cn_image_0000002838671153.png)
  
   
 []()[]()
@@ -321,4 +321,4 @@ ArkTS引用导致Native泄漏
 - 泄漏问题已修复。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/DaomULKeSjSWncY5H0BvCg/zh-cn_image_0000002807502742.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/4okOYgkdT5KOd2FJpbnlkg/zh-cn_image_0000002838551139.png)

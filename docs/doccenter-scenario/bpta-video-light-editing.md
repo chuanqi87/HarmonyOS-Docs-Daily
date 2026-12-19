@@ -3,59 +3,79 @@
 []()[]()  
 # 视频轻编辑开发实践
  
-
+ 
 []()[]()
 #### 概述
 
-在短视频社交、生活记录及轻量内容创作等场景中，用户需在移动端完成全链路操作，流程包括：选视频、预览、加贴纸/文字/配乐、裁剪、导出分享。视频轻编辑强调编辑的实时性，HarmonyOS视频编辑SDK基于[Pipeline](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-maleoon-gpu-best-practices#section10631102319132)并行、自适应高频编解码、GPU高效渲染，提升音视频编辑的效率。本文将基于媒体能力，重点介绍以下视频轻编辑的典型场景：
+在短视频社交、生活记录及轻量内容创作等场景中，用户需在移动端完成全链路操作，流程包括：选视频、预览、加贴纸/文字/配乐、裁剪、导出分享。视频轻编辑强调编辑的实时性，HarmonyOS视频编辑SDK基于[Pipeline](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-maleoon-gpu-best-practices#pipeline)并行、自适应高频编解码、GPU高效渲染，提升音视频编辑的效率。本文将基于媒体能力，重点介绍以下视频轻编辑的典型场景：
  
 
-- [视频编辑预览](#section16868173694413)
+- 
+[视频编辑预览](#视频编辑预览)
+  
 
-- [视频添加文字](#section1957241019189)
+- 
+[视频添加文字](#视频添加文字)
+  
 
-- [视频添加图片](#section1420112811191)
+- 
+[视频添加图片](#视频添加图片)
+  
 
-- [视频添加背景音乐](#section4265113218192)
+- 
+[视频添加背景音乐](#视频添加背景音乐)
+  
 
-- [音频格式转换和混音](#section101747111207)
+- 
+[音频格式转换和混音](#音频格式转换和混音)
+  
 
-- [视频分辨率调整](#section145221012192014)
+- 
+[视频分辨率调整](#视频分辨率调整)
+  
 
-- [视频格式转码](#section1087321362015)
+- 
+[视频格式转码](#视频格式转码)
+  
 
-- [视频裁剪](#section1554110107507)
+- 
+[视频裁剪](#视频裁剪)
+  
 
-- [视频编辑保存导出](#section18709135205117)
+- 
+[视频编辑保存导出](#视频编辑保存导出)
+  
 
  
- 
+  
 []()[]()
 #### 视频编辑预览
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 视频编辑预览是视频编辑的核心功能之一，允许用户在编辑过程中实时查看视频效果。用户可以通过拉起图库选择单个视频文件后进入编辑页，编辑页上方约70%区域为视频预览区，下方30%为编辑操作区。视频导入后自动播放，预览过程中支持播放、循环播放等操作，同时支持在视频上方叠加贴纸和文字等元素。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/nQf4jhg3QJKbBU63fTILSQ/zh-cn_image_0000002807107908.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/53LSEH8sTbyXyJUjty3J3w/zh-cn_image_0000002811006888.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 预览阶段采用解码直出+UI叠加的轻量方案，不经过IGLRenderEngine，与导出侧InSurface/OutSurface链路形成对照，从而在编辑过程中保持较低延迟。调用时序图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/LxbPebvBT5m5VDCvqdbeLA/zh-cn_image_0000002835547635.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Z5GlgHirR0WZkK2bKqnrhw/zh-cn_image_0000002839126783.png)
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 点击选择视频按钮，通过InitEditor()方法初始化编辑器。
-```typescript
+- 
+点击选择视频按钮，通过InitEditor()方法初始化编辑器。
+     
+```TypeScript
 Button() {
   Text($r('app.string.select_video'))
     .fontSize(16)
@@ -72,20 +92,20 @@ Button() {
   this.selectVideo();
 })
 ```
- 
-
-```cpp
+     
+```CPP
 static napi_value InitEditor(napi_env env, [[maybe_unused]] napi_callback_info info)
 {
     Interface::InitEditor();
     return ToJsUndefined(env);
 }
 ```
- 
- 
+  
 
-- 使用[Class(PhotoViewPicker)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-photoviewpicker)从图库中选择视频，选择视频后，将视频参数videoUri和fd通过sdk.SetVideo()传给Native侧，同步初始化VideoAsset（时长、分辨率等），供后续裁剪与导出使用。
-```typescript
+- 
+使用[Class(PhotoViewPicker)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-photoviewpicker)从图库中选择视频，选择视频后，将视频参数videoUri和fd通过sdk.SetVideo()传给Native侧，同步初始化VideoAsset（时长、分辨率等），供后续裁剪与导出使用。
+     
+```TypeScript
 async selectVideo() {
   try {
     let options: photoAccessHelper.PhotoSelectOptions = {
@@ -132,10 +152,12 @@ async selectVideo() {
   }
 }
 ```
- 
+  
 
-- 创建[自定义渲染 (XComponent)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-xcomponent-guidelines)组件，通过XComponent组件进行实时预览播放。
-```typescript
+- 
+创建[自定义渲染 (XComponent)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-xcomponent-guidelines)组件，通过XComponent组件进行实时预览播放。
+     
+```TypeScript
 XComponent({
   id: '',
   type: XComponentType.SURFACE,
@@ -174,10 +196,12 @@ XComponent({
     }
   })
 ```
- 
+  
 
-- 初始化预览引擎。
-```cpp
+- 
+初始化预览引擎。
+     
+```CPP
 VEditorStatus Editor::PreparePreviewEngine(int32_t fd)
 {
     LOGI("Editor::PreparePreviewEngine.");
@@ -197,10 +221,12 @@ VEditorStatus Editor::PreparePreviewEngine(int32_t fd)
     return VEditorStatus::STATUS_OK;
 }
 ```
- 
+  
 
-- 通过SetPreviewWindow()方法设置预览窗口并启动播放。
-```cpp
+- 
+通过SetPreviewWindow()方法设置预览窗口并启动播放。
+     
+```TypeScript
 void Editor::SetPreviewWindow(OHNativeWindow *window)
 {
     LOGI("Editor::SetPreviewWindow.");
@@ -246,16 +272,18 @@ void Editor::SetPreviewWindow(OHNativeWindow *window)
     LOGD("Editor::SetPreviewWindow Set original video duration %{public}ld.", originalDuration);
 }
 ```
- 
+  
 
-- 处理循环播放，定义previewDecoderCallback()函数，它有两个回调函数：
+- 
+处理循环播放，定义previewDecoderCallback()函数，它有两个回调函数：
+  
 
 - 第一个回调函数在每次解码器生成一个新的帧时调用，参数是pts（时间戳us）。
 
 - 第二个回调函数在解码器状态改变时调用，参数是CodecStatus。如果CodecStatus是END_OF_STREAM，表示视频流已经结束，此时会启动一个新的线程调用Editor::GetInstance().PlayFromStart()方法来重新开始播放。
 
- 
-```cpp
+     
+```CPP
 static std::shared_ptr<LambdaAVDecoderCallback> previewDecoderCallback = std::make_shared<LambdaAVDecoderCallback>(
     [](uint64_t pts) { Editor::GetInstance().OnPlay(pts); },
     [](CodecStatus status) {
@@ -265,16 +293,16 @@ static std::shared_ptr<LambdaAVDecoderCallback> previewDecoderCallback = std::ma
         }
     });
 ```
- 
+  
 处理播放器的播放事件，更新播放状态。pts是当前帧的时间戳，m_firstFrame是一个布尔变量，用于标记是否是第一帧。
- 
+  
 
 - 如果m_firstFrame为false，表示这是第一帧，会创建并复制视频格式信息，并将m_firstFrame设置为true。
 
 - 检查当前帧的时间戳pts是否接近视频的结束位置。如果pts+60000大于或等于结束位置，表示视频即将结束，此时会启动一个新的线程来重新开始播放。
 
- 
-```cpp
+     
+```TypeScript
 void Editor::OnPlay(int64_t pts)
 {
     if (!m_firstFrame) {
@@ -297,40 +325,42 @@ void Editor::OnPlay(int64_t pts)
     }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 视频添加文字
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 用户点击按钮，显示文本输入面板，输入文字后点击添加按钮。文字显示在视频预览区上方，系统将文字渲染为图片，然后作为贴纸叠加到视频，支持单指移动、双指缩放与旋转，与贴纸共用手势逻辑。可叠加多段文字，按添加顺序决定层级。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/D0XwbU8wTEiu6CgJiJiRTg/zh-cn_image_0000002807107914.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/0ffwoPriRpWd002KBx2vzg/zh-cn_image_0000002811166874.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 文字在预览与导出两端采用不同渲染路径、同一数据模型的策略：预览由ArkUI直接绘制，导出前将文字栅格化为PNG图像，复用贴纸/Image资产管线进入渲染引擎合成。调用时序（预览添加）图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/x_p9FlZtR0CJQZuhxeA2nQ/zh-cn_image_0000002807107916.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/L8xWGxVtQCewKgzsmoLFEg/zh-cn_image_0000002839206795.png)
  
 导出合成的调用时序如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/cjdwSIpMSpa3IjQrElJB_A/zh-cn_image_0000002807107924.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/gUjn160lTcGHUxHtS0BkeQ/zh-cn_image_0000002811006890.png)
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 创建文字输入面板inputTextPanel，使用[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件接收用户输入的文字，点击添加按钮将文字inputText添加至TextInputCanvas画布中。
-```typescript
+- 
+创建文字输入面板inputTextPanel，使用[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件接收用户输入的文字，点击添加按钮将文字inputText添加至TextInputCanvas画布中。
+     
+```TypeScript
 @Builder
 inputTextPanel() {
   Column() {
@@ -374,8 +404,8 @@ inputTextPanel() {
   .offset({ y: 100 })
 }
 ```
- 
-```typescript
+     
+```TypeScript
 TextInputCanvas({
   inputText: this.state.inputText,
   isFinish: this.state.isFinish,
@@ -389,10 +419,12 @@ TextInputCanvas({
 }).offset({ y: -100 })
   .visibility(this.state.isShowWordPanel ? Visibility.Visible : Visibility.None);
 ```
- 
+  
 
-- 使用[Canvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-canvas)组件绘制文字，设置文字的字体大小、样式、颜色等。
-```typescript
+- 
+使用[Canvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-canvas)组件绘制文字，设置文字的字体大小、样式、颜色等。
+     
+```TypeScript
 Canvas(this.context)
   .width(this.canvasWidth)
   .height(this.canvasHeight)
@@ -400,8 +432,8 @@ Canvas(this.context)
     this.updateCanvasAndDraw();
   })
 ```
- 
-```typescript
+     
+```TypeScript
 updateCanvasAndDraw() {
   if (!this.context) {
     return;
@@ -463,10 +495,12 @@ wrapText(text: string, maxWidth: number): string[] {
   return lines;
 }
 ```
- 
+  
 
-- 使用Canvas的[toDataURL()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-canvas-canvas#todataurl6)将绘制的内容转换为图片。
-```typescript
+- 
+使用Canvas的[toDataURL()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-components-canvas-canvas#todataurl6)将绘制的内容转换为图片。
+     
+```TypeScript
 // The canvas is converted to PixelMap and saved.
 async canvasToPixelMap() {
   if (!this.context) {
@@ -491,10 +525,12 @@ async canvasToPixelMap() {
   }
 }
 ```
- 
+  
 
-- 将文字图片作为贴纸添加到视频预览界面中。
-```typescript
+- 
+将文字图片作为贴纸添加到视频预览界面中。
+     
+```TypeScript
 // Draw the sticker
 @Monitor('state.imgUri')
 buildSticker() {
@@ -515,50 +551,58 @@ buildSticker() {
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 视频添加图片
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 用户点击按钮，从图库选择单张图片作为贴纸叠加到视频上。贴纸支持单指拖动、双指缩放与旋转，用户可以添加多个贴纸，按添加顺序叠放层级。贴纸位置限制在视频可视区域内，可以删除不需要的贴纸。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/IaEmFwcLRjq8k4a9LYEDzw/zh-cn_image_0000002835547633.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/cs3ynxa1RjqSk6HNjjNfSg/zh-cn_image_0000002839126785.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 图片与文字共用ImageAsset数据结构与NAPI接口，预览由Image组件叠加，导出由IGLRenderEngine + ImageManager在GPU侧合成。预览添加与手势的调用时序如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/cg-YU-TfSGG2RoiKDCEoUQ/zh-cn_image_0000002807107918.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/En2JP9yrSsqcB5wRsokAPA/zh-cn_image_0000002811166876.png)
  
 导出合成调用时序如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/9PBk2pq0SQKyv7H1dptU3Q/zh-cn_image_0000002835547639.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/deOzEUT_SX6dbp3NooU-CQ/zh-cn_image_0000002839206797.png)
  
 色彩空间要求：
  
 
-- 渲染模块直接支持P3与SRGB色彩空间的图像。
+- 
+渲染模块直接支持P3与SRGB色彩空间的图像。
+  
 
-- P3图片须保证OH_NativeBuffer携带OH_COLORSPACE_DISPLAY_P3_SRGB，否则需预先转换。
+- 
+P3图片须保证OH_NativeBuffer携带OH_COLORSPACE_DISPLAY_P3_SRGB，否则需预先转换。
+  
 
-- 图像输出会统一转换到与视频一致的色彩格式（BT.709 Limited Range）。
+- 
+图像输出会统一转换到与视频一致的色彩格式（BT.709 Limited Range）。
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 点击按钮拉起图库，选择单张图片。
-```typescript
+- 
+点击按钮拉起图库，选择单张图片。
+     
+```TypeScript
 // Select the stickers
 selectImage() {
   if (this.state.isExporting) {
@@ -590,10 +634,12 @@ selectImage() {
   }
 }
 ```
- 
+  
 
-- 获取到图片的uri、fd后，通过AddImage()方法传给后端。
-```typescript
+- 
+获取到图片的uri、fd后，通过AddImage()方法传给后端。
+     
+```TypeScript
 // Draw the sticker
 @Monitor('state.imgUri')
 buildSticker() {
@@ -614,10 +660,12 @@ buildSticker() {
   }
 }
 ```
- 
+  
 
-- C++后端添加图片，后端传回图片的长度、宽度和id。
-```cpp
+- 
+C++后端添加图片，后端传回图片的长度、宽度和id。
+     
+```CPP
 std::tuple<std::string, int32_t, int32_t> Interface::AddImage(const std::string& path, bool isPath)
 {
     LOGI("Interface::AddImage. path=%{public}s.", path.c_str());
@@ -656,10 +704,12 @@ std::tuple<std::string, int32_t, int32_t> Interface::AddImage(const std::string&
     return {imageId, image->GetHeight(), image->GetWidth()};
 }
 ```
- 
+  
 
-- 初始化贴纸信息，调用StickerManage组件打印贴纸，缩放比例初始值为100%，层级按添加顺序递增。
-```typescript
+- 
+初始化贴纸信息，调用StickerManage组件打印贴纸，缩放比例初始值为100%，层级按添加顺序递增。
+     
+```TypeScript
 // The main body of the sticker
 Image(this.sticker.uri)
   .objectFit(ImageFit.Contain)
@@ -682,10 +732,12 @@ Image(this.sticker.uri)
   .zIndex(2)
   .visibility(this.remove ? Visibility.None : Visibility.Visible)
 ```
- 
+  
 
-- 贴纸的手势操作有三个功能，移动（单指）、缩放和旋转（双指），每个手势有三种状态，start、update和end。在end状态会更新贴纸的位置、缩放和旋转角度，并传输给后端。
-```typescript
+- 
+贴纸的手势操作有三个功能，移动（单指）、缩放和旋转（双指），每个手势有三种状态，start、update和end。在end状态会更新贴纸的位置、缩放和旋转角度，并传输给后端。
+     
+```TypeScript
 @Extend(Image)
 function stickerGestureGroup(stickerManage: StickerManage) {
   .gesture(GestureGroup(GestureMode.Exclusive,
@@ -741,10 +793,12 @@ function stickerGestureGroup(stickerManage: StickerManage) {
   ))
 }
 ```
- 
+  
 
-- 使用deleteSticker()方法，通过贴纸的id删除指定的贴纸。
-```typescript
+- 
+使用deleteSticker()方法，通过贴纸的id删除指定的贴纸。
+     
+```TypeScript
 // Delete the specified sticker
 deleteSticker(id: string) {
   if (this.state.isExporting) {
@@ -757,22 +811,22 @@ deleteSticker(id: string) {
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 视频添加背景音乐
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 在短视频编辑场景中，用户通常希望对视频的音频进行灵活控制：一方面可以选择保留或移除视频原声，另一方面可以叠加新的背景音乐。例如，为一段旅行视频配上轻快的配乐并关闭原声，或在保留环境音的同时叠加一段舒缓的背景音乐。用户可以从音频库选择音频文件，添加后会立即播放音乐。在导出时，音乐起点会与视频裁剪点对齐，音乐时长大于视频时长时进行裁剪，小于视频时长时循环填充。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/nS2Sh3-0QxKxy_oDniKWRg/zh-cn_image_0000002806948008.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/trRe9kHUQ_Sl-julDoOvXg/zh-cn_image_0000002811006892.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -783,9 +837,13 @@ deleteSticker(id: string) {
 预览与导出采用不同的原声控制策略：
  
 
-- 预览：原声静音时仅将音频渲染器的音量设为0，解码任务继续运行。恢复原声时音频进度与画面保持同步，响应即时。
+- 
+预览：原声静音时仅将音频渲染器的音量设为0，解码任务继续运行。恢复原声时音频进度与画面保持同步，响应即时。
+  
 
-- 导出：移除原声时不启动音频解码线程，跳过原声解码，节省计算开销；同时在混音阶段标记原声数据为静音，确保不会误取。
+- 
+导出：移除原声时不启动音频解码线程，跳过原声解码，节省计算开销；同时在混音阶段标记原声数据为静音，确保不会误取。
+  
 
  
 配乐叠加
@@ -793,9 +851,13 @@ deleteSticker(id: string) {
 添加配乐时，创建独立的配乐解码引擎（仅解码音频轨，不涉及视频处理）。配乐的生命周期与预览/导出阶段紧密关联：
  
 
-- 预览：配乐解码引擎创建后立即启动解码。解码输出线程在收到EOS后自动Seek到起始位置并继续解码，实现循环播放。删除配乐时停止并销毁配乐解码引擎。
+- 
+预览：配乐解码引擎创建后立即启动解码。解码输出线程在收到EOS后自动Seek到起始位置并继续解码，实现循环播放。删除配乐时停止并销毁配乐解码引擎。
+  
 
-- 导出：配乐解码引擎在导出准备阶段创建，通过设置播放时长限制配乐解码范围，当解码位置超过视频裁剪时长时停止送帧。
+- 
+导出：配乐解码引擎在导出准备阶段创建，通过设置播放时长限制配乐解码范围，当解码位置超过视频裁剪时长时停止送帧。
+  
 
  
 数据通路
@@ -803,26 +865,32 @@ deleteSticker(id: string) {
 预览与导出阶段，音频数据走不同的输出通路：
  
 
-- 预览通路：两路音频各自通过独立的音频渲染器播放，不经过混音，最终由系统进行混音和播放。
+- 
+预览通路：两路音频各自通过独立的音频渲染器播放，不经过混音，最终由系统进行混音和播放。
+  
 
-- 导出通路：两路音频均通过回调送入格式转换与混音流程，处理后的PCM数据写入缓冲队列，供编码引擎消费。
+- 
+导出通路：两路音频均通过回调送入格式转换与混音流程，处理后的PCM数据写入缓冲队列，供编码引擎消费。
+  
 
  
 预览时序（原声控制 + 配乐叠加）如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/tCnqY-A1SKa_aNNvnTU5Xg/zh-cn_image_0000002807107912.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/OhJmhjJoSgqGsnPn62ZYZg/zh-cn_image_0000002839126787.png)
  
 导出时序（原声控制 + 配乐叠加）如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Avqj8S6wT7mlGs0I3I7WsQ/zh-cn_image_0000002835387665.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/j7tKCZCcSfSZlqj_uWPJdQ/zh-cn_image_0000002811166878.png)
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 点击按钮拉起音频库，支持选择不同音频进行替换。获取到音频uri、fd，通过sdk.SetBgAudio(audioUri, audioInfo.fd)传给后端。
-```typescript
+- 
+点击按钮拉起音频库，支持选择不同音频进行替换。获取到音频uri、fd，通过sdk.SetBgAudio(audioUri, audioInfo.fd)传给后端。
+     
+```TypeScript
 // Select audio
 async audioPicker() {
   if (this.state.isExporting) {
@@ -841,6 +909,8 @@ async audioPicker() {
         this.getAudioInfo(audioUri).then(audioInfo => {
           this.state.selectedAudio = audioInfo;
           sdk.SetBgAudio(audioUri, audioInfo.fd);
+        }).catch((err: BusinessError) => {
+          Logger.error(TAG, `Failed to set audio: ${err.code}, ${err.message}`);
         });
       }
     });
@@ -850,10 +920,12 @@ async audioPicker() {
   }
 }
 ```
- 
+  
 
-- 添加音频到预览解码引擎，C++后端设置背景音乐。
-```cpp
+- 
+添加音频到预览解码引擎，C++后端设置背景音乐。
+     
+```CPP
 void Interface::SetBgAudio(const std::string& path, int32_t fd)
 {
     LOGI("Interface::SetBgAudio. path=%{public}s.", path.c_str());
@@ -885,10 +957,12 @@ void Interface::SetBgAudio(const std::string& path, int32_t fd)
     Editor::GetInstance().TrackFd(fd);
 }
 ```
- 
+  
 
-- 通过AVDecoderEngine::AddAudio(int fd)将音乐文件添加到解码引擎中。
-```cpp
+- 
+通过AVDecoderEngine::AddAudio(int fd)将音乐文件添加到解码引擎中。
+     
+```CPP
 int32_t AVDecoderEngine::AddAudio(int fd)
 {
     musicDecoderEngine_ = std::make_shared<AVDecoderEngineImpl>(fd, std::weak_ptr<AVDecodeCallback>{}, true);
@@ -907,10 +981,12 @@ int32_t AVDecoderEngine::AddAudio(int fd)
     return AV_OK;
 }
 ```
- 
+  
 
-- 通过UnsetBgAudio()删除背景音乐。
-```cpp
+- 
+通过UnsetBgAudio()删除背景音乐。
+     
+```CPP
 void Interface::UnsetBgAudio()
 {
     LOGI("Interface::UnsetBgAudio.");
@@ -930,14 +1006,14 @@ void Interface::UnsetBgAudio()
     previewEngine->DeleteAudio(0);
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 音频格式转换和混音
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
@@ -946,16 +1022,22 @@ void Interface::UnsetBgAudio()
 具体而言，格式转换包含以下三个环节：
  
 
-- 重采样：将不同采样率的音频统一至44100Hz，使用基于多相滤波器的重采样算法，保证音频质量。
+- 
+重采样：将不同采样率的音频统一至44100Hz，使用基于多相滤波器的重采样算法，保证音频质量。
+  
 
-- 位深转换：重采样器工作在浮点域，需在重采样前后进行16-bit整数与浮点数之间的转换，并处理溢出防护。
+- 
+位深转换：重采样器工作在浮点域，需在重采样前后进行16-bit整数与浮点数之间的转换，并处理溢出防护。
+  
 
-- 声道变换：将任意声道数的音频统一为立体声（2通道），单声道复制为双声道，多声道取前两通道。
+- 
+声道变换：将任意声道数的音频统一为立体声（2通道），单声道复制为双声道，多声道取前两通道。
+  
 
  
 混音则将格式统一后的原声与配乐PCM逐采样相加，饱和截断后输出。
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -966,11 +1048,17 @@ void Interface::UnsetBgAudio()
 声道变换在解码输出回调中完成，将任意声道数的PCM数据统一为立体声（2通道），确保后续重采样与混音的输入格式一致：
  
 
-- 单声道：将每个采样复制到左右两个通道。
+- 
+单声道：将每个采样复制到左右两个通道。
+  
 
-- 立体声：直接透传，无需变换。
+- 
+立体声：直接透传，无需变换。
+  
 
-- 多声道（>=2）：取前两个通道作为左右声道，丢弃其余通道。
+- 
+多声道（>=2）：取前两个通道作为左右声道，丢弃其余通道。
+  
 
  
 重采样
@@ -978,11 +1066,17 @@ void Interface::UnsetBgAudio()
 重采样基于多相滤波器的单级重采样器实现，支持任意采样率到44100Hz的转换。流程如下：
  
 
-- 初始化：分别为视频原声和配乐创建重采样器实例，指定输入/输出采样率、通道数与质量参数。
+- 
+初始化：分别为视频原声和配乐创建重采样器实例，指定输入/输出采样率、通道数与质量参数。
+  
 
-- 采样率更新：当解码器回调通知实际采样率时，动态更新重采样器参数并重新计算输入帧长。
+- 
+采样率更新：当解码器回调通知实际采样率时，动态更新重采样器参数并重新计算输入帧长。
+  
 
-- 分块处理：每40ms的音频数据在44100Hz的采样率下，立体声通道的输出帧长为每秒3528个采样点（44100×40ms×2通道/1000）。
+- 
+分块处理：每40ms的音频数据在44100Hz的采样率下，立体声通道的输出帧长为每秒3528个采样点（44100×40ms×2通道/1000）。
+  
 
  
 位深转换
@@ -990,9 +1084,13 @@ void Interface::UnsetBgAudio()
 重采样器工作在浮点域，而解码器输出与编码器输入均为16-bit整数，因此每次重采样前后需要做位深转换：
  
 
-- 入重采样前：将16-bit整数映射到 [-1.0, 1.0] 浮点区间。
+- 
+入重采样前：将16-bit整数映射到[-1.0,1.0]浮点区间。
+  
 
-- 出重采样后：将浮点值映射回16-bit整数。映射前先将值裁剪到略小于[-1.0, 1.0]的安全区间，避免浮点精度导致溢出。
+- 
+出重采样后：将浮点值映射回16-bit整数。映射前先将值裁剪到略小于[-1.0, 1.0]的安全区间，避免浮点精度导致溢出。
+  
 
  
 混音
@@ -1000,11 +1098,17 @@ void Interface::UnsetBgAudio()
 混音在两路音频均完成重采样后执行，以编码器帧长（2048个采样点）为单位从重采样后的队列中取数据进行混合：
  
 
-- 移除原声时，仅输出配乐PCM。
+- 
+移除原声时，仅输出配乐PCM。
+  
 
-- 无配乐时，仅输出原声PCM。
+- 
+无配乐时，仅输出原声PCM。
+  
 
-- 原声与配乐并存时，逐采样相加，结果裁剪至INT16范围（饱和截断）。
+- 
+原声与配乐并存时，逐采样相加，结果裁剪至INT16范围（饱和截断）。
+  
 
  
 混音后的PCM数据写入缓冲队列，由编码引擎消费并编码为AAC（44100Hz、立体声、96kbps）后封装入MP4。
@@ -1013,22 +1117,26 @@ void Interface::UnsetBgAudio()
  
 当任一解码器完成时，等待两路均完成后执行排空：先将残留数据补零对齐后送入重采样器，再将重采样后不足一帧的剩余数据直接拼入混音队列，确保无数据丢失。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 音频数据准备，确保所有音频数据的格式一致。如果格式不一致，需要进行格式转换和重采样。
-```cpp
+- 
+音频数据准备，确保所有音频数据的格式一致。如果格式不一致，需要进行格式转换和重采样。
+     
+```CPP
 void OnAVDataReady(std::shared_ptr<PcmData> pcmData) override;
 void OnMusicDataReady(std::shared_ptr<PcmData> pcmData) override;
 void OnAVSamplingRateChanged(const int32_t samplingRate) override;
 void OnMusicSamplingRateChanged(const int32_t samplingRate) override;
 ```
- 
+  
 
-- 音频重采样处理，确保所有音频数据在时间上对齐。如果数据长度不一致，需要进行填充或裁剪。
-```cpp
+- 
+音频重采样处理，确保所有音频数据在时间上对齐。如果数据长度不一致，需要进行填充或裁剪。
+     
+```CPP
 int32_t ProResampler::Process(const float *inBuffer, uint32_t inFrameSize, float *outBuffer, uint32_t outFrameSize)
 {
     CHECK_AND_RETURN_RET_LOG(state_ != nullptr, RESAMPLER_ERR_ALLOC_FAILED,
@@ -1060,10 +1168,12 @@ int32_t ProResampler::Process(const float *inBuffer, uint32_t inFrameSize, float
     return RESAMPLER_ERR_SUCCESS;
 }
 ```
- 
+  
 
-- 通过AVDecoderEngine::MixAudioData()进行混音处理，当isAudioDataMute_为true，表示移除原声后，仅输出配乐PCM；当musicDecoderEngine_为空（nullptr），表示无配乐时，仅输出原声PCM；否则，原声与配乐并存时，逐采样相加，结果裁剪至INT16范围（饱和截断）。
-```cpp
+- 
+通过AVDecoderEngine::MixAudioData()进行混音处理，当isAudioDataMute_为true，表示移除原声后，仅输出配乐PCM；当musicDecoderEngine_为空（nullptr），表示无配乐时，仅输出原声PCM；否则，原声与配乐并存时，逐采样相加，结果裁剪至INT16范围（饱和截断）。
+     
+```CPP
 void AVDecoderEngine::MixAudioData()
 {
     while ((isAudioDataMute_ || avDataQueueAfterResample_.size() >= CODEC_FRAME_LENGTH) &&
@@ -1111,10 +1221,12 @@ void AVDecoderEngine::MixAudioData()
     }
 }
 ```
- 
+  
 
-- 通过SendAudioData()将混音后的PCM数据写入缓冲队列，由编码引擎消费并编码为AAC（44100Hz，立体声，96kbps）后封装入MP4。
-```cpp
+- 
+通过SendAudioData()将混音后的PCM数据写入缓冲队列，由编码引擎消费并编码为AAC（44100Hz，立体声，96kbps）后封装入MP4。
+     
+```CPP
 void AVDecoderEngine::SendAudioData()
 {
     while (mixDataQueue_.size() >= CODEC_FRAME_LENGTH) {
@@ -1133,20 +1245,20 @@ void AVDecoderEngine::SendAudioData()
     }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 视频分辨率调整
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 视频分辨率调整功能用于在导出视频时控制输出分辨率。视频导入阶段输入分辨率最大支持4K，导出阶段自动调整输出分辨率，不提供UI手动选择，输出分辨率固定为720P。
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -1154,59 +1266,57 @@ void AVDecoderEngine::SendAudioData()
   
 
 
- | 
-帧率
-   | 
-720p 基准码率
+ | 帧率  | 720p基准码率 
   
-  
- | 
-30 fps
-   | 
-1 Mbps
-  
+ | 30fps  | 1Mbps 
  
- | 
-60 fps
-   | 
-1.4 Mbps
-  
+ | 60fps  | 1.4Mbps 
  
- | 
-其他
-   | 
-以30fps为基准，按分辨率与帧率比例缩放，限制在0.8×~1.5×范围内
-  
+ | 其他  | 以30fps为基准，按分辨率与帧率比例缩放，限制在0.8×~1.5×范围内 
   
  
  
 调整策略
  
 
-- 读取源视频宽高，若旋转元数据为90°/270°则先交换宽高。
+- 
+读取源视频宽高，若旋转元数据为90°/270°则先交换宽高。
+  
 
-- 若min(width, height) < 720：输出分辨率 = 输入分辨率。
+- 
+若min(width,height)<720：输出分辨率=输入分辨率。
+  
 
-- 否则：短边固定为720，长边按宽高比计算，并对长边做偶数化处理（满足部分编码器对齐要求）。
+- 
+否则：短边固定为720，长边按宽高比计算，并对长边做偶数化处理（满足部分编码器对齐要求）。
+  
 
  
 渲染侧联动：
  
 
-- 通过OH_AVFormat_SetIntValue设置OH_MD_KEY_WIDTH、OH_MD_KEY_HEIGHT。
+- 
+通过OH_AVFormat_SetIntValue设置OH_MD_KEY_WIDTH、OH_MD_KEY_HEIGHT。
+  
 
-- 对编码器输入窗口执行设置缓冲区宽度和高度的操作。
+- 
+对编码器输入窗口执行设置缓冲区宽度和高度的操作。
+  
 
-- 同步调用IGLRenderEngine::SetViewParams设置视口宽高，供叠加图像坐标计算使用。
+- 
+同步调用IGLRenderEngine::SetViewParams设置视口宽高，供叠加图像坐标计算使用。
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 获取视频分辨率信息，若旋转元数据为90°/270°则先交换宽高。
-```cpp
+- 
+获取视频分辨率信息，若旋转元数据为90°/270°则先交换宽高。
+     
+```CPP
 uint32_t inputWidth;
 uint32_t inputHeight;
 if (mainVideo->GetRotation() == ROTATION_90 || mainVideo->GetRotation() == ROTATION_270) {
@@ -1218,10 +1328,12 @@ if (mainVideo->GetRotation() == ROTATION_90 || mainVideo->GetRotation() == ROTAT
 }
 LOGI("Editor::PrepareExportEngine input video width is %{public}d, height is %{public}d", inputWidth, inputHeight);
 ```
- 
+  
 
-- 判断是否需要缩放。
-```cpp
+- 
+判断是否需要缩放。
+     
+```CPP
 if (std::min(inputHeight, inputWidth) < LIMIT_PIX) {
     outputWidth = inputWidth;
     outputHeight = inputHeight;
@@ -1231,10 +1343,12 @@ if (std::min(inputHeight, inputWidth) < LIMIT_PIX) {
     LOGI("Editor::PrepareExportEngine convert resolution to 720P.");
 }
 ```
- 
+  
 
-- 若min(width, height)<720：输出分辨率 = 输入分辨率。否则：短边固定为720，长边按宽高比计算，并对长边做偶数化处理（满足部分编码器对齐要求）。
-```cpp
+- 
+若min(width, height)<720：输出分辨率 = 输入分辨率。否则：短边固定为720，长边按宽高比计算，并对长边做偶数化处理（满足部分编码器对齐要求）。
+     
+```CPP
 std::pair<uint32_t, uint32_t> ConvertToLimit(uint32_t inputWidth, uint32_t inputHeight, uint32_t limitPix)
 {
     if (inputWidth == 0 || inputHeight == 0 || limitPix == 0) {
@@ -1264,19 +1378,23 @@ std::pair<uint32_t, uint32_t> ConvertToLimit(uint32_t inputWidth, uint32_t input
     }
 }
 ```
- 
+  
 
-- 设置输出分辨率。
-```cpp
+- 
+设置输出分辨率。
+     
+```CPP
 CHECK_AND_RETURN_RET_LOG(OH_AVFormat_SetIntValue(exportFormat, OH_MD_KEY_WIDTH, static_cast<int>(outputWidth)),
                          VEditorStatus::STATUS_ERROR, "ConfigExportFormat failed");
 CHECK_AND_RETURN_RET_LOG(OH_AVFormat_SetIntValue(exportFormat, OH_MD_KEY_HEIGHT, static_cast<int>(outputHeight)),
                          VEditorStatus::STATUS_ERROR, "ConfigExportFormat failed");
 ```
- 
+  
 
-- 根据分辨率计算码率。
-```cpp
+- 
+根据分辨率计算码率。
+     
+```CPP
 VEditorStatus Editor::CalculateBitrate(int64_t& bitrate, uint32_t outputWidth, uint32_t outputHeight, double framerate)
 {
     const int pix720 = 921600;
@@ -1316,20 +1434,20 @@ VEditorStatus Editor::CalculateBitrate(int64_t& bitrate, uint32_t outputWidth, u
     return VEditorStatus::STATUS_OK;
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 视频格式转码
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 视频格式转码功能负责将原始视频转换为标准的输出格式。系统会将视频编码为H.265格式，音频编码为AAC格式，并封装为MP4格式，同时会设置合适的色彩空间、码率等参数。用户从图库导入MP4或标准流MKV视频进行编辑，若导入格式不支持，页面提示格式不支持。
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -1338,62 +1456,68 @@ VEditorStatus Editor::CalculateBitrate(int64_t& bitrate, uint32_t outputWidth, u
 输入支持：
  
 
-- 容器：MP4、MKV（标准流）。
+- 
+容器：MP4、MKV（标准流）。
+  
 
-- 视频编码：由解封装器读取轨信息，经OH_VideoDecoder_CreateByMime创建对应解码器。
+- 
+视频编码：由解封装器读取轨信息，经OH_VideoDecoder_CreateByMime创建对应解码器。
+  
 
-- HDR素材：可选经VideoProcess做HDR → SDR转换后再进入渲染。
+- 
+HDR素材：可选经VideoProcess做HDR → SDR转换后再进入渲染。
+  
 
  
 色彩空间转换（Render模块）：
   
 
 
- | 
-方向
-   | 
-说明
+ | 方向  | 说明 
   
-  
- | 
-视频输入
-   | 
-支持BT.601 / BT.709的Full Range与Limited Range四种组合（SetInVideoFormat）
-  
+ | 视频输入  | 支持BT.601 / BT.709的Full Range与Limited Range四种组合（SetInVideoFormat） 
  
- | 
-视频输出
-   | 
-渲染引擎统一输出BT.709 Limited Range
-  
+ | 视频输出  | 渲染引擎统一输出BT.709 Limited Range 
   
  
  
 旋转处理：
  
 
-- 源视频旋转元数据通过输入Surface的SET_TRANSFORM在首帧前设置，渲染引擎处理该旋转信息。
+- 
+源视频旋转元数据通过输入Surface的SET_TRANSFORM在首帧前设置，渲染引擎处理该旋转信息。
+  
 
-- 封装时OH_MD_KEY_ROTATION置为0，避免播放器二次旋转。
+- 
+封装时OH_MD_KEY_ROTATION置为0，避免播放器二次旋转。
+  
 
  
 输出规格：
  
 
-- 视频编码：HEVC。
+- 
+视频编码：HEVC。
+  
 
-- 音频编码：AAC。
+- 
+音频编码：AAC。
+  
 
-- 容器：MP4。
+- 
+容器：MP4。
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 设置视频编码参数。
-```cpp
+- 
+设置视频编码参数。
+     
+```CPP
 CHECK_AND_RETURN_RET_LOG(OH_AVFormat_Copy(exportFormat, m_inVideoFormat), VEditorStatus::STATUS_ERROR,
                          "ConfigExportFormat failed");
 CHECK_AND_RETURN_RET_LOG(OH_AVFormat_SetStringValue(exportFormat, OH_MD_KEY_CODEC_MIME, "video/hevc"),
@@ -1416,10 +1540,12 @@ CHECK_AND_RETURN_RET_LOG(OH_AVFormat_SetIntValue(exportFormat, OH_MD_KEY_TRANSFE
 CHECK_AND_RETURN_RET_LOG(OH_AVFormat_SetIntValue(exportFormat, OH_MD_KEY_RANGE_FLAG, false),
                          VEditorStatus::STATUS_ERROR, "ConfigExportFormat failed");
 ```
- 
+  
 
-- 设置音频编码参数。
-```cpp
+- 
+设置音频编码参数。
+     
+```CPP
 OH_AVFormat_SetIntValue(encodeParam.audioTrunkFormat, OH_MD_KEY_AUD_SAMPLE_RATE, DEFAULT_AUDIO_SAMPLE_RATE);
 OH_AVFormat_SetIntValue(encodeParam.audioTrunkFormat, OH_MD_KEY_AUDIO_SAMPLE_FORMAT,
                         OH_BitsPerSample::SAMPLE_S16LE);
@@ -1429,10 +1555,12 @@ OH_AVFormat_SetLongValue(encodeParam.audioTrunkFormat, OH_MD_KEY_CHANNEL_LAYOUT,
 OH_AVFormat_SetStringValue(encodeParam.audioTrunkFormat, OH_MD_KEY_CODEC_MIME, OH_AVCODEC_MIMETYPE_AUDIO_AAC);
 OH_AVFormat_SetLongValue(encodeParam.audioTrunkFormat, OH_MD_KEY_BITRATE, DEFAULT_AUDIO_BITRATE);
 ```
- 
+  
 
-- 创建编码引擎。
-```cpp
+- 
+创建编码引擎。
+     
+```CPP
 // Create decoder for export
 std::shared_ptr<IAVDecoderEngine> decoderEngine = IAVDecoderEngine::Create(fdVideo, exportDecoderCallback);
 if (!decoderEngine) {
@@ -1453,44 +1581,48 @@ if (status == AVError::AV_ERROR) {
     return VEditorStatus::STATUS_ERROR;
 }
 ```
- 
+  
 
-- 启动编码引擎。
-```cpp
+- 
+启动编码引擎。
+     
+```CPP
 status = m_encoderEngine->Start();
 if (status == AVError::AV_ERROR) {
     LOGE("Editor::Export encoder engine start failed.");
     return VEditorStatus::STATUS_ERROR;
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 视频裁剪
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 视频裁剪功能允许用户通过拖动把手来裁剪视频的时长。拖动左把手设置视频从开头裁剪的长度，拖动右把手设置从尾部裁剪的长度。预览时视频从裁剪起点到裁剪终点循环播放，导出时视频从裁剪起点导出至裁剪终点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/SsLdSnyFSFWPsmuqVh7yDA/zh-cn_image_0000002835547643.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/NlyKgm73SPa2UVIZrDFhNQ/zh-cn_image_0000002839206799.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 裁剪功能采用实时预览设计，前端通过手势拖拽事件计算视频裁剪的起始点和结束点，然后调用后端接口设置裁剪参数trimIn和trimOut。后端根据裁剪参数更新视频资产的起始位置startPos和结束位置endPos，预览时从startPos开始播放，播放至endPos时循环。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 定义视频裁剪界面的布局，包括前全局把手、中间边框和后全局把手。
-```typescript
+- 
+定义视频裁剪界面的布局，包括前全局把手、中间边框和后全局把手。
+     
+```TypeScript
 Row() {
   // Front global handle
   Row() {
@@ -1520,10 +1652,12 @@ Row() {
 .margin({ left: HANDLER_WIDTH })
 .direction(Direction.Ltr)
 ```
- 
+  
 
-- 在视频裁剪时，监听并处理手势拖拽相关的交互事件，包括拖拽开始dragStart()、拖拽中dragMoving()和拖拽结束dragEnd()。拖拽结束后，将裁剪参数curTrimInValue和curTrimOutValue通过SetTrim()传递给后端。
-```typescript
+- 
+在视频裁剪时，监听并处理手势拖拽相关的交互事件，包括拖拽开始dragStart()、拖拽中dragMoving()和拖拽结束dragEnd()。拖拽结束后，将裁剪参数curTrimInValue和curTrimOutValue通过SetTrim()传递给后端。
+     
+```TypeScript
 // Drag and drop start
 dragStart(isLeft: boolean, windowX: number) {
   sdk.Pause();
@@ -1582,10 +1716,12 @@ dragEnd() {
   this.state.curDuration = this.state.newDuration - this.state.curTrimInValue - this.state.curTrimOutValue;
 }
 ```
- 
+  
 
-- C++后端设置参数对视频进行裁剪。
-```cpp
+- 
+C++后端设置参数对视频进行裁剪。
+     
+```CPP
 void Interface::SetTrim(uint64_t trimIn, uint64_t trimOut)
 {
     LOGI("Interface::SetTrim. TrimIn %{public}lu, TrimOut %{public}lu", trimIn, trimOut);
@@ -1605,72 +1741,92 @@ void Interface::SetTrim(uint64_t trimIn, uint64_t trimOut)
     mainVideo->SetTrim(trimIn, trimOut);
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 视频编辑保存导出
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 视频编辑保存和导出功能是视频编辑器的最终输出环节。用户完成所有编辑操作后，点击"完成"按钮触发导出流程。界面显示半透明蒙层与进度条，暂停视频、原声与配乐播放，系统会将所有编辑效果（贴纸、文字、背景音乐、裁剪等）合成为一个新的视频文件，并保存到系统相册。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/g4WsBRPcTb2gsk5NSbRDGA/zh-cn_image_0000002835547645.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/a4Hc-8uCTuCilS4U5Ezt0w/zh-cn_image_0000002811006894.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 导出是预览与导出双管线中计算量最大的阶段，涉及渲染引擎、编解码引擎的创建、串联与生命周期管理。引擎创建顺序（依赖关系）如下：
  
 
-- 渲染引擎：无前置依赖，可在用户点击导出前预创建IGLRenderEngine::Create()。
+- 
+渲染引擎：无前置依赖，可在用户点击导出前预创建IGLRenderEngine::Create()。
+  
 
-- 解码引擎：需渲染引擎GetInSurface()作为视频输出窗口。
+- 
+解码引擎：需渲染引擎GetInSurface()作为视频输出窗口。
+  
 
-- 编码引擎：初始化后提供GetVideoInputWindow()作为渲染引擎输出Surface。
+- 
+编码引擎：初始化后提供GetVideoInputWindow()作为渲染引擎输出Surface。
+  
 
  
 因此PrepareExportEngine中的配置顺序为：Render（Create + SetViewParams + SetOutSurface + SetInVideoFormat）→ Encoder（Init + GetVideoInputWindow）→ Decoder（SetVideoOutputWindow + Init + AddAudio + AddImage）。调用时序（用户触发导出）如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/9rQwQTUuQOKZ8rGQTIAo8w/zh-cn_image_0000002835387659.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/lmFH3SN2SC6jGCPINFpuuQ/zh-cn_image_0000002839126789.png)
  
 调用时序（引擎预配置PrepareExportEngine）如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/d8uosRMZR4GJcJPVvW0RHA/zh-cn_image_0000002806948010.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/wZD-0bf-RkiyPR0iBNQvAg/zh-cn_image_0000002811166880.png)
  
 启动顺序： Render → Encoder → Decoder（与创建配置顺序不同，启动时先就绪下游再启动上游送帧）。
  
 进度与结束通知：
  
 
-- NAPI层Export注册napi_threadsafe_function，解码/编码回调中OnExport(pts)计算进度并回调UI（过滤 >100% 的非法值）。
+- 
+NAPI层Export注册napi_threadsafe_function，解码/编码回调中OnExport(pts)计算进度并回调UI（过滤>100%的非法值）。
+  
 
-- 导出结束由解码帧计数与编码帧计数比较判定；SendEOS须在独立线程调用，避免在编码器回调中直接调用导致死锁。
+- 
+导出结束由解码帧计数与编码帧计数比较判定；SendEOS须在独立线程调用，避免在编码器回调中直接调用导致死锁。
+  
 
-- 不裁剪直接导出时，借助解码器EOS回调辅助确定真实帧数，防止最后一帧PTS与duration不匹配导致卡死。
+- 
+不裁剪直接导出时，借助解码器EOS回调辅助确定真实帧数，防止最后一帧PTS与duration不匹配导致卡死。
+  
 
  
 文件保存：
  
 
-- 导出文件写入应用沙箱路径：cacheDir/merge_{timestamp}.mp4。
+- 
+导出文件写入应用沙箱路径：cacheDir/merge_{timestamp}.mp4。
+  
 
-- UI收到结束回调后，调用phAccessHelper的[showAssetsCreationDialog](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-photoaccesshelper#showassetscreationdialog12)推入图库（需申请[ohos.permission.WRITE_MEDIA](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all-user#ohospermissionwrite_media)权限）。
+- 
+UI收到结束回调后，调用phAccessHelper的[showAssetsCreationDialog()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-photoaccesshelper-photoaccesshelper#showassetscreationdialog12)推入图库（需申请[ohos.permission.WRITE_MEDIA](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/permissions-for-all-user#ohospermissionwrite_media)权限）。
+  
 
-- 调用sdk.DestroyEditor()释放引擎资源。
+- 
+调用sdk.DestroyEditor()释放引擎资源。
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 点击导出按钮触发导出流程，并显示导出进度exportProgress。
-```screen
+- 
+点击导出按钮触发导出流程，并显示导出进度exportProgress。
+     
+```TypeScript
 Button($r('app.string.completed'))
   .width(80)
   .height(40)
@@ -1684,8 +1840,7 @@ Button($r('app.string.completed'))
   .onClick(() => {
     this.state.exportProgress = 0;
     this.state.isExporting = true;
-    this.outputFilePath =
-      `${this.getUIContext()?.getHostContext()?.cacheDir}/merge_${new Date().getTime()}.mp4`;
+    this.outputFilePath = `${this.getUIContext()?.getHostContext()?.cacheDir}/merge_${new Date().getTime()}.mp4`;
     sdk.Export(this.outputFilePath,
       (progress: number) => {
         this.state.isExporting = true;
@@ -1698,10 +1853,10 @@ Button($r('app.string.completed'))
   })
   .enabled(!this.state.isExporting) // Exporting is currently disabled.
 ```
- 
+  
 导出过程中，显示半透明黑色背景，阻止下层交互，通过[Progress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-progress)组件展示当前导出进度。
- 
-```typescript
+     
+```TypeScript
 @Builder
 ExportMaskLayer() {
   if (this.state.isExporting) {
@@ -1741,10 +1896,12 @@ ExportMaskLayer() {
   }
 }
 ```
- 
+  
 
-- C++后端准备导出引擎。
-```cpp
+- 
+C++后端准备导出引擎。
+     
+```CPP
 VEditorStatus Editor::PrepareExportEngine(std::string savePath)
 {
     LOGI("Editor::PrepareExportEngine");
@@ -1790,10 +1947,12 @@ VEditorStatus Editor::PrepareExportEngine(std::string savePath)
     return VEditorStatus::STATUS_OK;
 }
 ```
- 
+  
 
-- 调用Editor::Export()启动导出，包括启动渲染引擎、启动编码引擎、启动解码引擎等。
-```cpp
+- 
+调用Editor::Export()启动导出，包括启动渲染引擎、启动编码引擎、启动解码引擎等。
+     
+```CPP
 VEditorStatus Editor::Export()
 {
     LOGI("Editor::Export.");
@@ -1826,10 +1985,12 @@ VEditorStatus Editor::Export()
     return StartExportEngine();
 }
 ```
- 
+  
 
-- 通知前端刷新导出的进度。同时，判断视频导出是否结束，并在满足条件时发送EOS（End of Stream）信号，停止导出引擎，并调用回调函数。
-```cpp
+- 
+通知前端刷新导出的进度。同时，判断视频导出是否结束，并在满足条件时发送EOS（End of Stream）信号，停止导出引擎，并调用回调函数。
+     
+```CPP
 void Editor::OnExport(int64_t pts)
 {
     auto mainVideo = m_timeline->GetMainVideo();
@@ -1853,10 +2014,12 @@ void Editor::OnExport(int64_t pts)
     }
 }
 ```
- 
+  
 
-- 通过showAssetsCreationDialog将视频文件保存到相册。
-```typescript
+- 
+通过showAssetsCreationDialog()将视频文件保存到相册。
+     
+```TypeScript
 // Save video
 async saveFile() {
   try {
@@ -1892,10 +2055,12 @@ async saveFile() {
   }
 }
 ```
- 
+  
 
-- 当导出流程完成时，调用DestroyEditor()释放引擎资源，删除应用沙箱目录的文件路径和对应的文件。
-```screen
+- 
+当导出流程完成时，调用DestroyEditor()释放引擎资源，删除应用沙箱目录的文件路径和对应的文件。
+      
+```TypeScript
 // Exit the program directly after the export is completed.
 private completeCallback(): CallableFunction {
   clearInterval(this.state.exportInterval);
@@ -1921,10 +2086,10 @@ private completeCallback(): CallableFunction {
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 示例代码
 

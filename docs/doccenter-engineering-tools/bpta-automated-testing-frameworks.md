@@ -27,7 +27,7 @@ UI测试框架：调用[@ohos.UiTest](https://developer.huawei.com/consumer/cn/d
  
 本文介绍了单元测试框架和UI测试框架的实现。旨在帮助开发者了解和掌握自动化测试框架的开发流程与实现细节。关键步骤如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8-e9d6bST_-mRmDthzwo_A/zh-cn_image_0000002807330238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/CCLQ_ODJSbagvUGWyDxFqw/zh-cn_image_0000002838672041.png)
  
   
 []()[]()
@@ -87,7 +87,7 @@ UI测试
   
 UI测试流程图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/nhJxylhOQtam3stYLdfHTQ/zh-cn_image_0000002835449975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/rkmz2jw5SviVnNUtqx3g_A/zh-cn_image_0000002838552027.png)
   
 
  
@@ -107,7 +107,7 @@ UI测试流程图如下：
  
 Hypium是OpenHarmony上的测试框架，提供测试用例的编写、执行及结果显示功能，用于OpenHarmony系统应用接口和应用界面的测试。使用DevEco Studio打开测试项目，并按以下方案进行配置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Cq-G2rq3Qwu-QsJQapsIWg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8vz_0IwbT6uXfLsjQCXZbA/note_3.0-zh-cn.png) 
   
 本示例使用的Hypium版本为@ohos/hypium(V1.0.24)，若开发者需使用最新版本，请查看[@ohos/hypium](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fhypium)。
   
@@ -123,7 +123,7 @@ ohpm install @ohos/hypium@1.0.24 --save-dev
 - 
 方案二：在应用工程的[oh-package.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5)文件的devDependencies中配置版本号，然后点击编辑器窗口上方的“Sync Now”同步工程，即可使用对应版本的框架功能。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/vjEXowckR2q1OSKpF1F5yQ/zh-cn_image_0000002835609951.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/omWLCKBsSJuzAbAMZl92RQ/zh-cn_image_0000002810392102.png)
  
 
   
@@ -135,7 +135,7 @@ ohpm install @ohos/hypium@1.0.24 --save-dev
   
 启动被测试页面，检查设备显示的页面是否为预期页面。流程图如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yPG3u1qxSXq2bD6K1bY2iA/zh-cn_image_0000002807170310.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Av0Nc10RRsuYXECezGTcYA/zh-cn_image_0000002810552108.png)
   
 在自动化测试中，常用[基础流程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#基础流程能力)的it定义测试用例，其参数如下：
    
@@ -285,7 +285,7 @@ it('getSwiperImages', 0, () => {
  
  数据驱动需要使用Ability能力，可参考[自定义Ability和Resources](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test#section760061533)。文件内容示例可在[运行测试用例](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-instrument-test#section14415226122419)后，在对应模块的build/{productName}/intermediates/src/ohosTest下查看。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/g2mgKySsSTe-PvT35eEPLw/zh-cn_image_0000002807330240.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hI6ujTPWTyqqlhaRDP0xNA/zh-cn_image_0000002838672049.png)
   
  定义Ability后需要在module.json5文件中补充配置字段mainElement、pages和abilities。关于字段的具体说明，请参考[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file)。
       
@@ -318,7 +318,7 @@ it('getSwiperImages', 0, () => {
 }
 ```
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/h_lT9d3PS0KUhGcXxW0Fgg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Oxztx9dsSX-LKFdRiuC9dw/note_3.0-zh-cn.png) 
   
 build/{productName}/intermediates/src/ohosTest目录下的resources不包含icon图标，需开发者自行添加。
   
@@ -510,7 +510,7 @@ it('setting', TestType.FUNCTION, async () => {
 
 自动化测试实现效果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/VK1pHND6TRqJ-rHIW8Q9cg/zh-cn_image_0000002835449977.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/1BL9sAqPQdajyXeyzJEspg/zh-cn_image_0000002810552112.gif)
  
   
 []()[]()
@@ -524,7 +524,7 @@ it('setting', TestType.FUNCTION, async () => {
  
 使用[assertInstanceOf()](https://developer.huawei.com/consumer/cn/doc/doccenter-testing/unittest-guidelines#断言能力)检验自定义数据类型，脚本运行时报错“Error in getFirstGridData, [object Object] is [object Object]not ItemData”。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/B2KksutkQwy8dmxot1BwCA/zh-cn_image_0000002835609953.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vYZef_jMToyBLe6JX8ZBwA/zh-cn_image_0000002838552021.png)
  
 可能原因
  

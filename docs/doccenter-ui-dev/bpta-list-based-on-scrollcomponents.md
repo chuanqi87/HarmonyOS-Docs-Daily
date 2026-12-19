@@ -3,7 +3,7 @@
 []()[]()  
 # 基于ScrollComponents实现长列表
  
-
+ 
 []()[]()
 #### 概述
 
@@ -14,49 +14,64 @@
 ScrollComponents作为高性能滑动解决方案，主要解决组件复用问题，支持通过少量的代码实现高性能滑动场景开发，同时开发者无需关注复用池管理和其他性能优化方案的交互细节。可以参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)快速开始章节进行安装配置与快速上手。ScrollComponents三方库提供了下列功能特性：
  
 
-- 支持List，WaterFlow，Grid 三种常见复杂页面的流畅滑动
+- 
+支持List，WaterFlow，Grid 三种常见复杂页面的流畅滑动
+  
 
-- 默认支持懒加载
+- 
+默认支持懒加载
+  
 
-- 支持组件复用，解决滑动丢帧，提升滑动性能
+- 
+支持组件复用，解决滑动丢帧，提升滑动性能
+  
 
-- 支持复用池共享，满足跨页面跨父组件复用能力
+- 
+支持复用池共享，满足跨页面跨父组件复用能力
+  
 
-- 支持预创建，减少冷启首次滑动丢帧，提升滑动性能
+- 
+支持预创建，减少冷启首次滑动丢帧，提升滑动性能
+  
 
-- 支持预加载，滑动过程提前加载数据，提升浏览体验
+- 
+支持预加载，滑动过程提前加载数据，提升浏览体验
+  
 
  
 ScrollComponents三方库基于系统[NodeAdapter](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode#nodeadapter12)、[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode)、[FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode)、[@ohos.arkui.Prefetcher (内容预取)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-prefetcher)、[Class (FrameCallback)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-framecallback)的能力，通过高效的组件复用、分帧预创建组件、动态内容预创建和懒加载等技术，实现了高性能的滑动效果。此外，它还基于FrameNode封装了系统List、WaterFlow、Grid组件，提供了一系列ViewManager，为开发者提供了多种系统滑动组件的能力，如列表项样式设置、首尾偏移量调整、滚动监听、边缘渐隐等，旨在简化开发流程的同时满足开发者的常规需求。
  
 下文将通过长列表的跨页面复用、加速首屏渲染、无限滑动、下拉刷新、上拉加载等场景，详细介绍ScrollComponents库在长列表组件中的应用。
  
- 
+  
 []()[]()
 #### 实现原理
 
- 
+  
 []()[]()
 #### [h2]关键技术
 
- 
 ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdapter、BuildNode和自定义复用池实现懒加载、组件复用、组件预创建等功能。同时，它为开发者提供了WaterFlowManager、ListManager、GridManager等视图管理组件，以支持系统滑动组件的其他各种能力。在满足开发者正常开发需求的前提下，提供高性能的滑动能力，只需传入数据源和viewManager即可快速实现懒加载和组件复用的开发，使开发者能够更加专注于业务实现。
  
 如下图所示，当节点从可视区域移除时，NodeAdapter会通知视图管理器回收组件，经NodeFactory处理后，组件最终被存入复用池。当需要创建节点时，NodeAdapter通知视图管理器开始创建，NodeFactory会从复用池请求复用节点，获取节点后经过一系列更新和组件拼接，最后由NodeAdapter将节点添加到可视区域。
  
 图1 RecyclerView整体流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Aro5eQbXTQOtZxHHjYA6bQ/zh-cn_image_0000002835546803.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/BwYdN4LmRJGY2QkQnlQ1lw/zh-cn_image_0000002838705765.png)
+ 
+  
 []()[]()
 #### [h2]开发流程
 
 
-- 创建长列表视图管理器。
-ListManager仅具备基础的视图功能。若开发者需要使用组件复用功能，需定义一个继承自ListManager的类，并实现onWillCreateItem()方法，从复用池中获取组件，以开启复用能力。具体实现可参考[复用子节点模板](#li18448145318540)。
+- 
+创建长列表视图管理器。
  
+ListManager仅具备基础的视图功能。若开发者需要使用组件复用功能，需定义一个继承自ListManager的类，并实现onWillCreateItem()方法，从复用池中获取组件，以开启复用能力。具体实现可参考复用子节点模板。
+  
 在创建视图管理器的实例对象时，defaultNodeItem属性用于指定默认的列表项模板名称，通常传入唯一标识字符串用于组件复用；context属性用于获取UI上下文，通常传入this.getUIContext()。
- 
-```screen
+       
+```TypeScript
 import { ListManager, type NodeItem, RecyclerView } from '@hadss/scroll_components';
 
 @Component
@@ -77,19 +92,20 @@ class MyListManager extends ListManager {
   }
 }
 ```
- 
-
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/9HqKJkopT5OaSzJcYIEYJw/note_3.0-zh-cn.png) 
-
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/T7tWIFEMQGajbhDuajwxXA/note_3.0-zh-cn.png) 
+  
 如果开发者希望通过ScrollComponents快速创建长列表，并利用懒加载、预创建等功能来提升滑动效率，而不涉及组件复用，那么可以直接使用ScrollComponents库中提供的ListManager来创建长列表视图管理器。具体的使用方法和配置选项，可以参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)通过ListManager实现网格视图章节。
- 
+  
 
- 
+  
 
-- ListManager初始化
+- 
+ListManager初始化
+ 
 在页面初始化时，开发者通过视图管理器的setViewStyle()接口为视图设置相应的属性。这包括设置布局与约束条件、主轴和交叉轴的方向、自定义列表样式（如内容间距、分割线、滚动条等）以及设置滚动监听。
-```screen
+       
+```TypeScript
 this.myListManager.setItemViewStyle((item, index, data: Params) => {
   item({ style: ListItemStyle.NONE })
     .width('100%')
@@ -116,17 +132,18 @@ this.myListManager.setViewStyle({ space: 10, scroller: this.listScroller })
     scrollBackward: NestedScrollMode.SELF_FIRST
   });
 ```
- 
- 
+  
 
-- 设置数据源渲染组件
-
-- 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供基于懒加载的数据增删改查功能，开发者无需担心LazyForEach的使用限制，无需定义DataSource，引入即可使用。懒加载接口可参考：基于[LazyNodeAdapter 类](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)为视图管理器提供懒加载能力。
-
-- 通过视图管理器的registerNodeItem()方法注册item子节点模板时，需要传入模板名称和子节点的@Builder构造函数。
-
-- ScrollComponents提供了视图占位组件RecyclerView，RecyclerView通过绑定视图容器实例即可渲染长列表。
-```screen
+- 
+设置数据源渲染组件
+  
+a. 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供基于懒加载的数据增删改查功能，开发者无需担心LazyForEach的使用限制，无需定义DataSource，引入即可使用。懒加载接口可参考：基于[NodeAdapter为视图管理器提供懒加载能力](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)。
+  
+b. 通过视图管理器的registerNodeItem()方法注册item子节点模板时，需要传入模板名称和子节点的@Builder构造函数。
+  
+c. ScrollComponents提供了视图占位组件RecyclerView，RecyclerView通过绑定视图容器实例即可渲染长列表。
+          
+```TypeScript
 import { ListManager, type NodeItem, RecyclerView } from '@hadss/scroll_components';
 
 @Component
@@ -169,8 +186,8 @@ function easyBlogItemContainerBuilder($$: Params): void {
   EasyBlogItem({ blogData: $$.blogData });
 }
 ```
- 
-```screen
+           
+```TypeScript
 @Observed
 export class SameItemViewModel {
   @Track public dataArray: BlogData[] = [];
@@ -187,25 +204,34 @@ export class SameItemViewModel {
   // ...
 }
 ```
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PWkkyEfvQ-ivadwLZYKHrQ/note_3.0-zh-cn.png) 
+  
 
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/VClY4Kz9T3ScGMrEsQAydg/note_3.0-zh-cn.png) 
+- 
+在注册子节点模板的方法registerNodeItem()中，目前仅支持使用全局builder函数。
+  
 
-1. 在注册子节点模板的方法registerNodeItem()中，目前仅支持使用全局builder函数。
- 
-2. 如果开发者使用this.ListView.myListManager.preCreate()来实现组件的预创建，则必须在注册节点模板之前完成此操作。
- 
+- 
+如果开发者使用this.ListView.myListManager.preCreate()来实现组件的预创建，则必须在注册节点模板之前完成此操作。
+  
 
+  
+
+  
+
+- 
+复用子节点模板
  
+开发者自定义模板后，在定义长列表视图管理器时，需要实现onWillCreateItem()接口。在此接口中，通过dequeueReusableNodeByType()获取可复用的node，以实现组件复用。同时，还需要在复用组件的aboutToReuse生命周期中更新数据。
+  
 
-- []()[]()复用子节点模板
-[]()[]()开发者自定义模板后，在定义长列表视图管理器时，需要实现onWillCreateItem()接口。在此接口中，通过dequeueReusableNodeByType()获取可复用的node，以实现组件复用。同时，还需要在复用组件的aboutToReuse生命周期中更新数据。
-
-- 列表项结构类型相同
+- 
+列表项结构类型相同
+ 
 当ListItem组件的结构相同但数据不同时，直接注册节点模板。
- 
-```screen
+       
+```TypeScript
 @Component
 struct SameItemListPage {
   myListManager: MyListManager = new MyListManager({
@@ -236,16 +262,20 @@ function easyBlogItemContainerBuilder($$: Params): void {
   EasyBlogItem({ blogData: $$.blogData });
 }
 ```
- 
+  
 
-- 列表项内子组件可拆分组合
+- 
+列表项内子组件可拆分组合
+ 
 如果复用的ListItem组件结构基本相同，但存在部分差异，例如头部和尾部组件展示相同，而中间内容可能渲染Text组件或Image组件，通常需要定义两个不同的@Builder函数来实现复用。然而，在这种场景下，ScrollComponents提供了PartReuse功能，确保组件复用的实现，只需定义一个@Builder函数。具体可参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)列表项内子组件可拆分章节。
- 
+  
 当组件即将被销毁时，会从视图容器中移除并进入item复用池。当组件即将被创建时，会从item复用池中获取item节点。如果item节点与目标节点类型存在差异，会先将差异部分，即PartReuse中的组件回收到对应的组件复用池，然后从对应的组件复用池中取出目标组件所需的差异组件，并与item节点拼接，形成目标组件，再进入视图容器中。
- 
+  
 图2 可拆分组件复用创建流程图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ZdbrPLHNSaWjmGQrPAeJ0Q/zh-cn_image_0000002806947180.png)
-```screen
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/k61hPIyCRNKA05X0V80HRQ/zh-cn_image_0000002810425846.png)
+       
+```TypeScript
 import { ListManager, type NodeItem, PartReuse, RecyclerView, } from '@hadss/scroll_components';
 
 @Component
@@ -326,24 +356,26 @@ function gridImageViewContainerBuilder($$: Params): void {
   GridImageView({ blogData: $$.blogData });
 }
 ```
- 
- 
-开发者可以参考下图所示的日志打印内容，以检验是否成功复用，“generateItem reuse” 表示复用。
- 
+  
+开发者可以参考下图所示的日志打印内容，以检验是否成功复用，“generateItem reuse”表示复用。
+  
 图3 日志效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/BTUoAHyoT_mbgz4B38Vi3g/zh-cn_image_0000002806947184.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/zGpHsUs7TKmpZQkffCXzZA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/W6TBaf8MTJeIe0qHn7NbIw/zh-cn_image_0000002810585832.png)
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/YlZ7UX4BQPOxFoPGwlMMDg/note_3.0-zh-cn.png) 
+  
 日志默认是关闭的，若需开启日志，应在ListManager的初始化方法中设置Config参数，将debug设为true。
- 
+  
 
- 
+  
 
-- 列表项结构类型不同
+- 
+列表项结构类型不同
+ 
 如果ListItem结构存在较大差异，包括布局不同、子组件数量差异大、组件类型不同等因素，导致难以直接复用同一个ListItem，则可以定义多个复用模板。
- 
-```screen
+       
+```TypeScript
 @Component
 struct DifferentItemListPage {
   myListManager: MyListManager = new MyListManager({
@@ -413,35 +445,36 @@ function hotVideoBlogItemContainerBuilder($$: Params): void {
   HotVideoBlogItem({ blogData: $$.blogData });
 }
 ```
- 
+  
+
+  
 
  
- 
-
- 
- 
+  
 []()[]()
 #### 长列表分组布局场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
- 
 在长列表中支持数据的分组展示，可以使列表结构更加清晰，便于查找，从而提高使用效率。分组列表在实际应用中非常常见，例如下图所示的联系人列表和商品分类展示列表。
  
 在分组场景中，通常会设置Group的header和footer，用于展示组内统一的头部和尾部信息。
  
 图4 商品分类列表展示效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/0Lf-rI0EQW-kbJKozaPWFA/zh-cn_image_0000002807107090.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/k2Mr9jysSi-Qb-EIKm_ZEw/zh-cn_image_0000002838585753.gif)
+ 
+  
 []()[]()
 #### [h2]开发步骤
 
- 
 
-- 定义Item复用的模板
-```screen
+- 
+定义Item复用的模板
+       
+```TypeScript
 @Builder
 function goodItemContainerBuilder($$: ParamsGoods): void {
   GoodItem({ dataModel: $$.dataModel });
@@ -496,10 +529,12 @@ struct GoodItem {
   }
 }
 ```
- 
+  
 
-- 定义ListItemGroupManager类
-```screen
+- 
+定义ListItemGroupManager类
+       
+```TypeScript
 class MyListItemGroupManager extends ListItemGroupManager {
   onWillCreateItem(_index: number, data: GoodsDataModel): NodeItem | null {
     let node: NodeItem<ParamsGoods> | null = this.dequeueReusableNodeByType('GoodItemContainer');
@@ -508,10 +543,12 @@ class MyListItemGroupManager extends ListItemGroupManager {
   }
 }
 ```
- 
+  
 
-- 定义ListManager类
-```screen
+- 
+定义ListManager类
+       
+```TypeScript
 class MyListManager extends ListManager {
   public context: UIContext;
 
@@ -539,12 +576,14 @@ class MyListManager extends ListManager {
   }
 }
 ```
- 
+  
 
-- Group的header和footer设置
-如果需要设置组头和组尾，可以通过ListItemGroupManager的headerComponent和footerComponent属性实现，并实现其对应的Builder函数。
+- 
+Group的header和footer设置
  
-```screen
+如果需要设置组头和组尾，可以通过ListItemGroupManager的headerComponent和footerComponent属性实现，并实现其对应的Builder函数。
+       
+```TypeScript
 class MyListManager extends ListManager {
   // ...
   onWillCreateItem(_index: number, data: CategoryModel): NodeItem {
@@ -583,22 +622,22 @@ function goodsFooterBuilderPublic(args: [Resource, number]): void {
   // ...
 }
 ```
- 
-
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/_YSuCXYURb-UBKTjviX8Xw/note_3.0-zh-cn.png) 
-
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ukiloVYaRMSUsbY3JzNULg/note_3.0-zh-cn.png) 
+  
 header目前支持使用headerComponent属性的写法，且goodsHeaderBuilderPublic只支持全局builder。footer的写法与header相同。
- 
+  
 对于需要将内部事件传递到Page页面的场景，可以通过在DataModel中设置一个点击回调属性来实现，并在Page页面传递Data时进行赋值。
- 
+  
 目前这种写法不支持同时设置header和footer。后续，ScrollComponents库将支持这一功能。
- 
+  
 
- 
+  
 
-- 页面实现
-```screen
+- 
+页面实现
+       
+```TypeScript
 @Component
 struct GroupLayoutListPage {
   // ...
@@ -632,31 +671,34 @@ function goodItemContainerBuilder($$: ParamsGoods): void {
   GoodItem({ dataModel: $$.dataModel });
 }
 ```
- 
+  
 
  
+  
 []()[]()
 #### 长列表跨页面复用场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 开发者可能需要在多个页面间复用List，例如在Tabs切换时。ScrollComponents提供了全局复用的能力。
  
- 
 图5 Tabs组件子页面跨页面复用效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/fyi_jKhcTYq-Q8zRAKa9QQ/zh-cn_image_0000002835386823.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/nCs_CIPpQSiX2l5YJed_Fg/zh-cn_image_0000002838705767.gif)
+ 
+  
 []()[]()
 #### [h2]开发步骤
 
- 
 
-- 定义复用池单例
-ScrollComponents默认会生成一个RecycledPool对象，通过定义复用池单例存储该pool对象，以便跨页面使用。以下单例仅做参考，开发者可根据需要自行封装。
+- 
+定义复用池单例
  
-```screen
+ScrollComponents默认会生成一个RecycledPool对象，通过定义复用池单例存储该pool对象，以便跨页面使用。以下单例仅做参考，开发者可根据需要自行封装。
+       
+```TypeScript
 import type { RecycledPool } from '@hadss/scroll_components';
 
 export class Utils {
@@ -666,24 +708,28 @@ export class Utils {
   // ...
 }
 ```
- 
+  
 
-- 复用池单例保存RecycledPool
-HMListManager提供getRecyclePool()方法可获取RecyclePool对象，然后存储到全局单例中。
+- 
+复用池单例保存RecycledPool
  
-```screen
+HMListManager提供getRecyclePool()方法可获取RecyclePool对象，然后存储到全局单例中。
+       
+```TypeScript
 if (Utils.getInstance().nodePool) {
   this.myListManager.registerRecyclePool(Utils.getInstance().nodePool!);
 } else {
   Utils.getInstance().nodePool = this.myListManager.getRecyclePool();
 }
 ```
- 
+  
 
-- 跨页面共享单例中的RecyclePool
-通过使用registerRecyclePool()接口，将全局单例中的RecyclePool注册到页面定义的List视图类对象上，实现跨页面HMRecyclerView视图的复用池共享。
+- 
+跨页面共享单例中的RecyclePool
  
-```screen
+通过使用registerRecyclePool()接口，将全局单例中的RecyclePool注册到页面定义的List视图类对象上，实现跨页面HMRecyclerView视图的复用池共享。
+       
+```TypeScript
 @Component
 struct TabsCeilingListPage {
   private tabArray: Resource[] = [
@@ -742,28 +788,30 @@ struct CustomListPage {
   }
 }
 ```
- 
+  
 
  
+  
 []()[]()
 #### 长列表加速首屏渲染场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 冷启动后首次打开长列表页面时，由于页面包含大量图片或视频等媒体资源，可能会出现白屏或白块，需要等待几秒内容才会逐渐加载出来。ScrollComponents库支持组件预创建，使用后可以在打开页面后立即看到文字和图片的骨架，从而减少卡顿。
  
- 
 图6 加速首屏渲染效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/QOqwe6ZmSkimBxwQTou76Q/zh-cn_image_0000002807107096.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/QSGkm3VjR3e8VmTG_GRrDQ/zh-cn_image_0000002810425848.gif)
+ 
+  
 []()[]()
 #### [h2]开发步骤
 
 包括注册模板和复用模板的预创建。重点：必须在注册复用模板之后使用preCreate()接口。
  
-```screen
+```TypeScript
 aboutToAppear(): void {
   // ...
   // Register a reuse template
@@ -785,76 +833,59 @@ aboutToAppear(): void {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]性能测试
 
- 
 在冷启动场景下加载相同数据的完成时延情况，通过延迟1s来模拟冷启动后的网络请求场景。
  
 @Reusable：在网络请求期间，主线程有大段空闲时间，请求结束后首屏组件的绘帧耗时较长。
  
 图7 @Reusable测试结果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/MEx4UdA5TTOQU4g0BWv0_A/zh-cn_image_0000002835386837.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/KcWg8q-4RyayWNW_6i870A/zh-cn_image_0000002810585834.png)
  
 在ScrollComponents中，网络请求期间主线程空闲时间较少，请求结束后首屏组件的绘帧耗时较短。
  
 图8 ScrollComponents测试结果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/86eIffMuQSSyPcvZfNCAiA/zh-cn_image_0000002807107088.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/WXq1fpUFQe6B3erABY63YQ/zh-cn_image_0000002838585755.png)
+ 
+表1 ScrollComponents与@Reusable性能时延数据对比
   
 
-表1 ScrollComponents与@Reusable性能时延数据对比
- |     | 
-冷启动完成时延
-   | 
-主线程空闲时间
-   | 
-首屏组件创建时间
+
+ |    | 冷启动完成时延  | 主线程空闲时间  | 首屏组件创建时间 
   
-  
- | 
-ScrollComponents
-   | 
-2.5s
-   | 
-281ms
-   | 
-223ms
-  
+ | ScrollComponents  | 2.5s  | 281ms  | 223ms 
  
- | 
-@Reusable
-   | 
-2.8s
-   | 
-998ms
-   | 
-467ms
-  
+ | @Reusable  | 2.8s  | 998ms  | 467ms 
   
  
  
 结论：ScrollComponents在冷启动场景下，完成时延优于原生@Reusable。整体完成时延优化300ms。
  
+  
 []()[]()
 #### 长列表下拉刷新场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
-下拉刷新是提升用户体验的关键功能，它既要确保数据无缝加载，又要保持流畅的交互效果。建议采用懒加载方式刷新数据，以避免媒体资源加载导致的UI渲染阻塞。实现逻辑可参考[实现下拉刷新上拉加载更多](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-refresh#示例6实现下拉刷新上拉加载更多)。
+下拉刷新是提升用户体验的关键功能，它既要确保数据无缝加载，又要保持流畅的交互效果。建议采用懒加载方式刷新数据，以避免媒体资源加载导致的UI渲染阻塞。实现逻辑可参考[示例6（实现下拉刷新上拉加载更多）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-refresh#示例6实现下拉刷新上拉加载更多)。
  
 图9 下拉刷新效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/lU-e0LSbRsGncRcFJJzw2A/zh-cn_image_0000002835546799.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/xnbzbhcuTTmEEsEZ3TgjCg/zh-cn_image_0000002838705769.gif)
  
+  
 []()[]()
 #### [h2]开发步骤
 
 可以通过Refresh组件实现页面下拉操作，并绑定显示刷新Loading动效的容器组件，以达到下拉加载的效果。之后，使用onRefreshing回调重新设置数据，模拟刷新数据的操作。
  
-```screen
+```TypeScript
 @Component
 struct DifferentItemListPage {
   myListManager: MyListManager = new MyListManager({
@@ -892,8 +923,7 @@ struct DifferentItemListPage {
 }
 ```
  
- 
-```screen
+```TypeScript
 @Observed
 export class DifferentItemViewModel {
   @Track public dataArray: BlogData[] = [];
@@ -917,25 +947,27 @@ export class DifferentItemViewModel {
 }
 ```
  
+  
 []()[]()
 #### 长列表上拉加载场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
- 
 在开发涉及大量数据的长列表页面时，需要通过分页请求来加载数据。结合ScrollComponents提供的懒加载功能，可以实现加载更多数据的效果。
  
 图10 上拉加载效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Xqq5U9GNQq21aRFF9sPl9Q/zh-cn_image_0000002835546807.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/SjvLBiWZQM2C6eGxSgMk0w/zh-cn_image_0000002810425850.gif)
+ 
+  
 []()[]()
 #### [h2]开发步骤
 
 可以通过Refresh组件实现页面上拉操作，并绑定显示刷新Loading动效的容器组件，以达到上拉加载的效果。之后，使用onReachEnd回调来新增数据，模拟加载数据的操作。
  
-```screen
+```TypeScript
 @Component
 struct DifferentItemListPage {
   myListManager: MyListManager = new MyListManager({
@@ -996,8 +1028,7 @@ struct DifferentItemListPage {
 }
 ```
  
- 
-```screen
+```TypeScript
 @Observed
 export class DifferentItemViewModel {
   // ...
@@ -1026,36 +1057,45 @@ export class DifferentItemViewModel {
 }
 ```
  
+  
 []()[]()
 #### 长列表无限滑动场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
- 
 为了解决手动上拉加载操作的繁琐问题，在即将下滑到最底端时，提前触发新数据的加载，并将其显示在长列表的最底部，从而实现无限滑动的效果。
  
 
-- 痛点问题：当长列表页面包含大量图片或视频时，下滑至列表底部后快速继续下滑可能会导致“滑动白块”现象。特别是在用户使用大量在线数据的情况下，弱网环境和快速滑动会使滑动过程中的白块现象更加明显。
+- 
+痛点问题：当长列表页面包含大量图片或视频时，下滑至列表底部后快速继续下滑可能会导致“滑动白块”现象。特别是在用户使用大量在线数据的情况下，弱网环境和快速滑动会使滑动过程中的白块现象更加明显。
+  
 
-- 解决方案：为了减少滑动过程中的白块和页面数据加载的等待时间，ScrollComponents内置了内容预取功能Prefetcher，支持根据网络状态动态自适应。通过提前下载图片或资源，确保在需要时能够立即显示，从而减少白块的出现。
+- 
+解决方案：为了减少滑动过程中的白块和页面数据加载的等待时间，ScrollComponents内置了内容预取功能Prefetcher，支持根据网络状态动态自适应。通过提前下载图片或资源，确保在需要时能够立即显示，从而减少白块的出现。
+  
 
-- 适用场景：动态预加载特别适用于数据请求耗时较长的场景，例如滑动列表中包含大量图片资源。
+- 
+适用场景：动态预加载特别适用于数据请求耗时较长的场景，例如滑动列表中包含大量图片资源。
+  
 
  
 以下介绍具体的使用：
  
 图11 无限滑动效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/U4ov_jZXRtmmvylG5pTu5g/zh-cn_image_0000002835546811.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/5EnCH35jSneW4fOY_N44QQ/zh-cn_image_0000002810585836.gif)
+ 
+  
 []()[]()
 #### [h2]开发步骤
 
- 
 
-- 修改数据体参数，增加位图
-```screen
+- 
+修改数据体参数，增加位图
+       
+```TypeScript
 @Observed
 class ObservedArray<T> extends Array<T> {
 }
@@ -1073,10 +1113,12 @@ export class BlogData {
   public imagePixelMapArray: ObservedArray<ImagePixelMap> = [];
 }
 ```
- 
+  
 
-- 实现fetchCallback()和cancelCallback()方法
-```screen
+- 
+实现fetchCallback()和cancelCallback()方法
+       
+```TypeScript
 public fetchCallback: (item: ESObject, fetchId: number) => Promise<void> = (item: ESObject, fetchId: number) => {
   /*
    * Simulate a simple pre-loading scenario ,This is where you can migrate the preloaded scenarios for your project
@@ -1151,10 +1193,12 @@ public cancelCallback: (fetchId: number) => void = (fetchId: number): void => {
   this.fetchesMore.delete(fetchId);
 };
 ```
- 
+  
 
-- 创建组件实例时，注册fetch和cancel方法到视图管理器
-```screen
+- 
+创建组件实例时，注册fetch和cancel方法到视图管理器
+       
+```TypeScript
 aboutToAppear(): void {
   this.initView();
   // Register a preload function callback
@@ -1162,21 +1206,23 @@ aboutToAppear(): void {
   // ...
 }
 ```
- 
-```screen
+       
+```TypeScript
 public registerPrefetch(): void {
   this.myListManager?.registerFetchCallback(this.fetchCallback);
   this.myListManager?.registerCancelCallback(this.cancelCallback);
 }
 ```
- 
+  
 
-- 监听滑动组件子组件变化事件
-```screen
+- 
+监听滑动组件子组件变化事件
+       
+```TypeScript
 @Component
 struct CombineItemListPage {
   // ...
-  public initView(): void {
+  initView() {
     this.myListManager.setViewStyle({ space: 10, scroller: this.scroller })
     // ...
       .onScrollIndex((start: number, end: number) => {
@@ -1188,15 +1234,17 @@ struct CombineItemListPage {
         if (end > 0) {
           this.myListManager.visibleAreaChanged(start, end);
         }
-      });
+      })
   }
   // ...
 }
 ```
- 
+  
 
-- 自定义Image组件，双向绑定数据
-```screen
+- 
+自定义Image组件，双向绑定数据
+       
+```TypeScript
 @Component
 struct GridImageView {
   @State blogData: BlogData = new BlogData();
@@ -1235,28 +1283,32 @@ struct ObservedImage {
   }
 }
 ```
- 
+  
 
  
+  
 []()[]()
 #### 长列表侧滑删除场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 侧滑菜单在许多应用中十分常见。例如，在通讯类应用中，通常会为消息列表提供侧滑删除功能，即用户可以通过向左滑动列表中的某一项，然后点击删除按钮来删除消息。
  
 图12 侧滑删除效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Iayx-ceHTRGjy6cjkzBDqg/zh-cn_image_0000002835386829.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/oc4AH0bBQPa1d1jX2ChjfA/zh-cn_image_0000002838585757.gif)
  
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 标准列表侧滑删除
-```screen
+- 
+标准列表侧滑删除
+       
+```TypeScript
 @Component
 struct SameItemListPage {
   // ...
@@ -1341,12 +1393,14 @@ struct SameItemListPage {
   }
 }
 ```
- 
+  
 
-- 分组列表侧滑删除
-目前ListItemGroupManage是写在ListManager内部的，侧滑组件groupManager.setItemViewStyle()需要在ListManager.onWillCreateItem()内部设置。
+- 
+分组列表侧滑删除
  
-```screen
+目前ListItemGroupManage是写在ListManager内部的，侧滑组件groupManager.setItemViewStyle()需要在ListManager.onWillCreateItem()内部设置。
+       
+```TypeScript
 class MyListManager extends ListManager {
   // ...
   onWillCreateItem(_index: number, data: CategoryModel): NodeItem {
@@ -1392,39 +1446,38 @@ function groupItemActionEndBuilder(args: [number, GoodsDataModel, ListItemGroupM
   // ...
 }
 ```
- 
-
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/82xCQcvkTjCZ1Cy4ocRxww/note_3.0-zh-cn.png) 
-
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/vo67S9jlRJ-vsrdwlbIOdA/note_3.0-zh-cn.png) 
+  
 swipeAction目前仅支持builderComponent属性的写法，且GroupItemActionEnd只能是全局builder。end和start的写法相同。
- 
+  
 对于需要将内部事件传递到Page页面的场景，可以通过在DataModel中设置一个点击回调属性来实现，并在Page页面进行数据传递时赋值。
- 
+  
+
+  
 
  
-
- 
- 
+  
 []()[]()
 #### 长列表多类型列表项场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 List组件作为整个首页长列表的容器，通过ListItem对不同模块进行视图界面的定制，常用于门户首页、商城首页等多类型视图展示的列表信息流场景。多类型列表项场景（List+ListHeaderView）参考：[多类型列表项场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-list-flow#多类型列表项场景)。
  
 图13 ListHeaderView滑动效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/7XRaOwiORjOmkyu34-yOTA/zh-cn_image_0000002835546801.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/8qEsNu3MRSySG0ORid7k6g/zh-cn_image_0000002838705771.gif)
  
+  
 []()[]()
 #### [h2]开发步骤
 
 通过Scroll内部包含HeaderView+RecyclerView的方式实现，并通过nestedScroll()接口设置RecyclerView的嵌套滚动方式，来达到上图所示的效果。
  
-```screen
+```TypeScript
 @Component
 struct GroupLayoutListPage {
   // ...
@@ -1482,34 +1535,37 @@ export function listHeaderViewBuilder() {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/zaIfS1iRQaq-efaavyKZiA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/kEj9rs9KQSWBUyQRgiyITw/note_3.0-zh-cn.png) 
+ 
 在ArkUI中，可通过List内部包含HeaderView+ForEach实现。HeaderView支持添加多种类型组件以实现与List同步滑动的效果，ForEach展示具体的Item。
- 
+  
 ScrollComponents中采用了FrameNode实现并自动管理数据源，可通过Scroll内部包含HeaderView+RecyclerView的方式实现。
- 
+  
 
  
- 
+  
 []()[]()
 #### 长列表Tabs吸顶场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长列表Tabs吸顶功能参考：[Tabs吸顶场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-list-flow#tabs吸顶场景)
  
 图14 Tabs的TabBar吸顶效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/8-aovmO-R3unn8DiFcHy1w/zh-cn_image_0000002835386831.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/oLRm7XOZTs6dK9Bf4amPmw/zh-cn_image_0000002810425852.gif)
  
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 实现Tabs组件TabContent骨架
-```screen
+- 
+实现Tabs组件TabContent骨架
+       
+```TypeScript
 @Component
 struct TabsCeilingListPage {
   // ...
@@ -1537,10 +1593,12 @@ struct TabsCeilingListPage {
   }
 }
 ```
- 
+  
 
-- RecyclerView实现TabContent内部List页面
-```screen
+- 
+RecyclerView实现TabContent内部List页面
+       
+```TypeScript
 @Component
 struct CustomListPage {
   // ...
@@ -1569,10 +1627,12 @@ function customListItemContainerBuilder($$: ParamsItemData): void {
   CustomListItem({ itemData: $$.itemData });
 }
 ```
- 
+  
 
-- 设置嵌套滚动模式
-```screen
+- 
+设置嵌套滚动模式
+       
+```TypeScript
 @Component
 struct CustomListPage {
   // ...
@@ -1590,10 +1650,12 @@ struct CustomListPage {
   // ...
 }
 ```
- 
+  
 
-- 设置List组件的高度在滑动到顶部时漏出Tabs组件
-```screen
+- 
+设置List组件的高度在滑动到顶部时漏出Tabs组件
+       
+```TypeScript
 @Component
 struct TabsCeilingListPage {
   // ...
@@ -1611,22 +1673,22 @@ struct TabsCeilingListPage {
   }
 }
 ```
- 
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/NmTfnJRhQIaCE5PxB4WnHA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/x48NZRZrS-aQm8Uf2R7izg/note_3.0-zh-cn.png) 
+ 
 存在的问题：当Tabs设置为吸顶时，nestedScroll属性设置不生效。
- 
+  
 解决方案：RecyclerView内部默认使用.layoutWeight(1)自动填充高度，需在最外层添加一个布局组件，并设置其高度为.height(calc(100% - 50vp))，以正确设置RecyclerView的高度。
- 
+  
 
  
- 
+  
 []()[]()
 #### 分组吸顶场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
@@ -1635,15 +1697,18 @@ struct TabsCeilingListPage {
 本案例实现商品分类选择页面列表头部分类吸顶效果，如下图所示。
  
 图15 分组布局组头吸顶效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/J-L6gbvGTKydiNU--ZRIMw/zh-cn_image_0000002835386839.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/xzLWHmT1Siyks5ynNHGooQ/zh-cn_image_0000002810585838.gif)
  
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 实现商品分类页面的分组展示
-```screen
+- 
+实现商品分类页面的分组展示
+       
+```TypeScript
 class MyListManager extends ListManager {
   // ...
 }
@@ -1694,10 +1759,12 @@ function goodItemContainerBuilder($$: ParamsGoods): void {
   GoodItem({ dataModel: $$.dataModel });
 }
 ```
- 
+  
 
-- 设置吸顶属性
-```screen
+- 
+设置吸顶属性
+       
+```TypeScript
 initView(): void {
   // ...
   this.myListManager.setViewStyle({ space: 10, scroller: this.goodsListScroller })
@@ -1706,14 +1773,14 @@ initView(): void {
     // ...
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 长列表二级联动场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
@@ -1722,16 +1789,18 @@ initView(): void {
 本场景以商品分类列表页面为例，分别使用List组件展示左侧分类导航和右侧导航内容。进入页面后，点击左侧分类导航，右侧将展示对应的分类详情列表数据；滑动右侧列表内容时，列表标题将吸顶显示，同时左侧对应的导航内容高亮显示。
  
 图16 长列表二级联动效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Weli0Io7QsuIabt6o_jgGg/zh-cn_image_0000002806947186.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/pUG9doRZRsa91nGf-sqdZw/zh-cn_image_0000002838585759.gif)
  
+  
 []()[]()
 #### [h2]开发步骤
 
- 
 
-- 通过List组件构建左侧分类导航数据
-```screen
+- 
+通过List组件构建左侧分类导航数据
+       
+```TypeScript
 List({ scroller: this.categoryScroller }) {
   ForEach(this.myViewModel.categoryList, (item: CategoryModel, index: number) => {
     ListItem() {
@@ -1741,10 +1810,12 @@ List({ scroller: this.categoryScroller }) {
   }, (item: CategoryModel) => JSON.stringify(item.titleName));
 }
 ```
- 
+  
 
-- 通过RecyclerView构建右侧分类内容数据，以及Item复用相关代码
-```screen
+- 
+通过RecyclerView构建右侧分类内容数据，以及Item复用相关代码
+       
+```TypeScript
 class MyListManager extends ListManager {
   // ...
 }
@@ -1777,10 +1848,12 @@ struct GroupLayoutListPage {
   }
 }
 ```
- 
+  
 
-- 为左侧导航列表添加点击事件，为右侧分类详情列表添加[onScrollIndex()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#onscrollindex)事件，并调用自定义的listChange方法。在listChange方法内部，根据isGoods变量的值，调用相应列表控制器的[scrollToIndex()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolltoindex)方法，以实现导航列表和分类详情数据的联动效果。
-```screen
+- 
+为左侧导航列表添加点击事件，为右侧分类详情列表添加[onScrollIndex()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list#onscrollindex)事件，并调用自定义的listChange方法。在listChange方法内部，根据isGoods变量的值，调用相应列表控制器的[scrollToIndex()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll#scrolltoindex)方法，以实现导航列表和分类详情数据的联动效果。
+       
+```TypeScript
 List({ scroller: this.categoryScroller }) {
   ForEach(this.myViewModel.categoryList, (item: CategoryModel, index: number) => {
     ListItem() {
@@ -1791,8 +1864,8 @@ List({ scroller: this.categoryScroller }) {
   }, (item: CategoryModel) => JSON.stringify(item.titleName));
 }
 ```
- 
-```screen
+       
+```TypeScript
 initView(): void {
   // ...
   this.myListManager.setViewStyle({ space: 10, scroller: this.goodsListScroller })
@@ -1815,28 +1888,30 @@ public listChange(index: number, isGoods: boolean): void {
   }
 }
 ```
- 
+  
 
  
+  
 []()[]()
 #### 长列表动态切换列数场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 当设备在横屏和竖屏之间切换，或折叠屏在小屏、中屏和大屏状态之间切换时，长列表的显示列数将根据当前屏幕宽度进行调整，以展示更合适大小的Item。
  
 图17 动态切换列数效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/iXnGPot0R7e47CmQxZe2Hg/zh-cn_image_0000002807107092.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/3-Y7VYjWSeaJewiWtwPnyw/zh-cn_image_0000002838705773.gif)
  
+  
 []()[]()
 #### [h2]开发步骤
 
 首先，设置页面可自由旋转，然后监听屏幕尺寸的变化。当发现宽度大于高度时，设置为2列。
  
-```screen
+```TypeScript
 @Component
 struct SameItemListPage {
   // ...
@@ -1882,40 +1957,41 @@ struct SameItemListPage {
 }
 ```
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Dlc7CAiRTXei0c4DjwFWvg/note_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/3Tcu9pVnT96VAX1rUunusQ/note_3.0-zh-cn.png) 
-
 在Item高度一致的情况下，推荐使用动态改变列数的场景。当Item大小不一致时，动态设置显示的列数，当前行的高度将以最高的Item为准，这可能导致部分空白区域的出现。此时，需要开发者自行选择合适的布局方案。
- 
+  
 目前不支持使用@State属性对List的属性进行双向绑定，需通过this.myListManager.setViewStyle().xxxx的格式进行设置。
- 
+  
 
  
+  
 []()[]()
 #### 设置边缘渐隐场景
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 通过设置[fadingEdge](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scrollable-common#fadingedge14)属性来实现边缘渐隐效果，效果如图所示。
  
 图18 边缘渐隐效果图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/GKZDTPTeTT-6lBvRuvnJOQ/zh-cn_image_0000002806947182.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-VtPtxhmT9mt6bJIhGsSQQ/zh-cn_image_0000002810425854.gif)
  
+  
 []()[]()
 #### [h2]开发步骤
 
 可以直接在setViewStyle()接口中设置渐隐效果。
  
-```screen
+```TypeScript
 this.myListManager.setViewStyle({ space: 10, scroller: this.listScroller })
 // ...
   .fadingEdge(true, { fadingEdgeLength: LengthMetrics.vp(80) })
 ```
  
- 
+  
 []()[]()
 #### 示例代码
 

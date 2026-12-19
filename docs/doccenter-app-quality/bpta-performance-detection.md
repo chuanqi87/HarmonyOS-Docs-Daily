@@ -15,7 +15,7 @@
  
 本文将介绍调优的方法和常用工具，帮助开发者更好地分析和解决应用程序中的性能问题，提升用户体验，实现应用程序的高效稳定运行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/VXGibfT8QNGc2WwkSqUSCQ/zh-cn_image_0000002835942555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/riElqMFcTCu5p1yPyyKRxg/zh-cn_image_0000002838671517.png)
  
 性能调优贯穿于HarmonyOS应用开发的整个生命周期中，开发前有性能最佳实践和指南等赋能套件让开发者快速上手学习，开发过程中有性能工具开发套件覆盖应用开发各阶段，应用开发完成上架后有专业的性能测试工具检查测试应用性能指标。目前DevEco Studio主要集成了四种性能工具，在不同的开发阶段各有侧重，主要分为性能问题检测类工具和性能问题分析类工具。本文重点介绍使用性能问题检测类工具来检测应用性能问题。
  
@@ -35,7 +35,7 @@
  
 在已打开的代码编辑器窗口单击右键点击Code Linter，或在工程管理窗口中鼠标选中单个或多个工程文件/目录，右键选择Code Linter > Full Linter执行代码全量检查。如图所示输入@performance，过滤性能检查结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8SNy3JKXSEyOHGEE_zMgnQ/zh-cn_image_0000002807502562.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/zdoq3Gz_RYCJUw_fjkC0cA/zh-cn_image_0000002838551517.png)
  
 详细使用指导见：
  
@@ -45,7 +45,7 @@
  
 [性能规则@performance](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-performance)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/S29WwaGDS_eG7LJrgwCMOg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/kxSReAfWT7md0nLQZg5r8w/note_3.0-zh-cn.png) 
  
 
 - 
@@ -75,7 +75,7 @@
  
 启动DevEco Studio，连接设备，打开应用，依次执行以下操作：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/KTDBW0lNT5qisecJps8MiQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ZiGThN8ESbidlMJPkxjH3Q/note_3.0-zh-cn.png) 
  
 在使用AppAnalyzer工具前，请确保完成以下准备工作：
   
@@ -87,7 +87,7 @@
   
 4、将编译模式Build Mode设置为release。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/5S08vIcoSS2yVkIqc7MVeA/zh-cn_image_0000002807782554.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/wP_57D3-QpGlckV-B9SRuQ/zh-cn_image_0000002810391594.png)
   
 
  
@@ -95,43 +95,43 @@
 - 
 点击菜单栏Tools，选择AppAnalyzer进入AppAnalyzer页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/GoeZCsimShG_h5Ssdr-WKQ/zh-cn_image_0000002835662555.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/JJof6_g9TjOwB7y64sfyAQ/zh-cn_image_0000002838551513.png)
   
 
 - 
 在AppAnalyzer页面，默认选择场景化体检。以页面间转场场景为例，点击“手动性能页面间转场体检”即可进入体检界面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/r70LfCsQRrCIuDsA8IcPjw/zh-cn_image_0000002835942557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/vvBwSN0WRPa8Ro5r4w-ltg/zh-cn_image_0000002838551523.png)
   
 
 - 
 在准备体检时，开发者需要保持手机解锁状态，待被检测应用自动安装并运行后，即表示准备完成。然后操作手机至检测页面，点击开始按钮开始体检。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/xjdFOkHOTPGCyDC6hCMvcA/zh-cn_image_0000002807502564.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BL-6IRPJRlWR8qmYzPRxTg/zh-cn_image_0000002810391586.png)
   
 
 - 
 等待界面出现“体检中，请操作手机”时，开始操作手机，等待体检工具录制和分析。操作完成后，可以点击结束按钮结束体检。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/cDMD9ajmQtyNBphTCzFO1g/zh-cn_image_0000002807782556.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/y5zzCfmTS-ycRvUPunCQQw/zh-cn_image_0000002838551519.png)
   
 
 - 
 等待体检工具生成报告。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/UmLQwYwpQ-m6WSmmKV_5lg/zh-cn_image_0000002835662557.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/GYaDX9HAR6iMkWIAGIWmXA/zh-cn_image_0000002838671527.png)
   
 
 - 
 查看检测结果报告，点击展开检测报告中的“页面间转场”，如果体检不为满分100，点击展开体检检测结果，若显示诊断异常（如下图中出现黄色、红色警告），则表示存在页面间转场的性能问题。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/AhMYBBTiR4e0N7-ymPNy0Q/zh-cn_image_0000002835942559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/PHC7LR70QbSy8ziKyHFwhQ/zh-cn_image_0000002810391592.png)
   
 
 - 
 检测存在故障时，开发者可通过点击“可能故障原因”，查看详细测试结果及优化建议。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-SYR5GOwTEKAxKyiha4-Yg/zh-cn_image_0000002807502566.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/kMhxrK-yRtOmsLR2Q9ogyg/zh-cn_image_0000002810391596.png)
   
 
  
@@ -151,7 +151,7 @@
  
 图1 Testing测试报告导入体检工具分析流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/FHpNuPKLR5CDy0NpyLw6uQ/zh-cn_image_0000002807782558.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/lxh1j7UnQ4ai08MmsmUa9A/zh-cn_image_0000002810391590.png)
  
 Testing测试报告导入体检工具分析的过程主要包括以下步骤。
  
@@ -161,19 +161,19 @@ DevEco Testing测试
   
 使用DevEco Testing进行场景化性能测试，支持编写测试脚本和自定义测试场景对应用性能进行评估。具体使用方法和指导请见：[场景化性能测试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V13/perf-testing-V13#section12324184817324)。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/jxM4Fr0hRp2OJKOy1NCNcA/zh-cn_image_0000002835662559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/TQu7PoPFQ5qWjn95wDFF2w/zh-cn_image_0000002810391584.png)
   
 查看测试结果
   
 根据DevEco Testing检测结果，查看是否存在页面间转场等场景不达标的问题。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Y0C-x22QRImLZYnCTiMjuw/zh-cn_image_0000002835942561.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7JHWqJbKQYK5aS6kxKefzA/zh-cn_image_0000002810551588.png)
   
 获取测试报告
   
 点击导出IDE体检文件按钮，跳转至报告文件本地路径，获取DevEco Testing体检测试报告。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/0PyJFr3yRseDOrRe9l5feQ/zh-cn_image_0000002807502568.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/n_et3zB0RNCcvuaZTlJfAg/zh-cn_image_0000002838551521.png)
   
 
 - 
@@ -181,17 +181,17 @@ DevEco Testing测试
   
 通过DevEco Testing发现问题后，为深入分析问题，可将获取的体检报告导入体检工具AppAnalyzer进行具体定位和优化。打开DevEco Studio，点击AppAnalyzer图标进入AppAnalyzer页面，随后点击“体检历史”按钮，跳转至历史记录页面。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/M9XysyoBQTCFOy5WUcFJMw/zh-cn_image_0000002807782560.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/2bdHXIH4SbejAIHPdsbecQ/zh-cn_image_0000002838551511.png)
   
 点击“导入报告”，即可将Testing测试诊断出的体检文件导入体检工具进行解析。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/8oWGyCmKRR-WU20Bvglpgg/zh-cn_image_0000002835662561.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GSuOsPVCSf6D25HM0GduLQ/zh-cn_image_0000002838671519.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/CuUtlHTrTieWQx56-57vKQ/zh-cn_image_0000002835942563.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Pw9Vu6nKQ_2mfo4ZT7fMOA/zh-cn_image_0000002810551586.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4WHsMkkOTr6DzKIaNNKnAw/zh-cn_image_0000002807502570.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kxIJU01WS0CANIf4TEKnwA/zh-cn_image_0000002838671521.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/QF9qgEN3R9OcagpCoDpa3w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/n4kHuYU3QKuv0JzIZDImYg/note_3.0-zh-cn.png) 
  
 检测报告导入前注意事项：
   

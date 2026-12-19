@@ -1,9 +1,9 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-mobile-payment)
 
 []()[]()  
-# 多设备移动支付界面 
+# 多设备移动支付界面
  
-
+ 
 []()[]()
 #### 概述
 
@@ -13,56 +13,66 @@
  
 目前该应用已适配设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/NURSLdZ4Swun0JY7seS5-g/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/KH_SJHr7T1S8W5kg-12XQA/note_3.0-zh-cn.png) 
+ 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
- 
+  
 
- 
  
 下文将从UX设计、工程管理、页面开发三个方面，系统介绍移动支付应用在实际开发中的最佳实践，为开发者提供可借鉴的实现思路。
  
 
-- [UX设计](#section329281918912)：介绍移动支付应用的交互逻辑和通用设计要点，可供同类移动支付应用开发者直接参考复用。
+- 
+[UX设计](#ux设计)：介绍移动支付应用的交互逻辑和通用设计要点，可供同类移动支付应用开发者直接参考复用。
+  
 
-- [工程管理](#section197441250917)：基于分层架构搭建“一多”应用代码工程，以清晰的目录结构明确各层逻辑，同时针对移动支付业务场景提供适配的工程配置方案。
+- 
+[工程管理](#工程管理)：基于分层架构搭建“一多”应用代码工程，以清晰的目录结构明确各层逻辑，同时针对移动支付业务场景提供适配的工程配置方案。
+  
 
-- [移动端页面](#section189941330999)、[电脑端页面](#section188167341083)和[智能穿戴端页面](#section188882391398)：按照实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端、智能穿戴端页面在窗口适配、页面开发、功能开发等环节的设计思路与具体实现方法。
+- 
+[移动端页面](#移动端页面)、[电脑端页面](#电脑端页面)和[智能穿戴端页面](#智能穿戴端页面)：按照实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端、智能穿戴端页面在窗口适配、页面开发、功能开发等环节的设计思路与具体实现方法。
+  
 
  
+  
 []()[]()
 #### UX设计
 
 移动支付应用的UX设计可参考[移动支付类](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/mobile-payment-0000001957421613)多设备响应式设计指南，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/oQl9uocESGWhYA9wTfoSug/zh-cn_image_0000002807107546.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/Rzv03ldaStSypGfUPcz4xg/zh-cn_image_0000002838651613.png)
  
-
- 
- 
+  
 []()[]()
 #### 工程管理
 
 为提升“一多”工程代码的复用性和可维护性，推荐开发者使用分层架构组织代码工程。分层架构将项目工程划分为产品定制层（products）、基础特性层（features）和公共能力层（common），各层级权责明确且功能独立，为开发者提供了一套清晰、高效且可扩展的设计架构。关于分层架构的具体设计细节，可参考[分层架构设计](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-layered-architecture-design)。
  
- 
+  
 []()[]()
 #### [h2]创建工程
 
 开发者可先参考[多设备工程部署与发布](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-ide)相关内容，掌握分层架构工程的创建与配置方法，并完成分层架构模板工程的搭建。后续再结合移动支付应用的实际开发需求进行针对性调整，使工程架构与业务场景保持一致。
  
- 
+  
 []()[]()
 #### [h2]工程结构
 
 移动支付应用基于推荐的分层架构，按products、features、common三个层级组织代码工程。各层级设计如下：
  
 
-- products层：移动支付应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。由于电脑和智能穿戴的界面布局与其他设备差异较大，因此在products层分别创建名称为“pc”和“watch”的HAP包，作为电脑和智能穿戴的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板上的界面整体布局相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为“default”的HAP包作为这类设备统一的应用入口。
+- 
+products层：移动支付应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。由于电脑和智能穿戴的界面布局与其他设备差异较大，因此在products层分别创建名称为“pc”和“watch”的HAP包，作为电脑和智能穿戴的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板上的界面整体布局相似，部分差异可以通过“一多”的[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为“default”的HAP包作为这类设备统一的应用入口。
+  
 
-- features层：移动支付应用主要包含推荐页（multimobilepaymentrecommend）、扫一扫（multimobilepaymentscan）和收付款（multimobilepaymentpay）三个核心业务模块。在features层为三个业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相对独立，互不依赖，便于后续工程的维护与迭代。
+- 
+features层：移动支付应用主要包含推荐页（multimobilepaymentrecommend）、扫一扫（multimobilepaymentscan）和收付款（multimobilepaymentpay）三个核心业务模块。在features层为三个业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相对独立，互不依赖，便于后续工程的维护与迭代。
+  
 
-- common层：为实现代码复用、减少冗余，在common层创建一个基础（multimobilepaymentbase）能力HAR包。统一封装公共常量、断点工具以及窗口管理工具等多模块共用的基础能力，便于上层模块直接调用。
+- 
+common层：为实现代码复用、减少冗余，在common层创建一个基础（multimobilepaymentbase）能力HAR包。统一封装公共常量、断点工具以及窗口管理工具等多模块共用的基础能力，便于上层模块直接调用。
+  
 
  
 工程结构如下：
@@ -72,10 +82,10 @@
 │  └──multimobilepaymentbase/src/main
 │     ├──ets
 │     │  ├──components
-│     │  ├──data                    
-│     │  ├──db                                 
-│     │  └──utils   
-│     └──resources                                // 应用资源       
+│     │  ├──data
+│     │  ├──db
+│     │  └──utils
+│     └──resources                                // 应用资源
 ├──features                                       // 基础特性层
 │  ├──multimobilepaymentpay/src/main              // 收付款模块
 │  │  ├──ets
@@ -111,7 +121,7 @@
    │  │  ├──pcability
    │  │  ├──pcbackupability
    │  │  └──viewmodel
-   │  └──resources                                
+   │  └──resources
    └──watch/src/main                              // 手表
       ├──ets
       │  ├──model
@@ -120,73 +130,61 @@
       │  ├──viewmodel
       │  ├──wearableability
       │  └──wearablebackupability
-      └──resources                               
+      └──resources
 ```
  
- 
+  
 []()[]()
 #### 移动端页面
 
 本章介绍如何针对直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备，使用“一多”布局能力，实现移动支付应用页面层级“一套代码、多端适配”。同时，介绍上述设备的窗口适配方案。
  
- 
+  
 []()[]()
 #### [h2]窗口适配
 
 
-- 窗口模式
-适配设备支持全屏、分屏和悬浮窗模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配全屏、分屏、悬浮窗模式下的布局。
+- 
+窗口模式
  
+适配设备支持全屏、分屏和悬浮窗模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配全屏、分屏、悬浮窗模式下的布局。
+  
 
-- 窗口方向
+- 
+窗口方向
+ 
 窗口显示方向通过在HAP包的module.json5文件中[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)下配置orientation属性为[其他方向类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-rotation#其他方向类型)的FOLLOW_DESKTOP来实现。
- 
+  
 
+- 
+窗口沉浸式
  
-
-- 窗口沉浸式
 根据UX设计规范，需要实现沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。在推荐页中，可通过window.[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式，并配合动态安全区避让，确保显示效果完整。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/aMHrWM3BQGGNxT_fNmceYA/note_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/5_RLDMKcTBGcgMWtID7dLg/note_3.0-zh-cn.png) 
-
 由于扫一扫页面和收付款页面通过半模态转场实现，无法通过setWindowLayoutFullscreen()达到沉浸式的目的，需要针对性进行沉浸式处理：
- 
+  
 在扫一扫页面中，可以通过[ignoreLayoutSafeArea](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-expand-safe-area#ignorelayoutsafearea20)，扩展相机预览时的安全区域。
- 
+  
 在收付款页面中，可以通过[background](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-background#background10)属性，在设置背景色的同时向父组件的安全区扩展，实现沉浸式显示效果。
- 
+  
+
+  
 
  
-
- 
- 
+  
 []()[]()
 #### [h2]推荐页
 
-推荐页主要展示常用功能入口与推荐产品，满足用户快速浏览信息、便捷使用的需求。按照功能设计，将推荐页相关内容划分为6个区域，效果图如下： 
+推荐页主要展示常用功能入口与推荐产品，满足用户快速浏览信息、便捷使用的需求。按照功能设计，将推荐页相关内容划分为6个区域，效果图如下：
+  
 
 
- | 
-示意图
-   | 
-sm
-   | 
-md
-   | 
-lg/xl
+ | 示意图  | sm  | md  | lg/xl 
   
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/M_etXlUqTcGvQ_RCgEHKbA/zh-cn_image_0000002838771635.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/FDBwleeRQaqDLxmoL6yjLQ/zh-cn_image_0000002810491704.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/vuvawmeTRbG-aj09mE1NPA/zh-cn_image_0000002810651696.png) 
   
- | 
-效果图
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/5NIaEXQtRh-ut5Pl_jEMnA/zh-cn_image_0000002807107552.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/xrk9YyPPRD-2I1BTP-Dccg/zh-cn_image_0000002835387313.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Oz8lXUdLTcKOqgAl9oQjpQ/zh-cn_image_0000002807107558.png)
-  
-  
- 
  
  
 界面开发
@@ -197,69 +195,27 @@ lg/xl
   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-底部页签
-   | 
-使用[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件实现，通过[HdsTabsFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsfloatingstyle)属性设置页签栏的悬浮样式。
-  
+ | 1  | 底部页签  | 使用[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件实现，通过[HdsTabsFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsfloatingstyle)属性设置页签栏的悬浮样式。 
  
- | 
-2
-   | 
-城市及搜索框
-   | 
-通过[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)组件填充中间空白区域，实现[拉伸能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/adaptive-layout-V5#拉伸能力)。
-  
+ | 2  | 城市及搜索框  | 通过[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)组件填充中间空白区域，实现[拉伸能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/adaptive-layout-V5#拉伸能力)。 
  
- | 
-3
-   | 
-金刚区
-   | 
-通过监听[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)变化改变快捷功能的形态，在横向断点为sm时呈现上下布局，大于sm时呈现左右布局。同时结合[占比能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/adaptive-layout-V5#占比能力)，使其在左右布局时随着窗口的宽度变化而变化。
-  
+ | 3  | 金刚区  | 通过监听[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#断点)变化改变快捷功能的形态，在横向断点为sm时呈现上下布局，大于sm时呈现左右布局。同时结合[占比能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/adaptive-layout-V5#占比能力)，使其在左右布局时随着窗口的宽度变化而变化。 
  
- | 
-4
-   | 
-功能入口合集
-   | 
-采用[重复布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-page-layout#section381193213517)结合断点监听，在横向断点为sm，功能呈现为2行4列；横向断点为md时，呈现为2行6列；横向断点为lg或xl时，呈现为2行8列。
-  
+ | 4  | 功能入口合集  | 采用[重复布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-page-layout#重复布局)结合断点监听，在横向断点为sm，功能呈现为2行4列；横向断点为md时，呈现为2行6列；横向断点为lg或xl时，呈现为2行8列。 
  
- | 
-5
-   | 
-服务卡片
-   | 
-采用重复布局结合断点监听，在横向断点为sm，视窗内显示1个元素；横向断点为md时，视窗内显示2个元素；横向断点为lg或xl时，显示4个元素。
-  
+ | 5  | 服务卡片  | 采用重复布局结合断点监听，在横向断点为sm，视窗内显示1个元素；横向断点为md时，视窗内显示2个元素；横向断点为lg或xl时，显示4个元素。 
  
- | 
-6
-   | 
-财富精选
-   | 
-和服务卡片实现相同，采用重复布局结合断点监听的方式实现。
-  
+ | 6  | 财富精选  | 和服务卡片实现相同，采用重复布局结合断点监听的方式实现。 
   
  
  
 在实际开发中，区域1为外层页签，区域2-6为并列的推荐页内容，所以对应的开发顺序为区域1和区域2-6。
  
-在本示例中，点击扫一扫/收付款，在不同断点下呈现效果不同：在横向断点为sm时，拉起一个独立页面；横向断点大于sm时，拉起一个弹窗。此处采用[半模态转场](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition)实现，sm断点时设置半模态样式sheetType（[SheetType枚举说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheettype11枚举说明)）为CONTENT_COVER，即全屏弹窗；大于sm断点时设置样式为CENTER，即居中弹窗。具体实现可查看[示例代码](#section22034418521)。
+在本示例中，点击扫一扫/收付款，在不同断点下呈现效果不同：在横向断点为sm时，拉起一个独立页面；横向断点大于sm时，拉起一个弹窗。此处采用[半模态转场](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition)实现，sm断点时设置半模态样式sheetType（[SheetType枚举说明](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheettype11枚举说明)）为CONTENT_COVER，即全屏弹窗；大于sm断点时设置样式为CENTER，即居中弹窗。具体实现可查看[示例代码](#示例代码)。
  
- 
+  
 []()[]()
 #### [h2]扫一扫页
 
@@ -267,25 +223,9 @@ lg/xl
   
 
 
- | 
-示意图
-   | 
-sm
-   | 
-md
-   | 
-lg/xl
+ | 示意图  | sm  | md  | lg/xl 
   
-  
- | 
-效果图
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/rr3BajzMSumH79jrAvxszw/zh-cn_image_0000002835387303.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/9Bf8kB7PQx-lnnE-y7VueA/zh-cn_image_0000002835547271.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/iNuxsB3DRKuaMr9MoE3ABA/zh-cn_image_0000002835547265.png)
-  
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/vR_OSTA_Ry-DX5xnRzdtqg/zh-cn_image_0000002838651615.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/NcMSAlILTvOJvO2vPM2WwQ/zh-cn_image_0000002838771637.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/f4YNgxupRH6Di08AyUXY2w/zh-cn_image_0000002810491706.png) 
   
  
  
@@ -297,45 +237,15 @@ lg/xl
   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-画面预览区
-   | 
-使用[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)组件实现，具体实现逻辑可查看[示例代码](#section22034418521)。
-  
+ | 1  | 画面预览区  | 使用[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)组件实现，具体实现逻辑可查看[示例代码](#示例代码)。 
  
- | 
-2
-   | 
-顶部按钮区
-   | 
-通过[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)组件和[Button](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-button)组件实现。若当前的半模态样式为全屏则显示，若半模态样式为居中弹窗，不显示本区域。
-  
+ | 2  | 顶部按钮区  | 通过[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)组件和[Button](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-button)组件实现。若当前的半模态样式为全屏则显示，若半模态样式为居中弹窗，不显示本区域。 
  
- | 
-3
-   | 
-功能区
-   | 
-通过Row组件的[justifyContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row#justifycontent8)属性实现[均分能力](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout#均分能力)，将其设置为SpaceEvenly，使相邻元素之间的距离、第一个元素与行首的间距、最后一个元素到行尾的间距均相同。
-  
+ | 3  | 功能区  | 通过Row组件的[justifyContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row#justifycontent8)属性实现[均分能力](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout#均分能力)，将其设置为SpaceEvenly，使相邻元素之间的距离、第一个元素与行首的间距、最后一个元素到行尾的间距均相同。 
  
- | 
-4
-   | 
-扫描模式区
-   | 
-与功能区类似，通过Row组件的justifyContent属性实现均分能力。
-  
+ | 4  | 扫描模式区  | 与功能区类似，通过Row组件的justifyContent属性实现均分能力。 
   
  
  
@@ -345,9 +255,9 @@ lg/xl
  
 扫一扫功能通过[Scan Kit（统一扫码服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-api)的能力实现。多设备开发时，某些设备可能不支持扫码功能，需要使用[canIUse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-syscap#caniuse)接口查询系统能力，若支持扫码，[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)，调用相机，打开扫码弹窗。
  
-在本示例中，仅实现拉起相机预览流并保存扫码数据信息，在实际开发时，需要根据业务逻辑进一步处理扫码数据。具体实现逻辑可查看[示例代码](#section22034418521)。
+在本示例中，仅实现拉起相机预览流并保存扫码数据信息，在实际开发时，需要根据业务逻辑进一步处理扫码数据。具体实现逻辑可查看[示例代码](#示例代码)。
  
- 
+  
 []()[]()
 #### [h2]收付款页
 
@@ -355,25 +265,9 @@ lg/xl
   
 
 
- | 
-示意图
-   | 
-sm
-   | 
-md
-   | 
-lg/xl
+ | 示意图  | sm  | md  | lg/xl 
   
-  
- | 
-效果图
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/siA385wvSxCm3Z9FfbeP2Q/zh-cn_image_0000002806947648.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Gl8ElZEnSSi446Bx7Of6xw/zh-cn_image_0000002807107554.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/WOVTmcbORIeARsnyieUBTg/zh-cn_image_0000002835547273.png)
-  
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/bRgQdU06RnC1PxUSk3iIFw/zh-cn_image_0000002810651698.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/tAeFb3mVSQ6I9-vUq_-2_w/zh-cn_image_0000002838651617.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3TiiZqd9TGuZ8SfRnDjJYg/zh-cn_image_0000002838771639.png) 
   
  
  
@@ -385,45 +279,15 @@ lg/xl
   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-标题区
-   | 
-通过[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)组件填充中间空白区域，实现[拉伸能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/adaptive-layout-V5#拉伸能力)。结合断点能力控制其显隐，在横向断点为sm时显示，大于sm时隐藏。
-  
+ | 1  | 标题区  | 通过[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)组件填充中间空白区域，实现[拉伸能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/adaptive-layout-V5#拉伸能力)。结合断点能力控制其显隐，在横向断点为sm时显示，大于sm时隐藏。 
  
- | 
-2
-   | 
-二维码区
-   | 
-通过Blank组件纵向填充空白区域，实现拉伸能力，提升视觉体验。
-  
+ | 2  | 二维码区  | 通过Blank组件纵向填充空白区域，实现拉伸能力，提升视觉体验。 
  
- | 
-3
-   | 
-收款记录
-   | 
-通过断点判断其应处于二维码区域内/外，通过[visibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-visibility#visibility)属性控制其显隐状态。
-  
+ | 3  | 收款记录  | 通过断点判断其应处于二维码区域内/外，通过[visibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-visibility#visibility)属性控制其显隐状态。 
  
- | 
-4
-   | 
-功能区
-   | 
-通过Blank组件填充中间空白区域实现拉伸能力，使内容始终位于容器两端。
-  
+ | 4  | 功能区  | 通过Blank组件填充中间空白区域实现拉伸能力，使内容始终位于容器两端。 
   
  
  
@@ -433,33 +297,37 @@ lg/xl
  
 二维码通过[generateBarcode（码图生成）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-generatebarcode)能力实现，需要设备具备码图生成能力，所以在开发时，需要通过[canIUse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-syscap#caniuse)接口进行判断，防止因设备不兼容导致功能异常或崩溃。
  
- 
+  
 []()[]()
 #### 电脑端页面
 
 本章介绍如何基于现有移动端界面开发方案，实现代码逻辑与布局复用，高效完成电脑设备上移动支付应用的界面开发。
  
- 
+  
 []()[]()
 #### [h2]窗口适配
 
 
-- 窗口模式
-适配设备支持自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode)。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配自由窗口模式下的布局。
+- 
+窗口模式
  
+适配设备支持自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode)。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配自由窗口模式下的布局。
+  
 
-- 窗口沉浸式
+- 
+窗口沉浸式
+ 
 自由窗口模式下使用window.[setWindowDecorVisible(false)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)设置隐藏标题栏，仅保留右上角三键。此时，应用页面拓展至标题栏区域，实现沉浸式显示效果。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]推荐页
 
 电脑端推荐页与移动端推荐页内容基本一致，差异点在于，移动端使用底部页签进行内容视图切换，电脑端使用侧边栏进行切换。按照模块，将推荐页相关内容划分为2个区域，效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/KduFPyz1Sp6ar1RF00nRTA/zh-cn_image_0000002835547269.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/38PjjxI9QfqJcbUplEM5Kw/zh-cn_image_0000002810491708.png)
  
 界面开发
  
@@ -469,41 +337,23 @@ lg/xl
   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-侧边栏
-   | 
-通过[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)组件，单独定义侧边栏内容。
-  
+ | 1  | 侧边栏  | 通过[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)组件，单独定义侧边栏内容。 
  
- | 
-2
-   | 
-内容区
-   | 
-复用[移动端页面](#section189941330999)内容。
-  
+ | 2  | 内容区  | 复用[移动端页面](#移动端页面)内容。 
   
  
  
-在实际开发中，区域1为外层容器，所以对应的开发顺序为先区域1后区域2。
+在实际开发中， 区域1为外层容器，所以对应的开发顺序为先区域1后区域2。
  
- 
+  
 []()[]()
 #### 智能穿戴端页面
 
 本章介绍如何完成智能穿戴设备上的移动支付应用开发，同时，阐述功能开发的实现方案。
  
- 
+  
 []()[]()
 #### [h2]推荐页
 
@@ -511,17 +361,9 @@ lg/xl
   
 
 
- | 
-示意图
-   | 
-xs
+ | 示意图  | xs 
   
-  
- | 
-效果图
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/U_PrFIYgQc-uJ0ZT3yny9g/zh-cn_image_0000002806947636.png)
-  
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/hLi1iPXFSfypEvF3UIvsaA/zh-cn_image_0000002810651700.png) 
   
  
  
@@ -529,26 +371,17 @@ xs
  
 推荐页使用弧形列表[ArcList](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-arclist)组件实现，它支持自定义标题栏样式及子组件样式，常用于穿戴设备的开发场景。
  
- 
+  
 []()[]()
 #### [h2]收付款页
 
- 
 收付款页仅展示二维码，效果图如下：
   
 
 
- | 
-示意图
-   | 
-xs
+ | 示意图  | xs 
   
-  
- | 
-效果图
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nAvcZceLRMe0hmmaxKubJQ/zh-cn_image_0000002807107556.png)
-  
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/8UF2tzapSHu8W4MLNMmI8w/zh-cn_image_0000002838651619.png) 
   
  
  
@@ -560,6 +393,7 @@ xs
  
 二维码通过[generateBarcode (码图生成)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-generatebarcode)能力实现，需要设备具备码图生成能力，所以在开发时，需要通过[canIUse](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-syscap#caniuse)接口进行判断，防止因设备不兼容导致功能异常或崩溃。
  
+  
 []()[]()
 #### 示例代码
 

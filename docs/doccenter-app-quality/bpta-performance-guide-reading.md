@@ -4,11 +4,11 @@
 # 性能概览
  
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/FsCKbeGOQLWSjLI8JDBhaQ/zh-cn_image_0000002835662323.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/6M2Z45_BStWDcJ-yvHbjhw/zh-cn_image_0000002838671671.png)
  
 性能调优贯穿于HarmonyOS应用开发的整个生命周期中。开发前有性能最佳实践和指南等赋能套件让开发者快速上手学习。开发过程中有性能工具开发套件覆盖应用开发各阶段。应用开发完成上架后有专业的性能测试工具检测应用性能指标。本文重点介绍应用开发过程中使用性能工具与性能优化文章定位分析性能问题流程，目前DevEco Studio主要集成了四种性能工具，在不同的开发阶段各有侧重，主要分为性能问题检测类工具和性能问题分析类工具。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/mVW53XJARiaQcwsVGAZskA/zh-cn_image_0000002835942323.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/xNWcelIBRgWaqdoPJ3eH9g/zh-cn_image_0000002838671667.png)
   
 []()[]()
 #### 性能工具集定位分析性能问题流程
@@ -17,7 +17,7 @@
  
 体检工具和调试&调优工具联动：部分不能通过具体规则拦截的性能问题，跳转到调试&调优工具进行分析，分析并行化、组件耗时、页面层次等具体问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/oU1Dr62LQUSB2kvN1gTnQA/zh-cn_image_0000002807502332.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/h9tjN8GKTpG8J73zcbyrlQ/zh-cn_image_0000002810551732.png)
  
 
 - 
@@ -47,7 +47,7 @@
 []()[]()
 #### [h2]滑动卡顿丢帧和时延类问题
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/MiFRpWUXRtCVuggnC0daxQ/zh-cn_image_0000002807782322.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/puEbOP4UTnaHcYvFjp0a9A/zh-cn_image_0000002810391726.png)
  
 应用体检工具AppAnalyzer目前集成了场景化体检、规则体检和上架前体检，对于滑动卡顿丢帧和时延类性能问题，这类问题的定位思路如下：
  

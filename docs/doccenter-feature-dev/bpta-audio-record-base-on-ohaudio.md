@@ -3,7 +3,7 @@
 []()[]()  
 # 基于OHAudio录制PCM音频（C++）
  
-
+ 
 []()[]()
 #### 概述
 
@@ -11,27 +11,27 @@
  
 基于OHAudio录制PCM音频（C++）实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/PWd69s97S-SJN7scZjwmhA/zh-cn_image_0000002806947228.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/mmtIYRy2SHOWpW1PRchB3Q/zh-cn_image_0000002810605390.gif)
  
 本文的主要内容如下：
  
-[基础录制](#section20569101215108)：介绍了基于OHAudio录制PCM音频，包括开始录制、暂停录制、结束录制。
+[基础录制](#基础录制)：介绍了基于OHAudio录制PCM音频，包括开始录制、暂停录制、结束录制。
  
- 
+  
 []()[]()
 #### 基础录制
 
- 
+  
 []()[]()
 #### [h2]实现原理
 
 OH_AudioCapturer仅支持PCM格式，同时支持设置低时延通路、静音打断和回声消除，适用于依赖Native层实现音频录制的场景。整个开发流程可以概括为：音频流构建器实例创建、音频采集参数配置、采集回调注册（各类事件监听）、采集器实例创建、采集的开始与停止以及资源的释放等。其中，事件监听主要包括音频输入流回调等。在创建完实例后，开发者可以调用相关方法使得音频录制流进入对应的状态。
  
 图1 OHAudio音频录制状态变化示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lIQZ5WP0RaawD2o2ReU7aw/zh-cn_image_0000002835386885.jpg)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rIoBtQkVS12VdxGyqormGw/zh-cn_image_0000002810445412.jpg)
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
@@ -41,21 +41,27 @@ OH_AudioCapturer仅支持PCM格式，同时支持设置低时延通路、静音�
 - 在CMake脚本中链接动态库libohaudio.so、libnative_media_codecbase.so等。
 
  
-```screen
+```CPP
 target_link_libraries(entry PUBLIC libace_napi.z.so libohaudio.so libhilog_ndk.z.so libnative_media_codecbase.so)
 ```
  
 2.创建音频采集器。
  
 
-- 创建OH_AudioStreamBuilder，用于采集器的相关配置。
+- 
+创建OH_AudioStreamBuilder，用于采集器的相关配置。
+  
 
-- 通过OH_AudioStreamBuilder设置环境配置，包括采样率、采样通道数、回调函数等。其中，回调函数[OH_AudioCapturer_OnReadData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiocapturer-callbacks-struct#oh_audiocapturer_onreaddata)是向PCM文件中写入采集到的音频数据。
+- 
+通过OH_AudioStreamBuilder设置环境配置，包括采样率、采样通道数、回调函数等。其中，回调函数[OH_AudioCapturer_OnReadData()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiocapturer-callbacks-struct#oh_audiocapturer_onreaddata)是向PCM文件中写入采集到的音频数据。
+  
 
-- 通过[OH_AudioStreamBuilder_GenerateCapturer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostreambuilder-h#oh_audiostreambuilder_generatecapturer)创建音频采集器。
+- 
+通过[OH_AudioStreamBuilder_GenerateCapturer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiocapturer-callbacks-struct#oh_audiocapturer_onstreamevent)创建音频采集器。
+  
 
  
-```screen
+```CPP
 static int32_t AudioCapturerOnReadData(OH_AudioCapturer *capturer, void *userData, void *buffer, int32_t bufferLen) {
     size_t count = 1;
     // Write data to buffer
@@ -84,7 +90,7 @@ static napi_value AudioCapturerLowLatencyInit(napi_env env, napi_callback_info i
     OH_AudioStream_Type type = AUDIOSTREAM_TYPE_CAPTURER;
     OH_AudioStreamBuilder_Create(&builder, type);
     // 2. set params and callbacks
-    OH_AudioStreamBuilder_SetSamplingRate(builder, g_samplingRate); // Set SamplingRate 
+    OH_AudioStreamBuilder_SetSamplingRate(builder, g_samplingRate); // Set SamplingRate
     OH_AudioStreamBuilder_SetChannelCount(builder, g_channelCount); // Set ChannelCount
     OH_AudioStreamBuilder_SetLatencyMode(builder, AUDIOSTREAM_LATENCY_MODE_FAST); // Set LatencyMode
     OH_AudioStreamBuilder_SetEncodingType(builder, AUDIOSTREAM_ENCODING_TYPE_RAW); // Set EncodingType
@@ -104,7 +110,7 @@ static napi_value AudioCapturerLowLatencyInit(napi_env env, napi_callback_info i
  
 3.开始音频录制。
  
-```cpp
+```CPP
 static napi_value AudioCapturerStart(napi_env env, napi_callback_info info) {
     // start
     OH_AudioCapturer_Start(audioCapturer);
@@ -114,7 +120,7 @@ static napi_value AudioCapturerStart(napi_env env, napi_callback_info info) {
  
 4.暂停音频录制。
  
-```cpp
+```CPP
 static napi_value AudioCapturerPause(napi_env env, napi_callback_info info) {
     OH_AudioCapturer_Pause(audioCapturer);
     return nullptr;
@@ -123,7 +129,7 @@ static napi_value AudioCapturerPause(napi_env env, napi_callback_info info) {
  
 5.停止音频录制。
  
-```cpp
+```CPP
 static napi_value AudioCapturerStop(napi_env env, napi_callback_info info) {
     OH_AudioCapturer_Stop(audioCapturer);
     return nullptr;
@@ -132,7 +138,7 @@ static napi_value AudioCapturerStop(napi_env env, napi_callback_info info) {
  
 6.释放音频录制资源。
  
-```cpp
+```CPP
 static napi_value AudioCapturerRelease(napi_env env, napi_callback_info info) {
     if (audioCapturer) {
         OH_AudioCapturer_Release(audioCapturer);
@@ -148,29 +154,29 @@ static napi_value AudioCapturerRelease(napi_env env, napi_callback_info info) {
 }
 ```
  
- 
+  
 []()[]()
 #### 常见问题
 
- 
+  
 []()[]()
 #### [h2]设置静音打断模式
 
 开发者在创建AudioCapturer实例时，调用[OH_AudioStreamBuilder_SetCapturerWillMuteWhenInterrupted()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setcapturerwillmutewheninterrupted)接口设置是否开启静音打断模式。
  
- 
+  
 []()[]()
 #### [h2]设置回声消除
 
 通过将[OH_AudioStream_SourceType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostream-base-h#oh_audiostream_sourcetype)值指定为AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION、AUDIOSTREAM_SOURCE_TYPE_LIVE即可。
  
- 
+  
 []()[]()
 #### [h2]设置音频录制低时延
 
 通过调用[OH_AudioStreamBuilder_SetLatencyMode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setlatencymode)设置低时延模式。
  
- 
+  
 []()[]()
 #### 示例代码
 

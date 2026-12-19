@@ -3,7 +3,7 @@
 []()[]()  
 # 常见导航样式案例
  
-
+ 
 []()[]()
 #### 概述
 
@@ -12,29 +12,34 @@
 本文基于常见应用的页签导航效果，给出对应的实现方案。不同页签导航效果如下图所示。
  
 图1 底部导航效果示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jV6PhRefQlWmupP-_NhQJg/zh-cn_image_0000002835387643.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/EOA07p-XSLyebURGTehXZg/zh-cn_image_0000002810425820.png)
  
 图2 顶部导航效果示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/RYt_zFu-QeagKRQBeQLG8g/zh-cn_image_0000002807107886.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5F_SmJv9SMGuqeJ-VajcWg/zh-cn_image_0000002810585806.png)
  
 图3 侧边导航效果示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/er5akaXYTJO8hfxOztZYww/zh-cn_image_0000002835387633.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/U7eCLdcMSvmqWajtoBFDIA/zh-cn_image_0000002838585727.png)
  
+  
 []()[]()
 #### 底部导航
 
- 
+  
 []()[]()
 #### [h2]基础底部导航
 
 基础底部导航属于常规导航，一般以图标加文字的形式展示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZhYJ1IevSbyqCwk8I2amJA/zh-cn_image_0000002835547619.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/1bXwab-2RMKzoqVEPMsXvw/zh-cn_image_0000002838705741.png)
  
 
-- 使用Tabs组件，设置barPosition为BarPosition.End控制导航条底部展示。Tabs组件嵌套tabContentBuilder自定义组件。
-```typescript
+- 
+使用Tabs组件，设置barPosition为BarPosition.End控制导航条底部展示。Tabs组件嵌套tabContentBuilder自定义组件。
+     
+```TypeScript
 build() {
   Tabs({
     barPosition: BarPosition.End,
@@ -57,10 +62,12 @@ build() {
   })
 }
 ```
- 
+  
 
-- tabContentBuilder自定义组件嵌套TabContent组件实现内容区，并设置tabBar属性实现导航条。
-```typescript
+- 
+tabContentBuilder自定义组件嵌套TabContent组件实现内容区，并设置tabBar属性实现导航条。
+     
+```TypeScript
 @Builder
 tabContentBuilder(text: Resource, index: number, selectedImg: Resource, normalImg: Resource) {
   TabContent() {
@@ -77,10 +84,12 @@ tabContentBuilder(text: Resource, index: number, selectedImg: Resource, normalIm
   .tabBar(this.tabBuilder(text, index, selectedImg, normalImg))
 }
 ```
- 
+  
 
-- 导航布局代码如下所示：
-```typescript
+- 
+导航布局代码如下所示：
+     
+```TypeScript
 @Builder
 tabBuilder(title: Resource, index: number, selectedImg: Resource, normalImg: Resource) {
   Column() {
@@ -130,20 +139,22 @@ tabBuilder(title: Resource, index: number, selectedImg: Resource, normalImg: Res
   })
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]舵式底部导航
 
 舵式导航是基础底部导航的一种扩展，中间按钮一般为核心功能，并且在设计效果上中心图标可以超出导航条的高度，两侧为普通操作按钮。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ximMui3DQPqqE5KwXkv6LA/zh-cn_image_0000002806947974.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/o-2ma2W3Qdi7EM4cwGRtdw/zh-cn_image_0000002810425822.png)
  
 
-- 使用Tabs组件，设置barPosition为BarPosition.End控制导航条底部展示。Tabs组件嵌套TabContent组件实现内容区。
-```typescript
+- 
+使用Tabs组件，设置barPosition为BarPosition.End控制导航条底部展示。Tabs组件嵌套TabContent组件实现内容区。
+     
+```TypeScript
 Tabs({ barPosition: BarPosition.End, controller: this.controller }) {
   ForEach(this.tabArray, (item: BottomTabModel, index: number) => {
     if (index === Constants.TAB_INDEX_TWO) {
@@ -164,20 +175,24 @@ Tabs({ barPosition: BarPosition.End, controller: this.controller }) {
   }, (item: BottomTabModel, index: number) => JSON.stringify(item) + index)
 }
 ```
- 
+  
 
-- 导航条通过自定义布局实现，替代tabBar属性设置。
-```typescript
+- 
+导航条通过自定义布局实现，替代tabBar属性设置。
+     
+```TypeScript
 Flex() {
   ForEach(this.tabArray, (item: BottomTabModel, index: number) => {
     this.Tab(item.selectImage, item.defaultImage, item.title, item.middleMode, index)
   }, (item: BottomTabModel, index: number) => JSON.stringify(item) + index)
 }
 ```
- 
+  
 
-- 实现导航条布局，通过offset控制中心图标与两侧图标的位置。
-```typescript
+- 
+实现导航条布局，通过offset控制中心图标与两侧图标的位置。
+     
+```TypeScript
 @Builder
 Tab(selectImage: Resource, defaultImage: Resource, title: string | Resource, middleMode: boolean, index: number) {
   Column() {
@@ -221,24 +236,26 @@ Tab(selectImage: Resource, defaultImage: Resource, title: string | Resource, mid
   })
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 顶部导航
 
- 
+  
 []()[]()
 #### [h2]居左对齐样式
 
 居左对齐导航属于常规导航，由于Tabs组件导航只能居中展示，无法通过tabBar属性设置导航条。为实现居左对齐样式，可使用自定义布局替代tabBar控制按钮对齐方向。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/XsXN3JPeS8Cv8G_drFTuhQ/zh-cn_image_0000002807107896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/L3vfxhbGQWuT7wFkoy8ORQ/zh-cn_image_0000002810585808.png)
  
 
-- Stack组件中嵌套Row组件和Column组件，实现导航条文字和下划线两部分。
-```typescript
+- 
+Stack组件中嵌套Row组件和Column组件，实现导航条文字和下划线两部分。
+     
+```TypeScript
 Stack({ alignContent: Alignment.TopStart }) {
   // The text of tab.
   Row() {
@@ -268,10 +285,12 @@ Stack({ alignContent: Alignment.TopStart }) {
 .height(56)
 .margin({ left: this.tabLeftOffset })
 ```
- 
+  
 
-- 在onAreaChange()中计算当前激活Tab距离屏幕左侧的偏移量，赋值给indicatorLeftMargin变量，控制下划线的位置。
-```typescript
+- 
+在onAreaChange()中计算当前激活Tab距离屏幕左侧的偏移量，赋值给indicatorLeftMargin变量，控制下划线的位置。
+     
+```TypeScript
 @Builder
 tab(tabName: string, _tabItem: number, tabIndex: number) {
   Row() {
@@ -302,10 +321,12 @@ tab(tabName: string, _tabItem: number, tabIndex: number) {
   })
 }
 ```
- 
+  
 
-- 在点击页签过程中，实时计算选中页签距离左侧的偏移量和页签的宽度，并更新下划线的位置和宽度。
-```typescript
+- 
+在点击页签过程中，实时计算选中页签距离左侧的偏移量和页签的宽度，并更新下划线的位置和宽度。
+     
+```TypeScript
     .onAnimationStart((_index: number, targetIndex: number, _event: TabsAnimationEvent) => {
       this.currentIndex = targetIndex;
       let targetIndexInfo = this.getTextInfo(targetIndex);
@@ -333,10 +354,12 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
   })
 }
 ```
- 
+  
 
-- 在左右滑动页面过程中，当滑动距离超出屏幕宽度一半时，更新下划线的位置和宽度。
-```screen
+- 
+在左右滑动页面过程中，当滑动距离超出屏幕宽度一半时，更新下划线的位置和宽度。
+     
+```TypeScript
     .onGestureSwipe((index: number, event: TabsAnimationEvent) => {
       let currentIndicator = this.getCurrentIndicatorInfo(index, event);
       this.currentIndex = currentIndicator.index;
@@ -366,20 +389,20 @@ private getCurrentIndicatorInfo(index: number, event: TabsAnimationEvent): Recor
   return { 'index': currentIndex, 'left': currentIndicatorLeft, 'width': currentIndicatorWidth };
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]可滑动居左对齐样式
 
 可滑动导航样式在居左对齐基础上增加滑动功能，适合页签数较多场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/x1Tr_KKyS4-FFR8hJG00pA/zh-cn_image_0000002806947978.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Q0BuymydT8SpKUxGQiLHQQ/zh-cn_image_0000002838585729.png)
  
 实现方式与居左对齐样式相同，唯一区别在于导航布局中嵌套List组件实现可滑动效果。
  
-```typescript
+```TypeScript
 Row() {
   List({ initialIndex: 0, scroller: this.listScroller }) {
     ForEach(this.tabArray, (item: TabItem, index: number) => {
@@ -404,17 +427,19 @@ Row() {
 .width('100%')
 ```
  
- 
+  
 []()[]()
 #### [h2]下划线样式
 
 下划线导航样式属于常规导航，以文字加下划线的形式展示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/a494PqN-TvKItj86vTdKtg/zh-cn_image_0000002835547621.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/VWvXljUlSgOteI3i_jBvRg/zh-cn_image_0000002838705743.gif)
  
 
-- 使用Tabs组件，设置barPosition为BarPosition.Start控制导航条顶部展示。通过tabBar属性和Builder装饰器实现导航。
-```typescript
+- 
+使用Tabs组件，设置barPosition为BarPosition.Start控制导航条顶部展示。通过tabBar属性和Builder装饰器实现导航。
+     
+```TypeScript
 Tabs({ barPosition: BarPosition.Start }) {
   ForEach(this.tabArray.slice(0, 4), (item: TabItem) => {
     TabContent() {
@@ -430,10 +455,12 @@ Tabs({ barPosition: BarPosition.Start }) {
   }, (item: TabItem, index: number) => JSON.stringify(item) + index)
 }
 ```
- 
+  
 
-- 使用Divider组件实现下划线。
-```typescript
+- 
+使用Divider组件实现下划线。
+     
+```TypeScript
 @Builder
 tabBuilder(index: number, name: string | Resource) {
   Column() {
@@ -451,20 +478,22 @@ tabBuilder(index: number, name: string | Resource) {
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]背景高亮式
 
 背景高亮导航样式属于常规导航，通过背景色突出选中页签。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/aolSDDDcStuqLzfK3tboug/zh-cn_image_0000002807107900.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/y4BcA_UVRV-TqNkYksOCdg/zh-cn_image_0000002810425824.png)
  
 
-- 使用Tabs组件，设置barPosition为BarPosition.Start控制导航条顶部展示。通过自定义布局实现导航背景高亮样式。
-```screen
+- 
+使用Tabs组件，设置barPosition为BarPosition.Start控制导航条顶部展示。通过自定义布局实现导航背景高亮样式。
+     
+```TypeScript
 Tabs({ barPosition: BarPosition.Start, controller: this.controller }) {
   ForEach(this.tabArray.slice(0, 6),
     (item: TabItem) => {
@@ -482,10 +511,12 @@ Tabs({ barPosition: BarPosition.Start, controller: this.controller }) {
 }
 .width('100%')
 ```
- 
+  
 
-- 使用List组件实现可滑动效果。
-```screen
+- 
+使用List组件实现可滑动效果。
+     
+```TypeScript
 List({ scroller: this.listScroller }) {
   ForEach(this.tabArray.slice(0, 6),
     (item: TabItem, index: number) => {
@@ -493,10 +524,12 @@ List({ scroller: this.listScroller }) {
     }, (item: TabItem, index: number) => JSON.stringify(item) + index)
 }
 ```
- 
+  
 
-- 其中在tabBuilder组件中判断tab的索引值与激活tab索引是否相同，控制背景色的变化。
-```screen
+- 
+其中在tabBuilder组件中判断tab的索引值与激活tab索引是否相同，控制背景色的变化。
+     
+```TypeScript
 @Builder
 tabBuilder(tabName: string | Resource, tabIndex: number) {
   Row() {
@@ -517,20 +550,22 @@ tabBuilder(tabName: string | Resource, tabIndex: number) {
   })
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]文字缩放式
 
 文字缩放式导航样式属于常规导航，通过字体加粗放大突出选中页签。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/-Q2w9A_rSmO_DYYvQwTIMw/zh-cn_image_0000002835547623.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/HBzrw-1gRiqkycHw--svbw/zh-cn_image_0000002810585810.png)
  
 
-- 使用Tabs组件，设置barPosition为BarPosition.Start。通过tabBar属性和Builder装饰器实现导航。
-```typescript
+- 
+使用Tabs组件，设置barPosition为BarPosition.Start。通过tabBar属性和Builder装饰器实现导航。
+     
+```TypeScript
 Tabs({ barPosition: BarPosition.Start }) {
   ForEach(this.tabArray.slice(0, 4), (item: TabItem) => {
     TabContent() {
@@ -546,10 +581,12 @@ Tabs({ barPosition: BarPosition.Start }) {
   }, (item: TabItem, index: number) => JSON.stringify(item) + index)
 }
 ```
- 
+  
 
-- 其中在tabBuilder组件判断tab的索引值与选中tab索引是否相同，控制字体大小的变化。
-```typescript
+- 
+其中在tabBuilder组件判断tab的索引值与选中tab索引是否相同，控制字体大小的变化。
+     
+```TypeScript
 @Builder
 tabBuilder(index: number, name: string | Resource) {
   Text(name)
@@ -560,20 +597,20 @@ tabBuilder(index: number, name: string | Resource) {
     .id(index.toString())
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]双层嵌套式
 
 双层嵌套样式拥有两层导航，外层嵌套内层，与单层导航相比可以容纳更多页签。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/_9CJ62d9QSW7pPtpW4cX_Q/zh-cn_image_0000002807107890.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/k__luBumR2eo8rlx-rwCFw/zh-cn_image_0000002838585731.png)
  
 外层导航通过在TabContent组件设置tabBar属性，其中TabContent中嵌套List和子级Tabs。List组件嵌套subTabBuilder自定义组件实现内层导航。子级Tabs组件嵌套TabContent组件实现内容区。
  
-```typescript
+```TypeScript
 @Builder
 subTabBuilder(tabName: string | Resource, tabIndex: number) {
   Row() {
@@ -631,21 +668,21 @@ subTabBuilder(tabName: string | Resource, tabIndex: number) {
       .tabBar(this.tabBuilder(Constants.TAB_INDEX_ZERO, this.topTabData[Constants.TAB_INDEX_ZERO]))
 ```
  
- 
+  
 []()[]()
 #### 侧边导航
 
- 
+  
 []()[]()
 #### [h2]基础侧边导航
 
 属于侧边导航类，通过List去实现左侧导航条区域。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/CJmqunk8TTODcFLmbWXzxg/zh-cn_image_0000002835547615.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/iJ7zz9MrTtSHxBZXlSEU0Q/zh-cn_image_0000002838705745.png)
  
 基础侧边导航使用左右布局：左侧通过List组件与ListItem组件实现导航布局，右侧实现导航内容区。
  
-```typescript
+```TypeScript
 List({ scroller: this.classifyScroller }) {
   ForEach(this.ClassifyArray, (item: ClassifyModel, index?: number) => {
     ListItem() {
@@ -676,17 +713,19 @@ Column() {
 .width('72.2%')
 ```
  
- 
+  
 []()[]()
 #### [h2]抽屉式侧边导航
 
 抽屉式导航属于侧边导航类，核心思路是“隐藏”，点击入口或侧滑可以像“抽屉”一样拉出菜单。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/htmRRuU5SJG52jIa2fOySw/zh-cn_image_0000002807107892.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/IqrHx-HWSXu3yGm2t2p9Mw/zh-cn_image_0000002810425826.png)
  
 
-- 使用[SideBarContainer组件](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer#示例)实现侧边导航，并且通过设置该组件的showSideBar控制显示隐藏。在SideBarContainer实现左侧导航样式和右侧内容区。controlButton属性控制侧边导航按钮位置。
-```typescript
+- 
+使用[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)组件实现侧边导航，并且通过设置该组件的showSideBar控制显示隐藏。在SideBarContainer实现左侧导航样式和右侧内容区。controlButton属性控制侧边导航按钮位置。
+     
+```TypeScript
 SideBarContainer(SideBarContainerType.Overlay) {
   Column() {
     // ...
@@ -730,10 +769,12 @@ SideBarContainer(SideBarContainerType.Overlay) {
   this.show = value;
 })
 ```
- 
+  
 
-- 左侧导航使用Image和Text实现图标加文字的效果。
-```typescript
+- 
+左侧导航使用Image和Text实现图标加文字的效果。
+     
+```TypeScript
 Column() {
   ForEach(this.navList, (item: number, index: number) => {
     Column() {
@@ -791,10 +832,10 @@ Column() {
 .backgroundColor(Color.White)
 .borderRadius(20)
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 示例代码
 

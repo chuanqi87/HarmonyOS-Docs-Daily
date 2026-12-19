@@ -25,9 +25,7 @@
      
 系统直接拉起目标应用视频播放页面播放视频，无需经过浏览器中转，实现一键直达，极大提高便捷度和转化率。
      
-
-     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/NbNan8c0SrudORTpuJxeUA/zh-cn_image_0000002807107460.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/yxxGxPulR7KATvXYaG3JxQ/zh-cn_image_0000002811259640.gif)
     
     
      []()[]()     
@@ -35,7 +33,7 @@
      
 当对端未安装目标应用且开发者配置了直达应用市场功能时，将直接跳转到应用市场的应用详情页。安装完成后，首次打开应用将[通过延迟链接跳转至应用详情页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)功能自动跳转到视频播放页面，无需用户重新搜索或操作。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/F1q4dBFKRMeTKCncVzIMYQ/zh-cn_image_0000002806947552.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/N0KsFs24QFSPLgRG_VDHJA/zh-cn_image_0000002811099724.gif)
     
     
      []()[]()     
@@ -43,9 +41,9 @@
      
 对端收到分享的视频链接之后，系统通过浏览器打开Web页面，用户可直接查看内容。在Web页面可提供“下载”按钮，引导用户安装应用获取更佳体验，安装后仍可通过[延迟链接](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)直达原内容。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NRmCeJwBTs6JWbIQWq-qAg/zh-cn_image_0000002807107470.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/unlQwx7IRe2rDdHL4PlHiw/zh-cn_image_0000002811259722.gif)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/4WykSxQbRgy9_Ee-1aRrBg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/LyhpEie-TGmzyFn5l2tEMg/note_3.0-zh-cn.png)       
        
 对于不提供Web页面的应用，建议开启直达应用市场功能，避免因无法访问内容而造成体验断裂，具体可参考：[通过直达应用市场能力跳转至应用市场下载详情页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-direct-to-ag)。
       
@@ -59,13 +57,13 @@
      
 碰一碰视频分享后对端跳转目标应用的流程图如下，对端无论是否安装视频应用，用户都能获得连贯流畅的体验。
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/4qz2vBizTaKVvmKCRDeQRA/zh-cn_image_0000002835387207.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/1t-_PlZfQyK_JhOA_2_rUg/zh-cn_image_0000002838707055.png)
      
 碰一碰视频分享时序图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/FXTHE-mPStKwIPAQ30p1DQ/zh-cn_image_0000002807107472.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/jf4LaLqqQ7CyHF0Mo6BBSw/zh-cn_image_0000002810427128.png)
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/xha9aqvrTnmfi2I4iAcdjg/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/RXZqYUNuQA-eBebRKXU6mg/note_3.0-zh-cn.png)       
        
 碰一碰分享环境要求请参见[环境要求](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/knock-share-between-phones-overview#环境要求)。
       
@@ -78,15 +76,21 @@
 本章将详细介绍视频应用使用碰一碰分享App Linking实现直达应用，主要开发步骤如下：
      
       
-- [配置App Linking服务](#section97421941152319)
-     
-     
+-        
+[配置App Linking服务](#配置app-linking服务)
       
-- [碰一碰分享事件监听/取消](#section1261410588212)
       
-- [加载预览图和发起分享](#section89721840192313)
+-        
+[碰一碰分享事件监听/取消](#碰一碰分享事件监听取消)
       
-- [对端跳转处理](#section3655631162511)
+      
+-        
+[加载预览图和发起分享](#加载预览图和发起分享)
+      
+      
+-        
+[对端跳转处理](#对端跳转处理)
+      
      
     
     
@@ -97,7 +101,7 @@
      
 App Linking的配置和使用开发者可以参考[使用App Linking实现应用间跳转](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-linking-startup)。例如这里配置的App Linking的链接为：https://www.example.com，开发者需要在entry模块的module.json5进行如下配置：
      
-```json
+```JSON5
 {
   "module": {
     // ...
@@ -146,7 +150,7 @@ App Linking的配置和使用开发者可以参考[使用App Linking实现应用
      
 KnockController用于管理碰一碰事件监听的添加与取消，以及分享功能，支持手机和PC端碰一碰分享。它封装了[harmonyShare（华为分享）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share)模块的相关方法，将碰一碰分享事件的监听[on('knockShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#onknockshare)、取消监听[off('knockShare')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#offknockshare)以及分享功能[share()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#share)分别进行了封装。需要注意的是PC端碰一碰事件的监听和取消监听需要传入窗口的ID，如immersiveListeningPC()和immersiveDisableListeningPC()方法所示。
      
-```screen
+```TypeScript
 import { harmonyShare, systemShare } from '@kit.ShareKit';
 import { fileUri } from '@kit.CoreFileKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -218,7 +222,7 @@ export class KnockController {
       }
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error message: ${error.message}`);
+      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error mesage: ${error.message}`);
     }
   }
 
@@ -237,7 +241,7 @@ export class KnockController {
       }
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error message: ${error.message}`);
+      Logger.error(TAG, `getWindowProperties err, errCode: ${error.code}, error mesage: ${error.message}`);
     }
   }
 }
@@ -245,7 +249,7 @@ export class KnockController {
      
 根据前文所述场景，碰一碰分享功能主要用于视频播放页面，因此需在VideoPlay.ets中添加相应的事件监听与取消操作。进入页面时，在aboutToAppear()和onPageShow()回调中注册监听；离开页面（包括应用退至后台等情况）时，比如在onPageHide()方法中及时调用immersiveDisableListening()方法取消监听，避免资源浪费和异常触发。
      
-```typescript
+```TypeScript
 import { common } from '@kit.AbilityKit';
 import { KnockController } from '../controller/KnockController';
 // ...
@@ -292,22 +296,22 @@ struct VideoPlay {
   // ...
 }
 ```
-    
-    
-     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/RW1W5N9YRfqoxTwollaw5w/note_3.0-zh-cn.png)      
+     
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/gC3vwAjmSBKvOQ6Do_Zglw/note_3.0-zh-cn.png)       
+       
+收到碰一碰分享事件回调后，需尽快调用sharableTarget.share(https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#share)方法发起分享，超过3秒可能会失败。
       
-收到碰一碰分享事件回调后，需尽快调用sharableTarget.[share()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#share)方法发起分享，超过3秒可能会失败。
      
     
     
      []()[]()     
 #### [h2]加载预览图和发起分享
      
-收到碰一碰事件分享回调后，调用sharableTarget.[share()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#share)方法发起分享，并设置分享卡片的信息，包括标题（title）、描述（description）和缩略图URI（thumbnailUri）。这些参数将用于生成特定的卡片模板，详情可参考[通过分享面板发起分享](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-mobilephone-app-share)。
+收到碰一碰事件分享回调后，调用sharableTarget.[share](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/share-harmony-share#share)()方法发起分享，并设置分享卡片的信息，包括标题（title）、描述（description）和缩略图URI（thumbnailUri）。这些参数将用于生成特定的卡片模板，详情可参考[通过分享面板发起分享](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-mobilephone-app-share)。
      
-utd需要设置为utd.UniformDataType.HYPERLINK，表示分享的内容为链接；content设置为[配置App Linking服务](#section97421941152319)章节中配置的链接，链接中拼接视频的唯一标识符videoIndex。
+utd需要设置为utd.UniformDataType.HYPERLINK，表示分享的内容为链接；content设置为[配置App Linking服务](#配置app-linking服务)章节中配置的链接，链接中拼接视频的唯一标识符videoIndex。
      
-```typescript
+```TypeScript
 /**
  * knock listening callback
  * @param target After the Huawei Share event is triggered,
@@ -343,7 +347,7 @@ public immersiveCallback(target: harmonyShare.SharableTarget) {
 }
 ```
      
-      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/dcc14EvMT-CF-FwWPSgUxA/note_3.0-zh-cn.png)       
+      ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/VdDdQQmXQlCnzIkhlDZ76w/note_3.0-zh-cn.png)       
        
 为了提升分享预览模板缩略图的清晰度和整体用户体验，建议开发者优先使用thumbnailUri参数来设置缩略图。虽然thumbnailUri和thumbnail两个参数均可用于实现缩略图效果，但是thumbnail参数由于大小限制为32KB，在实际应用中可能会导致图片模糊不清，从而影响用户体验。因此，采用thumbnailUri来指定高质量的缩略图是更为推荐的做法。
       
@@ -351,7 +355,7 @@ public immersiveCallback(target: harmonyShare.SharableTarget) {
      
 thumbnailUri仅支持沙箱文件URI或用户文件URI。若需将网络图片作为缩略图，请先将其下载并保存至应用沙箱内。下面的代码示例展示了如何将media目录下的图片保存到应用沙箱路径中，以便于后续图片分享操作。
      
-```screen
+```TypeScript
 import { BusinessError } from '@kit.BasicServicesKit';
 import { common } from '@kit.AbilityKit';
 import { Logger } from './Logger';
@@ -385,7 +389,7 @@ export class ImageUtil {
       })
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `saveImage err, errCode: ${error.code}, error message: ${error.message}`);
+      Logger.error(TAG, `saveImage err, errCode: ${error.code}, error mesage: ${error.message}`);
     }
   }
 }
@@ -393,19 +397,23 @@ export class ImageUtil {
      
 卡片效果图如下：
      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/53-lljetTa-tiSEMTrsf4w/zh-cn_image_0000002806947546.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ev5J9KwoRimeNE1d6IbzVg/zh-cn_image_0000002838587041.png)
     
     
      []()[]()     
 #### [h2]对端跳转处理
      
       
-- 拉起应用       
+-        
+拉起应用。
+       
 对端收到分享的App Linking之后，系统拉起应用时有以下两种情况：
        
         
-- 应用未在后台运行：此时跳转应用，应在onCreate()方法中获取链接中的视频唯一标识符videoIndex。         
-```screen
+-          
+应用未在后台运行：此时跳转应用，应在onCreate()方法中获取链接中的视频唯一标识符videoIndex。
+         
+```TypeScript
 import { AbilityConstant, ConfigurationConstant, UIAbility, Want } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { window } from '@kit.ArkUI';
@@ -427,7 +435,7 @@ export default class EntryAbility extends UIAbility {
         videoIndex = urlObject.params.get('videoIndex') as string;
       } catch (err) {
         let error = err as BusinessError;
-        Logger.error(TAG, `parseURL err, errCode: ${error.code}, error message: ${error.message}`);
+        Logger.error(TAG, `parseURL err, errCode: ${error.code}, error mesage: ${error.message}`);
       }
       Logger.info(TAG, `getAid aid:${videoIndex}`);
     }
@@ -443,7 +451,7 @@ export default class EntryAbility extends UIAbility {
          
 在onWindowStageCreate()回调中使用windowStage.loadContent()方法加载详情页的URL为“pages/VideoPlay”。
          
-```screen
+```TypeScript
 onWindowStageCreate(windowStage: window.WindowStage): void {
   // ...
   let pageUrl: string = 'pages/Index';
@@ -459,15 +467,17 @@ onWindowStageCreate(windowStage: window.WindowStage): void {
       this.uiContext = windowObj.getUIContext();
     } catch (err) {
       let error = err as BusinessError;
-      Logger.error(TAG, `getMainWindowSync err, errCode: ${error.code}, error message: ${error.message}`);
+      Logger.error(TAG, `getMainWindowSync err, errCode: ${error.code}, error mesage: ${error.message}`);
     }
   });
 }
 ```
-
         
-- 应用已在后台运行：此时跳转应用，需在onNewWant()方法中获取链接中的视频唯一标识符videoIndex，并通过UIContext.getRouter().pushUrl()实现页面跳转。         
-```screen
+        
+-          
+应用已在后台运行：此时跳转应用，需在onNewWant()方法中获取链接中的视频唯一标识符videoIndex，并通过UIContext.getRouter().pushUrl()实现页面跳转。
+         
+```TypeScript
 export default class EntryAbility extends UIAbility {
   private uiContext: UIContext | undefined = undefined;
   private mVideoIndex: string = '';
@@ -489,7 +499,7 @@ export default class EntryAbility extends UIAbility {
             videoIndex: videoIndex
           }
         }).catch((error: BusinessError) => {
-          Logger.error(TAG, `pushUrl err, errCode: ${error.code}, error message: ${error.message}`);
+          Logger.error(TAG, `pushUrl err, errCode: ${error.code}, error mesage: ${error.message}`);
         });
       }
     }
@@ -497,10 +507,12 @@ export default class EntryAbility extends UIAbility {
   // ...
 }
 ```
-
         
-- 获取视频的唯一标识符videoIndex后，在视频播放页面根据该videoIndex并播放相应的视频内容。         
-```typescript
+        
+-          
+获取视频的唯一标识符videoIndex后，在视频播放页面根据该videoIndex并播放相应的视频内容。
+         
+```TypeScript
 @Entry
 @Component
 struct VideoPlay {
@@ -527,22 +539,24 @@ struct VideoPlay {
   }
 }
 ```
-
+        
        
-
       
-- 配置直达应用市场与延迟链接       
+      
+-        
+配置直达应用市场与延迟链接。
+       
 为提升用户未安装应用时的体验，可配置直达应用市场功能，引导用户下载安装应用，具体可参考：[通过直达应用市场能力跳转至应用市场下载详情页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-direct-to-ag)。配置完成后，当对端收到源端分享的App Linking链接时，若设备未安装目标应用，系统将直接跳转至应用市场的应用详情页，支持一键下载安装。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/paQ66k8VQcyMsgH3FqFvUw/zh-cn_image_0000002807107474.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/hOxiLko4ToicW0hsrmAw-w/zh-cn_image_0000002811259800.gif)
        
 同时，需要实现[延迟链接](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)功能，确保安装后首次启动可直达内容。安装完应用之后，开发者可以在用户首次打开应用时，使用延迟链接，直接跳转到视频播放页面，这一流程不仅优化了用户体验，还有助于提升链接的转化率。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/GKm__-_eQVW0_LVjc_hCjQ/zh-cn_image_0000002806947548.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3P72ncxyTTmWnbl83Nu0cQ/zh-cn_image_0000002839339707.gif)
        
-通过deferredLink.[popDeferredLink()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/applinking-deferredlink-api#popdeferredlink)接口获取原始App Linking链接，并根据解析该链接直接跳转至视频播放页面。
+通过deferredLink.[popDeferredLink](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/applinking-deferredlink-api#popdeferredlink)()接口获取原始App Linking链接，并根据解析该链接直接跳转至视频播放页面。
        
-```typescript
+```TypeScript
 @Entry
 @Component
 struct Index {
@@ -567,13 +581,15 @@ struct Index {
   // ...
 }
 ```
-
       
-- Web页面开发与部署       
-当应用未安装且未配置直达应用市场时，系统会打开浏览器加载视频播放Web页面来播放视频，保证应用在未安装的情况下也能体验播放视频功能，特别是与[通过延迟链接跳转至应用详情页功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)结合使用，详细请参见[Web页面开发与部署（可选）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/social-sharing-redirection#web页面开发与部署可选)。
+      
+-        
+Web页面开发与部署。
        
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/yJ1u7Pn7RJ-rPreJq4mDpQ/zh-cn_image_0000002835547177.png)
-
+当应用未安装且未配置直达应用市场时，系统会打开浏览器加载视频播放Web页面来播放视频，保证应用在未安装的情况下也能体验播放视频功能，特别是与[通过延迟链接跳转至应用详情页](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/applinking-deferredlink)结合使用，详细请参见[Web页面开发与部署（可选）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/social-sharing-redirection#web页面开发与部署可选)。
+       
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/LG_qVlAISaq1KUHU25nRDQ/zh-cn_image_0000002811099822.png)
+      
      
     
     

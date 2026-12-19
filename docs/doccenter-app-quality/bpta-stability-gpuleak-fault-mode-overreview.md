@@ -10,7 +10,7 @@
 - [单应用自渲染GPU内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-self-rendering-fault-mode)：应用通过自渲染的形式过量申请GPU内存超过阈值，系统会主动管控问题应用，造成应用前台闪退等体验影响。本文通过应用进行自渲染导致GPU内存泄漏的案例，为开发者提供了开发态和运维态的故障定位以及分析思路。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/nNf1EMKqQHukyWogxMMZ3A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/6xHyiU5gSG-BQzK2c5QTXQ/note_3.0-zh-cn.png) 
  
 开发者可通过阅读[内存基础知识](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-memory-basic-knowledge)了解内存基础概念。
   
@@ -71,7 +71,7 @@
  
 只有在上述条件均成立时，系统才会对问题应用执行管控操作（终止进程），从而优先保障整机稳定性，避免因资源耗尽导致黑屏、卡死等严重故障。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/xesmspfNTOmGouCW-UlGAw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/hRHx9S_bTGq9poeeW413KQ/note_3.0-zh-cn.png) 
  
 1. 低端设备的内存总量较小，更容易进入低内存状态。
   
@@ -125,7 +125,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/mH5kO3bESKCtce2oUyYVJA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/n1FHbuthQOSSlDWDBMs0Ag/note_3.0-zh-cn.png) 
  
 如果应用在同一个生命周期内触发多次故障上报，那么这几次故障事件会持有相同的app_running_unique_id，开发者可以根据app_running_unique_id对应用发生的多个故障进行关联。
   
@@ -294,7 +294,7 @@ C: vulkan image (Total memory: 2097152000)
 - 
 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/idN67CPjSuevIlh8Dza6Ow/zh-cn_image_0000002807782880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/TQKxzFeHTrGY9wkuUa4Jcw/zh-cn_image_0000002838551155.png)
   
 
 - 
@@ -422,7 +422,7 @@ C: gles default device (Total memory: 14721)
 - 
 开发者在调试过程中，如果遇到应用闪退或者冷起问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，如果原因为“GpuKiller”或者“ResourceLeak:Gpu Leak”如下图④所示，说明应用在调试过程中发生了GPU内存泄漏故障。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/oW9S8LR6S-WoLfM4HX2gfA/zh-cn_image_0000002835662881.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/nnPovo52Q9esQDGaAz7a8g/zh-cn_image_0000002810551242.png)
   
 
  
@@ -434,13 +434,13 @@ C: gles default device (Total memory: 14721)
 - 
 单击①处过滤泳道按钮，单击②处增加勾选Graphic Memory泳道。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/CFoFtdJIQ3OP-Wbw446kzQ/zh-cn_image_0000002835942883.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/7NUIy7N8TcqUUh59CWjEjg/zh-cn_image_0000002810551240.png)
   
 
 - 
 单击①处录制设置按钮，单击②处打开JS栈记录开关，单击③处打开异步回栈开关。由于NativeHeap的Malloc频率非常高，因此可以单击取消勾选④处Malloc复选框，不抓取应用Malloc内存分配栈，减少对GPU内存分析的影响。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/A2J_7eeDSA68d50OuSdlLg/zh-cn_image_0000002807502890.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/bXLkoR2iQGy6I8KnCLpVUg/zh-cn_image_0000002838671173.png)
   
 
   

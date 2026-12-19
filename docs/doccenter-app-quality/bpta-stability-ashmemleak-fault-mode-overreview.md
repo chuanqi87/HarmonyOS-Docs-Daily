@@ -13,7 +13,7 @@
 - [ASHMEM内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-ashmemleak-fault-mode)：应用在使用ASHMEM进行IPC数据传输、图像共享或媒体缓冲等场景中，因未正确释放ASHMEM机制创建的共享内存区域导致内存持续占用超过系统管控阈值，系统会主动管控问题应用，造成应用前台闪退等故障。此文通过典型的ASHMEM内存泄漏案例，为开发者提供开发态和运维态的问题分析思路。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gL6Dxf0RSImTTpkSts4T_g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/V-UrT6NeQqOlXmKx6iqRMA/note_3.0-zh-cn.png) 
  
 开发者可通过阅读[内存基础知识](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-memory-basic-knowledge)了解内存基础概念。
   
@@ -65,7 +65,7 @@ ASHMEM在HarmonyOS中的主要使用场景包括：
  
 只有在上述条件均成立时，系统才会管控问题应用进程，从而优先保障整机稳定性，避免因资源耗尽导致重启、冻屏等严重故障。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/fQppyTlmSLmBT8nTX8f24w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/8QNoArc9TxqmX5lP6lSqAg/note_3.0-zh-cn.png) 
  
 1. 低端设备的内存总量较小，更容易进入低内存状态。
   
@@ -121,7 +121,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
  
 其中，reason字段为AshmemKiller，foreground字段为true，说明此次应用终止是因为系统检测到应用ASHMEM内存占用超过系统前台管控阈值，触发了系统前台管控。开发者也可以通过[params字段说明](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-app-killed-events#params字段说明)了解更详细的故障参数说明。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Ccwcbtv2QT-FC3arKESblQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/YEU01RMoQD66GBFZC2WY0Q/note_3.0-zh-cn.png) 
  
 如果应用在同一个生命周期内触发多次故障上报，那么这几次故障事件会持有相同的app_running_unique_id，开发者可以根据app_running_unique_id对应用发生的多个故障进行关联。
   
@@ -179,7 +179,7 @@ com.example.lk	23632	        67	328330	        23632	        dev/ashmem/Create P
 ************ endl ************
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/F97IahsRTzuATDjTSiM_ug/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/LK7viKStTT6M_gewdlT-RA/note_3.0-zh-cn.png) 
  
 ASHMEM内存维测日志中，一行代表申请的一个ASHMEM内存的句柄，magic是ASHMEM的唯一标识符。如果遇到两行ASHMEM的magic一致，说明两个ASHMEM句柄指向了同一块ASHMEM内存，在计算总内存占用的时候要做去重处理。
   
@@ -219,7 +219,7 @@ ASHMEM内存维测日志中，一行代表申请的一个ASHMEM内存的句柄�
 - 
 结合调用栈对代码进行分析，找到泄漏根因。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/cG1hTge_SQmRnnx2GYkJGg/zh-cn_image_0000002807502884.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Kt87z9wbSa25GiUwtPf8Ww/zh-cn_image_0000002838672269.png)
   
 
  
@@ -297,7 +297,7 @@ com.example.lk  46206   67      328444  46206   dev/ashmem/XXXXXXXXXX   10484644
 - DevEco Profiler调优工具：开发者可以通过使用DevEco Studio的Profiler调优功能对应用进程的内存申请趋势以及内存申请调用栈进行分析，定位出具体泄漏点。更多功能可参考[DevEco Profiler调优工具简介](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler)。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/sxoeHhR4SO2nuK0_ZdNbpQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/lEbOXuNaSOWb0r8tSRHllQ/note_3.0-zh-cn.png) 
  
 hidumper命令行工具更多用于实时观察应用的内存占用和ASHMEM内存使用情况，无法帮助开发者直接定位到内存泄漏点，更多用于脚本压测。而DevEco Studio的Profiler调优功能不仅能图形化展示应用的内存增长趋势，还可以抓取出录制过程中应用申请的内存和对应的内存调用栈。因此，推荐开发者在开发态分析问题时优先使用DevEco Studio的Profiler调优功能分析ASHMEM内存泄漏问题。
   

@@ -3,7 +3,7 @@
 []()[]()  
 # 冷启网络预建链
  
-
+ 
 []()[]()
 #### 概述
 
@@ -13,7 +13,7 @@
  
 预建链技术的核心价值体现在三个方面：提升性能、优化用户体验和提高资源利用率。通过将建链过程与业务逻辑并行执行，预建链通常可节省400-700ms的网络耗时，使首屏内容加载更快，减少用户等待时间，提升应用流畅度和响应速度。在网络条件稳定的情况下，提前建立连接还可充分利用网络带宽，避免后续请求的建链等待。
  
- 
+  
 []()[]()
 #### 实现原理
 
@@ -23,13 +23,13 @@
  
 使用预建链请求与未使用预建链请求时序对比图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/KSBTiK9hTGOZL1rJ5MEbHg/zh-cn_image_0000002806947688.png)                     ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/cZ_qiv9FTBmbFNuGVMzcDA/zh-cn_image_0000002806947686.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/qqKRywI3SLmBHEUeC3NCZw/zh-cn_image_0000002810427092.png) ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Q4u8h3cNSB6PQoi61uvKfw/zh-cn_image_0000002838587005.png)
  
- 
+  
 []()[]()
 #### 冷启动网络预热
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
@@ -37,15 +37,23 @@
  
 典型应用场景包括：
  
-1. 图片列表加载：新闻类、社交类应用启动后，首屏需要加载大量图片，每张图片都需要独立的网络请求。
- 
-2. 配置数据拉取：应用启动时需要从服务器拉取配置信息和用户数据等，这些请求的连接建立延迟会影响首屏展示。
- 
-3. 视频流媒体：视频应用启动时需要建立与媒体服务器的连接，提前建立连接可以加快视频播放的启动速度。
+
+- 
+图片列表加载：新闻类、社交类应用启动后，首屏需要加载大量图片，每张图片都需要独立的网络请求。
+  
+
+- 
+配置数据拉取：应用启动时需要从服务器拉取配置信息和用户数据等，这些请求的连接建立延迟会影响首屏展示。
+  
+
+- 
+视频流媒体：视频应用启动时需要建立与媒体服务器的连接，提前建立连接可以加快视频播放的启动速度。
+  
+
  
 在这些场景中，如果能在应用启动阶段提前建立与目标服务器的网络连接，当实际数据请求发生时即可直接使用已建立的连接，从而大幅提升首屏加载速度。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
@@ -53,7 +61,7 @@
  
 1.与目标服务器预建链：创建HTTP请求对象，并将connectOnly属性设置为true，表示仅建立连接而不传输数据，使用[getDefaultSession()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-rcp#getdefaultsession)执行预建链请求。
  
-```screen
+```TypeScript
 try {
   const request = new rcp.Request(item.albumUrl, 'GET');
   request.configuration = {tracing: tracingConfig, security: securityConfig};
@@ -71,13 +79,11 @@ try {
  
 在应用启动时，使用预建链请求与非预建链正常请求对比：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/hC4Xug8aSRWXLYsYf5ZxZg/zh-cn_image_0000002807107596.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/3LV5F4c9QVya5f2h_lscSA/zh-cn_image_0000002810587086.png)
  
 2.连接复用获取数据：当实际数据请求发起时，直接复用预建链阶段已建立的连接，跳过连接建立过程，实现向目标服务器动态预取数据，以优化资源加载。
  
-```screen
+```TypeScript
 const request = new rcp.Request(item.albumUrl, 'GET');
 request.configuration = {tracing: tracingConfig, security: securityConfig};
 // ...
@@ -102,13 +108,13 @@ try {
  
 从应用启动到发起请求获取数据内容，使用预建链技术与正常请求对比：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/oe1uSVwWTTykANj34whuTw/zh-cn_image_0000002835387347.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/9SI3vXidQAeHNy4w57eHRw/zh-cn_image_0000002838707021.gif)
  
- 
+  
 []()[]()
 #### 常见问题
 
- 
+  
 []()[]()
 #### [h2]适用场景
 
@@ -120,7 +126,7 @@ try {
  
 预建链技术主要适用于冷启动场景或可以提前预测资源URL的场景。对于无法预测URL或资源动态生成的场景，预建链效果有限。建议在应用启动时预建链高频访问的固定资源，如配置服务器、CDN域名等。
  
- 
+  
 []()[]()
 #### [h2]资源消耗
 
@@ -132,7 +138,7 @@ try {
  
 预建链仅建立TCP连接，不传输数据，因此消耗的资源较少。每个预建链请求会占用一个TCP连接，建议根据实际需求控制并发数量，避免过多连接占用系统资源。
  
- 
+  
 []()[]()
 #### [h2]评估预建链效果
 
@@ -144,7 +150,7 @@ try {
  
 可以通过对比预建链前后的首屏加载时间、建链耗时等指标来评估效果。配置RCP的[TracingConfiguration](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/remote-communication-rcp#tracingconfiguration)中耗时采集相关的属性，可以获取详细的网络请求时序信息，包括DNS解析时间、TCP连接时间、TLS握手时间等。
  
- 
+  
 []()[]()
 #### 示例代码
 

@@ -33,7 +33,7 @@
  
 如果驱动或应用层未正确释放引用计数或未解除映射，系统则无法回收或重新利用DMA内存。系统检测到应用DMA内存值大于一定阈值时，会判定应用进程发生了DMA内存泄漏故障，上报DMA内存泄漏事件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/fhgzO5JHQAaBtnIRZhGc4w/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ZNfVNSwDQ6-9keGd2o8bqw/note_3.0-zh-cn.png) 
  
 在HarmonyOS上，DMA内存与ION内存都代表同一种类型的内存，不做专门区分。
   
@@ -63,7 +63,7 @@
  
 只有在上述条件均成立时，系统才会管控此问题应用，以保障整机稳定性，避免因资源耗尽导致重启、冻屏等严重故障。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/tyRgH6LjQwazln2iLavSHQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/R0pvoaS8Sjiaxu4f6U1V1g/note_3.0-zh-cn.png) 
  
 1. 低端设备的内存总量较小，更容易进入低内存状态。
   
@@ -121,7 +121,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
  
 其中，reason字段为ResourceLeak(IonLeak)，foreground字段为false，说明此次应用终止是因为系统周期检测发现应用DMA内存占用超过单应用阈值，触发了系统后台管控。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/NFnnS0kaR8681G6Xel6VZA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/KRIJ7iowTg25DM9-tKY3WQ/note_3.0-zh-cn.png) 
  
 如果应用在同一个生命周期内触发多个故障，那么这几次故障事件会持有相同的app_running_unique_id，开发者可以根据app_running_unique_id对应用发生的多个故障进行关联。
   
@@ -186,7 +186,7 @@ xample.dfx_test	28812   	96      	131563520	13453   	1428    	allocator_host	src
 ************ endl ************
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Ds6a_nsERz-IzxTSeiqbaQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/KAcSkUVuSZyZO26kJQB9Mw/note_3.0-zh-cn.png) 
  
 DMA内存维测中，一行代表申请的一个DMA内存的句柄，ino是dma_buf唯一的标识。如果遇到两行dma_buf的ino一致，说明两个DMA句柄指向了同一块dma_buf，在计算总内存占用的时候要做去重处理。
   
@@ -367,7 +367,7 @@ com.example.dfx_test  28812   	67      	130965504	7899    	28812   	xample.dfx_t
 - 
 结合调用栈对代码进行分析，找到泄漏根因。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/jdrq8z-PTGuimdamith0ig/zh-cn_image_0000002835662879.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3gAsydzNT6eQgvn3Jira0w/zh-cn_image_0000002810391756.png)
   
 
  
@@ -448,7 +448,7 @@ DevEco Profiler调优工具：开发者可以通过使用DevEco Studio的Profile
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Fv6nmb3mQu6bLYsCS70XEQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/7DdV8BvIT6muZG9s3ELYaQ/note_3.0-zh-cn.png) 
  
 hidumper命令行工具更多用于实时观察应用的内存占用和DMA内存使用详情，无法帮助开发者直接定位到内存泄漏点，更多用于脚本压测。而DevEco Studio的Profiler调优功能不仅能图形化展示应用的内存增长趋势，还可以抓取出录制过程中应用申请的内存和对应的内存调用栈。因此，推荐开发者在开发态分析问题时优先使用DevEco Studio的Profiler调优功能分析DMA内存泄漏问题。
   
@@ -460,7 +460,7 @@ hidumper命令行工具更多用于实时观察应用的内存占用和DMA内存
 
 开发者在调试过程中，如果遇到应用闪退或者后台冷启问题，可以在DevEco Studio中找到日志组件如下图1处，再选择应用终止如下图2处，单击3选择应用进程名，筛选出调试应用的历史退出原因，如果原因为“ResourceLeak(IonLeak)”如下图4所示，说明应用在调试过程中发生了DMA内存泄漏故障。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/T2qqZxVWQJG0NjL5J_JFcg/zh-cn_image_0000002835942881.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/F83Bc_XwQwKpTkz0Ajue6g/zh-cn_image_0000002838551685.png)
  
 确认问题为DMA内存泄漏后，推荐开发者使用DevEco Studio的Profiler工具中的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-insight-session-allocations)。具体分析步骤如下：
  
@@ -468,7 +468,7 @@ hidumper命令行工具更多用于实时观察应用的内存占用和DMA内存
 - 
 启动录制前先在Allocation的配置页中执行如下图所示的准备工作：单击下图1处录制设置按钮，单击下图2处打开JS栈记录开关，单击下图3处打开异步回栈开关。由于NativeHeap的Malloc频率非常高，可以单击取消勾选4处的Malloc复选框，不抓取应用Malloc内存分配栈，减少对DMA内存分析的影响。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/a-1Y5re2QWizg_UxXaFIlg/zh-cn_image_0000002807502888.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/fFJ_222KQJqjjqOX0LDMIw/zh-cn_image_0000002810391758.png)
   
 
 - 

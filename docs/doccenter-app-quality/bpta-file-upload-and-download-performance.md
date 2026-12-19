@@ -61,7 +61,7 @@
  
 图1 模块流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/9CT82wlFQr-2z-ykmTqALQ/zh-cn_image_0000002835942525.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/7btZrBg_QamS-LoSNYb4GA/zh-cn_image_0000002810391258.png)
  
   
 []()[]()
@@ -119,7 +119,7 @@
  
 图2 上传数量和耗时对比图表
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/eOt7OqqJQ0Kb_ig2sm5AxQ/zh-cn_image_0000002807502532.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Im7VFDUQSsWoZUMsQ5P3SA/zh-cn_image_0000002810551262.png)
  
 由于上传耗时受网络状态影响较大，结果取多次测量的最小值。尽管如此，数据仍显示优化前的耗时呈线性增长，而压缩优化后的耗时在上传文件数量较少时变化不明显，甚至因额外的压缩处理而增加耗时。然而，随着上传照片数量的增加，优化后的耗时与优化前的差距逐渐增大，优化效果更加显著。
  
@@ -232,7 +232,7 @@ request（上传下载）：用于实现文件上传操作，并支持在上传�
  
 图3 断点续传上传流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/WZ17QJN1Q--klB9QPsxgoA/zh-cn_image_0000002807782524.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/LC0jz-FKQtGFZBAApuFLfw/zh-cn_image_0000002838671195.png)
  
 
 - 导入相关模块:
@@ -451,7 +451,7 @@ async createBackgroundTask(downloadList: Array<string[]>) {
 await downTask.start();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/cs-z0zuPS5CgiR-_urPuqg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/IbQ85HDyRMump3hOu5ctbg/note_3.0-zh-cn.png) 
  
 对文件进行上传下载过程中，若在错误的任务状态下调用了不应使用的接口，在不支持的状态上操作任务，任务分组不存在或已移除等情况，均会导致无法正常停止、恢复文件的上传下载任务。具体可参考[上传下载错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-request)。
   
@@ -465,7 +465,7 @@ await downTask.start();
  
 以具体场景为例，下图是常见的多文件下载列表：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/-9ULeIiMQJ-4qwo0aOB5-A/zh-cn_image_0000002835662525.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/i1S0FqelQZ2ngXLT3elKNQ/zh-cn_image_0000002838551181.png)
  
 进入页面后，点击“全部开始”按钮，启动所有文件的下载任务。点击“全部暂停”按钮，暂停所有文件的下载任务。再次点击“全部开始”按钮，可重新启动未完成的下载任务。下载完成的文件将保存在应用的缓存路径下。如果下载失败，通常是因为网络不稳定，点击“全部开始”按钮可重新下载。
  

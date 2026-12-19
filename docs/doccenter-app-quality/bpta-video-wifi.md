@@ -33,8 +33,8 @@ setTransDesc(transDesc);
  
 
 - 按聚合方式下载时，例如每20s下载一次，每次下载3到5s，Wi-Fi器件在大部分时间处于idle状态，实测Wi-Fi功耗为35mA。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/56ead0KsSwGmR07TDJAGgg/zh-cn_image_0000002835547653.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/b-Z9Re3CQS6LzWluuUpr3A/zh-cn_image_0000002838672549.png)
  
 
 - 当以小流量持续下载时，例如每1s下载一次，Wi-Fi器件的空闲时间会减少。实测结果显示，小流量持续下载的Wi-Fi功耗为55mA，而聚合下载的功耗为35mA。因此，建议应用采用聚合方式下载，以避免小流量持续下载导致的高Wi-Fi功耗。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Gv9KJNI2Q2KSCl0gzttFag/zh-cn_image_0000002835387677.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/uFJk3uu4QkioJQ5OgBhH8A/zh-cn_image_0000002838552537.png)

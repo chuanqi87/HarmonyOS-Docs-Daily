@@ -1,164 +1,171 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-smartwatchnavigation)
 
 []()[]()  
-# 智能穿戴导航协同 
+# 智能穿戴导航协同
  
-
+ 
 []()[]()
 #### 概述
 
 本文以智能手表的协同导航功能为典型案例，系统阐述了手机与智能穿戴设备通过通信协作实现地图导航的技术方案，主要包含了智能穿戴设备协同导航的体验设计、方案设计、界面开发及功能开发。
  
 
-- [体验设计](#section1736651042110)：从设计与交互层面，展示智能穿戴设备协同导航的体验设计要点。
+- 
+[体验设计](#体验设计)：从设计与交互层面，展示智能穿戴设备协同导航的体验设计要点。
+  
 
-- [方案设计](#section8229111792118)：从交互流程层面，展示智能穿戴设备协同导航应用整体的实现方案。
+- 
+[方案设计](#方案设计)：从交互流程层面，展示智能穿戴设备协同导航应用整体的实现方案。
+  
 
-- [界面开发](#section15111857670)：从手机与智能穿戴设备双端，展示手机与智能穿戴设备协同导航中的界面开发要点。
+- 
+[界面开发](#界面开发)：从手机与智能穿戴设备双端，展示手机与智能穿戴设备协同导航中的界面开发要点。
+  
 
-- [功能开发](#section88311141387)：展示智能穿戴设备协同导航应用中的核心功能开发的原理与开发步骤。
+- 
+[功能开发](#功能开发)：展示智能穿戴设备协同导航应用中的核心功能开发的原理与开发步骤。
+  
 
  
- 
+  
 []()[]()
 #### 体验设计
 
-本章节从[UX设计](#section10370135220120)和[UI交互](#section1914862101311)两个维度，详细阐述智能穿戴设备协同导航的体验设计方案。
+本章节从[UX设计](#ux设计)和[UI交互](#ui交互)两个维度，详细阐述智能穿戴设备协同导航的体验设计方案。
  
- 
+  
 []()[]()
 #### [h2]UX设计
 
 在智能穿戴设备协同导航实践中，涉及手机与智能穿戴设备的互联通信，双方协同完成导航功能，因此UX设计需要同时考虑手机端与智能穿戴设备端。手机端UX设计以地图展示页为核心，智能穿戴设备端UX设计以地图展示页、导航页为核心，具体设计如下表所示。
+ 
+表1 智能穿戴设备协同导航手机与智能穿戴设备侧UX设计
   
 
-表1 智能穿戴设备协同导航手机与智能穿戴设备侧UX设计
- | 
-手机侧页面
-   | 
-效果图（手机）
-   | 
-效果图（智能穿戴设备）
+
+ | 手机侧页面  | 效果图（手机）  | 效果图（智能穿戴设备） 
   
-  
- | 
-首页（地图展示页）
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/pLFJOdTWTeaA7v5GnTOTbg/zh-cn_image_0000002835387425.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/0fYAk4UTRAGFe8cdEmImrA/zh-cn_image_0000002807107672.png)
-  
+ | 首页（地图展示页）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bGIljq6FQEKTohljOleO6g/zh-cn_image_0000002838707045.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Siyf-gaPRoG73eNDdQBHDw/zh-cn_image_0000002810427118.png) 
  
- | 
-导航页
-   | 
-不涉及
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/BbVpye9pSgq49fL-qgNxzA/zh-cn_image_0000002806947758.png)
-  
+ | 导航页  | 不涉及  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5io90HFTQ1CuaFIAnkx3KQ/zh-cn_image_0000002838587031.png) 
   
  
  
- 
+  
 []()[]()
 #### [h2]UI交互
 
 智能穿戴设备协同导航的UI交互设计主要包含以下关键特性：
  
 
-- 导航提醒：手表通过振动反馈提示用户。
+- 
+导航提醒：手表通过振动反馈提示用户。
+  
 
-- 双端同步：目的地选择在手机与手表端实时同步。
+- 
+双端同步：目的地选择在手机与手表端实时同步。
+  
 
-- 常亮显示：导航过程中保持手表屏幕常亮，导航结束后关闭常亮。
+- 
+常亮显示：导航过程中保持手表屏幕常亮，导航结束后关闭常亮。
+  
 
-- 交互控制：支持通过旋转表冠缩放地图视图。
+- 
+交互控制：支持通过旋转表冠缩放地图视图。
+  
 
  
- 
+  
 []()[]()
 #### 方案设计
 
 本章节将系统阐述智能穿戴设备协同导航的交互逻辑，完整呈现手机与智能穿戴设备协同的实现方案。
  
- 
+  
 []()[]()
 #### [h2]实现方案
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/H6RT5GeBRRS_b-_0wK2-8Q/zh-cn_image_0000002806947760.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/66Nnv9sFRpC8rahI2Av59g/zh-cn_image_0000002810587112.jpg)
  
-
- 
- 
+  
 []()[]()
 #### 界面开发
 
 本章节将详细阐述协同导航场景下手机端与智能穿戴设备端的核心界面开发规范，重点解析双端界面开发的关键技术要点。
  
- 
+  
 []()[]()
 #### [h2]手机端界面开发核心要点
 
 手机端界面开发规范要点：
  
 
-- 沉浸式地图展示：全屏适配，优化视觉呈现。
+- 
+沉浸式地图展示：全屏适配，优化视觉呈现。
+  
 
-- 交互设计：采用半模态转场实现操作按钮唤起。
+- 
+交互设计：采用半模态转场实现操作按钮唤起。
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/tWnvp8m9T7SsGcjw1-GjdA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Twzq8n-yQGqaxBls1222eQ/note_3.0-zh-cn.png) 
+ 
 沉浸式地图展示，开发者可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。
- 
+  
 操作按钮的唤起，开发者可以参考[半模态转场](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition)。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]智能穿戴设备端界面开发核心要点
 
 由于智能穿戴设备屏幕尺寸有限且采用圆形表盘设计，界面开发需特别注意：
  
 
-- 内容适配：确保显示内容完整居中，避免挤压或截断。
+- 
+内容适配：确保显示内容完整居中，避免挤压或截断。
+  
 
-- 布局优化：针对圆形屏幕特性进行UX适配。
+- 
+布局优化：针对圆形屏幕特性进行UX适配。
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/gcilUhnsSp6YpNXxFaKaWA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/lbVd84kuSECvaMbwpp6WRQ/note_3.0-zh-cn.png) 
+ 
 智能穿戴设备界面开发具体可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)。
- 
+  
 
  
- 
+  
 []()[]()
 #### 功能开发
 
-本章节将详细解析智能穿戴设备协同导航的核心功能开发，重点阐述[地图操作](#section1084068101014)、[互联通信](#section5132818141013)、[消息通知](#section113733017108)和[振感提示](#section15991113613101)四大核心功能的实现方案，为开发者提供明确的技术指导。
+本章节将详细解析智能穿戴设备协同导航的核心功能开发，重点阐述[地图操作](#地图操作)、[互联通信](#互联通信)、[消息通知](#消息通知)和[振感提示](#振感提示)四大核心功能的实现方案，为开发者提供明确的技术指导。
  
- 
+  
 []()[]()
 #### [h2]地图操作
 
-地图操作主要涉及地图展示以及地图绘制两个功能，地图展示能力开发者可以参考[显示地图](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-presenting)。
+地图操作主要涉及地图展示以及地图绘制两个功能，地图展示能力开发者可以参考[显示地图](https://developer.huawei.ditamap)。
  
-智能穿戴设备协同导航的地图绘制功能通过[MapComponentController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller)实现，具体包含以下核心操作：
+智能穿戴设备协同导航的地图绘制功能通过[Class (MapComponentController)](https://developer.huawei.ditamap)实现，具体包含以下核心操作：
  
 地图点击（目的地标记）：
  
 图1 地图点击操作时序图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/x6RKydOhSmS726g4REfkYA/zh-cn_image_0000002835387427.jpg)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/wos80kYYQoeKGQWGcG5mZQ/zh-cn_image_0000002838707047.jpg)
  
 开发步骤如下：
  
 
-- 注册地图点击事件监听器，在回调函数中将触点的地理坐标持久化存储至destination_Position状态变量中。
-
-
-```typescript
+- 
+注册地图点击事件监听器，在回调函数中将触点的地理坐标持久化存储至destination_Position状态变量中。
+    
+```TypeScript
 // Destination location information obtained based on the map click event.
 @StorageLink('destination_Position') @Watch('changeDestinationPositionMark') destination_Position: mapCommon.LatLng =
   {
@@ -199,14 +206,12 @@ aboutToAppear(): void {
   }
 }
 ```
- 
+  
 
-
-
-- 监听destination_Position变化，调用[addMarker()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#addmarker)动态更新目的地地图标记。
-
-
-```typescript
+- 
+监听destination_Position变化，调用[addMarker()](https://developer.huawei.ditamap)动态更新目的地地图标记。
+    
+```TypeScript
 // Destination location information obtained based on the map click event.
 @StorageLink('destination_Position') @Watch('changeDestinationPositionMark') destination_Position: mapCommon.LatLng =
   {
@@ -242,18 +247,16 @@ async changeDestinationPositionMark() {
   }
 }
 ```
- 
-
-
+  
 
  
 路径导航：
  
 
-- 根据当前位置与目的地位置，生成导航路线信息。
-
-
-```typescript
+- 
+根据当前位置与目的地位置，生成导航路线信息。
+    
+```TypeScript
 Button($r('app.string.DrawRoute'))
   .width(158)
   .height(40)
@@ -274,114 +277,88 @@ Button($r('app.string.DrawRoute'))
     drawRouteUtil.drawRoute(this.mapController, result.routes[0].steps[0].roads)
   })
 ```
+  
+
+- 
+通过调用[addPolyline()](https://developer.huawei.ditamap)接口，结合导航路线信息，绘制可视化路径。
+  
+
  
-
-
-
-- 通过调用[addPolyline()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#addpolyline)接口，结合导航路线信息，绘制可视化路径。
-
-
-```screen
-/*
- * Draw a navigation route on a map
- * The first parameter needs to be transferred to MapComponentController to operate the map.
- * The second parameter needs to pass in the navigation information to draw the navigation route.
- * @param mapController : map controller for drawing markers or routes on a map.
- * @param steps : Navigation route information obtained through the Map Kit
- */
-async drawRoute(mapController: map.MapComponentController | undefined, steps: Array<navi.RouteRoad>) {
-  if (mapController === undefined) {
-    hilog.info(0X0000, TAG, 'Drawing failed');
-    return;
-  }
-  let roads: Array<mapCommon.LatLng> = [];
-  let des_arr: RouteInfomation[] = [];
-  for (let index = 0; index < steps.length; index++) {
-    for (let i = 0; i < steps[index].polyline.length; i++) {
-      roads.push(steps[index].polyline[i]);
-      des_arr.push(new RouteInfomation(steps[index].action as string, steps[index].distance, steps[index].duration))
+```TypeScript
+  /*
+   * Draw a navigation route on a map
+   * The first parameter needs to be transferred to MapComponentController to operate the map.
+   * The second parameter needs to pass in the navigation information to draw the navigation route.
+   * @param mapController : map controller for drawing markers or routes on a map.
+   * @param steps : Navigation route information obtained through the Map Kit
+   */
+  async drawRoute(mapController: map.MapComponentController | undefined, steps: Array<navi.RouteRoad>) {
+    if (mapController === undefined) {
+      hilog.info(0X0000, TAG, 'Drawing failed');
+      return;
     }
-  }
-
-  // The route segment information is stored in the AppStorage and then sent to the watch through the WearEngine.
-  AppStorage.setOrCreate('routeInfomation', des_arr);
-
-  let polylineOption: mapCommon.MapPolylineOptions = {
-    points: roads,
-    color: 0xFF089C57,
-    jointType: mapCommon.JointType.ROUND,
-    width: 24
-  };
-
-  // Use MapComponentController to draw a route on a map
-  mapController.addPolyline(polylineOption).then(() => {
-    hilog.info(0X0000, TAG, 'Drawing success');
-  })
-  .catch((error: Error) => {
-    let err = error as BusinessError;
-    if (err.code) {
-      hilog.error(0x0000, TAG,
-        `Failed to add poly line. Cause code: ${err.code}, message: ${err.message}`);
+    let roads: Array<mapCommon.LatLng> = [];
+    let des_arr: RouteInfomation[] = [];
+    for (let index = 0; index < steps.length; index++) {
+      for (let i = 0; i < steps[index].polyline.length; i++) {
+        roads.push(steps[index].polyline[i]);
+        des_arr.push(new RouteInfomation(steps[index].action as string, steps[index].distance, steps[index].duration))
+      }
     }
-  });
-}
+
+    // The route segment information is stored in the AppStorage and then sent to the watch through the WearEngine.
+    AppStorage.setOrCreate('routeInfomation', des_arr);
+
+    let polylineOption: mapCommon.MapPolylineOptions = {
+      points: roads,
+      color: 0xFF089C57,
+      jointType: mapCommon.JointType.ROUND,
+      width: 24
+    };
+
+    // Use MapComponentController to draw a route on a map
+    mapController.addPolyline(polylineOption).then(() => {
+      hilog.info(0X0000, TAG, 'Drawing success');
+    })
+    .catch((error: Error) => {
+      let err = error as BusinessError;
+      if (err.code) {
+        hilog.error(0x0000, TAG,
+          `Failed to add poly line. Cause code: ${err.code}, message: ${err.message}`);
+      }
+    });
+  }
 ```
  
-
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/khQ2UDG1Tne78aDCClC_cA/note_3.0-zh-cn.png) 
+ 
+地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](https://developer.huawei.ditamap)。
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/CE199NpfQ4OGpZ07LVSqGQ/note_3.0-zh-cn.png) 
-
-地图实现依赖Map Kit能力，使用前首先需要申请Map服务，详情请参考Map Kit[开发准备](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-config-agc)。
- 
-
- 
- 
+  
 []()[]()
 #### [h2]互联通信
 
 智能穿戴设备协同导航系统通过设备间通信协议实现双端数据同步，各类消息通过头部TAG标志位进行区分，具体消息类型定义如下表所示：
+ 
+表2 消息实体类型表
   
 
-表2 消息实体类型表
- | 
-消息类型
-   | 
-TAG标志位取值
-   | 
-作用
+
+ | 消息类型  | TAG标志位取值  | 作用 
   
-  
- | 
-路线信息
-   | 
-0
-   | 
-用于同步导航路线信息。
-  
+ | 路线信息  | 0  | 用于同步导航路线信息。 
  
- | 
-目的地定位
-   | 
-1
-   | 
-用于同步目的地定位信息。
-  
+ | 目的地定位  | 1  | 用于同步目的地定位信息。 
  
- | 
-信号信息
-   | 
-2及以上
-   | 
-用于通知，包括手机侧告知手表侧导航已开启、手表侧告知手机侧导航结束等。
-  
+ | 信号信息  | 2及以上  | 用于通知，包括手机侧告知手表侧导航已开启、手表侧告知手机侧导航结束等。 
   
  
  
 在对端消息监听（手机端与智能穿戴设备端均使用，监听对方发来的消息）的回调中，会对发送的消息进行转码，并根据TAG标志位进行数据的存储，分别用于不同的逻辑。
  
-```screen
+```TypeScript
 /**
  * Callback Method for Listening to Peer Communication.
  */
@@ -413,25 +390,25 @@ private onMsgCallback: Callback<wearEngine.P2pMessage> = (data: wearEngine.P2pMe
     }
   } catch (err) {
     let error = err as BusinessError;
-    hilog.error(0x0000, 'CommunicationUtils.onMsgCallback',
-      `Json.parse error,err.code is ${error.code}, messsage is ${error.message}`);
+    hilog.error(0x0000, 'onMsgCallback',
+      `Json.parse error,err.code is ${error.code}, message is ${error.message}`);
   }
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/4zahXHKoQlG8u-dtOUWqqg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/6zRRNs4oTc6M5BJikmKcgQ/note_3.0-zh-cn.png) 
+ 
 手机手表互联通信的具体实现，详情可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)与[应用间消息通信](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/p2p_communication)。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]消息通知
 
 在导航启动阶段，手机端需通过WearEngine提供的notify()接口向智能穿戴设备端发送通知消息，告知手表端导航开始。
  
-```typescript
+```TypeScript
 /*
  * Method of notifying a message to watch.
  */
@@ -462,19 +439,19 @@ notifyMessage() {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/y_yKZixKRT6I5beCBAFjaw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/7KnFb8XfTyeYu2g18veETQ/note_3.0-zh-cn.png) 
+ 
+消息通知依赖WearEngine服务，详情可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)与[穿戴设备模板化通知](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/device_notification)。
+  
 
-消息通知依赖Wearengine服务，详情可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)与[穿戴设备模板化通知](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/device_notification)。
  
-
- 
- 
+  
 []()[]()
 #### [h2]振感提示
 
-在导航过程中，智能穿戴设备需通过振动反馈机制向用户提供振动提示。
+在导航过程中，智能穿戴设备通过振动反馈机制向用户提供振动提示。
  
-```typescript
+```TypeScript
 // Vibration Tools Class
 export class VibratorUtil {
   /*
@@ -504,13 +481,13 @@ export class VibratorUtil {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/3SyR2hu5TEirDOZ-aUr3nA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/KQN16NuKRyGI-qG5Kyviaw/note_3.0-zh-cn.png) 
+ 
 使用振动需要进行权限申请，详情可参考[振动开发指导(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/vibrator-guidelines)。
- 
+  
 
  
- 
+  
 []()[]()
 #### 示例代码
 

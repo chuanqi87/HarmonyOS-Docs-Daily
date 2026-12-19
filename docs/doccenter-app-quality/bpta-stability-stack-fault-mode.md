@@ -33,7 +33,7 @@
 
 开发者可以根据[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#基础日志分析方法)对日志中的轻量化Smaps维测日志进行分析，如果Category类型中“stack”的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到栈内存泄漏问题。如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志获取方法)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志分析方法)对调用栈进行分析并找到泄漏点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/j94Wh44LQsCwdmO5DC8seA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/5Yhj6Dk3TKWCt4h8eLDuhQ/note_3.0-zh-cn.png) 
  
 应用内存泄漏的速度对应用内存栈的有效性影响较大，过快或过慢都可能导致内存调用栈无法命中泄漏点。对于快速泄漏问题，推荐开发者参考[订阅资源泄漏事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-resourceleak-events-arkts)方法，在订阅资源泄漏事件的同时，通过configEventPolicy()方法补充订阅应用页面切换信息，以此分析泄漏场景，并在开发态对泄漏问题进行复现和定位。
   
@@ -108,7 +108,7 @@ LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
 - 
 筛选出线程个数申请异常的线程及其调用栈，如下图5处框选的内容：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/DeRoHSlOTSi_HSyuls0Djw/zh-cn_image_0000002807782908.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ljX_hapTQfyBHCcOBnOs1A/zh-cn_image_0000002810391308.png)
   
 
   
@@ -116,7 +116,7 @@ LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
 - 
 分析调用栈指向的代码段，发现应用循环申请线程，且该线程一直运行未释放，最终导致了RSS内存泄漏：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/DREprpmcQ56csJDZ2ID3zQ/zh-cn_image_0000002835662909.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/wDsgBQ9SRPaWpIWKPjlnJQ/zh-cn_image_0000002838551237.png)
   
 
  
@@ -166,13 +166,13 @@ Size        Rss         Pss         Clean       Dirty       Clean       Dirty   
 - 
 先单击下图1处Call Trees按钮，再单击下图2处筛选Created & Existing，找到异常的线程申请调用栈如下图3处框中所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Pe27F1oSQJKf74Z7unoDUA/zh-cn_image_0000002835942911.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/2I_FV1tdRnChfsZL-7ZA6g/zh-cn_image_0000002810391310.png)
   
 
 - 
 分析调用栈指向的代码段，发现应用正在循环申请线程，且该线程一直运行未释放，最终导致了RSS内存泄漏：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/6Iw-Z6qKTrizPhf0jD-5xQ/zh-cn_image_0000002835662909.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/6z3_q1x6SUeUZCg99GOkwA/zh-cn_image_0000002838551237.png)
   
 
  

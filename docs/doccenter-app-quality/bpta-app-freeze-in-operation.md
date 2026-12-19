@@ -19,7 +19,7 @@
 
 排查流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/9TtevsSBQkSh5wnzB3B29Q/zh-cn_image_0000002835662665.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/P3hj7wtNTxm-3Xu8Am8xlQ/zh-cn_image_0000002810551816.png)
  
 排查步骤
  
@@ -49,11 +49,11 @@
  
 在故障分析页面中，开发者可查看应用的TOP问题列表，结合业务对问题进行描述，标记优先级与问题状态，优先处理未修复的高优先级问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/4o9ayUb_RzeYSHiVtwQ2SQ/zh-cn_image_0000002835942667.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/O24MautyRYmOpBEDcqGtrw/zh-cn_image_0000002838671781.png)
  
 页面也展示应用的TOP耗时函数，开发者可重点关注问题高发的函数并结合业务优先级进行修改优化。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Utru7wPPT1SjPlPo69OQ3Q/zh-cn_image_0000002807502674.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/F8kppW5tRA-rDX2tntk95Q/zh-cn_image_0000002810391808.png)
  
 2、关键指标说明
  
@@ -71,7 +71,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/H775ci47TVqtSpc8eMA6Cg/zh-cn_image_0000002807782666.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7CUD6aV2QSu0WTVhgcceIQ/zh-cn_image_0000002838671759.png)
  
 3、关键信息提取
  
@@ -83,7 +83,7 @@
  
 在问题详情页下钻分析可设置筛选条件，查看冻屏在不同时间、不同版本、不同设备维度的发生频率。例如，某次版本更新后该类卡死量激增，通常表明新引入的问题。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/oT5tr-ThQIm0YcdRUmKRxQ/zh-cn_image_0000002835662667.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/osSZeGmMQC2-6gW-tSAC3w/zh-cn_image_0000002810391810.png)
   
 
 - 
@@ -91,7 +91,7 @@
  
 包括设备信息、系统版本、应用版本、前后台状态等，帮助判断卡死发生的具体环境。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/5cUm_JMfQmCw0TrCqLJ1lA/zh-cn_image_0000002835942669.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/xCKYEZXKTxOs_dBW5j-E0Q/zh-cn_image_0000002838551759.png)
   
 
 - 
@@ -99,7 +99,7 @@
  
 证据链可查看堆栈信息，问题堆栈会有红色高亮显示，可查看问题发生的业务代码位置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/1XS1PE-EQFmF0_Ht_2OvFg/zh-cn_image_0000002807502676.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/j351T4jvQcWu1I6R48BLPA/zh-cn_image_0000002838551743.png)
   
 
  
@@ -113,23 +113,23 @@
 
 可以在故障预警平台的告警规则页面创建告警。根据实际的业务情况，选择合适监控时段、监控频率、告警触发条件等，应用冻屏的指标类型是属于APP_FREEZE。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/qljMroaaSTm6zxC-zDzr8Q/zh-cn_image_0000002807782668.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/0EvmIQ3RSsarULujdn4N4Q/zh-cn_image_0000002838551739.png)
  
 配置告警规则后，当应用触发冻屏事件，设备会上报故障信息。系统会开始收集后台数据，当满足告警触发条件后，会触发预警。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Lta_Nd8OTkuVxDYOaM7t8w/zh-cn_image_0000002835662669.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/WOLTh42wQ1C_QBgYqs_Sfw/zh-cn_image_0000002838671749.png)
  
 收到预警后，可以点击查看进入故障指标页面。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/_fgOBebkRSqPk75VZoChKg/zh-cn_image_0000002835942671.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/vblOJR3jSF-PedUXznJl6w/zh-cn_image_0000002838671763.png)
  
 页面包含趋势分析、维度分布和问题列表。开发者可在界面上设置不同的筛选条件，对冻屏问题进行个性化分析。点击TOP问题列表中的“查看”，可进入详情页查看问题详情。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/AyiRIX69Q-yrFuwlL6ep7A/zh-cn_image_0000002807502678.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/P1Z2z0oFT8KQu7txphNXmQ/zh-cn_image_0000002810391814.png)
  
 开发者也可以直接点击故障分析页面，经过条件筛选后可查看具体的TOP问题列表，点击查看可进入问题详情页进一步分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/orZt1O2PS8mzyY70TL0qOA/zh-cn_image_0000002807782670.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/oFBsXwgHTL-3TY6bKrF-6Q/zh-cn_image_0000002810391822.png)
  
   
 []()[]()
@@ -155,17 +155,17 @@ TOP问题查看
  
 在界面可以设置不同的筛选条件对卡死问题进行个性化分析。筛选条件设置完成后点击“查询”，即可查看指定时间范围和条件下的三类指标数据的变化趋势，包括冻屏率、冻屏次数、冻屏设备数。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/fgXlde-GR_qxKYf0M-nYvA/zh-cn_image_0000002835662671.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/pTq9cpE_Qp6A7lMLhlj_xA/zh-cn_image_0000002810551804.png)
  
 TOP根因聚类
  
 完成筛选后，开发者可进一步查看TOP问题列表，在问题列表中，每个问题都是同一类问题的汇总。APMS平台会将具有相同特征ID的问题聚合成一条记录，并按照发生次数进行排序，开发者可高优处理TOP问题。点击“查看”进入问题详情页，近一步查看问题详情。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/pLG8HzYjTe2EfEIjwUkZ3g/zh-cn_image_0000002835942673.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/IEzo83zXQX6d0_WRxrovyQ/zh-cn_image_0000002810391816.png)
  
 开发者也可以查看TOP耗时函数，APMS会根据函数名，将相同函数发生的问题聚类成一个记录，并按照故障出现次数进行排序，开发者可根据函数名排查自己的业务逻辑。点击“查看”进入问题详情页，近一步查看问题详情。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Ll0bm0FIR2-u4vqX1v22dg/zh-cn_image_0000002807502680.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/LmNM4THtQiukUhonFmkCpg/zh-cn_image_0000002838551727.png)
  
   
 []()[]()
@@ -179,43 +179,43 @@ TOP根因聚类
 - 
 问题概要 ： 展示问题的核心身份信息，包括问题特征ID、故障原因、故障模块，帮助开发者快速判断卡死的基本属性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Rj44XmPCTAWyvL5CE7ammw/zh-cn_image_0000002807782672.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/lDsFbNfqRhewasQ1KXApjw/zh-cn_image_0000002838551749.png)
   
 
 - 
 聚类数据：基于堆栈关键行和过滤条件，筛选同类故障并进行聚类，从而帮助开发者评估问题的影响范围与严重程度。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/EULNCktuSkagCgQBuWSM6w/zh-cn_image_0000002835662673.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/eeR_S5vKRY2YUe8HlhoTRw/zh-cn_image_0000002810391832.png)
   
 
 - 
 分析报告：提供问题发生时的完整上下文，包括环境信息（设备型号、系统版本、ROM 版本、前后台状态等）、堆栈信息、日志文件，并基于分析结果给出修复建议，辅助开发者高效完成问题排查与闭环。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/4pIx00ldQhWXULKUpgmajw/zh-cn_image_0000002835942675.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ZgHOo8SLTXOecN4NN5Hpwg/zh-cn_image_0000002838671761.png)
   
 
 - 
 故障详情：可根据平台解析出的故障原因，参照修复建议定位代码问题，完成问题修复与验证。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/3ykkdN6NTzOCM_PFGCkNUw/zh-cn_image_0000002807502682.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/XNIHT_hOReOzmFbbzLHR6w/zh-cn_image_0000002810391796.png)
   
 
 - 
 证据链：证据链会展示问题发生的堆栈并标出故障处，同时会说明问题根因的判断依据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/qUKzgUcuSfi0hhMtXjMhOQ/zh-cn_image_0000002807782674.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/DxeyxYKlTLuvc1I-RYQNLQ/zh-cn_image_0000002838551761.png)
   
 
 - 
 现场数据：现场数据为开发者提供冻屏时刻的完整运行上下文（包含堆栈信息、页面导航轨迹、CPU信息、内存信息与热档位等），便于精准还原用户操作路径与触发场景。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/YLmWrP-OTMens4XublvTsA/zh-cn_image_0000002835662675.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/-YKtMVZhTw2te32YAltvKA/zh-cn_image_0000002838551765.png)
   
 
 - 
 采样栈还原堆栈：通过上传SourceMap或.so符号表文件，可将混淆后的堆栈地址还原为可读的代码行号与函数名。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/HbC_XD7VQ1qOelYLo8JRUQ/zh-cn_image_0000002835942677.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/JqAH74UlQVunaJ0EMoUaxg/zh-cn_image_0000002810551824.png)
   
 
  
@@ -223,15 +223,15 @@ TOP根因聚类
  
 下钻分析的核心逻辑是：从一个汇总的指标或表象问题出发，将其拆分为多个组成部分，然后挑出最关键的线索继续向下拆分。重复这一过程，直至定位到具体的根因。平台会根据聚类id或pathname（函数/so路径名称）进行聚类并筛选TOP应用版本，系统版本以及设备型号。开发者可根据此重点关注问题高发的版本及设备，更精确的定位问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/pjasNeHrQ1GVpo5qzC8-jg/zh-cn_image_0000002807502684.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/oCAf4EFGQ2unmYsivF3RGg/zh-cn_image_0000002838551753.png)
  
 AI分析
  
 平台提供了AI分析日志的功能，会解析问题堆栈，并给出问题根因以及修复建议，协助开发者处理问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/RQ48Gs-9RZO1fMMS_c9QdQ/zh-cn_image_0000002807782676.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/m_QWyEyEQku2b4Fg6e3gTw/zh-cn_image_0000002838551757.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/O7TELvr2Qu2YXL05fiMsIg/zh-cn_image_0000002835662677.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/M42Mnz4ES32Y66QB_OYRYg/zh-cn_image_0000002838671769.png)
  
   
 []()[]()
@@ -241,7 +241,7 @@ AI分析
  
 故障详情页面会给到修复建议，开发者可以通过给出的建议优化代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/OCJh9yzRTBu6yEFXRqKA5g/zh-cn_image_0000002835942679.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/35MGZzzrThSICXnR2vTjfA/zh-cn_image_0000002810391812.png)
  
 问题闭环
  
@@ -255,7 +255,7 @@ AI分析
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/FgrrfyCFSRSrIi3IJ69dOg/zh-cn_image_0000002807502686.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/O9O5qv-rTbixXMxj4hSzRg/zh-cn_image_0000002838551751.png)
  
 故障模式库
  
@@ -273,11 +273,11 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件。在DevE
 
 打开DevEco Studio后，在左侧可看到Operation Analyzer图标，点击后选择应用，再点击应用冻屏即可查看该类故障数据。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/MpCBAjgaRreoSxw_PjCa_w/zh-cn_image_0000002807782678.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/yjfwRvkkTPuFVqHpR-aWKw/zh-cn_image_0000002810391826.png)
  
 如果左侧没有出现Operation Analyzer平台图标，也可通过上方导航栏的视图窗口进入。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/lUwzss9lRTuDjjvIF95VhA/zh-cn_image_0000002835662679.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/9cj1qE-xTPakb_81Z_bU5Q/zh-cn_image_0000002838671773.png)
  
   
 []()[]()
@@ -287,41 +287,41 @@ Operation Analyzer平台问题查看
  
 开发者可自定义筛选条件筛选需要查看的问题，可点击功能列表下具体的问题进一步查看问题详情。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Qd3e8-DYSJiw9bE65AS4DA/zh-cn_image_0000002835942681.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/wJnpmPV1ThKKPvEJkIPOrg/zh-cn_image_0000002838551729.png)
  
 开发者也可以点击耗时函数列表，然后点击具体的耗时函数，进一步查看问题详情。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/8a6eQG_aSaCTz9Ps3zhCjg/zh-cn_image_0000002807502688.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/3RKJqweWQWeIRIRsOJnQPg/zh-cn_image_0000002810391834.png)
  
 Operation Analyzer平台问题详情
  
 平台的问题详情页同APMS平台功能相同，开发者可查看故障分析与修复建议排查问题。如果修复建议不能支撑解决问题，可近一步查看证据链、现场数据、采样栈日志进行具体分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ZeZDFDicQ1-3xuRVxhHQNA/zh-cn_image_0000002807782680.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/F5l8s3cnSLmcI006IKhMYg/zh-cn_image_0000002838551733.png)
  
 开发者也可以查看问题分布图表，定位问题高发的应用版本、设备型号与系统版本，辅助进一步分析。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/TAmhE8oeT4qHGzR4DZF8Dw/zh-cn_image_0000002835662681.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/rhvWCO7jQBqazP7-Z6QmxQ/zh-cn_image_0000002810551826.png)
  
 Operation Analyzer关联离线符号表
  
 Operation Analyzer平台提供了堆栈还原的能力，可以通过上传符号表（.so/.map/.json文件）完成堆栈还原，辅助分析问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/_bhNl08MTbmXpIk679WPcw/zh-cn_image_0000002835942683.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/S3HndlL7RwWHeFwJMseFwQ/zh-cn_image_0000002838671743.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/CGxHhYF_QtG4rcuNvTpaTw/zh-cn_image_0000002807502690.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/JrVYqby9SIaRzsvNHStO2Q/zh-cn_image_0000002838671765.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/8TjfLq1DSz2TXjR8DasVaQ/zh-cn_image_0000002807782682.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/oFYVt7utSoKJbLhHrXX9ow/zh-cn_image_0000002810551812.png)
  
 Operation Analyzer关联代码
  
 堆栈还原后，Operation Analyzer平台可将故障处与项目代码相关联。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/lLH5vdYbQzOUNjgwRAVXYA/zh-cn_image_0000002835662683.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/uicZlF1ASE2-Y1P7z7w1Bg/zh-cn_image_0000002810551822.png)
  
 点击故障处可跳转到源码中对应的代码行，可辅助开发者更高效的定位问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/rS_OY-eoS720vgp8leA_kQ/zh-cn_image_0000002835942685.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/vr1fqMx0QuKPsZETLlYahA/zh-cn_image_0000002838551723.png)
  
   
 []()[]()
@@ -329,4 +329,4 @@ Operation Analyzer关联代码
 
 Operation Analyzer平台会给出故障分析与修复建议，开发者可根据修复建议修复问题代码。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/oaqRoa_7TyegLwPHafDggA/zh-cn_image_0000002807502692.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/GBbLTbp2QwmDHDeuM5JGLg/zh-cn_image_0000002810551828.png)

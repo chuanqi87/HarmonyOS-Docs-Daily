@@ -117,13 +117,13 @@ DevEco Studio场景
 - 
 点击Run > Edit Configurations > Diagnostics，勾选Thread Sanitizer。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/J1SFVlyjRxK7ITyegqWVew/zh-cn_image_0000002835663025.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/9PR03HOqR6iAnsx33UcULw/zh-cn_image_0000002838671523.png)
   
 
 - 
 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS_ENABLE_TSAN=ON”，表示以TSan模式编译so文件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/x_NWThSxSEONChltRXc2KQ/zh-cn_image_0000002835943027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/suMQQxWoQi-SAZBFOL9aPw/zh-cn_image_0000002810391578.png)
   
 
  
@@ -147,7 +147,7 @@ DevEco Studio场景
 - 
 修改工程目录下AppScope/app.json5，添加TSan配置开关。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/OFazGESPQJOUZ-Ng3gXRTg/zh-cn_image_0000002807503034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/_4M6MY1eQAyZHlZg3Jvmiw/zh-cn_image_0000002838551507.png)
   
 
 - 
@@ -155,7 +155,7 @@ DevEco Studio场景
  
 在需要使能TSan的模块中，通过添加构建参数开启TSan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/m47o0eTpT3i67gEv03-oNg/zh-cn_image_0000002807783026.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/8COyPFe8RDa7u3EQF2dzSw/zh-cn_image_0000002838671525.png)
   
 
  
@@ -223,7 +223,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
  
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Kbym5y_SQuueqk6l2LQTow/zh-cn_image_0000002835663027.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Fyev8bnxReyCkfGuXUa4Aw/zh-cn_image_0000002810391588.png)
  
 修改方法
  
@@ -309,7 +309,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
  
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/BCMomvWfTpu4UHDvM9bfmA/zh-cn_image_0000002835943029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/xxFKOfDMRR6zPEORZshO0Q/zh-cn_image_0000002810551594.png)
  
 修改方法
  
@@ -378,7 +378,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
  
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Lz9YwYV6Q8-wbIPHOp2R1g/zh-cn_image_0000002807503036.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/BVFPlHsTRWOhs-q-IwxsAg/zh-cn_image_0000002810551592.png)
  
 修改方法
  
@@ -454,7 +454,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
  
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/FlO1XjI3SUapZiPokCyc7A/zh-cn_image_0000002807783028.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/yUQLIFQORvOxdF69mud6wQ/zh-cn_image_0000002810391582.png)
  
 修改方法
  
@@ -519,7 +519,7 @@ static napi_value Add(napi_env env, napi_callback_info info)
  
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/i_04Hvm4RfeSdh0QgX_MGA/zh-cn_image_0000002835663029.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/De99brvcSwy4trjkQal1tA/zh-cn_image_0000002810391580.png)
  
 修改方法
  
@@ -575,7 +575,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
  
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/y0eG2S3kTym_dBcInHU6yg/zh-cn_image_0000002835943031.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/S6w_5ygjQnGZgz7oJD8STA/zh-cn_image_0000002838551509.png)
  
 修改方法
  

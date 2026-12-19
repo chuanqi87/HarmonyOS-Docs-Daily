@@ -1,42 +1,45 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-camera-shot2see)
 
 []()[]()  
-# 相机分段式拍照性能优化 
+# 相机分段式拍照性能优化
  
-
+ 
 []()[]()
 #### 概述
 
 相机拍照性能依赖算法处理的速度，而处理效果依赖算法的复杂度，算法复杂度越高的情况下会导致处理时间越长。目前系统相机开发有两种相机拍照方案，分别是相机[分段式拍照(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-deferred-capture)和相机单段式[拍照(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-shooting)：
  
 
-- 分段式拍照是系统相机开发的重要功能之一，即相机拍照可输出低质量图用作缩略图，提升用户感知拍照速度，同时使用高质量图保证最后的成图质量达到系统相机的水平，既满足了图像处理算法的需求，又不会阻塞前台的拍照速度，构筑相机性能竞争力，提升了用户的体验。
+- 
+分段式拍照是系统相机开发的重要功能之一，即相机拍照可输出低质量图用作缩略图，提升用户感知拍照速度，同时使用高质量图保证最后的成图质量达到系统相机的水平，既满足了图像处理算法的需求，又不会阻塞前台的拍照速度，构筑相机性能竞争力，提升了用户的体验。
+  
 
- 
-
-- 单段式拍照是指在拍照过程中通过多帧融合以及多个底层算法处理之后返回一张高质量图片，这样导致Shot2See（用户点击拍照控件到在缩略图显示区域显示缩略图的过程）完成时延比较长。
+- 
+单段式拍照是指在拍照过程中通过多帧融合以及多个底层算法处理之后返回一张高质量图片，这样导致Shot2See（用户点击拍照控件到在缩略图显示区域显示缩略图的过程）完成时延比较长。
+  
 
  
 分段式与单段式拍照的全质量图输出质量一致，但输出低质量图场景下单段式更优。如果开发者不需要获取全质量图并且也不考虑Shot2See的完成时延，建议使用单段式拍照，否则的话，建议使用分段式拍照。本篇文章主要以相机Shot2See场景为例，来展示分段式拍照Shot2See的完成时延要低于单段式拍照。
  
 图1 分段式拍照流程示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UiMzbMypQais7LvQ-HUSQQ/zh-cn_image_0000002835546489.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Gg_8HBLfSoW3ke0t84KJnA/zh-cn_image_0000002810445436.png)
  
+  
 []()[]()
 #### 效果展示
 
 图2 单段式拍照效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pPZKYN_wSbeqAGWgxM433Q/zh-cn_image_0000002807106778.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/KLge2m5cRsWsHHq7dThlXQ/zh-cn_image_0000002838605333.gif)
  
 图3 分段式拍照效果图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/e03sZOFnT_CeWCAZoGBi9A/zh-cn_image_0000002835386519.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/uYy1bZXvQCiqoSmzlXgHCg/zh-cn_image_0000002838725339.gif)
  
 从上述效果图中可以看出，分段式拍照从用户点击拍照控件到在缩略图显示区域显示缩略图的耗时比单段式拍照要短。
  
- 
+  
 []()[]()
 #### 性能对比分析方式
 
@@ -46,38 +49,27 @@
  
 图4 单段式拍照性能数据图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GcwEG6D0RCmIJvSxFXTB4w/zh-cn_image_0000002835386517.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/cj0EkO6LT669Fo3qyXD1hA/zh-cn_image_0000002810605416.png)
  
 图5 分段式拍照耗时数据图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/f8tSSBiaSRmts2L5t3AcLQ/zh-cn_image_0000002835546491.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/KlbEpGiBT2GwlbJwYwq2yA/zh-cn_image_0000002810445438.png)
  
 性能对比分析表
   
 
 
- | 
-拍照实现方式
-   | 
-耗时（局限不同设备和场景，数据仅供参考）
+ | 拍照实现方式  | 耗时(局限不同设备和场景，数据仅供参考) 
   
-  
- | 
-单段式拍照
-   | 
-1900ms
-  
+ | 单段式拍照  | 1900ms 
  
- | 
-分段式拍照
-   | 
-672.7ms
-  
+ | 分段式拍照  | 672.7ms 
   
  
  
 优化思路：在需要加快Shot2See完成时延的场景下，使用相机框架开发的分段式拍照方案，加快阶段一照片生成的速度。
  
- 
+  
 []()[]()
 #### 场景示例
 
@@ -89,7 +81,7 @@
  
 1.相机媒体数据写入[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)组件中，用来显示图像效果。具体代码如下所示：
  
-```typescript
+```TypeScript
 XComponent({
   type: XComponentType.SURFACE,
   controller: this.mXComponentController,
@@ -129,7 +121,7 @@ XComponent({
  
 (6) 最后调用sessionFlowFn()方法创建并开启Session。具体代码如下所示：
  
-```typescript
+```TypeScript
 /**
  * Initialize Camera Functions
  * @param surfaceId - Surface ID
@@ -216,7 +208,8 @@ async initCamera(surfaceId: string, cameraDeviceIndex: number): Promise<void> {
  
 3.确定拍照输出流。通过cameraManager.createPhotoOutput()方法创建拍照输出流，参数为[CameraOutputCapability](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-i#cameraoutputcapability)类中的photoProfiles属性。
  
-```typescript
+```TypeScript
+/**
 /**
  * Creates a photoOutPut output object
  */
@@ -237,7 +230,7 @@ createPhotoOutputFn(cameraManager: camera.CameraManager,
  
 4.触发拍照。通过photoOutput类的[capture()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-photooutput#capture)方法，执行拍照任务。该方法有两个参数，分别为拍照设置参数的setting以及回调接口，setting中可以设置照片的质量和旋转角度。具体代码如下所示：
  
-```typescript
+```TypeScript
 /**
  * Trigger a photo taking based on the specified parameters
  */
@@ -258,9 +251,9 @@ async takePicture(): Promise<void> {
 }
 ```
  
-5.设置拍照photoAvailable()回调接口来获取Photo对象，点击拍照按钮，触发此回调接口，调用getComponent()方法根据图像的组件类型从图像中获取组件缓存ArrayBuffer，使用createImageSource()方法来创建图片源实例，最后通过createPixelMap()方法获取PixelMap对象。注意:如果已经注册了[on('photoAssetAvailable')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-photooutput#onphotoassetavailable12)回调接口，并且在Session开始之后又注册了on('photoAvailable')回调接口，会导致流被重启。不建议开发者同时注册这两个接口。
+5.设置拍照on('photoAvailable')回调接口来获取Photo对象，点击拍照按钮，触发此回调接口，调用getComponent()方法根据图像的组件类型从图像中获取组件缓存ArrayBuffer，使用createImageSource()方法来创建图片源实例，最后通过createPixelMap()方法获取PixelMap对象。注意:如果已经注册了[on('photoAssetAvailable')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-photooutput#onphotoassetavailable12)回调接口，并且在Session开始之后又注册了on('photoAvailable')回调接口，会导致流被重启。不建议开发者同时注册这个两个回调接口。
  
-```typescript
+```TypeScript
 photoOutput.on('photoAvailable', (err: BusinessError, photo: camera.Photo) => {
   Logger.info(TAG, 'photoAvailable begin');
   if (err) {
@@ -290,7 +283,7 @@ photoOutput.on('photoAvailable', (err: BusinessError, photo: camera.Photo) => {
  
 以上代码中执行handleImageInfo()方法来对PixelMap进行全局存储并跳转到预览页面。具体代码如下所示：
  
-```typescript
+```TypeScript
 handleSavePicture = (photoAsset: photoAccessHelper.PhotoAsset | image.PixelMap): void => {
   Logger.info(TAG, 'handleSavePicture');
   this.setImageInfo(photoAsset);
@@ -314,7 +307,7 @@ setImageInfo(photoAsset: photoAccessHelper.PhotoAsset | image.PixelMap): void {
  
 5.设置拍照on('photoAssetAvailable')回调接口来获取photoAsset，点击拍照按钮，触发此回调接口，然后执行handlePhotoAssetCb()方法来完成photoAsset全局的存储并跳转到预览页面。
  
-```typescript
+```TypeScript
 photoOutput.on('photoAssetAvailable', (err: BusinessError, photoAsset: photoAccessHelper.PhotoAsset) => {
   Logger.info(TAG, 'photoAssetAvailable begin');
   if (err) {
@@ -325,11 +318,9 @@ photoOutput.on('photoAssetAvailable', (err: BusinessError, photoAsset: photoAcce
 });
 ```
  
-
- 
 6.进入预览界面通过GlobalContext.get().getT<image.PixelMap>('imageInfo')方法获取PhotoAsset信息，执行requestImage()方法中的photoAccessHelper.MediaAssetManager.requestImageData()方法根据不同的策略模式，请求图片资源数据，这里的请求策略为均衡模式BALANCE_MODE， 最后分段式子服务会根据系统压力以及定制化场景进行调度，将后处理好的原图回传给媒体库来替换低质量图。具体代码如下所示：
  
-```screen
+```TypeScript
 photoBufferCallback: (arrayBuffer: ArrayBuffer) => void = (arrayBuffer: ArrayBuffer) => {
   Logger.info(TAG, 'photoBufferCallback is called');
   let imageSource = image.createImageSource(arrayBuffer);
@@ -385,13 +376,13 @@ aboutToAppear() {
  
 7.将步骤6获取的PixelMap对象数据通过Image组件进行渲染显示。
  
- 
+  
 []()[]()
 #### 总结
 
 通过分段式拍照，确保低质量图可接受的基础上，加快了Shot2See的完成时延，同时第二段保证了高质量照片不损失图片效果，达到与系统相机一致的拍照质量。
  
- 
+  
 []()[]()
 #### 示例代码
 

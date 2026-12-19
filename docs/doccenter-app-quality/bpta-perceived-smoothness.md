@@ -15,7 +15,7 @@
  
 图1 应用响应的两个视角
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/gTaMooSzQU-87OVRNa5Vsg/zh-cn_image_0000002835942435.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/hc0uvOWzTvW4yizA-JVcgQ/zh-cn_image_0000002810552686.png)
  
   
 []()[]()

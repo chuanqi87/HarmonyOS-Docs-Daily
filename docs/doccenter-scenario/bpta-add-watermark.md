@@ -3,43 +3,55 @@
 []()[]()  
 # 水印添加
  
-
+ 
 []()[]()
 #### 概述
 
 在软件开发中，水印是一种在应用页面、图片或文档中嵌入的标记，它通常采用文字或图案的形式展现。水印通常有以下用途：
  
 
-- 标识来源：可用于标识应用、各种文件的来源或作者，确保产权的归属。
+- 
+标识来源：可用于标识应用、各种文件的来源或作者，确保产权的归属。
+  
 
-- 版权保护：可携带版权保护信息，有效防止他人篡改、盗用、非法复制。
+- 
+版权保护：可携带版权保护信息，有效防止他人篡改、盗用、非法复制。
+  
 
-- 艺术效果：可作为一种艺术效果，为图片或应用增添独特的风格。
+- 
+艺术效果：可作为一种艺术效果，为图片或应用增添独特的风格。
+  
 
  
 本文通过图文与代码结合的方式，对以下几种常见的水印添加场景进行讲解，旨在让开发者理解水印添加的基本原理以及掌握开发的流程与细节。
  
 
-- [页面上添加水印](#section12388834480)
+- 
+[页面上添加水印](#页面上添加水印)
+  
 
-- [图片上添加水印](#section987311343125)
+- 
+[图片上添加水印](#图片上添加水印)
+  
 
-- [PDF文档添加水印](#section7418171112138)
+- 
+[PDF文档添加水印](#pdf文档添加水印)
+  
 
  
- 
+  
 []()[]()
 #### 页面上添加水印
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 某个页面背景上添加水印文字，实现效果图如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Hs3M_I8_TmK10aNlOW7OSg/zh-cn_image_0000002835547629.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/6fd5z6hNTlaR4KnpHQlE-A/zh-cn_image_0000002839126739.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -50,86 +62,96 @@
 开发流程
  
 
-- 创建[Canvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-canvas)画布，在画布上绘制水印。
+- 
+创建[Canvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-canvas)画布，在画布上绘制水印。
+  
 
-- 使用[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)组件或浮层[overlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-overlay#overlay)属性，将画布与UI页面组件融合显示。
+- 
+使用[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)组件或浮层[overlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-overlay#overlay)属性，将画布与UI页面组件融合显示。
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 封装水印组件
+- 
+封装水印组件
+  
+1.1 创建Canvas组件，监听Canvas.[onReady](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-canvas#onready)事件，该事件回调在Canvas组件初始化完成时或大小变化时执行，在回调中进行水印绘制draw()方法的执行。并通过设置Canvas组件的[hitTestBehavior](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-hit-test-behavior#hittestbehavior)属性，使水印组件不影响其他组件的触摸测试，让页面能正常交互。
+       
+````TypeScript
+ @Component
+ export struct Watermark {
+   private settings: RenderingContextSettings = new RenderingContextSettings(true);
+   private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+   // ...
+   build() {
+     Canvas(this.context)
+       .width('100%')
+       .height('100%')
+       .hitTestBehavior(HitTestMode.Transparent)
+       .onReady(() => this.draw())
+   }
+ }
+````
+  
+1.2 实现绘制水印draw()方法。绘制的起点默认为坐标轴的原点（画布的左上角），通过坐标轴的平移及旋转，实现在画布的不同位置、不同角度绘制水印。如果水印有一定旋转角度，想保证第一个水印能完整显示，需要对绘制的起点做平移，平移距离通过旋转角度及水印宽高计算。
+  
 
-- 创建Canvas组件，监听[Canvas.onReady](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-canvas#事件)事件，该事件回调在Canvas组件初始化完成时或大小变化时执行，在回调中进行水印绘制draw()方法的执行。并通过设置Canvas组件的[hitTestBehavior](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-hit-test-behavior#hittestbehavior)属性，使水印组件不影响其他组件的触摸测试，让页面能正常交互。
-```typescript
-@Component
-export struct Watermark {
-  private settings: RenderingContextSettings = new RenderingContextSettings(true);
-  private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
-  // ...
-  build() {
-    Canvas(this.context)
-      .width('100%')
-      .height('100%')
-      .hitTestBehavior(HitTestMode.Transparent)
-      .onReady(() => this.draw())
-  }
-}
-```
+- 
+旋转角度大于0，由下图可知，水印沿x轴方向平移距离positionX = tan(θ) * 水印高度，即绘制起点为(positionX, 0)。
  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Mraa056RRfuNPcZk43sv-w/zh-cn_image_0000002811166830.png)
+  
 
-- 实现绘制水印draw()方法。绘制的起点默认为坐标轴的原点（画布的左上角），通过坐标轴的平移及旋转，实现在画布的不同位置、不同角度绘制水印。如果水印有一定旋转角度，想保证第一个水印能完整显示，需要对绘制的起点做平移，平移距离通过旋转角度及水印宽高计算。
-
-- 旋转角度大于0，由下图可知，水印沿x轴方向平移距离positionX = tan(θ) * 水印高度，即绘制起点为(positionX, 0)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6jk_YZMXRFaqlpk7ZZ0CZg/zh-cn_image_0000002807107906.png)
+- 
+旋转角度小于0，由下图可知，水印沿y轴方向平移距离positionY = tan(θ) * 水印宽度，即绘制起点为(0, positionY)。
  
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/XVz1QZzfQJOC6E5Pah7RdA/zh-cn_image_0000002839206751.png)
+  
 
-- 旋转角度小于0，由下图可知，水印沿y轴方向平移距离positionY = tan(θ) * 水印宽度，即绘制起点为(0, positionY)。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NcuvNprQSZaC2mzrzl2Tcw/zh-cn_image_0000002807107904.png)
- 
-
- 
+  
 最终通过CanvasRenderingContext2D.[fillText()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#filltext)方法进行水印文字的绘制。
- 
-```typescript
-@Prop watermarkWidth: number = 120;
-@Prop watermarkHeight: number = 120;
-@Prop watermarkText: string = this.getWatermarkText();
-@Prop rotationAngle: number = -30;
-@Prop fillColor: string | number | CanvasGradient | CanvasPattern = '#10000000';
-@Prop font: string = '16vp';
+      
+````TypeScript
+ @Prop watermarkWidth: number = 120;
+ @Prop watermarkHeight: number = 120;
+ @Prop watermarkText: string = this.getWatermarkText();
+ @Prop rotationAngle: number = -30;
+ @Prop fillColor: string | number | CanvasGradient | CanvasPattern = '#10000000';
+ @Prop font: string = '16vp';
+     
+ draw() {
+   this.context.fillStyle = this.fillColor;
+   this.context.font = this.font;
+   const colCount = Math.ceil(this.context.width / this.watermarkWidth);
+   const rowCount = Math.ceil(this.context.height / this.watermarkHeight);
+   for (let col = 0; col <= colCount; col++) {
+     let row = 0;
+     for (; row <= rowCount; row++) {
+       const angle = this.rotationAngle * Math.PI / 180;
+       this.context.rotate(angle);
+       const positionX = this.rotationAngle > 0 ? this.watermarkHeight * Math.tan(angle) : 0;
+       const positionY = this.rotationAngle > 0 ? 0 : this.watermarkWidth * Math.tan(-angle);
+       this.context.fillText(this.watermarkText, positionX, positionY);
+       this.context.rotate(-angle);
+       this.context.translate(0, this.watermarkHeight);
+     }
+     this.context.translate(0, -this.watermarkHeight * row);
+     this.context.translate(this.watermarkWidth, 0);
+   }
+ }
+````
+  
 
-draw() {
-  this.context.fillStyle = this.fillColor;
-  this.context.font = this.font;
-  const colCount = Math.ceil(this.context.width / this.watermarkWidth);
-  const rowCount = Math.ceil(this.context.height / this.watermarkHeight);
-  for (let col = 0; col <= colCount; col++) {
-    let row = 0;
-    for (; row <= rowCount; row++) {
-      const angle = this.rotationAngle * Math.PI / 180;
-      this.context.rotate(angle);
-      const positionX = this.rotationAngle > 0 ? this.watermarkHeight * Math.tan(angle) : 0;
-      const positionY = this.rotationAngle > 0 ? 0 : this.watermarkWidth * Math.tan(-angle);
-      this.context.fillText(this.watermarkText, positionX, positionY);
-      this.context.rotate(-angle);
-      this.context.translate(0, this.watermarkHeight);
-    }
-    this.context.translate(0, -this.watermarkHeight * row);
-    this.context.translate(this.watermarkWidth, 0);
-  }
-}
-```
+- 
+将水印组件与UI页面组件融合显示。
  
-
- 
-
-- 将水印组件与UI页面组件融合显示。
 方式一：使用Stack将水印组件叠加在UI组件上层。
- 
-```typescript
+    
+````TypeScript
 Stack({ alignContent: Alignment.Center }) {
   Column() {
     Image($r('app.media.empty'))
@@ -139,11 +161,11 @@ Stack({ alignContent: Alignment.Center }) {
   }
   Watermark({ rotationAngle: 20 })
 }
-```
- 
+````
+  
 方式二：设置UI组件的overlay属性，使水印组件作为UI组件的浮层显示。注意watermarkBuilder中嵌套了一层父元素Column，所以需要同时设置Column的[hitTestBehavior](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-hit-test-behavior#hittestbehavior)属性，使浮层下方页面能正常交互。
- 
-```typescript
+    
+````TypeScript
 @Builder
 watermarkBuilder() {
   Column() {
@@ -165,29 +187,29 @@ build() {
     .overlay(this.watermarkBuilder())
     // ...
 }
-```
- 
+````
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EUpFaLA_RWy9UJ-e8fn_fA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/feayTCEWSlO9SKmJBsAeHQ/note_3.0-zh-cn.png) 
+ 
 如果需要多个页面或应用全局添加水印，可将上述方式二中的watermarkBuilder封装到一个单独的文件，export出一个全局的watermarkBuilder。在需要添加水印页面的根节点上添加.overlay绑定watermarkBuilder即可。
- 
+  
 
  
- 
+  
 []()[]()
 #### 图片上添加水印
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 保存的图片、拍照生成的图片等场景，需要添加水印。实现效果图如下。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/C7Ez29EJSImte-bQaHrD3A/zh-cn_image_0000002806947988.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/h50-Xs6oQZqltm4FSQ0bzw/zh-cn_image_0000002811006846.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -198,115 +220,131 @@ build() {
 开发流程
  
 
-- 解析图片得到pixelMap数据。
+- 
+解析图片得到pixelMap数据。
+  
 
-- 创建与图片宽高一致的[OffscreenCanvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-offscreencanvas)离屏画布。
+- 
+创建与图片宽高一致的[OffscreenCanvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-offscreencanvas)离屏画布。
+  
 
-- 将图片和水印依次绘制到离屏画布上。
+- 
+将图片和水印依次绘制到离屏画布上。
+  
 
-- 获取离屏画布的pixelMap数据。
+- 
+获取离屏画布的pixelMap数据。
+  
 
-- 将pixelMap数据写入文件中。
+- 
+将pixelMap数据写入文件中。
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 解析图片得到pixelMap数据。
-
-- 使用[resourceManager.getMediaContent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-resource-manager#getmediacontent9-1)方法获取图片内容，得到ArrayBuffer数据。使用[image.createImageSource(buf: ArrayBuffer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-f#imagecreateimagesource9-2)方法创建图片源实例。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/agMGtC1YT9Ct-DhPYFXyUA/note_3.0-zh-cn.png) 
-
-ImagePixelMap为自定义类型：{ pixelMap: image.PixelMap, width: number, height: number }。
+- 
+解析图片得到pixelMap数据。
+  
+1.1 使用resourceManager.[getMediaContent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-resource-manager#getmediacontent9-1)方法获取图片内容，得到ArrayBuffer数据。使用[image.createImageSource()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-f#imagecreateimagesource9-2)方法创建图片源实例。
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/5LlJcP4FQmaMPi1V8-YfQw/note_3.0-zh-cn.png) 
  
-
+>
  
-```typescript
-async getImagePixelMap(resource: Resource): Promise<ImagePixelMap | undefined> {
-  let result: ImagePixelMap | undefined = undefined;
-  try {
-    const data: Uint8Array =
-      await this.getUIContext().getHostContext()?.resourceManager.getMediaContent(resource.id) as Uint8Array;
-    const arrayBuffer: ArrayBuffer = data.buffer.slice(data.byteOffset, data.byteLength + data.byteOffset);
-    const imageSource: image.ImageSource = image.createImageSource(arrayBuffer);
-    result = await imageSource2PixelMap(imageSource);
-  } catch (e) {
-    let err = e as BusinessError;
-    hilog.error(0x0000, TAG, `failed code=${err.code}, message=${err.message}`);
-  }
-  return result;
-}
-```
- 
+> ImagePixelMap为自定义类型：{ pixelMap: image.PixelMap, width: number, height: number }。
+  
 
-- 使用[ImageSource.getImageInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#getimageinfo-2)方法获取图片宽、高信息，使用[ImageSource.createPixelMap()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#createpixelmap7)方法创建PixelMap对象。
-```typescript
-export async function imageSource2PixelMap(imageSource: image.ImageSource): Promise<ImagePixelMap> {
-  const imageInfo: image.ImageInfo = await imageSource.getImageInfo();
-  const height = imageInfo.size.height;
-  const width = imageInfo.size.width;
-  const options: image.DecodingOptions = {
-    editable: true,
-    desiredSize: { height, width }
-  };
-  const pixelMap: PixelMap = await imageSource.createPixelMap(options);
-  const result: ImagePixelMap = { pixelMap, width, height };
-  return result;
-}
-```
- 
+       
+````TypeScript
+ async getImagePixelMap(resource: Resource): Promise<ImagePixelMap | undefined> {
+   let result: ImagePixelMap | undefined = undefined;
+   try {
+     const data: Uint8Array =
+       await this.getUIContext().getHostContext()?.resourceManager.getMediaContent(resource.id) as Uint8Array;
+     const arrayBuffer: ArrayBuffer = data.buffer.slice(data.byteOffset, data.byteLength + data.byteOffset);
+     const imageSource: image.ImageSource = image.createImageSource(arrayBuffer);
+     result = await imageSource2PixelMap(imageSource);
+   } catch (e) {
+     let err = e as BusinessError;
+     hilog.error(0x0000, TAG, `failed code=${err.code}, message=${err.message}`);
+   }
+   return result;
+ }
+````
+  
+1.2 使用ImageSource.[getImageInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-image-imagesource#getimageinfo-2)方法获取图片宽、高信息，使用ImageSource.[createPixelMap()](https://developer.huawei.ditamap)方法创建PixelMap对象。
+       
+````TypeScript
+ export async function imageSource2PixelMap(imageSource: image.ImageSource): Promise<ImagePixelMap> {
+   const imageInfo: image.ImageInfo = await imageSource.getImageInfo();
+   const height = imageInfo.size.height;
+   const width = imageInfo.size.width;
+   const options: image.DecodingOptions = {
+     editable: true,
+     desiredSize: { height, width }
+   };
+   const pixelMap: PixelMap = await imageSource.createPixelMap(options);
+   const result: ImagePixelMap = { pixelMap, width, height };
+   return result;
+ }
+ ```
+````
+  
 
- 
+- 
+通过[OffscreenCanvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-offscreencanvas)离屏画布绘制图片及水印，得到融合水印后的pixelMap数据。
+  
+（1）创建与图片宽高一致的[OffscreenCanvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-offscreencanvas)离屏画布，这里注意单位保持一致。
+  
+（2）使用OffscreenCanvasRenderingContext2D.[drawImage()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#drawimage-1)将图片绘制到离屏画布上。
+  
+（3）使用OffscreenCanvasRenderingContext2D.[fillText()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#filltext)将水印绘制在离屏画布的指定位置。
+  
+（4）使用OffscreenCanvasRenderingContext2D.[getPixelMap()](https://developer.huawei.ditamap)以当前离屏画布指定区域内的像素创建PixelMap对象。
+       
+````TypeScript
+ export function addWatermark(
+   imagePixelMap: ImagePixelMap,
+   text: string = 'watermark',
+   drawWatermark?: (OffscreenContext: OffscreenCanvasRenderingContext2D) => void
+ ): image.PixelMap {
+   const height = uiContext?.px2vp(imagePixelMap.height) as number;
+   const width = uiContext?.px2vp(imagePixelMap.width) as number;
+   const offScreenCanvas = new OffscreenCanvas(width, height);
+   const offScreenContext = offScreenCanvas.getContext('2d');
+   offScreenContext.drawImage(imagePixelMap.pixelMap, 0, 0, width, height);
+   if (drawWatermark) {
+     drawWatermark(offScreenContext);
+   } else {
+     let displayWidth: number = 0;
+     try {
+       displayWidth = display.getDefaultDisplaySync().width;
+     } catch (e) {
+       let err = e as BusinessError;
+       hilog.error(0x0000, TAG, `failed code=${err.code}, message=${err.message}`);
+     }
+     const vpWidth = uiContext?.px2vp(displayWidth) ?? displayWidth;
+     const imageScale = width / vpWidth;
+     offScreenContext.textAlign = 'right';
+     offScreenContext.fillStyle = '#A2FFFFFF';
+     offScreenContext.font = 12 * imageScale + 'vp';
+     const padding = 5 * imageScale;
+     offScreenContext.fillText(text, width - padding, height - padding);
+   }
+   return offScreenContext.getPixelMap(0, 0, width, height);
+ }
+ ```
+````
+  
 
-- 通过[OffscreenCanvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-offscreencanvas)离屏画布绘制图片及水印，得到融合水印后的pixelMap数据。
-
-- 创建与图片宽高一致的[OffscreenCanvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-offscreencanvas)离屏画布，这里注意单位保持一致。
-
-- 使用OffscreenCanvasRenderingContext2D.[drawImage()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#drawimage-1)将图片绘制到离屏画布上。
-
-- 使用OffscreenCanvasRenderingContext2D.[fillText()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#filltext)将水印绘制在离屏画布的指定位置。
-
-- 使用OffscreenCanvasRenderingContext2D.[getPixelMap()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#getpixelmap)以当前离屏画布指定区域内的像素创建PixelMap对象。
-```typescript
-export function addWatermark(
-  imagePixelMap: ImagePixelMap,
-  text: string = 'watermark',
-  drawWatermark?: (OffscreenContext: OffscreenCanvasRenderingContext2D) => void
-): image.PixelMap {
-  const height = uiContext?.px2vp(imagePixelMap.height) as number;
-  const width = uiContext?.px2vp(imagePixelMap.width) as number;
-  const offScreenCanvas = new OffscreenCanvas(width, height);
-  const offScreenContext = offScreenCanvas.getContext('2d');
-  offScreenContext.drawImage(imagePixelMap.pixelMap, 0, 0, width, height);
-  if (drawWatermark) {
-    drawWatermark(offScreenContext);
-  } else {
-    let displayWidth: number = 0;
-    try {
-      displayWidth = display.getDefaultDisplaySync().width;
-    } catch (e) {
-      let err = e as BusinessError;
-      hilog.error(0x0000, TAG, `failed code=${err.code}, message=${err.message}`);
-    }
-    const vpWidth = uiContext?.px2vp(displayWidth) ?? displayWidth;
-    const imageScale = width / vpWidth;
-    offScreenContext.textAlign = 'right';
-    offScreenContext.fillStyle = '#A2FFFFFF';
-    offScreenContext.font = 12 * imageScale + 'vp';
-    const padding = 5 * imageScale;
-    offScreenContext.fillText(text, width - padding, height - padding);
-  }
-  return offScreenContext.getPixelMap(0, 0, width, height);
-}
-```
- 
-
- 
-
-- 将添加水印后得到的pixelMap数据写入文件中。
-```typescript
+- 
+将添加水印后得到的pixelMap数据写入文件中。
+     
+````TypeScript
 export async function saveToFile(pixelMap: image.PixelMap, context: Context): Promise<void> {
   try {
     const phAccessHelper = photoAccessHelper.getPhotoAccessHelper(context);
@@ -321,7 +359,7 @@ export async function saveToFile(pixelMap: image.PixelMap, context: Context): Pr
     await fileIo.truncate(fd);
     await fileIo.write(fd, imageBuffer);
   } catch (err) {
-    hilog.error(0x0000, TAG, 'saveToFile error：', JSON.stringify(err) ?? '');
+    hilog.error(0x0000, TAG, 'saveToFile error：%{public}s', JSON.stringify(err) ?? '');
   } finally {
     try {
       if (fd) {
@@ -333,23 +371,23 @@ export async function saveToFile(pixelMap: image.PixelMap, context: Context): Pr
     }
   }
 }
-```
- 
+````
+  
 
  
- 
+  
 []()[]()
 #### PDF文档添加水印
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 在PDF预览页面点击添加水印按钮，生成带水印的PDF文档，并显示在预览页面中。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/eFQXUMzHStK2X5Mdpyf3Cw/zh-cn_image_0000002835387651.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sze-xcThQgS9iHBhna7dag/zh-cn_image_0000002839126741.png)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -360,18 +398,24 @@ pdfService模块（参考[pdfService（PDF服务）](https://developer.huawei.co
 开发流程
  
 
-- 将应用侧PDF文件写入沙箱中。
+- 
+将应用侧PDF文件写入沙箱中。
+  
 
-- 使用pdfService模块相关API（参考[pdfService（PDF服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfservice)）加载指定沙箱路径的PDF并添加水印。
+- 
+使用pdfService模块相关API（参考[pdfService（PDF服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfservice)）加载指定沙箱路径的PDF并添加水印。
+  
 
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 使用[getRawFileContentSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-resource-manager#getrawfilecontentsync10)方法获取resource/rawfile目录下的PDF文件内容，使用[writeSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#writesync10)方法写入沙箱中。
-```typescript
+- 
+使用[getRawFileContentSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-resource-manager#getrawfilecontentsync10)方法获取resource/rawfile目录下的PDF文件内容，使用[writeSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-file-fs#writesync10)方法写入沙箱中。
+    
+````TypeScript
 savePdfToSandbox(): string {
   const filePath = this.getPdfSandboxPath();
   try {
@@ -386,11 +430,13 @@ savePdfToSandbox(): string {
   }
   return filePath;
 }
-```
- 
+````
+  
 
-- 使用[PdfController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfviewmanage#pdfcontroller)控制器中的[loadDocument()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfservice#loaddocument)方法通过沙箱路径加载文件，显示到PDF预览组件PdfView（参考[PdfView（PDF预览组件）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfview-component)）中。
-```typescript
+- 
+使用[PdfController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfviewmanage#pdfcontroller)控制器中的[loadDocument()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfservice#loaddocument)方法通过沙箱路径加载文件，显示到PDF预览组件PdfView（参考[PdfView（PDF预览组件）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfview-component)）中。
+    
+````TypeScript
 private controller: pdfViewManager.PdfController = new pdfViewManager.PdfController();
 // ...
 aboutToAppear(): void {
@@ -406,11 +452,13 @@ build() {
       })
         // ...
 }
-```
- 
+````
+  
 
-- 通过文本水印类TextWatermarkInfo创建水印对象，设置水印内容、字体、颜色、位置等相关属性；图片水印对象通过ImageWatermarkInfo创建。
-```typescript
+- 
+通过文本水印类TextWatermarkInfo创建水印对象，设置水印内容、字体、颜色、位置等相关属性；图片水印对象通过ImageWatermarkInfo创建。
+    
+````TypeScript
 getWatermarkInfo() {
   const watermarkInfo: pdfService.TextWatermarkInfo = new pdfService.TextWatermarkInfo();
   watermarkInfo.watermarkType = pdfService.WatermarkType.WATERMARK_TEXT;
@@ -421,11 +469,13 @@ getWatermarkInfo() {
   watermarkInfo.opacity = 0.3;
   return watermarkInfo;
 }
-```
- 
+````
+  
 
-- 通过PDF文档类PdfDocument创建文档对象，使用文档对象的loadDocument()方法加载文档，addWatermark()方法添加水印、[saveDocument()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfservice#savedocument)方法将添加水印后的文档保存到沙箱中。
-```typescript
+- 
+通过PDF文档类PdfDocument创建文档对象，使用文档对象的loadDocument()方法加载文档，addWatermark()方法添加水印、[saveDocument()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pdf-arkts-pdfservice#savedocument)方法将添加水印后的文档保存到沙箱中。
+    
+````TypeScript
 addWatermark() {
   const filePath = this.getPdfSandboxPath();
   let pdfDocument: pdfService.PdfDocument = new pdfService.PdfDocument();
@@ -435,11 +485,13 @@ addWatermark() {
   pdfDocument.saveDocument(watermarkFilePath);
   this.showInPdfView(watermarkFilePath);
 }
-```
- 
+````
+  
 
-- 将沙箱中添加水印后的文档加载到PDF预览器中。
-```typescript
+- 
+将沙箱中添加水印后的文档加载到PDF预览器中。
+    
+````TypeScript
 async showInPdfView(filePath: string) {
   this.hasWatermark = true;
   // release before reload avoid crash.
@@ -447,11 +499,11 @@ async showInPdfView(filePath: string) {
   await this.controller.loadDocument(filePath);
   this.controller.setPageFit(pdfService.PageFit.FIT_WIDTH);
 }
-```
- 
+````
+  
 
  
- 
+  
 []()[]()
 #### 示例代码
 

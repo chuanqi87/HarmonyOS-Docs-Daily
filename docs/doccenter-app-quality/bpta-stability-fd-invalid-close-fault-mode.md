@@ -135,7 +135,7 @@ Tid:56492, Name:xample.dfx_test
   
 说明3：由于fd被double-close触发fdsan检测，代码如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/xsJXN3PWT4KL9vTqm-Vd8A/zh-cn_image_0000002835942819.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KU8zlpqET7uMxczkITaJyA/zh-cn_image_0000002838671151.png)
   
 
  

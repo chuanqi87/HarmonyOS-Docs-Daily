@@ -85,13 +85,13 @@ Leaked fd Top 10:
 - 
 如果获取到了句柄栈，可以按照[句柄栈分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview#句柄栈分析方法)提供的步骤依次分析，通过单击下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/0YDuZGeITQi7S1JZrOo60Q/zh-cn_image_0000002835662847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ctF7_1t3RqWHW8VQ4fGuTQ/zh-cn_image_0000002810391304.png)
   
 
 - 
 分析调用栈指向的代码段，发现FileHandleLeakUvWork()函数正在循环申请文件句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Gj2jHDu_Sf-nvWn5QPRhcA/zh-cn_image_0000002835942849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/kH0Jf8IPSH-DBJ2eaRBNyA/zh-cn_image_0000002838551241.png)
   
 
  
@@ -101,13 +101,13 @@ Leaked fd Top 10:
 - 
 按照[开发态分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview#开发态分析方法)提供的步骤完成录制后，依次单击下图1、2处，可找到泄漏句柄的申请调用栈如下图3处框中所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/mmBb8MknSp-Kt5REALgMGw/zh-cn_image_0000002807502856.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/gJlijD6dRDipLnf7TVbxKw/zh-cn_image_0000002838671243.png)
   
 
 - 
 分析调用栈指向的代码段，发现FileHandleLeakUvWork()函数正在循环申请文件句柄，且未释放，最终导致了句柄泄漏。调用栈指向的代码段如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/G-timwDjQYawokW3kSl2fw/zh-cn_image_0000002807782848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/mm3ghRi0S5SH3fRR0ZevWA/zh-cn_image_0000002838551227.png)
   
 
  
@@ -228,15 +228,15 @@ Leaked fd Top 10:
 - 
 如果获取到了句柄栈，可以按照[运维态分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview#运维态分析方法)提供的步骤依次分析，通过单击下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/wLHTm4llSAKzznsJGNF-vA/zh-cn_image_0000002835662849.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/TihDm1VZSEmOuuwbFKvC_g/zh-cn_image_0000002810551310.png)
   
 
 - 
 分析调用栈指向的代码段，发现SocketFDLeak()函数正在循环调用CreateSocketAndLeak()函数，后者会申请socket句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ECsg2kXYQlKwCLG_YEsZaQ/zh-cn_image_0000002835942851.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/PlBlcF4yT1-Cd9-rbeCcqA/zh-cn_image_0000002810551316.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/BU2OjWFUQx--bWZ3hq3jGA/zh-cn_image_0000002807502858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_hwc-w_1SHW2l45b2YqfJQ/zh-cn_image_0000002838551229.png)
   
 
  
@@ -246,15 +246,15 @@ Leaked fd Top 10:
 - 
 按照[开发态分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview#开发态分析方法)提供的步骤完成录制后，依次单击下图1、2处，在下图3处可找到泄漏句柄的申请调用栈。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/SyCzZDmBQEKUusmjoBDOCg/zh-cn_image_0000002807782850.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/GWLBeyKRS7e9MKJZfPTKsg/zh-cn_image_0000002838671259.png)
   
 
 - 
 分析调用栈指向的代码段，发现SocketFDLeak()函数正在循环调用CreateSocketAndLeak()函数，后者会申请socket句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/TucD2jrRQImP1sPcht27EQ/zh-cn_image_0000002835662851.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/fRUm7Eo_Sdau8KW5LzeqlQ/zh-cn_image_0000002838671261.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/1wq8FPvfThSbI7HJqGupuw/zh-cn_image_0000002835942853.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/_kFy29G0R0CUCdCxnTAqbw/zh-cn_image_0000002838671247.png)
   
 
  
@@ -369,13 +369,13 @@ Leaked fd Top 10:
 - 
 如果获取到了句柄栈，可以按照[运维态分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview#运维态分析方法)提供的步骤依次分析，通过下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/kQOuKVGARfKhomHCbknOIg/zh-cn_image_0000002807502860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/jsmuey7tR5WOSQY8_5h67g/zh-cn_image_0000002838551243.png)
   
 
 - 
 分析调用栈指向的代码段，发现PipeFDLeak()函数正在循环申请pipe句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/dVk4XaYLTzS_ubLVaEKQDg/zh-cn_image_0000002807782852.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/IAo9fiOzQlKOwowU8uY0Jg/zh-cn_image_0000002838671257.png)
   
 
  
@@ -385,13 +385,13 @@ Leaked fd Top 10:
 - 
 按照[开发态分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview#开发态分析方法)提供的步骤完成录制后，并依次单击下图1、2处，在下图3处可找到泄漏句柄的申请调用栈。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/XzwcU4SiRi6NXyThRxmYgw/zh-cn_image_0000002835662853.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QtXRe1V1Q7qnuQSoqkdJTw/zh-cn_image_0000002810391314.png)
   
 
 - 
 分析调用栈指向的代码段，发现PipeFDLeak()函数正在循环申请pipe句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/3bdckP9aSX6-K4ihv5z76Q/zh-cn_image_0000002835942855.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/l_wffHIWQeyLfOacUPdX0A/zh-cn_image_0000002838551233.png)
   
 
  
@@ -506,15 +506,15 @@ ASHMEM基础维测日志提供了申请的各个节点信息，可参考[问题�
 - 
 如果获取到了句柄栈，可以按照[运维态分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview#运维态分析方法)提供的步骤依次分析，通过单击下图1处导入句柄栈文件，再依次单击下图2-4处，筛选出泄漏的调用栈如下图5、6处所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/3N41BNbnQXmtnM0cAQhKEA/zh-cn_image_0000002807502862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/eyvthiJdS0iq6UJ29Xdb6g/zh-cn_image_0000002810391312.png)
   
 
 - 
 分析调用栈指向的代码段，发现AshmemFDLeak()函数正在循环调用AshmemCreate()函数，之后又进入AshmemOpenLocked()函数申请ASHMEM句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Dq4lgAONRt26999x23gb4g/zh-cn_image_0000002807782854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/f5yXk7yBRb6BIpn39PP39g/zh-cn_image_0000002838671255.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/hUBZ1x2NSBSXq61niIBWiA/zh-cn_image_0000002835662855.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/P2wBc9TTQte6JDICxfyqEg/zh-cn_image_0000002810551324.png)
   
 
  
@@ -524,15 +524,15 @@ ASHMEM基础维测日志提供了申请的各个节点信息，可参考[问题�
 - 
 按照[开发态分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview#开发态分析方法)提供的步骤完成录制后，依次单击下图1、2处，可找到泄漏句柄的申请调用栈如下图3处所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/WBNJN2_QRo-264lcc9DjsQ/zh-cn_image_0000002835942857.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/hj8LFdn3S4i1FLl9E0GECQ/zh-cn_image_0000002810391306.png)
   
 
 - 
 分析调用栈指向的代码段，发现AshmemFDLeak()函数正在循环调用AshmemCreate()函数，之后又进入AshmemOpenLocked()函数申请ASHMEM句柄，且未释放，最终导致了句柄泄漏，调用栈指向的代码段如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/KgVuNrj2Qba33aYzJ_eDfg/zh-cn_image_0000002807502864.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/WgYWAbM2TgiGMZm3-IYbgw/zh-cn_image_0000002810391320.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/HeE-ZbGQTUuIuT77A9LZ9g/zh-cn_image_0000002807782856.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/RkxYrpTpRba5xSMbfYmQ5A/zh-cn_image_0000002810551320.png)
   
 
  
@@ -625,7 +625,7 @@ xample.dfx_test	28812   	80      	130965504	8829    	37152   	xample.dfx_test	sr
 - 
 找到申请异常的dmabuf句柄及其调用栈，如下图5、6处框选的内容。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/DPf-Tyo3SGyyR3jJlexvUw/zh-cn_image_0000002835662857.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/1WjwHL17Qo-DHB00XT0okw/zh-cn_image_0000002838551239.png)
   
 
  
@@ -677,15 +677,15 @@ Leaked fd Top 10:
 - 
 如果获取到了句柄栈，可以按照[问题分析思路](#问题分析思路-4)中的运维态分析思路提供的步骤依次分析，通过下图1处导入句柄栈文件，再依次单击下图2-4处，可筛选出泄漏的调用栈如下图5、6处所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/b4EbjG4CQU-556bQHJ0XYw/zh-cn_image_0000002835942859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/9V6qL-vBQ6urlXam24tcGA/zh-cn_image_0000002838551231.png)
   
 
 - 
 分析调用栈指向的代码段，发现应用InitLeak()函数正在循环调用ResourceFactory::CreateResource()函数，之后又进入DmaBufResource::Acquire()函数，申请dmabuf句柄，且未释放，最终导致了句柄泄漏。调用栈指向的代码段如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/AQQtQQxBTCO2Rr1HLRyefg/zh-cn_image_0000002807502866.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/XOVvyYBJSXanKztP_jpK4g/zh-cn_image_0000002810391318.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/i11ifn5iQOKoKKBLb3COjQ/zh-cn_image_0000002807782858.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/WYuo0ppeQFKga0n_slyWxA/zh-cn_image_0000002838671249.png)
   
 
  
@@ -697,15 +697,15 @@ Leaked fd Top 10:
 - 
 按照[问题分析思路](#问题分析思路-4)中开发态问题分析思路提供的步骤完成录制，并依次单击下图1、2处，在下图3处可找到泄漏句柄的申请调用栈。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/IrbgvieQR3OqypSd9yOf9Q/zh-cn_image_0000002835662859.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/9CXgvq-iSMS3VTT0JIrGYQ/zh-cn_image_0000002838671251.png)
   
 
 - 
 分析调用栈指向的代码段，发现应用InitLeak()函数正在循环调用ResourceFactory::CreateResource()函数，之后又进入DmaBufResource::Acquire()函数，申请dmabuf句柄，且未释放，最终导致了句柄泄漏。调用栈指向的代码段如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/-wp1vudZQma-CyNTC8X_3A/zh-cn_image_0000002835942861.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/WZvnK9sMT76hXsfTtmP4Qg/zh-cn_image_0000002838671239.png)
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Z3iWwdbMTTaEiiUl7DODQA/zh-cn_image_0000002807502868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/iLx3mW8TRbyFS5UzjLE7hQ/zh-cn_image_0000002810551318.png)
   
 
  

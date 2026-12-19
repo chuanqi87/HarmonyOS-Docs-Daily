@@ -9,17 +9,17 @@
 
 - 
 [应用资源](#应用资源)：借助资源文件能力，开发者在应用中自定义资源，自行管理这些资源在不同的设备或配置中的表现。
- 
+  
 
 - 
 [系统资源](#系统资源)：开发者直接使用系统预置的资源定义（即分层参数）。
- 
+  
 
- 
+  
 []()[]()
 #### 应用资源
 
- 
+  
 []()[]()
 #### [h2]资源文件介绍
 
@@ -27,53 +27,45 @@
  
 ```screen
 └──entry/src/main/resources                                  // 资源区
-   ├──base                                                   // 默认存在的目录                                
-   │  ├──element        
+   ├──base                                                   // 默认存在的目录
+   │  ├──element
    │  │  ├──color.json                                       // 颜色资源
    │  │  ├──float.json                                       // 数字资源
    │  │  └──string.json                                      // 字符串资源
    │  ├──media                                               // 媒体资源
    │  └──profile                                             // 路由资源
-   ├──en_US                                                  // 限定词目录示例，需要开发者自行创建 
-   ├──zh_CN                                                  // 限定词目录示例，需要开发者自行创建 
+   ├──en_US                                                  // 限定词目录示例，需要开发者自行创建
+   ├──zh_CN                                                  // 限定词目录示例，需要开发者自行创建
    └──rawfile                                                // 原始文件目录
 ```
  
 base目录默认存在，而限定词目录需要开发者自行创建，其名称可以由一个或多个表征应用场景或设备特征的限定词组合而成。应用使用某资源时，系统会根据当前设备状态优先从相匹配的限定词目录中寻找该资源。只有当resources目录中没有与设备状态匹配的限定词目录，或者在限定词目录中找不到该资源时，才会去base目录中查找。rawfile是原始文件目录，它不会根据设备状态去匹配不同的资源，故不在本文的讨论范围内。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/9nA3OplATPG5xTxzZKUT_w/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/-LoicWEER76LwWF_dzS-JA/note_3.0-zh-cn.png) 
+ 
 
 - 
 请访问[限定词目录](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/resource-categories-and-access#限定词目录)，了解限定词目录的命名规则、创建流程、匹配规则等，本文不展开介绍。
- 
+  
 
 - 
 没有设备状态匹配的限定词目录，或者在限定词目录中找不到目标资源时，会继续在base目录中查找。强烈建议对于所有应用自定义资源都在base目录中定义默认值，防止出现找不到资源值的异常场景。
- 
+  
 
 - 
 类Web开发范式的资源文件路径及资源限定词的使用与声明式范式不同，详情请参考类Web开发范式的[资源限定与访问](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-resource-restriction)及[文件组织](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-framework-file)。
- 
+  
 
- 
+  
 
  
 base目录与限定词目录下面可以创建资源组目录，用于存放特定类型的资源文件（包括element、media等）。
   
 
 
- | 
-资源组目录
-   | 
-目录说明
-   | 
-资源文件
+ | 资源组目录  | 目录说明  | 资源文件 
   
-  
- | 
-element
-   | 
+ | element  | 
 表示元素资源，以下每一类数据都采用相应的JSON文件来表征。
  
 - boolean，布尔型
@@ -115,19 +107,13 @@ element目录中的文件名称建议与下面的文件名保持一致。每个�
 - string.json
   
  
- | 
-media
-   | 
-表示媒体资源，包括图片、音频、视频等非文本格式的文件。
-   | 
-文件名可自定义，例如：icon.png。
-  
+ | media  | 表示媒体资源，包括图片、音频、视频等非文本格式的文件。  | 文件名可自定义，例如：icon.png。 
   
  
  
 在element目录的各个资源文件中，以“name-value”的形式定义资源，如下所示。而在media目录中，直接以文件名作为name，故开发者将文件放入media目录即可，无需再额外定义name。
  
-```screen
+```JSON
 {
     "color": [
         {
@@ -142,19 +128,19 @@ media
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]访问应用资源
 
-在工程中，通过 "$r('app.type.name')" 的形式引用应用资源。app代表是应用模块内resources目录中定义的资源；type 代表资源类型（或资源的存放位置），可以取 color、float、string、plural和media，name代表资源命名，由开发者添加资源时确定。
+在工程中，通过"$r('app.type.name')"的形式引用应用资源。app代表是应用模块内resources目录中定义的资源；type 代表资源类型（或资源的存放位置），可以取color、float、string、plural和media，name代表资源命名，由开发者添加资源时确定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/e4abA7wjTH6FmvGVdMZyIQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/HdcG8eYOTwy0THi_c8pzSA/note_3.0-zh-cn.png) 
+ 
 可以查看声明式范式的[资源访问](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/resource-categories-and-access#资源访问)，了解资源访问的更多细节。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]示例
 
@@ -162,63 +148,23 @@ media
   
 
 
- | 
-资源名称
-   | 
-资源类型
-   | 
-base目录中资源值
-   | 
-限定词目录（tablet）中资源值
+ | 资源名称  | 资源类型  | base目录中资源值  | 限定词目录（tablet）中资源值 
   
-  
- | 
-my_string
-   | 
-string
-   | 
-default
-   | 
-tablet
-  
+ | my_string  | string  | default  | tablet 
  
- | 
-my_color
-   | 
-color
-   | 
-#ff0000
-   | 
-#0000ff
-  
+ | my_color  | color  | #ff0000  | #0000ff 
  
- | 
-my_float
-   | 
-float
-   | 
-60vp
-   | 
-80vp
-  
+ | my_float  | float  | 60vp  | 80vp 
  
- | 
-my_image
-   | 
-media
-   | 
-my_image.png（太阳图标）
-   | 
-my_image.png（月亮图标）
-  
+ | my_image  | media  | my_image.png（太阳图标）  | my_image.png（月亮图标） 
   
  
  
-在代码中通过 "$r('app.type.name')" 的形式使用应用资源，并分别在默认设备和平板上查看代码的运行效果，可以发现同一资源在不同设备上的取值不同。
+在代码中通过"$r('app.type.name')"的形式使用应用资源，并分别在默认设备和平板上查看代码的运行效果，可以发现同一资源在不同设备上的取值不同。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/J1TW9nmRQtm2TcrYFo3csA/zh-cn_image_0000002806948062.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/iPNMXqQESwyq_jjdb0tWlw/zh-cn_image_0000002838651599.png)
  
-```typescript
+```TypeScript
 @Entry
 @Component
 struct ResourceQualifier {
@@ -239,7 +185,7 @@ struct ResourceQualifier {
 }
 ```
  
- 
+  
 []()[]()
 #### 系统资源
 
@@ -247,12 +193,12 @@ struct ResourceQualifier {
  
 在开发过程中，分层参数的用法与资源限定词基本一致。开发者可以通过"$r('sys.type.resource_id')"的形式引用系统资源。sys代表是系统资源；type代表资源类型，值可以取color、float、string和media；resource_id代表资源id。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/76DuP2jnQXm4ngKlt7SZ4g/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Q1seu9dGTSKDli1IDzj_4A/note_3.0-zh-cn.png) 
+ 
 
 - 
 仅声明式开发范式支持使用分层参数，类Web开发范式不支持。
- 
+  
 
 - 
 系统资源可以保证不同团队开发出的应用有较为一致的视觉风格。对于系统预置应用，强烈建议使用系统资源；对于三方应用，可以根据需要选择使用系统资源或自定义应用资源。

@@ -19,7 +19,7 @@
 
 排查流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/7H2mBrEdQDC1OxbYQpLsXA/zh-cn_image_0000002835942787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/pakIIyKxRMKv0DYsZvi4eg/zh-cn_image_0000002810551460.png)
  
 排查步骤
  
@@ -41,7 +41,7 @@
  
 故障分析表格会将相同根因类型的故障聚类并排序。表格会展示故障模块、发生次数（占比）、影响设备数（占比）等关键信息，开发者可以通过发生占比和故障模块结合业务实际情况找出高优的问题，并在问题状态和优先级这一栏做出标记，优先解决高优先级的问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/7tNHOM_qTFaEntn375Egiw/zh-cn_image_0000002807502794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/LnPrqgkATm-3YVg6Wy8WUQ/zh-cn_image_0000002810391444.png)
  
 关键指标说明
  
@@ -61,7 +61,7 @@
  
 故障详情页如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/IObi3uUBQH2urDcss15ITg/zh-cn_image_0000002807782786.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/2b4i9knzTauug6BJvJhaEA/zh-cn_image_0000002810551456.png)
  
 证据链
  
@@ -79,7 +79,7 @@
  
 证据链列表界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Wf_vA5bDSx2Vnpj3j7fWTw/zh-cn_image_0000002835662787.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/PvZeYxKdRoeKzzHw86rWBw/zh-cn_image_0000002810551450.png)
  
 现场数据
  
@@ -87,7 +87,7 @@
  
 现场数据页面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/koitqlwsSwynqVecUwkR7g/zh-cn_image_0000002835942789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/YfGQhPClSKmRpOjs27WWlg/zh-cn_image_0000002838551377.png)
  
 创建线程调用栈信息
  
@@ -95,7 +95,7 @@
  
 创建线程调用栈信息页面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ahilWbmZR1WxTohCo9w2ig/zh-cn_image_0000002807502796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ppYAt6gZRwaTyX5MLhhl_Q/zh-cn_image_0000002810391442.png)
  
   
 []()[]()
@@ -109,13 +109,13 @@
  
 故障预警配置界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/GmaCc9_YSBSM1rogE6MeAg/zh-cn_image_0000002807782788.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/a1OlLjnWRhakUXMkVAYkdA/zh-cn_image_0000002810391446.png)
  
 创建告警之后，故障触发后台会开始收集数据。当泄漏达到告警阈值后，会触发故障预警。
  
 故障预警通知如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BqFtcBCRQf2WrQBNJTOT8w/zh-cn_image_0000002835662789.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Hicj_4ysTNGn5h5R8rVL2w/zh-cn_image_0000002838671387.png)
  
   
 []()[]()
@@ -131,13 +131,13 @@ Top问题查看
  
 线程泄漏查询界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/DiIcCTDWQvqmnPYhNg-J6g/zh-cn_image_0000002835942791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/GxmP4fBQQY-H-wmZ5tLXlw/zh-cn_image_0000002810391432.png)
  
 在资源泄漏信息详情中，可查看当前应用的线程泄漏情况。
  
 资源泄漏信息详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/GsyUN5CtS8yWXqAEN_HTpg/zh-cn_image_0000002807502798.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/VJmhW6ULRWiVzVtH1hLx3g/zh-cn_image_0000002838551381.png)
  
   
 []()[]()
@@ -151,7 +151,7 @@ Top问题查看
  
 证据链详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/-nKmgOmeTg2JmREMH-5O7w/zh-cn_image_0000002807782790.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/CiOpKf9GTw2XLH5hDKOWUA/zh-cn_image_0000002810391440.png)
  
 现场数据分析
  
@@ -159,7 +159,7 @@ Top问题查看
  
 现场数据详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/1hluXYoZQByNP6uU2ycZLA/zh-cn_image_0000002835662791.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/XLIjHhgNSNafWUMayx6gaw/zh-cn_image_0000002810391428.png)
  
 创建线程调用栈信息分析
  
@@ -167,7 +167,7 @@ Top问题查看
  
 创建线程调用栈信息详情如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/7S9ynsw6Qky0r8WYbPzuGw/zh-cn_image_0000002835942793.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_MmddhJuTui2h9J3eN7sbg/zh-cn_image_0000002810551438.png)
  
 下钻分析
  
@@ -175,7 +175,7 @@ Top问题查看
  
 下钻分析界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/BVxMpdrqT9SxXDHlT2VxXQ/zh-cn_image_0000002807502800.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/T6qNPC7dTRKfPL3x8qY7vA/zh-cn_image_0000002810391450.png)
  
   
 []()[]()
@@ -205,7 +205,7 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer插件。在DevE
  
 Operation Analyzer平台界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/4IjBoSsrT6O_6etgYwTonA/zh-cn_image_0000002807782792.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/7eLUIGKbRhKVWUdvV8tgtA/zh-cn_image_0000002810391438.png)
  
   
 []()[]()
@@ -217,7 +217,7 @@ Operation Analyzer平台界面如下所示：
  
 Operation Analyzer证据链界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Mzt5svGIR9SllXUlUrbG-g/zh-cn_image_0000002835662793.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/lZFoMYycQIu0RV0AxJ1FPg/zh-cn_image_0000002838671391.png)
  
 分析现场数据
  
@@ -225,7 +225,7 @@ Operation Analyzer证据链界面如下所示：
  
 现场数据界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/YdnQXoJFT-C-hd4hi38-2w/zh-cn_image_0000002835942795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/T1efnmY2Tl6yO2E2VHHaUg/zh-cn_image_0000002838551357.png)
  
 分析创建线程调用栈
  
@@ -233,7 +233,7 @@ Operation Analyzer证据链界面如下所示：
  
 创建线程调用栈界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Pw2HMTGCRgaCp3xis9qyGg/zh-cn_image_0000002807502802.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/tYwHU6PuT0mSeVSn2BG--g/zh-cn_image_0000002810551444.png)
  
 Operation Analyzer关联离线符号表
  
@@ -241,11 +241,11 @@ Operation Analyzer平台提供了堆栈还原的能力，可以通过上传符�
  
 关联离线符号表界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/nmzBr8K2QjO0tImFILxqJA/zh-cn_image_0000002807782794.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/c1BzkrBqS0-p5IKHxjfodA/zh-cn_image_0000002838551363.png)
  
 上传符号表界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/BlI_FKN6S2GYmrsElDWwhg/zh-cn_image_0000002835662795.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/cU_o7THzS8OV1RphEqFWag/zh-cn_image_0000002810391454.png)
  
 Operation Analyzer关联代码
  
@@ -253,11 +253,11 @@ Operation Analyzer关联代码
  
 关联代码界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/2nJ0WJm2QLePHVIJ61-1rg/zh-cn_image_0000002835942797.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/EN5ztxLeTz-_cpSlVbmhQA/zh-cn_image_0000002838551355.png)
  
 查看故障处源码步骤如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/C8H0puARTfyocBDAA8SZVQ/zh-cn_image_0000002807502804.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/UjJoWIY3QSuziUTcpoCkwg/zh-cn_image_0000002838671373.png)
  
   
 []()[]()
@@ -267,4 +267,4 @@ Operation Analyzer平台会给出故障分析与修复建议，开发者可根�
  
 问题修复界面如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Ym1uTtYITYSIlShFiwb8ow/zh-cn_image_0000002807782796.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/k9fdwHuzRFejKPaatdGXBQ/zh-cn_image_0000002838671395.png)

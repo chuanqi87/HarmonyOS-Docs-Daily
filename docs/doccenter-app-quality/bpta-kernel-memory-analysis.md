@@ -23,25 +23,25 @@ DevEco Studio Profiler插件Allocation模板可以帮助用户分析堆内存分
 - 
 点击Create Session创建录制会话。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/emQZaqPXR46M5lHiSSg6ag/zh-cn_image_0000002835942419.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/lpPxZ9PMTZKfI3RMjODoSA/zh-cn_image_0000002838672541.png)
   
 
 - 
 在筛选中勾选Memory。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/gePy70adQX6yrapMbQbNiQ/zh-cn_image_0000002807502426.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/SgoiwJ8hTFaINOJDuCSnkA/zh-cn_image_0000002810552614.png)
   
 
 - 
 点击按钮开始抓栈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/rQ0HFLC2SFuL_yP5RRyFRw/zh-cn_image_0000002807782418.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/lovX8s6JT_mCoL-gkpFbBg/zh-cn_image_0000002838672539.png)
   
 
 - 
 录制完成后点击录制的结果，分析Memory中各内存的增长趋势。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/5MabTGC9R_OsnXddMC7tBA/zh-cn_image_0000002835662419.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/rgk1GNUPSvqFgDJxIn5GEQ/zh-cn_image_0000002810552612.png)
   
 
  

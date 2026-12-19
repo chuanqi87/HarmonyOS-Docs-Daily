@@ -12,6 +12,9 @@
 - [应用包体积优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-decrease-pakage-size)
  
  
+- [应用按需加载方案](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-modules-on-demand-loading)
+ 
+ 
 - [应用内存占用优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-memory-optimization)
  
  

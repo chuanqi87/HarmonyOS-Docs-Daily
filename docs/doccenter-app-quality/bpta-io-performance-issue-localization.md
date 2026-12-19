@@ -43,7 +43,7 @@
 - 修复与验证：按建议方案修改工程后，重新执行第1步进行检测，对比优化前后的耗时数据，确认异常耗时IO已消除。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/a1QTpm_oTBus50VucYAQDw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5kAt9wL6TNexp0z-vYV0YA/note_3.0-zh-cn.png) 
  
 FileSystem模板自DevEco Studio 26.0.0版本起支持，低版本DevEco Studio的Profiler中不提供该模板。
   
@@ -51,7 +51,7 @@ FileSystem模板自DevEco Studio 26.0.0版本起支持，低版本DevEco Studio�
  
 下图展示了标准化定位流程：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/bOwgB8z4R02Rxb5c0mpRRg/zh-cn_image_0000002835662353.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/0xpDJi_1QnyK85krPmiU7A/zh-cn_image_0000002810551930.png)
  
   
 []()[]()
@@ -69,7 +69,7 @@ FileSystem模板自DevEco Studio 26.0.0版本起支持，低版本DevEco Studio�
   
  连接设备并启动应用后，打开DevEco Studio的Profiler，按以下路径操作：选择Profiler → 选择设备与应用进程 → 选择FileSystem模板 → Create Session（创建Session） → 启动录制。录制开始后，在设备上复现问题场景。随后停止录制，等待工具解析并生成IO耗时数据。Profiler录制与Session创建界面如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/CSQ-OCSQS6WXN3mFlU_vUw/zh-cn_image_0000002835942355.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/MrE9ULm-S96g7ntFMkh7zw/zh-cn_image_0000002838551839.png)
   
 
 - 
@@ -77,21 +77,21 @@ FileSystem模板自DevEco Studio 26.0.0版本起支持，低版本DevEco Studio�
   
  查看应用IO耗时数据，框选应用IO主泳道，可以看到在一段时间内，逻辑写80000次，逻辑读80000次。Profiler采集到的应用IO耗时数据如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/h0ASJN1HQECMGIjIb8STFw/zh-cn_image_0000002807502362.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/BvFywr0OSUa1xB1hRT_ikQ/zh-cn_image_0000002810551924.png)
   
  查看应用IO子泳道，Logical Writes展示应用逻辑写的详细数据，Logical Reads展示应用逻辑读的详细数据。可以看到IO条块呈现“先大量逻辑写，再大量逻辑读”的集中分布，这段区间的IO耗时占比明显偏高。应用IO子泳道耗时数据如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/uQZRKh6aQsmNyEWm9-b-XQ/zh-cn_image_0000002807782354.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/T3pRHRE-R1CY5r-fvOZv-g/zh-cn_image_0000002810391908.png)
   
  以逻辑写耗时为例，选中Logical Writes泳道，框选Logical Writes泳道数据，滚动Details区域列表数据，发现所有线程号都是26477，记录下该线程号。Details详情如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/XABYty9pRUeGysk8fqWSbA/zh-cn_image_0000002835662355.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/omxG9qXpR1WUXNfSLeMMFQ/zh-cn_image_0000002810391920.png)
   
  各泳道采集数据的含义可参考[IO耗时：FileSystem分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-profiler-filesystem)。
   
  展开Callstack泳道，找到对应的子泳道。在底部详情区选择Top Down页签，查看对应的代码文件。单击Call Trees按钮，在弹出的浮层中勾选Hide System Libraries。双击应用堆栈，即可跳转到对应代码位置。Callstack泳道与调用栈详情如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/dRTYxbE_SsiXie4UUh5ofA/zh-cn_image_0000002835942357.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/vPdRQ8V1QrqjQhQ5N8eLtA/zh-cn_image_0000002838671855.png)
   
 
 - 
@@ -142,7 +142,7 @@ runBadSyncIO(): void {
   
  代码优化后，重新触发原异常场景，使用FileSystem模板录制。可以看到应用逻辑IO次数与耗时均恢复正常：逻辑写与逻辑读各1次，最大耗时1.09ms。优化后的IO耗时统计数据如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/2kVEuDlqT6aJdyt2GLK6Kw/zh-cn_image_0000002807502364.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/g1W5k1uUTDWEdhYgDNb_Qg/zh-cn_image_0000002838551847.png)
   
 
  
@@ -164,15 +164,15 @@ runBadSyncIO(): void {
   
  查看应用IO耗时数据。可以看到在一段时间内，逻辑写599979次。并发场景下泳道的Statistics区域详情如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/m8PxIQ1xRrq2R7mb40VA2w/zh-cn_image_0000002807782356.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/SKCke9BnSGqugRwe0mapKA/zh-cn_image_0000002838671867.png)
   
  框选Logical Writes泳道。该区间的IO耗时占比明显偏高，且同一时刻应用发起的逻辑IO最多达到5次。滚动Details区域列表数据，寻找线程号占比较多的IO数据并记录线程号。并发场景Logical Writes泳道的Details详情如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/3hUcKqdUS7en2nZj24kmTA/zh-cn_image_0000002835662357.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/7_xprJWqRzKdY3Eh1H7CqA/zh-cn_image_0000002810391914.png)
   
  展开Callstack泳道，按上述案例的方法找到对应线程的子泳道，在底部详情区选择Top Down页签并勾选Hide System Libraries，双击应用堆栈即可跳转到对应代码位置。子泳道所对应的应用堆栈如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/6jHYUGglQ8aeCXylRLtOBg/zh-cn_image_0000002835942359.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/FKYuZ_ZaQLiLToyNEYmSBQ/zh-cn_image_0000002838551853.png)
   
 
 - 
@@ -226,7 +226,7 @@ async runBadConcurrency(): Promise<void> {
   
  优化代码后，重新触发原异常场景，使用FileSystem模板录制，可以看到同一时刻仅有3个IO任务在OS_TaskWorker线程上执行，不再占满其余工作线程。受控并发后的执行结果如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Iw-51X9BSY2K2Llm2DQcyw/zh-cn_image_0000002807502366.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0Fqz1GV2QSidgdN8rj7sbw/zh-cn_image_0000002838671861.png)
   
 
  

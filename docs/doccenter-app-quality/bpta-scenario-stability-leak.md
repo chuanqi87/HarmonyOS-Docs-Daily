@@ -27,7 +27,7 @@
 
 代码中定时器没有增加停止逻辑导致组件一直没有释放，出现泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/RwhqVhiSQTysxk97jRBIzg/zh-cn_image_0000002835662935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/o1gDT7xXS1G8EOklfQQFRQ/zh-cn_image_0000002838551979.png)
  
   
 []()[]()
@@ -41,7 +41,7 @@
 
 某应用AppIconCalendar对象大量泄漏触发虚拟机OOM，打开heapdump，按照RetainedSize排序后发现AppIconCalendarEvent.ts18对象存在307.54MB，该对象及其引用的内存占用81%内存 。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/WqHrMDLUSjOQHwSAeLzV_g/zh-cn_image_0000002835942937.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/iuiCuk-7QNmMd3q58ncDow/zh-cn_image_0000002838672001.png)
  
 结合代码分析 ： 这两个定时器没有停止逻辑导致组件对象一直未析构。
  
@@ -103,13 +103,13 @@ void DemoCase(int length)
 - 
 某应用发生PSS泄漏，分析采样文件，发现峰值内存TopPssMemory为2.9GB左右，且内存一直增长。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/irgnr7iXQkWWbSgQnhTtIw/zh-cn_image_0000002807502944.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/226W4a8PTKOnV0FhRbrvmw/zh-cn_image_0000002810392048.png)
   
 
 - 
 分析smaps日志，发现本例当前应用jemalloc大小2.6GB（Pss 1.5GB + SwapPss 1.1GB），占总内存的90%+，因此怀疑堆内存泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/xMJWgmxtTKarJxp5o6Llog/zh-cn_image_0000002807782936.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/l2Wu-YViTECe1cpAHsg1FA/zh-cn_image_0000002838671987.png)
   
 
 - 
@@ -117,7 +117,7 @@ void DemoCase(int length)
  
 观察NMD信息发现，size=12582912字节的内存块占用最多（allocated值最大），优先怀疑该内存块。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/4-R2lYZDQfuzluxgS0l7Jg/zh-cn_image_0000002835662937.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/mNbusMcFQFqCo2U4nO2nAw/zh-cn_image_0000002810552056.png)
   
 
 - 
@@ -127,13 +127,13 @@ void DemoCase(int length)
 - 
 方法一：将获取到的profiler文件导入DevEco Studio Profiler插件中进行分析，通过将profile框选All Heap，解析profiler，选择Created & Existing，内存块会按照占用比例排序，此处展开的栈中，存在内存占用比例为98%的可疑点，展开可疑点发现其中大头是“operator new(unsigned long)”申请了89次。此时，将步骤3中NMD找到的size=12582912字节的内存块乘以89再对齐是GB单位，大小恰好是1.04G左右，由此可确认进程的真正泄漏点。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/w40cmbh8TyO1Q_nNw507Uw/zh-cn_image_0000002835942939.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Nj1JMg0oS_6Rsq2H2JV5Kw/zh-cn_image_0000002810552062.png)
  
 
 - 
 方法二：本地搭建[Smartperf](https://gitcode.com/openharmony-sig/smartperf)环境，并导入profiler日志进行解析，框选All Heap，解析profiler，选择Created & Existing，在搜索框中搜索12582912字节，并查看调用栈，确认泄漏点。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/95d_GQ2kRwKuu789lxw3JQ/zh-cn_image_0000002807502946.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/CDXYVM_nTOSIOtZmv_Qu6A/zh-cn_image_0000002838671991.png)
  
 
   
@@ -179,19 +179,19 @@ void DemoCase(int length)
 - 
 分析sample文件，可确认整机ION内存在16:37-16:52期间内存波动较明显。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/J-ckokj6TuKfiLR366-aPQ/zh-cn_image_0000002807782938.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/fEalCUIgQAmn_ERXLkl7MA/zh-cn_image_0000002810552054.png)
   
 
 - 
 根据memleak-kernel-[module]-0-[timestamp].txt中ION节点信息，看到上报进程process7的ION内存占用3.3G，基本可以确定第一步中的内存增长时间段就是process7进程泄漏时间段。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/pB2z-abHSZSg8K96OUu53A/zh-cn_image_0000002835662939.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/H7DTjsA_SwKEe9Z7nP4Ung/zh-cn_image_0000002810552058.png)
   
 
 - 
 进一步查看process7进程详细ION内存信息，主要是192512000和48128000 bytes大小的内存块占用，再结合内存增长时间段的日志，以及这些buffer都设定了pixelmap name，确认是ImageEditorCallback存在ION泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Yw4niGWcQx2H0HPAD74HxQ/zh-cn_image_0000002835942941.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/MoEd5yvaSr26udtHmkYmPg/zh-cn_image_0000002810392062.png)
   
 
 - 
@@ -303,19 +303,19 @@ END
 - 
 对应的代码调用顺序如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/UYqueG61QXuYpERfDgCEjA/zh-cn_image_0000002807502948.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/mv27ojaOQS63UsVgatFFKA/zh-cn_image_0000002838671997.png)
   
 dlopen获取的句柄的位置如下，fd存在saProfile，需要进一步查看saProfile的释放时机。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/uhNL8xFNSqK9fQ7GLmn1FQ/zh-cn_image_0000002807782940.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Vg_8XLIwTfCoSv2B-Iz_gQ/zh-cn_image_0000002810392060.png)
   
 搜索saProfile的释放位置，发现只有在ParseUtil对象析构时才会释放fd资源。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/aMPxU0BHRdCLDrLwcjLE6A/zh-cn_image_0000002835662941.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/roEJAiZwTpm9lHWbRtcUPQ/zh-cn_image_0000002810552066.png)
   
 找到调用者的位置，发现定义了一个类内的私有变量，而这个类的对象一直没析构，导致profileParser_一直没析构，从而导致fd资源一直未释放。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/FxTcZdWjT9KPvSEsjpbNhg/zh-cn_image_0000002835942943.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ZxicbIIxS7-4Zn0Gr1pMeg/zh-cn_image_0000002838551989.png)
   
 
  
@@ -404,7 +404,7 @@ HttpClient.getRequestSize()接口判断当前是否还有未结束的请求
 - 
 HttpClient.releaseHttpClient()接口释放线程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/B7riyP7eRAS5vpQibwUxcg/zh-cn_image_0000002807502950.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/M_M-XwENSReX4DoAht-nLA/zh-cn_image_0000002810552064.png)
   
 
  

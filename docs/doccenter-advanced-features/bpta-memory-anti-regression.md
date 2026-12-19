@@ -41,7 +41,7 @@ HarmonyOS提供了完整的内存分析工具链，包括[hidumper](https://deve
  
 内存防劣化分析的整体流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/jvMWO_jqSviYGtSvwJWWcw/zh-cn_image_0000002829881969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/gmQLmUVfQXGYB-VAp_eVXg/zh-cn_image_0000002810551580.png)
  
  
 []()[]()
@@ -413,7 +413,7 @@ SO_SIZE与HAP smaps对比分析
  
 将skill仓库克隆到对应Agent的skill目录，例如：~/.config/opencode/skill/。也可从[格物平台](https://matrix.openharmony.cn/#/skillSquare/details?id=6ab135ee7aa1da07b3d9ab0c)获取。下图为安装成功效果图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/UosYM-H_RByGvQj5IfeQ4A/zh-cn_image_0000002830001989.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/h9herHdAQk-AWfBgPJHR2Q/zh-cn_image_0000002838551503.png)
  
 2. skill启动
  
@@ -523,13 +523,13 @@ ArkTS Heap / Native Heap / SO_SIZE分析 + 案例匹配
  
 内存防劣化分析skill的使用方法概览如下所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/qqxyFQ7FTqyY31MhN_BUXg/zh-cn_image_0000002801442180.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/i38hkR2JR-6WbyLc6qwl8w/zh-cn_image_0000002810391576.png)
  
 3. 执行环境检查和数据收集分析
  
 环境检查通过后，根据提示信息与Agent交互并完成劣化场景的复现。比如Agent提示开始收集，完成两个版本的应用的数据收集后即可自动完成后续分析流程。采集交互过程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/_0JZQfTRRP-cSmIL0BeL0A/zh-cn_image_0000002801602106.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Wm7dRw1WTGyrjS1skwvUZQ/zh-cn_image_0000002810391570.png)
  
 根据深度分析的结果Agent可能会询问可选产物的路径，根据实际情况选择提供与否即可，最后将生成对比报告。
  
@@ -593,13 +593,13 @@ output/对比报告_<旧版本号>_vs_<新版本号>.html
  
 以两版本的heapsnapshot产物为输入，ArkTS Heap深度分析结果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Xti6yL2eQHS8kRi2w2rFqQ/zh-cn_image_0000002829881971.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/AcQMLsTfTuizMBvWXblauA/zh-cn_image_0000002838551495.png)
  
 ArkTS Heap增量极小，非本次劣化主因。
  
 Native Heap深度分析结果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Wyb70rI3RzmlJQGhpn0qtQ/zh-cn_image_0000002830001991.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/dG2pd1dUQiqWG8xqpmQdqQ/zh-cn_image_0000002838671511.png)
  
 劣化类型：新增Native Heap分配。
  
@@ -609,13 +609,13 @@ libace_compatible.z.so的+55.20MB root delta即此同一调用栈在ace帧路径
  
 SO_SIZE与HAP smaps对比分析结果如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/yAiNheqQTtWoCHQ--Hvy7A/zh-cn_image_0000002801442182.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/SykdCeDqSG2ARTLstpgSUQ/zh-cn_image_0000002838551493.png)
  
 Topdown总览对比
  
 Topdown总览对比如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/naFguSHhRfGocBnrhuCSlw/zh-cn_image_0000002801602108.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/xVENCS2JTeSAat6nAPHn1w/zh-cn_image_0000002810391574.png)
  
 总内存差值+66.02MB，劣化显著。主要来源为Native Heap（+49.72MB）。
  
@@ -633,7 +633,7 @@ Top10劣化SO与分发
  
 以SO为键累加各type_name差值得到总差值，排除虚拟分类后按总差值降序取前10，标注各type_name明细差值。Top10劣化SO分析如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3UU2mDatT2mzArUf1Vpxjw/zh-cn_image_0000002829881973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/yyQ360iES9GWnPHCcKJVXw/zh-cn_image_0000002810551576.png)
  
 根据Top10劣化SO的type_name明细，将各SO分发到ArkTS Heap、Native Heap、SO_SIZE/HAP smaps等深度分析步骤。
  

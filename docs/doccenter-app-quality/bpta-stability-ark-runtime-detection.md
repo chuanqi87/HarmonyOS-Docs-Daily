@@ -114,7 +114,7 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
  
 当前线程号为3550，而使用的JavaScript线程是由3096线程创建的，这表明虚拟机环境（vm/env）被跨线程使用，从而导致了多线程安全问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/EiG1t0jhSqy6E1jBvBTnTA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/J4H7QnmhRXSNXlvQZN8J-g/note_3.0-zh-cn.png) 
  
 若未开启多线程检查开关，即使存在错误的多线程写法，运行时也不一定报错。
   
@@ -138,7 +138,7 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
  
 点击Run > Edit Configurations >  Diagnostics，勾选Multi Thread Check。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/SAZzr72uTC62FObspRMOpw/zh-cn_image_0000002807502998.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/f39GajdnS_afg2VHPZCRew/zh-cn_image_0000002838671427.png)
   
 
 - 
@@ -172,4 +172,4 @@ hdc shell aa start -a {abilityName} -b {bundleName} -R
 
 若fatal信息为Fatal: ecma_vm cannot run in multi-thread! thread:20296 currentThread:19953，则发生了多线程安全问题，意为：当前线程号为19953，而使用的JavaScript线程是20296创建出来的，跨线程使用VM。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Jwi1xSu5TTqRgmPonoaBPQ/zh-cn_image_0000002807782990.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/SoAKVO1hRvKvT2Uh4NsVdA/zh-cn_image_0000002810551494.png)

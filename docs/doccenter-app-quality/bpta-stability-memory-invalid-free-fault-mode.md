@@ -112,7 +112,7 @@ SUMMARY: AddressSanitizer: bad-free (/system/lib64/libclang_rt.asan.so+0xdb870) 
   
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）或者DevEco Studio自带的堆栈跟踪分析等工具，完成调用栈#1的符号解析，定位到具体业务代码行。如下图所示，XsanTest.cpp第236行代码触发异常，结合代码确认为执行free((int *)ptr + 1)时触发的异常。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/jU_FaS-7STqXUbrK7G1U3A/zh-cn_image_0000002807502832.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/BjATd9JFRLGV8waFGSATQg/zh-cn_image_0000002810391524.png)
   
 
 - 
@@ -132,7 +132,7 @@ allocated by thread T0 (xample.dfx_test) here:
   
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）或者DevEco Studio自带的堆栈跟踪分析等工具，完成调用栈#1的符号解析，定位到具体业务代码行。解析结果如下图所示，可以确认该内存的申请位置位于代码第235行。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/EPn5aVmBQS-he9-f61EHMg/zh-cn_image_0000002807782824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/_ez5Dk-3Su6jd0Hi-8kOhQ/zh-cn_image_0000002838551449.png)
   
 
 - 
@@ -144,7 +144,7 @@ allocated by thread T0 (xample.dfx_test) here:
 - 释放ptr+1指向的非法地址，导致ASan分配器检测到异常。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/T61de78aTVy7coeCe_wuQA/zh-cn_image_0000002835662825.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/96MTXxFQTXmpUKLDoGMddQ/zh-cn_image_0000002838551447.png)
   
 
  
@@ -273,7 +273,7 @@ Invalid (Wild) Free at 0x5bb1c18fef (1 byte to the left of a 16-byte allocation 
   
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出。如下图所示，1号位置为内存分配栈顶，2号位置为非法地址释放栈顶。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/uuo3hsttTxGlD2GmCYaHuA/zh-cn_image_0000002835942827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/PCH_MLo2SOyGhzplNDUg1g/zh-cn_image_0000002810551530.png)
   
 
 - 

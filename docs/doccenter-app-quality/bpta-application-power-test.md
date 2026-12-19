@@ -11,7 +11,7 @@
 
 [游戏性能调优（HiSmartPerf）](https://developer.huawei.com/consumer/cn/agconnect/huawei-smartperf/)能够快速采集应用帧率、整机功耗及温度等关键信息，并在测试结束后生成测试报告。该工具主要适用于开发人员和测试人员所开展的场景功耗测试。具体操作步骤如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/pMkFp8mKSz6EdMb2WVYA2g/zh-cn_image_0000002807782620.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/mrihin_NRf6GcdWkmNgbVA/zh-cn_image_0000002810391600.png)
  
 手动设置预置条件：
  
@@ -57,7 +57,7 @@ DevEco Profiler工具是[DevEco Studio](https://developer.huawei.com/consumer/cn
 - 
 实时监控界面：可以在实时监控界面实时查看应用在静态（无操作）或者操作过程中的温度、整机电流、应用耗电以及各器件的功耗数据，如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IFS8OHa4QcybuoYRPr-A1A/zh-cn_image_0000002835662621.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/el08u3OtRR2cASDUHyP4aQ/zh-cn_image_0000002810551606.png)
   
 
 - Temperature（温度）：用于检测应用运行时的设备温度，采集周期为3s。若功耗过高，可能会导致温度上升和设备发热，[ThermalLevel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-thermal#thermallevel)，从而影响应用的整体使用体验。
@@ -71,4 +71,4 @@ DevEco Profiler工具是[DevEco Studio](https://developer.huawei.com/consumer/cn
 - 
 通过场景化模板先录制后分析：Profiler工具提供了Energy、Frame等场景化模板，支持录制功耗等相关的数据，同时可集成hitrace、hiperf等信息，便于开发者进行深入分析，Energy泳道如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/8Xsikq1gQ4SA2i237uSLcw/zh-cn_image_0000002835942623.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/y1xB6-1IQhKcX29N_HZrqQ/zh-cn_image_0000002838671541.png)

@@ -71,7 +71,7 @@ ESObject主要用于ArkTS和TS/JS跨语言调用的类型标注。在非跨语�
 
 传统HAR包导入即使只需要HAR包中单个变量，也会触发整个依赖链所有模块的加载和执行，造成性能浪费。ArkTS编译器提供expandImportPath（[配置文件结构](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hvigor-build-profile-app#section1380416358438)）配置项。通过修改配置项，编译器会将间接包名导入转换为精准的文件路径导入，跳过中间模块。该优化可消除冗余的模块解析和初始化，减少冷启动阶段不必要的资源消耗。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/9jzmBQquS4aC-WFGTd3aOQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ad34lvQISwOfuXSb1kFrgA/caution_3.0-zh-cn.png) 
  
 由于import路径展开会跳过中间模块的执行，若业务依赖模块的执行顺序，修改后可能会导致业务异常。具体场景请参阅[通过import路径展开优化性能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-module-side-effects#通过import路径展开优化性能)。
   
@@ -189,7 +189,7 @@ oh-package.json如下增加模块依赖library包：
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/4QUK1DXZR_SWu778xMsFMw/zh-cn_image_0000002807782432.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/6MdL8ZsZTbqfvskh-7xyyA/zh-cn_image_0000002838552257.png)
  
 使用路径展开
  
@@ -230,4 +230,4 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ueN06z1xQAmqbGfsrKn-3Q/zh-cn_image_0000002835662433.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/KVIfUpo6S02yWgTgIvEI8Q/zh-cn_image_0000002810392330.png)

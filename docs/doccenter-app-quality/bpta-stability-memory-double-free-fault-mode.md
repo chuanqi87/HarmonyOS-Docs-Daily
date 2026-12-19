@@ -128,7 +128,7 @@ tags: cd/94 (ptr/mem)
   
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对报错栈中的业务栈帧进行符号化，定位到具体源码位置。相关代码如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/iqI92AJdSXmpJRV2bs60Og/zh-cn_image_0000002807502826.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/pXfxOXXVSgCkJs7Izlirkg/zh-cn_image_0000002810391430.png)
   
 报错栈定位到XsanTest.cpp:131行。结合源码确认，程序调用free(ptr)时触发invalid-free异常。
   
@@ -158,7 +158,7 @@ previously allocated by thread 23641 here:
   
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对分配栈和首次释放栈中的业务栈帧进行符号化，定位到对应的源码位置。相关代码如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ABPzOFspR8-MQex1cdmEnA/zh-cn_image_0000002807782818.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/n9bg1ZeHQUSgGrriqtSI_w/zh-cn_image_0000002838671371.png)
   
 日志显示，重复释放的内存地址0x000400822a80，在相同线程23641中DoubleFree（XsanTest.cpp:128）申请，在相同线程23641中DoubleFree（XsanTest.cpp:130）第一次释放。日志中的异常地址0x000400822a80正好等于100字节内存区域[0x000400822a80, 0x000400822ae4)的起始地址，located 0 bytes inside表示释放操作使用的是该内存对象的首地址，与源码中申请和释放的内存对象一致。
   
@@ -166,7 +166,7 @@ previously allocated by thread 23641 here:
 - 
 分析控制流路径，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/KV3EJs83TtCuGGYkga9u4Q/zh-cn_image_0000002835662819.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ylB_HtYdScCAY7CQ9ngkZw/zh-cn_image_0000002838551361.png)
   
 
 - 定义函数内局部指针对象ptr，并申请100字节内存，地址赋值给ptr。
@@ -258,7 +258,7 @@ tags: b5/c8 (ptr/mem)
   
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对报错栈进行符号化，定位到对应的源码位置。相关代码如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/40kR3mv-RDe8irKzy90zIg/zh-cn_image_0000002835942821.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/lypuD1YYSaWwjFI8rAgQ2A/zh-cn_image_0000002838551373.png)
   
 结合源码分析，程序在执行free(g_sharedPtr)时触发异常。此时g_sharedPtr虽然不为nullptr，但其指向的堆内存已经在此前流程中被释放。
   
@@ -290,7 +290,7 @@ previously allocated by thread 12312 here:
   
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对分配栈和首次释放栈进行符号化，定位到对应的源码位置。相关代码如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/jyVX-74ySWu2WyJhGGBbYQ/zh-cn_image_0000002807502828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/phVuZTyRQGqJmQKfZeAgzw/zh-cn_image_0000002838671375.png)
   
 日志显示，线程12312在sanitizer.cpp:210的DoubleFreeShared函数中申请了100字节内存，并将地址同时保存到局部指针ptr和全局指针g_sharedPtr。代码在215行通过ptr首次释放内存，但未同步更新g_sharedPtr，后续流程再次通过g_sharedPtr释放同一块内存，最终触发重复释放异常。日志中的异常地址0x0004007e0b80正好等于100字节内存区域[0x0004007e0b80,0x0004007e0be4)的起始地址，located 0 bytes inside表示释放操作使用的是该内存对象的首地址，与源码中申请和释放的内存对象一致。
   
@@ -298,7 +298,7 @@ previously allocated by thread 12312 here:
 - 
 分析控制流路径，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/BN3M5AMBRQ6VMlS_33bpTA/zh-cn_image_0000002807782820.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/QxHLPsRbRdGvcUOLvuwz_w/zh-cn_image_0000002838551369.png)
   
 
 - 申请100字节堆内存，并将地址赋值给局部指针ptr。
@@ -429,7 +429,7 @@ SUMMARY: AddressSanitizer: double-free (/system/lib64/libclang_rt.asan.so+0xdb87
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析工具或其他类似工具，对报错栈中的业务栈帧进行符号化，定位到具体源码位置。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/n5UaFkiWRKqYmTljgP6EPg/zh-cn_image_0000002835662821.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/RXPjq9F6S1uZMXG81EZoLw/zh-cn_image_0000002838551365.png)
   
 报错栈定位到sanitizer.cpp:185。结合源码确认，程序在该行第二次调用free(ptr)时触发ASan double-free异常。
   
@@ -460,7 +460,7 @@ previously allocated by thread T0 (ample.dfxdemov2) here:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等工具对分配栈和首次释放栈中的业务栈帧进行符号化，定位到对应的源码位置。相关代码如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/DbTKZpgfQxGXl-HRI0ozXg/zh-cn_image_0000002835942823.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fsSHcLuvRhKZG-rZHcsUKA/zh-cn_image_0000002838671383.png)
   
 日志显示，地址为0x0060dbf47d00、大小为100字节的堆内存在sanitizer.cpp:182申请，并在sanitizer.cpp:184首次释放。随后代码在sanitizer.cpp:185 再次通过同一指针释放该内存，最终触发重复释放异常。
   
@@ -468,7 +468,7 @@ previously allocated by thread T0 (ample.dfxdemov2) here:
 - 
 分析控制流路径，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/-Ia-Kj0JTdOKeDEhBTr_zQ/zh-cn_image_0000002807502830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/O7CTrgRhSBWRCuqlYrpz6w/zh-cn_image_0000002810551454.png)
   
 
 - 定义函数内局部指针对象ptr，并申请100字节内存，地址赋值给ptr。
@@ -578,7 +578,7 @@ Double Free at 0x5bfb35f000 (a 64-byte allocation) by thread 28195 here:
   
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对报错栈进行符号化，定位到对应的源码位置。相关代码如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/oIT0hMGZRo2nWCmYczs1SQ/zh-cn_image_0000002807782822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/RC7YzGpkSGOyNMm48QpUww/zh-cn_image_0000002838671379.png)
   
 结合源码确认，程序在该行第二次调用free(p)时触发GWP-ASan的Double Free错误。
   
@@ -605,7 +605,7 @@ Double Free at 0x5bfb35f000 (a 64-byte allocation) by thread 28195 here:
   
 通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对分配栈和首次释放栈进行符号化，定位到对应的源码位置。相关代码如下：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/3nGNtOecQxyJI2QhDUZpQA/zh-cn_image_0000002835662823.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/8ufGcGbZTWmchqwmxqRw2Q/zh-cn_image_0000002810551442.png)
   
 日志显示，线程28195在sanitizer.cpp:233申请了64字节堆内存，地址为0x5bfb35f000。该内存命中GWP-ASan采样后，在sanitizer.cpp:237首次释放，随后在sanitizer.cpp:238再次释放，最终触发重复释放错误。
   
@@ -613,7 +613,7 @@ Double Free at 0x5bfb35f000 (a 64-byte allocation) by thread 28195 here:
 - 
 分析控制流路径，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/kfkOnFWnShq5O0TSAZE0KQ/zh-cn_image_0000002835942825.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/8aEqTlhRSViqE57044d4-g/zh-cn_image_0000002810551448.png)
   
 
 - 定义函数内局部指针对象ptr，并申请64字节内存，地址赋值给ptr。

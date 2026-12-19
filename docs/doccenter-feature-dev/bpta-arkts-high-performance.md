@@ -1,19 +1,19 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-arkts-high-performance)
 
 []()[]()  
-# ArkTS高性能编程 
+# ArkTS高性能编程
  
-
+ 
 []()[]()
 #### 概述
 
 高性能编程指的是在语法使用过程中，通过优化一些影响性能的代码片段，使代码以最优的方式执行。以下实践是在开发过程中总结的高性能写法和建议，包括变量声明、属性访问、数值计算、数据结构使用以及函数声明与使用等内容。在实现业务功能时，应理解高性能写法的原理，并将其应用于代码逻辑中。
  
- 
+  
 []()[]()
 #### 变量声明
 
- 
+  
 []()[]()
 #### [h2]使用const声明常量
 
@@ -21,7 +21,7 @@
  
 【反例】
  
-```screen
+```TypeScript
 // The variable does not change in the subsequent process. It is recommended to declare it as a constant
 let PRICE = 10000;
 
@@ -40,7 +40,7 @@ classA.propA = 'Property A';
  
 【正例】
  
-```screen
+```TypeScript
 const PRICE = 10000; // When a constant is declared as a base type, its content cannot be changed
 
 function getPrice() {
@@ -56,7 +56,7 @@ const classA: ClassA = new ClassA();
 classA.propA = 'Property A';
 ```
  
- 
+  
 []()[]()
 #### [h2]指定number的类型
 
@@ -64,7 +64,7 @@ classA.propA = 'Property A';
  
 【正例】
  
-```screen
+```TypeScript
 function calAddSum(addNum: number): number {
   // count is expected to be int, do not declare it as undefined/null or 0.0, directly initialize it to 0
   let count = 0;
@@ -73,7 +73,7 @@ function calAddSum(addNum: number): number {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]减少使用ESObject
 
@@ -81,7 +81,7 @@ ESObject主要用于在ArkTS和TS/JS跨语言调用的场景中作为类型标�
  
 【反例】
  
-```screen
+```TypeScript
 // lib.ets
 interface TestA {
   sum: number
@@ -101,7 +101,7 @@ let obj:ESObject = getObject(123); // Define the accepted type through ESObject.
  
 1、导出对应的接口类型和方法。
  
-```screen
+```TypeScript
 export interface TestA {
   sum: number
 }
@@ -114,17 +114,17 @@ export function getObject(value: number): TestA {
  
 2、在使用该方法的文件中引入对应的类型。
  
-```screen
+```TypeScript
 import { getObject, TestA } from './segment';
 
 let obj: TestA = getObject(123); // Explicitly introduce the label type
 ```
  
- 
+  
 []()[]()
 #### 属性访问
 
- 
+  
 []()[]()
 #### [h2]减少变量的属性查找
 
@@ -134,7 +134,7 @@ let obj: TestA = getObject(123); // Explicitly introduce the label type
  
 【反例】
  
-```screen
+```TypeScript
 class Time {
   static START: number = 1987;
   static INFO: number[] = [2001, 2002, 2003, 2004, 2005, 2006]
@@ -152,7 +152,7 @@ function getDay(year: number): number {
  
 【正例】
  
-```screen
+```TypeScript
 // Code after optimization
 class Time {
   static START: number = 1987;
@@ -172,7 +172,7 @@ function getDay(year: number): number {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]给类属性添加访问修饰符
 
@@ -180,7 +180,7 @@ function getDay(year: number): number {
  
 【反例】
  
-```screen
+```TypeScript
 class Counter {
   // The access modifier is not set. The default value is public
   count: number = 0;
@@ -198,7 +198,7 @@ console.info(counter.getCount().toString());
  
 【正例】
  
-```screen
+```TypeScript
 class Counter {
   // Set the access modifier to private
   private count: number = 0;
@@ -213,17 +213,17 @@ const counter: Counter = new Counter();
 let res = counter.getCount();
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9kpMSoYrT-6xRXeJ1zdnZg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/VFmbvT-8RQeg1JHQ-lxiDA/note_3.0-zh-cn.png) 
+ 
 当设置为private时，无法通过对象字面量的方式初始化类，在有需要通过字面量创建、或者直接访问属性时，设置为public。
- 
+  
 
  
- 
+  
 []()[]()
 #### 数值计算
 
- 
+  
 []()[]()
 #### [h2]数值计算使用TypedArray
 
@@ -231,7 +231,7 @@ let res = counter.getCount();
  
 【反例】
  
-```screen
+```TypeScript
 const array1 = new Array(1, 2, 3); // For this scenario, it is recommended that you do not use new Array (1, 2, 3)
 const array2 = new Array(4, 5, 6); // For this scenario, it is recommended that new Array (4, 5, 6) be not used
 const res = new Array<number>(3);
@@ -242,7 +242,7 @@ for (let i = 0; i < 3; i++) {
  
 【正例】
  
-```screen
+```TypeScript
 const typedArray1 =
   new Int8Array([1, 2, 3]); // For this scenario, it is recommended that you do not use new Array ([1, 2, 3])
 const typedArray2 =
@@ -253,11 +253,11 @@ for (let i = 0; i < 3; i++) {
 }
 ```
  
- 
+  
 []()[]()
 #### 数据结构的使用
 
- 
+  
 []()[]()
 #### [h2]选取合适的数据结构
 
@@ -265,7 +265,7 @@ for (let i = 0; i < 3; i++) {
  
 【反例】
  
-```screen
+```TypeScript
 class InfoUtil {
   getInfo(t1: string, t2: string): string {
     if (t1 === t2) {
@@ -289,7 +289,7 @@ class InfoUtil {
  
 【正例】
  
-```screen
+```TypeScript
 import HashMap from '@kit.ArkTS';
 
 class InfoUtil {
@@ -313,16 +313,15 @@ class InfoUtil {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]避免造成稀疏数组
 
- 
 分配数组时，需要避免使用如下的方式进行处理。当虚拟机在分配大小超过1024KB大小的数组时，会变成用哈希表来存储元素，相对数组用偏移来访问元素速度较慢，在开发时，尽量避免数组变成稀疏数组。
  
 【反例】
  
-```screen
+```TypeScript
 // The following case will become a sparse array
 // 1. Directly allocate an array with a size of 100,000, and the virtual machine processes it as a hash table to store elements
 let count = 100000;
@@ -331,25 +330,25 @@ let result: number[] = new Array(count);
 result[9999] = 0;
 ```
  
+  
 []()[]()
 #### 函数声明与使用
 
- 
+  
 []()[]()
 #### [h2]函数内部变量尽量使用参数传递
 
 能传递参数的尽量传递参数，不要使用闭包，闭包作为参数会多一次闭包的创建和访问。在普通函数中，修改外部作用域的变量时，建议通过函数的参数传递，因为在直接声明时引用外部作用域的变量，如果没有及时清理，可能有内存泄漏的风险。ArkTS中函数参数是引用类型时，作用于引用类型的修改会进行引用传递，函数内对形参的修改也会作用在实参上。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/IF5a1bXsQDiTFyeRN88aIQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/2cqcZXVgQ4iWNThuNIl_4Q/note_3.0-zh-cn.png) 
+ 
 建议开发者优先使用[Code Linter代码检查](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter)进行代码检查，重点关注[@performance/hp-performance-no-closures](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide_hp-performance-no-closures)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
- 
+  
 
- 
  
 【反例】
  
-```screen
+```TypeScript
 const arr: number[] = [0, 1, 2];
 
 function foo() {
@@ -364,7 +363,7 @@ aFoo();
  
 【正例】
  
-```screen
+```TypeScript
 let arr: number[] = [0, 1, 2];
 
 // Change to pass by parameters
@@ -376,17 +375,17 @@ function foo(array: Array<number>): number {
 foo(arr);
 ```
  
+  
 []()[]()
 #### 高性能导入导出写法
 
- 
+  
 []()[]()
 #### [h2]减少多层间接导出方式
 
- 
 【反例】在使用export导出方法时，开发者会使用export ... from 'xxx' 的写法进行变量间接导出。特别地，会有开发者在Index文件中，加载非直接导出的文件。
  
-```screen
+```TypeScript
 // main: Hap import har file
 import { one } from '@har/Index';
 
@@ -416,15 +415,13 @@ export * from './Numbers';
 export const one: number = 1;
 ```
  
-Numbers文件导出变量one ，最终在Index.ets中暴露出去，但例子的实际查找过程为： '@har/Index' -> 'InnerIndex' -> ... -> 'LastIndex' -> 'Numbers'，这些中间层的连接查找都是额外耗时。
- 
-
+Numbers文件导出变量one，最终在Index.ets中暴露出去，但例子的实际查找过程为：'@har/Index' -> 'InnerIndex' -> ... -> 'LastIndex' -> 'Numbers'，这些中间层的连接查找都是额外耗时。
  
 推荐写法：在Index.ets等暴露接口的文件中，依赖直接导出变量的文件。
  
 【正例】去掉多层的间接export，即在Index.ets中直接export * from './Numbers'。
  
-```screen
+```TypeScript
 // main: Hap import har file
 import { one } from '@har/Index';
 
@@ -435,14 +432,15 @@ export * from './Numbers'; // only one level
 export const one: number = 1;
 ```
  
-此时，实际查找过程为： '@har/Index' -> 'Numbers'。在解析变量导入导出时，ArkTS模块化会进行两步操作：1.通过模块名查找对应的模块；2.在对应模块中查找原始的导出变量。因此，如果中间层增加，会花费更多的时间查找每个模块，增加依赖解析阶段的耗时。
+此时，实际查找过程为：'@har/Index' -> 'Numbers'。在解析变量导入导出时，ArkTS模块化会进行两步操作：1.通过模块名查找对应的模块；2.在对应模块中查找原始的导出变量。因此，如果中间层增加，会花费更多的时间查找每个模块，增加依赖解析阶段的耗时。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/NIxAXpLNSfC-TeZZSpV6Hw/caution_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/dDskX_YmQFS5P3iF54oLmQ/caution_3.0-zh-cn.png) 
+ 
 跳过的中间文件如果有顶层代码等写法，可能会对其他文件的执行产生影响，需修改。具体可参考：[模块加载副作用及优化](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-module-side-effects-V5)。
- 
+  
 
  
+  
 []()[]()
 #### [h2]减少同文件大量export *导出方式
 
@@ -450,9 +448,9 @@ export *对于开发者而言是非常简便的导出方式，尤其在Index文�
  
 对应地，这种写法在性能上会劣化于具名导出方式，因此，在应用对性能要求较高时，推荐使用具名导出方式。
  
-【反例】Index.ets中使用“export *  from '../Numbers'”。
+【反例】Index.ets中使用“export * from '../Numbers'”。
  
-```screen
+```TypeScript
 // main.ets
 import { one } from '@har/Index';
 
@@ -468,13 +466,13 @@ export * from './Feature';
 export const one : number = 1;
 ```
  
-在解析命名空间变量导出时，ArkTS模块化会根据变量名one，去Index文件查找对应的导出名，查找过程为：'main -> @har/Index -> Numbers', 在Numbers中找到导出名为one的变量后，记录这条信息。根据ECMA规范，解析命名空间导出不会在此时退出，而是会返回遍历其他导出，确认不存在非同文件的同名导出，因此，整个查找流程为：'main -> @har/Index -> Numbers -> Utils-> Logs -> Service-> Common -> Feature',  确认没有非同文件的同名导出后，才会判定Numbers的导出是正确的记录。
+在解析命名空间变量导出时，ArkTS模块化会根据变量名one，去Index文件查找对应的导出名，查找过程为：'main -> @har/Index -> Numbers'，在Numbers中找到导出名为one的变量后，记录这条信息。根据ECMA规范，解析命名空间导出不会在此时退出，而是会返回遍历其他导出，确认不存在非同文件的同名导出，因此，整个查找流程为：'main -> @har/Index -> Numbers -> Utils -> Logs -> Service -> Common -> Feature'，确认没有非同文件的同名导出后，才会判定Numbers的导出是正确的记录。
  
 推荐写法：在Index.ets等暴露接口的文件中，依赖直接导出变量的文件。
  
 【正例】Index.ets中使用“export { one } from '.../Numbers'”。
  
-```screen
+```TypeScript
 // main.ets
 import { one } from '@har/Index';
 
@@ -490,9 +488,9 @@ export * from './Feature';
 export const one: number = 1;
 ```
  
- 
 修改为具名导出后，整体查找流程为：'main -> @har/Index -> Numbers'，不再会去继续向下查找，减少耗时。同理，@har/Index.ets文件下其他export *导出也推荐改用具名导出。
  
+  
 []()[]()
 #### 延迟加载Lazy-Import使用指导
 
@@ -500,7 +498,7 @@ export const one: number = 1;
  
 详细请参见：[延迟加载（lazy import）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-lazy-import)。
  
- 
+  
 []()[]()
 #### 示例代码
 

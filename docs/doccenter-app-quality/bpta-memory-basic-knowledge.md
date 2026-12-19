@@ -9,7 +9,7 @@
 
 内存组成关系图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/jJaVZbNwTNW1ij26Ggv0cA/zh-cn_image_0000002807502432.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/vfj3cXCkTNOZudn1Fbin7w/zh-cn_image_0000002838671253.png)
  
 上图展示了内存基础的组成部分（RSS，PSS，VSS，物理内存，Swap）之间的关系,下表对内存各组成部分进行详细介绍。
   
@@ -51,7 +51,7 @@
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/_5JtYH0dTM-_Vd0k5pXpfQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/y_KTbZuMRdaC0vzh-qT9tw/note_3.0-zh-cn.png) 
  
 私有内存是指由特定进程独立拥有、供其独占使用且无法被其他进程直接共享或修改的物理内存区域。
   
@@ -67,7 +67,7 @@
 
 应用内存组成图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Z1VqnVn0RKmIeqnOWs2ZCQ/zh-cn_image_0000002807782424.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/wuA3czhwQk2-MrYSyWGweA/zh-cn_image_0000002810551322.png)
  
 上图展示了应用进程映射的虚拟内存空间基本的组成部分，下表对内存各组成部分进行详细介绍。
   

@@ -3,21 +3,25 @@
 []()[]()  
 # 电脑异形窗口
  
-
+ 
 []()[]()
 #### 概述
 
- 
 一般情况下，UI开发都是在矩形窗口上操作，但在电脑设备上，应用还可以使用各类异形窗口来展现交互内容。这里的异形是指除默认矩形以外的形状，包括但不限于圆形、三角形以及其他不规则的形状等。开发者通过使用这些异形形状的窗口，结合窗口中的内容展示UI交互的多样性，一定程度上能够提升应用体验。类似的示例有：文字应用中的放大镜、带指示箭头的气泡框、提供辅助功能的悬浮窗等。
  
 本文主要介绍在电脑设备上实现异形窗口。根据窗口的形状类别，可分为以下场景：
  
 
-- [图形形状窗口](#section6137113512381)
+- 
+[图形形状窗口](#图形形状窗口)
+  
 
-- [不规则形状窗口](#section42071254407)
+- 
+[不规则形状窗口](#不规则形状窗口)
+  
 
  
+  
 []()[]()
 #### 实现原理
 
@@ -27,44 +31,50 @@
  
 简单来说，掩码即是由数字1描绘的窗口形状点阵图。具体使用可参考[setWindowMask()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowmask12)接口。
  
- 
+  
 []()[]()
 #### [h2]开发流程
 
+
+- 
+创建异形子窗口或悬浮窗，设置窗口的位置、大小等属性，设置窗口加载的page页面。
+  
+
+- 
+根据待实现的异形形状，计算出与其对应的二维数组掩码，对目标窗口设置该掩码。
+  
+
+- 
+根据逻辑需要，显示目标异形窗口。
+  
+
  
-
-- 创建异形子窗口或悬浮窗，设置窗口的位置、大小等属性，设置窗口加载的page页面。
-
-- 根据待实现的异形形状，计算出与其对应的二维数组掩码，对目标窗口设置该掩码。
-
-- 根据逻辑需要，显示目标异形窗口。
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/noRA7088QPql90CTaUp_TQ/note_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/1zNdUml2R0y7lxLwWR7lzA/note_3.0-zh-cn.png) 
-
 掩码windowMask二维数组的大小需要与窗口初始宽、高一致，且每项值只能是0或1，否则设置的形状不会生效。
- 
+  
 
  
+  
 []()[]()
 #### 图形形状窗口
 
- 
+  
 []()[]()
 #### [h2]场景案例
 
- 
 待开发的异形窗口，其形状是具有一定规则的几何图形，通过描述语言能得到精确且唯一的形状。本节以下面两种形状的实现为例进行说明：直径为500的圆形；底500、高500的等腰三角形。
  
+  
 []()[]()
 #### [h2]创建子窗口
 
 在得到异形窗口前，需要先创建一个默认的矩形窗口，开发步骤如下：
  
 
-- 为使用setWindowMask()等接口，需要额外配置syscap.json文件，在模块/src/main目录下，创建syscap.json文件，填入以下内容：
-
-
+- 
+为使用setWindowMask()等接口，需要额外配置syscap.json文件，在模块/src/main目录下，创建syscap.json文件，填入以下内容：
+  
 ```json
 {
   "devices": {
@@ -79,14 +89,12 @@
   }
 }
 ```
- 
+  
 
-
-
-- 具体代码中，使用createSubWindow()创建子窗口（参考[设置应用子窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-application-window#设置应用子窗口)），或使用createWindow()接口创建悬浮窗，设置窗口的位置、大小及其他属性等，然后使用setUIContent()接口设置窗口加载的page页面。
-
-
-```typescript
+- 
+具体代码中，使用createSubWindow()创建子窗口（参考[设置应用子窗口](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/atomic-application-window#设置应用子窗口)），或使用createWindow()接口创建悬浮窗，设置窗口的位置、大小及其他属性等，然后使用setUIContent()接口设置窗口加载的page页面。
+     
+```TypeScript
 windowStage = AppStorage.get('windowStage');
 if (windowStage === null) {
   hilog.error(0x0000, 'Sample', 'Failed to create the subwindow. Cause: windowStage is null');
@@ -105,23 +113,22 @@ try {
   hilog.error(0x0000, 'Sample', 'Failed to create sub window. Cause: ' + JSON.stringify(exception));
 }
 ```
- 
-
-
+  
 
  
- 
+  
 []()[]()
 #### [h2]设置窗口形状
 
- 
 
-- 根据要实现的异形窗口形状，计算二维数组掩码windowMask。
+- 
+根据要实现的异形窗口形状，计算二维数组掩码windowMask。
+  
 
-
-
-- 以下是以原矩形中点为圆心、直径为500的圆。最终效果见圆形子窗口效果。
-```typescript
+- 
+以下是以原矩形中点为圆心、直径为500的圆。最终效果见圆形子窗口效果。
+      
+```TypeScript
 function fillCircle(array: number[][], x: number, y: number, radius: number): void {
   for (let i = x - radius; i <= x + radius; i++) {
     for (let j = y - radius; j <= y + radius; j++) {
@@ -140,10 +147,12 @@ async function getCircleMask(width: number, height: number): Promise<number[][]>
   return maskArray;
 }
 ```
- 
+  
 
-- 以下以原矩形宽为底边、原矩形高为高的等腰三角形。最终效果见三角形子窗口效果。
-```typescript
+- 
+以下以原矩形宽为底边、原矩形高为高的等腰三角形。最终效果见三角形子窗口效果。
+    
+```TypeScript
 function fillTriangle(array: number[][], base: number, height: number): void {
   // i < height-10 in order to remove the round corner
   for (let i = 0; i < height - 10; i++) {
@@ -161,16 +170,14 @@ async function getTriangleMask(width: number, height: number): Promise<number[][
   return maskArray;
 }
 ```
- 
+  
 
- 
+  
 
-
-
-- 使用setWindowMask(windowMask)接口，设置窗口形状。
-
-
-```typescript
+- 
+使用setWindowMask(windowMask)接口，设置窗口形状。
+    
+```TypeScript
 async function setWindowShape(win: window.Window, width: number,
   height: number, getMaskFunc: (w: number, h: number, picPath?: string) => Promise<number[][]>,
   picPath?: string): Promise<void> {
@@ -209,57 +216,56 @@ export async function setWindowTriangleShape(win: window.Window, width: number,
   setWindowShape(win, width, height, getTriangleMask)
 }
 ```
- 
+  
 
-
-
-- 使用showWindow()接口显示异形子窗口。
-
-
-```typescript
+- 
+使用showWindow()接口显示异形子窗口。
+    
+```TypeScript
 subWindow.showWindow();
 ```
- 
-
-
+  
 
  
+  
 []()[]()
 #### [h2]实现效果
 
- 
 图1 圆形子窗口效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ZKSRq6Z-QsCWF8vrp-vFyA/zh-cn_image_0000002807108160.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7pUa7t1sQWqim4riwxdAIQ/zh-cn_image_0000002810605374.png)
  
 图2 三角形子窗口效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/eUwNIKCNTkmmWz_SxyGPaA/zh-cn_image_0000002835387911.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/LCpgX1RLQOS7S5eBaQzI1w/zh-cn_image_0000002810445396.png)
+ 
+  
 []()[]()
 #### 不规则形状窗口
 
- 
+  
 []()[]()
 #### [h2]场景案例
 
- 
 待开发的异形窗口，呈现出不规则的形状。这种情况通常先由设计人员提供图形文件，开发人员以文件为输入，基于ArkUI提供的图片处理能力，转化为相应的形状掩码，最后实现不规则的窗口形状。
  
 图3 不规则示例图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/eXHccWi1RJOobcxmt64fmw/zh-cn_image_0000002807108162.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Y460RLq4TeKLfAVvjLtjBw/zh-cn_image_0000002838605293.png)
  
 本节以上图为例说明不规则形状窗口的实现过程。
  
+  
 []()[]()
 #### [h2]开发步骤
 
-首先同样需要先[创建子窗口](#section10343161441819)，然后再依以下步骤开发。
+首先同样需要先[创建子窗口](#创建子窗口)，然后再依以下步骤开发。
  
- 
 
-- 读取图片文件，将其转化为pixelMap数据。
-
-
-```typescript
+- 
+读取图片文件，将其转化为pixelMap数据。
+    
+```TypeScript
 /**
  * Convert image to PixelMap object
  */
@@ -283,14 +289,12 @@ export async function image2PixelMap(Context: Context, icon: string, w: number, 
   });
 }
 ```
- 
+  
 
-
-
-- 从pixelMap数据中取出颜色信息数组，将每个像素的透明度单独提取至allPixels，再转化生成为对应形状的二维数组掩码maskArray。
-
-
-```screen
+- 
+从pixelMap数据中取出颜色信息数组，将每个像素的透明度单独提取至allPixels，再转化生成为对应形状的二维数组掩码maskArray。
+    
+```TypeScript
 export async function getPicMask(Context: Context,width: number, height: number, picPath: string): Promise<number[][]> {
   const maskArray: number[][] = new Array(height).fill(null).map(() => new Array(width).fill(0));
   const pixelMap: image.PixelMap = await image2PixelMap(Context, picPath, width, height);
@@ -312,14 +316,12 @@ export async function getPicMask(Context: Context,width: number, height: number,
   return maskArray;
 }
 ```
- 
+  
 
-
-
-- 使用setWindowMask(windowMask)接口，设置窗口形状。
-
-
-```screen
+- 
+使用setWindowMask(windowMask)接口，设置窗口形状。
+    
+```TypeScript
 async function setWindowShape(win: window.Window, width: number,
   height: number, getMaskFunc: (w: number, h: number, picPath?: string) => Promise<number[][]>,
   picPath?: string): Promise<void> {
@@ -357,32 +359,43 @@ export async function setWindowTriangleShape(win: window.Window, width: number,
   height: number): Promise<void> {
   setWindowShape(win, width, height, getTriangleMask)
 }
+
+/**
+ * Set the window with pic shape
+ * @param win The target window
+ * @param width The original window width
+ * @param height The original window height
+ * @param picPath The pic path in rawfile
+ */
+export async function setWindowPicShape(win: window.Window, Context: Context, width: number,
+  height: number, picPath: string): Promise<void> {
+  setWindowShape(win, width, height, (w, h, picPath) => {
+    return getPicMask(Context,w, h, picPath!)
+  }, picPath)
+}
 ```
- 
+  
 
-
-
-- 使用showWindow()接口显示异形子窗口。
-
-
-```typescript
+- 
+使用showWindow()接口显示异形子窗口。
+    
+```TypeScript
 subWindow.showWindow();
 ```
- 
-
-
+  
 
  
+  
 []()[]()
 #### [h2]实现效果
 
- 
 图4 不规则形状子窗口效果
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/CdEpJSqXS_qTbwy9wEuuyA/zh-cn_image_0000002835547889.png)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/a8MklwB6QxmZ-EWgIj5PMw/zh-cn_image_0000002838725299.png)
+ 
+  
 []()[]()
 #### 示例代码
 
- 
 
 - [实现电脑应用异形窗口功能](https://gitcode.com/harmonyos_samples/special-window-shape)

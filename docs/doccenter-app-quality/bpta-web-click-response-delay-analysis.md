@@ -8,7 +8,7 @@
  
 图1 场景动画
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Q5m1RhokRGW8nC3qJqVqWQ/zh-cn_image_0000002807502384.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/wR0NT9IfTBCy6XXIAXLVDA/zh-cn_image_0000002810551468.gif)
   
 []()[]()
 #### 问题定位流程
@@ -19,7 +19,7 @@
 
 图2 Web网页整体加载泳道图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4HcImVnuS4Sk0o6dVh9L-g/zh-cn_image_0000002807782376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/J4efJxYTQQiD9bp03z_i4A/zh-cn_image_0000002810391464.png)
   
 
 
@@ -59,7 +59,7 @@
  
 图3 Trace起点
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/PM2egOlsRyWTQoc0y0txog/zh-cn_image_0000002835662377.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/b_BwEAecTiWnkr-GHL2I9Q/zh-cn_image_0000002810391470.png)
   
 
 - 
@@ -67,7 +67,7 @@
  
 图4 Trace终点
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Pgjs6afQS9GtrhvMq9BhOw/zh-cn_image_0000002835942379.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/f0rUsCpiRhmBVZhxzOImaA/zh-cn_image_0000002838551387.png)
   
 从图中可以看出，后续动画已经达到最大帧率，说明无响应发生在图中区域内。
   
@@ -77,7 +77,7 @@
  
 图5 Trace帧率分析
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/icTovlVFR5meZvKR0RNQGg/zh-cn_image_0000002807502386.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/mSz0SmARS1G339mq1gAFmg/zh-cn_image_0000002838671409.png)
   
 
 - 
@@ -85,7 +85,7 @@
  
 图6 可能耗时原因
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/cPzDuDS0Rheym5LvtRkj3A/zh-cn_image_0000002807782378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/UhhF5XUfTEaiMbQ7WjOXtA/zh-cn_image_0000002810551480.png)
   
 
  
@@ -101,7 +101,7 @@
  
 图7 DevTools泳道图区域划分
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/lBzzbPK0QUS4yjq5V3PmGQ/zh-cn_image_0000002835662379.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Y4Uuty1CQqyyUHC2Og7mTQ/zh-cn_image_0000002838551395.png)
  
 
 - 
@@ -135,7 +135,7 @@
  
 图8 DevTools泳道图区域划分
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Hynq2N3qS7yhgRS-uISsaQ/zh-cn_image_0000002835942381.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/CXvspuO4QQSvuqymn5bRIA/zh-cn_image_0000002838551391.png)
  
 当点击时会执行以下流程：
  
@@ -179,7 +179,7 @@ Web导航等待主页面渲染出第一个非空白帧。
  
 图9 DevTools泳道图区域划分
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/5O6VWgrSSbyFTWC7liTRrg/zh-cn_image_0000002807502388.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/J2rkJCikSnuMv0_iT86GmA/zh-cn_image_0000002810391468.png)
  
 此处异常点通常为：
  
@@ -195,13 +195,13 @@ Web导航等待主页面渲染出第一个非空白帧。
  
 图10 DevTools泳道图区域划分
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/vk1azL0oR7G5QjoSaSkg7g/zh-cn_image_0000002807782380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/6Nvw9wMASlm4zM2u-mSFdA/zh-cn_image_0000002810391466.png)
  
 源码耗时如下图所示：
  
 图11 源码耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/eCo1jSq6SU-t30qE2588Hw/zh-cn_image_0000002835662381.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/2pvmdb8PRn2vTKzCHXkwIA/zh-cn_image_0000002810391462.png)
  
 如图所示，源码处会显示具体方法的耗时。此时可以发现myFun1()方法采用了递归，大幅增加了CPU的运算耗时，导致响应延时。将递归方法myFun1优化为循环方法myFun2，时间复杂度从O(2^n)降低到O(n)，在该场景下能显著减少耗时。经测试，myFun2的实际耗时在微秒级别，无法使用DevTools工具统计，建议使用其他方法进行函数耗时统计分析。
  
@@ -213,7 +213,7 @@ Web导航等待主页面渲染出第一个非空白帧。
  
 图12 DevTools泳道图区域划分
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/UweXf0UISWuCANdTx0Tzjg/zh-cn_image_0000002835942383.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jD16sVpgRjmvqI7_jxonBg/zh-cn_image_0000002838551389.png)
  
   
 []()[]()
@@ -223,7 +223,7 @@ Web导航等待主页面渲染出第一个非空白帧。
  
 图13 DevTools泳道图区域划分
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/42o4W5tYSOWmtRCVZb-Fiw/zh-cn_image_0000002807502390.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/J24eeWq7QkCwf-_TpPgPxA/zh-cn_image_0000002810391460.png)
  
   
 []()[]()
@@ -233,7 +233,7 @@ Web导航等待主页面渲染出第一个非空白帧。
  
 图14 DevTools泳道图区域划分
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/2YBXVy6USyGReM0MY5Rcew/zh-cn_image_0000002807782382.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/EhmNxD1sQ0eQT-eDiiuitw/zh-cn_image_0000002838551393.png)
  
 此处的异常点通常为：
  
@@ -253,7 +253,7 @@ Web导航等待主页面渲染出第一个非空白帧。
  
 图15 优化后的泳道图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/n2PZeE6XRy-W8NmfXQZA0Q/zh-cn_image_0000002835662383.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/wjeZoUhhR42FD-gMnHHCXA/zh-cn_image_0000002838671399.png)
  
 可以看出耗时明显减少，回归正常水平。
  

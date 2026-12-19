@@ -3,69 +3,61 @@
 []()[]()  
 # 相机硬件差异
  
-
+ 
 []()[]()
 #### 概述
 
-在移动端应用开发中，相机页面的多设备适配一直是开发者面临的一大难题。由于不同设备的屏幕尺寸、相机镜头、折叠形态以及系统特性等方面存在较大差异，相机界面的开发往往会遇到一系列[常见问题](#section1684283074912)，影响用户体验。
+在移动端应用开发中，相机页面的多设备适配一直是开发者面临的一大难题。由于不同设备的屏幕尺寸、相机镜头、折叠形态以及系统特性等方面存在较大差异，相机界面的开发往往会遇到一系列[常见问题](#常见问题)，影响用户体验。
  
 本文介绍如何将手机相机页面（含预览、拍摄和查看照片功能）适配至双折叠、Pura X、三折叠和平板等多种设备形态。在基础相机功能（预览、拍摄、查看照片）之上，适配折叠屏和平板设备时，需要重点关注以下核心问题：
  
+
+- 
+[通过断点实现多套页面布局](#通过断点实现多套页面布局)，并设置横竖屏旋转策略。
+  
+
+- 
+[选择相机设备](#选择相机设备)。
+  
+
+- 
+[设置多设备上相机预览画面比例](#设置多设备上相机预览画面比例)。
+  
+
+- 
+[设置拍照旋转角度](#设置拍照旋转角度)。
+  
+
+- 
+[实现悬停态相机页面](#实现悬停态相机页面)。
+  
+
  
-
-- [通过断点实现多套页面布局](#section181143569262)，并设置横竖屏旋转策略。
-
-- [选择相机设备](#section13854163154917)。
-
-- [设置多设备上相机预览画面比例](#section882216138497)。
-
-- [设置拍照旋转角度](#section0752024124911)。
-
-- [实现悬停态相机页面](#section50639679)。
-
- 
+  
 []()[]()
 #### 通过断点实现多套页面布局
 
 “两个宽度相近的窗口，页面布局应相同”。首先，根据这条原则，确认要适配窗口的宽度范围，直板机、双折叠、Pura X、三折叠、平板设备共涉及到3种横向断点：sm、md和lg，因此应用首次开发时需要单独设计3种页面布局。
  
-“对于高度相对宽度较小的窗口，呈现横向窗口或类方形窗口时，页面布局需进行差异化设计”。其次根据这条规则，因为Pura X外屏独特的小方形窗口形态，布局会与手机略有差异。UX设计图如下： 
+“对于高度相对宽度较小的窗口，呈现横向窗口或类方形窗口时，页面布局需进行差异化设计”。其次根据这条规则，因为Pura X外屏独特的小方形窗口形态，布局会与手机略有差异。UX设计图如下：
+  
 
 
- | 
-断点
-   | 
-横向断点sm，纵向断点md
-   | 
-横向断点sm，纵向断点lg
-   | 
-横向断点md
-   | 
-横向断点lg
+ | 断点  | 横向断点sm，纵向断点md  | 横向断点sm，纵向断点lg  | 横向断点md  | 横向断点lg 
   
- 
- | 
-UX图
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/8aVCQdc8Qqy6Y9DNvpIU9g/zh-cn_image_0000002807107192.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BoeoMTpTRLqSlXpW2oISbQ/zh-cn_image_0000002806947272.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/h5NnmA6rSLWcdjHReFBlmA/zh-cn_image_0000002807107198.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ISTdEbvJR6WMna_zHbEF8w/zh-cn_image_0000002835546913.png)
-  
+ | UX图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/3_km6dpaTwiNrq0UgjuDiQ/zh-cn_image_0000002810491670.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/zxeYCo-hRMqJ6kYdxDsXmQ/zh-cn_image_0000002810651662.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/vbDSAfuyR7aIiIJFNwyEWg/zh-cn_image_0000002838651581.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/CrcDFyk8SyKB3AnK1Lqg3g/zh-cn_image_0000002838771603.png) 
   
  
  
- 
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 分析三种横向断点对应的UX设计。sm断点的相机按钮布局分布在上下两侧，需要单独实现，Pura X外屏与手机布局的差异通过纵向断点进行区分；md、lg断点的相机按钮布局相同，分布在左右两侧，可以使用一套代码实现。使用Stack组件，展示相机预览画面上的控制按钮，并使用断点控制在三折叠不同使用状态下的显示与隐藏。相机页面中XComponent组件宽高均可设置为100%，预览画面的大小可通过设置XComponent组件对应Surface区域的宽高实现，代码可参考[设置多设备上相机预览画面比例](#section882216138497)。
-```screen
+- 
+分析三种横向断点对应的UX设计。sm断点的相机按钮布局分布在上下两侧，需要单独实现，Pura X外屏与手机布局的差异通过纵向断点进行区分；md、lg断点的相机按钮布局相同，分布在左右两侧，可以使用一套代码实现。使用Stack组件，展示相机预览画面上的控制按钮，并使用断点控制在三折叠不同使用状态下的显示与隐藏。相机页面中XComponent组件宽高均可设置为100%，预览画面的大小可通过设置XComponent组件对应Surface区域的宽高实现，代码可参考[设置多设备上相机预览画面比例](#设置多设备上相机预览画面比例)。
+    
+```TypeScript
 Stack() {
   // Camera View.
   Column() {
@@ -149,10 +141,12 @@ Stack() {
 .alignContent(this.widthBp === WidthBreakpoint.WIDTH_MD ? (this.isHalfFolded ? Alignment.Top : Alignment.Start) :
   Alignment.Center)
 ```
- 
+  
 
-- 相机页面在不同设备上横竖屏旋转，请参考[为多设备配置旋转策略](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-direction#section12636154743220)。以本应用为例，横向断点为sm时不支持旋转；md、lg时支持旋转。因此，当窗口宽度、高度的最小值大于等于600vp时，窗口支持旋转。
-```screen
+- 
+相机页面在不同设备上横竖屏旋转，请参考[为多设备配置旋转策略](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-direction#为多设备配置旋转策略)。以本应用为例，横向断点为sm时不支持旋转；md、lg时支持旋转。因此，当窗口宽度、高度的最小值大于等于600vp时，窗口支持旋转。
+    
+```TypeScript
 onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: window.Size) => {
   this.setOrientation(this.uiContext!.px2vp(windowSize.width), this.uiContext!.px2vp(windowSize.height));
   // ...
@@ -185,27 +179,29 @@ onWindowStageCreate(windowStage: window.WindowStage): void {
       let rect: window.Rect = data.getWindowProperties().windowRect;
       this.setOrientation(this.uiContext.px2vp(rect.width), this.uiContext.px2vp(rect.height));
     }).catch((err: BusinessError) => {
-      hilog.error(0x0000, 'testTag', `Error occured, error code: ${err.code}, error message: ${err.message}`);
+      hilog.error(0x0000, 'testTag', `Error occurred, error code: ${err.code}, error message: ${err.message}`);
     })
   });
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 选择相机设备
 
 完整的相机页面，除了实现页面的按钮组件，还需要实现相机预览画面。在创建相机预览对象之前，首先要使用[createCameraInput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createcamerainput)确认使用的相机设备。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 手机、双折叠、Pura X、三折叠、平板均配有后置相机和前置相机。相机页面显示时，根据isFront变量选择对应CameraPosition的相机，默认使用后置相机。
-```screen
+- 
+手机、双折叠、Pura X、三折叠、平板均配有后置相机和前置相机。相机页面显示时，根据isFront变量选择对应CameraPosition的相机，默认使用后置相机。
+    
+```TypeScript
 onPageShow(): void {
   abilityAccessCtrl.createAtManager().requestPermissionsFromUser(this.context, this.permissions).then(() => {
     setTimeout(() => {
@@ -222,22 +218,28 @@ onPageShow(): void {
   })
 }
 ```
- 
+  
 CameraPosition是相对的而不是固定的，例如Pura X外屏的相机。
+  
+
+- 
+在折叠态时CameraPosition为CAMERA_POSITION_FRONT，效果图如下：
+ 
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/k_UErjMaQQeqBXd_jCrFUQ/zh-cn_image_0000002810491672.png)
  
 
-- 在折叠态时CameraPosition为CAMERA_POSITION_FRONT，效果图如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/dsz_yYQuQU2bun4w9qWtgw/zh-cn_image_0000002835386947.png)
+- 
+在展开态时CameraPosition为CAMERA_POSITION_BACK，效果图如下：
+ 
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/0RdDOo2CSMSyoGmic80bvw/zh-cn_image_0000002810651664.png)
  
 
-- 在展开态时CameraPosition为CAMERA_POSITION_BACK，效果图如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/JTfv4LY1SRSkA52d1NTPTQ/zh-cn_image_0000002835546911.png)
- 
+  
 
- 
-
-- 其他需要重置预览流的场景需要开发者单独处理。折叠状态切换（例如双折叠的折叠态切换至半折叠态），会导致显示屏幕变化，需要重新选择相机设备。所以在[display.on('foldStatusChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displayonfoldstatuschange10)中判断变化前后的折叠状态，并根据变化前使用的相机位置，选择变化后使用前置相机或后置相机。
-```screen
+- 
+其他需要重置预览流的场景需要开发者单独处理。折叠状态切换（例如双折叠的折叠态切换至半折叠态），会导致显示屏幕变化，需要重新选择相机设备。所以在[display.on('foldStatusChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displayonfoldstatuschange10)中判断变化前后的折叠状态，并根据变化前使用的相机位置，选择变化后使用前置相机或后置相机。
+    
+```TypeScript
 onFoldStatusChange: (foldStatus: display.FoldStatus) => void = (foldStatus: display.FoldStatus) => {
   if (foldStatus === display.FoldStatus.FOLD_STATUS_HALF_FOLDED) {
     let orientation: display.Orientation = display.getDefaultDisplaySync().orientation;
@@ -289,10 +291,10 @@ aboutToAppear(): void {
   // ...
 }
 ```
- 
+  
 需要注意，Pura X外屏只存在前置相机。如果在内屏使用的是后置相机，切换外屏后，后置相机将不再可用，则返回可用相机列表中默认的相机。
- 
-```screen
+    
+```TypeScript
 getCamera(cameras: Array<camera.CameraDevice>, cameraPosition: camera.CameraPosition): number {
   // Choose front or rear camera.
   for (let i: number = 0; i < cameras.length; ++i) {
@@ -316,14 +318,14 @@ getCamera(cameras: Array<camera.CameraDevice>, cameraPosition: camera.CameraPosi
   return 0;
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 设置多设备上相机预览画面比例
 
-选择相机之后，需要通过[createPreviewOutput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createpreviewoutput12)创建预览输出对象，绑定至XComponent组件展示预览画面，实现流程可参考[拍照实践](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-shooting-case)。在开发多设备上相机预览画面时，需要通过参考[开发步骤](#section14071032123213)避免压缩、拉伸、异常旋转的问题。
+选择相机之后，需要通过[createPreviewOutput()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-cameramanager#createpreviewoutput12)创建预览输出对象，绑定至XComponent组件展示预览画面，实现流程可参考[拍照实践](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-shooting-case)。在开发多设备上相机预览画面时，需要通过参考[开发步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-camera#section14071032123213)避免压缩、拉伸、异常旋转的问题。
  
 XComponent组件对应Surface区域的宽高比，取决于用户预览时设备的屏幕顺时针旋转角度。如果display.rotation为0°或180°，则Surface与相机预览流宽高比互为倒数；如果display.rotation为90°或270°，则Surface与相机预览流宽高比一致。
  
@@ -331,21 +333,9 @@ XComponent组件对应Surface区域的宽高比，取决于用户预览时设备
   
 
 
- |     | 
-Pura X折叠态
-   | 
-手机/双折叠折叠态/三折叠F态/Pura X展开态
-   | 
-双折叠展开态/三折叠M态
-   | 
-三折叠G态
-   | 
-平板
+ |    | Pura X折叠态  | 手机/双折叠折叠态/三折叠F态/Pura X展开态  | 双折叠展开态/三折叠M态  | 三折叠G态  | 平板 
   
- 
- | 
-设备方向
-   | 
+ | 设备方向  | 
 以充电口朝右为例
  
 display.rotation=270
@@ -367,27 +357,9 @@ display.rotation=0
 display.rotation=0
   
  
- | 
-Surface宽高比
-   | 
-1:1
-   | 
-3:4
-   | 
-3:4
-   | 
-3:4
-   | 
-3:4
-  
+ | Surface宽高比  | 1:1  | 3:4  | 3:4  | 3:4  | 3:4 
  
- | 
-设备方向
-   | 
-页面不支持旋转
-   | 
-页面不支持旋转
-   | 
+ | 设备方向  | 页面不支持旋转  | 页面不支持旋转  | 
 以充电口朝右为例
  
 display.rotation=270
@@ -401,15 +373,7 @@ display.rotation=270
 display.rotation=270
   
  
- | 
-Surface宽高比
-   | 
-4:3
-   | 
-4:3
-   | 
-4:3
-  
+ | Surface宽高比  | 页面不支持旋转  | 页面不支持旋转  | 4:3  | 4:3  | 4:3 
   
  
  
@@ -417,51 +381,23 @@ Surface宽高比
   
 
 
- | 
-Pura X折叠态
-   | 
-手机/双折叠折叠态/三折叠F态/Pura X展开态
-   | 
-双折叠展开态/三折叠M态
-   | 
-三折叠G态
-   | 
-平板
+ | Pura X折叠态  | 手机/双折叠折叠态/三折叠F态/Pura X展开态  | 双折叠展开态/三折叠M态  | 三折叠G态  | 平板 
   
+ | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/2CYmF3--QJ2kba0SQLrAtA/zh-cn_image_0000002838651583.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/tMXDHh0kRiaMX0IC5vLpMg/zh-cn_image_0000002838771605.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/3a3bt4wkQEOPq4heJxhXZw/zh-cn_image_0000002810491674.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/GvaIsy6wQsyvAkTK9Rmy1A/zh-cn_image_0000002810651666.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/cBY8bitbRIGKoIOnoCpUfQ/zh-cn_image_0000002838651585.png) 
  
- | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/zpRYQ8-3Tlmvo1QeFn2_SA/zh-cn_image_0000002835546901.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/3KzAXXq2TGGJNbyxyaoQ5w/zh-cn_image_0000002835546915.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/qj6AzgtTQpeAKrhZu6UIrg/zh-cn_image_0000002835386937.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/FPP18k0QQ9a6k8ufvueA2w/zh-cn_image_0000002835546899.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/JWEy34j3RFKNLs5OMyax0g/zh-cn_image_0000002807107186.png)
-  
- 
- | 
-页面不支持旋转
-   | 
-页面不支持旋转
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Nfu1nYckTciIsQLd54Cqzw/zh-cn_image_0000002807107200.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/zk7cVNKUTfy0ssc49zv9Vw/zh-cn_image_0000002807107184.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/nDIjzJ8LT_K0_J4zb7dHlA/zh-cn_image_0000002835546905.png)
-  
+ | 页面不支持旋转  | 页面不支持旋转  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/RWYm2CFhSa-VzGNS2kpCIA/zh-cn_image_0000002838771607.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/k-CeXmkYRJ-ZeV8PVe0X3A/zh-cn_image_0000002810491676.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/pIrCdPVbQe-rh2JCN177YA/zh-cn_image_0000002810651668.png) 
   
  
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 在窗口横竖屏旋转时，实现[setXComponentSurfaceRect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#setxcomponentsurfacerect12)方法重新设置XComponent组件中surface区域的宽和高，确保与多设备相机的预览流、拍照流宽高比一致。
-```screen
+- 
+在窗口横竖屏旋转时，实现[setXComponentSurfaceRect()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#setxcomponentsurfacerect12)方法重新设置XComponent组件中surface区域的宽和高，确保与多设备相机的预览流、拍照流宽高比一致。
+    
+```TypeScript
 setXComponentRect(windowSize: window.Size): void {
   try {
     // Initialize the width and height of the surface to match the full screen of the window.
@@ -505,10 +441,12 @@ setXComponentRect(windowSize: window.Size): void {
   }
 }
 ```
- 
+  
 
-- 在窗口横竖屏旋转时，会刷新窗口尺寸，需要调用setXComponentRect()方法刷新预览画面比例，避免预览画面异常压缩或拉伸。
-```screen
+- 
+在窗口横竖屏旋转时，会刷新窗口尺寸，需要调用setXComponentRect()方法刷新预览画面比例，避免预览画面异常压缩或拉伸。
+    
+```TypeScript
 export default class EntryAbility extends UIAbility {
   // ...
   isFirstTime: boolean = true;
@@ -538,10 +476,12 @@ export default class EntryAbility extends UIAbility {
   // ...
 }
 ```
- 
+  
 
-- 最后调用[setXComponentSurfaceRotation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#setxcomponentsurfacerotation12)设置XComponent的Surface区域在屏幕旋转时锁定方向，确保相机预览画面旋转时的用户体验。
-```screen
+- 
+最后调用[setXComponentSurfaceRotation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#setxcomponentsurfacerotation12)设置XComponent的Surface区域在屏幕旋转时锁定方向，确保相机预览画面旋转时的用户体验。
+    
+```TypeScript
 XComponent({
   type: XComponentType.SURFACE,
   controller: this.xComponentController
@@ -552,22 +492,22 @@ XComponent({
   this.xComponentController.setXComponentSurfaceRotation({ lock: true });
 })
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 设置拍照旋转角度
 
 在横竖屏拍照场景下，需确保图片始终正向显示，避免出现照片方向异常（如旋转90°或倒置）。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 在[capture()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-photooutput#capture-3)方法中，通过重力传感器获取当前拍照的角度，并区分后置相机与前置相机，设置拍照时的旋转角度rotation。
  
-```screen
+```TypeScript
 capture(): void {
   let rotation: number = 0;
   let isFront: boolean | undefined = AppStorage.get('isFront');
@@ -617,21 +557,21 @@ capture(): void {
 }
 ```
  
- 
+  
 []()[]()
 #### 实现悬停态相机页面
 
 悬停态对应折叠状态为FOLD_STATUS_HALF_FOLDED。在进入悬停态时，可以设计特殊的用户体验，UX效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/xy8piLMcRv6OTGb4sq007A/zh-cn_image_0000002807107194.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/5jXsNpQTQa-Av8cZDYDseQ/zh-cn_image_0000002838651587.png)
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 使用[display.on('foldStatusChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displayonfoldstatuschange10)监听折叠状态的变化。当折叠状态为半折叠且屏幕显示方向为横屏或反向横屏时，记录悬停状态isHalfFolded为true，重新计算Xcomponent的Surface显示区域宽高并调整旋转策略，展示悬停态的相机页面布局；否则，记录悬停态状态为false。
  
-```screen
+```TypeScript
 onFoldStatusChange: (foldStatus: display.FoldStatus) => void = (foldStatus: display.FoldStatus) => {
   if (foldStatus === display.FoldStatus.FOLD_STATUS_HALF_FOLDED) {
     let orientation: display.Orientation = display.getDefaultDisplaySync().orientation;
@@ -676,11 +616,11 @@ onFoldStatusChange: (foldStatus: display.FoldStatus) => void = (foldStatus: disp
 }
 ```
  
- 
+  
 []()[]()
 #### 常见问题
 
- 
+  
 []()[]()
 #### [h2]按钮大小异常、被截断
 
@@ -694,9 +634,9 @@ onFoldStatusChange: (foldStatus: display.FoldStatus) => void = (foldStatus: disp
  
 解决方案
  
-针对不同横向断点设计多套相机页面布局并实现。详情请参考[通过断点实现多套页面布局](#section181143569262)。
+针对不同横向断点设计多套相机页面布局并实现。详情请参考[通过断点实现多套页面布局](#通过断点实现多套页面布局)。
  
- 
+  
 []()[]()
 #### [h2]大屏相机页面的可操作组件不支持旋转
 
@@ -710,9 +650,9 @@ onFoldStatusChange: (foldStatus: display.FoldStatus) => void = (foldStatus: disp
  
 解决方案
  
-相机页面的横向断点为sm时，不支持旋转；为md、lg时，支持旋转。因此当窗口宽度、高度的最小值大于等于600vp时，窗口支持旋转。详情请参考[通过断点实现多套页面布局](#section181143569262)。
+相机页面的横向断点为sm时，不支持旋转；为md、lg时，支持旋转。因此当窗口宽度、高度的最小值大于等于600vp时，窗口支持旋转。详情请参考[通过断点实现多套页面布局](#通过断点实现多套页面布局)。
  
- 
+  
 []()[]()
 #### [h2]预览画面压缩、拉伸
 
@@ -726,9 +666,9 @@ onFoldStatusChange: (foldStatus: display.FoldStatus) => void = (foldStatus: disp
  
 解决方案
  
-设置XComponent组件对应Surface区域的宽高比，使其与预览流旋转后的宽高比保持一致。详情请参考[设置多设备上相机预览画面比例](#section882216138497)。
+设置XComponent组件对应Surface区域的宽高比，使其与预览流旋转后的宽高比保持一致。详情请参考[设置多设备上相机预览画面比例](#设置多设备上相机预览画面比例)。
  
- 
+  
 []()[]()
 #### [h2]拍完照片显示角度异常
 
@@ -742,9 +682,9 @@ onFoldStatusChange: (foldStatus: display.FoldStatus) => void = (foldStatus: disp
  
 解决方案
  
-设置拍照时的旋转角度。详情请参考[设置拍照旋转角度](#section0752024124911)。
+设置拍照时的旋转角度。详情请参考[设置拍照旋转角度](#设置拍照旋转角度)。
  
- 
+  
 []()[]()
 #### [h2]折叠屏切换折叠状态时出现黑屏
 
@@ -758,9 +698,9 @@ onFoldStatusChange: (foldStatus: display.FoldStatus) => void = (foldStatus: disp
  
 解决方案
  
-折叠状态切换过程窗口尺寸会变化，通过监听窗口尺寸变化，重新选择相机生成预览流。详情请参考[选择相机设备](#section13854163154917)。
+折叠状态切换过程窗口尺寸会变化，通过监听窗口尺寸变化，重新选择相机生成预览流。详情请参考[选择相机设备](#选择相机设备)。
  
- 
+  
 []()[]()
 #### 示例代码
 

@@ -21,7 +21,7 @@
  
 关于上述两种延时加载方案的详细区别，请参阅[lazy-import与动态加载的区别](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-lazy-import#lazy-import与动态加载的区别)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/EpoiJ58dS_6ffNBY0TqlcA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/tIin9p1UR6iB_-QrerXU5A/caution_3.0-zh-cn.png) 
  
 延迟加载（lazy-import）会改变模块执行顺序，可能导致预期的全局变量未定义。具体场景请参阅[延迟加载（lazy import）改变模块执行顺序，可能导致预期的全局变量未定义](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/arkts-module-side-effects-V5#延迟加载lazy-import改变模块执行顺序可能导致预期的全局变量未定义)。
   
@@ -39,7 +39,7 @@
  
 下面示例中，所有变量均从DeviceInfo模块中导出。除了冷启动用到的name模块，一些非关键路径模块（如screen和storage）也一起被导出。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/TrNl9_CuR0a6K1f2z0XmSA/zh-cn_image_0000002807782430.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/s5xdNDPZTgSRIBA7pbshKQ/zh-cn_image_0000002838551405.png)
  
 ```typescript
 // entry\src\main\ets\pages\Index.ets
@@ -87,7 +87,7 @@ export { name, screen, storage };
  
 使用体检工具可以查看冷启动阶段未使用的模块和这些模块的加载耗时。将这些未使用模块（storage和screen）从关键路径中剥离，添加lazy标识进行延迟加载。修改后，从下图Trace中可以观察到冷启动阶段仅加载了DeviceName模块。OtherDeviceInfo模块被推迟到用户首次点击文本时才会执行。从修改前后的Trace可以看出，冷启动耗时有所降低。具体请参阅[import加载耗时](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#import加载耗时)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/QRUEfFjwRsC-Ml-fx3FXMg/zh-cn_image_0000002835662431.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/sB2URtHCTqmwCuxoiOsjsQ/zh-cn_image_0000002810551488.png)
  
 ```typescript
 // entry\src\main\ets\pages\Index.ets
@@ -182,7 +182,7 @@ struct Index {
 export const title = 'HarmonyOS';
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/G_3Vd8qaQbi4ikKSY5qmWA/zh-cn_image_0000002835942433.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/F1vaH8zkR7-cxYN0IQpPaw/zh-cn_image_0000002810551486.png)
  
 使用体检工具记录冷启动Trace，识别启动阶段未使用的模块及其加载耗时。在该示例中，不需要在用户点击事件前加载libentry.so模块，建议删除import testNapi from 'libentry.so'语句，仅在需要使用时通过import()函数动态加载该模块。下图为修改后采集的冷启动Trace，从图中可以看到冷启动阶段不再加载libentry.so。从修改前后的Trace可以看出降低了冷启动的耗时。
  
@@ -218,7 +218,7 @@ struct Index {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/SLbPDieKQTaAMlLb6kDphw/zh-cn_image_0000002807502440.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/dxoTtFXoTOabodNwy2FnIA/zh-cn_image_0000002838671419.png)
  
   
 []()[]()

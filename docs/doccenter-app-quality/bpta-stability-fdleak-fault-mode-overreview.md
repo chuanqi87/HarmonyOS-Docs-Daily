@@ -202,7 +202,7 @@ Top Dir 10:
 - 结合调用栈对代码进行分析，找到泄漏根因。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ffbP4x1KSZ-NOZfLW0TZug/zh-cn_image_0000002807782860.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/F0uXeUvmSnGs44aNWQDalQ/zh-cn_image_0000002838551505.png)
  
   
 []()[]()

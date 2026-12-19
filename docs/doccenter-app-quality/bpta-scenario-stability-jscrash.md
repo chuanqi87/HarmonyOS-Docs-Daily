@@ -555,7 +555,7 @@ throw new Error("TEST JS ERROR")
  
 通过DevEco Studio的FaultLog工具可收集到此类异常日志，其中JS异常栈信息可直接定位到抛异常的代码位置。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/2jVgxUbIRgmEPWh8MWHISw/zh-cn_image_0000002807502932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/MqSmOrYQT32Ivkl2MQw9zg/zh-cn_image_0000002838671891.png)
  
 这类问题可通过故障日志定位到具体的代码行，检视上下文来分析问题即可。
  
@@ -702,7 +702,7 @@ Cannot get SourceMap info, dump raw stack:
   
 在方舟虚拟机采用的是标记清除法回收内存，内存是通过维护一棵树来管理的，这颗树的根节点被称为GC Root，ArkTs对象只要被挂载到这颗树上则说明该对象存活。很多刚接触内存的同学可能会对GC Root产生误解，认为挂在GC Root上的对象是需要被回收的，而根节点之所以叫GC Root是因为标记清楚法在标记阶段，垃圾收集器从GC Root开始遍历。所有从GC Root可达的对象都会被标记为“存活”。在清除阶段，垃圾收集器会扫描内存中的所有对象。如果某个对象没有在标记阶段被标记为存活，那么该对象就是“垃圾”，可以被回收。垃圾收集器会释放这些未标记对象所占用的内存空间。每次GC都是从根节点开始，所以根节点被称为GC Root。该树的快照如图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/HaUXmkVGRNagM6jP1iRRbw/zh-cn_image_0000002807782924.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/TWozGmigRT2gEA4pRp82wQ/zh-cn_image_0000002810551952.png)
   
 ArkTs的对象是存在引用和被引用关系的，图中箭头指向的都是被引用对象，所有存活的对象都直接或间接被GC Root所引用，从GC Root到被引用对象的路径为该对象的引用链。因此，解决内存泄漏的关键就是在于将对象的引用链在合适的地方（结合业务判断）断开。
   
@@ -710,7 +710,7 @@ ArkTs的对象是存在引用和被引用关系的，图中箭头指向的都是
 - 如下图，distance为1的时候为js_proxy，没有被具体的应用的jsobject对象持有，下面就介绍下这些对象如何分析。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/EyxjEifcSfOM9YJP4xOncw/zh-cn_image_0000002835662925.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Exev863BSd6ETOKs9PRZHQ/zh-cn_image_0000002810391942.png)
   
 
  
@@ -774,15 +774,15 @@ static napi_value TestLeak(napi_env env, napi_callback_info info) {
  
 demo构造完成后，下面进行堆快照测试，在不点击前拍摄一个堆快照，点击7次后再拍摄一个堆快照，然后对比Snapshot1和Snapshot2看一下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/xrlA2hAHRimK9a3U0Wr0Qw/zh-cn_image_0000002835942927.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/R3id0ngaSXGBwwO14NBKJg/zh-cn_image_0000002838551873.png)
  
 在两个快照对比的结果中，我们可以看到Proxy的Delta（New/Delete）显示为7/0，这表示有7个对象被创建，但均未被释放。再进一步查看Proxy相关的属性，展开它的fields，可以看到它的target是一个叫testYY的function，它的handler是一个JSObject。通过这两个属性，就可以结合应用代码分析这个Proxy在哪创建的，在哪传入native的，再分析native的函数哪里存在内存泄漏。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/X0QhRk-2TXemLsc8nII4GA/zh-cn_image_0000002807502934.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/QuL85D7sQDqzYmy3TrfaSQ/zh-cn_image_0000002810551950.png)
  
 下面查看testYY的引用链，testYY被Proxy持有，这与背景中的引用链相符，只是该引用链较长，未在testYY中调用其他方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/xbBUSl3mQWOyW30K22I0hw/zh-cn_image_0000002807782926.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/H5zbgPzkQYOd3NN9-5lkOg/zh-cn_image_0000002838671887.png)
  
   
 []()[]()
@@ -987,7 +987,7 @@ Error message:Unexpected XXX Text in JSON at position XXX, XXX
  
 从API version 24开始，新增JSON字符串片段和报错位置打印功能，例如，"Unexpected Number in JSON at position 10, {"v*l*e":0*2*}"，其中，{"v*l*e":0*2*}为匿名化后的JSON字符串片段，10为错误位置在该片段中的零基索引（从0开始计数）。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/kkn8iS5jTXOR43b-OyjYPg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/FsNZOpVhQ2CRj7k_eYphqQ/note_3.0-zh-cn.png) 
  
 由于JSON字符串可能包含用户敏感信息，报错日志输出的字符串片段按以下规则匿名化：
   

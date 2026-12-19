@@ -125,7 +125,7 @@ Location is global '<null>' at 0x000000000000 (libentry.so+0x5e83d0)
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，分别对日志中线程T56和线程T58的调用栈帧（重点关注各线程调用栈中的 #0、#1 帧）地址信息进行符号解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/HzokcLKXR8adYgV-X6Wytw/zh-cn_image_0000002835942815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/ZGN0vb55T9SmnQBG63FmmQ/zh-cn_image_0000002810552046.png)
   
 a. 代码第143行：创建多个线程共享访问全局变量DataRaceGlobal。
   
@@ -251,7 +251,7 @@ Location is heap block of size 40 at 0x00571340a350 allocated by main thread:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/EYN5Cx1MQw-q02UtT28aAg/zh-cn_image_0000002807502822.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/KyhSnb7TQSqcuaYYZtM7Rw/zh-cn_image_0000002810392036.png)
   
 a. 代码第126行：线程1执行obj->F()，通过基类指针调用派生类虚函数。由于虚函数调用依赖对象内部的 vptr，需要读取对象内存中的虚函数表指针信息。
   
@@ -332,7 +332,7 @@ Location is heap block of size 24 at 0x00557d754620 allocated by main thread:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/PfUcAXTxQv22bSAIHIY1CQ/zh-cn_image_0000002807782814.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/rED3b65fTVmLSbgTetXUEQ/zh-cn_image_0000002810392028.png)
   
 a. 代码第236行：线程1调用非线程安全容器std::vector的读写操作push_back()。
   
@@ -413,7 +413,7 @@ Previous read of size 8 at 0x00557d757868 by thread T44:
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/_1NITXwKRZ6k4HBr4eZ9FA/zh-cn_image_0000002835662815.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/bHZik-y3Twy73WRXrDmNHw/zh-cn_image_0000002838551959.png)
   
 a. 代码第279行：线程1依赖容器迭代器进行读取。
   
@@ -541,7 +541,7 @@ Location is global '<null>' at 0x000000000000 ([anon:SizeClassAllocator]+0x27830
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/lBh-TTPWSbmJfCP8AaH0Hg/zh-cn_image_0000002835942817.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/lYM8ZxwPS8q4KyIBAmsG9A/zh-cn_image_0000002838671975.png)
   
 a. 代码第88行：Previous write of size 8栈顶位置。
   
@@ -642,7 +642,7 @@ WARNING: ThreadSanitizer: signal handler spoils errno (pid=25179)
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，对调用栈中的#0、#1和#2栈帧信息进行符号解析，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/COFScIEWSVG1PDt3Wlr63g/zh-cn_image_0000002807502824.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/OQsBplGuS_COvED7LJ8X1w/zh-cn_image_0000002838551953.png)
   
 第63行代码表示信号处理函数破坏主程序原本的errno状态，errno是用于保存最近一次系统调用或库函数失败原因的错误码。如果信号处理函数修改了errno，会覆盖主程序原本有效的错误信息。
   
@@ -740,7 +740,7 @@ WARNING: ThreadSanitizer: signal-unsafe call inside of a signal (pid=1115)
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析#1，定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/tmln3FSwRVifCLFsoFSA4A/zh-cn_image_0000002807782816.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/I24-NSvXTpyOeccAxuaujA/zh-cn_image_0000002810552040.png)
   
 a. 代码第56行：调用了malloc()函数。
   
@@ -854,7 +854,7 @@ WARNING: ThreadSanitizer: unlock of an unlocked mutex (or by a wrong thread) (pi
   
 通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析#1，#2定位到具体代码行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/yTpFW32iQrmDLu2s4Hn_Cw/zh-cn_image_0000002835662817.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/qA6fmA9pSI-nQF5097Hz6w/zh-cn_image_0000002838671967.png)
   
 a. 代码第43行：执行第一次local_lock.unlock()后，互斥锁已处于未锁定状态。
   

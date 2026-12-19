@@ -9,7 +9,7 @@
 []()[]()
 #### 功耗工具集定位分析功耗问题流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/T2CuGcIVRwuNqGZfUP4rUw/zh-cn_image_0000002835662623.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/825wfdUnTBGkbOngcOtgjw/zh-cn_image_0000002810551590.png)
  
 
 - 

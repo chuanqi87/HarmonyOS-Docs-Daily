@@ -120,15 +120,15 @@ heapMgmtTest()函数封装了OH_JSVM_TakeHeapSnapshot()的调用细节。首次�
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/3haQq4ACRHeTRS1GkL-SwQ/zh-cn_image_0000002807502894.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ZfQ1bym4TgOr5E3EB593Qw/zh-cn_image_0000002810391316.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见100%的内存分布在Array对象中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/KqhdAOvbQiqalqXp3hLaNA/zh-cn_image_0000002807782886.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/UDd5FyEQS-enp7Sdr20g7g/zh-cn_image_0000002810551326.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vQBImm7fTlupHFWnhiWNaQ/zh-cn_image_0000002835662887.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/5kDvIpJ0SiOrEVAztPi__Q/zh-cn_image_0000002838551245.png)
  
 可见大量内存被Stack roots引用，表明当前内存分布主要集中在栈上局部变量。
  
@@ -229,15 +229,15 @@ heapMgmtTest()函数封装了OH_JSVM_TakeHeapSnapshot()的调用细节。foo()�
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/CFroAGnjQzutxw7CC4N7FQ/zh-cn_image_0000002807502894.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/4P1np3qkSr2S1MMa-AVslQ/zh-cn_image_0000002810391316.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见98%的内存分布在bigObject对象中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/l4XYAuexTLSmigUycg6ybw/zh-cn_image_0000002835942889.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/hxNHNAPDQlCy1tg049gNOQ/zh-cn_image_0000002838551247.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/VXdG6szvQnmJWoSnd7NkKA/zh-cn_image_0000002807502896.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/cLnfvLbEQ5WaBwMmKs8LRw/zh-cn_image_0000002810551328.png)
  
 可见大量内存被Micro tasks引用，表明当前内存分布集中在微任务所引用的变量。
  

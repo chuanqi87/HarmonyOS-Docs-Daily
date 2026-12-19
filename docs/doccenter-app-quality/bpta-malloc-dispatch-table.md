@@ -45,7 +45,7 @@ MallocDispatchTable简称内存分配表，提供对HarmonyOS [libc标准库](ht
 
 如下图示例，开发者可使用自定义函数替换标准库函数，应用程序调用标准库函数时实际上执行的是自定义的函数。通过MallocDispatchTable里的函数指针，调用标准库函数时可以重定向到自定义的函数。MallocDispatchTable的主要功能在于将标准库函数的实现和自定义函数进行解耦。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/rqzYUSMIRdGxvTyNbukqQA/zh-cn_image_0000002835662995.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/ZSyr65htSSSHwplezfnxYQ/zh-cn_image_0000002838551427.png)
  
 开发人员可使用提供的[OH_HiDebug_SetMallocDispatchTable()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-hidebug-h#oh_hidebug_setmallocdispatchtable)接口设置libc标准库中使用的MallocDispatchTable；使用[OH_HiDebug_GetDefaultMallocDispatchTable()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-hidebug-h#oh_hidebug_getdefaultmallocdispatchtable)接口获取libc中默认的MallocDispatchTable。
  
@@ -167,7 +167,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libohhideb
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/LZaT35OcQlSkHjfZ3iJNcQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/JtPm9O5mTyCD6q_X930ZGA/caution_3.0-zh-cn.png) 
  
 若应用程序设置了自定义的MallocDispatchTable，则与HarmonyOS提供的部分机制存在互斥，请在上述步骤4启用自定义MallocDispatchTable后注意。
   
@@ -185,7 +185,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libohhideb
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ibfMdrv4S0qN9KNA7qLUOA/warning_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/bqTrEB52SeGzW6sWXsD1OA/warning_3.0-zh-cn.png) 
  
 
 - 

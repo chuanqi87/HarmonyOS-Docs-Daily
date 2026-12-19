@@ -354,7 +354,7 @@ const obj: ESObject = await jsonNode.toPlainObjectAsync();
 
 测试用例输入包括4KB、53KB、467KB、2765KB大小的四个JSON文件，分别对应数据集small json、medium json、large json、huge json，以测试JSON大小对序列化以及反序列化速度的影响。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Ch0Y34sCTdGN_WKYgk7S-A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/kLjNeknlQw2r_wGJp54-Ww/note_3.0-zh-cn.png) 
  
 以下性能数据中，使用ohos.util.json提供的反序列化方法，仅将数据反序列化为简单对象（Object），而非自定义类；QuickTransformer是基于class-transformer库实现。
   
@@ -376,7 +376,7 @@ const obj: ESObject = await jsonNode.toPlainObjectAsync();
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/QAog5DJkRZWOGZP8pAqL5Q/zh-cn_image_0000002807502528.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ZpVk0-46QdWKFarntqcBDg/zh-cn_image_0000002838671663.png)
  
 反序列化性能对比
   
@@ -394,7 +394,7 @@ const obj: ESObject = await jsonNode.toPlainObjectAsync();
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/nVJMPwzJTICXMWlmRUPXJA/zh-cn_image_0000002807782520.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PLTqmdujTPqmFWZi8OoOAw/zh-cn_image_0000002838551649.png)
  
 通过上述比对数据发现：
  

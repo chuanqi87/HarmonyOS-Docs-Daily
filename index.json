@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "documents": {
     "24-hour-battery-usage-event": {
       "title": "24h功耗器件分解统计事件",
@@ -64,12 +64,12 @@
     "50108": {
       "title": "《安全评估报告》",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50108",
-      "hash": "b7c1edef67587846a85323c6344c09a057cdf80ab9bc16f08b8756cd295d6d95"
+      "hash": "df5327876e6158c38eaf93ccd2f2efa8d1e237a5c7f59ff739d048931f13f4f5"
     },
     "50109": {
       "title": "开发者账号与应用处理原因及措施",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50109",
-      "hash": "b9c69e5f9f7f3a3f036a70de4b0873efee29b2250022d8f584c86d28a1a35fcc"
+      "hash": "fbbe7f2d405b10a0ea3a4dfdc9700473f8170f9b9645d8ea92bf1c68dba444b0"
     },
     "50111": {
       "title": "资质文件法规依据及示例",
@@ -104,17 +104,17 @@
     "50111-06": {
       "title": "《测绘资质证书》",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50111-06",
-      "hash": "23ab5ea79c2b2fb7ce6a2f20a708400e077ab62387376f2ba9f82d17cf905d42"
+      "hash": "0912ca666b89732dfb895fa16d5427293a0e1e18e33130bfcd28c1e91206d39c"
     },
     "50111-07": {
       "title": "《互联网信息服务算法备案》",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50111-07",
-      "hash": "4f94c6e9a82e45e0c1d5ec76b688fe685a8693d7d188e0ff2407634e19c9c906"
+      "hash": "a690a3cb39084a5ea0035ddf75ce57044935cb7221ae3da994c632a099a838a8"
     },
     "50111-08": {
       "title": "《人力资源服务许可证》及机构登记备案",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50111-08",
-      "hash": "61597d01884acda173b0a47f75c282f0f65c895711a96210cb12491080d832e9"
+      "hash": "05ed5c7160944b2789945cf9e2bb3f7b448b414f2a352fa5a433ecbef867715b"
     },
     "50111-09": {
       "title": "资质授权关系说明格式",
@@ -249,7 +249,7 @@
     "50111-14": {
       "title": "《旅行社业务经营许可证》",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50111-14",
-      "hash": "9474e508c980d2e89609f7ba4481e0a7e3daf1364fb7761c5a2440d6c5b1d46a"
+      "hash": "f4cc5049bacbf9e498592d16b445e5d7354f4469e81dd162abe7c65318a2960c"
     },
     "50111-15": {
       "title": "《互联网宗教信息服务许可证》",
@@ -269,7 +269,7 @@
     "50111-18": {
       "title": "《出版物经营许可证》",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50111-18",
-      "hash": "09bb877ab49f951b56889b5f919fd4df1d227833b4c8a56791382ba7809e2aa3"
+      "hash": "d3709de4274f4ef8d0422715bb5f7a9ebb4ea720824fbdfe10cca48a60dfc09e"
     },
     "50111-19": {
       "title": "《信息网络传播视听节目许可证》",
@@ -314,12 +314,12 @@
     "50111-27": {
       "title": "《食品经营许可证》",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50111-27",
-      "hash": "ef9c8dcb77f0c62a71fc07a20e351a3c1659d81d591be6cebb03c67fa995ba1e"
+      "hash": "809652876c469987be302234730b7246e8ce90dfab7e26079630f74b7af6c087"
     },
     "50111-28": {
       "title": "《国境口岸卫生许可证》",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50111-28",
-      "hash": "934d338bff1a89aee779c9dbddd6f3eb1f1042966e8632db6aa987fa33f2e7fe"
+      "hash": "e26d4ceef182891e1006981fd2285f5321a7ab3ab17961b10bd052dc94c0deb0"
     },
     "50111-29": {
       "title": "《网络餐饮服务第三方平台备案》",
@@ -364,7 +364,7 @@
     "50111-37": {
       "title": "《快递业务经营许可证》",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50111-37",
-      "hash": "3f76eda6b7d4799b26e8bb9d662f1da8950af12b7bfe1b44aad9c6fc32664fda"
+      "hash": "ba4ba270de7e2f0fd12c2bc66734372edbae4b5802e2c93a989bbdcca51f03ab"
     },
     "50111-38": {
       "title": "《快递末端网点备案回执》",
@@ -374,12 +374,12 @@
     "50111-39": {
       "title": "《动物诊疗许可证》",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50111-39",
-      "hash": "b41e63195a570609dbfc41180804bdd92a10b81b432406c60ec4b2705cdc4b4c"
+      "hash": "76d4877f711aeccc8ff0b28e94220d4afea86afd182dd25635a6cb17f81ff566"
     },
     "50111-40": {
       "title": "《检验检测机构资质认定证书》",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50111-40",
-      "hash": "9bcb0fdf18698e4ca3e210b3762ff1c59c58448b9c10758641c1f194010f5969"
+      "hash": "e20f8890da7da26f6d78ee40d186606631f1e6a08422321ac544269584b92bdf"
     },
     "50111-41": {
       "title": "《营业性演出许可证》",
@@ -689,7 +689,7 @@
     "50120": {
       "title": "应用侵权投诉处理指引",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/50120",
-      "hash": "ee95f5dc60dc924a746761afcd291a0f8d628858c29fdd01423050f64a2bda2b"
+      "hash": "c834fce86b37ba4cc89b639f030453e4b6e124e0545b56c479a59d29e7a34aa6"
     },
     "50121": {
       "title": "应用审核相关讲解课程",
@@ -789,12 +789,12 @@
     "80301": {
       "title": "应用资质审核要求",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/80301",
-      "hash": "b6e1963cf67033b23179e938494df310ce663c7980891b1548cf25032ac4171b"
+      "hash": "ce5ca7cc5a4797d9d529e6106debef8ed4c6624a62fb4c4e45720f90d71c335e"
     },
     "80302": {
       "title": "元服务资质审核要求",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/80302",
-      "hash": "688910c8bdc0c4e879f256bea9ff5f6525555bf2aa382ae434fc2ab6093f3f0c"
+      "hash": "77b2af1622813c99f9f09e66166e08c94fab05dccd0bcee1bf3aa5cbc234729b"
     },
     "_authentication_extensions_client_outputs": {
       "title": "AuthenticationExtensionsClientOutputs",
@@ -3709,7 +3709,7 @@
     "agc-help-cert-0000002270829389": {
       "title": "管理证书、指纹",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-cert-0000002270829389",
-      "hash": "a0979eb9fde212008d09e3d2632369b0750962c335b01190c0f63c33116d3df0"
+      "hash": "2a55995b9e41907f569493f0bea5b2d35c0865f640c8647dd627e10ea6385c0f"
     },
     "agc-help-cert-faq-0000002329508280": {
       "title": "FAQ",
@@ -6479,7 +6479,7 @@
     "agc-help-report-api-data-0000002273179781": {
       "title": "数据模型",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-0000002273179781",
-      "hash": "40afaef95994dc6a1693b6027ab7d76d2339e7b4c8d30b98beb4990ee85f94b5"
+      "hash": "a01cca072458967fc752278f728f8ab2136c4cf9ec7aac4c42da143aae0af721"
     },
     "agc-help-report-api-data-analyticsreportdata-0000002434328984": {
       "title": "analyticsReportData",
@@ -6491,6 +6491,11 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-analyticsreportdatadetail-0000002467887469",
       "hash": "b2a1b950d3916508dda8d2926c7a7fc59cf8c1be125add09774d6be296abc200"
     },
+    "agc-help-report-api-data-clusterdata-0000002807143326": {
+      "title": "ClusterData",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-clusterdata-0000002807143326",
+      "hash": "904cebbda2d26f80551f359533224cd30cc7b6cbf6cc762f73751b5e0dc03f46"
+    },
     "agc-help-report-api-data-connectret-0000002273219845": {
       "title": "ConnectRet",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-connectret-0000002273219845",
@@ -6501,6 +6506,11 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-crashfilters-0000002755131820",
       "hash": "4c0d3b180df817761278bdb7d24a534abffcb418b176a65bc44864d029c571df"
     },
+    "agc-help-report-api-data-detaildata-0000002835582983": {
+      "title": "DetailData",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-detaildata-0000002835582983",
+      "hash": "5e9ec019aab280359739891796df061261e0f54f2557296cacfe417da8f3107e"
+    },
     "agc-help-report-api-data-freezefilters-0000002755291704": {
       "title": "FreezeFilters",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-freezefilters-0000002755291704",
@@ -6510,6 +6520,16 @@
       "title": "LeakFilters",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-leakfilters-0000002784850563",
       "hash": "670f72d23cd4e5b011207a1bc4c930d2bd2f8b09fa0a693d984a457df49fa696"
+    },
+    "agc-help-report-api-data-openfilters-0000002807302218": {
+      "title": "OpenFilters",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-openfilters-0000002807302218",
+      "hash": "b85740e74432af31a2880e00c1a004e26dcb0405170530b8c5154e6de2dad8a8"
+    },
+    "agc-help-report-api-data-resdata-0000002807142298": {
+      "title": "ResData",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-resdata-0000002807142298",
+      "hash": "365ecdaceb1ad804c6b12e17858c35650d9a51419e51b3f85362fc8b00256d32"
     },
     "agc-help-report-api-data-seriesitem-0000002784770751": {
       "title": "SeriesItem",
@@ -6531,6 +6551,16 @@
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-errorcode-0000002271160685",
       "hash": "d06e9a38862215fe15f2de68dcb722d6b03b6f1e517d14811a95ba71a56def62"
     },
+    "agc-help-report-api-fault-clustering-details-0000002805980742": {
+      "title": "获取故障聚类详情",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-fault-clustering-details-0000002805980742",
+      "hash": "c30c99e7e49ab21664be6057b0f4d47021e27447949c3f52bf195025b2f27d34"
+    },
+    "agc-help-report-api-fault-clustering-list-0000002834380433": {
+      "title": "获取故障聚类列表",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-fault-clustering-list-0000002834380433",
+      "hash": "23c00cb85d296283ca755711dfc5fb3702bf82e3533a023e7a0d68ee8caf41a1"
+    },
     "agc-help-report-api-guide-0000002271134669": {
       "title": "Reports API指南",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-guide-0000002271134669",
@@ -6539,7 +6569,7 @@
     "agc-help-report-api-leak-0000002782758665": {
       "title": "获取泄漏指标",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-leak-0000002782758665",
-      "hash": "454af717af8fe42c20abb6e25463efd6f8d83f936db9d42dca929bc5cb5106bd"
+      "hash": "1b86076b462bc5f50442ebd70a57d5cf476344af12a86023dee2e4625a4c3b9a"
     },
     "agc-help-report-api-obtain-measures-data-0000002467612601": {
       "title": "获取HarmonyOS应用或元服务报表的指标数据",
@@ -6554,7 +6584,7 @@
     "agc-help-report-api-reference-0000002236201354": {
       "title": "Reports API参考",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-reference-0000002236201354",
-      "hash": "1169c81336733b0d5875743cde682aff06d0497b28a75cf6d7926e7ab71d0771"
+      "hash": "21526935170d1cecd64a9a77f2e54e35f7b37137433fe70d1250e523650fa521"
     },
     "agc-help-report-api-upload-symbol-table-0000002753159688": {
       "title": "上传符号表",
@@ -16734,27 +16764,27 @@
     "bpta-2in1-window-shape": {
       "title": "电脑异形窗口",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-2in1-window-shape",
-      "hash": "b29554219eb5288012b381da93b4647690564c394a1412925b9019a192704e66"
+      "hash": "6d042275f1a0d164bb5ece64b526d9c6cb50a2002fdf3fa779460696c25b81cf"
     },
     "bpta-abckitts-implements-instrumentation": {
       "title": "基于AbcKitTS实现字节码插桩",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-abckitts-implements-instrumentation",
-      "hash": "a33f72353bafdcf725c556e3221cd65a7458fec8a17171c1049449651160ed65"
+      "hash": "7d51764960e39c1666f469adc65a3d59bd24926734f9837fcb411909761dc2a0"
     },
     "bpta-add-watermark": {
       "title": "水印添加",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-add-watermark",
-      "hash": "8cd025f16e5593322261ef61acfeeaf75b5e045a7fe84e03d49c7ab82716ec62"
+      "hash": "ac3ab36acbdb560426b8de95c2c3215f35f478d29d2eb9d6491cb8848bfba2ae"
     },
     "bpta-agent": {
       "title": "智能体场景开发案例",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-agent",
-      "hash": "693370001b34e50002ac51a80f3544f91da52056e339df43c2bbed1ce3625d14"
+      "hash": "3700b7bd7b447d5dded88cd0cc4f236958ce6f8383ce4d6aab7412640a58bd27"
     },
     "bpta-always-on-market-watch": {
       "title": "全链路盯盘",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-always-on-market-watch",
-      "hash": "8b6bd206f9f203a722a114020e2ac4526604f8a233c5e3efb2a89abc3753e6c7"
+      "hash": "e2fb4d35b333e5fdaeb6f2892ddd552c1dafef4418d5b9a001b382c2bdf6926e"
     },
     "bpta-analysis-of-app-crash-in-develop": {
       "title": "应用崩溃类问题分析",
@@ -16799,7 +16829,7 @@
     "bpta-antipeep-protection": {
       "title": "防窥保护",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-antipeep-protection",
-      "hash": "0082503c963ce68ff556368822386996b76ca24a2d8f087ad1f7985936ec8a34"
+      "hash": "1598406ab93be717f5ad1178ebe4f6a66c8395f0d9bf75a499d79f3a17f6ab06"
     },
     "bpta-app-architecture-overview": {
       "title": "架构概览",
@@ -16809,87 +16839,87 @@
     "bpta-app-asset-protection-design": {
       "title": "应用资产保护设计",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-app-asset-protection-design",
-      "hash": "adfab7d381de5b70722f680c3f64162b720afd0bd6e20db4fb4816cacea6af68"
+      "hash": "7135e1b987418b74eecac53a62feb69946136bce694278b442163cb369036320"
     },
     "bpta-app-concurrency-design": {
       "title": "应用并发设计",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-app-concurrency-design",
-      "hash": "3dcb94c969bec7c399cf19a4eb6990f2952f84fff61a7e68a269cea60c9ee339"
+      "hash": "abcfef9e330fd668777579db14ca878ad74dabbe813137bc00fb825fc153b6ff"
     },
     "bpta-app-crash-in-operation": {
       "title": "运维态高效处理应用崩溃",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-crash-in-operation",
-      "hash": "ab8ba7fa959390ef2a5f19845ac52b1c4967121cd24663696acae050c4b799d1"
+      "hash": "8dc87871c97617d97682bb587f6377f09edc5618706bb85cfaa9c45fa59fea3e"
     },
     "bpta-app-data-security": {
       "title": "应用数据安全",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-app-data-security",
-      "hash": "eebd6e21a4099d4a64e5a09704f984b769e4c8cc54075c0bbb907d8b93eb954b"
+      "hash": "7e9638a5bcd71510b30981f6dd647509afc34e1b8f38e9e4e683b6fe99f21066"
     },
     "bpta-app-freeze-in-develop": {
       "title": "开发态快速定位AppFreeze冻屏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-freeze-in-develop",
-      "hash": "e083401f5f2ca2df7d40950d4a746e321ba5eb4807eaaccd0e3a6c2ee8f2375d"
+      "hash": "9f1cbfb2328833c37630d4da234a203ce26a0bd9da6405595d744276f914a446"
     },
     "bpta-app-freeze-in-operation": {
       "title": "运维态高效处理应用冻屏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-freeze-in-operation",
-      "hash": "7e28344d43bcb9af7b18fe4eb50a7ea25efc6be6285a1ed4bc2c1119f3c8134f"
+      "hash": "1b28e7c340a982eb1586243a922e03ebb97386924f20261c61fe76f75f7283cc"
     },
     "bpta-app-icon-configuration": {
       "title": "应用图标配置与开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-app-icon-configuration",
-      "hash": "22c69742cc1242364870e91730daa47c0be74b7c72e5bd5597cef32ae34b4f4d"
+      "hash": "8a88000bfd9bd752187d255f62fdd7a6d472d4e54372b3b005c3abce13977149"
     },
     "bpta-app-main-thread-block": {
       "title": "应用主线程阻塞故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-main-thread-block",
-      "hash": "6df5fc54eec6e19d19da8dc16fed475229ac843b61225c652033c4f95dcf76e2"
+      "hash": "a7c26a93bdd09b460ac5cda14bd9c09dd5ce2599b7938650cd695296e5c940b5"
     },
     "bpta-app-main-thread-busy": {
       "title": "应用主线程繁忙故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-app-main-thread-busy",
-      "hash": "529d9c584352b2eab086de943089adf8c88248db64703185509763d17d23b4a7"
+      "hash": "05292f51dcae3f7ddafe877c7a433beed8286185e1d100fcf45bdaba6566faf7"
     },
     "bpta-app-privacy-protection": {
       "title": "应用隐私保护",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-app-privacy-protection",
-      "hash": "86cd24931dc3bafacff9c76612f947c82b7b718fb69d679c1fae83904abf1660"
+      "hash": "523fec228cdf088af90347551498d50c3ce47793ecd3a77c96541f4aeede392d"
     },
     "bpta-application-aspect-programming-design": {
       "title": "应用切面编程设计",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-application-aspect-programming-design",
-      "hash": "1669996f6c63d760edc8b9d7b994981a995706f9cabf970a1f18296c71134d47"
+      "hash": "2ce3966f5324ae0a92e60de3cee0113fcce93709311cbda84da22c6e1f7100c1"
     },
     "bpta-application-cold-start-optimization": {
       "title": "应用冷启动时延优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization",
-      "hash": "d8d23022fd83753715618ed25522b35153fa7b3e17ac2d7118b1f3b38ef7e832"
+      "hash": "284245df2967d8aa0b863e2cd026cf89d507cf3c6f78b99833c70e192d08f9e3"
     },
     "bpta-application-continue-progess": {
       "title": "常见接续场景案例",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-continue-progess",
-      "hash": "6189bd8fb68dc1a53c3a8c1bb19d157ddc1091ef99edf59d230a0a078d57e41c"
+      "hash": "a52a36554453b727979da817a3426a1f8978825458ce22ba2ff507df16bf6e62"
     },
     "bpta-application-gesture-share": {
       "title": "隔空传送快速分享",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-gesture-share",
-      "hash": "c3ab9610076578ca0ce9e0732acd60aff0d123dd38afd614e0e1180f799bdc69"
+      "hash": "dcbe4fef4ad4f38831f6e742f523498dd2b519eff5cedb098091777563a771a2"
     },
     "bpta-application-knock-file-share": {
       "title": "碰一碰文件分享",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-knock-file-share",
-      "hash": "4b639a8226e0d5eeba5097f1a2100b3de428479e3fe20613b7910002419f803a"
+      "hash": "7cdee3b8f522b833cfe508f1f894e0523f5dede79820e49b06061212d085b111"
     },
     "bpta-application-knock-video-share": {
       "title": "碰一碰链接分享",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-application-knock-video-share",
-      "hash": "601f6f28aa0f2c1d72f7be17fcfeca447293c90e1f179ece96726b202fab32b1"
+      "hash": "a29fe4471ca73187549110d2b79033dcda4313cf75bab3ece0a7cf87e658d835"
     },
     "bpta-application-latency-optimization-cases": {
       "title": "应用时延优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-latency-optimization-cases",
-      "hash": "00f83d3b6d8e7d15645d3e741d786b76e5e44ee3344d541d4b98f0231f5537e4"
+      "hash": "0bd16e31dff92eb15ea4092851b3f8c637b8ad9abaa44e8c1c3ba33a9628d058"
     },
     "bpta-application-power-analysis": {
       "title": "应用功耗分析",
@@ -16904,22 +16934,22 @@
     "bpta-application-power-test": {
       "title": "场景功耗测试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-power-test",
-      "hash": "7744bee93d97fa27e09f47b94a61eabe9200fc8f47c15c56c6ab4081cffc7f52"
+      "hash": "a071d40c4dba38d9b7c91f0d232f8646afb3bf957102fda5bd2f025422c29be3"
     },
     "bpta-application-track-practice": {
       "title": "应用埋点",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-application-track-practice",
-      "hash": "7a0fcf7c02cc0792626d0346dcbd5186387fffebb3e276db35354c3cc97ec85a"
+      "hash": "2f3a8a37881444c0d5458eb437db77f124785c8f066d48eb7b9e2768e1ad9ac9"
     },
     "bpta-arkts-high-performance": {
       "title": "ArkTS高性能编程",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-arkts-high-performance",
-      "hash": "d3fff32b3a7b09e7d5f2b4205aad84e2742335e6935a9cfb4482b462a616f7d0"
+      "hash": "26a2940ab0e08dd725eb4bacbb53510d9dc1fa62923586969c0f395d8b179c5d"
     },
     "bpta-arkts-js-memory-analysis": {
       "title": "分析ArkTS/JS内存",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-js-memory-analysis",
-      "hash": "cf3abf5c77bb909041aa3f03459087cb9e3ba291aa27f43311811953b4551e36"
+      "hash": "d1ff712a4ca3d61e6dea7ee7bc6723e966c8d649297cb74f23ca4f155067ec14"
     },
     "bpta-arkts-language": {
       "title": "ArkTS语言",
@@ -16929,12 +16959,12 @@
     "bpta-arkts-leak-in-develop": {
       "title": "开发态快速定位ArkTS泄漏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-leak-in-develop",
-      "hash": "2fca09f9f8c6ed098d91ee28e249e9d1b5bca25dc43048fb19c41145832d8e93"
+      "hash": "01a6f999aea1cf709bd9c16b94f3fd404795ad3d7766284e19ffe603dcfdf8a3"
     },
     "bpta-arkts-leak-in-operation": {
       "title": "运维态高效处理ArkTS泄漏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-leak-in-operation",
-      "hash": "bfb9f0843f75b5d8f939fc9f03314158723e95f707dd8a03627f11ac23f1fc96"
+      "hash": "b3c3901f7405c7eab02cb5f0044d0ab2cf5fae590bbde9fc86faee560173e601"
     },
     "bpta-arkweb-component-security": {
       "title": "ArkWeb组件安全开发",
@@ -16954,17 +16984,17 @@
     "bpta-arkweb-oom-js-object-held-by-js-object": {
       "title": "JS对象长期被JS持有导致内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkweb-oom-js-object-held-by-js-object",
-      "hash": "86a9053c549e0a597a7699b3f06e98a99fb6323ab98e05e50fe959c585ee2f51"
+      "hash": "0371dcd7c204993d73d3900b9041c810e993395e500cc6e597058563a49c264c"
     },
     "bpta-arkweb-render-freeze": {
       "title": "ArkWeb Render进程卡死故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkweb-render-freeze",
-      "hash": "6510ecc94d7e118d58bec7d8b707efc2aa676b28132a1f31ab444760de0a22d7"
+      "hash": "4fba36ada5ce8e3c55ef3b221b573c275f460decbdaa293b5c65d9e850067583"
     },
     "bpta-aspect-implements-aop": {
       "title": "基于Aspect插件库实现切面编程",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-aspect-implements-aop",
-      "hash": "c62565103273e243ab3ec75d2e66b198f98e7b9f97936f24e1c9d046231b98a0"
+      "hash": "16cebad01b78e02c51ed3bff475c703c9d0f4457a570afaaf8f72376c6730c01"
     },
     "bpta-audio-and-video": {
       "title": "音频和视频",
@@ -16974,17 +17004,17 @@
     "bpta-audio-cast": {
       "title": "音频投播",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast",
-      "hash": "1a99ba806667d111c4007f43915d3bbc02155eb81b848f09bb6b4449ce7ca8f1"
+      "hash": "81d79ca104de0ef438dc8c0084645b755d32c688f215ca786ee5e1bb78dd9413"
     },
     "bpta-audio-focus-management": {
       "title": "音频焦点管理解决方案",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-focus-management",
-      "hash": "2f5c3199f9bc30ed13e35c4c953539329f0b918ae0372e2b42fa02f88a3f0f54"
+      "hash": "9293f8f2a6d7d6b438fe29e2ddb152ae7a55ccde686194bb26f1dbee8e662623"
     },
     "bpta-audio-in-ear-monitor": {
       "title": "基于Audio能力实现音频耳返",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-in-ear-monitor",
-      "hash": "4e329614c2aa009b032a30c6abd93bc1305526249e52c0f6b3c87c81af6224f4"
+      "hash": "80f5a2ca7130111e82e0a634e09e79419de39bcc088dad2139be7c9e1ede65c3"
     },
     "bpta-audio-playback-series": {
       "title": "音频播放系列开发实践",
@@ -16994,7 +17024,7 @@
     "bpta-audio-playback-silent-positioning-guidance": {
       "title": "音频播放无声问题定位指导",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-audio-playback-silent-positioning-guidance",
-      "hash": "aeeccb1ab71f8e9c09b7408c55b908b8282a371d5209a72614bbaeb5f497a31e"
+      "hash": "1d4cd75f2a96ec58a01818eb7efdf4f6b39f6da6256d11182c5c8a1a1269e66f"
     },
     "bpta-audio-record": {
       "title": "音频录制系列开发实践",
@@ -17004,37 +17034,37 @@
     "bpta-audio-record-base-on-audiocapturer": {
       "title": "基于AudioCapturer录制PCM音频（ArkTS）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-record-base-on-audiocapturer",
-      "hash": "b28bf48d6bc43126278c62b9a3d99453c23d6a922bb36ab2ad89757ed2605e7a"
+      "hash": "a622a22c4132ffdb5add0c3d9435c6cd40bb5e6df6cce81b12610db658987ab0"
     },
     "bpta-audio-record-base-on-avrecorder": {
       "title": "基于AVRecorder录制格式化音频（C++）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-record-base-on-avrecorder",
-      "hash": "8dc900a831f42a61b2ca5594ed23691f3bb3aa6e1a67abc9d1b27aa3784c1313"
+      "hash": "708d4daed4abb487a24053a56fb60375cb356b7cfea9bcd312234c4e090f103a"
     },
     "bpta-audio-record-base-on-avrecorder-arkts": {
       "title": "基于AVRecorder录制格式化音频（ArkTS）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-record-base-on-avrecorder-arkts",
-      "hash": "115d18be30dcee5372a3c0bdb77da0c415beddbf5969c11e52cf0487535347f2"
+      "hash": "b187f29bae59082788a673ae80954504be1d86cd5c7a961dcb8ac4fc124d2d2f"
     },
     "bpta-audio-record-base-on-avscreencapture": {
       "title": "基于AVScreenCapture录制音频",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-record-base-on-avscreencapture",
-      "hash": "68e3a1d264e5d2d7ada9596e4785a6a8f86c3df09764f922ff24b054039a6321"
+      "hash": "cafca18650897eacf2d6cf44a5862fcea7d027c1b23e282c53d4ea8df4f9fe58"
     },
     "bpta-audio-record-base-on-ohaudio": {
       "title": "基于OHAudio录制PCM音频（C++）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-record-base-on-ohaudio",
-      "hash": "89072aa1b1c4f61c076b3b91f214a9e79b71b661f4bdcffacae4c132758bfe73"
+      "hash": "dafa7745c2ee63f3900a38a328b2d64e0e0b7b97aa9364e365315eeb48c699c7"
     },
     "bpta-audio-record-overview": {
       "title": "概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-record-overview",
-      "hash": "61c9825387c4841a75d5a5999f7aed6112b7a7a68e7ab7af5fedef26d8a24165"
+      "hash": "891e001004e37056542112c0d9a61bdede83cc9253e0a5bb527d2cca4fd6d361"
     },
     "bpta-audio-ripple-animation": {
       "title": "基于AudioRenderer和AudioCapturer实现音频波形动画",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-audio-ripple-animation",
-      "hash": "36ed951b54a6c0a350d5363f2dcd98eae246d342a4f9d4dd395bfad9ccb33e78"
+      "hash": "f884c1af6cd86e0a48f62dbce4cd5fc2e7a582e0eadfdf95b36a8630ec0b7ca6"
     },
     "bpta-audio-video": {
       "title": "影音娱乐",
@@ -17044,17 +17074,17 @@
     "bpta-audiobook": {
       "title": "听书解决方案",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-audiobook",
-      "hash": "1d425f75f64555fe5ec7d1e5e6a232cc33b5e1ee63d85364345be74f502af450"
+      "hash": "d363a79410fe3301d267fdacf5042b17ce81c175f65efb8964f009fe006f5e92"
     },
     "bpta-automated-testing-frameworks": {
       "title": "自动化测试框架开发实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-engineering-tools/bpta-automated-testing-frameworks",
-      "hash": "2d3ebafa0b19548a20a7a7141162693f081d58a539a20ae17baee481a98eff53"
+      "hash": "05882ee23a83f8a9a46e8f87de19ba4639b76e8c9747649876d3bec5e58093af"
     },
     "bpta-avplayer-basic-control": {
       "title": "基于AVPlayer基础播控实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-avplayer-basic-control",
-      "hash": "9161c8bca4d515a27b9e01e3d9c38616c20caf0213e512204aeac3eafda29856"
+      "hash": "844846d8bfa37b0d98f9a98b8393d4902f868c54bbecb8e7c6690489865233c5"
     },
     "bpta-avplayer-video-practices": {
       "title": "基于AVPlayer播放视频系列开发实践",
@@ -17064,37 +17094,37 @@
     "bpta-back-task-implement": {
       "title": "应用后台运行",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-back-task-implement",
-      "hash": "af97eb6b7214877e329b489f618bb87f2c962bfacfa9ce18aaf2695a50f3f5b7"
+      "hash": "aebfc5c7dadabaa9c2b877d6658f06351e8ed743b0905c2712b46161abbbee1d"
     },
     "bpta-background-sensors-banned-analysis": {
       "title": "应用退后台禁止使用传感器问题分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-background-sensors-banned-analysis",
-      "hash": "3949707406f1397e998f030bc4555cd0e7a71096015ae7e17dd1ee008f523357"
+      "hash": "fe35b24361bf7a72df749c93f42cb510aef999e3f80bb8ec5f21b34bd4e198cb"
     },
     "bpta-best-practices-long-list": {
       "title": "长列表加载丢帧优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list",
-      "hash": "4ae2a07af176d0974e82ad754c4ae3c8f7db7d45aa12b514aa9f81dc43caf312"
+      "hash": "5bda1c35c8b369f76a654ac1e29b3d4f4d1fba90abaa9972151e84b6cecd4193"
     },
     "bpta-bluetooth-low-energy": {
       "title": "低功耗蓝牙基础使用",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-bluetooth-low-energy",
-      "hash": "1899dd775c2f1410089ffd6ee558ac1e78f25ecb78436b8c7b6d5c3bcbb5245c"
+      "hash": "35d1ed5fc5c70cc49ad34fcd2d4f2d6610927c591aa6a87be7d8bdd1cf27f71c"
     },
     "bpta-buffer-power-optimization": {
       "title": "Buffer低功耗优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-buffer-power-optimization",
-      "hash": "73709a87a079004e831bbc9a3b1ab983174c210fc1cbe482eda477efcb5eedd2"
+      "hash": "9ca43cd5a02f65b0c44ea176689534a3804461f05b7fa8331657f30ae5f9655e"
     },
     "bpta-camera-shot2see": {
       "title": "相机分段式拍照性能优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-camera-shot2see",
-      "hash": "475be5b0aac456863681924c0fd9a333160f5f2f680812d38d9677508542d326"
+      "hash": "00289a529f8cc49a31dd65938424b4b3dfcabf14d4b4c653837eb463e310c3ba"
     },
     "bpta-carousel-graphic-works": {
       "title": "使用Swiper组件实现轮播图",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-carousel-graphic-works",
-      "hash": "03bebf11f89636f6ff75d9355b45db833443ad0ed41adf47515e89be86167894"
+      "hash": "dba502dc6339e2364ab9e22320d1bdec75c9c728c8041078816fcc6f13325a95"
     },
     "bpta-cell-phone": {
       "title": "手机",
@@ -17104,27 +17134,27 @@
     "bpta-click-to-click-response-optimization": {
       "title": "点击响应时延分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-click-to-click-response-optimization",
-      "hash": "148befd09a3d26ce3b33d1bfd1f61c20b9fc0d7735a1163061e28ecfee832207"
+      "hash": "29940718d96cfb7adc7bb43276d6d93e35666cccb09e4e6d0005bc7a1f069592"
     },
     "bpta-click-to-complete-delay-analysis": {
       "title": "点击完成时延分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-click-to-complete-delay-analysis",
-      "hash": "eaffb5d79773851377294257e3bf0f9e5f07094de209f59bac55d680c0d8f57a"
+      "hash": "41abd332ceb86dc2b3dcadd7fd27a1c3a523921c2ec5b247413896d61a090086"
     },
     "bpta-collaboration-office": {
       "title": "办公编辑全场景协同",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-collaboration-office",
-      "hash": "b453f89f1cf88acd04816df08ec111bb382c4f36948bf3af218b26eedf5cf648"
+      "hash": "aaf0cba6d7ccdb37049c696aecacccf1a66408b3946bc906fda50d78bbac8c38"
     },
     "bpta-comment-reply-pop-up-window": {
       "title": "评论回复弹窗",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-comment-reply-pop-up-window",
-      "hash": "5c65988417bfaa9342ed0b08d48440ba0ae80c9d0633aec264a438a88d4c76bb"
+      "hash": "34d310fa7b26ba20597d4453df111462730c8bc0a4362d2baa4a13cdd41a53b5"
     },
     "bpta-common-list-operations": {
       "title": "常见列表操作",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-common-list-operations",
-      "hash": "7617e4a8b2fad8db7e4d27d4f109449715ac2991dc6d18eecc3d557ada834ff6"
+      "hash": "8998cb299fdf323b8d87f63f8762aa5d6355f1277dd52ad116cd12c18803f30b"
     },
     "bpta-communication": {
       "title": "通讯",
@@ -17139,7 +17169,7 @@
     "bpta-component-nesting-optimization": {
       "title": "组件嵌套优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-component-nesting-optimization",
-      "hash": "675c67e27441b1bd595f6fd555f5ed254de2407b635050b9ee8472cfa2493f37"
+      "hash": "ccd85b63b0f5b793e1ce7a35b3f4bf062bad4e0c64fedad901066234bc3c50db"
     },
     "bpta-compose": {
       "title": "编创",
@@ -17154,27 +17184,27 @@
     "bpta-concurrent-optimization": {
       "title": "并行化性能优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-concurrent-optimization",
-      "hash": "f19fb6f4259a59bd48a7d7ceabbd901aaf771c6ae64c028d174f34c6a31b73d1"
+      "hash": "3b015092a889346fd05a56e100bca04e8d6840ac220a1a9436e6ba0f59d9d511"
     },
     "bpta-content-creation": {
       "title": "AI辅助图文内容编创",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-content-creation",
-      "hash": "2e2b5d303b438559b88df900f3548902165150a3006a4553fc34e1a072521d70"
+      "hash": "623a2ffd6b38350137bb0fbbdb643385abba2f768f29a01575b6495690adcbbe"
     },
     "bpta-continue": {
       "title": "社交通讯全场景协同",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue",
-      "hash": "c6a432ec302b9db181cb72c8a9198f5e04b901218e47d7b154141c3294725030"
+      "hash": "7b30f69db713a23bfca50395e0df670115fa08bbc03b8386480853d47510dec0"
     },
     "bpta-continue-cast": {
       "title": "应用接续概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast",
-      "hash": "42803b2ec8c6a1efe871f02e51a6d6a443210967d6bb4aa0af72697aa1e5beb7"
+      "hash": "a7b3ef7a6f317b02ef33d2c84e7fc104373c1815829ad15afed040ab909ac768"
     },
     "bpta-continue-data": {
       "title": "应用接续数据迁移",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-data",
-      "hash": "38d426f2e5cc6ca139845ec137caa9f7851e1d62405dfa20931b04948bac6b80"
+      "hash": "f86019932f71d754cdaf4cf1102e569c1f01b3865dde0669b1f48b7d15e7815f"
     },
     "bpta-control-rendering-range": {
       "title": "渲染范围控制",
@@ -17184,7 +17214,7 @@
     "bpta-controlling-background-process-cpu": {
       "title": "控制后台进程CPU使用率",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-controlling-background-process-cpu",
-      "hash": "8a1fff826b982a5b12e2694e0db21fe827e815a1ddbd5d77ed30980ee9a55bcd"
+      "hash": "6bddc40baa2c2854fe6e6770aa16153a9b2105ed53db4834e30b6aef358e1df5"
     },
     "bpta-crash-monitor-practice": {
       "title": "崩溃监测实践",
@@ -17194,7 +17224,7 @@
     "bpta-cross-domain-solutions-for-web-pages": {
       "title": "Web页面跨域解决方案",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-cross-domain-solutions-for-web-pages",
-      "hash": "c97625551b8d9ef4c1203c38b1c190840fda2919e1e5ded9ab6865432f295794"
+      "hash": "af6033271447f9f2ae0d2427063973df7932aa3cd8d8916a71f3c27c6207f1fc"
     },
     "bpta-cross-end-migration": {
       "title": "跨端迁移",
@@ -17204,32 +17234,32 @@
     "bpta-custom-font-settings": {
       "title": "自定义字体设置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-custom-font-settings",
-      "hash": "f02288bf289ba4919942c9e709d096ea6f87d87f67f0a30fbb16afa8ecc737d3"
+      "hash": "03fb555f50edf6e191603446da351b1a1ab0bc4fa89b00c126dbb61740770395"
     },
     "bpta-custom-hvigor-plugin": {
       "title": "定制hvigor插件",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-engineering-tools/bpta-custom-hvigor-plugin",
-      "hash": "2040c8630425f06bafa9715a510bbe06c962f9aa937318a3f9681384d708fdbc"
+      "hash": "0b869b207d68b9b9c7d8ca373df0ecdf9c08d95ca703353b495a3d707ca4c969"
     },
     "bpta-dark-mode-adaptation": {
       "title": "深色模式适配",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-dark-mode-adaptation",
-      "hash": "a2d5790210158a7e008698f0604d4ca4c51ea786edf3a6a4c5eaef0c5b7e381e"
+      "hash": "0686aafa2889d4c705e3891997b6b8eb2e56b86abc3e9821bd7b1bae50d4a359"
     },
     "bpta-decrease-pakage-size": {
       "title": "应用包体积优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-decrease-pakage-size",
-      "hash": "43c46d6e92b112cd99d2e26484be09cf23e8bb3130a1881c96a7a29dd82b78cf"
+      "hash": "a55880c9b2438160ac54a143acbcba6165944cc91805c97eb21c2e9aca28a96a"
     },
     "bpta-delayed-trigger-operation": {
       "title": "操作延时触发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-delayed-trigger-operation",
-      "hash": "5793a5162a3ae1ccd4c933523248bf6ece73d0cdf18ed3540cabf8f1448d608e"
+      "hash": "206d8a3926d2e9491e8b855df28fbaba708fa4cdb7a0cc80be9078f85f85fd04"
     },
     "bpta-desktop-shortcuts": {
       "title": "桌面快捷方式",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-desktop-shortcuts",
-      "hash": "f91088f4feba8efbf08b03a4eb1e245c0f3558105ff4c99579aae6c750b87e07"
+      "hash": "c5472f824be3a28c73e34bfaad93dd87e828511b5d0a52877193b40f097dfad8"
     },
     "bpta-detection": {
       "title": "性能检测",
@@ -17244,52 +17274,52 @@
     "bpta-dialog-encapsulation": {
       "title": "弹窗组件封装",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-dialog-encapsulation",
-      "hash": "414f207952d13c20a3b0e290389baa426f285bdbaa48f235016218ea74e32a5c"
+      "hash": "61795e44a313931d97917b08a2d133a0870d07c709e99c746f822051cad1a19b"
     },
     "bpta-dispose-highly-loaded-component-render": {
       "title": "高负载场景分帧渲染",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-dispose-highly-loaded-component-render",
-      "hash": "7ca4a6337565e0fd7a5164fb628fac180d152684c3bfe4b8b9d269083d6b40d0"
+      "hash": "6f6e7e183c25436ed61013ff77fd3ec8adee31687d756cfeebce7e2ba86e7925"
     },
     "bpta-distribute-drag-cast": {
       "title": "跨设备拖拽",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-distribute-drag-cast",
-      "hash": "ccb57e8df7da6ab3c60bbbbb0a811d4946551a627da5a257dc7f68b545922a86"
+      "hash": "97523520da439c18b30fccc16179a5e29a1a33072a857772e0a0b6d0d67d7d42"
     },
     "bpta-distributed-pasteboard": {
       "title": "跨设备剪贴板常见场景",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-distributed-pasteboard",
-      "hash": "702f1c1873d3eda8c8b45f76ccc31d8efc6b567e66b2b1ed5a0a2c8d2dab486a"
+      "hash": "a546683a59c34fe1b2815e3504a1fed7e4ebfc926d5e1392ee51896ad194d67f"
     },
     "bpta-distributed-pasteboard-cast": {
       "title": "跨设备剪贴板",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-distributed-pasteboard-cast",
-      "hash": "be732cc7a07f97fc9e53eff1f38a71055cb5a4b4f73e43116292074838d1dab8"
+      "hash": "53ad7009779f34731a994f019f700aa60102e6e4a110e43b81ed09266b178f7d"
     },
     "bpta-dma-leak-in-develop": {
       "title": "开发态快速定位DMA泄漏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-dma-leak-in-develop",
-      "hash": "87bd2e4f2dbfa9aff6b09b37f6b30550803ee68ead9b6499bd744b792778752a"
+      "hash": "526f2872095e7cc65b6c62222e57c4adabc9d11813e3ba5aadf16215f2444d4c"
     },
     "bpta-easygo-parallel": {
       "title": "平行视界",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-easygo-parallel",
-      "hash": "8e7893769d1b2477774192cdd7eb17133e1bae58df027fe132f0bfd612a4f092"
+      "hash": "b698fcb9f07dcb84e1128dadeed69177efdc8f13099abe6febc12f43c5814d83"
     },
     "bpta-efficiently-handle-fd-leaks": {
       "title": "运维态高效处理FD资源泄漏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-efficiently-handle-fd-leaks",
-      "hash": "2e9644626893e61f95b8b82214858d01b7da2b0851bc7db26fd732e8362359d9"
+      "hash": "4f52ac008d6b8bf9f384617bafa899b21a1855f489783a6427eadf0393735977"
     },
     "bpta-file-transmission-based-on-sfft": {
       "title": "基于SFFT的大文件高速并发传输",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-file-transmission-based-on-sfft",
-      "hash": "bfa3d92a847f9fb912826e6b510fdf943439603ae89e6f9d9d7b7b0a4db34a60"
+      "hash": "083d57008c87b810c8a75bc5b4af44c5b60bb77acd57cb447fc4da7012ecd535"
     },
     "bpta-file-upload-and-download-performance": {
       "title": "文件上传下载优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-file-upload-and-download-performance",
-      "hash": "f0fde5dfa7fedbda54635ec8a580bfa705fb04762fc29c05a82cd601c9648359"
+      "hash": "d0f083bafe1f441446f4100324fa1e2e4a3aaec75af653d435d11c02299291b6"
     },
     "bpta-finance": {
       "title": "金融",
@@ -17299,12 +17329,12 @@
     "bpta-foldable-guide": {
       "title": "双折叠应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-foldable-guide",
-      "hash": "0ca8397f543c3c53c016dca091a428575a3dcfab7ec26964db4d3ecb7fc29c85"
+      "hash": "7783e033d05db828040bd8ac0ad33f8d05c8c915b588c4e634b5e8101aca6f6b"
     },
     "bpta-folded-hover": {
       "title": "折叠屏悬停态",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-folded-hover",
-      "hash": "4eecf5f6c6f30f7d2f60cd7a2d542bcde302b0c65df66382c06abffb068c182f"
+      "hash": "543cd806bb5c0888016ad338a0b31a624d8243344aea368797bb6260108a89de"
     },
     "bpta-free-flow": {
       "title": "全场景",
@@ -17314,7 +17344,7 @@
     "bpta-frontend-invisible-animation-analysis": {
       "title": "前台不可见动效问题分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-frontend-invisible-animation-analysis",
-      "hash": "16a0bcdf74d7a395f3a74520a8ace74e5395e825ffcf585e5f397195e444ab08"
+      "hash": "4d2696516cc12982d6df90d7fa7a1b947fcdae9bbb7138c532c77cce57134604"
     },
     "bpta-full-scenario-collaborative-development": {
       "title": "典型全场景协同开发案例",
@@ -17329,47 +17359,47 @@
     "bpta-game-prelaunch-practice": {
       "title": "游戏预启动",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-game-prelaunch-practice",
-      "hash": "56d79099f9252e47278959b847a1da491172f04649613b427e4f3b48a6009491"
+      "hash": "7e462b6a295126ab792817fbd00ecb36a53c74698d5dc9b3ff2eadd66e351d5a"
     },
     "bpta-general-comments": {
       "title": "概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-general-comments",
-      "hash": "c983bff855e7bb910f28d3f8a0ada7655dab2b7f63cdd3f0079f46b987680fae"
+      "hash": "ec6008cb8cffa31b5321f57cc9a8f34c07835981e9fe05d3d2fea62c28c8bd47"
     },
     "bpta-global-state-management-state-store": {
       "title": "基于StateStore的全局状态管理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-global-state-management-state-store",
-      "hash": "a5584d36c08166b756fa003fd0ed16e248ac453ebedfbaada206ef444d711688"
+      "hash": "f45bfe4b974e2634011a3e801b1e27e65b4610e719043798e64484655dfcba7c"
     },
     "bpta-grid-based-on-scrollcomponents": {
       "title": "基于ScrollComponents实现网格",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-grid-based-on-scrollcomponents",
-      "hash": "a4a69efbe5dfaa8bcb715eadeb771f74a05d9063126c42db69b285c3d4713c37"
+      "hash": "3d03619dffe54b06ab85a0ff00a52505b8206e10abf01b79f43b3d50729cfd1d"
     },
-    "bpta-hadss_dialoghub": {
+    "bpta-hadss-dialoghub": {
       "title": "基于DialogHub的通用弹窗",
-      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-hadss_dialoghub",
-      "hash": "f50c6a6ef056890b824cc7f1baa5373bbdcfe4d495408e834acb90dcf4012034"
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-hadss-dialoghub",
+      "hash": "bb3366610eba3965637d37938e5d7cdb1308d67f0e0c065708782e66b61c54ec"
     },
     "bpta-half-modal-responsive": {
       "title": "弹窗的响应式变化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-half-modal-responsive",
-      "hash": "6959409a1a37bb213455cfc1d0dff331c8e0a422b39e29ec35bb246467331eaf"
+      "hash": "ce3323f72e26d29307a5c8acc4c94c5e7a06c0f9c3235f0149c27a81a4710b7d"
     },
     "bpta-handling-dma-resource-leaks": {
       "title": "运维态高效处理DMA资源泄漏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-handling-dma-resource-leaks",
-      "hash": "7773d08eeab1c1a6ce43846536902bed8af7edd8dba77f58fd7ee89b991b90c7"
+      "hash": "f0ac31b7c49fb627b83c6fc9cc823ec3c3e87c9238f7b126458fd160b4a56b60"
     },
     "bpta-handling-gpu-kernel-leaks": {
       "title": "运维态高效处理GPU内核泄漏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-handling-gpu-kernel-leaks",
-      "hash": "4697138e26c1cbadfec73f1768630f2139fa2890c66748f0a6713aebdee25d4a"
+      "hash": "d9a995bab315ea6f362fe0bed84ec67fa6a1109fa41fba62a6649324fdab816a"
     },
     "bpta-handling-thread-leaks": {
       "title": "运维态高效处理线程泄漏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-handling-thread-leaks",
-      "hash": "836de0263270c2187bdfc6419b2fcad7532953a6efbdd8ae16269943958dda00"
+      "hash": "868a9042a70fc63753890ef21e158129a0302405a43d2b308157178ba6a34f29"
     },
     "bpta-harmony-application-security": {
       "title": "应用安全编码实践",
@@ -17384,12 +17414,12 @@
     "bpta-high-cpu-load-analysis": {
       "title": "CPU高负载分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-high-cpu-load-analysis",
-      "hash": "a1c276ac9240e970bc6bbc686ad5c5ecd9de99d7042c174cb14201b6a2f995e8"
+      "hash": "3433a2f666eb419fe2ceee5b9fdd978597b239cf70dd714987e24fc6b13d2cdd"
     },
     "bpta-high-performance-json-parsing": {
       "title": "高性能JSON解析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-high-performance-json-parsing",
-      "hash": "db9407d6c785b873a9ec4f5116951e42226dbedb6b278c58a98ac4056c20f840"
+      "hash": "11a4d27f9fabaad7e06625076d59ce5d52f7460aebe8bad3fa40286e27fcd924"
     },
     "bpta-high-performance-protobuf-parsing": {
       "title": "高性能Protobuf解析",
@@ -17399,62 +17429,62 @@
     "bpta-hmos-live-stream-audio-call": {
       "title": "基于媒体能力实现直播连麦功能",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-hmos-live-stream-audio-call",
-      "hash": "bf9d4b6dbde8c4671736581965bda6030752e6c0f8fe0e84074d02bb901cc681"
+      "hash": "6668e2fdee7bf538be1eb00f5447ef3c44580f2253aec1d12475af77d7ec9b5a"
     },
     "bpta-hmos-live-stream-solution": {
       "title": "基于媒体能力实现直播单播功能",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-hmos-live-stream-solution",
-      "hash": "568b5f82a189e7f13969d576ad88b5ca8bb633cb808fef12ab93abc3bf09acbf"
+      "hash": "4e700a32c2e1c5da37d7b8840577fa88db417f5f548356168ddaa30e6dad00b5"
     },
     "bpta-hmrouter": {
       "title": "基于HMRouter的页面跳转",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-hmrouter",
-      "hash": "b91b17bcc976a92ea6834fbca4bde88284a00a19bcefd89c87271121f646660a"
+      "hash": "2030a263775a32f67422d7a73e2d9603125e146e353434ddc1c37d018ddc6f0a"
     },
     "bpta-hopping": {
       "title": "概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-hopping",
-      "hash": "a956a8abdcc1be505bd3ac7b0fb8c8c0f60e97ea5180098ca9369625750321e6"
+      "hash": "84c72c2203c58d881db21da0b093d46765debc63a6fced50b07d429b0d63edfa"
     },
     "bpta-horizontal-vertical-scrolling-list": {
       "title": "基于List和Scroller实现双向滚动列表",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-horizontal-vertical-scrolling-list",
-      "hash": "01db9d16a36619a8d4420afd97071dbb7c853b41634b133f96070331eebf6490"
+      "hash": "83e610a95fcb98acf28ae4d8780aa091f05ecc2defd3fca3bfa3034fc6cad084"
     },
     "bpta-hwc-self-rendering-layer-analysis": {
       "title": "自渲染图层未使用硬件合成问题分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-hwc-self-rendering-layer-analysis",
-      "hash": "cb6ca7bbfa44ab94fb060bc58e34a216d2746a9f3a14f8fc462cd2cd3f5d667e"
+      "hash": "e31ab607c121bdf991cba51ce2c706ae0f56087b4b8f2d2751b6bb3b26e4e927"
     },
     "bpta-image-to-video-synthesis": {
       "title": "图片合成视频开发实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-image-to-video-synthesis",
-      "hash": "54bf37dbde6a994f6c015311764bb07211c88ce8f7997acc830d12d805c20d2c"
+      "hash": "cc94aa0462616763667e475f806d43259a62fd90b57eeadce1f2fdb7398640cf"
     },
     "bpta-image-white-lump-solution": {
       "title": "Image白块解决方案",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-image-white-lump-solution",
-      "hash": "82a0ac7cf9b8fe1072920165fdc2af8abdd9bc580e8840076c232184622b8601"
+      "hash": "ab56e984944c425007a9de8102bf45e7f44385be8a36ea4a113d3da2fad80ee6"
     },
     "bpta-immersive-reading": {
       "title": "新闻小说应用沉浸阅读开发实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-immersive-reading",
-      "hash": "6b1665b0c483bd27539ba02662333d34ad0b43a90b46f7fd3af2d842108cf636"
+      "hash": "2ef140b62ba3eea11f95c78eb5c95d9ea8e0487177d1245615f9c7bd38bd6a34"
     },
     "bpta-implement-timeline-based-on-canvas": {
       "title": "基于Canvas实现录像回放时间轴",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-implement-timeline-based-on-canvas",
-      "hash": "d1107ae3e629da1f457cf8ef046118e102bc87fc52c5e3972845e41cce72d2b7"
+      "hash": "252bc7a201b15600623e59763339a4a6fe020cd13d3ec14542261314fa2c6f55"
     },
     "bpta-improve-running-efficiency": {
       "title": "运行效率提高",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-improve-running-efficiency",
-      "hash": "43d886a3706801bd7a552c8bf86b45b8fd31c2f861f23116d990664d3c5d1e26"
+      "hash": "ba67ccf374adb3bbc3da2e9d657188a90da72b8ead825c2137a92f194f386f6a"
     },
     "bpta-improve_grid_performance": {
       "title": "Grid组件加载丢帧优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-improve_grid_performance",
-      "hash": "6082a2f06566f69d51e66de469337719578820866f0a37eb6eb1284d646789e7"
+      "hash": "1bc34c81e6e2b99f0fa3097b647d8d36ae55a3be9cbfe7daa219c71755185ca9"
     },
     "bpta-input-method-framework": {
       "title": "输入法",
@@ -17469,17 +17499,17 @@
     "bpta-intent-recommend-practice": {
       "title": "意图框架习惯推荐场景",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-intent-recommend-practice",
-      "hash": "af561ff511903871a9a0c774f06556e6009bfe6b45ffe403d330a9631e9d1494"
+      "hash": "e85683cb412f25cf1f20720eb6232cf29c03a99724f6ebe4aee2a8a44a913e00"
     },
     "bpta-io-performance-issue-localization": {
       "title": "文件IO性能问题定位指导",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-io-performance-issue-localization",
-      "hash": "b493d77c8f2830ac053ab1fcc1f9908a295d3d688e08dcfc80f2c746a491e6e6"
+      "hash": "39fa7163c18f83eb3c956175ba9f22af656f56b9fc10ead18efcec586be14983"
     },
     "bpta-js-leak-watcher": {
       "title": "JsLeakWatcher开发实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-js-leak-watcher",
-      "hash": "62585cc9bbd13f0dbe3c8ac8370ce8ce6aca93b9782af3132a0e14bb299058f5"
+      "hash": "9e8448f4bdc3025c967a221f9bdf871cef9064f89f8b4962fd731a9f022b3911"
     },
     "bpta-jsvm-oom-fault-mode-description": {
       "title": "JSVM OOM故障模式说明",
@@ -17489,67 +17519,67 @@
     "bpta-jsvm-oom-js-object-held-by-js-object": {
       "title": "JS对象长期被JS持有导致内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-jsvm-oom-js-object-held-by-js-object",
-      "hash": "6fc3e95679b57599d7a97afb91e809e505b4951e336cd53f349d33d7fdef0841"
+      "hash": "010fd427101c465a22548bc633114b1a2f2896bd004bd8a6523c14bcd15f684e"
     },
     "bpta-jsvm-oom-js-object-held-by-native": {
       "title": "JS对象被Native持有导致内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-jsvm-oom-js-object-held-by-native",
-      "hash": "daf16dcc04d5b46bb28dce29867067466ddcc6d8fbcec00038b5bc9fd243c683"
+      "hash": "b11f59aa9d679f21736343a2e248a74c67049336bdb49d091b5b22aff8b3300e"
     },
     "bpta-karaoke-singing": {
       "title": "K歌解决方案",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-karaoke-singing",
-      "hash": "1f0f9a10273398ff53e52230eacd505e41f5817f5d79e497062347ab77acb0d2"
+      "hash": "ad2e8533adca1b27d0ee43873d3a3d157541cbe32f97c2281b7cbc066f93424e"
     },
     "bpta-kernel-memory-analysis": {
       "title": "分析内核态内存",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-kernel-memory-analysis",
-      "hash": "086933378837915e40fd7cad90ef4f0550b2785f75f21d678fdeb5269573a0dc"
+      "hash": "f2523be62480de4dcddb32c1eda5e52dfe5d7cfad4bea04d75ac523d64cc411e"
     },
     "bpta-keyboard-layout-adapt": {
       "title": "软键盘布局适配",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-keyboard-layout-adapt",
-      "hash": "7d0c0a3f475300ef4468064db5442ebd358109ffe7745a367402a585f42da75f"
+      "hash": "8e2f75fe16491d35319b583acd163ff484d75e22f6a87feeda0f505ec8624037"
     },
     "bpta-landscape-and-portrait-development": {
       "title": "视频类应用横竖屏切换",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-landscape-and-portrait-development",
-      "hash": "ad0aa314cb1cf9dafc84062f4517e7c08250ca93cceab475746b659760753bca"
+      "hash": "a95bc4d5147f937bef3668da4c5a6bed8a859d783c921d60a4d638f76cd6fc3a"
     },
     "bpta-layered-architecture-design": {
       "title": "分层架构设计",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-layered-architecture-design",
-      "hash": "68aa2125b81cb42ad3fa3c7c16ead463b462016ed42c956364a13e3ebc540ee9"
+      "hash": "455dab635ab15239b4335d1a99acb965e35d089895ecc93ea9b073716829d86f"
     },
     "bpta-lazyforeach-optimization": {
       "title": "懒加载优化性能",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-lazyforeach-optimization",
-      "hash": "e020133e14d19f37159776c8341882b15ded2bb0e893d27d4b1d2a89f0e7d211"
+      "hash": "c3b120a82b3dd8fae78f037ea8cc76c8297fd369cd4c6abc81da8351588ba696"
     },
     "bpta-link-between-apps-overview": {
       "title": "应用间跳转实践概览",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-link-between-apps-overview",
-      "hash": "cfce79fe6e8e4edca6c85adb754a34175e97c4e045d83f7346876c80a80107e2"
+      "hash": "d23c8ab368280e3a6f4404dd28295029beaf6b12ae095d3ee8aa628a6deff41e"
     },
     "bpta-list-based-on-scrollcomponents": {
       "title": "基于ScrollComponents实现长列表",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-list-based-on-scrollcomponents",
-      "hash": "e9287449e5124bcc8890022ef7399a35e1f24186472ac65da53bc809dd5b5919"
+      "hash": "7a7feceff84155b31a3735c3e630697f4a3ecc5b78b9011e592982d9fcbf78a0"
     },
     "bpta-lite-wearable-guide": {
       "title": "轻量级智能穿戴应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-lite-wearable-guide",
-      "hash": "8d2b1d397c700aeb7424c368fb366c20976bce1b5805f47620f4b3af077d567e"
+      "hash": "92d5cd662c4c9fd8bb459a8fccd7c7b36e7f4566581c1630ebc880c152385922"
     },
     "bpta-live-form-development-practice": {
       "title": "互动卡片",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-live-form-development-practice",
-      "hash": "60daeffd0781826560cbe45b9db3533aa0d081caa6be37599db0977bb7df88fa"
+      "hash": "1bb075e78a66b4c991ef372b12f2fec3982889ae5b125d4f3094a4ebf37ac3cf"
     },
     "bpta-live-streaming-optimization": {
       "title": "弱网直播优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-live-streaming-optimization",
-      "hash": "a278927645adfc58e74d8a19515c0669f4872a78a41376742f17e0c13bbbdbd7"
+      "hash": "9d18ac3cc6ad3e80181fcffb351456d7a3d8734982a065a75f8c3564d3b70da5"
     },
     "bpta-local-file": {
       "title": "数据和文件",
@@ -17559,17 +17589,17 @@
     "bpta-local-file-and-data-multithreaded-io": {
       "title": "多线程操作密集型关系型数据库和文件读写",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-local-file-and-data-multithreaded-io",
-      "hash": "7368fb3d9d608cd448f3e8a4b47167862e06b2eec015159d0ddac18c0c4f93e4"
+      "hash": "e65347c1b4bb6547a161ba0d62639bd4136bfee3bf488637938964ff8cf53075"
     },
     "bpta-locate-application-crashes": {
       "title": "开发态快速定位应用崩溃",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-locate-application-crashes",
-      "hash": "f4dad6e06aa2fa9882ad003fd9599e3db79ed73ce62f608b9d7814340d973358"
+      "hash": "18bcf696a4ee877f3dcd3af47904b77fbe13e4f44fba9642029d7a8953296a70"
     },
     "bpta-lock-screen-immersive-live-window": {
       "title": "锁屏沉浸实况窗",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-lock-screen-immersive-live-window",
-      "hash": "c35c988e556ea29971cbd996dd106fdb9086b160f7c337b9d8987d13fc713bc5"
+      "hash": "421ab48544c11434eb51f848a33375556d0cb9bae06b2fd24cf289f4d32bceba"
     },
     "bpta-low-power-consumption-of-background-tasks": {
       "title": "后台任务低功耗",
@@ -17584,47 +17614,47 @@
     "bpta-low-power-design-in-dark-mode": {
       "title": "省电和深色模式下低功耗设计",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-low-power-design-in-dark-mode",
-      "hash": "663df34004dbd2c5b4d538209fe1c3ee5f46cd199792a1bc3641305254ecd7f1"
+      "hash": "5e70fa6bda12f8bdb72d581ecd20f560b1ba05976fda5f30c6f768eeb069a5c7"
     },
     "bpta-ltpo-description": {
       "title": "基于LTPO的低功耗设计",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-ltpo-description",
-      "hash": "0001a7955f97116166604caa854d6e553c2467b84c0a40df910f43b171ff7205"
+      "hash": "ded566c2c3d6b358d8e032014990ac4e030e599cf4178a26aafc42acecdba37c"
     },
     "bpta-maleoon-gpu-best-practices": {
       "title": "马良GPU渲染优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-maleoon-gpu-best-practices",
-      "hash": "b645c6e98e172f76b2d2f1628fda20e51b46e77232a68c83007858a0493cf1c1"
+      "hash": "d9654fb9f7fadf0aa1646da8d902a2f45a53cf9341d2c791f756e10e704dc5d1"
     },
     "bpta-malloc-dispatch-table": {
       "title": "内存泄漏定制能力开放使用指导",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-malloc-dispatch-table",
-      "hash": "4f90c5bf3735ad14b0ae4da8bdf5bfb1e01f97b93ac28aaee5d204e876c16cc7"
+      "hash": "e2118754f17a5842ec7da82e1908ca5debb0ae4bd88a4a6c87a4abb734ab235a"
     },
     "bpta-managing-audio-input-devices": {
       "title": "管理音频输入设备开发实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-managing-audio-input-devices",
-      "hash": "e10aabf3fd044a343127cdacf94a4172c9b7c0b9f316702fa27fada26bd998c1"
+      "hash": "e30f1d4e24bbe7b6c3584899add8971c036cd233d9faf34617ee72afeeef5efa"
     },
     "bpta-managing-audio-output-devices": {
       "title": "管理音频输出设备开发实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-managing-audio-output-devices",
-      "hash": "78862fcf64032ea03dce0ff650205afb6d7fd0bc2bcef487151efd37cc08666d"
+      "hash": "cf3060b63a4cfb48c8dcf94e28b6198d25d4f986b1d9d2f697b2b13625285fb5"
     },
     "bpta-mate-book-fold": {
       "title": "折叠电脑应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-mate-book-fold",
-      "hash": "10b0c2b868e89383a3b33ede0a391a3e21e152950f9fd82b7b504332e4d2a633"
+      "hash": "22c276153bdf6362bf2df2f93176a97e17a39c847ccf5cc2638a971bfb82d022"
     },
     "bpta-matetv-guide": {
       "title": "智慧屏应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-matetv-guide",
-      "hash": "6ac4796f834f0ab7ce24ef9c42e6c8aeaac7e5a3cd543f2b16be78475e2a5312"
+      "hash": "96eff8ddf2b1b82ab06c998fa9e3d3c9dc27c9226b6079e0a784979ea958fde1"
     },
     "bpta-matext-guide": {
       "title": "三折叠应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-matext-guide",
-      "hash": "275511d4fc6eccfe51909aa9397c42e165defdbdeeca13eee023cf86bde66002"
+      "hash": "797bb8c36eca2c6b27d2fbcdff63c4a88390173439f5101fef7f11c30674102f"
     },
     "bpta-mem-leak-detection-overview": {
       "title": "内存泄漏类问题检测方法概述",
@@ -17634,22 +17664,27 @@
     "bpta-memory-anti-regression": {
       "title": "分析内存劣化问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-memory-anti-regression",
-      "hash": "dc4511335844ddf90d92f8d5c89dacc10fc89b23f86713adb66290293af6f579"
+      "hash": "d3aab33aa0b509259441c527606a9cc65cd0a28f110bfef148caf5ffd9ad6fea"
     },
     "bpta-memory-basic-knowledge": {
       "title": "内存基础知识",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-memory-basic-knowledge",
-      "hash": "6100222a5cacc347150591d681785b572750132ceae498f33027439d1362d68c"
+      "hash": "c2424d80e03e7bbf7a0a8ef47d413ef78afb2bd2978911e3dd9ca5765509749f"
     },
     "bpta-memory-optimization": {
       "title": "应用内存占用优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-memory-optimization",
-      "hash": "1fb0845dbf11afb67b2ea0c1cd2c774f06bb5c85a3ea5b82432190bee112d0bc"
+      "hash": "58196d5c4e29ff3c3febaaf1d2c1db7876817768c91755d5ab9f05a08ed9d8a1"
     },
     "bpta-modular-design": {
       "title": "模块化设计",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-modular-design",
-      "hash": "7cac821e774638d5593ee635a444dd9dfd70c012fe00b8e15876b9830571cb0a"
+      "hash": "b5692c9bcc9cbd8aee1c195f5c20fee3b4c7083a5098e6021f8c813589a75acd"
+    },
+    "bpta-modules-on-demand-loading": {
+      "title": "应用按需加载方案",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-modules-on-demand-loading",
+      "hash": "d47e998c003490b65ed8295bb82822a4794b7ca3f155e1f950fd096a6b0c52d3"
     },
     "bpta-multi-device": {
       "title": "多设备功能开发",
@@ -17664,17 +17699,17 @@
     "bpta-multi-device-adaptive-layout": {
       "title": "自适应布局",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout",
-      "hash": "fec632710d37903c77ecb4945dedd92ea39653d01abdbf3d05367757600bd7b9"
+      "hash": "e16793262964cec0baa7e4f46e26a15fec3ca68549bcfb87e163740c197a82eb"
     },
     "bpta-multi-device-ai-adaptation": {
       "title": "AI辅助多设备应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-ai-adaptation",
-      "hash": "480d918933c8e56355940f3ae4a5e8feec86313fe246c4ff9ddacc21aba8c979"
+      "hash": "026059e6305e0a3d422a35a8008ac1dfbb698cd498d1a96e09bbe5bd9cbdfbbf"
     },
     "bpta-multi-device-camera": {
       "title": "相机硬件差异",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-camera",
-      "hash": "90e839923eb5c628cd8408605eb1308971fa51154c163380eb5c3eb1346e7414"
+      "hash": "99ddcb3057ea4b6989052866a698486aef813d3d2daf3c81348e7ead71d5c70d"
     },
     "bpta-multi-device-collaboration": {
       "title": "多端协同",
@@ -17684,17 +17719,17 @@
     "bpta-multi-device-component-layout": {
       "title": "组件布局场景",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-component-layout",
-      "hash": "dbeacbcedf7bd745f8027c96df0f9e9eec11c25e654a29330ef9884772895572"
+      "hash": "3057914c63e88a245c93256ad54b226c1898e54ebc53667634300b95cf7e51bb"
     },
     "bpta-multi-device-design-principles": {
       "title": "多设备体验设计",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-design-principles",
-      "hash": "d426c2a93e2336fbb302bf021078b4568d86c26f9985ce52e96884cd899164e0"
+      "hash": "50443132bcc732fbb987611e75b1e3c7bddf200d3f72b3fd90f858aa9b74db1d"
     },
     "bpta-multi-device-function": {
       "title": "多设备功能开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-function",
-      "hash": "1feb1e1ec5b5e5a7f7a2f0f267909efffc92015b64d9de91cb22bfec2cf4ee8b"
+      "hash": "a9403ac789d664b76c98cbf6ac2f9e43df23080c41a5223a91d65d12cd0e6272"
     },
     "bpta-multi-device-hardware": {
       "title": "特殊界面布局场景",
@@ -17704,7 +17739,7 @@
     "bpta-multi-device-ide": {
       "title": "多设备工程部署与发布",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-ide",
-      "hash": "15ada750ab7481f1e029aff6a719a308faf3c52090a6f7247ec60b7bc69440c6"
+      "hash": "6a0621a446f74e38856c12f0d1cd493fc8b35767db35fa79661c69fb4c17898e"
     },
     "bpta-multi-device-interaction": {
       "title": "多设备交互",
@@ -17714,12 +17749,12 @@
     "bpta-multi-device-layout-overview": {
       "title": "布局概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-layout-overview",
-      "hash": "c28ec5c843391d90db70e242e3a4ca564a91840922a6aa9655e6826977b39e65"
+      "hash": "ddbdb7f670a9e79400b30f869a73fb7e34f42ca884c631973655446c1bc6b142"
     },
     "bpta-multi-device-overview": {
       "title": "一次开发，多端部署概览",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview",
-      "hash": "7ce607dca94189ac1504b3727c277863113dfa27b666b9946d898fa48af7b11c"
+      "hash": "f8666d0b50c12a450575ae3c5411fffa69d111b091a4e998324394010e7f805c"
     },
     "bpta-multi-device-page": {
       "title": "多设备界面开发",
@@ -17729,12 +17764,12 @@
     "bpta-multi-device-page-layout": {
       "title": "页面布局场景",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-page-layout",
-      "hash": "71acfb7f9c50e0a79f3f429db3ac4fff3eb309cc68b02414b6d936295e745ea4"
+      "hash": "3f08aa487bdb9e51f74706862dd366155f076dbea3f6634badf5439008616280"
     },
     "bpta-multi-device-resource": {
       "title": "多设备资源文件",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-resource",
-      "hash": "ca45f8080feae9cf6519d1799cacf3f9c526690f9dc1a58636986d02247e316c"
+      "hash": "13c49776bf1248fb032882a13dd0a2138fe23ffd10a1cc797d2bf8ba6c983575"
     },
     "bpta-multi-device-responsive": {
       "title": "界面布局响应式变化",
@@ -17744,17 +17779,17 @@
     "bpta-multi-device-responsive-layout": {
       "title": "响应式布局",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout",
-      "hash": "7e6db90894c9f3c2677a32e5e78dca18cfbf49f1ca5cdd74e08f1f72d3977591"
+      "hash": "d1d9df2b0ba57d3304ea01e0ef02dedddb5e7118c2c463865c97a778616294c2"
     },
     "bpta-multi-device-screen-diff": {
       "title": "多设备适配屏幕差异",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-diff",
-      "hash": "2c356256a10174f12865f936644186a42b10a3d93dc19355e81e65ae05356765"
+      "hash": "3633d373460d8b859d4969039d38607c4445a7fd260afb0baf089828b590b754"
     },
     "bpta-multi-device-screen-layout": {
       "title": "屏幕类型布局场景",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-layout",
-      "hash": "023fc30638d84d71a859519728415c1aa55d152904dea41946b6da66048de597"
+      "hash": "5013b5120485f7e9b7aca2c548126a70c55237b0afaa15a31ebdbac7f39adbd4"
     },
     "bpta-multi-device-start": {
       "title": "从一个例子开始",
@@ -17764,7 +17799,7 @@
     "bpta-multi-device-ui-development": {
       "title": "多设备界面开发案例",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-ui-development",
-      "hash": "839af3459ff7f4a9457cd5c30d31488be2e90112ea35845bb83aa648f6960ee7"
+      "hash": "3ea9ef41ccada039b9d76ae23c1914a94df3b8fae35a4b634a684f7144e0842b"
     },
     "bpta-multi-device-window": {
       "title": "多设备窗口形态",
@@ -17774,102 +17809,102 @@
     "bpta-multi-device-window-direction": {
       "title": "窗口方向",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-direction",
-      "hash": "6160589b252113818f0b2b979cfa32b69895fb33a13066936bbaa266197d69a0"
+      "hash": "d4b266f7e5a8eee900e89dd0a3e8b55b882f021d61a38cf7429ced48bfaeaa0e"
     },
     "bpta-multi-device-window-immersive": {
       "title": "窗口沉浸式",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive",
-      "hash": "7dfae26cdf04793dc729d46aa20a98544694019a5a44e8eefbd35af6e44981c3"
+      "hash": "02963ab6ea64bb62b353453e5c7f9088e8a54ec49683373162b3ff193ff753c2"
     },
     "bpta-multi-device-window-mode": {
       "title": "窗口模式",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode",
-      "hash": "892cfd2b72672620f25a574780fe8d5c6a4d45e3c88b6701e3bc17ce8d15cbc8"
+      "hash": "d5a0de56288376d455510e1663f5afa2feb196fb41056cc2da92866b171e300a"
+    },
+    "bpta-multi-game": {
+      "title": "多设备游戏界面",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-game",
+      "hash": "0666c8f50432a69bc7b0cb1b66fd3d01c251ae3fc80f61bfb67f4f10f5909c5d"
     },
     "bpta-multi-interaction": {
       "title": "多设备交互",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction",
-      "hash": "06be551d0903dc5577e50904911bc315a4039248bb3bb929d88618fc615c7b81"
+      "hash": "86c0db89fc1f053c5a082804bc5e646404409be2722c5b0d916a79d961a568ba"
     },
     "bpta-multi-mobile-payment": {
       "title": "多设备移动支付界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-mobile-payment",
-      "hash": "bf6356f011dd9c964df1d98e5f1b5f543c82a10c7e453a25431fb830578f234b"
+      "hash": "7f6f478f30ec818b8b70915eba9206cd68b3f6fa1bb72f6fbc40eecafa8800d7"
     },
     "bpta-multi-music-app-overview": {
       "title": "多设备音乐界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-music-app-overview",
-      "hash": "11b91ca4bb6b67b88fb238d6107341fb07aad888069e1d8189eabcd6706ee6ff"
+      "hash": "1c30b1674c8d4288b5e777654909fa61af3e6e3091631e2deac7029a8361f723"
     },
     "bpta-multi-settings-application-page": {
       "title": "多设备设置界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-settings-application-page",
-      "hash": "ed897a7f637e2cc4502c59de73c7612073db2966dd1eadac1a7aca979f496c2a"
+      "hash": "e97d093a8a6df7d4e9986dc8caf5e459798e7fa6931389d38daaebe981f43264"
     },
     "bpta-multi-tab-practice": {
       "title": "常见导航样式案例",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-multi-tab-practice",
-      "hash": "c5def5686ab76dbd5e288b3f50948bf8b363a03bd8c484faeacef3fe41afbcf1"
+      "hash": "da25523ece6e492ce2b51829d5ea68dccb1bea8c70d09fc0a292ec1c6d53d62e"
     },
     "bpta-multi-target": {
       "title": "多目标产物构建",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-engineering-tools/bpta-multi-target",
-      "hash": "fa9e57ffed6f0cc3664b7505a8126f8eb5069705ef1cc36be1c710d6a0d06224"
+      "hash": "5fcb85a9edb91716d707b71d14974bc2ae63b2198de971067ef4a61f032ce403"
     },
     "bpta-multi-window": {
       "title": "多窗",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-multi-window",
       "hash": "a0859f273d771ab7cd5db78fdf2d256897ccc08b5b1f9209f21ad7aa32e3cc85"
     },
-    "bpta-multi_game": {
-      "title": "多设备游戏界面",
-      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi_game",
-      "hash": "fbf0e3dca397ae50beb6a498a007c3899f2465dc1685abc574b60b4007f8091f"
-    },
     "bpta-music-playback-scenarios": {
       "title": "音乐播放场景低功耗规则",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-music-playback-scenarios",
-      "hash": "851b9a469de8efd7b9938c32269913cf5b80073534065994d7fca2005b13ea70"
+      "hash": "6e901360677fed6e13bb9cf0c1b72c1adcd0333683f795fe4f3999a72ec8cb85"
     },
     "bpta-native-leak-in-develop": {
       "title": "开发态快速定位Native泄漏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-native-leak-in-develop",
-      "hash": "bac3a731a483e57f0ce52708830b4cda1649797ee8ae650f2055e65306e9b8ec"
+      "hash": "ab9dccd0029a38867a8433b4501e40a924c63670a53d0b3e2d391b868cc3b01c"
     },
     "bpta-native-leak-in-operation": {
       "title": "运维态高效处理Native泄漏",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-native-leak-in-operation",
-      "hash": "e467fa4795f189a5e48636d62688538c0f0d199fb4f3ae6ad01730f8b3664448"
+      "hash": "7b4435746143f4baebbf5f4bd368ff04e38aa4d02a6c0ede2715cf7efa897142"
     },
     "bpta-native-memory-analysis": {
       "title": "分析native内存",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-native-memory-analysis",
-      "hash": "759523f89b7a4342aa0986cddb0075c6012a22f82f3f8270bee5926a1324e55f"
+      "hash": "980946266ab23bba2aa00b38c4d0fab3940e198af821d3fee30031acf5368d13"
     },
     "bpta-navigation-scenarios": {
       "title": "导航定位场景低功耗规则",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-navigation-scenarios",
-      "hash": "df78c5d53a3039412b773bece76ac1595ce3a4764368bba5f9c05b02cbc31d04"
+      "hash": "64c556d22d6a4e58afac864c310ce43f0e87176ea422a795dcb2fc29b78de0a0"
     },
     "bpta-network-performance-issue-localization": {
       "title": "网络性能问题定位指导",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-network-performance-issue-localization",
-      "hash": "b13550d6d86c1897eb9f6929498dccf48f22943a1d7eea7c03b60e19e96c6970"
+      "hash": "6cab3fee16486f5c2b29d63223ffbc40854945826cc681cfd4f07658440f8979"
     },
     "bpta-network-resources": {
       "title": "网络资源低功耗建议",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-network-resources",
       "hash": "fd6829ac41ed0cc9749f8ffb2b14f0d807b811146fb38786a0d9cf914156ec00"
     },
+    "bpta-news-homepage": {
+      "title": "首页信息流体验优化",
+      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-news-homepage",
+      "hash": "905f9c7c56c2ca4f06cfed46ed94fe20dcab912b1fdbba8f95b7b4edf5955360"
+    },
     "bpta-news-reading": {
       "title": "新闻阅读",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-news-reading",
-      "hash": "41ebd13f5213c32794d2d85982a92495a1519ac66f772803af4d9766d041049a"
-    },
-    "bpta-news_homepage": {
-      "title": "首页信息流体验优化",
-      "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-news_homepage",
-      "hash": "b7782f174cc23e2acda612c2f5fad8f422e1eb2a8f6c5661ca400071ea18cc74"
+      "hash": "b8e5d458df6f53e045920fdd61c1aa5b097ddff811fb28ff599db58d0bdacbf8"
     },
     "bpta-object-serialization-performance": {
       "title": "对象序列化性能优化",
@@ -17879,7 +17914,7 @@
     "bpta-optimization-overview": {
       "title": "性能分析简介",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-overview",
-      "hash": "13e89303ff314173d26ff19a3c7afc23ba87a539c0db87612fdee28ed70edf1e"
+      "hash": "cbed143f1d5d924c6913a0ec38652f56b01a88f657688e7e787bde373903b95a"
     },
     "bpta-optimization-tool-practice": {
       "title": "性能分析",
@@ -17889,7 +17924,7 @@
     "bpta-overview-of-arkts-memory-leaks-overview": {
       "title": "ArkTS内存泄漏故障模式概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkts-memory-leaks-overview",
-      "hash": "7069b3c1a9233e500293ca6e880bd8721dec1c69a3cd3e5f54246f02cb555ff0"
+      "hash": "f9dcf8ef6a5ee886b523fd650c73fb3e1a06df1cb3c32642e5a46645e02d3838"
     },
     "bpta-overview-of-arkweb-oom-fault-modes": {
       "title": "ArkWeb V8 OOM故障模式概述",
@@ -17909,12 +17944,12 @@
     "bpta-pad-guide": {
       "title": "平板应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-pad-guide",
-      "hash": "da3fbaf10e80f79a51793560303a22380adb51b29ddc85ce0b85f8b75abee9fe"
+      "hash": "65dbd3727359577721933a3144157901218391071dcfc349197bebf99571d877"
     },
     "bpta-page-brightness-settings": {
       "title": "页面亮度设置",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-page-brightness-settings",
-      "hash": "341f3be7167d8c13aba42cda32c3849210aff5809f9cd14ba12f408f215fb9fd"
+      "hash": "0b62748637279882d17b39308018760a5c8eb026000f6c7b2c9dc8a7a917deb4"
     },
     "bpta-pc": {
       "title": "电脑",
@@ -17924,22 +17959,22 @@
     "bpta-pc-guide": {
       "title": "电脑应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-pc-guide",
-      "hash": "3e4db82f47d775421ccca9905a25c4b439ed2ce45ad6437881a365f6916b9a8c"
+      "hash": "8bcdc1ffbd58e074752c4b6d1abe952aef99437f88ac1421b0e5c578527821e0"
     },
     "bpta-perceived-smoothness": {
       "title": "感知流畅优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-perceived-smoothness",
-      "hash": "3805aa92fc671d884795ce553804ffa85c7064ff1585b5b5550aa80919054813"
+      "hash": "f05dbbefa59a62bd79120ced14fbee2cbda4c4977ecdb12582c5ce49d2da00d3"
     },
     "bpta-performance-detection": {
       "title": "开发态性能检测",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-detection",
-      "hash": "611e838efab4bfbb1ba7b4f6b608a030e568ba6146a8f28c92c19505c52bde8f"
+      "hash": "b846a8e742999d39c2b17537221b586ef082ea7c185320e9a2142192b6e426f8"
     },
     "bpta-performance-guide-reading": {
       "title": "性能概览",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-performance-guide-reading",
-      "hash": "e0b0729e0af2dbeec9c8b9ec9c5047e357b96852cc52d3fd0575491bb773df16"
+      "hash": "3a5b43c71b47625b297b78bbe1df44d52d886ec01186c70686ce91511b509c55"
     },
     "bpta-performance-mainthread-consumption-detection": {
       "title": "主线程超时类问题检测方法",
@@ -17969,7 +18004,7 @@
     "bpta-permission-application": {
       "title": "应用权限申请",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application",
-      "hash": "38885eb46dcd17a63b77fac9f30a701ce34110b74971af0f12b94129f2d85d2b"
+      "hash": "c6fdcaa05c2257d29dc7750c01619615bf89b3a1d0e5db9b49946c5b59e699f4"
     },
     "bpta-permission-timeout-analysis": {
       "title": "分析任务执行超时问题",
@@ -17989,52 +18024,52 @@
     "bpta-picture-preview": {
       "title": "图片预览器",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-picture-preview",
-      "hash": "b14fc63759fcc901abbc9e2d255e1cd8d160973107a080f0041930eac19e1738"
+      "hash": "51e37008f67bf92a645879a20a5056d3c06fdf5c3bef6e6be09cc7dd280532d3"
     },
     "bpta-pixelmap-canvas-image-editing": {
       "title": "基于PixelMap与Canvas实现图片编辑",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-pixelmap-canvas-image-editing",
-      "hash": "b2d7f0adff491341d5e183466da68e58258cdaafeb791f8d2912959270ba2fa2"
+      "hash": "7c8c165733c9066701fc2f1f05460306dbb05b8222a500b29e51caf85e2857c7"
     },
     "bpta-pixelmap-image-editing": {
       "title": "基于PixelMap实现图片编辑",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-pixelmap-image-editing",
-      "hash": "9df3da4acfcbdec7812277d8f5669c5e338b40d5e6eca8d07027120708bd7b51"
+      "hash": "cc5cae83c8063921897ef617e37c91ad5a85b08b174b950183ba20ca237ec9bc"
     },
     "bpta-playing-formatted-audio-based-avplayer-arkts": {
       "title": "基于AVPlayer播放格式化音频（ArkTS）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-formatted-audio-based-avplayer-arkts",
-      "hash": "39c7531c121fba216463992835ea378c62275a66aa62c4fb7d9aad3b50c140d1"
+      "hash": "84438cbf1c0c97ab7700e0f662cc19eeda162b60e8897de06c142a4459894a1b"
     },
     "bpta-playing-formatted-audio-based-avplayer-cpp": {
       "title": "基于AVPlayer播放格式化音频（C++）",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-formatted-audio-based-avplayer-cpp",
-      "hash": "50b434556112b70741b37b004ce853361f0b731433ded723c87414a5ba454362"
+      "hash": "ac0f7dd778ea205e67762c447d11fb8b94b9ed78b861c4cbb152b9cd7de9fbe2"
     },
     "bpta-playing-pcm-audio-based-audiorenderer": {
       "title": "基于AudioRenderer播放PCM音频",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-pcm-audio-based-audiorenderer",
-      "hash": "4e264a1a7c2e166116615280e3d6d2ef4f7502faa851957f88b05ffb4fee7a9f"
+      "hash": "7701b47b4a96a26d1915aa56eea059a8930613d53c98a0cb5d72ec24dd3a077a"
     },
     "bpta-playing-pcm-audio-based-ohaudio": {
       "title": "基于OHAudio播放PCM音频",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-pcm-audio-based-ohaudio",
-      "hash": "2af2ddb81a31cf42a7d450e288f2f78ba7820b53363246c9ac4cc598eeaa3373"
+      "hash": "c0cf64fda9ce57ad9a0a46d16eafb789fb2b905444c4e712b46ec2a9440791d9"
     },
     "bpta-playing-short-audio-based-soundpool": {
       "title": "基于SoundPool播放短音频",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-playing-short-audio-based-soundpool",
-      "hash": "c1574eb3c4e87e9a7bebf85babd70746513a12979c2e1126ca09282f17e4f311"
+      "hash": "0a2dd094421a5aebfbea0856f768616918bb4702df4faa6c79e59d0a02e0e3c6"
     },
     "bpta-positioning": {
       "title": "位置定位",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-positioning",
-      "hash": "901028c9eefb414d145b648f20b38cb61c919bd396170c0d4a5c3f5bcec40592"
+      "hash": "a498153991c2014074a95227c42ca1dde88335cd34f9e926a3b2b45283cf8d8c"
     },
     "bpta-power-basic-quality-test": {
       "title": "功耗基础质量测试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-power-basic-quality-test",
-      "hash": "25c4fa319cedf999eea8d3d55dbe316d93aec6fe1431f360495952df865f9767"
+      "hash": "a1ecfc69e1270a690f2c8472e0e3169506d688c0af74cc96e6322d25caf2d43a"
     },
     "bpta-power-consumption-analysis": {
       "title": "应用功耗检测",
@@ -18059,17 +18094,17 @@
     "bpta-power_overview": {
       "title": "功耗概览",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-power_overview",
-      "hash": "2a6a45926840f7dda3d1eeb079895cf6db515ba3027c97943e71b1075e32f08d"
+      "hash": "eb92e776fef26df8ccb498174094a70610b22d67eaa7a2d7a9a3303c54c47b00"
     },
     "bpta-pptimized-component-drawing": {
       "title": "组件绘制优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-pptimized-component-drawing",
-      "hash": "8fe20df2f4b71d258d878b795ce78d672a4aa308a73508027f1205d5bedeedfa"
+      "hash": "d2a21be703183bc933ae09b55f44eb239238502cf15d2def9995ed27cf9b8ac4"
     },
     "bpta-pre-connect": {
       "title": "冷启网络预建链",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-pre-connect",
-      "hash": "2f7491f68a64669724db0dcaf3ff1d4dbca2c6bc0a37584ca896a8a6dfcd1b8b"
+      "hash": "9091bf1e409b185fdf2c13b27595e466751f7a684b3197107cf0f523decdac30"
     },
     "bpta-preloading-resources": {
       "title": "资源提前加载",
@@ -18094,7 +18129,7 @@
     "bpta-purax-guide": {
       "title": "阔折叠/阔直板应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-purax-guide",
-      "hash": "e7f82300ff12b4eac3d43712e223203b37d222c2000167fbc026c40739702865"
+      "hash": "958077d1079b7b5b3176580234db7796269d1261293b4e60c687670ce11e73cc"
     },
     "bpta-quality-overview": {
       "title": "应用质量概览",
@@ -18104,7 +18139,7 @@
     "bpta-reader-page-flip": {
       "title": "阅读器翻页",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-reader-page-flip",
-      "hash": "3a61a67a15abe49cf4f4b2c9647d76045a81798b50b60361274ba4f1b2cea621"
+      "hash": "dd6b61d5752fb3ac4e509696501fc2fea333c09683bbcdb770be082fd6556007"
     },
     "bpta-reasonable-audio-playback-use": {
       "title": "后台音频播放合理使用",
@@ -18169,27 +18204,27 @@
     "bpta-redundancy-refresh-guide": {
       "title": "组件冗余刷新解决方案",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-redundancy-refresh-guide",
-      "hash": "c2d720b9e2be047066f8291643f0e1559dfe710174637dd6845ce7e7eec959a9"
+      "hash": "d32a18c9a24b5487c00b0bc04fb043ecc02195af8723e54fa48aaba70835e530"
     },
     "bpta-resource-and-storage-optimization": {
       "title": "资源与存储优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-resource-and-storage-optimization",
-      "hash": "95d10cb642fe4ab138ec58a28c1c39644c8ea86c86072066a2c4f76bd0c63a5f"
+      "hash": "0939965d55691b83674db68ab2735be25c4849917e677e637745272665094c30"
     },
     "bpta-retrieve-process-memory-info": {
       "title": "获取进程内存信息",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-retrieve-process-memory-info",
-      "hash": "24b7aeac9860aa7b9910f0ecdf488e2b24034e74eddc32dba7fa5bdeda7536c6"
+      "hash": "27e057abcb6459bdd7b386bdaf082635fa0449ee9c6e51594f8e716de17c20f8"
     },
     "bpta-rich-text-editor": {
       "title": "实现富文本编辑器",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-rich-text-editor",
-      "hash": "f3516b1f11f8f591e88f283d5a29d35fd9943acce6a28258a41ee83943e16d02"
+      "hash": "889cdfac34cf50bf448e3054b1131abea891e8e5951369bfd8ef824e881102f7"
     },
     "bpta-risk-control-engine": {
       "title": "星盾机密风控引擎",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-risk-control-engine",
-      "hash": "4e2014fbf19cfe1bb65798749ea16f9a69addfc5f65ec27b6f3f266b22b97014"
+      "hash": "4376969eb0f3cb1d7f344cadcc5b136b9eb5dcf22cd30121606e5c75993c5572"
     },
     "bpta-runtime-stability-analysis": {
       "title": "运维态稳定性分析概述",
@@ -18214,17 +18249,17 @@
     "bpta-scenario-stability-address-sanitizer": {
       "title": "地址越界类问题案例",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-address-sanitizer",
-      "hash": "3b036d6a99091fec7ae81d32cad8d0c3ad3b3305a05e96da47b163d17e9b9699"
+      "hash": "4a2c6229466c1013fa82ac9927f969c06678659218744dafd8ff7ef60e3f5b59"
     },
     "bpta-scenario-stability-app-freeze": {
       "title": "应用冻屏类问题案例",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-app-freeze",
-      "hash": "6e0dc51ab0638a6606529d3b1b6354196112753c83f225b2e5dbbc67171ff1da"
+      "hash": "c467d772ed64dbc6a6b063d9569e0561035811b5d1de2f01c97eff887ca6a38e"
     },
     "bpta-scenario-stability-cppcrash": {
       "title": "CppCrash类问题案例",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-cppcrash",
-      "hash": "d3375aeadcd0b0094f5ea4d299000ce35674b4cf78f4e69ddd26d52720d52c5b"
+      "hash": "a1c39330882d618fe3cdde235a72bfaa51ae02da3b4dbc29c4a3c96f4f7289d0"
     },
     "bpta-scenario-stability-exception-exit": {
       "title": "应用异常退出类问题案例",
@@ -18234,17 +18269,17 @@
     "bpta-scenario-stability-jscrash": {
       "title": "JS Crash类问题案例",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-jscrash",
-      "hash": "f3edb922ca3afc78c04689a543337921b5b19b6d40efc529e4758fdce9b98c95"
+      "hash": "4b5ef75f30ced91f23c96116b2389b81559875bfa277cb1d1c74d82fceb94f7d"
     },
     "bpta-scenario-stability-leak": {
       "title": "资源泄漏类问题案例",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-scenario-stability-leak",
-      "hash": "28c67812175476d1706f59464fe2d7db3508b99a0da6e82828d9a604abff33f1"
+      "hash": "192382b3c2bd759713f0194eddce2fa28b0c9a67f844e28d41d28f39b6ab7bbb"
     },
     "bpta-screen-flicker-solution": {
       "title": "应用闪屏解决方案",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-screen-flicker-solution",
-      "hash": "c08e7b22178165c95d5988bfb7b6c56af5e58d30e62f702ebe92126285a7bd45"
+      "hash": "196d5ee0636a37e60382c846058f911b0ae0146772528fe9bb2e75f915e66907"
     },
     "bpta-security": {
       "title": "安全",
@@ -18254,37 +18289,37 @@
     "bpta-shared-bicycle": {
       "title": "快捷骑行体验",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-shared-bicycle",
-      "hash": "ed881633c1822b31e4125009f53a57b03f58eb715b1e2b43ff723007c4772da1"
+      "hash": "561e531d16633d8f0244909612df5e727eb307ed4d28553e657c358d79977f6e"
     },
     "bpta-short-video-base-adaptivevideo": {
       "title": "全屏短视频缩放和沉浸",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-short-video-base-adaptivevideo",
-      "hash": "a6cca358d1f1916e81c2aa017f1a9c3b34436dc5e0378ac401c62b2c38ce676c"
+      "hash": "c8e5ba4de33f1a409b87dc35788c706000fbbc1b4b130f6db96fea869c92dca7"
     },
     "bpta-smart-reach": {
       "title": "智感握姿",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-smart-reach",
-      "hash": "cb3762b8ea811fa07f973ffbec0028ec7bf20a5a2f4fda4825dda0e4e759e4a2"
+      "hash": "66301d60160a657e77580306baac329e7d6395ea52ccb045312d132587ccc37a"
     },
     "bpta-smartwatch": {
       "title": "智能穿戴应用开发",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch",
-      "hash": "70598cc32b4bc3f7d54af3471e56622c628a0b59be33e362ccffde42f133b124"
+      "hash": "e866914452a6875afd180e2473814918ae0c77e26b08770fbf817393b51954f3"
     },
     "bpta-smartwatchnavigation": {
       "title": "智能穿戴导航协同",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-smartwatchnavigation",
-      "hash": "f35bbe2ef63e693ab604be16422402040c9f3b4f564a1d4bf0d8364373ea53ed"
+      "hash": "c5cf5cc77a2042a55a3878b6ad12768bf0f9051c81fb367e094fac56df4ffbb0"
     },
     "bpta-smooth-application-design": {
       "title": "性能体验设计",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-smooth-application-design",
-      "hash": "28df432258cf011c52621d57d3f018777ca57c9fcd35866b2f1f9f5f419014ed"
+      "hash": "c96df4070870853bbb077c9806e19edba636ace77e99774cc5674c1efbae98ee"
     },
     "bpta-smooth-switching": {
       "title": "在线短视频流畅切换",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-smooth-switching",
-      "hash": "0f261384c6066373ed4a2ce1ceb5801f45369bb6e3c04c2d6b0701a009315f12"
+      "hash": "56a51c4a8a17791223309db95ed3f2ed2dddd2adc45fbcbb1316e188d0ee7e38"
     },
     "bpta-social-communications": {
       "title": "社交通讯",
@@ -18299,12 +18334,12 @@
     "bpta-sound-quality-switching": {
       "title": "音质切换开发实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-sound-quality-switching",
-      "hash": "0c124b5b2d6b8a6d78fe58384f6c8d04f66078cf08fbc8d1d3c1ffa9098e43bd"
+      "hash": "ed9f984056e029919ee5021541b42880dcf7ee9ef877232e20ffa53298d449db"
     },
     "bpta-spatiality-immersive": {
       "title": "沉浸光感",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-spatiality-immersive",
-      "hash": "eb533be73d589efb63c4d0dde3342d38bfdd37b3ab845d582556350d4a7ff4b6"
+      "hash": "e27620f483ea611bc7f304c27efe730f691b25e42773593679e50989ee951fec"
     },
     "bpta-spatialization": {
       "title": "空间化",
@@ -18314,7 +18349,7 @@
     "bpta-stability-address-illegal-way": {
       "title": "地址越界类问题分析方法",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-illegal-way",
-      "hash": "e5698f956eb81b3281b203901157e6f2553f5574601fe328d970ae12d13d8734"
+      "hash": "0382113b6d16f36d5697f855428786682afbf3327b9ddca02207dc185f6a88a8"
     },
     "bpta-stability-address-sanitizer-category": {
       "title": "地址越界经典问题类型",
@@ -18324,7 +18359,7 @@
     "bpta-stability-address-sanitizer-faq": {
       "title": "适配常见问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-faq",
-      "hash": "b704d949a953f617ac690d483be6831272eac3c4b8e363891f1f6589e98c43c9"
+      "hash": "636813a96f8eb44ca23f140d38c7103651974478a78bcbf975a3483d1791d6bb"
     },
     "bpta-stability-address-sanitizer-opt": {
       "title": "地址越界类问题优化建议",
@@ -18339,7 +18374,7 @@
     "bpta-stability-address-sanitizer-principle": {
       "title": "地址越界检测工具原理",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-principle",
-      "hash": "63f9861a3507535bbfde9ac7e98ec687e309228908851063d5f83bc804a88594"
+      "hash": "b64f0630bdee662d947d6f164dbf0ee8407bf992980763bd9c85a9478bc11043"
     },
     "bpta-stability-analysis": {
       "title": "稳定性分析",
@@ -18359,7 +18394,7 @@
     "bpta-stability-anon-fault-mode": {
       "title": "匿名映射过大导致内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-anon-fault-mode",
-      "hash": "79414d2210c523861c525b7ebd7ef17d1d2715edd998f7c568594c24429023ff"
+      "hash": "826f7549051a93ab8e241dd2bb7cf7c22c6d37071a15e270327d34e9aa2f7bda"
     },
     "bpta-stability-app-analyzer": {
       "title": "应用体检",
@@ -18369,12 +18404,12 @@
     "bpta-stability-app-ashmemleak-fault-mode": {
       "title": "应用ASHMEM内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-ashmemleak-fault-mode",
-      "hash": "c6fa0a1866969897889ac3171292b6fa215d546b7bc73157d6260a96aa931b95"
+      "hash": "957b2219992fbe2e08248443ad76c6c04670f7d0d2b25e131fac894374f1c484"
     },
     "bpta-stability-app-crash-cpp-way": {
       "title": "CppCrash类问题分析方法",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way",
-      "hash": "672a8160cb806ef12755eb0cdc565b765f418a702f4e081810269aec671981cf"
+      "hash": "86a6f10ef445fb20ddc7e08eb4e86dbc87f5c80d0df82fa2bbfe5255a059d046"
     },
     "bpta-stability-app-crash-js-way": {
       "title": "JS Crash类问题分析方法",
@@ -18384,22 +18419,22 @@
     "bpta-stability-app-dmaleak-fault-mode": {
       "title": "应用DMA内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-dmaleak-fault-mode",
-      "hash": "118dede36688af7e745b9befc8b83773dabda8cc6bb7d3dca2d52b64de0ca63c"
+      "hash": "437a80aadfe3545075edf28312d3cde82b9ca7b761eaef726e30ae1b755fb3f7"
     },
     "bpta-stability-app-extpssleak-fault-mode": {
       "title": "应用泛PSS内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-extpssleak-fault-mode",
-      "hash": "fe6c8f28637a08a992088460c0baa012476f05a13918ff40c35d560309d20326"
+      "hash": "8cc4c7e0aa77b1eefa743db1787649772dd405dc93934de1e1363487a20698ef"
     },
     "bpta-stability-app-fdleak-fault-mode": {
       "title": "应用句柄泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-fdleak-fault-mode",
-      "hash": "6d079a4f7e5eb3ce3d99ec2b0f69357f1eb04ed0f18b8b27fd1ef25276275df7"
+      "hash": "2b0624ac2a53a59d0d00c7339d121f500afa4dac074819c082f00567b2184b94"
     },
     "bpta-stability-app-freeze-ark-runtime": {
       "title": "栈顶在方舟运行时的应用冻屏问题定位实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-ark-runtime",
-      "hash": "d54828b8c89cdbe73674c8e946efdfb43c7e54e2fd9d6af64deae757e43c9cc3"
+      "hash": "985772fd77a631ad353f633fe3ea142f57a3dcf2fdda023eb51534b534d83e37"
     },
     "bpta-stability-app-freeze-opt": {
       "title": "应用冻屏类问题优化建议",
@@ -18409,7 +18444,7 @@
     "bpta-stability-app-freeze-way": {
       "title": "应用冻屏问题排查方法",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-way",
-      "hash": "c7bee4499824ea5d846ac0f79e31186228c03fb5452d55c37fda763488d3c37b"
+      "hash": "ddb73342a181f95ace68f078f6fbf42f88971648945fc6fd315571b48a1330ca"
     },
     "bpta-stability-app-killed-way": {
       "title": "应用被查杀类问题分析方法",
@@ -18419,7 +18454,7 @@
     "bpta-stability-app-threadleak-fault-mode": {
       "title": "应用线程泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-threadleak-fault-mode",
-      "hash": "230bf140535da072ece310b884ed8e4e986505861daa3b9300ff5d4f99d74c71"
+      "hash": "e5cf168f0efba6e41ce24fa3447a13865704d6640dfa93b13f0834f5400306ac"
     },
     "bpta-stability-appfreeze-fault-detection-mechanism": {
       "title": "应用冻屏故障检测机制及规格说明",
@@ -18434,17 +18469,17 @@
     "bpta-stability-ark-exception-detection": {
       "title": "使用方舟异常信息增强检测",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ark-exception-detection",
-      "hash": "7f9d0f6aaf5b5fb9589812ed49055ce4149f1af219af9e1c8dd5733cbbb912aa"
+      "hash": "9d2fee081ca4fbaed33ac8e14894b928094881b730eea76449429b3b11c4d63b"
     },
     "bpta-stability-ark-runtime-detection": {
       "title": "方舟多线程检测",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ark-runtime-detection",
-      "hash": "be03fc99bb47a6a7f9ffe4df11e3d4922cb1c9230d33eb31daaf4dffd5d63dec"
+      "hash": "ecf649b45eddf612e5dbf26078de13eb909a7f2b80f35df71ed973d3d158a441"
     },
     "bpta-stability-asan-detection": {
       "title": "使用ASan检测内存错误",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection",
-      "hash": "8b6a0821b21b34f41de0bbb4abf8e4aefd2750e87edcbcfb176c0ef7762fad8e"
+      "hash": "8be648aff66a3ca6c1a17ee30928c0d3515e04d0e01d23858940823cba231302"
     },
     "bpta-stability-ashmemleak-fault-mode": {
       "title": "ASHMEM内存泄漏故障模式说明",
@@ -18454,12 +18489,12 @@
     "bpta-stability-ashmemleak-fault-mode-overreview": {
       "title": "ASHMEM内存泄漏故障模式概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ashmemleak-fault-mode-overreview",
-      "hash": "9d2753478fae7c0fb8d1ad91d76b5c8d154f4f47cdc13b71a4bedfc0841fff49"
+      "hash": "fcdbc3d1c07c3bd2aac69ca8d0a70cce0ff0d04d9318e4397efc44ff5ac1cf13"
     },
     "bpta-stability-association-fault-mode": {
       "title": "组合使用过大导致内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-association-fault-mode",
-      "hash": "8ff104e7904f77ba8fbb0cbfc4d37b294509ee0ca4eeb6862aad6deb9cfab45a"
+      "hash": "7d8d42c58019e11c0b65e36b0367911684fca9cc3bea1b0ed1efd528fb756f92"
     },
     "bpta-stability-coding-standard": {
       "title": "稳定性编码规范",
@@ -18469,7 +18504,7 @@
     "bpta-stability-coding-standard-api": {
       "title": "易错API的使用规范",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-coding-standard-api",
-      "hash": "243f092da7a49f7e19f8848a6a435c83797b0477a97f0b8f8ef74c9b72d8c06e"
+      "hash": "5b7d4783c1cae075d90b0a9cd32f9b3002b636dc8209cfb3eb84449c0a23b399"
     },
     "bpta-stability-coding-standard-cpp": {
       "title": "C++编码规范",
@@ -18479,7 +18514,7 @@
     "bpta-stability-coding-standard-libuv": {
       "title": "libuv使用规范及案例",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-coding-standard-libuv",
-      "hash": "745be86d9bd81970e07051b1c0da92776377ad9449c6b5045b79e657d30e8cff"
+      "hash": "c18e2bfdf80d50f41dec3478ff9fe268e913935ea3f0253c2200a87a2c33d45c"
     },
     "bpta-stability-coding-standard-ndk-arkts": {
       "title": "NDK开发ArkTS侧编码规范",
@@ -18534,7 +18569,7 @@
     "bpta-stability-data-race-fault-mode": {
       "title": "数据竞争异常访问故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-data-race-fault-mode",
-      "hash": "0d9b6b1eac5792750f6fbac95328d785c4e7aaa07121a44007d455ae8a6b54da"
+      "hash": "6b9bf0f9d824b288913dbb43161baecf71aee8bdcb2063f592b9dbae11edc71c"
     },
     "bpta-stability-detection": {
       "title": "稳定性检测",
@@ -18544,7 +18579,7 @@
     "bpta-stability-deveco-testing": {
       "title": "使用DevEco Testing进行稳定性测试",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-deveco-testing",
-      "hash": "e0139158438a4db0941b7f02b4ec322a3c547328a06947db139ae7e8e37cdd55"
+      "hash": "81532c11c245285c2b9362c9cbbe26d630d23cd03458d50ecab7362ec15c8e56"
     },
     "bpta-stability-develop-detection": {
       "title": "开发态稳定性检测",
@@ -18559,7 +18594,7 @@
     "bpta-stability-dmaleak-fault-mode-overreview": {
       "title": "DMA内存泄漏故障模式概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview",
-      "hash": "0ce08ab07db991d8c168a1ca8bad1d9eb56799c325fbfa052d41b1624c1e880e"
+      "hash": "457084cf1fedd93b2cd57adf1b5a8ba970f7cd2dc2910226c0061c1c407b557a"
     },
     "bpta-stability-exception-exit-opt": {
       "title": "应用异常退出类问题优化建议",
@@ -18584,7 +18619,7 @@
     "bpta-stability-fd-invalid-close-fault-mode": {
       "title": "文件句柄非法关闭故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-fd-invalid-close-fault-mode",
-      "hash": "86d555f000694b4776e1a57f7939036ae1ddaa07ae3bfaa3a15513eef6e4c1e7"
+      "hash": "05bf0d26c0a61d4bbbdc06963e097e83160a5354c19ce3b12c64419231de6ebb"
     },
     "bpta-stability-fdleak-fault-mode": {
       "title": "句柄泄漏故障模式说明",
@@ -18594,7 +18629,7 @@
     "bpta-stability-fdleak-fault-mode-overreview": {
       "title": "句柄泄漏故障模式概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-fdleak-fault-mode-overreview",
-      "hash": "b6fc2d89e8d40d48ed76ba99f4ab4dc1d1fbc6c0fdf1afa2758eb33360440830"
+      "hash": "05144515cc84eaaa124f78363b0f58f944261fe8dbb58b78bf352099aa6d2508"
     },
     "bpta-stability-file-handle-detection": {
       "title": "文件句柄泄漏类问题检测方法",
@@ -18604,7 +18639,7 @@
     "bpta-stability-filepage-fault-mode": {
       "title": "文件映射过大导致内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-filepage-fault-mode",
-      "hash": "97194033bba47a990022f4b2bb4f8e5348605222659090cb73716c5b5fa36be5"
+      "hash": "a9042969f0034ffd460b655453225344e5f0c0de201d91b22f29a9741afe1cfa"
     },
     "bpta-stability-freeze-fault-mode": {
       "title": "应用冻屏故障模式说明",
@@ -18619,27 +18654,27 @@
     "bpta-stability-gpuleak-fault-mode-overreview": {
       "title": "GPU内存泄漏故障模式概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview",
-      "hash": "563481c07636c68bdb809494c1ee051257a14815e248b0b5a03abcbf047fbe75"
+      "hash": "e2a4e8c1f38d58756d0a1e533cb8441b4bba75facfc976568d6f42c42a9bd90b"
     },
     "bpta-stability-gpuleak-self-rendering-fault-mode": {
       "title": "单应用自渲染GPU内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gpuleak-self-rendering-fault-mode",
-      "hash": "53445e01f9377d9250ba33f361d8729827247f74fc55d2b0d8d75e74b73f3481"
+      "hash": "bd541767acc7af7f060d8106535b9cb977a04f23351c5d619f6537ec3b572769"
     },
     "bpta-stability-gwpasan-detection": {
       "title": "使用GWP-ASan检测内存错误",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-gwpasan-detection",
-      "hash": "84a7face00b98e764eee9b508955ec49e894be5b8205ccda4cb4bc903eae251c"
+      "hash": "e03d66c07e9507bbe8fec686907c917919a8954b1dd97c1d84ab2bdca52e2f55"
     },
     "bpta-stability-hwasan-detection": {
       "title": "使用HWASan检测内存错误",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-hwasan-detection",
-      "hash": "2e48a56b6e1545efc0b820a0a3d159b5434edb2ad05f6fd6b03d1d175232dfe6"
+      "hash": "8a4a017d12f0292cd2714c1f0ee424b061364e62769976967e36df1dfac2e557"
     },
     "bpta-stability-ide-static-detection": {
       "title": "使用DevEco Studio静态检测编码规范",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ide-static-detection",
-      "hash": "9c5023192bc143f9b98ac8a30741ca39de870b83c8f2ee7f037528f1916b4a0a"
+      "hash": "5891c7fdc76fcb5737e04653d64a26f4036b524010d0f5010b1cb9a939957353"
     },
     "bpta-stability-js-crash-opt": {
       "title": "JS Crash类问题优化建议",
@@ -18649,7 +18684,7 @@
     "bpta-stability-js-memleak-detection": {
       "title": "JS内存泄漏问题检测方法",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-js-memleak-detection",
-      "hash": "3cd157bb51d70d309791e0884977417517eb2f7f448c148366699563dcc8500b"
+      "hash": "da269f6d2ab595da1979ac77207c0f2704b771829f3c3081c34a0030f3dbd166"
     },
     "bpta-stability-jscrash-fault-mode": {
       "title": "JS Crash故障模式说明",
@@ -18664,12 +18699,12 @@
     "bpta-stability-leak-opt": {
       "title": "资源泄漏类问题优化建议",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-opt",
-      "hash": "848eedd438013a6b01345e307c2aea177c17a6da6ae41dfc11081f81c1d06afc"
+      "hash": "87682eeff82b99dbd5a2374286b3f1220f1a1bf8857c8cb26a14cdf4391e628b"
     },
     "bpta-stability-leak-way": {
       "title": "其他资源泄漏问题分析方法",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way",
-      "hash": "6d7297735e3f3eaa9af1d51dc36d6ee11f6d8af9d3fe220fb781d2cf3e3c0de6"
+      "hash": "a3f4f4ad0baed45e19d3dd822d3495929c3b70e4848b93ba6b9fbc7ef0202b37"
     },
     "bpta-stability-log-standard": {
       "title": "日志打印规范",
@@ -18689,22 +18724,22 @@
     "bpta-stability-memleak-arkts-globalhandle-mode": {
       "title": "GlobalHandle类型内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-globalhandle-mode",
-      "hash": "8059a8e6fc0948e3bac407481d5b4e0c644cef8a59ccdeef00f1ba5068d9d6b3"
+      "hash": "f59636713e4530bb001073ae3ae0e8de38d54db6a8fa38c92f8e2a6e1f5a6b27"
     },
     "bpta-stability-memleak-arkts-huge-mode": {
       "title": "申请超大对象导致OOM故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-huge-mode",
-      "hash": "907f7dc6170372dddf4799ad64e7a802d235a489aeac89428d1b86ff5ec0b41d"
+      "hash": "d03b571d0b18d601d79e76f6e68683e2019b1080f5e0f121806aaf4f0ab23ee9"
     },
     "bpta-stability-memleak-arkts-localhandle-mode": {
       "title": "LocalHandle类型内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-localhandle-mode",
-      "hash": "982240edd2677cc40ff10cb8c2f633fcf0f37f9d385e7e3f5a53c25f019999a8"
+      "hash": "752404705b583c4a44d4e0bcddc1be0c27d1e60775ffe92ef16bf41fced91a57"
     },
     "bpta-stability-memleak-arkts-vmroot-mode": {
       "title": "VMRoot类型内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-vmroot-mode",
-      "hash": "61458b6d2fc2d19b206d4ea0a2d22636b3f9f4c48d8781c326383a77ce8d995a"
+      "hash": "861cac0fe76f70536f4720578b17ede45aaed40eae729caced117a57f428d050"
     },
     "bpta-stability-memleak-detection-overview": {
       "title": "内存泄漏类问题检测方法",
@@ -18719,32 +18754,32 @@
     "bpta-stability-memory-double-free-fault-mode": {
       "title": "内存重复释放故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memory-double-free-fault-mode",
-      "hash": "bcdb90cb95acf9e141998bc4b7a61fc56de49c58f081bbb2cef2eafb78a399d9"
+      "hash": "73b7c1515f10e660ce690d93c4db7ab333e60c35915adcaed6c15bbfb3d640b1"
     },
     "bpta-stability-memory-invalid-free-fault-mode": {
       "title": "内存释放地址异常故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memory-invalid-free-fault-mode",
-      "hash": "a02d9332c98ecaa6b56642e3aa98ea60b8aa65d919e7a399f841e1a5170c60fe"
+      "hash": "d792bb03b96908c6faf6148e87406a4e01cb991cbfa8d529e4a38fb961243e60"
     },
     "bpta-stability-memory-overflow-fault-mode": {
       "title": "内存越界访问故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memory-overflow-fault-mode",
-      "hash": "8051c1d6e6376dfa45336f83ff1392fcc98e49be4077a63100e8ef7222d149b1"
+      "hash": "4b4a3b2dd8ceb41c52d04c759c7c91478754850ac61637b914aeb5c31324454d"
     },
     "bpta-stability-memory-uaf-fault-mode": {
       "title": "内存释放后访问故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memory-uaf-fault-mode",
-      "hash": "9d57efb68a568091388bf7f28c2ffbbbcc936b11b7b2850afdc4fd16ecfbe3c4"
+      "hash": "e4212df7a177242a60531d4dc87f93da262e3c9c2894266d1dae26f91c82ce9b"
     },
     "bpta-stability-native-memleak-detection": {
       "title": "Native内存泄漏问题检测方法",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-native-memleak-detection",
-      "hash": "536c42096f96269115bf9164e5cd469d3e2bc17e53c1380cd723f29c14f22125"
+      "hash": "ad75afec0a62ab5baf713aebb0f10bffd7f9293d45448fec75428b991677383e"
     },
     "bpta-stability-nativeheap-fault-mode": {
       "title": "NativeHeap堆过大导致内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-nativeheap-fault-mode",
-      "hash": "179e6c709a46d95943ae478521bc7d398f83567e929654d9b51cfc81878346fe"
+      "hash": "fc0aade571fbdd2141f8fa473b1a7f86c85882453e187c7470e5d81be6363994"
     },
     "bpta-stability-operate": {
       "title": "稳定性运维",
@@ -18754,7 +18789,7 @@
     "bpta-stability-operate-apm": {
       "title": "APM能力建设",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-operate-apm",
-      "hash": "5afad80b089ad90888e08bfd835bea4fcb5cd3f1afe8a2ed9bf7b4469f58cea0"
+      "hash": "814ef492e3b985c0a3d06b8d188a34812f072a0cde7b0d4f796328b28e7e0054"
     },
     "bpta-stability-operate-app-event": {
       "title": "应用事件",
@@ -18774,7 +18809,7 @@
     "bpta-stability-overview": {
       "title": "稳定性概览",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-overview",
-      "hash": "5624fccce016654c50ec10a594523cb57e8b85d2b8d5333822cc21ebd98746d0"
+      "hash": "28f9f3388e5871c58e5e3901b0fbf6569e533613879c0ec4d908aff19b2304b3"
     },
     "bpta-stability-ram-detection": {
       "title": "地址越界类问题检测",
@@ -18789,7 +18824,7 @@
     "bpta-stability-rssleak-fault-mode-overreview": {
       "title": "RSS内存泄漏故障模式概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview",
-      "hash": "fe60dd5b0b31d151e034f309f94f7da7400bf836912d53768b2c39ffcc8f15ba"
+      "hash": "54520f66f941d57b02690c3b2e9959aa2454b7ef0646900878bc4d743ae7799c"
     },
     "bpta-stability-runtime-address-sanitizer-detection": {
       "title": "地址越界类问题检测方法",
@@ -18844,7 +18879,7 @@
     "bpta-stability-stack-fault-mode": {
       "title": "栈内存过大导致内存泄漏故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-stack-fault-mode",
-      "hash": "8cabdf54eeeed8b535a9a4f50031d59e54e6c1cf8f59f98b0db4c9e915956c35"
+      "hash": "bdb996e45685734651c429d59267e7ee490653210e30035377891c146f429b93"
     },
     "bpta-stability-testing": {
       "title": "稳定性测试",
@@ -18869,22 +18904,22 @@
     "bpta-stability-threadleak-fault-mode-overreview": {
       "title": "线程泄漏故障模式概述",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-threadleak-fault-mode-overreview",
-      "hash": "d07ef053619bdb51d47735c746faad51384f46b3099cfc50f66fc3c1c0eb8340"
+      "hash": "f3fbc0f1ad43cec6b07e9b16f58b0833f9e5b1900c58f1f302aef3c7177a0b05"
     },
     "bpta-stability-tsan-detection": {
       "title": "使用TSan检测线程问题",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-tsan-detection",
-      "hash": "57771e5b414fec244f50b5b69a1ba64777a7da42bfa2d5712d338d627df28dd1"
+      "hash": "7cc73311a7fdbebe2b6c17d29bf64a1d2ca4fcab074935492d8375c79636c1d8"
     },
     "bpta-stability-ubsan-detection": {
       "title": "使用UBSan检测未定义行为",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ubsan-detection",
-      "hash": "a4cb42a65aa6b46eaaf4e84fec73ec641a5d0f9b9008cc21767515857f1fdd00"
+      "hash": "5a50e0d155eadecab798565ab86219fb774ed4cef380c66e8fa4d471d156fa24"
     },
     "bpta-stability-undefined-behavior-fault-mode": {
       "title": "未定义异常访问故障模式说明",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-undefined-behavior-fault-mode",
-      "hash": "d7dab3f423d0d18d0bf6c199c8bbe7984232da19ee0e05060e49e5a0917ab761"
+      "hash": "7961a32070258ba195f218e32f9446bca064acd4b1c3892d73307f6d90aaa39f"
     },
     "bpta-startup-response-optimization": {
       "title": "应用启动与响应优化",
@@ -18894,17 +18929,17 @@
     "bpta-state-refresh": {
       "title": "状态刷新控制",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-state-refresh",
-      "hash": "ff1af63e6d50b35e88533384a3435c044501187797f1370d3d76f2949313ca46"
+      "hash": "cbf7ad41a453052fefde841e357051ea58d11d36b8dc4ebbd18ed60bbe52b766"
     },
     "bpta-static-scenarios": {
       "title": "静态场景低功耗规则",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-static-scenarios",
-      "hash": "53dffa0fe8468ac39b3c692040759b78d2d424db2a8e44cf0d00ee064571762d"
+      "hash": "3d359170df7de11ae59a5cfbf62edda05965f253896d22cbface8b896eafd534"
     },
     "bpta-swiper_high_performance_development_guide": {
       "title": "Swiper组件加载丢帧优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-swiper_high_performance_development_guide",
-      "hash": "a0d785032d7f1f98e3dba383a2fb725740b3788688b82cd719584a22984c7f59"
+      "hash": "96656ab2d2d9e12b7379b9c021a4b12a048ee5f32f0addc862d2ae839f5e66e6"
     },
     "bpta-tablet-pc": {
       "title": "平板",
@@ -18914,17 +18949,17 @@
     "bpta-texture-compression-improve-performance": {
       "title": "图片资源加载优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-texture-compression-improve-performance",
-      "hash": "82833860fbb24e90108a64474c9711d0aa7c0aeb81612b5181ee465aa4a2b430"
+      "hash": "86f61e27c5f82df416bf72e978c8c6c9e7b653632162fdcb9bcd2fd9afb24aec"
     },
     "bpta-threads-serialization-timeout-analysis": {
       "title": "跨线程序列化耗时问题分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-threads-serialization-timeout-analysis",
-      "hash": "0df2213c9b48c3bd4b15530026c8768e923eede6808694ac8694304451bb7de1"
+      "hash": "9702e2d5827b51e1cd226f240860c8495e834cdee5861d28d4f774ecd0f87157"
     },
     "bpta-time-optimization-of-the-main-thread": {
       "title": "主线程耗时操作优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread",
-      "hash": "839859104b129ac2303c33346378e1d0696aa65fcd1f8b18e67dc9f694b62bf9"
+      "hash": "088bb480b22ca0b3b7a3f7be70df13d9187c387613170ae36c3d610e6c22c646"
     },
     "bpta-travel-navigation": {
       "title": "出行导航",
@@ -18939,17 +18974,17 @@
     "bpta-ui-component-performance-optimization": {
       "title": "UI组件性能优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-ui-component-performance-optimization",
-      "hash": "2e2c01018227631f0eaeadb3ca1bdac0bc2eec02d5e95dbe8bf79a0609fa1e49"
+      "hash": "404a32b176447e2077e355d356ac64838094b555ad6731ea51f4c08e0ebcb75d"
     },
     "bpta-ui-skip-analysis": {
       "title": "应用UI进程空跑问题分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-ui-skip-analysis",
-      "hash": "889eb57b4187885809fc0ce0e77f8fd2c909a30646f1603b33f4d32ef84d5354"
+      "hash": "be4edc4f1a8ee55f4a112e4512cfdd3e87778585df028f10de0126c3b763674c"
     },
     "bpta-unified-drag-and-drop": {
       "title": "统一拖拽",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-unified-drag-and-drop",
-      "hash": "14f2c988d47fabdff7ae5a8b70aa1ecd96ab032a76e65400313091248d9c7e20"
+      "hash": "8b23ee1f3dad3b950f22ea1f8e83ea5cb8ae1c1e43bf9d9ca5d8ef9b01858307"
     },
     "bpta-use-of-background-hardware-resources": {
       "title": "后台硬件资源合理使用",
@@ -18969,52 +19004,52 @@
     "bpta-utilize-hwc-efficiently": {
       "title": "高效利用HWC的低功耗设计",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-utilize-hwc-efficiently",
-      "hash": "5c6f51061dd57244cd37129d55f1268bca0dcd8ecae6c29aec5d252e13a18759"
+      "hash": "b75052cb84ec320456269587383716c34873f37a6be4845abbecbebd218fa1af"
     },
     "bpta-vdeocast": {
       "title": "视频投播",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-vdeocast",
-      "hash": "9fa12f1065f4c040f1f69c92ee20224da41432c6e3098db40697f05f22db5429"
+      "hash": "4d561e1e231cd5ab4725bbb584458e1b70fd90fe94cd2a113421939a29e8e6c4"
     },
     "bpta-video-adaptation-based-web": {
       "title": "Web页面视频适配",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-video-adaptation-based-web",
-      "hash": "9b08e7258f48d70470f19e4622cdbae6a4cebb2c2d1f1610a0515e5d23e2b531"
+      "hash": "5ec962c717e138c8293b24ed5c17adbe68cf0679f2741dc830f5e48bcf57b861"
     },
     "bpta-video-background-export": {
       "title": "基于长时任务与实况窗的视频后台导出方案",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-video-background-export",
-      "hash": "ff2c5028a460bd7cac1ee2063647cf0b0e809092017a905d959bbfe68cd6578e"
+      "hash": "99cbb5625053217e373be1a3971f8e22d6beb5b5381b40b796193307ee37caf5"
     },
     "bpta-video-barrage": {
       "title": "视频场景弹幕绘制低功耗规则",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-video-barrage",
-      "hash": "b600afdce146d3b329ed8feafcd56046327d1413a5b13d5ea0ca39bab8625674"
+      "hash": "fdded9a3d49276336e816513ab6474f1e24ead90bc5326baf34229661da3fe2d"
     },
     "bpta-video-codec": {
       "title": "视频场景编解码低功耗规则",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-video-codec",
-      "hash": "cd6a67a7370bebc8cfc439e920a9bf30adb83099fbf332d3967cfababa6998d2"
+      "hash": "3ac99c3de2aa9237787810de9ef4efd28013b8b530d396aebe2ea1d9751be1cf"
     },
     "bpta-video-component-long-video": {
       "title": "基于Video组件播放长视频",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-video-component-long-video",
-      "hash": "1b1595f1e5fb424e5bb7bb13c3dbb38dbe62eb6b487325f335de6684f1af21c7"
+      "hash": "fec6d34f063077785c7792c912a69a1162bfe46c3dd6b62dd4d90ac51e8adde6"
     },
     "bpta-video-component-short-video": {
       "title": "基于Video组件播放短视频",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-video-component-short-video",
-      "hash": "0edc35c5318d624c0376656678188aa9541f5b0938e361986aeb2af0e2edd76a"
+      "hash": "4429cb8b9adeb8af27ef9c6929639f54bce4c3bc4ed24c5cd798c290b2668c7b"
     },
     "bpta-video-layer": {
       "title": "视频场景图层低功耗建议",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-video-layer",
-      "hash": "5c9957c21cab5ee6b2392078381d05c9dfb14f78890a851bcebb802ee40cf873"
+      "hash": "b2460f04a9c5e05955eb1533bc0f136eb7eb55193f5bbfa79744710245ff0672"
     },
     "bpta-video-light-editing": {
       "title": "视频轻编辑开发实践",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-video-light-editing",
-      "hash": "cc2f72a53c48215d29cd82ac6bb654f0d492020862165270916f377621681e24"
+      "hash": "ac1c259a3315042b6686f7ce3182158ffe91525b1398b6a2c2a503b6fca2bbb7"
     },
     "bpta-video-practices": {
       "title": "基于Video播放视频系列开发实践",
@@ -19024,32 +19059,32 @@
     "bpta-video-rom": {
       "title": "视频场景ROM低功耗建议",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-video-rom",
-      "hash": "b47cd2c16fb74ff857360b68adedb7d65b195f1ca005406f5c82456dd9135540"
+      "hash": "dbee6161f1848d6c23d8ee2d02085e9534a2ea851be268dcf6cee46f92f57b8e"
     },
     "bpta-video-wifi": {
       "title": "视频场景Wi-Fi加载低功耗建议",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-video-wifi",
-      "hash": "3c6945898ebbe1760b97e8b95d07ab2057e57cbe73b1ddb51a6d3bc44b6bf273"
+      "hash": "a8133a8f8a9c78327a0eb6e9ac76dfb51d554152fa4f0108be3f40d48de0a9c0"
     },
     "bpta-vsync-power-optimization": {
       "title": "Vsync低功耗优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-vsync-power-optimization",
-      "hash": "a31464519cd75a3472d63aa46bab5ffc2d06d84bb5b3d0a4e135db0bb6253e50"
+      "hash": "6f94576e373a360c6d89441f8a9d68fded5426e54e4529945df10dba75c82dca"
     },
     "bpta-waterflow-based-on-scrollcomponents": {
       "title": "基于ScrollComponents实现瀑布流",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-waterflow-based-on-scrollcomponents",
-      "hash": "991960723c5b4267c43cdb5221f9914f01215f9c9c0ba41c4670ec224f397334"
+      "hash": "afeabdafc5ca1d6977c33606f5030eab5bb961eb2ab99ba5946b04df5e1e2a6e"
     },
     "bpta-waterflow-performance-optimization": {
       "title": "瀑布流加载丢帧优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-waterflow-performance-optimization",
-      "hash": "b3856c3aefbc06989d8bfc2781a12b657fe39e7e54f15bf582009583aa9b3ea6"
+      "hash": "92bab27770a75069cccc40bc9c8be6e8658c5c8a77ba9e78624c9840b2e1b6da"
     },
     "bpta-wavewheel-for-image-editor": {
       "title": "实现修图软件的波轮菜单功能",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-wavewheel-for-image-editor",
-      "hash": "87a81526eca806deede3f0af5dc5af558cf8eacc0e2cc0dd5dbe6364b3e246d9"
+      "hash": "35cfa1746991f523369352e4bef3f28c1ef8a77c8cf535465f88bd68fefd78dd"
     },
     "bpta-wear": {
       "title": "穿戴",
@@ -19059,22 +19094,22 @@
     "bpta-web-adaptation": {
       "title": "Web响应式布局",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-web-adaptation",
-      "hash": "7197bbea6f7db3f6b6e350d34a1d067c48250ac7c38b4dd9bc82008b13eb44c1"
+      "hash": "e01c1aa2d8eacff6933f103718fe38024f3c9381fb74497b69b324a0d1bf3b35"
     },
     "bpta-web-click-response-delay-analysis": {
       "title": "Web点击响应时延分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-click-response-delay-analysis",
-      "hash": "fe8d30384103dbf26dce712bd0388ca58bcaea16463e516493daa68012a804b8"
+      "hash": "80137ce388070ba82bfa00e547ca9f097449406b215fea50a5b2ca2e2966c2ff"
     },
     "bpta-web-completion-delay-analysis": {
       "title": "Web加载完成时延分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-completion-delay-analysis",
-      "hash": "be0b2db0e4e0f3630b5a10f4f7d5ce5819f50ed00cbea7af28df1227dcf04a9b"
+      "hash": "15f094751637823c9eddccc7095f3f705580003dbfbf9ca71194cf1592421cbb"
     },
     "bpta-web-develop-optimization": {
       "title": "Web加载性能优化",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization",
-      "hash": "1b08cfb86be1b7ce77781313e96e2168365667aaad496e8cadc4d100d1fba829"
+      "hash": "80f1f78333f27b096b57670eb03651a1a1ac84101a4ff9cec555d8081e6ccbbb"
     },
     "bpta-web-development": {
       "title": "ArkWeb",
@@ -19084,7 +19119,7 @@
     "bpta-web-frame-rate-performance-analysis": {
       "title": "Web帧率问题分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-frame-rate-performance-analysis",
-      "hash": "360fda58aa5b94ce6183572ac4f474fd3d829c45ac437eeb126bf2962f43f02d"
+      "hash": "8989c7a89e37e23b0cbccf3d0747ff6f28eab26fcdc3cedcbdfe2285f5fd1f63"
     },
     "bpta-web-performance-optimization": {
       "title": "Web性能优化",
@@ -19099,12 +19134,12 @@
     "bpta-xcomponent-render-problem-guide": {
       "title": "XComponent图形渲染常见问题定位指导",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-xcomponent-render-problem-guide",
-      "hash": "90ce9d061a106e28a0849de8414e02171248f86f1d756c8b1719cef7606d6595"
+      "hash": "b39f87c5f52575415f8c4bb46ece4cb85a59ee9e9d28192e9b1cc2a146420064"
     },
     "bpta-zhenlv": {
       "title": "帧率问题分析",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-zhenlv",
-      "hash": "4c72e48fbb6fad907b7ea4863585048e7d45cd75165b7b5bb921e731a1ee9a6c"
+      "hash": "a20e088161ea4abac0ed2e32898c90f994a5806ae2514505508927f9d4d72e16"
     },
     "br-development-guide": {
       "title": "蓝牙设置",
@@ -36624,7 +36659,7 @@
     "faq-09": {
       "title": "10. 开发者需提供真实有效的信息",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-submission/faq-09",
-      "hash": "ea8262c4f956e1734f8cbbc7581691260475ce6e319225a43d35624195060246"
+      "hash": "f2a977bb95f69892029c9a67137fafb1548d7fbd19165fa8a342c55ffaecdee1"
     },
     "faq-10": {
       "title": "11.​​​​​​ 个人信息保护合规性检测服务介绍",
@@ -62719,7 +62754,7 @@
     "games-universal-native-multi-adapt-0000002360976674": {
       "title": "Native一多适配",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-games/games-universal-native-multi-adapt-0000002360976674",
-      "hash": "4101145e8fa1a4ac8eac50461a7668ea8308d6ceeac184d1c1e23d2b4bf9440c"
+      "hash": "d0ab3b8fcc878e64ddf83ab60183bb0c789a3c86d6f6b61d53a5ac966051a70f"
     },
     "games-universal-perparation-0000002255997168": {
       "title": "适配准备",
@@ -85144,7 +85179,7 @@
     "low-power-consumption-suggestions": {
       "title": "不可见组件低功耗建议",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/low-power-consumption-suggestions",
-      "hash": "c6e68e71035de1bebde0d1743f2d8703a8124a979c90b97ae00ddb1041a0ca8d"
+      "hash": "ed2f46ab350b2f0d29c948da5d3ed9a2bb827b003e4188ea20ac017d570b4695"
     },
     "lowpower-live-stream-0000002823437899": {
       "title": "低功耗直播页",
@@ -86439,27 +86474,27 @@
     "multi-business-office": {
       "title": "多设备商务办公界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-business-office",
-      "hash": "9c9810ad1bd29464ac5e366a3afd816879c0eab478378ed6653d89896dd9d900"
+      "hash": "8c6ca80874e45f5f0efcf324103070b8e2c6a37ab6141315344db200403b9671"
     },
     "multi-communication-app": {
       "title": "多设备即时通讯界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-communication-app",
-      "hash": "6ad7916c22028e1f06da1bc3a2b7e6a3699fb85596505525eb25866b7d1c7b31"
+      "hash": "fc5e55424f8a8b99067bb3f50ad7170fafee1983b06fa549882d1a0e2dc909e7"
     },
     "multi-community-app": {
       "title": "多设备社区评论界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-community-app",
-      "hash": "0df879303dca9a0db130415b35cc5c8ca5b37acd8b8185182b3af97090db1f6b"
+      "hash": "e5c38ff808cd2c3c34eb7addc40ec4602dfc5de7645a171d7d30b845b3b481c1"
     },
     "multi-convenient-life": {
       "title": "多设备便捷生活界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-convenient-life",
-      "hash": "599617ae910c50ad71edfedbbe0d7d1e1245b23ecbe583029a16e6f35491a75c"
+      "hash": "abf390bef8e4ce1dcc3ae649531732b7c2bcc1df5d1a5d5b13800fa1c10054b1"
     },
     "multi-financial-app": {
       "title": "多设备银行理财界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-financial-app",
-      "hash": "36a2e00bd1857f9ccf8dcf97f0065c4192acb114d49360d580a91406f47637fa"
+      "hash": "7fbb80223f45f626d5767c77017a2a1df727718c484fa1df86f46d312f3d234d"
     },
     "multi-jump-0000002762846653": {
       "title": "跳转",
@@ -86469,22 +86504,22 @@
     "multi-news-read": {
       "title": "多设备新闻阅读界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-news-read",
-      "hash": "e2c8fa520194f46da4d9ce7555242d8856fbed029a77d945dcf2713725640e11"
+      "hash": "08b5d81f76e0dd3ef63b7cf4cbab8f5ba7c30b70dba33236c32d766d198df71b"
     },
     "multi-picture-app": {
       "title": "多设备图片美化界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-picture-app",
-      "hash": "78b451ad8eb85b27501924a3725011e58e94e28b27c1c105b1ad2dc6ca8816ee"
+      "hash": "bb3a73f2847be7ac0adb84a97a799d4eb2663030200444efc3964ac6a2350048"
     },
     "multi-shopping-price-comparison": {
       "title": "多设备购物比价界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-shopping-price-comparison",
-      "hash": "20c873def9c607c1d1db03e57d8da7af6eb8709bcd93dc55f6146fedd7a89c1c"
+      "hash": "cd7f3df655d7f8e8e3105767a472b6c6083b0bbe9daf5105408ddf1888cee243"
     },
     "multi-short-video-app": {
       "title": "多设备短视频界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-short-video-app",
-      "hash": "3902fc8984fa6f81365a06796590d2432def5303dd8bcfb61a9fa2c71be5354f"
+      "hash": "f4c2657f41dde58853c41f22bd83af9df263c3119b0e891971f224d13ed59a66"
     },
     "multi-thread-cancel-task": {
       "title": "多线程取消TaskPool任务场景",
@@ -86504,7 +86539,7 @@
     "multi-ticket-class": {
       "title": "多设备股票类界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-ticket-class",
-      "hash": "d4868d25c48e6943ea15e3c50ac61f9d72375c95bdb83003fea1116aa9892434"
+      "hash": "74b91e5e63f1dcff2d213dc2e9e8ca605adc4ca5c7dcd0d22f1e496557f31319"
     },
     "multi-time-consuming-tasks": {
       "title": "使用TaskPool执行多个耗时任务",
@@ -86514,17 +86549,17 @@
     "multi-travel-accommodation": {
       "title": "多设备旅行订票界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-travel-accommodation",
-      "hash": "80ace5fe1b2fe0dcafe670bcbf1f4bf554d9dfd07010458a0850c6a45d67e606"
+      "hash": "4c91dafd7e9a88b27f59d34fddf6ac0508ff4ed328c0964335de9cb8acb4961b"
     },
     "multi-travel-navigation": {
       "title": "多设备地图导航界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-travel-navigation",
-      "hash": "c35d07f2933c6c8b659b99961f21c42fa600c9e7b4af6eb915c6821695234e7c"
+      "hash": "307e89f3fcc7817c4226a855c45e2a0493486756af4100fa41cef4f97c1c1151"
     },
     "multi-video-app": {
       "title": "多设备长视频界面",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-video-app",
-      "hash": "aa0af164382f5a258a67a368b4a9c2f60664c7bfd0c2f0afa46d92d512785f6d"
+      "hash": "765257d916b1dfb59f312491f49e18d2076aaa257cc49c75647e76ae98db51ce"
     },
     "multi-window-controlbar-adapt": {
       "title": "顶部窗口控制条避让适配智慧多窗",
@@ -95409,7 +95444,7 @@
     "sdk-version-percentage": {
       "title": "存量设备API版本使用数量参考",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/sdk-version-percentage",
-      "hash": "d904d7904863b26e2b637cdf6552e5c115ddfe4ae34faf44d91f47963ffdf6d6"
+      "hash": "ee4f1c7aa59ae98f326e87677a95a6cf27c754dfac0986f592ce4fe6f2a9f5d1"
     },
     "search-0000001956852741": {
       "title": "搜索框",
@@ -96504,7 +96539,7 @@
     "source-obfuscation-rule-options": {
       "title": "ArkGuard混淆配置选项",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-rule-options",
-      "hash": "0cc2b012a9b9e432f2a36dd63ff75fce9f8d58f1add2d30e7710a34a7b506493"
+      "hash": "306cee3ec42a52e5163a863fd6cf5f5ebd84b18ba6658c538614cebcbcaa7ff3"
     },
     "sourcemap-splitter-tool": {
       "title": "SourceMap Splitter工具",

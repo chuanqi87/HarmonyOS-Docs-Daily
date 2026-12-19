@@ -3,7 +3,7 @@
 []()[]()  
 # 基于AbcKitTS实现字节码插桩
  
-
+ 
 []()[]()
 #### 概述
 
@@ -11,122 +11,92 @@ AbcKitTS是一款专为方舟字节码设计的TypeScript字节码分析与修�
  
 同时，针对轻量化的业务需求，可以参考基于装饰器配置的[基于Aspect插件库实现切面编程](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-aspect-implements-aop)——它完全封装了底层的字节码技术，让开发者以声明式的方式快速实现切面功能，真正做到"零侵入"式开发。
  
- 
+  
 []()[]()
 #### 实现原理
 
 在深入实践之前，建议先通过官方文档了解[方舟字节码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-bytecode)的基本原理，并掌握[Disassembler反汇编工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/tool-disassembler)的基础技能，这将有助于更好地理解后续内容。
  
- 
+  
 []()[]()
 #### [h2]底层架构
 
-AbcKitTS是基于C++版[libabckit](https://gitcode.com/openharmony/arkcompiler_runtime_core/tree/master/libabckit)方舟字节码工具库的TypeScript封装，旨在提升开发者的字节码插桩效率。通过提供易用的API接口，它将底层复杂的字节码操作抽象为简洁的开发体验。
+AbcKitTS是基于C++版[AbcKit](https://gitcode.com/openharmony/arkcompiler_runtime_core/tree/master/libabckit)方舟字节码工具库的TypeScript封装，旨在提升开发者的字节码插桩效率。通过提供易用的API接口，它将底层复杂的字节码操作抽象为简洁的开发体验。
  
- 
+  
 []()[]()
 #### [h2]核心设计：扁平化的元数据模型
 
 AbcKitTS通过AbcManager统一管理字节码文件，并提供链式查询API供开发者快速定位目标方法。其元数据模型在设计上独具匠心：底层虽然遵循源程序的"树形结构"，但对外提供了扁平化的查询视图，极大地简化了数据检索过程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Q3mmezSMR0SMr-M0NG8OvQ/note_3.0-zh-cn.png) 
-
-AbcManager是字节码操作统一管理器，其核心功能包括加载、查询和修改字节码。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Vtp26Zv0Qg6yWG-QpWcTUw/note_3.0-zh-cn.png) 
  
+AbcManager是字节码操作统一管理器，其核心功能包括加载、查询和修改字节码。
+  
 
  
 以namespace a { namespace b { ... } }的嵌套结构为例，在AbcModule的AbcNamespace[]列表中会保存为两条独立的命名空间数据，开发者无需进行嵌套遍历即可直接访问。
  
 元数据结构详解：
- 
   
 
 
- | 
-节点类型
-   | 
-对应关系
-   | 
-设计特点
+ | 节点类型  | 对应关系  | 设计特点 
   
-  
- | 
-AbcModule
-   | 
-ets/ts源文件
-   | 
+ | AbcModule  | ets/ts源文件  | 
 包含文件内所有命名空间、类、顶层函数（包括匿名回调函数）；
  
 持有特殊的func_main_0入口函数，记录文件顶层的语句执行及声明。
   
  
- | 
-AbcNamespace
-   | 
-命名空间
-   | 
-采用扁平化设计，仅持有该命名空间内的顶层函数，其内部的类统一由AbcModule持有。
-  
+ | AbcNamespace  | 命名空间  | 采用扁平化设计，仅持有该命名空间内的顶层函数，其内部的类统一由AbcModule持有。 
  
- | 
-AbcClass
-   | 
-类定义
-   | 
-持有类方法，但不包含方法内部定义的匿名回调函数，后者被保存在AbcModule中。
-  
+ | AbcClass  | 类定义  | 持有类方法，但不包含方法内部定义的匿名回调函数，后者被保存在AbcModule中。 
  
- | 
-AbcFunction
-   | 
-函数/方法
-   | 
-可遍历Block块，也可直接遍历指令。底层解析时，实际是从外层Block到内层Instruction的顺序逐层解析。
-  
+ | AbcFunction  | 函数/方法  | 可遍历Block块，也可直接遍历指令。底层解析时，实际是从外层Block到内层Instruction的顺序逐层解析。 
  
- | 
-Block
-   | 
-代码块
-   | 
+ | Block  | 代码块  | 
 函数体由多个Block构成（至少3个：startBlock、endBlock及startBlock的后继块）；
  
 支持代码分支语句（如if-else、try-catch）构建，常用于入参校验、返回值校验、异常捕捉等代码结构改造场景。
   
  
- | 
-Instruction
-   | 
-指令序列
-   | 
-字节码的基本执行单元，绝大多数插桩功能通过创建或修改指令完成。
-  
+ | Instruction  | 指令序列  | 字节码的基本执行单元，绝大多数插桩功能通过创建或修改指令完成。 
   
  
  
+  
 []()[]()
 #### [h2]指令操作：IsaKit的设计要点
 
 IsaKit是AbcKitTS提供的核心指令操作工具，用于操作方法的Block及Instruction。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/XWkvZZ63TzCHbohFK6-4UA/caution_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/3XKKSC-vRASQ8f9eC20iaw/caution_3.0-zh-cn.png) 
+ 
 使用时需要特别注意：
- 
+  
 
-- 作用域限定：IsaKit必须通过AbcFunction实例获取，不同方法拥有独立的IsaKit实例。
+- 
+作用域限定：IsaKit必须通过AbcFunction实例获取，不同方法拥有独立的IsaKit实例。
+  
 
-- 避免混淆：在回调函数分析等场景中，切勿跨方法混用IsaKit，否则可能导致指令操作错乱。
+- 
+避免混淆：在回调函数分析等场景中，切勿跨方法混用IsaKit，否则可能导致指令操作错乱。
+  
 
- 
+  
 
- 
  
 本文主要内容如下：
+ 
 
-- [开发流程](#section1179862361313)：介绍所有场景通用的开发流程。
+- 
+[开发流程](#开发流程)：介绍所有场景通用的开发流程。
+  
 
-- [场景示例](#section21172491410)：通过实际开发中的场景，介绍基于AbcKitTS的基本使用方法。
+- 
+[场景示例](#场景示例)：通过实际开发中的场景，介绍基于AbcKitTS的基本使用方法。
+  
 
 - 生命周期函数打点
 
@@ -142,30 +112,33 @@ IsaKit是AbcKitTS提供的核心指令操作工具，用于操作方法的Block�
 
 - 方法入参校验
 
- 
+  
 
-- [示例代码](#section129251397148)：本文引用的工程代码。
+- 
+[示例代码](#示例代码)：本文引用的工程代码。
+  
 
  
- 
+  
 []()[]()
 #### 开发流程
 
-开发者要使用AbcKitTS对HarmonyOS工程进行插桩，需要完成两个步骤：编写插桩代码和注册插件。其中，插桩代码的编写会根据具体业务逻辑而有所不同，本文将在[场景示例](#section21172491410)中根据不同业务场景详细介绍实现方法。
+开发者要使用AbcKkitTS对HarmonyOS工程进行插桩，需要完成两个步骤：编写插桩代码和注册插件。其中，插桩代码的编写会根据具体业务逻辑而有所不同，本文将在[场景示例](#场景示例)中根据不同业务场景详细介绍实现方法。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/2HRRJfh8Q2a1rkMo6Nh3zg/zh-cn_image_0000002835546965.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/1vH2I7r1TM-GQbYrnehv_w/zh-cn_image_0000002810445372.png)
  
- 
+  
 []()[]()
 #### [h2]编写插桩代码
 
 编写TypeScript插桩代码时，可以在项目根目录下新建TS子工程，用于开发插桩逻辑代码。
+ 
 ```screen
 .
 ├──entry/src/main/ets                      // entry module
-│  └──... 
+│  └──...
 ├──abckitTask                              // abckitTask directory
-│  └──src 
+│  └──src
 │  │  ├──task                              // instrumentation code
 │  │  │  ├──CallReplaceTask.ts             // Method call point replacement
 │  │  │  ├──DurationTask.ts                // Function duration statistics
@@ -182,12 +155,10 @@ IsaKit是AbcKitTS提供的核心指令操作工具，用于操作方法的Block�
 └──README.md
 ```
  
- 
- 
 
-- 初始化插桩任务工程，配置package.json。
-
-
+- 
+初始化插桩任务工程，配置package.json。
+  
 ```json
 {
   "name": "abckit-ts-task",
@@ -208,9 +179,9 @@ IsaKit是AbcKitTS提供的核心指令操作工具，用于操作方法的Block�
   }
 }
 ```
- 
+  
 配置tsconfig.json。
- 
+  
 ```json
 {
   "compilerOptions": {
@@ -231,24 +202,24 @@ IsaKit是AbcKitTS提供的核心指令操作工具，用于操作方法的Block�
   ]
 }
 ```
- 
+  
 安装依赖：
- 
+  
 ```screen
 npm install
 ```
+  
+
+- 
+编写插桩任务。
+  
+
+- 
+编写入口脚本。
  
-
-
-
-- 编写插桩任务。
-
-- 编写入口脚本。
-
-
 这里推荐使用worker_threads子线程方式执行插桩任务，可以避免DevEco Studio、Hvigor、Native跨环境调用可能产生的内存访问异常的问题。
- 
-```screen
+     
+```TypeScript
 import { CallReplaceTask } from './task/CallReplaceTask';
 import { DurationTask } from './task/DurationTask';
 import { EventCbTask } from './task/EventCbTask';
@@ -282,23 +253,20 @@ try {
   throw err;
 }
 ```
- 
+  
 
-
-
-- 编译构建abckitTask工程。
-
-
+- 
+编译构建abckitTask工程。
+  
 ```screen
 cd abckitTask && npx tsc
 ```
- 
+  
 至此，Hvigor Plugin准备好了插桩任务调用入口dist/index.js。
- 
-
-
+  
 
  
+  
 []()[]()
 #### [h2]注册插件
 
@@ -306,7 +274,7 @@ AbcKitTS插桩接口基于Hvigor插件开发，具体流程可参考[开发Hvigo
  
 本最佳实践基于hvigorfile脚本开发，在hvigorfile.ts中定义aspectPlugin()函数。
  
-```screen
+```TypeScript
 import { hvigor, HvigorNode, HvigorPlugin } from '@ohos/hvigor';
 import { appTasks, OhosPluginId, OhosHapContext, OhosHspContext, OhosHarContext } from '@ohos/hvigor-ohos-plugin';
 
@@ -354,19 +322,29 @@ function aspectPlugin(): HvigorPlugin {
 }
 ```
  
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/5L4Z4NZxRTuokFebkovM1Q/note_3.0-zh-cn.png) 
-
-1. AbcKitTS不支持HotReload模式。
- 
-2. OHOS_HAR_PLUGIN、OHOS_HSP_PLUGIN和OHOS_HAP_PLUGIN分别对应har、hsp和hap三种包类型。
- 
-3. transformAbc API基于Hvigor框架，用于处理abc文件路径。
- 
-4. 为避免DevEco Studio、Hvigor和Native环境调用时可能出现的内存访问异常，建议使用worker_threads子线程执行插桩任务。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/wuqE-Pl9QVSWUdMG4rQ7Kg/note_3.0-zh-cn.png) 
  
 
+- 
+AbcKitTS不支持HotReload模式。
+  
+
+- 
+OHOS_HAR_PLUGIN、OHOS_HSP_PLUGIN和OHOS_HAP_PLUGIN分别对应har、hsp和hap三种包类型。
+  
+
+- 
+transformAbc API基于Hvigor框架，用于处理abc文件路径。
+  
+
+- 
+为避免DevEco Studio、Hvigor和Native环境调用时可能出现的内存访问异常，建议使用worker_threads子线程执行插桩任务。
+  
+
+  
+
  
+  
 []()[]()
 #### 场景示例
 
@@ -376,11 +354,11 @@ function aspectPlugin(): HvigorPlugin {
  
 在开发过程中，需要对生命周期进行监控。通过在关键生命周期函数中打点，开发者可以有效追踪组件行为，从而快速定位问题。
  
-以下示例以组件CompA为例，在[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)生命周期函数中进行插桩。
+以下示例以组件CompA为例，在[aboutToAppear()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)生命周期函数中进行插桩。
  
 ArkTS源码如下所示：
  
-```screen
+```TypeScript
 aboutToAppear(): void {
   // Insert here: Set message to `Module[path: &entry/src/main/ets/pages/scene/LifeCycle&] - struct[name: ComponentA]
   // - aboutToAppear is executed.`
@@ -390,16 +368,24 @@ aboutToAppear(): void {
 实现步骤：
  
 
-- 初始化AbcManager实例。
+- 
+初始化AbcManager实例。
+  
 
-- 定位目标函数。
+- 
+定位目标函数。
+  
 
-- 执行前置插桩操作。
+- 
+执行前置插桩操作。
+  
 
-- 输出abc文件。
-代码如下：
+- 
+输出abc文件。
  
-```screen
+代码如下：
+     
+```TypeScript
 class Context {
   static readonly PROJECT_MODULE: string = 'entry';
   static readonly QUERY_PATH: string = 'src/main/ets/pages/scene/LifeCycle';
@@ -467,7 +453,7 @@ export class LifeCycleTask {
   }
 }
 ```
- 
+  
 
  
 场景二：函数耗时统计
@@ -476,11 +462,11 @@ export class LifeCycleTask {
  
 开发者可以通过对函数定义点进行环绕插桩，定位源码中的性能问题。
  
-以下示例将对组件CompA中的aboutToAppear方法进行环绕插桩，统计方法运行耗时。
+以下示例将对组件CompA中的aboutToAppear()方法进行环绕插桩，统计方法运行耗时。
  
 ArkTS源码如下所示：
  
-```screen
+```TypeScript
 async aboutToAppear(): Promise<void> {
   // Insert here
   // Assign startTime with Date.now()
@@ -493,18 +479,26 @@ async aboutToAppear(): Promise<void> {
 实现步骤：
  
 
-- 初始化AbcManager实例。
+- 
+初始化AbcManager实例。
+  
 
-- 定位目标函数。
+- 
+定位目标函数。
+  
 
-- 执行环绕插桩操作。
+- 
+执行环绕插桩操作。
+  
 
-- 输出abc文件。
+- 
+输出abc文件。
+  
 
  
 代码如下：
  
-```typesrcipt
+```TypeScript
 class Context {
   static readonly PROJECT_MODULE: string = 'entry';
   static readonly QUERY_PATH: string = 'src/main/ets/pages/scene/FunctionDuration';
@@ -632,7 +626,7 @@ export class DurationTask {
  
 ArkTS源码如下所示：
  
-```typesrcipt
+```TypeScript
 getLocation(): void {
   const request: geoLocationManager.SingleLocationRequest = {
     locatingPriority: geoLocationManager.LocatingPriority.PRIORITY_LOCATING_SPEED,
@@ -653,18 +647,28 @@ getLocation(): void {
 实现步骤：
  
 
-- 初始化AbcManager实例。
+- 
+初始化AbcManager实例。
+  
 
-- 收集目标函数。
+- 
+收集目标函数。
+  
 
-- 扫描函数指令，定位API调用点。
+- 
+扫描函数指令，定位API调用点。
+  
 
-- 执行前置插桩操作。
+- 
+执行前置插桩操作。
+  
 
-- 输出abc文件。
-代码如下：
+- 
+输出abc文件。
  
-```typesrcipt
+代码如下：
+     
+```TypeScript
 class Context {
   static readonly PROJECT_MODULE: string = 'entry';
   static readonly QUERY_PATH: string = 'src/main/ets/pages/scene/PrivacyApi';
@@ -769,13 +773,13 @@ export class PrivacyApiScanTask {
   }
 }
 ```
- 
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/7j7UnrfxRbCEf6QrYex4hw/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ub-_TR0WT0Wp25VHo3J4Tw/note_3.0-zh-cn.png) 
+ 
 调用点分析通常不确定调用点位置，因此需要对范围内的方法进行全量指令扫描，范围限定越精确，定位调用点耗时越少。
- 
+  
 
  
 场景四：方法调用点替换
@@ -790,7 +794,7 @@ ArkTS源码如下所示：
  
 geoLocationManager.getCurrentLocation()为待替换API。
  
-```screen
+```TypeScript
 getLocation(): void {
   const request: geoLocationManager.SingleLocationRequest = {
     locatingPriority: geoLocationManager.LocatingPriority.PRIORITY_LOCATING_SPEED,
@@ -815,7 +819,7 @@ getLocation(): void {
  
 GeoUtils.getLocation()为替换API。
  
-```screen
+```TypeScript
 export class GeoUtils {
   private static lastInvokeTime: number = PageConstants.CONSTANT_VALUE_ZERO;
   private static readonly MINI_INTERVAL: number = PageConstants.MINI_INTERVAL;
@@ -852,22 +856,34 @@ export class GeoUtils {
 实现步骤：
  
 
-- 初始化AbcManager实例。
+- 
+初始化AbcManager实例。
+  
 
-- 定位目标函数。
+- 
+定位目标函数。
+  
 
-- 扫描函数指令，定位API调用点。
+- 
+扫描函数指令，定位API调用点。
+  
 
-- 引入外部替换API模块。
+- 
+引入外部替换API模块。
+  
 
-- 执行替换插桩操作。
+- 
+执行替换插桩操作。
+  
 
-- 输出abc文件。
+- 
+输出abc文件。
+  
 
  
 代码如下：
  
-```screen
+```TypeScript
 class Context {
   static readonly PROJECT_MODULE: string = 'entry';
   static readonly ASPECT_PATH: string = 'src/main/ets/common/GeoUtils';
@@ -1022,7 +1038,7 @@ export class CallReplaceTask {
  
 ArkTS源码如下所示：
  
-```screen
+```TypeScript
 changeMessage(): void {
   this.logInfo = Context.MESSAGE_INFO;
   // Insert here: Set this.message to "This is New Title"
@@ -1032,16 +1048,24 @@ changeMessage(): void {
 实现步骤：
  
 
-- 初始化AbcManager实例。
+- 
+初始化AbcManager实例。
+  
 
-- 定位目标函数。
+- 
+定位目标函数。
+  
 
-- 执行指令编辑操作。
+- 
+执行指令编辑操作。
+  
 
-- 输出abc文件。
-代码如下：
+- 
+输出abc文件。
  
-```screen
+代码如下：
+     
+```TypeScript
 class Context {
   static readonly PROJECT_MODULE: string = 'entry';
   static readonly QUERY_PATH: string = 'src/main/ets/pages/scene/KeyAttribute';
@@ -1105,7 +1129,7 @@ export class KeyAttributeModifyTask {
   }
 }
 ```
- 
+  
 
  
 场景六：点击事件埋点
@@ -1118,7 +1142,7 @@ export class KeyAttributeModifyTask {
  
 ArkTS源码如下所示：
  
-```screen
+```TypeScript
 Button($r('app.string.event_onclick'))
   .attributeModifier(new ButtonStyles())
   .onClick(() => {
@@ -1130,20 +1154,30 @@ Button($r('app.string.event_onclick'))
 实现步骤：
  
 
-- 初始化AbcManager实例。
+- 
+初始化AbcManager实例。
+  
 
-- 收集目标函数。
+- 
+收集目标函数。
+  
 
-- 扫描函数指令，定位回调函数。
+- 
+扫描函数指令，定位回调函数。
+  
 
-- 执行前置插桩操作。
+- 
+执行前置插桩操作。
+  
 
-- 输出abc文件。
+- 
+输出abc文件。
+  
 
  
 代码如下：
  
-```screen
+```TypeScript
 class Context {
   static readonly PROJECT_MODULE: string = 'entry';
   static readonly QUERY_PATH: string = 'src/main/ets/pages/scene/EventCallbackBeforeTs';
@@ -1286,10 +1320,10 @@ export class EventCbTask {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/w93-Ph8ZTBmyoekXDHCAGg/note_3.0-zh-cn.png) 
-
-initialRender函数是HarmonyOS应用页面级渲染的入口函数，onClick()回调通常以匿名函数形式嵌套在其中。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/jJvMXxq0QHuV5hfQpkNjQg/note_3.0-zh-cn.png) 
  
+**initialRender()**函数是HarmonyOS应用页面级渲染的入口函数，onClick()回调通常以匿名函数形式嵌套在其中。
+  
 
  
 场景七：方法入参校验
@@ -1298,9 +1332,9 @@ initialRender函数是HarmonyOS应用页面级渲染的入口函数，onClick()�
  
 在开发过程中，方法入参的合法性校验是保证程序健壮性的重要手段。当需要在不修改源码的情况下对方法参数进行统一校验，或对三方库的方法调用进行监控时，可以通过字节码插桩技术实现。
  
-以下示例通过字节码插桩，实现在saveUser方法入口处校验age属性的合法性（age>=0 and age<=150）。
+以下示例通过字节码插桩，实现在saveUser()方法入口处校验age属性的合法性（age>=0 and age<=150）。
  
-```typesrcipt
+```TypeScript
 saveUser(name: string, age: number): void {
   // Insert here
   // Check if age < 0 or age > 150, assign message to "save user failed, age abnormal" and return
@@ -1311,16 +1345,24 @@ saveUser(name: string, age: number): void {
 实现步骤：
  
 
-- 初始化AbcManager实例。
+- 
+初始化AbcManager实例。
+  
 
-- 定位目标函数。
+- 
+定位目标函数。
+  
 
-- 执行block插桩操作。
+- 
+执行block插桩操作。
+  
 
-- 输出abc文件。
-代码如下：
+- 
+输出abc文件。
  
-```screen
+代码如下：
+     
+```TypeScript
 class Context {
   static readonly PROJECT_MODULE: string = 'entry';
   static readonly QUERY_PATH: string = 'src/main/ets/pages/scene/MethodParameter';
@@ -1424,12 +1466,10 @@ export class MethodParameterValidateTask {
   }
 }
 ```
- 
+  
 
  
-
- 
- 
+  
 []()[]()
 #### 示例代码
 

@@ -11,24 +11,26 @@
  
 本文基于系统的媒体底座能力，为开发者提供媒体直播系统的解决方案。系统在音视频采集、编解码、播放等方面能够高效处理多种格式的音视频数据，有效提升了音视频的质量和流畅度，助力开发者构建高清采集、高效编码及流畅播放等能力。本文主要涉及开播端的音视频采集与编码、看播端的流媒体播放与音画同步等技术方案。关于直播推拉流协议、云上服务器转码与分发等内容，本文暂不涉及。直播系统的完整链路可参考下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/RzTThYq4SiOZUS2Az3c3tA/zh-cn_image_0000002835547443.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/as24FBEFQcmhGv0VD2KKrA/zh-cn_image_0000002839206761.png)
  
  
 []()[]()
 #### 开播端解决方案
 
-直播开播端方案主要是基于系统提供的[Audio Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-kit)、[Camera Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-kit)、[AVCodec Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avcodec-kit)以及[ArkGraphics 2D](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkgraphics-2d)等能力实现开播端高清录制、音频播放、音视频编码和纹理渲染等功能。
+直播开播端方案主要是基于系统提供的[Audio Kit（音频服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-kit)、[Camera Kit（相机服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-kit)、[AVCodec Kit（音视频编解码服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avcodec-kit)以及[ArkGraphics 2D（方舟2D图形服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkgraphics-2d)等能力实现开播端高清录制、音频播放、音视频编码和纹理渲染等功能。
  
  
 []()[]()
 #### [h2]开播端架构设计
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/P71Bs66mTaKCkIC8y6S3sQ/zh-cn_image_0000002807107730.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/8Ob3qqeqR16XJ1n08HdApg/zh-cn_image_0000002811006856.png)
  
 开播端架构设计如上图所示。图中将直播系统划分为云端、应用、系统与硬件四个逻辑层次。本文重点介绍应用SDK层如何通过调用底层媒体能力完成直播音视频基础能力的构建。应用SDK层主要为应用业务层提供平台技术的基础能力，通常可分为音频SDK和视频SDK两部分：
  
 
-- 音频SDK主要包括音频采集、处理、编码、播放等模块。各模块的作用如下：
+- 
+音频SDK主要包括音频采集、处理、编码、播放等模块。各模块的作用如下：
+ 
 
 - 音频内容采集模块提供音频内容输入，如主播的语聊输入、背景音乐等。
 
@@ -38,7 +40,9 @@
 
  
 
-- 视频SDK需要管理整个视频处理的pipeline，串联采集、处理、编码、传输、显示等多个处理模块，各模块协同工作，为上层业务提供完整的视频处理能力。各模块的作用如下：
+- 
+视频SDK需要管理整个视频处理的pipeline，串联采集、处理、编码、传输、显示等多个处理模块，各模块协同工作，为上层业务提供完整的视频处理能力。各模块的作用如下：
+ 
 
 - 视频采集模块为视频输入源头，通过摄像头采集原始视频数据。
 
@@ -62,11 +66,17 @@
 为了提高直播音频处理的效率，建议在直播SDK中使用Native侧的OHAudio接口进行开发。使用[OHAudio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio)进行音频采集时，开发者需要指定录音流类型（[OH_AudioStream_SourceType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiostream-base-h#oh_audiostream_sourcetype)）。开发者应根据实际业务需求选择不同的录音流类型，以下是几种常用的录音流类型介绍如下：
  
 
-- 常规录音（AUDIOSTREAM_SOURCE_TYPE_MIC）：支持录制48kHz双声道高清音频，但不具备回声消除等音频3A能力。
+- 
+常规录音（AUDIOSTREAM_SOURCE_TYPE_MIC）：支持录制48kHz双声道高清音频，但不具备回声消除等音频3A能力。
+ 
 
-- 语音通话（AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION）：提供音频3A能力，但采样率只有16kHz。
+- 
+语音通话（AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION）：提供音频3A能力，但采样率只有16kHz。
+ 
 
-- 直播录音（AUDIOSTREAM_SOURCE_TYPE_LIVE）：API 20提供了一种专为直播场景设计的高保真录音流类型。该流类型在保证48kHz采样率的同时，新增了高保真回声消除的能力，能够同时满足音频高清晰度和连麦通话无回声干扰的需求。建议开发者在直播场景中全程使用此录音流类型，以避免在单播和连麦场景需要切换录音流类型时的复杂操作。
+- 
+直播录音（AUDIOSTREAM_SOURCE_TYPE_LIVE）：API 20提供了一种专为直播场景设计的高保真录音流类型。该流类型在保证48kHz采样率的同时，新增了高保真回声消除的能力，能够同时满足音频高清晰度和连麦通话无回声干扰的需求。建议开发者在直播场景中全程使用此录音流类型，以避免在单播和连麦场景需要切换录音流类型时的复杂操作。
+ 
 
  
 上述几种录音流类型的区别可参考下表。
@@ -86,23 +96,17 @@ LIVE直播录音
  | 
 类型说明
    | 
-
 - 媒体模式高清录音（48kHz）
-
+ 
 - 无降噪、回声消除等算法
-
    | 
-
 - 通话模式低时延录音
-
+ 
 - 挂载音频3A算法（16kHz）
-
    | 
-
 - 直播模式高保真录音
-
+ 
 - 挂载高保真AEC（48kHz）
-
   
  
  | 
@@ -139,7 +143,7 @@ LIVE直播录音
  
 应用接入AUDIOSTREAM_SOURCE_TYPE_LIVE录音流类型后，在未连接外设的情况下，将使用设备麦克风拾音，并具备48kHz回声抵消能力；而在连接有线或蓝牙耳机时，则会使用耳机麦克风拾音，具体拾音规格取决于耳机麦克风能力。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/iOyohTWyT9SfN70tYXMbGQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/YFs32XCDQyaIUCUSfmggnw/caution_3.0-zh-cn.png) 
 
 高保真AEC的能力并非所有产品均支持，建议开发者在使用AUDIOSTREAM_SOURCE_TYPE_LIVE录音流类型前，先通过[OH_AudioStreamManager_IsAcousticEchoCancelerSupported()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audio-stream-manager-h#oh_audiostreammanager_isacousticechocancelersupported)接口查询当前设备是否支持回声消除能力。
  
@@ -147,7 +151,7 @@ LIVE直播录音
  
 音频采集开发流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/QWrTKYFCQEe5n9qHH_HGeg/zh-cn_image_0000002835547449.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/muScl5VKRM2u90ynu82oEw/zh-cn_image_0000002839126751.png)
  
 音频采集开发详细步骤，可参考[推荐使用OHAudio开发音频录制功能（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-recording)。其中，开发者使用直播录音（AUDIOSTREAM_SOURCE_TYPE_LIVE）类型的回声消除能力的关键代码如下：
  
@@ -194,7 +198,7 @@ if (sampleInfo.audioInfo.isOpenEchoCancel) {
  
 音频编码的全流程主要包括：创建编码器、设置编码参数（采样率、码率、声道数等）、开始、刷新、重置、销毁资源。在应用开发过程中，开发者应按一定顺序调用方法，执行对应操作，否则系统可能会抛出异常或生成其他未定义的行为。关于音频编码的具体开发步骤，开发者可以参考[音频编码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-encoding)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/RxPf5S_PQRG5VJYxCTJbVQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/uNb-axs_SISVBwcGnEWx6w/note_3.0-zh-cn.png) 
 
 根据直播业务类型，一般建议开发者在单播场景下选择AAC编码格式，而对于低时延实时通信的连麦场景，建议选择OPUS编码格式。
  
@@ -208,11 +212,11 @@ if (sampleInfo.audioInfo.isOpenEchoCancel) {
  
 （1）音频文件 -> 解封装 -> 音频解码
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/0wFRsZMZSImBBPdotdv7YA/zh-cn_image_0000002835387479.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/8b4L08vhS4OMPhrCRMUcfg/zh-cn_image_0000002811166842.png)
  
 （2）音频解码 -> 播放
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/pSlCM_ZlT4OcXQrBifw7ew/zh-cn_image_0000002806947812.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/1RYKRxTwSAqh3p9_w-B2RA/zh-cn_image_0000002839206763.png)
  
 开播端主播可能会使用本机扬声器或耳机进行音频文件收听。若主播播放的音频文件由应用提供，则应用需同时将该音频文件编码后推流发送，以方便看播端的观众同步收听。
  
@@ -227,14 +231,18 @@ if (sampleInfo.audioInfo.isOpenEchoCancel) {
 在处理音频中断事件时，应用需主动监听音频焦点事件[OH_AudioCapturer_OnInterruptEvent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiocapturer-callbacks-struct#oh_audiocapturer_oninterruptevent)/ [OH_AudioRenderer_OnInterruptEvent()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-ohaudio-oh-audiorenderer-callbacks-struct#oh_audiorenderer_oninterruptevent)中的打断提示（InterruptHint）。建议处理方式如下：
  
 
-- 当收到终止（INTERRUPT_HINT_STOP）式打断时：此时直播音频将永久失焦，待后起音频流结束后，先起音频流不恢复播放。建议应用通过UI提示用户手动恢复音频采集/播放；
+- 
+当收到终止（INTERRUPT_HINT_STOP）式打断时：此时直播音频将永久失焦，待后起音频流结束后，先起音频流不恢复播放。建议应用通过UI提示用户手动恢复音频采集/播放；
+ 
 
-- 当收到暂停（INTERRUPT_HINT_PAUSE）式打断时：此时直播音频会暂时失焦，建议应用通过UI提示用户此时音频采集/播放已暂停；待后续收到继续（INTERRUPT_HINT_RESUME）标志时，应用可选择通过start方法重启录音流/播放流。
+- 
+当收到暂停（INTERRUPT_HINT_PAUSE）式打断时：此时直播音频会暂时失焦，建议应用通过UI提示用户此时音频采集/播放已暂停；待后续收到继续（INTERRUPT_HINT_RESUME）标志时，应用可选择通过start方法重启录音流/播放流。
+ 
 
  
 关于音频焦点冲突处理的详细原理和解决方案，开发者可以参考[音频焦点管理解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-focus-management)，关键代码如下所示：
  
-```cpp
+```CPP
 // Customize the audio interrupt event function
 static int32_t AudioCapturerOnInterruptEvent(OH_AudioCapturer *capturer, [[maybe_unused]]void* userData,
     OH_AudioInterrupt_ForceType type, OH_AudioInterrupt_Hint hint)
@@ -246,9 +254,9 @@ static int32_t AudioCapturerOnInterruptEvent(OH_AudioCapturer *capturer, [[maybe
 }
 ```
  
-```cpp
+```CPP
 // Customize the audio interrupt event function
-static int32_t OnRenderInterruptEvent(OH_AudioRenderer *renderer, [[maybe_unused]]void *userData, 
+static int32_t OnRenderInterruptEvent(OH_AudioRenderer *renderer, [[maybe_unused]]void *userData,
     OH_AudioInterrupt_ForceType type, OH_AudioInterrupt_Hint hint)
 {
     if ((type == AUDIOSTREAM_INTERRUPT_SHARE) && (hint == AUDIOSTREAM_INTERRUPT_HINT_RESUME)) {
@@ -266,11 +274,11 @@ static int32_t OnRenderInterruptEvent(OH_AudioRenderer *renderer, [[maybe_unused
  
 在直播的视频采集场景中，建议应用仅采集一路预览流，以降低直播功耗和时延。同时，在SDR直播场景下，颜色空间可配置为BT709_LIMIT，以获得更广泛的设备支持。相机视频采集流程如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/2UWopO0AQh22_CsiuH5gUA/zh-cn_image_0000002807107724.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/v4vGBiF9QwObgVVyWYjBvQ/zh-cn_image_0000002811006858.png)
  
 关于相机视频采集的具体开发步骤，开发者可参考[录像实践（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-recording-case)。其中，配置颜色空间的关键代码如下所示：
  
-```screen
+```TypeScript
 // Set the color space
 setColorSpaceBeforeCommitConfig(session: camera.VideoSession, isHdr: number): void {
   let colorSpace: colorSpaceManager.ColorSpace =
@@ -304,11 +312,11 @@ setColorSpaceBeforeCommitConfig(session: camera.VideoSession, isHdr: number): vo
  
 在视频处理过程中，开发者需要完成NativeImage的创建、SurfaceId的获取及帧可用性监听设置，为后续相机数据的处理（如美颜、滤镜等）提供基础图像载体，确保相机生产的数据能被正确接收与处理。本文建议开发者通过NativeImage绑定外部OpenGL纹理并关联相机采集数据，由系统完成视频数据的流转，开发者可重点关注shader算法的实现。具体流程如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/E-VUQT3KTqOsAY3ZvrYqAw/zh-cn_image_0000002806947804.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/t1dMHc1PScGcYBkSIuK9RA/zh-cn_image_0000002839126753.png)
  
 该环节的关键代码如下所示：
  
-```cpp
+```CPP
 bool RenderThread::CreateNativeImage()
 {
     nativeImage_ = OH_NativeImage_Create(-1, GL_TEXTURE_EXTERNAL_OES);
@@ -345,7 +353,7 @@ bool RenderThread::CreateNativeImage()
  
 在SDR直播场景下，视频编码及显示环节需注意渲染和显示的色彩空间也应配置为BT709_LIMIT，与相机采集时保持一致。关键代码如下所示：
  
-```screen
+```CPP
 // SDR set BT709
 int32_t ret = OH_NativeWindow_SetColorSpace(nativeWindow_, OH_COLORSPACE_BT709_LIMIT);
 ```
@@ -363,7 +371,9 @@ HDR Vivid是UWA认证的动态HDR视频标准，使用HDR Vivid标准进行视�
 （一）HDR Vivid视频采集
  
 
-- 采集数据格式需配置为CAMERA_FORMAT_YCRCB_P010：调用[OH_CameraManager_GetSupportedCameraOutputCapabilityWithSceneMode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-camera-manager-h#oh_cameramanager_getsupportedcameraoutputcapabilitywithscenemode)接口获取目标相机设备在录像模式（NORMAL_VIDEO）下支持的所有输出规格。该接口调用成功后，参数cameraOutputCapability会包含一个profile数组，每个profile均携带宽高属性（对应分辨率）和format属性（对应数据格式）。从profile数组中筛选同时满足以下两个条件的profile：
+- 
+采集数据格式需配置为CAMERA_FORMAT_YCRCB_P010：调用[OH_CameraManager_GetSupportedCameraOutputCapabilityWithSceneMode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-camera-manager-h#oh_cameramanager_getsupportedcameraoutputcapabilitywithscenemode)接口获取目标相机设备在录像模式（NORMAL_VIDEO）下支持的所有输出规格。该接口调用成功后，参数cameraOutputCapability会包含一个profile数组，每个profile均携带宽高属性（对应分辨率）和format属性（对应数据格式）。从profile数组中筛选同时满足以下两个条件的profile：
+ 
 
 - 分辨率条件：profile的宽、高属性符合业务场景需求（例如根据屏幕尺寸、录像清晰度要求设定的宽高范围）。
 
@@ -371,19 +381,25 @@ HDR Vivid是UWA认证的动态HDR视频标准，使用HDR Vivid标准进行视�
 
  
 
+- 
+采集颜色空间需配置为OH_COLORSPACE_BT2020_HLG_LIMIT：调用[OH_CaptureSession_GetSupportedColorSpaces()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-capture-session-h#oh_capturesession_getsupportedcolorspaces)接口查询当前采集会话（Camera_CaptureSession）支持的所有颜色空间配置，遍历supportedColorSpaces列表，筛选出颜色空间项OH_COLORSPACE_BT2020_HLG_LIMIT。调用[OH_CaptureSession_SetActiveColorSpace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-capture-session-h#oh_capturesession_setactivecolorspace)接口将筛选出的OH_COLORSPACE_BT2020_HLG_LIMIT设置为采集会话的活跃颜色空间。
  
-
-- 采集颜色空间需配置为OH_COLORSPACE_BT2020_HLG_LIMIT：调用[OH_CaptureSession_GetSupportedColorSpaces()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-capture-session-h#oh_capturesession_getsupportedcolorspaces)接口查询当前采集会话（Camera_CaptureSession）支持的所有颜色空间配置，遍历supportedColorSpaces列表，筛选出颜色空间项OH_COLORSPACE_BT2020_HLG_LIMIT。调用[OH_CaptureSession_SetActiveColorSpace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-capture-session-h#oh_capturesession_setactivecolorspace)接口将筛选出的OH_COLORSPACE_BT2020_HLG_LIMIT设置为采集会话的活跃颜色空间。
 
  
 （二）HDR Vivid视频处理
  
 
-- OpenGL环境需配置为10bit YUV格式：首先需构建符合10bit YUV格式要求的EGL配置属性数组，明确YUV相关参数。然后调用eglChooseConfig函数，从EGL显示设备中筛选符合上述10bit YUV属性的配置。
+- 
+OpenGL环境需配置为10bit YUV格式：首先需构建符合10bit YUV格式要求的EGL配置属性数组，明确YUV相关参数。然后调用eglChooseConfig函数，从EGL显示设备中筛选符合上述10bit YUV属性的配置。
+ 
 
-- 通过NativeImage获取NativeBuffer：通过[OH_NativeImage_AcquireNativeWindowBuffer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-image-h#oh_nativeimage_acquirenativewindowbuffer)接口从NativeImage对象中获取NativeBuffer，该缓冲区将作为后续OpenGL纹理数据的来源。
+- 
+通过NativeImage获取NativeBuffer：通过[OH_NativeImage_AcquireNativeWindowBuffer()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-image-h#oh_nativeimage_acquirenativewindowbuffer)接口从NativeImage对象中获取NativeBuffer，该缓冲区将作为后续OpenGL纹理数据的来源。
+ 
 
-- 通过FrameBuffer绑定纹理进行10bit YUV数据处理：通过EGLImage将NativeBuffer关联为OpenGL纹理，再绑定到FrameBuffer完成10bit YUV数据的渲染/处理。
+- 
+通过FrameBuffer绑定纹理进行10bit YUV数据处理：通过EGLImage将NativeBuffer关联为OpenGL纹理，再绑定到FrameBuffer完成10bit YUV数据的渲染/处理。
+ 
 
  
 （三）动态元数据复用方案
@@ -391,10 +407,14 @@ HDR Vivid是UWA认证的动态HDR视频标准，使用HDR Vivid标准进行视�
 如果对相机输出内容没有后处理要求，保持原汁原味输出，可以从相机中获取动态元数据，传递到编码器。主要步骤如下：
  
 
-- 获取HDR Vivid动态元数据和颜色空间：首先通过[OH_NativeBuffer_GetColorSpace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-buffer-h#oh_nativebuffer_getcolorspace)接口从输入NativeBuffer中读取当前帧的颜色空间信息。然后通过调用[OH_NativeBuffer_GetMetadataValue()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-buffer-h#oh_nativebuffer_getmetadatavalue)接口读取输入缓冲区中HDR Vivid所需的三类核心元数据（元数据类型、静态元数据、动态元数据）。
+- 
+获取HDR Vivid动态元数据和颜色空间：首先通过[OH_NativeBuffer_GetColorSpace()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-buffer-h#oh_nativebuffer_getcolorspace)接口从输入NativeBuffer中读取当前帧的颜色空间信息。然后通过调用[OH_NativeBuffer_GetMetadataValue()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-buffer-h#oh_nativebuffer_getmetadatavalue)接口读取输入缓冲区中HDR Vivid所需的三类核心元数据（元数据类型、静态元数据、动态元数据）。
+ 
 
-- 设置HDR Vivid动态元数据和颜色空间：将上一步读取到的颜色空间和HDR Vivid元数据，通过对应的设置函数写入输出NativeBuffer中，确保输出帧能正确承载HDR Vivid效果，操作需按“颜色空间→元数据”的顺序执行，避免依赖项缺失导致配置无效。
-如果在调整相机输出内容后需要重新生成动态元数据，具体开发指导，开发者可以参考[《视频动态元数据生成》](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/generate-video-dynamic-metadata)。
+- 
+设置HDR Vivid动态元数据和颜色空间：将上一步读取到的颜色空间和HDR Vivid元数据，通过对应的设置函数写入输出NativeBuffer中，确保输出帧能正确承载HDR Vivid效果，操作需按“颜色空间→元数据”的顺序执行，避免依赖项缺失导致配置无效。
+ 
+如果在调整相机输出内容后需要重新生成动态元数据，具体开发指导，开发者可以参考[视频动态元数据生成](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/generate-video-dynamic-metadata)。
  
 
  
@@ -412,7 +432,7 @@ ROI（Region of Interesting）编码是指对感兴趣区域和非感兴趣区�
  
 ROI区域的坐标范围可由开发者自主指定。例如，开发者可以借助“美颜模块”的人脸识别功能，将检测输出的人脸区域范围作为ROI区域，并随视频的每一帧同步输出。开发者也可以利用相机的人脸区域检测能力来获取ROI区域（实际应用需先确认该能力是否受支持）。关于ROI编码具体开发指导，开发者可以参考[ROI视频编码](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-encoding-roi)。
  
-```cpp
+```CPP
 // Static callback function: Used to handle encoder requests for input parameters
 static void OnNeedInputParameter(OH_AVCodec *codec, uint32_t index, OH_AVFormat *parameter, void *userData)
 {
@@ -466,7 +486,7 @@ static void OnNeedInputParameter(OH_AVCodec *codec, uint32_t index, OH_AVFormat 
 
 直播作为典型的应用重负载场景，其系统性能设计直接影响设备续航、发热等关键指标，从而进一步影响用户体验。系统提供压力反馈监测方案，以帮助应用优化直播场景的性能及功耗。开发者可使用系统提供的压力反馈接口[on('systemPressureLevelChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-camera-videosession#onsystempressurelevelchange20)，根据系统压力动态调整直播场景负载，例如在系统压力过大时主动进行动态应用负载降级。
  
-```screen
+```TypeScript
 systemPressureLevelChangeCallback(err: BusinessError, systemPressureLevel: camera.SystemPressureLevel): void {
   if (err !== undefined && err.code !== 0) {
     Logger.error(TAG, `Callback Error, errorCode: ${err.code}`);
@@ -495,7 +515,7 @@ registerSystemPressureLevelChangeCallback(videoSession: camera.VideoSession): vo
  
 不能，正常情况下本机扬声器播放的声音会被回声消除算法抑制掉。如果需要在启用高保真音频采集的同时录制本机扬声器播放的声音，建议可同时启动一个系统内录（参考[使用AVScreenCaptureRecorder录屏写文件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-avscreencapture-arkts)）的录音工作流。
  
-（3）相机在多设备（手机、大折叠、阔折叠、三折叠、平板）上如何实现正常状态和折叠状态切换时的预览旋转、切换镜头等功能？
+（3）相机在多设备（直板机、大折叠、阔折叠、三折叠、平板）上如何实现正常状态和折叠状态切换时的预览旋转、切换镜头等功能？
  
 设备形态较多，直播相机页面的多设备适配是开发者需面临的一大挑战。由于不同设备的屏幕尺寸、相机镜头、折叠形态以及系统特性等方面存在较大差异，相机界面的开发往往会遇到一系列兼容性问题，影响用户体验。
  
@@ -507,7 +527,7 @@ registerSystemPressureLevelChangeCallback(videoSession: camera.VideoSession): vo
  
 该场景下，建议应用可在直播推后台时发送一张如“主播暂时离开”的画面垫片以告知看播端观众此时主播离开，音视频采集暂停。同时为满足后台存活需求，业务需向系统申请一个数据传输的[长时任务（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task)，且持续发送直播画面垫片以满足数据传输长时任务的流量监控需求，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/cpcOxDloRNa8XVl6IGTPlQ/zh-cn_image_0000002835387471.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/7cylmUt2QpuMINaDBk13RQ/zh-cn_image_0000002811166844.png)
  
 （5）同一页面内的相机切换生命周期如何管理？
  
@@ -537,12 +557,16 @@ registerSystemPressureLevelChangeCallback(videoSession: camera.VideoSession): vo
  
 获取音频流时间戳的接口推荐使用最新的[OH_AudioRenderer_GetAudioTimestampInfo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiorenderer-h#oh_audiorenderer_getaudiotimestampinfo)，该接口适配了倍速播放能力，相比[OH_AudioRenderer_GetTimestamp()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-audiorenderer-h#oh_audiorenderer_gettimestamp)功能更为完备。关于音画同步的具体开发指导，开发者可参考[音画同步](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-video-synchronization)最佳实践。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/IEoeeFSKSuGfJau_rsB5QA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/9rdYul4vT6-w9HqNJrNsHQ/caution_3.0-zh-cn.png) 
 
 
-- 在音频启动前，timestamp和framePosition返回结果为0。为避免卡顿等问题，建议开发者此时暂不同步，视频帧可直接送显。当获取到实际音频渲染时间戳时，再根据视频帧PTS和音频渲染位置计算延迟。
+- 
+在音频启动前，timestamp和framePosition返回结果为0。为避免卡顿等问题，建议开发者此时暂不同步，视频帧可直接送显。当获取到实际音频渲染时间戳时，再根据视频帧PTS和音频渲染位置计算延迟。
+ 
 
-- 当framePosition和timestamp以稳定的速度前进后，建议调用OH_AudioRenderer_GetAudioTimestampInfo接口的频率不要过于频繁。推荐每200ms调用一次，也可以每分钟调用一次，最好不要低于200ms一次，频繁调用可能会带来功耗问题。因此在能保证音画同步效果的情况下，不需要频繁地查询时间戳。
+- 
+当framePosition和timestamp以稳定的速度前进后，建议调用OH_AudioRenderer_GetAudioTimestampInfo接口的频率不要过于频繁。推荐每200ms调用一次，也可以每分钟调用一次，最好不要低于200ms一次，频繁调用可能会带来功耗问题。因此在能保证音画同步效果的情况下，不需要频繁地查询时间戳。
+ 
 
  
 
@@ -572,23 +596,33 @@ registerSystemPressureLevelChangeCallback(videoSession: camera.VideoSession): vo
 （二）痛点分析
  
 
-- 由于直播间灯光、开播设备等环境因素，电商直播经常会因为色差、瑕疵隐藏等质量问题而面临高退货率，从而影响整体收益。
+- 
+由于直播间灯光、开播设备等环境因素，电商直播经常会因为色差、瑕疵隐藏等质量问题而面临高退货率，从而影响整体收益。
+ 
 
-- 直播间主播在试穿服装、示范化妆等展示环节中，往往需要针对服饰与妆容细节内容进行精细化讲解，调焦时间长、主播频繁移动导致失焦，会影响消费者对展示商品的了解与观察，影响看播的沉浸感。
+- 
+直播间主播在试穿服装、示范化妆等展示环节中，往往需要针对服饰与妆容细节内容进行精细化讲解，调焦时间长、主播频繁移动导致失焦，会影响消费者对展示商品的了解与观察，影响看播的沉浸感。
+ 
 
  
 （三）解决方案
  
 
-- 使用系统的红枫摄像能力进行直播，获得更好的商品色彩准确度
+- 
+使用系统的红枫摄像能力进行直播，获得更好的商品色彩准确度
+ 
 相机的红枫原色能力，通过150万光谱分辨率、9通道，捕捉更多光谱信息，从而大幅提升色彩还原准确性。借助色准的视觉效果，搭配主播专业的外观讲解，助力消费者更直观、更高效地感受商品色准。
  
 
-- HDR Vivid视频直播
+- 
+HDR Vivid视频直播
+ 
 通过HDR Vivid直播模式能够达到高光不过曝、暗部有细节，画面层次更加丰富，色彩更加精准鲜活，能有效地还原真实场景，搭配高清的分辨率，可以让主播人物、背景等更清晰可见，给看播端观众更好更沉浸的体验。
  
 
-- ROI编码，让直播核心区域画质更清晰
+- 
+ROI编码，让直播核心区域画质更清晰
+ 
 通过系统的ROI编码能力，可以提升指定核心区域的细节展示，结合主播知识介绍实现内容种草与价值传达，帮助消费者更好地理解直播商品介绍。
  
 
@@ -604,19 +638,27 @@ registerSystemPressureLevelChangeCallback(videoSession: camera.VideoSession): vo
 （二）痛点分析
  
 
-- 娱乐直播常见的场景包括歌唱、舞蹈等，需要将设备或其他外界干扰因素对收音的影响降到最低，尽量还原主播原声。
+- 
+娱乐直播常见的场景包括歌唱、舞蹈等，需要将设备或其他外界干扰因素对收音的影响降到最低，尽量还原主播原声。
+ 
 
-- 娱乐主播的颜值是观众关注的重点之一，需要保障核心区域的画面清晰度。
+- 
+娱乐主播的颜值是观众关注的重点之一，需要保障核心区域的画面清晰度。
+ 
 
  
 （三）解决方案
  
 
-- 高保真拾音
+- 
+高保真拾音
+ 
 使用系统提供的高保真音频采集能力，可以让采集到的音频信号尽可能接近原声。同时，AUDIOSTREAM_SOURCE_TYPE_LIVE录音流所提供的高保真回声消除能力，可以让娱乐主播在连麦PK时也有高清的演唱、舞蹈伴奏效果。
  
 
-- ROI编码
+- 
+ROI编码
+ 
 将颜值主播的人脸核心区域分配更多码率，对其进行高质量编码，对主播周边背景等非重要场景分配较少码率，在确保主播本身画质高效果好的情况下还可以节省网络带宽，确保直播画面整体的高质量。
  
 
@@ -638,11 +680,15 @@ registerSystemPressureLevelChangeCallback(videoSession: camera.VideoSession): vo
 （三）解决方案
  
 
-- 红枫原色
+- 
+红枫原色
+ 
 使用相机的红枫原色能力，让观众在观看直播时尽可能地看到户外的真实场景，带来更切身实际的感受。
  
 
-- 接入系统压力反馈监控主动调整户外直播功耗
+- 
+接入系统压力反馈监控主动调整户外直播功耗
+ 
 推荐应用接入系统的压力反馈接口，根据户外直播系统压力情况主动在直播流畅度和功耗之间做平衡，避免长时间户外直播时硬件过载发热，影响户外直播的效果和时长。
  
 

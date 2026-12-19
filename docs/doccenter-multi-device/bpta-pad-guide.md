@@ -3,41 +3,49 @@
 []()[]()  
 # 平板应用开发
  
-
+ 
 []()[]()
 #### 概述
 
 平板作为常用的移动端设备，在日常生活中发挥着重要作用，是HarmonyOS 1+8设备全场景一体化体验中不可或缺的部分。
  
- 
 相对于直板机，平板设备有以下明显特点：
  
 
-- 平板设备拥有较高分辨率的大屏幕，可以用来展示更多内容，实现高效学习、娱乐或办公。
+- 
+平板设备拥有较高分辨率的大屏幕，可以用来展示更多内容，实现高效学习、娱乐或办公。
+  
 
-- 平板支持横向和竖向手持。
+- 
+平板支持横向和竖向手持。
+  
 
-- 平板支持全屏、分屏、自由多窗、悬浮窗四种窗口模式显示应用。
+- 
+平板支持全屏、分屏、自由多窗、悬浮窗四种窗口模式显示应用。
+  
 
-- 平板可以通过无线方式（如蓝牙）外接键鼠。
+- 
+平板可以通过无线方式（如蓝牙）外接键鼠。
+  
 
  
 当前平板产品主要包括：MatePad Edge系列、MatePad Pro系列、MatePad Mini系列、MatePad Air系列、MatePad系列和MatePad SE系列。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/bdAQNRBXQnCdkxHpqihNgA/zh-cn_image_0000002835388073.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/8yY3cdt2R8mJhQMqtOZXoA/zh-cn_image_0000002838771091.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/bINe-JVkRTSLSUBRxVZGhQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Eah8jeaZR2KZ0u1xrIbufg/note_3.0-zh-cn.png) 
+ 
 本文聚焦于平板应用的体验提升开发指导。如需多设备开发的基础通用能力指导，请参考“[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)”系列文章。
- 
+  
 
  
+  
 []()[]()
 #### 产品硬件说明
 
 本章将介绍平板的屏幕方向、屏幕尺寸以及相机硬件参数等信息。
  
- 
+  
 []()[]()
 #### [h2]屏幕规格信息
 
@@ -45,113 +53,33 @@
   
 
 
- | 
-屏幕旋转角(rotation)
-   | 
-0(0度)
-   | 
-1(90度)
-   | 
-2(180度)
-   | 
-3(270度)
+ | 屏幕旋转角(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/u5l1opIETRSm62-lJqi3Og/zh-cn_image_0000002810651160.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/dqUZ5pVwQqisk7Fw7T_h6Q/zh-cn_image_0000002810491160.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/RnPMbtovTQuPRQKnIxwxug/zh-cn_image_0000002838651081.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/39Yv5kRvQ7SnpXViSmaTGg/zh-cn_image_0000002838771093.png) 
  
- | 
-效果图
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-oQT7Y3LQBuDXPx1Zs0Wvw/zh-cn_image_0000002807108334.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/E4gc_YeqQjS01pDO5XheJQ/zh-cn_image_0000002806948402.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/i7luYDp2RumL3W6PJC8LXA/zh-cn_image_0000002835388087.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/GDCB-sYTStGl_ZcC-HlTRQ/zh-cn_image_0000002835388081.png)
-  
+ | 屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10))  | 横屏LANDSCAPE  | 竖屏PORTRAIT  | 反向横屏LANDSCAPE_INVERTED  | 反向竖屏PORTRAIT_INVERTED 
  
- | 
-屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10))
-   | 
-横屏LANDSCAPE
-   | 
-竖屏PORTRAIT
-   | 
-反向横屏LANDSCAPE_INVERTED
-   | 
-反向竖屏PORTRAIT_INVERTED
-  
- 
- | 
-屏幕ID
-   | 
-0
-   | 
-0
-   | 
-0
-   | 
-0
-  
+ | 屏幕ID  | 0  | 0  | 0  | 0 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/yxgec1T3STW7NZ5WmuNLrQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/OUn7gZ4eQM68yXvgLPWHuw/note_3.0-zh-cn.png) 
+ 
 MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸 2025、MatePad 11.5 S 2025，这四款平板设备符合上表的屏幕旋转角度和屏幕方向。MatePad Mini与这四款平板设备不一致，可参考下表。
- 
+  
 
  
 下面以MatePad Mini设备为例，介绍其效果图、分辨率以及横纵断点，请参见下表所示的对应关系。
   
 
 
- | 
-屏幕旋转角(rotation)
-   | 
-0(0度)
-   | 
-1(90度)
-   | 
-2(180度)
-   | 
-3(270度)
+ | 屏幕旋转角(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
-  
- | 
-效果图
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/L_M-8mfkTyehWEs3MhMaZQ/zh-cn_image_0000002835388067.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/v8yrh09JS46PHQdmTiwXOQ/zh-cn_image_0000002806948432.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/aw8_CrIpT_yM6HEQNr6-Vw/zh-cn_image_0000002835548059.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/WTf4h_HcRCuclF4vplE0-g/zh-cn_image_0000002806948406.png)
-  
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/hpZbZcSoTlGvaqI3cBuO2Q/zh-cn_image_0000002810651164.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/el-5Ge7bSUqLAIYWto-5LA/zh-cn_image_0000002810491162.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/fmVH2Pn3TM-lApRnOI82Sg/zh-cn_image_0000002838651083.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/UFYqV5u0TkypsbtDERt-KQ/zh-cn_image_0000002838771095.png) 
  
- | 
-屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10))
-   | 
-竖屏PORTRAIT
-   | 
-反向横屏LANDSCAPE_INVERTED
-   | 
-反向竖屏PORTRAIT_INVERTED
-   | 
-横屏LANDSCAPE
-  
+ | 屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#orientation10))  | 竖屏PORTRAIT  | 反向横屏LANDSCAPE_INVERTED  | 反向竖屏PORTRAIT_INVERTED  | 横屏LANDSCAPE 
  
- | 
-屏幕ID
-   | 
-0
-   | 
-0
-   | 
-0
-   | 
-0
-  
+ | 屏幕ID  | 0  | 0  | 0  | 0 
   
  
  
@@ -159,69 +87,21 @@ MatePad Pro 13.2英寸 2025、MatePad Pro 12.2英寸 2025、MatePad Air 12英寸
   
 
 
- | 
-常见平板产品型号
-   | 
-分辨率px
-   | 
-分辨率vp(向下取整)
-   | 
-横向断点+纵向断点
+ | 常见平板产品型号  | 分辨率px  | 分辨率vp (向下取整)  | 横向断点+纵向断点 
   
-  
- | 
-MatePad Pro 13.2英寸 2025
-   | 
-2880*1920
-   | 
-1440*960
-   | 
-横屏/反向横屏：xl/sm，竖屏/反向竖屏：lg/lg
-  
+ | MatePad Pro 13.2英寸 2025  | 2880*1920  | 1440*960  | 横屏/反向横屏：xl/sm，竖屏/反向竖屏：lg/lg 
  
- | 
-MatePad Pro 12.2英寸 2025
-   | 
-2800*1840
-   | 
-1317*865
-   | 
-横屏/反向横屏：lg/sm，竖屏/反向竖屏lg/lg
-  
+ | MatePad Pro 12.2英寸 2025  | 2800*1840  | 1317*865  | 横屏/反向横屏：lg/sm，竖屏/反向竖屏lg/lg 
  
- | 
-MatePad Air 12英寸 2025
-   | 
-2800*1840
-   | 
-1244*817
-   | 
-横屏/反向横屏：lg/sm，竖屏/反向竖屏md/lg
-  
+ | MatePad Air 12英寸 2025  | 2800*1840  | 1244*817  | 横屏/反向横屏：lg/sm，竖屏/反向竖屏md/lg 
  
- | 
-MatePad 11.5 S 2025
-   | 
-2800*1840
-   | 
-1120*736
-   | 
-横屏/反向横屏：lg/sm，竖屏/反向竖屏md/lg
-  
+ | MatePad 11.5 S 2025  | 2800*1840  | 1120*736  | 横屏/反向横屏：lg/sm，竖屏/反向竖屏md/lg 
  
- | 
-MatePad Mini
-   | 
-2560 *1600
-   | 
-1077*673
-   | 
-横屏/反向横屏：lg/sm，竖屏/反向竖屏md/lg
-  
+ | MatePad Mini  | 2560 *1600  | 1077*673  | 横屏/反向横屏：lg/sm，竖屏/反向竖屏md/lg 
   
  
  
- 
+  
 []()[]()
 #### [h2]相机硬件信息
 
@@ -229,121 +109,65 @@ MatePad Mini
   
 
 
- | 
-屏幕旋转角度(rotation)
-   | 
-0(0度)
-   | 
-1(90度)
-   | 
-2(180度)
-   | 
-3(270度)
+ | 屏幕旋转角度(rotation)  | 0(0度)  | 1(90度)  | 2(180度)  | 3(270度) 
   
+ | 示意图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/1h0rt-VUTJmeykHU3oTd5w/zh-cn_image_0000002810651166.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/mHtjv-frQ0uuagELoTDTPg/zh-cn_image_0000002810491164.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/VySP5KNiR7q6mkHDeSjveA/zh-cn_image_0000002838651085.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/_KyX1gvpQCyE4OC_QBGPXw/zh-cn_image_0000002838771097.png) 
  
- | 
-示意图
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QyzSnWmQSsKtBoFWVj6DOQ/zh-cn_image_0000002835388089.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ZKn2dwPARCeQ2Q4l7qCv2w/zh-cn_image_0000002806948408.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/sHbWVEwqSRqSLXEPIGPGFA/zh-cn_image_0000002806948404.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/r57GviTiSya50IB9B8TUgA/zh-cn_image_0000002806948428.png)
-  
+ | 后置相机镜头角度  | 90度  | 90度  | 90度  | 90度 
  
- | 
-后置相机镜头角度
-   | 
-90度
-   | 
-90度
-   | 
-90度
-   | 
-90度
-  
+ | 后置相机拍摄预览流旋转角度  | 90度  | 180度  | 270度  | 0度 
  
- | 
-后置相机拍摄预览流旋转角度
-   | 
-90度
-   | 
-180度
-   | 
-270度
-   | 
-0度
-  
+ | 前置相机镜头角度  | 270度  | 270度  | 270度  | 270度 
  
- | 
-前置相机镜头角度
-   | 
-270度
-   | 
-270度
-   | 
-270度
-   | 
-270度
-  
- 
- | 
-前置相机拍摄预览流旋转角度
-   | 
-270度
-   | 
-0度
-   | 
-90度
-   | 
-180度
-  
+ | 前置相机拍摄预览流旋转角度  | 270度  | 0度  | 90度  | 180度 
   
  
  
- 
+  
 []()[]()
 #### 创新与体验提升
 
- 
+  
 []()[]()
 #### [h2]交互跟手
 
 相较于直板机，平板拥有更宽广的显示视野，信息承载量更大，用户可操作范围也更广。为进一步提升平板大屏的使用体验，建议适配系统全新交互能力，通过接入智感握姿、跟手弹窗和跟手半模态等新特性，让用户操作更快捷、高效。
  
 
-- 跟手弹框：为了减少用户操作路径过长的情况，在平板上可通过跟手弹窗进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ZuO956OeSJinvWtg_DyG_A/zh-cn_image_0000002835548067.png)
+- 
+跟手弹框：为了减少用户操作路径过长的情况，在平板上可通过跟手弹窗进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/DhpqtGrpSvK5YTTJCT4eJA/zh-cn_image_0000002810651168.png)
+  
 通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-awareness-motion#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
- 
+  
 
-- 跟手半模态：在平板上，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/36mO8GDTRRGZHnxJ9AA4gA/zh-cn_image_0000002835388061.png)
+- 
+跟手半模态：在平板上，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/LoXG_aYNQb-NBMkBcPOFuQ/zh-cn_image_0000002810491166.png)
+  
 使用[bindSheet](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手弹窗。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]悬浮组件
 
 在平板设备上，可借助[HdsTab](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件的[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#barfloatingstyle)属性实现悬浮导航栏，进一步释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，可适配大屏的分区操作，有效提升操作效率与使用体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/VXHLl9KdSv-BGELrhX8Faw/zh-cn_image_0000002807108342.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/lt2TyxztQfOFUt4h1C3XOg/zh-cn_image_0000002838651087.png)
  
- 
+  
 []()[]()
 #### [h2]视频自适应沉浸
 
-平板设备可依托大屏带来的开阔视野提升视频观看体验，同时为避免画面出现拉伸、裁剪、比例异常等问题，建议采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，引导用户聚焦视频内容，提升整体观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-diff#section1452572513130)章节。
+平板设备可依托大屏带来的开阔视野提升视频观看体验，同时为避免画面出现拉伸、裁剪、比例异常等问题，建议采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，引导用户聚焦视频内容，提升整体观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-screen-diff#视频适配不同尺寸屏幕)章节。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-_WzjWNOScy0xJMqxgtuOQ/zh-cn_image_0000002806948410.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/1heKp1qxT3m42xpejx3Cjw/zh-cn_image_0000002838771099.gif)
  
- 
+  
 []()[]()
 #### [h2]手写笔适配
 
@@ -351,49 +175,53 @@ MatePad Mini
  
 手写笔作为平板的最佳搭档，支持无感连接与低延迟传输，开盒即用，适用于全局批注、提笔速记及按键遥控等功能场景，实现流畅自然的书写与交互体验。系统提供的[Pen Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/pen-introduction)能力，可助力开发者灵活接入手写套件、全局取色、一笔成形等接口，提升书写交互的扩展性与创作效率。
  
- 
+  
 []()[]()
 #### [h2]键鼠适配
 
 除触控屏交互外，平板还支持外接键鼠进行交互，键鼠交互事件的适配应包含：
  
 
-- 鼠标悬浮效果：平板设备中，应用内可交互UI组件建议适配鼠标悬浮效果。开发方案请参考[交互归一](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section088812013815)进行适配。
+- 
+鼠标悬浮效果：平板设备中，应用内可交互UI组件建议适配鼠标悬浮效果。开发方案请参考[交互归一](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#交互归一)进行适配。
+  
 
-- 键盘快捷键：应用需支持常用快捷键响应，提升用户操作效率。开发方案请参考[交互归一](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section088812013815)进行适配。
+- 
+键盘快捷键：应用需支持常用快捷键响应，提升用户操作效率。开发方案请参考[交互归一](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#交互归一)进行适配。
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/OuRn5zO1RDiFmyjK50hrxA/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/-tqPf609Qq6SY69pmOaG9Q/note_3.0-zh-cn.png) 
+ 
 外接键盘时，系统默认提供ESC按键事件，若应用未监听ESC事件，则返回上一页。onKeyEvent事件是默认冒泡的，在其回调方法中，若按键事件已完成处理，建议返回true完成事件消费，避免事件继续向上冒泡，造成上层节点重复响应，导致按键事件被触发多次。
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]焦点导航
 
-平板设备接入键盘与应用程序进行间接交互时，建议将页面中可操作元素设置为可获焦状态，并配置获焦视觉效果，清晰指示当前焦点位置，以保证交互体验。开发方案请参考[焦点事件](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section168661941154220)。
+平板设备接入键盘与应用程序进行间接交互时，建议将页面中可操作元素设置为可获焦状态，并配置获焦视觉效果，清晰指示当前焦点位置，以保证交互体验。开发方案请参考[焦点事件](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#焦点事件)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/RKOrneABQXWilt5UX6Kokg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/md9YcHllSeygBLtCgbL-gg/note_3.0-zh-cn.png) 
+ 
+通常情况下，平板设备以触控交互为主，可通过[交互归一](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#交互归一)完成基础适配；当外接键鼠时，可额外适配鼠标悬浮效果、键盘快捷键及焦点导航，完善多输入方式的操作体验。
+  
 
-通常情况下，平板设备以触控交互为主，可通过[交互归一](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-interaction#section088812013815)完成基础适配；当外接键鼠时，可额外适配鼠标悬浮效果、键盘快捷键及焦点导航，完善多输入方式的操作体验。
  
-
- 
- 
+  
 []()[]()
 #### [h2]全景多窗
 
 [全景多窗](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/multi-window-intro#全景多窗)旨在帮助用户高效处理多个任务。通过全景多窗，用户可以突破物理屏幕局限，在同一屏幕内并行运行多款应用，实现应用间快捷切换，提升操作效率。相较于直板机，平板拥有更大的显示视野，具备更强的信息展示与内容承载能力。横屏状态下可依托全景多窗能力，充分利用大屏空间优势，最高支持三个窗口同屏并行运行，助力用户一边浏览资讯、一边编辑内容、一边沟通办公，多任务同步处理、互不冲突，实现办公、娱乐、日常操作一站式协同。
  
- 
+  
 []()[]()
 #### 兼容模式
 
 本章节介绍平板兼容模式的运行规则、适配要点及分栏显示相关配置与优化方式。
  
- 
+  
 []()[]()
 #### [h2]兼容运行
 
@@ -401,17 +229,21 @@ MatePad Mini
  
 应用在横屏状态运行时将自动进入兼容模式（可通过竖屏旋转为横屏、横屏冷启动两种方式触发）。窗口高度有两种设置方式：
  
- 
 
-- 设置为屏幕高度，且窗口宽度与高度的比例为9:18。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/y-H211w2TkOGxICWr_F57Q/zh-cn_image_0000002807108340.png)
+- 
+设置为屏幕高度，且窗口宽度与高度的比例为9:18。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/M_S36R7ERuif53DNKZYM1Q/zh-cn_image_0000002810651170.png)
+  
 
-- 设置为屏幕高度，且窗口宽度与高度的比例为1:1。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/lO9-6E5GQ4-J0mm_ICGRLg/zh-cn_image_0000002835388069.png)
+- 
+设置为屏幕高度，且窗口宽度与高度的比例为1:1。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Tr72VHPtQxu7rpNunq9C6Q/zh-cn_image_0000002810491168.png)
+  
 
  
+  
 []()[]()
 #### [h2]兼容运行工程配置
 
@@ -431,12 +263,16 @@ MatePad Mini
 在平板设备上，应用进入小窗需满足以下方向策略任一条件：
  
 
-- module.json5中Ability的"orientation"配置（仅支持竖屏）应选择以下选项之一：{"portrait", "portrait_inverted", "auto_rotation_portrait", "auto_rotation_portrait_restricted"}。
+- 
+module.json5中Ability的"orientation"配置（仅支持竖屏）应选择以下选项之一：{"portrait", "portrait_inverted", "auto_rotation_portrait", "auto_rotation_portrait_restricted"}。
+  
 
-- module.json5中Ability的"orientation"配置（仅支持竖屏）应设置为"unspecified"或"locked"之一，且deviceTypes仅限于"phone"。
+- 
+module.json5中Ability的"orientation"配置（仅支持竖屏）应设置为"unspecified"或"locked"之一，且deviceTypes仅限于"phone"。
+  
 
  
- 
+  
 []()[]()
 #### [h2]应用兼容性测试
 
@@ -444,168 +280,118 @@ MatePad Mini
  
 应用安装完成后，进入设置->显示和亮度->强制横屏，将显示比例调整为原始比例，即可退出兼容模式，用于调试适配。
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6Ub4rcxfSAOH07Oatk3dcw/zh-cn_image_0000002838651089.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5gIZpQltSPaEt-C6X5DxKQ/zh-cn_image_0000002835388065.png)
- 
+  
 []()[]()
 #### [h2]兼容运行上架配置
 
 应用上架过程中，默认将以兼容模式上架平板设备，如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/JfnIDsjfTXeVO2gag0R0Ig/zh-cn_image_0000002835388083.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4mumFj-iTr6EhSGoXp0iBg/zh-cn_image_0000002838771101.png)
  
- 
+  
 []()[]()
 #### [h2]需要排查或简单适配的内容
 
 原则上，兼容运行的应用仅需针对差异点做少量适配，或无需额外适配；具体适配要求可参考下文说明逐一排查处理。
  
 
-- 相机显示差异
+- 
+相机显示差异
+ 
 建议严格按照规范完成相机适配，保证图像方向与角度正常，避免画面挤压。详情请参考：[Camera Kit（相机服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-kit)。
- 
+  
 
-- 接口行为差异：Display尺寸与屏幕方向相关接口存在行为差异，具体如下表所示。 
-
-
- | 
-差异点
-   | 
-差异影响
-   | 
-相关场景
-  
-  
- | 
-Display尺寸
-   | 
-兼容模式下，通过display.getAllDisplays()、display.getDisplayByIdSync()、display.getDefaultDisplaySync()获取到的Display.width、Display.height以及DPI，并非设备实际的分辨率和DPI。
-   | 
-平板横屏竖显场景；平板自由多窗模式：自由窗口和最大化场景。
-  
- 
- | 
-方向请求
-   | 
-兼容模式下，应用通过window.setPreferredOrientation()切换横竖屏方向时，仅会使应用窗口在横屏全屏与竖屏居中两种形态间切换，不会改变设备实际屏幕方向。
-   | 
-平板横屏竖显场景；平板自由多窗模式：自由窗口和最大化场景。
-  
-  
- 
- 
-
-- PhotoPicker体验差异：平板支持使用PhotoPicker组件访问图片/视频。不同Picker访问范围如下表所示。 
+- 
+接口行为差异：Display尺寸与屏幕方向相关接口存在行为差异，具体如下表所示。
+   
 
 
- | 
-Picker
-   | 
-可访问范围
+ | 差异点  | 差异影响  | 相关场景 
   
-  
- | 
-PhotoPicker(PhotoViewPicker)
-   | 
-支持访问媒体库内的图片/视频；支持保存图片/视频到媒体库。
+ | Display尺寸  | 兼容模式下，通过display.getAllDisplays()、display.getDisplayByIdSync()、display.getDefaultDisplaySync()获取到的Display.width、Display.height以及DPI，并非设备实际的分辨率和DPI。  | 平板横屏竖显场景；平板自由多窗模式：自由窗口和最大化场景。 
+ 
+ | 方向请求  | 兼容模式下，应用通过window.setPreferredOrientation()切换横竖屏方向时，仅会使应用窗口在横屏全屏与竖屏居中两种形态间切换，不会改变设备实际屏幕方向。  | 平板横屏竖显场景；平板自由多窗模式：自由窗口和最大化场景。 
   
  
- | 
-FilePicker(DocumentViewPicker)
-   | 
-支持访问公共目录下的文件；支持保存图片/视频/文件到公共目录。
   
+
+- 
+PhotoPicker体验差异：平板支持使用PhotoPicker组件访问图片/视频。不同Picker访问范围如下表所示。
+   
+
+
+ | Picker  | 可访问范围 
+  
+ | PhotoPicker(PhotoViewPicker)  | 支持访问媒体库内的图片/视频；支持保存图片/视频到媒体库。 
+ 
+ | FilePicker(DocumentViewPicker)  | 支持访问公共目录下的文件；支持保存图片/视频/文件到公共目录。 
   
  
- 
+  
 对于PhotoPicker体验差异，建议采用如下方案进行适配。
- 
+  
 应用对媒体库进行访问或保存操作时，可继续使用PhotoPicker；若应用需要访问或保存媒体库以外的文件，建议使用FilePicker。
-
-- 查看文件：FilePicker支持访问公共目录文件及媒体库（图库）中的图片和视频。
-
-- 保存文件：应用可通过FilePicker的save模式，由用户自主选择公共目录完成文件保存。
-
- 
   
 
+- 
+查看文件：FilePicker支持访问公共目录文件及媒体库（图库）中的图片和视频。
+  
 
- | 
-场景
-   | 
-建议方法
-   | 
-实现机制
+- 
+保存文件：应用可通过FilePicker的save模式，由用户自主选择公共目录完成文件保存。
   
+
+   
+
+
+ | 场景  | 建议方法  | 实现机制 
   
- | 
-用户在应用内新建文本或文档后，点击应用提供的保存按钮/选项。
-   | 
-使用FilePicker由用户选择保存路径以及文件名。
-   | 
-创建DocumentViewPicker文件选择器实例，调用save()接口拉起FilePicker界面完成文件保存；若应用后续需再次访问该文件，应调用文件持久化接口对授权文件执行持久化操作。
+ | 用户在应用内新建文本或文档后，点击应用提供的保存按钮/选项。  | 使用FilePicker由用户选择保存路径以及文件名。  | 创建DocumentViewPicker文件选择器实例，调用save()接口拉起FilePicker界面完成文件保存；若应用后续需再次访问该文件，应调用文件持久化接口对授权文件执行持久化操作。 
+ 
+ | 用户在应用内点击打开文件按钮，对文件进行查看或编辑操作。  | 使用FilePicker由用户选择需要打开的文件。  | 创建DocumentViewPicker文件选择器实例，调用select()接口拉起FilePicker界面供用户选择文件；用户选定文件后，系统将授予应用该文件的读写权限。 
+ 
+ | 应用内打开预制3D目录下的文件（仅限平板和电脑）。  | 使用3D目录预授权，用户同意后，应用可访问对应文件夹下的文件。  | 调用相应系统接口：下载目录使用"ohos.permission.READ_WRITE_DOWNLOAD_DIRECTORY"；文档目录使用"ohos.permission.READ_WRITE_DOCUMENTS_DIRECTORY"。 
+ 
+ | 当应用获取文件/文件夹的URI但无访问权限时，申请单文件/文件夹授权（文件夹授权仅限平板和电脑）。  | 使用FilePicker授权模式，同时传递URI。  | 创建DocumentViewPicker文件选择器实例，调用select()接口并传入authMode、defaultFilePathUri参数，拉起FilePicker界面完成文件选择；该授权为临时授权，应用需额外申请文件/文件夹持久化权限。 
+ 
+ | 应用选择指定目录保存文件。  | 使用FilePicker由用户选择需要打开的文件  | 创建DocumentViewPicker文件选择器实例，调用select()接口并将参数DocumentSelectMode设为FOLDER，拉起FilePicker界面选择文件夹；该授权为临时授权，应用需主动申请文件夹持久化权限。 
   
  
- | 
-用户在应用内点击打开文件按钮，对文件进行查看或编辑操作。
-   | 
-使用FilePicker由用户选择需要打开的文件。
-   | 
-创建DocumentViewPicker文件选择器实例，调用select()接口拉起FilePicker界面供用户选择文件；用户选定文件后，系统将授予应用该文件的读写权限。
   
- 
- | 
-应用内打开预制3D目录下的文件（仅限平板和电脑）。
-   | 
-使用3D目录预授权，用户同意后，应用可访问对应文件夹下的文件。
-   | 
-调用相应系统接口：下载目录使用"ohos.permission.READ_WRITE_DOWNLOAD_DIRECTORY"；文档目录使用"ohos.permission.READ_WRITE_DOCUMENTS_DIRECTORY"。
-  
- 
- | 
-当应用获取文件/文件夹的URI但无访问权限时，申请单文件/文件夹授权（文件夹授权仅限平板和电脑）。
-   | 
-使用FilePicker授权模式，同时传递URI。
-   | 
-创建DocumentViewPicker文件选择器实例，调用select()接口并传入authMode、defaultFilePathUri参数，拉起FilePicker界面完成文件选择；该授权为临时授权，应用需额外申请文件/文件夹持久化权限。
-  
- 
- | 
-应用选择指定目录保存文件。
-   | 
-使用FilePicker由用户选择需要打开的文件
-   | 
-创建DocumentViewPicker文件选择器实例，调用select()接口并将参数DocumentSelectMode设为FOLDER，拉起FilePicker界面选择文件夹；该授权为临时授权，应用需主动申请文件夹持久化权限。
-  
-  
- 
- 
 
  
- 
+  
 []()[]()
 #### [h2]兼容模式的分栏显示体验
 
 
-- 如何进入分栏显示模式
+- 
+如何进入分栏显示模式
+ 
 在设置->显示和亮度->强制横屏菜单中，支持分栏视图的应用会展示对应分栏选项。用户勾选后，应用在横屏全屏状态下将以分栏视图呈现。
- 
+  
 开启分栏视图后，应用在横屏模式下会以Page为单位实现左右分栏展示；若页面栈仅存在主页(第一个Page)，系统将自动在右侧补充一个PlaceHolder页。
- 
+  
 PlaceHolder显示效果如下图所示。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Z5JFTRh9Sk-XFeQJN8j7qw/zh-cn_image_0000002835388071.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/qNBLUddATd-VH1RDr39ZhQ/zh-cn_image_0000002810651172.png)
+  
 Page分栏显示效果如下图所示。
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/sQnpirD_QTqU152vdWCWfw/zh-cn_image_0000002806948426.png)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/DKXUp9WnSh-yUxRmFMseAw/zh-cn_image_0000002810491170.png)
+  
 
-- 强制分栏下的页面跳转规则
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/RCDZnErJRqOKGq4YaNcDPw/zh-cn_image_0000002835388077.png)
+- 
+强制分栏下的页面跳转规则
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/R5E1gyueScmaqTFbmjN3FQ/zh-cn_image_0000002838651091.png)
+  
 
-- 分栏显示模式下的应用优化建议
+- 
+分栏显示模式下的应用优化建议
+  
 
 - 应用需根据Page页面父容器尺寸实现自适应布局，避免固定窗口或屏幕尺寸。
 
@@ -613,241 +399,49 @@ Page分栏显示效果如下图所示。
 
 - 使用Navigation组件时，需适配多个页面并存场景，完善对应生命周期处理，业务逻辑需适配非单一页面展示模式。
 
- 
+  
 
  
- 
+  
 []()[]()
 #### 设备常见适配问题
 
- 
+  
 []()[]()
 #### [h2]功能差异
 
 进行平板应用开发时，可能因各平板设备间的功能差异产生适配问题，下表介绍常见平板产品之间的功能差异。
- 
   
 
 
- | 
-功能/常见平板产品型号
-   | 
-MatePad Pro 13.2英寸 2025
-   | 
-MatePad Pro 12.2英寸 2025
-   | 
-MatePad Air 12英寸 2025
-   | 
-MatePad 11.5 S 2025
-   | 
-MatePad Mini
+ | 功能/常见平板产品型号  | MatePad Pro 13.2英寸 2025  | MatePad Pro 12.2英寸 2025  | MatePad Air 12英寸 2025  | MatePad 11.5 S 2025  | MatePad Mini 
   
-  
- | 
-网络定位
-   | 
-✓
-   | 
-✓
-   | 
-✓
-   | 
-✓
-   | 
-✓
-  
+ | 网络定位  | ✓  | ✓  | ✓  | ✓  | ✓ 
  
- | 
-GPS
-   | 
-✓
-   | 
-✓
-   | 
-/
-   | 
-/
-   | 
-✓
-  
+ | GPS  | ✓  | ✓  | /  | /  | ✓ 
  
- | 
-霍尔传感器
-   | 
-✓
-   | 
-✓
-   | 
-✓
-   | 
-✓
-   | 
-✓
-  
+ | 霍尔传感器  | ✓  | ✓  | ✓  | ✓  | ✓ 
  
- | 
-陀螺仪
-   | 
-✓
-   | 
-✓
-   | 
-✓
-   | 
-✓
-   | 
-✓
-  
+ | 陀螺仪  | ✓  | ✓  | ✓  | ✓  | ✓ 
  
- | 
-气压计
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-  
+ | 气压计  | /  | /  | /  | /  | / 
  
- | 
-NFC
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-  
+ | NFC  | /  | /  | /  | /  | / 
  
- | 
-指南针
-   | 
-✓
-   | 
-✓
-   | 
-/
-   | 
-/
-   | 
-✓
-  
+ | 指南针  | ✓  | ✓  | /  | /  | ✓ 
  
- | 
-状态指示灯
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-  
+ | 状态指示灯  | /  | /  | /  | /  | / 
  
- | 
-环境光传感器
-   | 
-✓
-   | 
-✓
-   | 
-✓
-   | 
-✓
-   | 
-✓
-  
+ | 环境光传感器  | ✓  | ✓  | ✓  | ✓  | ✓ 
  
- | 
-接近光传感器
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-✓
-  
+ | 接近光传感器  | /  | /  | /  | /  | ✓ 
  
- | 
-重力传感器
-   | 
-✓
-   | 
-✓
-   | 
-✓
-   | 
-✓
-   | 
-✓
-  
+ | 重力传感器  | ✓  | ✓  | ✓  | ✓  | ✓ 
  
- | 
-红外传感器
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-  
+ | 红外传感器  | /  | /  | /  | /  | / 
  
- | 
-温度传感器
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-  
+ | 温度传感器  | /  | /  | /  | /  | / 
  
- | 
-距离传感器
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-   | 
-/
-  
+ | 距离传感器  | /  | /  | /  | /  | / 
  
- | 
-指纹传感器
-   | 
-✓
-   | 
-✓
-   | 
-/
-   | 
-/
-   | 
-✓
+ | 指纹传感器  | ✓  | ✓  | /  | /  | ✓

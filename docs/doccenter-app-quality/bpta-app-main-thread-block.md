@@ -39,7 +39,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/J4yniZ7PTk6GeU-KttPbOA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ji0SbBXxR9G2SYIOKs0aBA/note_3.0-zh-cn.png) 
  
 开发者可通过阅读[AppFreeze（应用冻屏）检测](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appfreeze-guidelines)了解关于应用冻屏（AppFreeze）问题的检测原理和日志说明。
   
@@ -57,7 +57,7 @@
  
 对比告警和卡死两次事件的主线程堆栈是否一致。两次事件包括：THREAD_BLOCK_3S和THREAD_BLOCK_6S、THREAD_BLOCK_3S和APP_INPUT_BLOCK、LIFECYCLE_HALF_TIMEOUT和LIFECYCLE_TIMEOUT。若堆栈一致，通常情况下表明是主线程阻塞类型，建议结合增强日志进行更准确的判定。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/VvO-sXvoQmmhK1up2Z3rvA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/dJpQsWP7RnWif6wy62VjQw/note_3.0-zh-cn.png) 
  
 若AppFreeze日志中仅有APP_INPUT_BLOCK事件的单次主线程堆栈，则无法判定为主线程阻塞类型。
   
@@ -101,7 +101,7 @@
 - 
 若持有锁A的线程堆栈的根因也是等锁，记为锁B，则按本章节分析思路重新分析。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/EZEf2HJvTBi42dWStbXeFg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/2puw4jfYTbSslM33zzDuVA/note_3.0-zh-cn.png) 
  
 若持有锁A的线程即主线程，或者持有锁A的线程等待的锁B被主线程或者其他等待锁A的线程持有，则该问题类型为死锁。
   
@@ -164,7 +164,7 @@ state=S, utime=55, stime=15, priority=-54, nice=-10, clk=100
  
 证据2：故障栈帧所在的代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/-ARZx3RrTmucHphrNVAEZQ/zh-cn_image_0000002807502848.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/urDwIZ88S--WIHhwBzDTxA/zh-cn_image_0000002838551379.png)
   
 代码行指向pthread_mutex_lock(&g_deadlockMutexSecond)，即等待锁g_deadlockMutexSecond。继续分析g_deadlockMutexSecond的持锁情况。
   
@@ -174,7 +174,7 @@ state=S, utime=55, stime=15, priority=-54, nice=-10, clk=100
  
 证据3：DeadlockOtherThread的实现代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/RbX-ckBZTAWqSHI1_LBQqg/zh-cn_image_0000002807782840.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/_5NliEgVTueCeTbGZUVnaQ/zh-cn_image_0000002838551383.png)
   
 DeadlockOtherThread是在主线程创建的子线程中调用的。子线程进入后先获取锁g_deadlockMutexSecond，然后等待1s再获取锁g_deadlockMutexFirst。创建子线程前主线程就已经获取g_deadlockMutexFirst，创建子线程后主线程又去获取g_deadlockMutexSecond。主线程和子线程发生死锁，主线程一直等锁阻塞。
   
@@ -212,7 +212,7 @@ state=S, utime=21, stime=14, priority=-54, nice=-10, clk=100
  
 证据2：故障栈帧所在的代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zwFSNglKTFSTb6cXRTxKpQ/zh-cn_image_0000002835662841.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/DVEVtswhS0yHnpWTnxEebA/zh-cn_image_0000002810391452.png)
   
 代码行指向pthread_join(t1, nullptr)，即等待子线程结束。继续分析子线程的实现。
   
@@ -222,7 +222,7 @@ state=S, utime=21, stime=14, priority=-54, nice=-10, clk=100
  
 证据3：两个子线程的实现代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Nm8fb9TMRHG_9UzBtU38qA/zh-cn_image_0000002835942843.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/s-s1ujH8QZaU9t1E1xVs1Q/zh-cn_image_0000002810551464.png)
   
 线程A进入后先获取锁g_deadlockMutexFirst，然后等待1ms再获取锁g_deadlockMutexSecond。线程B则反过来，先获取锁g_deadlockMutexSecond再等待1ms获取锁g_deadlockMutexFirst。这样两个子线程进入后都获取到了对方想要获取的锁，从而造成死锁。两个子线程都无法结束，导致主线程等待阻塞。
   
@@ -805,7 +805,7 @@ state=S, utime=61, stime=45, priority=-14, nice=-10, clk=100
  
 证据2：故障栈帧所在的代码
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ZAnDx8h2R-KRhryMpVUnhA/zh-cn_image_0000002807502850.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/u058wIlzQ9eoOFi5dPESOw/zh-cn_image_0000002838671393.png)
   
 TriggerLongTimeOp方法中的while循环耗时导致主线程阻塞。
   

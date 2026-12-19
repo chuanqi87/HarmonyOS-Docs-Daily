@@ -3,7 +3,7 @@
 []()[]()  
 # 基于AVRecorder录制格式化音频（C++）
  
-
+ 
 []()[]()
 #### 概述
 
@@ -11,47 +11,53 @@
  
 基于[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)录制格式化音频（C++）实现的功能效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/HPcuwsPMTYW5Apgkk1x5UQ/zh-cn_image_0000002835547899.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/OE6aQNBcTmqGNjWakizAmg/zh-cn_image_0000002810445410.gif)
  
 本文的主要内容如下：
  
-[基础录制](#section20569101215108)：介绍了在C/C++侧基于[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)录制格式化音频，包括开始录制、暂停录制和结束录制。
+[基础录制](#基础录制)：介绍了在C/C++侧基于[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)录制格式化音频，包括开始录制、暂停录制和结束录制。
  
- 
+  
 []()[]()
 #### 基础录制
 
- 
+  
 []()[]()
 #### [h2]实现原理
 
 除了ArkTS语言版本外，HarmonyOS还提供了C/C++语言版本的[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)录制器，用于在C/C++侧进行音频数据采集、音频编码以及音频文件封装等端到端一体化音频录制。C/C++侧[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)的功能和开发流程与ArkTS侧基本一致。
  
 图1 录制状态变化示意图
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/8QdKxywvR4imx0CPS9RZVg/zh-cn_image_0000002835547901.jpg)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/LLCIwPU0T-2V0GzIFmknTA/zh-cn_image_0000002838605307.jpg)
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 1.在CMake脚本中链接动态库libavrecorder.so、libnative_media_core.so等。
  
-```screen
+```CPP
 target_link_libraries(entry PUBLIC libace_napi.z.so libavrecorder.so libnative_media_core.so libhilog_ndk.z.so)
 ```
  
 2.在Native侧，配置[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)。
  
 
-- 创建OH_AVRecorder_Config对象，并设置音频录制的相关配置，包括音频采样率、音频格式、采样通道等。
+- 
+创建OH_AVRecorder_Config对象，并设置音频录制的相关配置，包括音频采样率、音频格式、采样通道等。
+  
 
-- 根据实际需要，设置音频录制的回调函数，如错误回调函数[OH_AVRecorder_SetErrorCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder-h#oh_avrecorder_seterrorcallback)等。
+- 
+根据实际需要，设置音频录制的回调函数，如错误回调函数[OH_AVRecorder_SetErrorCallback()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder-h#oh_avrecorder_seterrorcallback)等。
+  
 
-- 调用[OH_AVRecorder_Prepare()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder-h#oh_avrecorder_prepare)接口，让[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)进入prepared状态。
+- 
+调用[OH_AVRecorder_Prepare()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder-h#oh_avrecorder_prepare)接口，让[AVRecorder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder)进入prepared状态。
+  
 
  
-```screen
+```CPP
 // Set AVRecorder Config
 void SetConfig(OH_AVRecorder_Config &config) {
     config.audioSourceType = AVRECORDER_MIC;
@@ -110,7 +116,7 @@ napi_value AVRecorder::PrepareAVRecorder(napi_env env, napi_callback_info info) 
  
 3.启动音频录制。
  
-```screen
+```CPP
 // Start AVRecorder
 napi_value AVRecorder::StartAVRecorder(napi_env env, napi_callback_info info) {
     (void)info;
@@ -127,7 +133,7 @@ napi_value AVRecorder::StartAVRecorder(napi_env env, napi_callback_info info) {
  
 4.暂停音频录制。
  
-```screen
+```CPP
 // Pause AVRecorder
 napi_value AVRecorder::PauseAVRecorder(napi_env env, napi_callback_info info) {
     (void)info;
@@ -143,7 +149,7 @@ napi_value AVRecorder::PauseAVRecorder(napi_env env, napi_callback_info info) {
  
 5.继续音频录制。
  
-```screen
+```CPP
 // Resume AVRecorder
 napi_value AVRecorder::ResumeAVRecorder(napi_env env, napi_callback_info info) {
     (void)info;
@@ -159,7 +165,7 @@ napi_value AVRecorder::ResumeAVRecorder(napi_env env, napi_callback_info info) {
  
 6.停止音频录制。
  
-```screen
+```CPP
 // Stop AVRecorder
 napi_value AVRecorder::StopAVRecorder(napi_env env, napi_callback_info info) {
     (void)info;
@@ -176,7 +182,7 @@ napi_value AVRecorder::StopAVRecorder(napi_env env, napi_callback_info info) {
  
 7.释放音频录制资源。
  
-```screen
+```CPP
 // Release AVRecorder
 napi_value AVRecorder::ReleaseAVRecorder(napi_env env, napi_callback_info info) {
     (void)info;
@@ -199,23 +205,23 @@ napi_value AVRecorder::ReleaseAVRecorder(napi_env env, napi_callback_info info) 
 }
 ```
  
- 
+  
 []()[]()
 #### 常见问题
 
- 
+  
 []()[]()
 #### [h2]设置静音打断模式
 
 通过调用[OH_AVRecorder_SetWillMuteWhenInterrupted()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder-h#oh_avrecorder_setwillmutewheninterrupted)接口设置是否开启静音打断模式。
  
- 
+  
 []()[]()
 #### [h2]设置回声消除
 
 通过将[OH_AVRecorder_AudioSourceType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avrecorder-base-h#oh_avrecorder_audiosourcetype)值指定为AVRECORDER_VOICE_COMMUNICATION即可。
  
- 
+  
 []()[]()
 #### 示例代码
 

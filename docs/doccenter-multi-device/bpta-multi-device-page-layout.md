@@ -4,131 +4,56 @@
 # 页面布局场景
  
 
-HarmonyOS基于“一次开发，多端部署”的理念设计了响应式布局，旨在帮助开发者高效构建适应不同设备的应用界面。系统通过统一的UI框架、响应式布局能力——[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1532120147301)和[栅格](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1061332817545)，让应用页面能够根据代码的差异化实现自动适应从手机、折叠屏、平板到电脑等各种终端形态。
+HarmonyOS基于“一次开发，多端部署”的理念设计了响应式布局，旨在帮助开发者高效构建适应不同设备的应用界面。系统通过统一的UI框架、响应式布局能力——[断点](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#断点)和[栅格](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#栅格)，让应用页面能够根据代码的差异化实现自动适应从手机、折叠屏、平板到电脑等各种终端形态。
  
-响应式布局方式包含四种：[重复布局](#section381193213517)、[分栏布局](#section11897247142110)、[挪移布局](#section454920411796)和[缩进布局](#section74801750591)。
+响应式布局方式包含四种：[重复布局](#重复布局)、[分栏布局](#分栏布局)、[挪移布局](#挪移布局)和[缩进布局](#缩进布局)。
  
 本文将从页面布局场景的角度，通过典型布局场景的示例，展示不同横向断点下界面的展示效果，并详细说明在多设备上的实现方案。本文主要覆盖手机、折叠屏、平板和电脑设备，旨在帮助开发者高效实现跨端布局开发。
   
 
 
- | 
-响应式布局方式
-   | 
-布局示例
-   | 
-典型布局场景
-   | 
-实现方案
+ | 响应式布局方式  | 布局示例  | 典型布局场景  | 实现方案 
   
-  
- | 
-[重复布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section198611812185)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kCX75QZnSDq2i8uoKCSvXw/zh-cn_image_0000002806947436.png)
-   | 
-列表布局
-   | 
-List组件+断点
+ | [重复布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section198611812185)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dbhLeMrLS3iW-Nui1Z9t7A/zh-cn_image_0000002810491968.png)  | 列表布局  | List组件+断点 
+ 
+ | [重复布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section198611812185)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/cSlYsS1hRDe39jbKg31u-w/zh-cn_image_0000002810491968.png)  | 瀑布流布局  | WaterFlow组件+断点 
+ 
+ | [重复布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section198611812185)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/0R2VM27iT7iSdr51z342Ig/zh-cn_image_0000002810491968.png)  | 轮播布局  | Swiper组件+断点 
+ 
+ | [重复布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section198611812185)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/tuosCfdORLOnAXRVfOSbGA/zh-cn_image_0000002810491968.png)  | 网格布局  | Grid组件+断点 
+ 
+ | [分栏布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section20649152191817)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/4j52wihcShWfqzxTGlYqBg/zh-cn_image_0000002810651960.png)  | 侧边栏  | SideBarContainer组件+断点 
+ 
+ | [分栏布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section20649152191817)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/9MeB5o53Q3iUafI-j7sMGQ/zh-cn_image_0000002810651960.png)  | 单/双栏  | Navigation组件+断点 
+ 
+ | [分栏布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section20649152191817)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Uuxb-iXgTfCE4X6WZnFKRg/zh-cn_image_0000002810651960.png)  | 三分栏  | SideBarContainer组件+Navigation组件+断点 
+ 
+ | [挪移布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section114691379188)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Zp7aaXLbTFSwwRk0K4bKJg/zh-cn_image_0000002838651879.png)  | 插图和文字组合布局  | GridRow/GridCol组件+断点+栅格 
+ 
+ | [挪移布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section114691379188)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/bUc1id6YR7uvyr0SYWzgVw/zh-cn_image_0000002838651879.png)  | 底部/侧边导航  | Tabs组件+断点 
+ 
+ | [缩进布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section19655124713115)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/5lLi4xuMQcqDtfvC0BpnoQ/zh-cn_image_0000002838771903.png)  | 单列列表布局  | GridRow/GridCol组件+断点+栅格 
   
  
- | 
-瀑布流布局
-   | 
-WaterFlow组件+断点
   
- 
- | 
-轮播布局
-   | 
-Swiper组件+断点
-  
- 
- | 
-网格布局
-   | 
-Grid组件+断点
-  
- 
- | 
-[分栏布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section20649152191817)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/m0B_0n4RSISRv2faU7Q2Ag/zh-cn_image_0000002806947390.png)
-   | 
-侧边栏
-   | 
-SideBarContainer组件+断点
-  
- 
- | 
-单/双栏
-   | 
-Navigation组件+断点
-  
- 
- | 
-三分栏
-   | 
-SideBarContainer组件+Navigation组件+断点
-  
- 
- | 
-[挪移布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section114691379188)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZvRCJ711T0K4jOGVki-tCA/zh-cn_image_0000002835387099.png)
-   | 
-插图和文字组合布局
-   | 
-GridRow/GridCol组件+断点+栅格
-  
- 
- | 
-底部/侧边导航
-   | 
-Tabs组件+断点
-  
- 
- | 
-[缩进布局](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-responsive-layout-method-0000001795698449#section19655124713115)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TtqrqInpS7eHjoQbJbMe5A/zh-cn_image_0000002835547029.png)
-   | 
-单列列表布局
-   | 
-GridRow/GridCol组件+断点+栅格
-  
-  
- 
- 
 []()[]()
 #### 重复布局
 
 重复布局是指在空间充足时，重复使用相同或相似的结构、组件或排列方式，用以展示更多内容、保持视觉一致性并提高用户体验。常用的重复布局包括列表布局、瀑布流布局、轮播布局和网格布局。
  
- 
+  
 []()[]()
 #### [h2]列表布局
 
 列表布局基于横向断点，动态调整列数以实现重复布局。
  
- 
 布局效果
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
+ | 横向断点  | sm  | md  | lg 
   
-  
- | 
-属性
-   | 
+ | 属性  | 
 单列列表
  
 行间距8vp
@@ -146,15 +71,7 @@ lg
 行间距16vp
   
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/zgcjLSDeQoaS9udhVCbEfQ/zh-cn_image_0000002835387121.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/bWZvq6csROKHgE8BNPkKmA/zh-cn_image_0000002835387055.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/p5WBpKA-T8GNqHMgkTPDpA/zh-cn_image_0000002806947446.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/gkcVd9J5SIWrlJrg5Ecpnw/zh-cn_image_0000002810491970.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/499sVzvLRH-S6zQ3GEpkmQ/zh-cn_image_0000002810651962.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/b9qDxmZlQfq4nNAKGeAf2Q/zh-cn_image_0000002838651881.png) 
   
  
  
@@ -164,7 +81,7 @@ lg
  
 示例代码
  
-```typescript
+```TypeScript
 List({
   space: new WidthBreakpointType(8, 12, 16, 16).getValue(this.mainWindowInfo.widthBp),
   scroller: this.listScroller
@@ -175,45 +92,21 @@ List({
 .lanes(new WidthBreakpointType(1, 2, 3, 3).getValue(this.mainWindowInfo.widthBp), 12)
 ```
  
+  
 []()[]()
 #### [h2]瀑布流布局
 
 瀑布流布局基于横向断点，动态控制列数以实现重复布局。
  
- 
 布局效果
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
+ | 横向断点  | sm  | md  | lg 
   
-  
- | 
-属性
-   | 
-双列布局
-   | 
-三列布局
-   | 
-四列布局
-  
+ | 属性  | 双列布局  | 三列布局  | 四列布局 
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/jJFpoto5SSeHgXSP-__atg/zh-cn_image_0000002806947428.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/zVsVI8ENRBuwAnWuSVAylg/zh-cn_image_0000002806947420.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/LUmAscWYT_q1PsSXMWJC6A/zh-cn_image_0000002807107318.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/j-5Y_IE1Tr-gC0IhiR0XBw/zh-cn_image_0000002838771905.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/DBxvMmsQQD-EEatrZGqB1w/zh-cn_image_0000002810491972.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/QvzSnZwARDKT6I2lM53z6Q/zh-cn_image_0000002810651964.png) 
   
  
  
@@ -223,7 +116,7 @@ lg
  
 示例代码
  
-```typescript
+```TypeScript
 WaterFlow() {
   LazyForEach(this.dataSource, (item: number, index: number) => {
     FlowItem() {
@@ -243,29 +136,19 @@ WaterFlow() {
 .width('100%')
 ```
  
+  
 []()[]()
 #### [h2]轮播布局
 
 轮播布局基于横向断点，动态控制视窗内显示元素的个数以实现重复布局。
  
- 
 布局效果
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
+ | 横向断点  | sm  | md  | lg 
   
-  
- | 
-属性
-   | 
+ | 属性  | 
 展示一个元素
  
 无前后边距
@@ -285,15 +168,7 @@ lg
 不显示圆点指示器
   
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/W2EQBB9rTGGh1Tpid1o98Q/zh-cn_image_0000002835387083.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/58Wwn7x2QLGkIWfI1A0VoQ/zh-cn_image_0000002835547089.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/fatIG-8HS22cy0h6J-FAhw/zh-cn_image_0000002835387045.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/W6u1f2DRRj2DfOigwJACzw/zh-cn_image_0000002838651883.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ONNgUktUR5mfzomHz8MISw/zh-cn_image_0000002838771907.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/9mOBkXasQQ-g7i_r5nO62Q/zh-cn_image_0000002810491974.png) 
   
  
  
@@ -303,7 +178,7 @@ lg
  
 示例代码
  
-```typescript
+```TypeScript
 Swiper() {
   // ...
 }
@@ -322,52 +197,28 @@ Swiper() {
 .nextMargin(new WidthBreakpointType(0, 12, 64, 64).getValue(this.mainWindowInfo.widthBp))
 ```
  
+  
 []()[]()
 #### [h2]网格布局
 
 网格布局基于横向断点，动态控制列数/行数以实现重复布局。
  
- 
 布局效果
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
+ | 横向断点  | sm  | md  | lg 
   
-  
- | 
-属性
-   | 
-网格2行2列
-   | 
-网格2行3列
-   | 
-网格2行4列
-  
+ | 属性  | 网格2行2列  | 网格2行3列  | 网格2行4列 
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/hdN3baplTmKxkHxT45zI1g/zh-cn_image_0000002835547045.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/CHw_jVdfRL2y0dPQ8EHEog/zh-cn_image_0000002806947384.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Fp2hyV2KTJGA5v9q7zDqzA/zh-cn_image_0000002806947396.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/TG0vnJPAS_yNULD0fEYG2Q/zh-cn_image_0000002810651966.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/zr8LoF8lSkyijivoAx-4ag/zh-cn_image_0000002838651885.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/XZkwyQ8fSVymmH7lpYcNlg/zh-cn_image_0000002838771909.png) 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/L9MdNtjYTG2jpmGypOmiwg/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/eN_TH11pQ2qEp7QPPQ57SA/note_3.0-zh-cn.png) 
+ 
 网格布局将容器按行和列划分为规则的网格，每个子组件严格对齐，实现均分和占比能力，详情请参考[创建网格 (Grid/GridItem)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-grid)；瀑布流布局子组件高度支持自定义，无需对齐，适合展示高度不一的内容，详情请参考[创建瀑布流（WaterFlow）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-create-waterflow)。
- 
+  
 
  
 实现方案
@@ -376,7 +227,7 @@ lg
  
 示例代码
  
-```typescript
+```TypeScript
 @Component
 export struct GridView {
   @ObjectLink mainWindowInfo: WindowInfo;
@@ -401,12 +252,13 @@ export struct GridView {
 }
 ```
  
+  
 []()[]()
 #### 分栏布局
 
 分栏布局是指在空间充足时，将窗口划分为两栏或三栏，用于展示多类内容。常见的分栏布局包括侧边栏、单/双栏和三分栏。
  
- 
+  
 []()[]()
 #### [h2]侧边栏
 
@@ -416,19 +268,9 @@ export struct GridView {
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
+ | 横向断点  | sm  | md  | lg 
   
-  
- | 
-属性
-   | 
+ | 属性  | 
 默认不显示侧边栏
  
 侧边栏浮在内容区上
@@ -448,15 +290,7 @@ lg
 侧边栏宽度40%
   
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GCxeQs9fQsWV2RFtwAMSdQ/zh-cn_image_0000002835547023.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/XauPROGPQriRywzFdLOjJA/zh-cn_image_0000002806947382.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/9TGDkOZcSpGsHdN-lx8COw/zh-cn_image_0000002807107362.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/MXtr5w5HTeGuFOfFuE6P2Q/zh-cn_image_0000002807107330.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/UHTv53PxSuOs2ldg5aDGGA/zh-cn_image_0000002810491976.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/j7pNC11FS_-T-e5ZmiG6Wg/zh-cn_image_0000002810651968.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dBUFq2x3SomPu-Fru7emdA/zh-cn_image_0000002838651887.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/FiJbduTHRjCUG4-cR0__SA/zh-cn_image_0000002838771911.png) 
   
  
  
@@ -466,7 +300,7 @@ lg
  
 示例代码
  
-```typescript
+```TypeScript
 SideBarContainer(this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_SM ? SideBarContainerType.Overlay :
   SideBarContainerType.Embed) {
   Column() {
@@ -490,7 +324,7 @@ SideBarContainer(this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_SM ? Side
 .controlButton({ top: this.getUIContext().px2vp(this.mainWindowInfo.avoidSystem?.topRect.height) + 12 })
 ```
  
- 
+  
 []()[]()
 #### [h2]单栏与双栏
 
@@ -500,21 +334,9 @@ SideBarContainer(this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_SM ? Side
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
+ | 横向断点  | sm  | md  | lg 
   
-  
- | 
-属性
-   | 
-导航栏和内容区单栏显示
-   | 
+ | 属性  | 导航栏和内容区单栏显示  | 
 当设备宽度≥600vp，高宽比<1.2时，导航栏和内容区分栏显示
  
 导航栏与内容区推荐比例1:1
@@ -524,15 +346,7 @@ lg
 导航栏与内容区推荐比例1:2
   
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/AIpE36d9Tim8DcZlm_Vtwg/zh-cn_image_0000002835387071.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/_oRgqeFySB-0KApTU6Gxiw/zh-cn_image_0000002835547055.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7f2sLwXlRHSoNSf3HTu0Ww/zh-cn_image_0000002835547067.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/iQ_GTK1PQz-iyTvvQGnAVw/zh-cn_image_0000002807107344.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/AaqKfAepQ5uarSYy6zkJAQ/zh-cn_image_0000002810491978.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/fEs-SanlSFmMfe4U7WZHCw/zh-cn_image_0000002810651970.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/JvbZrZ2DRPOtEvcyk_FJrQ/zh-cn_image_0000002838651889.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/QrjeCPoXSuGSb4PbSQQ0HA/zh-cn_image_0000002838771913.png) 
   
  
  
@@ -543,10 +357,10 @@ lg
 示例代码
  
 
-- 根据判断条件“设备宽度≥600vp，高宽比<1.2”，计算是否需要分栏展示，当需要分栏展示时，计算导航栏与内容区占位比例。
-
-
-```screen
+- 
+根据判断条件“设备宽度≥600vp，高宽比<1.2”，计算是否需要分栏展示，当需要分栏展示时，计算导航栏与内容区占位比例。
+       
+```TypeScript
 public onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: window.Size) => {
   this.mainWindowInfo.windowSize = windowSize;
   this.mainWindowInfo.widthBp = this.uiContext?.getWindowWidthBreakpoint() ?? WidthBreakpoint.WIDTH_XS;
@@ -574,32 +388,28 @@ public onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: wind
   }
 };
 ```
- 
+  
 
-
-
-- 动态设置Navigation模式与Navigation组件导航栏与内容区占位比例。
-
-
-```typescript
+- 
+动态设置Navigation模式与Navigation组件导航栏与内容区占位比例。
+    
+```TypeScript
 Navigation(this.pathStack) {
   // ...
 }
 .mode(this.mainWindowInfo.isSplitMode ? NavigationMode.Split : NavigationMode.Stack)
 .navBarWidth(this.mainWindowInfo.navBarWidth)
 ```
- 
-
-
+  
 
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/cCj3YNgmSOqnslRsgRjnCw/note_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/4Ga1tH8_RQ-ZzJamoSd3jg/note_3.0-zh-cn.png) 
-
 单/双栏与侧边栏的主要区别是单/双栏的导航栏能够控制内容区的路由跳转，例如商品列表与商品详情；侧边栏通常不控制内容区展示的内容，例如图文详情与评论区。
- 
+  
 
  
+  
 []()[]()
 #### [h2]二分栏典型场景——聊天
 
@@ -609,21 +419,9 @@ Navigation(this.pathStack) {
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg/xl
+ | 横向断点  | sm  | md  | lg/xl 
   
-  
- | 
-属性
-   | 
-导航栏和内容区单栏显示
-   | 
+ | 属性  | 导航栏和内容区单栏显示  | 
 当设备宽度≥600vp，高宽比<1.2时，导航栏和内容区分栏显示，内容扩展区单独展示
  
 导航栏与内容区推荐比例1:1
@@ -633,41 +431,35 @@ lg/xl
 导航栏与内容区推荐比例1:2
   
  
- | 
-展示布局
+ | 展示布局  | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/j6C3d1xDTkS4pOl4slzzWA/zh-cn_image_0000002810491980.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/IrY_pcfERf-I9Me_h7BFEQ/zh-cn_image_0000002810651972.png)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/nzhkRAANR6ehmoGrtDkIEg/zh-cn_image_0000002838651891.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/sdetFkYgT2efddDJvWooIw/zh-cn_image_0000002835547085.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/B6mFKJugTfilXXCGIWVGhA/zh-cn_image_0000002838771915.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/TKu_nurNR4K6BqmultAHDg/zh-cn_image_0000002835387113.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/dn3jXvwDSDWuFVzERkxPDg/zh-cn_image_0000002835547047.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/elmX1bSSSNqPwRZHQ3sDkw/zh-cn_image_0000002810491982.png)
    | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/L-CgojuZT1apSD01DIhdyQ/zh-cn_image_0000002806947422.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/qvLUEdXfQQii_21sCk2x1Q/zh-cn_image_0000002810651974.png)
  
-
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/HqzbPHMxSt-vtbQYJho6zw/zh-cn_image_0000002807107382.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/MGUP-Gz9Q9aC3pcUHNMN1w/zh-cn_image_0000002835547065.png)
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/RUgVJRRoRV2UzN9-6bovcw/zh-cn_image_0000002835547071.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/wCCuB_c-R0W1FvMRcwlZ4g/zh-cn_image_0000002838651893.png)
   
   
  
  
 实现方案
  
-使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)组件，动态控制其[NavigationMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#mode9)，在路由时切换单双栏显示。聊天列表作为Navigation导航栏，通过单击不同列表条目实现右侧Navigation内容区的路由控制，这种分栏路由模式为NavigationMode.Split。单击商品链接时，设置全屏变量isNavFullScreen为true，切换Navigation为单栏展示，此时路由模式为NavigationMode.Stack。路由返回时，isNavFullScreen变量改为false，路由重新切换为NavigationMode.Split。
+使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)组件，动态控制其[mode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#mode9)，在路由时切换单双栏显示。聊天列表作为Navigation导航栏，通过单击不同列表条目实现右侧Navigation内容区的路由控制，这种分栏路由模式为NavigationMode.Split。单击商品链接时，设置全屏变量isNavFullScreen为true，切换Navigation为单栏展示，此时路由模式为NavigationMode.Stack。路由返回时，isNavFullScreen变量改为false，路由重新切换为NavigationMode.Split。
  
 对于聊天页面的双栏路由模式切换，开发者可以抽象为：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/DS7zV4rMS16y_8zAa5ZNTg/zh-cn_image_0000002835387093.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/jO4mlMBmTm2gidzTC4_sVg/zh-cn_image_0000002838771917.png)
  
 示例代码
  
-```typescript
+```TypeScript
 @Builder
 PageMap(name: string) {
   if (name === 'conversationDetail') {
@@ -698,7 +490,7 @@ build() {
 }
 ```
  
- 
+  
 []()[]()
 #### [h2]二分栏典型场景——边看边评
 
@@ -708,57 +500,37 @@ build() {
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg/xl
+ | 横向断点  | sm  | md  | lg/xl 
   
-  
- | 
-属性
-   | 
-导航栏和内容区单栏显示
-   | 
-导航栏和内容区单栏显示
-   | 
+ | 属性  | 导航栏和内容区单栏显示  | 导航栏和内容区单栏显示  | 
 当设备宽度≥840vp，高宽比≥0.5且＜1.2时，导航栏和内容区分栏显示
  
 导航栏与内容区比例按需设置，此案例右侧评论区宽度固定320vp
   
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/EL2V2C0bQW6cNzr-s-lMLw/zh-cn_image_0000002835547061.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/RctWdIZjRk-4YhoWvFG5Zg/zh-cn_image_0000002806947470.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/XJsZyDMkQxewZq3f5qHrOw/zh-cn_image_0000002807107314.png)
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/9nqs_Kr4TQCSSX_X0UI2jw/zh-cn_image_0000002810491984.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/-AD_wHROSnaR6iBjAfJUtw/zh-cn_image_0000002810651976.png)  | 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/lXR2LkLoRF-bMjLjwMGJng/zh-cn_image_0000002838651895.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/d1cY4EcnSuOkGlCf0IcB2w/zh-cn_image_0000002806947456.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/wxw5-hhSSlmy1A4mzIfWyA/zh-cn_image_0000002838771919.png)
   
   
  
  
 实现方案
  
-使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)组件动态控制[NavigationMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#mode9)，根据设备宽度变化切换单栏或双栏展示。当设备宽度≥840vp、高宽比≥0.5且<1.2、isShowComment为true时，采用双栏展示，左侧为视频界面，右侧为评论区内容，路由模式为NavigationMode.Split。单击关闭评论区按钮时，设置isShowComment为false并返回上一路由，路由模式切换为NavigationMode.Stack，全屏显示视频。再次单击评论区按钮，设置isShowComment为true并加载评论区路由，路由模式变为NavigationMode.Split。当设备宽度或高宽比不满足边看边评显示条件时，路由模式切换为NavigationMode.Stack，导航栏上方为视频区，下方为评论区，此时评论区无法打开或关闭。
+使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)组件动态控制[mode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#mode9)，根据设备宽度变化切换单栏或双栏展示。当设备宽度≥840vp、高宽比≥0.5且<1.2、isShowComment为true时，采用双栏展示，左侧为视频界面，右侧为评论区内容，路由模式为NavigationMode.Split。单击关闭评论区按钮时，设置isShowComment为false并返回上一路由，路由模式切换为NavigationMode.Stack，全屏显示视频。再次单击评论区按钮，设置isShowComment为true并加载评论区路由，路由模式变为NavigationMode.Split。当设备宽度或高宽比不满足边看边评显示条件时，路由模式切换为NavigationMode.Stack，导航栏上方为视频区，下方为评论区，此时评论区无法打开或关闭。
  
 对于边看边评的多分栏模式变化，开发者可参考下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/7cb5CP71SlOvB1jeWRpQSw/zh-cn_image_0000002806947438.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/bukZccxfRtu7EttsZF2huA/zh-cn_image_0000002810491986.png)
  
 示例代码
  
 
-- 根据判断条件“设备宽度≥840vp，高宽比≥0.5且<1.2”，计算是否需要分栏展示。
-
-
-```typescript
+- 
+根据判断条件“设备宽度≥840vp，高宽比≥0.5且<1.2”，计算是否需要分栏展示。
+    
+```TypeScript
 public onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: window.Size) => {
   // ...
   this.mainWindowInfo.isVideoCommentScene =
@@ -768,26 +540,22 @@ public onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: wind
   // ...
 };
 ```
- 
+  
 
-
-
-- 动态设置Navigation模式，并设置Navigation组件内容区固定宽度为320vp。
-
-
-```typescript
+- 
+动态设置Navigation模式，并设置Navigation组件内容区固定宽度为320vp。
+    
+```TypeScript
 Navigation(this.pathStack) {
   // ...
 }
 .mode((this.mainWindowInfo.isVideoCommentScene && this.isShowComment) ? NavigationMode.Split : NavigationMode.Stack)
 .navBarWidth(this.mainWindowInfo.widthVp - DoubleColumnConstants.NAV_CONTENT_320VP_WIDTH)
 ```
- 
-
-
+  
 
  
- 
+  
 []()[]()
 #### [h2]三分栏
 
@@ -797,19 +565,9 @@ Navigation(this.pathStack) {
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
+ | 横向断点  | sm  | md  | lg 
   
-  
- | 
-属性
-   | 
+ | 属性  | 
 默认不显示侧边栏
  
 侧边栏覆盖导航栏
@@ -839,15 +597,7 @@ lg
 导航栏与内容区比例按需设置
   
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/z4VkYIIgRdOTh2JTyloYew/zh-cn_image_0000002806947414.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/3bOPgSdNQ9-A1rAGe6bgBA/zh-cn_image_0000002835387087.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Yr-OW3aPQwS8Fn_3Hq0cPA/zh-cn_image_0000002807107306.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/fpFyw7_IQJiQ5VESixC_9A/zh-cn_image_0000002806947452.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Q2wyy88oS1OxgKvPyjLlUg/zh-cn_image_0000002835547095.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/xNEVLvocSQaG444nj06h1Q/zh-cn_image_0000002835387123.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/3IL3kDalQ1G0KhQq7PGMaA/zh-cn_image_0000002810651978.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/I3csxTTxRMeN3OViAWq94Q/zh-cn_image_0000002838651897.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/1fzFhe-mSfy7-Jjeb7LyCg/zh-cn_image_0000002838771921.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ngIq10YRSMyi3dl4kdV-hQ/zh-cn_image_0000002810491988.png)![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/jWx51dhBS3KVCjIhrj0Bjg/zh-cn_image_0000002810651980.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/8L9FVYKZSlaMXel2ekxEzg/zh-cn_image_0000002838651899.png) 
   
  
  
@@ -857,7 +607,7 @@ lg
  
 示例代码
  
-```typescript
+```TypeScript
 SideBarContainer(new WidthBreakpointType(SideBarContainerType.Overlay, SideBarContainerType.Overlay,
   SideBarContainerType.Embed, SideBarContainerType.Embed).getValue(this.mainWindowInfo.widthBp)) {
   Column() {
@@ -888,7 +638,7 @@ SideBarContainer(new WidthBreakpointType(SideBarContainerType.Overlay, SideBarCo
 .sideBarWidth(new WidthBreakpointType('80%', '50%', '20%', '20%').getValue(this.mainWindowInfo.widthBp))
 ```
  
- 
+  
 []()[]()
 #### [h2]三分栏典型场景——邮箱
 
@@ -898,35 +648,11 @@ SideBarContainer(new WidthBreakpointType(SideBarContainerType.Overlay, SideBarCo
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg/xl
+ | 横向断点  | sm  | md  | lg/xl 
   
-  
- | 
-效果图（默认）
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/6Fz2WJYMQeSu3TBC4f9avw/zh-cn_image_0000002807107340.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/f9LhhidVR_aR6EwS7JBHXQ/zh-cn_image_0000002807107316.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/DDA72ETJSDWbKlpu3s4kiw/zh-cn_image_0000002835387103.png)
-  
+ | 效果图（默认）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/mVIQOLFKSYia-GnbmxO3Ow/zh-cn_image_0000002838771923.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/C0qDJH1dSNmiYoObmcby4g/zh-cn_image_0000002810491990.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/sLJeLtI9THCOfSYWhZmurw/zh-cn_image_0000002810651982.png) 
  
- | 
-效果图（内容）
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/tWMh7mLXQXWRb9Qk4nvdFQ/zh-cn_image_0000002807107356.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/GIkZ_FF8RomoutQcjJJGCA/zh-cn_image_0000002807107348.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/a9PoLRFKQniGImnF66Uuug/zh-cn_image_0000002835387089.png)
-  
+ | 效果图（内容）  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/8VO7i2nkTJ6Z7C8jZGVMPw/zh-cn_image_0000002838651901.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/BwNOUGrJS6GfDZNfN636sg/zh-cn_image_0000002838771925.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/V2XUJQjCQfWhNrZDCueyAQ/zh-cn_image_0000002810491992.png) 
   
  
  
@@ -934,14 +660,15 @@ lg/xl
  
 对于邮箱页面的一多分栏变化，开发者可以抽象为：
  
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/fiT73RVjRwexyhK_ldfNUg/zh-cn_image_0000002807107374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/uy08bXwwTwGjfczKzAWp2g/zh-cn_image_0000002810651984.png)
  
 示例代码
  
 
-- 对SideBarContainer组件的showSideBar属性进行赋值，如果横向断点为lg或xl，则默认显示侧边栏，反之，则默认不显示。
-```typescript
+- 
+对SideBarContainer组件的showSideBar属性进行赋值，如果横向断点为lg或xl，则默认显示侧边栏，反之，则默认不显示。
+    
+```TypeScript
 build() {
   GridRow() {
     GridCol({ span: { sm: 12, md: 12, lg: 12, xl: 12 } }) {
@@ -979,12 +706,12 @@ build() {
   .height('100%')
 }
 ```
- 
+  
 
- 
-
-- 在SideBarContainer组件内容区中使用Navigation组件，对Navigation组件的mode属性进行赋值，如果断点为sm或xs，则为单栏，反之则为双栏。
-```typescript
+- 
+在SideBarContainer组件内容区中使用Navigation组件，对Navigation组件的mode属性进行赋值，如果断点为sm或xs，则为单栏，反之则为双栏。
+    
+```TypeScript
 build() {
   Navigation(this.pathStack) {
     // ...
@@ -994,15 +721,16 @@ build() {
   // ...
 }
 ```
- 
+  
 
  
+  
 []()[]()
 #### [h2]三分栏典型场景——日历
 
 在三分栏的单栏布局中，通常展示的重点是Navigation的内容区。但在某些场景下，内容区的优先级低于导航区，例如日历日程功能。在这种情况下，单栏布局会优先展示日历（即Navigation的导航区）。效果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/3IgJu_RDTWm4T5EsBOdDMw/zh-cn_image_0000002807107380.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/yVkI8y__T4mGsBKrJESYpw/zh-cn_image_0000002838651903.png)
  
 日历日程分为三个层级，账户信息->日历->日程，开发者通常在单栏显示日历，双栏显示日历、日程，三栏显示账户信息、日历、日程。日历日程页面与邮箱页面的主要区别在于，日历日程页面的单栏页面重点显示Navigation导航栏，邮箱页面的单栏重点显示Navigation内容区。
  
@@ -1010,25 +738,9 @@ build() {
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg/xl
+ | 横向断点  | sm  | md  | lg/xl 
   
-  
- | 
-效果图
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/OmAkIbqEQBi6eGw5KW1xlQ/zh-cn_image_0000002835387119.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/zlWerUoKSFqYmeIWLxYwaw/zh-cn_image_0000002807107346.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/D0Mr1Q0pTsC8cdslm7fUPg/zh-cn_image_0000002835547027.png)
-  
+ | 效果图  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/CvmXYzl1RaKsiz1Gp5QyKQ/zh-cn_image_0000002838771927.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/h_rxiH5KRaCjeQOo1PIwSg/zh-cn_image_0000002810491994.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/FV5vxgXERqa_EnfBD0xtKg/zh-cn_image_0000002810651986.png) 
   
  
  
@@ -1037,10 +749,14 @@ lg/xl
 在Navigation的onNavigationModeChange属性中进行判断，当Navigation首次显示或单双栏状态发生变化时。
  
 
-- 如果是单栏，则清空PathInfo路由，Navigation的内容区不显示，即可实现单栏显示Navigation导航栏的目的。
+- 
+如果是单栏，则清空PathInfo路由，Navigation的内容区不显示，即可实现单栏显示Navigation导航栏的目的。
+  
 
-- 如果为双栏，则重新向PathInfo路由中push内容区参数，即可实现Navigation内容区显示具体日程的目的。
-```typescript
+- 
+如果为双栏，则重新向PathInfo路由中push内容区参数，即可实现Navigation内容区显示具体日程的目的。
+    
+```TypeScript
 Row() {
   // ...
 
@@ -1077,16 +793,16 @@ Navigation(this.pathStack) {
   }
 })
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 挪移布局
 
 挪移布局是指在空间充足时，通过调整组件的位置与展示方式，在左右布局与上下布局之间切换，用以展示更多内容或提高用户体验。常用的挪移布局包括插图和文字组合布局、底部/侧边导航。
  
- 
+  
 []()[]()
 #### [h2]插图和文字组合布局
 
@@ -1096,35 +812,11 @@ Navigation(this.pathStack) {
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
+ | 横向断点  | sm  | md  | lg 
   
-  
- | 
-属性
-   | 
-整个窗口划分为4栅格，歌单封面区（蓝）占4栅格，歌曲列表区（粉）占4栅格
-   | 
-整个窗口划分为8栅格，歌单封面区（蓝）占4栅格，歌曲列表区（粉）占4栅格
-   | 
-整个窗口划分为12栅格，歌单封面区（蓝）占4栅格，歌曲列表区（粉）占8栅格
-  
+ | 属性  | 整个窗口划分为4栅格，歌单封面区（蓝）占4栅格，歌曲列表区（粉）占4栅格  | 整个窗口划分为8栅格，歌单封面区（蓝）占4栅格，歌曲列表区（粉）占4栅格  | 整个窗口划分为12栅格，歌单封面区（蓝）占4栅格，歌曲列表区（粉）占8栅格 
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/36X16PgHTEOKxZmvjKhNFA/zh-cn_image_0000002835547017.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/7-9HrCF9RhCPKjE4Br1NLw/zh-cn_image_0000002807107300.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Q1nDCzklS5SzIafKu9HkjQ/zh-cn_image_0000002807107378.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_0UP05KVSsmnD1k2uGuE7A/zh-cn_image_0000002838651905.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/4l08Pxi0SL6RLJreQyTF6w/zh-cn_image_0000002838771929.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/3-O9i5NKTSWz2Wn5ttGLow/zh-cn_image_0000002810491996.png) 
   
  
  
@@ -1134,7 +826,7 @@ lg
  
 示例代码
  
-```typescript
+```TypeScript
 GridRow({
   columns: { xs: 4, sm: 4, md: 8, lg: 12, xl: 12 },
   gutter: 0,
@@ -1170,29 +862,13 @@ GridRow({
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
+ | 横向断点  | sm  | md  | lg 
   
-  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Kve-Cbk_RAqYscxow9Keag/zh-cn_image_0000002835387073.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/GNjBfY0pTtS7hULPdevAxQ/zh-cn_image_0000002806947444.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/qRnWxBpERQOmkl8IwiVMWQ/zh-cn_image_0000002835387131.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/AMCTPWtOT5ixrj7Z8XGFUQ/zh-cn_image_0000002810651988.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/V88FnB5LRdmBCvfZIvfuJg/zh-cn_image_0000002838651907.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/JZPSBUojT02u1hs1ImvOFg/zh-cn_image_0000002838771931.png) 
   
  
  
- 
+  
 []()[]()
 #### [h2]底部与侧边导航
 
@@ -1206,41 +882,11 @@ lg
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
-   | 
-xl
+ | 横向断点  | sm  | md  | lg  | xl 
   
-  
- | 
-属性
-   | 
-分级导航由底部一级导航栏和顶部二级页签组成
-   | 
-分级导航由底部一级导航栏和顶部二级页签组成
-   | 
-分级导航由侧边一级导航栏和顶部二级页签组成
-   | 
-通过侧边栏显示一级和二级导航
-  
+ | 属性  | 分级导航由底部一级导航栏和顶部二级页签组成  | 分级导航由底部一级导航栏和顶部二级页签组成  | 分级导航由侧边一级导航栏和顶部二级页签组成  | 通过侧边栏显示一级和二级导航 
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/LfMnFD33T1qD5wU43ixF4A/zh-cn_image_0000002807107312.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/RkbEpQ7aReSc81VDM6WoDA/zh-cn_image_0000002807107322.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/J2HjjAJCTdCf4peUdP6xLw/zh-cn_image_0000002835387049.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/mOJmxNzxSViTDNdmuYDJcg/zh-cn_image_0000002835387079.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/AlcXvoBRSMWuAeaxqiD1gg/zh-cn_image_0000002810491998.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/cn31063hTCKYwdm0cj7kpA/zh-cn_image_0000002810651990.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/3XDOhfUDSjmjEptd13qXeA/zh-cn_image_0000002838651909.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/kIhtpyHGQ0uz0h5qzHvwDg/zh-cn_image_0000002838771933.png) 
   
  
  
@@ -1251,13 +897,21 @@ xl
 开发一多分级导航栏时，需要实现4种断点下的一多效果：
  
 
-- 订阅窗口尺寸变化，更新断点，触发页面布局更新。
+- 
+订阅窗口尺寸变化，更新断点，触发页面布局更新。
+  
 
-- 在sm和md断点下，分级导航由底部一级导航栏和顶部二级页签组成。
+- 
+在sm和md断点下，分级导航由底部一级导航栏和顶部二级页签组成。
+  
 
-- 在lg断点下，分级导航由侧边一级导航栏和顶部二级页签组成。
+- 
+在lg断点下，分级导航由侧边一级导航栏和顶部二级页签组成。
+  
 
-- 使用电脑设备或xl断点下，通过侧边栏显示一级和二级导航。
+- 
+使用电脑设备或xl断点下，通过侧边栏显示一级和二级导航。
+  
 
  
 设置不同横向断点下，[Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)组件的barPosition、vertical、barHeight、barWidth和barMode属性实现目标效果。
@@ -1266,7 +920,7 @@ xl
  
 在sm、md和lg断点下，在首页调用Tabs组件，渲染一级导航目录信息到页签，并在内容区域调用已实现的页面视图，实现页面效果
  
-```typescript
+```TypeScript
 // entry/src/main/ets/view/TabsView/TabsView.ets
 Tabs({
   barPosition: this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_LG ? BarPosition.Start : BarPosition.End
@@ -1302,10 +956,9 @@ Tabs({
 })
 ```
  
- 
 在xl断点下或使用电脑设备，首页调用SideBarContainer组件，传入侧边栏区域组件和内容区域组件。此时可以结合[@State装饰器：组件内状态](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state)和[@Link装饰器：父子双向同步](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-link)，同步所需要的参数信息，如当前选中的一级目录索引和二级目录索引，可以用于呈现与页签强相关的页面内容。
  
-```typescript
+```TypeScript
 // entry/src/main/ets/view/TabsView/TabsView.ets
 if ((this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_LG ||
   this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_XL) && deviceInfo.deviceType === '2in1') {
@@ -1352,12 +1005,13 @@ if ((this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_LG ||
 }
 ```
  
+  
 []()[]()
 #### 缩进布局
 
 缩进布局是指在空间充足时，组件居中展示并在两侧留白，通过调整内容的缩进来建立视觉层次结构，提高可读性和美观性。常用的缩进布局包括单列列表布局。
  
- 
+  
 []()[]()
 #### [h2]单列列表布局
 
@@ -1367,37 +1021,15 @@ if ((this.mainWindowInfo.widthBp === WidthBreakpoint.WIDTH_LG ||
   
 
 
- | 
-横向断点
-   | 
-sm
-   | 
-md
-   | 
-lg
+ | 横向断点  | sm  | md  | lg 
   
-  
- | 
-属性
-   | 
-整个窗口划分为4栅格，单列列表占4列，偏移0列
-   | 
+ | 属性  | 整个窗口划分为4栅格，单列列表占4列，偏移0列  | 
 整个窗口划分为8栅格，单列列表占6列，
  
 两侧各偏移1列
-   | 
-整个窗口划分为12栅格，单列列表占8列，两侧各偏移2列
-  
+   | 整个窗口划分为12栅格，单列列表占8列，两侧各偏移2列 
  
- | 
-展示布局
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/_cAFzYPLQ2OWbu4hoQeOOQ/zh-cn_image_0000002806947426.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/1v0BcBceS6W6y098VG2DeQ/zh-cn_image_0000002835547079.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/xmagXH_BR4Kmjy0oh9BzCg/zh-cn_image_0000002835387057.png)
-  
+ | 展示布局  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/vT26FBWHQWSPnhM0SCyJRQ/zh-cn_image_0000002810492000.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/OcIMqpyjSgyJIrzM70juEw/zh-cn_image_0000002810651992.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/L0jC0HrmQQqHrQQdqT50PA/zh-cn_image_0000002838651911.png) 
   
  
  
@@ -1407,7 +1039,7 @@ lg
  
 示例代码
  
-```typescript
+```TypeScript
 GridRow({
   columns: { xs: 4, sm: 4, md: 8, lg: 12, xl: 12 },
   gutter: 0,
@@ -1425,10 +1057,9 @@ GridRow({
 }
 ```
  
- 
+  
 []()[]()
 #### 示例代码
 
- 
 
 - [基于一多能力实现响应式布局](https://gitcode.com/harmonyos_samples/ResponsiveLayout)

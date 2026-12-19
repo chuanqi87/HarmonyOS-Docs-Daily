@@ -175,7 +175,7 @@
  
 图1 权限申请弹窗
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/fbpawC_5Q_O0YMd4NrEpUw/zh-cn_image_0000002807170034.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZtgnESYPSa-tEsuCcTBkdQ/zh-cn_image_0000002810392216.png)
  
 接下来介绍模糊位置申请的实现方法：
  
@@ -257,7 +257,7 @@ geoLocationManager.getCurrentLocation(requestInfo).then(result => {
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/xBhTe33oQ7-mezr2B_kQsQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/yLwsUijuRYOunJdeUz2gBg/note_3.0-zh-cn.png) 
  
 权限的申请具体可以参考：[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/request-user-authorization)。
   
@@ -271,7 +271,7 @@ geoLocationManager.getCurrentLocation(requestInfo).then(result => {
  
 用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API9版本之后引入了@ohos.file.picker，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/TSrx9ybbT3G1L2b633MQuw/zh-cn_image_0000002835609691.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/OUiASB7ERc-BTW0v-XS-Og/zh-cn_image_0000002838552147.png)
  
 示例代码如下：
  

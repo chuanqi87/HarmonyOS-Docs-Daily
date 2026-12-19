@@ -125,7 +125,7 @@ target的源码范围：
 []()[]()
 #### [h2]构建原理图
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ayh1ahO0RxWq3oWk54ygkQ/zh-cn_image_0000002835609943.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/B2Dd_aTbQvq4Ug36L3Xjdw/zh-cn_image_0000002838671917.png)
  
 如图所示，在HarmonyOS应用开发过程中，一个应用通常包含多个HAR/HAP/HSP模块。每个HAR/HAP/HSP模块可以通过配置模块级的build-profile.json文件定义多个target，每个target可以定制不同的资源（具体可参考上文定制项介绍）。因此形成了具有差异性的target，如：Module A通过定制生成了TargetA-1、TargetA-2；Module B通过定制生成了TargetB-1、TargetB-2、TargetB-3；Module C通过定制生成了TargetC-1、TargetC-2。然后通过配置工程级的build-profile.json定义多个product，每个product可以依赖不同的Target并且配置不同的App产物定制项。因此形成了具有差异的product，如：依赖TargetA-1、TargetB-1、TargetC-1构建出App-product1；依赖TargetB-3、TargetC-2构建出App-product2。最终在构建工程时选择相应的product就可以显示出对应的定制效果。
  
@@ -464,7 +464,7 @@ App工程：在工程级build-profile.json5文件中配置。
 - 
 通过[定义产物的source源码集-sourceRoots](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-customized-multi-targets-and-products-guides#section18668905913)的差异性代码空间，实现标题（代码文件）多目标效果。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0wPkZf3DQCaUe3rmpF5TkQ/zh-cn_image_0000002807170302.png)  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ACznQToUSDWti73DuCCBJA/zh-cn_image_0000002807330232.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/OJoLEZdMRgOaO2samwZWxA/zh-cn_image_0000002838551909.png)  ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/EdRQMhBKQaW5mco--GF3SA/zh-cn_image_0000002810391980.png)
   
  在上述配置文件中，配置了HAP模块的source源码集-sourceRoots目录，official版本与test版本分别对应src/official_pages和src/test_pages。
   
@@ -539,7 +539,7 @@ struct Index {
 - 
 在HAR模块引用差异性资源，实现页面中资源多目标效果。
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/-TWQVimGTTKMKRajBiIORA/zh-cn_image_0000002835449969.png)   ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/GXNbxwepQVatDuScuDG8NQ/zh-cn_image_0000002835609945.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Xdn8tuEGSWeNepNi95d1sQ/zh-cn_image_0000002838551911.png)   ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/CiBETLF8QpyLOLHCwu_9sA/zh-cn_image_0000002838551905.png)
   
  在上述配置文件中，我们配置了HAR模块的资源文件路径，official版本和test版本分别对应src/main/official/resources和src/main/test/resources文件。
   
@@ -569,11 +569,11 @@ Image($r('app.media.HarImage'))
  
  图1 official版本
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/DtomRl4zSTuJRwmPUyiGVg/zh-cn_image_0000002807170304.gif)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/q6sUJq0bTCazLgEplebcAA/zh-cn_image_0000002810391978.gif)
   
  图2 test版本
  
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/rP_W3xG0Sd68uz9ofrXzqw/zh-cn_image_0000002807330234.gif)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/YQXMe5d_TSuFX-kofMURlQ/zh-cn_image_0000002810551984.gif)
   
  在先前的案例中，已经介绍了如何在sourceRoots目录配置的差异性代码空间中实现对同名文件中的同名方法的调用。这里主要介绍在不同的target中如何调用不同名的文件中的不同方法。
   
@@ -624,17 +624,17 @@ Button($r('app.string.button_describe'))
  
 图3 构建图示
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/KKQXQDQdT5CtQrtAFVMQkw/zh-cn_image_0000002835449971.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/MBJs3eW1SS-hzDcBTkv68Q/zh-cn_image_0000002838551893.png)
   
 首先点击DevEco Studio工具右上角的Product按钮，即图中的1号标识处，然后在2号标识处选择对应的product工程，选择完工程之后会自动映射出我们文件中已经依赖的target，最后点击Apply应用。上述操作完成之后就可以点击运行按钮查看多目标产物效果了。本案例运行效果图如下：
   
 图4 Official版本
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/bouBS5_UQl-zCdpVaPt8Dw/zh-cn_image_0000002835609947.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/zCsoJvbwRtG5tezLUmAWUg/zh-cn_image_0000002810391974.gif)
   
 图5 Test版本
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/i6tZvl73SNaGAGM09JGBtQ/zh-cn_image_0000002807170306.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/pRfHOzHqRXmu1vB8CVG3Eg/zh-cn_image_0000002810551994.gif)
   
 
  
@@ -650,19 +650,19 @@ Button($r('app.string.button_describe'))
  
 首先需要在每个product下添加配置项"signingConfig"。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/s2iJip7ZQ4e9KDTKQ39pyw/zh-cn_image_0000002807330236.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/-m_9aDgXTRqrObydgS1l4w/zh-cn_image_0000002838551899.png)
  
 然后进入到签名配置页面，点击加号，添加签名信息：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/diQzDfCdR0CIw_crTbmg7w/zh-cn_image_0000002835449973.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/X-_ghiLZS_yolRj81pLpQg/zh-cn_image_0000002810391962.png)
  
 然后选择对应的bundle name，并填写上面配置的“signingConfig”信息（每个product产物都需要配置）：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/oZBkTkmrSuiXKfICb8g-OQ/zh-cn_image_0000002835609949.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/lSLOjR_5Q8S3cU7SI1vE5A/zh-cn_image_0000002838671915.png)
  
 点击ok之后，进行签名即可。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/mEf3CO8OTFufyr6PStU0XA/zh-cn_image_0000002807170308.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ozOli1xcSROwP62gh-BA4Q/zh-cn_image_0000002838671927.png)
  
   
 []()[]()

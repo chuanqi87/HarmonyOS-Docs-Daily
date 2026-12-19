@@ -6,7 +6,7 @@
 
 APM作为应用性能管理平台，可线上监控应用质量。系统提供采集质量数据的能力，开发者可以收集这类数据构建APM平台。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/_gME2viRR5mpLMU9rrXngg/zh-cn_image_0000002807782942.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/zfymaqpJRSW1TPV11kU0RA/zh-cn_image_0000002810392066.png)
  
 本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent(应用事件打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
   
@@ -39,7 +39,7 @@ APM作为应用性能管理平台，可线上监控应用质量。系统提供�
  
 [音频卡顿事件介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/hiappevent-watcher-audio-jank-event)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Uyawa_1AQJKoxSdWk_3IwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Ww5p4dTLQDWNpP8xoWAnQA/note_3.0-zh-cn.png) 
  
 external_log返回的路径是沙箱目录，非真实物理路径，应用有权限访问自己的沙箱目录，参考[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/app-sandbox-directory)。external_log日志空间受限，应用处理完日志文件后请及时删除。
   
@@ -53,9 +53,9 @@ external_log返回的路径是沙箱目录，非真实物理路径，应用有�
  
 原理如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Jv2ccTFISH67E688-1GsVg/zh-cn_image_0000002835662943.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/bGQB6H49Q8qD-G2M-UNkAw/zh-cn_image_0000002838552001.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/vsk61hTuQqejGUt5yvwW_g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/FqabZZvoQMu80I_PRrNc-w/note_3.0-zh-cn.png) 
  
 发生崩溃、卡死和地址越界故障时，应用会退出，所以需要在应用下次启动时才能获取到相应系统事件。
   
@@ -75,7 +75,7 @@ HiAppEvent提供addWatcher()接口可以订阅系统事件，支持三种订阅�
  
 方式二：未设置回调条件参数，使用事件订阅返回的holder对象主动获取系统事件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ZL-Wsi9KRji9Y4YlNeh_2g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/VwlgYwp_T2mGu9HG6iRKiw/note_3.0-zh-cn.png) 
  
 主动获取系统事件，由于系统事件可能未生成或者日志信息未抓取完成，可能查询为空，可以尝试多次调用查询接口。
   
@@ -116,7 +116,7 @@ hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRAS
 
 以崩溃采集为例，可参考如下设计：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/PWYBD5xXQwGpPjhdukut3g/zh-cn_image_0000002835942945.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/aPoQhBKBQ7666nScZ6HXMA/zh-cn_image_0000002838672013.png)
  
 
 - 

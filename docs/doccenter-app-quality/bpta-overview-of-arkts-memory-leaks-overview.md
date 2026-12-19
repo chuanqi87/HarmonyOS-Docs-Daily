@@ -51,7 +51,7 @@ LocalHandleRoot/GlobalHandleRoot类型：Handle本质上是Native代码对ArkTS�
 - GlobalHandle（napi_ref）：开发者自行管理生命周期的强引用，生命周期持久。出现内存泄漏时，需重点检查应用是否通过对应接口及时释放napi_ref。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/G0ntrdgwRru--ADLmEB2CQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/hqP9PtFNTkmSyYNojhuQ_g/note_3.0-zh-cn.png) 
  
 作用域及生命周期管理方法参考[使用Node-API接口进行生命周期相关开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-life-cycle)。
   
@@ -121,7 +121,7 @@ SharedHeap：触发OOM时，默认对触发OOM的线程对应的共享堆对象�
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/1pFIv_cPTcWEMJXolmdL5Q/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/2TDi3MM9TX2JQVF4tayuPQ/note_3.0-zh-cn.png) 
  
 当SharedOldSpace达到上限且SharedHugeSpace剩余空间大于100MB时，SharedOldSpace可向SharedHugeSpace借用内存，极限情况下上限可达600MB。
   
@@ -129,7 +129,7 @@ SharedHeap：触发OOM时，默认对触发OOM的线程对应的共享堆对象�
  
 虚拟机Heap内部结构请参考[LocalHeap结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gc-introduction#localheap结构)和[SharedHeap结构](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/gc-introduction#sharedheap结构)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/YPtQWz_QRlalu2ev7ZmVCQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-IVpEa0dQpquYkmGnkOOmw/note_3.0-zh-cn.png) 
  
 Snapshot内存快照中，存放在SharedHeap中的对象类型包括：string、method、JSSharedObject、SharedArray、SharedMap、SharedSet、SharedArrayBuffer，以及代码中使用sendable创建的业务对象。若对象的proto原型为上述基本类型之一，则该对象存放在SharedHeap中。
   
@@ -147,7 +147,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 线程级内存快照：包含触发OOM线程的所有ArkTS对象，涵盖该线程LocalHeap对象及SharedHeap中与该线程存在引用关系的对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/inmuMFaKTd-Q2d91yX_oPg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/YQ154ZqkQC6lyFWqXDU4NQ/note_3.0-zh-cn.png) 
  
 由于SharedHeap溢出时，触发OOM的线程未必是泄漏最严重的线程，且线程级快照中的SharedHeap对象信息可能不完整，此类场景需抓取进程级快照。
   
@@ -229,7 +229,7 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
  
 在Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种[ArkTS根节点类型](#arkts根节点类型)。RootType虚拟节点仅代表Root节点类型，Root节点被何种RootType虚拟节点持有，即代表该Root类型。四种RootType虚拟节点中，LocalHandleRoot类型和GlobalHandleRoot类型在API24及之后版本的内存快照中可以查看，VMRoot和FrameRoot在API26及之后版本的内存快照中可以查看。四种RootType虚拟节点如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/IIBXh-M6SUGZbPIaamsYWA/zh-cn_image_0000002835662861.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/uMNz70S6T2KrNMlCbz4v4A/zh-cn_image_0000002838551459.png)
  
 3. 进一步确认泄漏根因或堆栈：
  
@@ -259,7 +259,7 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
 - 
 在设置中关闭统计模式，打开录制异步栈，选择如下图4所示LocalHandle/GlobalHandle。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/wzWqPZNJRVq6KPswcWunpA/zh-cn_image_0000002835942863.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/CYyi0n2ARQ2g4kDb8jnOSg/zh-cn_image_0000002810551536.png)
   
 
  
@@ -287,7 +287,7 @@ rawheap格式：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙�
 - 
 选中下图5处ArkTS Object List，可以看到该调用栈申请的ArkTS对象，单击对应的跳转按钮可以跳转回2处内存快照中对应的ArkTS对象。
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/RaYGQzy7S-Gkr6oowCDoZQ/zh-cn_image_0000002807502870.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/GQRwalZCTjenyrBEl8YQuQ/zh-cn_image_0000002838671469.png)
   
 
  
@@ -313,7 +313,7 @@ jscrash崩溃日志
  
 应用OOM时会产生崩溃日志，重点关注[日志规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/jscrash-guidelines#日志规格)中的几个关键字段。日志中Error name显示故障类型，OOM时显示OutOfMemoryError；Error message显示错误信息，里面会有导致崩溃的申请内存的大小，崩溃的堆类型等信息；Stacktrace表示导致崩溃的故障堆栈信息。崩溃日志示例如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/KfD18QU9Rp6vB_RFjh0EDw/zh-cn_image_0000002807782862.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/vsZyiabgRBqeTILooAT0sA/zh-cn_image_0000002810551540.png)
  
 rawheap文件
  

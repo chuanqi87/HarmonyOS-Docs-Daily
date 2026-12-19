@@ -32,7 +32,7 @@
 - 曝光埋点：统计页面局部区域是否被用户有效浏览，例如瀑布流中的每个卡片的曝光比例和曝光时长，这是被动行为。
 
 - 页面埋点：统计用户在固定页面的停留时间，页面加载性能以及页面跳转时的来源页和去向页信息。
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/T1SR7yF3S5-ZHcl-oU-L5g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/DtL-nLYbRQ-ttLDxVspPHQ/note_3.0-zh-cn.png) 
 
 应用事件打点方法hiAppEvent.write()，可将AppEventInfo类型事件进行存储，并通过callback方式实现异步回调。若上报失败，建议采用缓存机制进行后续处理；或重新调用hiappEvent.write埋点，待下次回调时再处理。
  
@@ -46,7 +46,7 @@
  
 接下来会从（1）组件动态绑定埋点数据；（2）点击埋点方案；（3）曝光埋点方案；（4）页面埋点方案四部分介绍。整体方案使用全局无感监听能力[Class (UIObserver)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uiobserver)和[setOnVisibleAreaApproximateChange](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-uicommonevent#setonvisibleareaapproximatechange)属性实现埋点功能。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/wD4C5t-2Qq2k69u-6C7sug/zh-cn_image_0000002806947916.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/LOCjKE-sT_u7Ru60oc1pbA/zh-cn_image_0000002838551113.png)
  
 []()[]()
 #### [h2]绑定埋点数据
@@ -259,7 +259,7 @@ uiContext.getUIObserver()
   .on('scrollEvent', (info) => CallbackManager.getInstance().getScrollEvent(info))
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Dzn4qsGJTMm6aD2mH11mww/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/sCQIn-HDRwiwExCl6S7cFg/note_3.0-zh-cn.png) 
 
 在scrollEvent监听事件中，回调参数的id值仅能精确到外层组件WaterFlow，无法精确到内层FlowItem。 若要在滑动过程中获取各Item组件的曝光比例，请参考第三小节的曝光埋点。
  
@@ -471,7 +471,7 @@ TrackNode({ track: new Track().id('WaterFlow-1') }) {
  
 滚动瀑布流时，不仅可以监听每个Item的曝光比例，还可以追溯到根节点，统计根节点中每个子组件的曝光比例。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nR8Lx-swQY6EaNpStC0w5g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/58q-AEHQTDqFbqswDk794w/note_3.0-zh-cn.png) 
 
 
 - 滑动容器中的子组件曝光，例如List、Grid、Swiper、WaterFlow，可以参考本章节进行实现。

@@ -5,57 +5,183 @@
  
 
 从API版本10开始，ArkGuard提供混淆配置选项来控制混淆效果。开发者可在[obfuscation-rules.txt](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-guide#混淆配置文件)文件中自定义这些选项。若开启混淆但未配置任何选项，则仅应用默认混淆效果，即混淆局部变量和参数名。
-  
+ 
 []()[]()
 #### 混淆选项汇总
  
 
 
- | 功能  | 选项  | 起始API版本 
+ | 
+功能
+   | 
+选项
+   | 
+起始API版本
   
- | 关闭混淆  | [-disable-obfuscation](#section-disable-obfuscation)  | 10 
- 
- | 开启属性名称混淆  | [-enable-property-obfuscation](#section-enable-property-obfuscation)  | 10 
- 
- | 开启字符串属性名称混淆  | [-enable-string-property-obfuscation](#section-enable-string-property-obfuscation)  | 10 
- 
- | 开启顶层作用域名称混淆  | [-enable-toplevel-obfuscation](#section-enable-toplevel-obfuscation)  | 10 
- 
- | 开启导入导出名称混淆  | [-enable-export-obfuscation](#section-enable-export-obfuscation)  | 10 
- 
- | 开启文件名混淆  | [-enable-filename-obfuscation](#section-enable-filename-obfuscation)  | 10 
- 
- | 代码压缩  | [-compact](#section-compact)  | 10 
- 
- | 声明文件注释删除  | [-remove-comments](#section-remove-comments)  | 10 
- 
- | 删除console.*语句  | [-remove-log](#section-remove-log)  | 10 
- 
- | 名称缓存输出  | [-print-namecache](#section-print-namecache)  | 10 
- 
- | 名称缓存复用  | [-apply-namecache](#section-apply-namecache)  | 10 
- 
- | 输出未混淆名单  | [-print-kept-names](#section-print-kept-names)  | 18 
- 
- | 缩减预置语言白名单  | [-extra-options strip-language-default](#section-extra-options-strip-language-default)  | 18 
- 
- | 缩减预置系统白名单  | [-extra-options strip-system-api-args](#section-extra-options-strip-system-api-args)  | 18 
- 
- | 不保留未参与编译模块名称  | [-extra-options strip-not-compiled-module-name](#section-extra-options-strip-not-compiled-module-name)  | 22 
- 
- | 保留声明文件参数  | [-keep-parameter-names](#section-keep-parameter-names)  | 18 
- 
- | 合并依赖模块选项  | [-enable-lib-obfuscation-options](#section-enable-lib-obfuscation-options)  | 18 
- 
- | 通过注释在源码中标记白名单  | [-use-keep-in-source](#section-use-keep-in-source)  | 19 
- 
- | 保留对象字面量属性名称  | [-keep-object-props](#section-keep-object-props)  | 23 
- 
- | 删除指定的方法调用语句  | [-remove-nosideeffects-calls](#section-remove-nosideeffects-calls)  | 23 
+  
+ | 
+关闭混淆
+   | 
+[-disable-obfuscation](#section-disable-obfuscation)
+   | 
+10
   
  
- 
+ | 
+开启属性名称混淆
+   | 
+[-enable-property-obfuscation](#section-enable-property-obfuscation)
+   | 
+10
   
+ 
+ | 
+开启字符串属性名称混淆
+   | 
+[-enable-string-property-obfuscation](#section-enable-string-property-obfuscation)
+   | 
+10
+  
+ 
+ | 
+开启顶层作用域名称混淆
+   | 
+[-enable-toplevel-obfuscation](#section-enable-toplevel-obfuscation)
+   | 
+10
+  
+ 
+ | 
+开启导入导出名称混淆
+   | 
+[-enable-export-obfuscation](#section-enable-export-obfuscation)
+   | 
+10
+  
+ 
+ | 
+开启文件名混淆
+   | 
+[-enable-filename-obfuscation](#section-enable-filename-obfuscation)
+   | 
+10
+  
+ 
+ | 
+代码压缩
+   | 
+[-compact](#section-compact)
+   | 
+10
+  
+ 
+ | 
+声明文件注释删除
+   | 
+[-remove-comments](#section-remove-comments)
+   | 
+10
+  
+ 
+ | 
+删除console.*语句
+   | 
+[-remove-log](#section-remove-log)
+   | 
+10
+  
+ 
+ | 
+名称缓存输出
+   | 
+[-print-namecache](#section-print-namecache)
+   | 
+10
+  
+ 
+ | 
+名称缓存复用
+   | 
+[-apply-namecache](#section-apply-namecache)
+   | 
+10
+  
+ 
+ | 
+输出未混淆名单
+   | 
+[-print-kept-names](#section-print-kept-names)
+   | 
+18
+  
+ 
+ | 
+缩减预置语言白名单
+   | 
+[-extra-options strip-language-default](#section-extra-options-strip-language-default)
+   | 
+18
+  
+ 
+ | 
+缩减预置系统白名单
+   | 
+[-extra-options strip-system-api-args](#section-extra-options-strip-system-api-args)
+   | 
+18
+  
+ 
+ | 
+不保留未参与编译模块名称
+   | 
+[-extra-options strip-not-compiled-module-name](#section-extra-options-strip-not-compiled-module-name)
+   | 
+22
+  
+ 
+ | 
+保留声明文件参数
+   | 
+[-keep-parameter-names](#section-keep-parameter-names)
+   | 
+18
+  
+ 
+ | 
+合并依赖模块选项
+   | 
+[-enable-lib-obfuscation-options](#section-enable-lib-obfuscation-options)
+   | 
+18
+  
+ 
+ | 
+通过注释在源码中标记白名单
+   | 
+[-use-keep-in-source](#section-use-keep-in-source)
+   | 
+19
+  
+ 
+ | 
+保留对象字面量属性名称
+   | 
+[-keep-object-props](#section-keep-object-props)
+   | 
+23
+  
+ 
+ | 
+删除指定的方法调用语句
+   | 
+[-remove-nosideeffects-calls](#section-remove-nosideeffects-calls)
+   | 
+23
+  
+  
+ 
+ 
+ 
 []()[]()
 #### -disable-obfuscation
 
@@ -63,14 +189,14 @@
  
 配置该选项后，默认混淆（仅混淆局部变量及参数名）和其他已配置的混淆选项、保留选项将全部失效。
  
-  
+ 
 []()[]()
 #### -enable-property-obfuscation
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Wac-UdPvT-eRPgQ3ZOqk6g/note_3.0-zh-cn.png) 
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/sSvBuYtSQU-cLsVAcN4-9w/note_3.0-zh-cn.png) 
+
 开启该选项后，在需要[手动配置白名单的场景中](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-property-name)，请将对应的属性名配置到白名单中。
-  
+ 
 
  
 配置该选项后，开启属性名称混淆，效果如下：
@@ -96,18 +222,18 @@ TestA.i;
 
 - 
 在未开启-enable-export-obfuscation选项的情况下，被import/export直接导入或导出的类或对象的属性名不会被混淆。例如，下面例子中的属性名data1不会被混淆。
-      
+ 
 ```TypeScript
 // ArkGuardAbility.ts
 export class MyClass01 {
   data1: string;
 }
 ```
-  
+ 
 
 - 
 ArkUI组件中的属性名不会被混淆。例如，下面例子中的message和data不会被混淆。
-     
+ 
 ```TypeScript
 // ArkGuardAbility.ets
 @Component struct MyExample {
@@ -118,61 +244,45 @@ ArkUI组件中的属性名不会被混淆。例如，下面例子中的message�
   }
 }
 ```
-  
-
-- 
-从API版本26.1.0开始，支持将@Monitor、@SyncMonitor装饰器中监听路径涉及的属性名自动加入白名单，这些属性名不会被混淆，无需手动配置。具体规则如下：
-  
-
-- 普通属性和多层属性：例如，@Monitor('person.name')会保留person和name。
-
-- 数组下标：例如，@Monitor('items.0.name')会保留items和name，数字0作为数组下标处理，不加入属性白名单。
-
-- 路径末尾的通配符：从API版本26.0.0开始，@Monitor支持通过配置项开启通配符监听。例如，@Monitor({ enableWildcard: true }, 'person.address.*')会保留person和address，不会因此保留address对象的全部属性。从API版本23开始，@SyncMonitor支持直接使用此类通配符路径，例如@SyncMonitor('person.address.*')。上述路径属性名的自动加白能力均从API版本26.1.0开始支持。
-
-- 字面量表达式：支持纯字符串拼接，例如'person' + '.name'；支持仅包含字符串、数字、布尔值或null字面量替换项的模板字符串，例如`items.${0}.name`。
-
-  
-变量引用（包括const常量）、枚举、函数调用等表达式不支持自动收集，需要使用[-keep-property-name](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-property-name)保留实际监听路径中的属性名。否则，监听路径中的属性名将被混淆，可能导致运行时监听失败。仅保留用于存放监听路径的变量名，不能保护路径中的属性名。通配符仅支持路径末尾的独立*，不支持person.*.name或person.na*等写法。
-  
+ 
 
 - 
 被保留选项[-keep-property-name](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-property-name)指定的属性名不会被混淆。
-  
+ 
 
 - 
 SDK API列表中的属性名不会被混淆。SDK API列表是构建时从SDK中自动提取出来的一个名称列表。其缓存文件为systemApiCache.json，路径为工程目录/build/default/cache/{...}/release/obfuscation。
-  
+ 
 
 - 
 字符串字面量属性名不会被混淆，并且与其同名的属性名也不会被混淆。例如，下面例子中的exampleName和exampleAge不会被混淆。
-        
+ 
 ```TypeScript
 // 混淆前：
 // ArkGuardAbility.ts
 let person = {"exampleName": "abc"};
 person["exampleAge"] = 22;
 ```
-    
+ 
 ```TypeScript
 let person1 = {exampleName: "aaa"};
 let name = person1.exampleName;
 ```
-  
+ 
 
 - 
 注解成员名不会被混淆。例如，下面例子中的authorName和revision不会被混淆。
-    
+ 
 ```TypeScript
 @interface MyAnnotation1 {
   authorName: string;
   revision: number = 1;
 }
 ```
-  
+ 
 
  
-  
+ 
 []()[]()
 #### -enable-string-property-obfuscation
 
@@ -204,11 +314,11 @@ person["b"] = 22;
 
 - 
 如果代码里面有字符串属性名包含特殊字符（除了a-z、A-Z、0-9、_之外的字符），例如let obj = {"\n": 123, "": 4, " ": 5}，建议不要开启-enable-string-property-obfuscation选项，因为可能无法通过[-keep-property-name](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-property-name)来保留这些名称。
-  
+ 
 
 - 
 SDK API的属性白名单中不包含声明文件中使用的字符串常量值，例如示例中的字符串'ohos.want.action.home'未包含在属性白名单中。
-     
+ 
 ```TypeScript
 // SDK API文件@ohos.app.ability.wantConstant片段：
 export enum Params {
@@ -221,19 +331,19 @@ const obj1: Record<string, string> = {
 }
 let params = obj1['ohos.want.action.home'];
 ```
-  
+ 
 因此，在开启-enable-string-property-obfuscation选项后，如果希望保留代码中使用的SDK API字符串常量的属性不被混淆，例如obj['ohos.want.action.home']，可以使用[-keep-property-name](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-property-name)选项进行保留。
-  
+ 
 
  
-  
+ 
 []()[]()
 #### -enable-toplevel-obfuscation
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/rnatMONIS0mFWGzhQNRHiw/note_3.0-zh-cn.png) 
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ijOcxuURTNytqCmpr9Ebuw/note_3.0-zh-cn.png) 
+
 开启该选项后，在需要[手动配置白名单的场景中](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-global-name)，请将对应的顶层作用域名称配置到白名单中。
-  
+ 
 
  
 开启顶层作用域名称混淆，效果如下：
@@ -260,7 +370,7 @@ let s = 0;
 - SDK API列表中的顶层作用域名称不会被混淆。
 
  
-  
+ 
 []()[]()
 #### -enable-export-obfuscation
 
@@ -290,14 +400,14 @@ namespace ns {
 - SDK API列表中的名称不会被混淆。
 
  
-  
+ 
 []()[]()
 #### -enable-filename-obfuscation
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/eKOGaK-aTkapVss8IzYxVA/note_3.0-zh-cn.png) 
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4INXeL4UQZS2uwpBcQb17w/note_3.0-zh-cn.png) 
+
 开启该选项后，在需要[手动配置白名单的场景中](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-file-name)，请将对应的文件夹/文件名称配置到白名单中。
-  
+ 
 
  
 开启文件/文件夹名称混淆，效果如下：
@@ -348,15 +458,15 @@ async function func() {
 - 非路径引用方式，例如import module from 'json5'中的json5不会被混淆。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/5CumUrAsQMyd7knOTdSvpA/note_3.0-zh-cn.png) 
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/5Hf2ldJXT8qWrrE4I0_ZFg/note_3.0-zh-cn.png) 
+
 由于系统会在应用运行时加载某些指定的文件，针对这类文件，开发者需要手动在[-keep-file-name](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-file-name)选项中配置相应的白名单，防止指定文件被混淆，导致运行失败。
-  
+ 
 编译入口、Ability组件、Worker多线程，这三种不能混淆的文件名在DevEco Studio 5.0.3.500及以上版本已被自动收集进白名单中，无需再手动配置，其它不能混淆文件名的场景仍需开发者手动配置。
-  
+ 
 
  
-  
+ 
 []()[]()
 #### -compact
 
@@ -377,15 +487,15 @@ TestA.prop1;
 class TestA { static prop1: number = 0; } TestA.prop1;
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/-NSyahZ-RXuj0iAP6B_JEQ/note_3.0-zh-cn.png) 
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/UcvktEc4TPCxQ5eVUdMzlg/note_3.0-zh-cn.png) 
+
 release模式构建的应用堆栈信息仅包含代码行号，不包含列号，因此-compact功能开启后无法依据报错堆栈中的行号精确定位到源码中的具体语句位置。
-  
+ 
 若希望对部分源码路径仍保留换行（便于对照报错栈行号阅读混淆中间产物），可在开启-compact的同时，使用[-keep-uncompact](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-uncompact)指定不参与压缩的源码路径。
-  
+ 
 
  
-  
+ 
 []()[]()
 #### -remove-comments
 
@@ -393,7 +503,7 @@ release模式构建的应用堆栈信息仅包含代码行号，不包含列号�
  
 混淆前：
  
- 
+
  
 ```TypeScript
 /**
@@ -410,13 +520,13 @@ declare let count: number;
  
 使用[-keep-comments](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation-keep-options#section-keep-comments)配置保留声明文件中的JSDoc注释。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/q-afXuU4TqiME7_Px52fVg/note_3.0-zh-cn.png) 
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/4w1ActuxR92MDuI_FIuC5A/note_3.0-zh-cn.png) 
+
 编译生成的源码文件中的注释默认全部删除，不支持保留配置。
-  
+ 
 
  
-  
+ 
 []()[]()
 #### -remove-log
 
@@ -442,36 +552,36 @@ function add(a: number, b: number) {
 
 - 
 文件顶层的调用。
-    
+ 
 ```TypeScript
 console.info("in toplevel");
 ```
-  
+ 
 
 - 
 代码块中的调用。
-    
+ 
 ```TypeScript
 function foo1() {
   console.info('in block');
 }
 ```
-  
+ 
 
 - 
 module或namespace中的调用。
-        
+ 
 ```TypeScript
 // ArkGuardAbility.ts
 namespace ns {
   console.info('in ns');
 }
 ```
-  
+ 
 
 - 
 switch语句中的调用。
-    
+ 
 ```TypeScript
 function getDayName(day: number): string {
   switch (day) {
@@ -487,10 +597,10 @@ function getDayName(day: number): string {
   }
 }
 ```
-  
+ 
 
  
-  
+ 
 []()[]()
 #### -print-namecache
 
@@ -501,13 +611,13 @@ function getDayName(day: number): string {
 ./customCache/nameCache.json
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/bBBCiiNeSWC8AowHEm-J_w/note_3.0-zh-cn.png) 
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Ms3_OPPtQZKLnqzZODgKow/note_3.0-zh-cn.png) 
+
 每次全量构建工程都会生成新的nameCache.json文件，因此发布新版本时需保存该文件的副本。
-  
+ 
 
  
-  
+ 
 []()[]()
 #### -apply-namecache
 
@@ -524,7 +634,7 @@ function getDayName(day: number): string {
  
 缓存目录：build/default/cache/{...}/release/obfuscation。
  
-  
+ 
 []()[]()
 #### -print-kept-names
 
@@ -561,20 +671,20 @@ function getDayName(day: number): string {
 
 - 
 在编译HAR模块且开启属性混淆的情况下，'enum'白名单将收集enum中的成员名称。
-    
+ 
 ```TypeScript
 enum Test1 {
   member1,
   member2
 }
 ```
-  
- enum白名单内容为['member1', 'member2']。这是由于历史版本的HAR模块的编译中间产物为JS文件，在JS文件中enum类型会转换为一个立即执行函数，而enum成员会被转化为一个字符串属性和一个字符串常量。因此，为了保证开启属性混淆的情况下功能正常，需要将enum成员名称收集为白名单。在编译新版字节码HAR模块时，此特性仍然被保留。
-  
+ 
+enum白名单内容为['member1', 'member2']。这是由于历史版本的HAR模块的编译中间产物为JS文件，在JS文件中enum类型会转换为一个立即执行函数，而enum成员会被转化为一个字符串属性和一个字符串常量。因此，为了保证开启属性混淆的情况下功能正常，需要将enum成员名称收集为白名单。在编译新版字节码HAR模块时，此特性仍然被保留。
+ 
 
 - 
 在编译HAP/HSP/字节码HAR模块且开启属性混淆的情况下，当enum的成员被初始化时，'enum'白名单会收集初始化表达式中包含的变量名称。
-         
+ 
 ```TypeScript
 // ArkGuardAbility.ts
 let outdoor = 1;
@@ -583,12 +693,12 @@ enum Test2 {
   member2 = outdoor + member1 + 2
 }
 ```
-  
- 其中，编译HAP/HSP模块时，enum白名单内容为['outdoor', 'member1']；编译字节码HAR模块时，enum白名单内容为['outdoor', 'member1', 'member2']。
-  
+ 
+其中，编译HAP/HSP模块时，enum白名单内容为['outdoor', 'member1']；编译字节码HAR模块时，enum白名单内容为['outdoor', 'member1', 'member2']。
+ 
 
  
-  
+ 
 []()[]()
 #### -extra-options strip-language-default
 
@@ -602,7 +712,7 @@ enum Test2 {
  
 开启-print-kept-names选项，对比开启和关闭-extra-options strip-language-default选项时，全量白名单（whitelist.json）中lang字段的内容差异，该差异即为预置语言白名单的具体减少范围。
  
-  
+ 
 []()[]()
 #### -extra-options strip-system-api-args
 
@@ -618,7 +728,7 @@ enum Test2 {
  
 通过对比开启和关闭-extra-options strip-system-api-args选项时系统API白名单文件（systemApiCache.json）中ReservedLocalNames和ReservedPropertyNames字段的内容差异，该差异即为系统API白名单的具体减少范围，ReservedGlobalNames字段的内容不会产生变化。
  
-  
+ 
 []()[]()
 #### -extra-options strip-not-compiled-module-name
 
@@ -637,7 +747,7 @@ enum Test2 {
 
 - 
 使用-extra-options前缀开启单个选项，有如下2种使用方式：
-  
+ 
 ```text
 # 方式一
 -extra-options
@@ -646,11 +756,11 @@ strip-language-default
 # 方式二
 -extra-options strip-language-default
 ```
-  
+ 
 
 - 
 使用-extra-options前缀同时开启多个选项，有如下5种使用方式：
-  
+ 
 ```text
 # 方式一
 -extra-options strip-language-default, strip-system-api-args, strip-not-compiled-module-name
@@ -673,10 +783,10 @@ strip-not-compiled-module-name
 -extra-options strip-system-api-args
 -extra-options strip-not-compiled-module-name
 ```
-  
+ 
 
  
-  
+ 
 []()[]()
 #### -keep-parameter-names
 
@@ -693,14 +803,14 @@ strip-not-compiled-module-name
 
 - 
 对于非上述场景（如匿名函数）中的参数名称，无法通过此选项保留。
-  
+ 
 
 - 
 源码文件中的参数名称仍然会被混淆，无法通过此选项保留。
-  
+ 
 
  
-  
+ 
 []()[]()
 #### -enable-lib-obfuscation-options
 
@@ -718,7 +828,7 @@ strip-not-compiled-module-name
  
 混淆规则合并逻辑参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/source-obfuscation#混淆规则合并策略)。
  
-  
+ 
 []()[]()
 #### -use-keep-in-source
 
@@ -728,13 +838,13 @@ strip-not-compiled-module-name
  
 // @KeepAsConsumer：用来标记需要保留的名称，通常写在代码上一行，表示该名称在编译时不会被混淆。在HAR/HSP模块中，被@KeepAsConsumer标记的名称还会生成在obfuscation.txt中；在HAP模块中，@KeepAsConsumer和@KeepSymbol的效果相同。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/X2JonqltRMSZnRj9L1C9OQ/note_3.0-zh-cn.png) 
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Z5PNZQdlRQK35tvASBkecQ/note_3.0-zh-cn.png) 
+
 以上两种标记均为注释，不可去除"//"。
-  
+ 
 
  
-  
+ 
 []()[]()
 #### [h2]注释标记支持的语法场景
 
@@ -743,9 +853,9 @@ strip-not-compiled-module-name
 
 - 
 类
-  
- 支持对类中的以下语法进行标记：
-  
+ 
+支持对类中的以下语法进行标记：
+ 
 
 - 类声明
 
@@ -753,7 +863,7 @@ strip-not-compiled-module-name
 
 - 字段和方法
 
-        
+ 
 ```TypeScript
 // 保留类名和所有成员名
 // @KeepSymbol
@@ -780,19 +890,19 @@ class MyClass04 {
   method03_2(): void {};
 }
 ```
-  
+ 
 
 - 
 接口
-  
- 支持对接口中的以下语法进行标记：
-  
+ 
+支持对接口中的以下语法进行标记：
+ 
 
 - 接口声明
 
 - 字段和方法
 
-        
+ 
 ```TypeScript
 // 保留接口名和所有成员名，MyInterface01，name01，foo01不会被混淆
 // @KeepSymbol
@@ -808,19 +918,19 @@ interface MyInterface02 {
   foo02(): void;
 }
 ```
-  
+ 
 
 - 
 枚举
-  
- 支持对枚举中的以下语法进行标记：
-  
+ 
+支持对枚举中的以下语法进行标记：
+ 
 
 - 枚举声明
 
 - 枚举成员
 
-        
+ 
 ```TypeScript
 // 保留枚举名和所有成员名，Color01，RED01，BLUE01不会被混淆
 // @KeepSymbol
@@ -836,13 +946,13 @@ enum Color02 {
   BLUE02 // Color02，BLUE02不会被混淆
 }
 ```
-  
+ 
 
 - 
 函数
-  
- 支持对函数名进行标记。
-        
+ 
+支持对函数名进行标记。
+ 
 ```TypeScript
 // 保留函数名，MyAdd不会被混淆
 // @KeepSymbol
@@ -850,13 +960,13 @@ function MyAdd(a: number, b:number): number {
   return a + b;
 }
 ```
-  
+ 
 
 - 
 命名空间
-  
- 支持对命名空间名称进行标记。
-        
+ 
+支持对命名空间名称进行标记。
+ 
 ```TypeScript
 // 保留命名空间名以及内部直接导出的成员名称，MyNameSpace以及foo不会被混淆
 // @KeepSymbol
@@ -865,27 +975,27 @@ namespace MyNameSpace {
   function bar(){};
 }
 ```
-  
+ 
 
 - 
 全局变量
-  
- 支持全局变量的标记，不支持局部变量。
-         
+ 
+支持全局变量的标记，不支持局部变量。
+ 
 ```TypeScript
 // 保留被标记的变量名，myVal不会被混淆
 // @KeepSymbol
 const myVal = 1;
 ```
-  
+ 
 
 - 
 注解
-  
- 仅支持标记并保留注解声明。标记注解成员无效，注解成员本身不会被混淆。
-  
- 从API版本20开始，支持标记注解声明。
-        
+ 
+仅支持标记并保留注解声明。标记注解成员无效，注解成员本身不会被混淆。
+ 
+从API版本20开始，支持标记注解声明。
+ 
 ```TypeScript
 // 保留被标记的注解声明，MyAnnotation不会被混淆
 // @KeepSymbol
@@ -896,10 +1006,10 @@ const myVal = 1;
   revision: number = 1;
 }
 ```
-  
+ 
 
  
-  
+ 
 []()[]()
 #### [h2]注释标记的白名单添加规则
 
@@ -908,31 +1018,31 @@ const myVal = 1;
 
 - 
 如果该名称位于顶层作用域或被直接导出，则会被添加到-keep-global-name中。
-  
+ 
 
 - 
 如果该名称被直接导出，还会被添加到-keep-property-name中。
-  
+ 
 
 - 
 如果该名称是属性，还会被添加到-keep-property-name中。
-  
+ 
 
 - 
 局部变量名不会被添加到白名单（不会被保留）。
-    
+ 
 ```TypeScript
 // @KeepAsConsumer
 export class MyClass05 {
   prop01: string = "prop";
 }
 ```
-  
+ 
 上述示例中MyClass05会被添加到-keep-global-name和-keep-property-name中，prop01会被添加到-keep-property-name中，同时，该规则还会写入obfuscation.txt文件中。
-  
+ 
 
  
-  
+ 
 []()[]()
 #### [h2]注释标记不支持的语法场景
 
@@ -960,7 +1070,7 @@ enum MyEnum {
 }
 ```
  
-  
+ 
 []()[]()
 #### -keep-object-props
 
@@ -969,17 +1079,17 @@ enum MyEnum {
 
 - 
 仅开启属性混淆（-enable-property-obfuscation）时，配置保留对象字面量（-keep-object-props）选项后，对象字面量中的属性名称会被收集到白名单中，不会被混淆。
-  
+ 
 
 - 
 同时开启属性混淆（-enable-property-obfuscation）和字符串属性混淆（-enable-string-property-obfuscation）时，配置保留对象字面量（-keep-object-props）选项后，对象字面量中的属性名称和字符串属性名称会被收集到白名单中，不会被混淆。
-  
+ 
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/JBSrUuaNTpiTL2iZVW2hwA/note_3.0-zh-cn.png) 
- 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/J8n0pc7KT_2ef1lGLDyOLw/note_3.0-zh-cn.png) 
+
 在开启属性混淆或者同时开启属性混淆和字符串属性混淆的情况下，-keep-object-props选项才会生效，否则该选项无效。
-  
+ 
 
  
 支持的场景
@@ -1005,30 +1115,30 @@ const stringPropertyObj = {
 
 - 
 开启属性混淆时，如果配置了-keep-object-props选项，对于对象字面量中的属性名称，将不会被混淆。
-  
+ 
 混淆配置文件obfuscation-rules.txt如下：
-  
+ 
 ```text
 -keep-object-props
 -enable-property-obfuscation
 ```
-  
+ 
 开启上述obfuscation-rules.txt配置文件的混淆选项后，示例代码中的属性名称propertyKey1、propertyKey2、propertyKey3将被收集到白名单中，不会被混淆。
-  
+ 
 
 - 
 开启属性混淆和字符串属性混淆时，如果配置了-keep-object-props选项，对于对象字面量中的属性名称和字符串属性名称，将不会被混淆。
-  
+ 
 混淆配置文件obfuscation-rules.txt如下：
-  
+ 
 ```text
 -keep-object-props
 -enable-property-obfuscation
 -enable-string-property-obfuscation
 ```
-  
+ 
 开启上述obfuscation-rules.txt配置文件的混淆选项后，示例代码中的属性名称propertyKey1、propertyKey2、propertyKey3以及字符串属性名称stringPropertyKey1、stringPropertyKey2、stringPropertyKey3将被收集到白名单中，不会被混淆。
-  
+ 
 
  
 不支持的场景
@@ -1054,7 +1164,7 @@ const complexComputedPropertyObj = {
 }
 ```
  
-  
+ 
 []()[]()
 #### -remove-nosideeffects-calls
 
@@ -1079,19 +1189,19 @@ const complexComputedPropertyObj = {
 
 - 
 使用该选项在删除方法调用时不会分析其内部的副作用，需确保删除的方法调用不影响应用功能。
-  
+ 
 
 - 
 配置项需与源码中实际调用处的完整名称一致，而非声明处的名称。
-  
+ 
 例如，下面例子中的配置项MyLog.debug不是调用处的名称，Log.debug()不会被删除：
-  
+ 
 ```text
 // obfuscation-rules.txt或consumer-rules.txt：
 -remove-nosideeffects-calls
 MyLog.debug
 ```
-  
+ 
 ```TypeScript
 // a.ts
 export class MyLog {
@@ -1105,11 +1215,11 @@ import { MyLog as Log } from './a'
 
 Log.debug("this is alias");
 ```
-  
+ 
 
 - 
 配置项间可用逗号、空格或换行的方式分隔。
-  
+ 
 
  
 在混淆配置文件obfuscation-rules.txt或consumer-rules.txt:
@@ -1126,7 +1236,7 @@ example["log"].info
 
 - 
 文件顶层的调用。
-  
+ 
 ```TypeScript
 function logger(msg: string) {
   console.info(msg);
@@ -1134,11 +1244,11 @@ function logger(msg: string) {
 
 logger("in top level"); // 经过混淆，该方法调用会被删除
 ```
-  
+ 
 
 - 
 代码块的调用。
-  
+ 
 ```TypeScript
 class Log {
   public static debugBlock(msg: string) {
@@ -1150,11 +1260,11 @@ function foo() {
   Log.debugBlock("in block"); // 经过混淆，该方法调用会被删除
 }
 ```
-  
+ 
 
 - 
 module或namespace中的调用。
-  
+ 
 ```TypeScript
 // example.ts
 class Log {
@@ -1167,11 +1277,11 @@ namespace ns {
   Log.debugNamespace("in namespace"); // 经过混淆，该方法调用会被删除
 }
 ```
-  
+ 
 
 - 
 switch语句中的调用。
-  
+ 
 ```TypeScript
 interface Logger {
   info: (msg: string, res?: number) => void;

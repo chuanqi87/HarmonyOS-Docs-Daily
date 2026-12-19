@@ -15,13 +15,13 @@ DevEco Studio集成了开源的Clang-Tidy。
 - 开发者可以在Setting -> Editor -> Inspections页面，选择CPP -> clang-tidy的配置页进行Clang-Tidy checks配置，如下图所示：
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/kVm9mjvRQMKo_yZcNcBDgw/zh-cn_image_0000002807502974.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/E838XIjWT1WY95ux-Hy5Sw/zh-cn_image_0000002810552634.png)
  
 
 - 开发者可以在Setting -> Languages & Frameworks -> C/C++中进行Clang-Tidy Checks配置，勾选“Use clang-tidy via clangd to enable the following checks”，然后配置规则，如下图所示
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/xBIXdTozS-OrZ97oZhAZvQ/zh-cn_image_0000002807782966.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/GADMvE_eTnW14KitKHAq_w/zh-cn_image_0000002810392610.png)
  
 配置参考文档：
  
@@ -33,17 +33,17 @@ DevEco Studio默认检查规则
 - 需触发按钮Code -> Inspect Code -> Analyze
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/7hAE9BK1SyqZQvqdpzgO4w/zh-cn_image_0000002835662967.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/YWGai6rjSumUJQW3nFQkTg/zh-cn_image_0000002838552535.png)
  
 默认检查规则如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/g2egatG2TnWk2wqgqXiaYg/zh-cn_image_0000002835942969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/cHDEe9NYSO-Ssp5ZzDk8ZA/zh-cn_image_0000002838552541.png)
  
 
 - 实时触发的规则如下：
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/WU3UKDddTYml5j2lJdhyQw/zh-cn_image_0000002807502976.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/qPRSXVcBSyqnJGYqOmD-VA/zh-cn_image_0000002810552630.png)
  
 DevEco Studio默认检查规则检查示例
  
@@ -51,13 +51,13 @@ DevEco Studio默认检查规则检查示例
 - 手动检查代码，示例中不符合检查规则“clang-analyzer-huawei-InfiniteLoopChecker”
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/z41yDFsdTGeWKR7Kn6alTA/zh-cn_image_0000002807782968.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/eB9gTWFNS9izSdxbmEBDzA/zh-cn_image_0000002810552616.png)
  
 
 - 实时检查，示例中不符合检查规则“misc-unused-local-variable”
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/4ar46cFaTmqgwTtYhUsUDQ/zh-cn_image_0000002835662969.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/SCfWPCYDSLmbS8Q0IJH8yg/zh-cn_image_0000002810552622.png)
  
 默认配置检查内容
   
@@ -107,13 +107,13 @@ DevEco Studio集成了Code Linter，用于针对ArkTS/TS代码进行最佳实践
  
 在已打开的代码编辑器窗口中，单击右键选择Code Linter，或在工程管理窗口中选中单个或多个文件/目录，右键选择Code Linter > Full Linter执行全量代码检查。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/4OeqyM8pQA6--CS7RJbJOA/zh-cn_image_0000002835942971.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Ula5zlm8Ru6D37r_1gDFAw/zh-cn_image_0000002810392602.png)
  
 如需对Git工程中的增量文件（新增、修改、重命名）进行检查，可在commit界面右下角点击齿轮图标，选择Code Linter - Incremental Check执行增量检查。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/uekd6qdOSNSHPB5493_jVg/zh-cn_image_0000002807502978.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/76hAQwTFQtuZBotZTGgkFA/zh-cn_image_0000002838672547.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/a1UEIYAHQHy3B1ygE5WhpA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Y-Mb45CzR4qsuGQPEO4aKQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -181,7 +181,7 @@ ArkTS代码风格规则@hw-stylistic
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/bHEjMF7NQxqUZb9hyLc0lQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/3OeqO8GQRq6BiUlhyJuxEw/note_3.0-zh-cn.png) 
  
 
 - 
@@ -258,13 +258,13 @@ overrides：针对工程根目录下的部分特定目录或文件，可以配�
  
 扫描完成后，在底部工具面板查看检查结果。勾选Defects中的告警等级，查看对应告警信息。双击告警结果，跳转到代码缺陷位置。选中告警结果时，右侧Defect Description窗口显示规则详细说明。搜索规则时，可设定全词匹配和大小写敏感。
  
-单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1OKdzKlLQ_CsDn7NSpYjYA/zh-cn_image_0000002807782970.png)图标，查看可修复的代码规则，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/R461fl81SAaPbDcd3fjEdA/zh-cn_image_0000002835662971.png)代码修复图标，可以一键式批量修复告警，并刷新检查结果。
+单击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/r1vAHaaqQ3-FA9Jd6oOfMw/zh-cn_image_0000002838552533.png)图标，查看可修复的代码规则，点击![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/rXu8mafdRlWafJTA28kNpQ/zh-cn_image_0000002838552549.png)代码修复图标，可以一键式批量修复告警，并刷新检查结果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/T7pcoGpoQrq6-xNIwyB1UQ/zh-cn_image_0000002835942973.png)屏蔽告警信息：
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ya_SR7PnTYCxoh2CUne-mA/zh-cn_image_0000002838672543.png)屏蔽告警信息：
  
 
 - 
-在某些特殊场景下，若扫描结果中出现误报，点击单条告警结果后的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/97LJLfXnQ2i0Cj0zd78yWw/zh-cn_image_0000002807502980.png)Ignore图标，可以忽略对告警所在行的code linter检查；或勾选文件名称或多条待屏蔽的告警，点击左侧工具面板Ignore图标批量执行操作；
+在某些特殊场景下，若扫描结果中出现误报，点击单条告警结果后的![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/YKt6bXpIQOmLms8h9iJkBw/zh-cn_image_0000002838672561.png)Ignore图标，可以忽略对告警所在行的code linter检查；或勾选文件名称或多条待屏蔽的告警，点击左侧工具面板Ignore图标批量执行操作；
   
 
 - 
@@ -278,11 +278,11 @@ overrides：针对工程根目录下的部分特定目录或文件，可以配�
  
 如需恢复忽略的报错信息，删除该行上方的注释，然后重新执行Code Linter检查。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/bmFHUnn1QeuGMv2qh7cXdw/zh-cn_image_0000002807782972.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/tfr0GUUyTUSqpW14SdMVlQ/zh-cn_image_0000002838672567.png)
  
-导出检查结果：点击工具面板左侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Jga9RmyFR-megOMnuxYvLw/zh-cn_image_0000002835662973.png)导出按钮，即可导出检查结果到excel文件，包含告警所在行，告警明细，告警级别等信息。
+导出检查结果：点击工具面板左侧![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/2Gkn2n2kQuaN8HbLg8HhuA/zh-cn_image_0000002810392612.png)导出按钮，即可导出检查结果到excel文件，包含告警所在行，告警明细，告警级别等信息。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/U_dfp9VeQ8eqfvmtKjDhPA/zh-cn_image_0000002835942975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/th_iBMH_TomjT6m3ehBCAA/zh-cn_image_0000002810552638.png)
  
 实践说明
  
@@ -324,7 +324,7 @@ Foo.bar();
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/r03z1XLKQHe0NmktAp_xQw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/hrsRToBUTPC68IXKg3-bnQ/note_3.0-zh-cn.png) 
  
 如需在code-linter.json5文件中配置其他字段，请参见[配置代码检查规则](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-code-linter#section19310459444)。
   
@@ -334,7 +334,7 @@ Foo.bar();
  
 对pages/Index.ets文件进行代码检查，结果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/wo_07U-kQyOg9FxUYVXTYQ/zh-cn_image_0000002807502982.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/MYKsjpF4RIaGuZd8DIfk9Q/zh-cn_image_0000002838552543.png)
  
 示例2：对类名Foo的命名风格校验
  
@@ -525,7 +525,7 @@ regex：设置过滤的正则
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/JKigbNcLTj63hFUmSzEPXQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/1AzAecFRQx2gfHhEyRN84A/note_3.0-zh-cn.png) 
  
 以上配置的参数校验优先级为：filter > types > modifiers > validate leading underscore > validate trailing underscore > validate prefix > validate suffix > validate custom > validate format。
   
@@ -535,7 +535,7 @@ regex：设置过滤的正则
  
 对pages/Index.ets文件执行代码检查，显示检查结果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/pTa9J76jRUqfjgQp-oOK5w/zh-cn_image_0000002807782974.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/VBXrFmAuQaymRZ9u9nEpdw/zh-cn_image_0000002838672563.png)
  
 示例3：检查代码文件的命名风格
  
@@ -562,7 +562,7 @@ regex：设置过滤的正则
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ac3J2LNITbCJiRUIs2TLAw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/V4zhGrkZQ6mbYM85TBFacg/note_3.0-zh-cn.png) 
  
 如果未配置selector属性，默认检查代码文件和资源文件的命名风格。
   
@@ -572,4 +572,4 @@ regex：设置过滤的正则
  
 对pages/test.ets文件执行代码检查，显示检查结果如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/xGINMG7ESxqhun6dZ5238Q/zh-cn_image_0000002835662975.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/GkKLZhdfQDSpVAXiSPUNsQ/zh-cn_image_0000002810552628.png)

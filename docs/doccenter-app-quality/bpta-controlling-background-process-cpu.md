@@ -23,16 +23,16 @@ CPU使用率表示进程在CPU上的运行时间占总时间的百分比，计�
 - 
 连接设备，打开命令行窗口，输入hdc shell进入设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Bz0kyQlUQ4-tUu_JRcFx-Q/zh-cn_image_0000002835662589.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/wKDDv9veSKi1Ju9MkXap3Q/zh-cn_image_0000002810551214.png)
   
 
 - 
 输入ps -ef | grep bundleName，查询应用使用率的进程号。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/CrHDlMVISoCCr2TGTOXw8A/zh-cn_image_0000002835942591.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/tAQ-Cab6S0yJnvz4MaeYTg/zh-cn_image_0000002810391208.png)
   
 
 - 
 输入：top -p xxx，查看对应进程的使用率。查询结果中，CPU列显示进程的实时使用率。其中，xxx是进程ID(PID)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/nisdMrT5QCuUcSNKI8tYkg/zh-cn_image_0000002807502598.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/cZ5AClsxQ8qodHvxHE18vA/zh-cn_image_0000002838551129.png)

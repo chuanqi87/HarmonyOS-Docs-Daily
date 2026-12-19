@@ -159,7 +159,7 @@ ArkTS是HarmonyOS APP的开发语言，它在保持TypeScript（简称TS）基�
 
 并发能力框架如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/U2wu_ij2RdyWzQXjuwDsbw/zh-cn_image_0000002835387565.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6OVS-oYVShO41qZEE1nazw/zh-cn_image_0000002838552275.png)
  
 
 - 主线程：执行UI业务、不耗时操作、单次I/O任务，与其他ArkTS线程共享系统I/O线程池，不阻塞ArkTS线程。
@@ -187,11 +187,11 @@ ArkTS是HarmonyOS APP的开发语言，它在保持TypeScript（简称TS）基�
 []()[]()
 #### [h2]共享内存并发模型
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/0XtYL1JQRjKAPrgx98he0g/zh-cn_image_0000002807107810.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-mLgaZSSS8WQ-58YW1EW8g/zh-cn_image_0000002810552360.jpg)
  
 共享内存模型采用线程和锁的并发机制，不同线程共享内存并通过锁保护临界区。对于包含I/O操作或锁的业务，为防止阻塞，需开启多个线程执行不同业务。线程情况如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/zvJY4qRbT5iv-qXNeobjNQ/zh-cn_image_0000002807107816.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/lWDvXjYeQguNgCEe_PmBIA/zh-cn_image_0000002810552346.jpg)
  
 因此，应用经常存在几百个线程，增加调度开销和内存占用。
  
@@ -199,11 +199,11 @@ ArkTS是HarmonyOS APP的开发语言，它在保持TypeScript（简称TS）基�
 []()[]()
 #### [h2]ArkTS并发模型
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Si_44r7eQdyT8wbRsv6wBA/zh-cn_image_0000002835387563.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/N6viPXRyTNeoLil1Pc0xWg/zh-cn_image_0000002838552271.jpg)
  
 ArkTS采用内存隔离的线程模型，不同线程间通过消息通信，线程内无锁化运行。业务内部的I/O操作由系统分发到后台的I/O任务池，不阻塞ArkTS上层逻辑，线程情况如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/C6EWhMwzS3WDPYUEYyUskw/zh-cn_image_0000002806947900.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/3dY7YYxYTjyWYpPuFE8vNA/zh-cn_image_0000002838672285.jpg)
  
 异步I/O不阻塞ArkTS线程，TaskPool及I/O线程池由系统管理，提升能效。
  
@@ -604,7 +604,7 @@ function executeTaskPool() {
 - 不推荐应用实现方式
 对于非驻留的长期任务，不建议使用Worker实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/nUyoXozaTBy2sCxSDtJVlg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/uM5kflmXRPePAPQYYqPZXg/note_3.0-zh-cn.png) 
 
 长时任务是指长时间不间断运行的独立任务，例如监听某个事件，发起执行后不会再接收发起方的输入。虽然也可以使用Worker（推荐用于常驻后台任务），但更推荐使用TaskPool，因为TaskPool更方便且资源消耗更低。TaskPool和Worker的[实现特点对比](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/taskpool-vs-worker#实现特点对比)。
  
@@ -1525,7 +1525,7 @@ SDK初始化
  
 步骤二：初始化完成后通知主线程，主线程导入并使用该单例对象。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/0WWO65kRSA-57bR6AKZrQg/zh-cn_image_0000002807107808.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/4QR8l1IXTmWa1epkcfR7yQ/zh-cn_image_0000002810552354.jpg)
  
 
 - 业务实现中的关键点
@@ -1545,7 +1545,7 @@ JS模块对象中的JS函数通过Node-API方法绑定到模块的Native静态�
 - Native静态方法
 Native静态方法提供对应模块的Native功能实现。通过napi_get_cb_info获取JS绑定函数的`this`对象，从而通过this获取绑定在JS模块对象上的Native实例，再调用Native实例对应的Native成员方法，即可完成对应功能的实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/eRCpDxpQR1uaO4WRDHULhg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/K_IWoH_QRTmvwaEZYEcLOw/note_3.0-zh-cn.png) 
 
 同上，方法实现中不能进行非线程安全的全局变量操作。
  

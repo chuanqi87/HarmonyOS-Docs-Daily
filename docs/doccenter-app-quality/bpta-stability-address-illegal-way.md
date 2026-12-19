@@ -27,11 +27,11 @@
 
 如下，由于地址越界问题在应用的故障现象通常为崩溃闪退（Crash），且Crash的栈可能不是第一现场，而是受害者的栈，因此这类问题分析难度较高，且经常依赖于天网版本复现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/BO4qf_OhTteteCjF6iJ_qQ/zh-cn_image_0000002807502664.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/R9jW2NSET0SH8kKYp-hbOg/zh-cn_image_0000002838551515.png)
  
 以下为踩内存问题的通用分析流程，力求提升踩内存问题检测和定位效率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/GmTdPrR3QqWlBPRkzeYe3A/zh-cn_image_0000002807782656.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/GYJ-OxdsSbehFDnKaP0Icw/zh-cn_image_0000002810551596.png)
  
 第一步：问题类型分析
  
@@ -84,7 +84,7 @@ LDR       X8, [X0]   // ARM64架构示例，X8寄存器存储X0寄存器指向�
  
 如下图所示，IDA（反汇编工具）展示了一个典型的函数指针数组操作，w8是数组下标，从1开始，x9是reference解引用出来的，如果blr x8这条挂了，说明x9[x8]上面的值是坏的，而如果是ldr x8, [x9,x8,LSL#3]这条挂了，说明x9[x8]这个地址是无效的。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vV7q0T4mRSu3RhuJiZU3xA/zh-cn_image_0000002835662657.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/q8Ngdva9QjuTBPt1Ik1Lug/zh-cn_image_0000002810551598.png)
   
 
  
@@ -94,7 +94,7 @@ LDR       X8, [X0]   // ARM64架构示例，X8寄存器存储X0寄存器指向�
  
 以native内存分配器jemalloc为例，内存统计布局如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/IOH2oc7yRA-GUNJpIhq4nw/zh-cn_image_0000002835942659.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/k63NNyDlTU6e2NBRkHaIKA/zh-cn_image_0000002838671529.png)
  
 假设踩内存大小为32，查看上图右边红框标记出来的地方表示128个32字节的内存会挤在1个page上，刚好是32*128=4096字节。同样，下面80字节的内存块，每256个都挤在5个page上，80*256=20480=4096*5。17-32字节的内存分配，都会从这个32档位sizeclass的内存页上去分配，也就是说，如果发生overflow，凶手前后多半也是32字节的，因此受害者是32字节的，如果发生uaf（use-after-free），那么free的内存会被另一个17-32字节的申请者拿走，这个申请者就成为了受害者。
  
@@ -130,7 +130,7 @@ b. 添加了更多的定位信息后，复现为了证明/排除某个怀疑方�
  
 明确应用进程中已经有哪些so插桩，有条件插桩的应用侧so都应该部署插桩。由于踩内存产生的Crash调用栈存在很多随机性，而且反复复现编译很浪费时间，因此建议插桩越全越好，进程加载的so可基于Crash文件的maps数据段确定，尽量都用HWASan编译。并且so链接时如果有静态库，静态库本身最好也用HWASan编译。插桩方法可见[配置HWASan](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-hwasan-detection#section10791454125320)，继而基于上文部署的用例进行压测。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/OivpTtMLRsW1zelV2F6HTA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/eMA5sk2SQwOUbWxcBmNmUA/note_3.0-zh-cn.png) 
  
 应用天网版本：应用开启地址越界检测能力后编译的版本，具体参考[地址越界检测能力概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-overview)。
   
@@ -248,4 +248,4 @@ SUMMARY: HWAddressSanitizer: tag-mismatch (/data/local/tmp/test.out+0x1ad0)
  
 对应的日志结构如下，以#0栈为例，可使用CppCrash类问题分析方法章节[步骤四：基于崩溃栈定位行号](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way#section14952241528)中介绍的反编译工具llvm-addr2line，输入地址的偏移0x1ad0，即可解析出对应的源代码行号。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/IpMVw2OER8KOB8xDmig34A/zh-cn_image_0000002807502666.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/peSDp9WcTLqaR3OdIFfttw/zh-cn_image_0000002838671531.png)

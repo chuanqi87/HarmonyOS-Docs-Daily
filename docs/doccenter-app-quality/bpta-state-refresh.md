@@ -8,7 +8,7 @@
  
 图1 ArkUI的MVVM模式
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/kfeM5NMJRrSDu7Dn8BARmA/zh-cn_image_0000002807782434.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/wDrzooGVTE--Zip3W2eTWA/zh-cn_image_0000002838671279.png)
  
 ArkUI提供了一系列装饰器实现ViewModel的能力，如[@Prop装饰器：父子单向同步](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-prop)、[@Link装饰器：父子双向同步](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-link)、[@Provide装饰器和@Consume装饰器：与后代组件双向同步](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-provide-and-consume)、[LocalStorage：页面级UI状态存储](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-localstorage)等。当自定义组件内变量被装饰器装饰时变为状态变量，状态变量的改变会引起UI的渲染刷新。
   

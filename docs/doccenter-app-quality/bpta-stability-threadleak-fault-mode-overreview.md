@@ -263,7 +263,7 @@ Tid:1527, Name:xxx
 - 
 结合调用栈对代码进行分析，找到泄漏原因。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/a7DoUvLFSnOMMt6FxQPcJQ/zh-cn_image_0000002835662919.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Zq0qtyqiSQOD85F08GtNuQ/zh-cn_image_0000002810391472.png)
   
 
  
@@ -310,7 +310,7 @@ DevEco Profiler调优工具：开发者可使用DevEco Studio的Profiler调优�
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/MMDdu-_2SnSkKdq9bxjPag/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/8jdDWB2yQWeR39yg6eI-wA/note_3.0-zh-cn.png) 
  
 开发阶段：推荐使用DevEco Studio的Profiler调优功能，不仅支持图形化展示应用的线程增长趋势，也支持抓取录制过程中应用申请的线程数量和线程调用栈。
   
@@ -338,13 +338,13 @@ DevEco Profiler调优工具：开发者可使用DevEco Studio的Profiler调优�
 - 应用执行可能发生线程泄漏的业务，等待业务执行完成，停止录制，获得录制结果。
 
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/dZYcWQhdTmWJ36xE7zxYpQ/zh-cn_image_0000002835942921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/PTqejRsXR9GptLuthohG0Q/zh-cn_image_0000002838671413.png)
   
 
 - 
 获得录制结果如下图所示：单击下图1处展开Threads泳道，再单击下图2处的Call Trees，即可在图3中查看线程数量。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/of8Sp9hJQVm0Jy7qVXjzIA/zh-cn_image_0000002807502928.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/UB4-p5_1RA6YRYjEDwx9Uw/zh-cn_image_0000002838551399.png)
   
 
 - 

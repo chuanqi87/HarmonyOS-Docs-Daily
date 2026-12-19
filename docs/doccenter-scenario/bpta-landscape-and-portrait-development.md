@@ -3,7 +3,7 @@
 []()[]()  
 # 视频类应用横竖屏切换
  
-
+ 
 []()[]()
 #### 概述
 
@@ -12,54 +12,70 @@
 当前HarmonyOS应用开发主要通过以下两种方式实现视频横竖屏切换：
  
 
-- 设置窗口的旋转策略，旋转整个窗口。
+- 
+设置窗口的旋转策略，旋转整个窗口。
+  
 
-- 跳转到不同显示方向的页面，仅旋转子页面。
+- 
+跳转到不同显示方向的页面，仅旋转子页面。
+  
 
  
 本文提供了上述两种方式的具体实现方案，开发者可根据应用自身体验的诉求进行选择，以实现视频横竖屏切换的效果。
  
 
-- [通过窗口旋转实现横竖屏切换](#section208869314175)
+- 
+[通过窗口旋转实现横竖屏切换](#通过窗口旋转实现横竖屏切换)
+  
 
-- [通过页面跳转实现横竖屏切换](#section161651074615)
+- 
+[通过页面跳转实现横竖屏切换](#通过页面跳转实现横竖屏切换)
+  
 
  
- 
+  
 []()[]()
 #### 窗口旋转说明
 
 目前HarmonyOS系统中的窗口旋转形态有四种，对应真机实际状态如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/i_iLH1F-TX2zN6E49EWXkQ/zh-cn_image_0000002807107218.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/NHSPq9KrTm-Cw-20j-VDKg/zh-cn_image_0000002839126759.png)
  
 开发者可通过以下两种方式设置窗口旋转策略：
  
 
-- 通过module.json5文件中的“orientation”字段进行设置。
+- 
+通过module.json5文件中的“orientation”字段进行设置。
+  
 
-- 调用窗口管理的[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口进行设置。
+- 
+调用窗口管理的[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口进行设置。
+  
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/9a-LSiR7QtCXpbCC_eNcUQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/XUucWswiR9-ZBzfTVniEgw/note_3.0-zh-cn.png) 
+ 
 上述两种方式设置窗口旋转策略的时机不同。
- 
+  
 
-- module.json5文件中的“orientation”字段在窗口启动时就会生效，通常用于应用启动时就需要设置横屏或者竖屏的场景。
+- 
+module.json5文件中的“orientation”字段在窗口启动时就会生效，通常用于应用启动时就需要设置横屏或者竖屏的场景。
+  
 
-- [setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口在调用时进行窗口方向的设置，通常用于在应用启动之后，还需要改变显示方向的场景。
+- 
+[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口在调用时进行窗口方向的设置，通常用于在应用启动之后，还需要改变显示方向的场景。
+  
+
+  
 
  
-
- 
- 
+  
 []()[]()
 #### [h2]配置module.json5文件中的orientation字段
 
 orientation字段用于配置应用启动时的窗口显示状态。如果应用启动时需要以默认的横屏或竖屏方式显示，建议在此字段进行相应配置。其支持的参数可参考module.json5配置项中[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)下的orientation字段说明。
  
-```json
+```JSON5
 {
   "module": {
     // ...
@@ -85,72 +101,90 @@ orientation字段用于配置应用启动时的窗口显示状态。如果应用
 开发者可根据应用的默认旋转行为配置orientation字段：
  
 
-- 如果应用是竖屏应用，建议配置portrait为默认旋转策略。
+- 
+如果应用是竖屏应用，建议配置portrait为默认旋转策略。
+  
 
-- 如果应用是横屏应用（如游戏类应用），启动时默认为横屏，存在以下两种情况：
+- 
+如果应用是横屏应用（如游戏类应用），启动时默认为横屏，存在以下两种情况：
+  
 
 - 仅支持横屏，建议配置landscape为默认旋转策略。
 
 - 支持在横屏和反向横屏中切换，建议配置为auto_rotation_landscape。
 
+  
+
+- 
+如果应用是可旋转应用，建议配置auto_rotation_restricted为默认旋转策略。
+  
+
+- 
+如果应用在直板机和折叠屏折叠态为竖屏应用，在平板和折叠屏展开态默认为可旋转应用，建议配置follow_desktop为默认旋转策略。
+  
+
  
-
-- 如果应用是可旋转应用，建议配置auto_rotation_restricted为默认旋转策略。
-
-- 如果一个应用在直板机和折叠屏折叠态为竖屏应用，在平板和折叠屏展开态默认为可旋转应用，建议配置follow_desktop为默认旋转策略。
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/4lKXWP8iT-KfUOJ1VS-Ccw/caution_3.0-zh-cn.png) 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/4qHdLxaTQGiB6IAuU9wJgQ/caution_3.0-zh-cn.png) 
-
-对于需要通过控制中心进行旋转锁定控制的场景，可选择带有“restricted”后缀的旋转策略。带有此后缀的字段表示旋转行为受控制中心的旋转锁定开关控制：当旋转锁定开关开启时，窗口不会随传感器旋转；关闭时，窗口将随传感器旋转。
- 
+对于需要通过控制中心进行旋转锁定控制的场景，可选择带有“restricted”后缀的旋转策略。带有此后缀的字段表示通过控制中心的旋转锁定开关控制旋转行为：当旋转锁定开关开启时，窗口不会随传感器旋转；关闭时，窗口将随传感器旋转。
+  
 
  
 以如下应用为例，关闭控制中心的旋转锁定开关后，应用页面会随手机旋转而切换；开启旋转锁定开关后，则不会发生切换。需将orientation字段配置为auto_rotation_restricted以实现此效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/1tZyKDNYQsOGJj5l0Ovc9g/zh-cn_image_0000002835546921.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/REfG9awpSM-dwRUYnzaITQ/zh-cn_image_0000002811166850.png)
  
- 
+  
 []()[]()
 #### [h2]调用窗口管理的setPreferredOrientation()接口
 
 对于需要实现横竖屏切换的应用，可调用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口进行设置。典型场景包括视频类和图片类应用，视频类应用实现横竖屏切换的效果图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/olTKOnHwQ2-zEQ99Yai-ow/zh-cn_image_0000002807107212.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/QUUV10_aQ1qC_GNA5eWxXw/zh-cn_image_0000002839206771.png)
  
 此类应用启动时默认为竖屏，而在视频播放页面可横屏显示，开发者需确保应用支持用户临时更改窗口显示方向。使用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口修改窗口显示方向时，窗口将保持最后一次设置的方向。即使页面跳转，窗口显示方向也不会改变。
  
- 
+  
 []()[]()
 #### 通过窗口旋转实现横竖屏切换
 
 为了实现应用的横竖屏功能，需从以下技术方面考虑：
  
 
-- 设置窗口的旋转策略。
+- 
+设置窗口的旋转策略。
+  
 
-- 监听屏幕的窗口变化。
+- 
+监听屏幕的窗口变化。
+  
 
-- 进行布局适配。
+- 
+进行布局适配。
+  
 
  
- 
+  
 []()[]()
 #### [h2]设置窗口的旋转策略
 
-首先需要设置应用启动时的旋转策略，具体可以参考[配置module.json5文件中的orientation字段](#section1188593118171)。以多设备开发为例，为满足直板机和平板设备的不同策略，可将orientation字段设置为follow_desktop。
+首先需要设置应用启动时的旋转策略，具体可以参考[配置module.json5文件中的orientation字段](#配置modulejson5文件中的orientation字段)。以多设备开发为例，为满足直板机和平板设备的不同策略，可将orientation字段设置为follow_desktop。
  
 在需要实现横竖屏切换的页面上，可调用窗口管理提供的[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口，将窗口显示的方向修改为横屏或竖屏的状态。例如，视频播放页面既支持竖屏，也支持横屏，可调用此接口实现横竖屏切换。
  
 在使用setPreferredOrientation()接口时，应根据应用自身的旋转策略选择相应的参数，可封装如下方法以设置旋转策略。具体步骤如下：
  
 
-- 通过this.getUIContext().[getHostContext()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#gethostcontext12)接口获取对应的UIAbilityContext，并通过context获取对应的windowStage实例。
+- 
+通过this.getUIContext().[getHostContext()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#gethostcontext12)接口获取对应的UIAbilityContext，并通过context获取对应的windowStage实例。
+  
 
-- 通过windowStage.[getMainWindowSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#getmainwindowsync9)同步接口获取对应的窗口实例windowClass，再调用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口设置窗口方向。
+- 
+通过windowStage.[getMainWindowSync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-windowstage#getmainwindowsync9)同步接口获取对应的窗口实例windowClass，再调用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口设置窗口方向。
+  
 
  
-```screen
+```TypeScript
 @Component
 export struct VideoPlayView {
   // ...
@@ -181,52 +215,40 @@ export struct VideoPlayView {
 以视频播放为例，不仅需要通过设备旋转方向控制横竖屏，还需在旋转锁定开关开启时，支持用户手动设置横屏状态。若开发者需实现以上效果，应满足以下条件：
  
 
-- 应用跟随传感器旋转。
-
-- 应用受到控制中心的旋转锁定开关控制。
-
-- 应用支持用户临时设置窗口方向，例如：点击全屏按钮进行切换。
-
- 
-如果应用满足上述条件，可使用窗口管理的[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口设置orientation的枚举类型，以实现相应的旋转。当用户手动点击全屏按钮时，需触发横竖屏切换。如果此时关闭旋转锁定开关，窗口将随传感器旋转。因此，可使用以下枚举中的能力，临时旋转窗口，并使其后续跟随传感器自动旋转。
+- 
+应用跟随传感器旋转。
   
 
-表1 orientation部分参数列举
- | 
-orientation枚举值
-   | 
-枚举数值
-   | 
-效果描述
+- 
+应用受到控制中心的旋转锁定开关控制。
   
+
+- 
+应用支持用户临时设置窗口方向，例如：单击全屏按钮进行切换。
   
- | 
-USER_ROTATION_PORTRAIT
-   | 
-13
-   | 
-调用时临时旋转到竖屏，之后跟随传感器自动旋转，受控制中心的旋转开关控制，且可旋转方向受系统判定。
-  
+
  
- | 
-USER_ROTATION_LANDSCAPE
-   | 
-14
-   | 
-调用时临时旋转到横屏，之后跟随传感器自动旋转，受控制中心的旋转开关控制，且可旋转方向受系统判定。
+如果应用满足上述条件，可使用窗口管理的[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口设置orientation的枚举类型，以实现相应的旋转。当用户手动单击全屏按钮时，需触发横竖屏切换。如果此时关闭旋转锁定开关，窗口将随传感器旋转。因此，可使用以下枚举中的能力，临时旋转窗口，并使其后续跟随传感器自动旋转。部分枚举参数如下表所示：
   
+
+
+ | orientation枚举值  | 枚举数值  | 效果描述 
+  
+ | USER_ROTATION_PORTRAIT  | 13  | 调用时临时旋转到竖屏，之后跟随传感器自动旋转，受控制中心的旋转开关控制，且可旋转方向受系统判定。 
+ 
+ | USER_ROTATION_LANDSCAPE  | 14  | 调用时临时旋转到横屏，之后跟随传感器自动旋转，受控制中心的旋转开关控制，且可旋转方向受系统判定。 
   
  
  
-一般情况下，视频播放应用的窗口不会旋转至反向竖屏（由UX需求决定），仅支持旋转至竖屏、横屏和反向横屏。点击全屏按钮时，窗口默认旋转至横屏状态，并支持跟随传感器旋转至反向横屏。竖屏状态和横屏状态的窗口示意图如下：
+一般情况下，视频播放应用的窗口不会旋转至反向竖屏（由UX（User Experience，用户体验）需求决定），仅支持旋转至竖屏、横屏和反向横屏。单击全屏按钮时，窗口默认旋转至横屏状态，并支持跟随传感器旋转至反向横屏。竖屏状态和横屏状态的窗口示意图如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/s0_6r4WHRIC6Jy4i1olC6Q/zh-cn_image_0000002835386949.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/p_J6eHg6SXOI32KGWgEJRQ/zh-cn_image_0000002811006866.png)
  
-当用户点击进入或退出全屏时，应分别触发对应的逻辑处理，所需使用的方向状态如下：
+当用户单击进入或退出全屏时，应分别触发对应的逻辑处理，所需使用的方向状态如下：
  
 设置为横屏时，对应窗口显示方向设置为USER_ROTATION_LANDSCAPE模式，将窗口临时旋转到横屏。例如进入播放页时，进行竖屏 -> 横屏切换。
  
-```screen
+```TypeScript
 SymbolGlyph($r('sys.symbol.arrow_up_left_and_arrow_down_right'))
 // ...
   .onClick(() => {
@@ -244,7 +266,13 @@ SymbolGlyph($r('sys.symbol.arrow_up_left_and_arrow_down_right'))
  
 设置为竖屏时，对应窗口显示方向设置为USER_ROTATION_PORTRAIT模式，将窗口临时旋转到竖屏。例如在返回竖屏状态时，进行横屏 -> 竖屏切换。
  
-```typescript
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/2a2KpKqhSmiKumgLWe2nSQ/caution_3.0-zh-cn.png) 
+ 
+调用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口会改变窗口的显示方向。在进入视频播放页时手动调用此接口，将窗口旋转至横屏，在退出页面时也应调用此接口，将窗口恢复为竖屏。
+  
+
+ 
+```TypeScript
 Button({ type: ButtonType.Circle }) {
   SymbolGlyph($r('sys.symbol.chevron_backward'))
     .fontColor([$r('sys.color.icon_on_primary')])
@@ -264,13 +292,7 @@ Button({ type: ButtonType.Circle }) {
 })
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/RtN5PQRKSo2dvNGCRknbrQ/caution_3.0-zh-cn.png) 
-
-调用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setpreferredorientation9)接口会改变窗口的显示方向。因此，如果在进入视频播放页时手动调用此接口，将窗口旋转至横屏，那么在退出页面时也应调用此接口，将窗口恢复为竖屏。
- 
-
- 
- 
+  
 []()[]()
 #### [h2]监听窗口变化
 
@@ -278,17 +300,16 @@ Button({ type: ButtonType.Circle }) {
  
 在需要进行横竖屏切换的页面，通过window.[on('windowSizeChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowsizechange7)接口监听窗口尺寸的变化。建议在aboutToAppear()函数中执行，具体措施如下：
  
-```typescript
+```TypeScript
 // Listen for window size changes.
 this.windowClass.on('windowSizeChange', (size) => {
   // ...
 })
 ```
  
- 
 并在aboutToDisappear()函数中取消监听：
  
-```screen
+```TypeScript
 aboutToDisappear(): void {
   // Remove window size listener
   WindowUtils.windowClass.off('windowSizeChange');
@@ -297,11 +318,11 @@ aboutToDisappear(): void {
  
 需要注意的是，当应用不随传感器旋转时，如果用户手动触发setOrientation()方法将窗口设置为横屏状态，即使当前手机处于垂直方向，窗口仍会保持横屏状态。此时，窗口的宽度为竖屏状态下的高度，高度则为竖屏状态下的宽度。如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/t04RHq0bRCqIl8LixnVeaw/zh-cn_image_0000002807107204.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/fHUM8genQBO5Di6dHymDgQ/zh-cn_image_0000002839126761.png)
  
-进入视频详情页面时，需监听窗口尺寸的变化，并依据状态变化调整XComponent的宽高。
+进入视频详情页时，需监听窗口尺寸的变化，并依据状态变化调整XComponent的宽高。
  
-```typescript
+```TypeScript
 // Listen for window size changes.
 this.windowClass.on('windowSizeChange', (size) => {
   // Detect screen orientation in the window resize listener
@@ -312,6 +333,7 @@ this.windowClass.on('windowSizeChange', (size) => {
 })
 ```
  
+  
 []()[]()
 #### [h2]进行布局适配
 
@@ -319,14 +341,14 @@ this.windowClass.on('windowSizeChange', (size) => {
  
 将播放窗口的尺寸定义为@State状态，并设置到[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)组件上。
  
-```typescript
+```TypeScript
 @State xComponentWidth: number = 0;
 @State xComponentHeight: number = 0;
 ```
  
 将状态变量与视频播放组件绑定。
  
-```typescript
+```TypeScript
 XComponent({ id: 'video_player_id', type: XComponentType.SURFACE, controller: this.xComponentController })
   .onLoad(() => {
     // ...
@@ -336,19 +358,19 @@ XComponent({ id: 'video_player_id', type: XComponentType.SURFACE, controller: th
   .height(this.xComponentHeight)
 ```
  
-在监听窗口变化的回调中，动态调整XComponentWidth和XComponentHeight，以适配横屏和竖屏视频播放组件的布局。横屏时，视频播放组件的宽高应与窗口的宽高一致，并进入全屏状态。竖屏时，视频播放组件的宽度与窗口宽度相等，高度则按视频播窗比例乘以窗口宽度，并退出全屏状态。旋转过程宽高属性如下图所示：
+在监听窗口变化的回调中，动态调整XComponentWidth和XComponentHeight，以适配横屏和竖屏视频播放组件的布局。横屏时，视频播放组件的宽高应与窗口的宽高一致，并进入全屏状态。竖屏时，视频播放组件的宽度与窗口宽度相等，高度则按视频窗口比例乘以窗口宽度，并退出全屏状态。旋转过程宽高属性如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/7PC_N7d-Rlmfe85j3xCVSA/zh-cn_image_0000002806947292.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/J0NBwxRFT_ug3vSLgXRNwA/zh-cn_image_0000002811166852.png)
  
-在监听窗口变化时，可调用[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetdefaultdisplaysync9)接口获取屏幕的display对象，依据display对象的Orientation属性决定实际的横竖屏状态。然后根据横竖屏状态和折叠屏的折叠状态设置旋转策略，具体实现如下：
+在监听窗口变化时，可调用[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displaygetdefaultdisplaysync9)接口获取屏幕的display对象，依据display对象的orientation属性决定实际的横竖屏状态。然后根据横竖屏状态和折叠屏的折叠状态设置旋转策略，具体实现如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/koUckV5ER_-vm8kgMuWhwg/caution_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/AoZMxrvMS86qRmUXirwWEw/caution_3.0-zh-cn.png) 
+ 
 需要注意的是，对于视频全屏效果，建议采用沉浸式开发。沉浸式效果的实现，可参考[开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-develop-apply-immersive-effects)。
- 
+  
 
  
-```typescript
+```TypeScript
 // Listen for window size changes.
 this.windowClass.on('windowSizeChange', (size) => {
   // Detect screen orientation in the window resize listener
@@ -367,6 +389,7 @@ this.windowClass.on('windowSizeChange', (size) => {
       this.isLandscape = false;
       this.setOrientation(window.Orientation.USER_ROTATION_PORTRAIT);
     }
+
   }
   // Folded mode landscape playback, set to auto-rotate with the sensor
   if (this.isLandscape && WindowUtils.isFolded() && this.isVideoLock) {
@@ -379,27 +402,33 @@ this.windowClass.on('windowSizeChange', (size) => {
 })
 ```
  
- 
+  
 []()[]()
 #### [h2]锁定屏幕功能
 
 某些视频应用支持锁定屏幕功能，在全屏状态下，可隐藏功能按钮并临时锁定屏幕旋转，以防止用户误触其他操作按钮。屏幕锁定后，应用可在横屏和反向横屏间切换，但不能从横屏切换至竖屏；解锁后，如果当前屏幕为竖屏，则应恢复为竖屏显示。全屏状态下锁定屏幕功能如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/dEIEQxQrTzW2sFshsxgNrg/zh-cn_image_0000002807107216.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/88mjtvedQMKwlRefUPnGvg/zh-cn_image_0000002839206773.png)
  
 开发者应考虑以下三种情况以实现上述功能：
  
 
-- 判断当前旋转锁定开关的状态，若已开启，则无需进行额外处理。
+- 
+判断当前旋转锁定开关的状态，若已开启，则无需进行额外处理。
+  
 
-- 点击锁定屏幕按钮时，设置旋转策略为AUTO_ROTATION_LANDSCAPE，即支持在横屏和反向横屏间切换，不受旋转锁定开关控制。
+- 
+单击锁定屏幕按钮时，设置旋转策略为AUTO_ROTATION_LANDSCAPE，即支持在横屏和反向横屏间切换，不受旋转锁定开关控制。
+  
 
-- 点击解锁按钮时，需支持在横屏、竖屏和反向横屏间切换，并受旋转锁定开关控制。
+- 
+单击解锁按钮时，需支持在横屏、竖屏和反向横屏间切换。
+  
 
  
-可依据上述推断功能实现如下代码：
+可依据上述功能实现如下代码：
  
-```typescript
+```TypeScript
 Image(this.isVideoLock ? $r('app.media.icon_lock') : $r('app.media.icon_lock_open'))
 // ...
   .onClick(() => {
@@ -418,7 +447,7 @@ Image(this.isVideoLock ? $r('app.media.icon_lock') : $r('app.media.icon_lock_ope
  
 若开发者需对折叠屏的旋转逻辑进行单独处理，可封装如下方法isExpandedOrHalfFolded()，以判断当前设备是否为折叠屏展开态。当设备处于折叠屏展开态时，不触发旋转逻辑。
  
-```typescript
+```TypeScript
 static isExpandedOrHalfFolded(): boolean {
   let isExpandedOrHalfFolded: boolean = false;
   try {
@@ -432,10 +461,9 @@ static isExpandedOrHalfFolded(): boolean {
 }
 ```
  
+当开发者需监听设备控制中心的状态时，可使用[settings.registerKeyObserver()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-settings#settingsregisterkeyobserver11)接口。其中，[general](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-settings#general).ACCELEROMETER_ROTATION_STATUS表示是否启用自动旋转。当返回值为“0”时，即代表旋转锁定开关开启，此时在处理锁定功能的代码中无需执行旋转逻辑。可参考以下代码实现对设备控制中心状态的监听：
  
-当开发者需监听设备控制中心的状态时，可使用[setting.registerKeyObserver()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-settings#settingsregisterkeyobserver11)接口。其中，[general](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-settings#general).ACCELEROMETER_ROTATION_STATUS表示是否启用自动旋转。当返回值为“0”时，即代表旋转锁定开关开启，此时在处理锁定功能的代码中无需执行旋转逻辑。可参考以下代码实现对设备控制中心状态的监听：
- 
-```typescript
+```TypeScript
 // Monitor the status of the rotation lock switch in the status bar
 settings.registerKeyObserver(this.context, settings.general.ACCELEROMETER_ROTATION_STATUS,
   settings.domainName.DEVICE_SHARED, () => {
@@ -445,9 +473,9 @@ settings.registerKeyObserver(this.context, settings.general.ACCELEROMETER_ROTATI
   })
 ```
  
-当控制中心的旋转锁定开关关闭时，可通过应用内的锁定按钮进行逻辑判断。在锁定状态下，调用setOrientation()方法将显示方向设置为AUTO_ROTATION_LANDSCAPE模式，此时可旋转至横屏和反向横屏；解锁后，将显示方向设置为AUTO_ROTATION_UNSPECIFIED模式，此时可旋转至横屏、竖屏、反向横屏三个方向。
+当控制中心的旋转锁定开关关闭时，可通过应用内的锁定按钮进行逻辑判断。在锁定状态下，调用setOrientation()方法将显示方向设置为AUTO_ROTATION_LANDSCAPE模式，此时可旋转至横屏和反向横屏；解锁后，将显示方向设置为AUTO_ROTATION模式，此时可旋转至横屏、竖屏、反向横屏三个方向。
  
-```typescript
+```TypeScript
 if (this.isVideoLock) {
   // If landscape mode is locked, then set to AUTO_ROTATION_LANDSCAPE.
   this.setOrientation(window.Orientation.AUTO_ROTATION_LANDSCAPE);
@@ -457,54 +485,65 @@ if (this.isVideoLock) {
 }
 ```
  
+  
 []()[]()
 #### 通过页面跳转实现横竖屏切换
 
 开发者可分别创建竖屏页面和横屏页面，并通过页面级分层旋转的方式实现横竖屏切换。
  
- 
+  
 []()[]()
 #### [h2]分层旋转的实现原理
 
 在视频类应用中，屏幕最终显示的画面可分为视频图层（视频播放组件）、UI图层（UI组件）和系统图层（状态栏、导航栏）。页面级分层旋转是指通过页面跳转实现横竖屏切换，页面切换时仅旋转视频图层。实现原理如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ftZBiIFuRNmOBTUE7d_sZw/zh-cn_image_0000002806947290.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/7kNURxEBSzWpLP7IhWWoOw/zh-cn_image_0000002811006868.png)
  
 
-- 通过NavDestination的[preferredOrientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#preferredorientation19)属性设置页面的显示方向，并使用[NavPathStack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navpathstack10)实现页面切换。
+- 
+通过NavDestination的[preferredOrientation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#preferredorientation19)属性设置页面的显示方向，并使用[NavPathStack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navpathstack10)实现页面切换。
+  
 
-- 使用[自定义声明式节点 (BuilderNode)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode)挂载视频播放组件，并通过[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)实现视频节点在页面之间迁移，可参考[实现视频播放节点的迁移](#section015175011467)。
+- 
+使用[自定义声明式节点 (BuilderNode)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode)挂载视频播放组件，并通过[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)实现视频节点在页面之间迁移，可参考[实现视频播放节点的迁移](#实现视频播放节点的迁移)。
+  
 
-- 通过Navigation的自定义转场动画回调（[customNavContentTransition()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#customnavcontenttransition11)）配置自定义导航动画，可参考[自定义页面转场动画](#section029702318474)。
+- 
+通过Navigation的自定义转场动画回调（[customNavContentTransition()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#customnavcontenttransition11)）配置自定义导航动画，可参考[自定义页面转场动画](#自定义页面转场动画)。
+  
 
-- 封装一镜到底转场动画实现视频旋转效果。页面切换时，在页面的转场动画回调中执行视频旋转动画，可参考[实现视频旋转动画](#section111189303292)。
+- 
+封装一镜到底转场动画实现视频旋转效果。页面切换时，在页面的转场动画回调中执行视频旋转动画，可参考[实现视频旋转动画](#实现视频旋转动画)。
+  
 
  
-本示例通过[共享元素转场（一镜到底）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-shared-element-transition)实现页面转场动画。开发者也可以根据实际场景选择适合的[转场动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-animation-transition)。
+本示例通过[共享元素转场 (一镜到底)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-shared-element-transition)实现页面转场动画。开发者也可以根据实际场景选择适合的[转场动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-animation-transition)。
  
- 
+  
 []()[]()
 #### [h2]实现视频播放节点的迁移
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/w1Yge3-NRTagjtpHfGV2RA/note_3.0-zh-cn.png) 
-
-BuilderNode提供了组件预构建的能力，对于初始化耗时较长的声明式组件（如XComponent），可以有效减少初始化时间，提高组件加载效率。因此，推荐使用BuilderNode挂载视频播放组件。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9opf5g0IReqmVCxRSEFxFw/note_3.0-zh-cn.png) 
  
+[自定义声明式节点 (BuilderNode)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-user-defined-arktsnode-buildernode)提供了组件预构建的能力，对于初始化耗时较长的声明式组件（如XComponent），可以有效减少初始化时间，提高组件加载效率。因此，推荐使用BuilderNode挂载视频播放组件。
+  
 
  
 为了实现视频在不同页面连续播放，可使用NodeContainer挂载视频播放节点，并通过NodeController移除原页面的视频节点，迁移到新页面。具体实现可分为以下四步：
  
 
-- 使用[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)组件创建视频播放组件。步骤如下：
+- 
+使用[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)组件创建视频播放组件。步骤如下：
+  
 
 - 创建[XComponent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent)组件和[XComponentController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#xcomponentcontroller)控制器对象，并将控制器对象绑定至XComponent组件。
 
-- 在XComponent的[onLoad()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#onload)事件中初始化AVPlayer，并传入XComponent对应Surface的ID，实现视频的播放，可参考[在ArkTS侧使用SurfaceId进行渲染绘制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-xcomponent-guidelines#在arkts侧使用surfaceid进行渲染绘制)。
+- 在XComponent的[onLoad()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-xcomponent#onload)事件中初始化[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)，并传入XComponent对应Surface的ID，实现视频的播放，可参考[在ArkTS侧使用SurfaceId进行渲染绘制](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/napi-xcomponent-guidelines#在arkts侧使用surfaceid进行渲染绘制)。
 
-- 通过[全局自定义构建函数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-builder#全局自定义构建函数)封装Video自定义组件，创建videoBuilder构建函数。
+- 通过[全局自定义构建函数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-builder#全局自定义构建函数)封装Video自定义组件，创建videoBuilder()构建函数。
 
- 
-```typescript
+       
+```TypeScript
 @Component
 struct VideoNode {
   @State videoRatio: number = 16 / 9;
@@ -540,18 +579,20 @@ export function videoBuilder() {
     .id('myVideoComponent')
 }
 ```
- 
+  
 
-- 将视频播放组件挂载至BuilderNode，并通过[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)管理自定义节点。步骤如下：
+- 
+将视频播放组件挂载至BuilderNode，并通过[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)管理自定义节点。步骤如下：
+  
 
-- 使用[wrapBuilder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-wrapbuilder#wrapbuilder)封装videoBuilder构建函数。
+- 使用[wrapBuilder: 封装全局@Builder](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-wrapbuilder)封装videoBuilder()构建函数。
 
 - 通过调用[BuilderNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode)节点的[build()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-buildernode#build12)接口创建组件树。
 
 - 在[NodeController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller)的[makeNode()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller#makenode)回调方法中返回组件树的实体节点（[FrameNode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-framenode)）。当NodeController绑定的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)组件创建时，自动将返回的节点挂载至NodeContainer组件。
 
- 
-```screen
+       
+```TypeScript
 export class VideoNodeController extends NodeController {
   private static instance: VideoNodeController;
   private rootNode: BuilderNode<[]> | null = null;
@@ -577,10 +618,12 @@ export class VideoNodeController extends NodeController {
   // ...
 }
 ```
- 
+  
 
-- 在竖屏页面中，将NodeController与NodeContainer绑定。
-```typescript
+- 
+在竖屏页面中，将NodeController与NodeContainer绑定。
+       
+```TypeScript
 @Component
 export struct DetailPlay {
   // ...
@@ -592,9 +635,9 @@ export struct DetailPlay {
         RelativeContainer() {
           // Bind the NodeController to the NodeContainer
           NodeContainer(this.nodeController)
-          // ...
+       // ...
         }
-        // ...
+     // ...
     }
     // Set the page display orientation portrait.
     .preferredOrientation(window.Orientation.PORTRAIT)
@@ -602,10 +645,10 @@ export struct DetailPlay {
   }
 }
 ```
- 
+  
 在横屏页面中，将NodeController与NodeContainer绑定。
- 
-```screen
+       
+```TypeScript
 @Component
 export struct MyPageLandscape {
   // ...
@@ -629,10 +672,12 @@ export struct MyPageLandscape {
   }
 }
 ```
- 
+  
 
-- 页面切换完成时，调用NodeController的自定义方法onRemove()移除原页面的视频节点。
-```typescript
+- 
+页面切换完成时，调用NodeController的自定义方法onRemove()移除原页面的视频节点。
+       
+```TypeScript
 // This method is called when the page transition animation is completed.
 private doFinishTransition(): void {
   // ...
@@ -640,10 +685,10 @@ private doFinishTransition(): void {
   this.nodeController.onRemove();
 }
 ```
- 
-在自定义方法onRemove()中，将isRemove标志位设置为true，表示移除节点，然后调用[rebuild()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller#rebuild)接口通知NodeContainer组件，将null挂载至[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)，实现节点移除。操作完成后，重置isRemove标志位，保证新页面的节点正常生成。
- 
-```typescript
+  
+在自定义方法onRemove()中，将activeNode置为空并释放holder持有权，然后调用[rebuild()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-arkui-nodecontroller#rebuild)接口通知NodeContainer组件重新执行makeNode()，将null挂载至[NodeContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-nodecontainer)，实现节点移除。
+       
+```TypeScript
 onRemove(): void {
   Logger.info(TAG, 'onRemove')
   this.isRemove = true;
@@ -652,28 +697,34 @@ onRemove(): void {
   this.isRemove = false;
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]自定义页面转场动画
 
 
-- []()[]()创建Navigation自定义转场动画配置类CustomTransition，用于注册、获取和删除页面的动画回调，包含以下方法：
+- 
+创建Navigation自定义转场动画配置类CustomTransition，用于注册、获取和删除页面的动画回调，包含以下方法：
+  
 
-- getInstance()：获取转场动画配置类的实例，使用静态方法在页面间共享。
-```typescript
+- 
+getInstance()：获取转场动画配置类的实例，使用静态方法在页面间共享。
+        
+```TypeScript
 static delegate = new CustomTransition();
 // Return the CustomTransition instance.
 static getInstance() {
   return CustomTransition.delegate;
 }
 ```
- 
+  
 
-- registerNavParam()：当页面加载完成时，注册当前页面的动画回调。
-```screen
+- 
+registerNavParam()：当页面加载完成时，注册当前页面的动画回调。
+        
+```TypeScript
 // Register the transition animation callback of the current page.
 registerNavParam(name: string,
   animationCallback: (operation: boolean, isExit: boolean, transitionProxy: NavigationTransitionProxy) => void,
@@ -692,21 +743,23 @@ registerNavParam(name: string,
   customTransitionMap.set(name, params);
 }
 ```
- 
+  
 
- 
-
-- unRegisterNavParam()：当页面卸载完成时，删除当前页面的动画回调。
-```typescript
+- 
+unRegisterNavParam()：当页面卸载完成时，删除当前页面的动画回调。
+        
+```TypeScript
 // Unregister the transition animation callback of the current page.
 unRegisterNavParam(name: string): void {
   customTransitionMap.delete(name);
 }
 ```
- 
+  
 
-- getAnimateParam()：在自定义转场动画回调方法中，通过此方法获取原页面和新页面的动画回调。
-```typescript
+- 
+getAnimateParam()：在自定义转场动画回调方法中，通过此方法获取原页面和新页面的动画回调。
+        
+```TypeScript
 // Obtain the transition animation callback.
 getAnimateParam(name: string): AnimateCallback {
   let result: AnimateCallback = {
@@ -716,14 +769,18 @@ getAnimateParam(name: string): AnimateCallback {
   return result;
 }
 ```
- 
+  
 
- 
+  
 
-- 在Navigation（导航页面）的[customNavContentTransition()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#customnavcontenttransition11)事件中实现自定义转场动画回调方法，自定义竖屏页面与横屏页面的导航转场动画。具体步骤如下：
+- 
+在Navigation（导航页面）的[customNavContentTransition()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#customnavcontenttransition11)事件中实现自定义转场动画回调方法，自定义竖屏页面与横屏页面的导航转场动画。具体步骤如下：
+  
 
-- 检查原页面与新页面是否存在，其中一个不存在则返回undefined。返回值为undefined表示执行默认动画。
-```typescript
+- 
+检查原页面与新页面是否存在，其中一个不存在则返回undefined。返回值为undefined表示执行默认动画。
+       
+```TypeScript
 // If the parameters related to jumping are not defined, no custom animation will be performed.
 if (!from || !to || !from.name || !to.name || !from.navDestinationId || !to.navDestinationId) {
   return undefined;
@@ -739,10 +796,12 @@ if (!isCustomTransitionEnable(from.name, to.name)) {
   return undefined;
 }
 ```
- 
+  
 
-- 通过[创建Navigation自定义转场动画配置类](#li49791041461)实现的getAnimateParam()方法获取原页面与新页面的动画回调方法。
-```typescript
+- 
+通过CustomTransition类的getAnimateParam()方法获取原页面与新页面的动画回调方法。
+       
+```TypeScript
 // It is necessary to check whether the transition page has registered an animation
 // in order to decide whether to perform a custom transition.
 let fromParam: AnimateCallback = CustomTransition.getInstance().getAnimateParam(from.navDestinationId);
@@ -751,10 +810,12 @@ if (!fromParam.animation || !toParam.animation) {
   return undefined;
 }
 ```
- 
+  
 
-- 创建自定义转场动画协议对象（[NavigationAnimatedTransition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navigationanimatedtransition11)），定义Navigation路由跳转时的转场动画。
-```typescript
+- 
+创建自定义转场动画协议对象（[NavigationAnimatedTransition](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navigationanimatedtransition11)），定义Navigation路由跳转时的转场动画。
+       
+```TypeScript
   // After all judgments are made, construct customAnimation for the system to call
   // and execute the custom transition animation.
   let customAnimation: NavigationAnimatedTransition = {
@@ -782,10 +843,12 @@ if (!fromParam.animation || !toParam.animation) {
   return customAnimation;
 }
 ```
- 
+  
 
-- 在Navigation（导航页面）的[customNavContentTransition()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#customnavcontenttransition11)事件中，传入自定义转场动画回调方法。
-```typescript
+- 
+在Navigation（导航页面）的[customNavContentTransition()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#customnavcontenttransition11)事件中，传入自定义转场动画回调方法。
+      
+```TypeScript
 build() {
   Navigation(this.pageStack) {
     // ...
@@ -795,18 +858,20 @@ build() {
   .customNavContentTransition(this.customTransition)
 }
 ```
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bzkvP_ZcT961n2FZkqtTJQ/note_3.0-zh-cn.png) 
-
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Q7aflLpRSRWjcaQu4yuwUw/note_3.0-zh-cn.png) 
+  
 当竖屏页面切换至横屏页面时，执行新页面的toParam.animation()动画；当横屏页面切换回竖屏页面时，执行原页面的fromParam.animation()动画。因此，只需实现横屏页面的自定义转场动画。
- 
+  
 
- 
+  
 
- 
+  
 
-- 在NavDestination的[onReady()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#onready11)事件中获取[NavPathStack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navpathstack10)对象，并在横屏页面的onReady()事件中注册当前页面的动画回调。
-```typescript
+- 
+在NavDestination的[onReady()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navdestination#onready11)事件中获取[NavPathStack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#navpathstack10)对象，并在横屏页面的onReady()事件中注册当前页面的动画回调。
+      
+```TypeScript
 build() {
   // ...
   .onReady((ctx: NavDestinationContext) => {
@@ -833,28 +898,32 @@ build() {
   })
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]实现视频旋转动画
 
 
-- 使用[animateTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)接口实现旋转动画，通过设置横屏页面的[width](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#width)、[height](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#height)、[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate18)和[rotate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#rotate18)属性来完成，可参考[使用animateTo产生属性动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-attribute-animation-apis#使用animateto产生属性动画)。关键信息介绍如下：
+- 
+使用[animateTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)接口实现旋转动画，通过设置横屏页面的[width](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#width)、[height](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#height)、[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate18)和[rotate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#rotate18)属性来完成，可参考[使用animateTo产生属性动画](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-attribute-animation-apis#使用animateto产生属性动画)。关键信息介绍如下：
+  
 
 - nodeInfoPx为竖屏页面传入的视频节点尺寸信息，包括距离屏幕四周的距离和视频节点的宽高。
 
 - WindowUtils根据当前页面显示方向获取窗口大小。横屏页面切换至竖屏页面时，获取的是横屏页面的窗口大小，此时，WindowUtils.windowWidthPx获取的值与竖屏页面的窗口高度相等。
 
-- X值为直板机竖屏时视频节点中心点距离屏幕顶部的距离，Y值为直板机竖屏时视频节点中心点距离屏幕右侧的距离。根据竖屏页面视频中心点与横屏页面视频中心点坐标的差值，得出视频节点在X轴与Y轴的偏移值。如下图所示：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/cB0KlW7vS8SPMSMnEEtUDQ/zh-cn_image_0000002806947294.png)
+- 
+X值为直板机竖屏时视频节点中心点距离屏幕顶部的距离，Y值为直板机竖屏时视频节点中心点距离屏幕右侧的距离。根据竖屏页面视频中心点与横屏页面视频中心点坐标的差值，得出视频节点在X轴与Y轴的偏移值。如下图所示：
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/pJgssdj6Thin71NGF_Ugvg/zh-cn_image_0000002839126763.png)
  
 
- 
+  
 从竖屏页面切换至横屏页面时，计算可动画属性的初始值，即在竖屏页面的width、height、translateX、translateY和rotate数据。
- 
-```typescript
+      
+```TypeScript
 // Calculate the center point of the vertical screen
 let notFullCenterX: number = nodeInfoPx.top + nodeInfoPx.height / 2;
 let notFullCenterY: number = WindowUtils.windowWidthPx - (nodeInfoPx.left + nodeInfoPx.width / 2)
@@ -892,10 +961,10 @@ this.uiContext.animateTo({
   this.rotate = 0;
 })
 ```
- 
+  
 从横屏页面返回竖屏页面时，计算[animateTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)接口闭包内视频节点的可动画属性。动画执行完成后，移除横屏页面的视频节点。
- 
-```typescript
+      
+```TypeScript
 let notFullCenterX: number = nodeInfoPx.top + nodeInfoPx.height / 2;
 let notFullCenterY: number = WindowUtils.windowHeightPx - (nodeInfoPx.left + nodeInfoPx.width / 2);
 let fullCenterX: number = WindowUtils.windowWidthPx / 2;
@@ -920,10 +989,12 @@ this.uiContext.animateTo({
   this.rotate = -90;
 })
 ```
- 
+  
 
-- 在页面的转场动画回调方法中执行视频旋转动画。当设备状态为完全展开或半折叠时，执行doAnimationFoldable()动画，否则，执行doAnimation()动画。
-```typescript
+- 
+在页面的转场动画回调方法中执行视频旋转动画。当设备状态为完全展开或半折叠时，执行doAnimationFoldable()动画，否则，执行doAnimation()动画。
+      
+```TypeScript
 // Register the animation callback of the current page.
 CustomTransition.getInstance().registerNavParam(this.pageId,
   (isPush: boolean, isExit: boolean, transitionProxy: NavigationTransitionProxy) => {
@@ -938,14 +1009,16 @@ CustomTransition.getInstance().registerNavParam(this.pageId,
     }
   }, 2000);
 ```
- 
+  
 直板机实现效果：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/fsiCAd3jQBODFjd_rd2Q9g/zh-cn_image_0000002807107214.gif)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/7rGJhckiSIqqYB9w0cCNlQ/zh-cn_image_0000002811166854.gif)
+  
 
-- 使用[window.getLastWindow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-f#windowgetlastwindow9)接口获取应用内层级最高的窗口对象，通过[on('windowSizeChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowsizechange7)接口开启窗口尺寸变化的监听。当折叠屏的折叠状态切换时，视频节点宽高同步调整。
-```screen
+- 
+使用[window.getLastWindow()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-f#windowgetlastwindow9)接口获取应用内层级最高的窗口对象，通过[on('windowSizeChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowsizechange7)接口开启窗口尺寸变化的监听。当折叠屏的折叠状态切换时，视频节点宽高同步调整。
+        
+```TypeScript
 try {
   window.getLastWindow(this.getUIContext().getHostContext()).then((windowClass) => {
     WindowUtils.windowWidthPx = windowClass.getWindowProperties().windowRect.width;
@@ -976,18 +1049,22 @@ try {
   Logger.error(TAG, `getLastWindow err, code: ${error.code}, message: ${error.message}`);
 }
 ```
- 
+  
 
-- 在横屏页面折叠屏的折叠状态切换时，使用[display.on('foldStatusChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displayonfoldstatuschange10)接口监听并适配UI界面。
+- 
+在横屏页面折叠屏的折叠状态切换时，使用[display.on('foldStatusChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displayonfoldstatuschange10)接口监听并适配UI界面。
+  
 
-- 当折叠屏由展开态切换为折叠态时，调用[pop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#pop11)接口返回到竖屏页面，并调用竖屏页面传入的prePageDoFinishTransition()方法移除横屏页面的视频节点。开发者可根据实际业务场景返回到竖屏页面或者将显示方向设置为横屏显示。
+- 
+当折叠屏由展开态切换为折叠态时，调用[pop()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation#pop11)接口返回到竖屏页面，并调用竖屏页面传入的prePageDoFinishTransition()方法移除横屏页面的视频节点。开发者可根据实际业务场景返回到竖屏页面或者将显示方向设置为横屏显示。
+  
 
- 
+- 
+当折叠屏由折叠态切换为展开态时，仍使用竖屏的方式播放视频，因此将显示方向设置为AUTO_ROTATION_UNSPECIFIED。
+  
 
-- 当折叠屏由折叠态切换为展开态时，仍使用竖屏的方式播放视频，因此将显示方向设置为PORTRAIT。
-
- 
-```typescript
+      
+```TypeScript
 // Handling UI adaptation for video playback with collapse and expand functionality
 foldStatusChangeUI() {
   try {
@@ -1016,14 +1093,14 @@ foldStatusChangeUI() {
   }
 }
 ```
- 
+  
 折叠屏实现效果：
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/0yDh_7ApS3CRiASxGhtN2A/zh-cn_image_0000002835546935.gif)
- 
+  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/IijK4IO2RfWilCrT9xBAvg/zh-cn_image_0000002839206775.gif)
+  
 
  
- 
+  
 []()[]()
 #### 性能优化
 
@@ -1033,7 +1110,7 @@ foldStatusChangeUI() {
  
 横竖屏切换时，整个窗口一同旋转会导致页面重新布局。然而，实际上需要展示的可能只有播放内容，对于其他组件，可使用自定义组件冻结功能，避免因旋转引发的UI更新操作。例如，视频播放下方的详情内容，可能是单独的组件，无需与视频组件一同旋转。
  
-```typescript
+```TypeScript
 @Component({ freezeWhenInactive: true })
   // Added custom component freezing function
 struct VideoDetailView {
@@ -1049,7 +1126,7 @@ struct VideoDetailView {
  
 如果当前旋转页面包含图片，未经适当裁剪，图片过大，可以对图片设置[autoResize](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#autoresize)属性，使图片裁剪到合适的大小进行绘制。该属性的作用是将组件显示区域作为绘制的图源尺寸，以减少内存占用。例如，原图尺寸为1920*1080px，而显示区域为200*100px，在解码时则会将采样编码降至200*100px。
  
-```screen
+```TypeScript
 @Builder
 function ImageItem(imageSrc: ResourceStr) {
   Stack({}) {
@@ -1066,13 +1143,13 @@ function ImageItem(imageSrc: ResourceStr) {
  
 排查耗时操作
  
-排查当前页面是否存在冗余的OnAreaChange事件、blur模糊或linearGradient属性，这些属性较为耗时，应根据其必要性决定是否进行优化。
+排查当前页面是否存在冗余的onAreaChange()事件、blur模糊或linearGradient属性，这些属性较为耗时，应根据其必要性决定是否进行优化。
  
- 
+  
 []()[]()
 #### 常见问题
 
- 
+  
 []()[]()
 #### [h2]Tabs栏中的视频横屏播放，无法隐藏Tabs栏
 
@@ -1084,7 +1161,7 @@ function ImageItem(imageSrc: ResourceStr) {
  
 进入全屏时，隐藏Tabs栏，退出全屏时，展示Tabs栏。
  
-```typescript
+```TypeScript
 @Component
 struct TabsView {
   @State isLayoutFullScreen: boolean = false
@@ -1099,7 +1176,7 @@ struct TabsView {
 }
 ```
  
- 
+  
 []()[]()
 #### 示例代码
 

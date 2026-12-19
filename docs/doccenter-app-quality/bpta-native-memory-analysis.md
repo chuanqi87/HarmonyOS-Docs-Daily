@@ -39,9 +39,9 @@ DevEco Studio Profiler插件的Allocation模板可以帮助用户分析堆内存
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/0nKnwFKlT1CAkCOKTKW3xw/zh-cn_image_0000002835662425.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/hcAqnZq9ScKZ5IrjQ6EkVQ/zh-cn_image_0000002810551708.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/3Z_SOksOSWGsk3kLahGudw/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/1YN0MlJPRaOETJ52adZG2w/caution_3.0-zh-cn.png) 
  
 
 - 
@@ -63,7 +63,7 @@ DevEco Studio Profiler插件Allocation模板抓栈功能配置属性说明
  
 针对上节操作中第五步配置属性，对各属性进行介绍
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/bc0hfwRGSIqLD7gV7QeVeg/zh-cn_image_0000002835942427.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/0EI-j5MuTM-UDFHbXRB1tw/zh-cn_image_0000002810391704.png)
  
 
 - 
@@ -103,19 +103,19 @@ Backtrace Depth：回栈深度，DWARF回栈时表示栈的总大小，FP回栈�
  
 在Persistent一栏看到进程分配但未释放的总内存。除此之外，还可以看到内存分配size聚类的信息，并根据需要进行排序查看。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/lArxRBiEQaKCouYvZVX94Q/zh-cn_image_0000002807502434.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/PlHlLprYQweVXvldFAYQxA/zh-cn_image_0000002838551635.png)
  
 调用栈信息
  
 选中Call Trees这一栏后，可以展开需要分析的栈，栈从上到下即调用链的顺序，栈底一般是operator new函数。下图中绿色部分为ArkTS栈，在开启Record JS Stack开关后可以抓到。可以根据需要选择展示已释放或者未释放部分的内存，并可以搜索需要过滤的符号。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/QkvNxhM7RuOfITtWmnYIMQ/zh-cn_image_0000002807782426.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/3yGYGkaJSHe9Un1N7AB7MA/zh-cn_image_0000002838671645.png)
  
 统计模式信息
  
 在使用统计模式时，抓取的信息进行了精简化，不会展示每次调用栈具体时间，而是周期性聚类展示。所以会展示周期内Native内存分配变化情况。可以通过下图Count看到栈出现的总次数和总大小。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/L1yjGIzDRvuscE5EXvLioQ/zh-cn_image_0000002835662427.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Sq-ju03gR36iCImblsHNow/zh-cn_image_0000002838671641.png)
  
   
 []()[]()
@@ -127,23 +127,23 @@ Backtrace Depth：回栈深度，DWARF回栈时表示栈的总大小，FP回栈�
 - 
 内存分配Top线程分析：选择Created & Existing后，在Call Trees一栏可以看到不同线程未释放内存的情况，可以从内存泄漏较多的线程入手进行分析。在Allocation List中可以搜索线程名来进一步分析调用栈。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/gDuMzuoLSG6J3T-iYFsAHA/zh-cn_image_0000002835942429.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/fjbADxCnRT-ZYSZLXLfaDA/zh-cn_image_0000002810551710.png)
   
 当应用侧ArkTS/JS的代码逻辑触发napi调用然后在native层有内存分配的情况下，ArkTS/JS栈会传递到profiler侧和native栈进行缝合，展示出一套完整的调用链。所以profiler不仅可以用来分析内存泄漏问题，还可以用来分析业务逻辑和调用关系。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/g6hqFks6SWyjomheYfmxiQ/zh-cn_image_0000002807502436.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Oi3__LyLRheInpWVO0RcNw/zh-cn_image_0000002838671649.png)
   
 
 - 
 内存分配Top调用栈分析：在使用非统计模式抓栈时，在Allocations List一栏可以对所有调用栈分配内存的大小进行排序，着重分析分配内存较多的栈。如果调用栈中某些帧只有地址，没有符号，则需要导入带符号的elf文件，然后重新解析。导入的按钮在过滤选项旁边。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/jkptRrpwQaKz9Fafui0v2Q/zh-cn_image_0000002807782428.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/TqnmyxykR666A0Z_gC2nBw/zh-cn_image_0000002838671643.png)
   
 
 - 
 分析具体调用链：在Call Trees树状图中或者Allocations List中，找到需要分析的调用栈后，可以在右侧Heaviest Stack中清晰看到具体的调用链，调用链从上到下展示了调用逻辑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/EFppGTt-QgOsn42asKDb-Q/zh-cn_image_0000002835662429.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/mst74rW2Q76z5PD0YEPB1A/zh-cn_image_0000002810551706.png)
   
 
  

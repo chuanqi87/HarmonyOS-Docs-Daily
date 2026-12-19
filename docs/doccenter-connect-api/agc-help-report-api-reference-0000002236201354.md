@@ -36,6 +36,12 @@
 - [获取泄漏指标](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-leak-0000002782758665)
  
  
+- [获取故障聚类列表](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-fault-clustering-list-0000002834380433)
+ 
+ 
+- [获取故障聚类详情](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-fault-clustering-details-0000002805980742)
+ 
+ 
 - [上传符号表](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-upload-symbol-table-0000002753159688)
  
  

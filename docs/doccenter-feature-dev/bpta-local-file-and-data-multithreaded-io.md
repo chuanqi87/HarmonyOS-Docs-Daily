@@ -3,13 +3,13 @@
 []()[]()  
 # 多线程操作密集型关系型数据库和文件读写
  
-
+ 
 []()[]()
 #### 概述
 
 应用中的每个进程都会有一个主线程，主线程主要承担执行UI绘制操作、管理ArkTS引擎实例的创建和销毁、分发和处理事件、管理Ability生命周期等职责，具体可参见[线程模型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/thread-model-stage)。在主线程中执行耗时操作将会引起UI绘制卡顿，因此，开发应用时应当尽量避免将耗时的操作放在主线程中执行。ArkTS提供了多线程并发能力，多线程并发允许在同一时间段内同时执行多段代码，本文介绍如何利用多线程解决密集型文件和数据库读写时造成主线程阻塞的问题。
  
- 
+  
 []()[]()
 #### 实现原理
 
@@ -17,39 +17,47 @@
  
 其中，任务池（TaskPool）旨在为应用程序构建多线程运行环境，它具有易用性，并且可以避免对于主线程的占用；Sendable对象则提供了并发实例间高效的通信效率，凭借其引用传递的能力，在多并发实例的数据交互等场景中可避免传统通信方式的效率低下问题，从而进一步提升系统在密集型读写这类复杂场景下的性能表现，为系统的高效稳定运行提供有力支持。
  
- 
+  
 []()[]()
 #### 使用TaskPool进行读写
 
 本章介绍使用TaskPool进行读写的方案，以及讨论其对于性能的提升。
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 任务池（TaskPool）作用是为应用程序提供一个多线程的运行环境，降低整体资源的消耗、提高系统的整体性能，且开发者无需关心线程实例的生命周期。更多原理请详见[TaskPool简介](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/taskpool-introduction)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/QPudOq2bTxe9HqB2_pa3rw/zh-cn_image_0000002835547375.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/sqQ-FtVQQtqQnJdhcsbRsA/zh-cn_image_0000002838725281.png)
  
 TaskPool在执行密集型I/O读写方面具有以下优势：
  
 
-- 自动任务分发：当调用TaskPool执行密集型读写时，其线程池会自动将任务分发到子线程完成，无需人工干预，实现了高效的任务分配流程。
+- 
+自动任务分发：当调用TaskPool执行密集型读写时，其线程池会自动将任务分发到子线程完成，无需人工干预，实现了高效的任务分配流程。
+  
 
-- 不阻塞主线程：通过在子线程完成任务，有效避免了对主线程的阻塞，确保主线程能够继续执行其他操作，维持系统整体的流畅运行。
+- 
+不阻塞主线程：通过在子线程完成任务，有效避免了对主线程的阻塞，确保主线程能够继续执行其他操作，维持系统整体的流畅运行。
+  
 
-- 资源节约：TaskPool本身通过系统统一线程管理，结合动态调度及负载均衡算法可节约系统资源，这也为执行密集型读写提供了更优的系统资源环境，保障操作的顺利进行。
+- 
+资源节约：TaskPool本身通过系统统一线程管理，结合动态调度及负载均衡算法可节约系统资源，这也为执行密集型读写提供了更优的系统资源环境，保障操作的顺利进行。
+  
 
  
- 
+  
 []()[]()
 #### [h2]TaskPool文件读写
 
 开发步骤
  
 
-- 封装write()函数，使用@Concurrent进行装饰，执行的并发函数需要使用该装饰器修饰，否则无法通过相关校验。
-```typescript
+- 
+封装write()函数，使用@Concurrent进行装饰，执行的并发函数需要使用该装饰器修饰，否则无法通过相关校验。
+     
+```TypeScript
 @Concurrent
 function writeFile(fd: number[], content: string, times: number) {
   for (let i: number = 0; i < times; i++) {
@@ -59,10 +67,12 @@ function writeFile(fd: number[], content: string, times: number) {
   }
 }
 ```
- 
+  
 
-- 封装read()函数，同样地，也使用@Concurrent进行装饰。在读文件时使用循环读取，这也是大文件读取时常用的方法，使用Array<ArrayBuffer>存储一个大文件中的信息。
-```typescript
+- 
+封装read()函数，同样地，也使用@Concurrent进行装饰。在读文件时使用循环读取，这也是大文件读取时常用的方法，使用Array<ArrayBuffer>存储一个大文件中的信息。
+     
+```TypeScript
 @Concurrent
 function readFile(fd: number[], path: string, fileName: string, times: number): Array<Array<ArrayBuffer>> {
   let result: Array<Array<ArrayBuffer>> = [];
@@ -95,10 +105,12 @@ function readFile(fd: number[], path: string, fileName: string, times: number): 
   return result;
 }
 ```
- 
+  
 
-- 使用taskpool.execute()执行任务时，传入的第一个参数是调用的函数名，其余参数则是该函数的参数。
-```typescript
+- 
+使用taskpool.execute()执行任务时，传入的第一个参数是调用的函数名，其余参数则是该函数的参数。
+     
+```TypeScript
 async write(): Promise<void> {
   try {
     await taskpool.execute(writeFile, this.fd, this.content, this.times);
@@ -121,18 +133,20 @@ async read(): Promise<number> {
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]TaskPool关系型数据库读写
 
 开发步骤
  
 
-- 封装关系型数据库的写数据库的函数，使用@Concurrent进行装饰。
-```typescript
+- 
+封装关系型数据库的写数据库的函数，使用@Concurrent进行装饰。
+     
+```TypeScript
 @Concurrent
 async function insert(context: common.UIAbilityContext, valueBucket: Array<relationalStore.ValuesBucket>,
   config: relationalStore.StoreConfig) {
@@ -146,10 +160,12 @@ async function insert(context: common.UIAbilityContext, valueBucket: Array<relat
   }
 }
 ```
- 
+  
 
-- 封装数据库读出的函数，使用getRow()和goToNextRow()循环读出符合查询条件的数据，这里读出所有数据。
-```typescript
+- 
+封装数据库读出的函数，使用getRow()和goToNextRow()循环读出符合查询条件的数据，这里读出所有数据。
+     
+```TypeScript
 @Concurrent
 async function read(context: common.UIAbilityContext, config: relationalStore.StoreConfig) {
   try {
@@ -173,10 +189,12 @@ async function read(context: common.UIAbilityContext, config: relationalStore.St
   }
 }
 ```
- 
+  
 
-- taskpool.execute()执行任务。
-```typescript
+- 
+taskpool.execute()执行任务。
+     
+```TypeScript
 async insertRDB(): Promise<void> {
   try {
     await taskpool.execute(insert, this.context, this.valueBucketArray, STORE_CONFIG);
@@ -187,16 +205,16 @@ async insertRDB(): Promise<void> {
   return;
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 使用Sendable进一步提升性能
 
 上一章节介绍了如何使用TaskPool进行读写，解决了密集型读写场景下任务分发的问题。但是实际开发中还面临密集的数据传递问题，系统提供了@Sendable进行解决，本章将介绍如何在TaskPool基础上使用@Sendable。
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -204,25 +222,31 @@ async insertRDB(): Promise<void> {
  
 共享堆（SharedHeap）是进程级别的堆空间，与虚拟机本地堆（LocalHeap）不同的是，LocalHeap只能被单个并发实例访问，而SharedHeap可以被所有线程访问。一个Sendable共享对象的跨线程行为是引用传递。因此，Sendable可能被多个并发实例引用，判断Sendable共享对象是否存活，取决于所有并发实例的对象是否存在对此Sendable共享对象的引用，更多原理请见[Sendable的实现原理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable#sendable的实现原理)。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/5NRDKXnaSKi_8sl4Y0OVUw/zh-cn_image_0000002835387407.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/1KIgsNIVR9-jjgWeuu5CsA/zh-cn_image_0000002810605358.png)
  
 在密集型I/O处理场景中，文件读写会涉及大量数据的传输，而数据库读写则通常被封装成class进行传递，Sendable用引用代替拷贝，可以有效地降低序列化时间，从而提升性能，Sendable主要可以解决两个场景的问题：
  
 
-- 跨并发实例传输大数据（例如可能达到100KB以上的数据）。
+- 
+跨并发实例传输大数据（例如可能达到100KB以上的数据）。
+  
 
-- 跨并发实例传递带方法的class实例对象。
+- 
+跨并发实例传递带方法的class实例对象。
+  
 
  
- 
+  
 []()[]()
 #### [h2]文件读写大数据使用@Sendable传输
 
 开发步骤
  
 
-- 在使用@Sendable进行文件写入操作时，首先需要定义Sendable对象存放写入数据，然后封装TaskPool函数传入。
-```typescript
+- 
+在使用@Sendable进行文件写入操作时，首先需要定义Sendable对象存放写入数据，然后封装TaskPool函数传入。
+     
+```TypeScript
 @Sendable
 class Content {
   content: string;
@@ -232,8 +256,8 @@ class Content {
   }
 }
 ```
- 
-```typescript
+     
+```TypeScript
 @Concurrent
 function writeFile(fd: number[], content: Content, times: number) {
   for (let i: number = 0; i < times; i++) {
@@ -243,10 +267,12 @@ function writeFile(fd: number[], content: Content, times: number) {
   }
 }
 ```
- 
+  
 
-- 接下来进行读取操作，封装TaskPool函数，需要使用collections.Array代替Array，collections.ArrayBuffer代替ArrayBuffer接收结果值，在使用Sendable时，需要注意该数据类型Sendable是否支持，详情请见[Sendable支持的数据类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable#sendable支持的数据类型)。
-```typescript
+- 
+接下来进行读取操作，封装TaskPool函数，需要使用collections.Array代替Array，collections.ArrayBuffer代替ArrayBuffer接收结果值，在使用Sendable时，需要注意该数据类型Sendable是否支持，详情请见[Sendable支持的数据类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-sendable#sendable支持的数据类型)。
+     
+```TypeScript
 @Concurrent
 function readFile(fd: number[], path: string, fileName: string,
   times: number): collections.Array<collections.Array<collections.ArrayBuffer>> {
@@ -281,10 +307,12 @@ function readFile(fd: number[], path: string, fileName: string,
   return result;
 }
 ```
- 
+  
 
-- taskpool.execute()执行任务。
-```typescript
+- 
+taskpool.execute()执行任务。
+     
+```TypeScript
 async write(): Promise<void> {
   try {
     await taskpool.execute(writeFile, this.fd, this.content, this.times);
@@ -307,18 +335,20 @@ async read(): Promise<number> {
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### [h2]关系型数据库读写使用@Sendable
 
 开发步骤
  
 
-- 在关系型数据库写入操作时，同样需要封装写入数据使用@Sendable进行装饰，传入TaskPool函数中。
-```typescript
+- 
+在关系型数据库写入操作时，同样需要封装写入数据使用@Sendable进行装饰，传入TaskPool函数中。
+     
+```TypeScript
 @Sendable
 class SharedValuesBucket {
   NAME: string;
@@ -332,8 +362,8 @@ class SharedValuesBucket {
   }
 }
 ```
- 
-```typescript
+     
+```TypeScript
 @Concurrent
 async function insert(context: common.UIAbilityContext, valueBucket: Array<SharedValuesBucket>,
   config: relationalStore.StoreConfig) {
@@ -347,10 +377,12 @@ async function insert(context: common.UIAbilityContext, valueBucket: Array<Share
   }
 }
 ```
- 
+  
 
-- 在读取时，关系型数据库模块提供了getSendableRow()可以直接获取当前行数据的Sendable形式。
-```typescript
+- 
+在读取时，关系型数据库模块提供了getSendableRow()可以直接获取当前行数据的Sendable形式。
+     
+```TypeScript
 @Concurrent
 async function read(context: common.UIAbilityContext, config: relationalStore.StoreConfig) {
   try {
@@ -374,10 +406,12 @@ async function read(context: common.UIAbilityContext, config: relationalStore.St
   }
 }
 ```
- 
+  
 
-- taskpool.execute()执行任务。
-```typescript
+- 
+taskpool.execute()执行任务。
+     
+```TypeScript
 async insertRDB(): Promise<void> {
   try {
     await taskpool.execute(insert, this.context, this.valueBucketArray, STORE_CONFIG);
@@ -397,10 +431,10 @@ async readRDB(): Promise<number> {
   }
 }
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 示例代码
 

@@ -15,7 +15,7 @@
 []()[]()
 #### [h2]ArkUI框架执行流程
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gRaMeXPiTDeGo_AFcKMDEw/zh-cn_image_0000002807782486.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/GE2rFp5qR8CWDN9YAPghoA/zh-cn_image_0000002810551742.png)
  
 如上图所示，可以看到ArkUI框架的执行顺序：
  
@@ -37,7 +37,7 @@
 []()[]()
 #### [h2]自定义组件的生命周期
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/QK9Ni6RPSUyrjKWl8xCsnw/zh-cn_image_0000002835662487.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GyUBiY9aQO-ZYqYntCc0lg/zh-cn_image_0000002838671679.png)
  
 如上图所示，自定义组件创建完成之后，在build()函数执行之前，将先执行aboutToAppear()生命周期回调函数。执行完build()函数后，还会有一些事件监听函数，例如可以使用onPageShow()监听页面显示事件，onPageHide()函数可以监听页面隐藏事件。最终在自定义组件析构销毁前执行aboutToDisappear()函数。
  
@@ -139,7 +139,7 @@ export function example1(){
  
 图1 自定义组件树变化示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/H747nJBOTMuoSbL-kedZ1A/zh-cn_image_0000002835942489.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/IWnuMiOpTgKM3qJ-3K_0NQ/zh-cn_image_0000002838671677.png)
  
 将自定义组件的属性移至内部
  
@@ -308,7 +308,7 @@ export struct example2 {
  
 图2 使用组件属性代替嵌套组件示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/g-sGscTtQEi2OpbYdUDPHw/zh-cn_image_0000002807502496.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/KdSBnrYOQ0aUJA5_WX38AQ/zh-cn_image_0000002810551744.png)
  
 使用overlay属性实现浮层
  

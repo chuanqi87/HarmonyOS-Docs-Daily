@@ -11,15 +11,15 @@
  
 如下图所示，为一个UI空跑的trace示例，图中应用主线程powerdemon以90Hz刷新，但在高亮框选区域，render_service线程对应的帧未刷新，表明期间应用主线程powerdemon未递交有效绘制指令给render_service进行绘制，产生空帧。这些空帧通常由应用注册帧回调但实际无节点脏区引起。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/nqgK9-d3RO2O870FWWuQgQ/zh-cn_image_0000002835942587.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/PH8AVQW1TEC35CjM9qHtVQ/zh-cn_image_0000002838551259.png)
  
 开发者可进一步在空跑帧中搜索“FlushMessages”，如下图所示，当“FlushMessages”下方存在“UI skip”时，表示该帧未递交任何绘制指令，属于UI空跑。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/rMO9jrZXQOOXmOOAt2BgFg/zh-cn_image_0000002807502594.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/2gSfejqSTxi1ixNKT24RXQ/zh-cn_image_0000002810551340.png)
  
 对比下图的非UI空跑场景，“FlushMessages”下方发现“H:MarshRSTransactionData cmdCount: 2, transactionFlag:[22766,879]”字样时，可确认该帧有绘制指令递交，将引起下一帧render_service的RS树准备工作。其中22766表示下发绘制指令的线程ID，879表示帧数据的索引，“cmdCount:2”表示绘制指令数量为2，有两个arkui节点在该帧被标脏触发脏区刷新。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/G3vPU5ZpR7CrRGjNUFeLvQ/zh-cn_image_0000002807782586.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/kneolk0OTHqfd8uejUXTqQ/zh-cn_image_0000002838671275.png)
  
   
 []()[]()
@@ -37,7 +37,7 @@ Type[0]：Animator
  
 Type[1]：Xcomponent
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/m5LV3fvHT_-iE6_IUmQKrg/zh-cn_image_0000002835662587.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/WFHSO8yORPOi1vfEgTmWVA/zh-cn_image_0000002810391338.png)
  
   
 []()[]()
@@ -59,7 +59,7 @@ Type[1]：Xcomponent
   
 图中① AnomalyType: 异常类型，② Anomaly Reason: 异常原因，③ Anomaly Count: 异常帧的数量，④ More: 异常帧。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/P4cysIYFQpqN7GFACG7l1Q/zh-cn_image_0000002835942589.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/7jUSCTiCQsSYuCAZcfyzuw/zh-cn_image_0000002810551344.png)
   
 
 - 
@@ -67,7 +67,7 @@ Type[1]：Xcomponent
  
 在More栏，点击其中一帧，在应用的主线程泳道，查看H:DisplaySyncId关键字的Trace，依据Type确认根因类型。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/uIVKXzGESyGJk3puOxUMaw/zh-cn_image_0000002807502596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/r_OJVKmzTRGa7Ze-8Queqw/zh-cn_image_0000002838551261.png)
   
 
  
@@ -81,7 +81,7 @@ Type[1]：Xcomponent
 
 Animator是一种依赖DisplaySync机制产生UI刷新的动画机制。如下图“1”处所示，“jsAnimator onframe, duration: 5000, curve: ease, id:1”表明，该动效持续时间为5000ms，动效曲线为ease，Animator的ID为1。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/fHWQd7FFSX2WyaKww3CJEw/zh-cn_image_0000002807782588.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/5MIaOrQ3QjmDVaojaZAnbw/zh-cn_image_0000002810551342.png)
  
 开启hdc shell param set persist.ace.debug.enabled 1开关后，如果该Animator导致实际的组件属性更新，下方会有打印信息如下：
  
@@ -97,7 +97,7 @@ H:ViewPU.viewPropertyHasChanged MyAnimatorTest hei 1 6 1 false
  
 重点关注其中提到的MyAnimatorTest、wid与、hei三处信息，这表明该Animator的执行在MyAnimatorTest组件上进行，受影响的状态变量为wid与hei。此外，下图标志“2”“3”“4”处会打印组件脏区刷新、FlushTask以及SendCommand的信息，证实了该Animator的效果在递交绘制指令时，是通过组件变量wid、hei更新来完成的。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/FrXF2SRSSUen9R7Wh-XyrQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/yRXLobcqRZOjWwoXMu8Lyw/caution_3.0-zh-cn.png) 
  
 Animator发生空跑的主要根因是，组件被析构或进入不可见状态时，Animator未主动设置停止或取消。由于Animator本身是独立的回调对象，不会与组件一对一关联，系统无法代为回收这些持续产生空跑的对象。
   

@@ -61,7 +61,7 @@ Main handler dump end time: 2026-02-04 11:29:31.124
  
 trace分析如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/UtGRT-ELQk6teO3-8SBJ5Q/zh-cn_image_0000002835942847.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Dn4N8qtxToCMsmEH68Cihg/zh-cn_image_0000002838671245.png)
  
 在业务代码中搜索任务名称，可确定抛出任务过多的位置，从而减少抛出此类任务的数量。
  
@@ -91,7 +91,7 @@ trace分析如下图所示：
 
 本案例通过构造一个可以触发耗时JS操作的应用来进行问题说明。案例如下图：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qrnYn1esRS29MDvSiRnfmg/zh-cn_image_0000002807502854.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ylHRSuTETZavCTPr8NNfqQ/zh-cn_image_0000002810551314.png)
  
 问题现象
  
@@ -109,7 +109,7 @@ trace分析如下图所示：
  
 查看对应的JS代码可知耗时代码如下：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/llbPJlWjSXmPlNW0a-FWDw/zh-cn_image_0000002807782846.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LAN9V422QlO4LFdXseTFBw/zh-cn_image_0000002810551312.png)
  
 排查建议
  

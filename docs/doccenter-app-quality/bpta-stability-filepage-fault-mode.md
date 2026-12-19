@@ -107,13 +107,13 @@ LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
 - 
 参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志获取方法)获取内存栈日志后，将日志导入DevEco Studio，参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志分析方法)选中All Anonymous VM泳道，按照Bytes从大到小排序找到异常申请的内存及其调用栈，如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/8IPHc9rfQiG70HQ4xDc39A/zh-cn_image_0000002807502910.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/EA3EW0FqQgKSu0-fY7me1Q/zh-cn_image_0000002838551473.png)
   
 
 - 
 分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/kVo5Vpb3SmOIphUpj14LNQ/zh-cn_image_0000002807782902.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/K_UR7Db9R8ac8d5mW3q_xg/zh-cn_image_0000002838551471.png)
   
 
  
@@ -129,13 +129,13 @@ LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO
 - 
 单击下图1处选择All Anonymous VM泳道，单击下图2处Call Trees查看内存申请调用栈，找到异常增长内存点及其申请调用栈如下图3处所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/MPl-PzfiSMOlzFTb-xZJCg/zh-cn_image_0000002835662903.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/_ssHJcTlS9OTK2TIhf7cQw/zh-cn_image_0000002810391544.png)
   
 
 - 
 分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
   
- ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/-hmQ3n9CRHGxtuQS-xm1pA/zh-cn_image_0000002807782902.png)
+ ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/BU5tpbZfR7eFjxwtjSFM8g/zh-cn_image_0000002838551471.png)
   
 
  

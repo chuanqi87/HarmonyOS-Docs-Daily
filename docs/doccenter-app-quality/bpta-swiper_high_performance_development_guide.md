@@ -259,7 +259,7 @@ struct TestCodeTwo {
  
 在一屏显示一个Swiper子组件的连续滑动场景中，将cachedCount值设置为1或2。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ACOw1XPZR4GDZPRVAdEM7A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Ha6kl6-yS4SyZMfDCOs3ow/note_3.0-zh-cn.png) 
  
 缓存数量仅供参考，不同的应用程序设置的最佳缓存数量不一致，需要针对应用程序测试得出最佳缓存数量。
   
@@ -312,7 +312,7 @@ struct PreloadSwiperItem {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Q9qHDNHrSaC54-Hkw_c38g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/gN9Iuc2HSWuVbdINhr_w3g/note_3.0-zh-cn.png) 
  
 打点事件说明，当SwiperItem发生预加载时，会先进入[自定义组件生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-page-custom-components-lifecycle)回调aboutToAppear，在aboutToAppear回调中使用startTrace开启打点跟踪，随后会进入build渲染组件，build函数执行完成后进入onDidBuild回调，在该回调中使用finishTrace停止打点追踪。分别使用“noPreLoadData”，“preLoadData”标签统计两种场景下的SwiperItem预加载耗时，关于本例中使用性能打点的介绍，请参考[@ohos.hiTraceMeter (性能打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hitracemeter)。
   
@@ -389,19 +389,19 @@ Swiper() {
  
 图1 没有提前加载数据的打点信息
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7-MMvJjOQaCa4tx4n_jclA/zh-cn_image_0000002835942505.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/DX9SGotxR5aN36a4_3lpEQ/zh-cn_image_0000002810551334.png)
  
 如图2所示，采用onAnimationStart回调提前加载数据，通过自定义打点标签“H:preLoadData”，可以看出SwiperItem节点的构建耗时2ms左右。
  
 图2 使用了提前加载数据的打点信息
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/UezUwSEwRCWH0YoOvCKbzQ/zh-cn_image_0000002807502512.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/FzUhvCRtRd2-Fuctz9FmYA/zh-cn_image_0000002838671267.png)
  
 观察“H:noPreLoadData”时间段的详细trace图，可以发现预加载构建SwiperItem时，aboutToAppear生命周期回调加载图片资源占用48毫秒。
  
 图3 “H:noPreLoadData”时间段的trace详细信息
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/mLyni89oQ96aryMRBVeNnw/zh-cn_image_0000002807782504.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Y2lZGfpCTmGY08m-AtcUvw/zh-cn_image_0000002838671265.png)
  
 使用onAnimationStart回调接口提前加载后续范围内子组件所需资源，能够减少cachedCount范围内子组件节点的加载时间。
  

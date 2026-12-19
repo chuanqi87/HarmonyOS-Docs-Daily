@@ -25,7 +25,7 @@ LocalHandle的核心作用是管理临时对象的生命周期，确保在方法
 - 单次链式调用辅助：在复杂的Native方法内部，若需创建中间对象（如临时数组、工具类实例）辅助计算，这些对象的引用通常作为LocalHandle管理，随方法结束自动清理。
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/LV0z5R1YQGymc2Hd9DfSoQ/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/MY2vUyV8TRaDHj9LwXU9Cg/caution_3.0-zh-cn.png) 
  
 LocalHandle需要napi_open_handle_scope()/napi_close_handle_scope()来管理对象的生命周期，其内存泄漏的根本原因就是未合理使用scope接口来规范LocalHandle对象作用域。
   
@@ -93,11 +93,11 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
  
 代码中前端按钮调用Native接口no_open_close_handle_scope()，该接口在UV异步任务后触发AfterWorkCallback()回调函数。在AfterWorkCallback()函数中存在300次循环，每次循环创建一个内存大小为1MB的string对象。LocalHandle持有创建的对象，但不添加napi_open_handle_scope()/napi_close_handle_scope()来管理生命周期，该字符串对象为LocalHandleRoot。示例如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/es9TXfi3TamB1Sm_K4qo1w/zh-cn_image_0000002807782866.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-5YOQDYnSXy6ApUExo3hXA/zh-cn_image_0000002810551364.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/pMKj-COySx6ASWUW2R3xuQ/zh-cn_image_0000002835662867.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/BVGkeYyDQk-Lqgiv95T1ZQ/zh-cn_image_0000002810551362.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/mVUf6ZdwSi-B8NS38EH9Wg/zh-cn_image_0000002835942869.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/eLA_OGCQSZ61ZQ_IKLK21w/zh-cn_image_0000002838671297.png)
  
 问题分析思路
  
@@ -107,11 +107,11 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
  
 3. 参考[运维态内存泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkts-memory-leaks-overview#section1289738624)，发现内存快照中有大量Distance为1的string对象，在内存快照中占用了最多的内存。查看string对象的根节点类型为LocalHandleRoot，说明是LocalHandle持有ArkTS对象导致泄漏。内存快照如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/rIBobGdfQNy6fKXS5gAdVw/zh-cn_image_0000002807502876.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/lVhOBpHTRkKZehIyzMPoDg/zh-cn_image_0000002838551287.png)
  
 4. 使用[Handle泄漏检测工具使用方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-overview-of-arkts-memory-leaks-overview#section1943877608)进行进一步分析，找到对应创建LocalHandle引用的调用栈。检测工具获取的调用栈如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/4QLE9cSnThuPZBu8iERlgw/zh-cn_image_0000002807782868.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Y0xprYQ3Suy5WPIi56PhDA/zh-cn_image_0000002838671295.png)
  
 5. 分析调用栈可知泄漏对象创建路径，结合业务代码分析是否存在内存泄漏场景。查看该调用栈，发现开发者没有调用napi_open_handle_scope()和napi_close_handle_scope()合理管控napi_value的生命周期导致内存泄漏。
  
@@ -123,6 +123,6 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
  
 开发者在使用napi_value时应使用napi_open_handle_scope()和napi_close_handle_scope()来管理对象生命周期。本次泄漏示例中，开发者可在Native接口no_open_close_handle_scope()中使用napi_open_handle_scope()和napi_close_handle_scope()来解决本次泄漏问题。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/n9JDuF20Qumc_Fgq1Gx-Uw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/7LgJWd5bQc2QiOTxmMf6zg/note_3.0-zh-cn.png) 
  
 使用LocalHandle的关键在于严格遵守其自动化生命周期和作用域规则。LocalHandle无需也绝不能手动释放，但必须确保只在创建LocalHandle的作用域内访问该句柄。一旦业务逻辑需要跨越异步边界或多次方法调用，就应升级为使用GlobalHandle，即[napi_ref](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/use-napi-life-cycle#napi_ref)。

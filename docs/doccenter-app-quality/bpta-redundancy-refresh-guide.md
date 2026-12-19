@@ -154,7 +154,7 @@ struct DFXStateBeforeOptimization {
  
 图1 修改代码前点击Scale按钮和Move按钮时运行动图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/tebbYmTxTs2PTP34H2lP3A/zh-cn_image_0000002807502510.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/y7Q67xuMSueub3qHyOEwSg/zh-cn_image_0000002810552184.gif)
  
 点击Move按钮的时候SpecialImage组件却发生了旋转动画，这就造成了冗余刷新。
  
@@ -180,7 +180,7 @@ hdc shell "hidumper -s WindowManagerService -a '-a'"
  
 图2 命令行获取应用窗口Id运行界面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/eeXkoo-gTzyE-pd_y3y3aA/zh-cn_image_0000002807782502.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/PlyAAZ5xSyuwtDXn38vb-w/zh-cn_image_0000002838672117.png)
  
 
 - 基于上一步获取的窗口Id 11，使用-viewHierarchy命令携带-r 参数递归打印应用的自定义组件树。
@@ -400,7 +400,7 @@ struct DFXStateAfterOptimization {
  
 图3 修改代码后点击Scale按钮和Move按钮时运行动图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/z8cbElXsTsm6mCOoaaW83Q/zh-cn_image_0000002835662503.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/U4PbazL8QFCuVGYuOKuswA/zh-cn_image_0000002838552103.gif)
  
 可以使用上文步骤再次获取ComponentA组件的状态变量信息如下，可以看到ComponentA中状态变量scaleStyle影响组件SpecialImage[8]和Image[18]，状态变量translateStyle影响组件Column[9]，translateStyle的变化不会再导致SpecialImage的刷新。
  

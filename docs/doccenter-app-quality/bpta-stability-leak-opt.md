@@ -173,15 +173,15 @@ NATIVE层API： [OH_PixelmapNative_SetMemoryName()](https://developer.huawei.dit
  
 修改方法示例 ：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/I5FA7_cOTpW8NKoHcbF-Nw/zh-cn_image_0000002807502952.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/8pcSIQ9PTdCfnyQiDdusUQ/zh-cn_image_0000002810551724.png)
  
 ashmem日志结果示例展示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/crnUao4zSmOvvOz15fDFKA/zh-cn_image_0000002807782944.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IeimRdAmTUeh1kikUV_rdg/zh-cn_image_0000002810391716.png)
  
 ION日志结果示例展示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/REOr5hD4Rym5C1I1WB6Tbw/zh-cn_image_0000002835662945.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LYsqpoV4S9Cmv54FZjRJPw/zh-cn_image_0000002838551643.png)
  
   
 []()[]()

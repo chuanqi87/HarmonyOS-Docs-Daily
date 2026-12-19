@@ -3,29 +3,35 @@
 []()[]()  
 # 多设备股票类界面
  
-
+ 
 []()[]()
 #### 概述
 
 本文以当前流行的垂类市场中的股票类应用为典型案例，详细介绍“一多”在实际开发中的应用，主要涵盖自选股和个股详情两个典型页面，展示其在直板机、双折叠、三折叠、阔折叠、平板和电脑六种产品形态上的“一次开发，多端部署”。下文将从UX设计、工程管理、页面开发（移动端页面、电脑端页面）三个角度，介绍“一多”股票类应用在开发过程中的最佳实践。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/blx3_AIKTzCT1PR79-PtWQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/S5mKgqnuSBCbuBAVYwjh7w/note_3.0-zh-cn.png) 
+ 
 阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
- 
+  
 
- 
  
 下文将从UX设计、工程管理、页面开发三个角度，介绍股票类应用在多设备开发中的最佳实践。
  
 
-- [UX设计](#section18423159193410)：介绍股票类应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
+- 
+[UX设计](#ux设计)：介绍股票类应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
+  
 
-- [工程管理](#section251720249266)：推荐“一多”项目采用分层架构，明确各层逻辑。同时，介绍股票类应用适用的三层架构配置。
+- 
+[工程管理](#工程管理)：推荐“一多”项目采用分层架构，明确各层逻辑。同时，介绍股票类应用适用的三层架构配置。
+  
 
-- [移动端页面](#section824510452191)、[电脑端页面](#section2092619161616)：遵循实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端页面在窗口适配、页面开发和功能开发的设计思路与实现方法。
+- 
+[移动端页面](#移动端页面)、[电脑端页面](#电脑端页面)：遵循实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端页面在窗口适配、页面开发和功能开发的设计思路与实现方法。
+  
 
  
+  
 []()[]()
 #### UX设计
 
@@ -34,30 +40,36 @@
 股票类应用有以下特点：
  
 
-- 丰富的信息聚合。
+- 
+丰富的信息聚合。
+  
 
-- 图表数据高效展示。
+- 
+图表数据高效展示。
+  
 
-- 便捷高效的交互方式。
+- 
+便捷高效的交互方式。
+  
 
  
 此类型的应用在多端设备的使用过程中，要保障用户办理金融业务时的基本体验与功能可用性，也需着力优化大屏幕设备上的交互效率。
  
 股票类应用的UX设计可参考金融理财类多设备响应式设计指南的[自选股](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples6-0000001793536905#section0732192812391)章节，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Ii1v8ztEQO2Dh90FGEMQlQ/zh-cn_image_0000002835547075.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/kv6naNyfTm-YrmAWd3datA/zh-cn_image_0000002838651733.png)
  
- 
+  
 []()[]()
 #### 工程管理
 
- 
+  
 []()[]()
 #### [h2]创建工程
 
 建议开发者参考[多设备工程部署与发布](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-ide)相关内容，掌握分层架构工程的创建与配置方法后，创建出模板项目工程。然后根据股票类应用的开发需求进行针对性修改，确保工程架构贴合实际业务需求。
  
- 
+  
 []()[]()
 #### [h2]工程结构
 
@@ -68,6 +80,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 股票类应用根据一多推荐的common、features、products的"三层工程架构"划分目录。其中，features（基础特性层）按业务功能划分为三个独立模块：股票交易-stockdeal（包含买入弹窗、K线图表、交易详情等组件）、股票详情-stockdetail（包含股票详情页、多窗口入口、信息表格等）以及股票市场-stockmarket（包含市场列表组件）。公共常量、媒体播放工具以及窗口管理工具等需要被不同页面依赖引用的内容，划分为一个common（公共能力层）：基础能力-base。products（产品定制层）包含default和pc两个模块定制了程序标准启动流程和多场景协同场景的入口能力。
  
 工程结构如下（目录层级）：
+ 
 ```screen
 ├──common
 │  └──base/src/main
@@ -110,20 +123,19 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
       └──resources                        // 应用静态资源目录
 ```
  
- 
- 
+  
 []()[]()
 #### 移动端页面
 
- 
+  
 []()[]()
 #### [h2]窗口适配
 
 窗口模式
  
-[多设备股票类界面](https://gitcode.com/harmonyos_samples/multi-ticket-class)示例，根据适配的设备，涉及全屏模式、分屏模式、悬浮窗模式、自由窗口模式，可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode)。其中分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section175001836203617)，将自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+[多设备股票类界面](https://gitcode.com/harmonyos_samples/multi-ticket-class)示例，根据适配的设备，涉及全屏模式、分屏模式、悬浮窗模式、自由窗口模式，可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode)。其中分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#通过断点刷新ui)，将自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
  
-使用系统UI组件进入全景多窗，实现一个应用多个窗口并行运行的体验，可参考[股票详情页](#section46312514204)——功能开发：应用多实例-多股比价部分。
+使用系统UI组件进入全景多窗，实现一个应用多个窗口并行运行的体验，可参考[股票详情页](#股票详情页)——功能开发：应用多实例-多股比价部分。
  
 窗口方向
  
@@ -133,188 +145,76 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
  
 根据UX设计，实现不同窗口模式（全屏、分屏、悬浮窗）下窗口的沉浸式，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。全屏、分屏和悬浮窗的沉浸式均可通过[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)实现，并进行动态安全区避让。
  
- 
+  
 []()[]()
 #### [h2]自选股页面
 
-自选股页主要用于响应用户输入、展示指数、自选股票信息以及跳转股票详情页。按照功能设计，将自选股页相关内容划分为4个区域，效果图如下所示： 
+自选股页主要用于响应用户输入、展示指数、自选股票信息以及跳转股票详情页。按照功能设计，将自选股页相关内容划分为4个区域，效果图如下所示：
+  
 
 
- | 
-横向(/纵向)断点
-   | 
-sm/md
-   | 
-sm/lg
-   | 
-md
-   | 
-lg
+ | 横向(/纵向)断点  | sm/md  | sm/lg  | md  | lg 
   
+ | 自选股页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/EHBclPeVQvqldEfi66eDZg/zh-cn_image_0000002838771757.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/0W22467BSj-HETR0jQezuw/zh-cn_image_0000002810491824.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/WbksYAJFRnmmoaRCPq9tZQ/zh-cn_image_0000002810651816.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-_9aUkZRRNaviEQZNpFlLA/zh-cn_image_0000002838651735.png) 
   
- | 
-自选股页
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/i2kkbTbvRb2LqK1cqY14WQ/zh-cn_image_0000002835547083.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/gG2j0VW3RAyKeIKJVQqjqQ/zh-cn_image_0000002807107350.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/i-mM8aFlR1ufjmt0TQPwKw/zh-cn_image_0000002807107354.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/C80fQLkgR-G3IM6wVxT1XA/zh-cn_image_0000002807107360.png)
-  
-  
- 
  
  
 界面开发
  
-对各个区域使用的多种能力进行分析，实现方案如下表： 
+对各个区域使用的多种能力进行分析，实现方案如下表：
+  
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-底部/侧边页签
-   | 
-借助[响应式组件](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1914110349546)HdsTabs实现。同时在api版本低的设备上降级使用Tabs组件。
-  
+ | 1  | 底部/侧边页签  | 借助[响应式组件](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#响应式组件)HdsTabs实现。同时在api版本低的设备上降级使用Tabs组件。 
  
- | 
-2
-   | 
-指数
-   | 
-最后一个组件固定，其他组件使用[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)实现延伸能力，随着设备宽度变大，页签间距变大，页面能够展示更多页签内容。
-  
+ | 2  | 指数  | 最后一个组件固定，其他组件使用[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)实现延伸能力，随着设备宽度变大，页签间距变大，页面能够展示更多页签内容。 
  
- | 
-3
-   | 
-股票列表-工具栏
-   | 
-文字和功能按钮中间增加[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)，实现拉伸能力。
-  
+ | 3  | 股票列表-工具栏  | 文字和功能按钮中间增加[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)，实现拉伸能力。 
  
- | 
-4
-   | 
-股票列表
-   | 
-通过使用[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)设置固定宽度和[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)，可实现股票列表数据的上下或左右滑动。同时，支持对不同列设置不同的[justifyContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column#justifycontent8)，以便实现各列的不同对齐方式。
+ | 4  | 股票列表  | 通过使用[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)设置固定宽度和[Scroll](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-scroll)，可实现股票列表数据的上下或左右滑动。同时，支持对不同列设置不同的[justifyContent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column#justifycontent8)，以便实现各列的不同对齐方式。 
   
-  
- 
  
  
 
-- 整个页面使用的是[分栏布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-page-layout#section11897247142110)，在股票列表区域，点击某一股票时，平板上会分栏显示该股票的详细信息。
+- 整个页面使用的是[分栏布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-page-layout#分栏布局)，在股票列表区域，点击某一股票时，平板上会分栏显示该股票的详细信息。
 
  
- 
+  
 []()[]()
 #### [h2]股票详情页
 
-股票详情页主要用于响应用户输入、展示具体股票详细信息以及查看讨论信息等内容。按照功能设计，将股票详情页相关内容划分为6个区域，效果图如下所示： 
+股票详情页主要用于响应用户输入、展示具体股票详细信息以及查看讨论信息等内容。按照功能设计，将股票详情页相关内容划分为6个区域，效果图如下所示：
+  
 
 
- | 
-横向(/纵向)断点
-   | 
-sm/md
-   | 
-sm/lg
-   | 
-md
-   | 
-lg、xl
+ | 横向(/纵向)断点  | sm/md  | sm/lg  | md  | lg、xl 
   
+ | 个股详情页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/y4FPGLQGSPqC7nf9CtUPTw/zh-cn_image_0000002838771759.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ELMgcDkkR9OeJBwxzcxR2g/zh-cn_image_0000002810491826.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/LKudzg3QQ5aBze1iH97dPQ/zh-cn_image_0000002810651818.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/EmZkeutNQji2TSUY8BzEHQ/zh-cn_image_0000002838651737.png) 
   
- | 
-个股详情页
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/4yzbMSzQRz6s0xvGjZ3uFg/zh-cn_image_0000002807107366.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/wYdY-_qUR8yyC5bRiQdVXA/zh-cn_image_0000002835547073.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Vp2pT_o6TriEQRsUVhs-og/zh-cn_image_0000002835387109.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GGw6MUp5Ra6VQ5Zd8mLbjA/zh-cn_image_0000002835387117.png)
-  
-  
- 
  
  
 界面开发
  
-对各区域使用的能力进行分析，实现方案如表所示： 
+对各区域使用的能力进行分析，实现方案如表所示：
+  
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-交易操作行
-   | 
-通过为“去交易”按钮设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)布局权重，并使用Blank组件结合断点，实现该按钮的自适应拉伸。
-  
+ | 1  | 交易操作行  | 通过为“去交易”按钮设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)布局权重，并使用Blank组件结合断点，实现该按钮的自适应拉伸。 
  
- | 
-2
-   | 
-标题
-   | 
-居中显示，其他操作两端对齐，空白空间使用[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)实现自适应布局拉伸能力。
-  
+ | 2  | 标题  | 居中显示，其他操作两端对齐，空白空间使用[Blank](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-blank)实现自适应布局拉伸能力。 
  
- | 
-3
-   | 
-行情列表数据
-   | 
-通过[栅格](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section1061332817545)并结合断点，控制在不同断点下显示不同的列数，列表自适应两列变多列。
-  
+ | 3  | 行情列表数据  | 通过[栅格](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#栅格)并结合断点，控制在不同断点下显示不同的列数，列表自适应两列变多列。 
  
- | 
-4
-   | 
-中间Tab
-   | 
-通过[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)的space属性并结合断点，控制在不同断点下ListItem之间的间距。
-  
+ | 4  | 中间Tab  | 通过[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)的space属性并结合断点，控制在不同断点下ListItem之间的间距。 
  
- | 
-5
-   | 
-曲线图和柱状图
-   | 
-使用layoutWeight属性实现拉伸能力。
-  
+ | 5  | 曲线图和柱状图  | 使用layoutWeight属性实现拉伸能力。 
  
- | 
-6
-   | 
-讨论Tab
-   | 
-通过[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)的space属性并结合断点，控制在不同断点下ListItem之间的间距。
+ | 6  | 讨论Tab  | 通过[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)的space属性并结合断点，控制在不同断点下ListItem之间的间距。 
   
-  
- 
  
  
 功能开发：应用多实例-多股比价
@@ -325,21 +225,9 @@ lg、xl
   
 
 
- | 
--
-   | 
-折叠屏分屏-双股比价
-   | 
-折叠屏全景多窗-三股比价
+ |    | 折叠屏分屏-双股比价  | 折叠屏全景多窗-三股比价 
   
-  
- | 
-个股详情页-多股比价
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/lV5xh19VTw2R_OXAI5d0oQ/zh-cn_image_0000002806947440.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sa7__CONRReFdYq8_M1TVg/zh-cn_image_0000002835547077.png)
-  
+ | 个股详情页-多股比价  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/kkkZzz0FQqqvQUqa1RUvkw/zh-cn_image_0000002838771761.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/g3fZQqKOTomK8k_HZ-w3YQ/zh-cn_image_0000002810491828.png) 
   
  
  
@@ -348,19 +236,25 @@ lg、xl
 [MultiWindowEntryInAPP](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-multiwindowentryinapp-api)组件依赖全景多窗特性，只有当前设备及屏幕状态支持全景多窗，才支持设置此功能。目前支持全景多窗的设备型态有：
  
 
-- 双折叠：展开态。
+- 
+双折叠：展开态。
+  
 
-- 三折叠：双屏态，三屏态的横屏态。
+- 
+三折叠：双屏态，三屏态的横屏态。
+  
 
-- 平板：横屏态。
+- 
+平板：横屏态。
+  
 
  
 对于不支持的设备型态，该组件不可交互，不响应点击事件。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ApRXh2gVSA6W8i4EwvgNiw/note_3.0-zh-cn.png) 
-
-建议开发者在分屏副窗口左上角设置关闭按钮以直接关闭副窗口，本案例使用返回按钮，是股票比价场景需返回上级页面的特定需求。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/LFq1k7dsSSmNSJIVDgVXsw/note_3.0-zh-cn.png) 
  
+建议开发者在分屏副窗口左上角设置关闭按钮以直接关闭副窗口，本案例使用返回按钮，是股票比价场景需返回上级页面的特定需求。
+  
 
  
 开发步骤
@@ -368,16 +262,20 @@ lg、xl
 应用使用[MultiWindowEntryInAPP](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-multiwindowentryinapp-api)组件主动分屏或进入全景多窗。具体开发步骤如下：
  
 
-- 导入模块。
-```typescript
+- 
+导入模块。
+    
+```TypeScript
 import { MultiWindowEntryInAPP } from '@kit.UIDesignKit';
 import { TextModifier } from '@kit.ArkUI';
 import { Want } from '@kit.AbilityKit';
 ```
- 
+  
 
-- 使用MultiWindowEntryInAPP组件，并且设置组件参数。
-```screen
+- 
+使用MultiWindowEntryInAPP组件，并且设置组件参数。
+    
+```TypeScript
 @Component
 export struct MultiWindowEntryComponent {
   @Link textModifier: TextModifier;
@@ -408,10 +306,12 @@ export struct MultiWindowEntryComponent {
   }
 }
 ```
- 
+  
 
-- 导入封装好的MultiWindowEntryComponent组件，并且设置组件参数。
-```screen
+- 
+导入封装好的MultiWindowEntryComponent组件，并且设置组件参数。
+    
+```TypeScript
 import { MultiWindowEntryComponent } from './MultiWindowEntryComponent';
 
 @Component
@@ -445,7 +345,7 @@ export struct TopTitleBar {
   }
 }
 ```
- 
+  
 
  
 应用内分屏高阶组件窗口路由方案
@@ -454,44 +354,23 @@ export struct TopTitleBar {
   
 
 
- | 
-场景
-   | 
-路由栈特点
-   | 
-是否需要路由改造
-   | 
-核心方案
+ | 场景  | 路由栈特点  | 是否需要路由改造  | 核心方案 
   
-  
- | 
-页面级多实例
-   | 
-每个UI Ability创建后，基于当前节点改造路由栈
-   | 
-需要
-   | 
-以当前路由节点生成路由表，开发者手动定义路由方案
-  
+ | 页面级多实例  | 每个UI Ability创建后，基于当前节点改造路由栈  | 需要  | 以当前路由节点生成路由表，开发者手动定义路由方案 
  
- | 
-应用级多实例（推荐）
-   | 
-每个UI Ability创建独立的相同路由栈
-   | 
-不需要
-   | 
-每个窗口启动时创建独立路由栈（路由表相同）
-  
+ | 应用级多实例（推荐）  | 每个UI Ability创建独立的相同路由栈  | 不需要  | 每个窗口启动时创建独立路由栈（路由表相同） 
   
  
  
 应用内分屏高阶组件窗口路由退栈方案
  
 在多股比价场景中，当在应用内进行分屏操作时，新增窗口应保留当前浏览的股票信息，而主窗口则应回到股票列表。为实现这一功能，建议在新窗口的启动生命周期中触发事件，原窗口通过监听该事件并执行退栈操作。
+ 
 
-- 在分屏程序的入口SplitScreenAbility.ets中的onCreate()和onNewWant()生命周期中进行事件触发。
-```screen
+- 
+在分屏程序的入口SplitScreenAbility.ets中的onCreate()和onNewWant()生命周期中进行事件触发。
+    
+```TypeScript
 let eventData: emitter.EventData = {
   data: {
     'isStart': 1,
@@ -519,10 +398,12 @@ export default class SplitScreenAbility extends UIAbility {
   // ...
 }
 ```
- 
+  
 
-- 在原窗口进行事件监听并做退栈处理。
-```screen
+- 
+在原窗口进行事件监听并做退栈处理。
+    
+```TypeScript
 @Component
 export struct TopTitleBar {
   // ...
@@ -549,17 +430,18 @@ export struct TopTitleBar {
   }
 }
 ```
- 
+  
 
- 
  
 应用内分屏高阶组件按钮显隐策略
  
 在应用内分屏高阶组件时，对不支持全景多窗的设备隐藏分屏按钮。方案的主要逻辑为：
  
 
-- 监听窗口尺寸变化。
-```screen
+- 
+监听窗口尺寸变化。
+    
+```TypeScript
 public onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: window.Size) => {
   this.mainWindowInfo.windowSize = windowSize;
   if (this.uiContext) {
@@ -581,10 +463,12 @@ updateWindowInfo(): void {
   }
 }
 ```
- 
+  
 
-- 尺寸变化时获取按钮节点，查询其enabled属性。
-```screen
+- 
+尺寸变化时获取按钮节点，查询其enabled属性。
+    
+```TypeScript
 private timerId: number = -1;
 
 aboutToAppear(): void {
@@ -609,10 +493,12 @@ private checkMultiWindowEnabled(): void {
   }) as number;
 }
 ```
- 
+  
 
-- 根据enabled属性通过visibility控制组件的显隐。
-```screen
+- 
+根据enabled属性通过visibility控制组件的显隐。
+    
+```TypeScript
 Row() {
   MultiWindowEntryInAPP({
     want: this.want,
@@ -625,84 +511,66 @@ Row() {
 }
 .visibility(this.isShowMultiWindowEntry ? Visibility.Visible : Visibility.None)
 ```
- 
+  
 
  
- 
+  
 []()[]()
 #### 电脑端页面
 
- 
 本章介绍如何基于现有移动端界面开发方案，实现代码逻辑与布局复用，高效完成股票类应用在电脑设备上的界面开发。
  
+  
 []()[]()
 #### [h2]窗口适配
 
 
-- 窗口模式
-股票类应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode)。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配全屏和自由窗口模式下的布局。
+- 
+窗口模式
  
+股票类应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode)。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配全屏和自由窗口模式下的布局。
+  
 
-- 窗口沉浸式
-根据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。全屏模式下，通过[setWindowLayoutFullscreen](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现沉浸式。自由窗口模式下，通过[setWindowDecorVisible](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)方法将参数设置为false，隐藏标题栏。仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
+- 
+窗口沉浸式
  
+根据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)。全屏模式下，通过[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现沉浸式。自由窗口模式下，通过[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)方法将参数设置为false，隐藏标题栏。仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
+  
 
  
- 
+  
 []()[]()
 #### [h2]自选股页面
 
 页面布局
  
 
-- 将电脑端自选股页划分为四个部分，效果图如下：
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/6SkrSQLHQy2E7rnfnf05Kw/zh-cn_image_0000002806947450.png)
+- 
+将电脑端自选股页划分为四个部分，效果图如下：
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/CrIoq3j1TyGG4HEoqpvm9w/zh-cn_image_0000002810651820.png)
+  
+
+- 
+对各个区域使用的多种能力进行分析，实现方案如下表：
+   
+
+
+ | 区域编号  | 简介  | 实现方案 
+  
+ | 1  | 侧边页签  | 同移动端[自选股页面](#自选股页面)对应区域的布局实现方案一致。 
+ 
+ | 2  | 指数  | 同移动端[自选股页面](#自选股页面)对应区域的布局实现方案一致。 
+ 
+ | 3  | 股票列表-工具栏  | 同移动端[自选股页面](#自选股页面)对应区域的布局实现方案一致。 
+ 
+ | 4  | 股票列表  | 同移动端[自选股页面](#自选股页面)对应区域的布局实现方案一致。 
+  
+ 
+  
 
  
- 
-
-- 对各个区域使用的多种能力进行分析，实现方案如下表： 
-
-
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
   
-  
- | 
-1
-   | 
-侧边页签
-   | 
-同移动端[自选股页面](#section2034582411817)对应区域的布局实现方案一致。
-  
- 
- | 
-2
-   | 
-指数
-  
- 
- | 
-3
-   | 
-股票列表-工具栏
-  
- 
- | 
-4
-   | 
-股票列表
-  
-  
- 
- 
-
- 
 []()[]()
 #### [h2]股票详情页
 
@@ -712,57 +580,31 @@ Row() {
 - 将电脑端股票详情页划分为五个部分，效果图如下：
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/XeCTLTz0TESi8MqwNC_4uw/zh-cn_image_0000002835547069.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/VB44_3tfTImnVIdW50ZQ2A/zh-cn_image_0000002838651739.png)
  
 
-- 对各区域使用的能力进行分析，实现方案如表所示： 
+- 
+对各区域使用的能力进行分析，实现方案如表所示：
+   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-交易操作行
-   | 
-同移动端[股票详情页](#section46312514204)对应区域的布局实现方案一致。
+ | 1  | 交易操作行  | 同移动端[股票详情页](#股票详情页)对应区域的布局实现方案一致。 
+ 
+ | 2  | 标题  | 同移动端[股票详情页](#股票详情页)对应区域的布局实现方案一致。 
+ 
+ | 3  | 行情列表数据  | 同移动端[股票详情页](#股票详情页)对应区域的布局实现方案一致。 
+ 
+ | 4  | 中间Tab  | 同移动端[股票详情页](#股票详情页)对应区域的布局实现方案一致。 
+ 
+ | 5  | 曲线图和柱状图  | 同移动端[股票详情页](#股票详情页)对应区域的布局实现方案一致。 
   
  
- | 
-2
-   | 
-标题
   
- 
- | 
-3
-   | 
-行情列表数据
-  
- 
- | 
-4
-   | 
-中间Tab
-  
- 
- | 
-5
-   | 
-曲线图和柱状图
-  
-  
- 
- 
 
  
- 
+  
 []()[]()
 #### 示例代码
 

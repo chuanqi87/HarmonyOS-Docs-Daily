@@ -1,9 +1,9 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-avplayer-basic-control)
 
 []()[]()  
-# 基于AVPlayer基础播控实践 
+# 基于AVPlayer基础播控实践
  
-
+ 
 []()[]()
 #### 概述
 
@@ -11,157 +11,117 @@
  
 本文指导开发者基于HarmonyOS提供的媒体和ArkUI等能力，实现视频播放、暂停、跳转播放、静音播放、循环播放、窗口缩放模式设置、倍速设置、音量设置等基本开发场景，可以为视频播放应用提供灵活的交互体验和良好的观看效果。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/3jOWf4jhQG6CRpCVlnDNxw/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/YqP1kU6TTEaEkhnhVwto6A/note_3.0-zh-cn.png) 
+ 
 在阅读本文之前，建议开发者先熟悉视频播放器——[使用AVPlayer播放视频(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-playback)。
- 
+  
 
  
- 
+  
 []()[]()
 #### 场景分析
+ 
 
-  
 
-
- | 
-场景名称
-   | 
-描述
-   | 
-实现方案
+ | 场景名称  | 描述  | 实现方案 
   
-  
- | 
-[基础播控](#section169581112135319)
-   | 
-视频资源的加载、播放、暂停、退出等操作。
-   | 
-使用[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)接口实现。
-  
+ | [基础播控](#基础播控)  | 视频资源的加载、播放、暂停、退出等操作。  | 使用[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)接口实现。 
  
- | 
-[跳转播放](#section1897734041617)
-   | 
-滑动进度条精准跳转到指定时间进行播放。
-   | 
-使用[Slider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-slider)组件实现进度条，在其onChange()回调中触发进度调节。
-  
+ | [跳转播放](#跳转播放)  | 滑动进度条精准跳转到指定时间进行播放。  | 使用[Slider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-slider)组件实现进度条，在其onChange()回调中触发进度调节。 
  
- | 
-[静音播放](#section15152110181715)
-   | 
-点击按钮设置静音播放。
-   | 
-使用AVPlayer的[setMediaMuted()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setmediamuted12)控制静音状态。
-  
+ | [静音播放](#静音播放)  | 点击按钮设置静音播放。  | 使用AVPlayer的[setMediaMuted()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setmediamuted12)方法控制静音状态。 
  
- | 
-[循环播放](#section09619253174)
-   | 
-视频播放结束后会从初始位置再次播放。
-   | 
-通过在prepared状态下，设置视频播放器AVPlayer[属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#属性)下的loop值值为true，实现视频循环播放。
-  
+ | [循环播放](#循环播放)  | 视频播放结束后会从初始位置再次播放。  | 通过在prepared状态下，设置视频播放器AVPlayer[属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#属性)下的loop值为true，实现视频循环播放。 
  
- | 
-[窗口缩放模式设置](#section18974144910175)
-   | 
-设置窗口缩放模式体验不同的缩放效果。
-   | 
-通过设置AVPlayer的[videoScaleType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#videoscaletype9)属性设置窗口缩放模式。
-  
+ | [窗口缩放模式设置](#窗口缩放模式设置)  | 设置窗口缩放模式体验不同的缩放效果。  | 通过设置AVPlayer的[VideoScaleType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#videoscaletype9)属性设置窗口缩放模式。 
  
- | 
-[点击按钮选择倍速](#section1333481316184)
-   | 
-可以通过[点击按钮选择倍速](#section1333481316184)或者通过[长按手势调节倍速](#section364983943913)。
-   | 
-使用AVPlayer的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)方法设置倍速。通过添加按钮和弹窗实现通过按钮调节倍速；通过给组件绑定[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)实现长按倍速。
-  
+ | [点击按钮选择倍速](#点击按钮选择倍速)  | 可以通过[点击按钮选择倍速](#点击按钮选择倍速)或者通过[长按手势调节倍速](#长按手势调节倍速)。  | 使用AVPlayer的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)方法设置倍速。通过添加按钮和弹窗实现通过按钮调节倍速；通过给组件绑定[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)实现长按倍速。 
  
- | 
-[音量设置](#section74003157187)
-   | 
-可以滑动屏幕调节音量。
-   | 
-使用[AVVolumePanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avvolumepanel)显示音量，通过给组件绑定[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)实现调节音量。
-  
+ | [音量设置](#音量设置)  | 可以滑动屏幕调节音量。  | 使用[AVVolumePanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avvolumepanel#avvolumepanel)组件显示音量，通过给组件绑定[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)实现调节音量。 
  
- | 
-[字幕挂载与切换](#section627701016296)
-   | 
-视频下方显示字幕。
-   | 
-使用AVPlayer的[addSubtitleFromFd()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#addsubtitlefromfd12)方法设置外挂字幕资源，并通过AVPlayer实例注册字幕回调函数[on('subtitleUpdate')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onsubtitleupdate12)；通过切换字幕资源并使用AVPlayer的[reset()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#reset9-1)方法重置播放实现切换字幕。
-  
+ | [字幕挂载与切换](#字幕挂载与切换)  | 视频下方显示字幕。  | 使用AVPlayer的[addSubtitleFromFd()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#addsubtitlefromfd12)方法设置外挂字幕资源，并通过AVPlayer实例注册字幕回调函数[on('subtitleUpdate')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onsubtitleupdate12)；通过切换字幕资源并使用AVPlayer的[reset()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#reset9-1)方法重置播放实现切换字幕。 
   
  
  
+  
 []()[]()
 #### 基础播控
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 通过[AVPlayer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-intro#avplayer)实现核心视频播放控制能力，包括视频资源加载、播放、暂停、停止及退出等操作。
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
- 
 本开发指导将介绍如何使用AVPlayer开发视频播放功能，以完整地播放一个视频作为示例，实现端到端播放原始媒体资源。
  
 播放的全流程包含：创建AVPlayer，设置播放资源和窗口，设置播放参数（音量/倍速/缩放模式），播放控制（播放/暂停/跳转/停止），重置，销毁资源。在进行应用开发的过程中，开发者可以通过AVPlayer的state属性主动获取当前状态或使用on('stateChange')方法监听状态变化。如果应用在视频播放器处于错误状态时执行操作，系统可能会抛出异常或生成其他未定义的行为。
  
 原理详情可查看[使用AVPlayer播放视频(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/video-playback)。
  
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 创建实例：调用createAVPlayer()接口创建AVPlayer实例，初始化进入idle状态。
+- 
+创建实例：调用createAVPlayer()接口创建AVPlayer实例，初始化进入idle状态。
+  
 
-- 设置视频资源：设置AVPlayer实例的url或者fdSrc属性值，进入initialized状态。
+- 
+设置视频资源：设置AVPlayer实例的url或者fdSrc属性值，进入initialized状态。
+  
 
-- 准备播放：调用prepare()接口，进入prepared状态。
+- 
+准备播放：调用prepare()接口，进入prepared状态。
+  
 
-- 播放：调用play()接口，进入playing状态。
+- 
+播放：调用play()接口，进入playing状态。
+  
 
-- 暂停：调用pause()接口，进入paused状态。
+- 
+暂停：调用pause()接口，进入paused状态。
+  
 
-- 停止：调用stop()接口，进入stopped状态。
+- 
+停止：调用stop()接口，进入stopped状态。
+  
 
-- 销毁实例：调用release()接口销毁实例，AVPlayer进入released状态，退出播放。
+- 
+销毁实例：调用release()接口销毁实例，AVPlayer进入released状态，退出播放。
+  
 
  
- 
+  
 []()[]()
 #### 跳转播放
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 进度条是视频应用的一个基础能力，可以通过点击或拖动进度条精准跳转到指定时间进行播放。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/jhX4HLIXRa6vztskifVUTw/zh-cn_image_0000002835546787.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/cxoa7XFhRkGRS9uK_gOvSg/zh-cn_image_0000002838605309.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 基于[Slider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-slider)组件和视频播放器AVPlayer的[seek()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#seek9)方法实现跳转播放。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 采用[Slider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-slider)组件实现进度条功能，根据Slider组件属性设置进度条样式，并在其onChange()事件中触发视频播放器AVPlayer的[seek()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#seek9)方法跳转到指定播放位置，实现视频进度的控制。
  
-```typescript
+```TypeScript
 /**
  * Progress slider
  */
@@ -191,33 +151,33 @@ Slider({
   })
 ```
  
- 
+  
 []()[]()
 #### 静音播放
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 通过界面按钮快捷切换视频播放静音状态，实现一键开启或关闭静音，提升媒体播放的交互便捷性。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/TGdrsGVrRRaK4erOz44yzw/zh-cn_image_0000002807107072.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/qilXzeH0QuOSGvPpohajSg/zh-cn_image_0000002838725315.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 通过视频播放器AVPlayer的[setMediaMuted()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setmediamuted12)方法，实现控制视频静音状态。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 在底部操作栏添加[Button](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-button)组件，按钮显示为icon图标；根据Button组件属性设置按钮样式，并在其onClick()事件中触发视频管理接口AvPlayerController.ets文件中封装的videoMuted()方法。
-
-
-```typescript
+- 
+在底部操作栏添加[Button](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-button)组件，按钮显示为icon图标；根据Button组件属性设置按钮样式，并在其onClick()事件中触发视频管理接口AvPlayerController.ets文件中封装的videoMuted()方法。
+     
+```TypeScript
 /**
  * Video Muted Button
  */
@@ -238,14 +198,12 @@ Button() {
   this.avPlayerController.videoMuted(this.isMuted)
 })
 ```
- 
+  
 
-
-
-- videoMuted()方法中调用了视频播放器AVPlayer的[setMediaMuted()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setmediamuted12)方法，实现控制视频静音状态，其中第一个参数[mediaType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#mediatype8)选择媒体类型为MEDIA_TYPE_AUD表示音频，第二个参数是静音开关。
-
-
-```typescript
+- 
+videoMuted()方法中调用了视频播放器AVPlayer的[setMediaMuted()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setmediamuted12)方法，实现控制视频静音状态，其中第一个参数[mediaType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#mediatype8)选择媒体类型为MEDIA_TYPE_AUD表示音频，第二个参数是静音开关。
+     
+```TypeScript
 /**
  * Video muted
  * @param isMuted
@@ -263,27 +221,26 @@ async videoMuted(isMuted: boolean): Promise<void> {
   }
 }
 ```
- 
-
-
+  
 
  
- 
+  
 []()[]()
 #### 循环播放
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 本功能可以用于在视频播放结束后自动将播放器重置至初始状态，使用户能够立即重新开始播放视频内容，实现无缝循环观看体验。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 在视频prepared状态下，设置视频播放器AVPlayer[属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#属性)下loop的值为true，实现视频循环播放。
-```typescript
+ 
+```TypeScript
 // Callback function for state machine changes
 this.avPlayer.on('stateChange', async (state) => {
   if (!this.avPlayer) {
@@ -301,12 +258,11 @@ this.avPlayer.on('stateChange', async (state) => {
 });
 ```
  
- 
- 
+  
 []()[]()
 #### 窗口缩放模式设置
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
@@ -315,32 +271,34 @@ this.avPlayer.on('stateChange', async (state) => {
 点击按钮即可弹出设置弹窗，可选择"拉伸至与窗口等大"模式，视频拉伸至与窗口等大，适合需要充分利用显示区域且对比例变化不敏感的场景；选择"缩放至最短边填满窗口"模式，视频将保持原始宽高比并以最短边为基准进行缩放，适合需要保持画面比例不变的场景。
  
 图1 拉伸至与窗口等大模式
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BZa22SPxRqqpJscjJtqrSg/zh-cn_image_0000002807107068.gif)
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/upxYkcjoRDWPr_zO-BfC5Q/zh-cn_image_0000002810605392.gif)
  
 图2 缩放至最短边填满窗口
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/I5s_puijSwKTq1lWUxMQkg/zh-cn_image_0000002835386817.gif)
  
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/-ud5Vbm7SY6sNsmHN8RVLw/zh-cn_image_0000002810445414.gif)
  
+  
 []()[]()
 #### [h2]实现原理
 
-通过设置视频播放器AVPlayer的[videoScaleType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#videoscaletype9)属性值，实现窗口缩放模式的切换。由于VIDEO_SCALE_TYPE_SCALED_ASPECT（缩放至长边填满窗口）属性值从APIversion20开始才支持在元服务中使用，因此在这之前的版本中可根据屏幕大小为视频设置固定宽高来实现。
+通过设置视频播放器AVPlayer的[VideoScaleType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#videoscaletype9)属性值，实现窗口缩放模式的切换。由于VIDEO_SCALE_TYPE_SCALED_ASPECT（缩放至长边填满窗口）属性值从APIversion20开始才支持在元服务中使用，因此在这之前的版本中可根据屏幕大小为视频设置固定宽高来实现。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mkFo8zutRWuNSHLizJVrwA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/_9Utii1QQxObdZggYLnZ2w/note_3.0-zh-cn.png) 
+ 
+在未设置视频固定宽高的情况下，即未设置XComponent的height和width为固定值时，设置AVPlayer的VideoScaleType属性值才能生效。
+  
 
-在未设置视频固定宽高的情况下，即未设置XComponent的height和width为固定值时，设置AVPlayer的videoScaleType属性值才能生效。
  
-
- 
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 可选择拉伸至与窗口等大/缩放至最短边填满窗口模式，选择后调用封装的videoScaleFit()/videoScaleFitCrop()方法。
-
-
-```typescript
+- 
+可选择拉伸至与窗口等大/缩放至最短边填满窗口模式，选择后调用封装的videoScaleFit()/videoScaleFitCrop()方法。
+     
+```TypeScript
 List() {
   ForEach(this.scaleList, (item: Resource, index) => {
     ListItem() {
@@ -376,14 +334,12 @@ List() {
   })
 }
 ```
- 
+  
 
-
-
-- videoScaleFit()/videoScaleFitCrop()方法内设置视频播放器AVPlayer的[videoScaleType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#videoscaletype9)属性值。VIDEO_SCALE_TYPE_FIT表示拉伸至与窗口等大；VIDEO_SCALE_TYPE_FIT_CROP表示缩放至最短边填满窗口。
-
-
-```typescript
+- 
+videoScaleFit()/videoScaleFitCrop()方法内设置视频播放器AVPlayer的[VideoScaleType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#videoscaletype9)属性值。VIDEO_SCALE_TYPE_FIT表示拉伸至与窗口等大；VIDEO_SCALE_TYPE_FIT_CROP表示缩放至最短边填满窗口。
+     
+```TypeScript
 /**
  * Set window scale mode
  */
@@ -409,38 +365,36 @@ videoScaleFitCrop(): void {
   }
 }
 ```
- 
-
-
+  
 
  
- 
+  
 []()[]()
 #### 点击按钮选择倍速
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 通过点击按钮选择预设倍速实现倍速设置，为用户提供灵活的视频播放速率控制。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/DyUnQX90SaKC7CzcRg30GQ/zh-cn_image_0000002806947162.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/zd5TzlPMQp6woCiLWa1b2Q/zh-cn_image_0000002838605311.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 根据选择的倍速调用视频播放器AVPlayer的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)方法设置对应值，实现视频播放倍速设置。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 可选择1.0X、1.25X、1.75X、2.0X，选择后调用对应的设置倍速方法。
-
-
-```typescript
+- 
+可选择1.0X、1.25X、1.75X、2.0X，选择后调用对应的设置倍速方法。
+     
+```TypeScript
   ForEach(this.speedList, (item: Resource, index) => {
     ListItem() {
       Column() {
@@ -481,14 +435,12 @@ videoScaleFitCrop(): void {
   }, (item: Resource, index) => index + '_' + JSON.stringify(item))
 }
 ```
- 
+  
 
-
-
-- 设置倍速方法内调用视频播放器AVPlayer的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)方法实现设置倍速。
-
-
-```typescript
+- 
+设置倍速方法内调用视频播放器AVPlayer的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)方法实现设置倍速。
+     
+```TypeScript
 videoSpeed(speed: number): void {
   if (this.avPlayer) {
     try {
@@ -500,36 +452,34 @@ videoSpeed(speed: number): void {
   }
 }
 ```
- 
-
-
+  
 
  
- 
+  
 []()[]()
 #### 长按手势调节倍速
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 通过长按手势实现长按屏幕时2倍速播放，长按结束时恢复1倍速播放。
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
 通过为元素绑定长按手势[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)事件，在长按手势开始时调用视频播放器AVPlayer的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)方法设置值为media.[PlaybackSpeed](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-e#playbackspeed8).SPEED_FORWARD_2_00_X，实现长按时2倍速播放；长按结束后调用视频播放器AVPlayer的setSpeed()方法设置值为media.PlaybackSpeed.SPEED_FORWARD_1_00_X，恢复播放速度为1倍速。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
 
-- 为元素绑定长按手势[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)事件，并调用封装的videoSpeed()方法，长按手势开始时传递参数为media.PlaybackSpeed.SPEED_FORWARD_2_00_X，设置播放速度为2倍速；长按手势结束时传递参数为media.PlaybackSpeed.SPEED_FORWARD_1_00_X，恢复播放速度为1倍速。
-
-
-```typescript
+- 
+为元素绑定长按手势[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-longpressgesture)事件，并调用封装的videoSpeed()方法，长按手势开始时传递参数为media.PlaybackSpeed.SPEED_FORWARD_2_00_X，设置播放速度为2倍速；长按手势结束时传递参数为media.PlaybackSpeed.SPEED_FORWARD_1_00_X，恢复播放速度为1倍速。
+     
+```TypeScript
 .gesture(
   LongPressGesture({ repeat: true })
     .onAction(() => {
@@ -542,14 +492,12 @@ videoSpeed(speed: number): void {
     })
 )
 ```
- 
+  
 
-
-
-- 设置倍速方法内调用视频播放器AVPlayer的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)方法实现设置倍速。
-
-
-```typescript
+- 
+设置倍速方法内调用视频播放器AVPlayer的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#setspeed9)方法实现设置倍速。
+     
+```TypeScript
 videoSpeed(speed: number): void {
   if (this.avPlayer) {
     try {
@@ -561,39 +509,36 @@ videoSpeed(speed: number): void {
   }
 }
 ```
- 
-
-
+  
 
  
- 
+  
 []()[]()
 #### 音量设置
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 滑动调节音量是一项非常实用的功能，它允许用户在不离开视频播放界面的情况下快速调整音量，以获得更好的观看体验。该功能位于窗口左侧，通过上下滑动手势即可调整音量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/D6NfVvoaQ8SloyM_LnimFg/zh-cn_image_0000002807107082.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/g5fkdz-FQKOZvJJE_XRYow/zh-cn_image_0000002838725317.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
-用[音量面板](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avvolumepanel)显示系统音量面板，为元素绑定[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)滑动手势事件，设置滑动方向为竖直方向，当手势在移动时，上滑增加音量，下滑减少音量，实现控制系统音量功能。
+用[AVVolumePanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avvolumepanel#avvolumepanel)组件显示系统音量面板，为元素绑定[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)滑动手势事件，设置滑动方向为竖直方向，当手势在移动时，上滑增加音量，下滑减少音量，实现控制系统音量功能。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
- 
 
-- 添加[音量面板](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avvolumepanel)显示系统音量面板。
-
-
-```typescript
+- 
+添加[AVVolumePanel](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ohos-multimedia-avvolumepanel#avvolumepanel)组件显示系统音量面板。
+     
+```TypeScript
 import { AVVolumePanel } from '@kit.AudioKit';
 
 @Component
@@ -619,14 +564,12 @@ export struct SetVolume {
   }
 }
 ```
- 
+  
 
-
-
-- 为元素绑定[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)滑动手势事件，并根据手势滑动距离计算音量值volume。
-
-
-```typescript
+- 
+为元素绑定[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)滑动手势事件，并根据手势滑动距离计算音量值volume。
+     
+```TypeScript
 .gesture(
   PanGesture({ direction: PanDirection.Vertical })
     .onActionStart(() => {
@@ -643,23 +586,22 @@ export struct SetVolume {
     })
 )
 ```
- 
-
-
+  
 
  
+  
 []()[]()
 #### 字幕挂载与切换
 
- 
+  
 []()[]()
 #### [h2]场景描述
 
 在视频播放前，用户可设置外挂字幕文件，字幕将精准同步显示于视频画面下方，并可以通过按钮切换字幕语言，提升观看体验。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Wqh8Ej8FQrW4Z9enRjI3Jg/zh-cn_image_0000002835386813.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/cZ55FmLOS4iKCgvb0dWhxA/zh-cn_image_0000002810605394.gif)
  
- 
+  
 []()[]()
 #### [h2]实现原理
 
@@ -667,16 +609,15 @@ export struct SetVolume {
  
 切换字幕语言需依据所选语言加载相应的字幕资源，然后调用AVPlayer的[reset()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#reset9-1)方法重置播放器并重新初始化。
  
- 
+  
 []()[]()
 #### [h2]开发步骤
 
- 
 
-- 使用AVPlayer实例的[addSubtitleFromFd()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#addsubtitlefromfd12)方法为视频添加外挂字幕资源。
-
-
-```typescript
+- 
+使用AVPlayer实例的[addSubtitleFromFd()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#addsubtitlefromfd12)方法为视频添加外挂字幕资源。
+     
+```TypeScript
 if (this.curSource.caption) {
   let fileDescriptorSub = await this.context.resourceManager.getRawFd(this.curSource.caption);
   this.avPlayer.addSubtitleFromFd(fileDescriptorSub.fd, fileDescriptorSub.offset, fileDescriptorSub.length)
@@ -686,14 +627,12 @@ if (this.curSource.caption) {
     });
 }
 ```
- 
+  
 
-
-
-- 通过AVPlayer的[on('subtitleUpdate')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onsubtitleupdate12)方法订阅获取外挂字幕事件，当有外挂字幕时，会通过订阅的回调方法通知用户。用户只能订阅一个外挂字幕事件的回调方法，若用户重复订阅，则以最后一次订阅的回调接口为准。回调中可以获取字幕文本、当前时间等信息，从而可以通过状态变量刷新Text组件显示的内容。
-
-
-```typescript
+- 
+通过AVPlayer的[on('subtitleUpdate')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#onsubtitleupdate12)方法订阅获取外挂字幕事件，当有外挂字幕时，会通过订阅的回调方法通知用户。用户只能订阅一个外挂字幕事件的回调方法，若用户重复订阅，则以最后一次订阅的回调接口为准。回调中可以获取字幕文本、当前时间等信息，从而可以通过状态变量刷新Text组件显示的内容。
+     
+```TypeScript
 this.avPlayer.on('subtitleUpdate', (info: media.SubtitleInfo) => {
   if (info) {
     let text = (!info.text) ? '' : info.text;
@@ -704,14 +643,12 @@ this.avPlayer.on('subtitleUpdate', (info: media.SubtitleInfo) => {
   }
 });
 ```
- 
+  
 
-
-
-- 使用状态变量刷新[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件的内容，并通过修改Text属性调整字幕字体格式。
-
-
-```typescript
+- 
+使用状态变量刷新[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件的内容，并通过修改Text属性调整字幕字体格式。
+     
+```TypeScript
 Stack({ alignContent: Alignment.Center }) {
   Text(this.avPlayerController.currentCaption)
     .fontColor(Color.White)
@@ -722,14 +659,12 @@ Stack({ alignContent: Alignment.Center }) {
 .position({ x: $r('app.float.size_zero'), y: $r('app.float.size_216') })
 .zIndex(1)
 ```
- 
+  
 
-
-
-- 根据所选语言切换对应字幕资源，并调用AVPlayer的[reset()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#reset9-1)方法重置播放器并重新初始化。
-
-
-```screen
+- 
+根据所选语言切换对应字幕资源，并调用AVPlayer的[reset()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer#reset9-1)方法重置播放器并重新初始化。
+     
+```TypeScript
 async languageChange(languageSelect: number = 0): Promise<void> {
   if (this.avPlayer) {
     try {
@@ -746,11 +681,10 @@ async languageChange(languageSelect: number = 0): Promise<void> {
   }
 }
 ```
- 
-
-
+  
 
  
+  
 []()[]()
 #### 示例代码
 

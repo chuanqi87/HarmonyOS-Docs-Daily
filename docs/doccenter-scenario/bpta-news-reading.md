@@ -7,7 +7,7 @@
  
  
  
-- [首页信息流体验优化](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-news_homepage)
+- [首页信息流体验优化](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-news-homepage)
  
  
 - [阅读器翻页](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-reader-page-flip)

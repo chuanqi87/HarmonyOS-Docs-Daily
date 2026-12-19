@@ -123,4 +123,4 @@ hilog | grep usage
  
 执行效果示意如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/y21HIt37S7mkft_iDx6ioA/zh-cn_image_0000002806948238.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mOusrcDgRmyGBuBswk_1gA/zh-cn_image_0000002810551498.png)

@@ -1,7 +1,7 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-carousel-graphic-works)
 
 []()[]()  
-# 使用Swiper组件实现轮播图  
+# 使用Swiper组件实现轮播图
  
 
 []()[]()
@@ -11,9 +11,9 @@
  
 本文将通过以下两个场景介绍如何使用Swiper组件实现不同的轮播效果。
  
-[使用Swiper实现图文作品合集](#section1461474222812)：图文作品合集由图片和文字组合而成，通过Swiper组件来动态展示图片，实现图片的轮播效果。
+[使用Swiper实现图文作品合集](#使用swiper实现图文作品合集)：图文作品合集由图片和文字组合而成，通过Swiper组件来动态展示图片，实现图片的轮播效果。
  
-[实现轮播图片叠加效果](#section45251227153219)：轮播图的叠加效果（多层轮播图视觉叠加）可以创造独特的视觉层次和交互体验。
+[实现轮播图片叠加效果](#实现轮播图的叠加效果)：轮播图的叠加效果（多层轮播图视觉叠加）可以创造独特的视觉层次和交互体验。
  
  
 []()[]()
@@ -25,16 +25,20 @@
 
 在一些短视频平台上，经常能看到由图片和文字组合而成的作品集。这些作品集通常由多张图片构成，支持自动轮播或手动切换。
  
+
+- 
+当作品自动播放时，图片会每隔几秒自动切换到下一张，且下方的进度条进度与每张图片的停留时间相匹配。
  
 
-- 当作品自动播放时，图片会每隔几秒自动切换到下一张，且下方的进度条进度与每张图片的停留时间相匹配。
-
-- 当用户主动触发播放操作时，下方进度条会跟着图片的滑动切换而改变成未完成状态或已完成状态。
+- 
+当用户主动触发播放操作时，下方进度条会跟着图片的滑动切换而改变成未完成状态或已完成状态。
+ 
 
  
 效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/2vQtAp-FT7u-q4u4YgLa2Q/zh-cn_image_0000002807108338.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/NvnTU14TSeCwZhKNQMHZyA/zh-cn_image_0000002811006852.gif)
+ 
  
 []()[]()
 #### [h2]实现原理
@@ -44,23 +48,37 @@
 图片区域需要使用[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)组件来实现。将图片合集的数据传入Swiper组件后，需要对Swiper组件设置一些属性，来完成图片自动轮播效果。
  
 
-- 通过设置[loop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#loop)属性控制是否循环播放，该属性默认值为true。当loop为true时，在显示第一页或最后一页时，可以继续往前切换到前一页或者往后切换到后一页。如果loop为false，则在第一页或最后一页时，无法继续向前或者向后切换页面。
+- 
+通过设置[loop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#loop)属性控制是否循环播放，该属性默认值为true。当loop为true时，在显示第一页或最后一页时，可以继续往前切换到前一页或者往后切换到后一页。如果loop为false，则在第一页或最后一页时，无法继续向前或者向后切换页面。
+ 
 
-- 通过设置[autoPlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#autoplay)属性，控制是否自动轮播子组件，该属性默认值为false。autoPlay为true时，会自动切换播放子组件。
+- 
+通过设置[autoPlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#autoplay)属性，控制是否自动轮播子组件，该属性默认值为false。autoPlay为true时，会自动切换播放子组件。
+ 
 
-- 通过设置[interval](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#interval)属性，控制子组件与子组件之间的播放间隔。interval属性默认值为3000，单位毫秒。
+- 
+通过设置[interval](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#interval)属性，控制子组件与子组件之间的播放间隔。interval属性默认值为3000，单位毫秒。
+ 
 
-- 通过设置[indicator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#indicator)属性为false，来关闭Swiper组件自带的导航点指示器样式。
+- 
+通过设置[indicator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#indicator)属性为false，来关闭Swiper组件自带的导航点指示器样式。
+ 
 
  
 底部导航点（进度条）有三种样式：未完成状态的样式、已完成状态的样式和正在进行进度增长的样式。
  
 
-- 进度条布局：开发者可以使用[层叠布局 (Stack)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-stack-layout)，配合Row容器来实现进度条的布局。
+- 
+进度条布局：开发者可以使用[层叠布局（Stack）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-stack-layout)，配合Row容器来实现进度条的布局。
+ 
 
-- 图文播放时间与进度条匹配：要实现进度条缓慢增长至完成状态且用时与图片播放时间相匹配的效果，可以给Row容器组件添加[属性动画 (animation)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-animatorproperty)，设置duration（动画持续时间）与图片播放时间匹配即可。
+- 
+图文播放时间与进度条匹配：要实现进度条缓慢增长至完成状态且用时与图片播放时间相匹配的效果，可以给Row容器组件添加[属性动画（animation）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-animatorproperty)，设置duration（动画持续时间）与图片播放时间匹配即可。
+ 
 
-- 进度条状态切换：通过比较当前图片的currentIndex与进度条的index，当currentIndex大于index时，应将进度条样式设置为已完成状态；反之，则设置为未完成状态。可以通过将进度条的背景颜色设置为Color.White或Color.Grey来实现这两种状态的切换。
+- 
+进度条状态切换：通过比较当前图片的currentIndex与进度条的index，当currentIndex大于index时，应将进度条样式设置为已完成状态；反之，则设置为未完成状态。可以通过将进度条的背景颜色设置为Color.White或Color.Grey来实现这两种状态的切换。
+ 
 
  
  
@@ -68,9 +86,9 @@
 #### [h2]开发步骤
 
 
-- 为Swiper组件设置[loop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#loop)、[autoPlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#autoplay)、[interval](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#interval)和[indicator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#indicator)属性。在手指未滑动的情况下，图片每3秒会进行一次切换，并且自动进行轮播。
-
-
+- 
+为Swiper组件设置[loop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#loop)、[autoPlay](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#autoplay)、[interval](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#interval)和[indicator](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#indicator)属性。在手指未滑动的情况下，图片每3秒会进行一次切换，并且自动进行轮播。
+ 
 ```screen
 Swiper(this.swiperController) {
   LazyForEach(this.data, (item: PhotoData, index: number) => {
@@ -87,15 +105,13 @@ Swiper(this.swiperController) {
  
 示意效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/S0b8rs2KRU2JI3XbnQQLxw/zh-cn_image_0000002835548071.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/7I6yvyB-QgyZBjh_4Vvflw/zh-cn_image_0000002839126747.gif)
  
 
-
-
-- 创建进度条自定义组件progressComponent。代码中，this.progressData为图片集合的数组，this.currentIndex为当前播放的图片在图片集合数组中的索引，index为进度条对应的图片在图片集合数组中的索引。当this.currentIndex > index时，表示图片集合数组中索引0-index的进度条都是已完成状态。
-
-
-```typescript
+- 
+创建进度条自定义组件progressComponent。代码中，this.progressData为图片集合的数组，this.currentIndex为当前播放的图片在图片集合数组中的索引，index为进度条对应的图片在图片集合数组中的索引。当this.currentIndex > index时，表示图片集合数组中索引0-index的进度条都是已完成状态。
+ 
+```screen
 @Builder
 progressComponent() {
   Row({ space: 5 }) {
@@ -128,14 +144,12 @@ progressComponent() {
  
 示意效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/slqSazblS4Ox5VTdwB90VA/zh-cn_image_0000002835548069.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-jHYD_25SRSIUEFlIOqaOw/zh-cn_image_0000002811166838.gif)
  
 
-
-
-- 设置autoPlay属性为.autoPlay(this.slide ? false : true)，滑动切换图片后，关闭自动轮播与循环轮播。此时，开发者需要给Swiper组件添加[onGestureSwipe](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#ongestureswipe10)事件，来判断页面是否跟手滑动。其中slide为布尔值，用来判断页面是否跟手滑动。默认值为false，当页面跟手滑动时，slide的值为true。当进行滑动切换时，autoPlay、loop属性的取值为false，即关闭自动轮播与循环播放功能。若想实现滑动图片后仍自动循环轮播，直接去掉slide相关代码片段即可。
-
-
+- 
+设置autoPlay属性为.autoPlay(this.slide ? false : true)，滑动切换图片后，关闭自动轮播与循环轮播。此时，开发者需要给Swiper组件添加[onGestureSwipe](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper#ongestureswipe10)事件，来判断页面是否跟手滑动。其中slide为布尔值，用来判断页面是否跟手滑动。默认值为false，当页面跟手滑动时，slide的值为true。当进行滑动切换时，autoPlay、loop属性的取值为false，即关闭自动轮播与循环播放功能。若想实现滑动图片后仍自动循环轮播，直接去掉slide相关代码片段即可。
+ 
 ```screen
 Swiper(this.swiperController) {
   // ...
@@ -150,15 +164,13 @@ Swiper(this.swiperController) {
  
 示意效果如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/YARwylvxRGqnwnYuXcYMng/zh-cn_image_0000002807108336.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/oa7iG_LmRQKOXok7dZludw/zh-cn_image_0000002811006852.gif)
  
 
-
-
-- 适配折叠屏，在aboutToAppear生命周期函数中获取设备是否可折叠，并且同时获取折叠状态，通过设备类型以及折叠状态设置Swiper的宽高值。同时绑定change回调事件，当页面变化时，触发回调实时刷新折叠状态值。
-
-
-```typescript
+- 
+适配折叠屏，在aboutToAppear生命周期函数中获取设备是否可折叠，并且同时获取折叠状态，通过设备类型以及折叠状态设置Swiper的宽高值。同时绑定change回调事件，当页面变化时，触发回调实时刷新折叠状态值。
+ 
+```screen
 aboutToAppear(): void {
   try {
     this.isFoldable = display.isFoldable();
@@ -193,8 +205,6 @@ aboutToAppear(): void {
 当折叠状态取值为2时，表示当前折叠状态为折叠。
  
 
-
-
  
  
 []()[]()
@@ -208,20 +218,26 @@ aboutToAppear(): void {
  
 效果如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/2KO_EzbvSZmm2xV5Nu_jbg/zh-cn_image_0000002835388091.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/SLclIV7vRESHVlWLbV0cgg/zh-cn_image_0000002839206759.gif)
  
  
 []()[]()
 #### [h2]实现原理
 
-使用[层叠布局 (Stack)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-stack-layout)可以实现图片的叠加，结合滑动手势来实现图片的切换，并通过[animateTo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)添加相应的切换动画。通过给图片添加以下属性来实现。
+使用[层叠布局（Stack）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-stack-layout)可以实现图片的叠加，结合滑动手势来实现图片的切换，并通过[animateTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uicontext#animateto)添加相应的切换动画。通过给图片添加以下属性来实现。
  
 
-- [zIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-z-order#zindex)属性来设置组件的堆叠顺序，Index值越大，显示层级越高，即zIndex值大的组件会覆盖在zIndex值小的组件上方。
+- 
+[zIndex](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-z-order#zindex)属性来设置组件的堆叠顺序，Index值越大，显示层级越高，即zIndex值大的组件会覆盖在zIndex值小的组件上方。
+ 
 
-- [visibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-visibility#visibility)属性来控制显示或隐藏，值为Visibility.Hidden时，表示隐藏，但参与布局进行占位；值为Visibility.Visible时，表示显示；值为Visibility.None时，表示隐藏，但不参与布局，不进行占位。
+- 
+[visibility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-visibility#visibility)属性来控制显示或隐藏，值为Visibility.Hidden时，表示隐藏，但参与布局进行占位；值为Visibility.Visible时，表示显示；值为Visibility.None时，表示隐藏，但不参与布局，不进行占位。
+ 
 
-- [scale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#scale)属性来控制是否缩放，可以分别设置X轴、Y轴、Z轴的缩放比例，默认值为1。
+- 
+[scale](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#scale)属性来控制是否缩放，可以分别设置X轴、Y轴、Z轴的缩放比例，默认值为1。
+ 
 
  
  
@@ -229,10 +245,10 @@ aboutToAppear(): void {
 #### [h2]开发步骤
 
 
-- 使用Stack组件将图片进行层叠布局，并给其设置zIndex、visibility、scale等属性。
-
-
-```typescript
+- 
+使用Stack组件将图片进行层叠布局，并给其设置zIndex、visibility、scale等属性。
+ 
+```TypeScript
 Stack({ alignContent: Alignment.Start }) {
   ForEach(this.data, (item: string, index: number) => {
     Column() {
@@ -256,12 +272,10 @@ Stack({ alignContent: Alignment.Start }) {
 ```
  
 
-
-
-- 在Stack上监听左右滑动手势，在手势的回调里面进行图片的动效切换。
-
-
-```typescript
+- 
+在Stack上监听左右滑动手势，在手势的回调里面进行图片的动效切换。
+ 
+```TypeScript
 .gesture(
   PanGesture(this.panOption)
     .onActionStart((event: GestureEvent) => {
@@ -291,11 +305,11 @@ Stack({ alignContent: Alignment.Start }) {
 
       // The animation effect of three layers of cards
       let index2 = this.currentIndexArray[PageIndex.THRIDPAGE];
-      this.changeSubPageWhenUpdate(index1, PageIndex.THRIDPAGE, distanceScl, true, true);
+      this.changeSubPageWhenUpdate(index2, PageIndex.THRIDPAGE, distanceScl, true, true);
 
       // The animation effect of four layers of cards
       let index3 = this.currentIndexArray[PageIndex.FOURTHPAGE];
-      this.changeSubPageWhenUpdate(index1, PageIndex.FOURTHPAGE, distanceScl, false, true);
+      this.changeSubPageWhenUpdate(index3, PageIndex.FOURTHPAGE, distanceScl, false, true);
     })
     .onActionEnd((event: GestureEvent) => { // Lift your finger
       if (!event) {
@@ -329,8 +343,6 @@ Stack({ alignContent: Alignment.Start }) {
 )
 ```
  
-
-
 
  
  
@@ -405,7 +417,7 @@ struct MySwiper {
 
 父组件有机制可以干预子组件的手势响应，可以通过手势拦截增强能力解决手势冲突，在回调onGestureRecognizerJudgeBegin()中进行滑动手势判断，处理对应业务逻辑。
  
-```typescript
+```screen
 @Component
 struct MySwiper {
   @State swiperIndex: number = 0;

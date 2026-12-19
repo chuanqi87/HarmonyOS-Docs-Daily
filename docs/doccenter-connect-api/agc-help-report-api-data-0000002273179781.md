@@ -25,4 +25,16 @@
 - [LeakFilters](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-leakfilters-0000002784850563)
  
  
+- [OpenFilters](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-openfilters-0000002807302218)
+ 
+ 
+- [ResData](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-resdata-0000002807142298)
+ 
+ 
+- [ClusterData](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-clusterdata-0000002807143326)
+ 
+ 
+- [DetailData](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-detaildata-0000002835582983)
+ 
+ 
 - [SeriesItem](https://developer.huawei.com/consumer/cn/doc/doccenter-connect-api/agc-help-report-api-data-seriesitem-0000002784770751)

@@ -1,9 +1,9 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/multi-short-video-app)
 
 []()[]()  
-# 多设备短视频界面  
+# 多设备短视频界面
  
-
+ 
 []()[]()
 #### 概述
 
@@ -13,57 +13,70 @@
  
 当前应用已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和手表。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ZPbFo5-HS7-ZLPGHWWg-NA/note_3.0-zh-cn.png) 
-
-在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ECrcwIOnSXS22Yy8in76Nw/note_3.0-zh-cn.png) 
  
+在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)相关知识。
+  
 
  
 下文将从UX设计、工程管理和页面开发三个角度，详细介绍短视频应用在实际开发中的最佳实践，为开发者提供可参考落地的思路。
  
 
-- [UX设计](#section17797105112306)：介绍短视频应用的交互逻辑和通用设计要点，供同类短视频应用开发者直接参考。
+- 
+[UX设计](#ux设计)：介绍短视频应用的交互逻辑和通用设计要点，供同类短视频应用开发者直接参考
+  
 
-- [工程管理](#section189781175313)：推荐“一多”应用采用分层架构，通过清晰的目录结构组织工程，明确各层逻辑。同时，介绍短视频应用适用的架构配置。
+- 
+[工程管理](#工程管理)：推荐“一多”应用采用分层架构，通过清晰的目录结构组织工程，明确各层逻辑。同时，介绍短视频应用适用的架构配置。
+  
 
-- [移动端页面](#section7318163817529)、[电脑端页面](#section1415242321718)、[智慧屏页面](#section67231377369)和[智能穿戴页面](#section259716292206)：遵循实际应用开发流程，以页面为基本单元，详细讲解各页面在窗口适配、页面开发、交互开发及功能开发方面的设计思路与实现方法。
+- 
+[移动端页面](#移动端页面)、[电脑端页面](#电脑端页面)、[智慧屏页面](#智慧屏页面)和[智能穿戴页面](#智能穿戴页面)：遵循实际应用开发流程，以页面为基本单元，详细讲解各页面在窗口适配、页面开发、交互开发及功能开发方面的设计思路与实现方法。
+  
 
  
- 
+  
 []()[]()
 #### UX设计
 
 短视频应用的UX设计可参考影音娱乐类多设备响应式设计指南的[短视频](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/responsive-design-examples1-0000001957369849#section286164710457)章节，设计参考图如下所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Quc4QfaZSOugAsY-v1ZDIg/zh-cn_image_0000002835386553.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/uBBXmZoORy2QOmi-xESgeg/zh-cn_image_0000002810491814.png)
  
- 
+  
 []()[]()
 #### 工程管理
 
 考虑到“一多”工程代码的复用性和可维护性，推荐开发者采用分层架构组织代码工程。分层架构将项目工程划分为产品定制层（products）、基础特性层（features）和公共能力层（common）三个层级，各层级权责清晰、职责明确，为开发者提供了一套清晰、高效且可扩展的设计架构。关于分层架构的具体设计细节，可参考[分层架构设计](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-layered-architecture-design)相关文档。
  
- 
+  
 []()[]()
 #### [h2]创建工程
 
 建议开发者参考[多设备工程部署与发布](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-ide)相关内容，掌握分层架构工程的创建与配置方法，创建模板项目工程。根据短视频应用的开发需求进行针对性修改，确保工程架构贴合实际业务需求。
  
- 
+  
 []()[]()
 #### [h2]工程结构
 
 短视频应用采用分层推荐架构，将代码工程按products、features、common三个层级组织。各层级设计如下：
  
 
-- products层：短视频应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和手表。由于手表、电脑及智慧屏设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“wearable”、“pc”及“tv”的HAP包，分别作为手表、电脑及智慧屏设备的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可通过“一多”[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建一个名称为“default”的HAP包作为这些设备的应用入口。
+- 
+products层：短视频应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和手表。由于手表、电脑及智慧屏设备的界面布局与其他设备差异较大，因此在products层单独创建名称为“wearable”、“pc”及“tv”的HAP包，分别作为手表、电脑及智慧屏设备的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可通过“一多”[自适应布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout)进行适配，因此在products层创建一个名称为“default”的HAP包作为这些设备的应用入口。
+  
 
-- features层：短视频应用包含三个核心业务模块，分别为视频播放页（adaptive_video）、评论区（comment）和个人主页（individual）。在features层中，为各业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相互独立，无依赖关系，便于后续维护与迭代。
+- 
+features层：短视频应用包含三个核心业务模块，分别为视频播放页（adaptive_video）、评论区（comment）和个人主页（individual）。在features层中，为各业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相互独立，无依赖关系，便于后续维护与迭代。
+  
 
-- common层：为实现代码复用、减少冗余，在common层创建了一个基础（multishortvideobase）能力HAR包。该包集中存放了公共常量、断点工具、空白页组件、全局封装的导航组件、图文组件及窗口管理工具等需被多个模块共用的基础能力，供其他模块统一调用。
+- 
+common层：为实现代码复用、减少冗余，在common层创建了一个基础（multishortvideobase）能力HAR包。该包集中存放了公共常量、断点工具、空白页组件、全局封装的导航组件、图文组件及窗口管理工具等需被多个模块共用的基础能力，供其他模块统一调用。
+  
 
  
 工程结构如下：
+ 
 ```screen
 ├── common                                                 // 公共能力层
 │   └── multishortvideobase
@@ -80,9 +93,9 @@
 │               │   │   └── MSVDataModel.ets               // 公共数据模型
 │               │   └── utils
 │               │       ├── AdaptiveImmersion.ets          // 以下为沉浸式相关算法文件
-│               │       ├── ImmersionConstants.ets               
-│               │       ├── ImmersionManager.ets                 
-│               │       ├── ImmersionRules.ets                   
+│               │       ├── ImmersionConstants.ets
+│               │       ├── ImmersionManager.ets
+│               │       ├── ImmersionRules.ets
 │               │       ├── Logger.ets                     // 打印日志
 │               │       ├── WidthBreakpointType.ets        // 断点工具类
 │               │       └── WindowUtil.ets                 // 窗口工具类
@@ -117,7 +130,7 @@
 │           └── main
 │               ├── ets
 │               │   ├── components
-│               │   │   ├── Builders.ets                 
+│               │   │   ├── Builders.ets
 │               │   │   └── Individual.ets                 // 个人作品页
 │               │   ├── model
 │               │   │   └── WorksDataModel.ets             // 个人作品页数据模型
@@ -125,7 +138,7 @@
 │               │   │   ├── IndividualByRouter.ets         // 个人作品页路由
 │               │   │   └── Works.ets                      // 个人作品页作品
 │               │   └── viewmodel
-│               │       ├── IndividualTabsViewModel.ets  // 个人作品页数据
+│               │       ├── IndividualTabsViewModel.ets    // 个人作品页数据
 │               │       └── WorksViewModel.ets             // 作品数据
 │               └── resources                              // 个人作品页资源文件
 └── products                                               // 产品定制层
@@ -133,7 +146,7 @@
     │   └── src
     │       └── main
     │           ├── ets
-    │           │   ├── components           
+    │           │   ├── components
     │           │   │   ├── Builders.ets                   // 公共Builder
     │           │   │   └── SubTabsComponent.ets           // 子页签
     │           │   ├── defaultability
@@ -195,63 +208,47 @@
                 └── resources                              // 资源文件
 ```
  
- 
- 
+  
 []()[]()
 #### 移动端页面
 
 本章介绍如何在直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上利用“一多”布局能力，优化短视频应用，以实现“一套代码、多端适配”的页面层级目标。同时，阐述上述设备的窗口适配方案，以及各页面的交互与功能开发方案。
  
- 
+  
 []()[]()
 #### [h2]窗口适配
 
 
-- 窗口模式
-适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+- 
+窗口模式
  
+适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+  
 
-- 窗口方向
+- 
+窗口方向
+ 
 在HAP包的module.json5文件中[abilities标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#abilities标签)下配置orientation属性为follow_desktop，详细信息参考窗口旋转中[其他方向类型](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/window-rotation#其他方向类型)的跟随桌面旋转模式。
- 
+  
 
-- 窗口沉浸式
-根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避让以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
+- 
+窗口沉浸式
  
+根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
+  
 
  
- 
+  
 []()[]()
 #### [h2]首页
 
 短视频应用首页主要用于快速浏览推送的短视频作品，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4-5个区域，效果图如下：
- 
   
 
 
- | 
-横向（/纵向）断点
-   | 
-sm/md
-   | 
-sm/lg
-   | 
-md
-   | 
-lg
+ | 横向（/纵向）断点  | sm/md  | sm/lg  | md  | lg 
   
-  
- | 
-首页-推荐页Tab
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/uJ0h6Zh8SLeAEZbp3klD8g/zh-cn_image_0000002806946904.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/bAOpHOjPRcaKkyBwd96UeQ/zh-cn_image_0000002806946908.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/g0iXbSqXT6Kluoht__Y21Q/zh-cn_image_0000002835386563.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/iJmMHRbIRAm_yk8d9NUr0w/zh-cn_image_0000002835386571.png)
-  
+ | 首页-推荐页Tab  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/MzfroOVISzaRvVEIJywfZw/zh-cn_image_0000002810651806.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Kja7qeUQTs2w8J8T_0Qmag/zh-cn_image_0000002838651725.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/wz84pDkJRQWMHP0cy4mPTw/zh-cn_image_0000002838771749.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/3_NaenAKTWaiSmg57YlRtQ/zh-cn_image_0000002810491816.png) 
   
  
  
@@ -261,56 +258,21 @@ lg
   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-短视频播放区
-   | 
-使用响应式组件[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)内嵌三方库[adaptive_video](https://gitcode.com/openharmony-sig/hadss_adaptive/tree/master/adaptive_video)实现。在不同断点下，视频自动沉浸式播放。
-  
+ | 1  | 短视频播放区  | 使用响应式组件[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)内嵌三方库[adaptive_video](https://gitcode.com/openharmony-sig/hadss_adaptive/tree/master/adaptive_video)实现。在不同断点下，视频自动沉浸式播放。 
  
- | 
-2
-   | 
-顶部页签及搜索框
-   | 
-使用[Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)组件及[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#image-1)组件实现，图片固定在右侧，导航栏固定居中显示。
-  
+ | 2  | 顶部页签及搜索框  | 使用[Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)组件及[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#image-1)组件实现，图片固定在右侧，导航栏固定居中显示。 
  
- | 
-3
-   | 
-信息区及交互区
-   | 
-使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧头像、点赞、评论及分享交互区。
-  
+ | 3  | 信息区及交互区  | 使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧头像、点赞、评论及分享交互区。 
  
- | 
-4
-   | 
-音乐区
-   | 
-使用基础容器组件[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)及[Progress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-progress)组件实现，宽度设置100%，自动横向撑满全屏。
-  
+ | 4  | 音乐区  | 使用基础容器组件[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)及[Progress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-progress)组件实现，宽度设置100%，自动横向撑满全屏。 
  
- | 
-5
-   | 
-底部页签
-   | 
-使用[HdsTabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件实现悬浮页签同时设置barFloatingStyle属性的systemMaterialEffect实现沉浸光感材质效果。
-  
+ | 5  | 底部页签  | 使用[HdsTabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdstabs)组件实现悬浮页签同时设置barFloatingStyle属性的systemMaterialEffect实现沉浸光感材质效果。 
   
  
  
+  
 []()[]()
 #### [h2]评论页
 
@@ -318,29 +280,9 @@ lg
   
 
 
- | 
-横向（/纵向）断点
-   | 
-sm/md
-   | 
-sm/lg
-   | 
-md
-   | 
-lg
+ | 横向（/纵向）断点  | sm/md  | sm/lg  | md  | lg 
   
-  
- | 
-评论页
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/cxVwRliRSHK9_lfaVivWCQ/zh-cn_image_0000002835546539.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/nTCdrgWuRD6dQ0CksJIdyw/zh-cn_image_0000002806946892.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/sqG8jfqdQliXfaHo4bx3cw/zh-cn_image_0000002806946918.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ZOT0PIPeQICMfKYNZ07orA/zh-cn_image_0000002835546523.png)
-  
+ | 评论页  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SXh8pu9xRr-wkdZqqYl-Ew/zh-cn_image_0000002810651808.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kUISkcWESzalln2lnDceVg/zh-cn_image_0000002838651727.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/7rsZjiMtQzGKFlcaE_0Azw/zh-cn_image_0000002838771751.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/pjqnnN9TRuyQ5HDtD0w5Wg/zh-cn_image_0000002810491818.png) 
   
  
  
@@ -350,41 +292,17 @@ lg
   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-标题区
-   | 
-类直板机使用[半模态转场](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition)自带的标题区，其他类型设备使用[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件及[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#image-1)组件组合实现。
-  
+ | 1  | 标题区  | 类直板机使用[半模态转场](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-sheet-transition)自带的标题区，其他类型设备使用[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件及[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#image-1)组件组合实现。 
  
- | 
-2
-   | 
-评论区
-   | 
-使用响应式组件[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)及[Repeat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-repeat)循环渲染实现评论展示。
-  
+ | 2  | 评论区  | 使用响应式组件[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)及[Repeat](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-rendering-control-repeat)循环渲染实现评论展示。 
  
- | 
-3
-   | 
-输入区
-   | 
-使用[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件实现。通过[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性实现自适应拉伸，确保在不同断点下均横向铺满屏幕。
-  
+ | 3  | 输入区  | 使用[TextInput](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-textinput)组件实现。通过[layoutWeight](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-size#layoutweight)属性实现自适应拉伸，确保在不同断点下均横向铺满屏幕。 
   
  
  
- 
+  
 []()[]()
 #### [h2]个人作品页
 
@@ -392,102 +310,49 @@ lg
   
 
 
- | 
-横向（/纵向）断点
-   | 
-sm/md
-   | 
-sm/lg
-   | 
-md
-   | 
-lg
+ | 横向（/纵向）断点  | sm/md  | sm/lg  | md  | lg 
   
-  
- | 
-个人作品页-切换页签进入
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/a7Xa4mCLTaqkEz9L097Rlg/zh-cn_image_0000002835546545.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/zK6bt0LtTyiH0Vpkn8T0Nw/zh-cn_image_0000002807106820.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/yxghouRJRYOE4Fea3fPuPA/zh-cn_image_0000002835386545.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/0t3OkCq1SvSYF0z1UdKOww/zh-cn_image_0000002807106814.png)
-  
+ | 个人作品页-切换页签进入  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/5gwfeGUDTR2OuHl8qyKylQ/zh-cn_image_0000002810651810.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/KOfXWTdASxSDiK3EalKCqQ/zh-cn_image_0000002838651729.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/TLs_kI4VTJeDARYkT1oVpg/zh-cn_image_0000002838771753.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/tRKfogBnRIC0SL71HWbqow/zh-cn_image_0000002810491820.png) 
  
- | 
-个人作品页-点击头像进入
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/5qjWxIsYSSOYhzvnjnEfPw/zh-cn_image_0000002806946896.png)
-   | 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/h7ZvcrIxSQGSLEm0WsO8JA/zh-cn_image_0000002835386569.png)
-  
+ | 个人作品页-点击头像进入  | 同上  | 同上  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/h0GTGQr3Ryq__FJvBNkv6g/zh-cn_image_0000002810651812.png)  | ![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ftn1pK8kRaq8ET2dbkpWqQ/zh-cn_image_0000002838651731.png) 
   
  
  
 界面开发
  
 用户可通过点击头像或页签“我的”进入个人作品页。点击页签时，通过切换tabContent实现；点击头像时，在不同设备上的展示方式存在差异：类直板机采用路由跳转至新页面全窗口展示，折叠屏展开态及平板则使用[Navigation](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-navigation)侧边面板分栏展示。页面布局通过在不同断点及入口条件下控制组件显示/隐藏，实现多设备适配。具体实现方案如下表所示：
- 
   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-账号信息及交互
-   | 
-不同断点交互按钮及账号信息的展示位置不同，通过点击头像进入个人作品页显示关闭按钮，通过页签点击我的进入个人作品页显示搜索及更多按钮。
-  
+ | 1  | 账号信息及交互  | 不同断点交互按钮及账号信息的展示位置不同，通过点击头像进入个人作品页显示关闭按钮，通过页签点击我的进入个人作品页显示搜索及更多按钮。 
  
- | 
-2
-   | 
-作者简介
-   | 
-使用[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件实现作者信息的展示。
-  
+ | 2  | 作者简介  | 使用[Text](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-text)组件实现作者信息的展示。 
  
- | 
-3
-   | 
-作品区
-   | 
-使用网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)实现。通过[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#columnstemplate)属性，动态调整不同断点下的显示列数。结合[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)属性，实现视频预览图在不同断点下的自适应缩放。
-  
+ | 3  | 作品区  | 使用网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid)实现。通过[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-grid#columnstemplate)属性，动态调整不同断点下的显示列数。结合[aspectRatio](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-layout-constraints#aspectratio)属性，实现视频预览图在不同断点下的自适应缩放。 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/0yAv1Mz0T6ynvsx7pe2bfQ/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/zLNyN0bMROek6dtgJMFPvQ/note_3.0-zh-cn.png) 
+ 
 在md/lg断点下，点击头像从侧边面板分栏展示个人作品，并且不展示区域2的作者简介。
- 
+  
 
  
+  
 []()[]()
 #### 电脑端页面
 
 本章介绍如何基于现有移动端界面开发方案，实现代码逻辑与布局复用，高效完成电脑设备上短视频应用的界面开发。同时，详细阐述各页面交互开发的实现方案。
  
- 
+  
 []()[]()
 #### [h2]首页
 
 短视频应用首页主要为推荐精品短视频。根据功能设计，将应用首页相关内容划分为5个区域，效果图如下：
  
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IGz5wg6VSOqWy6oiZkmv8w/zh-cn_image_0000002807106810.png)
- 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/SU7vjmdORm-K1VJHC818uA/zh-cn_image_0000002838771755.png)
  
 界面开发
  
@@ -497,75 +362,39 @@ lg
   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-短视频播放区
-   | 
-复用移动端界面，可参考移动端[首页](#section109591922155720)界面开发章节。
-  
+ | 1  | 短视频播放区  | 复用移动端界面，可参考移动端[首页](#窗口适配)界面开发章节。 
  
- | 
-2
-   | 
-搜索框
-   | 
-使用[Search](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-search)组件固定在右侧实现搜索框。
-  
+ | 2  | 搜索框  | 使用[Search](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-search)组件固定在右侧实现搜索框。 
  
- | 
-3
-   | 
-信息区及交互区
-   | 
-使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧头像、点赞、评论及分享交互区。
-  
+ | 3  | 信息区及交互区  | 使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧头像、点赞、评论及分享交互区。 
  
- | 
-4
-   | 
-音乐区
-   | 
-使用基础容器组件[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)及[Progress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-progress)组件实现，宽度设置100%，自动横向撑满全屏。
-  
+ | 4  | 音乐区  | 使用基础容器组件[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)及[Progress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-progress)组件实现，宽度设置100%，自动横向撑满全屏。 
  
- | 
-5
-   | 
-侧边页签
-   | 
-使用[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)组件实现电脑端的侧边页签。
-  
+ | 5  | 侧边页签  | 使用[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)组件实现电脑端的侧边页签。 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Lda2QtQARLK5Ey0wN8TFBw/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/3f4vKGIcT5STDkaVJQHBWQ/note_3.0-zh-cn.png) 
+ 
 电脑端页面因导航采用侧边页签设计，需进行单独适配。评论页及个人作品页均引用features目录下的核心模块HAR包，实现多端共用相同的核心模块代码。
- 
+  
 
  
+  
 []()[]()
 #### 智慧屏页面
 
 本章介绍如何基于现有移动端界面开发方案，实现代码逻辑与布局复用，高效完成智慧屏设备上短视频应用的界面开发。同时，详细阐述各页面交互开发的实现方案。
  
- 
+  
 []()[]()
 #### [h2]首页
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
  
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/v6mzjyudSzup2iJT83QhDg/zh-cn_image_0000002806946914.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/M-U4aQaVS7SjDpCAxeK_lQ/zh-cn_image_0000002810491822.png)
  
 界面开发
  
@@ -573,67 +402,37 @@ lg
   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-短视频播放区
-   | 
-复用移动端界面，可参考移动端[首页](#section109591922155720)界面开发章节。
-  
+ | 1  | 短视频播放区  | 复用移动端界面，可参考移动端[首页](#窗口适配)界面开发章节。 
  
- | 
-2
-   | 
-顶部页签及搜索框
-   | 
-使用repeat循环渲染及[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#image-1)组件实现，搜索框固定在左侧，导航栏固定居中显示。
-  
+ | 2  | 顶部页签及搜索框  | 使用repeat循环渲染及[Image](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-image#image-1)组件实现，搜索框固定在左侧，导航栏固定居中显示。 
  
- | 
-3
-   | 
-信息区及交互区
-   | 
-使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧头像、点赞、评论及分享交互区。
-  
+ | 3  | 信息区及交互区  | 使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧头像、点赞、评论及分享交互区。 
  
- | 
-4
-   | 
-音乐区
-   | 
-使用基础容器组件[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)及[Progress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-progress)组件实现，宽度设置100%，自动横向撑满全屏。
-  
+ | 4  | 音乐区  | 使用基础容器组件[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)及[Progress](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-progress)组件实现，宽度设置100%，自动横向撑满全屏。 
   
  
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/3bEm0cs1REGWc_bclJr04A/note_3.0-zh-cn.png) 
-
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/XmEleszMSqGcBCcRCw-OlQ/note_3.0-zh-cn.png) 
+ 
 智慧屏页面仅需一级页签并悬浮于屏幕上方，因此需进行单独适配。评论页及个人作品页均引用features目录下的核心模块HAR包，以实现多端共用相同的核心模块代码。
- 
+  
 
  
+  
 []()[]()
 #### 智能穿戴页面
 
 本章介绍如何高效完成智能穿戴设备上短视频应用的界面开发。同时，详细阐述首页交互开发的实现方案。
  
- 
+  
 []()[]()
 #### [h2]首页
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
  
- 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Eg_73MPJRKK4wzhtyHjCVg/zh-cn_image_0000002835386559.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/VDIudaHgTYqJm7DcgFlNPw/zh-cn_image_0000002810651814.png)
  
 界面开发
  
@@ -641,48 +440,19 @@ lg
   
 
 
- | 
-区域编号
-   | 
-简介
-   | 
-实现方案
+ | 区域编号  | 简介  | 实现方案 
   
-  
- | 
-1
-   | 
-短视频播放区
-   | 
-复用移动端界面，可参考移动端[首页](#section109591922155720)界面开发章节。
-  
+ | 1  | 短视频播放区  | 复用移动端界面，可参考移动端[首页](#窗口适配)界面开发章节。 
  
- | 
-2
-   | 
-顶部页签
-   | 
-使用[Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)组件，导航栏固定居中显示。
-  
+ | 2  | 顶部页签  | 使用[Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)组件，导航栏固定居中显示。 
  
- | 
-3
-   | 
-信息区及交互区
-   | 
-使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧点赞及评论交互区。
-  
+ | 3  | 信息区及交互区  | 使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧点赞及评论交互区。 
  
- | 
-4
-   | 
-底部页签
-   | 
-使用[Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)组件，导航栏固定居中显示。
-  
+ | 4  | 底部页签  | 使用[Tabs](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-tabs)组件，导航栏固定居中显示。 
   
  
  
+  
 []()[]()
 #### 示例代码
 

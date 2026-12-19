@@ -21,9 +21,9 @@
  
 图形渲染的基本流程如下图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/o_t5hfqsT2mctoM4YWYusA/zh-cn_image_0000002807502508.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ZuFjzKBYQFGKQfXCZ19oEA/zh-cn_image_0000002810551760.jpg)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/SUn1MS7QSAmJASz7nOVxoQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/UJo8zNX8SwOeqD7fE49viw/note_3.0-zh-cn.png) 
  
 本文档主要适用于以下开发者：
   
@@ -41,7 +41,7 @@
 
 1. Device Memory分配与释放
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/QxfrNxCSRnCItyL5Nm8elQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ZBDIOPyVTMOMg4j4GC6eRw/note_3.0-zh-cn.png) 
  
 仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
   
@@ -53,7 +53,7 @@ vkAllocateMemory为了避免分配的内存没有真正被渲染线程使用，�
  
 根据资源需求，选择最为匹配的内存类型进行内存分配，相同类型的memory按照用户实际需求一次分配大块size用于不同类型的资源（比如index buffer、vertex buffer及uniform buffer），可以提升内存申请的效率。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/CJtdYh-fSY-zFpHa0LgvDg/zh-cn_image_0000002807782500.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bzoQm7PWQlSL9XTAMd027w/zh-cn_image_0000002810551762.jpg)
  
 
 - 
@@ -75,7 +75,7 @@ vkFreeMemory一定要与vkAllocateMemory成对使用，避免内存泄漏。
  
 2. Device Memory访问
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/655QtOniSvKeq0n18kwcog/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/RiZf8bFLS4ySzoKEZxQlUA/note_3.0-zh-cn.png) 
  
 仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
   
@@ -159,7 +159,7 @@ DEVICE_LOCAL | LAZILY_ALLOCATED类型的内存只能用于TRANSIENT_ATTACHMENT�
 []()[]()
 #### [h2]Pipeline
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Fo9X6E2YRUae06lclwQd3g/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/CbxNg7acSEigXfwKdtZ0lg/note_3.0-zh-cn.png) 
  
 仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
   
@@ -273,7 +273,7 @@ App如果需要提前使用vkCreateGraphicsPipelines进行场景预热，建议c
 []()[]()
 #### [h2]Shader编译
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/QJEWRg0mSwyd-qs5y6HJhg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/cNDEBQaiTuq-KyCA7x7HYA/note_3.0-zh-cn.png) 
  
 仅适用于[OpenGL ES](https://www.khronos.org/opengles/)。
   
@@ -865,7 +865,7 @@ Maleoon GPU上，Blend可以通过Fixed Function（硬件加速）的方式，�
 - 
 Blend mode为add、sub。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/_r-MKQcbTxWtuyWoFwxNpw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/3-uhVXRcQAm7iHRkYC3n_w/note_3.0-zh-cn.png) 
  
 仅适用于Maleoon 910 GPU。
   
@@ -915,7 +915,7 @@ App本身不需要使能blend时，如果color attachment的format是B10G11R11_U
 - 
 Blend mode为min、max。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/19X5bwbFTjW0pWIKspAwrQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/YHKNxEC1S3Gt43RxXF9sgQ/note_3.0-zh-cn.png) 
  
 仅适用于Maleoon 910 GPU。
   
@@ -951,7 +951,7 @@ App本身需要开启blend时，color attachment为以下format：
 - 
 Shader中大量使用EXT_shader_framebuffer_fetch，会影响GPU的执行效率。建议开发者识别如果是Maleoon GPU时，请关闭framebuffer fetch功能。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/RHCFCa7rSpyJAkknOfU5rA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/-klLOkzcS_61GU8X4p_iJQ/note_3.0-zh-cn.png) 
  
 
 - 
@@ -971,7 +971,7 @@ Maleoon 920及以上的GPU，在单个三角形覆盖全屏区域的场景下，
 []()[]()
 #### [h2]Transfer
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/xLM1rcDsRjG_KjYrG-hXqQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/iOc7gCJdTUKrIvFpepGD3w/note_3.0-zh-cn.png) 
  
 仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
   
@@ -1206,7 +1206,7 @@ Warp中的多个线程尽可能走同一跳转分支，如果算法中包含的�
 []()[]()
 #### [h2]Window System Integration
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/l2O0zeKKSTKLZvJuQqWfaQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/RMyVcAbsQsO49HNLZBHyJA/note_3.0-zh-cn.png) 
  
 仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
   
@@ -1472,7 +1472,7 @@ OpenGL ES
  
 通过glBindImageTexture绑定到image unit的已经被压缩的纹理，在被imageLoad/imageStore访问时，驱动侧会触发解压缩流程。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/SOH-j5MjSjulYM730mlRLA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/k77V4Z5NQEOzemVEzSELcg/note_3.0-zh-cn.png) 
  
 解压缩后的纹理在之后的渲染过程中不会被重新压缩，都是以非压缩的状态存在。
   
@@ -1502,7 +1502,7 @@ OpenGL ES
  
 1.3 三通道Texture Buffer
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/C0SRCGrUSo-KtJ1zWAC0BA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/oyvcXeI5TAGu60am1Lve3A/note_3.0-zh-cn.png) 
  
 仅适用于[OpenGL ES](https://www.khronos.org/opengles/)。
   
@@ -1524,7 +1524,7 @@ OpenGL ES
  
 2. Buffer
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/hRY0R8IGRxSR5l2IPhsLvg/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/eXLcl6U6TkqlEs-fm6IHrQ/note_3.0-zh-cn.png) 
  
 仅适用于[OpenGL ES](https://www.khronos.org/opengles/)。
   
@@ -1544,7 +1544,7 @@ OpenGL ES
 []()[]()
 #### [h2]Synchronization
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/HDRYtcD-TD6Rz2ZVh3jeBA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/nyy9dPVaRReWgI4fOK-bgQ/note_3.0-zh-cn.png) 
  
 仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
   
@@ -1590,7 +1590,7 @@ vkCmdEndRenderPass()；
  
 Job的执行顺序如下图所示，可见graphics jobs之间存在较大空隙，compute和graphics jobs为串行执行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kva8PVlESIGA2yS6LnJzhw/zh-cn_image_0000002835662501.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/D1zKmsEHRyK2dTWYqLvS5A/zh-cn_image_0000002838671697.jpg)
  
 为了避免以上情况出现，compute执行时，尽量让可以并行的graphics任务与compute同时执行。API序列如下所示：
  
@@ -1611,7 +1611,7 @@ vkCmdEndRenderPass();
  
 Job的执行顺序如下图所示，此时compute和graphics jobs可以并发执行。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/DY44h-jaR8GpISoThumqig/zh-cn_image_0000002835942503.jpg)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/LNSrh7qYSCK-l7lmYiuxOA/zh-cn_image_0000002838551683.jpg)
  
 【不推荐】
  
@@ -1633,7 +1633,7 @@ SrcStageMask中包含VK_PIPELINE_STAGE_VERTEX_* Bit。如果必须使用它们�
 []()[]()
 #### [h2]Subpass Merge
 
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/oRPc43UtQVmYTobhXo33lQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/A3qu7IIaTUSuU1CMTRydhg/note_3.0-zh-cn.png) 
  
 仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
   
@@ -1677,7 +1677,7 @@ depthstencil attachment只能有一次写操作。
 - 
 Input attachment的format不能是srgb格式。
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/RsgoKAKTSYKmCTXl1vCtrw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/UuFY8-vvSqObQC0JL5z-vA/note_3.0-zh-cn.png) 
  
 仅适用于Maleoon 910 GPU。
   

@@ -72,19 +72,19 @@ msgEl.innerHTML = 'JS execute finish.';
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/KwhDDdDNT-yOjrhaFCOP4g/zh-cn_image_0000002835942873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/aK4od-JHTMic5DIX4dp5Kg/zh-cn_image_0000002810391292.png)
  
 3. 打开后默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见98%的内存分布在Array对象中，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/KO-Q4C2wSmG236aJOK_UGg/zh-cn_image_0000002807502880.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ijSQZdw6Qee5hOhvMUhJ1Q/zh-cn_image_0000002838671233.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，大致估算每个节点的Retained size累计值，找到累计值最大的节点，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/0qV0mUFVSkOph9ijiuurBw/zh-cn_image_0000002807782872.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/YLRYFeMfTPWTKuWf15bO8g/zh-cn_image_0000002810391294.png)
  
 可见大量内存被Stack roots引用，表明当前内存分布主要集中在栈上局部变量。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WTE3zBtLQNGfEfiAgweAcw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/mwNb6WeqSNiznS22qp2nnQ/note_3.0-zh-cn.png) 
  
 Containment视图以Retained Size大小降序排序结果中，Stack roots的Retained Size为0，按照依次展开保留大小最大的节点的思路无法得到内存分布主要集中在栈上局部变量的结论。从Summary视图中能看到Array对象拥有Stack roots与DevTools console两个引用，Array对象的Retained Size不能累计给Stack roots。来自DevTools console的引用与用例本身无关，DevTools停留在JS代码断点处时，会引用断点附近的所有局部变量。
   
@@ -139,15 +139,15 @@ msgEl.innerHTML = 'JS execute finish.';
  
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5yDz8Ni8QQKwNox21N99Rw/zh-cn_image_0000002835942873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/2NFbNrzSSXyy7rwSg4N46A/zh-cn_image_0000002810391292.png)
  
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见97%的内存被bigObject占用，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/GoHGf2GETTyJUpTg86WO-Q/zh-cn_image_0000002835662873.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2ndmRs03TJaE7hIWn7sIZQ/zh-cn_image_0000002810391296.png)
  
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/QqiqC82XQ_6x0y_ihHdZuQ/zh-cn_image_0000002835942875.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/EvK-mOnWTfiJiUXMddpLBA/zh-cn_image_0000002838551221.png)
  
 可见大量内存被Micro tasks引用，表明当前内存分布集中于微任务所引用的变量。
  

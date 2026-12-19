@@ -1,51 +1,57 @@
 [官网原文](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-record-base-on-audiocapturer)
 
-[]()[]()   
+[]()[]()  
 # 基于AudioCapturer录制PCM音频（ArkTS）
-   
-    
-     []()[]()     
+ 
+ 
+[]()[]()
 #### 概述
-     
-AudioCapturer（[Interface (AudioCapturer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiocapturer)）是用于音频录制的ArkTS API，仅支持PCM格式录制。本文适用于音频录制类应用的开发，针对主流应用场景介绍如何基于AudioCapturer实现PCM音频录制功能。
-     
+
+AudioCapturer（[Interface (AudioCapturer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiocapturer)）是用于音频录制的ArkTS API，仅支持PCM格式录制。本文适用于音频录制类应用的开发，针对主流应用场景，介绍如何基于AudioCapturer实现PCM音频录制功能。
+ 
 基于AudioCapturer录制PCM音频（ArkTS）实现的功能效果如下：
-     
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/kyiqptTUQny0mEyQ15omhQ/zh-cn_image_0000002806947424.gif)
-     
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3Mstoa84QS-W6HEB-k5e4g/zh-cn_image_0000002810445408.gif)
+ 
 本文的主要内容如下：
-     
-[基本录制功能](#section20569101215108)：基于AudioCapturer录制PCM音频，包括开始录制、结束录制。
-    
-    
-     []()[]()     
+ 
+[基本录制功能](#基本录制功能)：基于AudioCapturer录制PCM音频，包括开始录制、结束录制。
+ 
+  
+[]()[]()
 #### 基本录制功能
-    
-    
-     []()[]()     
+
+  
+[]()[]()
 #### [h2]实现原理
-     
+
 AudioCapturer可以录制PCM（Pulse Code Modulation）音频数据，能够快速实现PCM的基本录制功能，支持设置静音打断和回声消除。在创建完AudioCapturer后，需要设置对应的回调函数、音频录制的参数配置，通过注册readData回调函数来获取采集数据。
-     
-      图1 AudioCapturer状态变化示意图      
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/lv5MA-SVSJ-_XDMi_sfzZA/zh-cn_image_0000002807107334.jpg)
-     
-    
-    
-     []()[]()     
+ 
+图1 AudioCapturer状态变化示意图
+ 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/wKBG37K3Q4KOqigzfN3MRw/zh-cn_image_0000002838605305.jpg)
+ 
+  
+[]()[]()
 #### [h2]开发步骤
-     
+
 1.配置音频采集参数。
-     
-      
-- 音频采集参数分为2类：音频流信息[AudioStreamInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-i#audiostreaminfo8)（主要包括采样率、通道数、采样格式、编码格式等）和音频采集器信息[AudioCapturerInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-i#audiocapturerinfo8)（音频流类型，即录制业务场景和采集器标志）。
-      
-- 将配置好的参数audioCapturerOptions（参考：[AudioCapturerOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-i#audiocaptureroptions8)）传入[audio.createAudioCapturer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-f#audiocreateaudiocapturer8)()中，以创建音频采集器实例。
-      
-- 设置readData回调函数。该回调用于系统向PCM文件中写入采集到的音频数据。其中，Options用来标记每次写入的数据在文件中偏移量和大小。
-     
-     
-```screen
+ 
+
+- 
+音频采集参数分为2类：音频流信息[AudioStreamInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-i#audiostreaminfo8)（主要包括采样率、通道数、采样格式、编码格式等）和音频采集器信息[AudioCapturerInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-i#audiocapturerinfo8)（音频流类型，即录制业务场景和采集器标志）。
+  
+
+- 
+将配置好的参数audioCapturerOptions（参考：[AudioCapturerOptions](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-i#audiocaptureroptions8)）传入[audio.createAudioCapturer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-f#audiocreateaudiocapturer8)()中，以创建音频采集器实例。
+  
+
+- 
+设置readData回调函数。该回调用于系统向PCM文件中写入采集到的音频数据。其中，Options用来标记每次写入的数据在文件中偏移量和大小。
+  
+
+ 
+```TypeScript
 async initCapturer(): Promise<void> {
   try {
     // Config AudioStreamInfo
@@ -95,10 +101,10 @@ async initCapturer(): Promise<void> {
   }
 }
 ```
-     
+ 
 2.开始音频录制。
-     
-```screen
+ 
+```TypeScript
 async startCapturer(): Promise<void> {
   try {
     if (this.capturer === undefined) {
@@ -125,10 +131,10 @@ async startCapturer(): Promise<void> {
   }
 }
 ```
-     
+ 
 3.停止音频录制。
-     
-```screen
+ 
+```TypeScript
 async stopCapturer(): Promise<void> {
   try {
     if (this.capturer === undefined) {
@@ -149,10 +155,10 @@ async stopCapturer(): Promise<void> {
   }
 }
 ```
-     
+ 
 4.取消监听事件，并释放资源。
-     
-```screen
+ 
+```TypeScript
 async releaseCapturer(): Promise<void> {
   try {
     if (this.capturer === undefined) {
@@ -175,39 +181,39 @@ async releaseCapturer(): Promise<void> {
   }
 }
 ```
-    
-    
-     []()[]()     
+ 
+  
+[]()[]()
 #### 常见问题
-    
-    
-     []()[]()     
+
+  
+[]()[]()
 #### [h2]设置静音打断模式
-     
+
 开发者在创建AudioCapturer实例时，调用[setWillMuteWhenInterrupted()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiocapturer#setwillmutewheninterrupted20)接口设置当前录制音频流是否启用静音打断模式。
-     
-```screen
+ 
+```TypeScript
 // Set if capturer want to be muted
 this.capturer.setWillMuteWhenInterrupted(true).catch((error: BusinessError) => {
   Logger.error(TAG, `setWillMuteWhenInterrupted error. message:${error.message}`);
 });
 ```
-    
-    
-     []()[]()     
+ 
+  
+[]()[]()
 #### [h2]设置回声消除
-     
+
 开发者在设置audio.AudioCapturerInfo时，将[SourceType](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#sourcetype8)值指定为SOURCE_TYPE_VOICE_COMMUNICATION或SOURCE_TYPE_LIVE即可。
-    
-    
-     []()[]()     
+ 
+  
+[]()[]()
 #### [h2]获取音频振幅
-     
+
 开发者在开发通讯软件语音录制、音乐录制等场景时，为了体现当前录制音量的大小，需要实现音频录制波形。关于音频录制波形可以参考[基于AudioRenderer和AudioCapturer实现音频波形动画](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-audio-ripple-animation)。
-    
-    
-     []()[]()     
+ 
+  
+[]()[]()
 #### 示例代码
-     
-      
+
+
 - [基于AudioCapturer录制音频(ArkTS)](https://gitcode.com/HarmonyOS_Samples/audio-capturer-record-pcm)

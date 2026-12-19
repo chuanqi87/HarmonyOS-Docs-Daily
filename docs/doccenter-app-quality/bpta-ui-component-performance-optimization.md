@@ -8,7 +8,7 @@
  
 图1 页面首次加载过程流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/0z3bW05DRtqvaMFH3fTM6g/zh-cn_image_0000002835662513.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/8SiiqK7wQ-61V__G7F1n9w/zh-cn_image_0000002810551842.png)
  
 
 - 
@@ -49,7 +49,7 @@ FrameNode节点树生成之后，根节点开始创建布局任务。该任务�
 
 图2 自定义组件生命周期流程图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/NzXLdO8sSm29EKzVO9jZBA/zh-cn_image_0000002835942515.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/t6h1bxV0QXWWriH4Y-5bYA/zh-cn_image_0000002810391836.png)
  
 如上图所示，自定义组件创建完成之后，在build函数执行之前，将先执行aboutToAppear()生命周期回调函数。此时若在该函数中执行耗时操作，将阻塞UI渲染，增加UI主线程负担。因此，应尽量避免在自定义组件的生命周期内执行高耗时操作。对于复杂计算的耗时场景，可以将计算结果进行缓存处理。对于不需要等待结果的高耗时任务，可以采用多线程处理该任务，通过并发的方式避免主线程阻塞。在aboutToAppear()生命周期函数内建议只做当前组件的初始化逻辑，其他业务逻辑可以按需提前或延后处理。假设在首页视频列表中的子组件内需要初始化创建一个复杂播放器对象，该对象的创建非常耗时。若在该组件的aboutToAppear()函数中创建该对象，当首页加载渲染时，列表内每个子组件的渲染都将等待相应的播放器对象初始化创建完成，此时页面加载将非常耗时甚至可能出现白屏。伪代码如下:
  
@@ -165,7 +165,7 @@ struct Index {
  
 可以通过[冷启动分析：Launch分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-launch-overview)工具抓取Trace，根据hiTraceMeter性能打点，查看耗时为1.956ms。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/TlyxhrY0QVi9rX8AmZUnyQ/zh-cn_image_0000002807502522.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/bzGkmPhlTOydwRCrGeHfRw/zh-cn_image_0000002810551848.png)
  
 正例
  
@@ -206,7 +206,7 @@ struct Index {
  
 可以通过[冷启动分析：Launch分析](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-launch-overview)工具抓取Trace，根据hiTraceMeter性能打点，查看耗时为0.071ms。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Oc4dsDSTSO2R0gAU5DwM8w/zh-cn_image_0000002807782514.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/gR6Ak2VUTsW6dAPqkUhXXg/zh-cn_image_0000002838671779.png)
  
 表1 耗时统计
   
@@ -272,7 +272,7 @@ Diff更新属性：当组件创建或者更新时，重新执行组件的样式�
  
 图3 表格展示头像组件界面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/JByXQ-esQkuNAdZxBXeUww/zh-cn_image_0000002835662515.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/JX07ydXARPWgjcRoo18sMQ/zh-cn_image_0000002810391828.png)
  
 使用属性方法的方式给头像组件设置属性，代码如下：
  
@@ -471,11 +471,11 @@ struct Avatar {
  
 图4 静态注册属性和动态注册属性在不同属性数量下LoadPage耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/gqrDs_0ASuq1U0o5eWWlAg/zh-cn_image_0000002835942517.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/RqWfnRCgRgO4xwlfKkhsrw/zh-cn_image_0000002810551844.png)
  
 图5 静态注册属性和动态注册属性在不同属性数量下First Frame - App Phase耗时
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/CaAkSPxPTFGIgaEcpETOdA/zh-cn_image_0000002807502524.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/fkqhS4fSSnGlr6DWIjcmuQ/zh-cn_image_0000002838671783.png)
  
 可以看到，当注册的属性个数较少时，使用动态注册的方案收益并不明显。当注册的属性个数递增时，动态注册的收益效果同步线性递增。
  
@@ -487,7 +487,7 @@ struct Avatar {
  
 图6 前后端UI组件树关系图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/mdmEFsbWS5-dj7jsgASVMA/zh-cn_image_0000002807782516.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Lk6mQuYoSp69IEGBKpHQ1Q/zh-cn_image_0000002810551840.png)
  
 
 - 
@@ -509,7 +509,7 @@ FrameNode节点树在渲染阶段生成后端渲染树进行UI渲染。
  
 因此，在应用开发时，减少自定义组件的使用，尤其是自定义组件在循环中的使用，将成倍减少FrameNode节点树上CustomNode节点数量，有效缩短页面的加载和渲染时长。当在应用中使用自定义组件时，可以优先考虑使用@Builder函数代替自定义组件，@Builder函数不会在后端FrameNode节点树上创建一个新的树节点。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/MpWBrF-pSQyPcVEunWKpSA/caution_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iDF0XeG8SUWJbbpt4E8m2A/caution_3.0-zh-cn.png) 
  
 @Builder装饰器严格禁止在其内部定义状态变量[State Variables；状态变量](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management-glossary#state-variables状态变量)或使用[自定义组件的生命周期](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle)，必须通过参数传递或者访问所属组件的状态变量完成数据交互。
   
@@ -521,7 +521,7 @@ FrameNode节点树在渲染阶段生成后端渲染树进行UI渲染。
  
 图7 卡片列表界面
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/Z3kObv7mSFyRdqfScuILlw/zh-cn_image_0000002835662517.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/rDuOFM7gT5-iRoes_4cK8A/zh-cn_image_0000002838671775.png)
  
 使用自定义组件方案，示例代码如下：
  
@@ -655,11 +655,11 @@ export struct UserCardList {
  
 图8 两种方案LoadPage标签耗时对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/YzJuX1PAR12fMLwVG64HyA/zh-cn_image_0000002835942519.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/1RjVgS41QVqEx6vgrMGTdg/zh-cn_image_0000002838671777.png)
  
 图9 两种方案UITaskSchedule标签耗时对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/_Wq3Sx9nSYun4xrjdDKSYw/zh-cn_image_0000002807502526.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_q6UGAnwRDSvrhJj5wPYig/zh-cn_image_0000002810551836.png)
  
 通过对比图可以看到，@Builder方案在页面加载和刷新UI页面（包括布局、渲染和动画）方面优于自定义组件方案。随着组件个数增加，收益也线性增加。
  

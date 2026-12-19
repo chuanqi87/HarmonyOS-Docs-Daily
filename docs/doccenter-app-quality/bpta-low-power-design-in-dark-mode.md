@@ -63,7 +63,7 @@ GPU耗电量：类似于CPU，高性能的图形任务会导致较高的GPU耗�
  
 图1 总耗电量对比（相对于正常模式）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/SWpQ_qLSRUii8009BzTrKw/zh-cn_image_0000002807502602.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/PdIJT1RVR2uX5qb_A_J5aA/zh-cn_image_0000002810551582.png)
  
   
 []()[]()
@@ -109,9 +109,9 @@ Profiler耗电量示意图如下所示，详细信息及使用可参考[性能�
  
 图2 ProfilerEnergy模块示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/DKKpPHQQS3KqBdLDapwXHw/zh-cn_image_0000002807782594.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/6EDN4w2PTJG5NsCu6es6YA/zh-cn_image_0000002810391572.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/rfZTUOicRwqPHg171IinOQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ctjhkPwlTOe2Nky8sA0V8A/note_3.0-zh-cn.png) 
  
 
 - 
@@ -197,7 +197,7 @@ HarmonyOS默认提供了电源模式的特性，主要分为以下三类：
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/oCWik7UOT32bQvXYXNJBaA/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/7U4DBOc7SpKJ6VWVim0uzw/note_3.0-zh-cn.png) 
  
 在电源管理方面，HarmonyOS采用了自动切换配置，通过更改不同的配置项来实现不同的电源模式。例如，在正常模式下，系统会自动调节屏幕旋转，以保证用户在横屏和竖屏模式下都能够获得最佳的视觉效果；而在省电模式下，系统会关闭自动调节屏幕旋转功能，以降低屏幕旋转带来的能耗。
   
@@ -291,7 +291,7 @@ export struct ArticleCardView {
  
 图3 使用省电模式前后耗电量对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/HOLBoF-uRECheE66hj69HA/zh-cn_image_0000002835662595.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/muapWJqKRva_ATeuBjE5iw/zh-cn_image_0000002838671515.png)
  
 从测试数据可以看出：
  
@@ -343,7 +343,7 @@ CPU和GPU模块的耗电量几乎没有变化。这表明在测试条件下，�
  
 图4 创建深色模式资源文件夹
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/_OFPTWS9Q0CWnNwfwD8bUg/zh-cn_image_0000002835942597.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fIbWfytLR0STnNY3dl2hZg/zh-cn_image_0000002838671513.png)
   
 
 - 
@@ -365,7 +365,7 @@ CPU和GPU模块的耗电量几乎没有变化。这表明在测试条件下，�
  
 图5 深色模式示意图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Gq91rePcQWyuRuBG0L6nTA/zh-cn_image_0000002807502604.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/iGvZBJdFTG26gdMX2xFHqA/zh-cn_image_0000002810551578.png)
  
   
 []()[]()
@@ -375,7 +375,7 @@ CPU和GPU模块的耗电量几乎没有变化。这表明在测试条件下，�
  
 图6 使用深色模式前后耗电量对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/0yaQQ70iSMqT9lz4kYdhug/zh-cn_image_0000002807782596.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/wZ1n7KPxQmG1W5UguMSZgg/zh-cn_image_0000002838671507.png)
  
 根据测试数据分析，得出以下结论：
  
@@ -502,7 +502,7 @@ export default class EntryAbility extends UIAbility {
  
 图7 省电和深色模式下停止冗余动效
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Ayxj54qgRCKNoUFH-dD7tg/zh-cn_image_0000002835662597.gif)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7_aws3JcRXS0RBM5heZwiw/zh-cn_image_0000002810551584.gif)
  
 在省电模式下，停止点赞和收藏动画，具体代码实现如下：
  
@@ -597,11 +597,11 @@ export struct ArticleCardView {
  
 图8 主动降低应用亮度前后耗电量对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/fksii2thSsqwwk2U1uwl7w/zh-cn_image_0000002835942599.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IwwCCn7iQkCPH9GIUoPd2g/zh-cn_image_0000002838551497.png)
  
 图9 去掉冗余动画前后耗电量对比
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/eMKawfP2QZSasTCU6lTr6w/zh-cn_image_0000002807502606.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/T9TOKfLjQyGYN8ntGaySvg/zh-cn_image_0000002810391566.png)
  
 测试数据显示：
  

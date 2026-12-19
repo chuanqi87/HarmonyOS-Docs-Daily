@@ -31,7 +31,7 @@ DevEco Studio场景
  
 点击Run > Edit Configurations > Diagnostics，勾选UndefinedBehaviorSanitizer开启检测。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ieU5aayYSPGAdKC_Uksetg/zh-cn_image_0000002835662991.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/lzcKnSmIQIGIMysW4wCPPA/zh-cn_image_0000002838551819.png)
  
 流水线场景
  
@@ -53,7 +53,7 @@ DevEco Studio场景
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/hiGN6QGuSjavtzsfV7gmwA/zh-cn_image_0000002835942993.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/EnOCZHyITXGD_cr5rVvTYg/zh-cn_image_0000002810551900.png)
  
 流水线场景
  
@@ -63,7 +63,7 @@ DevEco Studio场景
 hvigorw [taskNames...]  <options> 
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/c25u4B-ARL62lRKG9T0e_A/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/tWEZxuN7Q7iq4ai3MW3llw/note_3.0-zh-cn.png) 
  
 方式一的勾选操作会覆盖app.json5中的配置项，因此即使设置为false，UBSan仍会生效。
   

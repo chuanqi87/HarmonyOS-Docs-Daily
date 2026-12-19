@@ -57,7 +57,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 根据设备安全能力，如是否有TEE和安全存储芯片等，将设备安全等级分为SL1、SL2、SL3、SL4和SL5五个等级。例如，智能穿戴设备通常为低安全的SL1设备，手机和平板通常为高安全的设备。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/x1T7RlmFRBis19R0scZHLw/zh-cn_image_0000002835609689.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/bCgBfOD4RhGslSU726H5nQ/zh-cn_image_0000002838552885.png)
  
 设备从SL1到SL5分级，在完整性保护、加密及数据保护、权限及访问控制、可信执行环境和漏洞防利用这几个维度对应的安全能力要求逐渐提高。
  
@@ -105,7 +105,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
  
 除了对数据进行内容分类，开发者还需遵守相关法律法规，例如通用数据保护条例（GDPR）和个人信息保护法，以保护用户隐私和数据安全。具体的数据分类图如图所示。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/S1vLo6C5QAWaK4xfk8hmJw/zh-cn_image_0000002835449715.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BnSNhyP_QheVjye-AC8Zlw/zh-cn_image_0000002838672897.png)
  
 按照个人数据分类分级规范要求，可将数据分为S1、S2、S3、S4四个安全等级。
  
@@ -239,7 +239,7 @@ getEl1Path(): void {
  
 图1 场景设计图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/vikUiSKeRISm7_E1GjK21w/zh-cn_image_0000002807329980.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/WKfcXNy6TtS5AaPkyWD_-w/zh-cn_image_0000002810392952.png)
  
   
 []()[]()
@@ -499,7 +499,7 @@ async function DecryptData(): Promise<void> {
 }
 ```
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/23DHMddjSEKzkA0C2CsRaw/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/cQSoXPvuSM6A9DeZ4OwmPg/note_3.0-zh-cn.png) 
  
 在体检报表中存在敏感数据，因此需要对数据进行二次加密和分级加密。解密过程与加密顺序相反，先读取分级加密的数据，再进行解密。当涉及不同密级的敏感数据时，可以按密级分别封装序列化，避免高密级数据在数据流动过程中泄露到低密级设备中。
   

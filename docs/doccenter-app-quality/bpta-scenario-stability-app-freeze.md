@@ -385,17 +385,17 @@ Tid:2918, Name:example.sceneboard
  
 首先找到上报APP_INPUT_BLOCK的时间点，大约在13:40:59.448。事件上报完后，dfx将卡死的scb杀掉。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/BmBehW-ZQ7Cu1raeSPd9Gg/zh-cn_image_0000002807782932.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/VjRcKNH2SKOFrxxFrsUZdw/zh-cn_image_0000002810551516.png)
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Nit95IkWTXSB4qZXyJJ0dA/zh-cn_image_0000002807782932.png)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/7JItUYj7Sc2h1MATzJs-Yg/zh-cn_image_0000002810551516.png)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/M97eonxST4e1qBi_KXNVDQ/zh-cn_image_0000002835662933.png)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/hwwRT6OhRxa8ktOa6oH9JA/zh-cn_image_0000002810391506.png)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/FjLGMWbvSHu31PTZjiPqTw/zh-cn_image_0000002835942935.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/pXSAJyI7QDaS-tKjN95ntQ/zh-cn_image_0000002810391510.png)
  
 查看对应时间点的trace：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/h1WKAPBKQ_e4thWHZm9r8Q/zh-cn_image_0000002807502942.png)发现scb主线程被占满，非常繁忙。耗时较长的任务是CustomNodeUpdate SwiperPage，后续需排查该组件里为何一直在刷新。
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/nLPRGoywT_-BJsj9DVVM9w/zh-cn_image_0000002810391512.png)发现scb主线程被占满，非常繁忙。耗时较长的任务是CustomNodeUpdate SwiperPage，后续需排查该组件里为何一直在刷新。
  
 对应领域排查后发现：swiperPage上将themeStyle加入到了key里面，key变化就会触发控件新建流程。
  
@@ -584,7 +584,7 @@ Tid:5235, Name:edialibrarydata
  
 查看对应时间点的流水信息：进程调用datashare加载云图后卡死，与堆栈信息吻合。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/WxdL7CKSRF6xo8oHdVp1bQ/zh-cn_image_0000002807782934.png)查看具体代码：
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Nuec72DATDOvaSYbNP9SPQ/zh-cn_image_0000002838551435.png)查看具体代码：
  
 在循环中同步加载fileUri是不合理的，当弱网环境或者同时加载大量数据时，极易出现卡死情况，应用侧需进行整改。
  

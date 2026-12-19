@@ -99,7 +99,7 @@
   
 
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/qz-Jn75lR_qLmc_mM9EyUQ/note_3.0-zh-cn.png) 
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/vili0ZECS12FuJUgGgYIkA/note_3.0-zh-cn.png) 
  
 DevEco Profiler工具不支持模拟器进行调优。
   
@@ -133,7 +133,7 @@ HarmonyOS的DFX子系统提供了为应用框架以及系统底座核心模块�
  
 图1 线程状态转化图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/nOCurSlkRlC_oCmos5onuw/zh-cn_image_0000002807782364.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/vZX7SaAzTe2qlPwnCLQUiw/zh-cn_image_0000002810551250.png)
  
   
 []()[]()
@@ -143,31 +143,31 @@ Trace会用不同的颜色来标识不同的线程状态，在每个方法上面
  
 （1）运行中（Running）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/JyfmTHnQSWO0BjDiMXjzbA/zh-cn_image_0000002835662365.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Bf_2ikL_RU-_T_LKHxNx9A/zh-cn_image_0000002838551173.png)
  
 运行中（Running）表示处于该状态的线程才可能在CPU上运行。同一时刻可能有多个线程处于可执行状态，这些线程的task_struct结构被放入对应CPU的可执行队列中，每个线程最多出现在一个CPU的可执行队列中。调度器从各个CPU的可执行队列中选择一个线程在该CPU上运行。
  
 （2）可运行（Runnable）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/zaw7fzM4RSWB1P7-Hpcm5Q/zh-cn_image_0000002835942367.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/d2VR-YA-Tsa0oQoiNqnhMA/zh-cn_image_0000002810391238.png)
  
 可运行（Runnable）表示线程可以运行但当前未被调度，在等待CPU。Runnable状态持续时间越长，说明CPU调度越忙，未能及时处理该任务。
  
 （3）休眠中（Sleep）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/N3f-hip8TXinK0ZbMm5pdw/zh-cn_image_0000002807502374.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/yFtWSFSUT0yaEK-VcbCDiA/zh-cn_image_0000002810551248.png)
  
 休眠中（Sleep）表示线程没有工作，可能是因为在互斥锁上被阻塞，或在等待某些操作返回，通常是在等待事件驱动。
  
 （4）IO阻塞下不可中断的睡眠态（Uninterruptible Sleep - IO）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/iTcqZy7JSiWyGbzW0UNApw/zh-cn_image_0000002807782366.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/oSdoFz5XTJGojS4DUNmC7A/zh-cn_image_0000002838671189.png)
  
 IO阻塞下不可中断的睡眠态（Uninterruptible Sleep - IO）表示线程在I/O上被阻塞或等待磁盘操作完成。当系统处于低内存状态时，申请内存的时候可能会触发page fault，从而导致有大量的不可中断的睡眠态出现。在Linux系统的page cache链表中，有时会出现一些还没准备好的page(即还没把磁盘中的内容完全地读出来) ，而正好此时用户在访问这个page时就会出现page fault。
  
 （5）不可中断的睡眠态（Uninterruptible Sleep - non IO）
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/LQ9zudaPSk2hipJjDlqgbA/zh-cn_image_0000002835662367.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Psqb0MjiSB6PPedBqot7_Q/zh-cn_image_0000002838551175.png)
  
 不可中断的睡眠态（Uninterruptible Sleep - non IO）表示线程在其他内核操作（如内存管理）上被阻塞。线程陷入内核态，有时是正常现象，有时则需要进一步分析。
  
@@ -179,7 +179,7 @@ IO阻塞下不可中断的睡眠态（Uninterruptible Sleep - IO）表示线程�
  
 图2 90Hz刷新率渲染流程
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/cX0pj1RMTW25Jg7ccswRrg/zh-cn_image_0000002835942369.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/OZYEklkSQByW7Oe8weWCoA/zh-cn_image_0000002810551258.png)
  
 在整个渲染流程中，应用侧首先响应消费者的屏幕点击等输入事件，处理完成后提交给Render Service。Render Service协调GPU等资源处理，最终将图像送到屏幕上显示。
  
@@ -201,7 +201,7 @@ Display是显示屏幕的抽象概念，可以是实际的物理屏也可以是�
  
 图3 ArkUI渲染管线结构与Frame Insight性能打点
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/zEaJgV-0StWM0ReWelCFDA/zh-cn_image_0000002807502376.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/YLdBLic6SJK6ketrLe1Uvw/zh-cn_image_0000002810391246.png)
  
 
 - 
@@ -237,11 +237,11 @@ SendMessage：请求更新界面绘制。
  
 图4 应用卡顿导致丢帧的故障模型
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/odAy42lLTzyygpATvcph6A/zh-cn_image_0000002807782368.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/KFDzF45xT82-8ykPkpGqyg/zh-cn_image_0000002838671187.png)
  
 图5 Render Service卡顿导致丢帧的故障模型
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/vNIEFjQiRISK7x6G8wl4NQ/zh-cn_image_0000002835662369.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oJ3o-wS8RQeCp0OH6Tx3eA/zh-cn_image_0000002810551252.png)
  
   
 []()[]()
@@ -251,7 +251,7 @@ SendMessage：请求更新界面绘制。
  
 图6 UI后端引擎渲染Trace泳道图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/mo_9zZx6Q8ajEFuj8Cq4Jw/zh-cn_image_0000002835942371.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/eTAlOs0wS7OtgDb7lb5MFQ/zh-cn_image_0000002810391242.png)
  
 各部分介绍见下表：
  
@@ -287,7 +287,7 @@ Vsync信号刷新时的Trace泳道图如下所示。
  
 图7 RS侧渲染Trace泳道图
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/U7N8AYIMQZKvExDTweElzA/zh-cn_image_0000002807502378.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/r3lG_F60TlCkdZcPRprbMQ/zh-cn_image_0000002810391244.png)
  
 各部分介绍如下表：
  
@@ -323,7 +323,7 @@ Vsync信号刷新时的Trace泳道图如下所示。
  
 下图展示了懒加载过程中一帧的Trace泳道图。
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/r9WceIAATQCnzTO0-4p8EA/zh-cn_image_0000002807782370.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/HJAPB0rbQIaQs6fe7Fs3Ng/zh-cn_image_0000002838551167.png)
   
 
 
@@ -353,8 +353,8 @@ Vsync信号刷新时的Trace泳道图如下所示。
  
 自定义Trace示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/55lQIbrmSDyrtyugtP5hug/zh-cn_image_0000002835662371.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/JJidvUMPTDuJepidL-pSrg/zh-cn_image_0000002838671179.png)
  
 自定义状态值示例：
  
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/SjxGteDZQCa4r1l1CaCteA/zh-cn_image_0000002835942373.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/NGyB8PcdSCqCIrleixzQOw/zh-cn_image_0000002838551165.png)

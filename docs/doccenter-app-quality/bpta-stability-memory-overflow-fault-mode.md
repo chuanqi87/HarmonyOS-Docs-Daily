@@ -141,7 +141,7 @@ llvm-addr2line -Cfpie /data/storage/el1/bundle/com.huawei.hmos.photobrowser/brow
   
 解析后代码如下图所示，越界发生在位置1：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/KV95IElySWeFiWJebGv5Ag/zh-cn_image_0000002807502834.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/HJEQxe9gR5m6ANZMXhxB4Q/zh-cn_image_0000002810551658.png)
   
 应用侧将imageValue.data传入atoi()的流程中。atoi()是基于C字符串语义的接口，它会一直循环遍历字符串，直到遇到非数字字符或'\0'才停止。因此，如果传入的数据没有以'\0'结尾，则atoi()会继续向后读取，存在越界风险。初步猜测，该问题可能与字符串未加结束符相关。继续追溯数据来源发现，imageValue.data由位置2处通过引用赋值得到，因此需要进一步分析OH_PictureMetadata_GetProperty()接口里对imageValue.data的赋值流程。
   
@@ -161,7 +161,7 @@ allocated here:
   
 解析分配栈#1，定位到具体业务代码行如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/yGULoxcERQ-vqjQELfxTZQ/zh-cn_image_0000002807782826.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/PWz5qi9WSMyENbNxR5S42A/zh-cn_image_0000002838671593.png)
   
 结合源码发现，1号位置传入的value变量是通过2号位置的memcpy_s()拷贝得到。source传入的是字符串指针，实际包含末尾的'\0'结束符；但source_size却直接使用val.size()，该值仅统计有效字符长度，不包含末尾的'\0'。因此，回调返回的字符串本身未显式包含'\0'结束符，后续继续按照C字符串处理，导致堆内存上越界访问。
   
@@ -230,7 +230,7 @@ Cause: heap-buffer-overflow
   
 证据3：解析调用栈，定位到具体业务代码行如下图所示，越界访问发生在位置1：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/k5_8nF97Rv6DCau-EqJsSA/zh-cn_image_0000002835662827.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/cKNXqpSUR7iNhLP7cfP52w/zh-cn_image_0000002838671587.png)
   
 Append()函数会直接将字符写入buffer_[length]，然后自增length。此处明显是个危险操作，如果length超过buffer的大小，就会发生写越界。
   
@@ -460,7 +460,7 @@ Shadow byte legend (one shadow byte represents 8 application bytes):
   
 证据3：解析调用栈llvm-addr2line -Cfipe libentry.so 0x256bec，定位到具体业务代码如下图所示，越界访问发生在位置1：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Tw-tTSbeQ4SK0XZiwCa3SQ/zh-cn_image_0000002835942829.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/I2F-CXGdSUmw0JBgaaH47A/zh-cn_image_0000002810391652.png)
   
 该行在循环中持续写入heap_buffer，但循环上限是1500，超过了实际申请的1024字节缓冲区大小，因此在i == 1024时触发写越界。
   
@@ -590,7 +590,7 @@ at 0x5bfb29c000 (4096 bytes to the right of a 1024-byte allocation at 0x5bfb29b0
   
 证据3：解析报错栈llvm-addr2line-Cfipelibsample.so 0x93e4，定位到具体业务代码如下图所示，越界访问发生在位置1：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/J2_r57UfREe2CFqiXxY4Rw/zh-cn_image_0000002807502836.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/x0tAvnZXRROn5kA243oEcA/zh-cn_image_0000002838551575.png)
   
 malloc(bufferSize)申请了1024字节的堆内存，而buffer的类型为int*。1个int占4字节，因此该内存最多只能存放256个int，合法下标范围为buffer[0]至buffer[255]。代码中使用buffer[bufferSize]，实际访问的是buffer[1024]，对应相对起始地址4096字节的偏移（1024 × 4）。该地址已经超出所申请内存的右边界3072字节，与日志中4096 bytes to the right of a 1024-byte allocation的描述一致。因此，本次问题的根因是将表示字节数的bufferSize直接作为int数组下标使用，造成字节数与元素个数混用，最终触发堆内存上越界访问。
   
@@ -659,7 +659,7 @@ at 0x5bfb29cffc (4 bytes to the left of a 1024-byte allocation at 0x5bfb29d000)
   
 证据3：解析报错栈llvm-addr2line -Cfipe libsample.so+0x9460，定位到具体业务代码如下图所示，越界访问发生在位置1：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Dh9VQIubTtS2kWI1iVYT1g/zh-cn_image_0000002807782828.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/KHrhUCPTSrCTAykwdnJ0AQ/zh-cn_image_0000002838551579.png)
   
 buffer[-1]会访问buffer起始地址之前的一个int。一个int为4字节，因此正好对应日志中的：4 bytes to the left of a1024-byte allocation。
   
@@ -756,7 +756,7 @@ WRITE of size 1 at 0x007e30edbc9f tags: 5c/00 (ptr/mem) in thread 8081
   
 通过解析后的#0帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第306行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ZOo14cSKSq6aeNaTKnIr4Q/zh-cn_image_0000002835662829.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/FRk4dkSyQo2DESgiNwPOpg/zh-cn_image_0000002838551577.png)
   
 
 - 
@@ -824,7 +824,7 @@ Invalid access starting at offset 3
   
 通过解析后的#1帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第244行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Y86GdoVrQImlUN2eIPT2vw/zh-cn_image_0000002835942831.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/PqEBP7iFT0K_7Rjh9D5PpA/zh-cn_image_0000002838671595.png)
   
 
 - 
@@ -936,7 +936,7 @@ Address 0x007e0eb55bdf is located in stack of thread T0 (e.myapplication) at off
   
 通过解析后的#0帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第306行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/72tFrI7jSUKFSmZA0CZW1Q/zh-cn_image_0000002807502838.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/5nmEokcBQzG1Im25Rh0K-w/zh-cn_image_0000002810551660.png)
   
 
 - 
@@ -1004,7 +1004,7 @@ Address 0x007e5ab98c06 is located in stack of thread T0 (e.myapplication) at off
   
 通过解析后的#1帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第244行，如下图所示：
   
-![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/AhOlY6C0QymYUhiIQpR5uA/zh-cn_image_0000002807782830.png)
+![image](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/UQpzxCjkSBqIp9iEPQ-19w/zh-cn_image_0000002838551581.png)
   
 
 - 
